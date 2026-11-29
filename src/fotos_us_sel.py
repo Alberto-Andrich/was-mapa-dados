@@ -81,5 +81,16 @@ for q in set(cand) | set(v1):
     if esc:
         out[q] = esc
         if len(esc) > len(v1.get(q, [])): novos += 1
+# Trocas decididas pelo Alberto na revisão de fotos (fila.csv): {q: (nova capa, capa a remover)}
+TROCAS = {
+    '4916472': ('Birkhead mountains Wilderness, Uwharrie National Forest LOC 2013587357.jpg', 'Birkhead Mountains Wilderness Trail Map.jpg'),  # 29/11
+    '27991826': ('Margies Cove West Trailhead (55153871265).jpg', 'North Maricopa Mountains Wilderness sign in theSonoran Desert National Monument (53723979265).jpg'),  # 29/11
+}
+def trocar(out, cand):
+    for q, (nova, velha) in TROCAS.items():
+        f = next((c[:5] for c in cand.get(q, []) if c[0] == nova), None)
+        if not f: continue
+        out[q] = [f] + [e for e in out.get(q, []) if e[0] not in (nova, velha)][:4]
+trocar(out, cand)
 json.dump(out, open(f'{F}/fotos-commons-us.json', 'w'), ensure_ascii=False, separators=(',', ':'))
 print('áreas com foto', len(out), 'antes', len(v1), 'áreas com mais fotos', novos, 'fotos', sum(map(len, out.values())), 'Featured/Quality/Valued', nfeat)
