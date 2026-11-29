@@ -6,7 +6,7 @@ const $ = (s, r=document) => r.querySelector(s);
 const $$ = (s, r=document) => [...r.querySelectorAll(s)];
 const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmtN = (n, d=0) => Number(n||0).toLocaleString('es-ES',{minimumFractionDigits:d,maximumFractionDigits:d});
-const fmtR = n => 'R$ ' + fmtN(Math.round(n||0));
+const FX = 0.16599; /* BRL -> EUR, BCE 27/11/2026 */ const fmtR = n => fmtN(Math.round(n||0)) + ' €';
 const MESES = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
 const MESES_L = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
 const DIAS_S = ['dom','lun','mar','mié','jue','vie','sáb'];
@@ -283,7 +283,7 @@ function orcamento(){
   const prod = tem('cinema') ? pl.length*600 : 0;
   const cats=[['transp','Transporte',transp],['hosp','Alojamiento',hosp],['alim','Comida',alim],['guia','Guías y operadores',guia],['taxas','Tasas y permisos',taxas],['seguro','Seguro',seguro],['equip','Equipo (compra y alquiler)',equip]];
   if(prod) cats.push(['prod','Producción de imagen',prod]);
-  cats.forEach(c=>{ if(T.orc[c[0]]!=null&&T.orc[c[0]]!=='') c[2]=+T.orc[c[0]]; });
+  cats.forEach(c=>{ c[2]=c[2]*FX; if(T.orc[c[0]]!=null&&T.orc[c[0]]!=='') c[2]=+T.orc[c[0]]; });
   const sub=cats.reduce((s,c)=>s+c[2],0); const cont=sub*.15;
   return {cats, sub, cont, total:sub+cont, pes};
 }
@@ -678,12 +678,12 @@ R.saude=()=>{
 R.orc=()=>{
   if(!T.paradas.length) return vazioMapa();
   const o=orcamento(); const max=Math.max(...o.cats.map(c=>c[2]),1);
-  return `<p class="sec" style="max-width:820px">Estimación de ejemplo, calculada según la región de cada lugar, los días, trayectos y actividades. Cambia cualquier valor por tu cotización. Valores en reales brasileños (R$). <span class="sim">simulado</span></p>
+  return `<p class="sec" style="max-width:820px">Estimación de ejemplo, calculada según la región de cada lugar, los días, trayectos y actividades. Cambia cualquier valor por tu cotización. Valores en euros, convertidos de reales brasileños al cambio del Banco Central Europeo del 27 de noviembre de 2026 (1 € = R$ 6,02). <span class="sim">simulado</span></p>
   <div class="card"><div class="barras">${o.cats.map(c=>`<div class="b"><span>${c[1]}</span><i style="width:${Math.max(2,c[2]/max*100)}%"></i><span>${fmtR(c[2])}</span></div>`).join('')}<div class="b"><span>Reserva del 15%</span><i style="width:${o.cont/max*100}%;background:#3c4654"></i><span>${fmtR(o.cont)}</span></div></div>
     <div class="total"><span class="sec">Total para ${o.pes} persona${o.pes>1?'s':''}</span><b>${fmtR(o.total)}</b><span class="sec">${fmtR(o.total/o.pes)} por persona</span></div></div>
   <div class="card"><h3>Ajustar valores</h3><div class="row c3">${o.cats.map(c=>`<label class="f">${c[1]}<input type="number" min="0" step="50" data-act="orc" data-k="${c[0]}" value="${T.orc[c[0]]!=null&&T.orc[c[0]]!==''?T.orc[c[0]]:''}" placeholder="${Math.round(c[2])}"></label>`).join('')}</div>
     <div class="ck" style="margin-top:12px">${`<label class="${T.orcOk?'feito':''}"><input type="checkbox" data-act="orcOk"${T.orcOk?' checked':''}><span class="tx">Revisé el presupuesto con cotizaciones reales</span></label>`}</div></div>
-  <div class="card alt"><h3>Costo por región</h3><div class="tab-wrap"><table class="tab"><thead><tr><th>Lugar</th><th>Región</th><th class="n">Costo diario de referencia</th></tr></thead><tbody>${T.paradas.map(p=>`<tr><td>${esc(p.n)}</td><td>${IDX_N[regiao(p)]}</td><td class="n">${fmtR(IDX[regiao(p)]*.85)}</td></tr>`).join('')}</tbody></table></div></div>`;
+  <div class="card alt"><h3>Costo por región</h3><div class="tab-wrap"><table class="tab"><thead><tr><th>Lugar</th><th>Región</th><th class="n">Costo diario de referencia</th></tr></thead><tbody>${T.paradas.map(p=>`<tr><td>${esc(p.n)}</td><td>${IDX_N[regiao(p)]}</td><td class="n">${fmtR(IDX[regiao(p)]*.85*FX)}</td></tr>`).join('')}</tbody></table></div></div>`;
 };
 
 R.equipe=()=>{

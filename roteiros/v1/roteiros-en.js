@@ -6,7 +6,7 @@ const $ = (s, r=document) => r.querySelector(s);
 const $$ = (s, r=document) => [...r.querySelectorAll(s)];
 const esc = s => String(s==null?'':s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmtN = (n, d=0) => Number(n||0).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
-const fmtR = n => 'R$ ' + fmtN(Math.round(n||0));
+const FX = 0.18187; /* BRL -> USD, BCE 27/11/2026 */ const fmtR = n => 'US$ ' + fmtN(Math.round(n||0));
 const MESES = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const MESES_L = ['January','February','March','April','May','June','July','August','September','October','November','December'];
 const DIAS_S = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
@@ -283,7 +283,7 @@ function orcamento(){
   const prod = tem('cinema') ? pl.length*600 : 0;
   const cats=[['transp','Transport',transp],['hosp','Lodging',hosp],['alim','Food',alim],['guia','Guides and operators',guia],['taxas','Fees and permits',taxas],['seguro','Insurance',seguro],['equip','Equipment (purchase and rental)',equip]];
   if(prod) cats.push(['prod','Image production',prod]);
-  cats.forEach(c=>{ if(T.orc[c[0]]!=null&&T.orc[c[0]]!=='') c[2]=+T.orc[c[0]]; });
+  cats.forEach(c=>{ c[2]=c[2]*FX; if(T.orc[c[0]]!=null&&T.orc[c[0]]!=='') c[2]=+T.orc[c[0]]; });
   const sub=cats.reduce((s,c)=>s+c[2],0); const cont=sub*.15;
   return {cats, sub, cont, total:sub+cont, pes};
 }
@@ -678,12 +678,12 @@ R.saude=()=>{
 R.orc=()=>{
   if(!T.paradas.length) return vazioMapa();
   const o=orcamento(); const max=Math.max(...o.cats.map(c=>c[2]),1);
-  return `<p class="sec" style="max-width:820px">A sample estimate, based on the region of each place, the days, routes and activities. Replace any amount with your own quote. Amounts in Brazilian reais (R$). <span class="sim">simulated</span></p>
+  return `<p class="sec" style="max-width:820px">A sample estimate, based on the region of each place, the days, routes and activities. Replace any amount with your own quote. Amounts in US dollars, converted from Brazilian reais at the European Central Bank rate of November 27, 2026 (US$ 1 = R$ 5.50). <span class="sim">simulated</span></p>
   <div class="card"><div class="barras">${o.cats.map(c=>`<div class="b"><span>${c[1]}</span><i style="width:${Math.max(2,c[2]/max*100)}%"></i><span>${fmtR(c[2])}</span></div>`).join('')}<div class="b"><span>15% contingency</span><i style="width:${o.cont/max*100}%;background:#3c4654"></i><span>${fmtR(o.cont)}</span></div></div>
     <div class="total"><span class="sec">Total for ${o.pes} ${o.pes>1?'people':'person'}</span><b>${fmtR(o.total)}</b><span class="sec">${fmtR(o.total/o.pes)} per person</span></div></div>
   <div class="card"><h3>Adjust amounts</h3><div class="row c3">${o.cats.map(c=>`<label class="f">${c[1]}<input type="number" min="0" step="50" data-act="orc" data-k="${c[0]}" value="${T.orc[c[0]]!=null&&T.orc[c[0]]!==''?T.orc[c[0]]:''}" placeholder="${Math.round(c[2])}"></label>`).join('')}</div>
     <div class="ck" style="margin-top:12px">${`<label class="${T.orcOk?'feito':''}"><input type="checkbox" data-act="orcOk"${T.orcOk?' checked':''}><span class="tx">I reviewed the budget with real quotes</span></label>`}</div></div>
-  <div class="card alt"><h3>Cost by region</h3><div class="tab-wrap"><table class="tab"><thead><tr><th>Place</th><th>Region</th><th class="n">Reference daily cost</th></tr></thead><tbody>${T.paradas.map(p=>`<tr><td>${esc(p.n)}</td><td>${IDX_N[regiao(p)]}</td><td class="n">${fmtR(IDX[regiao(p)]*.85)}</td></tr>`).join('')}</tbody></table></div></div>`;
+  <div class="card alt"><h3>Cost by region</h3><div class="tab-wrap"><table class="tab"><thead><tr><th>Place</th><th>Region</th><th class="n">Reference daily cost</th></tr></thead><tbody>${T.paradas.map(p=>`<tr><td>${esc(p.n)}</td><td>${IDX_N[regiao(p)]}</td><td class="n">${fmtR(IDX[regiao(p)]*.85*FX)}</td></tr>`).join('')}</tbody></table></div></div>`;
 };
 
 R.equipe=()=>{

@@ -11,7 +11,8 @@ def entries():
                 assert k in('PT:','EN:','ES:'),(f,line[:50]); d[k[:2]]=v
             out.append((f,d['PT'],d['EN'],d['ES']))
     return out
-pt=base_patch.patch(open(SRC+'roteiros.js').read())
+_s=open(SRC+'roteiros.js').read()
+pt=_s if 'roteiros(-en|-es)' in _s else base_patch.patch(_s)
 E_=entries()
 res={}
 for L,ix in (('en',2),('es',3)):
