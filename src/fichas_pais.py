@@ -26,7 +26,7 @@ for f in sorted(glob.glob(f'{TX}/{pp}_sec_*.py')):
 for f in sorted(glob.glob(f'{TX}/{pp}_fonte_*.py')):
     sp = importlib.util.spec_from_file_location('s', f); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
     FRN.update(getattr(m, 'FRN', {})); TIPOQX.update(getattr(m, 'TIPOQ', {})); SNX.update(getattr(m, 'SN', {}))
-UN = {'Q35852': .01, 'Q712226': 1, 'Q25343': 1e-6, 'Q81292': .004047, 'Q1399890': .0042}
+UN = {'Q35852': .01, 'Q712226': 1, 'Q25343': 1e-6, 'Q81292': .004047, 'Q1399890': .0042, 'Q3396758': .001}
 IUCNF = {
  'Ia': ('Na classificação da IUCN, está na categoria Ia, a das reservas naturais estritas, voltadas à ciência e com visita muito restrita.', 'Under the IUCN system it is category Ia, a strict nature reserve set aside for science, with very limited visits.', 'En la clasificación de la UICN está en la categoría Ia, la de las reservas naturales estrictas, dedicadas a la ciencia y con visitas muy restringidas.'),
  'Ib': ('Na classificação da IUCN, está na categoria Ib, a das áreas selvagens: grandes espaços quase intocados.', 'Under the IUCN system it is category Ib, a wilderness area: a large, largely untouched space.', 'En la clasificación de la UICN está en la categoría Ib, la de las áreas silvestres: grandes espacios casi intactos.'),
@@ -41,7 +41,7 @@ TIPOS = {'np': ('parque nacional', 'national park', 'parque nacional', 'm', 'm')
  'nr': ('reserva natural', 'nature reserve', 'reserva natural', 'f', 'f'), 'up': ('parque urbano', 'urban park', 'parque urbano', 'm', 'm'),
  'pa': ('área protegida', 'protected area', 'área protegida', 'f', 'm'), 'gr': ('reserva de caça', 'game reserve', 'reserva de caza', 'f', 'f'), 'mr': ('reserva marinha', 'marine reserve', 'reserva marina', 'f', 'f'),
  'ws': ('santuário de vida selvagem', 'wildlife sanctuary', 'santuario de vida silvestre', 'm', 'm'), 'nm': ('monumento natural', 'natural monument', 'monumento natural', 'm', 'm'),
- 'mpa': ('área marinha protegida', 'marine protected area', 'área marina protegida', 'f', 'm'), 'pp': ('parque provincial', 'provincial park', 'parque provincial', 'm', 'm'), 'fp': ('parque florestal nacional', 'national forest park', 'parque forestal nacional', 'm', 'm'), 'fl': ('parque florestal', 'forest park', 'parque forestal', 'm', 'm'), 'sa': ('área cênica', 'scenic area', 'área escénica', 'f', 'm'), 'gp': ('geoparque nacional', 'national geopark', 'geoparque nacional', 'm', 'm'), 'mpk': ('parque marinho', 'marine park', 'parque marino', 'm', 'm')}
+ 'mpa': ('área marinha protegida', 'marine protected area', 'área marina protegida', 'f', 'm'), 'pp': ('parque provincial', 'provincial park', 'parque provincial', 'm', 'm'), 'fp': ('parque florestal nacional', 'national forest park', 'parque forestal nacional', 'm', 'm'), 'fl': ('parque florestal', 'forest park', 'parque forestal', 'm', 'm'), 'sa': ('área cênica', 'scenic area', 'área escénica', 'f', 'm'), 'gp': ('geoparque nacional', 'national geopark', 'geoparque nacional', 'm', 'm'), 'xnp': ('antigo parque nacional', 'former national park', 'antiguo parque nacional', 'm', 'm'), 'mpk': ('parque marinho', 'marine park', 'parque marino', 'm', 'm')}
 TIPOQ = TIPOQX
 SN = SNX
 PAIS = {'EG': ('no Egito', 'in Egypt', 'en Egipto', 'en Égypte'), 'ZA': ('na África do Sul', 'in South Africa', 'en Sudáfrica', 'en Afrique du Sud'),
