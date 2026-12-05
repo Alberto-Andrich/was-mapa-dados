@@ -48,8 +48,9 @@ def ler(path, lg):
     k = re.search(r'class=["\']dw-kicker["\'][^>]*>(.*?)</div>', s, re.S)
     d = meta(s, 'description'); i = meta(s, 'og:image', True); fb = []
     body = s[s.find('<body'):]
-    h = body.find('<h1')  # 1º tenta depois do título (pula menu, bandeiras e logo); se não achar, a página toda
-    partes = [body[h:], body] if h > 0 else [body]
+    # página toda, na ordem; logo, ícones e bandeiras do menu são pulados pelo filtro abaixo
+    # (não começar depois do h1: nas páginas de autor a foto da pessoa vem antes e depois vêm fotos de OUTROS autores)
+    partes = [body]
     if not d:  # reserva: 1º parágrafo de texto do corpo
         for corpo in partes:
             for m in re.finditer(r'<p[^>]*>(.*?)</p>', corpo, re.S):
@@ -61,7 +62,7 @@ def ler(path, lg):
         for corpo in partes:
             for m in re.finditer(r'<img[^>]*src="(https://[^"]*website-files\.com/[^"]+)"', corpo):
                 u = m.group(1)
-                if not re.search(r'\.svg|logo|icon|perereca|favicon|flag|bandeira', u, re.I): i = u; fb.append('i'); break
+                if not re.search(r'\.svg|logo|icon|perereca|favicon|flags-', u, re.I): i = u; fb.append('i'); break
             if i: break
     return {'r': [t, d, txt(h1.group(1)) if h1 else '', txt(k.group(1)) if k else ''], 'i': i, 'fb': fb}
 
