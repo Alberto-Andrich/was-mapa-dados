@@ -11,12 +11,12 @@ concurrency: busca-indice
 jobs:
   indice:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - name: Gerar índice
         run: |
-          python3 ferramentas/busca/gerar_indice.py /tmp/novo.json --antigo v1/busca/indice.json
+          python3 ferramentas/busca/gerar_indice.py /tmp/novo.json --antigo v1/busca/indice.json --threads 4
           python3 - <<'PY'
           import json, sys
           n = json.load(open('/tmp/novo.json')); a = json.load(open('v1/busca/indice.json'))

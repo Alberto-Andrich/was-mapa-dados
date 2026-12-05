@@ -12,10 +12,12 @@ def opt(k, d):
     return d
 BASE = opt('--base', 'https://was-mirror.webflow.io').rstrip('/')
 ANT = opt('--antigo', '')
+THREADS = int(opt('--threads', '12'))
 OUT = args[0] if args else 'indice.json'
 EXCL = re.compile(r'^/(checkout|order-confirmation|paypal-checkout|search|folha-de-fotos-uso-interno|membros|dados-lugares|product)(/|$)')
 
-def get(url, tries=4):
+ERRO = 'ERRO'  # falha de rede/limite (≠ página que não existe)
+def get(url, tries=6):
     for k in range(tries):
         try:
             r = subprocess.run(['curl', '-s', '-L', '--max-time', '40', '-w', '\n%{http_code}', url], capture_output=True, timeout=60)
@@ -23,8 +25,8 @@ def get(url, tries=4):
             if code == '200': return body
             if code in ('404', '410'): return None
         except Exception: pass
-        time.sleep(1.5 * (k + 1))
-    return None
+        time.sleep(3 * (k + 1))
+    return ERRO
 
 def txt(s):
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s or ''))).strip()
@@ -39,7 +41,7 @@ def meta(s, nome, prop=False):
 def ler(path, lg):
     url = BASE + ('' if lg == 'pt' else '/' + lg) + (path if path != '/' else ('/' if lg == 'pt' else ''))
     s = get(url)
-    if s is None: return None
+    if s is None or s == ERRO: return s
     if re.search(r'<meta[^>]*name="robots"[^>]*noindex', s) or re.search(r'content="noindex', s): return 'noindex'
     t = re.search(r'<title>(.*?)</title>', s, re.S)
     t = txt(t.group(1)) if t else ''
@@ -66,7 +68,7 @@ def ler(path, lg):
             if i: break
     return {'r': [t, d, txt(h1.group(1)) if h1 else '', txt(k.group(1)) if k else ''], 'i': i, 'fb': fb}
 
-ANTI, RESERVA = {}, {}
+ANTI, RESERVA, ANTIGO, ERROS = {}, {}, {}, []
 def main():
     sm = get(BASE + '/sitemap.xml') or ''
     paths = set()
@@ -79,6 +81,7 @@ def main():
         a = json.load(open(ANT))
         fora = set(a.get('fora', []))
         ANTI.update({e['p']: e.get('i') or '' for e in a.get('itens', [])})
+        ANTIGO.update({e['p']: e for e in a.get('itens', [])})
         paths |= {e['p'] for e in a.get('itens', [])}
     paths = sorted(p for p in paths if not EXCL.match(p) and p not in fora)
     print('páginas:', len(paths), file=sys.stderr)
@@ -86,16 +89,19 @@ def main():
     def um(p):
         pt = ler(p, 'pt')
         if pt is None: return p, None
+        if pt == ERRO:  # não conseguiu ler agora: mantém o que já estava no índice
+            ERROS.append(p); return p, ANTIGO.get(p)
         if pt == 'noindex': return p, 'noindex'
         l = {'pt': pt['r']}
         for lg in ('en', 'es', 'fr'):
             x = ler(p, lg)
+            if x == ERRO: ERROS.append(p + ' ' + lg); x = None; l[lg] = (ANTIGO.get(p) or {}).get('l', {}).get(lg, 0); continue
             l[lg] = x['r'] if isinstance(x, dict) else 0
         i = pt['i'] or ANTI.get(p, '')
         if not pt['i'] and i: pt['fb'].append('i')
         if pt['fb']: RESERVA[p] = pt['fb']
         return p, {'p': p, 's': p.strip('/').split('/')[0] if p != '/' else '', 'l': l, 'i': i}
-    with cf.ThreadPoolExecutor(12) as ex:
+    with cf.ThreadPoolExecutor(THREADS) as ex:
         for n, (p, r) in enumerate(ex.map(um, paths), 1):
             if r == 'noindex': novos_fora.append(p)
             elif r: itens.append(r)
@@ -106,7 +112,8 @@ def main():
     json.dump(out, open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
     sem_i = [e['p'] for e in itens if not e['i']]
     sem_d = [e['p'] for e in itens if not e['l']['pt'][1]]
-    print(json.dumps({'itens': len(itens), 'sem_imagem': len(sem_i), 'sem_resumo': len(sem_d)}), file=sys.stderr)
+    if ERROS: print('falhas de leitura (mantido o anterior):', len(ERROS), ERROS[:20], file=sys.stderr)
+    print(json.dumps({'itens': len(itens), 'erros': len(ERROS), 'sem_imagem': len(sem_i), 'sem_resumo': len(sem_d)}), file=sys.stderr)
     json.dump({'sem_imagem': sem_i, 'sem_resumo': sem_d,
                'seo_sem_og_image': sorted(p for p, f in RESERVA.items() if 'i' in f),
                'seo_sem_meta_description': sorted(p for p, f in RESERVA.items() if 'd' in f)}, open(OUT.replace('.json', '-faltas.json'), 'w'), ensure_ascii=False, indent=1)
