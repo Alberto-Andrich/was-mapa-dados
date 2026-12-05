@@ -41,7 +41,7 @@ TIPOS = {'np': ('parque nacional', 'national park', 'parque nacional', 'm', 'm')
  'nr': ('reserva natural', 'nature reserve', 'reserva natural', 'f', 'f'), 'up': ('parque urbano', 'urban park', 'parque urbano', 'm', 'm'),
  'pa': ('área protegida', 'protected area', 'área protegida', 'f', 'm'), 'gr': ('reserva de caça', 'game reserve', 'reserva de caza', 'f', 'f'), 'mr': ('reserva marinha', 'marine reserve', 'reserva marina', 'f', 'f'),
  'ws': ('santuário de vida selvagem', 'wildlife sanctuary', 'santuario de vida silvestre', 'm', 'm'), 'nm': ('monumento natural', 'natural monument', 'monumento natural', 'm', 'm'),
- 'mpa': ('área marinha protegida', 'marine protected area', 'área marina protegida', 'f', 'm'), 'pp': ('parque provincial', 'provincial park', 'parque provincial', 'm', 'm')}
+ 'mpa': ('área marinha protegida', 'marine protected area', 'área marina protegida', 'f', 'm'), 'pp': ('parque provincial', 'provincial park', 'parque provincial', 'm', 'm'), 'fp': ('parque florestal nacional', 'national forest park', 'parque forestal nacional', 'm', 'm'), 'fl': ('parque florestal', 'forest park', 'parque forestal', 'm', 'm'), 'sa': ('área cênica', 'scenic area', 'área escénica', 'f', 'm'), 'gp': ('geoparque nacional', 'national geopark', 'geoparque nacional', 'm', 'm'), 'mpk': ('parque marinho', 'marine park', 'parque marino', 'm', 'm')}
 TIPOQ = TIPOQX
 SN = SNX
 PAIS = {'EG': ('no Egito', 'in Egypt', 'en Egipto', 'en Égypte'), 'ZA': ('na África do Sul', 'in South Africa', 'en Sudáfrica', 'en Afrique du Sud'),
@@ -67,8 +67,8 @@ PAIS = {'EG': ('no Egito', 'in Egypt', 'en Egipto', 'en Égypte'), 'ZA': ('na Á
 def junta(xs, e):
     return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + f' {e} ' + xs[-1]
 # Artigo pelo 1º substantivo do nome (05/12): "O Parque de Tokai" mesmo quando o tipo é feminino.
-ARTPT = {'Parque': 'O ', 'Santuário': 'O ', 'Domínio': 'O ', 'Grande': 'O ', 'Monte': 'O ', 'Reserva': 'A ', 'Área': 'A ', 'Fazenda': 'A ', 'Floresta': 'A '}
-ARTES = {'Parque': 'El ', 'Santuario': 'El ', 'Gran': 'El ', 'Monte': 'El ', 'Área': 'El ', 'Reserva': 'La ', 'Granja': 'La ', 'Floresta': 'La '}
+ARTPT = {'Parque': 'O ', 'Santuário': 'O ', 'Domínio': 'O ', 'Grande': 'O ', 'Monte': 'O ', 'Reserva': 'A ', 'Área': 'A ', 'Fazenda': 'A ', 'Floresta': 'A ', 'Vale': 'O ', 'Sítio': 'O ', 'Mar': 'O ', 'Galeria': 'A ', 'Geoparque': 'O ', 'Montanha': 'A ', 'Cânion': 'O '}
+ARTES = {'Parque': 'El ', 'Santuario': 'El ', 'Gran': 'El ', 'Monte': 'El ', 'Área': 'El ', 'Reserva': 'La ', 'Granja': 'La ', 'Floresta': 'La ', 'Valle': 'El ', 'Sitio': 'El ', 'Mar': 'El ', 'Galería': 'La ', 'Geoparque': 'El ', 'Montaña': 'La ', 'Cañón': 'El ', 'Bosque': 'El '}
 def apresentacao(q, pt, en, es, d, ests):
     km, ano, iu = d.get('km'), (d.get('cr') or '')[:4] or None, d.get('iucn')
     tp = TIPOS[TIPOQ.get(q, 'np')]; sn = SN.get(q, (None,) * 3)
