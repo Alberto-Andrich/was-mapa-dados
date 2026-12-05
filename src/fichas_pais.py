@@ -41,7 +41,7 @@ TIPOS = {'np': ('parque nacional', 'national park', 'parque nacional', 'm', 'm')
  'nr': ('reserva natural', 'nature reserve', 'reserva natural', 'f', 'f'), 'up': ('parque urbano', 'urban park', 'parque urbano', 'm', 'm'),
  'pa': ('área protegida', 'protected area', 'área protegida', 'f', 'm'), 'gr': ('reserva de caça', 'game reserve', 'reserva de caza', 'f', 'f'), 'mr': ('reserva marinha', 'marine reserve', 'reserva marina', 'f', 'f'),
  'ws': ('santuário de vida selvagem', 'wildlife sanctuary', 'santuario de vida silvestre', 'm', 'm'), 'nm': ('monumento natural', 'natural monument', 'monumento natural', 'm', 'm'),
- 'mpa': ('área marinha protegida', 'marine protected area', 'área marina protegida', 'f', 'm'), 'pp': ('parque provincial', 'provincial park', 'parque provincial', 'm', 'm'), 'fp': ('parque florestal nacional', 'national forest park', 'parque forestal nacional', 'm', 'm'), 'fl': ('parque florestal', 'forest park', 'parque forestal', 'm', 'm'), 'sa': ('área cênica', 'scenic area', 'área escénica', 'f', 'm'), 'gp': ('geoparque nacional', 'national geopark', 'geoparque nacional', 'm', 'm'), 'nup': ('parque urbano nacional', 'national urban park', 'parque urbano nacional', 'm', 'm'), 'xnp': ('antigo parque nacional', 'former national park', 'antiguo parque nacional', 'm', 'm'), 'mpk': ('parque marinho', 'marine park', 'parque marino', 'm', 'm')}
+ 'mpa': ('área marinha protegida', 'marine protected area', 'área marina protegida', 'f', 'm'), 'pp': ('parque provincial', 'provincial park', 'parque provincial', 'm', 'm'), 'fp': ('parque florestal nacional', 'national forest park', 'parque forestal nacional', 'm', 'm'), 'fl': ('parque florestal', 'forest park', 'parque forestal', 'm', 'm'), 'sa': ('área cênica', 'scenic area', 'área escénica', 'f', 'm'), 'gp': ('geoparque nacional', 'national geopark', 'geoparque nacional', 'm', 'm'), 'wa': ('área selvagem', 'wilderness area', 'área silvestre', 'f', 'f'), 'nup': ('parque urbano nacional', 'national urban park', 'parque urbano nacional', 'm', 'm'), 'xnp': ('antigo parque nacional', 'former national park', 'antiguo parque nacional', 'm', 'm'), 'mpk': ('parque marinho', 'marine park', 'parque marino', 'm', 'm')}
 TIPOQ = TIPOQX
 SN = SNX
 PAIS = {'EG': ('no Egito', 'in Egypt', 'en Egipto', 'en Égypte'), 'ZA': ('na África do Sul', 'in South Africa', 'en Sudáfrica', 'en Afrique du Sud'),
@@ -92,8 +92,8 @@ def apresentacao(q, pt, en, es, d, ests):
     o['en'] = ' '.join(s)
     w = es.split()[0]
     ses = sn[2] or ((ARTES.get(w) or ('El ' if tp[4] == 'm' else 'La ')) + es)
-    prot = 'protegido' if ses.startswith('El ') else 'protegida'
-    s = [f'{ses} es {"un" if tp[4] == "m" else "una"} {tp[2]} {g[2]}.']
+    prot = 'protegido' if ses.startswith('El ') and w != 'Área' else 'protegida'
+    s = [f'{ses} es {"un" if tp[4] == "m" or tp[2].startswith("área") else "una"} {tp[2]} {g[2]}.']
     if km and ano: s.append(f'Tiene {tam(km, "es")} y está {prot} desde {ano}.')
     elif km: s.append(f'Tiene {tam(km, "es")}.')
     elif ano: s.append(f'Está {prot} desde {ano}.')
