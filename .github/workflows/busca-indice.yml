@@ -1,0 +1,39 @@
+# Índice da busca do site WAS (/search). Roda todo dia e pode ser disparado à mão
+# (aba Actions > "Índice da busca" > Run workflow) logo depois de publicar uma página nova.
+name: Índice da busca
+on:
+  schedule:
+    - cron: '17 8 * * *'   # 05:17 em Brasília
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: busca-indice
+jobs:
+  indice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gerar índice
+        run: |
+          python3 ferramentas/busca/gerar_indice.py /tmp/novo.json --antigo v1/busca/indice.json
+          python3 - <<'PY'
+          import json, sys
+          n = json.load(open('/tmp/novo.json')); a = json.load(open('v1/busca/indice.json'))
+          # trava de segurança: não publica índice que encolheu demais (site fora do ar, erro de rede)
+          if n['n'] < 0.9 * a['n']:
+              sys.exit(f"índice novo com {n['n']} páginas contra {a['n']} do atual: não publicado")
+          if n['itens'] == a['itens'] and n['fora'] == a['fora']:
+              print('conteúdo igual, nada a publicar'); sys.exit(0)
+          import shutil
+          shutil.copy('/tmp/novo.json', 'v1/busca/indice.json')
+          shutil.copy('/tmp/novo-faltas.json', 'v1/busca/faltas.json')
+          PY
+      - name: Publicar se mudou
+        run: |
+          git config user.name "WAS busca"
+          git config user.email "actions@users.noreply.github.com"
+          git add v1/busca
+          if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
+          git commit -m "Busca: índice atualizado $(date -u +%F)"
+          git push

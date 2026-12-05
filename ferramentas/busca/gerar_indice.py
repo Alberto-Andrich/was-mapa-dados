@@ -1,0 +1,112 @@
+#!/usr/bin/env python3
+"""Gera o índice da busca do site WAS (/search) lendo o espelho publicado.
+Uso: python3 gerar_indice.py [saida.json] [--base https://was-mirror.webflow.io] [--antigo indice_antigo.json]
+Formato (lido por wasbusca): {v,gerado,n,itens:[{p,s,l:{pt:[titulo,descricao,h1,kicker],en,es,fr|0},i}],fora:[...]}
+"""
+import sys, re, json, html, time, datetime, urllib.request, concurrent.futures as cf, subprocess
+
+args = sys.argv[1:]
+def opt(k, d):
+    if k in args:
+        i = args.index(k); v = args[i+1]; del args[i:i+2]; return v
+    return d
+BASE = opt('--base', 'https://was-mirror.webflow.io').rstrip('/')
+ANT = opt('--antigo', '')
+OUT = args[0] if args else 'indice.json'
+EXCL = re.compile(r'^/(checkout|order-confirmation|paypal-checkout|search|folha-de-fotos-uso-interno|membros|dados-lugares|product)(/|$)')
+
+def get(url, tries=4):
+    for k in range(tries):
+        try:
+            r = subprocess.run(['curl', '-s', '-L', '--max-time', '40', '-w', '\n%{http_code}', url], capture_output=True, timeout=60)
+            body, _, code = r.stdout.decode('utf-8', 'replace').rpartition('\n')
+            if code == '200': return body
+            if code in ('404', '410'): return None
+        except Exception: pass
+        time.sleep(1.5 * (k + 1))
+    return None
+
+def txt(s):
+    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s or ''))).strip()
+
+def meta(s, nome, prop=False):
+    a = 'property' if prop else 'name'
+    for pat in (r'<meta[^>]*content="([^"]*)"[^>]*%s="%s"' % (a, nome), r'<meta[^>]*%s="%s"[^>]*content="([^"]*)"' % (a, nome)):
+        m = re.search(pat, s)
+        if m: return html.unescape(m.group(1)).strip()
+    return ''
+
+def ler(path, lg):
+    url = BASE + ('' if lg == 'pt' else '/' + lg) + (path if path != '/' else ('/' if lg == 'pt' else ''))
+    s = get(url)
+    if s is None: return None
+    if re.search(r'<meta[^>]*name="robots"[^>]*noindex', s) or re.search(r'content="noindex', s): return 'noindex'
+    t = re.search(r'<title>(.*?)</title>', s, re.S)
+    t = txt(t.group(1)) if t else ''
+    t = re.sub(r'\s*\|\s*WAS\s*$', '', t)
+    h1 = re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S)
+    k = re.search(r'class=["\']dw-kicker["\'][^>]*>(.*?)</div>', s, re.S)
+    d = meta(s, 'description'); i = meta(s, 'og:image', True); fb = []
+    body = s[s.find('<body'):]
+    h = body.find('<h1')  # 1º tenta depois do título (pula menu, bandeiras e logo); se não achar, a página toda
+    partes = [body[h:], body] if h > 0 else [body]
+    if not d:  # reserva: 1º parágrafo de texto do corpo
+        for corpo in partes:
+            for m in re.finditer(r'<p[^>]*>(.*?)</p>', corpo, re.S):
+                x = txt(m.group(1))
+                if len(x) >= 60 and 'cookie' not in x.lower():
+                    d = x if len(x) <= 180 else x[:177].rsplit(' ', 1)[0] + '…'; fb.append('d'); break
+            if d: break
+    if not i:  # reserva: 1ª foto do conteúdo (sem logo/ícone/bandeira/svg)
+        for corpo in partes:
+            for m in re.finditer(r'<img[^>]*src="(https://[^"]*website-files\.com/[^"]+)"', corpo):
+                u = m.group(1)
+                if not re.search(r'\.svg|logo|icon|perereca|favicon|flag|bandeira', u, re.I): i = u; fb.append('i'); break
+            if i: break
+    return {'r': [t, d, txt(h1.group(1)) if h1 else '', txt(k.group(1)) if k else ''], 'i': i, 'fb': fb}
+
+ANTI, RESERVA = {}, {}
+def main():
+    sm = get(BASE + '/sitemap.xml') or ''
+    paths = set()
+    for u in re.findall(r'<loc>([^<]+)</loc>', sm):
+        p = re.sub(r'^https?://[^/]+', '', u).rstrip('/') or '/'
+        if re.match(r'^/(en|es|fr)(/|$)', p): continue
+        paths.add(p)
+    fora = set()
+    if ANT:
+        a = json.load(open(ANT))
+        fora = set(a.get('fora', []))
+        ANTI.update({e['p']: e.get('i') or '' for e in a.get('itens', [])})
+        paths |= {e['p'] for e in a.get('itens', [])}
+    paths = sorted(p for p in paths if not EXCL.match(p) and p not in fora)
+    print('páginas:', len(paths), file=sys.stderr)
+    itens, novos_fora = [], []
+    def um(p):
+        pt = ler(p, 'pt')
+        if pt is None: return p, None
+        if pt == 'noindex': return p, 'noindex'
+        l = {'pt': pt['r']}
+        for lg in ('en', 'es', 'fr'):
+            x = ler(p, lg)
+            l[lg] = x['r'] if isinstance(x, dict) else 0
+        i = pt['i'] or ANTI.get(p, '')
+        if not pt['i'] and i: pt['fb'].append('i')
+        if pt['fb']: RESERVA[p] = pt['fb']
+        return p, {'p': p, 's': p.strip('/').split('/')[0] if p != '/' else '', 'l': l, 'i': i}
+    with cf.ThreadPoolExecutor(12) as ex:
+        for n, (p, r) in enumerate(ex.map(um, paths), 1):
+            if r == 'noindex': novos_fora.append(p)
+            elif r: itens.append(r)
+            if n % 100 == 0: print(n, file=sys.stderr)
+    itens.sort(key=lambda e: e['p'])
+    out = {'v': 1, 'gerado': datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%dT%H:%M:%S.000Z'), 'n': len(itens),
+           'itens': itens, 'fora': sorted(fora | set(novos_fora))}
+    json.dump(out, open(OUT, 'w'), ensure_ascii=False, separators=(',', ':'))
+    sem_i = [e['p'] for e in itens if not e['i']]
+    sem_d = [e['p'] for e in itens if not e['l']['pt'][1]]
+    print(json.dumps({'itens': len(itens), 'sem_imagem': len(sem_i), 'sem_resumo': len(sem_d)}), file=sys.stderr)
+    json.dump({'sem_imagem': sem_i, 'sem_resumo': sem_d,
+               'seo_sem_og_image': sorted(p for p, f in RESERVA.items() if 'i' in f),
+               'seo_sem_meta_description': sorted(p for p, f in RESERVA.items() if 'd' in f)}, open(OUT.replace('.json', '-faltas.json'), 'w'), ensure_ascii=False, indent=1)
+main()
