@@ -40,7 +40,8 @@ TIPOS = {'np': ('parque nacional', 'national park', 'parque nacional', 'm', 'm')
  'mnp': ('parque nacional marinho', 'marine national park', 'parque nacional marino', 'm', 'm'), 'hs': ('sítio histórico', 'historical site', 'sitio histórico', 'm', 'm'),
  'nr': ('reserva natural', 'nature reserve', 'reserva natural', 'f', 'f'), 'up': ('parque urbano', 'urban park', 'parque urbano', 'm', 'm'),
  'pa': ('área protegida', 'protected area', 'área protegida', 'f', 'm'), 'gr': ('reserva de caça', 'game reserve', 'reserva de caza', 'f', 'f'), 'mr': ('reserva marinha', 'marine reserve', 'reserva marina', 'f', 'f'),
- 'ws': ('santuário de vida selvagem', 'wildlife sanctuary', 'santuario de vida silvestre', 'm', 'm'), 'nm': ('monumento natural', 'natural monument', 'monumento natural', 'm', 'm')}
+ 'ws': ('santuário de vida selvagem', 'wildlife sanctuary', 'santuario de vida silvestre', 'm', 'm'), 'nm': ('monumento natural', 'natural monument', 'monumento natural', 'm', 'm'),
+ 'mpa': ('área marinha protegida', 'marine protected area', 'área marina protegida', 'f', 'm'), 'pp': ('parque provincial', 'provincial park', 'parque provincial', 'm', 'm')}
 TIPOQ = TIPOQX
 SN = SNX
 PAIS = {'EG': ('no Egito', 'in Egypt', 'en Egipto', 'en Égypte'), 'ZA': ('na África do Sul', 'in South Africa', 'en Sudáfrica', 'en Afrique du Sud'),
@@ -65,12 +66,16 @@ PAIS = {'EG': ('no Egito', 'in Egypt', 'en Egipto', 'en Égypte'), 'ZA': ('na Á
  'GB': ('no Reino Unido', 'in the United Kingdom', 'en el Reino Unido', 'au Royaume-Uni')}
 def junta(xs, e):
     return xs[0] if len(xs) == 1 else ', '.join(xs[:-1]) + f' {e} ' + xs[-1]
+# Artigo pelo 1º substantivo do nome (05/12): "O Parque de Tokai" mesmo quando o tipo é feminino.
+ARTPT = {'Parque': 'O ', 'Santuário': 'O ', 'Domínio': 'O ', 'Grande': 'O ', 'Monte': 'O ', 'Reserva': 'A ', 'Área': 'A ', 'Fazenda': 'A ', 'Floresta': 'A '}
+ARTES = {'Parque': 'El ', 'Santuario': 'El ', 'Gran': 'El ', 'Monte': 'El ', 'Área': 'El ', 'Reserva': 'La ', 'Granja': 'La ', 'Floresta': 'La '}
 def apresentacao(q, pt, en, es, d, ests):
     km, ano, iu = d.get('km'), (d.get('cr') or '')[:4] or None, d.get('iucn')
     tp = TIPOS[TIPOQ.get(q, 'np')]; sn = SN.get(q, (None,) * 3)
     g = ests if isinstance(ests, tuple) else PAIS[PP]
     o = {}
-    spt = sn[0] or (('O ' if tp[3] == 'm' else 'A ') + pt)
+    w = pt.split()[0]
+    spt = sn[0] or ((ARTPT.get(w) or ('O ' if tp[3] == 'm' else 'A ')) + pt)
     prot = 'protegido' if spt.startswith('O ') else 'protegida'
     s = [f'{spt} é {"um" if tp[3] == "m" else "uma"} {tp[0]} {g[0]}.']
     if km and ano: s.append(f'Tem {tam(km, "pt")} e está {prot} desde {ano}.')
@@ -85,7 +90,8 @@ def apresentacao(q, pt, en, es, d, ests):
     elif ano: s.append(f'It has been protected since {ano}.')
     if iu in IUCNF: s.append(IUCNF[iu][1])
     o['en'] = ' '.join(s)
-    ses = sn[2] or (('El ' if tp[4] == 'm' else 'La ') + es)
+    w = es.split()[0]
+    ses = sn[2] or ((ARTES.get(w) or ('El ' if tp[4] == 'm' else 'La ')) + es)
     prot = 'protegido' if ses.startswith('El ') else 'protegida'
     s = [f'{ses} es {"un" if tp[4] == "m" else "una"} {tp[2]} {g[2]}.']
     if km and ano: s.append(f'Tiene {tam(km, "es")} y está {prot} desde {ano}.')
