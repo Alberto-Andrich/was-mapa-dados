@@ -78,7 +78,7 @@ def apresentacao(q, pt, en, es, d, ests):
     if iu in IUCNF: s.append(IUCNF[iu][2])
     o['es'] = ' '.join(s)
     return o
-def autor(a): return re.sub(r'https?://\S+', '', a or '').strip(' ,;-·')[:70]
+def autor(a): return re.sub(r'\s*\d{1,2}:\d{2}, \d{1,2} \w+ \d{4} \(UTC\)', '', re.sub(r'https?://\S+', '', a or '')).strip(' ,;-·')[:70]
 def lic(l): return (l or '').replace('Public domain', 'Domínio público')
 out = {}; idx = []
 for q, x in A.items():
