@@ -1,0 +1,15 @@
+/* WAS cards de livros no celular 1.0.0 (06/12/2026, pedido do Alberto): capa à esquerda; título, idiomas e crédito ao lado; texto e "Sobre o livro" embaixo. Só abaixo de 768 px. */
+@media (max-width:767px){
+[data-bib-lista] .dw-card,.bc-r .dw-card{padding:18px}
+[data-bib-lista] .dw-card-link,.bc-r .dw-card-link{display:grid!important;grid-template-columns:112px minmax(0,1fr);grid-template-rows:auto auto auto 1fr auto auto;grid-template-areas:"m t" "m h" "m i" "m c" "p p" "s s";column-gap:16px;align-items:start}
+[data-bib-lista] .dw-card-link>.was-mos,.bc-r .dw-card-link>.was-mos,[data-bib-lista] .dw-card-link>.dw-card-img,.bc-r .dw-card-link>.dw-card-img,[data-bib-lista] .dw-card-link.bib-sem-foto::before,.bc-r .dw-card-link.bib-sem-foto::before{grid-area:m;width:112px!important;max-width:none;aspect-ratio:2/3!important;height:auto;margin:0!important;display:block;grid-template-columns:1fr!important;grid-template-rows:1fr!important;object-fit:cover}
+.dw-card .was-mos img:not(:first-child){display:none!important}
+.dw-card .was-mos img:first-child{grid-row:auto!important}
+.dw-card .was-mos.cv img:first-child{padding:0!important;object-fit:cover!important}
+.dw-card-link>[data-bib=meta]{grid-area:t;font-size:13px;line-height:1.35}
+.dw-card-link>.dw-card-h{grid-area:h;font-size:17px!important;line-height:1.25!important;margin:4px 0 8px!important}
+.dw-card-link>[data-bib=selo]{grid-area:i;margin:0 0 8px!important}
+.dw-card-link>[data-bib=cred]{grid-area:c;margin:0!important;font-size:11px!important;line-height:1.35!important}
+.dw-card-link>.dw-card-p{grid-area:p;margin-top:14px!important}
+.dw-card-link>.dw-card-more{grid-area:s;padding-top:12px!important;margin-top:0!important}
+}
