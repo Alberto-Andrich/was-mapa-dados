@@ -36,4 +36,5 @@ jobs:
           git add v1/busca
           if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
           git commit -m "Busca: índice atualizado $(date -u +%F)"
-          git push
+          # outras conversas fazem push durante os ~17 min do gerador: integra antes de publicar
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done; exit 1
