@@ -1,0 +1,32 @@
+/* WAS livros 1.2.0 (06/12/2026, pedidos do Alberto): só a capa (sem as 2 fotos extras) em todos os tamanhos, nos cards e na página do livro; crédito só da imagem mostrada; card do celular com capa ao lado; botão de compartilhar em cada card e na página do livro. */
+.dw-card .was-mos{grid-template-columns:1fr!important;grid-template-rows:1fr!important}
+.dw-card .was-mos img:not(:first-child){display:none!important}
+.dw-card .was-mos img:first-child{grid-row:auto!important}
+.was-crf{display:none!important}
+.lv-mosaico{display:block!important;grid-template-columns:none!important;background:none!important}
+.lv-mosaico .lv-fotos{display:none!important}
+.lv-mosaico .lv-capa{width:min(420px,72vw);margin:0 auto;padding:0!important;background:none!important}
+.lv-mosaico .lv-capa img{width:100%!important;height:auto!important;max-height:none!important;object-fit:contain;display:block;box-shadow:0 18px 44px rgba(0,0,0,.55)}
+.lv-cred{text-align:center}
+.wl-shb{display:flex;justify-content:center;margin:6px 0 26px}
+.wl-shb button{display:inline-flex;align-items:center;gap:9px;min-height:44px;padding:0 20px;border:1px solid rgba(255,255,255,.35);border-radius:4px;background:rgba(255,255,255,.04);color:#fff;font:600 15px Montserrat,sans-serif;cursor:pointer;-webkit-user-select:none;user-select:none}
+.wl-shb button:hover,.wl-shb button:focus-visible{background:#b90000;border-color:#b90000}
+.wl-shb svg,.wl-sh svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.wl-sh{position:absolute;bottom:16px;right:14px;z-index:3;width:40px;height:40px;display:flex;align-items:center;justify-content:center;padding:0;border:0;background:none;color:#c9d1d9;cursor:pointer;-webkit-user-select:none;user-select:none}
+.wl-sh:hover,.wl-sh:focus-visible,.wl-sh[aria-expanded=true]{color:#ff4d4d}
+.wl-m{position:absolute;z-index:9999;width:230px;background:#11161d;border:1px solid rgba(255,255,255,.18);box-shadow:0 12px 32px rgba(0,0,0,.55);padding:6px;font-family:Lato,sans-serif}
+.wl-m a,.wl-m button{display:block;width:100%;box-sizing:border-box;padding:10px 12px;color:#fff!important;background:none;border:0;font:inherit;font-size:14px;text-align:left;text-decoration:none!important;cursor:pointer}
+.wl-m a:hover,.wl-m button:hover{background:rgba(255,255,255,.09)}
+@media (max-width:767px){
+.dw-card .was-sh{opacity:1!important;visibility:visible!important}
+[data-bib-lista] .dw-card,.bc-r .dw-card{padding:18px}
+[data-bib-lista] .dw-card-link,.bc-r .dw-card-link{display:grid!important;grid-template-columns:112px minmax(0,1fr);grid-template-rows:auto auto auto 1fr auto auto;grid-template-areas:"m t" "m h" "m i" "m c" "p p" "s s";column-gap:16px;align-items:start}
+[data-bib-lista] .dw-card-link>.was-mos,.bc-r .dw-card-link>.was-mos,[data-bib-lista] .dw-card-link>.dw-card-img,.bc-r .dw-card-link>.dw-card-img,[data-bib-lista] .dw-card-link.bib-sem-foto::before,.bc-r .dw-card-link.bib-sem-foto::before{grid-area:m;width:112px!important;max-width:none;aspect-ratio:2/3!important;height:auto;margin:0!important;display:block;object-fit:cover}
+.dw-card .was-mos.cv img:first-child{padding:0!important;object-fit:cover!important}
+.dw-card-link>[data-bib=meta]{grid-area:t;font-size:13px;line-height:1.35}
+.dw-card-link>.dw-card-h{grid-area:h;font-size:17px!important;line-height:1.25!important;margin:4px 0 8px!important}
+.dw-card-link>[data-bib=selo]{grid-area:i;margin:0 0 8px!important}
+.dw-card-link>[data-bib=cred],.dw-card-link>.was-mos-cred{grid-area:c;margin:0!important;font-size:11px!important;line-height:1.35!important}
+.dw-card-link>.dw-card-p{grid-area:p;margin-top:14px!important}
+.dw-card-link>.dw-card-more{grid-area:s;padding-top:12px!important;margin-top:0!important;padding-right:48px}
+}
