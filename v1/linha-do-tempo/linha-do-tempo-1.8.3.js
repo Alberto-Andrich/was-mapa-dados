@@ -374,7 +374,7 @@ function fotoDe(it,d){if(!d||!d.img)return null;var cr='';
   return {ia:d.il==2,img:d.img,big:/[?&]width=\d+/.test(d.img)?d.img.replace(/([?&]width=)\d+/,'$11600'):d.img,alt:(Array.isArray(d.alt)?d.alt[L]:d.alt)||rot(it),cr:cr}}
 function paras(s,c){return String(s).split(/\n\s*\n/).map(function(p){return '<p class="'+c+'">'+esc(p.trim())+'</p>'}).join('')}
 function cnt(i,n){var a=nf(i,0),b=nf(n,0);if(L==3){a=String(a).replace(/[\s\u202f]/g,'\u00a0');b=String(b).replace(/[\s\u202f]/g,'\u00a0')}return a+[' de ',' of ',' de ',' sur '][L]+b}
-var TC=null,TCT=['Linha do tempo da aventura e das grandes explorações e descobertas','The timeline of adventure and of the great explorations and discoveries','Línea del tiempo de la aventura y de las grandes exploraciones y descubrimientos','La frise chronologique de l’aventure et des grandes explorations et découvertes'];
+var TC=null,TCT=['Linha do tempo da aventura e das descobertas','Timeline of adventure and discovery','Línea del tiempo de la aventura y los descubrimientos','Chronologie de l’aventure et des découvertes'];
 function abreTC(ini){
   if(!D)return;if(!DET){carregaDet().then(function(){if(DET)abreTC(ini)});return}
   var LS=D.filter(function(i){return FILT[i.th]});if(!LS.length)return;
