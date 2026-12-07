@@ -1,0 +1,30 @@
+# Fotos leves (WebP 480/960) do Recordes e extremos. Roda sozinho quando o gerador
+# ou os dados do Recordes mudam no main; só cria as fotos que faltam.
+name: Fotos leves
+on:
+  push:
+    branches: [main, fotos-leves]
+    paths:
+      - 'ferramentas/fotos-leves/**'
+      - 'v1/recordes/recordes-dados.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: fotos-leves
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - name: Gerar
+        run: python3 ferramentas/fotos-leves/gerar.py v1/recordes/recordes-dados.json v1/recordes/img
+      - name: Publicar se mudou
+        run: |
+          git config user.name "WAS fotos leves"
+          git config user.email "actions@users.noreply.github.com"
+          git add v1/recordes/img
+          if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
+          git commit -m "Fotos leves: Recordes $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done; exit 1
