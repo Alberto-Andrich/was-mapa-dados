@@ -23,13 +23,13 @@ def chave(f):
     base = re.sub(r'[^A-Za-z0-9_-]', '_', re.sub(r'\.[A-Za-z0-9]+$', '', n))[:60]
     return base + '-' + djb2(n)
 
-def pega(url, tent=5):
+def pega(url, tent=4):
     for i in range(tent):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=60) as r:
                 return r.read()
         except Exception as e:
-            print('  tentativa', i + 1, e); time.sleep(5 * (i + 1))
+            print('  tentativa', i + 1, e); time.sleep(20 * (i + 1) if '429' in str(e) else 5)
     raise RuntimeError('falhou: ' + url)
 
 def thumb_url(f, w=1280):
@@ -37,7 +37,7 @@ def thumb_url(f, w=1280):
                                 'iiprop': 'url', 'iiurlwidth': w, 'format': 'json'})
     d = json.loads(pega('https://commons.wikimedia.org/w/api.php?' + q))
     ii = next(iter(d['query']['pages'].values()))['imageinfo'][0]
-    return ii.get('thumburl') or ii['url']
+    return (ii.get('thumburl') or ii['url']).split('?')[0]
 
 def main(lista, saida, limite_min=80):
     os.makedirs(saida, exist_ok=True)
@@ -57,7 +57,7 @@ def main(lista, saida, limite_min=80):
             print(k, im.size)
         except Exception as e:
             erros += 1; print('ERRO', f, e)
-        time.sleep(0.5)
+        time.sleep(1.5)
     prontas = sorted({n[:-9] for n in os.listdir(saida) if n.endswith('-960.webp')})
     json.dump(prontas, open(os.path.join(saida, 'indice.json'), 'w'), separators=(',', ':'))
     print('prontas:', len(prontas), 'erros:', erros)
