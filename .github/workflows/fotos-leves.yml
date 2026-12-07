@@ -3,7 +3,7 @@
 name: Fotos leves
 on:
   push:
-    branches: [main, fotos-leves]
+    branches: [main]
     paths:
       - 'ferramentas/fotos-leves/**'
       - '.github/workflows/fotos-leves.yml'
@@ -15,18 +15,19 @@ concurrency: fotos-leves
 jobs:
   fotos:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 110
     steps:
       - uses: actions/checkout@v4
       - run: pip install pillow
       - name: Gerar
         run: |
           python3 -u ferramentas/fotos-leves/gerar.py v1/recordes/recordes-dados.json v1/recordes/img 2>&1 | tee ferramentas/fotos-leves/ultimo-log.txt || true
+          python3 -u ferramentas/fotos-leves/commons.py ferramentas/fotos-leves/commons-lista.txt v1/leves-c 2>&1 | tee ferramentas/fotos-leves/ultimo-log-commons.txt || true
       - name: Publicar se mudou
         run: |
           git config user.name "WAS fotos leves"
           git config user.email "actions@users.noreply.github.com"
-          git add v1/recordes/img ferramentas/fotos-leves/ultimo-log.txt
+          git add v1/recordes/img v1/leves-c ferramentas/fotos-leves/ultimo-log.txt ferramentas/fotos-leves/ultimo-log-commons.txt
           if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
           git commit -m "Fotos leves: Recordes $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep 5; done; exit 1
