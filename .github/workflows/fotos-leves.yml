@@ -6,6 +6,7 @@ on:
     branches: [main, fotos-leves]
     paths:
       - 'ferramentas/fotos-leves/**'
+      - '.github/workflows/fotos-leves.yml'
       - 'v1/recordes/recordes-dados.json'
   workflow_dispatch:
 permissions:
