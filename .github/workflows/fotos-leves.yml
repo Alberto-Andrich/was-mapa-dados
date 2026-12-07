@@ -23,11 +23,12 @@ jobs:
         run: |
           python3 -u ferramentas/fotos-leves/gerar.py v1/recordes/recordes-dados.json v1/recordes/img 2>&1 | tee ferramentas/fotos-leves/ultimo-log.txt || true
           python3 -u ferramentas/fotos-leves/commons.py ferramentas/fotos-leves/commons-lista.txt v1/leves-c 2>&1 | tee ferramentas/fotos-leves/ultimo-log-commons.txt || true
+          ls v1/leves > /tmp/leves.txt; python3 -u ferramentas/fotos-leves/linha.py . v1/leves-c/indice.json /tmp/leves.txt || true
       - name: Publicar se mudou
         run: |
           git config user.name "WAS fotos leves"
           git config user.email "actions@users.noreply.github.com"
-          git add v1/recordes/img v1/leves-c ferramentas/fotos-leves/ultimo-log.txt ferramentas/fotos-leves/ultimo-log-commons.txt
+          git add v1/recordes/img v1/leves-c v1/linha-do-tempo/linha-do-tempo-detalhes.json ferramentas/fotos-leves/ultimo-log.txt ferramentas/fotos-leves/ultimo-log-commons.txt
           if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
           git commit -m "Fotos leves: Recordes $(date -u +%F)"
           for i in 1 2 3; do git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep 5; done; exit 1

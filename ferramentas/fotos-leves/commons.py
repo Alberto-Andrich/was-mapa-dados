@@ -5,6 +5,7 @@ chave(nome): decodifica %XX, espaço->_, tira a extensão, troca o que não for 
 e junta '-' + hash djb2 (hex) do nome normalizado. A MESMA regra está em JS (WASLEVEC) nos scripts."""
 import io, json, os, re, sys, time, urllib.parse, urllib.request
 from PIL import Image
+Image.MAX_IMAGE_PIXELS = None
 UA = 'WAS-fotos-leves/1.0 (github.com/Alberto-Andrich/was-mapa-dados)'
 LARGURAS = (480, 960)
 
@@ -37,7 +38,7 @@ def thumb_url(f, w=1280):
                                 'iiprop': 'url', 'iiurlwidth': w, 'format': 'json'})
     d = json.loads(pega('https://commons.wikimedia.org/w/api.php?' + q))
     ii = next(iter(d['query']['pages'].values()))['imageinfo'][0]
-    return (ii.get('thumburl') or ii['url']).split('?')[0]
+    return (ii.get('thumburl') or ii['url']).split('?')[0], ii['url']
 
 def main(lista, saida, limite_min=80):
     os.makedirs(saida, exist_ok=True)
@@ -49,7 +50,12 @@ def main(lista, saida, limite_min=80):
         alvos = [os.path.join(saida, f'{k}-{w}.webp') for w in LARGURAS]
         if all(os.path.exists(a) for a in alvos): continue
         try:
-            im = Image.open(io.BytesIO(pega(thumb_url(f))))
+            th, orig = thumb_url(f)
+            # 3ª rodada: miniatura gerada sob demanda dá 429 no GitHub; o original (já existe no CDN) quase não é limitado
+            try:
+                im = Image.open(io.BytesIO(pega(orig, 2))); im.load()
+            except Exception as e0:
+                print('  original falhou, tento miniatura:', e0); im = Image.open(io.BytesIO(pega(th)))
             im = im.convert('RGB')
             for w, a in zip(LARGURAS, alvos):
                 x = im if im.width <= w else im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
