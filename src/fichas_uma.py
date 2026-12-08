@@ -11,7 +11,8 @@ L = []
 for f in sorted(glob.glob(f'{TX}/{LOTE}_fonte_*.py')):
     sp = importlib.util.spec_from_file_location('s', f); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); L += m.L
 FOT = {}
-for l in open(f'{R}/fontes/fichas/fotos-commons-{LOTE}.txt', encoding='utf-8'):
+FD = os.environ.get('FICHAS_FOTOS', f'{R}/fontes/fichas')
+for l in open(f'{FD}/fotos-commons-{LOTE}.txt', encoding='utf-8'):
     c = l.rstrip('\n').split('|')
     if len(c) == 4: FOT.setdefault(int(c[0]), []).append([c[1], c[2], c[3].replace('Public domain', 'Domínio público')])
 def nb(s):  # francês: espaço fino inseparável antes de : ; ! ? », depois de «, entre milhar e antes de km²/%/°C
