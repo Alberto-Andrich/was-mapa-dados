@@ -1,16 +1,17 @@
 """Fichas dos países com 1 área no mapa (08/12/2026): um arquivo v1/fichas/<PP>.json por país + chaves no indice.json.
 Textos escritos à mão nos 4 idiomas em textos/uma_fonte_*.py (r, h, ff, at); fotos em fontes/fichas/fotos-commons-uma.txt (q|arquivo|autor|licença).
-Uso: python3 src/fichas_uma.py"""
-import json, os, re, glob, importlib.util
+Uso: python3 src/fichas_uma.py [uma|dois]  (uma = 1 área por país; dois = 2 áreas, textos dois_fonte_*.py e fotos fotos-commons-dois.txt)"""
+import json, os, re, glob, importlib.util, sys
+LOTE = sys.argv[1] if len(sys.argv) > 1 else 'uma'
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TX = os.environ.get('FICHAS_TEXTOS', '/mnt/project-files/mapa-aventura/fichas-areas/textos')
 A = {x[0]: x for x in json.load(open(f'{R}/v1/mapa-areas-protegidas.json'))}
 WP = {65130605: 'fr:Parc_national_de_Fountain_Cavern'}
 L = []
-for f in sorted(glob.glob(f'{TX}/uma_fonte_*.py')):
+for f in sorted(glob.glob(f'{TX}/{LOTE}_fonte_*.py')):
     sp = importlib.util.spec_from_file_location('s', f); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m); L += m.L
 FOT = {}
-for l in open(f'{R}/fontes/fichas/fotos-commons-uma.txt', encoding='utf-8'):
+for l in open(f'{R}/fontes/fichas/fotos-commons-{LOTE}.txt', encoding='utf-8'):
     c = l.rstrip('\n').split('|')
     if len(c) == 4: FOT.setdefault(int(c[0]), []).append([c[1], c[2], c[3].replace('Public domain', 'Domínio público')])
 def nb(s):  # francês: espaço fino inseparável antes de : ; ! ? », depois de «, entre milhar e antes de km²/%/°C
@@ -42,8 +43,9 @@ for x in L:
 ip = f'{R}/v1/fichas/indice.json'; I = json.load(open(ip))
 ja = {q for k, v in I.items() for q in v}
 for k, v in POR.items():
-    assert k not in I, k
-    assert not ja & {int(q) for q in v}, k
+    novos = {int(q) for q in v}
+    assert k not in I or set(I[k]) == novos, k
+    assert not (ja - set(I.get(k, []))) & novos, k
     json.dump(v, open(f'{R}/v1/fichas/{k}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     I[k] = sorted(int(q) for q in v)
 json.dump(dict(sorted(I.items())), open(ip, 'w'), separators=(',', ':'))
