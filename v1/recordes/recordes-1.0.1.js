@@ -1,4 +1,4 @@
-/* Recordes e extremos (WAS), v1.0.0, 28/11/2026. Página /records e faixa da HOME (rodízio).
+/* Recordes e extremos (WAS), v1.0.0, 28/11/2026; 08/12/2026: + francês (FR) no mesmo arquivo 1.0.1 (textos à mão, NBSP). Página /records e faixa da HOME (rodízio).
    Monta tudo dentro de [data-recordes="pagina"] ou [data-recordes="home"].
    Dados: recordes-dados.json na mesma pasta. Fontes do trabalho: /mnt/project-files/recordes/ */
 (function(){
@@ -7,24 +7,24 @@ var SRC=(document.currentScript&&document.currentScript.src)||'';
 if(!/recordes-/.test(SRC)){var ss=document.querySelectorAll('script[src*="recordes-"]');if(ss.length)SRC=ss[ss.length-1].src;}
 var BASE=SRC?SRC.replace(/[^\/]*$/,''):'https://was-mapa-dados.albertoandrich.workers.dev/v1/recordes/';
 var DADOS=[BASE+'recordes-dados.json','https://cdn.jsdelivr.net/gh/Alberto-Andrich/was-mapa-dados@main/v1/recordes/recordes-dados.json'];
-var p=location.pathname,L=/^\/en(\/|$)/.test(p)?1:/^\/es(\/|$)/.test(p)?2:0,PRE=['','/en','/es'][L];
+var p=location.pathname,L=/^\/en(\/|$)/.test(p)?1:/^\/es(\/|$)/.test(p)?2:/^\/fr(\/|$)/.test(p)?3:0,PRE=['','/en','/es','/fr'][L];
 var PAG='/records';
 var T={
-kick:['Recordes e extremos','Records and extremes','Récords y extremos'],
-h2home:['O mais alto, o mais fundo, o mais frio','The highest, the deepest, the coldest','Lo más alto, lo más profundo, lo más frío'],
-leadhome:['Os extremos do planeta e os primeiros a chegar lá, com o lugar, a reportagem ou o explorador de cada recorde.','The planet’s extremes and the first people to reach them, each linked to its place, feature or explorer.','Los extremos del planeta y los primeros en llegar, cada uno con su lugar, reportaje o explorador.'],
-todos:['Ver todos os recordes','See all records','Ver todos los récords'],
-outros:['Outros recordes','More records','Otros récords'],
-tudo:['Todos','All','Todos'],
-sorte:['Um recorde ao acaso','A random record','Un récord al azar'],
-foto:['Foto','Photo','Foto'],
-fonte:['Fonte','Source','Fuente'],
-comp:['Compartilhar','Share','Compartir'],
-copiado:['Link copiado','Link copied','Enlace copiado'],
-rec:[['recorde','recordes'],['record','records'],['récord','récords']],
-erro:['Não foi possível carregar os recordes agora.','The records could not be loaded right now.','No se pudieron cargar los récords ahora.'],
-guia:['Guia','Guide','Guía'],perfil:['Perfil','Profile','Perfil'],rep:['Reportagem','Feature','Reportaje'],expl:['Exploradores','Explorers','Exploradores'],mapa:['Mapa','Map','Mapa'],
-nav:['Categorias de recordes','Record categories','Categorías de récords']
+kick:['Recordes e extremos','Records and extremes','Récords y extremos','Records et extrêmes'],
+h2home:['O mais alto, o mais fundo, o mais frio','The highest, the deepest, the coldest','Lo más alto, lo más profundo, lo más frío','Le plus haut, le plus profond, le plus froid'],
+leadhome:['Os extremos do planeta e os primeiros a chegar lá, com o lugar, a reportagem ou o explorador de cada recorde.','The planet’s extremes and the first people to reach them, each linked to its place, feature or explorer.','Los extremos del planeta y los primeros en llegar, cada uno con su lugar, reportaje o explorador.','Les extrêmes de la planète et les premiers à les atteindre, chacun relié à son lieu, à son reportage ou à son explorateur.'],
+todos:['Ver todos os recordes','See all records','Ver todos los récords','Voir tous les records'],
+outros:['Outros recordes','More records','Otros récords','Autres records'],
+tudo:['Todos','All','Todos','Tous'],
+sorte:['Um recorde ao acaso','A random record','Un récord al azar','Un record au hasard'],
+foto:['Foto','Photo','Foto','Photo'],
+fonte:['Fonte','Source','Fuente','Source'],
+comp:['Compartilhar','Share','Compartir','Partager'],
+copiado:['Link copiado','Link copied','Enlace copiado','Lien copié'],
+rec:[['recorde','recordes'],['record','records'],['récord','récords'],['record','records']],
+erro:['Não foi possível carregar os recordes agora.','The records could not be loaded right now.','No se pudieron cargar los récords ahora.','Impossible de charger les records pour le moment.'],
+guia:['Guia','Guide','Guía','Guide'],perfil:['Perfil','Profile','Perfil','Profil'],rep:['Reportagem','Feature','Reportaje','Reportage'],expl:['Exploradores','Explorers','Exploradores','Explorateurs'],mapa:['Mapa','Map','Mapa','Carte'],
+nav:['Categorias de recordes','Record categories','Categorías de récords','Catégories de records']
 };
 var ICON={
 montanhas:'<path d="M2 20 9 8l4 6 3-4 6 10Z"/>',
@@ -44,7 +44,7 @@ function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return
 function leve(id,w){return BASE+'img/'+id+'-'+w+'.webp'}
 function img(f,w){return 'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(f)+'?width='+w}
 function filePage(f){return 'https://commons.wikimedia.org/wiki/File:'+encodeURIComponent(f)}
-var LIC={'Public domain':['Domínio público','Public domain','Dominio público']};
+var LIC={'Public domain':['Domínio público','Public domain','Dominio público','Domaine public']};
 function lic(c){return LIC[c]?LIC[c][L]:c}
 function tipo(u){return /^\/explorers\//.test(u)?t('perfil'):/^\/destinations\//.test(u)?t('guia'):/mapa-da-aventura/.test(u)?t('mapa'):/grandes-exploradores/.test(u)?t('expl'):t('rep')}
 function href(u){return PRE+u}
