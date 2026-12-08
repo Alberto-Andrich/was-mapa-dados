@@ -8,7 +8,7 @@ if(!/recordes-/.test(SRC)){var ss=document.querySelectorAll('script[src*="record
 var BASE=SRC?SRC.replace(/[^\/]*$/,''):'https://was-mapa-dados.albertoandrich.workers.dev/v1/recordes/';
 var DADOS=[BASE+'recordes-dados.json','https://cdn.jsdelivr.net/gh/Alberto-Andrich/was-mapa-dados@main/v1/recordes/recordes-dados.json'];
 var p=location.pathname,L=/^\/en(\/|$)/.test(p)?1:/^\/es(\/|$)/.test(p)?2:/^\/fr(\/|$)/.test(p)?3:0,PRE=['','/en','/es','/fr'][L];
-var PAG='/records';
+var PAG='/records',SEP=L===3?'\u00a0: ':': ';
 var T={
 kick:['Recordes e extremos','Records and extremes','Récords y extremos','Records et extrêmes'],
 h2home:['O mais alto, o mais fundo, o mais frio','The highest, the deepest, the coldest','Lo más alto, lo más profundo, lo más frío','Le plus haut, le plus profond, le plus froid'],
@@ -122,8 +122,8 @@ function estilo(){if(document.getElementById('rx-css'))return;var s=document.cre
 var SHARE='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></svg>';
 function card(r,cats){
   var i=r.img||{},alt=(i.cap?i.cap[L]:r.n[L]);
-  var cr=t('foto')+': '+(i.cap?esc(i.cap[L])+'. ':'')+(i.a?esc(i.a)+', ':'')+esc(lic(i.lic))+', <a href="'+filePage(i.f)+'" target="_blank" rel="noopener">Wikimedia Commons</a>';
-  var lk=r.l.map(function(x){return '<li>'+tipo(x.u)+': <a href="'+href(x.u)+'">'+esc(x.n[L])+'</a></li>'}).join('');
+  var cr=t('foto')+SEP+(i.cap?esc(i.cap[L])+'. ':'')+(i.a?esc(i.a)+', ':'')+esc(lic(i.lic))+', <a href="'+filePage(i.f)+'" target="_blank" rel="noopener">Wikimedia Commons</a>';
+  var lk=r.l.map(function(x){return '<li>'+tipo(x.u)+SEP+'<a href="'+href(x.u)+'">'+esc(x.n[L])+'</a></li>'}).join('');
   var u0=r.l.length?href(r.l[0].u):'#';
   return '<article class="rx-card" id="rec-'+r.id+'">'
    +'<a class="rx-ph'+(i.r?' r':'')+'" href="'+u0+'" tabindex="-1" aria-hidden="true">'+(i.r?'<span class="bg" style="background-image:url(\''+leve(r.id,480)+'\')"></span>':'')+'<img src="'+leve(r.id,480)+'" srcset="'+leve(r.id,480)+' 480w, '+leve(r.id,960)+' 960w" sizes="(min-width:1200px) 30vw, (min-width:700px) 46vw, 92vw" alt="'+esc(alt)+'" loading="lazy" decoding="async" onerror="this.onerror=null;this.removeAttribute(\'srcset\');this.src=\''+img(i.f,960).replace(/'/g,'%27')+'\'"></a>'
