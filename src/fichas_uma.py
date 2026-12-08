@@ -15,6 +15,7 @@ for l in open(f'{R}/fontes/fichas/fotos-commons-{LOTE}.txt', encoding='utf-8'):
     c = l.rstrip('\n').split('|')
     if len(c) == 4: FOT.setdefault(int(c[0]), []).append([c[1], c[2], c[3].replace('Public domain', 'Domínio público')])
 def nb(s):  # francês: espaço fino inseparável antes de : ; ! ? », depois de «, entre milhar e antes de km²/%/°C
+    if s is None: return s
     s = re.sub(r' ([:;!?»%])', '\u00a0\\1', s); s = s.replace('« ', '«\u00a0')
     s = re.sub(r'(\d) (\d{3})\b', '\\1\u00a0\\2', s); s = re.sub(r'(\d) (km|m\b|°C|hectares|mm)', '\\1\u00a0\\2', s)
     return s
