@@ -9,3 +9,14 @@ Pedido do Alberto (10/12 18:23). Só no espelho: was-mirror.webflow.io/mundo-was
 - Pendente: entrada no menu (rodapé do site, v3.23) e imagem OG.
 ## Como desfazer
 Pôr a página em rascunho (draft) ou apagá-la no Designer; nada mais do site foi mexido.
+
+## 10/12/2026: página movida para Conteúdo › Acervo › Áudios
+
+- Página Webflow 6b1b192103e58b4daa73b3a2 agora fica em /conteudo/audios (e /en, /es, /fr), pasta Conteúdo.
+- Título da página: Áudios (PT), Audio (EN e FR), Audios (ES). O selo virou "Conteúdo · Acervo · Vozes da aventura".
+- Menu do site: v3.23 → v3.24. A única mudança é o item Acervo › Áudios, que antes mostrava "em breve" e agora leva a /conteudo/audios.
+- Publicado só no espelho (was-mirror.webflow.io). O site oficial não foi tocado.
+
+### Como desfazer
+- Menu: colar footer-v3.23-antes.html (nesta pasta) no rodapé de código do site, em Site settings › Custom code › Footer.
+- Página: em Pages, mover a página de volta para a pasta Mundo WAS e trocar o slug e os títulos.
