@@ -21,3 +21,10 @@ git revert b12137a (e o commit deste LEIA) e push no main. O Worker republica em
 - Ficaram fora: 45 pequenas (menos de 640 px), 19 mapas/placas/PNG, 9 sem autor, 6 fotos repetidas em duas áreas, 2 arquivos que não existem mais. Nenhuma NC.
 - Créditos com texto longo foram limpos (só o nome do autor). "Public domain" virou "Domínio público", como no resto do repositório.
 - Como desfazer: git revert do commit "Fichas 0912: fotos do Commons".
+
+## Fotos, 2ª rodada — 10/12/2026 18h (Brasília)
+- Para as 267 fichas sem foto: candidatas da categoria do Commons (P373), da foto principal dos artigos da Wikipédia e da busca por nome no Commons (commons_candidatos_sem_foto.txt).
+- Escolha em fotos_sem_0912.py: só JPEG, 800 px ou mais, sem NC/ND, sem mapa/placa/logo/satélite, autor identificado, foto ainda não usada em outra ficha. Prioridade: categoria > Wikipédia > busca.
+- A busca por nome foi conferida à mão: 13 resultados de outros lugares foram descartados.
+- Resultado: 149 fichas ganharam foto (fotos_escolhidas_2.txt). Ficaram sem foto 118.
+- Como desfazer: git revert do commit "Fichas 0912: fotos, 2ª rodada".
