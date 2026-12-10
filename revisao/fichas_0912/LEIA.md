@@ -26,5 +26,5 @@ git revert b12137a (e o commit deste LEIA) e push no main. O Worker republica em
 - Para as 267 fichas sem foto: candidatas da categoria do Commons (P373), da foto principal dos artigos da Wikipédia e da busca por nome no Commons (commons_candidatos_sem_foto.txt).
 - Escolha em fotos_sem_0912.py: só JPEG, 800 px ou mais, sem NC/ND, sem mapa/placa/logo/satélite, autor identificado, foto ainda não usada em outra ficha. Prioridade: categoria > Wikipédia > busca.
 - A busca por nome foi conferida à mão: 13 resultados de outros lugares foram descartados.
-- Resultado: 149 fichas ganharam foto (fotos_escolhidas_2.txt). Ficaram sem foto 118.
+- Resultado: 145 fichas ganharam foto (fotos_escolhidas_2.txt; 4 saíram por usar a mesma foto que outra área). Ficaram sem foto 122.
 - Como desfazer: git revert do commit "Fichas 0912: fotos, 2ª rodada".
