@@ -1,0 +1,267 @@
+4838578|BZ|Bacalar Chico National Park and Marine Reserve|en:Bacalar_Chico_National_Park_and_Marine_Reserve|
+5101755|BZ|Chiquibul National Park|en:Chiquibul_National_Park|
+7156798|BZ|Payne's Creek National Park|en:Payne's_Creek_National_Park|
+7424622|BZ|Parque Nacional Sarstoon-Temash|pt:Parque_Nacional_Sarstoon-Temash|
+14201448|BZ|Aguas Turbias National Park||
+14202898|BZ|Bacalar Chico National Park||
+14209011|BZ|Five Blues Lake National Park|en:Five_Blues_Lake_National_Park|
+14215140|BZ|Mayflower Bocawina National Park|en:Mayflower_Bocawina_National_Park|
+24260883|BZ|Elijio Panti National Park|en:Elijio_Panti_National_Park|
+84039378|BZ|Peccary Hills National Park||
+917369|PE|Parque Nacional de Huascarán|pt:Parque_Nacional_de_Huascarán|Llanganuco ancash.jpg
+1224917|PE|Parque nacional Otishi|en:Otishi_National_Park|Tres Hermanas Waterfall.jpg
+2812162|PE|Parque Nacional de Alto Purús|pt:Parque_Nacional_de_Alto_Purus|Purús peruano 1.png
+5021388|PE|Calipuy National Reserve|en:Calipuy_National_Reserve|
+5986126|PE|Ichigkat muja – Cordillera del Condor National Park|en:Ichigkat_Muja_–_Cordillera_del_Condor_National_Park|
+117389705|AL|Vjosa Wild River National Park|en:Vjosa_Wild_River_National_Park|Vjosa bei Tepelena 2.jpg
+288545|ET|Parque Nacional de Gambela|pt:Parque_Nacional_de_Gambela|
+15051136|ET|Alatish National Park|en:Alitash_National_Park|
+15252338|ET|Maze National Park|en:Maze_National_Park|
+19373297|ET|Geraille National Park||
+19376740|ET|Kafta Sheraro National Park|en:Kafta_Sheraro_National_Park|
+678046|HN|Parque Nacional Montecristo Trifinio|pt:Parque_Nacional_Montecristo_Trifinio|
+5064854|HN|Parque Nacional Cerro Azul de Copán|pt:Parque_Nacional_Cerro_Azul_de_Copán|
+5035412|HN|Parque Nacional Capiro Calentura|pt:Parque_Nacional_Capiro_Calentura|
+6464048|HN|La Muralla National Park|en:La_Muralla_National_Park|
+6904514|HN|Parque Nacional Montanha Santa Bárbara|pt:Parque_Nacional_Montanha_Santa_Bárbara|
+6904522|HN|Parque Nacional Montaña de Yoro|pt:Parque_Nacional_Montaña_de_Yoro|
+7148751|HN|Parque Nacional Patuca|pt:Parque_Nacional_Patuca|
+7230907|HN|Parque Nacional Port Royal|pt:Parque_Nacional_Port_Royal|
+9055966|HN|Parque Nacional Pico Pijol|pt:Parque_Nacional_Pico_Pijol|
+3364476|TN|Senghar-Jabess National Park||
+918211|CM|Mbam Djerem National Park|en:Mbam_Djerem_National_Park|
+1251334|CM|Douala-Edéa National Park|en:Douala_Edéa_National_Park|Gymnosiphon longistylus Douala-Edea Reserve Cameroon IMG 2163 edit.JPG
+1397016|CM|Faro National Park|en:Faro_National_Park|
+1544357|CM|Nki National Park|en:Nki_National_Park|20160721 OSM-Nki.png
+1573021|CM|Mbéré Valley National Park|en:Mbéré_Valley_National_Park|
+4849511|CM|Bakossi National Park|en:Bakossi_National_Park|
+23681074|CM|Deng Deng National Park|en:Deng_Deng_National_Park|
+26266820|CM|Mpem and Djim National Park|en:Mpem_and_Djim_National_Park|
+932232|MN|Altai Tavan Bogd National Park|en:Altai_Tavan_Bogd_National_Park|Dsc 3527-500x332.jpg
+4334956|MN|Onon-Balj National Park|en:Onon-Balj_National_Park|Onon.jpg
+89626391|MN|Tarvagatai Nuruu National Park|en:Tarvagatai_Nuruu_National_Park|
+97263274|MN|Numrug National Park|en:Numrug_National_Park|
+108810989|BD|Swatch of No Ground Marine Protected Area|en:Swatch_of_No_Ground_Marine_Protected_Area|
+1478367|TZ|Mahale Mountains National Park|en:Mahale_Mountains_National_Park|Mahale.jpg
+1782797|TZ|Rubondo Island National Park|en:Rubondo_Island_National_Park|TANAPA Land Rover Defender.jpg
+4998859|TZ|Burigi Game Reserve|en:Burigi-Chato_National_Park|
+5983627|TZ|Ibanda Game Reserve|en:Ibanda-Kyerwa_National_Park|
+7877571|TZ|Ugalla River National Park|en:Ugalla_River_National_Park|
+15274198|TZ|Saanane Island National Park|en:Saanane_Island_National_Park|
+104873228|TZ|Nyerere National Park|en:Nyerere_National_Park|
+503514|ZM|Lochinvar National Park|en:Lochinvar_National_Park|Lochinvar National Park.png
+503525|ZM|Luambe National Park|en:Luambe_National_Park|
+503530|ZM|Parque Nacional Sioma Ngwezi|en:Sioma_Ngwezi_National_Park|NASA Barotse Floodplain compressed.JPG
+503879|ZM|Lukusuzi National Park|en:Lukusuzi_National_Park|
+649651|ZM|Mweru Wantipa National Park|en:Mweru_Wantipa_National_Park|
+882447|ZM|Blue Lagoon National Park|en:Blue_Lagoon_National_Park|
+1264070|ZM|Lavushi Manda National Park|en:Lavushi_Manda_National_Park|
+1877692|ZM|Lusenga Plain National Park|en:Lusenga_Plain_National_Park|
+1998450|ZM|Parque Nacional de Luanguwa Norte|pt:Parque_Nacional_do_Luangwa_do_Norte|
+1673711|ZM|Isangano National Park|en:Isangano_National_Park|
+2564119|ZM|West Lunga National Park|en:West_Lunga_National_Park|
+22080882|ZM|Parque Nacional de Lusaca|pt:Parque_Nacional_de_Lusaca|
+841058|GT|Cerro El Baúl|en:Cerro_El_Baúl|
+1509537|GT|Takalik Abaj|pt:Takalik_Abaj|ESTRUCTURA 12 MUSEO AL AIRE LIBRE FACHADA OESTE - TAKALIK ABAJ.png
+1968863|GT|Laguna del Tigre National Park|en:Laguna_del_Tigre|
+4420670|GT|Sipacate-Naranjo National Park|en:Sipacate-Naranjo_National_Park|
+5064945|GT|Cerro Miramundo|en:Cerro_Miramundo|
+5192648|GT|Cuevas del Silvino|en:Cuevas_del_Silvino|
+5193246|GT|Cultural Triangle Yaxha-Nakum-Naranjo National Park|en:Cultural_Triangle_Yaxha-Nakum-Naranjo_National_Park|Yaxhatemplo216.jpg
+5352057|GT|El Rosario National Park|en:El_Rosario_National_Park|
+6472849|GT|Laguna El Pino|pt:Laguna_El_Pino|Jacana jacana - cropped illustration.jpg
+6799898|GT|Sierra del Lacandón|en:Sierra_del_Lacandón|
+7335842|GT|Riscos de Momostenango|en:Riscos_de_Momostenango|Riscosmomostenango1920a.jpg
+7414548|GT|San José la Colonia|en:San_José_la_Colonia|
+3375188|KR|Chiaksan National Park|en:Chiaksan_National_Park|Chiaksan.jpg
+609383|PL|Biebrza National Park|en:Biebrza_National_Park|Biebrzanski.png
+1974550|MY|Crocker Range National Park|en:Crocker_Range_National_Park|
+2780219|MY|Turtle Islands National Park|en:Turtle_Islands_National_Park|Turtle Islands National Park.jpg
+4868577|MY|Batang Ai National Park|en:Batang_Ai_National_Park|
+6481482|MY|Lambir Hills National Park|en:Lambir_Hills_National_Park|Rainforest understory in Lambir Hills National Park.jpg
+6663421|MY|Loagan Bunut National Park|en:Loagan_Bunut_National_Park|
+6744949|MY|Maludam National Park|en:Maludam_National_Park|
+7259254|MY|Pulau Tiga National Park|en:Tiga_Island_National_Park|
+7446357|MY|Gunung Ledang National Park||
+7446382|MY|Similajau National Park|en:Similajau_National_Park|
+7447487|MY|Selangor State Park|en:Selangor_State_Park|
+17053782|MY|Miri-Sibuti Coral Reef National Park|en:Miri-Sibuti_Coral_Reef_National_Park|
+5460051|LK|Flood Plains National Park|en:Flood_Plains_National_Park|
+5760601|LK|Hikkaduwa National Park|en:Hikkaduwa_National_Park|Name board, Hikkaduwa National Park.jpg
+5902508|LK|Horagolla National Park|en:Horagolla_National_Park|
+6473508|LK|Lahugala Kitulana National Park|en:Lahugala_Kitulana_National_Park|
+25056724|LK|Madhu Road National Park|en:Madhu_Road_National_Park|
+1431228|CR|Rincón de la Vieja National Park|en:Rincón_de_la_Vieja_National_Park|Guanacaste National Park.jpg
+1587862|CR|Guanacaste National Park|en:Guanacaste_National_Park_(Costa_Rica)|Guanacaste National Park.jpg
+4175950|CR|Juan Castro Blanco National Park|en:Juan_Castro_Blanco_National_Park|
+4502059|CR|Parque Nacional Barbilla|pt:Parque_Nacional_Barbilla|BarbillaNationalPark.jpg
+5280758|CR|Diriá National Park|en:Diriá_National_Park|
+4121671|GR|Axios-Loudias-Aliakmonas Delta National Park|en:Axios_Delta_National_Park|Parc Axios wiki.png
+26001162|GR|Oiti National Park||Oiti03.JPG
+379080|KE|Forte Jesus|pt:Forte_Jesus_de_Mombaça|Fort JesusMombasa.jpg
+1107102|KE|Watamu Marine National Park|en:Watamu_Marine_National_Park|Watamu Marine Park.JPG
+1368818|KE|Parque Nacional do Este de Tsavo|en:Tsavo_East_National_Park|TsavoGate67.jpg
+1380559|KE|Sibiloi National Park|en:Sibiloi_National_Park|
+1602738|KE|Parque Nacional Tsavo West|en:Tsavo_West_National_Park|TsavoDawn.jpg
+3845176|KE|Mount Longonot National Park|en:Mount_Longonot_National_Park|Copy of IMG 1654.jpg
+10589778|KE|Mount Elgons national park||
+19597810|KE|Parque Nacional Malka Mari|pt:Parque_Nacional_Malka_Mari|
+1518527|IR|Parque Nacional de Kavir|pt:Parque_Nacional_de_Kavir|KavirNP Iran L7 aug00sep01.jpg
+5710639|IR|Kantal National Park||
+5711198|IR|Sarigol National Park||
+5727821|IR|Kolah Qazi National Park and Wildlife Refuge||
+5775353|IR|Kiasar National Park||
+5867548|IR|Bamou National Park||
+5905836|IR|Nakhilu Marine National Park||
+5907119|IR|Salook National Park||
+5933828|IR|Paband National Park||
+5940996|IR|Urmia Lake National Park|en:Urmia_Lake_National_Park|
+5952148|IR|Tang-e Sayad National Park||
+31068113|IR|Mouteh National Park and Wildlife Refuge||
+56361064|IR|Karkheh National Park||عبور رود کرخه از میان پارک ملی کرخه.jpg
+56361537|IR|Black Mountain National Park||
+105613070|IR|Zamen Ahoo National Park||
+105929473|IR|Seydva National Park||
+377998|VN|Lo Go–Xa Mat National Park|en:Lò_Gò–Xa_Mát_National_Park|
+1749839|VN|Kon Ka Kinh National Park|en:Kon_Ka_Kinh_National_Park|
+1934378|VN|Chu Mom Ray National Park|en:Chư_Mom_Ray_National_Park|
+2610809|VN|Pu Mat National Park|en:Pù_Mát_National_Park|
+3895703|VN|Bu Gia Map National Park|en:Bù_Gia_Mập_National_Park|
+11697940|VN|Vu Quang National Park|en:Vũ_Quang_National_Park|
+117835609|VN|Tà Đùng National Park|en:Tà_Đùng_National_Park|
+2017195|NL|Saba National Marine Park|en:Saba_National_Marine_Park|3814 aquaimages.jpg
+2310064|NL|Saba Bank|en:Saba_Bank|Saba Bank underwater atoll composite image.png
+3208694|MX|Barranca del Cupatitzio National Park|en:Barranca_del_Cupatitzio_National_Park|Tzararacua.jpg
+1074949|PK|Chitral Gol National Park|en:Chitral_Gol_National_Park|Meadows of Chitral Gol National Park
+3311680|PK|Hazarganji-Chiltan National Park|en:Hazarganji-Chiltan_National_Park|
+4973229|PK|Broghil Valley National Park|en:Broghil_Valley_National_Park|
+6723535|PK|Machiara National Park|en:Machiara_National_Park|
+11697935|PK|Chinji National Park|en:Chinji_National_Park|
+64516800|PK|Parque Nacional Gumot|pt:Parque_Nacional_Gumot|
+64854833|PK|Kala Chitta National Park|en:Kala_Chitta_National_Park|
+64855101|PK|Shandur National Park|en:Shandur_National_Park|
+64855114|PK|Deva Vatala National Park||
+64856562|PK|Murree Kotli Sattian Kahuta National Park|en:Murree-Kotli_Sattian-Kahuta_National_Park|
+64856723|PK|Pir Lasura National Park|en:Pir_Lasura_National_Park|
+64857747|PK|Mahseer National Park||
+64858252|PK|Qurumber National Park||
+64858560|PK|Panjal Mastan National Park||
+29915032|PK|Manglot National Park|en:Manglot_National_Park|
+136472869|PK|Himalaya National Park|en:Himalaya_National_Park|
+105753087|PK|Gurez National Park|en:Gurez_National_Park|
+305169|CO|Parque Nacional Los Katios|pt:Parque_Nacional_Los_Katios|
+339555|CO|Las Hermosas National Natural Park|en:Las_Hermosas_National_Natural_Park|Hermosas JAL.jpg
+1751847|CO|Sumapaz Natural Park||Laguna Chisacá - PNN Sumapaz.jpg
+1817955|CO|Amacayacu National Park|en:Amacayacu_National_Park|Riverguama1.jpg
+2603196|CO|Parque Nacional Chiribiquete|pt:Parque_Nacional_Chiribiquete|Chiribiquete view.jpg
+3364530|CO|Selva de Florencia National Natural Park||
+3364536|CO|La Paya Natural National Park||
+3364539|CO|Macuira National Natural Park||Serrania de Macuira entrance.png
+3364541|CO|Parque Natural Nacional de Paramillo||
+3364545|CO|Yaigojé-Apaporis National Park||
+3364552|CO|Serranía de Los Churumbelos Auka-Wasi National Natural Park|en:Serranía_de_los_Churumbelos|
+6063076|CO|Catatumbo Barí National Natural Park||
+114299816|CO|Sierra de la Macarena National Nature Park||Macarena bergkette.jpg
+109313856|CO|Corales de Profundidad National Natural Park||
+1137542|JP|Parque Nacional Fuji-Hakone-Izu|pt:Parque_Nacional_Fuji-Hakone-Izu|Fujisan from Motohakone.jpg
+11465642|JP|Parque Nacional Yakushima|pt:Parque_Nacional_Yakushima|Bouzuiwa in Yaku Island 001.jpg
+15894675|JP|Kerama Shotō National Park|en:Kerama_Shotō_National_Park|Akajima2.jpg
+27134534|JP|Yanbaru National Park|en:Yambaru_National_Park|Daisekirinzan at Yanbaru National Park Okinawa 2008.png
+770357|PH|Sohoton Natural Bridge National Park||
+806458|PH|Bangan Hill National Park|en:Bangan_Hill_National_Park|
+1035375|PH|Caramoan National Park|en:Caramoan_National_Park|
+1155369|PH|Hundred Islands National Park|en:Hundred_Islands_National_Park|Hundred Island.jpg
+1254575|PH|Tirad Pass National Park||
+1425289|PH|Northern Luzon Heroes Hill National Park|en:Northern_Luzon_Heroes_Hill_National_Park|
+1552610|PH|Guadalupe Mabugnao Mainit Hot Spring National Park|en:Guadalupe_Mabugnao_Mainit_Hot_Spring_National_Park|
+1555450|PH|Fuyot Springs National Park|en:Fuyot_Springs_National_Park|
+1735116|PH|Mount Data National Park||
+1476916|PH|Kalbario-Patapat National Park||
+1790837|PH|Kuapnit Balinsasayao National Park|en:Kuapnit_Balinsasayao_National_Park|
+1800842|PH|Lake Naujan National Park||
+1823063|PH|Libmanan Caves National Park|en:Libmanan_Caves_National_Park|
+1950660|PH|Mount Pulag National Park||Cordillera Central2.jpg
+1950918|PH|Mounts-Palay-Palay-Mataas-Na-Gulod National Park||
+5658836|PH|Sacred Mountain National Park|en:Sacred_Mountain_National_Park|
+6475128|PH|Lake Butig National Park|en:Lake_Butig_National_Park|
+6728325|PH|Mado Hot Spring National Park|en:Mado_Hot_Spring_National_Park|
+7131944|PH|Pantuwaraya Lake National Park|en:Pantuwaraya_Lake_National_Park|
+7379858|PH|Parque Nacional Rungkunan|pt:Parque_Nacional_Rungkunan|
+7404528|PH|Parque Nacional Salikata|pt:Parque_Nacional_Salikata|
+18157528|PH|MacArthur Landing Memorial National Park|en:MacArthur_Landing_Memorial_National_Park|
+56886760|PH|Philippine Rise Marine Resource Reserve||
+1035333|VE|Henri Pittier National Park|en:Henri_Pittier_National_Park|HenriPittierpq.jpg
+1651329|VE|Sierra Nevada National Park|en:Sierra_Nevada_National_Park_(Venezuela)|Bolívar usgs.jpg
+1969065|VE|Tirgua National Park|en:Tirgua_National_Park|Tirgua.jpg
+3364429|VE|Serranía La Neblina National Park|en:Serranía_de_la_Neblina_National_Park|Pico da Neblina.jpg
+4845618|VE|Yacambú National Park|en:Yacambú_National_Park|Yacambu.jpg
+4845690|VE|Tapo-Caparo National Park|en:Tapo-Caparo_National_Park|Tapo Caparo National park Venezuela.png
+4845697|VE|Río Viejo San Camilo National Park|en:Río_Viejo_San_Camilo_National_Park|
+83939793|VE|Yapacana National Park|en:Yapacana_National_Park|Tepuy Yapacana Municipio Atabapo - Amazonas.jpg
+847690|IT|Parque nacional do Grande Paraíso|pt:Parque_nacional_Gran_Paradiso|Nivoletto.jpg
+1027914|IT|Parque Nacional de Gran Sasso e Monti della Laga|pt:Parque_Nacional_de_Gran_Sasso_e_Monti_della_Laga|Gransasso dal cefalone.jpg
+1091068|IT|Asinara National Park|en:Asinara_National_Park|Isola dell'Asinara - vista da Torre del Falcone.JPG
+1325310|IT|Parque Nacional do Appennino Lucano - Val d'Agri - Lagonegrese|pt:Parque_Nacional_do_Appennino_Lucano_-_Val_d'Agri_-_Lagonegrese|Contrafforte nord del Monte Volturino (1.836 m) - Monti della Maddalena (Potenza).PNG
+1787671|IT|Foreste Casentinesi, Monte Falterona, Campigna National Park|en:Foreste_Casentinesi,_Monte_Falterona,_Campigna_National_Park|Skyon mt-hawk.jpg
+3622009|IT|Area marina protetta Isola dell'Asinara||Isola dell'Asinara - vista da Torre del Falcone.JPG
+3622032|IT|Marine protected area of Capo Caccia - Isola Piana||Capo Caccia vista Nereo.jpg
+3936836|IT|Sea Nature Reserve Aegadian Islands||
+1702917|CL|Nahuelbuta National Park|en:Nahuelbuta_National_Park|PNahuelbutacollage.png
+1703007|CL|Llanos de Challe National Park|en:Llanos_de_Challe_National_Park|LLanosdechalleporfelipecancino.jpg
+1759349|CL|Parque Nacional Alberto de Agostini|pt:Parque_Nacional_Alberto_de_Agostini|BeagleChannelGlacier.jpg
+6106162|CL|Nonguén National Park|en:Nonguén_National_Park|Reserva-nacional-nonguen-0.jpg
+47003097|CL|Alerce Costero National Park|en:Alerce_Costero_National_Park|Cordillera Pelada.jpg
+111144501|CL|Parque Nacional dos Glaciares de Santiago|en:Glaciares_de_Santiago_National_Park|
+125560571|CL|Parque Nacional Cabo Froward||
+16132961|IL|Hazan caves||
+26766862|IL|Ma'ayan Harod National Park|en:Ma'ayan_Harod_National_Park|
+26770995|IL|Mount Tzuba||
+26771002|IL|Einot Telem||
+1187903|ID|Mount Halimun Salak National Park|en:Mount_Halimun_Salak_National_Park|Stavenn Trachypithecus auratus 01.jpg
+1467901|ID|Parque Nacional de Kerinci Seblat|pt:Parque_Nacional_de_Kerinci_Seblat|Kerinci Seblat river.jpg
+48801046|ID|Gandang Dewata National Park|en:Gandang_Dewata_National_Park|
+104546015|ID|Pulau Anak Krakatau natural reserve||Krakatoa NasaWorldWind 2000.jpg
+123198|TH|Mae Yom National Park|en:Mae_Yom_National_Park|
+840904|TH|Phu Hin Rong Kla National Park|en:Phu_Hin_Rong_Kla_National_Park|Landform.jpg
+1272801|TH|Nam Tok Sai Khao National Park||
+1307723|TH|Phu Kao - Phu Phan Kham National Park|en:Phu_Kao–Phu_Phan_Kham_National_Park|
+1322875|TH|Doi Luang National Park|en:Doi_Luang_National_Park|
+1325578|TH|Ton Sak Yai National Park|en:Ton_Sak_Yai_National_Park|
+1519989|TH|Thung Salaeng Luang National Park|en:Thung_Salaeng_Luang_National_Park|Thailand 336 poi waterfall.jpg
+1551842|TH|Khao Laem Ya – Mu Ko Samet National Park|en:Khao_Laem_Ya–Mu_Ko_Samet_National_Park|National Park sign.jpg
+1968822|TH|Khao Pu - Khao Ya National Park|en:Khao_Pu–Khao_Ya_National_Park|Nan-Sawan water fall .jpg
+1968847|TH|Khlong Wang Chao National Park|en:Khlong_Wang_Chao_National_Park|Khlong Wang Chao National park - Namtok Khlong Samo Kruai.jpg
+1968872|TH|Mae Wa National Park|en:Mae_Wa_National_Park|
+1968943|TH|Nam Tok Yong National Park|en:Namtok_Yong_National_Park|
+1968962|TH|Phu Pha Lek National Park|en:Phu_Pha_Lek_National_Park|
+4924434|TH|Kaeng Krung National Park|en:Kaeng_Krung_National_Park|
+4925835|TH|Mae Charim National Park|en:Mae_Charim_National_Park|
+4925853|TH|Kui Buri National Park|en:Kui_Buri_National_Park|แผนที่อุทยานแห่งชาติกุยบุรี 1.jpg
+5764161|TH|Pha Daeng National Park|en:Pha_Daeng_National_Park|ChiangDao Waterfall.JPG
+6345980|TH|Khwae Noi National Park|en:Khwae_Noi_National_Park|
+6400444|TH|Khao Kho National Park|en:Khao_Kho_National_Park|
+6652712|TH|Nam Tok Pha Charoen National Park|en:Namtok_Pha_Charoen_National_Park|Pacharoen waterfall03.JPG
+6652713|TH|Khun Phawo National Park|en:Khun_Phawo_National_Park|
+6652717|TH|Khun Sathan National Park||
+6652734|TH|Tham Pha Thai National Park||
+6652742|TH|Doi Chong National Park||
+6652763|TH|Khun Khan National Park|en:Khun_Khan_National_Park|
+6652939|TH|Mae Ngao National Park||
+6898892|TH|Tham Sakoen National Park||
+6898916|TH|Nanthaburi National Park||Pacharoen waterfall03.JPG
+6898918|TH|Pa Hin Ngam National Park|en:Pa_Hin_Ngam_National_Park|Hin Ngam forest.jpg
+12648229|TH|Ao Manao - Khao Tanyong National Park||
+12653134|TH|Doi Pha Klong National Park|en:Doi_Pha_Klong_National_Park|
+12653137|TH|Doi Wiang Pha National Park|en:Doi_Wiang_Pha_National_Park|
+12664115|TH|Mae Tho National Park||
+13020523|TH|Na Yung–Nam Som National Park|en:Na_Yung–Nam_Som_National_Park|
+13024192|TH|Phu Pha Man National Park|en:Phu_Pha_Man_National_Park|
+13024197|TH|Phu Langka National Park|en:Phu_Langka_National_Park|
+6652851|TH|Mae Ta Khrai National Park||
+13024198|TH|Phu Suan Sai National Park|en:Phu_Suan_Sai_National_Park|
+13024199|TH|Khao Nan National Park|en:Khao_Nan_National_Park|
+13024201|TH|Khao Nam Khang National Park|en:Khao_Nam_Khang_National_Park|
+13580248|TH|Khao Sip Ha Chan National Park|en:Khao_Sip_Ha_Chan_National_Park|
+16307097|TH|Nam Tok Si Khit National Park|en:Namtok_Si_Khit_National_Park|
+15707819|TH|Chaloem Phra Kiat Thai Prachan National Park||
+19057544|TH|Bang Lang National Park|en:Bang_Lang_National_Park|
