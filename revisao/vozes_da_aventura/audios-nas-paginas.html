@@ -1,0 +1,20 @@
+<!-- WAS áudios nas páginas v1 (10/12/2026, pedido do Alberto): nos perfis, expedições, filme e destino ligados a uma gravação histórica, insere a seção "Vozes da aventura" com o áudio. Dados em was-mapa-dados v1/audios/paginas.json. Desfazer: apagar daqui até "fim áudios nas páginas". Registro revisao/vozes_da_aventura/LEIA.md -->
+<script>
+(function(){var LG=(location.pathname.match(/^\/(en|es|fr)(?=\/|$)/)||[])[1]||'pt',PF=LG==='pt'?'':'/'+LG,P=location.pathname.replace(/^\/(en|es|fr)(?=\/|$)/,'').replace(/\/$/,'');
+if(!/^\/(explorers|historic-expeditions|films|destinations)\//.test(P))return;
+function e(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function nh(h){return (h||'').replace(/^\/(en|es|fr)(?=\/)/,'')}
+function go(J){var ids=J.paginas[P];if(!ids||document.getElementById('vozes-da-aventura'))return;var S=J.sec[LG]||J.sec.pt;
+var h='<section id="vozes-da-aventura" class="dw-section"><div class="dw-wrap"><h2 class="dw-h2">'+e(S.h)+'</h2><p class="dw-p">'+e(S.p)+' <a class="dw-link" href="'+PF+'/conteudo/audios">'+e(S.a)+'</a></p><div class="dw-cards">';
+ids.forEach(function(id){var it=J.itens[id];if(!it)return;var t=it.t[LG]||it.t.pt;
+h+='<div class="ds-card"><div class="ds-card-body"><div class="ds-meta">'+e(t.m)+'</div><h3 class="dw-card-h">'+e(t.h)+'</h3><p class="dw-card-p">'+e(t.p)+'</p>';
+if(it.src){h+='<audio controls preload="none" style="width:100%;margin:10px 0">'+it.src.map(function(s){return '<source src="'+e(s)+'" type="audio/'+(/\.mp3$/.test(s)?'mpeg':'ogg')+'">'}).join('')+'</audio>';if(t.c)h+='<p class="dw-card-p">'+e(t.c)+'</p>';(t.l||[]).forEach(function(l){if(nh(l[1])!==P)h+='<div class="dw-card-p"><a href="'+e(l[1])+'" class="dw-link">'+e(l[0])+'</a></div>'})}
+else if(it.href){h+='<div class="dw-card-p"><a href="'+e(it.href)+'" class="dw-link" target="_blank" rel="noopener">'+e(t.a)+'</a></div>'}
+h+='</div></div>'});
+h+='</div></div></section>';
+var a=document.querySelector('#lugares-por-onde-passou,#exploradores-que-passaram-por-aqui,#para-ler,.wl-shb')||document.querySelector('footer.footer-section');if(!a)return;
+var w=document.createElement('div');w.innerHTML=h;a.parentNode.insertBefore(w.firstChild,a)}
+function run(){fetch('https://was-mapa-dados.albertoandrich.workers.dev/v1/audios/paginas.json').then(function(r){return r.ok?r.json():null}).then(function(J){if(J)go(J)}).catch(function(){})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run()})();
+</script>
+<!-- fim áudios nas páginas -->
