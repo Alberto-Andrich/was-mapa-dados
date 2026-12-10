@@ -20,3 +20,30 @@ Pôr a página em rascunho (draft) ou apagá-la no Designer; nada mais do site f
 ### Como desfazer
 - Menu: colar footer-v3.23-antes.html (nesta pasta) no rodapé de código do site, em Site settings › Custom code › Footer.
 - Página: em Pages, mover a página de volta para a pasta Mundo WAS e trocar o slug e os títulos.
+
+## 10/12/2026: gravações também nas páginas de cada expedição ou explorador
+
+A página Áudios continua com todas as gravações. Além dela, as páginas abaixo ganharam a seção "Vozes da aventura" (PT, EN, ES, FR), antes de "Lugares por onde passou" ou, se ela não existir, antes do bloco de compartilhar do fim da página:
+
+| Página | Gravações |
+|---|---|
+| /explorers/ernest-shackleton | Shackleton 1910 (áudio) e Shackleton 1909 (link Vincent Voice Library) |
+| /explorers/yuri-gagarin | Poyekhali, 1961 |
+| /explorers/valentina-tereshkova | Rádio Moscou, 1963 |
+| /films/apollo-8-genesis-reading | Apollo 8, Earthrise, 1968 |
+| /historic-expeditions/apollo-11 | Descida na Lua e "Um pequeno passo", 1969 |
+| /explorers/neil-armstrong | "Um pequeno passo" e descida na Lua, 1969 |
+| /explorers/robert-peary | Peary 1910 e Cook 1909 (links UCSB) |
+| /explorers/alberto-santos-dumont | Os meus balões, LibriVox |
+| /destinations/mount-everest | O assalto ao Everest, 1922, LibriVox |
+
+Ficaram só na página Áudios, por não haver página própria ainda: Sputnik 1957, Apollo 13 1970, Laurie Dexter 1988.
+
+### Como funciona
+- Dados: v1/audios/paginas.json (textos nos 4 idiomas e a lista página → gravações). Para pôr uma gravação em outra página, basta acrescentar a linha em "paginas" e subir com ?v=2 no script.
+- Script: registrado no Webflow como "WASaudiosnaspaginas" 1.0.0 (cópia em audios-nas-paginas.min.js), aplicado nos modelos Grandes exploradores, Expedições históricas, Filmes e Destinos. Não foi aplicado no site todo porque o site já usa os 15 scripts permitidos.
+- Nenhum item do CMS foi alterado. Publicado só no espelho.
+
+### Como desfazer
+- Em cada um dos 4 modelos (Pages › modelo › Custom code), tirar o script WASaudiosnaspaginas. No modelo Filmes ele é o único script.
+- Ou, mais rápido: apagar v1/audios/paginas.json do repositório. O script não encontra os dados e não mostra nada.
