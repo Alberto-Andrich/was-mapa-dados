@@ -14,3 +14,10 @@
 
 ## Como desfazer
 git revert b12137a (e o commit deste LEIA) e push no main. O Worker republica em cerca de 1 a 3 minutos.
+
+## Fotos — 10/12/2026 17h20 (Brasília)
+- Base: foto P18 do Wikidata de cada área (857). Autor e licença lidos na API do Commons pelo navegador (commons_fotos_fichas.txt).
+- Escolhidas 776 (fotos_escolhidas.txt, gerado por fotos_0912.py), 1 foto por ficha, no campo "f" = [arquivo, autor, licença].
+- Ficaram fora: 45 pequenas (menos de 640 px), 19 mapas/placas/PNG, 9 sem autor, 6 fotos repetidas em duas áreas, 2 arquivos que não existem mais. Nenhuma NC.
+- Créditos com texto longo foram limpos (só o nome do autor). "Public domain" virou "Domínio público", como no resto do repositório.
+- Como desfazer: git revert do commit "Fichas 0912: fotos do Commons".
