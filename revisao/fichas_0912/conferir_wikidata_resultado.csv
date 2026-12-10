@@ -1,0 +1,1044 @@
+q,pais,nome,arquivo,km,cr,iucn,mapa_km,no_mapa_sem_ficha,wd_km,wd_cr,wd_iucn,wd_foto,ok_km,ok_cr,ok_iucn
+973934,BZ,Guanacaste National Park,catorze_fonte_1.py,,,II,0,sim,0.230,1994,II,Guanacaste Nationalpark.jpg,so_wd,so_wd,sim
+4838578,BZ,Bacalar Chico National Park and Marine Reserve,catorze_fonte_1.py,,1996,,107,sim,107.000,1999,IV,,so_wd,nao,so_wd
+5101755,BZ,Chiquibul National Park,catorze_fonte_1.py,,1995,II,1157,sim,1157.150,1991,II,,so_wd,nao,sim
+7156798,BZ,Payne's Creek National Park,catorze_fonte_1.py,,1994,II,147,sim,147.390,1994,II,,so_wd,sim,sim
+7424622,BZ,Parque Nacional Sarstoon-Temash,catorze_fonte_1.py,,1994,II,169,sim,169.380,1994,II,,so_wd,sim,sim
+7588335,BZ,St. Herman's Blue Hole National Park,catorze_fonte_1.py,,1986-11-23,II,3,sim,2.690,1986,II,St. Herman's Blue Hole.jpg,so_wd,sim,sim
+14201448,BZ,Aguas Turbias National Park,catorze_fonte_1.py,,1994,II,3622,sim,3622.000,1994,II,,so_wd,sim,sim
+14202898,BZ,Bacalar Chico National Park,catorze_fonte_1.py,,1996,V,45,sim,45.100,1996,V,,so_wd,sim,sim
+14209011,BZ,Five Blues Lake National Park,catorze_fonte_1.py,,,II,17,sim,16.430,1994,II,,so_wd,so_wd,sim
+14215140,BZ,Mayflower Bocawina National Park,catorze_fonte_1.py,,2001,II,29,sim,28.680,2001,II,,so_wd,sim,sim
+24260883,BZ,Elijio Panti National Park,catorze_fonte_1.py,,2001-02-23,II,0,sim,,,II,,,so_ficha,sim
+28225725,BZ,Billy Barquedier National Park,catorze_fonte_1.py,6.63,2001,II,7,sim,6.630,2001,II,"View from Jaguar Trail, Billy Barquedier National Park, Belize.jpg",sim,sim,sim
+84039378,BZ,Peccary Hills National Park,catorze_fonte_1.py,42.6,2007,II,43,sim,42.600,2007,II,,sim,sim,sim
+131136922,BZ,Laughing Bird Caye National Park,catorze_fonte_1.py,40.95,,II,41,sim,40.950,1996,II,Laughing Bird Caye panorama.jpg,sim,so_wd,sim
+264948,PE,Parque Nacional Cordillera Azul,quinze_fonte_1.py,13531.91,2001-05-21,,135319,sim,135319.000,2001,II,Cordillera Azul National Park - ZooKeys-277-069-g005.jpg,nao,sim,so_wd
+587174,PE,Bahuaja-Sonene National Park,quinze_fonte_1.py,10914.16,1996-07-17,,10914,sim,10914.160,1996,II,Bahuaja 001.jpg,sim,sim,so_wd
+685479,PE,Tingo María National Park,quinze_fonte_1.py,47.78,1965-05-14,,47778,sim,47778.000,1965,II,Bella Durmiente TM-Peru-1.jpg,nao,sim,so_wd
+917369,PE,Parque Nacional de Huascarán,quinze_fonte_1.py,3400.0,1975-07-01,,3400,sim,3400.000,1975,II,Llanganuco ancash.jpg,sim,sim,so_wd
+941412,PE,Parque Nacional do Rio Abiseo,quinze_fonte_1.py,2745.2,1983-08-11,,2724,sim,2724.079,1983,II,Quebrada Churo- Parque Nacional del Rio Abiseo.jpg,sim,sim,so_wd
+977740,PE,Amotape Hills National Park,quinze_fonte_1.py,1515.61,1975-07-22,,1516,sim,1515.610,1975,II,Valle del río Tumbes (9103997357).jpg,sim,sim,so_wd
+1224917,PE,Parque nacional Otishi,quinze_fonte_1.py,3059.73,2003-01-14,,3060,sim,3059.731,2003,II,Tres Hermanas Waterfall.jpg,sim,sim,so_wd
+1650222,PE,Yanachaga–Chemillén National Park,quinze_fonte_1.py,1220.0,1986-08-29,,1220,sim,1220.000,1986,II,On Pampa of Quebrada Yanachaga at an altitude of 3000 m - ZooKeys-235-051-g009B.jpeg,sim,sim,so_wd
+1968801,PE,Cutervo National Park,quinze_fonte_1.py,82.14,1961,,82,sim,82.000,1961,II,Forests at Cutervo National Park.jpg,sim,sim,so_wd
+2812162,PE,Parque Nacional de Alto Purús,quinze_fonte_1.py,25106.94,2004-11-18,,25107,sim,25106.940,2004,II,Purús peruano 1.png,sim,sim,so_wd
+4744022,PE,Güeppí Reserved Zone,quinze_fonte_1.py,2036.29,2012,,2036,sim,2036.285,2012,II,Güeppi-Sekime National Park.jpg,sim,sim,so_wd
+5021388,PE,Calipuy National Reserve,quinze_fonte_1.py,,1981,,0,sim,,,II,,,so_ficha,so_wd
+5986126,PE,Ichigkat muja – Cordillera del Condor National Park,quinze_fonte_1.py,884.77,2007,,885,sim,884.770,2007,II,,sim,sim,so_wd
+9097794,PE,Parque Nacional Sierra del Divisor,quinze_fonte_1.py,13544.85,2015,,0,sim,,2015,II,Cacajao calvus Amazonia 2.jpg,so_ficha,sim,so_wd
+26929122,PE,Yaguas National Park,quinze_fonte_1.py,8689.28,2018,,0,sim,,2018,,Lagothrix lagotricha.jpg,so_ficha,sim,
+686088,AL,Llogara National Park,dezesseis_fonte_1.py,,1966-11-21,II,10,sim,10.100,1966,II,Llogara pass.jpg,so_wd,sim,sim
+975250,AL,Butrint National Park,dezesseis_fonte_1.py,,2000-03-02,II,94,sim,94.244,2000,II,"Butrinti, Sarande 12.jpg",so_wd,sim,sim
+993154,AL,Tomorr Mountain National Park,dezesseis_fonte_1.py,,,,261,sim,260.860,1956,II,Tomorr Mountain view from Berat Castle.jpg,so_wd,so_wd,so_wd
+1231952,AL,Divjakë-Karavasta National Park,dezesseis_fonte_1.py,223.89,2007-10-19,,222,sim,222.302,2007,II,Karavasta National Park Albania 2016.jpg,sim,sim,so_wd
+1321758,AL,National Park - Fir of Hotova,dezesseis_fonte_1.py,,2008-12-17,,344,sim,34.361,1996,II,Bredhi I Hotovës.jpg,so_wd,nao,so_wd
+1521938,AL,Lurë-Dejë Mountain National Park,dezesseis_fonte_1.py,,1966-11-21,II,13,sim,12.800,1966,II,Lura Liqeni i Lulëve.JPG,so_wd,sim,sim
+1968784,AL,Dajti National Park,dezesseis_fonte_1.py,,1966,II,292,sim,292.169,1966,II,Mali i Dajtit.jpg,so_wd,sim,sim
+1968796,AL,Fir of Drenovë National Park,dezesseis_fonte_1.py,10.3,1966-11-21,,14,sim,13.800,1966,II,Guri i Capit Panorama.jpg,nao,sim,so_wd
+1968995,AL,Shtamë Pass National Park,dezesseis_fonte_1.py,,1996-01-15,,20,sim,20.000,1996,II,Maja e Liqenit.jpg,so_wd,sim,so_wd
+1969017,AL,Shebenik National Park,dezesseis_fonte_1.py,,2008-05-21,II,339,sim,339.000,2008,II,Panoramic view of Shebenik-Jabllanicë National Park from Black Stone Peak.jpg,so_wd,sim,sim
+4988996,AL,Prespa National Park,dezesseis_fonte_1.py,276.13,1999-02-18,,278,sim,27.750,1999,II,Liqeni Prespes. Ishulli Mali Gradit. Korce. Albania.jpg,nao,sim,so_wd
+117389705,AL,Vjosa Wild River National Park,dezesseis_fonte_1.py,127.27,2023-03-15,II,127,sim,127.270,2023,II,Vjosa bei Tepelena 2.jpg,sim,sim,sim
+123510408,AL,Albanian Alps National Park,dezesseis_fonte_1.py,,2022-01-26,,828,sim,828.440,2022,II,The Albanian Alps (31693684978).jpg,so_wd,sim,so_wd
+288545,ET,Parque Nacional de Gambela,dezesseis_fonte_2.py,5016.0,,,5061,sim,5061.000,1974,II,,sim,so_wd,so_wd
+321200,ET,Parque Nacional de Abijatta-Shalla,dezesseis_fonte_2.py,887.0,,,887,sim,887.000,1963,II,Lake Shalla Landscape.jpg,sim,so_wd,so_wd
+504315,ET,Parque Nacional do Simien,dezesseis_fonte_2.py,412.0,,,412,sim,412.000,1969,II,Simienské hory.jpg,sim,so_wd,so_wd
+591775,ET,Yangudi Rassa National Park,dezesseis_fonte_2.py,4731.0,1969,,4731,sim,4731.000,1999,II,Parc national de Yangudi Rassa (1).jpg,sim,nao,so_wd
+791635,ET,Awash National Park,dezesseis_fonte_2.py,,,,753,sim,752.600,1969,II,Parc national d'Awash-Ethiopie-Chutes d'eau (2).jpg,so_wd,so_wd,so_wd
+804881,ET,Parque Nacional das Montanhas Bale,dezesseis_fonte_2.py,,,,2471,sim,2471.000,1969,II,Bale mountains.jpg,so_wd,so_wd,so_wd
+1270310,ET,Nechisar National Park,dezesseis_fonte_2.py,,,,514,sim,514.000,1974,II,LakeChamoCrocodile.jpg,so_wd,so_wd,so_wd
+1305538,ET,Parque Nacional de Omo,dezesseis_fonte_2.py,4068.0,1980,,4068,sim,4068.000,1959,II,Omo River 02.jpg,sim,nao,so_wd
+1651644,ET,Mago National Park,dezesseis_fonte_2.py,,,,5061,sim,5061.000,1971,II,Mago Park.JPG,so_wd,so_wd,so_wd
+15051136,ET,Alatish National Park,dezesseis_fonte_2.py,2665.7,2006,,3,sim,2.665,2006,,,nao,sim,
+15252338,ET,Maze National Park,dezesseis_fonte_2.py,,,,0,sim,,2005,,,,so_wd,
+19373297,ET,Geraille National Park,dezesseis_fonte_2.py,3558.0,1998,,0,sim,,,,,so_ficha,so_ficha,
+19376740,ET,Kafta Sheraro National Park,dezesseis_fonte_2.py,,,,5,sim,5.000,1999,II,,so_wd,so_wd,so_wd
+28223075,ET,Parque nacional Chebera Churchura,dezesseis_fonte_2.py,,,,0,sim,,,,A picture of Chebera Churchura National Park landscape.jpg,,,
+7450805,ET,Senkelle Swayne's Hartebeest Sanctuary,dezesseis_fonte_2.py,54.0,1972,,0,sim,,,,Swayne's hartebeest (Alcelaphus buselaphus swaynei) herd.jpg,so_ficha,so_ficha,
+16903813,ET,Yabelo Wildlife Sanctuary,dezesseis_fonte_2.py,2496.0,1985,,0,sim,,,,Yabello Wildlife Sanctuary (3) (28988356970).jpg,so_ficha,so_ficha,
+678046,HN,Parque Nacional Montecristo Trifinio,dezessete_fonte_1.py,54.0,1987,,0,sim,,1987,II,,so_ficha,sim,so_wd
+1685981,HN,Jeanette Kawas National Park,dezessete_fonte_1.py,781.62,1994-11-04,,782,sim,781.620,1988,II,Jeannette Kawas Punta Sal Beach Near Entrance of Sendero Los Curumos.JPG,sim,nao,so_wd
+2054002,HN,Pico Bonito National Park,dezessete_fonte_1.py,564.3,1987,,1073,sim,1073.000,1987,II,Pico Bonito.JPG,nao,sim,so_wd
+5057521,HN,Celaque National Park,dezessete_fonte_1.py,266.4,1987-08-05,,266,sim,266.310,1987,II,Vista de Celaque desde Talgua (Noroeste).JPG,sim,sim,so_wd
+5064854,HN,Parque Nacional Cerro Azul de Copán,dezessete_fonte_1.py,154.6,1987,,0,sim,,1987,II,,so_ficha,sim,so_wd
+5064855,HN,Parque Nacional Cerro Azul Meámbar,dezessete_fonte_1.py,,1987,,0,sim,,1987,II,PANACAM (32983129515).jpg,,sim,so_wd
+5035412,HN,Parque Nacional Capiro Calentura,dezessete_fonte_1.py,,1992,,50,sim,50.000,1992,II,,so_wd,sim,so_wd
+5196587,HN,Cusuco National Park,dezessete_fonte_1.py,234.4,1959,,222,sim,222.230,1959,II,Helecho gigante.jpg,nao,sim,so_wd
+6464048,HN,La Muralla National Park,dezessete_fonte_1.py,,1993,,0,sim,,1993,II,,,sim,so_wd
+6465411,HN,La Tigra National Park,dezessete_fonte_1.py,238.21,1980,,243,sim,243.410,1980,II,SanJuancito2010.jpg,nao,sim,so_wd
+6904514,HN,Parque Nacional Montanha Santa Bárbara,dezessete_fonte_1.py,139.42,,,0,sim,,1987,II,,so_ficha,so_wd,so_wd
+6904518,HN,Montaña de Comayagua National Park,dezessete_fonte_1.py,184.8,1987,,0,sim,,1987,II,"Parque Nacional Montaña de Comayagua, PANACOMA. Honduras.jpg",so_ficha,sim,so_wd
+6904522,HN,Parque Nacional Montaña de Yoro,dezessete_fonte_1.py,154.8,1987,,0,sim,,1987,II,,so_ficha,sim,so_wd
+7148751,HN,Parque Nacional Patuca,dezessete_fonte_1.py,3755.84,1999,,0,sim,,1999,II,,so_ficha,sim,so_wd
+7230907,HN,Parque Nacional Port Royal,dezessete_fonte_1.py,,,,0,sim,,,II,,,,so_wd
+7511632,HN,Parque Nacional Sierra de Agalta,dezessete_fonte_1.py,207.85,1987,,0,sim,,1987,II,MontanasdelaSierradeAgalta Honduras.jpg,so_ficha,sim,so_wd
+9055966,HN,Parque Nacional Pico Pijol,dezessete_fonte_1.py,122.1,1987,,0,sim,,1987,II,,so_ficha,sim,so_wd
+783267,TN,Parque Nacional de Sidi Toui,dezessete_fonte_2.py,,1993,,63,sim,63.150,1993,,Sidi Toui National Park - 1999.jpg,so_wd,sim,
+894937,TN,Parque Nacional Bou-Hedma,dezessete_fonte_2.py,,1980-12-18,,0,sim,,1980,II,Parc national de Bouhedma 7.jpg,,sim,so_wd
+2090073,TN,Zembra and Zembretta Islands National Park,dezessete_fonte_2.py,,,,6,sim,5.700,1977,,Zembra - Zembretta from Haouaria.jpg,so_wd,so_wd,
+1321203,TN,Jebil National Park,dezessete_fonte_2.py,1500.0,1994,,0,sim,,1994,,Tunisia park jebil main gate from the outside 20090106-125218-01.jpg,so_ficha,sim,
+2717640,TN,El Feidja National Park,dezessete_fonte_2.py,27.65,1990-06-09,II,0,sim,,1980,,Le parc national el Feija Tunisie.jpg,so_ficha,nao,so_ficha
+2741018,TN,Parque Nacional Boukornine,dezessete_fonte_2.py,19.39,1987-02-12,,0,sim,,1987,,Parc national de Boukornine 14.JPG,so_ficha,sim,
+3364442,TN,Chambi National Park,dezessete_fonte_2.py,67.23,1980,,67,sim,67.230,1980,II,Chambi1.JPG,sim,sim,so_wd
+3364445,TN,Dghoumes National Park,dezessete_fonte_2.py,,,,80,sim,80.000,2010,,National Parc Dghoumès 01.jpg,so_wd,so_wd,
+3364452,TN,Jebel Orbata National Park,dezessete_fonte_2.py,,,,0,sim,,,,Djebel Orbata.JPG,,,
+3364453,TN,Parque Nacional Jebel Serj,dezessete_fonte_2.py,17.2,2010-03-29,,0,sim,,2010,,Barrage Lakhmess Djebel Serj.JPG,so_ficha,sim,
+3364454,TN,Jebel Zaghouan National Park,dezessete_fonte_2.py,20.4,2010-03-29,,0,sim,,,,Parc National Jebal Zaghouan 31.jpg,so_ficha,so_ficha,
+3364476,TN,Senghar-Jabess National Park,dezessete_fonte_2.py,,,,0,sim,,,,,,,
+13220079,TN,Parque Nacional de Ichkeul,dezessete_fonte_2.py,,,,126,sim,126.000,1980,,(لحظة غروب الشمس ـ محمية إشكل (تونس.jpg,so_wd,so_wd,
+16509990,TN,Jebel Mghilla National Park,dezessete_fonte_2.py,,,,0,sim,,,,Djebelmghila.JPG,,,
+16668928,TN,Jebel Zaghdoud National Park,dezessete_fonte_2.py,,,,0,sim,,2010,,Parc National Djebel Zaghdoud 03.jpg,,so_wd,
+20081150,TN,Jebel Chitana-Cape Negro National Park,dezessete_fonte_2.py,101.2,2010-07-05,,0,sim,,2010,,Cap Negro.jpg,so_ficha,sim,
+23338878,TN,Oued Zen National Park,dezessete_fonte_2.py,67.0,2010,,67,sim,67.000,2010,,Paysage Oued Zen.jpg,sim,sim,
+894949,CM,Bouba Njida National Park,dezoito_fonte_1.py,,1980,II,2114,sim,2113.820,1968,II,Bouba Njida (6841416170).jpg,so_wd,nao,sim
+895125,CM,Boumba Bek National Park,dezoito_fonte_1.py,2382.0,2005-10-17,,2383,sim,2383.000,2005,II,"Elephants around tree in Waza, Cameroon.jpg",sim,sim,so_wd
+918211,CM,Mbam Djerem National Park,dezoito_fonte_1.py,,2000,,4165,sim,4165.000,2000,II,,so_wd,sim,so_wd
+1019469,CM,Bénoué National Park,dezoito_fonte_1.py,1800.0,1968,,1800,sim,1800.000,1968,II,BénouéNP4.jpg,sim,sim,so_wd
+1031366,CM,Campo Ma'an National Park,dezoito_fonte_1.py,,2000,,2640,sim,2640.000,1932,II,"Peters Duiker (Cephalophus callipygus) from behind, Campo Maan National Park.jpg",so_wd,nao,so_wd
+522250,CM,Parque Nacional Takamanda,dezoito_fonte_1.py,675.99,2008,,676,sim,676.000,2008,II,Mbe mountains community forest.jpg,sim,sim,so_wd
+1251334,CM,Douala-Edéa National Park,dezoito_fonte_1.py,,2018,,2715,sim,2715.120,1932,II,Gymnosiphon longistylus Douala-Edea Reserve Cameroon IMG 2163 edit.JPG,so_wd,nao,so_wd
+1397016,CM,Faro National Park,dezoito_fonte_1.py,,,,3300,sim,3300.000,1980,II,,so_wd,so_wd,so_wd
+1544357,CM,Nki National Park,dezoito_fonte_1.py,3093.0,2005-10-17,,3093,sim,3093.000,2005,II,20160721 OSM-Nki.png,sim,sim,so_wd
+1573021,CM,Mbéré Valley National Park,dezoito_fonte_1.py,777.6,2004-02-04,,7776,sim,7776.000,2004,II,,nao,sim,so_wd
+1751924,CM,Waza National Park,dezoito_fonte_1.py,1700.0,1968,,1700,sim,1700.000,1934,II,Kamerun WasaPark Elefanten.jpg,sim,nao,so_wd
+1784847,CM,Korup National Park,dezoito_fonte_1.py,1260.0,1986,,1261,sim,1261.440,1986,II,Mana suspension bridge over Mana river.JPG,sim,sim,so_wd
+1815584,CM,Lobéké National Park,dezoito_fonte_1.py,,1999,,2179,sim,2178.540,1999,II,Buffle dans le Parc National de Lobéké.jpg,so_wd,sim,so_wd
+4849511,CM,Bakossi National Park,dezoito_fonte_1.py,293.2,,,0,sim,,2008,II,,so_ficha,so_wd,so_wd
+23681074,CM,Deng Deng National Park,dezoito_fonte_1.py,682.64,2010,,683,sim,682.640,2010,II,,sim,sim,so_wd
+26266820,CM,Mpem and Djim National Park,dezoito_fonte_1.py,974.8,2004,,975,sim,974.800,2004,II,,sim,sim,so_wd
+54854445,CM,Mefou National Park,dezoito_fonte_1.py,,,,0,sim,,,,Lionne du Cameroun.JPG,,,
+56489196,CM,Mount Cameroon National Park,dezoito_fonte_1.py,581.23,2009,,581,sim,581.230,2009,II,The Buea Mountain Savannah Bed.jpg,sim,sim,so_wd
+932232,MN,Altai Tavan Bogd National Park,dezenove_fonte_1.py,,1996,,6561,sim,6560.890,1996,II,Dsc 3527-500x332.jpg,so_wd,sim,so_wd
+1266074,MN,Gorkhi-Terelj National Park,dezenove_fonte_1.py,2920.0,1993,,2931,sim,2931.000,1993,II,Gorkhi-Terelj National Park.jpg,sim,sim,so_wd
+1533528,MN,Gobi Gurvansaikhan National Park,dezenove_fonte_1.py,27000.0,1993,,27000,sim,27000.000,1993,II,Gurvger.jpg,sim,sim,so_wd
+1639106,MN,Khustain Nuruu National Park,dezenove_fonte_1.py,,1993,,576,sim,576.480,2003,II,Parc Hustai - cavall de Przewalski.jpg,so_wd,nao,so_wd
+4334956,MN,Onon-Balj National Park,dezenove_fonte_1.py,,2000,,2924,sim,2923.740,2000,II,Onon.jpg,so_wd,sim,so_wd
+4499886,MN,Parque Nacional do Khorgo-Terkhiin Tsagaan Nuur,dezenove_fonte_1.py,,1965,,769,sim,768.930,1965,II,TerkhiinTsagaanNuurPan.jpg,so_wd,sim,so_wd
+4503069,MN,Parque Nacional Tsambagarav,dezenove_fonte_1.py,,2000,,1137,sim,1137.000,2000,II,Tsambagarav Mountain.JPG,so_wd,sim,so_wd
+24068744,MN,Khuvsgul National Park,dezenove_fonte_1.py,,1992,,11756,sim,11756.020,1992,II,BlueHovsgol.jpg,so_wd,sim,so_wd
+89626391,MN,Tarvagatai Nuruu National Park,dezenove_fonte_1.py,,2000,,52540,sim,52540.000,2000,II,,so_wd,sim,so_wd
+91282280,MN,Khangai Nuruu National Park,dezenove_fonte_1.py,8885.0,1996,,8885,sim,8885.000,1996,,Kharkhorin3.JPG,sim,sim,
+91289948,MN,Khan-Khokhi Khyargas Mountain National Park,dezenove_fonte_1.py,3413.0,2000,,3413,sim,3413.000,2000,II,Zuunkhangai.jpg,sim,sim,so_wd
+92251438,MN,Har Us Nuur National Park,dezenove_fonte_1.py,8503.0,1997,,8503,sim,8503.000,1997,II,Jargalant Mountain2.JPG,sim,sim,so_wd
+95000721,MN,Ikh Bogd Uul National Park,dezenove_fonte_1.py,2629.0,2008,,2629,sim,2629.000,2008,II,"Ikh Bogd Uul mount, Gobian Altay range, Bayankhongor aimag, Mongolia, 2006 (Highest point).jpg",sim,sim,so_wd
+95001944,MN,Bulgan Gol-Ikh Ongog National Park,dezenove_fonte_1.py,,2011,,2461,sim,2461.000,2011,II,Bulgan gol.jpg,so_wd,sim,so_wd
+95927289,MN,Ulaagchinii Khar Nuur National Park,dezenove_fonte_1.py,2594.0,2010,,2594,sim,2594.000,2010,II,Ulaagchinii Khar lake - panoramio.jpg,sim,sim,so_wd
+95936402,MN,Munkhkhairkhan National Park,dezenove_fonte_1.py,5061.0,2011,,5061,sim,5061.000,2011,II,Balbal at Munkh-Khairkhan mount - panoramio.jpg,sim,sim,so_wd
+97263274,MN,Numrug National Park,dezenove_fonte_1.py,,1992,,0,sim,,,,,,so_ficha,
+131416188,MN,National Garden Park,dezenove_fonte_1.py,1.83,2009,,2,sim,1.830,2009,,UBHealthyCycling.jpg,sim,sim,
+3350641,BD,Parque Nacional Lawachara,vinte_fonte_1.py,12.5,1996-07-07,II,13,sim,12.500,1996,V,Life around jungle.jpg,sim,sim,nao
+4901585,BD,Bhawal National Park,vinte_fonte_1.py,50.22,1982-05-11,,50,sim,50.220,1974,IV,"A Road of Bhawal Nationa Park, Gazipur.jpg",sim,nao,so_wd
+7290101,BD,Ramsagar National Park,vinte_fonte_1.py,0.28,2001-04-30,IV,0,sim,,2001,,Fishing in Ramsagor.jpg,so_ficha,sim,so_ficha
+7425977,BD,Satchari National Park,vinte_fonte_1.py,2.43,2005-10-10,II,2,sim,2.430,2005,II,"Satchari National Park, Habiganj, Sylhet.jpg",sim,sim,sim
+13058400,BD,Nijhum Dwip National Park,vinte_fonte_1.py,163.52,2001-04-08,II,0,sim,,,,বাংলাদেশের অপরূপ রূপ.jpg,so_ficha,so_ficha,so_ficha
+13059186,BD,Madhupur National Park,vinte_fonte_1.py,84.36,1982-02-04,IV,84,sim,84.324,1962,IV,A The Wayfarer.jpg,sim,nao,sim
+16344999,BD,Altadighi National Park,vinte_fonte_1.py,2.64,2011-12-14,IV,0,sim,,,,আলতা দীঘি 04.jpg,so_ficha,so_ficha,so_ficha
+16345209,BD,Kadigarh National Park,vinte_fonte_1.py,3.44,2010-10-24,IV,0,sim,,,,কাদিগড় জাতীয় উদ্যান ১.jpg,so_ficha,so_ficha,so_ficha
+16345264,BD,Parque Nacional Kuakata,vinte_fonte_1.py,16.13,2010-10-24,II,0,sim,16.130,2010,II,Kuakata National Park 3.jpg,sim,sim,sim
+16345294,BD,Khadimnagar National Park,vinte_fonte_1.py,6.79,2006-04-13,IV,0,sim,,,,নয়ন জুড়ানো সবুজ।.jpg,so_ficha,so_ficha,so_ficha
+16345680,BD,Parque Nacional Nawabganj,vinte_fonte_1.py,5.18,2010-10-24,IV,0,sim,,,,Nawabganj National Park Dinajpur 3254.jpg,so_ficha,so_ficha,so_ficha
+16345984,BD,Parque Nacional Baroiyadhala,vinte_fonte_1.py,29.34,2010-04-06,II,0,sim,,,,বারৈয়াঢালা ঝর্ণা.jpg,so_ficha,so_ficha,so_ficha
+16346031,BD,Birgonj National Park,vinte_fonte_1.py,1.69,2011-12-14,IV,0,sim,,,,বীরগঞ্জ জাতীয় উদ্যান.jpg,so_ficha,so_ficha,so_ficha
+16346285,BD,Parque Nacional Medhakachhapia,vinte_fonte_1.py,3.96,,IV,0,sim,,,,The dominant trees.jpg,so_ficha,,so_ficha
+16346853,BD,Singra National Park,vinte_fonte_1.py,3.06,,IV,0,sim,,,,সিংড়া জাতীয় উদ্যান.jpg,so_ficha,,so_ficha
+24952282,BD,Kaptai National Park,vinte_fonte_1.py,54.65,1999-09-09,II,55,sim,54.640,1999,II,Elephants-1 by Joseph Lazer.jpg,sim,sim,sim
+34360466,BD,Himchari National Park,vinte_fonte_1.py,17.29,1980-02-15,IV,0,sim,,,,Himchari National Park (2).jpg,so_ficha,so_ficha,so_ficha
+95693805,BD,Parque Nacional Sheikh Jamal Inani,vinte_fonte_1.py,70.85,2019,,0,sim,,,,"Asian Elephant in Inani, Cox's Bazar.jpg",so_ficha,so_ficha,
+108810989,BD,Swatch of No Ground Marine Protected Area,vinte_fonte_1.py,,2014,,0,sim,,,,,,so_ficha,
+112764820,BD,Dharmapur National Forest,vinte_fonte_1.py,7.05,2021-11-24,,0,sim,,,,Dharmapur Forest.jpg,so_ficha,so_ficha,
+607533,TZ,Lake Manyara National Park,vinte_fonte_2.py,,1960,,644,sim,644.000,1960,II,Lake Manyara Wildlife.jpg,so_wd,sim,so_wd
+656363,TZ,Ruaha National Park,vinte_fonte_2.py,20226.0,1964,,20148,sim,20148.000,1964,II,"Ruaha River, Ruaha National Park (9) (29028717505).jpg",sim,sim,so_wd
+716801,TZ,Arusha National Park,vinte_fonte_2.py,,1960,II,552,sim,552.000,1960,II,Giraffes Arusha Tanzania.jpg,so_wd,sim,sim
+856665,TZ,Parque Nacional de Gombe Stream,vinte_fonte_2.py,,1968,,52,sim,52.000,1968,II,Gombe Stream NP Mutter und Kind.jpg,so_wd,sim,so_wd
+1124728,TZ,Mikumi National Park,vinte_fonte_2.py,3230.0,1964,,3230,sim,3230.000,1964,II,Mikumi lanscape alt.jpg,sim,sim,so_wd
+1294175,TZ,Udzungwa Mountains National Park,vinte_fonte_2.py,1990.0,,,0,sim,,,II,Udzungwa mountains-1.jpg,so_ficha,,so_wd
+1422525,TZ,Katavi National Park,vinte_fonte_2.py,4471.0,1974,,4471,sim,4471.000,1974,II,Katavi sunset.jpg,sim,sim,so_wd
+1432744,TZ,Tarangire National Park,vinte_fonte_2.py,,1970,,2616,sim,2615.800,1970,II,Tarangire-Natpark800600.jpg,so_wd,sim,so_wd
+1478367,TZ,Mahale Mountains National Park,vinte_fonte_2.py,,1985,,1613,sim,1613.000,1985,II,Mahale.jpg,so_wd,sim,so_wd
+1743959,TZ,Kitulo National Park,vinte_fonte_2.py,,,,464,sim,464.000,2005,,Kitulo National Park.jpg,so_wd,so_wd,
+1782797,TZ,Rubondo Island National Park,vinte_fonte_2.py,,1977,,480,sim,480.000,1965,II,TANAPA Land Rover Defender.jpg,so_wd,nao,so_wd
+2032704,TZ,Saadani National Park,vinte_fonte_2.py,,2005,,1153,sim,1153.000,2005,,Saadani National Park road.jpg,so_wd,sim,
+2268839,TZ,Reserva de Caça de Selous,vinte_fonte_2.py,,,,55000,sim,214.920,1922,IV,SelousSandRivers.jpg,so_wd,so_wd,so_wd
+2549607,TZ,Jozani Chwaka Bay National Park,vinte_fonte_2.py,50.0,2004,,50,sim,50.000,2003,,"Jozani forest, Zanzibar.jpg",sim,nao,
+2671889,TZ,Mkomazi National Park,vinte_fonte_2.py,,2006,,3306,sim,3306.000,1951,IV,Mkomazi National Park-3.jpg,so_wd,nao,so_wd
+4998859,TZ,Burigi Game Reserve,vinte_fonte_2.py,4707.0,2019,,4707,sim,4707.000,1980,IV,,sim,nao,so_wd
+5983627,TZ,Ibanda Game Reserve,vinte_fonte_2.py,,2019,,299,sim,299.000,,IV,,so_wd,so_ficha,so_wd
+7877571,TZ,Ugalla River National Park,vinte_fonte_2.py,3865.0,2019,,3865,sim,3865.000,2019,,,sim,sim,
+15274198,TZ,Saanane Island National Park,vinte_fonte_2.py,2.8,2013,II,0,sim,,2013,II,,so_ficha,sim,sim
+104873228,TZ,Nyerere National Park,vinte_fonte_2.py,30893.0,2019,,31044,sim,31044.000,2019,,,sim,sim,
+503514,ZM,Lochinvar National Park,vinte_fonte_3.py,428.0,1972,,0,sim,,1972,II,Lochinvar National Park.png,so_ficha,sim,so_wd
+503518,ZM,Lower Zambezi National Park,vinte_fonte_3.py,4092.0,1983,,4092,sim,4092.000,1983,II,"Lower Zambezi, Zambia (2518067857).jpg",sim,sim,so_wd
+503525,ZM,Luambe National Park,vinte_fonte_3.py,,,,361,sim,361.000,,II,,so_wd,,so_wd
+503530,ZM,Parque Nacional Sioma Ngwezi,vinte_fonte_3.py,5000.0,,,0,sim,,,,NASA Barotse Floodplain compressed.JPG,so_ficha,,
+503879,ZM,Lukusuzi National Park,vinte_fonte_3.py,2646.0,1971,,0,sim,,,II,,so_ficha,so_ficha,so_wd
+649651,ZM,Mweru Wantipa National Park,vinte_fonte_3.py,,,,3134,sim,3134.000,,,,so_wd,,
+882447,ZM,Blue Lagoon National Park,vinte_fonte_3.py,,1976,,450,sim,450.000,1976,II,,so_wd,sim,so_wd
+1264070,ZM,Lavushi Manda National Park,vinte_fonte_3.py,1500.0,1972,,0,sim,,,II,,so_ficha,so_ficha,so_wd
+1323548,ZM,Parque Nacional de Mosi-oa-Tunya,vinte_fonte_3.py,,,,69,sim,68.600,1971,II,White rhino Livingstone.jpg,so_wd,so_wd,so_wd
+1417669,ZM,Nsumbu National Park,vinte_fonte_3.py,2026.0,1985,,2020,sim,2020.000,,,Nsumbu - panoramio.jpg,sim,so_ficha,
+1471784,ZM,Liuwa Plain National Park,vinte_fonte_3.py,3369.0,1972,,3369,sim,3369.000,1972,II,"Lady Liuwa, Liuwa Plain National Park, November 2012.jpg",sim,sim,so_wd
+1721097,ZM,Kafue National Park,vinte_fonte_3.py,22400.0,,,22400,sim,22400.000,1950,II,Kafue National Park.jpg,sim,so_wd,so_wd
+1734819,ZM,Kasanka National Park,vinte_fonte_3.py,,,,0,sim,,1971,II,Kasanka.jpg,,so_wd,so_wd
+1877692,ZM,Lusenga Plain National Park,vinte_fonte_3.py,800.0,1972,,0,sim,,,II,,so_ficha,so_ficha,so_wd
+1973215,ZM,Parque Nacional de Luangwa Sul,vinte_fonte_3.py,9050.0,1972,,9050,sim,9050.000,1938,II,Luangwa River crossing.jpg,sim,nao,so_wd
+1998450,ZM,Parque Nacional de Luanguwa Norte,vinte_fonte_3.py,4636.0,1972,,0,sim,,1938,II,,so_ficha,nao,so_wd
+1673711,ZM,Isangano National Park,vinte_fonte_3.py,840.0,1972,,840,sim,840.000,1957,,,sim,nao,
+2564119,ZM,West Lunga National Park,vinte_fonte_3.py,1700.0,,,1684,sim,1684.000,,,,sim,,
+5965566,ZM,Nyika National Park,vinte_fonte_3.py,,,,0,sim,,,,"Nyika National Park, Malawi (2489516573).jpg",,,
+22080882,ZM,Parque Nacional de Lusaca,vinte_fonte_3.py,67.15,2011,,0,sim,,2011,II,,so_ficha,sim,so_wd
+841058,GT,Cerro El Baúl,vintedois_fonte_1.py,2.4,1955,,0,sim,,1955,,,so_ficha,sim,
+1509537,GT,Takalik Abaj,vintedois_fonte_1.py,,,,0,sim,0.149,,,ESTRUCTURA 12 MUSEO AL AIRE LIBRE FACHADA OESTE - TAKALIK ABAJ.png,so_wd,,
+1850670,GT,Semuc Champey,vintedois_fonte_1.py,,2005,,18,sim,18.490,2005,II,Semuc Champey natural wonder.jpg,so_wd,sim,so_wd
+1968863,GT,Laguna del Tigre National Park,vintedois_fonte_1.py,3378.99,,,0,sim,,1990,,,so_ficha,so_wd,
+3308988,GT,Laguna Lachuá,vintedois_fonte_1.py,,1976,,4,sim,4.000,1976,,Lagunalachuà.JPG,so_wd,sim,
+3373461,GT,Los Aposentos,vintedois_fonte_1.py,0.15,1955,,0,sim,,1955,,Parque Los Aposentos en Chimaltenango.jpg,so_ficha,sim,
+4420670,GT,Sipacate-Naranjo National Park,vintedois_fonte_1.py,20.0,,,0,sim,,1969,IV,,so_ficha,so_wd,so_wd
+5031651,GT,Candelaria Caves,vintedois_fonte_1.py,,1999,,0,sim,,,,CuevasCandelaria1.JPG,,so_ficha,
+5064945,GT,Cerro Miramundo,vintedois_fonte_1.py,9.02,1956,,0,sim,,1956,,,so_ficha,sim,
+5192648,GT,Cuevas del Silvino,vintedois_fonte_1.py,0.08,1972,,0,sim,,1972,,,so_ficha,sim,
+5193246,GT,Cultural Triangle Yaxha-Nakum-Naranjo National Park,vintedois_fonte_1.py,371.6,2003,,0,sim,,,,Yaxhatemplo216.jpg,so_ficha,so_ficha,
+5352057,GT,El Rosario National Park,vintedois_fonte_1.py,11.05,1980,,0,sim,,1980,,,so_ficha,sim,
+5612362,GT,Grutas de Lanquín,vintedois_fonte_1.py,0.11,1955,,0,sim,,1955,,Lanquin Cave 1.jpg,so_ficha,sim,
+5852193,GT,Las Victorias,vintedois_fonte_1.py,0.82,1980,,0,sim,,1980,,Bosque Las Victorias (100973153).jpeg,so_ficha,sim,
+6063031,GT,Tikal National Park,vintedois_fonte_1.py,,1955-05-26,,576,sim,576.000,,,Parque Tikal Guatemala 2019.jpg,so_wd,so_ficha,
+6472849,GT,Laguna El Pino,vintedois_fonte_1.py,,1955,,0,sim,,1955,,Jacana jacana - cropped illustration.jpg,,sim,
+6799898,GT,Sierra del Lacandón,vintedois_fonte_1.py,2028.65,1990,,0,sim,,1990,,,so_ficha,sim,
+7335842,GT,Riscos de Momostenango,vintedois_fonte_1.py,2.4,1955,,0,sim,,1955,,Riscosmomostenango1920a.jpg,so_ficha,sim,
+7414548,GT,San José la Colonia,vintedois_fonte_1.py,0.54,1976,,0,sim,,1976,,,so_ficha,sim,
+11697908,GT,Naciones Unidas National Park,vintedois_fonte_1.py,4.91,1955-05-26,,0,sim,,1955,,P naciones unidas 01.JPG,so_ficha,sim,
+15640816,GT,Rio Dulce National Park,vintedois_fonte_1.py,130.0,,,0,sim,,,,Desde el puente hacia la entrada del rio. - panoramio.jpg,so_ficha,,
+130718,KR,Parque Nacional Deogyusan,vintetres_fonte_1.py,231.65,1975-02-01,,232,sim,231.650,1975,V,Deogyusan from Hyangjeok Peak.jpg,sim,sim,so_wd
+484112,KR,Dadohaehaesang National Park,vintetres_fonte_1.py,2321.5,1981-12-23,,23212,sim,23212.000,1981,II,Korea-Hongdo Island-04.jpg,nao,sim,so_wd
+488070,KR,Hallyeohaesang National Park,vintetres_fonte_1.py,,1968-12-31,,536,sim,535.680,1968,II,Korea-Geoje-Oedo 4078-06.JPG,so_wd,sim,so_wd
+488639,KR,Taeanhaean National Park,vintetres_fonte_1.py,,1978-10-20,,377,sim,377.020,1978,II,"TaeanHaean National Park, Korea3.jpg",so_wd,sim,so_wd
+490975,KR,Gayasan National Park,vintetres_fonte_1.py,,1972-10-13,,1676,sim,1676.000,1972,II,GayaSanghwangbong.jpg,so_wd,sim,so_wd
+491567,KR,Parque Nacional de Gyeongju,vintetres_fonte_1.py,137.09,1968-12-31,,137,sim,137.090,1968,V,Anapji Pond-Gyeongju-Korea-2006-07.jpg,sim,sim,so_wd
+494689,KR,Juwangsan National Park,vintetres_fonte_1.py,,1976-03-30,,106,sim,105.600,1976,II,Juwangsan national park canyon.jpg,so_wd,sim,so_wd
+579632,KR,Sobaeksan National Park,vintetres_fonte_1.py,322.38,1987-12-14,,322,sim,322.380,1987,II,Snow in Sobaeksan national park.jpg,sim,sim,so_wd
+706301,KR,Wolchulsan National Park,vintetres_fonte_1.py,,1988-06-11,,56,sim,56.220,1988,II,Wolchulsan mountain peak.jpg,so_wd,sim,so_wd
+706310,KR,Seoraksan National Park,vintetres_fonte_1.py,,1970-03-24,,39822,sim,173.690,1965,Ia,Seoraksan National Park panorama 3.jpg,so_wd,nao,so_wd
+707067,KR,Bukhansan National Park,vintetres_fonte_1.py,,1983-04-02,,77,sim,76.920,1983,V,Bukhansan National Park 2006-03-28.JPG,so_wd,sim,so_wd
+717804,KR,Parque Nacional Jirisan,vintetres_fonte_1.py,471.75,1967-12-29,,472,sim,471.750,1967,II,Korea-Mountain-Jirisan-15.jpg,sim,sim,so_wd
+2889792,KR,Songnisan National Park,vintetres_fonte_1.py,274.54,1970-03-24,,274541,sim,274541.000,1970,II,Gwaneum Peak at Songnisan.jpg,nao,sim,so_wd
+3375188,KR,Chiaksan National Park,vintetres_fonte_1.py,181.57,1984-12-31,,182,sim,182.090,1984,Ib,Chiaksan.jpg,sim,sim,so_wd
+5624093,KR,Gyeryongsan National Park,vintetres_fonte_1.py,,1968-12-31,,23165,sim,23165.000,1968,II,Kyeryongsan4062.JPG,so_wd,sim,so_wd
+5642786,KR,Parque Nacional Hallasan,vintetres_fonte_1.py,153.11,1970-03-24,,153,sim,90.931,1970,II,Hallasan 2.jpg,nao,sim,so_wd
+6958106,KR,Parque Nacional de Naejangsan,vintetres_fonte_1.py,81.45,1971-11-17,,82,sim,81.715,1971,II,Naejangsan Pavilion 3.jpg,sim,sim,so_wd
+7077223,KR,Odaesan National Park,vintetres_fonte_1.py,303.93,1975-02-01,,30393,sim,326.350,1975,II,Korea-Gangwondo-Odaesan National Park 1663-07.JPG,nao,sim,so_wd
+8034123,KR,Woraksan National Park,vintetres_fonte_1.py,287.78,1984-12-31,,288,sim,287.780,1984,II,Mount Worak Korea 242.jpg,sim,sim,so_wd
+15206232,KR,Byeonsan-bando National Park,vintetres_fonte_1.py,154.71,1988-06-11,,154644,sim,154644.000,1988,II,Mt. Byeonsan Peninsula National Park - panoramio.jpg,nao,sim,so_wd
+17413589,KR,Parque Nacional de Mudeungsan,vintetres_fonte_1.py,75.45,2012,,7545,sim,7545.000,2012,,Gwangju Mudeungsan.jpg,nao,sim,
+27306451,KR,Taebaeksan National Park,vintetres_fonte_1.py,70.0,2016-08-22,,0,sim,,2016,,Taebaeksan 2016 12 30 winter.jpg,so_ficha,sim,
+124649256,KR,Ongjin Jangbong-do,vintetres_fonte_1.py,68.4,2003-12-31,,68,sim,68.400,2003,IV,Jangbong-do island.jpg,sim,sim,so_wd
+101635,PL,Wielkopolska National Park,vintetres_fonte_2.py,75.84,1957,,76,sim,75.840,1957,II,Wielkopolski National Park okolica Trzecielinskiego Bagna) (1).jpg,sim,sim,so_wd
+387818,PL,Świętokrzyski National Park,vintetres_fonte_2.py,76.26,1950,,76,sim,76.260,1950,II,Lysa Gora goloborze 3914 20080703.jpg,sim,sim,so_wd
+606000,PL,Babia Góra National Park,vintetres_fonte_2.py,33.92,1954-10-30,,34,sim,33.920,1954,II,"The Babia Gora Biosphere Reserve, Poland (2).jpg",sim,sim,so_wd
+609353,PL,Tatra National Park,vintetres_fonte_2.py,211.64,1954,,212,sim,211.640,1954,II,Tatry - panorama z Polskiego Spiszu.jpg,sim,sim,so_wd
+609383,PL,Biebrza National Park,vintetres_fonte_2.py,592.23,1993-09-09,,592,sim,592.230,1993,,Biebrzanski.png,sim,sim,
+613888,PL,Bieszczady National Park,vintetres_fonte_2.py,292.02,1973,,292,sim,292.020,1973,II,"Bieszczady, Połonina Caryńska in the evening 01.jpg",sim,sim,so_wd
+614743,PL,Drawa National Park,vintetres_fonte_2.py,113.42,1990,,114,sim,114.410,1990,II,Jezioro Czarne i Ostrowite aerial 2022.jpg,sim,sim,so_wd
+618092,PL,Ujście Warty National Park,vintetres_fonte_2.py,80.38,2001-06-19,,80,sim,80.380,2001,II,Ujscie Warty PN 09-2017 img04.jpg,sim,sim,so_wd
+618174,PL,Gorce National Park,vintetres_fonte_2.py,70.3,1981,,70,sim,70.299,1981,II,Pasmo Lubania a2.jpg,sim,sim,so_wd
+619001,PL,Stołowe Mountains National Park,vintetres_fonte_2.py,63.39,1993,,6390,sim,6390.000,1993,,Na Szczelińcu Wielkim 4.jpg,nao,sim,
+619007,PL,Ojców National Park,vintetres_fonte_2.py,21.46,1956,,2146,sim,2146.000,1956,V,"Dolina Prądnika, widok z okolic źr. Miłości.jpg",nao,sim,so_wd
+619061,PL,Kampinos National Park,vintetres_fonte_2.py,385.44,1959,,385,sim,385.440,1959,II,Poland Kampinos Alces alces 1.jpg,sim,sim,so_wd
+620392,PL,Parque Nacional Wolin,vintetres_fonte_2.py,109.37,1960-03-03,,109,sim,109.370,1960,II,WPN2.jpg,sim,sim,so_wd
+620407,PL,Wigry National Park,vintetres_fonte_2.py,150.86,1989-01-01,,151,sim,150.860,1989,V,Torfowisko Suchar wielki podlasie 05.jpg,sim,sim,so_wd
+621423,PL,Karkonosze National Park,vintetres_fonte_2.py,55.76,1959,,56,sim,55.800,1959,II,Śnieżka z zachodu.jpg,sim,sim,so_wd
+622739,PL,Narew National Park,vintetres_fonte_2.py,,1996,,68,sim,68.100,1996,,Waniewo - rzeka Narew.JPG,so_wd,sim,
+622777,PL,Magura National Park,vintetres_fonte_2.py,194.39,1995,,194,sim,194.390,1995,,Magurski Park Narodowy 2.jpg,sim,sim,
+625105,PL,Polesie National Park,vintetres_fonte_2.py,97.62,1990,,98,sim,97.620,1990,II,Grus grus 5 (Marek Szczepanek).jpg,sim,sim,so_wd
+625500,PL,Pieniny National Park,vintetres_fonte_2.py,23.46,1932-05-23,,23,sim,23.460,1932,II,Pieniny Trzy Korony.jpg,sim,sim,so_wd
+626392,PL,Roztocze National Park,vintetres_fonte_2.py,84.83,1974,,8483,sim,8483.000,1974,II,Koniki polskie RPN2.jpg,nao,sim,so_wd
+1572525,PL,Słowiński National Park,vintetres_fonte_2.py,,1967,,323,sim,186.000,1967,II,Słowiński Park Narodowy 1.jpg,so_wd,sim,so_wd
+1619225,PL,Bory Tucholskie National Park,vintetres_fonte_2.py,46.13,1996-07-01,,46,sim,46.130,1996,,Witacz w Parku Narodowym Bory Tucholskie 03.07.10 p.jpg,sim,sim,
+6870388,PL,Parque Nacional Białowieża,vintetres_fonte_2.py,105.2,1932-08-11,,105,sim,105.173,1932,II,Bialowieza National Park in Poland0029.JPG,sim,sim,so_wd
+834893,MY,Parque Kinabalu,vintequatro_fonte_1.py,754.0,1964,,754,sim,753.700,1964,II,Kinabalu Sabah Borneo Kampong Kundasang 2.jpg,sim,sim,so_wd
+370159,MY,Bako National Park,vintequatro_fonte_1.py,27.27,1957,,27,sim,27.000,1957,II,797 - Bako NationalparkPANORAMA.JPG,sim,sim,so_wd
+1097024,MY,Tunku Abdul Rahman National Park,vintequatro_fonte_1.py,49.29,1974,,49,sim,49.290,1974,II,"Manukan, Mamutik & Sulug - Happy Islands retouched.jpg",sim,sim,so_wd
+1974550,MY,Crocker Range National Park,vintequatro_fonte_1.py,1399.0,1984,,0,sim,,1984,II,,so_ficha,sim,so_wd
+2780219,MY,Turtle Islands National Park,vintequatro_fonte_1.py,,1977-10-01,,0,sim,,1977,II,Turtle Islands National Park.jpg,,sim,so_wd
+3663554,MY,Parque Nacional de Endau Rompin,vintequatro_fonte_1.py,,1993,,881,sim,483.640,1993,II,Kincin.jpg,so_wd,sim,so_wd
+4868577,MY,Batang Ai National Park,vintequatro_fonte_1.py,24.0,1991,,0,sim,,1991,II,,so_ficha,sim,so_wd
+6441143,MY,Parque Nacional de Kubah,vintequatro_fonte_1.py,,1989,,23,sim,22.850,,II,Kubah waterafall at morning.jpg,so_wd,so_ficha,so_wd
+6441519,MY,Kuching Wetlands National Park,vintequatro_fonte_1.py,,1992,,0,sim,,1992,II,Kucking wetlands beach.JPG,,sim,so_wd
+6481482,MY,Lambir Hills National Park,vintequatro_fonte_1.py,69.52,1975,,0,sim,,1975,II,Rainforest understory in Lambir Hills National Park.jpg,so_ficha,sim,so_wd
+6663421,MY,Loagan Bunut National Park,vintequatro_fonte_1.py,100.0,1990-01-01,,0,sim,,1990,II,,so_ficha,sim,so_wd
+6744949,MY,Maludam National Park,vintequatro_fonte_1.py,432.0,2000,,0,sim,,2000,II,,so_ficha,sim,so_wd
+7162231,MY,Penang National Park,vintequatro_fonte_1.py,,2003,,0,sim,,2003,II,Monkeybeach08.jpg,,sim,so_wd
+7259254,MY,Pulau Tiga National Park,vintequatro_fonte_1.py,158.0,1978,,0,sim,,1978,II,,so_ficha,sim,so_wd
+7259564,MY,Pulong Tau National Park,vintequatro_fonte_1.py,,,,0,sim,,1998,II,Batu Lawi.jpg,,so_wd,so_wd
+7446357,MY,Gunung Ledang National Park,vintequatro_fonte_1.py,,2005,,86,sim,86.114,2003,II,,so_wd,nao,so_wd
+7446382,MY,Similajau National Park,vintequatro_fonte_1.py,89.96,1976,,0,sim,,1976,,,so_ficha,sim,
+7447487,MY,Selangor State Park,vintequatro_fonte_1.py,,2007-01-25,,914,sim,914.410,2007,,,so_wd,sim,
+7689242,MY,Tawau Hills National Park,vintequatro_fonte_1.py,279.72,1979,,0,sim,,1979,II,Table Waterfall at Tawau Hills Park - panoramio.jpg,so_ficha,sim,so_wd
+14206230,MY,Belum Temenggor Forest Reserve,vintequatro_fonte_1.py,,,,117000,sim,117000.000,2003,,Temenggor Lake.jpg,so_wd,so_wd,
+17053782,MY,Miri-Sibuti Coral Reef National Park,vintequatro_fonte_1.py,,2007,,0,sim,,,,,,so_ficha,
+20452389,MY,Tanjung Piai National Park,vintequatro_fonte_1.py,,,,3,sim,3.250,,II,Tanjung Piai statue.JPG,so_wd,,so_wd
+65071172,MY,Parque Nacional Gunung Gading,vintequatro_fonte_1.py,,1983,,44,sim,43.600,1983,II,Waterfall in Mt Gading NP - panoramio.jpg,so_wd,sim,so_wd
+133831730,MY,Kinabatangan Wildlife Sanctuary,vintequatro_fonte_1.py,,,,270,sim,270.000,1997,,RiversOfSabah SungaiKinabatangan-01.jpg,so_wd,so_wd,
+131875,LK,Udawalawe National Park,vintecinco_fonte_1.py,308.21,1972-06-30,,308,sim,308.210,1972,II,Eléphant-Uda Walawe National Park (6).jpg,sim,sim,so_wd
+1530863,LK,Parque Nacional de Yala,vintecinco_fonte_1.py,978.81,1938,,2,sim,1.512,1937,II,Yala Beach.jpg,nao,nao,so_wd
+1630245,LK,Horton Plains National Park,vintecinco_fonte_1.py,31.6,1988,,32,sim,31.600,1969,II,SL Horton Plains NP asv2020-01 img08.jpg,sim,nao,so_wd
+2003663,LK,Parque Nacional Bundala,vintecinco_fonte_1.py,,1993-01-04,,62,sim,62.000,1993,II,SL Bundala NP asv2020-01 img05.jpg,so_wd,sim,so_wd
+3524793,LK,Wilpattu National Park,vintecinco_fonte_1.py,,1938,,1085,sim,1085.000,1938,II,"Himantopus himantopus -Wilpattu National Park, Sri Lanka-8.jpg",so_wd,sim,so_wd
+4761937,LK,Angammedilla National Park,vintecinco_fonte_1.py,75.29,2006-06-06,,75,sim,75.000,2006,II,Polonnaruwa-panta.jpg,sim,sim,so_wd
+5460051,LK,Flood Plains National Park,vintecinco_fonte_1.py,173.5,1984-08-07,,0,sim,,1984,II,,so_ficha,sim,so_wd
+5517737,LK,Gal Oya National Park,vintecinco_fonte_1.py,259.0,1954-02-12,,259,sim,259.000,1954,II,Gal Oya National Park (Senanayake Samudhraya).JPG,sim,sim,so_wd
+5519450,LK,Galway's Land National Park,vintecinco_fonte_1.py,0.27,2006-05-18,,0,sim,,1938,II,SL Nuwara Eliya asv2020-01 img02 Galways NP.jpg,so_ficha,nao,so_wd
+5760601,LK,Hikkaduwa National Park,vintecinco_fonte_1.py,1.02,2002,,0,sim,,2002,II,"Name board, Hikkaduwa National Park.jpg",so_ficha,sim,so_wd
+5902508,LK,Horagolla National Park,vintecinco_fonte_1.py,0.33,2004,,0,sim,,1973,II,,so_ficha,nao,so_wd
+6378661,LK,Parque Nacional de Kaudulla,vintecinco_fonte_1.py,69.0,2002-04-01,,0,sim,,2002,II,Thimindu 2009 12 31 Kaudulla Pompadour Green Pigeon 1.jpg,so_ficha,sim,so_wd
+6443439,LK,Kumana National Park,vintecinco_fonte_1.py,,1970-01-20,,357,sim,356.640,1970,II,Kumana National Park (Kudumbigala Sanctuary).JPG,so_wd,sim,so_wd
+6473508,LK,Lahugala Kitulana National Park,vintecinco_fonte_1.py,15.54,1980-10-31,,0,sim,,1980,II,,so_ficha,sim,so_wd
+6704482,LK,Lunugamvehera National Park,vintecinco_fonte_1.py,234.99,1995-12-08,,0,sim,,1995,II,Landscape with elephant at Lunugamvehera National Park.JPG,so_ficha,sim,so_wd
+6728863,LK,Maduru Oya National Park,vintecinco_fonte_1.py,588.5,1983-11-09,,0,sim,,1983,II,Maduru Oya National Park grassland.jpg,so_ficha,sim,so_wd
+7193301,LK,Pigeon Island National Park,vintecinco_fonte_1.py,4.71,2003-06-24,,0,sim,,2003,II,Sri Lanka-Trincomalee-Pigeon Island.JPG,so_ficha,sim,so_wd
+7559309,LK,Somawathiya National Park,vintecinco_fonte_1.py,376.46,1986-09-02,,0,sim,,1966,II,"Somawathiya National Park, Sri Lanka.jpg",so_ficha,nao,so_wd
+7902105,LK,Ussangoda,vintecinco_fonte_1.py,3.49,2010-05-06,,0,sim,,2010,II,SL Ussangoda NP asv2020-01 img06.jpg,so_ficha,sim,so_wd
+7971410,LK,Wasgamuwa National Park,vintecinco_fonte_1.py,,1984-08-07,,393,sim,393.220,1984,II,WasgamuwaNationalPark-September2014 (1).JPG,so_wd,sim,so_wd
+15253488,LK,Minneriya National Park,vintecinco_fonte_1.py,88.89,1997-08-12,,89,sim,89.000,1997,II,Birds at the Minneriya-Giritale National Park.jpg,sim,sim,so_wd
+24044791,LK,Delft National Park,vintecinco_fonte_1.py,18.46,2015-06-22,,18,sim,18.000,2015,II,Wild horses (Delft Island).JPG,nao,sim,so_wd
+24044820,LK,Adam's Bridge Marine National Park,vintecinco_fonte_1.py,189.9,2015-06-22,,190,sim,190.000,2015,,Adams Bridge aerial.jpg,sim,sim,
+24943916,LK,Chundikkulam National Park,vintecinco_fonte_1.py,195.65,2015-06-22,,196,sim,196.000,2015,II,Spot them.jpg,sim,sim,so_wd
+25056724,LK,Madhu Road National Park,vintecinco_fonte_1.py,,2015-06-22,,0,sim,,,II,,,so_ficha,so_wd
+112854,CR,Parque Nacional Manuel Antonio,vinteseis_fonte_1.py,,1972,,682,sim,682.000,1972,II,Manuel Antonio CRI 07 2016 7495.jpg,so_wd,sim,so_wd
+602120,CR,Parque Nacional Tortuguero,vinteseis_fonte_1.py,,1975,,312,sim,312.000,1975,II,Tortuguero caribbean coast.jpg,so_wd,sim,so_wd
+773878,CR,Poás Volcano National Park,vinteseis_fonte_1.py,,1971-01-25,,66,sim,65.590,1971,II,Poas crater.jpg,so_wd,sim,so_wd
+969125,CR,Irazú Volcano National Park,vinteseis_fonte_1.py,,1955-08-09,,0,sim,,1955,II,Irazu Volcano.JPG,,sim,so_wd
+1154052,CR,Santa Rosa National Park,vinteseis_fonte_1.py,,1966-07-01,,0,sim,,1972,II,Santa Rosa National Park.jpg,,nao,so_wd
+1189526,CR,Parque Nacional Vulcão Arenal,vinteseis_fonte_1.py,121.24,1991,,0,sim,,1991,II,Volcan Arenal Costa Rica 0065.JPG,so_ficha,sim,so_wd
+1431228,CR,Rincón de la Vieja National Park,vinteseis_fonte_1.py,,1973-10-23,,144,sim,143.530,1973,II,Guanacaste National Park.jpg,so_wd,sim,so_wd
+1587862,CR,Guanacaste National Park,vinteseis_fonte_1.py,340.0,,,0,sim,,1991,II,Guanacaste National Park.jpg,so_ficha,so_wd,so_wd
+1757413,CR,Braulio Carrillo National Park,vinteseis_fonte_1.py,,1978,,476,sim,475.860,1978,II,BraulioCarrillo1.jpg,so_wd,sim,so_wd
+1968749,CR,Barra Honda National Park,vinteseis_fonte_1.py,23.0,1974,,0,sim,,1974,II,Barra Honda National Park 01.JPG,so_ficha,sim,so_wd
+1968766,CR,Carara National Park,vinteseis_fonte_1.py,,1998,,52,sim,52.000,1978,II,Carara Entrance.jpg,so_wd,nao,so_wd
+2546988,CR,Cahuita National Park,vinteseis_fonte_1.py,,,,244,sim,243.920,1978,II,"Cahuita national park, Costa Rica.jpg",so_wd,so_wd,so_wd
+3244192,CR,Chirripó National Park,vinteseis_fonte_1.py,,1975-08-19,,501,sim,501.240,1975,II,Chirripo.jpg,so_wd,sim,so_wd
+3364525,CR,Marino Ballena National Park,vinteseis_fonte_1.py,53.31,1992-06-09,,0,sim,,1992,II,Parque-Marino-Ballena-Costa-Rica.jpg,so_ficha,sim,so_wd
+4175950,CR,Juan Castro Blanco National Park,vinteseis_fonte_1.py,,1992-04-22,,0,sim,,1992,II,,,sim,so_wd
+4315024,CR,Parque Nacional Marinho Las Baulas,vinteseis_fonte_1.py,,,,220,sim,220.000,1991,II,Las Baulas National Marine Park Panorama 3 CRI 08 2009.jpg,so_wd,so_wd,so_wd
+4502059,CR,Parque Nacional Barbilla,vinteseis_fonte_1.py,119.38,1998,,0,sim,,1982,II,BarbillaNationalPark.jpg,so_ficha,nao,so_wd
+4551358,CR,Tenorio Volcano National Park,vinteseis_fonte_1.py,129.0,1976,,129,sim,129.030,1976,II,Rio celeste Fall 1.JPG,sim,sim,so_wd
+4551539,CR,Piedras Blancas National Park,vinteseis_fonte_1.py,,,,0,sim,,1991,II,"Rainforest near Golfito, Costa Rica.jpg",,so_wd,so_wd
+4552189,CR,Parque Nacional La Cangreja,vinteseis_fonte_1.py,,,,25,sim,25.190,2003,II,Nature in Costa Rica.jpg,so_wd,so_wd,so_wd
+4552264,CR,Tapantí National Park,vinteseis_fonte_1.py,583.2,1982-02-01,,583,sim,583.200,1982,II,Tapanti.jpg,sim,sim,so_wd
+4552273,CR,Turrialba Volcano National Park,vinteseis_fonte_1.py,,1955-07-30,,0,sim,,1955,II,Turrialba Volcano cone Sept 2005 .jpg,,sim,so_wd
+5280758,CR,Diriá National Park,vinteseis_fonte_1.py,,2004,,0,sim,,1991,II,,,nao,so_wd
+6062995,CR,Cocos Island National Park,vinteseis_fonte_1.py,,1978,,1998,sim,1997.900,1978,II,Isla del Coco-chatham beach.jpg,so_wd,sim,so_wd
+6063008,CR,Los Quetzales National Park,vinteseis_fonte_1.py,,2006,,0,sim,,2006,,Pharomachrus mocinno - Parque Nacional Los Quetzales 01.jpg,,sim,
+11697913,CR,Palo Verde National Park,vinteseis_fonte_1.py,184.0,1978,,183,sim,182.550,1978,II,PaloVerdeRocaview.jpg,sim,sim,so_wd
+376436,GR,Vikos–Aoös National Park,vintesete_fonte_1.py,,1973-08-20,,128,sim,126.000,1973,II,Zagori Vikos gorge Oxia towards Vikos.jpg,so_wd,sim,so_wd
+921082,GR,National Marine Park of Zakynthos,vintesete_fonte_1.py,,1999,,104,sim,104.330,1999,IV,Marathonisi.jpg,so_wd,sim,so_wd
+1988901,GR,Prespa National Park,vintesete_fonte_1.py,,2009,,266,sim,250.000,1974,,St.Ahil from Langi.JPG,so_wd,nao,
+1989158,GR,Pindus National Park,vintesete_fonte_1.py,,1966,,1463,sim,1462.590,2005,VI,Pindus old bridge 3.jpg,so_wd,nao,so_wd
+3364522,GR,Ainos National Park,vintesete_fonte_1.py,28.31,1962,,28,sim,27.794,1962,II,Mount-Aenos.JPG,nao,sim,so_wd
+4121671,GR,Axios-Loudias-Aliakmonas Delta National Park,vintesete_fonte_1.py,337.79,2009,,338,sim,337.790,1971,VI,Parc Axios wiki.png,sim,nao,so_wd
+6063067,GR,Parnassos National Park,vintesete_fonte_1.py,,1938,,35,sim,35.130,,,Mt. Parnassus.jpg,so_wd,so_ficha,
+6879409,GR,Missolonghi–Aitoliko Lagoons,vintesete_fonte_1.py,,2006,,44,sim,44.200,,VI,Λιμνοθάλασσα Μεσολογγίου - Αιτωλικού 10.jpg,so_wd,so_ficha,so_wd
+12876742,GR,National Park of Eastern Macedonia and Thrace,vintesete_fonte_1.py,929.47,2008,,929,sim,929.470,2008,V,20100215 Vistonida Lake Xanthi Prefecture Thrace Greece.jpg,sim,sim,so_wd
+12876743,GR,Evros Delta National Park,vintesete_fonte_1.py,128.96,,,129,sim,128.960,1977,II,Gka3469.jpeg(2).jpg,sim,so_wd,so_wd
+12876746,GR,Schinias Marathon National Park,vintesete_fonte_1.py,14.39,2000,,14,sim,14.390,2000,IV,"Cygnus cygnus, Schinias, Marathon.jpg",sim,sim,so_wd
+12876748,GR,North Pindos National Park,vintesete_fonte_1.py,,2005,,1969,sim,1969.470,,,Vikos-gorge.jpg,so_wd,so_ficha,
+12876760,GR,Olympos National Park,vintesete_fonte_1.py,,1938-06-09,,40,sim,40.000,1981,,Olympus National Park 27.jpg,so_wd,nao,
+16331019,GR,Kotychi and Strofylia Wetlands National Park,vintesete_fonte_1.py,159.75,2009,,160,sim,159.750,2009,VI,Δάσος Καλόγριας 06.jpg,sim,sim,so_wd
+17574890,GR,Skiritida forest,vintesete_fonte_1.py,,,,0,sim,,,,Skiritida forest.jpg,,,
+21283530,GR,Chelmos-Vouraikos National Park,vintesete_fonte_1.py,,2009,,54,sim,54.400,,,Krathis river.jpg,so_wd,so_ficha,
+24953272,GR,Dadia-Lefkimi-Soufli Forest National Park,vintesete_fonte_1.py,428.0,2006,,428,sim,428.000,2006,VI,2003-11-Dadia-DSCN0027.jpg,sim,sim,so_wd
+24953273,GR,Amvrakikos Wetlands National Park,vintesete_fonte_1.py,287.63,2008,,287,sim,287.000,,VI,Ambracian Gulf 158.jpg,sim,so_ficha,so_wd
+24953275,GR,Rodopi Mountain Range National Park,vintesete_fonte_1.py,549.29,2009,,549,sim,549.290,2009,VI,Frakto.jpg,sim,sim,so_wd
+25510750,GR,Parnitha National Park,vintesete_fonte_1.py,,1961,,38,sim,38.120,,,Parnitha some snow 3 Feby 2010.jpg,so_wd,so_ficha,
+26001162,GR,Oiti National Park,vintesete_fonte_1.py,,1966,,37,sim,36.850,1971,VI,Oiti03.JPG,so_wd,nao,so_wd
+26046204,GR,Sounio National Park,vintesete_fonte_1.py,,1974,,35,sim,34.800,1974,VI,Attica 06-13 Sounion 18 Cape Sounion stitch.jpg,so_wd,sim,so_wd
+26710914,GR,National Park of Lakes Koronia-Volvi and the Macedonian Tempe,vintesete_fonte_1.py,159.28,2004,,159,sim,159.280,2004,VI,Καθρεφτισμός σύννεφων.jpg,sim,sim,so_wd
+26799672,GR,"National Park of Tzoumerka, Peristeri & Arachthos Gorge",vintesete_fonte_1.py,,2009,,820,sim,820.000,,,Plaka bridge1.jpg,so_wd,so_ficha,
+112032100,GR,Samaria National Park,vintesete_fonte_1.py,,1962,,49,sim,48.500,1962,II,Samaria Gorge 03.jpg,so_wd,sim,so_wd
+379080,KE,Forte Jesus,vinteoito_fonte_1.py,,,,0,sim,0.310,1593,,Fort JesusMombasa.jpg,so_wd,so_wd,
+458423,KE,Parque Nacional de Amboseli,vinteoito_fonte_1.py,392,1974,,392,sim,392.000,1974,II,Elephants Kili 2.jpg,sim,sim,so_wd
+319356,KE,Parque Nacional Aberdares,vinteoito_fonte_1.py,767,1950,,766,sim,766.000,1950,II,Aberdare gate.JPG,sim,sim,so_wd
+313071,KE,Lake Nakuru National Park,vinteoito_fonte_1.py,188,1961,,188,sim,188.000,1967,II,Flamingoes-Lake Nakuru.jpg,sim,nao,so_wd
+739993,KE,Parque Nacional de Nairobi,vinteoito_fonte_1.py,117.21,1946,,117,sim,117.210,1946,II,A lone giraffe in Nairobi National Park.jpg,sim,sim,so_wd
+762107,KE,Shaba National Reserve,vinteoito_fonte_1.py,239.1,1974,,239,sim,239.100,1974,II,Shaba reserve Kenya mountains.jpg,sim,sim,so_wd
+1001903,KE,Buffalo Springs National Reserve,vinteoito_fonte_1.py,131,,,131,sim,131.000,1985,II,Buffalo Springs NP - panoramio.jpg,sim,so_wd,so_wd
+624443,KE,Arabuko Sokoke National Park,vinteoito_fonte_1.py,,,,0,sim,,1990,II,The road in Arabuko Sokoke Forest - panoramio.jpg,,so_wd,so_wd
+1107102,KE,Watamu Marine National Park,vinteoito_fonte_1.py,,1968,,42,sim,10.000,1968,II,Watamu Marine Park.JPG,so_wd,sim,so_wd
+1368818,KE,Parque Nacional do Este de Tsavo,vinteoito_fonte_1.py,,1948,,11747,sim,11747.000,1948,II,TsavoGate67.jpg,so_wd,sim,so_wd
+1380559,KE,Sibiloi National Park,vinteoito_fonte_1.py,1570.85,1973,,1571,sim,1570.850,1973,II,,sim,sim,so_wd
+1516724,KE,Marsabit National Park,vinteoito_fonte_1.py,1554,1949,,1554,sim,1554.000,1949,II,Marsabit-Moyale Rd.jpg,sim,sim,so_wd
+1537314,KE,Kisite-Mpunguti Marine National Park,vinteoito_fonte_1.py,,,,0,sim,,1978,II,Kisiti med delfiner lo.jpg,,so_wd,so_wd
+1549127,KE,Ruma National Park,vinteoito_fonte_1.py,120,1983,,120,sim,120.000,1983,II,Girafe de Rostchild.jpg,sim,sim,so_wd
+1602738,KE,Parque Nacional Tsavo West,vinteoito_fonte_1.py,9065,1948,,9065,sim,9065.000,1948,II,TsavoDawn.jpg,sim,sim,so_wd
+1603133,KE,Hell's Gate National Park,vinteoito_fonte_1.py,68.25,1984,,0,sim,,1984,II,Hellsgate.jpg,so_ficha,sim,so_wd
+1636810,KE,Saiwa Swamp National Park,vinteoito_fonte_1.py,3,1974,,0,sim,,1974,II,Sitatoenga.jpg,so_ficha,sim,so_wd
+1639468,KE,Parque Nacional e Floresta Natural do Monte Quénia,vinteoito_fonte_1.py,,1949,,2023,sim,693.390,1949,II,Mount Kenya and the Gregory Glacier.jpg,so_wd,sim,so_wd
+1755551,KE,Meru National Park,vinteoito_fonte_1.py,870.44,1966,,870,sim,870.000,1966,II,Mt Meru.jpg,sim,sim,so_wd
+1784196,KE,Kora National Park,vinteoito_fonte_1.py,1788,1989,,0,sim,,1989,II,DM-SD-02-04679.jpg,so_ficha,sim,so_wd
+1817380,KE,Samburu National Reserve,vinteoito_fonte_1.py,165,1985,,165,sim,165.000,1985,II,Reserve samburu faune 2.jpg,sim,sim,so_wd
+1887395,KE,Malindi Marine National Park,vinteoito_fonte_1.py,,,,6,sim,6.000,1968,,Malindi Marine National Park 02.jpg,so_wd,so_wd,
+3845176,KE,Mount Longonot National Park,vinteoito_fonte_1.py,,,,0,sim,,,,Copy of IMG 1654.jpg,,,
+5118629,KE,Chyulu Hills,vinteoito_fonte_1.py,,1983,,741,sim,741.000,1983,II,"Tsavo West National Park, Kenya (53493414096).jpg",so_wd,sim,so_wd
+6897052,KE,Mombasa Marine National Park and Reserve,vinteoito_fonte_1.py,,,,200,sim,200.000,1986,,Wooden boat off-shore in Mombasa's Marine Park.jpg,so_wd,so_wd,
+10589778,KE,Mount Elgons national park,vinteoito_fonte_1.py,169,1968,,169,sim,169.000,,,,sim,so_ficha,
+19597810,KE,Parque Nacional Malka Mari,vinteoito_fonte_1.py,,1989,II,876,sim,876.000,1989,II,,so_wd,sim,sim
+65258,IR,Sorkheh Hesar National Park,vintenove_fonte_1.py,,1980,,92,sim,86.940,,,"Alborz mountains,Park e Sorkh e Hesar,Javadiyeh,Tehran ردیف و منظم - panoramio.jpg",so_wd,so_ficha,
+559054,IR,Khar Turan National Park,vintenove_fonte_1.py,,,,14415,sim,14415.230,1972,,پارک ملی توران.jpg,so_wd,so_wd,
+1255386,IR,Golestan National Park,vintenove_fonte_1.py,918.95,,,919,sim,909.600,1976,II,Golestan jungle.jpg,sim,so_wd,so_wd
+1518527,IR,Parque Nacional de Kavir,vintenove_fonte_1.py,,1982,,6912,sim,4422.120,1964,II,KavirNP Iran L7 aug00sep01.jpg,so_wd,nao,so_wd
+4494429,IR,Khabr National Park and Ruchun Wildlife Refuge,vintenove_fonte_1.py,,,,1500,sim,1499.820,1999,II,Khabr national park.jpg,so_wd,so_wd,so_wd
+5709313,IR,Bujagh National Park,vintenove_fonte_1.py,,,II,35,sim,34.770,1975,II,Bojagh.jpg,so_wd,so_wd,sim
+5710639,IR,Kantal National Park,vintenove_fonte_1.py,69.91,2011-10-05,,70,sim,69.910,,,,sim,so_ficha,
+5711198,IR,Sarigol National Park,vintenove_fonte_1.py,70.37,,II,70,sim,70.380,,II,,sim,,sim
+5727821,IR,Kolah Qazi National Park and Wildlife Refuge,vintenove_fonte_1.py,471.42,,II,473,sim,472.620,,,,sim,,so_ficha
+5775353,IR,Kiasar National Park,vintenove_fonte_1.py,,,II,93,sim,92.650,,,,so_wd,,so_ficha
+5867548,IR,Bamou National Park,vintenove_fonte_1.py,480.75,,II,482,sim,482.110,,II,,sim,,sim
+5905836,IR,Nakhilu Marine National Park,vintenove_fonte_1.py,,2008-02-01,II,204,sim,204.340,,,,so_wd,so_ficha,so_ficha
+5907119,IR,Salook National Park,vintenove_fonte_1.py,82.31,,II,82,sim,82.310,,II,,sim,,sim
+5933828,IR,Paband National Park,vintenove_fonte_1.py,,,II,277,sim,277.170,,,,so_wd,,so_ficha
+5940996,IR,Urmia Lake National Park,vintenove_fonte_1.py,,1973,,5700,sim,5700.000,,,,so_wd,so_ficha,
+5952148,IR,Tang-e Sayad National Park,vintenove_fonte_1.py,,,II,44,sim,43.720,,II,,so_wd,,sim
+5954394,IR,Nayband National Marine Park,vintenove_fonte_1.py,,,II,478,sim,477.590,,V,پارک ملی دریایی نایبند.jpg,so_wd,,nao
+6488503,IR,Lar National Park,vintenove_fonte_1.py,,1976,,358,sim,357.650,1976,II,Lar National Park by HADI 52.jpg,so_wd,sim,so_wd
+6630653,IR,Parque Nacional Tandooreh,vintenove_fonte_1.py,355.4,1982,,355,sim,355.420,,,Tandooreh National Park.JPG,sim,so_ficha,
+16047743,IR,Dez National park,vintenove_fonte_1.py,41.18,2010-12-13,,41,sim,41.180,,,DezReservoir-June2016.jpg,sim,so_ficha,
+22678655,IR,Dena,vintenove_fonte_1.py,,,,258,sim,258.390,,,Dena National Park (Central Dena Range) by HADI 01.jpg,so_wd,,
+28712662,IR,Qamishloo National Park,vintenove_fonte_1.py,298.86,,II,299,sim,298.860,,,صحرا۱۱۱۱۱۱۱۱۱۱۱۱۱۱۱۱۱۱۱۱۱۱.jpg,sim,,so_ficha
+31068113,IR,Mouteh National Park and Wildlife Refuge,vintenove_fonte_1.py,,,II,326,sim,325.720,,,,so_wd,,so_ficha
+56361064,IR,Karkheh National Park,vintenove_fonte_1.py,,,,75,sim,74.760,,,عبور رود کرخه از میان پارک ملی کرخه.jpg,so_wd,,
+56361537,IR,Black Mountain National Park,vintenove_fonte_1.py,,,II,783,sim,783.340,,,,so_wd,,so_ficha
+60787063,IR,Parque Nacional Khojir,vintenove_fonte_1.py,,1982,II,107,sim,106.920,,,Perfect2024.jpg,so_wd,so_ficha,so_ficha
+101410757,IR,Arasbaran national park,vintenove_fonte_1.py,89.41,2012-05-20,II,89,sim,89.230,2012,,Arasbaran 1399032708523820420602644.jpg,sim,sim,so_ficha
+105613070,IR,Zamen Ahoo National Park,vintenove_fonte_1.py,,,II,694,sim,693.580,,,,so_wd,,so_ficha
+105929473,IR,Seydva National Park,vintenove_fonte_1.py,73,,II,73,sim,73.000,,,,sim,,so_ficha
+23513,VN,Parque Nacional de Phong Nha-Kẻ Bàng,trintaum_fonte_1.py,,2001-12-12,,2201,sim,2200.550,2001,II,Phongnhatourism.jpg,so_wd,sim,so_wd
+125333,VN,Mũi Cà Mau National Park,trintaum_fonte_1.py,418.62,2003-07-14,,419,sim,418.620,2003,,Mui Ca Mau 005.JPG,sim,sim,
+286546,VN,Yok Don National Park,trintaum_fonte_1.py,1155.45,,,0,sim,,1986,II,Yokdon7.JPG,so_ficha,so_wd,so_wd
+377998,VN,Lo Go–Xa Mat National Park,trintaum_fonte_1.py,,2002,,192,sim,191.560,2002,II,,so_wd,sim,so_wd
+478280,VN,Parque Nacional Cúc Phương,trintaum_fonte_1.py,222,,,224,sim,224.080,1960,II,Cuc.Phuong.National.Park.jpg,sim,so_wd,so_wd
+586985,VN,Tram Chim National Park,trintaum_fonte_1.py,75.88,,,0,sim,,1998,II,Đồng cỏ và chim nước.jpg,so_ficha,so_wd,so_wd
+649680,VN,Bach Ma National Park,trintaum_fonte_1.py,220.3,,,220,sim,220.000,1986,II,Bach Ma NP2.jpg,sim,so_wd,so_wd
+692472,VN,Phuoc Binh National Park,trintaum_fonte_1.py,198.14,2006-06-08,,0,sim,,2006,II,Phuoc Binh from National Parks office.jpg,so_ficha,sim,so_wd
+770339,VN,Ben En National Park,trintaum_fonte_1.py,147.35,1992-01-27,,14735,sim,14735.000,1992,II,Lake Song Muc.jpg,nao,sim,so_wd
+1134517,VN,Ba Vi National Park,trintaum_fonte_1.py,108.15,1991,,0,sim,,1991,II,"Ba Vì National Park, foggy road.jpg",so_ficha,sim,so_wd
+1137913,VN,Hoang Lien National Park,trintaum_fonte_1.py,298.45,2002,,0,sim,,2006,II,Hoang Lien.jpg,so_ficha,nao,so_wd
+1258339,VN,Parque nacional de Con Dao,trintaum_fonte_1.py,,1993,,0,sim,,1993,II,Côn Đảo National Park.jpg,,sim,so_wd
+1320113,VN,Nui Chua National Park,trintaum_fonte_1.py,,2003-07-09,,299,sim,298.650,2003,II,"Turtle Nesting Beach, Nui Chua National Park.jpg",so_wd,sim,so_wd
+1320437,VN,Parque Nacional Chư Yang Sin,trintaum_fonte_1.py,589.47,2002-07-12,,0,sim,,2002,II,Krongkma4.jpg,so_ficha,sim,so_wd
+1421202,VN,Parque Nacional de Cat Tien,trintaum_fonte_1.py,,,,739,sim,738.780,1978,II,"Cat Tien National Park, Vietnam.jpg",so_wd,so_wd,so_wd
+1536917,VN,U Minh Thuong National Park,trintaum_fonte_1.py,80.53,2002-01-14,,0,sim,,2002,II,RungUMinh1.jpg,so_ficha,sim,so_wd
+1537215,VN,Cat Ba National Park,trintaum_fonte_1.py,,1986-03-31,,262,sim,262.410,1986,II,Cat Ba national park.JPG,so_wd,sim,so_wd
+1583627,VN,Xuan Thuy National Park,trintaum_fonte_1.py,71,2003-01-02,,71,sim,71.000,2003,II,Landscape Xuan Thuy National Park.JPG,sim,sim,so_wd
+1749057,VN,Tam Dao National Park,trintaum_fonte_1.py,368.83,1996,,0,sim,,1996,II,Tam Dao mountain range.jpg,so_ficha,sim,so_wd
+1749599,VN,Phu Quoc National Park,trintaum_fonte_1.py,314.22,2001-06-08,,0,sim,,2001,II,Phu quoc plage sao.jpg,so_ficha,sim,so_wd
+1749733,VN,Parque Nacional Xuân Sơn,trintaum_fonte_1.py,150.48,2002,,0,sim,,1986,II,Xuan Son 3.jpg,so_ficha,nao,so_wd
+1749839,VN,Kon Ka Kinh National Park,trintaum_fonte_1.py,417.8,2002-11-25,,421,sim,420.570,2002,II,,sim,sim,so_wd
+1934378,VN,Chu Mom Ray National Park,trintaum_fonte_1.py,566.21,2002-07-30,,0,sim,,2002,II,,so_ficha,sim,so_wd
+1968747,VN,Ba Bể National Park,trintaum_fonte_1.py,,1992,,100,sim,100.480,1992,,Ba Be Lake 6464.jpg,so_wd,sim,
+2610809,VN,Pu Mat National Park,trintaum_fonte_1.py,,2001-11-08,,0,sim,,2001,II,,,sim,so_wd
+3895700,VN,Bai Tu Long National Park,trintaum_fonte_1.py,157.83,2001,,0,sim,,2001,II,Bái Tử Long.jpg,so_ficha,sim,so_wd
+3895701,VN,Bidoup Núi Bà National Park,trintaum_fonte_1.py,,2004,,697,sim,696.626,2004,II,Pine trees in Bidoup-Nui Ba National Park.jpg,so_wd,sim,so_wd
+3895703,VN,Bu Gia Map National Park,trintaum_fonte_1.py,260.32,2002,,0,sim,,,II,,so_ficha,so_ficha,so_wd
+3895714,VN,Parque Nacional U Minh Hạ,trintaum_fonte_1.py,82.86,2006-01-20,,0,sim,,2006,II,Chuối tại rừng U Minh hạ.jpg,so_ficha,sim,so_wd
+11697940,VN,Vu Quang National Park,trintaum_fonte_1.py,550.29,2002,,0,sim,,2002,II,,so_ficha,sim,so_wd
+117835609,VN,Tà Đùng National Park,trintaum_fonte_1.py,209.38,2018-02-08,,209,sim,209.377,2018,,,sim,sim,
+152994,NL,Parque Nacional De Groote Peel,sempais_fonte_1.py,,1993,,15,sim,15.000,1993,II,Netherlands Grote Peel lake.jpg,so_wd,sim,so_wd
+774464,NL,Zuid-Kennemerland National Park,sempais_fonte_1.py,38,1995,,38,sim,38.000,1995,II,Duinen in Nationaal Park Zuid-Kennemerland.jpg,sim,sim,so_wd
+1030114,NL,Utrechtse Heuvelrug National Park,sempais_fonte_1.py,,2003,,113,sim,100.000,2003,II,Utrechtse Heuvelrug Egelmeer.jpg,so_wd,sim,so_wd
+1113318,NL,Drents-Friese Wold National Park,sempais_fonte_1.py,61,2000,,61,sim,55.516,1999,II,Aekingerzand Nationaal Park Drents-Friese Wold4.jpg,nao,nao,so_wd
+1623374,NL,Hoge Veluwe National Park,sempais_fonte_1.py,55,1935,,55,sim,55.000,1934,II,De Hoge Veluwe landscape.jpg,sim,nao,so_wd
+1651298,NL,Lauwersmeer National Park,sempais_fonte_1.py,60,2003-11-12,,60,sim,60.000,2003,II,"Beeldmerk Lauwersmeer, omgeving Zoutkamp (cropped).JPG",sim,sim,so_wd
+1651303,NL,Dwingelderveld National Park,sempais_fonte_1.py,,1991,,38,sim,37.660,1991,II,Heide op het Dwingelderveld.JPG,so_wd,sim,so_wd
+1651381,NL,Schiermonnikoog National Park,sempais_fonte_1.py,,1989,,68,sim,54.000,1989,II,Kwelder op Schiermonnikoog.JPG,so_wd,sim,so_wd
+1651436,NL,De Alde Feanen National Park,sempais_fonte_1.py,,2006,,34,sim,23.000,2006,II,De Alde Feanen - 1.jpg,so_wd,sim,so_wd
+1702806,NL,Drentsche Aa National Park,sempais_fonte_1.py,,2002,,106,sim,105.837,2002,II,Kymmelsberg Schipborg.jpg,so_wd,sim,so_wd
+1702815,NL,Weerribben-Wieden National Park,sempais_fonte_1.py,,1992,,9000,sim,9000.000,1882,II,Weerribben (Overijssel) 20041105 2383.jpg,so_wd,nao,so_wd
+1702823,NL,Sallandse Heuvelrug National Park,sempais_fonte_1.py,35,2004,,35,sim,35.000,2004,II,Sallandseheuvelrug gr.jpg,sim,sim,so_wd
+1702833,NL,Parque Nacional De Biesbosch,sempais_fonte_1.py,90,1994,,90,sim,89.800,1994,II,Biesbosch 1.jpg,sim,sim,so_wd
+1702843,NL,Dunes of Texel National Park,sempais_fonte_1.py,,2002,,47,sim,46.852,2002,II,De Nederlanden.jpg,so_wd,sim,so_wd
+1702950,NL,De Maasduinen National Park,sempais_fonte_1.py,45,1996,,45,sim,45.000,1996,II,"Tussen Wellerlooi en Twisteden, meer in Maasduinen 2009-08-16 18.30.JPG",sim,sim,so_wd
+1703017,NL,Oosterschelde National Park,sempais_fonte_1.py,,2002-05-08,,380,sim,370.000,2002,II,Deltawerke-Oosterschelde-Sturmflutwehr Oosterscheldeseite.jpg,so_wd,sim,so_wd
+1703055,NL,Veluwezoom National Park,sempais_fonte_1.py,50,1930,,50,sim,50.000,1929,II,Nationaal Park Veluwezoom near Posbank.jpg,sim,nao,so_wd
+1703071,NL,Meinweg National Park,sempais_fonte_1.py,,1995,,21,sim,18.000,1995,II,Meinweg Heide.jpg,so_wd,sim,so_wd
+27306267,NL,Nieuw Land National Park,sempais_fonte_1.py,289,2018-10-01,,289,sim,289.000,2018,II,"Bomen hebben het moeilijk in het winderige klimaat op de voormalige zeebodem. Locatie, Oostvaardersplassen.jpg",sim,sim,so_wd
+84161251,NL,Van Gogh National Park,sempais_fonte_1.py,1200,2024-10-14,,0,sim,,,,Nuenen Van Gogh kerkje A.jpg,so_ficha,so_ficha,
+2017195,NL,Saba National Marine Park,sempais_fonte_1.py,13,1987,,0,sim,,2010,II,3814 aquaimages.jpg,so_ficha,nao,so_wd
+2198135,NL,Saba National Land Park,sempais_fonte_1.py,,,,0,sim,,2012,,Saba Weg zum Mount Scenery.jpg,,so_wd,
+2310064,NL,Saba Bank,sempais_fonte_1.py,,,,0,sim,,2010,II,Saba Bank underwater atoll composite image.png,,so_wd,so_wd
+2474005,NL,Washington Slagbaai National Park,sempais_fonte_1.py,,1969,,56,sim,56.000,1969,II,Washington-Slagbaai National Park (2446955129).jpg,so_wd,sim,so_wd
+2568630,NL,Sint Eustatius National Marine Park,sempais_fonte_1.py,,,,275,sim,275.000,1996,,Sint Eustatius from ISS.jpg,so_wd,so_wd,
+2642108,NL,Bonaire National Marine Park,sempais_fonte_1.py,,1979,,26,sim,26.000,1999,,Kleine Bonaire-Underwater life(js).jpg,so_wd,nao,
+4692149,NL,Quill/Boven National Park,sempais_fonte_1.py,,,,54,sim,54.000,1998,,Quill volcano on Sint Eustatius.jpg,so_wd,so_wd,
+175708,TH,Doi Pha Hom Pok National Park,sempais_fonte_2.py,524,,,524,sim,524.000,2000,II,Top of Doi Pha Hom Pok.jpg,sim,so_wd,so_wd
+913099,PS,Herodium,sempais_fonte_3.py,,,,0,sim,,-001,II,Herodium from above 2.jpg,,so_wd,so_wd
+3208694,MX,Barranca del Cupatitzio National Park,sempais_fonte_4.py,,1938-11-02,,5,sim,4.582,1938,II,Tzararacua.jpg,so_wd,sim,so_wd
+16579293,SC,Port Launay Marine National Park,sempais_fonte_5.py,,,,2,sim,1.579,,,Port Launay beach asv2024-10 img2.jpg,so_wd,,
+941989,PK,Saiful Muluk National Park,trintatres_fonte_1.py,,2003,,0,sim,,2003,,Lake Saiful Malook naran 08.jpg,,sim,
+1074949,PK,Chitral Gol National Park,trintatres_fonte_1.py,77.5,1984,,0,sim,,,II,Meadows of Chitral Gol National Park,so_ficha,so_ficha,so_wd
+1579682,PK,Parque Nacional Lal Suhanra,trintatres_fonte_1.py,,1972,,0,sim,,1972,V,Lal Suhanra National Park.jpg,,sim,so_wd
+1619398,PK,Hingol National Park,trintatres_fonte_1.py,,1988,,6100,sim,6100.000,1988,II,"Princess of Hope, Hingol National Park.jpg",so_wd,sim,so_wd
+1740711,PK,Khunjerab National Park,trintatres_fonte_1.py,2269.13,1975-04-29,,0,sim,,1975,II,Khanjerab national park.jpg,so_ficha,sim,so_wd
+1743664,PK,Kirthar National Park,trintatres_fonte_1.py,3087,1974-01-31,,3087,sim,3087.000,1974,II,PK Kirthar NP asv2020-02 img18.jpg,sim,sim,so_wd
+2641970,PK,Parque Nacional Deosai,trintatres_fonte_1.py,,1993,,3464,sim,3464.000,1993,II,"The Land of Giants, Deosai.jpg",so_wd,sim,so_wd
+3242261,PK,Ayubia National Park,trintatres_fonte_1.py,33.12,1984,,33,sim,33.120,1984,,Ayubia National Park - a view of hills and trees in daylight.jpg,sim,sim,
+3243503,PK,Parque Nacional Colinas de Margalla,trintatres_fonte_1.py,173.86,1980,,0,sim,0.174,1980,V,Faisal Masjid seen from Margalla Hills.jpg,nao,sim,so_wd
+3248307,PK,Central Karakoram National Park,trintatres_fonte_1.py,,1993,,0,sim,,,II,K2 8611.jpg,,so_ficha,so_wd
+3311680,PK,Hazarganji-Chiltan National Park,trintatres_fonte_1.py,,1980,,0,sim,,1980,II,,,sim,so_wd
+3695304,PK,Toli Pir,trintatres_fonte_1.py,,2005,,0,sim,,,,Toli Peer16.jpg,,so_ficha,
+3695333,PK,Lulusar-Dudipatsar National Park,trintatres_fonte_1.py,,2003,,0,sim,,2003,,"Dudipatsar National Park, Kaghan Valley, Khyber Pakhtunkhwa, Pakistan.JPG",,sim,
+4973229,PK,Broghil Valley National Park,trintatres_fonte_1.py,,2010,,1147,sim,1147.440,,,,so_wd,so_ficha,
+6723535,PK,Machiara National Park,trintatres_fonte_1.py,,1996,,135,sim,135.320,1996,II,,so_wd,sim,so_wd
+9055975,PK,Ayub National Park,trintatres_fonte_1.py,,1959,,1,sim,1.267,1959,,Ayub national park garden.jpg,so_wd,sim,
+11697935,PK,Chinji National Park,trintatres_fonte_1.py,60.95,1987,,61,sim,60.950,1987,II,,sim,sim,so_wd
+64516800,PK,Parque Nacional Gumot,trintatres_fonte_1.py,,2004,,528,sim,528.150,2004,,,so_wd,sim,
+64854833,PK,Kala Chitta National Park,trintatres_fonte_1.py,,,,370,sim,369.650,2009,II,,so_wd,so_wd,so_wd
+64855101,PK,Shandur National Park,trintatres_fonte_1.py,,1993,,33,sim,33.120,2012,,,so_wd,nao,
+64855114,PK,Deva Vatala National Park,trintatres_fonte_1.py,,,,528,sim,528.150,2009,,,so_wd,so_wd,
+64856562,PK,Murree Kotli Sattian Kahuta National Park,trintatres_fonte_1.py,,,,576,sim,575.810,2009,II,,so_wd,so_wd,so_wd
+64856723,PK,Pir Lasura National Park,trintatres_fonte_1.py,,2005,,56,sim,56.250,2005,,,so_wd,sim,
+64857747,PK,Mahseer National Park,trintatres_fonte_1.py,,2010-12-15,,45,sim,45.000,2010,II,,so_wd,sim,so_wd
+64858252,PK,Qurumber National Park,trintatres_fonte_1.py,738,2011,,740,sim,740.000,2011,,,sim,sim,
+64858560,PK,Panjal Mastan National Park,trintatres_fonte_1.py,,2005,,50,sim,50.450,2005,,,so_wd,sim,
+29915032,PK,Manglot National Park,trintatres_fonte_1.py,7.11,1990,,7,sim,7.106,1990,IV,,sim,sim,so_wd
+136472869,PK,Himalaya National Park,trintatres_fonte_1.py,,,,2263,sim,2263.000,,II,,so_wd,,so_wd
+105753087,PK,Gurez National Park,trintatres_fonte_1.py,528.15,,,0,sim,,,,,so_ficha,,
+305169,CO,Parque Nacional Los Katios,trintaseis_fonte_1.py,720,,,720,sim,720.000,1974,II,,sim,so_wd,so_wd
+339555,CO,Las Hermosas National Natural Park,trintaseis_fonte_1.py,1250,1977,,124828,sim,124828.380,1977,II,Hermosas JAL.jpg,nao,sim,so_wd
+925217,CO,Parque Nacional Natural El Tuparro,trintaseis_fonte_1.py,5480,1970,,548,sim,548.000,1970,II,Over the currents.jpg,nao,sim,so_wd
+1068068,CO,El Cocuy National Park,trintaseis_fonte_1.py,3062,1977,,3059,sim,3058.790,1977,II,Pico Pan de Azucar.JPG,sim,sim,so_wd
+1094889,CO,Los Nevados National Natural Park,trintaseis_fonte_1.py,,1973,,614,sim,614.341,1973,II,Losnevados.jpg,so_wd,sim,so_wd
+1127981,CO,Chingaza National Natural Park,trintaseis_fonte_1.py,766,1977,,77,sim,76.600,1977,II,Presencia sagrada en las alturas (3377493789).jpg,nao,sim,so_wd
+1225209,CO,Parque Nacional Natural Tayrona,trintaseis_fonte_1.py,,,,225,sim,225.000,1969,II,2019 Santa Marta - Ensenadas en el Parque nacional natural Tayrona.jpg,so_wd,so_wd,so_wd
+1751847,CO,Sumapaz Natural Park,trintaseis_fonte_1.py,,1977,,1421,sim,1421.120,1977,II,Laguna Chisacá - PNN Sumapaz.jpg,so_wd,sim,so_wd
+1817955,CO,Amacayacu National Park,trintaseis_fonte_1.py,,1975,,2672,sim,2672.410,1975,II,Riverguama1.jpg,so_wd,sim,so_wd
+2053999,CO,Utría National Natural Park,trintaseis_fonte_1.py,543,1987,,54,sim,54.300,1987,II,Ensenada de Utría - Mangroven.jpg,nao,sim,so_wd
+2601211,CO,Sierra Nevada de Santa Marta National Park,trintaseis_fonte_1.py,3830,1964,,3830,sim,3830.000,1964,II,Sierra Nevada de Santa Marta.jpg,sim,sim,so_wd
+2603196,CO,Parque Nacional Chiribiquete,trintaseis_fonte_1.py,,1989-09-21,,39897,sim,27633.990,1989,II,Chiribiquete view.jpg,so_wd,sim,so_wd
+2982230,CO,Puracé National Natural Park,trintaseis_fonte_1.py,,,,91844,sim,91843.720,1968,II,Zona Purace.jpg,so_wd,so_wd,so_wd
+3049635,CO,Farallones de Cali National Natural Park,trintaseis_fonte_1.py,,1968,,20527,sim,20527.000,1968,II,Punta Pance desde el noreste.JPG,so_wd,sim,so_wd
+3049808,CO,Rosario and San Bernardo Corals National Natural Park,trintaseis_fonte_1.py,,1977,,1235,sim,1234.546,1977,II,Tintipán island.JPG,so_wd,sim,so_wd
+3364512,CO,Chicamocha National Park,trintaseis_fonte_1.py,,2006-01-01,,0,sim,,,II,Parque Nacional Chicamocha.jpg,,so_ficha,so_wd
+3364530,CO,Selva de Florencia National Natural Park,trintaseis_fonte_1.py,100.19,2005,,10020,sim,10020.120,,II,,nao,so_ficha,so_wd
+3364532,CO,Old Providence McBean Lagoon National Natural Park,trintaseis_fonte_1.py,9.95,1995,,0,sim,,,II,Corales Old Providence McBean Lagoon.JPG,so_ficha,so_ficha,so_wd
+3364534,CO,Uramba Bahía Málaga National Natural Park,trintaseis_fonte_1.py,471,2010,,471,sim,470.940,,II,Ballena jorobada y ballenato en Bahía Málaga.JPG,sim,so_ficha,so_wd
+3364536,CO,La Paya Natural National Park,trintaseis_fonte_1.py,,1984,,4401,sim,4401.250,,II,,so_wd,so_ficha,so_wd
+3364539,CO,Macuira National Natural Park,trintaseis_fonte_1.py,250,1977,,250,sim,250.000,,II,Serrania de Macuira entrance.png,sim,so_ficha,so_wd
+3364540,CO,Sanquianga National Natural Park,trintaseis_fonte_1.py,800,1977,,800,sim,800.000,,II,Crepúsculo en el parque Natural Sanquianga.jpg,sim,so_ficha,so_wd
+3364541,CO,Parque Natural Nacional de Paramillo,trintaseis_fonte_1.py,4600,1977,,4600,sim,4600.000,,II,,sim,so_ficha,so_wd
+3364542,CO,Munchique National Natural Park,trintaseis_fonte_1.py,440,1977,,440,sim,440.000,1977,II,Munchique.JPG,sim,sim,so_wd
+3364545,CO,Yaigojé-Apaporis National Park,trintaseis_fonte_1.py,10606.03,2009,,10565,sim,10565.490,,II,,sim,so_ficha,so_wd
+3364548,CO,Tinigua National Natural Park,trintaseis_fonte_1.py,2018.75,1989,,2019,sim,2018.750,,II,Caño Cristales 01.jpg,sim,so_ficha,so_wd
+3364549,CO,Parque nacional natural Cordillera de los Picachos,trintaseis_fonte_1.py,,1977,,766,sim,766.000,,II,Los Picachos.jpg,so_wd,so_ficha,so_wd
+3364552,CO,Serranía de Los Churumbelos Auka-Wasi National Natural Park,trintaseis_fonte_1.py,,2007-08-30,,0,sim,,2007,II,,,sim,so_wd
+3364553,CO,Parque Nacional Serranía de los Yariguíes,trintaseis_fonte_1.py,,2005,,593,sim,592.880,2005,II,Cordillera de Los Yaruiguíes.JPG,so_wd,sim,so_wd
+4843111,CO,Bahía Portete – Kaurrele National Natural Park,trintaseis_fonte_1.py,140.8,2014-12-20,,141,sim,140.800,,II,Bahia hondita.JPG,sim,so_ficha,so_wd
+6063076,CO,Catatumbo Barí National Natural Park,trintaseis_fonte_1.py,1581.25,,,1581,sim,1581.250,1989,II,,sim,so_wd,so_wd
+114299816,CO,Sierra de la Macarena National Nature Park,trintaseis_fonte_1.py,6200,1971,,6194,sim,6194.387,1971,II,Macarena bergkette.jpg,sim,sim,so_wd
+135623161,CO,Nevado del Huila,trintaseis_fonte_1.py,,1977,,1638,sim,1638.420,1977,,Volcan Huila 9-12-2008 (1).jpg,so_wd,sim,
+109313856,CO,Corales de Profundidad National Natural Park,trintaseis_fonte_1.py,,2013,,1,sim,1.422,,II,,so_wd,so_ficha,so_wd
+415672,JP,Parque Nacional Akan,trintaseis_fonte_2.py,904.81,1934-12-04,,905,sim,904.810,1934,II,"Hokkaido, Japan, Lake Mashū, 2008.jpg",sim,sim,so_wd
+485859,JP,Sanin Kaigan National Park,trintaseis_fonte_2.py,,,,212,sim,211.610,1963,V,Tottori-Sakyu Tottori Japan.JPG,so_wd,so_wd,so_wd
+580873,JP,Parque Nacional de Nikkō,trintaseis_fonte_2.py,1149.08,1934-12-04,,1149,sim,1149.080,1934,V,Lake chuzenji and kegon waterfall.jpg,sim,sim,so_wd
+656506,JP,Parque Nacional Chichibu Tama Kai,trintaseis_fonte_2.py,,1950-07-10,,1263,sim,1262.590,1950,V,Mt.Kobushigatake and Mt.Sanpou from Mt.Tokusa.jpg,so_wd,sim,so_wd
+703967,JP,Parque Nacional Iriomote-Ishigaki,trintaseis_fonte_2.py,,1972-05-15,,815,sim,406.580,1972,II,Anparu.jpg,so_wd,sim,so_wd
+739391,JP,Shiretoko National Park,trintaseis_fonte_2.py,386.36,1964-06-01,,386,sim,386.330,1964,II,140829 Track Near Furepe Falls Shiretoko Hokkaido Japan00s3.jpg,sim,sim,so_wd
+764357,JP,Parque Nacional Chūbu-Sangaku,trintaseis_fonte_2.py,1743.23,1934-12-04,,1743,sim,1743.230,1934,II,Mount Tate and Mount Tsurugi from Mount Nunobiki.jpg,sim,sim,so_wd
+806251,JP,Parque Nacional Bandai-Asahi,trintaseis_fonte_2.py,1863.89,1950-09-05,,1864,sim,1863.750,1950,II,Bishamon Pond With Mount Bandai.JPG,sim,sim,so_wd
+993914,JP,Parque Quase-Nacional Hidaka Sanmyaku-Erimo,trintaseis_fonte_2.py,2456.68,2024-06-25,,2457,sim,2456.680,1950,II,Mt KAMUI 2N.jpg,sim,nao,so_wd
+1131218,JP,Parque Nacional dos Alpes Minami,trintaseis_fonte_2.py,357.52,1964-06-01,,358,sim,357.520,1964,II,Mt.Kitadake and Mt.Senjogatake from Mt.Nakashirane.jpg,sim,sim,so_wd
+1132024,JP,Kirishima-Kinkōwan National Park,trintaseis_fonte_2.py,,1934-03-16,,736,sim,366.050,1934,II,Senpiro Fall Yaku Island.jpg,so_wd,sim,so_wd
+1132029,JP,Parque Nacional Ashizuri-Uwakai,trintaseis_fonte_2.py,,1972-11-10,,539,sim,539.210,1972,V,Ashizurimisaki.jpg,so_wd,sim,so_wd
+1137542,JP,Parque Nacional Fuji-Hakone-Izu,trintaseis_fonte_2.py,,1936,,1668,sim,1667.670,1936,V,Fujisan from Motohakone.jpg,so_wd,sim,so_wd
+1140583,JP,Parque Nacional Setonaikai,trintaseis_fonte_2.py,,1934-03-16,,9037,sim,9037.280,1934,V,Saikazaki Wakaura01bs4272.jpg,so_wd,sim,so_wd
+1155306,JP,Jōshin'etsu-kōgen National Park,trintaseis_fonte_2.py,,1949-09-07,,1881,sim,1880.720,1949,II,Joshinetsu-Kogen National-Park.jpg,so_wd,sim,so_wd
+1155784,JP,Daisen-Oki National Park,trintaseis_fonte_2.py,,1936-02-01,,690,sim,689.950,1936,V,Daisen highest peak.jpg,so_wd,sim,so_wd
+1155842,JP,Towada-Hachimantai National Park,trintaseis_fonte_2.py,855.34,1936-02-01,,855,sim,855.340,1936,II,Oirase Stream 川(かわ).jpg,sim,sim,so_wd
+1156555,JP,Parque Nacional Aso Kujū,trintaseis_fonte_2.py,726.78,1934-12-04,,730,sim,730.170,1934,V,Mt.Aso and caldera01.jpg,sim,sim,so_wd
+1156679,JP,Saikai National Park,trintaseis_fonte_2.py,,1955-03-16,,799,sim,246.460,1955,V,Shiodawara cliff.JPG,so_wd,sim,so_wd
+1156688,JP,Parque Nacional Unzen-Amakusa,trintaseis_fonte_2.py,,1934-03-16,,637,sim,637.260,1934,V,140322 Unzen Onsen Nagasaki pref Japan01s3.jpg,so_wd,sim,so_wd
+1156690,JP,Parque Nacional Kushiro-Shitsugen,trintaseis_fonte_2.py,,1987-07-31,,288,sim,287.880,1987,II,Kushirositsugen Hosooka Tenboudai01.jpg,so_wd,sim,so_wd
+1157659,JP,Parque Nacional Daisetsuzan,trintaseis_fonte_2.py,2267.64,1934-12-04,,2268,sim,2267.640,1934,II,140724 Asahi-dake and Sugatami-no-ike Hokkaido Japan01bs3.jpg,sim,sim,so_wd
+1204533,JP,Yoshino-Kumano National Park,trintaseis_fonte_2.py,,1936-02-01,,797,sim,797.380,1936,V,180428 Umikongo Kushimoto Wakayama pref Japan01bs.jpg,so_wd,sim,so_wd
+1204729,JP,Oze National Park,trintaseis_fonte_2.py,372.22,2007-08-30,,372,sim,372.000,2007,V,Mountains in Oze National Park.JPG,sim,sim,so_wd
+1205237,JP,Parque Nacional Ise-Shima,trintaseis_fonte_2.py,,1946-11-20,,766,sim,765.540,1946,II,Toba Mie - overview.jpg,so_wd,sim,so_wd
+1206082,JP,Parque Nacional Sanriku Fukkō,trintaseis_fonte_2.py,,2013-05-24,,548,sim,285.390,2013,V,Jyoudogahama.jpg,so_wd,sim,so_wd
+1206471,JP,Parque Nacional Ogasawara,trintaseis_fonte_2.py,,1972-10-16,,1280,sim,1279.780,1972,II,"Katsuodorijima and tairajima,Anejima.jpg",so_wd,sim,so_wd
+1206791,JP,Parque Nacional Rishiri-Rebun-Sarobetsu,trintaseis_fonte_2.py,,1974-09-20,,348,sim,348.250,1974,II,RRS National Park.jpg,so_wd,sim,so_wd
+1206817,JP,Shikotsu-Tōya National Park,trintaseis_fonte_2.py,994.73,1949-05-16,,995,sim,994.730,1949,II,Laketoya 01.jpg,sim,sim,so_wd
+1570081,JP,Hakusan National Park,trintaseis_fonte_2.py,,1962-11-12,,499,sim,499.000,1962,II,Hakusan01.JPG,so_wd,sim,so_wd
+11465642,JP,Parque Nacional Yakushima,trintaseis_fonte_2.py,325.53,2012-03-16,,326,sim,325.530,2012,II,Bouzuiwa in Yaku Island 001.jpg,sim,sim,so_wd
+15894675,JP,Kerama Shotō National Park,trintaseis_fonte_2.py,,2014-03-05,,940,sim,939.950,2014,II,Akajima2.jpg,so_wd,sim,so_wd
+20095570,JP,Myōkō-Togakushi Renzan National Park,trintaseis_fonte_2.py,397.72,2015-03-27,,398,sim,397.720,2015,,Lake Nojiri.JPG,sim,sim,
+27134534,JP,Yanbaru National Park,trintaseis_fonte_2.py,,2016-09-15,,174,sim,36.700,2016,IV,Daisekirinzan at Yanbaru National Park Okinawa 2008.png,so_wd,sim,so_wd
+29388143,JP,Parque Nacional Amami Guntō,trintaseis_fonte_2.py,421.81,2017-03-07,,422,sim,421.810,2017,II,Amami beach.jpg,sim,sim,so_wd
+770357,PH,Sohoton Natural Bridge National Park,trintasete_fonte_1.py,,1935,,4303,sim,4303.000,1935,,,so_wd,sim,
+777274,PH,Aurora Memorial National Park,trintasete_fonte_1.py,56.76,1937,,57,sim,23.560,1937,II,FvfNEAurora8065 27.JPG,nao,sim,so_wd
+804673,PH,Balbalasang-Balbalan National Park,trintasete_fonte_1.py,,1972-06-17,,3923,sim,3923.000,1972,II,UpperUma2206.jpg,so_wd,sim,so_wd
+806458,PH,Bangan Hill National Park,trintasete_fonte_1.py,0.139,1995-03-29,,0,sim,,1995,II,,so_ficha,sim,so_wd
+810692,PH,Bataan National Park,trintasete_fonte_1.py,,1945-12-01,,257,sim,256.760,1945,II,Mount Natib.jpg,so_wd,sim,so_wd
+824602,PH,Parque Nacional do rio subterrâneo de Puerto Princesa,trintasete_fonte_1.py,222.02,1999-11-12,,222,sim,222.020,1971,III,Puerto Princesa Underground River.jpg,sim,nao,so_wd
+855269,PH,Biak-na-Bato National Park,trintasete_fonte_1.py,,1937-11-16,,468,sim,468.000,1989,II,Madlum.jpg,so_wd,nao,so_wd
+923213,PH,Quezon Protected Landscape,trintasete_fonte_1.py,,1934-10-25,,10,sim,9.830,1934,V,"Quezon National Forest Park Atiimonan, Quezon Philippines.jpg",so_wd,sim,so_wd
+1003457,PH,Bulabog Putian National Park,trintasete_fonte_1.py,8.5433,1961-06-14,,854,sim,854.000,1961,II,Bulabog entrance.jpg,nao,sim,so_wd
+1035375,PH,Caramoan National Park,trintasete_fonte_1.py,,1938-07-20,,316,sim,316.000,1938,,,so_wd,sim,
+1048217,PH,Cassamata Hill National Park,trintasete_fonte_1.py,0.57,1974-08-26,,0,sim,,1974,V,Abra Valley.jpg,so_ficha,sim,so_wd
+1155369,PH,Hundred Islands National Park,trintasete_fonte_1.py,,1940-01-18,,0,sim,,1940,V,Hundred Island.jpg,,sim,so_wd
+1246549,PH,Mount Balatukan Range Natural Park,trintasete_fonte_1.py,,2007-03-06,,8423,sim,8423.000,2007,II,Mount Balatukan2.JPG,so_wd,sim,so_wd
+1254575,PH,Tirad Pass National Park,trintasete_fonte_1.py,,2022,,7416,sim,7416.000,1968,,,so_wd,nao,
+1425289,PH,Northern Luzon Heroes Hill National Park,trintasete_fonte_1.py,13.16,1963-07-09,,1316,sim,1316.000,1963,,,nao,sim,
+1552610,PH,Guadalupe Mabugnao Mainit Hot Spring National Park,trintasete_fonte_1.py,0.575,1972-06-17,,0,sim,,1972,II,,so_ficha,sim,so_wd
+1555450,PH,Fuyot Springs National Park,trintasete_fonte_1.py,,1938-10-08,,832,sim,832.000,1938,V,,so_wd,sim,so_wd
+1735116,PH,Mount Data National Park,trintasete_fonte_1.py,,1936,,3352,sim,3352.000,1940,,,so_wd,nao,
+1476916,PH,Kalbario-Patapat National Park,trintasete_fonte_1.py,38,2007-04-20,,38,sim,38.000,2007,,,sim,sim,
+1790837,PH,Kuapnit Balinsasayao National Park,trintasete_fonte_1.py,3.64,1937-04-16,,364,sim,364.000,1937,II,,nao,sim,so_wd
+1800842,PH,Lake Naujan National Park,trintasete_fonte_1.py,,1956-03-27,,13011,sim,13011.000,1968,,,so_wd,nao,
+1823063,PH,Libmanan Caves National Park,trintasete_fonte_1.py,0.194,1934-02-06,,0,sim,,1934,II,,so_ficha,sim,so_wd
+1950528,PH,Mounts Iglit–Baco National Park,trintasete_fonte_1.py,,1970,,754,sim,754.450,1970,II,"Mts. Iglit - Baco National Park, Occidental Mindoro, Philippines - panoramio (1).jpg",so_wd,sim,so_wd
+1950660,PH,Mount Pulag National Park,trintasete_fonte_1.py,116.02,1987-02-20,,12,sim,11.550,1987,II,Cordillera Central2.jpg,nao,sim,so_wd
+1950918,PH,Mounts-Palay-Palay-Mataas-Na-Gulod National Park,trintasete_fonte_1.py,39.7313,1976-10-26,,3995,sim,3995.000,1976,,,nao,sim,
+5658836,PH,Sacred Mountain National Park,trintasete_fonte_1.py,0.94,1965,,0,sim,,1965,V,,so_ficha,sim,so_wd
+6475128,PH,Lake Butig National Park,trintasete_fonte_1.py,0.68,1965-05-05,,0,sim,,1965,II,,so_ficha,sim,so_wd
+6728325,PH,Mado Hot Spring National Park,trintasete_fonte_1.py,0.48,1939-09-25,,0,sim,,1939,II,,so_ficha,sim,so_wd
+7131944,PH,Pantuwaraya Lake National Park,trintasete_fonte_1.py,0.2,1965-05-05,,0,sim,,1965,II,,so_ficha,sim,so_wd
+7379858,PH,Parque Nacional Rungkunan,trintasete_fonte_1.py,,1965-05-05,,0,sim,,1965,II,,,sim,so_wd
+7404528,PH,Parque Nacional Salikata,trintasete_fonte_1.py,,1965-05-05,,0,sim,,1965,V,,,sim,so_wd
+15252301,PH,Mayon Volcano Natural Park,trintasete_fonte_1.py,57.757,1938-07-20,,5803,sim,5803.000,1938,III,Mayon Volcano as of March 2020.jpg,nao,sim,so_wd
+18157528,PH,MacArthur Landing Memorial National Park,trintasete_fonte_1.py,0.0678,1977-07-12,,0,sim,,1977,,,so_ficha,sim,
+20031360,PH,Mounts Banahaw–San Cristobal Protected Landscape,trintasete_fonte_1.py,,1941-05-21,,113,sim,113.110,1921,V,Victoria Lagunajf3335 05.JPG,so_wd,nao,so_wd
+20747351,PH,Mount Arayat National Park,trintasete_fonte_1.py,,,,3836,sim,3836.000,1937,V,Mt Arayat.jpg,so_wd,so_wd,so_wd
+23074013,PH,Pagsanjan Gorge National Park,trintasete_fonte_1.py,1.5264,1939-03-28,,0,sim,,1904,II,Lumbanjf4560 07.JPG,so_ficha,nao,so_wd
+56886760,PH,Philippine Rise Marine Resource Reserve,trintasete_fonte_1.py,,,,3524,sim,3523.900,2018,,,so_wd,so_wd,
+849280,VE,San Esteban National Park,quarenta_fonte_1.py,,1987-01-14,,435,sim,435.000,1987,II,San Esteban Loma Linda.jpg,so_wd,sim,so_wd
+1035333,VE,Henri Pittier National Park,quarenta_fonte_1.py,1078,1937,,1074,sim,1074.410,1937,II,HenriPittierpq.jpg,sim,sim,so_wd
+1244809,VE,Parque Nacional de Médanos de Coro,quarenta_fonte_1.py,,1974-02-06,,9128,sim,808.660,1974,II,Los medanos de coro PN.jpg,so_wd,sim,so_wd
+1651329,VE,Sierra Nevada National Park,quarenta_fonte_1.py,2764.46,1952-05-02,,0,sim,,1952,II,Bolívar usgs.jpg,so_ficha,sim,so_wd
+1969065,VE,Tirgua National Park,quarenta_fonte_1.py,910,1992-06-05,,910,sim,910.000,1992,II,Tirgua.jpg,sim,sim,so_wd
+3364402,VE,Archipiélago de Los Roques National Park,quarenta_fonte_1.py,,1972-08-08,,2211,sim,2211.200,1972,II,LosRoquesLosFrancisquí.JPG,so_wd,sim,so_wd
+3364417,VE,Jaua-Sarisariñama National Park,quarenta_fonte_1.py,,1978,,2325,sim,2324.700,1978,II,Tepuy1.JPG,so_wd,sim,so_wd
+3364421,VE,Mochima National Park,quarenta_fonte_1.py,949.35,1973-12-19,,949,sim,949.350,1973,II,Parque Nacional mochima.jpg,sim,sim,so_wd
+3364426,VE,Parque Nacional Parima Tapirapecó,quarenta_fonte_1.py,,1991-08-01,,42749,sim,42748.800,1991,II,"Cerro Maweti, rio Ocamo.jpg",so_wd,sim,so_wd
+3364428,VE,Santos Luzardo National Park,quarenta_fonte_1.py,5843.68,1988-02-24,,5844,sim,5843.680,1988,II,Parque Nacional Santos Luzardo.JPG,sim,sim,so_wd
+3364429,VE,Serranía La Neblina National Park,quarenta_fonte_1.py,,1978-12-12,,12435,sim,12435.400,1978,II,Pico da Neblina.jpg,so_wd,sim,so_wd
+3895689,VE,Sierra de Perijá National Park,quarenta_fonte_1.py,2952.88,1978-12-12,,0,sim,,1978,VI,Serrania del Perija - Cerro Pintao.jpg,so_ficha,sim,so_wd
+3895693,VE,Ciénagas de Juan Manuel National Park,quarenta_fonte_1.py,,1991-06-05,,1885,sim,1885.120,1991,II,Catatumbolightning.jpg,so_wd,sim,so_wd
+3896391,VE,Morrocoy National Park,quarenta_fonte_1.py,320.9,1974-05-26,,321,sim,320.900,1974,II,Cocotero en Cayo Sombrero.jpg,sim,sim,so_wd
+4845575,VE,Turuepano National Park,quarenta_fonte_1.py,,1991,,771,sim,771.200,1991,II,Puerto Ajíes.jpg,so_wd,sim,so_wd
+4845588,VE,Parque Nacional Mariusa,quarenta_fonte_1.py,,1991-06-05,,3255,sim,3255.100,1991,II,Deltaorinoco.jpg,so_wd,sim,so_wd
+4845589,VE,El Guache National Park,quarenta_fonte_1.py,,,,0,sim,,1992,II,CHORRO SAN MIGUEL - PORTUGUESA - OSPINO.JPG,,so_wd,so_wd
+4845607,VE,Cerro El Copey National Park,quarenta_fonte_1.py,,1974-02-27,,69,sim,68.800,1974,II,En lo alto del Copey.JPG,so_wd,sim,so_wd
+4845608,VE,El Tamá National Park,quarenta_fonte_1.py,1390,1978-12-12,,1400,sim,1400.310,1978,II,El Tamá visto desde San Cristóbal.JPG,sim,sim,so_wd
+4845612,VE,Juan Crisóstomo Falcón National Park,quarenta_fonte_1.py,200,1987-05-06,,0,sim,,1987,II,Cataratas del Hueque (2).JPG,so_ficha,sim,so_wd
+4845613,VE,Laguna de Tacarigua National Park,quarenta_fonte_1.py,391,1974-02-13,,0,sim,,1974,II,"Tacarigua Lagoon, Miranda State, Venezuela.JPG",so_ficha,sim,so_wd
+4845614,VE,General Juan Pablo Peñaloza National Park,quarenta_fonte_1.py,,1989-01-18,,0,sim,,1989,II,Lagunas y montañas del parque nacional general juan pablo peñaloza paramo batallon 14.jpg,,sim,so_wd
+4845616,VE,Chorro El Indio National Park,quarenta_fonte_1.py,170,1989-12-07,,0,sim,,1989,II,Cascada Chorro El Indio..JPG,so_ficha,sim,so_wd
+4845617,VE,Guatopo National Park,quarenta_fonte_1.py,1224.64,1958,,1225,sim,1224.640,1958,II,Parque Nacional Guatopo Guárico.jpg,sim,sim,so_wd
+4845618,VE,Yacambú National Park,quarenta_fonte_1.py,,1962-06-12,,146,sim,146.000,1962,II,Yacambu.jpg,so_wd,sim,so_wd
+4845620,VE,Yurubí National Park,quarenta_fonte_1.py,236.7,1960-03-18,,237,sim,236.700,1960,II,Bajo la Cascada.jpg,sim,sim,so_wd
+4845626,VE,Parque Nacional Aguaro-Guariquito,quarenta_fonte_1.py,,1974-03-07,,0,sim,,1974,II,Parque nacional Aguaro-Guariquito 012.jpg,,sim,so_wd
+4845652,VE,Duida-Marahuaca National Park,quarenta_fonte_1.py,,1978-12-12,,2366,sim,2365.700,1978,II,Cerro Duida.jpg,so_wd,sim,so_wd
+4845690,VE,Tapo-Caparo National Park,quarenta_fonte_1.py,2050,,,0,sim,,1992,II,Tapo Caparo National park Venezuela.png,so_ficha,so_wd,so_wd
+4845694,VE,Terepaima National Park,quarenta_fonte_1.py,,1976-04-14,,0,sim,,1976,II,Balneario en el Parque Nacional Terepaima.jpg,,sim,so_wd
+4845696,VE,Macarao National Park,quarenta_fonte_1.py,150,1973-12-05,,0,sim,,1973,II,Macarao.jpg,so_ficha,sim,so_wd
+4845697,VE,Río Viejo San Camilo National Park,quarenta_fonte_1.py,800,,,0,sim,,1993,II,,so_ficha,so_wd,so_wd
+4845725,VE,Dinira National Park,quarenta_fonte_1.py,453.28,1988-11-30,,0,sim,,1988,II,Parque Nacional Dinira.JPG,so_ficha,sim,so_wd
+4845766,VE,El Guacharo National Park,quarenta_fonte_1.py,627,1975-05-27,,629,sim,629.400,1975,II,Cueva del Guacharo.jpg,sim,sim,so_wd
+6062962,VE,Cerro Saroche National Park,quarenta_fonte_1.py,,1989-12-07,,0,sim,,1989,II,Parque Nacional Cerro Saroche 003.JPG,,sim,so_wd
+6473006,VE,Laguna de la Restinga,quarenta_fonte_1.py,,1974-02-06,,179,sim,178.500,1975,II,Laguna de la Restinga.jpg,so_wd,nao,so_wd
+19966843,VE,Parque Nacional El Ávila,quarenta_fonte_1.py,,1958-12-12,,852,sim,851.920,1958,II,Scratching the Sky.jpg,so_wd,sim,so_wd
+83939482,VE,Guaramacal National Park,quarenta_fonte_1.py,,1988-05-25,,210,sim,210.000,1988,II,Laguna Los Cedros (11846232765).jpg,so_wd,sim,so_wd
+83939793,VE,Yapacana National Park,quarenta_fonte_1.py,,1978-12-12,,2768,sim,2768.400,1978,II,Tepuy Yapacana Municipio Atabapo - Amazonas.jpg,so_wd,sim,so_wd
+83940016,VE,Parque Nacional Península de Paria,quarenta_fonte_1.py,,1978-12-12,,450,sim,449.800,1978,II,Paria.jpg,so_wd,sim,so_wd
+358729,IT,Val Grande National Park,quarentaquatro_fonte_1.py,,,,0,sim,0.170,1991,II,Laurasca.jpg,so_wd,so_wd,so_wd
+382227,IT,Gargano National Park,quarentaquatro_fonte_1.py,,1991,,1181,sim,1181.440,1991,II,Tremiti 1999 -Isola di San Nicola - Santa Maria a Mare- by-RaBoe 001.jpg,so_wd,sim,so_wd
+536703,IT,Arcipelago di La Maddalena National Park,quarentaquatro_fonte_1.py,201.46,1994-04-01,,201,sim,201.460,1994,II,La Maddalena - Isola di Spargi (01).JPG,sim,sim,so_wd
+635414,IT,Vesuvius National Park,quarentaquatro_fonte_1.py,,,,73,sim,72.590,1991,II,Vesuvio - Atrio del cavallo.jpg,so_wd,so_wd,so_wd
+680313,IT,Alta Murgia National Park,quarentaquatro_fonte_1.py,677.39,2004,,680,sim,680.330,2004,II,La vallata di Poggiorsini vista nel dettaglio.jpg,sim,sim,so_wd
+722460,IT,Punta Campanella Marine Reserve,quarentaquatro_fonte_1.py,,1997,,15,sim,15.390,1997,IV,Punta Campanella from Capri (2004).jpg,so_wd,sim,so_wd
+771817,IT,Portofino marine protected area,quarentaquatro_fonte_1.py,,1999-04-26,,3,sim,3.460,1998,IV,Paramuricea clavata.jpg,so_wd,nao,so_wd
+778921,IT,Aspromonte National Park,quarentaquatro_fonte_1.py,,1989,,642,sim,641.530,1989,II,Pentedattilo.jpg,so_wd,sim,so_wd
+847690,IT,Parque nacional do Grande Paraíso,quarentaquatro_fonte_1.py,703,1922,,710,sim,710.440,1922,II,Nivoletto.jpg,sim,sim,so_wd
+867361,IT,"Parque Nacional do Cilento e do Vale de Diano, com os Sítios Arqueológicos de Paestum e Velia e a Cartuxa de Padula",quarentaquatro_fonte_1.py,1810.48,1991-12-06,,1811,sim,1781.720,1991,II,Parco del Cilento a Cannalonga.jpg,nao,sim,so_wd
+1027914,IT,Parque Nacional de Gran Sasso e Monti della Laga,quarentaquatro_fonte_1.py,,1991,,1489,sim,1489.350,1991,II,Gransasso dal cefalone.jpg,so_wd,sim,so_wd
+1072838,IT,Pollino National Park,quarentaquatro_fonte_1.py,1925.65,,,1925,sim,1925.000,1988,II,Monte Pollino (2.248 m) e serra Dolcedorme (2.267 m). Salendo su serra del Prete (2.181 m).JPG,sim,so_wd,so_wd
+1085735,IT,Parque Nacional de Majella,quarentaquatro_fonte_1.py,,1991,,741,sim,740.820,1991,II,Majella001.jpg,so_wd,sim,so_wd
+1086637,IT,Dolomiti Bellunesi National Park,quarentaquatro_fonte_1.py,,,,150,sim,150.300,1988,II,Schiara.jpg,so_wd,so_wd,so_wd
+1091068,IT,Asinara National Park,quarentaquatro_fonte_1.py,,,,52,sim,51.700,1997,II,Isola dell'Asinara - vista da Torre del Falcone.JPG,so_wd,so_wd,so_wd
+1091298,IT,Sila National Park,quarentaquatro_fonte_1.py,736.95,2002,,737,sim,736.950,1997,II,"Parco Nazionale della Sila, Lago Cecita 1.jpg",sim,nao,so_wd
+1111568,IT,Parque Nacional Arquipélago Toscano,quarentaquatro_fonte_1.py,,1989,,792,sim,736.220,1989,II,Aerial image of Montecristo (view from the west).jpg,so_wd,sim,so_wd
+1425154,IT,Gennargentu National Park,quarentaquatro_fonte_1.py,,1998,,739,sim,739.350,1998,II,Parc National du Golfe de Orosei - Gennargentu.JPG,so_wd,sim,so_wd
+1425191,IT,Parque Nacional do Monti Sibillini,quarentaquatro_fonte_1.py,697.22,,,697,sim,697.220,1988,II,Montisibillini flickr03.jpg,sim,so_wd,so_wd
+1438999,IT,Parque Nacional dos Abruzos,quarentaquatro_fonte_1.py,,1923,,497,sim,496.800,1922,II,Monti Della Laga.jpg,so_wd,nao,so_wd
+1325310,IT,Parque Nacional do Appennino Lucano - Val d'Agri - Lagonegrese,quarentaquatro_fonte_1.py,689.96,2007-12-08,,690,sim,689.960,2007,II,Contrafforte nord del Monte Volturino (1.836 m) - Monti della Maddalena (Potenza).PNG,sim,sim,so_wd
+1761032,IT,Appennino Tosco-Emiliano National Park,quarentaquatro_fonte_1.py,,2001,,261,sim,227.930,1997,II,Monte Prado.jpg,so_wd,nao,so_wd
+1787671,IT,"Foreste Casentinesi, Monte Falterona, Campigna National Park",quarentaquatro_fonte_1.py,368,,,368,sim,368.000,1989,II,Skyon mt-hawk.jpg,sim,so_wd,so_wd
+1886487,IT,Cinque Terre National Park,quarentaquatro_fonte_1.py,38.6,1999-10-06,,39,sim,38.600,1999,II,Corniglia costa.jpg,sim,sim,so_wd
+1891711,IT,Stelvio National Park,quarentaquatro_fonte_1.py,1307,1935,,1307,sim,597.410,1935,II,Nationalpark Stelvio Braulioschlucht.jpg,nao,sim,so_wd
+2154684,IT,Area marina protetta Isola di Ustica,quarentaquatro_fonte_1.py,159.51,1986,,160,sim,159.510,1986,IV,View of the Marine Protected Area of Ustica island from land - WLE2026.jpg,sim,sim,so_wd
+3622007,IT,Area marina protetta Costa degli Infreschi e della Masseta,quarentaquatro_fonte_1.py,,2009,,23,sim,23.320,2009,IV,Area marina protetta Costa degli Infreschi e della Masseta.jpg,so_wd,sim,so_wd
+3622009,IT,Area marina protetta Isola dell'Asinara,quarentaquatro_fonte_1.py,107.32,2002,,107,sim,107.320,2002,IV,Isola dell'Asinara - vista da Torre del Falcone.JPG,sim,sim,so_wd
+3622012,IT,Area marina protetta Penisola del Sinis - Isola Mal di Ventre,quarentaquatro_fonte_1.py,,1997-12-12,,267,sim,256.730,1997,IV,Capo-San-marco-ovest-IMG 0485.jpg,so_wd,sim,so_wd
+3622014,IT,Plemmirio,quarentaquatro_fonte_1.py,,2004,,24,sim,24.290,2004,IV,"Alba alla ""Pillirina"".jpg",so_wd,sim,so_wd
+3622015,IT,Area marina protetta Regno di Nettuno,quarentaquatro_fonte_1.py,,2007-12-27,,113,sim,112.560,2007,IV,Vista da Sant'Angelo a Ischia 02.jpg,so_wd,sim,so_wd
+3622016,IT,Area marina protetta Santa Maria di Castellabate,quarentaquatro_fonte_1.py,70.95,2009-10-21,,71,sim,70.950,2009,IV,S.Maria from Licosa 2019-06-11 08-19-49.jpg,sim,sim,so_wd
+3622017,IT,Marine protected area of Torre del Cerrano,quarentaquatro_fonte_1.py,34.31,2009-10-21,,34,sim,34.150,2009,IV,20180603 195848 HDR.jpg,sim,sim,so_wd
+3622031,IT,Area naturale marina protetta Capo Carbonara,quarentaquatro_fonte_1.py,,,,144,sim,143.610,1998,IV,South side of Cape Carbonara.JPG,so_wd,so_wd,so_wd
+3622032,IT,Marine protected area of Capo Caccia - Isola Piana,quarentaquatro_fonte_1.py,,2002,,26,sim,26.310,2002,IV,Capo Caccia vista Nereo.jpg,so_wd,sim,so_wd
+3622036,IT,Porto Cesareo Marine Nature reserve,quarentaquatro_fonte_1.py,166.54,1997-12-12,,167,sim,166.540,1997,IV,Torre Lapillo al tramonto.jpg,sim,sim,so_wd
+3622037,IT,Area naturale marina protetta Tavolara - Punta Coda Cavallo,quarentaquatro_fonte_1.py,153.57,1997,,154,sim,153.570,1997,IV,"Olbia, isola di Tavolara (04).jpg",sim,sim,so_wd
+2738134,IT,Circeo National Park,quarentaquatro_fonte_1.py,,1934,,56,sim,56.160,1934,II,Terracina-vista01.jpg,so_wd,sim,so_wd
+2860781,IT,Marine Protected Area Capo Rizzuto,quarentaquatro_fonte_1.py,,1991,,147,sim,147.210,1991,IV,Le castella 02.jpg,so_wd,sim,so_wd
+3895739,IT,Matese National Park,quarentaquatro_fonte_1.py,878.98,,,879,sim,879.000,1993,IV,Matese viewed from Ariano.jpg,sim,so_wd,so_wd
+3936836,IT,Sea Nature Reserve Aegadian Islands,quarentaquatro_fonte_1.py,539.92,,,540,sim,539.920,1991,IV,,sim,so_wd,so_wd
+26736078,IT,Parque Nacional de Pantelleria,quarentaquatro_fonte_1.py,66.4,2016,,66,sim,66.400,2016,II,Specchio di Venere.jpg,sim,sim,so_wd
+55752991,IT,Area marina protetta Secche della Meloria,quarentaquatro_fonte_1.py,,,,94,sim,93.720,2009,IV,I due fari della Meloria e la torre della Meloria visti da sud.jpg,so_wd,so_wd,so_wd
+284749,CL,Kawésqar National Park,quarentaseis_fonte_1.py,,1969-07-22,,28423,sim,28423.291,1969,IV,Alacalufes NR Magallanes Chile Dec 2018 Ale Gallo.jpg,so_wd,sim,so_wd
+338542,CL,Parque Nacional Cabo de Hornos,quarentaseis_fonte_1.py,630.93,1945-04-26,,631,sim,630.930,1945,II,Hermite.Islands.JPG,sim,sim,so_wd
+606749,CL,Villarrica National Park,quarentaseis_fonte_1.py,630,1940,,630,sim,630.000,1940,II,VOLCAN VILLARICA.JPG,sim,sim,so_wd
+634183,CL,Puyehue National Park,quarentaseis_fonte_1.py,1068,1941,,1068,sim,1067.571,1941,II,Waterfall puyehue.jpg,sim,sim,so_wd
+680312,CL,Conguillío National Park,quarentaseis_fonte_1.py,608,1950,,608,sim,608.320,1950,II,Araucaria araucana - Parque Nacional Conguillío por lautaroj - 001.jpg,sim,sim,so_wd
+763180,CL,Parque Nacional Vicente Pérez Rosales,quarentaseis_fonte_1.py,2530,1926,,2538,sim,2535.680,1926,II,Volcano Osorno and Petrohué waterfalls.JPG,sim,sim,so_wd
+935435,CL,Parque Nacional Lauca,quarentaseis_fonte_1.py,1379,1970,,1379,sim,1378.830,1970,II,"Guanaco, Lauca National Park.jpg",sim,sim,so_wd
+1124254,CL,Parque Nacional Huerquehue,quarentaseis_fonte_1.py,125,1967-06-09,,125,sim,125.000,1967,II,Parque Nacional Huerquehue.jpg,sim,sim,so_wd
+1306110,CL,Parque Nacional La Campana,quarentaseis_fonte_1.py,80,1967,,8000,sim,8000.000,1967,II,Jubaea chilensis (scott.zona) 001.jpg,nao,sim,so_wd
+1367137,CL,Parque Nacional Pali Aike,quarentaseis_fonte_1.py,50.3,1970-10-23,,50,sim,50.300,1970,II,Cueva de Pali-Aike.jpg,sim,sim,so_wd
+1236744,CL,Pan de Azúcar National Park,quarentaseis_fonte_1.py,438,1985,,438,sim,438.000,1985,II,Pan de Azucar National Park.jpg,sim,sim,so_wd
+1651325,CL,Parque Nacional Isla Magdalena,quarentaseis_fonte_1.py,1576,1983,,1576,sim,1576.000,1983,II,Puerto Gaviota en contexto.jpg,sim,sim,so_wd
+1702747,CL,Parque Nacional Nevado Tres Cruces,quarentaseis_fonte_1.py,591,1994,,591,sim,591.000,1994,II,Laguna Santa Rosa.jpg,sim,sim,so_wd
+1702789,CL,Las Palmas de Cocalán National Park,quarentaseis_fonte_1.py,,1971,,37,sim,37.090,1971,II,Palmar2.jpg,so_wd,sim,so_wd
+1702795,CL,Tolhuaca National Park,quarentaseis_fonte_1.py,,1935-10-16,,0,sim,0.064,1935,II,Laguna Verde Tolhuaca.jpg,so_wd,sim,so_wd
+1702858,CL,Parque Nacional Bernardo O'Higgins,quarentaseis_fonte_1.py,35259,1969-07-22,,35259,sim,35259.012,1969,II,Southern Patagonian Ice Field.jpg,sim,sim,so_wd
+1702865,CL,Archipiélago de Juan Fernández National Park,quarentaseis_fonte_1.py,96,1935-01-16,,96,sim,95.710,1935,II,Archpielago Juan Fernandez (Vista hacia Robinson Crusoe).jpg,sim,sim,so_wd
+1702870,CL,Parque Nacional Bosque Fray Jorge,quarentaseis_fonte_1.py,100,1941,,100,sim,99.590,1941,II,FrayJorge.JPG,sim,sim,so_wd
+1702875,CL,Parque Nacional Volcán Isluga,quarentaseis_fonte_1.py,1747,1967,,1747,sim,1747.440,1967,II,Isluga National Park Panorama.jpg,sim,sim,so_wd
+1702881,CL,Hornopirén National Park,quarentaseis_fonte_1.py,482,1988,,482,sim,482.320,1988,II,Hornopirén.jpg,sim,sim,so_wd
+1702889,CL,Llullaillaco National Park,quarentaseis_fonte_1.py,2687,1995,,2687,sim,2687.000,1995,II,Llullaillaco 1.jpg,sim,sim,so_wd
+1702892,CL,Parque Nacional Chiloé,quarentaseis_fonte_1.py,430.57,,,430,sim,430.000,1982,II,Abtao-Parque Nacional Chiloé.jpg,sim,so_wd,so_wd
+1702897,CL,Guamblin Island,quarentaseis_fonte_1.py,106.25,1967,,0,sim,0.106,1967,II,ISS006-E-5658 - View of Chile.jpg,nao,sim,so_wd
+1702917,CL,Nahuelbuta National Park,quarentaseis_fonte_1.py,68,1939,,68,sim,68.319,1939,II,PNahuelbutacollage.png,sim,sim,so_wd
+1702923,CL,Alerce Andino National Park,quarentaseis_fonte_1.py,393,1982-11-22,,393,sim,392.550,1982,II,Alerce Andino National Park.jpg,sim,sim,so_wd
+1703007,CL,Llanos de Challe National Park,quarentaseis_fonte_1.py,457,1994,,457,sim,457.080,1994,II,LLanosdechalleporfelipecancino.jpg,sim,sim,so_wd
+1703011,CL,Queulat National Park,quarentaseis_fonte_1.py,1541,1983,,1541,sim,1540.930,1983,II,Glacier in Parque Nacional Queulat (3184588913).jpg,sim,sim,so_wd
+1703052,CL,Parque Nacional da Laguna San Rafael,quarentaseis_fonte_1.py,17420,1959,,17420,sim,17420.000,1959,II,Lago Gral. Carrera 01.JPG,sim,sim,so_wd
+1759349,CL,Parque Nacional Alberto de Agostini,quarentaseis_fonte_1.py,14600,,,14600,sim,14600.000,1965,II,BeagleChannelGlacier.jpg,sim,so_wd,so_wd
+1763364,CL,Parque Nacional Rapa Nui,quarentaseis_fonte_1.py,,1935,,69,sim,66.660,1935,II,Osterinsel Krater-Rano Kao.jpg,so_wd,sim,so_wd
+2900289,CL,Parque Nacional Radal Siete Tazas,quarentaseis_fonte_1.py,,2008,,0,sim,,2008,IV,SieteTazas.jpg,,sim,so_wd
+2900871,CL,Parque nacional Corcovado (Chile),quarentaseis_fonte_1.py,,2005,,4000,sim,4000.109,2005,II,Corcovado volcano aerial.jpg,so_wd,sim,so_wd
+3738207,CL,Cerro Castillo National Park,quarentaseis_fonte_1.py,1795.5,2018,,1796,sim,1795.500,1970,II,Cerro Castillo.jpg,sim,nao,so_wd
+6062934,CL,Motu Motiro Hiva Marine Park,quarentaseis_fonte_1.py,150000,2010-12-04,,150000,sim,150000.000,2010,Ia,Tiburón Galápago en el Parque Marino Motu Motiro Hiva.jpg,sim,sim,so_wd
+6106162,CL,Nonguén National Park,quarentaseis_fonte_1.py,,2021,,31,sim,30.550,2009,,Reserva-nacional-nonguen-0.jpg,so_wd,nao,
+7386244,CL,Río Clarillo National Park,quarentaseis_fonte_1.py,,,,131,sim,130.850,1982,,Río Clarillo.jpg,so_wd,so_wd,
+15867509,CL,Yendegaia National Park,quarentaseis_fonte_1.py,,2013-12-24,,1506,sim,1506.120,2013,II,Darwin mountain range.jpg,so_wd,sim,so_wd
+16616378,CL,Morro Moreno National Park,quarentaseis_fonte_1.py,73.14,2010,,73,sim,73.139,2010,II,Morro moreno.jpg,sim,sim,so_wd
+16622740,CL,Patagonia National Park,quarentaseis_fonte_1.py,3045.28,2018-01-29,,3045,sim,3045.278,2018,,Jeinimeni Lago.jpg,sim,sim,
+16911654,CL,Laguna del Laja National Park,quarentaseis_fonte_1.py,119,1958,,119,sim,119.000,1958,II,Laguna Laja.jpg,sim,sim,so_wd
+20022191,CL,Salar del Huasco National Park,quarentaseis_fonte_1.py,,2010-06-05,,100,sim,99.500,1996,IV,Salar de huasco.jpg,so_wd,nao,so_wd
+47003097,CL,Alerce Costero National Park,quarentaseis_fonte_1.py,,,,0,sim,,2010,,Cordillera Pelada.jpg,,so_wd,
+106530593,CL,Melimoyu National Park,quarentaseis_fonte_1.py,1055,2018,,0,sim,,,,Volcán Melimoyu.jpg,so_ficha,so_ficha,
+111144501,CL,Parque Nacional dos Glaciares de Santiago,quarentaseis_fonte_1.py,751,2023,,750,sim,750.000,,,,sim,so_ficha,
+125560571,CL,Parque Nacional Cabo Froward,quarentaseis_fonte_1.py,,,,1210,sim,1210.000,,,,so_wd,,
+134623328,CL,Diego Ramirez Islands & Drake Passage National Park,quarentaseis_fonte_1.py,144390.6,2018,,144391,sim,144390.600,2018,II,Diego Ramirez station.jpg,sim,sim,so_wd
+340747,IL,Aczibe,cinquentadois_fonte_1.py,,,,0,sim,,,,Zeeb beach.JPG,,,
+534596,IL,Tel Berseba,cinquentadois_fonte_1.py,,,,1,sim,1.085,,,Tel Be'er Sheva Overview 2007041.JPG,so_wd,,
+568521,IL,Migdal Afek,cinquentadois_fonte_1.py,,,,0,sim,,2005,II,Migdal-Afek-11-ne.jpg,,so_wd,so_wd
+740138,IL,Tel Hazor,cinquentadois_fonte_1.py,,,,2,sim,0.769,,,Tel hatzor.JPG,so_wd,,
+819281,IL,Mount Arbel,cinquentadois_fonte_1.py,8.509,,,0,sim,,,,Arrbel panorama.jpg,so_ficha,,
+1010980,IL,Belvoir Fortress,cinquentadois_fonte_1.py,,,,0,sim,,1168,,Belvoir fortress.JPG,,so_wd,
+1011544,IL,Ein Gedi,cinquentadois_fonte_1.py,,,,14,sim,14.350,,II,En Gedi Waterfall.jpg,so_wd,,so_wd
+1024886,IL,Apollonia,cinquentadois_fonte_1.py,,,,0,sim,,,,Apollonia - wall.JPG,,,
+1132798,IL,Séforis,cinquentadois_fonte_1.py,,1992,,16,sim,16.000,,II,מבצר ומנזר ציבורי.jpg,so_wd,so_ficha,so_wd
+1243563,IL,Dora,cinquentadois_fonte_1.py,,,,0,sim,0.070,,,PikiWiki Israel 3628 Tel Dors shoreline.JPG,so_wd,,
+1339871,IL,Ein Avdat,cinquentadois_fonte_1.py,,,,5,sim,4.800,,II,"Um, Wow.jpg",so_wd,,so_wd
+1466687,IL,Gezer,cinquentadois_fonte_1.py,,2010,,0,sim,,,,Gezer0809.jpg,,so_ficha,
+1493336,IL,Gan HaShlosha National Park,cinquentadois_fonte_1.py,,,,0,sim,0.137,1953,V,Gan HaShlosha 23.JPG,so_wd,so_wd,so_wd
+1517688,IL,Jotapata,cinquentadois_fonte_1.py,,,,0,sim,,,,TelYodfat.jpg,,,
+1962200,IL,Alexander,cinquentadois_fonte_1.py,,,,0,sim,,,,Alexander Stream.JPG,,,
+2037692,IL,Shivta,cinquentadois_fonte_1.py,,,,5,sim,0.470,,II,Ruins of a church in Shivta in the Negev.jpg,so_wd,,so_wd
+2391522,IL,Mamshit,cinquentadois_fonte_1.py,,,,5,sim,5.140,,,Mamshit.jpg,so_wd,,
+2407530,IL,Beit Guvrin National Park,cinquentadois_fonte_1.py,,,,3,sim,2.590,,,Beit Guvrin 1.JPG,so_wd,,
+2456076,IL,Corazim,cinquentadois_fonte_1.py,,,,0,sim,,,,Korazim.jpg,,,
+2660882,IL,Ubeidiya,cinquentadois_fonte_1.py,,,,0,sim,,,,"Archaeological excavation site of the Ubeidiya prehistoric site in 2021, picture taken by Omry Barzilai.jpg",,,
+2753067,IL,Parque Nacional Bar'am,cinquentadois_fonte_1.py,,,,0,sim,,1966,II,Baram ancient synagogue (26715813362).jpg,,so_wd,so_wd
+2904301,IL,Hurvat Amudim,cinquentadois_fonte_1.py,,,,0,sim,0.162,1968,,Decorated stone.jpg,so_wd,so_wd,
+2907527,IL,Hurshat Tal,cinquentadois_fonte_1.py,0.765,1968,,0,sim,,,,Horshat Tal.jpg,so_ficha,so_ficha,
+2908664,IL,Jerusalem Walls National Park,cinquentadois_fonte_1.py,1.1,1974-03-31,,0,sim,,1967,,Jerusalem - Walls leading to Jaffo Gate.jpg,so_ficha,nao,
+2909861,IL,Nitzana,cinquentadois_fonte_1.py,,,,0,sim,,-000,,NizanaFrDo0078.JPG,,so_wd,
+2914966,IL,Ein Hemed,cinquentadois_fonte_1.py,0.059,1968-01-11,,0,sim,0.059,1968,II,Ein-Chemed-143.jpg,sim,sim,so_wd
+2916397,IL,Beth Alpha synagogue,cinquentadois_fonte_1.py,,,,0,sim,,,,Bet Alfa Synagogue Floor.jpg,,,
+2916829,IL,sinagoga de Cafarnaum,cinquentadois_fonte_1.py,,,,0,sim,,,,Kafarnaum BW 7.JPG,,,
+2919840,IL,Emek Tzurim National Park,cinquentadois_fonte_1.py,,,,0,sim,,2000,,Temple Mount salvage.jpg,,so_wd,
+3738170,IL,Ramat Gan National Park,cinquentadois_fonte_1.py,,1953,,2,sim,1.800,1953,,ParkLeumiAerial.jpg,so_wd,sim,
+3486815,IL,Castel National Park,cinquentadois_fonte_1.py,,,,0,sim,,,,Castel fortress jerusalem.JPG,,,
+7054789,IL,Yehudiya Forest Nature Reserve,cinquentadois_fonte_1.py,134,,,0,sim,,,,נחל יהודייה-זוויתן2.jpg,so_ficha,,
+7212122,IL,Palmachim beach,cinquentadois_fonte_1.py,,,,0,sim,0.221,2003,II,Palmachim beach(7).jpg,so_wd,so_wd,so_wd
+7218485,IL,Naẖal Ẕalmon,cinquentadois_fonte_1.py,,,,0,sim,,,,Almog IL4 Zalmon.jpg,,,
+7190130,IL,Eshkol National Park,cinquentadois_fonte_1.py,3.54,,,0,sim,,,II,העץ הבודד בתל שירוחן.jpg,so_ficha,,so_wd
+11811439,IL,Bet Shean National Park,cinquentadois_fonte_1.py,,,,0,sim,,1965,,BetShe'an - view of archeological park from entry.jpg,,so_wd,
+12410485,IL,Mount Carmel National Park,cinquentadois_fonte_1.py,,1971-07-01,,0,sim,,,,"Misliya cave in Megadim Cliff, Mount Carmel.jpg",,so_ficha,
+12412087,IL,Tel Ashdod,cinquentadois_fonte_1.py,,2022,,0,sim,0.314,,,Tel Ashdod 087.jpg,so_wd,so_ficha,
+13218461,IL,Yehi'am Fortress National Park,cinquentadois_fonte_1.py,,1967,,0,sim,,,,Yehiam-fortress-1879.jpg,,so_ficha,
+16132183,IL,Eilat's Coral Beach,cinquentadois_fonte_1.py,,1964,,0,sim,,1964,,PikiWiki Israel 15808 Diving in Yam Sof.jpg,,sim,
+16132961,IL,Hazan caves,cinquentadois_fonte_1.py,,2021,,0,sim,,,,,,so_ficha,
+18191602,IL,Yarkon national park,cinquentadois_fonte_1.py,3.2,,,0,sim,,1972,,Yarkon-47-mill.jpg,so_ficha,so_wd,
+20501932,IL,Tabachnik Garden,cinquentadois_fonte_1.py,,,,0,sim,,,,"הגן הלאומי והאוניברסיטאי ע""ש טבצ'ניק - הר הצופים 1.jpg",,,
+25402561,IL,Gan Le’ummi Shimron,cinquentadois_fonte_1.py,,,,2,sim,1.905,2011,,תל שמרון.jpg,so_wd,so_wd,
+26764589,IL,Tel Ashkelon National Park,cinquentadois_fonte_1.py,,,,0,sim,,,II,Ancient statue.jpg,,,so_wd
+26766862,IL,Ma'ayan Harod National Park,cinquentadois_fonte_1.py,,,,0,sim,,,II,,,,so_wd
+26768792,IL,Kula,cinquentadois_fonte_1.py,,,,0,sim,,,,Qula-ruins-776.jpg,,,
+26770995,IL,Mount Tzuba,cinquentadois_fonte_1.py,,,,0,sim,,,,,,,
+26771002,IL,Einot Telem,cinquentadois_fonte_1.py,,2022-03-10,,0,sim,0.500,2022,,,so_wd,sim,
+117974,UA,Hutsulshchyna National Nature Park,cinquentacinco_fonte_1.py,322.48,2002-05-14,,323,sim,322.710,2002,II,Осінь в Устеріках.JPG,sim,sim,so_wd
+129755,UA,Vyzhnytsia National Nature Park,cinquentacinco_fonte_1.py,,1995-08-30,,112,sim,112.380,1995,II,NPP Wyzhnytsky 02.jpg,so_wd,sim,so_wd
+154678,UA,Tuzly Lagoons National Nature Park,cinquentacinco_fonte_1.py,278.65,,,279,sim,278.650,2010,II,Alibey Lagoon.jpg,sim,so_wd,so_wd
+797693,UA,Dzharylhach National Nature Park,cinquentacinco_fonte_1.py,100,2009,,10,sim,10.000,2009,II,Джарилгач з неба.jpg,nao,sim,so_wd
+891589,UA,Parque Nacional Pryazovskyi,cinquentacinco_fonte_1.py,781.27,2010,,781,sim,781.269,2010,II,Побережье в районе села Новопетровка 16.jpg,sim,sim,so_wd
+1321012,UA,Shatsk National Natural Park,cinquentacinco_fonte_1.py,,1983,,0,sim,,1983,II,Озеро Світязь. 05.JPG,,sim,so_wd
+1964845,UA,Podilski Tovtry National Park,cinquentacinco_fonte_1.py,2613.16,,,2613,sim,2613.160,1996,II,Bakota ukraine.JPG,sim,so_wd,so_wd
+3743102,UA,Azov-Syvash National Nature Park,cinquentacinco_fonte_1.py,525.827,1993-02-25,,526,sim,525.800,1993,II,Трав'яний килим.JPG,sim,sim,so_wd
+4143004,UA,National Nature Park Homilsha Woods,cinquentacinco_fonte_1.py,143.14,2004,,143,sim,143.148,2004,II,Гомільшанські ліси.jpg,sim,sim,so_wd
+4205498,UA,Ichnia National Nature Park,cinquentacinco_fonte_1.py,96.69,2004,,97,sim,96.690,2004,II,Ich2.jpg,sim,sim,so_wd
+4215646,UA,Carpathian National Nature Park,cinquentacinco_fonte_1.py,,1980-06-03,,516,sim,515.700,1980,II,Білий слон.jpg,so_wd,sim,so_wd
+4288990,UA,Mezyn National Nature Park,cinquentacinco_fonte_1.py,310.35,,,310,sim,310.352,2006,II,"Мезинський НПП, Десна, світанок img2.jpg",sim,so_wd,so_wd
+4290708,UA,Meotyda National Nature Park,cinquentacinco_fonte_1.py,207.2,2009,,207,sim,207.210,2009,II,"Меотида, Крива коса.jpg",sim,sim,so_wd
+4315066,UA,Sloboda National Nature Park,cinquentacinco_fonte_1.py,52.44,2009,,52,sim,52.440,2009,II,Світанок на болоті.jpg,sim,sim,so_wd
+4315069,UA,National Nature Park Northern Podillia,cinquentacinco_fonte_1.py,155.88,,,156,sim,155.879,2010,II,НПП Північне Поділля (р. В'ятина).jpg,sim,so_wd,so_wd
+4318770,UA,Lower Dniester National Nature Park,cinquentacinco_fonte_1.py,213.11,2008-11-13,,213,sim,213.111,2008,II,Лабіринти Дністра — Турунчука.jpg,sim,sim,so_wd
+4376878,UA,Parque Nacional Porto Charming,cinquentacinco_fonte_1.py,,2009,,109,sim,109.000,2009,II,Djangul01.jpg,so_wd,sim,so_wd
+4411701,UA,National Nature Park Holy Mountains,cinquentacinco_fonte_1.py,406.09,1997,,406,sim,406.055,1997,II,Ніжний ранковий світло.jpg,sim,sim,so_wd
+4420168,UA,Synevyr National Nature Park,cinquentacinco_fonte_1.py,404,,,404,sim,404.000,1974,II,Вечір на Синевирському перевалі.jpg,sim,so_wd,so_wd
+4469611,UA,Uzhanskyi National Nature Park,cinquentacinco_fonte_1.py,391.593,1999-08-05,,3916,sim,3915.930,1999,II,Uzhanskyi NPP.jpg,nao,sim,so_wd
+4500366,UA,Khotyn National Nature Park,cinquentacinco_fonte_1.py,94,2010,,94,sim,94.461,2010,II,Туманний Дністер.jpg,sim,sim,so_wd
+4536055,UA,Yavoriv National Nature Park,cinquentacinco_fonte_1.py,71.08,1998-07-04,,71,sim,70.786,1998,II,Path in the Yavoriv National Park.JPG,sim,sim,so_wd
+6372740,UA,Karmeliukove Podillia,cinquentacinco_fonte_1.py,,2009-12-16,,202,sim,202.034,2009,,Національний природний парк «Кармелюкове Поділля».jpg,so_wd,sim,
+6974736,UA,Dvorichna National Nature Park,cinquentacinco_fonte_1.py,31.31,2009,,31,sim,31.312,2009,II,Рассвет на меловых склонах 5.jpg,sim,sim,so_wd
+7315400,UA,Syniohora National Nature Park,cinquentacinco_fonte_1.py,108.66,2009,,109,sim,108.660,2009,II,Синьогора.JPG,sim,sim,so_wd
+12086753,UA,Bile Ozero National Nature Park,cinquentacinco_fonte_1.py,,2009-12-11,,37,sim,36.582,2009,II,«Білоозерський» 2.jpg,so_wd,sim,so_wd
+12088338,UA,National Nature Park Great Meadow,cinquentacinco_fonte_1.py,167.56,2006,,168,sim,167.560,2006,II,Velykyi Luh.jpg,sim,sim,so_wd
+12088902,UA,Verkhovyna National Nature Park,cinquentacinco_fonte_1.py,120.23,2010,,120,sim,120.229,2010,II,Полонина біля Дземброні.jpg,sim,sim,so_wd
+12094076,UA,Halych National Nature Park,cinquentacinco_fonte_1.py,146.85,2004,,147,sim,146.848,2004,II,Лівий берег Бурштинського водосховища.jpg,sim,sim,so_wd
+12095915,UA,Hetman National Nature Park,cinquentacinco_fonte_1.py,233.6,2009-04-27,,234,sim,233.601,2009,II,Белые лилии на Ворскле.jpg,sim,sim,so_wd
+12096652,UA,Holosiivskyi National Nature Park,cinquentacinco_fonte_1.py,,2007-08-27,,45,sim,45.255,2008,II,Orihuvat stav.jpg,so_wd,nao,so_wd
+12100547,UA,Parque Nacional Derman-Ostroh,cinquentacinco_fonte_1.py,,2009,,54,sim,54.483,2009,II,Околиці села Буща.jpg,so_wd,sim,so_wd
+12100595,UA,Parque Nacional Desna-Starogutsky,cinquentacinco_fonte_1.py,162.15,1999,,162,sim,162.150,1999,II,Сосновий ліс на березі річки Десна.jpg,sim,sim,so_wd
+12114457,UA,Parque Nacional das Montanhas Kremenets,cinquentacinco_fonte_1.py,,,,70,sim,69.512,2009,II,"Дівочі скелі, Кременецькі гори.jpg",so_wd,so_wd,so_wd
+12132938,UA,Parque Nacional Gard de Buzk,cinquentacinco_fonte_1.py,61.38,2009,,61,sim,61.381,2009,II,Ранкова краса Південного Буга.jpg,sim,sim,so_wd
+12132939,UA,National Nature Park Ivory Coast of Sviatoslav,cinquentacinco_fonte_1.py,352.23,2009,,352,sim,352.230,2009,II,Kinburn sandbar.jpg,sim,sim,so_wd
+12132940,UA,National Nature Park Zalissia,cinquentacinco_fonte_1.py,148.36,2009-12-11,,148,sim,148.360,2009,II,Frozen field.jpg,sim,sim,so_wd
+12132941,UA,Dniester Canyon National Nature Park,cinquentacinco_fonte_1.py,108.2918,2010,,108,sim,108.292,2010,II,Дністровський каньйон Заліщики.jpg,sim,sim,so_wd
+12132942,UA,Zacharovany Krai National Nature Park,cinquentacinco_fonte_1.py,61.01,2009,,61,sim,61.010,2009,II,Зачарована долина.jpg,sim,sim,so_wd
+12132944,UA,National Nature Park Prypiat-Stokhid,cinquentacinco_fonte_1.py,393.155,2007,,393,sim,393.155,2007,II,Фронтовий Нобель.jpg,sim,sim,so_wd
+12133699,UA,Lower Sula National Nature Park,cinquentacinco_fonte_1.py,,2010,,108,sim,107.642,2010,II,Світанок у полі.jpg,so_wd,sim,so_wd
+12140602,UA,Pyriatyn National Nature Park,cinquentacinco_fonte_1.py,120.284,2009,,120,sim,120.284,2009,II,Велика круча. Заплава Удаю.JPG,sim,sim,so_wd
+12169715,UA,Parque Nacional Cheremosh,cinquentacinco_fonte_1.py,71.175,2009,,71,sim,71.175,2009,II,Дитячі Будні.jpg,sim,sim,so_wd
+12501413,UA,National Nature Park Skole Beskids,cinquentacinco_fonte_1.py,356.84,1999,,353,sim,352.610,1999,II,Beskydy autumn.jpg,nao,sim,so_wd
+15840114,UA,Upper Pobuzhia National Nature Park,cinquentacinco_fonte_1.py,,,,0,sim,,2013,II,Medzyboz Zamek IMG 2090 68-230-0055.JPG,,so_wd,so_wd
+16682903,UA,Oleshky Sands National Nature Park,cinquentacinco_fonte_1.py,80.2,2010-02-23,,0,sim,,2010,II,Kherson Desert.jpg,so_ficha,sim,so_wd
+16708777,UA,Lower Polissia National Nature Park,cinquentacinco_fonte_1.py,,2013,,60,sim,59.987,2013,II,Святе озеро. 1.jpg,so_wd,sim,so_wd
+16722736,UA,Parque Nacional de Natureza Tsumanska Puscha,cinquentacinco_fonte_1.py,334.75,2010,,335,sim,334.750,2010,II,Цуманська Пуща 1.jpg,sim,sim,so_wd
+25434630,UA,Lower Dnieper National Nature Park,cinquentacinco_fonte_1.py,801.778,2015-11-24,,0,sim,,2015,II,Zbur Kut 1.JPG,so_ficha,sim,so_wd
+63284212,UA,Boikivshchyna National Nature Park,cinquentacinco_fonte_1.py,122.4,2019-04-11,,122,sim,122.400,2019,,Hnyła Karpatśke.jpg,sim,sim,
+63431762,UA,Kamianska Sich National Nature Park,cinquentacinco_fonte_1.py,122.6114,2019-04-11,,122,sim,121.611,2019,,НПП Кам'янська СІч.jpg,sim,sim,
+85996362,UA,Kreminna Woods National Nature Park,cinquentacinco_fonte_1.py,72.69,2019-09-10,,0,sim,,,,NikolaSkuridin Kreminna 2011-10-08 4.jpg,so_ficha,so_ficha,
+112750420,UA,Kholodnyi Yar National Nature Park,cinquentacinco_fonte_1.py,68.335,2022-01-01,,0,sim,,,,Холодний Яр4.jpg,so_ficha,so_ficha,
+114568131,UA,Kuialnyk National Nature Park,cinquentacinco_fonte_1.py,108.008867,2022-01-01,,0,sim,,2022,,Kuyalnik landscape.jpg,so_ficha,sim,
+114892327,UA,Royal Beskids National Nature Park,cinquentacinco_fonte_1.py,89.97,2020-11-30,,90,sim,89.970,2020,,Село Тиха.jpg,sim,sim,
+4516,ID,Parque Nacional de Lorentz,cinquentanove_fonte_1.py,,1997,,23500,sim,23500.000,1997,II,Taman Nasional Lorentz.jpg,so_wd,sim,so_wd
+4522,ID,Parque Nacional de Ujung Kulon,cinquentanove_fonte_1.py,,1992-02-26,,1206,sim,1206.000,1980,II,"Ujung Kulon National Park, 2014.jpg",so_wd,nao,so_wd
+36571,ID,Teluk Cenderawasih National Park,cinquentanove_fonte_1.py,14535,2002,,14535,sim,14535.000,2002,II,Aku dan Alamku.jpg,sim,sim,so_wd
+36607,ID,Wasur National Park,cinquentanove_fonte_1.py,4138,1990,,4138,sim,4138.100,1990,,Wasur Rainbow 1994.jpg,sim,sim,
+181737,ID,Baluran National Park,cinquentanove_fonte_1.py,250,1980,,250,sim,250.000,1980,II,"Wild Deers near Bama Point, Baluran.jpg",sim,sim,so_wd
+239494,ID,Danau Sentarum National Park,cinquentanove_fonte_1.py,1320,1999,,1320,sim,1320.000,1999,II,"Lahan basah Taman Nasional Danau Sentarum, Kalimantan Barat.jpg",sim,sim,so_wd
+678744,ID,Alas Purwo National Park,cinquentanove_fonte_1.py,434.2,1992,,434,sim,434.200,1993,II,Merak Jawa.jpg,sim,nao,so_wd
+751181,ID,Kelimutu National Park,cinquentanove_fonte_1.py,50,1992,,50,sim,50.000,1992,II,Kelimutu 2008-08-08.jpg,sim,sim,so_wd
+929856,ID,Bantimurung – Bulusaraung National Park,cinquentanove_fonte_1.py,,2004,,437,sim,437.000,2004,II,Bantimurung-Bulusauraung National Park.jpg,so_wd,sim,so_wd
+963098,ID,Parque Nacional Way Kambas,cinquentanove_fonte_1.py,1300,1989,,1300,sim,1300.000,1989,II,Sumatran Rhinoceros Way Kambas 2008.jpg,sim,sim,so_wd
+1134731,ID,Mount Gede-Pangrango National Park,cinquentanove_fonte_1.py,151.96,1980,,15196,sim,15196.000,1980,II,Gunung Gede in The Clouds.jpg,nao,sim,so_wd
+1135017,ID,Mount Ciremai National Park,cinquentanove_fonte_1.py,155,2004,,155,sim,155.000,2004,II,Stachy ceremai 060518-6260 trijy.jpg,sim,sim,so_wd
+1135025,ID,Parque Nacional de Bromo-Tengger-Semeru,cinquentanove_fonte_1.py,502.76,,,503,sim,502.760,1982,II,Andhika bayu nugraha-taman nasional bromo tengger semeru.jpg,sim,so_wd,so_wd
+1187900,ID,Karimunjawa National Park,cinquentanove_fonte_1.py,,,,1101,sim,1101.170,1986,Ia,Tanjung Gelam - Karimunjawa.jpg,so_wd,so_wd,so_wd
+1187903,ID,Mount Halimun Salak National Park,cinquentanove_fonte_1.py,400,1992-02-28,,400,sim,400.000,1992,II,Stavenn Trachypithecus auratus 01.jpg,sim,sim,so_wd
+1249723,ID,Betung Kerihun National Park,cinquentanove_fonte_1.py,8000,1995,,8000,sim,8000.000,1995,II,Kawasan Hutan TN Betung Kerihun.jpg,sim,sim,so_wd
+1249731,ID,Meru Betiri National Park,cinquentanove_fonte_1.py,580,1982,,580,sim,580.000,1931,II,Taman Nasional Meru Betiri NET landscape.jpg,sim,nao,so_wd
+1249749,ID,Bukit Baka Bukit Raya National Park,cinquentanove_fonte_1.py,1810,1992,,1810,sim,1810.000,1992,II,Juvenile Tropidolaemus subannulatus Taman Nasional Bukit Baka Bukit Raya.jpg,sim,sim,so_wd
+1249761,ID,Parque Nacional Gunung Palung,cinquentanove_fonte_1.py,900,1990-03-24,,900,sim,900.000,1990,II,Gunung Palung Jungle.jpg,sim,sim,so_wd
+1251456,ID,Kayan Mentarang National Park,cinquentanove_fonte_1.py,13605,1996,,13605,sim,13605.000,1996,II,River Stone C.JPG,sim,sim,so_wd
+1309771,ID,Parque Nacional de Bukit Barisan Selatan,cinquentanove_fonte_1.py,,1982,,3568,sim,3568.000,1982,II,DJI 0762 danau minyak dan danau asam.jpg,so_wd,sim,so_wd
+1335616,ID,Parque Nacional de Gunung Leuser,cinquentanove_fonte_1.py,,1980,,8678,sim,8677.890,1980,II,Bukit Indonesia Entrance.JPG,so_wd,sim,so_wd
+1377613,ID,Kutai National Park,cinquentanove_fonte_1.py,1986,1982,,1986,sim,1986.000,1982,II,Kutai Orangutan 2008.jpg,sim,sim,so_wd
+1377651,ID,Laiwangi Wanggameti National Park,cinquentanove_fonte_1.py,470.14,1998,,470,sim,470.140,1998,II,Pejantan Julang Sumba.jpg,sim,sim,so_wd
+1377662,ID,Parque Nacional Sabangau,cinquentanove_fonte_1.py,,2004,,580,sim,580.000,2004,II,Rawa-Gambut-TN-Sebangau.jpg,so_wd,sim,so_wd
+1378379,ID,Parque Nacional Tanjung Puting,cinquentanove_fonte_1.py,4150,1982,,4150,sim,4150.000,1982,II,Wikiearth-Bekantan Taman Nasional Tanjung Puting.jpg,sim,sim,so_wd
+1381311,ID,West Bali National Park,cinquentanove_fonte_1.py,190.0289,,,190,sim,190.000,1995,II,Bali Barat NP 2009.jpg,sim,so_wd,so_wd
+1381840,ID,Mount Rinjani National Park,cinquentanove_fonte_1.py,413.3,1990,,413,sim,413.300,1990,II,Rinjani Caldera.jpg,sim,sim,so_wd
+1426028,ID,Manusela National Park,cinquentanove_fonte_1.py,1890,,,1890,sim,1890.000,1997,II,The jungle of Manusela Nationalpark.jpg,sim,so_wd,so_wd
+1426031,ID,Manupeu Tanah Daru National Park,cinquentanove_fonte_1.py,879.8409,1998,,0,sim,,1998,II,Keindahan-air-terjun-Lapopu-krd-TN-Manupeu-Tanah-Daru.jpg,so_ficha,sim,so_wd
+1426210,ID,Bogani Nani Wartabone National Park,cinquentanove_fonte_1.py,2871.15,1991,,2871,sim,2871.150,1991,II,Babirusa Mainunggu.jpg,sim,sim,so_wd
+1427206,ID,Aketajawe-Lolobata National Park,cinquentanove_fonte_1.py,1673,2004,,1673,sim,1673.000,2004,II,Edge of Aketajawe-Lolobata National Park.jpg,sim,sim,so_wd
+1467901,ID,Parque Nacional de Kerinci Seblat,cinquentanove_fonte_1.py,13750,,,13753,sim,13753.499,1999,II,Kerinci Seblat river.jpg,sim,so_wd,so_wd
+1517521,ID,Parque Nacional de Lore Lindu,cinquentanove_fonte_1.py,,1982,,2180,sim,2180.000,1982,II,Danau Lindu w bird 2007.jpg,so_wd,sim,so_wd
+1517526,ID,Berbak National Park,cinquentanove_fonte_1.py,1627,1992,,1627,sim,1627.000,1992,II,Berbak National Park 2012.jpg,sim,sim,so_wd
+1517532,ID,Bunaken,cinquentanove_fonte_1.py,,1991,,750,sim,750.000,1991,II,Feather Stars (Comatulida) (6059124438).jpg,so_wd,sim,so_wd
+1517540,ID,Parque Nacional Kepulauan Togean,cinquentanove_fonte_1.py,3620,2004,,3626,sim,3626.000,2004,II,"Kadidiri, morning view (6972093459).jpg",sim,sim,so_wd
+1517548,ID,Bukit Tigapuluh National Park,cinquentanove_fonte_1.py,,1995,,0,sim,,,II,"FZS Programm Director Peter Pratje working with orangutans in Bukit Tigapulu, Indonesia.jpg",,so_ficha,so_wd
+1517552,ID,Batang Gadis National Park,cinquentanove_fonte_1.py,1080,2004,,1080,sim,1080.000,2004,II,Sorikmarapi.jpg,sim,sim,so_wd
+1517557,ID,Bukit Duabelas National Park,cinquentanove_fonte_1.py,605,2000,,605,sim,605.000,2000,II,Menjulang Taman Nasional Bukit Duabelas.jpg,sim,sim,so_wd
+1517562,ID,Wakatobi National Park,cinquentanove_fonte_1.py,13900,2002,,13900,sim,13900.000,2002,II,Wakatobi beach 2006.jpg,sim,sim,so_wd
+1517567,ID,Taka Bone Rate National Park,cinquentanove_fonte_1.py,5307,,,5307,sim,5307.000,1992,II,Pulau Latondu kecil.jpg,sim,so_wd,so_wd
+1517576,ID,Rawa Aopa Watumohai National Park,cinquentanove_fonte_1.py,1050,1989,,1050,sim,1050.000,1989,II,Rawa Aopa Watumohai.jpg,sim,sim,so_wd
+1651364,ID,Siberut National Park,cinquentanove_fonte_1.py,1905,,,1905,sim,1905.000,1992,II,Siberut river.jpg,sim,so_wd,so_wd
+1651369,ID,Sembilang National Park,cinquentanove_fonte_1.py,2051,,,2051,sim,2051.000,2001,II,Migrasi Burung.jpg,sim,so_wd,so_wd
+1651472,ID,Tesso Nilo National Park,cinquentanove_fonte_1.py,,2004,,831,sim,830.680,2004,II,Tesso Nilo 2009.jpg,so_wd,sim,so_wd
+2325342,ID,Mount Merbabu National Park,cinquentanove_fonte_1.py,,2004,,67,sim,67.000,2004,,Pemandangan Merbabu dari Kota Salatiga (1).jpg,so_wd,sim,
+3400914,ID,Gunung Merapi National Park,cinquentanove_fonte_1.py,,2004,,66,sim,66.000,2004,II,Mount Merapi in 2014.jpg,so_wd,sim,so_wd
+4256050,ID,Kepulauan Seribu Marine National Park,cinquentanove_fonte_1.py,1074.89,1982,,1075,sim,1074.890,1982,II,Kepulauan Seribu Utara.JPG,sim,sim,so_wd
+12518845,ID,National Marine Conservation Areas Kepulauan Raja Ampat,cinquentanove_fonte_1.py,,2009,,13485,sim,13484.595,2007,IV,"Unnamed Road, Kapisawar, Meos Mansar, Kabupaten Raja Ampat, Papua Bar. 98482, Indonesia - panoramio (53).jpg",so_wd,nao,so_wd
+20427610,ID,Mount Tambora National Park,cinquentanove_fonte_1.py,716,2015,,716,sim,716.450,2015,II,Trockensav+Tam.IMG 6628c.jpg,sim,sim,so_wd
+48801046,ID,Gandang Dewata National Park,cinquentanove_fonte_1.py,,2016,,0,sim,,,,,,so_ficha,
+96391715,ID,Mamberamo Foja National Park,cinquentanove_fonte_1.py,,2024,,17000,sim,17000.000,2024,II,Rombebai Mamberamo.jpg,so_wd,sim,so_wd
+106944919,ID,Gunung Maras National Park,cinquentanove_fonte_1.py,168.0691,2016-07-27,,16807,sim,16806.910,2016,II,Air Terjun Menjang Merah Taman Nasional Gunung Maras (2) 01.jpg,nao,sim,so_wd
+106945355,ID,Zamrud National Park,cinquentanove_fonte_1.py,314.8,2016-07-22,,315,sim,314.800,2016,II,Danau Pulau Besar Taman Nasional Zamrud.jpg,sim,sim,so_wd
+56416362,ID,Mutis Timau National Park,cinquentanove_fonte_1.py,787.89,2024-09-08,,788,sim,787.890,2024,II,Taman Nasional Mutis Timau.jpg,sim,sim,so_wd
+113656645,ID,Moyo Satonda National Park,cinquentanove_fonte_1.py,312.0015,2022-08-26,,31200,sim,31200.150,2022,VI,Salt Lake Satonda.jpg,nao,sim,so_wd
+134907393,ID,National Marine Conservation Areas Kepulauan Waigeo Sebelah Barat,cinquentanove_fonte_1.py,3250.8492,2009,,3251,sim,3250.849,2009,IV,"Corals between Gam and Waigeo, Raja Ampat.jpg",sim,sim,so_wd
+104546015,ID,Pulau Anak Krakatau natural reserve,cinquentanove_fonte_1.py,,1990-11-07,,112,sim,112.000,1990,Ib,Krakatoa NasaWorldWind 2000.jpg,so_wd,sim,so_wd
+123198,TH,Mae Yom National Park,tailandia_fonte_1.py,455,1986-03-01,,45475,sim,45475.000,1986,II,,nao,sim,so_wd
+238906,TH,Mu Ko Chang National Park,tailandia_fonte_1.py,650,1982-12-31,,651,sim,651.000,1982,II,Moo Koh Chang5.JPG,sim,sim,so_wd
+386420,TH,Parque Nacional Khao Yai,tailandia_fonte_1.py,2166,1962-09-18,,2172,sim,2168.000,1962,II,KHAOYAI.JPG,sim,sim,so_wd
+541725,TH,Parque Nacional Marinho de Tarutao,tailandia_fonte_1.py,,1974-04-19,,262,sim,262.000,1974,II,"Koh Tarutao, Thailand, Rocky beach.jpg",so_wd,sim,so_wd
+656576,TH,Doi Inthanon National Park,tailandia_fonte_1.py,482,,,4824,sim,4824.000,1972,II,"Doi Inthanon, View of the mountains, Thailand.jpg",nao,so_wd,so_wd
+674005,TH,Lan Sang National Park,tailandia_fonte_1.py,104,1979-05-14,,104,sim,104.000,1979,II,Lan Sang Waterfall (dry season).jpg,sim,sim,so_wd
+739851,TH,Mae Wong National Park,tailandia_fonte_1.py,894,1987-09-14,,894,sim,894.000,1987,II,Khong Klung creek in Mae Wong Netional park.JPG,sim,sim,so_wd
+840904,TH,Phu Hin Rong Kla National Park,tailandia_fonte_1.py,307,1984-07-26,,307,sim,307.000,1984,II,Landform.jpg,sim,sim,so_wd
+843034,TH,Doi Suthep-Pui National Park,tailandia_fonte_1.py,,,,261,sim,161.060,1981,II,"Doi Pui mountains, Chiang Mai, Thailand.jpg",so_wd,so_wd,so_wd
+990128,TH,Parque Nacional de Erawan,tailandia_fonte_1.py,550,1975,,550,sim,550.000,1975,II,Erawan National Park (49797936858).jpg,sim,sim,so_wd
+1255783,TH,Parque Nacional Marinho de Mu Ko Ang Thong,tailandia_fonte_1.py,102,1980-11-12,,102,sim,102.000,1980,II,"Mu Ko Ang Thong, Islands in the sea 2, Thailand.jpg",sim,sim,so_wd
+1267487,TH,Similan Islands National Park,tailandia_fonte_1.py,140,,,140,sim,140.000,1982,II,Similan Islands Beach.jpg,sim,so_wd,so_wd
+1272801,TH,Nam Tok Sai Khao National Park,tailandia_fonte_1.py,70,2008-05-28,,6957,sim,6957.000,2008,II,,nao,sim,so_wd
+1307723,TH,Phu Kao - Phu Phan Kham National Park,tailandia_fonte_1.py,,,,322,sim,322.000,1985,II,,so_wd,so_wd,so_wd
+1308491,TH,Than Sadet – Ko Pha-ngan National Park,tailandia_fonte_1.py,,2018-11-22,,6593,sim,6593.000,1983,II,Kpg ts hauptstrand.JPG,so_wd,nao,so_wd
+1322807,TH,Doi Khun Tan National Park,tailandia_fonte_1.py,255,1975-03-05,,255,sim,255.290,1975,II,Khun Tan (อุทยานขุนตาน).jpg,sim,sim,so_wd
+1322836,TH,Doi Phu Kha National Park,tailandia_fonte_1.py,1704,1999-06-17,,1704,sim,1704.000,1999,II,2006 1004 nan doi phuka 03.jpg,sim,sim,so_wd
+1322853,TH,Ta Phraya National Park,tailandia_fonte_1.py,594,1996-11-22,,594,sim,594.000,1996,II,Prasat Khao Lon-004.jpg,sim,sim,so_wd
+1322875,TH,Doi Luang National Park,tailandia_fonte_1.py,1169,,,1170,sim,1170.000,1990,II,,sim,so_wd,so_wd
+1325578,TH,Ton Sak Yai National Park,tailandia_fonte_1.py,519,2003-12-04,,519,sim,518.790,2003,II,,sim,sim,so_wd
+1435698,TH,Phu Kradueng National Park,tailandia_fonte_1.py,348,,,348,sim,348.120,1962,II,Pha Lom Sak.jpg,sim,so_wd,so_wd
+1463394,TH,Mu Ko Phetra National Park,tailandia_fonte_1.py,494,1984-12-31,,494,sim,494.380,1984,II,KoPetraFromLaoLiang.jpg,sim,sim,so_wd
+1474515,TH,Phu Chong-Na Yoi National Park,tailandia_fonte_1.py,686,1987-06-01,,686,sim,686.000,1987,II,Huayluang waterfall 02.jpg,sim,sim,so_wd
+1476495,TH,Huai Nam Dang National Park,tailandia_fonte_1.py,1252,1995-08-14,,1252,sim,1252.120,1995,II,HuayNamDang02.jpg,sim,sim,so_wd
+1519989,TH,Thung Salaeng Luang National Park,tailandia_fonte_1.py,1262,,,1262,sim,1262.000,1963,II,Thailand 336 poi waterfall.jpg,sim,so_wd,so_wd
+1525964,TH,Mae Ping National Park,tailandia_fonte_1.py,1003.7,,,1004,sim,1003.750,1981,II,ก่อนท้องฟ้าจะสว่าง.jpg,sim,so_wd,so_wd
+1536858,TH,Khao Phra Wihan National Park,tailandia_fonte_1.py,130,1998-03-20,,130,sim,130.000,1998,II,Mo view from Pha Mo I Daeng Stairway.JPG,sim,sim,so_wd
+1551842,TH,Khao Laem Ya – Mu Ko Samet National Park,tailandia_fonte_1.py,131,1981-10-01,,131,sim,131.000,1981,II,National Park sign.jpg,sim,sim,so_wd
+1620999,TH,Nam Phong National Park,tailandia_fonte_1.py,197,2000-11-15,,197,sim,197.000,2000,II,Anthus richardi - Laem Pak Bia.jpg,sim,sim,so_wd
+1647822,TH,Nam Nao National Park,tailandia_fonte_1.py,966,,,966,sim,966.000,1972,II,Thailand 429.jpg,sim,so_wd,so_wd
+1691460,TH,Parque nacional Op Luang,tailandia_fonte_2.py,553,1991-12-04,,553,sim,553.000,1991,II,"Obluang national park, Chiangmai province, Thailand.jpg",sim,sim,so_wd
+1760508,TH,Khao Sam Roi Yot National Park,tailandia_fonte_2.py,98,,,98,sim,98.080,1966,II,"Village Bang Pu, Khao Sam Roi Yod national park.jpg",sim,so_wd,so_wd
+1760520,TH,Khao Sok,tailandia_fonte_2.py,739,,,739,sim,739.000,1980,II,"Karst formations on Cheow Lan Lake, Thailand.jpg",sim,so_wd,so_wd
+1819232,TH,Parque Nacional de Kaeng Krachan,tailandia_fonte_2.py,2915,,,2915,sim,2915.000,1981,II,Kaeng Krachan.jpg,sim,so_wd,so_wd
+1817242,TH,Ao Phang Nga National Park,tailandia_fonte_2.py,400,1981-04-29,,401,sim,401.000,1981,II,"Isla Tapu, Phuket, Tailandia, 2013-08-20, DD 36.JPG",sim,sim,so_wd
+1968761,TH,Chae Son National Park,tailandia_fonte_2.py,768,,,768,sim,768.000,1988,II,Chae Son National Park07.jpg,sim,so_wd,so_wd
+1968775,TH,Chaloem Rattanakosin National Park,tailandia_fonte_2.py,59,1980-02-12,,59,sim,59.000,1980,II,"Tarn Lod Noi Cave, Ratanakosin National Par, Kanchanaburi, Thailand.jpg",sim,sim,so_wd
+1968804,TH,Hat Chao Mai National Park,tailandia_fonte_2.py,231,,,231,sim,231.000,1981,II,Koh Ngai 07.jpg,sim,so_wd,so_wd
+1968822,TH,Khao Pu - Khao Ya National Park,tailandia_fonte_2.py,694,1982-05-27,,695,sim,695.000,1982,II,Nan-Sawan water fall .jpg,sim,sim,so_wd
+1968824,TH,Khao Khitchakut National Park,tailandia_fonte_2.py,59,,,59,sim,59.000,1977,II,Thailand 1401.jpg,sim,so_wd,so_wd
+1968825,TH,Khao Laem National Park,tailandia_fonte_2.py,,,,1,sim,1.497,1987,II,สันหนอกวัว.jpg,so_wd,so_wd,so_wd
+1968829,TH,Khao Chamao – Khao Wong National Park,tailandia_fonte_2.py,84,1975-12-31,,84,sim,84.000,1975,II,Forest Khao Chamao.jpg,sim,sim,so_wd
+1968833,TH,Khlong Lan National Park,tailandia_fonte_2.py,300,,,300,sim,300.000,1985,II,Klonglan waterfall 08.jpg,sim,so_wd,so_wd
+1968847,TH,Khlong Wang Chao National Park,tailandia_fonte_2.py,747,1990-08-29,,747,sim,747.000,1990,II,Khlong Wang Chao National park - Namtok Khlong Samo Kruai.jpg,sim,sim,so_wd
+1968872,TH,Mae Wa National Park,tailandia_fonte_2.py,582,2000-11-17,,587,sim,587.000,2000,II,,sim,sim,so_wd
+1968881,TH,Mae Moei National Park,tailandia_fonte_2.py,,1999-05-20,,18528,sim,18528.000,1999,II,ทะเลม่อนครูบาใส.jpg,so_wd,sim,so_wd
+1968894,TH,Mu Ko Ranong National Park,tailandia_fonte_2.py,,2009-12-23,,347,sim,347.000,2009,II,Thailand - Koh Phayam (24873552885).jpg,so_wd,sim,so_wd
+1968923,TH,Namtok Chat Trakan National Park,tailandia_fonte_2.py,,1987-11-02,,235,sim,235.000,1987,II,Thailand 880.jpg,so_wd,sim,so_wd
+1968943,TH,Nam Tok Yong National Park,tailandia_fonte_2.py,,1991-07-22,,205,sim,205.000,1991,II,,so_wd,sim,so_wd
+1968944,TH,Namtok Phlio National Park,tailandia_fonte_2.py,135,1975-05-02,,135,sim,134.500,1975,II,Waterfall at Namtokphlio National Park (Chataburi Province).jpg,sim,sim,so_wd
+1968962,TH,Phu Pha Lek National Park,tailandia_fonte_2.py,,2009-12-23,,419,sim,419.000,2009,II,,so_wd,sim,so_wd
+1968965,TH,Phu Pha Yon National Park,tailandia_fonte_2.py,829,1988-07-28,,829,sim,828.560,1988,II,ภูผายล.jpg,sim,sim,so_wd
+1968970,TH,Phu Phan National Park,tailandia_fonte_2.py,,,,415,sim,415.439,1972,II,Phu Phan Mountains - view from Wat Tham Kham.jpg,so_wd,so_wd,so_wd
+1968973,TH,Pha Taem National Park,tailandia_fonte_2.py,340,1991,,340,sim,340.000,1991,II,Pha Taem-022.jpg,sim,sim,so_wd
+1968975,TH,Phu Wiang National Park,tailandia_fonte_2.py,325,,,325,sim,325.000,1991,II,PWNP Dinosaur Site 3.JPG,sim,so_wd,so_wd
+1969004,TH,Sai Yok National Park,tailandia_fonte_2.py,,1980-10-27,,98,sim,98.000,1980,II,River Khwae View - Sai Yok National Park.jpg,so_wd,sim,so_wd
+1969045,TH,Taksin Maharat National Park,tailandia_fonte_2.py,,1981-12-23,,262,sim,262.000,1981,II,Kabark-Tree Taksin Maharat NP.jpg,so_wd,sim,so_wd
+1969063,TH,Thale Ban National Park,tailandia_fonte_2.py,196,,,195,sim,195.200,1980,II,Thale Ban National Park Satun Thailand.jpg,sim,so_wd,so_wd
+4388806,TH,Ramkhamhaeng National Park,tailandia_fonte_2.py,341,1980-10-27,,0,sim,,1980,II,Khao Phra Mae Ya Summit.jpg,so_ficha,sim,so_wd
+4919631,TH,Thap Lan National Park,tailandia_fonte_2.py,2236,,,2236,sim,2236.000,1981,II,Tublarn01.jpg,sim,so_wd,so_wd
+4919649,TH,Wiang Kosai National Park,tailandia_fonte_3.py,410,,,0,sim,,1981,II,Wiang Kosai National Park1.jpg,so_ficha,so_wd,so_wd
+4921846,TH,Phu Toei National Park,tailandia_fonte_3.py,317,1998-09-30,,0,sim,,1998,II,COD 8306.jpg,so_ficha,sim,so_wd
+4922606,TH,Parque Nacional de Mu Ko Lanta,tailandia_fonte_3.py,134,1990-08-15,,134,sim,134.000,1990,II,ถ้ำใต้ทะเลที่หมู่เกาะห้า.jpg,sim,sim,so_wd
+4922832,TH,Si Phang Nga National Park,tailandia_fonte_3.py,246,1988-04-16,,248,sim,248.310,1988,II,น้ำตกตำหนัง.jpg,sim,sim,so_wd
+4924434,TH,Kaeng Krung National Park,tailandia_fonte_3.py,541,1991-12-04,,0,sim,,1991,II,,so_ficha,sim,so_wd
+4925823,TH,Doi Phu Nang National Park,tailandia_fonte_3.py,860,2012-06-13,,863,sim,862.920,2012,II,น้ำตกธารสวรรค์ Than Sawan Waterfall (Dec 2021) - img 01.jpg,sim,sim,so_wd
+4925835,TH,Mae Charim National Park,tailandia_fonte_3.py,432,2007-07-06,,0,sim,,2007,II,,so_ficha,sim,so_wd
+4925853,TH,Kui Buri National Park,tailandia_fonte_3.py,969,1999-03-25,,969,sim,969.000,1999,II,แผนที่อุทยานแห่งชาติกุยบุรี 1.jpg,sim,sim,so_wd
+4925863,TH,Parque Nacional Phu Sang,tailandia_fonte_3.py,285,2000-11-02,,285,sim,285.000,2000,II,Phayao phu sang waterfall.jpg,sim,sim,so_wd
+4925882,TH,Si Satchanalai National Park,tailandia_fonte_3.py,213,1981-05-08,,0,sim,,1981,II,พระอาทิตย์ยามเย็น ณ แม่น้ำยม อ.ศรีสัชนาลัย-2.jpg,so_ficha,sim,so_wd
+4925892,TH,Pang Sida National Park,tailandia_fonte_3.py,844,1982-02-22,,844,sim,844.000,1982,II,Pang Sida National Park Sa Kaew Thailand.jpg,sim,sim,so_wd
+4925901,TH,Khun Nan National Park,tailandia_fonte_3.py,,2009-07-15,,246,sim,246.371,2009,II,ความสงบกลางป่าลึก.JPG,so_wd,sim,so_wd
+4925911,TH,Phu Soi Dao National Park,tailandia_fonte_3.py,340,2008-05-28,,0,sim,,2008,II,Phusoidao National Park Uttaradit Province Thailand.JPG,so_ficha,sim,so_wd
+4985156,TH,Budo–Su-ngai Padi National Park,tailandia_fonte_3.py,341,1999-06-17,,0,sim,,1999,II,Narathiwat 101.81500E 6.33992N.jpg,so_ficha,sim,so_wd
+5193022,TH,Khao Phanom Bencha National Park,tailandia_fonte_3.py,50,1981-07-09,,50,sim,50.000,1981,II,Three Waterfalls (4442285979).jpg,sim,sim,so_wd
+5247288,TH,Salawin National Park,tailandia_fonte_3.py,721,1994-11-09,,0,sim,,1994,II,Salawin river at Mae Sam Laep.jpg,so_ficha,sim,so_wd
+5680801,TH,Hat Khanom–Mu Ko Thale Tai National Park,tailandia_fonte_3.py,,,,315,sim,315.000,,II,Hat Khanom - Mu Koh Thale Tai National Park.jpg,so_wd,,so_wd
+5764161,TH,Pha Daeng National Park,tailandia_fonte_3.py,1123,2000-11-02,,0,sim,,2000,II,ChiangDao Waterfall.JPG,so_ficha,sim,so_wd
+5768500,TH,Laem Son National Park,tailandia_fonte_3.py,315,1983-08-19,,315,sim,315.000,1983,II,Laem Son National Park.jpg,sim,sim,so_wd
+6063004,TH,Khao Lak-Lam Ru National Park,tailandia_fonte_3.py,125,1991-08-30,,0,sim,,1991,II,"Khao Lak-Lam Ru National Park, Rainforest, Thailand.jpg",so_ficha,sim,so_wd
+6345980,TH,Khwae Noi National Park,tailandia_fonte_3.py,,,,0,sim,,,II,,,,so_wd
+6400444,TH,Khao Kho National Park,tailandia_fonte_3.py,483,2012-05-18,,0,sim,,2012,II,,so_ficha,sim,so_wd
+6401839,TH,Khlong Phanom National Park,tailandia_fonte_3.py,410,2000-11-17,,0,sim,,2000,II,"Dramatic karst landscape of Surat Thani, Khlong Phanom jungle, Thailand.jpg",so_ficha,sim,so_wd
+6652712,TH,Nam Tok Pha Charoen National Park,tailandia_fonte_3.py,,,,855,sim,855.000,,II,Pacharoen waterfall03.JPG,so_wd,,so_wd
+6652713,TH,Khun Phawo National Park,tailandia_fonte_3.py,,2009-12-23,,631,sim,630.592,2009,II,,so_wd,sim,so_wd
+6652717,TH,Khun Sathan National Park,tailandia_fonte_3.py,342,2017-03-25,,342,sim,342.490,2017,II,,sim,sim,so_wd
+6652727,TH,Namtok Sam Lan National Park,tailandia_fonte_3.py,45,,,0,sim,,1981,II,Phra Phuttha Chai National Park - around visitor center.jpg,so_ficha,so_wd,so_wd
+6652728,TH,Thong Pha Phum National Park,tailandia_fonte_3.py,1236,2009-12-23,,0,sim,,2009,II,Khaochangphuak 06.jpg,so_ficha,sim,so_wd
+6652734,TH,Tham Pha Thai National Park,tailandia_fonte_3.py,,,,0,sim,,,II,,,,so_wd
+6652742,TH,Doi Chong National Park,tailandia_fonte_3.py,,2019-04-26,,0,sim,,,II,,,so_ficha,so_wd
+6652763,TH,Khun Khan National Park,tailandia_fonte_4.py,208,2012-05-18,,0,sim,,2012,II,,so_ficha,sim,so_wd
+6652784,TH,Namtok Mae Surin National Park,tailandia_fonte_4.py,397,1981-10-29,,0,sim,,1981,II,Namtok Mae Surin Waterfall.jpg,so_ficha,sim,so_wd
+6652787,TH,Namtok Chet Sao Noi National Park,tailandia_fonte_4.py,42,2016-12-26,,42,sim,41.980,2016,II,Chet Sao Noi National Park.jpg,sim,sim,so_wd
+6652790,TH,Si Nan National Park,tailandia_fonte_4.py,1024,2007-05-25,,0,sim,,2007,II,Srinan02.jpg,so_ficha,sim,so_wd
+6652795,TH,Lam Nam Nan National Park,tailandia_fonte_4.py,999,1998-09-30,,999,sim,999.150,1998,II,Panorama over Phi Pan Nam Range January 2014.jpg,sim,sim,so_wd
+6652850,TH,Hat Wanakon National Park,tailandia_fonte_4.py,38,1992-12-30,,0,sim,,1992,II,Wanakorn Beach.jpg,so_ficha,sim,so_wd
+6652873,TH,Khuean Srinagarindra National Park,tailandia_fonte_4.py,1532,1981-12-23,,0,sim,,1981,II,Srinagarindra dam lake.jpg,so_ficha,sim,so_wd
+6652894,TH,Kaeng Tana National Park,tailandia_fonte_4.py,80,1981-07-13,,0,sim,,1981,II,DPP 0015-2.JPG,so_ficha,sim,so_wd
+6652926,TH,Tai Romyen National Park,tailandia_fonte_4.py,425,1991,,0,sim,,1991,II,125 Kamin Cave - 05 Sao Eak.jpg,so_ficha,sim,so_wd
+6652939,TH,Mae Ngao National Park,tailandia_fonte_4.py,,,,0,sim,,,II,,,,so_wd
+6898892,TH,Tham Sakoen National Park,tailandia_fonte_4.py,,2016,,250,sim,249.899,2016,II,,so_wd,sim,so_wd
+6898895,TH,Khun Chae National Park,tailandia_fonte_4.py,270,1995-08-14,,0,sim,,1995,II,ลังกาน้อย ลังกาหลวง อช ขุนแจ 2.jpg,so_ficha,sim,so_wd
+6898916,TH,Nanthaburi National Park,tailandia_fonte_4.py,,,,0,sim,,,II,Pacharoen waterfall03.JPG,,,so_wd
+6898918,TH,Pa Hin Ngam National Park,tailandia_fonte_4.py,100,,,0,sim,,2007,II,Hin Ngam forest.jpg,so_ficha,so_wd,so_wd
+7188261,TH,Phu Sa Dok Bua National Park,tailandia_fonte_4.py,231,1992-12-30,,231,sim,231.000,1992,II,Lotus 5.jpg,sim,sim,so_wd
+8593775,TH,Mae Puem National Park,tailandia_fonte_4.py,,2009-12-25,,0,sim,,2009,II,"Mae Puem National Park, Phayao, Thailand.jpg",,sim,so_wd
+12648229,TH,Ao Manao - Khao Tanyong National Park,tailandia_fonte_4.py,,,,37,sim,37.245,,II,,so_wd,,so_wd
+12653134,TH,Doi Pha Klong National Park,tailandia_fonte_4.py,,2007-07-06,,0,sim,,2007,II,,,sim,so_wd
+12653137,TH,Doi Wiang Pha National Park,tailandia_fonte_4.py,,,,0,sim,,,II,,,,so_wd
+12664115,TH,Mae Tho National Park,tailandia_fonte_4.py,,,,0,sim,,,II,,,,so_wd
+12665987,TH,Mu Ko Chumphon National Park,tailandia_fonte_4.py,,1999-02-24,,0,sim,,1999,II,อุทยานเเห่งชาติหมู่เกาะชุมพร.jpg,,sim,so_wd
+12666284,TH,Nam Tok Huai Yang National Park,tailandia_fonte_4.py,161,1991-12-08,,0,sim,,1991,II,"Huai Yang, Thap Sakae District, Prachuap Khiri Khan, Thailand - panoramio (1).jpg",so_ficha,sim,so_wd
+12672859,TH,Si Lanna National Park,tailandia_fonte_4.py,1405,,,0,sim,,1989,II,"Mountains, Si Lanna National Park.jpg",so_ficha,so_wd,so_wd
+12674971,TH,Tham Pla - Namtok Pha Suea National Park,tailandia_fonte_4.py,630,,,0,sim,,2009,II,Maehongson 001.JPG,so_ficha,so_wd,so_wd
+13020523,TH,Na Yung–Nam Som National Park,tailandia_fonte_4.py,,,,0,sim,,,II,,,,so_wd
+13024191,TH,Tat Ton National Park,tailandia_fonte_4.py,217,1980-12-31,,0,sim,,1980,II,Tatton Waterfall 2014 - 001 (2).jpg,so_ficha,sim,so_wd
+13024192,TH,Phu Pha Man National Park,tailandia_fonte_4.py,350,,,0,sim,,1991,II,,so_ficha,so_wd,so_wd
+13024195,TH,Than Bok Khorani National Park,tailandia_fonte_4.py,103,1998-09-30,,103,sim,103.000,1998,II,"Streams, rivers and mangrove forests of Than Bok Khorani, Thailand.jpg",sim,sim,so_wd
+13024197,TH,Phu Langka National Park,tailandia_fonte_4.py,50,2009-12-23,,0,sim,,2009,II,,so_ficha,sim,so_wd
+6652851,TH,Mae Ta Khrai National Park,tailandia_fonte_4.py,,,,354,sim,354.314,2017,II,,so_wd,so_wd,so_wd
+13024198,TH,Phu Suan Sai National Park,tailandia_fonte_5.py,117,1994-11-23,,117,sim,117.000,1994,II,,sim,sim,so_wd
+13024199,TH,Khao Nan National Park,tailandia_fonte_5.py,410,2009-11-23,,0,sim,,2009,II,,so_ficha,sim,so_wd
+13024201,TH,Khao Nam Khang National Park,tailandia_fonte_5.py,212,,,0,sim,,1991,II,,so_ficha,so_wd,so_wd
+13024202,TH,Sirinat National Park,tailandia_fonte_5.py,90,1981-07-13,,0,sim,,1981,II,"Nai Yang Beach, Phuket (4448621322).jpg",so_ficha,sim,so_wd
+13024204,TH,Sai Thong National Park,tailandia_fonte_5.py,319,1992-12-30,,0,sim,,1992,II,Sai Thong National Park Chaiyaphum Thailand.jpg,so_ficha,sim,so_wd
+13024211,TH,Khao Lampi-Hat Thai Mueang National Park,tailandia_fonte_5.py,72,,,0,sim,,1986,II,LamPi01.jpg,so_ficha,so_wd,so_wd
+13024212,TH,Phu Ruea National Park,tailandia_fonte_5.py,121,1979-07-26,,0,sim,,1979,II,Phu Ruea View.jpg,so_ficha,sim,so_wd
+13580248,TH,Khao Sip Ha Chan National Park,tailandia_fonte_5.py,118,2009,,0,sim,,2009,II,,so_ficha,sim,so_wd
+14215789,TH,Phu Pha Thoep National Park,tailandia_fonte_5.py,48,2003-07-18,,48,sim,48.393,1988,II,Phu Pha Thoep National Park (MGK21333).jpg,sim,nao,so_wd
+16307097,TH,Nam Tok Si Khit National Park,tailandia_fonte_5.py,,1999-06-17,,0,sim,,1999,II,,,sim,so_wd
+16307102,TH,Phu Laen Kha National  Park,tailandia_fonte_5.py,200,,,0,sim,,2007,II,"Ban Duea, Kaset Sombun District, Chaiyaphum 36120, Thailand - panoramio (1).jpg",so_ficha,so_wd,so_wd
+11138745,TH,Nam Tok Khlong Kaeo National Park,tailandia_fonte_5.py,198,2009-12-25,,0,sim,,2009,II,Klongkae Waterfall National Park (3).jpg,so_ficha,sim,so_wd
+15707819,TH,Chaloem Phra Kiat Thai Prachan National Park,tailandia_fonte_5.py,329,2012,,329,sim,328.741,2012,II,,sim,sim,so_wd
+15707827,TH,Parque Nacional de Hat Noppharat Thara-Mu Ko Phi Phi,tailandia_fonte_5.py,388,,,0,sim,,1983,II,Hat Noppharat Thara–Mu Ko Phi Phi National Park.jpg,so_ficha,so_wd,so_wd
+15708580,TH,Tat Mok National Park,tailandia_fonte_5.py,290,1998-10-30,,290,sim,290.000,1998,II,Thailand 099.jpg,sim,sim,so_wd
+15708582,TH,Op Khan National Park,tailandia_fonte_5.py,,,,0,sim,,,II,Aobkan National Park Chiangmai Thailand (121370643).jpeg,,,so_wd
+15708618,TH,Lam Nam Kok National Park,tailandia_fonte_5.py,,,,733,sim,732.980,,II,Huai mak liam hot spring.jpg,so_wd,,so_wd
+15708619,TH,Lam Khlong Ngu National Park,tailandia_fonte_5.py,673,2009-12-25,,0,sim,,2009,II,ถ้ำนกนางแอ่น.jpg,so_ficha,sim,so_wd
+19057544,TH,Bang Lang National Park,tailandia_fonte_5.py,,1999-02-24,,0,sim,,1999,II,,,sim,so_wd
+19772214,TH,Khao Luang National Park,tailandia_fonte_5.py,570,1974-12-18,,570,sim,570.000,1974,II,Krung Ching Waterfall (1).jpg,sim,sim,so_wd
+22306728,TH,Namtok Ngao National Park,tailandia_fonte_5.py,,1999-06-02,,0,sim,,1999,II,"Bang Rin, Mueang Ranong District, Ranong 85000, Thailand - panoramio (5).jpg",,sim,so_wd
+25197316,TH,Lam Nam Kra Buri National Park,tailandia_fonte_5.py,,1999-04-21,,0,sim,,1999,II,น้ำตกปุญญบาล อุทยานแห่งชาติลำน้ำกระบุรี.JPG,,sim,so_wd
+25340864,TH,Mae Wang National Park,tailandia_fonte_5.py,119,2009-11-20,,0,sim,,2009,II,1112อุทยานแห่งชาติแม่วาง1.jpg,so_ficha,sim,so_wd
