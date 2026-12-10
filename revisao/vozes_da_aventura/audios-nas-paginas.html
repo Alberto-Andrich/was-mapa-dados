@@ -14,7 +14,7 @@ h+='</div></div>'});
 h+='</div></div></section>';
 var a=document.querySelector('#lugares-por-onde-passou,#exploradores-que-passaram-por-aqui,#para-ler,.wl-shb')||document.querySelector('footer.footer-section');if(!a)return;
 var w=document.createElement('div');w.innerHTML=h;a.parentNode.insertBefore(w.firstChild,a)}
-function run(){fetch('https://was-mapa-dados.albertoandrich.workers.dev/v1/audios/paginas.json').then(function(r){return r.ok?r.json():null}).then(function(J){if(J)go(J)}).catch(function(){})}
+function run(){fetch('https://was-mapa-dados.albertoandrich.workers.dev/v1/audios/paginas.json?v=1').then(function(r){return r.ok?r.json():null}).then(function(J){if(J)go(J)}).catch(function(){})}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run()})();
 </script>
 <!-- fim áudios nas páginas -->
