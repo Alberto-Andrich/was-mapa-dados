@@ -72,3 +72,7 @@ Como desfazer um lote: git revert <commit do lote> (só altera linha-do-tempo-de
   r46 Apollo 11 (foto da Terra inteira não é dela), r43 Tratado da Antártida (mineração só em 1991 → "testes nucleares"), x-pa-george-vancouver-0-3 (chegada "no fim de 1795"), r59 Deepwater ("acidental"), n358 Vespúcio ("segundo suas cartas"), n321 Cartier (golfo, não rio), n546 Cabrilho (costa da Califórnia americana), n417 Drake (local debatido, baía de Drake), n394 Chirikov (botes desaparecidos), n752 Vênus (Banks em Moorea), n664 Maui ("avistar"), x-schomburgk-essequibo/-berbice (títulos e resumos separados), x-hall-1864 e x-muir-1868 (texto duplicado), n354 Dunhuang (sacerdote taoista), n246 (primeiro pouso americano), n268 Hargreaves ("sem contestação"), n230 Suez (engenheiros franceses, trabalhadores egípcios), n101 Mikkelsen (ilha perto da costa), n263 Los Glaciares (oficializado em 1945), n603 Markham (primeira mulher), n497 Fossett (Califórnia), n655 Sadpara (seis montanhas de 8 mil m).
 - As chaves FR antigas ficaram no arquivo (não atrapalham). Script: linha/curtos/corrigir_curtos.py.
 - Como desfazer: `git revert` deste commit.
+
+## Correção de grafia (2026-12-11)
+- Crédito de foto "Igor Belly" → "Igor Bely" (1 ocorrência, detalhes.json), grafia confirmada pelo Alberto.
+- Como desfazer: `git revert` deste commit.
