@@ -153,3 +153,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: Klin-se-za e Nadina Mountain (sem texto), Nanika-Kidprice e Von Donop (sem página), Tweedsmuir (dividido), Bowen Island
 - Restam 421 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 23"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 24 — 11/12/2026
+- Destaques: Fontes: Queensland Parks e NSW National Parks (páginas oficiais)
+- Fora por falta de fonte: Parques sem texto oficial; duplicatas anotadas
+- Restam 399 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 24"; uma ficha só: antes/<ARQ>_<QID>.json.
