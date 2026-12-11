@@ -28,3 +28,9 @@ Ordem: categoria IUCN II, com artigo na Wikipédia, com foto, maiores primeiro (
 
 ### Como desfazer
 git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arquivo antes/<ARQ>_<QID>.json.
+
+## Lote 3 — 11/12/2026 (49 fichas)
+- Mesmo método (lote3/a.py … e.py). Destaques: Bic, Rondeau, Pinery, Sandbanks, Killbear, Port Campbell (Doze Apóstolos), Oka, Awenda, Wasaga Beach, Grand Beach, Töfsingdalen e Åsnen (Suécia), Østmarka (Noruega), Frontenac, Butter Pot, Mount Terry Fox.
+- Fora por falta de fonte: Narrien Range, Plaisance, Maria, Roche Lake, Pioneer Peaks.
+- Restam 1.197 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 3"; uma ficha só: antes/<ARQ>_<QID>.json.
