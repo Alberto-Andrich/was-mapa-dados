@@ -77,3 +77,9 @@ Como desfazer um lote: git revert <commit do lote> (só altera linha-do-tempo-de
 - Crédito de foto "Igor Belly" → "Igor Bely" (1 ocorrência, detalhes.json), grafia confirmada pelo Alberto.
 - Como desfazer: `git revert` deste commit.
 - Mesma correção "Igor Belly" → "Igor Bely" nos scripts em uso v1/mini/mini-mapa-v66.js (1 trecho, PT/EN/ES) e v1/home/wasreportagenshome-1.1.7.js (3 trechos). Versões antigas (v55, v65) não foram mexidas. Como desfazer: `git revert` deste commit.
+
+## Decisões do Alberto (2026-12-11, 1ª e 2ª rodadas de dúvidas)
+- n241 (FitzRoy) e n411 (Santos-Dumont): causa da morte omitida nas 4 línguas, por decisão do Alberto. Pelo mesmo critério, n262 (Beagle): o comandante Pringle Stokes agora só "morreu".
+- x-pandiani-pacifico: resumo e 1º parágrafo do texto longo reescritos com Beto Pandiani e Igor Bely como iguais.
+- Hall/Polaris (arsênico): mantido. Número 13: usado normalmente fora dos certificados.
+- Como desfazer: `git revert` deste commit.
