@@ -1,0 +1,1455 @@
+{
+ "mapa": {
+  "87172": "[87172,\"Parque Nacional Te Urewera\",177.029,-38.539,\"N\",\"NZ\",\"pt:Parque_Nacional_Te_Urewera\",2127],",
+  "428102": "[428102,\"Tsitsikamma National Park\",23.896,-34.022,\"N\",\"ZA\",\"en:Tsitsikamma_National_Park\",0],",
+  "885549": "[885549,\"Blue Lake National Park\",153.477,-27.533,\"N\",\"AU\",\"en:Blue_Lake_National_Park\",5],",
+  "895855": "[895855,\"Elbtalaue National Park\",10.9,53.24,\"N\",\"DE\",\"\",109],",
+  "1001900": "[1001900,\"Buffalo National Park\",-110.9,52.833,\"N\",\"CA\",\"en:Buffalo_National_Park\",0],",
+  "1133116": "[1133116,\"Parque Nacional Skaftafell\",-16.972,64.016,\"N\",\"IS\",\"pt:Parque_Nacional_Skaftafell\",1700],",
+  "1273126": "[1273126,\"Parque Nacional Nordenskiöld Land\",15.317,77.867,\"N\",\"NO\",\"pt:Parque_Nacional_Nordenskiöld_Land\",1362],",
+  "1278568": "[1278568,\"Gressåmoen National Park\",13.167,64.25,\"N\",\"NO\",\"en:Gressåmoen_National_Park\",0],",
+  "1505991": "[1505991,\"Parque Nacional Jökulsárgljúfur\",-16.521,65.919,\"N\",\"IS\",\"pt:Parque_Nacional_Jökulsárgljúfur\",150],",
+  "1652010": "[1652010,\"Wilderness National Park\",22.609,-33.99,\"N\",\"ZA\",\"en:Wilderness_National_Park\",0],",
+  "1851106": "[1851106,\"Ormtjernkampen National Park\",9.8,61.2,\"N\",\"NO\",\"en:Ormtjernkampen_National_Park\",85],",
+  "1968796": "[1968796,\"Fir of Drenovë National Park\",20.825,40.566,\"N\",\"AL\",\"\",14],",
+  "1968995": "[1968995,\"Shtamë Pass National Park\",19.898,41.521,\"N\",\"AL\",\"\",20],",
+  "2010669": "[2010669,\"Parque Nacional de Mackinac\",-84.617,45.867,\"N\",\"US\",\"pt:Parque_Estadual_da_Ilha_de_Mackinac\",0],",
+  "3084675": "[3084675,\"Parque Nacional da Rusizi\",29.231,-3.248,\"N\",\"BI\",\"pt:Parque_Nacional_da_Rusizi\",90],",
+  "5598675": "[5598675,\"Great Australian Bight Marine Park\",130.64,-33.294,\"M\",\"AU\",\"en:Great_Australian_Bight_Marine_Park_(Commonwealth_waters)\",0],",
+  "5875344": "[5875344,\"Hochatown State Park\",-94.742,34.185,\"S\",\"US\",\"en:Hochatown_State_Park\",0],",
+  "6065365": "[6065365,\"Ipperwash Provincial Park\",-81.954,43.215,\"P\",\"CA\",\"en:Ipperwash_Provincial_Park\",0],",
+  "6373357": "[6373357,\"Corazim\",35.564,32.911,\"N\",\"IL\",\"pt:Corazim\",0],",
+  "7397077": "[7397077,\"Sacred Falls State Park\",-157.914,21.573,\"S\",\"US\",\"en:Sacred_Falls_State_Park\",6],",
+  "7975597": "[7975597,\"Wawaskesy National Park\",-110.455,50.476,\"N\",\"CA\",\"en:Wawaskesy_National_Park\",0],",
+  "10834050": "[10834050,\"Hull River National Park\",146.07,-17.956,\"N\",\"AU\",\"\",0],",
+  "10834068": "[10834068,\"Mungkan Kandju National Park\",142.695,-13.552,\"N\",\"AU\",\"\",0],",
+  "20055320": "[20055320,\"Rikuchu Kaigan National Park\",141.904,39.499,\"N\",\"JP\",\"en:Rikuchu_Kaigan_National_Park\",0],",
+  "21927329": "[21927329,\"Bogong National Park\",147.349,-36.864,\"N\",\"AU\",\"\",165],",
+  "21929289": "[21929289,\"Ferntree Gully National Park\",145.318,-37.88,\"N\",\"AU\",\"\",4],",
+  "21930340": "[21930340,\"Hattah Lakes National Park\",142.29,-34.703,\"N\",\"AU\",\"\",178],",
+  "21935265": "[21935265,\"Otway National Park\",143.55,-38.737,\"N\",\"AU\",\"\",0],",
+  "21935816": "[21935816,\"Sleaford Mere National Park\",135.741,-34.839,\"N\",\"AU\",\"\",6],",
+  "21935832": "[21935832,\"Telowie Gorge National Park\",138.124,-33.038,\"N\",\"AU\",\"\",20],",
+  "21983946": "[21983946,\"Katherine Gorge National Park\",132.567,-14.317,\"N\",\"AU\",\"\",0],",
+  "27260558": "[27260558,\"Xianju National Park\",120.607,28.691,\"N\",\"CN\",\"\",188],",
+  "27958708": "[27958708,\"Chanchelulla Wilderness\",-122.986,40.468,\"W\",\"US\",\"\",32],",
+  "28975117": "[28975117,\"Hubert Lake Wildland Provincial Park\",-114.243,54.56,\"P\",\"CA\",\"\",97],",
+  "29000331": "[29000331,\"La Biche River Wildland Provincial Park\",-112.625,54.988,\"P\",\"CA\",\"\",173],",
+  "29000353": "[29000353,\"Lesser Slave Lake Wildland Provincial Park\",-115.567,55.504,\"P\",\"CA\",\"\",36],",
+  "29000370": "[29000370,\"Otter-Orloff Lakes Wildland Provincial Park\",-113.547,55.37,\"P\",\"CA\",\"\",69],",
+  "29000382": "[29000382,\"Rock Lake - Solomon Creek Wildland Provincial Park\",-118.117,53.412,\"P\",\"CA\",\"\",332],",
+  "29000399": "[29000399,\"Winagami Wildland Provincial Park\",-116.636,55.616,\"P\",\"CA\",\"\",127],",
+  "49475276": "[49475276,\"Bonneville Salt Flats State Park\",-113.736,40.856,\"S\",\"US\",\"\",0],",
+  "49510501": "[49510501,\"Key Largo National Marine Sanctuary\",-80.244,25.157,\"M\",\"US\",\"en:Key_Largo_National_Marine_Sanctuary\",0],",
+  "141695489": "[141695489,\"Pulu Keeling National Park\",96.817,-11.833,\"N\",\"AU\",\"\",0],"
+ },
+ "fichas": {
+  "141695489": {
+   "AU-EXT": {
+    "pv": [
+     "AU-EXT"
+    ],
+    "cr": "1995-12-12",
+    "fn": "a",
+    "km": 2.1,
+    "iucn": "II",
+    "t": {
+     "pt": "O Parque Nacional Pulu Keeling fica nos territórios externos da Austrália. Tem 2,1 km² e está protegido desde 1995, sob gestão do governo federal da Austrália (Parks Australia). Na classificação da IUCN, está na categoria II, a dos parques nacionais: protege ecossistemas inteiros e recebe visitantes.",
+     "en": "Pulu Keeling National Park is a national park in Australia's external territories. It covers 2.1 km² and has been protected since 1995. It is managed by the Australian Government (Parks Australia). Under the IUCN system it is category II, the national park category: it protects whole ecosystems and welcomes visitors.",
+     "es": "El Parque Nacional Pulu Keeling está en los territorios externos de Australia. Tiene 2,1 km² y está protegido desde 1995, bajo la gestión del gobierno federal de Australia (Parks Australia). En la clasificación de la UICN está en la categoría II, la de los parques nacionales: protege ecosistemas enteros y recibe visitantes.",
+     "fr": "Pulu Keeling National Park est un parc national situé dans les territoires extérieurs de l’Australie. Il couvre 2,1 km² et est protégé depuis 1995. Il est géré par le gouvernement australien (Parks Australia). Classement UICN : catégorie II, celle des parcs nationaux, qui protège des écosystèmes entiers et accueille des visiteurs."
+    },
+    "ta": 1
+   }
+  },
+  "10834050": {
+   "AU-QLD": {
+    "pv": [
+     "AU-QLD"
+    ],
+    "fn": "a",
+    "km": 36.5,
+    "cr": "1968",
+    "iucn": "II",
+    "t": {
+     "pt": "O Parque Nacional Hull River fica em Queensland, na Austrália. Tem 36,5 km² e está protegido desde 1968, sob gestão do governo estadual. Na classificação da IUCN, está na categoria II, a dos parques nacionais: protege ecossistemas inteiros e recebe visitantes.",
+     "en": "Hull River National Park is a national park in Queensland, Australia. It covers 36.5 km² and has been protected since 1968. It is managed by the state government. Under the IUCN system it is category II, the national park category: it protects whole ecosystems and welcomes visitors.",
+     "es": "El Parque Nacional Hull River está en Queensland, Australia. Tiene 36,5 km² y está protegido desde 1968, bajo la gestión del gobierno estatal. En la clasificación de la UICN está en la categoría II, la de los parques nacionales: protege ecosistemas enteros y recibe visitantes.",
+     "fr": "Hull River National Park est un parc national situé au Queensland, en Australie. Il couvre 36,5 km² et est protégé depuis 1968. Il est géré par le gouvernement de l’État. Classement UICN : catégorie II, celle des parcs nationaux, qui protège des écosystèmes entiers et accueille des visiteurs."
+    },
+    "ta": 1
+   }
+  },
+  "29000331": {
+   "CA-AB": {
+    "pv": [
+     "AB"
+    ],
+    "km": 173,
+    "cr": "2000-01-01",
+    "iucn": "Ib",
+    "site": "http://www.albertaparks.ca/la-biche-river/",
+    "fn": "c",
+    "t": {
+     "pt": "O La Biche River Wildland Provincial Park é um parque provincial selvagem em Alberta, no Canadá. Tem 173 km² e está protegido desde 2000, sob gestão do governo provincial. Na classificação da IUCN, é uma área silvestre: um grande espaço pouco alterado, sem infraestrutura permanente.",
+     "en": "La Biche River Wildland Provincial Park is a wildland provincial park in Alberta, Canada. It covers 173 km² and has been protected since 2000. It is managed by the provincial government. Under the IUCN system it is a wilderness area: a large, largely unmodified space without permanent infrastructure.",
+     "es": "El La Biche River Wildland Provincial Park es un parque provincial silvestre en Alberta, Canadá. Tiene 173 km² y está protegido desde 2000, bajo la gestión del gobierno provincial. En la clasificación de la UICN es un área silvestre: un gran espacio poco alterado, sin infraestructura permanente.",
+     "fr": "La Biche River Wildland Provincial Park est un parc provincial sauvage situé en Alberta, au Canada. Il couvre 173 km² et est protégé depuis 2000. Il est géré par le gouvernement provincial. Classement UICN : zone de nature sauvage, un grand espace peu modifié, sans infrastructure permanente."
+    },
+    "ta": 1
+   }
+  },
+  "28975117": {
+   "CA-AB": {
+    "pv": [
+     "AB"
+    ],
+    "km": 96.7,
+    "cr": "2000-01-01",
+    "iucn": "II",
+    "site": "https://www.albertaparks.ca/hubert-lake/",
+    "fn": "c",
+    "t": {
+     "pt": "O Hubert Lake Wildland Provincial Park é um parque provincial selvagem em Alberta, no Canadá. Tem 96,7 km² e está protegido desde 2000, sob gestão do governo provincial. Na classificação da IUCN, está na categoria II, a dos parques nacionais: protege ecossistemas inteiros e recebe visitantes.",
+     "en": "Hubert Lake Wildland Provincial Park is a wildland provincial park in Alberta, Canada. It covers 96.7 km² and has been protected since 2000. It is managed by the provincial government. Under the IUCN system it is category II, the national park category: it protects whole ecosystems and welcomes visitors.",
+     "es": "El Hubert Lake Wildland Provincial Park es un parque provincial silvestre en Alberta, Canadá. Tiene 96,7 km² y está protegido desde 2000, bajo la gestión del gobierno provincial. En la clasificación de la UICN está en la categoría II, la de los parques nacionales: protege ecosistemas enteros y recibe visitantes.",
+     "fr": "Hubert Lake Wildland Provincial Park est un parc provincial sauvage situé en Alberta, au Canada. Il couvre 96,7 km² et est protégé depuis 2000. Il est géré par le gouvernement provincial. Classement UICN : catégorie II, celle des parcs nationaux, qui protège des écosystèmes entiers et accueille des visiteurs."
+    },
+    "ta": 1
+   }
+  },
+  "27260558": {
+   "CN": {
+    "pv": [
+     "CN"
+    ],
+    "km": 188,
+    "fn": "w",
+    "t": {
+     "pt": "A Área Cênica de Xianju é um parque nacional na província de Zhejiang, na China. Tem 188 km².",
+     "en": "Xianju Scenic Area is a national park in Zhejiang, China. It covers 188 km².",
+     "es": "El Área Escénica de Xianju es un parque nacional en la provincia de Zhejiang, China. Tiene 188 km².",
+     "fr": "Le site paysager de Xianju est un parc national situé dans la province du Zhejiang, en Chine. Il couvre 188 km²."
+    },
+    "ta": 1
+   }
+  },
+  "5875344": {
+   "US-OK": {
+    "pv": [
+     "US-OK"
+    ],
+    "cr": "1966-01-01",
+    "wp": "en:Hochatown_State_Park",
+    "fn": "p",
+    "km": 13.5,
+    "f": [
+     [
+      "Clear View (167096757).jpeg",
+      "Katelen Chandler",
+      "CC0"
+     ]
+    ],
+    "t": {
+     "pt": {
+      "r": "O Hochatown State Park é um parque estadual em Oklahoma, nos Estados Unidos. Tem 13,5 km² e está protegido desde 1966, sob gestão do governo estadual.",
+      "h": "Área no extremo sudeste de Oklahoma, ao norte de Broken Bow, que foi parque estadual independente e desde 2017 faz parte do Beavers Bend. O nome vem de Hochatown, aldeia transferida quando a represa criou o lago Broken Bow nos anos 1960; ruínas da 'Old Hochatown' ficam no fundo do lago.",
+      "at": [
+       "Acampamento e barcos no lago Broken Bow",
+       "Mergulho até as ruínas da Old Hochatown"
+      ]
+     },
+     "en": {
+      "r": "Hochatown State Park is a state park in Oklahoma, United States. It covers 13.5 km² and has been protected since 1966. It is managed by the state government.",
+      "h": "An area in far south-east Oklahoma, north of Broken Bow, once an independent state park and since 2017 part of Beavers Bend. It is named for Hochatown, a village moved when the dam created Broken Bow Lake in the 1960s; remains of 'Old Hochatown' lie on the lake bed.",
+      "at": [
+       "Camping and boating on Broken Bow Lake",
+       "Scuba diving to Old Hochatown"
+      ]
+     },
+     "es": {
+      "r": "El Hochatown State Park es un parque estatal en Oklahoma, Estados Unidos. Tiene 13,5 km² y está protegido desde 1966, bajo la gestión del gobierno estatal.",
+      "h": "Zona en el extremo sureste de Oklahoma, al norte de Broken Bow, que fue parque estatal independiente y desde 2017 forma parte del Beavers Bend. El nombre viene de Hochatown, aldea trasladada cuando la presa creó el lago Broken Bow en los años 1960; restos de la 'Old Hochatown' yacen en el fondo del lago.",
+      "at": [
+       "Camping y barcos en el lago Broken Bow",
+       "Buceo hasta la Old Hochatown"
+      ]
+     },
+     "fr": {
+      "r": "Hochatown State Park est un parc d’État situé en Oklahoma, aux États-Unis. Il couvre 13,5 km² et est protégé depuis 1966. Il est géré par le gouvernement de l’État.",
+      "h": "Un secteur de l’extrême sud-est de l’Oklahoma, au nord de Broken Bow, autrefois parc d’État indépendant et rattaché depuis 2017 à Beavers Bend. Il doit son nom à Hochatown, village déplacé quand le barrage créa le lac Broken Bow dans les années 1960 ; les vestiges du « vieux Hochatown » reposent au fond du lac.",
+      "at": [
+       "Camping et bateau sur le lac Broken Bow",
+       "Plongée jusqu’au vieux Hochatown"
+      ]
+     }
+    }
+   }
+  },
+  "10834068": {
+   "AU-QLD": {
+    "pv": [
+     "AU-QLD"
+    ],
+    "t": {
+     "pt": "O Parque Nacional Mungkan Kandju fica em Queensland, na Austrália.",
+     "en": "Mungkan Kandju National Park is a national park in Queensland, Australia.",
+     "es": "El Parque Nacional Mungkan Kandju está en Queensland, Australia.",
+     "fr": "Mungkan Kandju National Park est un parc national situé au Queensland, en Australie."
+    },
+    "ta": 1
+   }
+  },
+  "29000353": {
+   "CA-AB": {
+    "pv": [
+     "AB"
+    ],
+    "km": 35.8,
+    "cr": "2001-01-01",
+    "iucn": "II",
+    "site": "http://www.albertaparks.ca/lesser-slave-lake/",
+    "fn": "c",
+    "t": {
+     "pt": "O Lesser Slave Lake Wildland Provincial Park é um parque provincial selvagem em Alberta, no Canadá. Tem 35,8 km² e está protegido desde 2001, sob gestão do governo provincial. Na classificação da IUCN, está na categoria II, a dos parques nacionais: protege ecossistemas inteiros e recebe visitantes.",
+     "en": "Lesser Slave Lake Wildland Provincial Park is a wildland provincial park in Alberta, Canada. It covers 35.8 km² and has been protected since 2001. It is managed by the provincial government. Under the IUCN system it is category II, the national park category: it protects whole ecosystems and welcomes visitors.",
+     "es": "El Lesser Slave Lake Wildland Provincial Park es un parque provincial silvestre en Alberta, Canadá. Tiene 35,8 km² y está protegido desde 2001, bajo la gestión del gobierno provincial. En la clasificación de la UICN está en la categoría II, la de los parques nacionales: protege ecosistemas enteros y recibe visitantes.",
+     "fr": "Lesser Slave Lake Wildland Provincial Park est un parc provincial sauvage situé en Alberta, au Canada. Il couvre 35,8 km² et est protégé depuis 2001. Il est géré par le gouvernement provincial. Classement UICN : catégorie II, celle des parcs nationaux, qui protège des écosystèmes entiers et accueille des visiteurs."
+    },
+    "ta": 1
+   }
+  },
+  "21935265": {
+   "AU-VIC": {
+    "pv": [
+     "AU-VIC"
+    ],
+    "fn": "a",
+    "km": 1103,
+    "cr": "2005",
+    "iucn": "II",
+    "t": {
+     "pt": "O Parque Nacional Otway fica em Vitória, na Austrália. Tem 1.103 km² e está protegido desde 2005, sob gestão do governo estadual. Na classificação da IUCN, está na categoria II, a dos parques nacionais: protege ecossistemas inteiros e recebe visitantes.",
+     "en": "Otway National Park is a national park in Victoria, Australia. It covers 1,103 km² and has been protected since 2005. It is managed by the state government. Under the IUCN system it is category II, the national park category: it protects whole ecosystems and welcomes visitors.",
+     "es": "El Parque Nacional Otway está en Victoria, Australia. Tiene 1.103 km² y está protegido desde 2005, bajo la gestión del gobierno estatal. En la clasificación de la UICN está en la categoría II, la de los parques nacionales: protege ecosistemas enteros y recibe visitantes.",
+     "fr": "Otway National Park est un parc national situé dans l’État de Victoria, en Australie. Il couvre 1 103 km² et est protégé depuis 2005. Il est géré par le gouvernement de l’État. Classement UICN : catégorie II, celle des parcs nationaux, qui protège des écosystèmes entiers et accueille des visiteurs."
+    },
+    "ta": 1
+   }
+  },
+  "21927329": {
+   "AU-VIC": {
+    "pv": [
+     "AU-VIC"
+    ],
+    "km": 165,
+    "cr": "1992",
+    "iucn": "II",
+    "fn": "a",
+    "t": {
+     "pt": "O Parque Nacional Bogong fica em Vitória, na Austrália. Tem 165 km² e está protegido desde 1992, sob gestão do governo estadual. Na classificação da IUCN, está na categoria II, a dos parques nacionais: protege ecossistemas inteiros e recebe visitantes.",
+     "en": "Bogong National Park is a national park in Victoria, Australia. It covers 165 km² and has been protected since 1992. It is managed by the state government. Under the IUCN system it is category II, the national park category: it protects whole ecosystems and welcomes visitors.",
+     "es": "El Parque Nacional Bogong está en Victoria, Australia. Tiene 165 km² y está protegido desde 1992, bajo la gestión del gobierno estatal. En la clasificación de la UICN está en la categoría II, la de los parques nacionales: protege ecosistemas enteros y recibe visitantes.",
+     "fr": "Bogong National Park est un parc national situé dans l’État de Victoria, en Australie. Il couvre 165 km² et est protégé depuis 1992. Il est géré par le gouvernement de l’État. Classement UICN : catégorie II, celle des parcs nationaux, qui protège des écosystèmes entiers et accueille des visiteurs."
+    },
+    "ta": 1
+   }
+  },
+  "1273126": {
+   "NO": {
+    "pv": [
+     "NO"
+    ],
+    "km": 1362,
+    "cr": "2003",
+    "iucn": "II",
+    "wp": "pt:Parque_Nacional_Nordenskiöld_Land",
+    "fn": "w",
+    "f": [
+     [
+      "Tundra1 (js).jpg",
+      "Jerzy Strzelecki",
+      "CC BY-SA 3.0"
+     ]
+    ],
+    "t": {
+     "pt": {
+      "r": "O Parque Nacional de Nordenskiöld Land é um parque nacional no arquipélago de Svalbard, na Noruega. Tem 1.362 km² e está protegido desde 2003. Na classificação da IUCN, está na categoria II, a dos parques nacionais: protege ecossistemas inteiros e recebe visitantes.",
+      "h": "Na ilha de Spitsbergen, aberto em 2003, cobre o sul da Terra de Nordenskiöld, na margem norte do Van Mijenfjorden. Inclui Reindalen, o maior vale sem gelo de Svalbard, com morenas, glaciares rochosos, pingos e marcas de avalanches.",
+      "ff": "Vegetação exuberante e área úmida no baixo vale; renas, raposa-do-ártico, limícolas, gansos e patos.",
+      "at": [
+       "Vale de Reindalen",
+       "Pingos"
+      ]
+     },
+     "en": {
+      "r": "Nordenskiöld Land National Park is a national park in Svalbard, Norway. It covers 1,362 km² and has been protected since 2003. Under the IUCN system it is category II, the national park category: it protects whole ecosystems and welcomes visitors.",
+      "h": "On Spitsbergen island, opened in 2003, it covers the south of Nordenskiöld Land, on the north shore of Van Mijenfjorden. It includes Reindalen, Svalbard’s largest ice-free valley, with moraines, rock glaciers, pingos and avalanche features.",
+      "ff": "Lush vegetation and wetland in the lower valley; reindeer, Arctic fox, waders, geese and ducks.",
+      "at": [
+       "Reindalen valley",
+       "Pingos"
+      ]
+     },
+     "es": {
+      "r": "El Parque Nacional de Nordenskiöld Land es un parque nacional en el archipiélago de Svalbard, Noruega. Tiene 1362 km² y está protegido desde 2003. En la clasificación de la UICN está en la categoría II, la de los parques nacionales: protege ecosistemas enteros y recibe visitantes.",
+      "h": "En la isla de Spitsbergen, abierto en 2003, cubre el sur de la Tierra de Nordenskiöld, en la orilla norte del Van Mijenfjorden. Incluye Reindalen, el mayor valle sin hielo de Svalbard, con morrenas, glaciares rocosos, pingos y huellas de avalanchas.",
+      "ff": "Vegetación exuberante y humedal en el valle bajo; renos, zorro ártico, limícolas, gansos y patos.",
+      "at": [
+       "Valle de Reindalen",
+       "Pingos"
+      ]
+     },
+     "fr": {
+      "r": "Le parc national de Nordenskiöld Land est un parc national situé dans l’archipel du Svalbard, en Norvège. Il couvre 1 362 km² et est protégé depuis 2003. Classement UICN : catégorie II, celle des parcs nationaux, qui protège des écosystèmes entiers et accueille des visiteurs.",
+      "h": "Sur l’île du Spitzberg, ouvert en 2003, il couvre le sud de la terre de Nordenskiöld, sur la rive nord du Van Mijenfjorden. Il comprend Reindalen, la plus grande vallée non englacée du Svalbard, avec moraines, glaciers rocheux, pingos et traces d’avalanches.",
+      "ff": "Végétation abondante et zone humide dans la basse vallée ; rennes, renard polaire, limicoles, oies et canards.",
+      "at": [
+       "Vallée de Reindalen",
+       "Pingos"
+      ]
+     }
+    }
+   }
+  },
+  "1652010": {
+   "ZA": {
+    "pv": [
+     "ZA"
+    ],
+    "wp": "en:Wilderness_National_Park",
+    "fn": "w",
+    "f": [
+     [
+      "RSA-WildernessNP1.jpg",
+      "Mart Bouter",
+      "CC BY-SA 4.0"
+     ],
+     [
+      "Touw River ... (46416538711).jpg",
+      "Bernard DUPONT from FRANCE",
+      "CC BY-SA 2.0"
+     ],
+     [
+      "Wilderness Beach on Indian Ocean ... (44602808760).jpg",
+      "Bernard DUPONT from FRANCE",
+      "CC BY-SA 2.0"
+     ],
+     [
+      "Wilderness National Park.jpg",
+      "M.Uebel",
+      "Domínio público"
+     ]
+    ],
+    "t": {
+     "pt": {
+      "r": "O Parque Nacional de Wilderness é um parque nacional na província do Cabo Ocidental, na África do Sul.",
+      "h": "Também chamado Seção Wilderness, fica em volta da cidadezinha litorânea de Wilderness, entre George e Knysna. Desde 2009 faz parte do Parque Nacional da Garden Route.",
+      "at": [
+       "Lagos e litoral de Wilderness"
+      ]
+     },
+     "en": {
+      "r": "Wilderness National Park is a national park in the Western Cape, South Africa.",
+      "h": "Also called the Wilderness Section, it surrounds the seaside town of Wilderness, between George and Knysna. Since 2009 it has been part of Garden Route National Park.",
+      "at": [
+       "Wilderness lakes and coast"
+      ]
+     },
+     "es": {
+      "r": "El Parque Nacional de Wilderness es un parque nacional en la provincia del Cabo Occidental, Sudáfrica.",
+      "h": "También llamado Sección Wilderness, rodea el pueblo costero de Wilderness, entre George y Knysna. Desde 2009 forma parte del Parque Nacional de la Garden Route.",
+      "at": [
+       "Lagos y costa de Wilderness"
+      ]
+     },
+     "fr": {
+      "r": "Le parc national de Wilderness est un parc national situé dans la province du Cap-Occidental, en Afrique du Sud.",
+      "h": "Aussi appelé section Wilderness, il entoure la petite ville balnéaire de Wilderness, entre George et Knysna. Depuis 2009, il fait partie du parc national de la Garden Route.",
+      "at": [
+       "Lacs et côte de Wilderness"
+      ]
+     }
+    }
+   }
+  },
+  "1001900": {
+   "CA-AB": {
+    "pv": [
+     "AB"
+    ],
+    "cr": "1909-06-05",
+    "wp": "en:Buffalo_National_Park",
+    "f": [
+     [
+      "Buffalo in Buffalo National Park near Wainwright, Alberta - na-2760-6.jpg",
+      "",
+      "Domínio público"
+     ]
+    ],
+    "fim": "1940",
+    "km": 583,
+    "t": {
+     "pt": {
+      "r": "Parque nacional que existiu de 1909 a 1940 perto de Wainwright, no centro-leste de Alberta, criado para salvar o bisão-das-planícies da extinção. Hoje a área é a base militar de Wainwright.",
+      "h": "Foi um dos \"parques de regeneração\" das pradarias canadenses, feitos para recuperar bisões e antilocapras. Fechou em 1940, saiu da lista em 1947 e as terras passaram ao Ministério da Defesa. O primeiro guarda-parque foi Bud Cotton, de 1912 a 1940.",
+      "ff": "O foco era o bisão-das-planícies, chamado de \"búfalo\". A recuperação deu tão certo que o parque ficou superlotado.",
+      "at": [
+       "Hoje é área militar, sem visitação como parque",
+       "A história continua no Parque Nacional Elk Island e em Wood Buffalo"
+      ]
+     },
+     "en": {
+      "r": "A national park that existed from 1909 to 1940 near Wainwright, in east-central Alberta, created to save the plains bison from extinction. The land is now Canadian Forces Base Wainwright.",
+      "h": "It was one of the prairie \"regeneration parks\" meant to restore bison and pronghorn. It closed in 1940, was delisted in 1947 and the land went to the Department of National Defence. Its first warden was Bud Cotton, from 1912 to 1940.",
+      "ff": "Its focus was the plains bison, often called \"buffalo\". The recovery worked so well that the park became overcrowded.",
+      "at": [
+       "Now a military area, not open as a park",
+       "The story continues at Elk Island and Wood Buffalo national parks"
+      ]
+     },
+     "es": {
+      "r": "Parque nacional que existió de 1909 a 1940 cerca de Wainwright, en el centro-este de Alberta, creado para salvar al bisonte de las llanuras de la extinción. Hoy la zona es la base militar de Wainwright.",
+      "h": "Fue uno de los \"parques de regeneración\" de las praderas canadienses, pensados para recuperar bisontes y berrendos. Cerró en 1940, salió de la lista en 1947 y las tierras pasaron al Ministerio de Defensa. Su primer guardaparque fue Bud Cotton, de 1912 a 1940.",
+      "ff": "El foco era el bisonte de las llanuras, llamado \"búfalo\". La recuperación funcionó tan bien que el parque quedó superpoblado.",
+      "at": [
+       "Hoy es zona militar, sin visitas como parque",
+       "La historia sigue en los parques nacionales Elk Island y Wood Buffalo"
+      ]
+     },
+     "fr": {
+      "r": "Un parc national qui a existé de 1909 à 1940 près de Wainwright, dans le centre-est de l’Alberta, créé pour sauver le bison des plaines de l’extinction. Le terrain est aujourd’hui la base des Forces canadiennes Wainwright.",
+      "h": "C’était l’un des « parcs de régénération » des prairies, destinés à rétablir le bison et l’antilope d’Amérique. Il a fermé en 1940, a été déclassé en 1947 et le terrain est passé au ministère de la Défense nationale. Son premier garde fut Bud Cotton, de 1912 à 1940.",
+      "ff": "Il était consacré au bison des plaines, souvent appelé « buffalo ». Le rétablissement a si bien marché que le parc est devenu surpeuplé.",
+      "at": [
+       "Aujourd’hui zone militaire, non ouverte comme parc",
+       "L’histoire se poursuit aux parcs nationaux Elk Island et Wood Buffalo"
+      ]
+     }
+    }
+   }
+  },
+  "885549": {
+   "AU-QLD": {
+    "pv": [
+     "AU-QLD"
+    ],
+    "km": 5.0,
+    "cr": "1962",
+    "site": "http://www.nprsr.qld.gov.au/parks/blue-lake",
+    "wp": "en:Blue_Lake_National_Park",
+    "f": [
+     [
+      "Blue Lake.jpg",
+      "Shiftchange at English Wikipedia",
+      "Domínio público"
+     ],
+     [
+      "Amazing blue water.jpg",
+      "WorldCitizen007",
+      "CC BY-SA 4.0"
+     ],
+     [
+      "Kaboora (Blue Lake) (50708197983).jpg",
+      "Stephan Ridgway from Brisbane, Australia",
+      "CC BY 2.0"
+     ],
+     [
+      "Kaboora Track (Blue Lake) (50708197188).jpg",
+      "Stephan Ridgway from Brisbane, Australia",
+      "CC BY 2.0"
+     ],
+     [
+      "Blue Lake (Kaboora), North Stradbroke Island (Minjerribah), south-east Queensland.jpg",
+      "John tibby",
+      "CC BY-SA 4.0"
+     ]
+    ],
+    "t": {
+     "pt": "O Parque Nacional Blue Lake fica em Queensland, na Austrália. Tem 5 km² e está protegido desde 1962.",
+     "en": "Blue Lake National Park is a national park in Queensland, Australia. It covers 5 km² and has been protected since 1962.",
+     "es": "El Parque Nacional Blue Lake está en Queensland, Australia. Tiene 5 km² y está protegido desde 1962.",
+     "fr": "Blue Lake National Park est un parc national situé au Queensland, en Australie. Il couvre 5 km² et est protégé depuis 1962."
+    },
+    "ta": 1
+   }
+  },
+  "2010669": {
+   "US-MI": {
+    "pv": [
+     "US-MI"
+    ],
+    "cr": "1875-03-03",
+    "iucn": "II",
+    "wp": "pt:Parque_Estadual_da_Ilha_de_Mackinac",
+    "fn": "p",
+    "km": 7.4,
+    "t": {
+     "pt": {
+      "r": "O Parque Nacional de Mackinac fica em Michigan, nos Estados Unidos. Tem 7,4 km² e está protegido desde 1875, sob gestão do governo estadual. Na classificação da IUCN, está na categoria II, a dos parques nacionais: protege ecossistemas inteiros e recebe visitantes.",
+      "h": "Existiu de 1875 a 1895 na ilha Mackinac e foi o segundo parque nacional dos EUA, depois de Yellowstone, graças ao senador Thomas W. Ferry, nascido na ilha. Em 1895 foi entregue a Michigan e virou o primeiro parque estadual do estado, o Mackinac Island State Park.",
+      "at": [
+       "Forte Mackinac",
+       "Arch Rock",
+       "Ilha sem carros, de bicicleta ou charrete"
+      ]
+     },
+     "en": {
+      "r": "Mackinac National Park is a national park in Michigan, United States. It covers 7.4 km² and has been protected since 1875. It is managed by the state government. Under the IUCN system it is category II, the national park category: it protects whole ecosystems and welcomes visitors.",
+      "h": "It existed from 1875 to 1895 on Mackinac Island and was the second US national park after Yellowstone, thanks to Senator Thomas W. Ferry, a native of the island. In 1895 it was handed to Michigan and became the state's first state park, Mackinac Island State Park.",
+      "at": [
+       "Fort Mackinac",
+       "Arch Rock",
+       "A car-free island, by bike or carriage"
+      ]
+     },
+     "es": {
+      "r": "El Mackinac National Park es un parque nacional en Míchigan, Estados Unidos. Tiene 7,4 km² y está protegido desde 1875, bajo la gestión del gobierno estatal. En la clasificación de la UICN está en la categoría II, la de los parques nacionales: protege ecosistemas enteros y recibe visitantes.",
+      "h": "Existió de 1875 a 1895 en la isla Mackinac y fue el segundo parque nacional de EE. UU., después de Yellowstone, gracias al senador Thomas W. Ferry, nacido en la isla. En 1895 se entregó a Michigan y pasó a ser el primer parque estatal del estado, el Mackinac Island State Park.",
+      "at": [
+       "Fuerte Mackinac",
+       "Arch Rock",
+       "Isla sin autos, en bicicleta o carruaje"
+      ]
+     },
+     "fr": {
+      "r": "Mackinac National Park est un parc national situé dans le Michigan, aux États-Unis. Il couvre 7,4 km² et est protégé depuis 1875. Il est géré par le gouvernement de l’État. Classement UICN : catégorie II, celle des parcs nationaux, qui protège des écosystèmes entiers et accueille des visiteurs.",
+      "h": "Il a existé de 1875 à 1895 sur l’île Mackinac et fut le deuxième parc national des États-Unis après Yellowstone, grâce au sénateur Thomas W. Ferry, natif de l’île. En 1895, il est cédé au Michigan et devient le premier parc d’État de cet État, le Mackinac Island State Park.",
+      "at": [
+       "Fort Mackinac",
+       "Arch Rock",
+       "Une île sans voitures, à vélo ou en calèche"
+      ]
+     }
+    }
+   }
+  },
+  "7975597": {
+   "CA-AB": {
+    "pv": [
+     "AB"
+    ],
+    "cr": "1922-05-31",
+    "wp": "en:Wawaskesy_National_Park",
+    "fim": "1938",
+    "km": 65,
+    "t": {
+     "pt": {
+      "r": "Antigo parque nacional ao norte de Medicine Hat, no sudeste de Alberta, criado em 1922 para proteger antilocapras, que estavam quase extintas. Fechou em 1938 e saiu da lista de parques em 1947.",
+      "h": "Foi um dos \"parques de regeneração\" das pradarias, como o Buffalo, o Nemiskam, o Wawaskesy e o Menissawok, feitos para recuperar bisões e antilocapras. Quando as manadas se recuperaram, os parques foram fechados. Wawaskesy é a palavra cree para antilocapra. Em 1941 as terras passaram ao bloco militar de Suffield.",
+      "ff": "O foco eram as antilocapras, o mamífero terrestre mais rápido da América do Norte.",
+      "at": [
+       "Hoje é área militar (Suffield)"
+      ]
+     },
+     "en": {
+      "r": "A former national park north of Medicine Hat, in southeastern Alberta, created in 1922 to protect pronghorn, which were nearly extinct. It closed in 1938 and was delisted in 1947.",
+      "h": "It was one of the prairie \"regeneration parks\", like Buffalo, Nemiskam, Wawaskesy and Menissawok, meant to restore bison and pronghorn. Once the herds recovered, the parks were closed. Wawaskesy is the Cree word for pronghorn. In 1941 the land became part of the Suffield military block.",
+      "ff": "Its focus was the pronghorn, North America's fastest land mammal.",
+      "at": [
+       "Now a military area (Suffield)"
+      ]
+     },
+     "es": {
+      "r": "Antiguo parque nacional al norte de Medicine Hat, en el sureste de Alberta, creado en 1922 para proteger a los berrendos, casi extintos. Cerró en 1938 y salió de la lista de parques en 1947.",
+      "h": "Fue uno de los \"parques de regeneración\" de las praderas, como Buffalo, Nemiskam, Wawaskesy y Menissawok, pensados para recuperar bisontes y berrendos. Cuando las manadas se recuperaron, los parques se cerraron. Wawaskesy es la palabra cree para berrendo. En 1941 las tierras pasaron al bloque militar de Suffield.",
+      "ff": "El foco eran los berrendos, el mamífero terrestre más rápido de América del Norte.",
+      "at": [
+       "Hoy es zona militar (Suffield)"
+      ]
+     },
+     "fr": {
+      "r": "Un ancien parc national au nord de Medicine Hat, dans le sud-est de l’Alberta, créé en 1922 pour protéger l’antilope d’Amérique, alors presque éteinte. Il a fermé en 1938 et a été déclassé en 1947.",
+      "h": "C’était l’un des « parcs de régénération » des prairies, comme Buffalo, Nemiskam, Wawaskesy et Menissawok, destinés à rétablir le bison et l’antilope d’Amérique. Une fois les hardes rétablies, les parcs ont été fermés. Wawaskesy est le mot cri pour l’antilope d’Amérique. En 1941, le terrain a été intégré au secteur militaire de Suffield.",
+      "ff": "Il était consacré à l’antilope d’Amérique, le mammifère terrestre le plus rapide d’Amérique du Nord.",
+      "at": [
+       "Aujourd’hui zone militaire (Suffield)"
+      ]
+     }
+    }
+   }
+  },
+  "29000370": {
+   "CA-AB": {
+    "pv": [
+     "AB"
+    ],
+    "km": 69.5,
+    "cr": "2000-01-01",
+    "iucn": "II",
+    "site": "http://www.albertaparks.ca/otter-orloff-lakes/",
+    "fn": "c",
+    "t": {
+     "pt": "O Otter-Orloff Lakes Wildland Provincial Park é um parque provincial selvagem em Alberta, no Canadá. Tem 69,5 km² e está protegido desde 2000, sob gestão do governo provincial. Na classificação da IUCN, está na categoria II, a dos parques nacionais: protege ecossistemas inteiros e recebe visitantes.",
+     "en": "Otter-Orloff Lakes Wildland Provincial Park is a wildland provincial park in Alberta, Canada. It covers 69.5 km² and has been protected since 2000. It is managed by the provincial government. Under the IUCN system it is category II, the national park category: it protects whole ecosystems and welcomes visitors.",
+     "es": "El Otter-Orloff Lakes Wildland Provincial Park es un parque provincial silvestre en Alberta, Canadá. Tiene 69,5 km² y está protegido desde 2000, bajo la gestión del gobierno provincial. En la clasificación de la UICN está en la categoría II, la de los parques nacionales: protege ecosistemas enteros y recibe visitantes.",
+     "fr": "Otter-Orloff Lakes Wildland Provincial Park est un parc provincial sauvage situé en Alberta, au Canada. Il couvre 69,5 km² et est protégé depuis 2000. Il est géré par le gouvernement provincial. Classement UICN : catégorie II, celle des parcs nationaux, qui protège des écosystèmes entiers et accueille des visiteurs."
+    },
+    "ta": 1
+   }
+  },
+  "27958708": {
+   "US-CA": {
+    "pv": [
+     "US-CA"
+    ],
+    "km": 32.5,
+    "cr": "1984-01-01",
+    "iucn": "Ib",
+    "fn": "p",
+    "t": {
+     "pt": "A Chanchelulla Wilderness é uma área selvagem na Califórnia, nos Estados Unidos. Tem 32,5 km² e está protegida desde 1984, sob gestão do Serviço Florestal dos EUA. Na classificação da IUCN, é uma área silvestre: um grande espaço pouco alterado, sem infraestrutura permanente.",
+     "en": "Chanchelulla Wilderness is a wilderness area in California, United States. It covers 32.5 km² and has been protected since 1984. It is managed by the U.S. Forest Service. Under the IUCN system it is a wilderness area: a large, largely unmodified space without permanent infrastructure.",
+     "es": "La Chanchelulla Wilderness es un área silvestre en California, Estados Unidos. Tiene 32,5 km² y está protegida desde 1984, bajo la gestión del Servicio Forestal de EE. UU.. En la clasificación de la UICN es un área silvestre: un gran espacio poco alterado, sin infraestructura permanente.",
+     "fr": "Chanchelulla Wilderness est une zone de nature sauvage située en Californie, aux États-Unis. Elle couvre 32,5 km² et est protégée depuis 1984. Elle est gérée par le Service des forêts des États-Unis. Classement UICN : zone de nature sauvage, un grand espace peu modifié, sans infrastructure permanente."
+    },
+    "ta": 1
+   }
+  },
+  "1133116": {
+   "IS": {
+    "pv": [
+     "IS"
+    ],
+    "cr": "1967",
+    "wp": "pt:Parque_Nacional_Skaftafell",
+    "fn": "w",
+    "f": [
+     [
+      "Skaftafell Aerial Panorama 2023.jpg",
+      "Eysteinn Guðni Guðnason",
+      "CC BY-SA 4.0"
+     ],
+     [
+      "SkaftafellsjoekullSummer.jpg",
+      "Hrafn Malmquist",
+      "Domínio público"
+     ],
+     [
+      "Bird in Skaftafell1.JPG",
+      "Abujoy",
+      "CC BY-SA 3.0"
+     ],
+     [
+      "Skaftafellsfjöll, facing northeast.jpg",
+      "Debivort (en.wikipedia)",
+      "CC BY-SA 3.0"
+     ],
+     [
+      "Skaftafell - Flora auf Skaftafellsheidi 1.jpg",
+      "Wolfgang Sauber",
+      "CC BY-SA 3.0"
+     ]
+    ],
+    "t": {
+     "pt": {
+      "r": "Skaftafell é uma área protegida em Öræfi, no sudeste da Islândia. Foi parque nacional a partir de 15 de setembro de 1967 e, desde 7 de junho de 2008, faz parte do Parque Nacional Vatnajökull.",
+      "h": "Era uma grande fazenda antes de virar parque. Fica entre Kirkjubæjarklaustur e Höfn, aos pés da maior calota de gelo da Islândia. Inclui o vale de Morsárdalur, os picos Kristínartindar e a geleira Skaftafellsjökull, um braço do Vatnajökull.",
+      "ff": "A paisagem lembra os Alpes, mas foi moldada pelo fogo das erupções do Öræfajökull e pela água das geleiras e rios. Erupções sob o gelo podem provocar enormes enchentes glaciais (jökulhlaup), que criaram a planície de areia entre a geleira e o mar.",
+      "at": [
+       "Geleira Skaftafellsjökull",
+       "Vale de Morsárdalur",
+       "Picos Kristínartindar",
+       "Trilhas em Skaftafellsheiði"
+      ]
+     },
+     "en": {
+      "r": "Skaftafell is a protected area in Öræfi, south-east Iceland. It was a national park from 15 September 1967 and since 7 June 2008 has been part of Vatnajökull National Park.",
+      "h": "It was a large farm before becoming a park. It lies between Kirkjubæjarklaustur and Höfn, at the foot of Iceland’s largest ice cap. It includes the Morsárdalur valley, the Kristínartindar peaks and the Skaftafellsjökull glacier, an outlet of Vatnajökull.",
+      "ff": "The landscape resembles the Alps but was shaped by fire from Öræfajökull’s eruptions and by water from glaciers and rivers. Eruptions under the ice can trigger huge glacial floods (jökulhlaups), which built the sandy plain between the glacier and the sea.",
+      "at": [
+       "Skaftafellsjökull glacier",
+       "Morsárdalur valley",
+       "Kristínartindar peaks",
+       "Trails on Skaftafellsheiði"
+      ]
+     },
+     "es": {
+      "r": "Skaftafell es un área protegida en Öræfi, en el sureste de Islandia. Fue parque nacional desde el 15 de septiembre de 1967 y desde el 7 de junio de 2008 forma parte del Parque Nacional Vatnajökull.",
+      "h": "Era una gran granja antes de convertirse en parque. Está entre Kirkjubæjarklaustur y Höfn, al pie del mayor casquete de hielo de Islandia. Incluye el valle de Morsárdalur, los picos Kristínartindar y el glaciar Skaftafellsjökull, una lengua del Vatnajökull.",
+      "ff": "El paisaje recuerda a los Alpes, pero lo modelaron el fuego de las erupciones del Öræfajökull y el agua de glaciares y ríos. Las erupciones bajo el hielo pueden causar enormes crecidas glaciares (jökulhlaup), que formaron la llanura de arena entre el glaciar y el mar.",
+      "at": [
+       "Glaciar Skaftafellsjökull",
+       "Valle de Morsárdalur",
+       "Picos Kristínartindar",
+       "Senderos de Skaftafellsheiði"
+      ]
+     },
+     "fr": {
+      "r": "Skaftafell est une aire protégée située à Öræfi, dans le sud-est de l’Islande. Parc national à partir du 15 septembre 1967, il fait partie depuis le 7 juin 2008 du parc national du Vatnajökull.",
+      "h": "C’était une grande ferme avant de devenir un parc. Il se trouve entre Kirkjubæjarklaustur et Höfn, au pied de la plus grande calotte glaciaire d’Islande. Il comprend la vallée de Morsárdalur, les sommets de Kristínartindar et le glacier Skaftafellsjökull, une langue du Vatnajökull.",
+      "ff": "Le paysage évoque les Alpes, mais il a été façonné par le feu des éruptions de l’Öræfajökull et par l’eau des glaciers et des rivières. Les éruptions sous la glace peuvent provoquer d’énormes crues glaciaires (jökulhlaups), qui ont formé la plaine de sable entre le glacier et la mer.",
+      "at": [
+       "Glacier Skaftafellsjökull",
+       "Vallée de Morsárdalur",
+       "Sommets de Kristínartindar",
+       "Sentiers de Skaftafellsheiði"
+      ]
+     }
+    }
+   }
+  },
+  "29000382": {
+   "CA-AB": {
+    "pv": [
+     "AB"
+    ],
+    "km": 332,
+    "cr": "2000-01-01",
+    "iucn": "Ib",
+    "site": "http://www.albertaparks.ca/rock-lake-solomon-creek/",
+    "fn": "c",
+    "t": {
+     "pt": "O Rock Lake - Solomon Creek Wildland Provincial Park é um parque provincial selvagem em Alberta, no Canadá. Tem 332 km² e está protegido desde 2000, sob gestão do governo provincial. Na classificação da IUCN, é uma área silvestre: um grande espaço pouco alterado, sem infraestrutura permanente.",
+     "en": "Rock Lake - Solomon Creek Wildland Provincial Park is a wildland provincial park in Alberta, Canada. It covers 332 km² and has been protected since 2000. It is managed by the provincial government. Under the IUCN system it is a wilderness area: a large, largely unmodified space without permanent infrastructure.",
+     "es": "El Rock Lake - Solomon Creek Wildland Provincial Park es un parque provincial silvestre en Alberta, Canadá. Tiene 332 km² y está protegido desde 2000, bajo la gestión del gobierno provincial. En la clasificación de la UICN es un área silvestre: un gran espacio poco alterado, sin infraestructura permanente.",
+     "fr": "Rock Lake - Solomon Creek Wildland Provincial Park est un parc provincial sauvage situé en Alberta, au Canada. Il couvre 332 km² et est protégé depuis 2000. Il est géré par le gouvernement provincial. Classement UICN : zone de nature sauvage, un grand espace peu modifié, sans infrastructure permanente."
+    },
+    "ta": 1
+   }
+  },
+  "428102": {
+   "ZA": {
+    "pv": [
+     "ZA"
+    ],
+    "cr": "1964",
+    "wp": "en:Tsitsikamma_National_Park",
+    "fn": "w",
+    "f": [
+     [
+      "Tsitsikamma Park.JPG",
+      "Original uploader was Conrad88 at en.wikipedia",
+      "CC BY-SA 3.0"
+     ],
+     [
+      "2014-11-30 Tsitsikamma National Park Storms River Mouth 01 anagoria.JPG",
+      "Anagoria",
+      "CC BY 3.0"
+     ],
+     [
+      "2014-11-30 Tsitsikamma National Park Storms River Mouth 04 anagoria.JPG",
+      "Anagoria",
+      "CC BY 3.0"
+     ],
+     [
+      "2014-11-30 Tsitsikamma National Park Storms River Mouth 06 anagoria.JPG",
+      "Anagoria",
+      "CC BY 3.0"
+     ],
+     [
+      "Most western view of the Storms River Mouth Rest Camp - panoramio.jpg",
+      "Hendrik van den Berg",
+      "CC BY 3.0"
+     ]
+    ],
+    "t": {
+     "pt": {
+      "r": "O Parque Nacional de Tsitsikamma é um parque nacional nas províncias do Cabo Ocidental e do Cabo Oriental, na África do Sul. Está protegido desde 1964.",
+      "h": "Reserva costeira na Garden Route, conhecida pelas florestas nativas, pelo litoral recortado e pela trilha Otter. Cobre 80 km de costa, de Nature’s Valley a Storms River Mouth. Em 6 de março de 2009 foi unida a Wilderness e a outras áreas para formar o Parque Nacional da Garden Route. O nome vem do khoekhoe e quer dizer algo como \"muita água\".",
+      "ff": "Florestas nativas e vida marinha ao longo de um litoral protegido.",
+      "at": [
+       "Trilha Otter",
+       "Storms River Mouth",
+       "Ponte Bloukrans, salto de bungee de 216 m (perto do parque)"
+      ]
+     },
+     "en": {
+      "r": "Tsitsikamma National Park is a national park in the Western Cape and Eastern Cape, South Africa. It has been protected since 1964.",
+      "h": "A coastal reserve on the Garden Route, known for its native forests, rugged coastline and the Otter Trail. It covers 80 km of coast, from Nature’s Valley to Storms River Mouth. On 6 March 2009 it was merged with Wilderness and other areas to form Garden Route National Park. The name comes from Khoekhoe and means something like \"much water\".",
+      "ff": "Native forests and marine life along a protected shore.",
+      "at": [
+       "Otter Trail",
+       "Storms River Mouth",
+       "Bloukrans Bridge, a 216 m bungee jump (near the park)"
+      ]
+     },
+     "es": {
+      "r": "El Parque Nacional de Tsitsikamma es un parque nacional en las provincias del Cabo Occidental y el Cabo Oriental, Sudáfrica. Está protegido desde 1964.",
+      "h": "Reserva costera en la Garden Route, conocida por sus bosques nativos, su costa escarpada y el sendero Otter. Cubre 80 km de costa, de Nature’s Valley a Storms River Mouth. El 6 de marzo de 2009 se unió a Wilderness y a otras áreas para formar el Parque Nacional de la Garden Route. El nombre viene del khoekhoe y significa algo como «mucha agua».",
+      "ff": "Bosques nativos y vida marina a lo largo de una costa protegida.",
+      "at": [
+       "Sendero Otter",
+       "Storms River Mouth",
+       "Puente Bloukrans, salto de puenting de 216 m (cerca del parque)"
+      ]
+     },
+     "fr": {
+      "r": "Le parc national de Tsitsikamma est un parc national situé dans les provinces du Cap-Occidental et du Cap-Oriental, en Afrique du Sud. Il est protégé depuis 1964.",
+      "h": "Réserve côtière sur la Garden Route, connue pour ses forêts indigènes, son littoral découpé et le sentier Otter. Elle couvre 80 km de côte, de Nature’s Valley à Storms River Mouth. Le 6 mars 2009, elle a été réunie à Wilderness et à d’autres terres pour former le parc national de la Garden Route. Le nom vient du khoekhoe et signifie à peu près « beaucoup d’eau ».",
+      "ff": "Forêts indigènes et vie marine le long d’un littoral protégé.",
+      "at": [
+       "Sentier Otter",
+       "Storms River Mouth",
+       "Pont de Bloukrans, saut à l’élastique de 216 m (près du parc)"
+      ]
+     }
+    }
+   }
+  },
+  "1505991": {
+   "IS": {
+    "pv": [
+     "IS"
+    ],
+    "km": 150,
+    "cr": "1973",
+    "iucn": "II",
+    "wp": "pt:Parque_Nacional_Jökulsárgljúfur",
+    "fn": "w",
+    "f": [
+     [
+      "Hafragilsundirlendi.jpg",
+      "Andreas Tille",
+      "CC BY-SA 4.0"
+     ],
+     [
+      "Islande Jökulsárgljúfur orgues 1.jpg",
+      "Nojhan",
+      "CC BY-SA 3.0"
+     ],
+     [
+      "Jokulsa a Fjollum.jpg",
+      "Kilmer",
+      "CC BY-SA 3.0"
+     ],
+     [
+      "Jökulsá á Fjöllum,2008.JPG",
+      "Bromr",
+      "CC BY-SA 3.0"
+     ],
+     [
+      "Aerial View of Jökulsá á Fjöllum 21.05.2008 15-42-18.JPG",
+      "Hansueli Krapf",
+      "CC BY-SA 3.0"
+     ]
+    ],
+    "t": {
+     "pt": {
+      "r": "Jökulsárgljúfur é uma área protegida no norte da Islândia, em volta do rio Jökulsá á Fjöllum, ao norte da cachoeira Dettifoss. Tem 150 km². Foi parque nacional a partir de 1973 e, desde 7 de junho de 2008, faz parte do Parque Nacional Vatnajökull. Na classificação da IUCN, está na categoria II, a dos parques nacionais: protege ecossistemas inteiros e recebe visitantes.",
+      "h": "O nome quer dizer \"cânion do rio glacial\". Há 8 mil anos, fissuras do sistema vulcânico do Askja entraram em erupção bem debaixo do rio e do gelo, provocando explosões e enchentes violentas que escavaram um cânion caótico entre montanhas vulcânicas.",
+      "ff": "O centro da área é Vesturdalur, com as rochas de Hljóðaklettar (\"rochas do eco\"), colunas de basalto retorcidas. Rauðhólar tem cores vermelhas do óxido de ferro, e ao norte fica Ásbyrgi, um cânion em forma de ferradura.",
+      "at": [
+       "Cânion do Jökulsá á Fjöllum",
+       "Ásbyrgi",
+       "Hljóðaklettar",
+       "Cachoeira Dettifoss"
+      ]
+     },
+     "en": {
+      "r": "Jökulsárgljúfur is a protected area in northern Iceland around the Jökulsá á Fjöllum river, north of Dettifoss waterfall. It covers 150 km². It was a national park from 1973 and since 7 June 2008 has been part of Vatnajökull National Park. Under the IUCN system it is category II, the national park category: it protects whole ecosystems and welcomes visitors.",
+      "h": "The name means \"glacial river canyon\". Eight thousand years ago, fissures of the Askja volcanic system erupted right beneath the river and the ice, causing explosions and violent floods that carved a chaotic canyon among volcanic mountains.",
+      "ff": "Its centre is Vesturdalur, with Hljóðaklettar (\"echo rocks\"), twisted basalt columns. Rauðhólar is coloured red by iron oxide, and to the north lies Ásbyrgi, a horseshoe-shaped canyon.",
+      "at": [
+       "Jökulsá á Fjöllum canyon",
+       "Ásbyrgi",
+       "Hljóðaklettar",
+       "Dettifoss waterfall"
+      ]
+     },
+     "es": {
+      "r": "Jökulsárgljúfur es un área protegida en el norte de Islandia, en torno al río Jökulsá á Fjöllum, al norte de la cascada Dettifoss. Tiene 150 km². Fue parque nacional desde 1973 y desde el 7 de junio de 2008 forma parte del Parque Nacional Vatnajökull. En la clasificación de la UICN está en la categoría II, la de los parques nacionales: protege ecosistemas enteros y recibe visitantes.",
+      "h": "El nombre significa \"cañón del río glaciar\". Hace 8000 años, fisuras del sistema volcánico del Askja entraron en erupción justo debajo del río y del hielo, con explosiones y crecidas violentas que excavaron un cañón caótico entre montañas volcánicas.",
+      "ff": "Su centro es Vesturdalur, con las rocas de Hljóðaklettar (\"rocas del eco\"), columnas de basalto retorcidas. Rauðhólar tiene colores rojos por el óxido de hierro, y al norte está Ásbyrgi, un cañón en forma de herradura.",
+      "at": [
+       "Cañón del Jökulsá á Fjöllum",
+       "Ásbyrgi",
+       "Hljóðaklettar",
+       "Cascada Dettifoss"
+      ]
+     },
+     "fr": {
+      "r": "Jökulsárgljúfur est une aire protégée du nord de l’Islande, autour de la Jökulsá á Fjöllum, au nord de la chute de Dettifoss. Elle couvre 150 km². Parc national à partir de 1973, elle fait partie depuis le 7 juin 2008 du parc national du Vatnajökull. Classement UICN : catégorie II, celle des parcs nationaux, qui protège des écosystèmes entiers et accueille des visiteurs.",
+      "h": "Le nom signifie « canyon de la rivière glaciaire ». Il y a 8000 ans, des fissures du système volcanique de l’Askja sont entrées en éruption juste sous la rivière et la glace, provoquant explosions et crues violentes qui ont creusé un canyon chaotique entre des montagnes volcaniques.",
+      "ff": "Son centre est Vesturdalur, avec les rochers de Hljóðaklettar (« rochers de l’écho »), des orgues basaltiques tourmentées. Rauðhólar doit ses teintes rouges à l’oxyde de fer, et au nord s’ouvre Ásbyrgi, un canyon en forme de fer à cheval.",
+      "at": [
+       "Canyon de la Jökulsá á Fjöllum",
+       "Ásbyrgi",
+       "Hljóðaklettar",
+       "Chute de Dettifoss"
+      ]
+     }
+    }
+   }
+  },
+  "21929289": {
+   "AU-VIC": {
+    "pv": [
+     "AU-VIC"
+    ],
+    "km": 4.0,
+    "cr": "1927",
+    "t": {
+     "pt": "O Parque Nacional Ferntree Gully fica em Vitória, na Austrália. Tem 4 km² e está protegido desde 1927.",
+     "en": "Ferntree Gully National Park is a national park in Victoria, Australia. It covers 4 km² and has been protected since 1927.",
+     "es": "El Parque Nacional Ferntree Gully está en Victoria, Australia. Tiene 4 km² y está protegido desde 1927.",
+     "fr": "Ferntree Gully National Park est un parc national situé dans l’État de Victoria, en Australie. Il couvre 4 km² et est protégé depuis 1927."
+    },
+    "ta": 1
+   }
+  },
+  "21983946": {
+   "AU-NT": {
+    "pv": [
+     "AU-NT"
+    ],
+    "f": [
+     [
+      "Panoramic view on Katherine River in Nitmiluk National Park.jpg",
+      "Ovico",
+      "CC BY-SA 4.0"
+     ],
+     [
+      "Katherine River in Nitmiluk National Park.jpg",
+      "Ovico",
+      "CC BY-SA 4.0"
+     ],
+     [
+      "Katherine Gorge, NT.jpg",
+      "JP1681",
+      "CC BY-SA 4.0"
+     ],
+     [
+      "Edith-Falls-3007.jpg",
+      "Tourism NT",
+      "Attribution"
+     ]
+    ],
+    "t": {
+     "pt": "O Parque Nacional Katherine Gorge fica no Território do Norte, na Austrália.",
+     "en": "Katherine Gorge National Park is a national park in the Northern Territory, Australia.",
+     "es": "El Parque Nacional Katherine Gorge está en el Territorio del Norte, Australia.",
+     "fr": "Katherine Gorge National Park est un parc national situé dans le Territoire du Nord, en Australie."
+    },
+    "ta": 1
+   }
+  },
+  "49475276": {
+   "US-UT": {
+    "pv": [
+     "US-UT"
+    ],
+    "fn": "p",
+    "km": 122,
+    "cr": "1990",
+    "t": {
+     "pt": "O Bonneville Salt Flats State Park é um parque estadual em Utah, nos Estados Unidos. Tem 122 km² e está protegido desde 1990, sob gestão do Escritório de Gestão de Terras dos EUA (BLM).",
+     "en": "Bonneville Salt Flats State Park is a state park in Utah, United States. It covers 122 km² and has been protected since 1990. It is managed by the Bureau of Land Management.",
+     "es": "El Bonneville Salt Flats State Park es un parque estatal en Utah, Estados Unidos. Tiene 122 km² y está protegido desde 1990, bajo la gestión de la Oficina de Administración de Tierras de EE. UU. (BLM).",
+     "fr": "Bonneville Salt Flats State Park est un parc d’État situé dans l’Utah, aux États-Unis. Il couvre 122 km² et est protégé depuis 1990. Il est géré par le Bureau of Land Management, l’agence fédérale des terres publiques."
+    },
+    "ta": 1
+   }
+  },
+  "29000399": {
+   "CA-AB": {
+    "pv": [
+     "AB"
+    ],
+    "km": 127,
+    "cr": "2000-01-01",
+    "iucn": "Ib",
+    "site": "http://www.albertaparks.ca/winagami/",
+    "fn": "c",
+    "t": {
+     "pt": "O Winagami Wildland Provincial Park é um parque provincial selvagem em Alberta, no Canadá. Tem 127 km² e está protegido desde 2000, sob gestão do governo provincial. Na classificação da IUCN, é uma área silvestre: um grande espaço pouco alterado, sem infraestrutura permanente.",
+     "en": "Winagami Wildland Provincial Park is a wildland provincial park in Alberta, Canada. It covers 127 km² and has been protected since 2000. It is managed by the provincial government. Under the IUCN system it is a wilderness area: a large, largely unmodified space without permanent infrastructure.",
+     "es": "El Winagami Wildland Provincial Park es un parque provincial silvestre en Alberta, Canadá. Tiene 127 km² y está protegido desde 2000, bajo la gestión del gobierno provincial. En la clasificación de la UICN es un área silvestre: un gran espacio poco alterado, sin infraestructura permanente.",
+     "fr": "Winagami Wildland Provincial Park est un parc provincial sauvage situé en Alberta, au Canada. Il couvre 127 km² et est protégé depuis 2000. Il est géré par le gouvernement provincial. Classement UICN : zone de nature sauvage, un grand espace peu modifié, sans infrastructure permanente."
+    },
+    "ta": 1
+   }
+  },
+  "5598675": {
+   "AU-SA": {
+    "iucn": "VI",
+    "wp": "en:Great_Australian_Bight_Marine_Park_(Commonwealth_waters)",
+    "fn": "a",
+    "km": 45822,
+    "cr": "1998",
+    "f": [
+     [
+      "Great Australian Bight (cropped).jpg",
+      "Holly Randell",
+      "CC BY-SA 4.0"
+     ],
+     [
+      "Cliff overlooking sea - Great Australian Bight Commonwealth Marine Reserve.JPG",
+      "HeyJude70",
+      "CC BY-SA 4.0"
+     ],
+     [
+      "View whales from here - panoramio.jpg",
+      "Stephen Edmonds",
+      "CC BY-SA 3.0"
+     ]
+    ],
+    "t": {
+     "pt": "O Parque Marinho Great Australian Bight (Commonwealth waters) fica na Austrália. Tem 45.822 km² e está protegido desde 1998, sob gestão do governo federal da Austrália (Parks Australia). Na classificação da IUCN, está na categoria VI: conservação com uso sustentável dos recursos naturais.",
+     "en": "Great Australian Bight Marine Park is a marine park in Australia. It covers 45,822 km² and has been protected since 1998. It is managed by the Australian Government (Parks Australia). Under the IUCN system it is category VI: conservation combined with sustainable use of natural resources.",
+     "es": "El Parque Marino Great Australian Bight está en Australia. Tiene 45.822 km² y está protegido desde 1998, bajo la gestión del gobierno federal de Australia (Parks Australia). En la clasificación de la UICN está en la categoría VI: conservación con uso sostenible de los recursos naturales.",
+     "fr": "Great Australian Bight Marine Park est un parc marin situé en Australie. Il couvre 45 822 km² et est protégé depuis 1998. Il est géré par le gouvernement australien (Parks Australia). Classement UICN : catégorie VI, qui associe conservation et utilisation durable des ressources naturelles."
+    },
+    "ta": 1
+   }
+  },
+  "7397077": {
+   "US-HI": {
+    "pv": [
+     "US-HI"
+    ],
+    "km": 5.5,
+    "wp": "en:Sacred_Falls_State_Park",
+    "fn": "p",
+    "f": [
+     [
+      "Sacred falls 2.JPG",
+      "ErgoSum88",
+      "Domínio público"
+     ],
+     [
+      "Sacred Falls Oahu, Hawaii (16232224541).jpg",
+      "Edmund Garman from Salem, Oregon, USA",
+      "CC BY 2.0"
+     ],
+     [
+      "'Sacred Falls, Oahu' by D. Howard Hitchcock.jpg",
+      "D. Howard Hitchcock",
+      "Domínio público"
+     ],
+     [
+      "'Kaliuwa'a, Valley of Mystery' by D. Howard Hitchcock, 1926.jpg",
+      "D. Howard Hitchcock",
+      "Domínio público"
+     ]
+    ],
+    "t": {
+     "pt": "O Sacred Falls State Park é um parque estadual no Havaí, nos Estados Unidos. Tem 5,5 km² e está sob gestão do governo estadual.",
+     "en": "Sacred Falls State Park is a state park in Hawaii, United States. It covers 5.5 km² and is managed by the state government.",
+     "es": "El Sacred Falls State Park es un parque estatal en Hawái, Estados Unidos. Tiene 5,5 km² y está bajo la gestión del gobierno estatal.",
+     "fr": "Sacred Falls State Park est un parc d’État situé à Hawaï, aux États-Unis. Il couvre 5,5 km² et est géré par le gouvernement de l’État."
+    },
+    "ta": 1
+   }
+  },
+  "6065365": {
+   "CA-ON": {
+    "pv": [
+     "ON"
+    ],
+    "iucn": "II",
+    "wp": "en:Ipperwash_Provincial_Park",
+    "t": {
+     "pt": "O Ipperwash Provincial Park é um parque provincial em Ontário, no Canadá. Na classificação da IUCN, está na categoria II, a dos parques nacionais: protege ecossistemas inteiros e recebe visitantes.",
+     "en": "Ipperwash Provincial Park is a provincial park in Ontario, Canada. Under the IUCN system it is category II, the national park category: it protects whole ecosystems and welcomes visitors.",
+     "es": "El Ipperwash Provincial Park es un parque provincial en Ontario, Canadá. En la clasificación de la UICN está en la categoría II, la de los parques nacionales: protege ecosistemas enteros y recibe visitantes.",
+     "fr": "Ipperwash Provincial Park est un parc provincial situé en Ontario, au Canada. Classement UICN : catégorie II, celle des parcs nationaux, qui protège des écosystèmes entiers et accueille des visiteurs."
+    },
+    "ta": 1
+   }
+  },
+  "21935832": {
+   "AU-SA": {
+    "pv": [
+     "AU-SA"
+    ],
+    "km": 19.8,
+    "cr": "1970",
+    "iucn": "III",
+    "t": {
+     "pt": "O Parque Nacional Telowie Gorge fica na Austrália Meridional, na Austrália. Tem 19,8 km² e está protegido desde 1970. Na classificação da IUCN, é um monumento natural: protege uma feição específica, como uma cachoeira, uma caverna ou uma formação rochosa.",
+     "en": "Telowie Gorge National Park is a national park in South Australia, Australia. It covers 19.8 km² and has been protected since 1970. Under the IUCN system it is a natural monument: it protects a specific feature such as a waterfall, a cave or a rock formation.",
+     "es": "El Parque Nacional Telowie Gorge está en Australia Meridional, Australia. Tiene 19,8 km² y está protegido desde 1970. En la clasificación de la UICN es un monumento natural: protege un rasgo específico, como una cascada, una cueva o una formación rocosa.",
+     "fr": "Telowie Gorge National Park est un parc national situé en Australie-Méridionale, en Australie. Il couvre 19,8 km² et est protégé depuis 1970. Classement UICN : monument naturel, qui protège un élément précis, comme une cascade, une grotte ou une formation rocheuse."
+    },
+    "ta": 1
+   }
+  },
+  "1851106": {
+   "NO": {
+    "pv": [
+     "NO"
+    ],
+    "km": 85.0,
+    "wp": "en:Ormtjernkampen_National_Park",
+    "fn": "w",
+    "f": [
+     [
+      "Langsua nasjonalpark Ormtjernkampen 1.jpg",
+      "Orland; Byline: Gunn Oddny Olsen Haugen and Morten O. Haugen",
+      "CC BY-SA 4.0"
+     ],
+     [
+      "Langsua nasjonalpark Ormtjernkampen 3.jpg",
+      "Orland; Byline: Gunn Oddny Olsen Haugen and Morten O. Haugen",
+      "CC BY-SA 4.0"
+     ],
+     [
+      "Langsua nasjonalpark Ormtjernkampen 2.jpg",
+      "Orland; Byline: Gunn Oddny Olsen Haugen and Morten O. Haugen",
+      "CC BY-SA 4.0"
+     ]
+    ],
+    "t": {
+     "pt": {
+      "r": "O Parque Nacional de Ormtjernkampen é um antigo parque nacional no condado de Innlandet, na Noruega. Tem 85 km².",
+      "h": "Criado em 14 de junho de 1968 no município de Gausdal, foi extinto em 2011, quando sua área passou a fazer parte do novo e muito maior Parque Nacional de Langsua. Enquanto existiu, foi o menor parque nacional da Noruega, criado para preservar a floresta virgem de abetos que dominava o país antes da exploração madeireira.",
+      "ff": "Floresta virgem de abetos, com lagos e pântanos.",
+      "at": [
+       "Floresta virgem de abetos",
+       "Reserva de Ormtjernmyra (vizinha)"
+      ]
+     },
+     "en": {
+      "r": "Ormtjernkampen National Park is a former national park in Innlandet, Norway. It covers 85 km².",
+      "h": "Established on 14 June 1968 in Gausdal municipality, it was dissolved in 2011, when its area became part of the new, much larger Langsua National Park. While it existed it was Norway’s smallest national park, created to preserve the virgin spruce forest that covered the country before commercial forestry.",
+      "ff": "Virgin spruce forest, with lakes and marshes.",
+      "at": [
+       "Virgin spruce forest",
+       "Ormtjernmyra reserve (adjacent)"
+      ]
+     },
+     "es": {
+      "r": "El Parque Nacional de Ormtjernkampen es un antiguo parque nacional en la provincia de Innlandet, Noruega. Tiene 85 km².",
+      "h": "Creado el 14 de junio de 1968 en el municipio de Gausdal, fue disuelto en 2011, cuando su área pasó a formar parte del nuevo y mucho mayor Parque Nacional de Langsua. Mientras existió fue el parque nacional más pequeño de Noruega, creado para preservar el bosque virgen de píceas que cubría el país antes de la explotación forestal.",
+      "ff": "Bosque virgen de píceas, con lagos y pantanos.",
+      "at": [
+       "Bosque virgen de píceas",
+       "Reserva de Ormtjernmyra (vecina)"
+      ]
+     },
+     "fr": {
+      "r": "Le parc national d’Ormtjernkampen est un ancien parc national situé dans le comté d’Innlandet, en Norvège. Il couvre 85 km².",
+      "h": "Créé le 14 juin 1968 dans la commune de Gausdal, il a été supprimé en 2011, quand son territoire a rejoint le nouveau parc national de Langsua, bien plus vaste. Tant qu’il a existé, ce fut le plus petit parc national de Norvège, créé pour préserver la forêt vierge d’épicéas qui couvrait le pays avant l’exploitation forestière.",
+      "ff": "Forêt vierge d’épicéas, avec lacs et marais.",
+      "at": [
+       "Forêt vierge d’épicéas",
+       "Réserve d’Ormtjernmyra (voisine)"
+      ]
+     }
+    }
+   }
+  },
+  "21930340": {
+   "AU-VIC": {
+    "pv": [
+     "AU-VIC"
+    ],
+    "km": 500,
+    "cr": "1960-06-07",
+    "fn": "a",
+    "iucn": "II",
+    "t": {
+     "pt": "O Parque Nacional Hattah Lakes fica em Vitória, na Austrália. Tem 500 km² e está protegido desde 1960, sob gestão do governo estadual. Na classificação da IUCN, está na categoria II, a dos parques nacionais: protege ecossistemas inteiros e recebe visitantes.",
+     "en": "Hattah Lakes National Park is a national park in Victoria, Australia. It covers 500 km² and has been protected since 1960. It is managed by the state government. Under the IUCN system it is category II, the national park category: it protects whole ecosystems and welcomes visitors.",
+     "es": "El Parque Nacional Hattah Lakes está en Victoria, Australia. Tiene 500 km² y está protegido desde 1960, bajo la gestión del gobierno estatal. En la clasificación de la UICN está en la categoría II, la de los parques nacionales: protege ecosistemas enteros y recibe visitantes.",
+     "fr": "Hattah Lakes National Park est un parc national situé dans l’État de Victoria, en Australie. Il couvre 500 km² et est protégé depuis 1960. Il est géré par le gouvernement de l’État. Classement UICN : catégorie II, celle des parcs nationaux, qui protège des écosystèmes entiers et accueille des visiteurs."
+    },
+    "ta": 1
+   }
+  },
+  "49510501": {
+   "US-FL": {
+    "pv": [
+     "US-FL"
+    ],
+    "cr": "1975-01-01",
+    "wp": "en:Key_Largo_National_Marine_Sanctuary",
+    "fn": "p",
+    "km": 9853,
+    "iucn": "V",
+    "f": [
+     [
+      "Key Largo, FL 33037, USA - panoramio (3).jpg",
+      "William “Patrick” Ma…",
+      "CC BY-SA 3.0"
+     ],
+     [
+      "Key Largo NMS Looe Key NMS poster.png",
+      "Anonymous National Oceanic and Atmospheric Administration photographer",
+      "Domínio público"
+     ],
+     [
+      "MV Wellwood aground Molasses Reef 1984.png",
+      "National Oceanic and Atmospheric Administration (NOAA) Florida Keys Na",
+      "Domínio público"
+     ],
+     [
+      "MV Wellwood aground tugs port side.png",
+      "National Oceanic and Atmospheric Administration (NOAA) Florida Keys Na",
+      "Domínio público"
+     ],
+     [
+      "MV Wellwood aground 1984 overhead view 2.png",
+      "National Oceanic and Atmospheric Administration (NOAA) Florida Keys Na",
+      "Domínio público"
+     ]
+    ],
+    "t": {
+     "pt": "O Key Largo National Marine Sanctuary é um santuário marinho nacional na Flórida, nos Estados Unidos. Tem 9.853 km² e está protegido desde 1975, sob gestão da Administração Nacional Oceânica e Atmosférica (NOAA). Na classificação da IUCN, é uma paisagem protegida, onde natureza e uso humano tradicional convivem.",
+     "en": "Key Largo National Marine Sanctuary is a national marine sanctuary in Florida, United States. It covers 9,853 km² and has been protected since 1975. It is managed by NOAA. Under the IUCN system it is a protected landscape, where nature and traditional human use coexist.",
+     "es": "El Key Largo National Marine Sanctuary es un santuario marino nacional en Florida, Estados Unidos. Tiene 9.853 km² y está protegido desde 1975, bajo la gestión de la Administración Nacional Oceánica y Atmosférica (NOAA). En la clasificación de la UICN es un paisaje protegido, donde conviven la naturaleza y el uso humano tradicional.",
+     "fr": "Key Largo National Marine Sanctuary est un sanctuaire marin national situé en Floride, aux États-Unis. Il couvre 9 853 km² et est protégé depuis 1975. Il est géré par la NOAA, l’agence américaine des océans et de l’atmosphère. Classement UICN : paysage protégé, où la nature et les usages humains traditionnels coexistent."
+    },
+    "ta": 1
+   }
+  },
+  "1278568": {
+   "NO": {
+    "pv": [
+     "NO"
+    ],
+    "wp": "en:Gressåmoen_National_Park",
+    "fn": "w",
+    "t": {
+     "pt": {
+      "r": "O Parque Nacional de Gressåmoen é um antigo parque nacional no condado de Trøndelag, na Noruega.",
+      "h": "Antigo parque nacional de 182 km² no município de Snåsa, criado em 1970. Em 2004 foi incorporado ao Parque Nacional de Blåfjella-Skjækerfjella.",
+      "at": [
+       "Blåfjella-Skjækerfjella"
+      ]
+     },
+     "en": {
+      "r": "Gressåmoen National Park is a former national park in Trøndelag, Norway.",
+      "h": "A former 182 km² national park in Snåsa Municipality, created in 1970. In 2004 it was incorporated into Blåfjella–Skjækerfjella National Park.",
+      "at": [
+       "Blåfjella–Skjækerfjella"
+      ]
+     },
+     "es": {
+      "r": "El Parque Nacional de Gressåmoen es un antiguo parque nacional en la provincia de Trøndelag, Noruega.",
+      "h": "Antiguo parque nacional de 182 km² en el municipio de Snåsa, creado en 1970. En 2004 se incorporó al Parque Nacional de Blåfjella-Skjækerfjella.",
+      "at": [
+       "Blåfjella-Skjækerfjella"
+      ]
+     },
+     "fr": {
+      "r": "Le parc national de Gressåmoen est un ancien parc national situé dans le comté du Trøndelag, en Norvège.",
+      "h": "Ancien parc national de 182 km² dans la commune de Snåsa, créé en 1970. En 2004, il a été intégré au parc national de Blåfjella-Skjækerfjella.",
+      "at": [
+       "Blåfjella-Skjækerfjella"
+      ]
+     }
+    }
+   }
+  }
+ },
+ "mudadas": {
+  "1965237": {
+   "pv": [
+    "AU-QLD"
+   ],
+   "km": 132,
+   "cr": "2011-03-25",
+   "iucn": "II",
+   "wp": "en:Naree_Budjong_Djara_National_Park",
+   "fn": "a",
+   "t": {
+    "pt": "O Parque Nacional Naree Budjong Djara fica em Queensland, na Austrália. Tem 132 km² e está protegido desde 2011. Na classificação da IUCN, está na categoria II, a dos parques nacionais: protege ecossistemas inteiros e recebe visitantes.",
+    "en": "Naree Budjong Djara National Park is a national park in Queensland, Australia. It covers 132 km² and has been protected since 2011. Under the IUCN system it is category II, the national park category: it protects whole ecosystems and welcomes visitors.",
+    "es": "El Parque Nacional Naree Budjong Djara está en Queensland, Australia. Tiene 132 km² y está protegido desde 2011. En la clasificación de la UICN está en la categoría II, la de los parques nacionales: protege ecosistemas enteros y recibe visitantes.",
+    "fr": "Naree Budjong Djara National Park est un parc national situé au Queensland, en Australie. Il couvre 132 km² et est protégé depuis 2011. Classement UICN : catégorie II, celle des parcs nationaux, qui protège des écosystèmes entiers et accueille des visiteurs."
+   },
+   "ta": 1
+  },
+  "87172": {
+   "pv": [
+    "NZ-BOP"
+   ],
+   "km": 2127,
+   "cr": "1954",
+   "iucn": "VI",
+   "site": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/east-coast/places/te-urewera/",
+   "wp": "pt:Parque_Nacional_Te_Urewera",
+   "fn": "w",
+   "f": [
+    [
+     "Towards East Cape.jpg",
+     "Bruce Bisset Brucieb",
+     "CC BY 2.5"
+    ],
+    [
+     "New Zealand, Great Walk Lake Waikaremoana (41).JPG",
+     "Michal Klajban",
+     "CC BY-SA 4.0"
+    ],
+    [
+     "Forest trail in Te Urewera National Park 01.jpg",
+     "Krzysztof Golik",
+     "CC BY-SA 4.0"
+    ],
+    [
+     "Up Dam Track looking North2.jpg",
+     "Bruce Bisset Brucieb",
+     "CC BY 2.5"
+    ],
+    [
+     "Onepoto Redoubt on the shore of Lake Waikaremoana, 1874 (27526385843).jpg",
+     "Archives New Zealand from New Zealand",
+     "CC BY-SA 2.0"
+    ]
+   ],
+   "t": {
+    "pt": {
+     "r": "O Parque Nacional Te Urewera fica na região de Bay of Plenty, na Nova Zelândia. Tem 2.127 km² e está protegido desde 1954. Na classificação da IUCN, está na categoria VI, a das áreas de uso sustentável dos recursos naturais.",
+     "h": "Criado em 28 de julho de 1954 nas bacias dos lagos Waikaremoana e Waikareiti e ampliado em 1957, foi o maior dos quatro parques nacionais da Ilha Norte. Em 2014 deixou de ser parque nacional: virou Te Urewera, uma nova entidade legal e área protegida.",
+     "ff": "A floresta úmida mais isolada da região; por esse isolamento, foi uma das últimas áreas tomadas pelos britânicos no século XIX.",
+     "at": [
+      "Lago Waikaremoana e sua Great Walk",
+      "Lago Waikareiti",
+      "Floresta úmida de Te Urewera"
+     ]
+    },
+    "en": {
+     "r": "Te Urewera National Park is a national park in the Bay of Plenty region of New Zealand. It covers 2,127 km² and has been protected since 1954. Under the IUCN system it is category VI, a protected area with sustainable use of natural resources.",
+     "h": "Created on 28 July 1954 around the catchments of lakes Waikaremoana and Waikareiti and enlarged in 1957, it was the largest of the North Island's four national parks. In 2014 it ceased to be a national park and became Te Urewera, a new legal entity and protected area.",
+     "ff": "The region's most isolated rainforest; that isolation made it one of the last areas claimed by the British in the 19th century.",
+     "at": [
+      "Lake Waikaremoana and its Great Walk",
+      "Lake Waikareiti",
+      "Te Urewera rainforest"
+     ]
+    },
+    "es": {
+     "r": "El Parque nacional de Te Urewera está en la región de Bay of Plenty, en Nueva Zelanda. Tiene 2127 km² y está protegido desde 1954. En la clasificación de la UICN está en la categoría VI, la de las áreas de uso sostenible de los recursos naturales.",
+     "h": "Creado el 28 de julio de 1954 en las cuencas de los lagos Waikaremoana y Waikareiti y ampliado en 1957, fue el mayor de los cuatro parques nacionales de la Isla Norte. En 2014 dejó de ser parque nacional: pasó a ser Te Urewera, una nueva entidad legal y área protegida.",
+     "ff": "La selva más aislada de la región; por ese aislamiento fue una de las últimas zonas tomadas por los británicos en el siglo XIX.",
+     "at": [
+      "Lago Waikaremoana y su Great Walk",
+      "Lago Waikareiti",
+      "Selva de Te Urewera"
+     ]
+    },
+    "fr": {
+     "r": "Te Urewera National Park est un parc national situé dans la région de la baie de l’Abondance (Bay of Plenty), en Nouvelle-Zélande. Il couvre 2 127 km² et est protégé depuis 1954. Classement UICN : catégorie VI, aire protégée avec utilisation durable des ressources naturelles.",
+     "h": "Créé le 28 juillet 1954 autour des bassins des lacs Waikaremoana et Waikareiti et agrandi en 1957, c’était le plus grand des quatre parcs nationaux de l’île du Nord. En 2014, il a cessé d’être un parc national pour devenir Te Urewera, une nouvelle entité juridique et aire protégée.",
+     "ff": "La forêt pluviale la plus isolée de la région ; cet isolement en a fait l’une des dernières zones revendiquées par les Britanniques au XIXᵉ siècle.",
+     "at": [
+      "Le lac Waikaremoana et sa Great Walk",
+      "Le lac Waikareiti",
+      "La forêt pluviale de Te Urewera"
+     ]
+    }
+   }
+  },
+  "895855": {
+   "pv": [
+    "DE"
+   ],
+   "wp": "de:Nationalpark_Elbtalaue",
+   "fn": "w",
+   "f": [
+    [
+     "Biosphärenreservat Niedersächsische Elbtalaue Gebietsteil C-80 Elbholz.jpg",
+     "Rudi Nikedew",
+     "CC BY-SA 4.0"
+    ]
+   ],
+   "t": {
+    "pt": "O Parque Nacional de Elbtalaue é um antigo parque nacional na Baixa Saxônia, na Alemanha.",
+    "en": "Elbtalaue National Park is a former national park in Lower Saxony, Germany.",
+    "es": "El Parque Nacional de Elbtalaue es un antiguo parque nacional en Baja Sajonia, Alemania.",
+    "fr": "Le parc national de l’Elbtalaue est un ancien parc national situé en Basse-Saxe, en Allemagne."
+   },
+   "ta": 1
+  },
+  "3084675": {
+   "pv": [
+    "BI"
+   ],
+   "km": 90,
+   "iucn": "II",
+   "wp": "pt:Parque_Nacional_da_Rusizi",
+   "fn": "w",
+   "f": [
+    [
+     "Parc national de la Rusizi.jpg",
+     "Rodnib",
+     "CC BY-SA 4.0"
+    ],
+    [
+     "Nord-Est de la Parc national de la Rusizi.jpg",
+     "Rodnib",
+     "CC BY-SA 4.0"
+    ],
+    [
+     "Arbre de Palm dans le Parc national de la Rusizi.jpg",
+     "Rodnib",
+     "CC BY-SA 4.0"
+    ],
+    [
+     "Des arbres Fiquis(Igikuyo) au Sud de la Parc Rusizi.jpg",
+     "Rodnib",
+     "CC BY-SA 4.0"
+    ],
+    [
+     "Le chemin de l'Ouest du Parc national de la Rusizi.jpg",
+     "Rodnib",
+     "CC BY-SA 4.0"
+    ]
+   ],
+   "t": {
+    "pt": {
+     "r": "O Parque Nacional de Rusizi é um parque nacional no oeste do Burundi, junto ao rio Rusizi, cerca de 15 km ao norte da cidade de Bujumbura. Tem cerca de 90 km². Na classificação da IUCN, está na categoria II, a dos parques nacionais: protege ecossistemas inteiros e recebe visitantes.",
+     "h": "Ocupa a planície e o delta onde o rio Rusizi deságua no lago Tanganica, na fronteira com a República Democrática do Congo. É uma Área Importante para as Aves.",
+     "ff": "Abriga hipopótamos e sitatungas, um antílope de pântano. É conhecido também por Gustave, um enorme crocodilo-do-nilo ao qual se atribui, segundo relatos, a morte de centenas de pessoas.",
+     "at": [
+      "Delta do rio Rusizi",
+      "Hipopótamos",
+      "Aves aquáticas",
+      "Lago Tanganica"
+     ]
+    },
+    "en": {
+     "r": "Rusizi National Park is a national park in western Burundi, by the Rusizi River, about 15 km north of the city of Bujumbura. It covers about 90 km². Under the IUCN system it is category II, the national park category: it protects whole ecosystems and welcomes visitors.",
+     "h": "It takes in the plain and delta where the Rusizi River flows into Lake Tanganyika, on the border with the Democratic Republic of the Congo. It is an Important Bird Area.",
+     "ff": "It is home to hippos and sitatunga, a swamp antelope. It is also known for Gustave, a huge Nile crocodile rumoured to have killed hundreds of people.",
+     "at": [
+      "Rusizi River delta",
+      "Hippos",
+      "Water birds",
+      "Lake Tanganyika"
+     ]
+    },
+    "es": {
+     "r": "El Parque Nacional de Rusizi es un parque nacional en el oeste de Burundi, junto al río Rusizi, unos 15 km al norte de la ciudad de Bujumbura. Tiene unos 90 km². En la clasificación de la UICN está en la categoría II, la de los parques nacionales: protege ecosistemas enteros y recibe visitantes.",
+     "h": "Ocupa la llanura y el delta donde el río Rusizi desemboca en el lago Tanganica, en la frontera con la República Democrática del Congo. Es un Área Importante para las Aves.",
+     "ff": "Alberga hipopótamos y sitatungas, un antílope de pantano. También es conocido por Gustave, un enorme cocodrilo del Nilo al que se atribuye, según relatos, la muerte de cientos de personas.",
+     "at": [
+      "Delta del río Rusizi",
+      "Hipopótamos",
+      "Aves acuáticas",
+      "Lago Tanganica"
+     ]
+    },
+    "fr": {
+     "r": "Le parc national de la Rusizi est un parc national situé dans l’ouest du Burundi, au bord de la Rusizi, à environ 15 km au nord de Bujumbura. Il couvre environ 90 km². Classement UICN : catégorie II, celle des parcs nationaux, qui protège des écosystèmes entiers et accueille des visiteurs.",
+     "h": "Il occupe la plaine et le delta où la Rusizi se jette dans le lac Tanganyika, à la frontière de la république démocratique du Congo. C’est une zone importante pour la conservation des oiseaux.",
+     "ff": "Il abrite hippopotames et sitatungas, une antilope des marais. Il est aussi connu pour Gustave, un énorme crocodile du Nil à qui l’on attribue la mort de centaines de personnes.",
+     "at": [
+      "Delta de la Rusizi",
+      "Hippopotames",
+      "Oiseaux d’eau",
+      "Lac Tanganyika"
+     ]
+    }
+   }
+  },
+  "21935816": {
+   "pv": [
+    "AU-SA"
+   ],
+   "km": 6.0,
+   "cr": "1972",
+   "iucn": "III",
+   "fn": "a",
+   "t": {
+    "pt": "O Parque Nacional Sleaford Mere fica na Austrália Meridional, na Austrália. Tem 6 km² e está protegido desde 1972, sob gestão do governo estadual. Na classificação da IUCN, é um monumento natural: protege uma feição específica, como uma cachoeira, uma caverna ou uma formação rochosa.",
+    "en": "Sleaford Mere National Park is a national park in South Australia, Australia. It covers 6 km² and has been protected since 1972. It is managed by the state government. Under the IUCN system it is a natural monument: it protects a specific feature such as a waterfall, a cave or a rock formation.",
+    "es": "El Parque Nacional Sleaford Mere está en Australia Meridional, Australia. Tiene 6 km² y está protegido desde 1972, bajo la gestión del gobierno estatal. En la clasificación de la UICN es un monumento natural: protege un rasgo específico, como una cascada, una cueva o una formación rocosa.",
+    "fr": "Sleaford Mere National Park est un parc national situé en Australie-Méridionale, en Australie. Il couvre 6 km² et est protégé depuis 1972. Il est géré par le gouvernement de l’État. Classement UICN : monument naturel, qui protège un élément précis, comme une cascade, une grotte ou une formation rocheuse."
+   },
+   "ta": 1
+  }
+ }
+}
