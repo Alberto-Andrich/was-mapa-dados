@@ -37,3 +37,4 @@ Como desfazer um lote: git revert <commit do lote> (só altera linha-do-tempo-de
 - Lote 31 (2026-12-11): n725 x-pa-amyr-klink-0-0 n74 n527 n573 n771 n46 n55 n255 n719 n740 n442 n732 n643 x-pa-amyr-klink-0-1 n766 x-ousland-1990 x-kotik x-kotik-georgia n89 
 - Lote 32 (2026-12-11): n229 n391 n529 n773 x-ousland-1994 x-pandiani-1994 n778 n103 n163 n268 x-ousland-1997 n261 n373 n513 n609 n161 x-pandiani-austral n741 n617 n734 
 - Lote 33 (2026-12-11): x-ousland-2001 n165 n292 x-pandiani-drake n63 n324 n49 n347 x-pandiani-boreal n737 n125 n738 x-pandiani-pacifico n37 n623 n544 n547 n756 n761 n171 
+- Lote 34 (2026-12-11): x-belov-2014 x-pandiani-atlantico n742 n495 n539 n579 n637 n679 n759 r31 n375 n418 r28 r21 r20 n665 n5 r37 n746 r34 
