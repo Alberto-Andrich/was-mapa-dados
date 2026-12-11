@@ -69,3 +69,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: 7 com artigo curto
 - Restam 951 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 9"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 10 — 11/12/2026
+- Destaques: Polar Bear (o maior parque de Ontário), Miguasha e Rochedo Percé (Quebec), Hopewell Rocks, Blomidon, Marakele (África do Sul), New Forest (Inglaterra), Mar de Bambu de Sichuan, Nämdöskärgården (Suécia, 2025), Fort Carlton, Kugluk/Bloody Falls, Clearwater River e 17 áreas selvagens da Nova Escócia
+- Fora por falta de fonte: 15 com artigo curto ou link errado (Chena River aponta para Fairbanks)
+- Restam 896 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 10"; uma ficha só: antes/<ARQ>_<QID>.json.
