@@ -129,3 +129,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: San Juan Wilderness (dados a conferir), Mount Wrightson (sem página)
 - Restam 574 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 19"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 20 — 11/12/2026
+- Destaques: Fonte: Australian Marine Parks (governo australiano)
+- Fora por falta de fonte: Coral Sea (página sem visão geral)
+- Restam 550 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 20"; uma ficha só: antes/<ARQ>_<QID>.json.
