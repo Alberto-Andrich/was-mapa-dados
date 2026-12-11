@@ -141,3 +141,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: Point Farms e Queen Elizabeth The Queen Mother (páginas sem texto)
 - Restam 503 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 21"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 22 — 11/12/2026
+- Destaques: Fonte: BC Parks (dados oficiais)
+- Fora por falta de fonte: Nenhuma
+- Restam 481 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 22"; uma ficha só: antes/<ARQ>_<QID>.json.
