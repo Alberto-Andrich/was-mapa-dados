@@ -93,3 +93,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: Keverstone (artigo curto)
 - Restam 781 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 13"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 14 — 11/12/2026
+- Destaques: Dirk Hartog Island (baía Shark), Raine Island, Point Nepean, Kinrara (vulcão), Malabar Headland, Cultus Lake, Dune Za Keyih; áreas selvagens de Joshua Tree, Saguaro, Lassen, Great Sand Dunes, Petrified Forest, Lava Beds; áreas marinhas canadenses (Sarvarjuaq 2026, Endeavour, Bowie Seamount, Laurentian Channel)
+- Fora por falta de fonte: Remer, Sand Dunes, Smoky Hills, Sturgeon River, White Earth (artigos curtos). Lake Pedder, Murray Upper e Tweedsmuir parecem extintos ou duplicados (a conferir)
+- Restam 739 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 14"; uma ficha só: antes/<ARQ>_<QID>.json.
