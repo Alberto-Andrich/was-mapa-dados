@@ -19,3 +19,12 @@ Ordem: categoria IUCN II, com artigo na Wikipédia, com foto, maiores primeiro (
 ## Como desfazer
 - Tudo: git revert do commit "Fichas completas: lote 1".
 - Uma ficha só: trocar a chave em v1/fichas/<ARQ>.json pelo conteúdo de antes/<ARQ>_<QID>.json.
+
+## Lote 2 — 11/12/2026 (48 fichas)
+- Mesmo método do lote 1 (lote2/a.py … h.py, lote2/aplicar.py; versões anteriores em antes/).
+- Destaques: Sleeping Giant, Hautes-Gorges-de-la-Rivière-Malbaie, Bon Echo, Monts-Valin, Mont-Mégantic, Mont-Orford, Massasauga, Neys, Christmas Island, Spruce Woods, Mount Carleton, Hossa (Finlândia), Qikiqtaruk (ilha Herschel), Serra Dourada (GO).
+- Ficaram de fora por falta de fonte (artigo de uma ou duas linhas): Little Abitibi, Precipice, Top of the World, Sandbar Lake, Watagans, Whicher. Voltam numa rodada com outras fontes.
+- Restam 1.246 fichas de uma linha.
+
+### Como desfazer
+git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arquivo antes/<ARQ>_<QID>.json.
