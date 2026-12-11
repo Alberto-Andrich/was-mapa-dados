@@ -57,3 +57,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: 29 com artigo curto demais (em sem_fonte.txt)
 - Restam 1029 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 7"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 8 — 11/12/2026
+- Destaques: Quetico, Killarney, Wabakimi, Woodland Caribou (Patrimônio Mundial), Lady Evelyn-Smoothwater, Athabasca Sand Dunes, Tobeatic; áreas selvagens de Wrangell-St. Elias, Gates of the Arctic, Katmai, Glacier Bay, Olympic, Zion, Hawaii Volcanoes, Badlands, Craters of the Moon
+- Fora por falta de fonte: 34 com artigo curto; Wallaga Lake NP (AU-NSW) foi extinto em 2001 e incorporado ao Gulaga NP (a conferir)
+- Restam 994 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 8"; uma ficha só: antes/<ARQ>_<QID>.json.
