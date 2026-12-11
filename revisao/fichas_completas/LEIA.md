@@ -1,0 +1,21 @@
+# Fichas de uma linha → fichas completas, em lotes
+
+Pedido do Alberto (10/12/2026, 23h18): fazer as 1.366 fichas de uma linha ("ta":1), em lotes de ~50 por prioridade, ele confere o 1º lote antes de seguir.
+
+## Prioridade
+Ordem: categoria IUCN II, com artigo na Wikipédia, com foto, maiores primeiro (lista em /home/claude/fichas_ordem.json no momento do lote 1).
+
+## Lote 1 — 10/12/2026 (47 fichas)
+- Fonte: artigos da Wikipédia (en/pt/ru) lidos pelo navegador em 10/12, mais conhecimento geral conferível (ex.: Tidal River, Cathedral Gorge, Tow Hill).
+- Formato igual às fichas completas: t.{pt,en,es,fr}.{r,h,ff?,at}; sai "ta":1, e o rodapé passa a "Texto da WAS a partir da Wikipédia e de fontes oficiais".
+- Os números da ficha (km², criação, IUCN) não foram mexidos. Quando a data da Wikipédia diverge da ficha, o texto não cita o ano.
+- Francês: sem ; : ! ? « », números ≥ 1 000 com espaço fino (NBSP), feito pelo aplicar.py.
+- Arquivos: lote1/a.py … i.py (textos), lote1/aplicar.py (confere e aplica), antes/<ARQ>_<QID>.json (ficha como era).
+- Ficaram de fora deste lote:
+  - AU-SA 19873936 Great Australian Bight Whale Sanctuary: a área foi extinta em 2016 (e a ficha tem os mesmos 1.246 km² do Saguenay, provável erro).
+  - AU-NSW 6679396 Lord Howe Island Marine Park (Commonwealth waters): substituído em 2012 pela Lord Howe Commonwealth Marine Reserve.
+  - AU-WA 36851999 Wandoo e AU-QLD 198185 Moorrinya: artigo da Wikipédia de uma linha, precisam de outra fonte.
+
+## Como desfazer
+- Tudo: git revert do commit "Fichas completas: lote 1".
+- Uma ficha só: trocar a chave em v1/fichas/<ARQ>.json pelo conteúdo de antes/<ARQ>_<QID>.json.
