@@ -83,3 +83,10 @@ Como desfazer um lote: git revert <commit do lote> (só altera linha-do-tempo-de
 - x-pandiani-pacifico: resumo e 1º parágrafo do texto longo reescritos com Beto Pandiani e Igor Bely como iguais.
 - Hall/Polaris (arsênico): mantido. Número 13: usado normalmente fora dos certificados.
 - Como desfazer: `git revert` deste commit.
+
+## Decisões do Alberto (2026-12-11, 3ª rodada)
+- Suavizados sem retirar a informação: n376 (Harrer, filiação nazista e arrependimento), n252 (Peary, inuítes e meteoritos), n81 (Sheldon e Leopoldo II), x-canning (guias aborígenes).
+- Rasmussen: nome e apelido na primeira menção ("Qaavigarsuaq, chamado Miteq") em x-freuchen-thule5 e no resumo de x-pa-knud-rasmussen-0-0.
+- Ibn Battuta: duração uniformizada em "quase 30 anos" (n330 resumo/título; x-ibnbattuta resumo e texto longo). O texto de n330 mantém o fato da volta ao Marrocos em 1349.
+- n572 (Meriwether Lewis): debate sobre a morte mantido.
+- Como desfazer: `git revert` deste commit.
