@@ -81,3 +81,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: 12; QwaQwa, Karimpuzha e San Juan ficaram para conferir os dados
 - Restam 866 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 11"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 12 — 11/12/2026
+- Destaques: primeiro lote com fonte na Wikipédia em alemão: Lizard Island, Dinden (Trópicos Úmidos), Batemans Marine Park, Barrow Island, Jack River, Hunter Wetlands, Gaagal Wanggaan, Bridal Veil Falls (Oregon) e parques pequenos de Queensland e Nova Gales do Sul
+- Fora por falta de fonte: Cataract, Columbey, Scone Mountain, Wietalaba (artigo curto também em alemão)
+- Restam 830 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 12"; uma ficha só: antes/<ARQ>_<QID>.json.
