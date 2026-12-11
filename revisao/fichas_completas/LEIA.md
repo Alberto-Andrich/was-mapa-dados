@@ -63,3 +63,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: 34 com artigo curto; Wallaga Lake NP (AU-NSW) foi extinto em 2001 e incorporado ao Gulaga NP (a conferir)
 - Restam 994 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 8"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 9 — 11/12/2026
+- Destaques: Nitmiluk, Litchfield, Watarrka (Kings Canyon), West MacDonnell, Finke Gorge (Palm Valley), Judbarra, Keep River, Elsey; Fathom Five, Lago Superior (maior área protegida de água doce do mundo), Petroglyphs; áreas selvagens de Mesa Verde, Point Reyes, Apostle Islands, Pictured Rocks, Theodore Roosevelt, Kobuk Valley, Okefenokee
+- Fora por falta de fonte: 7 com artigo curto
+- Restam 951 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 9"; uma ficha só: antes/<ARQ>_<QID>.json.
