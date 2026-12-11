@@ -32,3 +32,4 @@ Como desfazer um lote: git revert <commit do lote> (só altera linha-do-tempo-de
 - Lote 26 (2026-12-11): x-pa-richard-byrd-0-2 n458 x-shipton-1935 x-pa-amelia-earhart-0-1 x-pa-antoine-de-saint-exupery-0-5 x-pa-ella-maillart-0-0 n20 n369 x-pa-ella-maillart-0-1 x-pa-ella-maillart-0-2 n482 n351 n515 x-pa-villas-boas-brothers-0-0 x-pa-wilfred-thesiger-0-0 x-kontiki x-pa-thor-heyerdahl-0-0 x-pa-wilfred-thesiger-0-1 n237 n441 
 - Lote 27 (2026-12-11): x-pa-villas-boas-brothers-0-1 n753 x-shipton-1951 n246 x-pa-auguste-piccard-0-2 x-pa-hillary-and-tenzing-0-0 n277 n371 n428 n589 n749 n291 n747 n750 n379 x-fuchs x-fuchs-hillary n322 n559 n619 
 - Lote 28 (2026-12-11): n7 n61 n758 n434 n3 n564 x-pa-jane-goodall-0-0 n45 n748 n393 n621 n205 n671 n87 n701 n243 n337 n244 n155 n702 
+- Lote 29 (2026-12-11): n67 n151 n181 n307 n709 n728 n587 n193 n397 n406 n651 x-pa-thor-heyerdahl-0-1 n207 n776 n703 n71 n425 n641 n123 n221 
