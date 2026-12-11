@@ -76,3 +76,4 @@ Como desfazer um lote: git revert <commit do lote> (só altera linha-do-tempo-de
 ## Correção de grafia (2026-12-11)
 - Crédito de foto "Igor Belly" → "Igor Bely" (1 ocorrência, detalhes.json), grafia confirmada pelo Alberto.
 - Como desfazer: `git revert` deste commit.
+- Mesma correção "Igor Belly" → "Igor Bely" nos scripts em uso v1/mini/mini-mapa-v66.js (1 trecho, PT/EN/ES) e v1/home/wasreportagenshome-1.1.7.js (3 trechos). Versões antigas (v55, v65) não foram mexidas. Como desfazer: `git revert` deste commit.
