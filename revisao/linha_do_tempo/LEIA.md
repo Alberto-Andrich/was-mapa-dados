@@ -97,3 +97,8 @@ Como desfazer um lote: git revert <commit do lote> (só altera linha-do-tempo-de
 - n454 (Hargreaves): frase breve sobre o filho Tom Ballard (Nanga Parbat, 2019).
 - Sacagawea: mantidas as duas versões da morte.
 - Como desfazer: `git revert` deste commit.
+
+## Conferência na web dos dados escritos de memória (2026-12-11)
+- Cerca de 70 itens conferidos (lista em linha/verifica.txt). Corrigidos nas 4 línguas:
+  n569 Fontenoy (chegada em 9/out/2003 a La Coruña, 117 dias, não "fim de setembro"); n742 (corpo de Kowalski achado por expedição de Jacek Berbeka, irmão de Maciej, não "familiares"); x-pa-ernest-shackleton-0-4 (proa original do Yelcho em Punta Arenas; em Puerto Williams há réplica); n179 (o Santa Cruz exposto no Museu de Marinha é o original, não réplica); n16 (Ibi Gamin: ~6.780 m); n682 (placa achada perto de Pierre); x-ousland-1994 (retirada a frase sobre tentativa anterior, não confirmada).
+- Como desfazer: `git revert` deste commit.
