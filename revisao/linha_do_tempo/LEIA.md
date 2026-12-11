@@ -17,3 +17,4 @@ Como desfazer um lote: git revert <commit do lote> (só altera linha-do-tempo-de
 - Lote 11 (2026-12-11): x-pa-juan-vazquez-de-coronado-0-2 n656 x-frobisher-1576 n387 n698 x-frobisher-1578 x-pa-costa-rica-0-3 n417 n542 n509 x-pa-willem-barentsz-0-0 x-pa-willem-barentsz-0-1 n323 n338 x-pa-willem-barentsz-0-2 x-nakasendo n112 x-hudson-1607 x-hudson-1608 x-hudson-1609 
 - Lote 12 (2026-12-11): n483 n512 n514 x-hudson-1610 n431 n56 x-pa-pedro-teixeira-0-0 n765 n660 n699 n739 n757 x-pa-abel-tasman-0-1 n119 x-estradareal n198 n170 n190 x-rota-cha-siberia n1 
 - Lote 13 (2026-12-11): n394 x-caminho-tropas x-pa-joseph-banks-0-2 n339 n370 n480 n752 n218 n238 n471 n640 x-pa-joseph-banks-0-3 n32 n498 n388 n721 n34 n664 n144 n580 
+- Lote 14 (2026-12-11): n654 n12 n443 n332 n484 x-pa-george-vancouver-0-1 x-pa-george-vancouver-0-2 n311 n608 n754 n760 x-pa-alexander-von-humboldt-0-2 n672 x-lc-ida n269 n775 n164 x-lc-lewis x-lc-clark x-lc-volta 
