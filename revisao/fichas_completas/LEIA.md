@@ -99,3 +99,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: Remer, Sand Dunes, Smoky Hills, Sturgeon River, White Earth (artigos curtos). Lake Pedder, Murray Upper e Tweedsmuir parecem extintos ou duplicados (a conferir)
 - Restam 739 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 14"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 15 — 11/12/2026
+- Destaques: primeiro lote com fonte nos sites oficiais (Ontario Parks, BC Parks, BLM): Missinaibi (pinturas rupestres), Slate Islands (caribus e cratera de impacto), Cathedral (BC), Spanish River, Ruby Lake, Manitou Islands, Pinto Mountains
+- Fora por falta de fonte: sites sem texto útil (Alberta Parks com páginas quebradas, Ilhas Cook); Kalyarr a conferir
+- Restam 689 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 15"; uma ficha só: antes/<ARQ>_<QID>.json.
