@@ -135,3 +135,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: Coral Sea (página sem visão geral)
 - Restam 550 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 20"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 21 — 11/12/2026
+- Destaques: Fonte: Ontario Parks (páginas oficiais)
+- Fora por falta de fonte: Point Farms e Queen Elizabeth The Queen Mother (páginas sem texto)
+- Restam 503 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 21"; uma ficha só: antes/<ARQ>_<QID>.json.
