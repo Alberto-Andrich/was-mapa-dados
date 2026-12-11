@@ -66,3 +66,9 @@ Como desfazer um lote: git revert <commit do lote> (só altera linha-do-tempo-de
 - Lote 56 (2026-12-11): n541 n549 n585 n688 n141 n494 n36 n102 n121 n578 n673 n557 n693 n31 n167 n304 n312 n528 n694 n172 
 - Lote 57 (2026-12-11): n677 n689 n175 n426 n462 n259 n310 n486 n454 n531 n173 n355 n625 n629 n635 n217 n450 
 - Lote 58 (2026-12-11): n551 n697 n124 n476 n499 n19 n247 n497 n21 n288 n653 n517 n478 n47 n591 n655 n553 
+
+## Correção dos resumos curtos (2026-12-11)
+- Resumos curtos (campo x; título t dos fatos n quando é o resumo cortado; FR em linha-do-tempo-fr.json) corrigidos conforme as dúvidas anotadas nos lotes:
+  r46 Apollo 11 (foto da Terra inteira não é dela), r43 Tratado da Antártida (mineração só em 1991 → "testes nucleares"), x-pa-george-vancouver-0-3 (chegada "no fim de 1795"), r59 Deepwater ("acidental"), n358 Vespúcio ("segundo suas cartas"), n321 Cartier (golfo, não rio), n546 Cabrilho (costa da Califórnia americana), n417 Drake (local debatido, baía de Drake), n394 Chirikov (botes desaparecidos), n752 Vênus (Banks em Moorea), n664 Maui ("avistar"), x-schomburgk-essequibo/-berbice (títulos e resumos separados), x-hall-1864 e x-muir-1868 (texto duplicado), n354 Dunhuang (sacerdote taoista), n246 (primeiro pouso americano), n268 Hargreaves ("sem contestação"), n230 Suez (engenheiros franceses, trabalhadores egípcios), n101 Mikkelsen (ilha perto da costa), n263 Los Glaciares (oficializado em 1945), n603 Markham (primeira mulher), n497 Fossett (Califórnia), n655 Sadpara (seis montanhas de 8 mil m).
+- As chaves FR antigas ficaram no arquivo (não atrapalham). Script: linha/curtos/corrigir_curtos.py.
+- Como desfazer: `git revert` deste commit.
