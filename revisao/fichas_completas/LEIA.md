@@ -51,3 +51,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: 36 com artigo curto demais (lista em sem_fonte.txt na área de trabalho; vão para o grupo sem artigo)
 - Restam 1060 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 6"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 7 — 11/12/2026
+- Destaques: God's Pocket (mergulho), Bocock Peak (cavernas), Tidewater (ilhas do rio Moose), Leaghur, Reef Hills (corrida do ouro), Chance Cove (povoado abandonado e naufrágios), Makwa Lake, Cowichan River
+- Fora por falta de fonte: 29 com artigo curto demais (em sem_fonte.txt)
+- Restam 1029 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 7"; uma ficha só: antes/<ARQ>_<QID>.json.
