@@ -90,3 +90,10 @@ Como desfazer um lote: git revert <commit do lote> (só altera linha-do-tempo-de
 - Ibn Battuta: duração uniformizada em "quase 30 anos" (n330 resumo/título; x-ibnbattuta resumo e texto longo). O texto de n330 mantém o fato da volta ao Marrocos em 1349.
 - n572 (Meriwether Lewis): debate sobre a morte mantido.
 - Como desfazer: `git revert` deste commit.
+
+## Decisões do Alberto (2026-12-11, 4ª rodada)
+- Regra geral: informação sensível é mantida, com tom suavizado. Revisados: n328 (Marion du Fresne, represálias), n88 (morte de Cook), n354 (Stein e Pelliot), n414 (peças de Machu Picchu em Yale). Os demais trechos da lista (Cortés, Juan de la Cosa, Brumadinho, Texas, Plitvice, Torres del Paine, Ferraz, Shishapangma) já estavam em tom sóbrio e ficaram como estavam.
+- r12 (Mianmar): "cerca de 3.700 mortos, segundo os números oficiais".
+- n454 (Hargreaves): frase breve sobre o filho Tom Ballard (Nanga Parbat, 2019).
+- Sacagawea: mantidas as duas versões da morte.
+- Como desfazer: `git revert` deste commit.
