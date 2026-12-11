@@ -45,3 +45,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: Harry Lake Aspen, Niskonlith, J.T. Cheeseman, Ottawa River, Silver Lake (BC), Drumbeg, Squitty Bay, Buccaneer Bay, Triunia, Yungaburra, Pidna, Vadvetjåkka, Gwillim, West Arm, Mount Blanchet, Carp Lake, Giralia. Sir Charles Hardy Group deixou de ser parque em 2016 (a conferir)
 - Restam 1103 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 5"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 6 — 11/12/2026
+- Destaques: Lake of the Woods (pinturas rupestres e pelicanos), La Verendrye (rota dos voyageurs), Obabika (floresta antiga), Holey Plains (1 em cada 5 plantas do Victoria), Barachois Pond, Herberton Range, Yamarrinh Wachangan (tartaruga-de-pente), Wakami Lake
+- Fora por falta de fonte: 36 com artigo curto demais (lista em sem_fonte.txt na área de trabalho; vão para o grupo sem artigo)
+- Restam 1060 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 6"; uma ficha só: antes/<ARQ>_<QID>.json.
