@@ -111,3 +111,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: Nenhuma
 - Restam 644 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 16"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 17 — 11/12/2026
+- Destaques: Fontes: sites oficiais (BLM, TravelOK, WA Parks, NY Parks)
+- Fora por falta de fonte: Nenhuma
+- Restam 640 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 17"; uma ficha só: antes/<ARQ>_<QID>.json.
