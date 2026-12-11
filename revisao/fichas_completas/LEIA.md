@@ -34,3 +34,8 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: Narrien Range, Plaisance, Maria, Roche Lake, Pioneer Peaks.
 - Restam 1.197 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 3"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 4 — 11/12/2026 (51 fichas)
+- Mesmo método (lote4/a.py, b.py, c.py). Destaques: Presqu'ile, Kakabeka Falls, Cavernas de Naracoorte, Bungonia, Murphys Point, Kettle Lakes, Mont-Saint-Bruno, Îles-de-Boucherville, La Manche, Ruckle, Short Hills, Mono Cliffs, Forks of the Credit, Millstream Falls, Sandbanks (Terra Nova).
+- Fora por falta de fonte: Northumberland Islands, Tarong, Smith Islands, South Texada Island, Mount Hypipamee, Big Bar Lake.
+- Como desfazer: git revert do commit "Fichas completas: lote 4"; uma ficha só: antes/<ARQ>_<QID>.json.
