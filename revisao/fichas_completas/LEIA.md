@@ -171,3 +171,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: Lalang-garram duplicatas
 - Restam 365 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 26"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 27 — 11/12/2026
+- Destaques: Fonte: Marine Parks SA (governo da Austrália Meridional)
+- Fora por falta de fonte: Southern Spencer Gulf, Neptune Islands e Sir Joseph Banks sem texto
+- Restam 357 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 27"; uma ficha só: antes/<ARQ>_<QID>.json.
