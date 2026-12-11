@@ -105,3 +105,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: sites sem texto útil (Alberta Parks com páginas quebradas, Ilhas Cook); Kalyarr a conferir
 - Restam 689 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 15"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 16 — 11/12/2026
+- Destaques: Fontes: sites oficiais (NSW, QLD, NT, BC Parks, Ontario Parks, NL, NWT, DFO, Alaska)
+- Fora por falta de fonte: Nenhuma
+- Restam 644 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 16"; uma ficha só: antes/<ARQ>_<QID>.json.
