@@ -39,3 +39,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Mesmo método (lote4/a.py, b.py, c.py). Destaques: Presqu'ile, Kakabeka Falls, Cavernas de Naracoorte, Bungonia, Murphys Point, Kettle Lakes, Mont-Saint-Bruno, Îles-de-Boucherville, La Manche, Ruckle, Short Hills, Mono Cliffs, Forks of the Credit, Millstream Falls, Sandbanks (Terra Nova).
 - Fora por falta de fonte: Northumberland Islands, Tarong, Smith Islands, South Texada Island, Mount Hypipamee, Big Bar Lake.
 - Como desfazer: git revert do commit "Fichas completas: lote 4"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 5 — 11/12/2026
+- Destaques: Long Point, Sibbald Point, Presqu'ile vizinhos, Darlington, Rock Point (fósseis do Devoniano), Mapleton Falls, Washington-on-the-Brazos (Texas), Pench e Sultanpur (Índia), Serra da Cutia (RO), Atikaki, Chitek Lake, Bellhouse, Lake on the Mountain
+- Fora por falta de fonte: Harry Lake Aspen, Niskonlith, J.T. Cheeseman, Ottawa River, Silver Lake (BC), Drumbeg, Squitty Bay, Buccaneer Bay, Triunia, Yungaburra, Pidna, Vadvetjåkka, Gwillim, West Arm, Mount Blanchet, Carp Lake, Giralia. Sir Charles Hardy Group deixou de ser parque em 2016 (a conferir)
+- Restam 1103 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 5"; uma ficha só: antes/<ARQ>_<QID>.json.
