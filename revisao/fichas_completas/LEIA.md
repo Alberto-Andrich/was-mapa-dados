@@ -87,3 +87,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: Cataract, Columbey, Scone Mountain, Wietalaba (artigo curto também em alemão)
 - Restam 830 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 12"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 13 — 11/12/2026
+- Destaques: Ningaloo (recife Patrimônio Mundial), Yosemite (área selvagem), Nibiischii (Quebec, 11.000 km², lago Mistassini), Rowley Shoals e Mermaid Reef, Pulu Keeling (ilhas Cocos), Teerk Roo Ra (antigo leprosário), Mount Windsor e outros parques dos Trópicos Úmidos, Fort Stevens (Oregon)
+- Fora por falta de fonte: Keverstone (artigo curto)
+- Restam 781 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 13"; uma ficha só: antes/<ARQ>_<QID>.json.
