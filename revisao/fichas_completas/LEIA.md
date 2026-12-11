@@ -75,3 +75,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: 15 com artigo curto ou link errado (Chena River aponta para Fairbanks)
 - Restam 896 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 10"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 11 — 11/12/2026
+- Destaques: Tuvaijuittuq (maior área protegida do Canadá), The Gully, Tarium Niryutait (belugas), Anguniaqvia niqiqyuam, Grass River, Coal River Springs, Cody Caves, Dulcie Range, Barranyi; áreas marinhas da Noruega e da Inglaterra
+- Fora por falta de fonte: 12; QwaQwa, Karimpuzha e San Juan ficaram para conferir os dados
+- Restam 866 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 11"; uma ficha só: antes/<ARQ>_<QID>.json.
