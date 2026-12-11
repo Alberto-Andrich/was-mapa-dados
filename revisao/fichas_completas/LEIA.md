@@ -147,3 +147,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: Nenhuma
 - Restam 481 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 22"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 23 — 11/12/2026
+- Destaques: Fonte: BC Parks (dados oficiais)
+- Fora por falta de fonte: Klin-se-za e Nadina Mountain (sem texto), Nanika-Kidprice e Von Donop (sem página), Tweedsmuir (dividido), Bowen Island
+- Restam 421 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 23"; uma ficha só: antes/<ARQ>_<QID>.json.
