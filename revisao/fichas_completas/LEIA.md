@@ -159,3 +159,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: Parques sem texto oficial; duplicatas anotadas
 - Restam 399 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 24"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 25 — 11/12/2026
+- Destaques: Fonte: JNCC (áreas marinhas offshore do Reino Unido)
+- Fora por falta de fonte: Zonas costeiras sem página JNCC e 5 com texto mínimo
+- Restam 376 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 25"; uma ficha só: antes/<ARQ>_<QID>.json.
