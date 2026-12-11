@@ -3,16 +3,16 @@
 Pedido do Alberto: um convite, em todas as páginas de conteúdo, para o visitante mandar correções.
 
 ## Como funciona
-- Script `v1/melhorar/melhorar-1.0.0.js`, servido pelo Worker.
+- Script `v1/melhorar/melhorar-1.0.1.js (1.0.0 guardado)`, servido pelo Worker.
 - Aparece no fim das páginas de conteúdo (perfis, expedições, destinos, reportagens, guias, filmes etc.), logo antes de "Gostou? Compartilhe". Não aparece na página inicial, no Mapa da aventura em tela cheia, no Monte seu roteiro, na busca, nas páginas de contato e nas de membros.
 - O botão "Enviar uma correção" abre, por cima da página, o formulário da página Reporte um erro (/contato/reportar-erro), mostrando só o formulário. O endereço da página vem preenchido. Se a pessoa tiver selecionado um trecho do texto antes de clicar, o trecho vem escrito na mensagem.
 - O envio é o do próprio formulário do Webflow ("Contato do Site"): mesmo e-mail de destino (o configurado no Webflow para os formulários) e mesma proteção reCAPTCHA. Nada novo foi criado no Webflow para receber.
 - 4 idiomas (o formulário abre na versão do idioma da página).
 
 ## Onde foi ligado
-O site já usava os 15 scripts permitidos pelo Webflow. Por isso foi criado o script registrado `wasrolagemmelhorar` 1.0.0, que tem exatamente o conteúdo do `wasrolagemiphone` 1.0.0 (ajuste de rolagem no iPhone) e, abaixo dele, o carregador do melhorar-1.0.0.js. Ele entrou no lugar do `wasrolagemiphone` nos scripts do site (cabeçalho).
+O site já usava os 15 scripts permitidos pelo Webflow. Por isso foi criado o script registrado `wasrolagemmelhorar` 1.0.0, que tem exatamente o conteúdo do `wasrolagemiphone` 1.0.0 (ajuste de rolagem no iPhone) e, abaixo dele, o carregador do melhorar-1.0.1.js (1.0.0 guardado). Ele entrou no lugar do `wasrolagemiphone` nos scripts do site (cabeçalho).
 
 ## Como desfazer
 1. Webflow › Site settings › Custom code (scripts aplicados): tirar `wasrolagemmelhorar` e aplicar de novo `wasrolagemiphone` 1.0.0 no cabeçalho.
 2. Publicar.
-Alternativa rápida, sem mexer no Webflow: apagar `v1/melhorar/melhorar-1.0.0.js` deste repositório (o carregador não acha o arquivo e nada aparece).
+Alternativa rápida, sem mexer no Webflow: apagar `v1/melhorar/melhorar-1.0.1.js (1.0.0 guardado)` deste repositório (o carregador não acha o arquivo e nada aparece).
