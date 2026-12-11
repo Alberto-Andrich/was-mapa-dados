@@ -177,3 +177,9 @@ git revert do commit "Fichas completas: lote 2"; ou, para uma ficha só, o arqui
 - Fora por falta de fonte: Southern Spencer Gulf, Neptune Islands e Sir Joseph Banks sem texto
 - Restam 357 fichas de uma linha.
 - Como desfazer: git revert do commit "Fichas completas: lote 27"; uma ficha só: antes/<ARQ>_<QID>.json.
+
+## Lote 28 — 11/12/2026
+- Destaques: Fonte: Nova Scotia Protected Areas (governo da Nova Escócia)
+- Fora por falta de fonte: 5 áreas sem página
+- Restam 341 fichas de uma linha.
+- Como desfazer: git revert do commit "Fichas completas: lote 28"; uma ficha só: antes/<ARQ>_<QID>.json.
