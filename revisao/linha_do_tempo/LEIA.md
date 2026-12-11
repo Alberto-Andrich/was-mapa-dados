@@ -62,3 +62,4 @@ Como desfazer um lote: git revert <commit do lote> (só altera linha-do-tempo-de
 - Idade da emigração ao Texas: 22 → 21 anos, nas 4 línguas, conforme a página do espelho.
 - Como desfazer: `git revert` deste commit.
 - Lote 54 (2026-12-11): n266 n349 n438 n150 n411 n715 n137 n147 n187 n440 n630 n681 n57 n280 n489 n81 n523 n594 n687 n86 
+- Lote 55 (2026-12-11): n131 n420 n631 n466 n535 n667 n365 n62 n69 n133 n427 n524 n169 n232 n59 n166 n25 n293 n294 n233 
