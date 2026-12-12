@@ -28,3 +28,8 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Tire a tag `<script>` do Globo do Tempo da página do mapa no Webflow.
 - O código do mapa não foi alterado.
 - O backup anterior está no ramo `backup/pre-globo-tempo-2026-12-12` e no zip em `_BACKUPS CLAUDE AI` no Mac.
+
+## 2026-12-12 — Linha do tempo 1.8.5
+- Novo arquivo `v1/linha-do-tempo/linha-do-tempo-1.8.5.js` (o 1.8.4 não foi alterado).
+- Única mudança: nas fichas dos 376 fatos que têm rota ou ponto no mapa, um link "Ver no Globo do Tempo" (PT/EN/ES/FR) que abre `/mundo-was/mapa-da-aventura?modo=tempo&fato=<id>`.
+- Como desfazer: no Webflow, voltar a tag `<script>` da Linha do tempo para `linha-do-tempo-1.8.4.js`.
