@@ -277,3 +277,134 @@ Todos verificados na web em 12/12/2026. A fonte fica no campo `src` do item em `
 - **Mesmo evento repetido** (um item radar mais um ponto n): r42/n300 Everest 1953, r56/n261 Everest 1996, r84/n200 Tambora, r86/n481 Krakatoa, r38/n29 Hunga Tonga, r71/n661 A origem das espécies, r72/n120 Yellowstone, r43/n675 Tratado da Antártida (agora os dois em polos), r40/n283 Lindbergh, r46/n407 Apollo 11, r70/n503 Victoria, r44/n45 Trieste, r24/n129 Endurance, r73/n700 Amundsen no Polo Sul e r85/x-franklin.
 - **Pontos ou rotas sobrepostos:** n214/n240 Capitulações de Santa Fé, n20 e x-pa-amelia-earhart-0-1, x-norge / x-pa-umberto-nobile-0-0 / n265, x-kontiki e x-pa-thor-heyerdahl-0-0, x-magalhaes e x-pa-ferdinand-magellan-0-0, x-pa-ferdinand-magellan-0-1 e x-pa-juan-sebastian-elcano-0-1, x-tasman e x-pa-abel-tasman-0-0, x-cook e x-pa-joseph-banks-0-0, n194 e n743 (Nansen), n764 e n770 (volta do Fram), n159 e n208 (Eyjafjallajökull), n662 e n350 (Banff), n597 e n774 (14-bis).
 - Lascaux aparece duas vezes, de propósito: r66 (as pinturas, em origens) e n515 (a descoberta em 1940, agora em ciencia).
+
+
+---
+
+# Camada Tragédias — 12/12/2026 (segunda etapa)
+
+Camada nova **tragedias**: PT "Tragédias", EN "Tragedies", ES "Tragedias", FR "Tragédies", cor `#a0a7b4`. Entrou no fim de `temas`, depois de `ciencia`, em `linha-do-tempo-dados.json` e no `globo-tempo-dados.json`. Os nomes e a cor ficam nos scripts.
+
+Regra do Alberto: toda tragédia vai para Tragédias, seja qual for a origem (natural, química, climática, biológica ou humana).
+- Quando o fato é antes de tudo um desastre, `th` passa a ser `tragedias`. A camada antiga vira `th2` quando ainda faz sentido.
+- Quando o fato é outra coisa que terminou em tragédia, mantém a camada e ganha `th2` `tragedias`. É o caso de erupções com mortes, naufrágios com vítimas, expedições perdidas e acidentes de voo e de ônibus espacial.
+
+## Como desfazer
+
+Copie de volta os arquivos `*-antes-tragedias.json` desta pasta, tirando o sufixo:
+- `linha-do-tempo-dados-antes-tragedias.json` → `v1/linha-do-tempo/linha-do-tempo-dados.json`
+- `linha-do-tempo-detalhes-antes-tragedias.json` → `v1/linha-do-tempo/linha-do-tempo-detalhes.json`
+
+Depois rode `python3 ferramentas/globo_tempo.py` e faça commit.
+
+## Itens por camada (todos os itens: antes → depois)
+
+| camada | antes | depois |
+|---|---|---|
+| origens | 6 | 6 |
+| polos | 208 | 208 |
+| oceanos | 253 | 253 |
+| montanhas | 138 | 130 |
+| ceu | 177 | 177 |
+| terras | 250 | 250 |
+| natureza | 101 | 83 |
+| ciencia | 23 | 21 |
+| tragedias | 0 | 28 |
+
+## Camada principal = tragedias (28)
+
+| id | título | camada antiga | th2 |
+|---|---|---|---|
+| r52 | Testes atômicos no atol de Bikini | ciencia | — |
+| n470 | A tragédia do lago Nyos | ciencia | natureza |
+| r81 | A Peste Negra chega à Europa pelo mar | natureza | — |
+| r83 | O terremoto que destruiu Lisboa | natureza | — |
+| n70 | O terremoto de Pompeia | montanhas | — |
+| n216 | Terremoto de São Francisco rompe a falha de San Andreas | natureza | — |
+| n182 | Tsunami das Aleutas cruza o Pacífico | natureza | — |
+| r58 | O tsunami do oceano Índico | natureza | — |
+| r12 | Terremoto atinge Mianmar | natureza | — |
+| r16 | Enchente no Texas atinge acampamentos de verão | natureza | — |
+| r15 | Furacão Melissa atinge a Jamaica | natureza | — |
+| r10 | Incêndios devastam Los Angeles | natureza | — |
+| r32 | O “verão negro” da Austrália | natureza | natureza |
+| r33 | Pantanal em chamas | natureza | natureza |
+| r30 | Pandemia de covid-19 fecha o mundo | natureza | — |
+| r54 | Chernobyl, a zona que a natureza retomou | natureza | natureza |
+| r55 | O Exxon Valdez cobre de óleo a costa do Alasca | natureza | natureza |
+| r59 | Deepwater Horizon cobre de óleo o golfo do México | natureza | natureza |
+| r37 | Brumadinho: a lama que matou um rio | natureza | natureza |
+| r50 | O Dust Bowl transforma a pradaria em poeira | natureza | natureza |
+| r53 | O mar de Aral começa a secar | natureza | natureza |
+| n639 | A tragédia de Armero | montanhas | montanhas |
+| r11 | Geleira desaba e soterra a vila de Blatten | montanhas | montanhas |
+| n261 | A tragédia do Everest em 1996 | montanhas | montanhas |
+| r56 | A tempestade de 1996 no Everest | montanhas | montanhas |
+| n391 | A tragédia do Pico Lenin | montanhas | montanhas |
+| n579 | A tragédia de outubro de 2014 no Nepal | montanhas | montanhas |
+| r34 | Fila mortal no Everest | montanhas | montanhas |
+
+Também mudou o tipo de n70 (Pompeia): era `vulcao` e passou a `natureza`, porque o fato é um terremoto.
+
+## th2 = tragedias (43)
+
+| id | título | th | th2 |
+|---|---|---|---|
+| r80 | O Vesúvio soterra Pompeia | montanhas | tragedias |
+| n319 | A erupção do Laki | montanhas | tragedias |
+| n436 | A erupção Tenmei do vulcão Asama | montanhas | tragedias |
+| r84 | Tambora e o ano sem verão | montanhas | tragedias |
+| n200 | A erupção do Tambora | montanhas | tragedias |
+| r86 | A explosão do Krakatoa, o som mais forte da história | montanhas | tragedias |
+| n481 | A explosão do Krakatoa | montanhas | tragedias |
+| n145 | A erupção da ilha Ritter | montanhas | tragedias |
+| n195 | A erupção do Vesúvio de 1906 | montanhas | tragedias |
+| n154 | A erupção do Vesúvio de 1944 | montanhas | tragedias |
+| n153 | A erupção do monte Agung | montanhas | tragedias |
+| n278 | A explosão do monte Santa Helena | montanhas | tragedias |
+| n545 | A erupção do monte Ontake | montanhas | tragedias |
+| n717 | O tsunami do Anak Krakatau | montanhas | tragedias |
+| n401 | Soufrière Hills desperta em Montserrat | montanhas | tragedias |
+| n290 | Valdivia e o Cordón Caulle | montanhas | tragedias |
+| n211 | O naufrágio do Titanic | oceanos | tragedias |
+| n533 | O naufrágio do Pamir | oceanos | tragedias |
+| n448 | O naufrágio do Vasa | oceanos | tragedias |
+| n331 | O naufrágio do USS Jeannette | polos | tragedias |
+| n381 | A partida e o naufrágio do Jeannette | polos | tragedias |
+| r85 | A expedição Franklin desaparece no Ártico | polos | tragedias |
+| x-franklin | A expedição perdida de Franklin | polos | tragedias |
+| n279 | Franklin parte de Greenhithe | polos | tragedias |
+| x-scott | Scott chega ao Polo Sul e morre na volta | polos | tragedias |
+| n177 | A última anotação no diário de Scott | polos | tragedias |
+| n636 | A barraca de Scott é encontrada | polos | tragedias |
+| x-pa-umberto-nobile-0-2 | O Italia chega ao polo e cai na volta | polos | ceu, tragedias |
+| x-pa-ludvig-mylius-erichsen-0-1 | A volta fatal de Mylius-Erichsen | polos | tragedias |
+| n602 | O desaparecimento do barão von Toll | polos | tragedias |
+| x-pa-willem-barentsz-0-2 | A fuga em barcos abertos e a morte de Barentsz | polos | tragedias |
+| x-pa-douglas-mawson-0-2 | Mawson, Ninnis e Mertz rumo ao leste | polos | tragedias |
+| x-earhart | O último voo de Amelia Earhart | ceu | tragedias |
+| n369 | O desaparecimento de Amelia Earhart | ceu | tragedias |
+| n320 | Mallory e Irvine desaparecem no Everest | montanhas | tragedias |
+| x-wegener-1930 | Wegener leva suprimentos a Eismitte | polos | tragedias |
+| x-pa-percy-fawcett-0-2 | A última expedição de Fawcett | terras | tragedias |
+| n55 | O desastre do ônibus espacial Challenger | ceu | tragedias |
+| n63 | O desastre do ônibus espacial Columbia | ceu | tragedias |
+| n742 | A primeira escalada de inverno do Broad Peak | montanhas | tragedias |
+| n111 | O incêndio da Estação Comandante Ferraz | polos | tragedias |
+| r36 | Gripe aviária chega à Antártica | natureza | tragedias |
+| r14 | Europa tem recorde de área queimada | natureza | tragedias |
+
+## Ficaram de fora, de propósito
+
+- Perdas ambientais que não são um desastre pontual: dodô, pombo-passageiro, tilacino, baleia-azul, branqueamento de corais, desmatamento, gelo marinho, Larsen B e ano quente.
+- Eventos sem vítimas ou com poucas: Kamchatka 2025, Hunga Tonga, Etna 1669, Novarupta, Eyjafjallajökull, MS Explorer (todos resgatados), encalhes da Santa María e do Endeavour, Apollo 13, Mary Celeste.
+- Mortes individuais (tipo `morte`), com uma exceção: n177, a última anotação no diário de Scott.
+
+## Regra editorial: suicídio
+
+Tirei dos textos longos (`lx`, nas 4 línguas) a menção a suicídio como causa de morte:
+- n572 Morre Meriwether Lewis: agora diz "ferido a tiros, em circunstâncias ainda debatidas".
+- n285 O Beagle parte na primeira viagem: agora diz "Stokes morreu em Port Famine".
+- n237 Kon-Tiki: "aventura suicida" virou "uma loucura".
+
+O único "suicide" que ainda aparece nos dados é o nome de um lugar numa foto: "Suicide Bluff", em `v1/fichas/CA-BC.json`. Não é causa de morte, e não mexi.
