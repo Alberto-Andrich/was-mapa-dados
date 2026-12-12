@@ -175,3 +175,7 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Só uma mudança: tira `.was-tut` da lista de coisas escondidas no modo cronológico (a 1.6.7 escondia o tutorial, inclusive o novo tutorial cronológico do mapa-tutorial-2.0.0.js). Continua escondendo o botão "?" do mapa geográfico e o tutorial durante a abertura (was-tempo-ini).
 - Desfazer: voltar para globo-tempo-1.6.7.js.
 - (12/12) commit extra para acordar o build do Worker (1.6.8).
+
+## 2026-12-12 — Globo do Tempo 1.6.9 (pedido do Alberto)
+- Rota que já terminou de ser desenhada: uma linha só, fina (0,9 a 1,6 px conforme o zoom) e semitransparente (55% nas recentes, 13% cinza nas antigas). Sem o contorno escuro (wt-lc) e sem o brilho (wt-brilho). O contorno continua só na linha em desenho.
+- Desfazer: voltar para globo-tempo-1.6.8.js.
