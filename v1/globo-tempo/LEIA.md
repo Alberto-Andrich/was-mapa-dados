@@ -170,3 +170,7 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Classes novas para o tutorial apontar: `.wt-play` (Assistir), `.wt-pv`, `.wt-nx`, `.wt-perb` (botão Período), `.wt-giro` (botão Girar), `.wt-ajuda`.
 - Links corrigidos: "Ler na Linha do tempo" da ficha agora vai para a home (`/#lt-<id>`, com /en, /es, /fr nas outras línguas) e o link do painel para `/#linha-do-tempo`. Antes apontavam para /sobre-a-was/linha-do-tempo, que é a história institucional da WAS.
 - Desfazer: voltar para 1.6.6 (carregar globo-tempo-1.6.6.js no rodapé da página do mapa).
+
+## 2026-12-12 — Globo do Tempo 1.6.8
+- Só uma mudança: tira `.was-tut` da lista de coisas escondidas no modo cronológico (a 1.6.7 escondia o tutorial, inclusive o novo tutorial cronológico do mapa-tutorial-2.0.0.js). Continua escondendo o botão "?" do mapa geográfico e o tutorial durante a abertura (was-tempo-ini).
+- Desfazer: voltar para globo-tempo-1.6.7.js.
