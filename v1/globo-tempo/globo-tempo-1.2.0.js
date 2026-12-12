@@ -255,7 +255,7 @@ function montaUI(){
   alvo.appendChild(ui.agora);
   alvo.appendChild(bar);ui.bar=bar;ui.alvo=alvo;
 }
-function poeCam(c){CAM=c;(ui.cams||[]).forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.c===c))});RIT=null;anoAnt=ano;LADO=[];ladoUI();agoraI=-1;
+function poeCam(c){CAM=c;(ui.cams||[]).forEach(function(b){var on=b.dataset.c===c;b.setAttribute('aria-pressed',String(on));if(on){var w=b.parentNode;w.scrollLeft=Math.max(0,b.offsetLeft-(w.clientWidth-b.offsetWidth)/2)}});RIT=null;anoAnt=ano;LADO=[];ladoUI();agoraI=-1;
   if(sel!=null&&!passa(DATA.itens[sel]))fechaCard();aplicaAno();urlPoe()}
 function abrePer(abrir){ui.perp.hidden=!abrir;ui.per.setAttribute('aria-pressed',String(abrir||!!PER));
   if(abrir){var a=PER?PER.a:Math.round(Math.max(-1800000,ano-50)),b=PER?PER.b:Math.round(ano);ui.da.value=String(Math.round(y2p(a)));ui.db.value=String(Math.round(y2p(b)));ui.sincDual();ui.pa.value=String(a);ui.pb.value=String(b);ui.pa.focus()}}
