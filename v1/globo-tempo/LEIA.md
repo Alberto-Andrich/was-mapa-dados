@@ -116,3 +116,10 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - A rota anterior some em fade (1,1 s) assim que a próxima começa; depois fica só a versão discreta.
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.6.1.js`.
 - 1.6.2 testado por injeção: legenda e globo no mesmo centro (612 px), zoom/Tempo acima dos créditos.
+
+## 2026-12-12 — Globo do Tempo 1.6.3 (pedidos do Alberto às 12h44)
+- Ao assistir, abrir/fechar o painel de camadas ou a ficha move o globo junto com a legenda: a margem do mapa passa a ser aplicada dentro do próprio passo da animação (antes, o movimento da câmera cancelava o ajuste e só valia ao pausar).
+- A legenda do alto não some mais com a ficha aberta; Assistir fecha a ficha.
+- A rota em desenho e a rota escolhida mostram o título completo no globo.
+- Rotas polares (Norge, Itália/Nobile, Peary, Byrd, Fuchs…): o traçado do mapa plano corta a latitude em 85° na passagem do meridiano de 180° e liga pontos distantes em linha de latitude; no globo isso virava uma volta em torno do polo. O gerador agora insere pontos pelo arco de círculo máximo a cada ~2° (função `densa`) e não corta mais em 85°. Norge e Itália passam por cima do polo. Dados com DV=20261212-1300.
+- Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.6.2.js` (os dados novos funcionam também nas versões anteriores).
