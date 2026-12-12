@@ -93,3 +93,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.4.1.js`.
 - 1.5.0 testado no espelho em 12/12 ~12h.
 - 1.5.1: datas da régua que se encostariam (barra estreita) ficam escondidas. Desfazer: voltar para 1.5.0.
+- 1.5.1 aguardando publicação do Worker.
