@@ -80,3 +80,7 @@ Novos:
   - Decidir uma regra para todas: (a) manter as paradas biográficas, (b) tirar, ou (c) passar para um tipo de marcador diferente.
 - Mais paradas biográficas fora do traçado: pa-gertrude-bell-0-0 tem Jerusalém (1899–1900) e Babilônia (1909) na viagem Damasco–Ha’il–Bagdá de 1913–1914.
 - **pa-knud-rasmussen-0-1**: a parada de Nome diz "cerca de 18 mil km em 16 meses, desde a baía de Hudson". Kenn Harper (Nunatsiaq News) dá cerca de 6.000 km de trenó desde a ilha Danish em 15 meses. Os "18.000" aparecem como milhas do total da 5ª expedição Thule. Precisa de fonte para decidir o número.
+
+## Segunda passada web (lote 8)
+- Mais paradas biográficas: em pa-joseph-banks-0-1 (volta do Endeavour, 1771), a última parada é "Kew 1773–1820". O navio chegou às Downs (Deal) em julho de 1771.
+- Nas rotas pa-james-cook-0-1 e 0-2 há paradas de outras viagens, por exemplo "Taiti: trânsito de Vênus, 1769" na 2ª e na 3ª viagem. Isso se soma à dúvida antiga sobre o ponto de partida (Plymouth).
