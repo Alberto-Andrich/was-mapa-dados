@@ -349,8 +349,8 @@ function liga(opc){
       if(ui.bt){ui.bt.setAttribute('aria-pressed','true');ui.bt.classList.add('on')}
       var idx=-1;if(opc.fato){for(var i=0;i<DATA.itens.length;i++)if(DATA.itens[i].id===opc.fato){idx=i;break}}
       if(idx>=0){var it=DATA.itens[idx],bx=caixa(it);pos=y2p(it.y+0.5);aplicaAno();card(idx,true)}
-      else if(opc.de!=null&&opc.ate!=null&&!isNaN(opc.de)&&!isNaN(opc.ate)){poePer(opc.de,opc.ate);map.easeTo({center:[-25,20],zoom:map.getMinZoom(),duration:reduz?0:1500})}
-      else{pos=y2p(opc.ano!=null&&!isNaN(opc.ano)?opc.ano:1500);anoAnt=null;aplicaAno();map.easeTo({center:[-25,20],zoom:map.getMinZoom(),duration:reduz?0:1500})}
+      else if(opc.de!=null&&opc.ate!=null&&!isNaN(opc.de)&&!isNaN(opc.ate)){poePer(opc.de,opc.ate);map.easeTo({center:[-25,20],zoom:(liga.minZ!=null?liga.minZ:map.getMinZoom()),duration:reduz?0:1500})}
+      else{pos=y2p(opc.ano!=null&&!isNaN(opc.ano)?opc.ano:1500);anoAnt=null;aplicaAno();map.easeTo({center:[-25,20],zoom:(liga.minZ!=null?liga.minZ:map.getMinZoom()),duration:reduz?0:1500})}
     }).catch(function(){liga.em=false;document.documentElement.classList.remove('was-tempo-ini');ld.textContent=s('falha');setTimeout(function(){ld.remove()},4000)});
   });
 }
