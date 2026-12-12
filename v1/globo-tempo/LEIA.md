@@ -84,3 +84,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - "Tasman" e "Earhart" com traçado errado no iPad: era cópia antiga dos dados no navegador; resolvido pelo `?v=` desde a 1.3.1.
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.3.1.js`.
 - Regra: nenhuma alteração em arquivo .js já publicado; sempre um número novo.
+- 1.4.1: a caixa de enquadramento das rotas que cruzam o 180° passa a ser medida em volta da longitude média (antes abrangia o mundo todo e o globo parava no lado errado, ex.: Tasman). Desfazer: voltar para 1.4.0.
