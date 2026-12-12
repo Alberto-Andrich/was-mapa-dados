@@ -1,6 +1,6 @@
 # Revisão rota a rota (12/12/2026)
 
-Resumo: 146 ok, 129 corrigidas, 25 com dúvida.
+Resumo: 143 ok, 132 corrigidas, 25 com dúvida.
 
 Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferidos a partida, a chegada, a ordem das escalas (paradas de `rotas-paradas.json`, com a distância de cada uma ao traçado), as datas do texto e, nas de navio, se o traçado cruza terra.
 - **ok**: nada a mudar.
@@ -20,7 +20,7 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 7 | `marcopolo` | corrigido | **2ª passada (web):** Partida 1271, volta por mar saindo de Quanzhou em 1291/1292, Ormuz e chegada a Veneza em 1295 conferem. De Ormuz o traçado segue por terra até Trebizonda e daí por mar, como na fonte. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Marco_Polo> |
 | 8 | `amundsen` | ok | **2ª passada (web):** Saída de Framheim 19/10/1911, geleira Axel Heiberg (nov.), recorde de Shackleton passado em 8/12, Polo 14/12/1911, volta 25/1/1912, 99 dias conferem. | <https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition> |
 | 9 | `shackleton` | corrigido | **2ª passada (web):** Grytviken 5/12/1914, preso no gelo em jan. 1915, naufrágio 21/11/1915, ilha Elefante 15/4/1916, King Haakon 10/5 e Stromness 20/5/1916 conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition> |
-| 10 | `aeropostale` | ok | **2ª passada (web):** Toulouse, Saara, travessia de Mermoz em 12–13/5/1930 e linha dos Andes até Santiago (1929) conferem. A fonte dá Dakar como ponto de partida de Mermoz; outras fontes dão Saint-Louis, como a parada. | <https://en.wikipedia.org/wiki/A%C3%A9ropostale_(aviation)> |
+| 10 | `aeropostale` | ok | **2ª passada (web):** Toulouse, Saara, travessia de Mermoz em 12–13/5/1930 a partir de Saint-Louis (confirmado por outra fonte) e linha dos Andes até Santiago conferem. | <https://en.wikipedia.org/wiki/A%C3%A9ropostale_(aviation)> <https://thisdayinaviation.com/tag/transatlantic-flight/page/5> |
 | 11 | `lindbergh` | corrigido | Traçado refeito pelos pontos do próprio Lindbergh: Nova Escócia, St. John's (Terra Nova), Dingle Bay, sul da Inglaterra perto de Plymouth, Cherbourg e Paris. Antes passava a 150 km de St. John's e a 75 km de Dingle. | <https://standardebooks.org/ebooks/charles-a-lindbergh/we/text/chapter-10> <https://www.pbs.org/wgbh/americanexperience/features/lindbergh-transatlantic-flight-new-york-paris> |
 | 12 | `norge` | ok | **2ª passada (web):** Ny-Ålesund 11/5/1926, Polo 12/5, Teller 14/5/1926 conferem. | <https://en.wikipedia.org/wiki/Norge_(airship)> |
 | 13 | `seda` | ok | Partida, chegada e escalas batem com o texto. | — |
@@ -31,15 +31,15 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 18 | `ibnbattuta` | corrigido | **2ª passada (web):** Tânger 14/6/1325, Cairo e Meca 1326, Quíloa 1330, Constantinopla 1332/1334, Délhi (chegada 1333/1334 a 1341), Quanzhou 1345, Fez 1349, Tombuctu 1352–53, volta em 1354 e ~117 mil km conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Ibn_Battuta> |
 | 19 | `livingstone` | corrigido | Havia duas chegadas (Luanda e Quelimane). Luanda virou escala. | <https://en.wikipedia.org/wiki/David_Livingstone> |
 | 20 | `stanley` | ok | **2ª passada (web):** Início em nov. 1874 com 228 pessoas, lago Vitória 1875–76, descida do Lualaba/Congo de nov. 1876 a ago. 1877, Boma em 9/8/1877 conferem. | <https://en.wikipedia.org/wiki/Henry_Morton_Stanley> |
-| 21 | `burton` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 21 | `burton` | ok | **2ª passada (web):** Saída da costa em jun. 1857, Tabora em nov., lago Tanganica em 13/2/1858, Speke no lago Vitória em ago. 1858. | <https://www.ebsco.com/research-starters/history/exploration-east-africa> <https://timewisetraveller.co.uk/burton.html> |
 | 22 | `rondon` | ok | **2ª passada (web):** Cáceres dez. 1913, rio da Dúvida em 27/2/1914, 3 mortos, volta a Manaus em 1914 conferem. | <https://en.wikipedia.org/wiki/Roosevelt%E2%80%93Rondon_Scientific_Expedition> |
 | 23 | `humboldt` | dúvida | **2ª passada (web):** A Coruña 5/6/1799, Cumaná 16/7/1799, Havana (19/12/1800–5/3/1801), Bogotá 6/7/1801, México 1803–1804 e Bordeaux 3/8/1804 conferem. A fonte diz que embarcou na foz do Delaware; a parada Washington fica a 123 km do traçado. | 1ª passada: A parada Washington fica a 123 km do traçado (Humboldt foi de Filadélfia a Washington por terra e embarcou de volta em Filadélfia). (Traçado de mar já ajustado na etapa anterior.) | <https://en.wikipedia.org/wiki/Alexander_von_Humboldt> |
 | 24 | `nansen` | corrigido | **2ª passada (web):** Christiania 24/6/1893, Nansen deixa o Fram em 14/3/1895, 86°14′ N, encontro com Jackson no cabo Flora; Fram livre do gelo e em Skjervøy em ago. 1896. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://frammuseum.no/polar-history/expeditions/the-first-fram-expedition-1893-1896/> <https://ccnmtl.columbia.edu/projects/poles/nansen/index.html> |
-| 25 | `peary` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 25 | `peary` | ok | **2ª passada (web):** Saída do cabo Colúmbia em 1/3/1909; anúncio do Polo em 6/4/1909. | <https://www.usni.org/node/22189> |
 | 26 | `scott` | dúvida | **2ª passada (web):** Cabo Evans 1/11/1911, Polo 17/1/1912, morte de Evans (17/2) e de Oates (16/3), última barraca a 18 km do depósito conferem. A fonte dá 3/1/1912 para a volta do último grupo de apoio (a parada diz 4/1, data do diário de Scott). Pendente desde antes: a ordem Polo Sul (chegada) / Última barraca. | 1ª passada: A parada de chegada é o Polo Sul e a última barraca vem depois; rever como mostrar ida e volta. | <https://en.wikipedia.org/wiki/Terra_Nova_Expedition> |
 | 27 | `franklin` | corrigido | **2ª passada (web):** Greenhithe 19/5/1845, Disko (4/7), inverno na ilha Beechey, presos em 12/9/1846, Franklin morto em 11/6/1847, 129 homens, Erebus achado em 2014 e Terror em 2016 conferem. | 1ª passada: (etapa anterior) Subida pela costa oeste da Groenlândia; antes cruzava o manto de gelo. | <https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition> |
 | 28 | `earhart` | ok | **2ª passada (web):** Oakland (mai. 1937), Miami 1/6, Natal, Saint-Louis 7/6, Karachi, Singapura, Darwin, Lae (29/6–2/7/1937) e Howland não alcançada conferem. Os 35 mil km são o trecho feito até Lae, como diz o texto. | <https://en.wikipedia.org/wiki/Amelia_Earhart> |
-| 29 | `byrd` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 29 | `byrd` | ok | **2ª passada (web):** Decolagem de Little America em 28/11/1929, geleira Liv, Polo em 29/11 e volta; Balchen, June e McKinley. | <https://www.history.com/this-day-in-history/November-29/byrd-flies-over-south-pole> <https://www.southpolestation.com/trivia/history/byrdflightoverpole.pdf> |
 | 30 | `gagocoutinho` | ok | **2ª passada (web):** Lisboa 30/3/1922, Penedos (saída da Praia em 18/4), Fernando de Noronha, Recife, chegada ao Rio em 17/6/1922 e três hidroaviões conferem. | <https://en.wikipedia.org/wiki/First_aerial_crossing_of_the_South_Atlantic> <https://www.infopedia.pt/artigos/$travessia-aerea-lisboa-rio-de-janeiro> |
 | 31 | `especiarias` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 32 | `santiago` | ok | Partida, chegada e escalas batem com o texto. | — |
@@ -52,32 +52,32 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 39 | `rotapolar` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 40 | `amundsen-gjoa` | corrigido | **2ª passada (web):** As paradas misturavam as datas do Gjøa e do Maud. Agora: Oslo 16/6/1903 e Nome 31/8/1906. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Gj%C3%B8a> |
 | 41 | `amundsen-maud` | corrigido | **2ª passada (web):** Datas das paradas: Kristiania 24/6/1918 (fonte: "St John’s Eve, 23/6"), Tromsø jul. 1918 (saída da Noruega por Vardø em 18/7), Nome jul. 1920. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://amundsen.mia.no/en/resource/1918-25-maud-expedition/> <https://frammuseum.no/polar-history/expeditions/the-maud-expedition-1918-1925/> <https://www.whoi.edu/page.do?pid=66621> |
-| 42 | `amundsen-n25` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 43 | `scott-discovery` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 44 | `shackleton-nimrod` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 42 | `amundsen-n25` | ok | **2ª passada (web):** Saída de Kings Bay em 21/5/1925, pouso a 87°44′ N, volta no N25 em 15/6/1925 com os seis homens. | <https://frammuseum.no/?p=55> <https://sirismm.si.edu/EADpdfs/NASM.XXXX.0491.pdf> |
+| 43 | `scott-discovery` | ok | **2ª passada (web):** Saída em 2/11/1902; 82°17′ S em 30/12/1902. | <https://www.rmg.co.uk/stories/maritime-history/south-pole-exploration-robert-falcon-scott-1901-04> <https://en.Wikipedia.com/wiki/Discovery_Expedition> |
+| 44 | `shackleton-nimrod` | ok | **2ª passada (web):** Saída do cabo Royds em out. 1908, geleira Beardmore, 88°23′ S em 9/1/1909 (~180 km do polo). | <https://en.Wikipedia.com/wiki/Nimrod_Expedition> <https://www.freezeframe.ac.uk/resources/shackleton-sir-ernest-henry> |
 | 45 | `gerlache-belgica` | corrigido | (etapa anterior) Partida em Antuérpia, escala na Madeira; antes começava perto de Salvador. | <https://en.wikipedia.org/wiki/Belgian_Antarctic_Expedition> |
 | 46 | `belov-1980` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 47 | `belov-2014` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 48 | `belov-2022` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 49 | `belov-2025` | dúvida | Texto diz "partiu de Murmansk" (22/6/2025); traçado e paradas começam em Salvador. Escala em Murmansk a 61 km do traçado. (Traçado de mar já ajustado na etapa anterior.) | — |
-| 50 | `ousland-1990` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 51 | `ousland-1994` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 52 | `ousland-2001` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 53 | `ousland-1997` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 50 | `ousland-1990` | corrigido | **2ª passada (web):** A partida estava na ilha Ellef Ringnes; Ousland e Kagge saíram do gelo junto à ilha Ward Hunt (Ellesmere) em 8/3/1990 e chegaram ao Polo em 4/5/1990, 58 dias, 800 km. Traçado, parada de partida e texto (4 idiomas) corrigidos. | <https://en.wikipedia.org/wiki/B%C3%B8rge_Ousland> <https://www.wikipedia.org/wiki/Erling_Kagge> <https://tidsskrift.dk/geografisktidsskrift/article/download/44861/54185?inline=1> |
+| 51 | `ousland-1994` | ok | **2ª passada (web):** Sozinho do cabo Arktichesky ao Polo, 2/3–23/4/1994, sem apoio. | <https://en.wikipedia.org/wiki/B%C3%B8rge_Ousland> <https://www.guinnessworldrecords.com/world-records/fastest-solo-unsupported-trek-to-the-north-pole> |
+| 52 | `ousland-2001` | ok | **2ª passada (web):** Do cabo Arktichesky pelo Polo até a ilha Ward Hunt (23/5/2001), 82 dias. | <https://bac-lac.wayback.archive-it.org/web/20061109213921/http://geo.international.gc.ca/canada-europa/norway/about/adventurers-en.asp> <https://leapsummit.com/?p=9422> |
+| 53 | `ousland-1997` | ok | **2ª passada (web):** Ilha Berkner 15/11/1996 → base Scott 17/1/1997, 64 dias, 2.845 km. | <https://en.wikipedia.org/wiki/B%C3%B8rge_Ousland> <https://publications.americanalpineclub.org/articles/12199726704> |
 | 54 | `ousland-2010` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 55 | `mendes-pinto` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 56 | `jcross` | corrigido | **2ª passada (web):** Tasmânia em ago. 1840, Malvinas no inverno de 1842 e volta à Inglaterra em 4/9/1843 conferem; as outras datas não aparecem na fonte consultada. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Ross_expedition> |
-| 57 | `rae-1846` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 58 | `rae-1851` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 59 | `rae-1853` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 57 | `rae-1846` | ok | **2ª passada (web):** Saída de York Factory em jun. 1846 com dez homens e dois barcos, inverno em Repulse Bay, levantamento na primavera de 1847. | <https://www.biographi.ca/en/bio/rae_john_1813_93_12E.html> <https://journalhosting.ucalgary.ca/index.php/arctic/article/view/64803> |
+| 58 | `rae-1851` | ok | **2ª passada (web):** Saída de Fort Confidence em 25/4/1851, costas sul e leste da ilha Victoria. | <https://www.biographi.ca/en/bio/rae_john_1813_93_12E.html> |
+| 59 | `rae-1853` | ok | **2ª passada (web):** Inverno em Repulse Bay, saída em mar. 1854, Pelly Bay (notícias de Franklin) e estreito de Rae. | <https://journalhosting.ucalgary.ca/index.php/arctic/article/view/64803> |
 | 60 | `beagle1833` | corrigido | "Rota aproximada." aparecia duas vezes; ficou só no fim. | — |
 | 61 | `kotik` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 62 | `kotik-georgia` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 63 | `bellingshausen` | corrigido | Traçado refeito de Kronstadt a Kronstadt, sem buracos em Sydney; 19 paradas; dados e textos nos 4 idiomas. | <https://en.wikipedia.org/wiki/First_Russian_Antarctic_Expedition> <https://teara.govt.nz/en/biographies/1b17/bellingshausen-fabian-gottlieb-benjamin-von> <https://adb.anu.edu.au/biography/bellingshausen-faddei-faddeevich-fabian-1767> |
 | 64 | `borchgrevink` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 65 | `durville` | corrigido | Frase repetida no texto (4 idiomas) tirada. | — |
-| 66 | `fuchs` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 67 | `fuchs-hillary` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 66 | `fuchs` | ok | **2ª passada (web):** Base Shackleton 24/11/1957, Polo 19/1/1958, Base Scott 2/3/1958, 99 dias. | <https://en.Wikipedia.com/wiki/Commonwealth_Trans-Antarctic_Expedition> <https://www.guinnessworldrecords.com/world-records/first-crossing-of-the-antarctic-continent> |
+| 67 | `fuchs-hillary` | ok | **2ª passada (web):** Saída da Base Scott em 14/10/1957 com tratores Ferguson, Polo em 4/1/1958. | <https://nzhistory.govt.nz/node/13023> <https://www.learnz.org.nz/node/1474> |
 | 68 | `hurley-aurora` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 69 | `hudson-1607` | corrigido | (etapa anterior) Saída e chegada pelo Tâmisa. | — |
 | 70 | `hudson-1608` | corrigido | (etapa anterior) Saída pelo Tâmisa. | — |
@@ -89,12 +89,12 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 76 | `hall-1864` | corrigido | Texto repetido duas vezes (4 idiomas); ficou uma vez. | — |
 | 77 | `hall-polaris` | dúvida | Parada de partida New London (89 km do traçado); texto e traçado partem de Nova York (o Polaris saiu do Brooklyn e passou por New London). (Traçado de mar já ajustado na etapa anterior.) | — |
 | 78 | `hall-deriva` | corrigido | O marcador do início da deriva foi para o início do traçado, perto da ilha Littleton. | — |
-| 79 | `freuchen-thule1` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 80 | `freuchen-thule5` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 81 | `wegener-1913` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 82 | `wegener-1930` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 83 | `payer-tegetthoff` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 84 | `payer-treno` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 79 | `freuchen-thule1` | ok | **2ª passada (web):** 1912: Rasmussen, Freuchen e dois inughuit cruzaram o manto de gelo até o Danmark Fjord (saída em abr. 1912). | <https://www.ebsco.com/research-starters/history/knud-johan-victor-rasmussen> <https://lex.dk/Thuleekspeditioner> |
+| 80 | `freuchen-thule5` | ok | **2ª passada (web):** 5ª Expedição Thule começou em 7/9/1921 (Upernavik/Nuuk) e montou base na Danish Island. | <https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/knud-johan-victor-rasmussen> <https://visitgreenland.com/?p=99715> |
+| 81 | `wegener-1913` | ok | **2ª passada (web):** Expedição de J. P. Koch e Wegener (1912–1913), invernada e travessia do manto de gelo. | <https://www.environmentandsociety.org/node/8944> |
+| 82 | `wegener-1930` | ok | **2ª passada (web):** Saída da Estação Oeste em 21/9/1930, Eismitte em 30/10, partida em 1/11/1930 e corpo achado em 12/5/1931 conferem. | <https://earthobservatory.nasa.gov/Features/Wegener/wegener_7.php> <https://en.wikipedia.org/wiki/German_Greenland_Expedition> |
+| 83 | `payer-tegetthoff` | corrigido | **2ª passada (web):** Terra de Francisco José descoberta em 30/8/1873; navio abandonado em 1874; mar aberto em 14/8/1874. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://wikiwand.com/en/articles/Austro-Hungarian_North_Pole_expedition> |
+| 84 | `payer-treno` | ok | **2ª passada (web):** Payer, Orel e Zaninovich chegaram ao cabo Fligely (81°50′ N) em 12/4/1874. | <https://en.Wikipedia.com/wiki/Austro-Hungarian_North_Pole_Expedition> <https://austria-forum.org/af/AustriaWiki/%C3%96sterreichisch-Ungarische_Nordpolexpedition> |
 | 85 | `hayden-1871` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 86 | `meyer-kibo` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 87 | `meyer-mawenzi` | ok | Partida, chegada e escalas batem com o texto. | — |
@@ -126,9 +126,9 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 113 | `lc-clark` | dúvida | O texto é o resumo geral de Lewis e Clark, não deste trecho (volta de Clark pelo Yellowstone). | — |
 | 114 | `lc-volta` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 115 | `mcclure` | corrigido | **2ª passada (web):** Entrada pelo estreito de Bering, Point Barrow, navio abandonado em 1853 e resgate pela gente do Resolute (Belcher) conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Robert_McClure> |
-| 116 | `harper-1913` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 117 | `mylius-danmark` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 118 | `mikkelsen-1910` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 116 | `harper-1913` | ok | **2ª passada (web):** Saída de Nenana em 17/3/1913, geleira Muldrow, cume em 7/6/1913 (Harper primeiro). | <https://www.nps.gov/dena/learn/historyculture/1913ex.htm> <https://en.Wikipedia.com/wiki/Hudson_Stuck> |
+| 117 | `mylius-danmark` | ok | **2ª passada (web):** Expedição Danmark (1906–1908): base em Danmarkshavn, Danmark Fjord explorado em 1907; Brønlund achado em Lambert Land em mar. 1908. | <https://en.wikipedia.org/wiki/Denmark_expedition> <https://snl.no/Danmark-ekspedisjonen> |
+| 118 | `mikkelsen-1910` | ok | **2ª passada (web):** Expedição Alabama: inverno na ilha Shannon; em mar. 1910 Mikkelsen e Iversen chegaram ao Danmark Fjord e acharam as mensagens. | <https://lex.dk/Alabama-ekspeditionen> <https://www.wikipedia.com/wiki/Ejnar_Mikkelsen> |
 | 119 | `via-apia` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 120 | `ambar` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 121 | `qhapaq-nan` | ok | Partida, chegada e escalas batem com o texto. | — |
@@ -155,8 +155,8 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 142 | `pa-alberto-santos-dumont-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 143 | `pa-alberto-santos-dumont-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 144 | `pa-alfred-russel-wallace-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 145 | `pa-amelia-earhart-0-0` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 146 | `pa-amelia-earhart-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 145 | `pa-amelia-earhart-0-0` | ok | **2ª passada (web):** Harbour Grace 20/5/1932 → Culmore 21/5/1932, cerca de 15 horas. | <https://www.airandspace.si.edu/stories/editorial/amelia-earhart-viva-la-vega> |
+| 146 | `pa-amelia-earhart-0-1` | ok | **2ª passada (web):** Wheeler Field (Honolulu) 11/1/1935 → Oakland 12/1/1935, 18 h 16 min. | <https://paperspast.natlib.govt.nz/newspapers/WT19350114.2.6> <https://www.guinnessworldrecords.com/world-records/first-flight-from-hawaii-to-north-america> |
 | 147 | `pa-amerigo-vespucci-0-0` | corrigido | "Costa da Venezuela" estava como chegada; o traçado e o texto voltam a Cádiz. Venezuela virou escala e Cádiz, chegada. | <https://en.wikipedia.org/wiki/Amerigo_Vespucci> |
 | 148 | `pa-amerigo-vespucci-0-1` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 149 | `pa-amerigo-vespucci-0-2` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
@@ -165,22 +165,22 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 152 | `pa-amyr-klink-0-2` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 153 | `pa-amyr-klink-0-3` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 154 | `pa-antoine-de-saint-exupery-0-2` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 155 | `pa-antoine-de-saint-exupery-0-5` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 155 | `pa-antoine-de-saint-exupery-0-5` | corrigido | **2ª passada (web):** Tirada a parada "Último voo (31/7/1944)", perto de Marselha, que é do voo de 1944 e não do raide Paris–Saigon de dezembro de 1935. | — |
 | 156 | `pa-auguste-piccard-0-0` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 157 | `pa-auguste-piccard-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 158 | `pa-auguste-piccard-0-2` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 159 | `pa-candido-rondon-0-0` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 160 | `pa-carl-von-martius-0-0` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 161 | `pa-carl-von-martius-0-2` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 162 | `pa-charles-lindbergh-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 163 | `pa-charles-lindbergh-0-2` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 162 | `pa-charles-lindbergh-0-1` | corrigido | **2ª passada (web):** A chegada estava como "Roosevelt Field, decolagem 20/5/1927" (é o início do voo a Paris). O trecho termina com a chegada a Curtiss Field, Long Island, em 12/5/1927, após 21 h 40 min de voo com escala em St. Louis. | <https://airandspace.si.edu/collection-objects/ryan-nyp-spirit-st-louis-charles-lindbergh/nasm_A19280021000> <https://www.pbs.org/wgbh/americanexperience/features/lindbergh-spirit-st-louis> |
+| 163 | `pa-charles-lindbergh-0-2` | ok | **2ª passada (web):** Bathurst (Gâmbia) → Natal, 6/12/1933, 16 horas. | <https://paperspast.natlib.govt.nz/newspapers/TS19331207.2.4> <https://www.usni.org/magazines/proceedings/1934-05/1933-lindbergh-flight> |
 | 164 | `pa-christopher-columbus-0-2` | corrigido | As paradas eram cópia da 1ª viagem (Palos, 3/8/1492, Santa María). Agora: Cádiz (25/9/1493), Canárias (out. 1493), La Navidad (28/11/1493), Jamaica (mai. 1494) e fim em Hispaniola (volta a Cádiz em jun. 1496). "Jamaica: náufrago" era da 4ª viagem. | <https://en.wikipedia.org/wiki/Second_voyage_of_Christopher_Columbus> |
 | 165 | `pa-christopher-columbus-0-3` | corrigido | Partida corrigida de Palos para Sanlúcar (30/5/1498); Trinidad (31/7) virou escala; chegada em Santo Domingo (31/8/1498). | <https://americasbesthistory.com/abhtimeline1498m.html> <https://christopher-columbus.eu/voyage-3.htm> |
 | 166 | `pa-david-livingstone-0-0` | dúvida | Rota por terra/rio marcada como marítima (RM); a categoria não foi mudada. | — |
 | 167 | `pa-david-livingstone-0-2` | dúvida | Rota por terra/rio marcada como marítima (RM); a categoria não foi mudada. | — |
 | 168 | `pa-david-livingstone-0-3` | dúvida | Rota por terra/rio marcada como marítima (RM); a categoria não foi mudada. | — |
-| 169 | `pa-douglas-mawson-0-0` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 170 | `pa-douglas-mawson-0-2` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 169 | `pa-douglas-mawson-0-0` | ok | **2ª passada (web):** Subida do Erebus (mar. 1908) e Polo Sul Magnético em 16/1/1909, cerca de 2.028 km a pé. | <https://www.australiangeographic.com.au/?p=35897> <https://adb.anu.edu.au/biography/mawson-sir-douglas-7531> |
+| 170 | `pa-douglas-mawson-0-2` | ok | **2ª passada (web):** Saída do cabo Denison em 10/11/1912; Ninnis morreu em 14/12/1912. | <https://mawsonshuts.antarctica.gov.au/cape-denison/mawsons-fatal-journey/> |
 | 171 | `pa-ella-maillart-0-0` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 172 | `pa-ella-maillart-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 173 | `pa-ella-maillart-0-2` | dúvida | Rota por terra/rio marcada como marítima (RM); a categoria não foi mudada. | — |
@@ -219,18 +219,18 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 206 | `pa-john-cabot-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 207 | `pa-john-cabot-0-1` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 208 | `pa-john-cabot-0-2` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 209 | `pa-john-franklin-0-0` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 210 | `pa-john-franklin-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 209 | `pa-john-franklin-0-0` | ok | **2ª passada (web):** Saída de York Factory em 9/9/1819, inverno em Fort Enterprise, foz do Coppermine em 18/7/1821, Point Turnagain em ago. 1821. | <https://journals.lib.unb.ca/index.php/ihr/article/download/27092/1882519847/1882520093> |
+| 210 | `pa-john-franklin-0-1` | ok | **2ª passada (web):** 2ª expedição (1825–1827): rio Mackenzie e costa para oeste até Return Reef. | <https://enchantedlearning.com/explorers/brits.shtml> |
 | 211 | `pa-john-hanning-speke-0-2` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 212 | `pa-juan-rodriguez-cabrillo-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 213 | `pa-juan-sebastian-elcano-0-1` | corrigido | **2ª passada (web):** Molucas, Cabo (mai. 1522), Cabo Verde (jul. 1522) e Sanlúcar (6/9/1522) conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Magellan_expedition> |
-| 214 | `pa-knud-rasmussen-0-0` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 214 | `pa-knud-rasmussen-0-0` | ok | **2ª passada (web):** Da Danish Island ao Alasca; Point Barrow em 23/5/1924; fim em Nome. | <https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/knud-johan-victor-rasmussen> <https://www.cambridge.org/core/product/1C648CB708B001D156E763139AE9A1E2> |
 | 215 | `pa-knud-rasmussen-0-1` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 216 | `pa-knud-rasmussen-0-2` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
+| 216 | `pa-knud-rasmussen-0-2` | corrigido | **2ª passada (web):** O navio saiu de Nuuk em 7/9/1921 para a Danish Island, na bacia de Foxe. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://visitgreenland.com/?p=99715> |
 | 217 | `pa-leif-erikson-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 218 | `pa-leif-erikson-0-1` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 219 | `pa-leif-erikson-0-2` | corrigido | Nidaros estava como chegada; o texto e o traçado voltam à Groenlândia. Nidaros virou escala, Brattahlíð é a chegada. | — |
-| 220 | `pa-ludvig-mylius-erichsen-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 220 | `pa-ludvig-mylius-erichsen-0-1` | ok | **2ª passada (web):** Morte de Hagen e Mylius-Erichsen em nov. 1907; Brønlund em Lambert Land. | <https://snl.no/Danmark-ekspedisjonen> |
 | 221 | `pa-marco-polo-0-1` | dúvida | Rota por terra/rio marcada como marítima (RM); a categoria não foi mudada. | — |
 | 222 | `pa-mary-kingsley-0-0` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 223 | `pa-mary-kingsley-0-2` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
@@ -245,7 +245,7 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 232 | `pa-pedro-alvares-cabral-0-1` | corrigido | **2ª passada (web):** As paradas da volta tinham as datas da ida (Lisboa 9/3/1500 etc.). Agora: Cochim jan. 1501, Cabo Verde/Bezeguiche jun. 1501, Lisboa 21/7/1501 (primeira nau em 23/6). Obs.: Bezeguiche fica na baía de Dakar; o traçado passa pelas ilhas de Cabo Verde, a ~600 km. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/2nd_Portuguese_India_Armada_(Cabral,_1500)> |
 | 233 | `pa-richard-burton-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 234 | `pa-richard-burton-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 235 | `pa-richard-byrd-0-2` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 235 | `pa-richard-byrd-0-2` | ok | **2ª passada (web):** Base Avançada a 123 milhas (~198 km) de Little America, inverno de 1934. | <https://www.history.com/this-day-in-history/november-29/byrd-flies-over-south-pole> |
 | 236 | `pa-richard-spruce-0-0` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 237 | `pa-richard-spruce-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 238 | `pa-richard-spruce-0-2` | ok | Partida, chegada e escalas batem com o texto. | — |
@@ -254,9 +254,9 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 241 | `pa-thor-heyerdahl-0-1` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 242 | `pa-thor-heyerdahl-0-2` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 243 | `pa-umberto-nobile-0-0` | ok | **2ª passada (web):** Mesmo voo do Norge; datas conferem. | <https://en.wikipedia.org/wiki/Norge_(airship)> |
-| 244 | `pa-umberto-nobile-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 245 | `pa-umberto-nobile-0-2` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 246 | `pa-umberto-nobile-0-3` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 244 | `pa-umberto-nobile-0-1` | ok | **2ª passada (web):** Ciampino 10/4/1926, Pulham, Oslo (Ekeberg), Gatchina (Leningrado), Vadsø e Ny-Ålesund conferem. | <https://www.Wikipedia.org/wiki/Airship_Norge> <https://frammuseum.no/polar-history/expeditions/the-norge-flight-1926/> |
+| 245 | `pa-umberto-nobile-0-2` | ok | **2ª passada (web):** Saída de Kings Bay em 23/5/1928, Polo em 24/5 e queda em 25/5/1928 conferem. | <https://www.wikipedia.com/wiki/Airship_Italia> <https://link.springer.com/article/10.1007/s00016-025-00338-9> |
+| 246 | `pa-umberto-nobile-0-3` | ok | **2ª passada (web):** Milão 15/4/1928, Stolp (16/4), Vadsø e Kings Bay (6/5/1928) conferem. | <https://www.wikipedia.com/wiki/Airship_Italia> |
 | 247 | `pa-vasco-da-gama-0-1` | corrigido | **2ª passada (web):** As paradas da volta tinham as datas da ida. Agora: Calicute 29/8/1498, Melinde 7/1/1499, Cabo 20/3/1499, Cabo Verde abr. 1499 (Coelho chega a Lisboa em 10/7), Gama no fim de ago. ou em set. 1499. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://citizendium.org/wiki/Vasco_da_Gama> <https://en.wikipedia.org/wiki/Nicolau_Coelho> <https://sahistory.org.za/node/10802> |
 | 248 | `pa-vasco-nunez-de-balboa-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 249 | `pa-villas-boas-brothers-0-0` | ok | Partida, chegada e escalas batem com o texto. | — |
