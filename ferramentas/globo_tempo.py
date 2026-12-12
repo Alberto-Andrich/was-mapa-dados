@@ -11,10 +11,32 @@ D = json.load(open(f'{R}/linha-do-tempo/linha-do-tempo-dados.json'))
 det = json.load(open(f'{R}/linha-do-tempo/linha-do-tempo-detalhes.json'))['det']
 FR = json.load(open(f'{R}/linha-do-tempo/linha-do-tempo-fr.json'))['t']
 RI = {r['id']: r for r in json.load(open(f'{R}/rotas-indice.json'))['rotas']}
-MR = {r['id']: r['pts'] for r in json.load(open(f'{R}/mapa-rotas.json'))['rotas'] if r.get('pts')}  # traçado do Mapa da aventura (o mesmo que o mapa desenha)
+def _partes_pc(r):
+    """pc = [[estilo, n_pontos], ...]: o traçado do mapa é feito de partes separadas (ida/volta, terra/navio); não ligar uma parte à seguinte."""
+    P = r['pts']
+    if not r.get('pc'): return [P]
+    out, s = [], 0
+    for _, c in r['pc']: out.append(P[s:s + c]); s += c
+    return [x for x in out if len(x) > 1]
+MR = {r['id']: _partes_pc(r) for r in json.load(open(f'{R}/mapa-rotas.json'))['rotas'] if r.get('pts')}  # traçado do Mapa da aventura (o mesmo que o mapa desenha), já dividido nas partes de 'pc'
 LUG = json.load(open(f'{R}/globo-tempo/lugares-fatos.json'))['f']  # lugar dos fatos sem ponto (precisão e/c/r/a/s/g)
 FORA = ('nasc', 'morte')  # nascimentos e mortes: ficam de fora por enquanto; depois viram uma camada própria
 def q(a, n=2): return [round(a[0], n), round(a[1], n)]
+def rdp(line, eps=0.03):
+    """Douglas-Peucker (eps em graus, ~3 km): mantém cabos, estreitos e o contorno da costa e tira só os pontos quase alinhados.
+    Antes o globo usava simp(0,35°), que pulava pontos e fazia as rotas de navio cortarem penínsulas."""
+    if len(line) < 3: return [q(p) for p in line]
+    mark = [False] * len(line); mark[0] = mark[-1] = True; st = [(0, len(line) - 1)]
+    while st:
+        i, j = st.pop(); (x1, y1), (x2, y2) = line[i], line[j]; dx, dy = x2 - x1, y2 - y1; L2 = dx * dx + dy * dy
+        best, bk = -1.0, -1
+        for k in range(i + 1, j):
+            x, y = line[k]
+            t = 0 if L2 == 0 else max(0, min(1, ((x - x1) * dx + (y - y1) * dy) / L2))
+            dd = ((x - x1 - t * dx) ** 2 + (y - y1 - t * dy) ** 2) ** .5
+            if dd > best: best, bk = dd, k
+        if best > eps: mark[bk] = True; st += [(i, bk), (bk, j)]
+    return [q(p) for p, m in zip(line, mark) if m]
 def simp(line, tol=0.5):
     out = [line[0]]
     for p in line[1:-1]:
@@ -78,7 +100,7 @@ for i in D['itens']:
     o = None
     if i['k'] == 'rota' and i['id'][2:] in RI:
         r = RI[i['id'][2:]]
-        g = [simp(l, 0.35) for l in partes180(desenrola(densa(MR[r['id']])))] if r['id'] in MR else [p for l in r['g'] if len(l) > 1 for p in corta(simp(l))]
+        g = [rdp(l, 0.03) for parte in MR[r['id']] for l in partes180(desenrola(densa(parte)))] if r['id'] in MR else [p for l in r['g'] if len(l) > 1 for p in corta(simp(l))]
         g = [l for l in g if len(l) > 1]
         if g: o = {'g': g, 'c': r['c']}
     elif i['k'] in FORA:
