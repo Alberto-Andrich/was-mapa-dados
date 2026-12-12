@@ -207,3 +207,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Novo arquivo `v1/linha-do-tempo/linha-do-tempo-1.8.8.js` (o 1.8.7 não foi alterado). Tema novo "Tragédias" (#a0a7b4) nas 4 línguas (francês em TEF), com botão de tema no fim da lista; vale também como tema secundário (th2).
 - Desfazer: voltar para 1.8.7 (no Webflow, a tag `<script>` da Linha do tempo de volta para `linha-do-tempo-1.8.7.js`).
 - (1.7.1, antes de publicar) DV='20261212-1615' para pegar os dados com as rotas de mar corrigidas (o ?v=20261212-1700 chegou a ser pedido quando o Worker ainda servia os dados anteriores).
+- (12/12) commit extra para acordar o build do Worker (1.7.1 DV).
