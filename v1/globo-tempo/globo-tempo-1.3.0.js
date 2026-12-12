@@ -96,7 +96,7 @@ var css=document.createElement('style');css.textContent=[
 '.wt-lado{border:0;background:none;color:#9fd0ff;font:600 12px Montserrat,system-ui,sans-serif;cursor:pointer;padding:2px 0 2px 10px}.wt-lado[hidden]{display:none}.wt-rod{display:flex;align-items:center;flex-wrap:wrap}',
 'html.wt-pn .wt-card{top:0;right:0;bottom:0;width:var(--wtp);max-height:none;border-radius:0;border:0;border-left:4px solid #c4372b;padding:22px 22px 28px;box-shadow:-8px 0 30px rgba(0,0,0,.45)}',
 'html.wt-pn .wt-card h3{font-size:20px}html.wt-pn .wt-card p{font-size:15px;line-height:1.6}',
-'html.wt-pn .wt-bar{left:calc(50% - var(--wtp)/2);width:min(760px,calc(100% - var(--wtp) - 24px))}',
+'html.wt-pn .wt-bar{left:calc((100% - var(--wtp) - 112px)/2 + 6px);width:min(760px,calc(100% - var(--wtp) - 136px))}',
 'html.wt-pn .wt-agora{right:var(--wtp)}',
 'html.wt-pn .wasmapa .ctrl{right:calc(var(--wtp) + 16px)!important}html.wt-pn .wasmapa .mapa-area > a.sair{right:calc(var(--wtp) + 14px)!important}html.wt-pn .wasmapa .maplibregl-ctrl-bottom-right{right:var(--wtp)!important}',
 '.wasmapa .ctrl,.wt-bar,.wasmapa .mapa-area > a.sair{transition:right .3s ease,left .3s ease}',
