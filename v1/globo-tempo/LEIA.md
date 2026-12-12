@@ -174,3 +174,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 ## 2026-12-12 — Globo do Tempo 1.6.8
 - Só uma mudança: tira `.was-tut` da lista de coisas escondidas no modo cronológico (a 1.6.7 escondia o tutorial, inclusive o novo tutorial cronológico do mapa-tutorial-2.0.0.js). Continua escondendo o botão "?" do mapa geográfico e o tutorial durante a abertura (was-tempo-ini).
 - Desfazer: voltar para globo-tempo-1.6.7.js.
+- (12/12) commit extra para acordar o build do Worker (1.6.8).
