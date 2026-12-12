@@ -106,7 +106,7 @@ var css=document.createElement('style');css.textContent=[
 'html.wt-pn{--wtpx:var(--wtp)}html.wt-lp{--wtlx:var(--wtl)}',
 'html.was-tempo .wt-agora{left:var(--wtlx,0px);right:var(--wtpx,0px)}',
 'html.was-tempo .wt-bar{left:calc(var(--wtlx,0px) + 12px);right:calc(var(--wtpx,0px) + 124px);width:auto;max-width:760px;margin:0 auto;transform:none}',
-'.wt-top{flex-wrap:nowrap}.wt-ano{margin-right:auto;min-width:0}',
+'.wt-top{flex-wrap:nowrap}.wt-ano{margin-right:auto;min-width:0}.wt-bar .wt-top .wt-b{flex:0 0 auto;width:auto}',
 '.wt-lp{position:absolute;left:0;top:0;bottom:0;width:var(--wtl);z-index:32;background:rgba(10,14,22,.97);color:#eef2f7;border-right:1px solid rgba(255,255,255,.12);overflow-y:auto;padding:12px 12px 20px;box-sizing:border-box;font:13px/1.35 Montserrat,system-ui,sans-serif}',
 '.wt-lp[hidden]{display:none}.wt-lp h3{margin:0 28px 10px 0;font-size:14px;color:#f26b5e;display:flex;align-items:center;gap:6px}.wt-lp h4{margin:14px 0 6px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8d9aac}',
 '.wt-lp .wt-x{right:4px;top:4px}.wt-lp .wt-cams{flex-direction:column;overflow:visible;gap:5px;margin:0}.wt-lp .wt-cam{width:100%;justify-content:flex-start;white-space:normal;text-align:left;border-radius:8px;min-height:34px;padding:5px 9px}',
