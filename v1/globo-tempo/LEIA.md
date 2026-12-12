@@ -104,3 +104,7 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - 1.6.0 enviado ao Worker.
 - 1.6.0 também (pedido das 12h16): linha do tempo de ponta a ponta, colada no rodapé e mais baixa (uma linha: ano, Assistir e régua; embaixo contador e instrução); painel da esquerda e ficha da direita vão da linha do tempo até o menu; ficha com metade da largura (190–230 px); zoom, Tempo e créditos do mapa ficam acima da linha do tempo; o globo se centraliza no espaço acima dela.
 - 1.6.0 final testado por injeção em 12/12 ~12h30.
+
+## 2026-12-12 — Globo do Tempo 1.6.1 (pedido do Alberto às 12h24)
+- Ao escolher uma camada, a régua é refeita só com o período em que ela tem fatos (do primeiro ao último, com 2% de folga). Cada ano com fato é um ponto de apoio da régua, espaçado 60% pela ordem dos fatos e 40% pelo tempo, para os períodos cheios terem mais espaço. As datas da régua são recalculadas (arredondadas a 1, 5, 10, 100... anos conforme o período). Em "Tudo" volta a régua completa.
+- Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.6.0.js`.
