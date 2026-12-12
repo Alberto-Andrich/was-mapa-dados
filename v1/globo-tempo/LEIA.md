@@ -194,3 +194,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Tema novo "Ciência e descobertas" (#5fd3c6) nas 4 línguas (o francês vem de TEF), com botão de tema no fim da lista.
 - Filtro dos temas: um fato aparece se o tema principal OU algum tema secundário (`th2`) estiver ligado. A cor do fato continua a do tema principal.
 - Desfazer: voltar para 1.8.6 (no Webflow, a tag `<script>` da Linha do tempo de volta para `linha-do-tempo-1.8.6.js`).
+- (1.7.0, ritmo, pedido do Alberto 14h47) Velocidade de desenho igual para todas as rotas: ~8° de arco por segundo em 1× (125 ms por grau), mínimo 4 s, máximo 60 s. Uma volta ao mundo leva cerca de 45–60 s em 1× (15–20 s em 3×). Antes: 1,4 s + 14 ms/grau, limitado a 14 s, o que deixava as rotas longas rápidas demais.

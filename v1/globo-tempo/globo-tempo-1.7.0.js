@@ -1,4 +1,5 @@
 /* WAS · Globo do Tempo 1.7.0 (12/12/2026, pedido do Alberto)
+   1.7.0 (ritmo): a bolinha desenha todas as rotas na mesma velocidade, ~8° de arco por segundo em 1× (antes as longas eram comprimidas em até 14 s); mínimo 4 s, máximo 60 s.
    1.7.0: camada nova "Ciência e descobertas" (#5fd3c6); os fatos entram também nas camadas dos temas secundários (campo th2 dos dados);
           a caixinha mostra o tema principal e o secundário; a ponta da linha até a caixinha fica exatamente sobre a bolinha da rota
           em desenho (a bolinha passa a ser desenhada junto com a linha, no mesmo quadro, depois do movimento da câmera). Dados DV=20261212-1500.
@@ -228,7 +229,7 @@ function poeCamadas(){
 function vazioAn(){return {type:'FeatureCollection',features:[]}}
 function partes(it){return it.p?[]:it.g}
 function geoRota(it){var ps=it.g,seg=[],tot=0;ps.forEach(function(l,pi){for(var k=1;k<l.length;k++){var a=l[k-1],b=l[k],dx=(b[0]-a[0])*Math.cos((a[1]+b[1])*Math.PI/360),dy=b[1]-a[1],d=Math.sqrt(dx*dx+dy*dy);seg.push([pi,k,d]);tot+=d}});return {ps:ps,seg:seg,tot:tot}}
-function durRota(it){if(!it.g)return 0;if(it._d==null)it._d=Math.max(4000,Math.min(14000,1400+geoRota(it).tot*14));return it._d}
+function durRota(it){if(!it.g)return 0;if(it._d==null)it._d=Math.max(4000,Math.min(60000,geoRota(it).tot*125));return it._d}
 function corteRota(e,f){var alvo=e.tot*f,acc=0,out=[],cab=null,ps=e.ps;
   for(var pi=0;pi<ps.length;pi++)out.push([ps[pi][0]]);
   for(var j=0;j<e.seg.length;j++){var g=e.seg[j],l=ps[g[0]],a=l[g[1]-1],b=l[g[1]];
