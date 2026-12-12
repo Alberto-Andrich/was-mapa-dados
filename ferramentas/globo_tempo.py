@@ -93,6 +93,7 @@ for i in D['itens']:
     tt = d.get('h') or i['t']
     o.update({'id': i['id'], 'y': i['y'], 'y2': i.get('y2', i['y']), 'k': i['k'], 'th': i['th'], 'imp': i['imp'],
               't': quatro(tt) if len(tt) < 4 else tt[:4]})
+    if i.get('th2'): o['th2'] = list(i['th2'])  # camadas secundárias (opcional; ex.: voos polares = polos + ceu)
     if i.get('per'): o['per'] = quatro(i['per'])
     elif i.get('dl'): o['per'] = quatro(i['dl'])
     elif 'd' in i: o['d'] = i['d']
@@ -100,7 +101,7 @@ for i in D['itens']:
         x = d['x']; o['x'] = x[:4] if len(x) > 3 else quatro(x)
     itens.append(o)
 itens.sort(key=lambda o: o['y'])
-out = {'v': 1, 'eras': D['eras'], 'itens': itens}
+out = {'v': 1, 'temas': D['temas'], 'eras': D['eras'], 'itens': itens}  # temas: lista de camadas (a última é 'ciencia')
 p = f'{R}/globo-tempo/globo-tempo-dados.json'
 json.dump(out, open(p, 'w'), ensure_ascii=False, separators=(',', ':'))
 print(len(itens), 'itens,', os.path.getsize(p)//1024, 'KB')
