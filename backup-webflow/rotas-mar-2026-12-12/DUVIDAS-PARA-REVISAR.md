@@ -61,3 +61,13 @@ Novos:
 - **pa-joseph-banks-0-1**: a chegada "Kew" fica a 87 km do fim do traçado (The Downs/Deal). Mover o marcador ou deixar?
 - **humboldt**: a parada Washington fica a 123 km do traçado.
 - **frobisher-1578**: o traçado começa no estreito de Hudson; a viagem saiu de Harwich.
+
+## Segunda passada com fontes web (lotes 4 e 5)
+Resolvidos com fonte (detalhes e URLs em REVISAO-ROTA-A-ROTA.md):
+- 2. Belov 2025: o Fraternidade saiu de Salvador em 12/4/2025, estava em Murmansk em 24/6 e partiu de lá em 15/7/2025 (Sociedade Geográfica Russa, MMBI). Texto e parada corrigidos.
+- hall-polaris: o Polaris saiu do Brooklyn em 29/6/1871, parou em New London e partiu de lá em 3/7. A parada em New London está certa; nada mudado.
+
+Novos:
+- **rotapolar** (Pandiani e Bely, 2022): o ExplorersWeb diz que a dupla parou em Arctic Bay, a menos de 400 km de Pond Inlet (o fim da Passagem Noroeste), e percorreu cerca de 2.500 km. O texto diz "atravessaram a Passagem Noroeste" e "cerca de 3.100 km". O relato do próprio Pandiani (revista Unquiet) dá a partida em 20/7; o texto diz 19/7. Decidir a forma de dizer (ex.: "até Arctic Bay, na saída da Passagem").
+- **frobisher-1576**: a parada final é a ilha Kodlunarn ("minas de 1577–1578"); na 1ª viagem Frobisher não minerou ali e voltou a Londres em out. 1576. Talvez terminar na baía de Frobisher, ou acrescentar a volta.
+- **Kotik / Kotic**: as fontes (Latitude 38, 2003; Yachting Monthly) escrevem "Kotic" para o barco de Oleg Bely.
