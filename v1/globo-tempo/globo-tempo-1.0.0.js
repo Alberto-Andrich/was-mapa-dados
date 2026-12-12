@@ -166,6 +166,7 @@ function liga(opc){
     carrega().then(function(){
       ld.remove();ativo=true;document.documentElement.classList.add('was-tempo');
       var bp=document.getElementById('projecao');antesGlobo=bp.getAttribute('aria-pressed')==='true';if(!antesGlobo)bp.click();
+      var fg=document.querySelector('.wasmapa .fechar-gaveta');if(fg&&fg.offsetParent)fg.click();
       escondeConteudo();poeCamadas();montaUI();
       map.on('click','wt-l',clique);map.on('click','wt-p',clique);
       map.on('mouseenter','wt-l',cursorOn);map.on('mouseleave','wt-l',cursorOff);map.on('mouseenter','wt-p',cursorOn);map.on('mouseleave','wt-p',cursorOff);
