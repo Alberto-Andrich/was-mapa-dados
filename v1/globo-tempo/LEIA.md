@@ -180,3 +180,17 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Rota que já terminou de ser desenhada: uma linha só, fina (0,9 a 1,6 px conforme o zoom) e semitransparente (55% nas recentes, 13% cinza nas antigas). Sem o contorno escuro (wt-lc) e sem o brilho (wt-brilho). O contorno continua só na linha em desenho; 0,5 s depois de terminar, a linha grossa some em fade e fica só a fina (vale também para a rota aberta pela ficha e para Anterior/Próximo).
 - Desfazer: voltar para globo-tempo-1.6.8.js.
 - (12/12) commit extra para acordar o build do Worker (1.6.9 final).
+
+## 2026-12-12 — Globo do Tempo 1.7.0 (pedidos do Alberto)
+- Camada nova "Ciência e descobertas" (EN Science and discovery, ES Ciencia y descubrimientos, FR Sciences et découvertes), cor #5fd3c6, depois de "Natureza e conservação".
+- Temas secundários: um fato com `th2` (ex.: voos polares, th "polos" e th2 ["ceu"]) aparece também na camada do tema secundário — no globo, na régua da camada, na reprodução e no Anterior/Próximo. A cor do fato continua a do tema principal.
+- A caixinha mostra o tema principal e os secundários (ex.: "Polos e gelo · Aviação e espaço").
+- A ponta da linha da caixinha fica exatamente sobre a bolinha da rota em desenho: a bolinha do fato da caixinha passa a ser desenhada no mesmo SVG da linha, no mesmo quadro em que o mapa é desenhado (evento `render`, depois do movimento da câmera), sem suavização enquanto anda. As outras bolinhas continuam na camada do mapa.
+- Dados: DV=20261212-1500 (arquivo de dados novo, com o tema ciencia e o campo th2).
+- Desfazer: voltar para 1.6.9 (carregar globo-tempo-1.6.9.js no rodapé da página do mapa).
+
+## 2026-12-12 — Linha do tempo 1.8.7
+- Novo arquivo `v1/linha-do-tempo/linha-do-tempo-1.8.7.js` (o 1.8.6 não foi alterado).
+- Tema novo "Ciência e descobertas" (#5fd3c6) nas 4 línguas (o francês vem de TEF), com botão de tema no fim da lista.
+- Filtro dos temas: um fato aparece se o tema principal OU algum tema secundário (`th2`) estiver ligado. A cor do fato continua a do tema principal.
+- Desfazer: voltar para 1.8.6 (no Webflow, a tag `<script>` da Linha do tempo de volta para `linha-do-tempo-1.8.6.js`).
