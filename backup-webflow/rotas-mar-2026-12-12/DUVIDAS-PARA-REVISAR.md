@@ -78,3 +78,5 @@ Novos:
   - pa-candido-rondon-0-0: Mimoso (nascimento, 1865), cerca de 80 km ao sul de Cuiabá.
   - No lote 4, tirei a parada "Basileia, nascimento 1884" do voo de Piccard de 1932, porque ficava longe do traçado. Ela pode voltar a partir de `revisao-lote4-antes/`.
   - Decidir uma regra para todas: (a) manter as paradas biográficas, (b) tirar, ou (c) passar para um tipo de marcador diferente.
+- Mais paradas biográficas fora do traçado: pa-gertrude-bell-0-0 tem Jerusalém (1899–1900) e Babilônia (1909) na viagem Damasco–Ha’il–Bagdá de 1913–1914.
+- **pa-knud-rasmussen-0-1**: a parada de Nome diz "cerca de 18 mil km em 16 meses, desde a baía de Hudson". Kenn Harper (Nunatsiaq News) dá cerca de 6.000 km de trenó desde a ilha Danish em 15 meses. Os "18.000" aparecem como milhas do total da 5ª expedição Thule. Precisa de fonte para decidir o número.
