@@ -225,11 +225,11 @@ function segue(a,b){if(mexendo||reduz)return;var agora=Date.now();if(agora-ultim
 
 // ---------- liga / desliga ----------
 function liga(opc){
-  if(ativo)return;opc=opc||{};
+  if(ativo||liga.em)return;liga.em=true;opc=opc||{};
+  var ld=el('div','wt-load',s('carregando'));(document.querySelector('.wasmapa .mapa-area')||document.body).appendChild(ld);
   esperaMapa(function(){
-    var ld=el('div','wt-load',s('carregando'));(document.querySelector('.wasmapa .mapa-area')||document.body).appendChild(ld);
     carrega().then(function(){
-      ld.remove();ativo=true;document.documentElement.classList.add('was-tempo');
+      ld.remove();liga.em=false;ativo=true;document.documentElement.classList.add('was-tempo');
       var bp=document.getElementById('projecao');antesGlobo=bp.getAttribute('aria-pressed')==='true';if(!antesGlobo)bp.click();
       var fg=document.querySelector('.wasmapa .fechar-gaveta');if(fg&&fg.offsetParent)fg.click();
       escondeConteudo();poeCamadas();montaUI();
@@ -240,7 +240,7 @@ function liga(opc){
       var idx=-1;if(opc.fato){for(var i=0;i<DATA.itens.length;i++)if(DATA.itens[i].id===opc.fato){idx=i;break}}
       if(idx>=0){var it=DATA.itens[idx],bx=caixa(it);pos=y2p(it.y+0.5);aplicaAno();card(idx);map.fitBounds([[bx[0],bx[1]],[bx[2],bx[3]]],{padding:{top:60,bottom:190,left:40,right:innerWidth>700?400:40},maxZoom:3.2,duration:reduz?0:1800})}
       else{pos=y2p(opc.ano!=null&&!isNaN(opc.ano)?opc.ano:1500);aplicaAno();map.easeTo({center:[-25,20],zoom:map.getMinZoom(),duration:reduz?0:1500})}
-    }).catch(function(){ld.textContent=s('falha');setTimeout(function(){ld.remove()},4000)});
+    }).catch(function(){liga.em=false;ld.textContent=s('falha');setTimeout(function(){ld.remove()},4000)});
   });
 }
 function mexe(){mexendo=true}function solta(){mexendo=false;ultimoVoo=Date.now()}
