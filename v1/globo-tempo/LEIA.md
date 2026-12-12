@@ -108,3 +108,10 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 ## 2026-12-12 — Globo do Tempo 1.6.1 (pedido do Alberto às 12h24)
 - Ao escolher uma camada, a régua é refeita só com o período em que ela tem fatos (do primeiro ao último, com 2% de folga). Cada ano com fato é um ponto de apoio da régua, espaçado 60% pela ordem dos fatos e 40% pelo tempo, para os períodos cheios terem mais espaço. As datas da régua são recalculadas (arredondadas a 1, 5, 10, 100... anos conforme o período). Em "Tudo" volta a régua completa.
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.6.0.js`.
+
+## 2026-12-12 — Globo do Tempo 1.6.2 (pedido do Alberto às 12h32)
+- Legenda do alto descentrada: o próprio Mapa da aventura deixava a margem esquerda do mapa em 340 px (largura da gaveta dele) e sem a margem de baixo. Agora o globo guarda a margem desejada (painéis + linha do tempo) e, a cada 0,7 s, se o mapa a mudar, ela é reposta com um movimento curto. A legenda e o globo ficam centrados no mesmo espaço.
+- Zoom e Tempo sobem 34 px para não cobrir o botão "i" dos créditos.
+- Velocidades: 0,5×, 1×, 2×, 4× (sai o 8×).
+- A rota anterior some em fade (1,1 s) assim que a próxima começa; depois fica só a versão discreta.
+- Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.6.1.js`.
