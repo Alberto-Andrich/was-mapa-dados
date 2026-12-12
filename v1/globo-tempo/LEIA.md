@@ -92,3 +92,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - No celular o painel abre por cima do globo e começa fechado.
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.4.1.js`.
 - 1.5.0 testado no espelho em 12/12 ~12h.
+- 1.5.1: datas da régua que se encostariam (barra estreita) ficam escondidas. Desfazer: voltar para 1.5.0.
