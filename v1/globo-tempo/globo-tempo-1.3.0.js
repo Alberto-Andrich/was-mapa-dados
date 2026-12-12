@@ -282,6 +282,9 @@ function painel(on,ja){var h=document.documentElement,w=largPainel();h.classList
   if(on){h.style.setProperty('--wtp',w+'px');h.classList.add('wt-pn')}else h.classList.remove('wt-pn');
   if(map&&painel.r!==(on?w:0)){painel.r=on?w:0;var pd={top:0,bottom:0,left:0,right:painel.r};if(ja||reduz)map.setPadding(pd);else map.easeTo({padding:pd,duration:500})}}
 function fechaCard(){if(ui.card){ui.card.remove();ui.card=null;setTimeout(function(){if(!ui.card)painel(false)},0)}var tinha=sel!=null;sel=null;if(map.getLayer('wt-sel'))map.setFilter('wt-sel',['==',['get','i'],-1]);if(tinha)paraAn();if(ui.agora&&agoraI>=0)ui.agora.hidden=false;if(DATA&&ui.r)aplicaAno();urlPoe()}
+function voaPara(bx){var c=null;try{c=map.cameraForBounds([[bx[0],bx[1]],[bx[2],bx[3]]],{padding:pad(),maxZoom:2.5})}catch(e){}
+  if(!c){map.easeTo({center:[(bx[0]+bx[2])/2,(bx[1]+bx[3])/2],zoom:map.getMinZoom(),duration:reduz?0:1400});return}
+  c.zoom=Math.max(map.getMinZoom(),Math.min(2.5,c.zoom||0));map.easeTo({center:c.center,zoom:c.zoom,bearing:0,duration:reduz?0:1400})}
 function pad(){if(ehPainel())return {top:70,bottom:200,left:40,right:40};var b=(ui.bar?ui.bar.offsetHeight:150)+22;return {top:96,bottom:Math.round(b+innerHeight*0.36+16),left:24,right:innerWidth<600?24:130}}
 function card(i,voa){
   fechaCard();sel=i;var it=DATA.itens[i];
@@ -295,7 +298,7 @@ function card(i,voa){
   var a1=el('a',null,s('linha'));a1.href=PRE+'/sobre-a-was/linha-do-tempo#lt-'+encodeURIComponent(it.id);c.appendChild(a1);
   var a2=el('a',null,s('verMapa'));a2.href='#';a2.onclick=function(e){e.preventDefault();var b=caixa(it);desliga(function(){map.fitBounds([[b[0],b[1]],[b[2],b[3]]],{padding:80,maxZoom:6,duration:reduz?0:1400})})};c.appendChild(a2);
   ui.alvo.appendChild(c);ui.card=c;if(ui.agora)ui.agora.hidden=true;painel(true,!!voa);urlPoe();
-  if(voa){var bx=caixa(it);map.fitBounds([[bx[0],bx[1]],[bx[2],bx[3]]],{padding:pad(),maxZoom:2.5,duration:reduz?0:1400})}
+  if(voa)voaPara(caixa(it));
 }
 function clique(e){var b=TOQUE?18:8,f=map.queryRenderedFeatures([[e.point.x-b,e.point.y-b],[e.point.x+b,e.point.y+b]],{layers:['wt-nome','wt-phit','wt-hit']});
   if(!f.length)return;var vis={},lista=[],y0=ano-janela(pos);
