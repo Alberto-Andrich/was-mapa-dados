@@ -45,7 +45,7 @@ function janela(p){return Math.max(8,p2y(Math.min(1000,p+1))-p2y(Math.max(0,p-45
 
 // ---------- estilo ----------
 var css=document.createElement('style');css.textContent=[
-'html.was-tempo .wasmapa .abrir-gaveta,html.was-tempo .wasmapa #projecao,html.was-tempo .was-tut-ajuda,html.was-tempo .was-tut{display:none!important}',
+'html.was-tempo .wasmapa .abrir-gaveta,html.was-tempo .wasmapa #projecao,html.was-tempo .was-tut-ajuda,html.was-tempo .was-tut,html.was-tempo-ini .was-tut{display:none!important}',
 '.wt-bar{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);width:min(760px,calc(100% - 24px));z-index:30;background:rgba(10,14,22,.94);color:#eef2f7;border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:10px 14px 8px;font:14px/1.35 Montserrat,system-ui,sans-serif;box-shadow:0 8px 30px rgba(0,0,0,.45)}',
 '.wt-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}',
 '.wt-tit{font-size:12px;font-weight:600;color:#e8b04a;margin-right:auto;display:flex;align-items:center;gap:6px}',
@@ -226,11 +226,11 @@ function segue(a,b){if(mexendo||reduz)return;var agora=Date.now();if(agora-ultim
 
 // ---------- liga / desliga ----------
 function liga(opc){
-  if(ativo||liga.em)return;liga.em=true;opc=opc||{};
+  if(ativo||liga.em)return;liga.em=true;opc=opc||{};document.documentElement.classList.add('was-tempo-ini');
   var ld=el('div','wt-load',s('carregando'));(document.querySelector('.wasmapa .mapa-area')||document.body).appendChild(ld);
   esperaMapa(function(){
     carrega().then(function(){
-      ld.remove();liga.em=false;ativo=true;document.documentElement.classList.add('was-tempo');
+      ld.remove();liga.em=false;document.documentElement.classList.remove('was-tempo-ini');ativo=true;document.documentElement.classList.add('was-tempo');
       var bp=document.getElementById('projecao');antesGlobo=bp.getAttribute('aria-pressed')==='true';if(!antesGlobo)bp.click();
       var fg=document.querySelector('.wasmapa .fechar-gaveta');if(fg&&fg.offsetParent)fg.click();
       var pu=document.querySelector('.was-tut .pular');if(pu)try{pu.click()}catch(e){}
@@ -242,7 +242,7 @@ function liga(opc){
       var idx=-1;if(opc.fato){for(var i=0;i<DATA.itens.length;i++)if(DATA.itens[i].id===opc.fato){idx=i;break}}
       if(idx>=0){var it=DATA.itens[idx],bx=caixa(it);pos=y2p(it.y+0.5);aplicaAno();card(idx);map.fitBounds([[bx[0],bx[1]],[bx[2],bx[3]]],{padding:{top:60,bottom:190,left:40,right:innerWidth>700?400:40},maxZoom:3.2,duration:reduz?0:1800})}
       else{pos=y2p(opc.ano!=null&&!isNaN(opc.ano)?opc.ano:1500);aplicaAno();map.easeTo({center:[-25,20],zoom:map.getMinZoom(),duration:reduz?0:1500})}
-    }).catch(function(){liga.em=false;ld.textContent=s('falha');setTimeout(function(){ld.remove()},4000)});
+    }).catch(function(){liga.em=false;document.documentElement.classList.remove('was-tempo-ini');ld.textContent=s('falha');setTimeout(function(){ld.remove()},4000)});
   });
 }
 function mexe(){mexendo=true}function solta(){mexendo=false;ultimoVoo=Date.now()}
@@ -263,9 +263,8 @@ function botao(){var bp=document.getElementById('projecao');if(!bp||document.get
   b.onclick=function(){ativo?desliga():liga({})};bp.parentNode.insertBefore(b,bp);ui.bt=b;
   var st=document.createElement('style');st.textContent='#wt-botao{margin-bottom:6px}#wt-botao.on{background:#c4372b;border-color:#c4372b;color:#fff}';document.head.appendChild(st);}
 
-esperaMapa(function(){botao();
-  var q=new URLSearchParams(location.search);
-  if(q.get('modo')==='tempo')liga({fato:q.get('fato'),ano:q.has('ano')?parseFloat(q.get('ano')):null});
-});
+(function(){var q=new URLSearchParams(location.search);
+  if(q.get('modo')==='tempo'){var go=function(){liga({fato:q.get('fato'),ano:q.has('ano')?parseFloat(q.get('ano')):null})};if(document.querySelector('.wasmapa'))go();else document.addEventListener('DOMContentLoaded',go)}})();
+esperaMapa(function(){botao()});
 window.wasGloboTempo={liga:liga,desliga:desliga};
 })();
