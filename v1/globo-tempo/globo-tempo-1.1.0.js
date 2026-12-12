@@ -67,11 +67,11 @@ var css=document.createElement('style');css.textContent=[
 '.wt-card a:hover{text-decoration:underline}',
 '.wt-x{position:absolute;right:8px;top:6px;width:36px;height:36px;border:0;background:none;color:#cfd8e3;font-size:22px;cursor:pointer}',
 '.wt-load{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:32;background:rgba(10,14,22,.94);color:#fff;padding:12px 18px;border-radius:8px;font:600 14px Montserrat,system-ui,sans-serif}',
-'.wt-agora{position:absolute;left:50%;top:12px;transform:translateX(-50%);z-index:30;max-width:min(620px,calc(100% - 24px));display:flex;align-items:baseline;gap:10px;background:rgba(10,14,22,.9);color:#fff;border:1px solid rgba(255,255,255,.14);border-left:4px solid #e8b04a;border-radius:8px;padding:8px 14px;font:600 15px/1.35 Montserrat,system-ui,sans-serif;text-align:left;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.4);transition:opacity .25s}',
+'.wt-agora{position:absolute;left:50%;top:46px;transform:translateX(-50%);z-index:30;max-width:min(620px,calc(100% - 24px));display:flex;align-items:baseline;gap:10px;background:rgba(10,14,22,.9);color:#fff;border:1px solid rgba(255,255,255,.14);border-left:4px solid #e8b04a;border-radius:8px;padding:8px 14px;font:600 15px/1.35 Montserrat,system-ui,sans-serif;text-align:left;cursor:pointer;box-shadow:0 6px 24px rgba(0,0,0,.4);transition:opacity .25s}',
 '.wt-agora[hidden]{display:none}.wt-agora b{color:#e8b04a;font-weight:700;white-space:nowrap}.wt-agora span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}',
 '.wt-agora:focus-visible{outline:2px solid #e8b04a;outline-offset:2px}',
 '.wt-card ul{list-style:none;margin:6px 0 0;padding:0}.wt-card li button{display:block;width:100%;text-align:left;min-height:44px;margin:0 0 6px;padding:8px 10px;border-radius:7px;border:1px solid rgba(255,255,255,.14);background:#1b2433;color:#fff;font:600 14px/1.3 Montserrat,system-ui,sans-serif;cursor:pointer}.wt-card li button small{display:block;color:#e8b04a;font-weight:600;font-size:12px;margin-top:2px}.wt-card li button:focus-visible{outline:2px solid #e8b04a}',
-'@media(max-width:600px){.wt-bar{bottom:8px;padding:8px 10px 6px}.wt-ano{font-size:22px}.wt-dica{display:none}.wt-card{top:auto;bottom:150px;right:12px;max-height:calc(100% - 230px)}.wt-b{padding:6px 10px}.wt-agora{font-size:13px;top:8px;padding:6px 10px}}'
+'@media(max-width:600px){.wt-bar{bottom:8px;padding:8px 10px 6px}.wt-ano{font-size:22px}.wt-dica{display:none}.wt-card{top:auto;bottom:150px;right:12px;max-height:calc(100% - 230px)}.wt-b{padding:6px 10px}.wt-agora{font-size:13px;top:40px;padding:6px 10px}}'
 ].join('\n');document.head.appendChild(css);
 
 // ---------- estado ----------
@@ -206,12 +206,12 @@ function clique(e){var b=TOQUE?18:8,f=map.queryRenderedFeatures([[e.point.x-b,e.
   f.forEach(function(x){var i=x.properties.i;if(vis[i])return;vis[i]=1;var it=DATA.itens[i];lista.push({i:i,r:(it.y2>=y0?100:0)+it.imp*10+(x.layer.id==='wt-nome'?50:0),y:it.y})});
   lista.sort(function(a,b){return b.r-a.r||b.y-a.y});para();
   var top=lista.filter(function(x){return x.r>=lista[0].r-60}).slice(0,6);
-  if(top.length<2||lista[0].r-(top[1]?top[1].r:0)>=50){card(lista[0].i);return}
+  if(top.length<2||lista[0].r-(top[1]?top[1].r:0)>=50){card(lista[0].i,true);return}
   escolhe(top.map(function(x){return x.i}))}
 function escolhe(ids){fechaCard();var c=el('div','wt-card');c.setAttribute('role','dialog');c.setAttribute('aria-label',s('qual'));
   var x=el('button','wt-x','×');x.type='button';x.setAttribute('aria-label',s('fechar'));x.onclick=fechaCard;
   c.append(x,el('h3',null,s('qual')));var ul=el('ul');
-  ids.forEach(function(i){var it=DATA.itens[i],li=el('li'),bt=el('button');bt.type='button';bt.textContent=it.t[L];var sm=el('small',null,it.per?it.per[L]:anoTxt(it.y));bt.appendChild(sm);bt.onclick=function(){card(i)};li.appendChild(bt);ul.appendChild(li)});
+  ids.forEach(function(i){var it=DATA.itens[i],li=el('li'),bt=el('button');bt.type='button';bt.textContent=it.t[L];var sm=el('small',null,it.per?it.per[L]:anoTxt(it.y));bt.appendChild(sm);bt.onclick=function(){card(i,true)};li.appendChild(bt);ul.appendChild(li)});
   c.appendChild(ul);ui.alvo.appendChild(c);ui.card=c;if(ui.agora)ui.agora.hidden=true;var p=c.querySelector('li button');if(p)p.focus()}
 function cursorOn(){map.getCanvas().style.cursor='pointer'}function cursorOff(){map.getCanvas().style.cursor=''}
 
