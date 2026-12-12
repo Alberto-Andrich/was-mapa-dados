@@ -283,8 +283,12 @@ function painel(on,ja){var h=document.documentElement,w=largPainel();h.classList
   if(map&&painel.r!==(on?w:0)){painel.r=on?w:0;var pd={top:0,bottom:0,left:0,right:painel.r};if(ja||reduz)map.setPadding(pd);else map.easeTo({padding:pd,duration:500})}}
 function fechaCard(){if(ui.card){ui.card.remove();ui.card=null;setTimeout(function(){if(!ui.card)painel(false)},0)}var tinha=sel!=null;sel=null;if(map.getLayer('wt-sel'))map.setFilter('wt-sel',['==',['get','i'],-1]);if(tinha)paraAn();if(ui.agora&&agoraI>=0)ui.agora.hidden=false;if(DATA&&ui.r)aplicaAno();urlPoe()}
 function voaPara(bx){var c=null;try{c=map.cameraForBounds([[bx[0],bx[1]],[bx[2],bx[3]]],{padding:pad(),maxZoom:2.5})}catch(e){}
-  if(!c){map.easeTo({center:[(bx[0]+bx[2])/2,(bx[1]+bx[3])/2],zoom:map.getMinZoom(),duration:reduz?0:1400});return}
-  c.zoom=Math.max(map.getMinZoom(),Math.min(2.5,c.zoom||0));map.easeTo({center:c.center,zoom:c.zoom,bearing:0,duration:reduz?0:1400})}
+  if(!c){c={center:[(bx[0]+bx[2])/2,(bx[1]+bx[3])/2],zoom:0}}
+  // No globo, o MapLibre amplia o planeta perto dos polos (zoom igual ao da escala de Mercator naquela latitude).
+  // Por isso trabalhamos com o "zoom equivalente no equador" e compensamos pela latitude do centro.
+  var lat=Math.max(-85,Math.min(85,c.center.lat!=null?c.center.lat:c.center[1])),k=Math.log2(Math.cos(lat*Math.PI/180)),zeq=(c.zoom||0)+k;
+  zeq=Math.max(zMinEq(),Math.min(2.5,zeq));map.easeTo({center:c.center,zoom:zeq-k,bearing:0,duration:reduz?0:1400})}
+function zMinEq(){return (liga.minZ!=null?liga.minZ:2)-0.25}
 function pad(){if(ehPainel())return {top:70,bottom:200,left:40,right:40};var b=(ui.bar?ui.bar.offsetHeight:150)+22;return {top:96,bottom:Math.round(b+innerHeight*0.36+16),left:24,right:innerWidth<600?24:130}}
 function card(i,voa){
   fechaCard();sel=i;var it=DATA.itens[i];
@@ -336,6 +340,7 @@ function liga(opc){
       var bp=document.getElementById('projecao');antesGlobo=bp.getAttribute('aria-pressed')==='true';if(!antesGlobo)bp.click();
       fechaGaveta();var nG=0,tG=setInterval(function(){if(!ativo||++nG>30){clearInterval(tG);return}fechaGaveta()},500);
       var pu=document.querySelector('.was-tut .pular');if(pu)try{pu.click()}catch(e){}
+      liga.minZ=map.getMinZoom();map.setMinZoom(-1);
       escondeConteudo();poeCamadas();montaUI();map.on('styledata',mantemOculto);
       map.on('click',clique);
       ['wt-hit','wt-phit','wt-nome'].forEach(function(id){map.on('mouseenter',id,cursorOn);map.on('mouseleave',id,cursorOff)});
@@ -354,6 +359,7 @@ function desliga(depois){
   if(!ativo)return;para();fechaCard();
   map.off('styledata',mantemOculto);map.off('click',clique);['wt-hit','wt-phit','wt-nome'].forEach(function(id){map.off('mouseenter',id,cursorOn);map.off('mouseleave',id,cursorOff)});map.off('dragstart',mexe);map.off('dragend',solta);map.off('moveend',ladoUI);PER=null;CAM='tudo';RIT=null;LADO=[];anoAnt=null;
   document.documentElement.classList.remove('wt-pn','wt-folha');if(painel.r){painel.r=0;map.setPadding({top:0,bottom:0,left:0,right:0})}
+  if(liga.minZ!=null){map.setMinZoom(liga.minZ)}
   tiraCamadas();mostraConteudo();if(ui.bar)ui.bar.remove();if(ui.agora){ui.agora.remove();ui.agora=null}agoraI=-1;cursorOff();
   document.documentElement.classList.remove('was-tempo');ativo=false;
   var bp=document.getElementById('projecao');if(!antesGlobo&&bp&&bp.getAttribute('aria-pressed')==='true')bp.click();
