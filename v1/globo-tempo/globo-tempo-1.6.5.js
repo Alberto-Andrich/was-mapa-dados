@@ -1,4 +1,5 @@
 /* WAS · Globo do Tempo 1.6.5 (12/12/2026, pedido do Alberto)
+   1.6.5: botão no painel para abrir a Linha do tempo da aventura; fronteiras políticas visíveis.
    1.6.5: a legenda virou uma caixinha no canto de baixo à esquerda (acima da linha do tempo, ao lado do painel de camadas), com data,
           título e a camada do fato (bolinha com a cor do painel); troca com fade curto; velocidades 0,25×, 0,5×, 1×, 2×, 3×; uma linha fina ("elástico") liga a caixinha ao
           lugar no globo (ponto do fato, ponta da rota em desenho ou fim da rota) e some quando o lugar fica do outro lado do globo.
@@ -55,6 +56,7 @@ var S={
   pausa:['Pausar','Pause','Pausa','Pause'],
   ate:['até','up to','hasta','jusqu’en'],
   n:[['viagem e fato','viagens e fatos'],['journey or event','journeys and events'],['viaje o hecho','viajes y hechos'],['voyage ou fait','voyages et faits']],
+  irLinha:['Abrir a Linha do tempo da aventura','Open the Adventure Timeline','Abrir la Línea del tiempo de la aventura','Ouvrir la chronologie de l’aventure'],
   linha:['Ler na Linha do tempo','Read on the Timeline','Leer en la Línea del tiempo','Lire dans la chronologie'],
   verMapa:['Ver no mapa geográfico','See on the geographic map','Ver en el mapa geográfico','Voir sur la carte géographique'],
   fechar:['Fechar','Close','Cerrar','Fermer'],
@@ -145,6 +147,7 @@ var css=document.createElement('style');css.textContent=[
 '.wt-lp{position:absolute;left:0;top:0;bottom:var(--wtb,80px);width:var(--wtl);z-index:32;background:rgba(10,14,22,.97);color:#eef2f7;border-right:1px solid rgba(255,255,255,.12);overflow-y:auto;padding:12px 12px 20px;box-sizing:border-box;font:13px/1.35 Montserrat,system-ui,sans-serif}',
 '.wt-lp[hidden]{display:none}.wt-lp h3{margin:0 28px 10px 0;font-size:14px;color:#f26b5e;display:flex;align-items:center;gap:6px}.wt-lp h4{margin:14px 0 6px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8d9aac}',
 '.wt-lp .wt-x{right:4px;top:4px}.wt-lp .wt-cams{flex-direction:column;overflow:visible;gap:5px;margin:0}.wt-lp .wt-cam{width:100%;justify-content:flex-start;white-space:normal;text-align:left;border-radius:8px;min-height:34px;padding:5px 9px}',
+'.wt-lp a.wt-irl{text-decoration:none;box-sizing:border-box;color:#f26b5e}',
 '.wt-lp .wt-b{display:block;width:100%;margin:0 0 6px;text-align:left}.wt-lp .wt-perp{margin:0 0 8px;gap:6px}.wt-lp .wt-perp input[type=number]{width:100%;box-sizing:border-box}.wt-lp .wt-perp span{flex-basis:100%;font-size:12px;color:#aab6c6}',
 '.wt-lpb{position:absolute;left:12px;top:12px;z-index:31;min-height:40px;padding:6px 14px;border-radius:20px;border:1px solid rgba(255,255,255,.18);background:rgba(10,14,22,.94);color:#fff;font:600 13px Montserrat,system-ui,sans-serif;cursor:pointer}.wt-lpb[hidden]{display:none}',
 'html.wt-folha .wt-card{left:calc(var(--wtlx,0px) + 12px)!important}',
@@ -358,9 +361,10 @@ function montaUI(){
   var col=el('div','wt-col');col.append(ui.r,esc);var linha=el('div','wt-linha');linha.append(top,col);var base=el('div','wt-base');base.append(rod,dica);
   bar.append(linha,base);
   // painel da esquerda: camadas, período e opções
+  var irL=el('a','wt-b wt-irl','↗ '+s('irLinha'));irL.href=PRE+'/sobre-a-was/linha-do-tempo';
   var lp=el('aside','wt-lp');lp.setAttribute('aria-label',s('camada'));ui.lp=lp;
   var hx=el('button','wt-x','‹');hx.type='button';hx.setAttribute('aria-label',s('fecharP'));hx.title=s('fecharP');hx.onclick=function(){abreLP(false)};
-  lp.append(hx,el('h3',null,s('titulo')),el('h4',null,s('camada')),cams,el('h4',null,s('per')),ui.per,pp,el('h4',null,s('opcoes')),ui.velL,ui.giro,sair);
+  lp.append(hx,el('h3',null,s('titulo')),el('h4',null,s('camada')),cams,el('h4',null,s('per')),ui.per,pp,el('h4',null,s('opcoes')),ui.velL,ui.giro,sair,irL);
   ui.per.textContent=s('per')+'…';ui.giro.textContent=s('girar');
   
   sair.textContent=s('sair');
@@ -488,6 +492,7 @@ function liga(opc){
       var pu=document.querySelector('.was-tut .pular');if(pu)try{pu.click()}catch(e){}
       clearInterval(liga.vp);liga.vp=setInterval(vigiaPad,700);
       liga.minZ=map.getMinZoom();map.setMinZoom(-1);
+      fronteiras(true);
       escondeConteudo();poeCamadas();montaUI();map.on('styledata',mantemOculto);
       map.on('click',clique);
       ['wt-hit','wt-phit','wt-nome'].forEach(function(id){map.on('mouseenter',id,cursorOn);map.on('mouseleave',id,cursorOff)});
@@ -501,6 +506,11 @@ function liga(opc){
     }).catch(function(){liga.em=false;document.documentElement.classList.remove('was-tempo-ini');ld.textContent=s('falha');setTimeout(function(){ld.remove()},4000)});
   });
 }
+// fronteiras políticas visíveis sobre o satélite (1.6.5); devolve o estilo original ao sair
+var FR=null;function fronteiras(on){try{if(!map.getLayer('fronteiras'))return;var P=['line-color','line-width','line-dasharray','line-opacity'];
+  if(on){if(!FR){FR={};P.forEach(function(k){FR[k]=map.getPaintProperty('fronteiras',k)});FR.vis=map.getLayoutProperty('fronteiras','visibility')}
+    map.setPaintProperty('fronteiras','line-color','rgba(255,255,255,0.55)');map.setPaintProperty('fronteiras','line-width',0.9);map.setPaintProperty('fronteiras','line-dasharray',[4,2]);map.setLayoutProperty('fronteiras','visibility','visible')}
+  else if(FR){P.forEach(function(k){map.setPaintProperty('fronteiras',k,FR[k]===undefined?null:FR[k])});map.setLayoutProperty('fronteiras','visibility',FR.vis||'visible');FR=null}}catch(e){}}
 function mexe(){mexendo=true}function solta(){mexendo=false;ultimoVoo=Date.now()}
 function desliga(depois){
   if(!ativo)return;para();fechaCard();
@@ -508,6 +518,7 @@ function desliga(depois){
   document.documentElement.classList.remove('wt-pn','wt-folha');if(painel.r){painel.r=0;map.setPadding({top:0,bottom:0,left:0,right:0})}else map.setPadding({top:0,bottom:0,left:0,right:0});
   clearInterval(liga.vp);PADW=null;
   if(liga.minZ!=null){map.setMinZoom(liga.minZ)}
+  fronteiras(false);
   tiraCamadas();mostraConteudo();if(ui.bar)ui.bar.remove();if(ui.lp){ui.lp.remove();ui.lpb.remove();ui.lp=null}document.documentElement.classList.remove('wt-lp');if(ui.agora){ui.agora.remove();ui.agora=null}agoraI=-1;cursorOff();
   document.documentElement.classList.remove('was-tempo','wt-agoff');cancelAnimationFrame(FIO.raf);FIO.raf=0;if(ui.fio){ui.fio.remove();ui.fio=null}clearTimeout(poeAgora.t);['--wtab','--wtcb','--wtcr'].forEach(function(k){document.documentElement.style.removeProperty(k)});ativo=false;document.removeEventListener('keydown',espaco);
   var bp=document.getElementById('projecao');if(!antesGlobo&&bp&&bp.getAttribute('aria-pressed')==='true')bp.click();
