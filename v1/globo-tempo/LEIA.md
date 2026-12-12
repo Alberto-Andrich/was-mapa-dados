@@ -37,3 +37,10 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 ## 2026-12-12 — Globo do Tempo 1.0.1
 - Esconde o tutorial do Mapa da aventura enquanto o modo Tempo está aberto (antes ele cobria o globo quando se chegava pela Linha do tempo). Ao sair do modo, o tutorial volta a valer normalmente.
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.0.0.js`.
+
+## 2026-12-12 — Globo do Tempo 1.1.0 (pedidos do Alberto às 02h09)
+- Legenda no alto do globo com o fato mais importante do momento ("Agora no globo"); muda ao assistir e ao arrastar a régua; tocar nela abre a história.
+- Rota desenhada do início ao fim, com um ponto branco na ponta, quando se escolhe um fato (e, ao assistir, a rota da legenda).
+- Nomes dos fatos no globo (os da época escolhida; no celular, só os mais importantes para não poluir). Tocar no nome abre a história.
+- Toque mais fácil: área de toque invisível larga em volta de cada rota e ponto; se o toque pega várias rotas, aparece uma lista "Qual destas histórias?".
+- Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.0.1.js`.
