@@ -196,3 +196,13 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Desfazer: voltar para 1.8.6 (no Webflow, a tag `<script>` da Linha do tempo de volta para `linha-do-tempo-1.8.6.js`).
 - (1.7.0, ritmo, pedido do Alberto 14h47) Velocidade de desenho igual para todas as rotas: ~8° de arco por segundo em 1× (125 ms por grau), mínimo 4 s, máximo 60 s. Uma volta ao mundo leva cerca de 45–60 s em 1× (15–20 s em 3×). Antes: 1,4 s + 14 ms/grau, limitado a 14 s, o que deixava as rotas longas rápidas demais.
 - (12/12) commit extra para acordar o build do Worker (dados das camadas).
+
+## 2026-12-12 — Globo do Tempo 1.7.1
+- Camada nova "Tragédias" (EN Tragedies, ES Tragedias, FR Tragédies), cor #a0a7b4, depois de "Ciência e descobertas". Vale também como tema secundário (th2).
+- Telas baixas (até 820 px de altura, ex.: iPad deitado com o cabeçalho): botões de camada e do painel um pouco menores, para Período, Velocidade e os botões de baixo ficarem à vista. O painel já rolava; agora a rolagem não passa para a página.
+- Dados: DV=20261212-1700.
+- Desfazer: voltar para 1.7.0 (carregar globo-tempo-1.7.0.js no rodapé da página do mapa).
+
+## 2026-12-12 — Linha do tempo 1.8.8
+- Novo arquivo `v1/linha-do-tempo/linha-do-tempo-1.8.8.js` (o 1.8.7 não foi alterado). Tema novo "Tragédias" (#a0a7b4) nas 4 línguas (francês em TEF), com botão de tema no fim da lista; vale também como tema secundário (th2).
+- Desfazer: voltar para 1.8.7 (no Webflow, a tag `<script>` da Linha do tempo de volta para `linha-do-tempo-1.8.7.js`).
