@@ -101,3 +101,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - A legenda do alto mostra o fato da vez (a rota em desenho).
 - Os desenhos fixos no Polo Norte eram o SVG de rotas polares do próprio Mapa da aventura (`svg.was-pol`), que o modo Tempo não escondia; agora fica escondido no modo Tempo e volta ao sair.
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.5.1.js`.
+- 1.6.0 enviado ao Worker.
