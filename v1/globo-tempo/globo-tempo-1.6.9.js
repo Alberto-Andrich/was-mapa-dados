@@ -243,7 +243,7 @@ function quadroAn(t){AN.raf=0;var src=map&&map.getSource('wt-an-s');if(!src){AN.
     e.o=e.fade0?Math.max(0,1-(t-e.fade0)/FADE):1;if(e.fade0&&e.o<=0){acabou=true;return false}
     fs=fs.concat(corteRota(e,f));return true});
   src.setData({type:'FeatureCollection',features:fs});if(acabou){anIds();if(DATA&&ui.r)aplicaAno()}
-  if(AN.L.some(function(e){return (t-e.t0)<e.dur||(e.fade0&&t-e.fade0<FADE)}))AN.raf=requestAnimationFrame(quadroAn)}
+  if(AN.L.some(function(e){return !e.fade0||t-e.fade0<FADE}))AN.raf=requestAnimationFrame(quadroAn)}
 function anIds(){AN.ids=AN.L.filter(function(e){return !e.solo}).map(function(e){return e.i})}
 function paraAn(){cancelAnimationFrame(AN.raf);AN.raf=0;AN.L=[];AN.ids=[];var src=map&&map.getSource('wt-an-s');if(src)src.setData(vazioAn())}
 function tiraCamadas(){cancelAnimationFrame(AN.raf);AN.raf=0;AN.L=[];AN.ids=[];cancelAnimationFrame(puRaf);PU=[];['wt-nome','wt-phit','wt-hit','wt-pu','wt-p','wt-an-h','wt-an','wt-an-c','wt-sel','wt-l','wt-lc','wt-brilho'].forEach(function(id){if(map.getLayer(id))map.removeLayer(id)});['wt','wt-an-s','wt-rot','wt-pu'].forEach(function(id){if(map.getSource(id))map.removeSource(id)})}
