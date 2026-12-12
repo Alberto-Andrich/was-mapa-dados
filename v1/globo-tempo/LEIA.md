@@ -216,3 +216,7 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Dados: `ferramentas/globo_tempo.py` ganhou a função `paradas_rota` (uma linha no montador dos itens): copia as paradas de `rotas-paradas.json` para o campo `st` de cada rota: `[lon, lat, fração do caminho, nome]` (nome = texto se igual nas 4 línguas, senão `[pt, en, es, fr]`), no máximo 12 por rota (ficam início, fim e as do meio mais espaçadas). A fração é medida como no globo, no ponto mais próximo do traçado, andando para a frente. 280 rotas com paradas, 1196 paradas; o arquivo passou de ~980 KB para ~1058 KB. DV=20261212-1745.
 - Desfazer: voltar para 1.7.1 (carregar globo-tempo-1.7.1.js no rodapé da página do mapa; os dados novos funcionam também na 1.7.1).
 - (12/12) commit extra para acordar o build do Worker (1.7.2 + Bellingshausen).
+
+## 2026-12-12 — Globo do Tempo 1.7.3
+- Só troca o DV (20261212-1900) para os navegadores pegarem os dados novos da revisão rota a rota.
+- Desfazer: voltar para globo-tempo-1.7.2.js.
