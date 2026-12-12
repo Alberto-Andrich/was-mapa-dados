@@ -46,3 +46,18 @@ Livingstone 0-0 / 0-2 / 0-3, Ella Maillart 0-2, Jane Goodall, Hillary e Tenzing,
 
 ## Como revisar
 Para cada rota: ponto de partida, itinerário (escalas na ordem certa, por mar quando é navio) e ponto de chegada, conferidos em fonte. Correção no mapa-rotas.json com cópia antes, LEIA com "como desfazer", e regenerar o globo (ferramentas/globo_tempo.py) com DV novo.
+
+## Atualização da revisão rota a rota (12/12/2026, noite)
+Já resolvidos (detalhes em REVISAO-ROTA-A-ROTA.md):
+- 1. Bellingshausen: refeita, de Kronstadt a Kronstadt.
+- 4. Colombo: as paradas da 2ª e da 3ª viagem estavam copiadas da 1ª; agora começam em Cádiz (1493) e em Sanlúcar (1498), e Jamaica (1494) é uma escala.
+- 5 (em parte): Tasman 0-0, Vancouver 0-0 / 0-1 / 0-3 e Banks 0-2 / 0-3 tiveram as paradas de partida e chegada acertadas.
+
+Continuam pendentes: 2 (Belov 2025), 3 (Cook, 2ª e 3ª viagens), Beebe 0-0, Polaris (New London), Scott, e os itens 6 e 7.
+
+Novos:
+- **pa-costa-rica-0-7** (Camino de Costa Rica): o texto diz de Barra de Pacuare a Quepos; o traçado vai de perto de Tortuguero só até Cartago. Precisa de traçado novo (fonte: site oficial do Camino de Costa Rica).
+- **lc-lewis** e **lc-clark**: o texto é o resumo geral da expedição, não o do trecho de volta de cada um.
+- **pa-joseph-banks-0-1**: a chegada "Kew" fica a 87 km do fim do traçado (The Downs/Deal). Mover o marcador ou deixar?
+- **humboldt**: a parada Washington fica a 123 km do traçado.
+- **frobisher-1578**: o traçado começa no estreito de Hudson; a viagem saiu de Harwich.
