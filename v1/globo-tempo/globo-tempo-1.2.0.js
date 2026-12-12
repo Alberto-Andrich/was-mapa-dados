@@ -224,8 +224,8 @@ function montaUI(){
   ui.play=el('button','wt-b',s('play'));ui.play.type='button';ui.play.onclick=function(){tocando?para():toca()};
   var sair=el('button','wt-b',s('sairC'));sair.type='button';sair.title=s('sair');sair.setAttribute('aria-label',s('sair'));sair.onclick=function(){desliga()};
   ui.per=el('button','wt-b sm',s('per'));ui.per.type='button';ui.per.setAttribute('aria-pressed','false');ui.per.onclick=function(){abrePer(ui.perp.hidden)};
-  ui.giro=el('button','wt-b sm',s('girar'));ui.giro.type='button';ui.giro.title=s('girarT');ui.giro.setAttribute('aria-pressed',String(GIRO));ui.giro.onclick=function(){GIRO=!GIRO;ui.giro.setAttribute('aria-pressed',String(GIRO))};
-  top.append(tit,ui.ano,ui.play,ui.per,ui.giro,sair);
+  ui.giro=el('button','wt-b sm',innerWidth<600?'↻':s('girar'));ui.giro.setAttribute('aria-label',s('girarT'));ui.giro.type='button';ui.giro.title=s('girarT');ui.giro.setAttribute('aria-pressed',String(GIRO));ui.giro.onclick=function(){GIRO=!GIRO;ui.giro.setAttribute('aria-pressed',String(GIRO))};
+  top.append(tit,ui.ano,ui.play,ui.per,ui.giro,sair);rotPlay(false);
   ui.r=el('input','wt-r');ui.r.type='range';ui.r.min='0';ui.r.max='1000';ui.r.step='1';ui.r.setAttribute('aria-label',s('regua'));
   ui.r.addEventListener('input',function(){para();pos=+ui.r.value;if(PER){pos=Math.max(y2p(PER.a),Math.min(y2p(PER.b),pos));ui.r.value=String(Math.round(pos))}aplicaAno()});
   var esc=el('div','wt-esc');[-1800000,0,1500,1700,1800,1900,1950,2000].forEach(function(y){var sp=el('span',null,anoTxt(y));var pc=y2p(y)/10;sp.style.left=pc+'%';if(pc<5)sp.style.transform='none';else if(pc>95)sp.style.transform='translateX(-100%)';esc.appendChild(sp)});
@@ -297,11 +297,12 @@ function ritmo(){var W=new Float32Array(1000),pa=PER?y2p(PER.a):0,pb=PER?y2p(PER
   DATA.itens.forEach(function(it){if(passa(it)){var b=Math.min(999,Math.floor(y2p(it.y)));W[b]+=2.5}});
   for(var p=Math.floor(pa);p<Math.min(1000,Math.ceil(pb));p++)tot+=W[p];
   var T=PER?Math.max(15000,150000*(pb-pa)/1000):150000;RIT={W:W,k:T/Math.max(1,tot),pa:pa,pb:pb}}
-function toca(){if(!RIT)ritmo();var pa=PER?y2p(PER.a):0,pb=PER?y2p(PER.b):1000;if(pos>=pb-1||pos<pa)pos=pa;anoAnt=p2y(pos)-0.001;tocando=true;ui.play.textContent=s('pausa');ui.play.classList.add('on');var t0=performance.now();
+function toca(){if(!RIT)ritmo();var pa=PER?y2p(PER.a):0,pb=PER?y2p(PER.b):1000;if(pos>=pb-1||pos<pa)pos=pa;anoAnt=p2y(pos)-0.001;tocando=true;rotPlay(true);var t0=performance.now();
   (function f(t){if(!tocando)return;var dt=Math.min(100,t-t0);t0=t;if(!RIT)ritmo();var w=RIT.W[Math.min(999,Math.max(0,Math.floor(pos)))];pos=Math.min(pb,pos+dt/(w*RIT.k));aplicaAno();
     if(GIRO&&!mexendo&&!reduz&&sel==null){var c=map.getCenter();map.setCenter([c.lng+dt*0.006,c.lat])}
     if(pos>=pb){para();if(PER)aplicaAno();return}raf=requestAnimationFrame(f)})(t0)}
-function para(){tocando=false;cancelAnimationFrame(raf);if(ui.play){ui.play.textContent=s('play');ui.play.classList.remove('on')}}
+function rotPlay(on){if(!ui.play)return;var m=innerWidth<600;ui.play.textContent=m?(on?'❚❚':'▶'):s(on?'pausa':'play');ui.play.setAttribute('aria-label',s(on?'pausa':'play'));ui.play.classList.toggle('on',on)}
+function para(){tocando=false;cancelAnimationFrame(raf);if(ui.play){rotPlay(false)}}
 
 // ---------- liga / desliga ----------
 function liga(opc){
