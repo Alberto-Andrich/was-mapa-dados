@@ -91,3 +91,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Embaixo fica só a linha do tempo: ano, Assistir, régua, contador e instrução. A barra se centraliza entre os dois painéis; o globo também (margem do mapa à esquerda e à direita).
 - No celular o painel abre por cima do globo e começa fechado.
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.4.1.js`.
+- 1.5.0 testado no espelho em 12/12 ~12h.
