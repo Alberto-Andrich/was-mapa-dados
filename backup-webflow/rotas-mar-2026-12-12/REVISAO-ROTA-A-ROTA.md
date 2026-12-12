@@ -6,41 +6,41 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 - **ok**: nada a mudar.
 - **corrigido**: o que mudou está descrito; os arquivos de antes estão em `revisao-lote*-antes/`.
 - **dúvida**: está também em DUVIDAS-PARA-REVISAR.md.
-- **Fontes**: só os endereços realmente consultados. Sem fonte, a conferência foi com o texto do item e com conhecimento histórico geral. Uma segunda passada com fonte web para cada rota pode ser feita se o Alberto quiser.
+- **Fontes**: só os endereços realmente consultados. Rotas marcadas "2ª passada (web)" foram conferidas contra a fonte citada; as outras ainda só contra o texto e conhecimento geral (segunda passada em andamento).
 
 | # | rota | status | conferido / mudança | fontes |
 |---|---|---|---|---|
-| 0 | `magalhaes` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 1 | `colombo` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 2 | `gama` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 3 | `cook` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 4 | `darwin` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 5 | `zhenghe` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 6 | `kontiki` | corrigido | Fim do traçado passa por Puka-Puka (avistada em 30/7/1947) e Angatau (4/8) antes do recife de Raroia (7/8); parada Angatau incluída. | <https://en.wikipedia.org/wiki/Kon-Tiki_expedition> |
-| 7 | `marcopolo` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 8 | `amundsen` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 9 | `shackleton` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 10 | `aeropostale` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 0 | `magalhaes` | corrigido | **2ª passada (web):** Datas de partida (20/9/1519), Guanabara, San Julián, estreito, Guam (6–7/3/1521), Tidore (8/11/1521), Cabo (6/5/1522) e volta (6/9/1522, 18 sobreviventes) conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Magellan_expedition> |
+| 1 | `colombo` | corrigido | **2ª passada (web):** Palos 3/8/1492, Gomera (saída 6/9), Guanahani 12/10, Cuba 28/10, Santa María perdida 25/12, Santa Maria (Açores) 17/2, Lisboa 4/3 e Palos 15/3/1493 conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Voyages_of_Christopher_Columbus> |
+| 2 | `gama` | corrigido | **2ª passada (web):** Lisboa 8/7/1497, Moçambique (mar. 1498), Melinde (saída 24/4) e Calicute 20/5/1498 conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://citizendium.org/wiki/Vasco_da_Gama> |
+| 3 | `cook` | corrigido | **2ª passada (web):** Plymouth 26/8/1768, Rio, Taiti (13/4–13/7/1769), Nova Zelândia, Botany Bay 29/4/1770, rio Endeavour, Batávia e The Downs 12/7/1771 conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/First_voyage_of_James_Cook> |
+| 4 | `darwin` | corrigido | **2ª passada (web):** Plymouth 27/12/1831, Praia, Salvador (28/2/1832), Rio, Terra do Fogo, Galápagos (15/9–20/10/1835), Austrália (jan. 1836), Cocos (1/4/1836), Cabo e fim em 2/10/1836 conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Second_voyage_of_HMS_Beagle> |
+| 5 | `zhenghe` | corrigido | **2ª passada (web):** 7ª viagem: Nanjing (19/1/1431), Changle, Champa, Surabaya, Palembang, Malaca, Samudera, Ceilão, Calicute e Ormuz (17/1/1433) conferem; o traçado passa por todas. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Ming_treasure_voyages> |
+| 6 | `kontiki` | corrigido | **2ª passada (web):** (lote 1) Puka-Puka e Angatau antes de Raroia. | 1ª passada: Fim do traçado passa por Puka-Puka (avistada em 30/7/1947) e Angatau (4/8) antes do recife de Raroia (7/8); parada Angatau incluída. | <https://en.wikipedia.org/wiki/Kon-Tiki_expedition> |
+| 7 | `marcopolo` | corrigido | **2ª passada (web):** Partida 1271, volta por mar saindo de Quanzhou em 1291/1292, Ormuz e chegada a Veneza em 1295 conferem. De Ormuz o traçado segue por terra até Trebizonda e daí por mar, como na fonte. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Marco_Polo> |
+| 8 | `amundsen` | ok | **2ª passada (web):** Saída de Framheim 19/10/1911, geleira Axel Heiberg (nov.), recorde de Shackleton passado em 8/12, Polo 14/12/1911, volta 25/1/1912, 99 dias conferem. | <https://en.wikipedia.org/wiki/Amundsen%27s_South_Pole_expedition> |
+| 9 | `shackleton` | corrigido | **2ª passada (web):** Grytviken 5/12/1914, preso no gelo em jan. 1915, naufrágio 21/11/1915, ilha Elefante 15/4/1916, King Haakon 10/5 e Stromness 20/5/1916 conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Imperial_Trans-Antarctic_Expedition> |
+| 10 | `aeropostale` | ok | **2ª passada (web):** Toulouse, Saara, travessia de Mermoz em 12–13/5/1930 e linha dos Andes até Santiago (1929) conferem. A fonte dá Dakar como ponto de partida de Mermoz; outras fontes dão Saint-Louis, como a parada. | <https://en.wikipedia.org/wiki/A%C3%A9ropostale_(aviation)> |
 | 11 | `lindbergh` | corrigido | Traçado refeito pelos pontos do próprio Lindbergh: Nova Escócia, St. John's (Terra Nova), Dingle Bay, sul da Inglaterra perto de Plymouth, Cherbourg e Paris. Antes passava a 150 km de St. John's e a 75 km de Dingle. | <https://standardebooks.org/ebooks/charles-a-lindbergh/we/text/chapter-10> <https://www.pbs.org/wgbh/americanexperience/features/lindbergh-transatlantic-flight-new-york-paris> |
-| 12 | `norge` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 12 | `norge` | ok | **2ª passada (web):** Ny-Ålesund 11/5/1926, Polo 12/5, Teller 14/5/1926 conferem. | <https://en.wikipedia.org/wiki/Norge_(airship)> |
 | 13 | `seda` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 14 | `cabral` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 15 | `dias` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 16 | `tasman` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 17 | `cartier` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 18 | `ibnbattuta` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
+| 14 | `cabral` | corrigido | **2ª passada (web):** Lisboa 9/3/1500, terra avistada 22/4, Calicute 13/9/1500 e Cochim em dez. 1500 conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/2nd_Portuguese_India_Armada_(Cabral,_1500)> |
+| 15 | `dias` | corrigido | **2ª passada (web):** Partida mudada de "ago. 1487" para "jul.–ago. 1487" (a fonte diz por volta de julho, provavelmente julho ou agosto). Kwaaihoek (12/3/1488), Cabo avistado na volta (mai. 1488) conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Bartolomeu_Dias> |
+| 16 | `tasman` | corrigido | **2ª passada (web):** Batávia 14/8/1642, Maurício (5/9–8/10), Tasmânia 24/11, Nova Zelândia (13–19/12), Tonga 20/1/1643, Fiji e volta a Batávia 15/6/1643 conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Abel_Tasman> |
+| 17 | `cartier` | corrigido | **2ª passada (web):** Saint-Malo 19/5/1535, Hochelaga 2/10/1535, inverno em Stadacona; volta a Saint-Malo 16/7/1536 com Donnacona. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Jacques_Cartier> |
+| 18 | `ibnbattuta` | corrigido | **2ª passada (web):** Tânger 14/6/1325, Cairo e Meca 1326, Quíloa 1330, Constantinopla 1332/1334, Délhi (chegada 1333/1334 a 1341), Quanzhou 1345, Fez 1349, Tombuctu 1352–53, volta em 1354 e ~117 mil km conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Ibn_Battuta> |
 | 19 | `livingstone` | corrigido | Havia duas chegadas (Luanda e Quelimane). Luanda virou escala. | <https://en.wikipedia.org/wiki/David_Livingstone> |
-| 20 | `stanley` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 20 | `stanley` | ok | **2ª passada (web):** Início em nov. 1874 com 228 pessoas, lago Vitória 1875–76, descida do Lualaba/Congo de nov. 1876 a ago. 1877, Boma em 9/8/1877 conferem. | <https://en.wikipedia.org/wiki/Henry_Morton_Stanley> |
 | 21 | `burton` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 22 | `rondon` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 23 | `humboldt` | dúvida | A parada Washington fica a 123 km do traçado (Humboldt foi de Filadélfia a Washington por terra e embarcou de volta em Filadélfia). (Traçado de mar já ajustado na etapa anterior.) | — |
-| 24 | `nansen` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
+| 22 | `rondon` | ok | **2ª passada (web):** Cáceres dez. 1913, rio da Dúvida em 27/2/1914, 3 mortos, volta a Manaus em 1914 conferem. | <https://en.wikipedia.org/wiki/Roosevelt%E2%80%93Rondon_Scientific_Expedition> |
+| 23 | `humboldt` | dúvida | **2ª passada (web):** A Coruña 5/6/1799, Cumaná 16/7/1799, Havana (19/12/1800–5/3/1801), Bogotá 6/7/1801, México 1803–1804 e Bordeaux 3/8/1804 conferem. A fonte diz que embarcou na foz do Delaware; a parada Washington fica a 123 km do traçado. | 1ª passada: A parada Washington fica a 123 km do traçado (Humboldt foi de Filadélfia a Washington por terra e embarcou de volta em Filadélfia). (Traçado de mar já ajustado na etapa anterior.) | <https://en.wikipedia.org/wiki/Alexander_von_Humboldt> |
+| 24 | `nansen` | corrigido | **2ª passada (web):** Christiania 24/6/1893, Nansen deixa o Fram em 14/3/1895, 86°14′ N, encontro com Jackson no cabo Flora; Fram livre do gelo e em Skjervøy em ago. 1896. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://frammuseum.no/polar-history/expeditions/the-first-fram-expedition-1893-1896/> <https://ccnmtl.columbia.edu/projects/poles/nansen/index.html> |
 | 25 | `peary` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 26 | `scott` | dúvida | A parada de chegada é o Polo Sul e a última barraca vem depois; rever como mostrar ida e volta. | — |
-| 27 | `franklin` | corrigido | (etapa anterior) Subida pela costa oeste da Groenlândia; antes cruzava o manto de gelo. | — |
-| 28 | `earhart` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 26 | `scott` | dúvida | **2ª passada (web):** Cabo Evans 1/11/1911, Polo 17/1/1912, morte de Evans (17/2) e de Oates (16/3), última barraca a 18 km do depósito conferem. A fonte dá 3/1/1912 para a volta do último grupo de apoio (a parada diz 4/1, data do diário de Scott). Pendente desde antes: a ordem Polo Sul (chegada) / Última barraca. | 1ª passada: A parada de chegada é o Polo Sul e a última barraca vem depois; rever como mostrar ida e volta. | <https://en.wikipedia.org/wiki/Terra_Nova_Expedition> |
+| 27 | `franklin` | corrigido | **2ª passada (web):** Greenhithe 19/5/1845, Disko (4/7), inverno na ilha Beechey, presos em 12/9/1846, Franklin morto em 11/6/1847, 129 homens, Erebus achado em 2014 e Terror em 2016 conferem. | 1ª passada: (etapa anterior) Subida pela costa oeste da Groenlândia; antes cruzava o manto de gelo. | <https://en.wikipedia.org/wiki/Franklin%27s_lost_expedition> |
+| 28 | `earhart` | ok | **2ª passada (web):** Oakland (mai. 1937), Miami 1/6, Natal, Saint-Louis 7/6, Karachi, Singapura, Darwin, Lae (29/6–2/7/1937) e Howland não alcançada conferem. Os 35 mil km são o trecho feito até Lae, como diz o texto. | <https://en.wikipedia.org/wiki/Amelia_Earhart> |
 | 29 | `byrd` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 30 | `gagocoutinho` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 30 | `gagocoutinho` | ok | **2ª passada (web):** Lisboa 30/3/1922, Penedos (saída da Praia em 18/4), Fernando de Noronha, Recife, chegada ao Rio em 17/6/1922 e três hidroaviões conferem. | <https://en.wikipedia.org/wiki/First_aerial_crossing_of_the_South_Atlantic> <https://www.infopedia.pt/artigos/$travessia-aerea-lisboa-rio-de-janeiro> |
 | 31 | `especiarias` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 32 | `santiago` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 33 | `peabiru` | ok | Partida, chegada e escalas batem com o texto. | — |
@@ -50,8 +50,8 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 37 | `mpt2` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 38 | `mpt3` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 39 | `rotapolar` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 40 | `amundsen-gjoa` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 41 | `amundsen-maud` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
+| 40 | `amundsen-gjoa` | corrigido | **2ª passada (web):** As paradas misturavam as datas do Gjøa e do Maud. Agora: Oslo 16/6/1903 e Nome 31/8/1906. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Gj%C3%B8a> |
+| 41 | `amundsen-maud` | corrigido | **2ª passada (web):** Datas das paradas: Kristiania 24/6/1918 (fonte: "St John’s Eve, 23/6"), Tromsø jul. 1918 (saída da Noruega por Vardø em 18/7), Nome jul. 1920. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://amundsen.mia.no/en/resource/1918-25-maud-expedition/> <https://frammuseum.no/polar-history/expeditions/the-maud-expedition-1918-1925/> <https://www.whoi.edu/page.do?pid=66621> |
 | 42 | `amundsen-n25` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 43 | `scott-discovery` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 44 | `shackleton-nimrod` | ok | Partida, chegada e escalas batem com o texto. | — |
@@ -66,7 +66,7 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 53 | `ousland-1997` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 54 | `ousland-2010` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 55 | `mendes-pinto` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 56 | `jcross` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
+| 56 | `jcross` | corrigido | **2ª passada (web):** Tasmânia em ago. 1840, Malvinas no inverno de 1842 e volta à Inglaterra em 4/9/1843 conferem; as outras datas não aparecem na fonte consultada. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Ross_expedition> |
 | 57 | `rae-1846` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 58 | `rae-1851` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 59 | `rae-1853` | ok | Partida, chegada e escalas batem com o texto. | — |
@@ -125,7 +125,7 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 112 | `lc-lewis` | dúvida | O texto é o resumo geral de Lewis e Clark, não deste trecho (volta de Lewis pelo rio Marias). | — |
 | 113 | `lc-clark` | dúvida | O texto é o resumo geral de Lewis e Clark, não deste trecho (volta de Clark pelo Yellowstone). | — |
 | 114 | `lc-volta` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 115 | `mcclure` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
+| 115 | `mcclure` | corrigido | **2ª passada (web):** Entrada pelo estreito de Bering, Point Barrow, navio abandonado em 1853 e resgate pela gente do Resolute (Belcher) conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Robert_McClure> |
 | 116 | `harper-1913` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 117 | `mylius-danmark` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 118 | `mikkelsen-1910` | ok | Partida, chegada e escalas batem com o texto. | — |
@@ -151,7 +151,7 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 138 | `canning` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 139 | `pa-alexander-von-humboldt-0-2` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 140 | `pa-abel-tasman-0-0` | corrigido | Fiji estava como chegada; a viagem volta a Batávia (jun. 1643), como o texto e o traçado. Fiji virou escala e Batávia, chegada. | <https://en.wikipedia.org/wiki/Abel_Tasman> |
-| 141 | `pa-abel-tasman-0-1` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
+| 141 | `pa-abel-tasman-0-1` | corrigido | **2ª passada (web):** 2ª viagem: saída 30/1/1644, golfo de Carpentária e costa norte, volta em ago. 1644. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Abel_Tasman> |
 | 142 | `pa-alberto-santos-dumont-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 143 | `pa-alberto-santos-dumont-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 144 | `pa-alfred-russel-wallace-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
@@ -185,13 +185,13 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 172 | `pa-ella-maillart-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 173 | `pa-ella-maillart-0-2` | dúvida | Rota por terra/rio marcada como marítima (RM); a categoria não foi mudada. | — |
 | 174 | `pa-ernest-shackleton-0-4` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 175 | `pa-ferdinand-magellan-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 176 | `pa-ferdinand-magellan-0-1` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 177 | `pa-francis-drake-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
+| 175 | `pa-ferdinand-magellan-0-0` | corrigido | **2ª passada (web):** Conferido com a mesma fonte da rota magalhaes. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Magellan_expedition> |
+| 176 | `pa-ferdinand-magellan-0-1` | corrigido | **2ª passada (web):** Conferido com a mesma fonte da rota magalhaes. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Magellan_expedition> |
+| 177 | `pa-francis-drake-0-0` | corrigido | **2ª passada (web):** A chegada estava no Cabo da Boa Esperança; a viagem termina em Plymouth (26/9/1580). Datas das escalas acertadas: 13/12/1577, ago.–set. 1578, Callao 13/2/1579, Nova Albion jun.–jul. 1579, Ternate nov. 1579, Java mar. 1580, Cabo 15/6/1580. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Francis_Drake%27s_circumnavigation> |
 | 178 | `pa-francisco-de-orellana-0-0` | dúvida | Rota por terra/rio marcada como marítima (RM); a categoria não foi mudada. | — |
 | 179 | `pa-francisco-de-orellana-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 180 | `pa-francisco-de-orellana-0-2` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 181 | `pa-fridtjof-nansen-0-2` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 181 | `pa-fridtjof-nansen-0-2` | ok | **2ª passada (web):** Saída do Fram 14/3/1895, 86°14′ N, cabo Flora 17/6/1896 e Vardø 13/8/1896 conferem. | <https://frammuseum.no/polar-history/expeditions/the-first-fram-expedition-1893-1896/> <https://www.nature.com/articles/054374b0> |
 | 182 | `pa-fridtjof-nansen-0-3` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 183 | `pa-gaspar-corte-real-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 184 | `pa-gaspar-corte-real-0-1` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
@@ -211,7 +211,7 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 198 | `pa-ibn-battuta-0-5` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 199 | `pa-isabelle-eberhardt-0-0` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 200 | `pa-isabelle-eberhardt-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 201 | `pa-jacques-cartier-0-2` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
+| 201 | `pa-jacques-cartier-0-2` | corrigido | **2ª passada (web):** Volta a Saint-Malo em 16/7/1536 com Donnacona confere. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Jacques_Cartier> |
 | 202 | `pa-jacques-cousteau-0-0` | dúvida | Rota por terra/rio marcada como marítima (RM); a categoria não foi mudada. (Traçado de mar já ajustado na etapa anterior.) | — |
 | 203 | `pa-james-cook-0-1` | dúvida | Trecho começa na Cidade do Cabo e termina na Geórgia do Sul; paradas de partida/chegada (Nova Zelândia/Tonga) não batem. Viagem foi de Plymouth (1772) a Spithead (1775). (Traçado de mar já ajustado na etapa anterior.) | — |
 | 204 | `pa-james-cook-0-2` | dúvida | Começa na Tasmânia (a viagem saiu de Plymouth em 1776); parada de partida "Nova Zelândia". (Traçado de mar já ajustado na etapa anterior.) | — |
@@ -223,7 +223,7 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 210 | `pa-john-franklin-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 211 | `pa-john-hanning-speke-0-2` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 212 | `pa-juan-rodriguez-cabrillo-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 213 | `pa-juan-sebastian-elcano-0-1` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
+| 213 | `pa-juan-sebastian-elcano-0-1` | corrigido | **2ª passada (web):** Molucas, Cabo (mai. 1522), Cabo Verde (jul. 1522) e Sanlúcar (6/9/1522) conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Magellan_expedition> |
 | 214 | `pa-knud-rasmussen-0-0` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 215 | `pa-knud-rasmussen-0-1` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 216 | `pa-knud-rasmussen-0-2` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
@@ -242,7 +242,7 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 229 | `pa-pero-da-covilha-0-1` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 230 | `pa-pero-da-covilha-0-2` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 231 | `pa-prince-henry-the-navigator-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 232 | `pa-pedro-alvares-cabral-0-1` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
+| 232 | `pa-pedro-alvares-cabral-0-1` | corrigido | **2ª passada (web):** As paradas da volta tinham as datas da ida (Lisboa 9/3/1500 etc.). Agora: Cochim jan. 1501, Cabo Verde/Bezeguiche jun. 1501, Lisboa 21/7/1501 (primeira nau em 23/6). Obs.: Bezeguiche fica na baía de Dakar; o traçado passa pelas ilhas de Cabo Verde, a ~600 km. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/2nd_Portuguese_India_Armada_(Cabral,_1500)> |
 | 233 | `pa-richard-burton-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 234 | `pa-richard-burton-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 235 | `pa-richard-byrd-0-2` | ok | Partida, chegada e escalas batem com o texto. | — |
@@ -253,11 +253,11 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 240 | `pa-thor-heyerdahl-0-0` | corrigido | Mesmo ajuste do Kon-Tiki: Puka-Puka e Angatau antes de Raroia. | <https://en.wikipedia.org/wiki/Kon-Tiki_expedition> |
 | 241 | `pa-thor-heyerdahl-0-1` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 242 | `pa-thor-heyerdahl-0-2` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 243 | `pa-umberto-nobile-0-0` | ok | Partida, chegada e escalas batem com o texto. | — |
+| 243 | `pa-umberto-nobile-0-0` | ok | **2ª passada (web):** Mesmo voo do Norge; datas conferem. | <https://en.wikipedia.org/wiki/Norge_(airship)> |
 | 244 | `pa-umberto-nobile-0-1` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 245 | `pa-umberto-nobile-0-2` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 246 | `pa-umberto-nobile-0-3` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 247 | `pa-vasco-da-gama-0-1` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
+| 247 | `pa-vasco-da-gama-0-1` | corrigido | **2ª passada (web):** As paradas da volta tinham as datas da ida. Agora: Calicute 29/8/1498, Melinde 7/1/1499, Cabo 20/3/1499, Cabo Verde abr. 1499 (Coelho chega a Lisboa em 10/7), Gama no fim de ago. ou em set. 1499. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://citizendium.org/wiki/Vasco_da_Gama> <https://en.wikipedia.org/wiki/Nicolau_Coelho> <https://sahistory.org.za/node/10802> |
 | 248 | `pa-vasco-nunez-de-balboa-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
 | 249 | `pa-villas-boas-brothers-0-0` | ok | Partida, chegada e escalas batem com o texto. | — |
 | 250 | `pa-villas-boas-brothers-0-1` | dúvida | Rota por terra/rio marcada como marítima (RM); a categoria não foi mudada. | — |
@@ -269,9 +269,9 @@ Cada rota de `v1/mapa-rotas.json`, na ordem do arquivo. Em todas foram conferido
 | 256 | `pa-willem-barentsz-0-1` | corrigido | (etapa anterior) Saída por Texel. | — |
 | 257 | `pa-willem-barentsz-0-2` | corrigido | (etapa anterior) Chegada por Texel. | — |
 | 258 | `pa-yuri-gagarin-0-0` | ok | Partida, chegada e escalas batem com o texto. | — |
-| 259 | `pa-zheng-he-0-2` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 260 | `pa-zheng-he-0-3` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
-| 261 | `pa-joseph-banks-0-0` | corrigido | Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | — |
+| 259 | `pa-zheng-he-0-2` | corrigido | **2ª passada (web):** Esquadra de Hong Bao a Meca/Jidá em 1432 confere. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Ming_treasure_voyages> |
+| 260 | `pa-zheng-he-0-3` | corrigido | **2ª passada (web):** Mogadíscio e Malindi aparecem na 4ª e na 5ª viagens (1414–1419), dentro do período 1417–1422 do trecho. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/Ming_treasure_voyages> |
+| 261 | `pa-joseph-banks-0-0` | corrigido | **2ª passada (web):** Mesma viagem do Endeavour; datas conferem. | 1ª passada: Partida, chegada e escalas batem com o texto. Traçado de navio refeito pelo mar na etapa anterior (trechos que cruzavam terra). | <https://en.wikipedia.org/wiki/First_voyage_of_James_Cook> |
 | 262 | `pa-joseph-banks-0-1` | dúvida | Chegada "Kew" a 87 km do fim do traçado (The Downs). Banks desembarcou em Deal e foi a Londres; aceitável ou mover o marcador. (Traçado de mar já ajustado na etapa anterior.) | — |
 | 263 | `pa-joseph-banks-0-2` | corrigido | Viagem de ida e volta (Plymouth–Terra Nova–Lisboa–Plymouth): "Terra Nova e Labrador" virou escala e a chegada é Plymouth. | — |
 | 264 | `pa-joseph-banks-0-3` | corrigido | Viagem de ida e volta: Hekla virou escala e a chegada é o ponto de partida. | — |
