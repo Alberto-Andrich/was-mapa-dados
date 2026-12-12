@@ -85,3 +85,9 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.3.1.js`.
 - Regra: nenhuma alteração em arquivo .js já publicado; sempre um número novo.
 - 1.4.1: a caixa de enquadramento das rotas que cruzam o 180° passa a ser medida em volta da longitude média (antes abrangia o mundo todo e o globo parava no lado errado, ex.: Tasman). Desfazer: voltar para 1.4.0.
+
+## 2026-12-12 — Globo do Tempo 1.5.0 (pedido do Alberto às 11h34)
+- Painel estreito à esquerda (200 px), do fio vermelho do menu até o rodapé, como o "Camadas e busca" do Mapa da aventura: camadas (Tudo, Rotas e os 7 temas), Período, Velocidade, Girar e "Voltar ao Mapa da aventura". Pode ser recolhido (‹) e reaberto pelo botão "☰ Camadas".
+- Embaixo fica só a linha do tempo: ano, Assistir, régua, contador e instrução. A barra se centraliza entre os dois painéis; o globo também (margem do mapa à esquerda e à direita).
+- No celular o painel abre por cima do globo e começa fechado.
+- Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.4.1.js`.
