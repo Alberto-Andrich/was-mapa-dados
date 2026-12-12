@@ -286,8 +286,8 @@ function voaPara(bx){var c=null;try{c=map.cameraForBounds([[bx[0],bx[1]],[bx[2],
   if(!c){c={center:[(bx[0]+bx[2])/2,(bx[1]+bx[3])/2],zoom:0}}
   // No globo, o MapLibre amplia o planeta perto dos polos (zoom igual ao da escala de Mercator naquela latitude).
   // Por isso trabalhamos com o "zoom equivalente no equador" e compensamos pela latitude do centro.
-  var lat=Math.max(-85,Math.min(85,c.center.lat!=null?c.center.lat:c.center[1])),k=Math.log2(Math.cos(lat*Math.PI/180)),zeq=(c.zoom||0)+k;
-  zeq=Math.max(zMinEq(),Math.min(2.5,zeq));map.easeTo({center:c.center,zoom:zeq-k,bearing:0,duration:reduz?0:1400})}
+  var lat=Math.max(-85,Math.min(85,c.center.lat!=null?c.center.lat:c.center[1])),k=Math.log2(Math.cos(lat*Math.PI/180)),zeq=(c.zoom||0)-k;
+  zeq=Math.max(zMinEq(),Math.min(2.5,zeq));map.easeTo({center:c.center,zoom:zeq+k,bearing:0,duration:reduz?0:1400})}
 function zMinEq(){return (liga.minZ!=null?liga.minZ:2)-0.25}
 function pad(){if(ehPainel())return {top:70,bottom:200,left:40,right:40};var b=(ui.bar?ui.bar.offsetHeight:150)+22;return {top:96,bottom:Math.round(b+innerHeight*0.36+16),left:24,right:innerWidth<600?24:130}}
 function card(i,voa){
