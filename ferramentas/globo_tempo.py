@@ -41,10 +41,26 @@ def desenrola(pts):
             while x - p < -180: x += 360
         o.append([x, y]); p = x
     return o
+def densa(pts, passo=2.0):
+    """Insere pontos pelo arco de círculo máximo a cada ~2°: no globo, as rotas sobre o polo passam por cima dele em vez de contorná-lo."""
+    import math
+    def v(p):
+        lo, la = math.radians(p[0]), math.radians(p[1]); return (math.cos(la)*math.cos(lo), math.cos(la)*math.sin(lo), math.sin(la))
+    out = [pts[0]]
+    for a, b in zip(pts, pts[1:]):
+        A, B = v(a), v(b); d = math.acos(max(-1, min(1, sum(x*y for x, y in zip(A, B)))))
+        n = int(math.degrees(d) // passo)
+        if n >= 1 and d > 1e-9:
+            for k in range(1, n + 1):
+                t = k / (n + 1); s1 = math.sin((1 - t) * d) / math.sin(d); s2 = math.sin(t * d) / math.sin(d)
+                x, y, z = (s1*A[i] + s2*B[i] for i in range(3))
+                out.append([round(math.degrees(math.atan2(y, x)), 3), round(math.degrees(math.atan2(z, math.hypot(x, y))), 3)])
+        out.append(b)
+    return out
 def partes180(u):
     """Igual ao rtPartes do mapa-aventura: corta a linha contínua onde ela passa de um 'mundo' (-180..180) para o seguinte."""
     import math
-    k = lambda x: math.floor((x + 180) / 360); cl = lambda y: max(-85, min(85, y))
+    k = lambda x: math.floor((x + 180) / 360); cl = lambda y: y  # no globo não se corta a latitude em 85° (isso é só do mapa plano)
     segs = []; cur = []
     for i, (x, y) in enumerate(u):
         if i:
@@ -62,7 +78,7 @@ for i in D['itens']:
     o = None
     if i['k'] == 'rota' and i['id'][2:] in RI:
         r = RI[i['id'][2:]]
-        g = [simp(l, 0.35) for l in partes180(desenrola(MR[r['id']]))] if r['id'] in MR else [p for l in r['g'] if len(l) > 1 for p in corta(simp(l))]
+        g = [simp(l, 0.35) for l in partes180(desenrola(densa(MR[r['id']])))] if r['id'] in MR else [p for l in r['g'] if len(l) > 1 for p in corta(simp(l))]
         g = [l for l in g if len(l) > 1]
         if g: o = {'g': g, 'c': r['c']}
     elif i['k'] in FORA:
