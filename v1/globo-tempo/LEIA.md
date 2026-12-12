@@ -220,3 +220,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 ## 2026-12-12 — Globo do Tempo 1.7.3
 - Só troca o DV (20261212-1900) para os navegadores pegarem os dados novos da revisão rota a rota.
 - Desfazer: voltar para globo-tempo-1.7.2.js.
+- (12/12) commit extra para acordar o build do Worker (1.7.3).
