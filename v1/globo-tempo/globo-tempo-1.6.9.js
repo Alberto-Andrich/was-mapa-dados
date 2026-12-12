@@ -1,5 +1,5 @@
 /* WAS · Globo do Tempo 1.6.9 (12/12/2026, pedido do Alberto)
-   1.6.9: rota já desenhada = uma linha só, fina e semitransparente (sem contorno escuro e sem brilho); o contorno fica só na linha que está sendo desenhada.
+   1.6.9: rota já desenhada = uma linha só, fina e semitransparente (sem contorno escuro e sem brilho); o contorno fica só na linha que está sendo desenhada, que some em fade 0,5 s depois de terminar.
    1.6.8: o tutorial (.was-tut) não fica mais escondido no modo cronológico: o tutorial cronológico (mapa-tutorial-2.0.0.js) aparece.
    1.6.7: todas as rotas em azul #8cc4e0 (o amarelo sumia sobre o gelo), com contorno escuro fino por baixo; botões Anterior/Próximo
           ao lado de Assistir (e setas ← →); ganchos do tutorial (window.wasTutorial) e botão "? Como usar este mapa" no painel;
@@ -239,6 +239,7 @@ function animaRota(i,dur,solo,atraso){var it=DATA.itens[i];if(!it||it.p||!map.ge
 var FADE=1100;
 function quadroAn(t){AN.raf=0;var src=map&&map.getSource('wt-an-s');if(!src){AN.L=[];return}var fs=[],acabou=false;
   AN.L=AN.L.filter(function(e){var x=Math.max(0,Math.min(1,(t-e.t0)/e.dur)),f=x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
+    if(!e.fade0&&t>=e.t0+e.dur+500)e.fade0=t;// 1.6.9: terminou de desenhar → a linha grossa some e fica só a linha fina
     e.o=e.fade0?Math.max(0,1-(t-e.fade0)/FADE):1;if(e.fade0&&e.o<=0){acabou=true;return false}
     fs=fs.concat(corteRota(e,f));return true});
   src.setData({type:'FeatureCollection',features:fs});if(acabou){anIds();if(DATA&&ui.r)aplicaAno()}
