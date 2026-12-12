@@ -72,7 +72,7 @@ function reguaCamada(){if(CAM==='tudo'||!DATA){SEG=SEG0;MARCAS=MARCAS0;return}
   var n=u.length,K=[[0,a]];u.forEach(function(y,i){var r=n>1?i/(n-1):0.5,l=(y-a)/(b-a);K.push([1000*(0.03+0.94*(0.6*r+0.4*l)),y])});K.push([1000,b]);
   var S=[];for(var i=1;i<K.length;i++){if(K[i][0]>K[i-1][0]&&K[i][1]>K[i-1][1])S.push([K[i-1][0],K[i][0],K[i-1][1],K[i][1]])}SEG=S.length?S:SEG0;
   var span=b-a,st=span>200000?100000:span>20000?10000:span>5000?1000:span>800?100:span>150?10:span>40?5:1,M=[];
-  [0,0.18,0.36,0.54,0.72,0.9,1].forEach(function(f){var y=f===0?Math.ceil(p2y(15)/st)*st:f===1?Math.floor(p2y(985)/st)*st:Math.round(p2y(f*1000)/st)*st;if(!M.length||y>M[M.length-1])M.push(y)});MARCAS=M}
+  [0,0.12,0.25,0.37,0.5,0.62,0.75,0.87,1].forEach(function(f){var y=f===0?Math.ceil(p2y(15)/st)*st:f===1?Math.floor(p2y(985)/st)*st:Math.round(p2y(f*1000)/st)*st;if(!M.length||y>M[M.length-1])M.push(y)});MARCAS=M}
 function p2y(p){for(var i=0;i<SEG.length;i++){var g=SEG[i];if(p<=g[1]||i==SEG.length-1){return g[2]+(Math.max(g[0],Math.min(g[1],p))-g[0])/(g[1]-g[0])*(g[3]-g[2])}}}
 function y2p(y){for(var i=0;i<SEG.length;i++){var g=SEG[i];if(y<=g[3]||i==SEG.length-1){return g[0]+(Math.max(g[2],Math.min(g[3],y))-g[2])/(g[3]-g[2])*(g[1]-g[0])}}}
 function anoTxt(y){y=Math.round(y);if(y<=-10000){var n=-y,m=n>=1e6,t=m?(n/1e6).toFixed(1).replace(/\.0$/,''):String(Math.round(n/1000));if(L!=1)t=t.replace('.',',');return t+(m?s('mi'):s('mil'))+' '+s('ac')}return y<0?(-y)+' '+s('ac'):String(y)}
@@ -428,7 +428,7 @@ function liga(opc){
       var idx=-1;if(opc.fato){for(var i=0;i<DATA.itens.length;i++)if(DATA.itens[i].id===opc.fato){idx=i;break}}
       if(idx>=0){var it=DATA.itens[idx],bx=caixa(it);pos=y2p(it.y+0.5);aplicaAno();card(idx,true)}
       else if(opc.de!=null&&opc.ate!=null&&!isNaN(opc.de)&&!isNaN(opc.ate)){poePer(opc.de,opc.ate);map.easeTo({center:[-25,20],zoom:(liga.minZ!=null?liga.minZ:map.getMinZoom()),duration:reduz?0:1500})}
-      else{pos=y2p(opc.ano!=null&&!isNaN(opc.ano)?opc.ano:1500);anoAnt=null;aplicaAno();map.easeTo({center:[-25,20],zoom:(liga.minZ!=null?liga.minZ:map.getMinZoom()),duration:reduz?0:1500})}
+      else{pos=opc.ano!=null&&!isNaN(opc.ano)?y2p(opc.ano):(CAM==='tudo'?y2p(1500):1000);anoAnt=null;aplicaAno();map.easeTo({center:[-25,20],zoom:(liga.minZ!=null?liga.minZ:map.getMinZoom()),duration:reduz?0:1500})}
     }).catch(function(){liga.em=false;document.documentElement.classList.remove('was-tempo-ini');ld.textContent=s('falha');setTimeout(function(){ld.remove()},4000)});
   });
 }
