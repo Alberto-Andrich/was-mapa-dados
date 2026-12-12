@@ -79,16 +79,16 @@ function caixa(it){var a=[180,90,-180,-90],ps=it.p?[it.p]:[].concat.apply([],it.
 function monta(){
   FEAT={type:'FeatureCollection',features:DATA.itens.map(function(it,i){
     var g=it.p?{type:'Point',coordinates:it.p}:{type:'MultiLineString',coordinates:it.g};
-    return {type:'Feature',id:i,geometry:g,properties:{i:i,y:it.y,y2:it.y2,imp:it.imp,c:it.p?CORP:(CORES[it.c]||'#e3cb93')}}})};
+    return {type:'Feature',id:i,geometry:g,properties:{ln:it.p?0:1,i:i,y:it.y,y2:it.y2,imp:it.imp,c:it.p?CORP:(CORES[it.c]||'#e3cb93')}}})};
 }
 
 // ---------- camadas ----------
 function poeCamadas(){
   if(!map.getSource('wt'))map.addSource('wt',{type:'geojson',data:FEAT});
-  if(!map.getLayer('wt-brilho'))map.addLayer({id:'wt-brilho',type:'line',source:'wt',filter:['==',['geometry-type'],'MultiLineString'],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':['get','c'],'line-width':['interpolate',['linear'],['zoom'],1,6,6,12],'line-blur':6,'line-opacity':0}});
-  if(!map.getLayer('wt-l'))map.addLayer({id:'wt-l',type:'line',source:'wt',filter:['==',['geometry-type'],'MultiLineString'],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':['get','c'],'line-width':['interpolate',['linear'],['zoom'],1,['+',0.8,['*',0.25,['get','imp']]],6,['+',2,['*',0.5,['get','imp']]]],'line-opacity':0.3}});
+  if(!map.getLayer('wt-brilho'))map.addLayer({id:'wt-brilho',type:'line',source:'wt',filter:['==',['get','ln'],1],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':['get','c'],'line-width':['interpolate',['linear'],['zoom'],1,6,6,12],'line-blur':6,'line-opacity':0}});
+  if(!map.getLayer('wt-l'))map.addLayer({id:'wt-l',type:'line',source:'wt',filter:['==',['get','ln'],1],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':['get','c'],'line-width':['interpolate',['linear'],['zoom'],1,['+',0.8,['*',0.25,['get','imp']]],6,['+',2,['*',0.5,['get','imp']]]],'line-opacity':0.3}});
   if(!map.getLayer('wt-sel'))map.addLayer({id:'wt-sel',type:'line',source:'wt',filter:['==',['get','i'],-1],layout:{'line-cap':'round','line-join':'round'},paint:{'line-color':'#ffffff','line-width':['interpolate',['linear'],['zoom'],1,3,6,6],'line-opacity':0.95}});
-  if(!map.getLayer('wt-p'))map.addLayer({id:'wt-p',type:'circle',source:'wt',filter:['==',['geometry-type'],'Point'],paint:{'circle-color':CORP,'circle-radius':['+',3,['get','imp']],'circle-stroke-color':'#1a1205','circle-stroke-width':1.2,'circle-opacity':0.4,'circle-stroke-opacity':0.4}});
+  if(!map.getLayer('wt-p'))map.addLayer({id:'wt-p',type:'circle',source:'wt',filter:['==',['get','ln'],0],paint:{'circle-color':CORP,'circle-radius':['+',3,['get','imp']],'circle-stroke-color':'#1a1205','circle-stroke-width':1.2,'circle-opacity':0.4,'circle-stroke-opacity':0.4}});
 }
 function tiraCamadas(){['wt-p','wt-sel','wt-l','wt-brilho'].forEach(function(id){if(map.getLayer(id))map.removeLayer(id)});if(map.getSource('wt'))map.removeSource('wt')}
 function escondeConteudo(){visAntes={};map.getStyle().layers.forEach(function(l){if(CONTEUDO.test(l.id)){visAntes[l.id]=map.getLayoutProperty(l.id,'visibility')||'visible';map.setLayoutProperty(l.id,'visibility','none')}})}
@@ -97,9 +97,9 @@ function mostraConteudo(){Object.keys(visAntes).forEach(function(id){if(map.getL
 function aplicaAno(){
   ano=p2y(pos);var w=janela(pos),y0=ano-w;
   var ate=['<=',['get','y'],ano],rec=['>=',['get','y2'],y0];
-  map.setFilter('wt-l',['all',['==',['geometry-type'],'MultiLineString'],ate]);
-  map.setFilter('wt-brilho',['all',['==',['geometry-type'],'MultiLineString'],ate,rec]);
-  map.setFilter('wt-p',['all',['==',['geometry-type'],'Point'],ate]);
+  map.setFilter('wt-l',['all',['==',['get','ln'],1],ate]);
+  map.setFilter('wt-brilho',['all',['==',['get','ln'],1],ate,rec]);
+  map.setFilter('wt-p',['all',['==',['get','ln'],0],ate]);
   map.setPaintProperty('wt-l','line-opacity',['case',rec,0.95,0.28]);
   map.setPaintProperty('wt-brilho','line-opacity',0.55);
   map.setPaintProperty('wt-p','circle-opacity',['case',rec,1,0.35]);
