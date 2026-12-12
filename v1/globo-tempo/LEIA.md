@@ -75,3 +75,11 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - O iPad do Alberto ainda mostrava os "paralelos" e o globo sem deslocar: o navegador guardou cópias antigas do `globo-tempo-1.3.0.js` e do `globo-tempo-dados.json` (o 1.3.0 foi alterado várias vezes com o mesmo nome). Regra daqui em diante: toda mudança publicada ganha número novo; os dados são pedidos com `?v=` (constante DV no script, mudar a cada nova geração dos dados).
 - Rotas: o gerador agora usa o traçado do próprio Mapa da aventura (`mapa-rotas.json`, 300 rotas), com a mesma regra dele para o meridiano de 180° (desenrola + corta). Antes usava o traçado resumido de `rotas-indice.json`.
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.3.0.js`.
+
+## 2026-12-12 — Globo do Tempo 1.4.0 (pedidos do Alberto às 11h07)
+- Assistir anda por fatos, não por anos: cada ponto fica ~0,65 s e cada rota ~metade do tempo do seu desenho (mín. 0,9 s), qualquer que seja a distância em anos até o fato seguinte.
+- Cada rota que entra é desenhada do início ao fim com a bolinha na ponta, em 1,6 a 6 s conforme o tamanho; várias podem estar sendo desenhadas ao mesmo tempo. Ao terminar, ela fica na camada normal.
+- Esmaecimento: só os 10 fatos mais recentes ficam em destaque; os anteriores ficam bem transparentes (rotas 13%, pontos 16%, mais finos e menores). Não se acumulam mais em destaque.
+- Botão de velocidade 1×, 2×, 4×, 8× ao lado do contador.
+- "Tasman" e "Earhart" com traçado errado no iPad: era cópia antiga dos dados no navegador; resolvido pelo `?v=` desde a 1.3.1.
+- Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.3.1.js`.
