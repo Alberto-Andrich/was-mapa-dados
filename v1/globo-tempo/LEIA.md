@@ -83,3 +83,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Botão de velocidade 1×, 2×, 4×, 8× ao lado do contador.
 - "Tasman" e "Earhart" com traçado errado no iPad: era cópia antiga dos dados no navegador; resolvido pelo `?v=` desde a 1.3.1.
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.3.1.js`.
+- Regra: nenhuma alteração em arquivo .js já publicado; sempre um número novo.
