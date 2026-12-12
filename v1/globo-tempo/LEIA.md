@@ -123,3 +123,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - A rota em desenho e a rota escolhida mostram o título completo no globo.
 - Rotas polares (Norge, Itália/Nobile, Peary, Byrd, Fuchs…): o traçado do mapa plano corta a latitude em 85° na passagem do meridiano de 180° e liga pontos distantes em linha de latitude; no globo isso virava uma volta em torno do polo. O gerador agora insere pontos pelo arco de círculo máximo a cada ~2° (função `densa`) e não corta mais em 85°. Norge e Itália passam por cima do polo. Dados com DV=20261212-1300.
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.6.2.js` (os dados novos funcionam também nas versões anteriores).
+- 1.6.3 também: velocidade numa lista de escolha (0,25×, 0,5×, 1×, 2×, 4×), sem precisar clicar em sequência.
