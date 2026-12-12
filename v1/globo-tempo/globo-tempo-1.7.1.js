@@ -57,7 +57,7 @@
 (function(){
 'use strict';
 if(window.__wasGloboTempo)return;window.__wasGloboTempo=1;
-var DV='20261212-1700';var VEL=1,PL=null,EVS=null;// versão dos dados: mudar sempre que o globo-tempo-dados.json mudar
+var DV='20261212-1615';var VEL=1,PL=null,EVS=null;// versão dos dados: mudar sempre que o globo-tempo-dados.json mudar
 var SC=document.currentScript&&document.currentScript.src||'';
 var BASE=SC?SC.replace(/[^\/]*$/,''):'https://was-mapa-dados.albertoandrich.workers.dev/v1/globo-tempo/';
 var path=location.pathname,L=/^\/en(\/|$)/.test(path)?1:/^\/es(\/|$)/.test(path)?2:/^\/fr(\/|$)/.test(path)?3:0;
