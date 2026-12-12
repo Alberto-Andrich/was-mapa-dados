@@ -68,3 +68,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Destaques em vermelho (#c4372b; texto #f26b5e), como no Mapa da aventura, no lugar do amarelo.
 - Computador e tablet deitado: a ficha vira um painel colado à direita, do fio vermelho do menu até o rodapé; o globo, a barra, a legenda e os botões do mapa (zoom, Tempo, ×) se deslocam e ficam centralizados no espaço que sobra. Celular e tablet em pé continuam com a ficha embaixo.
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.2.0.js`.
+- 1.3.0 (ajuste): celular e tablet em pé mostram a ficha logo acima da barra, na largura da tela; a barra não cobre mais os botões do mapa (zoom e Tempo).
