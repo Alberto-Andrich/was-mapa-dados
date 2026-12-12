@@ -62,3 +62,9 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Ritmo pelos fatos: o Assistir desacelera onde há muitos fatos e acelera nos vazios (cerca de 2,5 min no total).
 - Período: botão "Período" abre ida e volta (dois controles na régua ou os anos digitados); mostra só os fatos do período, e o Assistir anda dentro dele. URL: ?modo=tempo&de=1850&ate=1920&camada=polos
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.1.1.js` (os dados novos continuam compatíveis com as versões anteriores).
+
+## 2026-12-12 — Globo do Tempo 1.3.0 (pedidos do Alberto às 10h13)
+- Linhas falsas em forma de "paralelo": 26 rotas cruzam o meridiano de 180° (Mundo por Terra 1 e 2, Magalhães, Drake, Cook, Tasman, Amundsen, Belov e outras). No globo, o trecho que pula de +180 para −180 era ligado pelo caminho longo, dando a volta no planeta ao longo de um paralelo. O gerador agora corta a linha no 180° (função `corta` em ferramentas/globo_tempo.py).
+- Destaques em vermelho (#c4372b; texto #f26b5e), como no Mapa da aventura, no lugar do amarelo.
+- Computador e tablet deitado: a ficha vira um painel colado à direita, do fio vermelho do menu até o rodapé; o globo, a barra, a legenda e os botões do mapa (zoom, Tempo, ×) se deslocam e ficam centralizados no espaço que sobra. Celular e tablet em pé continuam com a ficha embaixo.
+- Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.2.0.js`.

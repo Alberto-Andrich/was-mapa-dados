@@ -19,6 +19,18 @@ def simp(line, tol=0.5):
     for p in line[1:-1]:
         if abs(p[0]-out[-1][0]) + abs(p[1]-out[-1][1]) >= tol: out.append(p)
     out.append(line[-1]); return [q(p) for p in out]
+def corta(line):
+    """Divide a linha onde ela cruza o meridiano de 180°: sem isso o globo liga os dois lados pelo caminho longo e desenha um 'paralelo' falso."""
+    partes = [[line[0]]]
+    for a, b in zip(line, line[1:]):
+        if abs(b[0] - a[0]) > 180:
+            b2 = b[0] + (360 if a[0] > 0 else -360)  # b no mesmo lado de a
+            lado = 180 if a[0] > 0 else -180
+            t = (lado - a[0]) / (b2 - a[0]) if b2 != a[0] else 0
+            lat = round(a[1] + t * (b[1] - a[1]), 2)
+            partes[-1].append([lado, lat]); partes.append([[-lado, lat]])
+        partes[-1].append(b)
+    return [p for p in partes if len(p) > 1]
 def quatro(arr):
     a = list(arr[:3]); return a + [FR.get(fnv(a[0]), a[0])]
 itens = []
@@ -26,7 +38,7 @@ for i in D['itens']:
     o = None
     if i['k'] == 'rota' and i['id'][2:] in RI:
         r = RI[i['id'][2:]]
-        g = [simp(l) for l in r['g'] if len(l) > 1]
+        g = [p for l in r['g'] if len(l) > 1 for p in corta(simp(l))]
         if g: o = {'g': g, 'c': r['c']}
     elif i['k'] in FORA:
         continue
