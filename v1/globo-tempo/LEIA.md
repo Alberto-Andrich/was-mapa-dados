@@ -142,3 +142,10 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Velocidades: 0,25×, 0,5×, 1×, 2×, 3× (sai o 4×). Continua 1× ao abrir.
 - Dados sem mudança (DV=20261212-1300).
 - Desfazer: voltar a carregar globo-tempo-1.6.4.js no rodapé da página do mapa.
+- (acréscimo 1.6.5) Fronteiras políticas visíveis no modo cronológico: a camada `fronteiras` do mapa fica branca a 55%, 0,9 px, tracejada; ao sair, volta ao estilo original.
+- (acréscimo 1.6.5) Botão "↗ Abrir a Linha do tempo da aventura" no painel da esquerda (4 línguas).
+
+## 2026-12-12 — Linha do tempo 1.8.6
+- Botão "🌍 Ver estes anos no Mapa da aventura" ao lado dos temas: abre o mapa cronológico com o período que está na tela (?modo=tempo&de=…&ate=…).
+- O link de cada fato passa a dizer "Ver no mapa cronológico" (PT/EN/ES/FR).
+- Desfazer: voltar a carregar linha-do-tempo-1.8.5.js (embed da home e página da Linha do tempo).
