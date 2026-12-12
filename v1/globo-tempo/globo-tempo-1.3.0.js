@@ -281,13 +281,14 @@ function fechaGaveta(){var pl=document.querySelector('.wasmapa section.palco');i
 function painel(on,ja){var h=document.documentElement,w=largPainel();h.classList.toggle('wt-folha',!ehPainel());on=!!on&&ehPainel();
   if(on){h.style.setProperty('--wtp',w+'px');h.classList.add('wt-pn')}else h.classList.remove('wt-pn');
   if(map&&painel.r!==(on?w:0)){painel.r=on?w:0;var pd={top:0,bottom:0,left:0,right:painel.r};if(ja||reduz)map.setPadding(pd);else map.easeTo({padding:pd,duration:500})}}
-function fechaCard(){if(ui.card){ui.card.remove();ui.card=null;setTimeout(function(){if(!ui.card)painel(false)},0)}var tinha=sel!=null;sel=null;if(map.getLayer('wt-sel'))map.setFilter('wt-sel',['==',['get','i'],-1]);if(tinha)paraAn();if(ui.agora&&agoraI>=0)ui.agora.hidden=false;if(DATA&&ui.r)aplicaAno();urlPoe()}
+function fechaCard(){if(ui.card){ui.card.remove();ui.card=null;setTimeout(function(){if(!ui.card){painel(false);if(voaPara.pad){voaPara.pad=false;painel.r=0;map.easeTo({padding:{top:0,bottom:0,left:0,right:0},duration:reduz?0:500})}}},0)}var tinha=sel!=null;sel=null;if(map.getLayer('wt-sel'))map.setFilter('wt-sel',['==',['get','i'],-1]);if(tinha)paraAn();if(ui.agora&&agoraI>=0)ui.agora.hidden=false;if(DATA&&ui.r)aplicaAno();urlPoe()}
 function voaPara(bx){var c=null;try{c=map.cameraForBounds([[bx[0],bx[1]],[bx[2],bx[3]]],{padding:pad(),maxZoom:2.5})}catch(e){}
   if(!c){c={center:[(bx[0]+bx[2])/2,(bx[1]+bx[3])/2],zoom:0}}
   // No globo, o MapLibre amplia o planeta perto dos polos (zoom igual ao da escala de Mercator naquela latitude).
   // Por isso trabalhamos com o "zoom equivalente no equador" e compensamos pela latitude do centro.
   var lat=Math.max(-85,Math.min(85,c.center.lat!=null?c.center.lat:c.center[1])),k=Math.log2(Math.cos(lat*Math.PI/180)),zeq=(c.zoom||0)-k;
-  zeq=Math.max(zMinEq(),Math.min(2.5,zeq));map.easeTo({center:c.center,zoom:zeq+k,bearing:0,duration:reduz?0:1400})}
+  zeq=Math.max(zMinEq(),Math.min(2.5,zeq));var pd=pad();pd.top-=40;pd.bottom-=40;pd.left=0;pd.right=ehPainel()?largPainel():0;voaPara.pad=true;
+  map.easeTo({center:c.center,zoom:zeq+k,bearing:0,padding:pd,duration:reduz?0:1400})}
 function zMinEq(){return (liga.minZ!=null?liga.minZ:2)-0.25}
 function pad(){if(ehPainel())return {top:70,bottom:200,left:40,right:40};var b=(ui.bar?ui.bar.offsetHeight:150)+22;return {top:96,bottom:Math.round(b+innerHeight*0.36+16),left:24,right:innerWidth<600?24:130}}
 function card(i,voa){
