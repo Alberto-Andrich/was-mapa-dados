@@ -229,11 +229,12 @@ function aplicaAno(){
   var ate=['<=',['get','y'],ano],dep=['>=',['get','y2'],lo],rec=['>=',['get','y2'],y0];
   var nAn=['!',['in',['get','i'],['literal',AN.ids||[]]]];
   map.setFilter('wt-l',com(['==',['get','ln'],1],ate,dep,nAn));
-  map.setFilter('wt-brilho',com(['==',['get','ln'],1],ate,rec,nAn));
+  var recL=tocando?['==',['get','i'],-1]:rec;
+  map.setFilter('wt-brilho',com(['==',['get','ln'],1],ate,recL,nAn));
   map.setFilter('wt-p',com(['==',['get','ln'],0],ate,dep));
-  map.setPaintProperty('wt-l','line-opacity',['case',rec,1,0.13]);
-  map.setPaintProperty('wt-l','line-color',['case',rec,['get','c'],'#93a4b8']);
-  map.setPaintProperty('wt-l','line-width',['interpolate',['linear'],['zoom'],1,['case',rec,['+',1.4,['*',0.35,['get','imp']]],0.6],6,['case',rec,['+',3,['*',0.6,['get','imp']]],1.1]]);
+  map.setPaintProperty('wt-l','line-opacity',['case',recL,1,0.13]);
+  map.setPaintProperty('wt-l','line-color',['case',recL,['get','c'],'#93a4b8']);
+  map.setPaintProperty('wt-l','line-width',['interpolate',['linear'],['zoom'],1,['case',recL,['+',1.4,['*',0.35,['get','imp']]],0.6],6,['case',recL,['+',3,['*',0.6,['get','imp']]],1.1]]);
   map.setPaintProperty('wt-brilho','line-opacity',0.6);
   map.setPaintProperty('wt-p','circle-opacity',['case',rec,['-',1,['*',0.45,['get','fz']]],0.16]);
   map.setPaintProperty('wt-p','circle-stroke-opacity',['case',rec,1,0.12]);
