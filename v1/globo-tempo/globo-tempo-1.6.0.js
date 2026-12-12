@@ -1,6 +1,8 @@
 /* WAS · Globo do Tempo 1.6.0 (12/12/2026, pedido do Alberto)
    1.6.0: ao assistir, uma rota de cada vez; o globo gira suavemente acompanhando a bolinha que desenha a rota (sem trancos);
           a legenda do alto mostra a rota em desenho; esconde o desenho de rotas polares do Mapa da aventura (svg.was-pol).
+          Linha do tempo de ponta a ponta no rodapé, mais baixa; painéis laterais vão dela até o menu; ficha com metade da largura;
+          zoom, Tempo e créditos do mapa acima da linha do tempo.
    1.5.1: quando a barra fica estreita (dois painéis abertos), as datas da régua que se encostariam são escondidas.
    1.5.0: painel estreito à esquerda (como "Camadas e busca" do Mapa da aventura) com camadas, período, velocidade, giro e volta ao mapa;
           embaixo fica só a linha do tempo (ano, Assistir, régua, contador e instrução).
@@ -104,13 +106,16 @@ var css=document.createElement('style');css.textContent=[
 '.wt-dual input::-webkit-slider-thumb{pointer-events:auto;-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:#c4372b;border:2px solid #10141c;cursor:pointer}.wt-dual input::-moz-range-thumb{pointer-events:auto;width:20px;height:20px;border-radius:50%;background:#c4372b;border:2px solid #10141c;cursor:pointer}',
 '.wt-dual::before{content:"";position:absolute;left:0;right:0;top:12px;height:4px;border-radius:2px;background:#2b3546}.wt-dual b{position:absolute;top:12px;height:4px;background:#c4372b;border-radius:2px}',
 '.wt-velb{margin-left:auto;min-height:30px;padding:2px 10px}.wt-lado{border:0;background:none;color:#9fd0ff;font:600 12px Montserrat,system-ui,sans-serif;cursor:pointer;padding:2px 0 2px 10px}.wt-lado[hidden]{display:none}.wt-rod{display:flex;align-items:center;flex-wrap:wrap}',
-'html.wt-pn .wt-card{top:0;right:0;bottom:0;width:var(--wtp);max-height:none;border-radius:0;border:0;border-left:4px solid #c4372b;padding:22px 22px 28px;box-shadow:-8px 0 30px rgba(0,0,0,.45)}',
-'html.wt-pn .wt-card h3{font-size:20px}html.wt-pn .wt-card p{font-size:15px;line-height:1.6}',
+'html.wt-pn .wt-card{top:0;right:0;bottom:var(--wtb,80px);width:var(--wtp);max-height:none;border-radius:0;border:0;border-left:4px solid #c4372b;padding:16px 14px 20px;box-shadow:-8px 0 30px rgba(0,0,0,.45)}',
+'html.wt-pn .wt-card h3{font-size:16px}html.wt-pn .wt-card p{font-size:13.5px;line-height:1.55}html.wt-pn .wt-card a{font-size:13px}',
 'html.wt-pn{--wtpx:var(--wtp)}html.wt-lp{--wtlx:var(--wtl)}',
 'html.was-tempo .wt-agora{left:var(--wtlx,0px);right:var(--wtpx,0px)}',
-'html.was-tempo .wt-bar{left:calc(var(--wtlx,0px) + 12px);right:calc(var(--wtpx,0px) + 124px);width:auto;max-width:760px;margin:0 auto;transform:none}',
+'html.was-tempo .wt-bar{left:0;right:0;bottom:0;width:auto;max-width:none;margin:0;transform:none;border-radius:0;border:0;border-top:1px solid rgba(255,255,255,.14);padding:6px 14px 5px;box-shadow:0 -6px 24px rgba(0,0,0,.35);z-index:33}',
+'.wt-linha{display:flex;align-items:center;gap:14px}.wt-linha .wt-top{flex:0 0 auto;gap:10px}.wt-col{flex:1 1 auto;min-width:0}.wt-bar .wt-r{margin:0;height:24px}.wt-bar .wt-ano{font-size:22px;min-width:4.6em}.wt-bar .wt-b{min-height:34px;padding:4px 12px}',
+'.wt-base{display:flex;align-items:baseline;gap:14px;margin-top:1px}.wt-base .wt-rod{flex:0 0 auto}.wt-base .wt-dica{margin:0;font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}.wt-bar .wt-cnt{font-size:11.5px}',
+'html.was-tempo .wasmapa .ctrl{bottom:calc(var(--wtb,80px) + 12px)!important}html.was-tempo .wasmapa .maplibregl-ctrl-bottom-right,html.was-tempo .wasmapa .maplibregl-ctrl-bottom-left{bottom:var(--wtb,80px)!important}',
 '.wt-top{flex-wrap:nowrap}.wt-ano{margin-right:auto;min-width:0}.wt-bar .wt-top .wt-b{flex:0 0 auto;width:auto}',
-'.wt-lp{position:absolute;left:0;top:0;bottom:0;width:var(--wtl);z-index:32;background:rgba(10,14,22,.97);color:#eef2f7;border-right:1px solid rgba(255,255,255,.12);overflow-y:auto;padding:12px 12px 20px;box-sizing:border-box;font:13px/1.35 Montserrat,system-ui,sans-serif}',
+'.wt-lp{position:absolute;left:0;top:0;bottom:var(--wtb,80px);width:var(--wtl);z-index:32;background:rgba(10,14,22,.97);color:#eef2f7;border-right:1px solid rgba(255,255,255,.12);overflow-y:auto;padding:12px 12px 20px;box-sizing:border-box;font:13px/1.35 Montserrat,system-ui,sans-serif}',
 '.wt-lp[hidden]{display:none}.wt-lp h3{margin:0 28px 10px 0;font-size:14px;color:#f26b5e;display:flex;align-items:center;gap:6px}.wt-lp h4{margin:14px 0 6px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#8d9aac}',
 '.wt-lp .wt-x{right:4px;top:4px}.wt-lp .wt-cams{flex-direction:column;overflow:visible;gap:5px;margin:0}.wt-lp .wt-cam{width:100%;justify-content:flex-start;white-space:normal;text-align:left;border-radius:8px;min-height:34px;padding:5px 9px}',
 '.wt-lp .wt-b{display:block;width:100%;margin:0 0 6px;text-align:left}.wt-lp .wt-perp{margin:0 0 8px;gap:6px}.wt-lp .wt-perp input[type=number]{width:100%;box-sizing:border-box}.wt-lp .wt-perp span{flex-basis:100%;font-size:12px;color:#aab6c6}',
@@ -118,9 +123,9 @@ var css=document.createElement('style');css.textContent=[
 'html.wt-folha .wt-card{left:calc(var(--wtlx,0px) + 12px)!important}',
 'html.wt-pn .wasmapa .ctrl{right:calc(var(--wtp) + 16px)!important}html.wt-pn .wasmapa .mapa-area > a.sair{right:calc(var(--wtp) + 14px)!important}html.wt-pn .wasmapa .maplibregl-ctrl-bottom-right{right:var(--wtp)!important}',
 '.wasmapa .ctrl,.wt-bar,.wasmapa .mapa-area > a.sair{transition:right .3s ease,left .3s ease}',
-'html.wt-folha .wt-card{top:auto;left:12px;right:12px;width:auto;bottom:calc(var(--wtb,150px) + 22px);max-height:36vh}',
+'html.wt-folha .wt-card{top:auto;left:12px;right:12px;width:auto;bottom:calc(var(--wtb,80px) + 10px);max-height:36vh}',
 
-'@media(max-width:600px){html.was-tempo .wt-bar{left:8px;right:8px}.wt-lpb{top:auto;bottom:calc(var(--wtb,150px) + 16px)}.wt-lp{box-shadow:8px 0 30px rgba(0,0,0,.5)}html.was-tempo .wasmapa .ctrl{bottom:calc(var(--wtb,150px) + 16px)!important}}',
+'@media(max-width:600px){.wt-base .wt-dica{display:none}.wt-bar .wt-ano{font-size:18px;min-width:0}.wt-linha{gap:8px}.wt-lpb{top:auto;bottom:calc(var(--wtb,150px) + 16px)}.wt-lp{box-shadow:8px 0 30px rgba(0,0,0,.5)}html.was-tempo .wasmapa .ctrl{bottom:calc(var(--wtb,150px) + 16px)!important}}',
 '@media(max-width:600px){.wt-cams{margin-top:6px}.wt-perp input[type=number]{width:84px}}'
 ].join('\n');document.head.appendChild(css);
 
@@ -292,7 +297,8 @@ function montaUI(){
   ui.da.oninput=ui.db.oninput=sincDual;ui.da.onchange=ui.db.onchange=function(){poePer(+ui.pa.value,+ui.pb.value)};ui.sincDual=sincDual;
   [ui.pa,ui.pb].forEach(function(x){x.onkeydown=function(e){if(e.key==='Enter'){poePer(+ui.pa.value,+ui.pb.value);abrePer(false)}}});
   pp.append(el('span',null,s('de')),ui.pa,el('span',null,s('ate2')),ui.pb,ok,lp,dual,el('small',null,s('perDica')));
-  bar.append(top,ui.r,esc,rod,dica);
+  var col=el('div','wt-col');col.append(ui.r,esc);var linha=el('div','wt-linha');linha.append(top,col);var base=el('div','wt-base');base.append(rod,dica);
+  bar.append(linha,base);
   // painel da esquerda: camadas, período e opções
   var lp=el('aside','wt-lp');lp.setAttribute('aria-label',s('camada'));ui.lp=lp;
   var hx=el('button','wt-x','‹');hx.type='button';hx.setAttribute('aria-label',s('fecharP'));hx.title=s('fecharP');hx.onclick=function(){abreLP(false)};
@@ -319,23 +325,24 @@ function lpDoca(){return innerWidth>=700}
 function lw(){return ui.lp&&!ui.lp.hidden&&lpDoca()?LPW:0}
 var LPW=200;
 function abreLP(on){if(!ui.lp)return;ui.lp.hidden=!on;ui.lpb.hidden=on;var h=document.documentElement;h.style.setProperty('--wtl',LPW+'px');h.classList.toggle('wt-lp',on&&lpDoca());
-  if(map&&ativo)map.easeTo({padding:{top:0,bottom:0,left:lw(),right:painel.r||0},duration:reduz?0:400});if(on&&!lpDoca()){var b=ui.lp.querySelector('button');if(b)b.focus()}}
+  if(map&&ativo)map.easeTo({padding:{top:0,bottom:hb(),left:lw(),right:painel.r||0},duration:reduz?0:400});if(on&&!lpDoca()){var b=ui.lp.querySelector('button');if(b)b.focus()}}
 function ehPainel(){return innerWidth>=900||(innerWidth>=700&&innerWidth>innerHeight)}
-function largPainel(){return Math.round(Math.min(440,Math.max(320,innerWidth*0.34)))}
+function hb(){return ui.bar?ui.bar.offsetHeight:80}
+function largPainel(){return Math.round(Math.min(230,Math.max(190,innerWidth*0.17)))}
 function fechaGaveta(){var pl=document.querySelector('.wasmapa section.palco');if(pl&&pl.classList.contains('gaveta')){var fg=document.querySelector('.wasmapa .fechar-gaveta');if(fg)fg.click()}}
 function painel(on,ja){var h=document.documentElement,w=largPainel();h.classList.toggle('wt-folha',!ehPainel());on=!!on&&ehPainel();
   if(on){h.style.setProperty('--wtp',w+'px');h.classList.add('wt-pn')}else h.classList.remove('wt-pn');
-  if(map&&painel.r!==(on?w:0)){painel.r=on?w:0;var pd={top:0,bottom:0,left:lw(),right:painel.r};if(ja||reduz)map.setPadding(pd);else map.easeTo({padding:pd,duration:500})}}
-function fechaCard(){if(ui.card){ui.card.remove();ui.card=null;setTimeout(function(){if(!ui.card){painel(false);if(voaPara.pad){voaPara.pad=false;painel.r=0;map.easeTo({padding:{top:0,bottom:0,left:lw(),right:0},duration:reduz?0:500})}}},0)}var tinha=sel!=null;sel=null;if(map.getLayer('wt-sel'))map.setFilter('wt-sel',['==',['get','i'],-1]);if(tinha)paraAn();if(ui.agora&&agoraI>=0)ui.agora.hidden=false;if(DATA&&ui.r)aplicaAno();urlPoe()}
+  if(map&&painel.r!==(on?w:0)){painel.r=on?w:0;var pd={top:0,bottom:hb(),left:lw(),right:painel.r};if(ja||reduz)map.setPadding(pd);else map.easeTo({padding:pd,duration:500})}}
+function fechaCard(){if(ui.card){ui.card.remove();ui.card=null;setTimeout(function(){if(!ui.card){painel(false);if(voaPara.pad){voaPara.pad=false;painel.r=0;map.easeTo({padding:{top:0,bottom:hb(),left:lw(),right:0},duration:reduz?0:500})}}},0)}var tinha=sel!=null;sel=null;if(map.getLayer('wt-sel'))map.setFilter('wt-sel',['==',['get','i'],-1]);if(tinha)paraAn();if(ui.agora&&agoraI>=0)ui.agora.hidden=false;if(DATA&&ui.r)aplicaAno();urlPoe()}
 function voaPara(bx){var c=null;try{c=map.cameraForBounds([[bx[0],bx[1]],[bx[2],bx[3]]],{padding:pad(),maxZoom:2.5})}catch(e){}
   if(!c){c={center:[(bx[0]+bx[2])/2,(bx[1]+bx[3])/2],zoom:0}}
   // No globo, o MapLibre amplia o planeta perto dos polos (zoom igual ao da escala de Mercator naquela latitude).
   // Por isso trabalhamos com o "zoom equivalente no equador" e compensamos pela latitude do centro.
   var lat=Math.max(-85,Math.min(85,c.center.lat!=null?c.center.lat:c.center[1])),k=Math.log2(Math.cos(lat*Math.PI/180)),zeq=(c.zoom||0)-k;
-  zeq=Math.max(zMinEq(),Math.min(2.5,zeq));var pd=pad();pd.top-=40;pd.bottom-=40;pd.left=lw();pd.right=ehPainel()?largPainel():0;voaPara.pad=true;
+  zeq=Math.max(zMinEq(),Math.min(2.5,zeq));var pd=pad();pd.top=Math.max(20,pd.top-40);pd.bottom=Math.max(hb()+20,pd.bottom-40);pd.left=lw();pd.right=ehPainel()?largPainel():0;voaPara.pad=true;
   map.easeTo({center:c.center,zoom:zeq+k,bearing:0,padding:pd,duration:reduz?0:1400})}
 function zMinEq(){return (liga.minZ!=null?liga.minZ:2)-0.25}
-function pad(){if(ehPainel())return {top:70,bottom:200,left:40,right:40};var b=(ui.bar?ui.bar.offsetHeight:150)+22;return {top:96,bottom:Math.round(b+innerHeight*0.36+16),left:24,right:innerWidth<600?24:130}}
+function pad(){if(ehPainel())return {top:70,bottom:hb()+60,left:40,right:40};var b=hb()+10;return {top:96,bottom:Math.round(b+innerHeight*0.36+16),left:24,right:innerWidth<600?24:130}}
 function card(i,voa){
   fechaCard();sel=i;var it=DATA.itens[i];
   map.setFilter('wt-sel',['==',['get','i'],i]);animaRota(i,null,true);if(ui.agora)ui.agora.hidden=true;aplicaAno();
