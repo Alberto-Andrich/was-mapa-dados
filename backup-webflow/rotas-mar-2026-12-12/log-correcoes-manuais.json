@@ -1,0 +1,340 @@
+[
+{
+"id": "gerlache-belgica",
+"why": "partida corrigida: Antuérpia (Escalda) e Madeira, em vez de um ponto perto de Salvador (texto: saiu de Antuérpia; desceu pelo Rio)",
+"removed": [
+[
+-38,
+-12
+],
+[
+-42.948,
+-22.389
+],
+5
+],
+"new": [
+[
+4.4,
+51.23
+],
+[
+-42.9,
+-23.05
+],
+6
+]
+},
+{
+"id": "hudson-1607",
+"why": "partida: Londres pelo Tâmisa (antes a linha cruzava East Anglia)",
+"removed": [
+[
+-0.1,
+51.5
+],
+[
+-0.1,
+51.5
+],
+1
+],
+"new": [
+[
+-0.08,
+51.507
+],
+[
+1.1,
+51.5
+],
+7
+]
+},
+{
+"id": "hudson-1607",
+"why": "chegada: pelo Tâmisa até Londres (antes terminava no interior de Essex)",
+"removed": [
+[
+0.5,
+51.8
+],
+[
+0.5,
+51.8
+],
+1
+],
+"new": [
+[
+1.1,
+51.5
+],
+[
+-0.08,
+51.507
+],
+7
+]
+},
+{
+"id": "hudson-1608",
+"why": "partida: Londres pelo Tâmisa (antes começava em Essex)",
+"removed": [
+[
+0.8,
+51.7
+],
+[
+0.8,
+51.7
+],
+1
+],
+"new": [
+[
+-0.08,
+51.507
+],
+[
+1.1,
+51.5
+],
+7
+]
+},
+{
+"id": "hudson-1610",
+"why": "partida: Londres pelo Tâmisa e costa leste (antes a linha subia por terra, pelo meio da Inglaterra e da Escócia)",
+"removed": [
+[
+0.3,
+51.3
+],
+[
+-2.552,
+57.779
+],
+24
+],
+"new": [
+[
+-0.08,
+51.507
+],
+[
+1.1,
+51.5
+],
+7
+]
+},
+{
+"id": "frobisher-1576",
+"why": "partida: Londres pelo Tâmisa (antes cruzava Essex e Suffolk por terra)",
+"removed": [
+[
+-0.1,
+51.5
+],
+[
+1.48,
+52.649
+],
+7
+],
+"new": [
+[
+-0.08,
+51.507
+],
+[
+1.1,
+51.5
+],
+7
+]
+},
+{
+"id": "hudson-1609",
+"why": "partida: Amsterdã pelo Zuiderzee e Texel (antes cruzava a Holanda do Norte)",
+"removed": [
+[
+4.9,
+52.37
+],
+[
+4.9,
+52.37
+],
+1
+],
+"new": [
+[
+4.9,
+52.37
+],
+[
+4.65,
+53.1
+],
+5
+]
+},
+{
+"id": "pa-willem-barentsz-0-0",
+"why": "partida: Amsterdã pelo Zuiderzee e Texel (antes cruzava a Holanda do Norte)",
+"removed": [
+[
+4.9,
+52.37
+],
+[
+4.9,
+52.37
+],
+1
+],
+"new": [
+[
+4.9,
+52.37
+],
+[
+4.65,
+53.1
+],
+5
+]
+},
+{
+"id": "pa-willem-barentsz-0-1",
+"why": "partida: Amsterdã pelo Zuiderzee e Texel (antes cruzava a Holanda do Norte)",
+"removed": [
+[
+4.9,
+52.37
+],
+[
+4.9,
+52.37
+],
+1
+],
+"new": [
+[
+4.9,
+52.37
+],
+[
+4.65,
+53.1
+],
+5
+]
+},
+{
+"id": "pa-willem-barentsz-0-2",
+"why": "chegada: por Texel e o Zuiderzee até Amsterdã",
+"removed": [
+[
+4.9,
+52.37
+],
+[
+4.9,
+52.37
+],
+1
+],
+"new": [
+[
+4.65,
+53.1
+],
+[
+4.9,
+52.37
+],
+5
+]
+},
+{
+"id": "hall-deriva",
+"why": "início da deriva no mar perto da ilha Littleton (antes no gelo continental)",
+"removed": [
+[
+-70,
+78.4
+],
+[
+-68.327,
+76.399
+],
+3
+],
+"new": [
+[
+-73.1,
+78.35
+],
+[
+-72.0,
+77.6
+],
+2
+]
+},
+{
+"id": "franklin",
+"why": "costa oeste da Groenlândia até Disko (antes a linha cortava o manto de gelo)",
+"removed": [
+[
+-45.417,
+60.294
+],
+[
+-52.88,
+68.881
+],
+29
+],
+"new": [
+[
+-46.5,
+60.0
+],
+[
+-54.2,
+67.6
+],
+6
+]
+},
+{
+"id": "durville",
+"why": "Fiji: ponto movido do interior de Viti Levu para Levuka (Ovalau)",
+"removed": [
+[
+178.4,
+-17.8
+],
+[
+178.4,
+-17.8
+],
+1
+],
+"new": [
+[
+178.83,
+-17.68
+],
+[
+178.83,
+-17.68
+],
+1
+]
+}
+]
