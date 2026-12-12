@@ -44,3 +44,9 @@ A rota `bellingshausen` foi refeita inteira e conferida em Wikipedia ("First Rus
 - Ferramenta nova: `ferramentas/rotas_derivados.py`. Ela atualiza `g`, `km` e `bb` de rotas-indice, o `g` dos detalhes da linha do tempo e o `bb` da linha do tempo a partir do mapa-rotas. Foi rodada para todas as rotas, menos mpt*, porque esses índices ainda tinham os traçados antigos.
 
 Como desfazer: copie de volta os arquivos de `bellingshausen-antes/` para `v1/` (nos caminhos de origem: i18n/, linha-do-tempo/, globo-tempo/) e rode `python3 ferramentas/globo_tempo.py`. Se a linha do tempo tiver mudado depois, restaure só a rota e as entradas da Bellingshausen.
+
+## Revisão rota a rota (lotes)
+
+Antes de cada lote da revisão, os arquivos foram copiados para `revisao-loteN-antes/` (mapa-rotas, rotas-indice, mapa-paradas, rotas-paradas, detalhes e FR da linha do tempo, i18n/). O que mudou em cada rota, com a fonte, está em `REVISAO-ROTA-A-ROTA.md`.
+
+Como desfazer um lote: copie os arquivos de `revisao-loteN-antes/` de volta para `v1/` (i18n/ para `v1/i18n/`, os dois da linha do tempo para `v1/linha-do-tempo/`) e rode `python3 ferramentas/rotas_derivados.py` e `python3 ferramentas/globo_tempo.py`. Isso também desfaz os lotes posteriores; para desfazer só uma rota, copie apenas as entradas dela.
