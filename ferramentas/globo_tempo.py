@@ -11,6 +11,7 @@ D = json.load(open(f'{R}/linha-do-tempo/linha-do-tempo-dados.json'))
 det = json.load(open(f'{R}/linha-do-tempo/linha-do-tempo-detalhes.json'))['det']
 FR = json.load(open(f'{R}/linha-do-tempo/linha-do-tempo-fr.json'))['t']
 RI = {r['id']: r for r in json.load(open(f'{R}/rotas-indice.json'))['rotas']}
+MR = {r['id']: r['pts'] for r in json.load(open(f'{R}/mapa-rotas.json'))['rotas'] if r.get('pts')}  # traçado do Mapa da aventura (o mesmo que o mapa desenha)
 LUG = json.load(open(f'{R}/globo-tempo/lugares-fatos.json'))['f']  # lugar dos fatos sem ponto (precisão e/c/r/a/s/g)
 FORA = ('nasc', 'morte')  # nascimentos e mortes: ficam de fora por enquanto; depois viram uma camada própria
 def q(a, n=2): return [round(a[0], n), round(a[1], n)]
@@ -31,6 +32,29 @@ def corta(line):
             partes[-1].append([lado, lat]); partes.append([[-lado, lat]])
         partes[-1].append(b)
     return [p for p in partes if len(p) > 1]
+def desenrola(pts):
+    """Igual ao rtDesenrola do mapa-aventura: deixa a longitude contínua (sem pulos de 360°)."""
+    o = []; p = None
+    for x, y in pts:
+        if p is not None:
+            while x - p > 180: x -= 360
+            while x - p < -180: x += 360
+        o.append([x, y]); p = x
+    return o
+def partes180(u):
+    """Igual ao rtPartes do mapa-aventura: corta a linha contínua onde ela passa de um 'mundo' (-180..180) para o seguinte."""
+    import math
+    k = lambda x: math.floor((x + 180) / 360); cl = lambda y: max(-85, min(85, y))
+    segs = []; cur = []
+    for i, (x, y) in enumerate(u):
+        if i:
+            x0, y0 = u[i-1]; k0, k1 = k(x0), k(x)
+            if k0 != k1:
+                b = (k1 if k1 > k0 else k0) * 360 - 180; t = (b - x0) / (x - x0); yb = y0 + t * (y - y0)
+                cur.append([b - k0 * 360, cl(yb)]); segs.append(cur); cur = [[b - k1 * 360, cl(yb)]]
+        cur.append([x - k(x) * 360, y])
+    if len(cur) > 1: segs.append(cur)
+    return [s for s in segs if len(s) > 1]
 def quatro(arr):
     a = list(arr[:3]); return a + [FR.get(fnv(a[0]), a[0])]
 itens = []
@@ -38,7 +62,8 @@ for i in D['itens']:
     o = None
     if i['k'] == 'rota' and i['id'][2:] in RI:
         r = RI[i['id'][2:]]
-        g = [p for l in r['g'] if len(l) > 1 for p in corta(simp(l))]
+        g = [simp(l, 0.35) for l in partes180(desenrola(MR[r['id']]))] if r['id'] in MR else [p for l in r['g'] if len(l) > 1 for p in corta(simp(l))]
+        g = [l for l in g if len(l) > 1]
         if g: o = {'g': g, 'c': r['c']}
     elif i['k'] in FORA:
         continue

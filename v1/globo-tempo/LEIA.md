@@ -70,3 +70,8 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.2.0.js`.
 - 1.3.0 (ajuste): celular e tablet em pé mostram a ficha logo acima da barra, na largura da tela; a barra não cobre mais os botões do mapa (zoom e Tempo).
 - 1.3.0 (ajuste): perto dos polos o MapLibre aumenta o globo (iguala a escala de Mercator naquela latitude); por isso Amundsen, Scott e a Antártida abriam em close. O enquadramento agora compensa pela latitude e põe a rota no espaço livre (acima da ficha, ou à esquerda do painel). Durante o modo Tempo o zoom mínimo do mapa é liberado e volta ao normal ao sair. A gaveta "Camadas e busca" é fechada também quando abre depois (tablet em pé).
+
+## 2026-12-12 — Globo do Tempo 1.3.1
+- O iPad do Alberto ainda mostrava os "paralelos" e o globo sem deslocar: o navegador guardou cópias antigas do `globo-tempo-1.3.0.js` e do `globo-tempo-dados.json` (o 1.3.0 foi alterado várias vezes com o mesmo nome). Regra daqui em diante: toda mudança publicada ganha número novo; os dados são pedidos com `?v=` (constante DV no script, mudar a cada nova geração dos dados).
+- Rotas: o gerador agora usa o traçado do próprio Mapa da aventura (`mapa-rotas.json`, 300 rotas), com a mesma regra dele para o meridiano de 180° (desenrola + corta). Antes usava o traçado resumido de `rotas-indice.json`.
+- Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.3.0.js`.
