@@ -161,3 +161,12 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - A chave Geográfico | Cronológico se corrige sozinha se algo mudar o estado dela, e é refeita se outra cópia do script tiver deixado um botão antigo.
 - Desfazer: voltar a carregar globo-tempo-1.6.5.js no rodapé da página do mapa.
 - (1.6.6, ajuste antes de publicar) aproximação mais suave nas rotas: a rota ocupa ~50% do globo visível, raio mínimo 8°, zoom no equador até 4 (era 60%, 3°, 5); no teste o Shackleton ficou perto demais.
+
+## 2026-12-12 — Globo do Tempo 1.6.7 (pedidos do Alberto)
+- Todas as rotas do modo cronológico no azul das rotas marítimas do mapa geográfico (#8cc4e0): linhas, rota em desenho e ponta, destaque da rota escolhida (azul-claro), bolinha da caixinha e bolinha "Rotas" do painel. O amarelo sumia sobre o gelo da Antártida e da Groenlândia. Contorno escuro fino (#04070b, 30–35%) por baixo das rotas para destacar também sobre o mar (camadas `wt-lc` e `wt-an-c`). O esmaecimento das rotas antigas continua igual.
+- Botões Anterior (⏮) e Próximo (⏭) ao lado de Assistir, e setas ← → do teclado (mesmas regras do Espaço). Andam pela mesma sequência de fatos da reprodução (camada e período escolhidos), com a mesma câmera que centra o fato, desenho da rota ou pulso do ponto, e a caixinha. Assistindo, pulam e continuam assistindo dali; parado, mostram só aquele fato e continuam parados.
+- Dica da linha do tempo: "Espaço: assistir/pausar · ← →: anterior/próximo" nas 4 línguas.
+- Tutorial: ao abrir o modo cronológico, chama `wasTutorial.auto('cronologico')` (uma vez por carregamento da página), se o script do tutorial existir. Botão "? Como usar este mapa" no fim do painel da esquerda abre `wasTutorial.abrir('cronologico')` (fica escondido sem o script do tutorial).
+- Classes novas para o tutorial apontar: `.wt-play` (Assistir), `.wt-pv`, `.wt-nx`, `.wt-perb` (botão Período), `.wt-giro` (botão Girar), `.wt-ajuda`.
+- Links corrigidos: "Ler na Linha do tempo" da ficha agora vai para a home (`/#lt-<id>`, com /en, /es, /fr nas outras línguas) e o link do painel para `/#linha-do-tempo`. Antes apontavam para /sobre-a-was/linha-do-tempo, que é a história institucional da WAS.
+- Desfazer: voltar para 1.6.6 (carregar globo-tempo-1.6.6.js no rodapé da página do mapa).
