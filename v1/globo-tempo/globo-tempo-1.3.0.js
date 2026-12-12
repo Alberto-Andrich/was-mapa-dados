@@ -277,6 +277,7 @@ function poePer(a,b){para();RIT=null;LADO=[];
   ui.per.setAttribute('aria-pressed',String(!!PER||!ui.perp.hidden));agoraI=-1;aplicaAno();urlPoe()}
 function ehPainel(){return innerWidth>=900||(innerWidth>=700&&innerWidth>innerHeight)}
 function largPainel(){return Math.round(Math.min(440,Math.max(320,innerWidth*0.34)))}
+function fechaGaveta(){var pl=document.querySelector('.wasmapa section.palco');if(pl&&pl.classList.contains('gaveta')){var fg=document.querySelector('.wasmapa .fechar-gaveta');if(fg)fg.click()}}
 function painel(on,ja){var h=document.documentElement,w=largPainel();h.classList.toggle('wt-folha',!ehPainel());on=!!on&&ehPainel();
   if(on){h.style.setProperty('--wtp',w+'px');h.classList.add('wt-pn')}else h.classList.remove('wt-pn');
   if(map&&painel.r!==(on?w:0)){painel.r=on?w:0;var pd={top:0,bottom:0,left:0,right:painel.r};if(ja||reduz)map.setPadding(pd);else map.easeTo({padding:pd,duration:500})}}
@@ -330,7 +331,7 @@ function liga(opc){
     carrega().then(function(){
       ld.remove();liga.em=false;document.documentElement.classList.remove('was-tempo-ini');ativo=true;document.documentElement.classList.add('was-tempo');
       var bp=document.getElementById('projecao');antesGlobo=bp.getAttribute('aria-pressed')==='true';if(!antesGlobo)bp.click();
-      var fg=document.querySelector('.wasmapa .fechar-gaveta');if(fg&&fg.offsetParent)fg.click();
+      fechaGaveta();var nG=0,tG=setInterval(function(){if(!ativo||++nG>30){clearInterval(tG);return}fechaGaveta()},500);
       var pu=document.querySelector('.was-tut .pular');if(pu)try{pu.click()}catch(e){}
       escondeConteudo();poeCamadas();montaUI();map.on('styledata',mantemOculto);
       map.on('click',clique);
