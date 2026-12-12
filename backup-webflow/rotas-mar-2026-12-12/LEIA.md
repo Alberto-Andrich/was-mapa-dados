@@ -32,3 +32,15 @@ Não copie de volta o `globo-tempo-dados.json` deste backup. Ele é de antes da 
 - `antes-depois/*.png`: antes (vermelho) e depois (azul) de Gama, Magalhães, Zheng He, Cook, Franklin e Colombo.
 - `log-ajuste.json`: tudo o que o ajuste fez, rota por rota (trechos refeitos, pontos tirados ou movidos, trechos mantidos por serem rio ou travessia por terra).
 - `scripts/`: os scripts usados (geo.py, router.py, manual.py, fix.py, config.json). Eles precisam da Natural Earth 10m (`ne_10m_land`, `ne_10m_minor_islands`, `ne_10m_antarctic_ice_shelves_polys`, `ne_10m_lakes`, do repositório nvkelso/natural-earth-vector) e de shapely, rasterio, scikit-image e scipy.
+
+## Bellingshausen (segunda etapa, mesmo dia)
+
+A rota `bellingshausen` foi refeita inteira e conferida em Wikipedia ("First Russian Antarctic Expedition"), Te Ara (DNZB, biografia 1b17) e ADB. As datas estão no calendário gregoriano; as fontes russas usam o juliano, 12 dias antes.
+- Parte 1: Kronstadt (16/7/1819) → Copenhague → Portsmouth → Tenerife → Rio (nov. 1819) → Geórgia do Sul → Sandwich do Sul → ao longo do gelo (barreira vista em 28/1/1820, 69° S e 2° O) → Sydney (11/4/1820).
+- Parte 2: Sydney (20/5/1820) → Queen Charlotte Sound → estreito de Cook → Rapa → Tuamotu → Taiti → Vostok → Rakahanga → Ono-i-Lau (Fiji) → Sydney (set. 1820).
+- Parte 3: Sydney (12/11/1820) → ilha Macquarie → ao longo do gelo → ilha Pedro I (22/1/1821) → Terra de Alexandre I, vista do mar (29/1/1821) → Shetland do Sul → Rio (mar.–mai. 1821) → Lisboa → Copenhague → Kronstadt (5/8/1821).
+- As três partes começam onde a anterior termina, em Sydney, e vão todas pelo mar.
+- Também mudaram: as paradas (19, nos 4 idiomas), o `dados` ("Kronstadt, ida e volta · 19 paradas") e o `txt` nos 4 idiomas, em mapa-rotas, rotas-indice, i18n, detalhes e FR da linha do tempo.
+- Ferramenta nova: `ferramentas/rotas_derivados.py`. Ela atualiza `g`, `km` e `bb` de rotas-indice, o `g` dos detalhes da linha do tempo e o `bb` da linha do tempo a partir do mapa-rotas. Foi rodada para todas as rotas, menos mpt*, porque esses índices ainda tinham os traçados antigos.
+
+Como desfazer: copie de volta os arquivos de `bellingshausen-antes/` para `v1/` (nos caminhos de origem: i18n/, linha-do-tempo/, globo-tempo/) e rode `python3 ferramentas/globo_tempo.py`. Se a linha do tempo tiver mudado depois, restaure só a rota e as entradas da Bellingshausen.
