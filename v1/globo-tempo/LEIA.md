@@ -150,3 +150,13 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - O link de cada fato passa a dizer "Ver no mapa cronológico" (PT/EN/ES/FR).
 - Desfazer: voltar a carregar linha-do-tempo-1.8.5.js (embed da home e página da Linha do tempo).
 - (12/12 13h4x) commit extra para acordar o build do Worker.
+
+## 2026-12-12 — Globo do Tempo 1.6.6 (pedidos do Alberto: câmera e ritmo ao assistir)
+- Antes de cada fato o globo gira suavemente até deixá-lo no centro do globo visível (o centro continua respeitando os painéis pela margem do mapa). O giro e o zoom são um só movimento: se precisa afastar, afasta no começo; se precisa aproximar, aproxima no fim; nunca afasta além do que o próximo fato pede.
+- Pontos: zoom 1 nível acima do globo inteiro (com a compensação de latitude); o pulso acontece quando o giro termina.
+- Rotas: centro pela média esférica dos pontos (funciona em rotas que passam pelo polo) e "zoom na extensão": a rota ocupa ~60% do globo visível (mínimo 6° de raio, zoom no máximo 5), para rotas curtas ficarem legíveis. Rotas que cabem no globo são desenhadas com a câmera parada; rotas longas (raio > 30°) seguem a ponta, mantendo-a a até ~20° do centro.
+- Saiu a trava de ±55° de latitude da câmera (limite agora ±84°).
+- Ritmo (a 1×, tudo dividido pela velocidade): giro de 0,9 a 2 s conforme a distância e a mudança de zoom; ponto fica 3,5 s na tela (com o giro); rota = giro + desenho (mínimo 4 s, proporcional ao tamanho, máximo 14 s) + 0,6 s.
+- "Girar" só gira o globo antes do primeiro fato (depois a câmera centra cada fato).
+- A chave Geográfico | Cronológico se corrige sozinha se algo mudar o estado dela, e é refeita se outra cópia do script tiver deixado um botão antigo.
+- Desfazer: voltar a carregar globo-tempo-1.6.5.js no rodapé da página do mapa.
