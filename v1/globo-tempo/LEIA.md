@@ -149,3 +149,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Botão "🌍 Ver estes anos no Mapa da aventura" ao lado dos temas: abre o mapa cronológico com o período que está na tela (?modo=tempo&de=…&ate=…).
 - O link de cada fato passa a dizer "Ver no mapa cronológico" (PT/EN/ES/FR).
 - Desfazer: voltar a carregar linha-do-tempo-1.8.5.js (embed da home e página da Linha do tempo).
+- (12/12 13h4x) commit extra para acordar o build do Worker.
