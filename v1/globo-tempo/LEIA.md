@@ -208,3 +208,10 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Desfazer: voltar para 1.8.7 (no Webflow, a tag `<script>` da Linha do tempo de volta para `linha-do-tempo-1.8.7.js`).
 - (1.7.1, antes de publicar) DV='20261212-1615' para pegar os dados com as rotas de mar corrigidas (o ?v=20261212-1700 chegou a ser pedido quando o Worker ainda servia os dados anteriores).
 - (12/12) commit extra para acordar o build do Worker (1.7.1 DV).
+
+## 2026-12-12 — Globo do Tempo 1.7.2 (pedidos do Alberto: mapa limpo e paradas das rotas)
+- Sem os títulos dos fatos sobre o globo (camada `wt-nome` escondida; o título já está na caixinha). O clique em rotas e pontos continua pelas camadas invisíveis `wt-hit`/`wt-phit`.
+- No modo cronológico os nomes de lugares do mapa geográfico (camadas `nom-*`) ficam escondidos e voltam ao sair. As fronteiras continuam.
+- Paradas das rotas: quando a ponta da rota em desenho passa por uma parada, aparece uma bolinha branca com contorno escuro e o nome curto (11 px, sem sobreposição). Ficam enquanto a rota é a atual ou a escolhida (ficha, Anterior/Próximo) e somem em fade (1,1 s) quando começa o próximo fato. Camadas `wt-st-p` e `wt-st-n`.
+- Dados: `ferramentas/globo_tempo.py` ganhou a função `paradas_rota` (uma linha no montador dos itens): copia as paradas de `rotas-paradas.json` para o campo `st` de cada rota: `[lon, lat, fração do caminho, nome]` (nome = texto se igual nas 4 línguas, senão `[pt, en, es, fr]`), no máximo 12 por rota (ficam início, fim e as do meio mais espaçadas). A fração é medida como no globo, no ponto mais próximo do traçado, andando para a frente. 280 rotas com paradas, 1196 paradas; o arquivo passou de ~980 KB para ~1058 KB. DV=20261212-1745.
+- Desfazer: voltar para 1.7.1 (carregar globo-tempo-1.7.1.js no rodapé da página do mapa; os dados novos funcionam também na 1.7.1).

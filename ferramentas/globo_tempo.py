@@ -95,6 +95,47 @@ def partes180(u):
     return [s for s in segs if len(s) > 1]
 def quatro(arr):
     a = list(arr[:3]); return a + [FR.get(fnv(a[0]), a[0])]
+
+# ---------- paradas das rotas (globo 1.7.2): st = [[lon, lat, fração do caminho, nome], ...] na ordem da rota ----------
+# nome = texto quando é igual nas 4 línguas, senão [pt, en, es, fr]. A fração é medida como no globo (geoRota: dx escalado por cos(lat)),
+# no ponto mais próximo do traçado já simplificado, andando sempre para a frente (rotas de ida e volta não confundem a volta com a ida).
+try:
+    PAR = json.load(open(f'{R}/rotas-paradas.json'))['paradas']
+except Exception:
+    PAR = {}
+def paradas_rota(rid, g, maxi=12):
+    import math
+    S = PAR.get(rid) or []
+    if not S or not g: return None
+    seg, tot = [], 0.0
+    for l in g:
+        for a, b in zip(l, l[1:]):
+            dx = (b[0] - a[0]) * math.cos(math.radians((a[1] + b[1]) / 2)); dy = b[1] - a[1]; d = math.hypot(dx, dy)
+            seg.append((a, b, tot, d)); tot += d
+    if tot <= 0: return None
+    def perto(p, k0):
+        best = None
+        for k in range(k0, len(seg)):
+            a, b, acc, d = seg[k]; c = math.cos(math.radians(p[1]))
+            ax = ((a[0] - p[0] + 540) % 360 - 180) * c; ay = a[1] - p[1]; bx = ((b[0] - p[0] + 540) % 360 - 180) * c; by = b[1] - p[1]
+            vx, vy = bx - ax, by - ay; L2 = vx * vx + vy * vy; tt = 0 if L2 == 0 else max(0, min(1, -(ax * vx + ay * vy) / L2))
+            e = math.hypot(ax + tt * vx, ay + tt * vy)
+            if best is None or e < best[0] - 1e-9: best = (e, k, acc + tt * d)
+        return best
+    out, k0 = [], 0
+    for s in S:
+        b = perto(s, k0)
+        if b is None or b[0] > 3: b = perto(s, 0)  # parada fora da ordem: procura no traçado inteiro
+        if b is None: continue
+        if b[0] <= 3: k0 = b[1]
+        nm = s[3] if isinstance(s[3], dict) else {'pt': s[3]}
+        v = [nm.get(x) or nm.get('pt') or '' for x in ('pt', 'en', 'es', 'fr')]
+        out.append([round(s[0], 3), round(s[1], 3), round(min(1, b[2] / tot), 4), v[0] if len(set(v)) == 1 else v, s[2]])
+    if len(out) > maxi:  # muitas paradas: fica o início, o fim e as de meio mais espaçadas
+        ini = [o for o in out if o[4] in ('i', 'f')]; meio = [o for o in out if o[4] not in ('i', 'f')]; n = max(0, maxi - len(ini))
+        meio = [meio[round(j * (len(meio) - 1) / max(1, n - 1))] for j in range(n)] if n else []
+        keep = {id(o) for o in ini + meio}; out = [o for o in out if id(o) in keep]
+    return [o[:4] for o in out] or None
 itens = []
 for i in D['itens']:
     o = None
@@ -103,6 +144,7 @@ for i in D['itens']:
         g = [rdp(l, 0.03) for parte in MR[r['id']] for l in partes180(desenrola(densa(parte)))] if r['id'] in MR else [p for l in r['g'] if len(l) > 1 for p in corta(simp(l))]
         g = [l for l in g if len(l) > 1]
         if g: o = {'g': g, 'c': r['c']}
+        if g and paradas_rota(r['id'], g): o['st'] = paradas_rota(r['id'], g)  # paradas da rota (globo 1.7.2)
     elif i['k'] in FORA:
         continue
     elif 'p' in i:
