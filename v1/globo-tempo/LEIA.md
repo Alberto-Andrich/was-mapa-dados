@@ -103,3 +103,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.5.1.js`.
 - 1.6.0 enviado ao Worker.
 - 1.6.0 também (pedido das 12h16): linha do tempo de ponta a ponta, colada no rodapé e mais baixa (uma linha: ano, Assistir e régua; embaixo contador e instrução); painel da esquerda e ficha da direita vão da linha do tempo até o menu; ficha com metade da largura (190–230 px); zoom, Tempo e créditos do mapa ficam acima da linha do tempo; o globo se centraliza no espaço acima dela.
+- 1.6.0 final testado por injeção em 12/12 ~12h30.
