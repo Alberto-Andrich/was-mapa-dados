@@ -133,3 +133,12 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Tecla Espaço assiste/pausa (como o botão Assistir) enquanto o modo cronológico está aberto; não age em campos de texto/listas nem com Ctrl/Alt/Shift/Cmd. A dica da linha do tempo avisa nas 4 línguas.
 - Dados sem mudança (DV=20261212-1300).
 - Desfazer: voltar a carregar globo-tempo-1.6.3.js no rodapé da página do mapa.
+
+## 2026-12-12 — Globo do Tempo 1.6.5 (pedidos do Alberto)
+- A legenda de baixo (estilo filme) virou uma caixinha no canto de baixo à esquerda: logo acima da linha do tempo e ao lado do painel de camadas (com o painel recolhido, encosta na margem esquerda). Até 300 px de largura, com a data em vermelho, o título (até 3 linhas) e a camada do fato com a bolinha da cor do painel (nas rotas: "Rota · <tema>").
+- Mostra o que está sendo animado (rota em desenho ou ponto piscando); parada, mostra o fato escolhido ou o último fato importante. Clicar abre a ficha. A troca de conteúdo tem um fade curto.
+- Linha fina vermelha ("elástico", SVG por cima do mapa e abaixo dos painéis) liga a caixinha ao lugar no globo: ponto do fato; na rota, a ponta que está desenhando, ou o fim da rota quando parada. A ponta se move suave e a linha some em fade quando o lugar vai para o outro lado do globo (mais de ~85° do centro), sai da tela ou a caixinha some.
+- Celular/tablet em pé: a caixinha fica acima do botão "☰ Camadas" e deixa espaço para os botões do mapa à direita; com a ficha aberta, no celular a caixinha e a linha somem, no tablet a caixinha sobe acima da ficha.
+- Velocidades: 0,25×, 0,5×, 1×, 2×, 3× (sai o 4×). Continua 1× ao abrir.
+- Dados sem mudança (DV=20261212-1300).
+- Desfazer: voltar a carregar globo-tempo-1.6.4.js no rodapé da página do mapa.
