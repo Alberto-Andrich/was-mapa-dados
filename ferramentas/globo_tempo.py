@@ -1,5 +1,5 @@
 """Gera v1/globo-tempo/globo-tempo-dados.json a partir da Linha do tempo e das rotas do Mapa da aventura.
-Itens com lugar: rotas (k=rota, id x-<rota>, traçado de rotas-indice.json) e fatos com ponto (campo p).
+Itens com lugar: rotas (k=rota, id x-<rota>, traçado de rotas-indice.json), fatos com ponto (campo p) e fatos com lugar em globo-tempo/lugares-fatos.json (campo pr = precisão, quando não é exata).
 Uso: python3 ferramentas/globo_tempo.py   (rodar de novo sempre que a Linha do tempo ou as rotas mudarem)"""
 import json, os
 R = os.path.join(os.path.dirname(__file__), '..', 'v1')
@@ -11,6 +11,8 @@ D = json.load(open(f'{R}/linha-do-tempo/linha-do-tempo-dados.json'))
 det = json.load(open(f'{R}/linha-do-tempo/linha-do-tempo-detalhes.json'))['det']
 FR = json.load(open(f'{R}/linha-do-tempo/linha-do-tempo-fr.json'))['t']
 RI = {r['id']: r for r in json.load(open(f'{R}/rotas-indice.json'))['rotas']}
+LUG = json.load(open(f'{R}/globo-tempo/lugares-fatos.json'))['f']  # lugar dos fatos sem ponto (precisão e/c/r/a/s/g)
+FORA = ('nasc', 'morte')  # nascimentos e mortes: ficam de fora por enquanto; depois viram uma camada própria
 def q(a, n=2): return [round(a[0], n), round(a[1], n)]
 def simp(line, tol=0.5):
     out = [line[0]]
@@ -26,15 +28,20 @@ for i in D['itens']:
         r = RI[i['id'][2:]]
         g = [simp(l) for l in r['g'] if len(l) > 1]
         if g: o = {'g': g, 'c': r['c']}
+    elif i['k'] in FORA:
+        continue
     elif 'p' in i:
         o = {'p': q(i['p'], 3)}
+    elif i['id'] in LUG and LUG[i['id']][2] != 'g':
+        L = LUG[i['id']]; o = {'p': q(L[:2], 3)}
+        if L[2] != 'e': o['pr'] = L[2]
     if not o: continue
     d = det.get(i['id'], {})
     tt = d.get('h') or i['t']
     o.update({'id': i['id'], 'y': i['y'], 'y2': i.get('y2', i['y']), 'k': i['k'], 'th': i['th'], 'imp': i['imp'],
               't': quatro(tt) if len(tt) < 4 else tt[:4]})
-    if 'per' in i: o['per'] = quatro(i['per'])
-    elif 'dl' in i: o['per'] = quatro(i['dl'])
+    if i.get('per'): o['per'] = quatro(i['per'])
+    elif i.get('dl'): o['per'] = quatro(i['dl'])
     elif 'd' in i: o['d'] = i['d']
     if d.get('x'):
         x = d['x']; o['x'] = x[:4] if len(x) > 3 else quatro(x)

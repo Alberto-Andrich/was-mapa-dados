@@ -50,3 +50,15 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 ## 2026-12-12 — Globo do Tempo 1.1.1
 - Régua: o rótulo "1500 a.C." (e o "2000", na outra ponta) ficava metade fora do quadro; agora as pontas se alinham para dentro.
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.1.0.js`.
+
+## 2026-12-12 — Globo do Tempo 1.2.0 (pedidos do Alberto às 09h48 e 09h57)
+- Fatos da Linha do tempo no globo: 466 fatos ganharam lugar em `lugares-fatos.json` ([lon,lat,precisão]; e exato, c cidade/local, r região, a aproximado, s local de lançamento para fatos do espaço, g global = sem ponto). O gerador `ferramentas/globo_tempo.py` junta tudo em `globo-tempo-dados.json` (811 itens: 292 rotas + 519 pontos).
+- Nascimentos e mortes ficam de fora por enquanto (lista FORA no gerador); depois entram como camada.
+- Ao passar a data, o fato pisca no lugar (dois anéis), só no lado visível do globo, no máximo 6 ao mesmo tempo; os do outro lado viram o aviso "↻ N fatos do outro lado", que gira o globo até o mais importante. A câmera não segue mais os fatos sozinha.
+- Pontos com a cor do tema; lugar aproximado ou regional aparece como mancha suave.
+- Camadas, uma por vez: Tudo, Rotas e os 7 temas da Linha do tempo.
+- Botão Girar (ligado de início): o globo gira devagar enquanto se assiste.
+- Régua desde 1,8 milhão de anos (trecho de pré-história comprimido à esquerda).
+- Ritmo pelos fatos: o Assistir desacelera onde há muitos fatos e acelera nos vazios (cerca de 2,5 min no total).
+- Período: botão "Período" abre ida e volta (dois controles na régua ou os anos digitados); mostra só os fatos do período, e o Assistir anda dentro dele. URL: ?modo=tempo&de=1850&ate=1920&camada=polos
+- Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.1.1.js` (os dados novos continuam compatíveis com as versões anteriores).
