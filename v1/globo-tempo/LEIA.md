@@ -115,3 +115,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Velocidades: 0,5×, 1×, 2×, 4× (sai o 8×).
 - A rota anterior some em fade (1,1 s) assim que a próxima começa; depois fica só a versão discreta.
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.6.1.js`.
+- 1.6.2 testado por injeção: legenda e globo no mesmo centro (612 px), zoom/Tempo acima dos créditos.
