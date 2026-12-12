@@ -44,3 +44,5 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Nomes dos fatos no globo (os da época escolhida; no celular, só os mais importantes para não poluir). Tocar no nome abre a história.
 - Toque mais fácil: área de toque invisível larga em volta de cada rota e ponto; se o toque pega várias rotas, aparece uma lista "Qual destas histórias?".
 - Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.0.1.js`.
+- Ajustes da 1.1.0 feitos nos testes: no celular a ficha ocupa no máximo 34% da altura e o globo enquadra a rota acima dela; ao chegar pela Linha do tempo, o aviso "Carregando" aparece na hora e o tutorial do mapa fica fechado; as rotas do mapa normal continuam escondidas mesmo se o mapa as religar; o modo não abre duas vezes.
+- No espelho desde 12/12/2026 ~03h (Brasília). Site oficial não foi tocado.
