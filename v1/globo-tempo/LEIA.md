@@ -179,3 +179,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 ## 2026-12-12 — Globo do Tempo 1.6.9 (pedido do Alberto)
 - Rota que já terminou de ser desenhada: uma linha só, fina (0,9 a 1,6 px conforme o zoom) e semitransparente (55% nas recentes, 13% cinza nas antigas). Sem o contorno escuro (wt-lc) e sem o brilho (wt-brilho). O contorno continua só na linha em desenho; 0,5 s depois de terminar, a linha grossa some em fade e fica só a fina (vale também para a rota aberta pela ficha e para Anterior/Próximo).
 - Desfazer: voltar para globo-tempo-1.6.8.js.
+- (12/12) commit extra para acordar o build do Worker (1.6.9 final).
