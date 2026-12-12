@@ -71,7 +71,7 @@ var css=document.createElement('style');css.textContent=[
 '.wt-agora[hidden]{display:none}.wt-agora b{color:#e8b04a;font-weight:700;white-space:nowrap}.wt-agora span{overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}',
 '.wt-agora:focus-visible{outline:2px solid #e8b04a;outline-offset:2px}',
 '.wt-card ul{list-style:none;margin:6px 0 0;padding:0}.wt-card li button{display:block;width:100%;text-align:left;min-height:44px;margin:0 0 6px;padding:8px 10px;border-radius:7px;border:1px solid rgba(255,255,255,.14);background:#1b2433;color:#fff;font:600 14px/1.3 Montserrat,system-ui,sans-serif;cursor:pointer}.wt-card li button small{display:block;color:#e8b04a;font-weight:600;font-size:12px;margin-top:2px}.wt-card li button:focus-visible{outline:2px solid #e8b04a}',
-'@media(max-width:600px){.wt-bar{bottom:8px;padding:8px 10px 6px}.wt-ano{font-size:22px}.wt-dica{display:none}.wt-card{top:auto;bottom:150px;right:12px;max-height:calc(100% - 230px)}.wt-b{padding:6px 10px}.wt-agora{font-size:13px;top:40px;padding:6px 10px;max-width:calc(100% - 90px)}.wt-tit{display:none}.wt-top{flex-wrap:nowrap}.wt-ano{margin-right:auto}}'
+'@media(max-width:600px){.wt-bar{bottom:8px;padding:8px 10px 6px}.wt-ano{font-size:22px}.wt-dica{display:none}.wt-card{top:auto;bottom:150px;right:12px;max-height:34vh;padding:12px 14px}.wt-card h3{font-size:16px}.wt-card p{font-size:13.5px}.wt-b{padding:6px 10px}.wt-agora{font-size:13px;top:40px;padding:6px 10px;max-width:calc(100% - 90px)}.wt-tit{display:none}.wt-top{flex-wrap:nowrap}.wt-ano{margin-right:auto}}'
 ].join('\n');document.head.appendChild(css);
 
 // ---------- estado ----------
@@ -188,6 +188,7 @@ function montaUI(){
   alvo.appendChild(bar);ui.bar=bar;ui.alvo=alvo;
 }
 function fechaCard(){if(ui.card){ui.card.remove();ui.card=null}var tinha=sel!=null;sel=null;if(map.getLayer('wt-sel'))map.setFilter('wt-sel',['==',['get','i'],-1]);if(tinha)paraAn();if(ui.agora&&agoraI>=0)ui.agora.hidden=false;if(DATA&&ui.r)aplicaAno();urlPoe()}
+function pad(){return innerWidth<600?{top:96,bottom:Math.round(158+innerHeight*0.34),left:24,right:24}:{top:60,bottom:190,left:40,right:innerWidth>700?400:40}}
 function card(i,voa){
   fechaCard();sel=i;var it=DATA.itens[i];
   map.setFilter('wt-sel',['==',['get','i'],i]);animaRota(i);if(ui.agora)ui.agora.hidden=true;aplicaAno();
@@ -200,7 +201,7 @@ function card(i,voa){
   var a1=el('a',null,s('linha'));a1.href=PRE+'/sobre-a-was/linha-do-tempo#lt-'+encodeURIComponent(it.id);c.appendChild(a1);
   var a2=el('a',null,s('verMapa'));a2.href='#';a2.onclick=function(e){e.preventDefault();var b=caixa(it);desliga(function(){map.fitBounds([[b[0],b[1]],[b[2],b[3]]],{padding:80,maxZoom:6,duration:reduz?0:1400})})};c.appendChild(a2);
   ui.alvo.appendChild(c);ui.card=c;if(ui.agora)ui.agora.hidden=true;urlPoe();
-  if(voa){var bx=caixa(it);map.fitBounds([[bx[0],bx[1]],[bx[2],bx[3]]],{padding:{top:60,bottom:190,left:40,right:innerWidth>700?400:40},maxZoom:3.2,duration:reduz?0:1400})}
+  if(voa){var bx=caixa(it);map.fitBounds([[bx[0],bx[1]],[bx[2],bx[3]]],{padding:pad(),maxZoom:3.2,duration:reduz?0:1400})}
 }
 function clique(e){var b=TOQUE?18:8,f=map.queryRenderedFeatures([[e.point.x-b,e.point.y-b],[e.point.x+b,e.point.y+b]],{layers:['wt-nome','wt-phit','wt-hit']});
   if(!f.length)return;var vis={},lista=[],y0=ano-janela(pos);
@@ -240,7 +241,7 @@ function liga(opc){
       map.on('dragstart',mexe);map.on('dragend',solta);
       if(ui.bt){ui.bt.setAttribute('aria-pressed','true');ui.bt.classList.add('on')}
       var idx=-1;if(opc.fato){for(var i=0;i<DATA.itens.length;i++)if(DATA.itens[i].id===opc.fato){idx=i;break}}
-      if(idx>=0){var it=DATA.itens[idx],bx=caixa(it);pos=y2p(it.y+0.5);aplicaAno();card(idx);map.fitBounds([[bx[0],bx[1]],[bx[2],bx[3]]],{padding:{top:60,bottom:190,left:40,right:innerWidth>700?400:40},maxZoom:3.2,duration:reduz?0:1800})}
+      if(idx>=0){var it=DATA.itens[idx],bx=caixa(it);pos=y2p(it.y+0.5);aplicaAno();card(idx);map.fitBounds([[bx[0],bx[1]],[bx[2],bx[3]]],{padding:pad(),maxZoom:3.2,duration:reduz?0:1800})}
       else{pos=y2p(opc.ano!=null&&!isNaN(opc.ano)?opc.ano:1500);aplicaAno();map.easeTo({center:[-25,20],zoom:map.getMinZoom(),duration:reduz?0:1500})}
     }).catch(function(){liga.em=false;document.documentElement.classList.remove('was-tempo-ini');ld.textContent=s('falha');setTimeout(function(){ld.remove()},4000)});
   });
