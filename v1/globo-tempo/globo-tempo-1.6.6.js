@@ -473,9 +473,9 @@ function zEqAgora(){return map.getZoom()-kLat(map.getCenter().lat)}
 function camAlvo(it){var z0=zMinEq(),zb=liga.minZ!=null?liga.minZ:z0+0.25;if(it.p)return {c:it.p,zeq:zb+1,follow:false};// ponto: 1 nível acima do globo inteiro
   var ps=[].concat.apply([],it.g),s=[0,0,0];ps.forEach(function(q){var v=v3(q);s[0]+=v[0];s[1]+=v[1];s[2]+=v[2]});
   var c=ll(s),mr=0;ps.forEach(function(q){mr=Math.max(mr,distAng(c,q))});
-  var cn=map.getContainer(),pd=PADW||map.getPadding(),av=0.6*Math.min(cn.clientWidth-(pd.left||0)-(pd.right||0),cn.clientHeight-(pd.top||0)-(pd.bottom||0))/2,th=Math.max(3,mr);
+  var cn=map.getContainer(),pd=PADW||map.getPadding(),av=0.5*Math.min(cn.clientWidth-(pd.left||0)-(pd.right||0),cn.clientHeight-(pd.top||0)-(pd.bottom||0))/2,th=Math.max(8,mr);
   var zeq=th>=88?z0:Math.log2(2*Math.PI*Math.max(60,av)/(512*Math.sin(th*Math.PI/180)));
-  return {c:c,zeq:Math.max(z0,Math.min(5,zeq)),follow:mr>30}}
+  return {c:c,zeq:Math.max(z0,Math.min(4,zeq)),follow:mr>30}}
 // devolve o tempo do fato (em ms de reprodução): pontos = giro + pulso (3,5 s no total); rotas = giro + desenho inteiro + pausa curta
 function dispara(i){var it=DATA.itens[i];if(sel!=null)return slot(it);
   var c=map.getCenter(),a=[c.lng,c.lat],A=camAlvo(it),z0=zEqAgora(),dist=distAng(a,A.c),g=reduz?0:Math.min(2000,900+Math.min(700,dist*7)+150*Math.abs(A.zeq-z0));

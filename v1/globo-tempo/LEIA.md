@@ -160,3 +160,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - "Girar" só gira o globo antes do primeiro fato (depois a câmera centra cada fato).
 - A chave Geográfico | Cronológico se corrige sozinha se algo mudar o estado dela, e é refeita se outra cópia do script tiver deixado um botão antigo.
 - Desfazer: voltar a carregar globo-tempo-1.6.5.js no rodapé da página do mapa.
+- (1.6.6, ajuste antes de publicar) aproximação mais suave nas rotas: a rota ocupa ~50% do globo visível, raio mínimo 8°, zoom no equador até 4 (era 60%, 3°, 5); no teste o Shackleton ficou perto demais.
