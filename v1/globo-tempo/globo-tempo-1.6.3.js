@@ -1,6 +1,6 @@
 /* WAS · Globo do Tempo 1.6.3 (12/12/2026, pedido do Alberto)
    1.6.3: ao assistir, abrir/fechar painéis move o globo junto (a margem é aplicada no próprio passo da animação); a legenda do alto
-          nunca some (nem com a ficha aberta) e fica centrada com o globo; Assistir fecha a ficha; rota em desenho e rota escolhida
+          nunca some (nem com a ficha aberta) e fica centrada com o globo; Assistir fecha a ficha; velocidade numa lista (0,25×, 0,5×, 1×, 2×, 4×); rota em desenho e rota escolhida
           mostram o título completo no globo; rotas polares passam por cima do polo (dados com arcos de círculo máximo).
    1.6.2: legenda do alto sempre centrada com o globo (a margem do mapa é vigiada e reposta se o mapa a mudar);
           zoom e Tempo acima do botão de créditos; velocidades 0,5×, 1×, 2× e 4×; a rota anterior some em fade quando a próxima começa.
@@ -121,7 +121,7 @@ var css=document.createElement('style');css.textContent=[
 '.wt-dual{position:relative;flex:1 0 100%;height:28px;margin:6px 0 0}.wt-dual input{position:absolute;left:0;top:0;width:100%;margin:0;height:28px;pointer-events:none;background:none;-webkit-appearance:none;appearance:none;accent-color:#c4372b}',
 '.wt-dual input::-webkit-slider-thumb{pointer-events:auto;-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:#c4372b;border:2px solid #10141c;cursor:pointer}.wt-dual input::-moz-range-thumb{pointer-events:auto;width:20px;height:20px;border-radius:50%;background:#c4372b;border:2px solid #10141c;cursor:pointer}',
 '.wt-dual::before{content:"";position:absolute;left:0;right:0;top:12px;height:4px;border-radius:2px;background:#2b3546}.wt-dual b{position:absolute;top:12px;height:4px;background:#c4372b;border-radius:2px}',
-'.wt-velb{margin-left:auto;min-height:30px;padding:2px 10px}.wt-lado{border:0;background:none;color:#9fd0ff;font:600 12px Montserrat,system-ui,sans-serif;cursor:pointer;padding:2px 0 2px 10px}.wt-lado[hidden]{display:none}.wt-rod{display:flex;align-items:center;flex-wrap:wrap}',
+'.wt-velL{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 0 6px;font-size:12.5px;font-weight:600}.wt-vel{min-height:34px;padding:4px 8px;border-radius:7px;border:1px solid rgba(255,255,255,.18);background:#1b2433;color:#fff;font:600 13px Montserrat,system-ui,sans-serif}.wt-velb{margin-left:auto;min-height:30px;padding:2px 10px}.wt-lado{border:0;background:none;color:#9fd0ff;font:600 12px Montserrat,system-ui,sans-serif;cursor:pointer;padding:2px 0 2px 10px}.wt-lado[hidden]{display:none}.wt-rod{display:flex;align-items:center;flex-wrap:wrap}',
 'html.wt-pn .wt-card{top:0;right:0;bottom:var(--wtb,80px);width:var(--wtp);max-height:none;border-radius:0;border:0;border-left:4px solid #c4372b;padding:16px 14px 20px;box-shadow:-8px 0 30px rgba(0,0,0,.45)}',
 'html.wt-pn .wt-card h3{font-size:16px}html.wt-pn .wt-card p{font-size:13.5px;line-height:1.55}html.wt-pn .wt-card a{font-size:13px}',
 'html.wt-pn{--wtpx:var(--wtp)}html.wt-lp{--wtlx:var(--wtl)}',
@@ -294,7 +294,8 @@ function montaUI(){
   var sair=el('button','wt-b',s('sairC'));sair.type='button';sair.title=s('sair');sair.setAttribute('aria-label',s('sair'));sair.onclick=function(){desliga()};
   ui.per=el('button','wt-b sm',s('per'));ui.per.type='button';ui.per.setAttribute('aria-pressed','false');ui.per.onclick=function(){abrePer(ui.perp.hidden)};
   ui.giro=el('button','wt-b sm',innerWidth<600?'↻':s('girar'));ui.giro.setAttribute('aria-label',s('girarT'));ui.giro.type='button';ui.giro.title=s('girarT');ui.giro.setAttribute('aria-pressed',String(GIRO));ui.giro.onclick=function(){GIRO=!GIRO;ui.giro.setAttribute('aria-pressed',String(GIRO))};
-  ui.vel=el('button','wt-b sm','1×');ui.vel.type='button';ui.vel.setAttribute('aria-label',s('vel')+' 1×');ui.vel.onclick=function(){VEL=VEL>=8?1:VEL*2;ui.vel.textContent=VEL+'×';ui.vel.setAttribute('aria-label',s('vel')+' '+VEL+'×')};
+  ui.vel=el('select','wt-vel');ui.vel.setAttribute('aria-label',s('vel'));[0.25,0.5,1,2,4].forEach(function(v){var o=el('option',null,(L==1?String(v):String(v).replace('.',','))+'×');o.value=String(v);if(v===VEL)o.selected=true;ui.vel.appendChild(o)});
+  ui.vel.onchange=function(){VEL=+ui.vel.value};ui.velL=el('label','wt-velL');ui.velL.append(el('span',null,s('vel')),ui.vel);
   top.append(ui.ano,ui.play);rotPlay(false);
   ui.r=el('input','wt-r');ui.r.type='range';ui.r.min='0';ui.r.max='1000';ui.r.step='1';ui.r.setAttribute('aria-label',s('regua'));
   ui.r.addEventListener('input',function(){para();pos=+ui.r.value;if(PER){pos=Math.max(y2p(PER.a),Math.min(y2p(PER.b),pos));ui.r.value=String(Math.round(pos))}aplicaAno()});
@@ -324,9 +325,9 @@ function montaUI(){
   // painel da esquerda: camadas, período e opções
   var lp=el('aside','wt-lp');lp.setAttribute('aria-label',s('camada'));ui.lp=lp;
   var hx=el('button','wt-x','‹');hx.type='button';hx.setAttribute('aria-label',s('fecharP'));hx.title=s('fecharP');hx.onclick=function(){abreLP(false)};
-  lp.append(hx,el('h3',null,s('titulo')),el('h4',null,s('camada')),cams,el('h4',null,s('per')),ui.per,pp,el('h4',null,s('opcoes')),ui.vel,ui.giro,sair);
-  ui.per.textContent=s('per')+'…';ui.giro.textContent=s('girar');ui.vel.textContent=s('vel')+': '+VEL+'×';
-  ui.vel.onclick=function(){VEL=VEL>=4?0.5:VEL*2;var v=(VEL===0.5?(L==1?'0.5':'0,5'):String(VEL))+'×';ui.vel.textContent=s('vel')+': '+v;ui.vel.setAttribute('aria-label',s('vel')+' '+v)};
+  lp.append(hx,el('h3',null,s('titulo')),el('h4',null,s('camada')),cams,el('h4',null,s('per')),ui.per,pp,el('h4',null,s('opcoes')),ui.velL,ui.giro,sair);
+  ui.per.textContent=s('per')+'…';ui.giro.textContent=s('girar');
+  
   sair.textContent=s('sair');
   ui.lpb=el('button','wt-lpb','☰ '+s('abrirP'));ui.lpb.type='button';ui.lpb.onclick=function(){abreLP(true)};
   alvo.appendChild(lp);alvo.appendChild(ui.lpb);
