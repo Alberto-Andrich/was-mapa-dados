@@ -1,0 +1,134 @@
+{
+ "versao": "2026-12-12",
+ "nota": "Propostas do Radar de 12/12/2026 que ainda NÃO estão em radar-dados.json: cada assunto ativo abre /radar/<slug> no Webflow e precisa de página e foto antes de entrar. Para publicar: criar a página no Webflow, conferir img, tirar os campos u e fr, mover o item para ativos e pôr fr em radar-fr.json com a chave fnv1a32(t[0]). img vazio = falta foto; img preenchido = foto de outro assunto, só sugestão.",
+ "propostas": [
+  {
+   "k": "radar",
+   "slug": "death-valley-lake-manly-2026",
+   "s": "pos",
+   "i": 2,
+   "r": "sem",
+   "pub": "2026-12-12",
+   "atu": "2026-12-12",
+   "ch": [
+    "Parques",
+    "Parks",
+    "Parques"
+   ],
+   "t": [
+    "O lago Manly volta ao Vale da Morte",
+    "Lake Manly returns to Death Valley",
+    "El lago Manly vuelve al Valle de la Muerte"
+   ],
+   "x": [
+    "A tempestade de 1º e 2 de dezembro fez deste o dezembro mais chuvoso já registrado no parque e encheu a bacia de Badwater com um lago de poucos centímetros. A estrada reabriu em 9 de dezembro; barcos não são permitidos.",
+    "The 1–2 December storm made this the park’s wettest December on record and filled Badwater Basin with a lake a few inches deep. The road reopened on 9 December; boating is not allowed.",
+    "La tormenta del 1 y 2 de diciembre convirtió este en el diciembre más lluvioso registrado en el parque y llenó la cuenca de Badwater con un lago de pocos centímetros. La carretera reabrió el 9 de diciembre; no se permiten embarcaciones."
+   ],
+   "img": "",
+   "u": "https://www.nps.gov/deva/learn/news/12-9-2026.htm",
+   "fr": [
+    "Parcs",
+    "Le lac Manly revient dans la Vallée de la Mort",
+    "La tempête des 1er et 2 décembre a fait de ce mois le décembre le plus pluvieux jamais enregistré dans le parc et a rempli le bassin de Badwater d’un lac de quelques centimètres. La route a rouvert le 9 décembre ; les embarcations ne sont pas autorisées.",
+    ""
+   ]
+  },
+  {
+   "k": "radar",
+   "slug": "wiinipaakw-james-bay-protected-area",
+   "s": "pos",
+   "i": 2,
+   "r": "sem",
+   "pub": "2026-12-12",
+   "atu": "2026-12-12",
+   "ch": [
+    "Oceanos",
+    "Oceans",
+    "Océanos"
+   ],
+   "t": [
+    "Canadá e o povo cree protegem 26 mil km² na baía James",
+    "Canada and the Cree protect 26,000 km² of James Bay",
+    "Canadá y el pueblo cree protegen 26.000 km² en la bahía James"
+   ],
+   "x": [
+    "Em 2 de dezembro nasceu a área protegida indígena Wiinipaakw, no leste da baía James, no Quebec, com uma área marinha nacional de conservação. Os cree lideram a gestão de um mar rico em aves migratórias e mamíferos marinhos.",
+    "On 2 December the Wiinipaakw Indigenous Protected Area was established in eastern James Bay, Quebec, together with a National Marine Conservation Area. The Cree lead the stewardship of waters rich in migratory birds and marine mammals.",
+    "El 2 de diciembre nació el área protegida indígena Wiinipaakw, en el este de la bahía James, en Quebec, junto con un área marina nacional de conservación. Los cree lideran la gestión de un mar rico en aves migratorias y mamíferos marinos."
+   ],
+   "img": "https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0993408dbbc3a91070bd29_rdr-mar-abertura.jpg",
+   "u": "https://www.audubon.org/canada/news/audubon-applauds-new-protections-of-biodiversity-rich-eeyou-marine-region",
+   "fr": [
+    "Océans",
+    "Le Canada et les Cris protègent 26 000 km² de la baie James",
+    "Le 2 décembre est née l’aire protégée autochtone Wiinipaakw, dans l’est de la baie James, au Québec, avec une aire marine nationale de conservation. Les Cris dirigent la gestion d’une mer riche en oiseaux migrateurs et en mammifères marins.",
+    ""
+   ]
+  },
+  {
+   "k": "radar",
+   "slug": "patagonia-fire-emergency-2026-27",
+   "s": "neg",
+   "i": 2,
+   "r": "sem",
+   "pub": "2026-12-12",
+   "atu": "2026-12-12",
+   "ch": [
+    "Parques",
+    "Parks",
+    "Parques"
+   ],
+   "t": [
+    "Patagônia argentina em emergência de fogo: fogueiras proibidas nos parques até abril",
+    "Argentine Patagonia on fire alert: campfires banned in national parks until April",
+    "Patagonia argentina en emergencia ígnea: prohibido el fuego en los parques hasta abril"
+   ],
+   "x": [
+    "Parques Nacionais declarou emergência ígnea em todas as áreas protegidas da Patagônia e proibiu o uso do fogo até 30 de abril de 2027. A vegetação está mais seca que o normal, e o El Niño forte pode trazer calor e pouca chuva.",
+    "Argentina’s National Parks Administration declared a fire emergency across Patagonia’s protected areas and banned fire use until 30 April 2027. Vegetation is drier than normal, and the strong El Niño may bring heat and little rain.",
+    "Parques Nacionales declaró la emergencia ígnea en todas las áreas protegidas de la Patagonia y prohibió el uso del fuego hasta el 30 de abril de 2027. La vegetación está más seca de lo normal, y El Niño fuerte puede traer calor y poca lluvia."
+   ],
+   "img": "",
+   "u": "https://economis.com.ar/?p=507669",
+   "fr": [
+    "Parcs",
+    "Patagonie argentine en alerte incendie : feux interdits dans les parcs jusqu’en avril",
+    "L’Administration des parcs nationaux a déclaré l’urgence incendie dans toutes les aires protégées de Patagonie et interdit l’usage du feu jusqu’au 30 avril 2027. La végétation est plus sèche que d’habitude, et le fort El Niño pourrait apporter chaleur et peu de pluie.",
+    ""
+   ]
+  },
+  {
+   "k": "radar",
+   "slug": "kangra-winter-trekking-ban-2026",
+   "s": "neg",
+   "i": 2,
+   "r": "sem",
+   "pub": "2026-12-12",
+   "atu": "2026-12-12",
+   "ch": [
+    "Montanhas",
+    "Mountains",
+    "Montañas"
+   ],
+   "t": [
+    "Índia fecha trilhas de altitude em Kangra no inverno",
+    "India closes high trails in Kangra for the winter",
+    "India cierra los senderos de altura de Kangra en invierno"
+   ],
+   "x": [
+    "A partir de 20 de dezembro, o distrito de Kangra, no Himalaia indiano, proíbe trekking acima de 2.500 m. Triund, Kareri e Adi Himani Chamunda exigem autorização da polícia e, até 28 de fevereiro, todo trekker precisa de registro prévio.",
+    "From 20 December, Kangra district in the Indian Himalaya bans trekking above 2,500 m. Triund, Kareri and Adi Himani Chamunda need police permission, and until 28 February every trekker must register in advance.",
+    "Desde el 20 de diciembre, el distrito de Kangra, en el Himalaya indio, prohíbe el trekking por encima de 2.500 m. Triund, Kareri y Adi Himani Chamunda requieren permiso policial y, hasta el 28 de febrero, todo trekker debe registrarse antes."
+   ],
+   "img": "https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b09937196f9d3645c8dd4ed_rdr-him-abertura.jpg",
+   "u": "https://www.uniindia.com/north-india/himachal-kangra-trekking-ban/273362",
+   "fr": [
+    "Montagnes",
+    "L’Inde ferme les sentiers d’altitude de Kangra pour l’hiver",
+    "À partir du 20 décembre, le district de Kangra, dans l’Himalaya indien, interdit le trek au-dessus de 2 500 m. Triund, Kareri et Adi Himani Chamunda exigent une autorisation de la police et, jusqu’au 28 février, chaque randonneur doit s’inscrire à l’avance.",
+    ""
+   ]
+  }
+ ]
+}
