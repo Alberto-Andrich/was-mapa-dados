@@ -78,7 +78,7 @@ var css=document.createElement('style');css.textContent=[
 var map=null,DATA=null,FEAT=null,ativo=false,ano=1500,pos=y2p(1500),tocando=false,raf=0,ultimoVoo=0,antesGlobo=false,visAntes={},ui={},sel=null,mexendo=false,ultimoAnoUrl=null,ROT=null,agoraI=-1,AN={raf:0,i:-1},TOQUE=!!(window.matchMedia&&matchMedia('(pointer:coarse)').matches);
 var CONTEUDO=/^(cl|pt|nm)[A-Z]$|^mk|^rt-/;
 
-function esperaMapa(cb){var n=0;(function t(){var m=window.__wasmapa;if(m&&m.isStyleLoaded&&m.isStyleLoaded()&&document.getElementById('projecao')){map=m;cb()}else if(n++<600)setTimeout(t,100)})()}
+function esperaMapa(cb){var n=0;(function t(){var m=window.__wasmapa;if(m&&m.getLayer&&(m.getLayer('fundo')||m.isStyleLoaded())&&document.getElementById('projecao')){map=m;cb()}else if(n++<600)setTimeout(t,100)})()}
 function carrega(){if(DATA)return Promise.resolve(DATA);return fetch(BASE+'globo-tempo-dados.json').then(function(r){if(!r.ok)throw new Error(r.status);return r.json()}).then(function(j){DATA=j;monta();return j})}
 
 function centro(it){if(it.p)return it.p;var l=it.g[Math.floor(it.g.length/2)];return l[Math.floor(l.length/2)]}
