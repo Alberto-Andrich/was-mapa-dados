@@ -94,3 +94,10 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - 1.5.0 testado no espelho em 12/12 ~12h.
 - 1.5.1: datas da régua que se encostariam (barra estreita) ficam escondidas. Desfazer: voltar para 1.5.0.
 - 1.5.1 aguardando publicação do Worker.
+
+## 2026-12-12 — Globo do Tempo 1.6.0 (pedido do Alberto às 12h13)
+- Ao assistir, as rotas entram uma de cada vez: o tempo da rota = a câmera chegar ao ponto de partida (0,5 a 2,2 s) + o desenho inteiro (1,6 a 6 s) + 0,45 s de pausa. Os pontos continuam com 0,65 s.
+- A câmera acompanha a bolinha que desenha a rota com suavização exponencial (constante ~1,1 s) e limite de 60°/s, sem trancos; a latitude do centro fica entre 55° S e 55° N para o globo não "inchar" perto dos polos. Sem rota em desenho, vale o giro lento (se ligado). Se a pessoa arrastar o globo, a câmera para de seguir até soltar.
+- A legenda do alto mostra o fato da vez (a rota em desenho).
+- Os desenhos fixos no Polo Norte eram o SVG de rotas polares do próprio Mapa da aventura (`svg.was-pol`), que o modo Tempo não escondia; agora fica escondido no modo Tempo e volta ao sair.
+- Desfazer: no rodapé da página do mapa, voltar para `globo-tempo-1.5.1.js`.
