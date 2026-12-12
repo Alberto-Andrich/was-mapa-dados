@@ -71,3 +71,10 @@ Novos:
 - **rotapolar** (Pandiani e Bely, 2022): o ExplorersWeb diz que a dupla parou em Arctic Bay, a menos de 400 km de Pond Inlet (o fim da Passagem Noroeste), e percorreu cerca de 2.500 km. O texto diz "atravessaram a Passagem Noroeste" e "cerca de 3.100 km". O relato do próprio Pandiani (revista Unquiet) dá a partida em 20/7; o texto diz 19/7. Decidir a forma de dizer (ex.: "até Arctic Bay, na saída da Passagem").
 - **frobisher-1576**: a parada final é a ilha Kodlunarn ("minas de 1577–1578"); na 1ª viagem Frobisher não minerou ali e voltou a Londres em out. 1576. Talvez terminar na baía de Frobisher, ou acrescentar a volta.
 - **Kotik / Kotic**: as fontes (Latitude 38, 2003; Yachting Monthly) escrevem "Kotic" para o barco de Oleg Bely.
+
+## Segunda passada web (lote 6)
+- **Paradas "da vida" fora do traçado da viagem.** Algumas rotas pa-* têm paradas biográficas que não ficam no caminho daquela viagem:
+  - pa-alberto-santos-dumont-0-1: o voo do Prêmio Deutsch tem também Saint-Cyr (Demoiselle, 1909), Bagatelle (14-bis, 1906) e Paris.
+  - pa-candido-rondon-0-0: Mimoso (nascimento, 1865), cerca de 80 km ao sul de Cuiabá.
+  - No lote 4, tirei a parada "Basileia, nascimento 1884" do voo de Piccard de 1932, porque ficava longe do traçado. Ela pode voltar a partir de `revisao-lote4-antes/`.
+  - Decidir uma regra para todas: (a) manter as paradas biográficas, (b) tirar, ou (c) passar para um tipo de marcador diferente.
