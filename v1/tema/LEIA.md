@@ -74,3 +74,8 @@ Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da
 - Head do site carrega tema-1.1.0.js pelo Worker (o jsDelivr passou a recusar o repositório: "Package size exceeded 50 MB").
 - `v1/tema/_auto-claro-dev.js` é só rascunho de teste; não é usado no site.
 - Como desfazer: no custom code do HEAD do site, trocar as 2 primeiras linhas pelas 2 primeiras de backup-webflow/tema-claro-2026-12-13/site-head-antes-1.1.0.html (volta para a 1.0.2) e republicar só o espelho.
+
+## 1.1.1 (13/12/2026 ~13h35)
+- Igual à 1.1.0 + revisão tardia (no load +300 ms, 2,5 s e 6 s): fundo que era transparente no primeiro passo e ficou escuro com CSS que chegou depois é marcado de novo; texto marcado que está sobre botão vermelho (que não é tc-btn) volta à cor original e o botão vira tc-btnr (caso "Ver todo o Radar" na capa, que ficava com texto escuro sobre vermelho).
+- 1.1.0 não foi alterado.
+- Como desfazer: no HEAD do site trocar `tema-1.1.1.js` por `tema-1.1.0.js` e publicar só o espelho.
