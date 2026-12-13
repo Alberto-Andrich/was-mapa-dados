@@ -13,6 +13,16 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 Formato: `data · coleção · nome · endereço · alimenta: …`
 
 ## 13/12/2026 (em andamento: 30 Perrengues, 20 Descobertas por Acaso, perfis de protagonistas, lote A de exploradores)
+- 13/12 · Perrengues · 133 dias numa jangada (Poon Lim) · /mishaps/poon-lim-raft · alimenta: Perrengues, linha do tempo (1942–43), Neste dia (5/4), Heróis Invisíveis? não; Brasil (Pará)
+- 13/12 · Perrengues · Chegada pelo recife (Kon-Tiki) · /mishaps/kon-tiki-reef · alimenta: Perrengues, Grandes exploradores (Heyerdahl, ligado), globo (rota Kon-Tiki), Neste dia (7/8)
+- 13/12 · Perrengues · O astronauta que não cabia na nave (Leonov) · /mishaps/leonov-spacewalk-suit · alimenta: Perrengues, Grandes exploradores (Leonov, falta), linha do tempo (1965), Neste dia (18/3)
+- 13/12 · Perrengues · Filtro quadrado, buraco redondo (Apollo 13) · /mishaps/apollo-13-square-filter · alimenta: Perrengues, linha do tempo (1970), Neste dia (13/4), Grandes exploradores (Lovell, falta)
+- 13/12 · Perrengues · Onze dias seguindo a água (Juliane Koepcke) · /mishaps/koepcke-amazon-walk · alimenta: Perrengues, reportagem morcegos (ligada), Neste dia (24/12), Heróis Invisíveis/ciência (Koepcke)
+- 13/12 · Perrengues · 76 dias num bote de borracha (Callahan) · /mishaps/callahan-adrift · alimenta: Perrengues, destinos Caribe (Marie-Galante sem destino), Neste dia (20/4)
+- 13/12 · Perrengues · A corda cortada (Joe Simpson) · /mishaps/simpson-siula-grande · alimenta: Perrengues, Grandes exploradores (Simpson e Yates, faltam), linha do tempo (1985)
+- 13/12 · Perrengues · Nove dias perdido no Saara (Prosperi) · /mishaps/prosperi-sahara · alimenta: Perrengues, assuntos (desertos)
+- 13/12 · Perrengues · A queda de nove quilômetros (Fossett) · /mishaps/fossett-coral-sea-fall · alimenta: Perrengues, Grandes exploradores (Fossett, ligado), Neste dia (16/8)
+- 13/12 · Perrengues · Dezoito dias dentro da caverna (Tham Luang) · /mishaps/tham-luang-rescue · alimenta: Perrengues, assuntos (cavernas), linha do tempo (2018), Neste dia (10/7)
 - 13/12 · Grandes exploradores · Joshua Slocum · /explorers/joshua-slocum · alimenta: Perrengues (tachinhas no convés, 1896); linha do tempo 1895–1898; globo (rota do Spray); destinos (Paranaguá, Estreito de Magalhães)
 - 13/12 · Perrengues · O besouro que entrou no ouvido · /mishaps/speke-beetle-ear · alimenta: Grandes exploradores (Speke, Burton); linha do tempo 1858; Neste dia
 - 13/12 · Perrengues · Nove horas de atraso · /mishaps/burke-wills-dig-tree · alimenta: linha do tempo 1861; globo (rota Burke e Wills); Grandes exploradores (Burke, Wills: sem perfil); Heróis Invisíveis (Yandruwandha/King)
