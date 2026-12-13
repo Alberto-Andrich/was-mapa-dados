@@ -5,6 +5,7 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Regra para todo assistente:** ao criar uma página ou um item novo, acrescente aqui uma linha, no alto da seção do dia, com data, coleção, nome, endereço e o campo "alimenta:". Esse campo diz o que a entrada pode alimentar: linha do tempo, globo (rotas e camadas), Grandes exploradores (perfis que faltam), Heróis Invisíveis, destinos, territórios, rotas, Neste dia, Radar e assuntos.
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 13/12 · Grandes exploradores · Buzz Aldrin · /explorers/buzz-aldrin (item 6b1ee8704d8162bf8033ec7f, 4 línguas) · alimenta: linha do tempo (Apollo 11 1969, Gemini 12 1966); Neste dia 20/01 e 20/07; ligar ao perfil de Neil Armstrong
 - 2026-12-13 · Heróis Invisíveis (Grandes exploradores) · Martin Waldseemüller · /explorers/martin-waldseemuller · alimenta: linha do tempo (1507, 1516), reportagem continentes (link), Neste dia (abril de 1507, sem dia exato)
 - 2026-12-13 · Grandes exploradores (Heróis Invisíveis) · Al-Idrisi · /explorers/al-idrisi · alimenta: linha do tempo (1154 Tabula Rogeriana), reportagem continentes
 - 2026-12-13 · Grandes exploradores (Heróis Invisíveis) · Piri Reis · /explorers/piri-reis · alimenta: linha do tempo (1513 mapa; 1521 Kitab-ı Bahriye), reportagem continentes
