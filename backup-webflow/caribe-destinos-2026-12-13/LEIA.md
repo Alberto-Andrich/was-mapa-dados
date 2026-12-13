@@ -30,3 +30,8 @@ Capas em `ferramentas/fotos-leves/commons-capas.txt` → Action fotos-capas → 
 - Foto de Havana: atualize o item 6b1ed4ab36ec8d43939410e4 em cada idioma com `foto-principal` e `corpo` dos arquivos `old-havana-<lang>-antes-troca-foto.json` (fileId antigo 6b1ed4ab36ec8d43939410b9).
 - Exploradores: reponha em cada idioma a lista de `exploradores-lugares-antes.json` — mas releia antes do CMS e remova só os ids destes 3 destinos, para não apagar o que outros acrescentaram depois.
 - Publicação: só espelho (customDomains [], publishToWebflowSubdomain true). Site oficial: nunca sem ordem do Alberto.
+
+## Troca da foto de Havana (13/12, 15h40, fork da correção das capas)
+- **PT, já feito:** `foto-principal` aponta para o asset 6b1ee60398a1ae94007dabce (Plaza Vieja, Bryan Ledgard, CC BY 2.0). O `corpo` trocou a figura de abertura, a imagem do mapa e o JSON-LD.
+- **EN/ES/FR, pendente:** os corpos novos já estão prontos em `old-havana-<lang>-corpo-novo.json`, nos campos `corpo` e `alt`. Para aplicar, atualize o item com `corpo` e `foto-principal` {fileId 6b1ee60398a1ae94007dabce, url …6b1ee60398a1ae94007dabce_Plaza_Vieja__Havana__13967173639_-1f480f51-1600.webp, alt}.
+- **Como desfazer o PT:** use `old-havana-pt-final.json`, que tem o `corpo` e a `foto-principal` antigos.
