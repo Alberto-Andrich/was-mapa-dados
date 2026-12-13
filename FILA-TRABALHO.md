@@ -21,3 +21,5 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 ## Coleções pelo Cloudflare (pedido do Alberto, 13/12 20h47)
 1. Home: todas as seções de coleção sorteiam a partir da coleção inteira vinda do Worker (como Destinos): Grandes exploradores (hoje 136 fixos no HTML, CMS tem 194), Biblioteca (lista Webflow, limite 100), Perrengues, Descobertas por acaso. Uma coleção de cada vez.
 2. Depois: avaliar o mesmo para as páginas de coleção (listas do Webflow limitadas a 100 itens por lista).
+3. (Alberto, 20h50) Levar a solução do Cloudflare para o SITE TODO: mapear todas as listas de coleções CMS (home, páginas de coleção e outras páginas) que dependem do limite de 100 itens do Webflow (sorteios, listagens, contagens) e passar cada uma a ler a coleção inteira pelo Worker. Primeiro a análise (lista de onde acontece), depois uma de cada vez.
+4. (Alberto, 20h49) Selos de idioma dos livros: borda de baixo e contraste também no tema escuro (feito em ajustes-1.0.1; conferir em vários livros e idiomas).
