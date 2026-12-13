@@ -38,3 +38,6 @@ Palco da Linha do tempo mais claro (#faf8f4) com contorno no tema claro. Desfaze
 
 ## 1.1.25 (19h08)
 Régua das eras da Linha do tempo com nomes visíveis (24px), divisões marcadas, janela vermelha só em contorno; dois temas. Desfazer: no HEAD, voltar para tema-1.1.22.js (última no ar antes destas).
+
+## 1.1.26 (19h58)
+Legenda dos mini mapas (.wmm-key) legível no tema claro (texto #3a424d, amostras claras com contorno). Desfazer: no HEAD, voltar para tema-1.1.25.js.
