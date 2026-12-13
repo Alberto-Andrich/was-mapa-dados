@@ -13,6 +13,7 @@ function info(e){var i=MID.get(e);if(i)return i;var cs=getComputedStyle(e),c=rgb
 function opaco(i){return i.a>=0.85||i.url}
 /* fundo efetivo (ancestral mais proximo com cor opaca ou imagem) */
 function fundo(e){for(var p=e;p&&p.nodeType===1;p=p.parentElement){var i=info(p);if(opaco(i))return p}return null}
+function absAte(e,stop){for(var p=e;p&&p!==stop&&p.nodeType===1;p=p.parentElement){var q=getComputedStyle(p).position;if(q==='absolute'||q==='fixed')return true}return false}
 function corrRect(a,b){var x=Math.max(0,Math.min(a.right,b.right)-Math.max(a.left,b.left)),y=Math.max(0,Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top));return x*y}
 var VW=0;
 function processar(raiz){
@@ -44,7 +45,7 @@ function processar(raiz){
    var bw=parseFloat(cs.borderTopWidth)+parseFloat(cs.borderBottomWidth)+parseFloat(cs.borderLeftWidth),bc=rgba(cs.borderTopColor)||[0,0,0,0];
    var txt=(e.innerText||e.value||'').trim();
    var temBorda=bw>=1&&bc[3]>0.12,temFundo=i.a>0.2;
-   if((temBorda||temFundo)&&txt.length<=60&&!sobreImg(e,r,null)){
+   if((temBorda||temFundo)&&txt.length<=60&&!(absAte(e,null)&&sobreImg(e,r,null))){
     var vermelho=temFundo&&i.cor&&i.c[0]>i.c[1]+60;
     e.classList.add(vermelho?'tc-btnr':'tc-btn');if(temFundo&&!vermelho)e.setAttribute('data-tcbf','1')}
   }
@@ -53,7 +54,7 @@ function processar(raiz){
   var ehSvg=(e instanceof SVGElement);
   if(temTexto||ehSvg){
    var f=fundo(e),fi=f?info(f):null;
-   if(f&&!fi.url&&!(fi.cor&&f!==D.body)&&!(e.closest('.tc-btnr'))&&!sobreImg(e,r,f)){
+   if(f&&!fi.url&&!(fi.cor&&f!==D.body)&&!(e.closest('.tc-btnr'))&&!(absAte(e,f)&&sobreImg(e,r,f))){
     var escuroFundo=fi.L<0.25||f.hasAttribute('data-tc')||(f.closest&&f.closest('[data-tc]'));
     if(escuroFundo||fi.L>0.6){
      if(temTexto){var c=rgba(cs.color);if(c){var L=lum(c),s=sat(c),k=null;
