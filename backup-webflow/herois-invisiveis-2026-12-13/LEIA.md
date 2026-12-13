@@ -191,3 +191,10 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Bloco fato / dúvida / especulação: número de missões, data da morte, primazia do mapa de Quito; peso do mapa na disputa de fronteira (Tratado de Madrid) e Marañón como fonte do Amazonas como especulação; erros de longitude citados.
 - Texto em ferramentas/herois/h_fritz.py; payloads em saida/samuel-fritz-*.final.json. herois.json com "pub": true. Publicado só no espelho.
 - Como desfazer: isDraft true no item nas 4 línguas (não apagar), "pub": false para samuel-fritz em v1/herois/herois.json e publicar só o espelho.
+
+## Malinche / Doña Marina (13/12/2026)
+- Item novo 6b1ef082f4971897ea73546b em Grandes exploradores (PT/EN/ES/FR, isDraft false), slug malinche; foto-principal fileId 6b1ef082f4971897ea735466 (Lienzo de Tlaxcala, domínio público, via commons-capas); ícone bússola; categorias "Heróis Invisíveis" localizada; países vazios; formas femininas ("heroína"). Nada antigo foi alterado.
+- Bloco fato / dúvida / especulação: datas de nascimento e morte, escolha vs sobrevivência, episódio de Cholula como não confirmados; "traição" e "malinchismo" (Octavio Paz, 1950) como leitura posterior. Escravização dita com sobriedade, sem enquadramento romântico.
+- Sem link para Cortés (não há perfil); nenhuma MultiRef alterada.
+- Texto em ferramentas/herois/h_malinche.py; payloads em saida/malinche-*.final.json. herois.json com "pub": true. Publicado só no espelho.
+- Como desfazer: isDraft true no item nas 4 línguas (não apagar), "pub": false para malinche em v1/herois/herois.json e publicar só o espelho.
