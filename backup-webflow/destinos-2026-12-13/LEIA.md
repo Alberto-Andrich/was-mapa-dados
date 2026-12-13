@@ -165,3 +165,28 @@
   - A altura do Templo IV varia conforme a fonte (64,6 m, 65 m ou 70 m). O texto diz "cerca de 65 a 70 m"; os números grandes do topo dizem 70 m.
   - Tarifas para estrangeiros (AGN e portal do Ministério da Cultura): Q150 a entrada, Q100 o amanhecer ou o entardecer, Q30 o museu, Q50 Uaxactún, Q50 o camping. O preço do guia não está publicado.
   - Os meses da estação seca e da chuvosa vêm de fontes gerais de viagem, sem um dado oficial de clima.
+
+---
+
+# Copán, Honduras (rascunho de 13/12/2026)
+
+- Arquivo: `copan-rascunho.json`, mesmo formato (4 línguas, corpo de 16,1 a 16,9 mil caracteres).
+- **Nada foi criado no Webflow.**
+- Slug: `copan`. Nome: "Copán" nas 4 línguas.
+- Categorias: Patrimônio Mundial, Patrimônio histórico. Não pus "Parques nacionais", porque Copán é parque arqueológico.
+- Ícone: `perereca-parque-nacional.svg`, o mesmo de Tikal.
+- Continente: América Central.
+- Exploradores: vazio. Stephens, Catherwood e Maudslay não estão na coleção. Se um dia entrarem, ligue Stephens e Catherwood a Copán; Maudslay serve para Copán e Tikal.
+- Foto: `Copán_Ballcourt.jpg` (Commons), de Adalberto Hernandez Vega, CC BY 2.0. Mostra o campo de jogo de bola.
+  - Tem só 1.280 × 960 px, então o pipeline vai ampliar.
+  - Alternativa em alta resolução, mas vertical: `Copan,_Stela_F,_18_Rabbit_(15771345348).jpg`, de Arian Zwegers, CC BY 2.0.
+- Pontos a conferir:
+  - Número de glifos da escadaria: a UNESCO diz "mais de 1.800"; outras fontes dizem "mais de 2.000" ou cerca de 2.200. O texto usa 1.800+.
+  - García de Palacio: a UNESCO diz 1570, outras fontes dizem 1576. O texto diz "década de 1570".
+  - O ponto de El Florido no mapa tem coordenadas aproximadas.
+  - Tarifas para estrangeiros, conforme a página oficial lida em outubro de 2026:
+    - parque com Las Sepulturas: US$ 20;
+    - túneis: US$ 15;
+    - Museu de Escultura: US$ 10;
+    - Museu Regional: US$ 5.
+  - O horário de abertura não foi confirmado numa fonte oficial. O texto diz só "na abertura, pela manhã".
