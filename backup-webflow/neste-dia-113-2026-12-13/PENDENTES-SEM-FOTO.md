@@ -1,0 +1,140 @@
+# Neste dia: fatos fora do ar até ganharem foto e texto completo (13/12, Alberto 18h16)
+
+Regra do Alberto: todo fato precisa de imagem e de descrição contextualizada (o quê, quem, onde, por que importa). Estes saíram do site e voltam quando tiverem as duas coisas.
+
+## A. 21 fatos antigos sem imagem
+
+- 01/01/1739 · O francês Jean-Baptiste Bouvet de Lozier avista a ilha Bouvet, no Atlântico Sul, a ilha mais remota do mundo.
+- 23/01/1622 · Morre William Baffin, navegador inglês que explorou a baía que leva seu nome em busca da Passagem Noroeste.
+- 30/01/1820 · O britânico Edward Bransfield avista a península Trinity, ponta da Península Antártica, e reivindica a descoberta da Antártica.
+- 20/02/1935 · A norueguesa Caroline Mikkelsen se torna a primeira mulher a pisar na Antártida.
+- 03/03/2003 · Morre Luis Marden, fotógrafo, explorador e mergulhador da National Geographic que encontrou os restos do Bounty.
+- 26/03/2012 · O cineasta James Cameron desce sozinho à fossa das Marianas, a quase 11 mil metros de profundidade.
+- 06/04/1969 · O britânico Wally Herbert chega ao Polo Norte de trenó puxado por cães, o primeiro a alcançá-lo a pé sem contestação.
+- 23/04/1815 · Morre Alexandre Rodrigues Ferreira, naturalista nascido na Bahia que liderou a Viagem Filosófica pela Amazônia entre 1783 e 1792.
+- 13/05/1995 · A britânica Alison Hargreaves se torna a primeira mulher a chegar ao cume do Everest sem oxigênio engarrafado nem ajuda de sherpas.
+- 17/06/1767 · O capitão britânico Samuel Wallis avista o Taiti e é considerado o primeiro europeu a chegar à ilha.
+- 28/06/1902 · O Congresso americano aprova a Lei Spooner, que autoriza comprar da Colômbia os direitos para o Canal do Panamá.
+- 28/06/1907 · Nasce Paul-Émile Victor, explorador francês da Groenlândia que criou as Expedições Polares Francesas.
+- 07/07/1956 · Uma expedição austríaca faz a primeira ascensão do Gasherbrum II, de 8.035 metros, no Karakoram.
+- 10/07/2007 · O turco-americano Erden Eruç parte da Califórnia na primeira volta ao mundo solo só com força humana; ela levou cinco anos.
+- 13/08/1995 · A inglesa Alison Hargreaves morre numa tempestade ao descer do K2, meses depois de escalar o Everest sozinha e sem oxigênio.
+- 15/08/1914 · O Canal do Panamá é aberto ao tráfego com a passagem do cargueiro SS Ancon.
+- 17/11/1820 · O capitão Nathaniel Palmer se torna o primeiro americano a ver a Antártica.
+- 23/11/1976 · O francês Jacques Mayol é o primeiro a descer a 100 metros de profundidade em apneia.
+- 23/11/2007 · O MS Explorer bate num iceberg e se torna o primeiro navio de cruzeiro a afundar no oceano Austral; todos os 154 a bordo se salvam.
+- 03/12/1999 · A americana Tori Murden chega a Guadalupe, no Caribe, depois de 81 dias remando sozinha desde as Canárias: é a primeira mulher a atravessar o Atlântico a remo sozinha.
+- 31/12/1999 · Os Estados Unidos entregam o Canal do Panamá ao Panamá.
+
+## B. 108 fatos novos de 13/12 (sem imagem; os 56 vindos da Linha do tempo têm texto curto demais)
+
+- 02/01/1886 · Nasce Apsley Cherry-Garrard, que contou a expedição de Scott no livro “A pior viagem do mundo”.
+- 06/01/1919 · Morre Theodore Roosevelt, que anos antes explorou o Rio da Dúvida, na Amazônia, com Rondon.
+- 07/01/2025 · Incêndios devastam Los Angeles.
+- 12/01/1995 · Os lobos voltam a Yellowstone.
+- 16/01/2021 · Primeira escalada do K2 no inverno.
+- 25/01/2019 · Brumadinho: a lama que matou um rio.
+- 02/02/1709 · Woodes Rogers resgata Alexander Selkirk, que vivia sozinho havia mais de quatro anos na ilha de Juan Fernández.
+- 17/02/1869 · Nasce Gago Coutinho, navegador da primeira travessia aérea do Atlântico Sul.
+- 17/02/1977 · O Alvin encontra fontes termais e vida no fundo do mar.
+- 20/02/1823 · James Weddell chega a 74°15′ S, o ponto mais ao sul alcançado até então.
+- 21/02/1978 · Eletricistas acham na Cidade do México o monólito de Coyolxauhqui, que leva à escavação do Templo Mayor asteca.
+- 24/02/2024 · Gripe aviária chega à Antártica.
+- 01/03/2002 · Plataforma Larsen B se desintegra.
+- 02/03/1939 · Morre Howard Carter, o arqueólogo que encontrou a tumba de Tutancâmon.
+- 11/03/2020 · Pandemia de covid-19 fecha o mundo.
+- 24/03/1989 · Exxon Valdez suja a costa selvagem do Alasca.
+- 28/03/2025 · Terremoto atinge Mianmar.
+- 01/04/2016 · Branqueamentos em série na Grande Barreira.
+- 05/04/1943 · Poon Lim é resgatado por pescadores perto da costa do Pará, depois de 133 dias sozinho numa jangada.
+- 08/04/1895 · Nansen e Johansen chegam a 86°14′ N, o ponto mais ao norte alcançado até então.
+- 09/04/2021 · O vulcão La Soufrière, em São Vicente, no Caribe, entra em erupção explosiva.
+- 14/04/1961 · Criado o Parque Indígena do Xingu.
+- 20/04/2010 · Deepwater Horizon: o golfo do México coberto de óleo.
+- 21/04/1861 · Burke e Wills chegam ao depósito de Cooper Creek, na Austrália, horas depois de a equipe de apoio ter partido.
+- 21/04/1982 · Pescadores de Marie-Galante resgatam o velejador Steven Callahan, depois de 76 dias à deriva num bote.
+- 22/04/1944 · Nasce Steve Fossett, aventureiro dos recordes de balão, avião e vela.
+- 23/04/2025 · Branqueamento atinge 84% dos recifes de coral.
+- 24/04/1895 · Joshua Slocum parte de Boston no Spray para a primeira volta ao mundo velejando sozinho.
+- 26/04/1986 · Chernobyl: a zona que a natureza retomou.
+- 08/05/1902 · A erupção do Monte Pelée destrói a cidade de Saint-Pierre, na Martinica.
+- 09/05/1874 · Nasce Howard Carter, o arqueólogo da tumba de Tutancâmon.
+- 10/05/1898 · Nasce Ada Blackjack, a inupiat que sobreviveu sozinha na ilha Wrangel.
+- 11/05/1858 · Morre Aimé Bonpland, o botânico que viajou pelas Américas com Humboldt, em Santa Ana, na Argentina.
+- 11/05/1934 · O Dust Bowl: a pradaria que virou poeira.
+- 15/05/1867 · Nasce Hjalmar Johansen, companheiro de Nansen na marcha rumo ao Polo Norte.
+- 16/05/1985 · Cientistas revelam o buraco na camada de ozônio.
+- 23/05/1881 · Nasce Sacadura Cabral, piloto da travessia aérea do Atlântico Sul em 1922.
+- 23/05/2019 · Fila mortal no Everest.
+- 28/05/2025 · Geleira desaba e soterra a vila de Blatten.
+- 30/05/1934 · Nasce Alexei Leonov, o primeiro a caminhar no espaço.
+- 01/06/1943 · Nasce o aqualung.
+- 07/06/1692 · Um terremoto afunda Port Royal, a “cidade dos piratas” da Jamaica.
+- 09/06/2025 · Polinésia Francesa anuncia a maior área marinha protegida do mundo.
+- 10/06/1865 · Nasce Frederick Cook, médico polar cujas alegações de conquista foram contestadas.
+- 10/06/2025 · Indonésia cancela licenças de níquel em Raja Ampat.
+- 15/06/2025 · Protestos contra o turismo de massa no sul da Europa.
+- 17/06/1922 · Gago Coutinho e Sacadura Cabral chegam ao Rio de Janeiro e completam a primeira travessia aérea do Atlântico Sul.
+- 19/06/1736 · Maupertuis chega à Lapônia para medir a Terra.
+- 19/06/2023 · ONU aprova o tratado do alto-mar.
+- 20/06/2024 · Lince-ibérico sai da categoria “em perigo”
+- 21/06/1877 · Morre Nathaniel Palmer, um dos primeiros a avistar a Antártida.
+- 23/06/1802 · Humboldt sobe o Chimborazo e mede a vida nas alturas.
+- 23/06/2018 · Doze meninos e o técnico do time de futebol ficam presos na caverna Tham Luang, na Tailândia.
+- 26/06/1541 · Morre Francisco Pizarro, assassinado em Lima.
+- 27/06/1911 · Wilson, Bowers e Cherry-Garrard partem na “viagem de inverno” antártica em busca de ovos de pinguim-imperador.
+- 01/07/1946 · Bombas atômicas no atol de Bikini.
+- 04/07/2025 · Enchente no Texas atinge acampamentos de verão.
+- 10/07/2018 · Termina o resgate dos doze meninos e do técnico na caverna Tham Luang, na Tailândia.
+- 17/07/1938 · Douglas “Wrong Way” Corrigan decola de Nova York dizendo ir à Califórnia e pousa em Dublin no dia seguinte.
+- 23/07/1872 · Nasce Edward Wilson, médico e naturalista das expedições de Scott à Antártida.
+- 23/07/1982 · Moratória da caça comercial de baleias.
+- 30/07/2025 · Terremoto de 8,8 em Kamchatka.
+- 05/08/1940 · Morre Frederick Cook, o médico polar das alegações contestadas.
+- 08/08/1799 · Nasce Nathaniel Palmer, o caçador de focas que esteve entre os primeiros a avistar a Antártida.
+- 20/08/1923 · O navio Donaldson resgata Ada Blackjack, única sobrevivente da expedição à ilha Wrangel.
+- 20/08/2025 · Europa tem recorde de área queimada.
+- 22/08/1812 · Disfarçado de peregrino, Johann Ludwig Burckhardt entra em Petra, na Jordânia.
+- 24/08/1787 · Nasce James Weddell, que em 1823 chegou mais ao sul do que qualquer navegador antes dele.
+- 30/08/1909 · Walcott descobre os fósseis do folhelho de Burgess.
+- 01/09/2023 · Gelo marinho da Antártica despenca.
+- 03/09/2016 · Guiada pela memória do caçador inuk Sammy Kogvik, uma equipe encontra o HMS Terror, navio da expedição de Franklin.
+- 08/09/1969 · Morre Alexandra David-Néel, aos 100 anos, a viajante que chegou a Lhasa disfarçada.
+- 09/09/1754 · Nasce William Bligh, o capitão do Bounty.
+- 10/09/1994 · O guarda-parque David Noble encontra o pinheiro-de-wollemi, um “fóssil vivo”, na Austrália.
+- 13/09/2013 · Espeleólogos acham na caverna Rising Star, na África do Sul, os ossos do Homo naledi.
+- 15/09/2020 · Pantanal em chamas.
+- 15/09/2025 · Acordo contra subsídios à pesca predatória entra em vigor.
+- 16/09/1987 · Protocolo de Montreal salva o céu da Antártica.
+- 16/09/2025 · A camada de ozônio segue em recuperação.
+- 19/09/2025 · Tratado do alto-mar chega a 60 ratificações.
+- 06/10/1889 · Hans Meyer e Ludwig Purtscheller chegam ao topo do Kilimanjaro.
+- 09/10/2025 · A tartaruga-verde deixa a lista de ameaçadas.
+- 11/10/2019 · Morre Alexei Leonov, o primeiro a caminhar no espaço.
+- 13/10/2025 · Trilha Amazônia Atlântica é anunciada para a COP30.
+- 15/10/2016 · Emenda de Kigali corta gases que aquecem o planeta.
+- 26/10/1943 · Morre Aurel Stein, explorador da Rota da Seda, em Cabul.
+- 28/10/2016 · Mar de Ross vira santuário marinho.
+- 28/10/2025 · Furacão Melissa atinge a Jamaica.
+- 29/10/2019 · Os 14 oito-mil em pouco mais de seis meses.
+- 02/11/1931 · Nasce Don Walsh, que desceu com Jacques Piccard ao fundo da fossa das Marianas.
+- 04/11/2016 · Acordo de Paris entra em vigor.
+- 05/11/2025 · Desmatamento na Amazônia cai de novo.
+- 06/11/2025 · Fundo Florestas Tropicais para Sempre é lançado em Belém.
+- 12/11/2023 · Morre Don Walsh, do mergulho do Trieste à fossa das Marianas.
+- 18/11/1761 · O relógio H4 de Harrison parte para o teste no mar.
+- 18/11/2021 · Desmatamento da Amazônia no pico de 15 anos.
+- 23/11/1935 · Lincoln Ellsworth decola para o primeiro voo transantártico.
+- 23/11/1942 · O navio SS Benlomond é torpedeado e Poon Lim começa 133 dias sozinho numa jangada.
+- 24/11/1974 · Lucy é encontrada na Etiópia.
+- 26/11/1862 · Nasce Aurel Stein, explorador da Rota da Seda e das cavernas de Dunhuang.
+- 26/11/1922 · Howard Carter abre a tumba de Tutancâmon e vê “coisas maravilhosas”.
+- 01/12/2019 · O “verão negro” da Austrália.
+- 07/12/1817 · Morre William Bligh, o capitão do Bounty.
+- 17/12/1790 · Operários acham a Pedra do Sol asteca na praça central da Cidade do México.
+- 19/12/2022 · A meta 30x30 é aprovada.
+- 20/12/2025 · Do Chuí ao Oiapoque a pé.
+- 22/12/1938 · Um celacanto, peixe que se julgava extinto, aparece na África do Sul.
+- 31/12/2025 · 2025 entre os três anos mais quentes.
+
+Textos completos nas 4 línguas dos 52 pesquisados: `ferramentas/neste-dia/novos-2026-12-13.json`. Cópia dos dados com os 108: `backup-webflow/neste-dia-113-2026-12-13/com-108.json`.
