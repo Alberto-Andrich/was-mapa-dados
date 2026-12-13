@@ -49,3 +49,10 @@ Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da
 4. Se um widget tiver cor fixa com `!important`, usar `!important` também na regra do tema.
 5. Ajustar `temConteudo()` se a página nova não tiver `.dw-*`.
 - (13/12) commit extra para acordar o build do Worker (tema-1.0.0.js).
+
+## 1.0.1 (13/12/2026 ~12h40)
+- Botão sol/lua em TODAS as páginas (menos /mundo-was/mapa-da-aventura), em computador, tablet e celular.
+- Fora da fase 1 (ex.: início, páginas FORA, 404) a página continua escura; o clique guarda a escolha (`wasTema`) e mostra por 3 s "Tema claro chega em breve nesta página" (PT/EN/ES/FR).
+- Claro: botão "Compartilhar este guia" (.wl-shb button) com texto #1a1d21, borda #c9c4b8, hover vermelho; barra do topo (.menu-topbar) preta e sólida.
+- 1.0.0 não foi alterado.
+- Como desfazer: no Head code do site trocar `tema-1.0.1.js` de volta para `tema-1.0.0.js` e publicar no espelho.
