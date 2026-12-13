@@ -16,6 +16,8 @@ L={
    fh='Ce qui est fait, ce qui est doute, ce qui est spéculation',fi='Nous séparons ce que les sources confirment de ce qui est encore débattu et de ce qui n’est qu’hypothèse ou légende.',c1='Confirmé',c2='Non confirmé',c3='Spéculation',
    porq='Pourquoi la WAS le compte parmi les héros invisibles',cred='Crédits des images et sources',ver='Voir sur Commons',btn1='Découvrir les Héros invisibles',url='/fr/mundo-was/herois-invisiveis',inl='fr'),
 }
+# 13/12: heroinas -> H['fem']=True usa a forma feminina (padrao: masculino).
+PORQF={'pt':'Por que é uma heroína invisível para a WAS','en':'Why WAS counts her as an invisible hero','es':'Por qué es una heroína invisible para la WAS','fr':'Pourquoi la WAS la compte parmi les héros invisibles'}
 e=lambda s: s.replace("'","&#39;")
 def fig(src,alt,cap,cls='dw-fig'):
     return f"<figure class='{cls}'><img src='{src}' loading='lazy' alt='{e(alt)}' class='dw-img'><figcaption class='dw-cap dw-cap'>{cap}</figcaption></figure>"
@@ -38,7 +40,7 @@ def render(h,lg):
     o.append(f"<div class='{alt(i)}' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>{t['tl']}</h2><div class='dw-tl'>{tl}</div></div></div>"); i+=1
     leg=''.join(f"<p class='dw-p'>{p}</p>" for p in d['legado'])
     btns=f"<div class='dw-btns'><a href='{t['url']}' class='dw-btn'>{t['btn1']}</a>"+''.join(f"<a href='{u}' class='dw-btn'>{x}</a>" for u,x in d.get('btns',[]))+"</div>"
-    o.append(f"<div class='{alt(i)}' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>{d['legtit']}</h2>{leg}<h3 class='dw-h3'>{d.get('porq',t['porq'])}</h3><p class='dw-p'>{d['porque']}</p>{btns}</div></div>"); i+=1
+    o.append(f"<div class='{alt(i)}' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>{d['legtit']}</h2>{leg}<h3 class='dw-h3'>{d.get('porq',PORQF[lg] if h.get('fem') else t['porq'])}</h3><p class='dw-p'>{d['porque']}</p>{btns}</div></div>"); i+=1
     cr=''.join(f"<p class='dw-small'>{x} <a href='https://commons.wikimedia.org/wiki/File%3A{u}' class='dw-link'>{t['ver']}</a></p>" for x,u in d['creditos'])
     o.append(f"<div class='{alt(i)}' id='creditos'><div class='dw-wrap'><h2 class='dw-h2'>{t['cred']}</h2><p class='dw-p'>{d['fontes']}</p>{cr}</div></div>")
     ld={"@context":"https://schema.org","@type":"Article","headline":d['headline'],"description":d['seod'],"image":h['img'],"inLanguage":t['inl'],

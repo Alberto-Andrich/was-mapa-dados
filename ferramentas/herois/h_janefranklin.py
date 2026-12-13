@@ -3,7 +3,7 @@ M=W+'LadyJaneFranklin-9699c59d-1600.webp'
 C1='LadyJaneFranklin.jpg'
 JF='/explorers/john-franklin'
 TE='/accidental-discoveries/hms-terror-mast'
-H={'slug':'jane-franklin','img':M,'ldname':'Jane, Lady Franklin','wiki':'https://en.wikipedia.org/wiki/Jane,_Lady_Franklin','birth':'1791-12-04','death':'1875-07-18',
+H={'fem':True,'slug':'jane-franklin','img':M,'ldname':'Jane, Lady Franklin','wiki':'https://en.wikipedia.org/wiki/Jane,_Lady_Franklin','birth':'1791-12-04','death':'1875-07-18',
 'pt':dict(nomecurto='Lady Jane Franklin',anos='1791–1875',area='Patronos e buscas polares',
  resumo='A viajante inglesa que não aceitou o sumiço do marido no Ártico e financiou buscas que acabaram mapeando boa parte do Ártico canadense.',
  seot='Lady Jane Franklin, a mulher que mandou buscar o Ártico | WAS',
