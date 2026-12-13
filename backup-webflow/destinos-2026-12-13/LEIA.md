@@ -127,8 +127,8 @@
 
 ## Foto principal
 - Recomendada: Commons `Ometepe Island with Concepcion Volcano - From Lake Nicaragua - Nicaragua - 01 (31377352020).jpg`, de Adam Jones, CC BY-SA 2.0, 3.648 × 2.736 px. Vai para o pipeline de fotos do repositório (campo `commons_arquivo`).
-- **Confira a página do arquivo:** o Commons não abriu desta sessão. O nome e o tamanho vêm da listagem da categoria; a licença foi vista em outras fotos da mesma série de Adam Jones. Veja também se a imagem bate com o alt ("a ilha e o cone do Concepción vistos de um barco no lago").
-- Reservas: a foto 02 da mesma série; `Concepción volcano - Ometepe island.jpg` (nuvem lenticular, autor e licença não vistos); a foto da ISS da NASA (domínio público, mas pequena no endereço público).
+- Autor e data conferidos no Flickr (Adam Jones, Ph.D., foto de 18/12/2016). Hoje o Flickr mostra CC BY 2.0; o Commons registrou a série como CC BY-SA 2.0 na importação de 2017. As duas permitem o uso; o crédito usa CC BY-SA 2.0. **Confira a página do arquivo no Commons** (não abriu desta sessão) e se a imagem bate com o alt ("a ilha e o cone do Concepción vistos de um barco no lago").
+- Alternativas (todas horizontais, acima de 3.000 px): a foto 02 da mesma série (3.648 × 2.736); o Maderas visto do lago, também de Adam Jones (3.648 × 2.736); `Concepción volcano - Ometepe island.jpg`, com nuvem lenticular (3.419 × 2.266, autor e licença não vistos). A foto da ISS da NASA foi descartada (satélite e pequena).
 
 ## Pontos para o Alberto conferir
 1. **Altura do Concepción.** O Smithsonian dá 1.700 m; mapas antigos, a UNESCO e a Wikipédia dão 1.610 m. O texto diz "cerca de 1.700 m" e explica a diferença na seção Natureza.
@@ -196,3 +196,44 @@
     - Museu de Escultura: US$ 10;
     - Museu Regional: US$ 5.
   - O horário de abertura não foi confirmado numa fonte oficial. O texto diz só "na abertura, pela manhã".
+
+---
+
+# Destinos: rascunho do Parque Nacional Tortuguero, Costa Rica (13/12/2026)
+
+- Arquivo: `tortuguero-national-park-rascunho.json`, mesma estrutura do Great Blue Hole.
+- **Nada foi criado nem alterado no Webflow.** Só leituras.
+- Slug: `tortuguero-national-park`, no mesmo padrão de `corcovado-national-park` e `manu-national-park` (e não `tortuguero`).
+- Nomes: PT/ES Parque Nacional Tortuguero · EN Tortuguero National Park · FR Parc national de Tortuguero.
+- Categoria: Parques nacionais (como o Corcovado). Ícone: `perereca-parque-nacional.svg` (o mesmo do Corcovado). Continente: América Central.
+- Corcovado: o texto não repete o conteúdo dele (macacos, antas, Sirena). Cita o Corcovado uma vez, com link, como o contraponto do Pacífico (floresta funda e trilhas longas; Tortuguero é água, canais e praia à noite).
+- Explorador: **campo vazio.** Archie Carr não está em Grandes exploradores. A História cita e linka **Cristóvão Colombo**, cuja frota desceu essa costa em setembro de 1502 a caminho de Cariay (Limón). Se quiser a ligação formal, acrescente o id de Colombo no campo (ele passou ao largo, não desembarcou).
+- Sugestão: *The Windward Road* (Archie Carr, 1956) seria o livro natural deste destino, se entrar na Literatura recomendada. Archie Carr também daria um bom perfil novo em Grandes exploradores.
+- Tamanho do `corpo`: cerca de 17 a 18 mil caracteres.
+
+## Foto principal
+- Recomendada: Commons `Caño Harold 3 (5617552858).jpg`, de caspar s, **CC BY 2.0** (conferida no Flickr), 3.504 × 2.336 px, horizontal. Um dos canais do parque. Vai para o pipeline (`commons_arquivo`).
+- Não vi a imagem: o alt ("um canal de água escura entre paredes de floresta tropical") foi escrito a partir do título. Confira.
+- Alternativas: `Caño Harold 2 (5616964189).jpg` (mesmo autor, CC BY 2.0 conferida, 3.504 × 2.336); `Tortuguero Palm Forests.JPG` (KTWL, 3.888 × 2.592, licença não vista). Não achei no Commons uma foto grande e de licença clara de tartaruga desovando em Tortuguero.
+
+## Pontos para o Alberto conferir
+1. **Área.** As fontes oficiais variam: 76.937 ha (Visit Costa Rica e folheto do SINAC: 26.653 em terra e 50.284 no mar) e 77.032 ha (Delfino, 2025). O texto diz "cerca de 77 mil ha, 2/3 marinhos".
+2. **Criação.** Decreto de 24/9/1970 e Lei 5680 de 1975. O texto dá as duas datas; o número de destaque é 1970.
+3. **Taxas**: entrada de US$ 15 + impostos (crianças US$ 5), bilhete da desova de poucos dólares, guia de US$ 20 a 25. Vêm de guias de viagem, não de tabela oficial do SINAC.
+4. **Onças e tartarugas.** O texto cita o aumento de 1 para 198 tartarugas mortas por onças (1981–2013) e a conclusão do estudo de que isso não ameaça a população. Pode sair, se preferir.
+
+## Números conferidos (com fonte no JSON)
+| Dado | Valor | Fontes |
+|---|---|---|
+| Criação | decreto de 24/9/1970; Lei 5680 em 1975 | Visit Costa Rica, Delfino |
+| Área | ~77 mil ha (26.653 terra + 50.284 mar) | Visit Costa Rica, SINAC, Delfino |
+| Ramsar | 1996 | SINAC, Wikipédia |
+| Desova | tartaruga-verde jul.–out. (pico em agosto); couro mar.–mai.; turnos 20h e 22h | Rough Guides, SINAC |
+| Ninhos | +600% dos anos 1960 a 2012 | Sea Turtle Conservancy |
+| Archie Carr | início em 1955; livro em 1956; grupo em 1959 | Sea Turtle Conservancy |
+| Praia | ~29–30 km | Revista de Biología Tropical |
+| Onças | 1 tartaruga em 1981, 198 em 2013 | Revista de Biología Tropical |
+| Visitantes em 2025 | 183.438 + 29.749 (~213 mil) | SINAC/ACTo, boletim de 2025 |
+| Chuva | mais de 3.500 mm por ano | Rough Guides |
+| Acesso | La Pavona ~1h15–1h30 de barco; Moín 3–4 h; voos ~30 min | Visit Costa Rica, Rough Guides |
+| Colombo | ancorou diante de Limón em 25/9/1502 | Wikipédia |
