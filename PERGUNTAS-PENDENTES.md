@@ -74,8 +74,12 @@ Como usar:
 32. **Conquistadores:** Pizarro e Cortés entram em Grandes exploradores? (13/12)
 33. **Astronautas:** vão para "Aviação" ou para uma categoria nova, "Espaço"? (13/12)
 
+34. **Contagens direto do CMS:** a proposta é que o Worker da Cloudflare consulte o CMS do Webflow com uma chave só de leitura. O próprio Alberto cola a chave no Cloudflare, como fez com a Brevo. Assim todos os totais saem do CMS e se atualizam sozinhos. A alternativa é duplicar a lista no Designer com "Start at item 101". Qual das duas? (13/12)
+
 ### Projetos futuros
 27. **Modelos 3D interativos,** como o do HMS Erebus: quando começar, e em quais páginas? (12/12)
+
+35. **Vídeos tutoriais do portal:** um vídeo geral de 2 a 3 minutos mais um vídeo de 60 a 90 segundos por seção, nas 4 línguas e com legendas. Claude faz o roteiro e grava as telas; Alberto monta no DaVinci. Entram numa página "Comece aqui". Quando começar? A ideia é depois que o visual se estabilizar. (13/12)
 
 ## Respondidas
 
