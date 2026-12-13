@@ -23,3 +23,4 @@ O Alberto tentou guardar o segredo WEBFLOW_TOKEN no Cloudflare. O painel recusou
 - Como desfazer: apagar o bloco "contagens destinos" do fim do head da Home e publicar só o espelho.
 - 17h55: contagens-destinos 1.0.1 = + item ativo/hover do Índice de campo claro no tema claro (pedido do Alberto 17h50). Desfazer: no head da Home, voltar 1.0.1 para 1.0.0.
 - 17h58: contagens-destinos 1.0.2 = + troca de fundos no tema claro: Mapa da aventura #efece5, Altos e baixos (.rdh) #f7f5f0 (Alberto 17h50). Desfazer: voltar para 1.0.1 ou 1.0.0 no head da Home.
+- 18h25: contagens-destinos 1.0.3 = + título da faixa de livros da home "Biblioteca" (Library, Biblioteca, Bibliothèque), pedido do Alberto 18h19. Desfazer: voltar para 1.0.2 no head da Home.
