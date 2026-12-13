@@ -10,7 +10,7 @@ Como usar:
 ## Abertas
 
 ### Destinos
-1. **Caribe:** uma aba só, "América Central e Caribe", ou uma aba "Caribe" separada? (13/12)
+1. ~~Caribe~~: respondida, ver "Respondidas".
 2. **Ártico:** criar uma aba "Ártico", ou deixar a Groenlândia e o resto onde estão? (13/12)
 3. **México:** quais destinos do México e quando? (13/12)
 4. **Próximo passo:** a série da América Central (7 países) acabou. Qual região ou país vem depois? (13/12)
@@ -68,6 +68,7 @@ Como usar:
 
 ## Respondidas
 
+- 13/12, 14h02 — Caribe: uma região só, "América Central e Caribe", que junta os destinos das duas no site.
 - 13/12, 12h01 — Tema claro: aprovado, com backup antes.
 - 13/12, 13h21 — Título da reportagem: "A guerra silenciosa que desenhou o mapa do mundo". Entra no menu com o selo "novo".
 - 13/12, 11h51 — Canal do Panamá: passou para a América Central. Os restos dos 2 mergulhadores ficam no texto do Great Blue Hole.
