@@ -24,3 +24,4 @@ Links que faltam nos dados da Linha do tempo e do Globo (para a passada única, 
 - Destino a ligar depois: a página de Havana (Cuba), se existir, pode receber Bonpland (passou por Havana em 1800–1801) em "exploradores que passaram por aqui".
 
 - Reportagem /mundo-was/continentes (4 línguas): ligar "Waldseemüller" ao perfil /explorers/martin-waldseemuller (Heróis Invisíveis, criado 13/12). Não fiz porque outro fork está mexendo em links-exploradores (1.0.2).
+- Bellingshausen → link para Lazarev (`/explorers/mikhail-lazarev`) no texto do perfil, porque não existe campo de relacionados (13/12, fork Bransfield)
