@@ -21,6 +21,7 @@ jobs:
           git config user.name "WAS fotos capas"
           git config user.email "actions@users.noreply.github.com"
           LARGURAS=1600 COMMIT_CADA=5 python3 -u ferramentas/fotos-leves/commons.py ferramentas/fotos-leves/commons-capas.txt v1/leves-h || true
+      - run: python3 -u ferramentas/fotos-leves/recortes.py ferramentas/fotos-leves/commons-recortes.txt v1/leves-h || true  # 13/12 16h: recortes (Dejnev) tambem na rodada manual. Desfazer: tirar esta linha
       - name: Publicar o resto
         run: |
           git add v1/leves-h
