@@ -5,6 +5,7 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Regra para todo assistente:** ao criar uma página ou um item novo, acrescente aqui uma linha, no alto da seção do dia, com data, coleção, nome, endereço e o campo "alimenta:". Esse campo diz o que a entrada pode alimentar: linha do tempo, globo (rotas e camadas), Grandes exploradores (perfis que faltam), Heróis Invisíveis, destinos, territórios, rotas, Neste dia, Radar e assuntos.
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 13/12/2026 · Grandes exploradores (Heróis Invisíveis) · John Harrison · /explorers/john-harrison · alimenta: linha do tempo (H4 1759, teste da Jamaica 1761–62, K1 com Cook 1772), neste dia (24/3/1776), herói invisível, link com James Cook
 - 13/12 · Grandes exploradores · Aurel Stein · /explorers/aurel-stein · alimenta: linha do tempo (1900 Taklamakan, 1907 Dunhuang), globo (Rota da Seda), descoberta Dunhuang ligada
 - 13/12/2026 · Destinos · foto trocada: Floresta da Tijuca (/destinations/tijuca-national-park): o Corcovado e as montanhas da floresta, foto de Donatas Dabravolskas · alimenta: —
 - 13/12/2026 · Destinos · foto trocada: Ometepe (/destinations/ometepe): o vulcão Concepción visto do lago, de dia, foto de Ridiculopathy (CC0) · alimenta: —

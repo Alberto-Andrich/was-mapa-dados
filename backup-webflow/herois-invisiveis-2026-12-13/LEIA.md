@@ -91,3 +91,10 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Ícone: bússola, nas 4 línguas. Em v1/herois/herois.json, o item ficou com "pub": true.
 - Os links para Vasco da Gama estão no texto e nos botões. O campo de relação no perfil de Gama não foi alterado.
 - Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, voltar "pub" para false no herois.json e publicar só o espelho. Nada foi apagado.
+
+## John Harrison (13/12, ~16h05)
+- Item 6b1eeba57c5d8da4c5843880, slug john-harrison, nas 4 línguas (isDraft false), com o ícone da bússola.
+- Foto principal: retrato de Thomas King, c. 1767, Royal Museums Greenwich, domínio público (fileId 6b1eeba57c5d8da4c584384c). No corpo, também o K1 de Larcum Kendall (foto de Richard Ash, CC BY-SA 2.0).
+- Texto: ferramentas/herois/h_harrison.py; saída em ferramentas/herois/saida/john-harrison-*.json. herois.json com "pub": true.
+- Link para James Cook no texto e num botão (não há campo de relacionados na coleção).
+- Como desfazer: marcar o item como rascunho nas 4 línguas, voltar "pub": false no herois.json e publicar só o espelho. Nada foi apagado.
