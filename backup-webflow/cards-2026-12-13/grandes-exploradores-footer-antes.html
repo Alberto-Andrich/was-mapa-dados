@@ -1,0 +1,40 @@
+<script>(function(){
+var P=location.pathname,L=/^\/en(\/|$)/.test(P)?'en':/^\/es(\/|$)/.test(P)?'es':'pt',PRE=L==='pt'?'':'/'+L;
+var N={pt:{br:'Brasil',pt:'Portugal',es:'Espanha',it:'Itália',fr:'França',gb:'Reino Unido',us:'Estados Unidos',ru:'Rússia',no:'Noruega',ch:'Suíça',de:'Alemanha',nl:'Holanda',is:'Islândia',pl:'Polônia',lt:'Lituânia',be:'Bélgica',dk:'Dinamarca',gl:'Groenlândia',nz:'Nova Zelândia',np:'Nepal',jp:'Japão',au:'Austrália',ie:'Irlanda',ma:'Marrocos',et:'Etiópia',cn:'China',ar:'Argentina',ca:'Canadá',se:'Suécia',fi:'Finlândia',at:'Áustria',mx:'México',pe:'Peru',cl:'Chile',in:'Índia',za:'África do Sul'},
+en:{br:'Brazil',pt:'Portugal',es:'Spain',it:'Italy',fr:'France',gb:'United Kingdom',us:'United States',ru:'Russia',no:'Norway',ch:'Switzerland',de:'Germany',nl:'Netherlands',is:'Iceland',pl:'Poland',lt:'Lithuania',be:'Belgium',dk:'Denmark',gl:'Greenland',nz:'New Zealand',np:'Nepal',jp:'Japan',au:'Australia',ie:'Ireland',ma:'Morocco',et:'Ethiopia',cn:'China',ar:'Argentina',ca:'Canada',se:'Sweden',fi:'Finland',at:'Austria',mx:'Mexico',pe:'Peru',cl:'Chile',in:'India',za:'South Africa'},
+es:{br:'Brasil',pt:'Portugal',es:'España',it:'Italia',fr:'Francia',gb:'Reino Unido',us:'Estados Unidos',ru:'Rusia',no:'Noruega',ch:'Suiza',de:'Alemania',nl:'Países Bajos',is:'Islandia',pl:'Polonia',lt:'Lituania',be:'Bélgica',dk:'Dinamarca',gl:'Groenlandia',nz:'Nueva Zelanda',np:'Nepal',jp:'Japón',au:'Australia',ie:'Irlanda',ma:'Marruecos',et:'Etiopía',cn:'China',ar:'Argentina',ca:'Canadá',se:'Suecia',fi:'Finlandia',at:'Austria',mx:'México',pe:'Perú',cl:'Chile',in:'India',za:'Sudáfrica'}};
+var T={pt:{h:'Explore por país',p:'Escolha um país para ver os exploradores que nasceram nele ou que viajaram sob a sua bandeira.',hint:'Escolha um país acima.'},
+en:{h:'Explore by country',p:'Pick a country to see the explorers who were born there or who travelled under its flag.',hint:'Pick a country above.'},
+es:{h:'Explora por país',p:'Elige un país para ver a los exploradores que nacieron en él o que viajaron bajo su bandera.',hint:'Elige un país arriba.'}};
+var t=T[L],nm=N[L],CO=new Intl.Collator(L==='pt'?'pt-BR':L,{sensitivity:'base',numeric:true});
+var DN=null;try{DN=new Intl.DisplayNames([L==='pt'?'pt-BR':L],{type:'region'})}catch(e){}
+function cn(c){if(nm[c])return nm[c];try{if(DN){var r=DN.of(c.toUpperCase());if(r&&r.toUpperCase()!==c.toUpperCase())return r}}catch(e){}return c.toUpperCase()}
+function go(){
+var S=document.getElementById('paises');if(!S)return;
+var h=S.querySelector('[data-gp="h"]'),pp=S.querySelector('[data-gp="p"]');if(h)h.textContent=t.h;if(pp)pp.textContent=t.p;
+var D=[].slice.call(document.querySelectorAll('#gp-src [data-paises]')).map(function(e){var im=e.querySelector('img');return{n:e.getAttribute('data-nome'),s:e.getAttribute('data-slug'),o:e.getAttribute('data-ordem')||'',c:(e.getAttribute('data-paises')||'').trim().split(/\s+/).filter(Boolean),i:im?(im.getAttribute('src')||''):''}}).filter(function(d){return d.c.length&&d.s});
+var C={};D.forEach(function(d){d.c.forEach(function(c){C[c]=(C[c]||0)+1})});
+function ky(d){return L==='pt'?d.n:(d.o||d.n)}
+var OM={};D.forEach(function(d){OM[d.s]=d});
+var K=Object.keys(C).sort(function(a,b){return CO.compare(cn(a),cn(b))});
+var CG=document.querySelector('#categorias .dw-cards');if(CG){[].slice.call(CG.children).sort(function(a,b){var x=a.querySelector('.dw-card-h'),y=b.querySelector('.dw-card-h');return CO.compare(x?x.textContent.trim():'',y?y.textContent.trim():'')}).forEach(function(c){CG.appendChild(c)});
+[].forEach.call(CG.querySelectorAll('.dw-cat-list'),function(l){[].slice.call(l.children).map(function(a){var sl=(a.getAttribute('href')||'').split('/').pop(),d=OM[sl],tx=a.textContent.trim();return{a:a,k:L==='pt'?tx:(d&&d.o?d.o:tx)}}).sort(function(x,y){return CO.compare(x.k,y.k)}).forEach(function(x){l.appendChild(x.a)})})}
+var ch=document.getElementById('gp-chips'),li=document.getElementById('gp-list');ch.innerHTML='';
+K.forEach(function(c){var b=document.createElement('button');b.type='button';b.className='gp-chip';b.setAttribute('data-c',c);b.setAttribute('aria-pressed','false');b.innerHTML=cn(c)+' <span>'+C[c]+'</span>';b.onclick=function(){sel(c,1)};ch.appendChild(b)});
+function sel(c,push){
+[].forEach.call(ch.children,function(b){b.setAttribute('aria-pressed',b.getAttribute('data-c')===c?'true':'false')});
+li.innerHTML='';
+var ab=ch.querySelector('[data-c="'+c+'"]');if(ab&&ch.scrollWidth>ch.clientWidth)ch.scrollLeft=ab.offsetLeft-ch.offsetLeft-(ch.clientWidth-ab.offsetWidth)/2;
+if(!c||!C[c]){li.innerHTML='<p class="gp-hint">'+t.hint+'</p>';return}
+var R=D.filter(function(d){return d.c.indexOf(c)>-1}).sort(function(a,b){return CO.compare(ky(a),ky(b))});
+R.forEach(function(d){var a=document.createElement('a');a.className='gp-card';a.href=PRE+'/explorers/'+d.s;
+var sub=d.c.map(cn).join(' · ');
+a.innerHTML=(d.i?'<img loading="lazy" alt="" src="'+d.i+'">':'')+'<b></b><i></i>';a.querySelector('b').textContent=d.n;a.querySelector('i').textContent=sub;if(d.i)a.querySelector('img').alt=d.n;li.appendChild(a)});
+if(push&&history.replaceState){var u=new URL(location.href);u.searchParams.set('pais',c);history.replaceState(null,'',u)}
+}
+var q=new URLSearchParams(location.search).get('pais');
+if(!q){var lg=(navigator.language||'').toLowerCase().split('-');var r=lg[1]||'';if(r==='uk')r='gb';q=C[r]?r:(lg[0]==='pt'&&C.br?'br':'')}
+sel(q?q.toLowerCase():'',0);
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+})();</script>
