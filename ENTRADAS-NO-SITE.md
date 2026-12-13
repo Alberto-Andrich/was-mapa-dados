@@ -534,3 +534,5 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 13/12/2026 · Grandes exploradores · Paul Pelliot · /explorers/paul-pelliot · alimenta: linha do tempo (Dunhuang 25/2/1908, Pequim 1900), Neste dia (28/5, 26/10, 25/2), globo
 - 2026-12-13 · Grandes exploradores / Heróis Invisíveis · Inō Tadataka · /explorers/ino-tadataka · alimenta: linha do tempo (1800 primeira medição; 1821 mapa completo), neste dia (11/2 nascimento; 17/5 morte), lugares (Japão)
 - 13/12/2026 · Perrengues · foto trocada: wrong-way-corrigan, tham-luang-rescue, slocum-carpet-tacks (4 línguas) · alimenta: —
+
+- 13/12/2026 19:12 (espelho): Semion Dejnev com retrato artístico (envelope soviético de 1973, "não há retrato autêntico") nos 4 idiomas; home: "Quase 300 rotas" virou "300 rotas" (script was300rotas). Tema 1.1.16 (cards-1.0.1) pronto no Worker, ainda NÃO no HEAD. Ver backup-webflow/dejnev-foto-2026-12-13/LEIA.md
