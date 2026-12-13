@@ -77,5 +77,6 @@ Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da
 
 ## 1.1.1 (13/12/2026 ~13h35)
 - Igual à 1.1.0 + revisão tardia (no load +300 ms, 2,5 s e 6 s): fundo que era transparente no primeiro passo e ficou escuro com CSS que chegou depois é marcado de novo; texto marcado que está sobre botão vermelho (que não é tc-btn) volta à cor original e o botão vira tc-btnr (caso "Ver todo o Radar" na capa, que ficava com texto escuro sobre vermelho).
+- No claro, a caixa "Ajude a melhorar este conteúdo" tem contorno fino igual nos 4 lados (#d9d4ca, 1px), sem a faixa vermelha à esquerda (pedido do Alberto às 13h20).
 - 1.1.0 não foi alterado.
 - Como desfazer: no HEAD do site trocar `tema-1.1.1.js` por `tema-1.1.0.js` e publicar só o espelho.
