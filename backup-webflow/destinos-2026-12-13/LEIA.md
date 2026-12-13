@@ -105,3 +105,9 @@
 - **Item novo:** passe-o para rascunho com `isDraft: true` ou `unpublish_collection_items`. Nunca apague.
 - **Canal do Panamá:** volte o `continente` para `238e0940e5cb58e657aef7cd81ef2c80` nas 4 línguas.
 - **Cousteau:** volte `lugares-por-onde-passou` para a lista acima nas 4 línguas.
+
+## 13/12 ~11:58 — Great Blue Hole criado (Destinos)
+- Item 6b1eb0e36af55e2e70bdd0ad, slug great-blue-hole, PT/EN/ES/FR, continente América Central, foto NASA hospedada (fileId 6b1eb0e36af55e2e70bdd0a7), explorador Cousteau.
+- Cousteau (6b0855d83bc97bf13e5cef36) lugares-por-onde-passou: + 6b1eb0e36af55e2e70bdd0ad nos 4 idiomas.
+- Canal do Panamá (6b097e9384c76d636ba9f2bc): continente 238e… → b1781d… (América Central) nos 4 idiomas.
+- Como desfazer: arquivar (não apagar) o item 6b1eb0e3…; voltar Cousteau para ["6b08561cb5c58cdaf4ca77e9","6b0864fb1b89e1888a781837"]; voltar Panamá para 238e0940e5cb58e657aef7cd81ef2c80; publicar só no espelho.
