@@ -35,3 +35,7 @@ Os IDs estão em `ferramentas/perrengues/lote1/ids.json`:
 
 ## Como desfazer
 Os itens são rascunhos novos. Para tirá-los do site, deixe-os como rascunho ou arquive (`isArchived: true`). Não apague.
+
+## Fonte das fotos (aviso do coordenador)
+Se o Worker ainda der 404 por atraso no deploy, use como URL de origem da imagem no Webflow:
+`https://raw.githubusercontent.com/Alberto-Andrich/was-mapa-dados/main/v1/leves-h/<arquivo>`
