@@ -34,3 +34,5 @@ Links que faltam nos dados da Linha do tempo e do Globo (para a passada única, 
 - [x] Auguste Piccard → Jacques Piccard e Don Walsh, EN/ES/FR (links-perfis 1.0.0)
 - [x] Balboa e Orellana → Pizarro; torres-strait → Torres (links-perfis 1.0.0)
 - Continuam pendentes: os dados da Linha do tempo, do Globo, das Rotas e do Neste dia (aguardam o OK do Alberto). Também os links no corpo de Humboldt (Bonpland), Nansen e Amundsen (Johansen), Rondon (Roosevelt), Armstrong (Aldrin) e Shackleton e Fuchs (Weddell), que podem entrar numa links-perfis 1.0.1.
+
+- [13/12] Pelliot ↔ Aurel Stein: ligar um ao outro no texto dos dois perfis (pelliot/montar.py com stein=True; ou links-perfis 1.0.1).
