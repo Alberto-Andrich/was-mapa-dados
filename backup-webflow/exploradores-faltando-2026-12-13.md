@@ -170,3 +170,5 @@ Otis Barton (10 citações), que fez a batisfera com Beebe, entra melhor como se
 - Johann Ludwig Burckhardt: citado nos Perrengues novos (lote 1, 13/12), sem perfil.
 - Nakahama Manjirō: citado nos Perrengues novos (lote 1, 13/12), sem perfil.
 - Mebalwe: citado nos Perrengues novos (lote 1, 13/12), sem perfil.
+
+- Perrengues 21–30 (13/12): Alexei Leonov (A, cosmonauta), Jim Lovell (B, Apollo 13), Joe Simpson e Simon Yates (B, montanhas), Juliane Koepcke (B/Heróis Invisíveis, ciência), Poon Lim e Steven Callahan (C, sobreviventes, não exploradores).
