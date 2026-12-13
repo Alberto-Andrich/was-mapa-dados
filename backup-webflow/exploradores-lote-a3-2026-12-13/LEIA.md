@@ -62,3 +62,14 @@ Como desfazer:
 - **Lugares:** voltar as listas dos arquivos em `lugares-antes/`.
 - **Reportagem:** colar `continentes/footer-antes.html` no rodapé da página 6b1ec11f324727c95a950283.
 - **Depois de qualquer um deles:** publicar só o espelho.
+
+## Lazarev criado (13/12/2026, 15h47–15h50)
+- **Mikhail Lazarev** foi criado nas 4 línguas, com isDraft false. Item `6b1ee824308ef738e3e937c3`.
+  - Foto principal: fileId 6b1ee824308ef738e3e937b4 (Webflow CDN).
+  - Ícone de polo: fileId 6b0c6be3a39f7805db18bf2a.
+- Bransfield e Palmer ainda **não** foram criados. Os JSON prontos estão nesta pasta. O custo é de cerca de 40 mil tokens por perfil, então o melhor é um agente por perfil.
+- Ainda falta:
+  - ligar Bransfield e Palmer à antarctic-peninsula;
+  - pôr o link para Lazarev em Bellingshausen;
+  - publicar links-exploradores-1.0.2.
+- Como desfazer: marcar `6b1ee824308ef738e3e937c3` como isDraft true nas 4 línguas e publicar só o espelho.
