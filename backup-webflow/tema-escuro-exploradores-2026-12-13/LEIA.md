@@ -43,4 +43,4 @@ Régua das eras da Linha do tempo com nomes visíveis (24px), divisões marcadas
 Legenda dos mini mapas (.wmm-key) legível no tema claro (texto #3a424d, amostras claras com contorno). Desfazer: no HEAD, voltar para tema-1.1.25.js.
 
 ## 1.1.27 (20h02)
-Ícone do "Sortear outros cinco" na home 2x maior (28 px). Desfazer: no HEAD, voltar para tema-1.1.25.js.
+Ícone do "Sortear outros cinco" na home 2x maior (28 px). Selos de idioma (.was-idi-c) sem o pontilhado e com mais contraste no tema claro (brancos com contorno; o original em bege mais escuro). Desfazer: no HEAD, voltar para tema-1.1.25.js.
