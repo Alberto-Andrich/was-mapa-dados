@@ -1,197 +1,16 @@
-Francisco_Jos__de_Caldas__ca__1836-b650ef8d (565, 626)
-Frederick_Samuel_Dellenbaugh-d61abbc5 (620, 869)
-Fritz_Luchsinger_1956-9f6210d8 (567, 703)
+Jesse_Martin_at_Sandringham_Yacht_Club_2023-95643892 (960, 1179)
+Joshua_Slocum_cph_3b46344-196a4c82 (855, 1407)
   tentativa 1 HTTP Error 429: Too many requests (f061ab2)
-Gago_Coutinho__Sociedade_de_Geografia_de_Lisboa_-f0afc98a (624, 940)
-Hermann_von_Schlagintweit-ced251fc (261, 346)
+Juan_Sebasti_n_Elcano__anonymous_19th_century_painting-a4943793 (1086, 1336)
+KarlMauch-261a7b70 (336, 499)
   tentativa 1 HTTP Error 429: Too many requests (f061ab2)
-Heuglin_Theodor_von_1824-1876-7190870f (385, 482)
-Isabella_Bird-bbb62ea9 (788, 1048)
-James_Clark_Ross-252d482c (956, 1230)
-Jedediah_Smith-c03dc108 (709, 1041)
+Karl_Klaus_von_der_Decken__1833-1865__German_explorer-f3bf8ecd (800, 943)
+Knud_Rasmussen-8916c74e (300, 300)
+K_r_si_Csoma_S_ndor-623a7be4 (912, 975)
+Lincoln_ellsworth-3f76e2ec (389, 559)
   tentativa 1 HTTP Error 429: Too many requests (f061ab2)
-Jerzy_Kukuczka_Mount_Everest_1980-23a6ae30 (1101, 2230)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/0/0b/Jesse_Martin_at_Sandringham_Yacht_Club_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-ERRO Jesse_Martin_at_Sandringham_Yacht_Club_2023.png falhou: https://upload.wikimedia.org/wikipedia/commons/0/0b/Jesse_Martin_at_Sandringham_Yacht_Club_2023.png
-John_McDouall_Stuart__Portrait_-7201d438 (1207, 1619)
-John_Muir_Watkins_Portrait_circa_1875_Edit-7c42b9d5 (1037, 1407)
-John_Rae_cropped-f33871dc (353, 440)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/4/41/Joshua_Slocum_cph.3b46344.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-ERRO Joshua_Slocum_cph.3b46344.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/4/41/Joshua_Slocum_cph.3b46344.jpg
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/2/28/Juan_Sebasti%C3%A1n_Elcano%2C_anonymous_19th_century_painting.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-ERRO Juan_Sebastián_Elcano,_anonymous_19th_century_painting.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/2/28/Juan_Sebasti%C3%A1n_Elcano%2C_anonymous_19th_century_painting.jpg
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/4/4b/Jules_Verne_by_%C3%89tienne_Carjat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Jules_Verne_by__tienne_Carjat-9ddf2079 (1280, 1816)
-Junko_Tabei_85__3to4_-491e05d7 (577, 769)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/f/f6/Juno_spacecraft_model_1.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Juno_spacecraft_model_1-bc6c6a2b (1280, 1368)
-K2_East_Face_1909-60095493 (1464, 2169)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/f/f8/KSC-03PD-0786.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-KSC-03PD-0786-6b1a5a13 (1280, 834)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/a/a6/KSC-JohnGlenn-0016_%2831144904130%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-KSC-JohnGlenn-0016__31144904130_-6e4854a5 (1280, 844)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/9/93/Kakadu_2431.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-Kakadu_2431-5888651c (450, 700)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/c/ca/Kakadu_National_Park_%282052485540%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Kakadu_National_Park__2052485540_-d134dbe2 (1280, 1707)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/a/ac/Kangchenjunga_PangPema.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Kangchenjunga_PangPema-3269571c (1280, 719)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/8/8f/KarlMauch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-ERRO KarlMauch.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/8/8f/KarlMauch.jpg
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/f/fe/Karl_Klaus_von_der_Decken_%281833-1865%29_German_explorer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-ERRO Karl_Klaus_von_der_Decken_(1833-1865)_German_explorer.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/f/fe/Karl_Klaus_von_der_Decken_%281833-1865%29_German_explorer.jpg
-Kathryn_Sullivan__PCAST_Member__cropped_-19e76ca4 (446, 502)
-KatiaMauriceKrafft-f7cbe3e8 (500, 306)
-Kiso_Ontake-91947dad (2560, 1280)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/1/16/Knud_Rasmussen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-ERRO Knud_Rasmussen.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/1/16/Knud_Rasmussen.jpg
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/2/2d/Krabbenkutter_Ivonne_Pellworm_P5242390jm.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Krabbenkutter_Ivonne_Pellworm_P5242390jm-b1f95618 (1280, 958)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/4/49/Krakatoa_eruption_lithograph.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Krakatoa_eruption_lithograph-6d12fdca (1280, 1628)
-Kurt_Diemberger-81eb6685 (690, 659)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/6/68/K%C5%91r%C3%B6si_Csoma_S%C3%A1ndor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-ERRO Kőrösi_Csoma_Sándor.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/6/68/K%C5%91r%C3%B6si_Csoma_S%C3%A1ndor.jpg
-L1010748-L1010765_copie__cropped_-c9a8ee7a (5278, 1893)
-Laika_in_1957-3f523cd5 (1600, 1106)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/b/be/Lake_Disappointment_0417.svg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Lake_Disappointment_0417-776ddfb9 (1280, 923)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/9/94/Lake_Superior%2C_ISS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Lake_Superior__ISS-32e94905 (1280, 771)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/4/46/Laki_fissure_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Laki_fissure__3_-f43f16e6 (1280, 857)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/a/a1/Larsen_Ice_Shelf_in_Antarctica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Larsen_Ice_Shelf_in_Antarctica-86b5a2b9 (1280, 846)
-Lascaux_painting-332baffa (720, 472)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/d/d0/Laura_Dekker_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Laura_Dekker__cropped_-6da77535 (1280, 1133)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/e/e7/Lawrence_Oates_c1911.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Lawrence_Oates_c1911-1d767df4 (1280, 1795)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/1/1f/Lazarev_MP_by_Schwede_rectangle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Lazarev_MP_by_Schwede_rectangle-c57862ad (1280, 1764)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/1/1d/Lenin_peak_from_Sary-mogol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Lenin_peak_from_Sary-mogol-4aac7392 (1280, 960)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/a/a7/Len%C3%A7%C3%B3is_Maranhenses_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Len__is_Maranhenses_2018-cd4adb23 (1280, 1700)
-Lewis_and_Clark-f8f6a60e (398, 300)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/3/3b/Lince_ib%C3%A9rico_%28Lynx_pardinus%29%2C_Almuradiel%2C_Ciudad_Real%2C_Espa%C3%B1a%2C_2021-12-19%2C_DD_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Lince_ib_rico__Lynx_pardinus___Almuradiel__Ciudad_Real__Espa-1c6e059a (1280, 1280)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/0/0d/Lincoln_ellsworth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-ERRO Lincoln_ellsworth.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/0/0d/Lincoln_ellsworth.jpg
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/3/31/Lino_Lacedelli_1954.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-ERRO Lino_Lacedelli_1954.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/3/31/Lino_Lacedelli_1954.jpg
-Lions_painting__Chauvet_Cave__museum_replica_-d4fba68e (2015, 1721)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/d/d9/Llao_Llao_Peninsula.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Llao_Llao_Peninsula-3bf673a1 (1280, 853)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/9/9c/Louis_Bleriot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Louis_Bleriot-303114ae (1280, 2082)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/8/8a/Luckhardt_-_Julius_von_Payer_%28%C3%96NB_8080757%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-ERRO Luckhardt_-_Julius_von_Payer_(ÖNB_8080757).jpg falhou: https://upload.wikimedia.org/wikipedia/commons/8/8a/Luckhardt_-_Julius_von_Payer_%28%C3%96NB_8080757%29.jpg
+Lino_Lacedelli_1954-6f7ebd98 (319, 452)
+Luckhardt_-_Julius_von_Payer___NB_8080757_-cb70f5bb (472, 784)
   tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
   tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
   original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/9/97/Ludvig_Mylius-Erichsen_by_Marius_Christensen_02_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -200,15 +19,6 @@ ERRO Luckhardt_-_Julius_von_Payer_(ÖNB_8080757).jpg falhou: https://upload.wiki
   tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
   tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
 ERRO Ludvig_Mylius-Erichsen_by_Marius_Christensen_02_cropped.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/9/97/Ludvig_Mylius-Erichsen_by_Marius_Christensen_02_cropped.jpg
-Ludwig_Leichhardt-d5de1c0d (212, 280)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/e/e7/Luna_9_Musee_du_Bourget_P1010505.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-Luna_9_Musee_du_Bourget_P1010505-dab08cc0 (1280, 1933)
-  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/d/d2/L%C3%B6tschental.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-L_tschental-407ae2b2 (1280, 876)
   tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
   tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
   original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/4/46/MECHELIN%281894%29_p311_Adolf_Erik_Nordenski%C3%B6ld.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
@@ -219,7 +29,207 @@ L_tschental-407ae2b2 (1280, 876)
 ERRO MECHELIN(1894)_p311_Adolf_Erik_Nordenskiöld.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/4/46/MECHELIN%281894%29_p311_Adolf_Erik_Nordenski%C3%B6ld.jpg
   tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
   tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
-  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/d/dc/MSH82_st_helens_plume_from_harrys_ridge_05-19-82.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
-MSH82_st_helens_plume_from_harrys_ridge_05-19-82-85164fa5 (1280, 865)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Machu_Picchu__2023__012_-64824282 (1280, 853)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/5/55/Mae_Carol_Jemison.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Mae_Carol_Jemison-61940675 (1280, 1600)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/1/16/Main_water_cistern_at_the_early_Islamic_site_of_Fayd%2C_Saudi_Arabia_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Main_water_cistern_at_the_early_Islamic_site_of_Fayd__Saudi_-6dac6fb6 (1280, 960)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/b/bd/Makalu_9916.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Makalu_9916-8c3d6611 (1280, 960)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/7/70/Mammoth_Cave_Rotunda_%28USGS_Lwt02830%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Mammoth_Cave_Rotunda__USGS_Lwt02830_-4972298a (1280, 944)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/e/eb/Manaslu_Peak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Manaslu_Peak-4a825c3f (1280, 853)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/5/50/Mansportr%C3%A4tt._Andr%C3%A9e%2C_Salomon_August_-_Nordiska_Museet_-_NMA.0033031_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Mansportr_tt__Andr_e__Salomon_August_-_Nordiska_Museet_-_NMA-af7998c4 (1280, 1482)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/6/6c/Map_of_Lewis_and_Clark%27s_Track%2C_Across_the_Western_Portion_of_North_America%2C_published_1814.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Map_of_Lewis_and_Clark_s_Track__Across_the_Western_Portion_o-7f84e759 (1280, 556)
+Map_of_the_Tea-Horse_road-9d820478 (800, 588)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/8/85/Marc-Joseph_Marion_du_Fresne_jpg.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+ERRO Marc-Joseph_Marion_du_Fresne_jpg.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/8/85/Marc-Joseph_Marion_du_Fresne_jpg.jpg
+Mariner09-9000ded1 (2995, 2242)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/e/e9/Mariner_2_Engineering_Model.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Mariner_2_Engineering_Model-58e5d803 (1280, 914)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/6/6b/Mars_Orbiter_Mission_Over_Mars_%2815237158879%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Mars_Orbiter_Mission_Over_Mars__15237158879_-546a8de7 (1280, 1211)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/7/7f/Mars_Pathfinder_Lander_preparations.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Mars_Pathfinder_Lander_preparations-cf6ffba1 (1280, 874)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/d/d8/Mars_global_surveyor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Mars_global_surveyor-6c037993 (1280, 1484)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/c/c7/Martin_Behaim_portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+ERRO Martin_Behaim_portrait.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/c/c7/Martin_Behaim_portrait.jpg
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/d/dd/Martin_Frobisher_by_Cornelis_Ketel_%281577%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Martin_Frobisher_by_Cornelis_Ketel__1577_-40bf3952 (1280, 2710)
+Mary_Celeste_as_Amazon_in_1861__cropped_-26eb36ef (1140, 760)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/9/9c/Mary_Kingsley01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+ERRO Mary_Kingsley01.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/9/9c/Mary_Kingsley01.jpg
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/8/81/Matthew_Henson_1910.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Matthew_Henson_1910-4e33afb8 (1280, 1520)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/d/df/Matthias_Zurbriggen_in_the_Tasman_Valley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+ERRO Matthias_Zurbriggen_in_the_Tasman_Valley.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/d/df/Matthias_Zurbriggen_in_the_Tasman_Valley.jpg
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/b/bb/Maull_%26_Fox_-_Fanny_Bullock_Workman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Maull___Fox_-_Fanny_Bullock_Workman-fa2a7f78 (1280, 1877)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/5/5c/Maximilian_zu_Wied-Neuwied_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+ERRO Maximilian_zu_Wied-Neuwied_(cropped).jpg falhou: https://upload.wikimedia.org/wikipedia/commons/5/5c/Maximilian_zu_Wied-Neuwied_%28cropped%29.jpg
+MayFrenchSheldon-3266b840 (390, 628)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/2/2f/Melissa_2025-10-28_1200z.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Melissa_2025-10-28_1200z-c5e35cc9 (1280, 1707)
+Mer_rouge1b-95809a6a (792, 852)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/5/59/Mercury-Atlas_5_Enos_with_handler_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+ERRO Mercury-Atlas_5_Enos_with_handler_(cropped).jpg falhou: https://upload.wikimedia.org/wikipedia/commons/5/59/Mercury-Atlas_5_Enos_with_handler_%28cropped%29.jpg
+Meriwether_Lewis-Charles_Willson_Peale-41946af9 (1012, 1258)
+Mertz_clears_snow__cropped_-7d45a76c (357, 417)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/2/2c/Mike_Melvill_upon_the_completion_of_mission_15P_the_first_private_trip_into_Space_photo_Don_Ramey_Logan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Mike_Melvill_upon_the_completion_of_mission_15P_the_first_pr-25705c59 (1280, 888)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/0/09/Mir_Space_Station_viewed_from_Endeavour_during_STS-89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Mir_Space_Station_viewed_from_Endeavour_during_STS-89-cbcd74d5 (1280, 1247)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/3/31/MissVeedol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+MissVeedol-1a00fc83 (1280, 853)
+Mont_Blanc_Aiguille-99ef287a (1280, 960)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/0/04/MonteNuovoTW3028.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+MonteNuovoTW3028-c4eed36c (1280, 960)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/c/c5/Moraine_Lake_17092005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Moraine_Lake_17092005-aa388e0e (1280, 960)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/6/67/Morrell.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+ERRO Morrell.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/6/67/Morrell.jpg
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/5/5e/Mount_Asama.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Mount_Asama-9d4f1b (1280, 960)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/7/78/Mount_Tambora_Volcano%2C_Sumbawa_Island%2C_Indonesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Mount_Tambora_Volcano__Sumbawa_Island__Indonesia-39d85a4b (1280, 851)
+Mount_Vinson_from_NW_at_Vinson_Plateau_by_Christian_Stangl__-801c1568 (1400, 991)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/f/f9/Moynaq.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+ERRO Moynaq.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/f/f9/Moynaq.jpg
+Mt__Everest_from_Gokyo_Ri_November_5__2012-ae0da8d2 (3157, 2104)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/e/e1/Mt._Makalu_Area%2C_Nepal_38.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Mt__Makalu_Area__Nepal_38-fa5cf7f8 (1280, 960)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/3/39/Mt_Etna_and_Catania1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Mt_Etna_and_Catania1-31c29dc5 (1280, 521)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/0/04/Multiple_Wildfires_Scorch_Chios%2C_Greece_%28MODIS_2025-06-25%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Multiple_Wildfires_Scorch_Chios__Greece__MODIS_2025-06-25_-3d9a4905 (1280, 1013)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/5/50/Mutiny_HMS_Bounty.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Mutiny_HMS_Bounty-fef80fc9 (1280, 966)
+NASA_Mars_Rover-be81c0da (3000, 2400)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/8/8f/NIRMAL_PURJA_%22NIMS%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+NIRMAL_PURJA__NIMS_-c0044486 (1280, 1600)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/c/cc/Nacreous_clouds_Antarctica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Nacreous_clouds_Antarctica-71faaf92 (1280, 960)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/9/9e/Nansen_Johansen_depart_14_March_1895.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+Nansen_Johansen_depart_14_March_1895-90dfe769 (1280, 887)
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  original falhou, tento miniatura: falhou: https://upload.wikimedia.org/wikipedia/commons/4/43/Nao_Victoria.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+  tentativa 1 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 2 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 3 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+  tentativa 4 HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+ERRO Nao_Victoria.jpg falhou: https://upload.wikimedia.org/wikipedia/commons/4/43/Nao_Victoria.jpg
 tempo esgotado; o resto fica para a próxima rodada
-prontas: 347 erros: 12
+prontas: 398 erros: 11
+prontas: 0 erros: 0
