@@ -563,4 +563,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 13/12 ~19h · Neste dia na aventura, lote 1: +34 fatos com foto e texto completo (760 → 794); 14 dias fracos com 3 fatos. Registro backup-webflow/neste-dia-113-2026-12-13/LEIA.md
 - 13/12 18h55 · Neste dia na aventura, lote janeiro: +24 fatos com foto, texto completo e fonte conferida (794 → 818); todos os dias de janeiro com 3 ou mais; foto do Explorer 3 trocada (528 → 5472 px). Registro backup-webflow/neste-dia-113-2026-12-13/LEIA.md
 
-- 13/12 19h35: Linha do tempo 1.9.3 no espelho (arrastar janela, faixas de era, escuro mais claro). LEIA em backup-webflow/linha-do-tempo-1.9.3-2026-12-13/
+- 13/12 19h26: Linha do tempo 1.9.3 no espelho (arrastar janela, faixas de era, escuro mais claro). LEIA em backup-webflow/linha-do-tempo-1.9.3-2026-12-13/
