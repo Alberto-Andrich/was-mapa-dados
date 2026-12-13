@@ -85,3 +85,8 @@ Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da
 - Caixa "Ajude a melhorar este conteúdo" (site todo, 4 idiomas): no claro, fundo branco puro #fff e contorno fino 1px #d9d4ca nos 4 lados; no ESCURO, sai a faixa vermelha grossa à esquerda (3px #b90000) e fica contorno fino igual nos 4 lados (1px rgb(38,45,55), a cor dos outros lados). Única mudança deliberada no tema escuro.
 - 1.1.1 não foi alterado.
 - Como desfazer: no HEAD do site trocar `tema-1.1.2.js` por `tema-1.1.1.js` e publicar só o espelho.
+
+## 1.1.3 (13/12/2026 ~14h05)
+- Correção: abrindo a página no escuro e trocando para o claro, a caixa "Ajude a melhorar" ficava transparente (a marca automática `data-tc="inh"` vencia o CSS da fase 1). Agora "inh" tem prioridade menor que o CSS da fase 1 e a caixa tem fundo #fff garantido no claro. Resto igual à 1.1.2.
+- 1.1.2 não foi alterado.
+- Como desfazer: no HEAD do site trocar `tema-1.1.3.js` por `tema-1.1.2.js` e publicar só o espelho.
