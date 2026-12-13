@@ -7,7 +7,7 @@
       parágrafo solto no corpo do card, viram uma faixa discreta de uma linha sobre a base da foto
       (texto completo no title). Mesmo visual nos dois temas e nas 4 línguas.
    Desfazer: tirar a linha deste script do rodapé do site (ver backup-webflow/cards-2026-12-13/LEIA.md). */
-(function(){
+(function(){if(window.WASCARDS)return;window.WASCARDS='1.0.0';
 var W='/v1/leves/',D=document;
 function alt(u){var m=u.match(/-(960|1600)\.webp(\?.*)?$/);if(!m)return null;return u.replace(/-(960|1600)\.webp/,'-'+(m[1]==='960'?'1600':'960')+'.webp')}
 function orig(im){var s=im.getAttribute('src')||'';var o=im.getAttribute('data-orig');if(o)return o;
