@@ -25,3 +25,14 @@ O script novo `v1/cards/cards-1.0.0.js`, servido pelo Worker, não altera nenhum
 ## Como desfazer
 
 Colar `grandes-exploradores-footer-antes.html` de volta no rodapé da página e publicar só o espelho.
+
+## 13/12, 15h35: cards 1.0.1 e recorte de Dejnev (pedido do Alberto às 15h19)
+- `v1/cards/cards-1.0.1.js`: é a 1.0.0 mais o enquadramento dos retratos nos cards.
+  - Retratos verticais descem para 50% 15%.
+  - Daniel Boone: zoom de 1,4× no rosto (transform + clip-path, sem mexer no layout).
+  - De Agostini: posição 50% 58%, para o queixo não ser cortado.
+  - O enquadramento roda mesmo quando a 1.0.0 já está carregada.
+  - Como desfazer: voltar o carregador para `cards-1.0.0.js`.
+- `ferramentas/fotos-leves/recortes.py`, `ferramentas/fotos-leves/commons-recortes.txt` e um passo novo em `.github/workflows/fotos-capas.yml`: recortam fotos do Commons.
+  - Primeiro recorte: o busto de Dejnev no envelope soviético de 1973, em domínio público. Sai em `v1/leves-h/dezhnev-envelope-1973-busto-1600.webp`.
+  - Como desfazer: tirar a linha do passo `recortes` do workflow.
