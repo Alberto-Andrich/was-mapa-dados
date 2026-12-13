@@ -78,9 +78,9 @@ Como usar:
 
 36. **Destinos novos fora das categorias de Guias de destino:** os 8 da América Central e os do Caribe. Fazer uma passada no CMS para ligá-los às categorias e corrigir os números, quando o Caribe terminar? (13/12)
 
-37. **20 Descobertas por Acaso novas** (lista em `backup-webflow/descobertas-novas-2026-12-13.md`): criar todas? Quais ficam de fora? As marcadas "L" entram com o aviso de que são lenda. (13/12)
+37. ~~Descobertas novas~~: respondida.
 
-38. **30 Perrengues novos** (lista em `backup-webflow/perrengues-novos-2026-12-13.md`, com 10 reservas): criar todos? Quais ficam de fora? (13/12)
+38. ~~Perrengues novos~~: respondida.
 
 ### Projetos futuros
 27. **Modelos 3D interativos,** como o do HMS Erebus: quando começar, e em quais páginas? (12/12)
@@ -89,6 +89,7 @@ Como usar:
 
 ## Respondidas
 
+- 13/12, 15h14 — Criar os 30 Perrengues e as 20 Descobertas por Acaso novas. Criar os perfis dos protagonistas que faltam, aos poucos, em lotes.
 - 13/12, 14h28 — O site passa a abrir no tema claro. O escuro continua disponível no botão.
 - 13/12, 14h28 — A nova seção se chama "Heróis Invisíveis". Cada perfil tem pesquisa em fontes fidedignas e separa o que é confirmado, o que não é confirmado e o que é especulação; a especulação importante entra, marcada como tal.
 - 13/12, 14h28 — Começar os Grandes exploradores do lote A pela ordem de citações (Weddell, Roosevelt, Bonpland, Johansen…). Auditar todas as contagens do site por causa do limite de 100 itens do CMS.
