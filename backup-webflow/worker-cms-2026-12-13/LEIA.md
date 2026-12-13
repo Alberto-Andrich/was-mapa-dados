@@ -1,0 +1,18 @@
+# Worker com script: rota de contagens do CMS (13/12/2026, 14h55)
+
+## Por que mudou
+O Alberto tentou guardar o segredo WEBFLOW_TOKEN no Cloudflare. O painel recusou com a mensagem "Variables cannot be added to a Worker that only has static assets": um Worker só de arquivos estáticos não aceita variáveis nem segredos.
+
+## O que mudou
+- `wrangler.jsonc` ganhou `"main": "worker/index.js"` e o binding `ASSETS`.
+- O código `worker/index.js` é uma cópia de `dev/worker-cms/worker.js`.
+- `.assetsignore` passou a ignorar `worker/`.
+
+## Efeito
+- Todo arquivo que existe continua sendo servido direto como asset, como antes, com os mesmos cabeçalhos de `_headers`.
+- O script só roda para endereços que não são arquivos.
+- A rota `/v1/cms/contagens-1.json` responde 503 enquanto o segredo não existir.
+
+## Como desfazer
+1. Copie de volta `wrangler.jsonc` e `.assetsignore` desta pasta para a raiz do repositório.
+2. Faça o commit e o push. O Workers Builds volta a publicar o Worker só de arquivos estáticos.
