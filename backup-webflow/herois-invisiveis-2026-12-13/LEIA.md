@@ -60,3 +60,9 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Texto: ferramentas/herois/h_waldseemuller.py; saída em ferramentas/herois/saida/martin-waldseemuller-*.json.
 - herois.json: "pub": true.
 - Como desfazer: marcar o item como rascunho nas 4 línguas, voltar "pub": false no herois.json e publicar só o espelho. Nada foi apagado.
+
+## Gerardus Mercator (13/12/2026)
+- Item: 6b1ee9da515f1539ce875fc0, slug gerardus-mercator, criado nas 4 línguas com isDraft false.
+- Gerador: ferramentas/herois/h_mercator.py. Payloads em ferramentas/herois/saida/gerardus-mercator-*.final.json.
+- Fotos (commons-capas.txt): Gerardus Mercator2.jpg, retrato de Hogenberg de 1574; Mercator 1569 world map composite.jpg, foto de Krücken. Ambas em domínio público.
+- Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, pôr "pub": false no v1/herois/herois.json e publicar só o espelho. Nada foi apagado.

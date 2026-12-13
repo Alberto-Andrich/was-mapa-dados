@@ -25,3 +25,5 @@ Links que faltam nos dados da Linha do tempo e do Globo (para a passada única, 
 
 - Reportagem /mundo-was/continentes (4 línguas): ligar "Waldseemüller" ao perfil /explorers/martin-waldseemuller (Heróis Invisíveis, criado 13/12). Não fiz porque outro fork está mexendo em links-exploradores (1.0.2).
 - Bellingshausen → link para Lazarev (`/explorers/mikhail-lazarev`) no texto do perfil, porque não existe campo de relacionados (13/12, fork Bransfield)
+- Reportagem /mundo-was/continentes → link para /explorers/gerardus-mercator, onde cita Mercator (1538 e 1569), nas 4 línguas (13/12, fork Mercator).
+- Perfis Waldseemüller e Pedro Nunes (quando existirem) ↔ Mercator.

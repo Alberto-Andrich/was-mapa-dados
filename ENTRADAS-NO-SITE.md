@@ -515,3 +515,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 13/12/2026 · Heróis Invisíveis (coleção Grandes exploradores) · Pei Xiu · /explorers/pei-xiu (4 línguas) · alimenta: linha do tempo (271, regras da cartografia), Neste dia (não, só ano)
 - 13/12/2026 · Grandes exploradores · Sacadura Cabral · foto corrigida: legenda e alt passam a dizer "busto de bronze no Museu de Marinha" (PT; EN/ES/FR só no alt da foto principal)
 - 13/12/2026 · Grandes exploradores · Edward Bransfield · /explorers/edward-bransfield · alimenta: linha do tempo (30/1/1820), Neste dia (30/1 e 31/10), Península Antártica (ligado)
+- 13/12/2026 · Heróis Invisíveis · Gerardus Mercator · /explorers/gerardus-mercator (item 6b1ee9da515f1539ce875fc0) · alimenta: linha do tempo (1538 nome América; 1569 projeção; 1595 Atlas), neste dia (5/3 nascimento; 2/12 morte), reportagem continentes
