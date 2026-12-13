@@ -5,6 +5,7 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Regra para todo assistente:** ao criar uma página ou um item novo, acrescente aqui uma linha, no alto da seção do dia, com data, coleção, nome, endereço e o campo "alimenta:". Esse campo diz o que a entrada pode alimentar: linha do tempo, globo (rotas e camadas), Grandes exploradores (perfis que faltam), Heróis Invisíveis, destinos, territórios, rotas, Neste dia, Radar e assuntos.
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 13/12/2026 · Grandes exploradores · Nathaniel Palmer · /explorers/nathaniel-palmer · alimenta: linha do tempo (17/11/1820, avistamento da Península Antártica), Neste dia, destino Península Antártica (ligado), reportagem dos continentes (link)
 - 2026-12-13 · Grandes exploradores · Jacques Piccard · /explorers/jacques-piccard (4 línguas) · alimenta: linha do tempo (Challenger Deep 1960), recordes (fundo do oceano), Neste dia (23/1, 28/7, 1/11)
 - 13/12 · Descobertas por Acaso · Exército de terracota: cavavam um poço · /accidental-discoveries/terracotta-army-well (item 6b1ee7955f2bcf0d2d09758a, 4 línguas) · alimenta: linha do tempo 1974; Neste dia (março 1974); destino Xi'an/China; Heróis Invisíveis (Zhao Kangmin)
 - 13/12 · Descobertas por Acaso · Pedra de Roseta · /accidental-discoveries/rosetta-stone-fort (item 6b1ee7955f2bcf0d2d09758c, 4 línguas) · alimenta: linha do tempo 1799 e 1822; Neste dia 15/7; destino Egito; explorador faltando (Champollion)
