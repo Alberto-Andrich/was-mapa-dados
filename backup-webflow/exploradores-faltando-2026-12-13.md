@@ -157,3 +157,5 @@ Otis Barton (10 citações), que fez a batisfera com Beebe, entra melhor como se
   1. Fazer páginas duplas, como Piccard e Walsh, Catherwood e Stephens, ou Bougainville e Baret, ou uma página para cada?
   2. Conquistadores (Pizarro, Cortés, Valdivia, Alvarado) entram em Grandes exploradores?
   3. Astronautas (Aldrin, Glenn, Ride) entram em "Aviação" ou numa categoria "Espaço"?
+
+- Walter Raleigh (1552?–1618), citado em Pitch Lake e Caroni (13/12): ainda sem perfil. Prioridade B.
