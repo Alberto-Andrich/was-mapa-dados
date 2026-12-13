@@ -22,3 +22,14 @@
 2. Publicar só o espelho.
 
 Isso devolve a 1.8.8, que fica vazia.
+
+**Varredura feita depois da correção:** não há outros lugares carregando `linha-do-tempo-1.8.8.js`.
+- **Código geral do site** (head e footer): nenhuma referência.
+- **Repositório:** só o backup acima.
+- **HTML publicado no espelho:** /, /en, /es e /fr carregam a 1.8.9. Não carregam a Linha do tempo:
+  - /sobre-a-was/linha-do-tempo, que é a história da WAS, outra coisa;
+  - /en/sobre-a-was/linha-do-tempo;
+  - /mundo-was/mapa-da-aventura;
+  - /on-this-day;
+  - /radar.
+- **Embed da home:** é um só, e as 4 línguas herdam o código dele.
