@@ -2,7 +2,7 @@
    o CSS so vale com html[data-tema=claro][data-tema-pag]. Nao muda nada no tema escuro. */
 (function(){
 var D=document,H=D.documentElement;
-var EXC='header,nav,footer,.footer-section,.menu-topbar,.menu-masterdiv,.menu-menutrigger,.menu-homelink,[class^="wn"],[class*=" wn-"],.wascapa,#linha-do-tempo,.wasmapa,[data-mm],.dw-fig-map,.ds-fig-map,.pg-avex-section,.tema-escuro,.was-tema-aviso,.was-tema-solto,.leaflet-container,.maplibregl-map,.mapboxgl-map,.cesium-viewer,iframe,video,canvas,script,style,noscript,template';
+var EXC='header,footer,.footer-section,.menu-topbar,.menu-masterdiv,.menu-menutrigger,.menu-homelink,[class^="wn"],[class*=" wn-"],.wascapa,#linha-do-tempo,.wasmapa,[data-mm],.dw-fig-map,.ds-fig-map,.pg-avex-section,.tema-escuro,.was-tema-aviso,.was-tema-solto,.leaflet-container,.maplibregl-map,.mapboxgl-map,.cesium-viewer,iframe,video,canvas,script,style,noscript,template';
 var MID=new WeakMap();/* elemento -> {L:lum original, a:alpha, cor:true se bg colorido/vermelho, url:true} */
 function rgba(c){var m=c&&c.match(/[\d.]+/g);if(!m)return null;return [+m[0],+m[1],+m[2],m[3]===undefined?1:+m[3]]}
 function lum(r){return (0.2126*r[0]+0.7152*r[1]+0.0722*r[2])/255}
@@ -73,7 +73,7 @@ function processar(raiz){
   if(bwa>0&&(e.hasAttribute('data-tc')||e.closest('[data-tc]'))){var b=rgba(cs.borderBottomColor)||rgba(cs.borderTopColor);if(b&&b[3]>0&&sat(b)<60&&(lum(b)>0.45||lum(b)<0.25))e.setAttribute('data-tcb','1')}
  });
 }
-var P='html[data-tema="claro"][data-tema-pag]';
+var P='html[data-tema="claro"][data-tema-pag]:not(#tc_a):not(#tc_b)';
 var CSS=[
 P+' body{background-color:#f7f5f0!important}',
 P+' [data-tc="bg"]{background-color:#f7f5f0!important}',
@@ -96,12 +96,12 @@ P+' .tc-btn[data-tcbf]{background-color:#fff!important}',
 P+' .tc-btn.tc-btn *:not(svg):not(svg *){color:inherit!important}',
 P+' .tc-btn.tc-btn [data-tcs]{stroke:currentColor!important}',
 P+' .tc-btn.tc-btn [data-tcf]{fill:currentColor!important}',
-'html[data-tema="claro"] .tc-btn.tc-btn{cursor:pointer;transition:background-color .15s ease,border-color .15s ease,color .15s ease}',
-'html[data-tema="claro"] :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible){background-color:#a3180f!important;border-color:#a3180f!important;color:#fff!important;background-image:none!important}',
-'html[data-tema="claro"] :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible) *{color:#fff!important}',
-'html[data-tema="claro"] :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible) :is(svg,svg *):not([fill="none"]):not([stroke]){fill:#fff!important}',
-'html[data-tema="claro"] :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible) :is(svg,svg *)[stroke]:not([stroke="none"]),html[data-tema="claro"] :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible) [data-tcs]{stroke:#fff!important}',
-'html[data-tema="claro"] .tc-btnr.tc-btnr:hover{background-color:#8a140c!important;border-color:#8a140c!important}'
+'html[data-tema="claro"]:not(#tc_a):not(#tc_b) .tc-btn.tc-btn{cursor:pointer;transition:background-color .15s ease,border-color .15s ease,color .15s ease}',
+'html[data-tema="claro"]:not(#tc_a):not(#tc_b) :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible){background-color:#a3180f!important;border-color:#a3180f!important;color:#fff!important;background-image:none!important}',
+'html[data-tema="claro"]:not(#tc_a):not(#tc_b) :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible) *{color:#fff!important}',
+'html[data-tema="claro"]:not(#tc_a):not(#tc_b) :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible) :is(svg,svg *):not([fill="none"]):not([stroke]){fill:#fff!important}',
+'html[data-tema="claro"]:not(#tc_a):not(#tc_b) :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible) :is(svg,svg *)[stroke]:not([stroke="none"]),html[data-tema="claro"] :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible) [data-tcs]{stroke:#fff!important}',
+'html[data-tema="claro"]:not(#tc_a):not(#tc_b) .tc-btnr.tc-btnr:hover{background-color:#8a140c!important;border-color:#8a140c!important}'
 ].join('\n');
 window.WAS_TC={processar:processar,CSS:CSS,EXC:EXC};
 })();
