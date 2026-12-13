@@ -76,6 +76,8 @@ Como usar:
 
 34. **Contagens direto do CMS:** a proposta é que o Worker da Cloudflare consulte o CMS do Webflow com uma chave só de leitura. O próprio Alberto cola a chave no Cloudflare, como fez com a Brevo. Assim todos os totais saem do CMS e se atualizam sozinhos. A alternativa é duplicar a lista no Designer com "Start at item 101". Qual das duas? (13/12)
 
+36. **Destinos novos fora das categorias de Guias de destino:** os 8 da América Central e os do Caribe. Fazer uma passada no CMS para ligá-los às categorias e corrigir os números, quando o Caribe terminar? (13/12)
+
 ### Projetos futuros
 27. **Modelos 3D interativos,** como o do HMS Erebus: quando começar, e em quais páginas? (12/12)
 
