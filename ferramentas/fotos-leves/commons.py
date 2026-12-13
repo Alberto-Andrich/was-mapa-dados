@@ -7,7 +7,7 @@ import io, json, os, re, sys, time, urllib.parse, urllib.request
 from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
 UA = 'WAS-fotos-leves/1.0 (github.com/Alberto-Andrich/was-mapa-dados)'
-LARGURAS = (480, 960)
+LARGURAS = tuple(int(x) for x in os.environ.get('LARGURAS', '480,960').split(','))  # 13/12: LARGURAS=1600 para fotos de capa (lista commons-capas.txt -> v1/leves-h)
 
 def norm(f):
     return urllib.parse.unquote(f).replace(' ', '_')
