@@ -155,3 +155,9 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Imagens do corpo pelo Worker: foto de Susi e Chuma em Newstead Abbey, 1874 (Wellcome V0018859, domínio público) e a gravura da árvore de Chitambo (Wellcome V0018860). Capas geradas via commons-capas.txt; foto-principal entra quando a capa existir.
 - Texto em ferramentas/herois/h_susichuma.py; payloads em saida/susi-and-chuma-*.final.json. herois.json com "pub": true.
 - Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, pôr "pub": false no herois.json e publicar só o espelho. Nada foi apagado.
+
+## Jeanne Baret (2026-12-13)
+- Item 6b1eee486653390a431b35a5 em Grandes exploradores (6b0837c0a87db1ef502abe95), PT/EN/ES/FR, gerado por ferramentas/herois/h_baret.py.
+- Capa: Commons "Jeanne Barret Madlla Bare.jpg" (gravura imaginária, domínio público); figura: buganvília (SAplants, CC BY-SA 4.0).
+- render.py: título "Por que…" agora aceita override feminino (chave 'porq').
+- Como desfazer: isDraft true nos 4 locales do item e publicar só o espelho; em v1/herois/herois.json voltar "pub": false para jeanne-baret. Não apagar o item.

@@ -546,3 +546,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 >>>>>>> Stashed changes
 
 - 13/12/2026 · Heróis Invisíveis · novo perfil: susi-and-chuma (4 línguas, foto de 1874 em Newstead Abbey, gravura da árvore de Chitambo; links para David Livingstone e o Perrengue livingstone-lion) · alimenta: herois.json pub true
+- 2026-12-13 · Heróis Invisíveis · Jeanne Baret · /explorers/jeanne-baret (PT/EN/ES/FR) · item 6b1eee486653390a431b35a5 · espelho publicado
