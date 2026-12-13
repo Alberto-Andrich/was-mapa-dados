@@ -13,6 +13,7 @@ os.makedirs(out, exist_ok=True)
 for lg, d in m.D.items():
     nome = d.get('nome', m.NOME)
     c = corpo(nome, d, lg, m.SLUG)
+    c = c.replace(', "deathDate": null', '')  # pessoas vivas
     if getattr(m, 'FEM', False):
         for a, b in [('Por que ele é um grande explorador', 'Por que ela é uma grande exploradora'), ('Why he is a great explorer', 'Why she is a great explorer'), ('Por qué es un gran explorador', 'Por qué es una gran exploradora'), ('c’est un grand explorateur', 'c’est une grande exploratrice')]:
             c = c.replace(a, b)
