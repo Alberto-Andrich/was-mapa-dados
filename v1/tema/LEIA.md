@@ -90,3 +90,14 @@ Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da
 - Correção: abrindo a página no escuro e trocando para o claro, a caixa "Ajude a melhorar" ficava transparente (a marca automática `data-tc="inh"` vencia o CSS da fase 1). Agora "inh" tem prioridade menor que o CSS da fase 1 e a caixa tem fundo #fff garantido no claro. Resto igual à 1.1.2.
 - 1.1.2 não foi alterado.
 - Como desfazer: no HEAD do site trocar `tema-1.1.3.js` por `tema-1.1.2.js` e publicar só o espelho.
+
+## 1.1.4 (13/12/2026, ~14h)
+- **Janela "Ajude a melhorar este conteúdo"** (pedido do Alberto às 13h54), nos dois temas:
+  - **Fundo:** uma cor só (claro #fff, escuro #0b0f14), sem o painel cinza aninhado e sem o vão em cima.
+  - **Alinhamento:** rótulos e campos alinhados na mesma margem.
+  - **Tipografia:** títulos de seção iguais (Montserrat 600, 16px), rótulos em Lato 14px e "(opcional)" pequeno.
+  - **Rolagem elástica:** o fundo que aparece tem a mesma cor da janela (overscroll-behavior: contain).
+  - **Página por trás:** fica visível também no claro (véu rgba(20,22,26,.45) com desfoque).
+  - **Passo automático:** não mexe mais na janela (`.wm-modal` entrou no EXC). Dentro do iframe, o formulário detecta que está na janela (`html[data-wm-emb]`) e pula o passo automático; o estilo vem só do CSS novo.
+- **Botão sol/lua** (pedido das 13h58): agora é o primeiro item da barra, à esquerda. No computador fica antes de "Destinos e mapas"; no tablet e no celular, logo depois do hambúrguer.
+- **Desfazer:** voltar o HEAD para `tema-1.1.3.js` (backup em `backup-webflow/tema-claro-2026-12-13/site-head-antes-1.1.4.html`) e publicar só o espelho.
