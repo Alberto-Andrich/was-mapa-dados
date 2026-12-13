@@ -172,3 +172,5 @@ Otis Barton (10 citações), que fez a batisfera com Beebe, entra melhor como se
 - Mebalwe: citado nos Perrengues novos (lote 1, 13/12), sem perfil.
 
 - Perrengues 21–30 (13/12): Alexei Leonov (A, cosmonauta), Jim Lovell (B, Apollo 13), Joe Simpson e Simon Yates (B, montanhas), Juliane Koepcke (B/Heróis Invisíveis, ciência), Poon Lim e Steven Callahan (C, sobreviventes, não exploradores).
+
+- Descobertas por Acaso 1-10 (13/12), sem perfil: Howard Carter (B, Grandes exploradores ou Heróis Invisíveis); Jean-François Champollion (B, Heróis Invisíveis); para Heróis Invisíveis: Zhao Kangmin, Valerios Stais, Charles Walcott, José Carlos de Carvalho (Bendegó), Eduardo Matos Moctezuma, David Noble.

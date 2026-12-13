@@ -1,0 +1,56 @@
+{
+ "ids": {
+  "terracotta-army-well": "6b1ee7955f2bcf0d2d09758a",
+  "rosetta-stone-fort": "6b1ee7955f2bcf0d2d09758c",
+  "antikythera-sponge-divers": "6b1ee7955f2bcf0d2d09758e",
+  "tutankhamun-water-boy": "6b1ee7955f2bcf0d2d097590",
+  "herculaneum-well": "6b1ee7955f2bcf0d2d097592",
+  "burgess-shale-walcott": "6b1ee7955f2bcf0d2d097594",
+  "bendego-meteorite": "6b1ee7955f2bcf0d2d097596",
+  "aztec-sun-stone-zocalo": "6b1ee7955f2bcf0d2d097598",
+  "coyolxauhqui-stone-electricians": "6b1ee7955f2bcf0d2d09759a",
+  "wollemi-pine": "6b1ee7955f2bcf0d2d09759c"
+ },
+ "fotos": {
+  "terracotta-army-well": [
+   "6b1ee7915f2bcf0d2d097546",
+   "6b1ee7915f2bcf0d2d097546_Qin_Terracotta_Army__Pit_1_09-4abd79fc-1600.webp"
+  ],
+  "rosetta-stone-fort": [
+   "6b1ee7925f2bcf0d2d09754d",
+   "6b1ee7925f2bcf0d2d09754d_Rosetta_Stone-df5cfb60-1600.webp"
+  ],
+  "antikythera-sponge-divers": [
+   "6b1ee7925f2bcf0d2d097554",
+   "6b1ee7925f2bcf0d2d097554_Antikythera_Mechanism_-_National_Archaeological_Museum__Athe-4c3612a3-1600.webp"
+  ],
+  "tutankhamun-water-boy": [
+   "6b1ee7925f2bcf0d2d09755b",
+   "6b1ee7925f2bcf0d2d09755b_Tourists_outside_Tutankhamun_s_tomb__February_1923-523347a-1600.webp"
+  ],
+  "herculaneum-well": [
+   "6b1ee7935f2bcf0d2d097562",
+   "6b1ee7935f2bcf0d2d097562_Antigua_ciudad_de_Herculano__Italia__2023-03-27__DD_34-a59aed64-1600.webp"
+  ],
+  "burgess-shale-walcott": [
+   "6b1ee7935f2bcf0d2d097569",
+   "6b1ee7935f2bcf0d2d097569_WalcottQuarry080509-45237558-1600.webp"
+  ],
+  "bendego-meteorite": [
+   "6b1ee7945f2bcf0d2d097570",
+   "6b1ee7945f2bcf0d2d097570_Fotografia_do_meteorito_de_Bendeg__circa_1888-9919c0e9-1600.webp"
+  ],
+  "aztec-sun-stone-zocalo": [
+   "6b1ee7945f2bcf0d2d097577",
+   "6b1ee7945f2bcf0d2d097577_Monolito_de_la_Piedra_del_Sol-feaa66ae-1600.webp"
+  ],
+  "coyolxauhqui-stone-electricians": [
+   "6b1ee7955f2bcf0d2d09757e",
+   "6b1ee7955f2bcf0d2d09757e_Stone_of_Coyolxauhqui_-_Museo_del_Templo_Mayor_-_Mexico_2024-42fd6e79-1600.webp"
+  ],
+  "wollemi-pine": [
+   "6b1ee7955f2bcf0d2d097585",
+   "6b1ee7955f2bcf0d2d097585_Wollemia_nobilis_kz04-c990cc7-1600.webp"
+  ]
+ }
+}
