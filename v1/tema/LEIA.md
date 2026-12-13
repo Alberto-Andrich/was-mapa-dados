@@ -101,3 +101,13 @@ Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da
   - **Passo automático:** não mexe mais na janela (`.wm-modal` entrou no EXC). Dentro do iframe, o formulário detecta que está na janela (`html[data-wm-emb]`) e pula o passo automático; o estilo vem só do CSS novo.
 - **Botão sol/lua** (pedido das 13h58): agora é o primeiro item da barra, à esquerda. No computador fica antes de "Destinos e mapas"; no tablet e no celular, logo depois do hambúrguer.
 - **Desfazer:** voltar o HEAD para `tema-1.1.3.js` (backup em `backup-webflow/tema-claro-2026-12-13/site-head-antes-1.1.4.html`) e publicar só o espelho.
+
+## 1.1.5 (13/12/2026, ~14h15)
+- **Pedido:** Alberto, às 14h03, com print das abas de Destinos.
+- **Abas com contagem** (Destinos da capa `.dsa-tab` e Radar `.rdh-tab`):
+  - espaço lateral de cerca de 0,45em em todas as abas, para nada pular quando a seleção muda;
+  - o número da contagem não encosta mais na borda.
+- **Aba selecionada:** fundo vermelho #a3180f com texto e número brancos, nos dois temas. Antes, no escuro, era só sublinhada.
+- **Mesmo fundo vermelho no escuro:** nos meses do Neste dia (`.ndc-meses`) e nos países (`#paises .gp-chip`).
+- **Não mudou:** o texto das abas.
+- **Desfazer:** voltar o HEAD para `tema-1.1.4.js` (backup em `backup-webflow/tema-claro-2026-12-13/site-head-antes-1.1.5.html`) e publicar só o espelho.
