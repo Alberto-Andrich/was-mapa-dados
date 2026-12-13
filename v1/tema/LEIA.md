@@ -163,3 +163,22 @@ Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da
 ## 1.1.11 (13/12/2026)
 Legenda da gaveta do Mapa da aventura no tema claro: os simbolos brancos (Grandes cumes, Polos, mastro das bandeirinhas, borda do Mergulho, "Aa" dos nomes) sumiam no fundo branco e ganharam cor escura. O mapa e os marcadores nao mudam.
 Como desfazer: no HEAD do site, trocar tema-1.1.11.js por tema-1.1.10.js (backup em backup-webflow/tema-claro-2026-12-13/site-head-antes-1.1.11.html) e publicar so o espelho.
+
+
+## 1.1.12 (13/12/2026, ~15h05), pedido do Alberto às 14h57 e 14h58
+- **Palco da Linha do tempo no claro:** passa do branco puro para o tom quente #e6e2d8.
+  - As faixas das eras ficam no mesmo tom, com variação suave (#e0dbd0).
+  - A régua das eras fica bege (#e0dbd0 e #d3cdc0). Antes tinha uma tira azul-escura.
+- **Cores dos temas, só no claro:** são trocadas por seletor `[style*="--c:#…"]`, porque a cor vem no style inline do script.
+  - Polos #dff2ff→#3a7ca5, Oceanos #4fb3f0→#1667b8, Montanhas #e0a96d→#a3561a, Aviação #ff8fb1→#c2185b.
+  - Terras #ffcf6b→#946200, Natureza #7cc68a→#2c7d3a, Ciência #5fd3c6→#0b7f74, Primeiras jornadas #b39ddb→#6b4fb3, Tragédias #a0a7b4→#5f6873.
+  - Todas passam de 4,5:1 sobre o branco dos rótulos.
+- **Outros ajustes do claro:**
+  - o intervalo "1380 — 2026" fica escuro e legível;
+  - as barras das rotas ficam mais fortes (22% da cor sobre branco) e com texto escuro;
+  - os anéis dos pontos e os contadores "+N" ficam no tom do palco.
+- **Botão sol/lua, nos dois temas:**
+  - borda vermelha #b90000 de 1,5px e raio de 5px, como "Apoie a WAS";
+  - vermelho cheio com ícone branco ao passar o mouse.
+- **Escuro:** não muda nada.
+- **Como desfazer:** trocar `tema-1.1.12.js` por `tema-1.1.11.js` no HEAD do site e publicar só o espelho.
