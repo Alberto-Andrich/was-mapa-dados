@@ -1,0 +1,217 @@
+<script id="was-leves-js">/* 07/12 FOTOS LEVES (aprovado pelo Alberto): imagens do Webflow trocadas por cópias WebP 480/960/1600 no Worker (repo was-mapa-dados v1/leves, gerador ferramentas/fotos-leves/webflow.py). Se a cópia faltar, volta sozinha à original. Usado em Destinos, Livros e Galeria (linhas marcadas 'leves'). Desfazer: backup-webflow/fotos-leves-home-2026-12-07/LEIA.md */
+window.WASLEVE=function(u,w){if(!u||u.indexOf('website-files.com')<0)return u;try{var b=decodeURIComponent(u.split('?')[0].split('/').pop())}catch(e){return u}b=b.replace(/\.[A-Za-z0-9]+$/,'').replace(/[^A-Za-z0-9_-]/g,'_');return 'https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/'+b+'-'+w+'.webp'};
+window.WASLEVEIMG=function(im,w){var o=im.getAttribute('src');if(!o||im.getAttribute('data-orig'))return;var l=WASLEVE(o,w);if(l===o)return;im.setAttribute('data-orig',o);im.removeAttribute('srcset');im.onerror=function(){im.onerror=null;im.src=o};im.src=l};
+</script>
+<script id="was-rodizio-home-js">
+/* 27/11 RODÍZIO DAS CAPAS DA HOME (pedido do Alberto). Para ajustar, mude só a lista RODIZIO:
+   LIGADO: false = desliga o sorteio e mostra a home na ordem do Webflow.
+   FIXA: a capa que aparece sempre logo depois do mapa ('' = nenhuma). Ela sai do sorteio dos temas.
+   ORDEM: a sequência da home. 'fixa' = a capa fixa; nome de tema = 1 capa sorteada daquele tema; '#id' = uma seção (Destinos, Exploradores, Livros, Galeria).
+   TEMAS: as capas que entram no sorteio de cada tema (o nome é o atributo data-capa da faixa no Webflow). Uma capa pode estar em mais de um tema; numa visita ela nunca repete.
+   Capa nova: crie a faixa dentro de #materias-home com data-capa="nome" e ponha o nome no tema.
+   ATENÇÃO: antes de regravar este bloco, LEIA a versão atual (get_page_freeform_code) e mude só o necessário.
+   28/11 01h: FIXA = morcegos (pedido do Alberto); antes era antartica, que segue no sorteio de polos.
+   28/11 03h: capa 'recordes' (Recordes e extremos, faixa com section[data-recordes=home], app no fim deste bloco) nos temas polos, montanhas e natureza.
+   29/11 13h: FIXA = joias-vivas (Alberto: Costa Rica antes dos morcegos); morcegos vem logo depois pelo tema 'segunda'. Desfazer: backup-webflow/home-joias-vivas-2026-11-29/LEIA.md */
+var RODIZIO={
+  LIGADO:true,
+  FIXA:'joias-vivas',
+  ORDEM:['fixa','segunda','#faixa-destinos','polos','montanhas','#faixa-exploradores','oceanos','#faixa-livros','expedicoes','#faixa-galeria','natureza'],
+  TEMAS:{
+    segunda:['morcegos'],
+    polos:['antartica','inuit','recordes'],
+    montanhas:['kilimanjaro','aconcagua','etna','recordes'],
+    oceanos:['navegacao','socotra','thistlegorm','raja-ampat'],
+    expedicoes:['mundo-por-terra','aeropostale','navegacao','castelos'],
+    natureza:['bwindi','socotra','morcegos','castelos','recordes']
+  }
+};
+(function(R){
+  var de=document.documentElement;
+  try{
+    var box=document.getElementById('materias-home'); if(!box||!R.LIGADO) return;
+    var bands={}; [].forEach.call(box.children,function(b){var n=b.getAttribute('data-capa'); if(n) bands[n]=b;});
+    var used={}, order=[];
+    function pick(list){var c=(list||[]).filter(function(n){return bands[n]&&!used[n]}); if(!c.length) return null; var n=c[Math.floor(Math.random()*c.length)]; used[n]=1; return bands[n];}
+    if(R.FIXA&&bands[R.FIXA]) used[R.FIXA]=1;
+    R.ORDEM.forEach(function(s){
+      var el=s==='fixa'?(R.FIXA?bands[R.FIXA]:null):(s.charAt(0)==='#'?document.getElementById(s.slice(1)):pick(R.TEMAS[s]));
+      if(el&&el.parentNode===box&&order.indexOf(el)<0) order.push(el);
+    });
+    var park=document.getElementById('rodizio-reserva');
+    if(!park){park=document.createElement('div');park.id='rodizio-reserva';park.style.display='none';box.parentNode.insertBefore(park,box.nextSibling);}
+    var extra=[];
+    [].slice.call(box.children).forEach(function(c){ if(order.indexOf(c)<0){ if(c.hasAttribute('data-capa')) park.appendChild(c); else extra.push(c); } });
+    order.concat(extra).forEach(function(el){box.appendChild(el)});
+    de.setAttribute('data-rodizio',order.map(function(el){return el.getAttribute('data-capa')||el.id}).join(','));
+  }catch(e){ if(window.console) console.warn('rodizio',e); }
+})(RODIZIO);
+</script>
+<script>
+/* WAS 26/11: sorteia as galerias da home a cada visita (a 1a lista traz todas; as 6 vagas recebem 6 sorteadas) */
+(function(){
+  var ws=[].slice.call(document.querySelectorAll('.home-galeria-wrapper'));
+  if(!ws.length)return;
+  var pool=[],seen={};
+  ws.forEach(function(w){[].slice.call(w.querySelectorAll('.home-galeria-item')).forEach(function(it){
+    var a=it.querySelector('a');if(!a)return;var h=a.getAttribute('href');if(seen[h])return;seen[h]=1;
+    var t=it.querySelector('.home-galeria-title');
+    pool.push({h:h,bg:it.style.backgroundImage,t:t?t.textContent:''});
+  });});
+  for(var i=pool.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var x=pool[i];pool[i]=pool[j];pool[j]=x;}
+  ws.forEach(function(w,k){
+    var items=w.querySelectorAll('.home-galeria-item');
+    for(var n=1;n<items.length;n++)items[n].parentNode.removeChild(items[n]);
+    var it=items[0],p=pool[k];if(!it||!p)return;
+    it.style.backgroundImage=p.bg;
+    (function(it,bg){var m=/url\(["']?([^"')]+)/.exec(bg||'');if(!m||!window.WASLEVE)return;var L=WASLEVE(m[1],960);if(L===m[1])return;it.style.backgroundImage='url("'+L+'")';var t=new Image();t.onerror=function(){it.style.backgroundImage=bg};t.src=L;})(it,p.bg); /* leves */
+    var a=it.querySelector('a');if(a)a.setAttribute('href',p.h);
+    var t=it.querySelector('.home-galeria-title');if(t)t.textContent=p.t;
+  });
+})();
+</script>
+<script id="was-destinos-atlas-js">/* 26/11: Destinos na home (Atlas de campo): abas por continente, 5 por vez, palco. Link = /destinations/ + data-slug (campo slug do CMS). Textos em PT/EN/ES pela tabela T. */
+(function(){
+  var LG=(location.pathname.match(/^\/(en|es|fr)(?=\/|$)/)||[])[1]||'pt';
+  var T={pt:{all:'Todos',explore:'Explorar o destino',more:'Sortear outros cinco',of:'de',filter:'Filtrar destinos por continente'},
+         en:{all:'All',explore:'Explore the destination',more:'Show five others',of:'of',filter:'Filter destinations by continent'},
+         es:{all:'Todos',explore:'Explorar el destino',more:'Mostrar otros cinco',of:'de',filter:'Filtrar destinos por continente'},
+         fr:{all:'Tous',explore:'Explorer la destination',more:'Tirer cinq autres',of:'sur',filter:'Filtrer les destinations par continent'}}[LG];
+  /* 04/12 FR: continentes vêm do CMS em PT; traduz antes de montar as abas */
+  /* 13/12 (Alberto): "América Central" passa a "América Central e Caribe" nas 4 línguas; EN e ES também traduzidos (antes saíam em PT); título da faixa = "Destinos de Aventura". Desfazer: backup-webflow/caribe-2026-12-13/LEIA.md */
+  var CONT_FR={'Ásia':'Asie','América do Sul':'Amérique du Sud','Oceania':'Océanie','África':'Afrique','Europa':'Europe','América do Norte':'Amérique du Nord','Antártida':'Antarctique','Antártica':'Antarctique','América Central':'Amérique centrale et Caraïbes','Ártico':'Arctique'};
+  var CONT={pt:{'América Central':'América Central e Caribe'},
+    en:{'Ásia':'Asia','América do Sul':'South America','Oceania':'Oceania','África':'Africa','Europa':'Europe','América do Norte':'North America','Antártida':'Antarctica','Antártica':'Antarctica','América Central':'Central America & the Caribbean','Ártico':'Arctic'},
+    es:{'Ásia':'Asia','América do Sul':'América del Sur','Oceania':'Oceanía','África':'África','Europa':'Europa','América do Norte':'América del Norte','Antártida':'Antártida','Antártica':'Antártida','América Central':'Centroamérica y el Caribe','Ártico':'Ártico'},
+    fr:CONT_FR}[LG];
+  [].forEach.call(document.querySelectorAll('#destinos-home .dst-cont'),function(e){var k=e.textContent.trim();if(CONT[k])e.textContent=CONT[k]});
+  var hd=document.querySelector('#destinos-home .home-galeria-head'); if(hd) hd.textContent={pt:'Destinos de Aventura',en:'Adventure Destinations',es:'Destinos de Aventura',fr:'Destinations d’aventure'}[LG];
+  var root=document.getElementById('destinos-home'); if(!root) return;
+  /* 13/12: o Webflow mostra no máximo 100 itens por Collection List. Para passar de 100, duplique a lista no Designer (mesma classe dst-list) e marque "começar no item 101" (e 201 numa terceira). Este bloco junta todas as listas, sem repetir slug; abas e contagens saem sempre de todos os itens. */
+  var lists=[].slice.call(root.querySelectorAll('.dst-list')), list=lists[0]; if(!list) return;
+  var seenS={}, items=[].slice.call(root.querySelectorAll('.dst-item')).filter(function(it){var a=it.querySelector('.dst-link'),s=a&&a.getAttribute('data-slug');if(!s)return true;if(seenS[s]){it.parentNode.removeChild(it);return false}seenS[s]=1;return true});
+  lists.slice(1).forEach(function(l){items.forEach(function(it){if(it.parentNode===l)list.appendChild(it)});var w=l.closest('.w-dyn-list');(w&&w!==list.closest('.w-dyn-list')?w:l).style.display='none'});
+  if(!items.length){ var f=document.getElementById('faixa-destinos'); (f||root).style.display='none'; return; }
+  var POS={'bwindi-mountain-gorillas':'50% 72%','ss-thistlegorm':'70% 50%','moremi-game-reserve':'62% 50%','pantanal-matogrossense-national-park':'50% 40%'};
+  var txt=function(el,sel){var n=el.querySelector(sel);return n?n.textContent.trim():''};
+  items.forEach(function(it){
+    var a=it.querySelector('.dst-link'), im=it.querySelector('.dst-foto'), s=a&&a.getAttribute('data-slug');
+    if(a&&s) a.setAttribute('href','/destinations/'+s);
+    if(im&&s&&POS[s]) im.style.objectPosition=POS[s];
+    if(im){ im.removeAttribute('sizes'); if(window.WASLEVEIMG) WASLEVEIMG(im,480); } /* leves */
+  });
+  var stage=root.querySelector('.dsa-stage');
+  stage.setAttribute('aria-live','polite');
+  stage.innerHTML='<figure class="dsa-stage-fig"><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACw="></figure><div class="dsa-stage-txt"><div class="dsa-stage-meta"></div><h3 class="dsa-stage-nome"></h3><p class="dsa-stage-resumo"></p><a class="dsa-stage-link" href="#">'+T.explore+' <span aria-hidden="true">→</span></a></div>';
+  var stageImg=stage.querySelector('img'), sMeta=stage.querySelector('.dsa-stage-meta'), sNome=stage.querySelector('.dsa-stage-nome'), sRes=stage.querySelector('.dsa-stage-resumo'), sLink=stage.querySelector('.dsa-stage-link');
+  var countEl=root.querySelector('.dsa-index-count'), tabsEl=root.querySelector('.dsa-tabs');
+  tabsEl.setAttribute('role','tablist'); tabsEl.setAttribute('aria-label',T.filter);
+  var moreBtn=document.createElement('button'); moreBtn.type='button'; moreBtn.className='dsa-more'; moreBtn.innerHTML=T.more+'<span aria-hidden="true">↻</span>';
+  root.querySelector('.dsa-index').appendChild(moreBtn);
+  var canHover=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+  var counts={}; items.forEach(function(it){var c=txt(it,'.dst-cont'); if(c) counts[c]=(counts[c]||0)+1;});
+  var conts=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a]||a.localeCompare(b,LG)});
+  function tab(label,val,n){var b=document.createElement('button');b.type='button';b.className='dsa-tab';b.setAttribute('role','tab');b.setAttribute('data-val',val);b.innerHTML=label+'<sup>'+n+'</sup>';tabsEl.appendChild(b);return b}
+  tab(T.all,'',items.length); conts.forEach(function(c){tab(c,c,counts[c])});
+  tabsEl.addEventListener('click',function(e){var b=e.target.closest('.dsa-tab'); if(b) select(b.getAttribute('data-val'),true);});
+  var swapT;
+  function setStage(it){
+    items.forEach(function(x){x.classList.toggle('is-active',x===it)});
+    var im=it.querySelector('.dst-foto'), orig=im?(im.getAttribute('data-orig')||im.currentSrc||im.src):'', src=window.WASLEVE?WASLEVE(orig,1600):orig; /* leves */
+    var cat=txt(it,'.dst-cat'); sMeta.textContent=txt(it,'.dst-cont')+(cat?'  ·  '+cat:'');
+    sNome.textContent=txt(it,'.dst-nome'); sRes.textContent=txt(it,'.dst-resumo');
+    sLink.href=it.querySelector('.dst-link').getAttribute('href');
+    sLink.setAttribute('aria-label',T.explore+': '+txt(it,'.dst-nome'));
+    if(!src||stageImg.getAttribute('data-src')===src) return;
+    stageImg.setAttribute('data-src',src); clearTimeout(swapT); stageImg.classList.add('is-out');
+    swapT=setTimeout(function(){var pre=new Image(); pre.onload=pre.onerror=function(ev){
+      if(stageImg.getAttribute('data-src')!==src) return;
+      stageImg.src=(ev&&ev.type==='error')?orig:src; stageImg.alt=im.alt||''; stageImg.style.objectPosition=im.style.objectPosition||''; stageImg.classList.remove('is-out');
+    }; pre.src=src;},reduce?0:160);
+  }
+  var TOTAL=5, skip=1, PER=TOTAL-skip, pool=[]; /* 30/11 (Alberto): o destaque sai da lista: 1 no palco + 4 na lista, em qualquer tela. Antes: skip=canHover?0:1 */
+  function render(){
+    items.forEach(function(it){it.hidden=true});
+    var shown=pool.slice(skip,skip+PER);
+    if(skip&&pool[0]) setStage(pool[0]);
+    shown.forEach(function(it){it.hidden=false; list.appendChild(it)});
+    if(!skip&&shown[0]) setStage(shown[0]);
+    countEl.textContent=Math.min(TOTAL,pool.length)+' '+T.of+' '+pool.length;
+    moreBtn.hidden=pool.length<=TOTAL;
+  }
+  function select(val,user){
+    [].forEach.call(tabsEl.children,function(b){var on=b.getAttribute('data-val')===val; b.setAttribute('aria-selected',String(on)); if(on&&user&&b.scrollIntoView) b.scrollIntoView({block:'nearest',inline:'nearest'})});
+    pool=shuffle(items.filter(function(it){return !val||txt(it,'.dst-cont')===val}));
+    render();
+  }
+  moreBtn.addEventListener('click',function(){pool=pool.slice(TOTAL).concat(shuffle(pool.slice(0,TOTAL))); render();});
+  function preview(e){var it=e.target.closest('.dst-item'); if(it&&!it.hidden) setStage(it)}
+  if(canHover){ list.addEventListener('mouseover',preview); list.addEventListener('mouseleave',function(){ if(pool[0]) setStage(pool[0]); }); }
+  list.addEventListener('focusin',preview);
+  select('',false);
+})();
+</script>
+<script id="was-livros-home-js">/* 27/11: Literatura recomendada na home. Destaque = sorteado entre livros com "Destaque na home" ligado (o link "Leia a análise" só aparece neles); outros 4 = sorteados de estantes diferentes. Link = caminho da coleção + slug. Imagem: mosaico da biblioteca (data-livro). 28/11: só livros com "Tem capa do livro" (filtro da lista); mosaico 1.2.3 com a capa (dados v6). */
+(function(){
+  var LG=(location.pathname.match(/^\/(en|es|fr)(?=\/|$)/)||[])[1]||'pt';
+  var T={pt:{feat:'Em destaque',more:'Leia a análise'},en:{feat:'Featured',more:'Read the review'},es:{feat:'Destacado',more:'Lee el análisis'},fr:{feat:'À la une',more:'Lire l’analyse'}}[LG];
+  /* 04/12 FR: estantes vêm do CMS em PT */
+  var EST_FR={'Autores da casa':'Auteurs de la maison','Polos e gelo':'Pôles et glaces','Sertão e povos indígenas':'Sertão et peuples autochtones','Desertos e grandes travessias':'Déserts et grandes traversées','Oceanos e navegação':'Océans et navigation','Ciência e natureza':'Science et nature','Aviação':'Aviation','Montanhas':'Montagnes','Expedições':'Expéditions','Aventura':'Aventure','Natureza':'Nature','História':'Histoire'};
+  if(LG==='fr')[].forEach.call(document.querySelectorAll('#livros-home .lvh-meta'),function(e){var k=e.textContent.trim();if(EST_FR[k])e.textContent=EST_FR[k]});
+  var root=document.getElementById('livros-home'); if(!root) return;
+  var items=[].slice.call(root.querySelectorAll('.lvh-item'));
+  if(!items.length){var f=document.getElementById('faixa-livros');(f||root).style.display='none';return;}
+  var main=root.querySelector('.lvh-main'), list=root.querySelector('.lvh-list');
+  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+  function vis(el){return el&&!el.classList.contains('w-condition-invisible')&&!el.classList.contains('w-dyn-bind-empty')}
+  var LIVRO_BASE='/indicacoes-de-literatura';
+  items.forEach(function(it){
+    var a=it.querySelector('.lvh-link'), s=a&&a.getAttribute('data-slug');
+    if(a&&s){var b=(a.getAttribute('href')||'').replace(/\/$/,''); if(!b||b==='#'||b.charAt(0)!=='/') b=(LG==='pt'?'':'/'+LG)+LIVRO_BASE; if(b.slice(-s.length-1)!=='/'+s) b+='/'+s; a.setAttribute('href',b); a.setAttribute('data-livro',s);}
+    var fo=it.querySelector('.lvh-foto'), ca=it.querySelector('.lvh-capa');
+    if(!fo||!vis(fo)||!fo.getAttribute('src')){if(fo)fo.parentNode.removeChild(fo);fo=null;it.classList.add('is-capa');}
+    var tgt=fo||(vis(ca)?ca:null); if(tgt) tgt.classList.add('dw-card-img');
+    [].forEach.call(it.querySelectorAll('img'),function(im){im.removeAttribute('sizes'); if(window.WASLEVEIMG) WASLEVEIMG(im,960)}); /* leves */
+    var id=it.querySelector('.lvh-idiomas'), v=id&&(id.getAttribute('data-idiomas')||'').trim();
+    if(id){ if(v){id.textContent=v;id.setAttribute('data-bib','selo');} else id.parentNode.removeChild(id); }
+    var cr=it.querySelector('[data-lvh=cred]'); if(cr){cr.setAttribute('data-bib','cred');cr.classList.remove('w-dyn-bind-empty');}
+    var m=it.querySelector('.lvh-mais'); it._feat=vis(m);
+    if(m) m.textContent=T.more+' →';
+  });
+  var feats=shuffle(items.filter(function(it){return it._feat}));
+  var pick=feats[0]||shuffle(items.slice())[0];
+  var rest=shuffle(items.filter(function(it){return it!==pick})), out=[], shelves={};
+  var shelf=function(it){var e=it.querySelector('.lvh-meta');return e?e.textContent.trim():''};
+  shelves[shelf(pick)]=1;
+  rest.forEach(function(it){if(out.length<4&&!shelves[shelf(it)]){shelves[shelf(it)]=1;out.push(it)}});
+  rest.forEach(function(it){if(out.length<4&&out.indexOf(it)<0)out.push(it)});
+  pick.classList.add('is-main');
+  var me=pick.querySelector('.lvh-meta'); if(me){var bb=document.createElement('b');bb.textContent=T.feat;me.insertBefore(document.createTextNode('  ·  '),me.firstChild);me.insertBefore(bb,me.firstChild);}
+  main.appendChild(pick);
+  out.forEach(function(it){list.appendChild(it)});
+  items.forEach(function(it){if(it!==pick&&out.indexOf(it)<0&&it.parentNode)it.parentNode.removeChild(it)});
+  root.classList.add('lvh-ready');
+})();
+</script>
+<script src="https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b095c28e72928fe84a49808%2Fwasidiomascss-1.0.0.js"></script>
+<script src="https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b095c288ab6cc6fb1061683%2Fwasidiomas-1.0.0.js"></script>
+<script src="https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b0a50c4115cd62fd3c4e1d9%2Fwasmosaicolivros-1.2.3.js"></script>
+<!-- 28/11 Recordes e extremos: monta a faixa data-recordes="home" (app e dados no Worker, repo was-mapa-dados v1/recordes). 07/12: 1.0.1 = fotos leves WebP 480/960; desfazer = voltar para 1.0.0 (backup-webflow/fotos-leves-recordes-2026-12-07) -->
+<script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/recordes/recordes-1.0.1.js" defer></script>
+
+<script id="was-home-fr-js">/* 04/12 (Alberto): resto da HOME em francês. Dicionário no repo was-mapa-dados v1/idiomas/home-fr.json (chave = texto exato em PT): legendas de foto (alt), nomes de galerias, aria-labels e créditos. Desfazer = apagar este bloco. */
+(function(){if(!/^\/fr(\/|$)/.test(location.pathname))return;
+var U=['https://was-mapa-dados.albertoandrich.workers.dev/v1/idiomas/home-fr.json','https://cdn.jsdelivr.net/gh/Alberto-Andrich/was-mapa-dados@main/v1/idiomas/home-fr.json'];
+function get(i){if(i>=U.length)return Promise.reject();return fetch(U[i]).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return get(i+1)})}
+get(0).then(function(D){
+ function run(){
+  [].forEach.call(document.querySelectorAll('img[alt]'),function(im){var f=D.alt[im.getAttribute('alt').trim()];if(f)im.setAttribute('alt',f)});
+  [].forEach.call(document.querySelectorAll('[aria-label]'),function(e){var f=D.aria[e.getAttribute('aria-label')];if(f)e.setAttribute('aria-label',f)});
+  [].forEach.call(document.querySelectorAll('.home-galeria-title,[data-galeria-titulo]'),function(e){var f=D.txt[e.textContent.trim()];if(f)e.textContent=f});
+  [].forEach.call(document.querySelectorAll('[data-bib=cred],.wmh-c'),function(e){var t=e.textContent,o=t;D.cred.forEach(function(p){t=t.split(p[0]).join(p[1])});if(t!==o)e.textContent=t});
+ }
+ run();window.addEventListener('load',run);var n=0,iv=setInterval(function(){run();if(++n>8)clearInterval(iv)},1500);
+}).catch(function(){});})();
+</script>
