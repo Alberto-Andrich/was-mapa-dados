@@ -182,3 +182,9 @@ Como desfazer: no HEAD do site, trocar tema-1.1.11.js por tema-1.1.10.js (backup
   - vermelho cheio com ícone branco ao passar o mouse.
 - **Escuro:** não muda nada.
 - **Como desfazer:** trocar `tema-1.1.12.js` por `tema-1.1.11.js` no HEAD do site e publicar só o espelho.
+
+## 1.1.14 (13/12/2026)
+- **Menu de compartilhar (`.wl-m`) no tema claro:** agora é branco, com borda clara, texto escuro e vermelho com texto branco no hover. Antes ficava escuro, com texto escuro quase invisível.
+- **Ícones de compartilhar:** ficam travados em 18 px (`.wl-shb svg`, `.wl-m svg`), para o ícone nunca aparecer gigante enquanto o CSS da página ainda carrega.
+- **O resto:** é igual à 1.1.13.
+- **Como desfazer:** trocar `tema-1.1.14.js` por `tema-1.1.13.js` no HEAD do site (o backup está em `backup-webflow/tema-claro-2026-12-13/site-head-antes-1.1.14.html`) e publicar só o espelho.
