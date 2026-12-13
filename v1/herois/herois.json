@@ -1,0 +1,443 @@
+{
+ "v": "1.0.0",
+ "gerado": "2026-12-13",
+ "grupos": [
+  {
+   "id": "cart",
+   "nome": [
+    "Cartógrafos e cosmógrafos",
+    "Cartographers and cosmographers",
+    "Cartógrafos y cosmógrafos",
+    "Cartographes et cosmographes"
+   ]
+  },
+  {
+   "id": "cien",
+   "nome": [
+    "Cientistas e inventores",
+    "Scientists and inventors",
+    "Científicos e inventores",
+    "Scientifiques et inventeurs"
+   ]
+  },
+  {
+   "id": "patr",
+   "nome": [
+    "Patronos e organizadores",
+    "Patrons and organisers",
+    "Mecenas y organizadores",
+    "Mécènes et organisateurs"
+   ]
+  },
+  {
+   "id": "reli",
+   "nome": [
+    "Religiosos",
+    "Clergy and missionaries",
+    "Religiosos",
+    "Religieux"
+   ]
+  },
+  {
+   "id": "bota",
+   "nome": [
+    "Botânicos e naturalistas",
+    "Botanists and naturalists",
+    "Botánicos y naturalistas",
+    "Botanistes et naturalistes"
+   ]
+  },
+  {
+   "id": "guia",
+   "nome": [
+    "Guias, intérpretes e navegadores nativos",
+    "Guides, interpreters and native navigators",
+    "Guías, intérpretes y navegantes nativos",
+    "Guides, interprètes et navigateurs autochtones"
+   ]
+  }
+ ],
+ "herois": [
+  {
+   "g": "cart",
+   "slug": "eratosthenes",
+   "nome": [
+    "Eratóstenes",
+    "Eratosthenes",
+    "Eratóstenes",
+    "Ératosthène"
+   ],
+   "anos": "c. 276–194 a.C.",
+   "pub": true,
+   "img": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Eratosthenes_Teaching_in_Alexandria__Bernardo_Strozzi__Montr-234a8b0b-1600.webp",
+   "resumo": [
+    "Mediu o tamanho da Terra com uma sombra e criou a palavra geografia.",
+    "Measured the size of the Earth with a shadow and coined the word geography.",
+    "Midió el tamaño de la Tierra con una sombra y creó la palabra geografía.",
+    "Mesura la taille de la Terre avec une ombre et inventa le mot géographie."
+   ]
+  },
+  {
+   "g": "cart",
+   "slug": "ptolemy",
+   "nome": [
+    "Ptolomeu",
+    "Ptolemy",
+    "Ptolomeo",
+    "Ptolémée"
+   ],
+   "anos": "c. 100–170",
+   "pub": true,
+   "img": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Claudius_Ptolemy-_The_World-9bc2c6d9-1600.webp",
+   "resumo": [
+    "Sua Geografia, com 8 mil lugares em números, guiou os mapas dos navegadores.",
+    "His Geography, with 8,000 places in numbers, guided the navigators’ maps.",
+    "Su Geografía, con 8.000 lugares en números, guio los mapas de los navegantes.",
+    "Sa Géographie, avec 8 000 lieux en chiffres, guida les cartes des navigateurs."
+   ]
+  },
+  {
+   "g": "cart",
+   "slug": "pei-xiu",
+   "nome": [
+    "Pei Xiu",
+    "Pei Xiu",
+    "Pei Xiu",
+    "Pei Xiu"
+   ],
+   "anos": "224–271",
+   "pub": true,
+   "img": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Yu_ji_tu__LOC_gm71005080-c75a2b77-1600.webp",
+   "resumo": [
+    "Escreveu as seis regras para fazer um mapa, base da cartografia chinesa.",
+    "Wrote the six rules for making a map, the basis of Chinese cartography.",
+    "Escribió las seis reglas para hacer un mapa, base de la cartografía china.",
+    "Écrivit les six règles pour faire une carte, base de la cartographie chinoise."
+   ]
+  },
+  {
+   "g": "cart",
+   "slug": "al-idrisi",
+   "nome": [
+    "Al-Idrisi",
+    "Al-Idrisi",
+    "Al-Idrisi",
+    "Al-Idrisi"
+   ],
+   "anos": "1100–1165",
+   "pub": false
+  },
+  {
+   "g": "cart",
+   "slug": "piri-reis",
+   "nome": [
+    "Piri Reis",
+    "Piri Reis",
+    "Piri Reis",
+    "Piri Reis"
+   ],
+   "anos": "c. 1465–1553",
+   "pub": false
+  },
+  {
+   "g": "cart",
+   "slug": "martin-waldseemuller",
+   "nome": [
+    "Martin Waldseemüller",
+    "Martin Waldseemüller",
+    "Martin Waldseemüller",
+    "Martin Waldseemüller"
+   ],
+   "anos": "c. 1470–1520",
+   "pub": false
+  },
+  {
+   "g": "cart",
+   "slug": "gerardus-mercator",
+   "nome": [
+    "Gerardus Mercator",
+    "Gerardus Mercator",
+    "Gerardus Mercator",
+    "Gérard Mercator"
+   ],
+   "anos": "1512–1594",
+   "pub": false
+  },
+  {
+   "g": "cart",
+   "slug": "abraham-ortelius",
+   "nome": [
+    "Abraham Ortelius",
+    "Abraham Ortelius",
+    "Abraham Ortelius",
+    "Abraham Ortelius"
+   ],
+   "anos": "1527–1598",
+   "pub": false
+  },
+  {
+   "g": "cart",
+   "slug": "ino-tadataka",
+   "nome": [
+    "Inō Tadataka",
+    "Inō Tadataka",
+    "Inō Tadataka",
+    "Inō Tadataka"
+   ],
+   "anos": "1745–1818",
+   "pub": false
+  },
+  {
+   "g": "cien",
+   "slug": "abraham-zacuto",
+   "nome": [
+    "Abraão Zacuto",
+    "Abraham Zacuto",
+    "Abraham Zacuto",
+    "Abraham Zacuto"
+   ],
+   "anos": "1452–c. 1515",
+   "pub": false
+  },
+  {
+   "g": "cien",
+   "slug": "pedro-nunes",
+   "nome": [
+    "Pedro Nunes",
+    "Pedro Nunes",
+    "Pedro Nunes",
+    "Pedro Nunes"
+   ],
+   "anos": "1502–1578",
+   "pub": false
+  },
+  {
+   "g": "cien",
+   "slug": "john-harrison",
+   "nome": [
+    "John Harrison",
+    "John Harrison",
+    "John Harrison",
+    "John Harrison"
+   ],
+   "anos": "1693–1776",
+   "pub": false
+  },
+  {
+   "g": "cien",
+   "slug": "bartolomeu-de-gusmao",
+   "nome": [
+    "Bartolomeu de Gusmão",
+    "Bartolomeu de Gusmão",
+    "Bartolomeu de Gusmão",
+    "Bartolomeu de Gusmão"
+   ],
+   "anos": "1685–1724",
+   "pub": false
+  },
+  {
+   "g": "cien",
+   "slug": "colin-archer",
+   "nome": [
+    "Colin Archer",
+    "Colin Archer",
+    "Colin Archer",
+    "Colin Archer"
+   ],
+   "anos": "1832–1921",
+   "pub": false
+  },
+  {
+   "g": "patr",
+   "slug": "henry-the-navigator",
+   "nome": [
+    "Infante D. Henrique",
+    "Prince Henry the Navigator",
+    "Enrique el Navegante",
+    "Henri le Navigateur"
+   ],
+   "anos": "1394–1460",
+   "pub": false
+  },
+  {
+   "g": "patr",
+   "slug": "francis-beaufort",
+   "nome": [
+    "Francis Beaufort",
+    "Francis Beaufort",
+    "Francis Beaufort",
+    "Francis Beaufort"
+   ],
+   "anos": "1774–1857",
+   "pub": false
+  },
+  {
+   "g": "patr",
+   "slug": "jane-franklin",
+   "nome": [
+    "Lady Jane Franklin",
+    "Lady Jane Franklin",
+    "Lady Jane Franklin",
+    "Lady Jane Franklin"
+   ],
+   "anos": "1791–1875",
+   "pub": false
+  },
+  {
+   "g": "reli",
+   "slug": "matteo-ricci",
+   "nome": [
+    "Matteo Ricci",
+    "Matteo Ricci",
+    "Mateo Ricci",
+    "Matteo Ricci"
+   ],
+   "anos": "1552–1610",
+   "pub": false
+  },
+  {
+   "g": "reli",
+   "slug": "samuel-fritz",
+   "nome": [
+    "Samuel Fritz",
+    "Samuel Fritz",
+    "Samuel Fritz",
+    "Samuel Fritz"
+   ],
+   "anos": "1654–1725",
+   "pub": false
+  },
+  {
+   "g": "bota",
+   "slug": "jeanne-baret",
+   "nome": [
+    "Jeanne Baret",
+    "Jeanne Baret",
+    "Jeanne Baret",
+    "Jeanne Baret"
+   ],
+   "anos": "1740–1807",
+   "pub": false
+  },
+  {
+   "g": "bota",
+   "slug": "aime-bonpland",
+   "nome": [
+    "Aimé Bonpland",
+    "Aimé Bonpland",
+    "Aimé Bonpland",
+    "Aimé Bonpland"
+   ],
+   "anos": "1773–1858",
+   "pub": false
+  },
+  {
+   "g": "bota",
+   "slug": "maria-sibylla-merian",
+   "nome": [
+    "Maria Sibylla Merian",
+    "Maria Sibylla Merian",
+    "Maria Sibylla Merian",
+    "Maria Sibylla Merian"
+   ],
+   "anos": "1647–1717",
+   "pub": false
+  },
+  {
+   "g": "guia",
+   "slug": "tupaia",
+   "nome": [
+    "Tupaia",
+    "Tupaia",
+    "Tupaia",
+    "Tupaia"
+   ],
+   "anos": "c. 1725–1770",
+   "pub": false
+  },
+  {
+   "g": "guia",
+   "slug": "sacagawea",
+   "nome": [
+    "Sacagawea",
+    "Sacagawea",
+    "Sacagawea",
+    "Sacagawea"
+   ],
+   "anos": "c. 1788–1812",
+   "pub": false
+  },
+  {
+   "g": "guia",
+   "slug": "malinche",
+   "nome": [
+    "Malinche (Doña Marina)",
+    "Malinche (Doña Marina)",
+    "Malinche (Doña Marina)",
+    "Malinche (Doña Marina)"
+   ],
+   "anos": "c. 1500–c. 1529",
+   "pub": false
+  },
+  {
+   "g": "guia",
+   "slug": "bungaree",
+   "nome": [
+    "Bungaree",
+    "Bungaree",
+    "Bungaree",
+    "Bungaree"
+   ],
+   "anos": "c. 1775–1830",
+   "pub": false
+  },
+  {
+   "g": "guia",
+   "slug": "susi-and-chuma",
+   "nome": [
+    "Susi e Chuma",
+    "Susi and Chuma",
+    "Susi y Chuma",
+    "Susi et Chuma"
+   ],
+   "anos": "1866–1874",
+   "pub": false
+  },
+  {
+   "g": "guia",
+   "slug": "matthew-henson",
+   "nome": [
+    "Matthew Henson",
+    "Matthew Henson",
+    "Matthew Henson",
+    "Matthew Henson"
+   ],
+   "anos": "1866–1955",
+   "pub": false
+  },
+  {
+   "g": "guia",
+   "slug": "nain-singh-and-kintup",
+   "nome": [
+    "Nain Singh e Kintup",
+    "Nain Singh and Kintup",
+    "Nain Singh y Kintup",
+    "Nain Singh et Kintup"
+   ],
+   "anos": "1830–1914",
+   "pub": false
+  },
+  {
+   "g": "guia",
+   "slug": "ahmad-ibn-majid",
+   "nome": [
+    "Ahmad ibn Majid",
+    "Ahmad ibn Majid",
+    "Ahmad ibn Majid",
+    "Ahmad ibn Majid"
+   ],
+   "anos": "c. 1432–c. 1500",
+   "pub": false
+  }
+ ]
+}
