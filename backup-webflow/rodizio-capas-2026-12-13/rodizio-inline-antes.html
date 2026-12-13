@@ -1,0 +1,45 @@
+<script id="was-rodizio-home-js">
+/* 27/11 RODÍZIO DAS CAPAS DA HOME (pedido do Alberto). Para ajustar, mude só a lista RODIZIO:
+   LIGADO: false = desliga o sorteio e mostra a home na ordem do Webflow.
+   FIXA: a capa que aparece sempre logo depois do mapa ('' = nenhuma). Ela sai do sorteio dos temas.
+   ORDEM: a sequência da home. 'fixa' = a capa fixa; nome de tema = 1 capa sorteada daquele tema; '#id' = uma seção (Destinos, Exploradores, Livros, Galeria).
+   TEMAS: as capas que entram no sorteio de cada tema (o nome é o atributo data-capa da faixa no Webflow). Uma capa pode estar em mais de um tema; numa visita ela nunca repete.
+   Capa nova: crie a faixa dentro de #materias-home com data-capa="nome" e ponha o nome no tema.
+   ATENÇÃO: antes de regravar este bloco, LEIA a versão atual (get_page_freeform_code) e mude só o necessário.
+   28/11 01h: FIXA = morcegos (pedido do Alberto); antes era antartica, que segue no sorteio de polos.
+   28/11 03h: capa 'recordes' (Recordes e extremos, faixa com section[data-recordes=home], app no fim deste bloco) nos temas polos, montanhas e natureza.
+   29/11 13h: FIXA = joias-vivas (Alberto: Costa Rica antes dos morcegos); morcegos vem logo depois pelo tema 'segunda'. Desfazer: backup-webflow/home-joias-vivas-2026-11-29/LEIA.md */
+var RODIZIO={
+  LIGADO:true,
+  FIXA:'joias-vivas',
+  ORDEM:['fixa','segunda','#faixa-destinos','polos','montanhas','#faixa-exploradores','oceanos','#faixa-livros','expedicoes','#faixa-galeria','natureza'],
+  TEMAS:{
+    segunda:['morcegos'],
+    polos:['antartica','inuit','recordes'],
+    montanhas:['kilimanjaro','aconcagua','etna','recordes'],
+    oceanos:['navegacao','socotra','thistlegorm','raja-ampat'],
+    expedicoes:['mundo-por-terra','aeropostale','navegacao','castelos'],
+    natureza:['bwindi','socotra','morcegos','castelos','recordes']
+  }
+};
+(function(R){
+  var de=document.documentElement;
+  try{
+    var box=document.getElementById('materias-home'); if(!box||!R.LIGADO) return;
+    var bands={}; [].forEach.call(box.children,function(b){var n=b.getAttribute('data-capa'); if(n) bands[n]=b;});
+    var used={}, order=[];
+    function pick(list){var c=(list||[]).filter(function(n){return bands[n]&&!used[n]}); if(!c.length) return null; var n=c[Math.floor(Math.random()*c.length)]; used[n]=1; return bands[n];}
+    if(R.FIXA&&bands[R.FIXA]) used[R.FIXA]=1;
+    R.ORDEM.forEach(function(s){
+      var el=s==='fixa'?(R.FIXA?bands[R.FIXA]:null):(s.charAt(0)==='#'?document.getElementById(s.slice(1)):pick(R.TEMAS[s]));
+      if(el&&el.parentNode===box&&order.indexOf(el)<0) order.push(el);
+    });
+    var park=document.getElementById('rodizio-reserva');
+    if(!park){park=document.createElement('div');park.id='rodizio-reserva';park.style.display='none';box.parentNode.insertBefore(park,box.nextSibling);}
+    var extra=[];
+    [].slice.call(box.children).forEach(function(c){ if(order.indexOf(c)<0){ if(c.hasAttribute('data-capa')) park.appendChild(c); else extra.push(c); } });
+    order.concat(extra).forEach(function(el){box.appendChild(el)});
+    de.setAttribute('data-rodizio',order.map(function(el){return el.getAttribute('data-capa')||el.id}).join(','));
+  }catch(e){ if(window.console) console.warn('rodizio',e); }
+})(RODIZIO);
+</script>
