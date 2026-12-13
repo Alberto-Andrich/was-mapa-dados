@@ -569,3 +569,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 13/12 20h08: Inuit com mini mapa v68 (ficha fixa); tema 1.1.27 no HEAD (legenda dos mapas, ícone Sortear 2x, selos de idioma).
 - 13/12 20h12: "Ajude a melhorar" 1.0.3 (texto em 3 linhas, sem orelhas no tema claro), em todo o espelho.
 - 13/12 20h18: trocar de idioma mantém a posição da página (wasrolagemmelhorar 1.0.4), em todo o espelho.
+- 13/12 20h30: mini mapas em tela cheia na altura toda e com a ficha mais larga (ajustes-1.0.0, wasrolagemmelhorar 1.0.5), em todo o espelho.
