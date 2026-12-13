@@ -88,6 +88,10 @@ Como usar:
 
 41. **Linha do tempo, cerca de 56 fatos novos** (lista em `backup-webflow/linha-tempo-candidatos-2026-12-13.md`): incluir os grupos A a D já agora? O grupo E entra conforme os Perrengues e as Descobertas forem publicados. Isso exige uma nova versão dos dados e do globo. (13/12)
 
+42. **Igor Bely:** nasceu num veleiro na Ilha da Reunião e é francês. No perfil novo, os países estão como Brasil (principal) e França. Está certo assim? (13/12)
+43. **Beto Pandiani, Rota Polar:** o perfil antigo dele na WAS diz que ele "cruzou" a Passagem Noroeste. As fontes indicam que a expedição parou em Arctic Bay, a menos de 400 km do fim da passagem. Ajustar o perfil antigo? (13/12)
+44. **Afirmações que vêm só dos próprios exploradores:** "primeiro a cruzar o Pacífico Sul sem cabine", do site do Beto, e as milhagens do Igor, de entrevistas. Confirmar com eles? (13/12)
+
 ### Projetos futuros
 27. **Modelos 3D interativos,** como o do HMS Erebus: quando começar, e em quais páginas? (12/12)
 
