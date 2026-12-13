@@ -22,3 +22,5 @@ Links que faltam nos dados da Linha do tempo e do Globo (para a passada única, 
 - **Buzz Aldrin** → /explorers/buzz-aldrin: Apollo 11 na Linha do tempo (6), Globo (3), Neste dia (4), Recordes (1).
 - Perfis que citam os novos e podem ganhar link no texto (corpo): Alexander von Humboldt (Bonpland), Fridtjof Nansen e Roald Amundsen (Johansen), Cândido Rondon (Roosevelt), Neil Armstrong (Aldrin), Ernest Shackleton e Vivian Fuchs (mar de Weddell).
 - Destino a ligar depois: a página de Havana (Cuba), se existir, pode receber Bonpland (passou por Havana em 1800–1801) em "exploradores que passaram por aqui".
+
+- Reportagem /mundo-was/continentes (4 línguas): ligar "Waldseemüller" ao perfil /explorers/martin-waldseemuller (Heróis Invisíveis, criado 13/12). Não fiz porque outro fork está mexendo em links-exploradores (1.0.2).
