@@ -30,3 +30,20 @@ Decisões ainda do Alberto: conquistadores em Grandes exploradores (pergunta 32)
 
 ## Como desfazer
 Marcar o item 6b1edcf1b58a957e8590a119 como rascunho nas 4 línguas e publicar o espelho. Nada foi apagado, e nenhum item existente foi alterado por este lote.
+
+## Atualização das 15h20 (13/12)
+- **Torres criado:** item `6b1ee11a6ee1c43ca53ad59b`, em PT e EN, ainda como RASCUNHO e com o ícone. Faltam ES e FR (adicionar com o mesmo `id`) e a foto-principal.
+- **Formato do ícone:** o campo de imagem exige `url` junto com o `fileId`. Use `{"fileId":"6b0c6b727cea50ef88efe0e1","url":"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6b727cea50ef88efe0e1_6b0c68c004b46d653163a7a0_perereca-expedicao.svg"}`. Para os outros ícones:
+  - polo: `.../6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg`
+  - travessia: `.../6b0c6be4a39f7805db18bf67_6b0c68ce5e8ff86f0c37e348_perereca-travessia.svg`
+- **Campo `ordem`:** tire-o do payload (vazio dá erro de Number).
+- **Custo:** cada língua gravada custa cerca de 9 mil tokens, porque a API devolve o corpo inteiro. Por isso vale um assistente por perfil.
+- **Capas:** às 15h15 as 10 capas ainda não existiam em `v1/leves-h`. As execuções do Action "Fotos capas" estavam sendo canceladas por concorrência (outro assistente subiu o timeout para 90 min).
+- **Falta:**
+  - Torres em ES e FR;
+  - Ellsworth, J. Piccard e Walsh nas 4 línguas;
+  - fotos-principais dos 5;
+  - isDraft false;
+  - as ligações (Torres ↔ torres-strait, Ellsworth ↔ vinson-massif, os perfis auguste-piccard, orellana e balboa);
+  - publicar o espelho.
+- **Como desfazer:** marcar `6b1ee11a6ee1c43ca53ad59b` como rascunho (já está). Nada foi apagado.
