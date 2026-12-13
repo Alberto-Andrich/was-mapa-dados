@@ -1,0 +1,29 @@
+# 13/12 (15h35): rodada manual (só workflow_dispatch) das capas do Commons com o commons.py v1.1.
+# Existe porque uma rodada antiga do "Fotos capas", com o script anterior, ficou presa por até 90 min, sujeita ao 429.
+# Mesmo trabalho do fotos-capas.yml, mas em outro grupo de concorrência. Pula as fotos que já existem.
+# Como desfazer: apagar este arquivo.
+name: Fotos capas (agora)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fotos-capas-agora
+  cancel-in-progress: false
+jobs:
+  capas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - run: |
+          git config user.name "WAS fotos capas"
+          git config user.email "actions@users.noreply.github.com"
+          LARGURAS=1600 COMMIT_CADA=5 python3 -u ferramentas/fotos-leves/commons.py ferramentas/fotos-leves/commons-capas.txt v1/leves-h || true
+      - name: Publicar o resto
+        run: |
+          git add v1/leves-h
+          if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
+          git commit -m "Fotos capas (agora): $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep 5; done; exit 1
