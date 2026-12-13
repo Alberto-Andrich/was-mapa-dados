@@ -274,3 +274,10 @@
 - Corpo (4 idiomas): img do topo e do mapa, alt do topo, legenda (com links para CC BY 2.0 e a página do Commons), crédito "Foto: The TerraMar Project…" e "image" do JSON-LD trocados. O link da NASA continua nas fontes.
 - Antes: great-blue-hole-corpo-antes-troca-foto.json (corpos dos 4 idiomas); foto antiga fileId 6b1eb0e36af55e2e70bdd0a7 (NASA, satélite).
 - Como desfazer: voltar foto-principal para fileId 6b1eb0e36af55e2e70bdd0a7 e o corpo para o do arquivo "antes" em cada idioma; publicar só no espelho.
+
+## 13/12 ~12:23 (Brasília) — Ometepe e Tortuguero criados nos 4 idiomas (CMS, sem publicar)
+- Ometepe: item 6b1eb5854346e4c7a4cd58e1, slug `ometepe`, PT/EN/ES/FR. Foto trocada para o pôr do sol (Claude Humbert, CC BY 3.0) — a primeira tinha o cume nas nuvens.
+- Tortuguero: item 6b1eb59149653eeccf2fa56d, slug `tortuguero-national-park`, PT/EN/ES/FR. Sem explorador.
+- Gil González Dávila (6b09a9d8aa59617e9223697a): `lugares-por-onde-passou` era [] nos 4 idiomas (backup em gil-gonzalez-lugares-antes.json); agora ["6b1eb5854346e4c7a4cd58e1"].
+- Payloads enviados: ometepe-*.json e tortuguero-national-park-*.json nesta pasta.
+- Como desfazer: voltar `lugares-por-onde-passou` de Gil para [] nos 4 idiomas; marcar os dois itens como rascunho (isDraft true) — não apagar.
