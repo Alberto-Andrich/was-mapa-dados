@@ -237,3 +237,34 @@
 | Chuva | mais de 3.500 mm por ano | Rough Guides |
 | Acesso | La Pavona ~1h15–1h30 de barco; Moín 3–4 h; voos ~30 min | Visit Costa Rica, Rough Guides |
 | Colombo | ancorou diante de Limón em 25/9/1502 | Wikipédia |
+
+---
+
+# Vulcão de Santa Ana (Ilamatepec), El Salvador (rascunho de 13/12/2026)
+
+- Arquivo: `santa-ana-volcano-rascunho.json`, mesmo formato (4 línguas, corpo de 15,4 a 16,2 mil caracteres).
+- **Nada foi criado no Webflow.**
+- Slug: `santa-ana-volcano`. Segue o padrão em inglês da coleção (`villarrica-volcano`, `santorini-volcano`). Se preferir `volcan-de-santa-ana`, troque nas 4 línguas e na URL do JSON-LD.
+- Nome em cada língua:
+  - PT: Vulcão de Santa Ana
+  - EN: Santa Ana Volcano
+  - ES: Volcán de Santa Ana
+  - FR: Volcan de Santa Ana
+- Categorias: Vulcões, Parques nacionais, Trekking.
+- Ícone: `perereca-vulcao.svg`, o mesmo do Etna e do Villarrica.
+- Exploradores: vazio.
+- Foto: `Cratère_du_Volcan_de_Santa_Ana,_Salvador.jpg` (Commons), de Emberlifi, CC BY-SA 4.0. Mostra a lagoa da cratera.
+  - Tem 2.592 × 1.944 px, abaixo dos 3.000 px desejados.
+  - Antes de enviar, confira pela API `Ilamatepec_Lake.jpg` (5.712 × 3.213 px) e `Ilamatepec_Lake_wide.jpg` (4.032 × 2.268 px). Não consegui ler o autor nem a licença delas. Se forem livres, são melhores; só muda o crédito da legenda.
+  - Outra alternativa: `Cerro_Verde_from_Santa_Ana_Volcano.jpg`, de Dead.rabbit, 4.032 × 2.268 px. Não mostra a cratera.
+- Pontos a conferir:
+  - **Tarifas.** O El Diario de Hoy, em março de 2026, deu para a entrada:
+    - estrangeiros: US$ 6;
+    - centro-americanos: US$ 3;
+    - salvadorenhos: US$ 1.
+
+    Uma reportagem de 2025 dava US$ 3 para estrangeiros. O texto cita os dois valores. O guia custa cerca de US$ 3 a 5 por pessoa, e o pagamento é só em dinheiro.
+  - **Horários** (El Diario de Hoy, agosto de 2026): nos dias úteis, das 7h30 às 11h30. O nascer do sol é só nos fins de semana, com saída às 3h30.
+  - **Mortos em 2005.** O texto diz "duas pessoas morreram", segundo a Wikipédia e a imprensa da época. O Smithsonian (GVP) não dá esse número na parte que li.
+  - **Nome Ilamatepec.** A tradução "cerro da anciã" é a corrente, mas há historiadores que questionam o termo (artigo da UES). O texto menciona a dúvida com suavidade.
+  - **Ônibus.** O ônibus de Santa Ana ao Cerro Verde está descrito de forma genérica, sem número de linha nem horários.
