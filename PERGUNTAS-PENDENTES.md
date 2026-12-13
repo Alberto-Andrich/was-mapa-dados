@@ -1,0 +1,73 @@
+# Perguntas pendentes para o Alberto
+
+Este é o log de tudo o que ainda espera uma resposta do Alberto. Foi criado em 13/12/2026, às 13h40, a pedido dele: "nada vai poder ficar pendente nesse portal".
+
+Como usar:
+- Toda pergunta que ficar sem resposta entra aqui.
+- Quando o Alberto pedir, as perguntas são feitas uma a uma.
+- Respondida, a pergunta vai para "Respondidas", com a data e a decisão.
+
+## Abertas
+
+### Destinos
+1. **Caribe:** uma aba só, "América Central e Caribe", ou uma aba "Caribe" separada? (13/12)
+2. **Ártico:** criar uma aba "Ártico", ou deixar a Groenlândia e o resto onde estão? (13/12)
+3. **México:** quais destinos do México e quando? (13/12)
+4. **Próximo passo:** a série da América Central (7 países) acabou. Qual região ou país vem depois? (13/12)
+5. **Antártida ou Antártica:** uniformizar a grafia no site todo? Qual das duas? (13/12)
+6. **Foto da Ometepe:** é uma silhueta escura do Concepción ao entardecer. Trocar por uma foto diurna, com o vulcão inteiro? (13/12)
+7. **Foto do Copán:** é um close da Escadaria Hieroglífica. Procurar uma vista ampla do sítio? (13/12)
+
+### Reportagens
+8. **Reportagem dos continentes (/mundo-was/continentes):** pôr um destaque na página inicial? (13/12)
+9. **Grandes reportagens:** criar uma página com a lista de todas elas? Hoje essa página não existe. (13/12)
+
+### Monte sua jornada e IA
+10. **Botão "Monte com a sua IA":** começar por ele? Ele abre o ChatGPT, o Claude, o Gemini ou o Grok com um pedido pronto, usando as páginas da WAS. (13/12)
+11. **Servidor MCP da WAS:** fazer depois, como recurso avançado? (13/12)
+
+### Tema claro
+12. **Busca:** a faixa preta do título ficou estreita, com margens claras dos lados. Está bom assim? (13/12)
+13. **Piscada escura:** no tema claro, a página pode aparecer escura por uma fração de segundo antes de clarear. Aceitável, ou vale investir para eliminar? (13/12)
+14. **Abas e filtros selecionados:** agora ficam vermelhos cheios, como as abas do Radar. Está bom? (13/12)
+15. **Mapa da aventura e Linha do tempo:** hoje ficam sempre escuros. Fazer uma versão clara deles depois? (13/12)
+
+### Globo e Linha do tempo
+16. **Rotas com dúvidas:** revisar a lista em `backup-webflow/rotas-mar-2026-12-12/DUVIDAS-PARA-REVISAR.md`. Os pontos são:
+    - Rota Polar 2022: Arctic Bay e a quilometragem
+    - Rasmussen: quilometragem
+    - Frobisher em 1576
+    - a regra das paradas biográficas
+    - as viagens 2 e 3 de Cook
+    - Scott, Humboldt e Beebe
+    - Costa Rica 0-7
+    - Cabrillo
+    - os textos de Lewis & Clark
+    - as categorias RM e RT
+
+    (12/12)
+17. **Aleixo Belov, 2025:** em 22/6/2025, o Fraternidade partiu de Murmansk ou chegou a Murmansk? (11/12)
+18. **Aleixo Belov, 2014:** a tripulação do Fraternidade era mesmo de jovens? (11/12)
+19. **Kotic ou Kotik:** o barco de apoio do Beto Pandiani e o do Igor Bely são o mesmo? As fontes escrevem Kotic. (11/12)
+20. **Os ~20 fatos não pesquisados da Linha do tempo** (lista em `linha/verifica.txt`): conferir na web? (11/12)
+21. **Tutorial da Linha do tempo:** acrescentar um passo sobre o botão que abre o mapa? (12/12)
+
+### Radar e Ciência
+22. **Radar:** os 4 itens novos ainda não foram criados. Agora eu consigo trazer as fotos do Wikimedia pelo processo automático. Posso criar os 4 itens com fotos? (12/12)
+23. **Camada Ciência:** os 12 fatos novos estão sem foto. Posso procurar as fotos? (12/12)
+
+### Configurações do site
+24. **Brevo:** a chave já está no Cloudflare? Quem cola a chave é o Alberto. (pendente)
+25. **Google Analytics:** qual é o ID do GA4? (pendente)
+26. **Formulários do Webflow:** para qual e-mail vão as mensagens? (pendente)
+
+28. **Tamanho do repositório:** o repositório tem 88 MB. Desses, cerca de 64 MB são 10 cópias de backup de `linha-do-tempo-detalhes.json`. Levar essas cópias para um repositório só de backups, sem apagar nada? Com isso o repositório fica abaixo de 50 MB, e o jsDelivr volta a aceitar arquivos novos. (13/12)
+
+### Projetos futuros
+27. **Modelos 3D interativos,** como o do HMS Erebus: quando começar, e em quais páginas? (12/12)
+
+## Respondidas
+
+- 13/12, 12h01 — Tema claro: aprovado, com backup antes.
+- 13/12, 13h21 — Título da reportagem: "A guerra silenciosa que desenhou o mapa do mundo". Entra no menu com o selo "novo".
+- 13/12, 11h51 — Canal do Panamá: passou para a América Central. Os restos dos 2 mergulhadores ficam no texto do Great Blue Hole.
