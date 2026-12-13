@@ -41,3 +41,12 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - **Ptolomeu** (`6b1ee3cec854890e51b7c16f`): fileId `6b1ee7d1324727c95a9b7cb0`, a gravura do século XVI, nas 4 línguas.
 - **Conferido no espelho:** Eratóstenes em EN e Ptolomeu em FR.
 - **Como desfazer:** deixar o campo `foto-principal` vazio nas 4 línguas e publicar só o espelho.
+
+## Piri Reis (13/12/2026, ~15h52)
+- Item `6b1ee8c03abe361cc1c8bea4`, slug `piri-reis`, nas 4 línguas, com isDraft false.
+- Foto principal: fileId `6b1ee8bf3abe361cc1c8be9f`, do mapa de 1513, domínio público.
+- Ícone: bússola, nas 4 línguas.
+- Texto: `ferramentas/herois/h_pirireis.py`; payloads em `ferramentas/herois/saida/piri-reis-*.final.json`.
+- `v1/herois/herois.json`: piri-reis com `"pub": true`.
+- Pendência: no corpo FR do CMS há um erro de digitação, "inféchie" (o certo é "infléchie"). O arquivo do repositório está correto.
+- Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, voltar `"pub": false` no herois.json e publicar só o espelho.
