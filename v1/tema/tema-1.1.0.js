@@ -50,9 +50,8 @@ function sobreUrl(p){for(;p&&p.nodeType===1;p=p.parentElement){var i=info(p);if(
 var CF=new WeakMap();
 /* camada de foto absoluta (img/video ou fundo url) cobrindo a maior parte de f: o texto por cima fica como esta */
 function camadaFoto(f){if(!f||f===D.body)return null;if(CF.has(f))return CF.get(f);var R=f.getBoundingClientRect(),A=R.width*R.height,achou=null;
- if(A>0){var cand=f.querySelectorAll(':scope > *, :scope > * > *');for(var k=0;k<cand.length&&!achou;k++){var c=cand[k],q=getComputedStyle(c);if(q.position!=='absolute'&&q.position!=='fixed'&&c.tagName!=='IMG'&&c.tagName!=='VIDEO'&&c.tagName!=='PICTURE')continue;
+ if(A>0){var cand=f.querySelectorAll(':scope > *, :scope > * > *');for(var k=0;k<cand.length&&!achou;k++){var c=cand[k],q=getComputedStyle(c);if(q.position!=='absolute'&&q.position!=='fixed')continue;
   var foto=c.tagName==='IMG'||c.tagName==='VIDEO'||c.tagName==='PICTURE'||(q.backgroundImage||'').indexOf('url(')>=0;if(!foto)continue;
-  if(q.position!=='absolute'&&q.position!=='fixed'&&c.tagName==='IMG'){var oc=q.objectFit;if(getComputedStyle(c.parentElement).position==='static'||!oc||oc==='fill')continue}
   var rr=c.getBoundingClientRect();if(corrRect(R,rr)>=A*0.6)achou=c}}
  CF.set(f,achou);return achou}
 function corrRect(a,b){var x=Math.max(0,Math.min(a.right,b.right)-Math.max(a.left,b.left)),y=Math.max(0,Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top));return x*y}
