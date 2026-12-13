@@ -163,3 +163,10 @@ Otis Barton (10 citações), que fez a batisfera com Beebe, entra melhor como se
 - Citados nas Descobertas por Acaso 11-20 (13/12): Aurel Stein e Paul Pelliot (Dunhuang) como candidatos a Grandes exploradores; Raymond Dart, Klaus Schmidt, Tom Dillehay, George Bass, Alceu Ranzi e Sammy Kogvik como candidatos a Heróis Invisíveis.
 
 - Citados nos Perrengues 11-20 (13/12), sem perfil: Robert O'Hara Burke, William John Wills, Joshua Slocum, Apsley Cherry-Garrard, Henry Bowers, Vilhjalmur Stefansson, Gago Coutinho, Sacadura Cabral, Alexandra David-Néel, Aimé Tschiffely, Douglas Corrigan. Para Heróis Invisíveis: Yohani Lauwo, Ada Blackjack, John King e os Yandruwandha.
+- Xuanzang: citado nos Perrengues novos (lote 1, 13/12), sem perfil.
+- Isabel Godin des Odonais: citado nos Perrengues novos (lote 1, 13/12), sem perfil.
+- Mungo Park: citado nos Perrengues novos (lote 1, 13/12), sem perfil.
+- Lady Hester Stanhope: citado nos Perrengues novos (lote 1, 13/12), sem perfil.
+- Johann Ludwig Burckhardt: citado nos Perrengues novos (lote 1, 13/12), sem perfil.
+- Nakahama Manjirō: citado nos Perrengues novos (lote 1, 13/12), sem perfil.
+- Mebalwe: citado nos Perrengues novos (lote 1, 13/12), sem perfil.
