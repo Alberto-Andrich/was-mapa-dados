@@ -38,7 +38,7 @@ def render(h,lg):
     o.append(f"<div class='{alt(i)}' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>{t['tl']}</h2><div class='dw-tl'>{tl}</div></div></div>"); i+=1
     leg=''.join(f"<p class='dw-p'>{p}</p>" for p in d['legado'])
     btns=f"<div class='dw-btns'><a href='{t['url']}' class='dw-btn'>{t['btn1']}</a>"+''.join(f"<a href='{u}' class='dw-btn'>{x}</a>" for u,x in d.get('btns',[]))+"</div>"
-    o.append(f"<div class='{alt(i)}' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>{d['legtit']}</h2>{leg}<h3 class='dw-h3'>{t['porq']}</h3><p class='dw-p'>{d['porque']}</p>{btns}</div></div>"); i+=1
+    o.append(f"<div class='{alt(i)}' id='legado'><div class='dw-wrap'><h2 class='dw-h2'>{d['legtit']}</h2>{leg}<h3 class='dw-h3'>{d.get('porq',t['porq'])}</h3><p class='dw-p'>{d['porque']}</p>{btns}</div></div>"); i+=1
     cr=''.join(f"<p class='dw-small'>{x} <a href='https://commons.wikimedia.org/wiki/File%3A{u}' class='dw-link'>{t['ver']}</a></p>" for x,u in d['creditos'])
     o.append(f"<div class='{alt(i)}' id='creditos'><div class='dw-wrap'><h2 class='dw-h2'>{t['cred']}</h2><p class='dw-p'>{d['fontes']}</p>{cr}</div></div>")
     ld={"@context":"https://schema.org","@type":"Article","headline":d['headline'],"description":d['seod'],"image":h['img'],"inLanguage":t['inl'],
