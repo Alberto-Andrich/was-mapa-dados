@@ -15,3 +15,5 @@ Fatos sobre pessoas que estão no site com foto de lugar, de grupo ou de objeto,
 | 13/01/1888 | Fundação da National Geographic | retrato de Gardiner Greene Hubbard, 1º presidente | a pintura da reunião (Meltzoff, 1962) não é livre |
 
 Explorer 3 (26/03/1958): a foto de 528 px foi trocada pelo gravador de voo reserva da missão (Sanjay Acharya, CC BY-SA 4.0, 5472 px). Não precisa de ilustração.
+
+- 13/12 19h53 (Alberto): Cherry-Garrard aprovado para retrato ilustrado; a foto do grupo fica até a ilustração chegar, depois é trocada.
