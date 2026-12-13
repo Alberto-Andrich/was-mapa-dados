@@ -1,9 +1,10 @@
-// Cloudflare Worker que só serve os arquivos estáticos deste repositório (dados do Mapa da aventura da WAS).
+// Cloudflare Worker: serve os arquivos estáticos deste repositório e, desde 13/12/2026, a rota /v1/cms/contagens-1.json (worker/index.js; segredo WEBFLOW_TOKEN) (dados do Mapa da aventura da WAS).
 // Sem o limite de 50 MB do jsDelivr. CORS liberado em _headers.
 {
   "name": "was-mapa-dados",
   "compatibility_date": "2026-11-01",
   "workers_dev": true,
   "preview_urls": false,
-  "assets": { "directory": "./" }
+  "main": "worker/index.js",
+  "assets": { "directory": "./", "binding": "ASSETS" }
 }
