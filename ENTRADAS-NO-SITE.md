@@ -552,3 +552,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 13/12/2026 · Heróis Invisíveis · novo perfil: ahmad-ibn-majid (4 línguas, item 6b1eeedf0711d256a74ef7fb; dhow atual em domínio público + trecho do Kitab al-Fawa'id; disputa sobre o piloto de Vasco da Gama separada em fato/dúvida/especulação; links para Vasco da Gama e Abraham Zacuto) · alimenta: herois.json pub true · espelho publicado
 
 - 13/12/2026 · Heróis Invisíveis · novo perfil: francis-beaufort (4 línguas, retrato de Stephen Pearce; links para Robert FitzRoy e Charles Darwin) · item 6b1eeea947bd4f764c17d645 · espelho publicado · alimenta: herois.json pub true
+- 13/12/2026 · correção · Heróis Invisíveis · Sacagawea PT: "um herói invisível" → "uma heroína invisível" (item 6b1eee6af4971897ea729fa6, só PT); render.py com H['fem'] para heroínas (Baret, Jane Franklin, Malinche, Merian, Sacagawea) · espelho publicado · backup: backup-webflow/heroinas-feminino-2026-12-13/

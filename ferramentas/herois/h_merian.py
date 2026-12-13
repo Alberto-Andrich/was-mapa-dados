@@ -2,7 +2,7 @@ W='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/'
 R=W+'Bildnis_der_Maria_Sibylla_Merian__1679-78fa9e82-1600.webp'
 P=W+'Metamorphosis_insectorum_Surinamensium_-_KW_1792_A_19_-_plaa-f80a5d56-1600.webp'
 C1='Bildnis_der_Maria_Sibylla_Merian,_1679.jpg'; C2='Metamorphosis_insectorum_Surinamensium_-_KW_1792_A_19_-_plaat18.jpg'
-H={'slug':'maria-sibylla-merian','img':R,'ldname':'Maria Sibylla Merian','wiki':'https://en.wikipedia.org/wiki/Maria_Sibylla_Merian','birth':'1647-04-02','death':'1717-01-13',
+H={'fem':True,'slug':'maria-sibylla-merian','img':R,'ldname':'Maria Sibylla Merian','wiki':'https://en.wikipedia.org/wiki/Maria_Sibylla_Merian','birth':'1647-04-02','death':'1717-01-13',
 'pt':dict(nomecurto='Maria Sibylla Merian',anos='1647–1717',area='Natureza e ilustração científica',
  resumo='A artista e naturalista alemã que, aos 52 anos, foi com a filha ao Suriname estudar insetos e publicou em 1705 um dos livros mais bonitos da história natural.',
  seot='Maria Sibylla Merian, a naturalista que foi ao Suriname | WAS',seod='Em 1699, Maria Sibylla Merian viajou com a filha ao Suriname para desenhar insetos vivos. Seu livro de 1705 mostrou a metamorfose e uma aranha que come pássaros.',

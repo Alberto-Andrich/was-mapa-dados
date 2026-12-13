@@ -3,7 +3,7 @@ M=W+'LewisClark_NatHistTrail__23683326455_-2f5d7924-1600.webp'
 S=W+'Sakakawea-statue-bismarck-nd-2004-145c8737-1600.webp'
 C1='LewisClark_NatHistTrail_(23683326455).jpg'
 C2='Sakakawea-statue-bismarck-nd-2004.jpg'
-H={'slug':'sacagawea','img':M,'ldname':'Sacagawea','wiki':'https://en.wikipedia.org/wiki/Sacagawea','death':'1812-12-20',
+H={'fem':True,'slug':'sacagawea','img':M,'ldname':'Sacagawea','wiki':'https://en.wikipedia.org/wiki/Sacagawea','death':'1812-12-20',
 'pt':dict(nomecurto='Sacagawea',anos='c. 1788–1812',area='Guias, intérpretes e navegadores nativos',
  resumo='A jovem shoshone que atravessou o oeste americano com a expedição de Lewis e Clark, com o filho bebê nas costas, e abriu as portas do seu povo para os viajantes.',
  seot='Sacagawea, a intérprete shoshone da expedição de Lewis e Clark | WAS',

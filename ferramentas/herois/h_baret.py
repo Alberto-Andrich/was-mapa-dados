@@ -2,7 +2,7 @@ W='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/'
 M=W+'Jeanne_Barret_Madlla_Bare-52688e6d-1600.webp'
 B=W+'Bougainvillea_spectabilis__cultivar__5Dsr_3233-933f072b-1600.webp'
 C1='Jeanne_Barret_Madlla_Bare.jpg'; C2='Bougainvillea_spectabilis_(cultivar)_5Dsr_3233.jpg'
-H={'slug':'jeanne-baret','img':M,'ldname':'Jeanne Baret','wiki':'https://en.wikipedia.org/wiki/Jeanne_Baret','birth':'1740-07-27','death':'1807-08-05',
+H={'fem':True,'slug':'jeanne-baret','img':M,'ldname':'Jeanne Baret','wiki':'https://en.wikipedia.org/wiki/Jeanne_Baret','birth':'1740-07-27','death':'1807-08-05',
 'pt':dict(nomecurto='Jeanne Baret',anos='1740–1807',area='Botânica e navegação',
  porq='Por que é uma heroína invisível para a WAS',
  resumo='A camponesa da Borgonha que embarcou disfarçada de homem como assistente do botânico Commerson e se tornou a primeira mulher conhecida a dar a volta ao mundo.',
