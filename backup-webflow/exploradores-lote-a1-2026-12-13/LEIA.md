@@ -8,11 +8,11 @@ Coleção: Grandes exploradores (6b0837c0a87db1ef502abe95). Só o espelho was-mi
 | James Weddell | james-weddell | 6b1ee2e6ba86a386071371ce | Polos |
 | Theodore Roosevelt | theodore-roosevelt | 6b1ee3ebb4379c287c356202 | Sertão e povos indígenas |
 | Aimé Bonpland | aime-bonpland | 6b1ee539c854890e51b824f3 | Ciência |
+| Hjalmar Johansen | hjalmar-johansen | 6b1ee8189558554e0a53528e | Polos (criado 18:46–18:50Z; payload final em final/) |
 
 Horários, ids de fotos e ícones: ver progresso.md. Textos enviados: pasta payload/.
 
 ## Ainda NÃO criados (payloads prontos em payload/)
-- hjalmar-johansen (Polos; ícone fileId 6b0c6be3a39f7805db18bf2a; foto 6b1ee1c5884bd409ec94ad34)
 - buzz-aldrin (Espaço e estratosfera; ícone perereca-globo; foto 6b1ee1c54c22920a9afbb2f2)
 
 ## Destinos alterados (só o campo exploradores-que-passaram-por-aqui, locale PT)
