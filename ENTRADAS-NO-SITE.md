@@ -13,6 +13,8 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 Formato: `data · coleção · nome · endereço · alimenta: …`
 
 ## 13/12/2026 (em andamento: 30 Perrengues, 20 Descobertas por Acaso, perfis de protagonistas, lote A de exploradores)
+- 13/12 · Grandes exploradores (categoria Heróis Invisíveis) · Ptolomeu · /explorers/ptolemy · alimenta: Heróis Invisíveis, linha do tempo (Geografia c. 150; tradução latina c. 1406; edição com mapas 1477), reportagem continentes
+- 13/12 · Menu (HEAD do site) · link "Heróis Invisíveis" em Gente > Grandes exploradores, 4 línguas · alimenta: navegação
 - 13/12 · Página · Heróis Invisíveis (seção) · /mundo-was/herois-invisiveis · alimenta: Heróis Invisíveis, menu Gente
 - 13/12 · Grandes exploradores (categoria Heróis Invisíveis) · Eratóstenes · /explorers/eratosthenes · alimenta: Heróis Invisíveis, linha do tempo (medida da Terra c. 240 a.C.), reportagem continentes
 - 13/12 · Página/Reportagem · A guerra silenciosa que desenhou o mapa do mundo · /mundo-was/continentes · alimenta: reportagens, linha do tempo (Waldseemüller, Mercator, Dejnev, Tordesilhas), Heróis Invisíveis
