@@ -15,7 +15,7 @@ concurrency: fotos-capas
 jobs:
   capas:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 90  # 13/12 (lote A1): era 20; com muitas capas na fila o job era cancelado antes de publicar. Desfazer: voltar a 20.
     steps:
       - uses: actions/checkout@v4
       - run: pip install pillow
