@@ -111,3 +111,18 @@ Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da
 - **Mesmo fundo vermelho no escuro:** nos meses do Neste dia (`.ndc-meses`) e nos países (`#paises .gp-chip`).
 - **Não mudou:** o texto das abas.
 - **Desfazer:** voltar o HEAD para `tema-1.1.4.js` (backup em `backup-webflow/tema-claro-2026-12-13/site-head-antes-1.1.5.html`) e publicar só o espelho.
+
+## 1.1.6 (13/12/2026, ~14h30): teste para o Alberto aprovar ou reverter
+- **Pedido:** Alberto, às 14h13.
+- **Só o tema claro muda.** O escuro fica como estava.
+- **Faixas de título** (`.pg-avex-section`, a faixa preta com o quadrado vermelho e o H1):
+  - ficam claras (#efece5), com o título escuro e o quadrado vermelho mantido;
+  - as que têm foto de fundo (`data-tcfoto`) continuam como estão.
+- **Capa do Mapa da aventura na home:** o fundo do bloco do título (`data-tccapa`) fica claro e os textos ficam escuros. O mapa não muda.
+- **Página do Mapa da aventura** (`/mundo-was/mapa-da-aventura`):
+  - saiu de FORA, então o botão sol/lua aparece também nessa página;
+  - o passo automático passa a clarear os painéis e controles: gaveta, busca, filtros, abas, cartões, botões, zoom, chave Geográfico/Cronológico e tutorial;
+  - a imagem do mapa, o globo, os marcadores e os palcos (`.visao`, `.maplibregl-map`, `canvas`, `svg`) ficam como estão;
+  - o código do mapa não tem um mapa-base claro, por isso a imagem de satélite continua.
+- **Abas com contagem:** um pouco mais de respiro à direita do número.
+- **Desfazer:** voltar o HEAD para `tema-1.1.5.js` (as 2 linhas estão em `backup-webflow/tema-claro-2026-12-13/site-head-antes-1.1.6.html`) e publicar só o espelho.

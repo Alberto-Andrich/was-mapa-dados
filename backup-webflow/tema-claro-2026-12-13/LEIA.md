@@ -62,3 +62,8 @@ Quem tiver escolhido um tema fica com a chave `wasTema` no localStorage; sem o s
 - Única mudança no HEAD: `tema-1.1.4.js` -> `tema-1.1.5.js` (e o comentário da linha 1).
 - Backup das 2 linhas anteriores: `site-head-antes-1.1.5.html`.
 - Como desfazer: recolocar essas 2 linhas no HEAD e publicar só o espelho.
+
+## 13/12/2026 ~14h35: tema 1.1.5 -> 1.1.6 (teste)
+- Única mudança no HEAD: `tema-1.1.5.js` -> `tema-1.1.6.js` (e o comentário da linha 1).
+- Backup das 2 linhas anteriores: `site-head-antes-1.1.6.html`.
+- Como desfazer: recolocar essas 2 linhas no HEAD e publicar só o espelho.
