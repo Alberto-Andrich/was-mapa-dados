@@ -67,9 +67,9 @@ Como usar:
 
 28. **Tamanho do repositório:** o repositório tem 88 MB. Desses, cerca de 64 MB são 10 cópias de backup de `linha-do-tempo-detalhes.json`. Levar essas cópias para um repositório só de backups, sem apagar nada? Com isso o repositório fica abaixo de 50 MB, e o jsDelivr volta a aceitar arquivos novos. (13/12)
 
-29. **Novo grupo de não exploradores** (cartógrafos, cientistas, patronos, religiosos, botânicos e guias nativos): qual nome? Sugestões: "Bastidores da exploração", "Os coadjuvantes", "Heróis invisíveis", "Mãos por trás dos mapas". Qual dos 30 nomes começar, e em que formato (coleção nova ou categoria dentro de Grandes exploradores)? (13/12)
+29. ~~Grupo de não exploradores~~: respondida.
 
-30. **Exploradores que faltam:** a lista está em `backup-webflow/exploradores-faltando-2026-12-13.md`, com 15 nomes de prioridade A, cerca de 35 de B e cerca de 90 de C. Começar o lote A (15 perfis)? (13/12)
+30. ~~Lote A~~: respondida.
 31. **Páginas duplas ou separadas?** Os casos são Piccard e Walsh, Catherwood e Stephens, Bougainville e Baret. (13/12)
 32. **Conquistadores:** Pizarro e Cortés entram em Grandes exploradores? (13/12)
 33. **Astronautas:** vão para "Aviação" ou para uma categoria nova, "Espaço"? (13/12)
@@ -79,6 +79,9 @@ Como usar:
 
 ## Respondidas
 
+- 13/12, 14h28 — O site passa a abrir no tema claro. O escuro continua disponível no botão.
+- 13/12, 14h28 — A nova seção se chama "Heróis Invisíveis". Cada perfil tem pesquisa em fontes fidedignas e separa o que é confirmado, o que não é confirmado e o que é especulação; a especulação importante entra, marcada como tal.
+- 13/12, 14h28 — Começar os Grandes exploradores do lote A pela ordem de citações (Weddell, Roosevelt, Bonpland, Johansen…). Auditar todas as contagens do site por causa do limite de 100 itens do CMS.
 - 13/12, 14h02 — Caribe: uma região só, "América Central e Caribe", que junta os destinos das duas no site.
 - 13/12, 12h01 — Tema claro: aprovado, com backup antes.
 - 13/12, 13h21 — Título da reportagem: "A guerra silenciosa que desenhou o mapa do mundo". Entra no menu com o selo "novo".
