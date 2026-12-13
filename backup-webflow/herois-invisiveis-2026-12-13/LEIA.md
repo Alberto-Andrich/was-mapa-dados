@@ -166,3 +166,10 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Bloco fato / dúvida / especulação: leitura do mapa (Di Piazza e Pearthree 2007; Eckstein e Schwarz 2019), ilhas não identificadas, causa da morte. Links para James Cook e Joseph Banks.
 - Texto em ferramentas/herois/h_tupaia.py; payloads em saida/tupaia-*.final.json. herois.json com "pub": true.
 - Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, pôr "pub": false para tupaia no herois.json e publicar só o espelho. Nada foi apagado.
+
+## Nain Singh e Kintup (13/12/2026)
+- Item 6b1eeed777f1448270b173c3 (/explorers/nain-singh-and-kintup), nas 4 línguas, isDraft false, com ícone de bússola. Categoria principal e países vazios. foto-principal: mapa de Henry Trotter (1877) da viagem de Nain Singh de Ladakh a Assam (domínio público), fileId 6b1eeed777f1448270b173a8.
+- Imagens do corpo pelo Worker: o mapa, "Nain-singh.jpg" (autor desconhecido) e "Kinthup.jpg" (G. Burrard, 1914), todas domínio público. Capas via commons-capas.txt (commit ea433f6).
+- Bloco fato / dúvida / especulação: distância total percorrida, destino dos troncos, data da morte de Kintup; motivo da desconfiança como especulação.
+- Texto em ferramentas/herois/h_nainsingh.py; payloads em saida/nain-singh-and-kintup-*.final.json. herois.json com "pub": true.
+- Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, pôr "pub": false para nain-singh-and-kintup no herois.json e publicar só o espelho. Nada foi apagado.

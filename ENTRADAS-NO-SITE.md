@@ -546,3 +546,5 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 2026-12-13 · Heróis Invisíveis · Jeanne Baret · /explorers/jeanne-baret (PT/EN/ES/FR) · item 6b1eee486653390a431b35a5 · espelho publicado
 
 - 13/12/2026 · Heróis Invisíveis · novo perfil: tupaia (4 línguas, mapa de Tupaia c. 1769 da British Library, desenhos das canoas e da troca com Banks; links para James Cook e Joseph Banks) · alimenta: herois.json pub true
+
+- 13/12/2026 · Heróis Invisíveis · novo perfil: nain-singh-and-kintup (4 línguas, mapa de Trotter 1877 da viagem de Nain Singh, retrato de Nain Singh e foto de Kintup em 1914; os pundits do Tibet) · item 6b1eeed777f1448270b173c3 · alimenta: herois.json pub true
