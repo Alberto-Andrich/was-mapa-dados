@@ -52,3 +52,8 @@ Quem tiver escolhido um tema fica com a chave `wasTema` no localStorage; sem o s
 ## 13/12/2026 ~14h10: tema 1.1.2 -> 1.1.3
 - Única mudança no HEAD: `tema-1.1.2.js` -> `tema-1.1.3.js` (e o comentário da linha 1). Backup das 2 linhas anteriores: site-head-antes-1.1.3.html.
 - Como desfazer: recolocar as 2 linhas de site-head-antes-1.1.3.html e publicar só o espelho.
+
+## 13/12/2026 ~14h10: tema 1.1.3 -> 1.1.4
+- O que mudou: a janela "Ajude a melhorar" foi redesenhada, nos dois temas, e o botão sol/lua passou para a esquerda da barra.
+- HEAD do site: só as 2 primeiras linhas mudaram (`tema-1.1.3.js` virou `tema-1.1.4.js`, e o comentário junto). Backup das 2 linhas de antes: `site-head-antes-1.1.4.html`.
+- Como desfazer: recolocar no HEAD as 2 linhas de `site-head-antes-1.1.4.html` e publicar só o espelho.
