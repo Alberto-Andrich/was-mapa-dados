@@ -64,3 +64,13 @@ Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da
 - Site todo: texto de botões (button, [role=button], tabs, .dw-btn etc., .wn-ic, .dw-nav-a, .gp-chip) não é selecionável (user-select:none). Links dentro de texto continuam selecionáveis.
 - Head do site carrega tema-1.0.2.js via jsDelivr fixado no commit 9b684878.
 - Como desfazer: no custom code do HEAD do site, trocar as 2 primeiras linhas pelas 2 primeiras de backup-webflow/tema-claro-2026-12-13/site-head-antes-1.0.2.html (volta para a 1.0.1) e republicar só o espelho.
+
+## 1.1.0 (13/12/2026 ~13h20, fase 2, pedido do Alberto às 12h39 e 12h50)
+- Tema claro no site todo, menos /mundo-was/mapa-da-aventura (sem botão) e /sobre-a-was/linha-do-tempo (fica escura; o botão guarda a escolha e mostra o aviso "chega em breve").
+- Mantém todo o CSS da 1.0.2. Novo "passo automático": lê as cores originais de cada elemento e marca com `data-tc` (fundo: bg/alt/card/inh/in), `data-tct` (texto: tx/sc/mu/v), `data-tcb` (borda), `data-tcf`/`data-tcs` (ícone), `tc-btn`/`tc-btnr` (botões). O CSS só vale com `html[data-tema=claro][data-tema-pag]`; no escuro nada muda.
+- Não mexe em: cabeçalho, rodapé, menu, faixa de título (.pg-avex-section), mapa da capa (.wascapa), linha do tempo da capa (#linha-do-tempo), mapas (.wasmapa, [data-mm], .dw-fig-map, .ds-fig-map), iframes, vídeos, fotos, véus e textos sobre fotos (camada absoluta com foto, fundo url(), ::before/::after com foto).
+- Botões no claro (contorno, chips, abas, anterior/próximo, CTAs): base legível; hover/foco vermelho #a3180f com texto e ícones brancos; selecionado (aria-selected/pressed/current, .on, .active…) vermelho.
+- Conteúdo que chega depois (listas carregadas por script, janelas, abas) é marcado por MutationObserver e por nova varredura 350 ms após cada clique; trabalho em lotes de 12 ms (MessageChannel).
+- Head do site carrega tema-1.1.0.js pelo Worker (o jsDelivr passou a recusar o repositório: "Package size exceeded 50 MB").
+- `v1/tema/_auto-claro-dev.js` é só rascunho de teste; não é usado no site.
+- Como desfazer: no custom code do HEAD do site, trocar as 2 primeiras linhas pelas 2 primeiras de backup-webflow/tema-claro-2026-12-13/site-head-antes-1.1.0.html (volta para a 1.0.2) e republicar só o espelho.
