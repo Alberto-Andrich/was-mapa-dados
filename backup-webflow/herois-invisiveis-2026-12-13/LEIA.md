@@ -98,3 +98,8 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Texto: ferramentas/herois/h_harrison.py; saída em ferramentas/herois/saida/john-harrison-*.json. herois.json com "pub": true.
 - Link para James Cook no texto e num botão (não há campo de relacionados na coleção).
 - Como desfazer: marcar o item como rascunho nas 4 línguas, voltar "pub": false no herois.json e publicar só o espelho. Nada foi apagado.
+
+## Pedro Nunes (13/12)
+- Item 6b1eebe31f29302286e710b0, slug pedro-nunes, nas 4 línguas (isDraft false). Ícone: bússola. Foto principal: estátua do Padrão dos Descobrimentos, de Alvesgaspar, CC BY-SA 3.0 (fileId 6b1eebe31f29302286e710ab). No corpo, também a página de rosto do De arte atque ratione navigandi (1573, domínio público).
+- Texto: ferramentas/herois/h_pedronunes.py; payloads em saida/pedro-nunes-*.final.json. herois.json com "pub": true.
+- Como desfazer: marcar o item como rascunho nas 4 línguas, voltar "pub": false em v1/herois/herois.json e publicar só o espelho.
