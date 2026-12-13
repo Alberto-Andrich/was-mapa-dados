@@ -538,4 +538,11 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 13/12/2026 19:12 (espelho): Semion Dejnev com retrato artístico (envelope soviético de 1973, "não há retrato autêntico") nos 4 idiomas; home: "Quase 300 rotas" virou "300 rotas" (script was300rotas). Tema 1.1.16 (cards-1.0.1) pronto no Worker, ainda NÃO no HEAD. Ver backup-webflow/dejnev-foto-2026-12-13/LEIA.md
 
 - 13/12/2026 · Heróis Invisíveis · novo perfil: maria-sibylla-merian (4 línguas, foto 1679, prancha 18) · alimenta: herois.json pub true
+<<<<<<< Updated upstream
 - 13/12/2026 · Heróis Invisíveis · novo perfil: sacagawea (4 línguas, paisagem da trilha Lewis & Clark + estátua de 1910 como representação posterior) · alimenta: herois.json pub true
+=======
+
+- 13/12/2026 · Heróis Invisíveis · novo perfil: bungaree (4 línguas, retrato de Augustus Earle c. 1826, carta de Flinders 1814) · alimenta: herois.json pub true
+>>>>>>> Stashed changes
+
+- 13/12/2026 · Heróis Invisíveis · novo perfil: susi-and-chuma (4 línguas, foto de 1874 em Newstead Abbey, gravura da árvore de Chitambo; links para David Livingstone e o Perrengue livingstone-lion) · alimenta: herois.json pub true

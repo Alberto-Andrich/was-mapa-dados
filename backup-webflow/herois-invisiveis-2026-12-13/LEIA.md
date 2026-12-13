@@ -138,8 +138,20 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Imagens do corpo pelo Worker: o retrato e a prancha 18 da Metamorphosis insectorum Surinamensium (exemplar da KB). Capas geradas via commons-capas.txt.
 - Texto em ferramentas/herois/h_merian.py; payloads em saida/maria-sibylla-merian-*.final.json. herois.json com "pub": true.
 - Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, pôr "pub": false no herois.json e publicar só o espelho. Nada foi apagado.
+<<<<<<< Updated upstream
 ## Sacagawea (13/12/2026)
 - Item 6b1eee6af4971897ea729fa6 (/explorers/sacagawea), nas 4 línguas, isDraft false, com ícone de bússola, formas no feminino e foto-principal: paisagem da Lewis and Clark National Historic Trail em Idaho (BLM, domínio público), fileId 6b1eee69f4971897ea729f8a. Não há retrato autêntico; no corpo, a estátua de Leonard Crunelle (1910) aparece rotulada como representação posterior.
 - Bloco fato / dúvida / especulação: grafia do nome, mito da "guia", morte em 1812 x tese de 1884 em Wind River. Links para Lewis e Clark e para a expedição.
 - Texto em ferramentas/herois/h_sacagawea.py; payloads em saida/sacagawea-*.final.json. herois.json com "pub": true.
+=======
+## Bungaree (13/12/2026)
+- Item 6b1eee539558554e0a5588e3 (/explorers/bungaree), nas 4 línguas, isDraft false, com ícone de bússola e foto-principal: o retrato por Augustus Earle, c. 1826 (domínio público), fileId 6b1eee539558554e0a5588cd.
+- Imagens do corpo pelo Worker: o retrato e a carta geral da Terra Australis de Matthew Flinders (1814). Capas geradas via commons-capas.txt. Flinders não tem perfil na WAS, então não há link.
+- Texto em ferramentas/herois/h_bungaree.py; payloads em saida/bungaree-*.final.json. herois.json com "pub": true.
+>>>>>>> Stashed changes
+- Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, pôr "pub": false no herois.json e publicar só o espelho. Nada foi apagado.
+## Susi e Chuma (13/12/2026)
+- Item 6b1eee7777f1448270b15515 (/explorers/susi-and-chuma), nas 4 línguas, isDraft false, com ícone de bússola. Categoria principal e países vazios.
+- Imagens do corpo pelo Worker: foto de Susi e Chuma em Newstead Abbey, 1874 (Wellcome V0018859, domínio público) e a gravura da árvore de Chitambo (Wellcome V0018860). Capas geradas via commons-capas.txt; foto-principal entra quando a capa existir.
+- Texto em ferramentas/herois/h_susichuma.py; payloads em saida/susi-and-chuma-*.final.json. herois.json com "pub": true.
 - Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, pôr "pub": false no herois.json e publicar só o espelho. Nada foi apagado.
