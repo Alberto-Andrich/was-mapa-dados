@@ -9,7 +9,7 @@ São os protagonistas dos novos Perrengues e Descobertas que ainda não tinham p
 | Sacadura Cabral | sacadura-cabral | não criado | fieldData pronto nas 4 línguas |
 | Xuanzang | xuanzang | não criado | Pronto, mas a capa `Xuanzang_w` não saiu no Action. Alternativa que já está no Worker: `Portrait_of_Xuanzang__Genj___with_Attendant_MET_DP-15580-007-29794ffc` |
 | Mungo Park | mungo-park | não criado | fieldData pronto nas 4 línguas |
-| Alexandra David-Néel | alexandra-david-neel | não criado | fieldData pronto nas 4 línguas (FEM = True) |
+| Alexandra David-Néel | alexandra-david-neel | 6b1ee75710761f8d126bb857 | criado nas 4 línguas, isDraft false, foto (fileId 6b1ee75710761f8d126bb833) e ícone travessia; espelho publicado em 13/12 |
 
 ## Para criar os que faltam
 1. Rode `python3 montar.py <modulo>`.
@@ -23,3 +23,7 @@ São os protagonistas dos novos Perrengues e Descobertas que ainda não tinham p
 
 ## Como desfazer
 Marque o item 6b1ee6060c40ff8c33c537a9 como isDraft true nas 4 línguas e publique só o espelho. Não apague nada.
+
+
+### Alexandra David-Néel (13/12, ~15h45)
+Como desfazer: marcar o item 6b1ee75710761f8d126bb857 como isDraft true nas 4 línguas e publicar só o espelho. Nada foi apagado.
