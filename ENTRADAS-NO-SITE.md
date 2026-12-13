@@ -477,3 +477,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 05/12 · Grandes exploradores · James Bruce · /explorers/james-bruce · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
 - 05/12 · Destinos · Utqiagvik · /destinations/utqiagvik · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
 - 05/12 · (CMS, id 6b13f1a9…) · Flávio Leão · /aventureiros-e-exploradores/flavio-leao (conferir coleção) · alimenta: autores/WAS
+- 2026-12-13 · Grandes exploradores · Alexandra David-Néel · /explorers/alexandra-david-neel · alimenta: linha do tempo (Lhasa, fev. 1924), neste dia (24/10 nasc., 8/9 morte), perrengue David-Néel em Lhasa
