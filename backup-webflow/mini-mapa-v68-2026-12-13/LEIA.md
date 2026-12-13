@@ -30,3 +30,11 @@ O código anterior do rodapé de cada uma está em `footers-antes.json`.
 ## Como desfazer
 1. Para cada página, cole de volta no rodapé o conteúdo dela em `footers-antes.json`.
 2. Publique só o espelho.
+
+## Publicação
+- 13/12, 15h45: publicado só no espelho, tarefa 04b3b355. Domínio oficial não publicado.
+- Conferido no espelho:
+  - Bwindi em PT, a 1440, 1024 e 390 px
+  - Tikal em ES, a 1440 px, no tema claro
+  - Joias vivas da Costa Rica, que estava na v55, no tema escuro
+  - Rotas e caminhos, que tem painel próprio ao lado do mapa
