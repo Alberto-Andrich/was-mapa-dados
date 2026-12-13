@@ -30,3 +30,7 @@ Quem tiver escolhido um tema fica com a chave `wasTema` no localStorage; sem o s
 - Publicado só no espelho.
 - Como desfazer: trocar as 2 primeiras linhas do head pelas 2 primeiras de `site-head-antes-1.0.1.html` e publicar no espelho.
 - Observação: /destinations, /explorers, /historic-expeditions, /aventureiros-e-exploradores, /sobre-a-was e /mundo-was não têm página índice (dão 404); as listagens reais são /guias-de-destino (já no tema claro) e as páginas /mundo-was/... de exploradores.
+
+## 13/12/2026 ~12h45: tema 1.0.1 -> 1.0.2
+- Backup do HEAD antes da troca: site-head-antes-1.0.2.html (2 primeiras linhas = estado com a 1.0.1; resto igual).
+- Como desfazer: recolocar essas 2 linhas no topo do HEAD do site e publicar só o espelho.
