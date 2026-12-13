@@ -570,3 +570,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 13/12 20h12: "Ajude a melhorar" 1.0.3 (texto em 3 linhas, sem orelhas no tema claro), em todo o espelho.
 - 13/12 20h18: trocar de idioma mantém a posição da página (wasrolagemmelhorar 1.0.4), em todo o espelho.
 - 13/12 20h30: mini mapas em tela cheia na altura toda e com a ficha mais larga (ajustes-1.0.0, wasrolagemmelhorar 1.0.5), em todo o espelho.
+- 13/12 20h45: Neste dia, lote de fevereiro: +26 fatos (818 → 844), todos os dias de fevereiro com 3 ou mais; dados pelo Worker, sem mexer no Webflow.
