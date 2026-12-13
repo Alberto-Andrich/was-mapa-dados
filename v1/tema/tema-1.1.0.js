@@ -37,7 +37,11 @@ function lum(r){return (0.2126*r[0]+0.7152*r[1]+0.0722*r[2])/255}
 function sat(r){var mx=Math.max(r[0],r[1],r[2]),mn=Math.min(r[0],r[1],r[2]);return mx-mn}
 function excl(e){return !!(e.closest&&e.closest(EXC))}
 function info(e){var i=MID.get(e);if(i)return i;var cs=getComputedStyle(e),c=rgba(cs.backgroundColor)||[0,0,0,0],bi=cs.backgroundImage||'';
- i={L:lum(c),a:c[3],cor:sat(c)>70,url:bi.indexOf('url(')>=0,grad:bi.indexOf('gradient')>=0,pos:cs.position,c:c};MID.set(e,i);return i}
+ i={L:lum(c),a:c[3],cor:sat(c)>70,url:bi.indexOf('url(')>=0,grad:bi.indexOf('gradient')>=0,pos:cs.position,c:c};
+ if(i.grad&&!i.url){var gs=bi.match(/rgba?\([^)]*\)/g)||[],sm=0,nn=0;gs.forEach(function(g){var q=rgba(g);if(q&&q[3]>0.3){sm+=lum(q);nn++}});i.gL=nn?sm/nn:1}
+ /* foto colocada num ::before/::after (nao aparece no DOM) */
+ if(!i.url&&e.nodeType===1&&e.tagName!=='HTML'&&e.tagName!=='BODY'&&e.offsetWidth>200){try{var b1=getComputedStyle(e,'::before').backgroundImage,b2=getComputedStyle(e,'::after').backgroundImage;if((b1&&b1.indexOf('url(')>=0)||(b2&&b2.indexOf('url(')>=0))i.url=true}catch(x){}}
+ MID.set(e,i);return i}
 function opaco(i){return i.a>=0.85||i.url}
 /* fundo efetivo (ancestral mais proximo com cor opaca ou imagem) */
 function fundo(e){for(var p=e;p&&p.nodeType===1;p=p.parentElement){var i=info(p);if(opaco(i))return p}return null}
@@ -50,7 +54,7 @@ function lerImgs(){IMGS=[];[].forEach.call(D.querySelectorAll('img,picture,video
 function sobreImg(e,r,dentroDe){var A=r.width*r.height;if(!A)return false;if(!IMGS)lerImgs();for(var k=0;k<IMGS.length;k++){var im=IMGS[k];if(im[0]===e||e.contains(im[0])||im[0].contains(e))continue;if(dentroDe&&!dentroDe.contains(im[0]))continue;if(corrRect(r,im[1])>=A*0.4)return true}
  /* fundos com url() vindos de CSS (nao inline): procura nos ancestrais posicionados */
  return false}
-var fila=[],rodando=false,MC=null;
+var fila=[],rodando=false,MC=null,ERR=0;
 /* proximo lote sem esperar o relogio (setTimeout fica lento em aba de fundo) */
 function depois(f){if(window.MessageChannel){if(!MC){MC=new MessageChannel();MC.port1.onmessage=function(){var g=MC.f;MC.f=null;g&&g()}}MC.f=f;MC.port2.postMessage(0)}else setTimeout(f,0)}
 function processar(raiz){
@@ -58,7 +62,7 @@ function processar(raiz){
  if(!raiz.hasAttribute('data-tcok'))fila.push(raiz);
  [].push.apply(fila,[].slice.call(raiz.querySelectorAll('*:not([data-tcok])')));
  if(!rodando){rodando=true;IMGS=null;VW=Math.max(D.documentElement.clientWidth,320);lote()}}
-function lote(){var t0=Date.now();while(fila.length&&Date.now()-t0<12){um(fila.shift())}
+function lote(){var t0=Date.now();while(fila.length&&Date.now()-t0<12){try{um(fila.shift())}catch(x){ERR++;if(ERR<4&&window.console)console.warn('WAS tema',x)}}
  if(fila.length)depois(lote);else{rodando=false;IMGS=null}}
 function um(e){
   if(!e||e.nodeType!==1||e.hasAttribute('data-tcok')||!e.isConnected)return;
@@ -69,7 +73,7 @@ function um(e){
   e.setAttribute('data-tcok','1');
   var cs=getComputedStyle(e),i=info(e);
   /* 1. fundo */
-  if(!i.url&&i.a>0.3&&!i.cor&&i.L<0.25&&t!=='HTML'){
+  if(!i.url&&!i.cor&&t!=='HTML'&&((i.a>0.3&&i.L<0.25)||(i.grad&&i.gL<0.3))){
    var abs=(i.pos==='absolute'||i.pos==='fixed');
    if((abs||i.a<0.95||i.grad)&&(sobreUrl(e.parentElement)||sobreImg(e,r,null))){/* veu sobre foto: fica escuro */}
    else{
