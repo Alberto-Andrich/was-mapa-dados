@@ -237,7 +237,8 @@ P+' .wl-shb button'+ESC+':hover,'+P+' .wl-shb button'+ESC+':focus-visible{backgr
 /* 1.0.2: frase "Gostou? Compartilhe com quem ama aventura." mais escura no claro */
 P+' .wl-shb p'+ESC+'{color:var(--tc-sc)!important}',
 /* 1.0.2: caixa "Ajude a melhorar este conteudo" clara, acompanhando a pagina */
-P+' .wm-melhorar .in{background-color:var(--tc-card)!important;border-color:var(--tc-ln)!important;border-left-color:var(--tc-v)!important}',
+/* 1.1.1 (Alberto 13h20): no claro, a caixa tem o mesmo contorno fino nos 4 lados (sem a faixa vermelha a esquerda) */
+P+' .wm-melhorar .in{background-color:var(--tc-card)!important;border:1px solid var(--tc-ln)!important}',
 P+' .wm-melhorar h2{color:var(--tc-tx)!important}',
 P+' .wm-melhorar p{color:var(--tc-sc)!important}',
 P+' .wm-melhorar button{color:var(--tc-tx)!important;border-color:var(--tc-v)!important}',
