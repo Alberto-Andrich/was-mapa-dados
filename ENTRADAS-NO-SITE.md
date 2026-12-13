@@ -529,3 +529,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 2026-12-13 · Grandes exploradores (Heróis Invisíveis) · Abraão Zacuto · /explorers/abraham-zacuto (item 6b1eeb2ff5ae49fdc4e2e96c) · alimenta: linha do tempo (Almanach Perpetuum, Leiria 1496); neste dia (25/2/1496); ligação com Vasco da Gama
 - 2026-12-13 · Grandes exploradores (Heróis Invisíveis) · Pedro Nunes · /explorers/pedro-nunes · alimenta: linha do tempo (1537 Tratado da Sphera; 1547 cosmógrafo-mor), neste dia (11/08/1578)
 - 13/12/2026 · Grandes exploradores · Paul Pelliot · /explorers/paul-pelliot · alimenta: linha do tempo (Dunhuang 25/2/1908, Pequim 1900), Neste dia (28/5, 26/10, 25/2), globo
+- 2026-12-13 · Grandes exploradores / Heróis Invisíveis · Inō Tadataka · /explorers/ino-tadataka · alimenta: linha do tempo (1800 primeira medição; 1821 mapa completo), neste dia (11/2 nascimento; 17/5 morte), lugares (Japão)

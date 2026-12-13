@@ -105,3 +105,13 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Como desfazer: marcar o item como rascunho nas 4 línguas, voltar "pub": false em v1/herois/herois.json e publicar só o espelho.
 
 - 13/12 · Heróis Invisíveis · Matthew Henson: já tinha perfil em Grandes exploradores (/explorers/matthew-henson). Só foi marcado "pub": true em v1/herois/herois.json, sem perfil duplicado. Como desfazer: voltar "pub" para false.
+## 13/12, 16h06: perfil de Inō Tadataka
+- O perfil foi publicado nas 4 línguas: item `6b1eec0bfd1d30f753d2804d`, em /explorers/ino-tadataka. O texto está em `ferramentas/herois/h_ino.py`.
+- As capas ficaram prontas pelo workflow "Fotos capas (agora)":
+  - Folha de Kyushu do Museu Nacional de Tóquio (Daderot, domínio público), que virou a `foto-principal` com o fileId `6b1eec0bfd1d30f753d28043`.
+  - Retrato de Aoki Katsujirō (domínio público).
+- `v1/herois/herois.json`: o Inō passou a "pub": true.
+- **Como desfazer:**
+  1. Marcar o item como rascunho (isDraft true) nas 4 línguas.
+  2. Voltar "pub": false no `herois.json`.
+  3. Publicar só o espelho.
