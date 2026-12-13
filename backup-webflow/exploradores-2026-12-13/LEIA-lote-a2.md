@@ -79,3 +79,12 @@ Marcar o item 6b1edcf1b58a957e8590a119 como rascunho nas 4 línguas e publicar o
   - isDraft true nos dois itens, nas 4 línguas;
   - no torres-strait, voltar a lista anterior acima;
   - publicar só o espelho.
+
+## Jacques Piccard (13/12, 15h50–15h55)
+- Item `6b1ee8fa6653390a4318c939`, nas 4 línguas e publicado. Foto `6b1ee8f96653390a4318c8e6`; ícone de bússola `6b1edd8d60a1d8f8ab319069`.
+- Auguste Piccard (`6b0855f29168ea87208b8885`), só em PT: no corpo, "Jacques Piccard" e "Don Walsh" viraram links, e entrou o botão "Conheça Jacques Piccard, o filho". Os mesmos links em EN, ES e FR ficam pendentes.
+- Espelho publicado (3aa72cb8). Os links de Don Walsh para Jacques Piccard agora funcionam.
+- Como desfazer:
+  - Jacques: marcar o item como rascunho (isDraft true) nas 4 línguas.
+  - Auguste PT: tirar os dois `<a>` do parágrafo "Uma família de exploradores" e o botão "Conheça Jacques Piccard, o filho".
+  - Depois, publicar só o espelho.
