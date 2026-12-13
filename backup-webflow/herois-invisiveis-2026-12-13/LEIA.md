@@ -54,3 +54,9 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 ## Al-Idrisi (13/12)
 - Item 6b1ee8d377f1448270af7672, publicado nas 4 línguas, em /explorers/al-idrisi. Foto: Tabula Rogeriana (fileId 6b1ee8d377f1448270af7662). Ícone: bússola. Texto em ferramentas/herois/h_alidrisi.py; payloads em saida/al-idrisi-*.final.json. herois.json com "pub": true.
 - Como desfazer: marcar o item como rascunho nas 4 línguas, voltar "pub" para false em v1/herois/herois.json e publicar só o espelho.
+
+## Martin Waldseemüller (13/12)
+- Item 6b1ee8fcdcd4bf0df8cbebf2, slug martin-waldseemuller, criado nas 4 línguas (isDraft false), com o ícone de bússola e a foto-principal (o mapa de 1507, fileId 6b1ee8fbdcd4bf0df8cbebed).
+- Texto: ferramentas/herois/h_waldseemuller.py; saída em ferramentas/herois/saida/martin-waldseemuller-*.json.
+- herois.json: "pub": true.
+- Como desfazer: marcar o item como rascunho nas 4 línguas, voltar "pub": false no herois.json e publicar só o espelho. Nada foi apagado.
