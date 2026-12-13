@@ -511,3 +511,5 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 2026-12-13 · Grandes exploradores · Alexandra David-Néel · /explorers/alexandra-david-neel · alimenta: linha do tempo (Lhasa, fev. 1924), neste dia (24/10 nasc., 8/9 morte), perrengue David-Néel em Lhasa
 
 - 2026-12-13 | Grandes exploradores | Sacadura Cabral | /explorers/sacadura-cabral | alimenta: linha do tempo (travessia 1922, desaparecimento 1924), neste dia (30/3, 17/6, 15/11), rotas (Lisboa–Rio 1922)
+- 13/12/2026 · Heróis Invisíveis (coleção Grandes exploradores) · Pei Xiu · /explorers/pei-xiu (4 línguas) · alimenta: linha do tempo (271, regras da cartografia), Neste dia (não, só ano)
+- 13/12/2026 · Grandes exploradores · Sacadura Cabral · foto corrigida: legenda e alt passam a dizer "busto de bronze no Museu de Marinha" (PT; EN/ES/FR só no alt da foto principal)
