@@ -173,3 +173,15 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Bloco fato / dúvida / especulação: distância total percorrida, destino dos troncos, data da morte de Kintup; motivo da desconfiança como especulação.
 - Texto em ferramentas/herois/h_nainsingh.py; payloads em saida/nain-singh-and-kintup-*.final.json. herois.json com "pub": true.
 - Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, pôr "pub": false para nain-singh-and-kintup no herois.json e publicar só o espelho. Nada foi apagado.
+
+## Ahmad ibn Majid (13/12/2026)
+- Item novo 6b1eeedf0711d256a74ef7fb em Grandes exploradores (PT/EN/ES/FR), slug ahmad-ibn-majid; foto-principal fileId 6b1eeede0711d256a74ef7bd. Nada antigo foi alterado.
+- herois.json: "pub" de ahmad-ibn-majid passou de false para true.
+- Como desfazer: pôr isDraft true no item nas 4 línguas (não apagar), voltar "pub": false em v1/herois/herois.json e publicar só o espelho.
+
+## Francis Beaufort (13/12/2026)
+- Item 6b1eeea947bd4f764c17d645 na coleção Grandes exploradores, criado em PT/EN/ES/FR (isDraft false), ícone bússola, categorias "Heróis Invisíveis" localizada, países vazios. Gerador: ferramentas/herois/h_beaufort.py.
+- Publicado só no espelho (was-mirror.webflow.io/explorers/francis-beaufort). Site oficial não tocado.
+- v1/herois/herois.json: francis-beaufort "pub": true.
+- Pendente: foto-principal vazia até a Action "Fotos capas" gerar v1/leves-h/Sir_Francis_Beaufort_by_Stephen_Pearce-49ee63b5-1600.webp (já está em commons-capas.txt); depois subir no PT e reutilizar o fileId em EN/ES/FR.
+- Como desfazer: isDraft true nas 4 línguas do item 6b1eeea947bd4f764c17d645 (não apagar), "pub": false em herois.json, publicar o espelho.
