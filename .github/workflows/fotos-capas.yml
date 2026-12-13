@@ -1,0 +1,30 @@
+# 13/12: só as fotos de capa (1600 px, v1/leves-h) da lista commons-capas.txt, rápido,
+# sem esperar a fila longa do "Fotos leves". Só cria as que faltam.
+# Como desfazer: apagar este arquivo (o "Fotos leves" continua gerando as capas).
+name: Fotos capas
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ferramentas/fotos-leves/commons-capas.txt'
+      - '.github/workflows/fotos-capas.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: fotos-capas
+jobs:
+  capas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - run: LARGURAS=1600 python3 -u ferramentas/fotos-leves/commons.py ferramentas/fotos-leves/commons-capas.txt v1/leves-h || true
+      - name: Publicar se mudou
+        run: |
+          git config user.name "WAS fotos capas"
+          git config user.email "actions@users.noreply.github.com"
+          git add v1/leves-h
+          if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
+          git commit -m "Fotos capas: $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep 5; done; exit 1
