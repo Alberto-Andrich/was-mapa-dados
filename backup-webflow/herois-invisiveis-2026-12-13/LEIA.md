@@ -115,3 +115,8 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
   1. Marcar o item como rascunho (isDraft true) nas 4 línguas.
   2. Voltar "pub": false no `herois.json`.
   3. Publicar só o espelho.
+
+## Colin Archer (13/12/2026)
+- Item 6b1eecba31b70066b73876c5, slug colin-archer, criado nas 4 línguas (isDraft false), com ícone da bússola e foto-principal (desenhos do Fram, fileId 6b1eecb931b70066b73876b4, domínio público). Retrato no corpo: Nasjonalbiblioteket, CC BY 2.0.
+- Texto: ferramentas/herois/h_colinarcher.py; payloads em saida/colin-archer-*.final.json. Links no texto para Nansen, Johansen e Amundsen. herois.json com "pub": true.
+- Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, voltar "pub": false no herois.json e publicar só o espelho. Nada foi apagado.
