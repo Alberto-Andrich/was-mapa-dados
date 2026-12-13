@@ -80,6 +80,8 @@ Como usar:
 
 37. **20 Descobertas por Acaso novas** (lista em `backup-webflow/descobertas-novas-2026-12-13.md`): criar todas? Quais ficam de fora? As marcadas "L" entram com o aviso de que são lenda. (13/12)
 
+38. **30 Perrengues novos** (lista em `backup-webflow/perrengues-novos-2026-12-13.md`, com 10 reservas): criar todos? Quais ficam de fora? (13/12)
+
 ### Projetos futuros
 27. **Modelos 3D interativos,** como o do HMS Erebus: quando começar, e em quais páginas? (12/12)
 
