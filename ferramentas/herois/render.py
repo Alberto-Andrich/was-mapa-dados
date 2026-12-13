@@ -54,7 +54,7 @@ def field(h,lg):
     d=h[lg]
     return {'name':d['nomecurto'],'slug':h['slug'],'resumo':d['resumo'],'titulo-seo':d['seot'],'descricao-seo':d['seod'],
             'categorias':L[lg]['k'],'corpo':render(h,lg),'ordem':d.get('ordem',''),'kicker-do-card':L[lg]['k']+' · '+d['anos'],
-            'publicado-em':'1900-01-01T00:00','atualizado-em':'2026-12-13T12:00:00.000Z','paises':'','pais-principal':''}
+            'publicado-em':'2026-12-13T15:00','atualizado-em':'2026-12-13T12:00:00.000Z','paises':'','pais-principal':''}
 if __name__=='__main__':
     import sys
     os.makedirs('saida',exist_ok=True)
