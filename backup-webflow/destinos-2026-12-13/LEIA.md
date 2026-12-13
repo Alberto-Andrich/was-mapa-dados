@@ -345,3 +345,11 @@ Capas: `commons-capas.txt` → Action → `v1/leves-h/<chave>-1600.webp` → URL
 - Exploradores: nenhum ligado. A "descoberta" por Colombo em 13/12/1502 é lenda, e o texto diz isso; não há base para ligar o perfil dele.
 - Preços (Gros Piton ~US$ 50 com guia, Tet Paul ~US$ 10, Sulphur Springs US$ 10–15, pulseira da reserva ~US$ 5) vêm de guias e imprensa, não de tabela oficial.
 - Como desfazer: marcar o item como rascunho (isDraft true) ou despublicar nas 4 línguas; não apagar.
+
+## 13/12 14h33–14h40 — Trinidad e Tobago: Pitch Lake e Caroni (fork próprio)
+- Item `6b1ed6cf89128d65b5f2645c`, slug `pitch-lake-caroni`, continente América Central e Caribe, 4 línguas, isDraft false.
+- Capa: Caroni_Swamp_Trinidad.jpg (Bas Leenders, CC BY-SA 2.0), Webflow fileId `6b1ed6ce89128d65b5f2642a`.
+- Texto: ferramentas/destinos/caribe/pitch_caroni.py; payloads em caribe-lote2/pitch-lake-caroni-{pt,en,es,fr}.json.
+- Explorador ligado: Colombo (`6b0856235f93b80c34cee04c`). Raleigh não tem perfil (só citado no texto).
+- Colombo `lugares-por-onde-passou`: lista anterior em caribe-lote2/colombo-lugares-antes-pitch.json; acrescentado `6b1ed6cf89128d65b5f2645c` nas 4 línguas.
+- Como desfazer: marcar o item como rascunho (isDraft true) ou despublicar, sem apagar; em Colombo, voltar a lista do backup nas 4 línguas.
