@@ -27,3 +27,34 @@ O que foi pedido: juntar o Caribe à América Central nos destinos.
 ## Como desfazer
 
 Nada foi alterado.
+
+## Atualização das 14h25: mudanças feitas
+
+1. **Faixa Destinos da home**
+   - O que é: a faixa "Destinos" (id `destinos-home`, script `was-destinos-atlas-js` no rodapé da home, página 64deae254b5dc28b31804160).
+   - Mudanças:
+     - Título "Destinos" → "Destinos de Aventura" / "Adventure Destinations" / "Destinos de Aventura" / "Destinations d’aventure".
+     - Aba "América Central" → "América Central e Caribe" / "Central America & the Caribbean" / "Centroamérica y el Caribe" / "Amérique centrale et Caraïbes".
+     - Continentes em EN e ES agora traduzidos (antes saíam em PT).
+     - O script junta várias Collection Lists `.dst-list` sem repetir slug, para passar de 100 itens.
+   - Backup: `home-footer-antes.html`. Versão nova: `home-footer-novo.html`.
+2. **Template dos destinos (página 6b0837c91c01a8c7356ac753)**
+   - Script `was-regiao-caribe-js` no rodapé.
+   - Troca o fim do kicker "· América Central" pelo nome novo, nas 4 línguas. O corpo no CMS não foi regravado.
+   - Backup: `template-destinos-footer-antes.html`.
+3. **Publicação:** só no espelho (tarefa a85ed34d).
+
+## Limite de 100
+
+- A Collection List da faixa mostra no máximo 100 itens, que é o limite do Webflow. O CMS tem 141.
+- A correção que se atualiza sozinha precisa ser feita no Designer:
+  1. Em `destinos-home`, duplicar a Collection List `dst-list`.
+  2. Em Settings, marcar "Start at item 101" (limite 100).
+  3. Para passar de 200, fazer uma terceira lista a partir do 201.
+- O script já junta essas listas e conta todas.
+
+## Como desfazer
+
+1. Colar `home-footer-antes.html` no rodapé da home.
+2. Colar `template-destinos-footer-antes.html` no rodapé do template Destinos.
+3. Publicar só o espelho.
