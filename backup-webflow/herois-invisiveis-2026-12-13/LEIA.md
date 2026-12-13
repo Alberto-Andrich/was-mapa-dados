@@ -84,3 +84,10 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Botão para o perfil de Santos-Dumont. O perfil de Santos-Dumont não foi alterado.
 - Texto em ferramentas/herois/h_gusmao.py; payloads em saida/bartolomeu-de-gusmao-*.final.json. herois.json com "pub": true.
 - Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, voltar "pub" para false no herois.json e publicar só o espelho.
+
+## Abraão Zacuto (13/12, 16h05)
+- Item 6b1eeb2ff5ae49fdc4e2e96c nas 4 línguas, com isDraft false. Gerador: ferramentas/herois/h_zacuto.py. Payloads: saida/abraham-zacuto-*.final.json.
+- Foto principal (fileId 6b1eeb2ef5ae49fdc4e2e94d): retrato imaginado de Eulogia Merle (MUNCYT), CC BY-SA 4.0. No corpo também aparece a página do Almanach Perpetuum, que é de domínio público.
+- Ícone: bússola, nas 4 línguas. Em v1/herois/herois.json, o item ficou com "pub": true.
+- Os links para Vasco da Gama estão no texto e nos botões. O campo de relação no perfil de Gama não foi alterado.
+- Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, voltar "pub" para false no herois.json e publicar só o espelho. Nada foi apagado.
