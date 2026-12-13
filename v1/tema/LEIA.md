@@ -56,3 +56,11 @@ Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da
 - Claro: botão "Compartilhar este guia" (.wl-shb button) com texto #1a1d21, borda #c9c4b8, hover vermelho; barra do topo (.menu-topbar) preta e sólida.
 - 1.0.0 não foi alterado.
 - Como desfazer: no Head code do site trocar `tema-1.0.1.js` de volta para `tema-1.0.0.js` e publicar no espelho.
+
+## 1.0.2 (13/12/2026, ~12h45, pedido do Alberto às 12h39)
+- No claro: frase "Gostou? Compartilhe com quem ama aventura." mais escura (#4a5361); caixa "Ajude a melhorar este conteúdo" clara (cartão branco, texto escuro, borda vermelha à esquerda, botão "Enviar uma correção" vermelho com texto branco no hover).
+- Claro e escuro: botão "Compartilhar esta reportagem/este guia/esta página" fica vermelho (#a3180f) com texto branco no hover/foco.
+- Claro e escuro: botões vermelhos (.dw-btn, .rdh-btn, .rx-btn, .pgh-btn, .dah-btn, .wn-bmap, .w-button) com hover (brilho, sombra, sobe 1px) e foco visível.
+- Site todo: texto de botões (button, [role=button], tabs, .dw-btn etc., .wn-ic, .dw-nav-a, .gp-chip) não é selecionável (user-select:none). Links dentro de texto continuam selecionáveis.
+- Head do site carrega tema-1.0.2.js via jsDelivr fixado no commit 9b684878.
+- Como desfazer: no custom code do HEAD do site, trocar as 2 primeiras linhas pelas 2 primeiras de backup-webflow/tema-claro-2026-12-13/site-head-antes-1.0.2.html (volta para a 1.0.1) e republicar só o espelho.
