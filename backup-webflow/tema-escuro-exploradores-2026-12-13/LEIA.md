@@ -17,3 +17,8 @@
 
 ## Como desfazer
 No HEAD do site, trocar `tema-1.1.17.js` de volta por `tema-1.1.16.js` e publicar só o espelho. O arquivo 1.1.16 continua intacto.
+
+## 1.1.18 (17h10, tela larga do Mac do Alberto)
+Causa real: em telas muito largas (~2500 px) as seções dos perfis Exploradores WAS têm largura limitada e pintam as laterais com box-shadow escuro; no tema claro elas não entravam na alternância (exigia 90% da largura da tela) e ficavam escuras, com texto escuro por cima.
+Correção: alternância aceita seções a partir de 900 px; .dw-section/.dw-alt/.pg-avex-section ganham fundo e faixa lateral claros no tema claro.
+Como desfazer: no HEAD do site, trocar tema-1.1.18.js por tema-1.1.17.js e publicar só o espelho.
