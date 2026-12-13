@@ -120,3 +120,10 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Item 6b1eecba31b70066b73876c5, slug colin-archer, criado nas 4 línguas (isDraft false), com ícone da bússola e foto-principal (desenhos do Fram, fileId 6b1eecb931b70066b73876b4, domínio público). Retrato no corpo: Nasjonalbiblioteket, CC BY 2.0.
 - Texto: ferramentas/herois/h_colinarcher.py; payloads em saida/colin-archer-*.final.json. Links no texto para Nansen, Johansen e Amundsen. herois.json com "pub": true.
 - Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, voltar "pub": false no herois.json e publicar só o espelho. Nada foi apagado.
+
+## Lady Jane Franklin (13/12, ~16h10)
+- Item `6b1eecbaf5ae49fdc4e3923b`, slug `jane-franklin`, nas 4 línguas com isDraft false.
+- Foto principal: retrato de Amélie Romilly (1816), domínio público, Commons `LadyJaneFranklin.jpg`, fileId `6b1eecb9f5ae49fdc4e39193`.
+- Ícone: bússola. Texto em `ferramentas/herois/h_janefranklin.py`, com formas femininas ("heroína invisível"); payloads em `saida/jane-franklin-*.final.json`.
+- Links no texto: o perfil de John Franklin e a Descoberta "hms-terror-mast". O herois.json está com "pub": true.
+- Como desfazer: marcar o item como rascunho nas 4 línguas, voltar "pub": false no herois.json e publicar só o espelho.
