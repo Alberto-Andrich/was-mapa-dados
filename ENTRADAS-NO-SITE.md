@@ -513,3 +513,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 2026-12-13 | Grandes exploradores | Sacadura Cabral | /explorers/sacadura-cabral | alimenta: linha do tempo (travessia 1922, desaparecimento 1924), neste dia (30/3, 17/6, 15/11), rotas (Lisboa–Rio 1922)
 - 13/12/2026 · Heróis Invisíveis (coleção Grandes exploradores) · Pei Xiu · /explorers/pei-xiu (4 línguas) · alimenta: linha do tempo (271, regras da cartografia), Neste dia (não, só ano)
 - 13/12/2026 · Grandes exploradores · Sacadura Cabral · foto corrigida: legenda e alt passam a dizer "busto de bronze no Museu de Marinha" (PT; EN/ES/FR só no alt da foto principal)
+- 13/12/2026 · Grandes exploradores · Edward Bransfield · /explorers/edward-bransfield · alimenta: linha do tempo (30/1/1820), Neste dia (30/1 e 31/10), Península Antártica (ligado)
