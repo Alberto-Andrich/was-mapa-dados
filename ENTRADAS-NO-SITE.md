@@ -1,0 +1,444 @@
+# Entradas no site WAS
+
+Registro permanente de tudo o que entra no portal: páginas novas e itens novos do CMS, do mais novo para o mais antigo.
+
+**Regra para todo assistente:** ao criar uma página ou um item novo, acrescente aqui uma linha, no alto da seção do dia, com data, coleção, nome, endereço e o campo "alimenta:". Esse campo diz o que a entrada pode alimentar: linha do tempo, globo (rotas e camadas), Grandes exploradores (perfis que faltam), Heróis Invisíveis, destinos, territórios, rotas, Neste dia, Radar e assuntos.
+
+**Fontes deste primeiro levantamento (13/12/2026):**
+- De 05/12 às 00h37 de 13/12: diferença entre a primeira versão do índice da busca (`v1/busca/indice.json`, commit f3d46d0, 05/12 12h28 UTC) e a atual. A data é a da primeira versão do índice em que a página apareceu.
+- Itens criados em 05/12 antes de 12h28 UTC: tirados dos ids do CMS nos backups.
+- Dia 13/12: relatórios dos assistentes e backups em `backup-webflow/`.
+- Lacuna conhecida: o índice não cobre o que foi criado em 12/12 e não aparecia nele. As coleções Perrengues, Descobertas e Radar não tiveram itens novos entre 05/12 e 13/12, segundo o índice.
+
+Formato: `data · coleção · nome · endereço · alimenta: …`
+
+## 13/12/2026 (em andamento: 30 Perrengues, 20 Descobertas por Acaso, perfis de protagonistas, lote A de exploradores)
+- 13/12 · Página/Reportagem · A guerra silenciosa que desenhou o mapa do mundo · /mundo-was/continentes · alimenta: reportagens, linha do tempo (Waldseemüller, Mercator, Dejnev, Tordesilhas), Heróis Invisíveis
+- 13/12 · Página · Heróis Invisíveis · /mundo-was/herois-invisiveis · alimenta: nova seção; perfis de não exploradores
+- 13/12 · Heróis Invisíveis · Eratóstenes (+ demais perfis em criação, lista em v1/herois/herois.json) · /explorers/eratosthenes · alimenta: linha do tempo, Heróis Invisíveis
+- 13/12 · Destinos (América Central e Caribe) · Grande Buraco Azul · /destinations/great-blue-hole · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · Ilha de Ometepe · /destinations/ometepe · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · Parque Nacional Tortuguero · /destinations/tortuguero-national-park · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · Tikal · /destinations/tikal · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · Copán · /destinations/copan · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · Vulcão de Santa Ana · /destinations/santa-ana-volcano · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · Port Royal e Blue Mountains · /destinations/port-royal · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · Citadelle Laferrière · /destinations/citadelle-laferriere · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · Boiling Lake · /destinations/boiling-lake · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · Pitch Lake e Caroni · /destinations/pitch-lake-caroni · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · Pitons e Soufrière · /destinations/pitons-saint-lucia · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · La Soufrière e Tobago Cays · /destinations/la-soufriere-and-tobago-cays · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · Esculturas de Molinere e Grand Etang · /destinations/molinere-and-grand-etang · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · Harrison's Cave · /destinations/harrisons-cave · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · Nelson's Dockyard · /destinations/nelsons-dockyard · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · Fortaleza de Brimstone Hill · /destinations/brimstone-hill-fortress · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · Zona Colonial de Santo Domingo · /destinations/zona-colonial-santo-domingo · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · Havana Velha · /destinations/old-havana · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Destinos (América Central e Caribe) · San Salvador · /destinations/san-salvador-island · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 13/12 · Grandes exploradores · Edward Wilson · /explorers/edward-wilson · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
+- 13/12 · Grandes exploradores · Frederick Cook · /explorers/frederick-cook · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
+- 13/12 · Grandes exploradores · Steve Fossett · /explorers/steve-fossett · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
+- 13/12 · Grandes exploradores · Semyon Dejnev · /explorers/semyon-dezhnev · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
+- 13/12 · Grandes exploradores · Francisco Pizarro (rascunho) · /explorers/francisco-pizarro · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
+- 13/12 · Grandes exploradores · James Weddell (lote A1, confirmar publicação) · /explorers/james-weddell · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
+- 13/12 · Grandes exploradores · Theodore Roosevelt (lote A1, confirmar publicação) · /explorers/theodore-roosevelt · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
+- 13/12 · Grandes exploradores · Aimé Bonpland (lote A1, confirmar publicação) · /explorers/aime-bonpland · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
+- 13/12 · Grandes exploradores · Hjalmar Johansen (lote A1, confirmar publicação) · /explorers/hjalmar-johansen · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
+- 13/12 · Grandes exploradores · Buzz Aldrin (lote A1, confirmar publicação) · /explorers/buzz-aldrin · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
+
+## 11/12/2026
+- 11/12 · Destinos · Parque Histórico Nacional de Cumberland Gap · /destinations/cumberland-gap-national-historical-park · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 11/12 · Guias de destino (categorias) · Cachoeiras e rios · /guias-de-destino/cachoeiras-e-rios · alimenta: categorias de destinos, contagens
+- 11/12 · Guias de destino (categorias) · Cavernas e mundo subterrâneo · /guias-de-destino/cavernas-e-mundo-subterraneo · alimenta: categorias de destinos, contagens
+- 11/12 · Guias de destino (categorias) · Desertos, dunas e cânions · /guias-de-destino/desertos-dunas-e-canions · alimenta: categorias de destinos, contagens
+- 11/12 · Guias de destino (categorias) · Guias de destino · /guias-de-destino · alimenta: categorias de destinos, contagens
+- 11/12 · Guias de destino (categorias) · Mares, ilhas e mergulho · /guias-de-destino/mares-ilhas-e-mergulho · alimenta: categorias de destinos, contagens
+- 11/12 · Guias de destino (categorias) · Montanhas e grandes cumes · /guias-de-destino/montanhas-e-grandes-cumes · alimenta: categorias de destinos, contagens
+- 11/12 · Guias de destino (categorias) · Parques nacionais e reservas · /guias-de-destino/parques-nacionais-e-reservas · alimenta: categorias de destinos, contagens
+- 11/12 · Guias de destino (categorias) · Patrimônio Mundial · /guias-de-destino/patrimonio-mundial · alimenta: categorias de destinos, contagens
+- 11/12 · Guias de destino (categorias) · Polos e geleiras · /guias-de-destino/polos-e-geleiras · alimenta: categorias de destinos, contagens
+- 11/12 · Guias de destino (categorias) · Rotas, passagens e portos históricos · /guias-de-destino/rotas-passagens-e-portos-historicos · alimenta: categorias de destinos, contagens
+- 11/12 · Guias de destino (categorias) · Safáris e vida selvagem · /guias-de-destino/safaris-e-vida-selvagem · alimenta: categorias de destinos, contagens
+- 11/12 · Guias de destino (categorias) · Trilhas e trekking · /guias-de-destino/trilhas-e-trekking · alimenta: categorias de destinos, contagens
+- 11/12 · Guias de destino (categorias) · Vulcões · /guias-de-destino/vulcoes · alimenta: categorias de destinos, contagens
+- 11/12 · Página de conteúdo · Áudios · /conteudo/audios · alimenta: acervo
+
+## 09/12/2026
+- 09/12 · Expedições históricas · A Expedição Antártica Australasiana · /historic-expeditions/australasian-antarctic-expedition · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A Expedição Roncador-Xingu · /historic-expeditions/roncador-xingu-expedition · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A Grande Expedição do Norte · /historic-expeditions/great-northern-expedition · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A Quinta Expedição Thule · /historic-expeditions/fifth-thule-expedition · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A armada de Cabral · /historic-expeditions/cabral-armada-1500 · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A bandeira de Raposo Tavares · /historic-expeditions/raposo-tavares-bandeira · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A expedição Endurance · /historic-expeditions/endurance · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A expedição Fram · /historic-expeditions/fram-expedition · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A expedição Kon-Tiki · /historic-expeditions/kon-tiki · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A expedição Terra Nova · /historic-expeditions/terra-nova-expedition · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A expedição ao Everest de 1953 · /historic-expeditions/everest-1953 · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A expedição de Hatshepsut a Punt · /historic-expeditions/hatshepsut-punt-expedition · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A expedição de Orellana pelo Amazonas · /historic-expeditions/orellana-amazon-expedition · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A expedição de Pedro Teixeira pelo Amazonas · /historic-expeditions/pedro-teixeira-amazon-expedition · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A expedição de Sahure a Punt · /historic-expeditions/sahure-punt-expedition · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A expedição do Belgica · /historic-expeditions/belgica-expedition · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A expedição do Challenger · /historic-expeditions/challenger-expedition · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A expedição perdida de Franklin · /historic-expeditions/franklin-lost-expedition · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A missão Apollo 11 · /historic-expeditions/apollo-11 · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A primeira viagem de Colombo · /historic-expeditions/columbus-first-voyage · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A primeira viagem de Cook · /historic-expeditions/cook-endeavour-voyage · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A viagem de Hanão, o Navegador · /historic-expeditions/hanno-periplus · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A viagem de Xuanzang à Índia · /historic-expeditions/xuanzang-journey-to-india · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A viagem do Beagle · /historic-expeditions/beagle-voyage · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · A volta à África de Necao II · /historic-expeditions/necho-africa-circumnavigation · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · Amundsen no Polo Sul · /historic-expeditions/amundsen-south-pole · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · As viagens de Harkhuf a Yam · /historic-expeditions/harkhuf-yam-expeditions · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · As viagens de Ibn Battuta · /historic-expeditions/ibn-battuta-travels · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · As viagens de Marco Polo · /historic-expeditions/marco-polo-travels · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · As viagens de Zhang Qian ao Ocidente · /historic-expeditions/zhang-qian-western-regions · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · As viagens do tesouro de Zheng He · /historic-expeditions/zheng-he-treasure-voyages · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · Cabeza de Vaca e a expedição de Narváez · /historic-expeditions/narvaez-cabeza-de-vaca · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · Humboldt e Bonpland nas Américas · /historic-expeditions/humboldt-bonpland-americas · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · Lewis e Clark até o Pacífico · /historic-expeditions/lewis-and-clark-expedition · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · Magalhães, Elcano e a primeira volta ao mundo · /historic-expeditions/magellan-elcano-circumnavigation · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · Rondon e Roosevelt no Rio da Dúvida · /historic-expeditions/roosevelt-rondon-expedition · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Expedições históricas · Vasco da Gama e o caminho marítimo para a Índia · /historic-expeditions/vasco-da-gama-india-voyage · alimenta: linha do tempo, globo (rota), exploradores
+- 09/12 · Página/Reportagem · Expedições históricas · /mundo-was/expedicoes-historicas · alimenta: reportagens, assuntos, linha do tempo
+
+## 08/12/2026
+- 08/12 · Livros · Scott's Last Expedition · /indicacoes-de-literatura/scotts-last-expedition · alimenta: livros, assuntos, exploradores citados
+
+## 07/12/2026
+- 07/12 · Destinos · Parque Nacional Marinho dos Abrolhos · /destinations/abrolhos-marine-national-park · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 07/12 · Destinos · Parque Nacional da Chapada dos Guimarães · /destinations/chapada-dos-guimaraes-national-park · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 07/12 · Destinos · Parque Nacional da Serra da Canastra · /destinations/serra-da-canastra-national-park · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 07/12 · Destinos · Parque Nacional da Serra do Cipó · /destinations/serra-do-cipo-national-park · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 07/12 · Destinos · Parque Nacional da Serra dos Órgãos · /destinations/serra-dos-orgaos-national-park · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 07/12 · Destinos · Parque Nacional da Tijuca · /destinations/tijuca-national-park · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 07/12 · Destinos · Parque Nacional das Emas · /destinations/emas-national-park · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 07/12 · Destinos · Parque Nacional de Aparados da Serra · /destinations/aparados-da-serra-national-park · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 07/12 · Destinos · Parque Nacional de Jericoacoara · /destinations/jericoacoara-national-park · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 07/12 · Destinos · Parque Nacional do Caparaó · /destinations/caparao-national-park · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 07/12 · Destinos · Parque Nacional do Pico da Neblina · /destinations/pico-da-neblina-national-park · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 07/12 · Livros · 20 Hrs. 40 Min. · /indicacoes-de-literatura/20-hrs-40-min · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · A Description of British Guiana · /indicacoes-de-literatura/a-description-of-british-guiana · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · A Guide to the Birds of Costa Rica · /indicacoes-de-literatura/a-guide-to-the-birds-of-costa-rica · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · A Man on the Moon · /indicacoes-de-literatura/a-man-on-the-moon-chaikin · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · A fisionomia do Rio Grande do Sul · /indicacoes-de-literatura/a-fisionomia-do-rio-grande-do-sul · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · A incrível história do Dr. Augusto Ruschi · /indicacoes-de-literatura/a-incrivel-historia-do-dr-augusto-ruschi · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · A nova Atlântida de Spix e Martius · /indicacoes-de-literatura/a-nova-atlantida-de-spix-e-martius · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · A queda do céu · /indicacoes-de-literatura/a-queda-do-ceu-016fd · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Abrolhos · /indicacoes-de-literatura/abrolhos-capellas · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Alone on the Ice · /indicacoes-de-literatura/alone-on-the-ice · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Aparados da Serra · /indicacoes-de-literatura/aparados-da-serra-na-trilha-do-padre-rambo · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Arctic Labyrinth · /indicacoes-de-literatura/arctic-labyrinth · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Arctic Researches and Life Among the Esquimaux · /indicacoes-de-literatura/arctic-researches-and-life-among-the-esquimaux · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Aves do Brasil · /indicacoes-de-literatura/aves-do-brasil-ruschi · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Beija-flores do Estado do Espírito Santo · /indicacoes-de-literatura/beija-flores-do-estado-do-espirito-santo · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Blank on the Map · /indicacoes-de-literatura/blank-on-the-map · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Blue Latitudes · /indicacoes-de-literatura/blue-latitudes · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Brazil and the Brazilians · /indicacoes-de-literatura/brazil-and-the-brazilians · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Caminhos e fronteiras · /indicacoes-de-literatura/caminhos-e-fronteiras · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Caparaó · /indicacoes-de-literatura/caparao-a-primeira-guerrilha · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Carrying the Fire · /indicacoes-de-literatura/carrying-the-fire · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Cartas de Juan Vázquez de Coronado · /indicacoes-de-literatura/cartas-de-juan-vazquez-de-coronado · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Challenge to Apollo · /indicacoes-de-literatura/challenge-to-apollo · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Climbing and Exploration in the Karakoram-Himalayas · /indicacoes-de-literatura/climbing-and-exploration-in-the-karakoram-himalayas · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Climbs in the New Zealand Alps · /indicacoes-de-literatura/climbs-in-the-new-zealand-alps · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Conquering the Arctic Ice · /indicacoes-de-literatura/conquering-the-arctic-ice · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Conquerors · /indicacoes-de-literatura/conquerors-crowley · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Conquistadores y pobladores · /indicacoes-de-literatura/conquistadores-y-pobladores · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Cosmos · /indicacoes-de-literatura/cosmos-humboldt · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Costa-Rica, Nicaragua y Panamá en el siglo XVI · /indicacoes-de-literatura/costa-rica-nicaragua-y-panama-en-el-siglo-xvi · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Dark Companion · /indicacoes-de-literatura/dark-companion · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · De Orbe Novo · /indicacoes-de-literatura/de-orbe-novo-peter-martyr · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Desert Queen · /indicacoes-de-literatura/desert-queen-wallach · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Did Marco Polo Go to China? · /indicacoes-de-literatura/did-marco-polo-go-to-china · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Die Metamorphosen des Polareises · /indicacoes-de-literatura/die-metamorphosen-des-polareises · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Dumont d’Urville: Explorer and Polymath · /indicacoes-de-literatura/dumont-durville-explorer-and-polymath · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · East to the Dawn · /indicacoes-de-literatura/east-to-the-dawn · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Ecology and Conservation of Mountaintop Grasslands in Brazil · /indicacoes-de-literatura/mountaintop-grasslands-in-brazil · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Ecology and Conservation of the Maned Wolf · /indicacoes-de-literatura/ecology-and-conservation-of-the-maned-wolf · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Endeavour · /indicacoes-de-literatura/endeavour-moore · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Ensayo sobre las plantas usuales de Costa Rica · /indicacoes-de-literatura/ensayo-sobre-las-plantas-usuales-de-costa-rica · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Erebus · /indicacoes-de-literatura/erebus-palin · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Evolution’s Captain · /indicacoes-de-literatura/evolutions-captain · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Explorer · /indicacoes-de-literatura/explorer-life-of-richard-byrd · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Explorers of the Nile · /indicacoes-de-literatura/explorers-of-the-nile · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Faisal I of Iraq · /indicacoes-de-literatura/faisal-i-of-iraq · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Foundations of the Portuguese Empire, 1415–1580 · /indicacoes-de-literatura/foundations-of-the-portuguese-empire-1415-1580 · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Free Spirit · /indicacoes-de-literatura/free-spirit-messner · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Freedom Climbers · /indicacoes-de-literatura/freedom-climbers · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Frey Apollonio · /indicacoes-de-literatura/frey-apollonio · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · From the Alps to the Andes · /indicacoes-de-literatura/from-the-alps-to-the-andes · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Geology and Physical Geography of Brazil · /indicacoes-de-literatura/geology-and-physical-geography-of-brazil · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · God’s Mercies · /indicacoes-de-literatura/gods-mercies · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Half Moon · /indicacoes-de-literatura/half-moon-hunter · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Henri Guillaumet · /indicacoes-de-literatura/henri-guillaumet-migeo · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Henry Hudson the Navigator · /indicacoes-de-literatura/henry-hudson-the-navigator · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · History of the Discovery and Conquest of Costa Rica · /indicacoes-de-literatura/history-of-the-discovery-and-conquest-of-costa-rica · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Humboldt’s Cosmos · /indicacoes-de-literatura/humboldts-cosmos-helferich · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Icebound · /indicacoes-de-literatura/icebound-pitzer · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Indian Survival in Colonial Nicaragua · /indicacoes-de-literatura/indian-survival-in-colonial-nicaragua · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Into the Ice Sea · /indicacoes-de-literatura/into-the-ice-sea · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Jacques Cousteau: The Sea King · /indicacoes-de-literatura/jacques-cousteau-the-sea-king · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Jericoacoara sonhada · /indicacoes-de-literatura/jericoacoara-sonhada · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · K2: Lies and Treachery · /indicacoes-de-literatura/k2-lies-and-treachery · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Lagoa Santa · /indicacoes-de-literatura/lagoa-santa-warming · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Lawrence in Arabia · /indicacoes-de-literatura/lawrence-in-arabia · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Lindbergh · /indicacoes-de-literatura/lindbergh-berg · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Lost in the Arctic · /indicacoes-de-literatura/lost-in-the-arctic · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Mammals of the Neotropics, Volume 3 · /indicacoes-de-literatura/mammals-of-the-neotropics-central · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Manual de las plantas usuales de Venezuela · /indicacoes-de-literatura/manual-de-las-plantas-usuales-de-venezuela · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Marco Polo · /indicacoes-de-literatura/marco-polo-bergreen · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Marco Polo and the Discovery of the World · /indicacoes-de-literatura/marco-polo-and-the-discovery-of-the-world · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Martin Frobisher · /indicacoes-de-literatura/martin-frobisher-mcdermott · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Martius · /indicacoes-de-literatura/martius-diener-costa · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · My Life at the Limit · /indicacoes-de-literatura/my-life-at-the-limit · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Nansen · /indicacoes-de-literatura/nansen-huntford · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Naturalists in Paradise · /indicacoes-de-literatura/naturalists-in-paradise · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Negros da terra · /indicacoes-de-literatura/negros-da-terra · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · New Lands Within the Arctic Circle · /indicacoes-de-literatura/new-lands-within-the-arctic-circle · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Ninety Degrees North · /indicacoes-de-literatura/ninety-degrees-north · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · North to the Orient · /indicacoes-de-literatura/north-to-the-orient · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · O caçador de esmeraldas · /indicacoes-de-literatura/o-cacador-de-esmeraldas · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · O povo de Luzia · /indicacoes-de-literatura/o-povo-de-luzia · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · On the Indian Tribes and Languages of Costa Rica · /indicacoes-de-literatura/on-the-indian-tribes-and-languages-of-costa-rica · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · One River · /indicacoes-de-literatura/one-river · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Personal Narrative · /indicacoes-de-literatura/personal-narrative-humboldt · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Peter Lund e as grutas com ossos em Lagoa Santa · /indicacoes-de-literatura/peter-lund-e-as-grutas-com-ossos-em-lagoa-santa · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Primeiro eu tive que morrer · /indicacoes-de-literatura/primeiro-eu-tive-que-morrer · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Prince Henry “the Navigator”: A Life · /indicacoes-de-literatura/prince-henry-the-navigator-a-life · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Red Star in Orbit · /indicacoes-de-literatura/red-star-in-orbit · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Revolt in the Desert · /indicacoes-de-literatura/revolt-in-the-desert · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Rocket Men · /indicacoes-de-literatura/rocket-men-nelson · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Saint-Exupéry · /indicacoes-de-literatura/saint-exupery-schiff · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Santos-Dumont e a invenção do voo · /indicacoes-de-literatura/santos-dumont-e-a-invencao-do-voo · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Serra da Canastra · /indicacoes-de-literatura/serra-da-canastra-dba · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Setting the Desert on Fire · /indicacoes-de-literatura/setting-the-desert-on-fire · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Skyward · /indicacoes-de-literatura/skyward-byrd · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Stanley · /indicacoes-de-literatura/stanley-jeal · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Starman · /indicacoes-de-literatura/starman-doran-bizony · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Stringing Together a Nation · /indicacoes-de-literatura/stringing-together-a-nation · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Adventures of Ibn Battuta · /indicacoes-de-literatura/the-adventures-of-ibn-battuta · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Age of Wonder · /indicacoes-de-literatura/the-age-of-wonder · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Atlantic Forest · /indicacoes-de-literatura/the-atlantic-forest-marques-grelle · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Atlantic Forest of South America · /indicacoes-de-literatura/the-atlantic-forest-of-south-america · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Bandeirantes · /indicacoes-de-literatura/the-bandeirantes-morse · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Blue Nile · /indicacoes-de-literatura/the-blue-nile-moorehead · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Cerrados of Brazil · /indicacoes-de-literatura/the-cerrados-of-brazil · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Christian Century in Japan · /indicacoes-de-literatura/the-christian-century-in-japan · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Desert and the Sown · /indicacoes-de-literatura/the-desert-and-the-sown · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Endless Knot · /indicacoes-de-literatura/the-endless-knot · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Endurance · /indicacoes-de-literatura/the-endurance-caroline-alexander · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The European Discovery of America: The Northern Voyages · /indicacoes-de-literatura/the-european-discovery-of-america-the-northern-voyages · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The First Crossing of Greenland · /indicacoes-de-literatura/the-first-crossing-of-greenland · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Fun of It · /indicacoes-de-literatura/the-fun-of-it · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Guiana Travels of Robert Schomburgk, Volume I · /indicacoes-de-literatura/the-guiana-travels-of-robert-schomburgk-volume-1 · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Guiana Travels of Robert Schomburgk, Volume II · /indicacoes-de-literatura/the-guiana-travels-of-robert-schomburgk-volume-2 · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Hall of a Thousand Columns · /indicacoes-de-literatura/the-hall-of-a-thousand-columns · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Heretic in Darwin’s Court · /indicacoes-de-literatura/the-heretic-in-darwins-court · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Jungle Book · /indicacoes-de-literatura/the-jungle-book · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Lost World · /indicacoes-de-literatura/the-lost-world-conan-doyle · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Naked Mountain · /indicacoes-de-literatura/the-naked-mountain · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Pale Abyssinian · /indicacoes-de-literatura/the-pale-abyssinian · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Portuguese Seaborne Empire · /indicacoes-de-literatura/the-portuguese-seaborne-empire · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Road to Lagoa Santa · /indicacoes-de-literatura/the-road-to-lagoa-santa · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The Six Mountain-Travel Books · /indicacoes-de-literatura/the-six-mountain-travel-books · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · The White Nile · /indicacoes-de-literatura/the-white-nile · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · They Came to Japan · /indicacoes-de-literatura/they-came-to-japan · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Time on Ice · /indicacoes-de-literatura/time-on-ice · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Travels in Brazil · /indicacoes-de-literatura/travels-in-brazil-koster · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Travels in the Interior of Brazil · /indicacoes-de-literatura/travels-in-the-interior-of-brazil-gardner · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Travels to Discover the Source of the Nile · /indicacoes-de-literatura/travels-to-discover-the-source-of-the-nile · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Travels with a Tangerine · /indicacoes-de-literatura/travels-with-a-tangerine · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Tree of Rivers · /indicacoes-de-literatura/tree-of-rivers · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Trial by Ice · /indicacoes-de-literatura/trial-by-ice · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · True North · /indicacoes-de-literatura/true-north-henderson · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Two Sides of the Moon · /indicacoes-de-literatura/two-sides-of-the-moon · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Up and Down California in 1860–1864 · /indicacoes-de-literatura/up-and-down-california-in-1860-1864 · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Viagem ao Rio Grande do Sul · /indicacoes-de-literatura/viagem-ao-rio-grande-do-sul · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Viagem fluvial do Tietê ao Amazonas · /indicacoes-de-literatura/viagem-fluvial-do-tiete-ao-amazonas · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Viagem às nascentes do rio São Francisco · /indicacoes-de-literatura/voyage-aux-sources-du-rio-de-s-francisco · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Walter Bonatti: il fratello che non sapevo di avere · /indicacoes-de-literatura/walter-bonatti-il-fratello-che-non-sapevo-di-avere · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Walter Bonatti: l’uomo, il mito · /indicacoes-de-literatura/walter-bonatti-luomo-il-mito · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Wanda Rutkiewicz: A Caravan of Dreams · /indicacoes-de-literatura/wanda-rutkiewicz-a-caravan-of-dreams · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Wanderlust · /indicacoes-de-literatura/wanderlust-mitenbuler · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · We · /indicacoes-de-literatura/we-lindbergh · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · What Happen · /indicacoes-de-literatura/what-happen-talamanca · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · White Eskimo · /indicacoes-de-literatura/white-eskimo · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Wings of Madness · /indicacoes-de-literatura/wings-of-madness · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · With Broadax and Firebrand · /indicacoes-de-literatura/with-broadax-and-firebrand · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Women in Space · /indicacoes-de-literatura/women-in-space-following-valentina · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Ying-yai Sheng-lan · /indicacoes-de-literatura/ying-yai-sheng-lan · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Zheng He · /indicacoes-de-literatura/zheng-he-yamashita · alimenta: livros, assuntos, exploradores citados
+- 07/12 · Livros · Zheng He: China and the Oceans · /indicacoes-de-literatura/zheng-he-dreyer · alimenta: livros, assuntos, exploradores citados
+
+## 06/12/2026
+- 06/12 · Destinos · Cuevas del Drach · /destinations/caves-of-drach · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 06/12 · Destinos · Grotte di Frasassi · /destinations/frasassi-caves · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 06/12 · Destinos · Gruta Azul de Capri · /destinations/blue-grotto-capri · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 06/12 · Grandes exploradores · Alberto María De Agostini · /explorers/alberto-de-agostini · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
+- 06/12 · Grandes exploradores · Daniel Boone · /explorers/daniel-boone · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
+- 06/12 · Grandes exploradores · Florence Dixie · /explorers/florence-dixie · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
+- 06/12 · Grandes exploradores · Otto Nordenskjöld · /explorers/otto-nordenskjold · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
+- 06/12 · Grandes exploradores · Vitus Bering · /explorers/vitus-bering · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
+- 06/12 · Livros · A World Explorer: Vasco Núñez de Balboa · /indicacoes-de-literatura/a-world-explorer-vasco-nunez-de-balboa · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Abisso Ancona · /indicacoes-de-literatura/abisso-ancona-frasassi-sturba · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Across Patagonia · /indicacoes-de-literatura/across-patagonia-dixie · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Admiral of the Ocean Sea · /indicacoes-de-literatura/admiral-of-the-ocean-sea · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Alene over Antarktis · /indicacoes-de-literatura/alene-over-antarktis · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Andes patagónicos · /indicacoes-de-literatura/andes-patagonicos · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Antarctic Peninsula & Tierra del Fuego · /indicacoes-de-literatura/antarctic-peninsula-and-tierra-del-fuego · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Antarctica: A Biography · /indicacoes-de-literatura/antarctica-a-biography · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Ascensión al monte San Lorenzo · /indicacoes-de-literatura/ascension-al-monte-san-lorenzo · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Bellingshausen and the Russian Antarctic Expedition · /indicacoes-de-literatura/bellingshausen-and-the-russian-antarctic-expedition · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Below the Convergence · /indicacoes-de-literatura/below-the-convergence · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Bering: The Russian Discovery of America · /indicacoes-de-literatura/bering-the-russian-discovery-of-america · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Biodiversity in Paradise · /indicacoes-de-literatura/biodiversity-in-paradise · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Boone: A Biography · /indicacoes-de-literatura/boone-a-biography · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Cabot and Bristol’s Age of Discovery · /indicacoes-de-literatura/cabot-and-bristols-age-of-discovery · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Cabrillo: First European Explorer of the California Coast · /indicacoes-de-literatura/cabrillo-first-european-explorer-of-the-california-coast · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Camp 4 · /indicacoes-de-literatura/camp-4-roper · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Celebrated Women Travellers of the Nineteenth Century · /indicacoes-de-literatura/celebrated-women-travellers-of-the-nineteenth-century · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Columbus: The Four Voyages · /indicacoes-de-literatura/columbus-the-four-voyages · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Daniel Boone: The Life and Legend of an American Pioneer · /indicacoes-de-literatura/daniel-boone-the-life-and-legend-of-an-american-pioneer · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Dans les abîmes de la Terre · /indicacoes-de-literatura/dans-les-abimes-de-la-terre · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Die Balearen · /indicacoes-de-literatura/die-balearen-ludwig-salvator · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Disaster at the Pole · /indicacoes-de-literatura/disaster-at-the-pole · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Diving the Thistlegorm · /indicacoes-de-literatura/diving-the-thistlegorm · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Dos años entre los hielos · /indicacoes-de-literatura/dos-anos-entre-los-hielos · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Encyclopedia of Caves · /indicacoes-de-literatura/encyclopedia-of-caves-3rd-edition · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Entdeckung der Blauen Grotte · /indicacoes-de-literatura/entdeckung-der-blauen-grotte-kopisch · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Exploration of the California Coast · /indicacoes-de-literatura/exploration-of-the-california-coast · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Expériences hors du temps · /indicacoes-de-literatura/experiences-hors-du-temps · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Fastnet, Force 10 · /indicacoes-de-literatura/fastnet-force-10 · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · First Crossing of the Polar Sea · /indicacoes-de-literatura/first-crossing-of-the-polar-sea · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · First on the Antarctic Continent · /indicacoes-de-literatura/first-on-the-antarctic-continent · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · FitzRoy · /indicacoes-de-literatura/fitzroy-gribbin · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Frontiersman · /indicacoes-de-literatura/frontiersman-daniel-boone-and-the-making-of-america · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Gloriana · /indicacoes-de-literatura/gloriana-or-the-revolution-of-1900 · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Hernando de Soto: A Savage Quest in the Americas · /indicacoes-de-literatura/hernando-de-soto-a-savage-quest-in-the-americas · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · High Adventure · /indicacoes-de-literatura/high-adventure-hillary · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Homens invisíveis · /indicacoes-de-literatura/homens-invisiveis · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Honouring High Places · /indicacoes-de-literatura/honouring-high-places · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · I Chose to Climb · /indicacoes-de-literatura/i-chose-to-climb · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · I miei viaggi nella Terra del Fuoco · /indicacoes-de-literatura/i-miei-viaggi-nella-terra-del-fuoco · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Ice Crash · /indicacoes-de-literatura/ice-crash · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Innocent Killers · /indicacoes-de-literatura/innocent-killers · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Island of the Blue Foxes · /indicacoes-de-literatura/island-of-the-blue-foxes · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Journal of a Voyage with Bering, 1741–1742 · /indicacoes-de-literatura/journal-of-a-voyage-with-bering-1741-1742 · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Juan Rodríguez Cabrillo · /indicacoes-de-literatura/juan-rodriguez-cabrillo-kelsey · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Junko Tabei Masters the Mountains · /indicacoes-de-literatura/junko-tabei-masters-the-mountains · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Knights of Spain, Warriors of the Sun · /indicacoes-de-literatura/knights-of-spain-warriors-of-the-sun · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · La Florida del Inca · /indicacoes-de-literatura/la-florida-del-inca · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · La Terre de Feu d’après le Dr Otto Nordenskjöld · /indicacoes-de-literatura/la-terre-de-feu-d-apres-otto-nordenskjold · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · La grotte de Clamouse · /indicacoes-de-literatura/la-grotte-de-clamouse · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Lady Patagonia · /indicacoes-de-literatura/lady-patagonia · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Les animaux des gouffres et des cavernes · /indicacoes-de-literatura/les-animaux-des-gouffres-et-des-cavernes · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Minus 148° · /indicacoes-de-literatura/minus-148-davidson · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Momentos estelares de la humanidad · /indicacoes-de-literatura/momentos-estelares-de-la-humanidad · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Mount McKinley: The Conquest of Denali · /indicacoes-de-literatura/mount-mckinley-conquest-of-denali · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Nordpolen: en mann og isen · /indicacoes-de-literatura/nordpolen-en-mann-og-isen · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Northern Passage · /indicacoes-de-literatura/northern-passage · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Os fuzis e as flechas · /indicacoes-de-literatura/os-fuzis-e-as-flechas · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Rivers of Gold · /indicacoes-de-literatura/rivers-of-gold · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Serengeti Shall Not Die · /indicacoes-de-literatura/serengeti-shall-not-die · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Shipwrecks from the Egyptian Red Sea · /indicacoes-de-literatura/shipwrecks-from-the-egyptian-red-sea · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Spanish Exploration in the Southwest, 1542–1706 · /indicacoes-de-literatura/spanish-exploration-in-the-southwest-1542-1706 · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Staying Alive in Avalanche Terrain · /indicacoes-de-literatura/staying-alive-in-avalanche-terrain · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · That First Antarctic Winter · /indicacoes-de-literatura/that-first-antarctic-winter · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Ascent of Everest · /indicacoes-de-literatura/the-ascent-of-everest-hunt · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Beak of the Finch · /indicacoes-de-literatura/the-beak-of-the-finch · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The De Soto Chronicles · /indicacoes-de-literatura/the-de-soto-chronicles · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Discovery, Settlement and Present State of Kentucke · /indicacoes-de-literatura/the-discovery-settlement-and-present-state-of-kentucke · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Early Spanish Main · /indicacoes-de-literatura/the-early-spanish-main · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Fortunate Isles · /indicacoes-de-literatura/fortunate-isles-boyd · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Great Polar Journey · /indicacoes-de-literatura/the-great-polar-journey · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Heart of the Antarctic · /indicacoes-de-literatura/the-heart-of-the-antarctic · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Island of Capri · /indicacoes-de-literatura/island-of-capri-gregorovius · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Journal of Christopher Columbus · /indicacoes-de-literatura/the-journal-of-christopher-columbus · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Living Sea · /indicacoes-de-literatura/the-living-sea · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Malay Archipelago · /indicacoes-de-literatura/the-malay-archipelago · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Many Landfalls of John Cabot · /indicacoes-de-literatura/the-many-landfalls-of-john-cabot · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Naples Riviera · /indicacoes-de-literatura/naples-riviera-vaughan · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Push · /indicacoes-de-literatura/the-push-caldwell · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Serengeti Lion · /indicacoes-de-literatura/the-serengeti-lion · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Story of Majorca and Minorca · /indicacoes-de-literatura/story-of-majorca-and-minorca-markham · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Story of San Michele · /indicacoes-de-literatura/story-of-san-michele-munthe · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Unconquered · /indicacoes-de-literatura/the-unconquered · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Villain · /indicacoes-de-literatura/the-villain-perrin · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Voyage of Captain Bellingshausen to the Antarctic Seas · /indicacoes-de-literatura/the-voyage-of-captain-bellingshausen · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Voyage of the Matthew · /indicacoes-de-literatura/the-voyage-of-the-matthew · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Weather Experiment · /indicacoes-de-literatura/the-weather-experiment · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Weather Machine · /indicacoes-de-literatura/the-weather-machine · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Worlds of Christopher Columbus · /indicacoes-de-literatura/the-worlds-of-christopher-columbus · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · The Yosemite · /indicacoes-de-literatura/the-yosemite-muir · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · To the South Polar Regions · /indicacoes-de-literatura/to-the-south-polar-regions · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Treinta años en Tierra del Fuego · /indicacoes-de-literatura/treinta-anos-en-tierra-del-fuego · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Umberto Nobile and the Arctic Search for the Airship Italia · /indicacoes-de-literatura/umberto-nobile-and-the-arctic-search-for-the-airship-italia · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Up, Up, Ever Up! Junko Tabei · /indicacoes-de-literatura/up-up-ever-up-junko-tabei · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Viaje a la Patagonia austral · /indicacoes-de-literatura/viaje-a-la-patagonia-austral · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Vingt-deux mois dans les glaces · /indicacoes-de-literatura/vingt-deux-mois-dans-les-glaces · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Where the Sea Breaks Its Back · /indicacoes-de-literatura/where-the-sea-breaks-its-back · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · With a Camera in Majorca · /indicacoes-de-literatura/with-a-camera-in-majorca · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Livros · Women Explorers of the Mountains · /indicacoes-de-literatura/women-explorers-of-the-mountains · alimenta: livros, assuntos, exploradores citados
+- 06/12 · Página/Reportagem · O risco calculado: como os aventureiros decidem · /mundo-was/risco-calculado · alimenta: reportagens, assuntos, linha do tempo
+- 06/12 · Página/Reportagem · O tempo manda: a previsão do tempo na aventura, de FitzRoy ao satélite · /mundo-was/previsao-do-tempo · alimenta: reportagens, assuntos, linha do tempo
+
+## 05/12/2026
+- 05/12 · Destinos · Carlsbad Caverns · /destinations/carlsbad-caverns · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 05/12 · Destinos · Caverna de Postojna · /destinations/postojna-cave · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 05/12 · Destinos · Cavernas de Waitomo · /destinations/waitomo-caves · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 05/12 · Destinos · Cavernas de Škocjan · /destinations/skocjan-caves · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 05/12 · Destinos · Eisriesenwelt · /destinations/eisriesenwelt · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 05/12 · Destinos · Mammoth Cave · /destinations/mammoth-cave · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 05/12 · Livros · 1499: o Brasil antes de Cabral · /indicacoes-de-literatura/1499-o-brasil-antes-de-cabral · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Ada Blackjack · /indicacoes-de-literatura/ada-blackjack · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Atlas of the Great Caves of the World · /indicacoes-de-literatura/atlas-of-the-great-caves-of-the-world · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Bats of Carlsbad Caverns National Park · /indicacoes-de-literatura/bats-of-carlsbad-caverns-national-park · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Beyond Mammoth Cave · /indicacoes-de-literatura/beyond-mammoth-cave · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Bioluminescence: Living Lights, Lights for Living · /indicacoes-de-literatura/bioluminescence-living-lights-lights-for-living · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Blind Descent · /indicacoes-de-literatura/blind-descent · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Carlsbad Caverns: The Story Behind the Scenery · /indicacoes-de-literatura/carlsbad-caverns-the-story-behind-the-scenery · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Cave Passages · /indicacoes-de-literatura/cave-passages · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Caves: Exploring New Zealand’s Subterranean Wilderness · /indicacoes-de-literatura/caves-exploring-new-zealands-subterranean-wilderness · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Cultura e opulência do Brasil · /indicacoes-de-literatura/cultura-e-opulencia-do-brasil · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Die Ehre dess Hertzogthums Crain · /indicacoes-de-literatura/die-ehre-dess-hertzogthums-crain · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Fifty Years Below Zero · /indicacoes-de-literatura/fifty-years-below-zero · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Finding Eden · /indicacoes-de-literatura/finding-eden · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · First Peoples in a New World · /indicacoes-de-literatura/first-peoples-in-a-new-world · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Foreign Travellers in the Slovene Karst (1537–1900) · /indicacoes-de-literatura/foreign-travellers-in-the-slovene-karst · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Free to Learn · /indicacoes-de-literatura/free-to-learn · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Giant Caves of Gunung Mulu and Buda, Sarawak · /indicacoes-de-literatura/giant-caves-of-gunung-mulu-and-buda · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Great Caves of the World · /indicacoes-de-literatura/great-caves-of-the-world · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Höhlen und Karst in Österreich · /indicacoes-de-literatura/hohlen-und-karst-in-osterreich · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Ice Caves · /indicacoes-de-literatura/ice-caves-persoiu-lauritzen · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Into the Planet · /indicacoes-de-literatura/into-the-planet · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Island of the Phoenix · /indicacoes-de-literatura/island-of-the-phoenix · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Islands of Heritage · /indicacoes-de-literatura/islands-of-heritage · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Kras: Slovene Classical Karst · /indicacoes-de-literatura/kras-slovene-classical-karst · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Last Child in the Woods · /indicacoes-de-literatura/last-child-in-the-woods · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Mammoth Cave: A Human and Natural History · /indicacoes-de-literatura/mammoth-cave-a-human-and-natural-history · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Martel in the Slovene Karst in 1893 · /indicacoes-de-literatura/martel-in-the-slovene-karst-in-1893 · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Mulu: The Rain Forest · /indicacoes-de-literatura/mulu-the-rain-forest · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Niède Guidon: a arqueóloga da humanidade · /indicacoes-de-literatura/niede-guidon-a-arqueologa-da-humanidade · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Niéde Guidon: uma arqueóloga no sertão · /indicacoes-de-literatura/niede-guidon-uma-arqueologa-no-sertao · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Scouting for Boys · /indicacoes-de-literatura/scouting-for-boys · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Slovene Karst and Caves in the Past · /indicacoes-de-literatura/slovene-karst-and-caves-in-the-past · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · The Adventure of Wrangel Island · /indicacoes-de-literatura/the-adventure-of-wrangel-island · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · The Ice Master · /indicacoes-de-literatura/the-ice-master · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · The Last Voyage of the Karluk · /indicacoes-de-literatura/the-last-voyage-of-the-karluk · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · The Last Wild Men of Borneo · /indicacoes-de-literatura/the-last-wild-men-of-borneo · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · The Longest Cave · /indicacoes-de-literatura/the-longest-cave · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · The Nature Fix · /indicacoes-de-literatura/the-nature-fix · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · The Story of Carlsbad Caverns’ Early Explorations, as Told by Jim White · /indicacoes-de-literatura/jim-white-carlsbad-caverns-early-explorations · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · The Whale and the Supercomputer · /indicacoes-de-literatura/the-whale-and-the-supercomputer · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Trapped! The Story of Floyd Collins · /indicacoes-de-literatura/trapped-the-story-of-floyd-collins · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Underland · /indicacoes-de-literatura/underland · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Viagem pelas províncias do Rio de Janeiro e Minas Gerais · /indicacoes-de-literatura/viagem-pelas-provincias-do-rio-de-janeiro-e-minas-gerais · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Livros · Viagens ao interior do Brasil · /indicacoes-de-literatura/viagens-ao-interior-do-brasil · alimenta: livros, assuntos, exploradores citados
+- 05/12 · Página/Reportagem · Fora da sala: o que a aventura ensina às crianças · /mundo-was/aventura-na-educacao · alimenta: reportagens, assuntos, linha do tempo
+
+## 05/12/2026 (antes do índice da busca)
+- 05/12 · Grandes exploradores · James Bruce · /explorers/james-bruce · alimenta: Grandes exploradores, linha do tempo (nascimento/morte/feitos), globo (rotas)
+- 05/12 · Destinos · Utqiagvik · /destinations/utqiagvik · alimenta: destinos, mapa, linha do tempo (fatos do lugar), exploradores citados
+- 05/12 · (CMS, id 6b13f1a9…) · Flávio Leão · /aventureiros-e-exploradores/flavio-leao (conferir coleção) · alimenta: autores/WAS
