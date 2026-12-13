@@ -111,3 +111,40 @@
 - Cousteau (6b0855d83bc97bf13e5cef36) lugares-por-onde-passou: + 6b1eb0e36af55e2e70bdd0ad nos 4 idiomas.
 - Canal do Panamá (6b097e9384c76d636ba9f2bc): continente 238e… → b1781d… (América Central) nos 4 idiomas.
 - Como desfazer: arquivar (não apagar) o item 6b1eb0e3…; voltar Cousteau para ["6b08561cb5c58cdaf4ca77e9","6b0864fb1b89e1888a781837"]; voltar Panamá para 238e0940e5cb58e657aef7cd81ef2c80; publicar só no espelho.
+
+---
+
+# Destinos: rascunho da Ilha de Ometepe, Nicarágua (13/12/2026)
+
+- Arquivo: `ometepe-rascunho.json`, mesma estrutura do Great Blue Hole (fieldData nas 4 línguas, `corpo` com as mesmas seções, JSON-LD, fotos candidatas e fontes de cada número).
+- **Nada foi criado nem alterado no Webflow.** Só leituras.
+- Slug: `ometepe` (os destinos usam slug em inglês e ilhas com nome próprio ficam sem sufixo, como `bali`, `tahiti`, `azores`).
+- Nomes: PT Ilha de Ometepe · EN Ometepe Island · ES Isla de Ometepe · FR Île d’Ometepe.
+- Categoria: Vulcões / Volcanoes / Volcanes / Volcans. Ícone: `perereca-vulcao.svg` (o mesmo do Stromboli).
+- Continente: América Central (`b1781d39465414bac2f2d14da0d8927e`).
+- Explorador ligado: **Gil González Dávila** (`6b09a9d8aa59617e9223697a`), que em 1523 chegou às terras de Nicarao, na margem do lago diante da ilha. Depois de criar o item, acrescente o id novo em "Lugares por onde passou" do perfil dele (hoje vazio).
+- Tamanho do `corpo`: cerca de 17 a 18 mil caracteres (um pouco acima do Great Blue Hole por causa do mapa e da história).
+
+## Foto principal
+- Recomendada: Commons `Ometepe Island with Concepcion Volcano - From Lake Nicaragua - Nicaragua - 01 (31377352020).jpg`, de Adam Jones, CC BY-SA 2.0, 3.648 × 2.736 px. Vai para o pipeline de fotos do repositório (campo `commons_arquivo`).
+- **Confira a página do arquivo:** o Commons não abriu desta sessão. O nome e o tamanho vêm da listagem da categoria; a licença foi vista em outras fotos da mesma série de Adam Jones. Veja também se a imagem bate com o alt ("a ilha e o cone do Concepción vistos de um barco no lago").
+- Reservas: a foto 02 da mesma série; `Concepción volcano - Ometepe island.jpg` (nuvem lenticular, autor e licença não vistos); a foto da ISS da NASA (domínio público, mas pequena no endereço público).
+
+## Pontos para o Alberto conferir
+1. **Altura do Concepción.** O Smithsonian dá 1.700 m; mapas antigos, a UNESCO e a Wikipédia dão 1.610 m. O texto diz "cerca de 1.700 m" e explica a diferença na seção Natureza.
+2. **Avisos de viagem.** O texto diz, numa frase, que os EUA recomendam reconsiderar a viagem (nível 3, maio de 2026) e que o Canadá pede alto grau de cautela, e manda ler o aviso do próprio país. Pode sair, se preferir.
+3. **Preços** (balsa ~US$ 3, guia ~US$ 20–25, entradas US$ 3–10) vêm de guias de viagem de 2025–2026, não de fonte oficial.
+4. **Mark Twain** só viu a ilha do vapor, em dezembro de 1866; o texto diz isso.
+
+## Números conferidos (com fonte no JSON)
+| Dado | Valor | Fontes |
+|---|---|---|
+| Área / comprimento | 276 km² / 31 km | Wikipédia, UNESCO (53.860 ha da reserva inclui o lago em volta) |
+| Concepción | ~1.700 m (1.610 m em fontes antigas); cratera de 250 m; explosão em 16/5/2024 | Smithsonian GVP |
+| Maderas | 1.394 m, lagoa na cratera, sem erupções históricas | UNESCO, Wikipédia |
+| Reserva da Biosfera | 2010 (lei nacional em 2013) | UNESCO, ViaNica, UCR |
+| População | ~30 a 35 mil (29.684 no censo de 2005; 34.090 em 2023) | UNESCO, Wikipédia |
+| Petróglifos | 73 sítios, ~1.700 painéis em 1.400 rochas (1995–1999) | Wikipédia |
+| Lago da Nicarágua | 8.264 km², tubarões-touro | Wikipédia |
+| Balsa / subidas | ~1 h; Concepción 8–11 h, Maderas 6–8 h, guia obrigatório | Vagrants of the World (dez. 2026) |
+| Aeroporto de Moyogalpa | aberto em 2014 | Wikivoyage |
