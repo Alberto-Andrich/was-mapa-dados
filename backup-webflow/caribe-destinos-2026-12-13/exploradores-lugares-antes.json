@@ -1,0 +1,190 @@
+[
+ {
+  "id": "6b0856219a0d28e18dcc23d8",
+  "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+  "name": "Vasco Núñez de Balboa",
+  "lugares-por-onde-passou": [
+   "6b097e9384c76d636ba9f2bc"
+  ]
+ },
+ {
+  "id": "6b08561845fad900fcaa257a",
+  "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+  "name": "Francis Drake",
+  "lugares-por-onde-passou": [
+   "6b08544d07be5dee077a8cb3",
+   "6b0958699704f8b990713d99",
+   "6b095b8487d5f528db68ca9d",
+   "6b097e9384c76d636ba9f2bc"
+  ]
+ },
+ {
+  "id": "6b0855ed189f4eeea850797b",
+  "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+  "name": "Hernando de Soto",
+  "lugares-por-onde-passou": []
+ },
+ {
+  "id": "6b0856235f93b80c34cee04c",
+  "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+  "name": "Christophe Colomb",
+  "lugares-por-onde-passou": [
+   "6b08657cb212b4f6a934c20e",
+   "6b0960e21f4c3e84bbe71798",
+   "6b1ed286c0211de1b05917d9",
+   "6b1ed4726ee1c43ca5373384",
+   "6b1ed6c2fb5c3b301289ec7b",
+   "6b1ed6cf89128d65b5f2645c"
+  ]
+ },
+ {
+  "id": "6b0856235f93b80c34cee04c",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+  "name": "Christopher Columbus",
+  "lugares-por-onde-passou": [
+   "6b08657cb212b4f6a934c20e",
+   "6b0960e21f4c3e84bbe71798",
+   "6b1ed286c0211de1b05917d9",
+   "6b1ed4726ee1c43ca5373384",
+   "6b1ed6c2fb5c3b301289ec7b",
+   "6b1ed6cf89128d65b5f2645c"
+  ]
+ },
+ {
+  "id": "6b0856235f93b80c34cee04c",
+  "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+  "name": "Cristóvão Colombo",
+  "lugares-por-onde-passou": [
+   "6b08657cb212b4f6a934c20e",
+   "6b0960e21f4c3e84bbe71798",
+   "6b1ed286c0211de1b05917d9",
+   "6b1ed4726ee1c43ca5373384",
+   "6b1ed6c2fb5c3b301289ec7b",
+   "6b1ed6cf89128d65b5f2645c"
+  ]
+ },
+ {
+  "id": "6b0856235f93b80c34cee04c",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+  "name": "Cristóbal Colón",
+  "lugares-por-onde-passou": [
+   "6b08657cb212b4f6a934c20e",
+   "6b0960e21f4c3e84bbe71798",
+   "6b1ed286c0211de1b05917d9",
+   "6b1ed4726ee1c43ca5373384",
+   "6b1ed6c2fb5c3b301289ec7b",
+   "6b1ed6cf89128d65b5f2645c"
+  ]
+ },
+ {
+  "id": "6b0856219a0d28e18dcc23d8",
+  "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+  "name": "Vasco Núñez de Balboa",
+  "lugares-por-onde-passou": [
+   "6b097e9384c76d636ba9f2bc"
+  ]
+ },
+ {
+  "id": "6b0856219a0d28e18dcc23d8",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+  "name": "Vasco Núñez de Balboa",
+  "lugares-por-onde-passou": [
+   "6b097e9384c76d636ba9f2bc"
+  ]
+ },
+ {
+  "id": "6b0856219a0d28e18dcc23d8",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+  "name": "Vasco Núñez de Balboa",
+  "lugares-por-onde-passou": [
+   "6b097e9384c76d636ba9f2bc"
+  ]
+ },
+ {
+  "id": "6b08561845fad900fcaa257a",
+  "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+  "name": "Francis Drake",
+  "lugares-por-onde-passou": [
+   "6b08544d07be5dee077a8cb3",
+   "6b0958699704f8b990713d99",
+   "6b095b8487d5f528db68ca9d",
+   "6b097e9384c76d636ba9f2bc"
+  ]
+ },
+ {
+  "id": "6b08561845fad900fcaa257a",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+  "name": "Francis Drake",
+  "lugares-por-onde-passou": [
+   "6b08544d07be5dee077a8cb3",
+   "6b0958699704f8b990713d99",
+   "6b095b8487d5f528db68ca9d",
+   "6b097e9384c76d636ba9f2bc"
+  ]
+ },
+ {
+  "id": "6b08561845fad900fcaa257a",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+  "name": "Francis Drake",
+  "lugares-por-onde-passou": [
+   "6b08544d07be5dee077a8cb3",
+   "6b0958699704f8b990713d99",
+   "6b095b8487d5f528db68ca9d",
+   "6b097e9384c76d636ba9f2bc"
+  ]
+ },
+ {
+  "id": "6b0855ed189f4eeea850797b",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+  "name": "Hernando de Soto",
+  "lugares-por-onde-passou": []
+ },
+ {
+  "id": "6b0855ed189f4eeea850797b",
+  "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+  "name": "Hernando de Soto",
+  "lugares-por-onde-passou": []
+ },
+ {
+  "id": "6b0855ed189f4eeea850797b",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+  "name": "Hernando de Soto",
+  "lugares-por-onde-passou": []
+ },
+ {
+  "id": "6b0855f60fa0cfdec16a84a3",
+  "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+  "name": "Alexander von Humboldt",
+  "lugares-por-onde-passou": [
+   "6b08657cb212b4f6a934c20e",
+   "6b0864641b89e1888a77e32c"
+  ]
+ },
+ {
+  "id": "6b0855f60fa0cfdec16a84a3",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+  "name": "Alexander von Humboldt",
+  "lugares-por-onde-passou": [
+   "6b08657cb212b4f6a934c20e",
+   "6b0864641b89e1888a77e32c"
+  ]
+ },
+ {
+  "id": "6b0855f60fa0cfdec16a84a3",
+  "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+  "name": "Alexander von Humboldt",
+  "lugares-por-onde-passou": [
+   "6b08657cb212b4f6a934c20e",
+   "6b0864641b89e1888a77e32c"
+  ]
+ },
+ {
+  "id": "6b0855f60fa0cfdec16a84a3",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+  "name": "Alexander von Humboldt",
+  "lugares-por-onde-passou": [
+   "6b08657cb212b4f6a934c20e",
+   "6b0864641b89e1888a77e32c"
+  ]
+ }
+]
