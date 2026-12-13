@@ -38,3 +38,8 @@ O código anterior do rodapé de cada uma está em `footers-antes.json`.
   - Tikal em ES, a 1440 px, no tema claro
   - Joias vivas da Costa Rica, que estava na v55, no tema escuro
   - Rotas e caminhos, que tem painel próprio ao lado do mapa
+
+## 13/12 17h20: ficha 2/3 e altura 75% (pedido do Alberto 17h17)
+- Feito no tema 1.1.19 (v1/tema/tema-1.1.19.js), que vale para todos os mini mapas: ficha lateral clamp(200px,21.5%,254px) (antes clamp(280px,32%,380px)); mapa 2/1 (antes 3/2), max-height 61.5vh (antes 82vh), min-height 225px (antes 300px). Celular (.estreito) sem mudança.
+- Motivo de ir no tema: o site já tem 15 scripts registrados (limite do Webflow); o script registrado "was_mini_mapa_ficha_e_altura" ficou sem uso.
+- Como desfazer: no HEAD do site, trocar tema-1.1.19.js por tema-1.1.18.js e publicar só o espelho.
