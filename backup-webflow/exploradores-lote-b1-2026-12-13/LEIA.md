@@ -8,7 +8,7 @@ São os protagonistas dos novos Perrengues e Descobertas que ainda não tinham p
 | Gago Coutinho | gago-coutinho | não criado | fieldData pronto nas 4 línguas |
 | Sacadura Cabral | sacadura-cabral | 6b1ee7659558554e0a53140f | Criado em PT, EN, ES e FR, isDraft false; publicado no espelho (c665b779) |
 | Xuanzang | xuanzang | não criado | Pronto, mas a capa `Xuanzang_w` não saiu no Action. Alternativa que já está no Worker: `Portrait_of_Xuanzang__Genj___with_Attendant_MET_DP-15580-007-29794ffc` |
-| Mungo Park | mungo-park | não criado | fieldData pronto nas 4 línguas |
+| Mungo Park | mungo-park | 6b1ee760a6d6b6275ee91743 | Criado em PT, EN, ES e FR, isDraft false, publicado no espelho (foto fileId 6b1ee760a6d6b6275ee9173e, ícone caiaque fileId 6b1edd8e60a1d8f8ab319083). Como desfazer: isDraft true nas 4 línguas e publicar só o espelho. |
 | Alexandra David-Néel | alexandra-david-neel | 6b1ee75710761f8d126bb857 | criado nas 4 línguas, isDraft false, foto (fileId 6b1ee75710761f8d126bb833) e ícone travessia; espelho publicado em 13/12 |
 
 ## Para criar os que faltam
