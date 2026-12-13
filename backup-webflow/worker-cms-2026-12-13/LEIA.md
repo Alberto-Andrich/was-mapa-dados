@@ -16,3 +16,8 @@ O Alberto tentou guardar o segredo WEBFLOW_TOKEN no Cloudflare. O painel recusou
 ## Como desfazer
 1. Copie de volta `wrangler.jsonc` e `.assetsignore` desta pasta para a raiz do repositório.
 2. Faça o commit e o push. O Workers Builds volta a publicar o Worker só de arquivos estáticos.
+
+## 13/12 17h40: contagens reais na home (Destinos de Aventura)
+- Token WEBFLOW_TOKEN colocado pelo Alberto em Runtime variables; a rota responde 200 (154 destinos).
+- Home (página 64deae254b5dc28b31804160), head: no fim, script `v1/home/contagens-destinos-1.0.0.js` (abas e "5 de N" com o total do CMS, 4 línguas). Um script inline provisório das 17h35 foi trocado por este arquivo.
+- Como desfazer: apagar o bloco "contagens destinos" do fim do head da Home e publicar só o espelho.
