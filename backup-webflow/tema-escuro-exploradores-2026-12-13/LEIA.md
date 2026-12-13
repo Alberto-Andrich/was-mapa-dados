@@ -29,3 +29,6 @@ Como desfazer: no HEAD do site, trocar tema-1.1.21.js por tema-1.1.20.js e publi
 
 ## 1.1.22 (18h40, botões vermelhos)
 Padrão do hover dos botões vermelhos: só clareia (brightness 1.18), sem translateY e sem sombra; no tema claro o .tc-btnr deixa de escurecer. Desfazer: no HEAD, trocar tema-1.1.22.js por tema-1.1.21.js e publicar só o espelho.
+
+## 1.1.23 (18h58)
+Barras das Rotas da Linha do tempo mais fortes no tema claro (saturate 2.2, brightness .8, contorno 1px). Desfazer: no HEAD, voltar para tema-1.1.22.js.
