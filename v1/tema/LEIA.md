@@ -159,3 +159,7 @@ Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da
   - os anos dos eventos ficaram um pouco mais escuros;
   - os filtros ligados ficam brancos com contorno, e os desligados ficam esmaecidos.
 - **Desfazer:** voltar o HEAD para `tema-1.1.9.js` (backup em `site-head-antes-1.1.10.html`) e publicar só o espelho.
+
+## 1.1.11 (13/12/2026)
+Legenda da gaveta do Mapa da aventura no tema claro: os simbolos brancos (Grandes cumes, Polos, mastro das bandeirinhas, borda do Mergulho, "Aa" dos nomes) sumiam no fundo branco e ganharam cor escura. O mapa e os marcadores nao mudam.
+Como desfazer: no HEAD do site, trocar tema-1.1.11.js por tema-1.1.10.js (backup em backup-webflow/tema-claro-2026-12-13/site-head-antes-1.1.11.html) e publicar so o espelho.
