@@ -50,3 +50,7 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - `v1/herois/herois.json`: piri-reis com `"pub": true`.
 - Pendência: no corpo FR do CMS há um erro de digitação, "inféchie" (o certo é "infléchie"). O arquivo do repositório está correto.
 - Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, voltar `"pub": false` no herois.json e publicar só o espelho.
+
+## Al-Idrisi (13/12)
+- Item 6b1ee8d377f1448270af7672, publicado nas 4 línguas, em /explorers/al-idrisi. Foto: Tabula Rogeriana (fileId 6b1ee8d377f1448270af7662). Ícone: bússola. Texto em ferramentas/herois/h_alidrisi.py; payloads em saida/al-idrisi-*.final.json. herois.json com "pub": true.
+- Como desfazer: marcar o item como rascunho nas 4 línguas, voltar "pub" para false em v1/herois/herois.json e publicar só o espelho.
