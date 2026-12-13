@@ -148,3 +148,20 @@
 | Lago da Nicarágua | 8.264 km², tubarões-touro | Wikipédia |
 | Balsa / subidas | ~1 h; Concepción 8–11 h, Maderas 6–8 h, guia obrigatório | Vagrants of the World (dez. 2026) |
 | Aeroporto de Moyogalpa | aberto em 2014 | Wikivoyage |
+
+---
+
+# Tikal, Guatemala (rascunho de 13/12/2026)
+
+- Arquivo: `tikal-rascunho.json`, mesmo formato do Great Blue Hole (4 línguas, corpo de 16,5 a 17,4 mil caracteres).
+- **Nada foi criado no Webflow.** Só leituras.
+- Slug: `tikal`. Nome: "Tikal" nas 4 línguas.
+- Categorias: Parques nacionais, Patrimônio Mundial, Patrimônio histórico (com as traduções já usadas em Fiordland e na Base Vernadsky).
+- Ícone: `perereca-parque-nacional.svg`, o mesmo do Corcovado e da Serra da Capivara. Não existe ícone de ruínas na coleção.
+- Continente: América Central (`b1781d39465414bac2f2d14da0d8927e`).
+- Exploradores: vazio. A coleção Grandes exploradores não tem Stephens, Catherwood, Maudslay, Maler nem Modesto Méndez.
+- Foto: `Temple_of_the_Great_Jaguar.jpg` (Commons), de Dennis G. Jarvis, CC BY-SA 2.0, 3.264 × 2.448 px. Mostra o Templo I com a Acrópole Central. Autor e licença foram lidos numa cópia da página do Commons. Confira antes de publicar.
+- Pontos a conferir:
+  - A altura do Templo IV varia conforme a fonte (64,6 m, 65 m ou 70 m). O texto diz "cerca de 65 a 70 m"; os números grandes do topo dizem 70 m.
+  - Tarifas para estrangeiros (AGN e portal do Ministério da Cultura): Q150 a entrada, Q100 o amanhecer ou o entardecer, Q30 o museu, Q50 Uaxactún, Q50 o camping. O preço do guia não está publicado.
+  - Os meses da estação seca e da chuvosa vêm de fontes gerais de viagem, sem um dado oficial de clima.
