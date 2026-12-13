@@ -20,3 +20,6 @@ Alternativa rápida, sem mexer no Webflow: apagar `v1/melhorar/melhorar-1.0.1.js
 ## 13/12 18h40: texto novo (melhorar-1.0.2)
 Pedido do Alberto (18h31): novo texto do convite (apuração, Conselho Editorial, apoio de IA; convite para enviar correção), revisado e um pouco mais curto, nas 4 línguas. Arquivo `v1/melhorar/melhorar-1.0.2.js`; o script registrado `wasrolagemmelhorar` passou a 1.0.2 (carrega a 1.0.2).
 Como desfazer: nos scripts do site, voltar `wasrolagemmelhorar` para a versão 1.0.1 e publicar só o espelho.
+
+## 1.0.3 (13/12, 20h)
+Texto mais curto para caber em 3 linhas (PT: sem "nosso", "ela" e "cada vez"; ES e FR equivalentes; EN igual) e seção sem fundo bege dos lados no tema claro. Loader wasrolagemmelhorar 1.0.3. Desfazer: aplicar de novo a versão 1.0.2 do wasrolagemmelhorar e publicar só o espelho.
