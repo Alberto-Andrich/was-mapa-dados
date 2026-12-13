@@ -66,3 +66,21 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Gerador: ferramentas/herois/h_mercator.py. Payloads em ferramentas/herois/saida/gerardus-mercator-*.final.json.
 - Fotos (commons-capas.txt): Gerardus Mercator2.jpg, retrato de Hogenberg de 1574; Mercator 1569 world map composite.jpg, foto de Krücken. Ambas em domínio público.
 - Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, pôr "pub": false no v1/herois/herois.json e publicar só o espelho. Nada foi apagado.
+
+## 13/12, 16h05: Abraham Ortelius
+- **Item:** `6b1eeb7dfd1d30f753d25746`, em /explorers/abraham-ortelius, nas 4 línguas, com isDraft false.
+- **Arquivos:** gerador `ferramentas/herois/h_ortelius.py` e saída em `ferramentas/herois/saida/abraham-ortelius-*.final.json`.
+- **Fotos:**
+  - foto-principal: o mapa Typus Orbis Terrarum de 1570, fileId `6b1eeb7dfd1d30f753d25729`.
+  - no corpo: o mesmo mapa e o retrato de Rubens, servidos pelo Worker (v1/leves-h).
+- **Ícone:** bússola.
+- **Lista da seção:** herois.json marcado com "pub": true.
+- **Como desfazer:** marcar o item como rascunho nas 4 línguas, voltar "pub" para false no herois.json e publicar só o espelho.
+
+## Bartolomeu de Gusmão (13/12/2026, 16h04)
+- Item 6b1eeb7082e7fe3f352b72eb, slug bartolomeu-de-gusmao, criado nas 4 línguas e publicado (isDraft false).
+- Ícone: bússola. Foto principal: retrato imaginado por Benedito Calixto, 1902 (fileId 6b1eeb6e82e7fe3f352b7264, domínio público). No corpo: a gravura da Passarola de 1709, marcada como imagem fantasiosa.
+- Bloco "fato, dúvida e especulação": as demonstrações de agosto de 1709 confirmadas; datas e lugares de cada tentativa em dúvida; a Passarola e o voo tripulado como lenda.
+- Botão para o perfil de Santos-Dumont. O perfil de Santos-Dumont não foi alterado.
+- Texto em ferramentas/herois/h_gusmao.py; payloads em saida/bartolomeu-de-gusmao-*.final.json. herois.json com "pub": true.
+- Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, voltar "pub" para false no herois.json e publicar só o espelho.

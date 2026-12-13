@@ -518,3 +518,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 13/12/2026 · Grandes exploradores · Edward Bransfield · /explorers/edward-bransfield · alimenta: linha do tempo (30/1/1820), Neste dia (30/1 e 31/10), Península Antártica (ligado)
 - 13/12/2026 · Heróis Invisíveis · Gerardus Mercator · /explorers/gerardus-mercator (item 6b1ee9da515f1539ce875fc0) · alimenta: linha do tempo (1538 nome América; 1569 projeção; 1595 Atlas), neste dia (5/3 nascimento; 2/12 morte), reportagem continentes
 - 13/12/2026 · correção · Gago Coutinho e Sacadura Cabral (perfis): o segundo avião de 1922 passa a se chamar "Pátria" (algumas fontes dizem "Portugal"), nas 4 línguas · alimenta: linha do tempo
+- 2026-12-13 · Grandes exploradores (Heróis Invisíveis) · Bartolomeu de Gusmão · /explorers/bartolomeu-de-gusmao · alimenta: linha do tempo (1709, balão em Lisboa), neste dia (8/8/1709; 18/11/1724), aviação
