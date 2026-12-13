@@ -126,3 +126,8 @@ Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da
   - o código do mapa não tem um mapa-base claro, por isso a imagem de satélite continua.
 - **Abas com contagem:** um pouco mais de respiro à direita do número.
 - **Desfazer:** voltar o HEAD para `tema-1.1.5.js` (as 2 linhas estão em `backup-webflow/tema-claro-2026-12-13/site-head-antes-1.1.6.html`) e publicar só o espelho.
+
+## 1.1.7 (13/12/2026, ~14h45): correção do teste 1.1.6
+- **O problema:** no Mapa da aventura, os palcos (`.wasmapa`, `.palco`, `.mapa-area`) eram pulados junto com tudo o que tinham dentro. Por isso a gaveta ficava escura e com o texto também escuro.
+- **A correção:** agora só o próprio palco é pulado, e os painéis dentro dele clareiam.
+- **Desfazer:** voltar o HEAD para `tema-1.1.5.js` (para tirar o teste todo) ou para `tema-1.1.6.js` (para voltar só esta correção) e publicar só o espelho.
