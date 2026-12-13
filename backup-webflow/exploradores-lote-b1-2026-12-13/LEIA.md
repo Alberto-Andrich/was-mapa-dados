@@ -34,3 +34,10 @@ Como desfazer: marcar o item 6b1ee75710761f8d126bb857 como isDraft true nas 4 l�
 - A foto do Commons `Sacadura_cabral.JPG` é um busto de bronze, e não um retrato de uniforme. O alt e a legenda precisam ser corrigidos.
 - O link para /explorers/gago-coutinho dá 404 até o perfil de Gago Coutinho ser criado.
 - **Como desfazer:** marcar o item como isDraft true nas 4 línguas e publicar só o espelho. Não apagar nada.
+
+## Aurel Stein (13/12, por volta das 16h)
+- Item `6b1eeb8f668f9a7a43ea4d60`, slug `aurel-stein`. Criado nas 4 línguas com isDraft false.
+- Foto: retrato da Wellcome Collection (CC BY 4.0), fileId `6b1eeb8f668f9a7a43ea4d5b`. Ícone: travessia.
+- Dados: `ferramentas/exploradores/lote-b1/aurel_stein.py`. Fieldsets: `aurel-stein-{pt,en,es,fr}.json`.
+- Ligação: a descoberta `dunhuang-library-cave` (6b1ee25d884bd409ec94ead6) recebeu `exploradores-ligados = [Stein]` nas 4 línguas. Antes o campo estava vazio (null).
+- Como desfazer: marcar o item de Stein com isDraft true nas 4 línguas, esvaziar `exploradores-ligados` da descoberta de Dunhuang nas 4 línguas e publicar só o espelho.
