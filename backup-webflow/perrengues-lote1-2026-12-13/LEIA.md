@@ -41,3 +41,4 @@ Se o Worker ainda der 404 por atraso no deploy, use como URL de origem da imagem
 `https://raw.githubusercontent.com/Alberto-Andrich/was-mapa-dados/main/v1/leves-h/<arquivo>`
 - 13/12 15:43: FR 6–10 criados (rascunho), ids iguais aos de PT.
 - 13/12 15:49: finalizado. Fotos (foto-principal + imagens-do-corpo, fileIds do upload em PT reaproveitados) e exploradores-ligados (Bligh, Humboldt+Bonpland, Livingstone) nas 4 línguas; isDraft false; publicado só no espelho (publicação de outro fork logo depois das gravações levou tudo); conferido PT (3) e FR (1). Como desfazer: isDraft true nas 4 línguas e publicar o espelho.
+- 13/12 15:51: ligações extras pedidas pelo coordenador: xuanzang-gobi-water → Xuanzang (6b1ee7a655d7b8ad2314f253), mungo-park-hat → Mungo Park (6b1ee760a6d6b6275ee91743), nas 4 línguas; espelho publicado (tarefa 8cd96e5a).
