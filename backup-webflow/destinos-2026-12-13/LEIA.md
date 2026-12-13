@@ -337,3 +337,11 @@ Capas: `commons-capas.txt` → Action → `v1/leves-h/<chave>-1600.webp` → URL
 - Explorador: Colombo (batizou a ilha em 3/11/1493). Colombo `lugares-por-onde-passou` + `6b1ed6c2fb5c3b301289ec7b` nas 4 línguas; lista anterior em `caribe-lote2/colombo-lugares-antes-boiling-lake.json`.
 - Taxas: tabela oficial do Serviço Florestal (US$ 8 visita / 20 dia / 50 semana, "sujeita a revisão"); outras fontes citam US$ 5/12. O texto dá as duas informações.
 - Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas e voltar a lista de Colombo para a do arquivo "antes"; publicar só o espelho. Nada foi apagado.
+
+## Santa Lúcia — Pitons e Soufrière (13/12, 14h32–14h40)
+- Item `6b1ed6db84b7275cc79bdec7`, slug `pitons-saint-lucia`, 4 línguas, isDraft false, continente América Central e Caribe.
+- Capa: Gros_and_Petit_Pitons-d4c7ccc8-1600.webp (xiquinhosilva, CC BY 4.0), hospedada no Webflow (fileId 6b1ed6da84b7275cc79bdec2).
+- Gerador: `ferramentas/destinos/caribe/pitons.py`; payloads em `caribe-lote2/pitons-saint-lucia-{pt,en,es,fr}.json`.
+- Exploradores: nenhum ligado. A "descoberta" por Colombo em 13/12/1502 é lenda, e o texto diz isso; não há base para ligar o perfil dele.
+- Preços (Gros Piton ~US$ 50 com guia, Tet Paul ~US$ 10, Sulphur Springs US$ 10–15, pulseira da reserva ~US$ 5) vêm de guias e imprensa, não de tabela oficial.
+- Como desfazer: marcar o item como rascunho (isDraft true) ou despublicar nas 4 línguas; não apagar.
