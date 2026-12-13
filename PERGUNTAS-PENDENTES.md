@@ -18,6 +18,10 @@ Como usar:
 6. **Foto da Ometepe:** é uma silhueta escura do Concepción ao entardecer. Trocar por uma foto diurna, com o vulcão inteiro? (13/12)
 7. **Foto do Copán:** é um close da Escadaria Hieroglífica. Procurar uma vista ampla do sítio? (13/12)
 
+8b. **Contagem dos destinos parada em 100:** é o limite do Webflow, de 100 itens por lista. A correção precisa de um passo no Designer: duplicar a lista `dst-list` dentro de `destinos-home`, na home, com a opção "Start at item 101". O Alberto faz esse passo, ou abre o Designer com o MCP Bridge para eu tentar? (13/12)
+8c. **Link do menu:** "Territórios de Aventura" passa a se chamar "Destinos de Aventura"? (13/12)
+8d. **Opção "América Central" no painel do CMS:** renomear para "América Central e Caribe"? É manual, no Designer; no site o nome já aparece certo. (13/12)
+
 ### Reportagens
 8. **Reportagem dos continentes (/mundo-was/continentes):** pôr um destaque na página inicial? (13/12)
 9. **Grandes reportagens:** criar uma página com a lista de todas elas? Hoje essa página não existe. (13/12)
