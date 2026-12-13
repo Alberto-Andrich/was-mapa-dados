@@ -37,12 +37,17 @@ const CONTINENTES = {
   '3dee4ad1453cb4ddf175fb591c7b9ac8': 'Antártida'
 };
 const ROTA = '/v1/cms/contagens-1.json';
+// 13/12 18h05 (Alberto): lista de todos os destinos para o rodízio da home (o Webflow só põe 100 na lista da página)
+const ROTA_DEST = '/v1/cms/destinos-home-1.json';
+const LOCALES = { pt: '64deae2f4b5dc28b318084c2', en: '6b084c5316d65d07bf2c66dc', es: '6b084c5316d65d07bf2c66dd', fr: '6b0db0cbbd280a2da6c9d11f' };
+// rótulo original da opção no CMS (o script da home traduz a partir dele)
+const CONT_ORIG = { 'b1781d39465414bac2f2d14da0d8927e': 'América Central' };
 const CACHE_S = 600;
 
-async function todosPublicados(colId, token) {
+async function todosPublicados(colId, token, loc) {
   const itens = [];
   for (let off = 0; off < 5000; off += 100) {
-    const r = await fetch(`https://api.webflow.com/v2/collections/${colId}/items/live?limit=100&offset=${off}`, {
+    const r = await fetch(`https://api.webflow.com/v2/collections/${colId}/items/live?limit=100&offset=${off}` + (loc ? `&cmsLocaleId=${loc}` : ''), {
       headers: { authorization: `Bearer ${token}`, accept: 'application/json' }
     });
     if (!r.ok) throw new Error(`webflow ${r.status} em ${colId}`);
@@ -74,6 +79,14 @@ async function montar(token) {
   return out;
 }
 
+async function destinosHome(token, lg) {
+  const itens = await todosPublicados(COLECOES.destinos, token, LOCALES[lg] || LOCALES.pt);
+  return { v: 1, l: lg, gerado: new Date().toISOString(), itens: itens.map(it => {
+    const f = it.fieldData || {}, fo = f['foto-principal'] || {};
+    return { s: f.slug, n: f.name, c: CONT_ORIG[f.continente] || CONTINENTES[f.continente] || '', cat: f.categorias || '', r: f.resumo || '', f: fo.url || '', alt: fo.alt || f.name || '' };
+  }).filter(x => x.s && x.n) };
+}
+
 function json(obj, status = 200, extra = {}) {
   return new Response(JSON.stringify(obj), {
     status,
@@ -84,14 +97,16 @@ function json(obj, status = 200, extra = {}) {
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
-    if (url.pathname !== ROTA) return env.ASSETS.fetch(req);
+    const dest = url.pathname === ROTA_DEST;
+    if (url.pathname !== ROTA && !dest) return env.ASSETS.fetch(req);
     if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503, { 'cache-control': 'no-store' });
+    const lg = LOCALES[url.searchParams.get('l')] ? url.searchParams.get('l') : 'pt';
     const cache = caches.default;
-    const chave = new Request(url.origin + ROTA);
+    const chave = new Request(url.origin + (dest ? ROTA_DEST + '?l=' + lg : ROTA));
     const guardado = await cache.match(chave);
     if (guardado) return guardado;
     try {
-      const corpo = await montar(env.WEBFLOW_TOKEN);
+      const corpo = dest ? await destinosHome(env.WEBFLOW_TOKEN, lg) : await montar(env.WEBFLOW_TOKEN);
       const resp = json(corpo, 200, { 'cache-control': `public, max-age=${CACHE_S}` });
       ctx.waitUntil(cache.put(chave, resp.clone()));
       return resp;
