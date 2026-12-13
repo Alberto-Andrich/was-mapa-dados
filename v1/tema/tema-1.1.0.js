@@ -142,7 +142,7 @@ PA+' .tc-btn.tc-btn [data-tcf]{fill:currentColor!important}',
 'html[data-tema="claro"]:not(#tc_a):not(#tc_b) :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible) :is(svg,svg *):not([fill="none"]):not([stroke]){fill:#fff!important}',
 'html[data-tema="claro"]:not(#tc_a):not(#tc_b) :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible) :is(svg,svg *)[stroke]:not([stroke="none"]),html[data-tema="claro"] :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible) [data-tcs]{stroke:#fff!important}',
 'html[data-tema="claro"]:not(#tc_a):not(#tc_b) .tc-btnr.tc-btnr:hover{background-color:#8a140c!important;border-color:#8a140c!important}'
-].join('\n');
+];
 
 function autoClaro(){
  if(!pag)return;
