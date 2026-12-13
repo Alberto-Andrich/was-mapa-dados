@@ -15,7 +15,7 @@ Como usar:
 3. **México:** quais destinos do México e quando? (13/12)
 4. **Próximo passo:** a série da América Central (7 países) acabou. Qual região ou país vem depois? (13/12)
 5. **Antártida ou Antártica:** uniformizar a grafia no site todo? Qual das duas? (13/12)
-6. **Foto da Ometepe:** é uma silhueta escura do Concepción ao entardecer. Trocar por uma foto diurna, com o vulcão inteiro? (13/12)
+6. ~~Foto da Ometepe~~: resolvida em 13/12, com foto diurna do Concepción inteiro (Ridiculopathy, CC0).
 7. **Foto do Copán:** é um close da Escadaria Hieroglífica. Procurar uma vista ampla do sítio? (13/12)
 
 8b. **Contagem dos destinos parada em 100:** é o limite do Webflow, de 100 itens por lista. A correção precisa de um passo no Designer: duplicar a lista `dst-list` dentro de `destinos-home`, na home, com a opção "Start at item 101". O Alberto faz esse passo, ou abre o Designer com o MCP Bridge para eu tentar? (13/12)
