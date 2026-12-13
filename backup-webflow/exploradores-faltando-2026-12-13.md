@@ -159,3 +159,5 @@ Otis Barton (10 citações), que fez a batisfera com Beebe, entra melhor como se
   3. Astronautas (Aldrin, Glenn, Ride) entram em "Aviação" ou numa categoria "Espaço"?
 
 - Walter Raleigh (1552?–1618), citado em Pitch Lake e Caroni (13/12): ainda sem perfil. Prioridade B.
+
+- Citados nas Descobertas por Acaso 11-20 (13/12): Aurel Stein e Paul Pelliot (Dunhuang) como candidatos a Grandes exploradores; Raymond Dart, Klaus Schmidt, Tom Dillehay, George Bass, Alceu Ranzi e Sammy Kogvik como candidatos a Heróis Invisíveis.
