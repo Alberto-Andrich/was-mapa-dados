@@ -35,3 +35,8 @@ Capas em `ferramentas/fotos-leves/commons-capas.txt` → Action fotos-capas → 
 - **PT, já feito:** `foto-principal` aponta para o asset 6b1ee60398a1ae94007dabce (Plaza Vieja, Bryan Ledgard, CC BY 2.0). O `corpo` trocou a figura de abertura, a imagem do mapa e o JSON-LD.
 - **EN/ES/FR, pendente:** os corpos novos já estão prontos em `old-havana-<lang>-corpo-novo.json`, nos campos `corpo` e `alt`. Para aplicar, atualize o item com `corpo` e `foto-principal` {fileId 6b1ee60398a1ae94007dabce, url …6b1ee60398a1ae94007dabce_Plaza_Vieja__Havana__13967173639_-1f480f51-1600.webp, alt}.
 - **Como desfazer o PT:** use `old-havana-pt-final.json`, que tem o `corpo` e a `foto-principal` antigos.
+
+## 13/12, 15h45: Havana Velha em EN, ES e FR com a foto da Plaza Vieja
+- **O que mudou:** o item `6b1ed4ab36ec8d43939410e4` recebeu, em EN, ES e FR, a `foto-principal` com o fileId `6b1ee60398a1ae94007dabce` e o corpo de `old-havana-{en,es,fr}-corpo-novo.json`. O PT já tinha sido trocado antes.
+- **Publicação:** só no espelho. Conferi a foto da Plaza Vieja em ES e FR.
+- **Como desfazer:** gravar de volta a `foto-principal` e o `corpo` de `old-havana-{lang}-antes-troca-foto.json` em cada língua e publicar só o espelho.
