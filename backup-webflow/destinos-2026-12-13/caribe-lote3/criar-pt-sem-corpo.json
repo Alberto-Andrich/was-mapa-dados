@@ -1,0 +1,133 @@
+[
+ {
+  "cmsLocaleIds": [
+   "64deae2f4b5dc28b318084c2"
+  ],
+  "isDraft": false,
+  "fieldData": {
+   "name": "La Soufrière e Tobago Cays",
+   "slug": "la-soufriere-and-tobago-cays",
+   "resumo": "Um vulcão ativo que entrou em erupção em 2021 e, no sul do arquipélago, cinco ilhotas desertas dentro de um recife em ferradura, com tartarugas na água rasa.",
+   "titulo-seo": "La Soufrière e Tobago Cays, São Vicente e Granadinas: guia do vulcão e do parque marinho | WAS",
+   "descricao-seo": "Guia de São Vicente e Granadinas em 2026: subida ao vulcão La Soufrière, Tobago Cays e a nado com tartarugas, como chegar, melhor época, custos, segurança e história.",
+   "foto-principal": {
+    "url": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Tobagocays2018-75bafbe5-1600.webp",
+    "alt": "Vista aérea das Tobago Cays: ilhotas verdes cercadas de areia branca e água turquesa, com veleiros ancorados entre elas"
+   },
+   "icone-do-cabecalho": {
+    "fileId": "6b0c6a063e4266c4b61517f8",
+    "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6a063e4266c4b61517f8_6b0c68cf77d6d4459f5089e8_perereca-vulcao.svg"
+   },
+   "categorias": "Vulcões, Mergulho, Trekking",
+   "continente": "b1781d39465414bac2f2d14da0d8927e",
+   "publicado-em": "2026-12-13T12:00:00.000Z",
+   "atualizado-em": "2026-12-13T12:00:00.000Z"
+  }
+ },
+ {
+  "cmsLocaleIds": [
+   "64deae2f4b5dc28b318084c2"
+  ],
+  "isDraft": false,
+  "fieldData": {
+   "name": "Esculturas de Molinere e Grand Etang",
+   "slug": "molinere-and-grand-etang",
+   "resumo": "O primeiro parque de esculturas submarinas do mundo, numa baía rasa de Granada, e, no alto da ilha, um lago dentro de um vulcão extinto, cercado de floresta e cachoeiras.",
+   "titulo-seo": "Esculturas de Molinere e Grand Etang, Granada: guia do parque submarino e da floresta | WAS",
+   "descricao-seo": "Guia de Granada em 2026: parque de esculturas submarinas de Molinere, lago de Grand Etang, cachoeiras Seven Sisters, naufrágio Bianca C, como chegar, melhor época, custos e história.",
+   "foto-principal": {
+    "url": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Great_Anse_beach__Grenada-ab41326e-1600.webp",
+    "alt": "Praia de Grand Anse, em Granada: areia clara, mar azul-turquesa e coqueiros sob um céu com nuvens"
+   },
+   "icone-do-cabecalho": {
+    "fileId": "6b0c6a063e4266c4b61517fb",
+    "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6a063e4266c4b61517fb_6b0c68c90e75ea9f68d8df40_perereca-mergulho.svg"
+   },
+   "categorias": "Mergulho, Parques nacionais, Trekking",
+   "continente": "b1781d39465414bac2f2d14da0d8927e",
+   "publicado-em": "2026-12-13T12:00:00.000Z",
+   "atualizado-em": "2026-12-13T12:00:00.000Z"
+  }
+ },
+ {
+  "cmsLocaleIds": [
+   "64deae2f4b5dc28b318084c2"
+  ],
+  "isDraft": false,
+  "fieldData": {
+   "name": "Harrison’s Cave",
+   "slug": "harrisons-cave",
+   "resumo": "Uma caverna de calcário com riachos, quedas-d’água e salões de estalactites no coração de Barbados, percorrida num bondinho elétrico, numa ilha de corais com história de navegadores.",
+   "titulo-seo": "Harrison’s Cave, Barbados: guia da caverna e da ilha | WAS",
+   "descricao-seo": "Guia de Harrison’s Cave em 2026: passeio de bonde e de aventura, Welchman Hall Gully, Animal Flower Cave, Bridgetown e a Garrison (Unesco), como chegar, melhor época, custos e história.",
+   "foto-principal": {
+    "url": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Harrisons_Cave__6835262484_-8cad3101-1600.webp",
+    "alt": "Lago de água clara dentro de Harrison’s Cave, cercado de paredes de calcário e estalactites iluminadas"
+   },
+   "icone-do-cabecalho": {
+    "fileId": "6b0c6b727cea50ef88efe0de",
+    "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6b727cea50ef88efe0de_6b0c68bf08995e04711b1d72_perereca-caverna.svg"
+   },
+   "categorias": "Cavernas, Patrimônio histórico",
+   "continente": "b1781d39465414bac2f2d14da0d8927e",
+   "publicado-em": "2026-12-13T12:00:00.000Z",
+   "atualizado-em": "2026-12-13T12:00:00.000Z"
+  }
+ },
+ {
+  "cmsLocaleIds": [
+   "64deae2f4b5dc28b318084c2"
+  ],
+  "isDraft": false,
+  "fieldData": {
+   "name": "Nelson’s Dockyard",
+   "slug": "nelsons-dockyard",
+   "resumo": "O único estaleiro georgiano ainda em funcionamento no mundo, num porto escondido de Antígua onde Horatio Nelson serviu, e, na ilha vizinha de Barbuda, a maior colônia de fragatas do Caribe.",
+   "titulo-seo": "Nelson’s Dockyard e English Harbour, Antígua: guia do Patrimônio Mundial e das fragatas de Barbuda | WAS",
+   "descricao-seo": "Guia de Nelson’s Dockyard em 2026: English Harbour, Shirley Heights, trilhas, regatas, colônia de fragatas de Barbuda, como chegar, melhor época, custos e história de Nelson em Antígua.",
+   "foto-principal": {
+    "url": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Antigua_Shirley_s_Heights_English_Harbour-f2596a5c-1600.webp",
+    "alt": "Vista de English Harbour do alto de Shirley Heights: baías azuis cercadas de morros verdes, com veleiros ancorados"
+   },
+   "icone-do-cabecalho": {
+    "fileId": "6b0c6a063e4266c4b61517fe",
+    "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6a063e4266c4b61517fe_6b0c68cc01bb4a25ba90f0e5_perereca-parque-nacional.svg"
+   },
+   "categorias": "Patrimônio Mundial, Patrimônio histórico, Vela",
+   "continente": "b1781d39465414bac2f2d14da0d8927e",
+   "publicado-em": "2026-12-13T12:00:00.000Z",
+   "atualizado-em": "2026-12-13T12:00:00.000Z",
+   "exploradores-que-passaram-por-aqui": [
+    "6b0856235f93b80c34cee04c"
+   ]
+  }
+ },
+ {
+  "cmsLocaleIds": [
+   "64deae2f4b5dc28b318084c2"
+  ],
+  "isDraft": false,
+  "fieldData": {
+   "name": "Fortaleza de Brimstone Hill",
+   "slug": "brimstone-hill-fortress",
+   "resumo": "Uma fortaleza britânica do século 18 no alto de um morro vulcânico, Patrimônio Mundial, e, em volta, as trilhas até a cratera do monte Liamuiga e o cume de Névis.",
+   "titulo-seo": "Fortaleza de Brimstone Hill, São Cristóvão e Névis: guia do Patrimônio Mundial e das trilhas | WAS",
+   "descricao-seo": "Guia de Brimstone Hill em 2026: a fortaleza e o cerco de 1782, subida à cratera do monte Liamuiga, Nevis Peak, trem panorâmico, como chegar, melhor época, custos e história.",
+   "foto-principal": {
+    "url": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Brimstone_Hill_Fortress_National_Park_-_51014292952-a465da75-1600.webp",
+    "alt": "Vista aérea da fortaleza de Brimstone Hill: muralhas de pedra escura e um pátio verde no alto de um morro, com o mar azul ao fundo"
+   },
+   "icone-do-cabecalho": {
+    "fileId": "6b0c6a063e4266c4b61517fe",
+    "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6a063e4266c4b61517fe_6b0c68cc01bb4a25ba90f0e5_perereca-parque-nacional.svg"
+   },
+   "categorias": "Patrimônio Mundial, Patrimônio histórico, Trekking",
+   "continente": "b1781d39465414bac2f2d14da0d8927e",
+   "publicado-em": "2026-12-13T12:00:00.000Z",
+   "atualizado-em": "2026-12-13T12:00:00.000Z",
+   "exploradores-que-passaram-por-aqui": [
+    "6b0856235f93b80c34cee04c"
+   ]
+  }
+ }
+]
