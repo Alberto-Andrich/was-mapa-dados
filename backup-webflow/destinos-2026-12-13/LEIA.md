@@ -84,3 +84,24 @@
 | Testemunho de sedimentos | 30 m, tirado em 2022, 5.700 anos de tempestades; publicado em 2025 | Univ. Frankfurt, ScienceDaily |
 | Mergulho | até ~40 m, ~8 min de fundo; travessia de 2 a 3 h; melhor época de abril a junho | Dive Planner Pro, Dive the World, AAA |
 | Taxas | US$ 30 (Blue Hole) + US$ 10 (Half Moon Caye) = US$ 40 em dinheiro; passeio ~US$ 300 | belizing.com, Matador |
+
+## Atualização de 13/12/2026, 14:50 UTC: tentativa de criar no Webflow
+- O Alberto aprovou criar o item e publicá-lo no espelho.
+- **A criação foi bloqueada pela checagem de permissões desta sessão.** Por isso, nada foi criado nem alterado no Webflow:
+  - nenhum item novo;
+  - o Canal do Panamá não mudou;
+  - o perfil de Cousteau não mudou.
+- O arquivo `great-blue-hole-para-criar.json` é o rascunho final pronto para enviar, sem marcadores:
+  - a foto principal vai por URL da NASA: `https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/imagerecords/37000/37741/greatbluehole_ali_2009083_lrg.jpg?w=1600`, que o Webflow baixa sozinho;
+  - a legenda diz "Imagem: NASA Earth Observatory (Jesse Allen, EO-1/ALI), domínio público", nas 4 línguas;
+  - a frase sobre os restos dos dois mergulhadores em 2018 foi mantida.
+- Depois de criar o item, troque no `corpo` das 4 línguas a URL da NASA pela URL hospedada no Webflow, lida de `foto-principal.url`.
+
+### Valores atuais, guardados antes de qualquer mudança
+- **Canal do Panamá** (`6b097e9384c76d636ba9f2bc`): `continente` = `238e0940e5cb58e657aef7cd81ef2c80` (América do Norte) nas 4 línguas (PT, EN, ES, FR). O item está publicado (`isDraft` false).
+- **Jacques Cousteau** (`6b0855d83bc97bf13e5cef36`, coleção `6b0837c0a87db1ef502abe95`): `lugares-por-onde-passou` = `["6b08561cb5c58cdaf4ca77e9", "6b0864fb1b89e1888a781837"]`, igual nas 4 línguas.
+
+### Como desfazer (quando as mudanças forem feitas)
+- **Item novo:** passe-o para rascunho com `isDraft: true` ou `unpublish_collection_items`. Nunca apague.
+- **Canal do Panamá:** volte o `continente` para `238e0940e5cb58e657aef7cd81ef2c80` nas 4 línguas.
+- **Cousteau:** volte `lugares-por-onde-passou` para a lista acima nas 4 línguas.
