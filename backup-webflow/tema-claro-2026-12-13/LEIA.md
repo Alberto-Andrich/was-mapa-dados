@@ -67,3 +67,12 @@ Quem tiver escolhido um tema fica com a chave `wasTema` no localStorage; sem o s
 - Única mudança no HEAD: `tema-1.1.5.js` -> `tema-1.1.6.js` (e o comentário da linha 1).
 - Backup das 2 linhas anteriores: `site-head-antes-1.1.6.html`.
 - Como desfazer: recolocar essas 2 linhas no HEAD e publicar só o espelho.
+
+## 1.1.13 (13/12/2026, ~15h20)
+- **O que mudou:** a 1.1.13 é igual à 1.1.12 e só acrescenta um carregador que injeta `v1/cards/cards-1.0.0.js` (Worker) em todas as páginas.
+- **O que o cards faz:** se a cópia leve `/v1/leves/` de uma foto de card não existir, tenta o outro tamanho e depois volta ao original. Também mostra o crédito da foto como uma faixa de uma linha sobre a base da imagem.
+- **Carga dupla:** fica impedida pelas travas `__wasCardsLoader` e `WASCARDS`.
+- **HEAD:** só as 2 primeiras linhas foram trocadas, de 1.1.12 para 1.1.13. O resto ficou idêntico, conferido depois de gravar.
+- **Publicação:** só no espelho, na tarefa 5b4345ab.
+- **Conferido no espelho:** sem fotos quebradas na home, em /mundo-was/grandes-exploradores-polos (30 créditos em faixa), em /guias-de-destino e em /destinations/tikal.
+- **Como desfazer:** trocar as 2 primeiras linhas do HEAD pelas de `site-head-antes-1.1.13.html` (volta à 1.1.12) e publicar só o espelho.
