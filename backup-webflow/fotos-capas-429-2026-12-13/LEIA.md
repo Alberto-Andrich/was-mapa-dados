@@ -21,3 +21,6 @@ A partir das 14h32, o Wikimedia passou a responder "429 Too many requests" a tod
 
 ## Como desfazer
 Copie de volta `commons.py` e `fotos-capas.yml` desta pasta para os lugares originais e faça o commit.
+
+## Rodada manual extra (15h35)
+O arquivo `.github/workflows/fotos-capas-agora.yml` só roda manualmente (workflow_dispatch) e fica em outro grupo de concorrência, para não esperar a rodada antiga presa. Para desfazer, apague o arquivo.
