@@ -1,0 +1,322 @@
+/* WAS tema claro/escuro 1.1.2 (13/12/2026)
+   1.1.2 (Alberto 13h29): caixa "Ajude a melhorar este conteudo": no claro fundo branco puro e contorno fino
+   nos 4 lados; no ESCURO tambem sem a faixa vermelha grossa a esquerda (contorno fino igual nos 4 lados,
+   rgb(38,45,55)). E a unica mudanca deliberada no tema escuro.
+   1.1.1: revisao tardia (no load, 2,5 s e 6 s) para estilos que chegam depois do primeiro passo: fundo
+   que era transparente e ficou escuro e marcado de novo; texto marcado que agora esta sobre botao vermelho
+   volta ao branco original (ex.: "Ver todo o Radar" na capa).
+   1.1.0 (fase 2): tema claro no site todo, menos o Mapa da aventura e a pagina Linha do tempo. Alem do CSS
+   por classe da fase 1, um passo automatico marca (data-tc*) fundos, textos, bordas e icones escuros a partir
+   das cores originais; fotos, veus sobre fotos, mapas, cabecalho e rodape ficam como estao. No claro, todo
+   botao (inclusive contorno, chip, aba, anterior/proximo) fica vermelho com texto branco no hover.
+   1.0.2: "Gostou? Compartilhe..." legivel no claro; caixa "Ajude a melhorar este conteudo" clara no claro;
+   botao Compartilhar fica vermelho com texto branco no hover (claro e escuro); todos os botoes vermelhos
+   ganham hover (brilho, sombra, leve subida) e foco visivel; texto de botao nunca selecionavel (site todo).
+   1.0.1: botao em todas as paginas (menos o Mapa da aventura); fora da fase 1 o botao guarda a escolha
+   e mostra um aviso "chega em breve"; botao Compartilhar legivel no claro; barra do topo escura e solida no claro.
+   Um so arquivo: estado do tema + CSS do tema claro + botao sol/lua no cabecalho.
+   Colocar no HEAD do site (sincrono, sem defer/async) para nao piscar:
+   <script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/tema/tema-1.1.2.js"></script>
+   Desfazer: tirar essa linha do custom code do site. Detalhes em v1/tema/LEIA.md */
+(function(){
+var D=document,H=D.documentElement,K='wasTema';
+/* ---------- 1. estado (sincrono, antes do corpo da pagina) ---------- */
+var path=location.pathname.replace(/^\/(en|es|fr)(?=\/|$)/,'').replace(/\/+$/,'')||'/';
+var LG=(location.pathname.match(/^\/(en|es|fr)(?=\/|$)/)||[])[1]||'pt';
+/* Fase 1: paginas onde o tema claro vale. O resto do site continua escuro. */
+var FORA=/^\/mundo-was\/mapa-da-aventura(\/|$)|^\/sobre-a-was\/linha-do-tempo(\/|$)/;
+var DENTRO=/^\/(mundo-was|destinations|explorers|historic-expeditions|aventureiros-e-exploradores|guias-de-destino|sobre-a-was)(\/|$)/;
+var MAPA=/^\/mundo-was\/mapa-da-aventura(\/|$)/.test(path);
+var pag=!FORA.test(path);/* 1.1.0: fase 2, site todo */
+function guardado(){try{var v=localStorage.getItem(K);return v==='claro'||v==='escuro'?v:null}catch(e){return null}}
+var mq=window.matchMedia?matchMedia('(prefers-color-scheme: light)'):null;
+function preferido(){return guardado()||(mq&&mq.matches?'claro':'escuro')}
+function aplicar(t){H.setAttribute('data-tema',t)}
+aplicar(preferido());
+if(pag)H.setAttribute('data-tema-pag','1');
+
+/* ---------- 1b. passo automatico (fase 2) ---------- */
+var EXC='header,footer,.footer-section,.menu-topbar,.menu-masterdiv,.menu-menutrigger,.menu-homelink,[class^="wn"],[class*=" wn-"],.wascapa,#linha-do-tempo,.wasmapa,[data-mm],.dw-fig-map,.ds-fig-map,.pg-avex-section,.tema-escuro,.was-tema-aviso,.was-tema-solto,.leaflet-container,.maplibregl-map,.mapboxgl-map,.cesium-viewer,iframe,video,canvas,script,style,noscript,template';
+var MID=new WeakMap();/* elemento -> {L:lum original, a:alpha, cor:true se bg colorido/vermelho, url:true} */
+function rgba(c){var m=c&&c.match(/[\d.]+/g);if(!m)return null;return [+m[0],+m[1],+m[2],m[3]===undefined?1:+m[3]]}
+function lum(r){return (0.2126*r[0]+0.7152*r[1]+0.0722*r[2])/255}
+function sat(r){var mx=Math.max(r[0],r[1],r[2]),mn=Math.min(r[0],r[1],r[2]);return mx-mn}
+function excl(e){return !!(e.closest&&e.closest(EXC))}
+function info(e){var i=MID.get(e);if(i)return i;var cs=getComputedStyle(e),c=rgba(cs.backgroundColor)||[0,0,0,0],bi=cs.backgroundImage||'';
+ i={L:lum(c),a:c[3],cor:sat(c)>70,url:bi.indexOf('url(')>=0,grad:bi.indexOf('gradient')>=0,pos:cs.position,c:c};
+ if(i.grad&&!i.url){var gs=bi.match(/rgba?\([^)]*\)/g)||[],sm=0,nn=0;gs.forEach(function(g){var q=rgba(g);if(q&&q[3]>0.3){sm+=lum(q);nn++}});i.gL=nn?sm/nn:1}
+ /* foto colocada num ::before/::after (nao aparece no DOM) */
+ if(!i.url&&e.nodeType===1&&e.tagName!=='HTML'&&e.tagName!=='BODY'&&e.offsetWidth>200){try{var b1=getComputedStyle(e,'::before').backgroundImage,b2=getComputedStyle(e,'::after').backgroundImage;if((b1&&b1.indexOf('url(')>=0)||(b2&&b2.indexOf('url(')>=0))i.url=true}catch(x){}}
+ MID.set(e,i);return i}
+function opaco(i){return i.a>=0.85||i.url}
+/* fundo efetivo (ancestral mais proximo com cor opaca ou imagem) */
+function fundo(e){for(var p=e;p&&p.nodeType===1;p=p.parentElement){var i=info(p);if(opaco(i))return p}return null}
+function absAte(e,stop){for(var p=e;p&&p!==stop&&p.nodeType===1;p=p.parentElement){var q=getComputedStyle(p).position;if(q==='absolute'||q==='fixed')return true}return false}
+function sobreUrl(p){for(;p&&p.nodeType===1;p=p.parentElement){var i=info(p);if(i.url)return true;if(i.a>=0.85)return false}return false}
+var CF=new WeakMap();
+/* camada de foto absoluta (img/video ou fundo url) cobrindo a maior parte de f: o texto por cima fica como esta */
+function camadaFoto(f){if(!f||f===D.body)return null;if(CF.has(f))return CF.get(f);var R=f.getBoundingClientRect(),A=R.width*R.height,achou=null;
+ if(A>0){var cand=f.querySelectorAll(':scope > *, :scope > * > *');for(var k=0;k<cand.length&&!achou;k++){var c=cand[k],q=getComputedStyle(c);if(q.position!=='absolute'&&q.position!=='fixed')continue;
+  var foto=c.tagName==='IMG'||c.tagName==='VIDEO'||c.tagName==='PICTURE'||(q.backgroundImage||'').indexOf('url(')>=0;if(!foto)continue;
+  var rr=c.getBoundingClientRect();if(corrRect(R,rr)>=A*0.6)achou=c}}
+ CF.set(f,achou);return achou}
+function corrRect(a,b){var x=Math.max(0,Math.min(a.right,b.right)-Math.max(a.left,b.left)),y=Math.max(0,Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top));return x*y}
+var VW=0;
+var IMGS=null;
+function lerImgs(){IMGS=[];[].forEach.call(D.querySelectorAll('img,picture,video,canvas,iframe,[style*="url("]'),function(e){var r=e.getBoundingClientRect();if(r.width>40&&r.height>40)IMGS.push([e,r])})}
+function sobreImg(e,r,dentroDe){var A=r.width*r.height;if(!A)return false;if(!IMGS)lerImgs();for(var k=0;k<IMGS.length;k++){var im=IMGS[k];if(im[0]===e||e.contains(im[0])||im[0].contains(e))continue;if(dentroDe&&!dentroDe.contains(im[0]))continue;if(corrRect(r,im[1])>=A*0.4)return true}
+ /* fundos com url() vindos de CSS (nao inline): procura nos ancestrais posicionados */
+ return false}
+var fila=[],rodando=false,MC=null,ERR=0;
+/* proximo lote sem esperar o relogio (setTimeout fica lento em aba de fundo) */
+function depois(f){if(window.MessageChannel){if(!MC){MC=new MessageChannel();MC.port1.onmessage=function(){var g=MC.f;MC.f=null;g&&g()}}MC.f=f;MC.port2.postMessage(0)}else setTimeout(f,0)}
+function processar(raiz){
+ if(!raiz||raiz.nodeType!==1)return;
+ if(!raiz.hasAttribute('data-tcok'))fila.push(raiz);
+ [].push.apply(fila,[].slice.call(raiz.querySelectorAll('*:not([data-tcok])')));
+ if(!rodando){rodando=true;IMGS=null;VW=Math.max(D.documentElement.clientWidth,320);lote()}}
+function lote(){var t0=Date.now();while(fila.length&&Date.now()-t0<12){try{um(fila.shift())}catch(x){ERR++;if(ERR<4&&window.console)console.warn('WAS tema',x)}}
+ if(fila.length)depois(lote);else{rodando=false;IMGS=null}}
+function um(e){
+  if(!e||e.nodeType!==1||e.hasAttribute('data-tcok')||!e.isConnected)return;
+  var t=e.tagName;if(t==='SCRIPT'||t==='STYLE')return;
+  if(excl(e)){e.setAttribute('data-tcok','x');[].forEach.call(e.querySelectorAll('*'),function(k){k.setAttribute('data-tcok','x')});return}
+  var r=e.getBoundingClientRect();
+  if(!r.width&&!r.height&&t!=='BODY')return;/* escondido agora: volta a ser olhado depois de um clique */
+  e.setAttribute('data-tcok','1');
+  var cs=getComputedStyle(e),i=info(e);
+  /* 1. fundo */
+  if(!i.url&&!i.cor&&t!=='HTML'&&((i.a>0.3&&i.L<0.25)||(i.grad&&i.gL<0.3))){
+   var abs=(i.pos==='absolute'||i.pos==='fixed');
+   if(((abs||i.a<0.95||i.grad)&&(sobreUrl(e.parentElement)||sobreImg(e,r,null)))||camadaFoto(e)){/* veu sobre foto: fica escuro */}
+   else{
+    var pai=e.parentElement?fundo(e.parentElement):null,pi=pai?info(pai):null;
+    var tipo;
+    if(t==='INPUT'||t==='TEXTAREA'||t==='SELECT')tipo='in';
+    else if(pi&&!pi.url&&Math.abs(pi.L-i.L)<0.012&&pi.a>=0.85)tipo='inh';
+    else if(t==='BODY'||r.width>=VW*0.85)tipo=(i.L<0.03?'bg':'alt');
+    else tipo='card';
+    e.setAttribute('data-tc',tipo);if(i.grad)e.setAttribute('data-tcg','1')}
+  }
+  /* 2. botoes (pilulas, chips, CTAs, abas, anterior/proximo) */
+  if((t==='A'||t==='BUTTON'||e.getAttribute('role')==='button'||e.getAttribute('role')==='tab'||(t==='INPUT'&&/submit|button/.test(e.type)))&&r.height>=18&&r.height<=72&&r.width<=460&&r.width>=18){
+   var bw=parseFloat(cs.borderTopWidth)+parseFloat(cs.borderBottomWidth)+parseFloat(cs.borderLeftWidth),bc=rgba(cs.borderTopColor)||[0,0,0,0];
+   var txt=(e.innerText||e.value||'').trim();
+   var temBorda=bw>=1&&bc[3]>0.12,temFundo=i.a>0.2;
+   var fb=fundo(e.parentElement||e),cfb=fb&&camadaFoto(fb);
+   if((temBorda||temFundo)&&txt.length<=60&&!(absAte(e,null)&&sobreImg(e,r,null))&&!(cfb&&!cfb.contains(e)&&(function(){var q=cfb.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;return x>=q.left&&x<=q.right&&y>=q.top&&y<=q.bottom})())){
+    var vermelho=temFundo&&i.cor&&i.c[0]>i.c[1]+60;
+    e.classList.add(vermelho?'tc-btnr':'tc-btn');if(temFundo&&!vermelho)e.setAttribute('data-tcbf','1');if(temBorda)e.setAttribute('data-tcbc','1')}
+  }
+  /* 3. texto */
+  var temTexto=false;for(var n=e.firstChild;n;n=n.nextSibling){if(n.nodeType===3&&/\S/.test(n.nodeValue)){temTexto=true;break}}
+  var ehSvg=(e instanceof SVGElement);
+  if(temTexto||ehSvg){
+   var f=fundo(e),fi=f?info(f):null;
+   if(f&&!fi.url&&!(fi.cor&&f!==D.body)&&!(e.closest('.tc-btnr'))&&!(absAte(e,f)&&sobreImg(e,r,f))&&!(absAte(e,null)&&sobreUrl(e.parentElement)&&!f.hasAttribute('data-tc'))&&!((function(){var cf=camadaFoto(f);if(!cf||cf.contains(e))return false;var q=cf.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2;return x>=q.left&&x<=q.right&&y>=q.top&&y<=q.bottom})())){
+    var escuroFundo=fi.L<0.25||f.hasAttribute('data-tc')||(f.closest&&f.closest('[data-tc]'));
+    if(escuroFundo||fi.L>0.6){
+     if(temTexto){var c=rgba(cs.color);if(c){var L=lum(c),s=sat(c),k=null;
+      if(s>80&&c[0]>c[1]+50)k=L>0.3?'v':null;
+      else if(s>80)k=L>0.45?'sc':null;
+      else if(L>0.8)k='tx';else if(L>0.55)k='sc';else if(L>0.32)k='mu';
+      if(k)e.setAttribute('data-tct',k)}}
+     if(ehSvg){var fc=rgba(cs.fill),sc=rgba(cs.stroke);
+      if(fc&&fc[3]>0.3&&lum(fc)>0.75&&sat(fc)<40&&e.getAttribute('fill')!=='none')e.setAttribute('data-tcf','1');
+      if(sc&&sc[3]>0.3&&lum(sc)>0.75&&sat(sc)<40)e.setAttribute('data-tcs','1')}
+    }
+   }
+  }
+  /* 4. bordas claras/translucidas ou escuras dentro de areas que clareiam */
+  var bwa=parseFloat(cs.borderTopWidth)+parseFloat(cs.borderRightWidth)+parseFloat(cs.borderBottomWidth)+parseFloat(cs.borderLeftWidth);
+  if(bwa>0&&(e.hasAttribute('data-tc')||e.closest('[data-tc]'))){var b=rgba(cs.borderBottomColor)||rgba(cs.borderTopColor);if(b&&b[3]>0&&sat(b)<60&&(lum(b)>0.45||lum(b)<0.25))e.setAttribute('data-tcb','1')}
+}
+var PA='html[data-tema="claro"][data-tema-pag]:not(#tc_a):not(#tc_b)',PB='html[data-tema="claro"][data-tema-pag]';
+var CSSA=[
+PA+' body{background-color:#f7f5f0!important}',
+PA+' [data-tc="bg"]{background-color:#f7f5f0!important}',
+PA+' [data-tc="alt"]{background-color:#efece5!important}',
+PA+' [data-tc="card"]{background-color:#fff!important;box-shadow:0 0 0 1px #d9d4ca}',
+PA+' [data-tc="inh"]{background-color:transparent!important}',
+PA+' [data-tc="in"]{background-color:#fff!important;color:#1a1d21!important;border-color:#c9c4b8!important}',
+PA+' [data-tc="in"]::placeholder{color:#5f6873!important}',
+PA+' [data-tcg]{background-image:none!important}',
+PA+' [data-tct="tx"]{color:#1a1d21!important}',
+PA+' [data-tct="sc"]{color:#4a5361!important}',
+PA+' [data-tct="mu"]{color:#5f6873!important}',
+PA+' [data-tct="v"]{color:#a3180f!important}',
+PA+' [data-tcf]{fill:#1a1d21!important}',
+PA+' [data-tcs]{stroke:#1a1d21!important}',
+PB+' [data-tcb]{border-color:#d9d4ca}',
+/* botoes no claro: base legivel; hover vermelho com texto branco */
+PA+' .tc-btn.tc-btn{color:#1a1d21!important}',
+PA+' .tc-btn.tc-btn[data-tcbc]{border-color:#c9c4b8!important}',
+PA+' .tc-btn.tc-btn:is([aria-selected="true"],[aria-pressed="true"],[aria-current]:not([aria-current="false"]),.w--current,.is-active,.active,.on,.sel,.ativo){color:#a3180f!important;border-color:#a3180f!important}',
+PA+' .tc-btn.tc-btn:is([data-tcbf],[data-tcbc]):is([aria-selected="true"],[aria-pressed="true"],[aria-current]:not([aria-current="false"]),.w--current,.is-active,.active,.on,.sel,.ativo){background-color:#a3180f!important;color:#fff!important}',
+PA+' .tc-btn.tc-btn:is([data-tcbf],[data-tcbc]):is([aria-selected="true"],[aria-pressed="true"],[aria-current]:not([aria-current="false"]),.w--current,.is-active,.active,.on,.sel,.ativo) *{color:#fff!important}',
+PA+' .tc-btn[data-tcbf]{background-color:#fff!important}',
+PA+' .tc-btn.tc-btn *:not(svg):not(svg *){color:inherit!important}',
+PA+' .tc-btn.tc-btn [data-tcs]{stroke:currentColor!important}',
+PA+' .tc-btn.tc-btn [data-tcf]{fill:currentColor!important}',
+'html[data-tema="claro"]:not(#tc_a):not(#tc_b) .tc-btn.tc-btn{cursor:pointer;transition:background-color .15s ease,border-color .15s ease,color .15s ease}',
+'html[data-tema="claro"]:not(#tc_a):not(#tc_b) :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible){background-color:#a3180f!important;border-color:#a3180f!important;color:#fff!important;background-image:none!important}',
+'html[data-tema="claro"]:not(#tc_a):not(#tc_b) :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible) *{color:#fff!important}',
+'html[data-tema="claro"]:not(#tc_a):not(#tc_b) :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible) :is(svg,svg *):not([fill="none"]):not([stroke]){fill:#fff!important}',
+'html[data-tema="claro"]:not(#tc_a):not(#tc_b) :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible) :is(svg,svg *)[stroke]:not([stroke="none"]),html[data-tema="claro"] :is(.tc-btn.tc-btn,.tc-btnr.tc-btnr):is(:hover,:focus-visible) [data-tcs]{stroke:#fff!important}',
+'html[data-tema="claro"]:not(#tc_a):not(#tc_b) .tc-btnr.tc-btnr:hover{background-color:#8a140c!important;border-color:#8a140c!important}'
+];
+
+function revisar(){
+ [].forEach.call(D.querySelectorAll('[data-tcok="1"]:not([data-tc])'),function(e){var i=MID.get(e);if(!i||i.a>0.3||i.url)return;var cs=getComputedStyle(e),c=rgba(cs.backgroundColor);
+  if(c&&c[3]>0.3&&lum(c)<0.25&&sat(c)<=70){MID.delete(e);e.removeAttribute('data-tcok');[].forEach.call(e.querySelectorAll('[data-tcok="1"]'),function(k){MID.delete(k);k.removeAttribute('data-tcok');k.removeAttribute('data-tct')})}});
+ [].forEach.call(D.querySelectorAll('[data-tct]'),function(e){for(var p=e;p&&p!==D.body;p=p.parentElement){var c=rgba(getComputedStyle(p).backgroundColor);if(c&&c[3]>=0.85){if(sat(c)>70&&c[0]>c[1]+60&&!p.hasAttribute('data-tc')&&!p.closest('.tc-btn')){e.removeAttribute('data-tct');if(/^(A|BUTTON)$/.test(p.tagName))p.classList.add('tc-btnr')}break}}});
+ processar(D.body)}
+function autoClaro(){
+ if(!pag)return;
+ processar(D.body);
+ var pend=[],tm=0;
+ new MutationObserver(function(ms){for(var a=0;a<ms.length;a++){var ad=ms[a].addedNodes;for(var b=0;b<ad.length;b++)if(ad[b].nodeType===1)pend.push(ad[b])}
+  clearTimeout(tm);tm=setTimeout(function(){var l=pend;pend=[];l.forEach(function(n){if(n.isConnected)processar(n)})},120)}).observe(D.body,{childList:true,subtree:true});
+ /* elementos que estavam escondidos (abas, janelas, menus de filtro) */
+ D.addEventListener('click',function(){setTimeout(function(){processar(D.body)},350)},true);
+ window.addEventListener('load',function(){setTimeout(revisar,300)});
+ setTimeout(revisar,2500);setTimeout(revisar,6000)}
+/* ---------- 2. CSS do tema claro (so vale com data-tema=claro E data-tema-pag) ---------- */
+var P='html[data-tema="claro"][data-tema-pag]';
+var SEC=':is(.dw-section,.ds-sec-alt,.dw-alt)';
+var ESC=':not(:where(.tema-escuro *,.wasmapa *,.dw-fig-map *,.ds-fig-map *,[data-mm] *,.wf-pn *,.we-lb *,.ds-lb *,iframe,video))';
+var CSS=CSSA.concat([
+/* paleta (para fases seguintes reaproveitarem) */
+'html[data-tema-pag]{--tc-bg:#f7f5f0;--tc-card:#ffffff;--tc-alt:#efece5;--tc-tx:#1a1d21;--tc-sc:#4a5361;--tc-mu:#5f6873;--tc-ln:#d9d4ca;--tc-v:#a3180f}',
+/* fundo da pagina onde ha conteudo do tema (entre secoes) */
+P+' body:has(.dw-section,.ds-sec-alt){background-color:var(--tc-bg)}',
+/* secoes */
+P+' .dw-section{background-color:var(--tc-bg);color:var(--tc-tx)}',
+P+' .ds-sec-alt,'+P+' .dw-alt,'+P+' .dw-section.dw-alt{background-color:var(--tc-alt);color:var(--tc-tx)}',
+/* texto sem classe dentro das secoes (rich text, embeds): especificidade baixa de proposito */
+P+' :where(.dw-section,.ds-sec-alt,.dw-alt) :where(h1,h2,h3,h4,h5,h6,p,li,blockquote,figcaption,dt,dd,td,th,strong,em,b)'+ESC+'{color:inherit}',
+/* cartoes e blocos */
+P+' :is(.dw-card,.ds-card,.dw-facts,.dw-stat,.ds-note){background-color:var(--tc-card);box-shadow:0 0 0 1px var(--tc-ln)}',
+P+' :is(.dw-card,.ds-card,.dw-facts,.ds-note){border-top-color:var(--tc-v)}',
+P+' .dw-stat{border-left-color:var(--tc-v)}',
+P+' :is(.ds-m-hi,.ds-m-mid,.ds-m-lo){background-color:var(--tc-card);box-shadow:0 0 0 1px var(--tc-ln)}',
+P+' .ds-m-hi{color:var(--tc-tx);border-top-color:var(--tc-v)}',
+P+' .ds-m-mid{color:var(--tc-sc)}',
+P+' .ds-m-lo{color:var(--tc-mu)}',
+P+' .ds-key-hi{color:var(--tc-v)}',
+/* titulos e texto principal */
+P+' :is(.dw-h2,.dw-h3,.dw-lead,.dw-card-h,.dw-stat-n,.dw-fact-v,.dw-quote,.eq-h3,.eq-name,.eq-place,.eq-box-t,.eq-sub,.eq-item-t,.ds-more){color:var(--tc-tx)}',
+P+' :is(.dw-h2,.dw-quote){border-left-color:var(--tc-v)}',
+P+' :is(.dw-p,.dw-tl-t,.ds-note){color:var(--tc-tx)}',
+P+' :is(.dw-card-p,.ds-list,.eq-names){color:var(--tc-sc)}',
+P+' :is(.dw-kicker,.dw-cap,.dw-small,.dw-fact-l,.dw-quote-src,.dw-stat-t,.ds-meta,.eq-role){color:var(--tc-mu)}',
+P+' .eq-item{border-top-color:var(--tc-ln)}',
+/* linha do tempo dentro dos destinos/perfis */
+P+' :is(.dw-tl,.ds-tl){border-left-color:var(--tc-v)}',
+P+' .dw-tl-y{color:var(--tc-v)}',
+P+' .dw-tl-dot{background-color:var(--tc-bg);border-color:var(--tc-v)}',
+P+' :is(.ds-sec-alt,.dw-alt) .dw-tl-dot{background-color:var(--tc-alt)}',
+/* links e botoes */
+P+' .dw-link,'+P+' :is(.dw-p,.dw-lead,.dw-small,.dw-tl-t,.dw-card-p,.dw-fact-v,.dw-cap,.ds-list,.ds-note,.eq-names) a:not(.dw-btn),'+P+' :where(.dw-section,.ds-sec-alt,.dw-alt) .w-richtext a'+ESC+'{color:var(--tc-v)!important;text-decoration-color:rgba(163,24,15,.45)!important}',
+P+' .dw-card-more{color:var(--tc-v);text-decoration-color:var(--tc-v)}',
+P+' .dw-btn{background-color:var(--tc-v);color:#fff}',
+P+' .dw-nav-a{color:var(--tc-tx);border-color:#cfc8bc;background-color:transparent}',
+P+' .dw-nav-a:hover,'+P+' .dw-nav-a:focus-visible{border-color:var(--tc-v);color:var(--tc-v)}',
+P+' :where(.dw-section,.ds-sec-alt,.dw-alt) :is(a,button):focus-visible{outline-color:var(--tc-tx)}',
+/* Grandes exploradores: filtro por pais (CSS da propria pagina, no head dela) */
+P+' #paises .gp-chip{background:var(--tc-card);color:var(--tc-tx);border-color:#cfc8bc}',
+P+' #paises .gp-chip:hover{border-color:var(--tc-v)}',
+P+' #paises .gp-chip[aria-pressed="true"]{background:var(--tc-v);border-color:var(--tc-v);color:#fff}',
+P+' #paises .gp-card{background:var(--tc-card);color:var(--tc-tx);border-top-color:var(--tc-v);box-shadow:0 0 0 1px var(--tc-ln)}',
+P+' #paises .gp-card i,'+P+' #paises .gp-hint{color:var(--tc-sc)}',
+/* fotos de cartao sem foto carregada nao ficam pretas */
+P+' :is(.ds-card-img,.dw-card-img){background-color:var(--tc-alt)}',
+/* barra do topo: sempre escura e solida (sem o cinza translucido sobre o fundo claro) */
+P+' .menu-topbar{background-color:#000!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}',
+/* botao Compartilhar (wl-shb) legivel no claro */
+P+' .wl-shb button'+ESC+'{color:var(--tc-tx)!important;border-color:#c9c4b8!important;background-color:transparent!important}',
+P+' .wl-shb button'+ESC+' svg{stroke:currentColor!important;color:inherit!important}',
+P+' .wl-shb button'+ESC+':hover,'+P+' .wl-shb button'+ESC+':focus-visible{background-color:var(--tc-v)!important;border-color:var(--tc-v)!important;color:#fff!important}',
+/* 1.0.2: frase "Gostou? Compartilhe com quem ama aventura." mais escura no claro */
+P+' .wl-shb p'+ESC+'{color:var(--tc-sc)!important}',
+/* 1.0.2: caixa "Ajude a melhorar este conteudo" clara, acompanhando a pagina */
+/* 1.1.1 (Alberto 13h20): no claro, a caixa tem o mesmo contorno fino nos 4 lados (sem a faixa vermelha a esquerda) */
+P+' .wm-melhorar .in{background-color:#fff!important;border:1px solid var(--tc-ln)!important}',
+/* 1.1.2: no escuro (e onde o claro nao vale) a caixa tambem fica com contorno fino igual nos 4 lados */
+'.wm-melhorar .in{border-left-width:1px!important;border-left-color:rgb(38,45,55)!important}',
+P+' .wm-melhorar h2{color:var(--tc-tx)!important}',
+P+' .wm-melhorar p{color:var(--tc-sc)!important}',
+P+' .wm-melhorar button{color:var(--tc-tx)!important;border-color:var(--tc-v)!important}',
+P+' .wm-melhorar button:hover,'+P+' .wm-melhorar button:focus-visible{background-color:var(--tc-v)!important;color:#fff!important}',
+P+' .wm-melhorar button:focus-visible{outline-color:var(--tc-tx)!important}',
+/* areas que ficam escuras de proposito (mapas, video, lightbox): nada muda nelas */
+P+' :is(.wasmapa,.dw-fig-map,.ds-fig-map,[data-mm],.tema-escuro){color:#e6e6e6}',
+P+' :is(.dw-fig-map,.ds-fig-map) > figcaption,'+P+' :is(.dw-fig-map,.ds-fig-map) .dw-cap{color:var(--tc-mu)}',
+/* transicao so na hora de trocar, e nunca com movimento reduzido */
+'html.tema-anim[data-tema-pag] :is(body,.dw-section,.ds-sec-alt,.dw-alt,.dw-card,.ds-card,.dw-facts,.dw-stat){transition:background-color .25s ease,color .25s ease}',
+'@media (prefers-reduced-motion:reduce){html.tema-anim *{transition:none!important}}',
+/* 1.0.2 (site todo, claro e escuro): Compartilhar vira vermelho com texto branco no hover */
+'.wl-shb button{transition:background-color .15s ease,border-color .15s ease,color .15s ease}',
+'.wl-shb button:hover,.wl-shb button:focus-visible{background-color:#a3180f!important;border-color:#a3180f!important;color:#fff!important}',
+'.wl-shb button:hover svg,.wl-shb button:focus-visible svg{stroke:#fff!important;color:#fff!important}',
+/* 1.0.2: botoes vermelhos com hover claro e foco visivel */
+'.dw-btn,.rdh-btn,.rx-btn,.pgh-btn,.dah-btn,.wn-bmap,.w-button{cursor:pointer;transition:filter .15s ease,box-shadow .15s ease,transform .15s ease,background-color .15s ease}',
+':is(.dw-btn,.rdh-btn,.rx-btn,.pgh-btn,.dah-btn,.wn-bmap,.w-button):hover{filter:brightness(1.18);box-shadow:0 4px 14px rgba(163,24,15,.45);transform:translateY(-1px)}',
+':is(.dw-btn,.rdh-btn,.rx-btn,.pgh-btn,.dah-btn,.wn-bmap,.w-button):active{filter:brightness(.92);box-shadow:none;transform:none}',
+':is(.dw-btn,.rdh-btn,.rx-btn,.pgh-btn,.dah-btn,.wn-bmap,.w-button,.wn-apoie,.wl-shb button,.wm-melhorar button):focus-visible{outline:2px solid #fff;outline-offset:2px}',
+P+' :where(.dw-section,.ds-sec-alt,.dw-alt,.wl-shb,.wm-melhorar) :is(.dw-btn,.rdh-btn,.rx-btn,.pgh-btn,.dah-btn,.w-button,button):focus-visible{outline-color:var(--tc-tx)}',
+'@media (prefers-reduced-motion:reduce){:is(.dw-btn,.rdh-btn,.rx-btn,.pgh-btn,.dah-btn,.wn-bmap,.w-button):hover{transform:none}}',
+/* 1.0.2: texto de botao nunca selecionavel (nao vale para links dentro de texto) */
+':is(button,.w-button,[role=button],[role=tab],.w-tab-link,.dw-btn,.rdh-btn,.rx-btn,.pgh-btn,.dah-btn,.wn-bmap,.wn-apoie,.wn-ic,.dw-nav-a,.gp-chip,.hj,.was-tema-solto),:is(button,.w-button,[role=button],[role=tab],.dw-btn,.rdh-btn,.rx-btn,.pgh-btn,.dah-btn,.wn-bmap,.wn-apoie,.dw-nav-a) *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none}',
+/* botao */
+'.was-tema-solto{position:fixed;top:80px;right:12px;z-index:951;width:44px;height:44px;display:grid;place-items:center;border:0;border-radius:50%;background:rgba(11,15,20,.85);cursor:pointer;padding:0}',
+'.was-tema-solto svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}',
+'.was-tema-solto:focus-visible{outline:2px solid #fff;outline-offset:2px}',
+/* aviso "chega em breve" (paginas fora da fase 1) */
+'.was-tema-aviso{position:fixed;left:50%;bottom:24px;transform:translate(-50%,12px);z-index:9999;max-width:calc(100vw - 32px);padding:10px 16px;border-radius:8px;background:#1a1d21;color:#fff;font:500 14px/1.35 system-ui,-apple-system,Segoe UI,sans-serif;box-shadow:0 4px 18px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.18);opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;text-align:center}',
+'.was-tema-aviso.on{opacity:1;transform:translate(-50%,0)}',
+'@media (prefers-reduced-motion:reduce){.was-tema-aviso{transition:none}}'
+]).join('\n');
+window.WAS_TEMA_CSS=CSS;
+var st=D.createElement('style');st.id='was-tema-css';st.textContent=CSS;(D.head||H).appendChild(st);
+
+/* ---------- 3. botao sol/lua ---------- */
+var TX={pt:['Tema claro','Tema escuro','Usar tema claro','Usar tema escuro'],
+ en:['Light theme','Dark theme','Switch to light theme','Switch to dark theme'],
+ es:['Tema claro','Tema oscuro','Usar tema claro','Usar tema oscuro'],
+ fr:['Thème clair','Thème sombre','Passer au thème clair','Passer au thème sombre']}[LG];
+var EMBREVE={pt:'Tema claro chega em breve nesta página',en:'Light theme coming soon to this page',es:'El tema claro llegará pronto a esta página',fr:'Le thème clair arrive bientôt sur cette page'}[LG];
+var avisoEl=null,avisoT=0;
+function aviso(){if(!avisoEl){avisoEl=D.createElement('div');avisoEl.className='was-tema-aviso';avisoEl.setAttribute('role','status');avisoEl.setAttribute('aria-live','polite');D.body.appendChild(avisoEl)}
+ avisoEl.textContent=EMBREVE;void avisoEl.offsetWidth;avisoEl.classList.add('on');clearTimeout(avisoT);avisoT=setTimeout(function(){avisoEl.classList.remove('on')},3000)}
+var SOL='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>';
+var LUA='<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7z"/></svg>';
+var btn=null;
+function rotular(){if(!btn)return;var claro=H.getAttribute('data-tema')==='claro';
+ /* no escuro mostra o sol (vai para o claro); no claro mostra a lua */
+ btn.innerHTML=claro?LUA:SOL;btn.setAttribute('aria-label',claro?TX[3]:TX[2]);btn.title=claro?TX[1]:TX[0];btn.setAttribute('aria-pressed',claro?'true':'false')}
+function trocar(){var t=H.getAttribute('data-tema')==='claro'?'escuro':'claro';
+ H.classList.add('tema-anim');aplicar(t);try{localStorage.setItem(K,t)}catch(e){}rotular();
+ setTimeout(function(){H.classList.remove('tema-anim')},400);
+ /* fora da fase 1 a pagina continua escura: so guarda a escolha e avisa */
+ if(t==='claro'&&!H.hasAttribute('data-tema-pag'))aviso()}
+function criar(cls){var b=D.createElement('button');b.type='button';b.className=cls;b.addEventListener('click',trocar);btn=b;rotular();return b}
+function noCabecalho(){var a=D.querySelector('.wn-bar a.wn-ic[href*="search"]');if(!a)return false;
+ if(!D.querySelector('.wn-tema'))a.parentNode.insertBefore(criar('wn-ic wn-tema'),a.nextSibling);return true}
+function temConteudo(){return !!D.querySelector('.dw-section,.ds-sec-alt,.dw-wrap,#gp-list')}
+function montar(){
+ if(MAPA)return;
+ /* 1.0.1: o botao aparece em todas as paginas; o tema claro so vale onde ha conteudo da fase 1 */
+ /* 1.1.0: data-tema-pag fica em todas as paginas da fase 2 */
+ autoClaro();
+ if(noCabecalho())return;
+ var mo=new MutationObserver(function(){if(noCabecalho())mo.disconnect()});
+ mo.observe(D.body,{childList:true,subtree:true});
+ setTimeout(function(){mo.disconnect();if(!btn){var b=criar('was-tema-solto');D.body.appendChild(b)}},5000)}
+if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',montar);else montar();
+
+/* segue o sistema enquanto a pessoa nao escolheu; sincroniza abas */
+if(mq){var f=function(){if(!guardado()){aplicar(preferido());rotular()}};if(mq.addEventListener)mq.addEventListener('change',f);else if(mq.addListener)mq.addListener(f)}
+window.addEventListener('storage',function(e){if(e.key===K){aplicar(preferido());rotular()}});
+window.WAS_TEMA={versao:'1.1.2',trocar:trocar,css:CSS};
+})();
