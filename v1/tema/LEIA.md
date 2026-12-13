@@ -197,3 +197,6 @@ Pedido do Alberto às 15h41, testando no iPhone.
   - **Outras páginas:** as faixas irmãs claras, com mais de 150 px de altura e de largura total, passam a alternar.
   - **Tema escuro:** já alternava entre preto e #11161d, e não mudou.
 - **Como desfazer:** trocar `tema-1.1.15.js` por `tema-1.1.14.js` no HEAD do site. O backup está em `backup-webflow/tema-claro-2026-12-13/site-head-antes-1.1.15.html`. Depois, publicar só o espelho.
+
+## 1.1.16 (13/12/2026)
+Igual a 1.1.15; o carregador dos cards passa a `v1/cards/cards-1.0.1.js` (enquadramento dos retratos). Como desfazer: no HEAD do site, voltar a linha do tema para `tema-1.1.15.js` e publicar so o espelho.
