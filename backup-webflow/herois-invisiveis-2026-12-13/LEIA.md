@@ -133,3 +133,8 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Imagens do corpo pelo raw.githubusercontent: o retrato e o Kunyu Wanguo Quantu (cópia de c. 1604).
 - Texto em ferramentas/herois/h_ricci.py; payloads em saida/matteo-ricci-*.final.json. herois.json com "pub": true.
 - Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, pôr "pub": false no herois.json e publicar só o espelho. Nada foi apagado.
+## Maria Sibylla Merian (13/12/2026)
+- Item 6b1eedcf622fbae3425b1859 (/explorers/maria-sibylla-merian), nas 4 línguas, isDraft false, com ícone de bússola, formas no feminino ("heroína invisível") e foto-principal: o retrato de 1679 atribuído a Jacob Marrel, fileId 6b1eee894d8162bf80344e11.
+- Imagens do corpo pelo Worker: o retrato e a prancha 18 da Metamorphosis insectorum Surinamensium (exemplar da KB). Capas geradas via commons-capas.txt.
+- Texto em ferramentas/herois/h_merian.py; payloads em saida/maria-sibylla-merian-*.final.json. herois.json com "pub": true.
+- Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, pôr "pub": false no herois.json e publicar só o espelho. Nada foi apagado.
