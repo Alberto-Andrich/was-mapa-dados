@@ -16,3 +16,8 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 - Foto de ~1.000 px aceitável; abaixo disso, procurar substituta (Explorer 3, 528 px).
 
 - (13/12 19h57, Alberto) Quando uma data ou fato depende do critério (fuso, calendário, fonte, interpretação), o texto apresenta as opções, quantas forem, explicando cada uma. Não escolher uma só em silêncio. Isso é regra.
+
+
+## Coleções pelo Cloudflare (pedido do Alberto, 13/12 20h47)
+1. Home: todas as seções de coleção sorteiam a partir da coleção inteira vinda do Worker (como Destinos): Grandes exploradores (hoje 136 fixos no HTML, CMS tem 194), Biblioteca (lista Webflow, limite 100), Perrengues, Descobertas por acaso. Uma coleção de cada vez.
+2. Depois: avaliar o mesmo para as páginas de coleção (listas do Webflow limitadas a 100 itens por lista).

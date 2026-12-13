@@ -46,3 +46,9 @@ O código anterior do rodapé de cada uma está em `footers-antes.json`.
 
 ## Inuit (13/12, 20h08)
 A reportagem Inuit (página 6b0795e60a3b807f6c93d7e3) usava o script registrado wasminimapa 65.1.0 (não estava no rodízio das 11 páginas). Registrada a versão 68.0.0 do wasminimapa (hospedada, mini-mapa-v68.js, SRI sha384-wywS28j2...) e aplicada nessa página. Publicado só no espelho. Desfazer: add_page_script wasminimapa 65.1.0 na página e publicar só o espelho. Outras reportagens com o script registrado 65.1.0 ainda não foram verificadas.
+
+## Reportagens com script registrado wasminimapa antigo (13/12, 20h48)
+Varredura do espelho (sitemap, páginas PT): 11 páginas ainda carregavam wasminimapa 65.0.0/65.1.0/66.0.0 por script de página: socotra (6b0758ef), territorios-de-aventura (6b079163, 65.0.0), yellowstone (6b078f9b), rota-polar (6b08111f), mundo-por-terra (6b079f60, 66.0.0), brejoes-connection (6b08132c), northeast-greenland (6b0862d8), pantanal (6b089005), northwest-passage (6b08a0f2), incendios-do-pantanal-2020 (6b08a285), o-salto (6b0867da). Todas passaram para wasminimapa 68.0.0 (add_page_script). Publicado só no espelho.
+As páginas de parques nacionais em /mundo-was/parque-nacional-* têm figura de mapa sem script de mini mapa (mapa estático), fora desta troca.
+Desfazer: add_page_script wasminimapa com a versão antiga (65.1.0; territorios 65.0.0; mundo-por-terra 66.0.0) em cada página e publicar só o espelho.
+Obs.: a varredura de 1481 páginas fez o Cloudflare do webflow.io bloquear temporariamente o navegador (erro 1015). Próximas varreduras: mais lentas.
