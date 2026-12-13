@@ -548,3 +548,7 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 13/12/2026 · Heróis Invisíveis · novo perfil: tupaia (4 línguas, mapa de Tupaia c. 1769 da British Library, desenhos das canoas e da troca com Banks; links para James Cook e Joseph Banks) · alimenta: herois.json pub true
 
 - 13/12/2026 · Heróis Invisíveis · novo perfil: nain-singh-and-kintup (4 línguas, mapa de Trotter 1877 da viagem de Nain Singh, retrato de Nain Singh e foto de Kintup em 1914; os pundits do Tibet) · item 6b1eeed777f1448270b173c3 · alimenta: herois.json pub true
+
+- 13/12/2026 · Heróis Invisíveis · novo perfil: ahmad-ibn-majid (4 línguas, item 6b1eeedf0711d256a74ef7fb; dhow atual em domínio público + trecho do Kitab al-Fawa'id; disputa sobre o piloto de Vasco da Gama separada em fato/dúvida/especulação; links para Vasco da Gama e Abraham Zacuto) · alimenta: herois.json pub true · espelho publicado
+
+- 13/12/2026 · Heróis Invisíveis · novo perfil: francis-beaufort (4 línguas, retrato de Stephen Pearce; links para Robert FitzRoy e Charles Darwin) · item 6b1eeea947bd4f764c17d645 · espelho publicado · alimenta: herois.json pub true
