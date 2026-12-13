@@ -185,3 +185,9 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - v1/herois/herois.json: francis-beaufort "pub": true.
 - Pendente: foto-principal vazia até a Action "Fotos capas" gerar v1/leves-h/Sir_Francis_Beaufort_by_Stephen_Pearce-49ee63b5-1600.webp (já está em commons-capas.txt); depois subir no PT e reutilizar o fileId em EN/ES/FR.
 - Como desfazer: isDraft true nas 4 línguas do item 6b1eeea947bd4f764c17d645 (não apagar), "pub": false em herois.json, publicar o espelho.
+
+## Samuel Fritz (13/12/2026)
+- Item novo 6b1ef05a394fe5d4c1665ff7 em Grandes exploradores (PT/EN/ES/FR, isDraft false), slug samuel-fritz; foto-principal fileId 6b1ef05a394fe5d4c1665fe1 (mapa de 1707, LoC/WDL, domínio público); ícone bússola; categorias "Heróis Invisíveis" localizada; países vazios. Nada antigo foi alterado.
+- Bloco fato / dúvida / especulação: número de missões, data da morte, primazia do mapa de Quito; peso do mapa na disputa de fronteira (Tratado de Madrid) e Marañón como fonte do Amazonas como especulação; erros de longitude citados.
+- Texto em ferramentas/herois/h_fritz.py; payloads em saida/samuel-fritz-*.final.json. herois.json com "pub": true. Publicado só no espelho.
+- Como desfazer: isDraft true no item nas 4 línguas (não apagar), "pub": false para samuel-fritz em v1/herois/herois.json e publicar só o espelho.
