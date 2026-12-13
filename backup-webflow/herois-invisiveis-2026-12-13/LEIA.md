@@ -103,3 +103,5 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Item 6b1eebe31f29302286e710b0, slug pedro-nunes, nas 4 línguas (isDraft false). Ícone: bússola. Foto principal: estátua do Padrão dos Descobrimentos, de Alvesgaspar, CC BY-SA 3.0 (fileId 6b1eebe31f29302286e710ab). No corpo, também a página de rosto do De arte atque ratione navigandi (1573, domínio público).
 - Texto: ferramentas/herois/h_pedronunes.py; payloads em saida/pedro-nunes-*.final.json. herois.json com "pub": true.
 - Como desfazer: marcar o item como rascunho nas 4 línguas, voltar "pub": false em v1/herois/herois.json e publicar só o espelho.
+
+- 13/12 · Heróis Invisíveis · Matthew Henson: já tinha perfil em Grandes exploradores (/explorers/matthew-henson). Só foi marcado "pub": true em v1/herois/herois.json, sem perfil duplicado. Como desfazer: voltar "pub" para false.
