@@ -17,7 +17,7 @@ As capas fracas apontadas na auditoria (`backup-webflow/capas-cortadas-2026-12-1
    - Ometepe: 6b1eeba36653390a431a19cb
    - Bering: 6b1eeba36653390a431a19d3
    - Tortuguero: 6b1eeba36653390a431a19d6
-2. **Foto de abertura no corpo da página:** o corpo no CMS não foi regravado. O bloco inline `was-capa-foco-js` do rodapé do template Destinos (página 6b0837c91c01a8c7356ac753) foi trocado por `v1/capas/capa-foco-1.0.1.js`, servido pelo Worker. O script troca a foto, o alt e a legenda nas 4 línguas, mantém Bwindi e os pontos de foco anteriores e ajusta o foco das fotos novas.
+2. **Foto de abertura no corpo da página:** o corpo no CMS não foi regravado. O bloco inline `was-capa-foco-js` do rodapé do template Destinos (página 6b0837c91c01a8c7356ac753) foi trocado por `v1/capas/capa-foco-1.0.2.js` (a 1.0.1 ficou no ar alguns minutos; a 1.0.2 sobe o foco da Tijuca para o Cristo não ser cortado), servido pelo Worker. O script troca a foto, o alt e a legenda nas 4 línguas, mantém Bwindi e os pontos de foco anteriores e ajusta o foco das fotos novas.
 
 ## Backups
 - `foto-principal-pt-antes.json`: campo `foto-principal` de PT antes da troca (fileId, url e alt). Nas outras línguas o fileId era o mesmo.
