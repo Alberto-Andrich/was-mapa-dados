@@ -311,3 +311,21 @@ Capas: `commons-capas.txt` → Action → `v1/leves-h/<chave>-1600.webp` → URL
 - Foto: Blue and John Crow Mountains - 55368486359.jpg (xiquinhosilva, CC BY 4.0), fileId `6b1ed286c0211de1b059178d`.
 - Explorador: Cristóvão Colombo (`6b0856235f93b80c34cee04c`).
 - Como desfazer: `unpublish_collection_items` ou `isDraft: true` no item. Nunca apagar.
+
+## Citadelle Laferrière (Haiti)
+- Item `6b1ed4726ee1c43ca5373384`, slug `citadelle-laferriere`, PT/EN/ES/FR, criado às 14h22–14h28.
+- Foto: Citadelle Laferrière Aerial View.jpg (SPC Gibran Torres, Exército dos EUA, domínio público), fileId `6b1ed4716ee1c43ca537334d`.
+- Explorador: Cristóvão Colombo. Aviso de segurança (EUA nível 4, Canadá "évitez tout voyage", 2026) nas 4 línguas.
+- Como desfazer: `unpublish_collection_items` ou `isDraft: true`. Nunca apagar.
+
+## Colombo — lugares por onde passou
+- Antes (4 línguas): `["6b08657cb212b4f6a934c20e","6b0960e21f4c3e84bbe71798"]` (salvo em `caribe-lote2/colombo-lugares-antes.json`).
+- Depois: + `6b1ed286c0211de1b05917d9` (Port Royal) e `6b1ed4726ee1c43ca5373384` (Citadelle).
+- Como desfazer: voltar a lista "antes" nas 4 línguas.
+
+## Pendentes do lote 2 (não criados): Trinidad e Tobago, Dominica, Santa Lúcia
+- Capas já geradas em `v1/leves-h/` e servidas pelo Worker:
+  - `Caroni_Swamp_Trinidad-47d508ff-1600.webp` (Bas Leenders, CC BY-SA 2.0) — sugestão: destino "Pitch Lake e Caroni", capa do pântano de Caroni.
+  - `Dominica_Boiling_Lake-41352237-1600.webp` (Bayukjdr, CC BY-SA 4.0).
+  - `Gros_and_Petit_Pitons-d4c7ccc8-1600.webp` (xiquinhosilva, CC BY 4.0).
+- Fatos já conferidos (13/12): Pitch Lake ~40 ha, ~76 m, Raleigh 1595, Colombo em Trinidad 1498; Boiling Lake 2º maior lago quente do mundo, trilha ~13 km ida e volta com guia obrigatório, Morne Trois Pitons UNESCO 1997; Pitons Management Area UNESCO 2004, 2.909 ha, Gros Piton 770 m, Petit Piton 743 m, Sulphur Springs.
