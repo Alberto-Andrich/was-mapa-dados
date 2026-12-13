@@ -12,3 +12,13 @@
 ## Lote A2 (13/12/2026) — ligações nos dados (não feitas: dados da Linha do tempo e do Globo não podem ser editados por este lote)
 - Linha do tempo e Globo: fatos com Pizarro (≈9 + 2), Luís Vaz de Torres (≈7 + 3), Lincoln Ellsworth (≈6 + 1; rotas `norge` e `amundsen-n25`), Jacques Piccard e Don Walsh (Trieste, 1960) → apontar para /explorers/francisco-pizarro, /explorers/luis-vaz-de-torres, /explorers/lincoln-ellsworth, /explorers/jacques-piccard, /explorers/don-walsh quando os perfis estiverem publicados. Exige nova versão dos dados e DV novo.
 - Rotas do mapa: `norge` e `amundsen-n25` (quem: Ellsworth) → link para lincoln-ellsworth.
+
+## Lote A1 (13/12/2026): Weddell, Roosevelt, Bonpland, Johansen, Aldrin
+Links que faltam nos dados da Linha do tempo e do Globo (para a passada única, com DV novo). Não editei esses arquivos.
+- **James Weddell** → /explorers/james-weddell: fatos da Linha do tempo sobre 1823 / mar de Weddell (16 citações), Globo (6), Rotas (4), Radar (1), Neste dia (1).
+- **Theodore Roosevelt** → /explorers/theodore-roosevelt: rota `rondon` (Expedição Roosevelt-Rondon), fatos da Linha do tempo de 1913–1914 (10), Globo (3), Neste dia (1).
+- **Aimé Bonpland** → /explorers/aime-bonpland: rota `humboldt` (Humboldt e Bonpland nas Américas), Linha do tempo (8), Globo (4), Neste dia (3).
+- **Hjalmar Johansen** → /explorers/hjalmar-johansen: rotas `nansen` e `pa-fridtjof-nansen-0-2`, Linha do tempo (7), Globo (4), Neste dia (2).
+- **Buzz Aldrin** → /explorers/buzz-aldrin: Apollo 11 na Linha do tempo (6), Globo (3), Neste dia (4), Recordes (1).
+- Perfis que citam os novos e podem ganhar link no texto (corpo): Alexander von Humboldt (Bonpland), Fridtjof Nansen e Roald Amundsen (Johansen), Cândido Rondon (Roosevelt), Neil Armstrong (Aldrin), Ernest Shackleton e Vivian Fuchs (mar de Weddell).
+- Destino a ligar depois: a página de Havana (Cuba), se existir, pode receber Bonpland (passou por Havana em 1800–1801) em "exploradores que passaram por aqui".
