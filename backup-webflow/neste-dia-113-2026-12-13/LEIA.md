@@ -14,3 +14,4 @@ Copiar `neste-dia-dados.json` e `neste-dia-fr.json` desta pasta de volta para `v
 - 12 novos: Ceres 1801, Pioneer 10 2003, Cook a 71°10′ S 1774, Apollo 9 1969, Explorer 3 1958, morte de Hamelin 1839, naufrágio do Norge 1904, Solar Impulse 2010, Vale da Morte 56,7 °C 1913, Nansen na Groenlândia 1888, Tu-144 1968, rinoceronte-de-sumatra Iman 2019.
 - Todas as fotos conferidas no Commons (existem, licença livre). FR no neste-dia-fr.json.
 - Como desfazer: copiar `antes-lote1-dados.json` e `antes-lote1-fr.json` desta pasta para `v1/neste-dia/neste-dia-dados.json` e `neste-dia-fr.json`; commit e push.
+- 13/12 18h55: datas conferidas em fonte: Nansen inicia a travessia da Groenlândia em 15/08/1888 (RSGS, Spectator 1891); Solar Impulse decola para o primeiro voo noturno em 07/07/2010 (swissinfo, AFP).
