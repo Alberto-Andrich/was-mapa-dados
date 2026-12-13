@@ -27,3 +27,10 @@ Links que faltam nos dados da Linha do tempo e do Globo (para a passada única, 
 - Bellingshausen → link para Lazarev (`/explorers/mikhail-lazarev`) no texto do perfil, porque não existe campo de relacionados (13/12, fork Bransfield)
 - Reportagem /mundo-was/continentes → link para /explorers/gerardus-mercator, onde cita Mercator (1538 e 1569), nas 4 línguas (13/12, fork Mercator).
 - Perfis Waldseemüller e Pedro Nunes (quando existirem) ↔ Mercator.
+
+## Feito em 13/12 (passada de links, ver backup-webflow/links-pass-2026-12-13/LEIA.md)
+- [x] Reportagem dos continentes: Eratóstenes, Ptolomeu, Pei Xiu, Al-Idrisi, Piri Reis, Waldseemüller, Mercator, Pizarro e Torres (links-exploradores 1.0.3), além de Dejnev, Bransfield, Palmer e Lazarev (1.0.2).
+- [x] Bellingshausen → Lazarev (links-perfis 1.0.0)
+- [x] Auguste Piccard → Jacques Piccard e Don Walsh, EN/ES/FR (links-perfis 1.0.0)
+- [x] Balboa e Orellana → Pizarro; torres-strait → Torres (links-perfis 1.0.0)
+- Continuam pendentes: os dados da Linha do tempo, do Globo, das Rotas e do Neste dia (aguardam o OK do Alberto). Também os links no corpo de Humboldt (Bonpland), Nansen e Amundsen (Johansen), Rondon (Roosevelt), Armstrong (Aldrin) e Shackleton e Fuchs (Weddell), que podem entrar numa links-perfis 1.0.1.
