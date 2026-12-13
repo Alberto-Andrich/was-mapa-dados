@@ -1,0 +1,115 @@
+{
+ "label": "site_scripts",
+ "action": "get_site_scripts",
+ "result": {
+  "scripts": [
+   {
+    "id": "wasseletoridioma",
+    "displayName": "WASseletoridioma",
+    "version": "1.0.0",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "was_galeria_autor_data",
+    "displayName": "WAS galeria autor data",
+    "version": "1.0.1",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "was_setas_lightbox",
+    "displayName": "WAS setas lightbox",
+    "version": "1.2.0",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "was_tela_cheia_fotos",
+    "displayName": "WAS tela cheia fotos",
+    "version": "1.1.0",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "xclinks1",
+    "displayName": "xclinks1",
+    "version": "1.0.3",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "xclinks2",
+    "displayName": "xclinks2",
+    "version": "1.0.1",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "xcfotografos",
+    "displayName": "xcfotografos",
+    "version": "1.2.1",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "wassugestao",
+    "displayName": "wassugestao",
+    "version": "1.0.13",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "xcparecidos1",
+    "displayName": "xcparecidos1",
+    "version": "1.0.2",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "xcparecidos2",
+    "displayName": "xcparecidos2",
+    "version": "1.0.2",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "waslinkfix",
+    "displayName": "waslinkfix",
+    "version": "1.0.0",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "waslinkazul",
+    "displayName": "waslinkazul",
+    "version": "1.0.5",
+    "location": "header",
+    "attributes": {}
+   },
+   {
+    "id": "waslegendas",
+    "displayName": "WASlegendas",
+    "version": "1.0.23",
+    "location": "footer",
+    "attributes": {}
+   },
+   {
+    "id": "wascards2e5col",
+    "displayName": "wascards2e5col",
+    "version": "1.1.7",
+    "location": "header",
+    "attributes": {}
+   },
+   {
+    "id": "wasrolagemmelhorar",
+    "displayName": "wasrolagemmelhorar",
+    "version": "1.0.1",
+    "location": "header",
+    "attributes": {}
+   }
+  ],
+  "lastUpdated": "2026-12-11T01:44:19.122Z",
+  "createdOn": "2026-11-26T18:03:15.962Z"
+ }
+}

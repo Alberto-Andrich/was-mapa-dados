@@ -1,0 +1,50 @@
+# Tema claro / escuro do site da WAS (tema-1.0.0.js)
+
+Um arquivo só: guarda a escolha, injeta o CSS do tema claro e põe o botão sol/lua no cabeçalho.
+
+## Como usar
+No Webflow, Site settings > Custom code > **Head code** (no HEAD, síncrono, sem `defer`/`async`, para a página não piscar escura antes de clarear):
+
+    <script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/tema/tema-1.0.0.js"></script>
+
+Desfazer: tirar essa linha e publicar. Backup do custom code de antes: `backup-webflow/tema-claro-2026-12-13/`.
+
+## Como funciona
+- `<html data-tema="claro|escuro">`: vem de `localStorage.wasTema`; se a pessoa nunca escolheu, segue o sistema (`prefers-color-scheme: light` = claro); senão escuro. Enquanto não houver escolha, acompanha a troca do sistema; sincroniza entre abas.
+- `<html data-tema-pag="1">`: só nas páginas da fase 1 (lista abaixo). **Todo o CSS do tema claro exige os dois atributos** (`html[data-tema="claro"][data-tema-pag] …`), então o resto do site continua escuro mesmo com a preferência "claro".
+- Ao carregar a página, se não houver conteúdo do tema (`.dw-section`, `.ds-sec-alt`, `.dw-wrap`, `#gp-list`), o `data-tema-pag` sai e o botão não aparece.
+- Botão: `<button class="wn-ic wn-tema">` inserido logo depois da lupa do menu (`.wn-bar a.wn-ic[href*="search"]`, o menu é montado pelo script do rodapé do site, "WAS menu v3.x"). Usa o estilo `.wn-ic` do menu (44×44, traço branco). No escuro mostra o sol ("Tema claro"); no claro mostra a lua ("Tema escuro"). `aria-label`/`title` em PT/EN/ES/FR pelo prefixo da URL; `aria-pressed` = claro. Se o menu não aparecer em 5 s, cai num botão redondo fixo no alto à direita (`.was-tema-solto`, top 80px).
+- No Mapa da aventura (`/mundo-was/mapa-da-aventura`) nada é aplicado e o botão não aparece.
+- Transição de cor (0,25 s) só no momento da troca; nenhuma com `prefers-reduced-motion`.
+- O CSS também fica em `window.WAS_TEMA_CSS` / `window.WAS_TEMA.css`; `WAS_TEMA.trocar()` troca por código.
+
+## Paleta clara
+| papel | cor | contraste |
+|---|---|---|
+| fundo | #f7f5f0 | — |
+| cartão | #ffffff (contorno 1px #d9d4ca via box-shadow, sem mudar layout) | — |
+| seção alternada | #efece5 | — |
+| texto | #1a1d21 | 15,5:1 no fundo; 14,3 no alternado |
+| secundário | #4a5361 | 7,1 / 6,6 |
+| discreto | **#5f6873** (o #6b7480 pedido dava só 4,35:1 no fundo e 4,0 no alternado; trocado para passar AA) | 5,2 / 4,8 |
+| linhas | #d9d4ca | decorativo |
+| vermelho / links | #a3180f | 7,2 / 6,6; branco sobre ele 7,8 |
+
+## Escopo da fase 1
+Vale em: `/destinations/*`, `/explorers/*`, `/historic-expeditions/*`, `/aventureiros-e-exploradores/*`, `/guias-de-destino*`, `/sobre-a-was/*` (menos a Linha do tempo) e `/mundo-was/*` (destinos estáticos tipo parque-nacional-*, Grandes exploradores e categorias, Expedições históricas, Territórios de Aventura), **menos** o Mapa da aventura e as reportagens/páginas especiais listadas em `FORA` no script (joias-vivas-da-costa-rica, morcegos, castles, inuit, yellowstone, antarctica, northwest-passage, huni-kuin, pantanal, o-salto, northeast-greenland, cambridge-bay, incendios-do-pantanal-2020, risco-calculado, previsao-do-tempo, aventura-na-educacao, socotra, brejoes-connection, rota-polar, mundo-por-terra, a-saga-da-navegacao-portuguesa, a-saga-da-aeropostale, costa-rica, rotas-e-caminhos, roteiros, uma-foto-uma-historia, expedicoes, expedicoes-parceiras). Prefixos /en /es /fr valem igual.
+
+Clareia: `.dw-section`, `.ds-sec-alt`, `.dw-alt`; cartões `.dw-card`, `.ds-card`, `.dw-facts`, `.dw-stat`, `.ds-note`, `.ds-m-*`; textos `.dw-h2 .dw-h3 .dw-lead .dw-p .dw-kicker .dw-cap .dw-small .dw-card-h .dw-card-p .dw-card-more .dw-stat-n/-t .dw-fact-l/-v .dw-quote(-src) .dw-tl(-y/-t/-dot) .ds-meta .ds-list .ds-more .eq-*`; links `.dw-link` e links dentro de texto/rich text; `.dw-btn`, `.dw-nav-a`; filtro por país de Grandes exploradores (`#paises .gp-chip/.gp-card`). Texto sem classe dentro das seções herda a cor escura (regra com especificidade zero).
+
+Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da página (`.pg-avex-section`, com o ícone branco), rodapé do site, fotos, vídeos, `iframe`, mini mapas (`.wasmapa`, `figure.dw-fig-map`, `.ds-fig-map`, `[data-mm]`), lightbox das galerias (`.ds-lb`), painéis da fauna (`.wf-pn`, `.we-lb`). Qualquer bloco novo pode ser protegido com a classe `tema-escuro`.
+
+## Como estender (fase 2: home, Linha do tempo, Radar, Biblioteca)
+1. Criar `tema-1.1.0.js` (nunca editar o 1.0.0 publicado) e trocar a linha no head.
+2. Incluir os caminhos em `DENTRO` / tirar de `FORA` (ex.: `^/$` para a home, `/sobre-a-was/linha-do-tempo`, `/radar`, `/conteudo/literatura-recomendada`).
+3. Acrescentar regras no array `CSS`, sempre com o prefixo `P` (`html[data-tema="claro"][data-tema-pag]`) e as variáveis `--tc-*`. Classes a mapear:
+   - Home: `ge-home/ge-texto/ge-nome/ge-frase/ge-todos` (#fff/#e6e6e6) e os blocos montados por `v1/home/gehomerodizio5-*.js` e `wasreportagenshome-*.js` (CSS dentro dos scripts).
+   - Linha do tempo: CSS dentro de `v1/linha-do-tempo/*`.
+   - Radar: `v1/radar/*` (radar-home e template /radar).
+   - Biblioteca: `v1/literatura/busca-assunto-*.js` (`.bq-*`, `.bc-*`: #fff, #aeb8c3, #c9d1d9, bordas #3a434e) e os mosaicos de livros (scripts registrados no Webflow).
+   - Busca: `v1/busca/wasbusca-*.js` (`.wasb-*`, fundos #11161d).
+4. Se um widget tiver cor fixa com `!important`, usar `!important` também na regra do tema.
+5. Ajustar `temConteudo()` se a página nova não tiver `.dw-*`.
