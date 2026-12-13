@@ -16,3 +16,7 @@ O site já usava os 15 scripts permitidos pelo Webflow. Por isso foi criado o sc
 1. Webflow › Site settings › Custom code (scripts aplicados): tirar `wasrolagemmelhorar` e aplicar de novo `wasrolagemiphone` 1.0.0 no cabeçalho.
 2. Publicar.
 Alternativa rápida, sem mexer no Webflow: apagar `v1/melhorar/melhorar-1.0.1.js (1.0.0 guardado)` deste repositório (o carregador não acha o arquivo e nada aparece).
+
+## 13/12 18h40: texto novo (melhorar-1.0.2)
+Pedido do Alberto (18h31): novo texto do convite (apuração, Conselho Editorial, apoio de IA; convite para enviar correção), revisado e um pouco mais curto, nas 4 línguas. Arquivo `v1/melhorar/melhorar-1.0.2.js`; o script registrado `wasrolagemmelhorar` passou a 1.0.2 (carrega a 1.0.2).
+Como desfazer: nos scripts do site, voltar `wasrolagemmelhorar` para a versão 1.0.1 e publicar só o espelho.
