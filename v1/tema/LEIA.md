@@ -140,3 +140,15 @@ Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da
   - para tirar o teste todo, voltar o HEAD para `tema-1.1.5.js` (backup em `site-head-antes-1.1.6.html`) e publicar só o espelho;
   - para voltar só esta versão, voltar o HEAD para `tema-1.1.7.js` (backup em `site-head-antes-1.1.8.html`) e publicar só o espelho.
 - **Também na 1.1.8 (Alberto, 14h28):** quem ainda não escolheu um tema abre o site no CLARO. A escolha guardada (claro ou escuro) é respeitada.
+
+## 1.1.9 (13/12/2026, ~15h05)
+- **Pedido:** Alberto, às 14h29: no tema claro, tudo fica claro, menos a barra do menu e o rodapé.
+- **Linha do tempo da aventura no claro:** vale na home e na página /sobre-a-was/linha-do-tempo. A mudança é feita por CSS próprio sobre as classes `.wlt-*`, e o script `linha-do-tempo-1.8.9.js` não muda.
+- **FORA:** ficou vazio. Por isso nenhuma página mostra mais o aviso "chega em breve".
+- **Inclui tudo da 1.1.8:**
+  - o site abre no tema claro por padrão;
+  - os painéis do Mapa da aventura ficam claros;
+  - as faixas de título e a capa do mapa na home ficam claras.
+- **Desfazer:**
+  - para voltar para a 1.1.7, voltar o HEAD para `tema-1.1.7.js` (backup em `site-head-antes-1.1.9.html`) e publicar só o espelho;
+  - para tirar todos os testes, voltar o HEAD para `tema-1.1.5.js` (backup em `site-head-antes-1.1.6.html`) e publicar só o espelho.
