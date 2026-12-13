@@ -1,0 +1,32 @@
+# Mini mapa v68 (13/12/2026, 15h20)
+
+Pedido do Alberto às 15h02, com prioridade absoluta.
+
+## O que mudou
+- O mapa ocupa a largura da coluna de conteúdo, a mesma da faixa "Roteiros sugeridos" (.dw-cards). Antes eram 1100 px no máximo.
+- O mapa só vai de borda a borda no celular (≤ 600 px). Antes isso acontecia até 1440 px.
+- A ficha fica sempre aberta e fixa à direita, ocupando a altura toda do mapa e encostada em cima, embaixo e à direita.
+- A ficha não tem mais o x e não fecha: clicar fora ou apertar Esc não fecha.
+- O mapa abre com a ficha principal ("Esta página"). Se a página não tiver uma ficha principal, abre a primeira.
+- O botão de tela cheia saiu do canto do mapa e foi para o canto de cima à direita da ficha, onde ficava o x.
+- Quando o mapa tem menos de 640 px de largura, a ficha vai para baixo do mapa, na largura toda, ainda sem fechar.
+- Na ficha estreita (≤ 350 px), os botões Anterior e Próximo ficam só com a seta.
+
+## Arquivos
+- `v1/mini/mini-mapa-v68.js`: gerado por `ferramentas/mini/gerar_v68.py` a partir da v66. A v66 tem os dados da v65 com as correções da Igor Bely, e o código é igual ao da v65.
+- `v1/mini/mini-mapa-v67.js`: primeira versão. Não foi usada em nenhuma página e foi substituída pela v68.
+
+## Páginas trocadas
+São 11, e todas carregavam a v65, menos uma, que carregava a v55.
+- Templates: Destinos, Grandes exploradores, Expedições históricas e Aventureiros.
+- Páginas estáticas:
+  - Rotas e caminhos (6b0999d3)
+  - Castelos (6b0a1cca)
+  - Joias vivas da Costa Rica (6b0ad216), que carregava a v55
+  - 6b0999d8, 6b09554a, 6b08b0ee e 6b089d97
+
+O código anterior do rodapé de cada uma está em `footers-antes.json`.
+
+## Como desfazer
+1. Para cada página, cole de volta no rodapé o conteúdo dela em `footers-antes.json`.
+2. Publique só o espelho.
