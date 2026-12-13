@@ -82,6 +82,8 @@ Como usar:
 
 38. ~~Perrengues novos~~: respondida.
 
+39. **Neste dia:** hoje são 780 fatos. Para ter pelo menos 3 por dia faltam 325. Há 113 candidatos prontos, que cobrem 88 dias (lista em `backup-webflow/neste-dia-cobertura-2026-12-13.md`). Incluir os 113 e pesquisar os ~237 dias restantes, mês a mês? (13/12)
+
 ### Projetos futuros
 27. **Modelos 3D interativos,** como o do HMS Erebus: quando começar, e em quais páginas? (12/12)
 
