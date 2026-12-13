@@ -188,3 +188,12 @@ Como desfazer: no HEAD do site, trocar tema-1.1.11.js por tema-1.1.10.js (backup
 - **Ícones de compartilhar:** ficam travados em 18 px (`.wl-shb svg`, `.wl-m svg`), para o ícone nunca aparecer gigante enquanto o CSS da página ainda carrega.
 - **O resto:** é igual à 1.1.13.
 - **Como desfazer:** trocar `tema-1.1.14.js` por `tema-1.1.13.js` no HEAD do site (o backup está em `backup-webflow/tema-claro-2026-12-13/site-head-antes-1.1.14.html`) e publicar só o espelho.
+
+## 1.1.15 (13/12/2026)
+Pedido do Alberto às 15h41, testando no iPhone.
+- **Faixa preta embaixo do mapa da home:** no tema claro, o link `.wascapa-link` tinha fundo preto. Agora fica transparente.
+- **Seções vizinhas sempre com fundos alternados, no tema claro:**
+  - **Home:** a ordem é mapa → faixas de `#materias-home` → linha do tempo, alternando #f7f5f0 e #e9e4d8.
+  - **Outras páginas:** as faixas irmãs claras, com mais de 150 px de altura e de largura total, passam a alternar.
+  - **Tema escuro:** já alternava entre preto e #11161d, e não mudou.
+- **Como desfazer:** trocar `tema-1.1.15.js` por `tema-1.1.14.js` no HEAD do site. O backup está em `backup-webflow/tema-claro-2026-12-13/site-head-antes-1.1.15.html`. Depois, publicar só o espelho.
