@@ -86,6 +86,8 @@ Como usar:
 
 40. **30 Recordes e extremos novos** (lista em `backup-webflow/recordes-novos-2026-12-13.md`, com 7 reservas): criar todos? E criar a categoria nova "Mergulho e profundezas"? (13/12)
 
+41. **Linha do tempo, cerca de 56 fatos novos** (lista em `backup-webflow/linha-tempo-candidatos-2026-12-13.md`): incluir os grupos A a D já agora? O grupo E entra conforme os Perrengues e as Descobertas forem publicados. Isso exige uma nova versão dos dados e do globo. (13/12)
+
 ### Projetos futuros
 27. **Modelos 3D interativos,** como o do HMS Erebus: quando começar, e em quais páginas? (12/12)
 
