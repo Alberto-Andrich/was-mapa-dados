@@ -127,3 +127,9 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Ícone: bússola. Texto em `ferramentas/herois/h_janefranklin.py`, com formas femininas ("heroína invisível"); payloads em `saida/jane-franklin-*.final.json`.
 - Links no texto: o perfil de John Franklin e a Descoberta "hms-terror-mast". O herois.json está com "pub": true.
 - Como desfazer: marcar o item como rascunho nas 4 línguas, voltar "pub": false no herois.json e publicar só o espelho.
+
+## Matteo Ricci (13/12/2026)
+- Item 6b1eecb5c386f50ff5411609 (/explorers/matteo-ricci), nas 4 línguas, isDraft false, com ícone de bússola e foto-principal: o retrato de 1610 por You Wenhui, fileId 6b1eecb5c386f50ff5411604.
+- Imagens do corpo pelo raw.githubusercontent: o retrato e o Kunyu Wanguo Quantu (cópia de c. 1604).
+- Texto em ferramentas/herois/h_ricci.py; payloads em saida/matteo-ricci-*.final.json. herois.json com "pub": true.
+- Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas, pôr "pub": false no herois.json e publicar só o espelho. Nada foi apagado.
