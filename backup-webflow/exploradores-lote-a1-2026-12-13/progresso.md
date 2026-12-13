@@ -1,0 +1,12 @@
+# Lote A1 — progresso (13/12/2026, horários UTC)
+- james-weddell: item 6b1ee2e6ba86a386071371ce — PT/EN/ES/FR criados 18:24–18:28Z; espelho publicado (task f8ca67a5…)
+- theodore-roosevelt: item 6b1ee3ebb4379c287c356202 — PT 18:28:59Z, EN 18:29:52Z, ES 18:32:02Z, FR 18:33:11Z
+  - foto-principal fileId 6b1ee3ebb4379c287c3561fb; ícone 6b0c6c5a08995e04711c5bf6
+  - MultiRef exploradores-que-passaram-por-aqui (PT): panama-canal 6b097e9384c76d636ba9f2bc e pantanal 6b085446f3f3bb23434f38e3 + Roosevelt (18:33:18Z); backups *-pt-antes.json
+  - espelho publicado (task d9487893-e3bc-49b2-b678-27cffd173496)
+- aime-bonpland: item 6b1ee539c854890e51b824f3 — PT 18:34:33Z
+  - foto-principal fileId 6b1ee539c854890e51b824ee url https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b1ee539c854890e51b824ee_6b1ee1c5d1657cd473ed920c_explorador-aime-bonpland-retrato.jpeg
+  - ícone fileId 6b0c6afd3e4266c4b615748e url https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6afd3e4266c4b615748e_6b0c68c0a39f7805db17b4cf_perereca-descobertas.svg
+  - EN 18:35:33Z
+  - ES 18:36:40Z
+  - FR 18:37:49Z; espelho publicado (task 717e93e1-5358-4d9a-89d0-7ef74cd0dbdd); 12 páginas verificadas 200 com ícone e mapa
