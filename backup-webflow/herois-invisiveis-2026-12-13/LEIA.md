@@ -27,3 +27,11 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Perfil publicado (4 línguas): Eratóstenes, item 6b1edb2532f8e0f592386528, /explorers/eratosthenes. Ícone do cabeçalho: bússola (mesmo da página da seção).
 - Prontos no gerador, ainda NÃO no CMS: Ptolomeu (h_ptolomeu.py) e Pei Xiu (h_peixiu.py). Para criar: python3 render.py h_ptolomeu h_peixiu e gravar saida/<slug>-<lang>.json no CMS (PT primeiro, depois EN/ES/FR com o mesmo id), depois marcar "pub": true em v1/herois/herois.json.
 - Fotos: as capas (v1/leves-h) ainda não foram geradas — o workflow "Fotos capas" estourou o tempo (20 min) com a lista longa de hoje; disparei de novo. Quando a foto existir no Worker, preencher foto-principal (URL do Worker) do Eratóstenes nas 4 línguas.
+
+## Estado em 13/12 ~15h35 (fork de continuação)
+- Menu: bloco "13/12 WAS menu: Heróis Invisíveis" inserido no HEAD do site logo depois de "fim menu territorios". Desfazer: apagar do comentário até "fim menu herois" (ou colar site-head-antes-menu-herois.html) e publicar só o espelho.
+- "Últimos publicados" (página Grandes exploradores 6b06eba4a94eb08bc36d10e3): trocado o script registrado wasultimospublicados 1.1.0 por wasultimospublicadossemherois 1.1.1 (hospedado no Worker: v1/exploradores/wasultimospublicados-1.1.1.js, SRI sha384). Tira da lista os itens com kicker contendo "invisív"/"invisib". Desfazer: set_page_scripts com wasultimospublicados 1.1.0 (footer) e publicar o espelho.
+- Totais de Grandes exploradores: os heróis têm categoria-principal e países vazios, então não entram nas páginas de categoria nem em "Explore por país".
+- Ptolomeu publicado nas 4 línguas: item 6b1ee3cec854890e51b7c16f, /explorers/ptolemy; herois.json com "pub": true.
+- Pei Xiu: payloads prontos em ferramentas/herois/saida/pei-xiu-*.final.json (com o ícone da bússola: fileId 6b1edd84ccd7eaaea886b7c2), ainda NÃO no CMS.
+- Fotos: as capas de Eratóstenes, Ptolomeu e Pei Xiu ainda não existem no Worker (pipeline de capas em conserto). Quando existirem, preencher foto-principal nas 4 línguas.
