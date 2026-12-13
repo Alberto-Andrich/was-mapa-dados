@@ -152,3 +152,10 @@ Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da
 - **Desfazer:**
   - para voltar para a 1.1.7, voltar o HEAD para `tema-1.1.7.js` (backup em `site-head-antes-1.1.9.html`) e publicar só o espelho;
   - para tirar todos os testes, voltar o HEAD para `tema-1.1.5.js` (backup em `site-head-antes-1.1.6.html`) e publicar só o espelho.
+
+## 1.1.10 (13/12/2026, ~15h15)
+- **Linha do tempo no claro:**
+  - o fundo da seção (`#linha-do-tempo.wlt`) ficou claro, porque na 1.1.9 o título ficava escuro sobre fundo escuro;
+  - os anos dos eventos ficaram um pouco mais escuros;
+  - os filtros ligados ficam brancos com contorno, e os desligados ficam esmaecidos.
+- **Desfazer:** voltar o HEAD para `tema-1.1.9.js` (backup em `site-head-antes-1.1.10.html`) e publicar só o espelho.
