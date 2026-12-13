@@ -353,3 +353,13 @@ Capas: `commons-capas.txt` → Action → `v1/leves-h/<chave>-1600.webp` → URL
 - Explorador ligado: Colombo (`6b0856235f93b80c34cee04c`). Raleigh não tem perfil (só citado no texto).
 - Colombo `lugares-por-onde-passou`: lista anterior em caribe-lote2/colombo-lugares-antes-pitch.json; acrescentado `6b1ed6cf89128d65b5f2645c` nas 4 línguas.
 - Como desfazer: marcar o item como rascunho (isDraft true) ou despublicar, sem apagar; em Colombo, voltar a lista do backup nas 4 línguas.
+
+## 13/12 14h07–14h52 — Caribe, lote 3 (fork próprio): 5 destinos
+Todos com continente América Central e Caribe, 4 línguas, isDraft false, publicados só no espelho. Payloads em `caribe-lote3/<slug>-{pt,en,es,fr}.json`; geradores em `/home/claude/b3` (build.py, d9–d13.py, mk.py), não versionados.
+- **São Vicente e Granadinas**: item `6b1ed4fc394fe5d4c1630cdd`, slug `la-soufriere-and-tobago-cays`, ícone vulcão. Capa Tobagocays2018.jpg (Stefan Schäfer, Lich, CC BY-SA 4.0), fileId `6b1ed4fb394fe5d4c1630cd8`. Sem explorador.
+- **Granada**: item `6b1ed65088f9382ca34a7059`, slug `molinere-and-grand-etang`, ícone mergulho. Capa Great Anse beach, Grenada.jpg (Ian Gratton, CC BY 2.0), fileId `6b1ed65088f9382ca34a7055`. Sem explorador.
+- **Barbados**: item `6b1ed65131b70066b7351771`, slug `harrisons-cave`, ícone caverna. Capa Harrisons Cave (6835262484).jpg (Berit from Redhill/Surrey, UK, CC BY 2.0), fileId `6b1ed65131b70066b735174e`. Sem explorador.
+- **Antígua e Barbuda**: item `6b1ed651f5ae49fdc4df899a`, slug `nelsons-dockyard`, ícone parque nacional. Capa Antigua Shirley's Heights English Harbour.jpg (Dr. Thomas Liptak, CC BY 4.0), fileId `6b1ed651f5ae49fdc4df8996`. Explorador: Colombo.
+- **São Cristóvão e Névis**: item `6b1ed6529558554e0a505892`, slug `brimstone-hill-fortress`, ícone parque nacional. Capa Brimstone Hill Fortress National Park - 51014292952.jpg (Flickr "Thank You (23 Millions+) views", CC BY 2.0), fileId `6b1ed6529558554e0a50588e`. Explorador: Colombo.
+- Colombo `lugares-por-onde-passou` NÃO foi alterado por este lote (evitar conflito com os outros forks).
+- Como desfazer: marcar os 5 itens como rascunho (isDraft true) nas 4 línguas e republicar o espelho; não apagar.
