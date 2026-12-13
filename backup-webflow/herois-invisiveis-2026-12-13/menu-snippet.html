@@ -1,0 +1,13 @@
+<!-- 13/12 WAS menu: "Heróis Invisíveis" em Gente > Grandes exploradores, nos 4 idiomas (o menu v3.25 continua no footer; este bloco so acrescenta o link). Desfazer: apagar daqui ate "fim menu herois". -->
+<script>
+(function(){var m=location.pathname.match(/^\/(en|es|fr)(?=\/|$)/),L=m?m[1]:'pt',PF=m?'/'+m[1]:'',N={pt:'Heróis Invisíveis',en:'Invisible Heroes',es:'Héroes Invisibles',fr:'Héros invisibles'}[L],NV={pt:'novo',en:'new',es:'nuevo',fr:'nouveau'}[L],H=PF+'/mundo-was/herois-invisiveis',here=location.pathname.replace(/\/$/,'');
+function lk(){var a=document.createElement('a');a.setAttribute('data-herois','1');a.setAttribute('href',H);if(here===H)a.setAttribute('aria-current','page');var s=document.createElement('span');s.textContent=N;a.appendChild(s);var b=document.createElement('span');b.className='wn-new';b.textContent=NV;a.appendChild(b);return a}
+function go(){var r=document.querySelector('.wn');if(!r)return false;if(r.querySelector('[data-herois]'))return true;
+var ul=r.querySelector('#wn-p-expl .wn-col ul');if(ul){var li=document.createElement('li');li.appendChild(lk());ul.appendChild(li)}
+var ac=[].slice.call(r.querySelectorAll('.wn-acs .wn-ac')).filter(function(x){return x.querySelector('a[href*="grandes-exploradores"]')})[0];
+if(ac){var v=[].slice.call(ac.querySelectorAll('.wn-acc a')).filter(function(a){return /grandes-exploradores$/.test(a.getAttribute('href')||'')})[0];if(v)v.parentNode.insertBefore(lk(),v)}
+return true}
+function start(){if(go())return;var o=new MutationObserver(function(){if(go())o.disconnect()});o.observe(document.documentElement,{childList:true,subtree:true});setTimeout(function(){o.disconnect()},10000)}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start()})();
+</script>
+<!-- fim menu herois -->
