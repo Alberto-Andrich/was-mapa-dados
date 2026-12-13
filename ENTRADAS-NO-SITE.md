@@ -5,6 +5,11 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Regra para todo assistente:** ao criar uma página ou um item novo, acrescente aqui uma linha, no alto da seção do dia, com data, coleção, nome, endereço e o campo "alimenta:". Esse campo diz o que a entrada pode alimentar: linha do tempo, globo (rotas e camadas), Grandes exploradores (perfis que faltam), Heróis Invisíveis, destinos, territórios, rotas, Neste dia, Radar e assuntos.
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 13/12/2026 · Destinos · foto trocada: Floresta da Tijuca (/destinations/tijuca-national-park): o Corcovado e as montanhas da floresta, foto de Donatas Dabravolskas · alimenta: —
+- 13/12/2026 · Destinos · foto trocada: Ometepe (/destinations/ometepe): o vulcão Concepción visto do lago, de dia, foto de Ridiculopathy (CC0) · alimenta: —
+- 13/12/2026 · Destinos · foto trocada: Estreito de Bering (/destinations/bering-strait): a Pequena Diomedes vista de drone, foto de Walter Holt Rose · alimenta: —
+- 13/12/2026 · Destinos · foto trocada: Tortuguero (/destinations/tortuguero-national-park): a praia de desova, foto de Rômulo Gama Ferreira · alimenta: —
+- 13/12 · Heróis Invisíveis · Abraham Ortelius · /explorers/abraham-ortelius (item 6b1eeb7dfd1d30f753d25746, 4 línguas) · alimenta: linha do tempo (20/5/1570 Theatrum; 1596 ruptura das Américas), Neste dia 20/5 e 28/6, reportagem dos continentes (link a Ortelius)
 - 13/12/2026 · Grandes exploradores · Nathaniel Palmer · /explorers/nathaniel-palmer · alimenta: linha do tempo (17/11/1820, avistamento da Península Antártica), Neste dia, destino Península Antártica (ligado), reportagem dos continentes (link)
 - 2026-12-13 · Grandes exploradores · Jacques Piccard · /explorers/jacques-piccard (4 línguas) · alimenta: linha do tempo (Challenger Deep 1960), recordes (fundo do oceano), Neste dia (23/1, 28/7, 1/11)
 - 13/12 · Descobertas por Acaso · Exército de terracota: cavavam um poço · /accidental-discoveries/terracotta-army-well (item 6b1ee7955f2bcf0d2d09758a, 4 línguas) · alimenta: linha do tempo 1974; Neste dia (março 1974); destino Xi'an/China; Heróis Invisíveis (Zhao Kangmin)
