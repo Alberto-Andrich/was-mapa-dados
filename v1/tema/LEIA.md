@@ -131,3 +131,12 @@ Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da
 - **O problema:** no Mapa da aventura, os palcos (`.wasmapa`, `.palco`, `.mapa-area`) eram pulados junto com tudo o que tinham dentro. Por isso a gaveta ficava escura e com o texto também escuro.
 - **A correção:** agora só o próprio palco é pulado, e os painéis dentro dele clareiam.
 - **Desfazer:** voltar o HEAD para `tema-1.1.5.js` (para tirar o teste todo) ou para `tema-1.1.6.js` (para voltar só esta correção) e publicar só o espelho.
+
+## 1.1.8 (13/12/2026, ~14h55): teste do mapa refeito
+- **O que mudou no Mapa da aventura:** o passo automático voltou a ficar fora de `.wasmapa`, como era antes da 1.1.6.
+- **Painéis e controles:** agora ficam claros por CSS próprio. Vale para a gaveta, a busca, as abas, os cartões, os botões, o zoom, a chave Geográfico/Cronológico, o botão "Como usar o mapa" e o tutorial.
+- **Fica como estava:** a imagem do mapa e os marcadores.
+- **Desfazer:**
+  - para tirar o teste todo, voltar o HEAD para `tema-1.1.5.js` (backup em `site-head-antes-1.1.6.html`) e publicar só o espelho;
+  - para voltar só esta versão, voltar o HEAD para `tema-1.1.7.js` (backup em `site-head-antes-1.1.8.html`) e publicar só o espelho.
+- **Também na 1.1.8 (Alberto, 14h28):** quem ainda não escolheu um tema abre o site no CLARO. A escolha guardada (claro ou escuro) é respeitada.
