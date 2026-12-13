@@ -34,3 +34,8 @@ Quem tiver escolhido um tema fica com a chave `wasTema` no localStorage; sem o s
 ## 13/12/2026 ~12h45: tema 1.0.1 -> 1.0.2
 - Backup do HEAD antes da troca: site-head-antes-1.0.2.html (2 primeiras linhas = estado com a 1.0.1; resto igual).
 - Como desfazer: recolocar essas 2 linhas no topo do HEAD do site e publicar só o espelho.
+
+## 13/12/2026 ~13h25: tema 1.0.2 -> 1.1.0 (fase 2)
+- Backup: site-head-antes-1.1.0.html = as 2 primeiras linhas do HEAD antes da troca (o resto do HEAD não muda: bloco do menu Territórios, JSON-LD, foco das fotos v1/v2, fotos sem filete, mapa só ícone, fotos leves).
+- Head do site: as 2 primeiras linhas agora carregam tema-1.1.0.js pelo Worker (jsDelivr recusa o repositório, > 50 MB).
+- Como desfazer: trocar as 2 primeiras linhas do HEAD pelas de site-head-antes-1.1.0.html e publicar só o espelho.
