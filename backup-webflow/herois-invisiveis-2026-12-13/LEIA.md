@@ -35,3 +35,9 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Ptolomeu publicado nas 4 línguas: item 6b1ee3cec854890e51b7c16f, /explorers/ptolemy; herois.json com "pub": true.
 - Pei Xiu: payloads prontos em ferramentas/herois/saida/pei-xiu-*.final.json (com o ícone da bússola: fileId 6b1edd84ccd7eaaea886b7c2), ainda NÃO no CMS.
 - Fotos: as capas de Eratóstenes, Ptolomeu e Pei Xiu ainda não existem no Worker (pipeline de capas em conserto). Quando existirem, preencher foto-principal nas 4 línguas.
+
+## 13/12, 15h45: fotos principais de Eratóstenes e Ptolomeu
+- **Eratóstenes** (`6b1edb2532f8e0f592386528`): fileId `6b1ee5dd6653390a4317638d`, a pintura de Strozzi, nas 4 línguas.
+- **Ptolomeu** (`6b1ee3cec854890e51b7c16f`): fileId `6b1ee7d1324727c95a9b7cb0`, a gravura do século XVI, nas 4 línguas.
+- **Conferido no espelho:** Eratóstenes em EN e Ptolomeu em FR.
+- **Como desfazer:** deixar o campo `foto-principal` vazio nas 4 línguas e publicar só o espelho.
