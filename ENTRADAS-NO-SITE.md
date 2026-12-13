@@ -568,3 +568,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 13/12 20h00: Neste dia 25/01 (Amundsen em Framheim) com a explicação 25/26 de janeiro nas 4 línguas.
 - 13/12 20h08: Inuit com mini mapa v68 (ficha fixa); tema 1.1.27 no HEAD (legenda dos mapas, ícone Sortear 2x, selos de idioma).
 - 13/12 20h12: "Ajude a melhorar" 1.0.3 (texto em 3 linhas, sem orelhas no tema claro), em todo o espelho.
+- 13/12 20h18: trocar de idioma mantém a posição da página (wasrolagemmelhorar 1.0.4), em todo o espelho.
