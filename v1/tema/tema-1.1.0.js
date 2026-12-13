@@ -50,14 +50,16 @@ function lerImgs(){IMGS=[];[].forEach.call(D.querySelectorAll('img,picture,video
 function sobreImg(e,r,dentroDe){var A=r.width*r.height;if(!A)return false;if(!IMGS)lerImgs();for(var k=0;k<IMGS.length;k++){var im=IMGS[k];if(im[0]===e||e.contains(im[0])||im[0].contains(e))continue;if(dentroDe&&!dentroDe.contains(im[0]))continue;if(corrRect(r,im[1])>=A*0.4)return true}
  /* fundos com url() vindos de CSS (nao inline): procura nos ancestrais posicionados */
  return false}
-var fila=[],rodando=false;
+var fila=[],rodando=false,MC=null;
+/* proximo lote sem esperar o relogio (setTimeout fica lento em aba de fundo) */
+function depois(f){if(window.MessageChannel){if(!MC){MC=new MessageChannel();MC.port1.onmessage=function(){var g=MC.f;MC.f=null;g&&g()}}MC.f=f;MC.port2.postMessage(0)}else setTimeout(f,0)}
 function processar(raiz){
  if(!raiz||raiz.nodeType!==1)return;
  if(!raiz.hasAttribute('data-tcok'))fila.push(raiz);
  [].push.apply(fila,[].slice.call(raiz.querySelectorAll('*:not([data-tcok])')));
  if(!rodando){rodando=true;IMGS=null;VW=Math.max(D.documentElement.clientWidth,320);lote()}}
 function lote(){var t0=Date.now();while(fila.length&&Date.now()-t0<12){um(fila.shift())}
- if(fila.length)setTimeout(lote,0);else{rodando=false;IMGS=null}}
+ if(fila.length)depois(lote);else{rodando=false;IMGS=null}}
 function um(e){
   if(!e||e.nodeType!==1||e.hasAttribute('data-tcok')||!e.isConnected)return;
   var t=e.tagName;if(t==='SCRIPT'||t==='STYLE')return;
