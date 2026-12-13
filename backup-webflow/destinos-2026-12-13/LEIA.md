@@ -329,3 +329,11 @@ Capas: `commons-capas.txt` → Action → `v1/leves-h/<chave>-1600.webp` → URL
   - `Dominica_Boiling_Lake-41352237-1600.webp` (Bayukjdr, CC BY-SA 4.0).
   - `Gros_and_Petit_Pitons-d4c7ccc8-1600.webp` (xiquinhosilva, CC BY 4.0).
 - Fatos já conferidos (13/12): Pitch Lake ~40 ha, ~76 m, Raleigh 1595, Colombo em Trinidad 1498; Boiling Lake 2º maior lago quente do mundo, trilha ~13 km ida e volta com guia obrigatório, Morne Trois Pitons UNESCO 1997; Pitons Management Area UNESCO 2004, 2.909 ha, Gros Piton 770 m, Petit Piton 743 m, Sulphur Springs.
+
+## Boiling Lake (Dominica) — 13/12, 14h31–14h38
+- Item `6b1ed6c2fb5c3b301289ec7b`, slug `boiling-lake`, PT/EN/ES/FR, região América Central e Caribe, isDraft false.
+- Foto: `Dominica Boiling Lake.jpg` (Bayukjdr, CC BY-SA 4.0), hospedada no Webflow (fileId `6b1ed6c1fb5c3b301289ec22`), vinda do Worker `v1/leves-h/Dominica_Boiling_Lake-41352237-1600.webp`.
+- Texto: `ferramentas/destinos/caribe/boiling_lake.py`; payloads em `caribe-lote2/boiling-lake-*.json`.
+- Explorador: Colombo (batizou a ilha em 3/11/1493). Colombo `lugares-por-onde-passou` + `6b1ed6c2fb5c3b301289ec7b` nas 4 línguas; lista anterior em `caribe-lote2/colombo-lugares-antes-boiling-lake.json`.
+- Taxas: tabela oficial do Serviço Florestal (US$ 8 visita / 20 dia / 50 semana, "sujeita a revisão"); outras fontes citam US$ 5/12. O texto dá as duas informações.
+- Como desfazer: marcar o item como rascunho (isDraft true) nas 4 línguas e voltar a lista de Colombo para a do arquivo "antes"; publicar só o espelho. Nada foi apagado.
