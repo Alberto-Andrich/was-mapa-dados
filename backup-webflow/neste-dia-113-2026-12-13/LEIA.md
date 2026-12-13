@@ -16,7 +16,7 @@ Copiar `neste-dia-dados.json` e `neste-dia-fr.json` desta pasta de volta para `v
 - Como desfazer: copiar `antes-lote1-dados.json` e `antes-lote1-fr.json` desta pasta para `v1/neste-dia/neste-dia-dados.json` e `neste-dia-fr.json`; commit e push.
 - 13/12 18h55: datas conferidas em fonte: Nansen inicia a travessia da Groenlândia em 15/08/1888 (RSGS, Spectator 1891); Solar Impulse decola para o primeiro voo noturno em 07/07/2010 (swissinfo, AFP).
 
-## Lote janeiro (13/12, ~20h): +24 fatos, todos os dias de janeiro com 3 ou mais (794 → 818)
+## Lote janeiro (13/12, 18h55): +24 fatos, todos os dias de janeiro com 3 ou mais (794 → 818)
 - Regra do Alberto (18h45): cada data e fato conferido em fonte confiável. Fontes por fato:
   - 02/01/1886 Cherry-Garrard nasce: https://www.lindahall.org/about/news/scientist-of-the-day/apsley-cherry-garrard/
   - 03/01/1810 Antoine d'Abbadie nasce em Dublin: https://en.wikipedia.org/wiki/Antoine_Thomson_d%27Abbadie ; https://www.newadvent.org/advent/cathen/01006e.htm
