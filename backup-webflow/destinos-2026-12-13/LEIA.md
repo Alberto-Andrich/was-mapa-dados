@@ -268,3 +268,9 @@
   - **Mortos em 2005.** O texto diz "duas pessoas morreram", segundo a Wikipédia e a imprensa da época. O Smithsonian (GVP) não dá esse número na parte que li.
   - **Nome Ilamatepec.** A tradução "cerro da anciã" é a corrente, mas há historiadores que questionam o termo (artigo da UES). O texto menciona a dúvida com suavidade.
   - **Ônibus.** O ônibus de Santa Ana ao Cerro Verde está descrito de forma genérica, sem número de linha nem horários.
+
+## 13/12 ~12:12 — Great Blue Hole: foto de capa trocada (Alberto não gostou da imagem de satélite)
+- Item 6b1eb0e36af55e2e70bdd0ad, 4 idiomas: foto-principal agora é Belize_Blue_Hole.jpg (The TerraMar Project, CC BY 2.0, Wikimedia Commons), hospedada no Webflow: fileId 6b1eb4c156443cdea6b14e8c (…_Belize_Blue_Hole-9ef49f3b-1600.webp), vinda de v1/leves-h via jsDelivr.
+- Corpo (4 idiomas): img do topo e do mapa, alt do topo, legenda (com links para CC BY 2.0 e a página do Commons), crédito "Foto: The TerraMar Project…" e "image" do JSON-LD trocados. O link da NASA continua nas fontes.
+- Antes: great-blue-hole-corpo-antes-troca-foto.json (corpos dos 4 idiomas); foto antiga fileId 6b1eb0e36af55e2e70bdd0a7 (NASA, satélite).
+- Como desfazer: voltar foto-principal para fileId 6b1eb0e36af55e2e70bdd0a7 e o corpo para o do arquivo "antes" em cada idioma; publicar só no espelho.
