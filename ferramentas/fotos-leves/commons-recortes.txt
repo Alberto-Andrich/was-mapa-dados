@@ -1,0 +1,3 @@
+# Nome do arquivo no Commons | x0,y0,x1,y1 (frações) | chave de saída em v1/leves-h
+# 13/12: Dejnev — ilustração do envelope soviético de 1973 (domínio público), só o busto e o mapa
+The Soviet Union 1973 Illustrated stamped envelope Lapkin 73-537(9178)face(Semyon Dezhnev).jpg | 0.05,0.11,0.46,0.62 | dezhnev-envelope-1973-busto
