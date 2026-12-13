@@ -1,5 +1,8 @@
 # 13/12: só as fotos de capa (1600 px, v1/leves-h) da lista commons-capas.txt, rápido,
 # sem esperar a fila longa do "Fotos leves". Só cria as que faltam.
+# v1.1 (13/12, 15h30): commons.py educado com o Wikimedia (User-Agent com contato, miniatura 1920 em vez do original,
+# Retry-After e espera exponencial) e commit parcial a cada 10 capas (COMMIT_CADA), para um cancelamento não perder nada.
+# Backup da versão anterior: backup-webflow/fotos-capas-429-2026-12-13/.
 # Como desfazer: apagar este arquivo (o "Fotos leves" continua gerando as capas).
 name: Fotos capas
 on:
@@ -7,11 +10,14 @@ on:
     branches: [main]
     paths:
       - 'ferramentas/fotos-leves/commons-capas.txt'
+      - 'ferramentas/fotos-leves/commons-recortes.txt'
       - '.github/workflows/fotos-capas.yml'
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: fotos-capas
+concurrency:
+  group: fotos-capas
+  cancel-in-progress: false
 jobs:
   capas:
     runs-on: ubuntu-latest
@@ -19,7 +25,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: pip install pillow
-      - run: LARGURAS=1600 python3 -u ferramentas/fotos-leves/commons.py ferramentas/fotos-leves/commons-capas.txt v1/leves-h || true
+      - run: |
+          git config user.name "WAS fotos capas"
+          git config user.email "actions@users.noreply.github.com"
+          LARGURAS=1600 COMMIT_CADA=10 python3 -u ferramentas/fotos-leves/commons.py ferramentas/fotos-leves/commons-capas.txt v1/leves-h || true
+      - run: python3 -u ferramentas/fotos-leves/recortes.py ferramentas/fotos-leves/commons-recortes.txt v1/leves-h || true  # 13/12 recortes (Dejnev). Desfazer: tirar esta linha
       - name: Publicar se mudou
         run: |
           git config user.name "WAS fotos capas"
