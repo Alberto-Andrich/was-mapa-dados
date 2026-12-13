@@ -61,3 +61,21 @@ Marcar o item 6b1edcf1b58a957e8590a119 como rascunho nas 4 línguas e publicar o
   - Depois disso: link no perfil auguste-piccard e publicar o espelho.
 - **Os links de Walsh para /explorers/jacques-piccard dão 404** até o perfil de Jacques Piccard existir.
 - **Como desfazer:** marcar `6b1ee4ef82e7fe3f352939e9` como rascunho nas 4 línguas e publicar só o espelho. Nada foi apagado.
+
+## Atualização das 15h50 (13/12)
+- **Torres** (`6b1ee11a6ee1c43ca53ad59b`):
+  - ES e FR criados, foto-principal nas 4 línguas, ícone de expedição e isDraft false.
+  - O campo `lugares-por-onde-passou` aponta para torres-strait.
+- **Estreito de Torres** (`6b09930dd8c15c33f03e728e`): Torres entrou em `exploradores-que-passaram-por-aqui`. Lista anterior: `6b08e3287c7c69736d07409e`, `6b0855e19168ea87208b4f5e`, `6b099c3a995ecd8c7059c596`.
+- **Pizarro** (`6b1edcf1b58a957e8590a119`): foto-principal nas 4 línguas e isDraft false.
+- **Fotos:** a de Torres é o asset `6b1ee731b774a7d702551eac`; a de Pizarro, o `6b1ee7835bdbd83489e0f7ef`. O Webflow buscou as duas pelo raw.githubusercontent, porque o Worker ainda dava 404.
+- **Conferido:** os dois perfis estão no ar no espelho, em PT e ES. Quem publicou o espelho foi outro assistente; os meus pedidos deram 429.
+- **Ainda falta:**
+  - links no corpo dos perfis de Balboa e Orellana para Pizarro;
+  - o link de texto para Torres no corpo do destino torres-strait.
+
+  Cada um exige regravar o corpo inteiro em 4 línguas, e ficou para uma passada própria.
+- **Como desfazer:**
+  - isDraft true nos dois itens, nas 4 línguas;
+  - no torres-strait, voltar a lista anterior acima;
+  - publicar só o espelho.
