@@ -36,3 +36,6 @@ Colar `grandes-exploradores-footer-antes.html` de volta no rodapé da página e 
 - `ferramentas/fotos-leves/recortes.py`, `ferramentas/fotos-leves/commons-recortes.txt` e um passo novo em `.github/workflows/fotos-capas.yml`: recortam fotos do Commons.
   - Primeiro recorte: o busto de Dejnev no envelope soviético de 1973, em domínio público. Sai em `v1/leves-h/dezhnev-envelope-1973-busto-1600.webp`.
   - Como desfazer: tirar a linha do passo `recortes` do workflow.
+- Página Grandes exploradores (6b06eba4a94eb08bc36d10e3): recebeu o script registrado `wascards101` (1.0.1), que carrega `cards-1.0.1.js`. Ele foi reaplicado às 15h58, porque outro assistente tinha trocado a lista de scripts da página. Como desfazer: remove_page_script wascards101.
+- Eratóstenes (6b1edb2532f8e0f592386528): o campo `foto-principal` estava vazio (null) nas 4 línguas e passou a ter a pintura de Strozzi (fileId 6b1ee5dd6653390a4317638d). Como desfazer: esvaziar o campo nas 4 línguas.
+- Dejnev: o recorte do busto (`dezhnev-envelope-1973-busto-1600.webp`) está na fila do Action "Fotos capas". Quando o arquivo existir no Worker, trocar a `foto-principal` do item 6b1edc7a31b70066b736d69d nas 4 línguas e a imagem de abertura no corpo. Legenda sugerida: "Representação artística de Semyon Dejnev em envelope soviético de 1973 (não há retrato autêntico). Domínio público."
