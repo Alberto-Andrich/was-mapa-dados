@@ -11,3 +11,6 @@ Embed da home (página 64deae254b5dc28b31804160, elemento 5dc554ad-87d5-9c37-ce6
 
 ## Como desfazer
 No embed, voltar F para linha-do-tempo-1.9.2.js e o jsDelivr para @345d15e (cópia em embed-home-antes-1.9.2.html nesta pasta). Publicar só o espelho.
+
+## 1.9.4 (19h52)
+Nome das eras centralizado na parte visível da faixa (acompanha o deslocamento); tema escuro: fundo da seção #18202a, para separar da matéria acima. Embed: F = 1.9.4, jsDelivr @5308ecb. Desfazer: voltar o embed para 1.9.3 / @de9c7d7.
