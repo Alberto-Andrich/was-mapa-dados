@@ -1,9 +1,18 @@
-# Índice da busca do site WAS (/search). Roda todo dia e pode ser disparado à mão
+# Índice da busca do site WAS (/search). Pode ser disparado à mão
 # (aba Actions > "Índice da busca" > Run workflow) logo depois de publicar uma página nova.
+# 13/12/2026 (pedido do Alberto, 16h49: a busca acompanha o crescimento do site): além de 1x por dia,
+# roda a cada 3 horas e sozinho sempre que uma conversa registra entrada nova em ENTRADAS-NO-SITE.md.
+# A concorrência deixa no máximo 1 rodada esperando, então muitos registros seguidos viram 1 rodada só.
+# Desfazer: voltar o bloco "on:" para só o cron '17 8 * * *' e workflow_dispatch.
 name: Índice da busca
 on:
   schedule:
-    - cron: '17 8 * * *'   # 05:17 em Brasília
+    - cron: '17 */3 * * *'   # a cada 3 horas (min. 17)
+  push:
+    branches: [main]
+    paths:
+      - 'ENTRADAS-NO-SITE.md'
+      - '.github/workflows/busca-indice.yml'
   workflow_dispatch:
 permissions:
   contents: write
