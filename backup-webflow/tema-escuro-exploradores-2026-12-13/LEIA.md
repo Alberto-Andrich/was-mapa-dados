@@ -22,3 +22,7 @@ No HEAD do site, trocar `tema-1.1.17.js` de volta por `tema-1.1.16.js` e publica
 Causa real: em telas muito largas (~2500 px) as seções dos perfis Exploradores WAS têm largura limitada e pintam as laterais com box-shadow escuro; no tema claro elas não entravam na alternância (exigia 90% da largura da tela) e ficavam escuras, com texto escuro por cima.
 Correção: alternância aceita seções a partir de 900 px; .dw-section/.dw-alt/.pg-avex-section ganham fundo e faixa lateral claros no tema claro.
 Como desfazer: no HEAD do site, trocar tema-1.1.18.js por tema-1.1.17.js e publicar só o espelho.
+
+## 1.1.21 (18h30, perfil Paul Pelliot)
+Causa: a sombra de 100vmax da 1.1.18 vazava na vertical nas páginas cujas seções não têm clip-path (Grandes exploradores), cobrindo seções vizinhas e a linha vertical da Linha do tempo. Correção: clip-path inset(0 -100vmax) nessas seções no tema claro.
+Como desfazer: no HEAD do site, trocar tema-1.1.21.js por tema-1.1.20.js e publicar só o espelho.
