@@ -82,7 +82,7 @@ Como usar:
 
 38. ~~Perrengues novos~~: respondida.
 
-39. **Neste dia:** hoje são 780 fatos. Para ter pelo menos 3 por dia faltam 325. Há 113 candidatos prontos, que cobrem 88 dias (lista em `backup-webflow/neste-dia-cobertura-2026-12-13.md`). Incluir os 113 e pesquisar os ~237 dias restantes, mês a mês? (13/12)
+39. **Neste dia:** [13/12 18h20: 108 dos 113 incluídos por ordem do Alberto; 5 "conferir" ficaram de fora; faltam ~241 dias com 2 fatos]  hoje são 780 fatos. Para ter pelo menos 3 por dia faltam 325. Há 113 candidatos prontos, que cobrem 88 dias (lista em `backup-webflow/neste-dia-cobertura-2026-12-13.md`). Incluir os 113 e pesquisar os ~237 dias restantes, mês a mês? (13/12)
 
 40. **30 Recordes e extremos novos** (lista em `backup-webflow/recordes-novos-2026-12-13.md`, com 7 reservas): criar todos? E criar a categoria nova "Mergulho e profundezas"? (13/12)
 
