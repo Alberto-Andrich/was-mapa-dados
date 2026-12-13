@@ -566,3 +566,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 13/12 19h26: Linha do tempo 1.9.3 no espelho (arrastar janela, faixas de era, escuro mais claro). LEIA em backup-webflow/linha-do-tempo-1.9.3-2026-12-13/
 
 - 13/12 20h00: Neste dia 25/01 (Amundsen em Framheim) com a explicação 25/26 de janeiro nas 4 línguas.
+- 13/12 20h08: Inuit com mini mapa v68 (ficha fixa); tema 1.1.27 no HEAD (legenda dos mapas, ícone Sortear 2x, selos de idioma).

@@ -43,3 +43,6 @@ O código anterior do rodapé de cada uma está em `footers-antes.json`.
 - Feito no tema 1.1.19 (v1/tema/tema-1.1.19.js), que vale para todos os mini mapas: ficha lateral clamp(200px,21.5%,254px) (antes clamp(280px,32%,380px)); mapa 2/1 (antes 3/2), max-height 61.5vh (antes 82vh), min-height 225px (antes 300px). Celular (.estreito) sem mudança.
 - Motivo de ir no tema: o site já tem 15 scripts registrados (limite do Webflow); o script registrado "was_mini_mapa_ficha_e_altura" ficou sem uso.
 - Como desfazer: no HEAD do site, trocar tema-1.1.19.js por tema-1.1.18.js e publicar só o espelho.
+
+## Inuit (13/12, 20h08)
+A reportagem Inuit (página 6b0795e60a3b807f6c93d7e3) usava o script registrado wasminimapa 65.1.0 (não estava no rodízio das 11 páginas). Registrada a versão 68.0.0 do wasminimapa (hospedada, mini-mapa-v68.js, SRI sha384-wywS28j2...) e aplicada nessa página. Publicado só no espelho. Desfazer: add_page_script wasminimapa 65.1.0 na página e publicar só o espelho. Outras reportagens com o script registrado 65.1.0 ainda não foram verificadas.
