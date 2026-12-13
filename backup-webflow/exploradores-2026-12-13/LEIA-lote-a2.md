@@ -47,3 +47,17 @@ Marcar o item 6b1edcf1b58a957e8590a119 como rascunho nas 4 línguas e publicar o
   - as ligações (Torres ↔ torres-strait, Ellsworth ↔ vinson-massif, os perfis auguste-piccard, orellana e balboa);
   - publicar o espelho.
 - **Como desfazer:** marcar `6b1ee11a6ee1c43ca53ad59b` como rascunho (já está). Nada foi apagado.
+
+## Atualização das 15h37 (13/12): Don Walsh publicado
+- **Item:** Don Walsh `6b1ee4ef82e7fe3f352939e9`, criado nas 4 línguas e publicado.
+  - isDraft false; espelho publicado na tarefa c29c0337.
+  - Ícone: bússola, `fileId` 6b1edd8d60a1d8f8ab319069.
+  - Foto-principal hospedada no Webflow, `fileId` 6b1ee4ef82e7fe3f352939d9.
+- **Conferido:** PT e EN abrem com o título certo.
+- **Ainda falta: Jacques Piccard, nas 4 línguas.**
+  - A capa `Jacques_Piccard__1979_-a5c6f725-1600.webp` ainda não existia às 15h37; está na fila do Action "Fotos capas".
+  - A segunda foto do Trieste (`Bathyscaphe_Trieste-ef2f14b`) já existe no repositório.
+  - Os payloads estão prontos (`jacques-piccard-<lang>.json`): tirar `ordem`, pôr o ícone da bússola e reaproveitar o fileId da foto depois do primeiro envio.
+  - Depois disso: link no perfil auguste-piccard e publicar o espelho.
+- **Os links de Walsh para /explorers/jacques-piccard dão 404** até o perfil de Jacques Piccard existir.
+- **Como desfazer:** marcar `6b1ee4ef82e7fe3f352939e9` como rascunho nas 4 línguas e publicar só o espelho. Nada foi apagado.
