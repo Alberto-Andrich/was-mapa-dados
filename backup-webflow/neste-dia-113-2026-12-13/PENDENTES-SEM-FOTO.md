@@ -28,11 +28,11 @@ Regra do Alberto: todo fato precisa de imagem e de descrição contextualizada (
 
 ## B. 108 fatos novos de 13/12 (sem imagem; os 56 vindos da Linha do tempo têm texto curto demais)
 
-- 02/01/1886 · Nasce Apsley Cherry-Garrard, que contou a expedição de Scott no livro “A pior viagem do mundo”.
-- 06/01/1919 · Morre Theodore Roosevelt, que anos antes explorou o Rio da Dúvida, na Amazônia, com Rondon.
+- 02/01/1886 · Nasce Apsley Cherry-Garrard, que contou a expedição de Scott no livro “A pior viagem do mundo”. [VOLTOU 13/12 lote janeiro, com foto e texto reescrito]
+- 06/01/1919 · Morre Theodore Roosevelt, que anos antes explorou o Rio da Dúvida, na Amazônia, com Rondon. [VOLTOU 13/12 lote janeiro, com foto e texto reescrito]
 - 07/01/2025 · Incêndios devastam Los Angeles.
 - 12/01/1995 · Os lobos voltam a Yellowstone.
-- 16/01/2021 · Primeira escalada do K2 no inverno.
+- 16/01/2021 · Primeira escalada do K2 no inverno. [VOLTOU 13/12 lote janeiro, com foto e texto reescrito]
 - 25/01/2019 · Brumadinho: a lama que matou um rio.
 - 02/02/1709 · Woodes Rogers resgata Alexander Selkirk, que vivia sozinho havia mais de quatro anos na ilha de Juan Fernández.
 - 17/02/1869 · Nasce Gago Coutinho, navegador da primeira travessia aérea do Atlântico Sul.

@@ -561,3 +561,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 13/12 18h20 · Neste dia na aventura: +108 fatos (780 → 888), 4 línguas. 18h25: retirados (sem foto), junto com 21 antigos sem foto; ficam 759. Registro backup-webflow/neste-dia-113-2026-12-13/LEIA.md
 - 13/12 18h15 · Home, Destinos de Aventura: rodízio com todos os 154 destinos (Worker /v1/cms/destinos-home-1.json). Registro backup-webflow/rodizio-destinos-2026-12-13/LEIA.md
 - 13/12 ~19h · Neste dia na aventura, lote 1: +34 fatos com foto e texto completo (760 → 794); 14 dias fracos com 3 fatos. Registro backup-webflow/neste-dia-113-2026-12-13/LEIA.md
+- 13/12 ~20h · Neste dia na aventura, lote janeiro: +24 fatos com foto, texto completo e fonte conferida (794 → 818); todos os dias de janeiro com 3 ou mais; foto do Explorer 3 trocada (528 → 5472 px). Registro backup-webflow/neste-dia-113-2026-12-13/LEIA.md
