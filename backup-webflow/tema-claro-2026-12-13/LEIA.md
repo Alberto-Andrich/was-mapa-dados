@@ -23,3 +23,10 @@ Quem tiver escolhido um tema fica com a chave `wasTema` no localStorage; sem o s
 - Tentativa de script registrado falhou (limite de 15 scripts). Ficou registrado sem uso o script "wastemaclaro" (não aplicado).
 - Publicado só no espelho (was-mirror.webflow.io).
 - Como desfazer: apagar as 2 primeiras linhas do head do site e publicar no espelho.
+
+## 13/12 ~12h45 — tema 1.0.1 no espelho
+- Backup do head antes da troca: `site-head-antes-1.0.1.html` (head com a linha 1.0.0).
+- Head do site: as 2 primeiras linhas agora carregam `tema-1.0.1.js` pelo jsDelivr fixo no commit e7466313 (o resto do head igual).
+- Publicado só no espelho.
+- Como desfazer: trocar as 2 primeiras linhas do head pelas 2 primeiras de `site-head-antes-1.0.1.html` e publicar no espelho.
+- Observação: /destinations, /explorers, /historic-expeditions, /aventureiros-e-exploradores, /sobre-a-was e /mundo-was não têm página índice (dão 404); as listagens reais são /guias-de-destino (já no tema claro) e as páginas /mundo-was/... de exploradores.
