@@ -13,3 +13,12 @@
 
 ## Como desfazer
 - Marcar a página como rascunho (draft) e publicar o espelho. Nada foi apagado do site.
+
+## 13/12 13:21 — título novo (decisão do Alberto)
+- H1, título da página e SEO nas 4 línguas: "A guerra silenciosa que desenhou o mapa do mundo" /
+  "The silent war that drew the world map" / "La guerra silenciosa que dibujó el mapa del mundo" /
+  "La guerre silencieuse qui a dessiné la carte du monde". Slug mantido: /mundo-was/continentes.
+- Chamada (kicker): "Grande reportagem · O mundo e seus continentes" (e equivalentes).
+- JSON-LD: headline novo, alternativeHeadline "O mundo e seus continentes".
+- Menu v3.25 (rodapé do site): ver backup-webflow/menu-continentes-2026-12-13.
+- Como desfazer o título: voltar os textos antigos ("O mundo e seus continentes" no H1) e publicar só o espelho.
