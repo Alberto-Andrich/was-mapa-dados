@@ -69,6 +69,11 @@ Como usar:
 
 29. **Novo grupo de não exploradores** (cartógrafos, cientistas, patronos, religiosos, botânicos e guias nativos): qual nome? Sugestões: "Bastidores da exploração", "Os coadjuvantes", "Heróis invisíveis", "Mãos por trás dos mapas". Qual dos 30 nomes começar, e em que formato (coleção nova ou categoria dentro de Grandes exploradores)? (13/12)
 
+30. **Exploradores que faltam:** a lista está em `backup-webflow/exploradores-faltando-2026-12-13.md`, com 15 nomes de prioridade A, cerca de 35 de B e cerca de 90 de C. Começar o lote A (15 perfis)? (13/12)
+31. **Páginas duplas ou separadas?** Os casos são Piccard e Walsh, Catherwood e Stephens, Bougainville e Baret. (13/12)
+32. **Conquistadores:** Pizarro e Cortés entram em Grandes exploradores? (13/12)
+33. **Astronautas:** vão para "Aviação" ou para uma categoria nova, "Espaço"? (13/12)
+
 ### Projetos futuros
 27. **Modelos 3D interativos,** como o do HMS Erebus: quando começar, e em quais páginas? (12/12)
 
