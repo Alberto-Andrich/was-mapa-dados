@@ -32,3 +32,6 @@ Padrão do hover dos botões vermelhos: só clareia (brightness 1.18), sem trans
 
 ## 1.1.23 (18h58)
 Barras das Rotas da Linha do tempo mais fortes no tema claro (saturate 2.2, brightness .8, contorno 1px). Desfazer: no HEAD, voltar para tema-1.1.22.js.
+
+## 1.1.24 (19h02)
+Palco da Linha do tempo mais claro (#faf8f4) com contorno no tema claro. Desfazer: no HEAD, voltar para tema-1.1.23.js (ou 1.1.22).
