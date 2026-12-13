@@ -1,0 +1,25 @@
+# Grandes exploradores, lote B1 (13/12/2026)
+
+São os protagonistas dos novos Perrengues e Descobertas que ainda não tinham perfil no site. Foram feitos com o gerador do lote A3 (`ferramentas/exploradores/lote-b1/montar.py`), no padrão de Daniel Boone com a seção "Fato e debate". O ícone do cabeçalho vai nas 4 línguas.
+
+| Perfil | slug | item id | Estado |
+|---|---|---|---|
+| Joshua Slocum | joshua-slocum | 6b1ee6060c40ff8c33c537a9 | Criado em PT, EN, ES e FR, isDraft false |
+| Gago Coutinho | gago-coutinho | não criado | fieldData pronto nas 4 línguas |
+| Sacadura Cabral | sacadura-cabral | não criado | fieldData pronto nas 4 línguas |
+| Xuanzang | xuanzang | não criado | Pronto, mas a capa `Xuanzang_w` não saiu no Action. Alternativa que já está no Worker: `Portrait_of_Xuanzang__Genj___with_Attendant_MET_DP-15580-007-29794ffc` |
+| Mungo Park | mungo-park | não criado | fieldData pronto nas 4 línguas |
+| Alexandra David-Néel | alexandra-david-neel | não criado | fieldData pronto nas 4 línguas (FEM = True) |
+
+## Para criar os que faltam
+1. Rode `python3 montar.py <modulo>`.
+2. Crie o item em PT com `<slug>-pt.json`, com `cmsLocaleIds` PT e isDraft false.
+3. Acrescente EN, ES e FR com o mesmo id.
+4. Nas línguas EN, ES e FR, troque a URL da foto e do ícone pelas URLs do CDN do Webflow que voltaram na criação em PT. Assim não se criam assets duplicados.
+
+**Atenção:** cada gravação no Webflow devolve o corpo inteiro, cerca de 9 mil tokens. Vale fazer um perfil por agente.
+
+**Foto que ainda falta:** o vitral de Gago Coutinho (`Vitral__Pedro__lvares_Cabral...-7e2aea64`) não saiu no Action. Antes de criar o perfil, confira se ele saiu ou tire a figura.
+
+## Como desfazer
+Marque o item 6b1ee6060c40ff8c33c537a9 como isDraft true nas 4 línguas e publique só o espelho. Não apague nada.

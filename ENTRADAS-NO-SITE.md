@@ -13,6 +13,7 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 Formato: `data · coleção · nome · endereço · alimenta: …`
 
 ## 13/12/2026 (em andamento: 30 Perrengues, 20 Descobertas por Acaso, perfis de protagonistas, lote A de exploradores)
+- 13/12 · Grandes exploradores · Joshua Slocum · /explorers/joshua-slocum · alimenta: Perrengues (tachinhas no convés, 1896); linha do tempo 1895–1898; globo (rota do Spray); destinos (Paranaguá, Estreito de Magalhães)
 - 13/12 · Perrengues · O besouro que entrou no ouvido · /mishaps/speke-beetle-ear · alimenta: Grandes exploradores (Speke, Burton); linha do tempo 1858; Neste dia
 - 13/12 · Perrengues · Nove horas de atraso · /mishaps/burke-wills-dig-tree · alimenta: linha do tempo 1861; globo (rota Burke e Wills); Grandes exploradores (Burke, Wills: sem perfil); Heróis Invisíveis (Yandruwandha/King)
 - 13/12 · Perrengues · Refém a caminho do Kilimanjaro · /mishaps/hans-meyer-kilimanjaro-hostage · alimenta: destinos (Kilimanjaro); Grandes exploradores (Hans Meyer); Heróis Invisíveis (Yohani Lauwo); linha do tempo 1889
