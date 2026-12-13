@@ -281,3 +281,19 @@
 - Gil González Dávila (6b09a9d8aa59617e9223697a): `lugares-por-onde-passou` era [] nos 4 idiomas (backup em gil-gonzalez-lugares-antes.json); agora ["6b1eb5854346e4c7a4cd58e1"].
 - Payloads enviados: ometepe-*.json e tortuguero-national-park-*.json nesta pasta.
 - Como desfazer: voltar `lugares-por-onde-passou` de Gil para [] nos 4 idiomas; marcar os dois itens como rascunho (isDraft true) — não apagar.
+
+## 13/12 12:08–12:30 BRT — Tikal, Copán e Vulcão de Santa Ana criados no CMS (PT/EN/ES/FR)
+
+| slug | item id | foto (fileId) |
+|---|---|---|
+| tikal | 6b1eb5f53abe361cc1c1a9fc | 6b1eb5f53abe361cc1c1a9f7 (Temple_of_the_Great_Jaguar, Dennis G. Jarvis, CC BY-SA 2.0) |
+| copan | 6b1eb78fd9c0e59655f6a563 | 6b1eb78fd9c0e59655f6a55e (Escadaria Hieroglífica, Hans Birger Nilsen, CC BY-SA 2.0) |
+| santa-ana-volcano | 6b1eb8c26af55e2e70beaf4b | 6b1eb8c26af55e2e70beaf3b (Ilamatepec_Lake, Dead.rabbit, CC BY-SA 4.0) |
+
+- Fotos vistas antes de usar. Tikal: o panorama do Templo IV do rascunho foi trocado pelo Templo do Grande Jaguar (o panorama tinha um corrimão com placa "NO SUBIR A LA BARANDA" em primeiro plano e templos minúsculos). Legenda, alt e crédito reescritos nos 4 idiomas.
+- Santa Ana: crédito corrigido de "Emberlifi" para "Dead.rabbit, CC BY-SA 4.0" (autor real do arquivo Ilamatepec_Lake.jpg); alt reescrito.
+- Copán: a foto é um detalhe dos glifos da escadaria, não uma vista ampla. Candidata a troca.
+- Sem exploradores ligados. Itens não publicados pelo fork (publicação do espelho fica com o agente principal).
+- fieldData final de cada idioma em publicado/<slug>-<idioma>-final.json.
+
+**Como desfazer:** marcar isDraft=true nos 3 itens (todos os idiomas) e republicar o espelho. Não apagar itens nem assets.
