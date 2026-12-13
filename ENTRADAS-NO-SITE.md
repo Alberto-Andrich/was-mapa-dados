@@ -13,6 +13,16 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 Formato: `data · coleção · nome · endereço · alimenta: …`
 
 ## 13/12/2026 (em andamento: 30 Perrengues, 20 Descobertas por Acaso, perfis de protagonistas, lote A de exploradores)
+- 13/12 · Perrengues · O besouro que entrou no ouvido · /mishaps/speke-beetle-ear · alimenta: Grandes exploradores (Speke, Burton); linha do tempo 1858; Neste dia
+- 13/12 · Perrengues · Nove horas de atraso · /mishaps/burke-wills-dig-tree · alimenta: linha do tempo 1861; globo (rota Burke e Wills); Grandes exploradores (Burke, Wills: sem perfil); Heróis Invisíveis (Yandruwandha/King)
+- 13/12 · Perrengues · Refém a caminho do Kilimanjaro · /mishaps/hans-meyer-kilimanjaro-hostage · alimenta: destinos (Kilimanjaro); Grandes exploradores (Hans Meyer); Heróis Invisíveis (Yohani Lauwo); linha do tempo 1889
+- 13/12 · Perrengues · As tachinhas no convés · /mishaps/slocum-carpet-tacks · alimenta: Grandes exploradores (Slocum: sem perfil); globo (volta ao mundo do Spray); linha do tempo 1895-98
+- 13/12 · Perrengues · Os ovos que ninguém queria · /mishaps/cherry-garrard-penguin-eggs · alimenta: Grandes exploradores (Edward Wilson, Scott; Cherry-Garrard e Bowers sem perfil); linha do tempo 1911; Neste dia
+- 13/12 · Perrengues · A última na Ilha Wrangel · /mishaps/ada-blackjack-wrangel · alimenta: Grandes exploradores (Stefansson: sem perfil); Heróis Invisíveis (Ada Blackjack); linha do tempo 1923
+- 13/12 · Perrengues · Três aviões para cruzar um oceano · /mishaps/gago-coutinho-three-planes · alimenta: Grandes exploradores (Gago Coutinho e Sacadura Cabral: sem perfil); globo (rota Lisboa-Rio 1922); linha do tempo; Neste dia 17/06
+- 13/12 · Perrengues · Disfarçada de mendiga até Lhasa · /mishaps/david-neel-lhasa · alimenta: Grandes exploradores (David-Néel: sem perfil); linha do tempo 1924
+- 13/12 · Perrengues · De Buenos Aires a Nova York a cavalo · /mishaps/tschiffely-gato-mancha · alimenta: Grandes exploradores (Tschiffely: sem perfil); globo (rota 1925-28); Neste dia 20/09
+- 13/12 · Perrengues · Ia para a Califórnia, chegou à Irlanda · /mishaps/wrong-way-corrigan · alimenta: Grandes exploradores (Lindbergh; Corrigan sem perfil); linha do tempo 1938; Neste dia 17/07
 - 13/12 · Descobertas por Acaso · Criança de Taung (A caixa que veio da pedreira) · /accidental-discoveries/taung-child-quarry · alimenta: linha do tempo (1924/1925), Heróis Invisíveis (Raymond Dart, Josephine Salmons), destinos (Berço da Humanidade)
 - 13/12 · Descobertas por Acaso · Homo naledi (Um passo para o lado) · /accidental-discoveries/homo-naledi-rising-star · alimenta: linha do tempo (2013/2015), Radar, destinos (Berço da Humanidade)
 - 13/12 · Descobertas por Acaso · Naufrágio de Uluburun (Biscoitos de metal com orelhas) · /accidental-discoveries/uluburun-metal-biscuits · alimenta: linha do tempo (c. 1300 a.C. e 1982), Heróis Invisíveis (Mehmet Çakır), Grandes exploradores (George Bass)
