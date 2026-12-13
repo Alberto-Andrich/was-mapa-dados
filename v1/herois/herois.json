@@ -249,7 +249,7 @@
   },
   {
    "g": "patr",
-   "slug": "henry-the-navigator",
+   "slug": "prince-henry-the-navigator",
    "nome": [
     "Infante D. Henrique",
     "Prince Henry the Navigator",
@@ -257,7 +257,7 @@
     "Henri le Navigateur"
    ],
    "anos": "1394–1460",
-   "pub": false
+   "pub": true
   },
   {
    "g": "patr",
