@@ -297,3 +297,17 @@
 - fieldData final de cada idioma em publicado/<slug>-<idioma>-final.json.
 
 **Como desfazer:** marcar isDraft=true nos 3 itens (todos os idiomas) e republicar o espelho. Não apagar itens nem assets.
+
+---
+
+# Caribe, lote 2 (13/12/2026, fork do lote 2)
+
+Gerador: `ferramentas/destinos/gerar.py` (mesmo HTML de Tikal/Copán) e textos em `ferramentas/destinos/caribe/<slug>.py`.
+O fieldData final de cada língua fica em `backup-webflow/destinos-2026-12-13/caribe-lote2/<slug>-<lang>.json`.
+Capas: `commons-capas.txt` → Action → `v1/leves-h/<chave>-1600.webp` → URL do Worker no `foto-principal` (o Webflow hospeda a foto).
+
+## Port Royal e Blue Mountains (Jamaica)
+- Item `6b1ed286c0211de1b05917d9`, slug `port-royal`, PT/EN/ES/FR, continente América Central e Caribe (`b1781d…`), criado às 14h14–14h20.
+- Foto: Blue and John Crow Mountains - 55368486359.jpg (xiquinhosilva, CC BY 4.0), fileId `6b1ed286c0211de1b059178d`.
+- Explorador: Cristóvão Colombo (`6b0856235f93b80c34cee04c`).
+- Como desfazer: `unpublish_collection_items` ou `isDraft: true` no item. Nunca apagar.
