@@ -5,6 +5,7 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Regra para todo assistente:** ao criar uma página ou um item novo, acrescente aqui uma linha, no alto da seção do dia, com data, coleção, nome, endereço e o campo "alimenta:". Esse campo diz o que a entrada pode alimentar: linha do tempo, globo (rotas e camadas), Grandes exploradores (perfis que faltam), Heróis Invisíveis, destinos, territórios, rotas, Neste dia, Radar e assuntos.
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 13/12/2026 · Heróis Invisíveis · Lady Jane Franklin · /explorers/jane-franklin · alimenta: linha do tempo (1859 bilhete de Victory Point; 1860 medalha RGS), Neste dia (4/12 nascimento, 18/7 morte), ligação com John Franklin e a Descoberta hms-terror-mast; John Rae e McClintock sem perfil
 - 13/12 · Grandes exploradores (Heróis Invisíveis) · Colin Archer · /explorers/colin-archer · alimenta: linha do tempo (Fram lançado 26/10/1892; RS 1 1893), neste dia (22/7 nasc., 8/2 morte, 26/10 Fram), links Nansen/Amundsen/Johansen
 - 13/12/2026 · Grandes exploradores (Heróis Invisíveis) · John Harrison · /explorers/john-harrison · alimenta: linha do tempo (H4 1759, teste da Jamaica 1761–62, K1 com Cook 1772), neste dia (24/3/1776), herói invisível, link com James Cook
 - 13/12 · Grandes exploradores · Aurel Stein · /explorers/aurel-stein · alimenta: linha do tempo (1900 Taklamakan, 1907 Dunhuang), globo (Rota da Seda), descoberta Dunhuang ligada
