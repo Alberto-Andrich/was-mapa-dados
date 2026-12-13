@@ -48,3 +48,4 @@ Fica escuro de propósito: barra do menu e painéis (`.wn`), faixa do título da
    - Busca: `v1/busca/wasbusca-*.js` (`.wasb-*`, fundos #11161d).
 4. Se um widget tiver cor fixa com `!important`, usar `!important` também na regra do tema.
 5. Ajustar `temConteudo()` se a página nova não tiver `.dw-*`.
+- (13/12) commit extra para acordar o build do Worker (tema-1.0.0.js).
