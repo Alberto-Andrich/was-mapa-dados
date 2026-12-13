@@ -17,3 +17,9 @@ Quem tiver escolhido um tema fica com a chave `wasTema` no localStorage; sem o s
 - `site-scripts.json`: scripts registrados aplicados ao site (15).
 - `paginas-custom-code.md`: custom code das paginas-modelo inspecionadas (nao e alterado pelo tema).
 - `estilos-cores.md`: inventario das cores fixas das classes dw-/ds-/eq- e das variaveis.
+
+## 13/12 ~12h15 — aplicado no espelho
+- Head do site (freeform): 2 linhas no topo (comentário + script tema-1.0.0.js). Resto do head conferido byte a byte igual ao backup (sha256 3910b314…).
+- Tentativa de script registrado falhou (limite de 15 scripts). Ficou registrado sem uso o script "wastemaclaro" (não aplicado).
+- Publicado só no espelho (was-mirror.webflow.io).
+- Como desfazer: apagar as 2 primeiras linhas do head do site e publicar no espelho.
