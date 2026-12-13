@@ -39,3 +39,4 @@ Os itens são rascunhos novos. Para tirá-los do site, deixe-os como rascunho ou
 ## Fonte das fotos (aviso do coordenador)
 Se o Worker ainda der 404 por atraso no deploy, use como URL de origem da imagem no Webflow:
 `https://raw.githubusercontent.com/Alberto-Andrich/was-mapa-dados/main/v1/leves-h/<arquivo>`
+- 13/12 15:43: FR 6–10 criados (rascunho), ids iguais aos de PT.
