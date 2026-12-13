@@ -5,6 +5,7 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Regra para todo assistente:** ao criar uma página ou um item novo, acrescente aqui uma linha, no alto da seção do dia, com data, coleção, nome, endereço e o campo "alimenta:". Esse campo diz o que a entrada pode alimentar: linha do tempo, globo (rotas e camadas), Grandes exploradores (perfis que faltam), Heróis Invisíveis, destinos, territórios, rotas, Neste dia, Radar e assuntos.
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 2026-12-13 · Grandes exploradores · Xuanzang · /explorers/xuanzang · alimenta: linha do tempo (629 Gobi, 645 volta), perrengue xuanzang-gobi-water (link pendente), rota da Seda
 - 13/12/2026 · Destinos (atualização) · Havana Velha, foto da Plaza Vieja nas 4 línguas · /destinations/old-havana · alimenta: —
 - 13/12/2026 · Heróis Invisíveis (atualização) · Eratóstenes e Ptolomeu com foto principal · /explorers/eratosthenes, /explorers/ptolemy · alimenta: —
 - De 05/12 às 00h37 de 13/12: diferença entre a primeira versão do índice da busca (`v1/busca/indice.json`, commit f3d46d0, 05/12 12h28 UTC) e a atual. A data é a da primeira versão do índice em que a página apareceu.
