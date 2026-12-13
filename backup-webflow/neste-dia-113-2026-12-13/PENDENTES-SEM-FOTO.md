@@ -134,7 +134,7 @@ Regra do Alberto: todo fato precisa de imagem e de descrição contextualizada (
 - 17/12/1790 · Operários acham a Pedra do Sol asteca na praça central da Cidade do México.
 - 19/12/2022 · A meta 30x30 é aprovada.
 - 20/12/2025 · Do Chuí ao Oiapoque a pé.
-- 22/12/1938 · Um celacanto, peixe que se julgava extinto, aparece na África do Sul.
+- 22/12/1938 · Um celacanto, peixe que se julgava extinto, aparece na África do Sul. [VOLTOU 13/12 18h35 com foto e texto completo]
 - 31/12/2025 · 2025 entre os três anos mais quentes.
 
 Textos completos nas 4 línguas dos 52 pesquisados: `ferramentas/neste-dia/novos-2026-12-13.json`. Cópia dos dados com os 108: `backup-webflow/neste-dia-113-2026-12-13/com-108.json`.
