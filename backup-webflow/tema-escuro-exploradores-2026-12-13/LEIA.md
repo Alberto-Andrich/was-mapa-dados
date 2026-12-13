@@ -1,0 +1,19 @@
+# Tema escuro no perfil Roy Rudnick e Michelle Weiss (Alberto 16h52, 13/12/2026)
+
+## Diagnóstico (espelho, 1440, 1024 e 390 px)
+- Testado em escuro carregado direto e depois de trocar claro→escuro (com e sem rolar antes), em PT e EN, no Rudnick/Weiss, Igor Bely, Arthur Simões, Max Fercondini e Sanner Moraes.
+- Varredura automática (fundos claros e texto sem contraste no escuro): zero problemas depois da troca.
+- Durante a troca há 0,25 s de transição de cor (normal).
+- O mini-mapa tem uma abertura animada (globo girando, ~5 s) e só então preenche o card da direita. Por isso o card parece vazio no começo. É o comportamento da v68, não é o tema.
+- Achado real 1: grade "As grandes expedições" com 4 cards em 3 colunas deixava 1 card sozinho e um vão escuro à direita. Acontecia nos dois temas.
+- Achado real 2: no toque (iPhone/iPad), o botão sol/lua ficava preso vermelho depois do toque (o :hover gruda no toque).
+
+## O que mudou
+- Novo `v1/tema/tema-1.1.17.js` = 1.1.16 + um bloco de CSS (id `was-tema-117`):
+  - `.dw-cards` com exatamente 4 cards: 4 colunas a partir de 1200 px; 2 colunas de 600 a 1199 px.
+  - `@media (hover:none)`: o sol/lua volta ao normal depois do toque. O foco pelo teclado continua vermelho.
+  - Também corrige `WAS_TEMA.versao` (dizia 1.1.14).
+- HEAD do site: a troca de `tema-1.1.16.js` por `tema-1.1.17.js` fica com o coordenador.
+
+## Como desfazer
+No HEAD do site, trocar `tema-1.1.17.js` de volta por `tema-1.1.16.js` e publicar só o espelho. O arquivo 1.1.16 continua intacto.
