@@ -14,3 +14,5 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 - Neste dia (e similares): todo fato precisa de foto de licença livre e texto com contexto, nas 4 línguas.
 - Sem retrato livre: usar foto do lugar e anotar para encomendar ilustração de retrato (lista: Wally Herbert, Paul-Émile Victor, Caroline Mikkelsen, Luis Marden, Nathaniel Palmer).
 - Foto de ~1.000 px aceitável; abaixo disso, procurar substituta (Explorer 3, 528 px).
+
+- (13/12 19h57, Alberto) Quando uma data ou fato depende do critério (fuso, calendário, fonte, interpretação), o texto apresenta as opções, quantas forem, explicando cada uma. Não escolher uma só em silêncio. Isso é regra.
