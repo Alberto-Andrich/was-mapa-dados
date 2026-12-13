@@ -19,6 +19,6 @@ Encadeamento: o botão "Próxima descoberta" vai de 11 até 20, e o 20 aponta pa
 
 Corpo: segue o padrão dos itens existentes. Tem foto de abertura, chapéu, lead, a caixa "Procuravam/Acharam", o texto, a seção "O que é fato, o que é dúvida", as fontes e os botões.
 
-Fotos: a abertura vem do Worker (v1/leves-h/<chave>-1600.webp). As chaves vieram de ferramentas/fotos-leves/commons-capas.txt (commit b4f991e). O campo foto-principal é preenchido quando as capas existirem no Worker.
+Fotos: a abertura vem do Worker (v1/leves-h/<chave>-1600.webp). As chaves vieram de ferramentas/fotos-leves/commons-capas.txt (commit b4f991e). O campo foto-principal foi preenchido nas 4 línguas às 15h45, porque o campo é separado por língua. As 4 línguas usam o mesmo arquivo no Webflow. Também corrigi um erro no texto FR do Sanxingdui ("Chengdu a mené"). O espelho foi publicado às 15h44 e às 15h48 (tarefas dd9948db e f088f597).
 
 Como desfazer: marque cada item como rascunho (isDraft true) nas 4 línguas, ou despublique-o, e depois publique só o espelho. Não apague nada.
