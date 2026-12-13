@@ -67,6 +67,8 @@ Como usar:
 
 28. **Tamanho do repositório:** o repositório tem 88 MB. Desses, cerca de 64 MB são 10 cópias de backup de `linha-do-tempo-detalhes.json`. Levar essas cópias para um repositório só de backups, sem apagar nada? Com isso o repositório fica abaixo de 50 MB, e o jsDelivr volta a aceitar arquivos novos. (13/12)
 
+29. **Novo grupo de não exploradores** (cartógrafos, cientistas, patronos, religiosos, botânicos e guias nativos): qual nome? Sugestões: "Bastidores da exploração", "Os coadjuvantes", "Heróis invisíveis", "Mãos por trás dos mapas". Qual dos 30 nomes começar, e em que formato (coleção nova ou categoria dentro de Grandes exploradores)? (13/12)
+
 ### Projetos futuros
 27. **Modelos 3D interativos,** como o do HMS Erebus: quando começar, e em quais páginas? (12/12)
 
