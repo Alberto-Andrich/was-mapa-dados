@@ -22,3 +22,11 @@ A causa estava na própria linha do tempo, e não no tema:
 ## Como desfazer
 1. Cole `embed-home-antes.html` (a 1.9.1) de volta no embed.
 2. Publique só o espelho.
+
+## Conferido no espelho (13/12)
+- **Versão:** a home publicada carrega a 1.9.2 do Worker. Os marcos aparecem (131 a 133 no palco).
+- **390 px (celular):** o cartão tem altura natural (`overflow` visible, `scrollHeight` igual a `clientHeight`) e `overscroll-behavior` auto. A rodinha sobre o cartão rolou a página 300 px para cima, de volta à linha do tempo.
+- **820 px (iPad em pé):** o cartão também tem altura natural. A rodinha emulada não rola a página em lugar nenhum nesse tamanho, porque a área de 820×1180 fica maior que o painel. É um limite do teste, não um defeito.
+- **1180 px (iPad deitado):** o cartão lateral rola por dentro e, no fim dele, a rodinha seguiu para a página (800 px).
+- **Arrasto horizontal no palco:** continua mexendo na linha do tempo (1251–1712 → 1453–1832).
+- **Pinça:** o código não foi alterado, mas não dá para emular toque de verdade aqui.
