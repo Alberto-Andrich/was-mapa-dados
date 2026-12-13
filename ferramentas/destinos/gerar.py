@@ -49,7 +49,7 @@ def corpo(lang, M, T, img):
     P = lambda t: f'<p class="dw-p">{e(t)}</p>'
     h.append('<div data-rt-embed-type="true"><section id="inicio" class="dw-section"><div class="dw-wrap">')
     h.append(f'<div class="dw-kicker">{e(B["mapa"])} · {e(T["kicker"])} · {e(B["regiao"])}</div><p class="dw-lead">{e(T["lead"])}</p>')
-    h.append(f'<figure class="ds-hero"><img src="{img}" alt="{a(T["alt"])}" class="ds-hero-img" loading="lazy"><figcaption class="dw-cap">{e(T["cap"])} {B["foto"]}: {e(M["autor"])}, {e(M["licenca"])}, {B["via"]} <a href="https://commons.wikimedia.org/wiki/File:{a(M["arquivo"].replace(" ","_"))}" class="dw-link" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>')
+    h.append(f'<figure class="ds-hero"><img src="{img}" alt="{a(T["alt"])}" class="ds-hero-img" loading="lazy"><figcaption class="dw-cap">{e(T["cap"])} {B["foto"]}: {e(T.get("autor", M["autor"]))}, {e(T.get("licenca", M["licenca"]))}, {B["via"]} <a href="https://commons.wikimedia.org/wiki/File:{a(M["arquivo"].replace(" ","_"))}" class="dw-link" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>')
     h.append('<div class="dw-grid2"><div>' + ''.join(P(x) for x in T['intro']) + '</div><div class="dw-facts">' + ''.join(f'<div class="dw-fact-l">{e(k)}</div><div class="dw-fact-v">{e(v)}</div>' for k, v in T['facts']) + '</div></div>')
     h.append('<div class="dw-stats">' + ''.join(f'<div class="dw-stat"><div class="dw-stat-n">{e(n)}</div><div class="dw-stat-t">{e(t)}</div></div>' for n, t in T['stats']) + '</div>')
     h.append('<div class="dw-nav">' + ''.join(f'<a href="#{i}" class="dw-nav-a">{e(n)}</a>' for i, n in zip(IDS, B['nav'])) + '</div></div></section>')
