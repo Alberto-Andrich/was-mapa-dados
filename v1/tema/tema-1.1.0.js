@@ -47,6 +47,14 @@ function opaco(i){return i.a>=0.85||i.url}
 function fundo(e){for(var p=e;p&&p.nodeType===1;p=p.parentElement){var i=info(p);if(opaco(i))return p}return null}
 function absAte(e,stop){for(var p=e;p&&p!==stop&&p.nodeType===1;p=p.parentElement){var q=getComputedStyle(p).position;if(q==='absolute'||q==='fixed')return true}return false}
 function sobreUrl(p){for(;p&&p.nodeType===1;p=p.parentElement){var i=info(p);if(i.url)return true;if(i.a>=0.85)return false}return false}
+var CF=new WeakMap();
+/* camada de foto absoluta (img/video ou fundo url) cobrindo a maior parte de f: o texto por cima fica como esta */
+function camadaFoto(f){if(!f||f===D.body)return null;if(CF.has(f))return CF.get(f);var R=f.getBoundingClientRect(),A=R.width*R.height,achou=null;
+ if(A>0){var cand=f.querySelectorAll(':scope > *, :scope > * > *');for(var k=0;k<cand.length&&!achou;k++){var c=cand[k],q=getComputedStyle(c);if(q.position!=='absolute'&&q.position!=='fixed'&&c.tagName!=='IMG'&&c.tagName!=='VIDEO'&&c.tagName!=='PICTURE')continue;
+  var foto=c.tagName==='IMG'||c.tagName==='VIDEO'||c.tagName==='PICTURE'||(q.backgroundImage||'').indexOf('url(')>=0;if(!foto)continue;
+  if(q.position!=='absolute'&&q.position!=='fixed'&&c.tagName==='IMG'){var oc=q.objectFit;if(getComputedStyle(c.parentElement).position==='static'||!oc||oc==='fill')continue}
+  var rr=c.getBoundingClientRect();if(corrRect(R,rr)>=A*0.6)achou=c}}
+ CF.set(f,achou);return achou}
 function corrRect(a,b){var x=Math.max(0,Math.min(a.right,b.right)-Math.max(a.left,b.left)),y=Math.max(0,Math.min(a.bottom,b.bottom)-Math.max(a.top,b.top));return x*y}
 var VW=0;
 var IMGS=null;
@@ -75,7 +83,7 @@ function um(e){
   /* 1. fundo */
   if(!i.url&&!i.cor&&t!=='HTML'&&((i.a>0.3&&i.L<0.25)||(i.grad&&i.gL<0.3))){
    var abs=(i.pos==='absolute'||i.pos==='fixed');
-   if((abs||i.a<0.95||i.grad)&&(sobreUrl(e.parentElement)||sobreImg(e,r,null))){/* veu sobre foto: fica escuro */}
+   if(((abs||i.a<0.95||i.grad)&&(sobreUrl(e.parentElement)||sobreImg(e,r,null)))||camadaFoto(e)){/* veu sobre foto: fica escuro */}
    else{
     var pai=e.parentElement?fundo(e.parentElement):null,pi=pai?info(pai):null;
     var tipo;
@@ -90,7 +98,8 @@ function um(e){
    var bw=parseFloat(cs.borderTopWidth)+parseFloat(cs.borderBottomWidth)+parseFloat(cs.borderLeftWidth),bc=rgba(cs.borderTopColor)||[0,0,0,0];
    var txt=(e.innerText||e.value||'').trim();
    var temBorda=bw>=1&&bc[3]>0.12,temFundo=i.a>0.2;
-   if((temBorda||temFundo)&&txt.length<=60&&!(absAte(e,null)&&sobreImg(e,r,null))){
+   var fb=fundo(e.parentElement||e),cfb=fb&&camadaFoto(fb);
+   if((temBorda||temFundo)&&txt.length<=60&&!(absAte(e,null)&&sobreImg(e,r,null))&&!(cfb&&!cfb.contains(e))){
     var vermelho=temFundo&&i.cor&&i.c[0]>i.c[1]+60;
     e.classList.add(vermelho?'tc-btnr':'tc-btn');if(temFundo&&!vermelho)e.setAttribute('data-tcbf','1');if(temBorda)e.setAttribute('data-tcbc','1')}
   }
@@ -99,7 +108,7 @@ function um(e){
   var ehSvg=(e instanceof SVGElement);
   if(temTexto||ehSvg){
    var f=fundo(e),fi=f?info(f):null;
-   if(f&&!fi.url&&!(fi.cor&&f!==D.body)&&!(e.closest('.tc-btnr'))&&!(absAte(e,f)&&sobreImg(e,r,f))&&!(absAte(e,null)&&sobreUrl(e.parentElement)&&!f.hasAttribute('data-tc'))){
+   if(f&&!fi.url&&!(fi.cor&&f!==D.body)&&!(e.closest('.tc-btnr'))&&!(absAte(e,f)&&sobreImg(e,r,f))&&!(absAte(e,null)&&sobreUrl(e.parentElement)&&!f.hasAttribute('data-tc'))&&!((function(){var cf=camadaFoto(f);return cf&&!cf.contains(e)})())){
     var escuroFundo=fi.L<0.25||f.hasAttribute('data-tc')||(f.closest&&f.closest('[data-tc]'));
     if(escuroFundo||fi.L>0.6){
      if(temTexto){var c=rgba(cs.color);if(c){var L=lum(c),s=sat(c),k=null;
