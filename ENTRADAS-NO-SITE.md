@@ -5,6 +5,7 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Regra para todo assistente:** ao criar uma página ou um item novo, acrescente aqui uma linha, no alto da seção do dia, com data, coleção, nome, endereço e o campo "alimenta:". Esse campo diz o que a entrada pode alimentar: linha do tempo, globo (rotas e camadas), Grandes exploradores (perfis que faltam), Heróis Invisíveis, destinos, territórios, rotas, Neste dia, Radar e assuntos.
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 2026-12-13 · Grandes exploradores · Hjalmar Johansen · /explorers/hjalmar-johansen (+ /en /es /fr) · alimenta: linha do tempo (86°14′ N, 8/4/1895), neste dia (15/5, 8/4, 17/6), globo (rota Nansen-Johansen), Nansen/Amundsen
 - 2026-12-13 · Grandes exploradores · Mikhail Lazarev · /explorers/mikhail-lazarev · alimenta: linha do tempo (1820, Antártica), Neste dia (28/1)
 - 13/12/2026 · Perrengues · xuanzang-gobi-water · /mishaps/xuanzang-gobi-water · alimenta: linha do tempo 629; neste dia; perfil Xuanzang
 - 13/12/2026 · Perrengues · selkirk-asked-to-stay · /mishaps/selkirk-asked-to-stay · alimenta: neste dia 1709; explorador faltando (Selkirk)
