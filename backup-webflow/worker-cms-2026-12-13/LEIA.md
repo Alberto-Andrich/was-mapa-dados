@@ -21,3 +21,4 @@ O Alberto tentou guardar o segredo WEBFLOW_TOKEN no Cloudflare. O painel recusou
 - Token WEBFLOW_TOKEN colocado pelo Alberto em Runtime variables; a rota responde 200 (154 destinos).
 - Home (página 64deae254b5dc28b31804160), head: no fim, script `v1/home/contagens-destinos-1.0.0.js` (abas e "5 de N" com o total do CMS, 4 línguas). Um script inline provisório das 17h35 foi trocado por este arquivo.
 - Como desfazer: apagar o bloco "contagens destinos" do fim do head da Home e publicar só o espelho.
+- 17h55: contagens-destinos 1.0.1 = + item ativo/hover do Índice de campo claro no tema claro (pedido do Alberto 17h50). Desfazer: no head da Home, voltar 1.0.1 para 1.0.0.
