@@ -1,9 +1,9 @@
 from gerar_a3 import W
 SLUG = 'william-bligh'; NOME = 'William Bligh'
 H = W + 'Portrait_of_William_Bligh_attributed_to_John_Webber-363ae361-1600.webp'
-F2 = W + 'The_Mutineers_turning_Lieut_Bligh_and_part_of_the_Officers_a-51931f50-1600.webp'
+F2 = W + 'Mutiny_HMS_Bounty-fef80fc9-1600.webp'
 C1 = 'https://commons.wikimedia.org/wiki/File:Portrait_of_William_Bligh_attributed_to_John_Webber.jpg'
-C2 = "https://commons.wikimedia.org/wiki/File:The_Mutineers_turning_Lieut_Bligh_and_part_of_the_Officers_and_Crew_adrift_from_His_Majesty%27s_Ship_the_Bounty_(_29_April_1789)_RMG_S0713.jpg"
+C2 = "https://commons.wikimedia.org/wiki/File:Mutiny_HMS_Bounty.jpg"
 BASE = dict(paises='gb', pais='gb', cat_id='5f2c7f2625795075578ccbd4266cf7f0', birth='1754-09-09', death='1817-12-07',
             wiki='https://en.wikipedia.org/wiki/William_Bligh', foto=H)
 D = {}

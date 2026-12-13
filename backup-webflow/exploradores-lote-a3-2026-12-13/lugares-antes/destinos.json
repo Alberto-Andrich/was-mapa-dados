@@ -1,0 +1,210 @@
+{
+ "tahiti|fr": {
+  "id": "6b09894e05f96e428b8de995",
+  "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+  "expl": [
+   "6b08e3287c7c69736d07409e",
+   "6b0855e19168ea87208b4f5e",
+   "6b08393a94b1cb38e19c613f",
+   "6b08b8fb6d3933ca719c149d",
+   "6b099c3a995ecd8c7059c596"
+  ]
+ },
+ "bering-strait|fr": {
+  "id": "6b09b77c43430a9928f77a63",
+  "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+  "expl": [
+   "6b15ae59259f52c4fa9a891c",
+   "6b08e3287c7c69736d07409e"
+  ]
+ },
+ "torres-strait|fr": {
+  "id": "6b09930dd8c15c33f03e728e",
+  "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+  "expl": [
+   "6b08e3287c7c69736d07409e",
+   "6b0855e19168ea87208b4f5e",
+   "6b099c3a995ecd8c7059c596"
+  ]
+ },
+ "antarctic-peninsula|fr": {
+  "id": "6b09550ed6b092df4b98e011",
+  "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+  "expl": [
+   "6b08e3287c7c69736d07409e",
+   "6b08c44d860cb5a9c0afcb6c",
+   "6b08555bee972e8c3d5d72fa",
+   "6b08c1965e73000bd30081ac",
+   "6b08ca2221d587b236bd29ba",
+   "6b08d6ad807d2778080d46bb",
+   "6b0855f1189f4eeea85094a9",
+   "6b08e249dac9af3109ae60a2",
+   "6b15a3a1c4ee95e05104bdfb"
+  ]
+ },
+ "denali-national-park-and-preserve|fr": {
+  "id": "6b08543ef3f3bb23434f37cc",
+  "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+  "expl": [
+   "6b08561e559899bd7b70d363",
+   "6b08a2d63285b40fa1932856",
+   "6b085617e3b88aa27655d351"
+  ]
+ },
+ "bering-strait|es": {
+  "id": "6b09b77c43430a9928f77a63",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+  "expl": [
+   "6b15ae59259f52c4fa9a891c",
+   "6b08e3287c7c69736d07409e"
+  ]
+ },
+ "bering-strait|pt": {
+  "id": "6b09b77c43430a9928f77a63",
+  "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+  "expl": [
+   "6b15ae59259f52c4fa9a891c",
+   "6b08e3287c7c69736d07409e"
+  ]
+ },
+ "bering-strait|en": {
+  "id": "6b09b77c43430a9928f77a63",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+  "expl": [
+   "6b15ae59259f52c4fa9a891c",
+   "6b08e3287c7c69736d07409e"
+  ]
+ },
+ "torres-strait|pt": {
+  "id": "6b09930dd8c15c33f03e728e",
+  "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+  "expl": [
+   "6b08e3287c7c69736d07409e",
+   "6b0855e19168ea87208b4f5e",
+   "6b099c3a995ecd8c7059c596"
+  ]
+ },
+ "torres-strait|en": {
+  "id": "6b09930dd8c15c33f03e728e",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+  "expl": [
+   "6b08e3287c7c69736d07409e",
+   "6b0855e19168ea87208b4f5e",
+   "6b099c3a995ecd8c7059c596"
+  ]
+ },
+ "torres-strait|es": {
+  "id": "6b09930dd8c15c33f03e728e",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+  "expl": [
+   "6b08e3287c7c69736d07409e",
+   "6b0855e19168ea87208b4f5e",
+   "6b099c3a995ecd8c7059c596"
+  ]
+ },
+ "tahiti|es": {
+  "id": "6b09894e05f96e428b8de995",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+  "expl": [
+   "6b08e3287c7c69736d07409e",
+   "6b0855e19168ea87208b4f5e",
+   "6b08393a94b1cb38e19c613f",
+   "6b08b8fb6d3933ca719c149d",
+   "6b099c3a995ecd8c7059c596"
+  ]
+ },
+ "tahiti|en": {
+  "id": "6b09894e05f96e428b8de995",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+  "expl": [
+   "6b08e3287c7c69736d07409e",
+   "6b0855e19168ea87208b4f5e",
+   "6b08393a94b1cb38e19c613f",
+   "6b08b8fb6d3933ca719c149d",
+   "6b099c3a995ecd8c7059c596"
+  ]
+ },
+ "tahiti|pt": {
+  "id": "6b09894e05f96e428b8de995",
+  "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+  "expl": [
+   "6b08e3287c7c69736d07409e",
+   "6b0855e19168ea87208b4f5e",
+   "6b08393a94b1cb38e19c613f",
+   "6b08b8fb6d3933ca719c149d",
+   "6b099c3a995ecd8c7059c596"
+  ]
+ },
+ "antarctic-peninsula|pt": {
+  "id": "6b09550ed6b092df4b98e011",
+  "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+  "expl": [
+   "6b08e3287c7c69736d07409e",
+   "6b08c44d860cb5a9c0afcb6c",
+   "6b08555bee972e8c3d5d72fa",
+   "6b08c1965e73000bd30081ac",
+   "6b08ca2221d587b236bd29ba",
+   "6b08d6ad807d2778080d46bb",
+   "6b0855f1189f4eeea85094a9",
+   "6b08e249dac9af3109ae60a2",
+   "6b15a3a1c4ee95e05104bdfb"
+  ]
+ },
+ "antarctic-peninsula|en": {
+  "id": "6b09550ed6b092df4b98e011",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+  "expl": [
+   "6b08e3287c7c69736d07409e",
+   "6b08c44d860cb5a9c0afcb6c",
+   "6b08555bee972e8c3d5d72fa",
+   "6b08c1965e73000bd30081ac",
+   "6b08ca2221d587b236bd29ba",
+   "6b08d6ad807d2778080d46bb",
+   "6b0855f1189f4eeea85094a9",
+   "6b08e249dac9af3109ae60a2",
+   "6b15a3a1c4ee95e05104bdfb"
+  ]
+ },
+ "antarctic-peninsula|es": {
+  "id": "6b09550ed6b092df4b98e011",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+  "expl": [
+   "6b08e3287c7c69736d07409e",
+   "6b08c44d860cb5a9c0afcb6c",
+   "6b08555bee972e8c3d5d72fa",
+   "6b08c1965e73000bd30081ac",
+   "6b08ca2221d587b236bd29ba",
+   "6b08d6ad807d2778080d46bb",
+   "6b0855f1189f4eeea85094a9",
+   "6b08e249dac9af3109ae60a2",
+   "6b15a3a1c4ee95e05104bdfb"
+  ]
+ },
+ "denali-national-park-and-preserve|en": {
+  "id": "6b08543ef3f3bb23434f37cc",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+  "expl": [
+   "6b08561e559899bd7b70d363",
+   "6b08a2d63285b40fa1932856",
+   "6b085617e3b88aa27655d351"
+  ]
+ },
+ "denali-national-park-and-preserve|es": {
+  "id": "6b08543ef3f3bb23434f37cc",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+  "expl": [
+   "6b08561e559899bd7b70d363",
+   "6b08a2d63285b40fa1932856",
+   "6b085617e3b88aa27655d351"
+  ]
+ },
+ "denali-national-park-and-preserve|pt": {
+  "id": "6b08543ef3f3bb23434f37cc",
+  "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+  "expl": [
+   "6b08561e559899bd7b70d363",
+   "6b08a2d63285b40fa1932856",
+   "6b085617e3b88aa27655d351"
+  ]
+ }
+}
