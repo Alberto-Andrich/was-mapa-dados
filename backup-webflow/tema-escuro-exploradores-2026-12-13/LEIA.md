@@ -26,3 +26,6 @@ Como desfazer: no HEAD do site, trocar tema-1.1.18.js por tema-1.1.17.js e publi
 ## 1.1.21 (18h30, perfil Paul Pelliot)
 Causa: a sombra de 100vmax da 1.1.18 vazava na vertical nas páginas cujas seções não têm clip-path (Grandes exploradores), cobrindo seções vizinhas e a linha vertical da Linha do tempo. Correção: clip-path inset(0 -100vmax) nessas seções no tema claro.
 Como desfazer: no HEAD do site, trocar tema-1.1.21.js por tema-1.1.20.js e publicar só o espelho.
+
+## 1.1.22 (18h40, botões vermelhos)
+Padrão do hover dos botões vermelhos: só clareia (brightness 1.18), sem translateY e sem sombra; no tema claro o .tc-btnr deixa de escurecer. Desfazer: no HEAD, trocar tema-1.1.22.js por tema-1.1.21.js e publicar só o espelho.
