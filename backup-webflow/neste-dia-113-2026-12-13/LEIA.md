@@ -7,3 +7,10 @@
 
 ## Como desfazer
 Copiar `neste-dia-dados.json` e `neste-dia-fr.json` desta pasta de volta para `v1/neste-dia/`, commit e push.
+
+## Lote 1 (13/12, ~19h): +34 fatos com foto e texto completo (760 → 794)
+- Os 14 dias fracos (28/06 e 23/11 sem fato; 01/01, 23/01, 30/01, 20/02, 03/03, 26/03, 23/04, 17/06, 07/07, 10/07, 15/08 e 31/12 com 1) agora têm 3 fatos cada.
+- Voltaram com foto 17 dos 21 antigos (faltam Erden Eruç 10/07/2007, Jacques Mayol 23/11/1976, MS Explorer 23/11/2007, Tori Murden 03/12/1999: sem foto livre boa) e 5 dos pesquisados (Weddell, Gago Coutinho, Tham Luang, Poon Lim, Ellsworth; textos de Weddell, Tham Luang, Poon Lim e Ellsworth reescritos com contexto).
+- 12 novos: Ceres 1801, Pioneer 10 2003, Cook a 71°10′ S 1774, Apollo 9 1969, Explorer 3 1958, morte de Hamelin 1839, naufrágio do Norge 1904, Solar Impulse 2010, Vale da Morte 56,7 °C 1913, Nansen na Groenlândia 1888, Tu-144 1968, rinoceronte-de-sumatra Iman 2019.
+- Todas as fotos conferidas no Commons (existem, licença livre). FR no neste-dia-fr.json.
+- Como desfazer: copiar `antes-lote1-dados.json` e `antes-lote1-fr.json` desta pasta para `v1/neste-dia/neste-dia-dados.json` e `neste-dia-fr.json`; commit e push.

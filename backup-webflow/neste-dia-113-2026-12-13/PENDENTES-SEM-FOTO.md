@@ -4,27 +4,27 @@ Regra do Alberto: todo fato precisa de imagem e de descrição contextualizada (
 
 ## A. 21 fatos antigos sem imagem
 
-- 01/01/1739 · O francês Jean-Baptiste Bouvet de Lozier avista a ilha Bouvet, no Atlântico Sul, a ilha mais remota do mundo.
-- 23/01/1622 · Morre William Baffin, navegador inglês que explorou a baía que leva seu nome em busca da Passagem Noroeste.
-- 30/01/1820 · O britânico Edward Bransfield avista a península Trinity, ponta da Península Antártica, e reivindica a descoberta da Antártica.
-- 20/02/1935 · A norueguesa Caroline Mikkelsen se torna a primeira mulher a pisar na Antártida.
-- 03/03/2003 · Morre Luis Marden, fotógrafo, explorador e mergulhador da National Geographic que encontrou os restos do Bounty.
-- 26/03/2012 · O cineasta James Cameron desce sozinho à fossa das Marianas, a quase 11 mil metros de profundidade.
-- 06/04/1969 · O britânico Wally Herbert chega ao Polo Norte de trenó puxado por cães, o primeiro a alcançá-lo a pé sem contestação.
-- 23/04/1815 · Morre Alexandre Rodrigues Ferreira, naturalista nascido na Bahia que liderou a Viagem Filosófica pela Amazônia entre 1783 e 1792.
-- 13/05/1995 · A britânica Alison Hargreaves se torna a primeira mulher a chegar ao cume do Everest sem oxigênio engarrafado nem ajuda de sherpas.
-- 17/06/1767 · O capitão britânico Samuel Wallis avista o Taiti e é considerado o primeiro europeu a chegar à ilha.
-- 28/06/1902 · O Congresso americano aprova a Lei Spooner, que autoriza comprar da Colômbia os direitos para o Canal do Panamá.
-- 28/06/1907 · Nasce Paul-Émile Victor, explorador francês da Groenlândia que criou as Expedições Polares Francesas.
-- 07/07/1956 · Uma expedição austríaca faz a primeira ascensão do Gasherbrum II, de 8.035 metros, no Karakoram.
+- 01/01/1739 · O francês Jean-Baptiste Bouvet de Lozier avista a ilha Bouvet, no Atlântico Sul, a ilha mais remota do mundo. [VOLTOU 13/12 lote 1, com foto]
+- 23/01/1622 · Morre William Baffin, navegador inglês que explorou a baía que leva seu nome em busca da Passagem Noroeste. [VOLTOU 13/12 lote 1, com foto]
+- 30/01/1820 · O britânico Edward Bransfield avista a península Trinity, ponta da Península Antártica, e reivindica a descoberta da Antártica. [VOLTOU 13/12 lote 1, com foto]
+- 20/02/1935 · A norueguesa Caroline Mikkelsen se torna a primeira mulher a pisar na Antártida. [VOLTOU 13/12 lote 1, com foto]
+- 03/03/2003 · Morre Luis Marden, fotógrafo, explorador e mergulhador da National Geographic que encontrou os restos do Bounty. [VOLTOU 13/12 lote 1, com foto]
+- 26/03/2012 · O cineasta James Cameron desce sozinho à fossa das Marianas, a quase 11 mil metros de profundidade. [VOLTOU 13/12 lote 1, com foto]
+- 06/04/1969 · O britânico Wally Herbert chega ao Polo Norte de trenó puxado por cães, o primeiro a alcançá-lo a pé sem contestação. [VOLTOU 13/12 lote 1, com foto]
+- 23/04/1815 · Morre Alexandre Rodrigues Ferreira, naturalista nascido na Bahia que liderou a Viagem Filosófica pela Amazônia entre 1783 e 1792. [VOLTOU 13/12 lote 1, com foto]
+- 13/05/1995 · A britânica Alison Hargreaves se torna a primeira mulher a chegar ao cume do Everest sem oxigênio engarrafado nem ajuda de sherpas. [VOLTOU 13/12 lote 1, com foto]
+- 17/06/1767 · O capitão britânico Samuel Wallis avista o Taiti e é considerado o primeiro europeu a chegar à ilha. [VOLTOU 13/12 lote 1, com foto]
+- 28/06/1902 · O Congresso americano aprova a Lei Spooner, que autoriza comprar da Colômbia os direitos para o Canal do Panamá. [VOLTOU 13/12 lote 1, com foto]
+- 28/06/1907 · Nasce Paul-Émile Victor, explorador francês da Groenlândia que criou as Expedições Polares Francesas. [VOLTOU 13/12 lote 1, com foto]
+- 07/07/1956 · Uma expedição austríaca faz a primeira ascensão do Gasherbrum II, de 8.035 metros, no Karakoram. [VOLTOU 13/12 lote 1, com foto]
 - 10/07/2007 · O turco-americano Erden Eruç parte da Califórnia na primeira volta ao mundo solo só com força humana; ela levou cinco anos.
-- 13/08/1995 · A inglesa Alison Hargreaves morre numa tempestade ao descer do K2, meses depois de escalar o Everest sozinha e sem oxigênio.
-- 15/08/1914 · O Canal do Panamá é aberto ao tráfego com a passagem do cargueiro SS Ancon.
-- 17/11/1820 · O capitão Nathaniel Palmer se torna o primeiro americano a ver a Antártica.
+- 13/08/1995 · A inglesa Alison Hargreaves morre numa tempestade ao descer do K2, meses depois de escalar o Everest sozinha e sem oxigênio. [VOLTOU 13/12 lote 1, com foto]
+- 15/08/1914 · O Canal do Panamá é aberto ao tráfego com a passagem do cargueiro SS Ancon. [VOLTOU 13/12 lote 1, com foto]
+- 17/11/1820 · O capitão Nathaniel Palmer se torna o primeiro americano a ver a Antártica. [VOLTOU 13/12 lote 1, com foto]
 - 23/11/1976 · O francês Jacques Mayol é o primeiro a descer a 100 metros de profundidade em apneia.
 - 23/11/2007 · O MS Explorer bate num iceberg e se torna o primeiro navio de cruzeiro a afundar no oceano Austral; todos os 154 a bordo se salvam.
 - 03/12/1999 · A americana Tori Murden chega a Guadalupe, no Caribe, depois de 81 dias remando sozinha desde as Canárias: é a primeira mulher a atravessar o Atlântico a remo sozinha.
-- 31/12/1999 · Os Estados Unidos entregam o Canal do Panamá ao Panamá.
+- 31/12/1999 · Os Estados Unidos entregam o Canal do Panamá ao Panamá. [VOLTOU 13/12 lote 1, com foto]
 
 ## B. 108 fatos novos de 13/12 (sem imagem; os 56 vindos da Linha do tempo têm texto curto demais)
 
@@ -37,7 +37,7 @@ Regra do Alberto: todo fato precisa de imagem e de descrição contextualizada (
 - 02/02/1709 · Woodes Rogers resgata Alexander Selkirk, que vivia sozinho havia mais de quatro anos na ilha de Juan Fernández.
 - 17/02/1869 · Nasce Gago Coutinho, navegador da primeira travessia aérea do Atlântico Sul.
 - 17/02/1977 · O Alvin encontra fontes termais e vida no fundo do mar.
-- 20/02/1823 · James Weddell chega a 74°15′ S, o ponto mais ao sul alcançado até então.
+- 20/02/1823 · James Weddell chega a 74°15′ S, o ponto mais ao sul alcançado até então. [VOLTOU 13/12 lote 1, com foto]
 - 21/02/1978 · Eletricistas acham na Cidade do México o monólito de Coyolxauhqui, que leva à escavação do Templo Mayor asteca.
 - 24/02/2024 · Gripe aviária chega à Antártica.
 - 01/03/2002 · Plataforma Larsen B se desintegra.
@@ -74,7 +74,7 @@ Regra do Alberto: todo fato precisa de imagem e de descrição contextualizada (
 - 10/06/1865 · Nasce Frederick Cook, médico polar cujas alegações de conquista foram contestadas.
 - 10/06/2025 · Indonésia cancela licenças de níquel em Raja Ampat.
 - 15/06/2025 · Protestos contra o turismo de massa no sul da Europa.
-- 17/06/1922 · Gago Coutinho e Sacadura Cabral chegam ao Rio de Janeiro e completam a primeira travessia aérea do Atlântico Sul.
+- 17/06/1922 · Gago Coutinho e Sacadura Cabral chegam ao Rio de Janeiro e completam a primeira travessia aérea do Atlântico Sul. [VOLTOU 13/12 lote 1, com foto]
 - 19/06/1736 · Maupertuis chega à Lapônia para medir a Terra.
 - 19/06/2023 · ONU aprova o tratado do alto-mar.
 - 20/06/2024 · Lince-ibérico sai da categoria “em perigo”
@@ -85,7 +85,7 @@ Regra do Alberto: todo fato precisa de imagem e de descrição contextualizada (
 - 27/06/1911 · Wilson, Bowers e Cherry-Garrard partem na “viagem de inverno” antártica em busca de ovos de pinguim-imperador.
 - 01/07/1946 · Bombas atômicas no atol de Bikini.
 - 04/07/2025 · Enchente no Texas atinge acampamentos de verão.
-- 10/07/2018 · Termina o resgate dos doze meninos e do técnico na caverna Tham Luang, na Tailândia.
+- 10/07/2018 · Termina o resgate dos doze meninos e do técnico na caverna Tham Luang, na Tailândia. [VOLTOU 13/12 lote 1, com foto]
 - 17/07/1938 · Douglas “Wrong Way” Corrigan decola de Nova York dizendo ir à Califórnia e pousa em Dublin no dia seguinte.
 - 23/07/1872 · Nasce Edward Wilson, médico e naturalista das expedições de Scott à Antártida.
 - 23/07/1982 · Moratória da caça comercial de baleias.
@@ -124,8 +124,8 @@ Regra do Alberto: todo fato precisa de imagem e de descrição contextualizada (
 - 12/11/2023 · Morre Don Walsh, do mergulho do Trieste à fossa das Marianas.
 - 18/11/1761 · O relógio H4 de Harrison parte para o teste no mar.
 - 18/11/2021 · Desmatamento da Amazônia no pico de 15 anos.
-- 23/11/1935 · Lincoln Ellsworth decola para o primeiro voo transantártico.
-- 23/11/1942 · O navio SS Benlomond é torpedeado e Poon Lim começa 133 dias sozinho numa jangada.
+- 23/11/1935 · Lincoln Ellsworth decola para o primeiro voo transantártico. [VOLTOU 13/12 lote 1, com foto]
+- 23/11/1942 · O navio SS Benlomond é torpedeado e Poon Lim começa 133 dias sozinho numa jangada. [VOLTOU 13/12 lote 1, com foto]
 - 24/11/1974 · Lucy é encontrada na Etiópia.
 - 26/11/1862 · Nasce Aurel Stein, explorador da Rota da Seda e das cavernas de Dunhuang.
 - 26/11/1922 · Howard Carter abre a tumba de Tutancâmon e vê “coisas maravilhosas”.
