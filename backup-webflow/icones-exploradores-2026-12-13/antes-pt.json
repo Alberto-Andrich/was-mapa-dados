@@ -1,0 +1,1331 @@
+[
+ {
+  "id": "6b1edcf1b58a957e8590a119",
+  "slug": "francisco-pizarro",
+  "name": "Francisco Pizarro",
+  "created": "2026-12-13T17:59:13.819Z",
+  "cp": "Desertos",
+  "cats": "Desertos e grandes travessias",
+  "icone": {
+   "fileId": "6b0c6be4a39f7805db18bf67",
+   "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be4a39f7805db18bf67_6b0c68ce5e8ff86f0c37e348_perereca-travessia.svg",
+   "alt": null
+  }
+ },
+ {
+  "id": "6b1edc7a31b70066b736d69d",
+  "slug": "semyon-dezhnev",
+  "name": "Semyon Dejnev",
+  "created": "2026-12-13T17:57:14.255Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação, Polos, Rios e grandes descidas",
+  "icone": {
+   "fileId": "6b0c6b727cea50ef88efe0e1",
+   "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6b727cea50ef88efe0e1_6b0c68c004b46d653163a7a0_perereca-expedicao.svg",
+   "alt": null
+  }
+ },
+ {
+  "id": "6b1edbb0116e8c495b929519",
+  "slug": "steve-fossett",
+  "name": "Steve Fossett",
+  "created": "2026-12-13T17:53:52.772Z",
+  "cp": "Aviação",
+  "cats": "Aviação, Oceanos e navegação, Espaço e estratosfera",
+  "icone": {
+   "fileId": "6b0c6b727cea50ef88efe0e1",
+   "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6b727cea50ef88efe0e1_6b0c68c004b46d653163a7a0_perereca-expedicao.svg",
+   "alt": null
+  }
+ },
+ {
+  "id": "6b1edb2532f8e0f592386528",
+  "slug": "eratosthenes",
+  "name": "Eratóstenes",
+  "created": "2026-12-13T17:51:33.002Z",
+  "cp": null,
+  "cats": "Heróis Invisíveis",
+  "icone": null
+ },
+ {
+  "id": "6b1edae1be060c3db6cf2fac",
+  "slug": "frederick-cook",
+  "name": "Frederick Cook",
+  "created": "2026-12-13T17:50:25.299Z",
+  "cp": "Polos",
+  "cats": "Polos, Montanhas",
+  "icone": {
+   "fileId": "6b0c6be3a39f7805db18bf2a",
+   "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg",
+   "alt": null
+  }
+ },
+ {
+  "id": "6b1ed9fadca1a7fee4c20e18",
+  "slug": "edward-wilson",
+  "name": "Edward Wilson",
+  "created": "2026-12-13T17:46:34.807Z",
+  "cp": "Polos",
+  "cats": "Polos, Ciência",
+  "icone": {
+   "fileId": "6b0c6be3a39f7805db18bf2a",
+   "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg",
+   "alt": null
+  }
+ },
+ {
+  "id": "6b15ae59259f52c4fa9a8921",
+  "slug": "daniel-boone",
+  "name": "Daniel Boone",
+  "created": "2026-12-06T18:50:01.351Z",
+  "cp": "Desertos",
+  "cats": "Desertos e grandes travessias",
+  "icone": {
+   "fileId": "6b0c6be4a39f7805db18bf67",
+   "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be4a39f7805db18bf67_6b0c68ce5e8ff86f0c37e348_perereca-travessia.svg",
+   "alt": null
+  }
+ },
+ {
+  "id": "6b15ae59259f52c4fa9a891c",
+  "slug": "vitus-bering",
+  "name": "Vitus Bering",
+  "created": "2026-12-06T18:50:01.178Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b15a3a1c4ee95e05104bdfb",
+  "slug": "otto-nordenskjold",
+  "name": "Otto Nordenskjöld",
+  "created": "2026-12-06T18:04:17.471Z",
+  "cp": "Polos",
+  "cats": "Polos, Ciência",
+  "icone": null
+ },
+ {
+  "id": "6b15a3a1c4ee95e05104bdf6",
+  "slug": "alberto-de-agostini",
+  "name": "Alberto María De Agostini",
+  "created": "2026-12-06T18:04:17.232Z",
+  "cp": "Montanhas",
+  "cats": "Montanhas",
+  "icone": null
+ },
+ {
+  "id": "6b15a3a1c4ee95e05104bdf1",
+  "slug": "florence-dixie",
+  "name": "Florence Dixie",
+  "created": "2026-12-06T18:04:15.900Z",
+  "cp": "Desertos",
+  "cats": "Desertos e grandes travessias",
+  "icone": null
+ },
+ {
+  "id": "6b13f1a925a2f752e609a1c8",
+  "slug": "flavio-leao",
+  "name": "Flávio Leão",
+  "created": "2026-12-05T11:12:41.681Z",
+  "cp": "Desertos",
+  "cats": "Desertos e grandes travessias",
+  "icone": null
+ },
+ {
+  "id": "6b13e5d7d289021ffbb42506",
+  "slug": "james-bruce",
+  "name": "James Bruce",
+  "created": "2026-12-05T10:22:15.664Z",
+  "cp": "Rios",
+  "cats": "Rios e grandes descidas",
+  "icone": null
+ },
+ {
+  "id": "6b0f6acb2de1855f24cc1605",
+  "slug": "fernao-dias-pais",
+  "name": "Fernão Dias Pais",
+  "created": "2026-12-02T00:48:11.197Z",
+  "cp": "Sertão",
+  "cats": "Sertão e povos indígenas",
+  "icone": null
+ },
+ {
+  "id": "6b0ee826d0163682e4abc635",
+  "slug": "peter-wilhelm-lund",
+  "name": "Peter Wilhelm Lund",
+  "created": "2026-12-01T15:30:46.937Z",
+  "cp": "Cavernas",
+  "cats": "Cavernas e mundo subterrâneo, Ciência",
+  "icone": null
+ },
+ {
+  "id": "6b09c08d0ceb1a5aa448ce73",
+  "slug": "nasib-al-bakri",
+  "name": "Nasib al-Bakri",
+  "created": "2026-11-27T17:40:29.298Z",
+  "cp": "Desertos",
+  "cats": "Desertos e grandes travessias",
+  "icone": null
+ },
+ {
+  "id": "6b09bfe0f5661195f5c4ed9c",
+  "slug": "faisal-i",
+  "name": "Faisal I",
+  "created": "2026-11-27T17:37:36.501Z",
+  "cp": "Desertos",
+  "cats": "Desertos e grandes travessias",
+  "icone": null
+ },
+ {
+  "id": "6b09ae7045fc8373ae4ee81f",
+  "slug": "daniel-janzen",
+  "name": "Daniel Janzen",
+  "created": "2026-11-27T16:23:12.434Z",
+  "cp": "Ciência",
+  "cats": "Ciência, Selvas e florestas tropicais",
+  "icone": null
+ },
+ {
+  "id": "6b09adbf68dc6be1cf70f31b",
+  "slug": "william-beebe",
+  "name": "William Beebe",
+  "created": "2026-11-27T16:20:15.155Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação, Ciência, Selvas e florestas tropicais",
+  "icone": null
+ },
+ {
+  "id": "6b09ad135e5646af311fee89",
+  "slug": "henri-pittier",
+  "name": "Henri Pittier",
+  "created": "2026-11-27T16:17:23.058Z",
+  "cp": "Ciência",
+  "cats": "Ciência, Selvas e florestas tropicais",
+  "icone": null
+ },
+ {
+  "id": "6b09ac3aace06d3d5362a2fb",
+  "slug": "william-more-gabb",
+  "name": "William More Gabb",
+  "created": "2026-11-27T16:13:46.492Z",
+  "cp": "Ciência",
+  "cats": "Ciência, Selvas e florestas tropicais",
+  "icone": null
+ },
+ {
+  "id": "6b09ab8c3aa19b7954a26adc",
+  "slug": "alexander-von-frantzius",
+  "name": "Alexander von Frantzius",
+  "created": "2026-11-27T16:10:52.251Z",
+  "cp": "Ciência",
+  "cats": "Ciência, Selvas e florestas tropicais",
+  "icone": null
+ },
+ {
+  "id": "6b09aad22613ab74a4e8d97e",
+  "slug": "juan-vazquez-de-coronado",
+  "name": "Juan Vázquez de Coronado",
+  "created": "2026-11-27T16:07:46.835Z",
+  "cp": "Selvas",
+  "cats": "Selvas e florestas tropicais",
+  "icone": null
+ },
+ {
+  "id": "6b09a9d8aa59617e9223697a",
+  "slug": "gil-gonzalez-davila",
+  "name": "Gil González Dávila",
+  "created": "2026-11-27T16:03:36.718Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b09a9c8231bc90452193c35",
+  "slug": "auda-abu-tayi",
+  "name": "Auda abu Tayi",
+  "created": "2026-11-27T16:03:20.100Z",
+  "cp": "Desertos",
+  "cats": "Desertos e grandes travessias",
+  "icone": null
+ },
+ {
+  "id": "6b09a90eb5e257098144b842",
+  "slug": "george-vancouver",
+  "name": "George Vancouver",
+  "created": "2026-11-27T16:00:14.935Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b09a8f245fc8373ae4d3013",
+  "slug": "t-e-lawrence",
+  "name": "T. E. Lawrence",
+  "created": "2026-11-27T15:59:46.496Z",
+  "cp": "Desertos",
+  "cats": "Desertos e grandes travessias",
+  "icone": null
+ },
+ {
+  "id": "6b099c3a995ecd8c7059c596",
+  "slug": "joseph-banks",
+  "name": "Joseph Banks",
+  "created": "2026-11-27T15:05:30.533Z",
+  "cp": "Ciência",
+  "cats": "Ciência, Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b08e3287c7c69736d07409e",
+  "slug": "aleixo-belov",
+  "name": "Aleixo Belov",
+  "created": "2026-11-27T01:55:52.855Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação, Polos",
+  "icone": null
+ },
+ {
+  "id": "6b08e249dac9af3109ae60a2",
+  "slug": "oleg-and-sophie-belly",
+  "name": "Oleg e Sophie Bely",
+  "created": "2026-11-27T01:52:09.422Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação, Polos",
+  "icone": null
+ },
+ {
+  "id": "6b08e035294819f286eefa9b",
+  "slug": "john-rae",
+  "name": "John Rae",
+  "created": "2026-11-27T01:43:17.384Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b08d6ad807d2778080d46bb",
+  "slug": "vivian-fuchs",
+  "name": "Vivian Fuchs",
+  "created": "2026-11-27T01:02:37.987Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b08d458e1282932b9d9cad9",
+  "slug": "frank-hurley",
+  "name": "Frank Hurley",
+  "created": "2026-11-27T00:52:40.359Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b08d0a4d67e29c983fb7fa8",
+  "slug": "frank-worsley",
+  "name": "Frank Worsley",
+  "created": "2026-11-27T00:36:52.469Z",
+  "cp": "Polos",
+  "cats": "Polos, Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b08cd6eac1aa97766ef0da7",
+  "slug": "frank-wild",
+  "name": "Frank Wild",
+  "created": "2026-11-27T00:23:10.235Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b08ca2221d587b236bd29ba",
+  "slug": "james-clark-ross",
+  "name": "James Clark Ross",
+  "created": "2026-11-27T00:09:06.717Z",
+  "cp": "Polos",
+  "cats": "Polos, Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b08c6ab577b17059164ef27",
+  "slug": "carsten-borchgrevink",
+  "name": "Carsten Borchgrevink",
+  "created": "2026-11-26T23:54:19.324Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b08c44d860cb5a9c0afcb6c",
+  "slug": "adrien-de-gerlache",
+  "name": "Adrien de Gerlache",
+  "created": "2026-11-26T23:44:13.764Z",
+  "cp": "Polos",
+  "cats": "Polos, Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b08c1965e73000bd30081ac",
+  "slug": "jules-dumont-durville",
+  "name": "Jules Dumont d'Urville",
+  "created": "2026-11-26T23:32:38.402Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação, Polos",
+  "icone": null
+ },
+ {
+  "id": "6b08be92ca392842d84d0e26",
+  "slug": "fabian-von-bellingshausen",
+  "name": "Fabian von Bellingshausen",
+  "created": "2026-11-26T23:19:46.023Z",
+  "cp": "Polos",
+  "cats": "Polos, Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b08bc07f8bde4ed6b7ced0c",
+  "slug": "didier-daurat",
+  "name": "Didier Daurat",
+  "created": "2026-11-26T23:08:55.388Z",
+  "cp": "Aviação",
+  "cats": "Aviação",
+  "icone": null
+ },
+ {
+  "id": "6b08b8fb6d3933ca719c149d",
+  "slug": "robert-fitzroy",
+  "name": "Robert FitzRoy",
+  "created": "2026-11-26T22:55:55.739Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação, Ciência",
+  "icone": null
+ },
+ {
+  "id": "6b08b5b4dc075e92ac7f170b",
+  "slug": "johannes-rebmann",
+  "name": "Johannes Rebmann",
+  "created": "2026-11-26T22:41:56.861Z",
+  "cp": "Montanhas",
+  "cats": "Montanhas",
+  "icone": null
+ },
+ {
+  "id": "6b08b382b23a3251c1a37fb5",
+  "slug": "chris-bonington",
+  "name": "Chris Bonington",
+  "created": "2026-11-26T22:32:34.786Z",
+  "cp": "Montanhas",
+  "cats": "Montanhas",
+  "icone": null
+ },
+ {
+  "id": "6b08b0554c4662bd551740dd",
+  "slug": "eric-shipton",
+  "name": "Eric Shipton",
+  "created": "2026-11-26T22:19:01.721Z",
+  "cp": "Montanhas",
+  "cats": "Montanhas",
+  "icone": null
+ },
+ {
+  "id": "6b08adbfa8d9bfebeafb9030",
+  "slug": "matthias-zurbriggen",
+  "name": "Matthias Zurbriggen",
+  "created": "2026-11-26T22:07:59.140Z",
+  "cp": "Montanhas",
+  "cats": "Montanhas",
+  "icone": null
+ },
+ {
+  "id": "6b08aadcd75bf3116f171818",
+  "slug": "robert-schomburgk",
+  "name": "Robert Schomburgk",
+  "created": "2026-11-26T21:55:40.476Z",
+  "cp": "Selvas",
+  "cats": "Selvas e florestas tropicais",
+  "icone": null
+ },
+ {
+  "id": "6b08a7c162955729fdfea706",
+  "slug": "francisco-moreno",
+  "name": "Francisco Moreno",
+  "created": "2026-11-26T21:42:25.267Z",
+  "cp": "Ciência",
+  "cats": "Ciência",
+  "icone": null
+ },
+ {
+  "id": "6b08a2d63285b40fa1932856",
+  "slug": "harper-and-stuck",
+  "name": "Walter Harper e Hudson Stuck",
+  "created": "2026-11-26T21:21:26.064Z",
+  "cp": "Montanhas",
+  "cats": "Montanhas",
+  "icone": null
+ },
+ {
+  "id": "6b089ff602964734930944e1",
+  "slug": "hans-meyer",
+  "name": "Hans Meyer",
+  "created": "2026-11-26T21:09:10.833Z",
+  "cp": "Montanhas",
+  "cats": "Montanhas",
+  "icone": null
+ },
+ {
+  "id": "6b089ca739e3c98bee17eff8",
+  "slug": "ferdinand-hayden",
+  "name": "Ferdinand Hayden",
+  "created": "2026-11-26T20:55:03.550Z",
+  "cp": "Ciência",
+  "cats": "Ciência",
+  "icone": null
+ },
+ {
+  "id": "6b08999bd0d61c886b5440c2",
+  "slug": "lewis-and-clark",
+  "name": "Meriwether Lewis e William Clark",
+  "created": "2026-11-26T20:42:03.936Z",
+  "cp": "Rios",
+  "cats": "Rios e grandes descidas",
+  "icone": null
+ },
+ {
+  "id": "6b089650954df1a49d165303",
+  "slug": "john-muir",
+  "name": "John Muir",
+  "created": "2026-11-26T20:28:00.279Z",
+  "cp": "Montanhas",
+  "cats": "Montanhas, Ciência",
+  "icone": null
+ },
+ {
+  "id": "6b0891f325f395eb562c235d",
+  "slug": "charles-francis-hall",
+  "name": "Charles Francis Hall",
+  "created": "2026-11-26T20:09:23.111Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b088f7054ce897ac7a28c7f",
+  "slug": "henry-hudson",
+  "name": "Henry Hudson",
+  "created": "2026-11-26T19:58:40.336Z",
+  "cp": "Polos",
+  "cats": "Polos, Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b088c7e62955729fdf9d1f7",
+  "slug": "martin-frobisher",
+  "name": "Martin Frobisher",
+  "created": "2026-11-26T19:46:06.204Z",
+  "cp": "Polos",
+  "cats": "Polos, Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b088926c8710e18902fcdba",
+  "slug": "julius-payer",
+  "name": "Julius Payer",
+  "created": "2026-11-26T19:31:50.354Z",
+  "cp": "Polos",
+  "cats": "Polos, Montanhas",
+  "icone": null
+ },
+ {
+  "id": "6b088294c5610f0466c9f5dc",
+  "slug": "alfred-wegener",
+  "name": "Alfred Wegener",
+  "created": "2026-11-26T19:03:48.191Z",
+  "cp": "Polos",
+  "cats": "Polos, Ciência",
+  "icone": null
+ },
+ {
+  "id": "6b087e5f2c7484102de5d37b",
+  "slug": "peter-freuchen",
+  "name": "Peter Freuchen",
+  "created": "2026-11-26T18:45:51.248Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b087c223dcd79b32e8dec96",
+  "slug": "ejnar-mikkelsen",
+  "name": "Ejnar Mikkelsen",
+  "created": "2026-11-26T18:36:18.060Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b087ad63a42aea112844d1c",
+  "slug": "ludvig-mylius-erichsen",
+  "name": "Ludvig Mylius-Erichsen",
+  "created": "2026-11-26T18:30:46.640Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b085624037c7c9f07a24640",
+  "slug": "ella-maillart",
+  "name": "Ella Maillart",
+  "created": "2026-11-26T15:54:12.483Z",
+  "cp": "Desertos",
+  "cats": "Desertos e grandes travessias",
+  "icone": null
+ },
+ {
+  "id": "6b0856235f93b80c34cee04c",
+  "slug": "christopher-columbus",
+  "name": "Cristóvão Colombo",
+  "created": "2026-11-26T15:54:11.845Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b085622262ef9042628962e",
+  "slug": "alberto-santos-dumont",
+  "name": "Alberto Santos-Dumont",
+  "created": "2026-11-26T15:54:10.959Z",
+  "cp": "Aviação",
+  "cats": "Aviação",
+  "icone": null
+ },
+ {
+  "id": "6b085622437d8b35d9d9a7dc",
+  "slug": "candido-rondon",
+  "name": "Marechal Rondon",
+  "created": "2026-11-26T15:54:10.329Z",
+  "cp": "Sertão",
+  "cats": "Sertão e povos indígenas, Ciência, Selvas e florestas tropicais",
+  "icone": null
+ },
+ {
+  "id": "6b0856219a0d28e18dcc23d8",
+  "slug": "vasco-nunez-de-balboa",
+  "name": "Vasco Núñez de Balboa",
+  "created": "2026-11-26T15:54:09.699Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b085621189f4eeea850ace0",
+  "slug": "henri-guillaumet",
+  "name": "Henri Guillaumet",
+  "created": "2026-11-26T15:54:09.066Z",
+  "cp": "Aviação",
+  "cats": "Aviação",
+  "icone": null
+ },
+ {
+  "id": "6b085620d64a4b241e28aef9",
+  "slug": "charles-lindbergh",
+  "name": "Charles Lindbergh",
+  "created": "2026-11-26T15:54:08.459Z",
+  "cp": "Aviação",
+  "cats": "Aviação",
+  "icone": null
+ },
+ {
+  "id": "6b08561fb8a196e78ce17d15",
+  "slug": "juan-rodriguez-cabrillo",
+  "name": "João Rodrigues Cabrilho",
+  "created": "2026-11-26T15:54:07.717Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b08561fb8a196e78ce17c91",
+  "slug": "thor-heyerdahl",
+  "name": "Thor Heyerdahl",
+  "created": "2026-11-26T15:54:07.035Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b08561e559899bd7b70d363",
+  "slug": "junko-tabei",
+  "name": "Junko Tabei",
+  "created": "2026-11-26T15:54:06.441Z",
+  "cp": "Montanhas",
+  "cats": "Montanhas",
+  "icone": null
+ },
+ {
+  "id": "6b08561d9d23747cb9eb502b",
+  "slug": "abel-tasman",
+  "name": "Abel Tasman",
+  "created": "2026-11-26T15:54:05.632Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b08561d1fb69a41a2f0ea0e",
+  "slug": "john-franklin",
+  "name": "John Franklin",
+  "created": "2026-11-26T15:54:05.123Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b08561b99382421451ec12b",
+  "slug": "marco-polo",
+  "name": "Marco Polo",
+  "created": "2026-11-26T15:54:03.950Z",
+  "cp": "Desertos",
+  "cats": "Desertos e grandes travessias",
+  "icone": null
+ },
+ {
+  "id": "6b08561bfd6307fdf55f6c22",
+  "slug": "wanda-rutkiewicz",
+  "name": "Wanda Rutkiewicz",
+  "created": "2026-11-26T15:54:03.030Z",
+  "cp": "Montanhas",
+  "cats": "Montanhas",
+  "icone": null
+ },
+ {
+  "id": "6b08561a9a0d28e18dcc1f27",
+  "slug": "henri-coudreau",
+  "name": "Henri Coudreau",
+  "created": "2026-11-26T15:54:02.559Z",
+  "cp": "Sertão",
+  "cats": "Sertão e povos indígenas, Ciência, Selvas e florestas tropicais, Rios e grandes descidas",
+  "icone": null
+ },
+ {
+  "id": "6b08561a004897bcc2c713f8",
+  "slug": "sydney-possuelo",
+  "name": "Sydney Possuelo",
+  "created": "2026-11-26T15:54:02.017Z",
+  "cp": "Sertão",
+  "cats": "Sertão e povos indígenas",
+  "icone": null
+ },
+ {
+  "id": "6b0856199d23747cb9eb4ed2",
+  "slug": "jean-mermoz",
+  "name": "Jean Mermoz",
+  "created": "2026-11-26T15:54:01.481Z",
+  "cp": "Aviação",
+  "cats": "Aviação",
+  "icone": null
+ },
+ {
+  "id": "6b08561845fad900fcaa257a",
+  "slug": "francis-drake",
+  "name": "Francis Drake",
+  "created": "2026-11-26T15:54:00.834Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b085618189f4eeea850a8a9",
+  "slug": "antoine-de-saint-exupery",
+  "name": "Antoine de Saint-Exupéry",
+  "created": "2026-11-26T15:54:00.309Z",
+  "cp": "Aviação",
+  "cats": "Aviação",
+  "icone": null
+ },
+ {
+  "id": "6b085617e3b88aa27655d351",
+  "slug": "reinhold-messner",
+  "name": "Reinhold Messner",
+  "created": "2026-11-26T15:53:59.795Z",
+  "cp": "Montanhas",
+  "cats": "Montanhas",
+  "icone": null
+ },
+ {
+  "id": "6b0856179a0d28e18dcc1d9a",
+  "slug": "henry-walter-bates",
+  "name": "Henry Walter Bates",
+  "created": "2026-11-26T15:53:59.076Z",
+  "cp": "Ciência",
+  "cats": "Ciência, Selvas e florestas tropicais",
+  "icone": null
+ },
+ {
+  "id": "6b0856161fb69a41a2f0d629",
+  "slug": "walter-bonatti",
+  "name": "Walter Bonatti",
+  "created": "2026-11-26T15:53:58.481Z",
+  "cp": "Montanhas",
+  "cats": "Montanhas",
+  "icone": null
+ },
+ {
+  "id": "6b08561527c6d7df40224ba6",
+  "slug": "willem-barentsz",
+  "name": "Willem Barentsz",
+  "created": "2026-11-26T15:53:57.960Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b0856144c1028f6b1f603d2",
+  "slug": "villas-boas-brothers",
+  "name": "Irmãos Villas-Bôas",
+  "created": "2026-11-26T15:53:56.893Z",
+  "cp": "Sertão",
+  "cats": "Sertão e povos indígenas",
+  "icone": null
+ },
+ {
+  "id": "6b0855f9262ef904262877c4",
+  "slug": "wilfred-thesiger",
+  "name": "Wilfred Thesiger",
+  "created": "2026-11-26T15:53:29.029Z",
+  "cp": "Desertos",
+  "cats": "Desertos e grandes travessias",
+  "icone": null
+ },
+ {
+  "id": "6b0855f60fa0cfdec16a84a3",
+  "slug": "alexander-von-humboldt",
+  "name": "Alexander von Humboldt",
+  "created": "2026-11-26T15:53:26.748Z",
+  "cp": "Ciência",
+  "cats": "Ciência, Selvas e florestas tropicais",
+  "icone": null
+ },
+ {
+  "id": "6b0855f60fa0cfdec16a8432",
+  "slug": "richard-spruce",
+  "name": "Richard Spruce",
+  "created": "2026-11-26T15:53:26.242Z",
+  "cp": "Selvas",
+  "cats": "Selvas e florestas tropicais",
+  "icone": null
+ },
+ {
+  "id": "6b0855f554c1348c9060b5ca",
+  "slug": "jane-goodall",
+  "name": "Jane Goodall",
+  "created": "2026-11-26T15:53:25.593Z",
+  "cp": "Ciência",
+  "cats": "Ciência",
+  "icone": null
+ },
+ {
+  "id": "6b0855f4b685dcb63cdf7651",
+  "slug": "alfred-russel-wallace",
+  "name": "Alfred Russel Wallace",
+  "created": "2026-11-26T15:53:24.943Z",
+  "cp": "Ciência",
+  "cats": "Ciência, Selvas e florestas tropicais",
+  "icone": null
+ },
+ {
+  "id": "6b0855f340e1435bab0146a9",
+  "slug": "francisco-de-orellana",
+  "name": "Francisco de Orellana",
+  "created": "2026-11-26T15:53:23.928Z",
+  "cp": "Sertão",
+  "cats": "Sertão e povos indígenas, Selvas e florestas tropicais, Rios e grandes descidas",
+  "icone": null
+ },
+ {
+  "id": "6b0855f33bc97bf13e5d216a",
+  "slug": "ferdinand-magellan",
+  "name": "Fernão de Magalhães",
+  "created": "2026-11-26T15:53:23.392Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b0855f29168ea87208b8885",
+  "slug": "auguste-piccard",
+  "name": "Auguste Piccard",
+  "created": "2026-11-26T15:53:22.446Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação, Aviação, Espaço e estratosfera",
+  "icone": null
+ },
+ {
+  "id": "6b0855f1189f4eeea85094a9",
+  "slug": "amyr-klink",
+  "name": "Amyr Klink",
+  "created": "2026-11-26T15:53:21.918Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação, Polos",
+  "icone": null
+ },
+ {
+  "id": "6b0855f10fa0cfdec16a7511",
+  "slug": "mary-kingsley",
+  "name": "Mary Kingsley",
+  "created": "2026-11-26T15:53:21.474Z",
+  "cp": "Ciência",
+  "cats": "Ciência, Selvas e florestas tropicais, Rios e grandes descidas",
+  "icone": null
+ },
+ {
+  "id": "6b0855f0c3e3a9e5baa52dc3",
+  "slug": "john-hanning-speke",
+  "name": "John Hanning Speke",
+  "created": "2026-11-26T15:53:20.915Z",
+  "cp": "Rios",
+  "cats": "Rios e grandes descidas",
+  "icone": null
+ },
+ {
+  "id": "6b0855f0b8a196e78ce1593a",
+  "slug": "robert-peary",
+  "name": "Robert Peary",
+  "created": "2026-11-26T15:53:20.420Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b0855ef262ef90426285765",
+  "slug": "carl-von-martius",
+  "name": "Carl von Martius",
+  "created": "2026-11-26T15:53:19.126Z",
+  "cp": "Ciência",
+  "cats": "Ciência, Sertão e povos indígenas, Selvas e florestas tropicais",
+  "icone": null
+ },
+ {
+  "id": "6b0855eefd6307fdf55f3582",
+  "slug": "isabelle-eberhardt",
+  "name": "Isabelle Eberhardt",
+  "created": "2026-11-26T15:53:18.592Z",
+  "cp": "Desertos",
+  "cats": "Desertos e grandes travessias",
+  "icone": null
+ },
+ {
+  "id": "6b0855ed0fa0cfdec16a743e",
+  "slug": "pedro-teixeira",
+  "name": "Pedro Teixeira",
+  "created": "2026-11-26T15:53:17.880Z",
+  "cp": "Sertão",
+  "cats": "Sertão e povos indígenas, Selvas e florestas tropicais, Rios e grandes descidas",
+  "icone": null
+ },
+ {
+  "id": "6b0855ed189f4eeea850797b",
+  "slug": "hernando-de-soto",
+  "name": "Hernando de Soto",
+  "created": "2026-11-26T15:53:17.309Z",
+  "cp": "Sertão",
+  "cats": "Sertão e povos indígenas, Rios e grandes descidas",
+  "icone": null
+ },
+ {
+  "id": "6b0855ec6ef190ca64d9447a",
+  "slug": "yuri-gagarin",
+  "name": "Yuri Gagarin",
+  "created": "2026-11-26T15:53:16.817Z",
+  "cp": "Espaço",
+  "cats": "Espaço e estratosfera",
+  "icone": null
+ },
+ {
+  "id": "6b0855ec189f4eeea850792f",
+  "slug": "hillary-and-tenzing",
+  "name": "Edmund Hillary e Tenzing Norgay",
+  "created": "2026-11-26T15:53:16.187Z",
+  "cp": "Montanhas",
+  "cats": "Montanhas",
+  "icone": null
+ },
+ {
+  "id": "6b0855ebb1f592d5339b872a",
+  "slug": "amerigo-vespucci",
+  "name": "Américo Vespúcio",
+  "created": "2026-11-26T15:53:15.541Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b0855e9c3e3a9e5baa51c6f",
+  "slug": "percy-fawcett",
+  "name": "Percy Fawcett",
+  "created": "2026-11-26T15:53:13.383Z",
+  "cp": "Sertão",
+  "cats": "Sertão e povos indígenas, Selvas e florestas tropicais",
+  "icone": null
+ },
+ {
+  "id": "6b0855e89d23747cb9eb2e8e",
+  "slug": "gaspar-corte-real",
+  "name": "Gaspar Corte-Real",
+  "created": "2026-11-26T15:53:12.635Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b0855e8c6602cfa10575f8b",
+  "slug": "ibn-battuta",
+  "name": "Ibn Battuta",
+  "created": "2026-11-26T15:53:12.020Z",
+  "cp": "Desertos",
+  "cats": "Desertos e grandes travessias",
+  "icone": null
+ },
+ {
+  "id": "6b0855e7a933b1c79e1d4e83",
+  "slug": "sylvia-earle",
+  "name": "Sylvia Earle",
+  "created": "2026-11-26T15:53:11.318Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação, Ciência",
+  "icone": null
+ },
+ {
+  "id": "6b0855e64fe2db674f2f05ba",
+  "slug": "augusto-ruschi",
+  "name": "Augusto Ruschi",
+  "created": "2026-11-26T15:53:10.877Z",
+  "cp": "Ciência",
+  "cats": "Ciência",
+  "icone": null
+ },
+ {
+  "id": "6b0855e607fa9bf44837230a",
+  "slug": "pedro-alvares-cabral",
+  "name": "Pedro Álvares Cabral",
+  "created": "2026-11-26T15:53:10.379Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b0855e55f93b80c34cea61d",
+  "slug": "gertrude-bell",
+  "name": "Gertrude Bell",
+  "created": "2026-11-26T15:53:09.747Z",
+  "cp": "Desertos",
+  "cats": "Desertos e grandes travessias",
+  "icone": null
+ },
+ {
+  "id": "6b0855e507be5dee077b6ab8",
+  "slug": "john-cabot",
+  "name": "Giovanni Caboto",
+  "created": "2026-11-26T15:53:09.260Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b0855e49af0506cb43559a7",
+  "slug": "amelia-earhart",
+  "name": "Amelia Earhart",
+  "created": "2026-11-26T15:53:08.619Z",
+  "cp": "Aviação",
+  "cats": "Aviação",
+  "icone": null
+ },
+ {
+  "id": "6b0855e327c6d7df4021f6dd",
+  "slug": "zheng-he",
+  "name": "Zheng He",
+  "created": "2026-11-26T15:53:07.936Z",
+  "cp": "Desertos",
+  "cats": "Desertos e grandes travessias",
+  "icone": null
+ },
+ {
+  "id": "6b0855e35f93b80c34cea58b",
+  "slug": "juan-sebastian-elcano",
+  "name": "Juan Sebastián Elcano",
+  "created": "2026-11-26T15:53:07.352Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b0855e25f93b80c34cea55b",
+  "slug": "richard-byrd",
+  "name": "Richard Byrd",
+  "created": "2026-11-26T15:53:06.903Z",
+  "cp": "Polos",
+  "cats": "Polos, Aviação",
+  "icone": null
+ },
+ {
+  "id": "6b0855e19168ea87208b4f5e",
+  "slug": "james-cook",
+  "name": "James Cook",
+  "created": "2026-11-26T15:53:05.627Z",
+  "cp": "Ciência",
+  "cats": "Ciência, Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b0855e1ea38119f246dc21a",
+  "slug": "fernao-mendes-pinto",
+  "name": "Fernão Mendes Pinto",
+  "created": "2026-11-26T15:53:05.067Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b0855e08d8d265734a02bba",
+  "slug": "pero-da-covilha",
+  "name": "Pero da Covilhã",
+  "created": "2026-11-26T15:53:04.420Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação, Desertos e grandes travessias",
+  "icone": null
+ },
+ {
+  "id": "6b0855df9a0d28e18dcbc66c",
+  "slug": "richard-burton",
+  "name": "Richard Burton",
+  "created": "2026-11-26T15:53:03.824Z",
+  "cp": "Rios",
+  "cats": "Rios e grandes descidas",
+  "icone": null
+ },
+ {
+  "id": "6b0855dffc248ec0ebc2dd6f",
+  "slug": "ernest-shackleton",
+  "name": "Ernest Shackleton",
+  "created": "2026-11-26T15:53:03.228Z",
+  "cp": "Polos",
+  "cats": "Polos, Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b0855de4fe2db674f2ef78c",
+  "slug": "bartolomeu-dias",
+  "name": "Bartolomeu Dias",
+  "created": "2026-11-26T15:53:02.666Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b0855de3bc97bf13e5cf19c",
+  "slug": "douglas-mawson",
+  "name": "Douglas Mawson",
+  "created": "2026-11-26T15:53:02.184Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b0855ddf3f3bb234350340b",
+  "slug": "vasco-da-gama",
+  "name": "Vasco da Gama",
+  "created": "2026-11-26T15:53:01.698Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b0855dd0e5712f394afb616",
+  "slug": "neil-armstrong",
+  "name": "Neil Armstrong",
+  "created": "2026-11-26T15:53:01.111Z",
+  "cp": "Espaço",
+  "cats": "Espaço e estratosfera",
+  "icone": null
+ },
+ {
+  "id": "6b0855dc27c6d7df4021e798",
+  "slug": "jacques-cartier",
+  "name": "Jacques Cartier",
+  "created": "2026-11-26T15:53:00.564Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação, Rios e grandes descidas",
+  "icone": null
+ },
+ {
+  "id": "6b0855dcfc248ec0ebc2cfee",
+  "slug": "stephen-bishop",
+  "name": "Stephen Bishop",
+  "created": "2026-11-26T15:53:00.007Z",
+  "cp": "Cavernas",
+  "cats": "Cavernas e mundo subterrâneo",
+  "icone": null
+ },
+ {
+  "id": "6b0855db16d65d07bf30ddad",
+  "slug": "robert-falcon-scott",
+  "name": "Robert Falcon Scott",
+  "created": "2026-11-26T15:52:59.465Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b0855da4fe2db674f2ee9ce",
+  "slug": "prince-henry-the-navigator",
+  "name": "Infante Dom Henrique",
+  "created": "2026-11-26T15:52:58.668Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b0855da07fa9bf44836f830",
+  "slug": "henry-morton-stanley",
+  "name": "Henry Morton Stanley",
+  "created": "2026-11-26T15:52:58.067Z",
+  "cp": "Rios",
+  "cats": "Rios e grandes descidas",
+  "icone": null
+ },
+ {
+  "id": "6b0855d8c3e3a9e5baa4f0b3",
+  "slug": "norbert-casteret",
+  "name": "Norbert Casteret",
+  "created": "2026-11-26T15:52:56.567Z",
+  "cp": "Cavernas",
+  "cats": "Cavernas e mundo subterrâneo",
+  "icone": null
+ },
+ {
+  "id": "6b0855d83bc97bf13e5cef36",
+  "slug": "jacques-cousteau",
+  "name": "Jacques-Yves Cousteau",
+  "created": "2026-11-26T15:52:56.036Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação, Ciência",
+  "icone": null
+ },
+ {
+  "id": "6b0855d7ee972e8c3d5d9dd3",
+  "slug": "knud-rasmussen",
+  "name": "Knud Rasmussen",
+  "created": "2026-11-26T15:52:55.482Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b0855d6ee972e8c3d5d9d91",
+  "slug": "borge-ousland",
+  "name": "Børge Ousland",
+  "created": "2026-11-26T15:52:54.966Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b0855d627c6d7df4021d92c",
+  "slug": "matthew-henson",
+  "name": "Matthew Henson",
+  "created": "2026-11-26T15:52:54.422Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b0855d5742ac9d5a436564d",
+  "slug": "edouard-alfred-martel",
+  "name": "Édouard-Alfred Martel",
+  "created": "2026-11-26T15:52:53.835Z",
+  "cp": "Cavernas",
+  "cats": "Cavernas e mundo subterrâneo",
+  "icone": null
+ },
+ {
+  "id": "6b0855d5a933b1c79e1d2dc2",
+  "slug": "marcos-pontes",
+  "name": "Marcos Pontes",
+  "created": "2026-11-26T15:52:53.127Z",
+  "cp": "Espaço",
+  "cats": "Espaço e estratosfera",
+  "icone": null
+ },
+ {
+  "id": "6b0855d428773d41084b6cee",
+  "slug": "leif-erikson",
+  "name": "Leif Eriksson",
+  "created": "2026-11-26T15:52:52.541Z",
+  "cp": "Oceanos",
+  "cats": "Oceanos e navegação",
+  "icone": null
+ },
+ {
+  "id": "6b0855d39a0d28e18dcbb6a6",
+  "slug": "umberto-nobile",
+  "name": "Umberto Nobile",
+  "created": "2026-11-26T15:52:51.685Z",
+  "cp": "Polos",
+  "cats": "Polos, Aviação",
+  "icone": null
+ },
+ {
+  "id": "6b0855d316d65d07bf30ca91",
+  "slug": "fridtjof-nansen",
+  "name": "Fridtjof Nansen",
+  "created": "2026-11-26T15:52:51.025Z",
+  "cp": "Polos",
+  "cats": "Polos",
+  "icone": null
+ },
+ {
+  "id": "6b0855d2b685dcb63cdf14d4",
+  "slug": "valentina-tereshkova",
+  "name": "Valentina Tereshkova",
+  "created": "2026-11-26T15:52:50.500Z",
+  "cp": "Espaço",
+  "cats": "Espaço e estratosfera",
+  "icone": null
+ },
+ {
+  "id": "6b0855d11fb69a41a2f04a76",
+  "slug": "david-livingstone",
+  "name": "David Livingstone",
+  "created": "2026-11-26T15:52:49.969Z",
+  "cp": "Rios",
+  "cats": "Rios e grandes descidas",
+  "icone": null
+ },
+ {
+  "id": "6b08555bee972e8c3d5d72fa",
+  "slug": "roald-amundsen",
+  "name": "Roald Amundsen",
+  "created": "2026-11-26T15:50:51.674Z",
+  "cp": "Polos",
+  "cats": "Polos, Aviação",
+  "icone": null
+ },
+ {
+  "id": "6b08555b52cb95a1f692c66d",
+  "slug": "michel-siffre",
+  "name": "Michel Siffre",
+  "created": "2026-11-26T15:50:51.131Z",
+  "cp": "Cavernas",
+  "cats": "Cavernas e mundo subterrâneo",
+  "icone": null
+ },
+ {
+  "id": "6b08393a94b1cb38e19c613f",
+  "slug": "charles-darwin",
+  "name": "Charles Darwin",
+  "created": "2026-11-26T13:50:50.621Z",
+  "cp": "Ciência",
+  "cats": "Ciência, Oceanos e navegação",
+  "icone": null
+ }
+]
