@@ -160,7 +160,11 @@
 - Ícone: `perereca-parque-nacional.svg`, o mesmo do Corcovado e da Serra da Capivara. Não existe ícone de ruínas na coleção.
 - Continente: América Central (`b1781d39465414bac2f2d14da0d8927e`).
 - Exploradores: vazio. A coleção Grandes exploradores não tem Stephens, Catherwood, Maudslay, Maler nem Modesto Méndez.
-- Foto: `Temple_of_the_Great_Jaguar.jpg` (Commons), de Dennis G. Jarvis, CC BY-SA 2.0, 3.264 × 2.448 px. Mostra o Templo I com a Acrópole Central. Autor e licença foram lidos numa cópia da página do Commons. Confira antes de publicar.
+- Foto (revista para o padrão de alta resolução): `Tikal_-_view_from_Temple_IV.jpg` (Commons), de Uvtarex, CC BY-SA 4.0, 4.000 × 1.800 px. É a vista clássica do alto do Templo IV sobre a floresta, panorâmica.
+  - Alternativas:
+    - `Gran_Plaza_with_Temple_I_-_Tikal_Archaeological_Site_-_Peten_-_Guatemala_(15684347430).jpg`, de Adam Jones, CC BY-SA 2.0, 3.648 × 2.736 px;
+    - `Tikal_Temple_IV_panorama.jpg`, CC BY-SA 3.0, 15.815 × 2.021 px.
+  - O Commons não abriu desta sessão. Confira autor e licença pela API antes de enviar.
 - Pontos a conferir:
   - A altura do Templo IV varia conforme a fonte (64,6 m, 65 m ou 70 m). O texto diz "cerca de 65 a 70 m"; os números grandes do topo dizem 70 m.
   - Tarifas para estrangeiros (AGN e portal do Ministério da Cultura): Q150 a entrada, Q100 o amanhecer ou o entardecer, Q30 o museu, Q50 Uaxactún, Q50 o camping. O preço do guia não está publicado.
@@ -177,9 +181,11 @@
 - Ícone: `perereca-parque-nacional.svg`, o mesmo de Tikal.
 - Continente: América Central.
 - Exploradores: vazio. Stephens, Catherwood e Maudslay não estão na coleção. Se um dia entrarem, ligue Stephens e Catherwood a Copán; Maudslay serve para Copán e Tikal.
-- Foto: `Copán_Ballcourt.jpg` (Commons), de Adalberto Hernandez Vega, CC BY 2.0. Mostra o campo de jogo de bola.
-  - Tem só 1.280 × 960 px, então o pipeline vai ampliar.
-  - Alternativa em alta resolução, mas vertical: `Copan,_Stela_F,_18_Rabbit_(15771345348).jpg`, de Arian Zwegers, CC BY 2.0.
+- Foto (revista para o padrão de alta resolução): `Hieroglyphic_Stairway_of_Copán_(40008951705).jpg` (Commons), de Hans Birger Nilsen, CC BY-SA 2.0, 3.227 × 2.030 px, horizontal.
+  - Alternativas:
+    - `Copan,_Hieroglyphic_Stairway_(15958739725).jpg`, de Arian Zwegers, 3.456 × 5.184 px, vertical;
+    - `Copán_Ballcourt.jpg`, 1.280 px, pequena demais.
+  - Há também uma vista geral da Grande Praça, de Gerd Eichmann (CC BY-SA 4.0). Não achei o nome do arquivo.
 - Pontos a conferir:
   - Número de glifos da escadaria: a UNESCO diz "mais de 1.800"; outras fontes dizem "mais de 2.000" ou cerca de 2.200. O texto usa 1.800+.
   - García de Palacio: a UNESCO diz 1570, outras fontes dizem 1576. O texto diz "década de 1570".
