@@ -78,6 +78,8 @@ Como usar:
 
 36. **Destinos novos fora das categorias de Guias de destino:** os 8 da América Central e os do Caribe. Fazer uma passada no CMS para ligá-los às categorias e corrigir os números, quando o Caribe terminar? (13/12)
 
+37. **20 Descobertas por Acaso novas** (lista em `backup-webflow/descobertas-novas-2026-12-13.md`): criar todas? Quais ficam de fora? As marcadas "L" entram com o aviso de que são lenda. (13/12)
+
 ### Projetos futuros
 27. **Modelos 3D interativos,** como o do HMS Erebus: quando começar, e em quais páginas? (12/12)
 
