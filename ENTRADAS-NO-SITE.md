@@ -13,6 +13,16 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 Formato: `data · coleção · nome · endereço · alimenta: …`
 
 ## 13/12/2026 (em andamento: 30 Perrengues, 20 Descobertas por Acaso, perfis de protagonistas, lote A de exploradores)
+- 13/12 · Descobertas por Acaso · Criança de Taung (A caixa que veio da pedreira) · /accidental-discoveries/taung-child-quarry · alimenta: linha do tempo (1924/1925), Heróis Invisíveis (Raymond Dart, Josephine Salmons), destinos (Berço da Humanidade)
+- 13/12 · Descobertas por Acaso · Homo naledi (Um passo para o lado) · /accidental-discoveries/homo-naledi-rising-star · alimenta: linha do tempo (2013/2015), Radar, destinos (Berço da Humanidade)
+- 13/12 · Descobertas por Acaso · Naufrágio de Uluburun (Biscoitos de metal com orelhas) · /accidental-discoveries/uluburun-metal-biscuits · alimenta: linha do tempo (c. 1300 a.C. e 1982), Heróis Invisíveis (Mehmet Çakır), Grandes exploradores (George Bass)
+- 13/12 · Descobertas por Acaso · HMS Terror (O mastro na baía do Terror) · /accidental-discoveries/hms-terror-mast · alimenta: linha do tempo (2016), globo (rota Franklin), Grandes exploradores (John Franklin, ligado), Heróis Invisíveis (Sammy Kogvik)
+- 13/12 · Descobertas por Acaso · Sanxingdui (Jade na vala) · /accidental-discoveries/sanxingdui-jade-ditch · alimenta: linha do tempo (1929 e 1986), assuntos (China antiga)
+- 13/12 · Descobertas por Acaso · Ban Chiang (Tropeçou na raiz) · /accidental-discoveries/ban-chiang-root · alimenta: linha do tempo (1966), destinos (Tailândia)
+- 13/12 · Descobertas por Acaso · Biblioteca de Dunhuang (A rachadura na parede) · /accidental-discoveries/dunhuang-library-cave · alimenta: linha do tempo (1900, Sutra do Diamante 868), globo (Rota da Seda), Grandes exploradores (Aurel Stein, Paul Pelliot: faltam)
+- 13/12 · Descobertas por Acaso · Göbekli Tepe (As lápides que eram templo) · /accidental-discoveries/gobekli-tepe-gravestones · alimenta: linha do tempo (c. 9600 a.C. e 1994), destinos (Turquia)
+- 13/12 · Descobertas por Acaso · Monte Verde (O osso de vaca que não era de vaca) · /accidental-discoveries/monte-verde-mastodon · alimenta: linha do tempo (14.500 anos; 1976; 1997), Radar (debate da idade)
+- 13/12 · Descobertas por Acaso · Geoglifos do Acre (Vista da janela do avião) · /accidental-discoveries/acre-geoglyphs-plane · alimenta: linha do tempo (1977 e 1999), destinos (Acre/Amazônia), Heróis Invisíveis (Alceu Ranzi)
 - 13/12 · Grandes exploradores (categoria Heróis Invisíveis) · Ptolomeu · /explorers/ptolemy · alimenta: Heróis Invisíveis, linha do tempo (Geografia c. 150; tradução latina c. 1406; edição com mapas 1477), reportagem continentes
 - 13/12 · Menu (HEAD do site) · link "Heróis Invisíveis" em Gente > Grandes exploradores, 4 línguas · alimenta: navegação
 - 13/12 · Página · Heróis Invisíveis (seção) · /mundo-was/herois-invisiveis · alimenta: Heróis Invisíveis, menu Gente
