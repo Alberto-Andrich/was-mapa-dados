@@ -35,3 +35,6 @@ Barras das Rotas da Linha do tempo mais fortes no tema claro (saturate 2.2, brig
 
 ## 1.1.24 (19h02)
 Palco da Linha do tempo mais claro (#faf8f4) com contorno no tema claro. Desfazer: no HEAD, voltar para tema-1.1.23.js (ou 1.1.22).
+
+## 1.1.25 (19h08)
+Régua das eras da Linha do tempo com nomes visíveis (24px), divisões marcadas, janela vermelha só em contorno; dois temas. Desfazer: no HEAD, voltar para tema-1.1.22.js (última no ar antes destas).
