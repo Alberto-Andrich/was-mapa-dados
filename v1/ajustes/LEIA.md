@@ -42,3 +42,5 @@ Mini mapa: título do mapa não passa por baixo do card; legenda e contador do c
 - 1.0.11 (14/12 10h55): = 1.0.10 + perfis /explorers/: sorteia 4 livros entre todos os ligados (livros-para-ler) a cada carregamento; com 4 ou menos, só embaralha. Carregado pelo loader wasrolagemmelhorar 1.0.16. Desfazer: loader 1.0.15.
 
 - 1.0.12 (14/12 11h45): = 1.0.11 + seletor de vistas do mini mapa com 3+ opções quebra em linhas sem partir os nomes (travessias de Beto Pandiani). Loader wasrolagemmelhorar 1.0.17. Desfazer: loader 1.0.16.
+
+- 1.0.13 (14/12 12h00): = 1.0.12 + no celular o seletor de vistas do mini mapa vira faixa única com rolagem lateral no alto do mapa. Loader wasrolagemmelhorar 1.0.18. Desfazer: loader 1.0.17.
