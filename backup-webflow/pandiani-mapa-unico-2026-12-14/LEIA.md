@@ -12,3 +12,9 @@ Pedido do Alberto às 10h52: no perfil de aventureiro (/aventureiros-e-explorado
 <script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-v68.js" defer></script>
 ```
 Desfazer: colar o rodapé de antes no template Aventureiros e publicar só o espelho.
+
+## 14/12 11h45–12h05
+- v70 (gerar_v70.py) = v69 + ao escolher uma expedição no seletor, a ficha abre nessa expedição. Template Aventureiros passou para v70 (desfazer: voltar o rodapé para v68).
+- ajustes 1.0.12 (seletor com 3+ opções quebra em linhas sem partir nomes) e 1.0.13 (no celular, faixa única com rolagem lateral); loader wasrolagemmelhorar 1.0.18. Desfazer: loader 1.0.16.
+- Conferido no espelho: 1440 px (Rota Polar com estrada desde Port Townsend/Seattle e paradas; ficha com início, fim e paradas) e 390 px.
+- Pendente: paradas das expedições antigas (Entre Trópicos, Rota Boreal, Pacífico etc.) só com início e fim; escalas precisam de fonte.
