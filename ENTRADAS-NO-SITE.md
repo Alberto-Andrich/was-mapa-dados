@@ -587,3 +587,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 14/12 09h20: ajustes 1.0.7 (retrato de Amundsen sem a tarja), loader 1.0.12.
 - 14/12 09h40: ajustes 1.0.8 (Amundsen corrigido: sem ampliar, foto no campo inteiro alinhada por baixo, só sem o filete; a 1.0.7 foi descartada), loader 1.0.13.
 - 14/12 09h45: CMS Grandes exploradores, Joshua Slocum (6b1ee6060c40ff8c33c537a9): campo paises "ca, us" -> "ca us" nos 4 idiomas (o selo "CA," no Explore por país). Desfazer: voltar o texto do campo.
+- 14/12 09h55: ajustes 1.0.9 (linhas do tempo: miolo branco no tema claro), loader 1.0.14.
