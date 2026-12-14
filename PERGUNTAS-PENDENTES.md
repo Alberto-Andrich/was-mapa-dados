@@ -82,15 +82,15 @@ Como usar:
 
 38. ~~Perrengues novos~~: respondida.
 
-39. **Neste dia:** [13/12 18h25: regra do Alberto = todo fato com imagem e texto contextualizado. Os 108 novos e 21 antigos sem foto saíram do ar (lista em backup-webflow/neste-dia-113-2026-12-13/PENDENTES-SEM-FOTO.md); hoje 759 fatos, 2 dias com 0 e 12 com 1. A FAZER: (a) achar fotos e completar textos desses 129; (b) nova busca de fatos para os ~315 dias com 2, já com foto e texto completo]  hoje são 780 fatos. Para ter pelo menos 3 por dia faltam 325. Há 113 candidatos prontos, que cobrem 88 dias (lista em `backup-webflow/neste-dia-cobertura-2026-12-13.md`). Incluir os 113 e pesquisar os ~237 dias restantes, mês a mês? (13/12)
+39. **Neste dia:** [13/12 18h25: regra do Alberto = todo fato com imagem e texto contextualizado. Os 108 novos e 21 antigos sem foto saíram do ar (lista em backup-webflow/neste-dia-113-2026-12-13/PENDENTES-SEM-FOTO.md); hoje 759 fatos, 2 dias com 0 e 12 com 1. A FAZER: (a) achar fotos e completar textos desses 129; (b) nova busca de fatos para os ~315 dias com 2, já com foto e texto completo]  hoje são 780 fatos. Para ter pelo menos 3 por dia faltam 325. Há 113 candidatos prontos, que cobrem 88 dias (lista em `backup-webflow/neste-dia-cobertura-2026-12-13.md`). Incluir os 113 e pesquisar os ~237 dias restantes, mês a mês? (13/12) **RESPOSTA (14/12 14h40): sim.**
 
-40. **30 Recordes e extremos novos** (lista em `backup-webflow/recordes-novos-2026-12-13.md`, com 7 reservas): criar todos? E criar a categoria nova "Mergulho e profundezas"? (13/12)
+40. **30 Recordes e extremos novos** (lista em `backup-webflow/recordes-novos-2026-12-13.md`, com 7 reservas): criar todos? E criar a categoria nova "Mergulho e profundezas"? (13/12) **RESPOSTA (14/12 14h40): sim nas duas (30 recordes e categoria Mergulho e profundezas).**
 
-41. **Linha do tempo, cerca de 56 fatos novos** (lista em `backup-webflow/linha-tempo-candidatos-2026-12-13.md`): incluir os grupos A a D já agora? O grupo E entra conforme os Perrengues e as Descobertas forem publicados. Isso exige uma nova versão dos dados e do globo. (13/12)
+41. **Linha do tempo, cerca de 56 fatos novos** (lista em `backup-webflow/linha-tempo-candidatos-2026-12-13.md`): incluir os grupos A a D já agora? O grupo E entra conforme os Perrengues e as Descobertas forem publicados. Isso exige uma nova versão dos dados e do globo. (13/12) **RESPOSTA (14/12 14h40): sim para A a D agora; E quando for possível (pendência).**
 
-42. **Igor Bely:** nasceu num veleiro na Ilha da Reunião e é francês. No perfil novo, os países estão como Brasil (principal) e França. Está certo assim? (13/12)
-43. **Beto Pandiani, Rota Polar:** o perfil antigo dele na WAS diz que ele "cruzou" a Passagem Noroeste. As fontes indicam que a expedição parou em Arctic Bay, a menos de 400 km do fim da passagem. Ajustar o perfil antigo? (13/12)
-44. **Afirmações que vêm só dos próprios exploradores:** "primeiro a cruzar o Pacífico Sul sem cabine", do site do Beto, e as milhagens do Igor, de entrevistas. Confirmar com eles? (13/12)
+42. **Igor Bely:** nasceu num veleiro na Ilha da Reunião e é francês. No perfil novo, os países estão como Brasil (principal) e França. Está certo assim? (13/12) **RESPOSTA (14/12 14h40): Igor Bely é cidadão francês. Feito: países = França (fr) no perfil de explorador, 4 línguas.**
+43. **Beto Pandiani, Rota Polar:** o perfil antigo dele na WAS diz que ele "cruzou" a Passagem Noroeste. As fontes indicam que a expedição parou em Arctic Bay, a menos de 400 km do fim da passagem. Ajustar o perfil antigo? (13/12) **RESPOSTA (14/12 14h40): sim, "navegou pela Passagem Noroeste até Arctic Bay". A fazer no perfil de aventureiro do Beto, junto com as escalas.**
+44. **Afirmações que vêm só dos próprios exploradores:** "primeiro a cruzar o Pacífico Sul sem cabine", do site do Beto, e as milhagens do Igor, de entrevistas. Confirmar com eles? (13/12) **RESPOSTA (14/12 14h40): sim, entram na lista de perguntas aos aventureiros (feito).**
 
 ### Projetos futuros
 27. **Modelos 3D interativos,** como o do HMS Erebus: quando começar, e em quais páginas? (12/12)
