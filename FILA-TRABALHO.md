@@ -79,3 +79,4 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 - 14/12 18h20: Linhagem — Alberto definiu: critério = algo em comum (mesma área, mesmos lugares, mesmos objetivos ou mesmo país); a frase do card diz por que o explorador foi escolhido. Pediu 5 títulos (entregues 18h25); aguardando escolha do título e do perfil piloto.
 
 - 14/12 18h21: tema claro — morcegos (infográfico países), Altos e baixos (hover), apuração geral por modelo (prioridades 3a).
+- 14/12 18h23: título escolhido "Laços de aventura". Regra: só entra quem tem laço real e conferível; sem laço, fica de fora (até 6).

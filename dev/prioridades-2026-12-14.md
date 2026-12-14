@@ -4,7 +4,7 @@ Critério: primeiro o que destrava o lançamento ou deixa o site incoerente; dep
 
 ## A. Decisões do Alberto (rápidas, destravam trabalho)
 1. [x] 14/12 14h40: OK dado. Liberados: Neste dia (129 + lotes por mês), 30 Recordes + categoria Mergulho e profundezas, Linha do tempo grupos A a D (E depois).
-2a. Continue a aventura → linhagem de 6 grandes exploradores: título, critério, frase do card e perfil piloto (dissertação entregue 14/12 16h).
+2a. [decidido 14/12 18h23] Continue a aventura vira "Laços de aventura": até 6 grandes exploradores por aventureiro, só com laço real (mesmo lugar > mesmo objetivo > mesma área > mesmo país); card com etiqueta do laço + frase dizendo por que está ali; sem laço, fica de fora (pode ter menos de 6). Falta: perfil piloto (sugestão Alcides e Tatiana).
 2b. Langsdorff: escolher livros para a Biblioteca (dev/livros-langsdorff.md).
 2. 6 aventureiros com Publicar desligado: tirar as páginas do ar (rascunho, sem apagar) ou manter.
 
