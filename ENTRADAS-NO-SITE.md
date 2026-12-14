@@ -574,3 +574,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 13/12 20h48: 11 reportagens passaram para o mini mapa v68 (ficha fixa), espelho.
 - 13/12 21h30: Grandes exploradores da home sorteados entre os 194 do CMS (Worker exploradores-home-1, gehomerodizio5 2.0.0), espelho.
 - 13/12 21h53: home sem os 136 cards fixos de exploradores (gehomerodizio5 2.0.1), espelho.
+- 13/12 22h12: página Heróis Invisíveis volta a mostrar os 30 perfis (herois-1.0.1), espelho.

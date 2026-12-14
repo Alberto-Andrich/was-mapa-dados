@@ -198,3 +198,9 @@ Regra: cada perfil separa o que é fato confirmado, o que não é confirmado e o
 - Sem link para Cortés (não há perfil); nenhuma MultiRef alterada.
 - Texto em ferramentas/herois/h_malinche.py; payloads em saida/malinche-*.final.json. herois.json com "pub": true. Publicado só no espelho.
 - Como desfazer: isDraft true no item nas 4 línguas (não apagar), "pub": false para malinche em v1/herois/herois.json e publicar só o espelho.
+
+## Lista vazia corrigida (13/12, 22h12)
+Causa: 27 dos 30 heróis estavam no herois.json sem resumo e sem foto (os perfis foram publicados e marcados pub:true, mas os campos do card não foram preenchidos). O script 1.0.0 quebrava no primeiro herói sem resumo e a lista ficava vazia, sem aviso.
+Correção: herois-1.0.1.js. Resumo, foto e "publicado" vêm do CMS pelo Worker (exploradores-home-1) quando faltam no herois.json; campo ausente não quebra mais a lista. Rodapé da página 6b1ed8bdc9fcd0593566d25b aponta para 1.0.1. Publicado só no espelho.
+Conferido no espelho (PT): 30 de 30 perfis, 30 cards, fotos carregando (as de baixo carregam ao rolar).
+Desfazer: no rodapé da página, voltar para herois-1.0.0.js.
