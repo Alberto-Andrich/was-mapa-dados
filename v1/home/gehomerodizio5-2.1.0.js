@@ -1,7 +1,7 @@
 /* gehomerodizio5 2.1.0 (13/12/2026, 23h40, pedido do Alberto 21h59): abaixo dos 5 Grandes exploradores sorteados, linha "Destaque do dia":
    um tema por dia (rodizio pela data de Brasilia, v1/home/destaques-1.0.0.json: Herois Invisiveis, Polos, Oceanos, Desertos, Ciencia,
    Montanhas, Aviacao, Sertao, Rios, Cavernas, Espaco), 5 perfis do tema escolhidos pelo dia, sem repetir os da linha de cima.
-   Link "Ver todos" vai para /destaque-do-dia?t=<tema> (Herois: /mundo-was/herois-invisiveis). Fora do dia dos Herois, link fixo
+   Link "Ver todos" vai para a pagina do tema (/mundo-was/grandes-exploradores-<tema>; Herois: /mundo-was/herois-invisiveis); o titulo "Destaque do dia" leva a /mundo-was/destaque-do-dia. Fora do dia dos Herois, link fixo
    "Conheca tambem os Herois Invisiveis". Se o JSON de temas falhar, a home fica igual a 2.0.1. Desfazer: voltar o script da home para 2.0.1.
    Base 2.0.1: */
 /* gehomerodizio5 2.0.1 (13/12/2026, 21h50): os 136 cards fixos sairam do HTML da home (trafego); se a caixa .dw-cards nao existir, o script cria; se o Worker falhar, esconde a secao. Base 2.0.0 (13/12/2026, pedido do Alberto 20h47/21h14): os 5 Grandes exploradores da home sao sorteados entre TODOS os
@@ -17,7 +17,7 @@ function dia(){return Math.floor((Date.now()-3*3600e3)/864e5)}
 function rnd(seed){return function(){seed=(seed*1103515245+12345)%2147483648;return seed/2147483648}}
 function mistS(a,r){for(var j=a.length-1;j>0;j--){var q=Math.floor(r()*(j+1)),t=a[j];a[j]=a[q];a[q]=t}return a}
 function css(){if(document.getElementById('ge-dd-css'))return;var st=document.createElement('style');st.id='ge-dd-css';st.textContent='.ge-dd{margin:48px 0 18px}.ge-dd-k{font:700 12px/1.2 Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#c0281b}.ge-dd-h{font:700 28px/1.2 Montserrat,sans-serif;margin:8px 0 6px}.ge-dd-p{margin:0 0 8px;opacity:.82;max-width:760px}.ge-dd-a,.ge-hi-a{font:700 12px/1.2 Montserrat,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#c0281b;text-decoration:none}.ge-dd-a:hover,.ge-hi-a:hover{color:#e0503f}.ge-hi{margin:26px 0 0;text-align:center}';document.head.appendChild(st)}
-function linkT(t){return t.id==='herois'?PF+'/mundo-was/herois-invisiveis':PF+'/destaque-do-dia?t='+t.id}
+function linkT(t){return PF+(t.p||'/mundo-was/destaque-do-dia?t='+t.id)}
 function mist(a){for(var j=a.length-1;j>0;j--){var r=Math.floor(Math.random()*(j+1)),t=a[j];a[j]=a[r];a[r]=t}return a}
 function antigo(){var c=document.querySelectorAll('#grandes-exploradores-home .dw-card');if(!c.length)return;var p=c[0].parentNode,idx=[];for(var i=0;i<c.length;i++)idx.push(i);mist(idx);
  for(var k=0;k<idx.length;k++){var el=c[idx[k]];if(k<N){var im=el.querySelector('img');if(im){im.sizes='(max-width:479px) 78vw,(max-width:767px) 62vw,(max-width:991px) 40vw,20vw';im.loading='eager'}el.style.display='';p.appendChild(el)}else el.style.display='none'}}
@@ -39,7 +39,7 @@ function go(){var sec=document.querySelector('#grandes-exploradores-home');if(!s
   esc5.forEach(function(x){var c=cr[x.s];box.appendChild(card(x,(c&&(c[L]||c.pt))||x.cr))});
   box.setAttribute('data-ge-total',it.length);
   if(tema&&dest.length>=3&&!sec.querySelector('.ge-dd')){css();var n=tema.s.filter(function(s){return it.some(function(x){return x.s===s})}).length;
-   var hd=document.createElement('div');hd.className='ge-dd';hd.innerHTML='<div class="ge-dd-k">'+esc(DD)+'</div><h3 class="ge-dd-h">'+esc(tema.t[L]||tema.t.pt)+'</h3><p class="ge-dd-p">'+esc(tema.d[L]||tema.d.pt)+'</p><a class="ge-dd-a" href="'+linkT(tema)+'">'+esc(VT)+' ('+n+') →</a>';
+   var hd=document.createElement('div');hd.className='ge-dd';hd.innerHTML='<a class="ge-dd-k" style="text-decoration:none" href="'+PF+'/mundo-was/destaque-do-dia">'+esc(DD)+'</a><h3 class="ge-dd-h">'+esc(tema.t[L]||tema.t.pt)+'</h3><p class="ge-dd-p">'+esc(tema.d[L]||tema.d.pt)+'</p><a class="ge-dd-a" href="'+linkT(tema)+'">'+esc(VT)+' ('+n+') →</a>';
    var b2=document.createElement('div');b2.className=box.className+' ge-dd-cards';dest.forEach(function(x){var c=cr[x.s];b2.appendChild(card(x,(c&&(c[L]||c.pt))||x.cr))});
    box.parentNode.insertBefore(hd,box.nextSibling);hd.parentNode.insertBefore(b2,hd.nextSibling);
    if(tema.id!=='herois'){var hi=document.createElement('div');hi.className='ge-hi';hi.innerHTML='<a class="ge-hi-a" href="'+PF+'/mundo-was/herois-invisiveis">'+esc(HI)+' →</a>';b2.parentNode.insertBefore(hi,b2.nextSibling)}}
