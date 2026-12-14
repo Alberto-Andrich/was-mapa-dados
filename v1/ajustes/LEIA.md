@@ -15,3 +15,6 @@ Foto do Mungo Park nos cards (ex.: seção Rios e grandes descidas) com object-p
 
 ## ajustes-1.0.3 (13/12, 23h00)
 Enquadramento (object-position) dos retratos nos cards: Mercator 50% 20%, Gusmão 10%, Matteo Ricci 8%, Jeanne Baret 0%, Bonpland 15%, Maria Sibylla Merian 5%, Bungaree 0%. Loader wasrolagemmelhorar 1.0.8. Desfazer: aplicar de novo o 1.0.7.
+
+## ajustes-1.0.4 (14/12, 00h40)
+Galerias de Fotos: foto ampliada com copia leve inexistente (404) volta ao original. Causa: script "fotos leves" do HEAD troca a foto escondida da galeria pela copia da Cloudflare; como ela nunca carrega, o fallback dele nao roda. 585 de 591 fotos de galeria nao tinham copia; o workflow fotos-galerias.yml gera as copias (lista ferramentas/fotos-leves/galerias-lista.txt). Loader wasrolagemmelhorar 1.0.9. Desfazer: voltar o loader para 1.0.8.
