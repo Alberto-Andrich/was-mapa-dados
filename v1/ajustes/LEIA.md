@@ -21,3 +21,6 @@ Galerias de Fotos: foto ampliada com copia leve inexistente (404) volta ao origi
 
 ## ajustes-1.0.5 (14/12, 01h00)
 Fernão Mendes Pinto: object-position 55% 25% (antes 55% 0%, cortava na boca em cards largos). Loader wasrolagemmelhorar 1.0.10. Desfazer: voltar o loader para 1.0.9.
+
+## ajustes-1.0.6 (14/12, 08h45)
+Home, Destinos de aventura: botão "Sortear outros cinco" com o ícone de sorteio (o mesmo de Perrengues, Descobertas e Recordes) no lugar da seta circular. Loader wasrolagemmelhorar 1.0.11. Desfazer: voltar o loader para 1.0.10.
