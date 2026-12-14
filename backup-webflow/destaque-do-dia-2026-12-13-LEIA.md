@@ -4,4 +4,4 @@
 - Temas e listas: v1/home/destaques-1.0.0.json (11 temas, slugs do CMS; Heróis = herois.json).
 - Página nova: /mundo-was/destaque-do-dia (id 6b1f4bb5ffba7115ce3e5660), duplicada do layout dos Heróis Invisíveis; o conteúdo é montado por v1/destaque/destaque-1.0.x.js (rodapé da página). ?t=<tema> mostra outro tema.
 - Desfazer: home → voltar `gehomerodizio5` para 2.0.1 (add_page_script); página → marcar como rascunho (draft) e publicar no espelho.
-- Pendente: SEO da página nos idiomas EN/ES/FR (hoje herdou o da duplicação).
+- 14/12 23h45: SEO da página em EN/ES/FR (título, descrição); fotos dos cards na largura toda (destaque-1.0.3). Desfazer SEO: editar a página no Webflow.
