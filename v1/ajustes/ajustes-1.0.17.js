@@ -50,7 +50,7 @@ st.textContent=
 'html:not([data-tema="claro"]) [data-wsalt="a"]{--wsalt:#000000}html:not([data-tema="claro"]) [data-wsalt="b"]{--wsalt:#11161d}'+
 'html'+N+' [data-wsalt]{background-color:var(--wsalt)!important;box-shadow:0 0 0 100vmax var(--wsalt)!important;clip-path:inset(0 -100vmax)!important}'+
 'html'+N+' .footer-section{box-shadow:none!important}'+
-'html'+N+' .cpg-explorers-section[data-wsalt]{padding-top:60px!important;padding-bottom:60px!important;margin-top:0!important;margin-bottom:0!important}'+
+'html'+N+' .cpg-explorers-section[data-wsalt]{padding-top:60px!important;padding-bottom:0!important;margin-top:0!important;margin-bottom:0!important}'+
 'html'+N+' .cpg-explorers-outros-title{border-left-color:#a3180f!important}'+
 'html'+N+' .wm-melhorar[data-wsalt]{margin:0 auto!important;padding-top:60px!important}'+
 'html'+N+' .wm-melhorar[data-wsalt] .in{box-shadow:none!important;clip-path:none!important}'+
