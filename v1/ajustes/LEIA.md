@@ -24,3 +24,6 @@ Fernão Mendes Pinto: object-position 55% 25% (antes 55% 0%, cortava na boca em 
 
 ## ajustes-1.0.6 (14/12, 08h45)
 Home, Destinos de aventura: botão "Sortear outros cinco" com o ícone de sorteio (o mesmo de Perrengues, Descobertas e Recordes) no lugar da seta circular. Loader wasrolagemmelhorar 1.0.11. Desfazer: voltar o loader para 1.0.10.
+
+## ajustes-1.0.7 (14/12, 09h15)
+Roald Amundsen: retrato com tarja clara no alto, ampliado 5% a partir de baixo (o pai da imagem corta o excesso). Loader wasrolagemmelhorar 1.0.12. Desfazer: voltar o loader para 1.0.11.
