@@ -584,3 +584,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 14/12 08h50: ajustes 1.0.6 (ícone de sorteio no botão dos Destinos da home), loader 1.0.11.
 - 14/12 09h55: Biblioteca, script de página bibcomplemento 1.0.0 (estantes acima de 100 completadas pela Cloudflare). Agendada verificação semanal (segundas 10h17) do limite de 100. LEIA: backup-webflow/biblioteca-complemento-2026-12-14/LEIA.md
 - 14/12 10h10: Grandes exploradores, script de página gpcomplemento 1.0.1 (listas #gp-src completadas pela Cloudflare acima de 200); rota exploradores-home com país, ordem e data (cache c=3). LEIA: backup-webflow/grandes-exploradores-complemento-2026-12-14/LEIA.md
+- 14/12 09h20: ajustes 1.0.7 (retrato de Amundsen sem a tarja), loader 1.0.12.
