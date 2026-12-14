@@ -8,3 +8,6 @@ Itens (coleção 64deae254b5dc28b3180428d), nas 4 línguas, isDraft=true (nada a
 - 64deae264b5dc28b318046ed Bruno Vargas (bruno-vargas)
 Antes: isDraft=false, publicar=false, corpo vazio. Publicado só no espelho (publish_site subdomínio).
 Desfazer: isDraft=false nos 6 itens e publicar o espelho.
+
+## 14/12 19h15 — Publicação do subdomínio
+- Publicado o subdomínio com os 6 em rascunho, mas as páginas continuam no ar (ex.: vicente-albanez). No Webflow, pôr em rascunho não retira a versão já publicada (de 2023). Retirar exige "unpublish" do item, que tira do site oficial também; aguardando ordem do Alberto.
