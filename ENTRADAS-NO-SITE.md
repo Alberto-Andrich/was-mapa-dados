@@ -601,3 +601,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 14/12 14h45: Igor Bely (Grandes exploradores): países = França (fr), principal fr, nas 4 línguas (antes br fr). Só espelho.
 - 14/12 15h45: ajustes 1.0.18 (loader 1.0.23): seções alternadas em todas as páginas de corpo, Continue a aventura fora do rodapé e 4 em linha, título Outros exploradores com espaço e marcador vermelho, sem sombra entre seções. Desfazer: loader 1.0.21. Só espelho.
 - 14/12 16h20: ajustes 1.0.20 (loader 1.0.25): Continue a aventura antes de Outros exploradores; Ajude a melhorar sempre por último antes do rodapé, em todas as páginas. Desfazer: loader 1.0.23. Só espelho.
+- 14/12 16h55: ajustes 1.0.21 (loader 1.0.26) + rota do Worker aventureiros-cards-1.json: Outros exploradores sem repetir Continue a aventura; fotos dos cards quadradas. Desfazer: loader 1.0.25. Só espelho.
