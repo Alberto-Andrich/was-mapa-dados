@@ -589,3 +589,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 14/12 09h45: CMS Grandes exploradores, Joshua Slocum (6b1ee6060c40ff8c33c537a9): campo paises "ca, us" -> "ca us" nos 4 idiomas (o selo "CA," no Explore por país). Desfazer: voltar o texto do campo.
 - 14/12 09h55: ajustes 1.0.9 (linhas do tempo: miolo branco no tema claro), loader 1.0.14.
 - 14/12 10h15: mini mapas (12 páginas): título do mapa não fica mais sob o painel, contador acima das setas e painel de cards mais largo no computador, 340 px (ajustes-1.0.10, loader wasrolagemmelhorar 1.0.15), só no espelho. Desfazer: loader 1.0.14. LEIA: v1/ajustes/LEIA.md
+- 14/12 10h30: livros ligados a 4 perfis (Igor Bely, Joshua Slocum, Lincoln Ellsworth, Theodore Roosevelt), campo livros-para-ler, só espelho. Backup/desfazer: backup-webflow/livros-perfis-2026-12-14/LEIA.md
