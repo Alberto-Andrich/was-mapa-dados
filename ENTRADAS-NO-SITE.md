@@ -582,3 +582,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 14/12 00h50: Home, Biblioteca pela Cloudflare (rota livros-home, 461 livros com capa; antes 100). LEIA: backup-webflow/home-biblioteca-2026-12-14/LEIA.md
 - 14/12 01h05: Recordes 1.0.2 (ícone de sorteio no botão Outros recordes, rodapé da home); ajustes 1.0.5 (Fernão Mendes Pinto 55% 25%), loader 1.0.10.
 - 14/12 08h50: ajustes 1.0.6 (ícone de sorteio no botão dos Destinos da home), loader 1.0.11.
+- 14/12 09h55: Biblioteca, script de página bibcomplemento 1.0.0 (estantes acima de 100 completadas pela Cloudflare). Agendada verificação semanal (segundas 10h17) do limite de 100. LEIA: backup-webflow/biblioteca-complemento-2026-12-14/LEIA.md
