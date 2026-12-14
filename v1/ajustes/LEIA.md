@@ -30,3 +30,6 @@ Roald Amundsen: retrato com tarja clara no alto, ampliado 5% a partir de baixo (
 
 ## ajustes-1.0.8 (14/12, 09h30)
 Amundsen corrigido de novo (pedido do Alberto): sem ampliar; card com a foto no campo inteiro alinhada por baixo (some só o filete); no perfil, recorte de ~2% no alto. A 1.0.7 (ampliação 5% + overflow no link) encolhia a foto no card e cortava os créditos. Loader 1.0.13. Desfazer: loader 1.0.11 (sem nenhuma regra para Amundsen).
+
+## ajustes-1.0.9 (14/12, 09h50)
+Linhas do tempo: no tema claro, miolo das bolinhas branco (.dw-tl-dot e .ds-tl-item::before); no escuro continua preto. Padrão para todas. Loader 1.0.14. Desfazer: loader 1.0.13.
