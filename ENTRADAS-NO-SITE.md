@@ -590,3 +590,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 14/12 09h55: ajustes 1.0.9 (linhas do tempo: miolo branco no tema claro), loader 1.0.14.
 - 14/12 10h15: mini mapas (12 páginas): título do mapa não fica mais sob o painel, contador acima das setas e painel de cards mais largo no computador, 340 px (ajustes-1.0.10, loader wasrolagemmelhorar 1.0.15), só no espelho. Desfazer: loader 1.0.14. LEIA: v1/ajustes/LEIA.md
 - 14/12 10h30: livros ligados a 4 perfis (Igor Bely, Joshua Slocum, Lincoln Ellsworth, Theodore Roosevelt), campo livros-para-ler, só espelho. Backup/desfazer: backup-webflow/livros-perfis-2026-12-14/LEIA.md
+- 14/12 11h00: perfis de exploradores sorteiam 4 livros entre todos os ligados a cada carregamento (ajustes-1.0.11, loader wasrolagemmelhorar 1.0.16). Livros ligados: Beto Pandiani (9), Lund, Messner e Amundsen (+1 cada). Só espelho. Desfazer: loader 1.0.15; livros: backup-webflow/livros-perfis-2026-12-14/LEIA.md

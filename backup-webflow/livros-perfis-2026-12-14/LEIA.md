@@ -20,3 +20,8 @@ Levantamento: rota só leitura `/v1/cms/cruzamento-livros-1.json` no Worker (194
 
 Desfazer: voltar o campo livros-para-ler de cada perfil para a lista "Antes" e publicar só o espelho.
 Relatório: dev/livros-perfis-2026-12-14.md
+
+## 14/12 10h45–11h00
+- beto-pandiani + 9 livros dele (antes: []).
+- peter-wilhelm-lund + lagoa-santa-warming; reinhold-messner + walter-bonatti...; roald-amundsen + first-crossing-of-the-polar-sea (antes: listas acima).
+- Henri Guillaumet: nada a fazer; Terra dos homens (dedicado a ele, cap. II conta o acidente nos Andes) já estava ligado.
