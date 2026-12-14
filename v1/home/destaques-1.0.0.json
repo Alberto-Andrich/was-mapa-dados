@@ -48,7 +48,8 @@
 "matthew-henson",
 "nain-singh-and-kintup",
 "ahmad-ibn-majid"
-]
+],
+"p": "/mundo-was/herois-invisiveis"
 },
 {
 "id": "polos",
@@ -104,7 +105,8 @@
 "umberto-nobile",
 "fridtjof-nansen",
 "roald-amundsen"
-]
+],
+"p": "/mundo-was/grandes-exploradores-polos"
 },
 {
 "id": "oceanos",
@@ -159,7 +161,8 @@
 "jacques-cartier",
 "jacques-cousteau",
 "leif-erikson"
-]
+],
+"p": "/mundo-was/grandes-exploradores-oceanos-e-navegacao"
 },
 {
 "id": "desertos",
@@ -194,7 +197,8 @@
 "ibn-battuta",
 "gertrude-bell",
 "zheng-he"
-]
+],
+"p": "/mundo-was/grandes-exploradores-desertos-e-grandes-travessias"
 },
 {
 "id": "ciencia",
@@ -230,7 +234,8 @@
 "charles-darwin",
 "robert-schomburgk",
 "richard-spruce"
-]
+],
+"p": "/mundo-was/grandes-exploradores-ciencia"
 },
 {
 "id": "montanhas",
@@ -260,7 +265,8 @@
 "reinhold-messner",
 "walter-bonatti",
 "hillary-and-tenzing"
-]
+],
+"p": "/mundo-was/grandes-exploradores-montanhas"
 },
 {
 "id": "aviacao",
@@ -287,7 +293,8 @@
 "jean-mermoz",
 "antoine-de-saint-exupery",
 "amelia-earhart"
-]
+],
+"p": "/mundo-was/grandes-exploradores-aviacao"
 },
 {
 "id": "sertao",
@@ -314,7 +321,8 @@
 "pedro-teixeira",
 "hernando-de-soto",
 "percy-fawcett"
-]
+],
+"p": "/mundo-was/grandes-exploradores-sertao-e-povos-indigenas"
 },
 {
 "id": "rios",
@@ -338,7 +346,8 @@
 "richard-burton",
 "henry-morton-stanley",
 "david-livingstone"
-]
+],
+"p": "/mundo-was/grandes-exploradores-rios-e-grandes-descidas"
 },
 {
 "id": "cavernas",
@@ -360,7 +369,8 @@
 "norbert-casteret",
 "edouard-alfred-martel",
 "michel-siffre"
-]
+],
+"p": "/mundo-was/grandes-exploradores-cavernas-e-mundo-subterraneo"
 },
 {
 "id": "espaco",
@@ -382,7 +392,9 @@
 "neil-armstrong",
 "marcos-pontes",
 "valentina-tereshkova"
-]
+],
+"p": "/mundo-was/grandes-exploradores-espaco-e-estratosfera"
 }
-]
+],
+"pagina": "/mundo-was/destaque-do-dia"
 }
