@@ -51,7 +51,7 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 - [x] (14/12 09h45 FEITO: Joshua Slocum, campo paises "ca, us" -> "ca us" nos 4 idiomas) (visto em 14/12) Página Grandes exploradores, "Explore por país": aparece um selo "CA," (com vírgula). Algum perfil tem o campo paises com vírgula ("ca,"). Achar pela API e corrigir.
 - [x] (14/12 10h00) Mini mapa 68 conferido por amostragem em Mundo por Terra e Rota Polar: carrega, card e tour funcionam.
 - [x] (14/12 10h15, ajustes 1.0.10 + loader 1.0.15; painel de cards mais largo no computador) (visto em 14/12, mini mapa 68) Dois detalhes: (a) o selo de título do mapa (ex. "As duas voltas ao mundo") fica cortado por baixo do card lateral; (b) o contador do card ("2 / N") aparece cortado ("2 ...") entre as setas. Conferir nas outras páginas por amostragem e corrigir no mini mapa (nova versão).
-- [ ] (Alberto, 14/12 10h40) Rota Polar (/mundo-was/rota-polar): seção "Para ler" com os livros de Beto Pandiani e Igor Bely, no mesmo padrão dos perfis (4 sorteados).
+- [x] (14/12 14h35, reportagemlivros 1.0.0) Rota Polar (/mundo-was/rota-polar): seção "Para ler" com os livros de Beto Pandiani e Igor Bely, no mesmo padrão dos perfis (4 sorteados).
 - [ ] (Alberto, 14/12 10h40) Incluir na Biblioteca os 17 livros citados nos perfis e ausentes (lista em dev/livros-perfis-2026-12-14.md, sem a Flora Brasiliensis), cada um ligado ao perfil, nas 4 línguas, capa de licença livre.
 - [x] (14/12 13h00, perfil-livros 1.0.1, todos os aventureiros) Perfil de aventureiro de Beto Pandiani: seção de livros (os dele + livros de temas correlatos), sorteando 4.
 - [ ] (14/12) Mapa das travessias de Beto Pandiani: escalas das expedições antigas (Entre Trópicos, Rota Austral, Rota Boreal, Pacífico) com fonte.
