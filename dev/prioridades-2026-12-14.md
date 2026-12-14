@@ -3,7 +3,7 @@
 Critério: primeiro o que destrava o lançamento ou deixa o site incoerente; depois conteúdo muito visível; depois acréscimos.
 
 ## A. Decisões do Alberto (rápidas, destravam trabalho)
-1. Linha do tempo, Neste dia, Recordes e Descobertas: OK pendente (perguntas 39, 40 e 41).
+1. [x] 14/12 14h40: OK dado. Liberados: Neste dia (129 + lotes por mês), 30 Recordes + categoria Mergulho e profundezas, Linha do tempo grupos A a D (E depois).
 2. 6 aventureiros com Publicar desligado: tirar as páginas do ar (rascunho, sem apagar) ou manter.
 
 ## B. Coerência do site
@@ -11,6 +11,9 @@ Critério: primeiro o que destrava o lançamento ou deixa o site incoerente; dep
 4. Perfis de exploradores com livros publicados: separar "Livros de <nome>" do "Para ler".
 
 ## C. Conteúdo muito visível
+- Recordes: criar os 30 novos e a categoria Mergulho e profundezas (aprovado 14/12).
+- Linha do tempo: grupos A a D (aprovado 14/12); grupo E quando os Perrengues e Descobertas forem publicados.
+- Beto Pandiani (aventureiro): trocar 'cruzou a Passagem Noroeste' por 'navegou pela Passagem Noroeste até Arctic Bay', junto com as escalas.
 5. Neste dia: devolver ao ar os 129 fatos retirados (foto livre + contexto + data conferida).
 6. Neste dia: lotes de março a dezembro (dias com 3 fatos ou mais; hoje 105 de 366).
 7. Biblioteca: incluir os 17 livros citados nos perfis e ausentes.
