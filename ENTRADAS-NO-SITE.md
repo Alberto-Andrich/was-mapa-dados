@@ -586,3 +586,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 14/12 10h10: Grandes exploradores, script de página gpcomplemento 1.0.1 (listas #gp-src completadas pela Cloudflare acima de 200); rota exploradores-home com país, ordem e data (cache c=3). LEIA: backup-webflow/grandes-exploradores-complemento-2026-12-14/LEIA.md
 - 14/12 09h20: ajustes 1.0.7 (retrato de Amundsen sem a tarja), loader 1.0.12.
 - 14/12 09h40: ajustes 1.0.8 (Amundsen corrigido: sem ampliar, foto no campo inteiro alinhada por baixo, só sem o filete; a 1.0.7 foi descartada), loader 1.0.13.
+- 14/12 09h45: CMS Grandes exploradores, Joshua Slocum (6b1ee6060c40ff8c33c537a9): campo paises "ca, us" -> "ca us" nos 4 idiomas (o selo "CA," no Explore por país). Desfazer: voltar o texto do campo.
