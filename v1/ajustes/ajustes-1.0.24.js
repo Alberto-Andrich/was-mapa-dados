@@ -1,0 +1,152 @@
+/* WAS ajustes 1.0.24 (14/12/2026, 19h00) = 1.0.23 + tema claro (pedido 18h21): (a) infográficos SVG feitos para fundo escuro (ex.: países com mais morcegos) ganham um painel escuro, senão o texto branco some no bege; (b) Radar "Altos e baixos" na home: hover dos itens ficava escuro com texto escuro e o das abas vermelho-claro com texto cinza; agora hover claro e legível. Base: WAS ajustes 1.0.23 (14/12/2026, 18h45) = 1.0.22 + links antigos para o perfil de Igor Bely (/aventureiros-e-exploradores/igor-belly) passam a apontar para o slug corrigido igor-bely. Base: WAS ajustes 1.0.22 (14/12/2026, 17h50) = 1.0.21 + (pedido 17h40) mapa em tela cheia voltava cortado numa faixa: o recorte (clip-path) das secoes alternadas prendia o mapa fixo; com o mapa em tela cheia (html.wmm-trava) ou qualquer elemento em fullscreen, o recorte sai. Base: WAS ajustes 1.0.21 (14/12/2026, 16h40) = 1.0.20 + (pedido 15h31) "Outros exploradores e aventureiros" nao repete quem ja esta em "Continue a aventura" (nem o proprio perfil): os repetidos saem e sao repostos por outros aventureiros sorteados (Worker /v1/cms/aventureiros-cards-1.json); e todas as fotos desses cards ficam quadradas, preenchendo o quadro sem deformar (cover). Base: WAS ajustes 1.0.20 (14/12/2026, 16h15) = 1.0.19 + a ordem do fim da pagina e mantida mesmo quando outro script reposiciona o botao de compartilhar depois do carregamento (vigia o body, ate 30 correcoes). Base: WAS ajustes 1.0.19 (14/12/2026, 16h00) = 1.0.18 + ordem do fim das paginas (pedido 15h20): "Continue a aventura" antes de "Outros exploradores e aventureiros"; "Ajude a melhorar este conteudo" sempre por ultimo, logo antes do rodape, em qualquer pagina. Base: WAS ajustes 1.0.18 (14/12/2026, 15h40) = 1.0.17 + rodape sempre na largura toda (sem a secao Continue dentro dele, ele encolhia no tablet). Base: WAS ajustes 1.0.17 (14/12/2026, 15h20) = 1.0.16 + secoes alternadas, Continue a aventura fora do rodape e 4 em linha, titulo Outros exploradores. Base: WAS ajustes 1.0.10 (14/12/2026, 10h10) = 1.0.9 + mini mapa: (a) o seletor de titulo do mapa nao passa por baixo do card lateral e quebra linha se for longo; (b) no card, a legenda e o contador ("2 de 12") ficam numa linha propria acima das setas, sem cortar. Base 1.0.9 (14/12/2026, 09h50) = 1.0.8 + linhas do tempo (padrao, pedido do Alberto 14/12 08h41): no tema claro o miolo das bolinhas e BRANCO; no escuro continua preto. Base 1.0.8 (14/12/2026, 09h30) = 1.0.6 + retrato de Roald Amundsen (Harris & Ewing) sem o filete claro do alto, SEM ampliar: nos cards quadrados a foto ocupa o campo inteiro alinhada por baixo (corta so o filete); no perfil, recorte de 2% no alto. (A 1.0.7 ampliava 5% e encolhia o card; descartada a pedido do Alberto.) Base 1.0.6 (14/12/2026, 08h45) = 1.0.5 + home, Destinos de aventura: o simbolo do botao "Sortear outros cinco" (seta circular) vira o icone de sorteio usado em Perrengues, Descobertas e Recordes. Base 1.0.5 (14/12/2026, 01h00) = 1.0.4 + retrato de Fernao Mendes Pinto: em cards largos a foto aparecia cortada na boca (regra antiga 55% 0%); agora 55% 25% em todos os lugares. Base 1.0.4 (14/12/2026, 00h40) = 1.0.3 + Galerias de Fotos: a foto ampliada (img[data-gx-full], escondida) recebia a copia leve da Cloudflare mesmo quando ela ainda nao existia (404) e nao abria. Agora cada uma e testada; se a copia faltar, volta ao original (data-orig). Base 1.0.3 (13/12/2026, 23h00) = 1.0.2 + enquadramento dos retratos de Mercator, Gusmao, Ricci, Jeanne Baret, Bonpland, Merian e Bungaree nos cards (rosto/cabeca inteiros). Base 1.0.2 (13/12/2026, 22h25) = 1.0.1 + foto do Mungo Park nos cards sobe (mostra o rosto). Base 1.0.1 (13/12/2026) = 1.0.0 + selos de idioma no tema escuro com contorno completo (o tema 1.1.27 tirava a borda de baixo) e mais contraste. Base 1.0.0: pequenas correcoes de CSS do site inteiro, carregadas pelo script de site wasrolagemmelhorar (evita trocar o HEAD).
+   1) 20h23 (Alberto): mini mapa em tela cheia ocupa a tela toda (o limite de altura 61.5vh e a proporcao 2:1 do tema 1.1.19 so valem fora da tela cheia).
+   2) 20h25 (Alberto): em tela cheia a ficha volta a largura original (sem o corte de 2/3 da versao na pagina). */
+(function(){var st=document.createElement('style');st.id='was-ajustes-111b';
+st.textContent='html .wmm-cheia>.wmm:not(.x1){aspect-ratio:auto!important;max-height:none!important;height:auto!important;flex:1 1 auto!important;min-height:0!important;--wf:clamp(280px,32%,380px)!important}html:not([data-tema="claro"]) .was-idi-c:not(.x1){border:1px solid #9aa3ad!important;color:#fff!important;background-color:transparent!important}html:not([data-tema="claro"]) .was-idi-c.o:not(.x1){background-color:#e6e9ed!important;border-color:#e6e9ed!important;color:#0b0f14!important}img[src*="Mungo_Park"]:not(.x1),img[data-orig*="Mungo_Park"]:not(.x1),img[src*="mungo-park"]:not(.x1){object-position:50% 8%!important}html img[src*=\"6b0c6b9dd276a2e89a28bb38\"],html img[src*=\"6b080dd65b43c707d2fc86bb\"]{object-position:55% 25%!important}html img.dw-card-img[src*=\"6b06f24b0419854805cba94d\"]:not(#was-x):not(#was-y){object-fit:cover!important;object-position:50% 100%!important}html img[src*=\"6b06f24b0419854805cba94d\"]:not(.dw-card-img):not(#was-x):not(#was-y){aspect-ratio:1000/1027;height:auto!important;object-fit:cover!important;object-position:50% 100%!important}html[data-tema=\"claro\"] .dw-tl-dot,html[data-tema=\"claro\"] :is(.ds-sec-alt,.dw-alt,section,div) .dw-tl-dot,html[data-tema=\"claro\"] .ds-tl-item::before,html[data-tema=\"claro\"] :is(.ds-sec-alt,.dw-alt,section,div) .ds-tl-item::before{background-color:#fff!important}@media (min-width:992px){html .wmm:not(#was-x){--wf:clamp(260px,30%,340px)!important}}html .wmm .wmm-pj.wmm-vs:not(#was-x):not(#was-y){inset:12px calc(var(--wf) + 12px) auto auto!important;max-width:calc(100% - var(--wf) - 110px)!important}html .wmm .wmm-pj.wmm-vs button{white-space:normal!important;text-align:left}html .wmm .nv{flex-wrap:wrap!important;row-gap:6px!important}html .wmm .nv span{order:-1!important;flex:1 1 100%!important;min-width:0!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:8px;white-space:nowrap;font-size:12px!important}html .wmm .nv span b{display:inline-flex;align-items:center;gap:5px;max-width:65%;overflow:hidden;text-overflow:ellipsis;font-weight:600}html #destinos-home .dsa-more{display:inline-flex!important;align-items:center;gap:8px}html #destinos-home .dsa-more span.was-shuf{font-size:0!important;margin-left:0!important;display:inline-flex!important;order:-1}html #destinos-home .dsa-more span.was-shuf svg{width:20px;height:20px;transition:transform .3s ease}html #destinos-home .dsa-more:hover span.was-shuf svg{transform:rotate(-12deg) scale(1.1)}img[src*=\"Gerardus_Mercator2\"]:not(.x1){object-position:50% 20%!important}img[src*=\"Retrato_do_Padre_Bartolomeu\"]:not(.x1){object-position:50% 10%!important}img[src*=\"6b1eecb5c386f50ff5411604\"]:not(.x1){object-position:50% 8%!important}img[src*=\"Jeanne_Barret\"]:not(.x1){object-position:50% 0%!important}img[src*=\"aime-bonpland-retrato\"]:not(.x1){object-position:50% 15%!important}img[src*=\"Bildnis_der_Maria_Sibylla_Merian\"]:not(.x1){object-position:50% 5%!important}img[src*=\"Bungaree_A_Native_Chief\"]:not(.x1){object-position:50% 0%!important}';
+(document.head||document.documentElement).appendChild(st)})();
+/* 1.0.4: fotos ampliadas das Galerias */
+(function(){if(!/\/galerias\//.test(location.pathname))return;
+function chk(im){if(im.__wasChk)return;var o=im.getAttribute('data-orig'),s=im.getAttribute('src')||'';if(!o||s.indexOf('/v1/leves/')<0)return;im.__wasChk=1;var t=new Image();t.onerror=function(){im.removeAttribute('loading');im.setAttribute('data-leve',o);im.src=o};t.src=s}
+function run(){var l=document.querySelectorAll('img[data-gx-full]');for(var i=0;i<l.length;i++)chk(l[i])}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();window.addEventListener('load',run);setTimeout(run,1500);setTimeout(run,4000)})();
+/* 1.0.6: icone de sorteio no botao dos Destinos (home) */
+(function(){var SV='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>';
+function run(){var b=document.querySelector('#destinos-home .dsa-more');if(!b)return false;var s=b.querySelector('span');if(s&&!s.classList.contains('was-shuf')){s.classList.add('was-shuf');s.innerHTML=SV}return true}
+if(document.getElementById('destinos-home')){if(!run()){var o=new MutationObserver(function(){if(run())o.disconnect()});o.observe(document.documentElement,{childList:true,subtree:true});setTimeout(function(){o.disconnect()},15000)}}
+else document.addEventListener('DOMContentLoaded',function(){if(document.getElementById('destinos-home')&&!run()){var o=new MutationObserver(function(){if(run())o.disconnect()});o.observe(document.documentElement,{childList:true,subtree:true});setTimeout(function(){o.disconnect()},15000)}})})();
+
+/* WAS ajustes 1.0.11 (14/12/2026, 10h55) = 1.0.10 + perfis de exploradores (/explorers/): a lista "livros para ler" sorteia 4 livros entre todos os ligados ao perfil a cada carregamento (Alberto, 14/12 10h40). Com 4 ou menos, so embaralha a ordem. */
+(function(){if(!/\/explorers\//.test(location.pathname))return;function go(){var a=document.querySelector('a[data-livro]');var it=a&&a.closest('.w-dyn-item'),box=it&&it.parentElement;if(!box||box.getAttribute('data-was-sorteio'))return;box.setAttribute('data-was-sorteio','1');var k=[].slice.call(box.children).filter(function(e){return e.classList.contains('w-dyn-item')});for(var i=k.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=k[i];k[i]=k[j];k[j]=t}k.forEach(function(e,i){if(i<4)box.appendChild(e);else e.parentNode.removeChild(e)})}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go()})();
+
+/* WAS ajustes 1.0.12 (14/12/2026, 11h45) = 1.0.11 + mini mapa: seletor de vistas com 3 ou mais opcoes (ex.: travessias de Beto Pandiani) quebra em linhas inteiras, sem partir o nome de cada opcao; com 1 ou 2 opcoes segue como na 1.0.10. */
+(function(){var s=document.createElement('style');s.id='was-ajustes-112';s.textContent='html .wmm .wmm-pj.wmm-vs:not(#was-x):not(#was-y){flex-wrap:wrap}html .wmm .wmm-pj.wmm-vs:has(>button:nth-child(3)) button:not(#was-x):not(#was-y){white-space:nowrap!important;flex:0 0 auto}';document.head.appendChild(s)})();
+
+/* WAS ajustes 1.0.13 (14/12/2026, 12h00) = 1.0.12 + mini mapa no celular (mapa estreito): o seletor de vistas vira uma faixa unica no alto do mapa, com rolagem lateral, em vez de uma pilha que cobria o mapa. */
+(function(){var s=document.createElement('style');s.id='was-ajustes-113';s.textContent='html .wmm.estreito .wmm-pj.wmm-vs:not(#was-x):not(#was-y){inset:12px 12px auto 64px!important;max-width:none!important;flex-wrap:nowrap!important;overflow-x:auto;scrollbar-width:none}';document.head.appendChild(s)})();
+
+/* WAS ajustes 1.0.14 (14/12/2026, 13h00) = 1.0.13 + lista "Outros exploradores e aventureiros": a foto de Alberto Andrich (aa-retrato-tuktoyaktuk, 960x540) fica quadrada como as outras, da ponta do bone ao fecho do agasalho, rosto no centro (pedido do Alberto 12h19). */
+(function(){var s=document.createElement('style');s.id='was-ajustes-114b';s.textContent='html img.cpg-explorers-outros-img[src*="aa-retrato-tuktoyaktuk"]:not(#was-x):not(#was-y){aspect-ratio:1/1!important;width:100%;height:auto!important;object-fit:cover!important;object-position:25% 50%!important}';document.head.appendChild(s)})();
+
+/* WAS ajustes 1.0.15 (14/12/2026, 13h00) = 1.0.14 com a foto de Alberto Andrich recentrada: object-position 25% 50% (rosto no centro horizontal do quadrado; medido: centro do rosto a 39% da largura da foto). Pedido do Alberto 12h41. */
+
+/* WAS ajustes 1.0.16 (14/12/2026, 13h20) = 1.0.15 + foto de Alberto Andrich como imagem de fundo (cards .pg-avex-img da pagina Exploradores e Aventureiros e outros): o rosto fica no centro horizontal do card, em qualquer largura (calculo pelo tamanho do card; rosto a 39% da largura da foto 960x540). Pedido do Alberto 12h52. */
+(function(){var F={'aa-retrato-tuktoyaktuk':[.39,960,540]};
+function aj(){[].forEach.call(document.querySelectorAll('[style*="aa-retrato"],.pg-avex-img,[class*="-img"]'),function(e){var bg=getComputedStyle(e).backgroundImage;if(!bg||bg==='none')return;for(var k in F){if(bg.indexOf(k)<0)continue;var f=F[k],W=e.clientWidth,H=e.clientHeight;if(!W||!H)return;var s=Math.max(W/f[1],H/f[2]),wi=f[1]*s,L=W/2-f[0]*wi;L=Math.min(0,Math.max(W-wi,L));e.style.setProperty('background-position',Math.round(L)+'px 50%','important')}})}
+var t;function agenda(){clearTimeout(t);t=setTimeout(aj,120)}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',aj);else aj();
+window.addEventListener('load',aj);window.addEventListener('resize',agenda);setTimeout(aj,2500)})();
+
+/* 1.0.17 (14/12/2026, 15h20): secoes das paginas (pedidos do Alberto 14/12 14h42, 14h46, 14h47).
+   (a) "Continue a aventura" sai de dentro do rodape e vira uma secao da pagina, logo antes dele; sem sombra entre secoes (a sombra vinha do rodape).
+   (b) todas as secoes de nivel de pagina (corpo dw/ds, "Outros exploradores", bloco "Ajude a melhorar" + compartilhar, "Continue a aventura") alternam as duas cores, de ponta a ponta da tela, sem painel de outra cor por cima.
+   (c) "Outros exploradores e aventureiros": espaco acima do titulo como nas demais secoes e marcador vertical vermelho.
+   (d) "Continue a aventura": 4 cards em linha no tablet e no computador, na largura da coluna; retratos sempre inteiros (contain), como os de aventureiros. */
+(function(){try{
+if(window.__wasAj120)return;window.__wasAj120=1;var D=document;
+var N=':not(#ws1):not(#ws2):not(#ws3):not(#ws4):not(#ws5):not(#ws6)';
+var st=D.createElement('style');st.id='was-aj-117';
+st.textContent=
+'html[data-tema="claro"] [data-wsalt="a"]{--wsalt:#f7f5f0}html[data-tema="claro"] [data-wsalt="b"]{--wsalt:#e9e4d8}'+
+'html:not([data-tema="claro"]) [data-wsalt="a"]{--wsalt:#000000}html:not([data-tema="claro"]) [data-wsalt="b"]{--wsalt:#11161d}'+
+'html'+N+' [data-wsalt]{background-color:var(--wsalt)!important;box-shadow:0 0 0 100vmax var(--wsalt)!important;clip-path:inset(0 -100vmax)!important}'+
+'html'+N+' .footer-section{box-shadow:none!important;width:100%!important;align-self:stretch!important}'+
+'html'+N+' .cpg-explorers-section[data-wsalt]{padding-top:60px!important;padding-bottom:0!important;margin-top:0!important;margin-bottom:0!important}'+
+'html'+N+' .cpg-explorers-outros-title{border-left-color:#a3180f!important}'+
+'html'+N+' .wm-melhorar[data-wsalt]{margin:0 auto!important;padding-top:32px!important;padding-bottom:60px!important}'+
+'html'+N+' .wm-melhorar[data-wsalt] .in{box-shadow:none!important;clip-path:none!important}'+
+'html'+N+' .wl-shb[data-wsalt]{margin-top:0!important;margin-bottom:0!important;padding-top:60px!important;padding-bottom:0!important}'+
+'html'+N+' #continue-a-aventura .dw-card-img{object-fit:contain!important;object-position:50% 50%!important;background:#0b1016!important}'+
+'@media (min-width:768px){html'+N+' #continue-a-aventura .was-ca-in{max-width:none!important}html'+N+' #continue-a-aventura .dw-cards{grid-template-columns:repeat(4,minmax(0,1fr))!important}}';
+(D.head||D.documentElement).appendChild(st);
+var SEL='.dw-section,.dw-alt,.ds-sec,.ds-section,.ds-sec-alt,.cpg-explorers-section,.wm-melhorar';
+function passo(){
+ var c=D.getElementById('continue-a-aventura'),f=D.querySelector('footer.footer-section,.footer-section');
+ if(c&&f&&f.contains(c)&&f.parentNode)f.parentNode.insertBefore(c,f);
+ /* 1.0.19: Continue a aventura (trabalho parecido) vem antes de Outros exploradores */
+ var o=D.querySelector('.cpg-explorers-section');
+ if(c&&o&&o.parentNode&&!(o.compareDocumentPosition(c)&Node.DOCUMENT_POSITION_PRECEDING))o.parentNode.insertBefore(c,o);
+ /* 1.0.19: Ajude a melhorar e sempre a ultima coisa antes do rodape */
+ var m=D.querySelector('.wm-melhorar');
+ if(m&&f&&f.parentNode&&m.nextElementSibling!==f){
+  var sh=m.nextElementSibling;
+  f.parentNode.insertBefore(m,f);
+  /* o compartilhar que vinha colado embaixo fica onde estava, logo antes */
+  if(sh&&sh.classList&&sh.classList.contains('wl-shb')&&sh.parentNode===f.parentNode&&sh.nextElementSibling!==m)f.parentNode.insertBefore(sh,m);
+ }
+ if(m&&f&&m.nextElementSibling===f){var s2=m.previousElementSibling;}
+ var sx=m&&m.nextElementSibling;
+ if(m&&f&&sx&&sx!==f&&sx.classList&&sx.classList.contains('wl-shb')){f.parentNode.insertBefore(sx,m);}
+ if(!D.querySelector('.dw-section,.dw-alt,.ds-sec-alt'))return;
+ var L=[].slice.call(D.querySelectorAll(SEL)).filter(function(e){
+  if(e.closest('header,nav,footer,.footer-section,.w-nav'))return false;
+  var p=e.parentElement&&e.parentElement.closest(SEL);if(p)return false;
+  return e.getBoundingClientRect().height>20;});
+ var k=0;
+ for(var i=0;i<L.length;i++){var e=L[i];
+  e.setAttribute('data-wsalt',k%2?'b':'a');k++;
+  /* o compartilhar logo depois do "Ajude a melhorar" fica na mesma cor */
+  var n=e.classList.contains('wm-melhorar')&&e.previousElementSibling;
+  if(n&&n.classList.contains('wl-shb'))n.setAttribute('data-wsalt',e.getAttribute('data-wsalt'));}
+}
+function vai(){try{passo()}catch(e){}}
+if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',vai);else vai();
+addEventListener('load',function(){vai();setTimeout(vai,1500);setTimeout(vai,4000);setTimeout(vai,9000)});
+try{var nv=0,tv=null;new MutationObserver(function(){if(nv>30)return;clearTimeout(tv);tv=setTimeout(function(){var m=D.querySelector('.wm-melhorar'),f=D.querySelector('.footer-section');if(m&&f&&m.nextElementSibling!==f){nv++;vai()}},150)}).observe(D.body||D.documentElement,{childList:true})}catch(e){}
+}catch(e){}})();
+
+/* 1.0.21: Outros exploradores sem repetir Continue a aventura; fotos quadradas sem deformar */
+(function(){try{
+if(window.__wasAj121)return;window.__wasAj121=1;var D=document;
+var st=D.createElement('style');st.id='was-aj-121';
+st.textContent='html:not(#wo1):not(#wo2):not(#wo3) .cpg-explorers-outros-img{aspect-ratio:1/1!important;width:100%!important;height:auto!important;object-fit:cover!important;display:block}html:not(#wo1):not(#wo2):not(#wo3) .cpg-explorers-outros-link{display:block!important;width:100%!important}';
+(D.head||D.documentElement).appendChild(st);
+function sl(h){h=String(h||'').split('?')[0].split('#')[0].replace(/\/+$/,'');return h.slice(h.lastIndexOf('/')+1)}
+var feito=false;
+function dedup(){
+ if(feito)return;
+ var lista=D.querySelector('.cpg-explorers-outros-list'),cont=D.getElementById('continue-a-aventura');
+ if(!lista||!cont)return;
+ var ca=cont.querySelectorAll('a[href]');if(!ca.length)return;
+ feito=true;
+ var usar={};usar[sl(location.pathname)]=1;
+ for(var i=0;i<ca.length;i++)usar[sl(ca[i].getAttribute('href'))]=1;
+ var itens=[].slice.call(lista.children),total=itens.length,tpl=null,fora=0,ja={};
+ itens.forEach(function(it){var a=it.querySelector('a[href]');var s=a&&sl(a.getAttribute('href'));
+  if(s&&usar[s]){if(!tpl)tpl=it.cloneNode(true);it.parentNode.removeChild(it);fora++}else if(s){ja[s]=1;if(!tpl)tpl=it}});
+ if(!fora||!tpl)return;
+ fetch('https://was-mapa-dados.albertoandrich.workers.dev/v1/cms/aventureiros-cards-1.json').then(function(r){return r.json()}).then(function(d){
+  var c=(d&&d.itens||[]).filter(function(x){return !usar[x.s]&&!ja[x.s]});
+  for(var i=c.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=c[i];c[i]=c[j];c[j]=t}
+  var pre=(location.pathname.match(/^\/(en|es|fr)(?=\/)/)||[''])[0];
+  c.slice(0,fora).forEach(function(x){
+   var n=tpl.cloneNode(true);
+   [].forEach.call(n.querySelectorAll('a[href]'),function(a){a.setAttribute('href',pre+'/aventureiros-e-exploradores/'+x.s)});
+   var im=n.querySelector('img.cpg-explorers-outros-img')||n.querySelector('img');
+   if(im){im.removeAttribute('srcset');im.removeAttribute('sizes');im.removeAttribute('data-leve');im.removeAttribute('data-orig');im.src=x.f;im.alt=x.n;im.loading='lazy'}
+   var nm=n.querySelector('.cpg-explorers-outros-nome,h3,h4');
+   if(nm)nm.textContent=x.n;else{var t=n.querySelectorAll('div,p');for(var k=t.length-1;k>=0;k--){if(t[k].childElementCount===0&&t[k].textContent.trim().length>2&&!/Foto/.test(t[k].textContent)){t[k].textContent=x.n;break}}}
+   lista.appendChild(n);
+  });
+ }).catch(function(){});
+}
+function vai(){try{dedup()}catch(e){}}
+if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',vai);else vai();
+addEventListener('load',function(){vai();setTimeout(vai,1500);setTimeout(vai,4000);setTimeout(vai,9000)});
+}catch(e){}})();
+
+/* 1.0.22: tela cheia do mini mapa sem recorte das secoes */
+(function(){try{if(document.getElementById('was-aj-122'))return;var st=document.createElement('style');st.id='was-aj-122';
+st.textContent='html.wmm-trava:not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7) [data-wsalt],html:not(#q1):not(#q2):not(#q3):not(#q4):not(#q5):not(#q6):not(#q7) [data-wsalt]:has(:fullscreen){clip-path:none!important}';
+(document.head||document.documentElement).appendChild(st)}catch(e){}})();
+
+/* 1.0.23: slug corrigido de Igor Bely (igor-belly -> igor-bely) */
+(function(){try{var D=document;function fx(){[].forEach.call(D.querySelectorAll('a[href*="/aventureiros-e-exploradores/igor-belly"]'),function(a){a.setAttribute('href',a.getAttribute('href').replace('/aventureiros-e-exploradores/igor-belly','/aventureiros-e-exploradores/igor-bely'))})}
+if(D.readyState==='loading')D.addEventListener('DOMContentLoaded',fx);else fx();addEventListener('load',function(){fx();setTimeout(fx,2000);setTimeout(fx,6000)});}catch(e){}})();
+
+/* 1.0.24: tema claro, infográficos e hover do Radar */
+(function(){try{if(document.getElementById('was-aj-124'))return;var N=':not(#r1):not(#r2):not(#r3):not(#r4):not(#r5):not(#r6):not(#r7)';var C='html[data-tema="claro"]'+N+' ';var st=document.createElement('style');st.id='was-aj-124';
+st.textContent=C+':is(.dw-section,.dw-alt,.ds-sec,.ds-sec-alt) figure img[src*=".svg"]{background:#11161d!important;padding:14px!important;box-sizing:border-box!important}'+
+C+'#radar-home .rdh-a:hover,'+C+'#radar-home .rdh-a:focus-visible{background:#ece6da!important}'+
+
+C+'#radar-home .rdh-tab:hover:not(.on):not([aria-selected="true"]):not(.ativo),'+C+'#radar-home .rdh-tab:focus-visible:not(.on):not([aria-selected="true"]):not(.ativo){background:#e9e4d8!important;color:#1a1d21!important}';
+(document.head||document.documentElement).appendChild(st)}catch(e){}})();
