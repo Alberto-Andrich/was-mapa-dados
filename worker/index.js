@@ -88,11 +88,21 @@ async function destinosHome(token, lg) {
   }).filter(x => x.s && x.n) };
 }
 
+// Crédito da primeira figura do corpo (para cards sem crédito em ge-creditos): do primeiro trecho que cita autor/licença até o fim
+function credito(html) {
+  const m = /<figcaption[^>]*>([\s\S]*?)<\/figcaption>/i.exec(html || '');
+  if (!m) return '';
+  const t = m[1].replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+  const p = t.split(/(?<=\.)\s+/);
+  const i = p.findIndex(x => /(Foto|Photo|Fotograf|Domínio público|Dominio público|Domaine public|Public domain|CC[ -]?BY|CC0|Wikimedia|Imagem|Image)/i.test(x));
+  return i < 0 ? '' : p.slice(i).join(' ').slice(0, 200);
+}
+
 async function exploradoresHome(token, lg) {
   const itens = await todosPublicados(COLECOES.exploradores, token, LOCALES[lg] || LOCALES.pt);
   return { v: 1, l: lg, gerado: new Date().toISOString(), itens: itens.map(it => {
     const f = it.fieldData || {}, fo = f['foto-principal'] || {};
-    return { s: f.slug, n: f.name, k: f['kicker-do-card'] || f.categorias || '', r: f.resumo || '', f: fo.url || '', alt: fo.alt || '' };
+    return { s: f.slug, n: f.name, k: f['kicker-do-card'] || f.categorias || '', r: f.resumo || '', f: fo.url || '', alt: fo.alt || '', cr: credito(f.corpo) };
   }).filter(x => x.s && x.n && x.f) };
 }
 
