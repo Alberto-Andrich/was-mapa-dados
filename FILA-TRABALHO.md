@@ -59,3 +59,5 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 - [x] (14/12 13h25, v71) Roy Rudnick e Michelle Weiss: um mapa só (2 voltas ao mundo + Latitude 70 + Expedição Patagônia), texto adaptado.
 - [ ] (14/12) Conferir outros perfis de aventureiros e expedições com mais de um mapa interativo.
 - [ ] (14/12) Perfis de exploradores (/explorers/) de quem tem livros publicados: seção 'Livros de <nome>' separada do 'Para ler' (como nos aventureiros).
+- [ ] (14/12) Gustavo Ziller: incluir na Biblioteca os 4 livros dele (Escalando Sonhos 2015, Aconcágua 2016, Kilimanjaro 2017, Escalando sonhos 2026) quando houver ficha e capa com direito de uso; perguntas ao Gustavo no LEIA de backup-webflow/gustavo-ziller-2026-12-14.
+- [ ] (14/12, pedido do Alberto 13h16) Aventureiros com Publicar desligado (Vicente Albanez, Sabrina Paschoal, Tiago Santa Ritta, Thiago Salles, Marlon Macarini, Bruno Vargas): páginas ainda abrem pelo endereço direto; aguardando decisão.
