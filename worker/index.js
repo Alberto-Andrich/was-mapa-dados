@@ -46,6 +46,24 @@ const ROTA_SERIE = '/v1/cms/serie-home-1.json';
 const ROTA_LIVROS = '/v1/cms/livros-home-1.json';
 // 14/12 09h30 (Alberto): complemento da pagina Biblioteca (livros alem do 100o de cada estante)
 const ROTA_BIB = '/v1/cms/livros-bib-1.json';
+// 14/12 10h20 (Alberto): levantamento livros x perfis (so leitura, para a fila; nao e usado pelo site)
+const ROTA_CRUZ = '/v1/cms/cruzamento-livros-1.json';
+const norm = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim();
+async function cruzamento(token) {
+  const [livros, expl] = await Promise.all([todosPublicados(COLECOES.livros, token, LOCALES.pt), todosPublicados(COLECOES.exploradores, token, LOCALES.pt)]);
+  const L = livros.map(it => ({ id: it.id, s: it.fieldData.slug, n: it.fieldData.name, nn: norm(it.fieldData.name), a: norm(it.fieldData['autor-es']) })).filter(b => b.nn.length >= 6);
+  const out = [];
+  for (const it of expl) {
+    const f = it.fieldData || {}, corpo = f.corpo || '', txt = ' ' + norm(corpo) + ' ';
+    const refs = new Set(Array.isArray(f['livros-para-ler']) ? f['livros-para-ler'] : f['livros-para-ler'] ? [f['livros-para-ler']] : []);
+    const nome = norm(f.name).split(' ').filter(w => w.length > 3);
+    const titulo = L.filter(b => !refs.has(b.id) && txt.includes(' ' + b.nn + ' ')).map(b => b.s);
+    const autor = L.filter(b => !refs.has(b.id) && !titulo.includes(b.s) && nome.length && nome.slice(-1)[0] && b.a.includes(nome.slice(-1)[0]) && (nome.length < 2 || b.a.includes(nome[0]))).map(b => b.s);
+    const em = [...new Set([...corpo.matchAll(/<(em|i|cite)\b[^>]*>([\s\S]*?)<\/\1>/gi)].map(m => m[2].replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').trim()).filter(t => t.length >= 10 && t.split(' ').length >= 2 && !L.some(b => norm(t) === b.nn)))].slice(0, 12);
+    if (titulo.length || autor.length || em.length) out.push({ s: f.slug, n: f.name, ja: refs.size, titulo, autor, em });
+  }
+  return { v: 1, gerado: new Date().toISOString(), livros: L.length, perfis: expl.length, itens: out };
+}
 const ESTANTES = { c42b7d7eccdca26bf7b78515294b40d2: 'Autores da casa', da2960730b78536beeea6994a04f43df: 'Polos e gelo', f0cf54daa593a122924fa1bde9d51f39: 'Oceanos e navegação', b8aa2b5a1c74195e8f365637c432619e: 'Montanhas', '15c8e8d3e6624434e2e811519e37e284': 'Aviação', '9f21f68aefa99a1f2322fd7c8468c6b6': 'Sertão e povos indígenas', '9061f0b28f49b7c76d8cc55fe1f12d42': 'Ciência e natureza', cbc2c6ded2213135bd532655de6e64ca: 'Desertos e grandes travessias' };
 const LOCALES = { pt: '64deae2f4b5dc28b318084c2', en: '6b084c5316d65d07bf2c66dc', es: '6b084c5316d65d07bf2c66dd', fr: '6b0db0cbbd280a2da6c9d11f' };
 // rótulo original da opção no CMS (o script da home traduz a partir dele)
@@ -149,6 +167,7 @@ export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
     const dest = url.pathname === ROTA_DEST, expl = url.pathname === ROTA_EXPL, serie = url.pathname === ROTA_SERIE, livros = url.pathname === ROTA_LIVROS, bib = url.pathname === ROTA_BIB;
+    if (url.pathname === ROTA_CRUZ) { if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503); try { return json(await cruzamento(env.WEBFLOW_TOKEN), 200, { 'cache-control': 'no-store' }); } catch (e) { return json({ erro: String(e.message || e) }, 503, { 'cache-control': 'no-store' }); } }
     if (url.pathname !== ROTA && !dest && !expl && !serie && !livros && !bib) return env.ASSETS.fetch(req);
     const sc = ['perrengues', 'descobertas'].includes(url.searchParams.get('c')) ? url.searchParams.get('c') : 'perrengues';
     if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503, { 'cache-control': 'no-store' });
