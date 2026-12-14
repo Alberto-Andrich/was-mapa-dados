@@ -1,0 +1,388 @@
+{
+"v": "1.0.0",
+"gerado": "2026-12-13",
+"nota": "Destaque do dia: um tema por dia (rodizio pela data de Brasilia). Listas por slug do CMS de exploradores; Herois = v1/herois/herois.json.",
+"temas": [
+{
+"id": "herois",
+"t": {
+"pt": "Heróis Invisíveis",
+"en": "Invisible Heroes",
+"es": "Héroes Invisibles",
+"fr": "Héros invisibles"
+},
+"d": {
+"pt": "Quem desenhou os mapas, inventou os instrumentos, pagou as viagens e mostrou o caminho.",
+"en": "The people who drew the maps, built the instruments, paid for the voyages and showed the way.",
+"es": "Quienes dibujaron los mapas, inventaron los instrumentos, pagaron los viajes y mostraron el camino.",
+"fr": "Ceux qui ont dessiné les cartes, inventé les instruments, financé les voyages et montré le chemin."
+},
+"s": [
+"eratosthenes",
+"ptolemy",
+"pei-xiu",
+"al-idrisi",
+"piri-reis",
+"martin-waldseemuller",
+"gerardus-mercator",
+"abraham-ortelius",
+"ino-tadataka",
+"abraham-zacuto",
+"pedro-nunes",
+"john-harrison",
+"bartolomeu-de-gusmao",
+"colin-archer",
+"prince-henry-the-navigator",
+"francis-beaufort",
+"jane-franklin",
+"matteo-ricci",
+"samuel-fritz",
+"jeanne-baret",
+"aime-bonpland",
+"maria-sibylla-merian",
+"tupaia",
+"sacagawea",
+"malinche",
+"bungaree",
+"susi-and-chuma",
+"matthew-henson",
+"nain-singh-and-kintup",
+"ahmad-ibn-majid"
+]
+},
+{
+"id": "polos",
+"t": {
+"pt": "Exploradores dos polos",
+"en": "Polar explorers",
+"es": "Exploradores de los polos",
+"fr": "Explorateurs des pôles"
+},
+"d": {
+"pt": "Do Ártico à Antártica: quem enfrentou o gelo para chegar aos extremos do planeta.",
+"en": "From the Arctic to Antarctica: those who faced the ice to reach the ends of the Earth.",
+"es": "Del Ártico a la Antártida: quienes enfrentaron el hielo para llegar a los extremos del planeta.",
+"fr": "De l’Arctique à l’Antarctique : ceux qui ont affronté la glace pour atteindre les extrémités de la Terre."
+},
+"s": [
+"nathaniel-palmer",
+"edward-bransfield",
+"mikhail-lazarev",
+"hjalmar-johansen",
+"lincoln-ellsworth",
+"james-weddell",
+"frederick-cook",
+"edward-wilson",
+"otto-nordenskjold",
+"john-rae",
+"vivian-fuchs",
+"frank-hurley",
+"frank-worsley",
+"frank-wild",
+"james-clark-ross",
+"carsten-borchgrevink",
+"adrien-de-gerlache",
+"fabian-von-bellingshausen",
+"charles-francis-hall",
+"henry-hudson",
+"martin-frobisher",
+"julius-payer",
+"alfred-wegener",
+"peter-freuchen",
+"ejnar-mikkelsen",
+"ludvig-mylius-erichsen",
+"john-franklin",
+"willem-barentsz",
+"robert-peary",
+"richard-byrd",
+"ernest-shackleton",
+"douglas-mawson",
+"robert-falcon-scott",
+"knud-rasmussen",
+"borge-ousland",
+"matthew-henson",
+"umberto-nobile",
+"fridtjof-nansen",
+"roald-amundsen"
+]
+},
+{
+"id": "oceanos",
+"t": {
+"pt": "Oceanos e navegação",
+"en": "Oceans and navigation",
+"es": "Océanos y navegación",
+"fr": "Océans et navigation"
+},
+"d": {
+"pt": "Navegadores, velejadores e mergulhadores que abriram os mares e o fundo do oceano.",
+"en": "Navigators, sailors and divers who opened up the seas and the ocean floor.",
+"es": "Navegantes, veleristas y buceadores que abrieron los mares y el fondo del océano.",
+"fr": "Navigateurs, marins et plongeurs qui ont ouvert les mers et les fonds océaniques."
+},
+"s": [
+"igor-bely",
+"beto-pandiani",
+"jacques-piccard",
+"william-bligh",
+"joshua-slocum",
+"don-walsh",
+"luis-vaz-de-torres",
+"semyon-dezhnev",
+"vitus-bering",
+"william-beebe",
+"gil-gonzalez-davila",
+"george-vancouver",
+"aleixo-belov",
+"oleg-and-sophie-belly",
+"jules-dumont-durville",
+"robert-fitzroy",
+"christopher-columbus",
+"vasco-nunez-de-balboa",
+"juan-rodriguez-cabrillo",
+"thor-heyerdahl",
+"abel-tasman",
+"francis-drake",
+"ferdinand-magellan",
+"auguste-piccard",
+"amyr-klink",
+"amerigo-vespucci",
+"gaspar-corte-real",
+"sylvia-earle",
+"pedro-alvares-cabral",
+"john-cabot",
+"juan-sebastian-elcano",
+"fernao-mendes-pinto",
+"pero-da-covilha",
+"bartolomeu-dias",
+"vasco-da-gama",
+"jacques-cartier",
+"jacques-cousteau",
+"leif-erikson"
+]
+},
+{
+"id": "desertos",
+"t": {
+"pt": "Desertos e grandes travessias",
+"en": "Deserts and great crossings",
+"es": "Desiertos y grandes travesías",
+"fr": "Déserts et grandes traversées"
+},
+"d": {
+"pt": "Caravanas, peregrinos e viajantes que cruzaram desertos, estepes e continentes.",
+"en": "Caravans, pilgrims and travellers who crossed deserts, steppes and continents.",
+"es": "Caravanas, peregrinos y viajeros que cruzaron desiertos, estepas y continentes.",
+"fr": "Caravanes, pèlerins et voyageurs qui ont traversé déserts, steppes et continents."
+},
+"s": [
+"aurel-stein",
+"paul-pelliot",
+"xuanzang",
+"alexandra-david-neel",
+"francisco-pizarro",
+"daniel-boone",
+"florence-dixie",
+"nasib-al-bakri",
+"faisal-i",
+"auda-abu-tayi",
+"t-e-lawrence",
+"ella-maillart",
+"marco-polo",
+"wilfred-thesiger",
+"isabelle-eberhardt",
+"ibn-battuta",
+"gertrude-bell",
+"zheng-he"
+]
+},
+{
+"id": "ciencia",
+"t": {
+"pt": "Cientistas e naturalistas",
+"en": "Scientists and naturalists",
+"es": "Científicos y naturalistas",
+"fr": "Scientifiques et naturalistes"
+},
+"d": {
+"pt": "Naturalistas e cientistas que viajaram para estudar a vida e a Terra.",
+"en": "Naturalists and scientists who travelled to study life and the Earth.",
+"es": "Naturalistas y científicos que viajaron para estudiar la vida y la Tierra.",
+"fr": "Naturalistes et scientifiques qui ont voyagé pour étudier le vivant et la Terre."
+},
+"s": [
+"aime-bonpland",
+"daniel-janzen",
+"henri-pittier",
+"william-more-gabb",
+"alexander-von-frantzius",
+"joseph-banks",
+"francisco-moreno",
+"ferdinand-hayden",
+"henry-walter-bates",
+"alexander-von-humboldt",
+"jane-goodall",
+"alfred-russel-wallace",
+"mary-kingsley",
+"carl-von-martius",
+"augusto-ruschi",
+"james-cook",
+"charles-darwin",
+"robert-schomburgk",
+"richard-spruce"
+]
+},
+{
+"id": "montanhas",
+"t": {
+"pt": "Montanhas",
+"en": "Mountains",
+"es": "Montañas",
+"fr": "Montagnes"
+},
+"d": {
+"pt": "Alpinistas e exploradores que subiram as grandes montanhas do mundo.",
+"en": "Climbers and explorers who scaled the world’s great mountains.",
+"es": "Alpinistas y exploradores que subieron las grandes montañas del mundo.",
+"fr": "Alpinistes et explorateurs qui ont gravi les grandes montagnes du monde."
+},
+"s": [
+"alberto-de-agostini",
+"johannes-rebmann",
+"chris-bonington",
+"eric-shipton",
+"matthias-zurbriggen",
+"harper-and-stuck",
+"hans-meyer",
+"john-muir",
+"junko-tabei",
+"wanda-rutkiewicz",
+"reinhold-messner",
+"walter-bonatti",
+"hillary-and-tenzing"
+]
+},
+{
+"id": "aviacao",
+"t": {
+"pt": "Pioneiros da aviação",
+"en": "Aviation pioneers",
+"es": "Pioneros de la aviación",
+"fr": "Pionniers de l’aviation"
+},
+"d": {
+"pt": "Quem levou o voo dos primeiros testes às travessias de oceanos e continentes.",
+"en": "Those who took flight from the first trials to crossings of oceans and continents.",
+"es": "Quienes llevaron el vuelo de las primeras pruebas a travesías de océanos y continentes.",
+"fr": "Ceux qui ont mené le vol des premiers essais à la traversée des océans et des continents."
+},
+"s": [
+"gago-coutinho",
+"sacadura-cabral",
+"steve-fossett",
+"didier-daurat",
+"alberto-santos-dumont",
+"henri-guillaumet",
+"charles-lindbergh",
+"jean-mermoz",
+"antoine-de-saint-exupery",
+"amelia-earhart"
+]
+},
+{
+"id": "sertao",
+"t": {
+"pt": "Sertão e povos indígenas",
+"en": "Brazil’s interior and Indigenous peoples",
+"es": "Interior de Brasil y pueblos indígenas",
+"fr": "Sertão et peuples autochtones"
+},
+"d": {
+"pt": "Expedições pelo interior do Brasil e das Américas, e o encontro com seus povos.",
+"en": "Expeditions into the interior of Brazil and the Americas, and the encounter with their peoples.",
+"es": "Expediciones por el interior de Brasil y de las Américas, y el encuentro con sus pueblos.",
+"fr": "Expéditions à l’intérieur du Brésil et des Amériques, et la rencontre avec leurs peuples."
+},
+"s": [
+"theodore-roosevelt",
+"fernao-dias-pais",
+"candido-rondon",
+"henri-coudreau",
+"sydney-possuelo",
+"villas-boas-brothers",
+"francisco-de-orellana",
+"pedro-teixeira",
+"hernando-de-soto",
+"percy-fawcett"
+]
+},
+{
+"id": "rios",
+"t": {
+"pt": "Rios e grandes descidas",
+"en": "Rivers and great descents",
+"es": "Ríos y grandes descensos",
+"fr": "Fleuves et grandes descentes"
+},
+"d": {
+"pt": "Quem seguiu os grandes rios até a nascente ou até o mar.",
+"en": "Those who followed great rivers to their source or to the sea.",
+"es": "Quienes siguieron los grandes ríos hasta su nacimiento o hasta el mar.",
+"fr": "Ceux qui ont suivi les grands fleuves jusqu’à leur source ou jusqu’à la mer."
+},
+"s": [
+"mungo-park",
+"james-bruce",
+"lewis-and-clark",
+"john-hanning-speke",
+"richard-burton",
+"henry-morton-stanley",
+"david-livingstone"
+]
+},
+{
+"id": "cavernas",
+"t": {
+"pt": "Cavernas e mundo subterrâneo",
+"en": "Caves and the underground world",
+"es": "Cuevas y mundo subterráneo",
+"fr": "Grottes et monde souterrain"
+},
+"d": {
+"pt": "Pioneiros da espeleologia, do subsolo e da vida no escuro.",
+"en": "Pioneers of caving, of the underground and of life in the dark.",
+"es": "Pioneros de la espeleología, del subsuelo y de la vida en la oscuridad.",
+"fr": "Pionniers de la spéléologie, du sous-sol et de la vie dans l’obscurité."
+},
+"s": [
+"peter-wilhelm-lund",
+"stephen-bishop",
+"norbert-casteret",
+"edouard-alfred-martel",
+"michel-siffre"
+]
+},
+{
+"id": "espaco",
+"t": {
+"pt": "Espaço e estratosfera",
+"en": "Space and stratosphere",
+"es": "Espacio y estratosfera",
+"fr": "Espace et stratosphère"
+},
+"d": {
+"pt": "Quem levou a exploração para além da atmosfera.",
+"en": "Those who took exploration beyond the atmosphere.",
+"es": "Quienes llevaron la exploración más allá de la atmósfera.",
+"fr": "Ceux qui ont porté l’exploration au-delà de l’atmosphère."
+},
+"s": [
+"buzz-aldrin",
+"yuri-gagarin",
+"neil-armstrong",
+"marcos-pontes",
+"valentina-tereshkova"
+]
+}
+]
+}
