@@ -27,3 +27,6 @@ Home, Destinos de aventura: botão "Sortear outros cinco" com o ícone de sortei
 
 ## ajustes-1.0.7 (14/12, 09h15)
 Roald Amundsen: retrato com tarja clara no alto, ampliado 5% a partir de baixo (o pai da imagem corta o excesso). Loader wasrolagemmelhorar 1.0.12. Desfazer: voltar o loader para 1.0.11.
+
+## ajustes-1.0.8 (14/12, 09h30)
+Amundsen corrigido de novo (pedido do Alberto): sem ampliar; card com a foto no campo inteiro alinhada por baixo (some só o filete); no perfil, recorte de ~2% no alto. A 1.0.7 (ampliação 5% + overflow no link) encolhia a foto no card e cortava os créditos. Loader 1.0.13. Desfazer: loader 1.0.11 (sem nenhuma regra para Amundsen).
