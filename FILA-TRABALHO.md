@@ -25,3 +25,4 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 2. Depois: avaliar o mesmo para as páginas de coleção (listas do Webflow limitadas a 100 itens por lista).
 3. (Alberto, 20h50) Levar a solução do Cloudflare para o SITE TODO: mapear todas as listas de coleções CMS (home, páginas de coleção e outras páginas) que dependem do limite de 100 itens do Webflow (sorteios, listagens, contagens) e passar cada uma a ler a coleção inteira pelo Worker. Primeiro a análise (lista de onde acontece), depois uma de cada vez.
 4. (Alberto, 20h49) Selos de idioma dos livros: borda de baixo e contraste também no tema escuro (feito em ajustes-1.0.1; conferir em vários livros e idiomas).
+5. (Alberto, 21h30) Depois da fila: caprichar no perfil de aventureiro da WAS de Vicente Albanês (mergulhador, instrutor, pioneiro do mergulho adaptado no Brasil; reportagens no Fantástico e talvez Jornal Nacional). Pesquisar em fontes fidedignas antes de escrever.
