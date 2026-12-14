@@ -38,3 +38,5 @@ Linhas do tempo: no tema claro, miolo das bolinhas branco (.dw-tl-dot e .ds-tl-i
 Mini mapa: título do mapa não passa por baixo do card; legenda e contador do card numa linha própria acima das setas. Loader 1.0.15. Desfazer: loader 1.0.14.
 
 - 1.0.10 (complemento 14/12 10:10): no computador (≥992 px) o painel de cards do mini mapa fica mais largo: `--wf:clamp(260px,30%,340px)` (antes 200–254 px). Chip de título com `inset` ancorado à esquerda do painel. Desfazer: loader de volta a 1.0.14.
+
+- 1.0.11 (14/12 10h55): = 1.0.10 + perfis /explorers/: sorteia 4 livros entre todos os ligados (livros-para-ler) a cada carregamento; com 4 ou menos, só embaralha. Carregado pelo loader wasrolagemmelhorar 1.0.16. Desfazer: loader 1.0.15.
