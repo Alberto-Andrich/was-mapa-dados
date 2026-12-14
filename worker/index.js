@@ -88,9 +88,9 @@ async function livrosPerfil(token, lg, slug) {
   const PAL = new Set(norm(txt + ' ' + (f.corpo || '').slice(0, 60000)).split(' ').filter(w => w.length >= 6));
   const ptTx = new Map(ptBib.itens.map(b => [b.s, norm(b.n + ' ' + b.pq + ' ' + b.a)]));
   const nota = sl => [...new Set((ptTx.get(sl) || '').split(' ').filter(w => w.length >= 6))].filter(w => PAL.has(w)).length;
-  let rel = bib.itens.filter(b => !meus.has(b.s) && b.f && (ligados.has(b.s) || temas.has(ePt.get(b.s)))).map(b => Object.assign({ lg: ligados.has(b.s) ? 1 : 0, sc: nota(b.s) }, b));
+  let rel = bib.itens.filter(b => !meus.has(b.s) && b.f && ePt.get(b.s) !== 'Autores da casa').map(b => Object.assign({ lg: ligados.has(b.s) ? 1 : 0, sc: nota(b.s) + (temas.has(ePt.get(b.s)) ? 2 : 0) }, b));
   rel.sort((x, y) => (y.lg - x.lg) || (y.sc - x.sc));
-  rel = rel.filter((b, i) => b.lg || b.sc >= 2 || i < 4).slice(0, 16);
+  rel = rel.filter((b, i) => b.lg || (b.sc >= 4 && i < 16));
   return { v: 1, s: slug, n: f.name, temas: [...temas], autor, rel };
 }
 const ESTANTES = { c42b7d7eccdca26bf7b78515294b40d2: 'Autores da casa', da2960730b78536beeea6994a04f43df: 'Polos e gelo', f0cf54daa593a122924fa1bde9d51f39: 'Oceanos e navegação', b8aa2b5a1c74195e8f365637c432619e: 'Montanhas', '15c8e8d3e6624434e2e811519e37e284': 'Aviação', '9f21f68aefa99a1f2322fd7c8468c6b6': 'Sertão e povos indígenas', '9061f0b28f49b7c76d8cc55fe1f12d42': 'Ciência e natureza', cbc2c6ded2213135bd532655de6e64ca: 'Desertos e grandes travessias' };
@@ -196,7 +196,7 @@ export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
     const dest = url.pathname === ROTA_DEST, expl = url.pathname === ROTA_EXPL, serie = url.pathname === ROTA_SERIE, livros = url.pathname === ROTA_LIVROS, bib = url.pathname === ROTA_BIB;
-    if (url.pathname === ROTA_LPERF) { if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503); const sl = (url.searchParams.get('s') || '').replace(/[^a-z0-9-]/g, '').slice(0, 80), lgp = LOCALES[url.searchParams.get('l')] ? url.searchParams.get('l') : 'pt'; const ch = new Request(url.origin + ROTA_LPERF + '?s=' + sl + '&l=' + lgp + '&c=3'); const g = await caches.default.match(ch); if (g) return g; try { const r = json(await livrosPerfil(env.WEBFLOW_TOKEN, lgp, sl), 200, { 'cache-control': 'public, max-age=' + CACHE_S }); ctx.waitUntil(caches.default.put(ch, r.clone())); return r; } catch (e) { return json({ erro: 'api indisponível' }, 503, { 'cache-control': 'no-store' }); } }
+    if (url.pathname === ROTA_LPERF) { if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503); const sl = (url.searchParams.get('s') || '').replace(/[^a-z0-9-]/g, '').slice(0, 80), lgp = LOCALES[url.searchParams.get('l')] ? url.searchParams.get('l') : 'pt'; const ch = new Request(url.origin + ROTA_LPERF + '?s=' + sl + '&l=' + lgp + '&c=4'); const g = await caches.default.match(ch); if (g) return g; try { const r = json(await livrosPerfil(env.WEBFLOW_TOKEN, lgp, sl), 200, { 'cache-control': 'public, max-age=' + CACHE_S }); ctx.waitUntil(caches.default.put(ch, r.clone())); return r; } catch (e) { return json({ erro: 'api indisponível' }, 503, { 'cache-control': 'no-store' }); } }
     if (url.pathname === ROTA_CRUZ) { if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503); try { return json(await cruzamento(env.WEBFLOW_TOKEN), 200, { 'cache-control': 'no-store' }); } catch (e) { return json({ erro: String(e.message || e) }, 503, { 'cache-control': 'no-store' }); } }
     if (url.pathname !== ROTA && !dest && !expl && !serie && !livros && !bib) return env.ASSETS.fetch(req);
     const sc = ['perrengues', 'descobertas'].includes(url.searchParams.get('c')) ? url.searchParams.get('c') : 'perrengues';
