@@ -12,3 +12,6 @@ Selos de idioma no tema escuro: contorno completo (a borda de baixo sumia desde 
 
 ## ajustes-1.0.2 (13/12, 22h25)
 Foto do Mungo Park nos cards (ex.: seção Rios e grandes descidas) com object-position 50% 8%, para mostrar o rosto. Loader wasrolagemmelhorar 1.0.7. Desfazer: aplicar de novo o 1.0.6.
+
+## ajustes-1.0.3 (13/12, 23h00)
+Enquadramento (object-position) dos retratos nos cards: Mercator 50% 20%, Gusmão 10%, Matteo Ricci 8%, Jeanne Baret 0%, Bonpland 15%, Maria Sibylla Merian 5%, Bungaree 0%. Loader wasrolagemmelhorar 1.0.8. Desfazer: aplicar de novo o 1.0.7.
