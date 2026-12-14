@@ -1,0 +1,29 @@
+# Copias leves (WebP 480/960/1600) das fotos grandes das Galerias de Fotos (colecao Fotos), para a foto ampliada abrir pela Cloudflare (14/12, galeria Salar de Uyuni quebrada).
+# Roda quando a lista muda; so cria as que faltam.
+name: Fotos leves galerias
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ferramentas/fotos-leves/galerias-lista.txt'
+      - '.github/workflows/fotos-galerias.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: fotos-leves
+jobs:
+  fotos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - run: python3 -u ferramentas/fotos-leves/webflow.py ferramentas/fotos-leves/galerias-lista.txt v1/leves || true
+      - name: Publicar se mudou
+        run: |
+          git config user.name "WAS fotos leves"
+          git config user.email "fotos-leves@users.noreply.github.com"
+          git add v1/leves
+          git diff --cached --quiet && exit 0
+          git commit -m "fotos leves: galerias de fotos"
+          for i in 1 2 3; do git pull --rebase origin main && git push && break; sleep 5; done
