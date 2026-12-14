@@ -35,6 +35,7 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 5. Neste dia: lotes de março a dezembro (todos os dias com 3 fatos ou mais; hoje 105 de 366 dias).
 6. Neste dia: trocar as fotos pequenas restantes (Tham Luang, Weddell) quando houver melhor.
 7. Retratos ilustrados: quando o Alberto mandar as ilustrações (9 nomes em RETRATOS-PARA-ILUSTRAR.md), trocar nos fatos e perfis; Cherry-Garrard já aprovado.
+8. (Alberto, 14/12 00h55) Grandes exploradores NOVOS, grupo Polos: Olav Bjaaland, Helmer Hanssen, Sverre Hassel e Oscar Wisting, os quatro companheiros de Roald Amundsen na chegada ao Polo Sul (14/12/1911). Conferido pela API em 14/12: nenhum dos quatro tem perfil. Mesmo padrão dos perfis (4 línguas, foto livre ~1000 px, fontes fidedignas), ligar a Amundsen e ao Neste dia 14/12.
 
 ## Correções pedidas (Alberto, 13/12 21h57), fazer assim que possível
 - Igor Bely (slug igor-bely): o perfil de explorador está sem a foto dele no card/perfil (a foto principal hoje é paisagem). Usar uma foto dele: há fotos dele na reportagem Rota Polar e no próprio corpo do perfil. Conferir licença/crédito.
