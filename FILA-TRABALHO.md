@@ -35,3 +35,7 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 5. Neste dia: lotes de março a dezembro (todos os dias com 3 fatos ou mais; hoje 105 de 366 dias).
 6. Neste dia: trocar as fotos pequenas restantes (Tham Luang, Weddell) quando houver melhor.
 7. Retratos ilustrados: quando o Alberto mandar as ilustrações (9 nomes em RETRATOS-PARA-ILUSTRAR.md), trocar nos fatos e perfis; Cherry-Garrard já aprovado.
+
+## Correções pedidas (Alberto, 13/12 21h57), fazer assim que possível
+- Igor Bely (slug igor-bely): o perfil de explorador está sem a foto dele no card/perfil (a foto principal hoje é paisagem). Usar uma foto dele: há fotos dele na reportagem Rota Polar e no próprio corpo do perfil. Conferir licença/crédito.
+- Mungo Park, no card da seção "Rios e grandes descidas": a foto está deslocada para baixo; subir o enquadramento (object-position) para mostrar o rosto.
