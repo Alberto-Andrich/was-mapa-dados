@@ -1,0 +1,550 @@
+[
+ {
+  "id": "64deae264b5dc28b318046d0",
+  "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+  "lastPublished": "2026-12-05T02:37:35.733Z",
+  "lastUpdated": "2026-12-05T02:31:05.948Z",
+  "createdOn": "2026-11-30T17:22:21.475Z",
+  "isArchived": false,
+  "isDraft": false,
+  "fieldData": {
+   "publicar": true,
+   "definicao-de-aventura": "L’aventure, c’est vivre l’extraordinaire.",
+   "tem-definicao-de-aventura": false,
+   "foto": {
+    "fileId": "64deae264b5dc28b318044e8",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5c9e2e79c7170afdb7facb74_Gustavo%20Ziller.jpg",
+    "alt": null
+   },
+   "texto-de-apresentacao-rtf": "<p>Gustavo est un apprenti alpiniste et un entrepreneur Endeavor, auteur des livres « Escalando Sonhos », « Aconcágua » et « Kilimanjaro », créateur de la série 7CUMES du Canal Off.</p><p>Diplômé en publicité de la PUC-MG, il s’est spécialisé en production numérique pour la radio et la télévision au Brighton College of Technology, en Angleterre.</p><p>Au cours de sa carrière, il a été reconnu comme entrepreneur Endeavor et associé fondateur d’Aorta, l’un des plus grands développeurs de solutions pour smartphones et tablettes d’Amérique latine, racheté en 2011 par e.Bricks Capital.</p><p>Dans un passé pas si lointain, il a cofondé Imago Filmes (société de production vidéo) et la défunte Savassi FM (principale radio éducative de Belo Horizonte). Il a participé activement au lancement d’Oi FM, projet radio de l’opérateur Oi, et de la branche Mobile Content de Trip Editora, Trip Mob.</p><p>Côté écriture, il écrit sur la musique et la technologie pour le collectif d’idées Update or Die, et sur la vie créative pour la Revista Trip. Il a été chroniqueur du cahier Tec de la Folha de S. Paulo et a été élu par la revue ProXXIma l’un des 50 professionnels les plus innovants du numérique brésilien.</p><p>Auteur d’« Escalando Sonhos », aujourd’hui épuisé, sur sa marche jusqu’au camp de base de l’Annapurna, au Népal, Ziller se consacre aujourd’hui au projet 7CUMES, série télévisée diffusée sur le Canal Off, dans laquelle il gravit la plus haute montagne de chaque continent, ainsi qu’à un projet d’éducation créative dans des lycées et des établissements d’enseignement libre.</p><p>Son premier contact avec le monde extraordinaire de l’aventure a eu lieu pendant son service militaire, comme lieutenant de la compagnie d’appui du 11e bataillon d’infanterie de montagne, à São João del-Rei, dans le Minas Gerais.</p>",
+   "texto-de-apresentacao": "Gustavo est un apprenti alpiniste et un entrepreneur Endeavor, auteur des livres « Escalando Sonhos », « Aconcágua » et « Kilimanjaro », créateur de la série 7CUMES du Canal Off. Diplômé en publicité de la PUC-MG, il s’est spécialisé en production numérique pour la radio et la télévision au Brighton College of Technology, en Angleterre. Au cours de sa carrière, il a été reconnu comme entrepreneur Endeavor et associé fondateur d’Aorta, l’un des plus grands développeurs de solutions pour smartphones et tablettes d’Amérique latine, racheté en 2011 par e.Bricks Capital. Il a cofondé Imago Filmes et la défunte Savassi FM, et participé au lancement d’Oi FM et de Trip Mob. Il écrit pour Update or Die et la Revista Trip, a été chroniqueur de la Folha de S. Paulo et a été élu par la revue ProXXIma l’un des 50 professionnels les plus innovants du numérique brésilien. Auteur d’« Escalando Sonhos », sur sa marche jusqu’au camp de base de l’Annapurna, au Népal, il se consacre aujourd’hui au projet 7CUMES, dans lequel il gravit la plus haute montagne de chaque continent, et à un projet d’éducation créative. Son premier contact avec l’aventure a eu lieu dans l’armée, comme lieutenant du 11e bataillon d’infanterie de montagne, à São João del-Rei, dans le Minas Gerais.",
+   "projeto-1": "<p>Projet 7CUMES : créé et interprété par Ziller, le programme du Canal Off raconte l’histoire d’une personne ordinaire, comme vous et moi, avec des enfants, des rêves, un travail et des factures à payer. Et aussi un tas d’autres histoires à raconter. Pour accumuler toujours plus d’histoires qui valent la peine d’être racontées, cette personne se jette dans l’inconnu pour devenir alpiniste et s’est fixé un objectif, disons, audacieux : gravir la plus haute montagne de chacun des sept continents dès la première tentative.</p><p>Globosat Play : <a href=\"https://globosatplay.globo.com/canal-off/7-cumes/\" target=\"_blank\" data-rt-link-type=\"external\">https://globosatplay.globo.com/canal-off/7-cumes</a><br></p>",
+   "projeto-2": "<p>Trip Profile : série d’articles publiés dans la Revista Trip racontant les histoires de personnes ordinaires qui font des choses extraordinaires, une phrase de Ziller qui a servi de point de départ au projet 7CUMES.</p><p>Revista Trip : <a href=\"http://revistatrip.uol.com.br/autores/gustavo-ziller\" target=\"_blank\" data-rt-link-type=\"external\">http://revistatrip.uol.com.br/autores/gustavo-ziller</a><br></p>",
+   "projeto-3": "<p>Ambassadeur au Brésil du <a href=\"http://www.kilimanjaroorphanagecentre.org/\" target=\"_blank\" data-rt-link-type=\"external\">Kilimanjaro Orphanage Centre</a>, chargé de collecter des dons pour financer les activités de l’orphelinat, situé au pied du Kilimandjaro, en Tanzanie, en Afrique.</p>",
+   "foto-1": {
+    "fileId": "64deae264b5dc28b31804a43",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce6f4586e7a9b5f08b09352_Aconcagua4_GZiller_Foto_Gabriel_Tarso%20-%20CROPPED.jpg",
+    "alt": null
+   },
+   "foto-1-carregada": false,
+   "legenda-foto-1": "Photo © Gabriel Tarso.",
+   "foto-2": {
+    "fileId": "64deae264b5dc28b31804a4a",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce70973a40e7f6cdec3c09e_Elbrus_Foto7_Grabriel_Tarso.jpg",
+    "alt": null
+   },
+   "foto-2-carregada": false,
+   "legenda-foto-2": "Photo © Gabriel Tarso.",
+   "foto-3": {
+    "fileId": "64deae264b5dc28b31804a49",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce709a5d63b6d905dce57b2_Aconcagua2_GZiller_Foto_Gabriel_Tarso%20-%20CROPPED.jpg",
+    "alt": null
+   },
+   "foto-3-carregada": false,
+   "legenda-foto-3": "Photo © Gabriel Tarso.",
+   "foto-4": {
+    "fileId": "64deae264b5dc28b31804a36",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce70a7f9da5e383e0d7a1a6_Kilimanjaro5_Foto_Grabriel_Tarso%20-%20CROPPED.jpg",
+    "alt": null
+   },
+   "foto-4-carregada": false,
+   "legenda-foto-4": "Photo © Gabriel Tarso.",
+   "foto-5": {
+    "fileId": "64deae264b5dc28b31804a5a",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce70d6a987ecc1154c0abb4_Kilimanjaro7_Foto_Grabriel_Tarso%20-%20CROPPED.jpg",
+    "alt": null
+   },
+   "foto-5-carregada": false,
+   "legenda-foto-5": "Photo © Gabriel Tarso.",
+   "foto-6": null,
+   "foto-6-carregada": false,
+   "foto-7": null,
+   "foto-7-carregada": false,
+   "foto-8": null,
+   "foto-8-carregada": false,
+   "foto-9": null,
+   "foto-9-carregada": false,
+   "foto-10": {
+    "fileId": "64deae264b5dc28b31804a54",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce709391f0a1cc3932b3bc4_Elbrus_Foto_Grabriel_Tarso.jpg",
+    "alt": null
+   },
+   "foto-10-carregada": false,
+   "legenda-foto-10": "Photo © Gabriel Tarso.",
+   "fotos": [
+    {
+     "fileId": "64deae264b5dc28b31804c65",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29eb89e06f4c55f69b2846_Aconcagua5_GZiller_Foto_Gabriel_Tarso.jpg",
+     "alt": null
+    },
+    {
+     "fileId": "64deae264b5dc28b31804c6d",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29ebc44a8706154427577f_Elbrus_Foto4_Grabriel_Tarso.jpg",
+     "alt": null
+    },
+    {
+     "fileId": "64deae264b5dc28b31804cb9",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29ec08b9b05d60743cd121_TreinoDedodeDeus_7CUMES_1.jpeg",
+     "alt": null
+    },
+    {
+     "fileId": "64deae264b5dc28b31804cb2",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29ec3a9ea87f453b07dd91_Endeavor%20Brasil_Foto%20Divulgac%CC%A7a%CC%83o%2004.JPG",
+     "alt": null
+    },
+    {
+     "fileId": "64deae264b5dc28b31804c69",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29ec51b9b05d6fea3cd167_G0010202.JPG",
+     "alt": null
+    }
+   ],
+   "galerias-de-fotos": null,
+   "link-de-video-1": null,
+   "link-de-video-2": null,
+   "link-de-video-3": null,
+   "link-de-video-4": null,
+   "link-de-video-5": null,
+   "link-de-video-6": null,
+   "e-mail": null,
+   "site-da-web": "http://canaloff.globo.com/programas/7cumes/index.html",
+   "facebook": "http://facebook.com/GustavoZiller",
+   "instagram": "https://www.instagram.com/gziller/",
+   "twitter": "https://twitter.com/gziller",
+   "linkedin": null,
+   "youtube": "https://www.youtube.com/channel/UC3b6XENg65dblcW4WArkKjQ",
+   "vimeo": null,
+   "elementos": [
+    "64deae254b5dc28b3180446a"
+   ],
+   "especialidades": [
+    "64deae254b5dc28b31804321",
+    "64deae264b5dc28b31804660",
+    "64deae254b5dc28b31804212"
+   ],
+   "ref-pagina-de-autor-deste-aventureiro": null,
+   "ref-livros-deste-aventureiro": null,
+   "corpo": "<div data-rt-embed-type='true'><p class='av2-sub' data-subtitulo='1'>L’entrepreneur devenu alpiniste qui a porté les Sept Sommets à la télévision</p><style>.gz-retrato img{aspect-ratio:1/1;object-fit:cover;object-position:50% 40%;max-width:330px;width:100%}#av2 .w-richtext #mundo .dw-fig-map{max-width:1360px;width:100%}</style><div class='dw-section' id='inicio'><div class='dw-wrap'><div class='dw-kicker'>Aventuriers WAS · Montagnes</div><p class='dw-lead'>Gustavo Ziller était un chef d’entreprise de la tech à Belo Horizonte quand un épuisement l’a arrêté en plein embouteillage à São Paulo. Il est allé chercher une autre vie dans les montagnes : il a créé la série 7 Cumes, du Canal Off, pour tenter de gravir la plus haute montagne de chaque continent et, en 2021, il est devenu le premier habitant du Minas Gerais au sommet de l’Everest.</p><div class='dw-grid2'><figure class='dw-fig gz-retrato'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5c9e2e79c7170afdb7facb74_Gustavo%20Ziller.jpg' loading='lazy' alt='Gustavo Ziller, casque orange, lunettes et barbe grisonnante, sourit à côté d’une plaque de métal au sommet d’une montagne' class='dw-img'><figcaption class='dw-cap'>Gustavo Ziller sur un sommet. Photo : archives WAS.</figcaption></figure><div class='dw-facts'><div class='dw-fact-l'>Nom</div><div class='dw-fact-v'>Gustavo Ziller</div><div class='dw-fact-l'>Origine</div><div class='dw-fact-v'>Belo Horizonte (Minas Gerais)</div><div class='dw-fact-l'>Métier</div><div class='dw-fact-v'>Alpiniste, entrepreneur, écrivain et présentateur</div><div class='dw-fact-l'>À la télévision</div><div class='dw-fact-v'>Série 7 Cumes (Canal Off, depuis 2015)</div><div class='dw-fact-l'>Everest</div><div class='dw-fact-v'>Sommet en mai 2021, premier habitant du Minas Gerais</div><div class='dw-fact-l'>Livres</div><div class='dw-fact-v'>Escalando Sonhos, Aconcágua, Kilimanjaro</div></div></div><div class='dw-nav'><a href='#quem-e' class='dw-nav-a'>Qui est-il</a><a href='#sete-cumes' class='dw-nav-a'>Le projet 7 Cumes</a><a href='#aconcagua' class='dw-nav-a'>Aconcagua</a><a href='#kilimanjaro' class='dw-nav-a'>Kilimandjaro</a><a href='#elbrus' class='dw-nav-a'>Elbrouz</a><a href='#denali-vinson' class='dw-nav-a'>Denali et Vinson</a><a href='#everest' class='dw-nav-a'>Everest</a><a href='#hoje' class='dw-nav-a'>Aujourd’hui</a><a href='#mundo' class='dw-nav-a'>Carte</a><a href='#linha-do-tempo' class='dw-nav-a'>Chronologie</a></div></div></div><div class='dw-alt' id='quem-e'><div class='dw-wrap'><h2 class='dw-h2'>Du bureau à la montagne</h2><p class='dw-p'>Gustavo Ziller est né à Belo Horizonte. Diplômé en publicité de la PUC Minas, il a suivi une formation en production numérique pour la radio et la télévision au Brighton College of Technology, en Angleterre. Son premier contact avec la montagne a eu lieu dans l’armée, comme lieutenant du 11e bataillon d’infanterie de montagne, à São João del-Rei.</p><p class='dw-p'>Il a contribué à créer Savassi FM et Oi FM, a eu une société de production vidéo et, en 2002, a fondé avec un ami Aorta, une entreprise de solutions pour téléphones mobiles et tablettes de plus de cent salariés, vendue au Grupo.Mobi au début de 2012. Il a été chroniqueur technologie de la Folha de S.Paulo et il est entrepreneur Endeavor.</p><p class='dw-p'>En 2012, il a fait un malaise au volant, à São Paulo, et on lui a diagnostiqué un épuisement professionnel. Peu après, il a passé environ 35 jours dans le sanctuaire de l’Annapurna, au Népal. La marche jusqu’au camp de base est devenue le livre <em>Escalando Sonhos</em> (2015), financé par les lecteurs.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5ce709a5d63b6d905dce57b2_Aconcagua2_GZiller_Foto_Gabriel_Tarso%20-%20CROPPED.jpg' loading='lazy' alt='Un alpiniste sac au dos marche dans une large vallée sèche, entre des montagnes de pierre, en route vers l’Aconcagua' class='dw-img'><figcaption class='dw-cap'>Gustavo Ziller pendant l’approche de l’Aconcagua. Photo : Gabriel Tarso.</figcaption></figure></div></div><div class='dw-section' id='sete-cumes'><div class='dw-wrap'><h2 class='dw-h2'>Le projet 7 Cumes</h2><p class='dw-p'>L’idée était audacieuse pour un débutant : gravir la plus haute montagne de chacun des sept continents, si possible dès la première tentative, et tout raconter dans une série télévisée. Le plan initial prévoyait 30 mois.</p><p class='dw-p'>La série <em>7 Cumes</em> a démarré sur le Canal Off en avril 2015, avec l’épisode de l’Aconcagua. Chaque montagne est devenue un bloc d’épisodes, et les expéditions sont aussi devenues des livres, réalisés avec le photographe Gabriel Tarso. L’entraînement a compris des ascensions du Dedo de Deus, dans la Serra dos Órgãos.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5d29ec08b9b05d60743cd121_TreinoDedodeDeus_7CUMES_1.jpeg' loading='lazy' alt='Vue depuis l’intérieur d’une fissure rocheuse du Dedo de Deus, avec la forêt et les montagnes au fond' class='dw-img'><figcaption class='dw-cap'>Entraînement au Dedo de Deus, dans la Serra dos Órgãos (État de Rio de Janeiro), pour le projet 7 Cumes. Photo : archives WAS.</figcaption></figure></div></div><div class='dw-alt' id='aconcagua'><div class='dw-wrap'><h2 class='dw-h2'>L’Aconcagua, le premier</h2><p class='dw-p'>Le premier sommet du projet a été l’Aconcagua, le point culminant des Amériques, avec près de 7 000 mètres. Gustavo a atteint le sommet le 15 février 2015, à 16 h 30, par la voie normale de la face nord-ouest. L’expédition est devenue le livre <em>Aconcágua</em> (2016), de la collection 7 Cumes.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5ce6f4586e7a9b5f08b09352_Aconcagua4_GZiller_Foto_Gabriel_Tarso%20-%20CROPPED.jpg' loading='lazy' alt='Un petit alpiniste debout sur une crête rocheuse, face à une mer de montagnes et de neige sur l’Aconcagua' class='dw-img'><figcaption class='dw-cap'>Sur l’Aconcagua, en 2015. Photo : Gabriel Tarso.</figcaption></figure></div></div><div class='dw-section' id='kilimanjaro'><div class='dw-wrap'><h2 class='dw-h2'>Kilimandjaro</h2><p class='dw-p'>Quatre mois plus tard, le 20 juin 2015, à 11 h 30, il était au sommet du Kilimandjaro, en Tanzanie, la plus haute montagne d’Afrique. Le livre <em>Kilimanjaro</em> est paru en mai 2017 à Belo Horizonte, avec une préface de son fils Mateus.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5ce70d6a987ecc1154c0abb4_Kilimanjaro7_Foto_Grabriel_Tarso%20-%20CROPPED.jpg' loading='lazy' alt='Gustavo Ziller, bonnet et barbe, de profil avec son sac à dos, et le sommet enneigé du Kilimandjaro au fond' class='dw-img'><figcaption class='dw-cap'>En route vers le Kilimandjaro, en 2015. Photo : Gabriel Tarso.</figcaption></figure></div></div><div class='dw-alt' id='elbrus'><div class='dw-wrap'><h2 class='dw-h2'>Elbrouz</h2><p class='dw-p'>Le 12 septembre 2015, à 11 h 52, est venu le troisième sommet : l’Elbrouz, dans le Caucase russe, la plus haute montagne d’Europe, avec 5 642 mètres. Trois des sept en moins de sept mois.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5ce709391f0a1cc3932b3bc4_Elbrus_Foto_Grabriel_Tarso.jpg' loading='lazy' alt='Une cordée de quatre alpinistes gravit une pente de neige sur l’Elbrouz, avec des nuages et des montagnes au fond' class='dw-img'><figcaption class='dw-cap'>Ascension de l’Elbrouz, en 2015. Photo : Gabriel Tarso.</figcaption></figure></div></div><div class='dw-section' id='denali-vinson'><div class='dw-wrap'><h2 class='dw-h2'>Denali et Vinson</h2><p class='dw-p'>Ensuite, le rythme a changé. En 2017, l’équipe de 7 Cumes a affronté le Denali, en Alaska, la plus haute montagne d’Amérique du Nord, dans des conditions météo difficiles ; les épisodes ont été diffusés en mai 2018. Est venu ensuite le massif Vinson, en Antarctique, diffusé sur le Canal Off en mai 2019.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0793d6e9cd723a203a498a_denali-hero.jpg' loading='lazy' alt='Le Denali, immense et enneigé, se reflétant dans le lac Wonder sous un ciel bleu' class='dw-img'><figcaption class='dw-cap'>Le Denali et le lac Wonder, en Alaska. Photo : Service des parcs nationaux des États-Unis, domaine public, via Wikimedia Commons.</figcaption></figure></div></div><div class='dw-alt' id='everest'><div class='dw-wrap'><h2 class='dw-h2'>Everest</h2><p class='dw-p'>En mai 2021, dès la première tentative, Gustavo a atteint le sommet de l’Everest, à 8 849 mètres. Il a été le 26e Brésilien et le premier habitant du Minas Gerais sur le toit du monde. L’expédition a duré deux mois et n’a rien épargné : six jours bloqués au camp 2 à cause du cyclone Yaas et, selon toute vraisemblance, une côte cassée.</p><p class='dw-p'>L’ascension est devenue la dernière saison de la série et un nouveau livre, <em>Escalando sonhos: o que senti no topo do mundo</em>, publié en 2026 par les éditions Vestígio. Cette année-là, sur les sept sommets, il ne manquait que celui de l’Océanie.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b099f550af545c459c58cd7_gz-everest.jpg' loading='lazy' alt='L’Everest et les montagnes voisines, pics de roche sombre et de neige, vus de loin sous un ciel bleu' class='dw-img'><figcaption class='dw-cap'>L’Everest vu du Kala Patthar, au Népal. Photo : Uwe Gille, CC BY-SA 3.0, via Wikimedia Commons.</figcaption></figure></div></div><div class='dw-section' id='hoje'><div class='dw-wrap'><h2 class='dw-h2'>Aujourd’hui</h2><p class='dw-p'>Gustavo compte plus de 30 expéditions. Il a créé et présente l’émission <em>Viver pra Valer</em>, sur Globo Minas, depuis 2024, anime le vidéocast <em>Bucket List</em> et donne des conférences en entreprise sur le sens et le courage de changer de vie.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5d29eb89e06f4c55f69b2846_Aconcagua5_GZiller_Foto_Gabriel_Tarso.jpg' loading='lazy' alt='Gustavo Ziller, capuche et barbe grisonnante, dans un camp rempli de tentes colorées sur l’Aconcagua' class='dw-img'><figcaption class='dw-cap'>Dans un camp de l’Aconcagua. Photo : Gabriel Tarso.</figcaption></figure></div></div><div class='dw-alt' id='na-was'><div class='dw-wrap'><h2 class='dw-h2'>À la World Adventure Society</h2><p class='dw-p'>Gustavo Ziller est l’un des aventuriers de la WAS. Découvrez les montagnes de cette histoire et d’autres aventuriers qui les ont gravies.</p><div class='dw-cards'><a href='/destinations/mount-everest' class='ds-card ds-card-link'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b097fb570572da1eedc3c10_lugar-everest-hero.jpg' loading='lazy' alt='L’Everest avec de la neige au sommet' class='ds-card-img'><div class='ds-card-body'><div class='ds-meta'>Montagne</div><h3 class='dw-card-h'>Everest</h3><p class='dw-card-p'>Le point culminant de la Terre, 8 849 m.</p><div class='ds-more'>Découvrir le lieu</div></div></a><a href='/destinations/mount-elbrus' class='ds-card ds-card-link'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0983662e98e0441b69002f_lugar-elbrus-hero.jpg' loading='lazy' alt='Les deux sommets enneigés de l’Elbrouz' class='ds-card-img'><div class='ds-card-body'><div class='ds-meta'>Montagne</div><h3 class='dw-card-h'>Elbrouz</h3><p class='dw-card-p'>Le toit de l’Europe, dans le Caucase.</p><div class='ds-more'>Découvrir le lieu</div></div></a><a href='/destinations/vinson-massif' class='ds-card ds-card-link'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b09873a9536676430983235_lugar-vinson-hero.jpg' loading='lazy' alt='Le massif Vinson, couvert de glace' class='ds-card-img'><div class='ds-card-body'><div class='ds-meta'>Montagne</div><h3 class='dw-card-h'>Massif Vinson</h3><p class='dw-card-p'>Le point culminant de l’Antarctique.</p><div class='ds-more'>Découvrir le lieu</div></div></a><a href='/aventureiros-e-exploradores/maximo-kausch' class='ds-card ds-card-link'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5cfd9cc91c26ab3552068b39_500x500%20-%20Maximo%20Kausch.jpg' loading='lazy' alt='Maximo Kausch en montagne' class='ds-card-img'><div class='ds-card-body'><div class='ds-meta'>Aventuriers WAS</div><h3 class='dw-card-h'>Maximo Kausch</h3><p class='dw-card-p'>Le recordman des six-mille des Andes, guide sur l’Aconcagua.</p><div class='ds-more'>Voir le profil</div></div></a></div></div></div><div class='dw-section' id='mundo'><div class='dw-wrap'><h2 class='dw-h2'>Les montagnes sur la carte</h2><p class='dw-p'>De Belo Horizonte à l’Everest, en passant par cinq continents : les lieux du tournant de la vie de Gustavo Ziller.</p><figure class='dw-fig-map'><figcaption class='dw-cap'>Les montagnes de Gustavo Ziller. Carte : World Adventure Society.</figcaption></figure></div></div><div class='dw-alt' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Chronologie</h2><div class='dw-tl'><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2002</div><div class='dw-tl-t'>Fonde Aorta, entreprise de technologie pour téléphones mobiles.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2012</div><div class='dw-tl-t'>Aorta est vendue. Après un épuisement, il part pour le sanctuaire de l’Annapurna, au Népal.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2015</div><div class='dw-tl-t'>Publie Escalando Sonhos. Lancement de 7 Cumes. Sommets de l’Aconcagua (février), du Kilimandjaro (juin) et de l’Elbrouz (septembre).</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2016</div><div class='dw-tl-t'>Publie le livre Aconcágua.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2017</div><div class='dw-tl-t'>Expédition au Denali, en Alaska. Publie le livre Kilimanjaro.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2019</div><div class='dw-tl-t'>Diffusion des épisodes du Vinson, en Antarctique.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2021</div><div class='dw-tl-t'>Sommet de l’Everest, en mai : le premier habitant du Minas Gerais sur le toit du monde.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2024</div><div class='dw-tl-t'>Lancement de Viver pra Valer, sur Globo Minas.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2026</div><div class='dw-tl-t'>Publie Escalando sonhos: o que senti no topo do mundo.</div></div></div></div></div><div class='dw-section' id='siga'><div class='dw-wrap'><h2 class='dw-h2'>Suivre Gustavo Ziller</h2><p class='dw-p'>Ses expéditions et ses projets sont sur les réseaux sociaux.</p><div class='dw-btns'><a href='https://www.instagram.com/gziller/' class='dw-btn' target=_blank rel=noopener>Instagram</a><a href='https://www.youtube.com/channel/UC3b6XENg65dblcW4WArkKjQ' class='dw-btn' target=_blank rel=noopener>YouTube</a></div></div></div><div class='dw-alt' id='creditos'><div class='dw-wrap'><h2 class='dw-h2'>Crédits et sources</h2><p class='dw-small'>Photos : archives WAS (portrait et Dedo de Deus) ; Gabriel Tarso (Aconcagua, Kilimandjaro et Elbrouz) ; Service des parcs nationaux des États-Unis (Denali), domaine public ; Uwe Gille (Everest), CC BY-SA 3.0 ; ces deux dernières via Wikimedia Commons. Carte : World Adventure Society.</p><p class='dw-small'>Sources (en portugais et en anglais) : Revista Encontro (septembre 2021) ; Exame (janvier 2012 et décembre 2019) ; Hoje em Dia (janvier 2018) ; AltaMontanha (avril 2015) ; Extremos (2015 et 2017) ; Update or Die (septembre 2015) ; Mountain Trip (juillet 2017) ; IstoÉ (mai 2019) ; O Tempo (mai et juin 2021) ; Por Dentro de Minas (mai 2017) ; SouBH (juillet 2024) ; Correio Braziliense (août 2026).</p></div></div><script type='application/ld+json'>{\"@context\": \"https://schema.org\", \"@type\": \"ProfilePage\", \"inLanguage\": \"fr\", \"url\": \"https://www.worldadventuresociety.org/fr/aventureiros-e-exploradores/gustavo-ziller\", \"name\": \"Gustavo Ziller : l’entrepreneur des Sept Sommets\", \"description\": \"Gustavo Ziller a troqué la tech pour la montagne, créé la série 7 Cumes et a été le premier Mineiro sur l’Everest, en 2021. Vie, livres et sommets sur la carte.\", \"image\": \"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5c9e2e79c7170afdb7facb74_Gustavo%20Ziller.jpg\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"World Adventure Society (WAS)\", \"url\": \"https://www.worldadventuresociety.org/\"}, \"mainEntity\": {\"@type\": \"Person\", \"name\": \"Gustavo Ziller\", \"jobTitle\": \"Alpiniste, entrepreneur et présentateur\", \"image\": \"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5c9e2e79c7170afdb7facb74_Gustavo%20Ziller.jpg\", \"birthPlace\": \"Belo Horizonte, Minas Gerais, Brésil\", \"sameAs\": [\"https://www.instagram.com/gziller/\", \"https://x.com/gziller\", \"https://www.linkedin.com/in/gziller/\"], \"knowsAbout\": [\"Mountaineering\", \"Seven Summits\", \"Mount Everest\", \"Entrepreneurship\", \"Television\"]}}</script></div>",
+   "resumo": "Entrepreneur de la tech devenu alpiniste, il a créé la série 7 Cumes et a été le premier habitant du Minas Gerais au sommet de l’Everest, en 2021.",
+   "titulo-seo": "Gustavo Ziller : l’entrepreneur des Sept Sommets | WAS",
+   "descricao-seo": "Gustavo Ziller a troqué la tech pour la montagne, créé la série 7 Cumes et a été le premier Mineiro sur l’Everest, en 2021. Vie, livres et sommets sur la carte.",
+   "icone-do-cabecalho": {
+    "fileId": "6b0c6a073e4266c4b6151801",
+    "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6a073e4266c4b6151801_6b0c68bf3e4266c4b6149e11_perereca-cume.svg",
+    "alt": null
+   },
+   "name": "Gustavo Ziller",
+   "slug": "gustavo-ziller"
+  }
+ },
+ {
+  "id": "64deae264b5dc28b318046d0",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+  "lastPublished": "2026-12-03T18:41:26.728Z",
+  "lastUpdated": "2026-12-03T18:31:31.638Z",
+  "createdOn": "2026-11-26T15:12:21.639Z",
+  "isArchived": false,
+  "isDraft": false,
+  "fieldData": {
+   "publicar": true,
+   "definicao-de-aventura": "Adventure is living the extraordinary.",
+   "tem-definicao-de-aventura": false,
+   "foto": {
+    "fileId": "64deae264b5dc28b318044e8",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5c9e2e79c7170afdb7facb74_Gustavo%20Ziller.jpg",
+    "alt": null
+   },
+   "texto-de-apresentacao-rtf": "<p>Gustavo is an apprentice mountaineer and an Endeavor entrepreneur, author of the books 'Escalando Sonhos', 'Aconcágua' and 'Kilimanjaro', and creator of the 7CUMES series on Canal Off.</p><p>He graduated in Advertising from PUC Minas and specialized in Digital Radio and TV Production at Brighton College of Technology, England.</p><p>Over his career he has been recognized as an Endeavor Entrepreneur and as co-founder of Aorta, one of Latin America's largest developers of smartphone and tablet solutions, acquired in 2011 by e.Bricks Capital.</p><p>Not so long ago, he co-founded Imago Filmes (a video production company) and the now-defunct Savassi FM (Belo Horizonte's leading educational radio station). He played an active role in launching Oi FM, the radio project of the telecom operator Oi, and Trip Mob, the mobile content arm of Trip Editora.</p><p>As a writer, he covers music and technology for the ideas collective Update or Die and creative life for Revista Trip. He was a columnist for the Tec section of Folha de S. Paulo and was named by ProXXIma magazine one of the 50 most innovative professionals in Brazil's digital world.</p><p>Author of the sold-out 'Escalando Sonhos', about the journey to Annapurna Base Camp in Nepal, Ziller now devotes himself to the 7CUMES project, a TV series broadcast on Canal Off in which he climbs the highest mountain on each continent, and to a creative education project in high schools and independent learning institutions.</p><p>His first contact with the extraordinary world of adventure came during his army service, as a lieutenant in the Support Company of the 11th Mountain Infantry Battalion in São João del-Rei, Minas Gerais.</p>",
+   "texto-de-apresentacao": "Gustavo is an apprentice mountaineer and an Endeavor entrepreneur, author of the books 'Escalando Sonhos', 'Aconcágua' and 'Kilimanjaro', and creator of the 7CUMES series on Canal Off. He graduated in Advertising from PUC Minas and specialized in Digital Radio and TV Production at Brighton College of Technology, England. Over his career he has been recognized as an Endeavor Entrepreneur and as co-founder of Aorta, one of Latin America's largest developers of smartphone and tablet solutions, acquired in 2011 by e.Bricks Capital. Not so long ago, he co-founded Imago Filmes (a video production company) and the now-defunct Savassi FM (Belo Horizonte's leading educational radio station). He played an active role in launching Oi FM, the radio project of the telecom operator Oi, and Trip Mob, the mobile content arm of Trip Editora. As a writer, he covers music and technology for the ideas collective Update or Die and creative life for Revista Trip. He was a columnist for the Tec section of Folha de S. Paulo and was named by ProXXIma magazine one of the 50 most innovative professionals in Brazil's digital world. Author of the sold-out 'Escalando Sonhos', about the journey to Annapurna Base Camp in Nepal, Ziller now devotes himself to the 7CUMES project, a TV series broadcast on Canal Off in which he climbs the highest mountain on each continent, and to a creative education project in high schools and independent learning institutions. His first contact with the extraordinary world of adventure came during his army service, as a lieutenant in the Support Company of the 11th Mountain Infantry Battalion in São João del-Rei, Minas Gerais.",
+   "projeto-1": "<p>Projeto 7CUMES: criado e protagonizado por Ziller, o programa do Canal Off conta a história de uma pessoa comum, como você ou eu, com filhos, sonhos, trabalho e contas pra pagar. E também um monte de outros casos pra contar. E que para acumular mais e mais histórias que valem ser contadas, essa pessoa se joga no desconhecido para se tornar um montanhista e para isso estipulou uma meta, digamos, atrevida: escalar a montanha mais alta de cada um dos sete continentes na primeira tentativa.</p><p>Globosat Play: <a href=\"https://globosatplay.globo.com/canal-off/7-cumes/\" target=\"_blank\" data-rt-link-type=\"external\">https://globosatplay.globo.com/canal-off/7-cumes</a><br></p>",
+   "projeto-2": "<p>Trip Profile: série de artigos publicados na Revista Trip contando histórias de pessoas comuns que fazem coisas extraordinárias, frase do Ziller, que serviu de argumento para o projeto 7CUMES.</p><p>Revista Trip: <a href=\"http://revistatrip.uol.com.br/autores/gustavo-ziller\" target=\"_blank\" data-rt-link-type=\"external\">http://revistatrip.uol.com.br/autores/gustavo-ziller</a><br></p>",
+   "projeto-3": "<p>Embaixador para o Brasil do <a href=\"http://www.kilimanjaroorphanagecentre.org/\" target=\"_blank\" data-rt-link-type=\"external\">Kilimanjaro Orphanage Centre</a> com foco na arrecadação de doações para a manutanção das atividades do orfanato, localizado no pé do Monte Kilimanjaro, na Tanzânia, Africa.</p>",
+   "foto-1": {
+    "fileId": "64deae264b5dc28b31804a43",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce6f4586e7a9b5f08b09352_Aconcagua4_GZiller_Foto_Gabriel_Tarso%20-%20CROPPED.jpg",
+    "alt": null
+   },
+   "foto-1-carregada": false,
+   "legenda-foto-1": "Foto © Gabriel Tarso.",
+   "foto-2": {
+    "fileId": "64deae264b5dc28b31804a4a",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce70973a40e7f6cdec3c09e_Elbrus_Foto7_Grabriel_Tarso.jpg",
+    "alt": null
+   },
+   "foto-2-carregada": false,
+   "legenda-foto-2": "Foto © Gabriel Tarso.",
+   "foto-3": {
+    "fileId": "64deae264b5dc28b31804a49",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce709a5d63b6d905dce57b2_Aconcagua2_GZiller_Foto_Gabriel_Tarso%20-%20CROPPED.jpg",
+    "alt": null
+   },
+   "foto-3-carregada": false,
+   "legenda-foto-3": "Foto © Gabriel Tarso.",
+   "foto-4": {
+    "fileId": "64deae264b5dc28b31804a36",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce70a7f9da5e383e0d7a1a6_Kilimanjaro5_Foto_Grabriel_Tarso%20-%20CROPPED.jpg",
+    "alt": null
+   },
+   "foto-4-carregada": false,
+   "legenda-foto-4": "Foto © Gabriel Tarso.",
+   "foto-5": {
+    "fileId": "64deae264b5dc28b31804a5a",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce70d6a987ecc1154c0abb4_Kilimanjaro7_Foto_Grabriel_Tarso%20-%20CROPPED.jpg",
+    "alt": null
+   },
+   "foto-5-carregada": false,
+   "legenda-foto-5": "Foto © Gabriel Tarso.",
+   "foto-6": null,
+   "foto-6-carregada": false,
+   "foto-7": null,
+   "foto-7-carregada": false,
+   "foto-8": null,
+   "foto-8-carregada": false,
+   "foto-9": null,
+   "foto-9-carregada": false,
+   "foto-10": {
+    "fileId": "64deae264b5dc28b31804a54",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce709391f0a1cc3932b3bc4_Elbrus_Foto_Grabriel_Tarso.jpg",
+    "alt": null
+   },
+   "foto-10-carregada": false,
+   "legenda-foto-10": "Foto © Gabriel Tarso.",
+   "fotos": [
+    {
+     "fileId": "64deae264b5dc28b31804c65",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29eb89e06f4c55f69b2846_Aconcagua5_GZiller_Foto_Gabriel_Tarso.jpg",
+     "alt": null
+    },
+    {
+     "fileId": "64deae264b5dc28b31804c6d",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29ebc44a8706154427577f_Elbrus_Foto4_Grabriel_Tarso.jpg",
+     "alt": null
+    },
+    {
+     "fileId": "64deae264b5dc28b31804cb9",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29ec08b9b05d60743cd121_TreinoDedodeDeus_7CUMES_1.jpeg",
+     "alt": null
+    },
+    {
+     "fileId": "64deae264b5dc28b31804cb2",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29ec3a9ea87f453b07dd91_Endeavor%20Brasil_Foto%20Divulgac%CC%A7a%CC%83o%2004.JPG",
+     "alt": null
+    },
+    {
+     "fileId": "64deae264b5dc28b31804c69",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29ec51b9b05d6fea3cd167_G0010202.JPG",
+     "alt": null
+    }
+   ],
+   "galerias-de-fotos": null,
+   "link-de-video-1": null,
+   "link-de-video-2": null,
+   "link-de-video-3": null,
+   "link-de-video-4": null,
+   "link-de-video-5": null,
+   "link-de-video-6": null,
+   "e-mail": null,
+   "site-da-web": "http://canaloff.globo.com/programas/7cumes/index.html",
+   "facebook": "http://facebook.com/GustavoZiller",
+   "instagram": "https://www.instagram.com/gziller/",
+   "twitter": "https://twitter.com/gziller",
+   "linkedin": null,
+   "youtube": "https://www.youtube.com/channel/UC3b6XENg65dblcW4WArkKjQ",
+   "vimeo": null,
+   "elementos": [
+    "64deae254b5dc28b3180446a"
+   ],
+   "especialidades": [
+    "64deae254b5dc28b31804321",
+    "64deae264b5dc28b31804660",
+    "64deae254b5dc28b31804212"
+   ],
+   "ref-pagina-de-autor-deste-aventureiro": null,
+   "ref-livros-deste-aventureiro": null,
+   "corpo": "<div data-rt-embed-type='true'><p class='av2-sub' data-subtitulo='1'>The entrepreneur who became a mountaineer and took the Seven Summits to TV</p><style>.gz-retrato img{aspect-ratio:1/1;object-fit:cover;object-position:50% 40%;max-width:330px;width:100%}#av2 .w-richtext #mundo .dw-fig-map{max-width:1360px;width:100%}</style><div class='dw-section' id='inicio'><div class='dw-wrap'><div class='dw-kicker'>WAS Adventurers · Mountains</div><p class='dw-lead'>Gustavo Ziller was a tech entrepreneur from Belo Horizonte when burnout stopped him in the middle of São Paulo traffic. He looked for another life in the mountains: he created the 7 Cumes series on Canal Off to try to climb the highest mountain on every continent, and in 2021 became the first person from Minas Gerais to stand on top of Everest.</p><div class='dw-grid2'><figure class='dw-fig gz-retrato'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5c9e2e79c7170afdb7facb74_Gustavo%20Ziller.jpg' loading='lazy' alt='Gustavo Ziller, in an orange helmet, glasses and a grey beard, smiling beside a metal plaque on a mountaintop' class='dw-img'><figcaption class='dw-cap'>Gustavo Ziller on a summit. Photo: WAS archive.</figcaption></figure><div class='dw-facts'><div class='dw-fact-l'>Name</div><div class='dw-fact-v'>Gustavo Ziller</div><div class='dw-fact-l'>Origin</div><div class='dw-fact-v'>Belo Horizonte (Minas Gerais)</div><div class='dw-fact-l'>Work</div><div class='dw-fact-v'>Mountaineer, entrepreneur, writer and presenter</div><div class='dw-fact-l'>On TV</div><div class='dw-fact-v'>7 Cumes series (Canal Off, since 2015)</div><div class='dw-fact-l'>Everest</div><div class='dw-fact-v'>Summit in May 2021, the first from Minas Gerais</div><div class='dw-fact-l'>Books</div><div class='dw-fact-v'>Escalando Sonhos, Aconcágua, Kilimanjaro</div></div></div><div class='dw-nav'><a href='#quem-e' class='dw-nav-a'>Who he is</a><a href='#sete-cumes' class='dw-nav-a'>The 7 Cumes project</a><a href='#aconcagua' class='dw-nav-a'>Aconcagua</a><a href='#kilimanjaro' class='dw-nav-a'>Kilimanjaro</a><a href='#elbrus' class='dw-nav-a'>Elbrus</a><a href='#denali-vinson' class='dw-nav-a'>Denali and Vinson</a><a href='#everest' class='dw-nav-a'>Everest</a><a href='#hoje' class='dw-nav-a'>Today</a><a href='#mundo' class='dw-nav-a'>Map</a><a href='#linha-do-tempo' class='dw-nav-a'>Timeline</a></div></div></div><div class='dw-alt' id='quem-e'><div class='dw-wrap'><h2 class='dw-h2'>From the office to the mountain</h2><p class='dw-p'>Gustavo Ziller was born in Belo Horizonte. He studied Advertising at PUC Minas and took a digital radio and TV production course at Brighton College of Technology, in England. His first contact with mountains came in the army, as a lieutenant in the 11th Mountain Infantry Battalion, in São João del-Rei.</p><p class='dw-p'>He helped create the radio stations Savassi FM and Oi FM, ran a video production company and, in 2002, co-founded Aorta, a mobile and tablet solutions company with more than a hundred staff, sold to Grupo.Mobi in early 2012. He was a technology columnist for Folha de S.Paulo and is an Endeavor entrepreneur.</p><p class='dw-p'>In 2012 he collapsed at the wheel in São Paulo and was diagnosed with burnout. Soon after, he spent about 35 days in the Annapurna Sanctuary, in Nepal. The trek to base camp became the book <em>Escalando Sonhos</em> (2015), funded by its readers.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5ce709a5d63b6d905dce57b2_Aconcagua2_GZiller_Foto_Gabriel_Tarso%20-%20CROPPED.jpg' loading='lazy' alt='A climber with a backpack walks along a wide, dry valley between rocky mountains on the way to Aconcagua' class='dw-img'><figcaption class='dw-cap'>Gustavo Ziller on the approach to Aconcagua. Photo: Gabriel Tarso.</figcaption></figure></div></div><div class='dw-section' id='sete-cumes'><div class='dw-wrap'><h2 class='dw-h2'>The 7 Cumes project</h2><p class='dw-p'>The idea was bold for a beginner: climb the highest mountain on each of the seven continents, ideally at the first attempt, and tell it all in a TV series. The original plan spoke of 30 months.</p><p class='dw-p'>The <em>7 Cumes</em> series premiered on Canal Off in April 2015 with the Aconcagua episode. Each mountain became a block of episodes, and the expeditions also became books, made with photographer Gabriel Tarso. Training included climbs on the Dedo de Deus, in the Serra dos Órgãos.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5d29ec08b9b05d60743cd121_TreinoDedodeDeus_7CUMES_1.jpeg' loading='lazy' alt='View from inside a rock crack on the Dedo de Deus, with forest and mountains beyond' class='dw-img'><figcaption class='dw-cap'>Training on the Dedo de Deus, Serra dos Órgãos (Rio de Janeiro), for the 7 Cumes project. Photo: WAS archive.</figcaption></figure></div></div><div class='dw-alt' id='aconcagua'><div class='dw-wrap'><h2 class='dw-h2'>Aconcagua, the first</h2><p class='dw-p'>The project’s first summit was Aconcagua, the highest point in the Americas at almost 7,000 metres. Gustavo reached the top on 15 February 2015 at 4.30 pm, by the Normal route on the northwest face. The expedition became the book <em>Aconcágua</em> (2016), in the 7 Cumes collection.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5ce6f4586e7a9b5f08b09352_Aconcagua4_GZiller_Foto_Gabriel_Tarso%20-%20CROPPED.jpg' loading='lazy' alt='A small figure standing on a rocky ridge facing a sea of mountains and snow on Aconcagua' class='dw-img'><figcaption class='dw-cap'>On Aconcagua, 2015. Photo: Gabriel Tarso.</figcaption></figure></div></div><div class='dw-section' id='kilimanjaro'><div class='dw-wrap'><h2 class='dw-h2'>Kilimanjaro</h2><p class='dw-p'>Four months later, on 20 June 2015 at 11.30 am, he was on top of Kilimanjaro, in Tanzania, Africa’s highest mountain. The book <em>Kilimanjaro</em> came out in May 2017 in Belo Horizonte, with a foreword by his son Mateus.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5ce70d6a987ecc1154c0abb4_Kilimanjaro7_Foto_Grabriel_Tarso%20-%20CROPPED.jpg' loading='lazy' alt='Gustavo Ziller, in a beanie and beard, in profile with his backpack, and the snowy summit of Kilimanjaro behind' class='dw-img'><figcaption class='dw-cap'>On the way up Kilimanjaro, 2015. Photo: Gabriel Tarso.</figcaption></figure></div></div><div class='dw-alt' id='elbrus'><div class='dw-wrap'><h2 class='dw-h2'>Elbrus</h2><p class='dw-p'>On 12 September 2015 at 11.52 am came the third summit: Elbrus, in the Russian Caucasus, Europe’s highest mountain at 5,642 metres. Three of the seven in under seven months.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5ce709391f0a1cc3932b3bc4_Elbrus_Foto_Grabriel_Tarso.jpg' loading='lazy' alt='A rope team of four climbers on a snow slope on Elbrus, with clouds and mountains behind' class='dw-img'><figcaption class='dw-cap'>Climbing Elbrus, 2015. Photo: Gabriel Tarso.</figcaption></figure></div></div><div class='dw-section' id='denali-vinson'><div class='dw-wrap'><h2 class='dw-h2'>Denali and Vinson</h2><p class='dw-p'>Then the pace changed. In 2017 the 7 Cumes team took on Denali, in Alaska, North America’s highest mountain, in harsh weather; the episodes aired in May 2018. Next came the Vinson Massif, in Antarctica, which premiered on Canal Off in May 2019.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0793d6e9cd723a203a498a_denali-hero.jpg' loading='lazy' alt='Huge, snow-covered Denali reflected in Wonder Lake under a blue sky' class='dw-img'><figcaption class='dw-cap'>Denali and Wonder Lake, Alaska. Photo: US National Park Service, public domain, via Wikimedia Commons.</figcaption></figure></div></div><div class='dw-alt' id='everest'><div class='dw-wrap'><h2 class='dw-h2'>Everest</h2><p class='dw-p'>In May 2021, at his first attempt, Gustavo reached the summit of Everest, at 8,849 metres. He was the 26th Brazilian and the first person from Minas Gerais on top of the world. The two-month expedition had everything: six days stuck at Camp 2 because of Cyclone Yaas and, it seems, a broken rib.</p><p class='dw-p'>The climb became the series’ final season and a new book, <em>Escalando sonhos: o que senti no topo do mundo</em>, published in 2026 by Vestígio. At that point, only Oceania’s summit was left of the seven.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b099f550af545c459c58cd7_gz-everest.jpg' loading='lazy' alt='Everest and neighbouring peaks, dark rock and snow, seen from afar under a blue sky' class='dw-img'><figcaption class='dw-cap'>Everest seen from Kala Patthar, Nepal. Photo: Uwe Gille, CC BY-SA 3.0, via Wikimedia Commons.</figcaption></figure></div></div><div class='dw-section' id='hoje'><div class='dw-wrap'><h2 class='dw-h2'>Today</h2><p class='dw-p'>Gustavo has more than 30 expeditions behind him. Since 2024 he has created and presented the programme <em>Viver pra Valer</em> on Globo Minas, hosts the videocast <em>Bucket List</em> and gives talks to companies about purpose and the courage to change your life.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5d29eb89e06f4c55f69b2846_Aconcagua5_GZiller_Foto_Gabriel_Tarso.jpg' loading='lazy' alt='Gustavo Ziller, hooded and grey-bearded, in a camp full of colourful tents on Aconcagua' class='dw-img'><figcaption class='dw-cap'>At a camp on Aconcagua. Photo: Gabriel Tarso.</figcaption></figure></div></div><div class='dw-alt' id='na-was'><div class='dw-wrap'><h2 class='dw-h2'>At the World Adventure Society</h2><p class='dw-p'>Gustavo Ziller is one of the WAS adventurers. Discover the mountains in this story and other adventurers who climbed them.</p><div class='dw-cards'><a href='/en/destinations/mount-everest' class='ds-card ds-card-link'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b097fb570572da1eedc3c10_lugar-everest-hero.jpg' loading='lazy' alt='Everest with snow on its summit' class='ds-card-img'><div class='ds-card-body'><div class='ds-meta'>Mountain</div><h3 class='dw-card-h'>Everest</h3><p class='dw-card-p'>The highest point on Earth, 8,849 m.</p><div class='ds-more'>Discover the place</div></div></a><a href='/en/destinations/mount-elbrus' class='ds-card ds-card-link'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0983662e98e0441b69002f_lugar-elbrus-hero.jpg' loading='lazy' alt='The two snowy summits of Elbrus' class='ds-card-img'><div class='ds-card-body'><div class='ds-meta'>Mountain</div><h3 class='dw-card-h'>Elbrus</h3><p class='dw-card-p'>The roof of Europe, in the Caucasus.</p><div class='ds-more'>Discover the place</div></div></a><a href='/en/destinations/vinson-massif' class='ds-card ds-card-link'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b09873a9536676430983235_lugar-vinson-hero.jpg' loading='lazy' alt='The ice-covered Vinson Massif' class='ds-card-img'><div class='ds-card-body'><div class='ds-meta'>Mountain</div><h3 class='dw-card-h'>Vinson Massif</h3><p class='dw-card-p'>The highest point in Antarctica.</p><div class='ds-more'>Discover the place</div></div></a><a href='/en/aventureiros-e-exploradores/maximo-kausch' class='ds-card ds-card-link'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5cfd9cc91c26ab3552068b39_500x500%20-%20Maximo%20Kausch.jpg' loading='lazy' alt='Maximo Kausch in the mountains' class='ds-card-img'><div class='ds-card-body'><div class='ds-meta'>WAS Adventurers</div><h3 class='dw-card-h'>Maximo Kausch</h3><p class='dw-card-p'>The record-holder of the Andean six-thousanders, a guide on Aconcagua.</p><div class='ds-more'>See the profile</div></div></a></div></div></div><div class='dw-section' id='mundo'><div class='dw-wrap'><h2 class='dw-h2'>The mountains on the map</h2><p class='dw-p'>From Belo Horizonte to Everest, across five continents: the places of Gustavo Ziller’s turning point.</p><figure class='dw-fig-map'><figcaption class='dw-cap'>Gustavo Ziller’s mountains. Map: World Adventure Society.</figcaption></figure></div></div><div class='dw-alt' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Timeline</h2><div class='dw-tl'><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2002</div><div class='dw-tl-t'>Co-founds Aorta, a mobile technology company.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2012</div><div class='dw-tl-t'>Aorta is sold. After burnout, he goes to the Annapurna Sanctuary in Nepal.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2015</div><div class='dw-tl-t'>Publishes Escalando Sonhos. 7 Cumes premieres. Summits Aconcagua (February), Kilimanjaro (June) and Elbrus (September).</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2016</div><div class='dw-tl-t'>Publishes the book Aconcágua.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2017</div><div class='dw-tl-t'>Denali expedition, Alaska. Publishes the book Kilimanjaro.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2019</div><div class='dw-tl-t'>The Vinson episodes, from Antarctica, go on air.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2021</div><div class='dw-tl-t'>Everest summit in May: the first from Minas Gerais on top of the world.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2024</div><div class='dw-tl-t'>Viver pra Valer premieres on Globo Minas.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2026</div><div class='dw-tl-t'>Publishes Escalando sonhos: o que senti no topo do mundo.</div></div></div></div></div><div class='dw-section' id='siga'><div class='dw-wrap'><h2 class='dw-h2'>Follow Gustavo Ziller</h2><p class='dw-p'>His expeditions and projects are on social media.</p><div class='dw-btns'><a href='https://www.instagram.com/gziller/' class='dw-btn' target=_blank rel=noopener>Instagram</a><a href='https://www.youtube.com/channel/UC3b6XENg65dblcW4WArkKjQ' class='dw-btn' target=_blank rel=noopener>YouTube</a></div></div></div><div class='dw-alt' id='creditos'><div class='dw-wrap'><h2 class='dw-h2'>Credits and sources</h2><p class='dw-small'>Photos: WAS archive (portrait and Dedo de Deus); Gabriel Tarso (Aconcagua, Kilimanjaro and Elbrus); US National Park Service (Denali), public domain; Uwe Gille (Everest), CC BY-SA 3.0; these two via Wikimedia Commons. Map: World Adventure Society.</p><p class='dw-small'>Sources: Revista Encontro (September 2021); Exame (January 2012 and December 2019); Hoje em Dia (January 2018); AltaMontanha (April 2015); Extremos (2015 and 2017); Update or Die (September 2015); Mountain Trip (July 2017); IstoÉ (May 2019); O Tempo (May and June 2021); Por Dentro de Minas (May 2017); SouBH (July 2024); Correio Braziliense (August 2026).</p></div></div><script type='application/ld+json'>{\"@context\": \"https://schema.org\", \"@type\": \"ProfilePage\", \"inLanguage\": \"en\", \"url\": \"https://www.worldadventuresociety.org/en/aventureiros-e-exploradores/gustavo-ziller\", \"name\": \"Gustavo Ziller: the 7 Cumes entrepreneur\", \"description\": \"Gustavo Ziller swapped tech for mountains, created the 7 Cumes series and in 2021 became the first person from Minas Gerais on Everest. Life, books and summits.\", \"image\": \"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5c9e2e79c7170afdb7facb74_Gustavo%20Ziller.jpg\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"World Adventure Society (WAS)\", \"url\": \"https://www.worldadventuresociety.org/\"}, \"mainEntity\": {\"@type\": \"Person\", \"name\": \"Gustavo Ziller\", \"jobTitle\": \"Mountaineer, entrepreneur and presenter\", \"image\": \"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5c9e2e79c7170afdb7facb74_Gustavo%20Ziller.jpg\", \"birthPlace\": \"Belo Horizonte, Minas Gerais, Brasil\", \"sameAs\": [\"https://www.instagram.com/gziller/\", \"https://x.com/gziller\", \"https://www.linkedin.com/in/gziller/\"], \"knowsAbout\": [\"Mountaineering\", \"Seven Summits\", \"Mount Everest\", \"Entrepreneurship\", \"Television\"]}}</script></div>",
+   "resumo": "Tech entrepreneur turned mountaineer who created the 7 Cumes series and in 2021 became the first person from Minas Gerais to summit Everest.",
+   "titulo-seo": "Gustavo Ziller: the 7 Cumes entrepreneur | WAS",
+   "descricao-seo": "Gustavo Ziller swapped tech for mountains, created the 7 Cumes series and in 2021 became the first person from Minas Gerais on Everest. Life, books and summits.",
+   "icone-do-cabecalho": {
+    "fileId": "6b0c6a073e4266c4b6151801",
+    "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6a073e4266c4b6151801_6b0c68bf3e4266c4b6149e11_perereca-cume.svg",
+    "alt": null
+   },
+   "name": "Gustavo Ziller",
+   "slug": "gustavo-ziller"
+  }
+ },
+ {
+  "id": "64deae264b5dc28b318046d0",
+  "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+  "lastPublished": "2026-12-03T18:41:26.728Z",
+  "lastUpdated": "2026-12-03T18:31:31.652Z",
+  "createdOn": "2026-11-26T15:12:21.639Z",
+  "isArchived": false,
+  "isDraft": false,
+  "fieldData": {
+   "publicar": true,
+   "definicao-de-aventura": "La aventura es vivir lo extraordinario.",
+   "tem-definicao-de-aventura": false,
+   "foto": {
+    "fileId": "64deae264b5dc28b318044e8",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5c9e2e79c7170afdb7facb74_Gustavo%20Ziller.jpg",
+    "alt": null
+   },
+   "texto-de-apresentacao-rtf": "<p>Gustavo es aprendiz de montañista y emprendedor Endeavor, autor de los libros 'Escalando Sonhos', 'Aconcágua' y 'Kilimanjaro', y creador de la serie 7CUMES del Canal Off.</p><p>Se graduó en Publicidad y Propaganda por la PUC Minas y se especializó en Producción Digital de Radio y TV en el Brighton College of Technology, en Inglaterra.</p><p>A lo largo de su carrera ha sido reconocido como Emprendedor Endeavor y socio fundador de Aorta, una de las mayores desarrolladoras de soluciones para smartphones y tabletas de América Latina, adquirida en 2011 por e.Bricks Capital.</p><p>En un pasado no tan lejano, cofundó Imago Filmes (productora de video) y la desaparecida Savassi FM (principal radio educativa de Belo Horizonte). Participó activamente en el lanzamiento de Oi FM, el proyecto de radio de la operadora Oi, y del brazo de contenido móvil de Trip Editora, Trip Mob.</p><p>En el mundo de las letras, escribe sobre música y tecnología para el colectivo de ideas Update or Die y sobre vida creativa para la Revista Trip. Fue columnista del suplemento Tec de la Folha de S. Paulo y la revista ProXXIma lo eligió uno de los 50 profesionales más innovadores del mundo digital brasileño.</p><p>Autor del agotado 'Escalando Sonhos', sobre el viaje al campo base del Annapurna, en Nepal, Ziller se dedica hoy al proyecto 7CUMES, serie de televisión emitida por el Canal Off en la que escala la montaña más alta de cada continente, y a un proyecto de educación creativa en escuelas secundarias e instituciones de enseñanza libre.</p><p>Su primer contacto con el extraordinario mundo de la aventura fue durante el servicio militar, como teniente de la Compañía de Apoyo del 11.º Batallón de Infantería de Montaña, en São João del-Rei, Minas Gerais.</p>",
+   "texto-de-apresentacao": "Gustavo es aprendiz de montañista y emprendedor Endeavor, autor de los libros 'Escalando Sonhos', 'Aconcágua' y 'Kilimanjaro', y creador de la serie 7CUMES del Canal Off. Se graduó en Publicidad y Propaganda por la PUC Minas y se especializó en Producción Digital de Radio y TV en el Brighton College of Technology, en Inglaterra. A lo largo de su carrera ha sido reconocido como Emprendedor Endeavor y socio fundador de Aorta, una de las mayores desarrolladoras de soluciones para smartphones y tabletas de América Latina, adquirida en 2011 por e.Bricks Capital. En un pasado no tan lejano, cofundó Imago Filmes (productora de video) y la desaparecida Savassi FM (principal radio educativa de Belo Horizonte). Participó activamente en el lanzamiento de Oi FM, el proyecto de radio de la operadora Oi, y del brazo de contenido móvil de Trip Editora, Trip Mob. En el mundo de las letras, escribe sobre música y tecnología para el colectivo de ideas Update or Die y sobre vida creativa para la Revista Trip. Fue columnista del suplemento Tec de la Folha de S. Paulo y la revista ProXXIma lo eligió uno de los 50 profesionales más innovadores del mundo digital brasileño. Autor del agotado 'Escalando Sonhos', sobre el viaje al campo base del Annapurna, en Nepal, Ziller se dedica hoy al proyecto 7CUMES, serie de televisión emitida por el Canal Off en la que escala la montaña más alta de cada continente, y a un proyecto de educación creativa en escuelas secundarias e instituciones de enseñanza libre. Su primer contacto con el extraordinario mundo de la aventura fue durante el servicio militar, como teniente de la Compañía de Apoyo del 11.º Batallón de Infantería de Montaña, en São João del-Rei, Minas Gerais.",
+   "projeto-1": "<p>Projeto 7CUMES: criado e protagonizado por Ziller, o programa do Canal Off conta a história de uma pessoa comum, como você ou eu, com filhos, sonhos, trabalho e contas pra pagar. E também um monte de outros casos pra contar. E que para acumular mais e mais histórias que valem ser contadas, essa pessoa se joga no desconhecido para se tornar um montanhista e para isso estipulou uma meta, digamos, atrevida: escalar a montanha mais alta de cada um dos sete continentes na primeira tentativa.</p><p>Globosat Play: <a href=\"https://globosatplay.globo.com/canal-off/7-cumes/\" target=\"_blank\" data-rt-link-type=\"external\">https://globosatplay.globo.com/canal-off/7-cumes</a><br></p>",
+   "projeto-2": "<p>Trip Profile: série de artigos publicados na Revista Trip contando histórias de pessoas comuns que fazem coisas extraordinárias, frase do Ziller, que serviu de argumento para o projeto 7CUMES.</p><p>Revista Trip: <a href=\"http://revistatrip.uol.com.br/autores/gustavo-ziller\" target=\"_blank\" data-rt-link-type=\"external\">http://revistatrip.uol.com.br/autores/gustavo-ziller</a><br></p>",
+   "projeto-3": "<p>Embaixador para o Brasil do <a href=\"http://www.kilimanjaroorphanagecentre.org/\" target=\"_blank\" data-rt-link-type=\"external\">Kilimanjaro Orphanage Centre</a> com foco na arrecadação de doações para a manutanção das atividades do orfanato, localizado no pé do Monte Kilimanjaro, na Tanzânia, Africa.</p>",
+   "foto-1": {
+    "fileId": "64deae264b5dc28b31804a43",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce6f4586e7a9b5f08b09352_Aconcagua4_GZiller_Foto_Gabriel_Tarso%20-%20CROPPED.jpg",
+    "alt": null
+   },
+   "foto-1-carregada": false,
+   "legenda-foto-1": "Foto © Gabriel Tarso.",
+   "foto-2": {
+    "fileId": "64deae264b5dc28b31804a4a",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce70973a40e7f6cdec3c09e_Elbrus_Foto7_Grabriel_Tarso.jpg",
+    "alt": null
+   },
+   "foto-2-carregada": false,
+   "legenda-foto-2": "Foto © Gabriel Tarso.",
+   "foto-3": {
+    "fileId": "64deae264b5dc28b31804a49",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce709a5d63b6d905dce57b2_Aconcagua2_GZiller_Foto_Gabriel_Tarso%20-%20CROPPED.jpg",
+    "alt": null
+   },
+   "foto-3-carregada": false,
+   "legenda-foto-3": "Foto © Gabriel Tarso.",
+   "foto-4": {
+    "fileId": "64deae264b5dc28b31804a36",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce70a7f9da5e383e0d7a1a6_Kilimanjaro5_Foto_Grabriel_Tarso%20-%20CROPPED.jpg",
+    "alt": null
+   },
+   "foto-4-carregada": false,
+   "legenda-foto-4": "Foto © Gabriel Tarso.",
+   "foto-5": {
+    "fileId": "64deae264b5dc28b31804a5a",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce70d6a987ecc1154c0abb4_Kilimanjaro7_Foto_Grabriel_Tarso%20-%20CROPPED.jpg",
+    "alt": null
+   },
+   "foto-5-carregada": false,
+   "legenda-foto-5": "Foto © Gabriel Tarso.",
+   "foto-6": null,
+   "foto-6-carregada": false,
+   "foto-7": null,
+   "foto-7-carregada": false,
+   "foto-8": null,
+   "foto-8-carregada": false,
+   "foto-9": null,
+   "foto-9-carregada": false,
+   "foto-10": {
+    "fileId": "64deae264b5dc28b31804a54",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce709391f0a1cc3932b3bc4_Elbrus_Foto_Grabriel_Tarso.jpg",
+    "alt": null
+   },
+   "foto-10-carregada": false,
+   "legenda-foto-10": "Foto © Gabriel Tarso.",
+   "fotos": [
+    {
+     "fileId": "64deae264b5dc28b31804c65",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29eb89e06f4c55f69b2846_Aconcagua5_GZiller_Foto_Gabriel_Tarso.jpg",
+     "alt": null
+    },
+    {
+     "fileId": "64deae264b5dc28b31804c6d",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29ebc44a8706154427577f_Elbrus_Foto4_Grabriel_Tarso.jpg",
+     "alt": null
+    },
+    {
+     "fileId": "64deae264b5dc28b31804cb9",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29ec08b9b05d60743cd121_TreinoDedodeDeus_7CUMES_1.jpeg",
+     "alt": null
+    },
+    {
+     "fileId": "64deae264b5dc28b31804cb2",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29ec3a9ea87f453b07dd91_Endeavor%20Brasil_Foto%20Divulgac%CC%A7a%CC%83o%2004.JPG",
+     "alt": null
+    },
+    {
+     "fileId": "64deae264b5dc28b31804c69",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29ec51b9b05d6fea3cd167_G0010202.JPG",
+     "alt": null
+    }
+   ],
+   "galerias-de-fotos": null,
+   "link-de-video-1": null,
+   "link-de-video-2": null,
+   "link-de-video-3": null,
+   "link-de-video-4": null,
+   "link-de-video-5": null,
+   "link-de-video-6": null,
+   "e-mail": null,
+   "site-da-web": "http://canaloff.globo.com/programas/7cumes/index.html",
+   "facebook": "http://facebook.com/GustavoZiller",
+   "instagram": "https://www.instagram.com/gziller/",
+   "twitter": "https://twitter.com/gziller",
+   "linkedin": null,
+   "youtube": "https://www.youtube.com/channel/UC3b6XENg65dblcW4WArkKjQ",
+   "vimeo": null,
+   "elementos": [
+    "64deae254b5dc28b3180446a"
+   ],
+   "especialidades": [
+    "64deae254b5dc28b31804321",
+    "64deae264b5dc28b31804660",
+    "64deae254b5dc28b31804212"
+   ],
+   "ref-pagina-de-autor-deste-aventureiro": null,
+   "ref-livros-deste-aventureiro": null,
+   "corpo": "<div data-rt-embed-type='true'><p class='av2-sub' data-subtitulo='1'>El emprendedor que se hizo montañista y llevó las siete cumbres a la TV</p><style>.gz-retrato img{aspect-ratio:1/1;object-fit:cover;object-position:50% 40%;max-width:330px;width:100%}#av2 .w-richtext #mundo .dw-fig-map{max-width:1360px;width:100%}</style><div class='dw-section' id='inicio'><div class='dw-wrap'><div class='dw-kicker'>Aventureros WAS · Montañas</div><p class='dw-lead'>Gustavo Ziller era un empresario de tecnología de Belo Horizonte cuando un agotamiento lo detuvo en medio del tráfico de São Paulo. Buscó otra vida en las montañas: creó la serie 7 Cumes, del Canal Off, para intentar subir la montaña más alta de cada continente, y en 2021 fue el primer minero en la cima del Everest.</p><div class='dw-grid2'><figure class='dw-fig gz-retrato'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5c9e2e79c7170afdb7facb74_Gustavo%20Ziller.jpg' loading='lazy' alt='Gustavo Ziller, con casco naranja, gafas y barba canosa, sonríe junto a una placa de metal en lo alto de una montaña' class='dw-img'><figcaption class='dw-cap'>Gustavo Ziller en una cumbre. Foto: archivo WAS.</figcaption></figure><div class='dw-facts'><div class='dw-fact-l'>Nombre</div><div class='dw-fact-v'>Gustavo Ziller</div><div class='dw-fact-l'>Origen</div><div class='dw-fact-v'>Belo Horizonte (Minas Gerais)</div><div class='dw-fact-l'>Oficio</div><div class='dw-fact-v'>Montañista, emprendedor, escritor y presentador</div><div class='dw-fact-l'>En TV</div><div class='dw-fact-v'>Serie 7 Cumes (Canal Off, desde 2015)</div><div class='dw-fact-l'>Everest</div><div class='dw-fact-v'>Cima en mayo de 2021, el primer minero</div><div class='dw-fact-l'>Libros</div><div class='dw-fact-v'>Escalando Sonhos, Aconcágua, Kilimanjaro</div></div></div><div class='dw-nav'><a href='#quem-e' class='dw-nav-a'>Quién es</a><a href='#sete-cumes' class='dw-nav-a'>El proyecto 7 Cumes</a><a href='#aconcagua' class='dw-nav-a'>Aconcagua</a><a href='#kilimanjaro' class='dw-nav-a'>Kilimanjaro</a><a href='#elbrus' class='dw-nav-a'>Elbrus</a><a href='#denali-vinson' class='dw-nav-a'>Denali y Vinson</a><a href='#everest' class='dw-nav-a'>Everest</a><a href='#hoje' class='dw-nav-a'>Hoy</a><a href='#mundo' class='dw-nav-a'>Mapa</a><a href='#linha-do-tempo' class='dw-nav-a'>Cronología</a></div></div></div><div class='dw-alt' id='quem-e'><div class='dw-wrap'><h2 class='dw-h2'>De la oficina a la montaña</h2><p class='dw-p'>Gustavo Ziller nació en Belo Horizonte. Estudió Publicidad en la PUC Minas e hizo un curso de producción digital de radio y TV en el Brighton College of Technology, en Inglaterra. Su primer contacto con la montaña fue en el Ejército, como teniente del 11.º Batallón de Infantería de Montaña, en São João del-Rei.</p><p class='dw-p'>Ayudó a crear las radios Savassi FM y Oi FM, tuvo una productora de video y, en 2002, fundó con un amigo Aorta, empresa de soluciones para celulares y tabletas con más de cien empleados, vendida al Grupo.Mobi a comienzos de 2012. Fue columnista de tecnología de la Folha de S.Paulo y es emprendedor Endeavor.</p><p class='dw-p'>En 2012 sufrió un colapso al volante, en São Paulo, y le diagnosticaron agotamiento. Poco después pasó unos 35 días en el Santuario del Annapurna, en Nepal. La caminata al campo base se convirtió en el libro <em>Escalando Sonhos</em> (2015), financiado por sus lectores.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5ce709a5d63b6d905dce57b2_Aconcagua2_GZiller_Foto_Gabriel_Tarso%20-%20CROPPED.jpg' loading='lazy' alt='Un montañista con mochila camina por un valle ancho y seco, entre montañas de roca, rumbo al Aconcagua' class='dw-img'><figcaption class='dw-cap'>Gustavo Ziller en la aproximación al Aconcagua. Foto: Gabriel Tarso.</figcaption></figure></div></div><div class='dw-section' id='sete-cumes'><div class='dw-wrap'><h2 class='dw-h2'>El proyecto 7 Cumes</h2><p class='dw-p'>La idea era audaz para un principiante: subir la montaña más alta de cada uno de los siete continentes, si era posible al primer intento, y contarlo todo en una serie de TV. El plan original hablaba de 30 meses.</p><p class='dw-p'>La serie <em>7 Cumes</em> se estrenó en el Canal Off en abril de 2015, con el episodio del Aconcagua. Cada montaña se convirtió en un bloque de episodios, y las expediciones también en libros, hechos con el fotógrafo Gabriel Tarso. El entrenamiento incluyó escaladas en el Dedo de Deus, en la Serra dos Órgãos.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5d29ec08b9b05d60743cd121_TreinoDedodeDeus_7CUMES_1.jpeg' loading='lazy' alt='Vista desde dentro de una grieta de roca en el Dedo de Deus, con bosque y montañas al fondo' class='dw-img'><figcaption class='dw-cap'>Entrenamiento en el Dedo de Deus, Serra dos Órgãos (Río de Janeiro), para el proyecto 7 Cumes. Foto: archivo WAS.</figcaption></figure></div></div><div class='dw-alt' id='aconcagua'><div class='dw-wrap'><h2 class='dw-h2'>Aconcagua, la primera</h2><p class='dw-p'>La primera cima del proyecto fue el Aconcagua, el punto más alto de América, con casi 7.000 metros. Gustavo llegó a la cumbre el 15 de febrero de 2015, a las 16.30, por la ruta Normal, de la cara noroeste. La expedición se convirtió en el libro <em>Aconcágua</em> (2016), de la colección 7 Cumes.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5ce6f4586e7a9b5f08b09352_Aconcagua4_GZiller_Foto_Gabriel_Tarso%20-%20CROPPED.jpg' loading='lazy' alt='Un montañista pequeño, de pie en una cresta rocosa, frente a un mar de montañas y nieve en el Aconcagua' class='dw-img'><figcaption class='dw-cap'>En el Aconcagua, en 2015. Foto: Gabriel Tarso.</figcaption></figure></div></div><div class='dw-section' id='kilimanjaro'><div class='dw-wrap'><h2 class='dw-h2'>Kilimanjaro</h2><p class='dw-p'>Cuatro meses después, el 20 de junio de 2015, a las 11.30, estaba en la cima del Kilimanjaro, en Tanzania, la montaña más alta de África. El libro <em>Kilimanjaro</em> se lanzó en mayo de 2017 en Belo Horizonte, con prólogo de su hijo Mateus.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5ce70d6a987ecc1154c0abb4_Kilimanjaro7_Foto_Grabriel_Tarso%20-%20CROPPED.jpg' loading='lazy' alt='Gustavo Ziller, con gorro y barba, de perfil con la mochila, y la cima nevada del Kilimanjaro al fondo' class='dw-img'><figcaption class='dw-cap'>Camino al Kilimanjaro, en 2015. Foto: Gabriel Tarso.</figcaption></figure></div></div><div class='dw-alt' id='elbrus'><div class='dw-wrap'><h2 class='dw-h2'>Elbrus</h2><p class='dw-p'>El 12 de septiembre de 2015, a las 11.52, llegó la tercera cima: el Elbrus, en el Cáucaso ruso, la montaña más alta de Europa, con 5.642 metros. Tres de las siete en menos de siete meses.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5ce709391f0a1cc3932b3bc4_Elbrus_Foto_Grabriel_Tarso.jpg' loading='lazy' alt='Una cordada de cuatro montañistas sube una ladera de nieve en el Elbrus, con nubes y montañas al fondo' class='dw-img'><figcaption class='dw-cap'>Subida al Elbrus, en 2015. Foto: Gabriel Tarso.</figcaption></figure></div></div><div class='dw-section' id='denali-vinson'><div class='dw-wrap'><h2 class='dw-h2'>Denali y Vinson</h2><p class='dw-p'>Después el ritmo cambió. En 2017, el equipo de 7 Cumes enfrentó el Denali, en Alaska, la montaña más alta de América del Norte, con mal tiempo; los episodios se emitieron en mayo de 2018. Luego vino el macizo Vinson, en la Antártida, que se estrenó en el Canal Off en mayo de 2019.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0793d6e9cd723a203a498a_denali-hero.jpg' loading='lazy' alt='El Denali, enorme y nevado, reflejado en el lago Wonder bajo un cielo azul' class='dw-img'><figcaption class='dw-cap'>El Denali y el lago Wonder, en Alaska. Foto: Servicio de Parques Nacionales de EE. UU., dominio público, vía Wikimedia Commons.</figcaption></figure></div></div><div class='dw-alt' id='everest'><div class='dw-wrap'><h2 class='dw-h2'>Everest</h2><p class='dw-p'>En mayo de 2021, al primer intento, Gustavo llegó a la cima del Everest, a 8.849 metros. Fue el 26.º brasileño y el primer minero en el techo del mundo. La expedición duró dos meses y tuvo de todo: seis días atrapados en el Campo 2 por el ciclón Yaas y, al parecer, una costilla rota.</p><p class='dw-p'>La subida se convirtió en la última temporada de la serie y en un nuevo libro, <em>Escalando sonhos: o que senti no topo do mundo</em>, publicado en 2026 por la editorial Vestígio. En ese momento, de las siete cumbres solo faltaba la de Oceanía.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b099f550af545c459c58cd7_gz-everest.jpg' loading='lazy' alt='El Everest y las montañas vecinas, picos de roca oscura y nieve, vistos de lejos bajo un cielo azul' class='dw-img'><figcaption class='dw-cap'>El Everest visto desde el Kala Patthar, en Nepal. Foto: Uwe Gille, CC BY-SA 3.0, vía Wikimedia Commons.</figcaption></figure></div></div><div class='dw-section' id='hoje'><div class='dw-wrap'><h2 class='dw-h2'>Hoy</h2><p class='dw-p'>Gustavo suma más de 30 expediciones. Creó y presenta el programa <em>Viver pra Valer</em>, en Globo Minas, desde 2024, conduce el videocast <em>Bucket List</em> y da charlas a empresas sobre propósito y valor para cambiar de vida.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5d29eb89e06f4c55f69b2846_Aconcagua5_GZiller_Foto_Gabriel_Tarso.jpg' loading='lazy' alt='Gustavo Ziller, con capucha y barba canosa, en un campamento lleno de carpas de colores en el Aconcagua' class='dw-img'><figcaption class='dw-cap'>En un campamento del Aconcagua. Foto: Gabriel Tarso.</figcaption></figure></div></div><div class='dw-alt' id='na-was'><div class='dw-wrap'><h2 class='dw-h2'>En la World Adventure Society</h2><p class='dw-p'>Gustavo Ziller es uno de los aventureros de la WAS. Conoce las montañas de esta historia y a otros aventureros que estuvieron en ellas.</p><div class='dw-cards'><a href='/es/destinations/mount-everest' class='ds-card ds-card-link'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b097fb570572da1eedc3c10_lugar-everest-hero.jpg' loading='lazy' alt='El Everest con nieve en la cima' class='ds-card-img'><div class='ds-card-body'><div class='ds-meta'>Montaña</div><h3 class='dw-card-h'>Everest</h3><p class='dw-card-p'>El punto más alto de la Tierra, 8.849 m.</p><div class='ds-more'>Conocer el lugar</div></div></a><a href='/es/destinations/mount-elbrus' class='ds-card ds-card-link'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0983662e98e0441b69002f_lugar-elbrus-hero.jpg' loading='lazy' alt='Las dos cimas nevadas del Elbrus' class='ds-card-img'><div class='ds-card-body'><div class='ds-meta'>Montaña</div><h3 class='dw-card-h'>Elbrus</h3><p class='dw-card-p'>El techo de Europa, en el Cáucaso.</p><div class='ds-more'>Conocer el lugar</div></div></a><a href='/es/destinations/vinson-massif' class='ds-card ds-card-link'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b09873a9536676430983235_lugar-vinson-hero.jpg' loading='lazy' alt='El macizo Vinson, cubierto de hielo' class='ds-card-img'><div class='ds-card-body'><div class='ds-meta'>Montaña</div><h3 class='dw-card-h'>Macizo Vinson</h3><p class='dw-card-p'>El punto más alto de la Antártida.</p><div class='ds-more'>Conocer el lugar</div></div></a><a href='/es/aventureiros-e-exploradores/maximo-kausch' class='ds-card ds-card-link'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5cfd9cc91c26ab3552068b39_500x500%20-%20Maximo%20Kausch.jpg' loading='lazy' alt='Maximo Kausch en la montaña' class='ds-card-img'><div class='ds-card-body'><div class='ds-meta'>Aventureros WAS</div><h3 class='dw-card-h'>Maximo Kausch</h3><p class='dw-card-p'>El recordista de los seismiles de los Andes, guía en el Aconcagua.</p><div class='ds-more'>Ver el perfil</div></div></a></div></div></div><div class='dw-section' id='mundo'><div class='dw-wrap'><h2 class='dw-h2'>Las montañas en el mapa</h2><p class='dw-p'>De Belo Horizonte al Everest, pasando por cinco continentes: los lugares del cambio de vida de Gustavo Ziller.</p><figure class='dw-fig-map'><figcaption class='dw-cap'>Montañas de Gustavo Ziller. Mapa: World Adventure Society.</figcaption></figure></div></div><div class='dw-alt' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Cronología</h2><div class='dw-tl'><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2002</div><div class='dw-tl-t'>Funda Aorta, empresa de tecnología para celulares.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2012</div><div class='dw-tl-t'>Aorta se vende. Tras un agotamiento, va al Santuario del Annapurna, en Nepal.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2015</div><div class='dw-tl-t'>Publica Escalando Sonhos. Se estrena 7 Cumes. Cimas del Aconcagua (febrero), del Kilimanjaro (junio) y del Elbrus (septiembre).</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2016</div><div class='dw-tl-t'>Publica el libro Aconcágua.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2017</div><div class='dw-tl-t'>Expedición al Denali, en Alaska. Publica el libro Kilimanjaro.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2019</div><div class='dw-tl-t'>Se emiten los episodios del Vinson, en la Antártida.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2021</div><div class='dw-tl-t'>Cima del Everest, en mayo: el primer minero en el techo del mundo.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2024</div><div class='dw-tl-t'>Se estrena Viver pra Valer, en Globo Minas.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2026</div><div class='dw-tl-t'>Publica Escalando sonhos: o que senti no topo do mundo.</div></div></div></div></div><div class='dw-section' id='siga'><div class='dw-wrap'><h2 class='dw-h2'>Sigue a Gustavo Ziller</h2><p class='dw-p'>Sus expediciones y proyectos están en las redes.</p><div class='dw-btns'><a href='https://www.instagram.com/gziller/' class='dw-btn' target=_blank rel=noopener>Instagram</a><a href='https://www.youtube.com/channel/UC3b6XENg65dblcW4WArkKjQ' class='dw-btn' target=_blank rel=noopener>YouTube</a></div></div></div><div class='dw-alt' id='creditos'><div class='dw-wrap'><h2 class='dw-h2'>Créditos y fuentes</h2><p class='dw-small'>Fotos: archivo WAS (retrato y Dedo de Deus); Gabriel Tarso (Aconcagua, Kilimanjaro y Elbrus); Servicio de Parques Nacionales de EE. UU. (Denali), dominio público; Uwe Gille (Everest), CC BY-SA 3.0; estas dos vía Wikimedia Commons. Mapa: World Adventure Society.</p><p class='dw-small'>Fuentes: Revista Encontro (septiembre de 2021); Exame (enero de 2012 y diciembre de 2019); Hoje em Dia (enero de 2018); AltaMontanha (abril de 2015); Extremos (2015 y 2017); Update or Die (septiembre de 2015); Mountain Trip (julio de 2017); IstoÉ (mayo de 2019); O Tempo (mayo y junio de 2021); Por Dentro de Minas (mayo de 2017); SouBH (julio de 2024); Correio Braziliense (agosto de 2026).</p></div></div><script type='application/ld+json'>{\"@context\": \"https://schema.org\", \"@type\": \"ProfilePage\", \"inLanguage\": \"es\", \"url\": \"https://www.worldadventuresociety.org/es/aventureiros-e-exploradores/gustavo-ziller\", \"name\": \"Gustavo Ziller: el emprendedor de las 7 cumbres\", \"description\": \"Gustavo Ziller cambió la tecnología por las montañas, creó la serie 7 Cumes y en 2021 fue el primer minero en el Everest. Su vida, sus libros y sus cimas.\", \"image\": \"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5c9e2e79c7170afdb7facb74_Gustavo%20Ziller.jpg\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"World Adventure Society (WAS)\", \"url\": \"https://www.worldadventuresociety.org/\"}, \"mainEntity\": {\"@type\": \"Person\", \"name\": \"Gustavo Ziller\", \"jobTitle\": \"Montañista, emprendedor y presentador\", \"image\": \"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5c9e2e79c7170afdb7facb74_Gustavo%20Ziller.jpg\", \"birthPlace\": \"Belo Horizonte, Minas Gerais, Brasil\", \"sameAs\": [\"https://www.instagram.com/gziller/\", \"https://x.com/gziller\", \"https://www.linkedin.com/in/gziller/\"], \"knowsAbout\": [\"Mountaineering\", \"Seven Summits\", \"Mount Everest\", \"Entrepreneurship\", \"Television\"]}}</script></div>",
+   "resumo": "Emprendedor de tecnología convertido en montañista, creó la serie 7 Cumes y en 2021 fue el primer minero en la cima del Everest.",
+   "titulo-seo": "Gustavo Ziller: el emprendedor de las 7 cumbres | WAS",
+   "descricao-seo": "Gustavo Ziller cambió la tecnología por las montañas, creó la serie 7 Cumes y en 2021 fue el primer minero en el Everest. Su vida, sus libros y sus cimas.",
+   "icone-do-cabecalho": {
+    "fileId": "6b0c6a073e4266c4b6151801",
+    "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6a073e4266c4b6151801_6b0c68bf3e4266c4b6149e11_perereca-cume.svg",
+    "alt": null
+   },
+   "name": "Gustavo Ziller",
+   "slug": "gustavo-ziller"
+  }
+ },
+ {
+  "id": "64deae264b5dc28b318046d0",
+  "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+  "lastPublished": "2026-12-03T18:41:26.728Z",
+  "lastUpdated": "2026-12-03T18:31:31.631Z",
+  "createdOn": "2019-03-29T14:41:01.858Z",
+  "isArchived": false,
+  "isDraft": false,
+  "fieldData": {
+   "publicar": true,
+   "definicao-de-aventura": "Aventura é viver o extraordinário.",
+   "tem-definicao-de-aventura": false,
+   "foto": {
+    "fileId": "64deae264b5dc28b318044e8",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5c9e2e79c7170afdb7facb74_Gustavo%20Ziller.jpg",
+    "alt": null
+   },
+   "texto-de-apresentacao-rtf": "<p>Gustavo é aprendiz de montanhista e empreendedor Endeavor, autor dos livros 'Escalando Sonhos', 'Aconcágua' e 'Kilimanjaro', criador da série 7CUMES do Canal Off.</p><p>Formou-se em Publicidade e Propaganda, pela PUC-MG, e especializou-se em Produção Digital em Rádio e TV, pelo Brighton College of Technology, na Inglaterra.</p><p>Ao longo de sua carreira, obteve reconhecimento por ser Empreendedor Endeavor e sócio-fundador da Aorta, uma das maiores desenvolvedoras de soluções para smartphones e tablets da América Latina, adquirida em 2011 pela e.Bricks Capital.</p><p>Em um passado não tão distante, co-fundou a Imago Filmes (produtora de vídeo) e a extinta Savassi FM (principal Rádio Educativa de Belo Horizonte). Participou ativamente do lançamento da Oi FM, projeto de rádio da operadora Oi, e do braço de Mobile Content da Trip Editora, o Trip Mob.</p><p>No universo das letras, escreve sobre música e tecnologia para o coletivo de ideias Update or Die, e sobre vida criativa para Revista Trip. Foi colunista do caderno Tec, da Folha de S. Paulo, e eleito, pela revista ProXXIma, um dos 50 profissionais mais inovadores do mundo digital brasileiro.</p><p>Autor do esgotado 'Escalando Sonhos', sobre a jornada ao Campo Base do Annapurna, no Nepal, Ziller se dedica hoje ao projeto 7CUMES, série de TV transmitida no Canal Off, em que escala a montanha mais alta de cada continente, e ao projeto de educação criativa em escolas de ensino médio e instituições de ensino livres.</p><p>O primeiro contato com o extraordinário mundo das aventuras aconteceu quando serviu Exército, como tenente da Companhia de Apoio do 11º Batalhão de Infantaria de Montanha, em São João Del Rei, Minas Gerais.</p>",
+   "texto-de-apresentacao": "Gustavo é aprendiz de montanhista e empreendedor Endeavor, autor dos livros 'Escalando Sonhos', 'Aconcágua' e 'Kilimanjaro', criador da série 7CUMES do Canal Off.Formou-se em Publicidade e Propaganda, pela PUC-MG, e especializou-se em Produção Digital em Rádio e TV, pelo Brighton College of Technology, na Inglaterra.Ao longo de sua carreira, obteve reconhecimento por ser Empreendedor Endeavor e sócio-fundador da Aorta, uma das maiores desenvolvedoras de soluções para smartphones e tablets da América Latina, adquirida em 2011 pela e.Bricks Capital.Em um passado não tão distante, co-fundou a Imago Filmes (produtora de vídeo) e a extinta Savassi FM (principal Rádio Educativa de Belo Horizonte). Participou ativamente do lançamento da Oi FM, projeto de rádio da operadora Oi, e do braço de Mobile Content da Trip Editora, o Trip Mob.No universo das letras, escreve sobre música e tecnologia para o coletivo de ideias Update or Die, e sobre vida criativa para Revista Trip. Foi colunista do caderno Tec, da Folha de S. Paulo, e eleito, pela revista ProXXIma, um dos 50 profissionais mais inovadores do mundo digital brasileiro.Autor do esgotado 'Escalando Sonhos', sobre a jornada ao Campo Base do Annapurna, no Nepal, Ziller se dedica hoje ao projeto 7CUMES, série de TV transmitida no Canal Off, em que escala a montanha mais alta de cada continente, e ao projeto de educação criativa em escolas de ensino médio e instituições de ensino livres.O primeiro contato com o extraordinário mundo das aventuras aconteceu quando serviu Exército, como tenente da Companhia de Apoio do 11º Batalhão de Infantaria de Montanha, em São João Del Rei, Minas Gerais.",
+   "projeto-1": "<p>Projeto 7CUMES: criado e protagonizado por Ziller, o programa do Canal Off conta a história de uma pessoa comum, como você ou eu, com filhos, sonhos, trabalho e contas pra pagar. E também um monte de outros casos pra contar. E que para acumular mais e mais histórias que valem ser contadas, essa pessoa se joga no desconhecido para se tornar um montanhista e para isso estipulou uma meta, digamos, atrevida: escalar a montanha mais alta de cada um dos sete continentes na primeira tentativa.</p><p>Globosat Play: <a href=\"https://globosatplay.globo.com/canal-off/7-cumes/\" target=\"_blank\" data-rt-link-type=\"external\">https://globosatplay.globo.com/canal-off/7-cumes</a><br></p>",
+   "projeto-2": "<p>Trip Profile: série de artigos publicados na Revista Trip contando histórias de pessoas comuns que fazem coisas extraordinárias, frase do Ziller, que serviu de argumento para o projeto 7CUMES.</p><p>Revista Trip: <a href=\"http://revistatrip.uol.com.br/autores/gustavo-ziller\" target=\"_blank\" data-rt-link-type=\"external\">http://revistatrip.uol.com.br/autores/gustavo-ziller</a><br></p>",
+   "projeto-3": "<p>Embaixador para o Brasil do <a href=\"http://www.kilimanjaroorphanagecentre.org/\" target=\"_blank\" data-rt-link-type=\"external\">Kilimanjaro Orphanage Centre</a> com foco na arrecadação de doações para a manutanção das atividades do orfanato, localizado no pé do Monte Kilimanjaro, na Tanzânia, Africa.</p>",
+   "foto-1": {
+    "fileId": "64deae264b5dc28b31804a43",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce6f4586e7a9b5f08b09352_Aconcagua4_GZiller_Foto_Gabriel_Tarso%20-%20CROPPED.jpg",
+    "alt": null
+   },
+   "foto-1-carregada": false,
+   "legenda-foto-1": "Foto © Gabriel Tarso.",
+   "foto-2": {
+    "fileId": "64deae264b5dc28b31804a4a",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce70973a40e7f6cdec3c09e_Elbrus_Foto7_Grabriel_Tarso.jpg",
+    "alt": null
+   },
+   "foto-2-carregada": false,
+   "legenda-foto-2": "Foto © Gabriel Tarso.",
+   "foto-3": {
+    "fileId": "64deae264b5dc28b31804a49",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce709a5d63b6d905dce57b2_Aconcagua2_GZiller_Foto_Gabriel_Tarso%20-%20CROPPED.jpg",
+    "alt": null
+   },
+   "foto-3-carregada": false,
+   "legenda-foto-3": "Foto © Gabriel Tarso.",
+   "foto-4": {
+    "fileId": "64deae264b5dc28b31804a36",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce70a7f9da5e383e0d7a1a6_Kilimanjaro5_Foto_Grabriel_Tarso%20-%20CROPPED.jpg",
+    "alt": null
+   },
+   "foto-4-carregada": false,
+   "legenda-foto-4": "Foto © Gabriel Tarso.",
+   "foto-5": {
+    "fileId": "64deae264b5dc28b31804a5a",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce70d6a987ecc1154c0abb4_Kilimanjaro7_Foto_Grabriel_Tarso%20-%20CROPPED.jpg",
+    "alt": null
+   },
+   "foto-5-carregada": false,
+   "legenda-foto-5": "Foto © Gabriel Tarso.",
+   "foto-6": null,
+   "foto-6-carregada": false,
+   "foto-7": null,
+   "foto-7-carregada": false,
+   "foto-8": null,
+   "foto-8-carregada": false,
+   "foto-9": null,
+   "foto-9-carregada": false,
+   "foto-10": {
+    "fileId": "64deae264b5dc28b31804a54",
+    "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ce709391f0a1cc3932b3bc4_Elbrus_Foto_Grabriel_Tarso.jpg",
+    "alt": null
+   },
+   "foto-10-carregada": false,
+   "legenda-foto-10": "Foto © Gabriel Tarso.",
+   "fotos": [
+    {
+     "fileId": "64deae264b5dc28b31804c65",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29eb89e06f4c55f69b2846_Aconcagua5_GZiller_Foto_Gabriel_Tarso.jpg",
+     "alt": null
+    },
+    {
+     "fileId": "64deae264b5dc28b31804c6d",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29ebc44a8706154427577f_Elbrus_Foto4_Grabriel_Tarso.jpg",
+     "alt": null
+    },
+    {
+     "fileId": "64deae264b5dc28b31804cb9",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29ec08b9b05d60743cd121_TreinoDedodeDeus_7CUMES_1.jpeg",
+     "alt": null
+    },
+    {
+     "fileId": "64deae264b5dc28b31804cb2",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29ec3a9ea87f453b07dd91_Endeavor%20Brasil_Foto%20Divulgac%CC%A7a%CC%83o%2004.JPG",
+     "alt": null
+    },
+    {
+     "fileId": "64deae264b5dc28b31804c69",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d29ec51b9b05d6fea3cd167_G0010202.JPG",
+     "alt": null
+    }
+   ],
+   "galerias-de-fotos": null,
+   "link-de-video-1": null,
+   "link-de-video-2": null,
+   "link-de-video-3": null,
+   "link-de-video-4": null,
+   "link-de-video-5": null,
+   "link-de-video-6": null,
+   "e-mail": null,
+   "site-da-web": "http://canaloff.globo.com/programas/7cumes/index.html",
+   "facebook": "http://facebook.com/GustavoZiller",
+   "instagram": "https://www.instagram.com/gziller/",
+   "twitter": "https://twitter.com/gziller",
+   "linkedin": null,
+   "youtube": "https://www.youtube.com/channel/UC3b6XENg65dblcW4WArkKjQ",
+   "vimeo": null,
+   "elementos": [
+    "64deae254b5dc28b3180446a"
+   ],
+   "especialidades": [
+    "64deae254b5dc28b31804321",
+    "64deae264b5dc28b31804660",
+    "64deae254b5dc28b31804212"
+   ],
+   "ref-pagina-de-autor-deste-aventureiro": null,
+   "ref-livros-deste-aventureiro": null,
+   "corpo": "<div data-rt-embed-type='true'><p class='av2-sub' data-subtitulo='1'>Empreendedor que virou montanhista e levou os sete cumes para a TV</p><style>.gz-retrato img{aspect-ratio:1/1;object-fit:cover;object-position:50% 40%;max-width:330px;width:100%}#av2 .w-richtext #mundo .dw-fig-map{max-width:1360px;width:100%}</style><div class='dw-section' id='inicio'><div class='dw-wrap'><div class='dw-kicker'>Aventureiros WAS · Montanhas</div><p class='dw-lead'>Gustavo Ziller era um empresário de tecnologia de Belo Horizonte quando um esgotamento o parou no meio do trânsito de São Paulo. Foi buscar outra vida nas montanhas: criou a série 7 Cumes, do Canal Off, para tentar subir a montanha mais alta de cada continente, e em 2021 se tornou o primeiro mineiro no cume do Everest.</p><div class='dw-grid2'><figure class='dw-fig gz-retrato'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5c9e2e79c7170afdb7facb74_Gustavo%20Ziller.jpg' loading='lazy' alt='Gustavo Ziller, de capacete laranja, óculos e barba grisalha, sorri ao lado de uma placa de metal no alto de uma montanha' class='dw-img'><figcaption class='dw-cap'>Gustavo Ziller num cume. Foto: acervo WAS.</figcaption></figure><div class='dw-facts'><div class='dw-fact-l'>Nome</div><div class='dw-fact-v'>Gustavo Ziller</div><div class='dw-fact-l'>Origem</div><div class='dw-fact-v'>Belo Horizonte (MG)</div><div class='dw-fact-l'>Ofício</div><div class='dw-fact-v'>Montanhista, empreendedor, escritor e apresentador</div><div class='dw-fact-l'>Na TV</div><div class='dw-fact-v'>Série 7 Cumes (Canal Off, desde 2015)</div><div class='dw-fact-l'>Everest</div><div class='dw-fact-v'>Cume em maio de 2021, o primeiro mineiro</div><div class='dw-fact-l'>Livros</div><div class='dw-fact-v'>Escalando Sonhos, Aconcágua, Kilimanjaro</div></div></div><div class='dw-nav'><a href='#quem-e' class='dw-nav-a'>Quem é</a><a href='#sete-cumes' class='dw-nav-a'>O projeto 7 Cumes</a><a href='#aconcagua' class='dw-nav-a'>Aconcágua</a><a href='#kilimanjaro' class='dw-nav-a'>Kilimanjaro</a><a href='#elbrus' class='dw-nav-a'>Elbrus</a><a href='#denali-vinson' class='dw-nav-a'>Denali e Vinson</a><a href='#everest' class='dw-nav-a'>Everest</a><a href='#hoje' class='dw-nav-a'>Hoje</a><a href='#mundo' class='dw-nav-a'>Mapa</a><a href='#linha-do-tempo' class='dw-nav-a'>Linha do tempo</a></div></div></div><div class='dw-alt' id='quem-e'><div class='dw-wrap'><h2 class='dw-h2'>Do escritório para a montanha</h2><p class='dw-p'>Gustavo Ziller nasceu em Belo Horizonte. Formou-se em Publicidade pela PUC Minas e fez um curso de produção digital de rádio e TV no Brighton College of Technology, na Inglaterra. O primeiro contato com a montanha veio no Exército, como tenente do 11º Batalhão de Infantaria de Montanha, em São João del-Rei.</p><p class='dw-p'>Ajudou a criar a Savassi FM e a Oi FM, teve uma produtora de vídeo e, em 2002, fundou com um amigo a Aorta, empresa de soluções para celulares e tablets com mais de cem funcionários, vendida ao Grupo.Mobi no começo de 2012. Foi colunista de tecnologia da Folha de S.Paulo e é empreendedor Endeavor.</p><p class='dw-p'>Em 2012, sofreu um colapso ao volante, em São Paulo, e recebeu o diagnóstico de esgotamento. Pouco depois passou cerca de 35 dias no Santuário do Annapurna, no Nepal. A caminhada até o acampamento-base virou o livro <em>Escalando Sonhos</em> (2015), financiado pelos leitores.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5ce709a5d63b6d905dce57b2_Aconcagua2_GZiller_Foto_Gabriel_Tarso%20-%20CROPPED.jpg' loading='lazy' alt='Um montanhista de mochila caminha por um vale largo e seco, entre montanhas de pedra, a caminho do Aconcágua' class='dw-img'><figcaption class='dw-cap'>Gustavo Ziller na aproximação do Aconcágua. Foto: Gabriel Tarso.</figcaption></figure></div></div><div class='dw-section' id='sete-cumes'><div class='dw-wrap'><h2 class='dw-h2'>O projeto 7 Cumes</h2><p class='dw-p'>A ideia era ousada para quem tinha acabado de começar: subir a montanha mais alta de cada um dos sete continentes, de preferência na primeira tentativa, e contar tudo numa série de TV. O plano original falava em 30 meses.</p><p class='dw-p'>A série <em>7 Cumes</em> estreou no Canal Off em abril de 2015, com o episódio do Aconcágua. Cada montanha virou um bloco de episódios, e as expedições viraram também livros, feitos com o fotógrafo Gabriel Tarso. O treino incluiu escaladas no Dedo de Deus, na Serra dos Órgãos.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5d29ec08b9b05d60743cd121_TreinoDedodeDeus_7CUMES_1.jpeg' loading='lazy' alt='Vista de dentro de uma fenda de rocha no Dedo de Deus, com mata e montanhas ao fundo' class='dw-img'><figcaption class='dw-cap'>Treino no Dedo de Deus, na Serra dos Órgãos (RJ), para o projeto 7 Cumes. Foto: acervo WAS.</figcaption></figure></div></div><div class='dw-alt' id='aconcagua'><div class='dw-wrap'><h2 class='dw-h2'>Aconcágua, a primeira</h2><p class='dw-p'>O primeiro cume do projeto foi o Aconcágua, o ponto mais alto das Américas, com quase 7 mil metros. Gustavo chegou ao topo em 15 de fevereiro de 2015, às 16h30, pela rota Normal, da face noroeste. A expedição virou o livro <em>Aconcágua</em> (2016), da coleção 7 Cumes.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5ce6f4586e7a9b5f08b09352_Aconcagua4_GZiller_Foto_Gabriel_Tarso%20-%20CROPPED.jpg' loading='lazy' alt='Um montanhista pequeno, de pé numa crista rochosa, diante de um mar de montanhas e neve no Aconcágua' class='dw-img'><figcaption class='dw-cap'>No Aconcágua, em 2015. Foto: Gabriel Tarso.</figcaption></figure></div></div><div class='dw-section' id='kilimanjaro'><div class='dw-wrap'><h2 class='dw-h2'>Kilimanjaro</h2><p class='dw-p'>Quatro meses depois, em 20 de junho de 2015, às 11h30, ele estava no topo do Kilimanjaro, na Tanzânia, a montanha mais alta da África. O livro <em>Kilimanjaro</em> foi lançado em maio de 2017 em Belo Horizonte, com prefácio do filho Mateus.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5ce70d6a987ecc1154c0abb4_Kilimanjaro7_Foto_Grabriel_Tarso%20-%20CROPPED.jpg' loading='lazy' alt='Gustavo Ziller, de gorro e barba, de perfil com a mochila, e o cume nevado do Kilimanjaro ao fundo' class='dw-img'><figcaption class='dw-cap'>A caminho do Kilimanjaro, em 2015. Foto: Gabriel Tarso.</figcaption></figure></div></div><div class='dw-alt' id='elbrus'><div class='dw-wrap'><h2 class='dw-h2'>Elbrus</h2><p class='dw-p'>Em 12 de setembro de 2015, às 11h52, veio o terceiro cume: o Elbrus, no Cáucaso russo, a montanha mais alta da Europa, com 5.642 metros. Foram três dos sete em menos de sete meses.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5ce709391f0a1cc3932b3bc4_Elbrus_Foto_Grabriel_Tarso.jpg' loading='lazy' alt='Uma cordada de quatro montanhistas sobe uma encosta de neve no Elbrus, com nuvens e montanhas ao fundo' class='dw-img'><figcaption class='dw-cap'>Subida do Elbrus, em 2015. Foto: Gabriel Tarso.</figcaption></figure></div></div><div class='dw-section' id='denali-vinson'><div class='dw-wrap'><h2 class='dw-h2'>Denali e Vinson</h2><p class='dw-p'>Depois o ritmo mudou. Em 2017, a equipe do 7 Cumes enfrentou o Denali, no Alasca, a montanha mais alta da América do Norte, em condições duras de tempo; os episódios foram ao ar em maio de 2018. Em seguida veio o maciço Vinson, na Antártica, que estreou no Canal Off em maio de 2019.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0793d6e9cd723a203a498a_denali-hero.jpg' loading='lazy' alt='O Denali, enorme e nevado, refletido no lago Wonder sob céu azul' class='dw-img'><figcaption class='dw-cap'>O Denali e o lago Wonder, no Alasca. Foto: Serviço Nacional de Parques dos EUA, domínio público, via Wikimedia Commons.</figcaption></figure></div></div><div class='dw-alt' id='everest'><div class='dw-wrap'><h2 class='dw-h2'>Everest</h2><p class='dw-p'>Em maio de 2021, na primeira tentativa, Gustavo chegou ao cume do Everest, a 8.849 metros. Foi o 26º brasileiro e o primeiro mineiro no topo do mundo. A expedição durou dois meses e teve de tudo: seis dias presos no Campo 2 por causa do ciclone Yaas e, ao que tudo indica, uma costela quebrada.</p><p class='dw-p'>A subida virou a última temporada da série e um novo livro, <em>Escalando sonhos: o que senti no topo do mundo</em>, lançado em 2026 pela editora Vestígio. Naquele ano, dos sete cumes, faltava só o da Oceania.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b099f550af545c459c58cd7_gz-everest.jpg' loading='lazy' alt='O Everest e as montanhas vizinhas, picos de rocha escura e neve, vistos de longe sob céu azul' class='dw-img'><figcaption class='dw-cap'>O Everest visto do Kala Patthar, no Nepal. Foto: Uwe Gille, CC BY-SA 3.0, via Wikimedia Commons.</figcaption></figure></div></div><div class='dw-section' id='hoje'><div class='dw-wrap'><h2 class='dw-h2'>Hoje</h2><p class='dw-p'>Gustavo soma mais de 30 expedições. Criou e apresenta o programa <em>Viver pra Valer</em>, na Globo Minas, desde 2024, comanda o videocast <em>Bucket List</em> e faz palestras para empresas sobre propósito e coragem para mudar de vida.</p><figure class='dw-fig'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5d29eb89e06f4c55f69b2846_Aconcagua5_GZiller_Foto_Gabriel_Tarso.jpg' loading='lazy' alt='Gustavo Ziller, de capuz e barba grisalha, num acampamento cheio de barracas coloridas no Aconcágua' class='dw-img'><figcaption class='dw-cap'>Num acampamento do Aconcágua. Foto: Gabriel Tarso.</figcaption></figure></div></div><div class='dw-alt' id='na-was'><div class='dw-wrap'><h2 class='dw-h2'>Na World Adventure Society</h2><p class='dw-p'>Gustavo Ziller é um dos aventureiros da WAS. Conheça as montanhas desta história e outros aventureiros que estiveram nelas.</p><div class='dw-cards'><a href='/destinations/mount-everest' class='ds-card ds-card-link'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b097fb570572da1eedc3c10_lugar-everest-hero.jpg' loading='lazy' alt='O Everest com neve no cume' class='ds-card-img'><div class='ds-card-body'><div class='ds-meta'>Montanha</div><h3 class='dw-card-h'>Everest</h3><p class='dw-card-p'>O ponto mais alto da Terra, 8.849 m.</p><div class='ds-more'>Conhecer o lugar</div></div></a><a href='/destinations/mount-elbrus' class='ds-card ds-card-link'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0983662e98e0441b69002f_lugar-elbrus-hero.jpg' loading='lazy' alt='Os dois cumes nevados do Elbrus' class='ds-card-img'><div class='ds-card-body'><div class='ds-meta'>Montanha</div><h3 class='dw-card-h'>Elbrus</h3><p class='dw-card-p'>O teto da Europa, no Cáucaso.</p><div class='ds-more'>Conhecer o lugar</div></div></a><a href='/destinations/vinson-massif' class='ds-card ds-card-link'><img src='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b09873a9536676430983235_lugar-vinson-hero.jpg' loading='lazy' alt='O maciço Vinson, coberto de gelo' class='ds-card-img'><div class='ds-card-body'><div class='ds-meta'>Montanha</div><h3 class='dw-card-h'>Maciço Vinson</h3><p class='dw-card-p'>O ponto mais alto da Antártica.</p><div class='ds-more'>Conhecer o lugar</div></div></a><a href='/aventureiros-e-exploradores/maximo-kausch' class='ds-card ds-card-link'><img src='https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5cfd9cc91c26ab3552068b39_500x500%20-%20Maximo%20Kausch.jpg' loading='lazy' alt='Maximo Kausch na montanha' class='ds-card-img'><div class='ds-card-body'><div class='ds-meta'>Aventureiros WAS</div><h3 class='dw-card-h'>Maximo Kausch</h3><p class='dw-card-p'>O recordista dos seis mil dos Andes, guia no Aconcágua.</p><div class='ds-more'>Ver o perfil</div></div></a></div></div></div><div class='dw-section' id='mundo'><div class='dw-wrap'><h2 class='dw-h2'>As montanhas no mapa</h2><p class='dw-p'>De Belo Horizonte ao Everest, passando pelos cinco continentes: os lugares da virada de Gustavo Ziller.</p><figure class='dw-fig-map'><figcaption class='dw-cap'>Montanhas de Gustavo Ziller. Mapa: World Adventure Society.</figcaption></figure></div></div><div class='dw-alt' id='linha-do-tempo'><div class='dw-wrap'><h2 class='dw-h2'>Linha do tempo</h2><div class='dw-tl'><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2002</div><div class='dw-tl-t'>Funda a Aorta, empresa de tecnologia para celulares.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2012</div><div class='dw-tl-t'>A Aorta é vendida. Depois de um esgotamento, vai ao Santuário do Annapurna, no Nepal.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2015</div><div class='dw-tl-t'>Lança Escalando Sonhos. Estreia o 7 Cumes. Cumes do Aconcágua (fevereiro), do Kilimanjaro (junho) e do Elbrus (setembro).</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2016</div><div class='dw-tl-t'>Lança o livro Aconcágua.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2017</div><div class='dw-tl-t'>Expedição ao Denali, no Alasca. Lança o livro Kilimanjaro.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2019</div><div class='dw-tl-t'>Os episódios do Vinson, na Antártica, vão ao ar.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2021</div><div class='dw-tl-t'>Cume do Everest, em maio: o primeiro mineiro no topo do mundo.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2024</div><div class='dw-tl-t'>Estreia o Viver pra Valer, na Globo Minas.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2026</div><div class='dw-tl-t'>Lança Escalando sonhos: o que senti no topo do mundo.</div></div></div></div></div><div class='dw-section' id='siga'><div class='dw-wrap'><h2 class='dw-h2'>Siga Gustavo Ziller</h2><p class='dw-p'>As expedições e os projetos dele estão nas redes.</p><div class='dw-btns'><a href='https://www.instagram.com/gziller/' class='dw-btn' target=_blank rel=noopener>Instagram</a><a href='https://www.youtube.com/channel/UC3b6XENg65dblcW4WArkKjQ' class='dw-btn' target=_blank rel=noopener>YouTube</a></div></div></div><div class='dw-alt' id='creditos'><div class='dw-wrap'><h2 class='dw-h2'>Créditos e fontes</h2><p class='dw-small'>Fotos: acervo WAS (retrato e Dedo de Deus); Gabriel Tarso (Aconcágua, Kilimanjaro e Elbrus); Serviço Nacional de Parques dos EUA (Denali), domínio público; Uwe Gille (Everest), CC BY-SA 3.0; estas duas via Wikimedia Commons. Mapa: World Adventure Society.</p><p class='dw-small'>Fontes: Revista Encontro (setembro de 2021); Exame (janeiro de 2012 e dezembro de 2019); Hoje em Dia (janeiro de 2018); AltaMontanha (abril de 2015); Extremos (2015 e 2017); Update or Die (setembro de 2015); Mountain Trip (julho de 2017); IstoÉ (maio de 2019); O Tempo (maio e junho de 2021); Por Dentro de Minas (maio de 2017); SouBH (julho de 2024); Correio Braziliense (agosto de 2026).</p></div></div><script type='application/ld+json'>{\"@context\": \"https://schema.org\", \"@type\": \"ProfilePage\", \"inLanguage\": \"pt-BR\", \"url\": \"https://www.worldadventuresociety.org/aventureiros-e-exploradores/gustavo-ziller\", \"name\": \"Gustavo Ziller: o empreendedor dos 7 cumes\", \"description\": \"Gustavo Ziller trocou a tecnologia pelas montanhas, criou a série 7 Cumes e foi o primeiro mineiro no Everest, em 2021. Vida, livros e cumes no mapa.\", \"image\": \"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5c9e2e79c7170afdb7facb74_Gustavo%20Ziller.jpg\", \"publisher\": {\"@type\": \"Organization\", \"name\": \"World Adventure Society (WAS)\", \"url\": \"https://www.worldadventuresociety.org/\"}, \"mainEntity\": {\"@type\": \"Person\", \"name\": \"Gustavo Ziller\", \"jobTitle\": \"Montanhista, empreendedor e apresentador\", \"image\": \"https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/5c9e2e79c7170afdb7facb74_Gustavo%20Ziller.jpg\", \"birthPlace\": \"Belo Horizonte, Minas Gerais, Brasil\", \"sameAs\": [\"https://www.instagram.com/gziller/\", \"https://x.com/gziller\", \"https://www.linkedin.com/in/gziller/\"], \"knowsAbout\": [\"Mountaineering\", \"Seven Summits\", \"Mount Everest\", \"Entrepreneurship\", \"Television\"]}}</script></div>",
+   "resumo": "Empreendedor de tecnologia que virou montanhista, criou a série 7 Cumes e foi o primeiro mineiro no cume do Everest, em 2021.",
+   "titulo-seo": "Gustavo Ziller: o empreendedor dos 7 cumes | WAS",
+   "descricao-seo": "Gustavo Ziller trocou a tecnologia pelas montanhas, criou a série 7 Cumes e foi o primeiro mineiro no Everest, em 2021. Vida, livros e cumes no mapa.",
+   "icone-do-cabecalho": {
+    "fileId": "6b0c6a073e4266c4b6151801",
+    "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6a073e4266c4b6151801_6b0c68bf3e4266c4b6149e11_perereca-cume.svg",
+    "alt": null
+   },
+   "name": "Gustavo Ziller",
+   "slug": "gustavo-ziller"
+  }
+ }
+]
