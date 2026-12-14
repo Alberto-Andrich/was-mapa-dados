@@ -42,6 +42,9 @@ const ROTA_DEST = '/v1/cms/destinos-home-1.json';
 const ROTA_EXPL = '/v1/cms/exploradores-home-1.json';
 // 14/12 (Alberto): Perrengues e Descobertas da home pela Cloudflare (antes a home baixava a pagina da colecao do Webflow)
 const ROTA_SERIE = '/v1/cms/serie-home-1.json';
+// 14/12 (Alberto): Biblioteca da home com TODOS os livros com capa (a lista do Webflow so trazia 100)
+const ROTA_LIVROS = '/v1/cms/livros-home-1.json';
+const ESTANTES = { c42b7d7eccdca26bf7b78515294b40d2: 'Autores da casa', da2960730b78536beeea6994a04f43df: 'Polos e gelo', f0cf54daa593a122924fa1bde9d51f39: 'Oceanos e navegação', b8aa2b5a1c74195e8f365637c432619e: 'Montanhas', '15c8e8d3e6624434e2e811519e37e284': 'Aviação', '9f21f68aefa99a1f2322fd7c8468c6b6': 'Sertão e povos indígenas', '9061f0b28f49b7c76d8cc55fe1f12d42': 'Ciência e natureza', cbc2c6ded2213135bd532655de6e64ca: 'Desertos e grandes travessias' };
 const LOCALES = { pt: '64deae2f4b5dc28b318084c2', en: '6b084c5316d65d07bf2c66dc', es: '6b084c5316d65d07bf2c66dd', fr: '6b0db0cbbd280a2da6c9d11f' };
 // rótulo original da opção no CMS (o script da home traduz a partir dele)
 const CONT_ORIG = { 'b1781d39465414bac2f2d14da0d8927e': 'América Central' };
@@ -117,6 +120,14 @@ async function serieHome(token, lg, c) {
   }).filter(x => x.s && x.n) };
 }
 
+async function livrosHome(token, lg) {
+  const itens = await todosPublicados(COLECOES.livros, token, LOCALES[lg] || LOCALES.pt);
+  return { v: 1, l: lg, gerado: new Date().toISOString(), itens: itens.filter(it => it.fieldData && it.fieldData['tem-capa-do-livro'] && it.fieldData.publicar !== false).map(it => {
+    const f = it.fieldData, c = f['img-thumb-1x1-600x600'] || {};
+    return { s: f.slug, n: f.name, a: f['autor-es'] || '', e: ESTANTES[f.estante] || '', pq: f['por-que-ler'] || '', c: c.url || '', i: f['edicao-em-portugues'] || '', cr: f['credito-da-foto-do-card'] || '', d: !!f['destaque-na-home'] };
+  }).filter(x => x.s && x.n && x.c) };
+}
+
 function json(obj, status = 200, extra = {}) {
   return new Response(JSON.stringify(obj), {
     status,
@@ -127,17 +138,17 @@ function json(obj, status = 200, extra = {}) {
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
-    const dest = url.pathname === ROTA_DEST, expl = url.pathname === ROTA_EXPL, serie = url.pathname === ROTA_SERIE;
-    if (url.pathname !== ROTA && !dest && !expl && !serie) return env.ASSETS.fetch(req);
+    const dest = url.pathname === ROTA_DEST, expl = url.pathname === ROTA_EXPL, serie = url.pathname === ROTA_SERIE, livros = url.pathname === ROTA_LIVROS;
+    if (url.pathname !== ROTA && !dest && !expl && !serie && !livros) return env.ASSETS.fetch(req);
     const sc = ['perrengues', 'descobertas'].includes(url.searchParams.get('c')) ? url.searchParams.get('c') : 'perrengues';
     if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503, { 'cache-control': 'no-store' });
     const lg = LOCALES[url.searchParams.get('l')] ? url.searchParams.get('l') : 'pt';
     const cache = caches.default;
-    const chave = new Request(url.origin + (dest ? ROTA_DEST + '?l=' + lg : expl ? ROTA_EXPL + '?c=2&l=' + lg : serie ? ROTA_SERIE + '?c=' + sc + '&l=' + lg : ROTA));
+    const chave = new Request(url.origin + (dest ? ROTA_DEST + '?l=' + lg : expl ? ROTA_EXPL + '?c=2&l=' + lg : serie ? ROTA_SERIE + '?c=' + sc + '&l=' + lg : livros ? ROTA_LIVROS + '?l=' + lg : ROTA));
     const guardado = await cache.match(chave);
     if (guardado) return guardado;
     try {
-      const corpo = serie ? await serieHome(env.WEBFLOW_TOKEN, lg, sc) : dest ? await destinosHome(env.WEBFLOW_TOKEN, lg) : expl ? await exploradoresHome(env.WEBFLOW_TOKEN, lg) : await montar(env.WEBFLOW_TOKEN);
+      const corpo = livros ? await livrosHome(env.WEBFLOW_TOKEN, lg) : serie ? await serieHome(env.WEBFLOW_TOKEN, lg, sc) : dest ? await destinosHome(env.WEBFLOW_TOKEN, lg) : expl ? await exploradoresHome(env.WEBFLOW_TOKEN, lg) : await montar(env.WEBFLOW_TOKEN);
       const resp = json(corpo, 200, { 'cache-control': `public, max-age=${CACHE_S}` });
       ctx.waitUntil(cache.put(chave, resp.clone()));
       return resp;

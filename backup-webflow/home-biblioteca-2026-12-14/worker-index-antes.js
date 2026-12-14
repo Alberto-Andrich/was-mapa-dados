@@ -1,0 +1,148 @@
+/* WAS · Worker was-mapa-dados com a rota de contagens do CMS (ligado em 13/12/2026, 14h55, por pedido do Alberto).
+   AINDA NÃO ESTÁ NO AR. Só entra quando o Alberto tiver criado o segredo WEBFLOW_TOKEN
+   (token SÓ DE LEITURA do CMS) e der a ordem. Ver dev/worker-cms/LEIA.md.
+
+   O que faz:
+   - GET /v1/cms/contagens-1.json → contagens tiradas direto da API do Webflow (itens PUBLICADOS),
+     com cache de 10 min na borda da Cloudflare. Formato no LEIA.
+   - Qualquer outro caminho → o mesmo de hoje: os arquivos estáticos do repositório (env.ASSETS).
+   - Sem o segredo, ou se a API falhar, a rota responde 503 {"erro":...} e o site usa o comportamento atual.
+   O token nunca sai do Worker: não vai para o navegador, nem para o repositório, nem para logs. */
+
+const SITE = '5c8fb586e1e6032286bcf1ef';
+const COLECOES = {
+  destinos: '6b0837c81c01a8c7356ac72e',
+  exploradores: '6b0837c0a87db1ef502abe95',
+  aventureiros: '64deae254b5dc28b3180428d',
+  livros: '64deae254b5dc28b318043cb',
+  fotos: '6b0864edea876988e92d6130',
+  galerias: '64deae254b5dc28b318043cd',
+  radar: '6b0980a99af63138cccd2430',
+  perrengues: '6b0a4414927d38441aee179b',
+  descobertas: '6b0aca1b35836e83e4c4dfc8',
+  filmes: '6b11bc15e113e6af2fe53f4d',
+  expedicoesHistoricas: '6b1914422cd4eee437582df2',
+  categoriasGuias: '6b1a5d8df97222441280ace6',
+  territorios: '64deae254b5dc28b31804340'
+};
+// Opções do campo Continente (Destinos) → rótulos atuais
+const CONTINENTES = {
+  'f4da0caf1f775c104b6fbc06bc609dd1': 'América do Sul',
+  'b1781d39465414bac2f2d14da0d8927e': 'América Central e Caribe',
+  '238e0940e5cb58e657aef7cd81ef2c80': 'América do Norte',
+  '8c4a3d02468585a110b74708155c59ae': 'Europa',
+  'd52c4bb953694d98fa3dccaf1a298af1': 'África',
+  '0a3cdd631394d6dfc8e90c02ad27061a': 'Ásia',
+  '001e999a9102628208e64ba8dbaa8d37': 'Oceania',
+  '3dee4ad1453cb4ddf175fb591c7b9ac8': 'Antártida'
+};
+const ROTA = '/v1/cms/contagens-1.json';
+// 13/12 18h05 (Alberto): lista de todos os destinos para o rodízio da home (o Webflow só põe 100 na lista da página)
+const ROTA_DEST = '/v1/cms/destinos-home-1.json';
+const ROTA_EXPL = '/v1/cms/exploradores-home-1.json';
+// 14/12 (Alberto): Perrengues e Descobertas da home pela Cloudflare (antes a home baixava a pagina da colecao do Webflow)
+const ROTA_SERIE = '/v1/cms/serie-home-1.json';
+const LOCALES = { pt: '64deae2f4b5dc28b318084c2', en: '6b084c5316d65d07bf2c66dc', es: '6b084c5316d65d07bf2c66dd', fr: '6b0db0cbbd280a2da6c9d11f' };
+// rótulo original da opção no CMS (o script da home traduz a partir dele)
+const CONT_ORIG = { 'b1781d39465414bac2f2d14da0d8927e': 'América Central' };
+const CACHE_S = 600;
+
+async function todosPublicados(colId, token, loc) {
+  const itens = [];
+  for (let off = 0; off < 5000; off += 100) {
+    const r = await fetch(`https://api.webflow.com/v2/collections/${colId}/items/live?limit=100&offset=${off}` + (loc ? `&cmsLocaleId=${loc}` : ''), {
+      headers: { authorization: `Bearer ${token}`, accept: 'application/json' }
+    });
+    if (!r.ok) throw new Error(`webflow ${r.status} em ${colId}`);
+    const j = await r.json();
+    itens.push(...(j.items || []));
+    const total = (j.pagination && j.pagination.total) || 0;
+    if (off + 100 >= total) break;
+  }
+  return itens;
+}
+
+const conta = (arr, f) => arr.reduce((m, it) => { for (const k of f(it)) if (k) m[k] = (m[k] || 0) + 1; return m; }, {});
+const lista = s => String(s || '').split(',').map(x => x.trim()).filter(Boolean);
+
+async function montar(token) {
+  const out = { v: 1, gerado: new Date().toISOString(), fonte: 'Webflow CMS (itens publicados)', total: {}, por: {} };
+  const dados = {};
+  await Promise.all(Object.entries(COLECOES).map(async ([nome, id]) => {
+    dados[nome] = await todosPublicados(id, token);
+    out.total[nome] = dados[nome].length;
+  }));
+  out.por.destinosPorContinente = conta(dados.destinos, it => [CONTINENTES[it.fieldData.continente] || 'sem continente']);
+  out.por.exploradoresPorCategoria = conta(dados.exploradores, it => lista(it.fieldData.categorias));
+  out.por.guiasPorCategoria = Object.fromEntries(dados.categoriasGuias.map(c => [c.fieldData.slug, (c.fieldData.guias || []).length]));
+  out.por.destinosSemCategoriaDeGuia = (() => {
+    const usados = new Set(dados.categoriasGuias.flatMap(c => c.fieldData.guias || []));
+    return dados.destinos.filter(d => !usados.has(d.id)).map(d => d.fieldData.slug);
+  })();
+  return out;
+}
+
+async function destinosHome(token, lg) {
+  const itens = await todosPublicados(COLECOES.destinos, token, LOCALES[lg] || LOCALES.pt);
+  return { v: 1, l: lg, gerado: new Date().toISOString(), itens: itens.map(it => {
+    const f = it.fieldData || {}, fo = f['foto-principal'] || {};
+    return { s: f.slug, n: f.name, c: CONT_ORIG[f.continente] || CONTINENTES[f.continente] || '', cat: f.categorias || '', r: f.resumo || '', f: fo.url || '', alt: fo.alt || f.name || '' };
+  }).filter(x => x.s && x.n) };
+}
+
+// Crédito da primeira figura do corpo (para cards sem crédito em ge-creditos): do primeiro trecho que cita autor/licença até o fim
+function credito(html) {
+  const m = /<figcaption[^>]*>([\s\S]*?)<\/figcaption>/i.exec(html || '');
+  if (!m) return '';
+  const t = m[1].replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+  const p = t.split(/(?<=\.)\s+/);
+  const i = p.findIndex(x => /(Foto|Photo|Fotograf|Domínio público|Dominio público|Domaine public|Public domain|CC[ -]?BY|CC0|Wikimedia|Imagem|Image)/i.test(x));
+  return i < 0 ? '' : p.slice(i).join(' ').slice(0, 200);
+}
+
+async function exploradoresHome(token, lg) {
+  const itens = await todosPublicados(COLECOES.exploradores, token, LOCALES[lg] || LOCALES.pt);
+  return { v: 1, l: lg, gerado: new Date().toISOString(), itens: itens.map(it => {
+    const f = it.fieldData || {}, fo = f['foto-principal'] || {};
+    return { s: f.slug, n: f.name, k: f['kicker-do-card'] || f.categorias || '', r: f.resumo || '', f: fo.url || '', alt: fo.alt || '', cr: credito(f.corpo) };
+  }).filter(x => x.s && x.n && x.f) };
+}
+
+async function serieHome(token, lg, c) {
+  const itens = await todosPublicados(COLECOES[c], token, LOCALES[lg] || LOCALES.pt);
+  return { v: 1, c, l: lg, gerado: new Date().toISOString(), itens: itens.map(it => {
+    const f = it.fieldData || {}, fo = f['foto-principal'] || {}, ic = f['icone-do-cabecalho'] || {};
+    const cl = /href="(https:\/\/commons\.wikimedia\.org[^"]+)"/.exec(f.corpo || '');
+    return { s: f.slug, n: f.name, r: f.resumo || '', m: f.quando || '', f: fo.url || '', alt: fo.alt || '', cr: (f['credito-da-foto-principal'] || '').replace(/^(Fotos?|Imagem|Gravura|Pintura|Ilustração|Litografia|Desenho|Mapa|Photo|Image)\s*:\s*/i, ''), cl: cl ? cl[1] : '', ic: ic.url || '' };
+  }).filter(x => x.s && x.n) };
+}
+
+function json(obj, status = 200, extra = {}) {
+  return new Response(JSON.stringify(obj), {
+    status,
+    headers: { 'content-type': 'application/json; charset=utf-8', 'access-control-allow-origin': '*', ...extra }
+  });
+}
+
+export default {
+  async fetch(req, env, ctx) {
+    const url = new URL(req.url);
+    const dest = url.pathname === ROTA_DEST, expl = url.pathname === ROTA_EXPL, serie = url.pathname === ROTA_SERIE;
+    if (url.pathname !== ROTA && !dest && !expl && !serie) return env.ASSETS.fetch(req);
+    const sc = ['perrengues', 'descobertas'].includes(url.searchParams.get('c')) ? url.searchParams.get('c') : 'perrengues';
+    if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503, { 'cache-control': 'no-store' });
+    const lg = LOCALES[url.searchParams.get('l')] ? url.searchParams.get('l') : 'pt';
+    const cache = caches.default;
+    const chave = new Request(url.origin + (dest ? ROTA_DEST + '?l=' + lg : expl ? ROTA_EXPL + '?c=2&l=' + lg : serie ? ROTA_SERIE + '?c=' + sc + '&l=' + lg : ROTA));
+    const guardado = await cache.match(chave);
+    if (guardado) return guardado;
+    try {
+      const corpo = serie ? await serieHome(env.WEBFLOW_TOKEN, lg, sc) : dest ? await destinosHome(env.WEBFLOW_TOKEN, lg) : expl ? await exploradoresHome(env.WEBFLOW_TOKEN, lg) : await montar(env.WEBFLOW_TOKEN);
+      const resp = json(corpo, 200, { 'cache-control': `public, max-age=${CACHE_S}` });
+      ctx.waitUntil(cache.put(chave, resp.clone()));
+      return resp;
+    } catch (e) {
+      return json({ erro: 'api indisponível' }, 503, { 'cache-control': 'no-store' });
+    }
+  }
+};
