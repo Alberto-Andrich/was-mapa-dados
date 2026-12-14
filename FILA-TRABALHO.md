@@ -76,3 +76,4 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 - Próximo da lista de prioridades depois disso: unificar perfis/expedições com mais de um mapa.
 
 - 14/12 17h50: Langsdorff publicado no espelho (Grandes exploradores, 4 línguas). Pendente: Alberto escolher livros para a Biblioteca (lista em dev/livros-langsdorff.md); depois ligar em livros-para-ler do perfil.
+- 14/12 18h20: Linhagem — Alberto definiu: critério = algo em comum (mesma área, mesmos lugares, mesmos objetivos ou mesmo país); a frase do card diz por que o explorador foi escolhido. Pediu 5 títulos (entregues 18h25); aguardando escolha do título e do perfil piloto.
