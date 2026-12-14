@@ -1,13 +1,14 @@
 /* livros-home 1.0.0 (14/12/2026, pedido do Alberto 13/12 20h47 e 14/12 00h33): Biblioteca da home com TODOS os livros com capa,
    lidos pelo Worker (/v1/cms/livros-home-1.json?l=), em vez da lista do Webflow (que so trazia 100 de ~465 e deixava de fora os livros "Destaque na home").
    Mesma regra de antes (era o script inline was-livros-home-js de 27/11): destaque sorteado entre os livros com "Destaque na home"; outros 4 de estantes diferentes;
-   imagem = mosaico da biblioteca (wasmosaicolivros, reaplicado depois de montar). Se o Worker falhar, usa os 100 da lista do Webflow, como antes.
+   imagem = mosaico da biblioteca (wasmosaicolivros) e selos de idioma (wasidiomas), os dois reaplicados depois de montar. Se o Worker falhar, usa os 100 da lista do Webflow, como antes.
    Desfazer: no rodape da home, voltar o bloco was-livros-home-js (copia em backup-webflow/home-biblioteca-2026-12-14). */
 (function(){
 var LG=(location.pathname.match(/^\/(en|es|fr)(?=\/|$)/)||[])[1]||'pt',PF=LG==='pt'?'':'/'+LG;
 var T={pt:{feat:'Em destaque',more:'Leia a análise'},en:{feat:'Featured',more:'Read the review'},es:{feat:'Destacado',more:'Lee el análisis'},fr:{feat:'À la une',more:'Lire l’analyse'}}[LG];
 var EST_FR={'Autores da casa':'Auteurs de la maison','Polos e gelo':'Pôles et glaces','Sertão e povos indígenas':'Sertão et peuples autochtones','Desertos e grandes travessias':'Déserts et grandes traversées','Oceanos e navegação':'Océans et navigation','Ciência e natureza':'Science et nature','Aviação':'Aviation','Montanhas':'Montagnes','Expedições':'Expéditions','Aventura':'Aventure','Natureza':'Nature','História':'Histoire'};
 var MOS='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b0a50c4115cd62fd3c4e1d9%2Fwasmosaicolivros-1.2.3.js';
+var IDI='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b095c288ab6cc6fb1061683%2Fwasidiomas-1.0.0.js';
 var root=document.getElementById('livros-home');if(!root)return;
 function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
@@ -41,9 +42,9 @@ function montar(){
  main.appendChild(pick);out.forEach(function(it){list.appendChild(it)});
  items.forEach(function(it){if(it!==pick&&out.indexOf(it)<0&&it.parentNode)it.parentNode.removeChild(it)});
  root.classList.add('lvh-ready');root.setAttribute('data-lvh-total',items.length);
- var sc=document.createElement('script');sc.src=MOS;document.body.appendChild(sc);
+ [MOS,IDI].forEach(function(u){var sc=document.createElement('script');sc.src=u;document.body.appendChild(sc)});
 }
-var to=new Promise(function(_,rej){setTimeout(function(){rej('tempo')},4000)});
+var to=new Promise(function(_,rej){setTimeout(function(){rej('tempo')},9000)});
 Promise.race([fetch('https://was-mapa-dados.albertoandrich.workers.dev/v1/cms/livros-home-1.json?l='+LG).then(function(r){if(!r.ok)throw r.status;return r.json()}),to]).then(function(j){
  var L=(j&&j.itens)||[];if(L.length<5)throw 'poucos';
  var old=[].slice.call(root.querySelectorAll('.lvh-item')),par=old.length?old[0].parentNode:root.querySelector('.lvh-items');if(!par)throw 'sem lista';
