@@ -18,3 +18,6 @@ Enquadramento (object-position) dos retratos nos cards: Mercator 50% 20%, Gusmã
 
 ## ajustes-1.0.4 (14/12, 00h40)
 Galerias de Fotos: foto ampliada com copia leve inexistente (404) volta ao original. Causa: script "fotos leves" do HEAD troca a foto escondida da galeria pela copia da Cloudflare; como ela nunca carrega, o fallback dele nao roda. 585 de 591 fotos de galeria nao tinham copia; o workflow fotos-galerias.yml gera as copias (lista ferramentas/fotos-leves/galerias-lista.txt). Loader wasrolagemmelhorar 1.0.9. Desfazer: voltar o loader para 1.0.8.
+
+## ajustes-1.0.5 (14/12, 01h00)
+Fernão Mendes Pinto: object-position 55% 25% (antes 55% 0%, cortava na boca em cards largos). Loader wasrolagemmelhorar 1.0.10. Desfazer: voltar o loader para 1.0.9.
