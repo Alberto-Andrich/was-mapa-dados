@@ -40,3 +40,5 @@ Mini mapa: título do mapa não passa por baixo do card; legenda e contador do c
 - 1.0.10 (complemento 14/12 10:10): no computador (≥992 px) o painel de cards do mini mapa fica mais largo: `--wf:clamp(260px,30%,340px)` (antes 200–254 px). Chip de título com `inset` ancorado à esquerda do painel. Desfazer: loader de volta a 1.0.14.
 
 - 1.0.11 (14/12 10h55): = 1.0.10 + perfis /explorers/: sorteia 4 livros entre todos os ligados (livros-para-ler) a cada carregamento; com 4 ou menos, só embaralha. Carregado pelo loader wasrolagemmelhorar 1.0.16. Desfazer: loader 1.0.15.
+
+- 1.0.12 (14/12 11h45): = 1.0.11 + seletor de vistas do mini mapa com 3+ opções quebra em linhas sem partir os nomes (travessias de Beto Pandiani). Loader wasrolagemmelhorar 1.0.17. Desfazer: loader 1.0.16.
