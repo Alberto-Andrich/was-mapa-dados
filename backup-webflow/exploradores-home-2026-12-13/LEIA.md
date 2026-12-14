@@ -11,7 +11,7 @@ A home tinha 136 cards fixos no HTML e o script gehomerodizio5 1.0.1 sorteava 5 
 - Fotos leves: as 55 que faltavam foram geradas pelo workflow novo .github/workflows/fotos-exploradores.yml (lista em ferramentas/fotos-leves/exploradores-lista.txt).
 
 ## Conferido no espelho
-Home PT: total 194, 5 cards, Frederick Cook (um dos 58 que não apareciam) sorteado, fotos leves carregando.
+Home PT: total 194, 5 cards, Frederick Cook (um dos 58 que não apareciam) sorteado, fotos leves carregando. Créditos: os 194 têm crédito (136 do ge-creditos, os outros da legenda do corpo). A chave de cache do Worker para esta rota é "?c=2&l=" (trocada para atualizar).
 
 ## Pendente
 Os 136 cards fixos continuam no HTML da home (escondidos). Tirá-los reduz o peso da página e o tráfego do Webflow, mas exige editar o bloco no Designer.
