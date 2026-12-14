@@ -596,3 +596,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 14/12 13h25: perfil de Roy Rudnick e Michelle Weiss com um mapa só (voltas + Latitude 70 + Expedição Patagônia), mini mapa v71 no template Aventureiros. Só espelho. LEIA: backup-webflow/roy-michelle-mapa-unico-2026-12-14/LEIA.md
 - 14/12 13h10: foto do Alberto na lista de aventureiros com o rosto no centro (ajustes 1.0.15, loader 1.0.20). Só espelho. Desfazer: loader 1.0.19.
 - 14/12 13h25: página Exploradores e Aventureiros: rosto do Alberto centrado na foto de fundo do card (ajustes 1.0.16, loader 1.0.21). Só espelho. Desfazer: loader 1.0.20.
+- 14/12 13h40: perfil de aventureiro de Gustavo Ziller atualizado pelo dossiê editorial, nas 4 línguas (novas seções Livros e Serra do Curral, Denali como tentativa, Annapurna 2013), mapa com status (mini mapa v72 no template Aventureiros). Só espelho. LEIA: backup-webflow/gustavo-ziller-2026-12-14/LEIA.md
