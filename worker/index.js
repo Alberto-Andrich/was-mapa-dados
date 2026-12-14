@@ -65,6 +65,29 @@ async function cruzamento(token) {
   }
   return { v: 1, gerado: new Date().toISOString(), livros: L.length, perfis: expl.length, lid: Object.fromEntries(L.map(b => [b.s, b.id])), itens: out };
 }
+// 14/12 12h10 (Alberto): livros nos perfis de aventureiros: os do proprio autor (ate 4, sorteio) e livros de temas ligados
+const ROTA_LPERF = '/v1/cms/livros-perfil-1.json';
+const CAT_EST = { polo: 'Polos e gelo', artic: 'Polos e gelo', antart: 'Polos e gelo', gelo: 'Polos e gelo', ocean: 'Oceanos e navegação', naveg: 'Oceanos e navegação', vela: 'Oceanos e navegação', mar: 'Oceanos e navegação', mergulh: 'Oceanos e navegação', montanh: 'Montanhas', escalad: 'Montanhas', alpin: 'Montanhas', avia: 'Aviação', voo: 'Aviação', sert: 'Sertão e povos indígenas', indigen: 'Sertão e povos indígenas', amazon: 'Sertão e povos indígenas', cienc: 'Ciência e natureza', natur: 'Ciência e natureza', cavern: 'Ciência e natureza', desert: 'Desertos e grandes travessias', travess: 'Desertos e grandes travessias' };
+async function livrosPerfil(token, lg, slug) {
+  const [av, ex, bib] = await Promise.all([todosPublicados(COLECOES.aventureiros, token, LOCALES.pt), todosPublicados(COLECOES.exploradores, token, LOCALES.pt), livrosBib(token, lg)]);
+  const a = av.find(i => i.fieldData && i.fieldData.slug === slug) || ex.find(i => i.fieldData && i.fieldData.slug === slug);
+  if (!a) return { v: 1, s: slug, autor: [], rel: [] };
+  const f = a.fieldData, nome = norm(f.name);
+  const ptBib = lg === 'pt' ? bib : await livrosBib(token, 'pt');
+  const autorPt = new Map(ptBib.itens.map(b => [b.s, norm(b.a)]));
+  const autor = bib.itens.filter(b => nome.includes(' ') && (autorPt.get(b.s) || '').includes(nome));
+  const meus = new Set(autor.map(b => b.s));
+  const e2 = ex.find(i => i.fieldData && i.fieldData.slug === slug);
+  const ids = new Set(e2 && Array.isArray(e2.fieldData['livros-para-ler']) ? e2.fieldData['livros-para-ler'] : []);
+  const livrosPt = await todosPublicados(COLECOES.livros, token, LOCALES.pt);
+  const ligados = new Set(livrosPt.filter(b => ids.has(b.id)).map(b => b.fieldData.slug));
+  const temas = new Set(autor.map(b => ptBib.itens.find(x => x.s === b.s)).filter(Boolean).map(b => b.e).filter(e => e && e !== 'Autores da casa'));
+  const txt = norm([f.categorias, f['kicker-do-card'], f.resumo, f['subtitulo'], f['frase-curta']].filter(Boolean).join(' '));
+  for (const k in CAT_EST) if (txt.includes(k)) temas.add(CAT_EST[k]);
+  const ePt = new Map(ptBib.itens.map(b => [b.s, b.e]));
+  const rel = bib.itens.filter(b => !meus.has(b.s) && b.f && (ligados.has(b.s) || temas.has(ePt.get(b.s)))).map(b => Object.assign({ lg: ligados.has(b.s) ? 1 : 0 }, b));
+  return { v: 1, s: slug, n: f.name, temas: [...temas], autor, rel };
+}
 const ESTANTES = { c42b7d7eccdca26bf7b78515294b40d2: 'Autores da casa', da2960730b78536beeea6994a04f43df: 'Polos e gelo', f0cf54daa593a122924fa1bde9d51f39: 'Oceanos e navegação', b8aa2b5a1c74195e8f365637c432619e: 'Montanhas', '15c8e8d3e6624434e2e811519e37e284': 'Aviação', '9f21f68aefa99a1f2322fd7c8468c6b6': 'Sertão e povos indígenas', '9061f0b28f49b7c76d8cc55fe1f12d42': 'Ciência e natureza', cbc2c6ded2213135bd532655de6e64ca: 'Desertos e grandes travessias' };
 const LOCALES = { pt: '64deae2f4b5dc28b318084c2', en: '6b084c5316d65d07bf2c66dc', es: '6b084c5316d65d07bf2c66dd', fr: '6b0db0cbbd280a2da6c9d11f' };
 // rótulo original da opção no CMS (o script da home traduz a partir dele)
@@ -168,6 +191,7 @@ export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
     const dest = url.pathname === ROTA_DEST, expl = url.pathname === ROTA_EXPL, serie = url.pathname === ROTA_SERIE, livros = url.pathname === ROTA_LIVROS, bib = url.pathname === ROTA_BIB;
+    if (url.pathname === ROTA_LPERF) { if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503); const sl = (url.searchParams.get('s') || '').replace(/[^a-z0-9-]/g, '').slice(0, 80), lgp = LOCALES[url.searchParams.get('l')] ? url.searchParams.get('l') : 'pt'; const ch = new Request(url.origin + ROTA_LPERF + '?s=' + sl + '&l=' + lgp + '&c=1'); const g = await caches.default.match(ch); if (g) return g; try { const r = json(await livrosPerfil(env.WEBFLOW_TOKEN, lgp, sl), 200, { 'cache-control': 'public, max-age=' + CACHE_S }); ctx.waitUntil(caches.default.put(ch, r.clone())); return r; } catch (e) { return json({ erro: 'api indisponível' }, 503, { 'cache-control': 'no-store' }); } }
     if (url.pathname === ROTA_CRUZ) { if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503); try { return json(await cruzamento(env.WEBFLOW_TOKEN), 200, { 'cache-control': 'no-store' }); } catch (e) { return json({ erro: String(e.message || e) }, 503, { 'cache-control': 'no-store' }); } }
     if (url.pathname !== ROTA && !dest && !expl && !serie && !livros && !bib) return env.ASSETS.fetch(req);
     const sc = ['perrengues', 'descobertas'].includes(url.searchParams.get('c')) ? url.searchParams.get('c') : 'perrengues';
