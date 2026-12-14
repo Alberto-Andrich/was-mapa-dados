@@ -109,7 +109,7 @@ async function exploradoresHome(token, lg) {
   const itens = await todosPublicados(COLECOES.exploradores, token, LOCALES[lg] || LOCALES.pt);
   return { v: 1, l: lg, gerado: new Date().toISOString(), itens: itens.map(it => {
     const f = it.fieldData || {}, fo = f['foto-principal'] || {};
-    return { s: f.slug, n: f.name, k: f['kicker-do-card'] || f.categorias || '', r: f.resumo || '', f: fo.url || '', alt: fo.alt || '', cr: credito(f.corpo) };
+    return { s: f.slug, n: f.name, k: f['kicker-do-card'] || f.categorias || '', r: f.resumo || '', f: fo.url || '', alt: fo.alt || '', cr: credito(f.corpo), p: f.paises || '', o: f.ordem == null ? '' : String(f.ordem), d: f['publicado-em'] || '' };
   }).filter(x => x.s && x.n && x.f) };
 }
 
@@ -154,7 +154,7 @@ export default {
     if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503, { 'cache-control': 'no-store' });
     const lg = LOCALES[url.searchParams.get('l')] ? url.searchParams.get('l') : 'pt';
     const cache = caches.default;
-    const chave = new Request(url.origin + (dest ? ROTA_DEST + '?l=' + lg : expl ? ROTA_EXPL + '?c=2&l=' + lg : serie ? ROTA_SERIE + '?c=' + sc + '&l=' + lg : livros ? ROTA_LIVROS + '?l=' + lg : bib ? ROTA_BIB + '?l=' + lg : ROTA));
+    const chave = new Request(url.origin + (dest ? ROTA_DEST + '?l=' + lg : expl ? ROTA_EXPL + '?c=3&l=' + lg : serie ? ROTA_SERIE + '?c=' + sc + '&l=' + lg : livros ? ROTA_LIVROS + '?l=' + lg : bib ? ROTA_BIB + '?l=' + lg : ROTA));
     const guardado = await cache.match(chave);
     if (guardado) return guardado;
     try {
