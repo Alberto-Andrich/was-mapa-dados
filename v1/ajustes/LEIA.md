@@ -9,3 +9,6 @@ Desfazer: aplicar de novo o wasrolagemmelhorar 1.0.4 e publicar só o espelho.
 
 ## ajustes-1.0.1 (13/12, 20h55)
 Selos de idioma no tema escuro: contorno completo (a borda de baixo sumia desde o tema 1.1.27) e mais contraste (contorno #9aa3ad, texto branco; o original em cinza-claro com texto escuro). Loader wasrolagemmelhorar 1.0.6. Desfazer: aplicar de novo o 1.0.5.
+
+## ajustes-1.0.2 (13/12, 22h25)
+Foto do Mungo Park nos cards (ex.: seção Rios e grandes descidas) com object-position 50% 8%, para mostrar o rosto. Loader wasrolagemmelhorar 1.0.7. Desfazer: aplicar de novo o 1.0.6.
