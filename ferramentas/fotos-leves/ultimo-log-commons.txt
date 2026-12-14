@@ -1,4 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 197; faltam: 0
-novas: 0 prontas: 198 erros: 0
+lista: 199; faltam: 2
+ok A_partida_da_Expedi__o_Langsdorff__no_Rio_Tiet_-24b84be9 (1920, 1381)
+ok Hercule_Florence___Langsdorff___1827_-c7ad73d2 (1920, 2156)
+novas: 2 prontas: 200 erros: 0
