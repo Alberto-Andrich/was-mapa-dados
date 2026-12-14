@@ -6,7 +6,8 @@ Critério: primeiro o que destrava o lançamento ou deixa o site incoerente; dep
 1. [x] 14/12 14h40: OK dado. Liberados: Neste dia (129 + lotes por mês), 30 Recordes + categoria Mergulho e profundezas, Linha do tempo grupos A a D (E depois).
 2. 6 aventureiros com Publicar desligado: tirar as páginas do ar (rascunho, sem apagar) ou manter.
 
-## B. Coerência do site
+## B.
+- **(prioritário, pedido 14/12 14h42) Painéis com cor de fundo sobre outro fundo.** Exemplo: perfil Coronel Leite (/aventureiros-e-exploradores/coronel-leite) — o painel branco do conteúdo encosta no topo e embaixo do fundo bege, sem moldura. Preferência de Alberto: o painel inteiro com uma cor só. Se houver razão para manter o painel interno, ele fica emoldurado: margens laterais e também uma faixa em cima e outra embaixo, iguais entre si e bem mais finas que as laterais. Fazer: levantar por amostragem os modelos de página com esse caso, propor a regra (cor única ou moldura) e aplicar via ajustes. Coerência do site
 3. Um mapa por perfil: conferir os outros aventureiros e expedições com mais de um mapa e unificar.
 4. Perfis de exploradores com livros publicados: separar "Livros de <nome>" do "Para ler".
 
