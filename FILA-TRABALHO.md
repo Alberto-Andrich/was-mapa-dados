@@ -25,4 +25,13 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 2. Depois: avaliar o mesmo para as páginas de coleção (listas do Webflow limitadas a 100 itens por lista).
 3. (Alberto, 20h50) Levar a solução do Cloudflare para o SITE TODO: mapear todas as listas de coleções CMS (home, páginas de coleção e outras páginas) que dependem do limite de 100 itens do Webflow (sorteios, listagens, contagens) e passar cada uma a ler a coleção inteira pelo Worker. Primeiro a análise (lista de onde acontece), depois uma de cada vez.
 4. (Alberto, 20h49) Selos de idioma dos livros: borda de baixo e contraste também no tema escuro (feito em ajustes-1.0.1; conferir em vários livros e idiomas).
-5. (Alberto, 21h30) Depois da fila: caprichar no perfil de aventureiro da WAS de Vicente Albanês (mergulhador, instrutor, pioneiro do mergulho adaptado no Brasil; reportagens no Fantástico e talvez Jornal Nacional). Pesquisar em fontes fidedignas antes de escrever.
+5. (Alberto, 21h30) Depois da fila: caprichar no perfil de aventureiro da WAS de Vicente Albanez (mergulhador, instrutor, pioneiro do mergulho adaptado no Brasil; reportagens no Fantástico e talvez Jornal Nacional). Pesquisar em fontes fidedignas antes de escrever.
+
+## Fila de CONTEÚDO (Alberto, 13/12 21h49), nesta ordem, depois das tarefas técnicas em andamento
+1. Perfil de aventureiro da WAS: Vicente Albanez (mergulho adaptado).
+2. Heróis Invisíveis: novos perfis (Raymond Dart, Klaus Schmidt, Tom Dillehay, George Bass, Alceu Ranzi, Sammy Kogvik) e seguir ampliando.
+3. Bonpland: ligar o perfil a Havana.
+4. Neste dia: devolver ao ar os 129 fatos retirados (foto + contexto + data conferida), lista em backup-webflow/neste-dia-113-2026-12-13/PENDENTES-SEM-FOTO.md.
+5. Neste dia: lotes de março a dezembro (todos os dias com 3 fatos ou mais; hoje 105 de 366 dias).
+6. Neste dia: trocar as fotos pequenas restantes (Tham Luang, Weddell) quando houver melhor.
+7. Retratos ilustrados: quando o Alberto mandar as ilustrações (9 nomes em RETRATOS-PARA-ILUSTRAR.md), trocar nos fatos e perfis; Cherry-Garrard já aprovado.
