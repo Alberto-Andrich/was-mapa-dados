@@ -20,7 +20,7 @@ function go(){var box=document.querySelector('#grandes-exploradores-home .dw-car
   var it=(res[0]&&res[0].itens)||[];if(it.length<N)throw 'poucos';var cr=res[1]||{};
   var esc5=mist(it.slice()).slice(0,N);
   [].forEach.call(box.querySelectorAll('.dw-card'),function(c){c.remove()});
-  esc5.forEach(function(x){var c=cr[x.s];box.appendChild(card(x,c&&(c[L]||c.pt)))});
+  esc5.forEach(function(x){var c=cr[x.s];box.appendChild(card(x,(c&&(c[L]||c.pt))||x.cr))});
   box.setAttribute('data-ge-total',it.length)
  }).catch(function(){antigo()})}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();})();
