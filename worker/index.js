@@ -56,10 +56,11 @@ async function cruzamento(token) {
   for (const it of expl) {
     const f = it.fieldData || {}, corpo = f.corpo || '', txt = ' ' + norm(corpo) + ' ';
     const refs = new Set(Array.isArray(f['livros-para-ler']) ? f['livros-para-ler'] : f['livros-para-ler'] ? [f['livros-para-ler']] : []);
-    const nome = norm(f.name).split(' ').filter(w => w.length > 3);
-    const titulo = L.filter(b => !refs.has(b.id) && txt.includes(' ' + b.nn + ' ')).map(b => b.s);
-    const autor = L.filter(b => !refs.has(b.id) && !titulo.includes(b.s) && nome.length && nome.slice(-1)[0] && b.a.includes(nome.slice(-1)[0]) && (nome.length < 2 || b.a.includes(nome[0]))).map(b => b.s);
-    const em = [...new Set([...corpo.matchAll(/<(em|i|cite)\b[^>]*>([\s\S]*?)<\/\1>/gi)].map(m => m[2].replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').trim()).filter(t => t.length >= 10 && t.split(' ').length >= 2 && !L.some(b => norm(t) === b.nn)))].slice(0, 12);
+    const nf = norm(f.name), emRaw = [...corpo.matchAll(/<(em|i|cite)\b[^>]*>([\s\S]*?)<\/\1>/gi)].map(m => m[2].replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').trim());
+    const emN = emRaw.map(t => ' ' + norm(t) + ' ');
+    const titulo = L.filter(b => !refs.has(b.id) && (b.nn.includes(' ') || b.nn.length >= 10) && emN.some(t => t.includes(' ' + b.nn + ' '))).map(b => b.s);
+    const autor = L.filter(b => !refs.has(b.id) && !titulo.includes(b.s) && nf.includes(' ') && b.a.includes(nf)).map(b => b.s);
+    const em = [...new Set(emRaw.filter((t, i) => t.length >= 10 && t.split(' ').length >= 2 && !L.some(b => emN[i].includes(' ' + b.nn + ' '))))].slice(0, 12);
     if (titulo.length || autor.length || em.length) out.push({ s: f.slug, n: f.name, ja: refs.size, titulo, autor, em });
   }
   return { v: 1, gerado: new Date().toISOString(), livros: L.length, perfis: expl.length, itens: out };
