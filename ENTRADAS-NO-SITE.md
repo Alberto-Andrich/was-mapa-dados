@@ -595,3 +595,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 14/12 13h00: perfis de aventureiros ganharam as seções 'Livros de <nome>' e 'Para ler' (perfil-livros 1.0.1, rota /v1/cms/livros-perfil-1.json; rodapé do template Aventureiros); foto do Alberto quadrada na lista de aventureiros (ajustes 1.0.14, loader 1.0.19). Só espelho.
 - 14/12 13h25: perfil de Roy Rudnick e Michelle Weiss com um mapa só (voltas + Latitude 70 + Expedição Patagônia), mini mapa v71 no template Aventureiros. Só espelho. LEIA: backup-webflow/roy-michelle-mapa-unico-2026-12-14/LEIA.md
 - 14/12 13h10: foto do Alberto na lista de aventureiros com o rosto no centro (ajustes 1.0.15, loader 1.0.20). Só espelho. Desfazer: loader 1.0.19.
+- 14/12 13h25: página Exploradores e Aventureiros: rosto do Alberto centrado na foto de fundo do card (ajustes 1.0.16, loader 1.0.21). Só espelho. Desfazer: loader 1.0.20.
