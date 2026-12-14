@@ -4,6 +4,8 @@ Critério: primeiro o que destrava o lançamento ou deixa o site incoerente; dep
 
 ## A. Decisões do Alberto (rápidas, destravam trabalho)
 1. [x] 14/12 14h40: OK dado. Liberados: Neste dia (129 + lotes por mês), 30 Recordes + categoria Mergulho e profundezas, Linha do tempo grupos A a D (E depois).
+2a. Continue a aventura → linhagem de 6 grandes exploradores: título, critério, frase do card e perfil piloto (dissertação entregue 14/12 16h).
+2b. Langsdorff: escolher livros para a Biblioteca (dev/livros-langsdorff.md).
 2. 6 aventureiros com Publicar desligado: tirar as páginas do ar (rascunho, sem apagar) ou manter.
 
 ## B.
@@ -11,6 +13,7 @@ Critério: primeiro o que destrava o lançamento ou deixa o site incoerente; dep
 - [x] 14/12 15h45 feito (ajustes 1.0.18) — **(prioritário, pedido 14/12 14h46) Seções das páginas: espaço, cor alternada, sem sombra, marcador vermelho.** Exemplo: perfil Alcides Falanghe e Tatiana Zanardi (/aventureiros-e-exploradores/alcides-falanghe-e-tatiana-zanardi). (1) Todo título de seção tem espaço até a borda superior do seu painel, como em "Continue a aventura"; "Outros exploradores e aventureiros" está colado no topo. (2) Sem sombra (drop shadow) entre seções da mesma página (há uma entre "Outros exploradores e aventureiros" e "Continue a aventura"). (3) Seções vizinhas sempre com cores alternadas, para separar. (4) O marcador vertical dos títulos de seção é sempre vermelho; em "Outros exploradores e aventureiros" está cinza. Fazer junto com o item dos painéis emoldurados: amostragem dos modelos, regra única, aplicar via ajustes.
 - [x] 14/12 15h45 feito (ajustes 1.0.18) — **(prioritário, pedido 14/12 14h42) Painéis com cor de fundo sobre outro fundo.** Exemplo: perfil Coronel Leite (/aventureiros-e-exploradores/coronel-leite) — o painel branco do conteúdo encosta no topo e embaixo do fundo bege, sem moldura. Preferência de Alberto: o painel inteiro com uma cor só. Se houver razão para manter o painel interno, ele fica emoldurado: margens laterais e também uma faixa em cima e outra embaixo, iguais entre si e bem mais finas que as laterais. Fazer: levantar por amostragem os modelos de página com esse caso, propor a regra (cor única ou moldura) e aplicar via ajustes. Coerência do site
 3. Um mapa por perfil: conferir os outros aventureiros e expedições com mais de um mapa e unificar.
+4a. Outros exploradores e aventureiros: frase (resumo) sob o nome; escrever as que faltam.
 4. Perfis de exploradores com livros publicados: separar "Livros de <nome>" do "Para ler".
 
 ## C. Conteúdo muito visível
