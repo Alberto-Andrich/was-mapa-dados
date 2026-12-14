@@ -1,0 +1,55 @@
+/* livros-home 1.0.0 (14/12/2026, pedido do Alberto 13/12 20h47 e 14/12 00h33): Biblioteca da home com TODOS os livros com capa,
+   lidos pelo Worker (/v1/cms/livros-home-1.json?l=), em vez da lista do Webflow (que so trazia 100 de ~465 e deixava de fora os livros "Destaque na home").
+   Mesma regra de antes (era o script inline was-livros-home-js de 27/11): destaque sorteado entre os livros com "Destaque na home"; outros 4 de estantes diferentes;
+   imagem = mosaico da biblioteca (wasmosaicolivros, reaplicado depois de montar). Se o Worker falhar, usa os 100 da lista do Webflow, como antes.
+   Desfazer: no rodape da home, voltar o bloco was-livros-home-js (copia em backup-webflow/home-biblioteca-2026-12-14). */
+(function(){
+var LG=(location.pathname.match(/^\/(en|es|fr)(?=\/|$)/)||[])[1]||'pt',PF=LG==='pt'?'':'/'+LG;
+var T={pt:{feat:'Em destaque',more:'Leia a análise'},en:{feat:'Featured',more:'Read the review'},es:{feat:'Destacado',more:'Lee el análisis'},fr:{feat:'À la une',more:'Lire l’analyse'}}[LG];
+var EST_FR={'Autores da casa':'Auteurs de la maison','Polos e gelo':'Pôles et glaces','Sertão e povos indígenas':'Sertão et peuples autochtones','Desertos e grandes travessias':'Déserts et grandes traversées','Oceanos e navegação':'Océans et navigation','Ciência e natureza':'Science et nature','Aviação':'Aviation','Montanhas':'Montagnes','Expedições':'Expéditions','Aventura':'Aventure','Natureza':'Nature','História':'Histoire'};
+var MOS='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b0a50c4115cd62fd3c4e1d9%2Fwasmosaicolivros-1.2.3.js';
+var root=document.getElementById('livros-home');if(!root)return;
+function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function vis(el){return el&&!el.classList.contains('w-condition-invisible')&&!el.classList.contains('w-dyn-bind-empty')}
+function item(x){var d=document.createElement('div');d.setAttribute('role','listitem');d.className='lvh-item w-dyn-item';
+ d.innerHTML='<a data-slug="'+esc(x.s)+'" href="'+PF+'/indicacoes-de-literatura" class="lvh-link w-inline-block"><div class="lvh-fig"><img src="'+esc(x.c)+'" loading="lazy" alt="'+esc(x.n)+'" class="lvh-capa"></div><div class="lvh-txt"><div class="lvh-meta">'+esc(x.e)+'</div><h3 class="lvh-nome">'+esc(x.n)+'</h3><div class="lvh-autor">'+esc(x.a)+'</div><p class="lvh-pq">'+esc(x.pq)+'</p><div data-idiomas="'+esc(x.i)+'" class="lvh-idiomas"></div>'+(x.cr?'<div data-lvh="cred">'+esc(x.cr)+'</div>':'')+(x.d?'<div class="lvh-mais"></div>':'')+'</div></a>';return d}
+function montar(){
+ if(LG==='fr')[].forEach.call(root.querySelectorAll('.lvh-meta'),function(e){var k=e.textContent.trim();if(EST_FR[k])e.textContent=EST_FR[k]});
+ var items=[].slice.call(root.querySelectorAll('.lvh-item'));
+ if(!items.length){var f=document.getElementById('faixa-livros');(f||root).style.display='none';return}
+ var main=root.querySelector('.lvh-main'),list=root.querySelector('.lvh-list');
+ items.forEach(function(it){
+  var a=it.querySelector('.lvh-link'),s=a&&a.getAttribute('data-slug');
+  if(a&&s){var b=(a.getAttribute('href')||'').replace(/\/$/,'');if(!b||b==='#'||b.charAt(0)!=='/')b=PF+'/indicacoes-de-literatura';if(b.slice(-s.length-1)!=='/'+s)b+='/'+s;a.setAttribute('href',b);a.setAttribute('data-livro',s)}
+  var fo=it.querySelector('.lvh-foto'),ca=it.querySelector('.lvh-capa');
+  if(!fo||!vis(fo)||!fo.getAttribute('src')){if(fo)fo.parentNode.removeChild(fo);fo=null;it.classList.add('is-capa')}
+  var tgt=fo||(vis(ca)?ca:null);if(tgt)tgt.classList.add('dw-card-img');
+  [].forEach.call(it.querySelectorAll('img'),function(im){im.removeAttribute('sizes');if(window.WASLEVEIMG)WASLEVEIMG(im,960)});
+  var id=it.querySelector('.lvh-idiomas'),v=id&&(id.getAttribute('data-idiomas')||'').trim();
+  if(id){if(v){id.textContent=v;id.setAttribute('data-bib','selo')}else id.parentNode.removeChild(id)}
+  var cr=it.querySelector('[data-lvh=cred]');if(cr){cr.setAttribute('data-bib','cred');cr.classList.remove('w-dyn-bind-empty')}
+  var m=it.querySelector('.lvh-mais');it._feat=vis(m);if(m)m.textContent=T.more+' →';
+ });
+ var feats=shuffle(items.filter(function(it){return it._feat})),pick=feats[0]||shuffle(items.slice())[0];
+ var rest=shuffle(items.filter(function(it){return it!==pick})),out=[],shelves={},shelf=function(it){var e=it.querySelector('.lvh-meta');return e?e.textContent.trim():''};
+ shelves[shelf(pick)]=1;
+ rest.forEach(function(it){if(out.length<4&&!shelves[shelf(it)]){shelves[shelf(it)]=1;out.push(it)}});
+ rest.forEach(function(it){if(out.length<4&&out.indexOf(it)<0)out.push(it)});
+ pick.classList.add('is-main');
+ var me=pick.querySelector('.lvh-meta');if(me){var bb=document.createElement('b');bb.textContent=T.feat;me.insertBefore(document.createTextNode('  ·  '),me.firstChild);me.insertBefore(bb,me.firstChild)}
+ main.appendChild(pick);out.forEach(function(it){list.appendChild(it)});
+ items.forEach(function(it){if(it!==pick&&out.indexOf(it)<0&&it.parentNode)it.parentNode.removeChild(it)});
+ root.classList.add('lvh-ready');root.setAttribute('data-lvh-total',items.length);
+ var sc=document.createElement('script');sc.src=MOS;document.body.appendChild(sc);
+}
+var to=new Promise(function(_,rej){setTimeout(function(){rej('tempo')},4000)});
+Promise.race([fetch('https://was-mapa-dados.albertoandrich.workers.dev/v1/cms/livros-home-1.json?l='+LG).then(function(r){if(!r.ok)throw r.status;return r.json()}),to]).then(function(j){
+ var L=(j&&j.itens)||[];if(L.length<5)throw 'poucos';
+ var old=[].slice.call(root.querySelectorAll('.lvh-item')),par=old.length?old[0].parentNode:root.querySelector('.lvh-items');if(!par)throw 'sem lista';
+ old.forEach(function(e){e.parentNode.removeChild(e)});
+ /* so o destaque e 4 vao para a tela: sorteia antes para nao criar 400 elementos */
+ var f=shuffle(L.filter(function(x){return x.d})),r=shuffle(L.filter(function(x){return !x.d})),sel=(f.length?[f[0]]:[]).concat(r.slice(0,60));
+ sel.forEach(function(x){par.appendChild(item(x))});montar();root.setAttribute('data-lvh-total',L.length);
+}).catch(function(){montar()});
+})();
