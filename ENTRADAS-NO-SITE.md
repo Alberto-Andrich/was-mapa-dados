@@ -572,3 +572,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 13/12 20h30: mini mapas em tela cheia na altura toda e com a ficha mais larga (ajustes-1.0.0, wasrolagemmelhorar 1.0.5), em todo o espelho.
 - 13/12 20h45: Neste dia, lote de fevereiro: +26 fatos (818 → 844), todos os dias de fevereiro com 3 ou mais; dados pelo Worker, sem mexer no Webflow.
 - 13/12 20h48: 11 reportagens passaram para o mini mapa v68 (ficha fixa), espelho.
+- 13/12 21h30: Grandes exploradores da home sorteados entre os 194 do CMS (Worker exploradores-home-1, gehomerodizio5 2.0.0), espelho.
