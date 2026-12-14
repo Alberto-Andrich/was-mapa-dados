@@ -11,3 +11,8 @@ Desfazer: isDraft=false nos 6 itens e publicar o espelho.
 
 ## 14/12 19h15 — Publicação do subdomínio
 - Publicado o subdomínio com os 6 em rascunho, mas as páginas continuam no ar (ex.: vicente-albanez). No Webflow, pôr em rascunho não retira a versão já publicada (de 2023). Retirar exige "unpublish" do item, que tira do site oficial também; aguardando ordem do Alberto.
+
+## 14/12 19h25 — Despublicados (ordem do Alberto: "Pode")
+- unpublish_collection_items nos 6 itens. Isso tira as páginas do site oficial também. Nada foi apagado; os itens seguem como rascunho no CMS.
+- Amostra: vicente-albanez e bruno-vargas dão 404 no subdomínio.
+- Desfazer: isDraft=false (e publicar=true) nos 6 itens, nos 4 idiomas, e publicar.
