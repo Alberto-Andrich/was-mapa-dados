@@ -61,7 +61,7 @@ async function cruzamento(token) {
     const titulo = L.filter(b => !refs.has(b.id) && (b.nn.includes(' ') || b.nn.length >= 10) && emN.some(t => t.includes(' ' + b.nn + ' '))).map(b => b.s);
     const autor = L.filter(b => !refs.has(b.id) && !titulo.includes(b.s) && nf.includes(' ') && b.a.includes(nf)).map(b => b.s);
     const em = [...new Set(emRaw.filter((t, i) => t.length >= 10 && t.split(' ').length >= 2 && !L.some(b => emN[i].includes(' ' + b.nn + ' '))))].slice(0, 12);
-    if (titulo.length || autor.length || em.length) out.push({ s: f.slug, n: f.name, ja: refs.size, titulo, autor, em });
+    out.push({ s: f.slug, n: f.name, ja: refs.size, r: L.filter(b => refs.has(b.id)).map(b => b.s), titulo, autor, em });
   }
   return { v: 1, gerado: new Date().toISOString(), livros: L.length, perfis: expl.length, itens: out };
 }
