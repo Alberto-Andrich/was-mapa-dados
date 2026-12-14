@@ -204,3 +204,6 @@ Causa: 27 dos 30 heróis estavam no herois.json sem resumo e sem foto (os perfis
 Correção: herois-1.0.1.js. Resumo, foto e "publicado" vêm do CMS pelo Worker (exploradores-home-1) quando faltam no herois.json; campo ausente não quebra mais a lista. Rodapé da página 6b1ed8bdc9fcd0593566d25b aponta para 1.0.1. Publicado só no espelho.
 Conferido no espelho (PT): 30 de 30 perfis, 30 cards, fotos carregando (as de baixo carregam ao rolar).
 Desfazer: no rodapé da página, voltar para herois-1.0.0.js.
+
+## Lista sumia de novo (13/12, 22h45)
+Causa: a 1.0.1 só desenhava depois de receber a lista do CMS pelo Worker; quando o cache do Worker expira, montar a lista leva ~15 s, e a página ficava vazia nesse tempo. 1.0.2: desenha na hora com o herois.json e completa resumo/foto quando o CMS chega. Rodapé da página aponta para herois-1.0.2.js.

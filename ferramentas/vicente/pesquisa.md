@@ -12,3 +12,11 @@ Perfil atual: /aventureiros-e-exploradores/vicente-albanez (coleção Aventureir
 - Reportagens do Fantástico e do Jornal Nacional: datas e links (Globoplay).
 - Datas de vida, cidade, escola atual, números (alunos com deficiência certificados etc.).
 - Fotos com autorização e crédito.
+
+## Vídeos no YouTube (13/12, 22h50)
+- "Vicente Albanez no Jornal Nacional: A Emoção do Mergulho Adaptado", canal Vicente Albanez, postado em 18/09/2023 (gravação antiga, com William Bonner). https://www.youtube.com/watch?v=60vaD2wwgT8
+- "Vicente Albanez no Jornal Nacional", canal Eduardo Ferreras: mergulho adaptado, matéria exibida no JN. https://www.youtube.com/watch?v=7YoHJQN0N0I
+- "Vicente Albanez no Jô Soares", entrevista (20 min), canal Eduardo Ferreras. https://www.youtube.com/watch?v=4UJNHwrNyjA
+- "Reportagem Vicente Albanez SPTV" (mergulho inclusivo), canal Luleh. https://www.youtube.com/watch?v=uLYCq7f2m0I
+- "Mergulho Adaptado com Vicente Albanez #LIVE", canal QueroMergulho. https://www.youtube.com/watch?v=F-cqIC2BGOQ
+Os vídeos não têm descrição nem legenda/transcrição; a data de exibição original e o conteúdo falado precisam ser confirmados (por quem assistiu ou pelo próprio Vicente).
