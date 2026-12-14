@@ -33,3 +33,6 @@ Amundsen corrigido de novo (pedido do Alberto): sem ampliar; card com a foto no 
 
 ## ajustes-1.0.9 (14/12, 09h50)
 Linhas do tempo: no tema claro, miolo das bolinhas branco (.dw-tl-dot e .ds-tl-item::before); no escuro continua preto. Padrão para todas. Loader 1.0.14. Desfazer: loader 1.0.13.
+
+## ajustes-1.0.10 (14/12, 10h10)
+Mini mapa: título do mapa não passa por baixo do card; legenda e contador do card numa linha própria acima das setas. Loader 1.0.15. Desfazer: loader 1.0.14.
