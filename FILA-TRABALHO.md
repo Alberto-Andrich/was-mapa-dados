@@ -55,3 +55,6 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 - [ ] (Alberto, 14/12 10h40) Incluir na Biblioteca os 17 livros citados nos perfis e ausentes (lista em dev/livros-perfis-2026-12-14.md, sem a Flora Brasiliensis), cada um ligado ao perfil, nas 4 línguas, capa de licença livre.
 - [ ] (Alberto, 14/12 10h52) Perfil de aventureiro de Beto Pandiani: seção de livros (os dele + livros de temas correlatos), sorteando 4.
 - [ ] (14/12) Mapa das travessias de Beto Pandiani: escalas das expedições antigas (Entre Trópicos, Rota Austral, Rota Boreal, Pacífico) com fonte.
+- REGRA (Alberto, 14/12 12h21): cada aventureiro e cada expedição tem só UM mapa interativo da WAS, com tudo daquele perfil (todas as rotas e percursos).
+- [ ] (Alberto, 14/12 12h21) Roy Rudnick e Michelle Weiss: um mapa só (2 voltas ao mundo + Latitude 70 + Expedição Patagônia), texto adaptado.
+- [ ] (14/12) Conferir outros perfis de aventureiros e expedições com mais de um mapa interativo.
