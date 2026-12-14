@@ -27,7 +27,8 @@ function go(){
     if(im){im.removeAttribute('srcset');im.removeAttribute('sizes');im.removeAttribute('data-orig');im.src=x.f;im.alt=x.n}
     var q=function(sel,v){var e=d.querySelector(sel);if(e){e.textContent=v;e.classList.remove('w-dyn-bind-empty')}return e};
     q('[data-bib="autor"]',x.a);q('[data-bib="ano"]',x.y);q('.dw-card-h',x.n);q('.dw-card-p',x.pq);
-    var se=d.querySelector('[data-bib="selo"]');if(se){se.textContent=x.i;se.removeAttribute('data-feito')}
+    var se=d.querySelector('[data-bib="selo"]');if(se){se.textContent=x.i;['data-idi','class','aria-label','data-tcok'].forEach(function(k){se.removeAttribute(k)})}
+    var an=d.querySelector('[data-bib="ano"]');if(an&&!x.y)an.parentNode.removeChild(an);
     var cr=d.querySelector('[data-bib="cred"]');if(cr)cr.textContent=x.cr;
     c.box.appendChild(d);add++;
    });
