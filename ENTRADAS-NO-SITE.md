@@ -579,3 +579,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 13/12 23h55: Destaque do dia na home (gehomerodizio5 2.1.0) e página /mundo-was/destaque-do-dia. LEIA: backup-webflow/destaque-do-dia-2026-12-13-LEIA.md
 - 13/12 23h15: Galerias de Fotos, foto ampliada quebrada (Salar de Uyuni e outras 29 galerias): ajustes 1.0.4 (loader wasrolagemmelhorar 1.0.9) + workflow fotos-galerias.yml gerando 585 copias leves. LEIA: v1/ajustes/LEIA.md
 - 14/12 00h30: Home, Perrengues e Descobertas pela Cloudflare (rota serie-home) + botão Aleatório; embeds antigos removidos. LEIA: backup-webflow/home-perrengues-descobertas-2026-12-14/LEIA.md
+- 14/12 00h50: Home, Biblioteca pela Cloudflare (rota livros-home, 461 livros com capa; antes 100). LEIA: backup-webflow/home-biblioteca-2026-12-14/LEIA.md
