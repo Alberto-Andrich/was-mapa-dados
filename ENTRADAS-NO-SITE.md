@@ -581,3 +581,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 14/12 00h30: Home, Perrengues e Descobertas pela Cloudflare (rota serie-home) + botão Aleatório; embeds antigos removidos. LEIA: backup-webflow/home-perrengues-descobertas-2026-12-14/LEIA.md
 - 14/12 00h50: Home, Biblioteca pela Cloudflare (rota livros-home, 461 livros com capa; antes 100). LEIA: backup-webflow/home-biblioteca-2026-12-14/LEIA.md
 - 14/12 01h05: Recordes 1.0.2 (ícone de sorteio no botão Outros recordes, rodapé da home); ajustes 1.0.5 (Fernão Mendes Pinto 55% 25%), loader 1.0.10.
+- 14/12 08h50: ajustes 1.0.6 (ícone de sorteio no botão dos Destinos da home), loader 1.0.11.
