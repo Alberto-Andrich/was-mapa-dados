@@ -61,9 +61,9 @@ async function cruzamento(token) {
     const titulo = L.filter(b => !refs.has(b.id) && (b.nn.includes(' ') || b.nn.length >= 10) && emN.some(t => t.includes(' ' + b.nn + ' '))).map(b => b.s);
     const autor = L.filter(b => !refs.has(b.id) && !titulo.includes(b.s) && nf.includes(' ') && b.a.includes(nf)).map(b => b.s);
     const em = [...new Set(emRaw.filter((t, i) => t.length >= 10 && t.split(' ').length >= 2 && !L.some(b => emN[i].includes(' ' + b.nn + ' '))))].slice(0, 12);
-    out.push({ s: f.slug, n: f.name, ja: refs.size, r: L.filter(b => refs.has(b.id)).map(b => b.s), titulo, autor, em });
+    out.push({ id: it.id, ri: [...refs], s: f.slug, n: f.name, ja: refs.size, r: L.filter(b => refs.has(b.id)).map(b => b.s), titulo, autor, em });
   }
-  return { v: 1, gerado: new Date().toISOString(), livros: L.length, perfis: expl.length, itens: out };
+  return { v: 1, gerado: new Date().toISOString(), livros: L.length, perfis: expl.length, lid: Object.fromEntries(L.map(b => [b.s, b.id])), itens: out };
 }
 const ESTANTES = { c42b7d7eccdca26bf7b78515294b40d2: 'Autores da casa', da2960730b78536beeea6994a04f43df: 'Polos e gelo', f0cf54daa593a122924fa1bde9d51f39: 'Oceanos e navegação', b8aa2b5a1c74195e8f365637c432619e: 'Montanhas', '15c8e8d3e6624434e2e811519e37e284': 'Aviação', '9f21f68aefa99a1f2322fd7c8468c6b6': 'Sertão e povos indígenas', '9061f0b28f49b7c76d8cc55fe1f12d42': 'Ciência e natureza', cbc2c6ded2213135bd532655de6e64ca: 'Desertos e grandes travessias' };
 const LOCALES = { pt: '64deae2f4b5dc28b318084c2', en: '6b084c5316d65d07bf2c66dc', es: '6b084c5316d65d07bf2c66dd', fr: '6b0db0cbbd280a2da6c9d11f' };
