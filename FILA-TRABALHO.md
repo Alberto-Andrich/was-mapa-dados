@@ -53,3 +53,5 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 - [x] (14/12 10h15, ajustes 1.0.10 + loader 1.0.15; painel de cards mais largo no computador) (visto em 14/12, mini mapa 68) Dois detalhes: (a) o selo de título do mapa (ex. "As duas voltas ao mundo") fica cortado por baixo do card lateral; (b) o contador do card ("2 / N") aparece cortado ("2 ...") entre as setas. Conferir nas outras páginas por amostragem e corrigir no mini mapa (nova versão).
 - [ ] (Alberto, 14/12 10h40) Rota Polar (/mundo-was/rota-polar): seção "Para ler" com os livros de Beto Pandiani e Igor Bely, no mesmo padrão dos perfis (4 sorteados).
 - [ ] (Alberto, 14/12 10h40) Incluir na Biblioteca os 17 livros citados nos perfis e ausentes (lista em dev/livros-perfis-2026-12-14.md, sem a Flora Brasiliensis), cada um ligado ao perfil, nas 4 línguas, capa de licença livre.
+- [ ] (Alberto, 14/12 10h52) Perfil de aventureiro de Beto Pandiani: seção de livros (os dele + livros de temas correlatos), sorteando 4.
+- [ ] (14/12) Mapa das travessias de Beto Pandiani: escalas das expedições antigas (Entre Trópicos, Rota Austral, Rota Boreal, Pacífico) com fonte.
