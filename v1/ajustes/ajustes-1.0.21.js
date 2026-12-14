@@ -98,7 +98,7 @@ try{var nv=0,tv=null;new MutationObserver(function(){if(nv>30)return;clearTimeou
 (function(){try{
 if(window.__wasAj121)return;window.__wasAj121=1;var D=document;
 var st=D.createElement('style');st.id='was-aj-121';
-st.textContent='html:not(#wo1):not(#wo2):not(#wo3) .cpg-explorers-outros-img{aspect-ratio:1/1!important;width:100%!important;height:auto!important;object-fit:cover!important;display:block}';
+st.textContent='html:not(#wo1):not(#wo2):not(#wo3) .cpg-explorers-outros-img{aspect-ratio:1/1!important;width:100%!important;height:auto!important;object-fit:cover!important;display:block}html:not(#wo1):not(#wo2):not(#wo3) .cpg-explorers-outros-link{display:block!important;width:100%!important}';
 (D.head||D.documentElement).appendChild(st);
 function sl(h){h=String(h||'').split('?')[0].split('#')[0].replace(/\/+$/,'');return h.slice(h.lastIndexOf('/')+1)}
 var feito=false;
