@@ -1,0 +1,49 @@
+<section class="dah" data-descobertas="home" aria-label="Descobertas por Acaso"></section>
+<style>
+.dah{max-width:1440px;width:calc(100% - 8vw);margin:0 auto;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:48px;align-items:stretch;min-height:200px}
+.dah-fig{margin:0;position:relative;overflow:hidden;aspect-ratio:16/10;background:#11161d}
+.dah-fig img{width:100%;height:100%;object-fit:cover;object-position:50% 60%;display:block;transition:transform .6s ease,opacity .25s ease}
+.dah a.dah-img:hover img{transform:scale(1.03)}
+.dah{grid-auto-rows:minmax(440px,auto)}
+.dah-img{align-self:center;display:block}
+.dah-card{position:relative;min-height:0}
+.dah-in{position:absolute;inset:0;display:flex;flex-direction:column}
+.dah-body{flex:1 1 auto;min-height:0;overflow-y:auto;display:flex;flex-direction:column;justify-content:center;padding-right:4px;transition:opacity .25s ease}
+.dah-kick{display:flex;align-items:center;gap:12px;color:#fff;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;margin-bottom:14px}
+.dah-kick img{width:40px;height:40px;background:#b90000;padding:8px;box-sizing:border-box}
+.dah-quando{color:#9aa4b2;font-size:14px;margin-bottom:6px}
+.dah h2{color:#fff;font-size:clamp(26px,2.6vw,40px);line-height:1.15;margin:0 0 14px}
+.dah p{color:#d6dbe2;font-size:17px;line-height:1.6;margin:0 0 22px}
+.dah-acts{display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px}
+.dah-btn{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;background:#b90000;color:#fff!important;text-decoration:none!important;font-weight:600}
+.dah-btn:hover{background:#8f0000}
+.dah-all{color:#64aaff!important;text-decoration:none;font-weight:500}
+.dah-all:hover{text-decoration:underline}
+.dah-nav{flex:none;display:flex;align-items:center;justify-content:center;gap:18px;border-top:1px solid rgba(255,255,255,.14);margin-top:16px;padding-top:12px}
+.dah-arr{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;background:transparent;border:0;color:rgba(255,255,255,.8);cursor:pointer;padding:0;transition:transform .2s ease,color .2s ease}
+.dah-arr:hover{color:#fff;transform:scale(1.15)}
+.dah-arr svg{width:26px;height:26px}
+.dah-cont{color:#9aa4b2;font-size:14px;min-width:64px;text-align:center;font-variant-numeric:tabular-nums}
+.dah-dica{flex:none;color:#7d8794;font-size:12px;text-align:center;margin-top:4px}
+.dah.carregando .dah-body,.dah.carregando .dah-fig img{opacity:.35}
+.dah p.dah-cred{color:#8b95a3;font-size:12px;line-height:1.45;margin:-12px 0 18px}
+.dah p.dah-cred:empty{display:none}
+.dah-cred a{color:#8b95a3!important;text-decoration:underline}
+.dah-share{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0;background:transparent;border:0;color:#fff;font:inherit;font-weight:500;cursor:pointer}
+.dah-share svg{width:20px;height:20px}
+.dah-share:hover{color:#64aaff}
+.dah-menu{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font-size:14px}
+.dah-menu[hidden]{display:none}
+.dah-menu a,.dah-menu button{color:#64aaff!important;background:none;border:0;padding:0;font:inherit;cursor:pointer;text-decoration:none}
+.dah-menu a:hover,.dah-menu button:hover{text-decoration:underline}
+@media (max-width:991px){.dah{grid-template-columns:1fr;gap:24px;grid-auto-rows:auto}.dah-card{height:clamp(340px,58vh,520px)}.dah-body{justify-content:flex-start}}
+@media (max-width:479px){.dah p{font-size:16px}.dah-card{height:clamp(360px,62vh,520px)}}
+</style>
+<script>
+(function(){
+ var box=document.querySelector('[data-descobertas="home"]');if(!box)return;
+ var LG=(location.pathname.match(/^\/(en|es|fr)(?=\/|$)/)||[])[1]||'pt',PF=LG==='pt'?'':'/'+LG;
+ var T={pt:{k:'Descobertas por Acaso',ler:'Ler a descoberta',all:'Todas as descobertas',ant:'Descoberta anterior',prox:'Próxima descoberta',dica:'Use as setas para ver outras descobertas',sh:'Compartilhar',cop:'Copiar link',ok:'Link copiado',mail:'E-mail'},en:{k:'Accidental Discoveries',ler:'Read the discovery',all:'All discoveries',ant:'Previous discovery',prox:'Next discovery',dica:'Use the arrows to see other discoveries',sh:'Share',cop:'Copy link',ok:'Link copied',mail:'Email'},fr:{k:'Découvertes par hasard',ler:'Lire la découverte',all:'Toutes les découvertes',ant:'Découverte précédente',prox:'Découverte suivante',dica:'Utilisez les flèches pour voir d’autres découvertes',sh:'Partager',cop:'Copier le lien',ok:'Lien copié',mail:'E-mail'},es:{k:'Descubrimientos por Casualidad',ler:'Leer el descubrimiento',all:'Todos los descubrimientos',ant:'Descubrimiento anterior',prox:'Siguiente descubrimiento',dica:'Usa las flechas para ver otros descubrimientos',sh:'Compartir',cop:'Copiar enlace',ok:'Enlace copiado',mail:'Correo'}}[LG];
+ var ORDEM=['otzi-iceman','son-doong-forgotten','lascaux-dog','altamira-look-up','carlsbad-bats','naica-crystal-sauna','dead-sea-scrolls-stone','galapagos-detour','easter-island-roggeveen','pitcairn-mutiny','angel-falls-gold','dinosaur-eggs-gobi','velcro-burrs','hydrothermal-vents','coelacanth','columbus-miscalculation','machu-picchu-lost-found','bermuda-sea-venture','surtsey-new-island','sutter-gold'];
+ (...) restante identico ao embed dos Perrengues (embed-perrengues-original.html), trocando pgh->dah, /mishaps->/accidental-discoveries, #perrengues->#descobertas; o mapa L usa h:q('.dw-card-h')||q('h3'), p:q('.dw-card-p')||q('p'); depois do mapa: L.sort pela ORDEM.
+</script>

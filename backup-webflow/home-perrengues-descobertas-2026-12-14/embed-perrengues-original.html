@@ -1,0 +1,24 @@
+<section class="pgh" data-perrengues="home" aria-label="Perrengues da Aventura"></section>
+<style> (CSS identico ao de embed-descobertas-original.html trocando o prefixo dah por pgh) </style>
+<script>
+(function(){
+ var box=document.querySelector('[data-perrengues="home"]');if(!box)return;
+ var LG=(location.pathname.match(/^\/(en|es|fr)(?=\/|$)/)||[])[1]||'pt',PF=LG==='pt'?'':'/'+LG;
+ var T={pt:{k:'Perrengues da Aventura',ler:'Ler o perrengue',all:'Todos os perrengues',ant:'Perrengue anterior',prox:'Próximo perrengue',dica:'Use as setas para ver outros perrengues',sh:'Compartilhar',cop:'Copiar link',ok:'Link copiado',mail:'E-mail'},en:{k:'Adventure Mishaps',ler:'Read the mishap',all:'All mishaps',ant:'Previous mishap',prox:'Next mishap',dica:'Use the arrows to see other mishaps',sh:'Share',cop:'Copy link',ok:'Link copied',mail:'Email'},fr:{k:'Galères de l’aventure',ler:'Lire la galère',all:'Toutes les galères',ant:'Galère précédente',prox:'Galère suivante',dica:'Utilisez les flèches pour voir d’autres galères',sh:'Partager',cop:'Copier le lien',ok:'Lien copié',mail:'E-mail'},es:{k:'Percances de la Aventura',ler:'Leer el percance',all:'Todos los percances',ant:'Percance anterior',prox:'Siguiente percance',dica:'Usa las flechas para ver otros percances',sh:'Compartir',cop:'Copiar enlace',ok:'Enlace copiado',mail:'Correo'}}[LG];
+ var faixa=box.closest('.home-materia-faixa');
+ function esc(s){return String(s||'').replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+ function mover(){var mh=document.getElementById('materias-home'),g=document.getElementById('faixa-galeria');if(faixa&&mh&&g&&g.parentNode===mh)mh.insertBefore(faixa,g)}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mover);else mover();
+ var SV=function(d){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+d+'"/></svg>'};
+ var RX=/(^|[\s.(])((?:Fotos?|Gravuras?|Pintura|Desenho|Mapa|Imagem|Ilustração|Litografia|Aquarela|Photos?|Engraving|Painting|Drawing|Map|Image|Illustration|Lithograph|Grabado|Dibujo|Imagen|Ilustración|Gravure|Peinture|Dessin|Carte)\s?:)/g,CR={};
+ function credHTML(t){var dd=new DOMParser().parseFromString(t,'text/html');var f=dd.querySelector('figure.rd-abertura')||dd.querySelector('.dw-wrap figure');var fc=f&&f.querySelector('figcaption');if(!fc)return '';var tx=fc.textContent.replace(/\s+/g,' ').trim(),m,last=null;RX.lastIndex=0;while((m=RX.exec(tx)))last=m;if(!last)return '';var cr=tx.slice(last.index+last[1].length).replace(/\.\s*$/,''),a=fc.querySelector('a[href*="commons.wikimedia.org"]'),h=esc(cr);if(a)h=h.replace('Wikimedia Commons','<a href="'+esc(a.getAttribute('href'))+'" target="_blank" rel="noopener">Wikimedia Commons</a>');return h}
+ function cred(s,el){if(CR[s]!==undefined){el.innerHTML=CR[s];return}fetch(PF+'/mishaps/'+s).then(function(r){return r.ok?r.text():''}).then(function(t){CR[s]=t?credHTML(t):'';if(el.getAttribute('data-s')===s)el.innerHTML=CR[s]}).catch(function(){CR[s]=''})}
+ fetch(PF+'/mishaps').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){
+  var d=new DOMParser().parseFromString(t,'text/html');
+  var cs=[].slice.call(d.querySelectorAll('#perrengues a.ds-card'));if(!cs.length)throw 0;
+  var L=cs.map(function(c){var im=c.querySelector('img'),q=function(x){var e=c.querySelector(x);return e?e.textContent.trim():''};return{s:c.getAttribute('data-slug'),src:im&&im.getAttribute('src'),alt:im&&im.getAttribute('alt'),m:q('.ds-meta'),h:q('.dw-card-h'),p:q('.dw-card-p')}});
+  var ic=d.querySelector('.ds-head-icon'),i=Math.floor(Math.random()*L.length),N=L.length;
+  (...) montagem do cartao, setas, compartilhar e toque: identico ao embed das Descobertas (prefixo pgh, links /mishaps)
+ }).catch(function(){if(faixa&&faixa.parentNode)faixa.parentNode.removeChild(faixa)});
+})();
+</script>

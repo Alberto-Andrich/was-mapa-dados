@@ -40,6 +40,8 @@ const ROTA = '/v1/cms/contagens-1.json';
 // 13/12 18h05 (Alberto): lista de todos os destinos para o rodízio da home (o Webflow só põe 100 na lista da página)
 const ROTA_DEST = '/v1/cms/destinos-home-1.json';
 const ROTA_EXPL = '/v1/cms/exploradores-home-1.json';
+// 14/12 (Alberto): Perrengues e Descobertas da home pela Cloudflare (antes a home baixava a pagina da colecao do Webflow)
+const ROTA_SERIE = '/v1/cms/serie-home-1.json';
 const LOCALES = { pt: '64deae2f4b5dc28b318084c2', en: '6b084c5316d65d07bf2c66dc', es: '6b084c5316d65d07bf2c66dd', fr: '6b0db0cbbd280a2da6c9d11f' };
 // rótulo original da opção no CMS (o script da home traduz a partir dele)
 const CONT_ORIG = { 'b1781d39465414bac2f2d14da0d8927e': 'América Central' };
@@ -106,6 +108,15 @@ async function exploradoresHome(token, lg) {
   }).filter(x => x.s && x.n && x.f) };
 }
 
+async function serieHome(token, lg, c) {
+  const itens = await todosPublicados(COLECOES[c], token, LOCALES[lg] || LOCALES.pt);
+  return { v: 1, c, l: lg, gerado: new Date().toISOString(), itens: itens.map(it => {
+    const f = it.fieldData || {}, fo = f['foto-principal'] || {}, ic = f['icone-do-cabecalho'] || {};
+    const cl = /href="(https:\/\/commons\.wikimedia\.org[^"]+)"/.exec(f.corpo || '');
+    return { s: f.slug, n: f.name, r: f.resumo || '', m: f.quando || '', f: fo.url || '', alt: fo.alt || '', cr: (f['credito-da-foto-principal'] || '').replace(/^(Fotos?|Imagem|Gravura|Pintura|Ilustração|Litografia|Desenho|Mapa|Photo|Image)\s*:\s*/i, ''), cl: cl ? cl[1] : '', ic: ic.url || '' };
+  }).filter(x => x.s && x.n) };
+}
+
 function json(obj, status = 200, extra = {}) {
   return new Response(JSON.stringify(obj), {
     status,
@@ -116,16 +127,17 @@ function json(obj, status = 200, extra = {}) {
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
-    const dest = url.pathname === ROTA_DEST, expl = url.pathname === ROTA_EXPL;
-    if (url.pathname !== ROTA && !dest && !expl) return env.ASSETS.fetch(req);
+    const dest = url.pathname === ROTA_DEST, expl = url.pathname === ROTA_EXPL, serie = url.pathname === ROTA_SERIE;
+    if (url.pathname !== ROTA && !dest && !expl && !serie) return env.ASSETS.fetch(req);
+    const sc = ['perrengues', 'descobertas'].includes(url.searchParams.get('c')) ? url.searchParams.get('c') : 'perrengues';
     if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503, { 'cache-control': 'no-store' });
     const lg = LOCALES[url.searchParams.get('l')] ? url.searchParams.get('l') : 'pt';
     const cache = caches.default;
-    const chave = new Request(url.origin + (dest ? ROTA_DEST + '?l=' + lg : expl ? ROTA_EXPL + '?c=2&l=' + lg : ROTA));
+    const chave = new Request(url.origin + (dest ? ROTA_DEST + '?l=' + lg : expl ? ROTA_EXPL + '?c=2&l=' + lg : serie ? ROTA_SERIE + '?c=' + sc + '&l=' + lg : ROTA));
     const guardado = await cache.match(chave);
     if (guardado) return guardado;
     try {
-      const corpo = dest ? await destinosHome(env.WEBFLOW_TOKEN, lg) : expl ? await exploradoresHome(env.WEBFLOW_TOKEN, lg) : await montar(env.WEBFLOW_TOKEN);
+      const corpo = serie ? await serieHome(env.WEBFLOW_TOKEN, lg, sc) : dest ? await destinosHome(env.WEBFLOW_TOKEN, lg) : expl ? await exploradoresHome(env.WEBFLOW_TOKEN, lg) : await montar(env.WEBFLOW_TOKEN);
       const resp = json(corpo, 200, { 'cache-control': `public, max-age=${CACHE_S}` });
       ctx.waitUntil(cache.put(chave, resp.clone()));
       return resp;
