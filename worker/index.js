@@ -82,7 +82,7 @@ async function livrosPerfil(token, lg, slug) {
   const livrosPt = await todosPublicados(COLECOES.livros, token, LOCALES.pt);
   const ligados = new Set(livrosPt.filter(b => ids.has(b.id)).map(b => b.fieldData.slug));
   const temas = new Set(autor.map(b => ptBib.itens.find(x => x.s === b.s)).filter(Boolean).map(b => b.e).filter(e => e && e !== 'Autores da casa'));
-  const txt = norm([f.categorias, f['kicker-do-card'], f.resumo, f['subtitulo'], f['frase-curta']].filter(Boolean).join(' '));
+  const txt = norm(Object.entries(f).filter(([k, v]) => typeof v === 'string' && v.length < 700 && !/slug|url|seo|link|foto|img/.test(k)).map(([, v]) => v).join(' '));
   for (const k in CAT_EST) if (txt.includes(k)) temas.add(CAT_EST[k]);
   const ePt = new Map(ptBib.itens.map(b => [b.s, b.e]));
   const rel = bib.itens.filter(b => !meus.has(b.s) && b.f && (ligados.has(b.s) || temas.has(ePt.get(b.s)))).map(b => Object.assign({ lg: ligados.has(b.s) ? 1 : 0 }, b));
