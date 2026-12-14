@@ -44,3 +44,6 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 - (Alberto, 22h31) Cruzamento de dados entre livros e exploradores/heróis: quando um perfil cita um livro (ex.: Maria Sibylla Merian, Metamorphosis insectorum Surinamensium, "um dos livros mais bonitos de história natural"), conferir se está na Biblioteca; se não estiver, incluir o livro e ligar perfil <-> livro (campo livros-para-ler). Fazer um levantamento pela API (sem abrir páginas).
 - [ ] HOME, botão "Aleatório" (sorteia um item qualquer, não passa de 1 em 1), além das setas, em: Perrengues da Aventura, Descobertas por Acaso, Biblioteca e Recordes. Mesmo visual nos quatro; 4 idiomas. Pedido do Alberto 13/12 22h54 e 22h56. Fazer assim que possível.
 - [ ] HOME, Destinos de aventura: trocar o ícone do botão "Sortear outros cinco" (Alberto: "está muito feio"). Neste dia ("outro dia ao acaso") já está ok.
+
+## Guardado para depois (Alberto, 14/12 00h21)
+- [ ] Galerias temáticas novas: folhas de contato prontas em https://claude.ai/artifact/1EPi5dVgdULMLg4mZxN1pm (7 temas, 381 fotos, códigos tema.número). Alberto escolhe os códigos; depois montar as galerias. Fotos de Parques/reportagens/destinos ainda não contadas.
