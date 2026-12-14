@@ -29,7 +29,7 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 
 ## Fila de CONTEÚDO (Alberto, 13/12 21h49), nesta ordem, depois das tarefas técnicas em andamento
 1. Perfil de aventureiro da WAS: Vicente Albanez (mergulho adaptado).
-2. Heróis Invisíveis: novos perfis (Raymond Dart, Klaus Schmidt, Tom Dillehay, George Bass, Alceu Ranzi, Sammy Kogvik) e seguir ampliando.
+2. Heróis Invisíveis (Alberto 22h14): chegar a cerca de 10 perfis em cada um dos 6 grupos (hoje: cartógrafos 9, cientistas 5, patronos 3, religiosos 2, botânicos 3, guias 8 = 30; faltam ~30). Mesmo padrão (confirmado / não confirmado / especulação, 4 línguas, foto livre, fontes fidedignas). Lote por grupo, um de cada vez. Candidatos já anotados: Raymond Dart, Klaus Schmidt, Tom Dillehay, George Bass, Alceu Ranzi, Sammy Kogvik. Perfis que já existem em Grandes exploradores (ex.: Matthew Henson) podem entrar no grupo sem criar perfil novo.
 3. Bonpland: ligar o perfil a Havana.
 4. Neste dia: devolver ao ar os 129 fatos retirados (foto + contexto + data conferida), lista em backup-webflow/neste-dia-113-2026-12-13/PENDENTES-SEM-FOTO.md.
 5. Neste dia: lotes de março a dezembro (todos os dias com 3 fatos ou mais; hoje 105 de 366 dias).
