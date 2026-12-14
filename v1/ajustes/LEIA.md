@@ -46,3 +46,5 @@ Mini mapa: título do mapa não passa por baixo do card; legenda e contador do c
 - 1.0.13 (14/12 12h00): = 1.0.12 + no celular o seletor de vistas do mini mapa vira faixa única com rolagem lateral no alto do mapa. Loader wasrolagemmelhorar 1.0.18. Desfazer: loader 1.0.17.
 
 - 1.0.14 (14/12 13h00): = 1.0.13 + foto de Alberto Andrich quadrada na lista "Outros exploradores e aventureiros" (object-position 23% 50%). Loader wasrolagemmelhorar 1.0.19. Desfazer: loader 1.0.18.
+
+- 1.0.15 (14/12 13h00): = 1.0.14 com a foto de Alberto Andrich em object-position 25% 50% (rosto centrado). Loader wasrolagemmelhorar 1.0.20. Desfazer: loader 1.0.19.
