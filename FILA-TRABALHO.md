@@ -74,3 +74,5 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 - Outros exploradores e aventureiros: pôr a frase (resumo) sob o nome; levantar quem não tem resumo (ex.: Fernando Barros).
 - Feito hoje: ajustes 1.0.17→1.0.21 (seções alternadas, ordem do fim, sem repetição, fotos quadradas). Loader atual 1.0.26.
 - Próximo da lista de prioridades depois disso: unificar perfis/expedições com mais de um mapa.
+
+- 14/12 17h50: Langsdorff publicado no espelho (Grandes exploradores, 4 línguas). Pendente: Alberto escolher livros para a Biblioteca (lista em dev/livros-langsdorff.md); depois ligar em livros-para-ler do perfil.
