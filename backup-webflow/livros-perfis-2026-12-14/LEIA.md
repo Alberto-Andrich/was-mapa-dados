@@ -25,3 +25,9 @@ Relatório: dev/livros-perfis-2026-12-14.md
 - beto-pandiani + 9 livros dele (antes: []).
 - peter-wilhelm-lund + lagoa-santa-warming; reinhold-messner + walter-bonatti...; roald-amundsen + first-crossing-of-the-polar-sea (antes: listas acima).
 - Henri Guillaumet: nada a fazer; Terra dos homens (dedicado a ele, cap. II conta o acidente nos Andes) já estava ligado.
+
+## 14/12 19h15 — Livros do Langsdorff na Biblioteca
+- Criados 6 livros (4 idiomas), ids em langsdorff-livros-ids.json: Bemerkungen (de* en, inclui a edição inglesa), Plantes recueillies, Os diários de Langsdorff, Viajando com Langsdorff, Expedição Langsdorff ao Brasil (iconografia), Komissarov 1975. Gerador: ferramentas/livros/langsdorff_livros.py.
+- Explorador barao-de-langsdorff (6b204fcd4e42b160c252e5f1): livros-para-ler = 6 novos + Florence (6b16e519629c143627b3f33b), 4 idiomas. Antes estava vazio.
+- Publicado só o subdomínio. A seção "Para ler" do perfil mostra 4 dos 7 (limite do modelo).
+- Desfazer: pôr os 6 livros em rascunho (isDraft) e limpar livros-para-ler; publicar o subdomínio. Não apagar.

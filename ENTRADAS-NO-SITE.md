@@ -606,3 +606,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 14/12 17h55: ajustes 1.0.22 (loader 1.0.27): mapa em tela cheia volta a ocupar a tela toda (Grandes exploradores e demais páginas com seções alternadas). Desfazer: loader 1.0.26. Só espelho.
 - 14/12 18h45: Igor Bely (aventureiro): slug igor-belly -> igor-bely (4 línguas); mini mapa v73 no modelo Aventureiros; ajustes 1.0.23 (loader 1.0.28) corrige links antigos. Pendentes em backup-webflow/igor-slug-2026-12-14/LEIA.md (JSON-LD, 301). Só espelho. Dossiê PDF de perfis: cancelado pelo Alberto (18h32), nada publicado.
 - 14/12 19h10: ajustes 1.0.24 (loader 1.0.29): tema claro — infográficos SVG com painel escuro (morcegos e demais), hover do Radar 'Altos e baixos' na home legível. Desfazer: loader 1.0.28. Só espelho.
+- 14/12 19h15: 6 livros do Langsdorff na Biblioteca + ligação ao perfil /explorers/barao-de-langsdorff (com o livro do Florence). Ver backup-webflow/livros-perfis-2026-12-14/LEIA.md.
