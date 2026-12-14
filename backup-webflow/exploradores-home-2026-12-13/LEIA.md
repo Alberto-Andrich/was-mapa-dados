@@ -18,3 +18,7 @@ Os 136 cards fixos continuam no HTML da home (escondidos). Tirá-los reduz o pes
 
 ## Como desfazer
 Na home, add_page_script gehomerodizio5 versão 1.0.1 e publicar só o espelho.
+
+## Cards fixos removidos (13/12, 21h53)
+O bloco .dw-cards com os 136 cards fixos (elemento b99f78a2-641e-b6d4-2107-edd7f0022b01) saiu da home. A gehomerodizio5 2.0.1 cria a caixa e monta os 5 cards pelo Worker; se o Worker falhar, a seção some. HTML da home publicado ficou com ~492 KB. Conferido no espelho: 5 cards, total 194.
+Desfazer: restaurar um backup do site no Webflow (Designer > Backups) anterior a 13/12 21h50, ou remontar os cards a partir do CMS.
