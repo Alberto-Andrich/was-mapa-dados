@@ -576,3 +576,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 13/12 21h53: home sem os 136 cards fixos de exploradores (gehomerodizio5 2.0.1), espelho.
 - 13/12 22h12: página Heróis Invisíveis volta a mostrar os 30 perfis (herois-1.0.1), espelho.
 - 13/12 22h25: Igor Bely com foto dele no perfil de explorador (4 línguas); Mungo Park com o rosto nos cards (ajustes-1.0.2). Espelho.
+- 13/12 23h55: Destaque do dia na home (gehomerodizio5 2.1.0) e página /mundo-was/destaque-do-dia. LEIA: backup-webflow/destaque-do-dia-2026-12-13-LEIA.md
