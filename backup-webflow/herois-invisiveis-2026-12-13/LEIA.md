@@ -207,3 +207,6 @@ Desfazer: no rodapé da página, voltar para herois-1.0.0.js.
 
 ## Lista sumia de novo (13/12, 22h45)
 Causa: a 1.0.1 só desenhava depois de receber a lista do CMS pelo Worker; quando o cache do Worker expira, montar a lista leva ~15 s, e a página ficava vazia nesse tempo. 1.0.2: desenha na hora com o herois.json e completa resumo/foto quando o CMS chega. Rodapé da página aponta para herois-1.0.2.js.
+
+## herois-1.0.3 (13/12, 23h10)
+No primeiro desenho (herois.json), heroi sem foto mostra a inicial em vez de imagem quebrada (src="undefined"). Desfazer: voltar o script da pagina para herois-1.0.2.js.
