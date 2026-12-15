@@ -268,7 +268,7 @@ document.head.appendChild(s);}catch(e){}})();
   '.was-cred details{margin-top:4px}.was-cred summary{cursor:pointer;font-weight:700;text-decoration:underline;text-underline-offset:3px}'+
   '.was-cred ol{margin:10px 0 0;padding-left:22px;font-size:14px;line-height:1.5}.was-cred ol a{color:inherit;text-decoration:underline}';
  function faz(){
-  var box=document.querySelector('.cpg-galerias-container');var cp=box&&box.querySelector('.cpg-galerias-copyright');if(!cp)return false;
+  var cp=document.querySelector('.cpg-galerias-copyright');if(!cp)return false;var box=cp.closest('.cpg-galerias-container')||cp.parentElement.parentElement;
   if(box.querySelector('.was-cred'))return true;
   var det=document.querySelector('details.gal-creditos'),acp=document.querySelector('.cpg-galerias-authorcopyright');
   if(!det&&document.readyState!=='complete')return false;
