@@ -318,6 +318,6 @@ document.head.appendChild(s);}catch(e){}})();
   P+' a.wmh-t .wmh-c{position:absolute!important;left:0!important;right:0!important;bottom:0!important;z-index:1;color:#fff!important;background:linear-gradient(rgba(0,0,0,0),rgba(0,0,0,.78))!important}';
  (document.head||document.documentElement).appendChild(s);
  function tira(){var n=0;document.querySelectorAll('a.wmh-t[title],a.wmh-t img[title]').forEach(function(a){a.removeAttribute('title');n++});return document.querySelector('a.wmh-t')}
- if(!tira()){var k=0,iv=setInterval(function(){if(tira()||++k>40)clearInterval(iv)},250)}
+ var k=0,iv=setInterval(function(){tira();if(++k>40)clearInterval(iv)},250);
  new MutationObserver(function(ms){for(var i=0;i<ms.length;i++){var t=ms[i].target;if(t.nodeType===1&&t.matches&&t.matches('a.wmh-t[title],a.wmh-t img[title]'))t.removeAttribute('title')}}).observe(document.documentElement,{attributes:true,attributeFilter:['title'],subtree:true});
 }catch(e){}})();
