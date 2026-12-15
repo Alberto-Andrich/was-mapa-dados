@@ -623,3 +623,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12/2026 09h45 — 29 páginas antigas /mundo-was/parque-nacional-* + reserva-de-caca-de-moremi viraram rascunho; links levam ao destino novo (ajustes 1.0.30, carregador 1.0.35); busca sem elas. Ver backup-webflow/paginas-parques-antigas-2026-12-15/LEIA.md
 - 15/12/2026 09h50 — reportagens Aéropostale e Navegação portuguesa: script de página wasminimapa 65.1.0 -> 78.0.0 (hospedado v78 com SRI). Desfazer: add_page_script versão 65.1.0.
 - 15/12/2026 10h00 — modelo Grandes exploradores: + perfil-livros-explorador 1.0.0 ("Livros de <nome>" separado do "Para ler"; 79 exploradores, 115 livros; de-para conferido à mão, 6 falsos removidos). Desfazer: apagar o bloco do rodapé.
+- 15/12/2026 10h40 — Neste dia: lote de março (+26 fatos, 844 → 870), todos os dias de março com 3+. Dados pelo Worker. Ver backup-webflow/neste-dia-marco-2026-12-15/LEIA.md
