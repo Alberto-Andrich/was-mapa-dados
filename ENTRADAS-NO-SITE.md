@@ -629,3 +629,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12/2026 — Neste dia: lote de junho (+23, 924 → 947). Ver backup-webflow/neste-dia-junho-2026-12-15/LEIA.md
 - 15/12/2026 — Neste dia: lote de julho (+24, 947 → 971). Ver backup-webflow/neste-dia-julho-2026-12-15/LEIA.md
 - 15/12/2026 — Neste dia: lote de agosto (+26, 971 → 997). Ver backup-webflow/neste-dia-agosto-2026-12-15/LEIA.md
+- 15/12/2026 — Neste dia: lote de setembro (+25, 997 → 1022). Ver backup-webflow/neste-dia-setembro-2026-12-15/LEIA.md
