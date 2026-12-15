@@ -1,0 +1,6 @@
+# Neste dia — lote de maio (15/12/2026): +26 fatos, todos os dias de maio com 3 ou mais (898 → 924)
+- Gerador: ferramentas/neste-dia/maio-2026-12-15.py.
+- Datas conferidas na Wikipédia em inglês (API "On this day" e resumos): Scott Carpenter, Ernest Joyce, Dick Rutan, Strato-Lab V (Ross e Prather), Colombo na Jamaica, Chiaki Mukai, Karl Mauch, monte Pelée 1902, Ada Blackjack, Aimé Bonpland, Orélie-Antoine de Tounens, Skylab, buraco de ozônio (Nature, 16/05/1985), Jolliet e Marquette, Parks Canada, radiação cósmica de fundo (Penzias e Wilson), Polo Norte-1, Lassen Peak 1915, Sacadura Cabral, Aurora 7, Dragon na ISS, Bourdillon e Evans no cume sul do Everest, Blatten 2025, St. Roch, Alexei Leonov, travessia das Montanhas Azuis (1813).
+- Do PENDENTES-SEM-FOTO voltaram 7: Pelée (08/05), Ada Blackjack (10/05), Bonpland (11/05), ozônio (16/05), Sacadura Cabral (23/05), Blatten (28/05), Leonov (30/05). Ficaram fora: Dust Bowl (sem data única), fila no Everest 2019 (tema delicado, sem data de fato único).
+- Fotos no Commons, licença livre, ≥1000 px no lado maior (menor: Chiaki Mukai 989×1200; Bonpland 738×1106).
+- Desfazer: copiar antes-dados.json e antes-fr.json desta pasta para v1/neste-dia/; commit e push.
