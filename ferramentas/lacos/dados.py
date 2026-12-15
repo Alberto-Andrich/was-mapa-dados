@@ -746,3 +746,11 @@ PERFIS['al-andrich'] = {'nomes': ['Alberto'], 'lacos': [
    'El gran fotógrafo y documentalista de las expediciones polares. Alberto fotografía y documenta aventuras del Ártico a las cuevas.',
    'Le grand photographe et documentariste des expéditions polaires. Alberto photographie et documente des aventures, de l’Arctique aux grottes.'),
 ]}
+
+PERFIS['celso-cavallini'] = {'nomes': ['Celso'], 'lacos': [
+ L('amerigo-vespucci', 'lugar',
+   'Na expedição portuguesa de 1501 e 1502, passou pela Ilha de São Sebastião, hoje Ilhabela, e por Cananeia, segundo a tradição em 20 e 24 de janeiro de 1502. Os dois lugares estão na série Parques, que Celso apresentou no Nat Geo.',
+   'On the Portuguese expedition of 1501–1502 he passed São Sebastião Island, today Ilhabela, and Cananeia, by tradition on 20 and 24 January 1502. Both places feature in Parques, the series Celso presented on Nat Geo.',
+   'En la expedición portuguesa de 1501 y 1502 pasó por la isla de São Sebastião, hoy Ilhabela, y por Cananeia, según la tradición el 20 y el 24 de enero de 1502. Ambos lugares están en la serie Parques, que Celso presentó en Nat Geo.',
+   'Lors de l’expédition portugaise de 1501-1502, il passa par l’île de São Sebastião, aujourd’hui Ilhabela, et par Cananeia, selon la tradition les 20 et 24 janvier 1502. Les deux lieux figurent dans la série Parques, que Celso a présentée sur Nat Geo.'),
+]}
