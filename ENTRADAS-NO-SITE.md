@@ -610,3 +610,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 14/12 19h25: 6 aventureiros despublicados por ordem do Alberto (Vicente, Sabrina, Tiago Santa Ritta, Thiago Salles, Marlon, Bruno). Ver backup-webflow/aventureiros-rascunho-2026-12-14/LEIA.md.
 - 14/12 21h10: ajustes 1.0.25 + carregador 1.0.30 (tema claro: rodapé 'Cadastre seu e-mail' no hover, botão 'Ver todas as galerias', '?' da Linha do tempo). Desfazer: voltar o carregador para 1.0.29.
 - 14/12 22h15: Laços de aventura (piloto Alcides e Tatiana): lacos-1.0.0.js via ajustes 1.0.26 + carregador 1.0.31. Desfazer: carregador 1.0.30.
+- 14/12 22h40: ajustes 1.0.27 + carregador 1.0.32 (Outros exploradores: crédito sobre a foto, nome grudado). Desfazer: carregador 1.0.31.

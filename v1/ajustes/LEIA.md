@@ -63,3 +63,6 @@ Mini mapa: título do mapa não passa por baixo do card; legenda e contador do c
 
 ## 1.0.26 (14/12/2026 22h15)
 = 1.0.25 + carrega v1/lacos/lacos-1.0.0.js: "Laços de aventura" no lugar do "Continue a aventura" nas páginas do CFG do arquivo (piloto: Alcides e Tatiana). Sorteia até 6 exploradores por visita; com menos de 6 centraliza; foto 1:1 com rosto centralizado; tipo de laço à esquerda; 4 idiomas. Desfazer = voltar o carregador para ajustes-1.0.25.js (carregador 1.0.30).
+
+## 1.0.27 (14/12/2026 22h40)
+= 1.0.26 + "Outros exploradores e aventureiros": crédito da foto sobre a foto (faixa escura, texto branco) e quadro do nome grudado na foto. Desfazer = carregador 1.0.31 (ajustes-1.0.26.js).
