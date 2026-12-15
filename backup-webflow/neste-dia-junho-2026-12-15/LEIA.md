@@ -1,0 +1,6 @@
+# Neste dia — lote de junho (15/12/2026): +23 fatos, todos os dias de junho com 3 ou mais (924 → 947)
+- Gerador: ferramentas/neste-dia/junho-2026-12-15.py.
+- Datas conferidas na Wikipédia em inglês (API "On this day" e resumos): Herbert Tichy, Mars Express, Élisabeth Thible, David Scott, Port Royal 1692, Dia Mundial dos Oceanos, Polinésia Francesa (área marinha, Conferência da ONU em Nice), Frederick Cook, Patrick Gass, Ulrich Inderbinen, Charles Sturt, STS-7 (Sally Ride), Tratado do Alto-Mar (19/06/2023), lince-ibérico (UICN 20/06/2024), Nathaniel Palmer, Caronte, Humboldt no Chimborazo, Strzelecki, David Douglas, Francisco Pizarro, viagem de inverno ao cabo Crozier, ilha de São Paulo (Pribilof), Tunguska.
+- Do PENDENTES-SEM-FOTO voltaram 10: Port Royal (07/06), Polinésia (09/06), Frederick Cook (10/06), Tratado do Alto-Mar (19/06), lince-ibérico (20/06), Nathaniel Palmer (21/06), Chimborazo (23/06), Pizarro (26/06), viagem de inverno (27/06). Ficaram fora: aqualung (sem data única), Raja Ampat e protestos contra o turismo (2025, sem fato único), Maupertuis (data de chegada incerta), Tham Luang 23/06 (já há o fim do resgate em 10/07).
+- Fotos no Commons, licença livre, ≥1000 px no lado maior.
+- Desfazer: copiar antes-dados.json e antes-fr.json desta pasta para v1/neste-dia/; commit e push.
