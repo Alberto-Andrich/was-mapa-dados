@@ -1,4 +1,12 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 199; faltam: 0
-novas: 0 prontas: 201 erros: 0
+lista: 207; faltam: 8
+ok Aurora_Australis_From_ISS-1b3863ba (1920, 1278)
+ok Aurora_Borealis_-_Yellowknife__Canada__5325767130_-508e78b8 (1920, 1280)
+ok Aurora_Borealis_Troms__Norway-24b435ad (1920, 1272)
+ok Aurora_Corona_IMG_4062__12822927415_-cb1ee867 (1920, 1280)
+ok Aurora_australis_and_Milky_Way_seen_over_NOAA_Atmospheric_Re-e3db1c6d (1920, 1272)
+ok Aurora_borealis_over_Eielson_Air_Force_Base__Alaska-5c9837cc (1920, 1251)
+ok Aurora_over_Svalbard-efc71fdf (1920, 1169)
+ok Magenta_G5_aurora_over_Tuntorp__Lysekil_Municipality_11-aed878a1 (1920, 1280)
+novas: 8 prontas: 209 erros: 0
