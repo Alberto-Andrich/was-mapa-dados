@@ -615,3 +615,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12 00h40: tema 1.1.28 no HEAD do site (botão com 3 modos: claro, escuro, auto; primeira visita no auto). Resto do HEAD conferido idêntico. Desfazer: trocar 1.1.28 por 1.1.27 no HEAD e publicar só o espelho.
 - 15/12 01h00: Havana Velha (/destinations/old-havana): Bonpland incluído em 'exploradores que passaram por aqui' (4 idiomas). Antes: Colombo, De Soto, Humboldt (ids 6b0856235f93b80c34cee04c, 6b0855f60fa0cfdec16a8432, 6b0855ed189f4eeea850797b). Desfazer: tirar 6b1ee539c854890e51b824f3 do campo.
 - 15/12 01h15: ajustes 1.0.29 + carregador 1.0.34 (frase sob o nome em Outros exploradores e aventureiros). Desfazer: carregador 1.0.33.
+- 15/12 01h50: mini mapa v74 no modelo Aventureiros (um mapa só em Guilherme Kodja, Valter Patrial e Alexandre Socci; o 2º fica oculto; seletor de vistas). Desfazer: voltar o footer do modelo Aventureiros para mini-mapa-v73.js.
