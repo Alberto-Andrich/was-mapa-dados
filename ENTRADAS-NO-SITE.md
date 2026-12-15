@@ -634,3 +634,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12/2026 — Neste dia: lote de novembro (+25, 1052 → 1077; 13/11 ficou com 2). Ver backup-webflow/neste-dia-novembro-2026-12-15/LEIA.md
 - 15/12/2026 — Neste dia: lote de dezembro (+26, 1077 → 1103; 20/12 ficou com 2). Ano completo: só 13/11 e 20/12 com 2 fatos. Ver backup-webflow/neste-dia-dezembro-2026-12-15/LEIA.md
 - 15/12/2026 — Linha do tempo: grupo A (+16 fatos, 1156 → 1172; ids lt-a). Ver backup-webflow/linha-do-tempo-grupos-2026-12-15/LEIA.md
+- 15/12/2026 — Linha do tempo: grupo B (+5 fatos, 1172 → 1177; ids lt-b). Ver backup-webflow/linha-do-tempo-grupos-2026-12-15/LEIA.md
