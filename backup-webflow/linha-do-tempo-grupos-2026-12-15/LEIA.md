@@ -14,3 +14,9 @@ Os grupos vêm de `backup-webflow/linha-tempo-candidatos-2026-12-13.md`. Alberto
 ## Grupo A (16 fatos, ids lt-a01 a lt-a16)
 Ptolomeu, Al-Idrisi, Mundus Novus, Waldseemüller, Piri Reis, Mercator 1538, Mercator 1569, Ortelius, Ricci, Dejnev, Gusmão, Bering 1728, Urais, Tupaia, Inō Tadataka e Zelândia.
 - No Globo do Tempo, os fatos só aparecem depois que a constante DV do script mudar. Fica para o fim dos 4 grupos (nova versão do globo).
+
+## Grupo B (5 fatos, ids lt-b01 a lt-b05)
+Torres em 1606, Weddell em 1823, a pior viagem do mundo em 1911, Ellsworth em 1935 e Fossett em 2002.
+- Fora do grupo: Cook em 1908 e o Trieste em 1960, que já estavam na Linha do tempo (n223 e r44).
+- Pizarro em Cajamarca espera a pergunta 32 (conquistadores).
+- Origem de Torres: o texto mostra as duas versões, Galícia ou Portugal.
