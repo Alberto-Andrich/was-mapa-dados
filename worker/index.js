@@ -71,6 +71,13 @@ async function aventureirosCards(token) {
   const it = await todosPublicados(COLECOES.aventureiros, token, LOCALES.pt);
   return { v: 1, itens: it.filter(x => x.fieldData && x.fieldData.publicar !== false && x.fieldData.foto && x.fieldData.foto.url).map(x => ({ s: x.fieldData.slug, n: x.fieldData.name, f: x.fieldData.foto.url })) };
 }
+// 14/12 22h55: resumo compacto dos aventureiros (Laços de aventura), sem abrir paginas
+const ROTA_AVR = '/v1/cms/aventureiros-resumo-1.json';
+async function aventureirosResumo(token) {
+  const it = await todosPublicados(COLECOES.aventureiros, token, LOCALES.pt);
+  const tx = h => String(h || '').replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+  return { v: 1, itens: it.filter(x => x.fieldData && x.fieldData.publicar !== false).map(x => { const f = x.fieldData; return { s: f.slug, n: f.name, r: f.resumo || '', t: tx(f.corpo || f['texto-de-apresentacao-rtf'] || f['texto-de-apresentacao']).slice(0, 1500) }; }) };
+}
 // 14/12 12h10 (Alberto): livros nos perfis de aventureiros: os do proprio autor (ate 4, sorteio) e livros de temas ligados
 const ROTA_LPERF = '/v1/cms/livros-perfil-1.json';
 const CAT_EST = { polo: 'Polos e gelo', artic: 'Polos e gelo', antart: 'Polos e gelo', gelo: 'Polos e gelo', ocean: 'Oceanos e navegação', naveg: 'Oceanos e navegação', vela: 'Oceanos e navegação', mar: 'Oceanos e navegação', mergulh: 'Oceanos e navegação', montanh: 'Montanhas', escalad: 'Montanhas', alpin: 'Montanhas', avia: 'Aviação', voo: 'Aviação', sert: 'Sertão e povos indígenas', indigen: 'Sertão e povos indígenas', amazon: 'Sertão e povos indígenas', cienc: 'Ciência e natureza', natur: 'Ciência e natureza', cavern: 'Ciência e natureza', desert: 'Desertos e grandes travessias', travess: 'Desertos e grandes travessias' };
@@ -203,6 +210,7 @@ export default {
     const url = new URL(req.url);
     const dest = url.pathname === ROTA_DEST, expl = url.pathname === ROTA_EXPL, serie = url.pathname === ROTA_SERIE, livros = url.pathname === ROTA_LIVROS, bib = url.pathname === ROTA_BIB;
     if (url.pathname === ROTA_LPERF) { if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503); const sl = (url.searchParams.get('s') || '').replace(/[^a-z0-9-]/g, '').slice(0, 80), lgp = LOCALES[url.searchParams.get('l')] ? url.searchParams.get('l') : 'pt'; const ch = new Request(url.origin + ROTA_LPERF + '?s=' + sl + '&l=' + lgp + '&c=4'); const g = await caches.default.match(ch); if (g) return g; try { const r = json(await livrosPerfil(env.WEBFLOW_TOKEN, lgp, sl), 200, { 'cache-control': 'public, max-age=' + CACHE_S }); ctx.waitUntil(caches.default.put(ch, r.clone())); return r; } catch (e) { return json({ erro: 'api indisponível' }, 503, { 'cache-control': 'no-store' }); } }
+    if (url.pathname === ROTA_AVR) { if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503); const ch = new Request(url.origin + ROTA_AVR + '?c=1'); const g = await caches.default.match(ch); if (g) return g; try { const r = json(await aventureirosResumo(env.WEBFLOW_TOKEN), 200, { 'cache-control': 'public, max-age=' + CACHE_S }); ctx.waitUntil(caches.default.put(ch, r.clone())); return r; } catch (e) { return json({ erro: 'api indisponível' }, 503, { 'cache-control': 'no-store' }); } }
     if (url.pathname === ROTA_AVC) { if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503); const ch = new Request(url.origin + ROTA_AVC + '?c=1'); const g = await caches.default.match(ch); if (g) return g; try { const r = json(await aventureirosCards(env.WEBFLOW_TOKEN), 200, { 'cache-control': 'public, max-age=' + CACHE_S }); ctx.waitUntil(caches.default.put(ch, r.clone())); return r; } catch (e) { return json({ erro: 'api indisponível' }, 503, { 'cache-control': 'no-store' }); } }
     if (url.pathname === ROTA_CRUZ) { if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503); try { return json(await cruzamento(env.WEBFLOW_TOKEN), 200, { 'cache-control': 'no-store' }); } catch (e) { return json({ erro: String(e.message || e) }, 503, { 'cache-control': 'no-store' }); } }
     if (url.pathname !== ROTA && !dest && !expl && !serie && !livros && !bib) return env.ASSETS.fetch(req);
