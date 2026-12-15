@@ -612,3 +612,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 14/12 22h15: Laços de aventura (piloto Alcides e Tatiana): lacos-1.0.0.js via ajustes 1.0.26 + carregador 1.0.31. Desfazer: carregador 1.0.30.
 - 14/12 22h40: ajustes 1.0.27 + carregador 1.0.32 (Outros exploradores: crédito sobre a foto, nome grudado). Desfazer: carregador 1.0.31.
 - 14/12 23h30: Laços de aventura em 31 perfis (lacos-1.0.1 via ajustes 1.0.28 + carregador 1.0.33). Desfazer: carregador 1.0.32.
+- 15/12 00h40: tema 1.1.28 no HEAD do site (botão com 3 modos: claro, escuro, auto; primeira visita no auto). Resto do HEAD conferido idêntico. Desfazer: trocar 1.1.28 por 1.1.27 no HEAD e publicar só o espelho.
