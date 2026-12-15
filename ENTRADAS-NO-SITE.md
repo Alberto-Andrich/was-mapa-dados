@@ -645,3 +645,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 2026-12-15 · Reportagem Auroras (/mundo-was/auroras) com traduções EN/ES/FR e SEO; aurora-1.0.1.js · LEIA: backup-webflow/reportagem-auroras-2026-12-15/LEIA.md
 - 2026-12-15 · Neste dia: Chkalov, Vancouver (Washington, EUA) explicitado nas 4 línguas · LEIA: backup-webflow/LEIA-neste-dia-correcoes.md
 - 15/12 13h31: carregador wasrolagemmelhorar 1.0.39 (fundo do html preto: some a tarja bege abaixo do rodapé no iPhone, tema claro). Desfazer: voltar o carregador para 1.0.38 e publicar só o espelho.
+- 15/12 13h36: carregador 1.0.40 = 1.0.39 + sem o 'elástico' vertical do Safari (overscroll-behavior-y:none em html e body): a página para no fim do rodapé. Efeito colateral: no Safari, puxar para baixo no topo não recarrega a página. Desfazer: voltar para 1.0.39 (ou 1.0.38) e publicar só o espelho.
