@@ -640,3 +640,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12/2026 — Recordes: +30 e categoria Mergulho e profundezas (61 → 91); recordes-1.0.3.js. Ver backup-webflow/recordes-novos-2026-12-15/LEIA.md
 - 15/12/2026 — Biblioteca: 15 livros citados nos perfis (4 línguas) e ligados ao "Para ler" de 12 exploradores. Desfazer: backup-webflow/livros-perfis-2026-12-15/LEIA.md
 - 15/12/2026 11h58 — Laços: retratos maiores para 6 exploradores (lacos-1.0.2, ajustes 1.0.31, carregador wasrolagemmelhorar 1.0.36). Desfazer: carregador 1.0.35. Ver backup-webflow/lacos-retratos-2026-12-15/LEIA.md
+- 15/12/2026 12h05 — Laços: Celso Cavallini ligado a Américo Vespúcio (lacos-1.0.3, ajustes 1.0.32, carregador 1.0.37). Desfazer: carregador 1.0.36.
