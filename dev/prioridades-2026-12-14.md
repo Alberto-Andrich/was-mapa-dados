@@ -18,7 +18,7 @@ Critério: primeiro o que destrava o lançamento ou deixa o site incoerente; dep
    - [x] 19h10 (ajustes 1.0.24) "Altos e baixos" (Mundo da aventura): problema de hover do mouse no tema claro.
    - Apuração geral do tema claro (cor de texto, hover, links, botões) pelos MODELOS: páginas principais e um item de cada modelo de CMS; levantar estilos pela API; abrir o mínimo de páginas (amostragem). Corrigir via ajustes/tema, com LEIA.
 3. Um mapa por perfil: conferir os outros aventureiros e expedições com mais de um mapa e unificar.
-4a. Outros exploradores e aventureiros: frase (resumo) sob o nome; escrever as que faltam.
+4a. [x 15/12 01h20: ajustes 1.0.29; todos os 32 tinham resumo] Outros exploradores e aventureiros: frase sob o nome.
 4. Perfis de exploradores com livros publicados: separar "Livros de <nome>" do "Para ler".
 
 ## C. Conteúdo muito visível
