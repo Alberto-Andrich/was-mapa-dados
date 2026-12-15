@@ -20,3 +20,10 @@ Torres em 1606, Weddell em 1823, a pior viagem do mundo em 1911, Ellsworth em 19
 - Fora do grupo: Cook em 1908 e o Trieste em 1960, que já estavam na Linha do tempo (n223 e r44).
 - Pizarro em Cajamarca espera a pergunta 32 (conquistadores).
 - Origem de Torres: o texto mostra as duas versões, Galícia ou Portugal.
+
+## Grupo C (20 fatos, ids lt-c01 a lt-c20)
+Santo Domingo, Havana, Pitch Lake, Port Royal, Humboldt em Havana, Citadelle, Gruta Azul, Copán, Tikal, Tijuca, Boiling Lake, Waitomo, Drach, Carlsbad, Tortuguero, Pico da Neblina, Great Blue Hole, Abrolhos, Santa Ana e La Soufrière.
+- Datas e medidas com mais de uma resposta aparecem com as opções:
+  - Santo Domingo: 1496 ou 1498.
+  - Tortuguero: decreto de 1970 ou lei de 1975.
+  - Altitude do Neblina: 3.014 m pela medição de 1965 ou cerca de 2.995 m pelo GPS a partir de 2004.
