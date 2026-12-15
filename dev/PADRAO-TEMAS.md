@@ -23,3 +23,8 @@ Pedido do Alberto: verificar SEMPRE os dois temas em todo conteúdo novo ou alte
 4. Verificação: na página publicada no espelho, carregar https://was-mapa-dados.albertoandrich.workers.dev/v1/verificador/verificar-contraste-1.0.0.js (cópia de ferramentas/tema/verificar-contraste.js) e rodar `await wasVerificarTemas()`. Lista vazia nos dois temas = aprovado. Itens listados = corrigir antes de reportar. Fundos de foto são conferidos a olho, por amostragem.
 5. Amostragem (regra de páginas): rodar na página nova/alterada e em no máximo 1–2 páginas do mesmo modelo.
 6. Fundo fora da página (Safari 26): já resolvido por v1/fundo/fundo-1.0.1.js (html preto, body transparente, camada com a cor do tema).
+
+
+## Regras de publicação ligadas (15/12/2026)
+- Toda reportagem nova precisa de imagem de compartilhamento (Open Graph): é ela que aparece nos cards "Mais sobre este lugar" das galerias.
+- Fotos de galeria: campo "foto" com 1600 px e campo "miniatura" com 960 px de largura (v1/leves-m), para a grade carregar leve.
