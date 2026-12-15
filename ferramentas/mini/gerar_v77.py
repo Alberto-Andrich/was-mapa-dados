@@ -80,6 +80,10 @@ CFG['northeast-greenland-national-park'] = [{'k': 'V', 'nm': 1,
     'kt': _L4(('Parque Nacional do Nordeste da Groenlândia', 'Northeast Greenland National Park', 'Parque Nacional del Nordeste de Groenlandia', 'Parc national du Nord-Est du Groenland')),
     'vs': [{'n': _L4(('O parque inteiro', 'The whole park', 'El parque entero', 'Le parc entier')), 'bb': [-45, -8, 69.5, 84]},
            {'n': _L4(('Os fiordes do sul', 'The southern fjords', 'Los fiordos del sur', 'Les fjords du sud')), 'bb': [-29, -19, 70, 75]}],
+    'cap': _L4(('O parque inteiro, do Scoresby Sund ao cabo Morris Jesup. Use as vistas para ir aos fiordes do sul, onde chegam quase todos os cruzeiros. ',
+                'The whole park, from Scoresby Sund to Cape Morris Jesup. Use the views to go to the southern fjords, where almost all cruises arrive. ',
+                'El parque entero, del Scoresby Sund al cabo Morris Jesup. Use las vistas para ir a los fiordos del sur, adonde llegan casi todos los cruceros. ',
+                'Le parc entier, du Scoresby Sund au cap Morris Jesup. Utilisez les vues pour aller aux fjords du sud, où arrivent presque toutes les croisières. ')),
     'bb': [-45, -8, 69.5, 84], 'pts': _pts, 'tx': _tx}, 'oculta']
 print('groenlandia', [(e[2]['pt'], e[0], e[1]) for e in _pts])
 # Darwin: os 2 mapas desenhados estão em figure.dw-fig; figsvg faz o 1º virar o mapa interativo e o 2º some ('oculta')
