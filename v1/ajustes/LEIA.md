@@ -66,3 +66,6 @@ Mini mapa: título do mapa não passa por baixo do card; legenda e contador do c
 
 ## 1.0.27 (14/12/2026 22h40)
 = 1.0.26 + "Outros exploradores e aventureiros": crédito da foto sobre a foto (faixa escura, texto branco) e quadro do nome grudado na foto. Desfazer = carregador 1.0.31 (ajustes-1.0.26.js).
+
+## 1.0.29 (15/12/2026 01h10)
+= 1.0.28 + Outros exploradores e aventureiros: frase (resumo do perfil, no idioma da página, rota do worker aventureiros-frases-1.json?l=) sob o nome; cards da mesma linha com a mesma altura. Desfazer = carregador 1.0.33 (ajustes-1.0.28.js).
