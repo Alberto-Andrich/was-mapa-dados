@@ -38,15 +38,50 @@ for m in ('conteudo_johansen', 'conteudo_roosevelt', 'conteudo_weddell', 'conteu
     xs = [p[0] for r in rotas for p in r] + [p[0] for p in MP['pontos']['pt']]; ys = [p[1] for r in rotas for p in r] + [p[1] for p in MP['pontos']['pt']]
     bb = (min(xs) - 3, min(ys) - 3, max(xs) + 3, max(ys) + 3)
     CFG[D['slug']] = [entrada(t, MP['proj'], rotas, MP['pontos'], bb)]; feitos.append(D['slug'])
-# Nordeste da Groenlândia: os 2 mapas usam a mesma grade do desenho do parque; os pontos e rótulos do 2º (detalhe do sul)
-# entram no 1º (o parque inteiro), sem seletor de vistas; o 2º some
-import copy
-G = CFG['northeast-greenland-national-park']; g0 = copy.deepcopy(G[0]); tem = {json.dumps(q[2], ensure_ascii=False) for q in g0.get('pts', [])}
-for q in G[1].get('pts', []):
-    if json.dumps(q[2], ensure_ascii=False) not in tem: g0['pts'].append(copy.deepcopy(q))
-for k in ('tx', 'lin', 'ar', 'rio'):
-    if isinstance(G[1].get(k), list): g0.setdefault(k, []).extend(copy.deepcopy(G[1][k]))
-CFG['northeast-greenland-national-park'] = [g0, 'oculta']
+# Nordeste da Groenlândia: os 2 mapas antigos (grade em km, projeção azimutal de Lambert centrada em 30° O, 77° N, ajustada com 6 lugares conhecidos,
+# erro < 1 km) viram UM mapa interativo da WAS em lon/lat, com duas vistas (o parque inteiro / a região dos fiordes)
+import math
+def _inv(x, y, l0=-30.0, p0=77.0, R=6371.0):
+    rho = math.hypot(x, y)
+    if rho == 0: return l0, p0
+    c = 2*math.asin(rho/(2*R)); f0 = math.radians(p0)
+    lat = math.asin(math.cos(c)*math.sin(f0) + y*math.sin(c)*math.cos(f0)/rho)
+    lon = math.radians(l0) + math.atan2(x*math.sin(c), rho*math.cos(f0)*math.cos(c) - y*math.sin(f0)*math.sin(c))
+    return round(math.degrees(lon), 3), round(math.degrees(lat), 3)
+_G = CFG['northeast-greenland-national-park']
+_N = {'vila mais próxima': ('vila mais próxima', 'nearest village', 'pueblo más cercano', 'village le plus proche'),
+      'Patrulha Sirius': ('Patrulha Sirius', 'Sirius Patrol', 'Patrulla Sirius', 'Patrouille Sirius'),
+      'estação meteorológica': ('estação meteorológica', 'weather station', 'estación meteorológica', 'station météorologique'),
+      'viagem desaconselhada (2025)': ('viagem desaconselhada (2025)', 'trips advised against (2025)', 'viajes desaconsejados (2025)', 'voyages déconseillés (2025)'),
+      'antiga estação de caça': ('antiga estação de caça', 'former hunting station', 'antigua estación de caza', 'ancienne station de chasse'),
+      'estação de pesquisa': ('estação de pesquisa', 'research station', 'estación de investigación', 'station de recherche'),
+      'pista de pouso': ('pista de pouso', 'airstrip', 'pista de aterrizaje', 'piste d’atterrissage')}
+_L4 = lambda t: dict(zip(('pt', 'en', 'es', 'fr'), t))
+_pts, _vis = [], {}
+for q in _G[0]['pts'] + _G[1]['pts']:
+    nome = q[2]; nota = q[4] if len(q) > 4 else None
+    if nome in _vis:
+        if nota and nome == 'Mestersvig': _vis[nome][4:] = [_L4(_N[nota])]
+        continue
+    lo, la = _inv(q[0], q[1]); e = [lo, la, _L4((nome,)*4), 'cid' if q[3] == 'cid' else 'poi']
+    if nota: e.append(_L4(_N[nota]))
+    _vis[nome] = e; _pts.append(e)
+_TX = {'ponto mais setentrional de terra firme': ('ponto mais setentrional de terra firme', 'northernmost point of land', 'punto más septentrional de tierra firme', 'point le plus septentrional des terres'),
+       'manto de gelo': ('manto de gelo', 'ice sheet', 'capa de hielo', 'inlandsis'),
+       'MAR DA GROENLÂNDIA': ('MAR DA GROENLÂNDIA', 'GREENLAND SEA', 'MAR DE GROENLANDIA', 'MER DU GROENLAND')}
+_tx = []
+for t in _G[0]['tx'] + _G[1].get('tx', []):
+    txt = t[2]
+    if txt in _TX: v = _TX[txt]
+    elif txt in ('Ymer Ø', 'Kong Oscar Fjord', 'Kejser Franz Joseph Fjord', 'Scoresby Sund'): v = (txt,)*4
+    else: continue   # rótulo do parque desenhado, seta para Nuuk e "PARQUE NACIONAL" do mapa 2 ficam fora
+    lo, la = _inv(t[0], t[1]); _tx.append([lo, la, _L4(v), t[3]])
+CFG['northeast-greenland-national-park'] = [{'k': 'V', 'nm': 1,
+    'kt': _L4(('Parque Nacional do Nordeste da Groenlândia', 'Northeast Greenland National Park', 'Parque Nacional del Nordeste de Groenlandia', 'Parc national du Nord-Est du Groenland')),
+    'vs': [{'n': _L4(('O parque inteiro', 'The whole park', 'El parque entero', 'Le parc entier')), 'bb': [-45, -8, 69.5, 84]},
+           {'n': _L4(('Os fiordes do sul', 'The southern fjords', 'Los fiordos del sur', 'Les fjords du sud')), 'bb': [-29, -19, 70, 75]}],
+    'bb': [-45, -8, 69.5, 84], 'pts': _pts, 'tx': _tx}, 'oculta']
+print('groenlandia', [(e[2]['pt'], e[0], e[1]) for e in _pts])
 # Darwin: os 2 mapas desenhados estão em figure.dw-fig; figsvg faz o 1º virar o mapa interativo e o 2º some ('oculta')
 CFG['charles-darwin'][0]['figsvg'] = 1
 head = src[:a].replace('/* WAS · mini mapa interativo · v76 (15/12/2026):', '/* WAS · mini mapa interativo · v77 (15/12/2026): = v76 + mapa interativo no lugar do mapa desenhado em 10 grandes exploradores e em Darwin; um mapa só no Nordeste da Groenlândia. v76:', 1)
