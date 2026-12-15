@@ -643,3 +643,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12/2026 12h05 — Laços: Celso Cavallini ligado a Américo Vespúcio (lacos-1.0.3, ajustes 1.0.32, carregador 1.0.37). Desfazer: carregador 1.0.36.
 - 15/12/2026 12h25 — Laços: 5 correções de fato após checagem das fontes (lacos-1.0.4, ajustes 1.0.33, carregador wasrolagemmelhorar 1.0.38). Desfazer: carregador 1.0.37. Relatório: revisao/lacos-fontes-2026-12-15.md
 - 2026-12-15 · Reportagem Auroras (/mundo-was/auroras) com traduções EN/ES/FR e SEO; aurora-1.0.1.js · LEIA: backup-webflow/reportagem-auroras-2026-12-15/LEIA.md
+- 2026-12-15 · Neste dia: Chkalov, Vancouver (Washington, EUA) explicitado nas 4 línguas · LEIA: backup-webflow/LEIA-neste-dia-correcoes.md
