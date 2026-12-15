@@ -45,3 +45,12 @@ Critério: primeiro o que destrava o lançamento ou deixa o site incoerente; dep
 - Vicente Albanez: respostas da entrevista.
 - Retratos ilustrados (9 nomes).
 - Novos dossiês de aventureiros, um por vez (dev/perfis-atualizados.md).
+
+## Pauta nova (Alberto, 14/12 21h54): Grande reportagem — Aurora boreal
+- O que é; por que acontece (vento solar, magnetosfera, cores por gás e altitude); por que encanta as pessoas.
+- Quando é mais forte e mais fraca, e por quê: ciclo solar de ~11 anos, equinócios, noites longas, latitude, oval auroral.
+- O que é o índice Kp (tabela Kp 0–9 e até onde a aurora aparece em cada nível); outros índices se ajudarem (Bz, velocidade do vento solar).
+- Onde e quando ver; aurora austral também.
+- Muito bonita e impactante: infográficos, tabelas, fotos livres (~1000 px+), fontes confiáveis (NOAA SWPC, NASA, ESA etc.).
+- Ilustrações: avisar o Alberto, que providencia no ChatGPT.
+- 4 idiomas, padrão das grandes reportagens (como a dos morcegos).
