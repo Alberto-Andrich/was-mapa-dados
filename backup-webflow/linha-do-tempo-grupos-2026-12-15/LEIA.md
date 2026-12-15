@@ -27,3 +27,12 @@ Santo Domingo, Havana, Pitch Lake, Port Royal, Humboldt em Havana, Citadelle, Gr
   - Santo Domingo: 1496 ou 1498.
   - Tortuguero: decreto de 1970 ou lei de 1975.
   - Altitude do Neblina: 3.014 m pela medição de 1965 ou cerca de 2.995 m pelo GPS a partir de 2004.
+
+## Grupo D (10 fatos, ids lt-d01 a lt-d10)
+Sahure, Harkhuf, Hatshepsut, Necao II, Hanão, Zhang Qian, Xuanzang, Narváez e Cabeza de Vaca, Raposo Tavares e a Grande Expedição do Norte.
+- Pedro Teixeira e Roncador-Xingu já estavam na Linha do tempo como rotas e não entraram de novo.
+- Datas com mais de uma resposta aparecem com as opções: Zhang Qian (139 ou 138 a.C.), Xuanzang (629 ou 627) e Hanão (século 6 ou 5 a.C.). As datas egípcias aparecem como aproximadas.
+- A bandeira de Raposo Tavares é tratada com o tom sóbrio combinado: o texto diz que buscava indígenas para escravizar.
+
+## Globo
+O Globo do Tempo passou para a versão 1.7.5, que só troca o DV. O rodapé da página Mapa da aventura (6b072e4ec1da4130bfc80325) foi atualizado. Para desfazer, volte para a 1.7.4 nesse rodapé.

@@ -226,3 +226,7 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Só troca o DV (20261212-2030) para os dados da 2ª passada da revisão das rotas.
 - Desfazer: voltar para globo-tempo-1.7.3.js.
 - (12/12) commit extra para acordar o build do Worker (1.7.4).
+
+## 2026-12-15 — Globo do Tempo 1.7.5
+- Só troca o DV (20261215-1120), para o globo pegar os 51 fatos novos da Linha do tempo (grupos A a D, ids lt-*), cada um com lugar em `lugares-fatos.json`.
+- Desfazer: no rodapé da página do mapa, voltar para globo-tempo-1.7.4.js.
