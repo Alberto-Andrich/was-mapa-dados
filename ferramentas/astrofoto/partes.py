@@ -22,7 +22,7 @@ nav = [('o-que-e', 'O que é'), ('historia', 'A história'), ('luz', 'Por que a 
        ('onde', 'Onde fotografar'), ('mitos', 'Mitos e dúvidas')]
 
 sec('inicio',
-    '<p class="dw-cap mc-abertura-cap" data-af-cap="abertura"></p>',
+    '<p class="dw-cap mc-abertura-cap">Na abertura, a Via Láctea num panorama de 360 graus do céu inteiro, do polo sul ao polo norte celeste. Foto: ESO/S. Brunier, CC BY 4.0, via ' + L('https://commons.wikimedia.org/wiki/File:ESO_-_Milky_Way.jpg', 'Wikimedia Commons') + '.</p>',
     '<div class="dw-kicker">Grande reportagem · Mundo WAS · Céu e ciência</div>',
     '<p class="dw-lead">Numa noite sem lua, longe da cidade, o céu parece cheio. Mas o olho humano vê só uma parte do que está lá em cima. Uma câmera comum, presa num tripé e com o obturador aberto por vinte segundos, mostra a Via Láctea com nuvens escuras, cores e milhares de estrelas que ninguém ali enxergou. A astrofotografia é isso: juntar luz por mais tempo do que o olho consegue, para revelar o céu que sempre esteve ali.</p>',
     '<div class="dw-grid2"><div>',
@@ -57,6 +57,7 @@ sec('historia', H2('Uma história quase tão longa quanto a da fotografia'),
     P('Em 1845, os franceses Léon Foucault e Hippolyte Fizeau fotografaram o Sol. E em 30 de setembro de 1880, Henry Draper, filho de John, fez com uma placa seca e 51 minutos de exposição a primeira fotografia de uma nebulosa, a de Órion. Dois anos depois, voltou a ela com 137 minutos e registrou estrelas que nenhum olho via. Em 1883, o inglês Andrew Ainslie Common ganhou a medalha de ouro da Real Sociedade Astronômica por outra foto de Órion.'),
     FOTO('draper-orion'),
     P('Daí em diante, a fotografia virou o principal instrumento da astronomia: placas de vidro guardaram o céu por mais de um século. Os sensores digitais mudaram tudo de novo no fim do século 20. Hoje, o Telescópio Espacial Hubble, lançado em 1990, e o James Webb, lançado em 25 de dezembro de 2021, fazem as imagens mais famosas do universo. E um fotógrafo amador, com equipamento de alguns milhares de reais, consegue registrar a Nebulosa de Órion com mais detalhe do que Henry Draper jamais viu.'),
+    FOTO('orion-hubble'),
     SLOT('linha'))
 
 sec('luz', H2('Por que a câmera vê mais do que o olho'),
@@ -102,6 +103,7 @@ sec('rastros', H2('Rastros de estrelas: quando o movimento é a foto'),
     P('Às vezes, o que se quer é justamente o risco. Nas fotos de rastros, a câmera fica fixa por meia hora, uma hora ou mais, e cada estrela desenha um arco em volta do polo celeste, o ponto do céu que fica parado porque está na direção do eixo da Terra. Como o céu gira 15 graus por hora, uma hora de fotos dá arcos de 15 graus; seis horas, um quarto de volta.'),
     P('No hemisfério norte, o polo celeste fica junto da Estrela Polar, que é fácil de achar. No sul, não há uma estrela brilhante marcando o polo: a mais próxima, Sigma Octantis, quase não se vê a olho nu. Os fotógrafos acham o polo sul celeste pela constelação do Cruzeiro do Sul, prolongando seu braço maior cerca de quatro vezes e meia.'),
     SLOT('rastros-giro'),
+    FOTO('rastros'),
     P('Em vez de uma única exposição de uma hora, que acumularia ruído e calor, o comum é fazer centenas de fotos de 20 ou 30 segundos, uma atrás da outra, e somá-las no computador. As mesmas fotos ainda podem virar um vídeo acelerado, o <em>timelapse</em>.'))
 
 sec('equipamento', H2('Do celular ao telescópio'),
