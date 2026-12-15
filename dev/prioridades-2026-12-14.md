@@ -4,9 +4,9 @@ Critério: primeiro o que destrava o lançamento ou deixa o site incoerente; dep
 
 ## A. Decisões do Alberto (rápidas, destravam trabalho)
 1. [x] 14/12 14h40: OK dado. Liberados: Neste dia (129 + lotes por mês), 30 Recordes + categoria Mergulho e profundezas, Linha do tempo grupos A a D (E depois).
-2a. [decidido 14/12 18h23] Continue a aventura vira "Laços de aventura": até 6 grandes exploradores por aventureiro, só com laço real (mesmo lugar > mesmo objetivo > mesma área > mesmo país); card com etiqueta do laço + frase dizendo por que está ali; sem laço, fica de fora (pode ter menos de 6). Falta: perfil piloto (sugestão Alcides e Tatiana).
-2b. Langsdorff: escolher livros para a Biblioteca (dev/livros-langsdorff.md).
-2. 6 aventureiros com Publicar desligado: tirar as páginas do ar (rascunho, sem apagar) ou manter.
+2a. [x feito 14/12 23h15: 31 perfis] Continue a aventura vira "Laços de aventura": até 6 grandes exploradores por aventureiro, só com laço real (mesmo lugar > mesmo objetivo > mesma área > mesmo país); card com etiqueta do laço + frase dizendo por que está ali; sem laço, fica de fora (pode ter menos de 6). Falta: perfil piloto (sugestão Alcides e Tatiana).
+2b. [x feito 14/12 19h15] Langsdorff: livros para a Biblioteca (dev/livros-langsdorff.md).
+2. [x feito 14/12 19h25: despublicados] 6 aventureiros com Publicar desligado: tirar as páginas do ar (rascunho, sem apagar) ou manter.
 
 ## B.
 - [x] 14/12 15h45 feito (ajustes 1.0.18) — **(prioritário, pedido 14/12 14h47) "Continue a aventura" (Exploradores com trabalho parecido).** Exemplo: perfil Alcides Falanghe e Tatiana Zanardi. (1) A foto de Thor Heyerdahl ocupa o card inteiro e corta o rosto; deve seguir o padrão dos outros: retrato inteiro, centralizado entre faixas escuras. (2) No computador e no tablet, os 4 cards ficam numa linha só, ocupando toda a largura da coluna de conteúdo da seção (hoje são 2 em cima e 2 embaixo). No celular segue o empilhado. Fazer junto com os itens das seções e dos painéis.
