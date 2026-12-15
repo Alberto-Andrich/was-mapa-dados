@@ -16,9 +16,23 @@ K = {
 }
 CDN = 'https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/'
 NOMES = {'christopher-columbus': {'pt': 'Cristóvão Colombo', 'en': 'Christopher Columbus', 'es': 'Cristóbal Colón', 'fr': 'Christophe Colomb'}}
-FOTO = {'beto-pandiani': CDN + '6b08acb559c1ec41a0cb111e_6b08ac3b664a553b2c39bda1_bp-retrato-2.jpeg'}
-CRED = {'beto-pandiani': {'pt': 'Foto: acervo pessoal.', 'en': 'Photo: personal archive.', 'es': 'Foto: archivo personal.', 'fr': 'Photo : archives personnelles.'}}
-OP = {'robert-fitzroy': '50% 18%', 'christopher-columbus': '50% 12%', 'william-beebe': '50% 4%', 'sylvia-earle': '50% 30%', 'jacques-cousteau': '50% 18%', 'beto-pandiani': '50% 25%'}
+FOTO = {
+ 'thor-heyerdahl': 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Thor_Heyerdahl_NYWTS.png/960px-Thor_Heyerdahl_NYWTS.png',
+ 'alexander-von-humboldt': 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/Alexander_von_Humboldt_by_Friedrich_Georg_Weitsch.jpg/960px-Alexander_von_Humboldt_by_Friedrich_Georg_Weitsch.jpg',
+ 'robert-fitzroy': 'https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/Robert_Fitzroy.jpg/960px-Robert_Fitzroy.jpg',
+ 'auguste-piccard': 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Auguste_Piccard.jpg/960px-Auguste_Piccard.jpg',
+ 'sylvia-earle': 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Sylvia_Earle_in_2026_02.jpg/960px-Sylvia_Earle_in_2026_02.jpg',
+ 'johannes-rebmann': 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Johannes_rebmann.gif/960px-Johannes_rebmann.gif',
+'beto-pandiani': CDN + '6b08acb559c1ec41a0cb111e_6b08ac3b664a553b2c39bda1_bp-retrato-2.jpeg'}
+CRED = {
+ 'thor-heyerdahl': {'pt': 'Foto: Al Ravenna (New York World-Telegram), 1951, domínio público, via Wikimedia Commons.', 'en': 'Photo: Al Ravenna (New York World-Telegram), 1951, public domain, via Wikimedia Commons.', 'es': 'Foto: Al Ravenna (New York World-Telegram), 1951, dominio público, vía Wikimedia Commons.', 'fr': 'Photo : Al Ravenna (New York World-Telegram), 1951, domaine public, via Wikimedia Commons.'},
+ 'alexander-von-humboldt': {'pt': 'Foto: Friedrich Georg Weitsch, 1806, domínio público, via Wikimedia Commons.', 'en': 'Photo: Friedrich Georg Weitsch, 1806, public domain, via Wikimedia Commons.', 'es': 'Foto: Friedrich Georg Weitsch, 1806, dominio público, vía Wikimedia Commons.', 'fr': 'Photo : Friedrich Georg Weitsch, 1806, domaine public, via Wikimedia Commons.'},
+ 'robert-fitzroy': {'pt': 'Foto: Charles Hemus, domínio público, via Wikimedia Commons.', 'en': 'Photo: Charles Hemus, public domain, via Wikimedia Commons.', 'es': 'Foto: Charles Hemus, dominio público, vía Wikimedia Commons.', 'fr': 'Photo : Charles Hemus, domaine public, via Wikimedia Commons.'},
+ 'auguste-piccard': {'pt': 'Foto: Planet News, 1933, domínio público, via Wikimedia Commons.', 'en': 'Photo: Planet News, 1933, public domain, via Wikimedia Commons.', 'es': 'Foto: Planet News, 1933, dominio público, vía Wikimedia Commons.', 'fr': 'Photo : Planet News, 1933, domaine public, via Wikimedia Commons.'},
+ 'sylvia-earle': {'pt': 'Foto: Cmichel67, 2026, CC BY-SA 4.0, via Wikimedia Commons.', 'en': 'Photo: Cmichel67, 2026, CC BY-SA 4.0, via Wikimedia Commons.', 'es': 'Foto: Cmichel67, 2026, CC BY-SA 4.0, vía Wikimedia Commons.', 'fr': 'Photo : Cmichel67, 2026, CC BY-SA 4.0, via Wikimedia Commons.'},
+ 'johannes-rebmann': {'pt': 'Foto: autor desconhecido, domínio público, via Wikimedia Commons.', 'en': 'Photo: unknown author, public domain, via Wikimedia Commons.', 'es': 'Foto: autor desconocido, dominio público, vía Wikimedia Commons.', 'fr': 'Photo : auteur inconnu, domaine public, via Wikimedia Commons.'},
+'beto-pandiani': {'pt': 'Foto: acervo pessoal.', 'en': 'Photo: personal archive.', 'es': 'Foto: archivo personal.', 'fr': 'Photo : archives personnelles.'}}
+OP = {'robert-fitzroy': '50% 22%', 'christopher-columbus': '50% 12%', 'william-beebe': '50% 4%', 'sylvia-earle': '50% 30%', 'thor-heyerdahl': '50% 20%', 'alexander-von-humboldt': '50% 10%', 'auguste-piccard': '50% 30%', 'jacques-cousteau': '50% 18%', 'beto-pandiani': '50% 25%'}
 
 def L(s, k, pt, en, es, fr):
     return (s, k, {'pt': pt, 'en': en, 'es': es, 'fr': fr})
