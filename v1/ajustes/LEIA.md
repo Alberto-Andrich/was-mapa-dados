@@ -57,3 +57,6 @@ Mini mapa: título do mapa não passa por baixo do card; legenda e contador do c
 - 1.0.21 (14/12 16h40): = 1.0.20 + (pedido 15h31) "Outros exploradores e aventureiros" não repete quem está em "Continue a aventura" nem o próprio perfil; os repetidos saem e são repostos por aventureiros sorteados da rota nova do Worker /v1/cms/aventureiros-cards-1.json (só leitura, aventureiros publicados com foto; cache 10 min). Fotos desses cards: quadradas e preenchendo o quadro (aspect-ratio 1/1, cover), sem deformar. Loader wasrolagemmelhorar 1.0.26. Desfazer: loader 1.0.25.
 - 1.0.22 (14/12 17h50): = 1.0.21 + mapa em tela cheia sem o recorte (clip-path) das seções alternadas, que o deixava numa faixa. Loader 1.0.27. Desfazer: loader 1.0.26.
 - 1.0.24 (14/12 19h00): = 1.0.23 + tema claro: infográficos SVG (feitos para fundo escuro) com painel escuro; Radar 'Altos e baixos' da home com hover claro nos itens e nas abas. Loader 1.0.29. Desfazer: loader 1.0.28.
+
+## 1.0.25 (14/12/2026 21h15)
+= 1.0.24 + auditoria do tema claro por amostragem (home, aventureiro, explorador, destino, expedições, galeria, reportagem): rodapé "Cadastre seu e-mail" no hover (branco, nos dois temas); botão "Ver todas as galerias" no tema claro (escuro com borda); "?" da ajuda da Linha do tempo no tema claro (branco). Desfazer = voltar o carregador para ajustes-1.0.24.js.
