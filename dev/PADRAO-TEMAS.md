@@ -19,6 +19,6 @@ Pedido do Alberto: verificar SEMPRE os dois temas em todo conteúdo novo ou alte
 1. Infográfico SVG com texto claro fica SEMPRE sobre painel escuro (#0b1420), nos dois temas, com seletor forte (html:not(#a1)…:not(#a10)) e !important, porque o tema claro repinta fundos de SVG.
 2. Texto em HTML usa variáveis (--au-fg, --au-mu etc.) com valores para os dois temas. Nunca cor fixa clara em texto HTML.
 3. Contraste mínimo 4,5:1 (texto comum) e 3:1 (texto grande).
-4. Verificação: na página publicada no espelho, carregar https://was-mapa-dados.albertoandrich.workers.dev/v1/ferramentas/verificar-contraste-1.0.0.js (cópia de ferramentas/tema/verificar-contraste.js) e rodar `await wasVerificarTemas()`. Lista vazia nos dois temas = aprovado. Itens listados = corrigir antes de reportar. Fundos de foto são conferidos a olho, por amostragem.
+4. Verificação: na página publicada no espelho, carregar https://was-mapa-dados.albertoandrich.workers.dev/v1/verificador/verificar-contraste-1.0.0.js (cópia de ferramentas/tema/verificar-contraste.js) e rodar `await wasVerificarTemas()`. Lista vazia nos dois temas = aprovado. Itens listados = corrigir antes de reportar. Fundos de foto são conferidos a olho, por amostragem.
 5. Amostragem (regra de páginas): rodar na página nova/alterada e em no máximo 1–2 páginas do mesmo modelo.
 6. Fundo fora da página (Safari 26): já resolvido por v1/fundo/fundo-1.0.1.js (html preto, body transparente, camada com a cor do tema).
