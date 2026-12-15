@@ -38,6 +38,8 @@ for m in ('conteudo_johansen', 'conteudo_roosevelt', 'conteudo_weddell', 'conteu
     xs = [p[0] for r in rotas for p in r] + [p[0] for p in MP['pontos']['pt']]; ys = [p[1] for r in rotas for p in r] + [p[1] for p in MP['pontos']['pt']]
     bb = (min(xs) - 3, min(ys) - 3, max(xs) + 3, max(ys) + 3)
     CFG[D['slug']] = [entrada(t, MP['proj'], rotas, MP['pontos'], bb)]; feitos.append(D['slug'])
-head = src[:a].replace('/* WAS · mini mapa interativo · v76 (15/12/2026):', '/* WAS · mini mapa interativo · v77 (15/12/2026): = v76 + mapa interativo no lugar do mapa desenhado em 10 grandes exploradores. v76:', 1)
+# Darwin: os 2 mapas desenhados estão em figure.dw-fig; figsvg faz o 1º virar o mapa interativo e o 2º some ('oculta')
+CFG['charles-darwin'][0]['figsvg'] = 1
+head = src[:a].replace('/* WAS · mini mapa interativo · v76 (15/12/2026):', '/* WAS · mini mapa interativo · v77 (15/12/2026): = v76 + mapa interativo no lugar do mapa desenhado em 10 grandes exploradores e em Darwin. v76:', 1)
 open('v1/mini/mini-mapa-v77.js', 'w', encoding='utf8').write(head + json.dumps(CFG, ensure_ascii=False, separators=(',', ':')) + src[fim:])
 for s in feitos: e = CFG[s][0]; print(s, e['kt']['pt'], len(e['pts']), 'pts', len(e['lin']), 'lin', e.get('bb'), 'pol' in e)
