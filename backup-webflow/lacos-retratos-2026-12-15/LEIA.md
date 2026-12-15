@@ -13,3 +13,8 @@ Sem retrato livre melhor encontrado (ficam como estão): William Beebe (362 px; 
 Arquivos: ferramentas/lacos/dados.py (FOTO, CRED, OP) → v1/lacos/lacos-1.0.2.js; v1/ajustes/ajustes-1.0.31.js (= 1.0.30 carregando lacos 1.0.2); script do site wasrolagemmelhorar 1.0.36.
 
 Como desfazer: nos scripts do site, voltar wasrolagemmelhorar para 1.0.35 e publicar só o espelho.
+
+## 12h05 — Celso Cavallini ganha 1 laço (lacos-1.0.3, ajustes 1.0.32, carregador 1.0.37)
+- Américo Vespúcio, "Mesmo lugar": a expedição portuguesa de 1501–1502 passou pela Ilha de São Sebastião (Ilhabela) e por Cananeia (onde fica a Ilha do Cardoso), segundo a tradição em 20 e 24/01/1502. Os dois lugares estão na série Parques (Nat Geo, 2014) do perfil do Celso. Fonte: Wikipédia PT (Ilhabela; Cananéia). O comandante da expedição varia conforme a fonte (Gonçalo Coelho ou Gaspar de Lemos); por isso o texto não o nomeia.
+- Considerado e não usado (laço fraco): Martel/Casteret pela "mesma área" (cavernas), Hans Staden (registrou Cananeia; não está no acervo).
+- Desfazer: carregador wasrolagemmelhorar 1.0.36 (só retratos) ou 1.0.35 (antes de tudo).
