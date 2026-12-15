@@ -620,3 +620,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12/2026 — rodapés dos modelos Grandes exploradores (v76→v77) e Destinos (v75→v77): mapa da WAS no lugar dos mapas desenhados (10 exploradores + Darwin) e um mapa só no Nordeste da Groenlândia. Desfazer: voltar a linha do mini mapa. Ver v1/mini/LEIA.md.
 - 15/12/2026 — rodapé do modelo Destinos: + v1/textos/trocas-1.0.0.js (Groenlândia: texto do mapa no singular, 4 línguas). Desfazer: tirar a linha. Ver backup-webflow/groenlandia-mapa-2026-12-15/LEIA.md
 - 15/12/2026 08h16 — reportagem Antártica: rodapé v68→v78, um mapa da WAS com 3 vistas. Desfazer: voltar para v68. Ver v1/mini/LEIA.md
+- 15/12/2026 09h45 — 29 páginas antigas /mundo-was/parque-nacional-* + reserva-de-caca-de-moremi viraram rascunho; links levam ao destino novo (ajustes 1.0.30, carregador 1.0.35); busca sem elas. Ver backup-webflow/paginas-parques-antigas-2026-12-15/LEIA.md
