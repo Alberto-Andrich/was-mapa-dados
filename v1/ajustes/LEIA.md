@@ -72,3 +72,4 @@ Mini mapa: título do mapa não passa por baixo do card; legenda e contador do c
 
 ## 1.0.30 (15/12/2026)
 = 1.0.29 + links para as 29 páginas antigas /mundo-was/parque-nacional-* e reserva-de-caca-de-moremi (agora rascunho) passam a apontar para /destinations/<slug>, em qualquer idioma. De-para: backup-webflow/paginas-parques-antigas-2026-12-15/de-para.json. Carregador wasrolagemmelhorar 1.0.35. Desfazer = carregador 1.0.34 (ajustes-1.0.29.js).
+- 1.0.36 (15/12 19h05): = 1.0.35 + (a) tela cheia das galerias (.galx): legenda e crédito centralizados sob a foto — o WASlegendas 1.0.23 grava margin-left na legenda ao redimensionar; agora um observador desfaz isso só dentro da .galx; (b) tema escuro: hover dos itens do Radar "Altos e baixos" #1f2731 (antes #11161d, quase igual ao fundo); (c) botão de tema: sol #f3d27a (levemente amarelo), lua #7486ad; no Auto, sol em cima à esquerda, lua embaixo à direita e barra diagonal entre eles. Loader 1.0.44. Desfazer: loader 1.0.43.

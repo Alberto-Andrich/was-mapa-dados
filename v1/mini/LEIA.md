@@ -8,3 +8,8 @@
 ## v78 (15/12/2026) — um mapa só na reportagem Antártica
 - = v77 + reportagem /mundo-was/antarctica (página 6b08b0ee1969eb7b674378a0): 3 mapas viram 1 (o 1º), vistas "Lugares da reportagem" / "Corrida ao Polo Sul" / "Expedição Endurance"; os outros 2 ocultos. Gerador: ferramentas/mini/gerar_v78.py. Desfazer: voltar o rodapé da página para v68.
 - Nota: a v77 foi regenerada 3 vezes na manhã de 15/12 já referenciada (Darwin, Groenlândia, contorno), durante a mesma verificação. Daqui em diante, toda mudança vai para versão nova.
+
+## v79 e v80 (15/12/2026, 19h) — "Ler na página"
+- v79 = v78 + (1) com o mapa em tela cheia, "Ler na página" fecha a tela cheia antes de rolar; (2) prefere o parágrafo do corpo ao da abertura (#inicio/cabeçalho). Gerador: ferramentas/mini/gerar_v79.py.
+- v80 = v79 + (3) nome com sigla entre parênteses ("São Bento do Sul (SC)") também é procurado sem a sigla; antes só achava a frase da estreia do filme e a página parava no documentário. Gerador: ferramentas/mini/gerar_v80.py.
+- Aplicada só em Mundo por Terra (página 6b079f60d5a645e8c1acc3ea), que estava na v68. Desfazer: voltar o script wasminimapa da página para 68.0.0. As outras páginas seguem nas versões delas.

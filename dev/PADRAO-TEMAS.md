@@ -7,6 +7,7 @@ Pedido do Alberto: verificar SEMPRE os dois temas em todo conteúdo novo ou alte
 |---|---|---|
 | Fundo da página | #11161d | #efece5 (bege) |
 | Seção alternada | #161c24 | #e6e1d6 |
+| Hover de item de lista (fundo) | #1f2731 | #ece6da |
 | Card | rgba(255,255,255,.04) | #ffffff |
 | Texto principal | #e9ecef | #1a1d21 |
 | Texto secundário | #aab2bb | #5f6873 |
