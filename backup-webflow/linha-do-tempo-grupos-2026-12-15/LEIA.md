@@ -1,0 +1,16 @@
+# Linha do tempo: fatos novos dos grupos A a D (15/12/2026)
+
+Os grupos vêm de `backup-webflow/linha-tempo-candidatos-2026-12-13.md`. Alberto aprovou os grupos A a D em 14/12, às 14h40 (pergunta 41).
+
+## Como foi feito
+- Ferramenta: `ferramentas/linha-do-tempo/adicionar.py <grupo>.py`. Ela acrescenta os itens a três arquivos: `linha-do-tempo-dados.json`, `linha-do-tempo-detalhes.json` (textos, foto e ligações) e `linha-do-tempo-fr.json` (francês). Também grava o lugar de cada fato em `globo-tempo/lugares-fatos.json`. Depois roda `ferramentas/globo_tempo.py`.
+- Cada fato tem: texto curto e manchete nas 4 línguas, texto longo de 2 parágrafos nas 4 línguas, ligação para a página do portal, foto do Commons (domínio público ou CC, com crédito) e lugar no globo.
+- Fatos conferidos na Wikipédia em inglês. Quando a data depende do critério, o texto mostra as opções: Mundus Novus (1502 ou 1503) e Urais (anos 1720 ou 1730).
+- Não guardei cópia dos arquivos antes da mudança, porque o detalhes tem 6,4 MB e o repositório já está grande (pergunta 28).
+
+## Como desfazer
+`python3 ferramentas/linha-do-tempo/remover.py lt-a` (ou `lt-b`, `lt-c`, `lt-d`), depois `python3 ferramentas/globo_tempo.py`, commit e push. Também dá para usar `git revert` do commit do grupo.
+
+## Grupo A (16 fatos, ids lt-a01 a lt-a16)
+Ptolomeu, Al-Idrisi, Mundus Novus, Waldseemüller, Piri Reis, Mercator 1538, Mercator 1569, Ortelius, Ricci, Dejnev, Gusmão, Bering 1728, Urais, Tupaia, Inō Tadataka e Zelândia.
+- No Globo do Tempo, os fatos só aparecem depois que a constante DV do script mudar. Fica para o fim dos 4 grupos (nova versão do globo).
