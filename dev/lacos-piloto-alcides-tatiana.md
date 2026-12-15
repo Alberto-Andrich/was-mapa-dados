@@ -8,3 +8,8 @@ Critério: mesmo lugar > mesmo objetivo > mesma área > mesmo país. Só entra q
 4. Sylvia Earle — Mesmo objetivo — Mission Blue / Projeto Oceano Vivo.
 5. Jacques-Yves Cousteau — Mesma área — imagens submarinas.
 6. Beto Pandiani — Mesmo barco e mesmo país — catamarãs, brasileiro.
+
+## 14/12 21h45 — ajustes pedidos pelo Alberto
+- Uma linha com 4 cards; os 6 entram de 4 em 4 por sorteio a cada visita.
+- Beto: retrato do perfil de aventureiro (bp-retrato-2, acervo pessoal) no lugar da paisagem.
+- Tipo de laço (kicker) alinhado à esquerda em todos.
