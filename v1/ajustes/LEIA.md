@@ -69,3 +69,6 @@ Mini mapa: título do mapa não passa por baixo do card; legenda e contador do c
 
 ## 1.0.29 (15/12/2026 01h10)
 = 1.0.28 + Outros exploradores e aventureiros: frase (resumo do perfil, no idioma da página, rota do worker aventureiros-frases-1.json?l=) sob o nome; cards da mesma linha com a mesma altura. Desfazer = carregador 1.0.33 (ajustes-1.0.28.js).
+
+## 1.0.30 (15/12/2026)
+= 1.0.29 + links para as 29 páginas antigas /mundo-was/parque-nacional-* e reserva-de-caca-de-moremi (agora rascunho) passam a apontar para /destinations/<slug>, em qualquer idioma. De-para: backup-webflow/paginas-parques-antigas-2026-12-15/de-para.json. Carregador wasrolagemmelhorar 1.0.35. Desfazer = carregador 1.0.34 (ajustes-1.0.29.js).
