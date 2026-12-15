@@ -1,17 +1,15 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 226; faltam: 13
-ok 018_Human_looking_at_the_stars_during_Perseids_with_the_Milk-6c38cc78 (1920, 1280)
-ok 2017-04_Circumpolar_trails_sunset_at_La_Hague_lighthouse-926124c0 (1920, 1080)
-ok Andromeda_Galaxy__with_h-alpha_-e6c197ea (1920, 1261)
-ok Aurora_and_perseids-4ef27848 (1920, 1277)
-ok Bontecou_Lake_Milky_Way_panorama-6f257404 (1920, 787)
-ok International_Space_Station_star_trails_-_JSC2012E039800-afac85c6 (1920, 1278)
-ok Kitt_Peak_National_Observatory_Beneath_Star_Trails__noirlab2-efe12624 (1920, 1282)
-ok Laser_Towards_Milky_Ways_Centre-4d867eba (1920, 1743)
-ok Mercury__Venus_and_the_Moon_Align-68d236c5 (1691, 2500)
-ok Milky_way_in_Elbrus-eac40e04 (1920, 2880)
-ok NASA_s_Webb_Reveals_Cosmic_Cliffs__Glittering_Landscape_of_S-9f886bf9 (1920, 1112)
-ok Pillars_of_Creation__NIRCam_Image_-bf856573 (1920, 3326)
-ok Total_Solar_Eclipse_8-21-17-172f3870 (1920, 2560)
-novas: 13 prontas: 228 erros: 0
+lista: 237; faltam: 11
+ok Acropoclipse-e9ac0bf6 (1740, 1158)
+ok Aurora_borealis_above_Storfjorden_and_the_Lyngen_Alps_in_moo-8c59044c (1920, 528)
+ok Gigantic_jet_photographed_by_Nichole_Ayers_on_the_Internatio-13ecd2b2 (1920, 1280)
+ok ISS-46_Northern_India_at_night-cf8307e4 (1920, 1278)
+ok Kom_ta_C-2020_F3__NEOWISE_-d168e46a (1920, 1418)
+ok Lunar_Rainbow_at_Victoria_Falls_HP_L2778e2-155da869 (1920, 1280)
+ok Night_Sky_from_Hawai_i_and_Chile__iotw2225c_-5f4843a (1920, 410)
+ok Noctilucent-clouds-msu-6817-d71d28a0 (1920, 1280)
+ok Saturn_during_Equinox-bbe5408b (1920, 929)
+ok Solar_eclipse_taken_from_Artemis_II_-_April_2026-5172a3ab (1920, 1280)
+ok The_Great_Orion_Nebula_in_Narrowband-f55f35e8 (1920, 1536)
+novas: 11 prontas: 239 erros: 0
