@@ -30,7 +30,7 @@ var CFG={
       en:'On his second voyage, in 1493, he gave the Virgin Islands the name they still bear. Tatiana made underwater videos for British Virgin Islands tourism.',
       es:'En su segundo viaje, en 1493, dio a las Islas Vírgenes el nombre que aún llevan. Tatiana produjo videos submarinos para el turismo de las Islas Vírgenes Británicas.',
       fr:'Lors de son deuxième voyage, en 1493, il donna aux îles Vierges le nom qu’elles portent encore. Tatiana a réalisé des vidéos sous-marines pour le tourisme des îles Vierges britanniques.'}},
-  {s:'william-beebe',k:'lugararea',n:{pt:'William Beebe'},f:'',op:'50% 22%',
+  {s:'william-beebe',k:'lugararea',n:{pt:'William Beebe'},f:'',op:'50% 4%',
    t:{pt:'Levou uma expedição a Galápagos em 1925 e desceu 923 metros no mar, na batisfera, para registrar a vida que via lá embaixo.',
       en:'He led an expedition to the Galápagos in 1925 and went 923 metres down in the bathysphere to record the life he saw below.',
       es:'Llevó una expedición a Galápagos en 1925 y descendió 923 metros en el mar, en la batisfera, para registrar la vida que veía allá abajo.',
@@ -62,6 +62,7 @@ css.textContent=
  S+'.was-lacos-g>.dw-card{flex:0 1 calc((100% - 48px)/3)!important;max-width:calc((100% - 48px)/3)!important;width:auto!important;margin:0!important}'+
  '@media (max-width:767px){'+S+'.was-lacos-g>.dw-card{flex-basis:calc((100% - 24px)/2)!important;max-width:calc((100% - 24px)/2)!important}'+S+'.dw-cards.was-lacos-g{gap:24px 24px!important}}'+
  '@media (max-width:479px){'+S+'.was-lacos-g>.dw-card{flex-basis:100%!important;max-width:100%!important}}'+
+ S+'.was-lacos-g .dw-card-link{display:block!important;width:100%!important}'+
  S+'.was-lacos-g .dw-card-img{aspect-ratio:1/1!important;width:100%!important;height:auto!important;object-fit:cover!important;background:#0b1016}'+
  S+'.was-lacos-g .dw-kicker{align-self:flex-start!important;margin-left:0!important;margin-right:0!important;text-align:left!important}'+
  S+'.dw-h2{max-width:none!important;margin-left:0!important;margin-right:0!important}';
@@ -82,7 +83,7 @@ function monta(dados){
   var d=dados[x.s]||{},c=tpl.cloneNode(true),a=c.querySelector('a');
   a.href=pre+'/explorers/'+x.s;
   var img=c.querySelector('img');
-  if(img){img.src=x.f||d.f||'';img.removeAttribute('srcset');img.removeAttribute('data-orig');img.removeAttribute('data-leve');img.alt=nome(x,d);img.style.objectPosition=x.op||'50% 25%'}
+  if(img){img.src=x.f||d.f||'';img.removeAttribute('srcset');img.loading='eager';img.removeAttribute('data-orig');img.removeAttribute('data-leve');img.alt=nome(x,d);img.style.objectPosition=x.op||'50% 25%'}
   var cr=c.querySelector('.dw-card-cred');if(cr){cr.textContent=(x.cr&&(x.cr[lg]||x.cr.pt))||d.cr||'';cr.removeAttribute('style');cr.title=cr.textContent}
   var k=c.querySelector('.dw-kicker');if(k)k.textContent=K[x.k][lg];
   var hh=c.querySelector('.dw-card-h');if(hh)hh.textContent=nome(x,d);
