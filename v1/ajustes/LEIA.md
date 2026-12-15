@@ -60,3 +60,6 @@ Mini mapa: título do mapa não passa por baixo do card; legenda e contador do c
 
 ## 1.0.25 (14/12/2026 21h15)
 = 1.0.24 + auditoria do tema claro por amostragem (home, aventureiro, explorador, destino, expedições, galeria, reportagem): rodapé "Cadastre seu e-mail" no hover (branco, nos dois temas); botão "Ver todas as galerias" no tema claro (escuro com borda); "?" da ajuda da Linha do tempo no tema claro (branco). Desfazer = voltar o carregador para ajustes-1.0.24.js.
+
+## 1.0.26 (14/12/2026 22h15)
+= 1.0.25 + carrega v1/lacos/lacos-1.0.0.js: "Laços de aventura" no lugar do "Continue a aventura" nas páginas do CFG do arquivo (piloto: Alcides e Tatiana). Sorteia até 6 exploradores por visita; com menos de 6 centraliza; foto 1:1 com rosto centralizado; tipo de laço à esquerda; 4 idiomas. Desfazer = voltar o carregador para ajustes-1.0.25.js (carregador 1.0.30).
