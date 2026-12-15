@@ -1,0 +1,6 @@
+# Neste dia — lote de março (15/12/2026): +26 fatos, todos os dias de março com 3 ou mais (844 → 870)
+- Gerador: ferramentas/neste-dia/marco-2026-12-15.py (texto PT/EN/ES no neste-dia-dados.json; FR no neste-dia-fr.json).
+- Datas conferidas nos artigos da Wikipédia em inglês (resumo/API "On this day" e páginas): Venera 3, Howard Carter, Yuri Senkevich, Pehr Kalm, expedição de Amundsen (chegada a Hobart), Io/Voyager 1, STS-133, anéis de Urano, pandemia de covid-19 (OMS 11/03/2020), Wally Schirra, Plutão (anúncio 13/03/1930), Archibald Menzies, Vladimir Komarov, Robin Knox-Johnston, Phoebe, Giuseppe Mercalli, George Lowe (alpinista), Rick Hansen (Man in Motion), John Harlin, Gemini 3, Exxon Valdez, Titã, Brian Jones, terremoto de Mianmar 2025, Juanito Oiarzabal, Makemake.
+- Do arquivo PENDENTES-SEM-FOTO voltaram 4 de março: Howard Carter (02/03), covid-19 (11/03), Exxon Valdez (24/03), terremoto de Mianmar (28/03). Larsen B (01/03/2002) ficou fora: a desintegração foi de 31/01 a 07/03, sem data única.
+- Fotos: todas conferidas no Commons (licença livre; 1000 px ou mais no lado maior, exceto nenhuma abaixo de 1024). Causas de morte omitidas ou suavizadas (Mercalli, Harlin, Komarov).
+- Desfazer: copiar antes-dados.json e antes-fr.json desta pasta para v1/neste-dia/neste-dia-dados.json e neste-dia-fr.json; commit e push.
