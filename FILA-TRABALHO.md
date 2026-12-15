@@ -94,3 +94,9 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 
 - 15/12 08h40 varredura (API + HTML de 12 reportagens, amostra): 154 destinos pela API = só Iguaçu, Chapada e Groenlândia tinham 2+ mapas (já resolvidos); 31 destinos novos têm mapa interativo pelo data-mm. Reportagens da amostra (castles, costa-rica, rotas-e-caminhos, cambridge-bay, huni-kuin, joias-vivas, northwest-passage, aeropostale, mundo-por-terra, rota-polar, navegação portuguesa, inuit): todas com no máximo 1 mapa da WAS ativo (os outros 'oculta'). Aeropostale e Navegação portuguesa ainda em v65. Faltam ~55 páginas estáticas de /mundo-was/ não amostradas (pedir a Alberto antes de abrir muitas).
 - 15/12 09h40 varredura completa de /mundo-was/ (60 páginas restantes, HTML em lotes de 5): reportagens com 2-3 figuras (Pantanal, O Salto, Nordeste da Groenlândia, Brejões, Yellowstone, Socotra) já mostram 1 mapa da WAS (os outros 'oculta'); Incêndios do Pantanal 1 mapa. PROBLEMA: 29 páginas antigas /mundo-was/parque-nacional-* (+ reserva-de-caca-de-moremi) ainda publicadas, sem mini mapa, com mapa SVG desenhado; todas têm destino equivalente no CMS (/destinations/<slug>). FEITO 15/12 09h45: rascunho + links reescritos para o destino (ajustes 1.0.30). No lançamento, os links do CMS podem ser corrigidos na fonte quando os corpos forem regravados.
+
+## Auroras — galeria (pedido do Alberto, 15/12 13h30)
+- Montar galeria na reportagem /mundo-was/auroras com fotos do Alberto e de Marco Brotto. Alberto vai mandar as fotos.
+
+## Grande reportagem Astrofotografia — EM ANDAMENTO (15/12 13h30)
+- Mesmos moldes da reportagem Auroras: muitos infográficos, muita informação técnica, texto leve e gostoso de ler. 4 línguas.
