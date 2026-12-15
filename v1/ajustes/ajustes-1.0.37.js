@@ -291,6 +291,7 @@ document.head.appendChild(s);}catch(e){}})();
   var h=document.createElement('h4');h.textContent=T.tit[L];w.appendChild(h);
   if(campo){var f=document.createElement('p');f.className='was-cred-f';f.textContent=campo;w.appendChild(f)}
   var p=document.createElement('p');p.textContent=txt;w.appendChild(p);
+  if(det&&!lis.length){det.style.display='none';det=null}
   if(det){[].slice.call(det.querySelectorAll('li')).forEach(function(li){var a=li.querySelector('a');if(!a||li.querySelector('.was-deed'))return;var lic=a.textContent.trim(),u=deed(lic);var src=a.getAttribute('href');var f=document.createElement('a');f.href=src;f.target='_blank';f.rel='noopener';f.textContent=T.fonte[L];if(u){a.href=u;a.className=(a.className+' was-deed').trim()}else a.classList.add('was-deed');if(u){a.insertAdjacentText('afterend',' · ');a.nextSibling.after(f)}});var sm=det.querySelector('summary');if(sm)sm.textContent=T.lista[L]+' ('+lis.length+')';w.appendChild(det)}
   cp.style.display='none';cp.insertAdjacentElement('afterend',w);var lk=cp.closest('a');if(lk){if(!temAutor)lk.removeAttribute('href');w.addEventListener('click',function(e){var t=e.target;e.preventDefault();e.stopPropagation();var sm=t.closest('summary'),an=t.closest('a');if(sm){var d=sm.parentElement;d.open=!d.open}else if(an&&an.href){window.open(an.href,'_blank','noopener')}},true);w.style.cursor='auto'}if(acp)acp.style.display='none';
   return true}
