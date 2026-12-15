@@ -28,7 +28,7 @@ Critério: primeiro o que destrava o lançamento ou deixa o site incoerente; dep
 5. Neste dia: devolver ao ar os 129 fatos retirados (foto livre + contexto + data conferida).
 6. Neste dia: lotes de março a dezembro (dias com 3 fatos ou mais; hoje 105 de 366).
 7. Biblioteca: incluir os 17 livros citados nos perfis e ausentes.
-8. Bonpland ligado a Havana (rápido).
+8. [x 15/12 01h00] Bonpland ligado a Havana.
 
 ## D. Novos perfis
 9. Grandes exploradores, Polos: Bjaaland, Hanssen, Hassel, Wisting; Bowers, Oates, Edgar Evans.
