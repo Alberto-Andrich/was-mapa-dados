@@ -1,0 +1,822 @@
+{
+ "astrofotografia": {
+  "pt": {
+   "name": "O céu que o olho não vê: astrofotografia",
+   "nome-da-galeria": "O céu que o olho não vê",
+   "nome-curto-destaque": "Astrofotografia",
+   "copyright": "Fotos: Wikimedia Commons (domínio público; CC BY 2.0 e 4.0; CC BY-SA 3.0 e 4.0; Licença Arte Livre). Autores citados em cada foto."
+  },
+  "es": {
+   "name": "El cielo que el ojo no ve: astrofotografía",
+   "nome-da-galeria": "El cielo que el ojo no ve",
+   "nome-curto-destaque": "Astrofotografía",
+   "copyright": "Fotos: Wikimedia Commons (dominio público; CC BY 2.0 y 4.0; CC BY-SA 3.0 y 4.0; Licencia Arte Libre). Autores citados en cada foto."
+  },
+  "en": {
+   "name": "The sky the eye cannot see: astrophotography",
+   "nome-da-galeria": "The sky the eye cannot see",
+   "nome-curto-destaque": "Astrophotography",
+   "copyright": "Photos: Wikimedia Commons (public domain; CC BY 2.0 and 4.0; CC BY-SA 3.0 and 4.0; Free Art License). Authors credited on each photo."
+  },
+  "fr": {
+   "name": "Le ciel que l’œil ne voit pas : astrophotographie",
+   "nome-da-galeria": "Le ciel que l’œil ne voit pas",
+   "nome-curto-destaque": "Astrophotographie",
+   "copyright": "Photos : Wikimedia Commons (domaine public ; CC BY 2.0 et 4.0 ; CC BY-SA 3.0 et 4.0 ; Licence Art Libre). Auteurs cités sur chaque photo."
+  }
+ },
+ "thistlegorm": {
+  "pt": {
+   "name": "Thistlegorm: um cargueiro de guerra no fundo do mar Vermelho",
+   "nome-da-galeria": "Thistlegorm: um cargueiro de guerra no fundo do mar Vermelho",
+   "nome-curto-destaque": "Thistlegorm",
+   "copyright": "Fotos: Wikimedia Commons (CC BY 2.0; CC BY-SA 3.0 e 4.0; CC0; domínio público). Autores citados em cada foto."
+  },
+  "en": {
+   "name": "Thistlegorm: a wartime freighter on the floor of the Red Sea",
+   "nome-da-galeria": "Thistlegorm: a wartime freighter on the floor of the Red Sea",
+   "nome-curto-destaque": "Thistlegorm",
+   "copyright": "Photos: Wikimedia Commons (CC BY 2.0; CC BY-SA 3.0 and 4.0; CC0; public domain). Authors credited on each photo."
+  },
+  "es": {
+   "name": "Thistlegorm: un carguero de guerra en el fondo del mar Rojo",
+   "nome-da-galeria": "Thistlegorm: un carguero de guerra en el fondo del mar Rojo",
+   "nome-curto-destaque": "Thistlegorm",
+   "copyright": "Fotos: Wikimedia Commons (CC BY 2.0; CC BY-SA 3.0 y 4.0; CC0; dominio público). Autores citados en cada foto."
+  },
+  "fr": {
+   "name": "Thistlegorm : un cargo de guerre au fond de la mer Rouge",
+   "nome-da-galeria": "Thistlegorm : un cargo de guerre au fond de la mer Rouge",
+   "nome-curto-destaque": "Thistlegorm",
+   "copyright": "Photos : Wikimedia Commons (CC BY 2.0 ; CC BY-SA 3.0 et 4.0 ; CC0 ; domaine public). Auteurs crédités sur chaque photo."
+  }
+ },
+ "raja-ampat": {
+  "pt": {
+   "name": "Raja Ampat: ilhas e recifes",
+   "nome-da-galeria": "Raja Ampat: ilhas e recifes",
+   "nome-curto-destaque": "Raja Ampat",
+   "copyright": "Fotos: Wikimedia Commons (CC BY 2.0 e 3.0; CC BY-SA 2.0 e 4.0). Autores citados em cada foto."
+  },
+  "en": {
+   "name": "Raja Ampat: islands and reefs",
+   "nome-da-galeria": "Raja Ampat: islands and reefs",
+   "nome-curto-destaque": "Raja Ampat",
+   "copyright": "Photos: Wikimedia Commons (CC BY 2.0 and 3.0; CC BY-SA 2.0 and 4.0). Authors credited on each photo."
+  },
+  "es": {
+   "name": "Raja Ampat: islas y arrecifes",
+   "nome-da-galeria": "Raja Ampat: islas y arrecifes",
+   "nome-curto-destaque": "Raja Ampat",
+   "copyright": "Fotos: Wikimedia Commons (CC BY 2.0 y 3.0; CC BY-SA 2.0 y 4.0). Autores citados en cada foto."
+  },
+  "fr": {
+   "name": "Raja Ampat : îles et récifs",
+   "nome-da-galeria": "Raja Ampat : îles et récifs",
+   "nome-curto-destaque": "Raja Ampat",
+   "copyright": "Photos : Wikimedia Commons (CC BY 2.0 et 3.0 ; CC BY-SA 2.0 et 4.0). Auteurs crédités sur chaque photo."
+  }
+ },
+ "joias-vivas-da-costa-rica": {
+  "pt": {
+   "name": "Joias vivas da Costa Rica",
+   "nome-da-galeria": "Joias vivas da Costa Rica",
+   "nome-curto-destaque": "Joias da Costa Rica",
+   "copyright": "Fotos: Wikimedia Commons (CC0; CC BY 2.0, 3.0 e 4.0; CC BY-SA 2.0, 2.5, 3.0 e 4.0; domínio público). Autores citados em cada foto."
+  },
+  "en": {
+   "name": "Living jewels of Costa Rica",
+   "nome-da-galeria": "Living jewels of Costa Rica",
+   "nome-curto-destaque": "Costa Rica jewels",
+   "copyright": "Photos: Wikimedia Commons (CC0; CC BY 2.0, 3.0 and 4.0; CC BY-SA 2.0, 2.5, 3.0 and 4.0; public domain). Authors credited on each photo."
+  },
+  "es": {
+   "name": "Joyas vivas de Costa Rica",
+   "nome-da-galeria": "Joyas vivas de Costa Rica",
+   "nome-curto-destaque": "Joyas de Costa Rica",
+   "copyright": "Fotos: Wikimedia Commons (CC0; CC BY 2.0, 3.0 y 4.0; CC BY-SA 2.0, 2.5, 3.0 y 4.0; dominio público). Autores citados en cada foto."
+  },
+  "fr": {
+   "name": "Joyaux vivants du Costa Rica",
+   "nome-da-galeria": "Joyaux vivants du Costa Rica",
+   "nome-curto-destaque": "Joyaux Costa Rica",
+   "copyright": "Photos : Wikimedia Commons (CC0 ; CC BY 2.0, 3.0 et 4.0 ; CC BY-SA 2.0, 2.5, 3.0 et 4.0 ; domaine public). Auteurs crédités sur chaque photo."
+  }
+ },
+ "castles": {
+  "pt": {
+   "name": "Castelos do mundo",
+   "nome-da-galeria": "Muralhas: castelos do mundo",
+   "nome-curto-destaque": "Castelos",
+   "copyright": "Fotos: Wikimedia Commons (CC0; CC BY 2.5 e 4.0; CC BY-SA 2.0, 3.0, 3.0 de e 4.0; domínio público). Autores citados em cada foto."
+  },
+  "es": {
+   "name": "Castillos del mundo",
+   "nome-da-galeria": "Murallas: castillos del mundo",
+   "nome-curto-destaque": "Castillos",
+   "copyright": "Fotos: Wikimedia Commons (CC0; CC BY 2.5 y 4.0; CC BY-SA 2.0, 3.0, 3.0 de y 4.0; dominio público). Autores citados en cada foto."
+  },
+  "en": {
+   "name": "Castles of the world",
+   "nome-da-galeria": "Walls: castles of the world",
+   "nome-curto-destaque": "Castles",
+   "copyright": "Photos: Wikimedia Commons (CC0; CC BY 2.5 and 4.0; CC BY-SA 2.0, 3.0, 3.0 de and 4.0; public domain). Authors credited on each photo."
+  },
+  "fr": {
+   "name": "Châteaux du monde",
+   "nome-da-galeria": "Murailles : châteaux du monde",
+   "nome-curto-destaque": "Châteaux",
+   "copyright": "Photos : Wikimedia Commons (CC0 ; CC BY 2.5 et 4.0 ; CC BY-SA 2.0, 3.0, 3.0 de et 4.0 ; domaine public). Auteurs crédités sur chaque photo."
+  }
+ },
+ "morcegos": {
+  "pt": {
+   "name": "Morcegos do mundo",
+   "nome-da-galeria": "Morcegos do mundo",
+   "nome-curto-destaque": "Morcegos",
+   "copyright": "Fotos: Wikimedia Commons (CC BY 2.0 e 4.0; CC BY-SA 2.0, 3.0 e 4.0; domínio público). Autores citados em cada foto."
+  },
+  "es": {
+   "name": "Murciélagos del mundo",
+   "nome-da-galeria": "Murciélagos del mundo",
+   "nome-curto-destaque": "Murciélagos",
+   "copyright": "Fotos: Wikimedia Commons (CC BY 2.0 y 4.0; CC BY-SA 2.0, 3.0 y 4.0; dominio público). Autores citados en cada foto."
+  },
+  "en": {
+   "name": "Bats of the world",
+   "nome-da-galeria": "Bats of the world",
+   "nome-curto-destaque": "Bats",
+   "copyright": "Photos: Wikimedia Commons (CC BY 2.0 and 4.0; CC BY-SA 2.0, 3.0 and 4.0; public domain). Authors credited on each photo."
+  },
+  "fr": {
+   "name": "Chauves-souris du monde",
+   "nome-da-galeria": "Chauves-souris du monde",
+   "nome-curto-destaque": "Chauves-souris",
+   "copyright": "Photos : Wikimedia Commons (CC BY 2.0 et 4.0 ; CC BY-SA 2.0, 3.0 et 4.0 ; domaine public). Auteurs crédités sur chaque photo."
+  }
+ },
+ "antarctica": {
+  "pt": {
+   "name": "Antártica",
+   "nome-da-galeria": "Antártica",
+   "nome-curto-destaque": "Antártica",
+   "copyright": "Fotos: Wikimedia Commons (CC BY 2.0 e 4.0; CC BY-SA 2.0, 2.5, 3.0 e 4.0; domínio público) e acervos públicos sem restrições conhecidas. Autores citados em cada foto."
+  },
+  "es": {
+   "name": "Antártida",
+   "nome-da-galeria": "Antártida",
+   "nome-curto-destaque": "Antártida",
+   "copyright": "Fotos: Wikimedia Commons (CC BY 2.0 y 4.0; CC BY-SA 2.0, 2.5, 3.0 y 4.0; dominio público) y archivos públicos sin restricciones conocidas. Autores citados en cada foto."
+  },
+  "en": {
+   "name": "Antarctica",
+   "nome-da-galeria": "Antarctica",
+   "nome-curto-destaque": "Antarctica",
+   "copyright": "Photos: Wikimedia Commons (CC BY 2.0 and 4.0; CC BY-SA 2.0, 2.5, 3.0 and 4.0; public domain) and public collections with no known restrictions. Authors credited on each photo."
+  },
+  "fr": {
+   "name": "Antarctique",
+   "nome-da-galeria": "Antarctique",
+   "nome-curto-destaque": "Antarctique",
+   "copyright": "Photos : Wikimedia Commons (CC BY 2.0 et 4.0 ; CC BY-SA 2.0, 2.5, 3.0 et 4.0 ; domaine public) et fonds publics sans restriction connue. Auteurs crédités sur chaque photo."
+  }
+ },
+ "passagem-noroeste": {
+  "pt": {
+   "name": "Passagem Noroeste",
+   "nome-da-galeria": "Passagem Noroeste",
+   "nome-curto-destaque": "Passagem Noroeste",
+   "copyright": "Fotos: Wikimedia Commons (CC BY 2.0 e 4.0; CC BY-SA 2.0, 2.5, 3.0 e 4.0; domínio público) e Biblioteca Nacional da Noruega (sem restrições conhecidas). Autores citados em cada foto."
+  },
+  "es": {
+   "name": "Paso del Noroeste",
+   "nome-da-galeria": "Paso del Noroeste",
+   "nome-curto-destaque": "Paso del Noroeste",
+   "copyright": "Fotos: Wikimedia Commons (CC BY 2.0 y 4.0; CC BY-SA 2.0, 2.5, 3.0 y 4.0; dominio público) y Biblioteca Nacional de Noruega (sin restricciones conocidas). Autores citados en cada foto."
+  },
+  "en": {
+   "name": "Northwest Passage",
+   "nome-da-galeria": "Northwest Passage",
+   "nome-curto-destaque": "Northwest Passage",
+   "copyright": "Photos: Wikimedia Commons (CC BY 2.0 and 4.0; CC BY-SA 2.0, 2.5, 3.0 and 4.0; public domain) and National Library of Norway (no known restrictions). Authors credited on each photo."
+  },
+  "fr": {
+   "name": "Passage du Nord-Ouest",
+   "nome-da-galeria": "Passage du Nord-Ouest",
+   "nome-curto-destaque": "Passage Nord-Ouest",
+   "copyright": "Photos : Wikimedia Commons (CC BY 2.0 et 4.0 ; CC BY-SA 2.0, 2.5, 3.0 et 4.0 ; domaine public) et Bibliothèque nationale de Norvège (sans restriction connue). Auteurs crédités sur chaque photo."
+  }
+ },
+ "huni-kuin-rio-jordao": {
+  "pt": {
+   "name": "Huni Kuin do Rio Jordão",
+   "nome-da-galeria": "Huni Kuin do Rio Jordão",
+   "nome-curto-destaque": "Huni Kuin",
+   "copyright": "Imagens: quadros do episódio do Sobre as Asas (2015), gravado por Alberto Andrich e Max Fercondini."
+  },
+  "fr": {
+   "name": "Les Huni Kuin du rio Jordão",
+   "nome-da-galeria": "Les Huni Kuin du rio Jordão",
+   "nome-curto-destaque": "Huni Kuin",
+   "copyright": "Imagens: quadros do episódio do Sobre as Asas (2015), gravado por Alberto Andrich e Max Fercondini."
+  }
+ },
+ "pantanal": {
+  "pt": {
+   "name": "Pantanal Mato-Grossense",
+   "nome-da-galeria": "Pantanal Mato-Grossense",
+   "nome-curto-destaque": "Pantanal",
+   "copyright": "Fotos: Wikimedia Commons (CC BY 2.0; CC BY-SA 2.0, 3.0 e 4.0; domínio público; ESA, uso livre com crédito). Autores citados em cada foto."
+  },
+  "es": {
+   "name": "Pantanal de Mato Grosso",
+   "nome-da-galeria": "Pantanal de Mato Grosso",
+   "nome-curto-destaque": "Pantanal",
+   "copyright": "Fotos: Wikimedia Commons (CC BY 2.0; CC BY-SA 2.0, 3.0 y 4.0; dominio público; ESA, uso libre con crédito). Autores citados en cada foto."
+  },
+  "en": {
+   "name": "Pantanal of Mato Grosso",
+   "nome-da-galeria": "Pantanal of Mato Grosso",
+   "nome-curto-destaque": "Pantanal",
+   "copyright": "Photos: Wikimedia Commons (CC BY 2.0; CC BY-SA 2.0, 3.0 and 4.0; public domain; ESA, free use with credit). Authors credited on each photo."
+  },
+  "fr": {
+   "name": "Pantanal du Mato Grosso",
+   "nome-da-galeria": "Pantanal du Mato Grosso",
+   "nome-curto-destaque": "Pantanal",
+   "copyright": "Photos : Wikimedia Commons (CC BY 2.0 ; CC BY-SA 2.0, 3.0 et 4.0 ; domaine public ; ESA, usage libre avec mention de la source). Auteurs crédités sur chaque photo."
+  }
+ },
+ "brejoes": {
+  "pt": {
+   "name": "Gruta dos Brejões e as cavernas da Chapada Diamantina",
+   "nome-da-galeria": "Gruta dos Brejões e as cavernas da Chapada Diamantina",
+   "nome-curto-destaque": "Brejões",
+   "copyright": "Fotos: quadros do filme Brejões Connection (© World Adventure Society) e Wikimedia Commons (CC BY e CC BY-SA; autores citados em cada foto)."
+  },
+  "es": {
+   "name": "Gruta dos Brejões y las cuevas de la Chapada Diamantina",
+   "nome-da-galeria": "Gruta dos Brejões y las cuevas de la Chapada Diamantina",
+   "nome-curto-destaque": "Brejões",
+   "copyright": "Fotos: fotogramas de la película Brejões Connection (© World Adventure Society) y Wikimedia Commons (CC BY y CC BY-SA; autores citados en cada foto)."
+  },
+  "en": {
+   "name": "Brejões Cave and the caves of Chapada Diamantina",
+   "nome-da-galeria": "Brejões Cave and the caves of Chapada Diamantina",
+   "nome-curto-destaque": "Brejões",
+   "copyright": "Photos: frames from the film Brejões Connection (© World Adventure Society) and Wikimedia Commons (CC BY and CC BY-SA; authors credited on each photo)."
+  },
+  "fr": {
+   "name": "La grotte de Brejões et les grottes de la Chapada Diamantina",
+   "nome-da-galeria": "La grotte de Brejões et les grottes de la Chapada Diamantina",
+   "nome-curto-destaque": "Brejões",
+   "copyright": "Photos : images du film Brejões Connection (© World Adventure Society) et Wikimedia Commons (CC BY et CC BY-SA ; auteurs crédités sur chaque photo)."
+  }
+ },
+ "nordeste-da-groenlandia": {
+  "pt": {
+   "name": "Parque Nacional do Nordeste da Groenlândia",
+   "nome-da-galeria": "Parque Nacional do Nordeste da Groenlândia",
+   "nome-curto-destaque": "NE da Groenlândia",
+   "copyright": "Fotos: Wikimedia Commons (CC BY 3.0 e 4.0; CC BY-SA 2.0, 2.5, 3.0, 3.0 IGO e 4.0; domínio público). Autores citados em cada foto."
+  },
+  "es": {
+   "name": "Parque Nacional del Noreste de Groenlandia",
+   "nome-da-galeria": "Parque Nacional del Noreste de Groenlandia",
+   "nome-curto-destaque": "NE de Groenlandia",
+   "copyright": "Fotos: Wikimedia Commons (CC BY 3.0 y 4.0; CC BY-SA 2.0, 2.5, 3.0, 3.0 IGO y 4.0; dominio público). Autores citados en cada foto."
+  },
+  "en": {
+   "name": "Northeast Greenland National Park",
+   "nome-da-galeria": "Northeast Greenland National Park",
+   "nome-curto-destaque": "NE Greenland",
+   "copyright": "Photos: Wikimedia Commons (CC BY 3.0 and 4.0; CC BY-SA 2.0, 2.5, 3.0, 3.0 IGO and 4.0; public domain). Authors credited on each photo."
+  },
+  "fr": {
+   "name": "Parc national du Nord-Est du Groenland",
+   "nome-da-galeria": "Parc national du Nord-Est du Groenland",
+   "nome-curto-destaque": "NE du Groenland",
+   "copyright": "Photos : Wikimedia Commons (CC BY 3.0 et 4.0 ; CC BY-SA 2.0, 2.5, 3.0, 3.0 IGO et 4.0 ; domaine public). Auteurs crédités sur chaque photo."
+  }
+ },
+ "yellowstone": {
+  "pt": {
+   "name": "Parque Nacional de Yellowstone",
+   "nome-da-galeria": "Parque Nacional de Yellowstone",
+   "nome-curto-destaque": "Yellowstone",
+   "copyright": "Fotos: Wikimedia Commons (CC BY-SA 3.0 e 4.0; autores citados em cada foto) e National Park Service (domínio público)."
+  },
+  "es": {
+   "name": "Parque Nacional de Yellowstone",
+   "nome-da-galeria": "Parque Nacional de Yellowstone",
+   "nome-curto-destaque": "Yellowstone",
+   "copyright": "Fotos: Wikimedia Commons (CC BY-SA 3.0 y 4.0; autores citados en cada foto) y National Park Service (dominio público)."
+  },
+  "en": {
+   "name": "Yellowstone National Park",
+   "nome-da-galeria": "Yellowstone National Park",
+   "nome-curto-destaque": "Yellowstone",
+   "copyright": "Photos: Wikimedia Commons (CC BY-SA 3.0 and 4.0; authors credited on each photo) and National Park Service (public domain)."
+  },
+  "fr": {
+   "name": "Parc national de Yellowstone",
+   "nome-da-galeria": "Parc national de Yellowstone",
+   "nome-curto-destaque": "Yellowstone",
+   "copyright": "Photos : Wikimedia Commons (CC BY-SA 3.0 et 4.0 ; auteurs crédités sur chaque photo) et National Park Service (domaine public)."
+  }
+ },
+ "alberto-andrich-santorini": {
+  "pt": {
+   "name": "Alberto Andrich – Santorini",
+   "nome-da-galeria": "Santorini",
+   "nome-curto-destaque": "Santorini",
+   "copyright": "Fotos: Alberto Andrich / WAS"
+  },
+  "es": {
+   "name": "Alberto Andrich – Santorini",
+   "nome-da-galeria": "Santorini",
+   "nome-curto-destaque": "Santorini",
+   "copyright": "Fotos: Alberto Andrich / WAS"
+  },
+  "en": {
+   "name": "Alberto Andrich – Santorini",
+   "nome-da-galeria": "Santorini",
+   "nome-curto-destaque": "Santorini",
+   "copyright": "Photos: Alberto Andrich / WAS"
+  },
+  "fr": {
+   "name": "Alberto Andrich – Santorin",
+   "nome-da-galeria": "Santorin",
+   "nome-curto-destaque": "Santorin",
+   "copyright": "Photos : Alberto Andrich / WAS"
+  }
+ },
+ "alberto-andrich-marrakech": {
+  "pt": {
+   "name": "Alberto Andrich – Marrakech",
+   "nome-da-galeria": "Marrakech: Aventura Cultural",
+   "nome-curto-destaque": "Marrakech",
+   "copyright": "Fotos: Alberto Andrich / WAS"
+  },
+  "es": {
+   "name": "Alberto Andrich – Marrakech",
+   "nome-da-galeria": "Marrakech: aventura cultural",
+   "nome-curto-destaque": "Marrakech",
+   "copyright": "Fotos: Alberto Andrich / WAS"
+  },
+  "en": {
+   "name": "Alberto Andrich – Marrakech",
+   "nome-da-galeria": "Marrakech: A Cultural Adventure",
+   "nome-curto-destaque": "Marrakech",
+   "copyright": "Photos: Alberto Andrich / WAS"
+  },
+  "fr": {
+   "name": "Alberto Andrich – Marrakech",
+   "nome-da-galeria": "Marrakech : une aventure culturelle",
+   "nome-curto-destaque": "Marrakech",
+   "copyright": "Photos : Alberto Andrich / WAS"
+  }
+ },
+ "ruver-bandeira-abismo-anhumas": {
+  "pt": {
+   "name": "Ruver Bandeira – Abismo Anhumas",
+   "nome-da-galeria": "Anhumas – Uma Aventura no Abismo",
+   "nome-curto-destaque": "Abismo Anhumas",
+   "copyright": "Fotos: Ruver Bandeira / WAS"
+  },
+  "es": {
+   "name": "Ruver Bandeira – Abismo Anhumas",
+   "nome-da-galeria": "Anhumas: una aventura en el abismo",
+   "nome-curto-destaque": "Abismo Anhumas",
+   "copyright": "Fotos: Ruver Bandeira / WAS"
+  },
+  "en": {
+   "name": "Ruver Bandeira – Anhumas Abyss",
+   "nome-da-galeria": "Anhumas – An Adventure in the Abyss",
+   "nome-curto-destaque": "Anhumas Abyss",
+   "copyright": "Photos: Ruver Bandeira / WAS"
+  },
+  "fr": {
+   "name": "Ruver Bandeira – Abîme d’Anhumas",
+   "nome-da-galeria": "Anhumas – Une aventure dans l’abîme",
+   "nome-curto-destaque": "Abîme d’Anhumas",
+   "copyright": "Photos : Ruver Bandeira / WAS"
+  }
+ },
+ "alberto-andrich-a-beleza-oculta-da-natureza": {
+  "pt": {
+   "name": "Alberto Andrich – A Beleza Oculta da Natureza",
+   "nome-da-galeria": "A Beleza Oculta da Natureza",
+   "nome-curto-destaque": "Beleza Oculta",
+   "copyright": "Fotos: Alberto Andrich / WAS"
+  },
+  "en": {
+   "name": "Alberto Andrich – The Hidden Beauty of Nature",
+   "nome-da-galeria": "The Hidden Beauty of Nature",
+   "nome-curto-destaque": "Hidden Beauty",
+   "copyright": "Photos: Alberto Andrich / WAS"
+  },
+  "es": {
+   "name": "Alberto Andrich – La belleza oculta de la naturaleza",
+   "nome-da-galeria": "La belleza oculta de la naturaleza",
+   "nome-curto-destaque": "Belleza oculta",
+   "copyright": "Fotos: Alberto Andrich / WAS"
+  },
+  "fr": {
+   "name": "Alberto Andrich – La beauté cachée de la nature",
+   "nome-da-galeria": "La beauté cachée de la nature",
+   "nome-curto-destaque": "Beauté cachée",
+   "copyright": "Photos : Alberto Andrich / WAS"
+  }
+ },
+ "valter-patrial": {
+  "pt": {
+   "name": "Valter Patrial - Mundo Azul",
+   "nome-da-galeria": "Mundo Azul - Glaciares",
+   "nome-curto-destaque": "Mundo Azul",
+   "copyright": "Fotos: Valter Patrial / WAS"
+  },
+  "es": {
+   "name": "Valter Patrial – Mundo azul",
+   "nome-da-galeria": "Mundo azul: glaciares",
+   "nome-curto-destaque": "Mundo azul",
+   "copyright": "Fotos: Valter Patrial / WAS"
+  },
+  "en": {
+   "name": "Valter Patrial – Blue World",
+   "nome-da-galeria": "Blue World – Glaciers",
+   "nome-curto-destaque": "Blue World",
+   "copyright": "Photos: Valter Patrial / WAS"
+  },
+  "fr": {
+   "name": "Valter Patrial – Monde bleu",
+   "nome-da-galeria": "Monde bleu – Glaciers",
+   "nome-curto-destaque": "Monde bleu",
+   "copyright": "Photos : Valter Patrial / WAS"
+  }
+ },
+ "arthur-simoes-pedal-pelo-mundo-ii": {
+  "pt": {
+   "name": "Arthur Simões – Pedal pelo Mundo II",
+   "nome-da-galeria": "Pedal Pelo Mundo II",
+   "nome-curto-destaque": "Pedal pelo Mundo II",
+   "copyright": "Fotos: Arthur Simões / WAS"
+  },
+  "en": {
+   "name": "Arthur Simões – Pedaling Around the World II",
+   "nome-da-galeria": "Pedaling Around the World II",
+   "nome-curto-destaque": "Around the World II",
+   "copyright": "Photos: Arthur Simões / WAS"
+  },
+  "es": {
+   "name": "Arthur Simões – La vuelta al mundo en bici II",
+   "nome-da-galeria": "La vuelta al mundo en bici II",
+   "nome-curto-destaque": "Vuelta al mundo II",
+   "copyright": "Fotos: Arthur Simões / WAS"
+  },
+  "fr": {
+   "name": "Arthur Simões – Le tour du monde à vélo II",
+   "nome-da-galeria": "Le tour du monde à vélo II",
+   "nome-curto-destaque": "Tour du monde II",
+   "copyright": "Photos : Arthur Simões / WAS"
+  }
+ },
+ "roy-rudnick-e-michelle-weiss-russia": {
+  "pt": {
+   "name": "Roy Rudnick e Michelle Weiss – Latitude 70 no Extremo Leste Russo",
+   "nome-da-galeria": "Latitude 70 no Extremo Leste Russo",
+   "nome-curto-destaque": "Leste Russo",
+   "copyright": "Fotos: Roy Rudnick e Michelle Weiss / WAS"
+  },
+  "es": {
+   "name": "Roy Rudnick y Michelle Weiss – Latitud 70 en el Lejano Oriente ruso",
+   "nome-da-galeria": "Latitud 70 en el Lejano Oriente ruso",
+   "nome-curto-destaque": "Lejano Oriente ruso",
+   "copyright": "Fotos: Roy Rudnick y Michelle Weiss / WAS"
+  },
+  "en": {
+   "name": "Roy Rudnick and Michelle Weiss – Latitude 70 in the Russian Far East",
+   "nome-da-galeria": "Latitude 70 in the Russian Far East",
+   "nome-curto-destaque": "Russian Far East",
+   "copyright": "Photos: Roy Rudnick and Michelle Weiss / WAS"
+  },
+  "fr": {
+   "name": "Roy Rudnick et Michelle Weiss – Latitude 70 dans l’Extrême-Orient russe",
+   "nome-da-galeria": "Latitude 70 dans l’Extrême-Orient russe",
+   "nome-curto-destaque": "Extrême-Orient",
+   "copyright": "Photos : Roy Rudnick et Michelle Weiss / WAS"
+  }
+ },
+ "roy-rudnick-e-michelle-weiss-manguistau": {
+  "pt": {
+   "name": "Roy Rudnick e Michelle Weiss – Mangistau visto do céu",
+   "nome-da-galeria": "Mangistau Visto do Céu",
+   "nome-curto-destaque": "Mangistau Aéreo",
+   "copyright": "Fotos: Roy Rudnick e Michelle Weiss / WAS"
+  },
+  "en": {
+   "name": "Roy Rudnick and Michelle Weiss – Mangystau from the Sky",
+   "nome-da-galeria": "Mangystau from the Sky",
+   "nome-curto-destaque": "Aerial Mangystau",
+   "copyright": "Photos: Roy Rudnick and Michelle Weiss / WAS"
+  },
+  "es": {
+   "name": "Roy Rudnick y Michelle Weiss – Mangystau visto desde el cielo",
+   "nome-da-galeria": "Mangystau visto desde el cielo",
+   "nome-curto-destaque": "Mangystau aéreo",
+   "copyright": "Fotos: Roy Rudnick y Michelle Weiss / WAS"
+  },
+  "fr": {
+   "name": "Roy Rudnick et Michelle Weiss – Le Manguistaou vu du ciel",
+   "nome-da-galeria": "Le Manguistaou vu du ciel",
+   "nome-curto-destaque": "Manguistaou aérien",
+   "copyright": "Photos : Roy Rudnick et Michelle Weiss / WAS"
+  }
+ },
+ "roy-rudnick-e-michelle-weiss-afeganistao": {
+  "pt": {
+   "name": "Roy Rudnick e Michelle Weiss – Imersão ao Passado no Afeganistão",
+   "nome-da-galeria": "Imersão ao Passado no Afeganistão",
+   "nome-curto-destaque": "Afeganistão",
+   "copyright": "Fotos: Roy Rudnick e Michelle Weiss / WAS"
+  },
+  "es": {
+   "name": "Roy Rudnick y Michelle Weiss – Un viaje al pasado en Afganistán",
+   "nome-da-galeria": "Un viaje al pasado en Afganistán",
+   "nome-curto-destaque": "Afganistán",
+   "copyright": "Fotos: Roy Rudnick y Michelle Weiss / WAS"
+  },
+  "en": {
+   "name": "Roy Rudnick and Michelle Weiss – A Journey into the Past in Afghanistan",
+   "nome-da-galeria": "A Journey into the Past in Afghanistan",
+   "nome-curto-destaque": "Afghanistan",
+   "copyright": "Photos: Roy Rudnick and Michelle Weiss / WAS"
+  },
+  "fr": {
+   "name": "Roy Rudnick et Michelle Weiss – Plongée dans le passé en Afghanistan",
+   "nome-da-galeria": "Plongée dans le passé en Afghanistan",
+   "nome-curto-destaque": "Afghanistan",
+   "copyright": "Photos : Roy Rudnick et Michelle Weiss / WAS"
+  }
+ },
+ "mike-oshea-explorador-polar": {
+  "pt": {
+   "name": "Mike O'Shea – Explorador Polar",
+   "nome-da-galeria": "Explorador Polar",
+   "nome-curto-destaque": "Explorador Polar",
+   "copyright": "Copyright © Mike O'Shea. Todos os direitos reservados."
+  },
+  "en": {
+   "name": "Mike O'Shea – Polar Explorer",
+   "nome-da-galeria": "Polar Explorer",
+   "nome-curto-destaque": "Polar Explorer",
+   "copyright": "Copyright © Mike O'Shea. All rights reserved."
+  },
+  "es": {
+   "name": "Mike O'Shea – Explorador polar",
+   "nome-da-galeria": "Explorador polar",
+   "nome-curto-destaque": "Explorador polar",
+   "copyright": "Copyright © Mike O'Shea. Todos los derechos reservados."
+  },
+  "fr": {
+   "name": "Mike O’Shea – Explorateur polaire",
+   "nome-da-galeria": "Explorateur polaire",
+   "nome-curto-destaque": "Explorateur polaire",
+   "copyright": "Copyright © Mike O’Shea. Tous droits réservés."
+  }
+ },
+ "arthur-simoes-pedal-pelo-mundo": {
+  "pt": {
+   "name": "Arthur Simões – Pedal pelo Mundo I",
+   "nome-da-galeria": "Pedal Pelo Mundo I",
+   "nome-curto-destaque": "Pedal pelo Mundo I",
+   "copyright": "Fotos: Arthur Simões / WAS"
+  },
+  "es": {
+   "name": "Arthur Simões – La vuelta al mundo en bici I",
+   "nome-da-galeria": "La vuelta al mundo en bici I",
+   "nome-curto-destaque": "Vuelta al mundo I",
+   "copyright": "Fotos: Arthur Simões / WAS"
+  },
+  "en": {
+   "name": "Arthur Simões – Pedaling Around the World I",
+   "nome-da-galeria": "Pedaling Around the World I",
+   "nome-curto-destaque": "Around the World I",
+   "copyright": "Photos: Arthur Simões / WAS"
+  },
+  "fr": {
+   "name": "Arthur Simões – Le tour du monde à vélo I",
+   "nome-da-galeria": "Le tour du monde à vélo I",
+   "nome-curto-destaque": "Tour du monde I",
+   "copyright": "Photos : Arthur Simões / WAS"
+  }
+ },
+ "valter-patrial-onca-pintada": {
+  "pt": {
+   "name": "Valter Patrial – Onça Pintada",
+   "nome-da-galeria": "Onça Pintada",
+   "nome-curto-destaque": "Onça Pintada",
+   "copyright": "Fotos: Valter Patrial / WAS"
+  },
+  "es": {
+   "name": "Valter Patrial – Jaguar",
+   "nome-da-galeria": "Jaguar",
+   "nome-curto-destaque": "Jaguar",
+   "copyright": "Fotos: Valter Patrial / WAS"
+  },
+  "en": {
+   "name": "Valter Patrial – Jaguar",
+   "nome-da-galeria": "Jaguar",
+   "nome-curto-destaque": "Jaguar",
+   "copyright": "Photos: Valter Patrial / WAS"
+  },
+  "fr": {
+   "name": "Valter Patrial – Jaguar",
+   "nome-da-galeria": "Jaguar",
+   "nome-curto-destaque": "Jaguar",
+   "copyright": "Photos : Valter Patrial / WAS"
+  }
+ },
+ "alexandre-socci-svalbard": {
+  "pt": {
+   "name": "Alexandre Socci – Svalbard",
+   "nome-da-galeria": "Paisagens de Svalbard",
+   "nome-curto-destaque": "Svalbard",
+   "copyright": "Fotos: Alexandre Socci / WAS"
+  },
+  "en": {
+   "name": "Alexandre Socci – Svalbard",
+   "nome-da-galeria": "Landscapes of Svalbard",
+   "nome-curto-destaque": "Svalbard",
+   "copyright": "Photos: Alexandre Socci / WAS"
+  },
+  "es": {
+   "name": "Alexandre Socci – Svalbard",
+   "nome-da-galeria": "Paisajes de Svalbard",
+   "nome-curto-destaque": "Svalbard",
+   "copyright": "Fotos: Alexandre Socci / WAS"
+  },
+  "fr": {
+   "name": "Alexandre Socci – Svalbard",
+   "nome-da-galeria": "Paysages du Svalbard",
+   "nome-curto-destaque": "Svalbard",
+   "copyright": "Photos : Alexandre Socci / WAS"
+  }
+ },
+ "alexandre-socci-caiaques-no-artico": {
+  "pt": {
+   "name": "Alexandre Socci – Caiaques no Ártico",
+   "nome-da-galeria": "Caiaques no Ártico",
+   "nome-curto-destaque": "Caiaques no Ártico",
+   "copyright": "Fotos: Alexandre Socci / WAS"
+  },
+  "en": {
+   "name": "Alexandre Socci – Kayaks in the Arctic",
+   "nome-da-galeria": "Kayaks in the Arctic",
+   "nome-curto-destaque": "Arctic Kayaks",
+   "copyright": "Photos: Alexandre Socci / WAS"
+  },
+  "es": {
+   "name": "Alexandre Socci – Kayaks en el Ártico",
+   "nome-da-galeria": "Kayaks en el Ártico",
+   "nome-curto-destaque": "Kayaks en el Ártico",
+   "copyright": "Fotos: Alexandre Socci / WAS"
+  },
+  "fr": {
+   "name": "Alexandre Socci – Kayaks dans l’Arctique",
+   "nome-da-galeria": "Kayaks dans l’Arctique",
+   "nome-curto-destaque": "Kayaks arctiques",
+   "copyright": "Photos : Alexandre Socci / WAS"
+  }
+ },
+ "valter-patrial-patagonia": {
+  "pt": {
+   "name": "Valter Patrial – Patagonia",
+   "nome-da-galeria": "Patagonia",
+   "nome-curto-destaque": "Patagonia",
+   "copyright": "Fotos: Valter Patrial / WAS"
+  },
+  "en": {
+   "name": "Valter Patrial – Patagonia",
+   "nome-da-galeria": "Patagonia",
+   "nome-curto-destaque": "Patagonia",
+   "copyright": "Photos: Valter Patrial / WAS"
+  },
+  "es": {
+   "name": "Valter Patrial – Patagonia",
+   "nome-da-galeria": "Patagonia",
+   "nome-curto-destaque": "Patagonia",
+   "copyright": "Fotos: Valter Patrial / WAS"
+  },
+  "fr": {
+   "name": "Valter Patrial – Patagonie",
+   "nome-da-galeria": "Patagonie",
+   "nome-curto-destaque": "Patagonie",
+   "copyright": "Photos : Valter Patrial / WAS"
+  }
+ },
+ "campanha-adventure-sports-fair-2013": {
+  "pt": {
+   "name": "Alberto Andrich – Campanha Adventure Fair 2013",
+   "nome-da-galeria": "Campanha Adventure Fair 2013",
+   "nome-curto-destaque": "Campanha ASF 2013",
+   "copyright": "Fotos: Alberto Andrich / WAS"
+  },
+  "en": {
+   "name": "Alberto Andrich – Adventure Sports Fair 2013 Campaign",
+   "nome-da-galeria": "Adventure Sports Fair 2013 Campaign",
+   "nome-curto-destaque": "ASF 2013 Campaign",
+   "copyright": "Photos: Alberto Andrich / WAS"
+  },
+  "es": {
+   "name": "Alberto Andrich – Campaña Adventure Sports Fair 2013",
+   "nome-da-galeria": "Campaña Adventure Sports Fair 2013",
+   "nome-curto-destaque": "Campaña ASF 2013",
+   "copyright": "Fotos: Alberto Andrich / WAS"
+  },
+  "fr": {
+   "name": "Alberto Andrich – Campagne Adventure Sports Fair 2013",
+   "nome-da-galeria": "Campagne Adventure Sports Fair 2013",
+   "nome-curto-destaque": "Campagne ASF 2013",
+   "copyright": "Photos : Alberto Andrich / WAS"
+  }
+ },
+ "salar-de-uyuni": {
+  "pt": {
+   "name": "Alberto Andrich – Salar de Uyuni",
+   "nome-da-galeria": "Paisagens do Salar de Uyuni",
+   "nome-curto-destaque": "Salar de Uyuni",
+   "copyright": "Fotos: Alberto Andrich / WAS"
+  },
+  "en": {
+   "name": "Alberto Andrich – Salar de Uyuni",
+   "nome-da-galeria": "Landscapes of the Salar de Uyuni",
+   "nome-curto-destaque": "Salar de Uyuni",
+   "copyright": "Photos: Alberto Andrich / WAS"
+  },
+  "es": {
+   "name": "Alberto Andrich – Salar de Uyuni",
+   "nome-da-galeria": "Paisajes del Salar de Uyuni",
+   "nome-curto-destaque": "Salar de Uyuni",
+   "copyright": "Fotos: Alberto Andrich / WAS"
+  },
+  "fr": {
+   "name": "Alberto Andrich – Salar d’Uyuni",
+   "nome-da-galeria": "Paysages du salar d’Uyuni",
+   "nome-curto-destaque": "Salar d’Uyuni",
+   "copyright": "Photos : Alberto Andrich / WAS"
+  }
+ },
+ "jalapao": {
+  "pt": {
+   "name": "Alberto Andrich – Jalapão",
+   "nome-da-galeria": "Paisagens do Jalapão",
+   "nome-curto-destaque": "Jalapão",
+   "copyright": "Fotos: Alberto Andrich / WAS"
+  },
+  "en": {
+   "name": "Alberto Andrich – Jalapão",
+   "nome-da-galeria": "Landscapes of Jalapão",
+   "nome-curto-destaque": "Jalapão",
+   "copyright": "Photos: Alberto Andrich / WAS"
+  },
+  "es": {
+   "name": "Alberto Andrich – Jalapão",
+   "nome-da-galeria": "Paisajes del Jalapão",
+   "nome-curto-destaque": "Jalapão",
+   "copyright": "Fotos: Alberto Andrich / WAS"
+  },
+  "fr": {
+   "name": "Alberto Andrich – Jalapão",
+   "nome-da-galeria": "Paysages du Jalapão",
+   "nome-curto-destaque": "Jalapão",
+   "copyright": "Photos : Alberto Andrich / WAS"
+  }
+ },
+ "monte-aconcagua-aereo": {
+  "pt": {
+   "name": "Alberto Andrich – Voo sobre o Monte Aconcagua",
+   "nome-da-galeria": "Voo Sobre o Monte Aconcagua",
+   "nome-curto-destaque": "Aconcagua",
+   "copyright": "Fotos: Alberto Andrich / WAS"
+  },
+  "en": {
+   "name": "Alberto Andrich – Flight over Mount Aconcagua",
+   "nome-da-galeria": "Flight over Mount Aconcagua",
+   "nome-curto-destaque": "Aconcagua",
+   "copyright": "Photos: Alberto Andrich / WAS"
+  },
+  "es": {
+   "name": "Alberto Andrich – Vuelo sobre el Aconcagua",
+   "nome-da-galeria": "Vuelo sobre el Aconcagua",
+   "nome-curto-destaque": "Aconcagua",
+   "copyright": "Fotos: Alberto Andrich / WAS"
+  },
+  "fr": {
+   "name": "Alberto Andrich – Vol au-dessus de l’Aconcagua",
+   "nome-da-galeria": "Vol au-dessus de l’Aconcagua",
+   "nome-curto-destaque": "Aconcagua",
+   "copyright": "Photos : Alberto Andrich / WAS"
+  }
+ }
+}
