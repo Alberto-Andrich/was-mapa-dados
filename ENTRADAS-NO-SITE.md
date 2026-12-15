@@ -651,3 +651,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12 15h20: Grande reportagem Astrofotografia (/mundo-was/astrofotografia), 4 línguas, astrofoto-1.0.1.js; fora do menu, aguarda revisão. LEIA: backup-webflow/reportagem-astrofotografia-2026-12-15/LEIA.md
 - 15/12 18h15: ajustes 1.0.34 + carregador 1.0.42: busca do Mapa da aventura legível no tema claro (lista branca, texto escuro). Desfazer: carregador 1.0.41.
 - 15/12 18h20: ajustes 1.0.35 + carregador 1.0.43: botão vermelho do Mapa (quadrado com mapinha) na barra do topo, ao lado do botão de tema, em todas as páginas menos no próprio mapa; abre o mapa na língua da página. Desfazer: carregador 1.0.42.
+- 15/12 18h30: Galeria "Astrofotografia" (/galerias/astrofotografia), 24 fotos livres do Commons, 4 línguas; seção da galeria na reportagem de astrofotografia e botões cruzados Auroras ↔ Astrofotografia. LEIA: backup-webflow/galeria-astrofotografia-2026-12-15/LEIA.md
