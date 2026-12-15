@@ -1,0 +1,24 @@
+# Padrão de cores: tema claro e tema escuro (regra desde 15/12/2026)
+
+Pedido do Alberto: verificar SEMPRE os dois temas em todo conteúdo novo ou alterado, antes de reportar.
+
+## Paleta
+| Uso | Escuro | Claro |
+|---|---|---|
+| Fundo da página | #11161d | #efece5 (bege) |
+| Seção alternada | #161c24 | #e6e1d6 |
+| Card | rgba(255,255,255,.04) | #ffffff |
+| Texto principal | #e9ecef | #1a1d21 |
+| Texto secundário | #aab2bb | #5f6873 |
+| Borda | rgba(255,255,255,.14) | #ddd8cc |
+| Vermelho WAS | #d8392b | #a3180f |
+| Cabeçalho e rodapé | #000 | #000 (iguais nos dois) |
+| Painel de infográfico (SVG com texto claro) | #0b1420 | #0b1420 (sempre escuro) |
+
+## Regras
+1. Infográfico SVG com texto claro fica SEMPRE sobre painel escuro (#0b1420), nos dois temas, com seletor forte (html:not(#a1)…:not(#a10)) e !important, porque o tema claro repinta fundos de SVG.
+2. Texto em HTML usa variáveis (--au-fg, --au-mu etc.) com valores para os dois temas. Nunca cor fixa clara em texto HTML.
+3. Contraste mínimo 4,5:1 (texto comum) e 3:1 (texto grande).
+4. Verificação: na página publicada no espelho, carregar ferramentas/tema/verificar-contraste.js e rodar `await wasVerificarTemas()`. Lista vazia nos dois temas = aprovado. Itens listados = corrigir antes de reportar. Fundos de foto são conferidos a olho, por amostragem.
+5. Amostragem (regra de páginas): rodar na página nova/alterada e em no máximo 1–2 páginas do mesmo modelo.
+6. Fundo fora da página (Safari 26): já resolvido por v1/fundo/fundo-1.0.1.js (html preto, body transparente, camada com a cor do tema).
