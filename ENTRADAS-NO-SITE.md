@@ -632,3 +632,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12/2026 — Neste dia: lote de setembro (+25, 997 → 1022). Ver backup-webflow/neste-dia-setembro-2026-12-15/LEIA.md
 - 15/12/2026 — Neste dia: lote de outubro (+30, 1022 → 1052). Ver backup-webflow/neste-dia-outubro-2026-12-15/LEIA.md
 - 15/12/2026 — Neste dia: lote de novembro (+25, 1052 → 1077; 13/11 ficou com 2). Ver backup-webflow/neste-dia-novembro-2026-12-15/LEIA.md
+- 15/12/2026 — Neste dia: lote de dezembro (+26, 1077 → 1103; 20/12 ficou com 2). Ano completo: só 13/11 e 20/12 com 2 fatos. Ver backup-webflow/neste-dia-dezembro-2026-12-15/LEIA.md
