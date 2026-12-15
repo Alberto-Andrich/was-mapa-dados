@@ -244,6 +244,7 @@ document.head.appendChild(s);}catch(e){}})();
  var L=(location.pathname.match(/^\/(en|es|fr)(\/|$)/)||[])[1]||'pt';
  var T={
   tit:{pt:'Créditos e licenças',en:'Credits and licences',es:'Créditos y licencias',fr:'Crédits et licences'},
+  fonte:{pt:'fonte',en:'source',es:'fuente',fr:'source'},
   lista:{pt:'Crédito e licença de cada foto',en:'Credit and licence for each photo',es:'Crédito y licencia de cada foto',fr:'Crédit et licence de chaque photo'},
   autor:{pt:'As fotografias desta galeria são de autoria de {a}, que detém os direitos autorais sobre elas e autorizou sua publicação pela World Adventure Society. Não é permitido reproduzir, distribuir, modificar ou usar estas fotos, no todo ou em parte, sem autorização prévia e por escrito do autor. Textos e legendas © World Adventure Society.',
    en:'The photographs in this gallery are by {a}, who holds the copyright and has authorised their publication by the World Adventure Society. They may not be reproduced, distributed, modified or used, in whole or in part, without the author’s prior written permission. Texts and captions © World Adventure Society.',
@@ -262,10 +263,11 @@ document.head.appendChild(s);}catch(e){}})();
    en:'The images in this gallery belong to the World Adventure Society. All rights reserved. They may not be reproduced, distributed, modified or used, in whole or in part, without the World Adventure Society’s prior written permission.',
    es:'Las imágenes de esta galería pertenecen a la World Adventure Society. Todos los derechos reservados. No se permite reproducirlas, distribuirlas, modificarlas ni usarlas, total o parcialmente, sin autorización previa y por escrito de la World Adventure Society.',
    fr:'Les images de cette galerie appartiennent à la World Adventure Society. Tous droits réservés. Elles ne peuvent être reproduites, distribuées, modifiées ni utilisées, en tout ou en partie, sans l’autorisation écrite préalable de la World Adventure Society.'}};
+ function deed(t){var m=t.match(/CC\s*BY(-SA|-NC|-ND|-NC-SA|-NC-ND)?\s*(\d\.\d)/i);if(m)return 'https://creativecommons.org/licenses/by'+(m[1]||'').toLowerCase()+'/'+m[2]+'/';if(/CC0/i.test(t))return 'https://creativecommons.org/publicdomain/zero/1.0/';if(/Arte Livre|Free Art|Art Libre|FAL|LAL/i.test(t))return (L==='fr'?'https://artlibre.org/licence/lal/':'https://artlibre.org/licence/lal/en/');return ''}
  var LIVRE=/(Wikimedia|Commons|CC[ -]?BY|CC0|dom[ií]nio p[uú]blico|public domain|domaine public|Arte Livre|Free Art|Art Libre)/i;
  var css='.was-cred{margin-top:18px}.was-cred h4{font:700 14px/1.3 Montserrat,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;color:inherit}'+
   '.was-cred .was-cred-f{font-weight:700;margin:0 0 8px}.was-cred p{margin:0 0 10px}'+
-  '.was-cred details{margin-top:4px}.was-cred summary{cursor:pointer;font-weight:700;text-decoration:underline;text-underline-offset:3px}'+
+  '.was-cred p{font-size:15px;line-height:1.55}.was-cred .was-cred-f{font-size:15px}.was-cred details,.was-cred summary,.was-cred ol{text-align:left}.was-cred details{margin-top:4px}.was-cred summary{cursor:pointer;font-weight:700;text-decoration:underline;text-underline-offset:3px}'+
   '.was-cred ol{margin:10px 0 0;padding-left:22px;font-size:14px;line-height:1.5}.was-cred ol a{color:inherit;text-decoration:underline}';
  function faz(){
   var cp=document.querySelector('.cpg-galerias-copyright');if(!cp)return false;var box=cp.closest('.cpg-galerias-container')||cp.parentElement.parentElement;
@@ -289,7 +291,7 @@ document.head.appendChild(s);}catch(e){}})();
   var h=document.createElement('h4');h.textContent=T.tit[L];w.appendChild(h);
   if(campo){var f=document.createElement('p');f.className='was-cred-f';f.textContent=campo;w.appendChild(f)}
   var p=document.createElement('p');p.textContent=txt;w.appendChild(p);
-  if(det){var sm=det.querySelector('summary');if(sm)sm.textContent=T.lista[L]+' ('+lis.length+')';w.appendChild(det)}
+  if(det){[].slice.call(det.querySelectorAll('li')).forEach(function(li){var a=li.querySelector('a');if(!a||li.querySelector('.was-deed'))return;var lic=a.textContent.trim(),u=deed(lic);var src=a.getAttribute('href');var f=document.createElement('a');f.href=src;f.target='_blank';f.rel='noopener';f.textContent=T.fonte[L];if(u){a.href=u;a.className=(a.className+' was-deed').trim()}else a.classList.add('was-deed');if(u){a.insertAdjacentText('afterend',' · ');a.nextSibling.after(f)}});var sm=det.querySelector('summary');if(sm)sm.textContent=T.lista[L]+' ('+lis.length+')';w.appendChild(det)}
   cp.style.display='none';cp.insertAdjacentElement('afterend',w);var lk=cp.closest('a');if(lk){if(!temAutor)lk.removeAttribute('href');w.addEventListener('click',function(e){var t=e.target;e.preventDefault();e.stopPropagation();var sm=t.closest('summary'),an=t.closest('a');if(sm){var d=sm.parentElement;d.open=!d.open}else if(an&&an.href){window.open(an.href,'_blank','noopener')}},true);w.style.cursor='auto'}if(acp)acp.style.display='none';
   return true}
  if(!faz()){var n=0,iv=setInterval(function(){if(faz()||++n>40)clearInterval(iv)},250)}
