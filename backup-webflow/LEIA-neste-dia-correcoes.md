@@ -1,0 +1,1 @@
+- 2026-12-15 · Neste dia 15/12/1938 (Chkalov): "Vancouver" passou a "Vancouver, no estado de Washington, EUA (não a cidade canadense)", nas 4 línguas. Pouso em Pearson Field, 20/6/1937 (NPS). Desfazer: reverter o commit em v1/neste-dia/neste-dia-dados.json, neste-dia-fr.json e ferramentas/neste-dia/dezembro-2026-12-15.py.
