@@ -626,3 +626,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12/2026 10h40 — Neste dia: lote de março (+26 fatos, 844 → 870), todos os dias de março com 3+. Dados pelo Worker. Ver backup-webflow/neste-dia-marco-2026-12-15/LEIA.md
 - 15/12/2026 — Neste dia: lote de abril (+28, 870 → 898). Ver backup-webflow/neste-dia-abril-2026-12-15/LEIA.md
 - 15/12/2026 — Neste dia: lote de maio (+26, 898 → 924). Ver backup-webflow/neste-dia-maio-2026-12-15/LEIA.md
+- 15/12/2026 — Neste dia: lote de junho (+23, 924 → 947). Ver backup-webflow/neste-dia-junho-2026-12-15/LEIA.md
