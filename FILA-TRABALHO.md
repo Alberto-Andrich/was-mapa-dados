@@ -89,4 +89,4 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 
 ## REGRA (Alberto, 15/12 07h05)
 - Nenhuma página tem mais de um mapa, salvo instrução dele. Todo conteúdo (perfis, destinos, expedições, reportagens) usa só o mapa interativo oficial da WAS; não há mais mapas desenhados por nós. Mapas históricos (documentos de época) continuam como imagem.
-- Feito 15/12: v77 (10 exploradores + Darwin + Groenlândia). Falta: reportagens (Antártica com 3 mapas) e páginas ainda em v68; texto "Dois mapas feitos pela WAS" na Groenlândia (corpo do CMS, 4 línguas).
+- Feito 15/12: v77 (10 exploradores + Darwin + Groenlândia). Feito também: Groenlândia com contorno do parque e texto no singular (trocas-1.0.0); Antártica com um mapa (v78). Nas configs do mini mapa não resta página com 2+ mapas. Mapas históricos (documentos de época) podem compor qualquer página (Alberto, 15/12 08h02). Falta: varrer por amostragem reportagens/páginas estáticas em v68 com figuras sem config (imagem de mapa desenhado).
