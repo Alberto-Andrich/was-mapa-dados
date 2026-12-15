@@ -80,3 +80,7 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 
 - 14/12 18h21: tema claro — morcegos (infográfico países), Altos e baixos (hover), apuração geral por modelo (prioridades 3a).
 - 14/12 18h23: título escolhido "Laços de aventura". Regra: só entra quem tem laço real e conferível; sem laço, fica de fora (até 6).
+
+## 14/12 21h55 — Onde paramos
+- Laços de aventura: v1/lacos/lacos-1.0.0.js criado e no repositório, mas AINDA NÃO carregado no site (nenhum ajustes/carregador aponta para ele). Falta: testar, ligar via ajustes 1.0.26 + carregador 1.0.31, publicar só o subdomínio. Regras: sorteia até 6, centraliza se menos de 6, foto 1:1 com rosto centralizado, tipo de laço à esquerda.
+- Pauta nova anotada: grande reportagem sobre a aurora boreal (dev/prioridades-2026-12-14.md).
