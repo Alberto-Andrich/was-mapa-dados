@@ -40,7 +40,8 @@ for m in ('conteudo_johansen', 'conteudo_roosevelt', 'conteudo_weddell', 'conteu
     CFG[D['slug']] = [entrada(t, MP['proj'], rotas, MP['pontos'], bb)]; feitos.append(D['slug'])
 # Nordeste da Groenlândia: os 2 mapas antigos (grade em km, projeção azimutal de Lambert centrada em 30° O, 77° N, ajustada com 6 lugares conhecidos,
 # erro < 1 km) viram UM mapa interativo da WAS em lon/lat, com duas vistas (o parque inteiro / a região dos fiordes)
-import math
+import math, sys, os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 def _inv(x, y, l0=-30.0, p0=77.0, R=6371.0):
     rho = math.hypot(x, y)
     if rho == 0: return l0, p0
@@ -80,10 +81,13 @@ CFG['northeast-greenland-national-park'] = [{'k': 'V', 'nm': 1,
     'kt': _L4(('Parque Nacional do Nordeste da Groenlândia', 'Northeast Greenland National Park', 'Parque Nacional del Nordeste de Groenlandia', 'Parc national du Nord-Est du Groenland')),
     'vs': [{'n': _L4(('O parque inteiro', 'The whole park', 'El parque entero', 'Le parc entier')), 'bb': [-45, -8, 69.5, 84]},
            {'n': _L4(('Os fiordes do sul', 'The southern fjords', 'Los fiordos del sur', 'Les fjords du sud')), 'bb': [-29, -19, 70, 75]}],
-    'cap': _L4(('O parque inteiro, do Scoresby Sund ao cabo Morris Jesup. Use as vistas para ir aos fiordes do sul, onde chegam quase todos os cruzeiros. ',
-                'The whole park, from Scoresby Sund to Cape Morris Jesup. Use the views to go to the southern fjords, where almost all cruises arrive. ',
-                'El parque entero, del Scoresby Sund al cabo Morris Jesup. Use las vistas para ir a los fiordos del sur, adonde llegan casi todos los cruceros. ',
-                'Le parc entier, du Scoresby Sund au cap Morris Jesup. Utilisez les vues pour aller aux fjords du sud, où arrivent presque toutes les croisières. ')),
+    'cap': _L4(('O parque inteiro, do Scoresby Sund ao cabo Morris Jesup. A área verde mostra o limite do parque, que inclui mar e manto de gelo. Use as vistas para ir aos fiordes do sul, onde chegam quase todos os cruzeiros. ',
+                'The whole park, from Scoresby Sund to Cape Morris Jesup. The green area shows the park boundary, which includes sea and ice sheet. Use the views to go to the southern fjords, where almost all cruises arrive. ',
+                'El parque entero, del Scoresby Sund al cabo Morris Jesup. El área verde muestra el límite del parque, que incluye mar y capa de hielo. Use las vistas para ir a los fiordos del sur, adonde llegan casi todos los cruceros. ',
+                'Le parc entier, du Scoresby Sund au cap Morris Jesup. La zone verte montre la limite du parc, qui comprend mer et inlandsis. Utilisez les vues pour aller aux fjords du sud, où arrivent presque toutes les croisières. ')),
+    'ar': [{'n': _L4(('Parque Nacional do Nordeste da Groenlândia', 'Northeast Greenland National Park', 'Parque Nacional del Nordeste de Groenlandia', 'Parc national du Nord-Est du Groenland')),
+            'lg': _L4(('Limite do parque (contorno aproximado)', 'Park boundary (approximate outline)', 'Límite del parque (contorno aproximado)', 'Limite du parc (contour approximatif)')),
+            'c': '#5fbf7c', 'p': __import__('groenlandia_contorno').CONTORNO}],
     'bb': [-45, -8, 69.5, 84], 'pts': _pts, 'tx': _tx}, 'oculta']
 print('groenlandia', [(e[2]['pt'], e[0], e[1]) for e in _pts])
 # Darwin: os 2 mapas desenhados estão em figure.dw-fig; figsvg faz o 1º virar o mapa interativo e o 2º some ('oculta')
