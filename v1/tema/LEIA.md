@@ -200,3 +200,6 @@ Pedido do Alberto às 15h41, testando no iPhone.
 
 ## 1.1.16 (13/12/2026)
 Igual a 1.1.15; o carregador dos cards passa a `v1/cards/cards-1.0.1.js` (enquadramento dos retratos). Como desfazer: no HEAD do site, voltar a linha do tema para `tema-1.1.15.js` e publicar so o espelho.
+
+## 1.1.28 (15/12/2026 00h15)
+Botão do tema com 3 modos, mostrando o modo ativo: claro (sol branco), escuro (lua azul-noite desbotado) e auto (sol/lua + "AUTO", segue o sistema e muda sozinho). Primeira visita = auto. Se o navegador não informar o tema do sistema, alterna só claro/escuro. Guarda 'claro' | 'escuro' | 'auto'. Como desfazer: no HEAD do site, voltar a linha do tema para `tema-1.1.27.js` e publicar só o espelho.
