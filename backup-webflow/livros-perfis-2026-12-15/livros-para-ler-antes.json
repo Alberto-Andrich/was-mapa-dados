@@ -1,0 +1,112 @@
+{
+ "6b1eedcf622fbae3425b1859": {
+  "slug": "maria-sibylla-merian",
+  "name": "Maria Sibylla Merian",
+  "livros-para-ler": null
+ },
+ "6b08561a9a0d28e18dcc1f27": {
+  "slug": "henri-coudreau",
+  "name": "Henri Coudreau",
+  "livros-para-ler": [
+   "6b0a48e5c9436c3d37c35662"
+  ]
+ },
+ "6b085618189f4eeea850a8a9": {
+  "slug": "antoine-de-saint-exupery",
+  "name": "Antoine de Saint-Exupéry",
+  "livros-para-ler": [
+   "6b08f1dc82d1b844b062d1a7",
+   "6b08f1dc82d1b844b062d1ab",
+   "6b08f1dc82d1b844b062d1af",
+   "6b0ac5f232114668dd43aee1"
+  ]
+ },
+ "6b0855f554c1348c9060b5ca": {
+  "slug": "jane-goodall",
+  "name": "Jane Goodall",
+  "livros-para-ler": [
+   "6b08f258d77963cbf4c7711d",
+   "6b15991ec4ee95e051025745"
+  ]
+ },
+ "6b0855f10fa0cfdec16a7511": {
+  "slug": "mary-kingsley",
+  "name": "Mary Kingsley",
+  "livros-para-ler": [
+   "6b0a47e8e377098aa980bca8"
+  ]
+ },
+ "6b0855e9c3e3a9e5baa51c6f": {
+  "slug": "percy-fawcett",
+  "name": "Percy Fawcett",
+  "livros-para-ler": [
+   "6b08f1dc82d1b844b062d1d3"
+  ]
+ },
+ "6b0855de4fe2db674f2ef78c": {
+  "slug": "bartolomeu-dias",
+  "name": "Bartolomeu Dias",
+  "livros-para-ler": [
+   "6b08f184bf58867388dbfa82",
+   "6b1632fea5bb8408a16b8414",
+   "6b1632fea5bb8408a16b8419",
+   "6b163cd28cd71ff686afcda5"
+  ]
+ },
+ "6b0855ddf3f3bb234350340b": {
+  "slug": "vasco-da-gama",
+  "name": "Vasco da Gama",
+  "livros-para-ler": [
+   "6b08f184bf58867388dbfa82",
+   "6b08f184bf58867388dbfa8a",
+   "6b1632fea5bb8408a16b8414",
+   "6b1632fea5bb8408a16b8419",
+   "6b163cd28cd71ff686afcda5"
+  ]
+ },
+ "6b0855da4fe2db674f2ee9ce": {
+  "slug": "prince-henry-the-navigator",
+  "name": "Infante Dom Henrique",
+  "livros-para-ler": [
+   "6b08f184bf58867388dbfa82",
+   "6b1632fea5bb8408a16b8414",
+   "6b1632fea5bb8408a16b8419",
+   "6b163cd28cd71ff686afcdaa"
+  ]
+ },
+ "6b0855d83bc97bf13e5cef36": {
+  "slug": "jacques-cousteau",
+  "name": "Jacques-Yves Cousteau",
+  "livros-para-ler": [
+   "6b08f184bf58867388dbfa72",
+   "6b15991ec4ee95e05102574a",
+   "6b15991ec4ee95e05102574f",
+   "6b163cd28cd71ff686afcdb4"
+  ]
+ },
+ "6b08555bee972e8c3d5d72fa": {
+  "slug": "roald-amundsen",
+  "name": "Roald Amundsen",
+  "livros-para-ler": [
+   "6b08f184bf58867388dbfa42",
+   "6b08f184bf58867388dbfa52",
+   "6b0a48e5c9436c3d37c3560e",
+   "6b0a5079b81631e268d52de3",
+   "6b15d50b92dc793d132d665f"
+  ]
+ },
+ "6b08393a94b1cb38e19c613f": {
+  "slug": "charles-darwin",
+  "name": "Charles Darwin",
+  "livros-para-ler": [
+   "6b08f1dc82d1b844b062d1eb",
+   "6b15925c8d0705259c44e1eb",
+   "6b14af6ad2a4ff23034d4e2d",
+   "6b08f1dc82d1b844b062d1ef"
+  ]
+ },
+ "6b1eeedf0711d256a74ef7fb": {
+  "slug": "(ibn majid, não lido)",
+  "livros-para-ler": null
+ }
+}
