@@ -613,3 +613,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 14/12 22h40: ajustes 1.0.27 + carregador 1.0.32 (Outros exploradores: crédito sobre a foto, nome grudado). Desfazer: carregador 1.0.31.
 - 14/12 23h30: Laços de aventura em 31 perfis (lacos-1.0.1 via ajustes 1.0.28 + carregador 1.0.33). Desfazer: carregador 1.0.32.
 - 15/12 00h40: tema 1.1.28 no HEAD do site (botão com 3 modos: claro, escuro, auto; primeira visita no auto). Resto do HEAD conferido idêntico. Desfazer: trocar 1.1.28 por 1.1.27 no HEAD e publicar só o espelho.
+- 15/12 01h00: Havana Velha (/destinations/old-havana): Bonpland incluído em 'exploradores que passaram por aqui' (4 idiomas). Antes: Colombo, De Soto, Humboldt (ids 6b0856235f93b80c34cee04c, 6b0855f60fa0cfdec16a8432, 6b0855ed189f4eeea850797b). Desfazer: tirar 6b1ee539c854890e51b824f3 do campo.
