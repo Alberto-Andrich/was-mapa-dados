@@ -84,3 +84,4 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 ## 14/12 21h55 — Onde paramos
 - Laços de aventura: PUBLICADO no subdomínio 14/12 22h20 (ajustes 1.0.26 + carregador 1.0.31). Conferido PT e EN, desktop e celular. Próximo: aprovação do Alberto e outros perfis no CFG.
 - Pauta nova anotada: grande reportagem sobre a aurora boreal (dev/prioridades-2026-12-14.md).
+- 14/12 23h15: Laços de aventura publicados no subdomínio em 31 perfis de aventureiros (lacos-1.0.1, 123 laços). Celso Cavallini ficou sem (sem ligação real). Dados editáveis em ferramentas/lacos/dados.py; gerar nova versão com gerar.py e trocar no ajustes. Amostra OK: Guilherme Kodja, Carolina Schrappe, Alberto Andrich.
