@@ -63,7 +63,7 @@ css.textContent=
  '@media (max-width:767px){'+S+'.was-lacos-g>.dw-card{flex-basis:calc((100% - 24px)/2)!important;max-width:calc((100% - 24px)/2)!important}'+S+'.dw-cards.was-lacos-g{gap:24px 24px!important}}'+
  '@media (max-width:479px){'+S+'.was-lacos-g>.dw-card{flex-basis:100%!important;max-width:100%!important}}'+
  S+'.was-lacos-g .dw-card-link{display:block!important;width:100%!important}'+
- S+'.was-lacos-g .dw-card-img{aspect-ratio:1/1!important;width:100%!important;height:auto!important;object-fit:cover!important;background:#0b1016}'+
+ S+'.was-lacos-g .dw-card-img{aspect-ratio:1/1!important;width:calc(100% + 52px)!important;max-width:none!important;height:auto!important;object-fit:cover!important;background:#0b1016}'+
  S+'.was-lacos-g .dw-kicker{align-self:flex-start!important;margin-left:0!important;margin-right:0!important;text-align:left!important}'+
  S+'.dw-h2{max-width:none!important;margin-left:0!important;margin-right:0!important}';
 (document.head||document.documentElement).appendChild(css);
