@@ -639,3 +639,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12/2026 — Linha do tempo: grupo D (+10 fatos, 1197 → 1207; ids lt-d) e Globo do Tempo 1.7.5 (DV novo). Ver backup-webflow/linha-do-tempo-grupos-2026-12-15/LEIA.md
 - 15/12/2026 — Recordes: +30 e categoria Mergulho e profundezas (61 → 91); recordes-1.0.3.js. Ver backup-webflow/recordes-novos-2026-12-15/LEIA.md
 - 15/12/2026 — Biblioteca: 15 livros citados nos perfis (4 línguas) e ligados ao "Para ler" de 12 exploradores. Desfazer: backup-webflow/livros-perfis-2026-12-15/LEIA.md
+- 15/12/2026 11h58 — Laços: retratos maiores para 6 exploradores (lacos-1.0.2, ajustes 1.0.31, carregador wasrolagemmelhorar 1.0.36). Desfazer: carregador 1.0.35. Ver backup-webflow/lacos-retratos-2026-12-15/LEIA.md
