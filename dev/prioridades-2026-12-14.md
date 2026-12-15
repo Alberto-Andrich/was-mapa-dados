@@ -59,6 +59,6 @@ Critério: primeiro o que destrava o lançamento ou deixa o site incoerente; dep
 - [x 15/12 12h05] Celso Cavallini: 1 laço (Américo Vespúcio, Ilhabela e Cananeia, 1502).
 - Aventuras sem explorador equivalente no acervo: Salar de Uyuni (Coronel Leite, Alberto), Lago Baikal (Mike O'Shea), Erta Ale (Karina Oliani), Trilha Inca/Peru (Silvio Martins, Danilo e Luah). Ideia: criar perfis de exploradores desses lugares ou achar ligações reais.
 - Perfis com poucos laços (1 a 3): Sanner Moraes, Alvanir, Marcio Lisa, Roy e Michelle, Danilo e Luah, Arthur Simões, Guilherme Kodja, Carolina Schrappe, Gustavo Ziller, Valter Patrial — ampliar quando houver informação.
-- Revisão dos 123 textos (Alberto / ChatGPT) antes do lançamento; fontes conferidas só para Colombo nas Ilhas Virgens e Beagle em Noronha.
+- [fontes conferidas 15/12 12h25, 5 correções; ver revisao/lacos-fontes-2026-12-15.md] Revisão de estilo dos 124 textos (Alberto / ChatGPT) antes do lançamento.
 - [x 15/12 11h58] Retratos: 6 trocados (Heyerdahl, Humboldt, FitzRoy, Piccard, Earle, Rebmann); sem opção livre melhor: Beebe, Hurley, Lund, Zurbriggen, Bonatti; Nain Singh, Bransfield e Bely sem retrato no CMS.
 - Arquivo: ferramentas/lacos/dados.py → gerar.py → nova versão lacos-1.0.N.js + ajustes.

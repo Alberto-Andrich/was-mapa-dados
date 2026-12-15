@@ -16,4 +16,4 @@ Colombo (Ilhas Virgens 1493; Bahamas 1492; Cayman 1503), Beagle/FitzRoy e Darwin
 
 ## Para a revisão do Alberto (não são erros de fato)
 - Afirmações sobre aventureiros que podem envelhecer: "Karina é a única brasileira que subiu o Everest pelos dois lados".
-- Laços do tipo "Mesma área" ou "Inspiração" são mais fracos por natureza (ex.: Cousteau aparece em 9 perfis).
+- Laços do tipo "Mesma área" ou "Inspiração" são mais fracos por natureza (ex.: Cousteau aparece em 8 perfis).
