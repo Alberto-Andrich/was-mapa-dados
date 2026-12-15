@@ -637,3 +637,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12/2026 — Linha do tempo: grupo B (+5 fatos, 1172 → 1177; ids lt-b). Ver backup-webflow/linha-do-tempo-grupos-2026-12-15/LEIA.md
 - 15/12/2026 — Linha do tempo: grupo C (+20 fatos de destinos, 1177 → 1197; ids lt-c). Ver backup-webflow/linha-do-tempo-grupos-2026-12-15/LEIA.md
 - 15/12/2026 — Linha do tempo: grupo D (+10 fatos, 1197 → 1207; ids lt-d) e Globo do Tempo 1.7.5 (DV novo). Ver backup-webflow/linha-do-tempo-grupos-2026-12-15/LEIA.md
+- 15/12/2026 — Recordes: +30 e categoria Mergulho e profundezas (61 → 91); recordes-1.0.3.js. Ver backup-webflow/recordes-novos-2026-12-15/LEIA.md
