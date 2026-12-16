@@ -46,3 +46,6 @@
 
 ## v89 (16/12, 11h10 Brasília)
 - mini-mapa-v89.js = v88 + Nellie Bly (nellie-bly): volta ao mundo 1889–1890, sete trechos; o Pacífico usa longitudes acima de 180 para a linha seguir contínua. Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v88.js.
+
+## v90 (16/12, 11h35 Brasília)
+- mini-mapa-v90.js = v89 + Annie Smith Peck (annie-smith-peck): dois trechos aproximados (1908 Nova York–Panamá–Huascarán; 1911 Panamá–Mollendo–Arequipa–Coropuna) e pontos das montanhas (Matterhorn, Orizaba, Popocatépetl, Monte Madison). Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v89.js.
