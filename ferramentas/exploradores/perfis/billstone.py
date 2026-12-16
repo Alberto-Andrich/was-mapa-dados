@@ -107,7 +107,7 @@ P = dict(
   nao=L(['Se o Sistema Cheve é mesmo a caverna mais funda do mundo: testes com corante mostram que a água desce muito mais do que os exploradores já conseguiram, mas ninguém passou ainda pelos sifões do fundo.'],
         ['Whether Sistema Cheve really is the deepest cave in the world: dye tests show the water drops much further than explorers have managed, but no one has yet got through the sumps at the bottom.'],
         ['Si el Sistema Cheve es de verdad la cueva más profunda del mundo: las pruebas con colorante muestran que el agua baja mucho más de lo que han logrado los exploradores, pero nadie ha pasado aún los sifones del fondo.'],
-        ['Si le Sistema Cheve est vraiment la grotte la plus profonde du monde : des traçages au colorant montrent que l’eau descend bien plus bas que les explorateurs, mais personne n’a encore franchi les siphons du fond.']),
+        ['Si le Sistema Cheve est vraiment la grotte la plus profonde du monde : des traçages au colorant montrent que l’eau descend bien plus bas que là où sont allés les explorateurs, mais personne n’a encore franchi les siphons du fond.']),
   espec=L(['Se robôs como os de Stone vão um dia explorar oceanos sob o gelo de Europa: o projeto existe, mas depende de missões espaciais que ainda não foram aprovadas.'],
           ['Whether robots like Stone’s will one day explore oceans under the ice of Europa: the project exists, but depends on space missions that have not yet been approved.'],
           ['Si robots como los de Stone explorarán algún día océanos bajo el hielo de Europa: el proyecto existe, pero depende de misiones espaciales que aún no se han aprobado.'],
