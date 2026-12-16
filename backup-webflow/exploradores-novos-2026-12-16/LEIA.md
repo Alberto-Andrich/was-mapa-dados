@@ -35,7 +35,7 @@ Ordem: a da lista, com as duplas no fim. - 4. Alexandre Rodrigues Ferreira (16/1
 - 7. Victor Vescovo (16/12 08h55): item 6b2279fbf058631b837b2ed5, foto 6b2279fbf058631b837b2ed0, mini-mapa v87, categoria Oceanos e navegação. Pessoa viva: sem retrato; fotos do submarino Limiting Factor e do fundo do Challenger Deep (CC BY-SA 4.0). Primeiro perfil de pessoa viva: o build agora omite a linha "Morte" quando morte=''. Testado nos dois temas: só o alt oculto do mapa. Desfazer: arquivar o item e voltar o rodapé para v86.
 - Pendência 5: no mapa de Vescovo, o globo abre centrado na África (centro do bbox mundial) e as rotas só aparecem ao girar ou no modo Plano; e a ficha chama as fossas de "Cidade". Ver se dá para abrir no Plano e usar outro rótulo.
 
-Próximo: Bill Stone.
+
 
 ## Regra do Alberto (16/12, 07h31) — duplas
 - Grandes exploradores que fizeram algo em dupla têm perfis SEPARADOS (cada um é uma personalidade e merece destaque próprio).
@@ -43,3 +43,12 @@ Próximo: Bill Stone.
 - Fim da fila: separar perfis de dupla que já existem no portal (ex.: Hillary e Tenzing) e outros iguais.
 - Exceção: exploradores e aventureiros da WAS que são casal ficam sempre juntos num perfil só (Roy Rudnick e Michelle Weiss, Alcides Falanghe e Tatiana Zanardi, Danilo Espanha e Luá Galvão etc.).
 - Lição técnica: esperar o Worker publicar as fotos novas (deploy concluído) antes de criar o item no CMS; se a URL der 404, o campo foto-principal fica vazio.
+
+## 8. Bill Stone (09h25 Brasília)
+- Item 6b227fc2028de15c3ba3961b (pt/en/es/fr), slug bill-stone, categoria Cavernas. Pessoa viva: sem retrato; fotos do Sistema Huautla (Kasia Biernacka, CC BY-SA 4.0). foto fileId 6b227fc2028de15c3ba39616.
+- Mini mapa v88 no rodapé do template. Espelho publicado.
+- Correção FR: "plus bas que là où sont allés les explorateurs".
+- Desfazer: isDraft true no item; rodapé voltar para v87.
+- Pendente: conferência claro/escuro da página.
+
+Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
