@@ -15,3 +15,6 @@ Hemitriccus minor - Snethlage's tody-tyrant.JPG | 0,0,1,1 | snethlage-hemitriccu
 # 16/12: Alexandre Rodrigues Ferreira — retrato atribuído, séc. 18 (domínio público); corte de uma canoa da Viagem Filosófica, por Joaquim José Codina (domínio público)
 Alexandre Rodrigues Ferreira.jpg | 0,0,1,1 | arferreira-retrato
 Section of a canoe.jpg | 0,0,1,1 | arferreira-canoa-codina
+# 16/12: Hiram Bingham — retrato de 1916 por Harris & Ewing (domínio público); Machu Picchu em 24/07/1911, foto de H. L. Tucker (domínio público)
+Hiram Bingham III in 1916.jpg | 0,0,1,1 | bingham-retrato-1916
+Partial view of Machu Picchu in 1911.jpg | 0,0,1,1 | bingham-machu-picchu-1911
