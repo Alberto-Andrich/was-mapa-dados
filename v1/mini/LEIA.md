@@ -55,3 +55,6 @@
 
 ## v92 (16/12, 12h28 Brasília)
 - mini-mapa-v92.js = v91 + Beryl Markham (beryl-markham): voo solo de 4–5/9/1936, Abingdon–Baleine Cove (Cape Breton) pelo grande círculo (traçado aproximado), segundo trecho Baleine Cove–Nova York (não voado), pontos Abingdon, Baleine Cove, Nova York e Njoro (Quênia); bbox -80 a 42 / -6 a 58. Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v91.js.
+
+## v93 (16/12, 12h55 Brasília)
+- mini-mapa-v93.js = v92 + Lynne Cox (lynne-cox): quatro nados com traçados curtos e aproximados — Pequena→Grande Diomedes no Estreito de Bering (7/8/1987; longitudes >180 como em Nellie Bly), Dover→Cap Gris-Nez (1972/1973), Estreito de Cook (4/2/1975), navio→praia em Neko Harbour (15/12/2002); ponto Los Alamitos (Califórnia); bbox -125 a 200 / -70 a 70. Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v92.js.
