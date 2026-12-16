@@ -39,5 +39,6 @@ Annie Smith Peck and two guides on boat deck 29 June 1908.jpg | 0,0,1,1 | peck-g
 Gertrude Ederle.jpg | 0,0,1,1 | ederle-retrato
 Gertrude Ederle parade NYWTS.jpg | 0,0,1,1 | ederle-desfile-1926
 # 16/12: Beryl Markham — retrato c. 1930, Tekniska museet (CC BY 2.0); Edgar Percival e Markham num jantar, out. 1936, Agence Meurisse/BnF (domínio público)
-Beryl Markham (12990136984).jpg | 0.12,0,0.88,0.72 | markham-retrato
+Beryl Markham (12990136984).jpg | 0,0,1,1 | markham-retrato
 M. Percival (auteur de l'avion piloté par Mme Markham) et Mme Beryl Markham dînent ensemble - btv1b9045336m.jpg | 0,0,1,1 | markham-percival-1936
+M. Percival (auteur de l'avion piloté par Mme Markham) et Mme Beryl Markham dînent ensemble - btv1b9045336m.jpg | 0.08,0.09,0.95,0.94 | markham-percival-jantar
