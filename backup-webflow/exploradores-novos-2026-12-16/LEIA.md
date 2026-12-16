@@ -23,3 +23,10 @@ Desfazer um perfil: arquivar o item (não apagar). Desfazer o mapa: voltar o rod
 
 ## Fila (lista de 28 do Alberto, em lista-28-do-alberto.txt; depois as 43 sugestões aprovadas)
 Ordem: a da lista, com as duplas no fim. Próximo: Emilie Snethlage.
+
+## Regra do Alberto (16/12, 07h31) — duplas
+- Grandes exploradores que fizeram algo em dupla têm perfis SEPARADOS (cada um é uma personalidade e merece destaque próprio).
+- Em cada perfil: uma seção sobre o trabalho da dupla (pode ser o mesmo texto nos dois perfis), com a mesma foto dos dois juntos quando houver, e link para o perfil do outro. Quando um aparece, o outro sempre aparece.
+- Fim da fila: separar perfis de dupla que já existem no portal (ex.: Hillary e Tenzing) e outros iguais.
+- Exceção: exploradores e aventureiros da WAS que são casal ficam sempre juntos num perfil só (Roy Rudnick e Michelle Weiss, Alcides Falanghe e Tatiana Zanardi, Danilo Espanha e Luá Galvão etc.).
+- Lição técnica: esperar o Worker publicar as fotos novas (deploy concluído) antes de criar o item no CMS; se a URL der 404, o campo foto-principal fica vazio.
