@@ -32,3 +32,4 @@ Pedido do Alberto: verificar SEMPRE os dois temas em todo conteúdo novo ou alte
 - Crédito sobre foto (faixa escura .wcc): texto sempre branco, nos dois temas (15/12, ajustes 1.0.43).
 
 - Home: fundos das seções em ciclo de 3 cores, nunca igual ao vizinho (escuro #11161d, #000000, #080b0f; claro #e9e4d8, #f7f5f0, #efece5). Rodízio 2.0.1 (15/12).
+- 16/12 07h52: em seções dw-alt dos perfis de exploradores, .dw-tl-y no escuro = #ef5a48 e .dw-cap no claro = #4a5361 (rodapé do modelo).
