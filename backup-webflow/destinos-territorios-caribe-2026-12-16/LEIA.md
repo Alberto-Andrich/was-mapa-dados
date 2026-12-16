@@ -36,6 +36,14 @@ Coleção Destinos `6b0837c81c01a8c7356ac72e`, continente América Central e Car
 - Espelho publicado ~10h51. /destinations/trunk-bay: claro e escuro OK; o verificador só acusou o alt do retrato de Colombo ainda não carregado (falso positivo conhecido). Tema resetado.
 - Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
 
+### The Baths (Ilhas Virgens Britânicas), 16/12 11h01
+- Item `6b22980c504b622a6877f6e7`, slug `the-baths`, PT/EN/ES/FR, categoria Mergulho/Diving/Buceo/Plongée, ícone parque nacional. Gerador `gerador/e05.py`; payloads `the-baths-{pt,en,es,fr}.json` e `the-baths-pt-criacao.json`. Foto: asset `6b22980b504b622a6877f686` (Virgin Gorda - The Baths 3.jpg, P. Hughes, CC BY-SA 4.0); imagem vista antes do alt (gruta entre rochas, luz dourada, poça).
+- Antes de criar, conferi slugs contendo "bath" e "gorda": nada existia.
+- Explorador no destino: Colombo `6b0856235f93b80c34cee04c` (avistou Virgin Gorda em 1493 e deu o nome). Campo do explorador NÃO alterado (pendência).
+- Fontes: bvinationalparkstrust.org (The Baths NP: 1990, 6,91 acres; Devil's Bay NP: 1963, 58 acres, praia calma com guarda-sóis; Greater Baths = Devil's Bay, The Baths, Stoney Bay, Spring Bay; Trust desde 1961); bvi.gov.vg 2021 (residentes grátis com documento, multa até US$ 5.000); BVI News 2021 (taxa de US$ 3, marcada "confirme"); Wikipedia (The Baths: 1,9 km de Spanish Town, granito, rochas de ~12 m sem citação na página; Virgin Gorda: taínos 100–300, Colombo 1493, nome, holandeses 1631; BVI: Tortola 1672, dólar desde 1959, Irma 2017, aeroporto de Beef Island, furacões jun–nov); Lonely Planet (estrutura da praia, táxis, trilha das grutas). Idade do granito: "não confirmada" (só Lonely Planet cita 70 milhões de anos). Escada/cordas e regra de mão única da trilha: só guias/velejadores; mão única ficou fora. Mar agitado no inverno e chegar às 8h: AAA (guia), sem fonte oficial.
+- Espelho publicado ~10h59. /destinations/the-baths: verificador escuro sem alertas; claro só acusou o alt do retrato de Colombo não carregado (falso positivo conhecido). Tema resetado.
+- Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
+
 ## Como desfazer
 Nunca apagar. Marcar o item `6b2280f84231a8ce5061c5c2` como rascunho (isDraft true) nas 4 línguas e republicar só o espelho.
 
@@ -65,4 +73,4 @@ Todas em `ferramentas/fotos-leves/commons-capas.txt` → `v1/leves-h/<chave>-160
 Obs.: as capas de Stingray City, Grace Bay, Trunk Bay, The Baths e Tintamarre entraram no commit 694046d0; conferir o deploy do Worker antes de usar.
 
 ## Pendências
-- 8 territórios ainda sem destino (Cayman, Turks e Caicos e Ilhas Virgens Americanas feitos) (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
+- 7 territórios ainda sem destino (Cayman, Turks e Caicos, Ilhas Virgens Americanas e Ilhas Virgens Britânicas feitos) (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
