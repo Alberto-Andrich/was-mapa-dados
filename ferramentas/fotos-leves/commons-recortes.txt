@@ -46,3 +46,6 @@ M. Percival (auteur de l'avion piloté par Mme Markham) et Mme Beryl Markham dî
 Lynne Cox.jpg | 0,0,1,1 | cox-retrato
 Orlova(js).jpg | 0,0,1,1 | cox-neko-orlova
 Lynne Cox.jpg | 0.08,0.15,0.92,0.70 | cox-retrato-busto
+# 16/12: Felicity Aston — na Antártida em 2009 e na estação meteorológica em 2000; fotos do acervo dela (Artist Felicity Aston), CC BY-SA 4.0
+Felicity Aston in Antarctica.JPG | 0,0,1,1 | aston-antartida-2009
+Felicity Aston weather station.JPG | 0,0,1,1 | aston-estacao-2000
