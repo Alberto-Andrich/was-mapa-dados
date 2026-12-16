@@ -86,3 +86,16 @@ Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
 - Conferido 11h56: verificador sem itens no claro e no escuro; #mapa com canvas e src mini-mapa-v91.js; as duas fotos carregam (1600 px).
 - Desfazer: isDraft true no item (4 línguas); rodapé voltar para v90.
 - Pendência 9 (menor): Lynne Cox e Matthew Webb seriam bons perfis para ligar a este (nadadores do canal).
+
+## 12. Beryl Markham (12h33 Brasília)
+- Item 6b22ad5291b1a885a70cdf78 (pt/en/es/fr), slug beryl-markham, categoria Aviação. foto fileId 6b22ad5191b1a885a70cdf57.
+- Fotos (licença lida na API do Commons pelo navegador embutido): "Beryl Markham (12990136984).jpg" (LicenseShortName "CC BY 2.0", Artist Tekniska museet, c. 1930; ela ao lado de um biplano, rosto em evidência, sem recorte) e "M. Percival (auteur de l'avion piloté par Mme Markham) et Mme Beryl Markham dînent ensemble - btv1b9045336m.jpg" ("Public domain", Agence de presse Meurisse/BnF, out. 1936; recorte 0.08,0.09,0.95,0.94 para tirar a moldura do arquivo, chave markham-percival-jantar).
+- Descartadas: "Beryl Markham före start över nordatlanten.jpg" (domínio público, mas é a mesma foto do retrato, girada e escaneada de revista; o avião é um biplano, não o Vega Gull; chaves markham-partida-1936 e markham-percival-1936 ficaram sem uso no v1/leves-h). Não há foto livre do Vega Gull em Baleine Cove no Commons.
+- Mapa: bbox -80 a 42 / -6 a 58; R1 Abingdon–Baleine Cove pelo grande círculo (passa pela Irlanda; aproximado), R2 Baleine Cove–Nova York (não voado); pontos Abingdon, Baleine Cove, Nova York e Njoro (Quênia). No mapa da WAS o globo abre mostrando o Atlântico e o Quênia.
+- Certezas: duração (20 h / 21 h 35 / 24 h) e distância (2.612 / 2.700 milhas); idade na chegada ao Quênia e ano da licença de treinadora (1920/1921); autoria de West with the Night (Raoul Schumacher x conclusão de Mary S. Lovell) em "Especulação"; "primeira pessoa da Inglaterra à América do Norte".
+- Botões: Amelia Earhart e lista. Tom Campbell Black, Bror Blixen e Denys Finch Hatton não têm perfil.
+- FR revisado: nome sem elisão errada ("de Markham"); trocado "qu’elle ne vola jamais" por "qu’elle ne parcourut jamais" antes de criar o item.
+- Mini mapa v92 no rodapé do template. Espelho publicado ~12h32.
+- Conferido 12h33: verificador sem itens no claro e no escuro (duas medições); #mapa com canvas e src mini-mapa-v92.js; as duas fotos carregam (1300 e 1600 px).
+- Desfazer: isDraft true no item (4 línguas); rodapé voltar para v91.
+- Pendência 10 (menor): o item PT usa as fotos pelo Worker no corpo (criado antes do fileId); EN/ES/FR usam o CDN no retrato (igual à pendência 8).
