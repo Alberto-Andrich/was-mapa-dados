@@ -44,6 +44,13 @@ Coleção Destinos `6b0837c81c01a8c7356ac72e`, continente América Central e Car
 - Espelho publicado ~10h59. /destinations/the-baths: verificador escuro sem alertas; claro só acusou o alt do retrato de Colombo não carregado (falso positivo conhecido). Tema resetado.
 - Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
 
+### La Soufrière (Guadalupe), 16/12 11h22
+- Item `6b229d434fe688a87512992b`, slug `la-soufriere-guadeloupe` (distinto do `la-soufriere-and-tobago-cays` de São Vicente; conferido antes com contains soufri/guadel), nome "La Soufrière (Guadalupe)" / "(Guadeloupe)" em EN/FR. PT/EN/ES/FR, categorias Vulcões, Parques nacionais, Trekking (Volcanoes, National parks, Trekking / Volcanes, Parques nacionales, Trekking / Volcans, Parcs nationaux, Trekking), ícone vulcão. Gerador `gerador/e06.py`; payloads `la-soufriere-guadeloupe-{pt,en,es,fr}.json` e `la-soufriere-guadeloupe-pt-criacao.json`. Foto: asset `6b229d424fe688a8751298fc` (La Soufrière.JPG, Anthony Simonet, CC BY-SA 3.0); imagem vista antes do alt (cúpula verde entre nuvens, mata, palmeiras, campo).
+- Explorador no destino: Colombo `6b0856235f93b80c34cee04c` (chegou em nov. 1493). Campo do explorador NÃO alterado (pendência).
+- Fontes: ficha oficial da trilha do Parc national (geotrek 2506, 2026: 6 km ida e volta, 4h30, 510 m, difícil, Bains Jaunes 1887, Grande Faille ~100 m, explosão de 1798 sobre Matouba, guia obrigatório nas crateras desde 2019, estacionamento Savane à Mulets fechado desde o sismo de 2004, portaria de acesso regulado ao topo por aumento de atividade desde 2018, gases tóxicos); livreto do parque (criação 1989); pôster OVSG-IPGP (complexo ~200 mil anos, fase Soufrière 8.500 anos, dôme da última erupção magmática: 1440 no pôster x 1530±30 em Wikipedia/Komorowski 2008, por isso o texto diz "cerca de 500 anos; data varia"); DEAL Guadeloupe (OVSG vigia 24h, 73.600 retirados em 1976); Wikipedia (1.467 m, ponto mais alto das Pequenas Antilhas, 8/7/1976; Guadeloupe: Karukera, Colombo nov. 1493, 1635, escravidão 1794/1802/1848, departamento 1946, aeroporto Pointe-à-Pitre); France.fr (Bains Jaunes a 5 km de Saint-Claude). Rádio RCI (15/8/1976, três meses e meio) usado só como apoio. Nenhum nível de alerta citado; o texto manda consultar Parque e OVSG antes de ir. Taxa do parque: "não confirmado". Estação seca jan–abr e furacões jun–nov: conhecimento geral, sem fonte própria.
+- Espelho publicado ~11h21. /destinations/la-soufriere-guadeloupe: verificador escuro sem alertas; claro só acusou o alt do retrato de Colombo não carregado (falso positivo conhecido). Tema resetado.
+- Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
+
 ## Como desfazer
 Nunca apagar. Marcar o item `6b2280f84231a8ce5061c5c2` como rascunho (isDraft true) nas 4 línguas e republicar só o espelho.
 
@@ -73,4 +80,4 @@ Todas em `ferramentas/fotos-leves/commons-capas.txt` → `v1/leves-h/<chave>-160
 Obs.: as capas de Stingray City, Grace Bay, Trunk Bay, The Baths e Tintamarre entraram no commit 694046d0; conferir o deploy do Worker antes de usar.
 
 ## Pendências
-- 7 territórios ainda sem destino (Cayman, Turks e Caicos, Ilhas Virgens Americanas e Ilhas Virgens Britânicas feitos) (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
+- 6 territórios ainda sem destino (Cayman, Turks e Caicos, Ilhas Virgens Americanas, Ilhas Virgens Britânicas e Guadalupe feitos) (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
