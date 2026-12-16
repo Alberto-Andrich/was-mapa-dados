@@ -1,0 +1,28 @@
+# 16/12 07h30: roda só os recortes do Commons (recortes.py) quando a lista muda. Usado pelas fotos dos perfis novos de Grandes exploradores.
+# Não refaz o que já existe. Como desfazer: apagar este arquivo.
+name: Recortes avulsos
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ferramentas/fotos-leves/commons-recortes.txt'
+      - '.github/workflows/recortes-avulsos.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: recortes-avulsos
+jobs:
+  recortes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - run: python3 -u ferramentas/fotos-leves/recortes.py ferramentas/fotos-leves/commons-recortes.txt v1/leves-h
+      - run: |
+          git config user.name "WAS recortes"
+          git config user.email "actions@users.noreply.github.com"
+          git add v1/leves-h
+          git diff --cached --quiet && exit 0
+          git commit -m "Recortes avulsos: $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done; exit 1
