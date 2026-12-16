@@ -56,3 +56,5 @@ Nanga Parbat-upper rakhiot face and summit.jpg | 0,0,1,1 | buhl-nanga-rakhiot
 Jerzy Kukuczka Mount Everest 1980.jpg | 0,0,1,1 | kukuczka-everest-1980
 Mount Everest - Kukuczka Czok.jpg | 0,0,1,1 | kukuczka-czok-everest-1980
 Memorial - Rafal Cholda, Czeslaw Jakiel and Jerzy Kukuczka.jpg | 0,0,1,1 | kukuczka-memorial-lhotse
+Nirmal Purja.jpg | 0,0,1,1 | purja-retrato-2019
+K2 2006b.jpg | 0,0,1,1 | purja-k2
