@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 713" width="1000" height="713" role="img" aria-label="Map of the western Amazon with Euclides da Cunha’s approximate route along the Purus river, from Manaus to its sources in Peru"><title>Map of the western Amazon with Euclides da Cunha’s approximate route along the Purus river, from Manaus to its sources in Peru</title>
+<rect width="1000" height="713" fill="#0f1c28"/>
+<path d="M196.5,774.7 L195.9,777.2 L196.5,783.2 L194.1,782.6 L190.0,783.2 L186.5,786.3 L182.9,785.1 L182.9,774.7 L184.1,770.5 L182.9,766.3 L178.8,762.6 L165.3,763.2 L162.4,760.2 L167.6,753.5 L169.4,752.9 L174.7,754.1 L185.9,759.6 L190.6,766.9 L195.3,769.9 L196.5,774.7Z" fill="#c9d4de" stroke="#c9d4de" stroke-width="1.6"/>
+<polyline points="822.4,124.9 788.2,135.5 738.2,162.0 682.4,229.9 629.4,271.3 565.9,326.3 541.2,369.6 476.5,407.6 417.6,437.4 388.2,458.2 341.2,473.1 282.4,479.1 206.5,499.3 182.4,526.8 158.8,565.7" fill="none" stroke="#e0473a" stroke-width="3" stroke-dasharray="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="822.4" cy="124.9" r="5.5" fill="#fff" stroke="#e0473a" stroke-width="2.5"/>
+<text x="832.4" y="129.9" font-family="Lato,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start" paint-order="stroke" stroke="#0f1c28" stroke-width="4">Manaus</text>
+<circle cx="541.2" cy="369.6" r="5.5" fill="#fff" stroke="#e0473a" stroke-width="2.5"/>
+<text x="551.2" y="374.6" font-family="Lato,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start" paint-order="stroke" stroke="#0f1c28" stroke-width="4">Lábrea</text>
+<circle cx="388.2" cy="458.2" r="5.5" fill="#fff" stroke="#e0473a" stroke-width="2.5"/>
+<text x="398.2" y="463.2" font-family="Lato,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start" paint-order="stroke" stroke="#0f1c28" stroke-width="4">Boca do Acre</text>
+<circle cx="206.5" cy="499.3" r="5.5" fill="#fff" stroke="#e0473a" stroke-width="2.5"/>
+<text x="216.5" y="504.3" font-family="Lato,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="start" paint-order="stroke" stroke="#0f1c28" stroke-width="4">Santa Rosa do Purus</text>
+<circle cx="158.8" cy="565.7" r="5.5" fill="#fff" stroke="#e0473a" stroke-width="2.5"/>
+<text x="148.8" y="570.7" font-family="Lato,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="end" paint-order="stroke" stroke="#0f1c28" stroke-width="4">Purus sources</text>
+<text x="988" y="701" font-family="Lato,Arial,sans-serif" font-size="13" fill="#9fb0c2" text-anchor="end">WAS · Natural Earth</text>
+</svg>
