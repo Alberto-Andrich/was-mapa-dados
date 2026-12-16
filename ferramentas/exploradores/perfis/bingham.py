@@ -158,3 +158,6 @@ P_ = dict(
            dict(txt=L('Machu Picchu em 1911, por H. L. Tucker. Domínio público.', 'Machu Picchu in 1911, by H. L. Tucker. Public domain.', 'Machu Picchu en 1911, por H. L. Tucker. Dominio público.', 'Le Machu Picchu en 1911, par H. L. Tucker. Domaine public.'), arquivo='Partial view of Machu Picchu in 1911.jpg')],
 )
 P = P_
+
+# 16/12/2026 (correção de mapas): nome de cada trecho na legenda do mapa da WAS, na ordem de spec['rotas'] (lido por ferramentas/mini/gerar_perfis.py).
+P['mapa']['spec']['rot'] = [{'pt': 'Cusco → Machu Picchu → Quillabamba', 'en': 'Cusco → Machu Picchu → Quillabamba', 'es': 'Cusco → Machu Picchu → Quillabamba', 'fr': 'Cusco → Machu Picchu → Quillabamba'}, {'pt': 'Quillabamba → Vitcos → Espíritu Pampa', 'en': 'Quillabamba → Vitcos → Espíritu Pampa', 'es': 'Quillabamba → Vitcos → Espíritu Pampa', 'fr': 'Quillabamba → Vitcos → Espíritu Pampa'}]

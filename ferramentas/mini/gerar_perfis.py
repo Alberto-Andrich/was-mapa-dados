@@ -10,16 +10,53 @@ src = open(f'v1/mini/mini-mapa-v{base}.js', encoding='utf8').read()
 a = src.find('const CFG=') + len('const CFG=')
 CFG, fim = json.JSONDecoder().raw_decode(src[a:]); fim += a
 L = ('pt', 'en', 'es', 'fr'); COR = ['#ff5a4a', '#e3c463', '#7fc6ea', '#b48ef0']
+def arco(sp):
+    "menor faixa de longitude (graus) que contém pontos e rotas"
+    xs = sorted({((x + 180) % 360 + 360) % 360 - 180 for x, y in [p[:2] for p in sp['pts']['pt']] + [q for r in sp['rotas'] for q in r]})
+    if len(xs) < 2: return 0
+    gaps = [xs[i + 1] - xs[i] for i in range(len(xs) - 1)] + [xs[0] + 360 - xs[-1]]
+    return 360 - max(gaps)
+def nomes_auto(sp, t):
+    if len(sp['rotas']) == 1: return [t]
+    pts = sp['pts']
+    def perto(p):
+        for i, q in enumerate(pts['pt']):
+            if abs(((p[0] - q[0]) + 180) % 360 - 180) < 0.5 and abs(p[1] - q[1]) < 0.5: return i
+    out = []
+    for r in sp['rotas']:
+        a, b = perto(r[0]), perto(r[-1])
+        if a is None or b is None or a == b: return [t] + [''] * (len(sp['rotas']) - 1)
+        out.append({l: pts[l][a][2] + ' → ' + pts[l][b][2] for l in L})
+    return out
+# 16/12 (correção de mapas): ficha com o tipo do perfil (cfg.tk) e margem no enquadramento inicial (cfg.mg). Só vale para configs com tk/mg.
+JS = [("c.t==='cid'?t('Cidade'):", "c.t==='cid'?(lo(S.cfg.tk)||t('Cidade')):"),
+      ("const z=Math.min(Math.max(10,(cfg.mz||11)-1),Math.log2(Math.min((w-2*pad)/(512*dx/360),(h-2*pad)/(512*dy))));\n  return {center:[(bb[0]+bb[1])/2,yLat((mercY(bb[2])+mercY(bb[3]))/2)],zoom:Math.max(map.getMinZoom()+(M.plano?0:1),z)}}",
+       "const ex=cfg.mg?[56,48]:[0,0];// 16/12: cfg.mg = margem extra para os botões (esq.) e os rótulos (dir.)\n  const z=Math.min(Math.max(10,(cfg.mz||11)-1),Math.log2(Math.min(Math.max(80,w-2*pad-ex[0]-ex[1])/(512*dx/360),(h-2*pad)/(512*dy))));const zz=Math.max(map.getMinZoom()+(M.plano?0:1),z);\n  return {center:[(bb[0]+bb[1])/2-(ex[0]-ex[1])/2*360/(512*Math.pow(2,zz)),yLat((mercY(bb[2])+mercY(bb[3]))/2)],zoom:zz}}")]
+for a_, b_ in JS:
+    if b_ not in src:
+        assert src.count(a_) == 1, a_[:40]
+        src = src.replace(a_, b_); print('js +', a_[:30])
+a = src.find('const CFG=') + len('const CFG=')
+CFG, fim = json.JSONDecoder().raw_decode(src[a:]); fim += a
 for m in mods:
     P = importlib.import_module(m).P; mp = P['mapa']; sp = mp['spec']
     t = {l: mp['h2'][l].split(': ', 1)[-1].split(' : ', 1)[-1] for l in L}; t = {l: t[l][0].upper() + t[l][1:] for l in L}
     e = {'k': 'V', 'nm': 1, 'kt': t, 'pts': [], 'lin': []}
     for i, p in enumerate(sp['pts']['pt']):
         e['pts'].append([round(p[0], 4), round(p[1], 4), {l: sp['pts'][l][i][2] for l in L}, 'cid'])
+    # 16/12 (correção de mapas): cada trecho com o próprio nome na legenda (spec['rot'], na ordem de spec['rotas']);
+    # sem rot: um trecho só leva o título; vários trechos levam "A → B" quando as duas pontas caem num ponto nomeado,
+    # senão só o 1º leva o título (uma única entrada na legenda) e os outros ficam sem nome.
+    rot = sp.get('rot') or nomes_auto(sp, t)
     for j, r in enumerate(sp['rotas']):
-        e['lin'].append({'c': COR[j % 4], 't': 'line', 'p': [[round(x, 4), round(y, 4)] for x, y in r], 'n': t})
+        e['lin'].append({'c': COR[j % 4], 't': 'line', 'p': [[round(x, 4), round(y, 4)] for x, y in r], 'n': rot[j]})
+    # ficha: tipo do ponto. "Cidade" só se o perfil pedir; o padrão é "Lugar" (montanhas, fossas, cavernas...)
+    e['tk'] = sp.get('tipo') or {'pt': 'Lugar', 'en': 'Place', 'es': 'Lugar', 'fr': 'Lieu'}
+    e['mg'] = 1  # margem para os botões (esquerda) e os rótulos (direita) no enquadramento inicial
     if sp['proj'] in ('pn', 'ps', 'sul', 'norte'): e.update({'pol': 1, 'globo': 2, 'gz': 0.8})
     elif sp.get('bbox'): x0, x1, y0, y1 = sp['bbox']; e['bb'] = [x0, x1, y0, y1]
+    # rotas que ocupam mais de meio mundo não cabem num hemisfério do globo: abrem no Plano (cfg.pl), com tudo à vista
+    if 'pol' not in e and arco(sp) > 180: e['pl'] = 1
     CFG[P['slug']] = [e]; print('+', P['slug'])
 out = src[:a] + json.dumps(CFG, ensure_ascii=False, separators=(',', ':')) + src[fim:]
 out = out.replace('/* WAS · mini mapa interativo · ', f'/* WAS · mini mapa interativo · v{nova} (16/12/2026): = v{base} + mapas de perfis novos ({", ".join(mods)}). Antes: ', 1)

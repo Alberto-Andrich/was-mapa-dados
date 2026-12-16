@@ -156,3 +156,6 @@ P = dict(
  creditos=[dict(txt=L('Descida no Sistema Huautla, por Kasia Biernacka. CC BY-SA 4.0.', 'Descent in Sistema Huautla, by Kasia Biernacka. CC BY-SA 4.0.', 'Descenso en el Sistema Huautla, por Kasia Biernacka. CC BY-SA 4.0.', 'Descente dans le Sistema Huautla, par Kasia Biernacka. CC BY-SA 4.0.'), arquivo='Sistema Huautla.jpg'),
            dict(txt=L('Poço de água no Sistema Huautla, por Kasia Biernacka. CC BY-SA 4.0.', 'Pool in Sistema Huautla, by Kasia Biernacka. CC BY-SA 4.0.', 'Poza en el Sistema Huautla, por Kasia Biernacka. CC BY-SA 4.0.', 'Bassin dans le Sistema Huautla, par Kasia Biernacka. CC BY-SA 4.0.'), arquivo='Sistema Huautla 2.jpg')],
 )
+
+# 16/12/2026 (correção de mapas): nome de cada trecho na legenda do mapa da WAS, na ordem de spec['rotas'] (lido por ferramentas/mini/gerar_perfis.py).
+P['mapa']['spec']['rot'] = [{'pt': 'Wakulla → Zacatón', 'en': 'Wakulla → Zacatón', 'es': 'Wakulla → Zacatón', 'fr': 'Wakulla → Zacatón'}, {'pt': 'Zacatón → Huautla', 'en': 'Zacatón → Huautla', 'es': 'Zacatón → Huautla', 'fr': 'Zacatón → Huautla'}, {'pt': 'Huautla → Cheve', 'en': 'Huautla → Cheve', 'es': 'Huautla → Cheve', 'fr': 'Huautla → Cheve'}, {'pt': 'Huautla → Peña Colorada', 'en': 'Huautla → Peña Colorada', 'es': 'Huautla → Peña Colorada', 'fr': 'Huautla → Peña Colorada'}]

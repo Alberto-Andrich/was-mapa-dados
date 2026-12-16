@@ -167,3 +167,6 @@ P = dict(
            dict(txt=L('Corte de canoa da Viagem Filosófica, por Joaquim José Codina. Domínio público.', 'Canoe cross-section from the Philosophical Voyage, by Joaquim José Codina. Public domain.', 'Corte de canoa del Viaje Filosófico, por Joaquim José Codina. Dominio público.', 'Coupe de canot du Voyage philosophique, par Joaquim José Codina. Domaine public.'),
                 arquivo='Section of a canoe.jpg')],
 )
+
+# 16/12/2026 (correção de mapas): nome de cada trecho na legenda do mapa da WAS, na ordem de spec['rotas'] (lido por ferramentas/mini/gerar_perfis.py).
+P['mapa']['spec']['rot'] = [{'pt': 'Belém → Barcelos (rio Negro)', 'en': 'Belém → Barcelos (Rio Negro)', 'es': 'Belém → Barcelos (río Negro)', 'fr': 'Belém → Barcelos (rio Negro)'}, {'pt': 'Alto rio Negro, até a fronteira', 'en': 'Upper Rio Negro, to the border', 'es': 'Alto río Negro, hasta la frontera', 'fr': 'Haut rio Negro, jusqu’à la frontière'}, {'pt': 'Rio Branco', 'en': 'Rio Branco', 'es': 'Río Branco', 'fr': 'Rio Branco'}, {'pt': 'Manaus → Madeira, Guaporé e Cuiabá', 'en': 'Manaus → Madeira, Guaporé and Cuiabá', 'es': 'Manaos → Madeira, Guaporé y Cuiabá', 'fr': 'Manaus → Madeira, Guaporé et Cuiabá'}]
