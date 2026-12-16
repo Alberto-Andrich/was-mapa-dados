@@ -658,3 +658,5 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12 20h25: galeria Astrofotografia com miniaturas de 960 px (v1/leves-m; de ~6 MB para ~2 MB na grade); imagem de compartilhamento (Open Graph) nas reportagens Astrofotografia e Auroras, que agora aparece no card "Mais sobre este lugar". Faltam imagem de compartilhamento: /mundo-was/destaque-do-dia e /mundo-was/expedicoes-historicas.
 - 15/12 20h55: revisão das galerias — "Mais sobre este tema", linha vertical removida da caixa, ajustes 1.0.38 + carregador 1.0.46 (painel de texto sem o vão de 450 px), tags limpas em 17 galerias (4 línguas) e títulos em PT corrigidos em 13. LEIA: backup-webflow/galerias-revisao-2026-12-15/LEIA.md
 - 15/12 21h20 · Home · capa do Thistlegorm trocada (foto 33, Wikicomman, CC BY-SA 4.0) · backup-webflow/capa-thistlegorm-home-2026-12-15/LEIA.md
+- 15/12 21h35 · Home · Biblioteca: legenda das capas e enquadramento corrigidos (ajustes 1.0.40, carregador 1.0.48) · v1/ajustes/LEIA.md
+- 15/12 20h58 · Home · Galeria: crédito e quadro corrigidos (ajustes 1.0.39, carregador 1.0.47) · v1/ajustes/LEIA.md
