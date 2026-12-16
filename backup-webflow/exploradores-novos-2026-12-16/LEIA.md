@@ -99,3 +99,15 @@ Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
 - Conferido 12h33: verificador sem itens no claro e no escuro (duas medições); #mapa com canvas e src mini-mapa-v92.js; as duas fotos carregam (1300 e 1600 px).
 - Desfazer: isDraft true no item (4 línguas); rodapé voltar para v91.
 - Pendência 10 (menor): o item PT usa as fotos pelo Worker no corpo (criado antes do fileId); EN/ES/FR usam o CDN no retrato (igual à pendência 8).
+
+## 13. Lynne Cox (12h56 Brasília)
+- Item 6b22b22a2458349da2c13aaf (pt/en/es/fr), slug lynne-cox, categoria Oceanos e navegação. Pessoa viva (morte vazia, sem linha de morte). foto fileId 6b22b22a2458349da2c13aaa.
+- Fotos (licença lida na API do Commons pelo navegador embutido): "Lynne Cox.jpg" (LicenseShortName "CC BY-SA 2.0", Artist TEDxMonterey, 13/04/2012; retrato livre dela, recortado 0.08,0.15,0.92,0.70 = chave cox-retrato-busto) e "Orlova(js).jpg" ("CC BY 3.0", Jerzy Strzelecki, 2000; o navio Lyubov Orlova em Neko Harbour, o mesmo navio de onde ela nadou em 2002). Chave cox-retrato (inteira) ficou sem uso no v1/leves-h. Fotos das Diomedes no Commons são pequenas (640 px) e não foram usadas.
+- Mapa: bbox -125 a 200 / -70 a 70 (mundo); Diomedes com longitude >180 (191,06/190,95), como em Nellie Bly; quatro traçados curtos e aproximados (Pequena→Grande Diomedes 1987; Dover→Cap Gris-Nez 1972/1973; Estreito de Cook 1975; navio→praia em Neko Harbour 2002) e ponto Los Alamitos (Califórnia).
+- Certezas: temperatura em Bering (38 °F/3,3 °C a 44 °F/6–7 °C) e tempo (2 h 5 / 2 h 6 / 2 h 16); distância e temperatura na Antártida (1,22 mi/1,96 km; 1.900 m; 1,06 mi; 0–0,5 °C); largura do Cook (16 km x 13,5 mi) e ano no International Swimming Hall of Fame (1992 na Encyclopedia.com x 2000 no IMSHOF). Especulação: peso político do nado; fontes (HISTORY.com) que põem o brinde "no ano seguinte" (o INF foi assinado em 8/12/1987).
+- Botões: Gertrude Ederle e lista. Matthew Webb e Diana Nyad não têm perfil.
+- FR/ES revisados antes de criar os itens (sem elisão errada; "traité FNI").
+- Mini mapa v93 no rodapé do template. Espelho publicado ~12h51.
+- Conferido 12h55: #mapa com canvas e src mini-mapa-v93.js; as duas fotos e o SVG carregam (1600/1600/1000 px). Verificador: escuro sem itens; claro acusou só o span .wmm-sr do mapa (texto para leitor de tela, 1×1 px recortado, invisível; falso positivo, repetido 1,5 s depois). localStorage 'was-tema' e data-tema removidos.
+- Desfazer: isDraft true no item (4 línguas); rodapé voltar para v92.
+- Pendência 11 (menor): o verificador de contraste conta o span .wmm-sr (invisível) do mini mapa no tema claro; vale ensinar o verificador a ignorar elementos recortados (clip rect 0) — vale para todos os perfis com mapa.
