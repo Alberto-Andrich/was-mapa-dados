@@ -87,3 +87,6 @@ Mapas (camada Observação de fauna): foto dos Chimpanzés de Kibale (mapa-fa-w6
 
 ## 1.0.42 (15/12 22h50)
 Abelharucos de Bwindi: foco 50% 46% (antes 50% 28%, sobrava vazio em cima e cortava as aves embaixo nos cartões largos). Desfazer: carregador wasrolagemmelhorar 1.0.49.
+
+## 1.0.43 (15/12 22h55)
+Crédito das fotos sobre a faixa escura dos cartões (.wcc) sempre branco; no tema claro estava cinza-escuro e ilegível. Desfazer: carregador wasrolagemmelhorar 1.0.50.
