@@ -1,0 +1,45 @@
+# Destinos dos territórios do Caribe (16/12/2026)
+
+Coleção Destinos `6b0837c81c01a8c7356ac72e`, continente América Central e Caribe (`b1781d39465414bac2f2d14da0d8927e`), 4 línguas (PT/EN/ES/FR), isDraft false, **sem publicar** (o espelho é publicado pelo agente principal). Formato igual ao do lote 3 do Caribe (`backup-webflow/destinos-2026-12-13/caribe-lote3`).
+
+## Criado
+
+| Destino | Território | slug | item id | foto |
+|---|---|---|---|---|
+| El Yunque | Porto Rico | el-yunque | 6b2280f84231a8ce5061c5c2 | La Coca Falls, El Yunque National Forest.jpg — Jami430, CC BY-SA 4.0; asset Webflow 6b2280f84231a8ce5061c53b |
+
+- Explorador no destino (campo do destino, não do explorador): Colombo `6b0856235f93b80c34cee04c`.
+- Payloads: `el-yunque-{pt,en,es,fr}.json` (finais) e `el-yunque-pt-criacao.json` (criação, sem corpo).
+- Fontes: USDA Forest Service (fs.usda.gov/elyunque), Wikipedia (El Yunque National Forest), U.S. Fish and Wildlife Service (papagaio de Porto Rico), recreation.gov (reserva da PR-191, mencionada como "confirme antes de ir").
+- Pendência de explorador: Colombo passou por Porto Rico (1493); o campo `lugares-por-onde-passou` dele NÃO foi alterado (regra de convivência). Juan Ponce de León é citado no texto; não verifiquei se existe item de explorador dele.
+
+## Como desfazer
+Nunca apagar. Marcar o item `6b2280f84231a8ce5061c5c2` como rascunho (isDraft true) nas 4 línguas e republicar só o espelho.
+
+## Gerador
+`gerador/build.py` (corpo dw-/ds-, datas 16/12), `gerador/mk.py` e `gerador/e01.py` (conteúdo de El Yunque, modelo para os próximos).
+- `python3 mk.py eNN create` → payload PT de criação (foto pela URL do Worker). Criar, ler `foto-principal.fileId/url`.
+- `python3 mk.py eNN rest <item> <fileId> <url>` → grava `<slug>-{pt,en,es,fr}.json` aqui e `eNN_upd.json`/`eNN_new.json`.
+
+## Fotos já prontas para os territórios que faltam (licenças conferidas, imagens vistas, capas no Worker)
+Todas em `ferramentas/fotos-leves/commons-capas.txt` → `v1/leves-h/<chave>-1600.webp`.
+
+| Território | Destino sugerido | Arquivo Commons | Autor, licença | chave |
+|---|---|---|---|---|
+| Ilhas Cayman | Stingray City (Grand Cayman) | Stingray CIty in Grand Cayman.jpg | Kfulgham84, CC BY-SA 3.0 | Stingray_CIty_in_Grand_Cayman-2027297c |
+| Turks e Caicos | Grace Bay / Princess Alexandra National Park | Sunset in Grace Bay, Turks and Caicos Islands.jpg | Jason Boldero, CC BY 2.0 | Sunset_in_Grace_Bay__Turks_and_Caicos_Islands-f410429a |
+| Ilhas Virgens Americanas | Virgin Islands National Park (Trunk Bay, St. John) | St John Trunk Bay 3.jpg | Fred Hsu, CC BY-SA 3.0 (também GFDL) | St_John_Trunk_Bay_3-13878c8d |
+| Ilhas Virgens Britânicas | The Baths, Virgin Gorda | Virgin Gorda - The Baths 3.jpg | P. Hughes, CC BY-SA 4.0 | Virgin_Gorda_-_The_Baths_3-11a0f030 |
+| Guadalupe | La Soufrière / Parc national | La Soufrière.JPG | Anthony Simonet, CC BY-SA 3.0 (reserva: Sommet de la Soufrière 2.jpg, Yves G, CC BY-SA 2.0) | La_Soufri_re-74907ef |
+| Martinica | Montagne Pelée | Montagne Pelée.JPG | Eugénie Peigné, CC BY-SA 3.0 | Montagne_Pel_e-a5f2cca9 |
+| Aruba | Arikok National Park | Arikok National Park, Aruba - panoramio (3).jpg | Vlad Podvorny, CC BY-SA 3.0 | Arikok_National_Park__Aruba_-_panoramio__3_-1f565a0b |
+| Curaçao | Christoffelpark | MT. CHRISTOFFEL IN CHRISTOFFEL PARK.jpg | Jerrye and Roy Klotz MD, CC BY-SA 3.0 | MT__CHRISTOFFEL_IN_CHRISTOFFEL_PARK-9f099b2e |
+| Bonaire | Bonaire National Marine Park | Shore Diving Bonaire (223112289).jpeg | Kris Mikael Krister, CC BY 3.0 | Shore_Diving_Bonaire__223112289_-f74a367b |
+| São Martinho | Réserve naturelle (Tintamarre) e Pic Paradis | Tintamarre Island.jpg | maggieandcharles (Flickr), CC BY-SA 2.0 (reserva: Pic Paradis.jpg, Emile Traendlin, CC BY-SA 4.0) | Tintamarre_Island-966a1d3b |
+| Anguilla | Shoal Bay | Anguilla Shoal Bay is the BEST beach in the Caribbean. - panoramio.jpg | onj, CC BY 3.0 | Anguilla_Shoal_Bay_is_the_BEST_beach_in_the_Caribbean__-_pan-e64320f7 |
+| Montserrat | Soufrière Hills (zona de exclusão) | Soufrière Hills volcano (Aerial views, Montserrat, 2007) 01.jpg | Andrew Shiva / Wikipedia (Godot13), CC BY-SA 4.0 | Soufri_re_Hills_volcano__Aerial_views__Montserrat__2007__01-c0ba0b14 |
+
+Obs.: as capas de Stingray City, Grace Bay, Trunk Bay, The Baths e Tintamarre entraram no commit 694046d0; conferir o deploy do Worker antes de usar.
+
+## Pendências
+- 11 territórios ainda sem destino (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).

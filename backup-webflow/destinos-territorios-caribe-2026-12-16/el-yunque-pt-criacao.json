@@ -1,0 +1,22 @@
+{
+ "name": "El Yunque",
+ "slug": "el-yunque",
+ "resumo": "A única floresta tropical úmida do sistema de florestas nacionais dos Estados Unidos, com cachoeiras, trilhas de montanha, sapinhos coquí e o raro papagaio de Porto Rico.",
+ "titulo-seo": "El Yunque, Porto Rico: guia da floresta tropical | WAS",
+ "descricao-seo": "Guia de El Yunque em 2026: cachoeiras, trilhas, torres de observação, como chegar de San Juan, reservas, melhor época, segurança, natureza e história de Porto Rico.",
+ "foto-principal": {
+  "url": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/La_Coca_Falls__El_Yunque_National_Forest-fb439bc0-1600.webp",
+  "alt": "La Coca Falls, uma cachoeira larga que desce por uma parede de pedra escura, cercada de samambaias e folhagem da floresta"
+ },
+ "icone-do-cabecalho": {
+  "fileId": "6b0c6a063e4266c4b61517fe",
+  "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6a063e4266c4b61517fe_6b0c68cc01bb4a25ba90f0e5_perereca-parque-nacional.svg"
+ },
+ "categorias": "Parques nacionais, Trekking",
+ "continente": "b1781d39465414bac2f2d14da0d8927e",
+ "publicado-em": "2026-12-16T12:00:00.000Z",
+ "atualizado-em": "2026-12-16T12:00:00.000Z",
+ "exploradores-que-passaram-por-aqui": [
+  "6b0856235f93b80c34cee04c"
+ ]
+}
