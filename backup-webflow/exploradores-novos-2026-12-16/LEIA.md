@@ -124,3 +124,15 @@ Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
 - Conferido 13h19 em /explorers/felicity-aston: verificador sem itens no escuro; no claro só o span .wmm-sr (falso positivo conhecido), repetido 1,5 s depois; #mapa com canvas e src mini-mapa-v94.js; as duas fotos (1600 px) e o SVG (1000 px) carregam. localStorage 'was-tema' e data-tema removidos.
 - PROBLEMA: o mini mapa abre mostrando a África, não a Antártida, e a ficha à direita fica vazia. Mesmo comportamento em lincoln-ellsworth (conferido). Causa provável: ferramentas/mini/gerar_perfis.py põe 'globo': 2 para proj 'sul'/'norte', mas o mini mapa espera cfg.globo = [lng, lat] (centro do globo); com 2, cfg.globo[0] e [1] ficam undefined. Correção sugerida: no gerador, globo = [lon médio da rota, -82] para 'sul' (ou ler spec['globo']), numa versão nova do mini mapa.
 - Desfazer: isDraft true no item (4 línguas); rodapé voltar para v93.
+
+## 15. Hermann Buhl (13h36 Brasília)
+- Item 6b22bc191a750cd2c2127725 (pt/en/es/fr), slug hermann-buhl, categoria Montanhas. foto fileId 6b22bc191a750cd2c212770b.
+- Fotos (licença lida na API do Commons pelo navegador embutido): "USIS - Hermann Buhl im Wiener Konzerthaus (cropped).jpg" (LicenseShortName "Public domain", Artist fotógrafo a serviço da United States Information Agency/USIS, 28/10/1953, Biblioteca Nacional da Áustria; retrato, 1025 px, chave buhl-retrato-1953) e "Nanga Parbat-upper rakhiot face and summit.jpg" ("CC BY-SA 2.0", Guilhem Vellut; chave buhl-nanga-rakhiot). Fotos dos anos 1950 com outras licenças não foram usadas.
+- Mapa: só pontos (sem rotas): Innsbruck, Piz Badile, Nanga Parbat, Broad Peak, Chogolisa; bbox 2 a 90 / 24 a 52 (alargado depois da primeira versão, que cortava o rótulo "Broad Peak").
+- Certezas: hora da saída para o cume (1 h / 2 h / 2 h 30); altura do bivaque (~7.900 / ~8.000 m); tempo no Piz Badile (4 h 30 / 5 h) e ano do Watzmann no inverno (fev. 1953 / 1952); altura do Chogolisa (7.665 x 7.654 m). Especulação: efeito do Pervitin.
+- Botões: Reinhold Messner (reinhold-messner) e lista. Kurt Diemberger não tem perfil.
+- FR/ES revisados antes de criar os itens ("de Hermann Buhl" sem elisão, h aspirado).
+- Mini mapa NÃO mexido (outro agente cuida do v95/v96): Buhl pendente de entrar no mini mapa. A página carrega mini-mapa-v95.js.
+- Espelho publicado ~13h31. Conferido ~13h33 (mapa revisto depois do deploy do SVG alargado) em /explorers/hermann-buhl: verificador 1.0.1 sem itens no claro e no escuro; retrato (1025 px), foto do Nanga Parbat (1600 px) e SVG (1000 px) carregam. localStorage 'was-tema' e data-tema removidos.
+- Desfazer: isDraft true no item (4 línguas).
+- Pendência (menor): o item PT usa o retrato pelo Worker no corpo (criado antes do fileId); EN/ES/FR usam o CDN (igual às pendências 8 e 10).
