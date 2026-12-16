@@ -73,6 +73,13 @@ Coleção Destinos `6b0837c81c01a8c7356ac72e`, continente América Central e Car
 - Espelho publicado ~12h07 (404 por ~2 min de propagação). /destinations/christoffelpark: verificador claro e escuro sem alertas. Tema resetado.
 - Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
 
+### Parque Nacional Marinho de Bonaire (Bonaire), 16/12 12h22
+- Item `6b22ab4991b1a885a70bfa48`, slug `bonaire-marine-park` (conferido antes: nenhum slug com "bonaire" ou nome com "bonaire"; com "marine" só Abrolhos, Grande Barreira e Noronha). Nome "Parque Nacional Marinho de Bonaire" / "Bonaire National Marine Park" / "Parque Nacional Marino de Bonaire" / "Parc national marin de Bonaire". PT/EN/ES/FR, categorias Mergulho + Vida selvagem (Diving, Wildlife / Buceo, Vida silvestre / Plongée, Faune sauvage), ícone mergulho. Gerador `gerador/e10.py`; payloads `bonaire-marine-park-{pt,en,es,fr}.json`, `bonaire-marine-park-pt-criacao.json`, `gerador/e10_upd.json`/`e10_new*.json`. Foto: asset `6b22ab4791b1a885a70bf9f6` (Shore Diving Bonaire (223112289).jpeg, Kris Mikael Krister, CC BY 3.0); imagem vista antes do alt (âncora coberta de corais, corais em cúpula, gorgônias, mergulhador na água azul).
+- Explorador no destino: nenhum (Ojeda, 1499, sem perfil; Vespúcio citado no texto, não ligado).
+- Fontes: STINAPA (página do parque: funções da STINAPA, aviso de desinfecção do equipamento; regras de mergulho: 88 pontos marcados na costa oeste e Klein Bonaire, orientação obrigatória, luvas/joelheiras proibidas, não tocar/alimentar/retirar, protetor sem oxibenzona/octinoxato, reservas Rainha Máxima e Rei Willem-Alexander fechadas, costa leste só avançados com guia, mapa SCTLD, nature fee obrigatória por ano civil; Klein Bonaire: <4 km², 800 m, desabitada, compra dez/1999, parque em nov/2001, tartarugas verde/de-pente/cabeçuda, praia No Name com abrigos, sem água/banheiros; FAQ: US$ 40 para todos desde 1/1/2023, acesso também a Washington Slagbaai); Wikipedia Bonaire National Marine Park (1979, 2.700 ha/27 km², maré alta a 60 m, parque nacional 1999, ~60 corais, Hans Hass 1939, Lenny 1999, fechamento de Klein Bonaire à tarde por SCTLD — marcado "segundo a Wikipedia, confirme"); Wikipedia Bonaire (município especial 10/10/2010, dólar 2011, aeroporto Flamingo, ~80 km da Venezuela, caquetíos, Ojeda 1499 "quase certamente" com Vespúcio, holandeses 1636, salinas e casas de escravizados, 520 mm com chuva out–jan, fora da zona principal de furacões). Taxa de turismo do governo citada sem valor ("confirme"). Ficaram fora: nome em papiamento, isenção de menores de 13 (só bonaire.com), abolição (data divergente), Lac Bay. Meses no gráfico: out–jan "possível" pela chuva; sem fonte de "melhor época".
+- Espelho publicado ~12h21 (404 por ~2 min de propagação). /destinations/bonaire-marine-park: escuro sem alertas; claro acusou nav e botão "Compartilhar" na 1ª medição (transição), 1,5 s depois rgb(26,29,33) e verificador sem alertas nos dois temas. Tema resetado.
+- Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
+
 ## Como desfazer
 Nunca apagar. Marcar o item `6b2280f84231a8ce5061c5c2` como rascunho (isDraft true) nas 4 línguas e republicar só o espelho.
 
@@ -94,7 +101,7 @@ Todas em `ferramentas/fotos-leves/commons-capas.txt` → `v1/leves-h/<chave>-160
 | Martinica | Montagne Pelée | Montagne Pelée.JPG | Eugénie Peigné, CC BY-SA 3.0 | Montagne_Pel_e-a5f2cca9 |
 | Aruba | Arikok National Park | Arikok National Park, Aruba - panoramio (3).jpg | Vlad Podvorny, CC BY-SA 3.0 | Arikok_National_Park__Aruba_-_panoramio__3_-1f565a0b |
 | Curaçao (feito) | Christoffelpark | MT. CHRISTOFFEL IN CHRISTOFFEL PARK.jpg | Jerrye and Roy Klotz MD, CC BY-SA 3.0 | MT__CHRISTOFFEL_IN_CHRISTOFFEL_PARK-9f099b2e |
-| Bonaire | Bonaire National Marine Park | Shore Diving Bonaire (223112289).jpeg | Kris Mikael Krister, CC BY 3.0 | Shore_Diving_Bonaire__223112289_-f74a367b |
+| Bonaire (feito) | Bonaire National Marine Park | Shore Diving Bonaire (223112289).jpeg | Kris Mikael Krister, CC BY 3.0 | Shore_Diving_Bonaire__223112289_-f74a367b |
 | São Martinho | Réserve naturelle (Tintamarre) e Pic Paradis | Tintamarre Island.jpg | maggieandcharles (Flickr), CC BY-SA 2.0 (reserva: Pic Paradis.jpg, Emile Traendlin, CC BY-SA 4.0) | Tintamarre_Island-966a1d3b |
 | Anguilla | Shoal Bay | Anguilla Shoal Bay is the BEST beach in the Caribbean. - panoramio.jpg | onj, CC BY 3.0 | Anguilla_Shoal_Bay_is_the_BEST_beach_in_the_Caribbean__-_pan-e64320f7 |
 | Montserrat | Soufrière Hills (zona de exclusão) | Soufrière Hills volcano (Aerial views, Montserrat, 2007) 01.jpg | Andrew Shiva / Wikipedia (Godot13), CC BY-SA 4.0 | Soufri_re_Hills_volcano__Aerial_views__Montserrat__2007__01-c0ba0b14 |
@@ -102,4 +109,4 @@ Todas em `ferramentas/fotos-leves/commons-capas.txt` → `v1/leves-h/<chave>-160
 Obs.: as capas de Stingray City, Grace Bay, Trunk Bay, The Baths e Tintamarre entraram no commit 694046d0; conferir o deploy do Worker antes de usar.
 
 ## Pendências
-- 5 territórios ainda sem destino (Cayman, Turks e Caicos, Ilhas Virgens Americanas, Ilhas Virgens Britânicas, Guadalupe, Martinica, Aruba e Curaçao feitos) (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
+- 4 territórios ainda sem destino (Cayman, Turks e Caicos, Ilhas Virgens Americanas, Ilhas Virgens Britânicas, Guadalupe, Martinica, Aruba, Curaçao e Bonaire feitos) (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
