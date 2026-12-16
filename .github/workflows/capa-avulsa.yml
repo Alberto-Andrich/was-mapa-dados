@@ -1,0 +1,28 @@
+# 15/12 21h15: capa avulsa em 2400 px a partir do Commons (Thistlegorm, foto escolhida pelo Alberto). Roda quando a lista muda.
+# Como desfazer: apagar este arquivo e ferramentas/fotos-leves/capa-avulsa.txt.
+name: Capa avulsa
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ferramentas/fotos-leves/capa-avulsa.txt'
+      - '.github/workflows/capa-avulsa.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: capa-avulsa
+jobs:
+  capa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - run: LARGURAS=2400,1600 python3 -u ferramentas/fotos-leves/commons.py ferramentas/fotos-leves/capa-avulsa.txt v1/leves-h
+      - run: |
+          git config user.name "WAS capa avulsa"
+          git config user.email "actions@users.noreply.github.com"
+          git add v1/leves-h
+          git diff --cached --quiet && exit 0
+          git commit -m "Capa avulsa: $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done; exit 1
