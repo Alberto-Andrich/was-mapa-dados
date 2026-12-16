@@ -65,6 +65,14 @@ Coleção Destinos `6b0837c81c01a8c7356ac72e`, continente América Central e Car
 - Espelho publicado ~11h46 (404 por ~1 min de propagação). /destinations/arikok: verificador claro e escuro sem alertas. Tema resetado.
 - Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
 
+### Parque Nacional Christoffel (Curaçao), 16/12 12h10
+- Item `6b22a81a1952c5078fce6695`, slug `christoffelpark` (conferido antes: nenhum slug com "christoff" ou "curac"), nome "Parque Nacional Christoffel" / "Christoffel National Park" / "Parque Nacional Christoffel" / "Parc national Christoffel". PT/EN/ES/FR, categorias Parques nacionais, Trekking, Vida selvagem, ícone parque nacional. Payloads finais `christoffelpark-{pt,en,es,fr}.json` e `gerador/e09_upd.json`/`e09_new*.json` (são o registro). O `gerador/e09.py` deste destino foi sobrescrito por um agente paralelo (cr9k4) que fez o mesmo destino ao mesmo tempo; o arquivo dele ficou como `gerador/e09_dup_cr9k4.py.txt` (não é o texto publicado). Foto: asset `6b22a8191952c5078fce666c` (MT. CHRISTOFFEL IN CHRISTOFFEL PARK.jpg, Jerrye and Roy Klotz MD, CC BY-SA 3.0); imagem vista antes do alt (mata seca verde densa, pequeno espelho d’água à esquerda, morros e pico rochoso do Christoffel ao fundo, céu azul com nuvens).
+- Explorador no destino: nenhum (Ojeda, 1499, sem perfil).
+- DUPLICADO: o agente paralelo criou o item `6b22a83fc7efee5d42a1f266` (slug `christoffelpark-ccf89`, nome "DUPLICADO - Christoffelpark (nao usar)", só PT, rascunho, nunca publicado). Não foi apagado (regra: nunca apagar). Pendência: decidir se arquiva/apaga.
+- Fontes: CARMABI press kit (mais de 2.300 ha, 372 m, veado Odocoileus virginianus curassavicus, 200+ aves, kadushi, Museu Savonet); christoffelpark.org (8 trilhas, atendimento 6h–14h, bilheteria até 13h30, emergência +5999 520-1685, safári de jipe, aves, exposição Nos Naturalesa); Wikipedia Christoffelpark (1978, 1.860 ha, Savonet/Zorgvlied/Zevenbergen/Newton, endêmicas Myrcia curassavica e Maytenus versluysii, coruja Tyto alba bargei, orquídeas, IBA, subida proibida após 10h, passeio dos veados ao pôr do sol); Wikipedia Christoffelberg; Wikipedia Savonet Museum; Wikipedia Curaçao (arawaks/caquetíos, Ojeda 1499, WIC 1634, tráfico 1662, revolta de 1795 até 4.000, abolição 1863, país 2010, aeroporto Hato, XCG, 450–570 mm, fora da zona principal de furacões, 65 km da Venezuela). Área divergente (2.300 x 1.860 ha): texto cita as duas. Taxas: não confirmadas (página de tarifas do parque não lida); horário e corte das 10h marcados "confirme". Meses de chuva (out–dez) no gráfico seguem o padrão de Aruba, sem fonte própria.
+- Espelho publicado ~12h07 (404 por ~2 min de propagação). /destinations/christoffelpark: verificador claro e escuro sem alertas. Tema resetado.
+- Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
+
 ## Como desfazer
 Nunca apagar. Marcar o item `6b2280f84231a8ce5061c5c2` como rascunho (isDraft true) nas 4 línguas e republicar só o espelho.
 
@@ -85,7 +93,7 @@ Todas em `ferramentas/fotos-leves/commons-capas.txt` → `v1/leves-h/<chave>-160
 | Guadalupe | La Soufrière / Parc national | La Soufrière.JPG | Anthony Simonet, CC BY-SA 3.0 (reserva: Sommet de la Soufrière 2.jpg, Yves G, CC BY-SA 2.0) | La_Soufri_re-74907ef |
 | Martinica | Montagne Pelée | Montagne Pelée.JPG | Eugénie Peigné, CC BY-SA 3.0 | Montagne_Pel_e-a5f2cca9 |
 | Aruba | Arikok National Park | Arikok National Park, Aruba - panoramio (3).jpg | Vlad Podvorny, CC BY-SA 3.0 | Arikok_National_Park__Aruba_-_panoramio__3_-1f565a0b |
-| Curaçao | Christoffelpark | MT. CHRISTOFFEL IN CHRISTOFFEL PARK.jpg | Jerrye and Roy Klotz MD, CC BY-SA 3.0 | MT__CHRISTOFFEL_IN_CHRISTOFFEL_PARK-9f099b2e |
+| Curaçao (feito) | Christoffelpark | MT. CHRISTOFFEL IN CHRISTOFFEL PARK.jpg | Jerrye and Roy Klotz MD, CC BY-SA 3.0 | MT__CHRISTOFFEL_IN_CHRISTOFFEL_PARK-9f099b2e |
 | Bonaire | Bonaire National Marine Park | Shore Diving Bonaire (223112289).jpeg | Kris Mikael Krister, CC BY 3.0 | Shore_Diving_Bonaire__223112289_-f74a367b |
 | São Martinho | Réserve naturelle (Tintamarre) e Pic Paradis | Tintamarre Island.jpg | maggieandcharles (Flickr), CC BY-SA 2.0 (reserva: Pic Paradis.jpg, Emile Traendlin, CC BY-SA 4.0) | Tintamarre_Island-966a1d3b |
 | Anguilla | Shoal Bay | Anguilla Shoal Bay is the BEST beach in the Caribbean. - panoramio.jpg | onj, CC BY 3.0 | Anguilla_Shoal_Bay_is_the_BEST_beach_in_the_Caribbean__-_pan-e64320f7 |
@@ -94,4 +102,4 @@ Todas em `ferramentas/fotos-leves/commons-capas.txt` → `v1/leves-h/<chave>-160
 Obs.: as capas de Stingray City, Grace Bay, Trunk Bay, The Baths e Tintamarre entraram no commit 694046d0; conferir o deploy do Worker antes de usar.
 
 ## Pendências
-- 5 territórios ainda sem destino (Cayman, Turks e Caicos, Ilhas Virgens Americanas, Ilhas Virgens Britânicas, Guadalupe, Martinica e Aruba feitos) (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
+- 5 territórios ainda sem destino (Cayman, Turks e Caicos, Ilhas Virgens Americanas, Ilhas Virgens Britânicas, Guadalupe, Martinica, Aruba e Curaçao feitos) (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
