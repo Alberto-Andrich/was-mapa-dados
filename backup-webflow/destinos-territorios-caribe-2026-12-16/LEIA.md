@@ -21,6 +21,13 @@ Coleção Destinos `6b0837c81c01a8c7356ac72e`, continente América Central e Car
 - Espelho publicado ~09h38. Conferência em /destinations/stingray-city: claro e escuro OK. O verificador acusou o botão "Compartilhar este guia" e o retrato de Colombo, mas são falsos positivos (transição de 0,15 s do botão; retrato lazy ainda não carregado). Valores finais: claro rgb(26,29,33) sobre fundo claro, escuro branco sobre escuro.
 - Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
 
+### Grace Bay (Turks e Caicos), 16/12 09h48
+- Item `6b22871cbb94c9e143b215c3`, slug `grace-bay`, PT/EN/ES/FR, categorias Mergulho + Vida selvagem (Diving, Wildlife / Buceo, Vida silvestre / Plongée, Faune sauvage), ícone parque nacional. Gerador `gerador/e03.py`; payloads `grace-bay-{pt,en,es,fr}.json` e `grace-bay-pt-criacao.json`. Foto: asset `6b22871cbb94c9e143b215af` (Jason Boldero, CC BY 2.0).
+- Explorador no destino: nenhum. O primeiro europeu é incerto (Colombo 1492 ou Ponce de León 1512); o texto diz "não confirmado" e não liga a ninguém (pendência: decidir se liga Colombo/Ponce de León).
+- Fontes: visittci.com (Parque Nacional Princess Alexandra: 1992, 3.842 ha, regras, recifes; Grace Bay Beach: pouco mais de 4,8 km; Little Water Cay: 456 m, iguanas, National Trust); Wikipedia (Turks and Caicos Islands: lucaios, Colombo/Ponce de León, sal das Bermudas, 1766, 1973); Fodor's (taxa US$ 5 e ~2.000 iguanas, marcados "confirme"/"segundo guias"); visittci (lei dos parques 1975). Irma 2017: conhecimento geral, sem fonte própria no texto.
+- Espelho publicado ~09h47. /destinations/grace-bay: verificador claro e escuro sem alertas; tema resetado.
+- Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
+
 ## Como desfazer
 Nunca apagar. Marcar o item `6b2280f84231a8ce5061c5c2` como rascunho (isDraft true) nas 4 línguas e republicar só o espelho.
 
@@ -50,4 +57,4 @@ Todas em `ferramentas/fotos-leves/commons-capas.txt` → `v1/leves-h/<chave>-160
 Obs.: as capas de Stingray City, Grace Bay, Trunk Bay, The Baths e Tintamarre entraram no commit 694046d0; conferir o deploy do Worker antes de usar.
 
 ## Pendências
-- 10 territórios ainda sem destino (Cayman feito) (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
+- 9 territórios ainda sem destino (Cayman e Turks e Caicos feitos) (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
