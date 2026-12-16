@@ -4,9 +4,10 @@
 # HISTORY.com; Swimming World (fev. 2003, nado na Antártida); Sports Illustrated (17/2/2003); Yankee Magazine (entrevista); Openwaterpedia; longswims.com.
 # Mapa: pontos reais (Diomedes, Dover/Cap Gris-Nez, Estreito de Cook, Neko Harbour, Los Alamitos). Traçados curtos e aproximados.
 def L(pt, en, es, fr): return {'pt': pt, 'en': en, 'es': es, 'fr': fr}
-LD = [-168.94, 65.76]; BD = [-169.05, 65.78]; DV = [1.33, 51.11]; GN = [1.58, 50.87]
+# Diomedes em longitude >180 (como Nellie Bly) para caber no bbox -125..200
+LD = [191.06, 65.76]; BD = [190.95, 65.78]; DV = [1.33, 51.11]; GN = [1.58, 50.87]
 CK1 = [174.63, -41.27]; CK2 = [174.37, -41.20]; NK = [-62.53, -64.84]; LA = [-118.07, 33.80]
-R1 = [LD, [-169.0, 65.77], BD]
+R1 = [LD, [191.0, 65.77], BD]
 R2 = [DV, [1.45, 51.0], GN]
 R3 = [CK1, [174.50, -41.24], CK2]
 R4 = [[-62.62, -64.81], NK]
@@ -157,7 +158,7 @@ P = dict(
                  'Carte du monde avec les nages de Lynne Cox : les îles Diomède dans le détroit de Béring, la Manche, le détroit de Cook en Nouvelle-Zélande, Neko Harbour en Antarctique et Los Alamitos en Californie'),
            cap=L('Quatro nados de Lynne Cox, de 1972 a 2002. Traçados aproximados.', 'Four of Lynne Cox’s swims, from 1972 to 2002. Approximate lines.',
                  'Cuatro nados de Lynne Cox, de 1972 a 2002. Trazados aproximados.', 'Quatre nages de Lynne Cox, de 1972 à 2002. Tracés approximatifs.'),
-           spec=dict(proj='merc', bbox=[-125, 200, -70, 70], W=1000, wrap=True, rotas=[R1, R2, R3, R4], pts=PTS)),
+           spec=dict(proj='merc', bbox=[-125, 200, -70, 70], W=1000, rotas=[R1, R2, R3, R4], pts=PTS)),
  feitos=[[L('Bering, 1987', 'Bering, 1987', 'Bering, 1987', 'Béring, 1987'),
           L('Primeira pessoa a nadar dos Estados Unidos à União Soviética, entre as ilhas Diomedes.', 'First person to swim from the United States to the Soviet Union, between the Diomede Islands.', 'Primera persona en nadar de Estados Unidos a la Unión Soviética, entre las islas Diómedes.', 'Première personne à nager des États-Unis à l’Union soviétique, entre les îles Diomède.')],
          [L('Canal da Mancha e Cook', 'English Channel and Cook', 'Canal de la Mancha y Cook', 'Manche et Cook'),
