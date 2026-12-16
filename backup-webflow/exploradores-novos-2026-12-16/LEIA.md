@@ -32,7 +32,10 @@ Ordem: a da lista, com as duplas no fim. - 4. Alexandre Rodrigues Ferreira (16/1
 - 6. Álvar Núñez Cabeza de Vaca (16/12 08h30): item 6b2274102a601c22cedd3e90, foto 6b2274102a601c22cedd3e66, mini-mapa v86, categoria Desertos e grandes travessias. Fotos: monumento em Jerez (CC0) e mural da Praça Rio Iguaçu, Curitiba (CC BY-SA 4.0). Não há retrato da época. Testado nos dois temas: só o alt oculto do mapa. Desfazer: arquivar o item e voltar o rodapé para v85.
 - Pendência 4 vale também aqui: a legenda do mini mapa repete o título do mapa em cada trecho.
 
-Próximo: Victor Vescovo.
+- 7. Victor Vescovo (16/12 08h55): item 6b2279fbf058631b837b2ed5, foto 6b2279fbf058631b837b2ed0, mini-mapa v87, categoria Oceanos e navegação. Pessoa viva: sem retrato; fotos do submarino Limiting Factor e do fundo do Challenger Deep (CC BY-SA 4.0). Primeiro perfil de pessoa viva: o build agora omite a linha "Morte" quando morte=''. Testado nos dois temas: só o alt oculto do mapa. Desfazer: arquivar o item e voltar o rodapé para v86.
+- Pendência 5: no mapa de Vescovo, o globo abre centrado na África (centro do bbox mundial) e as rotas só aparecem ao girar ou no modo Plano; e a ficha chama as fossas de "Cidade". Ver se dá para abrir no Plano e usar outro rótulo.
+
+Próximo: Bill Stone.
 
 ## Regra do Alberto (16/12, 07h31) — duplas
 - Grandes exploradores que fizeram algo em dupla têm perfis SEPARADOS (cada um é uma personalidade e merece destaque próprio).
