@@ -74,3 +74,6 @@
 
 ## v97 (16/12, ~14h Brasília)
 - mini-mapa-v97.js = v96 + Hermann Buhl (hermann-buhl): pontos Innsbruck, Piz Badile, Nanga Parbat, Broad Peak e Chogolisa, sem rotas; e o rótulo dos lugares (cfg.mg) tenta direita, cima, baixo e só por último esquerda (na v96 o Popocatépetl ia para a esquerda, embaixo dos botões). Gerador: python3 ferramentas/mini/gerar_perfis.py 96 97 (os 14 perfis + buhl). Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v96.js.
+
+## v98 (16/12, ~14h25 Brasília)
+- mini-mapa-v98.js = v97 + Jerzy Kukuczka (jerzy-kukuczka; 15 pontos, sem rotas) + com cfg.mg os rótulos dos lugares são posicionados de oeste para leste (symbol-sort-key = longitude): o lugar mais a oeste escolhe primeiro e fica à direita do ponto, longe dos botões (na v97 o Popocatépetl ainda ia para a esquerda, embaixo dos botões, porque o Orizaba escolhia antes). Gerador: python3 ferramentas/mini/gerar_perfis.py 97 98 (14 perfis + buhl + kukuczka). Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v97.js.
