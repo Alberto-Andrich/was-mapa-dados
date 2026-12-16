@@ -13,3 +13,8 @@
 - v79 = v78 + (1) com o mapa em tela cheia, "Ler na página" fecha a tela cheia antes de rolar; (2) prefere o parágrafo do corpo ao da abertura (#inicio/cabeçalho). Gerador: ferramentas/mini/gerar_v79.py.
 - v80 = v79 + (3) nome com sigla entre parênteses ("São Bento do Sul (SC)") também é procurado sem a sigla; antes só achava a frase da estreia do filme e a página parava no documentário. Gerador: ferramentas/mini/gerar_v80.py.
 - Aplicada só em Mundo por Terra (página 6b079f60d5a645e8c1acc3ea), que estava na v68. Desfazer: voltar o script wasminimapa da página para 68.0.0. As outras páginas seguem nas versões delas.
+
+## v81 (16/12/2026) — mapa da WAS no perfil novo de Hercule Florence
+- = v80 + config do slug hercule-florence (rota do Rio a Belém pela expedição Langsdorff, pontos Rio, Campinas, Porto Feliz, Cuiabá, Diamantino, Salto Augusto, Santarém, Belém).
+- Gerador reutilizável: ferramentas/mini/gerar_perfis.py <base> <nova> <perfis...> (lê perfis/*.py, campo mapa.spec).
+- Usado pelo rodapé do modelo Grandes exploradores (antes v77). Desfazer: voltar a linha do mini mapa do modelo para v77.
