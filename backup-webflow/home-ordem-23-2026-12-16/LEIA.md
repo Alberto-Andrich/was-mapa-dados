@@ -36,3 +36,11 @@ Cores: ciclo de 3 do script recalculado sobre a ordem nova (regra de ouro: nunca
 Rodapé da Home (código livre, página 64deae254b5dc28b31804160): só o comentário e o src do rodízio mudaram (2.1.1 -> 2.2.0). Cópia de antes: rodape-home-antes.json.
 
 Desfazer: no rodapé da Home, voltar o src para https://was-mapa-dados.albertoandrich.workers.dev/v1/home/rodizio-capas-2.1.1.js e publicar só o espelho.
+
+## Publicação e teste (11h00)
+- 10h58: rodapé com 2.2.0 e espelho publicado (só webflow.io). Ordem conferida na home do espelho pelo data-rodizio; cores 1·2·3 em ciclo, nenhum vizinho igual (Linha do tempo também).
+- Verificador de contraste: escuro zero itens; claro: a dica "Use as setas para ver outros perrengues" (.pgh-dica) ficou 4,46 porque Perrengues caiu na Cor 1, e o H1 invisível (.so-leitor, falso positivo).
+
+## 2.2.1 (11h05) = 2.2.0 + .pgh-dica #4a5361 no tema claro
+Testada com o CSS injetado na home do espelho: claro e escuro sem itens (só o falso positivo do .so-leitor). O src do rodapé foi trocado para 2.2.1 SEM publicar de novo (uma publicação por tarefa): vale na próxima publicação do espelho.
+Desfazer: src do rodapé para rodizio-capas-2.2.0.js (só o ajuste de contraste) ou 2.1.1.js (ordem anterior).
