@@ -1,0 +1,20 @@
+# Perfis novos de Grandes exploradores (lista aprovada em 16/12/2026)
+
+Regra do Alberto (16/12, 07h01): fazer um perfil atrás do outro, sem perguntar; cada perfil com o mapa da WAS (mini mapa interativo,
+rotas e pontos do perfil); fotos só em Creative Commons ou domínio público, com crédito; dúvida vai para a fila de pendências (abaixo) e o trabalho segue.
+
+## Como cada perfil é feito
+1. ferramentas/exploradores/perfis/<nome>.py (dados nas 4 línguas, campo mapa.spec com rotas e pontos).
+2. Fotos do Commons: linha em ferramentas/fotos-leves/commons-recortes.txt -> workflow "Recortes avulsos" grava v1/leves-h/<chave>-1600/-960.webp.
+3. python3 ferramentas/exploradores/build.py <nome> -> payloads em backup-webflow/exploradores-2026-12-13/<slug>-<lg>.json e SVG de reserva.
+4. Item no CMS (coleção 6b0837c0a87db1ef502abe95) nas 4 línguas.
+5. Mapa da WAS: python3 ferramentas/mini/gerar_perfis.py <base> <nova> <perfis...>; rodapé do modelo (página 6b0837c0a87db1ef502abea0) passa para a versão nova.
+6. Publicação só no espelho; conferência por amostragem (1 página), temas claro e escuro, verificador de contraste.
+Desfazer um perfil: arquivar o item (não apagar). Desfazer o mapa: voltar o rodapé do modelo para a versão anterior.
+
+## Feitos
+- Hercule Florence — item 6b22633398c300e6ac7330b7, slug hercule-florence, foto 6b22633398c300e6ac7330b2. Mini mapa v81 (modelo exploradores: v77 -> v81). Conferido 16/12 07h20: mapa da WAS carregado, verificador sem itens novos nos dois temas (só o texto oculto do mapa, já conhecido).
+
+## Pendências para perguntar depois
+1. Florence: o único retrato livre é uma foto pequena (340 x 462 px, c. 1875). Há uma pintura de Sílvia Basílio de Matos no Centro de Memória da Unicamp, mas sem licença clara. Fica a foto pequena até haver opção melhor.
+2. Florence: rota da expedição ainda não está no Mapa da aventura (mapa-rotas.json não tem a expedição Langsdorff). Sugerir criar a rota "Expedição Langsdorff" no mapa principal.

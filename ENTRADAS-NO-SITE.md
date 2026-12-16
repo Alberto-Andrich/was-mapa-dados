@@ -668,3 +668,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12 23h05 · Home · rodízio das capas 2.0.0 (ordem nova, Auroras e Astrofotografia na home, 4 línguas) · backup-webflow/rodizio-capas-2026-12-15/LEIA.md
 - 15/12 23h30 · Home · cores de fundo em ciclo de 3 (rodízio 2.0.1) · backup-webflow/rodizio-capas-2026-12-15/LEIA.md
 - 15/12 23h45 · Home · Galeria: montagem do cume do Carstensz fora do mosaico (rodízio 2.0.3) · backup-webflow/rodizio-capas-2026-12-15/LEIA.md
+- 16/12 07h20: Grandes exploradores — perfil novo "Hercule Florence" (item 6b22633398c300e6ac7330b7, slug hercule-florence), 4 línguas, retrato c. 1875 e Salto Augusto (1828), domínio público. Mapa da WAS: mini-mapa v81 no rodapé do modelo Grandes exploradores (era v77). Ver backup-webflow/exploradores-novos-2026-12-16/LEIA.md. Desfazer: arquivar o item; voltar o rodapé para v77. Só espelho.
