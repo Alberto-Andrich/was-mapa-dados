@@ -58,3 +58,6 @@
 
 ## v93 (16/12, 12h55 Brasília)
 - mini-mapa-v93.js = v92 + Lynne Cox (lynne-cox): quatro nados com traçados curtos e aproximados — Pequena→Grande Diomedes no Estreito de Bering (7/8/1987; longitudes >180 como em Nellie Bly), Dover→Cap Gris-Nez (1972/1973), Estreito de Cook (4/2/1975), navio→praia em Neko Harbour (15/12/2002); ponto Los Alamitos (Califórnia); bbox -125 a 200 / -70 a 70. Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v92.js.
+
+## v94 (16/12, 13h15 Brasília)
+- mini-mapa-v94.js = v93 + Felicity Aston (felicity-aston): travessia solo da Antártida (25/11/2011–23/1/2012), plataforma de Ross/geleira Leverett → Polo Sul → montes Thiel → Hercules Inlet (traçado aproximado); pontos Geleira Leverett, Polo Sul, Montes Thiel, Hercules Inlet e Rothera; spec polar sul (raio 25), como Lincoln Ellsworth. Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v93.js.
