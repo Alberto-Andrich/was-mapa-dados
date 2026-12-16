@@ -36,3 +36,7 @@
 ## mini-mapa-v86.js (16/12/2026, ~08h30)
 - Base v85 + perfil `alvar-nunez-cabeza-de-vaca` (1528–1536: Tampa → Galveston → Culiacán → Cidade do México; 1541–1542: Ilha de Santa Catarina → Cataratas do Iguaçu → Assunção).
 - Desfazer: voltar o rodapé do modelo de exploradores para v85.
+
+## mini-mapa-v87.js (16/12/2026, ~08h55)
+- Base v86 + perfil `victor-vescovo` (Five Deeps 2018–2019: Porto Rico → Sandwich do Sul → Java → Challenger Deep; Molloy Deep no Ártico. Linhas = ligação aproximada).
+- Desfazer: voltar o rodapé do modelo de exploradores para v86.
