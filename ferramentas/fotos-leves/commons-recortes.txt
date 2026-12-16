@@ -29,3 +29,6 @@ Sistema Huautla.jpg | 0,0,1,1 | stone-huautla-rapel
 Sistema Huautla 2.jpg | 0,0,1,1 | stone-huautla-poco
 Col Charles Lindbergh, original, hec.21329.jpg | 0,0,1,1 | lindbergh-original-inteira
 Col Charles Lindbergh, original, hec.21329.jpg | 0.17,0.11,0.77,0.685 | lindbergh-retrato-rosto
+# 16/12: Nellie Bly — retrato c. 1890 por H. J. Myers (LoC cph.3b22819, domínio público); jogo Round the World with Nellie Bly, 1890 (domínio público)
+Nellie Bly 2.jpg | 0,0,1,1 | bly-retrato-1890
+Round the world with Nellie Bly 1890.jpg | 0,0,1,1 | bly-jogo-1890
