@@ -14,11 +14,12 @@ Desfazer um perfil: arquivar o item (não apagar). Desfazer o mapa: voltar o rod
 
 ## Feitos
 - Hercule Florence — item 6b22633398c300e6ac7330b7, slug hercule-florence, foto 6b22633398c300e6ac7330b2. Mini mapa v81 (modelo exploradores: v77 -> v81). Conferido 16/12 07h20: mapa da WAS carregado, verificador sem itens novos nos dois temas (só o texto oculto do mapa, já conhecido).
+- Euclides da Cunha — item 6b2265c258f7983692d3a01d, slug euclides-da-cunha, foto 6b2265c258f7983692d3a018. Mini mapa v82. Conferido 16/12 07h35 (mapa da WAS e verificador nos dois temas).
 
 ## Pendências para perguntar depois
-1. Florence: o único retrato livre é uma foto pequena (340 x 462 px, c. 1875). Há uma pintura de Sílvia Basílio de Matos no Centro de Memória da Unicamp, mas sem licença clara. Fica a foto pequena até haver opção melhor.
+1. [RESOLVIDO 07h24: usar o que tem] Florence: o único retrato livre é uma foto pequena (340 x 462 px, c. 1875). Há uma pintura de Sílvia Basílio de Matos no Centro de Memória da Unicamp, mas sem licença clara. Fica a foto pequena até haver opção melhor.
 2. Florence: rota da expedição ainda não está no Mapa da aventura (mapa-rotas.json não tem a expedição Langsdorff). Sugerir criar a rota "Expedição Langsdorff" no mapa principal.
-3. Duplas da lista (Tharp e Heezen, B. Piccard e Jones, Mallory e Irvine, Herzog e Lachenal): um perfil para a dupla ou um para cada pessoa? Vão para o fim da fila até a resposta.
+3. [RESOLVIDO 07h25: perfis separados; cada perfil menciona o parceiro com link e, se possível, uma foto da dupla] Duplas da lista (Tharp e Heezen, B. Piccard e Jones, Mallory e Irvine, Herzog e Lachenal): um perfil para a dupla ou um para cada pessoa? Vão para o fim da fila até a resposta.
 
 ## Fila (lista de 28 do Alberto, em lista-28-do-alberto.txt; depois as 43 sugestões aprovadas)
-Ordem: a da lista, com as duplas no fim. Próximo: Euclides da Cunha.
+Ordem: a da lista, com as duplas no fim. Próximo: Emilie Snethlage.
