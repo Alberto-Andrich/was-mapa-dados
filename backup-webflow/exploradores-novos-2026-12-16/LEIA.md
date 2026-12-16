@@ -52,3 +52,4 @@ Ordem: a da lista, com as duplas no fim. - 4. Alexandre Rodrigues Ferreira (16/1
 - Pendente: conferência claro/escuro da página.
 
 Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
+- 16/12 10h48 Bill Stone conferido no espelho: claro e escuro sem alertas; mini mapa v88 carrega.
