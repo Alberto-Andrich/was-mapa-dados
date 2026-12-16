@@ -24,3 +24,7 @@
 
 ## v83 (16/12/2026) — mapa da WAS no perfil de Emilie Snethlage
 - = v82 + config do slug emilie-snethlage (travessia Xingu–Tapajós de 1909; Belém, foz do Iriri, alto Curuá, alto Jamanxim, Itaituba, Santarém, Porto Velho). Rodapé do modelo Grandes exploradores: v82 -> v83. Desfazer: voltar para v82.
+
+## mini-mapa-v84.js (16/12/2026, ~08h00)
+- Base v83 + perfil `alexandre-rodrigues-ferreira` (Viagem Filosófica 1783–1792: Belém → Rio Negro/Barcelos, rio Branco, Madeira/Guaporé → Vila Bela → Cuiabá → Pantanal).
+- Desfazer: voltar o rodapé do modelo de exploradores para v83.
