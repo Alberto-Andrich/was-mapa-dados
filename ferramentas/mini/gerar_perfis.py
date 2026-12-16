@@ -58,6 +58,19 @@ for m in mods:
     # rotas que ocupam mais de meio mundo não cabem num hemisfério do globo: abrem no Plano (cfg.pl), com tudo à vista
     if 'pol' not in e and arco(sp) > 180: e['pl'] = 1
     CFG[P['slug']] = [e]; print('+', P['slug'])
+# 16/12 (correção de mapas): projeção polar gravada como 'globo': 2 (aqui e no gerar_v77) deixava o mini mapa sem centro
+# (abria na África) e com o hemisfério errado (ficha vazia). Toda config com globo que não é [lon, lat] passa a ter
+# globo = [média circular das longitudes, latitude média com |lat| entre 65 e 85] dos pontos e rotas.
+import math
+for k_, v_ in CFG.items():
+    for e_ in (v_ if isinstance(v_, list) else [v_]):
+        if isinstance(e_, dict) and 'globo' in e_ and not isinstance(e_['globo'], list):
+            xy = [q[:2] for q in e_.get('pts', [])] + [q for l_ in e_.get('lin', []) for q in l_['p']]
+            if not xy: continue
+            lo_ = math.degrees(math.atan2(sum(math.sin(math.radians(x)) for x, y in xy), sum(math.cos(math.radians(x)) for x, y in xy)))
+            la_ = sum(y for x, y in xy) / len(xy)
+            e_['globo'] = [round(lo_, 1), round(math.copysign(min(85, max(abs(la_), 65)), la_), 1)]
+            print('globo', k_, e_['globo'])
 out = src[:a] + json.dumps(CFG, ensure_ascii=False, separators=(',', ':')) + src[fim:]
 out = out.replace('/* WAS · mini mapa interativo · ', f'/* WAS · mini mapa interativo · v{nova} (16/12/2026): = v{base} + mapas de perfis novos ({", ".join(mods)}). Antes: ', 1)
 open(f'v1/mini/mini-mapa-v{nova}.js', 'w', encoding='utf8').write(out)
