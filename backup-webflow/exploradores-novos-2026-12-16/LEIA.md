@@ -15,7 +15,7 @@ Desfazer um perfil: arquivar o item (não apagar). Desfazer o mapa: voltar o rod
 ## Feitos
 - Hercule Florence — item 6b22633398c300e6ac7330b7, slug hercule-florence, foto 6b22633398c300e6ac7330b2. Mini mapa v81 (modelo exploradores: v77 -> v81). Conferido 16/12 07h20: mapa da WAS carregado, verificador sem itens novos nos dois temas (só o texto oculto do mapa, já conhecido).
 - Euclides da Cunha — item 6b2265c258f7983692d3a01d, slug euclides-da-cunha, foto 6b2265c258f7983692d3a018. Mini mapa v82. Conferido 16/12 07h35 (mapa da WAS e verificador nos dois temas).
-- Emilie Snethlage — item 6b2268a5f8f1cf08e326f839, slug emilie-snethlage, foto 6b22698d4a17539a48c4aca0. Mini mapa v83.
+- Emilie Snethlage — item 6b2268a5f8f1cf08e326f839, slug emilie-snethlage, foto 6b22698d4a17539a48c4aca0. Mini mapa v83. Conferido 07h50 (mapa da WAS; verificador achou anos da linha do tempo e legenda com pouco contraste em fundo dw-alt, corrigido no rodapé do modelo; depois zero itens nos dois temas).
 
 ## Pendências para perguntar depois
 1. [RESOLVIDO 07h24: usar o que tem] Florence: o único retrato livre é uma foto pequena (340 x 462 px, c. 1875). Há uma pintura de Sílvia Basílio de Matos no Centro de Memória da Unicamp, mas sem licença clara. Fica a foto pequena até haver opção melhor.
