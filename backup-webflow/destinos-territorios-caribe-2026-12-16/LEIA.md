@@ -94,6 +94,15 @@ Coleção Destinos `6b0837c81c01a8c7356ac72e`, continente América Central e Car
 - Espelho publicado ~12h43 (404 por alguns minutos; a URL limpa seguiu em cache 404, com ?v= abriu). /destinations/shoal-bay-anguilla: escuro sem alertas; claro acusou nav, "Compartilhar" e "Enviar uma correção" na 1ª medição (transição), 1,5 s depois verificador sem alertas nos dois temas. Tema resetado.
 - Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
 
+### Soufrière Hills e Plymouth (Montserrat), 16/12 12h58
+- Item `6b22b2c4854014c8df85198d`, slug `soufriere-hills-montserrat`, PT/EN/ES/FR, categoria Vulcões/Volcanoes/Volcanes/Volcans, ícone vulcão. Gerador `gerador/e13.py`; payloads `soufriere-hills-montserrat-{pt,en,es,fr}.json` e `soufriere-hills-montserrat-pt-criacao.json`. Foto: asset `6b22b2c3854014c8df85196b` (Andrew Shiva / Wikipedia, CC BY-SA 4.0); imagem vista antes do alt (vista aérea de 2007, rocha cinzenta sem vegetação, vapor e nuvens).
+- Antes de criar, conferi slug/nome com "montserr", "soufriere" e "plymouth": só existiam La Soufrière (Guadalupe) e La Soufrière e Tobago Cays (São Vicente).
+- Explorador no destino: Colombo `6b0856235f93b80c34cee04c` (Wikipedia: passou pela ilha em novembro de 1493 e a chamou de Santa María de Montserrate). Campo do explorador NÃO alterado (pendência).
+- Segurança: o texto NÃO dá nível de perigo nem situação atual. Diz que a zona de exclusão e as regras mudam, que é preciso consultar o MVO e as autoridades, e que entrar na zona V sem autorização é proibido. Nomes "Daytime Entry Zone"/"Exclusion Zone" são do sistema antigo; o atual (desde 1/8/2008) é o Hazard Level System, níveis 0–5, zonas A, B, C, F, V e marítimas E, W (gov.uk e MVO 2008).
+- Fontes: MVO 1998 (avaliação de risco: 19 mortos em 25/6/1997, todos dentro da zona contra o aviso); gov.uk (zonas, níveis 0–5, sirenes testadas ao meio-dia, vigilância 24 h); Wikipedia Soufrière Hills (18/7/1995, 1.050 m, Chances Peak 915 m, Bramble destruído, 2/3 da população saíram, fev/2010); Wikipedia Plymouth (evacuações ago/1995 e 3/4/1996, ago/1997 destruição, capital de jure, Brades, Little Bay); Wikipedia Montserrat (Colombo 1493, irlandeses 1632, Alliouagana, Hugo 1989, aeroporto John A. Osborne 2005, ferry parado em 2020, Jack Boy Hill, Garibaldi Hill); Visit Montserrat (Jack Boy Hill e aeroporto enterrado); Lonely Planet (documentário de 18 min). Smithsonian GVP só como referência (não foi aberto). Preço e horário do MVO: não confirmados. Ferry: "confirme se voltou". Visitas guiadas à zona V: "não confirmado para hoje".
+- Espelho publicado ~12h53 (abriu de primeira com ?v=). /destinations/soufriere-hills-montserrat: escuro sem alertas; claro acusou links/botões na 2ª medição (transição) e o retrato lazy de Colombo (falso positivo); medição manual 1,6 s depois: texto rgb(26,29,33) sobre rgb(247,245,240) no claro e branco/rgb(230,230,230) sobre preto no escuro. Tema resetado.
+- Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
+
 ## Como desfazer
 Nunca apagar. Marcar o item `6b2280f84231a8ce5061c5c2` como rascunho (isDraft true) nas 4 línguas e republicar só o espelho.
 
@@ -118,9 +127,9 @@ Todas em `ferramentas/fotos-leves/commons-capas.txt` → `v1/leves-h/<chave>-160
 | Bonaire (feito) | Bonaire National Marine Park | Shore Diving Bonaire (223112289).jpeg | Kris Mikael Krister, CC BY 3.0 | Shore_Diving_Bonaire__223112289_-f74a367b |
 | São Martinho (feito) | Réserve naturelle (Tintamarre) e Pic Paradis | Tintamarre Island.jpg | maggieandcharles (Flickr), CC BY-SA 2.0 (reserva: Pic Paradis.jpg, Emile Traendlin, CC BY-SA 4.0) | Tintamarre_Island-966a1d3b |
 | Anguilla (feito) | Shoal Bay | Anguilla Shoal Bay is the BEST beach in the Caribbean. - panoramio.jpg | onj, CC BY 3.0 | Anguilla_Shoal_Bay_is_the_BEST_beach_in_the_Caribbean__-_pan-e64320f7 |
-| Montserrat | Soufrière Hills (zona de exclusão) | Soufrière Hills volcano (Aerial views, Montserrat, 2007) 01.jpg | Andrew Shiva / Wikipedia (Godot13), CC BY-SA 4.0 | Soufri_re_Hills_volcano__Aerial_views__Montserrat__2007__01-c0ba0b14 |
+| Montserrat (feito) | Soufrière Hills (zona de exclusão) | Soufrière Hills volcano (Aerial views, Montserrat, 2007) 01.jpg | Andrew Shiva / Wikipedia (Godot13), CC BY-SA 4.0 | Soufri_re_Hills_volcano__Aerial_views__Montserrat__2007__01-c0ba0b14 |
 
 Obs.: as capas de Stingray City, Grace Bay, Trunk Bay, The Baths e Tintamarre entraram no commit 694046d0; conferir o deploy do Worker antes de usar.
 
 ## Pendências
-- 4 territórios ainda sem destino (Cayman, Turks e Caicos, Ilhas Virgens Americanas, Ilhas Virgens Britânicas, Guadalupe, Martinica, Aruba, Curaçao e Bonaire feitos) (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
+- Os 12 territórios da tabela estão completos (Cayman, Turks e Caicos, Ilhas Virgens Americanas, Ilhas Virgens Britânicas, Guadalupe, Martinica, Aruba, Curaçao, Bonaire, São Martinho, Anguilla e Montserrat), todos no espelho; domínio oficial não publicado. Pendente: campo `lugares-por-onde-passou` de Colombo não atualizado (regra de convivência).
