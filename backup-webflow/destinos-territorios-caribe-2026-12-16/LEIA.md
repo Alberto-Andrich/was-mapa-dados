@@ -51,6 +51,13 @@ Coleção Destinos `6b0837c81c01a8c7356ac72e`, continente América Central e Car
 - Espelho publicado ~11h21. /destinations/la-soufriere-guadeloupe: verificador escuro sem alertas; claro só acusou o alt do retrato de Colombo não carregado (falso positivo conhecido). Tema resetado.
 - Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
 
+### Montagne Pelée (Martinica), 16/12 11h32
+- Item `6b229f903c313292a8bb7a85`, slug `montagne-pelee` (conferido antes: nenhum slug com "pel" ou "martin"), PT/EN/ES/FR, categorias Vulcões, Trekking (Volcanoes / Volcanes / Volcans, Trekking), ícone vulcão. Gerador `gerador/e07.py`; payloads `montagne-pelee-{pt,en,es,fr}.json` e `montagne-pelee-pt-criacao.json`. Foto: asset `6b229f903c313292a8bb7a7e` (Montagne Pelée.JPG, Eugénie Peigné, CC BY-SA 3.0); imagem vista antes do alt (vulcão ao entardecer, topo laranja, nuvens rosadas, canaviais, morro de mata, capim em primeiro plano).
+- Explorador no destino: Colombo `6b0856235f93b80c34cee04c` (avistou a ilha em 1493, desembarcou em 15/6/1502). Campo do explorador NÃO alterado (pendência).
+- Fontes: UNESCO decisão 45 COM 8B.4 (inscrição 2023, 13.980 ha, duas partes, 1.397 m, critérios viii e x); ecologie.gouv.fr (12% da ilha, todos os tipos florestais, 90% das árvores endêmicas das Pequenas Antilhas); UICN World Heritage Outlook (referência mundial de vulcões de subducção); IPGP/OVSM (vigilância confiada ao IPGP em 1946; primeiro observatório após 1902; boletins semanais/mensais); Wikipedia Mount Pelée (8/5/1902, 29–30 mil mortos, três sobreviventes conhecidos com Sylbaris, erupção 1929–1932 com evacuação imediata); IRMA (Saint-Pierre com 28 mil hab., lahar de 5/5 com 25 mortos na usina Guérin, erupção mais mortal do séc. XX); Hérodote (tipo "peleano"); Wikipedia Martinique (Madiana/Madinina, Colombo 1493/1502, Saint-Pierre 1635, abolição 1848, departamento 1946, aeroporto Aimé Césaire, capital para Fort-de-France); Météo-France Martinique (carême meados jan–abr, hivernage jun–nov com ciclones); Routard (Aileron a partir de Morne-Rouge, Grande Savane, Beauséjour; museus e mergulho em Saint-Pierre); Lonely Planet (Aileron ~7 km ida e volta, 4 h, 600 m). Nenhum nível de alerta citado; o texto manda consultar OVSM-IPGP e autoridades. Taxa: "não confirmado". Ficaram fora: nome "Pelée" (etimologia só em fontes fracas), cume "Le Chinois", Caldeira.
+- Espelho publicado ~11h31 (primeiro acesso deu 404 por propagação; ok ~40 s depois). /destinations/montagne-pelee: escuro sem alertas; claro acusou links do sumário, botões e retrato de Colombo, mas após 1,5 s os links e o botão "Enviar uma correção" estão rgb(26,29,33) sobre claro (falsos positivos de transição; retrato lazy não carregado). Tema resetado.
+- Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
+
 ## Como desfazer
 Nunca apagar. Marcar o item `6b2280f84231a8ce5061c5c2` como rascunho (isDraft true) nas 4 línguas e republicar só o espelho.
 
@@ -80,4 +87,4 @@ Todas em `ferramentas/fotos-leves/commons-capas.txt` → `v1/leves-h/<chave>-160
 Obs.: as capas de Stingray City, Grace Bay, Trunk Bay, The Baths e Tintamarre entraram no commit 694046d0; conferir o deploy do Worker antes de usar.
 
 ## Pendências
-- 6 territórios ainda sem destino (Cayman, Turks e Caicos, Ilhas Virgens Americanas, Ilhas Virgens Britânicas e Guadalupe feitos) (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
+- 6 territórios ainda sem destino (Cayman, Turks e Caicos, Ilhas Virgens Americanas, Ilhas Virgens Britânicas, Guadalupe e Martinica feitos) (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
