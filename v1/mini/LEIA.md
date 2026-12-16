@@ -71,3 +71,6 @@
 ## v96 (16/12, ~13h40 Brasília) — ajustes depois da conferência da v95
 - mini-mapa-v96.js = v95 + (1) com cfg.mg, o rótulo de cada lugar muda de lado (esquerda/direita/cima/baixo) em vez de sumir quando bate em outro — o Popocatépetl sumia ao lado do Orizaba (Annie Peck); (2) trecho único ganha nome "A → B" pelos pontos (Florence, Euclides, Snethlage, Ederle, Aston), em vez de repetir o título que já aparece em "lugares citados" na legenda. Ponto mais próximo agora com longitude corrigida pela latitude (Aston, perto do polo).
 - Gerador: python3 ferramentas/mini/gerar_perfis.py 95 96 (os mesmos 14 perfis). Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v95.js (ou v94 para desfazer tudo de hoje à tarde).
+
+## v97 (16/12, ~14h Brasília)
+- mini-mapa-v97.js = v96 + Hermann Buhl (hermann-buhl): pontos Innsbruck, Piz Badile, Nanga Parbat, Broad Peak e Chogolisa, sem rotas. Gerador: python3 ferramentas/mini/gerar_perfis.py 96 97 (os 14 perfis + buhl). Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v96.js.
