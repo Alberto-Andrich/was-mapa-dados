@@ -74,3 +74,15 @@ Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
 - Pendência 7: a licença das duas fotos não foi lida na página do Commons (o Commons está bloqueado nesta sessão); as duas são anteriores a 1929 e vêm da LoC/Commons, mas vale abrir as páginas e confirmar a marca de domínio público.
 - Pendência 8 (menor): o item PT usa a foto do retrato pelo Worker no corpo (criado antes do fileId); EN/ES/FR usam o CDN. As duas URLs funcionam.
 - Pendência 4 também aqui (legenda do mini mapa repete o título em cada trecho). No mapa da WAS, o rótulo Popocatépetl fica perto da borda esquerda no zoom inicial.
+
+## 11. Gertrude Ederle (11h56 Brasília)
+- Item 6b22a4800cdfccb6b2743894 (pt/en/es/fr), slug gertrude-ederle, categoria Oceanos e navegação. foto fileId 6b22a4800cdfccb6b274388f.
+- Fotos (licença lida na API do Commons pelo navegador embutido: LicenseShortName "Public domain" nas duas): "Gertrude Ederle.jpg" (Bain News Service, LoC; ela nadando, rosto em evidência, sem recorte) e "Gertrude Ederle parade NYWTS.jpg" (desfile na Broadway, 27/08/1926, fotógrafo do New York World-Telegram and the Sun).
+- Mapa: bbox 0,95–2,15 / 50,74–51,32 (Estreito de Dover); curva aproximada Cap Gris-Nez → Kingsdown; pontos Dover e Calais. No SVG de reserva a costa é grosseira (Natural Earth) e Dover cai no mar; no mapa da WAS (satélite) fica certo.
+- Certezas: tempo (14 h 39 oficial; 14 h 31/14 h 34 na imprensa), largada 7h05/7h08, distância nadada (~35 milhas), Kingsdown x Deal, motivo da retirada em 1925, ano de nascimento (1905 pela certidão; 1906 em muitas fontes).
+- Botões: Amelia Earhart (também mulher recordista dos anos 1920, desfile em Nova York) e lista. Lynne Cox e Matthew Webb não têm perfil.
+- Correção no build.py: a elisão francesa ("de Ederle" -> "d’Ederle") pegava "Gertrude Ederle" e gerava "Gertrud’Ederle"; agora usa limite de palavra (\b). Não afeta perfis anteriores (nenhum tinha nome terminado em "de" antes do nome curto com vogal).
+- Mini mapa v91 no rodapé do template. Espelho publicado ~11h54.
+- Conferido 11h56: verificador sem itens no claro e no escuro; #mapa com canvas e src mini-mapa-v91.js; as duas fotos carregam (1600 px).
+- Desfazer: isDraft true no item (4 línguas); rodapé voltar para v90.
+- Pendência 9 (menor): Lynne Cox e Matthew Webb seriam bons perfis para ligar a este (nadadores do canal).
