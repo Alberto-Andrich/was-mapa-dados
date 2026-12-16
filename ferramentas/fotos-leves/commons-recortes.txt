@@ -28,3 +28,4 @@ Challenger Deep Dive 071222 by V Vescovo in DSV Limiting Factor - Southern Wall 
 Sistema Huautla.jpg | 0,0,1,1 | stone-huautla-rapel
 Sistema Huautla 2.jpg | 0,0,1,1 | stone-huautla-poco
 Col Charles Lindbergh, original, hec.21329.jpg | 0,0,1,1 | lindbergh-original-inteira
+Col Charles Lindbergh, original, hec.21329.jpg | 0.17,0.11,0.77,0.685 | lindbergh-retrato-rosto
