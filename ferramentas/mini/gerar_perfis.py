@@ -35,6 +35,8 @@ JS = [("c.t==='cid'?t('Cidade'):", "c.t==='cid'?(lo(S.cfg.tk)||t('Cidade')):"),
        "const ex=cfg.mg?[56,48]:[0,0];// 16/12: cfg.mg = margem extra para os botões (esq.) e os rótulos (dir.)\n  const z=Math.min(Math.max(10,(cfg.mz||11)-1),Math.log2(Math.min(Math.max(80,w-2*pad-ex[0]-ex[1])/(512*dx/360),(h-2*pad)/(512*dy))));const zz=Math.max(map.getMinZoom()+(M.plano?0:1),z);\n  return {center:[(bb[0]+bb[1])/2-(ex[0]-ex[1])/2*360/(512*Math.pow(2,zz)),yLat((mercY(bb[2])+mercY(bb[3]))/2)],zoom:zz}}")]
 # 16/12 v96: com cfg.mg o rótulo do lugar muda de lado em vez de sumir (ex.: Popocatépetl ao lado do Orizaba)
 JS.append(("map.addLayer({id:'ct-n',type:'symbol',source:'ct',minzoom:(cfg.globo||cfg.pl||cfg.nm)?0:4.5,layout:{'text-field':['get','n'],'text-font':['Open Sans Semibold'],'text-size':12,'text-anchor':'left','text-offset':[0.9,0],'text-optional':true}", "map.addLayer({id:'ct-n',type:'symbol',source:'ct',minzoom:(cfg.globo||cfg.pl||cfg.nm)?0:4.5,layout:cfg.mg?{'text-field':['get','n'],'text-font':['Open Sans Semibold'],'text-size':12,'text-variable-anchor':['left','right','top','bottom'],'text-radial-offset':0.9,'text-justify':'auto','text-optional':true}:{'text-field':['get','n'],'text-font':['Open Sans Semibold'],'text-size':12,'text-anchor':'left','text-offset':[0.9,0],'text-optional':true}"))
+# 16/12 v97: tenta o rótulo à direita, depois em cima e embaixo; à esquerda só por último (à esquerda ficam os botões do mapa)
+JS.append(("'text-variable-anchor':['left','right','top','bottom']", "'text-variable-anchor':['left','top','bottom','right']"))
 for a_, b_ in JS:
     if b_ not in src:
         assert src.count(a_) == 1, a_[:40]
