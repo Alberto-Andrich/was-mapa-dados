@@ -1,0 +1,28 @@
+ * Hercule Florence (França/Brasil, 1804–1879): Artista e inventor que documentou visualmente e sonoramente a expedição Langsdorff pelo interior do Brasil (1825–1829), inventando independentemente a photographie em Campinas e criando a zoofonia.
+ * Euclides da Cunha (Brasil, 1866–1909): Engenheiro e cartógrafo que liderou a Comissão Brasileiro-Peruana de Reconhecimento do Alto Purus (1904–1905), mapeando uma das fronteiras mais remotas da Amazônia.
+ * Emilie Snethlage (Alemanha/Brasil, 1868–1929): Ornitóloga e naturalista que dirigiu o Museu Paraense Emílio Goeldi e realizou expedições solitárias por rios amazônicos pouco mapeados (Xingu, Tapajós, Iriri).
+ * Alexandre Rodrigues Ferreira (Brasil/Portugal, 1756–1815): Naturalista baiano que comandou a Viagem Filosófica (1783–1792), percorrendo quase 40.000 km pela Amazônia e Mato Grosso para catalogar fauna, flora e povos indígenas.
+ * Hiram Bingham (Estados Unidos, 1875–1956): Explorador e acadêmico que liderou as expedições de Yale aos Andes peruanos, revelando Machu Picchu ao mundo científico em 1911.
+ * Alvar Núñez Cabeza de Vaca (Espanha, c. 1490–1559): Sobrevivente de naufrágio que atravessou a pé o sul da América do Norte durante oito anos e, depois, liderou a travessia terrestre da costa de Santa Catarina até Assunção, descobrindo as Cataratas do Iguaçu para os europeus (1542).
+ * Marie Tharp e Bruce Heezen (Estados Unidos): Dupla fundamental da cartografia oceânica moderna, responsável pelo primeiro mapa científico do assoalho do Oceano Atlântico (1957), revelando a Dorsal Mesoatlântica e provando a deriva continental.
+ * Victor Vescovo (Estados Unidos, 1966–): Explorador contemporâneo que completou o Five Deeps Expedition (atingindo o ponto mais profundo de todos os cinco oceanos no submersível Limiting Factor) além do Explorers Grand Slam.
+ * Bertrand Piccard e Brian Jones (Suíça/Reino Unido): Completaram a primeira volta ao mundo sem escalas em balão (Breitling Orbiter 3, 1999), além de Piccard ter liderado a volta ao mundo em avião solar (Solar Impulse 2).
+ * Bill Stone (Estados Unidos, 1952–): Engenheiro aeroespacial e espeleólogo de exploração extrema, pioneiro em rebreathers de circuito fechado e mapeamento 3D autônomo em sistemas abissais como Huautla e Chevé (México).
+ * Nellie Bly (Estados Unidos, 1864–1922): Jornalista investigativa que deu a volta ao mundo sozinha em 72 dias (1889–1890), quebrando o recorde fictício de Júlio Verne sem acompanhantes.
+ * Annie Smith Peck (Estados Unidos, 1850–1935): Montanhista e acadêmica que realizou a primeira ascensão do pico norte do Huascarán, nos Andes peruanos, em 1908, aos 58 anos.
+ * Gertrude Ederle (Estados Unidos, 1905–2003): Primeira mulher a atravessar o Canal da Mancha a nado (1926), batendo em quase duas horas o recorde masculino da época.
+ * Beryl Markham (Reino Unido/Quênia, 1902–1986): Piloto pioneira na África Oriental e primeira pessoa a cruzar o Atlântico Norte sozinha de leste para oeste (contra os ventos predominantes), da Inglaterra à América do Norte, em 1936.
+ * Lynne Cox (Estados Unidos, 1957–): Nadadora de águas gélidas que cruzou o Estreito de Bering a nado (1987, a 3,3 °C) e nadou mais de uma milha nas águas da Antártica sem roupa térmica.
+ * Felicity Aston (Reino Unido, 1978–): Primeira mulher a atravessar a Antártica sozinha esquiando sem apoio motorizado (2012), em uma jornada de 1.744 km em 59 dias.
+ * George Mallory e Andrew Irvine (Reino Unido): Protagonistas das expedições britânicas ao Everest nos anos 1920, desaparecidos perto do cume em 1924.
+ * Maurice Herzog e Louis Lachenal (França): Primeiros seres humanos a escalar uma montanha acima de 8.000 metros (o Annapurna, em 3 de junho de 1950).
+ * Hermann Buhl (Áustria, 1924–1957): Realizou a primeira ascensão do Nanga Parbat (1953) em estilo alpino solo e sem oxigênio suplementar.
+ * Jerzy Kukuczka (Polônia, 1948–1989): Segundo ser humano a escalar todos os 14 picos acima de 8.000 metros, abrindo dez rotas novas e quatro primeiras invernais em menos de oito anos.
+ * Nirmal Purja (Nepal, 1983–): Alpinista nepalês que escalou todos os 14 picos acima de 8.000 metros em 6 meses e 6 dias (2019) e liderou a primeira ascensão invernal do K2 (2021).
+ * Aleksander Doba (Polônia, 1946–2021): Único ser humano a atravessar o Oceano Atlântico três vezes em caiaque a remo sem vela ou motor (incluindo a chegada a Acaraú, no Ceará, em 2011).
+ * Salomon August Andrée (Suécia, 1854–1897): Engenheiro e aeronauta que tentou alcançar o Polo Norte em balão de hidrogênio (Örnen, 1897), deixando registros fotográficos e diários da exploração ártica.
+ * Michael Collins (Estados Unidos, 1930–2021): Piloto do módulo de comando da Apollo 11, orbitou sozinho o lado oculto da Lua enquanto Armstrong e Aldrin realizavam a primeira caminhada lunar.
+ * Alexei Leonov (União Soviética/Rússia, 1934–2019): Primeiro ser humano a realizar uma caminhada espacial (EVA) na Voskhod 2 (1965).
+ * Nikolai Przhevalsky (Rússia, 1839–1888): Explorador e naturalista que mapeou grandes extensões da Ásia Central, Mongólia e Tibete, descrevendo o cavalo-de-przhevalski.
+ * Sven Hedin (Suécia, 1865–1952): Geógrafo e cartógrafo que explorou o Deserto de Taklamakan, o Tibete e mapeou as nascentes dos rios Indo e Brahmaputra.
+ * Freya Stark (Reino Unido/Itália, 1893–1993): Viajante e escritora que explorou e mapeou regiões remotas do Irã (Vale dos Assassinos) e do sul da Arábia (Hadramaut) nos anos 1930.
