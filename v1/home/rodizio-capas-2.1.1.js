@@ -1,0 +1,177 @@
+/* WAS · rodízio das capas da home · 2.1.1 (16/12/2026 09h55) = 2.1.0 + contraste: com a ordem nova a Galeria passou para a Cor 1
+   e a nota "Créditos completos..." (.wmh-nota) ficou abaixo de 4,5 (claro 4,46; escuro 4,06). Agora #4a5361 no claro e #8a939d
+   no escuro (mesmo padrão dos créditos da Biblioteca). Também os números das abas dos Destinos (.dsa-tab sup, 3,83 no escuro,
+   problema antigo) em #8a939d. Desfazer: src do rodapé da Home para 2.1.0 (ou 2.0.3 para a ordem antiga).
+   --- 2.1.0 ---
+   WAS · rodízio das capas da home · 2.1.0 (16/12/2026 09h30, pedido do Alberto às 09h13) = 2.0.3 + nenhuma seção fixa
+   colada em outra: entre Perrengues e Descobertas entra uma grande reportagem sorteada (R[4]) e entre Descobertas e Galeria
+   um guia de destino sorteado (G[4]); a reportagem final passa a ser R[5]. Sem repetição (há 11 reportagens e 6 guias).
+   Ordem: ... Biblioteca · P8 guia · Perrengues · P9 reportagem · Descobertas · P10 guia · Galeria · P11 reportagem · [Linha do tempo].
+   Cores: o ciclo de 3 (2.0.1) é recalculado sobre a ordem nova, então a regra de ouro continua valendo.
+   Desfazer: no rodapé da Home, voltar o src para rodizio-capas-2.0.3.js (backup-webflow/home-ordem-fixas-2026-12-16/LEIA.md).
+   --- 2.0.3 ---
+   WAS · rodízio das capas da home · 2.0.3 (15/12/2026 23h40) = 2.0.2, mas o filtro do mosaico também vale quando o mosaico carrega depois deste arquivo.
+   --- 2.0.2 ---
+   2.0.2 (15/12/2026 23h20) = 2.0.1 + tira da Galeria da home (mosaico wasmosaico) as fotos da lista FORA_MOSAICO,
+   antes de o mosaico ser montado (ele monta no DOMContentLoaded e este arquivo roda antes, no rodapé). 23h15: montagem do cume do Carstensz (pedido do Alberto).
+   Desfazer: voltar o src do rodapé para 2.0.1.
+   --- 2.0.1 ---
+   2.0.1 (15/12/2026 23h20) = 2.0.0 + cores de fundo em ciclo (regra do Alberto, 23h00: um painel nunca
+   tem a cor do anterior nem do próximo). Depois do Mapa da aventura (cor 2), cada seção visível recebe Cor 1, Cor 2, Cor 3, Cor 1...
+   até a Linha do tempo. Escuro: #11161d, #000000, #080b0f. Claro: #e9e4d8, #f7f5f0, #efece5. Desfazer: voltar o src do rodapé para 2.0.0.
+   --- texto da 2.0.0 ---
+   rodízio 2.0.0 (15/12/2026, pedido do Alberto às 21h49)
+   Ordem da home (depois do Mapa, que fica fora desta lista; a Linha do tempo fecha a home, também fora):
+     P1 última grande reportagem (fixa) · P2 penúltima grande reportagem (fixa) · Altos e baixos ·
+     P3 último guia de destino (fixo) · Neste dia · P4 penúltimo guia (fixo) · Destinos de Aventura ·
+     P5 reportagem sorteada · Recordes · P6 guia sorteado · Grandes exploradores · P7 reportagem sorteada ·
+     Biblioteca · P8 guia sorteado · Perrengues · Descobertas · Galeria · P9 reportagem sorteada.
+   Os sorteios nunca repetem o que já apareceu acima. "Matéria de capa" não existe mais: tudo é grande reportagem.
+   Tipo e data de cada painel: tabela DATA abaixo (data de criação da página / do item no CMS). Painel novo:
+   crie a faixa dentro de #materias-home com data-capa="nome" e, se quiser, data-tipo="guia|reportagem" e
+   data-data="AAAA-MM-DDTHH:MM"; sem data-tipo, o tipo sai do rótulo (Guia de destino / Destination guide / Guía / Guide).
+   Os painéis de Auroras e Astrofotografia são montados aqui, copiando a estrutura de um painel de reportagem
+   da própria página (nas 4 línguas), porque ainda não existem no Webflow.
+   Painéis vêm da página (15 + 2), não de lista do CMS: o limite de 100 itens do Webflow não se aplica.
+   Desfazer: no rodapé da Home, voltar o src para rodizio-capas-1.0.1.js (backup-webflow/rodizio-capas-2026-12-15/LEIA.md). */
+(function () {
+  /* 2.0.3: o mosaico pode carregar depois deste arquivo; então a lista é filtrada também no momento em que for criada */
+  var FORA_MOSAICO = ['lugar-carstensz-cume'];
+  function filtra(D) { if (!D || !D.length) return D; for (var i = D.length - 1; i >= 0; i--) { var u = (D[i] && D[i][0]) || ''; if (FORA_MOSAICO.some(function (k) { return u.indexOf(k) >= 0; })) D.splice(i, 1); } return D; }
+  if (window.__WASMOS_DADOS) { filtra(window.__WASMOS_DADOS); return; }
+  try {
+    var guardado;
+    Object.defineProperty(window, '__WASMOS_DADOS', { configurable: true, enumerable: true,
+      get: function () { return guardado; }, set: function (v) { guardado = filtra(v); } });
+  } catch (e) {}
+})();
+(function () {
+  var LG = (location.pathname.match(/^\/(en|es|fr)(?=\/|$)/) || [])[1] || 'pt', PF = LG === 'pt' ? '' : '/' + LG;
+  var box = document.getElementById('materias-home'); if (!box) return;
+  var DATA = {
+    'navegacao': ['r', '2026-11-25T16:49'], 'aeropostale': ['r', '2026-11-25T16:09'], 'socotra': ['r', '2026-11-25T21:53'],
+    'inuit': ['r', '2026-11-26T02:13'], 'mundo-por-terra': ['r', '2026-11-26T02:54'], 'antartica': ['r', '2026-11-26T22:21'],
+    'morcegos': ['r', '2026-11-28T00:07'], 'castelos': ['r', '2026-11-28T00:14'], 'joias-vivas': ['r', '2026-11-28T13:07'],
+    'auroras': ['r', '2026-12-15T15:39'], 'astrofotografia': ['r', '2026-12-15T17:49'],
+    'etna': ['g', '2026-11-26T15:21'], 'aconcagua': ['g', '2026-11-26T15:42'], 'raja-ampat': ['g', '2026-11-26T15:44'],
+    'kilimanjaro': ['g', '2026-11-26T15:46'], 'bwindi': ['g', '2026-11-26T15:49'], 'thistlegorm': ['g', '2026-11-26T15:54']
+  };
+  var W = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/';
+  var NOVOS = {
+    auroras: { href: '/mundo-was/auroras', img: W + 'Aurora_borealis_over_Eielson_Air_Force_Base__Alaska-5c9837cc-1600.webp',
+      pt: ['Grande reportagem · Céu e ciência', 'Auroras boreal e austral: quando o espaço acende o céu', 'O que são as auroras, por que brilham em verde e vermelho e quando ficam mais fortes. A reportagem ensina a ler o índice Kp e mostra onde ver a aurora boreal e a austral.', 'Aurora boreal verde sobre a Base Aérea de Eielson, no Alasca', 'Foto: Joshua Strang, Força Aérea dos EUA, domínio público, via Wikimedia Commons.'],
+      en: ['Feature story · Sky and science', 'Auroras borealis and australis: when space lights up the sky', 'What auroras are, why they glow green and red and when they are strongest. The story explains how to read the Kp index and shows where to see the northern and southern lights.', 'Green northern lights over Eielson Air Force Base, Alaska', 'Photo: Joshua Strang, U.S. Air Force, public domain, via Wikimedia Commons.'],
+      es: ['Gran reportaje · Cielo y ciencia', 'Auroras boreal y austral: cuando el espacio enciende el cielo', 'Qué son las auroras, por qué brillan en verde y rojo y cuándo son más fuertes. El reportaje enseña a leer el índice Kp y muestra dónde ver la aurora boreal y la austral.', 'Aurora boreal verde sobre la Base Aérea de Eielson, en Alaska', 'Foto: Joshua Strang, Fuerza Aérea de EE. UU., dominio público, vía Wikimedia Commons.'],
+      fr: ['Grand reportage · Ciel et science', 'Aurores boréale et australe : quand l’espace allume le ciel', 'Ce que sont les aurores, pourquoi elles brillent en vert et en rouge et quand elles sont les plus fortes. Le reportage explique l’indice Kp et montre où voir les aurores boréale et australe.', 'Aurore boréale verte au-dessus de la base aérienne d’Eielson, en Alaska', 'Photo : Joshua Strang, US Air Force, domaine public, via Wikimedia Commons.'] },
+    astrofotografia: { href: '/mundo-was/astrofotografia', img: W + 'ESO_-_Milky_Way-db692ce8-1600.webp',
+      pt: ['Grande reportagem · Céu e ciência', 'Astrofotografia: como fotografar o céu noturno', 'Uma câmera comum num tripé vê mais estrelas do que o olho. A reportagem conta a história da astrofotografia e explica a escala de Bortle, a regra dos 500, o empilhamento de fotos e onde fotografar no Brasil.', 'A Via Láctea num panorama do céu inteiro', 'Foto: ESO/S. Brunier, CC BY 4.0, via Wikimedia Commons.'],
+      en: ['Feature story · Sky and science', 'Astrophotography: how to photograph the night sky', 'An ordinary camera on a tripod sees more stars than the eye. The story tells the history of astrophotography and explains the Bortle scale, the 500 rule, image stacking and where to find dark skies.', 'The Milky Way in a panorama of the whole sky', 'Photo: ESO/S. Brunier, CC BY 4.0, via Wikimedia Commons.'],
+      es: ['Gran reportaje · Cielo y ciencia', 'Astrofotografía: cómo fotografiar el cielo nocturno', 'Una cámara común sobre un trípode ve más estrellas que el ojo. El reportaje cuenta la historia de la astrofotografía y explica la escala de Bortle, la regla de 500, el apilado de fotos y dónde encontrar cielos oscuros.', 'La Vía Láctea en un panorama de todo el cielo', 'Foto: ESO/S. Brunier, CC BY 4.0, vía Wikimedia Commons.'],
+      fr: ['Grand reportage · Ciel et science', 'Astrophotographie : photographier le ciel nocturne', 'Un appareil ordinaire sur un trépied voit plus d’étoiles que l’œil. Le reportage raconte l’histoire de l’astrophotographie et explique l’échelle de Bortle, la règle des 500, l’empilement et où trouver un ciel noir.', 'La Voie lactée dans un panorama du ciel entier', 'Photo : ESO/S. Brunier, CC BY 4.0, via Wikimedia Commons.'] }
+  };
+  var park = document.getElementById('rodizio-reserva');
+  if (!park) { park = document.createElement('div'); park.id = 'rodizio-reserva'; park.style.display = 'none'; box.parentNode.insertBefore(park, box.nextSibling); }
+  function todos() { return [].slice.call(box.children).concat([].slice.call(park.children)); }
+  function porNome(n) { return todos().filter(function (b) { return b.getAttribute('data-capa') === n; })[0] || null; }
+
+  /* monta os painéis novos copiando um painel de reportagem existente */
+  function limpa(el) {
+    [el].concat([].slice.call(el.querySelectorAll('*'))).forEach(function (e) {
+      e.removeAttribute('data-wf-target'); e.removeAttribute('style'); e.removeAttribute('srcset'); e.removeAttribute('sizes');
+    });
+  }
+  Object.keys(NOVOS).forEach(function (n) {
+    if (porNome(n)) return;
+    var mod = porNome('navegacao') || porNome('antartica') || porNome('castelos'); if (!mod) return;
+    var d = NOVOS[n], t = d[LG] || d.pt, f = mod.cloneNode(true); limpa(f);
+    f.setAttribute('data-capa', n); f.setAttribute('data-tipo', 'reportagem');
+    var sec = f.querySelector('.capa-hero'); if (sec) sec.id = 'capa-' + n;
+    var im = f.querySelector('img.capa-img') || f.querySelector('img');
+    if (im) { im.setAttribute('src', d.img); im.setAttribute('alt', t[3]); im.setAttribute('loading', 'lazy'); im.removeAttribute('data-orig'); }
+    var k = f.querySelector('.capa-kicker'); if (k) k.textContent = t[0];
+    var h = f.querySelector('.capa-titulo'); if (h) h.textContent = t[1];
+    var p = f.querySelector('.capa-lead'); if (p) p.textContent = t[2];
+    var a = f.querySelector('a.dw-btn'); if (a) a.setAttribute('href', PF + d.href);
+    var c = f.querySelector('.capa-cred'); if (c) c.textContent = t[4];
+    park.appendChild(f);
+  });
+
+  function tipo(b) {
+    var n = b.getAttribute('data-capa'), dt = b.getAttribute('data-tipo');
+    if (dt) return dt.charAt(0) === 'g' ? 'g' : 'r';
+    if (DATA[n]) return DATA[n][0];
+    var k = (b.querySelector('.capa-kicker') || {}).textContent || '';
+    return /guia de destino|destination guide|gu[ií]a de destino|guide de destination/i.test(k) ? 'g' : 'r';
+  }
+  function data(b) { var n = b.getAttribute('data-capa'); return b.getAttribute('data-data') || (DATA[n] && DATA[n][1]) || '0'; }
+  function embaralha(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+
+  var nd = null, reps = [], guias = [];
+  todos().forEach(function (b) {
+    var n = b.getAttribute('data-capa');
+    if (n) { if (n !== 'recordes') (tipo(b) === 'g' ? guias : reps).push(b); }
+    else if (!nd && b.querySelector('#neste-dia,[id^="neste-dia"]')) nd = b;
+  });
+  var porData = function (a, b) { return data(b) < data(a) ? -1 : data(b) > data(a) ? 1 : 0; };
+  reps.sort(porData); guias.sort(porData);
+  var R = reps.slice(0, 2).concat(embaralha(reps.slice(2)));
+  var G = guias.slice(0, 2).concat(embaralha(guias.slice(2)));
+  var ORDEM = [R[0], R[1], '#faixa-radar', G[0], 'nestedia', G[1], '#faixa-destinos', R[2], 'capa:recordes', G[2],
+    '#faixa-exploradores', R[3], '#faixa-livros', G[3], '#faixa-perrengues', R[4], '#faixa-descobertas', G[4], '#faixa-galeria', R[5]];
+
+
+  var COR = { escuro: ['#11161d', '#000000', '#080b0f'], claro: ['#e9e4d8', '#f7f5f0', '#efece5'] };
+  (function () {
+    var P = 'html:not(#c1):not(#c2):not(#c3):not(#c4):not(#c5)', t = '';
+    ['escuro', 'claro'].forEach(function (m) { COR[m].forEach(function (c, i) {
+      t += P + '[data-tema="' + m + '"] [data-was-cor="' + (i + 1) + '"]{background-color:' + c + '!important}';
+    }); });
+    t += P + ' [data-was-cor] .capa-hero{background-color:transparent!important}';
+    /* contraste nas cores novas (verificador 15/12 23h25): links vermelhos dos Grandes exploradores sobre preto, números das abas do Radar e créditos da Biblioteca */
+    t += P + '[data-tema="escuro"] [data-was-cor] .ge-dd-k,' + P + '[data-tema="escuro"] [data-was-cor] .ge-dd-a,' + P + '[data-tema="escuro"] [data-was-cor] .ge-hi-a{color:#ef5a48!important}';
+    t += P + '[data-tema="escuro"] [data-was-cor] .rdh-tab:not(.tc-btnr) sup,' + P + '[data-tema="escuro"] [data-was-cor] .lvh-txt [data-bib=cred],' + P + '[data-tema="escuro"] [data-was-cor] .lvh-cred{color:#8a939d!important}';
+    t += P + '[data-tema="claro"] [data-was-cor] .lvh-txt [data-bib=cred],' + P + '[data-tema="claro"] [data-was-cor] .lvh-cred{color:#4a5361!important}';
+    /* 2.1.1: nota de créditos da Galeria e números das abas dos Destinos */
+    t += P + '[data-tema="claro"] [data-was-cor] .wmh-nota{color:#4a5361!important}';
+    t += P + '[data-tema="escuro"] [data-was-cor] .wmh-nota,' + P + '[data-tema="escuro"] [data-was-cor] .dsa-tab:not(.tc-btnr) sup{color:#8a939d!important}';
+    var st = document.createElement('style'); st.id = 'was-rodizio-cores'; st.textContent = t; document.head.appendChild(st);
+  })();
+  function fundo(e) {
+    var x = e;
+    while (getComputedStyle(x).backgroundColor === 'rgba(0, 0, 0, 0)' && x.firstElementChild && x.firstElementChild.offsetHeight >= e.offsetHeight * 0.9) x = x.firstElementChild;
+    return getComputedStyle(x).backgroundColor === 'rgba(0, 0, 0, 0)' ? e : x;
+  }
+  function pintar() {
+    try {
+      [].forEach.call(document.querySelectorAll('[data-was-cor]'), function (e) { e.removeAttribute('data-was-cor'); });
+      var seq = [].slice.call(box.children), irmao = box.nextElementSibling;
+      while (irmao) { if (irmao !== park && !/footer/i.test(irmao.className + irmao.tagName) && irmao.tagName !== 'SCRIPT') seq.push(irmao); irmao = irmao.nextElementSibling; }
+      var n = 0;
+      seq.forEach(function (e) { if (e.offsetHeight < 60 || getComputedStyle(e).display === 'none') return; fundo(e).setAttribute('data-was-cor', String((n % 3) + 1)); n++; });
+    } catch (e) { if (window.console) console.warn('rodizio cores', e); }
+  }
+  function aplicar() {
+    try {
+      var order = [];
+      ORDEM.forEach(function (s) {
+        var el = null;
+        if (s && typeof s === 'object') el = s;
+        else if (s === 'nestedia') el = nd;
+        else if (typeof s === 'string' && s.indexOf('capa:') === 0) el = porNome(s.slice(5));
+        else if (typeof s === 'string') el = document.getElementById(s.slice(1));
+        if (el && order.indexOf(el) < 0) order.push(el);
+      });
+      var atual = [].slice.call(box.children);
+      var extra = atual.filter(function (c) { return order.indexOf(c) < 0 && !c.hasAttribute('data-capa'); });
+      atual.forEach(function (c) { if (order.indexOf(c) < 0 && c.hasAttribute('data-capa')) park.appendChild(c); });
+      var alvo = order.concat(extra), igual = alvo.length === box.children.length && alvo.every(function (el, n) { return box.children[n] === el; });
+      if (!igual) alvo.forEach(function (el) { box.appendChild(el); });
+      pintar();
+      document.documentElement.setAttribute('data-rodizio', order.map(function (el) { return el.getAttribute('data-capa') || el.id || 'nestedia'; }).join(','));
+    } catch (e) { if (window.console) console.warn('rodizio', e); }
+  }
+  aplicar();
+  function depois() { setTimeout(aplicar, 30); setTimeout(aplicar, 1500); setTimeout(pintar, 4000); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', depois); else depois();
+  window.addEventListener('load', aplicar);
+})();
