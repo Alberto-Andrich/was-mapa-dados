@@ -133,3 +133,7 @@ Obs.: as capas de Stingray City, Grace Bay, Trunk Bay, The Baths e Tintamarre en
 
 ## Pendências
 - Os 12 territórios da tabela estão completos (Cayman, Turks e Caicos, Ilhas Virgens Americanas, Ilhas Virgens Britânicas, Guadalupe, Martinica, Aruba, Curaçao, Bonaire, São Martinho, Anguilla e Montserrat), todos no espelho; domínio oficial não publicado. Pendente: campo `lugares-por-onde-passou` de Colombo não atualizado (regra de convivência).
+
+## 16/12 13h00 — simetria Colombo (feito pelo principal)
+- Colombo (6b0856235f93b80c34cee04c) campo lugares-por-onde-passou ANTES: 6b08657cb212b4f6a934c20e, 6b0960e21f4c3e84bbe71798, 6b1ed286c0211de1b05917d9, 6b1ed4726ee1c43ca5373384, 6b1ed6c2fb5c3b301289ec7b, 6b1ed6cf89128d65b5f2645c, 6b1ed2c7107a4210cddb8ea7, 6b1ed4ab36ec8d43939410e4, 6b1ed675de7f5424a6ec0aa2
+- Acrescentados: El Yunque, Stingray City, Trunk Bay, The Baths, La Soufrière (Guadalupe), Montagne Pelée, Soufrière Hills (Montserrat). Desfazer: voltar à lista ANTES.
