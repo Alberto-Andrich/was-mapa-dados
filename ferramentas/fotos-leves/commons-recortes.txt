@@ -3,3 +3,6 @@
 The Soviet Union 1973 Illustrated stamped envelope Lapkin 73-537(9178)face(Semyon Dezhnev).jpg | 0.05,0.11,0.46,0.62 | dezhnev-envelope-1973-busto
 # 14/12: Langsdorff — retrato por Hercule Florence (1827, domínio público), só o busto, quadrado
 Hercule Florence – Langsdorff. (1827).jpg | 0.25,0.24,0.75,0.685 | langsdorff-florence-1827-busto
+# 16/12: Hercule Florence — retrato fotográfico c. 1875 (domínio público), inteiro; Salto Augusto no Juruena, por Florence, maio de 1828 (domínio público), inteiro
+Antoine Hercule Romuald Florence.jpg | 0,0,1,1 | florence-retrato-c1875
+Chute du Juruenna dite Salto-Augusto. 2.me feuille. Mai, 1828. Hercule Florence., do acervo do Instituto Hercule Florence.jpg | 0,0,1,1 | florence-salto-augusto-1828
