@@ -28,3 +28,7 @@
 ## mini-mapa-v84.js (16/12/2026, ~08h00)
 - Base v83 + perfil `alexandre-rodrigues-ferreira` (Viagem Filosófica 1783–1792: Belém → Rio Negro/Barcelos, rio Branco, Madeira/Guaporé → Vila Bela → Cuiabá → Pantanal).
 - Desfazer: voltar o rodapé do modelo de exploradores para v83.
+
+## mini-mapa-v85.js (16/12/2026, ~08h15)
+- Base v84 + perfil `hiram-bingham` (expedição de 1911: Cusco → Ollantaytambo → Machu Picchu → Quillabamba → Vitcos → Espíritu Pampa).
+- Desfazer: voltar o rodapé do modelo de exploradores para v84.
