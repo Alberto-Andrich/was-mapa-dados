@@ -9,3 +9,6 @@ Chute du Juruenna dite Salto-Augusto. 2.me feuille. Mai, 1828. Hercule Florence.
 # 16/12: Euclides da Cunha — retrato c. 1900 (domínio público), inteiro; membros da comissão peruana no Alto Purus, 1905 (Boletín de la Sociedad Geográfica de Lima, domínio público), inteiro
 Euclides da Cunha.jpg | 0,0,1,1 | euclides-retrato-c1900
 “Observaciones meteorológicas por miembros de la Comisión Peruana”.jpg | 0,0,1,1 | alto-purus-comissao-peruana-1905
+# 16/12: Emilie Snethlage — retrato de 1906 (Museum für Naturkunde Berlin, domínio público); maria-catraca (Hemitriccus minor, "Snethlage's tody-tyrant"), Hector Bottai, CC BY-SA 4.0
+Emilie-Snethlage.png | 0,0,1,1 | snethlage-retrato-1906
+Hemitriccus minor - Snethlage's tody-tyrant.JPG | 0,0,1,1 | snethlage-hemitriccus-minor-bottai
