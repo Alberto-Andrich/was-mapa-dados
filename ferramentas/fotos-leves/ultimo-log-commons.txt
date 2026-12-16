@@ -1,19 +1,4 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 252; faltam: 15
-ok Anguilla_Shoal_Bay_is_the_BEST_beach_in_the_Caribbean__-_pan-e64320f7 (1920, 1440)
-ok Arikok_National_Park__Aruba_-_panoramio__3_-1f565a0b (1600, 1067)
-ok La_Coca_Falls__El_Yunque_National_Forest-fb439bc0 (1920, 1280)
-ok La_Soufri_re-74907ef (1920, 1082)
-ok MT__CHRISTOFFEL_IN_CHRISTOFFEL_PARK-9f099b2e (1920, 1274)
-ok Montagne_Pel_e-a5f2cca9 (1920, 1440)
-ok Pic_Paradis-e4dc4dcf (1920, 1434)
-ok Shore_Diving_Bonaire__223112289_-f74a367b (1920, 1080)
-ok Sommet_de_la_Soufri_re_2-dc700ee (1920, 1280)
-ok Soufri_re_Hills_volcano__Aerial_views__Montserrat__2007__01-c0ba0b14 (1920, 1440)
-ok St_John_Trunk_Bay_3-13878c8d (1920, 1278)
-ok Stingray_CIty_in_Grand_Cayman-2027297c (1920, 1276)
-ok Sunset_in_Grace_Bay__Turks_and_Caicos_Islands-f410429a (1920, 1128)
-ok Tintamarre_Island-966a1d3b (1600, 1094)
-ok Virgin_Gorda_-_The_Baths_3-11a0f030 (1920, 1401)
-novas: 15 prontas: 271 erros: 0
+lista: 252; faltam: 0
+novas: 0 prontas: 271 erros: 0
