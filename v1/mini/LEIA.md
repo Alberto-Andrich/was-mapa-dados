@@ -43,3 +43,6 @@
 
 ## v88 (16/12, 09h20 Brasília)
 - mini-mapa-v88.js = v87 + Bill Stone (bill-stone). Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v87.js.
+
+## v89 (16/12, 11h10 Brasília)
+- mini-mapa-v89.js = v88 + Nellie Bly (nellie-bly): volta ao mundo 1889–1890, sete trechos; o Pacífico usa longitudes acima de 180 para a linha seguir contínua. Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v88.js.
