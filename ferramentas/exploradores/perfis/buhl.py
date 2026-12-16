@@ -4,7 +4,7 @@
 # Mapa: só pontos (sem rotas; as viagens de 1953 e 1957 não têm traçado documentado que valha desenhar).
 def L(pt, en, es, fr): return {'pt': pt, 'en': en, 'es': es, 'fr': fr}
 def PTS_(inn, bad, nan, bro, cho):
-    return [[11.39, 47.27, inn, 'ru'], [9.58, 46.29, bad, 'ld'], [74.59, 35.24, nan, 'l'], [76.57, 35.81, bro, 'ru'], [76.58, 35.61, cho, 'rd']]
+    return [[11.39, 47.27, inn, 'ru'], [9.58, 46.29, bad, 'rd'], [74.59, 35.24, nan, 'l'], [76.57, 35.81, bro, 'ru'], [76.58, 35.61, cho, 'rd']]
 PTS = {'pt': PTS_('Innsbruck', 'Piz Badile', 'Nanga Parbat', 'Broad Peak', 'Chogolisa'),
        'en': PTS_('Innsbruck', 'Piz Badile', 'Nanga Parbat', 'Broad Peak', 'Chogolisa'),
        'es': PTS_('Innsbruck', 'Piz Badile', 'Nanga Parbat', 'Broad Peak', 'Chogolisa'),
@@ -140,7 +140,7 @@ P = dict(
                  'Carte de l’Europe et de l’Asie avec Innsbruck, le Piz Badile, le Nanga Parbat, le Broad Peak et le Chogolisa, les montagnes de Hermann Buhl'),
            cap=L('As montanhas de Hermann Buhl, de 1952 a 1957: Alpes e Paquistão.', 'Hermann Buhl’s mountains, from 1952 to 1957: the Alps and Pakistan.',
                  'Las montañas de Hermann Buhl, de 1952 a 1957: los Alpes y Pakistán.', 'Les montagnes de Hermann Buhl, de 1952 à 1957 : les Alpes et le Pakistan.'),
-           spec=dict(proj='merc', bbox=[2, 84, 24, 52], W=1000, rotas=[], pts=PTS)),
+           spec=dict(proj='merc', bbox=[2, 90, 24, 52], W=1000, rotas=[], pts=PTS)),
  feitos=[[L('Primeiro no Nanga Parbat', 'First on Nanga Parbat', 'Primero en el Nanga Parbat', 'Premier au Nanga Parbat'),
           L('Em 1953 chegou ao topo sozinho e sem oxigênio, depois de 31 mortes na montanha.', 'In 1953 he reached the top alone and without oxygen, after 31 deaths on the mountain.', 'En 1953 llegó a la cima solo y sin oxígeno, después de 31 muertes en la montaña.', 'En 1953, il atteignit le sommet seul et sans oxygène, après 31 morts sur la montagne.')],
          [L('Dois oito mil', 'Two eight-thousanders', 'Dos ochomiles', 'Deux 8 000'),
