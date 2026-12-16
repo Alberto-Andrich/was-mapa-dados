@@ -49,3 +49,6 @@
 
 ## v90 (16/12, 11h35 Brasília)
 - mini-mapa-v90.js = v89 + Annie Smith Peck (annie-smith-peck): dois trechos aproximados (1908 Nova York–Panamá–Huascarán; 1911 Panamá–Mollendo–Arequipa–Coropuna) e pontos das montanhas (Matterhorn, Orizaba, Popocatépetl, Monte Madison). Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v89.js.
+
+## v91 (16/12, 11h55 Brasília)
+- mini-mapa-v91.js = v90 + Gertrude Ederle (gertrude-ederle): travessia a nado do Canal da Mancha em 6/8/1926, Cap Gris-Nez–Kingsdown (curva aproximada), pontos Dover e Calais; bbox apertado no Estreito de Dover. Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v90.js.
