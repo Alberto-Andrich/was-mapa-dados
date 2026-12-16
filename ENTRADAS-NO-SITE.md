@@ -665,3 +665,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12 22h35 · Mapas · fotos reenquadradas: Chimpanzés de Kibale (mapas) e abelharucos (guia de Bwindi) (ajustes 1.0.41, carregador 1.0.49) · v1/ajustes/LEIA.md
 - 15/12 22h50 · Bwindi · abelharucos reenquadrados de novo, 50% 46% (ajustes 1.0.42, carregador 1.0.50) · v1/ajustes/LEIA.md
 - 15/12 22h55 · Site todo · crédito sobre as fotos dos cartões legível no tema claro (ajustes 1.0.43, carregador 1.0.51) · v1/ajustes/LEIA.md
+- 15/12 23h05 · Home · rodízio das capas 2.0.0 (ordem nova, Auroras e Astrofotografia na home, 4 línguas) · backup-webflow/rodizio-capas-2026-12-15/LEIA.md
