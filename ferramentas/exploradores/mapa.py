@@ -76,6 +76,13 @@ def svg(s):
     for p in s.get('pts', []):
         lon, lat, rot = p[0], p[1], p[2]; anc = p[3] if len(p) > 3 else 'r'
         x, y = f(lon, lat)
+        if len(p) > 4 and p[4]:  # 16/12: rótulo deslocado (lon, lat) com linha-guia, para pontos muito próximos
+            lx, ly = f(p[4][0], p[4][1])
+            o.append(f'<line x1="{x:.1f}" y1="{y:.1f}" x2="{lx:.1f}" y2="{ly:.1f}" stroke="#9fb0c2" stroke-width="1.3"/>')
+            o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4.5" fill="#fff" stroke="#e0473a" stroke-width="2.2"/>')
+            ta = {'r': 'start', 'l': 'end', 'c': 'middle'}[anc[0]]; ddx = {'r': 4, 'l': -4, 'c': 0}[anc[0]]
+            o.append(f'<text x="{lx + ddx:.1f}" y="{ly + 6:.1f}" font-family="Lato,Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="{ta}" paint-order="stroke" stroke="#0f1c28" stroke-width="4">{rot}</text>')
+            continue
         dx, ta = {'r': (10, 'start'), 'l': (-10, 'end'), 'c': (0, 'middle')}[anc[0]]
         dy = {'': 5, 'u': -10, 'd': 20}[anc[1:] if len(anc) > 1 else '']
         o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5.5" fill="#fff" stroke="#e0473a" stroke-width="2.5"/>')
