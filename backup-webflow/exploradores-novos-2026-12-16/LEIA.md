@@ -62,3 +62,15 @@ Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
 - Conferido 11h12: verificador sem itens no claro e no escuro; #mapa com canvas e src mini-mapa-v89.js (globo abre centrado na Ásia, rota inteira visível).
 - Desfazer: isDraft true no item (4 línguas); rodapé voltar para v88.
 - Pendência 6 (menor): o texto do mapa fala em "borda direita/esquerda", que vale para o modo Plano; no Globo a linha é contínua. Pendência 4 também aqui (legenda repete o título em cada trecho).
+
+## 10. Annie Smith Peck (11h40 Brasília)
+- Item 6b22a02950091ad6eba6bc67 (pt/en/es/fr), slug annie-smith-peck, categoria Montanhas. foto fileId 6b22a02950091ad6eba6bc63.
+- Fotos (domínio público, Commons): retrato com roupa de escalada, estúdio Chickering, carimbo New York Herald Syndicate 24/05/1911 (LoC LCCN 97504565), recortado (0.10,0.09,0.90,0.62) para tirar carimbos e destacar o rosto; Peck e os dois guias suíços no convés, 29/06/1908.
+- Mapa: bbox -114 a 14 (Américas e Alpes); trechos aproximados 1908 (Nova York–Panamá–Chimbote–Yungay–Huascarán) e 1911 (Panamá–Mollendo–Arequipa–Coropuna); pontos Providence, Matterhorn, Orizaba, Popocatépetl, Monte Madison.
+- Botões: Hiram Bingham (subiu o pico mais alto do Coropuna em 15/10/1911) e Nellie Bly. Fanny Bullock Workman não tem perfil.
+- Mini mapa v90 no rodapé do template. Espelho publicado ~11h35.
+- Conferido 11h38: verificador sem itens no claro e no escuro; #mapa com canvas e src mini-mapa-v90.js; as duas fotos carregam.
+- Desfazer: isDraft true no item (4 línguas); rodapé voltar para v89.
+- Pendência 7: a licença das duas fotos não foi lida na página do Commons (o Commons está bloqueado nesta sessão); as duas são anteriores a 1929 e vêm da LoC/Commons, mas vale abrir as páginas e confirmar a marca de domínio público.
+- Pendência 8 (menor): o item PT usa a foto do retrato pelo Worker no corpo (criado antes do fileId); EN/ES/FR usam o CDN. As duas URLs funcionam.
+- Pendência 4 também aqui (legenda do mini mapa repete o título em cada trecho). No mapa da WAS, o rótulo Popocatépetl fica perto da borda esquerda no zoom inicial.
