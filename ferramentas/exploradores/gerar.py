@@ -51,7 +51,7 @@ def corpo(P, lang, img_main, img_sec, map_url):
     h.append(f"<div class='dw-kicker'>{B['ge']} · {e(t(P['cat_nome'], lang), lang)}</div><p class='dw-lead'>{e(t(P['lead'], lang), lang)}</p>")
     h.append(f"<div class='dw-grid2'><figure class='dw-fig-sm'><img src='{img_main}' loading='lazy' alt='{a(t(P['foto']['alt'], lang))}' class='dw-img'><figcaption class='dw-cap dw-cap'>{e(t(P['foto']['cap'], lang), lang)}</figcaption></figure>")
     fv = [t(x, lang) for x in P['fatos']]
-    h.append("<div class='dw-facts'>" + ''.join(f"<div class='dw-fact-l'>{B['f'][i]}</div><div class='dw-fact-v'>{e(fv[i], lang)}</div>" for i in range(5)))
+    h.append("<div class='dw-facts'>" + ''.join(f"<div class='dw-fact-l'>{B['f'][i]}</div><div class='dw-fact-v'>{e(fv[i], lang)}</div>" for i in range(5) if not (i == 2 and not P['morte'])))
     h.append("<div class='dw-nav'>" + ''.join(f"<a href='#{i}' class='dw-nav-a'>{e(x, lang)}</a>" for i, x in nav) + "</div></div></div></div></div>")
     k = 0
     def cls():
