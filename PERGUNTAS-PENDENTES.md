@@ -114,3 +114,6 @@ Como usar:
 - Diana Nyad: nado Cuba–Flórida (2013); ligaria a Lynne Cox.
 - Fanny Bullock Workman: alpinista, rival de Annie Smith Peck na disputa de altitude de 1908–1909.
 - Tom Campbell Black, Bror Blixen, Denys Finch Hatton: ligados a Beryl Markham.
+
+## 16/12, 13h09 — para o Alberto fazer depois
+- Curaçao: apagar no CMS do Webflow (coleção de destinos) o item duplicado "DUPLICADO - Christoffelpark (nao usar)", id 6b22a83fc7efee5d42a1f266, slug christoffelpark-ccf89. Está em rascunho e nunca foi publicado. O destino certo é /destinations/christoffelpark (item 6b22a81a1952c5078fce6695).
