@@ -98,6 +98,10 @@
       t += P + '[data-tema="' + m + '"] [data-was-cor="' + (i + 1) + '"]{background-color:' + c + '!important}';
     }); });
     t += P + ' [data-was-cor] .capa-hero{background-color:transparent!important}';
+    /* contraste nas cores novas (verificador 15/12 23h25): links vermelhos dos Grandes exploradores sobre preto, números das abas do Radar e créditos da Biblioteca */
+    t += P + '[data-tema="escuro"] [data-was-cor] .ge-dd-k,' + P + '[data-tema="escuro"] [data-was-cor] .ge-dd-a,' + P + '[data-tema="escuro"] [data-was-cor] .ge-hi-a{color:#ef5a48!important}';
+    t += P + '[data-tema="escuro"] [data-was-cor] .rdh-tab sup,' + P + '[data-tema="escuro"] [data-was-cor] .lvh-txt [data-bib=cred],' + P + '[data-tema="escuro"] [data-was-cor] .lvh-cred{color:#8a939d!important}';
+    t += P + '[data-tema="claro"] [data-was-cor] .lvh-txt [data-bib=cred],' + P + '[data-tema="claro"] [data-was-cor] .lvh-cred{color:#4a5361!important}';
     var st = document.createElement('style'); st.id = 'was-rodizio-cores'; st.textContent = t; document.head.appendChild(st);
   })();
   function fundo(e) {
