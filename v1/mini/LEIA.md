@@ -18,3 +18,6 @@
 - = v80 + config do slug hercule-florence (rota do Rio a Belém pela expedição Langsdorff, pontos Rio, Campinas, Porto Feliz, Cuiabá, Diamantino, Salto Augusto, Santarém, Belém).
 - Gerador reutilizável: ferramentas/mini/gerar_perfis.py <base> <nova> <perfis...> (lê perfis/*.py, campo mapa.spec).
 - Usado pelo rodapé do modelo Grandes exploradores (antes v77). Desfazer: voltar a linha do mini mapa do modelo para v77.
+
+## v82 (16/12/2026) — mapa da WAS no perfil novo de Euclides da Cunha
+- = v81 + config do slug euclides-da-cunha (subida do Purus em 1905: Manaus, Lábrea, Boca do Acre, Santa Rosa do Purus, nascentes). Rodapé do modelo Grandes exploradores: v81 -> v82. Desfazer: voltar para v81.
