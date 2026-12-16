@@ -35,3 +35,6 @@ Round the world with Nellie Bly 1890.jpg | 0,0,1,1 | bly-jogo-1890
 # 16/12: Annie Smith Peck — retrato de corpo inteiro com roupa de escalada (LoC LCCN 97504565, domínio público); Peck e os dois guias suíços no navio, 29/06/1908 (domínio público)
 Miss Annie S. Peck, full-length portrait, facing slightly right LCCN97504565 cropped.jpg | 0.10,0.09,0.90,0.62 | peck-retrato-1911
 Annie Smith Peck and two guides on boat deck 29 June 1908.jpg | 0,0,1,1 | peck-guias-1908
+# 16/12: Gertrude Ederle — retrato Bain News Service (LoC, domínio público); desfile na Broadway, 27/08/1926 (NY World-Telegram & Sun, domínio público)
+Gertrude Ederle.jpg | 0,0,1,1 | ederle-retrato
+Gertrude Ederle parade NYWTS.jpg | 0,0,1,1 | ederle-desfile-1926
