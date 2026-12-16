@@ -77,3 +77,6 @@
 
 ## v98 (16/12, ~14h25 Brasília)
 - mini-mapa-v98.js = v97 + Jerzy Kukuczka (jerzy-kukuczka; 15 pontos, sem rotas) + com cfg.mg os rótulos dos lugares são posicionados de oeste para leste (symbol-sort-key = longitude): o lugar mais a oeste escolhe primeiro e fica à direita do ponto, longe dos botões (na v97 o Popocatépetl ainda ia para a esquerda, embaixo dos botões, porque o Orizaba escolhia antes). Gerador: python3 ferramentas/mini/gerar_perfis.py 97 98 (14 perfis + buhl + kukuczka). Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v97.js.
+
+## v99 (16/12, ~14h10 Brasília)
+- mini-mapa-v99.js = v98 + Nirmal Purja (nirmal-purja; Dana + os 14 oito mil com o ano de 2019, K2 também 2021, Broad Peak †2026; 3 linhas "Fase 1/2/3" de 2019 com nome por trecho em spec['rot'], 4 línguas; bbox 69–97 / 24–40). Gerador: python3 ferramentas/mini/gerar_perfis.py 98 99 purja. Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v98.js.
