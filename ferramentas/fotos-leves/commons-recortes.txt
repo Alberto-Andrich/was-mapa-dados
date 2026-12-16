@@ -45,3 +45,4 @@ M. Percival (auteur de l'avion piloté par Mme Markham) et Mme Beryl Markham dî
 # 16/12: Lynne Cox — retrato em 2012, TEDxMonterey (CC BY-SA 2.0); navio Lyubov Orlova em Neko Harbour, Jerzy Strzelecki, 2000 (CC BY 3.0)
 Lynne Cox.jpg | 0,0,1,1 | cox-retrato
 Orlova(js).jpg | 0,0,1,1 | cox-neko-orlova
+Lynne Cox.jpg | 0.08,0.15,0.92,0.70 | cox-retrato-busto
