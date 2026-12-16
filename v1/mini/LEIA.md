@@ -40,3 +40,6 @@
 ## mini-mapa-v87.js (16/12/2026, ~08h55)
 - Base v86 + perfil `victor-vescovo` (Five Deeps 2018–2019: Porto Rico → Sandwich do Sul → Java → Challenger Deep; Molloy Deep no Ártico. Linhas = ligação aproximada).
 - Desfazer: voltar o rodapé do modelo de exploradores para v86.
+
+## v88 (16/12, 09h20 Brasília)
+- mini-mapa-v88.js = v87 + Bill Stone (bill-stone). Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v87.js.
