@@ -18,3 +18,6 @@ Section of a canoe.jpg | 0,0,1,1 | arferreira-canoa-codina
 # 16/12: Hiram Bingham — retrato de 1916 por Harris & Ewing (domínio público); Machu Picchu em 24/07/1911, foto de H. L. Tucker (domínio público)
 Hiram Bingham III in 1916.jpg | 0,0,1,1 | bingham-retrato-1916
 Partial view of Machu Picchu in 1911.jpg | 0,0,1,1 | bingham-machu-picchu-1911
+# 16/12: Cabeza de Vaca — não há retrato da época; monumento em Jerez de la Frontera (Zarateman, CC0) e mural na Praça Rio Iguaçu, Curitiba (DAR7 e Eloy Olindo Setti, CC BY-SA 4.0)
+Jerez de la Frontera - Monumento a Álvar Núñez Cabeza de Vaca 1.jpg | 0,0,1,1 | cabeza-de-vaca-monumento-jerez
+Praça Rio Iguaçu Relato de Alvar Nuñez Cabeza de Vaca 01.JPG | 0,0,1,1 | cabeza-de-vaca-mural-curitiba
