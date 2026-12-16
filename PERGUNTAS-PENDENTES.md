@@ -117,3 +117,4 @@ Como usar:
 
 ## 16/12, 13h09 — para o Alberto fazer depois
 - Curaçao: apagar no CMS do Webflow (coleção de destinos) o item duplicado "DUPLICADO - Christoffelpark (nao usar)", id 6b22a83fc7efee5d42a1f266, slug christoffelpark-ccf89. Está em rascunho e nunca foi publicado. O destino certo é /destinations/christoffelpark (item 6b22a81a1952c5078fce6695).
+- (16/12 13h30) Nomes citados no destino Sac Actun, sem perfil: Alberto Nava, Alejandro Álvarez, Franco Attolini (acharam Naia no Hoyo Negro, 2007), Robert Schmittner e Guillermo de Anda (Gran Acuífero Maya). Alberto decide se viram perfis (Heróis Invisíveis?).
