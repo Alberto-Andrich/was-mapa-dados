@@ -24,3 +24,6 @@ Praça Rio Iguaçu Relato de Alvar Nuñez Cabeza de Vaca 01.JPG | 0,0,1,1 | cabe
 # 16/12: Victor Vescovo — sem retrato dele (pessoa viva; usamos o submarino). Limiting Factor após o mergulho na Fossa de Porto Rico, dez/2018, e o fundo do Challenger Deep fotografado por Vescovo em 12/07/2022 (CC BY-SA 4.0)
 Limiting Factor floating on the surface of the water after a dive into the Puerto Rico Trench.jpg | 0,0,1,1 | vescovo-limiting-factor-porto-rico
 Challenger Deep Dive 071222 by V Vescovo in DSV Limiting Factor - Southern Wall of Western Pool.jpg | 0,0,1,1 | vescovo-challenger-deep-2022
+# 16/12: Bill Stone — pessoa viva, sem retrato; fotos do Sistema Huautla por Kasia Biernacka, 2015 (CC BY-SA 4.0)
+Sistema Huautla.jpg | 0,0,1,1 | stone-huautla-rapel
+Sistema Huautla 2.jpg | 0,0,1,1 | stone-huautla-poco
