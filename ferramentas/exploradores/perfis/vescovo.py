@@ -158,3 +158,7 @@ P = dict(
            dict(txt=L('Parede sul do Challenger Deep, por Victor Vescovo. CC BY-SA 4.0.', 'Southern wall of the Challenger Deep, by Victor Vescovo. CC BY-SA 4.0.', 'Pared sur del Challenger Deep, por Victor Vescovo. CC BY-SA 4.0.', 'Paroi sud du Challenger Deep, par Victor Vescovo. CC BY-SA 4.0.'),
                 arquivo='Challenger Deep Dive 071222 by V Vescovo in DSV Limiting Factor - Southern Wall of Western Pool.jpg')],
 )
+
+# 16/12/2026 (correção de mapas): nome de cada trecho na legenda do mapa da WAS, na ordem de spec['rotas'] (lido por ferramentas/mini/gerar_perfis.py).
+P['mapa']['spec']['rot'] = [{'pt': 'Porto Rico → Sandwich do Sul', 'en': 'Puerto Rico → South Sandwich', 'es': 'Puerto Rico → Sandwich del Sur', 'fr': 'Porto Rico → Sandwich du Sud'}, {'pt': 'Sandwich do Sul → Java', 'en': 'South Sandwich → Java', 'es': 'Sandwich del Sur → Java', 'fr': 'Sandwich du Sud → Java'}, {'pt': 'Java → Challenger Deep', 'en': 'Java → Challenger Deep', 'es': 'Java → Challenger Deep', 'fr': 'Java → Challenger Deep'}, {'pt': 'Rumo ao Molloy Deep (Ártico)', 'en': 'To the Molloy Deep (Arctic)', 'es': 'Hacia el Molloy Deep (Ártico)', 'fr': 'Vers le Molloy Deep (Arctique)'}]
+P['mapa']['spec']['tipo'] = {'pt': 'Fossa oceânica', 'en': 'Ocean trench', 'es': 'Fosa oceánica', 'fr': 'Fosse océanique'}

@@ -61,3 +61,8 @@
 
 ## v94 (16/12, 13h15 Brasília)
 - mini-mapa-v94.js = v93 + Felicity Aston (felicity-aston): travessia solo da Antártida (25/11/2011–23/1/2012), plataforma de Ross/geleira Leverett → Polo Sul → montes Thiel → Hercules Inlet (traçado aproximado); pontos Geleira Leverett, Polo Sul, Montes Thiel, Hercules Inlet e Rothera; spec polar sul (raio 25), como Lincoln Ellsworth. Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v93.js.
+
+## v95 (16/12, ~14h Brasília) — correções de mapa dos perfis novos
+- mini-mapa-v95.js = v94 + (1) legenda: cada trecho com o próprio nome (spec['rot'] nos perfis; sem rot, "A → B" pelos pontos ou uma entrada só) — antes o título do mapa se repetia em cada trecho; (2) ficha: os pontos dos perfis novos aparecem como "Lugar" (cfg.tk), Vescovo como "Fossa oceânica"; (3) cfg.mg: margem extra no enquadramento inicial (56 px à esquerda para os botões, 48 px à direita para os rótulos), resolve o Popocatépetl colado na borda (Annie Peck); (4) rotas que ocupam mais de meio mundo (Vescovo, Nellie Bly, Lynne Cox) abrem no Plano (cfg.pl), com todas as rotas à vista — antes o globo de Vescovo abria na África.
+- Só mudam as configs dos 14 perfis feitos por ferramentas/mini/gerar_perfis.py (Florence … Aston); os mapas dos perfis antigos e as outras páginas não mudam (tk e mg só valem onde estão definidos). Gerador: python3 ferramentas/mini/gerar_perfis.py 94 95 florence euclides snethlage arferreira bingham cabezadevaca vescovo billstone nellybly annie_peck ederle markham lynne_cox aston
+- Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v94.js.
