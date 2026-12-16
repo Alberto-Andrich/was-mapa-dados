@@ -17,6 +17,9 @@ for lang in ('pt', 'en', 'es', 'fr'):
     map_url = W + f"exploradores/mapas/{P['slug']}-mapa-{lang}.svg"
     foto = {'url': W + 'leves-h/' + P['imgs']['main'] + '-1600.webp', 'alt': gerar.t(P['foto']['alt'], lang)} if not hosted else {'fileId': hosted['fileId'], 'url': hosted['url'], 'alt': gerar.t(P['foto']['alt'], lang)}
     fd = gerar.field_data(P, lang, img_main, img_sec, map_url, foto)
+    if P.get('genero') == 'f':  # 16/12: perfis de mulheres
+        for a_, b_ in [('é um grande explorador', 'é uma grande exploradora'), ('is a great explorer', 'is a great explorer'), ('es un gran explorador', 'es una gran exploradora'), ('est un grand explorateur', 'est une grande exploratrice')]:
+            fd['corpo'] = fd['corpo'].replace(a_, b_)
     if lang == 'fr' and P['nome_curto']['fr'][0] in 'AEIOUÉÈÊH':  # 16/12: elisão em francês (de Euclides -> d’Euclides)
         fd['corpo'] = fd['corpo'].replace('de ' + P['nome_curto']['fr'], 'd’' + P['nome_curto']['fr'])
     json.dump(fd, open(os.path.join(R, f"backup-webflow/exploradores-2026-12-13/{P['slug']}-{lang}.json"), 'w'), ensure_ascii=False, indent=1)

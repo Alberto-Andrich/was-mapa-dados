@@ -21,3 +21,6 @@
 
 ## v82 (16/12/2026) — mapa da WAS no perfil novo de Euclides da Cunha
 - = v81 + config do slug euclides-da-cunha (subida do Purus em 1905: Manaus, Lábrea, Boca do Acre, Santa Rosa do Purus, nascentes). Rodapé do modelo Grandes exploradores: v81 -> v82. Desfazer: voltar para v81.
+
+## v83 (16/12/2026) — mapa da WAS no perfil de Emilie Snethlage
+- = v82 + config do slug emilie-snethlage (travessia Xingu–Tapajós de 1909; Belém, foz do Iriri, alto Curuá, alto Jamanxim, Itaituba, Santarém, Porto Velho). Rodapé do modelo Grandes exploradores: v82 -> v83. Desfazer: voltar para v82.
