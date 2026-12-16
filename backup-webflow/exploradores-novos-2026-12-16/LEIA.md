@@ -156,3 +156,14 @@ Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
 - Mini mapa NÃO mexido: Kukuczka pendente de entrar no mini mapa. A página carrega mini-mapa-v98.js.
 - Espelho publicado ~13h53. Conferido ~13h55 em /explorers/jerzy-kukuczka: verificador 1.0.1 sem itens no claro e no escuro; retrato (1101 px), memorial (1600 px) e SVG (1000 px) carregam; botões certos; FR abre com título e lead certos. localStorage 'was-tema' e data-tema removidos.
 - Desfazer: isDraft true no item (4 línguas); mapa.py: o 5º elemento é opcional (pode ficar).
+
+## 17. Nirmal Purja (14h15 Brasília)
+- Item 6b22c499ba7e1d2755e749cb (pt/en/es/fr), slug nirmal-purja, categoria Montanhas. foto fileId 6b22c499ba7e1d2755e749c6. PT criado sem corpo e atualizado com o corpo que já usa o CDN.
+- ATENÇÃO: a tarefa dizia "pessoa viva", mas Purja MORREU em 30/07/2026 numa avalanche no Broad Peak (Paquistão), com outros nove alpinistas (Elite Exped, Reuters, AFP, Al Jazeera, Kathmandu Post; corpo achado em 02/08). O perfil segue o modelo de Kukuczka (com morte): kicker 1983–2026, linha de morte, seção "A avalanche no Broad Peak".
+- Fotos (licença lida na API do Commons pelo navegador embutido; só havia 2 arquivos com o nome dele): "Nirmal Purja.jpg" (LicenseShortName "CC BY-SA 4.0", Artist Gwrthanesh / Thaneswar, Katmandu, 30/10/2019, chegada depois do Shishapangma; chave purja-retrato-2019) e "K2 2006b.jpg" ("CC BY 3.0", Svy123, agosto de 2006; chave purja-k2). Não usado: "NIRMAL PURJA "NIMS".jpg" (CC BY-SA 4.0, Iamthanes, acampamento-base do Everest, 2021). A foto do trânsito no Everest (2019) é dele e não tem licença livre: só citada no texto.
+- Mapa: bbox 69–97 / 24–40; Dana + os 14 oito mil com 2019 (K2 "2019 e 2021 (inverno)", Broad Peak "2019 (†2026)"), rótulos deslocados com linha-guia (p[4]) e 3 linhas tracejadas = fases de 2019 na ordem dos cumes (não é o caminho), spec['rot'] "Fase 1/2/3" nas 4 línguas. Conferido em PNG (rsvg).
+- Certezas: confirmado (14 de 2019 com O2; K2 no inverno 16/01/2021; cumes verdadeiros Manaslu 27/09 e Dhaulagiri 08/10/2021; morte); não confirmado (K2 sem O2 — só a palavra e fotos dele, fotógrafo não subiu, Urubko duvidou; recorde de 2019 inválido para o 8000ers.com como 14 cumes verdadeiros, Guinness conta o tempo com os de 2021; números da avalanche); especulação (valor do estilo). Legado cita, de forma neutra, as acusações publicadas pelo NYT em 2024 e a negação dele.
+- Botões: Jerzy Kukuczka, Reinhold Messner e lista.
+- Mini mapa v99 (v98 + purja); rodapé do modelo v98 → v99.
+- Espelho publicado ~14h11. Conferido ~14h14 em /explorers/nirmal-purja: verificador 1.0.1 sem itens no claro e no escuro; #mapa com canvas, src v99, legenda com as 3 fases, globo abrindo no Himalaia; retrato (1600 px), K2 (1600 px) e SVG (1000 px) carregam; FR com título e lead certos. localStorage 'was-tema' e data-tema removidos.
+- Desfazer: isDraft true no item (4 línguas); rodapé de volta para mini-mapa-v98.js.
