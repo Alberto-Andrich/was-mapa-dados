@@ -672,3 +672,5 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 16/12 07h35: Grandes exploradores — perfil novo "Euclides da Cunha" (item 6b2265c258f7983692d3a01d), 4 línguas, mapa da WAS (mini-mapa v82 no rodapé do modelo, era v81). Ver backup-webflow/exploradores-novos-2026-12-16/LEIA.md. Desfazer: arquivar o item; voltar o rodapé para v81. Só espelho.
 - 16/12 07h45: Grandes exploradores — perfil novo "Emilie Snethlage" (item 6b2268a5f8f1cf08e326f839), 4 línguas, mapa da WAS (mini-mapa v83 no rodapé do modelo, era v82). Desfazer: arquivar o item; voltar o rodapé para v82. Só espelho.
 - 16/12 07h52: modelo Grandes exploradores — bloco <style> no rodapé: anos da linha do tempo (tema escuro, #ef5a48) e legendas (tema claro, #4a5361) legíveis quando a seção tem fundo dw-alt. Achado no perfil de Snethlage pelo verificador (2,65 e 4,46); depois do ajuste, zero itens nos dois temas. Desfazer: apagar o bloco do rodapé.
+
+- 16/12 07h56 — Novo grande explorador: Alexandre Rodrigues Ferreira (PT/EN/ES/FR), item 6b226d1b4b132b938ed6bb72, com mapa da WAS (mini-mapa v84). Só no espelho. Desfazer: arquivar o item; rodapé do modelo de volta para v83.

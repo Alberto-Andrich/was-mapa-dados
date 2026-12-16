@@ -23,7 +23,10 @@ Desfazer um perfil: arquivar o item (não apagar). Desfazer o mapa: voltar o rod
 3. [RESOLVIDO 07h25: perfis separados; cada perfil menciona o parceiro com link e, se possível, uma foto da dupla] Duplas da lista (Tharp e Heezen, B. Piccard e Jones, Mallory e Irvine, Herzog e Lachenal): um perfil para a dupla ou um para cada pessoa? Vão para o fim da fila até a resposta.
 
 ## Fila (lista de 28 do Alberto, em lista-28-do-alberto.txt; depois as 43 sugestões aprovadas)
-Ordem: a da lista, com as duplas no fim. Próximo: Alexandre Rodrigues Ferreira.
+Ordem: a da lista, com as duplas no fim. - 4. Alexandre Rodrigues Ferreira (16/12 07h56): item 6b226d1b4b132b938ed6bb72, foto 6b226d1b4b132b938ed6bb6d, mini-mapa v84. Fotos: retrato atribuído (domínio público) e corte de canoa por Codina. Testado nos dois temas: só o alt oculto do mapa (já conhecido). Desfazer: arquivar o item e voltar o rodapé para v83.
+- Pendência 4 (menor): a legenda do mini mapa repete "A Viagem Filosófica" nas 4 linhas (um nome por trecho seria melhor).
+
+Próximo: Hiram Bingham.
 
 ## Regra do Alberto (16/12, 07h31) — duplas
 - Grandes exploradores que fizeram algo em dupla têm perfis SEPARADOS (cada um é uma personalidade e merece destaque próprio).
