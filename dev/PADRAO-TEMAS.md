@@ -28,3 +28,5 @@ Pedido do Alberto: verificar SEMPRE os dois temas em todo conteúdo novo ou alte
 ## Regras de publicação ligadas (15/12/2026)
 - Toda reportagem nova precisa de imagem de compartilhamento (Open Graph): é ela que aparece nos cards "Mais sobre este lugar" das galerias.
 - Fotos de galeria: campo "foto" com 1600 px e campo "miniatura" com 960 px de largura (v1/leves-m), para a grade carregar leve.
+
+- Crédito sobre foto (faixa escura .wcc): texto sempre branco, nos dois temas (15/12, ajustes 1.0.43).
