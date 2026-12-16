@@ -100,3 +100,4 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 
 ## Grande reportagem Astrofotografia — EM ANDAMENTO (15/12 13h30)
 - Mesmos moldes da reportagem Auroras: muitos infográficos, muita informação técnica, texto leve e gostoso de ler. 4 línguas.
+- (Alberto, 16/12 09h19) Grandes exploradores: cartela "Heróis invisíveis" depois de "Sertão e povos indígenas", abrindo a página dos Heróis Invisíveis; e os heróis publicados também entram em "Últimos publicados". Fazer logo depois do Bill Stone.
