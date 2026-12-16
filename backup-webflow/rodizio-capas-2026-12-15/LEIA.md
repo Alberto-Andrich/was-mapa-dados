@@ -7,3 +7,6 @@ Pedido do Alberto (21h49): P1 última grande reportagem, P2 penúltima (fixas); 
 
 ## 2.0.1 (15/12 23h30)
 Cores de fundo em ciclo de 3 (regra do Alberto 23h00: painel nunca com a cor do vizinho). Depois do Mapa (cor 2): Cor 1, 2, 3, 1... até a Linha do tempo. Escuro #11161d/#000000/#080b0f; claro #e9e4d8/#f7f5f0/#efece5. Ajustes de contraste: links vermelhos dos Grandes exploradores #ef5a48 no escuro, números das abas do Radar e créditos da Biblioteca mais claros. Desfazer: src do rodapé para 2.0.0.
+
+## 2.0.2 e 2.0.3 (15/12 23h45)
+Tira do mosaico da Galeria da home (wasmosaico 1.0.5, lista window.__WASMOS_DADOS) a montagem do cume do Carstensz (lugar-carstensz-cume, Mário Simoes), a pedido do Alberto (23h10: montagem, baixa qualidade). 2.0.3 filtra também quando o mosaico carrega depois do rodízio. O mosaico segue com 18 fotos, sorteadas entre 254. Desfazer: src do rodapé para 2.0.1. Cópia do wasmosaico 1.0.5 em ferramentas/baixar/arquivos/.
