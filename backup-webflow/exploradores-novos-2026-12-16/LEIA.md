@@ -53,3 +53,12 @@ Ordem: a da lista, com as duplas no fim. - 4. Alexandre Rodrigues Ferreira (16/1
 
 Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
 - 16/12 10h48 Bill Stone conferido no espelho: claro e escuro sem alertas; mini mapa v88 carrega.
+
+## 9. Nellie Bly (11h10 Brasília)
+- Item 6b2299fb98b8a080f4066eae (pt/en/es/fr), slug nellie-bly, categoria Desertos e grandes travessias (também Oceanos e navegação no texto). foto fileId 6b2299fb98b8a080f4066ea9.
+- Fotos (domínio público, Commons): retrato c. 1890 por H. J. Myers (LoC cph.3b22819, "Nellie Bly 2.jpg", sem recorte, rosto já em evidência); jogo "Round the World with Nellie Bly", página do The World de 26/01/1890 ("Round the world with Nellie Bly 1890.jpg").
+- Mapa: volta ao mundo para o leste, bbox -100 a 260 com wrap (SVG) e longitudes acima de 180 no Pacífico (mapa da WAS); a linha sai no Kansas pela direita e volta pela esquerda.
+- Mini mapa v89 no rodapé do template. Espelho publicado ~11h08.
+- Conferido 11h12: verificador sem itens no claro e no escuro; #mapa com canvas e src mini-mapa-v89.js (globo abre centrado na Ásia, rota inteira visível).
+- Desfazer: isDraft true no item (4 línguas); rodapé voltar para v88.
+- Pendência 6 (menor): o texto do mapa fala em "borda direita/esquerda", que vale para o modo Plano; no Globo a linha é contínua. Pendência 4 também aqui (legenda repete o título em cada trecho).
