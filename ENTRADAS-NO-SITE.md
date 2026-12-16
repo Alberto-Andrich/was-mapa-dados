@@ -660,3 +660,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12 21h20 · Home · capa do Thistlegorm trocada (foto 33, Wikicomman, CC BY-SA 4.0) · backup-webflow/capa-thistlegorm-home-2026-12-15/LEIA.md
 - 15/12 21h35 · Home · Biblioteca: legenda das capas e enquadramento corrigidos (ajustes 1.0.40, carregador 1.0.48) · v1/ajustes/LEIA.md
 - 15/12 20h58 · Home · Galeria: crédito e quadro corrigidos (ajustes 1.0.39, carregador 1.0.47) · v1/ajustes/LEIA.md
+- 15/12 21h45 · Home · "Matéria de capa" extinta: painel da Aéropostale passa a "Grande reportagem · Grandes exploradores" (EN Feature story · Great explorers; ES Gran reportaje · Grandes exploradores; FR Grand reportage · Grands explorateurs). Desfazer: voltar o texto do bloco bb23dfac-4bc4-21d3-9018-7f5f4d78dd73 nas 4 línguas (antes: Matéria de capa / Cover story / Reportaje de portada / À la une).
