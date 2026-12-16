@@ -1,5 +1,4 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 253; faltam: 1
-ok Gran_cenote_Tulum__20767214144_-56b216c3 (1920, 1440)
-novas: 1 prontas: 292 erros: 0
+lista: 253; faltam: 0
+novas: 0 prontas: 292 erros: 0
