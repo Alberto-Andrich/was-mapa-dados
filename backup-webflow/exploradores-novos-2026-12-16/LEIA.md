@@ -26,7 +26,10 @@ Desfazer um perfil: arquivar o item (não apagar). Desfazer o mapa: voltar o rod
 Ordem: a da lista, com as duplas no fim. - 4. Alexandre Rodrigues Ferreira (16/12 07h56): item 6b226d1b4b132b938ed6bb72, foto 6b226d1b4b132b938ed6bb6d, mini-mapa v84. Fotos: retrato atribuído (domínio público) e corte de canoa por Codina. Testado nos dois temas: só o alt oculto do mapa (já conhecido). Desfazer: arquivar o item e voltar o rodapé para v83.
 - Pendência 4 (menor): a legenda do mini mapa repete "A Viagem Filosófica" nas 4 linhas (um nome por trecho seria melhor).
 
-Próximo: Hiram Bingham.
+- 5. Hiram Bingham (16/12 08h15): item 6b2270a3ee5134d8c8837742, foto 6b2270a1ee5134d8c8837715, mini-mapa v85, categoria Montanhas. Fotos: retrato 1916 (Harris & Ewing) e Machu Picchu 24/07/1911 (H. L. Tucker), domínio público. Testado nos dois temas: só o alt oculto do mapa. Desfazer: arquivar o item e voltar o rodapé para v84.
+- Nota: o ID da categoria Aviação no resumo antigo estava errado; a lista certa está em ferramentas/exploradores/CATEGORIAS.md.
+
+Próximo: Cabeza de Vaca.
 
 ## Regra do Alberto (16/12, 07h31) — duplas
 - Grandes exploradores que fizeram algo em dupla têm perfis SEPARADOS (cada um é uma personalidade e merece destaque próprio).
