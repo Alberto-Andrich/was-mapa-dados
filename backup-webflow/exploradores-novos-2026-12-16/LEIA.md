@@ -19,12 +19,12 @@ Desfazer um perfil: arquivar o item (não apagar). Desfazer o mapa: voltar o rod
 
 ## Pendências para perguntar depois
 1. [RESOLVIDO 07h24: usar o que tem] Florence: o único retrato livre é uma foto pequena (340 x 462 px, c. 1875). Há uma pintura de Sílvia Basílio de Matos no Centro de Memória da Unicamp, mas sem licença clara. Fica a foto pequena até haver opção melhor.
-2. Florence: rota da expedição ainda não está no Mapa da aventura (mapa-rotas.json não tem a expedição Langsdorff). Sugerir criar a rota "Expedição Langsdorff" no mapa principal.
+2. [RESOLVIDO 16/12 13h50: rota "Expedição Langsdorff" (id langsdorff) no mapa-rotas.json, rotas-indice.json e i18n; traçado aproximado: Rio → Porto Feliz → Tietê, Paraná, Pardo, Taquari, Paraguai → Cuiabá → Diamantino → Arinos/Juruena/Tapajós → Santarém → Belém, e o ramo Guaporé/Madeira até o Amazonas; backup em rota-langsdorff-antes/] Florence: rota da expedição ainda não estava no Mapa da aventura (mapa-rotas.json não tem a expedição Langsdorff). Sugerir criar a rota "Expedição Langsdorff" no mapa principal.
 3. [RESOLVIDO 07h25: perfis separados; cada perfil menciona o parceiro com link e, se possível, uma foto da dupla] Duplas da lista (Tharp e Heezen, B. Piccard e Jones, Mallory e Irvine, Herzog e Lachenal): um perfil para a dupla ou um para cada pessoa? Vão para o fim da fila até a resposta.
 
 ## Fila (lista de 28 do Alberto, em lista-28-do-alberto.txt; depois as 43 sugestões aprovadas)
 Ordem: a da lista, com as duplas no fim. - 4. Alexandre Rodrigues Ferreira (16/12 07h56): item 6b226d1b4b132b938ed6bb72, foto 6b226d1b4b132b938ed6bb6d, mini-mapa v84. Fotos: retrato atribuído (domínio público) e corte de canoa por Codina. Testado nos dois temas: só o alt oculto do mapa (já conhecido). Desfazer: arquivar o item e voltar o rodapé para v83.
-- Pendência 4 (menor): a legenda do mini mapa repete "A Viagem Filosófica" nas 4 linhas (um nome por trecho seria melhor).
+- Pendência 4 [RESOLVIDA 16/12 13h50, mini mapa v95–v98: cada trecho com nome próprio, spec['rot'] nos perfis; sem rot, "A → B"] (menor): a legenda do mini mapa repete "A Viagem Filosófica" nas 4 linhas (um nome por trecho seria melhor).
 
 - 5. Hiram Bingham (16/12 08h15): item 6b2270a3ee5134d8c8837742, foto 6b2270a1ee5134d8c8837715, mini-mapa v85, categoria Montanhas. Fotos: retrato 1916 (Harris & Ewing) e Machu Picchu 24/07/1911 (H. L. Tucker), domínio público. Testado nos dois temas: só o alt oculto do mapa. Desfazer: arquivar o item e voltar o rodapé para v84.
 - Nota: o ID da categoria Aviação no resumo antigo estava errado; a lista certa está em ferramentas/exploradores/CATEGORIAS.md.
@@ -33,7 +33,7 @@ Ordem: a da lista, com as duplas no fim. - 4. Alexandre Rodrigues Ferreira (16/1
 - Pendência 4 vale também aqui: a legenda do mini mapa repete o título do mapa em cada trecho.
 
 - 7. Victor Vescovo (16/12 08h55): item 6b2279fbf058631b837b2ed5, foto 6b2279fbf058631b837b2ed0, mini-mapa v87, categoria Oceanos e navegação. Pessoa viva: sem retrato; fotos do submarino Limiting Factor e do fundo do Challenger Deep (CC BY-SA 4.0). Primeiro perfil de pessoa viva: o build agora omite a linha "Morte" quando morte=''. Testado nos dois temas: só o alt oculto do mapa. Desfazer: arquivar o item e voltar o rodapé para v86.
-- Pendência 5: no mapa de Vescovo, o globo abre centrado na África (centro do bbox mundial) e as rotas só aparecem ao girar ou no modo Plano; e a ficha chama as fossas de "Cidade". Ver se dá para abrir no Plano e usar outro rótulo.
+- Pendência 5 [RESOLVIDA 16/12 13h50, v95: rotas de mais de meio mundo abrem no Plano; pontos com tipo "Fossa oceânica"; nos outros perfis novos, "Lugar"]: no mapa de Vescovo, o globo abre centrado na África (centro do bbox mundial) e as rotas só aparecem ao girar ou no modo Plano; e a ficha chama as fossas de "Cidade". Ver se dá para abrir no Plano e usar outro rótulo.
 
 
 
@@ -61,7 +61,7 @@ Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
 - Mini mapa v89 no rodapé do template. Espelho publicado ~11h08.
 - Conferido 11h12: verificador sem itens no claro e no escuro; #mapa com canvas e src mini-mapa-v89.js (globo abre centrado na Ásia, rota inteira visível).
 - Desfazer: isDraft true no item (4 línguas); rodapé voltar para v88.
-- Pendência 6 (menor): o texto do mapa fala em "borda direita/esquerda", que vale para o modo Plano; no Globo a linha é contínua. Pendência 4 também aqui (legenda repete o título em cada trecho).
+- Pendência 6 [RESOLVIDA 16/12 13h50: frase nova nas 4 línguas, item atualizado] (menor): o texto do mapa fala em "borda direita/esquerda", que vale para o modo Plano; no Globo a linha é contínua. Pendência 4 também aqui (legenda repete o título em cada trecho).
 
 ## 10. Annie Smith Peck (11h40 Brasília)
 - Item 6b22a02950091ad6eba6bc67 (pt/en/es/fr), slug annie-smith-peck, categoria Montanhas. foto fileId 6b22a02950091ad6eba6bc63.
@@ -136,3 +136,11 @@ Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
 - Espelho publicado ~13h31. Conferido ~13h33 (mapa revisto depois do deploy do SVG alargado) em /explorers/hermann-buhl: verificador 1.0.1 sem itens no claro e no escuro; retrato (1025 px), foto do Nanga Parbat (1600 px) e SVG (1000 px) carregam. localStorage 'was-tema' e data-tema removidos.
 - Desfazer: isDraft true no item (4 línguas).
 - Pendência (menor): o item PT usa o retrato pelo Worker no corpo (criado antes do fileId); EN/ES/FR usam o CDN (igual às pendências 8 e 10).
+
+## Correção dos mapas (16/12, 13h50 Brasília)
+- Mini mapa: v94 → v95 → v96 → v97 → v98 no rodapé do modelo (detalhes em v1/mini/LEIA.md). Gerador ferramentas/mini/gerar_perfis.py: legenda com spec['rot'] (rótulos por trecho, 4 línguas; adicionados em arferreira, bingham, cabezadevaca, vescovo, billstone, nellybly, annie_peck, markham, lynne_cox) ou "A → B" automático; cfg.tk (tipo na ficha; spec['tipo'] em vescovo); cfg.mg (margem para botões e rótulos, rótulos mudam de lado, de oeste para leste); cfg.pl para rotas com mais de 180° de longitude; globo [lon, lat] para configs polares.
+- Conferido 13h45–13h50 no espelho: Vescovo (abre no Plano com as 4 rotas, legenda por trecho, ficha "Fossa oceânica"), Annie Peck (Popocatépetl visível; legenda 1908/1911), Nellie Bly (Plano, 7 trechos com nome, frase nova), Bill Stone (4 trechos com nome), Felicity Aston e Lincoln Ellsworth (abrem na Antártida, ficha preenchida), Amelia Earhart (perfil antigo, igual a antes). Verificador de contraste 1.0.1 em Vescovo: zero itens no claro e no escuro; tema restaurado.
+- Pendência 12 (menor): em Annie Peck, Orizaba e Popocatépetl ficam a 1,3° um do outro; com o zoom inicial um dos dois rótulos fica à esquerda, perto dos botões (na v98 é o Orizaba). Solução possível: zoom inicial maior no México ou rótulo fixo por ponto.
+- Pendência 13 (menor): perfis antigos da v77 com um trecho só (ex.: Lincoln Ellsworth) ainda repetem o título na legenda ("A travessia de 1935" duas vezes) e chamam todos os pontos de "Cidade" na ficha (Ilha Dundee). O gerador novo resolve só os perfis feitos por gerar_perfis.py.
+- Pendência 14 (menor): nos mapas com cfg.pl (Vescovo, Nellie Bly, Lynne Cox), o círculo de destaque inicial ("radar") aparece por 5 s no centro do bbox (África/Ásia), não num lugar do perfil.
+- Pendência 15 (menor): rota Langsdorff no Mapa da aventura sem paradas (mapa-paradas/rotas-paradas) e sem item na linha do tempo; traçado simplificado (31 + 21 pontos).
