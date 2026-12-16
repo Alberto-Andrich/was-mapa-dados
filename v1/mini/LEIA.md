@@ -32,3 +32,7 @@
 ## mini-mapa-v85.js (16/12/2026, ~08h15)
 - Base v84 + perfil `hiram-bingham` (expedição de 1911: Cusco → Ollantaytambo → Machu Picchu → Quillabamba → Vitcos → Espíritu Pampa).
 - Desfazer: voltar o rodapé do modelo de exploradores para v84.
+
+## mini-mapa-v86.js (16/12/2026, ~08h30)
+- Base v85 + perfil `alvar-nunez-cabeza-de-vaca` (1528–1536: Tampa → Galveston → Culiacán → Cidade do México; 1541–1542: Ilha de Santa Catarina → Cataratas do Iguaçu → Assunção).
+- Desfazer: voltar o rodapé do modelo de exploradores para v85.
