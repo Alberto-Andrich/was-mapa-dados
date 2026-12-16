@@ -53,3 +53,6 @@ Felicity Aston frozen breath.JPG | 0,0,1,1 | aston-gelo-2010
 Felicity Aston portrait.JPG | 0,0,1,1 | aston-retrato-2005
 USIS - Hermann Buhl im Wiener Konzerthaus (cropped).jpg | 0,0,1,1 | buhl-retrato-1953
 Nanga Parbat-upper rakhiot face and summit.jpg | 0,0,1,1 | buhl-nanga-rakhiot
+Jerzy Kukuczka Mount Everest 1980.jpg | 0,0,1,1 | kukuczka-everest-1980
+Mount Everest - Kukuczka Czok.jpg | 0,0,1,1 | kukuczka-czok-everest-1980
+Memorial - Rafal Cholda, Czeslaw Jakiel and Jerzy Kukuczka.jpg | 0,0,1,1 | kukuczka-memorial-lhotse
