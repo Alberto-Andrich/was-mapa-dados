@@ -37,8 +37,12 @@ JS = [("c.t==='cid'?t('Cidade'):", "c.t==='cid'?(lo(S.cfg.tk)||t('Cidade')):"),
 JS.append(("map.addLayer({id:'ct-n',type:'symbol',source:'ct',minzoom:(cfg.globo||cfg.pl||cfg.nm)?0:4.5,layout:{'text-field':['get','n'],'text-font':['Open Sans Semibold'],'text-size':12,'text-anchor':'left','text-offset':[0.9,0],'text-optional':true}", "map.addLayer({id:'ct-n',type:'symbol',source:'ct',minzoom:(cfg.globo||cfg.pl||cfg.nm)?0:4.5,layout:cfg.mg?{'text-field':['get','n'],'text-font':['Open Sans Semibold'],'text-size':12,'text-variable-anchor':['left','right','top','bottom'],'text-radial-offset':0.9,'text-justify':'auto','text-optional':true}:{'text-field':['get','n'],'text-font':['Open Sans Semibold'],'text-size':12,'text-anchor':'left','text-offset':[0.9,0],'text-optional':true}"))
 # 16/12 v97: tenta o rótulo à direita, depois em cima e embaixo; à esquerda só por último (à esquerda ficam os botões do mapa)
 JS.append(("'text-variable-anchor':['left','right','top','bottom']", "'text-variable-anchor':['left','top','bottom','right']"))
+# 16/12 v98: com cfg.mg os rótulos são posicionados de oeste para leste (o lugar mais a oeste escolhe primeiro e fica à direita, longe dos botões)
+JS.append(("properties:{n:q.n,t:q.t}", "properties:{n:q.n,t:q.t,x:q.xy[0]}"))
+JS.append(("'text-variable-anchor':['left','top','bottom','right'],", "'text-variable-anchor':['left','top','bottom','right'],'symbol-sort-key':['get','x'],"))
 for a_, b_ in JS:
     if b_ not in src:
+        if a_ not in src: print('js (já aplicada e depois modificada):', a_[:40]); continue
         assert src.count(a_) == 1, a_[:40]
         src = src.replace(a_, b_); print('js +', a_[:30])
 a = src.find('const CFG=') + len('const CFG=')
