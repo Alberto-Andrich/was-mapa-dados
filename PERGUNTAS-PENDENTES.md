@@ -107,3 +107,10 @@ Como usar:
 - 13/12, 12h01 — Tema claro: aprovado, com backup antes.
 - 13/12, 13h21 — Título da reportagem: "A guerra silenciosa que desenhou o mapa do mundo". Entra no menu com o selo "novo".
 - 13/12, 11h51 — Canal do Panamá: passou para a América Central. Os restos dos 2 mergulhadores ficam no texto do Great Blue Hole.
+
+## 16/12, 13h07 — nomes que surgiram hoje (Alberto decide depois se entram na fila de perfis)
+- Alonso de Ojeda: chegou a Aruba e Curaçao em 1499; ligaria aos destinos Arikok e Christoffelpark.
+- Matthew Webb: primeiro a atravessar o Canal da Mancha a nado (1875); ligaria a Gertrude Ederle e Lynne Cox.
+- Diana Nyad: nado Cuba–Flórida (2013); ligaria a Lynne Cox.
+- Fanny Bullock Workman: alpinista, rival de Annie Smith Peck na disputa de altitude de 1908–1909.
+- Tom Campbell Black, Bror Blixen, Denys Finch Hatton: ligados a Beryl Markham.
