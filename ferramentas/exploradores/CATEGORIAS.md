@@ -1,0 +1,12 @@
+# Categoria principal (campo Option da coleção Grandes exploradores) — lido da API em 16/12/2026
+Polos 0ea20562d9cfa9314cda14cc36e3fd6a
+Oceanos e navegação 5f2c7f2625795075578ccbd4266cf7f0
+Aviação bd76bb97ccefc806b601231c62f5580b
+Montanhas a634eb561b2de3972adfc227807dad19
+Sertão e povos indígenas e15070314f0a48a72124e97c2578ab42
+Ciência 2b0dc983e5e0e4cb6897f9b5a4cd2005
+Desertos e grandes travessias 75fa537366d532796c7205be5c4d0f79
+Selvas e florestas tropicais 1ef194a5a69b0145188243a8cf1eb68c
+Rios e grandes descidas 3ca7ba1b1cf47e2951658d73e2dd0901
+Cavernas e mundo subterrâneo 62587ff6218ec55d2d19aa5241b2cc62
+Espaço e estratosfera 87ab386067afcfb9cac2962fb857429e
