@@ -21,6 +21,6 @@ for lang in ('pt', 'en', 'es', 'fr'):
         for a_, b_ in [('é um grande explorador', 'é uma grande exploradora'), ('is a great explorer', 'is a great explorer'), ('es un gran explorador', 'es una gran exploradora'), ('est un grand explorateur', 'est une grande exploratrice')]:
             fd['corpo'] = fd['corpo'].replace(a_, b_)
     if lang == 'fr' and P['nome_curto']['fr'][0] in 'AEIOUÉÈÊH':  # 16/12: elisão em francês (de Euclides -> d’Euclides)
-        fd['corpo'] = fd['corpo'].replace('de ' + P['nome_curto']['fr'], 'd’' + P['nome_curto']['fr'])
+        import re; fd['corpo'] = re.sub(r'\bde ' + re.escape(P['nome_curto']['fr']), 'd’' + P['nome_curto']['fr'], fd['corpo'])  # \b: não mexer em 'Gertrude Ederle'
     json.dump(fd, open(os.path.join(R, f"backup-webflow/exploradores-2026-12-13/{P['slug']}-{lang}.json"), 'w'), ensure_ascii=False, indent=1)
     print(lang, len(fd['corpo']), 'chars corpo')
