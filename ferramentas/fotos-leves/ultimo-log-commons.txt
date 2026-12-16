@@ -1,5 +1,4 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 254; faltam: 1
-ok Ca__n_del_Cobre__CHH-3040febc (1920, 1079)
-novas: 1 prontas: 295 erros: 0
+lista: 254; faltam: 0
+novas: 0 prontas: 295 erros: 0
