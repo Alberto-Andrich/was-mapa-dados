@@ -38,3 +38,6 @@ Annie Smith Peck and two guides on boat deck 29 June 1908.jpg | 0,0,1,1 | peck-g
 # 16/12: Gertrude Ederle — retrato Bain News Service (LoC, domínio público); desfile na Broadway, 27/08/1926 (NY World-Telegram & Sun, domínio público)
 Gertrude Ederle.jpg | 0,0,1,1 | ederle-retrato
 Gertrude Ederle parade NYWTS.jpg | 0,0,1,1 | ederle-desfile-1926
+# 16/12: Beryl Markham — retrato c. 1930, Tekniska museet (CC BY 2.0); antes da partida sobre o Atlântico Norte, KSAK Flygrevyn (domínio público, PD-Sweden)
+Beryl Markham (12990136984).jpg | 0,0,1,1 | markham-retrato
+Beryl Markham före start över nordatlanten.jpg | 0,0,1,1 | markham-partida-1936
