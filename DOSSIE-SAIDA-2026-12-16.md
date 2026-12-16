@@ -50,7 +50,41 @@ Repositório: `Alberto-Andrich/was-mapa-dados` (clone em `/home/claude/was-mapa-
 
 ---
 
-## 2. O que foi feito hoje (tudo publicado só no espelho)
+## 1A. Regras e decisões combinadas antes de 16/12 06h42 (desde o dossiê de entrada) que continuam valendo
+
+Registradas aqui em forma resumida. O detalhe está nos LEIA das pastas `backup-webflow/*-2026-12-15/` e em `ENTRADAS-NO-SITE.md` (15/12).
+
+- **Perfis de Grandes exploradores**
+  - Todo perfil tem o **mapa interativo da WAS** (mini mapa), não um mapa qualquer desenhado na hora (Alberto, 16/12 07h02).
+  - Terminando um, passar ao próximo sem perguntar. Em caso de dúvida, o perfil vai para o fim da fila como pendência e o trabalho continua (16/12 07h01).
+- **Florence:** usar o único retrato livre que existe dele (16/12 07h24).
+- **Pares** (16/12 07h25 e 07h31):
+  - cada pessoa ganha perfil separado, com menção ao parceiro, link entre os dois e, se possível, foto da dupla;
+  - os perfis em dupla que já existem serão separados no fim da fila;
+  - casais exploradores da WAS ficam juntos.
+- **Sorteios** (rodízios, listas aleatórias) não podem ficar limitados a 100 itens: devem considerar o acervo inteiro (16/12 manhã).
+- **Dossiês do Marco Brotto e da Karina Oliani:** ignorar, por decisão do Alberto (15/12).
+- **Home:**
+  - "Matéria de capa" foi fundida em "Grande reportagem" (15/12);
+  - regra de ouro das cores (um painel nunca com o mesmo fundo do vizinho);
+  - seções fixas nunca coladas;
+  - a seção Grandes exploradores fica na home;
+  - rotação dos painéis de capa (rodízio).
+- **Colagem do Carstensz:** o Alberto pediu para remover (15/12).
+- **Feito em 15/12:**
+  - lightbox, galerias e correções de tema;
+  - certificados de Celso Cavallini e Arthur Simões Cardoso Neto;
+  - foto 33 do Thistlegorm;
+  - fotos de Kibale e dos abelharucos.
+  - Detalhes e como desfazer estão no ENTRADAS de 15/12.
+- **Galerias:** sempre completas, sem erro de nenhum tipo.
+
+## 2. O que foi feito em 16/12 (tudo publicado só no espelho)
+
+- **Primeira tarefa do dia (06h42–07h00):**
+  - conferir quais dos 28 nomes da lista do Alberto já estavam no portal;
+  - montar as sugestões; as 43 aprovadas estão no fim da fila;
+  - começar os perfis novos.
 
 ### 2.1 Perfis novos de Grandes exploradores (coleção `6b0837c0a87db1ef502abe95`)
 
