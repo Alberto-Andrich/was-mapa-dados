@@ -210,3 +210,9 @@ Causa: a 1.0.1 só desenhava depois de receber a lista do CMS pelo Worker; quand
 
 ## herois-1.0.3 (13/12, 23h10)
 No primeiro desenho (herois.json), heroi sem foto mostra a inicial em vez de imagem quebrada (src="undefined"). Desfazer: voltar o script da pagina para herois-1.0.2.js.
+
+## 16/12 10h55 — cartela e "Últimos publicados" (pedido do Alberto 09h19)
+- Página Grandes exploradores (6b06eba4a94eb08bc36d10e3): script registrado novo "wascartelaherois" 1.0.0 (v1/herois/cartela-herois-1.0.0.js, SRI sha384) acrescenta o card "Heróis Invisíveis" depois de "Sertão e povos indígenas", 4 línguas, contagem e nomes do herois.json (pub true), link /mundo-was/herois-invisiveis.
+- "Últimos publicados": voltou ao script wasultimospublicados 1.1.0 (com heróis). Os heróis entram pela data de publicação.
+- Conferido no espelho: card presente (28 heróis), 27 heróis nos dados da lista; contraste claro e escuro sem alertas.
+- Desfazer: remove_page_script wascartelaherois; set_page_scripts voltando wasultimospublicadossemherois 1.1.1 no lugar de wasultimospublicados 1.1.0; publicar o espelho.
