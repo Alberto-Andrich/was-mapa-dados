@@ -20,6 +20,18 @@ Coleção Destinos `6b0837c81c01a8c7356ac72e`, 4 línguas (PT/EN/ES/FR), isDraft
 - Payloads: `sac-actun-{pt,en,es,fr}.json`, `sac-actun-pt-criacao.json`; gerador `gerador/e01.py`.
 - Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
 
+### Barrancas del Cobre — Sierra Tarahumara (Chihuahua), 16/12 13h38
+- Item `6b22bd1aebceb70c26892986`, slug `barranca-del-cobre`, PT/EN/ES/FR (nome EN "Copper Canyon (Barrancas del Cobre) — …"). Categorias Parques nacionais, Trekking, Patrimônio histórico (e equivalentes). Ícone parque-nacional.
+- Antes de criar: slugs barranca-del-cobre, barrancas-del-cobre, copper-canyon, barranca-do-cobre, sierra-tarahumara, chepe, basaseachi, cascada-de-basaseachi e slugs com "cobre"/"tarahumara": nada existia.
+- Foto: `Cañón del Cobre, CHH.jpg`, Balaenicactus, CC BY-SA 4.0 (licença lida na API do Commons). Capa `v1/leves-h/Ca__n_del_Cobre__CHH-3040febc-1600.webp` (só a 1600). Item criado só depois do workflow e do deploy do Worker (success + ~50 s): a foto veio preenchida de primeira. Asset Webflow `6b22bd1aebceb70c26892980`.
+- Explorador ligado: nenhum (sem fonte/perfil). Nenhuma pessoa citada no texto.
+- Fontes: México Desconocido (profundidades: Urique 1.879, Sinforosa 1.830, Batopilas 1.800, Candameña 1.750 m; nome vem do ramal com minas de cobre); Wikipedia Copper Canyon (6 cânions, 65 mil km², chuvas a partir de julho, abril–junho quente e seco, rarámuri ~70 mil, rarajípari, Batopilas c. 1632, prata no séc. XVII e escravização, flora/fauna); chepe.mx (inauguração 24/11/1961, rede nacional 1987); AMF/Grupo México (86 túneis, 37 pontes de destaque); México Desconocido Chepe Express (653 km); ziprider.com (2.554 m num só cabo); Expansión 2024 (teleférico ~3 km, 48 km de Creel); Excélsior 2017; FAOLEX/DOF (Parque Nacional Cascada de Bassaseachic, decreto 2/2/1981, Ocampo); Wikipedia Basaseachic (246 m) e Piedra Volada (453 m, sazonal).
+- Fora ou com "confirme": preços (nenhum valor), horários do Chepe, taxa CONANP; segurança só manda consultar avisos oficiais e operadores locais. Não afirmei "Parque Nacional Barranca del Cobre" (não confirmado na CONANP). 270 km Chihuahua–Basaseachi vem de guia turístico (aprox.).
+- Mapa: rótulos só nomes locais (Divisadero, Cascada de Basaseachi, Piedra Volada, Creel, Urique, Batopilas, Guachochi); posições aproximadas.
+- Espelho publicado ~13h38 (?v=1). /destinations/barranca-del-cobre: 1ª rodada do verificador acusou botões/pílulas no claro (transição de 0,15 s); 2ª rodada sem alertas no claro e no escuro. Mini mapa abre na Sierra Tarahumara. Tema resetado.
+- Payloads: `barranca-del-cobre-{pt,en,es,fr}.json`, `barranca-del-cobre-pt-criacao.json`; gerador `gerador/e02.py`.
+- Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
+
 ## Gerador
 Cópia do gerador do Caribe, com `build.py` mudado: região "América do Norte" e `continente` vindo de `D['continente']` (padrão 238e0940…). `mk.py` grava nesta pasta.
 - `python3 mk.py eNN create` → payload PT de criação (foto pela URL do Worker; espere o deploy do Worker antes).
