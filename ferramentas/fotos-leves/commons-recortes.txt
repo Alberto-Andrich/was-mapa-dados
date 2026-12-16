@@ -42,3 +42,6 @@ Gertrude Ederle parade NYWTS.jpg | 0,0,1,1 | ederle-desfile-1926
 Beryl Markham (12990136984).jpg | 0,0,1,1 | markham-retrato
 M. Percival (auteur de l'avion piloté par Mme Markham) et Mme Beryl Markham dînent ensemble - btv1b9045336m.jpg | 0,0,1,1 | markham-percival-1936
 M. Percival (auteur de l'avion piloté par Mme Markham) et Mme Beryl Markham dînent ensemble - btv1b9045336m.jpg | 0.08,0.09,0.95,0.94 | markham-percival-jantar
+# 16/12: Lynne Cox — retrato em 2012, TEDxMonterey (CC BY-SA 2.0); navio Lyubov Orlova em Neko Harbour, Jerzy Strzelecki, 2000 (CC BY 3.0)
+Lynne Cox.jpg | 0,0,1,1 | cox-retrato
+Orlova(js).jpg | 0,0,1,1 | cox-neko-orlova
