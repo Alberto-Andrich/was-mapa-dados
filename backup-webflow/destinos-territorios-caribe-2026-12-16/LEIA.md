@@ -7,11 +7,19 @@ Coleção Destinos `6b0837c81c01a8c7356ac72e`, continente América Central e Car
 | Destino | Território | slug | item id | foto |
 |---|---|---|---|---|
 | El Yunque | Porto Rico | el-yunque | 6b2280f84231a8ce5061c5c2 | La Coca Falls, El Yunque National Forest.jpg — Jami430, CC BY-SA 4.0; asset Webflow 6b2280f84231a8ce5061c53b |
+| Stingray City | Ilhas Cayman | stingray-city | 6b2284f89e77e10b9805b49d | Stingray CIty in Grand Cayman.jpg — Kfulgham84, CC BY-SA 3.0; asset Webflow 6b2284f89e77e10b9805b45d |
 
 - Explorador no destino (campo do destino, não do explorador): Colombo `6b0856235f93b80c34cee04c`.
 - Payloads: `el-yunque-{pt,en,es,fr}.json` (finais) e `el-yunque-pt-criacao.json` (criação, sem corpo).
 - Fontes: USDA Forest Service (fs.usda.gov/elyunque), Wikipedia (El Yunque National Forest), U.S. Fish and Wildlife Service (papagaio de Porto Rico), recreation.gov (reserva da PR-191, mencionada como "confirme antes de ir").
 - Pendência de explorador: Colombo passou por Porto Rico (1493); o campo `lugares-por-onde-passou` dele NÃO foi alterado (regra de convivência). Juan Ponce de León é citado no texto; não verifiquei se existe item de explorador dele.
+
+### Stingray City (Ilhas Cayman), 16/12 09h40
+- Item `6b2284f89e77e10b9805b49d`, slug `stingray-city`, PT/EN/ES/FR, categoria Mergulho/Diving/Buceo/Plongée, ícone mergulho. Gerador `gerador/e02.py`; payloads `stingray-city-{pt,en,es,fr}.json` e `stingray-city-pt-criacao.json`.
+- Explorador no campo do destino: Colombo `6b0856235f93b80c34cee04c` (avistou as ilhas em 1503). Campo do explorador NÃO alterado (pendência).
+- Fontes: doe.ky/marine/stingrays (zonas de interação, licença anual dos operadores, regras de 2007); Wikipedia (Stingray City; Cayman Islands: Colombo 1503, Tratado de Madri 1670, Ten Sail 1794, separação da Jamaica 1962, Ivan 2004); Cayman Compass 2019 (censo recorde, 113 raias) e 2013 (lei de 2007, queda de 2012); bepress/NSU (alimentação desde 1986). Preços (US$ 50–120) de agências em 2026, marcados "confirme".
+- Espelho publicado ~09h38. Conferência em /destinations/stingray-city: claro e escuro OK. O verificador acusou o botão "Compartilhar este guia" e o retrato de Colombo, mas são falsos positivos (transição de 0,15 s do botão; retrato lazy ainda não carregado). Valores finais: claro rgb(26,29,33) sobre fundo claro, escuro branco sobre escuro.
+- Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
 
 ## Como desfazer
 Nunca apagar. Marcar o item `6b2280f84231a8ce5061c5c2` como rascunho (isDraft true) nas 4 línguas e republicar só o espelho.
@@ -42,4 +50,4 @@ Todas em `ferramentas/fotos-leves/commons-capas.txt` → `v1/leves-h/<chave>-160
 Obs.: as capas de Stingray City, Grace Bay, Trunk Bay, The Baths e Tintamarre entraram no commit 694046d0; conferir o deploy do Worker antes de usar.
 
 ## Pendências
-- 11 territórios ainda sem destino (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
+- 10 territórios ainda sem destino (Cayman feito) (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
