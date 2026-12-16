@@ -81,3 +81,6 @@ Galeria da home: quadro escuro atrás das fotos, crédito só sobre a foto e sem
 
 ## 1.0.40 (15/12 21h35)
 Biblioteca da home: a legenda "Capa: ..." dos livros de capa única saiu da borda do quadro e foi para o texto do card, embaixo dos selos de idioma; a capa agora ocupa o quadro inteiro, sem deslocamento. Conferido nos temas claro e escuro. Desfazer: carregador wasrolagemmelhorar 1.0.47 (ajustes 1.0.39).
+
+## 1.0.41 (15/12 22h35)
+Mapas (camada Observação de fauna): foto dos Chimpanzés de Kibale (mapa-fa-w6.jpg) com foco no alto (50% 5%), para não cortar os olhos. Desfazer: carregador wasrolagemmelhorar 1.0.48 (ajustes 1.0.40).
