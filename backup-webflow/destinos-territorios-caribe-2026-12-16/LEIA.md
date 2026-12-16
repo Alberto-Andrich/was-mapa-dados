@@ -28,6 +28,14 @@ Coleção Destinos `6b0837c81c01a8c7356ac72e`, continente América Central e Car
 - Espelho publicado ~09h47. /destinations/grace-bay: verificador claro e escuro sem alertas; tema resetado.
 - Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
 
+### Trunk Bay (Ilhas Virgens Americanas), 16/12 10h53
+- Item `6b22961c1b27bb11969e5a2b`, slug `trunk-bay`, PT/EN/ES/FR, categorias Mergulho + Vida selvagem, ícone parque nacional. Gerador `gerador/e04.py`; payloads `trunk-bay-{pt,en,es,fr}.json` e `trunk-bay-pt-criacao.json`. Foto: asset `6b22961b1b27bb11969e59df` (St John Trunk Bay 3.jpg, Fred Hsu, CC BY-SA 3.0); imagem vista antes do alt.
+- Antes de criar, conferi slugs trunk-bay, virgin-islands-national-park, st-john e parecidos (contains trunk/virgin/john): nada existia; o assistente anterior não chegou a criar item.
+- Explorador no destino: Colombo `6b0856235f93b80c34cee04c` (passou pelas ilhas em 1493 e lhes deu o nome). Campo do explorador NÃO alterado (pendência).
+- Fontes: nps.gov/viis (places to go: trilha de 225 jardas, praia de 0,3 milha, estrutura; fees: US$ 5 para 16+, sem dinheiro desde 1/10/2026; hours: 8h-16h, sem salva-vidas; directions: STT, Red Hook, Cruz Bay; timeline: revolta de 1733, Rockefeller); nps.gov/thingstodo (trilha 30-60 min, pets não); NPS FAQ (alta temporada nov-abr, aluguéis em Cinnamon/Maho, capim marinho e tartarugas); NPS article contact-period (colonização dinamarquesa 1718, taínos); NPS intro (lei de 2/8/1956, abertura 1/12/1956, Hassel 1978); nps.gov/places (monumento de 2001, 12.708 acres); folheto NPS 1960 (Colombo 1493, Santa Úrsula, petróglifos); Wikipedia (quase 60% da ilha). Proposta de aumento de taxas (2024) citada como "confirme".
+- Espelho publicado ~10h51. /destinations/trunk-bay: claro e escuro OK; o verificador só acusou o alt do retrato de Colombo ainda não carregado (falso positivo conhecido). Tema resetado.
+- Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
+
 ## Como desfazer
 Nunca apagar. Marcar o item `6b2280f84231a8ce5061c5c2` como rascunho (isDraft true) nas 4 línguas e republicar só o espelho.
 
@@ -57,4 +65,4 @@ Todas em `ferramentas/fotos-leves/commons-capas.txt` → `v1/leves-h/<chave>-160
 Obs.: as capas de Stingray City, Grace Bay, Trunk Bay, The Baths e Tintamarre entraram no commit 694046d0; conferir o deploy do Worker antes de usar.
 
 ## Pendências
-- 9 territórios ainda sem destino (Cayman e Turks e Caicos feitos) (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
+- 8 territórios ainda sem destino (Cayman, Turks e Caicos e Ilhas Virgens Americanas feitos) (tabela acima). Parado por custo: cada destino nas 4 línguas leva cerca de 75 KB de texto que precisa passar inteiro pela ferramenta do Webflow (e volta inteiro na resposta).
