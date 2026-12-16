@@ -12,3 +12,6 @@ Euclides da Cunha.jpg | 0,0,1,1 | euclides-retrato-c1900
 # 16/12: Emilie Snethlage — retrato de 1906 (Museum für Naturkunde Berlin, domínio público); maria-catraca (Hemitriccus minor, "Snethlage's tody-tyrant"), Hector Bottai, CC BY-SA 4.0
 Emilie-Snethlage.png | 0,0,1,1 | snethlage-retrato-1906
 Hemitriccus minor - Snethlage's tody-tyrant.JPG | 0,0,1,1 | snethlage-hemitriccus-minor-bottai
+# 16/12: Alexandre Rodrigues Ferreira — retrato atribuído, séc. 18 (domínio público); corte de uma canoa da Viagem Filosófica, por Joaquim José Codina (domínio público)
+Alexandre Rodrigues Ferreira.jpg | 0,0,1,1 | arferreira-retrato
+Section of a canoe.jpg | 0,0,1,1 | arferreira-canoa-codina
