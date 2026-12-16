@@ -52,3 +52,6 @@
 
 ## v91 (16/12, 11h55 Brasília)
 - mini-mapa-v91.js = v90 + Gertrude Ederle (gertrude-ederle): travessia a nado do Canal da Mancha em 6/8/1926, Cap Gris-Nez–Kingsdown (curva aproximada), pontos Dover e Calais; bbox apertado no Estreito de Dover. Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v90.js.
+
+## v92 (16/12, 12h32 Brasília)
+- mini-mapa-v92.js = v91 + Beryl Markham (beryl-markham): voo solo de 4–5/9/1936, Abingdon–Baleine Cove (Cape Breton) pelo grande círculo (traçado aproximado), segundo trecho Baleine Cove–Nova York (não voado), pontos Abingdon, Baleine Cove, Nova York e Njoro (Quênia); bbox -80 a 42 / -6 a 58. Desfazer: no rodapé do template de exploradores, voltar o src para mini-mapa-v91.js.
