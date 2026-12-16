@@ -663,3 +663,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 15/12 21h45 · Home · "Matéria de capa" extinta: painel da Aéropostale passa a "Grande reportagem · Grandes exploradores" (EN Feature story · Great explorers; ES Gran reportaje · Grandes exploradores; FR Grand reportage · Grands explorateurs). Desfazer: voltar o texto do bloco bb23dfac-4bc4-21d3-9018-7f5f4d78dd73 nas 4 línguas (antes: Matéria de capa / Cover story / Reportaje de portada / À la une).
 - 15/12 21h52 · Home · painel de Bwindi: "Destino" -> "Guia de destino" nas 4 línguas (bloco dc235e94-a010-901b-993e-ae0464d19ade; antes Destino / Destination / Destino / Destination).
 - 15/12 22h35 · Mapas · fotos reenquadradas: Chimpanzés de Kibale (mapas) e abelharucos (guia de Bwindi) (ajustes 1.0.41, carregador 1.0.49) · v1/ajustes/LEIA.md
+- 15/12 22h50 · Bwindi · abelharucos reenquadrados de novo, 50% 46% (ajustes 1.0.42, carregador 1.0.50) · v1/ajustes/LEIA.md

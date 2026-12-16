@@ -84,3 +84,6 @@ Biblioteca da home: a legenda "Capa: ..." dos livros de capa única saiu da bord
 
 ## 1.0.41 (15/12 22h35)
 Mapas (camada Observação de fauna): foto dos Chimpanzés de Kibale (mapa-fa-w6.jpg) com foco no alto (50% 5%), para não cortar os olhos; e foto dos abelharucos no cartão Observação de aves do guia de Bwindi com foco em 50% 28%. Desfazer: carregador wasrolagemmelhorar 1.0.48 (ajustes 1.0.40).
+
+## 1.0.42 (15/12 22h50)
+Abelharucos de Bwindi: foco 50% 46% (antes 50% 28%, sobrava vazio em cima e cortava as aves embaixo nos cartões largos). Desfazer: carregador wasrolagemmelhorar 1.0.49.
