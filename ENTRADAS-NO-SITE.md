@@ -676,3 +676,4 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 16/12 07h56 — Novo grande explorador: Alexandre Rodrigues Ferreira (PT/EN/ES/FR), item 6b226d1b4b132b938ed6bb72, com mapa da WAS (mini-mapa v84). Só no espelho. Desfazer: arquivar o item; rodapé do modelo de volta para v83.
 - 16/12 08h15 — Novo grande explorador: Hiram Bingham (PT/EN/ES/FR), item 6b2270a3ee5134d8c8837742, com mapa da WAS (mini-mapa v85). Só no espelho. Desfazer: arquivar o item; rodapé do modelo de volta para v84.
 - 16/12 08h30 — Novo grande explorador: Álvar Núñez Cabeza de Vaca (PT/EN/ES/FR), item 6b2274102a601c22cedd3e90, com mapa da WAS (mini-mapa v86). Só no espelho. Desfazer: arquivar o item; rodapé do modelo de volta para v85.
+- 16/12 08h55 — Novo grande explorador: Victor Vescovo (PT/EN/ES/FR), item 6b2279fbf058631b837b2ed5, com mapa da WAS (mini-mapa v87). Só no espelho. Desfazer: arquivar o item; rodapé do modelo de volta para v86.
