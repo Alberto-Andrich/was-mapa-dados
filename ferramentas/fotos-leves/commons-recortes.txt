@@ -21,3 +21,6 @@ Partial view of Machu Picchu in 1911.jpg | 0,0,1,1 | bingham-machu-picchu-1911
 # 16/12: Cabeza de Vaca — não há retrato da época; monumento em Jerez de la Frontera (Zarateman, CC0) e mural na Praça Rio Iguaçu, Curitiba (DAR7 e Eloy Olindo Setti, CC BY-SA 4.0)
 Jerez de la Frontera - Monumento a Álvar Núñez Cabeza de Vaca 1.jpg | 0,0,1,1 | cabeza-de-vaca-monumento-jerez
 Praça Rio Iguaçu Relato de Alvar Nuñez Cabeza de Vaca 01.JPG | 0,0,1,1 | cabeza-de-vaca-mural-curitiba
+# 16/12: Victor Vescovo — sem retrato dele (pessoa viva; usamos o submarino). Limiting Factor após o mergulho na Fossa de Porto Rico, dez/2018, e o fundo do Challenger Deep fotografado por Vescovo em 12/07/2022 (CC BY-SA 4.0)
+Limiting Factor floating on the surface of the water after a dive into the Puerto Rico Trench.jpg | 0,0,1,1 | vescovo-limiting-factor-porto-rico
+Challenger Deep Dive 071222 by V Vescovo in DSV Limiting Factor - Southern Wall of Western Pool.jpg | 0,0,1,1 | vescovo-challenger-deep-2022
