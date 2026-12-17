@@ -90,6 +90,14 @@ Levantamento (pela API, v1/recordes/recordes-dados.json 1.1.0): 91 recordes, 67 
 - Pendente na passada de links: pôr o Atacama nos relacionados do Uyuni (hoje o Uyuni cita San Pedro só em texto).
 - Desfazer: isDraft true nas 4 línguas.
 
+## 10. La Rinconada (recorde "la-rinconada"), 17/12 18h15
+- Item `6b244e9375a6aa1ed74956da`, slug `la-rinconada`, PT/EN/ES/FR, continente América do Sul. Ícone cume. Com caixa ⚠ de alerta (não é destino turístico; "cidade sem lei"; tráfico de pessoas; mercúrio; Peru nível 2 nos EUA).
+- Foto do card: Rinconadapuno.JPG, de IJISCAY ("yo" na página do Commons), CC0, 20/12/2011. Vi a foto: casas de metal e tijolo na encosta, abaixo de uma grande geleira. Asset `6b244e9375a6aa1ed74956b1`.
+- ATENÇÃO na passada de links: no recordes-dados.json o autor desta foto está como "Autor do Commons"; trocar por "IJISCAY" (em versão nova do arquivo, nunca editando o publicado).
+- Fontes: Wikipedia La Rinconada, Peru (4.900–5.100 m; Ananea, San Antonio de Putina, Puno; geleira Auchita / Bella Durmiente; cachorreo; Corporación Ananea; pallaqueras; mercúrio, pH 4,5 contra 8; sem esgoto, uma clínica; "cidade sem lei"; Reuters 2019, 68 vítimas; clima ET, 1,3 °C, 707 mm, 11 °C em outubro, −11,6 °C em junho; Science 2019, 25% com hipóxia; censos 1981, 2007, 2017; estimativas de 2009 e 2024; Juliaca 3.825 m e aeroporto Inca Manco Cápac) e aviso de viagem dos EUA para o Peru (nível 2).
+- Tom: a página diz que não é roteiro de turismo. Conselhos de segurança (guia local, de dia, água engarrafada, seguro com remoção) são orientação da WAS, sem fonte específica.
+- Desfazer: isDraft true nas 4 línguas.
+
 ## Busca interna, 17/12 14h30 (pedido do Alberto às 14h22)
 - Diagnóstico: o índice já roda sozinho a cada 3 horas e a cada registro em ENTRADAS. Os problemas eram três. (1) Rodadas falhavam por conflito no indice.json quando duas se cruzavam (15h12 e 15h45 de hoje). (2) A rodada disparada pelo registro lia o espelho antes da publicação, então a página nova ficava de fora até a próxima rodada. (3) 444 páginas sem imagem: o gerador só aceitava fotos com src entre aspas duplas e do CDN do Webflow; muitos corpos usam aspas simples e fotos do Worker.
 - Correções: `.github/workflows/busca-indice.yml` (espera 4 min nas rodadas de push; publicação sem rebase, a partir do main mais recente, 5 tentativas) e `ferramentas/busca/gerar_indice.py` (foto de reserva aceita aspas simples ou duplas, data-src, CDN do Webflow, Worker da WAS e Wikimedia).
