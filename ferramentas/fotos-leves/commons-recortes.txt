@@ -76,3 +76,5 @@ Bruce Heezen looking at Fathometer Record.jpg | 0,0,1,1 | heezen-kane-1968
 Marie Tharp, Al Ballard, and Marty Weiss conversing.jpg | 0,0,1,1 | tharp-kane-conversa-1968
 Don Blomquist and Marie Tharp at drafting table.jpg | 0,0,1,1 | tharp-prancheta-1968
 Bruce Heezen and Marie Tharp working with fathometer record.jpg | 0,0,1,1 | tharp-heezen-kane-1968
+Marie Tharp, Al Ballard, and Marty Weiss conversing.jpg | 0.03,0.2,0.4,0.97 | tharp-retrato-1968
+Bruce Heezen looking at Fathometer Record.jpg | 0.44,0.2,0.95,1 | heezen-retrato-1968
