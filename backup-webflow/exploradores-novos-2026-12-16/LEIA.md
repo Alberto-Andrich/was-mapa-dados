@@ -270,3 +270,13 @@ Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
 - Conferido às 11h55 no navegador da nuvem, só PT, largura de celular: Tharp na seção conjunta (tema escuro), Heezen no mapa (escuro e automático/claro). Tema do navegador deixado em automático.
 - Desfazer: isDraft true nos dois itens (4 línguas); rodapé de volta para v106; arquivos pelo git.
 - 17/12 12h12 (pedido de Alberto às 12h03): a seção da dupla ficou com texto igual e foto diferente em cada perfil. Tharp: "Don Blomquist and Marie Tharp at drafting table.jpg" (CC0, inteira, chave tharp-prancheta-1968), com alt e legenda novos nas 4 línguas e crédito trocado; Heezen continua com a foto dos dois juntos. Corpo das 4 línguas de Tharp regravado (atualizado-em 12h10), releitura igual. Espelho publicado 12h12 (publishTaskId 0f204f01-5082-45ab-a509-17051b656283). Desfazer: voltar tharp.py e os JSONs pelo git e regravar o corpo.
+
+## 26. Maya Gabeira (17/12, 18h35–18h50, recorde "gabeira" dos Recordes e extremos)
+- Item maya-gabeira 6b245648f63ffb2a8064cbdb, Grandes exploradores, categoria Oceanos e navegação, país br, ícone perereca-travessia, genero 'f'. Pessoa viva. PT criado como rascunho às 18h38 para hospedar o retrato (fileId 6b245703c4fe35df2b0ce172, salvo em maya-gabeira-foto.json); PT completo e isDraft false às 18h42; EN, ES e FR em seguida.
+- Gerador: ferramentas/exploradores/perfis/gabeira.py, com fontes no cabeçalho (Wikipédia en, Guinness 2018 e 2020, CNN, The Inertia, Red Bull, Correio Braziliense). Payloads: backup-webflow/exploradores-2026-12-13/maya-gabeira-{pt,en,es,fr}.json.
+- Fotos (licença lida na página do Commons, imagens vistas): retrato "Maya Gabeira (14065821984) (cropped).jpg", S. Pakhrin, 26/04/2014, festival de ciência em Washington, CC BY 2.0 (chave gabeira-retrato); "Nazaré - Praia do Norte (39137169412).jpg", Luis Ascenso, CC BY 2.0 (gabeira-nazare: onda gigante ao lado do farol vermelho do forte).
+- Sensível: o acidente de 2013 em tom suave; ferimentos com versões diferentes nas fontes vão para "Não confirmado"; o tamanho da onda de 2013 (~25 m) é "Especulação". Vida pessoal fora (só pais, por serem públicos e ligados à biografia).
+- Mapa: só pontos (Rio, Waimea, Mavericks, Teahupo’o, Dungeons, Nazaré), bbox -168 a 30 / -42 a 48.
+- Botões: Lynne Cox e /records#rec-gabeira.
+- Mini mapa v108 = v107 + Gabeira (commit ecda90e, deploy conferido). Rodapé do modelo de exploradores de v107 para v108 às 18h48, releitura igual (backup: backup-webflow/gabeira-v108-2026-12-17/). Espelho publicado às 18h49.
+- Desfazer: isDraft true no item (4 línguas); rodapé de volta para v107; arquivos pelo git.
