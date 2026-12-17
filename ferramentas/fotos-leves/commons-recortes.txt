@@ -66,3 +66,5 @@ Michael Collins (S69-31742, restoration) (3x4 cropped).jpg | 0,0,1,1 | collins-r
 Apollo 11 Lunar Module Eagle in landing configuration in lunar orbit from the Command and Service Module Columbia.jpg | 0,0,1,1 | collins-eagle-orbita-1969
 Alexei Leonov.jpg | 0,0,1,1 | leonov-retrato-1974
 Soviet Soyuz 19 spacecraft in orbit as seen from Apollo ASTP spacecraft (AST-01-053).jpg | 0,0,1,1 | leonov-soyuz19-1975
+Nikolay Przhevalsky photoportrait and signature.jpg | 0,0,1,0.83 | przhevalsky-retrato-1888
+Group of Takhi at Hustai.jpg | 0,0,1,1 | przhevalsky-takhi-hustai-2011
