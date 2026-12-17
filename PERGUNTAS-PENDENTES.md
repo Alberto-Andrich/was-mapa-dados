@@ -202,3 +202,7 @@ Como usar:
   4. As 43 sugestões.
   5. Itens técnicos.
 - As filas grandes de destinos por país e território entram no dossiê de retorno como fila organizada. As que derem tempo, faço antes.
+- Decisões do Alerta WAS (17h45):
+  - Lugar: faixa curta na Home com os alertas mais graves, mais a página própria /alerta-was com todos.
+  - Atualização: automática a partir de fontes oficiais (avisos de viagem, USGS, vulcões, furacões, OMS), várias vezes ao dia. Os textos de conflito são revisados pela WAS.
+  - Símbolo: ⚠ também nos cards (mapa, listas, busca), além da caixa dentro da página.
