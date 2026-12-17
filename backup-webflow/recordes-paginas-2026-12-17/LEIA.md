@@ -117,6 +117,15 @@ Levantamento (pela API, v1/recordes/recordes-dados.json 1.1.0): 91 recordes, 67 
 - Links: /temas/ilhas, filme Amazonas, expedições de Orellana e de Pedro Teixeira, lago Baikal. Não existe página de Brasil nem de Belém.
 - Desfazer: isDraft true nas 4 línguas.
 
+## 13. Poço Superprofundo de Kola (recorde "kola"), 17/12 18h35
+- Item `6b24541c9f88219af365e28a`, slug `kola-superdeep-borehole`, PT/EN/ES/FR, continente Europa, cc RU. Ícone expedição. Com caixa ⚠ de alerta (EUA: Rússia nível 4, aviso de 29/12/2025, sem mudança de nível).
+- Foto do card: Кольская сверхглубокая скважина.jpg, de Andre Belozeroff, CC BY-SA 3.0 (conferido na página do Commons; Panoramio revisado em 2010). Vi a foto: torre clara sozinha numa colina, tundra laranja e vermelha, céu nublado, setembro de 2007. Asset `6b24541b9f88219af365e254`.
+- Fontes: Wikipedia Kola Superdeep Borehole (Pechengsky, Murmansk; início 24/05/1970; 5 furos; 12.262 m em 1989; 23 cm; 4º furo parado em 1992 a 11.882 m com 180 °C; fim em 1995 por verba; empresa liquidada em 2008; sem basalto, mais granito, sem a transição de ~7 km; água a 3–6 km; lama "fervendo" com hidrogênio; plâncton fóssil a 6 km; ponto artificial mais fundo desde 1979; Al Shaheen, 2008, mais comprido mas não mais fundo; "poço para o inferno" é lenda urbana), ZME Science e Daily Galaxy (tampa de metal soldada; acervo de testemunhos em Zapolyarny, a ~10 km).
+- Prudência: a frase sobre autorização em zona de fronteira está como "podem exigir; confirme", sem afirmar regra.
+- Links: Murmansk, /paises/russia, /temas/artico, Victor Vescovo, Mar Morto.
+- Com isso, os 12 destinos dos recordes estão prontos.
+- Desfazer: isDraft true nas 4 línguas.
+
 ## Busca interna, 17/12 14h30 (pedido do Alberto às 14h22)
 - Diagnóstico: o índice já roda sozinho a cada 3 horas e a cada registro em ENTRADAS. Os problemas eram três. (1) Rodadas falhavam por conflito no indice.json quando duas se cruzavam (15h12 e 15h45 de hoje). (2) A rodada disparada pelo registro lia o espelho antes da publicação, então a página nova ficava de fora até a próxima rodada. (3) 444 páginas sem imagem: o gerador só aceitava fotos com src entre aspas duplas e do CDN do Webflow; muitos corpos usam aspas simples e fotos do Worker.
 - Correções: `.github/workflows/busca-indice.yml` (espera 4 min nas rodadas de push; publicação sem rebase, a partir do main mais recente, 5 tentativas) e `ferramentas/busca/gerar_indice.py` (foto de reserva aceita aspas simples ou duplas, data-src, CDN do Webflow, Worker da WAS e Wikimedia).
