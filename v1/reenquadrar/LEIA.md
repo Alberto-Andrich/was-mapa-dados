@@ -33,5 +33,6 @@ Se o envio falhar, o pedido fica em "Pedidos" (lista guardada só no aparelho) c
 ## Versões
 
 - 1.0.0 (16/12/2026): primeira versão.
+- 1.0.1 (17/12/2026): a ferramenta e as camadas de ajuste levam a classe `tema-escuro`, que o script do tema deixa de lado (no tema claro ele repintava os botões e o painel); a dica "Toque na foto" fica embaixo, longe do menu do site.
 
 Desfazer: deixar a página `/reenquadrar` como rascunho (sai do espelho na próxima publicação) ou tirar o script do rodapé dela. Nenhum arquivo do site depende desta ferramenta.
