@@ -68,3 +68,5 @@ Alexei Leonov.jpg | 0,0,1,1 | leonov-retrato-1974
 Soviet Soyuz 19 spacecraft in orbit as seen from Apollo ASTP spacecraft (AST-01-053).jpg | 0,0,1,1 | leonov-soyuz19-1975
 Nikolay Przhevalsky photoportrait and signature.jpg | 0,0,1,0.83 | przhevalsky-retrato-1888
 Group of Takhi at Hustai.jpg | 0,0,1,1 | przhevalsky-takhi-hustai-2011
+Sven Hedin - Selma Jacobsson - btv1b84535359 (1 of 2).jpg | 0.06,0.045,0.94,0.79 | hedin-retrato-1898
+Hedin in Tibet.jpg | 0,0,1,1 | hedin-tibete-1901
