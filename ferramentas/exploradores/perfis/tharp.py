@@ -38,7 +38,7 @@ P = dict(
  paises='us', pais_principal='us', nasc='1920', morte='2006',
  sameAs=['https://en.wikipedia.org/wiki/Marie_Tharp'],
  nacionalidade=L('Estados Unidos', 'United States', 'Estados Unidos', 'États-Unis'),
- publicado_em='2026-12-17T12:30:00',
+ publicado_em='2026-12-17T11:42:00',
  imgs=dict(main='tharp-retrato-1968', sec=FOTO),
  resumo=L('Geóloga e cartógrafa americana que desenhou os primeiros mapas do fundo dos oceanos. Em 1952, ao traçar perfis do Atlântico Norte, viu o vale que corre pelo meio da Dorsal Mesoatlântica, um passo para a tectônica de placas. Trabalhou por cerca de 25 anos com Bruce Heezen.',
           'American geologist and cartographer who drew the first maps of the ocean floor. In 1952, while plotting profiles of the North Atlantic, she saw the valley that runs down the middle of the Mid-Atlantic Ridge, a step towards plate tectonics. She worked with Bruce Heezen for about 25 years.',
