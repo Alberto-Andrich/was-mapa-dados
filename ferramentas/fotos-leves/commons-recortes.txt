@@ -72,3 +72,7 @@ Sven Hedin - Selma Jacobsson - btv1b84535359 (1 of 2).jpg | 0.06,0.045,0.94,0.79
 Hedin in Tibet.jpg | 0,0,1,1 | hedin-tibete-1901
 Dame Freya Madeline Stark (1923).jpg | 0,0,1,1 | stark-retrato-1923
 Remains of Alamut Castle Clinging to a Crag Above the Valley (14288631948).jpg | 0.2,0,1,0.92 | stark-alamut-2008
+Bruce Heezen looking at Fathometer Record.jpg | 0,0,1,1 | heezen-kane-1968
+Marie Tharp, Al Ballard, and Marty Weiss conversing.jpg | 0,0,1,1 | tharp-kane-conversa-1968
+Don Blomquist and Marie Tharp at drafting table.jpg | 0,0,1,1 | tharp-prancheta-1968
+Bruce Heezen and Marie Tharp working with fathometer record.jpg | 0,0,1,1 | tharp-heezen-kane-1968
