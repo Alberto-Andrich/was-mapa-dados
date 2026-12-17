@@ -1,0 +1,53 @@
+<script id="was-leves-js">/* 07/12 FOTOS LEVES (aprovado pelo Alberto): imagens do Webflow trocadas por cópias WebP 480/960/1600 no Worker (repo was-mapa-dados v1/leves, gerador ferramentas/fotos-leves/webflow.py). Se a cópia faltar, volta sozinha à original. Usado em Destinos, Livros e Galeria (linhas marcadas 'leves'). Desfazer: backup-webflow/fotos-leves-home-2026-12-07/LEIA.md */
+window.WASLEVE=function(u,w){if(!u||u.indexOf('website-files.com')<0)return u;try{var b=decodeURIComponent(u.split('?')[0].split('/').pop())}catch(e){return u}b=b.replace(/\.[A-Za-z0-9]+$/,'').replace(/[^A-Za-z0-9_-]/g,'_');return 'https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/'+b+'-'+w+'.webp'};
+window.WASLEVEIMG=function(im,w){var o=im.getAttribute('src');if(!o||im.getAttribute('data-orig'))return;var l=WASLEVE(o,w);if(l===o)return;im.setAttribute('data-orig',o);im.removeAttribute('srcset');im.onerror=function(){im.onerror=null;im.src=o};im.src=l};
+</script>
+<!-- 16/12 11h10 (Alberto, 09h50): rodizio 2.2.1 = ordem nova em 23 posicoes (Mapa, ultima reportagem, ultimo guia, Radar, penultima reportagem, penultimo guia, Neste dia, ... Galeria, reportagem, Linha do tempo) + contraste da dica de Perrengues no claro. Desfazer: voltar o src para rodizio-capas-2.2.0.js ou 2.1.1.js (ordem anterior) (backup-webflow/home-ordem-23-2026-12-16/LEIA.md) -->
+<script id="was-rodizio-home-js" src="https://was-mapa-dados.albertoandrich.workers.dev/v1/home/rodizio-capas-2.2.1.js"></script>
+<script>
+/* WAS 26/11: sorteia as galerias da home a cada visita (a 1a lista traz todas; as 6 vagas recebem 6 sorteadas) */
+(function(){
+  var ws=[].slice.call(document.querySelectorAll('.home-galeria-wrapper'));
+  if(!ws.length)return;
+  var pool=[],seen={};
+  ws.forEach(function(w){[].slice.call(w.querySelectorAll('.home-galeria-item')).forEach(function(it){
+    var a=it.querySelector('a');if(!a)return;var h=a.getAttribute('href');if(seen[h])return;seen[h]=1;
+    var t=it.querySelector('.home-galeria-title');
+    pool.push({h:h,bg:it.style.backgroundImage,t:t?t.textContent:''});
+  });});
+  for(var i=pool.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var x=pool[i];pool[i]=pool[j];pool[j]=x;}
+  ws.forEach(function(w,k){
+    var items=w.querySelectorAll('.home-galeria-item');
+    for(var n=1;n<items.length;n++)items[n].parentNode.removeChild(items[n]);
+    var it=items[0],p=pool[k];if(!it||!p)return;
+    it.style.backgroundImage=p.bg;
+    (function(it,bg){var m=/url\(["']?([^"')]+)/.exec(bg||'');if(!m||!window.WASLEVE)return;var L=WASLEVE(m[1],960);if(L===m[1])return;it.style.backgroundImage='url("'+L+'")';var t=new Image();t.onerror=function(){it.style.backgroundImage=bg};t.src=L;})(it,p.bg); /* leves */
+    var a=it.querySelector('a');if(a)a.setAttribute('href',p.h);
+    var t=it.querySelector('.home-galeria-title');if(t)t.textContent=p.t;
+  });
+})();
+</script>
+<!-- 13/12 18h10 (Alberto): Destinos de Aventura (Atlas de campo) agora em arquivo; o sorteio usa TODOS os destinos (lista do Worker), nao so os 100 da lista do Webflow. Desfazer: backup-webflow/rodizio-destinos-2026-12-13/LEIA.md -->
+<script id="was-destinos-atlas-js" src="https://was-mapa-dados.albertoandrich.workers.dev/v1/home/destinos-atlas-1.0.0.js"></script>
+<!-- 14/12 00h45 (Alberto): Biblioteca da home com TODOS os livros com capa (Worker), nao so os 100 da lista do Webflow; mesma regra de sorteio do bloco inline de 27/11. Desfazer: backup-webflow/home-biblioteca-2026-12-14/LEIA.md -->
+<script id="was-livros-home-js" src="https://was-mapa-dados.albertoandrich.workers.dev/v1/home/livros-home-1.0.0.js"></script>
+<script src="https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b095c28e72928fe84a49808%2Fwasidiomascss-1.0.0.js"></script>
+<script src="https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b095c288ab6cc6fb1061683%2Fwasidiomas-1.0.0.js"></script>
+<script src="https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b0a50c4115cd62fd3c4e1d9%2Fwasmosaicolivros-1.2.3.js"></script>
+<!-- 28/11 Recordes e extremos: monta a faixa data-recordes="home" (app e dados no Worker, repo was-mapa-dados v1/recordes). 07/12: 1.0.1 = fotos leves WebP 480/960. 14/12: 1.0.2 = icone de sorteio no botao Outros recordes. 15/12: 1.0.3 = icone da categoria Mergulho e profundezas; desfazer = voltar para 1.0.2 -->
+<script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/recordes/recordes-1.0.3.js" defer></script>
+
+<script id="was-home-fr-js">/* 04/12 (Alberto): resto da HOME em francês. Dicionário no repo was-mapa-dados v1/idiomas/home-fr.json (chave = texto exato em PT): legendas de foto (alt), nomes de galerias, aria-labels e créditos. Desfazer = apagar este bloco. */
+(function(){if(!/^\/fr(\/|$)/.test(location.pathname))return;
+var U=['https://was-mapa-dados.albertoandrich.workers.dev/v1/idiomas/home-fr.json','https://cdn.jsdelivr.net/gh/Alberto-Andrich/was-mapa-dados@main/v1/idiomas/home-fr.json'];
+function get(i){if(i>=U.length)return Promise.reject();return fetch(U[i]).then(function(r){if(!r.ok)throw 0;return r.json()}).catch(function(){return get(i+1)})}
+get(0).then(function(D){
+ function run(){
+  [].forEach.call(document.querySelectorAll('img[alt]'),function(im){var f=D.alt[im.getAttribute('alt').trim()];if(f)im.setAttribute('alt',f)});
+  [].forEach.call(document.querySelectorAll('[aria-label]'),function(e){var f=D.aria[e.getAttribute('aria-label')];if(f)e.setAttribute('aria-label',f)});
+  [].forEach.call(document.querySelectorAll('.home-galeria-title,[data-galeria-titulo]'),function(e){var f=D.txt[e.textContent.trim()];if(f)e.textContent=f});
+  [].forEach.call(document.querySelectorAll('[data-bib=cred],.wmh-c'),function(e){var t=e.textContent,o=t;D.cred.forEach(function(p){t=t.split(p[0]).join(p[1])});if(t!==o)e.textContent=t});
+ }
+ run();window.addEventListener('load',run);var n=0,iv=setInterval(function(){run();if(++n>8)clearInterval(iv)},1500);
+}).catch(function(){});})();
+</script>
