@@ -70,3 +70,5 @@ Nikolay Przhevalsky photoportrait and signature.jpg | 0,0,1,0.83 | przhevalsky-r
 Group of Takhi at Hustai.jpg | 0,0,1,1 | przhevalsky-takhi-hustai-2011
 Sven Hedin - Selma Jacobsson - btv1b84535359 (1 of 2).jpg | 0.06,0.045,0.94,0.79 | hedin-retrato-1898
 Hedin in Tibet.jpg | 0,0,1,1 | hedin-tibete-1901
+Dame Freya Madeline Stark (1923).jpg | 0,0,1,1 | stark-retrato-1923
+Remains of Alamut Castle Clinging to a Crag Above the Valley (14288631948).jpg | 0.2,0,1,0.92 | stark-alamut-2008
