@@ -84,4 +84,4 @@
 
 ## mini-mapa-v100.js (16/12/2026, 20h59)
 - Base v99 + perfil `aleksander-doba`: as 3 travessias do Atlântico de caiaque (2010–2011, 2013–2014 e 2017), traçado aproximado; pontos Police, Dakar, Acaraú, Lisboa, Bermudas, New Smyrna Beach, Nova Jersey, Le Conquet e Kilimanjaro. Gerador: ferramentas/mini/gerar_perfis.py 99 100 doba.
-- Ainda não referenciada pelo site (sem push em 16/12 21h). Ao usar: rodapé do modelo de exploradores v99 → v100. Desfazer: voltar para v99.
+- Em uso desde 16/12 21h46 no rodapé do modelo de exploradores (antes v99). Desfazer: voltar para v99.
