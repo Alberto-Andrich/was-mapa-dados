@@ -60,3 +60,5 @@ Nirmal Purja.jpg | 0,0,1,1 | purja-retrato-2019
 K2 2006b.jpg | 0,0,1,1 | purja-k2
 JKRUK 20200726 ALEKSANDER DOBA BUSKO DSC 8583 (cropped).jpg | 0,0,1,1 | doba-retrato-2020
 Kajak Olo Aleksandra Doby.jpg | 0.26,0.22,1,0.92 | doba-kajak-olo-recorte
+Mansporträtt. Andrée, Salomon August - Nordiska Museet - NMA.0033031 (cropped).jpg | 0,0,1,1 | andree-retrato-1896
+Eagle-crashed.jpg | 0,0,1,1 | andree-ornen-gelo-1897
