@@ -203,3 +203,6 @@ Igual a 1.1.15; o carregador dos cards passa a `v1/cards/cards-1.0.1.js` (enquad
 
 ## 1.1.28 (15/12/2026 00h15)
 Botão do tema com 3 modos, mostrando o modo ativo: claro (sol branco), escuro (lua azul-noite desbotado) e auto (sol/lua + "AUTO", segue o sistema e muda sozinho). Primeira visita = auto. Se o navegador não informar o tema do sistema, alterna só claro/escuro. Guarda 'claro' | 'escuro' | 'auto'. Como desfazer: no HEAD do site, voltar a linha do tema para `tema-1.1.27.js` e publicar só o espelho.
+
+## 1.1.29 (17/12/2026 19h05)
+Pedido do Alberto (18h24, print do celular no claro): no Radar WAS da home, o texto da aba "Último mês" estava com cor diferente da "Última semana". Causa: o passo automático do claro pinta cada aba pela cor que ela tem quando é lida; a aba selecionada no carregamento (branca) virava texto escuro com sublinhado, as outras ficavam cinza claro, e isso não muda quando se troca de aba. Correção: no claro, toda aba não selecionada do Radar (.rdh-tab) e dos Destinos da capa (.dsa-tab) fica #4a5361, sem sublinhado nem fundo, número #5f6873, e escurece para #1a1d21 no hover. A selecionada continua vermelha. É 1.1.28 + um bloco no fim (style#was-tema-129-abas). Como desfazer: no HEAD do site, voltar a linha do tema para `tema-1.1.28.js` e publicar só o espelho.
