@@ -92,4 +92,4 @@
 
 ## mini-mapa-v102.js (16/12/2026, 22h44)
 - Base v101 + perfil `michael-collins`: só pontos, sem rotas (West Point, Washington, Base Edwards, Houston, Cabo Kennedy, Naples e a amerrissagem da Apollo 11 no Pacífico, 24/7/1969). Gerador: ferramentas/mini/gerar_perfis.py 101 102 collins.
-- Ainda não está em uso: o rodapé do modelo de exploradores segue na v101 até a troca (registrar aqui a hora). Desfazer: voltar para v101.
+- Em uso desde 16/12 22h47 no rodapé do modelo de exploradores (antes v101; backup: backup-webflow/collins-v102-2026-12-16/rodape-exploradores-antes.html). Desfazer: voltar para v101.
