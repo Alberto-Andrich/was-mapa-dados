@@ -62,3 +62,5 @@ JKRUK 20200726 ALEKSANDER DOBA BUSKO DSC 8583 (cropped).jpg | 0,0,1,1 | doba-ret
 Kajak Olo Aleksandra Doby.jpg | 0.26,0.22,1,0.92 | doba-kajak-olo-recorte
 Mansporträtt. Andrée, Salomon August - Nordiska Museet - NMA.0033031 (cropped).jpg | 0,0,1,1 | andree-retrato-1896
 Eagle-crashed.jpg | 0,0,1,1 | andree-ornen-gelo-1897
+Michael Collins (S69-31742, restoration) (3x4 cropped).jpg | 0,0,1,1 | collins-retrato-1969
+Apollo 11 Lunar Module Eagle in landing configuration in lunar orbit from the Command and Service Module Columbia.jpg | 0,0,1,1 | collins-eagle-orbita-1969
