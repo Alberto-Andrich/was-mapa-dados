@@ -26,3 +26,13 @@ Levantamento (pela API, v1/recordes/recordes-dados.json 1.1.0): 91 recordes, 67 
 - Conferência: os ecos das 4 gravações (que devolvem o que ficou salvo) bateram com os JSON; nenhuma leitura extra para não gastar.
 - Desfazer: isDraft true nas 4 línguas e republicar só o espelho. Não apagar.
 - O link para /destinations/death-valley fica quebrado até o destino Vale da Morte ser criado (próximo da fila).
+
+## 3. Vale da Morte (recorde "vale-da-morte"), 17/12 13h00
+- Item `6b24002b4a5634251a69374d`, slug `death-valley`, PT/EN/ES/FR, continente América do Norte. Ícone parque-nacional. Categorias "Desertos, Parques nacionais, Recordes".
+- Slug conferido livre pela API antes de criar. Foto do card: `Death Valley Temperature July.JPG`, Tobias1983, CC BY-SA 3.0 (API do Commons). Vi a foto: termômetro de mostrador em Furnace Creek marcando ~120 °F. Asset `6b24002b4a5634251a693748`.
+- Fato com critério (as opções): 56,7 °C em 10/7/1913 é o recorde oficial da OMM; Burt e Reid (2016) dizem que é quase impossível; estudo recente (Live Science) estima ~49 °C naquele dia; 54,4 °C em 2020 e 2021 com instrumentos modernos, à espera de validação. Chão: 93,9 °C (201 °F) em 15/7/1972 (NPS), com a ressalva de não comparar com o satélite do Lut.
+- Fontes: NPS clima e taxas (30/25/15 dólares, só cartão, tabela de jan/2026), Wikipedia (parque: 13.848 km², Badwater −86 m, Telescope 3.368 m, 1849, 1933, 1994, Timbisha, pupfish; maior temperatura), Live Science, notícias de 2020 (NPR/AFP).
+- Mapa: rótulos sem tradução (Death Valley, Badwater, Zabriskie Point, Mesquite Flat, Racetrack Playa, Furnace Creek, Stovepipe Wells).
+- Conferência pelos ecos das 4 gravações. Dados: `gerador/r02_vale_da_morte.py`.
+- Desfazer: isDraft true nas 4 línguas e republicar só o espelho.
+- Espelho publicado ~12h46 (publishTask 81a5a0e9) com Lut e Vale da Morte.
