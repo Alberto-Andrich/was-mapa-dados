@@ -118,11 +118,12 @@ def corpo(D, lg, img_url):
         {"@type": "TouristAttraction", "name": c['name'], "description": c['lead'],
          "geo": {"@type": "GeoCoordinates", "latitude": lat, "longitude": lon}, "image": img_url,
          "url": f"https://worldadventuresociety.org/destinations/{D['slug']}",
-         "address": {"@type": "PostalAddress", "addressCountry": D['cc']},
          "sameAs": D['sameAs'], "alternateName": D['alt_names']},
         {"@type": "Article", "headline": c['headline'], "image": img_url, "inLanguage": s['lang'], "dateModified": D.get("data","2026-12-17T12:00")[:10],
          "author": {"@type": "Organization", "name": "World Adventure Society"},
          "publisher": {"@type": "Organization", "name": "World Adventure Society", "url": "https://worldadventuresociety.org"}}]}
+    if D.get('cc'):
+        ld['@graph'][0]['address'] = {"@type": "PostalAddress", "addressCountry": D['cc']}
     out.append('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(',', ':')) + '</script></div>')
     return ''.join(out)
 
