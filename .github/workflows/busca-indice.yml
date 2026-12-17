@@ -4,6 +4,11 @@
 # roda a cada 3 horas e sozinho sempre que uma conversa registra entrada nova em ENTRADAS-NO-SITE.md.
 # A concorrência deixa no máximo 1 rodada esperando, então muitos registros seguidos viram 1 rodada só.
 # Desfazer: voltar o bloco "on:" para só o cron '17 8 * * *' e workflow_dispatch.
+# 17/12/2026 (Alberto, 14h22: conteúdo novo às vezes não aparece na busca ou aparece sem imagem):
+#  - quando disparado por push, espera 4 min antes de ler o espelho (o registro em ENTRADAS costuma vir antes da publicação);
+#  - a publicação não usa mais "pull --rebase" (dava conflito no indice.json quando duas rodadas se cruzavam e a rodada falhava):
+#    parte sempre do main mais recente e põe o índice novo por cima, com até 5 tentativas.
+#  Desfazer: git revert do commit "Busca: rodadas não falham mais por conflito".
 name: Índice da busca
 on:
   schedule:
@@ -23,6 +28,9 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+      - name: Esperar a publicação do espelho
+        if: github.event_name == 'push'
+        run: sleep 240
       - name: Gerar índice
         run: |
           python3 ferramentas/busca/gerar_indice.py /tmp/novo.json --antigo v1/busca/indice.json --threads 4
@@ -42,8 +50,16 @@ jobs:
         run: |
           git config user.name "WAS busca"
           git config user.email "actions@users.noreply.github.com"
-          git add v1/busca
-          if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
-          git commit -m "Busca: índice atualizado $(date -u +%F)"
-          # outras conversas fazem push durante os ~17 min do gerador: integra antes de publicar
-          for i in 1 2 3; do git pull --rebase origin main && git push && exit 0; sleep 5; done; exit 1
+          if git diff --quiet -- v1/busca; then echo "sem mudança"; exit 0; fi
+          mkdir -p /tmp/busca && cp v1/busca/indice.json v1/busca/faltas.json /tmp/busca/
+          # outras conversas fazem push durante os ~20 min do gerador: parte do main mais recente e põe o índice novo por cima
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp /tmp/busca/indice.json /tmp/busca/faltas.json v1/busca/
+            git add v1/busca
+            if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
+            git commit -q -m "Busca: índice atualizado $(date -u +%F)"
+            git push origin HEAD:main && exit 0
+            sleep $((5 * i))
+          done
+          exit 1
