@@ -1,6 +1,7 @@
 # Parte comum da dupla Marie Tharp + Bruce Heezen (17/12/2026, conta que recebeu o dossiê). Regra das duplas: cada pessoa tem o
 # seu perfil, com uma seção conjunta de texto e foto iguais nos dois, e um link para o outro. Este arquivo não é um perfil: guarda o
 # que os dois perfis (tharp.py e heezen.py) usam igual. Muda aqui, muda nos dois.
+# 17/12 12h03 (Alberto): foto diferente em cada perfil. FOTO/FOTO2/CREDITO abaixo ficam só no perfil de Heezen; o de Tharp tem a dele.
 # Fontes desta parte: Wikipédia (en) "Marie Tharp" e "Bruce Heezen" (lidas em 17/12/2026); WHOI, perfil de Bruce Heezen ("girl talk",
 # seis perfis, Howard Foster e os epicentros para os Laboratórios Bell, aceitação em meados de 1953, Toronto 1956, Princeton 1957, morte
 # poucos meses antes do World Ocean Floor); Wikimedia Commons, coleção USNS Kane do AIP (foto de 1968, CC0).
