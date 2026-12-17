@@ -81,6 +81,15 @@ Levantamento (pela API, v1/recordes/recordes-dados.json 1.1.0): 91 recordes, 67 
 - "< 1 m" foi escrito como `&lt; 1 m` no HTML.
 - Desfazer: isDraft true nas 4 línguas.
 
+## 9. Deserto do Atacama (recorde "atacama"), 17/12 18h05
+- Item `6b244c959cd647597ce1ab2a`, slug `atacama-desert`, PT/EN/ES/FR, continente América do Sul. Ícone parque nacional (como os outros desertos).
+- Foto do card: Laguna Miscanti, de Luca Galuzzi, CC BY-SA 2.5. Vi a foto: lagoa de margens brancas de sal ao pé de montanhas avermelhadas, estrada de terra e capim amarelo. Asset `6b244c959cd647597ce1aaf7`.
+- Fontes (Wikipedia): Atacama Desert (105 mil km², até 128 mil; 1.600 km; média de 15 mm, 1 a 3 mm em alguns lugares, estações sem registro de chuva; sombra de chuva dos dois lados, corrente de Humboldt, Mioceno Médio; Yungay 2003; camanchaca; mais de 200 noites sem nuvens; ALMA, Paranal, ELT; deserto florido set.–nov.; Chinchorro 7000–1500 a.C.; salitre, Guerra do Pacífico, cerca de 170 vilas abandonadas), El Tatio (4.320 m; 3º do mundo, 1º do Hemisfério Sul; manhã cedo; água a 80–85 °C; Toconce e Caspana), Miscanti Lake (4.140 m; Los Flamencos; três flamingos; Socaire com a CONAF), Humberstone (abandonadas em 1960; UNESCO 2005), San Pedro de Atacama (2.407 m; Calama a cerca de 100 km; ônibus para Santiago e Salta; 38 mm, quase tudo em fevereiro; máximas de 24,5 °C, mínimas até −10 °C; Pukará de Quitor no séc. XII; igreja de 1577) e ALMA (cerca de 5.000 m; 66 antenas; inaugurado em 2013).
+- Liga o livro "Imagining the Atacama Desert", o Chile, o tema e o guia de desertos, o Salar de Uyuni (os dois se ligam agora), o Lut e o Vale da Morte.
+- Sem fonte específica na página: travessias de vários dias entre Uyuni e San Pedro. Data da Guerra do Pacífico ficou de fora por não estar na fonte.
+- Pendente na passada de links: pôr o Atacama nos relacionados do Uyuni (hoje o Uyuni cita San Pedro só em texto).
+- Desfazer: isDraft true nas 4 línguas.
+
 ## Busca interna, 17/12 14h30 (pedido do Alberto às 14h22)
 - Diagnóstico: o índice já roda sozinho a cada 3 horas e a cada registro em ENTRADAS. Os problemas eram três. (1) Rodadas falhavam por conflito no indice.json quando duas se cruzavam (15h12 e 15h45 de hoje). (2) A rodada disparada pelo registro lia o espelho antes da publicação, então a página nova ficava de fora até a próxima rodada. (3) 444 páginas sem imagem: o gerador só aceitava fotos com src entre aspas duplas e do CDN do Webflow; muitos corpos usam aspas simples e fotos do Worker.
 - Correções: `.github/workflows/busca-indice.yml` (espera 4 min nas rodadas de push; publicação sem rebase, a partir do main mais recente, 5 tentativas) e `ferramentas/busca/gerar_indice.py` (foto de reserva aceita aspas simples ou duplas, data-src, CDN do Webflow, Worker da WAS e Wikimedia).
