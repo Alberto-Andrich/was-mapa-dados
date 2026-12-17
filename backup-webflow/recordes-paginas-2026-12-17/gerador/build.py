@@ -74,7 +74,9 @@ def corpo(D, lg, img_url):
     out = ['<div data-rt-embed-type="true">']
     out.append(f'<section id="inicio" class="dw-section"><div class="dw-wrap"><div class="dw-kicker">{s["kick"]} · {c["kick"]} · {REG[D.get("continente","238e0940e5cb58e657aef7cd81ef2c80")][lg]}</div>'
                f'<p class="dw-lead">{c["lead"]}</p>'
-               f'<figure class="ds-hero"><img src="{img_url}" alt="{H.escape(c["alt"], quote=True)}" class="ds-hero-img" loading="lazy"><figcaption class="dw-cap">{cap}</figcaption></figure>'
+               + (f'<div class="ds-alerta" role="note" style="border-left:4px solid #d98e04;padding:12px 16px;margin:16px 0;border-radius:4px;background:rgba(217,142,4,0.10)">'
+                  f'<p class="dw-p"><strong>⚠ {c["alert"][0]}</strong> {c["alert"][1]}</p></div>' if c.get('alert') else '')
+               + f'<figure class="ds-hero"><img src="{img_url}" alt="{H.escape(c["alt"], quote=True)}" class="ds-hero-img" loading="lazy"><figcaption class="dw-cap">{cap}</figcaption></figure>'
                f'<div class="dw-grid2"><div>{"".join(P(x) for x in c["intro"])}</div><div class="dw-facts">{facts}</div></div>'
                f'<div class="dw-stats">{stats}</div><div class="dw-nav">{nav}</div></div></section>')
     h = s['h2']

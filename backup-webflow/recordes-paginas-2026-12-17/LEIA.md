@@ -45,3 +45,11 @@ Levantamento (pela API, v1/recordes/recordes-dados.json 1.1.0): 91 recordes, 67 
 - Erros de digitação corrigidos: FR saiu com o JSON-LD quebrado (dateModified) e foi regravado às 12h45. ES ficou com "Pontes de raíces vivas" no alternateName do JSON-LD (devia ser "raízes", invisível na página): corrigir na passada de links.
 - Desfazer: isDraft true nas 4 línguas.
 - Observação: no navegador da nuvem, o mini mapa das páginas de destino aparece como uma faixa escura acima da foto (o mesmo acontece no Sac Actun, de 16/12). Não é destas páginas; conferir num aparelho real.
+
+## 5. Lago Baikal (recorde "baikal"), 17/12 13h45
+- Item `6b2411322bb1210623432b9b`, slug `lake-baikal` (estava livre), PT/EN/ES/FR, continente Ásia. Ícone parque-nacional. Categorias "Lagos, Gelo, Recordes".
+- Foto do card: Lake Baikal, Maloye More Strait at sunrise, de Vyacheslav Argenberg, CC BY 4.0. Vi a foto: ondas escuras sob nuvens rosadas. Asset `6b2411322bb1210623432b81`.
+- Fontes: Unesco 754 (1996; 1.700 m na ficha antiga; ~20% da água doce não congelada), Wikipedia Lake Baikal (1.642 m, 31.722 km², 636 x 79 km, 25–30 milhões de anos, 330 rios, Angara, gelo de jan. a mai. com 0,5–1,4 m, Circumbaikal 1896–1902 com 200 pontes e 33 túneis, represa de 1956 com +1,4 m, fábrica de 1966 a 2013, Olkhon 72 km), Departamento de Estado dos EUA (nível 4, 29/12/2025; cartões dos EUA não funcionam por sanções). Cerca de 70 km entre Listvyanka e Irkutsk e balsa de Sakhyurta são dados conhecidos sem fonte na página; conferir na passada de links.
+- NOVO no build.py: campo opcional `alert` (título, texto) gera a caixa `ds-alerta` (⚠, borda âmbar, estilo inline, funciona nos dois temas) logo após o lead. Primeiro uso: Baikal (guerra e sanções na Rússia). Usar em Kola e no Mar Morto.
+- Legenda dos meses: "Gelo instável" no lugar de "Mais chuva".
+- Desfazer: isDraft true nas 4 línguas.
