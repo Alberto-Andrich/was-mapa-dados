@@ -1,0 +1,19 @@
+{
+ "name": "Deserto do Atacama — Norte do Chile",
+ "slug": "atacama-desert",
+ "resumo": "O deserto não polar mais seco do mundo, uma faixa de cerca de 1.600 km entre o Pacífico e os Andes, no norte do Chile. Algumas estações nunca registraram chuva. Tem lagunas com flamingos, gêiseres e alguns dos céus mais limpos do planeta.",
+ "titulo-seo": "Deserto do Atacama, Chile: o deserto não polar mais seco | WAS",
+ "descricao-seo": "Guia do Atacama: San Pedro, os gêiseres de El Tatio, as lagunas do altiplano, os observatórios, o solo usado para testar instrumentos de Marte, quando ir e como chegar.",
+ "foto-principal": {
+  "url": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/rec-atacama-1600.webp",
+  "alt": "Lagoa de margens brancas de sal ao pé de montanhas avermelhadas, sob céu azul, com uma estrada de terra e capim amarelo em primeiro plano"
+ },
+ "icone-do-cabecalho": {
+  "fileId": "6b0c6a063e4266c4b61517fe",
+  "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6a063e4266c4b61517fe_6b0c68cc01bb4a25ba90f0e5_perereca-parque-nacional.svg"
+ },
+ "categorias": "Desertos, Astronomia, Recordes",
+ "continente": "f4da0caf1f775c104b6fbc06bc609dd1",
+ "publicado-em": "2026-12-17T21:30:00.000Z",
+ "atualizado-em": "2026-12-17T21:30:00.000Z"
+}
