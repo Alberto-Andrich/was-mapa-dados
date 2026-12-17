@@ -173,3 +173,12 @@ Como usar:
   - Sem destino, países (11): Papua-Nova Guiné, Fiji, Ilhas Salomão, Samoa, Tonga, Kiribati, Tuvalu, Nauru, Micronésia, Ilhas Marshall, Palau.
   - Sem destino, territórios: Guam, Ilhas Marianas do Norte, Samoa Americana (EUA); Ilhas Cook, Niue, Tokelau (Nova Zelândia); Pitcairn (Reino Unido); Wallis e Futuna (França); Ilha Norfolk (Austrália); Ilha de Páscoa/Rapa Nui (Chile, na Polinésia).
   - A decidir com o Alberto: fila de 1 destino por país e por território, como na África e na Europa.
+
+## 17/12, 13h50 — decisões do Alberto
+- Oceania: entra na fila pelo menos 1 destino por país (os 11 que faltam) e por território, exceto onde não houver destino bom de verdade.
+- Pedido: lista de outros territórios do mundo que não são países. Proposta enviada às 14h05 (abaixo), aguardando escolha.
+  - Atlântico: Bermudas; Saint-Pierre e Miquelon (França); Ascensão e Tristão da Cunha (junto com Santa Helena); Sandwich do Sul (junto com Geórgia do Sul); Ilha Bouvet (Noruega, desabitada).
+  - Índico e Antártico: Zanzibar (Tanzânia); Socotra (Iêmen, com alerta); Rodrigues (Maurício); Chagos (Reino Unido/Maurício, acordo de 2025); Ilha Christmas e Ilhas Cocos (Austrália); Kerguelen, Crozet e Amsterdã (França); Heard e McDonald (Austrália, desabitadas).
+  - Pacífico e Américas: Clipperton (França); Juan Fernández (Chile); Midway e outras ilhas remotas dos EUA (quase todas fechadas).
+  - Europa e Ásia: Monte Athos (Grécia); Tibete como região (Lhasa, Kailash); Akrotiri e Dhekelia (bases britânicas em Chipre).
+  - Status disputado (nota neutra com todas as posições + alerta): Kosovo, Palestina (Cisjordânia e Gaza), Somalilândia, Abecásia, Ossétia do Sul, Transnístria, Norte de Chipre, Caxemira.
