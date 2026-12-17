@@ -36,3 +36,12 @@ Levantamento (pela API, v1/recordes/recordes-dados.json 1.1.0): 91 recordes, 67 
 - Conferência pelos ecos das 4 gravações. Dados: `gerador/r02_vale_da_morte.py`.
 - Desfazer: isDraft true nas 4 línguas e republicar só o espelho.
 - Espelho publicado ~12h46 (publishTask 81a5a0e9) com Lut e Vale da Morte.
+
+## 4. Sohra (Cherrapunji) (recorde "cherrapunji"), 17/12 13h10
+- Item `6b240244a2aa634b9f5fa3db`, slug `cherrapunji` (sohra e cherrapunji livres), PT/EN/ES/FR, continente Ásia. Ícone parque-nacional. Categorias "Cachoeiras, Trekking, Recordes".
+- Foto do card `Cherrapunji 5.jpg`, Sumanjit100, CC BY-SA 4.0 (API do Commons). Vi a foto: nuvens descendo sobre vale de floresta. Asset `6b240244a2aa634b9f5fa3c4`.
+- Fontes: OMM (arquivo de extremos: 26,47 m, 8/8/1860–7/7/1861; 48 h: 2.493 mm em 1995), BoM (tabela OMM: 9.300 mm em julho de 1861), Meghalaya Tourism (Nongriat, ~3.000–3.500 degraus, 54 km de Shillong, out–mar), Incredible India, Wikipedia Sohra (médias Sohra 11.777 e Mawsynram 11.873 mm). Lista indicativa da Unesco em 2022 (Incredible India diz "recently added"; o ano 2022 é de memória, conferir na passada de links).
+- Mapa sem tradução: Sohra, Nohkalikai, Nongriat, Mawsmai, Mawsynram, Shillong.
+- Erros de digitação corrigidos: FR saiu com o JSON-LD quebrado (dateModified) e foi regravado às 12h45. ES ficou com "Pontes de raíces vivas" no alternateName do JSON-LD (devia ser "raízes", invisível na página): corrigir na passada de links.
+- Desfazer: isDraft true nas 4 línguas.
+- Observação: no navegador da nuvem, o mini mapa das páginas de destino aparece como uma faixa escura acima da foto (o mesmo acontece no Sac Actun, de 16/12). Não é destas páginas; conferir num aparelho real.
