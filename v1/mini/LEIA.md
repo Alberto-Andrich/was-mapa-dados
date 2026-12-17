@@ -97,3 +97,7 @@
 ## mini-mapa-v103.js (16/12/2026, 23h11)
 - Base v102 + perfil `alexei-leonov`: só pontos, sem rotas (Listvyanka, Kaliningrado, Kremenchuk, Chuhuiv, Baikonur, o pouso da Voskhod 2 na região de Perm, 19/3/1965, e a Cidade das Estrelas com Moscou). Gerador: ferramentas/mini/gerar_perfis.py 102 103 leonov.
 - Em uso desde 16/12 23h25 no rodapé do modelo de exploradores (antes v102; backup: backup-webflow/leonov-v103-2026-12-16/rodape-exploradores-antes.html). Desfazer: voltar para v102.
+
+## mini-mapa-v104.js (17/12/2026, 02h32)
+- Base v103 + perfil `nikolai-przhevalsky`: quatro rotas aproximadas, cada uma com o nome na legenda (1ª expedição 1870–1873, 2ª 1876–1877, 3ª 1879–1880, 4ª 1883–1885), e 12 pontos (lago Khanka, Kyakhta, Pequim, lago Kukunor, Lop Nor, Kulja, Zaysan, o ponto da volta a 260 km de Lhasa, Lhasa não alcançada, nascentes do rio Amarelo, Khotan, Karakol). Gerador: ferramentas/mini/gerar_perfis.py 103 104 przhevalsky.
+- Em uso desde 17/12 02h42 no rodapé do modelo de exploradores (antes v103; backup: backup-webflow/przhevalsky-v104-2026-12-17/rodape-exploradores-antes.html). Desfazer: voltar para v103.
