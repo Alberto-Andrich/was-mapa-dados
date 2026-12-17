@@ -62,3 +62,12 @@ Levantamento (pela API, v1/recordes/recordes-dados.json 1.1.0): 91 recordes, 67 
 - Sem fonte específica na página (conhecimento geral, conferir na passada de links): cruzeiros ao leste da Antártida saindo de Hobart e da Nova Zelândia, posições aproximadas de Mirny e Casey.
 - NOVO no build.py: `photo_lic` pode ser um dict por língua (para "domínio público").
 - Desfazer: isDraft true nas 4 línguas.
+
+## 7. Chimborazo (recorde "chimborazo"), 17/12 14h10
+- Item `6b2415df01d2a8f29e33651a`, slug `chimborazo`, PT/EN/ES/FR, continente América do Sul. Ícone cume.
+- Foto do card: Chimborazo, aspecto norte, de Dick Culbert, CC BY 2.0. Vi a foto: vulcão nevado visto do norte, com páramo. Asset `6b2415df01d2a8f29e336515`.
+- Critérios apresentados juntos: Everest (acima do nível do mar), Mauna Kea (da base no fundo do mar ao topo), Chimborazo (distância ao centro da Terra; Huascarán logo atrás).
+- Fontes: Wikipedia Chimborazo (6.263,47 m por GPS em fev. 2016, IRD e IGM; 6.384,4 km; 2,1 km além do Everest; proeminência 4.118 m; Whymper em 4/1/1880; Humboldt cerca de 5.875 m em jun. 1802; refúgios Carrel 4.850 m e Whymper 5.000 m; rotas PD; melhores épocas dez.–jan. e jun.–jul.; Riobamba cerca de 30 km; hieleros) e aviso de viagem dos EUA (Equador nível 2, áreas de nível 4 longe da serra).
+- Sem fonte específica na página (conferir na passada de links): os Carrel no cume de 1880, cerca de quatro horas de Quito a Riobamba, descidas de bicicleta. Não liguei o perfil de Humboldt no campo de exploradores (a busca do id devolve o perfil inteiro); o link está na seção de relacionados.
+- NOVO no build.py: se o terceiro rótulo da legenda dos meses estiver vazio, a legenda mostra só dois itens.
+- Desfazer: isDraft true nas 4 línguas.
