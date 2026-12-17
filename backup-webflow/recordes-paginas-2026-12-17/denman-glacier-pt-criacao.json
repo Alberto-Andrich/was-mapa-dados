@@ -1,0 +1,22 @@
+{
+ "name": "Cânion da Geleira Denman — Antártida Oriental",
+ "slug": "denman-glacier",
+ "resumo": "Debaixo da Geleira Denman, no leste da Antártida, há um cânion cujo fundo fica cerca de 3.500 m abaixo do nível do mar, o ponto mais baixo dos continentes fora d’água. Foi revelado em 2019 pelo mapa BedMachine e não recebe turistas.",
+ "titulo-seo": "Geleira Denman, Antártida: o cânion mais fundo sob o gelo | WAS",
+ "descricao-seo": "O cânion sob a Geleira Denman, a cerca de 3.500 m abaixo do mar: como foi descoberto, por que preocupa os cientistas, Mawson e como conhecer a Antártida.",
+ "foto-principal": {
+  "url": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/rec-denman-1600.webp",
+  "alt": "Vista aérea, da janela de um avião, da superfície da Geleira Denman cheia de fendas e blocos de gelo, estendendo-se até o horizonte branco"
+ },
+ "icone-do-cabecalho": {
+  "fileId": "6b0c6be3a39f7805db18bf2a",
+  "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+ },
+ "categorias": "Polos, Gelo, Recordes",
+ "continente": "3dee4ad1453cb4ddf175fb591c7b9ac8",
+ "publicado-em": "2026-12-17T15:10:00.000Z",
+ "atualizado-em": "2026-12-17T15:10:00.000Z",
+ "exploradores-que-passaram-por-aqui": [
+  "6b0855de3bc97bf13e5cf19c"
+ ]
+}

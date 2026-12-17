@@ -66,7 +66,7 @@ def LI(t): return f'<li class="ds-li">{t}</li>'
 
 def corpo(D, lg, img_url):
     c = D[lg]; s = L[lg]
-    cap = (f'{c["cap"]} {s["photo"]}{" :" if lg=="fr" else ":"} {D["photo_author"]}, {D["photo_lic"]}, {s["via"]} '
+    cap = (f'{c["cap"]} {s["photo"]}{" :" if lg=="fr" else ":"} {D["photo_author"]}, {D["photo_lic"][lg] if isinstance(D["photo_lic"], dict) else D["photo_lic"]}, {s["via"]} '
            f'<a href="{D["photo_page"]}" class="dw-link" target="_blank" rel="noopener">Wikimedia Commons</a>.')
     facts = ''.join(f'<div class="dw-fact-l">{a}</div><div class="dw-fact-v">{b}</div>' for a, b in c['facts'])
     stats = ''.join(f'<div class="dw-stat"><div class="dw-stat-n">{a}</div><div class="dw-stat-t">{b}</div></div>' for a, b in c['stats'])
