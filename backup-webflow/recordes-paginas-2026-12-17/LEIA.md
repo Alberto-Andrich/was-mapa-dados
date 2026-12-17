@@ -108,6 +108,15 @@ Levantamento (pela API, v1/recordes/recordes-dados.json 1.1.0): 91 recordes, 67 
 - Pendente na passada de links: o card diz "cerca de −430 m"; a página diz −439,78 m (2025). Atualizar o card para "cerca de −440 m".
 - Desfazer: isDraft true nas 4 línguas.
 
+## 12. Ilha de Marajó (recorde "marajo"), 17/12 18h25
+- Item `6b245236c639fe16007245c6`, slug `marajo-island`, PT/EN/ES/FR, continente América do Sul, cc BR. Ícone parque nacional. Sem alerta.
+- Foto do card: Mouths of amazon geocover 1990, NASA, domínio público. Vi a imagem: satélite em cores falsas, canais azuis entre terras verdes e rosadas. A legenda e o alt dizem "cores falsas". Asset `6b245236c639fe16007245c0`.
+- Fontes: Wikipedia Marajó (40.100 km²; arquipélago 49.602 km²; 402.290 hab. em 2015; 16 municípios; ~450 mil búfalos, espécie invasora; balsa Soure–Belém; leste savana a ~6 m, oeste várzea; APA de 1989 com 59.985 km²; pororoca de até 4 m; ~90% dos indígenas mortos por doenças após o séc. XVI; nome "Mibaraió") e Wikipedia Marajoara culture (400 a.C.–1600 d.C.; fases Ananatuba ~1100 a.C. a Aruã 1200–1500; mais de 100 mil pessoas no auge; tesos sobre elevações naturais). Clima (chuvas dez.–mai., seca jun.–nov.) em Toda Matéria, fonte secundária.
+- Critério: a origem dos búfalos tem duas versões (importação da Ásia por volta de 1890, InfoEscola; naufrágio na costa, Portal São Francisco). A página mostra as duas, sem escolher.
+- Sem preços: a WAS não conferiu tarifas de balsa e hospedagem; a página manda conferir com empresas e prefeituras.
+- Links: /temas/ilhas, filme Amazonas, expedições de Orellana e de Pedro Teixeira, lago Baikal. Não existe página de Brasil nem de Belém.
+- Desfazer: isDraft true nas 4 línguas.
+
 ## Busca interna, 17/12 14h30 (pedido do Alberto às 14h22)
 - Diagnóstico: o índice já roda sozinho a cada 3 horas e a cada registro em ENTRADAS. Os problemas eram três. (1) Rodadas falhavam por conflito no indice.json quando duas se cruzavam (15h12 e 15h45 de hoje). (2) A rodada disparada pelo registro lia o espelho antes da publicação, então a página nova ficava de fora até a próxima rodada. (3) 444 páginas sem imagem: o gerador só aceitava fotos com src entre aspas duplas e do CDN do Webflow; muitos corpos usam aspas simples e fotos do Worker.
 - Correções: `.github/workflows/busca-indice.yml` (espera 4 min nas rodadas de push; publicação sem rebase, a partir do main mais recente, 5 tentativas) e `ferramentas/busca/gerar_indice.py` (foto de reserva aceita aspas simples ou duplas, data-src, CDN do Webflow, Worker da WAS e Wikimedia).
