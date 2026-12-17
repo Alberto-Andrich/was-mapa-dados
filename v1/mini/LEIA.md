@@ -89,3 +89,7 @@
 ## mini-mapa-v101.js (16/12/2026, 22h16)
 - Base v100 + perfil `salomon-august-andree`: o voo do Örnen (Danskøya → pouso no gelo, 11–14/7/1897) e a marcha no gelo (pouso → Kvitøya, julho–outubro de 1897), com traçado aproximado (as linhas ligam o começo e o fim de cada etapa); pontos Danskøya, pouso no gelo, Kvitøya, cabo Flora (1ª meta) e Sete Ilhas (2ª meta). Gerador: ferramentas/mini/gerar_perfis.py 100 101 andree.
 - Em uso desde 16/12 22h19 no rodapé do modelo de exploradores (antes v100; backup: backup-webflow/andree-v101-2026-12-16/rodape-exploradores-antes.html). Desfazer: voltar para v100.
+
+## mini-mapa-v102.js (16/12/2026, 22h44)
+- Base v101 + perfil `michael-collins`: só pontos, sem rotas (West Point, Washington, Base Edwards, Houston, Cabo Kennedy, Naples e a amerrissagem da Apollo 11 no Pacífico, 24/7/1969). Gerador: ferramentas/mini/gerar_perfis.py 101 102 collins.
+- Ainda não está em uso: o rodapé do modelo de exploradores segue na v101 até a troca (registrar aqui a hora). Desfazer: voltar para v101.
