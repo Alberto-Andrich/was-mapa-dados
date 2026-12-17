@@ -167,3 +167,14 @@ Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
 - Mini mapa v99 (v98 + purja); rodapé do modelo v98 → v99.
 - Espelho publicado ~14h11. Conferido ~14h14 em /explorers/nirmal-purja: verificador 1.0.1 sem itens no claro e no escuro; #mapa com canvas, src v99, legenda com as 3 fases, globo abrindo no Himalaia; retrato (1600 px), K2 (1600 px) e SVG (1000 px) carregam; FR com título e lead certos. localStorage 'was-tema' e data-tema removidos.
 - Desfazer: isDraft true no item (4 línguas); rodapé de volta para mini-mapa-v98.js.
+
+
+## 18. Aleksander Doba (16/12; iniciado ~14h, parado às 14h30; completado no CMS às 20h59 pela conta que recebeu o dossiê das 20h30)
+- Item 6b22ca84f08bcd1e634fb5f4 (slug aleksander-doba), Grandes exploradores, categoria Oceanos e navegação, país pl. O item PT tinha sido criado às 14h29 com o corpo vazio. Corpo PT gravado às 20h55; EN, ES e FR criados às 20h56, 20h57 e 20h59 (isDraft false). Ainda não publicado.
+- Gerador: ferramentas/exploradores/perfis/doba.py. Payloads: backup-webflow/exploradores-2026-12-13/aleksander-doba-{pt,en,es,fr}.json e aleksander-doba-foto.json (foto principal no CDN, fileId 6b22ca84f08bcd1e634fb5ef). atualizado-em 2026-12-16T14:00.
+- Fotos: retrato em Busko-Zdrój, 26/7/2020, Jarosław Roland Kruk, CC BY-SA 4.0 (Commons "JKRUK 20200726 ALEKSANDER DOBA BUSKO DSC 8583 (cropped).jpg"); caiaque Olo em 2013, Kapitel, CC0 (recorte).
+- Correções feitas às ~20h52 (regra de apresentar todas as versões): distâncias das travessias com as versões do Guinness (1ª: 3.175 km, 1.714 milhas náuticas; 2ª: 6.558 km, 3.541 mn), da Gripped (1ª: 5.394 km), da National Geographic (1ª: 3.400 mn, ~6.300 km) e da Wikipédia (2ª: 10.140 km); a distância saiu do parágrafo da 1ª viagem e foi para "Não confirmado". Causa da morte com as duas versões (notícias de 2021: suspeita de ataque cardíaco; o filho Czesław ao NYT: asfixia por edema pulmonar de altitude). Lema como na fonte (Explorersweb, 2017: "95 percent of people die in bed, why should I lie down?"); antes dizia "brincava que quase todo mundo morre dormindo". Créditos: + National Geographic e Gripped.
+- Conferido: morte em 22/2/2021 no cume do Kilimanjaro (Polskie Radio, Explorersweb, Guinness, TVN24); 387 dias no mar (Guinness, recorde "most days at sea by a trans-oceanic kayaker").
+- Mini mapa: v100 gerada (gerar_perfis.py 99 100 doba), sem push em 16/12 21h (GitHub não ligado nesta conta). Falta: push, esperar o deploy do Worker, trocar o rodapé do modelo de exploradores (página 6b0837c0a87db1ef502abea0) de v99 para v100, publicar o espelho e conferir claro e escuro.
+- Não publicar o espelho antes da v100: a página mostraria o mapa SVG desenhado (regra de 16/12 07h02). Se for preciso publicar outra coisa antes, pôr o Doba em isDraft true nas 4 línguas.
+- Desfazer: isDraft true no item (4 línguas); doba.py e os JSONs voltam pelo git.
