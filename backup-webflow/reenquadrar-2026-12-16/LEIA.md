@@ -11,8 +11,8 @@ Pedido do Alberto (16/12, 23h17): uma página escondida onde ele reenquadra qual
 
 ## Conferência (navegador da nuvem, modo teste, nada enviado)
 
-- 17/12 01h10–01h40, com a 1.0.0: na reportagem das Auroras, a abertura (imagem de fundo) foi escolhida, ampliada a 133% e arrastada; a página mostrou o resultado na hora e o pedido montado bateu com a conta (posição 81% 42,4%, recorte [0,2014, 0,1397, 0,9527, 0,8102] num quadro de 585 × 340 px). Defeito achado: no tema claro o script do tema repintava os botões e o painel.
-- 17/12 02h07–02h09, com a 1.0.1: na home, a foto do Thistlegorm (`img`) foi escolhida (posição de partida 50% 55%, igual à do site), ampliada a 121%; a foto ficou recortada dentro do próprio quadro e a parte de fora apareceu esmaecida. Botões e painel escuros, como devem ser.
+- 17/12 01h10–01h38, com a 1.0.0: na reportagem das Auroras, a abertura (imagem de fundo) foi escolhida, ampliada a 133% e arrastada; a página mostrou o resultado na hora e o pedido montado bateu com a conta (posição 81% 42,4%, recorte [0,2014, 0,1397, 0,9527, 0,8102] num quadro de 585 × 340 px). Defeito achado: no tema claro o script do tema repintava os botões e o painel.
+- 17/12 02h06–02h08, com a 1.0.1: na home, a foto do Thistlegorm (`img`) foi escolhida (posição de partida 50% 55%, igual à do site), ampliada a 121%; a foto ficou recortada dentro do próprio quadro e a parte de fora apareceu esmaecida. Botões e painel escuros, como devem ser.
 - O envio de verdade pelo formulário não foi testado por mim: o primeiro pedido real fica para o Alberto, e então leio pela API para conferir o caminho inteiro.
 
 ## Arquivos
