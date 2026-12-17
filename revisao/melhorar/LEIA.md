@@ -23,3 +23,7 @@ Como desfazer: nos scripts do site, voltar `wasrolagemmelhorar` para a versão 1
 
 ## 1.0.3 (13/12, 20h)
 Texto mais curto para caber em 3 linhas (PT: sem "nosso", "ela" e "cada vez"; ES e FR equivalentes; EN igual) e seção sem fundo bege dos lados no tema claro. Loader wasrolagemmelhorar 1.0.3. Desfazer: aplicar de novo a versão 1.0.2 do wasrolagemmelhorar e publicar só o espelho.
+
+## 1.0.4 (17/12, 11h12)
+Pedido do Alberto (11h08, aprovado às 11h10): "correção" vira "colaboração". Botão "Enviar uma colaboração" (EN "Send a contribution", ES "Enviar una colaboración", FR "Envoyer une contribution"), e o convite passa a chamar também quem tem algo a acrescentar ("Viu um erro, um dado desatualizado ou tem algo a acrescentar? Envie sua colaboração: ..."), nas 4 línguas. O formulário da página Reporte um erro não usa a palavra "correção" e ficou como estava. Arquivo `v1/melhorar/melhorar-1.0.4.js`; script registrado `wasrolagemmelhorar` 1.0.52 (igual à 1.0.51, só troca melhorar-1.0.3 por 1.0.4), aplicado no cabeçalho do site às 11h12; espelho publicado às 11h13 (publishTaskId b0459c61-ded5-4034-8910-b408e608f432) e conferido às 11h14 na página do Sven Hedin.
+Desfazer: nos scripts do site, voltar `wasrolagemmelhorar` para 1.0.51 e publicar só o espelho.
