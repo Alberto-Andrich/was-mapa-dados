@@ -71,3 +71,9 @@ Levantamento (pela API, v1/recordes/recordes-dados.json 1.1.0): 91 recordes, 67 
 - Sem fonte específica na página (conferir na passada de links): os Carrel no cume de 1880, cerca de quatro horas de Quito a Riobamba, descidas de bicicleta. Não liguei o perfil de Humboldt no campo de exploradores (a busca do id devolve o perfil inteiro); o link está na seção de relacionados.
 - NOVO no build.py: se o terceiro rótulo da legenda dos meses estiver vazio, a legenda mostra só dois itens.
 - Desfazer: isDraft true nas 4 línguas.
+
+## Busca interna, 17/12 14h30 (pedido do Alberto às 14h22)
+- Diagnóstico: o índice já roda sozinho a cada 3 horas e a cada registro em ENTRADAS. Os problemas eram três. (1) Rodadas falhavam por conflito no indice.json quando duas se cruzavam (15h12 e 15h45 de hoje). (2) A rodada disparada pelo registro lia o espelho antes da publicação, então a página nova ficava de fora até a próxima rodada. (3) 444 páginas sem imagem: o gerador só aceitava fotos com src entre aspas duplas e do CDN do Webflow; muitos corpos usam aspas simples e fotos do Worker.
+- Correções: `.github/workflows/busca-indice.yml` (espera 4 min nas rodadas de push; publicação sem rebase, a partir do main mais recente, 5 tentativas) e `ferramentas/busca/gerar_indice.py` (foto de reserva aceita aspas simples ou duplas, data-src, CDN do Webflow, Worker da WAS e Wikimedia).
+- Tarefa agendada diária criada para conferir a busca (rodadas, páginas novas, fotos) e disparar uma rodada se faltar algo.
+- Desfazer: git revert do commit "Busca: rodadas não falham mais por conflito; mais fotos no índice".

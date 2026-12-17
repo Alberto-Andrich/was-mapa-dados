@@ -62,8 +62,10 @@ def ler(path, lg):
             if d: break
     if not i:  # reserva: 1ª foto do conteúdo (sem logo/ícone/bandeira/svg)
         for corpo in partes:
-            for m in re.finditer(r'<img[^>]*src="(https://[^"]*website-files\.com/[^"]+)"', corpo):
-                u = m.group(1)
+            # aspas simples ou duplas; fotos do CDN do Webflow, do Worker da WAS e do Wikimedia (17/12, pedido do Alberto:
+            # muitas páginas apareciam sem imagem porque o corpo usa src='...' ou fotos servidas pelo Worker)
+            for m in re.finditer(r'<img[^>]*?\s(?:data-src|src)=["\'](https://(?:[^"\']*website-files\.com|was-mapa-dados\.albertoandrich\.workers\.dev|upload\.wikimedia\.org)/[^"\']+)["\']', corpo):
+                u = html.unescape(m.group(1))
                 if not re.search(r'\.svg|logo|icon|perereca|favicon|flags-', u, re.I): i = u; fb.append('i'); break
             if i: break
     return {'r': [t, d, txt(h1.group(1)) if h1 else '', txt(k.group(1)) if k else ''], 'i': i, 'fb': fb}
