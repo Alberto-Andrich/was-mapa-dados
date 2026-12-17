@@ -78,3 +78,15 @@ Don Blomquist and Marie Tharp at drafting table.jpg | 0,0,1,1 | tharp-prancheta-
 Bruce Heezen and Marie Tharp working with fathometer record.jpg | 0,0,1,1 | tharp-heezen-kane-1968
 Marie Tharp, Al Ballard, and Marty Weiss conversing.jpg | 0.03,0.2,0.4,0.97 | tharp-retrato-1968
 Bruce Heezen looking at Fathometer Record.jpg | 0.44,0.2,0.95,1 | heezen-retrato-1968
+Desierto de Lut, Irán, 2016-09-22, DD 15.jpg | 0,0,1,1 | rec-lut
+Death Valley Temperature July.JPG | 0,0,1,1 | rec-vale-da-morte
+Cherrapunji 5.jpg | 0,0,1,1 | rec-cherrapunji
+Lake Baikal, Maloye More Strait at sunrise, Baikal, Russia.jpg | 0,0,1,1 | rec-baikal
+Denman Glacier.jpg | 0,0,1,1 | rec-denman
+Chimborazo, aspecto norte, Ecuador. (26354503702).jpg | 0,0,1,1 | rec-chimborazo
+Watching Sunset Salar de Uyuni Bolivia Luca Galuzzi 2006.jpg | 0,0,1,1 | rec-uyuni
+Miscanti Lagoon near San Pedro de Atacama Chile Luca Galuzzi 2006.jpg | 0,0,1,1 | rec-atacama
+Rinconadapuno.JPG | 0,0,1,1 | rec-la-rinconada
+Кольская сверхглубокая скважина.jpg | 0,0,1,1 | rec-kola
+Israel Dead Sea shore (4264506785).jpg | 0,0,1,1 | rec-mar-morto
+Mouths of amazon geocover 1990.png | 0,0,1,1 | rec-marajo
