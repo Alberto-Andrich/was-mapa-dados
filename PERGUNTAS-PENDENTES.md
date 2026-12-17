@@ -136,3 +136,10 @@ Como usar:
 - Destinos para as ilhas pequenas do Caribe sem página própria: São Bartolomeu, Saba, Santo Eustáquio, lado holandês de São Martinho (Sint Maarten) e outras que faltarem.
 - América do Sul (levantamento de 17/12 12h30 pelo índice da busca): faltam Colômbia, Paraguai, Uruguai, Guiana, Suriname; territórios Guiana Francesa, Malvinas/Falklands e Geórgia do Sul. Bolívia ganha o Salar de Uyuni nesta leva dos recordes (antes não tinha nenhum).
 - Para o Alberto fazer (lembrete): apagar o Curaçao duplicado (item 6b22a83fc7efee5d42a1f266) e o passo no Designer da contagem de destinos parada em 100.
+
+## 17/12, 12h26 — pedido do Alberto: pelo menos 1 destino por país da África (fila)
+- Levantamento (índice da busca de 17/12 15h20 UTC): 14 destinos em 8 países + Reunião (França).
+  - Tanzânia 3 (kilimanjaro-national-park, serengeti-national-park, ol-doinyo-lengai); RD Congo 2 (mount-nyiragongo, virunga-national-park); África do Sul 2 (kruger-national-park, cape-town); Egito 2 (suez-canal, ss-thistlegorm); Uganda (bwindi-mountain-gorillas); Etiópia (erta-ale); Namíbia (etosha-national-park); Botsuana (moremi-game-reserve); Reunião/França (piton-de-la-fournaise).
+- Faltam 46 países: Angola, Argélia, Benim, Burkina Faso, Burundi, Cabo Verde, Camarões, Chade, Comores, Congo, Costa do Marfim, Djibuti, Eritreia, Essuatíni, Gabão, Gâmbia, Gana, Guiné, Guiné-Bissau, Guiné Equatorial, Lesoto, Libéria, Líbia, Madagascar, Malawi, Mali, Marrocos, Mauritânia, Maurício, Moçambique, Níger, Nigéria, Quênia, República Centro-Africana, Ruanda, São Tomé e Príncipe, Senegal, Seicheles, Serra Leoa, Somália, Sudão, Sudão do Sul, Togo, Tunísia, Zâmbia, Zimbábue.
+- Países em guerra ou com alerta máximo (Sudão, Sudão do Sul, Somália, Líbia, Mali, Níger, Burkina Faso, RCA, Chade e outros): seguir o modelo do destino Iêmen (situação atual, sem incentivar a viagem, alternativas seguras).
+- Obs.: Canárias, Madeira e Açores estão como Europa no site; Santa Helena, Mayotte e Saara Ocidental ficam como opcionais (perguntar ao Alberto).
