@@ -16,9 +16,11 @@
 # Fora de propósito: a vida pessoal de Tharp e Heezen (só especulação, sem relevância para o trabalho); o ano exato da demissão (o texto
 # diz "nos anos 1960"); se o cruzeiro de 1968 foi o primeiro dela no mar (as fontes lidas não dizem).
 # Fotos: coleção USNS Kane do AIP (Emilio Segrè Visual Archives, doação de Bill Woodward), 1968, CC0 no Commons.
+# 17/12 12h03 (Alberto): a seção da dupla tem texto igual nos dois perfis, mas foto diferente em cada um. Aqui: Tharp e Don Blomquist
+# na mesa de desenho; no perfil de Heezen fica a foto dos dois juntos.
 # Mapa: só pontos (sem rotas).
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from dupla_tharp_heezen import FOTO, FOTO2, CREDITO, secao, ESPEC_RIFTE, NAO_MAPA_1977
+from dupla_tharp_heezen import secao, ESPEC_RIFTE, NAO_MAPA_1977
 def L(pt, en, es, fr): return {'pt': pt, 'en': en, 'es': es, 'fr': fr}
 YP = [-83.61, 42.24]; OH = [-82.10, 39.33]; TU = [-95.99, 36.15]; LA = [-73.91, 41.00]; RI = [-32.0, 37.0]; KA = [-44.5, 23.7]
 def PT(yp, oh, tu, la, ri, ka):
@@ -39,7 +41,7 @@ P = dict(
  sameAs=['https://en.wikipedia.org/wiki/Marie_Tharp'],
  nacionalidade=L('Estados Unidos', 'United States', 'Estados Unidos', 'États-Unis'),
  publicado_em='2026-12-17T11:42:00',
- imgs=dict(main='tharp-retrato-1968', sec=FOTO),
+ imgs=dict(main='tharp-retrato-1968', sec='tharp-prancheta-1968'),
  resumo=L('Geóloga e cartógrafa americana que desenhou os primeiros mapas do fundo dos oceanos. Em 1952, ao traçar perfis do Atlântico Norte, viu o vale que corre pelo meio da Dorsal Mesoatlântica, um passo para a tectônica de placas. Trabalhou por cerca de 25 anos com Bruce Heezen.',
           'American geologist and cartographer who drew the first maps of the ocean floor. In 1952, while plotting profiles of the North Atlantic, she saw the valley that runs down the middle of the Mid-Atlantic Ridge, a step towards plate tectonics. She worked with Bruce Heezen for about 25 years.',
           'Geóloga y cartógrafa estadounidense que dibujó los primeros mapas del fondo de los océanos. En 1952, al trazar perfiles del Atlántico Norte, vio el valle que recorre el centro de la dorsal mesoatlántica, un paso hacia la tectónica de placas. Trabajó unos 25 años con Bruce Heezen.',
@@ -64,7 +66,15 @@ P = dict(
                  'Marie Tharp in the laboratory of the USNS Kane, 1968. AIP Emilio Segrè Visual Archives, USNS Kane Collection (gift of Bill Woodward), CC0, via Wikimedia Commons.',
                  'Marie Tharp en el laboratorio del buque USNS Kane, en 1968. AIP Emilio Segrè Visual Archives, colección USNS Kane (donación de Bill Woodward), CC0, vía Wikimedia Commons.',
                  'Marie Tharp dans le laboratoire du navire USNS Kane, en 1968. AIP Emilio Segrè Visual Archives, collection USNS Kane (don de Bill Woodward), CC0, via Wikimedia Commons.')),
- foto2=FOTO2,
+ foto2=dict(
+    alt=L('Foto em preto e branco de uma sala sob o convés de um navio, com tubos e cabos no teto; um homem de jaqueta clara e bermuda e uma mulher de blusa escura sem mangas se debruçam sobre uma grande mesa de desenho coberta de papéis; ao fundo, um mapa preso na parede, uma placa de alta tensão e uma cadeira vazia',
+          'Black-and-white photo of a room below deck on a ship, with pipes and cables on the ceiling; a man in a light jacket and shorts and a woman in a dark sleeveless top lean over a large drafting table covered with papers; behind them, a map pinned to the wall, a high-voltage sign and an empty chair',
+          'Foto en blanco y negro de una sala bajo la cubierta de un barco, con tubos y cables en el techo; un hombre con chaqueta clara y pantalón corto y una mujer con blusa oscura sin mangas se inclinan sobre una gran mesa de dibujo cubierta de papeles; al fondo, un mapa clavado en la pared, un cartel de alta tensión y una silla vacía',
+          'Photo en noir et blanc d’une salle sous le pont d’un navire, avec des tuyaux et des câbles au plafond ; un homme en veste claire et en short et une femme en haut foncé sans manches se penchent sur une grande table à dessin couverte de papiers ; au fond, une carte fixée au mur, un panneau de haute tension et une chaise vide'),
+    cap=L('Marie Tharp e Don Blomquist na mesa de desenho, sob o convés do navio USNS Kane, em 1968. AIP Emilio Segrè Visual Archives, coleção USNS Kane (doação de Bill Woodward), CC0, via Wikimedia Commons.',
+          'Marie Tharp and Don Blomquist at the drafting table below deck on the USNS Kane, 1968. AIP Emilio Segrè Visual Archives, USNS Kane Collection (gift of Bill Woodward), CC0, via Wikimedia Commons.',
+          'Marie Tharp y Don Blomquist en la mesa de dibujo, bajo la cubierta del buque USNS Kane, en 1968. AIP Emilio Segrè Visual Archives, colección USNS Kane (donación de Bill Woodward), CC0, vía Wikimedia Commons.',
+          'Marie Tharp et Don Blomquist à la table à dessin, sous le pont du navire USNS Kane, en 1968. AIP Emilio Segrè Visual Archives, collection USNS Kane (don de Bill Woodward), CC0, via Wikimedia Commons.')),
  fatos=[L('Marie Tharp', 'Marie Tharp', 'Marie Tharp', 'Marie Tharp'),
         L('30 de julho de 1920, em Ypsilanti, Michigan (Estados Unidos)', '30 July 1920, in Ypsilanti, Michigan (United States)', '30 de julio de 1920, en Ypsilanti, Míchigan (Estados Unidos)', '30 juillet 1920, à Ypsilanti, Michigan (États-Unis)'),
         L('23 de agosto de 2006, em Nyack, Nova York (Estados Unidos)', '23 August 2006, in Nyack, New York (United States)', '23 de agosto de 2006, en Nyack, Nueva York (Estados Unidos)', '23 août 2006, à Nyack, New York (États-Unis)'),
@@ -209,5 +219,9 @@ P = dict(
                       'Marie Tharp en el USNS Kane, 1968 (recorte). AIP Emilio Segrè Visual Archives, colección USNS Kane (donación de Bill Woodward). CC0.',
                       'Marie Tharp à bord de l’USNS Kane, 1968 (recadrée). AIP Emilio Segrè Visual Archives, collection USNS Kane (don de Bill Woodward). CC0.'),
                 arquivo='Marie Tharp, Al Ballard, and Marty Weiss conversing.jpg'),
-           CREDITO]
+           dict(txt=L('Marie Tharp e Don Blomquist no USNS Kane, 1968. AIP Emilio Segrè Visual Archives, coleção USNS Kane (doação de Bill Woodward). CC0.',
+                      'Marie Tharp and Don Blomquist aboard the USNS Kane, 1968. AIP Emilio Segrè Visual Archives, USNS Kane Collection (gift of Bill Woodward). CC0.',
+                      'Marie Tharp y Don Blomquist en el USNS Kane, 1968. AIP Emilio Segrè Visual Archives, colección USNS Kane (donación de Bill Woodward). CC0.',
+                      'Marie Tharp et Don Blomquist à bord de l’USNS Kane, 1968. AIP Emilio Segrè Visual Archives, collection USNS Kane (don de Bill Woodward). CC0.'),
+                arquivo='Don Blomquist and Marie Tharp at drafting table.jpg')]
 )
