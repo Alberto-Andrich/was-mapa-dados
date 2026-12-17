@@ -124,3 +124,9 @@ Como usar:
 
 ## 17/12, 12h15 — pergunta (fim da fila dos recordes)
 - Recorde "O raio mais longo já medido" (829 km, EUA, 2017): não é lugar, pessoa nem expedição. Onde fica a página própria dele? Opções: (a) Destinos, como "Grandes Planícies dos EUA"; (b) uma página fixa nova em Mundo WAS sobre raios e tempestades; (c) Descobertas por Acaso não serve (não foi achado por acaso).
+
+## 17/12, 12h20 — pauta pedida pelo Alberto (entra na fila, sem data)
+- Grande reportagem: pessoas com deficiência física e intelectual e neurodivergentes (autismo, síndrome de Down e outras) e o que a aventura pode mudar na qualidade de vida delas.
+  - Uma seção sobre Vicente Albanês e outras pessoas que dedicam a vida a dar mais qualidade de vida, no dia a dia, a pessoas com deficiência.
+  - Pesquisa com dados públicos e fidedignos de instituições respeitáveis (pesquisas publicadas, com fonte), infográficos.
+  - 4 línguas, como as outras grandes reportagens. Confirmar com o Alberto quem é Vicente Albanês (grafia, contato, o que pode ser publicado) antes de escrever sobre ele.
