@@ -105,3 +105,7 @@
 ## mini-mapa-v105.js (17/12/2026, 03h12)
 - Base v104 + perfil `sven-hedin`: só pontos, sem rotas (Estocolmo, Baku, Teerã, Kashgar, deserto de Taklamakan, Loulan, Leh, lago Manasarovar, Lhasa não alcançada, Pequim). Gerador: ferramentas/mini/gerar_perfis.py 104 105 hedin.
 - Em uso desde 17/12 03h21 no rodapé do modelo de exploradores (antes v104; backup: backup-webflow/hedin-v105-2026-12-17/rodape-exploradores-antes.html). Desfazer: voltar para v104.
+
+## mini-mapa-v106.js (17/12/2026, 10h46)
+- Base v105 + perfil `freya-stark`: só pontos, sem rotas (Paris, Asolo, Beirute, Bagdá, castelo de Alamut, Cairo, Áden, Sanaa, Hadramaut, minarete de Jam). Gerador: ferramentas/mini/gerar_perfis.py 105 106 stark.
+- Em uso desde 17/12 11h00 no rodapé do modelo de exploradores (antes v105; backup: backup-webflow/stark-v106-2026-12-17/rodape-exploradores-antes.html). Desfazer: voltar para v105.
