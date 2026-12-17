@@ -42,7 +42,7 @@ P = dict(
  paises='gb it', pais_principal='gb', nasc='1893', morte='1993',
  sameAs=['https://en.wikipedia.org/wiki/Freya_Stark'],
  nacionalidade=L('Reino Unido', 'United Kingdom', 'Reino Unido', 'Royaume-Uni'),
- publicado_em='2026-12-17T11:30:00',
+ publicado_em='2026-12-17T10:55:00',
  imgs=dict(main='stark-retrato-1923', sec='stark-alamut-2008'),
  resumo=L('Exploradora e escritora britânica que, a partir de 1927, viajou pelo Oriente Médio. Percorreu os vales dos Assassinos, nas montanhas do Irã, e o Hadramaut, no sul da Arábia, e contou essas viagens em mais de duas dúzias de livros. Viveu até os 100 anos.',
           'British explorer and writer who travelled in the Middle East from 1927. She crossed the Valleys of the Assassins, in the mountains of Iran, and the Hadhramaut, in southern Arabia, and told of these journeys in more than two dozen books. She lived to be 100.',
