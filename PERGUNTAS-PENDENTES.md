@@ -130,3 +130,9 @@ Como usar:
   - Uma seção sobre Vicente Albanês e outras pessoas que dedicam a vida a dar mais qualidade de vida, no dia a dia, a pessoas com deficiência.
   - Pesquisa com dados públicos e fidedignos de instituições respeitáveis (pesquisas publicadas, com fonte), infográficos.
   - 4 línguas, como as outras grandes reportagens. Confirmar com o Alberto quem é Vicente Albanês (grafia, contato, o que pode ser publicado) antes de escrever sobre ele.
+
+## 17/12, 12h22 — pedidos do Alberto para a fila (depois dos recordes e dos pares)
+- Mais destinos no México (além de Sac Actun e Barrancas del Cobre).
+- Destinos para as ilhas pequenas do Caribe sem página própria: São Bartolomeu, Saba, Santo Eustáquio, lado holandês de São Martinho (Sint Maarten) e outras que faltarem.
+- América do Sul (levantamento de 17/12 12h30 pelo índice da busca): faltam Colômbia, Paraguai, Uruguai, Guiana, Suriname; territórios Guiana Francesa, Malvinas/Falklands e Geórgia do Sul. Bolívia ganha o Salar de Uyuni nesta leva dos recordes (antes não tinha nenhum).
+- Para o Alberto fazer (lembrete): apagar o Curaçao duplicado (item 6b22a83fc7efee5d42a1f266) e o passo no Designer da contagem de destinos parada em 100.
