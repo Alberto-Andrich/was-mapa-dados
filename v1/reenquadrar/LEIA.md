@@ -11,6 +11,8 @@ Pedido do Alberto (16/12/2026, 23h17): uma página escondida onde ele reenquadra
 5. "Salvar pedido" grava o pedido no formulário "Contato do Site" da própria página `/reenquadrar` (cópia da página "Reportar um erro"). O nome vem como "Reenquadrar /caminho" e a mensagem começa por `[REENQUADRAR v1]`, seguida de um JSON. Cada envio também gera o e-mail de aviso de formulário do Webflow.
 6. O Claude lê os pedidos pela API do Webflow (formulário da página `/reenquadrar`) e aplica.
 
+Página no Webflow: `6b234f508fadc3c8b11db4d3`. Formulário dela: `6b234f7f3e9fef888c324d7f` ("Contato do Site", página "Reenquadrar fotos"). Registro da criação: `backup-webflow/reenquadrar-2026-12-16/LEIA.md`.
+
 Se o envio falhar, o pedido fica em "Pedidos" (lista guardada só no aparelho) com o botão "Copiar", para colar na conversa.
 
 `/reenquadrar?teste=1`: não envia nada; mostra na tela o pedido que seria enviado.
