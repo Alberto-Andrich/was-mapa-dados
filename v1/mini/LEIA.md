@@ -109,3 +109,7 @@
 ## mini-mapa-v106.js (17/12/2026, 10h46)
 - Base v105 + perfil `freya-stark`: só pontos, sem rotas (Paris, Asolo, Beirute, Bagdá, castelo de Alamut, Cairo, Áden, Sanaa, Hadramaut, minarete de Jam). Gerador: ferramentas/mini/gerar_perfis.py 105 106 stark.
 - Em uso desde 17/12 11h00 no rodapé do modelo de exploradores (antes v105; backup: backup-webflow/stark-v106-2026-12-17/rodape-exploradores-antes.html). Desfazer: voltar para v105.
+
+## mini-mapa-v107.js (17/12/2026, 11h40)
+- Base v106 + perfis `marie-tharp` e `bruce-heezen`: só pontos, sem rotas (Tharp: Ypsilanti, Athens, Tulsa, Lamont e Nyack, rifte da Dorsal Mesoatlântica, USNS Kane; Heezen: Vinton, Woods Hole, Lamont, Grand Banks, rifte, USNS Kane, perto da Islândia). Gerador: ferramentas/mini/gerar_perfis.py 106 107 tharp heezen.
+- Em uso desde 17/12 11h53 no rodapé do modelo de exploradores (antes v106; backup: backup-webflow/tharp-heezen-v107-2026-12-17/rodape-exploradores-antes.html). Desfazer: voltar para v106.
