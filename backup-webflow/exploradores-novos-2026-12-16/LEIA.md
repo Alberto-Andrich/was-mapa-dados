@@ -280,3 +280,5 @@ Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
 - Botões: Lynne Cox e /records#rec-gabeira.
 - Mini mapa v108 = v107 + Gabeira (commit ecda90e, deploy conferido). Rodapé do modelo de exploradores de v107 para v108 às 18h48, releitura igual (backup: backup-webflow/gabeira-v108-2026-12-17/). Espelho publicado às 18h49.
 - Desfazer: isDraft true no item (4 línguas); rodapé de volta para v107; arquivos pelo git.
+- Conferido às 18h50 no navegador da nuvem, só a página PT: texto, retrato e foto de Nazaré certos. Mapa interativo sem WebGL nesse navegador (o da Tharp também aparece estático ali; igual aos perfis anteriores).
+- Licença da foto de Nazaré relida às 18h55 na página do Commons: CC BY 2.0, Luis Ascenso, 28/02/2017, revisada pelo FlickreviewR 2 em 13/09/2018 (antes vinha só do recordes-dados.json, porque o Commons deu 429).
