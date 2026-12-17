@@ -118,3 +118,9 @@ Como usar:
 ## 16/12, 13h09 — para o Alberto fazer depois
 - Curaçao: apagar no CMS do Webflow (coleção de destinos) o item duplicado "DUPLICADO - Christoffelpark (nao usar)", id 6b22a83fc7efee5d42a1f266, slug christoffelpark-ccf89. Está em rascunho e nunca foi publicado. O destino certo é /destinations/christoffelpark (item 6b22a81a1952c5078fce6695).
 - (16/12 13h30) Nomes citados no destino Sac Actun, sem perfil: Alberto Nava, Alejandro Álvarez, Franco Attolini (acharam Naia no Hoyo Negro, 2007), Robert Schmittner e Guillermo de Anda (Gran Acuífero Maya). Alberto decide se viram perfis (Heróis Invisíveis?).
+
+## 17/12, 12h15 — para o Alberto fazer no Designer (a API não deixa)
+- Imagem de compartilhamento (Open Graph) nos modelos de coleção: em Page settings de cada modelo, ligar "Open Graph image" ao campo "Foto principal". Faltam: Expedições históricas, Descobertas por Acaso, Perrengues da Aventura, Radar WAS e Filmes. (Grandes exploradores e Destinos já têm.) Fotos e Coleções da Filmoteca não têm título/descrição SEO ligados.
+
+## 17/12, 12h15 — pergunta (fim da fila dos recordes)
+- Recorde "O raio mais longo já medido" (829 km, EUA, 2017): não é lugar, pessoa nem expedição. Onde fica a página própria dele? Opções: (a) Destinos, como "Grandes Planícies dos EUA"; (b) uma página fixa nova em Mundo WAS sobre raios e tempestades; (c) Descobertas por Acaso não serve (não foi achado por acaso).
