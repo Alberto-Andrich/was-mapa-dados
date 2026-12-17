@@ -160,3 +160,16 @@ Como usar:
 ## 17/12, 12h40 — levantamento da Ásia (fila: 1 destino por país)
 - Hoje (índice da busca): 31 destinos com continente Ásia em 13 países. Nepal 9 (annapurna-i, dhaulagiri, manaslu, sagarmatha-national-park, e divididos com a China/Índia: mount-everest, cho-oyu, lhotse, makalu, kangchenjunga); Paquistão 4 (k2, broad-peak, gasherbrum-i, nanga-parbat; os 3 primeiros divididos com a China); China 1 só dela (zhangjiajie-national-forest-park) + 7 divididos; Indonésia 6 (bali, kawah-ijen, komodo-national-park, krakatoa, mount-bromo, mount-rinjani; carstensz-pyramid e raja-ampat estão como Oceania); Rússia asiática 3 (wrangel-island, cape-chelyuskin, northeast-passage); Índia 1 (kaziranga-national-park) + Kangchenjunga; Vietnã (hang-son-doong); Malásia (gunung-mulu-national-park); Japão (sakurajima); Sri Lanka (sri-lanka); Iêmen (yemen); Jordânia (wadi-rum-protected-area); Turquia (cappadocia-hot-air-balloons). Irã entra agora com o Deserto de Lut; Baikal (Rússia) e Mar Morto (Israel, Jordânia, Cisjordânia) vêm nesta leva dos recordes.
 - Faltam 31: Afeganistão, Arábia Saudita, Bahrein, Bangladesh, Brunei, Butão, Camboja, Catar, Cazaquistão, Coreia do Norte, Coreia do Sul, Emirados Árabes Unidos, Filipinas, Iraque, Israel, Kuwait, Laos, Líbano, Maldivas, Mongólia, Myanmar, Omã, Palestina, Quirguistão, Singapura, Síria, Tailândia, Tajiquistão, Timor-Leste, Turcomenistão, Uzbequistão. Mais os transcontinentais (Armênia, Azerbaijão, Geórgia, Chipre). Territórios: Hong Kong, Macau, Taiwan.
+
+## 17/12, 13h44 — Alerta WAS (acréscimo) e levantamento da Oceania
+- Alerta WAS também cobre epidemias e doenças, e tudo o que peça ao viajante conferir duas vezes antes de embarcar (além de guerras, revoltas, terremotos, vulcões, tempestades, furacões, tornados).
+- Primeiro uso do símbolo de alerta: Lago Baikal (Rússia), caixa "⚠ Alerta de viagem" no topo da página (classe ds-alerta, estilo inline âmbar, funciona nos dois temas). Quando a seção Alerta WAS existir, padronizar a caixa (classe no CSS do site) e ligar à seção.
+- Oceania hoje (índice da busca, 169 destinos): 15 destinos.
+  - Austrália 5: great-barrier-reef-marine-park, kakadu-national-park, uluru-kata-tjuta-national-park, mount-kosciuszko, torres-strait.
+  - Nova Zelândia 3: fiordland-national-park, milford-track, waitomo-caves.
+  - Vanuatu 1: mount-yasur.
+  - Indonésia (Nova Guiné ocidental) 2: carstensz-pyramid, raja-ampat. País transcontinental: entra na Ásia e na Oceania com nota.
+  - Territórios: Polinésia Francesa 2 (tahiti, marquesas-islands), Nova Caledônia 1 (new-caledonia), Havaí/EUA 1 (kilauea).
+  - Sem destino, países (11): Papua-Nova Guiné, Fiji, Ilhas Salomão, Samoa, Tonga, Kiribati, Tuvalu, Nauru, Micronésia, Ilhas Marshall, Palau.
+  - Sem destino, territórios: Guam, Ilhas Marianas do Norte, Samoa Americana (EUA); Ilhas Cook, Niue, Tokelau (Nova Zelândia); Pitcairn (Reino Unido); Wallis e Futuna (França); Ilha Norfolk (Austrália); Ilha de Páscoa/Rapa Nui (Chile, na Polinésia).
+  - A decidir com o Alberto: fila de 1 destino por país e por território, como na África e na Europa.
