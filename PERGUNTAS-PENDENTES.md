@@ -183,7 +183,8 @@ Como usar:
   - Europa e Ásia: Monte Athos (Grécia); Tibete como região (Lhasa, Kailash); Akrotiri e Dhekelia (bases britânicas em Chipre).
   - Status disputado (nota neutra com todas as posições + alerta): Kosovo, Palestina (Cisjordânia e Gaza), Somalilândia, Abecásia, Ossétia do Sul, Transnístria, Norte de Chipre, Caxemira.
 
-## 17/12, 14h25 — PARA O DOSSIÊ DE RETORNO: agendamento da busca (fica para a outra conta)
+## 17/12, 14h25 — CANCELADO às 14h27: agendamento da busca (não entra no dossiê)
+- 14h27: o Alberto desistiu. A atualização a cada 3 horas e a cada registro de conteúdo já basta; não criar conferência diária.
 - O Alberto quer uma conferência diária da busca interna, feita pela outra conta (a conta principal) como tarefa agendada. Esta conta não cria o agendamento.
 - O que a tarefa deve fazer (proposta das 14h30):
   - Ver as últimas rodadas do workflow "Índice da busca" e ler o log se alguma falhar.
