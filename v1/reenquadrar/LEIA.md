@@ -1,0 +1,37 @@
+# Reenquadrar fotos (ferramenta interna)
+
+Pedido do Alberto (16/12/2026, 23h17): uma página escondida onde ele reenquadra qualquer foto do site, ajustando o zoom e a posição dentro do quadro real da foto, e o Claude lê esses valores e aplica.
+
+## Como funciona
+
+1. A página escondida `/reenquadrar` do espelho (was-mirror.webflow.io) carrega `reenquadrar-<versão>.js`. Ela não aparece no menu, tem `noindex` e fica fora do sitemap. No domínio oficial a ferramenta não faz nada (só funciona em `*.webflow.io`).
+2. A página abre qualquer endereço do site num quadro (mesma origem), com o layout real. Larguras: "Este aparelho", Celular (390 px), Tablet (820 px), Computador (1440 px, reduzido para caber na tela).
+3. Modo "Escolher foto": um toque numa foto (`img` ou imagem de fundo em CSS) abre o ajuste. Arrastar move a foto dentro do quadro; pinça, roda do mouse, a barra ou os botões − e + dão zoom (de 100% a 400%). A página mostra o resultado na própria foto; a parte que fica de fora aparece esmaecida em volta do quadro, com as linhas dos terços por cima.
+4. Modo "Navegar": os links funcionam, para chegar a qualquer página.
+5. "Salvar pedido" grava o pedido no formulário "Contato do Site" da própria página `/reenquadrar` (cópia da página "Reportar um erro"). O nome vem como "Reenquadrar /caminho" e a mensagem começa por `[REENQUADRAR v1]`, seguida de um JSON. Cada envio também gera o e-mail de aviso de formulário do Webflow.
+6. O Claude lê os pedidos pela API do Webflow (formulário da página `/reenquadrar`) e aplica.
+
+Se o envio falhar, o pedido fica em "Pedidos" (lista guardada só no aparelho) com o botão "Copiar", para colar na conversa.
+
+`/reenquadrar?teste=1`: não envia nada; mostra na tela o pedido que seria enviado.
+`/reenquadrar?p=/mundo-was/auroras`: abre direto nesse endereço.
+
+## O pedido (JSON)
+
+- `pagina`, `busca`, `idioma`, `tela` (largura escolhida), `largura` (largura real da página no quadro, em px), `onde` (`aqui` = só neste lugar; `site` = em todo o site), `obs`.
+- `elemento`: `tipo` (`img` ou `fundo`), `seletor` (caminho CSS até o elemento), `id`, `classes`, `alt`, `perto` (legenda ou título mais próximo, para identificar).
+- `foto`: `url` (arquivo que estava na tela), `orig` (original, quando a foto é uma cópia leve), `px` (largura e altura reais do arquivo).
+- `quadro`: largura e altura do quadro, em px.
+- `antes`: ajuste e posição que a foto tinha (`object-fit`/`object-position` ou `background-size`/`background-position`).
+- `depois`: `pos` (posição em %, como em `object-position`), `z` (zoom; 1 = a foto só cobre o quadro) e `recorte` (`[x0, y0, x1, y1]`, a parte da foto que aparece, em frações do arquivo de 0 a 1).
+
+## Como aplicar
+
+- Zoom 1: basta a posição. Para `img`: `object-fit: cover; object-position: <pos>`. Para fundo: `background-position: <pos>`.
+- Zoom maior que 1, `img`, só com CSS: `object-fit: cover; object-position: X Y; transform-origin: X Y; transform: scale(z); clip-path: inset(Y·k  (1−X)·k  (1−Y)·k  X·k)`, com X e Y em frações e k = 1 − 1/z (inset em %). Serve em qualquer tamanho de quadro. Se a ampliação passar da resolução do arquivo, é melhor fazer um recorte novo a partir da foto original (lista de recortes avulsos) e trocar a foto.
+
+## Versões
+
+- 1.0.0 (16/12/2026): primeira versão.
+
+Desfazer: deixar a página `/reenquadrar` como rascunho (sai do espelho na próxima publicação) ou tirar o script do rodapé dela. Nenhum arquivo do site depende desta ferramenta.
