@@ -101,3 +101,7 @@
 ## mini-mapa-v104.js (17/12/2026, 02h32)
 - Base v103 + perfil `nikolai-przhevalsky`: quatro rotas aproximadas, cada uma com o nome na legenda (1ª expedição 1870–1873, 2ª 1876–1877, 3ª 1879–1880, 4ª 1883–1885), e 12 pontos (lago Khanka, Kyakhta, Pequim, lago Kukunor, Lop Nor, Kulja, Zaysan, o ponto da volta a 260 km de Lhasa, Lhasa não alcançada, nascentes do rio Amarelo, Khotan, Karakol). Gerador: ferramentas/mini/gerar_perfis.py 103 104 przhevalsky.
 - Em uso desde 17/12 02h42 no rodapé do modelo de exploradores (antes v103; backup: backup-webflow/przhevalsky-v104-2026-12-17/rodape-exploradores-antes.html). Desfazer: voltar para v103.
+
+## mini-mapa-v105.js (17/12/2026, 03h12)
+- Base v104 + perfil `sven-hedin`: só pontos, sem rotas (Estocolmo, Baku, Teerã, Kashgar, deserto de Taklamakan, Loulan, Leh, lago Manasarovar, Lhasa não alcançada, Pequim). Gerador: ferramentas/mini/gerar_perfis.py 104 105 hedin.
+- Em uso desde 17/12 03h21 no rodapé do modelo de exploradores (antes v104; backup: backup-webflow/hedin-v105-2026-12-17/rodape-exploradores-antes.html). Desfazer: voltar para v104.
