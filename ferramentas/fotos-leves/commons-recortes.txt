@@ -92,3 +92,8 @@ Israel Dead Sea shore (4264506785).jpg | 0,0,1,1 | rec-mar-morto
 Mouths of amazon geocover 1990.png | 0,0,1,1 | rec-marajo
 Maya Gabeira (14065821984) (cropped).jpg | 0,0,1,1 | gabeira-retrato
 Nazaré - Praia do Norte (39137169412).jpg | 0,0,1,1 | gabeira-nazare
+# 17/12: Kristin Harila + Tenjen Lama Sherpa (dupla) — retrato de Harila (Iamthanes, CC BY-SA 4.0), K2 (Maria Ly, CC BY 2.0), Kangchenjunga (Tomabarker, CC BY 3.0), Shishapangma (Hiroki Ogawa, CC BY 3.0). Não há foto livre de Tenjen.
+Kristin in 2023.jpg | 0,0,1,1 | harila-retrato-2023
+K2, Mount Godwin Austen, Chogori, Savage Mountain.jpg | 0,0,1,1 | harila-k2
+Kangchenjunga PangPema.JPG | 0,0,1,1 | tenjen-kangchenjunga
+8,013m Shishapangma Tibet China 西藏 希夏邦马峰 - panoramio.jpg | 0,0,1,1 | tenjen-shishapangma
