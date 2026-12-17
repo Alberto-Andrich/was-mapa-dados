@@ -85,3 +85,7 @@
 ## mini-mapa-v100.js (16/12/2026, 20h59)
 - Base v99 + perfil `aleksander-doba`: as 3 travessias do Atlântico de caiaque (2010–2011, 2013–2014 e 2017), traçado aproximado; pontos Police, Dakar, Acaraú, Lisboa, Bermudas, New Smyrna Beach, Nova Jersey, Le Conquet e Kilimanjaro. Gerador: ferramentas/mini/gerar_perfis.py 99 100 doba.
 - Em uso desde 16/12 21h46 no rodapé do modelo de exploradores (antes v99). Desfazer: voltar para v99.
+
+## mini-mapa-v101.js (16/12/2026, 22h16)
+- Base v100 + perfil `salomon-august-andree`: o voo do Örnen (Danskøya → pouso no gelo, 11–14/7/1897) e a marcha no gelo (pouso → Kvitøya, julho–outubro de 1897), com traçado aproximado (as linhas ligam o começo e o fim de cada etapa); pontos Danskøya, pouso no gelo, Kvitøya, cabo Flora (1ª meta) e Sete Ilhas (2ª meta). Gerador: ferramentas/mini/gerar_perfis.py 100 101 andree.
+- Ainda não está em uso: o rodapé do modelo de exploradores segue na v100 até a troca (registrar aqui a hora). Desfazer: voltar para v100.
