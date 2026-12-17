@@ -282,3 +282,15 @@ Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
 - Desfazer: isDraft true no item (4 línguas); rodapé de volta para v107; arquivos pelo git.
 - Conferido às 18h50 no navegador da nuvem, só a página PT: texto, retrato e foto de Nazaré certos. Mapa interativo sem WebGL nesse navegador (o da Tharp também aparece estático ali; igual aos perfis anteriores).
 - Licença da foto de Nazaré relida às 18h55 na página do Commons: CC BY 2.0, Luis Ascenso, 28/02/2017, revisada pelo FlickreviewR 2 em 13/09/2018 (antes vinha só do recordes-dados.json, porque o Commons deu 429).
+
+## 27. Kristin Harila e Tenjen Lama Sherpa (dupla, 17/12)
+- Dois perfis separados, ligados entre si (regra das duplas): Harila item 6b245b9a6c3ce233b91d64c1 (kristin-harila), Tenjen item 6b245b9d6c3ce233b91d665f (tenjen-lama-sherpa). PT publicado às 19h10; EN, ES e FR criados às 19h05–19h12; espelho publicado às 19h15 (publishTaskId 917b02fe-d6cc-4ff2-b0e7-120938ee6baa).
+- Geradores: ferramentas/exploradores/perfis/harila.py, tenjen.py e dupla_harila_tenjen.py (seção da dupla igual nos dois, com foto diferente em cada perfil). Payloads: backup-webflow/exploradores-2026-12-13/{kristin-harila,tenjen-lama-sherpa}-{pt,en,es,fr}.json e *-foto.json.
+- Fotos (licença lida na página do Commons, imagens vistas): "Kristin in 2023.jpg", Iamthanes, 15/07/2023 no Gasherbrum, CC BY-SA 4.0 (harila-retrato-2023); "K2, Mount Godwin Austen, Chogori, Savage Mountain.jpg", Maria Ly, Flickr, CC BY 2.0 (harila-k2); "Kangchenjunga PangPema.JPG", Tomabarker, 28/10/2009, CC BY 3.0 (tenjen-kangchenjunga); "8,013m Shishapangma Tibet China ... panoramio.jpg", Hiroki Ogawa, CC BY 3.0 (tenjen-shishapangma). Não existe foto livre de Tenjen: o perfil dele usa montanhas e diz isso na legenda.
+- Sensível: a morte de Tenjen (avalanche, 07/10/2023) em tom suave; o episódio de Mohammad Hassan no K2 contado de forma neutra (vídeo do drone, declaração de Harila, relatório do Paquistão contra a agência Lela Peak). Frases sem fonte retiradas ("durante horas", "pouco mais de 8 horas" em 2022). Certezas: ano de nascimento e grafia do nome de Tenjen como "Não confirmado"; se os 92 dias são "o" recorde depende do critério (cumes verdadeiros x os 6 meses e 6 dias de Purja), em "Especulação".
+- Mapas: Harila com os 14 picos datados e uma linha tracejada na ordem; Tenjen só com pontos (Makalu, Kangchenjunga, Manaslu, Shishapangma, K2).
+- Botões: Harila → Tenjen, Nirmal Purja, /records#rec-harila-tenjen; Tenjen → Harila, /records#rec-harila-tenjen.
+- Correção no FR de Harila: "et couru" → "et a couru" (conferido no CMS às 19h18).
+- Mini mapa v109 = v108 + os dois (commit d553e8a). Rodapé do modelo de exploradores de v108 para v109 às 19h14, releitura igual (backup: backup-webflow/harila-tenjen-v109-2026-12-17/).
+- Conferido às 19h16 no navegador da nuvem, só a página FR de Tenjen: texto, foto, legendas, links e botões certos.
+- Desfazer: isDraft true nos dois itens (4 línguas); rodapé de volta para v108; arquivos pelo git.
