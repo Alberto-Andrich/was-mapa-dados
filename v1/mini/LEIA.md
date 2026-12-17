@@ -93,3 +93,7 @@
 ## mini-mapa-v102.js (16/12/2026, 22h44)
 - Base v101 + perfil `michael-collins`: só pontos, sem rotas (West Point, Washington, Base Edwards, Houston, Cabo Kennedy, Naples e a amerrissagem da Apollo 11 no Pacífico, 24/7/1969). Gerador: ferramentas/mini/gerar_perfis.py 101 102 collins.
 - Em uso desde 16/12 22h47 no rodapé do modelo de exploradores (antes v101; backup: backup-webflow/collins-v102-2026-12-16/rodape-exploradores-antes.html). Desfazer: voltar para v101.
+
+## mini-mapa-v103.js (16/12/2026, 23h11)
+- Base v102 + perfil `alexei-leonov`: só pontos, sem rotas (Listvyanka, Kaliningrado, Kremenchuk, Chuhuiv, Baikonur, o pouso da Voskhod 2 na região de Perm, 19/3/1965, e a Cidade das Estrelas com Moscou). Gerador: ferramentas/mini/gerar_perfis.py 102 103 leonov.
+- Ainda não está em uso (o rodapé do modelo de exploradores carrega a v102). Enquanto não estiver em uso, não há o que desfazer.
