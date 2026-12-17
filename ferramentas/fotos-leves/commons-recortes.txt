@@ -64,3 +64,5 @@ Mansporträtt. Andrée, Salomon August - Nordiska Museet - NMA.0033031 (cropped)
 Eagle-crashed.jpg | 0,0,1,1 | andree-ornen-gelo-1897
 Michael Collins (S69-31742, restoration) (3x4 cropped).jpg | 0,0,1,1 | collins-retrato-1969
 Apollo 11 Lunar Module Eagle in landing configuration in lunar orbit from the Command and Service Module Columbia.jpg | 0,0,1,1 | collins-eagle-orbita-1969
+Alexei Leonov.jpg | 0,0,1,1 | leonov-retrato-1974
+Soviet Soyuz 19 spacecraft in orbit as seen from Apollo ASTP spacecraft (AST-01-053).jpg | 0,0,1,1 | leonov-soyuz19-1975
