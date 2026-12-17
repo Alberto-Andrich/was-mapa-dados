@@ -182,3 +182,13 @@ Como usar:
   - Pacífico e Américas: Clipperton (França); Juan Fernández (Chile); Midway e outras ilhas remotas dos EUA (quase todas fechadas).
   - Europa e Ásia: Monte Athos (Grécia); Tibete como região (Lhasa, Kailash); Akrotiri e Dhekelia (bases britânicas em Chipre).
   - Status disputado (nota neutra com todas as posições + alerta): Kosovo, Palestina (Cisjordânia e Gaza), Somalilândia, Abecásia, Ossétia do Sul, Transnístria, Norte de Chipre, Caxemira.
+
+## 17/12, 14h25 — PARA O DOSSIÊ DE RETORNO: agendamento da busca (fica para a outra conta)
+- O Alberto quer uma conferência diária da busca interna, feita pela outra conta (a conta principal) como tarefa agendada. Esta conta não cria o agendamento.
+- O que a tarefa deve fazer (proposta das 14h30):
+  - Ver as últimas rodadas do workflow "Índice da busca" e ler o log se alguma falhar.
+  - Conferir se as páginas registradas em ENTRADAS-NO-SITE.md nas últimas 48 h estão no v1/busca/indice.json, com foto.
+  - Se faltar algo, ou se a última rodada boa tiver mais de 6 h, disparar uma rodada (gh workflow run busca-indice.yml).
+  - Relatar o total do índice e quantas páginas estão sem foto por seção.
+- Horário sugerido: 19h43 de Brasília. Não editar o Webflow nem publicar.
+- Já feito hoje nesta conta (LEIA de recordes-paginas-2026-12-17, seção "Busca interna"): o workflow espera 4 min nas rodadas disparadas por registro, a publicação não falha mais por conflito e o gerador aceita mais formatos de foto.
