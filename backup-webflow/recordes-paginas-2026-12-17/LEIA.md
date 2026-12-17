@@ -53,3 +53,12 @@ Levantamento (pela API, v1/recordes/recordes-dados.json 1.1.0): 91 recordes, 67 
 - NOVO no build.py: campo opcional `alert` (título, texto) gera a caixa `ds-alerta` (⚠, borda âmbar, estilo inline, funciona nos dois temas) logo após o lead. Primeiro uso: Baikal (guerra e sanções na Rússia). Usar em Kola e no Mar Morto.
 - Legenda dos meses: "Gelo instável" no lugar de "Mais chuva".
 - Desfazer: isDraft true nas 4 línguas.
+
+## 6. Cânion da Geleira Denman (recorde "denman"), 17/12 14h00
+- Item `6b2413a800ba87469988434c`, slug `denman-glacier`, PT/EN/ES/FR, continente Antártida. Ícone polo. Explorador ligado: Douglas Mawson (`6b0855de3bc97bf13e5cf19c`).
+- Foto do card: Denman Glacier.jpg, de NASA/J. Sonntag, domínio público. Vi a foto: vista aérea da geleira cheia de fendas. Asset `6b2413a800ba874699884330`.
+- Dois números, os dois apresentados: cerca de 3.500 m (BedMachine, Morlighem et al., UC Irvine, 2019/2020) e 3.400 m (reconstrução local de Brancato et al., GRL, 2020).
+- Fontes: Nature Geoscience (BedMachine), ADS (Brancato 2020: recuo de 5,4 km entre 1996 e 2018; 1,5 m de nível do mar), UC Irvine, Wikipedia (110 km x 11–16 km; descoberta em nov. 1912 pela base oeste da expedição de Mawson; nome de Lord Denman; ilha de gelo Pobeda).
+- Sem fonte específica na página (conhecimento geral, conferir na passada de links): cruzeiros ao leste da Antártida saindo de Hobart e da Nova Zelândia, posições aproximadas de Mirny e Casey.
+- NOVO no build.py: `photo_lic` pode ser um dict por língua (para "domínio público").
+- Desfazer: isDraft true nas 4 línguas.
