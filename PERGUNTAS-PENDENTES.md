@@ -193,3 +193,12 @@ Como usar:
   - Relatar o total do índice e quantas páginas estão sem foto por seção.
 - Horário sugerido: 19h43 de Brasília. Não editar o Webflow nem publicar.
 - Já feito hoje nesta conta (LEIA de recordes-paginas-2026-12-17, seção "Busca interna"): o workflow espera 4 min nas rodadas disparadas por registro, a publicação não falha mais por conflito e o gerador aceita mais formatos de foto.
+
+## 17/12, 17h39 — ordem da fila (Alberto)
+- Ordem combinada:
+  1. Terminar as páginas próprias dos recordes (6 destinos, 8 perfis, 3 expedições e a passada de links).
+  2. Alerta WAS (prioridade).
+  3. Duplas.
+  4. As 43 sugestões.
+  5. Itens técnicos.
+- As filas grandes de destinos por país e território entram no dossiê de retorno como fila organizada. As que derem tempo, faço antes.
