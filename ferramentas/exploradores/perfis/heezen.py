@@ -38,7 +38,7 @@ P = dict(
  paises='us', pais_principal='us', nasc='1924', morte='1977',
  sameAs=['https://en.wikipedia.org/wiki/Bruce_Heezen'],
  nacionalidade=L('Estados Unidos', 'United States', 'Estados Unidos', 'États-Unis'),
- publicado_em='2026-12-17T12:30:00',
+ publicado_em='2026-12-17T11:42:00',
  imgs=dict(main='heezen-retrato-1968', sec=FOTO),
  resumo=L('Geólogo e oceanógrafo americano que passou a vida medindo o fundo do mar. Explicou, com Maurice Ewing, como uma avalanche submarina rompeu os cabos do Atlântico em 1929 e, com Marie Tharp, mapeou o fundo dos oceanos e o rifte da Dorsal Mesoatlântica. Morreu a bordo de um submarino, perto da Islândia.',
           'American geologist and oceanographer who spent his life measuring the sea floor. With Maurice Ewing he explained how an undersea avalanche broke the Atlantic cables in 1929 and, with Marie Tharp, he mapped the ocean floor and the rift of the Mid-Atlantic Ridge. He died aboard a submarine near Iceland.',
