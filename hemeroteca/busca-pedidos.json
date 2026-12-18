@@ -144,5 +144,8 @@
  "alto-no-0d7c1df7c4badfec52eb18734397d244-002": "https://api.nb.no/catalog/v1/metadata/0d7c1df7c4badfec52eb18734397d244/altos/URN:NBN:no-nb_digavis_agdertidend_null_null_19280621_10_144_1-1_002_null",
  "lic-de-KN6UZAHH6CUIO4K3NYECREOF6TWZP5HA": "https://api.deutsche-digitale-bibliothek.de/2/items/KN6UZAHH6CUIO4K3NYECREOF6TWZP5HA",
  "lic-de-IWYDXMDJKTL5YUQRYZSZO4DXMBFSTIKA": "https://api.deutsche-digitale-bibliothek.de/2/items/IWYDXMDJKTL5YUQRYZSZO4DXMBFSTIKA",
- "lic-de-5W7UJKXVDSEPXHC5RIVTGCESDKPUNEGH": "https://api.deutsche-digitale-bibliothek.de/2/items/5W7UJKXVDSEPXHC5RIVTGCESDKPUNEGH"
+ "lic-de-5W7UJKXVDSEPXHC5RIVTGCESDKPUNEGH": "https://api.deutsche-digitale-bibliothek.de/2/items/5W7UJKXVDSEPXHC5RIVTGCESDKPUNEGH",
+ "img-test-nl": "https://resolver.kb.nl/resolve?urn=MMKB19:000008058:mpeg21:p00002:image",
+ "img-test-de": "https://iiif.deutsche-digitale-bibliothek.de/image/2/9da393e4-8c41-4c82-8aba-da3a31f0c750/full/700,/0/default.jpg",
+ "img-test-us": "https://tile.loc.gov/image-services/iiif/service:ndnp:fu:batch_fu_bivens_ver01:data:sn86002403:00513681598:1927052301:0481/full/pct:12.5/0/default.jpg"
 }
