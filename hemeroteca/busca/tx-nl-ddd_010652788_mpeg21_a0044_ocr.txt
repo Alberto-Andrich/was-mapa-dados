@@ -1,0 +1,6 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+	<title>WETENSCHAP. Shackleton.</title>
+	<p>Reuter seint uit Londen, dat dë „Daily Chron.&quot; een telegram ontving van Sir Ernest Shackleton, gedateerd Port Stanley 31 Mei, meldend: Ik ben hier aangekomen. De ~Endurance&quot; is op 27 October 1915 in de Weddell Zee met het ijs meegevoerd en over een afstand van 700 mijlen voortgedreven, tot we op 9 April- bij Olifantseiland aan land kwamen. Ik verliet dat op 24 April, twee en twintig man achterlatend in een ijshol, en ging uit om hulp in de richting van South George, met vijf man in een boot van 22 voet. Toen ik heenging van het eiland, waren allen wel, maar redding was dringend noodig.</p>
+</text>

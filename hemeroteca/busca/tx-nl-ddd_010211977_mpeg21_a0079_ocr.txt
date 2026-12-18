@@ -1,0 +1,7 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+	<title>De hulp voor Nobile Nieuwe mededeelingen aan de „Citta di Milano&quot;. Niet alle pakketten in &apos;t bezit van Nobile</title>
+	<p>Uit Koningsbaai wordt gemeld, dat thans na het mooie weer van de laatste dagen weer koude is ingetreden. De „Citta di Milano&quot; heeft Donderdag opnieuw verbinding gehad met Nobile. Nobile zou belangryke mededeelingen hebben gedaan, welke evenwel nog met worden gepubliceerd. TJit de laatste officieele berichten over de reddingspogingen voor Nobile Wijkt, dat de door Maddelena naar beneden geworpen pakketten niet alle in het bezit van Nobile zijn gekomen. Zoo is een pakket met accu&apos;s verloren gegaan doordat de parachute niet openging.</p>
+	<p>Nobile heeft in verdere radio-telegrammen verzocht een vliegtuig te zenden, dat met glijsleden is uitgerust en dat iri staat is op het ijs te landen.</p>
+</text>

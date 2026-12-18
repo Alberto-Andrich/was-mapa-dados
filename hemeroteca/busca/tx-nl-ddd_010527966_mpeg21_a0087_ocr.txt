@@ -1,0 +1,6 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+	<title>Hoe Maddalena Nobile vond.</title>
+	<p>Uit Oslo wordt d.d. 20 Juni gemeld: Vanmorgen om zes uur was Maddalena opgestegen uit Kingsbay om naar Nobile te zoeken. Eerst was Nobile op de hoogte eesteld van het nieuwe systeem, waardoor het hem gemakkelijk zou zijn den vliegeniers tcekens te geven. Blijkbaar heeft dit systeem dus met succes gewerkt. Majoor Maddalena rapporteerde eerst, dat hij vele malen gecirkeld had boven de plaats waar Nobile&apos;s kamp zich moest bevinden. Dit was — ondanks de roode tent — niet te ontdekken. Bijna tegelijkertijd seinde Nobile dut hij langen tijd een vliegtuig boven het kamp had waargenomen. Het vliegtuig was echter vertrokken. Daarop startte Maddalena opnieuw en mocht er in slagen Nobile&apos;s kamp te vinden en de zoo zeer verlangde levensmiddelen, medicijnen en opvouwbare booten en pakketten uit te werpen. Nobile heeft later radiografisch „de goedeontvangst&quot; der pakketten bevestigd.</p>
+</text>

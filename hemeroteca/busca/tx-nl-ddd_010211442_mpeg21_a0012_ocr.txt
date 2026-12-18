@@ -1,0 +1,6 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+	<title>Lindbergh vertelt</title>
+	<p>Zoodra Lindbergh in veiligheid was, werden de officieele personen verwittigd die hem kwamen gelukwensclion. Lindbergh sprak den wensch uit, een bezoek te brengen aan de moeder van N&apos;ungesser. Hi.j vertelde verder op eenvoudige wijze het verloop van zijn vlucht. Hoewel men hem goed weer voorspeld bad, had bij ICO kilometer</p>
+</text>

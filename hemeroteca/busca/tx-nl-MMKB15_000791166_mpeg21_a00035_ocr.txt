@@ -1,0 +1,6 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="articletext.xsd">
+<title>WETENSCHAPPEN.</title>
+<p>De Sliaekletoa iluidpool-expediüe. • * Over Sir Ernest Shackleton, die te Port Steinley op d« Falkland-eilanden is geland, en zijn expeditie, seint Reuter nog aan eenige bladen: De Daily Telegraph zal een lang telegram van Shackleton publiceerqn, waarin diens avonturen worden beschreven. Reeds vroeg op de&apos; reis werd nieuw, land ontdekt met een 200 mijl lange kustlijn, waar groote gletseher» lagen. In plaats echter van zacht weer, had men vroeg in .Februari een temperatuur onder nul en einde Februari 49 graden vorst. Het oude en het nieuwgevormde zeeijs vroren aaneen en het bleek onmogelijk het schip vry te maken. In Juni werden de ijspersingen gevaarlijk, in Juli waren zij geweldig. In de persingszöne vormden zich drukranden van 40 voet hoog. Ijsblokken van 30,000 K.G. lagen om het schip.</p>
+</text>

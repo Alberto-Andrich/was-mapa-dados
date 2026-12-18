@@ -1,0 +1,7 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+	<title>AMERIKA PEARY’s REIS.</title>
+	<p>Naar het schijnt is het eerste bericht omtrent Peary’s Poolreis te Indian Harbour op Labrador, ineen flesch aan gespoeld. Van Indian Harbour is hot bericht naar Cape Ray op New-Foundland getelegrar pheerd. De secretaris van de Arctic Club te New-York ontving een cijfertelegram van Peary uit St. John op New-Foundland luidende: „Pool bereikt, stoomschip Rooeevelt (Peary’s Pooischip) onbeschadigd. Peary.” Uit dit cijfertelegram blijkt duidelijk dat niemand anders dan Peary zelf het kan hebben afgezonden. Peary moet dus Teeds te St. John zijn aangekomen.</p>
+	<p>Dr. Cook heeft bet volgende telegram aan President T.aft verzonden: „Ik heb de eer, den hoogsten ambtenaar der Verreenigde Staten te berichten, dat ik' na de Noordpool bereikt te hebben, beul teruggekeerd.” De Universiteit van Kopenhagen heeft! Cook tot eere-doctor benoemd.</p>
+</text>
