@@ -41,6 +41,14 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_arbeidet_null_null_19120308_20_68_1-1_001_null"
+    ],
+    "c": "Bergen",
+    "cls": [
+     "Aviserse2325",
+     "public",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2"
     ]
    },
    {
@@ -53,6 +61,14 @@
     "pages": [
      "URN:NBN:no-nb_digavis_aftenpostenukensnytt_null_null_19120309_23_29_1-1_001_null",
      "URN:NBN:no-nb_digavis_aftenpostenukensnytt_null_null_19120309_23_29_1-1_002_null"
+    ],
+    "c": "Oslo",
+    "cls": [
+     "Aviserse3518",
+     "public",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2"
     ]
    },
    {
@@ -64,6 +80,15 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_morgenbladet_null_null_19120308_94_139_1-1_001_null"
+    ],
+    "c": "Oslo",
+    "cls": [
+     "Aviserse2106",
+     "public",
+     "avisibibliotek",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2"
     ]
    },
    {
@@ -73,7 +98,9 @@
     "d": "1912-03-09",
     "c": "Dortmund",
     "ac": "de",
-    "pg": 11
+    "pg": 11,
+    "thumb": "f3f6edff-398d-43f0-8c5c-3ebe44e2c1da",
+    "lic": "http://www.deutsche-digitale-bibliothek.de/lizenzen/unbekannt/"
    },
    {
     "j": "Berliner Tageblatt und Handels-Zeitung, Abend-Ausgabe",
@@ -82,7 +109,9 @@
     "d": "1912-03-08",
     "c": "Berlin",
     "ac": "de",
-    "pg": 4
+    "pg": 4,
+    "thumb": "9da393e4-8c41-4c82-8aba-da3a31f0c750",
+    "lic": "http://creativecommons.org/publicdomain/mark/1.0/"
    },
    {
     "j": "Düsseldorfer Zeitung : politisches Unterhaltungs- und Anzeigeblatt",
@@ -91,7 +120,9 @@
     "d": "1912-03-09",
     "c": "Düsseldorf",
     "ac": "de",
-    "pg": 1
+    "pg": 1,
+    "thumb": "7e59b182-1238-4e9a-818c-3c805a407d6c",
+    "lic": "http://rightsstatements.org/vocab/CNE/1.0/"
    }
   ]
  },
@@ -137,10 +168,19 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_trondhjemsadresseavis_null_null_19130211_147_41_1-1_003_null"
+    ],
+    "c": "Trondheim",
+    "cls": [
+     "Aviserse2512",
+     "public",
+     "avisibibliotek",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2"
     ]
    },
    {
-    "j": "Stavanger aftenblad Stavanger Aftenblad",
+    "j": "Stavanger Aftenblad",
     "d": "19130211",
     "id": "449442f25dba88453322ddfda90a207f",
     "urn": "URN:NBN:no-nb_digavis_stavangeraftenblad_null_null_19130211_21_35_1",
@@ -148,6 +188,15 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_stavangeraftenblad_null_null_19130211_21_35_1-1_001_null"
+    ],
+    "c": "Stavanger",
+    "cls": [
+     "public",
+     "avisibibliotek",
+     "CCBYNCND",
+     "legaldeposit",
+     "Aviserse2409",
+     "jp2"
     ]
    },
    {
@@ -160,6 +209,15 @@
     "pages": [
      "URN:NBN:no-nb_digavis_aftenposten_null_null_19130211_54_76_2-1_001_null",
      "URN:NBN:no-nb_digavis_aftenposten_null_null_19130211_54_76_2-1_002_null"
+    ],
+    "c": "Oslo",
+    "cls": [
+     "public",
+     "avisibibliotek",
+     "Aviserse1",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2"
     ]
    },
    {
@@ -189,7 +247,9 @@
     "d": "1913-02-12",
     "c": "Stuttgart",
     "ac": "de",
-    "pg": 3
+    "pg": 3,
+    "thumb": "349f8aad-ca10-46a9-8e9f-ec7ac7958758",
+    "lic": "http://rightsstatements.org/vocab/InC/1.0/"
    },
    {
     "j": "Walder Zeitung : allgemeiner Anzeiger für die Stadtgemeinden Wald, Gräfrath un Umgegend : Publikationsorgan der Stadt Wald",
@@ -198,7 +258,9 @@
     "d": "1913-02-12",
     "c": "Kreis Solingen",
     "ac": "de",
-    "pg": 1
+    "pg": 1,
+    "thumb": "71200674-04a9-40d0-956f-08ff286a04f0",
+    "lic": "http://www.deutsche-digitale-bibliothek.de/lizenzen/unbekannt/"
    },
    {
     "j": "Berliner Abendpost",
@@ -207,7 +269,9 @@
     "d": "1913-02-12",
     "c": "Berlin",
     "ac": "de",
-    "pg": 2
+    "pg": 2,
+    "thumb": "4f387f11-a7cb-49e2-bd33-8dc649d1b35a",
+    "lic": "http://creativecommons.org/publicdomain/mark/1.0/"
    }
   ]
  },
@@ -253,10 +317,19 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_aftenposten_null_null_19160602_57_279_1-1_004_null"
+    ],
+    "c": "Oslo",
+    "cls": [
+     "public",
+     "avisibibliotek",
+     "Aviserse1",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2"
     ]
    },
    {
-    "j": "1ste Mai (Stavanger",
+    "j": "1ste Mai",
     "d": "19160602",
     "id": "0b956d30458264c86e6f145400cbc782",
     "urn": "URN:NBN:no-nb_digavis_foerstemai_null_null_19160602_17_126_1",
@@ -264,6 +337,14 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_foerstemai_null_null_19160602_17_126_1-1_001_null"
+    ],
+    "c": "Stavanger",
+    "cls": [
+     "public",
+     "Aviserse2824",
+     "CCBYNC",
+     "legaldeposit",
+     "jp2"
     ]
    },
    {
@@ -273,7 +354,9 @@
     "d": "1916-06-02",
     "c": "Karlsruhe",
     "ac": "de",
-    "pg": 3
+    "pg": 3,
+    "thumb": "2bc33f2c-56b7-459f-b745-54356cb2b480",
+    "lic": "http://creativecommons.org/licenses/by-sa/4.0/"
    },
    {
     "j": "Hannoverscher Kurier : Hannoversches Tageblatt ; Morgenzeitung für Niedersachsen",
@@ -282,7 +365,9 @@
     "d": "1916-06-02",
     "c": "Hannover",
     "ac": "de",
-    "pg": 2
+    "pg": 2,
+    "thumb": "f37e5280-5eff-4d97-b101-3934d283dfa9",
+    "lic": "http://rightsstatements.org/vocab/InC/1.0/"
    }
   ]
  },
@@ -328,6 +413,14 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_arbeidet_null_null_19090907_17_213_1-1_001_null"
+    ],
+    "c": "Bergen",
+    "cls": [
+     "Aviserse2325",
+     "public",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2"
     ]
    },
    {
@@ -339,6 +432,15 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_glommen_null_null_19090908_21_138_1-1_001_null"
+    ],
+    "c": "Sarpsborg",
+    "cls": [
+     "public",
+     "avisibibliotek",
+     "CCBYNCND",
+     "legaldeposit",
+     "Aviserse2063",
+     "jp2"
     ]
    },
    {
@@ -350,6 +452,15 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_morgenbladet_null_null_19090907_91_496_1-1_001_null"
+    ],
+    "c": "Oslo",
+    "cls": [
+     "Aviserse2106",
+     "public",
+     "avisibibliotek",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2"
     ]
    },
    {
@@ -399,7 +510,9 @@
     "d": "1909-09-08",
     "c": "Berlin",
     "ac": "de",
-    "pg": 5
+    "pg": 5,
+    "thumb": "9541fa60-526f-419f-9b7d-7411713eeca4",
+    "lic": "http://creativecommons.org/publicdomain/mark/1.0/"
    },
    {
     "j": "Hamburger Fremdenblatt",
@@ -408,7 +521,9 @@
     "d": "1909-09-08",
     "c": "Hamburg",
     "ac": "de",
-    "pg": 5
+    "pg": 5,
+    "thumb": "c7df3700-881e-4767-8fbf-c7ff2922ca93",
+    "lic": "http://rightsstatements.org/vocab/CNE/1.0/"
    },
    {
     "j": "Berliner Neueste Nachrichten",
@@ -417,7 +532,9 @@
     "d": "1909-09-07",
     "c": "Berlin",
     "ac": "de",
-    "pg": 2
+    "pg": 2,
+    "thumb": "d99265f7-4386-4984-b2f4-b26460d91aa9",
+    "lic": "http://creativecommons.org/publicdomain/mark/1.0/"
    }
   ]
  },
@@ -445,7 +562,7 @@
     "pg": 2
    },
    {
-    "j": "Landsbladet (Oslo",
+    "j": "Landsbladet",
     "d": "19090726",
     "id": "ba83ea1e86b8b440d2eaf31123998c7c",
     "urn": "URN:NBN:no-nb_digavis_landsbladetoslo_null_null_19090726_17_169_1",
@@ -453,10 +570,18 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_landsbladetoslo_null_null_19090726_17_169_1-1_001_null"
+    ],
+    "c": "Oslo",
+    "cls": [
+     "public",
+     "Aviserse2822",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2"
     ]
    },
    {
-    "j": "Dagbladet (Oslo",
+    "j": "Dagbladet",
     "d": "19090726",
     "id": "6bae1863a862377a35d8e54b892eb1e7",
     "urn": "URN:NBN:no-nb_digavis_dagbladet_null_null_19090726_41_199_1",
@@ -464,6 +589,15 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_dagbladet_null_null_19090726_41_199_1-1_001_null"
+    ],
+    "c": "Oslo",
+    "cls": [
+     "public",
+     "avisibibliotek",
+     "CCBYNCND",
+     "legaldeposit",
+     "Aviserse1882",
+     "jp2"
     ]
    },
    {
@@ -493,7 +627,9 @@
     "d": "1909-07-26",
     "c": "Berlin",
     "ac": "de",
-    "pg": 1
+    "pg": 1,
+    "thumb": "99513a20-6655-4820-96c0-7c4c26fb436f",
+    "lic": "http://creativecommons.org/publicdomain/mark/1.0/"
    },
    {
     "j": "Königsberger Hartungsche Zeitung",
@@ -502,7 +638,9 @@
     "d": "1909-07-26",
     "c": "Königsberg",
     "ac": "de",
-    "pg": 5
+    "pg": 5,
+    "thumb": "234fe30c-a7dd-4793-8d43-fe570e2babd7",
+    "lic": "http://creativecommons.org/publicdomain/mark/1.0/"
    }
   ]
  },
@@ -538,10 +676,18 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_agderposten_null_null_19061114_33_265_1-1_003_null"
+    ],
+    "c": "Arendal",
+    "cls": [
+     "public",
+     "Aviserse2296",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2"
     ]
    },
    {
-    "j": "Bergens Aftenblad (II) Bergen",
+    "j": "Bergens Aftenblad",
     "d": "19061113",
     "id": "87a9e315b0380b833bb6bdde993e64bb",
     "urn": "URN:NBN:no-nb_digavis_bergensaftenbladbergenattenattini_null_null_19061113_142_333_1",
@@ -549,6 +695,14 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_bergensaftenbladbergenattenattini_null_null_19061113_142_333_1-1_001_null"
+    ],
+    "c": "Bergen",
+    "cls": [
+     "public",
+     "Aviserse1900",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2"
     ]
    },
    {
@@ -588,7 +742,9 @@
     "d": "1906-11-14",
     "c": "Berlin",
     "ac": "de",
-    "pg": 10
+    "pg": 10,
+    "thumb": "3e63c294-52f7-4527-a0fb-b866139db299",
+    "lic": "http://creativecommons.org/publicdomain/mark/1.0/"
    }
   ]
  },
@@ -626,7 +782,7 @@
     "pg": 1
    },
    {
-    "j": "Stavangeren (Stavanger",
+    "j": "Stavangeren",
     "d": "19270523",
     "id": "48c0d083df2f52647e2c0f9155f7defa",
     "urn": "URN:NBN:no-nb_digavis_stavangerennittenseksten_null_null_19270523_11_117_1",
@@ -634,6 +790,14 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_stavangerennittenseksten_null_null_19270523_11_117_1-1_006_null"
+    ],
+    "c": "Stavanger",
+    "cls": [
+     "public",
+     "Aviserse2679",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2"
     ]
    },
    {
@@ -645,6 +809,15 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_trondhjemsadresseavis_null_null_19270523_161_118_1-1_001_null"
+    ],
+    "c": "Trondheim",
+    "cls": [
+     "Aviserse2512",
+     "public",
+     "avisibibliotek",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2"
     ]
    },
    {
@@ -656,6 +829,14 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_gulatidend_null_null_19270523_23_113_1-1_001_null"
+    ],
+    "c": "Bergen",
+    "cls": [
+     "public",
+     "CCBYNCND",
+     "legaldeposit",
+     "Aviserse2282",
+     "jp2"
     ]
    },
    {
@@ -705,7 +886,9 @@
     "d": "1927-05-23",
     "c": "Berlin",
     "ac": "de",
-    "pg": 5
+    "pg": 5,
+    "thumb": "37525574-35ad-4ddd-bf0d-fca35ee6899b",
+    "lic": "http://creativecommons.org/licenses/by-nc-sa/3.0/de/"
    },
    {
     "j": "Dresdner Nachrichten",
@@ -714,7 +897,9 @@
     "d": "1927-05-22",
     "c": "Dresden",
     "ac": "de",
-    "pg": 1
+    "pg": 1,
+    "thumb": "20ed19c1-1138-448c-b719-4d12d6fb74f3",
+    "lic": "http://rightsstatements.org/vocab/InC/1.0/"
    },
    {
     "j": "Ratinger Zeitung",
@@ -723,7 +908,9 @@
     "d": "1927-05-23",
     "c": "Ratingen",
     "ac": "de",
-    "pg": 1
+    "pg": 1,
+    "thumb": "04dbfd6c-b8d5-4475-aab1-53e4790d846e",
+    "lic": "http://www.deutsche-digitale-bibliothek.de/lizenzen/unbekannt/"
    }
   ]
  },
@@ -769,6 +956,14 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_nordkapp_null_null_19280621_45_48_1-1_001_null"
+    ],
+    "c": "Hammerfest",
+    "cls": [
+     "public",
+     "Aviserse3089",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2"
     ]
    },
    {
@@ -780,6 +975,14 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19280621_46_144_1-1_001_null"
+    ],
+    "c": "Ålesund",
+    "cls": [
+     "Aviserse2689",
+     "public",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2"
     ]
    },
    {
@@ -791,10 +994,18 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_more_null_null_19280621_26_71_1-1_002_null"
+    ],
+    "c": "",
+    "cls": [
+     "public",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2",
+     "Aviserse2970"
     ]
    },
    {
-    "j": "Agder tidend Agder Tidend",
+    "j": "Agder Tidend",
     "d": "19280621",
     "id": "0d7c1df7c4badfec52eb18734397d244",
     "urn": "URN:NBN:no-nb_digavis_agdertidend_null_null_19280621_10_144_1",
@@ -802,6 +1013,14 @@
     "ac": "no",
     "pages": [
      "URN:NBN:no-nb_digavis_agdertidend_null_null_19280621_10_144_1-1_002_null"
+    ],
+    "c": "Kristiansand",
+    "cls": [
+     "public",
+     "CCBYNCND",
+     "legaldeposit",
+     "jp2",
+     "Aviserse2297"
     ]
    },
    {
@@ -841,7 +1060,9 @@
     "d": "1928-06-23",
     "c": "Warendorf",
     "ac": "de",
-    "pg": 1
+    "pg": 1,
+    "thumb": "b7193ee5-0d92-463d-8580-46b94143785b",
+    "lic": "http://www.deutsche-digitale-bibliothek.de/lizenzen/unbekannt/"
    },
    {
     "j": "Grafinger Zeitung : Heimatblatt für den Bezirk Ebersberg ; mit den amtl. Bekanntmachungen aller Behörden, Nr. 142",
@@ -850,7 +1071,9 @@
     "d": "1928-06-22",
     "c": "Grafing b. München",
     "ac": "de",
-    "pg": 1
+    "pg": 1,
+    "thumb": "c4b6bf34-1b86-4d7b-a63a-291e997c8855",
+    "lic": "http://rightsstatements.org/vocab/InC/1.0/"
    },
    {
     "j": "Echo der Gegenwart. 1848-1935",
@@ -859,7 +1082,9 @@
     "d": "1928-06-21",
     "c": "Aachen",
     "ac": "de",
-    "pg": 5
+    "pg": 5,
+    "thumb": "c89c50a7-d14a-425d-9db9-4100c7cddfc3",
+    "lic": "http://www.deutsche-digitale-bibliothek.de/lizenzen/unbekannt/"
    }
   ]
  }

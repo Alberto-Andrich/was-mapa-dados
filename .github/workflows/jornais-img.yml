@@ -1,6 +1,7 @@
 # 18/12 09h20 (Brasília): baixa as imagens da LOC listadas em hemeroteca/imagens-loc.json para v1/acervo/jornais-img/,
 # para a página Jornais e revistas não depender do tile.loc.gov (que falha e deixava o "?" azul no lugar das imagens).
-# Uma por vez, com pausa e novas tentativas. Como desfazer: apagar este arquivo e a pasta v1/acervo/jornais-img.
+# Uma por vez, com pausa e novas tentativas. 18/12 18h40: também KB (Delpher) e DDB; imagens largas são reduzidas a 700 px.
+# Como desfazer: apagar este arquivo e a pasta v1/acervo/jornais-img.
 name: Imagens dos jornais (LOC)
 on:
   push:
@@ -16,9 +17,11 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet pillow
       - run: |
           python3 - <<'PY'
-          import json, os, time, urllib.request
+          import json, os, time, io, urllib.request
+          from PIL import Image
           d = json.load(open('hemeroteca/imagens-loc.json'))
           os.makedirs('v1/acervo/jornais-img', exist_ok=True)
           for k, u in d.items():
@@ -26,10 +29,12 @@ jobs:
               if os.path.exists(f) and os.path.getsize(f) > 5000: continue
               for t in range(4):
                   try:
-                      r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (WAS hemeroteca; github actions)'}), timeout=60)
+                      r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (WAS hemeroteca; github actions)'}), timeout=120)
                       b = r.read()
-                      if b[:3] == b'\xff\xd8\xff' and len(b) > 5000:
-                          open(f, 'wb').write(b); print('ok', k, len(b)); break
+                      if len(b) > 5000 and (b[:3] == b'\xff\xd8\xff' or b[:4] in (b'\x89PNG', b'II*\x00', b'MM\x00*')):
+                          im = Image.open(io.BytesIO(b)).convert('RGB')
+                          if im.width > 900: im = im.resize((700, round(im.height * 700 / im.width)), Image.LANCZOS)
+                          im.save(f, 'JPEG', quality=80); print('ok', k, os.path.getsize(f)); break
                       print('nao-jpg', k, len(b))
                   except Exception as e: print('erro', k, t, e)
                   time.sleep(15 * (t + 1))
