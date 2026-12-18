@@ -21,3 +21,12 @@
 - Critério: os "primeiros" da tripulação e a pequena diferença entre a previsão (406.788 km) e o número final (406.771 km) estão na página.
 - Recordes: card artemis-ii ligado à página. Desfazer: `recordes-dados-antes-artemis.json` desta pasta.
 - Desfazer: isDraft true no item (4 línguas).
+
+## 3. Sodebo Ultim 3 (slug sodebo, item 6b250fc482944afa8e8a26fe) — 07h54
+- 4 línguas; foto principal no CDN (fileId 6b250fc482944afa8e8a26cb, o trimarã no porto em 2019); segunda foto em Lorient (2021); mapa-múndi com trajeto aproximado em 2 trechos (antimeridiano), interativo por data-mm com pl=1.
+- Fatos: site oficial do Troféu Jules Verne (40 d 10 h 45 min 50 s; 28.315 milhas; 29,17 nós; passagens), Yachting World, Sailing Scuttlebutt, Yacht.de, Boat International, Le Figaro Nautisme. Gabart 2017: Le Figaro Nautisme, Europe 1.
+- Correção ao dossiê: média de 29,17 nós (não 27,17).
+- Critério: volta mais rápida com tripulação (Sodebo) x em solitário (Gabart, 42 d 16 h 40 min). Não confirmado: homologação do WSSRC.
+- gerar_exped.py: mm_cfg aceita spec['cores'] (uma cor para várias rotas).
+- Recordes: card sodebo ligado à página. Desfazer: `recordes-dados-antes-sodebo.json`.
+- Desfazer: isDraft true no item (4 línguas).
