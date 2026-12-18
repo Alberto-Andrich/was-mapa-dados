@@ -13,4 +13,5 @@ Quem publica, até segunda ordem, é a outra conta.
 - Status: **candidatos**. O termo foi achado, mas a matéria ainda não foi lida nem conferida.
 - Direitos (BnF): o reuso não comercial é livre com crédito "Source gallica.bnf.fr / BnF"; o uso comercial é pago (licença BnF). "preserve_allowed" ainda não foi confirmado.
 - Library of Congress: a verificação da Cloudflare bloqueia o navegador automatizado. Fica para o fim, com as páginas abertas pelo Chrome do usuário.
+- Decisão em 17/12/2026, 22:28: a BnF fica em espera, porque é burocrática. Hoje o site da WAS não tem anúncios nem vendas, mas pretende abrir vendas e provavelmente anúncios. Para a BnF, o uso comercial é pago; ser associação sem fins lucrativos não é critério automático. Se a Gallica for usada, será só com ficha própria e link, sem imagem, até a BnF autorizar por escrito (reproduction@bnf.fr). A prioridade passa a ser acervos dos EUA (LOC / Chronicling America).
 - Para desfazer: apagar esta pasta. Nada no site depende dela.
