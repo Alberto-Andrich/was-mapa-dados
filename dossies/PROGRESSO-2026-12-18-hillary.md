@@ -8,3 +8,4 @@
 - 13h24: Hillary PT completo, isDraft false. (sha256 no corpo: recusado de novo.) Próximo: Hillary EN, ES, FR; depois Tenzing PT/EN/ES/FR.
 - 13h25: Hillary EN criado. Faltam Hillary ES, FR; Tenzing PT/EN/ES/FR.
 - 13h26: Hillary ES criado. Falta Hillary FR; depois Tenzing PT/EN/ES/FR.
+- 13h27: Hillary FR criado. HILLARY COMPLETO NO CMS (PT/EN/ES/FR, isDraft false). Próximo: Tenzing PT (update), EN, ES, FR.
