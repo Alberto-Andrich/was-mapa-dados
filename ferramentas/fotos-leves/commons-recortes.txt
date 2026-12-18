@@ -135,3 +135,6 @@ Sherpa Tensing's visit to Snowdonia (1494245).jpg | 0,0,1,1 | tenzing-snowdonia
 Meriwether Lewis-Charles Willson Peale.jpg | 0,0,1,1 | lewis-peale
 William Clark-Charles Willson Peale.jpg | 0,0,1,1 | clark-peale
 Lewis and clark-expedition.jpg | 0,0,1,1 | lewis-clark-russell
+Walter harper.jpg | 0,0,1,1 | harper-retrato
+Picture of Rev. Hudson Stuck.jpg | 0,0,1,1 | stuck-retrato
+Ascent of McKinley 01.jpg | 0,0,1,1 | harper-stuck-muldrow
