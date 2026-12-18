@@ -52,3 +52,11 @@ Pedido do Alberto: 12h34 (prioridade), 13h44 (epidemias), 17h45 (faixa na Home +
 - Conferido 23h22 no celular (500 px) em PT e EN: abertura e nota do Alerta, sem repetição.
 - Obs.: o cabeçalho dos arquivos 1.0.8 e 1.0.9 diz "18/12 00h20/00h40" por engano de fuso; a hora certa é 17/12 23h05/23h15 (Brasília). Os arquivos publicados não foram editados.
 - Desfazer: rodapé da página /alerta-was de volta para alerta-was-1.0.7.js.
+
+## 8. Textos fixos da página trocados pela API (06h47, 18/12)
+- O H1 e os 2 parágrafos fixos herdados dos Recordes foram trocados pelos do Alerta, sem Designer:
+  - PT pela data_element_tool (set_text): H1 029b97b6-…9b14f9, lead f69bc8ee-…5c7b, nota f69bc8ee-…5c8a;
+  - EN/ES/FR pela data_localization_tool (update_static_content).
+- IDs de idioma das PÁGINAS (servem também para títulos e SEO): EN 6b084c5316d65d07bf2c66d0, ES 6b084c5316d65d07bf2c66d1, FR 6b0db0cbbd280a2da6c9d11a; primário 6b084c5316d65d07bf2c66d2.
+- A 1.0.9 continua no rodapé, mas agora não precisa trocar nada. Pendência 4 do dossiê de retorno resolvida.
+- Desfazer: voltar os textos dos Recordes (estão no LEIA dos Recordes) pelas mesmas ferramentas.
