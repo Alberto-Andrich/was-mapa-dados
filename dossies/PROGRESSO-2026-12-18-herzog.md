@@ -15,3 +15,4 @@
 - 12h27: Lachenal ES criado. Falta FR.
 - 12h28: Lachenal FR criado. LACHENAL COMPLETO NO CMS. Próximo: mini mapa v115.
 - 12h29: mini mapa v115 = v114 + maurice-herzog + louis-lachenal (node --check OK).
+- 12h42: rodapé relido (igual ao backup v114), gravado com v115, relido (igual). Backups em backup-webflow/herzog-lachenal-v115-2026-12-18/. Espelho publicado (publishTaskId 9a378e35-958f-4140-99b8-bb4479e75695). Próximo: conferir Herzog PT e Lachenal PT (claro e escuro), LEIA ## 31, ENTRADAS.
