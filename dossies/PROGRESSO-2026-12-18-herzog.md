@@ -8,3 +8,5 @@
 - 12h20: rascunhos PT criados: Herzog 6b254f27a6545eb19c4d44f6 (foto fileId 6b254f27a6545eb19c4d44ec), Lachenal 6b254f27a6545eb19c4d44f8 (foto fileId 6b254f27a6545eb19c4d44f2). foto.json salvos, build refeito.
 - 12h21: Herzog PT completo, isDraft false.
 - 12h22: Herzog EN criado, isDraft false.
+- 12h23: Herzog ES criado.
+- 12h24: Herzog FR criado. HERZOG COMPLETO NO CMS (PT/EN/ES/FR, isDraft false). Próximo: Lachenal PT (update), EN, ES, FR.
