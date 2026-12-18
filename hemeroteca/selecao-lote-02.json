@@ -1,0 +1,688 @@
+{
+ "polo-sul": {
+  "rx": "Amundsen",
+  "it": [
+   {
+    "j": "RK dagblad het huisgezin",
+    "d": "1912-03-09",
+    "tit": "Wetenschappelijke Berichten. De Zuidpool bereikt?",
+    "urn": "MMKB19:000008058:mpeg21:a00011:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Het vaderland",
+    "d": "1912-03-09",
+    "tit": "DE AMUNDSEN-EXPEDITIE.",
+    "urn": "MMKB23:001509175:mpeg21:a00008:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Algemeen Handelsblad",
+    "d": "1912-03-09",
+    "tit": "A mundsen gekuldigd.",
+    "urn": "ddd:010649841:mpeg21:a0007:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Arbeidet",
+    "d": "19120308",
+    "id": "25808a338d296eddd52aec845aa8e910",
+    "urn": "URN:NBN:no-nb_digavis_arbeidet_null_null_19120308_20_68_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/25808a338d296eddd52aec845aa8e910/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Aftenposten",
+    "d": "19120309",
+    "id": "2ca3291c3eec9dd8e34732240e124b7e",
+    "urn": "URN:NBN:no-nb_digavis_aftenpostenukensnytt_null_null_19120309_23_29_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/2ca3291c3eec9dd8e34732240e124b7e/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Morgenbladet",
+    "d": "19120308",
+    "id": "43c61b825183d61413a57fcafff3e24c",
+    "urn": "URN:NBN:no-nb_digavis_morgenbladet_null_null_19120308_94_139_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/43c61b825183d61413a57fcafff3e24c/manifest",
+    "ac": "no"
+   }
+  ]
+ },
+ "scott": {
+  "rx": "Scott",
+  "it": [
+   {
+    "j": "Algemeen Handelsblad",
+    "d": "1913-02-11",
+    "tit": "Het einde van de Zuidpool-expeditie.",
+    "urn": "ddd:010650938:mpeg21:a0019:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Het Centrum",
+    "d": "1913-02-12",
+    "tit": "Ven de poolexpeditie",
+    "urn": "ddd:010004158:mpeg21:a0084:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "RK dagblad het huisgezin",
+    "d": "1913-02-12",
+    "tit": "Wetenschappelijke Berichten",
+    "urn": "MMKB19:000007035:mpeg21:a00008:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Trondhjems Adresseavis",
+    "d": "19130211",
+    "id": "5894a43296817fd4c94e23f99bf5663c",
+    "urn": "URN:NBN:no-nb_digavis_trondhjemsadresseavis_null_null_19130211_147_41_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/5894a43296817fd4c94e23f99bf5663c/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Stavanger aftenblad Stavanger Aftenblad",
+    "d": "19130211",
+    "id": "449442f25dba88453322ddfda90a207f",
+    "urn": "URN:NBN:no-nb_digavis_stavangeraftenblad_null_null_19130211_21_35_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/449442f25dba88453322ddfda90a207f/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Aftenposten",
+    "d": "19130211",
+    "id": "23c8ea25ed49cb911c684e4e2865bf22",
+    "urn": "URN:NBN:no-nb_digavis_aftenposten_null_null_19130211_54_76_2",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/23c8ea25ed49cb911c684e4e2865bf22/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Le messager (Lewiston",
+    "tt": "Image 2 of Le messager (Lewiston, Me.), February 12, 1913",
+    "d": "1913-02-12",
+    "lccn": "sn83045313",
+    "pg": 2,
+    "seg": "service:ndnp:me:batch_me_Bissonnette_ver02:data:sn83045313:00513683546:1913021201:1406",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_Bissonnette_ver02:data:sn83045313:00513683546:1913021201:1406/full/pct:12.5/0/default.jpg#h=310&w=227",
+    "ac": "us"
+   },
+   {
+    "j": "New Hampshire farmer and weekly union (Manchester",
+    "tt": "Image 1 of New Hampshire farmer and weekly union (Manchester, N.H.), February 12, 1913",
+    "d": "1913-02-12",
+    "lccn": "sn90062374",
+    "pg": 1,
+    "seg": "service:ndnp:nhd:batch_nhd_doublehead_ver02:data:sn90062374:00517015520:1913021201:0073",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:nhd:batch_nhd_doublehead_ver02:data:sn90062374:00517015520:1913021201:0073/full/pct:3.125/0/default.jpg#h=305&w=227",
+    "ac": "us"
+   },
+   {
+    "j": "Schwäbischer Merkur : mit Schwäbischer Kronik und Handelszeitung : Süddeutsche Zeitung",
+    "id": "U5JUCH2436RKTOTCGCNMPGIQ5DYPF6X7-FILE_0003_DDB_FULLTEXT",
+    "prov": "Württembergische Landesbibliothek",
+    "d": "1913-02-12",
+    "c": "Stuttgart",
+    "ac": "de"
+   },
+   {
+    "j": "Walder Zeitung : allgemeiner Anzeiger für die Stadtgemeinden Wald, Gräfrath un Umgegend : Publikationsorgan der Stadt Wald",
+    "id": "XRBK5K4NDD4AN3GP3QPLINYJAXOYSPHN-ALTO9693658_DDB_FULLTEXT",
+    "prov": "Universitäts- und Landesbibliothek der Rheinischen Friedrich-Wilhelms-Universität Bonn",
+    "d": "1913-02-12",
+    "c": "Kreis Solingen",
+    "ac": "de"
+   },
+   {
+    "j": "Berliner Abendpost",
+    "id": "3KXXG4Q7SOYBYLBVQTRAB7376P6XTOIN-fulltext_2_DDB_FULLTEXT",
+    "prov": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
+    "d": "1913-02-12",
+    "c": "Berlin",
+    "ac": "de"
+   }
+  ]
+ },
+ "endurance-vivo": {
+  "rx": "Shackleton",
+  "it": [
+   {
+    "j": "Algemeen Handelsblad",
+    "d": "1916-06-02",
+    "tit": "WETENSCHAP. Shackleton.",
+    "urn": "ddd:010652788:mpeg21:a0044:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "De Nederlander",
+    "d": "1916-06-02",
+    "tit": "WETENSCHAPPEN.",
+    "urn": "MMKB15:000791166:mpeg21:a00035:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Het vaderland",
+    "d": "1916-06-02",
+    "tit": "Nieuws van Shackleton.",
+    "urn": "MMKB23:001505087:mpeg21:a00070:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Aftenposten",
+    "d": "19160602",
+    "id": "422a4c8c60e70dcfdca910ec3a44e4c6",
+    "urn": "URN:NBN:no-nb_digavis_aftenposten_null_null_19160602_57_279_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/422a4c8c60e70dcfdca910ec3a44e4c6/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "1ste Mai (Stavanger",
+    "d": "19160602",
+    "id": "0b956d30458264c86e6f145400cbc782",
+    "urn": "URN:NBN:no-nb_digavis_foerstemai_null_null_19160602_17_126_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/0b956d30458264c86e6f145400cbc782/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Karlsruher Tagblatt, Erstes Blatt",
+    "id": "T4BTJKEAO2XWCJELUR2CLQ2LR3TSS4EO-ALTO2511900_DDB_FULLTEXT",
+    "prov": "Badische Landesbibliothek",
+    "d": "1916-06-02",
+    "c": "Karlsruhe",
+    "ac": "de"
+   },
+   {
+    "j": "Hannoverscher Kurier : Hannoversches Tageblatt ; Morgenzeitung für Niedersachsen",
+    "id": "MTO3NFZZIAWQQGYNVEWMKOPWMNNOOPE4-FILE_0002_DDB_FULLTEXT",
+    "prov": "Gottfried Wilhelm Leibniz Bibliothek - Niedersächsische Landesbibliothek",
+    "d": "1916-06-02",
+    "c": "Hannover",
+    "ac": "de"
+   }
+  ]
+ },
+ "polo-norte": {
+  "rx": "Peary|Cook",
+  "it": [
+   {
+    "j": "Het vaderland",
+    "d": "1909-09-07",
+    "tit": "AMERIKA PEARY’s REIS.",
+    "urn": "MMKB23:001486016:mpeg21:a00060:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Land en volk",
+    "d": "1909-09-07",
+    "tit": "WETENSCHAP",
+    "urn": "MMKB12:000178206:mpeg21:a00020:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "De courant",
+    "d": "1909-09-08",
+    "tit": "BUITENLAND.",
+    "urn": "MMKB19:003501060:mpeg21:a00003:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Arbeidet",
+    "d": "19090907",
+    "id": "18b7eb9021172077bace8cb66231cc8c",
+    "urn": "URN:NBN:no-nb_digavis_arbeidet_null_null_19090907_17_213_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/18b7eb9021172077bace8cb66231cc8c/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Glommen",
+    "d": "19090908",
+    "id": "ddfc9d29c4450bb6b29c3f09b9ddc2af",
+    "urn": "URN:NBN:no-nb_digavis_glommen_null_null_19090908_21_138_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/ddfc9d29c4450bb6b29c3f09b9ddc2af/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Morgenbladet",
+    "d": "19090907",
+    "id": "e9ec6fd3c0a0273719310c978c50c939",
+    "urn": "URN:NBN:no-nb_digavis_morgenbladet_null_null_19090907_91_496_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/e9ec6fd3c0a0273719310c978c50c939/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Daily Kennebec journal (Augusta",
+    "tt": "Image 1 of Daily Kennebec journal (Augusta, Me.), September 7, 1909",
+    "d": "1909-09-07",
+    "lccn": "sn82014248",
+    "pg": 1,
+    "seg": "service:ndnp:me:batch_me_capens_ver01:data:sn82014248:00513682591:1909090701:0046",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_capens_ver01:data:sn82014248:00513682591:1909090701:0046/full/pct:6.25/0/default.jpg#h=437&w=334",
+    "ac": "us"
+   },
+   {
+    "j": "The Billings gazette (Billings",
+    "tt": "Image 1 of The Billings gazette (Billings, Mont.), September 7, 1909",
+    "d": "1909-09-07",
+    "lccn": "sn84036008",
+    "pg": 1,
+    "seg": "service:ndnp:mthi:batch_mthi_lynx_ver01:data:sn84036008:00212476602:1909090701:0564",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_lynx_ver01:data:sn84036008:00212476602:1909090701:0564/full/pct:6.25/0/default.jpg#h=417&w=337",
+    "ac": "us"
+   },
+   {
+    "j": "The Daily Missoulian (Missoula",
+    "tt": "Image 3 of The Daily Missoulian (Missoula, Mont.), September 7, 1909, (Morning)",
+    "d": "1909-09-07",
+    "lccn": "sn83025316",
+    "pg": 3,
+    "seg": "service:ndnp:mthi:batch_mthi_flyingsquirrel_ver02:data:sn83025316:00294554622:1909090701:0518",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:mthi:batch_mthi_flyingsquirrel_ver02:data:sn83025316:00294554622:1909090701:0518/full/pct:6.25/0/default.jpg#h=422&w=331",
+    "ac": "us"
+   },
+   {
+    "j": "The Vinita daily chieftain (Vinita",
+    "tt": "Image 1 of The Vinita daily chieftain (Vinita, Indian Territory [Okla.]), September 7, 1909",
+    "d": "1909-09-07",
+    "lccn": "sn83025020",
+    "pg": 1,
+    "seg": "service:ndnp:okhi:batch_okhi_jam_ver01:data:sn83025020:00202191198:1909090701:0794",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:okhi:batch_okhi_jam_ver01:data:sn83025020:00202191198:1909090701:0794/full/pct:6.25/0/default.jpg#h=405&w=271",
+    "ac": "us"
+   },
+   {
+    "j": "Deutsche Zeitung : unabhängiges Tageblatt für nationale Politik",
+    "id": "V634RAEUIZZ47P4ZMB2ALL4J5ASN64C5-fulltext_5_DDB_FULLTEXT",
+    "prov": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
+    "d": "1909-09-08",
+    "c": "Berlin",
+    "ac": "de"
+   },
+   {
+    "j": "Hamburger Fremdenblatt",
+    "id": "QSNFBESEWE4X7WH4YAYWPBEGETHL2TI5-FILE_0005_DDB_FULLTEXT",
+    "prov": "Staats- und Universitätsbibliothek Hamburg Carl von Ossietzky",
+    "d": "1909-09-08",
+    "c": "Hamburg",
+    "ac": "de"
+   },
+   {
+    "j": "Berliner Neueste Nachrichten",
+    "id": "NOMBU2DV3HWRQXIVDH3KM4NJPYRHF7HX-fulltext_2_DDB_FULLTEXT",
+    "prov": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
+    "d": "1909-09-07",
+    "c": "Berlin",
+    "ac": "de"
+   }
+  ]
+ },
+ "bleriot": {
+  "rx": "Bl[eéè]riot",
+  "it": [
+   {
+    "j": "De Amstelbode",
+    "d": "1929-07-16",
+    "tit": "BLERIOT OVER HET KANAAL GEVLOGEN.",
+    "urn": "MMSAA06:165621015:mpeg21:a00079:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Algemeen Handelsblad",
+    "d": "1910-10-01",
+    "tit": "Vliegen. Onze landgenoot Wijnmalen maakt een nieuw wereld-hoogterecord.",
+    "urn": "ddd:010337616:mpeg21:a0094:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Landsbladet (Oslo",
+    "d": "19090726",
+    "id": "ba83ea1e86b8b440d2eaf31123998c7c",
+    "urn": "URN:NBN:no-nb_digavis_landsbladetoslo_null_null_19090726_17_169_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/ba83ea1e86b8b440d2eaf31123998c7c/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Dagbladet (Oslo",
+    "d": "19090726",
+    "id": "6bae1863a862377a35d8e54b892eb1e7",
+    "urn": "URN:NBN:no-nb_digavis_dagbladet_null_null_19090726_41_199_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/6bae1863a862377a35d8e54b892eb1e7/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Daily Kennebec journal (Augusta",
+    "tt": "Image 10 of Daily Kennebec journal (Augusta, Me.), July 26, 1909",
+    "d": "1909-07-26",
+    "lccn": "sn82014248",
+    "pg": 10,
+    "seg": "service:ndnp:me:batch_me_capens_ver01:data:sn82014248:0051368258A:1909072601:0239",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_capens_ver01:data:sn82014248:0051368258A:1909072601:0239/full/pct:6.25/0/default.jpg#h=438&w=337",
+    "ac": "us"
+   },
+   {
+    "j": "Der Deutsche correspondent (Baltimore",
+    "tt": "Image 1 of Der Deutsche correspondent (Baltimore, Md.), July 26, 1909",
+    "d": "1909-07-26",
+    "lccn": "sn83045081",
+    "pg": 1,
+    "seg": "service:ndnp:mdu:batch_mdu_iceberg_ver01:data:sn83045081:00296025902:1909072601:0780",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:mdu:batch_mdu_iceberg_ver01:data:sn83045081:00296025902:1909072601:0780/full/pct:6.25/0/default.jpg#h=427&w=331",
+    "ac": "us"
+   },
+   {
+    "j": "Berliner Morgenpost : Berliner Allgemeine",
+    "id": "OEUUD4467FLWI27XMDTE72XCZS4GW34G-fulltext_1_DDB_FULLTEXT",
+    "prov": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
+    "d": "1909-07-26",
+    "c": "Berlin",
+    "ac": "de"
+   },
+   {
+    "j": "Königsberger Hartungsche Zeitung",
+    "id": "E2QTOKX7XRSQG7I37KCT4TVKOWNEDXLY-fulltext_5_DDB_FULLTEXT",
+    "prov": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
+    "d": "1909-07-26",
+    "c": "Königsberg",
+    "ac": "de"
+   }
+  ]
+ },
+ "santos-dumont": {
+  "rx": "Santos",
+  "it": [
+   {
+    "j": "Land en volk",
+    "d": "1906-11-13",
+    "tit": "Buitenlandsch Gemengd Nieuws",
+    "urn": "MMKB12:000186116:mpeg21:a00064:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "De courant",
+    "d": "1906-11-14",
+    "tit": "Gemengde Berichten.",
+    "urn": "MMKB19:000956034:mpeg21:a00006:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Agderposten",
+    "d": "19061114",
+    "id": "bad5546f544d4096809bbf66c249b047",
+    "urn": "URN:NBN:no-nb_digavis_agderposten_null_null_19061114_33_265_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/bad5546f544d4096809bbf66c249b047/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Bergens Aftenblad (II) Bergen",
+    "d": "19061113",
+    "id": "87a9e315b0380b833bb6bdde993e64bb",
+    "urn": "URN:NBN:no-nb_digavis_bergensaftenbladbergenattenattini_null_null_19061113_142_333_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/87a9e315b0380b833bb6bdde993e64bb/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Lewiston evening teller (Lewiston",
+    "tt": "Image 6 of Lewiston evening teller (Lewiston, Idaho), November 13, 1906",
+    "d": "1906-11-13",
+    "lccn": "sn86091109",
+    "pg": 6,
+    "seg": "service:ndnp:idhi:batch_idhi_hurston_ver02:data:sn86091109:00295867917:1906111301:0789",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:idhi:batch_idhi_hurston_ver02:data:sn86091109:00295867917:1906111301:0789/full/pct:6.25/0/default.jpg#h=433&w=294",
+    "ac": "us"
+   },
+   {
+    "j": "The Jersey City news (Jersey City [N.J.])",
+    "tt": "Image 1 of The Jersey City news (Jersey City [N.J.]), November 13, 1906, (LAST EDITION)",
+    "d": "1906-11-13",
+    "lccn": "sn87068097",
+    "pg": 1,
+    "seg": "service:ndnp:njr:batch_njr_illiciumverum_ver01:data:sn87068097:00383340159:1906111301:0449",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:njr:batch_njr_illiciumverum_ver01:data:sn87068097:00383340159:1906111301:0449/full/pct:6.25/0/default.jpg#h=436&w=372",
+    "ac": "us"
+   },
+   {
+    "j": "The Topeka state journal (Topeka",
+    "tt": "Image 5 of The Topeka state journal (Topeka, Kansas), November 14, 1906, (Last Edition)",
+    "d": "1906-11-14",
+    "lccn": "sn82016014",
+    "pg": 5,
+    "seg": "service:ndnp:khi:batch_khi_forbes_ver01:data:sn82016014:00295870928:1906111401:0006",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:khi:batch_khi_forbes_ver01:data:sn82016014:00295870928:1906111401:0006/full/pct:6.25/0/default.jpg#h=404&w=346",
+    "ac": "us"
+   },
+   {
+    "j": "Norddeutsche allgemeine Zeitung",
+    "id": "NB4ON5EWSTJO62E3P34EE3WWZZCYO5U6-fulltext_10_DDB_FULLTEXT",
+    "prov": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
+    "d": "1906-11-14",
+    "c": "Berlin",
+    "ac": "de"
+   }
+  ]
+ },
+ "lindbergh": {
+  "rx": "Lindbergh",
+  "it": [
+   {
+    "j": "Het volk : dagblad voor de arbeiderspartĳ",
+    "d": "1927-05-23",
+    "tit": "„De vliegende gek”.",
+    "urn": "ddd:011114086:mpeg21:a0009:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "De Tĳd : godsdienstig-staatkundig dagblad",
+    "d": "1927-05-23",
+    "tit": "LUCHTVAART. NEW-YORK—PARIJS. Behouden aangekomen.",
+    "urn": "ddd:010531957:mpeg21:a0179:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Voorwaarts : sociaal-democratisch dagblad",
+    "d": "1927-05-23",
+    "tit": "Lindbergh vertelt",
+    "urn": "ddd:010211442:mpeg21:a0012:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Stavangeren (Stavanger",
+    "d": "19270523",
+    "id": "48c0d083df2f52647e2c0f9155f7defa",
+    "urn": "URN:NBN:no-nb_digavis_stavangerennittenseksten_null_null_19270523_11_117_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/48c0d083df2f52647e2c0f9155f7defa/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Trondhjems Adresseavis",
+    "d": "19270523",
+    "id": "0c67746005a2b0e5cbd3b16033e4bdce",
+    "urn": "URN:NBN:no-nb_digavis_trondhjemsadresseavis_null_null_19270523_161_118_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/0c67746005a2b0e5cbd3b16033e4bdce/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Gula Tidend",
+    "d": "19270523",
+    "id": "f8a98d8276d5e797284166a052dcde1f",
+    "urn": "URN:NBN:no-nb_digavis_gulatidend_null_null_19270523_23_113_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/f8a98d8276d5e797284166a052dcde1f/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "La gaceta (Tampa",
+    "tt": "Image 1 of La gaceta (Tampa, Fla.), May 23, 1927",
+    "d": "1927-05-23",
+    "lccn": "sn86002403",
+    "pg": 1,
+    "seg": "service:ndnp:fu:batch_fu_bivens_ver01:data:sn86002403:00513681598:1927052301:0481",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:fu:batch_fu_bivens_ver01:data:sn86002403:00513681598:1927052301:0481/full/pct:50/0/default.jpg#h=321&w=238",
+    "ac": "us"
+   },
+   {
+    "j": "Douglas daily dispatch (Douglas",
+    "tt": "Image 1 of Douglas daily dispatch (Douglas, Ariz.), May 22, 1927",
+    "d": "1927-05-22",
+    "lccn": "sn84020064",
+    "pg": 1,
+    "seg": "service:ndnp:az:batch_az_ironsprings_ver01:data:sn84020064:00414217710:1927052201:0473",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_ironsprings_ver01:data:sn84020064:00414217710:1927052201:0473/full/pct:3.125/0/default.jpg#h=257&w=200",
+    "ac": "us"
+   },
+   {
+    "j": "Le messager (Lewiston",
+    "tt": "Image 1 of Le messager (Lewiston, Me.), May 23, 1927",
+    "d": "1927-05-23",
+    "lccn": "sn83045313",
+    "pg": 1,
+    "seg": "service:ndnp:me:batch_me_desjardins_ver01:data:sn83045313:00542860704:1927052301:0340",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_desjardins_ver01:data:sn83045313:00542860704:1927052301:0340/full/pct:6.25/0/default.jpg#h=411&w=328",
+    "ac": "us"
+   },
+   {
+    "j": "The daily Alaska empire (Juneau",
+    "tt": "Image 1 of The daily Alaska empire (Juneau, Alaska), May 23, 1927",
+    "d": "1927-05-23",
+    "lccn": "sn83045499",
+    "pg": 1,
+    "seg": "service:ndnp:ak:batch_ak_goshawk_ver01:data:sn83045499:00393342122:1927052301:0151",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:ak:batch_ak_goshawk_ver01:data:sn83045499:00393342122:1927052301:0151/full/pct:6.25/0/default.jpg#h=418&w=326",
+    "ac": "us"
+   },
+   {
+    "j": "Vorwärts",
+    "id": "VKMZBHGJPY6NR2DIHH62IAUP5FPPMLZA-ocr_5_DDB_FULLTEXT",
+    "prov": "Bibliothek der Friedrich-Ebert-Stiftung",
+    "d": "1927-05-23",
+    "c": "Berlin",
+    "ac": "de"
+   },
+   {
+    "j": "Dresdner Nachrichten",
+    "id": "XZLGZWRYDVWAONTVFBQXE6CPMN2FMZOX-uuid-92dba107-f560-4491-abc8-c5a0c068babb_DDB_FULLTEXT",
+    "prov": "Sächsische Landesbibliothek - Staats- und Universitätsbibliothek Dresden",
+    "d": "1927-05-22",
+    "c": "Dresden",
+    "ac": "de"
+   },
+   {
+    "j": "Ratinger Zeitung",
+    "id": "E7AE3CY7YQQORFJ6XC6ZT3WBNAS7V2JT-ALTO4784992_DDB_FULLTEXT",
+    "prov": "Universitäts- und Landesbibliothek der Rheinischen Friedrich-Wilhelms-Universität Bonn",
+    "d": "1927-05-23",
+    "c": "Ratingen",
+    "ac": "de"
+   }
+  ]
+ },
+ "italia": {
+  "rx": "Nobile|Amundsen",
+  "it": [
+   {
+    "j": "De Tĳd : godsdienstig-staatkundig dagblad",
+    "d": "1928-06-21",
+    "tit": "Hoe Maddalena Nobile vond.",
+    "urn": "ddd:010527966:mpeg21:a0087:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Voorwaarts : sociaal-democratisch dagblad",
+    "d": "1928-06-22",
+    "tit": "De hulp voor Nobile Nieuwe mededeelingen aan de „Citta di Milano\". Niet alle pakketten in 't bezit van Nobile",
+    "urn": "ddd:010211977:mpeg21:a0079:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Het Vaderland : staat- en letterkundig nieuwsblad",
+    "d": "1928-06-21",
+    "tit": "NA LANG ZOEKEN GEVONDEN EERSTE HULP AAN NOBILE. De radioberichten plotseling sterker.",
+    "urn": "ddd:010011620:mpeg21:a0179:ocr",
+    "ac": "nl"
+   },
+   {
+    "j": "Nordkapp",
+    "d": "19280621",
+    "id": "ab868e4b1d044346e7533a61c54168da",
+    "urn": "URN:NBN:no-nb_digavis_nordkapp_null_null_19280621_45_48_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/ab868e4b1d044346e7533a61c54168da/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Sunnmørsposten",
+    "d": "19280621",
+    "id": "c9d8167ded35627ce6c453bb5471aa43",
+    "urn": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19280621_46_144_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/c9d8167ded35627ce6c453bb5471aa43/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Møre",
+    "d": "19280621",
+    "id": "6f2cbc2fbde95b197adb38b7463e2127",
+    "urn": "URN:NBN:no-nb_digavis_more_null_null_19280621_26_71_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/6f2cbc2fbde95b197adb38b7463e2127/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "Agder tidend Agder Tidend",
+    "d": "19280621",
+    "id": "0d7c1df7c4badfec52eb18734397d244",
+    "urn": "URN:NBN:no-nb_digavis_agdertidend_null_null_19280621_10_144_1",
+    "lk": "https://api.nb.no:443/catalog/v1/iiif/0d7c1df7c4badfec52eb18734397d244/manifest",
+    "ac": "no"
+   },
+   {
+    "j": "The Milwaukee leader (Milwaukee",
+    "tt": "Image 1 of The Milwaukee leader (Milwaukee, Wis.), June 21, 1928, (Mail Edition)",
+    "d": "1928-06-21",
+    "lccn": "sn83045293",
+    "pg": 1,
+    "seg": "service:ndnp:whi:batch_whi_italico_ver01:data:sn83045293:00542868806:1928062101:0231",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:whi:batch_whi_italico_ver01:data:sn83045293:00542868806:1928062101:0231/full/pct:3.125/0/default.jpg#h=298&w=218",
+    "ac": "us"
+   },
+   {
+    "j": "The Wrangell sentinel (Wrangell",
+    "tt": "Image 1 of The Wrangell sentinel (Wrangell, Alaska), June 21, 1928",
+    "d": "1928-06-21",
+    "lccn": "sn94050093",
+    "pg": 1,
+    "seg": "service:ndnp:ak:batch_ak_arcticfox_ver02:data:sn94050093:00393342493:1928062101:0520",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:ak:batch_ak_arcticfox_ver02:data:sn94050093:00393342493:1928062101:0520/full/pct:6.25/0/default.jpg#h=402&w=293",
+    "ac": "us"
+   },
+   {
+    "j": "The Kusko times (McGrath",
+    "tt": "Image 1 of The Kusko times (McGrath, Alaska), June 23, 1928",
+    "d": "1928-06-23",
+    "lccn": "sn95063172",
+    "pg": 1,
+    "seg": "service:ndnp:ak:batch_ak_flatheadsole_ver01:data:sn95063172:00414185733:1928062301:0158",
+    "img": "https://tile.loc.gov/image-services/iiif/service:ndnp:ak:batch_ak_flatheadsole_ver01:data:sn95063172:00414185733:1928062301:0158/full/pct:6.25/0/default.jpg#h=355&w=262",
+    "ac": "us"
+   },
+   {
+    "j": "Warendorfer Tageblatt : als Warendorfer Wochenblatt\\\" gegründet im Jahre 1833 : seit 1896 verbunden mit der \\\"Glocke\\\"",
+    "id": "KN6UZAHH6CUIO4K3NYECREOF6TWZP5HA-ALTO11215102_DDB_FULLTEXT",
+    "prov": "Westfälische Wilhelms-Universität Münster Universitäts- und Landesbibliothek",
+    "d": "1928-06-23",
+    "c": "Warendorf",
+    "ac": "de"
+   },
+   {
+    "j": "Grafinger Zeitung : Heimatblatt für den Bezirk Ebersberg ; mit den amtl. Bekanntmachungen aller Behörden, Nr. 142",
+    "id": "IWYDXMDJKTL5YUQRYZSZO4DXMBFSTIKA-FILE_0001_DDB_FULLTEXT",
+    "prov": "Bayerische Staatsbibliothek",
+    "d": "1928-06-22",
+    "c": "Grafing b. München",
+    "ac": "de"
+   },
+   {
+    "j": "Echo der Gegenwart. 1848-1935",
+    "id": "5W7UJKXVDSEPXHC5RIVTGCESDKPUNEGH-ALTO4013813_DDB_FULLTEXT",
+    "prov": "Universitäts- und Landesbibliothek der Rheinischen Friedrich-Wilhelms-Universität Bonn",
+    "d": "1928-06-21",
+    "c": "Aachen",
+    "ac": "de"
+   }
+  ]
+ }
+}

@@ -138,5 +138,77 @@
  "sn89074109-1916-09-08-3-x1162": {
   "u": "https://tile.loc.gov/storage-services/service/ndnp/ndhi/batch_ndhi_kramer_ver01/data/sn89074109/00295863900/1916090801/1162.xml",
   "t": "alto"
+ },
+ "sn83045313-1913-02-12-2": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/me/batch_me_Bissonnette_ver02/data/sn83045313/00513683546/1913021201/1406.xml",
+  "t": "alto"
+ },
+ "sn90062374-1913-02-12-1": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/nhd/batch_nhd_doublehead_ver02/data/sn90062374/00517015520/1913021201/0073.xml",
+  "t": "alto"
+ },
+ "sn82014248-1909-09-07-1": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/me/batch_me_capens_ver01/data/sn82014248/00513682591/1909090701/0046.xml",
+  "t": "alto"
+ },
+ "sn84036008-1909-09-07-1": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/mthi/batch_mthi_lynx_ver01/data/sn84036008/00212476602/1909090701/0564.xml",
+  "t": "alto"
+ },
+ "sn83025316-1909-09-07-3": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/mthi/batch_mthi_flyingsquirrel_ver02/data/sn83025316/00294554622/1909090701/0518.xml",
+  "t": "alto"
+ },
+ "sn83025020-1909-09-07-1": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/okhi/batch_okhi_jam_ver01/data/sn83025020/00202191198/1909090701/0794.xml",
+  "t": "alto"
+ },
+ "sn82014248-1909-07-26-10": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/me/batch_me_capens_ver01/data/sn82014248/0051368258A/1909072601/0239.xml",
+  "t": "alto"
+ },
+ "sn83045081-1909-07-26-1": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/mdu/batch_mdu_iceberg_ver01/data/sn83045081/00296025902/1909072601/0780.xml",
+  "t": "alto"
+ },
+ "sn86091109-1906-11-13-6": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/idhi/batch_idhi_hurston_ver02/data/sn86091109/00295867917/1906111301/0789.xml",
+  "t": "alto"
+ },
+ "sn87068097-1906-11-13-1": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/njr/batch_njr_illiciumverum_ver01/data/sn87068097/00383340159/1906111301/0449.xml",
+  "t": "alto"
+ },
+ "sn82016014-1906-11-14-5": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/khi/batch_khi_forbes_ver01/data/sn82016014/00295870928/1906111401/0006.xml",
+  "t": "alto"
+ },
+ "sn86002403-1927-05-23-1": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/fu/batch_fu_bivens_ver01/data/sn86002403/00513681598/1927052301/0481.xml",
+  "t": "alto"
+ },
+ "sn84020064-1927-05-22-1": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/az/batch_az_ironsprings_ver01/data/sn84020064/00414217710/1927052201/0473.xml",
+  "t": "alto"
+ },
+ "sn83045313-1927-05-23-1": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/me/batch_me_desjardins_ver01/data/sn83045313/00542860704/1927052301/0340.xml",
+  "t": "alto"
+ },
+ "sn83045499-1927-05-23-1": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/ak/batch_ak_goshawk_ver01/data/sn83045499/00393342122/1927052301/0151.xml",
+  "t": "alto"
+ },
+ "sn83045293-1928-06-21-1": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/whi/batch_whi_italico_ver01/data/sn83045293/00542868806/1928062101/0231.xml",
+  "t": "alto"
+ },
+ "sn94050093-1928-06-21-1": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/ak/batch_ak_arcticfox_ver02/data/sn94050093/00393342493/1928062101/0520.xml",
+  "t": "alto"
+ },
+ "sn95063172-1928-06-23-1": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/ak/batch_ak_flatheadsole_ver01/data/sn95063172/00414185733/1928062301/0158.xml",
+  "t": "alto"
  }
 }
