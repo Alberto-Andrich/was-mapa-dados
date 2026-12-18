@@ -12,8 +12,14 @@ Pedido do Alberto: 12h34 (prioridade), 13h44 (epidemias), 17h45 (faixa na Home +
    - Filtros por tipo, busca por país e lista com gravidade (máximo, alerta, atenção), fontes e data.
 3. Home: faixa curta no alto do painel do Radar (o JS cria a faixa sozinho): número de países no nível máximo, até 3 alertas graves de desastres ou epidemias e o link para a página. Rodapé da Home ganhou 1 linha às 21h55 (backup: rodape-home-antes.html / rodape-home-depois.html nesta pasta).
 
+4. ⚠ nos destinos (22h35): `v1/alerta/alerta-was-1.0.2.js` registrado no Webflow como script "AlertaWAS" (id alertawas, versão 1.0.2, SRI sha384-OXw/BS6EdjK58eUQT+1TD6TUkUF326pOHGfX/KXiL4DzwsdiozygZGwoIqpafdfu) e aplicado nas páginas: Destinos Template, Home, Guias de destino, Temas Template, Territórios Template, Buscar no Site e Recordes. (O site inteiro não deu: o Webflow aceita no máximo 15 scripts registrados no site, e já são 15.)
+   - Marca ⚠ ao lado do nome do destino nos links /destinations/<slug> quando o país tem aviso de viagem (nível 3 ou 4) ou alerta vermelho. Tabela destino → país: `v1/alerta/destinos-paises.json` (182 destinos, do addressCountry do JSON-LD; refazer quando entrarem destinos novos).
+   - Na página do destino, se ela ainda não tem a caixa .ds-alerta, entra uma caixa "⚠ Alerta WAS" logo depois do parágrafo de abertura, com o link /alerta-was?p=<país> (a página filtra por país).
+   - Conferido em /en/destinations/bwindi-mountain-gorillas (Uganda, nível 4): caixa certa.
+   - Ajuste pendente (1.0.3): o texto da caixa diz "o país"; pôr o nome do país antes.
+   - Desfazer: remove_page_script "alertawas" em cada página (ou set_page_scripts vazio nas que só tinham esse).
+
 ## Falta
-- ⚠ nos cards (mapa, listas, busca) e caixa de alerta nas páginas dos destinos dos países com alerta (precisa da tabela destino → país).
 - Textos de conflito revisados pela WAS (fila em revisao.json).
 
 ## Desfazer
