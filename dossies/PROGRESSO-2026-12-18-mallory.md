@@ -6,7 +6,7 @@
   - PT completo, isDraft false (10h49). EN (10h50) e ES (10h51) criados, isDraft false.
   - FR criado (10h53). Mallory completo no CMS, ainda NÃO publicado (publicar junto com Irvine).
 - Irvine: gerador e mapas feitos; CMS item 6b253b64b9ad76133c1b80f1 (foto fileId 6b253b64b9ad76133c1b80ec), PT completo isDraft false (10h57), EN (10h58), ES (10h59), FR (11h00). Irvine completo no CMS.
-- Depois: mini mapa v114 (gerar_perfis.py 113 114 gmallory? airvine?), rodapé do modelo, publicar, conferir, LEIA e ENTRADAS.
+- Mini mapa v114, rodapé, publicação (11h03), conferência, LEIA ## 30 e ENTRADAS: FEITO. Dupla Mallory e Irvine CONCLUÍDA.
 - DNA do pé de 2024: sem resultado publicado achado até 18/12 (fica em "Não confirmado" no perfil de Irvine).
 
 ## Regras e pedidos novos do Alberto (chat "WAS Inicial 08")
