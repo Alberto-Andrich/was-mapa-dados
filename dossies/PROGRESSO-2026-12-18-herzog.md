@@ -13,3 +13,5 @@
 - 12h25: Lachenal PT completo, isDraft false. Faltam Lachenal EN, ES, FR; depois mini mapa v115, rodapé, publicar, conferir, LEIA ## 31, ENTRADAS.
 - 12h26: Lachenal EN criado. Faltam ES, FR.
 - 12h27: Lachenal ES criado. Falta FR.
+- 12h28: Lachenal FR criado. LACHENAL COMPLETO NO CMS. Próximo: mini mapa v115.
+- 12h29: mini mapa v115 = v114 + maurice-herzog + louis-lachenal (node --check OK).
