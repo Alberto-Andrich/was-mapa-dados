@@ -8,3 +8,7 @@
 - Irvine: falta tudo (gerador irvine.py copiando mallory.py, secao('mallory'), slug andrew-irvine, main irvine-retrato, sec mallory-irvine-folheto).
 - Depois: mini mapa v114 (gerar_perfis.py 113 114 gmallory? airvine?), rodapé do modelo, publicar, conferir, LEIA e ENTRADAS.
 - DNA do pé de 2024: sem resultado publicado achado até 18/12 (fica em "Não confirmado" no perfil de Irvine).
+
+## Regras e pedidos novos do Alberto (chat "WAS Inicial 08")
+- 10h51: nunca gerar dossiê com tarefa pela metade. Terminar a tarefa em andamento (ex.: a dupla inteira, até publicar, conferir, LEIA e ENTRADAS) e só depois gerar o dossiê.
+- 10h52 (FIM DA FILA): Jornais e revistas só cobre 1912–1916 porque o lote 01 foi temático (Polo Sul 1912, Scott 1913, Endurance 1913–1916). Ampliar para antes e depois: fazer a pesquisa do que pode entrar (outros momentos da exploração, séculos 19 e 20, com direitos conferidos) e propor os próximos lotes.
