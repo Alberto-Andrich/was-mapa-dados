@@ -1,0 +1,132 @@
+<!-- WAS menu v3.26 (17/12/2026, script do menu agora em v1/menu/menu-3.26.js no Worker: menu Serviços depois de Gente, com Radar WAS e Alerta WAS; Radar sai de Conteúdo > Séries; desfazer = site-footer-antes.html em backup-webflow/menu-servicos-2026-12-17) -->
+<style>
+.menu-menutrigger,.menu-masterdiv,.menu-languagediv{display:none!important}
+.wn,.wn *{box-sizing:border-box}
+.wn{--v:#b90000;--v2:#d41a1a;--bg:#0b0f14;--bl:#11161d;--ln:#262d37;--tx:#e6e6e6;--sc:#9aa3ad;font-family:Lato,system-ui,sans-serif;color:var(--tx)}
+.wn a{color:inherit;text-decoration:none}
+:where(.wn) button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;margin:0;padding:0}
+.wn a:focus-visible,.wn button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.wn-bar{position:fixed;top:0;left:0;right:0;height:70px;z-index:950;pointer-events:none}
+.wn-in{max-width:1440px;height:100%;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.wn-g{display:flex;align-items:center;gap:4px;pointer-events:auto}
+.wn-i{font:600 15px/1 Montserrat,system-ui,sans-serif;height:44px;padding:0 12px;border-radius:4px;display:flex;align-items:center;gap:7px;white-space:nowrap;color:#fff;transition:background-color .15s,box-shadow .15s}
+.wn-i:hover,.wn-i[aria-expanded="true"]{background:#1a2029;box-shadow:inset 0 -3px 0 var(--v)}
+.wn-i.wn-cur{box-shadow:inset 0 -3px 0 var(--v)}
+.wn-ch{width:7px;height:7px;border-right:2px solid var(--sc);border-bottom:2px solid var(--sc);transform:rotate(45deg) translateY(-2px)}
+.wn-map{display:flex;align-items:center;height:44px;background:var(--v);color:#fff!important;border-radius:4px;overflow:hidden;font:600 15px/1 Montserrat,system-ui,sans-serif;white-space:nowrap;margin-right:8px;transition:background-color .15s}
+.wn-map:hover{background:var(--v2)}
+.wn-q{width:44px;height:44px;display:grid;place-items:center;flex:none}
+.wn-q svg,.wn-ic svg{width:24px;height:24px;stroke:#fff;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.wn-map .wn-l{padding:0 14px 0 2px}
+.wn-ic{width:44px;height:44px;display:grid;place-items:center;border-radius:4px;transition:background-color .15s}
+.wn-ic:hover{background:#1a2029}
+.wn-ic svg{width:22px;height:22px;stroke-width:2}
+.wn-lang{position:relative}
+.wn-lang>button{font:600 14px Montserrat,system-ui,sans-serif;height:44px;padding:0 12px;border:1px solid var(--ln);border-radius:4px;display:flex;align-items:center;gap:7px;margin:0 4px;color:#fff}
+.wn-lang ul{position:absolute;right:4px;top:50px;background:var(--bg);border:1px solid var(--ln);list-style:none;margin:0;padding:6px;min-width:190px;z-index:2}
+.wn-lang li{padding:10px 12px;font-size:15px;color:var(--sc)}
+.wn-lang li b{color:#fff;font-weight:700}
+.wn-lang li a{display:block;margin:-10px -12px;padding:10px 12px;border-radius:3px}.wn-lang li a:hover{color:#fff;background:#1a2029}
+.wn-ft .wn-lg a{color:var(--sc);text-decoration:underline;text-underline-offset:3px}.wn-ft .wn-lg b{color:#fff}
+.wn-apoie{font:600 15px/1 Montserrat,system-ui,sans-serif;height:44px;padding:0 16px;border:1.5px solid var(--v);border-radius:5px;display:flex;align-items:center;white-space:nowrap;color:#fff!important;margin-left:4px;transition:background-color .15s}
+.wn-apoie:hover{background:var(--v)}
+.wn-mega{position:fixed;left:0;right:0;top:70px;background:var(--bg);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);z-index:940;box-shadow:0 30px 60px rgba(0,0,0,.6);max-height:calc(100vh - 70px);overflow-y:auto}
+.wn-mi{max-width:1440px;margin:0 auto;padding:62px 24px 32px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,1.1fr);gap:28px;align-items:start}
+.wn-col h4{font:700 12px/1 Montserrat,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--sc);margin:0 0 10px;padding-bottom:10px;border-bottom:1px solid var(--ln)}
+.wn-col ul{list-style:none;margin:0;padding:0}
+.wn-col li a{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 8px 8px 12px;margin:0 -8px 0 -12px;font-size:16px;line-height:1.35;border-radius:3px;transition:background .15s,box-shadow .15s}
+.wn-col li a:hover{color:#fff;box-shadow:inset 3px 0 0 var(--v);background:linear-gradient(90deg,#1a2029,transparent 85%)}
+.wn-col li a small{color:var(--sc);font-size:13px}
+.wn-new{font:700 10px/1 Montserrat,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:var(--v);color:#fff;padding:3px 5px;border-radius:2px;flex:none}
+.wn-ver{display:inline-block;margin-top:12px;font:600 14px Montserrat,system-ui,sans-serif;color:#fff;border-bottom:2px solid var(--v);padding-bottom:2px}
+.wn-card{background:var(--bl);display:flex;flex-direction:column;align-self:start}
+.wn-card .wn-ph{aspect-ratio:16/9;width:100%;border-top:4px solid var(--v);background:#1a2029 center/cover no-repeat;display:block}
+.wn-card .wn-tx{padding:14px 16px 16px}
+.wn-card .wn-k{font:700 11px/1 Montserrat,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--sc)}
+.wn-card strong{display:block;font:600 17px/1.25 Montserrat,system-ui,sans-serif;color:#fff;margin:7px 0 6px}
+.wn-card p{margin:0;font-size:14px;color:var(--sc);line-height:1.45}
+.wn-card:hover strong{text-decoration:underline;text-decoration-color:var(--v);text-underline-offset:3px}
+.wn-ano{aspect-ratio:16/9;width:100%;border-top:4px solid var(--v);display:grid;place-items:center;font:700 54px/1 Montserrat,system-ui,sans-serif;color:#fff;background:#151b23}
+.wn-dr{position:fixed;left:0;right:0;top:70px;bottom:0;background:var(--bg);z-index:940;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:34px 16px 48px;border-top:1px solid var(--ln)}
+.wn-dr-in{max-width:900px;margin:0 auto}
+.wn-bmap{display:flex;align-items:center;justify-content:center;gap:8px;height:50px;background:var(--v);color:#fff!important;border-radius:5px;font:600 16px Montserrat,system-ui,sans-serif;margin-bottom:22px}
+.wn-bmap svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.6}
+.wn-nt{font:700 12px/1 Montserrat,system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--sc);margin:0 0 10px}
+.wn-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,64%);gap:10px;overflow-x:auto;padding-bottom:8px;margin-bottom:20px;scroll-snap-type:x mandatory}
+.wn-row .wn-card{scroll-snap-align:start}
+.wn-row .wn-card strong{font-size:15px;margin-bottom:0}
+.wn-acs{columns:1}
+.wn-ac{border-top:1px solid var(--ln);break-inside:avoid}
+.wn-ac>button{width:100%;display:flex;justify-content:space-between;align-items:center;min-height:54px;font:600 17px Montserrat,system-ui,sans-serif;color:#fff;text-align:left}
+.wn-ac>button::after{content:"+";font:400 26px/1 Lato,sans-serif;color:var(--sc)}
+.wn-ac>button[aria-expanded="true"]::after{content:"\2013"}
+.wn-acc{padding:0 0 14px}
+.wn-acc p{font:700 11px/1 Montserrat,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--sc);margin:14px 0 2px}
+.wn-acc a{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:44px;font-size:16px;border-bottom:1px solid #161b22}
+.wn-acc a small{color:var(--sc)}
+.wn-ft{border-top:1px solid var(--ln);padding-top:20px;margin-top:4px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.wn-ft .wn-apoie{width:100%;justify-content:center;height:50px;font-size:16px;margin:0}
+.wn-ft .wn-lk{display:flex;gap:10px;font:600 15px Montserrat,system-ui,sans-serif}
+.wn-ft .wn-lk a{min-height:44px;display:flex;align-items:center;padding:0 10px}
+.wn-ft .wn-lg{font-size:14px;color:var(--sc);text-align:center}
+.wn [hidden]{display:none!important}
+.wn-n{display:none!important}
+@media (max-width:1149px){
+  .wn-w{display:none!important}
+  .wn-n{display:flex!important}
+  .wn-in{padding:0 16px}
+  .wn-g{gap:8px}
+  .wn-mega{display:none!important}
+}
+@media (min-width:1150px){.wn-dr{display:none!important}}
+@media (min-width:1150px) and (max-width:1279px){.wn-mi{gap:24px;grid-template-columns:repeat(3,minmax(0,1fr)) minmax(0,.9fr)}.wn .wn-i{padding:0 8px;gap:6px}.wn .wn-g{gap:2px}.wn .wn-apoie{padding:0 12px}.wn .wn-lang>button{padding:0 9px}.wn .wn-map .wn-l{padding:0 12px 0 0}}
+@media (min-width:640px) and (max-width:1149px){.wn-acs{columns:2;column-gap:40px}.wn-row{grid-auto-columns:minmax(220px,1fr)}}
+@media (prefers-reduced-motion:reduce){.wn *{transition:none!important}}
+/* v3: atalho Mapa com icone e palavra (anula o bloco 'mapa so icone' do cabecalho) */
+@media (min-width:1150px){.wn .wn-map.wn-map{width:auto;background:var(--v)}.wn .wn-map.wn-map:hover{background:var(--v2)}.wn .wn-map .wn-l.wn-w{position:static;clip-path:none;padding:0 14px 0 2px;background:transparent}}
+/* v3.5 (03/12): Destinos e mapas com 2 sugestoes lado a lado dentro de 'Sugestao para voce' */
+/* v3.10: Gente também com 2 sugestões */
+#wn-p-terr .wn-sug,#wn-p-expl .wn-sug{grid-column:3 / span 2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-content:start}#wn-p-terr .wn-sug>h4,#wn-p-expl .wn-sug>h4{grid-column:1 / -1}
+/* v3.13: item do Acervo ainda sem página */
+.wn-col li .wn-sb{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 8px 8px 12px;margin:0 -8px 0 -12px;font-size:16px;line-height:1.35;color:var(--sc);cursor:default}.wn-sb small{color:var(--sc);font-size:12px;font-style:italic}.wn-acc .wn-sb{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:44px;font-size:16px;border-bottom:1px solid #161b22;color:var(--sc)}
+/* v3.1 (03/12): painel do menu com 20% de transparencia e fundo borrado, como a barra */
+.wn .wn-mega{background:rgba(11,15,20,.8);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+</style>
+<script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/menu/menu-3.26.js"></script>
+<script>
+/* WAS idiomas 26/11 (+ /fr em 30/11): em /en, /es e /fr, links internos fixos (href="/...") vao para a mesma pagina no idioma atual */
+(function(){var m=location.pathname.match(/^\/(en|es|fr)(?=\/|$)/);if(!m)return;var P='/'+m[1];
+function fix(){document.querySelectorAll('a[href^="/"]').forEach(function(a){var h=a.getAttribute('href');if(/^\/\//.test(h)||/^\/(en|es|fr)(\/|$|[?#])/.test(h)||a.hasAttribute('hreflang'))return;a.setAttribute('href',P+(h==='/'?'':h))})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fix);else fix();window.addEventListener('load',fix)})();
+</script>
+<!-- fim menu v2 -->
+<style>.menu-masterdiv.was-menu-fechado{display:none!important}</style>
+<script>
+/* WAS 26/11: fecha o menu na hora (a animacao antiga segurava ~2 s) */
+(function(){
+  function aberto(m){var s=getComputedStyle(m);return s.display!=='none'&&parseFloat(s.opacity)>0.5;}
+  document.addEventListener('click',function(e){
+    var m=document.querySelector('.menu-masterdiv');if(!m||!e.target.closest)return;
+    var t=e.target.closest('.menu-menutrigger');
+    if(t){
+      if(m.classList.contains('was-menu-fechado')){m.classList.remove('was-menu-fechado');return;}
+      if(aberto(m)){setTimeout(function(){m.classList.add('was-menu-fechado');},60);}
+      return;
+    }
+    if(e.target.closest('.menu-masterdiv a')&&aberto(m)){m.classList.add('was-menu-fechado');}
+  },true);
+})();
+</script>
+<script>
+//populates url for lightbox
+var scriptLightBox = document.getElementsByClassName("w-json");
+var urlValue = document.querySelectorAll("img.lightbox_thumbnail_image");
+for(j=0;j<urlValue.length;j++) {
+  var jsonParse = JSON.parse(scriptLightBox[j].text);
+  var url = urlValue[j].style.backgroundImage;
+  actualUrl=url.replace('url(','').replace(')','').split("\"").join("");
+  var obj=jsonParse.items[0];
+  obj.url=actualUrl;
+  scriptLightBox[j].text=JSON.stringify(jsonParse);
+}
+</script>
