@@ -11,3 +11,4 @@
 - 13h27: Hillary FR criado. HILLARY COMPLETO NO CMS (PT/EN/ES/FR, isDraft false). Próximo: Tenzing PT (update), EN, ES, FR.
 - 13h28: Tenzing PT completo, isDraft false. Faltam Tenzing EN, ES, FR; depois mini mapa v116, rodapé, publicar, conferir, LEIA ## 32, ENTRADAS.
 - 13h29: Tenzing EN criado. Faltam Tenzing ES, FR.
+- 13h30: Tenzing ES criado. Falta Tenzing FR; depois mini mapa v116, rodapé, publicar, conferir, LEIA, ENTRADAS.
