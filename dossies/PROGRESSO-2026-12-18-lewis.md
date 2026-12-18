@@ -7,3 +7,5 @@
 - 15h21: Lewis EN criado.
 - 15h22: Lewis ES criado. Próximo: Lewis FR.
 - 15h23: Lewis FR criado. LEWIS COMPLETO NO CMS (PT/EN/ES/FR, isDraft false). Próximo: Clark PT (update item 6b257925e9dcf51eb005da4d), EN, ES, FR; depois mini mapa v117, rodapé, publicar, conferir, LEIA ## 33, ENTRADAS.
+- 15h24: Clark PT completo, isDraft false. Próximo: Clark EN, ES, FR.
+- 15h25: Clark EN criado. Faltam Clark ES e FR (payloads em backup-webflow/exploradores-2026-12-13/william-clark-{es,fr}.json; create com id 6b257925e9dcf51eb005da4d + cmsLocaleIds + isDraft false); depois mini mapa v117 (gerar_perfis.py 116 117 meriwether-lewis william-clark), rodapé, publicar, conferir, LEIA ## 33, ENTRADAS.
