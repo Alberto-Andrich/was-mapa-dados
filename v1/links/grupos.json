@@ -1,5 +1,5 @@
 {
- "_leia": "Grupos e casais (regra de ouro do Alberto 04/12/2026): cada membro citado, junto ou separado, leva ao mesmo destino. Lido pelo xclinks1 1.0.3 e somado à tabela #xc-var de /dados-lugares. Mudar aqui = só push (sem mexer no Webflow).",
+ "_leia": "Grupos e casais (regra de ouro do Alberto 04/12/2026): cada membro citado, junto ou separado, leva ao mesmo destino. Lido pelo xclinks1 1.0.3 e somado à tabela #xc-var de /dados-lugares. Mudar aqui = só push (sem mexer no Webflow). 18/12/2026 (WAS Inicial 21): os perfis conjuntos antigos foram separados; os nomes da equipe de Stuck (1913) levam a /explorers/hudson-stuck e a expressão \"Lewis e Clark\" a /explorers/meriwether-lewis (antes iam para harper-and-stuck e lewis-and-clark, pela tabela #xc-var de /dados-lugares).",
  "v": {
   "/aventureiros-e-exploradores/roy-rudnick-e-michelle-weiss": [
    "Roy Rudnick e Michelle Weiss",
@@ -119,6 +119,17 @@
    "Sophie y Oleg",
    "Sophie et Oleg",
    "Sophie & Oleg"
+  ],
+  "/explorers/hudson-stuck": [
+   "Harry Karstens",
+   "Robert Tatum",
+   "John Fredson"
+  ],
+  "/explorers/meriwether-lewis": [
+   "Lewis e Clark",
+   "Lewis and Clark",
+   "Lewis y Clark",
+   "Lewis et Clark"
   ]
  }
 }
