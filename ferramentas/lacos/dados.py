@@ -249,11 +249,11 @@ PERFIS['valter-patrial'] = {'nomes': ['Valter'], 'lacos': [
 ]}
 
 PERFIS['waldemar-niclevicz'] = {'nomes': ['Waldemar'], 'lacos': [
- L('hillary-and-tenzing', 'lugar',
-   'Fizeram a primeira subida do Everest, em 1953. Waldemar foi o primeiro brasileiro a chegar lá, em 1995.',
-   'They made the first ascent of Everest in 1953. Waldemar was the first Brazilian to reach the top, in 1995.',
-   'Hicieron la primera ascensión al Everest, en 1953. Waldemar fue el primer brasileño en llegar, en 1995.',
-   'Ils réussirent la première ascension de l’Everest en 1953. Waldemar fut le premier Brésilien à y parvenir, en 1995.'),
+ L('edmund-hillary', 'lugar',  # 18/12: era hillary-and-tenzing (perfil conjunto separado)
+   'Com Tenzing Norgay, fez a primeira subida do Everest, em 1953. Waldemar foi o primeiro brasileiro a chegar lá, em 1995.',
+   'With Tenzing Norgay, he made the first ascent of Everest in 1953. Waldemar was the first Brazilian to reach the top, in 1995.',
+   'Con Tenzing Norgay, hizo la primera ascensión al Everest, en 1953. Waldemar fue el primer brasileño en llegar, en 1995.',
+   'Avec Tenzing Norgay, il réussit la première ascension de l’Everest en 1953. Waldemar fut le premier Brésilien à y parvenir, en 1995.'),
  L('walter-bonatti', 'lugar',
    'Sobreviveu a uma noite a 8.100 metros no K2, em 1954. Waldemar foi o primeiro brasileiro no cume do K2, em 2000.',
    'He survived a night at 8,100 metres on K2 in 1954. Waldemar was the first Brazilian on the summit of K2, in 2000.',
@@ -328,16 +328,17 @@ PERFIS['max-fercondini'] = {'nomes': ['Max'], 'lacos': [
 ]}
 
 PERFIS['madhusudan-deepak-patidar'] = {'nomes': ['Madhusudan'], 'lacos': [
- L('nain-singh-and-kintup', 'paislugar' if False else 'pais',
-   'Exploradores indianos que mediram o Tibete em segredo no século XIX. Madhusudan, também indiano, subiu o Everest pelo lado do Tibete.',
-   'Indian explorers who secretly surveyed Tibet in the 19th century. Madhusudan, also Indian, climbed Everest from the Tibetan side.',
-   'Exploradores indios que midieron el Tíbet en secreto en el siglo XIX. Madhusudan, también indio, subió el Everest por el lado del Tíbet.',
-   'Explorateurs indiens qui mesurèrent le Tibet en secret au XIXe siècle. Madhusudan, indien lui aussi, a gravi l’Everest par le versant tibétain.'),
- L('hillary-and-tenzing', 'lugar',
-   'Fizeram a primeira subida do Everest, em 1953. Madhusudan chegou ao mesmo cume em 21 de maio de 2017.',
-   'They made the first ascent of Everest in 1953. Madhusudan reached the same summit on 21 May 2017.',
-   'Hicieron la primera ascensión al Everest, en 1953. Madhusudan llegó a la misma cima el 21 de mayo de 2017.',
-   'Ils réussirent la première ascension de l’Everest en 1953. Madhusudan atteignit le même sommet le 21 mai 2017.'),
+ L('nain-singh',  # 18/12: era nain-singh-and-kintup (perfil conjunto separado)
+   'paislugar' if False else 'pais',
+   'Explorador indiano que mediu o Tibete em segredo no século XIX. Madhusudan, também indiano, subiu o Everest pelo lado do Tibete.',
+   'Indian explorer who secretly surveyed Tibet in the 19th century. Madhusudan, also Indian, climbed Everest from the Tibetan side.',
+   'Explorador indio que midió el Tíbet en secreto en el siglo XIX. Madhusudan, también indio, subió el Everest por el lado del Tíbet.',
+   'Explorateur indien qui mesura le Tibet en secret au XIXe siècle. Madhusudan, indien lui aussi, a gravi l’Everest par le versant tibétain.'),
+ L('edmund-hillary', 'lugar',  # 18/12: era hillary-and-tenzing (perfil conjunto separado)
+   'Com Tenzing Norgay, fez a primeira subida do Everest, em 1953. Madhusudan chegou ao mesmo cume em 21 de maio de 2017.',
+   'With Tenzing Norgay, he made the first ascent of Everest in 1953. Madhusudan reached the same summit on 21 May 2017.',
+   'Con Tenzing Norgay, hizo la primera ascensión al Everest, en 1953. Madhusudan llegó a la misma cima el 21 de mayo de 2017.',
+   'Avec Tenzing Norgay, il réussit la première ascension de l’Everest en 1953. Madhusudan atteignit le même sommet le 21 mai 2017.'),
  L('hans-meyer', 'lugar',
    'Fez a primeira subida do Kilimanjaro, em 1889. Madhusudan subiu a montanha no fim de 2017.',
    'He made the first ascent of Kilimanjaro in 1889. Madhusudan climbed it at the end of 2017.',
@@ -572,11 +573,11 @@ PERFIS['liz-parkinson'] = {'nomes': ['Liz'], 'lacos': [
 ]}
 
 PERFIS['karina-oliani'] = {'nomes': ['Karina'], 'lacos': [
- L('hillary-and-tenzing', 'lugar',
-   'Fizeram a primeira subida do Everest em 1953, pelo lado sul, via Colo Sul. Karina subiu por esse lado em 2013 e voltou ao cume pelo lado norte em 2017.',
-   'They made the first ascent of Everest in 1953, from the south side via the South Col. Karina climbed that side in 2013 and returned to the summit from the north in 2017.',
-   'Hicieron la primera ascensión del Everest en 1953, por el lado sur, vía el Collado Sur. Karina subió por ese lado en 2013 y volvió a la cima por el lado norte en 2017.',
-   'Ils réussirent la première ascension de l’Everest en 1953, par le versant sud et le col Sud. Karina a suivi ce versant en 2013 et est revenue au sommet par le versant nord en 2017.'),
+ L('edmund-hillary', 'lugar',  # 18/12: era hillary-and-tenzing (perfil conjunto separado)
+   'Com Tenzing Norgay, fez a primeira subida do Everest em 1953, pelo lado sul, via Colo Sul. Karina subiu por esse lado em 2013 e voltou ao cume pelo lado norte em 2017.',
+   'With Tenzing Norgay, he made the first ascent of Everest in 1953, from the south side via the South Col. Karina climbed that side in 2013 and returned to the summit from the north in 2017.',
+   'Con Tenzing Norgay, hizo la primera ascensión del Everest en 1953, por el lado sur, vía el Collado Sur. Karina subió por ese lado en 2013 y volvió a la cima por el lado norte en 2017.',
+   'Avec Tenzing Norgay, il réussit la première ascension de l’Everest en 1953, par le versant sud et le col Sud. Karina a suivi ce versant en 2013 et est revenue au sommet par le versant nord en 2017.'),
  L('reinhold-messner', 'lugar',
    'Subiu sozinho o Everest pela face norte, em 1980. Karina chegou ao cume pelo mesmo lado em 2017.',
    'He climbed Everest solo from the north side in 1980. Karina reached the summit from the same side in 2017.',
@@ -600,11 +601,11 @@ PERFIS['karina-oliani'] = {'nomes': ['Karina'], 'lacos': [
 ]}
 
 PERFIS['gustavo-ziller'] = {'nomes': ['Gustavo'], 'lacos': [
- L('hillary-and-tenzing', 'lugar',
-   'Fizeram a primeira subida do Everest, em 1953. Gustavo chegou ao mesmo cume em 23 de maio de 2021.',
-   'They made the first ascent of Everest in 1953. Gustavo reached the same summit on 23 May 2021.',
-   'Hicieron la primera ascensión al Everest, en 1953. Gustavo llegó a la misma cima el 23 de mayo de 2021.',
-   'Ils réussirent la première ascension de l’Everest en 1953. Gustavo atteignit le même sommet le 23 mai 2021.'),
+ L('edmund-hillary', 'lugar',  # 18/12: era hillary-and-tenzing (perfil conjunto separado)
+   'Com Tenzing Norgay, fez a primeira subida do Everest, em 1953. Gustavo chegou ao mesmo cume em 23 de maio de 2021.',
+   'With Tenzing Norgay, he made the first ascent of Everest in 1953. Gustavo reached the same summit on 23 May 2021.',
+   'Con Tenzing Norgay, hizo la primera ascensión al Everest, en 1953. Gustavo llegó a la misma cima el 23 de mayo de 2021.',
+   'Avec Tenzing Norgay, il réussit la première ascension de l’Everest en 1953. Gustavo atteignit le même sommet le 23 mai 2021.'),
  L('junko-tabei', 'objetivo',
    'Primeira mulher no Everest e a primeira a completar os Sete Cumes, a meta da série de Gustavo.',
    'The first woman on Everest and the first to complete the Seven Summits, the goal of Gustavo’s series.',
