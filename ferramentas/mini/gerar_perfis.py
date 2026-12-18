@@ -40,6 +40,9 @@ JS.append(("'text-variable-anchor':['left','right','top','bottom']", "'text-vari
 # 16/12 v98: com cfg.mg os rótulos são posicionados de oeste para leste (o lugar mais a oeste escolhe primeiro e fica à direita, longe dos botões)
 JS.append(("properties:{n:q.n,t:q.t}", "properties:{n:q.n,t:q.t,x:q.xy[0]}"))
 JS.append(("'text-variable-anchor':['left','top','bottom','right'],", "'text-variable-anchor':['left','top','bottom','right'],'symbol-sort-key':['get','x'],"))
+# 18/12 v121: spec['sk'] = {índice do ponto: chave}; a chave troca a longitude na ordem de posicionamento dos rótulos (q[8])
+JS.append(("z:q[7]}));", "z:q[7],sk:q[8]}));"))
+JS.append(("properties:{n:q.n,t:q.t,x:q.xy[0]}", "properties:{n:q.n,t:q.t,x:(q.sk!=null?q.sk:q.xy[0])}"))
 for a_, b_ in JS:
     if b_ not in src:
         if a_ not in src: print('js (já aplicada e depois modificada):', a_[:40]); continue
@@ -53,6 +56,7 @@ for m in mods:
     e = {'k': 'V', 'nm': 1, 'kt': t, 'pts': [], 'lin': []}
     for i, p in enumerate(sp['pts']['pt']):
         e['pts'].append([round(p[0], 4), round(p[1], 4), {l: sp['pts'][l][i][2] for l in L}, 'cid'])
+        if i in (sp.get('sk') or {}): e['pts'][-1] += [None, None, None, None, sp['sk'][i]]
     # 16/12 (correção de mapas): cada trecho com o próprio nome na legenda (spec['rot'], na ordem de spec['rotas']);
     # sem rot: um trecho só leva o título; vários trechos levam "A → B" quando as duas pontas caem num ponto nomeado,
     # senão só o 1º leva o título (uma única entrada na legenda) e os outros ficam sem nome.
