@@ -1,4 +1,4 @@
-# Menu Serviços (17/12/2026, 22h15–23h20, pedido do Alberto às 22h01)
+# Menu Serviços (17/12/2026, 22h05–22h15, pedido do Alberto às 22h01)
 
 Pedido: "um menu novo de serviços. Nele, por enquanto, vão entrar o Radar WAS e o Alerta WAS. Ele pode vir ali depois de Gente."
 
@@ -9,7 +9,7 @@ Pedido: "um menu novo de serviços. Nele, por enquanto, vão entrar o Radar WAS 
    - `menu-3.26.js` (passo intermediário, só o script) ficou sem uso.
 
 ## Conferido
-- 23h10: /radar no celular (sanfona com Serviços) e no computador (painel Serviços em 2 colunas, cards lado a lado; botão marcado em /radar e /alerta-was); /alerta-was com o texto certo.
+- 22h12: /radar no celular (sanfona com Serviços) e no computador (painel Serviços em 2 colunas, cards lado a lado; botão marcado em /radar e /alerta-was); /alerta-was com o texto certo.
 
 ## Desfazer
 - Voltar o rodapé do site (Custom code > Footer) para `site-footer-antes.html` (menu v3.25 inteiro, inline) e publicar o espelho.
