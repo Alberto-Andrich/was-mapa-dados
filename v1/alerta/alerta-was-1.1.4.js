@@ -1,4 +1,4 @@
-/* Alerta WAS 1.1.4 (18/12/2026 14h38): = 1.1.3 + 2 correções vistas no espelho:
+/* Alerta WAS 1.1.4 (18/12/2026 14h31): = 1.1.3 + 2 correções vistas no espelho:
    1) cards e níveis escondidos pelos filtros continuavam na tela (o display:flex do card vencia o atributo hidden; vinha desde a 1.1.0): regra .aw [hidden]{display:none!important};
    2) quem digitava antes de os dados dos países chegarem via "Nenhum país com esse nome": agora as sugestões aparecem quando os dados chegam.
    Desfazer: no rodapé da página /alerta-was, voltar para alerta-was-1.1.3.js. */
