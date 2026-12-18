@@ -206,3 +206,9 @@ Como usar:
   - Lugar: faixa curta na Home com os alertas mais graves, mais a página própria /alerta-was com todos.
   - Atualização: automática a partir de fontes oficiais (avisos de viagem, USGS, vulcões, furacões, OMS), várias vezes ao dia. Os textos de conflito são revisados pela WAS.
   - Símbolo: ⚠ também nos cards (mapa, listas, busca), além da caixa dentro da página.
+
+## 18/12, 05h40 — respostas do Alberto (antes do dossiê de retorno)
+- RESPONDIDA: a grafia é **Vicente Albanez** (com Z). O que pode ser publicado sobre ele continua aberto.
+- RESPONDIDA: o Radar fica só no menu Serviços (já é assim desde o menu 3.27).
+- ABERTA: quais das 10 ideias de serviço entram na fila (janela de clima; permissões e burocracia; saúde do viajante; plano "se eu não voltar"; diretório de resgate; checklists; calculadoras; parceiros verificados; mural de expedições e companheiros; diário e rastreamento ao vivo). Sugestão enviada: 2 e 3 primeiro, depois 4 e 10.
+- ABERTA: onde fica a página própria do recorde do megaflash (destino nas Grandes Planícies dos EUA ou página fixa nova sobre raios e tempestades em Mundo WAS).
