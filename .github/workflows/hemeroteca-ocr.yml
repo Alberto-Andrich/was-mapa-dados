@@ -1,0 +1,76 @@
+# 18/12/2026 15h50 (Brasília): baixa o texto (OCR) das páginas de jornal listadas em hemeroteca/ocr-pedidos.json
+# para hemeroteca/ocr/<id>.txt. Serve só para a WAS ler a matéria e escrever o resumo do card (nada disto vai ao site).
+# Tipos: alto (XML ALTO da LOC em tile.loc.gov), locjson (JSON da página na loc.gov, acha o ALTO), html (texto bruto da Gallica).
+# Como desfazer: apagar este arquivo, hemeroteca/ocr-pedidos.json e a pasta hemeroteca/ocr.
+name: Hemeroteca OCR
+on:
+  push:
+    branches: [main]
+    paths: ['hemeroteca/ocr-pedidos.json', '.github/workflows/hemeroteca-ocr.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: hemeroteca-ocr
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json, os, re, time, html, urllib.request
+          UA = {'User-Agent': 'Mozilla/5.0 (WAS hemeroteca; github actions)'}
+          def get(u):
+              for t in range(3):
+                  try:
+                      return urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=90).read()
+                  except Exception as e:
+                      print('erro', u[:90], t, e); time.sleep(10 * (t + 1))
+              return None
+          def alto(b):
+              s = b.decode('utf-8', 'replace'); out = []
+              for ln in re.findall(r'<TextLine\b.*?</TextLine>', s, re.S):
+                  out.append(' '.join(html.unescape(w) for w in re.findall(r'CONTENT="([^"]*)"', ln)))
+                  if re.search(r'</TextBlock>', ln): out.append('')
+              s2 = re.sub(r'</TextBlock>', '\n\n', s)
+              blocks = []
+              for bl in re.findall(r'<TextBlock\b.*?</TextBlock>', s, re.S):
+                  lines = [' '.join(html.unescape(w) for w in re.findall(r'CONTENT="([^"]*)"', l)) for l in re.findall(r'<TextLine\b.*?</TextLine>', bl, re.S)]
+                  blocks.append('\n'.join(lines))
+              return '\n\n'.join(blocks)
+          d = json.load(open('hemeroteca/ocr-pedidos.json'))
+          os.makedirs('hemeroteca/ocr', exist_ok=True)
+          for k, v in d.items():
+              f = 'hemeroteca/ocr/' + k + '.txt'
+              if os.path.exists(f) and os.path.getsize(f) > 500: continue
+              txt = None; u = v['u']
+              if v['t'] == 'locjson':
+                  b = get(u)
+                  if b:
+                      m = re.search(rb'(service[:/]ndnp[:/][^"\s]+?\.(?:xml|jp2))', b)
+                      if m:
+                          seg = m.group(1).decode().replace(':', '/').rsplit('.', 1)[0]
+                          u = 'https://tile.loc.gov/storage-services/' + seg + '.xml'; v['t'] = 'alto'
+                          print('achou', k, u)
+                      else: print('sem-segmento', k, b[:200])
+              if v['t'] == 'alto':
+                  b = get(u)
+                  if b and b'<alto' in b[:2000].lower() or (b and b'TextLine' in b): txt = alto(b)
+              elif v['t'] == 'html':
+                  b = get(u)
+                  if b:
+                      s = b.decode('utf-8', 'replace')
+                      s = re.sub(r'(?is)<(script|style).*?</\1>', ' ', s)
+                      s = re.sub(r'(?i)<br\s*/?>|</p>', '\n', s)
+                      txt = html.unescape(re.sub(r'<[^>]+>', ' ', s))
+                      txt = re.sub(r'[ \t]+', ' ', txt)
+              if txt and len(txt) > 500:
+                  open(f, 'w').write(txt); print('ok', k, len(txt))
+              else: print('falhou', k)
+              time.sleep(4)
+          PY
+          git config user.name "WAS hemeroteca"; git config user.email "actions@users.noreply.github.com"
+          git add hemeroteca/ocr; git diff --cached --quiet && exit 0
+          git commit -m "Hemeroteca: OCR $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done; exit 1
