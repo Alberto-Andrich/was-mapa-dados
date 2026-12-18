@@ -11,21 +11,21 @@
 Pesquisa completa (23 de 23).
 Nota: travel.state.gov recusou a consulta de Burquina Faso; gov.uk respondeu bem.
 
-## Lote 2 (18/12, 09h00; fonte: gov.uk/foreign-travel-advice)
+## Lote 2 (18/12, 08h56; fonte: gov.uk/foreign-travel-advice)
 - **Haiti** (atualizado 10/12/2025, válido em 18/12/2026): desaconselha qualquer viagem ao país todo; segurança muito instável; sem diplomatas britânicos no país (atendimento pela embaixada na República Dominicana).
 - **Iraque** (atualizado 18/11/2026): nenhuma viagem a Kirkuk, Ninawa, Salah al-Din, Sadr City e partes de Anbar e Diyala e das fronteiras com Irã, Arábia Saudita e Kuwait; só o essencial no resto do centro e do sul (Bagdá fora de Sadr City, Basra, Najaf, Karbala) e na Região do Curdistão. Motivos: conflito regional desde o início de 2026, ameaças do Irã a alvos ligados aos EUA e a Israel, ataques e retaliações; voos cancelados e espaço aéreo fechado.
 - **Irã** (atualizado 18/11/2026): desaconselha qualquer viagem ao país todo; alto risco de prisão e detenção de britânicos e binacionais; conflito regional desde o início de 2026; danos à infraestrutura, possível fechamento de fronteiras e aeroportos, internet limitada.
 - **Coreia do Norte** (atualizado 10/12/2025, válido em 07/12/2026): o Reino Unido desaconselha viagens que não sejam essenciais (não "qualquer viagem"); tensão alta na península; detenções de estrangeiros; embaixada britânica fechada; fronteiras quase fechadas desde 2020; sem internet nem celular. (O nível máximo no Alerta vem do aviso dos EUA, que proíbe o uso do passaporte americano para lá; conferir.)
 - **Líbano** (atualizado 15/12/2026): nenhuma viagem a partes de Beirute e subúrbios do sul, partes do Monte Líbano, todo o Sul e Nabatieh, partes do Beqaa, Baalbek-Hermel e Akkar e os 12 campos de refugiados palestinos; só o essencial no resto de Beirute, outras partes do Beqaa e Baalbek-Hermel e a região de Trípoli. Motivos: conflito intensificado desde março (ataques aéreos israelenses e foguetes), cessar-fogo de junho sem fim dos combates, protestos com bloqueio de estradas (inclusive para o aeroporto).
 
-## Lote 3 (18/12, 09h05; gov.uk)
+## Lote 3 (18/12, 08h57; gov.uk)
 - **Líbia** (atualizado 21/07/2026): nenhuma viagem à maior parte do país; só o essencial em Trípoli, Benghazi, Al-Bayda, Derna, Misrata e Jebel Akhdar (estradas entre Al-Maqrun e Al-Tamimi). A página remete os motivos a "Riscos regionais" (falta ler).
 - **Mali** (atualizado 10/07/2026): nenhuma viagem ao país todo, inclusive Bamako; bloqueios do JNIM em estradas do sul e do oeste (caminhões de combustível, postos de controle); atentados nas rodovias; alto risco de sequestro.
 - **Mianmar** (atualizado 04/08/2026): nenhuma viagem aos estados Chin, Kachin, Kayah, Kayin, Mon e Rakhine, regiões Sagaing e Magway, norte do Shan e de Mandalay, quase todo Tanintharyi e Bago a leste da via expressa Yangon-Mandalay; só o essencial no sul e leste do Shan, Mandalay, sul de Tanintharyi, resto de Bago e 7 distritos de Ayeyarwady. Conflito cada vez mais instável; o regime militar pode impor restrições a qualquer hora.
 - **Níger** (atualizado 23/10/2026): nenhuma viagem ao país todo, inclusive Niamey; mais sequestros de estrangeiros em 2026; risco de atentados (ataques perto do palácio e do aeroporto de Niamey); instabilidade desde o golpe de julho de 2023.
 - **Rússia** (atualizado 01/12/2026): nenhuma viagem ao país todo; invasão da Ucrânia (drones, defesa aérea, voos interrompidos); poucos voos de volta; risco de detenção; risco alto de atentados nas grandes cidades; binacionais de 18 a 30 anos sujeitos a alistamento.
 
-## Lote 4 (18/12, 09h10; gov.uk, salvo Uganda)
+## Lote 4 (18/12, 08h58; gov.uk, salvo Uganda)
 - **Sudão** (atualizado 11/05/2026): nenhuma viagem, inclusive Cartum, por causa do conflito militar (cessar-fogos rompidos várias vezes); só o essencial no Triângulo de Hala'ib e em Bir Tawil; embaixada britânica fechada, sem retiradas.
 - **Somália** (atualizado 04/06/2026): nenhuma viagem, inclusive à Somalilândia, salvo Awdal, Maroodijeh e Sahil (só o essencial); grupos terroristas e violência; mais combates entre al-Shabaab e o governo perto de Mogadíscio.
 - **Sudão do Sul** (atualizado 25/08/2026): nenhuma viagem ao país todo; violência armada e crime; situação política imprevisível; aeroporto de Juba e espaço aéreo podem fechar; ebola na região.
