@@ -12,3 +12,4 @@
 - 15h26: Clark ES criado. Falta Clark FR.
 - 15h27: Clark FR criado. CLARK COMPLETO NO CMS. Próximo: mini mapa v117.
 - 15h32: mini mapa v117 no Worker; rodapé v116→v117 gravado e conferido; espelho publicado (b60ce6ba). LEIA ## 33 e ENTRADAS escritos. Falta: conferir Lewis PT e Clark PT (claro e escuro).
+- 15h34: conferido Clark PT no claro escolhido e no escuro (navegador na nuvem; o embutido não respondeu). DUPLA LEWIS E CLARK CONCLUÍDA. Chat grande: dossiê 1534 e prompt gerados; próximo chat começa pela hemeroteca.
