@@ -7,3 +7,4 @@
 - 13h22: rascunhos PT criados: Hillary 6b255da443f9f04afcabe42b (foto 6b255da343f9f04afcabe421), Tenzing 6b255da443f9f04afcabe42d (foto 6b255da443f9f04afcabe427). foto.json salvos, build refeito. Próximo: PT completo.
 - 13h24: Hillary PT completo, isDraft false. (sha256 no corpo: recusado de novo.) Próximo: Hillary EN, ES, FR; depois Tenzing PT/EN/ES/FR.
 - 13h25: Hillary EN criado. Faltam Hillary ES, FR; Tenzing PT/EN/ES/FR.
+- 13h26: Hillary ES criado. Falta Hillary FR; depois Tenzing PT/EN/ES/FR.
