@@ -305,3 +305,13 @@ Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
 - Mini mapa v110 = v109 + Eustace (commit 0c093ab). Rodapé do modelo de v109 para v110 às 21h22, releitura igual (backup: backup-webflow/eustace-v110-2026-12-17/).
 - Conferido às 21h27 no navegador da nuvem, só a página PT: texto, foto, legendas, links e botões certos.
 - Desfazer: isDraft true no item (4 línguas); rodapé de volta para v109; arquivos pelo git.
+
+## 29. Bertrand Piccard e Brian Jones (dupla, 18/12)
+- Dois perfis separados, ligados entre si (regra das duplas), categoria Aviação: Piccard item 6b252a84deeb1b0d9b4c3fc6 (bertrand-piccard), Jones item 6b252a84deeb1b0d9b4c3fc8 (brian-jones). Rascunhos PT às 09h43 (foto ao CDN); Piccard completo em 4 línguas às 09h45–09h48 (chat WAS Inicial 06); Jones completo em 4 línguas às 09h59–10h02 (chat WAS Inicial 07). Espelho publicado às 10h07 (publishTaskId 18e175dc-cc64-4685-b695-4e0c2bef7fe2).
+- Geradores: ferramentas/exploradores/perfis/bpiccard.py, bjones.py e dupla_piccard_jones.py (seção da dupla nos dois). Payloads: backup-webflow/exploradores-2026-12-13/{bertrand-piccard,brian-jones}-{pt,en,es,fr}.json e *-foto.json.
+- Fotos do Commons (linhas 117–120 de commons-recortes.txt): "Bertrand Piccard, 2018 (cropped).jpg" (bpiccard-retrato), a gôndola do Breitling Orbiter 3 no Udvar-Hazy (Flickr 51265636245), "Brian Jones 1999.jpg" e "Bertrand Piccard and Brian Jones.jpg" (John Mathew Smith, CC BY-SA 2.0). Créditos e links "Ver no Commons" em cada perfil.
+- Certezas: a longitude da linha de chegada (9°12′ O na Wikipédia; 9°27′ O na Scientific American, 1999) e a data do convite a Jones em "Não confirmado"; a distância (40.814 km homologados pela FAI x 45.755 km percorridos) em "Especulação", como depende do critério.
+- Mapas: só pontos (Bristol, Château-d'Œx, Mauritânia, pouso no Egito, Udvar-Hazy no de Jones).
+- Mini mapa v113 = v112 + os dois (commit 6071e00). Rodapé do modelo de exploradores de v112 para v113 às 10h06: relido antes (igual ao backup do v112), gravado, relido depois (igual ao arquivo). Backup: backup-webflow/piccard-jones-v113-2026-12-18/.
+- Conferido às 10h09 no navegador, só a página PT de Jones: texto, 3 imagens carregadas, mini mapa interativo ativo; temas claro e escuro legíveis (cards de certezas: texto #1a1d21 sobre branco no claro).
+- Desfazer: isDraft true nos dois itens (4 línguas); rodapé de volta para v112 (rodape-template-antes.html); arquivos pelo git.
