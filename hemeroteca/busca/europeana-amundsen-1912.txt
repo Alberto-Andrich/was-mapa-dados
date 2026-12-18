@@ -1,0 +1,2 @@
+HTTP 200 application/json;charset=UTF-8
+{"apikey":"api2demo","success":true,"requestNumber":999,"itemsCount":0,"totalResults":0,"items":[]}
