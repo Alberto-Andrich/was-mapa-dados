@@ -65,29 +65,32 @@ TODOS = [(k, v, v.bounds) for k, v in geo.items()]
 QUADROS = {'Africa': (-20, -36, 54, 38), 'Europe': (-25, 34, 46, 72), 'Asia': (25, -12, 150, 56),
            'North America': (-170, 5, -50, 76), 'South America': (-84, -57, -33, 14), 'Oceania': (110, -50, 195, 2),
            'Antarctica': (-180, -90, 180, -60)}
-ESPECIAL = {}
-SEM_QUADRO = {'ru'}  # a Rússia ocupa o quadro inteiro e o quadro cobriria o Extremo Oriente
+ESPECIAL = {'ru': (-12, 0, 192, 82)}  # 18/12 16h15 (Alberto): a Rússia ganha o quadro da Eurásia (Chukotka somada de 360°)
+SEM_QUADRO = set()
+POS_QUADRO = {'ru': (78, 'baixo', 56)}  # x, posição e largura do quadro: na Rússia vai embaixo, sobre a Mongólia e a China, para não cobrir o país
 from shapely import affinity
-def desloca(g):  # para a Oceania: hemisfério oeste somado de 360°
-    return unary_union([affinity.translate(p, 360, 0) if p.centroid.x < 0 else p for p in partes(g)])
+def desloca(g, lim=0):  # para a Oceania: hemisfério oeste somado de 360° (Rússia: só a oeste de -100°)
+    return unary_union([affinity.translate(p, 360, 0) if p.centroid.x < lim else p for p in partes(g)])
 TERRA_Q = {}
 def quadro_cont(c, g, rp):
     ct = cont.get(c, '')
     q = ESPECIAL.get(c) or QUADROS.get(ct)
     if not q or ct == 'Antarctica' or c in SEM_QUADRO: return ''
-    ox = ct == 'Oceania' and c not in ESPECIAL
+    ox = (ct == 'Oceania' and c not in ESPECIAL) or c == 'ru'
     lo0, la0, lo1, la1 = q
-    QW = 70.0; csq = max(0.35, math.cos(math.radians((la0 + la1) / 2)))
+    QW = POS_QUADRO[c][2] if c in POS_QUADRO else 70.0; csq = max(0.35, math.cos(math.radians((la0 + la1) / 2)))
     QH = min(58.0, QW * (la1 - la0) / ((lo1 - lo0) * csq))
     kx, ky = QW / (lo1 - lo0), QH / (la1 - la0)
     X0, Y0 = W - QW - 5, 5
+    if c in POS_QUADRO: X0, Y0 = POS_QUADRO[c][0], H - QH - 4
     pj = lambda x, y: (X0 + (x - lo0) * kx, Y0 + (la1 - y) * ky)
     qb = box(lo0, la0, lo1, la1)
     if q not in TERRA_Q:
-        gs = [desloca(v) if ox else v for _k, v, _b in TODOS]
+        lim = -100 if c == 'ru' else 0
+        gs = [desloca(v, lim) if ox else v for _k, v, _b in TODOS]
         terra = unary_union([x.intersection(qb) for x in gs if x.intersects(qb)])
         TERRA_Q[q] = caminho(terra.simplify((la1 - la0) / QH * 0.7, preserve_topology=True), pj)
-    gg = desloca(g) if ox else g
+    gg = (desloca(g, -100 if c == 'ru' else 0)) if ox else g
     alvo = gg.intersection(qb).simplify((la1 - la0) / QH * 0.4, preserve_topology=True)
     px, py = (rp.x + 360 if ox and rp.x < 0 else rp.x), rp.y
     ax, ay = pj(px, py)
@@ -100,10 +103,13 @@ def quadro_cont(c, g, rp):
 pontos = {}
 n = 0
 for c, g in geo.items():
+    if c == 'ru':  # 18/12 16h15: a Rússia cruza 180°; soma 360° na Chukotka e enquadra justo (pedido do Alberto: a Rússia grande, a África fora)
+        g = unary_union([affinity.translate(p, 360, 0) if p.centroid.x < -100 else p for p in partes(g)])
     ps = sorted(partes(g), key=lambda p: -p.area)
     maior = ps[0]
     cx0 = maior.centroid.x
     sel = [p for p in ps if p.area >= 0.1 * maior.area and abs(p.centroid.x - cx0) <= 40]
+    if c == 'ru': sel = ps  # todas as ilhas (Terra de Francisco José, Kaliningrado)
     minx = min(p.bounds[0] for p in sel); miny = min(p.bounds[1] for p in sel)
     maxx = max(p.bounds[2] for p in sel); maxy = max(p.bounds[3] for p in sel)
     rp = maior.representative_point()
@@ -111,10 +117,12 @@ for c, g in geo.items():
     latc = (miny + maxy) / 2
     cs = max(0.25, math.cos(math.radians(latc)))
     pw = (maxx - minx) * cs; ph = (maxy - miny)
-    pw, ph = max(pw * 1.85, 9.0), max(ph * 1.85, 9.0 * H / W)
+    fol = 1.04 if c == 'ru' else 1.85
+    pw, ph = max(pw * fol, 9.0), max(ph * fol, 9.0 * H / W)
     if pw / ph > W / H: ph = pw * H / W
     else: pw = ph * W / H
     lx, ly = (minx + maxx) / 2 + 0.08 * pw / cs, (miny + maxy) / 2 + 0.05 * ph
+    if c == 'ru': lx, ly = (minx + maxx) / 2, maxy + 0.6 - ph / 2  # o país encostado no alto; embaixo, a faixa da Mongólia e da China
     x0, x1 = lx - pw / cs / 2, lx + pw / cs / 2
     y0, y1 = ly - ph / 2, ly + ph / 2
     if y1 > 85: y0, y1 = y0 - (y1 - 85), 85
@@ -124,7 +132,13 @@ for c, g in geo.items():
     quadro = box(x0, y0, x1, y1)
     tol = (y1 - y0) / H * 0.6
     viz = []
-    for c2, g2, b2 in TODOS:
+    VZ = TODOS
+    if c == 'ru':
+        VZ = []
+        for c2, g2, b2 in TODOS:
+            g3 = unary_union([affinity.translate(p, 360, 0) if p.centroid.x < -100 else p for p in partes(g2)]) if b2[0] < -100 else g2
+            VZ.append((c2, g3, g3.bounds))
+    for c2, g2, b2 in VZ:
         if c2 == c or b2[2] < x0 or b2[0] > x1 or b2[3] < y0 or b2[1] > y1 or not g2.intersects(quadro): continue
         try: viz.append(g2.intersection(quadro).simplify(tol, preserve_topology=True))
         except Exception: pass
