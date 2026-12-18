@@ -214,6 +214,10 @@ def _():
 
 # ---------- OMS ----------
 DOENCA = {
+ 'arboviral': ['Arboviroses (chikungunya, dengue e zika)', 'Arboviral diseases (chikungunya, dengue, Zika)', 'Arbovirosis (chikungunya, dengue y zika)', 'Arboviroses (chikungunya, dengue et Zika)'],
+ 'bundibugyo': ['Doença do Ebola (vírus Bundibugyo)', 'Ebola disease (Bundibugyo virus)', 'Enfermedad del Ébola (virus Bundibugyo)', 'Maladie à virus Ebola (virus Bundibugyo)'],
+ 'h5n1': ['Gripe aviária A(H5N1)', 'Avian influenza A(H5N1)', 'Gripe aviar A(H5N1)', 'Grippe aviaire A(H5N1)'],
+ 'vaccine-derived polio': ['Poliovírus derivado da vacina', 'Vaccine-derived poliovirus', 'Poliovirus derivado de la vacuna', 'Poliovirus dérivé d’une souche vaccinale'],
  'cholera': ['Cólera', 'Cholera', 'Cólera', 'Choléra'], 'mpox': ['Mpox', 'Mpox', 'Mpox', 'Mpox'], 'marburg': ['Doença pelo vírus de Marburgo', 'Marburg virus disease', 'Enfermedad por el virus de Marburgo', 'Maladie à virus de Marburg'],
  'ebola': ['Doença pelo vírus Ebola', 'Ebola virus disease', 'Enfermedad por el virus del Ébola', 'Maladie à virus Ebola'], 'dengue': ['Dengue', 'Dengue', 'Dengue', 'Dengue'],
  'yellow fever': ['Febre amarela', 'Yellow fever', 'Fiebre amarilla', 'Fièvre jaune'], 'avian influenza': ['Gripe aviária', 'Avian influenza', 'Gripe aviar', 'Grippe aviaire'],
@@ -236,6 +240,8 @@ def _():
         log('  OMS título:', t)
         partes = re.split(r'\s*[–—-]\s+|\s+[–—-]\s*', t, maxsplit=1)
         doenca, lugar = (partes + [''])[:2]
+        if not lugar and ',' in t:
+            doenca, lugar = [x.strip() for x in t.split(',', 1)]
         c = [x for x in [iso(y) for y in re.split(r',| and ', lugar)] if x]
         nomes = next((n for k, n in DOENCA.items() if k in doenca.lower()), None)
         if not nomes:
@@ -302,6 +308,14 @@ def _():
         AV.setdefault(c, {})['uk'] = (nv, 'https://www.gov.uk' + base); n += 1
     log('  Reino Unido com alerta:', n, 'de', len(ok))
 
+_vistos = set(); _novos = []
+for x in ITENS:
+    if x['t'] == 'epidemia':
+        k = (x['tit'][1].split(':')[0], tuple(sorted(x['p'])) or x['tit'][1])
+        if k in _vistos: continue
+        _vistos.add(k)
+    _novos.append(x)
+ITENS[:] = _novos
 CONF = {}
 try: CONF = json.load(open(P('v1/alerta/conflitos.json'))).get('paises', {})
 except Exception: pass
