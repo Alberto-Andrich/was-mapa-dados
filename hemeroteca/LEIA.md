@@ -57,7 +57,7 @@ Pedidos do Alberto às 15h16 e 15h18: cada cartão conta o que a notícia diz; o
 ### Desfazer
 Voltar a página para o script `wasacervojornais` 1.0.2 (add_page_script) e publicar; os dados novos são compatíveis com a 1.0.2.
 
-## 1.2.0 (dados): jornais do mundo, lote 02 (18/12/2026, 19h00, Brasília)
+## 1.2.0 (dados): jornais do mundo, lote 02 (18/12/2026, 18h12, Brasília)
 Pedido do Alberto às 15h40: jornais do mundo todo, com resumo nas 4 línguas e direitos conferidos. A página continua no script `wasacervojornais` 1.1.0 (os dados novos são compatíveis; só o `jornais.json` mudou, v1.2.0, com `hl` próprio).
 - **Acervos testados** (workflow `.github/workflows/hemeroteca-busca.yml`, que grava as respostas em `busca/`; lista em `busca-pedidos.json`):
   - funcionam: Delpher/KB (Holanda, API SRU), Deutsches Zeitungsportal/DDB (Alemanha, índice Solr + ficha por edição), Nasjonalbiblioteket (Noruega, API + ALTO), LOC (EUA);
