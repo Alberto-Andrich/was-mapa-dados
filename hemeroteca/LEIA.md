@@ -46,3 +46,13 @@ Pedido do Alberto às 23h05: "implementar essa página e conectar no menu Conte�
 - Ficaram sem imagem (a leitura falhou por limite de acesso): The Sun 09/03/1912 (sn83030272), The Sun 01/06/1916 (sn83030272), The Sun 04/09/1916 (sn83030431) e L’Italia 08/03/1912 (sn85066408). Seguem com o cabeçalho desenhado; tentar de novo depois.
 - Direitos: Chronicling America, domínio público ou sem restrição conhecida; crédito "Library of Congress, Chronicling America" já está na página.
 - Desfazer: apagar `imagens-loc.json` e rodar `python3 hemeroteca/gerar_jornais.py` (ou voltar `v1/acervo/jornais.json` para `backup-webflow/jornais-seo-2026-12-18/jornais-antes-imagens.json`).
+
+## 1.1.0: resumos, modos e busca (18/12/2026, 16h30, Brasília)
+Pedidos do Alberto às 15h16 e 15h18: cada cartão conta o que a notícia diz; organizar por tema e por data, com seletor; campo de busca; e (15h40) buscar jornais do mundo todo.
+- **OCR**: workflow `.github/workflows/hemeroteca-ocr.yml` baixa o texto (ALTO) das páginas da LOC listadas em `ocr-pedidos.json` para `ocr/`. A Gallica recusa o GitHub Actions (403) e o acesso automático pelo navegador foi barrado: os 12 cartões franceses seguem com a nota "A WAS ainda não leu esta matéria" (pergunta no fim da fila).
+- **Resumos**: `resumos.py`, 16 páginas da LOC, nas 4 línguas, escritos a partir do OCR, com a manchete impressa (`h`) quando legível. Onde o jornal erra (Herald 1912: "Scott também está lá"; "terceira tentativa" do Yelcho, que foi a quarta), o resumo diz.
+- **Correções achadas no OCR**: a Evening Star 29/12/1913 p. 2 e o Golden Valley Chronicle 08/09/1916 p. 3 mostravam a imagem da capa (arquivo errado no `imagens-loc.json`: 0595→0596 e 1160→1162; imagens refeitas pelo workflow). A Washington Herald 29/12/1913 p. 8 saiu da coleção: o "Shackleton" da página é um cavalo de corrida. Agora são 28 páginas.
+- **Página**: `v1/acervo/jornais-pagina-1.1.0.js` (script registrado `wasacervojornais` 1.1.0, aplicado no rodapé da página 6b24966343e5a0682f03e1c2 no lugar da 1.0.2): seletor Por tema (temas "A corrida ao Polo Sul" e "Shackleton e o Endurance", com os momentos dentro) / Por data (linha do tempo por mês, com o momento em cada cartão; `?modo=data`); busca sem acento por jornal, cidade, país, língua, data, ano, pessoa e texto do resumo (`?q=`). Testada no Chrome local (claro, escuro, EN, FR, 390 px) e no espelho publicado às 16h30 (escuro e claro escolhido).
+- `jornais.json` v1.1.0: campos novos `temas`, `tm` (tema do momento), `r` (resumo), `h` (manchete).
+### Desfazer
+Voltar a página para o script `wasacervojornais` 1.0.2 (add_page_script) e publicar; os dados novos são compatíveis com a 1.0.2.
