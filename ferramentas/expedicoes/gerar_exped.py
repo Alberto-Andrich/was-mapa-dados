@@ -47,7 +47,7 @@ def mm_cfg(P):
     for i, p_ in enumerate(sp['pts']['pt']):
         e_['pts'].append([round(p_[0], 4), round(p_[1], 4), {l: sp['pts'][l][i][2] for l in L4}, 'cid'])
     for j, r in enumerate(sp['rotas']):
-        e_['lin'].append({'c': COR[j % 4], 't': 'line', 'p': [[round(x, 4), round(y, 4)] for x, y in r], 'n': (sp.get('rot') or [kt] * len(sp['rotas']))[j]})
+        e_['lin'].append({'c': (sp.get('cores') or COR)[j % len(sp.get('cores') or COR)], 't': 'line', 'p': [[round(x, 4), round(y, 4)] for x, y in r], 'n': (sp.get('rot') or [kt] * len(sp['rotas']))[j]})
     if sp.get('pl'): e_['pl'] = 1
     elif sp.get('bbox'): e_['bb'] = list(sp['bbox'])
     return e_
