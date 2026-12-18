@@ -123,3 +123,8 @@ George Mallory.jpg | 0,0,1,1 | mallory-1921
 1922 Everest expedition at Base Camp.jpg | 0,0,1,1 | everest-1922-base
 AndrewIrvine.jpg | 0,0,1,1 | irvine-retrato
 Naar den Hoogsten Top der Aarde (8865915647).jpg | 0.537,0.240,0.961,0.662 | mallory-irvine-folheto
+Collections Musée National du Sport. Collections Tenues et accessoires. Montre-Herzog, Maurice - btv1b109504470.jpg | 0,0,1,1 | herzog-relogio
+Maharadjah du Népal, Herzog et de Noyelle-cropped.jpg | 0,0,1,1 | herzog-maraja
+View on Annapurna I, sickle centre and Tilicho .jpg | 0,0,1,1 | annapurna-foice
+Lachenal annecy 2.jpg | 0,0,1,1 | lachenal-pedra-annecy
+Louis Lachenal tomb.JPG | 0,0,1,1 | lachenal-tumulo
