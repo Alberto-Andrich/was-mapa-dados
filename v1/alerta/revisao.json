@@ -1,0 +1,238 @@
+{
+ "atualizado": "2026-12-18T00:20:45Z",
+ "sem_texto_revisado": [
+  {
+   "p": "af",
+   "nome": "Afeganistão",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.afg.html"
+    }
+   ]
+  },
+  {
+   "p": "bf",
+   "nome": "Burquina Faso",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bfa.html"
+    }
+   ]
+  },
+  {
+   "p": "by",
+   "nome": "Bielorrússia",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html"
+    }
+   ]
+  },
+  {
+   "p": "cd",
+   "nome": "República Democrática do Congo",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cod.html"
+    }
+   ]
+  },
+  {
+   "p": "cf",
+   "nome": "República Centro-Africana",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.caf.html"
+    }
+   ]
+  },
+  {
+   "p": "ht",
+   "nome": "Haiti",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hti.html"
+    }
+   ]
+  },
+  {
+   "p": "iq",
+   "nome": "Iraque",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.irq.html"
+    }
+   ]
+  },
+  {
+   "p": "ir",
+   "nome": "Irã",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.irn.html"
+    }
+   ]
+  },
+  {
+   "p": "kp",
+   "nome": "Coreia do Norte",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.prk.html"
+    }
+   ]
+  },
+  {
+   "p": "lb",
+   "nome": "Líbano",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lbn.html"
+    }
+   ]
+  },
+  {
+   "p": "ly",
+   "nome": "Líbia",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lby.html"
+    }
+   ]
+  },
+  {
+   "p": "ml",
+   "nome": "Mali",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mli.html"
+    }
+   ]
+  },
+  {
+   "p": "mm",
+   "nome": "Mianmar",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mmr.html"
+    }
+   ]
+  },
+  {
+   "p": "ne",
+   "nome": "Níger",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ner.html"
+    }
+   ]
+  },
+  {
+   "p": "ru",
+   "nome": "Rússia",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.rus.html"
+    }
+   ]
+  },
+  {
+   "p": "sd",
+   "nome": "Sudão",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sdn.html"
+    }
+   ]
+  },
+  {
+   "p": "so",
+   "nome": "Somália",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.som.html"
+    }
+   ]
+  },
+  {
+   "p": "ss",
+   "nome": "Sudão do Sul",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ssd.html"
+    }
+   ]
+  },
+  {
+   "p": "sy",
+   "nome": "Síria",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.syr.html"
+    }
+   ]
+  },
+  {
+   "p": "td",
+   "nome": "Chade",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tcd.html"
+    }
+   ]
+  },
+  {
+   "p": "ua",
+   "nome": "Ucrânia",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ukr.html"
+    }
+   ]
+  },
+  {
+   "p": "ug",
+   "nome": "Uganda",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.uga.html"
+    }
+   ]
+  },
+  {
+   "p": "ye",
+   "nome": "Iêmen",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.yem.html"
+    }
+   ]
+  }
+ ],
+ "doencas_sem_traducao": [
+  "WHO’s Global Public Health Intelligence Activities"
+ ]
+}
