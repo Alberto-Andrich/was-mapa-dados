@@ -1,0 +1,70 @@
+HTTP 200 text/html; charset=utf-8
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Sicherheits&uuml;berpr&uuml;fung</title>
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<style type="text/css">
+    html { width: 100%; background-color: #eeeeec; }
+    .full {
+        background: url(/gfx/ONB_Logo_rgb_210px.png) scroll top right no-repeat;
+        background-color: #fff;
+        background-origin: padding-box;
+        border: 1px solid #990000;
+		border-top-left-radius:10px;
+		border-top-right-radius:10px;
+        color:black;
+        width: 782px;
+        margin: 50px  auto 0 auto;
+        padding: 50px;
+    }
+    .popup {
+        background: url(/gfx/ONB_Logo_rgb_210px.png) scroll top right no-repeat;
+        background-color: #fff;
+        background-origin: padding-box;
+        border: 1px solid #990000;
+		border-top-left-radius:10px;
+		border-top-right-radius:10px;
+        width: 475px;
+        color:black;
+    }
+   .box { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); text-align: center; }
+    </style>
+</head>
+<body class="full" >
+    <div class="box">
+        <h2>Sicherheits&uuml;berpr&uuml;fung</h2>
+        <h5>Sie werden dann zur Zielseite weitergeleitet!<br />
+        You’ll be redirected to the target page shortly!</h5>
+        
+        <!--<form method="POST">
+			<input type="hidden" id="url" name="url" value="https://anno.onb.ac.at/cgi-content/annoshow?text=nfp%7C19120308%7C1" />
+            <div class="cf-turnstile"
+				data-sitekey="0x4AAAAAAEG5V9xYenKKQ1Fy"
+				data-callback="onTurnstileSuccess"></div>
+            <button type="submit">Weiter</button>
+        </form>-->
+
+        <!-- Das Turnstile Widget mit Callback-Funktion -->
+        <div class="cf-turnstile"
+             data-sitekey="0x4AAAAAAEG5V9xYenKKQ1Fy"
+             data-callback="onTurnstileSuccess"></div>
+    </div>
+
+    <script>
+        // Diese Funktion wird aufgerufen, sobald Turnstile den Nutzer als Mensch bestätigt
+        function onTurnstileSuccess(token) {
+            // Aktuelle Parameter aus der URL auslesen (z.B. ?id=123&typ=rechnung)
+            const urlParams = new URLSearchParams(window.location.search);
+
+            // Das Turnstile-Token zu den Parametern hinzufügen
+            urlParams.append('cf-turnstile-response', token);
+
+            // Automatische Weiterleitung an Ihr CGI-Skript mit allen Parametern
+            window.location.href = window.location.href + "&cf-turnstile-response=" + token;
+        }
+    </script>
+
+</body>
+</html>
