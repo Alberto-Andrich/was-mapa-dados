@@ -33,7 +33,7 @@ P = dict(
  headline=L('Apollo 10: o ensaio geral do pouso na Lua', 'Apollo 10: the dress rehearsal for the Moon landing', 'Apolo 10: el ensayo general del alunizaje', 'Apollo 10 : la répétition générale de l’alunissage'),
  ini='1969-05-18', fim='1969-05-26',
  lugar=L('Lua e oceano Pacífico', 'The Moon and the Pacific Ocean', 'La Luna y el océano Pacífico', 'La Lune et l’océan Pacifique'),
- sameAs=['https://en.wikipedia.org/wiki/Apollo_10', 'https://www.wikidata.org/wiki/Q190948'],
+ sameAs=['https://en.wikipedia.org/wiki/Apollo_10', 'https://pt.wikipedia.org/wiki/Apollo_10'],
  lead=L('Dois meses antes de Armstrong pisar na Lua, três astronautas fizeram tudo o que a [[Apollo 11|/historic-expeditions/apollo-11]] faria, menos pousar. Testaram o módulo lunar a poucos quilômetros do solo, abriram caminho para o pouso e, na volta, entraram na atmosfera mais depressa do que qualquer ser humano antes ou depois deles.',
          'Two months before Armstrong set foot on the Moon, three astronauts did everything [[Apollo 11|/historic-expeditions/apollo-11]] would do, except land. They tested the lunar module a few kilometres above the surface, cleared the way for the landing and, on the way home, hit the atmosphere faster than any human being before or since.',
          'Dos meses antes de que Armstrong pisara la Luna, tres astronautas hicieron todo lo que haría el [[Apolo 11|/historic-expeditions/apollo-11]], menos alunizar. Probaron el módulo lunar a pocos kilómetros del suelo, abrieron el camino al alunizaje y, al volver, entraron en la atmósfera más rápido que ningún ser humano antes o después.',

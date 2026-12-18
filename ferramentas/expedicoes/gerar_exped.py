@@ -72,7 +72,7 @@ def corpo(P, lang, img_main, img_sec, map_url):
     cards = ''
     for i, key in enumerate(('confirmado', 'nao', 'espec')):
         cards += f"<div class='dw-card'><h3 class='dw-card-h'>{B['cc'][i]}</h3>" + ''.join(f"<p class='dw-card-p'>{e(x, lang)}</p>" for x in t(P['certezas'][key], lang)) + "</div>"
-    h.append(f"<div class='{cls()}' id='certezas'><div class='dw-wrap'><h2 class='dw-h2'>{B['cert']}</h2>{p(B['certi'].format(n=t(P['nome_curto'], lang)))}<div class='dw-cards'>{cards}</div></div></div>")
+    h.append(f"<div class='{cls()}' id='certezas'><div class='dw-wrap'><h2 class='dw-h2'>{B['cert']}</h2>{p(re.sub(r'au sujet de ([AEIOUÉH])', r'au sujet d’\1', B['certi'].format(n=t(P['nome_curto'], lang))))}<div class='dw-cards'>{cards}</div></div></div>")
     h.append(f"<div class='{cls()}' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>{e(t(P['mapa']['h2'], lang), lang)}</h2>{p(t(P['mapa']['txt'], lang))}<figure class='dw-fig-map' data-mm='{a(json.dumps(mm_cfg(P), ensure_ascii=False, separators=(",", ":")))}'><img src='{map_url}' loading='lazy' alt='{a(t(P['mapa']['alt'], lang))}' class='dw-img'><figcaption class='dw-cap dw-cap'>{e(t(P['mapa']['cap'], lang), lang)}</figcaption></figure></div></div>")
     h.append(f"<div class='{cls()}' id='numeros'><div class='dw-wrap'><h2 class='dw-h2'>{B['num']}</h2><div class='dw-stats'>" + ''.join(f"<div class='dw-stat'><div class='dw-stat-n'>{e(t(a_, lang), lang)}</div><div class='dw-stat-t'>{e(t(b_, lang), lang)}</div></div>" for a_, b_ in P['stats']) + "</div></div></div>")
     qc = ''
