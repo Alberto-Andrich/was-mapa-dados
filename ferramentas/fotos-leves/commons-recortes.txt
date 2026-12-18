@@ -138,3 +138,5 @@ Lewis and clark-expedition.jpg | 0,0,1,1 | lewis-clark-russell
 Walter harper.jpg | 0,0,1,1 | harper-retrato
 Picture of Rev. Hudson Stuck.jpg | 0,0,1,1 | stuck-retrato
 Ascent of McKinley 01.jpg | 0,0,1,1 | harper-stuck-muldrow
+Susi and Chuma, Africa, ca.1870-ca.1900 (imp-cswc-GB-237-CSWC47-LS16-055).jpg | 0,0,1,1 | susi-chuma-cswc
+Hut at Ilala, Africa, 1873 (imp-cswc-GB-237-CSWC47-LS16-053).jpg | 0,0,1,1 | ilala-cabana-cswc
