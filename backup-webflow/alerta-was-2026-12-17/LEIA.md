@@ -37,3 +37,10 @@ Pedido do Alberto: 12h34 (prioridade), 13h44 (epidemias), 17h45 (faixa na Home +
   - Conferido às 21h58 (página, celular e computador) e 22h01 (Home, computador): cores certas no tema claro.
 - Pendente pequeno (próxima versão): o texto "Nível médio" sai avermelhado (o passe automático do tema pinta textos vermelhos); pôr a cor da gravidade com contraste (laranja escuro #b45309 no claro). Tirar do rodapé da Home a linha da 1.0.1 quando o rodapé for mexido de novo.
 - Desfazer: nas 7 páginas, trocar alertawas5 por alertawas (1.0.2) ou remover; na página, voltar o rodapé para alerta-was-1.0.1.js.
+
+## 6. Minimapa escuro no tema claro (17/12, 22h18 pedido do Alberto; corrigido 22h28)
+- Causa: o passe automático do tema claro (tema-1.1.29.js) marca com `data-tcf` todo SVG de preenchimento claro e pinta de #1a1d21 com regra de 2 IDs (`:not(#tc_a):not(#tc_b)`), mais forte que a do Alerta. O mar e a terra do minimapa ficavam escuros (e o texto "Nível médio" ficava vermelho, por `data-tct="v"`).
+- 1.0.6 (descartada): pôs a classe `was-tema-solto` no minimapa, mas essa classe é do botão do tema e desmontou o card. Ficou no ar no espelho por ~5 min.
+- 1.0.7 (atual): regras do minimapa e do nível com 3 IDs (`html[data-tema="claro"]:not(#aw_a):not(#aw_b):not(#aw_c)`), que vencem o passe do tema. Nível médio em laranja escuro #b45309, mínimo em #7a6200.
+- Script registrado AlertaWAS7 (alertawas7, 1.0.7) nas 7 páginas; rodapé da página /alerta-was com alerta-was-1.0.7.js. Conferido às 22h28 no computador, tema claro: todos os minimapas claros.
+- Desfazer: voltar as 7 páginas para alertawas5 (1.0.5) e o rodapé da página para alerta-was-1.0.5.js.
