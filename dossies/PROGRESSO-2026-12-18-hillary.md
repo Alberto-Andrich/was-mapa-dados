@@ -15,3 +15,4 @@
 - 13h31: Tenzing FR criado. TENZING COMPLETO NO CMS. Próximo: mini mapa v116.
 - 13h32: mini mapa v116 = v115 + edmund-hillary + tenzing-norgay (node --check OK). Push; esperar deploy ~3 min antes de gravar o rodapé.
 - 13h34: rodapé relido (igual ao backup v115), gravado com v116, relido (igual). Backups em backup-webflow/hillary-tenzing-v116-2026-12-18/. Espelho publicado (publishTaskId 947b35b0-894b-44f0-937b-ae2f82a58bf6). Próximo: conferir Hillary PT e Tenzing PT (claro e escuro), LEIA ## 32, ENTRADAS.
+- 13h37: conferência feita; LEIA ## 32 e linha do ENTRADAS escritos. DUPLA HILLARY E TENZING CONCLUÍDA. Próximo: (chat grande) dossiê novo e prompt; depois, no chat seguinte, escopo dos serviços 2 e 3.
