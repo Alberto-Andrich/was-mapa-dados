@@ -1,4 +1,4 @@
-# Dossiê de retorno: WAS, 18/12/2026 (gerado às 05h50, Brasília)
+# Dossiê de retorno: WAS, 18/12/2026 (gerado às 05h46, Brasília)
 
 Para a outra conta do Claude continuar o trabalho no portal da World Adventure Society (WAS).
 
@@ -920,7 +920,7 @@ O que veio antes está no Anexo A do dossiê de entrada e no próprio arquivo.
 
 ---
 
-## Anexo C — Perguntas pendentes (cópia de PERGUNTAS-PENDENTES.md em 18/12, 05h50)
+## Anexo C — Perguntas pendentes (cópia de PERGUNTAS-PENDENTES.md em 18/12, 05h46)
 
 #### Perguntas pendentes para o Alberto
 
