@@ -3,3 +3,7 @@
 - 15h11: chat iniciado; dossiê 1512 lido; repo clonado. Item antigo: lewis-and-clark (6b08999bd0d61c886b5440c2), publicado, PT lido (Rios e grandes descidas).
 - 15h14: fotos (licença lida na API do Commons, todas domínio público): "Meriwether Lewis-Charles Willson Peale.jpg" (Peale, c. 1807, 1012x1258) → lewis-peale; "William Clark-Charles Willson Peale.jpg" (Peale, 1810, 1064x1346) → clark-peale; "Lewis and clark-expedition.jpg" (C. M. Russell, 1905, 3000x2346) → lewis-clark-russell (seção da dupla). Recortes com push.
 - 15h19: geradores lewis.py, clark.py e dupla_lewis_clark.py; build e mapas conferidos (rótulos de Louisville e Caroline mudados). Próximo: rascunhos PT. PEDIDOS DO ALBERTO (15h16 e 15h18), logo depois da dupla: hemeroteca com resumo da notícia em cada card (4 línguas), seletor de modo (por data / por tema), campo de busca e pesquisa de mais notícias.
+- 15h20: rascunhos PT criados: Lewis 6b257925e9dcf51eb005da4b (foto 6b257925e9dcf51eb005da41), Clark 6b257925e9dcf51eb005da4d (foto 6b257925e9dcf51eb005da47). Lewis PT completo, isDraft false (com livros-para-ler do item antigo). Próximo: Lewis EN, ES, FR; depois Clark PT/EN/ES/FR.
+- 15h21: Lewis EN criado.
+- 15h22: Lewis ES criado. Próximo: Lewis FR.
+- 15h23: Lewis FR criado. LEWIS COMPLETO NO CMS (PT/EN/ES/FR, isDraft false). Próximo: Clark PT (update item 6b257925e9dcf51eb005da4d), EN, ES, FR; depois mini mapa v117, rodapé, publicar, conferir, LEIA ## 33, ENTRADAS.
