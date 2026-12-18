@@ -2,3 +2,6 @@
 
 - 11h42: chat iniciado; dossiê 1125 lido; repo clonado. Destino `/destinations/annapurna-i` já existe (usar no botão).
 - Próximo: pesquisa (2 buscas + 2 leituras da Wikipédia), fotos pelo workflow de recortes.
+- 11h45–12h20: pesquisa feita (Wikipédia en Herzog e Lachenal; busca obituários: Guardian, AP, AFP, BnF). Controvérsias: data da morte 13 x 14/12/2012; prefeitura 1968 x 1966 (as duas no texto).
+- Fotos (licença lida na API, vistas): herzog-maraja (Ichac, PD, 412 px; data 1949 no Commons, incerta), herzog-relogio (Musée du Sport, PD), annapurna-foice (Hullot, CC BY 2.0), lachenal-tumulo (Gilewski, PD). lachenal-pedra-annecy saiu girada 90°: não usada. Não há retrato livre de Lachenal.
+- Geradores: perfis/dupla_herzog_lachenal.py, herzog.py, lachenal.py. Build feito; mapas conferidos (rótulos de Lyon e Annecy movidos para a direita).
