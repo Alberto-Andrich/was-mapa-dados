@@ -5,3 +5,6 @@
 - 11h45–12h20: pesquisa feita (Wikipédia en Herzog e Lachenal; busca obituários: Guardian, AP, AFP, BnF). Controvérsias: data da morte 13 x 14/12/2012; prefeitura 1968 x 1966 (as duas no texto).
 - Fotos (licença lida na API, vistas): herzog-maraja (Ichac, PD, 412 px; data 1949 no Commons, incerta), herzog-relogio (Musée du Sport, PD), annapurna-foice (Hullot, CC BY 2.0), lachenal-tumulo (Gilewski, PD). lachenal-pedra-annecy saiu girada 90°: não usada. Não há retrato livre de Lachenal.
 - Geradores: perfis/dupla_herzog_lachenal.py, herzog.py, lachenal.py. Build feito; mapas conferidos (rótulos de Lyon e Annecy movidos para a direita).
+- 12h20: rascunhos PT criados: Herzog 6b254f27a6545eb19c4d44f6 (foto fileId 6b254f27a6545eb19c4d44ec), Lachenal 6b254f27a6545eb19c4d44f8 (foto fileId 6b254f27a6545eb19c4d44f2). foto.json salvos, build refeito.
+- 12h21: Herzog PT completo, isDraft false.
+- 12h22: Herzog EN criado, isDraft false.
