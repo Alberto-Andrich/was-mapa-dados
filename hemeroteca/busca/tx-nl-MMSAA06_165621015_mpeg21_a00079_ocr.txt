@@ -1,0 +1,7 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+	<title>BLERIOT OVER HET KANAAL GEVLOGEN.</title>
+	<p>constructeur van den 3 cylinder vliegtuigmotor van Bleriot.</p>
+	<p>BLERIOT OVER HET KANAAL GEVLOGEN. Het is twintig jaar geleden, dat Louis Bleriot voor het eerst met een vliegtuig over het Kanaal vloog en dit feit zal op 27 en 28 Juli a.s. te Calais herdacht worden, zoowel van Engelsche en Fransche als van Belgische zijde. Links: Louis Bleriot, mklden: Bleriot na zijn vlucht over het Kanaal, gelukgewenscht door de wachtenden. Rechts: Anzoni, de</p>
+</text>

@@ -1,0 +1,6 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+	<title>Nieuws van Shackleton.</title>
+	<p>LONDEN, 1 Juni. (Reuter.) — De Daily Chronicïe ontving een telegram van gir-Brnest Shackleton, afgezonden te Pori.i ley 31 Mei en dat als volgt lr' lt: Ik ben hier aangekomen, vt. plotterd door wat ik doorstond in de midden-Weddeizêc. Den 27n October 1915 dreven wij af en legden 709 mijl tusschen de ijsschotsen af, totdat we 1G April op liet Olifantseiland voet aan wat zetten.. Ik vertrok 24 April vandaar, waarbij ik 22 mannen in een grot ia de ijsrotsen achterliet en toog met vijf man non in een boot van 22 wet lengte te hulp naar Zuid-Georgië. Toen ik van hot eiland wegging, waren allen welvarend, maar redding was dringend ncodlg. (Port Stanley is een stad en een eiland van de Falklandgroëp. Onder Zuid-Georgië worden Zuidpoollanden verstaan.)</p>
+</text>

@@ -1,0 +1,7 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+<title>BUITENLAND.</title>
+<p>Cook en Peary. In afwachting van nadere berichten omtrent Peary&apos;s pooltocht, die eerst over eenige dagen kunnen verschijnen, geven verschillende poolkenners en geleerden hun meening over de ontdekking der beide reizigers. Wanneer wij o. a. de „New-York Herald” inzien. lijkt het er veel op, of de deskundige wereld in Amerika is verdeeld in twee kampen, die elkander met waarschijplijkheidsargumen-</p>
+<p>ten bestrijden. De man, die Cook ondersteunde, Bradley, gelooft niets van de beweringen van Peary en uit zich sceptisch: „Ik wacht eerst op nader nieuws”. Daartegenover toont zich de Cook-twijfel aar, admiraal Melville, een overtuigd Peary-ist. Een aantal andere geleerden houdt zich gereserveerd en is noch Cookist, noch Peary-ist, maa rspreekt als overtuiging uit, dat, ze misschien beiden of geen van beiden de Pool bereikt hebben. Intusscben gaat men in Denemarken voort, Cook te huldigen. Denemarken is absoluut overtuigd van de waarheid van zijn verhaal. Ook in de Engelsche pers wordt het geval druk besproken. De „Daily Graphic” vindt het jammer, dat beide ontdekkers elkander niet aan de Pool ontmoet hebben. Om elkaar uit concurrentie in do haren te vliegen, of voor een Juïes-Verniaansch partijtje bridge? De „N.-Y. Herald” propageert sterk Cook, die het blad het eerste nieuws seinde en noemt hem den Columbus van de Noordpool, zonder aan Peary&apos;s bericht nog te twijfelen.</p>
+</text>

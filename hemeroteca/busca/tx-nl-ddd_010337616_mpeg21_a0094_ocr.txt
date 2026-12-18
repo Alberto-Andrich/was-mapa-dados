@@ -1,0 +1,6 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+	<title>Vliegen. Onze landgenoot Wijnmalen maakt een nieuw wereld-hoogterecord.</title>
+	<p>Reuter seint ons uit Mourmelon : AV ij n m a 1 e n steeg heden met zijn tweedekker tot een hoogte van 2780 meter, en sloeg hiermede het hoogterecord van Chavez, dat op 2CBO meter stond. Do bijzonderheid hiervan is in de eerste plaats de bijzondere hoogte en dat deze bereikt werd op een Farman-tweedekker. We laten hier de verschillende hoogterecords volgen: Wijnmalen (Farman), Mourmelon, 2780 M. Chavez (Blériot), Issy, 2680 M. Morane (Blériot), Havre 2582 M. Wijnmalen (H. Farman), Mourmelon, 2152 meter. J. de Lesseps (Blériot), Issv. 2170 M. Drexel (Blériot), Lanark, 2013 M. Brookins (Wright), Atlantio City, 1904 M. Olieslagers, (Blériot), Brussel, 1720 M. Cattaneo (Blériot), Milaan, 16,50 M. Legagneux, (Blériot), Bordeaux, 1570 M. Tyck (Blériot), Bordeaux, 1400 M. Latham (Antoinetto), Reims, 1384 M. Paulhan (H. Farman), Los Angelos, 1269 M. Wèymann (H. Farman), Mourmelon, 1250 M. Lt. Vivaldi (M. Farman), Rome, 12-30 M.</p>
+</text>

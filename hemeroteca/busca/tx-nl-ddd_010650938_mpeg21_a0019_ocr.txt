@@ -1,0 +1,7 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+	<title>Het einde van de Zuidpool-expeditie.</title>
+	<p>LONDEN, 10 Febr. (Reuter.) Do „Globe&quot; bevat een telegram uit Nieuw- Zeeland :, Kapitein Scott bereikte de Zuidpool op 18 Januari 1912, maar de geheele expeditie werd in een sneeuwstorm bedolven, bij djeg, lerugkjejp gagg.de. ;w^terkwartJereasf &quot;</p>
+	<p>Kapitein Scott en alle kameraden die bij hem waren zijn daarin omgekomen. [Kapt. Scott is den 29sten November 1910 reeds van Port Chalmers, in het zuiden van Nieuw-Zeeland, op de „Terra Nova&quot; vertrokken, als leider van de Britsche Zuidpool-expeditie. Aan Cape Evans bij de Mc. Murdosstraat werden in het begin van 1911 winterkwartieren opgeslagen. Dea 2den November van dat jaar ving de tocht naar de Zuidpool aan en den 3den Januari 1912 was Scott op 87 gr. 32 min. Z.-Br, Hij zond toen luitenant Evans met Lashley eu Crean terug- en zette zelf de sledetocht naar de Zuidpool voort met kapt. Oate©, dr. Wilson, luit. Bowers en den onderofficier Evans. Den 26 Februari 1912 vertrokken Demetrie Gerof en Oherry Garrard uit het winterkwartier om Scott en zijn vier metgezellen hondenspannen te brengen. Er was ten. aanzien van het lot van Scott en de zijnen gerustheid wat hun gezondheid en hunne proviandeering betreft» &quot;De sneeuwstormen, die indertijd Shackleton etl do zijnen zoozeer teisterden, en die ScotVs expeditie al zooveel te lijden hebben gegeven, hebben deze mannen, nog na hunne overwinning te gronde gericht. Red. H.]</p>
+</text>

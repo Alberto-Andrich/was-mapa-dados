@@ -1,0 +1,6 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+	<title>Ven de poolexpeditie</title>
+	<p>onder Scott komen thans tragische bij zonderheden. Hel blijkt, dat Scott ongeveer een maand na Amundsen de Zuidpool bereikt» en daar ook de door den «ernte geplante Noorsche vlag aantrof. Even te voren bad hij drie man zijner expeditie teruggestuurd, die dan ook in leven zijn gebleven. Hij zelf is omgekomen met 4 anderen. De lijken yan den l&apos;oolreizigcr Scott en van zijne vier gezellen werden in de tent van Scott door de huipexpeditie, onder leiding van dokter A t kine on vertrokken, aangetroffen. Scott had nota» nagelaten, hun langzamen dood vermeldend. Hij betreurt zijn reis niet, welke beeft aangetoond wat de Engelschen kunnen doen. De nota&apos;s houden den 25 Maart op. De dood moet evenwel eerst op 29 Maart 1912 zijn inge^ Inden. Kapitein Scott was geboren te Devon port op 6 Juni 1868. Dit wa, sij» tweed» Zuid pool tocht: hij waa ook do leider der Britsehe Zuidpool» expeditie van 1902-04. Hij ontdekte toen. in Oostelijke richting langs de ijeulaat van itoea varende, King Edward vil land. Den 29 December 1902 bereikte hij op do ijeplaat gedurende «en alcdelochl de hoogste toen nog ooit bereikt» zuidelijke breedte namelijk 82« 17. Hij gat over die reis een werk uit: Tho Voyage ol tho Diecovery. » »</p>
+</text>

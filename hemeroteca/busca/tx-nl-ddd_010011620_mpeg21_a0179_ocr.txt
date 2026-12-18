@@ -1,0 +1,11 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+	<title>NA LANG ZOEKEN GEVONDEN EERSTE HULP AAN NOBILE. De radioberichten plotseling sterker.</title>
+	<p>Gisteren is er hier reeds op gewezen, dat het bij de vluchten van Larsen. Lutzow en Maddalena gebleken was, dat het buitenge» woon moeilijk is de positie van Nobile op het ijs vast te stellen. De ijsboden, geeft veel licht af, wat de illusie wekt, dat men alles scherp waarneemt. In werkelijkheid geven de kanalen en de ijsblokken groote schaduwvlekken, die het waarnemen buitengewoon bemoeilijken.</p>
+	<p>Eindelijk heeft Maddalena nu Nobile en zijn mannen ontdekt. Maar zijn ervaringen bevestigen nog eens die der vorige dagen: Maddalena vloog in N.0.-richting van Toyneiland en wist, dat de roode tent van Nobile zich op 5 mijl afstand moest bevinden. Meer den een uur heeft hij rondgevlogen boven de plaats, die door Nobile was aangegeven. Hij vloog op een hoogte van 200 meter, maar geen oogenblik heeft hij iets gezien, dat op de gestrande bemanning leek. Ook luitenant Gagni en de mecanicien Rampini, die zich in het toestel bevonden, hadden niets waargenomen.</p>
+	<p>Eerst met behulp van een radio toestel, waarmee hij voortdurend in contact kon blijven met Nobile is het Maddalena gelukt de plaats te ontdekken, waar de schipbreukelingen verblijf hielden. Toen zag hij de roode tent en de silhouetten van mannetjes op het ijs en in hun nabijheid heeft hij 200 K.G. levensmiddelen en werktuigen met parachutes neergelaten.</p>
+	<p>Maddalena kon niet landen, zoodat hij naar Koningsbaai moest terugkccren zonder met Nobile in directe verbinding te zijn geweest. Behalve geweren en ammunitie zijn ook levensmiddelen, sigaretten en brieven met instructies naar beneden geworpen. Het weer was zeer goed.</p>
+	<p>Na afloop van den tocht seinde Nobile zwakjes, dat de pakketten ontvangen waren en dat men trachtte ze binnen te halen.</p>
+	<p>Vanmorgen zijn de radioberichten nu plotseling sterker geworden. Men kan aannemen, zoo meldt Oslo, dat Nobile thans de nieuwe, door Maddalena naar beneden geworpen accu&apos;s gebruikt.</p>
+</text>
