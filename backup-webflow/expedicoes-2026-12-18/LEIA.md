@@ -1,0 +1,16 @@
+# Expedições históricas dos Recordes (18/12/2026)
+
+## Como funciona
+- Gerador: `ferramentas/expedicoes/gerar_exped.py` + `build_exped.py <dados>`; dados em `ferramentas/expedicoes/dados/<nome>.py`.
+- **Mapa:** a figura do mapa leva `data-mm` com a config do mini mapa interativo da WAS (k='V'), montada no próprio corpo do item. O rodapé do modelo de Expedições históricas (mini mapa v68) já lê `data-mm`; o SVG fica só como reserva sem JavaScript. Não foi preciso mexer no rodapé do modelo.
+- O corpo NÃO aceita referência a arquivo (sha256): vai inline.
+- Francês: o gerador faz a elisão "au sujet d’Apollo…".
+
+## 1. Apollo 10 (slug apollo-10, item 6b24fd285c2f8ee5bdc664ce) — 06h37
+- 4 línguas (ES com nome "Apolo 10"), foto principal no CDN (fileId 6b24fd285c2f8ee5bdc664b1), foto 2 e mapa SVG no Worker.
+- Fatos conferidos: NASA (relatório da missão, páginas de história, SP-4029), Guinness, Naval History and Heritage Command, AP, Space.com.
+- **Correção ao dossiê:** o candidato a Snoopy é **2018 AV2**, não "2018 AP4".
+- **Critério:** velocidade NASA 39.897 km/h × Guinness 39.937,7 km/h; altura 14,4 km (medida) × 15,6 km (planejada). As duas opções estão na página.
+- Recordes: card apollo-10 ganhou link (campo l) para /historic-expeditions/apollo-10. Desfazer: `recordes-dados-antes-apollo10.json` desta pasta.
+- Espelho publicado; PT conferido na nuvem (navegador sem WebGL: o mapa interativo precisa ser visto num aparelho de verdade).
+- Desfazer: isDraft true no item (4 línguas) e voltar o recordes-dados.json.
