@@ -14,3 +14,9 @@
 
 ## Como desfazer
 No rodapé da página Alerta WAS, voltar o `src` para `alerta-was-1.0.9.js` (o conteúdo antigo está em `rodape-pagina-antes.html`) e publicar o espelho. As pastas `mapas` e `mapas2` podem ficar.
+
+## Minimapa da Rússia (18/12/2026, 16h00, Brasília)
+Pedido do Alberto às 15h59: no card da Rússia o país saía pequeno e espremido no alto, com a África e o mar vazio à direita (a Rússia cruza 180° e a Chukotka ia para o outro lado do mapa), e não havia o quadro do continente.
+- `ferramentas/alerta/gerar_mapas2.py`: só para `ru`, as partes a oeste de -100° somam 360° (no país, nos vizinhos e no quadro); todas as ilhas contam no enquadramento; margem de 4% em vez de 85%; o país encostado no alto, sobrando uma faixa embaixo (Mongólia e China; a Índia e a África saem). Quadro da Eurásia (-12° a 192°, 0° a 82°), 56 de largura, embaixo no centro, sobre a Mongólia e a China, para não cobrir o país nem a bandeira.
+- Só `v1/alerta/mapas2/ru.svg` mudou (os outros 236 saíram iguais). Conferido pintando o SVG com rsvg-convert.
+- Desfazer: `git revert` do commit "Alerta: minimapa da Rússia grande".
