@@ -8,10 +8,16 @@ p = os.path.join(AQUI, 'imagens-loc.json')
 if os.path.exists(p):
     IMG = json.load(open(p, encoding='utf-8'))
 
+# 18/12 09h30: cópia própria (v1/acervo/jornais-img, workflow jornais-img.yml) em vez do tile.loc.gov, que falhava ("?" azul).
+def loc_img(lccn, data, pag):
+    k = f'{lccn}/{data}/{pag}'
+    if os.path.exists(os.path.join(AQUI, '..', 'v1/acervo/jornais-img', k.replace('/', '-') + '.jpg')):
+        return 'https://was-mapa-dados.albertoandrich.workers.dev/v1/acervo/jornais-img/' + k.replace('/', '-') + '.jpg'
+    return IMG.get(k, '')
 def loc(jornal, cidade, lccn, data, pag, termo, idioma='en'):
     u = f'https://www.loc.gov/resource/{lccn}/{data}/ed-1/?sp={pag}'
     return {'j': jornal, 'c': cidade, 'p': 'us', 'd': data, 'pg': int(pag), 't': termo, 'l': idioma,
-            'u': u, 'f': 'loc', 'img': IMG.get(f'{lccn}/{data}/{pag}', '')}
+            'u': u, 'f': 'loc', 'img': loc_img(lccn, data, pag)}
 
 def gal(jornal, ark, data, pag, termo):
     return {'j': jornal, 'c': 'Paris', 'p': 'fr', 'd': data, 'pg': int(pag), 't': termo, 'l': 'fr',
