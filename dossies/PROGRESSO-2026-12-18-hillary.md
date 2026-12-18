@@ -6,3 +6,4 @@
 - 13h03: geradores hillary.py, tenzing.py, dupla_hillary_tenzing.py; build e mapas conferidos. Foto de Snowdonia descartada (equipe de filmagem); seção conjunta usa a foto da dupla nos dois. Item antigo: fica no ar (800+ referências ao slug antigo), migração vai para itens técnicos.
 - 13h22: rascunhos PT criados: Hillary 6b255da443f9f04afcabe42b (foto 6b255da343f9f04afcabe421), Tenzing 6b255da443f9f04afcabe42d (foto 6b255da443f9f04afcabe427). foto.json salvos, build refeito. Próximo: PT completo.
 - 13h24: Hillary PT completo, isDraft false. (sha256 no corpo: recusado de novo.) Próximo: Hillary EN, ES, FR; depois Tenzing PT/EN/ES/FR.
+- 13h25: Hillary EN criado. Faltam Hillary ES, FR; Tenzing PT/EN/ES/FR.
