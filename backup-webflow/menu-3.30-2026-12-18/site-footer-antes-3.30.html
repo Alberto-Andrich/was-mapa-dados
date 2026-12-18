@@ -1,0 +1,40 @@
+<!-- WAS menu v3.29 (18/12/2026 06h45, telas < 420 px: botão do Mapa da aventura à direita, ao lado da lupa; desfazer = site-footer-antes-3.28.html em backup-webflow/menu-3.29-2026-12-18; 3.28: Acervo › Jornais e revistas com link; 3.27: CSS e script do menu agora em v1/menu/menu-3.27.js no Worker: menu Serviços depois de Gente, com Radar WAS e Alerta WAS; Radar sai de Conteúdo > Séries; desfazer = site-footer-antes.html em backup-webflow/menu-servicos-2026-12-17) -->
+<style>.menu-menutrigger,.menu-masterdiv,.menu-languagediv{display:none!important}</style>
+<script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/menu/menu-3.29.js"></script>
+<script>
+/* WAS idiomas 26/11 (+ /fr em 30/11): em /en, /es e /fr, links internos fixos (href="/...") vao para a mesma pagina no idioma atual */
+(function(){var m=location.pathname.match(/^\/(en|es|fr)(?=\/|$)/);if(!m)return;var P='/'+m[1];
+function fix(){document.querySelectorAll('a[href^="/"]').forEach(function(a){var h=a.getAttribute('href');if(/^\/\//.test(h)||/^\/(en|es|fr)(\/|$|[?#])/.test(h)||a.hasAttribute('hreflang'))return;a.setAttribute('href',P+(h==='/'?'':h))})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fix);else fix();window.addEventListener('load',fix)})();
+</script>
+<!-- fim menu v2 -->
+<style>.menu-masterdiv.was-menu-fechado{display:none!important}</style>
+<script>
+/* WAS 26/11: fecha o menu na hora (a animacao antiga segurava ~2 s) */
+(function(){
+  function aberto(m){var s=getComputedStyle(m);return s.display!=='none'&&parseFloat(s.opacity)>0.5;}
+  document.addEventListener('click',function(e){
+    var m=document.querySelector('.menu-masterdiv');if(!m||!e.target.closest)return;
+    var t=e.target.closest('.menu-menutrigger');
+    if(t){
+      if(m.classList.contains('was-menu-fechado')){m.classList.remove('was-menu-fechado');return;}
+      if(aberto(m)){setTimeout(function(){m.classList.add('was-menu-fechado');},60);}
+      return;
+    }
+    if(e.target.closest('.menu-masterdiv a')&&aberto(m)){m.classList.add('was-menu-fechado');}
+  },true);
+})();
+</script>
+<script>
+//populates url for lightbox
+var scriptLightBox = document.getElementsByClassName("w-json");
+var urlValue = document.querySelectorAll("img.lightbox_thumbnail_image");
+for(j=0;j<urlValue.length;j++) {
+  var jsonParse = JSON.parse(scriptLightBox[j].text);
+  var url = urlValue[j].style.backgroundImage;
+  actualUrl=url.replace('url(','').replace(')','').split("\"").join("");
+  var obj=jsonParse.items[0];
+  obj.url=actualUrl;
+  scriptLightBox[j].text=JSON.stringify(jsonParse);
+}
+</script>
