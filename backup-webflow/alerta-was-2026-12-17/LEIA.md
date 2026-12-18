@@ -44,3 +44,11 @@ Pedido do Alberto: 12h34 (prioridade), 13h44 (epidemias), 17h45 (faixa na Home +
 - 1.0.7 (atual): regras do minimapa e do nível com 3 IDs (`html[data-tema="claro"]:not(#aw_a):not(#aw_b):not(#aw_c)`), que vencem o passe do tema. Nível médio em laranja escuro #b45309, mínimo em #7a6200.
 - Script registrado AlertaWAS7 (alertawas7, 1.0.7) nas 7 páginas; rodapé da página /alerta-was com alerta-was-1.0.7.js. Conferido às 22h28 no computador, tema claro: todos os minimapas claros.
 - Desfazer: voltar as 7 páginas para alertawas5 (1.0.5) e o rodapé da página para alerta-was-1.0.5.js.
+
+## 7. Texto herdado dos Recordes no alto da página (17/12 23h05–23h22, pedido do Alberto 23h13)
+- Problema: no celular, /alerta-was mostrava o texto de abertura dos Recordes ("O ponto mais alto da Terra…") e a nota "Os números foram conferidos…". A 1.0.7 só trocava esses textos se achasse o botão Compartilhar na hora; o botão é criado depois pelo livros-1.3.0.js, então ela desistia (e a página mostrava a introdução própria mais abaixo, repetida).
+- 1.0.8 (descartada, ficou no ar ~5 min, sem efeito): mesma busca pelo botão, tentativa única.
+- 1.0.9 (atual): acha o bloco logo abaixo do cabeçalho (ou, se não achar, o bloco do botão Compartilhar) e tenta de novo a cada 0,4 s por até 10 s; quando troca, esconde a introdução repetida do app. Só no rodapé da página /alerta-was; as 7 páginas com script registrado continuam em alertawas7 (1.0.7), que não mexe nesse texto fora de /alerta-was.
+- Conferido 23h22 no celular (500 px) em PT e EN: abertura e nota do Alerta, sem repetição.
+- Obs.: o cabeçalho dos arquivos 1.0.8 e 1.0.9 diz "18/12 00h20/00h40" por engano de fuso; a hora certa é 17/12 23h05/23h15 (Brasília). Os arquivos publicados não foram editados.
+- Desfazer: rodapé da página /alerta-was de volta para alerta-was-1.0.7.js.
