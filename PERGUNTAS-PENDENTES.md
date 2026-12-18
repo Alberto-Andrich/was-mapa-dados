@@ -212,3 +212,6 @@ Como usar:
 - RESPONDIDA: o Radar fica só no menu Serviços (já é assim desde o menu 3.27).
 - ABERTA: quais das 10 ideias de serviço entram na fila (janela de clima; permissões e burocracia; saúde do viajante; plano "se eu não voltar"; diretório de resgate; checklists; calculadoras; parceiros verificados; mural de expedições e companheiros; diário e rastreamento ao vivo). Sugestão enviada: 2 e 3 primeiro, depois 4 e 10.
 - ABERTA: onde fica a página própria do recorde do megaflash (destino nas Grandes Planícies dos EUA ou página fixa nova sobre raios e tempestades em Mundo WAS).
+
+## 18/12, 20h20 — chat WAS Inicial 21: a lista das 43 sugestões não está no repositório
+- ABERTA: a fila manda fazer "as 43 sugestões aprovadas", mas a lista dos 43 nomes não foi gravada em nenhum arquivo (repo inteiro, 2.244 commits, e Claude Docs conferidos). O que existe: a lista de 28 do Alberto (todos feitos, mais Gabeira, Harila, Tenjen, Eustace e as duplas) e os 5 nomes da pergunta "Nomes novos para perfis" (Ojeda, Webb, Nyad, Bullock Workman, Campbell Black/Blixen/Finch Hatton). A lista foi montada em 16/12 entre 06h42 e 07h00, provavelmente no chat da outra conta. Pedido: colar a lista (ou dizer em que chat está). Enquanto isso, o item foi para o fim da fila e o trabalho seguiu nos itens técnicos.
