@@ -128,3 +128,7 @@ Maharadjah du Népal, Herzog et de Noyelle-cropped.jpg | 0,0,1,1 | herzog-maraja
 View on Annapurna I, sickle centre and Tilicho .jpg | 0,0,1,1 | annapurna-foice
 Lachenal annecy 2.jpg | 0,0,1,1 | lachenal-pedra-annecy
 Louis Lachenal tomb.JPG | 0,0,1,1 | lachenal-tumulo
+Edmund Hillary, c. 1953, autograph removed.jpg | 0,0,1,1 | hillary-1953
+Edmund Hillary and Tenzing Norgay.jpg | 0,0,1,1 | hillary-tenzing-1953
+Tenzing Norgay.jpg | 0,0,1,1 | tenzing-retrato
+Sherpa Tensing's visit to Snowdonia (1494245).jpg | 0,0,1,1 | tenzing-snowdonia
