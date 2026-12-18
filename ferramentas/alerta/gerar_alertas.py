@@ -58,7 +58,7 @@ SIN = {'burma': 'mm', 'cote d ivoire': 'ci', 'ivory coast': 'ci', 'congo kinshas
        'fiji': 'fj', 'vanuatu': 'vu', 'tonga': 'to', 'samoa': 'ws', 'american samoa': 'as', 'guam': 'gu', 'northern mariana': 'mp',
        'virgin british': 'vg', 'british virgin': 'vg', 'virgin u s': 'vi', 'us virgin': 'vi', 'puerto rico': 'pr', 'mexico': 'mx',
        'kyrgyz': 'kg', 'kyrgyzstan': 'kg', 'yemen': 'ye', 'libya': 'ly', 'somalia': 'so', 'mali': 'ml', 'haiti': 'ht', 'ukraine': 'ua',
-       'belarus': 'by', 'afghanistan': 'af', 'iraq': 'iq', 'lebanon': 'lb', 'burkina faso': 'bf', 'chad': 'td', 'ethiopia': 'et'}
+       'belarus': 'by', 'syrian': 'sy', 'syrian arab': 'sy', 'lao': 'la', 'viet': 'vn', 'afghanistan': 'af', 'iraq': 'iq', 'lebanon': 'lb', 'burkina faso': 'bf', 'chad': 'td', 'ethiopia': 'et'}
 def iso(nome):
     if not nome: return ''
     b = nome.lower()
@@ -109,6 +109,10 @@ def _():
         except Exception: continue
         janela = {'terremoto': 7, 'ciclone': 2, 'vulcao': 14}.get(tipo, 5)
         if (HOJE - fimd).days > janela: continue
+        if tipo == 'seca':
+            try:
+                if (HOJE - dt.date.fromisoformat((pr.get('fromdate') or '')[:10])).days > 60: continue
+            except Exception: continue
         cods = [A3.get(x.strip().upper(), '') for x in (pr.get('iso3') or '').split(',')]
         cods = [c for c in cods if c] or [c for c in [iso(x) for x in (pr.get('country') or '').split(',')] if c]
         g = 3 if (pr.get('alertlevel') or '').lower() == 'red' else 2
@@ -229,19 +233,30 @@ def _():
         try:
             if (HOJE - dt.date.fromisoformat(d)).days > 45: continue
         except Exception: continue
-        partes = re.split(r'\s+[–-]\s+', t, maxsplit=1)
+        log('  OMS título:', t)
+        partes = re.split(r'\s*[–—-]\s+|\s+[–—-]\s*', t, maxsplit=1)
         doenca, lugar = (partes + [''])[:2]
         c = [x for x in [iso(y) for y in re.split(r',| and ', lugar)] if x]
-        nomes = next((n for k, n in DOENCA.items() if k in doenca.lower()), [doenca] * 4)
-        l = [', '.join(pn(x, i) for x in c) if c else (lugar or '—') for i in range(4)]
+        nomes = next((n for k, n in DOENCA.items() if k in doenca.lower()), None)
+        if not nomes:
+            if not re.search(r'virus|fever|disease|infection|outbreak|syndrome|influenza|pox', doenca, re.I):
+                log('  OMS ignorado (não é surto):', t); continue
+            nomes = [doenca] * 4
+        REG = {'global': ['vários países', 'several countries', 'varios países', 'plusieurs pays'], 'multi-country': ['vários países', 'several countries', 'varios países', 'plusieurs pays'],
+               'african region': ['África (região da OMS)', 'Africa (WHO region)', 'África (región de la OMS)', 'Afrique (région de l’OMS)'],
+               'region of the americas': ['Américas (região da OMS)', 'Americas (WHO region)', 'Américas (región de la OMS)', 'Amériques (région de l’OMS)'],
+               'eastern mediterranean': ['Mediterrâneo Oriental (região da OMS)', 'Eastern Mediterranean (WHO region)', 'Mediterráneo Oriental (región de la OMS)', 'Méditerranée orientale (région de l’OMS)']}
+        reg = next((v2 for k2, v2 in REG.items() if k2 in lugar.lower()), None)
+        l = [', '.join(pn(x, i) for x in c) if c else (reg[i] if reg else (lugar or '')) for i in range(4)]
+        tit_ = [f'{nomes[i]}: {l[i]}' if l[i] else nomes[i] for i in range(4)]
         url = 'https://www.who.int/emergencies/disease-outbreak-news/item/' + (v.get('UrlName') or '')
         ITENS.append(dict(id='oms-' + (v.get('UrlName') or norm(t).replace(' ', '-'))[:80], src='oms', t='epidemia', g=2, p=c, lat=None, lon=None, d=d, ate=d,
-            tit=[f'{nomes[0]}: {l[0]}', f'{nomes[1]}: {l[1]}', f'{nomes[2]}: {l[2]}', f'{nomes[3]}: {l[3]}'],
+            tit=tit_,
             txt=['Surto notificado pela Organização Mundial da Saúde. Antes de viajar, confira vacinas e cuidados com um serviço de saúde do viajante.',
                  'Outbreak reported by the World Health Organization. Before travelling, check vaccines and precautions with a travel health service.',
                  'Brote notificado por la Organización Mundial de la Salud. Antes de viajar, consulte vacunas y precauciones con un servicio de salud del viajero.',
                  'Épidémie signalée par l’Organisation mondiale de la santé. Avant de partir, renseignez-vous sur les vaccins et précautions auprès d’un service de santé du voyageur.'],
-            f=[{'n': 'OMS / WHO', 'u': url}], nome_doenca_en=doenca if nomes == [doenca] * 4 else None))
+            f=[{'n': 'OMS / WHO', 'u': url}], nome_doenca_en=doenca if nomes == [doenca] * 4 and doenca not in ('Mpox', 'Dengue', 'Zika') else None))
 
 # ---------- Avisos de viagem (EUA e Reino Unido) ----------
 AV = {}
@@ -261,21 +276,31 @@ def _():
     log('  EUA níveis 3 e 4:', n)
 @fonte('reino-unido')
 def _():
+    from concurrent.futures import ThreadPoolExecutor
     j = jbaixar('https://www.gov.uk/api/content/foreign-travel-advice')
     filhos = (j.get('links') or {}).get('children', [])
+    def um(f):
+        base = f.get('base_path') or ''
+        try:
+            d = jbaixar('https://www.gov.uk/api/content' + base) if base else {}
+        except Exception as e:
+            return None
+        det = d.get('details') or {}
+        nome = ((det.get('country') or {}).get('name')) or d.get('title') or f.get('title') or ''
+        return (nome, det.get('alert_status') or [], base)
+    with ThreadPoolExecutor(8) as ex:
+        res = list(ex.map(um, filhos))
+    ok = [r for r in res if r]
+    if len(ok) < 0.8 * max(1, len(filhos)): raise RuntimeError(f'só {len(ok)} de {len(filhos)} países responderam')
     n = 0
-    for f in filhos:
-        det = f.get('details') or {}
-        st = det.get('alert_status') or []
-        nome = ((det.get('country') or {}).get('name')) or f.get('title') or ''
-        slug = ((det.get('country') or {}).get('slug')) or (f.get('base_path') or '').rsplit('/', 1)[-1]
+    for nome, st, base in ok:
         c = iso(nome)
         if not c or not st: continue
         if 'avoid_all_travel_to_whole_country' in st: nv = 4
         elif 'avoid_all_travel_to_parts' in st or 'avoid_all_but_essential_travel_to_whole_country' in st: nv = 3
         else: continue
-        AV.setdefault(c, {})['uk'] = (nv, 'https://www.gov.uk/foreign-travel-advice/' + slug); n += 1
-    log('  Reino Unido com alerta:', n, 'de', len(filhos))
+        AV.setdefault(c, {})['uk'] = (nv, 'https://www.gov.uk' + base); n += 1
+    log('  Reino Unido com alerta:', n, 'de', len(ok))
 
 CONF = {}
 try: CONF = json.load(open(P('v1/alerta/conflitos.json'))).get('paises', {})
