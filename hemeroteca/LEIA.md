@@ -21,3 +21,18 @@ Quem publica, até segunda ordem, é a outra conta.
 - Como foram achados: a busca da loc.gov, aberta no Chrome do usuário depois que ele passou pela verificação da Cloudflare (o navegador do Claude é barrado). A API é lenta; uma busca por vez, filtrando por cidade (fa=location_city), funcionou.
 - Direitos (página Rights and Access da LOC): a LOC considera os jornais de domínio público ou sem restrição conhecida de copyright; jornais dos EUA com mais de 95 anos estão integralmente em domínio público. Por isso todos os campos de permissão estão como "sim", inclusive o comercial.
 - Do PDF do projeto: foram confirmados 7 dos 8 itens (coluna no_pdf_do_projeto). A Washington Times de 29/12/1913 não apareceu na busca por "shackleton"; no lugar dela entraram a Evening Star e a Washington Herald do mesmo dia.
+
+## Página no site (17/12/2026, 23h20) — NÃO PUBLICADA
+Pedido do Alberto às 23h05: "implementar essa página e conectar no menu Conteúdo, Jornais e Revistas. Não publique, quem publica é o outro perfil."
+- Página Webflow 6b24966343e5a0682f03e1c2, slug /conteudo/jornais-e-revistas, criada duplicando Mapas (6b13879a104624a9d9a63e50). A página Mapas não foi alterada.
+- Script registrado `wasacervojornais` 1.0.1 (v1/acervo/jornais-pagina-1.0.1.js), aplicado no rodapé só desta página. A 1.0.0 ficou registrada sem uso.
+- Dados: v1/acervo/jornais.json, gerado por hemeroteca/gerar_jornais.py. São 29 páginas em 5 momentos: Polo Sul 1912, Scott 1913, anúncio do Endurance 1913, Shackleton vivo 1916, resgate 1916. Textos em PT/EN/ES/FR.
+- Jornais dos EUA (LOC): link para a página. Jornais franceses (Gallica): só link, sem imagem (decisão sobre a BnF). As imagens dos EUA entram quando a LOC liberar (falta a verificação da Cloudflare no Chrome); no lugar delas aparece um "cabeçalho" desenhado com o nome do jornal.
+- Cada cartão diz "Menciona Amundsen/Scott/Shackleton", porque a página foi achada pela busca no texto e a matéria ainda não foi lida.
+- Classes `wnj-`: o passe automático do tema ignora classes que começam com "wn", então as cores dos dois temas estão no próprio script (padrão do tema: claro #f7f5f0/#fff/#1a1d21/#4a5361/#5f6873/#a3180f; escuro com links #ef5a48).
+- Menu: v1/menu/menu-3.28.js = 3.27 + link de Jornais e revistas. O rodapé do site agora chama menu-3.28.js (antes 3.27). Cópias: backup-webflow/jornais-revistas-2026-12-17/.
+- Conferido, sem publicar, injetando o script na página Mapas do espelho: 29 cartões; verificador de contraste 1.0.1 com 0 alertas no claro e no escuro; celular 390 px sem rolagem lateral; FR e EN com datas e links no idioma certo.
+- Pendente: títulos e SEO da página em EN/ES/FR (a API recusou os IDs de idioma; o h1 já aparece traduzido pelo script); imagens da LOC; ler as matérias.
+### Desfazer
+- Página: pôr em rascunho (draft) ou apagar no Designer.
+- Menu: voltar o rodapé do site (Custom code › Footer) para backup-webflow/jornais-revistas-2026-12-17/site-footer-antes-3.27.html.
