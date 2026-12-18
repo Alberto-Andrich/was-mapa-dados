@@ -1,0 +1,27 @@
+HTTP 200 application/ld+json
+{
+  "@context" : "http://iiif.io/api/image/2/context.json",
+  "@id" : "https://iiif.deutsche-digitale-bibliothek.de/image/2/34/9f/349f8aad-ca10-46a9-8e9f-ec7ac7958758",
+  "protocol" : "http://iiif.io/api/image",
+  "width" : 2905,
+  "height" : 4725,
+  "sizes" : [
+     { "width" : 90, "height" : 147 },
+     { "width" : 181, "height" : 295 },
+     { "width" : 363, "height" : 590 },
+     { "width" : 726, "height" : 1181 },
+     { "width" : 1452, "height" : 2362 }
+  ],
+  "tiles" : [
+     { "width" : 256, "height" : 256, "scaleFactors" : [ 1, 2, 4, 8, 16, 32 ] }
+  ],
+  "profile" : [
+     "http://iiif.io/api/image/2/level1.json",
+     { "formats" : [ "jpg" ],
+       "qualities" : [ "native","color","gray","bitonal" ],
+       "supports" : ["regionByPct","regionSquare","sizeByForcedWh","sizeByWh","sizeAboveFull","rotationBy90s","mirroring"],
+       "maxWidth" : 2500,
+       "maxHeight" : 2500
+     }
+  ]
+}

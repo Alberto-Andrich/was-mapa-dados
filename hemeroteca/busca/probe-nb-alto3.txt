@@ -1,0 +1,2 @@
+HTTP 500 application/hal+json
+{"timestamp":"2026-12-18T20:05:34.873Z","status":500,"error":"Internal Server Error","path":"/catalog/v1/metadata/URN:NBN:no-nb_digavis_trondhjemsadresseavis_null_null_19270523_161_118_1-1_001_null/altos"}
