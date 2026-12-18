@@ -1,0 +1,42 @@
+# Alerta WAS (17/12/2026, Alberto 17h45: "Automático + revisão"): a cada 3 horas junta os alertas de fontes oficiais
+# (GDACS, USGS, NOAA/NHC, Smithsonian GVP, OMS, avisos de viagem dos EUA e do Reino Unido) em v1/alerta/alertas.json.
+# Os textos de conflito revisados pela WAS ficam em v1/alerta/conflitos.json; a fila de revisão sai em v1/alerta/revisao.json.
+# Pode ser disparado à mão (aba Actions > "Alerta WAS" > Run workflow).
+# Desfazer: apagar este arquivo (o site continua mostrando o último alertas.json publicado).
+name: Alerta WAS
+on:
+  schedule:
+    - cron: '41 */3 * * *'   # a cada 3 horas (min. 41)
+  push:
+    branches: [main]
+    paths:
+      - 'ferramentas/alerta/gerar_alertas.py'
+      - 'v1/alerta/conflitos.json'
+      - '.github/workflows/alerta-was.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: alerta-was
+jobs:
+  alertas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gerar alertas
+        run: python3 ferramentas/alerta/gerar_alertas.py
+      - name: Publicar se mudou
+        run: |
+          git config user.name "WAS alerta"
+          git config user.email "actions@users.noreply.github.com"
+          mkdir -p /tmp/alerta && cp v1/alerta/alertas.json v1/alerta/revisao.json /tmp/alerta/
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            cp /tmp/alerta/alertas.json /tmp/alerta/revisao.json v1/alerta/
+            git add v1/alerta/alertas.json v1/alerta/revisao.json
+            if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
+            git commit -q -m "Alerta WAS: atualização automática"
+            if git push -q origin HEAD:main; then echo "publicado"; exit 0; fi
+            sleep $((i * 7))
+          done
+          exit 1
