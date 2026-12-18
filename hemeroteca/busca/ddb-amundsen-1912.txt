@@ -1,0 +1,80 @@
+HTTP 200 application/json;charset=utf-8
+{
+  "responseHeader":{
+    "zkConnected":true,
+    "status":0,
+    "QTime":76,
+    "params":{
+      "q":"plainpagefulltext:Amundsen AND publication_date:[1912-03-08T00:00:00Z TO 1912-03-09T23:59:59Z]",
+      "fl":"id,paper_title,publication_date,place_of_distribution,zdb_id",
+      "rows":"10"
+    }
+  },
+  "response":{
+    "numFound":283,
+    "start":0,
+    "maxScore":7.7687917,
+    "numFoundExact":true,
+    "docs":[{
+      "id":"MIDSD44BSJRPQLTRWTLPUQPMBSQLBBEX-ALTO10918638_DDB_FULLTEXT",
+      "paper_title":"General-Anzeiger für Dortmund und die Provinz Westfalen. 1890-1926",
+      "zdb_id":"3000142-0",
+      "publication_date":"1912-03-09T12:00:00Z",
+      "place_of_distribution":["Dortmund"]
+    },{
+      "id":"Y552A3DFNS5DRZWLFYT3VKUK6L3JB4Z5-fulltext_4_DDB_FULLTEXT",
+      "paper_title":"Berliner Tageblatt und Handels-Zeitung, Abend-Ausgabe",
+      "zdb_id":"2764651-8",
+      "publication_date":"1912-03-08T12:00:00Z",
+      "place_of_distribution":["Berlin"]
+    },{
+      "id":"UPCTRUCWHJK7MLEOUK3GTRE7ZWC5KAPV-ALTO14291713_DDB_FULLTEXT",
+      "paper_title":"Düsseldorfer Zeitung : politisches Unterhaltungs- und Anzeigeblatt",
+      "zdb_id":"2896722-7",
+      "publication_date":"1912-03-09T12:00:00Z",
+      "place_of_distribution":["Düsseldorf"]
+    },{
+      "id":"AG5L7PBWB2U2RVPMIR5MHYDPIM6QURO4-fulltext_2_DDB_FULLTEXT",
+      "paper_title":"Deutsche Zeitung : unabhängiges Tageblatt für nationale Politik",
+      "zdb_id":"3074401-5",
+      "publication_date":"1912-03-09T12:00:00Z",
+      "place_of_distribution":["Berlin"]
+    },{
+      "id":"5ARQBEKPSLH2Q5XRTOAXE6P7AQ6WVTTA-ALTO4729559_DDB_FULLTEXT",
+      "paper_title":"Bielefelder General-Anzeiger. 1900-1918",
+      "zdb_id":"2963810-0",
+      "publication_date":"1912-03-09T12:00:00Z",
+      "place_of_distribution":["Bielefeld"]
+    },{
+      "id":"DCHMODA752Y5FLMREUCJA5IXZOTZZNVP-ALTO4270769_DDB_FULLTEXT",
+      "paper_title":"Westdeutsche Landeszeitung : Gladbacher Volkszeitung und Handelsblatt : allgemeiner Anzeiger für den gesamten Niederrhein : die Niederrheinische Heimatzeitung",
+      "zdb_id":"2952330-8",
+      "publication_date":"1912-03-09T12:00:00Z",
+      "place_of_distribution":["Mönchengladbach","München-Gladbach","Gladbach-Rheydt"]
+    },{
+      "id":"JA4ZPIPJUWAXLXTOEILMXNN3KIFFF27B-uuid-b9feaea9-d321-4888-b871-aacff7d1789b_DDB_FULLTEXT",
+      "paper_title":"Riesaer Tageblatt und Anzeiger : (Elbeblatt und Anzeiger) : amtliche Bekanntmachungen für die Stadt und den Landkreis Riesa",
+      "zdb_id":"2973532-4",
+      "publication_date":"1912-03-09T12:00:00Z",
+      "place_of_distribution":["Riesa"]
+    },{
+      "id":"DZN42PQKN73NSVTJMMAMQJJEM7KGVKM3-ALTO8669309_DDB_FULLTEXT",
+      "paper_title":"Hörder Volksblatt. 1884-1934",
+      "zdb_id":"3077348-9",
+      "publication_date":"1912-03-09T12:00:00Z",
+      "place_of_distribution":["Hörde","Dortmund","Dortmund-Hörde"]
+    },{
+      "id":"4RPKCNDOV4T4SDWLHH2MBEBCJGU2U6SV-uuid-996beb08-8cbe-4701-820d-e64027f32051_DDB_FULLTEXT",
+      "paper_title":"Bautzener Nachrichten",
+      "zdb_id":"3186204-4",
+      "publication_date":"1912-03-09T12:00:00Z",
+      "place_of_distribution":["Bautzen"]
+    },{
+      "id":"UVDKQYPLQZEB5QXWNXSONYCUXNG4X5IX-ALTO16966546_DDB_FULLTEXT",
+      "paper_title":"Saale-Zeitung : allgemeine Zeitung für Mitteldeutschland ; Hallesche neueste Nachrichten, Abend-Ausgabe.",
+      "zdb_id":"3000029-4",
+      "publication_date":"1912-03-09T12:00:00Z",
+      "place_of_distribution":["Halle (Saale)"]
+    }]
+  }
+}
