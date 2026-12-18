@@ -40,3 +40,9 @@ Pedido do Alberto às 23h05: "implementar essa página e conectar no menu Conte�
 ## Publicação (18/12/2026, 06h24)
 - A partir de 18/12 06h22, este chat publica (a outra conta parou; decisão do Alberto).
 - Espelho publicado às 06h24 com o menu 3.28. Conferido às 06h25: Conteúdo › Acervo › Jornais e revistas com link; página em PT nos temas claro e escuro, cartões legíveis.
+
+## Imagens das páginas dos EUA (18/12/2026, 08h25)
+- 13 das 17 páginas da LOC ganharam imagem (IIIF de tile.loc.gov, pct:12.5), lidas uma a uma no JSON de cada página da loc.gov (?fo=json). Lista em `imagens-loc-partes.txt`; o gerador lê `imagens-loc.json`.
+- Ficaram sem imagem (a leitura falhou por limite de acesso): The Sun 09/03/1912 (sn83030272), The Sun 01/06/1916 (sn83030272), The Sun 04/09/1916 (sn83030431) e L’Italia 08/03/1912 (sn85066408). Seguem com o cabeçalho desenhado; tentar de novo depois.
+- Direitos: Chronicling America, domínio público ou sem restrição conhecida; crédito "Library of Congress, Chronicling America" já está na página.
+- Desfazer: apagar `imagens-loc.json` e rodar `python3 hemeroteca/gerar_jornais.py` (ou voltar `v1/acervo/jornais.json` para `backup-webflow/jornais-seo-2026-12-18/jornais-antes-imagens.json`).
