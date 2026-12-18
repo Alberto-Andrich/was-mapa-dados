@@ -103,3 +103,8 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 - (Alberto, 16/12 09h19) Grandes exploradores: cartela "Heróis invisíveis" depois de "Sertão e povos indígenas", abrindo a página dos Heróis Invisíveis; e os heróis publicados também entram em "Últimos publicados". Fazer logo depois do Bill Stone.
 - (Alberto, 16/12 13h07) Perfis da lista: seguir um após o outro sem parar; perfil com problema vai para o fim da fila e só no fim pergunto a ele. Ordem: Felicity Aston (em curso), Hermann Buhl, Jerzy Kukuczka, Nirmal Purja, Aleksander Doba, Salomon August Andrée, Michael Collins, Alexei Leonov, Nikolai Przhevalsky, Sven Hedin, Freya Stark; depois pares separados (Tharp/Heezen, Piccard/Jones, Mallory/Irvine, Herzog/Lachenal).
 - (Alberto, 16/12 13h08) México: pelo menos 2 destinos. 1º em curso: Sistema Sac Actun / cenotes da Riviera Maya. 2º: Barranca del Cobre (Chihuahua), depois do 1º.
+
+## Pedido do Alberto (18/12/2026, 07h41) — para depois, junto com as outras pendências
+- **Mapas do espaço:** todas as viagens espaciais (sondas, foguetes, naves, tudo do espaço) devem ganhar um mapa próprio da WAS: o globo, mais a viagem do artefato.
+- **Voyager:** a viagem das Voyager merece o sistema solar, com animação.
+- Lembrar o Alberto junto com as outras pendências.
