@@ -7,21 +7,30 @@
     "d": "1912-03-09",
     "tit": "Wetenschappelijke Berichten. De Zuidpool bereikt?",
     "urn": "MMKB19:000008058:mpeg21:a00011:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "'s-Hertogenbosch",
+    "pageurl": "MMKB19:000008058:mpeg21:p00002",
+    "pg": 2
    },
    {
     "j": "Het vaderland",
     "d": "1912-03-09",
     "tit": "DE AMUNDSEN-EXPEDITIE.",
     "urn": "MMKB23:001509175:mpeg21:a00008:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "'s-Gravenhage; 's-Gravenhage",
+    "pageurl": "MMKB23:001509175:mpeg21:p00001",
+    "pg": 1
    },
    {
     "j": "Algemeen Handelsblad",
     "d": "1912-03-09",
     "tit": "A mundsen gekuldigd.",
     "urn": "ddd:010649841:mpeg21:a0007:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "Amsterdam",
+    "pageurl": "ddd:010649841:mpeg21:p001",
+    "pg": 1
    },
    {
     "j": "Arbeidet",
@@ -29,7 +38,10 @@
     "id": "25808a338d296eddd52aec845aa8e910",
     "urn": "URN:NBN:no-nb_digavis_arbeidet_null_null_19120308_20_68_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/25808a338d296eddd52aec845aa8e910/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_arbeidet_null_null_19120308_20_68_1-1_001_null"
+    ]
    },
    {
     "j": "Aftenposten",
@@ -37,7 +49,11 @@
     "id": "2ca3291c3eec9dd8e34732240e124b7e",
     "urn": "URN:NBN:no-nb_digavis_aftenpostenukensnytt_null_null_19120309_23_29_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/2ca3291c3eec9dd8e34732240e124b7e/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_aftenpostenukensnytt_null_null_19120309_23_29_1-1_001_null",
+     "URN:NBN:no-nb_digavis_aftenpostenukensnytt_null_null_19120309_23_29_1-1_002_null"
+    ]
    },
    {
     "j": "Morgenbladet",
@@ -45,7 +61,37 @@
     "id": "43c61b825183d61413a57fcafff3e24c",
     "urn": "URN:NBN:no-nb_digavis_morgenbladet_null_null_19120308_94_139_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/43c61b825183d61413a57fcafff3e24c/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_morgenbladet_null_null_19120308_94_139_1-1_001_null"
+    ]
+   },
+   {
+    "j": "General-Anzeiger für Dortmund und die Provinz Westfalen. 1890-1926",
+    "id": "MIDSD44BSJRPQLTRWTLPUQPMBSQLBBEX-ALTO10918638_DDB_FULLTEXT",
+    "prov": "Westfälische Wilhelms-Universität Münster Universitäts- und Landesbibliothek",
+    "d": "1912-03-09",
+    "c": "Dortmund",
+    "ac": "de",
+    "pg": 11
+   },
+   {
+    "j": "Berliner Tageblatt und Handels-Zeitung, Abend-Ausgabe",
+    "id": "Y552A3DFNS5DRZWLFYT3VKUK6L3JB4Z5-fulltext_4_DDB_FULLTEXT",
+    "prov": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
+    "d": "1912-03-08",
+    "c": "Berlin",
+    "ac": "de",
+    "pg": 4
+   },
+   {
+    "j": "Düsseldorfer Zeitung : politisches Unterhaltungs- und Anzeigeblatt",
+    "id": "UPCTRUCWHJK7MLEOUK3GTRE7ZWC5KAPV-ALTO14291713_DDB_FULLTEXT",
+    "prov": "Heinrich-Heine-Universität Düsseldorf. Universitäts- und Landesbibliothek Düsseldorf",
+    "d": "1912-03-09",
+    "c": "Düsseldorf",
+    "ac": "de",
+    "pg": 1
    }
   ]
  },
@@ -57,21 +103,30 @@
     "d": "1913-02-11",
     "tit": "Het einde van de Zuidpool-expeditie.",
     "urn": "ddd:010650938:mpeg21:a0019:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "Amsterdam",
+    "pageurl": "ddd:010650938:mpeg21:p001",
+    "pg": 1
    },
    {
     "j": "Het Centrum",
     "d": "1913-02-12",
     "tit": "Ven de poolexpeditie",
     "urn": "ddd:010004158:mpeg21:a0084:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "Utrecht",
+    "pageurl": "ddd:010004158:mpeg21:p001",
+    "pg": 1
    },
    {
     "j": "RK dagblad het huisgezin",
     "d": "1913-02-12",
     "tit": "Wetenschappelijke Berichten",
     "urn": "MMKB19:000007035:mpeg21:a00008:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "'s-Hertogenbosch",
+    "pageurl": "MMKB19:000007035:mpeg21:p00002",
+    "pg": 2
    },
    {
     "j": "Trondhjems Adresseavis",
@@ -79,7 +134,10 @@
     "id": "5894a43296817fd4c94e23f99bf5663c",
     "urn": "URN:NBN:no-nb_digavis_trondhjemsadresseavis_null_null_19130211_147_41_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/5894a43296817fd4c94e23f99bf5663c/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_trondhjemsadresseavis_null_null_19130211_147_41_1-1_003_null"
+    ]
    },
    {
     "j": "Stavanger aftenblad Stavanger Aftenblad",
@@ -87,7 +145,10 @@
     "id": "449442f25dba88453322ddfda90a207f",
     "urn": "URN:NBN:no-nb_digavis_stavangeraftenblad_null_null_19130211_21_35_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/449442f25dba88453322ddfda90a207f/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_stavangeraftenblad_null_null_19130211_21_35_1-1_001_null"
+    ]
    },
    {
     "j": "Aftenposten",
@@ -95,7 +156,11 @@
     "id": "23c8ea25ed49cb911c684e4e2865bf22",
     "urn": "URN:NBN:no-nb_digavis_aftenposten_null_null_19130211_54_76_2",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/23c8ea25ed49cb911c684e4e2865bf22/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_aftenposten_null_null_19130211_54_76_2-1_001_null",
+     "URN:NBN:no-nb_digavis_aftenposten_null_null_19130211_54_76_2-1_002_null"
+    ]
    },
    {
     "j": "Le messager (Lewiston",
@@ -123,7 +188,8 @@
     "prov": "Württembergische Landesbibliothek",
     "d": "1913-02-12",
     "c": "Stuttgart",
-    "ac": "de"
+    "ac": "de",
+    "pg": 3
    },
    {
     "j": "Walder Zeitung : allgemeiner Anzeiger für die Stadtgemeinden Wald, Gräfrath un Umgegend : Publikationsorgan der Stadt Wald",
@@ -131,7 +197,8 @@
     "prov": "Universitäts- und Landesbibliothek der Rheinischen Friedrich-Wilhelms-Universität Bonn",
     "d": "1913-02-12",
     "c": "Kreis Solingen",
-    "ac": "de"
+    "ac": "de",
+    "pg": 1
    },
    {
     "j": "Berliner Abendpost",
@@ -139,7 +206,8 @@
     "prov": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
     "d": "1913-02-12",
     "c": "Berlin",
-    "ac": "de"
+    "ac": "de",
+    "pg": 2
    }
   ]
  },
@@ -151,21 +219,30 @@
     "d": "1916-06-02",
     "tit": "WETENSCHAP. Shackleton.",
     "urn": "ddd:010652788:mpeg21:a0044:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "Amsterdam",
+    "pageurl": "ddd:010652788:mpeg21:p002",
+    "pg": 2
    },
    {
     "j": "De Nederlander",
     "d": "1916-06-02",
     "tit": "WETENSCHAPPEN.",
     "urn": "MMKB15:000791166:mpeg21:a00035:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "Rotterdam",
+    "pageurl": "MMKB15:000791166:mpeg21:p00006",
+    "pg": 6
    },
    {
     "j": "Het vaderland",
     "d": "1916-06-02",
     "tit": "Nieuws van Shackleton.",
     "urn": "MMKB23:001505087:mpeg21:a00070:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "'s-Gravenhage; 's-Gravenhage",
+    "pageurl": "MMKB23:001505087:mpeg21:p00003",
+    "pg": 3
    },
    {
     "j": "Aftenposten",
@@ -173,7 +250,10 @@
     "id": "422a4c8c60e70dcfdca910ec3a44e4c6",
     "urn": "URN:NBN:no-nb_digavis_aftenposten_null_null_19160602_57_279_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/422a4c8c60e70dcfdca910ec3a44e4c6/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_aftenposten_null_null_19160602_57_279_1-1_004_null"
+    ]
    },
    {
     "j": "1ste Mai (Stavanger",
@@ -181,7 +261,10 @@
     "id": "0b956d30458264c86e6f145400cbc782",
     "urn": "URN:NBN:no-nb_digavis_foerstemai_null_null_19160602_17_126_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/0b956d30458264c86e6f145400cbc782/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_foerstemai_null_null_19160602_17_126_1-1_001_null"
+    ]
    },
    {
     "j": "Karlsruher Tagblatt, Erstes Blatt",
@@ -189,7 +272,8 @@
     "prov": "Badische Landesbibliothek",
     "d": "1916-06-02",
     "c": "Karlsruhe",
-    "ac": "de"
+    "ac": "de",
+    "pg": 3
    },
    {
     "j": "Hannoverscher Kurier : Hannoversches Tageblatt ; Morgenzeitung für Niedersachsen",
@@ -197,7 +281,8 @@
     "prov": "Gottfried Wilhelm Leibniz Bibliothek - Niedersächsische Landesbibliothek",
     "d": "1916-06-02",
     "c": "Hannover",
-    "ac": "de"
+    "ac": "de",
+    "pg": 2
    }
   ]
  },
@@ -209,21 +294,30 @@
     "d": "1909-09-07",
     "tit": "AMERIKA PEARY’s REIS.",
     "urn": "MMKB23:001486016:mpeg21:a00060:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "'s-Gravenhage; 's-Gravenhage",
+    "pageurl": "MMKB23:001486016:mpeg21:p00005",
+    "pg": 5
    },
    {
     "j": "Land en volk",
     "d": "1909-09-07",
     "tit": "WETENSCHAP",
     "urn": "MMKB12:000178206:mpeg21:a00020:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "Den Haag",
+    "pageurl": "MMKB12:000178206:mpeg21:p00003",
+    "pg": 3
    },
    {
     "j": "De courant",
     "d": "1909-09-08",
     "tit": "BUITENLAND.",
     "urn": "MMKB19:003501060:mpeg21:a00003:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "Amsterdam; Amsterdam",
+    "pageurl": "MMKB19:003501060:mpeg21:p00001",
+    "pg": 1
    },
    {
     "j": "Arbeidet",
@@ -231,7 +325,10 @@
     "id": "18b7eb9021172077bace8cb66231cc8c",
     "urn": "URN:NBN:no-nb_digavis_arbeidet_null_null_19090907_17_213_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/18b7eb9021172077bace8cb66231cc8c/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_arbeidet_null_null_19090907_17_213_1-1_001_null"
+    ]
    },
    {
     "j": "Glommen",
@@ -239,7 +336,10 @@
     "id": "ddfc9d29c4450bb6b29c3f09b9ddc2af",
     "urn": "URN:NBN:no-nb_digavis_glommen_null_null_19090908_21_138_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/ddfc9d29c4450bb6b29c3f09b9ddc2af/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_glommen_null_null_19090908_21_138_1-1_001_null"
+    ]
    },
    {
     "j": "Morgenbladet",
@@ -247,7 +347,10 @@
     "id": "e9ec6fd3c0a0273719310c978c50c939",
     "urn": "URN:NBN:no-nb_digavis_morgenbladet_null_null_19090907_91_496_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/e9ec6fd3c0a0273719310c978c50c939/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_morgenbladet_null_null_19090907_91_496_1-1_001_null"
+    ]
    },
    {
     "j": "Daily Kennebec journal (Augusta",
@@ -295,7 +398,8 @@
     "prov": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
     "d": "1909-09-08",
     "c": "Berlin",
-    "ac": "de"
+    "ac": "de",
+    "pg": 5
    },
    {
     "j": "Hamburger Fremdenblatt",
@@ -303,7 +407,8 @@
     "prov": "Staats- und Universitätsbibliothek Hamburg Carl von Ossietzky",
     "d": "1909-09-08",
     "c": "Hamburg",
-    "ac": "de"
+    "ac": "de",
+    "pg": 5
    },
    {
     "j": "Berliner Neueste Nachrichten",
@@ -311,7 +416,8 @@
     "prov": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
     "d": "1909-09-07",
     "c": "Berlin",
-    "ac": "de"
+    "ac": "de",
+    "pg": 2
    }
   ]
  },
@@ -323,14 +429,20 @@
     "d": "1929-07-16",
     "tit": "BLERIOT OVER HET KANAAL GEVLOGEN.",
     "urn": "MMSAA06:165621015:mpeg21:a00079:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "Amsterdam",
+    "pageurl": "MMSAA06:165621015:mpeg21:p00008",
+    "pg": 8
    },
    {
     "j": "Algemeen Handelsblad",
     "d": "1910-10-01",
     "tit": "Vliegen. Onze landgenoot Wijnmalen maakt een nieuw wereld-hoogterecord.",
     "urn": "ddd:010337616:mpeg21:a0094:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "Amsterdam",
+    "pageurl": "ddd:010337616:mpeg21:p002",
+    "pg": 2
    },
    {
     "j": "Landsbladet (Oslo",
@@ -338,7 +450,10 @@
     "id": "ba83ea1e86b8b440d2eaf31123998c7c",
     "urn": "URN:NBN:no-nb_digavis_landsbladetoslo_null_null_19090726_17_169_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/ba83ea1e86b8b440d2eaf31123998c7c/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_landsbladetoslo_null_null_19090726_17_169_1-1_001_null"
+    ]
    },
    {
     "j": "Dagbladet (Oslo",
@@ -346,7 +461,10 @@
     "id": "6bae1863a862377a35d8e54b892eb1e7",
     "urn": "URN:NBN:no-nb_digavis_dagbladet_null_null_19090726_41_199_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/6bae1863a862377a35d8e54b892eb1e7/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_dagbladet_null_null_19090726_41_199_1-1_001_null"
+    ]
    },
    {
     "j": "Daily Kennebec journal (Augusta",
@@ -374,7 +492,8 @@
     "prov": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
     "d": "1909-07-26",
     "c": "Berlin",
-    "ac": "de"
+    "ac": "de",
+    "pg": 1
    },
    {
     "j": "Königsberger Hartungsche Zeitung",
@@ -382,7 +501,8 @@
     "prov": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
     "d": "1909-07-26",
     "c": "Königsberg",
-    "ac": "de"
+    "ac": "de",
+    "pg": 5
    }
   ]
  },
@@ -394,14 +514,20 @@
     "d": "1906-11-13",
     "tit": "Buitenlandsch Gemengd Nieuws",
     "urn": "MMKB12:000186116:mpeg21:a00064:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "Den Haag",
+    "pageurl": "MMKB12:000186116:mpeg21:p00005",
+    "pg": 5
    },
    {
     "j": "De courant",
     "d": "1906-11-14",
     "tit": "Gemengde Berichten.",
     "urn": "MMKB19:000956034:mpeg21:a00006:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "Amsterdam; Amsterdam",
+    "pageurl": "MMKB19:000956034:mpeg21:p00001",
+    "pg": 1
    },
    {
     "j": "Agderposten",
@@ -409,7 +535,10 @@
     "id": "bad5546f544d4096809bbf66c249b047",
     "urn": "URN:NBN:no-nb_digavis_agderposten_null_null_19061114_33_265_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/bad5546f544d4096809bbf66c249b047/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_agderposten_null_null_19061114_33_265_1-1_003_null"
+    ]
    },
    {
     "j": "Bergens Aftenblad (II) Bergen",
@@ -417,7 +546,10 @@
     "id": "87a9e315b0380b833bb6bdde993e64bb",
     "urn": "URN:NBN:no-nb_digavis_bergensaftenbladbergenattenattini_null_null_19061113_142_333_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/87a9e315b0380b833bb6bdde993e64bb/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_bergensaftenbladbergenattenattini_null_null_19061113_142_333_1-1_001_null"
+    ]
    },
    {
     "j": "Lewiston evening teller (Lewiston",
@@ -455,7 +587,8 @@
     "prov": "Staatsbibliothek zu Berlin - Preußischer Kulturbesitz",
     "d": "1906-11-14",
     "c": "Berlin",
-    "ac": "de"
+    "ac": "de",
+    "pg": 10
    }
   ]
  },
@@ -467,21 +600,30 @@
     "d": "1927-05-23",
     "tit": "„De vliegende gek”.",
     "urn": "ddd:011114086:mpeg21:a0009:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "Amsterdam",
+    "pageurl": "ddd:011114086:mpeg21:p001",
+    "pg": 1
    },
    {
     "j": "De Tĳd : godsdienstig-staatkundig dagblad",
     "d": "1927-05-23",
     "tit": "LUCHTVAART. NEW-YORK—PARIJS. Behouden aangekomen.",
     "urn": "ddd:010531957:mpeg21:a0179:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "'s-Hertogenbosch",
+    "pageurl": "ddd:010531957:mpeg21:p008",
+    "pg": 8
    },
    {
     "j": "Voorwaarts : sociaal-democratisch dagblad",
     "d": "1927-05-23",
     "tit": "Lindbergh vertelt",
     "urn": "ddd:010211442:mpeg21:a0012:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "Rotterdam",
+    "pageurl": "ddd:010211442:mpeg21:p001",
+    "pg": 1
    },
    {
     "j": "Stavangeren (Stavanger",
@@ -489,7 +631,10 @@
     "id": "48c0d083df2f52647e2c0f9155f7defa",
     "urn": "URN:NBN:no-nb_digavis_stavangerennittenseksten_null_null_19270523_11_117_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/48c0d083df2f52647e2c0f9155f7defa/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_stavangerennittenseksten_null_null_19270523_11_117_1-1_006_null"
+    ]
    },
    {
     "j": "Trondhjems Adresseavis",
@@ -497,7 +642,10 @@
     "id": "0c67746005a2b0e5cbd3b16033e4bdce",
     "urn": "URN:NBN:no-nb_digavis_trondhjemsadresseavis_null_null_19270523_161_118_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/0c67746005a2b0e5cbd3b16033e4bdce/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_trondhjemsadresseavis_null_null_19270523_161_118_1-1_001_null"
+    ]
    },
    {
     "j": "Gula Tidend",
@@ -505,7 +653,10 @@
     "id": "f8a98d8276d5e797284166a052dcde1f",
     "urn": "URN:NBN:no-nb_digavis_gulatidend_null_null_19270523_23_113_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/f8a98d8276d5e797284166a052dcde1f/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_gulatidend_null_null_19270523_23_113_1-1_001_null"
+    ]
    },
    {
     "j": "La gaceta (Tampa",
@@ -553,7 +704,8 @@
     "prov": "Bibliothek der Friedrich-Ebert-Stiftung",
     "d": "1927-05-23",
     "c": "Berlin",
-    "ac": "de"
+    "ac": "de",
+    "pg": 5
    },
    {
     "j": "Dresdner Nachrichten",
@@ -561,7 +713,8 @@
     "prov": "Sächsische Landesbibliothek - Staats- und Universitätsbibliothek Dresden",
     "d": "1927-05-22",
     "c": "Dresden",
-    "ac": "de"
+    "ac": "de",
+    "pg": 1
    },
    {
     "j": "Ratinger Zeitung",
@@ -569,7 +722,8 @@
     "prov": "Universitäts- und Landesbibliothek der Rheinischen Friedrich-Wilhelms-Universität Bonn",
     "d": "1927-05-23",
     "c": "Ratingen",
-    "ac": "de"
+    "ac": "de",
+    "pg": 1
    }
   ]
  },
@@ -581,21 +735,30 @@
     "d": "1928-06-21",
     "tit": "Hoe Maddalena Nobile vond.",
     "urn": "ddd:010527966:mpeg21:a0087:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "'s-Hertogenbosch",
+    "pageurl": "ddd:010527966:mpeg21:p005",
+    "pg": 5
    },
    {
     "j": "Voorwaarts : sociaal-democratisch dagblad",
     "d": "1928-06-22",
     "tit": "De hulp voor Nobile Nieuwe mededeelingen aan de „Citta di Milano\". Niet alle pakketten in 't bezit van Nobile",
     "urn": "ddd:010211977:mpeg21:a0079:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "Rotterdam",
+    "pageurl": "ddd:010211977:mpeg21:p003",
+    "pg": 3
    },
    {
     "j": "Het Vaderland : staat- en letterkundig nieuwsblad",
     "d": "1928-06-21",
     "tit": "NA LANG ZOEKEN GEVONDEN EERSTE HULP AAN NOBILE. De radioberichten plotseling sterker.",
     "urn": "ddd:010011620:mpeg21:a0179:ocr",
-    "ac": "nl"
+    "ac": "nl",
+    "c": "'s-Gravenhage",
+    "pageurl": "ddd:010011620:mpeg21:p009",
+    "pg": 9
    },
    {
     "j": "Nordkapp",
@@ -603,7 +766,10 @@
     "id": "ab868e4b1d044346e7533a61c54168da",
     "urn": "URN:NBN:no-nb_digavis_nordkapp_null_null_19280621_45_48_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/ab868e4b1d044346e7533a61c54168da/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_nordkapp_null_null_19280621_45_48_1-1_001_null"
+    ]
    },
    {
     "j": "Sunnmørsposten",
@@ -611,7 +777,10 @@
     "id": "c9d8167ded35627ce6c453bb5471aa43",
     "urn": "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19280621_46_144_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/c9d8167ded35627ce6c453bb5471aa43/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_sunnmorsposten_null_null_19280621_46_144_1-1_001_null"
+    ]
    },
    {
     "j": "Møre",
@@ -619,7 +788,10 @@
     "id": "6f2cbc2fbde95b197adb38b7463e2127",
     "urn": "URN:NBN:no-nb_digavis_more_null_null_19280621_26_71_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/6f2cbc2fbde95b197adb38b7463e2127/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_more_null_null_19280621_26_71_1-1_002_null"
+    ]
    },
    {
     "j": "Agder tidend Agder Tidend",
@@ -627,7 +799,10 @@
     "id": "0d7c1df7c4badfec52eb18734397d244",
     "urn": "URN:NBN:no-nb_digavis_agdertidend_null_null_19280621_10_144_1",
     "lk": "https://api.nb.no:443/catalog/v1/iiif/0d7c1df7c4badfec52eb18734397d244/manifest",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_agdertidend_null_null_19280621_10_144_1-1_002_null"
+    ]
    },
    {
     "j": "The Milwaukee leader (Milwaukee",
@@ -665,7 +840,8 @@
     "prov": "Westfälische Wilhelms-Universität Münster Universitäts- und Landesbibliothek",
     "d": "1928-06-23",
     "c": "Warendorf",
-    "ac": "de"
+    "ac": "de",
+    "pg": 1
    },
    {
     "j": "Grafinger Zeitung : Heimatblatt für den Bezirk Ebersberg ; mit den amtl. Bekanntmachungen aller Behörden, Nr. 142",
@@ -673,7 +849,8 @@
     "prov": "Bayerische Staatsbibliothek",
     "d": "1928-06-22",
     "c": "Grafing b. München",
-    "ac": "de"
+    "ac": "de",
+    "pg": 1
    },
    {
     "j": "Echo der Gegenwart. 1848-1935",
@@ -681,7 +858,8 @@
     "prov": "Universitäts- und Landesbibliothek der Rheinischen Friedrich-Wilhelms-Universität Bonn",
     "d": "1928-06-21",
     "c": "Aachen",
-    "ac": "de"
+    "ac": "de",
+    "pg": 5
    }
   ]
  }
