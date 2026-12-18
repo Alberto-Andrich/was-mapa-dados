@@ -140,3 +140,6 @@ Picture of Rev. Hudson Stuck.jpg | 0,0,1,1 | stuck-retrato
 Ascent of McKinley 01.jpg | 0,0,1,1 | harper-stuck-muldrow
 Susi and Chuma, Africa, ca.1870-ca.1900 (imp-cswc-GB-237-CSWC47-LS16-055).jpg | 0,0,1,1 | susi-chuma-cswc
 Hut at Ilala, Africa, 1873 (imp-cswc-GB-237-CSWC47-LS16-053).jpg | 0,0,1,1 | ilala-cabana-cswc
+# 18/12 20h: Susi e Chuma (dupla) — só a foto, sem a moldura do slide (USC/CSWC, domínio público)
+Susi and Chuma, Africa, ca.1870-ca.1900 (imp-cswc-GB-237-CSWC47-LS16-055).jpg | 0.205,0.083,0.796,0.926 | susi-chuma-foto
+Hut at Ilala, Africa, 1873 (imp-cswc-GB-237-CSWC47-LS16-053).jpg | 0.080,0.222,0.917,0.848 | ilala-cabana-foto
