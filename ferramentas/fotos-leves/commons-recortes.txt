@@ -99,3 +99,5 @@ Kangchenjunga PangPema.JPG | 0,0,1,1 | tenjen-kangchenjunga
 8,013m Shishapangma Tibet China 西藏 希夏邦马峰 - panoramio.jpg | 0,0,1,1 | tenjen-shishapangma
 Alan Eustace in 2008.jpg | 0,0,1,1 | eustace-retrato
 20180328 Eustace Suit Udvar-Hazy.jpg | 0,0,1,1 | eustace-traje
+TechDiving NOAA.jpg | 0,0,1,1 | gabr-descompressao
+Masbat Bay, Red Sea (13629262075).jpg | 0,0,1,1 | gabr-dahab
