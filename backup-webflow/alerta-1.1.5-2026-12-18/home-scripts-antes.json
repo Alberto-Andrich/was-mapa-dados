@@ -1,0 +1,72 @@
+[
+  {
+    "id": "wasnestedialoader",
+    "displayName": "wasnestedialoader",
+    "version": "1.1.4",
+    "location": "footer",
+    "attributes": {}
+  },
+  {
+    "id": "wasreportagenshome",
+    "displayName": "wasreportagenshome",
+    "version": "1.1.7",
+    "location": "footer",
+    "attributes": {}
+  },
+  {
+    "id": "wasradarhome9",
+    "displayName": "wasradarhome9",
+    "version": "1.0.12",
+    "location": "footer",
+    "attributes": {}
+  },
+  {
+    "id": "wasgecred",
+    "displayName": "wasgecred",
+    "version": "1.0.0",
+    "location": "footer",
+    "attributes": {}
+  },
+  {
+    "id": "wasradarabas",
+    "displayName": "wasradarabas",
+    "version": "1.0.0",
+    "location": "header",
+    "attributes": {}
+  },
+  {
+    "id": "wasinuitcapa",
+    "displayName": "wasinuitcapa",
+    "version": "1.0.0",
+    "location": "header",
+    "attributes": {}
+  },
+  {
+    "id": "was300rotas",
+    "displayName": "was300rotas",
+    "version": "1.0.0",
+    "location": "footer",
+    "attributes": {}
+  },
+  {
+    "id": "gehomerodizio5",
+    "displayName": "GEHomeRodizio5",
+    "version": "2.1.0",
+    "location": "footer",
+    "attributes": {}
+  },
+  {
+    "id": "seriehome",
+    "displayName": "seriehome",
+    "version": "1.0.0",
+    "location": "footer",
+    "attributes": {}
+  },
+  {
+    "id": "alertawas7",
+    "displayName": "AlertaWAS7",
+    "version": "1.0.7",
+    "location": "footer",
+    "attributes": {}
+  }
+]
