@@ -108,3 +108,7 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 - **Mapas do espaço:** todas as viagens espaciais (sondas, foguetes, naves, tudo do espaço) devem ganhar um mapa próprio da WAS: o globo, mais a viagem do artefato.
 - **Voyager:** a viagem das Voyager merece o sistema solar, com animação.
 - Lembrar o Alberto junto com as outras pendências.
+
+## Pedido do Alberto (18/12/2026, 09h35): para depois
+- **Doações e campanhas no site**, além dos planos de membro apoiador: a pessoa poder doar (doação avulsa) e apoiar campanhas específicas.
+- Estudar como operacionalizar isso dentro do próprio site (meio de pagamento, recibo, página de campanha com meta e andamento, 4 línguas). Trazer opções para o Alberto decidir.
