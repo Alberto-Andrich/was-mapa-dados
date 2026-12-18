@@ -1,0 +1,10 @@
+# Progresso Mallory e Irvine (chat "WAS Inicial 08", 18/12/2026)
+
+- Gerador comum: ferramentas/exploradores/perfis/dupla_mallory_irvine.py; Mallory: perfis/mallory.py (build feito, mapas OK nas 4 línguas).
+- Fotos (licença lida na API do Commons, imagens vistas): mallory-1924-grupo (SFA022800267, Shekar 1924, PD), mallory-irvine-folheto (folheto Meteor Film/Nationaal Archief, sem restrições conhecidas, recortado), irvine-retrato (AndrewIrvine.jpg, c. 1920, PD, só 500x628), mallory-1921 e everest-1922-base (candidatos não usados).
+- CMS Mallory: item 6b2539aec6c15e92c2134998; foto-principal fileId 6b2539aec6c15e92c213497c (backup george-mallory-foto.json).
+  - PT completo, isDraft false (10h49).
+  - Falta: EN, ES, FR (create com id + cmsLocaleIds + isDraft false + foto-principal com alt traduzido).
+- Irvine: falta tudo (gerador irvine.py copiando mallory.py, secao('mallory'), slug andrew-irvine, main irvine-retrato, sec mallory-irvine-folheto).
+- Depois: mini mapa v114 (gerar_perfis.py 113 114 gmallory? airvine?), rodapé do modelo, publicar, conferir, LEIA e ENTRADAS.
+- DNA do pé de 2024: sem resultado publicado achado até 18/12 (fica em "Não confirmado" no perfil de Irvine).
