@@ -1,0 +1,41 @@
+# 18/12 09h20 (Brasília): baixa as imagens da LOC listadas em hemeroteca/imagens-loc.json para v1/acervo/jornais-img/,
+# para a página Jornais e revistas não depender do tile.loc.gov (que falha e deixava o "?" azul no lugar das imagens).
+# Uma por vez, com pausa e novas tentativas. Como desfazer: apagar este arquivo e a pasta v1/acervo/jornais-img.
+name: Imagens dos jornais (LOC)
+on:
+  push:
+    branches: [main]
+    paths: ['hemeroteca/imagens-loc.json', '.github/workflows/jornais-img.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: jornais-img
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request
+          d = json.load(open('hemeroteca/imagens-loc.json'))
+          os.makedirs('v1/acervo/jornais-img', exist_ok=True)
+          for k, u in d.items():
+              f = 'v1/acervo/jornais-img/' + k.replace('/', '-') + '.jpg'
+              if os.path.exists(f) and os.path.getsize(f) > 5000: continue
+              for t in range(4):
+                  try:
+                      r = urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (WAS hemeroteca; github actions)'}), timeout=60)
+                      b = r.read()
+                      if b[:3] == b'\xff\xd8\xff' and len(b) > 5000:
+                          open(f, 'wb').write(b); print('ok', k, len(b)); break
+                      print('nao-jpg', k, len(b))
+                  except Exception as e: print('erro', k, t, e)
+                  time.sleep(15 * (t + 1))
+              time.sleep(5)
+          PY
+          git config user.name "WAS jornais"; git config user.email "actions@users.noreply.github.com"
+          git add v1/acervo/jornais-img; git diff --cached --quiet && exit 0
+          git commit -m "Imagens dos jornais (LOC): $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done; exit 1
