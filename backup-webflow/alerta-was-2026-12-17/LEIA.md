@@ -26,3 +26,14 @@ Pedido do Alberto: 12h34 (prioridade), 13h44 (epidemias), 17h45 (faixa na Home +
 - Home: apagar o bloco "Alerta WAS 1.0.1" do rodapé (ou colar rodape-home-antes.html).
 - Página: pôr em rascunho (draft) ou apagar o script do rodapé dela.
 - Coleta: apagar `.github/workflows/alerta-was.yml`.
+
+## 5. Seção da Home e cards novos (17/12, 22h00, pedido do Alberto 21h45)
+- Pedido: seção visual na Home com 6 cards e título "Alerta WAS", mais embaixo, antes da Linha do tempo; cada card com um minimapa do país e 3 barrinhas crescentes de gravidade (mínimo, médio, máximo), como as do Radar; na página, minimapa e bandeira também.
+- `v1/alerta/alerta-was-1.0.5.js` (1.0.3 = seção e cards; 1.0.4 e 1.0.5 = correções das cores do minimapa no tema claro, que saíam escuras nos primeiros cards).
+  - Home: seção própria logo depois de #materias-home (antes da Linha do tempo), criada na hora em que a página abre, para o rodízio pintar a cor do ciclo (regra do painel). 6 cards: até 3 desastres ou epidemias recentes (tipos diferentes) e o resto avisos de nível máximo, sorteados a cada visita. Botão "Ver todos os alertas (N)". No celular os cards rolam na horizontal. A faixa curta no alto do Radar (1.0.1) sumiu: a 1.0.5 tira a faixa se a 1.0.1 ainda carregar pelo rodapé da Home.
+  - Cards (Home e página): minimapa do país em destaque na cor da gravidade (anel quando o país é muito pequeno; sem país, mapa-múndi com ponto pulsando), bandeira (até 3), tipo e data, título, texto, 3 barrinhas e "Nível mínimo / médio / máximo"; na página, fontes e se o texto é automático ou revisado. Cada card da Home leva ao card certo na página (/alerta-was#a-<id>).
+  - Minimapas: `v1/alerta/mapas/<iso>.svg` (237 países, 1,9 MB no total) e `mapas/mundo.svg`, gerados por `ferramentas/alerta/gerar_mapas.py` no GitHub Actions (`.github/workflows/alerta-base.yml`) a partir do Natural Earth 1:50m (domínio público). Bandeiras: `v1/alerta/bandeiras/<iso>.png` (250, Flagpedia/flagcdn.com, PNG 160 px).
+  - Scripts registrados: AlertaWAS5 (id alertawas5, 1.0.5) nas mesmas 7 páginas (Destinos Template, Home, Guias de destino, Temas, Territórios, Busca, Recordes); os registros antigos (alertawas, alertawas3, alertawas4) ficaram sem uso. Página /alerta-was: rodapé com alerta-was-1.0.5.js.
+  - Conferido às 21h58 (página, celular e computador) e 22h01 (Home, computador): cores certas no tema claro.
+- Pendente pequeno (próxima versão): o texto "Nível médio" sai avermelhado (o passe automático do tema pinta textos vermelhos); pôr a cor da gravidade com contraste (laranja escuro #b45309 no claro). Tirar do rodapé da Home a linha da 1.0.1 quando o rodapé for mexido de novo.
+- Desfazer: nas 7 páginas, trocar alertawas5 por alertawas (1.0.2) ou remover; na página, voltar o rodapé para alerta-was-1.0.1.js.
