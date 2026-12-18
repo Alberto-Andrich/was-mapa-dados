@@ -92,5 +92,13 @@
  "tx-no-c9d8167ded35627ce6c453bb5471aa43": "https://api.nb.no/catalog/v1/items/c9d8167ded35627ce6c453bb5471aa43/contentfragments?q=Nobile&fragSize=600&fragments=6",
  "tx-no-6f2cbc2fbde95b197adb38b7463e2127": "https://api.nb.no/catalog/v1/items/6f2cbc2fbde95b197adb38b7463e2127/contentfragments?q=Nobile&fragSize=600&fragments=6",
  "tx-no-0d7c1df7c4badfec52eb18734397d244": "https://api.nb.no/catalog/v1/items/0d7c1df7c4badfec52eb18734397d244/contentfragments?q=Nobile&fragSize=600&fragments=6",
- "ddb-amundsen1912b": "https://api.deutsche-digitale-bibliothek.de/search/index/newspaper-issues/select?q=plainpagefulltext%3AAmundsen%20AND%20publication_date%3A%5B1912-03-08T00%3A00%3A00Z%20TO%201912-03-09T23%3A59%3A59Z%5D&rows=12&fl=*"
+ "ddb-amundsen1912b": "https://api.deutsche-digitale-bibliothek.de/search/index/newspaper-issues/select?q=plainpagefulltext%3AAmundsen%20AND%20publication_date%3A%5B1912-03-08T00%3A00%3A00Z%20TO%201912-03-09T23%3A59%3A59Z%5D&rows=12&fl=*",
+ "probe-nb-alto1": "https://api.nb.no/catalog/v1/metadata/0c67746005a2b0e5cbd3b16033e4bdce/altos/URN:NBN:no-nb_digavis_trondhjemsadresseavis_null_null_19270523_161_118_1-1_001_null",
+ "probe-nb-alto2": "https://api.nb.no/catalog/v1/items/0c67746005a2b0e5cbd3b16033e4bdce/altos/URN:NBN:no-nb_digavis_trondhjemsadresseavis_null_null_19270523_161_118_1-1_001_null",
+ "probe-nb-alto3": "https://api.nb.no/catalog/v1/metadata/URN:NBN:no-nb_digavis_trondhjemsadresseavis_null_null_19270523_161_118_1-1_001_null/altos",
+ "probe-nb-item": "https://api.nb.no/catalog/v1/items/0c67746005a2b0e5cbd3b16033e4bdce",
+ "probe-ddb-item1": "https://api.deutsche-digitale-bibliothek.de/2/items/U5JUCH2436RKTOTCGCNMPGIQ5DYPF6X7",
+ "probe-ddb-item2": "https://api.deutsche-digitale-bibliothek.de/items/U5JUCH2436RKTOTCGCNMPGIQ5DYPF6X7/view",
+ "probe-ddb-item3": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/U5JUCH2436RKTOTCGCNMPGIQ5DYPF6X7",
+ "probe-ddb-img": "https://iiif.deutsche-digitale-bibliothek.de/image/2/349f8aad-ca10-46a9-8e9f-ec7ac7958758/info.json"
 }
