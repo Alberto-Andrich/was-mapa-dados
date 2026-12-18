@@ -11,3 +11,4 @@
 - 15h25: Clark EN criado. Faltam Clark ES e FR (payloads em backup-webflow/exploradores-2026-12-13/william-clark-{es,fr}.json; create com id 6b257925e9dcf51eb005da4d + cmsLocaleIds + isDraft false); depois mini mapa v117 (gerar_perfis.py 116 117 meriwether-lewis william-clark), rodapé, publicar, conferir, LEIA ## 33, ENTRADAS.
 - 15h26: Clark ES criado. Falta Clark FR.
 - 15h27: Clark FR criado. CLARK COMPLETO NO CMS. Próximo: mini mapa v117.
+- 15h32: mini mapa v117 no Worker; rodapé v116→v117 gravado e conferido; espelho publicado (b60ce6ba). LEIA ## 33 e ENTRADAS escritos. Falta: conferir Lewis PT e Clark PT (claro e escuro).
