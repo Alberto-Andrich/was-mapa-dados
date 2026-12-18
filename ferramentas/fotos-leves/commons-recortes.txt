@@ -132,3 +132,6 @@ Edmund Hillary, c. 1953, autograph removed.jpg | 0,0,1,1 | hillary-1953
 Edmund Hillary and Tenzing Norgay.jpg | 0,0,1,1 | hillary-tenzing-1953
 Tenzing Norgay.jpg | 0,0,1,1 | tenzing-retrato
 Sherpa Tensing's visit to Snowdonia (1494245).jpg | 0,0,1,1 | tenzing-snowdonia
+Meriwether Lewis-Charles Willson Peale.jpg | 0,0,1,1 | lewis-peale
+William Clark-Charles Willson Peale.jpg | 0,0,1,1 | clark-peale
+Lewis and clark-expedition.jpg | 0,0,1,1 | lewis-clark-russell
