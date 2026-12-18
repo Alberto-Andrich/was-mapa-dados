@@ -147,5 +147,13 @@
  "lic-de-5W7UJKXVDSEPXHC5RIVTGCESDKPUNEGH": "https://api.deutsche-digitale-bibliothek.de/2/items/5W7UJKXVDSEPXHC5RIVTGCESDKPUNEGH",
  "img-test-nl": "https://resolver.kb.nl/resolve?urn=MMKB19:000008058:mpeg21:p00002:image",
  "img-test-de": "https://iiif.deutsche-digitale-bibliothek.de/image/2/9da393e4-8c41-4c82-8aba-da3a31f0c750/full/700,/0/default.jpg",
- "img-test-us": "https://tile.loc.gov/image-services/iiif/service:ndnp:fu:batch_fu_bivens_ver01:data:sn86002403:00513681598:1927052301:0481/full/pct:12.5/0/default.jpg"
+ "img-test-us": "https://tile.loc.gov/image-services/iiif/service:ndnp:fu:batch_fu_bivens_ver01:data:sn86002403:00513681598:1927052301:0481/full/pct:12.5/0/default.jpg",
+ "perfil-cs-stuck": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Hudson+Stuck&srnamespace=6&srlimit=40&srprop=size&format=json",
+ "perfil-cs-harper": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=Walter+Harper&srnamespace=6&srlimit=40&srprop=size&format=json",
+ "perfil-cs-ascent": "https://commons.wikimedia.org/w/api.php?action=query&list=search&srsearch=%22Ascent+of+Denali%22+OR+%22Ascent+of+McKinley%22+OR+Karstens+1913&srnamespace=6&srlimit=40&srprop=size&format=json",
+ "perfil-cat-stuck": "https://commons.wikimedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category%3AHudson+Stuck&cmlimit=100&format=json",
+ "perfil-cat-harper": "https://commons.wikimedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category%3AWalter+Harper&cmlimit=100&format=json",
+ "perfil-wp-harper": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Walter+Harper&redirects=1&format=json",
+ "perfil-wp-stuck": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Hudson+Stuck&redirects=1&format=json",
+ "perfil-wp-images": "https://en.wikipedia.org/w/api.php?action=query&prop=images&titles=Walter+Harper%7CHudson+Stuck%7CHarry+Karstens%7CRobert+Tatum&imlimit=100&format=json"
 }
