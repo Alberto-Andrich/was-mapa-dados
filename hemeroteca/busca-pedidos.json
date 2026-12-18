@@ -155,5 +155,6 @@
  "perfil-cat-harper": "https://commons.wikimedia.org/w/api.php?action=query&list=categorymembers&cmtitle=Category%3AWalter+Harper&cmlimit=100&format=json",
  "perfil-wp-harper": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Walter+Harper&redirects=1&format=json",
  "perfil-wp-stuck": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Hudson+Stuck&redirects=1&format=json",
- "perfil-wp-images": "https://en.wikipedia.org/w/api.php?action=query&prop=images&titles=Walter+Harper%7CHudson+Stuck%7CHarry+Karstens%7CRobert+Tatum&imlimit=100&format=json"
+ "perfil-wp-images": "https://en.wikipedia.org/w/api.php?action=query&prop=images&titles=Walter+Harper%7CHudson+Stuck%7CHarry+Karstens%7CRobert+Tatum&imlimit=100&format=json",
+ "perfil-ii-harper-stuck": "https://commons.wikimedia.org/w/api.php?action=query&prop=imageinfo&iiprop=size%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist%7CDateTimeOriginal%7CImageDescription%7CCredit%7CUsageTerms&titles=File%3AHudson+Stuck+%288481184210%29.jpg%7CFile%3APortrait+of+Hudson+Stuck.jpg%7CFile%3AStuck.Karstens.jpg%7CFile%3AWalter+harper.jpg%7CFile%3AAscent+of+McKinley+01.jpg%7CFile%3AHudson+Stuck.jpg%7CFile%3AHudsonStuck.jpg%7CFile%3APicture+of+Rev.+Hudson+Stuck.jpg&format=json"
 }
