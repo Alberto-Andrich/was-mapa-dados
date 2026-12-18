@@ -14,3 +14,10 @@
 - Recordes: card apollo-10 ganhou link (campo l) para /historic-expeditions/apollo-10. Desfazer: `recordes-dados-antes-apollo10.json` desta pasta.
 - Espelho publicado; PT conferido na nuvem (navegador sem WebGL: o mapa interativo precisa ser visto num aparelho de verdade).
 - Desfazer: isDraft true no item (4 línguas) e voltar o recordes-dados.json.
+
+## 2. Artemis II (slug artemis-ii, item 6b250d109070a02877a5c9f1) — 07h42
+- 4 línguas, foto principal no CDN (fileId 6b250d109070a02877a5c9e1, o pôr da Terra atrás da Lua), retrato da tripulação e mapa SVG no Worker; mapa interativo por data-mm.
+- Fatos: NASA (comunicados de 06/04 e 10/04/2026), Scientific American, AP, Al Jazeera, Space.com. O recorde caiu pouco antes das 14h (EDT) de 06/04; o máximo foi 406.771 km.
+- Critério: os "primeiros" da tripulação e a pequena diferença entre a previsão (406.788 km) e o número final (406.771 km) estão na página.
+- Recordes: card artemis-ii ligado à página. Desfazer: `recordes-dados-antes-artemis.json` desta pasta.
+- Desfazer: isDraft true no item (4 línguas).
