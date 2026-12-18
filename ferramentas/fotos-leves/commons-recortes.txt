@@ -103,3 +103,6 @@ TechDiving NOAA.jpg | 0,0,1,1 | gabr-descompressao
 Masbat Bay, Red Sea (13629262075).jpg | 0,0,1,1 | gabr-dahab
 Молчанов Алексей.jpg | 0,0,1,1 | molchanov-retrato
 Alexey&Natalia Molchanova, Slovenia, Maribor, freediving World Championship, 2007.jpg | 0,0,1,1 | molchanov-mae
+François Gabart (5).jpg | 0,0,1,1 | gabart-retrato
+François Gabart Brest 2017 102.jpg | 0,0,1,1 | gabart-chegada
+François Gabart Brest 2017 108.jpg | 0,0,1,1 | gabart-publico
