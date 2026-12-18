@@ -35,6 +35,23 @@ def e(s, lang):
     return re.sub(r'\[\[([^|\]]+)\|([^\]]+)\]\]', lk, out)
 def a(s): return html.escape(s, quote=True).replace('&#x27;', '&#39;')
 
+
+# 18/12/2026: o mapa da página é o mini mapa interativo da WAS (regra do Alberto: nunca mapa desenhado por nós).
+# A config vai no atributo data-mm da figura; o rodapé do modelo de Expedições históricas (mini mapa v68) monta o mapa.
+# O SVG fica só como reserva para quem abre sem JavaScript. Mesma lógica de ferramentas/mini/gerar_perfis.py (k='V').
+COR = ['#ff5a4a', '#e3c463', '#7fc6ea', '#b48ef0']
+def mm_cfg(P):
+    sp = P['mapa']['spec']; L4 = ('pt', 'en', 'es', 'fr')
+    kt = {l: t(P['nome_l'], l) for l in L4}
+    e_ = {'k': 'V', 'nm': 1, 'kt': kt, 'pts': [], 'lin': [], 'tk': sp.get('tipo') or {'pt': 'Lugar', 'en': 'Place', 'es': 'Lugar', 'fr': 'Lieu'}, 'mg': 1}
+    for i, p_ in enumerate(sp['pts']['pt']):
+        e_['pts'].append([round(p_[0], 4), round(p_[1], 4), {l: sp['pts'][l][i][2] for l in L4}, 'cid'])
+    for j, r in enumerate(sp['rotas']):
+        e_['lin'].append({'c': COR[j % 4], 't': 'line', 'p': [[round(x, 4), round(y, 4)] for x, y in r], 'n': (sp.get('rot') or [kt] * len(sp['rotas']))[j]})
+    if sp.get('pl'): e_['pl'] = 1
+    elif sp.get('bbox'): e_['bb'] = list(sp['bbox'])
+    return e_
+
 def corpo(P, lang, img_main, img_sec, map_url):
     B = LB[lang]; h = []; p = lambda x: f"<p class='dw-p'>{e(x, lang)}</p>"
     nav = [(s['id'], t(s['nav'], lang)) for s in P['secoes']] + [('certezas', B['cert']), ('mapa', B['nav'][0]), ('numeros', B['nav'][1]), ('quem-estava-la', B['nav'][2]), ('linha-do-tempo', B['nav'][3]), ('legado', B['nav'][4])]
@@ -56,7 +73,7 @@ def corpo(P, lang, img_main, img_sec, map_url):
     for i, key in enumerate(('confirmado', 'nao', 'espec')):
         cards += f"<div class='dw-card'><h3 class='dw-card-h'>{B['cc'][i]}</h3>" + ''.join(f"<p class='dw-card-p'>{e(x, lang)}</p>" for x in t(P['certezas'][key], lang)) + "</div>"
     h.append(f"<div class='{cls()}' id='certezas'><div class='dw-wrap'><h2 class='dw-h2'>{B['cert']}</h2>{p(B['certi'].format(n=t(P['nome_curto'], lang)))}<div class='dw-cards'>{cards}</div></div></div>")
-    h.append(f"<div class='{cls()}' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>{e(t(P['mapa']['h2'], lang), lang)}</h2>{p(t(P['mapa']['txt'], lang))}<figure class='dw-fig-map'><img src='{map_url}' loading='lazy' alt='{a(t(P['mapa']['alt'], lang))}' class='dw-img'><figcaption class='dw-cap dw-cap'>{e(t(P['mapa']['cap'], lang), lang)}</figcaption></figure></div></div>")
+    h.append(f"<div class='{cls()}' id='mapa'><div class='dw-wrap'><h2 class='dw-h2'>{e(t(P['mapa']['h2'], lang), lang)}</h2>{p(t(P['mapa']['txt'], lang))}<figure class='dw-fig-map' data-mm='{a(json.dumps(mm_cfg(P), ensure_ascii=False, separators=(",", ":")))}'><img src='{map_url}' loading='lazy' alt='{a(t(P['mapa']['alt'], lang))}' class='dw-img'><figcaption class='dw-cap dw-cap'>{e(t(P['mapa']['cap'], lang), lang)}</figcaption></figure></div></div>")
     h.append(f"<div class='{cls()}' id='numeros'><div class='dw-wrap'><h2 class='dw-h2'>{B['num']}</h2><div class='dw-stats'>" + ''.join(f"<div class='dw-stat'><div class='dw-stat-n'>{e(t(a_, lang), lang)}</div><div class='dw-stat-t'>{e(t(b_, lang), lang)}</div></div>" for a_, b_ in P['stats']) + "</div></div></div>")
     qc = ''
     for nm, url, tx in P['quem']['cards']:
