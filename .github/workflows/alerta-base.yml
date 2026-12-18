@@ -1,12 +1,13 @@
 # Alerta WAS, base visual (17/12/2026, pedido do Alberto 21h45): minimapas dos países (Natural Earth 1:50m, domínio público)
 # e bandeiras (flagcdn.com / Flagpedia, PNG 160 px; bandeiras nacionais são de domínio público) para os cards do Alerta WAS.
+# 18/12/2026 13h50: também gera v1/alerta/mapas2 (minimapas com o quadro do continente, Alerta WAS 1.1.0).
 # Roda quando o gerador ou este arquivo mudam, ou à mão (Actions > "Alerta WAS base" > Run workflow).
 # Desfazer: apagar este arquivo e as pastas v1/alerta/mapas e v1/alerta/bandeiras (o JS volta a mostrar só o mapa-múndi).
 name: Alerta WAS base
 on:
   push:
     branches: [main]
-    paths: ['ferramentas/alerta/gerar_mapas.py', '.github/workflows/alerta-base.yml']
+    paths: ['ferramentas/alerta/gerar_mapas.py', 'ferramentas/alerta/gerar_mapas2.py', '.github/workflows/alerta-base.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -22,6 +23,7 @@ jobs:
           pip install -q shapely
           curl -fsSL https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson -o /tmp/ne50.geojson
           python3 ferramentas/alerta/gerar_mapas.py /tmp/ne50.geojson
+          python3 ferramentas/alerta/gerar_mapas2.py /tmp/ne50.geojson
       - name: Bandeiras
         run: |
           mkdir -p v1/alerta/bandeiras
@@ -33,7 +35,7 @@ jobs:
       - name: Publicar
         run: |
           git config user.name "WAS alerta"; git config user.email "actions@users.noreply.github.com"
-          git add v1/alerta/mapas v1/alerta/bandeiras v1/alerta/paises-geo.json
+          git add v1/alerta/mapas v1/alerta/mapas2 v1/alerta/bandeiras v1/alerta/paises-geo.json
           git diff --cached --quiet && { echo "sem mudança"; exit 0; }
           git commit -q -m "Alerta WAS: minimapas e bandeiras"
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*7)); done; exit 1
