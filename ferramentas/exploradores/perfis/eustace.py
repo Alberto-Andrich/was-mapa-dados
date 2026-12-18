@@ -153,8 +153,8 @@ P = dict(
           'Las imágenes vienen de Wikimedia Commons. Los hechos se verificaron el 17 de diciembre de 2026 en la Wikipedia en inglés (Alan Eustace y StratEx Space Dive), Guinness World Records, el Museo Nacional del Aire y del Espacio (Smithsonian), NBC News y el Christian Science Monitor.',
           'Les images viennent de Wikimedia Commons. Les faits ont été vérifiés le 17 décembre 2026 dans Wikipédia en anglais (Alan Eustace et StratEx Space Dive), Guinness World Records, le National Air and Space Museum (Smithsonian), NBC News et le Christian Science Monitor.'),
  creditos=[dict(txt=L('Alan Eustace em Taipé, 5 de maio de 2008. Foto de Rico Shen. Licença CC BY-SA 3.0.', 'Alan Eustace in Taipei, 5 May 2008. Photograph by Rico Shen. CC BY-SA 3.0 licence.', 'Alan Eustace en Taipéi, 5 de mayo de 2008. Foto de Rico Shen. Licencia CC BY-SA 3.0.', 'Alan Eustace à Taipei, le 5 mai 2008. Photo de Rico Shen. Licence CC BY-SA 3.0.'),
-                url='https://commons.wikimedia.org/wiki/File%3AAlan_Eustace_in_2008.jpg'),
+                arquivo='Alan Eustace in 2008.jpg'),
            dict(txt=L('O traje de Eustace no Centro Udvar-Hazy, 28 de março de 2018. Foto de Balon Greyjoy. CC0 (domínio público).', 'Eustace’s suit at the Udvar-Hazy Center, 28 March 2018. Photograph by Balon Greyjoy. CC0 (public domain).', 'El traje de Eustace en el Centro Udvar-Hazy, 28 de marzo de 2018. Foto de Balon Greyjoy. CC0 (dominio público).', 'La combinaison d’Eustace au centre Udvar-Hazy, le 28 mars 2018. Photo de Balon Greyjoy. CC0 (domaine public).'),
-                url='https://commons.wikimedia.org/wiki/File%3A20180328_Eustace_Suit_Udvar-Hazy.jpg')],
+                arquivo='20180328 Eustace Suit Udvar-Hazy.jpg')],
 )
 P['mapa']['spec']['rot'] = []
