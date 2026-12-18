@@ -97,3 +97,5 @@ Kristin in 2023.jpg | 0,0,1,1 | harila-retrato-2023
 K2, Mount Godwin Austen, Chogori, Savage Mountain.jpg | 0,0,1,1 | harila-k2
 Kangchenjunga PangPema.JPG | 0,0,1,1 | tenjen-kangchenjunga
 8,013m Shishapangma Tibet China 西藏 希夏邦马峰 - panoramio.jpg | 0,0,1,1 | tenjen-shishapangma
+Alan Eustace in 2008.jpg | 0,0,1,1 | eustace-retrato
+20180328 Eustace Suit Udvar-Hazy.jpg | 0,0,1,1 | eustace-traje
