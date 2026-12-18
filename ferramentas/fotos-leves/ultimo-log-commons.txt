@@ -1,4 +1,4 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 254; faltam: 0
-novas: 0 prontas: 348 erros: 0
+novas: 0 prontas: 350 erros: 0
