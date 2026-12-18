@@ -188,3 +188,6 @@ P = dict(
 
 # 16/12/2026 (correção de mapas): nome de cada trecho na legenda do mapa da WAS, na ordem de spec['rotas'] (lido por ferramentas/mini/gerar_perfis.py).
 P['mapa']['spec']['rot'] = [{'pt': '1908: Nova York → Panamá → Huascarán', 'en': '1908: New York → Panama → Huascarán', 'es': '1908: Nueva York → Panamá → Huascarán', 'fr': '1908 : New York → Panama → Huascarán'}, {'pt': '1911: Panamá → Arequipa → Coropuna', 'en': '1911: Panama → Arequipa → Coropuna', 'es': '1911: Panamá → Arequipa → Coropuna', 'fr': '1911 : Panama → Arequipa → Coropuna'}]
+# 18/12/2026 (mini mapa v121): ordem de posicionamento dos rótulos (spec['sk'], índice do ponto -> chave). O Orizaba escolhe
+# primeiro e fica à direita (longe dos botões); o Popocatépetl, a 1,3° a oeste, vai para cima ou para baixo.
+P['mapa']['spec']['sk'] = {2: -200}
