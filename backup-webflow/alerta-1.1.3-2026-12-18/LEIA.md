@@ -1,4 +1,4 @@
-# Alerta WAS 1.1.3 e 1.1.4: busca por país e continente (18/12/2026, 14h22–14h40 de Brasília)
+# Alerta WAS 1.1.3 e 1.1.4: busca por país e continente (18/12/2026, 14h22–14h36 de Brasília)
 
 Pedido do Alberto às 14h09 (chat WAS Inicial 12). Proposta enviada no mesmo chat, sem resposta ainda; foi construída por ser reversível. Ajustar se ele preferir o menu suspenso continente → país.
 
@@ -22,7 +22,7 @@ Pedido do Alberto às 14h09 (chat WAS Inicial 12). Proposta enviada no mesmo cha
 - No espelho (1.1.3, 14h32): a busca funcionou, mas apareceram 2 defeitos, corrigidos na **1.1.4** (14h31 no cabeçalho, no rodapé às 14h35):
   1. cards e níveis escondidos pelos filtros continuavam na tela: o `display:flex` do card vencia o atributo `hidden` (vinha desde a 1.1.0, também no filtro por tipo). Regra nova `.aw [hidden]{display:none!important}`;
   2. quem digitava antes de os dados dos países chegarem via "Nenhum país com esse nome"; agora a lista aparece quando os dados chegam.
-- No espelho (1.1.4, 14h39): `?pais=US` no tema claro escolhido no botão (3 cards, 13 destinos), África + "mo" no escuro (Marrocos, Moçambique ⚠ 1), bandeiras carregadas.
+- No espelho (1.1.4, 14h35): `?pais=US` no tema claro escolhido no botão (3 cards, 13 destinos), África + "mo" no escuro (Marrocos, Moçambique ⚠ 1), bandeiras carregadas.
 
 ## Como desfazer
 No rodapé da página Alerta WAS, voltar o `src` para `alerta-was-1.1.2.js` (conteúdo em `rodape-alerta-antes.html`); não voltar para a 1.1.3, que tem o defeito dos cards e publicar o espelho. O `paises-busca.json` pode ficar.
