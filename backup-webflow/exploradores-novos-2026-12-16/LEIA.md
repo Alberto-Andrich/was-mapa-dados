@@ -294,3 +294,14 @@ Próximo: cartela Heróis invisíveis (pedido 09h19), depois Nellie Bly.
 - Mini mapa v109 = v108 + os dois (commit d553e8a). Rodapé do modelo de exploradores de v108 para v109 às 19h14, releitura igual (backup: backup-webflow/harila-tenjen-v109-2026-12-17/).
 - Conferido às 19h16 no navegador da nuvem, só a página FR de Tenjen: texto, foto, legendas, links e botões certos.
 - Desfazer: isDraft true nos dois itens (4 línguas); rodapé de volta para v108; arquivos pelo git.
+
+## 28. Alan Eustace (17/12)
+- Item 6b24783ab5f136a55a74d72e (alan-eustace), PT/EN/ES/FR, categoria Espaço e estratosfera. Rascunho PT às 21h03 para a foto ir ao CDN; texto completo em 4 línguas às 21h07–21h10; espelho publicado às 21h25 (publishTaskId c010f4c1-c643-4fdb-a8ae-89d1d1f8f055).
+- Gerador: ferramentas/exploradores/perfis/eustace.py (fontes no cabeçalho: Wikipédia en, Guinness 107938, Smithsonian NASM, NBC, CSMonitor). Payloads: backup-webflow/exploradores-2026-12-13/alan-eustace-{pt,en,es,fr}.json e alan-eustace-foto.json.
+- Fotos (licença lida na API do Commons, imagens vistas): "Alan Eustace in 2008.jpg", Rico Shen, 05/05/2008, CC BY-SA 3.0 (eustace-retrato); "20180328 Eustace Suit Udvar-Hazy.jpg", Balon Greyjoy, 28/03/2018, CC0 (eustace-traje). NÃO usada: "Alan Eustace 24-10-2014.jpg" (parece foto de imprensa enviada como obra própria).
+- Certezas: a altura exata tem três números (135.908 pés medidos, 135.890 pés enviados à FAI = 41.419 m, Guinness 41.422 m) e a data de nascimento varia (Wikipédia 19/12/1956; outras 1956 ou 1957); os dois ficam em "Não confirmado". Quem é "o" recordista depende da categoria (com e sem drogue, Baumgartner mantém a velocidade): "Especulação". O card do recorde continua com 41.422 m (Guinness).
+- Mapa: só pontos (Orlando, Mountain View, Roswell, Chantilly).
+- Botões: Auguste Piccard e /records#rec-eustace.
+- Mini mapa v110 = v109 + Eustace (commit 0c093ab). Rodapé do modelo de v109 para v110 às 21h22, releitura igual (backup: backup-webflow/eustace-v110-2026-12-17/).
+- Conferido às 21h27 no navegador da nuvem, só a página PT: texto, foto, legendas, links e botões certos.
+- Desfazer: isDraft true no item (4 línguas); rodapé de volta para v109; arquivos pelo git.
