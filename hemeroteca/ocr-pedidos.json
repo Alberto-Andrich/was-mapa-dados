@@ -114,5 +114,29 @@
  "gal-bpt6k2911564-3": {
   "u": "https://gallica.bnf.fr/ark:/12148/bpt6k2911564/f3.texteBrut",
   "t": "html"
+ },
+ "sn83045433-1913-12-29-8-x0454": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_braniff_ver01/data/sn83045433/00294558111/1913122901/0454.xml",
+  "t": "alto"
+ },
+ "sn83045433-1913-12-29-8-x0468": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_braniff_ver01/data/sn83045433/00294558111/1913122901/0468.xml",
+  "t": "alto"
+ },
+ "sn83045462-1913-12-29-2-x0594": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_quarren_ver01/data/sn83045462/00280658856/1913122901/0594.xml",
+  "t": "alto"
+ },
+ "sn83045462-1913-12-29-2-x0596": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_quarren_ver01/data/sn83045462/00280658856/1913122901/0596.xml",
+  "t": "alto"
+ },
+ "sn89074109-1916-09-08-3-x1158": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/ndhi/batch_ndhi_kramer_ver01/data/sn89074109/00295863900/1916090801/1158.xml",
+  "t": "alto"
+ },
+ "sn89074109-1916-09-08-3-x1162": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/ndhi/batch_ndhi_kramer_ver01/data/sn89074109/00295863900/1916090801/1162.xml",
+  "t": "alto"
  }
 }
