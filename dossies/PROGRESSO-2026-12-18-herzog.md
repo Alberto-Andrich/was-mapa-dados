@@ -10,3 +10,4 @@
 - 12h22: Herzog EN criado, isDraft false.
 - 12h23: Herzog ES criado.
 - 12h24: Herzog FR criado. HERZOG COMPLETO NO CMS (PT/EN/ES/FR, isDraft false). Próximo: Lachenal PT (update), EN, ES, FR.
+- 12h25: Lachenal PT completo, isDraft false. Faltam Lachenal EN, ES, FR; depois mini mapa v115, rodapé, publicar, conferir, LEIA ## 31, ENTRADAS.
