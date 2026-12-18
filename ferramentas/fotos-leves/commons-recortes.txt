@@ -114,3 +114,7 @@ Artemis 2 Crew Portrait.jpg | 0,0,1,1 | artemis2-tripulacao
 Earthset (art002e009288).jpg | 0,0,1,1 | artemis2-earthset
 Sodebo Ultim 3 vu de côté.jpg | 0,0,1,1 | sodebo-lado
 Voilier Ultime Sodebo 3 à Lorient en juin 2021 DSC 0225.jpg | 0,0,1,1 | sodebo-lorient
+Bertrand Piccard, 2018 (cropped).jpg | 0,0,1,1 | bpiccard-retrato
+Gondola from Cameron R-650 ‘Breitling Orbiter 3’ -HB-BRA- (51265636245).jpg | 0,0,1,1 | orbiter3-gondola
+Brian Jones 1999.jpg | 0,0,1,1 | bjones-retrato
+Bertrand Piccard and Brian Jones.jpg | 0,0,1,1 | piccard-jones-1999
