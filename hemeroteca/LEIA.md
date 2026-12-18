@@ -56,3 +56,21 @@ Pedidos do Alberto às 15h16 e 15h18: cada cartão conta o que a notícia diz; o
 - `jornais.json` v1.1.0: campos novos `temas`, `tm` (tema do momento), `r` (resumo), `h` (manchete).
 ### Desfazer
 Voltar a página para o script `wasacervojornais` 1.0.2 (add_page_script) e publicar; os dados novos são compatíveis com a 1.0.2.
+
+## 1.2.0 (dados): jornais do mundo, lote 02 (18/12/2026, 19h00, Brasília)
+Pedido do Alberto às 15h40: jornais do mundo todo, com resumo nas 4 línguas e direitos conferidos. A página continua no script `wasacervojornais` 1.1.0 (os dados novos são compatíveis; só o `jornais.json` mudou, v1.2.0, com `hl` próprio).
+- **Acervos testados** (workflow `.github/workflows/hemeroteca-busca.yml`, que grava as respostas em `busca/`; lista em `busca-pedidos.json`):
+  - funcionam: Delpher/KB (Holanda, API SRU), Deutsches Zeitungsportal/DDB (Alemanha, índice Solr + ficha por edição), Nasjonalbiblioteket (Noruega, API + ALTO), LOC (EUA);
+  - não funcionam pelo GitHub Actions: ANNO (Áustria, página de verificação), BNE (Espanha, 403), Welsh Newspapers (Reino Unido, Cloudflare), Papers Past (Nova Zelândia, Incapsula), Finlândia (500), Mediestream/Dinamarca (API responde vazio), Europeana com a chave `api2demo` (quase nada). Trove precisa de chave. Gallica segue em espera (decisão de 17/12).
+- **Direitos** (imagem só quando o reuso, inclusive comercial, é livre):
+  - Delpher/KB: a KB declara livres de direitos as publicações com mais de 70 anos; imagem sim, crédito "Delpher (KB)".
+  - DDB: licença lida edição por edição (`busca/lic-de-*`). Imagem só com Public Domain Mark, CC0 ou CC BY-SA (com crédito e licença no `fn`). In Copyright, CNE, "unbekannt" e BY-NC-SA: só ficha, resumo e link.
+  - Nasjonalbiblioteket: as edições vêm marcadas CC BY-NC-ND (`contentClasses`): só ficha, resumo e link, sem imagem.
+  - LOC: domínio público / sem restrição conhecida (EUA, publicados até 1928).
+- **Seleção**: `selecionar_lote02.py` → `selecao-lote-02.json` (até 3 jornais distintos por acervo e momento). **Leitura**: textos em `busca/tx-nl-*`, `busca/alto-no-*`, `busca/ddb-*` e `ocr/` (LOC), lidos só em trechos em volta da palavra-chave. **Resumos**: `resumos_mundo.py` (R2, 74 itens), com os erros dos jornais apontados; 8 descartes com motivo em `DESCARTE` (datas erradas na busca, palavra ausente, OCR misturado).
+- **Momentos novos**: Dois homens no Polo Norte? (Cook e Peary, 1909), O Italia no gelo e o sumiço de Amundsen (1928), Santos-Dumont voa em Paris (1906), Blériot atravessa a Mancha (1909), Lindbergh chega a Paris (1927); temas novos "O Ártico" e "Os pioneiros da aviação". Os momentos antigos ganharam jornais da Holanda, Alemanha e Noruega.
+- **Total**: 102 páginas (EUA 34, Holanda 20, Alemanha 19, Noruega 17, França 12), 75 jornais, 10 momentos, 5 países.
+- **Imagens**: `imagens-loc.json` agora também tem chaves `nl/…` (KB) e `de/…` (DDB IIIF); o workflow `jornais-img.yml` instala Pillow e reduz a 700 px as páginas largas.
+- Testado no Chrome local com a 1.1.0 (PT claro, FR escuro 390 px): sem erros, cartões novos com cidade, língua, manchete, resumo e "Ver a página em {acervo}".
+### Desfazer
+Voltar `v1/acervo/jornais.json` para a versão do commit anterior (1.1.0) com `git checkout <commit> -- v1/acervo/jornais.json` e push; ou restaurar `hemeroteca/gerar_jornais.py` (cópia em `backup-webflow/jornais-1.2.0-2026-12-18/gerar_jornais-antes.py`) e rodar.
