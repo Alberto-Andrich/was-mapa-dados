@@ -14,3 +14,4 @@
 - 13h30: Tenzing ES criado. Falta Tenzing FR; depois mini mapa v116, rodapé, publicar, conferir, LEIA, ENTRADAS.
 - 13h31: Tenzing FR criado. TENZING COMPLETO NO CMS. Próximo: mini mapa v116.
 - 13h32: mini mapa v116 = v115 + edmund-hillary + tenzing-norgay (node --check OK). Push; esperar deploy ~3 min antes de gravar o rodapé.
+- 13h34: rodapé relido (igual ao backup v115), gravado com v116, relido (igual). Backups em backup-webflow/hillary-tenzing-v116-2026-12-18/. Espelho publicado (publishTaskId 947b35b0-894b-44f0-937b-ae2f82a58bf6). Próximo: conferir Hillary PT e Tenzing PT (claro e escuro), LEIA ## 32, ENTRADAS.
