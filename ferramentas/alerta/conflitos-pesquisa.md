@@ -8,7 +8,7 @@
 - **RD Congo** (Reino Unido, atualizado 08/10/2026): só partes do país. Nenhuma viagem: faixa de 50 km da fronteira com a RCA; leste (Haut-Uélé, Ituri, Kivu do Norte e do Sul, Maniema, Tanganyika, Haut-Lomami); território de Kwamouth (Mai-Ndombe). Só o essencial: distritos de N'djili e Kimbanseke e trecho da N1 em Kinshasa; Parque Nacional de Upemba; aeroporto de Bangoka (Kisangani). Motivos: combates nos Kivus (M23 e forças ruandesas em Goma e Bukavu); ataques de drones perto de Kisangani; surto de ebola (emergência internacional da OMS desde 17/05/2026).
 - **República Centro-Africana** (Reino Unido, atualizado 03/12/2026): nenhuma viagem à maior parte do país; Bangui (inclusive o aeroporto M'Poko) só o essencial; situação política; sem embaixada britânica.
 
-Faltam 8: Sudão, Somália, Sudão do Sul, Síria, Chade, Ucrânia, Uganda, Iêmen.
+Pesquisa completa (23 de 23).
 Nota: travel.state.gov recusou a consulta de Burquina Faso; gov.uk respondeu bem.
 
 ## Lote 2 (18/12, 09h00; fonte: gov.uk/foreign-travel-advice)
@@ -24,3 +24,16 @@ Nota: travel.state.gov recusou a consulta de Burquina Faso; gov.uk respondeu bem
 - **Mianmar** (atualizado 04/08/2026): nenhuma viagem aos estados Chin, Kachin, Kayah, Kayin, Mon e Rakhine, regiões Sagaing e Magway, norte do Shan e de Mandalay, quase todo Tanintharyi e Bago a leste da via expressa Yangon-Mandalay; só o essencial no sul e leste do Shan, Mandalay, sul de Tanintharyi, resto de Bago e 7 distritos de Ayeyarwady. Conflito cada vez mais instável; o regime militar pode impor restrições a qualquer hora.
 - **Níger** (atualizado 23/10/2026): nenhuma viagem ao país todo, inclusive Niamey; mais sequestros de estrangeiros em 2026; risco de atentados (ataques perto do palácio e do aeroporto de Niamey); instabilidade desde o golpe de julho de 2023.
 - **Rússia** (atualizado 01/12/2026): nenhuma viagem ao país todo; invasão da Ucrânia (drones, defesa aérea, voos interrompidos); poucos voos de volta; risco de detenção; risco alto de atentados nas grandes cidades; binacionais de 18 a 30 anos sujeitos a alistamento.
+
+## Lote 4 (18/12, 09h10; gov.uk, salvo Uganda)
+- **Sudão** (atualizado 11/05/2026): nenhuma viagem, inclusive Cartum, por causa do conflito militar (cessar-fogos rompidos várias vezes); só o essencial no Triângulo de Hala'ib e em Bir Tawil; embaixada britânica fechada, sem retiradas.
+- **Somália** (atualizado 04/06/2026): nenhuma viagem, inclusive à Somalilândia, salvo Awdal, Maroodijeh e Sahil (só o essencial); grupos terroristas e violência; mais combates entre al-Shabaab e o governo perto de Mogadíscio.
+- **Sudão do Sul** (atualizado 25/08/2026): nenhuma viagem ao país todo; violência armada e crime; situação política imprevisível; aeroporto de Juba e espaço aéreo podem fechar; ebola na região.
+- **Síria** (atualizado 18/11/2026): nenhuma viagem ao país todo; segurança imprevisível; risco de atentados; tensão regional desde o início de 2026.
+- **Chade** (atualizado 14/12/2026): nenhuma viagem a 80 km da fronteira com a Líbia, 30 km das outras fronteiras, Tibesti, oeste de Kanem e região do lago Chade; só o essencial no resto, inclusive N'Djamena, Borkou e Ennedi. Motivos na página "Riscos regionais" (falta ler).
+- **Ucrânia** (atualizado 03/12/2026): nenhuma viagem à Crimeia, à maior parte do país (inclusive Kiev, centro e leste) e a 50 km da fronteira com Belarus; só o essencial no oeste (Zakarpattia, Ivano-Frankivsk, Ternopil, Chernivtsi, Lviv e partes de Volyn, Rivne e Zhytomyr). Ataques russos de mísseis e drones, cortes de luz e água, espaço aéreo fechado, lei marcial.
+- **Uganda** (EUA, travel.state.gov, nível 4, 04/06/2026): o Reino Unido NÃO desaconselha viagem; o nível máximo vem dos EUA. Motivos dos EUA: surto de ebola (vírus Bundibugyo), fronteira com a RD Congo fechada e quarentena de 21 dias para quem chega de lá; crime violento; ameaça terrorista (inclusive em parques nacionais); protestos; leis contra pessoas LGBTQ+. Áreas citadas: Karamoja, fronteiras com Sudão do Sul e RD Congo (Bundibugyo, Ntoroko, Kasese), do lago Albert à fronteira de Ruanda, Parque Nacional Queen Elizabeth. **Atenção:** destinos de aventura da WAS em Uganda (Bwindi, guia de destino) — os textos precisam citar a divergência EUA × Reino Unido ("depende do critério").
+- **Iêmen** (atualizado 10/12/2026): nenhuma viagem, inclusive Socotra; risco alto de escalada; ameaças do Irã; ataques houthis à Arábia Saudita e a navios desde julho de 2026; embaixada suspensa; Socotra com confrontos entre facções, pirataria e terrorismo nas águas próximas.
+
+## Próximo passo
+Escrever os 23 textos (tit e txt em PT, EN, ES, FR; f = fontes) num rascunho `ferramentas/alerta/conflitos-rascunho.json`, no tom neutro e suave da WAS, e mostrar ao Alberto. Só depois da aprovação passar para `v1/alerta/conflitos.json` (que o site marca como "Texto revisado pela WAS").
