@@ -1,0 +1,15 @@
+{
+ "loc-peary-1909": "https://www.loc.gov/collections/chronicling-america/?q=peary+pole&dates=1909-09-07/1909-09-08&fo=json&c=25&at=results",
+ "loc-lindbergh-1927": "https://www.loc.gov/collections/chronicling-america/?q=lindbergh+paris&dates=1927-05-21/1927-05-23&fo=json&c=25&at=results",
+ "delpher-amundsen-1912": "https://jsru.kb.nl/sru/sru?version=1.2&operation=searchRetrieve&x-collection=DDD_artikel&recordSchema=ddd&maximumRecords=20&query=Amundsen%20and%20date%20within%20%2208-03-1912%2009-03-1912%22",
+ "anno-nfp-19120308-1": "https://anno.onb.ac.at/cgi-content/annoshow?text=nfp|19120308|1",
+ "dk-amundsen-1912": "https://labs.statsbiblioteket.dk/labsapi/api/aviser/export/fields?query=Amundsen%20AND%20py%3A1912&fields=link&fields=recordID&fields=timestamp&fields=familyId&fields=lplace&fields=fulltext_org&max=10&structure=header&structure=content&format=JSON",
+ "europeana-amundsen-1912": "https://api.europeana.eu/record/v2/search.json?wskey=api2demo&query=Amundsen&qf=YEAR:1912&qf=TYPE:TEXT&rows=30&profile=standard",
+ "wales-amundsen-1912": "https://newspapers.library.wales/search?alt=full&query=Amundsen&range%5Bmin%5D=1912&range%5Bmax%5D=1912",
+ "bne-amundsen": "https://hemerotecadigital.bne.es/hd/es/results?t=Amundsen&s=0",
+ "ddb-amundsen-1912": "https://api.deutsche-digitale-bibliothek.de/search/index/newspaper-issues/select?q=plainpagefulltext%3AAmundsen%20AND%20publication_date%3A%5B1912-03-08T00%3A00%3A00Z%20TO%201912-03-09T23%3A59%3A59Z%5D&rows=10&fl=id,paper_title,publication_date,place_of_distribution,zdb_id",
+ "paperspast-amundsen-1912": "https://paperspast.natlib.govt.nz/newspapers?query=amundsen&start_date=08-03-1912&end_date=09-03-1912",
+ "nb-amundsen-1912": "https://api.nb.no/catalog/v1/items?q=Amundsen&filter=mediatype:aviser&filter=date:[19120308%20TO%2019120309]&size=20",
+ "fi-amundsen-1912": "https://digi.kansalliskirjasto.fi/rest/binding-search/search/binding?offset=0&count=10",
+ "chronam-old-api": "https://chroniclingamerica.loc.gov/search/pages/results/?andtext=amundsen&date1=03/08/1912&date2=03/09/1912&dateFilterType=range&format=json&rows=5"
+}

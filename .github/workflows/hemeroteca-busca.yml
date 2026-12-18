@@ -1,0 +1,44 @@
+# 18/12/2026 16h45 (Brasília): sonda e busca nos acervos de jornais do mundo (pedido do Alberto, 15h40).
+# Lê hemeroteca/busca-pedidos.json ({id: url}) e grava a resposta crua (até 400 KB) em hemeroteca/busca/<id>.txt,
+# com a 1a linha "HTTP <status> <tipo>". Só pesquisa: nada disto vai ao site.
+# Como desfazer: apagar este arquivo, hemeroteca/busca-pedidos.json e a pasta hemeroteca/busca.
+name: Hemeroteca busca
+on:
+  push:
+    branches: [main]
+    paths: ['hemeroteca/busca-pedidos.json', '.github/workflows/hemeroteca-busca.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: hemeroteca-busca
+jobs:
+  busca:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          import json, os, time, urllib.request, urllib.error
+          UA = {'User-Agent': 'Mozilla/5.0 (WAS hemeroteca research; github actions; contato via worldadventuresociety.org)', 'Accept': '*/*'}
+          d = json.load(open('hemeroteca/busca-pedidos.json'))
+          os.makedirs('hemeroteca/busca', exist_ok=True)
+          for k, u in d.items():
+              f = 'hemeroteca/busca/' + k + '.txt'
+              if os.path.exists(f): continue
+              st, ct, b = 0, '', b''
+              for t in range(2):
+                  try:
+                      r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=90)
+                      st, ct, b = r.status, r.headers.get('Content-Type', ''), r.read(400000); break
+                  except urllib.error.HTTPError as e:
+                      st, ct, b = e.code, e.headers.get('Content-Type', ''), e.read(3000); break
+                  except Exception as e:
+                      st, b = -1, str(e).encode(); time.sleep(8)
+              open(f, 'wb').write(f'HTTP {st} {ct}\n'.encode() + b)
+              print(k, st, len(b)); time.sleep(3)
+          PY
+          git config user.name "WAS hemeroteca"; git config user.email "actions@users.noreply.github.com"
+          git add hemeroteca/busca; git diff --cached --quiet && exit 0
+          git commit -m "Hemeroteca: busca $(date -u +%FT%H%M)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done; exit 1
