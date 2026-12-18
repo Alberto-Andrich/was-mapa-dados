@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T00:20:45Z",
+ "atualizado": "2026-12-18T00:22:11Z",
  "sem_texto_revisado": [
   {
    "p": "af",
@@ -8,6 +8,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.afg.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/afghanistan"
     }
    ]
   },
@@ -18,6 +22,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.bfa.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/burkina-faso"
     }
    ]
   },
@@ -28,6 +36,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/belarus"
     }
    ]
   },
@@ -38,6 +50,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cod.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo"
     }
    ]
   },
@@ -48,6 +64,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.caf.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/central-african-republic"
     }
    ]
   },
@@ -58,6 +78,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hti.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/haiti"
     }
    ]
   },
@@ -68,6 +92,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.irq.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/iraq"
     }
    ]
   },
@@ -78,6 +106,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.irn.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/iran"
     }
    ]
   },
@@ -88,6 +120,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.prk.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/north-korea"
     }
    ]
   },
@@ -98,6 +134,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lbn.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/lebanon"
     }
    ]
   },
@@ -108,6 +148,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.lby.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/libya"
     }
    ]
   },
@@ -118,6 +162,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mli.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/mali"
     }
    ]
   },
@@ -128,6 +176,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.mmr.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/myanmar"
     }
    ]
   },
@@ -138,6 +190,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ner.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/niger"
     }
    ]
   },
@@ -148,6 +204,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.rus.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/russia"
     }
    ]
   },
@@ -158,6 +218,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sdn.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/sudan"
     }
    ]
   },
@@ -168,6 +232,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.som.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/somalia"
     }
    ]
   },
@@ -178,6 +246,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ssd.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/south-sudan"
     }
    ]
   },
@@ -188,6 +260,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.syr.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/syria"
     }
    ]
   },
@@ -198,6 +274,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tcd.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/chad"
     }
    ]
   },
@@ -208,6 +288,10 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ukr.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/ukraine"
     }
    ]
   },
@@ -228,11 +312,13 @@
     {
      "n": "U.S. Department of State",
      "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.yem.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/yemen"
     }
    ]
   }
  ],
- "doencas_sem_traducao": [
-  "WHO’s Global Public Health Intelligence Activities"
- ]
+ "doencas_sem_traducao": []
 }
