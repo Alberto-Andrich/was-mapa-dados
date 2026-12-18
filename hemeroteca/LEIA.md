@@ -36,3 +36,7 @@ Pedido do Alberto às 23h05: "implementar essa página e conectar no menu Conte�
 ### Desfazer
 - Página: pôr em rascunho (draft) ou apagar no Designer.
 - Menu: voltar o rodapé do site (Custom code › Footer) para backup-webflow/jornais-revistas-2026-12-17/site-footer-antes-3.27.html.
+
+## Publicação (18/12/2026, 06h24)
+- A partir de 18/12 06h22, este chat publica (a outra conta parou; decisão do Alberto).
+- Espelho publicado às 06h24 com o menu 3.28. Conferido às 06h25: Conteúdo › Acervo › Jornais e revistas com link; página em PT nos temas claro e escuro, cartões legíveis.
