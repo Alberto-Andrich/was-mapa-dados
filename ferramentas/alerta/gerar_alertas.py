@@ -254,7 +254,7 @@ def _():
                'eastern mediterranean': ['Mediterrâneo Oriental (região da OMS)', 'Eastern Mediterranean (WHO region)', 'Mediterráneo Oriental (región de la OMS)', 'Méditerranée orientale (région de l’OMS)']}
         reg = next((v2 for k2, v2 in REG.items() if k2 in lugar.lower()), None)
         l = [', '.join(pn(x, i) for x in c) if c else (reg[i] if reg else (lugar or '')) for i in range(4)]
-        tit_ = [f'{nomes[i]}: {l[i]}' if l[i] else nomes[i] for i in range(4)]
+        tit_ = [f'{nomes[i]}{chr(160) + ":" if i == 3 else ":"} {l[i]}' if l[i] else nomes[i] for i in range(4)]
         url = 'https://www.who.int/emergencies/disease-outbreak-news/item/' + (v.get('UrlName') or '')
         ITENS.append(dict(id='oms-' + (v.get('UrlName') or norm(t).replace(' ', '-'))[:80], src='oms', t='epidemia', g=2, p=c, lat=None, lon=None, d=d, ate=d,
             tit=tit_,
