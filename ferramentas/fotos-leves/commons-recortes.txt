@@ -122,4 +122,4 @@ George Mallory (midden, met cirkel rond het hoofd) en andere leden van de Engels
 George Mallory.jpg | 0,0,1,1 | mallory-1921
 1922 Everest expedition at Base Camp.jpg | 0,0,1,1 | everest-1922-base
 AndrewIrvine.jpg | 0,0,1,1 | irvine-retrato
-Naar den Hoogsten Top der Aarde (8865915647).jpg | 0,0,1,1 | everest-1924-painel
+Naar den Hoogsten Top der Aarde (8865915647).jpg | 0.537,0.240,0.961,0.662 | mallory-irvine-folheto
