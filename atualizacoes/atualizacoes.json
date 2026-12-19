@@ -1,9 +1,17 @@
 {
- "at": "2026-12-19T03:31:05Z",
+ "at": "2026-12-19T03:36:07Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 1,
+ "hoje": 2,
  "itens": [
+  {
+   "t": "2026-12-19T00:32-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Novo perfil Edward Whymper",
+   "link": "https://was-mirror.webflow.io/explorers",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T00:12-03:00",
    "hora": true,
@@ -314,14 +322,6 @@
    "secao": "Expedições históricas",
    "titulo": "Apollo 10",
    "link": "https://was-mirror.webflow.io/historic-expeditions/apollo-10",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T06:24-03:00",
-   "hora": true,
-   "secao": "Menu do topo",
-   "titulo": "Espelho publicado com o menu 3.28",
-   "link": "https://was-mirror.webflow.io/conteudo/jornais-e-revistas",
    "publicado": true
   }
  ]
