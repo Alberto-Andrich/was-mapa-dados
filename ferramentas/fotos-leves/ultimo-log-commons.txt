@@ -1,6 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 283; faltam: 2
-ok Quill_dormant_vulcano__cropped_-ceccfe19 (1920, 1152)
-ok The_Quill_seen_from_the_Atlantic_side_of_the_island_Sint_Eus-88ab105c (1920, 1071)
-novas: 2 prontas: 423 erros: 0
+lista: 285; faltam: 2
+ok Saint_Barth_-_Vue_a_rienne_-_Octobre_2009-b53a3599 (1920, 1035)
+ok St__Barthelemy_from_Ile_Forchue_-_panoramio-9678939 (1920, 1277)
+novas: 2 prontas: 425 erros: 0
