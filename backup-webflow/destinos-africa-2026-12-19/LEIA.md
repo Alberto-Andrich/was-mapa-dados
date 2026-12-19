@@ -147,4 +147,13 @@ Prontos com foto: `e38.py` Mali (Bandiagara, Ferdinand Reus, CC BY-SA 2.0; capa 
 - Conferido no Chrome: escuro 0 textos baixos; claro só os créditos brancos dos cards-link (falso positivo). EN/ES/FR 200. Tema voltou ao escuro; aba fechada.
 
 ## Próximos (depois do chat 43)
-Burkina Faso, RCA, Chade, Nigéria, Camarões e Guiné (modo guerra; nenhum começado: falta pesquisa, fotos, capas no Worker e `e40.py`..`e45.py`); depois Santa Helena, Mayotte e Saara Ocidental.
+(Burkina Faso feito no chat 44, abaixo.) RCA, Chade, Nigéria, Camarões e Guiné (modo guerra; nenhum começado: falta pesquisa, fotos, capas no Worker e `e40.py`..`e45.py`); depois Santa Helena, Mayotte e Saara Ocidental.
+
+## Burkina Faso, 19/12 (chat WAS Inicial 44), espelho publicado 19h56
+- **Burkina Faso**, `6b2709b98a4917192a1fec5b`, slug `burkina-faso`; foto `6b270a661e2dfefaa32ee25b` (Aerial view Pics de Sindou, Rwhaun, CC BY-SA 4.0; a outra candidata era BF-Tiébélé-Maisons du quartier Royal, WILLAV-FR). Avisos conferidos em 19/12: EUA nível 4 (4/5/2026; funcionários não saem de Ouagadougou), Canadá "evite toda viagem" (14/10/2026), Reino Unido e Austrália (contra viagem). Sem exploradores ligados (Binger e Barth sem perfil). Alternativas: Koutammakou, Kakum, Taï. País `["bf"]`. `e40.py`.
+- Fotos: `perfil-wpimg-guerra-bf/bf2` deram pouco; as categorias `perfil-cm-bf-*` vieram vazias; a busca `perfil-cs-bf-sindou/tiebele/banfora` (generator=search) achou bem.
+- Foto `null` na criação (build do Worker): gravada de novo com `name` + `foto-principal` ~3 min depois. Corpos gravados por mim, um locale por vez.
+- Conferido no Chrome: escuro 0 textos baixos; claro só os créditos brancos dos cards-link (falso positivo). EN/ES/FR 200. 404 no `?v=2`, ok no `?v=3`. Tema voltou ao escuro; aba fechada. Desfazer: `unpublish_collection_items` com o id. Nunca apagar.
+
+## Próximos (depois do chat 44)
+RCA, Chade, Nigéria, Camarões e Guiné (modo guerra; nenhum começado); depois Santa Helena, Mayotte e Saara Ocidental.
