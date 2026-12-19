@@ -8,9 +8,9 @@ O rodízio da Home (`v1/home/rodizio-capas-*.js`, rodapé da Home) põe na vaga 
 ## O que mudou
 - `v1/home/rodizio-capas-2.2.4.js` = 2.2.3 + `navios-da-ciencia` em DATA (2026-12-19T07:03) e em NOVOS (4 línguas; foto do Beagle no estreito de Magalhães, R. T. Pritchett 1890, domínio público, `v1/leves-h/PSM_V57_D097_Hms_beagle_in_the_straits_of_magellan-5eef7f5f-1600.webp`).
 - Rodapé da Home (página `64deae254b5dc28b31804160`): src 2.2.3 → 2.2.4 + comentário. Antes/depois aqui (`home-footer-antes.html`, `home-footer-depois.html`).
-- Espelho publicado 19/12 08h56.
+- Espelho publicado 19/12 08h51 (o comentário no rodapé diz 08h55; não vale republicar só por isso).
 
-## Conferido (08h59, Chrome, Home PT)
+## Conferido (08h53, Chrome, Home PT)
 Ordem: Navios da ciência (1º painel) … Astrofotografia (vaga 5); Auroras foram para o sorteio. Foto carregada. Contraste do painel: escuro 6,86 a 18,16; claro 6,13 a 13,33 (bege #e9e4d8). Tema do Chrome voltou ao escuro.
 
 ## Reportagem nova daqui em diante
