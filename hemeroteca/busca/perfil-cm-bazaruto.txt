@@ -1,6 +1,0 @@
-HTTP 429 text/plain
-You are making too many requests to the API.
-Please follow the best practices at https://www.mediawiki.org/wiki/Wikimedia_APIs/Rate_limits.
-If you are unsure how to get the access you need, contact bot-traffic@wikimedia.org.
-
-request-id: f137c949-6c60-413c-8e29-5758a3de8f95
