@@ -211,5 +211,21 @@
  "rep-hms-wp-hms-sulphur-1826": "https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1&redirects=1&titles=HMS+Sulphur+%281826%29",
  "rep-hms-wp-hms-herald-1822": "https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1&redirects=1&titles=HMS+Herald+%281822%29",
  "rep-hms-wp-first-voyage-of-james-cook": "https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1&redirects=1&titles=First+voyage+of+James+Cook",
- "rep-hms-wp-second-voyage-of-james-cook": "https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1&redirects=1&titles=Second+voyage+of+James+Cook"
+ "rep-hms-wp-second-voyage-of-james-cook": "https://en.wikipedia.org/w/api.php?action=query&format=json&prop=extracts&explaintext=1&redirects=1&titles=Second+voyage+of+James+Cook",
+ "delpher-piccard1931": "https://jsru.kb.nl/sru/sru?version=1.2&operation=searchRetrieve&x-collection=DDD_artikel&recordSchema=ddd&maximumRecords=25&query=Piccard%20and%20date%20within%20%2228-05-1931%2029-05-1931%22",
+ "ddb-piccard1931": "https://api.deutsche-digitale-bibliothek.de/search/index/newspaper-issues/select?q=plainpagefulltext%3APiccard%20AND%20publication_date%3A%5B1931-05-28T00%3A00%3A00Z%20TO%201931-05-29T23%3A59%3A59Z%5D&rows=25&fl=*",
+ "nb-piccard1931": "https://api.nb.no/catalog/v1/items?q=Piccard&filter=mediatype:aviser&filter=date:[19310528%20TO%2019310529]&size=25",
+ "loc-piccard1931": "https://www.loc.gov/collections/chronicling-america/?q=Piccard&dates=1931-05-28/1931-05-29&fo=json&c=30&at=results",
+ "delpher-earhart1937": "https://jsru.kb.nl/sru/sru?version=1.2&operation=searchRetrieve&x-collection=DDD_artikel&recordSchema=ddd&maximumRecords=25&query=Earhart%20and%20date%20within%20%2203-07-1937%2004-07-1937%22",
+ "ddb-earhart1937": "https://api.deutsche-digitale-bibliothek.de/search/index/newspaper-issues/select?q=plainpagefulltext%3AEarhart%20AND%20publication_date%3A%5B1937-07-03T00%3A00%3A00Z%20TO%201937-07-04T23%3A59%3A59Z%5D&rows=25&fl=*",
+ "nb-earhart1937": "https://api.nb.no/catalog/v1/items?q=Earhart&filter=mediatype:aviser&filter=date:[19370703%20TO%2019370704]&size=25",
+ "loc-earhart1937": "https://www.loc.gov/collections/chronicling-america/?q=Earhart&dates=1937-07-03/1937-07-04&fo=json&c=30&at=results",
+ "delpher-everest1953": "https://jsru.kb.nl/sru/sru?version=1.2&operation=searchRetrieve&x-collection=DDD_artikel&recordSchema=ddd&maximumRecords=25&query=Everest%20and%20date%20within%20%2202-06-1953%2003-06-1953%22",
+ "ddb-everest1953": "https://api.deutsche-digitale-bibliothek.de/search/index/newspaper-issues/select?q=plainpagefulltext%3AEverest%20AND%20publication_date%3A%5B1953-06-02T00%3A00%3A00Z%20TO%201953-06-03T23%3A59%3A59Z%5D&rows=25&fl=*",
+ "nb-everest1953": "https://api.nb.no/catalog/v1/items?q=Everest&filter=mediatype:aviser&filter=date:[19530602%20TO%2019530603]&size=25",
+ "loc-everest1953": "https://www.loc.gov/collections/chronicling-america/?q=Everest&dates=1953-06-02/1953-06-03&fo=json&c=30&at=results",
+ "locpg-sn85066408-19120308": "https://www.loc.gov/resource/sn85066408/1912-03-08/ed-1/?sp=1&fo=json&at=page,resource",
+ "locpg-sn83030272-19120309": "https://www.loc.gov/resource/sn83030272/1912-03-09/ed-1/?sp=1&fo=json&at=page,resource",
+ "locpg-sn83030272-19160601": "https://www.loc.gov/resource/sn83030272/1916-06-01/ed-1/?sp=1&fo=json&at=page,resource",
+ "locpg-sn83030431-19160904": "https://www.loc.gov/resource/sn83030431/1916-09-04/ed-1/?sp=1&fo=json&at=page,resource"
 }
