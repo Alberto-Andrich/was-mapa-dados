@@ -49,3 +49,4 @@ Fila do dossiê 1046, seção 4, item 7 (Filas grandes de destinos), Caribe: Sab
 - `v1/alerta/destinos-paises.json`: `"sint-maarten":["sx"]`.
 - Gerador `gerador/e04.py` (envio `e04_upd.json`, `e04_new0..2.json`).
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
+- Espelho publicado 19/12 ~11h57. Conferido no Chrome (PT): título, capa 1600 × 1035, 11 títulos de seção, link para Colombo; contraste em 127 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro; aba fechada.
