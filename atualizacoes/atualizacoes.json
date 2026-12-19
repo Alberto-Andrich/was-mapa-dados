@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T20:03:02Z",
+ "at": "2026-12-19T20:24:43Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2026-12-19": 53,
+  "2026-12-19": 57,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,38 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T17:20-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Reserva Natural de Abuko, na Gâmbia",
+   "link": "https://was-mirror.webflow.io/destinations/abuko-nature-reserve",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T17:20-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Koutammakou, no Togo e no Benim, o país",
+   "link": "https://was-mirror.webflow.io/destinations/koutammakou",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T17:20-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Arquipélago dos Bijagós, na Guiné-Bissau",
+   "link": "https://was-mirror.webflow.io/destinations/bijagos-archipelago",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T17:20-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Pico Basilé, na Guiné Equatorial, o vulcão",
+   "link": "https://was-mirror.webflow.io/destinations/pico-basile",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T16:58-03:00",
    "hora": true,
@@ -306,38 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Sint Eustatius",
    "link": "https://was-mirror.webflow.io/destinations/sint-eustatius",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T11:24-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Saba, a ilha-vulcão do Caribe Neerlandês",
-   "link": "https://was-mirror.webflow.io/destinations/saba",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T10:44-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Parque Nacional Iztaccíhuatl-Popocatépetl",
-   "link": "https://was-mirror.webflow.io/destinations/iztaccihuatl-popocatepetl",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T10:30-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Laguna San Ignacio, o berçário",
-   "link": "https://was-mirror.webflow.io/destinations/laguna-san-ignacio",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T09:45-03:00",
-   "hora": true,
-   "secao": "Home",
-   "titulo": "Na faixa Perrengues da Aventura, a foto de \"A água",
-   "link": "https://was-mirror.webflow.io/",
    "publicado": true
   }
  ]
