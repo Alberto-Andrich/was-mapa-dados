@@ -38,3 +38,16 @@ Fila do dossiê 1157, seção 4, item 7 (Filas grandes de destinos), América do
 - Gerador `gerador/e03.py` (envio `e03_upd.json`, `e03_new0..2.json`). PT criado à mão + corpo PT e EN/ES/FR por um só assistente, sem erro.
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
 - Espelho publicado 19/12 ~12h42. Conferido no Chrome (PT): título, capa 1600 × 1014, 11 títulos de seção, mini mapa; contraste em 126 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
+
+## Kaieteur (Guiana), 19/12 (chat WAS Inicial 35)
+- Item `6b26a677d36cbd47b769d2e3`, slug `kaieteur-national-park`, PT/EN/ES/FR. Ícone parque nacional. Categorias Parques nacionais, Cachoeiras, Expedições (e equivalentes). Sem explorador ligado (não há perfil de Charles Barrington Brown).
+- Antes de criar: o índice da busca não tinha nenhum destino da Guiana (guyana, kaieteur, potaro).
+- Foto: `Kaieteur Falls Guyana (2) 2007.jpg`, Bill Cameron, CC BY-SA 3.0 (licença em `hemeroteca/busca/perfil-wpimg-kaieteur.txt`). Capa `v1/leves-h/Kaieteur_Falls_Guyana__2__2007-6156dc21-1600.webp` (1600 × 841, sem enquadramento especial). Asset `6b26a677d36cbd47b769d259`. Outra candidata gerada e não usada: `Kaieteur_Falls__Guyana__23580581821_-56b47c9e` (Dan Sloan, aérea).
+- Números "depende da fonte": área ~627 km² (lista de áreas protegidas), 630 km² (Wikipedia) ou 62.700 ha (Protected Areas Trust): o texto diz "cerca de 627 a 630 km²" e cita os 62.700 ha. 226 m, 113 m de largura, 660 m³/s (Wikipedia en).
+- Outros fatos: Lei de 1929 com 116,6 km²; 1973 reduzido a 19,4 km² para garimpo; 9/3/1999 ampliação por ordem presidencial (PAC); Lei de Áreas Protegidas de 2011 (Guyana Chronicle); povo patamona; Charles Barrington Brown 1870; sapo-foguete-dourado em Brocchinia micrantha; 43% das plantas vasculares endêmicas do Escudo das Guianas (PAC); tarântula azul "recém-descoberta" (Protected Areas Trust, sem data); pista a ~15 min a pé; voos de Ogle e Cheddi Jagan. A lenda de Kai e a rota por terra via Mahdia/Tukeit são conhecimento geral (Tukeit aparece na Wikipedia).
+- Retirado por falta de fonte: nomes dos mirantes (Boy Scout, Rainbow, Johnson's View).
+- Fora ou com "confirme": preços dos voos e das expedições, taxa do parque, limite de bagagem.
+- `v1/alerta/destinos-paises.json`: `"kaieteur-national-park":["gy"]`.
+- Gerador `gerador/e04.py` (envio `e04_upd.json`, `e04_new0..2.json`). PT criado à mão + corpo PT e EN/ES/FR por um só assistente, sem erro.
+- Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
+- Espelho publicado 19/12 ~12h50. Conferido no Chrome (PT): título, capa 1600 × 841, 11 títulos de seção, mini mapa; contraste em 124 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
