@@ -87,3 +87,14 @@ PT criado à mão (4 creates numa chamada, 17h04); corpo PT e EN/ES/FR por um s�
 
 ## Lote 6 (preparado no chat 39)
 Geradores `e29` Kalandula (Angola; `Kalandula waterfalls of the Lucala-River in Malange, Angola.JPG`, Paulo César Santos, CC0), `e30` Banc d’Arguin (Mauritânia; `PNBA 43.JPG`, Kokopelado, CC BY-SA 3.0), `e31` Asmara (Eritreia; `Asmara, teatro d'opera, 02.JPG`, Sailko, CC BY-SA 3.0; a do Fiat Tagliero é vertical e a do Cinema Roma tem pessoas identificáveis), `e32` Odzala-Kokoua (Congo; `Loxodonta cyclotis 3970039.jpg`, Matt Muir, CC BY 4.0, da categoria do parque no Commons; a 29048913 não diz o lugar), `e33` Rusizi (Burundi; `Rusizi NP hippopotamus.jpg`, d_proffer, CC BY 2.0; aviso forte: o rio é a fronteira com a RDC). Capas geradas (`commons-capas.txt` 17h20 a 17h45).
+
+## Lote 6, 19/12 (chat WAS Inicial 39), espelho publicado 17h45
+PT criado à mão (5 creates numa chamada, 17h24); corpo PT e EN/ES/FR por um só assistente (20 envios, ~21 min, sem erro). Conferidos no Chrome (PT, `?v=39`) nos dois temas com `wasPasso(null)`: padrão de sempre. EN/ES/FR 15 de 15 com 200. Tema voltou ao escuro; aba fechada. Desfazer: `unpublish_collection_items` com o id. Nunca apagar.
+- **Kalandula** (Angola), `6b26e801148ae582fbe084f1`, slug `kalandula-falls`; asset `6b26e801148ae582fbe084c2`. 105 m (contestado pela Wondermondo), 400–410 m (580 nas cheias), 566 m³/s (uma fonte), 360 a 500 km de Luanda, pousada reaberta (DN/Lusa). País `["ao"]`. `e29.py`.
+- **Banc d’Arguin** (Mauritânia), `6b26e80239313c7314428a55`, slug `banc-d-arguin-national-park`; asset `6b26e80239313c7314428a4a`. 12.000 km², decreto 1976, instalado 1978, Ramsar 1982, UNESCO 1989, 25–40 mil casais de 15 espécies, Méduse 1816, Monod. País `["mr"]`. `e30.py`.
+- **Asmara** (Eritreia), `6b26e8026bae4c488ef340ca`, slug `asmara`; asset `6b26e8026bae4c488ef340b4`. 2.325 m, UNESCO julho de 2017, 481 + 1.203 ha, 1893–1941, Teatro 1920, Impero 1937, Tagliero 1938. País `["er"]`. `e31.py`.
+- **Odzala-Kokoua** (Congo), `6b26e8039ac49b9fc88c4189`, slug `odzala-kokoua-national-park`; asset `6b26e8039ac49b9fc88c417b`. 13.500 km² (13.546 African Parks), 1935, 1977, 2001, African Parks nov. 2010, 22 mil gorilas (2012), >440 aves, Patrimônio Mundial 2023. País `["cg"]`. `e32.py`.
+- **Rusizi** (Burundi), `6b26e804148ae582fbe08678`, slug `rusizi-national-park`; asset `6b26e804148ae582fbe0863c`. 15 km de Bujumbura, 85 a 107 km² conforme a fonte, 1980/1990, Ramsar 5/6/2002, Gustave como lenda não confirmada; aviso forte da fronteira com a RDC. País `["bi"]`. `e33.py`.
+
+## Próximos da África (depois do chat 39)
+Já com destino: 34 dos 46 países. Faltam 12, todos em guerra ou com alerta alto, para o modelo do Iêmen (ler o item `yemen` do CMS pela API antes): Somália, Sudão, Sudão do Sul, Líbia, Mali, Níger, Burkina Faso, RCA, Chade, Nigéria, Camarões e Guiné. Mais Santa Helena, Mayotte e Saara Ocidental (territórios).
