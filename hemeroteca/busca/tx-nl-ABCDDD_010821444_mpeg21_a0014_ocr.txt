@@ -1,0 +1,6 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+	<title></title>
+	<p>De Nieuiv.Zeelander E.P. Hillary lid van de Mount Everest-expeditie, die er met de Nepalse gids Tensing als eerste in is geslaagd de top van de Mount Everest te bereiken.</p>
+</text>

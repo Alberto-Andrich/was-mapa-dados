@@ -1,0 +1,7 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+	<title>Is Miss Earhart gered? Zij zou door een Engelsch vaartuig zijn opgevischt</title>
+	<p>HONOLOELOE, 3 Juli (D. N. B.) — De aviatrice Amelia Earhart is, naar vernomen wordt, door een Britsch vaartuig aan boord genomen.</p>
+	<p>Schepen van de Amerikaansche kustwacht hebben later medegedeeld, dat zij radioberichten hebben opgevangen van het Britsche eiland Naura, 900 mijl ten Westen van Howland gelegen, dat seinde, dat het tusschen 8.43 en 8.45 Greenwichtijd signalen en woorden heeft opgevangen. Hoewel de teekens onbegrijpelijk waren, geleken ze op die, uitgezonden door het vliegtuig van Amelia Earhart.</p>
+</text>

@@ -1,0 +1,7 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+<title>Mount Everest bedwongen!</title>
+<p>Door Britse expeditie</p>
+<p>LONDEN (Reuter). — Naar de bijzondere nieuwsdienst van de Times meldt is de Mount Everest eindelijk overwonnen. De mannen die als eersten de top van ’s werelds hoogste berg hebben beklommen, zijn E. P, Hillary en de sherpa Tensing, die al van vele expedities deel heeft uitgemaakt. De Britse expeditie was naar het gebied van de Himalaya vertrokken met het stellige voornemen om de verovering van de Mount Everest als kroningsgeschenk aan koningin Elizabeth aan te bieden. De Times publiceerde het bericht in de bijzondere kroningseditie. De Engelsen hebben de Mount Everest altijd beschouwd als hun eigen berg, waarvan de bestijging het uitsluitende voorrecht moest zijn van Britse expedities. Het succes is tenslotte inderdaad aan een Britse expeditie ten deel gevallen, nadat er in totaal tien expedities waren mislukt. Hoewel deze expeditie een Britse onderneming was, is Hillary een Nieuw Zeelander en Tensing een inheemse expert en het hoofd van de inheemse gidsen en dragers.</p>
+</text>

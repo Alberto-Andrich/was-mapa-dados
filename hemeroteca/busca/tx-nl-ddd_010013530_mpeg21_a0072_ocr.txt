@@ -1,0 +1,6 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+	<title>PROF. PICCARD EN ZIJN METGEZEL GERIDDERD.</title>
+	<p>Minister Hijmans heeft uit naam van de Belgische regeering aan de in België woonachtige Zwitsersche luchtvaarders prof. Piccard en ir. Kipfer een telegram van getukwensch gezonden en hun meegedeeld., dat Koning Albert prof. Piccard benoemd heeft tot commandeur en ir. Kipfer tot ridder in de Leopoldorde.</p>
+</text>

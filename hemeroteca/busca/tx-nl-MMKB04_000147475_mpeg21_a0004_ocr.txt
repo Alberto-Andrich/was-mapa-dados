@@ -1,0 +1,6 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+	<title>De ballontocht van professor Piccard.</title>
+	<p>Veel belangstelling wekt de stoutmoedige ballontocht van professor Piccard naar de hooger« lagen van den dampkring. Op onze foto ziet men rechts professor Piccard, links Ingenieur Kipfer, in het midden vrouw en kinderen van Piccard staande voor den ballon. De man-dvormige hoofddeksels dienen als speciale hoofdbescherming.</p>
+</text>
