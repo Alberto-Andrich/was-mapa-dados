@@ -1,6 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 385; faltam: 2
-ok Aerial_view_Pics_de_Sindou__Burkina_Faso-cc0228d4 (1920, 1439)
-ok BF-Ti_b_l_-Maisons_du_quartier_Royal-db478f76 (1920, 1440)
-novas: 2 prontas: 530 erros: 0
+lista: 387; faltam: 2
+ok African_forest_elephant_at_Dzanga_Bai_forest_clearing-f468f7e7 (1920, 1275)
+ok African_forest_elephant_drinking_at_Dzanga_Bai-8e1753e2 (1920, 1275)
+novas: 2 prontas: 532 erros: 0
