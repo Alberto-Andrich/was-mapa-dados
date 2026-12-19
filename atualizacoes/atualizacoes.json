@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T21:45:24Z",
+ "at": "2026-12-19T22:21:01Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2026-12-19": 67,
+  "2026-12-19": 69,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,22 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T19:17-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Novos perfis dos irmãos Pinzón, capitães da Pinta",
+   "link": "https://was-mirror.webflow.io/explorers/martin-alonso-pinzon",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T19:17-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Perfil de Cristóvão Colombo ganhou links para Martín",
+   "link": "https://was-mirror.webflow.io/explorers/christopher-columbus",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T18:43-03:00",
    "hora": true,
@@ -322,22 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Reserva Nacional Masai Mara, no Quênia",
    "link": "https://was-mirror.webflow.io/destinations/masai-mara-national-reserve",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T13:42-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Grytviken, na Geórgia do Sul, a primeira",
-   "link": "https://was-mirror.webflow.io/destinations/grytviken",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T13:32-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Volunteer Point, nas Ilhas Malvinas",
-   "link": "https://was-mirror.webflow.io/destinations/volunteer-point",
    "publicado": true
   }
  ]
