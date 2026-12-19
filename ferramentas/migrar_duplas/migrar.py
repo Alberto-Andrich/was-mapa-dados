@@ -12,9 +12,12 @@ Desfazer: git revert do commit."""
 import json, re, sys
 D = {'hillary-and-tenzing': [('edmund-hillary', 'Edmund Hillary', 'Hillary'), ('tenzing-norgay', 'Tenzing Norgay', 'Tenzing')],
      'lewis-and-clark': [('meriwether-lewis', 'Meriwether Lewis', 'Lewis'), ('william-clark', 'William Clark', 'Clark')],
-     'harper-and-stuck': [('walter-harper', 'Walter Harper', 'Harper'), ('hudson-stuck', 'Hudson Stuck', 'Stuck')]}
+     'harper-and-stuck': [('walter-harper', 'Walter Harper', 'Harper'), ('hudson-stuck', 'Hudson Stuck', 'Stuck')],
+     # 19/12/2026 (WAS Inicial 26): os dois perfis conjuntos antigos dos Heróis Invisíveis
+     'nain-singh-and-kintup': [('nain-singh', 'Nain Singh', 'Nain Singh'), ('kintup', 'Kintup', 'Kintup')],
+     'susi-and-chuma': [('james-chuma', 'James Chuma', 'Chuma'), ('abdullah-susi', 'Abdullah Susi', 'Susi')]}
 PRE = ['Conheça ', 'Meet ', 'Conoce a ', 'Découvrez ']
-CONJ = re.compile(r'(?<!Edmund )(?<!Meriwether )(?<!Walter )(Lewis|Hillary|Harper) (e|and|y|et) (Clark|Tenzing|Stuck)')
+CONJ = re.compile(r'(?<!Edmund )(?<!Meriwether )(?<!Walter )(Lewis|Hillary|Harper|Nain Singh|Susi) (e|and|y|et) (Clark|Tenzing|Stuck|Kintup|Chuma)')
 J = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
 def quem(antigo, ctx):
     t = CONJ.sub('', ctx)
