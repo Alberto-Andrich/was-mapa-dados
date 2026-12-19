@@ -1,6 +1,5 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 382; faltam: 2
-ok Bandiagara_escarpment_2-63568db4 (1920, 1280)
-ok Djenne_great_mud_mosque-899eaeee (1920, 1277)
-novas: 2 prontas: 522 erros: 0
+lista: 383; faltam: 1
+ok Bivouac___Arakao__Massif_de_l_A_r__Niger-2ce493e6 (1627, 1080)
+novas: 1 prontas: 523 erros: 0
