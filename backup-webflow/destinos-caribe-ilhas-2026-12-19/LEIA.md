@@ -14,3 +14,14 @@ Fila do dossiê 1046, seção 4, item 7 (Filas grandes de destinos), Caribe: Sab
 - Gerador `gerador/e01.py` (envio `e01_upd.json`, `e01_new0..2.json`); PT criado à mão + corpo PT e EN/ES/FR por um só assistente.
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima (isDraft sozinho não tira do ar). Nunca apagar.
 - Gravação: PT à mão + corpo PT e EN/ES/FR por um só assistente, sem erro. Espelho publicado 19/12 ~11h23. Conferido no Chrome (PT): título, capa 1600 × 1058, 11 títulos de seção, link para Colombo; contraste em 126 textos: escuro só quadradinhos da legenda e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
+
+## Sint Eustatius (Statia), 19/12 (chat WAS Inicial 34)
+- Item `6b2694abb6e600667690bed6`, slug `sint-eustatius`, PT/EN/ES/FR. Ícone vulcão. Categorias Vulcões, Trekking, Mergulho (e equivalentes). Sem explorador ligado (Colombo NÃO: a Wikipedia en diz que o 1º avistamento europeu confirmado é de 1595; não há perfil de Johannes de Graaff).
+- Antes de criar: nenhuma página de Sint Eustatius/The Quill existia (conferido no chat 33).
+- Foto: `Quill dormant vulcano (cropped).jpg`, Walter Hellebrand, CC BY-SA 3.0 (licença em `hemeroteca/busca/perfil-cm-statia.txt`). Capa `v1/leves-h/Quill_dormant_vulcano__cropped_-ceccfe19-1600.webp` (horizontal); vista antes do alt (a ilha ao longe não foi identificada no alt). Asset `6b2694abb6e600667690bebd`. Outra candidata gerada e não usada: `The_Quill_seen_from_the_Atlantic_side_of_the_island_Sint_Eus-88ab105c` (GIS Statia, CC BY 4.0, campo com vacas).
+- Números "depende da fonte": taxa da STENAPA (governo: US$ 6 por mergulho ou US$ 30/ano; guias: US$ 10/ano para trilhas; o turismo fala só em "nature fee" pagável no portal): o texto mostra as duas e manda confirmar. Pontos de mergulho: 36 (Statia Tourism) e "mais de 30" (outras).
+- Outros fatos: The Quill 601 m, formado há 22 a 32 mil anos, nome de "kuil"; parque Quill/Boven 1998; parque marinho 1996, costa até 30 m, duas reservas, >30 boias; Crater Trail reaberta em 11/3/2022 após deslizamento; Fort Oranje 1636 (bateria francesa 1629); First Salute 16/11/1776 (Andrew Doria, governador Johannes de Graaff, 11 tiros); 1781 britânicos e depois franceses; 250 anos com visita do rei em 16/11/2026 (Rijksoverheid, nota de 23/9/2026: o texto diz "foram lembrados", data já passou).
+- Fora ou com "confirme": preços de voos e hotéis, horários do ferry, valor da taxa de embarque.
+- `v1/alerta/destinos-paises.json`: `"sint-eustatius":["bq"]`.
+- Gerador `gerador/e02.py` (envio `e02_upd.json`, `e02_new0..2.json`).
+- Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
