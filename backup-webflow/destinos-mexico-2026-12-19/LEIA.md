@@ -26,3 +26,13 @@ Fila do dossiê 0830, seção 4, item 7 (Filas grandes de destinos; México prim
 - Payloads: `mariposa-monarca-{pt,en,es,fr}.json`, `mariposa-monarca-pt-criacao.json`; gerador `gerador/e04.py` (envio `e04_upd.json`, `e04_new0..2.json`). Gravação: PT criado à mão; corpo PT + EN/ES/FR por um só assistente, sem erro.
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
 - Espelho publicado 19/12 ~09h20 (a página deu 404 por ~1 min, como já visto). Conferido no Chrome (PT): título, foto 1600 px, 10 seções, mini mapa abre; contraste em 134 textos: claro só os quadradinhos da legenda dos meses (4,46), escuro só os quadradinhos (símbolos, como em todos os destinos). EN/ES/FR 200 com o título certo. Tema do Chrome voltou ao escuro.
+
+## Sótano de las Golondrinas, 19/12 (chat WAS Inicial 32)
+- Item `6b2679b6543eb466b4823a97`, slug `sotano-de-las-golondrinas`, PT/EN/ES/FR (EN "Cave of Swallows", FR "Gouffre des Hirondelles" no nome). Ícone caverna. Categorias Cavernas, Vida selvagem (e equivalentes). Sem explorador ligado.
+- Antes de criar: o índice da busca não tinha golondrinas/swallows/sotano/aquismon.
+- Foto: `Golondrinas top2.jpg`, Dave Bunnell, CC BY-SA 4.0 (boca vista do lado baixo, com espeleólogos para escala; licença em `hemeroteca/busca/perfil-cm-golondrinas.txt`). Capa `v1/leves-h/Golondrinas_top2-66f06556-1600.webp`. Asset `6b2679b6543eb466b4823a91`. Outra candidata gerada e não usada: `Golondrinas_Entrance_Cavers-c646d680` (Stubb, Licença Arte Livre, mais mata que abismo).
+- Números: queda livre 333 m (lado baixo) a 376 m (lado alto); total ~512 m (Wikipedia 515 m) pela fenda achada em 1969; fundo ~135 × 305 m; boca ~50 × 60 m. 27/12/1966 Evans, Borland e Sterns levados à boca; 1ª descida documentada 4/4/1967. Aves: andorinhões-de-coleira-branca e periquitos-verdes (o estudo da SEGAM diz "Apus apus", que é erro: não usado).
+- Fora ou com "confirme": preços, horários (guias dão 6h–16h, mas a volta das aves é ao entardecer), ano do decreto do monumento natural (não confirmado; o texto só diz "monumento natural"), proibição de salto BASE (não tratada). "Torre Eiffel caberia dentro" é comparação de altura (330 m < 376 m).
+- `v1/alerta/destinos-paises.json`: `"sotano-de-las-golondrinas":["mx"]`.
+- Gerador `gerador/e05.py` (envio `e05_upd.json`, `e05_new0..2.json`).
+- Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
