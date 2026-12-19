@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T19:33:23Z",
+ "at": "2026-12-19T20:03:02Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2026-12-19": 50,
+  "2026-12-19": 53,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,30 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T16:58-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Karthala, nas Comores, o vulcão ativo",
+   "link": "https://was-mirror.webflow.io/destinations/mount-karthala",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T16:58-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Parque Nacional de Outamba-Kilimi, em Serra",
+   "link": "https://was-mirror.webflow.io/destinations/outamba-kilimi-national-park",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T16:58-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Robertsport, na Libéria, as praias de surfe",
+   "link": "https://was-mirror.webflow.io/destinations/robertsport",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T16:29-03:00",
    "hora": true,
@@ -314,30 +338,6 @@
    "secao": "Home",
    "titulo": "Na faixa Perrengues da Aventura, a foto de \"A água",
    "link": "https://was-mirror.webflow.io/",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T09:39-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Sótano de las Golondrinas, o abismo de 376",
-   "link": "https://was-mirror.webflow.io/destinations/sotano-de-las-golondrinas",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T09:33-03:00",
-   "hora": true,
-   "secao": "Home",
-   "titulo": "A foto do painel da grande reportagem \"Inuit",
-   "link": "https://was-mirror.webflow.io/",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T09:23-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Reserva da Biosfera da Mariposa-Monarca",
-   "link": "https://was-mirror.webflow.io/destinations/mariposa-monarca",
    "publicado": true
   }
  ]
