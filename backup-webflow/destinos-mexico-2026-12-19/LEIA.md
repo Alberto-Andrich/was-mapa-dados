@@ -13,3 +13,5 @@ Fila do dossiê 0830, seção 4, item 7 (Filas grandes de destinos; México prim
 - `v1/alerta/destinos-paises.json`: `"pico-de-orizaba":["mx"]`.
 - Payloads: `pico-de-orizaba-{pt,en,es,fr}.json`, `pico-de-orizaba-pt-criacao.json`; gerador `gerador/e03.py` (envio: `e03_upd.json`, `e03_new0..2.json`).
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima (isDraft sozinho não tira do ar). Nunca apagar.
+- Gravação: PT criado à mão (09h00); corpo PT + EN/ES/FR por um só assistente; o ES foi regravado (só o corpo) para tirar uma vírgula sobrando no card "Ruta sur".
+- Espelho publicado 19/12 ~09h20. Conferido (Chrome, PT): título, foto, mini mapa e link para Annie Smith Peck; verificador de contraste com 137 textos: escuro só o botão Compartilhar (script do site, conhecido) e os quadradinhos coloridos da legenda dos meses; claro só os quadradinhos (4,46, símbolo, como em todos os destinos). EN/ES/FR respondem 200 com o título certo. Tema do Chrome voltou ao escuro.
