@@ -1,4 +1,10 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 333; faltam: 0
-novas: 0 prontas: 473 erros: 0
+lista: 339; faltam: 6
+ok C_o_Grande_et_C_o_Pequeno___S_o_Tom___1_-ad49bc79 (1920, 1280)
+ok Lake_Assal_1-Djibouti-c4f9dec7 (1920, 1440)
+ok Lake_Assal_3-Djibouti-2cf50d85 (1920, 1440)
+ok Pico_C_o_Grande-33b86277 (1920, 1079)
+ok Schimpansen_im_Nationalpark_Tai-e98f4dfc (1920, 1440)
+ok Ta__National_Park__24148248710_-224502f7 (1920, 1280)
+novas: 6 prontas: 479 erros: 0
