@@ -1,0 +1,2 @@
+HTTP 401 application/hal+json
+{"timestamp":"2026-12-19T11:06:20.805Z","status":401,"error":"Unauthorized","path":"/catalog/v1/metadata/a252a0f8547b02cfef98486e380441f9/altos/URN:NBN:no-nb_digavis_aftenposten_null_null_19530602_94_246_2-1_001_null"}
