@@ -6,6 +6,7 @@ LOC={'pt':'64deae2f4b5dc28b318084c2','en':'6b084c5316d65d07bf2c66dc','es':'6b084
 ICON={'vulcao':('6b0c6a063e4266c4b61517f8','https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6a063e4266c4b61517f8_6b0c68cf77d6d4459f5089e8_perereca-vulcao.svg'),
 'mergulho':('6b0c6a063e4266c4b61517fb','https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6a063e4266c4b61517fb_6b0c68c90e75ea9f68d8df40_perereca-mergulho.svg'),
 'caverna':('6b0c6b727cea50ef88efe0de','https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6b727cea50ef88efe0de_6b0c68bf08995e04711b1d72_perereca-caverna.svg'),
+'expedicao':('6b0c6b727cea50ef88efe0e1','https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6b727cea50ef88efe0e1_6b0c68c004b46d653163a7a0_perereca-expedicao.svg'),
 'parque-nacional':('6b0c6a063e4266c4b61517fe','https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6a063e4266c4b61517fe_6b0c68cc01bb4a25ba90f0e5_perereca-parque-nacional.svg')}
 n=sys.argv[1];mode=sys.argv[2]
 D=importlib.import_module(n).D
@@ -21,7 +22,7 @@ else:
   upd=[];new=[]
   for lg in ['pt','en','es','fr']:
     fd=build.fielddata(D,lg,{'fileId':fid,'url':url,'alt':D[lg]['alt']},icon)
-    fd['corpo']=build.corpo(D,lg,url)
+    fd['corpo']=(build.corpo_guerra if D.get('modo')=='guerra' else build.corpo)(D,lg,url)
     if D.get('explorers'): fd['exploradores-que-passaram-por-aqui']=D['explorers']
     json.dump(fd,open(f'{OUT}/{D["slug"]}-{lg}.json','w'),ensure_ascii=False,indent=1)
     if lg=='pt': fd.pop('slug');upd.append({'id':item,'cmsLocaleId':LOC['pt'],'isDraft':False,'fieldData':fd})
