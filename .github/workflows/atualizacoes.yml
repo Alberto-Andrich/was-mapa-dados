@@ -37,7 +37,7 @@ jobs:
           novo = json.load(open('/tmp/atualizacoes.json'))
           p = 'atualizacoes/atualizacoes.json'
           velho = json.load(open(p)) if os.path.exists(p) else {}
-          if velho.get('itens') != novo['itens'] or velho.get('hoje') != novo['hoje']:
+          if any(velho.get(k) != novo[k] for k in ('itens', 'hoje', 'dias')):
               json.dump(novo, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
           PY
             git add atualizacoes
