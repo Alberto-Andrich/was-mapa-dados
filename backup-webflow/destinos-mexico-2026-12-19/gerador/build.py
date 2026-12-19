@@ -75,7 +75,7 @@ def corpo(D, lg, img_url):
                f"<figure class=\"ds-fig-map\" data-mm='{mm}'><img src=\"{img_url}\" alt=\"{H.escape(c['map_alt'], quote=True)}\" class=\"dw-img\" loading=\"lazy\"><figcaption class=\"dw-cap\">{s['mapcap']}</figcaption></figure>"
                f'<div class="dw-btns"><a href="/mundo-was/mapa-da-aventura" class="dw-btn">{s["btnmap"]}</a></div></div></section>')
     months = ''.join(f'<div class="ds-m-{k}">{m}</div>' for k, m in zip(D['months'], s['months']))
-    k = s['key']
+    k = D.get('legend', {}).get(lg, s['key'])
     out.append(f'<section id="quando-ir" class="ds-sec-alt"><div class="dw-wrap"><h2 class="dw-h2">{h[2]}</h2>{"".join(P(x) for x in c["when"])}'
                f'<div class="ds-months">{months}</div><p class="dw-small"><span class="ds-key-hi">■</span> {k[0]}  ·  <span class="ds-key-mid">■</span> {k[1]}  ·  <span class="ds-key-lo">■</span> {k[2]}</p></div></section>')
     out.append(f'<section id="como-chegar" class="dw-section"><div class="dw-wrap"><h2 class="dw-h2">{h[3]}</h2>{P(c["get_p"])}'
