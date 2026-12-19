@@ -37,3 +37,4 @@ Fila do dossiê 1046, seção 4, item 7 (Filas grandes de destinos), Caribe: Sab
 - `v1/alerta/destinos-paises.json`: `"saint-barthelemy":["bl"]`.
 - Gerador `gerador/e03.py` (envio `e03_upd.json`, `e03_new0..2.json`).
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
+- Espelho publicado 19/12 ~11h46. Conferido no Chrome (PT): título, capa 1600 × 862, 11 títulos de seção, link para Colombo; contraste em 126 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
