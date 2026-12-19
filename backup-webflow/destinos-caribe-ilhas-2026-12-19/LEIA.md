@@ -25,3 +25,4 @@ Fila do dossiê 1046, seção 4, item 7 (Filas grandes de destinos), Caribe: Sab
 - `v1/alerta/destinos-paises.json`: `"sint-eustatius":["bq"]`.
 - Gerador `gerador/e02.py` (envio `e02_upd.json`, `e02_new0..2.json`).
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
+- Espelho publicado 19/12 ~11h34. Conferido no Chrome (PT): título, capa 1600 × 960, 11 títulos de seção, mini mapa; contraste em 125 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
