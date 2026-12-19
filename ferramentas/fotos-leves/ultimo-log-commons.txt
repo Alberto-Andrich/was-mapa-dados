@@ -1,6 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 281; faltam: 2
-ok Mt__Scenery_from_sea-9464b50a (1920, 1280)
-ok View_over_Windwardside_and_Mt_Scenery__Saba-220d1d20 (1920, 1269)
-novas: 2 prontas: 421 erros: 0
+lista: 283; faltam: 2
+ok Quill_dormant_vulcano__cropped_-ceccfe19 (1920, 1152)
+ok The_Quill_seen_from_the_Atlantic_side_of_the_island_Sint_Eus-88ab105c (1920, 1071)
+novas: 2 prontas: 423 erros: 0
