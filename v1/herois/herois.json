@@ -393,14 +393,26 @@
   },
   {
    "g": "guia",
-   "slug": "susi-and-chuma",
+   "slug": "james-chuma",
    "nome": [
-    "Susi e Chuma",
-    "Susi and Chuma",
-    "Susi y Chuma",
-    "Susi et Chuma"
+    "James Chuma",
+    "James Chuma",
+    "James Chuma",
+    "James Chuma"
    ],
-   "anos": "1866–1874",
+   "anos": "1861–1882",
+   "pub": true
+  },
+  {
+   "g": "guia",
+   "slug": "abdullah-susi",
+   "nome": [
+    "Abdullah Susi",
+    "Abdullah Susi",
+    "Abdullah Susi",
+    "Abdullah Susi"
+   ],
+   "anos": "1858–1891",
    "pub": true
   },
   {
@@ -417,14 +429,26 @@
   },
   {
    "g": "guia",
-   "slug": "nain-singh-and-kintup",
+   "slug": "nain-singh",
    "nome": [
-    "Nain Singh e Kintup",
-    "Nain Singh and Kintup",
-    "Nain Singh y Kintup",
-    "Nain Singh et Kintup"
+    "Nain Singh",
+    "Nain Singh",
+    "Nain Singh",
+    "Nain Singh"
    ],
-   "anos": "1830–1914",
+   "anos": "1830–1882",
+   "pub": true
+  },
+  {
+   "g": "guia",
+   "slug": "kintup",
+   "nome": [
+    "Kintup",
+    "Kintup",
+    "Kintup",
+    "Kintup"
+   ],
+   "anos": "1880–1884",
    "pub": true
   },
   {

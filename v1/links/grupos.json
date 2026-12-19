@@ -1,5 +1,5 @@
 {
- "_leia": "Grupos e casais (regra de ouro do Alberto 04/12/2026): cada membro citado, junto ou separado, leva ao mesmo destino. Lido pelo xclinks1 1.0.3 e somado à tabela #xc-var de /dados-lugares. Mudar aqui = só push (sem mexer no Webflow). 18/12/2026 (WAS Inicial 21): os perfis conjuntos antigos foram separados; os nomes da equipe de Stuck (1913) levam a /explorers/hudson-stuck e a expressão \"Lewis e Clark\" a /explorers/meriwether-lewis (antes iam para harper-and-stuck e lewis-and-clark, pela tabela #xc-var de /dados-lugares).",
+ "_leia": "Grupos e casais (regra de ouro do Alberto 04/12/2026): cada membro citado, junto ou separado, leva ao mesmo destino. Lido pelo xclinks1 1.0.3 e somado à tabela #xc-var de /dados-lugares. Mudar aqui = só push (sem mexer no Webflow). 18/12/2026 (WAS Inicial 21): os perfis conjuntos antigos foram separados; os nomes da equipe de Stuck (1913) levam a /explorers/hudson-stuck e a expressão \"Lewis e Clark\" a /explorers/meriwether-lewis (antes iam para harper-and-stuck e lewis-and-clark, pela tabela #xc-var de /dados-lugares). 19/12/2026 (WAS Inicial 26): \"Susi e Chuma\" leva a /explorers/james-chuma e \"Nain Singh e Kintup\" a /explorers/nain-singh (os perfis conjuntos antigos susi-and-chuma e nain-singh-and-kintup viraram rascunho).",
  "v": {
   "/aventureiros-e-exploradores/roy-rudnick-e-michelle-weiss": [
    "Roy Rudnick e Michelle Weiss",
@@ -130,6 +130,22 @@
    "Lewis and Clark",
    "Lewis y Clark",
    "Lewis et Clark"
+  ],
+  "/explorers/james-chuma": [
+   "Susi e Chuma",
+   "Susi and Chuma",
+   "Susi y Chuma",
+   "Susi et Chuma",
+   "Chuma e Susi",
+   "Chuma and Susi",
+   "Chuma y Susi",
+   "Chuma et Susi"
+  ],
+  "/explorers/nain-singh": [
+   "Nain Singh e Kintup",
+   "Nain Singh and Kintup",
+   "Nain Singh y Kintup",
+   "Nain Singh et Kintup"
   ]
  }
 }
