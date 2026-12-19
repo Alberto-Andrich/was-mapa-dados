@@ -130,3 +130,10 @@ Item `6b09ad1a2d054efe41b1ec0e` (slug `yemen`, conferido em 27/11/2026). A leitu
 ## Sudão do Sul, 19/12 (chat WAS Inicial 41), espelho publicado 18h36
 - **Sudão do Sul**, `6b26f775611af0a0408d4736`, slug `south-sudan`; foto `6b26f775611af0a0408d472f` (Pantanal Sudd, Sudão do Sul: imagem CBERS-4, Coordenação-Geral de Observação da Terra/INPE, CC BY-SA 2.0). As fotos dos mundaris (Diego Delso, Rod Waddington) não serviram de capa: pessoas identificáveis em primeiro plano, uma delas criança; Juba City tinha fumaça. Avisos conferidos em 19/12: EUA nível 4 (reemitido em maio de 2026, ebola), Reino Unido e Austrália (contra toda viagem). Explorador ligado: Speke. País `["ss"]`. `e36.py`.
 - Conferido: escuro 0 textos baixos; claro só os créditos brancos sobre as fotos dos cards-link. EN/ES/FR 200. Tema voltou ao escuro.
+
+## Líbia, 19/12 (chat WAS Inicial 41), espelho publicado 18h43
+- **Líbia**, `6b26f930e15296d13f1e67a6`, slug `libya`; foto `6b26f930e15296d13f1e67a0` (Leptis Magna Theatre, Daviegunn, domínio público). Avisos conferidos em 19/12: EUA nível 4 (31/8/2026), Reino Unido (contra toda viagem, exceto Benghazi e Misrata: só essencial), Austrália (não viaje). Sem exploradores ligados (Laing e Barth não têm perfil). País `["ly"]`. `e37.py`.
+- Conferida: escuro 0 textos baixos; claro só crédito branco sobre foto de card-link e o ícone ⚠ (4,10). EN/ES/FR 200. Tema voltou ao escuro; aba fechada.
+
+## Próximos (depois do chat 41)
+Prontos com foto: `e38.py` Mali (Bandiagara, Ferdinand Reus, CC BY-SA 2.0; capa `Bandiagara_escarpment_2-63568db4`) e `e39.py` Níger (Arakao/Aïr, Jacques Taberlet, CC BY 3.0; capa `Bivouac___Arakao__Massif_de_l_A_r__Niger-2ce493e6`). Faltam Burkina Faso, RCA, Chade, Nigéria, Camarões e Guiné; depois Santa Helena, Mayotte e Saara Ocidental.
