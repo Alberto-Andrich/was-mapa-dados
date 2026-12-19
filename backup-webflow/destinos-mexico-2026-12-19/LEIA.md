@@ -2,7 +2,7 @@
 
 Fila do dossiê 0830, seção 4, item 7 (Filas grandes de destinos; México primeiro). Mesmo método de `backup-webflow/destinos-mexico-2026-12-16/` (gerador copiado para `gerador/`; `mk.py` grava nesta pasta; `build.py` com data da conferência 19/12 e publicado-em 2026-12-19T12:10Z).
 
-## Pico de Orizaba (Citlaltépetl), 19/12 09h10
+## Pico de Orizaba (Citlaltépetl), 19/12 08h57
 - Item `6b26713a8b7e843b2626c94b`, slug `pico-de-orizaba`, PT/EN/ES/FR. Continente América do Norte. Ícone vulcão. Categorias Vulcões, Montanhismo, Parques nacionais (e equivalentes; FR "Alpinisme").
 - Antes de criar: slugs pico-de-orizaba, orizaba, citlaltepetl, pico-orizaba, pico-de-orizaba-national-park e nomes com "Orizaba": nada existia.
 - Explorador ligado: Annie Smith Peck (`6b22a02950091ad6eba6bc67`, subiu em 1897), também com link no texto da História nas 4 línguas.
@@ -13,5 +13,5 @@ Fila do dossiê 0830, seção 4, item 7 (Filas grandes de destinos; México prim
 - `v1/alerta/destinos-paises.json`: `"pico-de-orizaba":["mx"]`.
 - Payloads: `pico-de-orizaba-{pt,en,es,fr}.json`, `pico-de-orizaba-pt-criacao.json`; gerador `gerador/e03.py` (envio: `e03_upd.json`, `e03_new0..2.json`).
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima (isDraft sozinho não tira do ar). Nunca apagar.
-- Gravação: PT criado à mão (09h00); corpo PT + EN/ES/FR por um só assistente; o ES foi regravado (só o corpo) para tirar uma vírgula sobrando no card "Ruta sur".
-- Espelho publicado 19/12 ~09h20. Conferido (Chrome, PT): título, foto, mini mapa e link para Annie Smith Peck; verificador de contraste com 137 textos: escuro só o botão Compartilhar (script do site, conhecido) e os quadradinhos coloridos da legenda dos meses; claro só os quadradinhos (4,46, símbolo, como em todos os destinos). EN/ES/FR respondem 200 com o título certo. Tema do Chrome voltou ao escuro.
+- Gravação: PT criado à mão (08h57); corpo PT + EN/ES/FR por um só assistente; o ES foi regravado (só o corpo) para tirar uma vírgula sobrando no card "Ruta sur".
+- Espelho publicado 19/12 09h04. Conferido (Chrome, PT): título, foto, mini mapa e link para Annie Smith Peck; verificador de contraste com 137 textos: escuro só o botão Compartilhar (script do site, conhecido) e os quadradinhos coloridos da legenda dos meses; claro só os quadradinhos (4,46, símbolo, como em todos os destinos). EN/ES/FR respondem 200 com o título certo. Tema do Chrome voltou ao escuro.
