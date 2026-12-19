@@ -251,5 +251,11 @@
  "tx-nl-KBNRC01_000042106_mpeg21_a0031_ocr": "http://resolver.kb.nl/resolve?urn=KBNRC01:000042106:mpeg21:a0031:ocr",
  "tx-nl-ABCDDD_010821444_mpeg21_a0014_ocr": "http://resolver.kb.nl/resolve?urn=ABCDDD:010821444:mpeg21:a0014:ocr",
  "tx-no-a252a0f8547b02cfef98486e380441f9": "https://api.nb.no/catalog/v1/items/a252a0f8547b02cfef98486e380441f9/contentfragments?q=Everest&fragSize=600&fragments=6",
- "tx-no-2f5f64aab3d6d8f463ca68a390ad02f4": "https://api.nb.no/catalog/v1/items/2f5f64aab3d6d8f463ca68a390ad02f4/contentfragments?q=Everest&fragSize=600&fragments=6"
+ "tx-no-2f5f64aab3d6d8f463ca68a390ad02f4": "https://api.nb.no/catalog/v1/items/2f5f64aab3d6d8f463ca68a390ad02f4/contentfragments?q=Everest&fragSize=600&fragments=6",
+ "alto-no-80eeffada2d14b3c510831cf086a9e9e-001": "https://api.nb.no/catalog/v1/metadata/80eeffada2d14b3c510831cf086a9e9e/altos/URN:NBN:no-nb_digavis_haldenarbeiderblad_null_null_19310529_3_121_1-1_001_null",
+ "alto-no-c8bb9f4120c7125e790a4849b5ebab19-003": "https://api.nb.no/catalog/v1/metadata/c8bb9f4120c7125e790a4849b5ebab19/altos/URN:NBN:no-nb_digavis_smaalenenessocialdemokrat_null_null_19310528_26_121_1-1_003_null",
+ "alto-no-3763d6fb6ddb8bfae459b22260d0bb41-006": "https://api.nb.no/catalog/v1/metadata/3763d6fb6ddb8bfae459b22260d0bb41/altos/URN:NBN:no-nb_digavis_mossdagblad_null_null_19370703_1_89_1-1_006_null",
+ "alto-no-85f49018a7d1eab382e60133b7d214a6-001": "https://api.nb.no/catalog/v1/metadata/85f49018a7d1eab382e60133b7d214a6/altos/URN:NBN:no-nb_digavis_haldenarbeiderblad_null_null_19370703_9_151_1-1_001_null",
+ "alto-no-a252a0f8547b02cfef98486e380441f9-001": "https://api.nb.no/catalog/v1/metadata/a252a0f8547b02cfef98486e380441f9/altos/URN:NBN:no-nb_digavis_aftenposten_null_null_19530602_94_246_2-1_001_null",
+ "alto-no-2f5f64aab3d6d8f463ca68a390ad02f4-001": "https://api.nb.no/catalog/v1/metadata/2f5f64aab3d6d8f463ca68a390ad02f4/altos/URN:NBN:no-nb_digavis_faedrelandsvennen_null_null_19530602_79_123_1-1_001_null"
 }

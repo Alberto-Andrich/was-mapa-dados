@@ -38,7 +38,11 @@
     "id": "80eeffada2d14b3c510831cf086a9e9e",
     "urn": "URN:NBN:no-nb_digavis_haldenarbeiderblad_null_null_19310529_3_121_1",
     "c": "Halden",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_haldenarbeiderblad_null_null_19310529_3_121_1-1_001_null"
+    ],
+    "pg": 1
    },
    {
     "j": "Smaalenenes Social-Demokrat",
@@ -46,7 +50,11 @@
     "id": "c8bb9f4120c7125e790a4849b5ebab19",
     "urn": "URN:NBN:no-nb_digavis_smaalenenessocialdemokrat_null_null_19310528_26_121_1",
     "c": "Fredrikstad",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_smaalenenessocialdemokrat_null_null_19310528_26_121_1-1_003_null"
+    ],
+    "pg": 3
    },
    {
     "j": "Annener Zeitung : verbunden mit der Annener Volkszeitung : Anzeigenblatt für Witten-Annen und die Stadtteile Rüdinghausen, Stockum und Düren",
@@ -119,7 +127,11 @@
     "id": "3763d6fb6ddb8bfae459b22260d0bb41",
     "urn": "URN:NBN:no-nb_digavis_mossdagblad_null_null_19370703_1_89_1",
     "c": "Moss",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_mossdagblad_null_null_19370703_1_89_1-1_006_null"
+    ],
+    "pg": 6
    },
    {
     "j": "Halden Arbeiderblad",
@@ -127,7 +139,11 @@
     "id": "85f49018a7d1eab382e60133b7d214a6",
     "urn": "URN:NBN:no-nb_digavis_haldenarbeiderblad_null_null_19370703_9_151_1",
     "c": "Halden",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_haldenarbeiderblad_null_null_19370703_9_151_1-1_001_null"
+    ],
+    "pg": 1
    },
    {
     "tt": "Image 1 of The times-news (Hendersonville, N.C.), July 3, 1937",
@@ -227,7 +243,11 @@
     "id": "a252a0f8547b02cfef98486e380441f9",
     "urn": "URN:NBN:no-nb_digavis_aftenposten_null_null_19530602_94_246_2",
     "c": "Oslo",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_aftenposten_null_null_19530602_94_246_2-1_001_null"
+    ],
+    "pg": 1
    },
    {
     "j": "Fædrelandsvennen",
@@ -235,7 +255,11 @@
     "id": "2f5f64aab3d6d8f463ca68a390ad02f4",
     "urn": "URN:NBN:no-nb_digavis_faedrelandsvennen_null_null_19530602_79_123_1",
     "c": "Kristiansand",
-    "ac": "no"
+    "ac": "no",
+    "pages": [
+     "URN:NBN:no-nb_digavis_faedrelandsvennen_null_null_19530602_79_123_1-1_001_null"
+    ],
+    "pg": 1
    },
    {
     "j": "Honnefer Volkszeitung. 1889-1978",
