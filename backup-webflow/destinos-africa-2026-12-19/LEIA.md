@@ -157,3 +157,13 @@ Prontos com foto: `e38.py` Mali (Bandiagara, Ferdinand Reus, CC BY-SA 2.0; capa 
 
 ## Próximos (depois do chat 44)
 RCA, Chade, Nigéria, Camarões e Guiné (modo guerra; nenhum começado); depois Santa Helena, Mayotte e Saara Ocidental.
+
+## República Centro-Africana, 19/12 (chat WAS Inicial 45), espelho publicado 20h15
+- **República Centro-Africana**, `6b270da8196d4679b8dd66e6`, slug `central-african-republic`; foto `6b270ec90b78a45a781c3b7f` (African forest elephant at Dzanga Bai forest clearing, JosepMGracia, CC BY-SA 4.0; a outra candidata era "African forest elephant drinking at Dzanga Bai", do mesmo autor). Avisos conferidos em 19/12: EUA nível 4 (15/1/2026; funcionários precisam de autorização para sair de Bangui, carros blindados, toque de recolher), Canadá "evite toda viagem", Reino Unido e Austrália (contra viagem). Sem exploradores ligados. Alternativas: Odzala-Kokoua, Loango, Bwindi. Parecidos: Manu, Iguaçu, Gunung Mulu, Moremi. País `["cf"]`. `e41.py`.
+- Fotos: a busca `perfil-cs-cf-dzanga` (generator=search) deu dezenas de fotos livres de JosepMGracia (Dzanga Bai, BaAka, rio Sangha); Boali só em FAL (não usada).
+- Foto `null` na criação e no 1º update (~2,5 min depois); entrou no 2º update (~5 min depois do commit da capa). Corpos gravados por mim, um locale por vez.
+- Conferido no Chrome: claro e escuro 0 textos baixos; EN/ES/FR 200. 404 no `?v=3` (cache), ok no `?v=45`. Tema voltou ao escuro; aba fechada. Desfazer: `unpublish_collection_items` com o id. Nunca apagar.
+- **Achado para o próximo (Guiné):** a lista do Departamento de Estado mostrou Guiné em **nível 2** (25/2/2026), não 4 como dizia a dica 114: conferir antes de usar o modo guerra; se for nível 2, a Guiné vai para o gerador comum.
+
+## Próximos (depois do chat 45)
+Chade, Nigéria, Camarões e Guiné (conferir o nível da Guiné); depois Santa Helena, Mayotte e Saara Ocidental.
