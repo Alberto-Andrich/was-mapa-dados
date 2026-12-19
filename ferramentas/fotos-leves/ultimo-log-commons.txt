@@ -1,6 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 285; faltam: 2
-ok Saint_Barth_-_Vue_a_rienne_-_Octobre_2009-b53a3599 (1920, 1035)
-ok St__Barthelemy_from_Ile_Forchue_-_panoramio-9678939 (1920, 1277)
-novas: 2 prontas: 425 erros: 0
+lista: 287; faltam: 2
+ok Maho_Beach__near_Princess_Juliana_Airport__Caribbean_island_-afeef643 (1920, 1440)
+ok Saint_Maarten__Dutch_Side-7c9febd1 (1920, 1242)
+novas: 2 prontas: 427 erros: 0
