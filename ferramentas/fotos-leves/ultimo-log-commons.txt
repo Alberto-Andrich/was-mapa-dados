@@ -1,6 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 273; faltam: 2
-ok Mariposa_Monarca__El_Rosario__Michoac_n-f6824f4e (1920, 1280)
-ok Monarch_butterflies__Danaus_plexippus_plexippus__on_Oyamel_f-663e3c54 (1920, 1572)
-novas: 2 prontas: 413 erros: 0
+lista: 275; faltam: 2
+ok Golondrinas_Entrance_Cavers-c646d680 (1920, 1280)
+ok Golondrinas_top2-66f06556 (1600, 1089)
+novas: 2 prontas: 415 erros: 0
