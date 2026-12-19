@@ -167,3 +167,13 @@ RCA, Chade, Nigéria, Camarões e Guiné (modo guerra; nenhum começado); depois
 
 ## Próximos (depois do chat 45)
 Chade, Nigéria, Camarões e Guiné (conferir o nível da Guiné); depois Santa Helena, Mayotte e Saara Ocidental.
+
+## Chade, 19/12 (chat WAS Inicial 46), espelho publicado 20h34
+- **Chade**, `6b271214200f879abfe9c353`, slug `chad`; foto `6b27133153e2280fba0f0339` (Ourini Arch at sunset, Ennedi, Valerian Guillot, CC BY 2.0; a outra candidata era "Camels in the Labyrinthe (Maze) sandstone area of the Ennedi", do mesmo autor). Avisos conferidos em 19/12: EUA nível 4 (28/4/2026; crime, terrorismo, distúrbios, saúde, sequestro, minas), Canadá "evite viagens não essenciais" (2/11/2026; toda viagem às fronteiras), Reino Unido e Austrália (contra viagem a grande parte do país). Como não é guerra civil aberta, o texto diz "alerta máximo" (e não "em guerra desde"). Sem exploradores ligados (Barth e Nachtigal sem perfil). Alternativas: Tassili n'Ajjer, Masai Mara, Djoudj. Parecidos: Wadi Rum, Lençóis Maranhenses, Uluru-Kata Tjuta, Etosha. País `["td"]`. `e42.py`.
+- Fotos: `perfil-cs-td-ennedi/tibesti` (generator=search) deram boas fotos livres (Valerian Guillot, Gerhard Holub, NASA); Ounianga e Zakouma quase nada.
+- Foto `null` na criação e no 1º update (~6 min depois do commit da capa); entrou no 2º update (~8 min). Corpos gravados por mim, um locale por vez.
+- **Erro evitado:** "N'Djamena" com apóstrofo reto dentro do `data-mm` (atributo entre aspas simples) quebraria o mini mapa; trocado por ’. **Varredura:** 6 corpos já publicados têm apóstrofo reto no `data-mm` (mapa provavelmente quebrado): banc-d-arguin-national-park, mount-karthala, the-baths, apollo-10, artemis-ii, sodebo (ver backups `*-pt.json`). Na fila para conferir e consertar (trocar ' por ’ nos nomes do `data-mm`, 4 línguas).
+- Conferido no Chrome: escuro 0 textos baixos; claro só os créditos brancos dos cards-link (falso positivo). EN/ES/FR 200. 404 no `?v=46` (cache), ok no `?v=4646`. Tema voltou ao escuro; aba fechada. Desfazer: `unpublish_collection_items` com o id. Nunca apagar.
+
+## Próximos (depois do chat 46)
+Nigéria, Camarões e Guiné (conferir o nível da Guiné, dica 125); depois Santa Helena, Mayotte e Saara Ocidental. Antes ou junto: consertar o `data-mm` das 6 páginas acima.
