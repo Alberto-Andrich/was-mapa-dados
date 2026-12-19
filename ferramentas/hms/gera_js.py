@@ -151,7 +151,7 @@ CHN = [['1.250', t('dias no mar', 'days at sea', 'días en el mar', 'jours en me
        ['50', t('volumes do relatório (1880–1895)', 'report volumes (1880–1895)', 'volúmenes del informe (1880–1895)', 'volumes du rapport (1880–1895)')]]
 
 CSS = ('.hn{--hn-fg:#e9ecef;--hn-mu:#aab2bb;--hn-bd:rgba(255,255,255,.14);--hn-card:rgba(255,255,255,.04);--hn-red:#d8392b;--hn-blu:#5aa0d8;--hn-grn:#58b368;margin:32px auto;max-width:1200px;color:var(--hn-fg);font-size:15px;line-height:1.45}'
- 'html[data-tema="claro"][data-tema-pag] .hn{--hn-fg:#1a1d21;--hn-mu:#5f6873;--hn-bd:#ddd8cc;--hn-card:#fff;--hn-red:#a3180f;--hn-blu:#1f5f99;--hn-grn:#2c7a3a}'
+ 'html[data-tema="claro"][data-tema-pag] .hn{--hn-fg:#1a1d21;--hn-mu:#4a5361;--hn-bd:#ddd8cc;--hn-card:#fff;--hn-red:#a3180f;--hn-blu:#1f5f99;--hn-grn:#2c7a3a}'
  '.hn h3{font-size:20px;line-height:1.25;margin:0 0 6px;color:var(--hn-fg)}.hn .hn-sub{color:var(--hn-mu);margin:0 0 16px;font-size:14px}.hn .hn-note{color:var(--hn-mu);font-size:12.5px;margin-top:10px}'
  '.hn-row{display:grid;grid-template-columns:190px 1fr;gap:10px;align-items:center;margin:6px 0}.hn-row .l{font-weight:700;font-size:13.5px;color:var(--hn-fg)}.hn-row .l small{display:block;font-weight:400;color:var(--hn-mu)}'
  '.hn-tr{position:relative;height:22px;background:var(--hn-card);border:1px solid var(--hn-bd)}.hn-bar{position:absolute;top:2px;bottom:2px;background:var(--hn-red);min-width:6px}'
@@ -164,10 +164,10 @@ CSS = ('.hn{--hn-fg:#e9ecef;--hn-mu:#aab2bb;--hn-bd:rgba(255,255,255,.14);--hn-c
  '.hn-card .t{font-weight:800;color:var(--hn-fg)}.hn-card .y{font-size:12px;color:var(--hn-mu);margin-bottom:6px}.hn-card .ok,.hn-card .ko{font-size:13.5px;margin-top:6px;padding-left:20px;position:relative;color:var(--hn-fg)}.hn-card .ok:before{content:"+";position:absolute;left:3px;font-weight:800;color:var(--hn-grn)}.hn-card .ko:before{content:"−";position:absolute;left:3px;font-weight:800;color:var(--hn-red)}'
  '.hn-scroll{overflow-x:auto}.hn-tbl{width:100%;border-collapse:collapse;font-size:14px;min-width:760px}.hn-tbl th,.hn-tbl td{border-bottom:1px solid var(--hn-bd);padding:8px;text-align:left;vertical-align:top;color:var(--hn-fg)}.hn-tbl th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--hn-mu);font-weight:600}.hn-tbl td.k{font-weight:800}.hn-tbl td.m{color:var(--hn-mu)}'
  '.hn-leg{display:flex;gap:18px;font-size:13px;color:var(--hn-mu);margin:0 0 10px}.hn-leg i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}'
- '.hn-ib{position:absolute;top:2px;bottom:2px;left:0}.hn-ib span{position:absolute;right:-30px;top:1px;font-size:12px;font-weight:700;color:var(--hn-fg)}'
+ '.hn-ib{position:absolute;top:2px;bottom:2px;left:0}.hn-in{position:absolute;top:2px;font-size:12px;font-weight:700;color:var(--hn-fg);line-height:16px}.hn-fig .dw-cap{color:var(--hn-mu)}html[data-tema="claro"][data-tema-pag] .hn-fig .dw-cap{color:#4a5361}'
  '.hn-fig img{width:100%;height:auto;display:block}')
 
-JS = r"""/* WAS — grande reportagem "Navios da ciência" (navios HMS a serviço da ciência) — infográficos e fotos 1.0.0 (19/12/2026)
+JS = r"""/* WAS — grande reportagem "Navios da ciência" (navios HMS a serviço da ciência) — infográficos e fotos 1.0.1 (19/12/2026; 1.0.1: texto secundário mais escuro no tema claro e idades fora das barras, para contraste)
    Preenche <div class="hn-slot" data-hn="..."> e <div class="hn-foto" data-f="..."> da página /mundo-was/navios-da-ciencia, nas 4 línguas.
    Gerado por ferramentas/hms/gera_js.py. Temas: variáveis com valores para claro e escuro (dev/PADRAO-TEMAS.md); sem SVG.
    Como desfazer: tirar este arquivo do código do rodapé da página. Nunca editar: nova versão = novo arquivo. */
@@ -194,7 +194,7 @@ function navios(){var h=TX.nv_h,s='<div class="hn"><h3>'+T(TX.nv_t)+'</h3><div c
  V.forEach(function(v){s+='<tr><td class="k">'+v[0]+'</td><td>'+v[1]+'–'+v[2]+'</td><td>'+esc(v[3])+'</td><td class="m">'+esc(v[4])+'</td><td>'+esc(T(v[5]))+'</td></tr>';});
  return s+'</tbody></table></div></div>';}
 function idades(){var s='<div class="hn"><h3>'+T(TX.id_t)+'</h3><p class="hn-sub">'+T(TX.id_s)+'</p><div class="hn-leg"><span><i style="background:var(--hn-blu)"></i>'+T(TX.cap)+'</span><span><i style="background:var(--hn-red)"></i>'+T(TX.nat)+'</span></div>';
- ID.forEach(function(p){var w=p[2]/45*88;s+='<div class="hn-row"><div class="l">'+esc(p[0])+'<small>'+p[3]+'</small></div><div class="hn-tr"><div class="hn-ib" style="width:'+w+'%;background:var('+(p[1]==='c'?'--hn-blu':'--hn-red')+')"><span>'+p[2]+'</span></div></div></div>';});
+ ID.forEach(function(p){var w=p[2]/45*88;s+='<div class="hn-row"><div class="l">'+esc(p[0])+'<small>'+p[3]+'</small></div><div class="hn-tr"><div class="hn-ib" style="width:'+w+'%;background:var('+(p[1]==='c'?'--hn-blu':'--hn-red')+')"></div><span class="hn-in" style="left:calc('+w+'% + 6px)">'+p[2]+'</span></div></div>';});
  return s+'</div>';}
 function balanco(){var s='<div class="hn"><h3>'+T(TX.bl_t)+'</h3><div class="hn-g2">';
  V.forEach(function(v){s+='<div class="hn-card"><div class="t">'+v[0]+'</div><div class="y">'+v[1]+'–'+v[2]+' · '+esc(v[3])+'</div><div class="ok"><b>'+T(TX.mais)+':</b> '+esc(T(v[6]))+'</div><div class="ko"><b>'+T(TX.menos)+':</b> '+esc(T(v[7]))+'</div></div>';});
@@ -214,5 +214,5 @@ for k, v in [('__FT__', FT), ('__V__', V), ('__ID__', ID), ('__RB__', RB), ('__T
     out = out.replace(k, J(v))
 raiz = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 os.makedirs(os.path.join(raiz, 'v1/hms'), exist_ok=True)
-open(os.path.join(raiz, 'v1/hms/hms-1.0.0.js'), 'w').write(out)
+open(os.path.join(raiz, 'v1/hms/hms-1.0.1.js'), 'w').write(out)
 print(len(out))
