@@ -12,7 +12,7 @@ Fila do dossiê 1157, seção 4, item 7 (Filas grandes de destinos), América do
 - `v1/alerta/destinos-paises.json`: `"cano-cristales":["co"]`.
 - Gerador `gerador/e01.py` (envio `e01_upd.json`, `e01_new0..2.json`). PT criado à mão + corpo PT e EN/ES/FR por um só assistente, sem erro.
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima (isDraft sozinho não tira do ar). Nunca apagar.
-- Espelho publicado 19/12 ~12h29. Conferido no Chrome (PT): título, capa 1600 × 1065, 11 títulos de seção, mini mapa; contraste em 126 textos: escuro só quadradinhos da legenda e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
+- Espelho publicado 19/12 ~12h28. Conferido no Chrome (PT): título, capa 1600 × 1065, 11 títulos de seção, mini mapa; contraste em 126 textos: escuro só quadradinhos da legenda e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
 
 ## Defensores del Chaco (Paraguai), 19/12 (chat WAS Inicial 35)
 - Item `6b26a33ee6813e80fbb79cb6`, slug `defensores-del-chaco-national-park` (padrão dos parques com nome em inglês), PT/EN/ES/FR. Ícone parque nacional. Categorias Parques nacionais, Vida selvagem, Expedições (e equivalentes). Sem explorador ligado.
