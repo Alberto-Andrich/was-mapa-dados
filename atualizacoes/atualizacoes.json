@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T22:21:01Z",
+ "at": "2026-12-19T22:31:05Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2026-12-19": 69,
+  "2026-12-19": 70,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T19:28-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Mali, no modelo de país em guerra",
+   "link": "https://was-mirror.webflow.io/destinations/mali",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T19:17-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Parque Nacional de Toubkal, no Marrocos",
    "link": "https://was-mirror.webflow.io/destinations/toubkal-national-park",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T14:32-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Reserva Nacional Masai Mara, no Quênia",
-   "link": "https://was-mirror.webflow.io/destinations/masai-mara-national-reserve",
    "publicado": true
   }
  ]
