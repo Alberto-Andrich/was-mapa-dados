@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T12:24:44Z",
+ "at": "2026-12-19T12:34:13Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 11,
+ "hoje": 12,
  "dias": {
-  "2026-12-19": 11,
+  "2026-12-19": 12,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T09:33-03:00",
+   "hora": true,
+   "secao": "Home",
+   "titulo": "A foto do painel da grande reportagem \"Inuit",
+   "link": "https://was-mirror.webflow.io/",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T09:23-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Grandes exploradores",
    "titulo": "Dupla Bertrand Piccard e Brian Jones",
    "link": "https://was-mirror.webflow.io/explorers",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T09:30-03:00",
-   "hora": true,
-   "secao": "Acervo",
-   "titulo": "Jornais e revistas",
-   "link": "https://was-mirror.webflow.io/conteudo/jornais-e-revistas",
    "publicado": true
   }
  ]
