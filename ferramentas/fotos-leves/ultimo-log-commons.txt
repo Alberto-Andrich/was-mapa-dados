@@ -1,6 +1,4 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 291; faltam: 2
-ok Chaco_Boreal_Paraguay-47490baf (1600, 1200)
-ok ParaguayChacoBorealdryseason-2a549dc5 (1280, 960)
-novas: 2 prontas: 431 erros: 0
+lista: 291; faltam: 0
+novas: 0 prontas: 431 erros: 0
