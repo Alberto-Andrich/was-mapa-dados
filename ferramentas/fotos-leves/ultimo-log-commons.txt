@@ -1,14 +1,5 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 365; faltam: 10
-ok Cinema_Roma__Asmara__Eritrea__30660000812_-cf983b22 (1920, 1440)
-ok Conchero_Arguin-35dbdc9e (1920, 1440)
-ok Fiat_tagliero__07_0-a2b161b4 (1920, 2880)
-ok Forest_dominated_by_Gilbertiodendron_dewevrei_01-c43dba99 (1600, 1200)
-ok Kalandula_waterfalls_of_the_Lucala-River_in_Malange__Angola-7a6422c0 (1920, 1440)
-ok L_environnement_de_Kibira___teza-4f7fb8b2 (1920, 1440)
-ok Loxodonta_cyclotis_29048913-71e5840a (1920, 1440)
-ok PNBA_43-80459e33 (1920, 1440)
-ok Parque_Nacional_do_lona_3-fa0899e9 (1920, 1440)
-ok Rusizi_NP_hippopotamus-6f19da29 (1920, 995)
-novas: 10 prontas: 505 erros: 0
+lista: 366; faltam: 1
+ok Asmara__teatro_d_opera__02-23636455 (1920, 816)
+novas: 1 prontas: 506 erros: 0
