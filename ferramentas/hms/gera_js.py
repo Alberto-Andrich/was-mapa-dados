@@ -165,9 +165,10 @@ CSS = ('.hn{--hn-fg:#e9ecef;--hn-mu:#aab2bb;--hn-bd:rgba(255,255,255,.14);--hn-c
  '.hn-scroll{overflow-x:auto}.hn-tbl{width:100%;border-collapse:collapse;font-size:14px;min-width:760px}.hn-tbl th,.hn-tbl td{border-bottom:1px solid var(--hn-bd);padding:8px;text-align:left;vertical-align:top;color:var(--hn-fg)}.hn-tbl th{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--hn-mu);font-weight:600}.hn-tbl td.k{font-weight:800}.hn-tbl td.m{color:var(--hn-mu)}'
  '.hn-leg{display:flex;gap:18px;font-size:13px;color:var(--hn-mu);margin:0 0 10px}.hn-leg i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}'
  '.hn-ib{position:absolute;top:2px;bottom:2px;left:0}.hn-in{position:absolute;top:2px;font-size:12px;font-weight:700;color:var(--hn-fg);line-height:16px}.hn-fig .dw-cap{color:var(--hn-mu)}html[data-tema="claro"][data-tema-pag] .hn-fig .dw-cap{color:#4a5361}'
- '.hn-fig img{width:100%;height:auto;display:block}')
+ '.hn-fig img{width:100%;height:auto;display:block}'
+ 'html:not(#a1):not(#a2):not(#a3):not(#a4):not(#a5):not(#a6):not(#a7):not(#a8):not(#a9):not(#a10)[data-tema="claro"][data-tema-pag] :is(.hn small,.hn .hn-sub,.hn .hn-note,.hn-tl .d,.hn-card .d,.hn-card .y,.hn-tbl td.m,.hn-tbl th,.hn-leg,.hn-axis,.hn-ax span,.hn-fig .dw-cap,.hn-fig .dw-cap a){color:#4a5361!important}')
 
-JS = r"""/* WAS — grande reportagem "Navios da ciência" (navios HMS a serviço da ciência) — infográficos e fotos 1.0.1 (19/12/2026; 1.0.1: texto secundário mais escuro no tema claro e idades fora das barras, para contraste)
+JS = r"""/* WAS — grande reportagem "Navios da ciência" (navios HMS a serviço da ciência) — infográficos e fotos 1.0.2 (19/12/2026; 1.0.1: idades fora das barras; 1.0.2: texto secundário #4a5361 com seletor forte no tema claro, que repintava em #5f6873)
    Preenche <div class="hn-slot" data-hn="..."> e <div class="hn-foto" data-f="..."> da página /mundo-was/navios-da-ciencia, nas 4 línguas.
    Gerado por ferramentas/hms/gera_js.py. Temas: variáveis com valores para claro e escuro (dev/PADRAO-TEMAS.md); sem SVG.
    Como desfazer: tirar este arquivo do código do rodapé da página. Nunca editar: nova versão = novo arquivo. */
@@ -214,5 +215,5 @@ for k, v in [('__FT__', FT), ('__V__', V), ('__ID__', ID), ('__RB__', RB), ('__T
     out = out.replace(k, J(v))
 raiz = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 os.makedirs(os.path.join(raiz, 'v1/hms'), exist_ok=True)
-open(os.path.join(raiz, 'v1/hms/hms-1.0.1.js'), 'w').write(out)
+open(os.path.join(raiz, 'v1/hms/hms-1.0.2.js'), 'w').write(out)
 print(len(out))
