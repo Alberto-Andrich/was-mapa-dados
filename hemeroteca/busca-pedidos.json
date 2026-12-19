@@ -257,5 +257,7 @@
  "alto-no-3763d6fb6ddb8bfae459b22260d0bb41-006": "https://api.nb.no/catalog/v1/metadata/3763d6fb6ddb8bfae459b22260d0bb41/altos/URN:NBN:no-nb_digavis_mossdagblad_null_null_19370703_1_89_1-1_006_null",
  "alto-no-85f49018a7d1eab382e60133b7d214a6-001": "https://api.nb.no/catalog/v1/metadata/85f49018a7d1eab382e60133b7d214a6/altos/URN:NBN:no-nb_digavis_haldenarbeiderblad_null_null_19370703_9_151_1-1_001_null",
  "alto-no-a252a0f8547b02cfef98486e380441f9-001": "https://api.nb.no/catalog/v1/metadata/a252a0f8547b02cfef98486e380441f9/altos/URN:NBN:no-nb_digavis_aftenposten_null_null_19530602_94_246_2-1_001_null",
- "alto-no-2f5f64aab3d6d8f463ca68a390ad02f4-001": "https://api.nb.no/catalog/v1/metadata/2f5f64aab3d6d8f463ca68a390ad02f4/altos/URN:NBN:no-nb_digavis_faedrelandsvennen_null_null_19530602_79_123_1-1_001_null"
+ "alto-no-2f5f64aab3d6d8f463ca68a390ad02f4-001": "https://api.nb.no/catalog/v1/metadata/2f5f64aab3d6d8f463ca68a390ad02f4/altos/URN:NBN:no-nb_digavis_faedrelandsvennen_null_null_19530602_79_123_1-1_001_null",
+ "perfil-cm-orizaba": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=categorymembers&gcmtitle=Category%3APico+de+Orizaba&gcmtype=file&gcmlimit=60&prop=imageinfo&iiprop=extmetadata%7Csize&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription",
+ "perfil-wpimg-orizaba": "https://en.wikipedia.org/w/api.php?action=query&format=json&generator=images&titles=Pico+de+Orizaba&gimlimit=50&prop=imageinfo&iiprop=extmetadata%7Csize&iiextmetadatafilter=LicenseShortName%7CArtist%7CImageDescription"
 }
