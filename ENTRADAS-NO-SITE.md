@@ -6,6 +6,8 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
+- 19/12 08h56 · Home · A grande reportagem "Navios da ciência" agora aparece na Home, na vaga da reportagem mais nova (rodízio 2.2.4); a Astrofotografia passa à penúltima e as Auroras vão para o sorteio; espelho publicado · /mundo-was/navios-da-ciencia · alimenta: Home (grandes reportagens) · desfazer: rodapé da Home de volta para rodizio-capas-2.2.3.js (backup-webflow/home-navios-capa-2026-12-19/LEIA.md)
+
 **Fontes deste primeiro levantamento (13/12/2026):**
 - 13/12/2026 · Grandes exploradores (Heróis Invisíveis) · Matteo Ricci · /explorers/matteo-ricci (item 6b1eecb5c386f50ff5411609) · alimenta: linha do tempo (mapa de 1602, Euclides 1607), Neste dia (6/10 e 11/5), reportagem continentes
 - 13/12/2026 · Heróis Invisíveis · Lady Jane Franklin · /explorers/jane-franklin · alimenta: linha do tempo (1859 bilhete de Victory Point; 1860 medalha RGS), Neste dia (4/12 nascimento, 18/7 morte), ligação com John Franklin e a Descoberta hms-terror-mast; John Rae e McClintock sem perfil
