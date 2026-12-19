@@ -26,3 +26,15 @@ Fila do dossiê 1157, seção 4, item 7 (Filas grandes de destinos), América do
 - Gerador `gerador/e02.py` (envio `e02_upd.json`, `e02_new0..2.json`). PT criado à mão + corpo PT e EN/ES/FR por um só assistente, sem erro.
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
 - Espelho publicado 19/12 ~12h33 (e de novo às ~12h38, com o enquadramento). Conferido no Chrome (PT): título, capa 1280 × 960, 11 títulos de seção, mini mapa; contraste em 127 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Enquadramento conferido (object-position 50% 78%, carro inteiro). Tema voltou ao escuro.
+
+## Cabo Polonio (Uruguai), 19/12 (chat WAS Inicial 35)
+- Item `6b26a4d5148ae582fbce499d`, slug `cabo-polonio`, PT/EN/ES/FR. Ícone parque nacional. Categorias Parques nacionais, Vida selvagem, Trekking (e equivalentes). Sem explorador ligado.
+- Antes de criar: o índice da busca não tinha nenhum destino do Uruguai (uruguay, polonio, rocha).
+- Foto: `Cabo Polonio desde el faro.jpg`, Pablofor, CC BY-SA 3.0 (licença em `hemeroteca/busca/perfil-wpimg-polonio.txt`). Capa `v1/leves-h/Cabo_Polonio_desde_el_faro-b4119c0d-1600.webp` (horizontal, sem enquadramento especial). Asset `6b26a4d5148ae582fbce498a`. Outra candidata gerada e não usada: `Hacia_las_loberias_Cabo_Polonio_-23392522` (placa "Lobería").
+- Números "depende da fonte": moradores ~70 (Ministério do Ambiente) ou 95 (censo 2011, Wikipedia): o texto mostra os dois. Altura do farol 26 m (Routard) ou 27 m (Lonely Planet): "26 a 27 m". Dunas de 20 a 30 m (fontes de imprensa). Trilha de Valizas 7 a 12 km.
+- Outros fatos: Decreto 337/009 de 20/7/2009, 25.820 ha (4.653 terra, 16 ilhas, 21.151 mar; IMPO — o site montevideo.com.uy troca ilhas e mar); plano de manejo aprovado em 2019 (IMPO); farol de março de 1881; dunas monumento natural desde 1966 (Los Andes); Joseph Polloni 1753 ("segundo a tradição"); Puerta del Polonio no km 264,5 da Ruta 10; caminhões 4×4 de ~30 min; Castillos a ~30 km; sapinho-de-Darwin, tartaruga-de-couro ("tortuga de canaleta"), baleia-franca, tartaruga-verde (Ministério do Ambiente). A época das baleias ("inverno e começo da primavera") é conhecimento geral.
+- Fora ou com "confirme": preços do caminhão e do estacionamento, horários (as fontes de 2016–2019 têm valores velhos).
+- `v1/alerta/destinos-paises.json`: `"cabo-polonio":["uy"]`.
+- Gerador `gerador/e03.py` (envio `e03_upd.json`, `e03_new0..2.json`). PT criado à mão + corpo PT e EN/ES/FR por um só assistente, sem erro.
+- Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
+- Espelho publicado 19/12 ~12h49. Conferido no Chrome (PT): título, capa 1600 × 1014, 11 títulos de seção, mini mapa; contraste em 126 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
