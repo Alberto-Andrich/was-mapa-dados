@@ -1,5 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 271; faltam: 1
-ok Pico_de_Orizaba_glacier_ascent-64d9ae17 (1920, 1440)
-novas: 1 prontas: 411 erros: 0
+lista: 273; faltam: 2
+ok Mariposa_Monarca__El_Rosario__Michoac_n-f6824f4e (1920, 1280)
+ok Monarch_butterflies__Danaus_plexippus_plexippus__on_Oyamel_f-663e3c54 (1920, 1572)
+novas: 2 prontas: 413 erros: 0
