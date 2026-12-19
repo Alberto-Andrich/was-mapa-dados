@@ -25,7 +25,7 @@ Fila do dossiê 1157, seção 4, item 7 (Filas grandes de destinos), América do
 - `v1/alerta/destinos-paises.json`: `"defensores-del-chaco-national-park":["py"]`.
 - Gerador `gerador/e02.py` (envio `e02_upd.json`, `e02_new0..2.json`). PT criado à mão + corpo PT e EN/ES/FR por um só assistente, sem erro.
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
-- Espelho publicado 19/12 ~12h33 (e de novo às ~12h38, com o enquadramento). Conferido no Chrome (PT): título, capa 1280 × 960, 11 títulos de seção, mini mapa; contraste em 127 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Enquadramento conferido (object-position 50% 78%, carro inteiro). Tema voltou ao escuro.
+- Espelho publicado 19/12 ~12h36 (e de novo às ~12h38, com o enquadramento). Conferido no Chrome (PT): título, capa 1280 × 960, 11 títulos de seção, mini mapa; contraste em 127 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Enquadramento conferido (object-position 50% 78%, carro inteiro). Tema voltou ao escuro.
 
 ## Cabo Polonio (Uruguai), 19/12 (chat WAS Inicial 35)
 - Item `6b26a4d5148ae582fbce499d`, slug `cabo-polonio`, PT/EN/ES/FR. Ícone parque nacional. Categorias Parques nacionais, Vida selvagem, Trekking (e equivalentes). Sem explorador ligado.
