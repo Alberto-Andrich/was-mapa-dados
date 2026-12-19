@@ -1,0 +1,10 @@
+<!-- 18/12/2026 20h10 (Brasília): alinhamento 1.0.0, pedido do Alberto às 17h45 (Mar Morto). A lista (ds-list) e as grades com 1 ou 2 cartões passam a usar a mesma coluna de leitura do título e do texto; grades com 3 ou mais cartões seguem largas. Desfazer: apagar este bloco (o head estava vazio). -->
+<style id="was-dest-alinha-1-0-0">
+.dw-wrap .ds-list{max-width:var(--was-·-largura-de-leitura-texto);margin-left:auto;margin-right:auto;box-sizing:border-box}
+.dw-wrap .dw-cards:not(.was-ca-ex):has(>:only-child),.dw-wrap .dw-cards:not(.was-ca-ex):has(>:nth-child(2):last-child){max-width:var(--was-·-largura-de-leitura-texto);margin-left:auto;margin-right:auto}
+.dw-wrap .dw-cards:not(.was-ca-ex):has(>:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.dw-wrap .dw-cards:not(.was-ca-ex):has(>:only-child){grid-template-columns:minmax(0,1fr)!important}
+@media (max-width:479px){.dw-wrap .dw-cards:not(.was-ca-ex):has(>:nth-child(2):last-child){grid-template-columns:minmax(0,1fr)!important}}
+</style>
+<!-- 19/12/2026 10h29 (Brasília): enquadramento da capa da Laguna San Ignacio (foto vertical; sem isto a cabeça da baleia saía cortada). Desfazer: apagar este bloco. -->
+<style id="was-dest-enquadra-1-0-0">.ds-hero-img[src*="Big_Spy_Hop"]{object-position:50% 25%}</style>
