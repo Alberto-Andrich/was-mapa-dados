@@ -1,6 +1,4 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 321; faltam: 2
-ok Lake_Malawi_National_Park-109869-57eef561 (1920, 1440)
-ok Lake_Malawi_National_Park-109871-51bcdd88 (1920, 1440)
-novas: 2 prontas: 461 erros: 0
+lista: 333; faltam: 0
+novas: 0 prontas: 473 erros: 0
