@@ -1,7 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 369; faltam: 3
-ok Loxodonta_cyclotis_3970039-10d61df1 (1920, 1439)
-ok Loxodonta_cyclotis_3970045-f0a36da (1920, 1442)
-ok Syncerus_caffer_nanus_4079142-c82cfdd0 (1920, 1440)
-novas: 3 prontas: 509 erros: 0
+lista: 371; faltam: 2
+ok Human_and_Bovine__41135758660_-3f8d23d (1920, 1318)
+ok Laas_Geel__2024-55184d4a (1920, 1281)
+novas: 2 prontas: 511 erros: 0
