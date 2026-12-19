@@ -155,3 +155,9 @@ Louis Blériot Dover 1909.jpg | 0,0,1,1 | bleriot-dover-1909
 # 19/12 01h25: Samuel de Champlain (WAS Inicial 27) — não há retrato autêntico dele; a Habitation de Québec gravada a partir do desenho dele (1613) e o mapa da Nova França dele (1612), ambos domínio público
 Abitation de Québecq du Sieur de Champlain, 1613 (49729412217).jpg | 0,0,1,1 | champlain-habitation-1613
 Samuel de Champlain Carte geographique de la Nouvelle France.jpg | 0,0,1,1 | champlain-carte-1612
+# 19/12 (chat 42): perfis dos irmãos Pinzón
+Francisco Pradilla - Martín Alonso Pinzón.jpg | 0,0,1,1 | mpinzon-pradilla-1894
+Escultura conmemorativa da chegada da carabela La Pinta a Baiona - Galiza.jpg | 0,0,1,1 | mpinzon-pinta-baiona
+Vicente Yáñez Pinzón.jpg | 0,0,1,1 | vpinzon-estatua-palos
+08 - Viaje de Vicente Yañez Pinzón.jpg | 0,0,1,1 | vpinzon-viaje-1499-mapa
+Monumento a los Hermanos Pinzón.jpg | 0,0,1,1 | pinzon-monumento-palos
