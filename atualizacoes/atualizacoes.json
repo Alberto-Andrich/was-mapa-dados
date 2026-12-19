@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T13:32:35Z",
+ "at": "2026-12-19T13:45:16Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 15,
+ "hoje": 16,
  "dias": {
-  "2026-12-19": 15,
+  "2026-12-19": 16,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T10:44-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Parque Nacional Iztaccíhuatl-Popocatépetl",
+   "link": "https://was-mirror.webflow.io/destinations/iztaccihuatl-popocatepetl",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T10:30-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Alerta WAS",
    "titulo": "Página /alerta-was na 1.1.2",
    "link": "https://was-mirror.webflow.io/alerta-was",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T13:34-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Dupla Edmund Hillary e Tenzing Norgay separada do perfil",
-   "link": "https://was-mirror.webflow.io/explorers",
    "publicado": true
   }
  ]
