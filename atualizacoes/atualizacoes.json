@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T22:38:26Z",
+ "at": "2026-12-19T22:58:12Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2026-12-19": 71,
+  "2026-12-19": 72,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T19:56-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Burkina Faso, no modelo de país em guerra",
+   "link": "https://was-mirror.webflow.io/destinations/burkina-faso",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T19:35-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Parque Nacional dos Vulcões, em Ruanda",
    "link": "https://was-mirror.webflow.io/destinations/volcanoes-national-park",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T14:50-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Arquipélago de Bazaruto, em Moçambique",
-   "link": "https://was-mirror.webflow.io/destinations/bazaruto-archipelago-national-park",
    "publicado": true
   }
  ]
