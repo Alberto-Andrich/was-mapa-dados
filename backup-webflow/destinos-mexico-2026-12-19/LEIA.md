@@ -50,3 +50,15 @@ Fila do dossiê 0830, seção 4, item 7 (Filas grandes de destinos; México prim
 - Gerador `gerador/e06.py` (envio `e06_upd.json`, `e06_new0..2.json`); gravação PT à mão + corpo PT e EN/ES/FR por um só assistente, sem erro.
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
 - Espelho publicado 19/12 ~10h26 (404 por ~1 min) e de novo ~10h30 (enquadramento). Conferido no Chrome (PT): título, capa com a cabeça da baleia, 11 títulos de seção, mini mapa abre na Baixa Califórnia; contraste em 128 textos: escuro só quadradinhos da legenda e anos grandes da linha do tempo (3,06, texto grande, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
+
+## Parque Nacional Iztaccíhuatl-Popocatépetl, 19/12 (chat WAS Inicial 33)
+- Item `6b2688af5a6040db09fc55f3`, slug `iztaccihuatl-popocatepetl`, PT/EN/ES/FR. Ícone vulcão. Categorias Vulcões, Montanhismo, Parques nacionais (e equivalentes). Sem explorador ligado (não há perfil de Diego de Ordaz, Cortés nem James de Salis).
+- Antes de criar: o índice da busca não tinha izta/popo/cortés entre os destinos.
+- Foto: `Iztaccíhuatl (desde la Joya).jpg`, PasKla!, CC BY-SA 4.0 (licença em `hemeroteca/busca/perfil-cm-izta.txt`). Capa `v1/leves-h/Iztacc_huatl__desde_la_Joya_-adf375e4-1600.webp`; vista antes do alt. Asset `6b2688af5a6040db09fc55ed` (veio certo na criação). Outra candidata gerada e não usada: `Iztacc_huatl_Popocat_petl_M_xico_a_rea_1-30f5523d` (Isacdaavid; na verdade é vista de janela de avião sobre nuvens, sem os vulcões visíveis).
+- Números "depende da fonte": Iztaccíhuatl 5.230 m (SummitPost; relatos dão 5.215 a 5.220 m); Popocatépetl 5.426 m (Wikipedia) e até 5.452 m. Parque: decreto de 8/11/1935 (Lázaro Cárdenas, acima de 3.000 m), 39.819 ha; UNESCO Los Volcanes 2010 (~172 mil ha, não citado no texto). Semáforo Amarelo Fase 2 e raio de 12 km em 27/11/2026 (Expansión; uma nota de julho de 2026 falava em Fase 3: o texto cita só a de novembro e manda consultar o CENAPRED). Acesso só com reserva no sistema da CONANP (Expansión, 27/11/2026).
+- Fora ou com "confirme": preços (fontes dão 30 a 50 pesos, não usado), horários, estado da estrada; Ordaz 1519 como "primeira subida registrada por europeus" (se chegou ao cume é discutido, não tratado).
+- `v1/alerta/destinos-paises.json`: `"iztaccihuatl-popocatepetl":["mx"]`.
+- Gerador `gerador/e07.py` (envio `e07_upd.json`, `e07_new0..2.json`); PT à mão + corpo PT e EN/ES/FR por um só assistente, sem erro.
+- Achado do assistente (vale para todos os destinos do México): o JSON-LD do corpo diz `dateModified` "2026-12-16" (fixo no `build.py`). Inofensivo; trocar no `build.py` quando houver ocasião (não vale regravar corpos só por isso).
+- Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
+- Espelho publicado 19/12 ~10h53. Conferido no Chrome (PT): título, capa 1600 × 1067, 11 títulos de seção; contraste em 125 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
