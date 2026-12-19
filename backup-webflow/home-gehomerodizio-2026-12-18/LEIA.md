@@ -1,4 +1,4 @@
-# Home: gehomerodizio5 2.2.0 (18/12/2026, 23h35 Brasília)
+# Home: gehomerodizio5 2.2.0 (18/12/2026, 23h33 Brasília)
 
 Item técnico "Home: a seção Grandes exploradores às vezes não aparece quando o carregamento falha".
 
