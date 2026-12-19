@@ -169,5 +169,9 @@
  "perfil-wp-matterhorn1865": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=First_ascent_of_the_Matterhorn&format=json",
  "perfil-cs-whymper": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3AEdward_Whymper&gcmtype=file&gcmlimit=60&prop=imageinfo&iiprop=size%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist%7CDateTimeOriginal%7CImageDescription&format=json",
  "perfil-cs-whymper2": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Whymper%20Matterhorn&prop=imageinfo&iiprop=size%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist%7CDateTimeOriginal%7CImageDescription&format=json",
- "perfil-wp-chimborazo": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=plain&titles=Chimborazo&format=json"
+ "perfil-wp-chimborazo": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=plain&titles=Chimborazo&format=json",
+ "perfil-wp-ride": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Sally_Ride&format=json",
+ "perfil-wp-sts7": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=STS-7&format=json",
+ "perfil-cs-ride": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3ASally_Ride&gcmtype=file&gcmlimit=60&prop=imageinfo&iiprop=size%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist%7CDateTimeOriginal%7CImageDescription&format=json",
+ "perfil-cs-ride2": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Sally%20Ride%20STS-7&prop=imageinfo&iiprop=size%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist%7CDateTimeOriginal%7CImageDescription&format=json"
 }
