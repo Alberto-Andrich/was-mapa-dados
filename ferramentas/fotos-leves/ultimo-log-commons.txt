@@ -1,6 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 375; faltam: 2
-ok Campamento_de_ganado_de_la_tribu_Mundari__Terekeka__Sud_n_de-4530f1c6 (1920, 1280)
-ok Mundari_tribe_in_South_Sudan-92912cc9 (1920, 1438)
-novas: 2 prontas: 515 erros: 0
+lista: 377; faltam: 2
+ok Juba_City-a38d4b92 (1920, 1080)
+ok Pantanal_Sudd__Sud_o_do_Sul-7677ccda (1920, 1079)
+novas: 2 prontas: 517 erros: 0
