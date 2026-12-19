@@ -4,7 +4,7 @@ D = dict(
  continente='d52c4bb953694d98fa3dccaf1a298af1',
  photo_author='Jacques Taberlet', photo_lic='CC BY 3.0',
  photo_page='https://commons.wikimedia.org/wiki/File:Bivouac_%C3%A0_Arakao,_Massif_de_l%27A%C3%AFr,_Niger.jpg',
- photo_file='Bivouac à Arakao, Massif de l'Aïr, Niger.jpg',
+ photo_file="Bivouac à Arakao, Massif de l'Aïr, Niger.jpg",
  icon='expedicao',
  explorers=['6b1ee760a6d6b6275ee91743'],
  sameAs=['https://en.wikipedia.org/wiki/Niger', 'https://whc.unesco.org/en/list/573', 'https://whc.unesco.org/en/list/1268'],
