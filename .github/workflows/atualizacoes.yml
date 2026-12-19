@@ -1,0 +1,49 @@
+# Registro de atualizações do site WAS (atualizacoes/atualizacoes.json), lido pelo widget
+# "Atualizações WAS" da Tela de Início do iPhone do Alberto (pedido dele em 19/12/2026, 00h27).
+# Gerado de ENTRADAS-NO-SITE.md: roda sozinho a cada registro novo lá, então nenhuma conversa
+# precisa fazer nada além de continuar registrando cada entrada e publicação do espelho.
+# Desfazer: apagar este arquivo, ferramentas/atualizacoes/ e atualizacoes/.
+name: Registro de atualizações
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ENTRADAS-NO-SITE.md'
+      - 'ferramentas/atualizacoes/**'
+      - '.github/workflows/atualizacoes.yml'
+  schedule:
+    - cron: '41 9 * * *'   # 1x por dia (6h41 de Brasília), para virar o "hoje"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: atualizacoes
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Gerar e publicar se mudou
+        run: |
+          git config user.name "WAS atualizações"
+          git config user.email "actions@users.noreply.github.com"
+          # outras conversas fazem push o tempo todo: parte do main mais recente e gera por cima
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p atualizacoes
+            python3 ferramentas/atualizacoes/gerar_atualizacoes.py ENTRADAS-NO-SITE.md /tmp/atualizacoes.json
+            python3 - <<'PY'
+          import json, os
+          novo = json.load(open('/tmp/atualizacoes.json'))
+          p = 'atualizacoes/atualizacoes.json'
+          velho = json.load(open(p)) if os.path.exists(p) else {}
+          if velho.get('itens') != novo['itens'] or velho.get('hoje') != novo['hoje']:
+              json.dump(novo, open(p, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          PY
+            git add atualizacoes
+            if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
+            git commit -q -m "Atualizações: registro gerado $(date -u +%F)"
+            git push origin HEAD:main && exit 0
+            sleep $((5 * i))
+          done
+          exit 1
