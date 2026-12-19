@@ -41,8 +41,16 @@ def titulo(desc):
     # primeira oração da descrição: corta em ":", " (", ";", " · ", ". "
     t = re.split(r":\s| \(|;\s| · |\.\s", desc, maxsplit=1)[0]
     t = limpa(t)
-    if len(t) > 110:
-        t = t[:107].rsplit(" ", 1)[0] + "…"
+    # o widget mostra até 56 caracteres inteiros: corta numa palavra, sem reticências, e tira a palavra solta do fim
+    if len(t) > 56:
+        t = t[:57].rsplit(" ", 1)[0]
+        while True:
+            fim = t.rsplit(" ", 1)
+            if len(fim) == 2 and fim[1].lower() in {"de", "do", "da", "dos", "das", "e", "com", "no", "na", "nos", "nas", "para", "a", "o", "os", "as", "em", "ao", "à", "por", "sem", "que"}:
+                t = fim[0]
+            else:
+                break
+        t = t.rstrip(",;:·-– ")
     return t[:1].upper() + t[1:]
 
 
@@ -90,6 +98,11 @@ def main():
         vistos.add(chave)
         itens.append(item)
     itens.sort(key=lambda i: i["t"], reverse=True)
+    # entradas por dia nos últimos 14 dias (as barras do widget), contadas em todas as linhas, não só nas 40 do widget
+    dias = {}
+    for k in range(14):
+        d = (agora - timedelta(days=k)).date().isoformat()
+        dias[d] = sum(1 for i in itens if i["t"].startswith(d))
     itens = itens[:MAX_ITENS]
     hoje = agora.date().isoformat()
     saida = {
@@ -97,6 +110,7 @@ def main():
         "fonte": "ENTRADAS-NO-SITE.md",
         "site": BASE,
         "hoje": sum(1 for i in itens if i["t"].startswith(hoje)),
+        "dias": dias,
         "itens": itens,
     }
     with open(SAIDA, "w", encoding="utf-8") as f:
