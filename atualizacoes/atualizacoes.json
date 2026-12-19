@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T03:37:02Z",
+ "at": "2026-12-19T04:01:44Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 2,
+ "hoje": 3,
  "dias": {
-  "2026-12-19": 2,
+  "2026-12-19": 3,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T00:58-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Novo perfil de Sally Ride, a primeira americana",
+   "link": "https://was-mirror.webflow.io/explorers/sally-ride",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T00:32-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Menu do topo",
    "titulo": "Menu 3.29",
    "link": "https://was-mirror.webflow.io/",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T06:37-03:00",
-   "hora": true,
-   "secao": "Expedições históricas",
-   "titulo": "Apollo 10",
-   "link": "https://was-mirror.webflow.io/historic-expeditions/apollo-10",
    "publicado": true
   }
  ]
