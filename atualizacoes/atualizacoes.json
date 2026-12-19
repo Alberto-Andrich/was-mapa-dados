@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T09:25:09Z",
+ "at": "2026-12-19T10:04:45Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 6,
+ "hoje": 7,
  "dias": {
-  "2026-12-19": 6,
+  "2026-12-19": 7,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T07:03-03:00",
+   "hora": true,
+   "secao": "Mundo WAS",
+   "titulo": "Nova grande reportagem \"Navios da ciência\"",
+   "link": "https://was-mirror.webflow.io/mundo-was/navios-da-ciencia",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T06:24-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Acervo",
    "titulo": "Jornais e revistas",
    "link": "https://was-mirror.webflow.io/conteudo/jornais-e-revistas",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T07:54-03:00",
-   "hora": true,
-   "secao": "Expedições históricas",
-   "titulo": "Sodebo Ultim 3",
-   "link": "https://was-mirror.webflow.io/historic-expeditions/sodebo",
    "publicado": true
   }
  ]
