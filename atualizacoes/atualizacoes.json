@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T21:30:54Z",
+ "at": "2026-12-19T21:38:36Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2026-12-19": 65,
+  "2026-12-19": 66,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T18:36-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Sudão do Sul, no modelo de país em guerra",
+   "link": "https://was-mirror.webflow.io/destinations/south-sudan",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T18:29-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Pântanos de Kaw-Roura, na Guiana Francesa",
    "link": "https://was-mirror.webflow.io/destinations/kaw-roura-marshland",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T12:56-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Reserva Natural do Suriname Central",
-   "link": "https://was-mirror.webflow.io/destinations/central-suriname-nature-reserve",
    "publicado": true
   }
  ]
