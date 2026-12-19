@@ -38,3 +38,14 @@ Fila do dossiê 1046, seção 4, item 7 (Filas grandes de destinos), Caribe: Sab
 - Gerador `gerador/e03.py` (envio `e03_upd.json`, `e03_new0..2.json`).
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
 - Espelho publicado 19/12 ~11h46. Conferido no Chrome (PT): título, capa 1600 × 862, 11 títulos de seção, link para Colombo; contraste em 126 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
+
+## Sint Maarten, 19/12 (chat WAS Inicial 34)
+- Item `6b26996f12b9a2c3556d3ef5`, slug `sint-maarten`, PT/EN/ES/FR. Ícone mergulho. Categorias Mergulho, Vida selvagem, Trekking (e equivalentes). Explorador ligado: Colombo (avistou a ilha em novembro de 1493), com link no texto nas 4 línguas. Não há perfil de Peter Stuyvesant (citado na História).
+- Antes de criar: o índice da busca não tinha maarten/maho/philipsburg/man-of-war entre os destinos. Já existe o destino `tintamarre` (ilhota do lado francês, `["mf"]`); não foi ligado.
+- Foto: `Saint Maarten, Dutch Side.jpg`, AndonicO (Wikipedia en), CC BY-SA 2.5, tirada de um táxi aquático na parte neerlandesa (licença em `hemeroteca/busca/perfil-wpimg-sxm.txt`). Capa `v1/leves-h/Saint_Maarten__Dutch_Side-7c9febd1-1600.webp`; vista antes do alt (a baía não foi nomeada no alt). Asset `6b26996e12b9a2c3556d3eee`. Outra candidata gerada e não usada: `Maho_Beach__near_Princess_Juliana_Airport__Caribbean_island_-afeef643` (alljengi, CC BY-SA 2.0, praia cheia de gente, sem avião).
+- Números "depende da fonte": criação do parque marinho em 30/12/2010 (Reef Resilience, ICRI) ou 31/12/2010 (Nature Foundation): o texto diz "fim de 2010". Área 31 km² (Protected Planet).
+- Outros fatos: país autônomo em 10/10/2010; 34 km², 44% do sul da ilha; Fort Amsterdam 1631; Stuyvesant 1644 (perdeu a perna); Tratado de Concórdia 23/3/1648; monumento de Concórdia 1948; HMS Proselyte 4/9/1801; caça de tubarões proibida desde 2011; Irma 6/9/2017 categoria 5; morte por jato em Maho em 12/7/2017; florim do Caribe desde 31/3/2025 (1,79 por US$); Soualiga Sky Explorer em Sentry Hill (visitstmaarten.com, não listado nas fontes).
+- Fora ou com "confirme": preço da etiqueta de mergulho, preços em geral, horários de ferries.
+- `v1/alerta/destinos-paises.json`: `"sint-maarten":["sx"]`.
+- Gerador `gerador/e04.py` (envio `e04_upd.json`, `e04_new0..2.json`).
+- Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
