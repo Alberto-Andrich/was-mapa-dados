@@ -1,6 +1,7 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 377; faltam: 2
-ok Juba_City-a38d4b92 (1920, 1080)
-ok Pantanal_Sudd__Sud_o_do_Sul-7677ccda (1920, 1079)
-novas: 2 prontas: 517 erros: 0
+lista: 380; faltam: 3
+ok ETH-BIB-Elefantenherde_im_Sudd-Kilimanjaroflug_1929-30-LBS_M-c26c35fa (1920, 1420)
+ok Leptis_Magna_Theatre-9b08951e (1920, 1268)
+ok Libya_5458_Leptis_Magna_Luca_Galuzzi_2007-43dbc1de (1920, 1280)
+novas: 3 prontas: 520 erros: 0
