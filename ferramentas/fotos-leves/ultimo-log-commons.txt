@@ -1,5 +1,7 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 366; faltam: 1
-ok Asmara__teatro_d_opera__02-23636455 (1920, 816)
-novas: 1 prontas: 506 erros: 0
+lista: 369; faltam: 3
+ok Loxodonta_cyclotis_3970039-10d61df1 (1920, 1439)
+ok Loxodonta_cyclotis_3970045-f0a36da (1920, 1442)
+ok Syncerus_caffer_nanus_4079142-c82cfdd0 (1920, 1440)
+novas: 3 prontas: 509 erros: 0
