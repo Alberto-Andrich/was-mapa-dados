@@ -1,6 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 305; faltam: 2
-ok Spring_blossom_Toubkal_National_Park-f9fc08d8 (1920, 1280)
-ok Toubkal_National_Park_01-9ed0fc74 (1920, 1440)
-novas: 2 prontas: 445 erros: 0
+lista: 307; faltam: 2
+ok Masai_Mara_National_Reserve_20_-_Mara_river_crossing-f1aeaa74 (1920, 1280)
+ok Wbeest_Mara-f2e2d0e4 (1920, 1275)
+novas: 2 prontas: 447 erros: 0
