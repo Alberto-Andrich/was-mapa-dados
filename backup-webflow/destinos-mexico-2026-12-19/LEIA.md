@@ -61,4 +61,4 @@ Fila do dossiê 0830, seção 4, item 7 (Filas grandes de destinos; México prim
 - Gerador `gerador/e07.py` (envio `e07_upd.json`, `e07_new0..2.json`); PT à mão + corpo PT e EN/ES/FR por um só assistente, sem erro.
 - Achado do assistente (vale para todos os destinos do México): o JSON-LD do corpo diz `dateModified` "2026-12-16" (fixo no `build.py`). Inofensivo; trocar no `build.py` quando houver ocasião (não vale regravar corpos só por isso).
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
-- Espelho publicado 19/12 ~10h53. Conferido no Chrome (PT): título, capa 1600 × 1067, 11 títulos de seção; contraste em 125 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
+- Espelho publicado 19/12 ~10h42. Conferido no Chrome (PT): título, capa 1600 × 1067, 11 títulos de seção; contraste em 125 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
