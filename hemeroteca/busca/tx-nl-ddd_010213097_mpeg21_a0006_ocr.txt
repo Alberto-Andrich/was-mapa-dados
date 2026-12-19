@@ -1,0 +1,9 @@
+HTTP 200 text/xml
+<?xml version="1.0" encoding="UTF-8"?>
+<text>
+	<title>Prof. Piccard&apos;s levensloop.</title>
+	<p>Prof. A. Piccard werd op 28 Januari 1884 te Bazel geboren. Hy studeerde in de natuurkunde en de meteorologie en specialiseerde zich vooral op het gebied van het troposfeer- en stratosfeer-onderzoek. In 1920 werd hy buitengewoon hoogleeraar in de experimenteele physica aan de hoogeschool te Zürich, en twee jaar, later werd hy benoemd tot gewoon hoogleeraar aan de universiteit te Brussel, welke functie hy ook thans nog vervult.</p>
+	<p>Prof. Piccard begaf zich op een geheel nieuw gebied van het atmosfeeronderzoek en wel het onderzoek der kosmische stralen in de stratosfeer, welke door de wetenschap zyn waargenomen en vermoedelijk afkomstig zijn van radio-actieve sterren. Het verdere onderzoek dezer stralen is echter zeer moeilijk, daar hun uitwerking op aarde door den druk der atmosfeer geheel te niet wordt gedaan. Ten einde nu zyn theorieën als het ware ter plaatse aan de werkelykheid te toetsen, besloot piccard een tocht naar de stratosfeer te ondernemen. In den zomer van 1930 trof hy in alle stilte zijn voorbereidingen. Hy liet zyn „gondel&quot;, een aluminiumkogel van 2 M. 10 doorsnede, per vrachtauto van Brussel naar Augsburg overbrengen, welk vervoer onder zyn persoonhjke leiding plaats vond. Als plaats van opstyging was Augsburg uitgekozen, omdat dit even ver verwyderd is van alle zeeën van Europa, de winstroomingen elkaar daar het beste compenseeren en het gevaar van een daling in zee daar het geringst was.</p>
+	<p>Prof. Piccard is, zooals men weet, op zUn tocht vergezeld door dr. Kipfer, zyn assistent uit Brussel. De Cechische professor Behounek, bekend door zyn deelneming aan de Italia&quot;-expeditie, die door Piccard tot deelneming was uitgenoodigd, had geweigerd.</p>
+	<p>DE GELEERDE EN ZIJN ASSISTENT naast den luchtballon. Rechts: yrof. Piccard; links: dr. Kipfer.</p>
+</text>
