@@ -173,5 +173,9 @@
  "perfil-wp-ride": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Sally_Ride&format=json",
  "perfil-wp-sts7": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=STS-7&format=json",
  "perfil-cs-ride": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3ASally_Ride&gcmtype=file&gcmlimit=60&prop=imageinfo&iiprop=size%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist%7CDateTimeOriginal%7CImageDescription&format=json",
- "perfil-cs-ride2": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Sally%20Ride%20STS-7&prop=imageinfo&iiprop=size%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist%7CDateTimeOriginal%7CImageDescription&format=json"
+ "perfil-cs-ride2": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Sally%20Ride%20STS-7&prop=imageinfo&iiprop=size%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist%7CDateTimeOriginal%7CImageDescription&format=json",
+ "perfil-wp-bleriot": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Louis_Bl%C3%A9riot&format=json",
+ "perfil-wp-bleriotxi": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&titles=Bl%C3%A9riot_XI&format=json",
+ "perfil-cs-bleriot": "https://commons.wikimedia.org/w/api.php?action=query&generator=categorymembers&gcmtitle=Category%3ALouis_Bl%C3%A9riot&gcmtype=file&gcmlimit=60&prop=imageinfo&iiprop=size%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist%7CDateTimeOriginal%7CImageDescription&format=json",
+ "perfil-cs-bleriot2": "https://commons.wikimedia.org/w/api.php?action=query&generator=search&gsrnamespace=6&gsrlimit=40&gsrsearch=Bl%C3%A9riot%201909%20Dover&prop=imageinfo&iiprop=size%7Cextmetadata&iiextmetadatafilter=LicenseShortName%7CArtist%7CDateTimeOriginal%7CImageDescription&format=json"
 }
