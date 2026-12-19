@@ -1,6 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 295; faltam: 2
-ok Kaieteur_Falls_Guyana__2__2007-6156dc21 (1920, 1009)
-ok Kaieteur_Falls__Guyana__23580581821_-56b47c9e (1920, 1280)
-novas: 2 prontas: 435 erros: 0
+lista: 297; faltam: 2
+ok Amazon_jungle_from_above-c919e169 (1600, 1071)
+ok Voltzberg_Mountain_top-db0fb67f (1920, 867)
+novas: 2 prontas: 437 erros: 0
