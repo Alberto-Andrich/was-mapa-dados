@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T15:31:27Z",
+ "at": "2026-12-19T15:39:22Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 21,
+ "hoje": 23,
  "dias": {
-  "2026-12-19": 21,
+  "2026-12-19": 23,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,22 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T12:38-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Capa de Defensores del Chaco reenquadrada para mostrar",
+   "link": "https://was-mirror.webflow.io/destinations/defensores-del-chaco-national-park",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T12:33-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Parque Nacional Defensores del Chaco",
+   "link": "https://was-mirror.webflow.io/destinations/defensores-del-chaco-national-park",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T12:29-03:00",
    "hora": true,
@@ -323,22 +339,6 @@
    "titulo": "Jornais e revistas 1.1.0",
    "link": "https://was-mirror.webflow.io/conteudo/jornais-e-revistas",
    "publicado": true
-  },
-  {
-   "t": "2026-12-18T16:03-03:00",
-   "hora": true,
-   "secao": "Menu",
-   "titulo": "Menu 3.32 no rodapé do site",
-   "link": "https://was-mirror.webflow.io/",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T16:00-03:00",
-   "hora": true,
-   "secao": "Alerta WAS",
-   "titulo": "Minimapa da Rússia refeito",
-   "link": "https://was-mirror.webflow.io/alerta-was",
-   "publicado": false
   }
  ]
 }
