@@ -26,3 +26,14 @@ Fila do dossiê 1046, seção 4, item 7 (Filas grandes de destinos), Caribe: Sab
 - Gerador `gerador/e02.py` (envio `e02_upd.json`, `e02_new0..2.json`).
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
 - Espelho publicado 19/12 ~11h34. Conferido no Chrome (PT): título, capa 1600 × 960, 11 títulos de seção, mini mapa; contraste em 125 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
+
+## São Bartolomeu (Saint-Barthélemy), 19/12 (chat WAS Inicial 34)
+- Item `6b26972ae9ea6f911e2d91b9`, slug `saint-barthelemy`, PT/EN/ES/FR (EN "Saint-Barthélemy (St. Barts)", ES "San Bartolomé"). Ícone mergulho. Categorias Mergulho, Trekking, Vida selvagem (e equivalentes). Explorador ligado: Colombo (deu nome à ilha em 1493), com link no texto nas 4 línguas.
+- Antes de criar: o índice da busca não tinha barth/barts/gustavia/colombier entre os destinos.
+- Foto: `Saint Barth - Vue aérienne - Octobre 2009.jpg`, Starus, CC BY-SA 3.0 (licença em `hemeroteca/busca/perfil-wpimg-sbh.txt`). Capa `v1/leves-h/Saint_Barth_-_Vue_a_rienne_-_Octobre_2009-b53a3599-1600.webp` (horizontal); vista antes do alt (a baía em primeiro plano NÃO foi nomeada no alt, para não errar). Asset `6b26972ae9ea6f911e2d91a6`. Outra candidata gerada e não usada: `St__Barthelemy_from_Ile_Forchue_-_panoramio-9678939` (David Broad, CC BY 3.0, ilha ao longe).
+- Números "depende da fonte": área ~21 km² (SNL; outra fonte dá 25 km²); estatuto de coletividade em 2007 (Wikipedia: 22/2/2007; IEDOM: 21/2/2007; outra fonte: 15/7/2007): o texto diz só "2007". Reserva: 1.200 ha (decreto/INPN) = 12 km² (folheto da ATE). Pista: ~650 m (várias fontes; a AIN diz 2.100 pés).
+- Outros fatos: Colombo 1493 (nome também pelo irmão Bartolomeu); colonização francesa 1648; Suécia 1/7/1784 (direitos de comércio em Gotemburgo), Gustavia por Gustavo III, porto livre; tratado de 10/8/1877 ratificado em 2/3/1878 (o texto: "março de 1878"); Guadalupe 1947–2007; decreto 96-885 de 10/10/1996; ATE desde 2013; aeroporto aberto em 1984, Rémy de Haenen pousou em 1946; pilotos com habilitação especial. Furacão Irma em setembro de 2017 (conhecimento geral, sem fonte na lista). Tartarugas nas pradarias (conhecimento geral).
+- Fora ou com "confirme": preços, taxas da reserva, horários dos ferries (Voyager, Great Bay Express: não citados por nome), regras de entrada.
+- `v1/alerta/destinos-paises.json`: `"saint-barthelemy":["bl"]`.
+- Gerador `gerador/e03.py` (envio `e03_upd.json`, `e03_new0..2.json`).
+- Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
