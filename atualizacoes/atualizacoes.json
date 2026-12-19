@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T10:04:45Z",
+ "at": "2026-12-19T11:28:12Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 7,
+ "hoje": 8,
  "dias": {
-  "2026-12-19": 7,
+  "2026-12-19": 8,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T08:27-03:00",
+   "hora": true,
+   "secao": "Jornais e revistas",
+   "titulo": "Três notícias novas na hemeroteca, nas 4 línguas",
+   "link": "https://was-mirror.webflow.io/conteudo/jornais-e-revistas",
+   "publicado": false
+  },
   {
    "t": "2026-12-19T07:03-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Menu 3.30",
    "titulo": "Conteúdo › Acervo",
    "link": "https://was-mirror.webflow.io/",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T07:57-03:00",
-   "hora": true,
-   "secao": "Acervo",
-   "titulo": "Jornais e revistas",
-   "link": "https://was-mirror.webflow.io/conteudo/jornais-e-revistas",
    "publicado": true
   }
  ]
