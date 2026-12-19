@@ -1,4 +1,4 @@
-# 19/12/2026 08h30 (Brasília): resumos do lote 03 (Piccard 1931, Earhart 1937, Everest 1953), escritos pela WAS a partir
+# 19/12/2026 08h15 (Brasília): resumos do lote 03 (Piccard 1931, Earhart 1937, Everest 1953), escritos pela WAS a partir
 # do texto lido (busca/tx-nl-*, busca/alto-no-*, busca/ddbtx-*, ocr/). Chave = "momento:índice" em selecao-lote-03.json.
 # h = manchete impressa, se legível. Descartes em DESCARTE3, com o motivo.
 R3 = {

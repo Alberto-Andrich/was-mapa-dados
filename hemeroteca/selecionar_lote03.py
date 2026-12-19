@@ -1,4 +1,4 @@
-# 19/12/2026 08h05 (Brasília): escolhe candidatos do lote 03 (Piccard 1931, Earhart 1937, Everest 1953)
+# 19/12/2026 07h58 (Brasília): escolhe candidatos do lote 03 (Piccard 1931, Earhart 1937, Everest 1953)
 # a partir de hemeroteca/busca/ e enfileira os textos (tx-nl-*, tx-no-*, lic-de-*; LOC no ocr-pedidos.json).
 # Saída: hemeroteca/selecao-lote-03.json. Textos da DDB saem direto da busca (campo plainpagefulltext) para busca/ddbtx-*.txt.
 # Direitos (regras do lote 02): KB/Delpher imagem só até 1955 (mais de 70 anos); Everest 1953 fica SEM imagem (fotos de agência);
