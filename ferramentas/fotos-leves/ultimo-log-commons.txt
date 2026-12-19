@@ -1,6 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 279; faltam: 2
-ok Iztacc_huatl__desde_la_Joya_-adf375e4 (1920, 1280)
-ok Iztacc_huatl_Popocat_petl_M_xico_a_rea_1-30f5523d (1920, 887)
-novas: 2 prontas: 419 erros: 0
+lista: 281; faltam: 2
+ok Mt__Scenery_from_sea-9464b50a (1920, 1280)
+ok View_over_Windwardside_and_Mt_Scenery__Saba-220d1d20 (1920, 1269)
+novas: 2 prontas: 421 erros: 0
