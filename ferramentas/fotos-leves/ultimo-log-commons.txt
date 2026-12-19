@@ -1,6 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 387; faltam: 2
-ok African_forest_elephant_at_Dzanga_Bai_forest_clearing-f468f7e7 (1920, 1275)
-ok African_forest_elephant_drinking_at_Dzanga_Bai-8e1753e2 (1920, 1275)
-novas: 2 prontas: 532 erros: 0
+lista: 389; faltam: 2
+ok Camels_in_the_Labyrinthe__Maze__sandstone_area_of_the_Ennedi-f13204cc (1920, 1280)
+ok Ourini_Arch_at_sunset__Ennedi__Chad__40598172781_-25a29ecf (1920, 1280)
+novas: 2 prontas: 534 erros: 0
