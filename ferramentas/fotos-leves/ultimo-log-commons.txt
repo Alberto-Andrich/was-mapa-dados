@@ -1,6 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 373; faltam: 2
-ok Archaeological_Sites_of_the_Island_of_Meroe-114973-91026b4e (1920, 1440)
-ok Jebel_Barkal_and_the_pyramids__1___34297326260_-48d6d0f7 (1920, 1200)
-novas: 2 prontas: 513 erros: 0
+lista: 375; faltam: 2
+ok Campamento_de_ganado_de_la_tribu_Mundari__Terekeka__Sud_n_de-4530f1c6 (1920, 1280)
+ok Mundari_tribe_in_South_Sudan-92912cc9 (1920, 1438)
+novas: 2 prontas: 515 erros: 0
