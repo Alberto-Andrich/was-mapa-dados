@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T12:40:34Z",
+ "at": "2026-12-19T12:46:11Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 13,
+ "hoje": 14,
  "dias": {
-  "2026-12-19": 13,
+  "2026-12-19": 14,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T09:45-03:00",
+   "hora": true,
+   "secao": "Home",
+   "titulo": "Na faixa Perrengues da Aventura, a foto de \"A água",
+   "link": "https://was-mirror.webflow.io/",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T09:39-03:00",
    "hora": true,
@@ -329,14 +337,6 @@
    "hora": true,
    "secao": "Grandes exploradores",
    "titulo": "Dupla Maurice Herzog e Louis Lachenal",
-   "link": "https://was-mirror.webflow.io/explorers",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T11:03-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Dupla George Mallory e Andrew Irvine",
    "link": "https://was-mirror.webflow.io/explorers",
    "publicado": true
   }
