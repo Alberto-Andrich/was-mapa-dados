@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T11:55:01Z",
+ "at": "2026-12-19T12:07:45Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 9,
+ "hoje": 10,
  "dias": {
-  "2026-12-19": 9,
+  "2026-12-19": 10,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -21,7 +21,15 @@
  },
  "itens": [
   {
-   "t": "2026-12-19T08:56-03:00",
+   "t": "2026-12-19T09:04-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Pico de Orizaba",
+   "link": "https://was-mirror.webflow.io/destinations/pico-de-orizaba",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T08:51-03:00",
    "hora": true,
    "secao": "Home",
    "titulo": "A grande reportagem \"Navios da ciência\" agora aparece",
@@ -331,14 +339,6 @@
    "titulo": "Menu 3.31",
    "link": "https://was-mirror.webflow.io/",
    "publicado": true
-  },
-  {
-   "t": "2026-12-18T08:25-03:00",
-   "hora": true,
-   "secao": "Acervo",
-   "titulo": "Jornais e revistas",
-   "link": "https://was-mirror.webflow.io/conteudo/jornais-e-revistas",
-   "publicado": false
   }
  ]
 }
