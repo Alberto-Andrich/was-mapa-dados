@@ -1,4 +1,4 @@
-/* WAS · rodízio das capas da home · 2.2.5 (19/12/2026 09h35, pedido do Alberto às 09h22) = 2.2.4 + foto do painel "Inuit: viver onde
+/* WAS · rodízio das capas da home · 2.2.5 (19/12/2026 09h28, pedido do Alberto às 09h22) = 2.2.4 + foto do painel "Inuit: viver onde
    o mar congela" (trenó de cães) inteira: o quadro largo (altura clamp 340–604 px) e o zoom de 1,18 da interação cortavam o trenó à
    esquerda e o cachorro da frente à direita (no celular, mais ainda). Agora o painel #capa-inuit segue a proporção da foto (3:2),
    sem zoom, foto centrada. Testado no lugar (Chrome, Home do espelho) antes do deploy.
