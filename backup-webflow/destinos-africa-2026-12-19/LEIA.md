@@ -137,3 +137,7 @@ Item `6b09ad1a2d054efe41b1ec0e` (slug `yemen`, conferido em 27/11/2026). A leitu
 
 ## Próximos (depois do chat 41)
 Prontos com foto: `e38.py` Mali (Bandiagara, Ferdinand Reus, CC BY-SA 2.0; capa `Bandiagara_escarpment_2-63568db4`) e `e39.py` Níger (Arakao/Aïr, Jacques Taberlet, CC BY 3.0; capa `Bivouac___Arakao__Massif_de_l_A_r__Niger-2ce493e6`). Faltam Burkina Faso, RCA, Chade, Nigéria, Camarões e Guiné; depois Santa Helena, Mayotte e Saara Ocidental.
+
+## Mali, 19/12 (chat WAS Inicial 43), espelho publicado 19h28
+- **Mali**, `6b2703cbbcbcb516b9427b94`, slug `mali`; foto `6b2703cbbcbcb516b9427b8d` (Bandiagara escarpment 2, Ferdinand Reus, CC BY-SA 2.0). Avisos (do chat 41): EUA nível 4 (8/6/2026), Reino Unido e Austrália (contra toda viagem). Exploradores ligados: Ibn Battuta, Mungo Park. País `["ml"]`. `e38.py`. Corpos gravados por mim, um locale por vez (a referência `sha256:` NÃO é aceita no campo `corpo`).
+- Conferido no Chrome: escuro 0 textos baixos; claro só os créditos brancos sobre as fotos dos cards-link (falso positivo). EN/ES/FR 200. A página deu 404 por ~1 min. Botão de tema começa em "automático": clicar até `data-tema=claro`, medir, e clicar até "Tema escuro (clique para trocar)". Desfazer: `unpublish_collection_items` com o id. Nunca apagar.
