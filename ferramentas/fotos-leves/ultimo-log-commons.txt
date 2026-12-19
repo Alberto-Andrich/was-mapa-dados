@@ -1,6 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 293; faltam: 2
-ok Cabo_Polonio_desde_el_faro-b4119c0d (1920, 1217)
-ok Hacia_las_loberias_Cabo_Polonio_-23392522 (1920, 1272)
-novas: 2 prontas: 433 erros: 0
+lista: 295; faltam: 2
+ok Kaieteur_Falls_Guyana__2__2007-6156dc21 (1920, 1009)
+ok Kaieteur_Falls__Guyana__23580581821_-56b47c9e (1920, 1280)
+novas: 2 prontas: 435 erros: 0
