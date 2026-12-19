@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T17:53:19Z",
+ "at": "2026-12-19T18:21:23Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 34,
+ "hoje": 40,
  "dias": {
-  "2026-12-19": 34,
+  "2026-12-19": 40,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,54 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T15:17-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Tsingy de Bemaraha, em Madagascar",
+   "link": "https://was-mirror.webflow.io/destinations/tsingy-de-bemaraha-national-park",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T15:17-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Cachoeira de Maletsunyane, no Lesoto",
+   "link": "https://was-mirror.webflow.io/destinations/maletsunyane-falls",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T15:17-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Parque Nacional do Lago Malawi, em Cape",
+   "link": "https://was-mirror.webflow.io/destinations/lake-malawi-national-park",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T15:17-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Parque Nacional de Kakum, em Gana",
+   "link": "https://was-mirror.webflow.io/destinations/kakum-national-park",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T15:17-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Parque Nacional de Loango, no Gabão",
+   "link": "https://was-mirror.webflow.io/destinations/loango-national-park",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T15:17-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Tassili n'Ajjer, na Argélia, com mais de 15",
+   "link": "https://was-mirror.webflow.io/destinations/tassili-n-ajjer-national-park",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T14:50-03:00",
    "hora": true,
@@ -291,54 +339,6 @@
    "titulo": "Migração dos perfis conjuntos antigos",
    "link": "https://was-mirror.webflow.io/explorers",
    "publicado": true
-  },
-  {
-   "t": "2026-12-18T23:36-03:00",
-   "hora": true,
-   "secao": "Home",
-   "titulo": "Gehomerodizio5 2.2.0",
-   "link": "https://was-mirror.webflow.io/",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T23:34-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Sac Actun",
-   "link": "https://was-mirror.webflow.io/destinations",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T23:27-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Mini mapa v124",
-   "link": "https://was-mirror.webflow.io/explorers",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T23:00-03:00",
-   "hora": true,
-   "secao": "Mapa da aventura e Linha do tempo",
-   "titulo": "Rota Langsdorff com 7 paradas e item novo x-langsdorff",
-   "link": "https://was-mirror.webflow.io/",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-18T22:52-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Mini mapa v123",
-   "link": "https://was-mirror.webflow.io/explorers",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-18T22:46-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Mini mapa v122",
-   "link": "https://was-mirror.webflow.io/explorers",
-   "publicado": false
   }
  ]
 }
