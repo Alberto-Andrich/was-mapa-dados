@@ -144,5 +144,5 @@ Hut at Ilala, Africa, 1873 (imp-cswc-GB-237-CSWC47-LS16-053).jpg | 0,0,1,1 | ila
 Susi and Chuma, Africa, ca.1870-ca.1900 (imp-cswc-GB-237-CSWC47-LS16-055).jpg | 0.205,0.083,0.796,0.926 | susi-chuma-foto
 Hut at Ilala, Africa, 1873 (imp-cswc-GB-237-CSWC47-LS16-053).jpg | 0.080,0.222,0.917,0.848 | ilala-cabana-foto
 # 19/12 00h: Edward Whymper (WAS Inicial 26) — retrato de 1910 (BnF, domínio público) e litografia de Doré do acidente do Cervino (1865, domínio público)
-Edward Whymper - btv1b10501005m.jpg | 0,0,1,1 | whymper-retrato
+Edward Whymper - btv1b10501005m.jpg | 0.19,0.135,0.805,0.795 | whymper-retrato
 Matterhorn disaster Dore.jpg | 0,0,1,1 | whymper-cervino-dore
