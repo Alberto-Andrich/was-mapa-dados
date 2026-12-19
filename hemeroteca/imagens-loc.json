@@ -55,5 +55,16 @@
  "sn86002403/1927-05-23/1": "https://tile.loc.gov/image-services/iiif/service:ndnp:fu:batch_fu_bivens_ver01:data:sn86002403:00513681598:1927052301:0481/full/pct:12.5/0/default.jpg",
  "sn84020064/1927-05-22/1": "https://tile.loc.gov/image-services/iiif/service:ndnp:az:batch_az_ironsprings_ver01:data:sn84020064:00414217710:1927052201:0473/full/pct:12.5/0/default.jpg",
  "sn83045313/1927-05-23/1": "https://tile.loc.gov/image-services/iiif/service:ndnp:me:batch_me_desjardins_ver01:data:sn83045313:00542860704:1927052301:0340/full/pct:12.5/0/default.jpg",
- "sn83045499/1927-05-23/1": "https://tile.loc.gov/image-services/iiif/service:ndnp:ak:batch_ak_goshawk_ver01:data:sn83045499:00393342122:1927052301:0151/full/pct:12.5/0/default.jpg"
+ "sn83045499/1927-05-23/1": "https://tile.loc.gov/image-services/iiif/service:ndnp:ak:batch_ak_goshawk_ver01:data:sn83045499:00393342122:1927052301:0151/full/pct:12.5/0/default.jpg",
+ "nl/ddd_010013530_mpeg21_p003": "https://resolver.kb.nl/resolve?urn=ddd:010013530:mpeg21:p003:image",
+ "nl/ddd_010213097_mpeg21_p001": "https://resolver.kb.nl/resolve?urn=ddd:010213097:mpeg21:p001:image",
+ "nl/MMKB04_000147475_mpeg21_p001": "https://resolver.kb.nl/resolve?urn=MMKB04:000147475:mpeg21:p001:image",
+ "nl/ddd_010017287_mpeg21_p001": "https://resolver.kb.nl/resolve?urn=ddd:010017287:mpeg21:p001:image",
+ "nl/ddd_010665058_mpeg21_p001": "https://resolver.kb.nl/resolve?urn=ddd:010665058:mpeg21:p001:image",
+ "nl/ddd_010539415_mpeg21_p001": "https://resolver.kb.nl/resolve?urn=ddd:010539415:mpeg21:p001:image",
+ "de/IZF5I7P4NXSATPFL6QWBWLO4CYCUIYYB-7": "https://iiif.deutsche-digitale-bibliothek.de/image/2/49e6263f-f48f-45f1-b2b9-e117552c4314/full/700,/0/default.jpg",
+ "sn85066408/1912-03-08/1": "https://tile.loc.gov/image-services/iiif/service:ndnp:curiv:batch_curiv_elodia_ver01:data:sn85066408:00271767109:1912030801:0628/full/pct:12.5/0/default.jpg",
+ "sn83030272/1912-03-09/1": "https://tile.loc.gov/image-services/iiif/service:ndnp:nn:batch_nn_dansereau_ver02:data:sn83030272:00206537140:1912030901:0475/full/pct:12.5/0/default.jpg",
+ "sn83030272/1916-06-01/1": "https://tile.loc.gov/image-services/iiif/service:ndnp:nn:batch_nn_gleason_ver02:data:sn83030272:00206534977:1916060101:0337/full/pct:12.5/0/default.jpg",
+ "sn83030431/1916-09-04/1": "https://tile.loc.gov/image-services/iiif/service:ndnp:nn:batch_nn_hardin_ver01:data:sn83030431:00280766069:1916090401:0432/full/pct:12.5/0/default.jpg"
 }

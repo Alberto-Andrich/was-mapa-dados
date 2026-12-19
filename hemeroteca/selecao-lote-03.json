@@ -64,7 +64,8 @@
     "c": "Annen (Witten)",
     "pg": 7,
     "thumb": "1258ad49-fc62-4fe1-8207-662dd71f820b",
-    "ac": "de"
+    "ac": "de",
+    "lic": "rightsstatements.org/vocab/CNE/1.0/"
    },
    {
     "j": "Westfälische Zeitung : Bielefelder Tageblatt",
@@ -74,7 +75,8 @@
     "c": "Bielefeld",
     "pg": 9,
     "thumb": "d33aa8d9-e61b-4a99-a00f-28c5fbe6f251",
-    "ac": "de"
+    "ac": "de",
+    "lic": "rightsstatements.org/vocab/CNE/1.0/"
    },
    {
     "j": "Bochumer Anzeiger und General-Anzeiger. 1929-1934",
@@ -84,7 +86,8 @@
     "c": "Bochum",
     "pg": 1,
     "thumb": "0ba34e8c-f162-417c-81d1-4dfd0279ab1c",
-    "ac": "de"
+    "ac": "de",
+    "lic": "rightsstatements.org/vocab/CNE/1.0/"
    }
   ]
  },
@@ -122,7 +125,7 @@
     "ac": "nl"
    },
    {
-    "j": "Moss Dagblad (Moss",
+    "j": "Moss Dagblad",
     "d": "19370703",
     "id": "3763d6fb6ddb8bfae459b22260d0bb41",
     "urn": "URN:NBN:no-nb_digavis_mossdagblad_null_null_19370703_1_89_1",
@@ -180,7 +183,8 @@
     "c": "Paris",
     "pg": 1,
     "thumb": "92ce1ba6-ba8a-4ff6-96c3-1968e2c5e504",
-    "ac": "de"
+    "ac": "de",
+    "lic": "rightsstatements.org/vocab/InC/1.0/"
    },
    {
     "j": "Badische Presse : Generalanzeiger der Residenz Karlsruhe und des Großherzogtums Baden",
@@ -190,7 +194,8 @@
     "c": "Karlsruhe",
     "pg": 7,
     "thumb": "49e6263f-f48f-45f1-b2b9-e117552c4314",
-    "ac": "de"
+    "ac": "de",
+    "lic": "creativecommons.org/licenses/by-sa/4.0/"
    },
    {
     "j": "Der neue Tag. 1934-1944",
@@ -200,7 +205,8 @@
     "c": "Köln",
     "pg": 2,
     "thumb": "ae189ef9-335e-4259-9313-bbb4dea6ebfa",
-    "ac": "de"
+    "ac": "de",
+    "lic": "rightsstatements.org/vocab/CNE/1.0/"
    }
   ]
  },
@@ -269,7 +275,8 @@
     "c": "Bad Honnef",
     "pg": 3,
     "thumb": "77e3402a-0ebe-4267-809d-3f376ffdd12e",
-    "ac": "de"
+    "ac": "de",
+    "lic": "rightsstatements.org/vocab/CNE/1.0/"
    },
    {
     "j": "Badische allgemeine Zeitung : AZ",
@@ -279,7 +286,8 @@
     "c": "Karlsruhe",
     "pg": 3,
     "thumb": "93b91da0-979a-4cd7-986c-a69432de353a",
-    "ac": "de"
+    "ac": "de",
+    "lic": "creativecommons.org/licenses/by-sa/4.0/"
    },
    {
     "j": "Neckar-Bote : Heimatzeitung für Seckenheim und Umgebung",
@@ -289,7 +297,8 @@
     "c": "Seckenheim",
     "pg": 2,
     "thumb": "8a4d52e2-8286-4dcd-a938-4c7d25dbb8a9",
-    "ac": "de"
+    "ac": "de",
+    "lic": "creativecommons.org/licenses/by-nc-sa/4.0/"
    }
   ]
  }
