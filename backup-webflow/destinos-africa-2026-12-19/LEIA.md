@@ -98,3 +98,19 @@ PT criado à mão (5 creates numa chamada, 17h24); corpo PT e EN/ES/FR por um s�
 
 ## Próximos da África (depois do chat 39)
 Já com destino: 34 dos 46 países. Faltam 12, todos em guerra ou com alerta alto, para o modelo do Iêmen (ler o item `yemen` do CMS pela API antes): Somália, Sudão, Sudão do Sul, Líbia, Mali, Níger, Burkina Faso, RCA, Chade, Nigéria, Camarões e Guiné. Mais Santa Helena, Mayotte e Saara Ocidental (territórios).
+
+## Modelo do Iêmen para os 12 países em guerra ou alerta alto (lido pela API no chat 40, 19/12 ~18h25)
+
+Item `6b09ad1a2d054efe41b1ec0e` (slug `yemen`, conferido em 27/11/2026). A leitura com `filter.slug.eq` + `limit 1` voltou INLINE (~25 mil caracteres) mesmo com `_save_result_to_file`: não é preciso ler de novo, a estrutura está aqui.
+
+**Campos:** `categorias` = "Expedições"; `icone-do-cabecalho` = perereca-expedicao (`6b0c6b727cea50ef88efe0e1`, `.../6b0c6b727cea50ef88efe0e1_6b0c68c004b46d653163a7a0_perereca-expedicao.svg`); `pais-territorios` = null; `exploradores-que-passaram-por-aqui` ligado quando houver; `titulo-seo` "<País>: situação atual, o que ver e alternativas | WAS"; `resumo` cita os lugares + "num país em guerra: a situação atual, alternativas seguras…".
+
+**Seções do corpo, em ordem (diferente do destino comum: NÃO tem "Quando ir" nem "Como chegar"):**
+1. `#inicio` (dw-section): kicker "Mapa da aventura · Expedições · <País>"; lead com o país e "Também vive em guerra desde <ano>."; hero com legenda; dw-grid2 com 2 parágrafos (o 2º começa com **"Hoje o <País> não recebe turistas com segurança."** e explica que o guia mostra a situação, as alternativas e o que ver "para quando for possível voltar") + dw-facts (Onde, Capital, Área, Ponto mais alto, **Turismo: desaconselhado: país em guerra**, data marcante); dw-stats (4); dw-nav com: Situação atual, Alternativas, O que ver, Mapa, Natureza, História, Parecidos no mundo, Galeria.
+2. `#aviso` (ds-sec-alt) "Situação atual": `ds-note` começando por **"Não viaje para o <País>."** + causas (guerra, ataques, minas, sequestros, terrorismo, crise humanitária) + "Até a conferência da WAS, em <data>, os governos dos Estados Unidos, do Reino Unido e da Austrália recomendavam não viajar ao país…"; dw-grid2 com patrimônio em perigo e aviso para navegadores/viajantes; dw-facts: Estado, Desde, Aviso dos EUA (nível 4, não viaje), Onde conferir.
+3. `#alternativas` (dw-section) "Alternativas seguras na <região>": 3 ds-card com foto num país vizinho seguro + 3 ds-card-link para destinos que já existem na WAS.
+4. `#o-que-fazer` (ds-sec-alt) "O que ver quando for possível": parágrafo + 6 a 9 cards (com e sem foto).
+5. `#mapa` (dw-section) mini mapa data-mm (k "P", pontos `cid`/`poi`, `lin` opcional) + botão "Ver no Mapa da aventura".
+6. `#natureza` (ds-sec-alt), 7. `#historia` (dw-section, com dw-tl e botões), 8. `#no-mundo` (ds-sec-alt) "Lugares parecidos no mundo", 9. `#galeria` (dw-section, 8 fotos), 10. `#creditos` (ds-sec-alt) "Fontes e créditos": "A situação de segurança muda rápido: antes de qualquer plano, consulte o aviso de viagem do seu país"; fontes = avisos dos EUA, Reino Unido e Austrália, UNESCO, Wikipédia, com data da consulta.
+
+**Para o gerador da África (e01–e33):** criar um modo "guerra" no `build.py` (seções acima; `D['aviso']` com o texto do ds-note e os fatos; `D['alternativas']` com 3 cards de foto + links a destinos WAS vizinhos já existentes, ex.: Toubkal, Tassili, Djoudj, Taï, Kakum, Loango, Odzala, Masai Mara), categoria "Expedições" e ícone perereca-expedicao. Datar a conferência dos avisos no dia do chat e ler os avisos atuais (travel.state.gov, gov.uk, smartraveller) por WebSearch antes de escrever cada país. Com o semáforo (tema 1.1.30), se algum destes ganhar "Quando ir", usar a classe nova `ds-m-no` (vermelho ✕) só onde houver impedimento real.
