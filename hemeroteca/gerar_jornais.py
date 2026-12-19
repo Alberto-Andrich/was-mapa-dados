@@ -114,22 +114,23 @@ def img_ou_vazio(k, u):
     IMG2[k] = u
     return 'https://was-mapa-dados.albertoandrich.workers.dev/v1/acervo/jornais-img/' + k.replace('/', '-') + '.jpg' if os.path.exists(f) else ''
 LNG_US = {'Le messager': 'fr', 'La gaceta': 'es', 'Der Deutsche correspondent': 'de'}
-def mundo(mid, termo):
+def mundo(mid, termo, sel=None, res=None, semimg=()):
+    # 19/12: sel/res/semimg para o lote 03 (semimg = acervos sem imagem por direitos)
     out = []
-    for i, o in enumerate(SEL[mid]['it']):
-        x = R2.get(f'{mid}:{i}')
+    for i, o in enumerate((sel or SEL)[mid]['it']):
+        x = (res or R2).get(f'{mid}:{i}')
         if not x: continue
         if o['ac'] == 'nl':
             urn = o['urn'].rsplit(':ocr', 1)[0]
             it = {'j': o['j'], 'c': o['c'].split(';')[0].strip(), 'p': 'nl', 'd': o['d'], 'pg': o['pg'], 't': termo, 'l': 'nl',
                   'u': 'https://www.delpher.nl/nl/kranten/view?coll=ddd&identifier=' + urn, 'f': 'delpher', 'fn': 'Delpher (KB)',
-                  'img': img_ou_vazio('nl/' + o['pageurl'].replace(':', '_'), 'https://resolver.kb.nl/resolve?urn=' + o['pageurl'] + ':image')}
+                  'img': '' if 'nl' in semimg else img_ou_vazio('nl/' + o['pageurl'].replace(':', '_'), 'https://resolver.kb.nl/resolve?urn=' + o['pageurl'] + ':image')}
         elif o['ac'] == 'de':
             iss = o['id'].split('-')[0]; livre = any(t in o.get('lic', '') for t in LIVRE_DE)
             fn = 'Deutsches Zeitungsportal / ' + o['prov'] + (' (CC BY-SA 4.0)' if 'by-sa' in o.get('lic', '') else '')
             it = {'j': o['j'].split(' : ')[0].split('. 1')[0].strip(), 'c': o['c'], 'p': 'de', 'd': o['d'], 'pg': o['pg'], 't': termo, 'l': 'de',
                   'u': f'https://www.deutsche-digitale-bibliothek.de/newspaper/item/{iss}?issuepage={o["pg"]}', 'f': 'ddb', 'fn': fn,
-                  'img': img_ou_vazio('de/' + iss + '-' + str(o['pg']), f'https://iiif.deutsche-digitale-bibliothek.de/image/2/{o["thumb"]}/full/700,/0/default.jpg') if livre and o.get('thumb') else ''}
+                  'img': img_ou_vazio('de/' + iss + '-' + str(o['pg']), f'https://iiif.deutsche-digitale-bibliothek.de/image/2/{o["thumb"]}/full/700,/0/default.jpg') if livre and o.get('thumb') and 'de' not in semimg else ''}
         elif o['ac'] == 'no':
             d = o['d']; d = f'{d[:4]}-{d[4:6]}-{d[6:]}'
             it = {'j': o['j'], 'c': o['c'], 'p': 'no', 'd': d, 'pg': 1, 't': termo, 'l': 'no',
@@ -145,7 +146,7 @@ def mundo(mid, termo):
             seg = o['seg']
             it = {'j': j, 'c': c, 'p': 'us', 'd': o['d'], 'pg': o['pg'], 't': termo, 'l': LNG_US.get(j, 'en'),
                   'u': f'https://www.loc.gov/resource/{o["lccn"]}/{o["d"]}/ed-1/?sp={o["pg"]}', 'f': 'loc',
-                  'img': img_ou_vazio(f'{o["lccn"]}/{o["d"]}/{o["pg"]}', f'https://tile.loc.gov/image-services/iiif/{seg}/full/pct:12.5/0/default.jpg')}
+                  'img': '' if 'us' in semimg else img_ou_vazio(f'{o["lccn"]}/{o["d"]}/{o["pg"]}', f'https://tile.loc.gov/image-services/iiif/{seg}/full/pct:12.5/0/default.jpg')}
         it['r'] = x['r']
         if x.get('h'): it['h'] = x['h']
         out.append(it)
@@ -187,7 +188,7 @@ M += [
          'At dawn on 25 July 1909 Louis Blériot took off near Calais and landed at Dover about 37 minutes later: the first aeroplane flight across the English Channel. The next day’s papers give different durations.',
          'En la madrugada del 25 de julio de 1909, Louis Blériot despegó cerca de Calais y aterrizó en Dover unos 37 minutos después: el primer vuelo en avión sobre el canal de la Mancha. Los diarios del día siguiente dan duraciones distintas.',
          'À l’aube du 25 juillet 1909, Louis Blériot décolla près de Calais et se posa à Douvres environ 37 minutes plus tard : la première traversée de la Manche en aéroplane. Les journaux du lendemain donnent des durées différentes.'],
-  'lk': [],
+  'lk': [['/explorers/louis-bleriot', ['Louis Blériot', 'Louis Blériot', 'Louis Blériot', 'Louis Blériot']]],
   'it': mundo('bleriot', 'Blériot')},
  {'id': 'lindbergh', 'tm': 'aviacao', 'ano': '1927',
   'tt': ['Lindbergh chega a Paris', 'Lindbergh reaches Paris', 'Lindbergh llega a París', 'Lindbergh arrive à Paris'],
@@ -198,11 +199,41 @@ M += [
   'lk': [['/explorers/charles-lindbergh', ['Charles Lindbergh', 'Charles Lindbergh', 'Charles Lindbergh', 'Charles Lindbergh']]],
   'it': mundo('lindbergh', 'Lindbergh')},
 ]
-HL = ['A hemeroteca histórica da WAS: as páginas de jornal em que o mundo leu, no dia seguinte, as grandes notícias da exploração e da aventura. São {n} páginas de jornais dos Estados Unidos, da França, da Holanda, da Alemanha e da Noruega, das conquistas dos polos aos pioneiros da aviação.',
-      'WAS’s historical newspaper archive: the pages where the world read, the next morning, the great news of exploration and adventure. {n} pages from newspapers in the United States, France, the Netherlands, Germany and Norway, from the conquest of the poles to the pioneers of aviation.',
-      'La hemeroteca histórica de la WAS: las páginas de periódico en las que el mundo leyó, al día siguiente, las grandes noticias de la exploración y la aventura. Son {n} páginas de periódicos de Estados Unidos, Francia, Países Bajos, Alemania y Noruega, de la conquista de los polos a los pioneros de la aviación.',
-      'La hémérothèque historique de la WAS : les pages de journaux où le monde a lu, le lendemain, les grandes nouvelles de l’exploration et de l’aventure. {n} pages de journaux des États-Unis, de France, des Pays-Bas, d’Allemagne et de Norvège, de la conquête des pôles aux pionniers de l’aviation.']
+# ===== 19/12/2026 08h35: lote 03 (Piccard 1931, Earhart 1937, Everest 1953). Ver hemeroteca/LEIA.md =====
+from resumos_lote03 import R3
+SEL3 = json.load(open(os.path.join(AQUI, 'selecao-lote-03.json'), encoding='utf-8'))
+TEMAS += [{'id': 'montanhas', 'tt': ['As grandes montanhas', 'The great mountains', 'Las grandes montañas', 'Les grandes montagnes']}]
+M += [
+ {'id': 'piccard', 'tm': 'aviacao', 'ano': '1931',
+  'tt': ['Piccard sobe à estratosfera', 'Piccard rises into the stratosphere', 'Piccard sube a la estratosfera', 'Piccard monte dans la stratosphère'],
+  'tx': ['Na madrugada de 27 de maio de 1931, Auguste Piccard e o assistente Paul Kipfer subiram de Augsburgo, na Alemanha, numa gôndola de alumínio fechada e pressurizada, pendurada num balão de hidrogênio. Chegaram a 15 781 m, os primeiros a entrar na estratosfera, e pousaram à noite numa geleira do Tirol. Durante horas a Europa os deu como perdidos.',
+         'Before dawn on 27 May 1931, Auguste Piccard and his assistant Paul Kipfer rose from Augsburg, Germany, in a sealed, pressurised aluminium gondola hanging from a hydrogen balloon. They reached 15,781 m, the first people to enter the stratosphere, and landed that night on a glacier in the Tyrol. For hours Europe feared them lost.',
+         'En la madrugada del 27 de mayo de 1931, Auguste Piccard y su asistente Paul Kipfer subieron desde Augsburgo, en Alemania, en una góndola de aluminio cerrada y presurizada, colgada de un globo de hidrógeno. Llegaron a 15 781 m, los primeros en entrar en la estratosfera, y aterrizaron de noche en un glaciar del Tirol. Durante horas Europa los dio por perdidos.',
+         'Avant l’aube du 27 mai 1931, Auguste Piccard et son assistant Paul Kipfer s’élevèrent d’Augsbourg, en Allemagne, dans une nacelle d’aluminium close et pressurisée, suspendue à un ballon d’hydrogène. Ils atteignirent 15 781 m, premiers hommes à entrer dans la stratosphère, et se posèrent la nuit sur un glacier du Tyrol. Pendant des heures, l’Europe les crut perdus.'],
+  'lk': [['/explorers/auguste-piccard', ['Auguste Piccard', 'Auguste Piccard', 'Auguste Piccard', 'Auguste Piccard']]],
+  'it': mundo('piccard', 'Piccard', SEL3, R3)},
+ {'id': 'earhart', 'tm': 'aviacao', 'ano': '1937',
+  'tt': ['Amelia Earhart desaparece no Pacífico', 'Amelia Earhart vanishes over the Pacific', 'Amelia Earhart desaparece en el Pacífico', 'Amelia Earhart disparaît dans le Pacifique'],
+  'tx': ['Em 2 de julho de 1937, Amelia Earhart e o navegador Fred Noonan decolaram de Lae, na Nova Guiné, rumo à minúscula ilha Howland, no meio do Pacífico, na etapa mais longa da volta ao mundo. As últimas mensagens de rádio diziam que o combustível estava acabando; o Lockheed Electra nunca chegou e nunca foi achado. Nos dias seguintes, os jornais misturaram esperança e boatos.',
+         'On 2 July 1937 Amelia Earhart and her navigator Fred Noonan took off from Lae, New Guinea, for tiny Howland Island in the middle of the Pacific, on the longest leg of their round-the-world flight. Their last radio messages said fuel was running low; the Lockheed Electra never arrived and was never found. In the following days the papers mixed hope and rumour.',
+         'El 2 de julio de 1937, Amelia Earhart y el navegante Fred Noonan despegaron de Lae, en Nueva Guinea, rumbo a la diminuta isla Howland, en medio del Pacífico, en la etapa más larga de la vuelta al mundo. Los últimos mensajes de radio decían que el combustible se acababa; el Lockheed Electra nunca llegó ni fue hallado. En los días siguientes, los diarios mezclaron esperanza y rumores.',
+         'Le 2 juillet 1937, Amelia Earhart et son navigateur Fred Noonan décollèrent de Lae, en Nouvelle-Guinée, vers la minuscule île Howland, au milieu du Pacifique, pour la plus longue étape de leur tour du monde. Leurs derniers messages radio disaient que le carburant s’épuisait ; le Lockheed Electra n’arriva jamais et ne fut jamais retrouvé. Les jours suivants, les journaux mêlèrent espoir et rumeurs.'],
+  'lk': [['/explorers/amelia-earhart', ['Amelia Earhart', 'Amelia Earhart', 'Amelia Earhart', 'Amelia Earhart']]],
+  'it': mundo('earhart', 'Earhart', SEL3, R3, ('us',))},
+ {'id': 'everest', 'tm': 'montanhas', 'ano': '1953',
+  'tt': ['Hillary e Tenzing no topo do Everest', 'Hillary and Tenzing on top of Everest', 'Hillary y Tenzing en la cima del Everest', 'Hillary et Tenzing au sommet de l’Everest'],
+  'tx': ['Em 29 de maio de 1953, o neozelandês Edmund Hillary e o sherpa Tenzing Norgay, da expedição britânica de John Hunt, chegaram ao topo do Everest. A notícia, levada por corredor e por rádio em código, saiu no Times na manhã de 2 de junho, dia da coroação de Elizabeth II. Estas páginas aparecem só com ficha, resumo e link: as fotos de agência dos jornais de 1953 podem ter direitos.',
+         'On 29 May 1953 the New Zealander Edmund Hillary and the Sherpa Tenzing Norgay, of John Hunt’s British expedition, reached the summit of Everest. The news, carried by runner and coded radio message, appeared in The Times on the morning of 2 June, the day of Elizabeth II’s coronation. These pages appear with record, summary and link only: the agency photos in 1953 papers may still be in copyright.',
+         'El 29 de mayo de 1953, el neozelandés Edmund Hillary y el sherpa Tenzing Norgay, de la expedición británica de John Hunt, llegaron a la cima del Everest. La noticia, llevada por un corredor y por radio en clave, salió en el Times la mañana del 2 de junio, día de la coronación de Isabel II. Estas páginas aparecen solo con ficha, resumen y enlace: las fotos de agencia de los diarios de 1953 pueden tener derechos.',
+         'Le 29 mai 1953, le Néo-Zélandais Edmund Hillary et le sherpa Tenzing Norgay, de l’expédition britannique de John Hunt, atteignirent le sommet de l’Everest. La nouvelle, portée par un coureur puis par un message radio codé, parut dans le Times le matin du 2 juin, jour du couronnement d’Élisabeth II. Ces pages ne figurent qu’avec fiche, résumé et lien : les photos d’agence des journaux de 1953 peuvent être protégées.'],
+  'lk': [['/explorers/edmund-hillary', ['Edmund Hillary', 'Edmund Hillary', 'Edmund Hillary', 'Edmund Hillary']], ['/explorers/tenzing-norgay', ['Tenzing Norgay', 'Tenzing Norgay', 'Tenzing Norgay', 'Tenzing Norgay']]],
+  'it': mundo('everest', 'Everest', SEL3, R3, ('nl', 'de', 'us'))},
+]
+HL = ['A hemeroteca histórica da WAS: as páginas de jornal em que o mundo leu, no dia seguinte, as grandes notícias da exploração e da aventura. São {n} páginas de jornais dos Estados Unidos, da França, da Holanda, da Alemanha e da Noruega, das conquistas dos polos e dos pioneiros da aviação ao Everest.',
+      'WAS’s historical newspaper archive: the pages where the world read, the next morning, the great news of exploration and adventure. {n} pages from newspapers in the United States, France, the Netherlands, Germany and Norway, from the conquest of the poles and the pioneers of aviation to Everest.',
+      'La hemeroteca histórica de la WAS: las páginas de periódico en las que el mundo leyó, al día siguiente, las grandes noticias de la exploración y la aventura. Son {n} páginas de periódicos de Estados Unidos, Francia, Países Bajos, Alemania y Noruega, de la conquista de los polos y los pioneros de la aviación al Everest.',
+      'La hémérothèque historique de la WAS : les pages de journaux où le monde a lu, le lendemain, les grandes nouvelles de l’exploration et de l’aventure. {n} pages de journaux des États-Unis, de France, des Pays-Bas, d’Allemagne et de Norvège, de la conquête des pôles et des pionniers de l’aviation à l’Everest.']
 json.dump(dict(json.load(open(os.path.join(AQUI, 'imagens-loc.json'), encoding='utf-8')), **IMG2), open(os.path.join(AQUI, 'imagens-loc.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-json.dump({'v': '1.2.0', 'gerado': '2026-12-18', 'hl': HL, 'temas': TEMAS, 'momentos': M}, open(SAIDA, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+json.dump({'v': '1.3.0', 'gerado': '2026-12-19', 'hl': HL, 'temas': TEMAS, 'momentos': M}, open(SAIDA, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 n = sum(len(m['it']) for m in M)
 print('itens', n, 'com imagem', sum(1 for m in M for i in m['it'] if i['img']), '->', os.path.normpath(SAIDA))
