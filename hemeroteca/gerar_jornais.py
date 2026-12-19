@@ -219,7 +219,7 @@ M += [
          'El 2 de julio de 1937, Amelia Earhart y el navegante Fred Noonan despegaron de Lae, en Nueva Guinea, rumbo a la diminuta isla Howland, en medio del Pacífico, en la etapa más larga de la vuelta al mundo. Los últimos mensajes de radio decían que el combustible se acababa; el Lockheed Electra nunca llegó ni fue hallado. En los días siguientes, los diarios mezclaron esperanza y rumores.',
          'Le 2 juillet 1937, Amelia Earhart et son navigateur Fred Noonan décollèrent de Lae, en Nouvelle-Guinée, vers la minuscule île Howland, au milieu du Pacifique, pour la plus longue étape de leur tour du monde. Leurs derniers messages radio disaient que le carburant s’épuisait ; le Lockheed Electra n’arriva jamais et ne fut jamais retrouvé. Les jours suivants, les journaux mêlèrent espoir et rumeurs.'],
   'lk': [['/explorers/amelia-earhart', ['Amelia Earhart', 'Amelia Earhart', 'Amelia Earhart', 'Amelia Earhart']]],
-  'it': mundo('earhart', 'Earhart', SEL3, R3, ('us',))},
+  'it': mundo('earhart', 'Earhart', SEL3, R3, ('us', 'de'))},  # de: a miniatura da DDB é a capa (propaganda de 1937), não a p. 7
  {'id': 'everest', 'tm': 'montanhas', 'ano': '1953',
   'tt': ['Hillary e Tenzing no topo do Everest', 'Hillary and Tenzing on top of Everest', 'Hillary y Tenzing en la cima del Everest', 'Hillary et Tenzing au sommet de l’Everest'],
   'tx': ['Em 29 de maio de 1953, o neozelandês Edmund Hillary e o sherpa Tenzing Norgay, da expedição britânica de John Hunt, chegaram ao topo do Everest. A notícia, levada por corredor e por rádio em código, saiu no Times na manhã de 2 de junho, dia da coroação de Elizabeth II. Estas páginas aparecem só com ficha, resumo e link: as fotos de agência dos jornais de 1953 podem ter direitos.',

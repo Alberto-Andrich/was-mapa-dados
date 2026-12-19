@@ -74,3 +74,14 @@ Pedido do Alberto às 15h40: jornais do mundo todo, com resumo nas 4 línguas e 
 - Testado no Chrome local com a 1.1.0 (PT claro, FR escuro 390 px): sem erros, cartões novos com cidade, língua, manchete, resumo e "Ver a página em {acervo}".
 ### Desfazer
 Voltar `v1/acervo/jornais.json` para a versão do commit anterior (1.1.0) com `git checkout <commit> -- v1/acervo/jornais.json` e push; ou restaurar `hemeroteca/gerar_jornais.py` (cópia em `backup-webflow/jornais-1.2.0-2026-12-18/gerar_jornais-antes.py`) e rodar.
+
+## 1.3.0 (dados): lote 03 (19/12/2026, 08h55, Brasília)
+Fila do dossiê, item 6 (Hemeroteca, próximos lotes). A página continua no script `wasacervojornais` 1.1.0 (dados compatíveis; só o `jornais.json` mudou, v1.3.0).
+- **Blériot** agora liga ao perfil novo /explorers/louis-bleriot (o momento não tinha link).
+- **4 imagens da LOC que faltavam** (The Sun 09/03/1912 e 01/06/1916, The Sun 04/09/1916, L’Italia 08/03/1912): segmentos lidos pelo JSON da página na loc.gov (`busca/locpg-*`), postos no `imagens-loc.json`.
+- **Momentos novos**: Piccard sobe à estratosfera (1931, tema Aviação), Amelia Earhart desaparece no Pacífico (1937, Aviação) e Hillary e Tenzing no topo do Everest (1953, tema novo "As grandes montanhas"), com links aos perfis. Seleção `selecionar_lote03.py` → `selecao-lote-03.json`; resumos nas 4 línguas em `resumos_lote03.py` (R3), com os erros dos jornais apontados (altitude de Piccard, hora do pouso, "Putman", Noonan "piloto", data de início da volta ao mundo, idade de Hillary, bandeiras no topo, distâncias diferentes de Nauru).
+- **Direitos**: Delpher com imagem em 1931 e 1937 (mais de 70 anos); **Everest 1953 sem nenhuma imagem** (fotos de agência); LOC de 1937 sem imagem (depois de 1928); NB sem imagem (como antes; os 2 jornais noruegueses de 1953 deram 401 no texto e saíram, ver `DESCARTE3`); DDB só ficha (CNE/InC), e a Badische Presse (CC BY-SA 4.0) também ficou sem imagem porque a miniatura da DDB é a capa da edição, com propaganda do regime, e não a p. 7 da matéria. Jornais com "NSDAP"/"Gauorgan" no título foram evitados na seleção.
+- **Total**: 127 páginas (eram 102), 67 com imagem, 13 momentos, 5 temas.
+- Testado no Chrome local (PT escuro 1200 px, FR claro 390 px): sem erros, títulos e links novos certos.
+### Desfazer
+Voltar `v1/acervo/jornais.json` para `backup-webflow/jornais-lote03-2026-12-19/jornais-antes.json` e push (ou restaurar `gerar_jornais-antes.py` da mesma pasta e rodar).
