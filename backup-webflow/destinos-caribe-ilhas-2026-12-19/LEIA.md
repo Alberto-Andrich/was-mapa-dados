@@ -13,3 +13,4 @@ Fila do dossiê 1046, seção 4, item 7 (Filas grandes de destinos), Caribe: Sab
 - Legenda do "Quando ir": 3º quadrado "Pico dos furacões" (`D['legend']`).
 - Gerador `gerador/e01.py` (envio `e01_upd.json`, `e01_new0..2.json`); PT criado à mão + corpo PT e EN/ES/FR por um só assistente.
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima (isDraft sozinho não tira do ar). Nunca apagar.
+- Gravação: PT à mão + corpo PT e EN/ES/FR por um só assistente, sem erro. Espelho publicado 19/12 ~11h23. Conferido no Chrome (PT): título, capa 1600 × 1058, 11 títulos de seção, link para Colombo; contraste em 126 textos: escuro só quadradinhos da legenda e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
