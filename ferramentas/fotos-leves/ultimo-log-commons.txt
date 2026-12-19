@@ -1,6 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 303; faltam: 2
-ok Georgias_del_Sur__Grytviken-1216a738 (1920, 1325)
-ok Grytviken_hg-dc4ddae1 (1920, 1271)
-novas: 2 prontas: 443 erros: 0
+lista: 305; faltam: 2
+ok Spring_blossom_Toubkal_National_Park-f9fc08d8 (1920, 1280)
+ok Toubkal_National_Park_01-9ed0fc74 (1920, 1440)
+novas: 2 prontas: 445 erros: 0
