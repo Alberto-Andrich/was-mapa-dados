@@ -1,4 +1,4 @@
-# Fotos de seção nos perfis separados de Lewis, Clark, Harper e Stuck (18/12/2026, 21h59–22h12)
+# Fotos de seção nos perfis separados de Lewis, Clark, Harper e Stuck (18/12/2026, 21h59–22h10)
 
 1. **Campo `fotos-das-secoes`** gravado nas 4 línguas (16 variantes; só esse campo) com as fotos que estavam nos itens antigos (rascunho) lewis-and-clark e harper-and-stuck:
    - meriwether-lewis (6b257925e9dcf51eb005da4b): Missouri Breaks, `fs-1-1` (seção "A dupla", depois do 1º parágrafo);
