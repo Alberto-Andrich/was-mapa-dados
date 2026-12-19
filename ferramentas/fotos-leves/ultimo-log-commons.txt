@@ -1,10 +1,5 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 313; faltam: 6
-ok A_boat_on_Bazaruto_Island_Mozambique-20c76876 (1920, 1440)
-ok Cataratas_Victoria__Zambia-Zimbabue__2018-07-27__DD_29-50b6b8a6 (1920, 1280)
-ok Mountain_gorilla_from_Susa_Group_in_Karisimbi_thicket_of_Vol-3e63dffd (1920, 1280)
-ok Parc_National_Des_Volcans_-_Flickr_-_Dave_Proffer__2_-98212ec9 (1920, 1285)
-ok Santa_Carolina_Island_Mozambique2-c7d348e4 (1920, 1081)
-ok Victoria_Falls_-_VicFalls3464-eb20e080 (1920, 1280)
-novas: 6 prontas: 453 erros: 0
+lista: 314; faltam: 1
+ok Tsingy_de_Bemaraha_Strict_Nature_Reserve-47450095 (1920, 1440)
+novas: 1 prontas: 454 erros: 0
