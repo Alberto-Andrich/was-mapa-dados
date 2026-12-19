@@ -1,6 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 275; faltam: 2
-ok Golondrinas_Entrance_Cavers-c646d680 (1920, 1280)
-ok Golondrinas_top2-66f06556 (1600, 1089)
-novas: 2 prontas: 415 erros: 0
+lista: 277; faltam: 2
+ok Baja_Expeditions_tour__6998636169_-67d3075 (1920, 1079)
+ok Big_Spy_Hop__Laguna_San_Ignacio-f27bcb4c (1920, 2255)
+novas: 2 prontas: 417 erros: 0
