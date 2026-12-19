@@ -1,20 +1,5 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 270; faltam: 16
-ok Charles_Darwin_by_G__Richmond-927214f9 (1920, 2539)
-ok Endeavour_track_chart-9833f7c0 (1642, 618)
-ok Examining_a_haul_on_board_the_Challenger-5d143262 (1709, 2510)
-ok Flora_Antarctica_Plate_CXXIV-79a5f35b (1300, 1677)
-ok Fran_ois_Etienne_Musin__1820-1888__-_HMS__Erebus__in_the_Ice-d9e213f2 (1200, 780)
-ok H_M_S__Rattlesnake_and_Bramble__1852_SLNSW_FL9024255-74cb70ba (1920, 1368)
-ok HMS_Endeavour_off_the_coast_of_New_Holland__by_Samuel_Atkins-8e1f6d97 (1424, 1025)
-ok HMS_Erebus_and_Terror_in_the_Antarctic_by_John_Wilson_Carmic-9eced0d5 (1920, 1276)
-ok HMS_challenger_William_Frederick_Mitchell-e7b7e157 (1920, 1321)
-ok Hodges__Resolution_and_Adventure_in_Matavai_Bay-1962f199 (1920, 1359)
-ok PSM_V57_D097_Hms_beagle_in_the_straits_of_magellan-5eef7f5f (1920, 1239)
-ok Robert_Fitzroy-d215e890 (1920, 2419)
-ok The_Discovery_on_the_rocks-b0a6b11b (1920, 1228)
-ok The_Mutineers_turning_Lieut_Bligh_and_part_of_the_Officers_a-4c531611 (1207, 839)
-ok TheBeagleLaidAshore-29cbd7e1 (1920, 1252)
-ok Track_of_H_M_S__Challenger_Dec_r_1872_to_May_1876_-_UvA-BC_O-c832a15a (1920, 768)
-novas: 16 prontas: 410 erros: 0
+lista: 271; faltam: 1
+ok Pico_de_Orizaba_glacier_ascent-64d9ae17 (1920, 1440)
+novas: 1 prontas: 411 erros: 0
