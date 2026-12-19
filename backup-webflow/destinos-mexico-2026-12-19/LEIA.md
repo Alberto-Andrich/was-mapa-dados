@@ -36,3 +36,4 @@ Fila do dossiê 0830, seção 4, item 7 (Filas grandes de destinos; México prim
 - `v1/alerta/destinos-paises.json`: `"sotano-de-las-golondrinas":["mx"]`.
 - Gerador `gerador/e05.py` (envio `e05_upd.json`, `e05_new0..2.json`).
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
+- Espelho publicado 19/12 ~09h40. Conferido no Chrome (PT): título, foto 1600 px, 10 seções, mini mapa; contraste em 125 textos: só os quadradinhos da legenda dos meses (como sempre). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
