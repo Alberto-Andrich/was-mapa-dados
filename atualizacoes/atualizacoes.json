@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T18:21:23Z",
+ "at": "2026-12-19T19:13:11Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2026-12-19": 40,
+  "2026-12-19": 46,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,54 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T16:08-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Parque Nacional de Ichkeul, na Tunísia",
+   "link": "https://was-mirror.webflow.io/destinations/ichkeul-national-park",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T16:08-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Parque Nacional das Aves do Djoudj",
+   "link": "https://was-mirror.webflow.io/destinations/djoudj-national-bird-sanctuary",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T16:08-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Pico do Fogo, em Cabo Verde, o vulcão ativo",
+   "link": "https://was-mirror.webflow.io/destinations/pico-do-fogo",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T16:08-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Vallée de Mai, nas Seicheles, a floresta",
+   "link": "https://was-mirror.webflow.io/destinations/vallee-de-mai-nature-reserve",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T16:08-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Le Morne Brabant, em Maurício, a montanha",
+   "link": "https://was-mirror.webflow.io/destinations/le-morne-brabant",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T16:08-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Santuário de Mlilwane, em Essuatíni, safári",
+   "link": "https://was-mirror.webflow.io/destinations/mlilwane-wildlife-sanctuary",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T15:17-03:00",
    "hora": true,
@@ -290,54 +338,6 @@
    "secao": "Mundo WAS",
    "titulo": "Nova grande reportagem \"Navios da ciência\"",
    "link": "https://was-mirror.webflow.io/mundo-was/navios-da-ciencia",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T06:24-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Svalbard",
-   "link": "https://was-mirror.webflow.io/destinations/svalbard",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T01:28-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Novo perfil de Samuel de Champlain, o fundador de Quebec",
-   "link": "https://was-mirror.webflow.io/explorers/samuel-de-champlain",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T01:12-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Novo perfil de Louis Blériot, o primeiro a cruzar",
-   "link": "https://was-mirror.webflow.io/explorers/louis-bleriot",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T00:58-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Novo perfil de Sally Ride, a primeira americana",
-   "link": "https://was-mirror.webflow.io/explorers/sally-ride",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T00:32-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Novo perfil Edward Whymper",
-   "link": "https://was-mirror.webflow.io/explorers",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T00:12-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Migração dos perfis conjuntos antigos",
-   "link": "https://was-mirror.webflow.io/explorers",
    "publicado": true
   }
  ]
