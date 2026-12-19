@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T12:34:13Z",
+ "at": "2026-12-19T12:40:34Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 12,
+ "hoje": 13,
  "dias": {
-  "2026-12-19": 12,
+  "2026-12-19": 13,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T09:39-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Sótano de las Golondrinas, o abismo de 376",
+   "link": "https://was-mirror.webflow.io/destinations/sotano-de-las-golondrinas",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T09:33-03:00",
    "hora": true,
@@ -329,14 +337,6 @@
    "hora": true,
    "secao": "Grandes exploradores",
    "titulo": "Dupla George Mallory e Andrew Irvine",
-   "link": "https://was-mirror.webflow.io/explorers",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T10:07-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Dupla Bertrand Piccard e Brian Jones",
    "link": "https://was-mirror.webflow.io/explorers",
    "publicado": true
   }
