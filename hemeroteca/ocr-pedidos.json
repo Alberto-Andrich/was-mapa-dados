@@ -210,5 +210,17 @@
  "sn95063172-1928-06-23-1": {
   "u": "https://tile.loc.gov/storage-services/service/ndnp/ak/batch_ak_flatheadsole_ver01/data/sn95063172/00414185733/1928062301/0158.xml",
   "t": "alto"
+ },
+ "sn86063811-1937-07-03-1": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/ncu/batch_ncu_endive_ver02/data/sn86063811/00279558376/1937070301/0019.xml",
+  "t": "alto"
+ },
+ "sn83045313-1937-07-03-1": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/me/batch_me_franco_ver01/data/sn83045313/00542860674/1937070301/0676.xml",
+  "t": "alto"
+ },
+ "sn82016181-1937-07-03-3": {
+  "u": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_bullock_ver01/data/sn82016181/00516999597/1937070301/0091.xml",
+  "t": "alto"
  }
 }

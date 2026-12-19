@@ -1,0 +1,272 @@
+{
+ "piccard": {
+  "rx": "Piccard",
+  "it": [
+   {
+    "j": "Het Vaderland : staat- en letterkundig nieuwsblad",
+    "d": "1931-05-29",
+    "tit": "PROF. PICCARD EN ZIJN METGEZEL GERIDDERD.",
+    "urn": "ddd:010013530:mpeg21:a0072:ocr",
+    "c": "'s-Gravenhage",
+    "pageurl": "ddd:010013530:mpeg21:p003",
+    "pg": 3,
+    "ac": "nl"
+   },
+   {
+    "j": "Voorwaarts : sociaal-democratisch dagblad",
+    "d": "1931-05-29",
+    "tit": "Prof. Piccard's levensloop.",
+    "urn": "ddd:010213097:mpeg21:a0006:ocr",
+    "c": "Rotterdam",
+    "pageurl": "ddd:010213097:mpeg21:p001",
+    "pg": 1,
+    "ac": "nl"
+   },
+   {
+    "j": "Haagsche courant",
+    "d": "1931-05-28",
+    "tit": "De ballontocht van professor Piccard.",
+    "urn": "MMKB04:000147475:mpeg21:a0004:ocr",
+    "c": "'s-Gravenhage",
+    "pageurl": "MMKB04:000147475:mpeg21:p001",
+    "pg": 1,
+    "ac": "nl"
+   },
+   {
+    "j": "Halden Arbeiderblad",
+    "d": "19310529",
+    "id": "80eeffada2d14b3c510831cf086a9e9e",
+    "urn": "URN:NBN:no-nb_digavis_haldenarbeiderblad_null_null_19310529_3_121_1",
+    "c": "Halden",
+    "ac": "no"
+   },
+   {
+    "j": "Smaalenenes Social-Demokrat",
+    "d": "19310528",
+    "id": "c8bb9f4120c7125e790a4849b5ebab19",
+    "urn": "URN:NBN:no-nb_digavis_smaalenenessocialdemokrat_null_null_19310528_26_121_1",
+    "c": "Fredrikstad",
+    "ac": "no"
+   },
+   {
+    "j": "Annener Zeitung : verbunden mit der Annener Volkszeitung : Anzeigenblatt für Witten-Annen und die Stadtteile Rüdinghausen, Stockum und Düren",
+    "id": "6C5XU53DRLM6U6GUK6RM66VGYHINBX6F-ALTO9841151_DDB_FULLTEXT",
+    "prov": "Westfälische Wilhelms-Universität Münster Universitäts- und Landesbibliothek",
+    "d": "1931-05-28",
+    "c": "Annen (Witten)",
+    "pg": 7,
+    "thumb": "1258ad49-fc62-4fe1-8207-662dd71f820b",
+    "ac": "de"
+   },
+   {
+    "j": "Westfälische Zeitung : Bielefelder Tageblatt",
+    "id": "WLJNDCNVKVSW3HDJWLPCU6XNDEYYQH2N-ALTO2043920_DDB_FULLTEXT",
+    "prov": "Westfälische Wilhelms-Universität Münster Universitäts- und Landesbibliothek",
+    "d": "1931-05-28",
+    "c": "Bielefeld",
+    "pg": 9,
+    "thumb": "d33aa8d9-e61b-4a99-a00f-28c5fbe6f251",
+    "ac": "de"
+   },
+   {
+    "j": "Bochumer Anzeiger und General-Anzeiger. 1929-1934",
+    "id": "ESCVPAV3KUAXMPQRW33OKK26RF56I23H-ALTO5927719_DDB_FULLTEXT",
+    "prov": "Westfälische Wilhelms-Universität Münster Universitäts- und Landesbibliothek",
+    "d": "1931-05-29",
+    "c": "Bochum",
+    "pg": 1,
+    "thumb": "0ba34e8c-f162-417c-81d1-4dfd0279ab1c",
+    "ac": "de"
+   }
+  ]
+ },
+ "earhart": {
+  "rx": "Earhart",
+  "it": [
+   {
+    "j": "Het Vaderland : staat- en letterkundig nieuwsblad",
+    "d": "1937-07-04",
+    "tit": "ONZEKERHEID OMTRENT AMEUA EARHART POGINGEN OM DE VERMISTE VLIEGSTER OP TE SPOREN",
+    "urn": "ddd:010017287:mpeg21:a0040:ocr",
+    "c": "'s-Gravenhage",
+    "pageurl": "ddd:010017287:mpeg21:p001",
+    "pg": 1,
+    "ac": "nl"
+   },
+   {
+    "j": "Algemeen Handelsblad",
+    "d": "1937-07-04",
+    "tit": "Miss Earhart gered ? Zij zou door een Britsch vaartuig zijn opgenomen.",
+    "urn": "ddd:010665058:mpeg21:a0067:ocr",
+    "c": "Amsterdam",
+    "pageurl": "ddd:010665058:mpeg21:p001",
+    "pg": 1,
+    "ac": "nl"
+   },
+   {
+    "j": "De Tĳd : godsdienstig-staatkundig dagblad",
+    "d": "1937-07-04",
+    "tit": "Is Miss Earhart gered? Zij zou door een Engelsch vaartuig zijn opgevischt",
+    "urn": "ddd:010539415:mpeg21:a0023:ocr",
+    "c": "'s-Hertogenbosch",
+    "pageurl": "ddd:010539415:mpeg21:p001",
+    "pg": 1,
+    "ac": "nl"
+   },
+   {
+    "j": "Moss Dagblad (Moss",
+    "d": "19370703",
+    "id": "3763d6fb6ddb8bfae459b22260d0bb41",
+    "urn": "URN:NBN:no-nb_digavis_mossdagblad_null_null_19370703_1_89_1",
+    "c": "Moss",
+    "ac": "no"
+   },
+   {
+    "j": "Halden Arbeiderblad",
+    "d": "19370703",
+    "id": "85f49018a7d1eab382e60133b7d214a6",
+    "urn": "URN:NBN:no-nb_digavis_haldenarbeiderblad_null_null_19370703_9_151_1",
+    "c": "Halden",
+    "ac": "no"
+   },
+   {
+    "tt": "Image 1 of The times-news (Hendersonville, N.C.), July 3, 1937",
+    "j": "Image 1 of The times-news (Hendersonville, N.C.), July 3, 1937",
+    "d": "1937-07-03",
+    "lccn": "sn86063811",
+    "pg": 1,
+    "seg": "service:ndnp:ncu:batch_ncu_endive_ver02:data:sn86063811:00279558376:1937070301:0019",
+    "ac": "us"
+   },
+   {
+    "tt": "Image 1 of Le messager (Lewiston, Me.), July 3, 1937",
+    "j": "Image 1 of Le messager (Lewiston, Me.), July 3, 1937",
+    "d": "1937-07-03",
+    "lccn": "sn83045313",
+    "pg": 1,
+    "seg": "service:ndnp:me:batch_me_franco_ver01:data:sn83045313:00542860674:1937070301:0676",
+    "ac": "us"
+   },
+   {
+    "tt": "Image 3 of The Washington daily news (Washington, D.C.), July 3, 1937",
+    "j": "Image 3 of The Washington daily news (Washington, D.C.), July 3, 1937",
+    "d": "1937-07-03",
+    "lccn": "sn82016181",
+    "pg": 3,
+    "seg": "service:ndnp:dlc:batch_dlc_bullock_ver01:data:sn82016181:00516999597:1937070301:0091",
+    "ac": "us"
+   },
+   {
+    "j": "Pariser Tageszeitung : quotidien Anti-Hitlerien",
+    "id": "DVN2AKH5JP7CY2AOWZAQ3OTOUYR7FVFC-OCR_1026582113_1_DDB_FULLTEXT",
+    "prov": "Deutsches Exilarchiv",
+    "d": "1937-07-04",
+    "c": "Paris",
+    "pg": 1,
+    "thumb": "92ce1ba6-ba8a-4ff6-96c3-1968e2c5e504",
+    "ac": "de"
+   },
+   {
+    "j": "Badische Presse : Generalanzeiger der Residenz Karlsruhe und des Großherzogtums Baden",
+    "id": "IZF5I7P4NXSATPFL6QWBWLO4CYCUIYYB-ALTO2180722_DDB_FULLTEXT",
+    "prov": "Badische Landesbibliothek",
+    "d": "1937-07-04",
+    "c": "Karlsruhe",
+    "pg": 7,
+    "thumb": "49e6263f-f48f-45f1-b2b9-e117552c4314",
+    "ac": "de"
+   },
+   {
+    "j": "Der neue Tag. 1934-1944",
+    "id": "SR7SQESE3LBY34NCM3GTXLJLBFSWLQUJ-ALTO682555_DDB_FULLTEXT",
+    "prov": "Universitäts- und Landesbibliothek der Rheinischen Friedrich-Wilhelms-Universität Bonn",
+    "d": "1937-07-04",
+    "c": "Köln",
+    "pg": 2,
+    "thumb": "ae189ef9-335e-4259-9313-bbb4dea6ebfa",
+    "ac": "de"
+   }
+  ]
+ },
+ "everest": {
+  "rx": "Everest|Hillary",
+  "it": [
+   {
+    "j": "Algemeen Dagblad",
+    "d": "1953-06-02",
+    "tit": "Mount Everest bedwongen!",
+    "urn": "MMKB19:000359025:mpeg21:a00002:ocr",
+    "c": "Rotterdam",
+    "pageurl": "MMKB19:000359025:mpeg21:p00001",
+    "pg": 1,
+    "ac": "nl"
+   },
+   {
+    "j": "Algemeen Handelsblad",
+    "d": "1953-06-03",
+    "tit": "Everest: HUNT EN GREGORY ZOUDEN OOK NAAR DE TOP GAAN",
+    "urn": "KBNRC01:000042106:mpeg21:a0031:ocr",
+    "c": "Amsterdam",
+    "pageurl": "KBNRC01:000042106:mpeg21:p003",
+    "pg": 3,
+    "ac": "nl"
+   },
+   {
+    "j": "Trouw",
+    "d": "1953-06-03",
+    "tit": "De Nieuiv.Zeelander E.P. Hillary lid van de Mount Everest-expeditie, die er met de Nepalse gids Tensing als eerste in is geslaagd de top van de Mount Everest te bereiken.",
+    "urn": "ABCDDD:010821444:mpeg21:a0014:ocr",
+    "c": "Meppel",
+    "pageurl": "ABCDDD:010821444:mpeg21:p002",
+    "pg": 2,
+    "ac": "nl"
+   },
+   {
+    "j": "Aftenposten",
+    "d": "19530602",
+    "id": "a252a0f8547b02cfef98486e380441f9",
+    "urn": "URN:NBN:no-nb_digavis_aftenposten_null_null_19530602_94_246_2",
+    "c": "Oslo",
+    "ac": "no"
+   },
+   {
+    "j": "Fædrelandsvennen",
+    "d": "19530602",
+    "id": "2f5f64aab3d6d8f463ca68a390ad02f4",
+    "urn": "URN:NBN:no-nb_digavis_faedrelandsvennen_null_null_19530602_79_123_1",
+    "c": "Kristiansand",
+    "ac": "no"
+   },
+   {
+    "j": "Honnefer Volkszeitung. 1889-1978",
+    "id": "BGDRBHXK35T4NEA2QDCFT2KGFQEUMYRV-ALTO4315856_DDB_FULLTEXT",
+    "prov": "Universitäts- und Landesbibliothek der Rheinischen Friedrich-Wilhelms-Universität Bonn",
+    "d": "1953-06-03",
+    "c": "Bad Honnef",
+    "pg": 3,
+    "thumb": "77e3402a-0ebe-4267-809d-3f376ffdd12e",
+    "ac": "de"
+   },
+   {
+    "j": "Badische allgemeine Zeitung : AZ",
+    "id": "2YJKNPHFY63SBS5AAT7Q6LMARH4GW4IW-ALTO7807183_DDB_FULLTEXT",
+    "prov": "Badische Landesbibliothek",
+    "d": "1953-06-03",
+    "c": "Karlsruhe",
+    "pg": 3,
+    "thumb": "93b91da0-979a-4cd7-986c-a69432de353a",
+    "ac": "de"
+   },
+   {
+    "j": "Neckar-Bote : Heimatzeitung für Seckenheim und Umgebung",
+    "id": "PCTXFZBAGMZOHDLVY3GC7KHIQVZGRBKR-ALTO490635_DDB_FULLTEXT",
+    "prov": "MARCHIVUM Mannheim",
+    "d": "1953-06-03",
+    "c": "Seckenheim",
+    "pg": 2,
+    "thumb": "8a4d52e2-8286-4dcd-a938-4c7d25dbb8a9",
+    "ac": "de"
+   }
+  ]
+ }
+}
