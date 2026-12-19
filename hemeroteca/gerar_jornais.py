@@ -199,7 +199,7 @@ M += [
   'lk': [['/explorers/charles-lindbergh', ['Charles Lindbergh', 'Charles Lindbergh', 'Charles Lindbergh', 'Charles Lindbergh']]],
   'it': mundo('lindbergh', 'Lindbergh')},
 ]
-# ===== 19/12/2026 08h35: lote 03 (Piccard 1931, Earhart 1937, Everest 1953). Ver hemeroteca/LEIA.md =====
+# ===== 19/12/2026 08h18: lote 03 (Piccard 1931, Earhart 1937, Everest 1953). Ver hemeroteca/LEIA.md =====
 from resumos_lote03 import R3
 SEL3 = json.load(open(os.path.join(AQUI, 'selecao-lote-03.json'), encoding='utf-8'))
 TEMAS += [{'id': 'montanhas', 'tt': ['As grandes montanhas', 'The great mountains', 'Las grandes montañas', 'Les grandes montagnes']}]

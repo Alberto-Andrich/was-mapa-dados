@@ -75,7 +75,7 @@ Pedido do Alberto às 15h40: jornais do mundo todo, com resumo nas 4 línguas e 
 ### Desfazer
 Voltar `v1/acervo/jornais.json` para a versão do commit anterior (1.1.0) com `git checkout <commit> -- v1/acervo/jornais.json` e push; ou restaurar `hemeroteca/gerar_jornais.py` (cópia em `backup-webflow/jornais-1.2.0-2026-12-18/gerar_jornais-antes.py`) e rodar.
 
-## 1.3.0 (dados): lote 03 (19/12/2026, 08h55, Brasília)
+## 1.3.0 (dados): lote 03 (19/12/2026, 08h22, Brasília)
 Fila do dossiê, item 6 (Hemeroteca, próximos lotes). A página continua no script `wasacervojornais` 1.1.0 (dados compatíveis; só o `jornais.json` mudou, v1.3.0).
 - **Blériot** agora liga ao perfil novo /explorers/louis-bleriot (o momento não tinha link).
 - **4 imagens da LOC que faltavam** (The Sun 09/03/1912 e 01/06/1916, The Sun 04/09/1916, L’Italia 08/03/1912): segmentos lidos pelo JSON da página na loc.gov (`busca/locpg-*`), postos no `imagens-loc.json`.
