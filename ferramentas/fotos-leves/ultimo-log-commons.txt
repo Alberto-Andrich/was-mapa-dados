@@ -1,6 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 297; faltam: 2
-ok Amazon_jungle_from_above-c919e169 (1600, 1071)
-ok Voltzberg_Mountain_top-db0fb67f (1920, 867)
-novas: 2 prontas: 437 erros: 0
+lista: 299; faltam: 2
+ok Guyane_Marais_de_Kaw_01-918fb10f (1920, 1281)
+ok Kaw-7282-2392cec9 (1920, 1280)
+novas: 2 prontas: 439 erros: 0
