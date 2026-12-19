@@ -37,4 +37,4 @@ Fila do dossiê 1157, seção 4, item 7 (Filas grandes de destinos), América do
 - `v1/alerta/destinos-paises.json`: `"cabo-polonio":["uy"]`.
 - Gerador `gerador/e03.py` (envio `e03_upd.json`, `e03_new0..2.json`). PT criado à mão + corpo PT e EN/ES/FR por um só assistente, sem erro.
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
-- Espelho publicado 19/12 ~12h49. Conferido no Chrome (PT): título, capa 1600 × 1014, 11 títulos de seção, mini mapa; contraste em 126 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
+- Espelho publicado 19/12 ~12h42. Conferido no Chrome (PT): título, capa 1600 × 1014, 11 títulos de seção, mini mapa; contraste em 126 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
