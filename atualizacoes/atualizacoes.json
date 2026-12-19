@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T16:44:26Z",
+ "at": "2026-12-19T17:36:00Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 29,
+ "hoje": 31,
  "dias": {
-  "2026-12-19": 29,
+  "2026-12-19": 31,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,22 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T14:32-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Parque Nacional de Toubkal, no Marrocos",
+   "link": "https://was-mirror.webflow.io/destinations/toubkal-national-park",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T14:32-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Reserva Nacional Masai Mara, no Quênia",
+   "link": "https://was-mirror.webflow.io/destinations/masai-mara-national-reserve",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T13:42-03:00",
    "hora": true,
@@ -323,22 +339,6 @@
    "titulo": "\"Piccard\" no perfil de Brian Jones → Bertrand Piccard",
    "link": "https://was-mirror.webflow.io/",
    "publicado": false
-  },
-  {
-   "t": "2026-12-18T20:44-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Migração das duplas",
-   "link": "https://was-mirror.webflow.io/explorers",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T20:23-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Mini mapa v121 no modelo",
-   "link": "https://was-mirror.webflow.io/explorers",
-   "publicado": true
   }
  ]
 }
