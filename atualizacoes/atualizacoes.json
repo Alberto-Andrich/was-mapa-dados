@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T22:58:12Z",
+ "at": "2026-12-19T23:17:14Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2026-12-19": 72,
+  "2026-12-19": 73,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T20:15-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino República Centro-Africana, no modelo",
+   "link": "https://was-mirror.webflow.io/destinations/central-african-republic",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T19:56-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Cataratas Vitória",
    "link": "https://was-mirror.webflow.io/destinations/victoria-falls",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T14:50-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Parque Nacional dos Vulcões, em Ruanda",
-   "link": "https://was-mirror.webflow.io/destinations/volcanoes-national-park",
    "publicado": true
   }
  ]
