@@ -17,3 +17,9 @@ Pedido do Alberto (19/12, 06h23 e 06h27, chat WAS Inicial 29). Página Webflow *
 1. Tirar do ar: `update_page_settings` draft=true na página 6b2650aa507dee01bda269d8 e publicar só o espelho.
 2. Infográficos: tirar a linha do hms-1.0.0.js do rodapé da página (o resto do texto fica).
 3. A página de Astrofotografia não foi alterada (a remoção de seções foi só na cópia).
+
+## Publicação e conferência (19/12, 06h55–07h03)
+- Espelho publicado 3 vezes (06h55 com 1.0.0; 06h59 com 1.0.1; 07h02 com 1.0.3). Rodapé hoje: hms-1.0.3.js. 1.0.1–1.0.3: o tema claro repintava o texto secundário em #5f6873 (contraste 4,46 sobre #e9e4d8); agora #4a5361 com seletor forte, inclusive no crédito `wc-cred` e na legenda das idades.
+- Verificador de contraste (v1/verificador): PT 0 problemas no claro e no escuro; EN 0 no claro, 2 no escuro = botão "Compartilhar esta reportagem" do script do site (wasparalerreportagens), não do conteúdo novo; aparece nas reportagens copiadas do mesmo modelo.
+- Conferido em PT e EN: 21 slots/fotos preenchidos, 15 fotos carregadas (nenhuma quebrada), seções alternando cores sem vizinhas iguais, abertura com a foto do Beagle, links de destino com prefixo /en no infográfico.
+- Achado à parte: a página 404 do site no tema claro tem texto cinza-claro sobre bege (contraste 1,15). Fica para a fila (não é desta reportagem).
