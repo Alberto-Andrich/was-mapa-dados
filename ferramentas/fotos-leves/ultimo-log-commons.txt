@@ -1,7 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 380; faltam: 3
-ok ETH-BIB-Elefantenherde_im_Sudd-Kilimanjaroflug_1929-30-LBS_M-c26c35fa (1920, 1420)
-ok Leptis_Magna_Theatre-9b08951e (1920, 1268)
-ok Libya_5458_Leptis_Magna_Luca_Galuzzi_2007-43dbc1de (1920, 1280)
-novas: 3 prontas: 520 erros: 0
+lista: 382; faltam: 2
+ok Bandiagara_escarpment_2-63568db4 (1920, 1280)
+ok Djenne_great_mud_mosque-899eaeee (1920, 1277)
+novas: 2 prontas: 522 erros: 0
