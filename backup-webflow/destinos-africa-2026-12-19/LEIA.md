@@ -99,7 +99,7 @@ PT criado à mão (5 creates numa chamada, 17h24); corpo PT e EN/ES/FR por um s�
 ## Próximos da África (depois do chat 39)
 Já com destino: 34 dos 46 países. Faltam 12, todos em guerra ou com alerta alto, para o modelo do Iêmen (ler o item `yemen` do CMS pela API antes): Somália, Sudão, Sudão do Sul, Líbia, Mali, Níger, Burkina Faso, RCA, Chade, Nigéria, Camarões e Guiné. Mais Santa Helena, Mayotte e Saara Ocidental (territórios).
 
-## Modelo do Iêmen para os 12 países em guerra ou alerta alto (lido pela API no chat 40, 19/12 ~18h25)
+## Modelo do Iêmen para os 12 países em guerra ou alerta alto (lido pela API no chat 40, 19/12 18h00)
 
 Item `6b09ad1a2d054efe41b1ec0e` (slug `yemen`, conferido em 27/11/2026). A leitura com `filter.slug.eq` + `limit 1` voltou INLINE (~25 mil caracteres) mesmo com `_save_result_to_file`: não é preciso ler de novo, a estrutura está aqui.
 
