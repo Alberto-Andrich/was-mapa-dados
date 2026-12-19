@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T12:07:45Z",
+ "at": "2026-12-19T12:24:44Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 10,
+ "hoje": 11,
  "dias": {
-  "2026-12-19": 10,
+  "2026-12-19": 11,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T09:23-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Reserva da Biosfera da Mariposa-Monarca",
+   "link": "https://was-mirror.webflow.io/destinations/mariposa-monarca",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T09:04-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Acervo",
    "titulo": "Jornais e revistas",
    "link": "https://was-mirror.webflow.io/conteudo/jornais-e-revistas",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T08:55-03:00",
-   "hora": true,
-   "secao": "Menu do topo",
-   "titulo": "Menu 3.31",
-   "link": "https://was-mirror.webflow.io/",
    "publicado": true
   }
  ]
