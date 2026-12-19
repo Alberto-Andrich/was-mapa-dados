@@ -31,7 +31,7 @@ P = dict(
  cat_nome=L('Rios e grandes descidas', 'Rivers and great descents', 'Ríos y grandes descensos', 'Fleuves et grandes descentes'),
  kicker=L('Rios e grandes descidas · c. 1574–1635', 'Rivers and great descents · c. 1574–1635', 'Ríos y grandes descensos · c. 1574–1635', 'Fleuves et grandes descentes · v. 1574–1635'),
  ordem=L('Champlain, Samuel de', 'Champlain, Samuel de', 'Champlain, Samuel de', 'Champlain, Samuel de'),
- paises='fr,ca', pais_principal='fr', nasc='1574', morte='1635-12-25',
+ paises='fr ca', pais_principal='fr', nasc='1574', morte='1635-12-25',
  sameAs=['https://en.wikipedia.org/wiki/Samuel_de_Champlain'],
  nacionalidade=L('França', 'France', 'Francia', 'France'),
  publicado_em='2026-12-19T04:40:00',
