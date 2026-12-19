@@ -1,0 +1,26 @@
+{
+ "name": "Svalbard (Spitsbergen)",
+ "slug": "svalbard",
+ "resumo": "Arquipélago norueguês no meio do caminho entre a Noruega e o Polo Norte. Geleiras cobrem 60% das ilhas. Ursos-polares, sol da meia-noite, noite polar e a história das expedições ao Polo.",
+ "titulo-seo": "Svalbard (Spitsbergen): guia de viagem, regras e quando ir | WAS",
+ "descricao-seo": "Guia de Svalbard em 2026: Longyearbyen, geleiras, ursos-polares, regras de 2025, quando ir, como chegar, custos, segurança e a história das expedições polares.",
+ "foto-principal": {
+  "url": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Aurora_over_Svalbard-efc71fdf-1600.webp",
+  "alt": "Aurora boreal verde no céu estrelado de Svalbard, à noite, sobre uma montanha coberta de neve; à direita, luzes de casas na encosta e, embaixo, luzes de rua sobre a neve"
+ },
+ "icone-do-cabecalho": {
+  "fileId": "6b0c6be3a39f7805db18bf2a",
+  "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6be3a39f7805db18bf2a_6b0c68cd15bd64a9b38aa962_perereca-polo.svg"
+ },
+ "categorias": "Polos, Gelo, Vida selvagem",
+ "continente": "8c4a3d02468585a110b74708155c59ae",
+ "publicado-em": "2026-12-19T09:30:00.000Z",
+ "atualizado-em": "2026-12-19T09:30:00.000Z",
+ "exploradores-que-passaram-por-aqui": [
+  "6b253b64b9ad76133c1b80f1",
+  "6b08561527c6d7df40224ba6",
+  "6b08555bee972e8c3d5d72fa",
+  "6b0855d39a0d28e18dcbb6a6",
+  "6b2336967f9a01a704887e3c"
+ ]
+}
