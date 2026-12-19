@@ -1,6 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 277; faltam: 2
-ok Baja_Expeditions_tour__6998636169_-67d3075 (1920, 1079)
-ok Big_Spy_Hop__Laguna_San_Ignacio-f27bcb4c (1920, 2255)
-novas: 2 prontas: 417 erros: 0
+lista: 279; faltam: 2
+ok Iztacc_huatl__desde_la_Joya_-adf375e4 (1920, 1280)
+ok Iztacc_huatl_Popocat_petl_M_xico_a_rea_1-30f5523d (1920, 887)
+novas: 2 prontas: 419 erros: 0
