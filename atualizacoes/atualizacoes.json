@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T04:16:12Z",
+ "at": "2026-12-19T04:31:46Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 4,
+ "hoje": 5,
  "dias": {
-  "2026-12-19": 4,
+  "2026-12-19": 5,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T01:28-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Novo perfil de Samuel de Champlain, o fundador de Quebec",
+   "link": "https://was-mirror.webflow.io/explorers/samuel-de-champlain",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T01:12-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Expedições históricas",
    "titulo": "Artemis II",
    "link": "https://was-mirror.webflow.io/historic-expeditions/artemis-ii",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T06:47-03:00",
-   "hora": true,
-   "secao": "Alerta WAS",
-   "titulo": "/alerta-was",
-   "link": "https://was-mirror.webflow.io/alerta-was",
    "publicado": true
   }
  ]
