@@ -1,10 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 339; faltam: 6
-ok C_o_Grande_et_C_o_Pequeno___S_o_Tom___1_-ad49bc79 (1920, 1280)
-ok Lake_Assal_1-Djibouti-c4f9dec7 (1920, 1440)
-ok Lake_Assal_3-Djibouti-2cf50d85 (1920, 1440)
-ok Pico_C_o_Grande-33b86277 (1920, 1079)
-ok Schimpansen_im_Nationalpark_Tai-e98f4dfc (1920, 1440)
-ok Ta__National_Park__24148248710_-224502f7 (1920, 1280)
-novas: 6 prontas: 479 erros: 0
+lista: 341; faltam: 2
+ok 20170319-2017_A630417__33680895156_-8d55b02f (1920, 1280)
+ok Ganvi__fishing_village_on_stilts_in_Benin__10282059623___2_-3e0322ad (1920, 1272)
+novas: 2 prontas: 481 erros: 0
