@@ -1,0 +1,328 @@
+{
+ "at": "2026-12-19T03:31:05Z",
+ "fonte": "ENTRADAS-NO-SITE.md",
+ "site": "https://was-mirror.webflow.io",
+ "hoje": 1,
+ "itens": [
+  {
+   "t": "2026-12-19T00:12-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Migração dos perfis conjuntos antigos nain-singh-and-kintup e susi-and-chuma",
+   "link": "https://was-mirror.webflow.io/explorers",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T23:36-03:00",
+   "hora": true,
+   "secao": "Home",
+   "titulo": "Gehomerodizio5 2.2.0",
+   "link": "https://was-mirror.webflow.io/",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T23:34-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Sac Actun",
+   "link": "https://was-mirror.webflow.io/destinations",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T23:27-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Mini mapa v124",
+   "link": "https://was-mirror.webflow.io/explorers",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T23:00-03:00",
+   "hora": true,
+   "secao": "Mapa da aventura e Linha do tempo",
+   "titulo": "Rota Langsdorff com 7 paradas e item novo x-langsdorff",
+   "link": "https://was-mirror.webflow.io/",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-18T22:52-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Mini mapa v123",
+   "link": "https://was-mirror.webflow.io/explorers",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-18T22:46-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Mini mapa v122",
+   "link": "https://was-mirror.webflow.io/explorers",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-18T22:10-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Fotos de seção nos perfis separados meriwether-lewis, william-clark, walter-harper e hudson-stuck",
+   "link": "https://was-mirror.webflow.io/explorers",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T21:41-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Régua de meses de \"Quando ir\"",
+   "link": "https://was-mirror.webflow.io/destinations",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-18T21:35-03:00",
+   "hora": true,
+   "secao": "Ligador automático",
+   "titulo": "\"Piccard\" no perfil de Brian Jones → Bertrand Piccard",
+   "link": "https://was-mirror.webflow.io/",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-18T20:44-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Migração das duplas",
+   "link": "https://was-mirror.webflow.io/explorers",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T20:23-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Mini mapa v121 no modelo",
+   "link": "https://was-mirror.webflow.io/explorers",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T20:11-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Dupla Susi e Chuma separada do perfil conjunto antigo",
+   "link": "https://was-mirror.webflow.io/explorers",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T19:41-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Dupla Nain Singh e Kintup separada do perfil conjunto antigo",
+   "link": "https://was-mirror.webflow.io/explorers",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T19:17-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Dupla Walter Harper e Hudson Stuck separada do perfil conjunto antigo",
+   "link": "https://was-mirror.webflow.io/explorers",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T18:14-03:00",
+   "hora": true,
+   "secao": "Destinos (modelo)",
+   "titulo": "Alinhamento 1.0.0 no head do modelo",
+   "link": "https://was-mirror.webflow.io/destinations",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T18:12-03:00",
+   "hora": true,
+   "secao": "Jornais e revistas",
+   "titulo": "Dados 1.2.0",
+   "link": "https://was-mirror.webflow.io/conteudo/jornais-e-revistas",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-18T16:30-03:00",
+   "hora": true,
+   "secao": "Jornais e revistas",
+   "titulo": "Jornais e revistas 1.1.0",
+   "link": "https://was-mirror.webflow.io/conteudo/jornais-e-revistas",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T16:03-03:00",
+   "hora": true,
+   "secao": "Menu",
+   "titulo": "Menu 3.32 no rodapé do site",
+   "link": "https://was-mirror.webflow.io/",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T16:00-03:00",
+   "hora": true,
+   "secao": "Alerta WAS",
+   "titulo": "Minimapa da Rússia refeito",
+   "link": "https://was-mirror.webflow.io/alerta-was",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-18T15:32-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Dupla Meriwether Lewis e William Clark separada do perfil conjunto antigo",
+   "link": "https://was-mirror.webflow.io/explorers",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T15:08-03:00",
+   "hora": true,
+   "secao": "Alerta WAS",
+   "titulo": "Alerta WAS 1.1.7 na página /alerta-was e na Home",
+   "link": "https://was-mirror.webflow.io/alerta-was",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-18T14:35-03:00",
+   "hora": true,
+   "secao": "Alerta WAS",
+   "titulo": "Página /alerta-was na 1.1.4",
+   "link": "https://was-mirror.webflow.io/alerta-was",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T14:17-03:00",
+   "hora": true,
+   "secao": "Radar WAS e Alerta WAS",
+   "titulo": "Seção \"Outros serviços da WAS\" no fim das duas páginas",
+   "link": "https://was-mirror.webflow.io/radar",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T14:05-03:00",
+   "hora": true,
+   "secao": "Alerta WAS",
+   "titulo": "Página /alerta-was na 1.1.2",
+   "link": "https://was-mirror.webflow.io/alerta-was",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T13:34-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Dupla Edmund Hillary e Tenzing Norgay separada do perfil conjunto antigo",
+   "link": "https://was-mirror.webflow.io/explorers",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T12:42-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Dupla Maurice Herzog e Louis Lachenal",
+   "link": "https://was-mirror.webflow.io/explorers",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T11:03-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Dupla George Mallory e Andrew Irvine",
+   "link": "https://was-mirror.webflow.io/explorers",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T10:07-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Dupla Bertrand Piccard e Brian Jones",
+   "link": "https://was-mirror.webflow.io/explorers",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T09:30-03:00",
+   "hora": true,
+   "secao": "Acervo",
+   "titulo": "Jornais e revistas",
+   "link": "https://was-mirror.webflow.io/conteudo/jornais-e-revistas",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T08:55-03:00",
+   "hora": true,
+   "secao": "Menu do topo",
+   "titulo": "Menu 3.31",
+   "link": "https://was-mirror.webflow.io/",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T08:25-03:00",
+   "hora": true,
+   "secao": "Acervo",
+   "titulo": "Jornais e revistas",
+   "link": "https://was-mirror.webflow.io/conteudo/jornais-e-revistas",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-18T08:01-03:00",
+   "hora": true,
+   "secao": "Menu 3.30",
+   "titulo": "Conteúdo › Acervo",
+   "link": "https://was-mirror.webflow.io/",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T07:57-03:00",
+   "hora": true,
+   "secao": "Acervo",
+   "titulo": "Jornais e revistas",
+   "link": "https://was-mirror.webflow.io/conteudo/jornais-e-revistas",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T07:54-03:00",
+   "hora": true,
+   "secao": "Expedições históricas",
+   "titulo": "Sodebo Ultim 3",
+   "link": "https://was-mirror.webflow.io/historic-expeditions/sodebo",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T07:42-03:00",
+   "hora": true,
+   "secao": "Expedições históricas",
+   "titulo": "Artemis II",
+   "link": "https://was-mirror.webflow.io/historic-expeditions/artemis-ii",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T06:47-03:00",
+   "hora": true,
+   "secao": "Alerta WAS",
+   "titulo": "/alerta-was",
+   "link": "https://was-mirror.webflow.io/alerta-was",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T06:44-03:00",
+   "hora": true,
+   "secao": "Menu do topo",
+   "titulo": "Menu 3.29",
+   "link": "https://was-mirror.webflow.io/",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T06:37-03:00",
+   "hora": true,
+   "secao": "Expedições históricas",
+   "titulo": "Apollo 10",
+   "link": "https://was-mirror.webflow.io/historic-expeditions/apollo-10",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-18T06:24-03:00",
+   "hora": true,
+   "secao": "Menu do topo",
+   "titulo": "Espelho publicado com o menu 3.28",
+   "link": "https://was-mirror.webflow.io/conteudo/jornais-e-revistas",
+   "publicado": true
+  }
+ ]
+}

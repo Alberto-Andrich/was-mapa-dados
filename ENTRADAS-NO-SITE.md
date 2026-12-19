@@ -4,6 +4,8 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 
 **Regra para todo assistente:** ao criar uma página ou um item novo, acrescente aqui uma linha, no alto da seção do dia, com data, coleção, nome, endereço e o campo "alimenta:". Esse campo diz o que a entrada pode alimentar: linha do tempo, globo (rotas e camadas), Grandes exploradores (perfis que faltam), Heróis Invisíveis, destinos, territórios, rotas, Neste dia, Radar e assuntos.
 
+**Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
+
 **Fontes deste primeiro levantamento (13/12/2026):**
 - 13/12/2026 · Grandes exploradores (Heróis Invisíveis) · Matteo Ricci · /explorers/matteo-ricci (item 6b1eecb5c386f50ff5411609) · alimenta: linha do tempo (mapa de 1602, Euclides 1607), Neste dia (6/10 e 11/5), reportagem continentes
 - 13/12/2026 · Heróis Invisíveis · Lady Jane Franklin · /explorers/jane-franklin · alimenta: linha do tempo (1859 bilhete de Victory Point; 1860 medalha RGS), Neste dia (4/12 nascimento, 18/7 morte), ligação com John Franklin e a Descoberta hms-terror-mast; John Rae e McClintock sem perfil
