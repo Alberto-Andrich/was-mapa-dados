@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T17:36:00Z",
+ "at": "2026-12-19T17:53:19Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 31,
+ "hoje": 34,
  "dias": {
-  "2026-12-19": 31,
+  "2026-12-19": 34,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,30 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T14:50-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Cataratas Vitória",
+   "link": "https://was-mirror.webflow.io/destinations/victoria-falls",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T14:50-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Parque Nacional dos Vulcões, em Ruanda",
+   "link": "https://was-mirror.webflow.io/destinations/volcanoes-national-park",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-19T14:50-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Arquipélago de Bazaruto, em Moçambique",
+   "link": "https://was-mirror.webflow.io/destinations/bazaruto-archipelago-national-park",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T14:32-03:00",
    "hora": true,
@@ -314,30 +338,6 @@
    "secao": "Grandes exploradores",
    "titulo": "Mini mapa v122",
    "link": "https://was-mirror.webflow.io/explorers",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-18T22:10-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Fotos de seção nos perfis separados meriwether-lewis",
-   "link": "https://was-mirror.webflow.io/explorers",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T21:41-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Régua de meses de \"Quando ir\"",
-   "link": "https://was-mirror.webflow.io/destinations",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-18T21:35-03:00",
-   "hora": true,
-   "secao": "Ligador automático",
-   "titulo": "\"Piccard\" no perfil de Brian Jones → Bertrand Piccard",
-   "link": "https://was-mirror.webflow.io/",
    "publicado": false
   }
  ]
