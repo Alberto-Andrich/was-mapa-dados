@@ -1,5 +1,4 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 383; faltam: 1
-ok Bivouac___Arakao__Massif_de_l_A_r__Niger-2ce493e6 (1627, 1080)
-novas: 1 prontas: 523 erros: 0
+lista: 383; faltam: 0
+novas: 0 prontas: 523 erros: 0
