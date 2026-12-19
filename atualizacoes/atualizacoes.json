@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T14:47:34Z",
+ "at": "2026-12-19T14:57:38Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 19,
+ "hoje": 20,
  "dias": {
-  "2026-12-19": 19,
+  "2026-12-19": 20,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T11:56-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Sint Maarten, a metade neerlandesa da ilha",
+   "link": "https://was-mirror.webflow.io/destinations/sint-maarten",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T11:46-03:00",
    "hora": true,
@@ -331,14 +339,6 @@
    "titulo": "Dupla Meriwether Lewis e William Clark separada",
    "link": "https://was-mirror.webflow.io/explorers",
    "publicado": true
-  },
-  {
-   "t": "2026-12-18T15:08-03:00",
-   "hora": true,
-   "secao": "Alerta WAS",
-   "titulo": "Alerta WAS 1.1.7 na página /alerta-was e na Home",
-   "link": "https://was-mirror.webflow.io/alerta-was",
-   "publicado": false
   }
  ]
 }
