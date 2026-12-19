@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T14:36:22Z",
+ "at": "2026-12-19T14:47:34Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 18,
+ "hoje": 19,
  "dias": {
-  "2026-12-19": 18,
+  "2026-12-19": 19,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T11:46-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino São Bartolomeu",
+   "link": "https://was-mirror.webflow.io/destinations/saint-barthelemy",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T11:35-03:00",
    "hora": true,
@@ -331,14 +339,6 @@
    "titulo": "Alerta WAS 1.1.7 na página /alerta-was e na Home",
    "link": "https://was-mirror.webflow.io/alerta-was",
    "publicado": false
-  },
-  {
-   "t": "2026-12-18T14:35-03:00",
-   "hora": true,
-   "secao": "Alerta WAS",
-   "titulo": "Página /alerta-was na 1.1.4",
-   "link": "https://was-mirror.webflow.io/alerta-was",
-   "publicado": true
   }
  ]
 }
