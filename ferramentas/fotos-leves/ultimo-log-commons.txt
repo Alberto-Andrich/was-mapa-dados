@@ -1,10 +1,12 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 347; faltam: 6
-ok Hiking_to_Karthala_crater-e472e8a3 (1920, 1272)
-ok Karangia_Trail_Sierra_Leones_Outamba_Kilimi_Park-ac539006 (1920, 1280)
-ok Outamba_Kilimi_Park_Sierra_Leone-5b27af4f (1920, 1280)
-ok Overviewing_to_Karthala_crater-2f08816a (1920, 717)
-ok Robertsport_Liberia-65e69127 (1920, 1079)
-ok Robertsport_hillside-76a24965 (1920, 1285)
-novas: 6 prontas: 487 erros: 0
+lista: 355; faltam: 8
+ok Abuko_Nature_Reserve__Gambia_-_December_2013-d48dcfa2 (1920, 1262)
+ok Arena_Blanca_beach__pirogues_1-5adcff7c (1920, 1280)
+ok Bubaque_Bruce_Beach-cce2f8ed (1920, 1440)
+ok Bubaque_piroga-11105ebe (1920, 1440)
+ok Paysage_tata_01-1017502f (1920, 1440)
+ok Pico_Basil_-8bc69d00 (1920, 1080)
+ok Rijeka_Gambija_2026-7707ef65 (1920, 1440)
+ok Togo_Taberma_house_02-1e31f390 (1920, 1440)
+novas: 8 prontas: 495 erros: 0
