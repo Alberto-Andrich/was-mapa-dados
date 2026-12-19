@@ -78,13 +78,13 @@ FOTOS = {
        'es': 'El glaciar Muldrow, el camino de la expedición de 1913 hacia lo alto del Denali.',
        'fr': 'Le glacier Muldrow, la route de l’expédition de 1913 vers le sommet du Denali.'},
   cred={'pt': 'Foto do Serviço Nacional de Parques dos EUA', 'en': 'Photo by the US National Park Service',
-        'es': 'Foto del Servicio de Parques Nacionales de EE. UU.', 'fr': 'Photo du Service des parcs nationaux des États-Unis'},
+        'es': 'Foto del Servicio de Parques Nacionales de Estados Unidos', 'fr': 'Photo du Service des parcs nationaux des États-Unis'},
   lic={'pt': 'Domínio público', 'en': 'Public domain', 'es': 'Dominio público', 'fr': 'Domaine public'}),
 }
 # slug: (id, [(foto, I, J)])
 PERFIS = {
  'meriwether-lewis': ('6b257925e9dcf51eb005da4b', [('missouri', 1, 1)]),
- 'william-clark':    ('6b257925e9dcf51eb005da4d', [('cabo', 1, 3)]),
+ 'william-clark':    ('6b257925e9dcf51eb005da4d', [('cabo', 1, 2)]),
  'walter-harper':    ('6b25ae65b859bd36378c4d06', [('yukon', 0, 2)]),
  'hudson-stuck':     ('6b25ae65b859bd36378c4d08', [('denali', 1, 2), ('muldrow', 2, 1)]),
 }

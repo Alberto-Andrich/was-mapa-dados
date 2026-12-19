@@ -1,0 +1,4 @@
+/* WAS 26/11: rolagem no iPhone. overflow-x:hidden em html+body faz o Safari rolar o body em vez da pagina (trava/pulinho). clip corta igual sem criar area de rolagem. */
+(function(){var s=document.createElement('style');s.id='was-rolagem-iphone';s.textContent='@media (max-width:767px){html:not(#was-x),body:not(#was-x){overflow-x:clip}}';document.head.appendChild(s);})();
+/* WAS 1.0.56 (18/12 22h10): ajustes 1.0.47 (posiciona as fotos de secao dos perfis, #fotos-secoes; inclui 1.0.46). Desfazer = voltar a 1.0.55. */
+(function(){['fundo/fundo-1.0.1.js','melhorar/melhorar-1.0.4.js','idioma/manter-posicao-1.0.0.js','ajustes/ajustes-1.0.47.js'].forEach(function(f){var s=document.createElement('script');s.src='https://was-mapa-dados.albertoandrich.workers.dev/v1/'+f;s.defer=true;document.head.appendChild(s)});})();
