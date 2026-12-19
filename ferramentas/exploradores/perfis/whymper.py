@@ -31,7 +31,7 @@ P = dict(
  sameAs=['https://en.wikipedia.org/wiki/Edward_Whymper'],
  nacionalidade=L('Reino Unido', 'United Kingdom', 'Reino Unido', 'Royaume-Uni'),
  publicado_em='2026-12-19T03:30:00',
- imgs=dict(main='whymper-retrato', sec='whymper-cervino-dore'),
+ imgs=dict(main='whymper-retrato-c', sec='whymper-cervino-dore'),
  resumo=L('Gravador e alpinista inglês. Em 14 de julho de 1865 fez a primeira subida do Cervino (Matterhorn); quatro companheiros morreram na descida. Em 1880 fez a primeira subida do Chimborazo, no Equador.',
           'English engraver and mountaineer. On 14 July 1865 he made the first ascent of the Matterhorn; four companions died on the way down. In 1880 he made the first ascent of Chimborazo, in Ecuador.',
           'Grabador y alpinista inglés. El 14 de julio de 1865 hizo el primer ascenso al Cervino (Matterhorn); cuatro compañeros murieron en el descenso. En 1880 hizo el primer ascenso al Chimborazo, en Ecuador.',
