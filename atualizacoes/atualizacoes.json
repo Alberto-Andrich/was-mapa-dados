@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T15:39:22Z",
+ "at": "2026-12-19T15:44:36Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 23,
+ "hoje": 24,
  "dias": {
-  "2026-12-19": 23,
+  "2026-12-19": 24,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -21,6 +21,14 @@
  },
  "itens": [
   {
+   "t": "2026-12-19T12:42-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Cabo Polonio, no Uruguai, a vila",
+   "link": "https://was-mirror.webflow.io/destinations/cabo-polonio",
+   "publicado": true
+  },
+  {
    "t": "2026-12-19T12:38-03:00",
    "hora": true,
    "secao": "Destinos",
@@ -29,7 +37,7 @@
    "publicado": true
   },
   {
-   "t": "2026-12-19T12:33-03:00",
+   "t": "2026-12-19T12:36-03:00",
    "hora": true,
    "secao": "Destinos",
    "titulo": "Novo destino Parque Nacional Defensores del Chaco",
@@ -331,14 +339,6 @@
    "titulo": "Dados 1.2.0",
    "link": "https://was-mirror.webflow.io/conteudo/jornais-e-revistas",
    "publicado": false
-  },
-  {
-   "t": "2026-12-18T16:30-03:00",
-   "hora": true,
-   "secao": "Jornais e revistas",
-   "titulo": "Jornais e revistas 1.1.0",
-   "link": "https://was-mirror.webflow.io/conteudo/jornais-e-revistas",
-   "publicado": true
   }
  ]
 }
