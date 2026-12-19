@@ -1,10 +1,10 @@
 {
- "at": "2026-12-19T16:06:16Z",
+ "at": "2026-12-19T16:34:26Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 27,
+ "hoje": 28,
  "dias": {
-  "2026-12-19": 27,
+  "2026-12-19": 28,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T13:32-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Volunteer Point, nas Ilhas Malvinas",
+   "link": "https://was-mirror.webflow.io/destinations/volunteer-point",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T13:03-03:00",
    "hora": true,
@@ -329,14 +337,6 @@
    "hora": true,
    "secao": "Grandes exploradores",
    "titulo": "Dupla Susi e Chuma separada do perfil conjunto antigo",
-   "link": "https://was-mirror.webflow.io/explorers",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-18T19:41-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Dupla Nain Singh e Kintup separada do perfil conjunto",
    "link": "https://was-mirror.webflow.io/explorers",
    "publicado": true
   }
