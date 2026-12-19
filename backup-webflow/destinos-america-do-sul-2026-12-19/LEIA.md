@@ -51,3 +51,15 @@ Fila do dossiê 1157, seção 4, item 7 (Filas grandes de destinos), América do
 - Gerador `gerador/e04.py` (envio `e04_upd.json`, `e04_new0..2.json`). PT criado à mão + corpo PT e EN/ES/FR por um só assistente, sem erro.
 - Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
 - Espelho publicado 19/12 ~12h50. Conferido no Chrome (PT): título, capa 1600 × 841, 11 títulos de seção, mini mapa; contraste em 124 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200 com título certo. Tema voltou ao escuro.
+
+## Reserva Natural do Suriname Central (Suriname), 19/12 (chat WAS Inicial 35)
+- Item `6b26a8015fe7ad29c5255559`, slug `central-suriname-nature-reserve`, PT/EN/ES/FR. Ícone parque nacional. Categorias Patrimônio Mundial, Parques nacionais, Expedições (e equivalentes). Sem explorador ligado (não há perfil de Eilerts de Haan).
+- Antes de criar: o índice da busca não tinha nenhum destino do Suriname (suriname, raleigh, voltzberg, coppename).
+- Foto: `Amazon jungle from above.jpg`, David Evers, CC BY 2.0: vista do alto do Voltzberg para o Van Stockumberg, segundo a descrição do autor (licença e descrição em `hemeroteca/busca/perfil-wpimg-csnr.txt`). Capa `v1/leves-h/Amazon_jungle_from_above-c919e169-1600.webp` (1600 × 1071). Asset `6b26a8015fe7ad29c5255553`. Outra candidata gerada e não usada: `Voltzberg_Mountain_top-db0fb67f` (Jan Willem Broekema, o domo visto de longe).
+- Números "depende da fonte": área 1,6 milhão de ha (UNESCO) ou 1.592.000 ha (relatório periódico da UNESCO): o texto diz "cerca de 1,6 milhão". Voltzberg ~240 m (agências) ou 245 m (WorldAtlas): "cerca de 240 m". Inselbergs até 360 m (UNESCO).
+- Outros fatos: inscrição 2/12/2000; 1998 união das reservas com a Conservation International; Raleighvallen 1961 (ampliada em 1986), Tafelberg e Eilerts de Haan 1966; Julianatop 1.230 m; Tafelberg 1.026 m, único tepui do Suriname (BirdLife); 11% do Suriname (IUCN); explorador morto em 1910 (ficha UNEP-WCMC); ~400 aves, 8 primatas (UNESCO); Witagron, kwinti maroons, ~4 h de estrada e 3–4 h de barco (agências); fim dos voos para Foengoe e alojamentos em mau estado (Birding Suriname, data não clara); roubo de cactos do Voltzberg (BirdLife). Estações do Suriname: conhecimento geral.
+- Fora ou com "confirme": voos para Foengoe, preços dos pacotes, estado dos alojamentos.
+- `v1/alerta/destinos-paises.json`: `"central-suriname-nature-reserve":["sr"]`.
+- Gerador `gerador/e05.py` (envio `e05_upd.json`, `e05_new0..2.json`). PT criado à mão + corpo PT e EN/ES/FR por um só assistente. O assistente disse que digitou o conteúdo à mão; por isso o texto publicado das 4 línguas foi comparado com o gerado (SHA-256 do texto visível do corpo): IGUAL nas 4.
+- Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima. Nunca apagar.
+- Espelho publicado 19/12 ~12h56. Conferido no Chrome (PT): título, capa 1600 × 1071, 11 títulos de seção, mini mapa; contraste em 126 textos: escuro só quadradinhos e anos grandes (3,06, como sempre); claro só quadradinhos (4,46). EN/ES/FR 200. Tema voltou ao escuro.
