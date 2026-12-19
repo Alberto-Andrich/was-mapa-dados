@@ -3,7 +3,7 @@
 ## A. Esperando o Alberto
 1. **Semáforo do "Quando ir" (tema 1.1.30):** teste visual dele; ajustes, se vierem, passam na frente de tudo.
 2. **Serviços 2 e 3 (fila item 1):** aprovar o escopo em `dossies/ESCOPO-SERVICOS-2-3-2026-12-18.md`.
-3. **Perguntas abertas:** 1 a 20 do dossiê 2014 (menos a 18); 26 (script `wasfotossecoes` no Designer, opcional); 27 (pôr "Navios da ciência" no menu ou não); 28 (página 404 com contraste 1,15 no tema claro: corrigir numa versão nova do tema?).
+3. **Perguntas abertas:** 1 a 20 do dossiê 2014 (menos a 18); 26 (script `wasfotossecoes` no Designer, opcional); 27 (pôr "Navios da ciência" no menu ou não). (A 28, página 404 no tema claro, foi RESOLVIDA no chat 47: tema 1.1.31.)
 4. **Fim da fila (item 11):** aprovar os textos de conflito do Alerta; dizer onde fica a página Megaflash; e-mail à BnF (oferecido).
 
 ## B. Fila de trabalho (na ordem)
