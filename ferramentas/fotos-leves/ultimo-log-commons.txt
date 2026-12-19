@@ -1,5 +1,9 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 314; faltam: 1
-ok Tsingy_de_Bemaraha_Strict_Nature_Reserve-47450095 (1920, 1440)
-novas: 1 prontas: 454 erros: 0
+lista: 319; faltam: 5
+ok DJANET_8-2b0ba201 (1920, 1272)
+ok Gabon_Loango_National_Park_Elephant_with_offspring-ed206177 (1920, 1440)
+ok Kakum_National_Park-e2e7d719 (1920, 1440)
+ok Lake_malawi_national_park-9f46b0a3 (1920, 1139)
+ok Maletsunyanefalls-682a5508 (1920, 1440)
+novas: 5 prontas: 459 erros: 0
