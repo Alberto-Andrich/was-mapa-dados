@@ -141,3 +141,10 @@ Prontos com foto: `e38.py` Mali (Bandiagara, Ferdinand Reus, CC BY-SA 2.0; capa 
 ## Mali, 19/12 (chat WAS Inicial 43), espelho publicado 19h28
 - **Mali**, `6b2703cbbcbcb516b9427b94`, slug `mali`; foto `6b2703cbbcbcb516b9427b8d` (Bandiagara escarpment 2, Ferdinand Reus, CC BY-SA 2.0). Avisos (do chat 41): EUA nível 4 (8/6/2026), Reino Unido e Austrália (contra toda viagem). Exploradores ligados: Ibn Battuta, Mungo Park. País `["ml"]`. `e38.py`. Corpos gravados por mim, um locale por vez (a referência `sha256:` NÃO é aceita no campo `corpo`).
 - Conferido no Chrome: escuro 0 textos baixos; claro só os créditos brancos sobre as fotos dos cards-link (falso positivo). EN/ES/FR 200. A página deu 404 por ~1 min. Botão de tema começa em "automático": clicar até `data-tema=claro`, medir, e clicar até "Tema escuro (clique para trocar)". Desfazer: `unpublish_collection_items` com o id. Nunca apagar.
+
+## Níger, 19/12 (chat WAS Inicial 43), espelho publicado 19h35
+- **Níger**, `6b27058a53e2280fba0d3e7d`, slug `niger`; foto `6b27058953e2280fba0d3e4e` (Bivouac à Arakao, Massif de l'Aïr, Jacques Taberlet, CC BY 3.0). Avisos (do chat 41): EUA nível 4 (9/7/2026), Reino Unido e Austrália (contra toda viagem). Explorador ligado: Mungo Park (Heinrich Barth sem perfil). País `["ne"]`. `e39.py`. Update do PT só com `name` + `corpo` (funciona e economiza).
+- Conferido no Chrome: escuro 0 textos baixos; claro só os créditos brancos dos cards-link (falso positivo). EN/ES/FR 200. Tema voltou ao escuro; aba fechada.
+
+## Próximos (depois do chat 43)
+Burkina Faso, RCA, Chade, Nigéria, Camarões e Guiné (modo guerra; nenhum começado: falta pesquisa, fotos, capas no Worker e `e40.py`..`e45.py`); depois Santa Helena, Mayotte e Saara Ocidental.
