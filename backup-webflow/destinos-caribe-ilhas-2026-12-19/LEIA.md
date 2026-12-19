@@ -1,0 +1,15 @@
+# Destinos do Caribe, ilhas pequenas (19/12/2026, chat WAS Inicial 34)
+
+Fila do dossiê 1046, seção 4, item 7 (Filas grandes de destinos), Caribe: Saba, Santo Eustáquio, São Bartolomeu e Sint Maarten. Gerador em `gerador/`: cópia do gerador do México (19/12) com região "América Central e Caribe", continente `b1781d39465414bac2f2d14da0d8927e`, `dateModified` 2026-12-19 e publicado-em 2026-12-19T14:20Z. `mk.py` grava nesta pasta. Depois de rodar, apagar `gerador/__pycache__` (não commitar).
+
+## Saba, 19/12 (chat WAS Inicial 34)
+- Item `6b2691e1094b51a41014ed7c`, slug `saba`, PT/EN/ES/FR. Continente América Central e Caribe. Ícone vulcão. Categorias Vulcões, Trekking, Mergulho (e equivalentes). Explorador ligado: Colombo (`6b0856235f93b80c34cee04c`, avistou a ilha em 13/11/1493), com link no texto da História nas 4 línguas.
+- Antes de criar: nenhuma página de Saba existia (conferido no chat 33, 10h45).
+- Foto: `View over Windwardside and Mt Scenery, Saba.jpg`, Mike Roberts, CC BY 2.0 (licença em `hemeroteca/busca/perfil-cm-saba.txt`). Capa `v1/leves-h/View_over_Windwardside_and_Mt_Scenery__Saba-220d1d20-1600.webp` (horizontal, sem enquadramento especial); vista antes do alt. Asset `6b2691e1094b51a41014ed57` (veio certo na criação). Outra candidata gerada e não usada: `Mt__Scenery_from_sea-9464b50a` (ikarus78; gotas de chuva no vidro).
+- Números "depende da fonte": Mount Scenery 887 m (Saba Tourist Bureau, Lonely Planet) e 870 m (Wikipedia en atual); o texto mostra os dois. Aeroporto aberto em 1963 (algumas fontes: 1960); 1º pouso 1959. Pontos de mergulho: 25 a 30 conforme a fonte (texto: "perto de 30").
+- Outros fatos: 1.064 degraus feitos à mão no fim dos anos 1960; parque nacional Mount Scenery em 2/9/2019; parque marinho 1987 (Marine Environment Ordinance), da maré alta até 60 m, autofinanciado em poucos anos; US$ 3 por mergulho (sabapark.org); The Road 1938 (Josephus Lambert Hassell) a 1958, 1º carro 1947, trecho do aeroporto 1963, 14 km; 1632 náufragos ingleses; anos 1640 colonos de Sint Eustatius; município especial desde 10/10/2010; KNMI monitora desde 2006; última erupção ~1640.
+- Fora ou com "confirme": preços de voos, barcos e hospedagem, taxa da trilha (não confirmada), horários dos ferries (mudam; nomes dos barcos não citados).
+- `v1/alerta/destinos-paises.json`: `"saba":["bq"]` (como Bonaire).
+- Legenda do "Quando ir": 3º quadrado "Pico dos furacões" (`D['legend']`).
+- Gerador `gerador/e01.py` (envio `e01_upd.json`, `e01_new0..2.json`); PT criado à mão + corpo PT e EN/ES/FR por um só assistente.
+- Desfazer: `data_publish_tool > unpublish_collection_items` com o id acima (isDraft sozinho não tira do ar). Nunca apagar.
