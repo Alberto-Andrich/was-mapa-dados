@@ -4,6 +4,8 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 18h07 (colado) | uyuyfc | /world/grandes-exploradores-cavernas-e-mundo-subterraneo | Édouard-Alfred Martel (antes 'contain') | 54,6% 24,5%, zoom 1,037, só aqui | regras.json, espelho |
+| 20/12 18h06 (colado) | 1ugb0a | /world/grandes-exploradores-aviacao | Didier Daurat (antes 'contain') | 50% 0%, só aqui | regras.json, espelho |
 | 20/12 18h06 (colado) | ozulnx | /world/grandes-exploradores-aviacao | Auguste Piccard (pc-retrato) | 65,6% 99,7%, zoom 1,143, só aqui | regras.json, espelho |
 | 20/12 18h05 (colado) | 8dehr8 | /world/grandes-exploradores-aviacao | Charles Lindbergh (lb-retrato) | 14,7% 98,8%, zoom 1,126, só aqui | regras.json, espelho |
 | 20/12 18h05 (colado) | errjmh | /world/grandes-exploradores-aviacao | Santos-Dumont (sd-retrato) | 50% 100%, só aqui | regras.json, espelho |
