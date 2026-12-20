@@ -38,7 +38,11 @@
       "La veille de Noël, le vaisseau a fait dix fois le tour de la Lune, et Anders a photographié la Terre se levant sur l’horizon lunaire : l’image « Earthrise ». L’équipage est rentré le 27 décembre."
      ]
     }
-   }
+   },
+   "img": "h-apollo8-1968",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/1920px-NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "NASA/Bill Anders, Wikimedia Commons, Public domain"
   },
   {
    "id": "h-challenger-1872",
@@ -77,7 +81,11 @@
       "L’expédition a mesuré profondeurs, températures et courants dans tous les océans et décrit des milliers d’espèces nouvelles. L’un de ses sondages dans le Pacifique a révélé le point le plus profond de la mer, aujourd’hui appelé abysse Challenger, dans la fosse des Mariannes."
      ]
     }
-   }
+   },
+   "img": "h-challenger-1872",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Challenger_H2017_82_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_ilustr": true,
+   "img_credito": "Herbert Swire, Wikimedia Commons, Public domain"
   },
   {
    "id": "h-wright-1903",
@@ -194,7 +202,11 @@
       "L’eau douce et froide conserve très bien les épaves, ce qui fait des Grands Lacs une destination prisée de la plongée technique."
      ]
     }
-   }
+   },
+   "img": "40fe21ecc3",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Marquette_Exploring_Shores_of_Lake_Superior.jpg/1920px-Marquette_Exploring_Shores_of_Lake_Superior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Dewey Albinson, Wikimedia Commons, Public domain"
   },
   {
    "id": "01b5c1c2d9",
@@ -235,9 +247,9 @@
     }
    },
    "img": "01b5c1c2d9",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Rhodolith_bed_physiognomy_impacted_by_warmer_and_more_acidified_waters.jpg/1920px-Rhodolith_bed_physiognomy_impacted_by_warmer_and_more_acidified_waters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Sargassum_and_Kelp.jpg/1920px-Sargassum_and_Kelp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Horta, P.A., Riul, P., Amado Filho, G.M., Gurgel, C.F.D., Berchez, F., Nunes, J., Wikimedia Commons, CC BY-SA 4.0"
+   "img_credito": "California Sea Grant, Wikimedia Commons, CC BY 2.0"
   },
   {
    "id": "11c72ec59b",
@@ -276,7 +288,11 @@
       "Le film rend aussi hommage à l’Italien Renato Casarotto, qui a ouvert la voie et reste une légende de l’alpinisme en solitaire."
      ]
     }
-   }
+   },
+   "img": "11c72ec59b",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Fitz_Roy_framed_trees_%28colour_balans%29.jpg/1920px-Fitz_Roy_framed_trees_%28colour_balans%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Jenny Mealing (colour balans adjusted by Lycaon), Wikimedia Commons, CC BY 2.0"
   },
   {
    "id": "5f1627b64b",
@@ -572,7 +588,11 @@
       "Le système s’étend sur plus de mille kilomètres dans les Caraïbes, du Mexique au Belize, au Guatemala et au Honduras, et forme la plus grande barrière récifale de l’hémisphère occidental."
      ]
     }
-   }
+   },
+   "img": "4d4323725d",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Belize_Barrier_Reef_-_55444838772.jpg/1920px-Belize_Barrier_Reef_-_55444838772.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "xiquinhosilva, Wikimedia Commons, CC BY 4.0"
   },
   {
    "id": "a998f36bd4",
@@ -737,9 +757,9 @@
     }
    },
    "img": "de39b53619",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Ferdinand_Katona_-_Winter_Day_in_the_High_Tatras_-_O_575_-_Slovak_National_Gallery.jpg/1920px-Ferdinand_Katona_-_Winter_Day_in_the_High_Tatras_-_O_575_-_Slovak_National_Gallery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Rainerova_chata_in_winter%2C_High_Tatras%2C_Slovakia.jpg/1920px-Rainerova_chata_in_winter%2C_High_Tatras%2C_Slovakia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Nándor Katona, Wikimedia Commons, Public domain"
+   "img_credito": "Michal Klajban, Wikimedia Commons, CC BY-SA 4.0"
   },
   {
    "id": "eb32caf762",
@@ -778,7 +798,11 @@
       "Les sites et applis qui redessinent les graphiques ou réinterprètent la prévision peuvent en changer le sens. En montagne, consultez toujours la source officielle."
      ]
     }
-   }
+   },
+   "img": "eb32caf762",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Tatra_mountains_western_side_2.jpg/1920px-Tatra_mountains_western_side_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Piotr J, Wikimedia Commons, CC BY 2.5"
   },
   {
    "id": "92179a827a",
@@ -817,7 +841,11 @@
       "L’objectif : tourner des « films » du ciel capables de révéler plus de 100 000 planètes, des mondes errants et des trous noirs cachés."
      ]
     }
-   }
+   },
+   "img": "92179a827a",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Scheme_of_Roman_Space_Telescope.png/1920px-Scheme_of_Roman_Space_Telescope.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "NASA, Wikimedia Commons, Public domain"
   },
   {
    "id": "3cc2202b04",
@@ -856,7 +884,11 @@
       "La méthode pourrait aider à savoir qui vivait dans ces abris et, un jour, qui a peint certaines des premières œuvres d’art de l’humanité."
      ]
     }
-   }
+   },
+   "img": "3cc2202b04",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ice_formations_and_icicles_on_limestone_cave_at_Keila-Joa.jpg/1920px-Ice_formations_and_icicles_on_limestone_cave_at_Keila-Joa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Wiki Asmah, Wikimedia Commons, CC BY-SA 4.0"
   }
  ]
 }
