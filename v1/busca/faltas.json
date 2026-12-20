@@ -12,6 +12,8 @@
   "/burocracia-nepal",
   "/burocracia-peru",
   "/burocracia-tanzania",
+  "/content/audios",
+  "/content/jornais-e-revistas",
   "/conteudo/audios",
   "/conteudo/jornais-e-revistas",
   "/films/agricultural-explorations-ceylon-sumatra-java",
@@ -66,6 +68,7 @@
   "/indicacoes-de-literatura/voyage-au-tocantins-araguaya",
   "/indicacoes-de-literatura/voyage-au-xingu",
   "/indicacoes-de-literatura/west-african-studies",
+  "/mundo-was/destaque-do-dia",
   "/paises/alemanha",
   "/paises/antartida",
   "/paises/argentina",
@@ -369,7 +372,8 @@
   "/temas/video-aula",
   "/temas/videos",
   "/temas/volta-ao-mundo",
-  "/temas/voo"
+  "/temas/voo",
+  "/world/destaque-do-dia"
  ],
  "sem_resumo": [
   "/parceiros-institucionais/adventure-sports-fair",
@@ -751,6 +755,7 @@
   "/conteudo-geral/saiba-mais-sobre-a-hipotermia",
   "/conteudo-geral/sanner-moraes-canionismo",
   "/conteudo-geral/voo-para-lukla-e-primeiro-dia-de-trekking",
+  "/destinations/high-fens",
   "/destinations/saxon-switzerland-national-park",
   "/expedicoes/o-salto-parte-1",
   "/expedicoes/o-salto-parte-2",
@@ -1389,6 +1394,7 @@
   "/mishaps/tschiffely-gato-mancha",
   "/mishaps/wrong-way-corrigan",
   "/mishaps/xuanzang-gobi-water",
+  "/mundo-was/expedicoes-historicas",
   "/parceiros-institucionais/jornada-cientifica-de-montanhismo",
   "/planos-de-associacao/010-freedom",
   "/planos-de-associacao/030-smart",
@@ -1410,7 +1416,8 @@
   "/radar/new-protected-areas-brazil-2026",
   "/radar/super-el-nino-2026",
   "/radar/travel-safely-in-tense-times",
-  "/radar/wildlife-comebacks-2026"
+  "/radar/wildlife-comebacks-2026",
+  "/world/expedicoes-historicas"
  ],
  "seo_sem_meta_description": [
   "/conteudo-geral/a-aventura-de-viver",
