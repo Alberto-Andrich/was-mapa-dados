@@ -42,3 +42,4 @@ Desfazer: deixar a página `/reenquadrar` como rascunho (sai do espelho na próx
 - 1.0.3 (20/12/2026): "Salvar pedido" abre uma confirmação dentro do painel, com "Só neste lugar / Em todo o site" e o reCAPTCHA do formulário ("Não sou um robô") para marcar; "Enviar pedido" manda. O aviso de salvo diz onde aplicar. Sem reCAPTCHA na página (ou em ?teste=1), envia direto.
 - 1.0.4 (20/12/2026): a caixa "Não sou um robô" passa a aparecer por cima do painel (faltava z-index).
 - 1.0.5 (20/12/2026): botão "Limpar lista" nos Pedidos (pede confirmação e avisa quantos ainda não foram enviados nem copiados). Os pedidos recebidos ficam registrados em backup-webflow/reenquadrar-pedidos/LOG.md.
+- 1.0.6 (20/12/2026): tocar fora da foto que está em ajuste cancela o ajuste (pedido do Alberto 16h12).
