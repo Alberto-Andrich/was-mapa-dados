@@ -4,6 +4,9 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 17h58 (colado) | gv4s2c | /world/morcegos (Reprodução) | recém-nascido (morc-newborn; antes 'contain', agora preenche o quadro) | 36,2% 55,6%, zoom 1,035, só aqui | regras.json, espelho |
+| 20/12 17h58 (colado) | 5kxy5u | /world/morcegos (Reprodução) | mãe e filhote (morc-maefilhote) | 50% 100%, só aqui | idem |
+| 20/12 17h57 (colado) | zzsrlz | /world/morcegos (Colônias e longevidade) | morcego-de-cauda-livre (morc-tadarida) | 50% 71,7%, só aqui | idem |
 | 20/12 17h57 (colado) | 3m0uh8 | /world/morcegos (Os caçadores) | morcego-pescador (morc-noctilio) | 41,2% 100%, zoom 1,194, só aqui | regras.json + aplicar 1.0.5, espelho |
 | 20/12 17h56 (colado) | vk0phu | /world/morcegos (Gigantes e minúsculos) | morcego-de-Kitti | 80,3% 79%, zoom 1,04, só aqui | idem |
 | 20/12 17h55 (colado) | 8qk0c5 | /world/morcegos (Enxergar com o som) | morcego-de-ferradura | 50% 73,7%, só aqui | regras.json, espelho |
