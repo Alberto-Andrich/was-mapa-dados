@@ -13,3 +13,10 @@
 ## Como desfazer
 - JSON: `git revert` deste commit (o Worker republica em 2–5 min).
 - CMS: o estado anterior das 4 línguas está em `super-el-nino-2026-antes.json` (aqui) e no backup do workflow em `backup-webflow/cms-gravar/radar-2026-12-20-el-nino-*.json.gz`. Grave o `corpo` e o `atualizado-em` (2026-12-04T12:00:00.000Z) de volta e publique só o espelho (`publish_site` com `customDomains: []`, `publishToWebflowSubdomain: true`).
+
+## Observações para não perder (pedido do Alberto, 20/12/2026 à noite)
+Sessão: tarefa agendada "Radar WAS semanal" (rodada extra de 20/12, 17h), https://claude.ai/code/session_01CrTZQfWroLCrwEbHCqfe95 . NÃO é o chat "WAS Inicial 59".
+1. Fora do combinado: a ordem de mexer só em `v1/radar/` e `backup-webflow/radar-rotina-*` chegou depois do push. Ficaram fora dessas pastas a fila `ferramentas/cms/fila/radar-2026-12-20-el-nino.json` e o backup automático do workflow em `backup-webflow/cms-gravar/`. Não foram apagados (o backup serve para desfazer). Decisão de apagar: do Alberto.
+2. Não deu para conferir a Home do espelho nem a página do El Niño desta sessão (rede bloqueia was-mirror.webflow.io e o Worker pelo terminal; o WebFetch é barrado pelo robots do espelho). O Worker respondeu versao 2026-12-20 e o workflow conferiu o CMS "igual" nas 4 línguas. Falta olhar a aba "Última semana" no navegador.
+3. Equilíbrio: antes das propostas, 6 em alta, 6 em baixa e 1 neutro. Com os 5 novos aprovados: 9 em alta e 8 em baixa.
+4. Aprovados pelo Alberto em 20/12 (no chat desta rotina): os 5 assuntos novos — dias grátis nos parques dos EUA, seca de neve nos EUA, Refúgio da Onça-Pintada (propostas de 20/12) e Lago Manly e Wiinipaakw (propostas de 12/12).
