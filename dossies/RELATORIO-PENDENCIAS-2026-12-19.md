@@ -10,7 +10,7 @@ Pedido do Alberto (chat 47): **resolver primeiro os problemas do site, antes de 
 5. **Fim da fila (item 11):** textos de conflito do Alerta; onde fica a página Megaflash; e-mail à BnF (oferecido).
 
 ## B. Problemas do site (fila atual, na ordem)
-1. **Mini mapa com apóstrofo reto no `data-mm`:** Banc d'Arguin FEITO (chat 47). **Faltam `mount-karthala` e `the-baths`** (4 línguas cada; receita no LEIA `backup-webflow/minimapa-apostrofo-2026-12-19/`). Apollo 10, Artemis II e Sodebo: falso alarme (JSON válido ao vivo).
+1. **Mini mapa com apóstrofo reto no `data-mm`:** Banc d'Arguin e Karthala FEITOS (chat 47). **Falta `the-baths`** (4 línguas cada; receita no LEIA `backup-webflow/minimapa-apostrofo-2026-12-19/`). Apollo 10, Artemis II e Sodebo: falso alarme (JSON válido ao vivo).
 2. **Páginas com a mesma regra da 404:** uma regra antiga com 6 ids força `#e6e6e6` em `.home-section-default.black *`; conferir 2 ou 3 páginas especiais (senha, resultados da busca) no tema claro e corrigir no tema se preciso.
 3. **Link "San Salvador" no perfil de Colombo** → /destinations/salvador (dica 118).
 4. **Links para os 3 slugs antigos** em 14 itens + 3 livros (hoje consertados só no navegador pelo ajustes 1.0.48).
