@@ -1,8 +1,4 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 408; faltam: 4
-ok Adansonia_digitata_N_Gouja-be7d5eda (1920, 1285)
-ok N_Gouja-e6814c49 (1920, 1428)
-ok Ngouja_Beach__Mayotte___30600851543_-47fe2378 (1920, 1081)
-ok Ngouja_Beach_3__Mayotte___31408150385_-fce8abfb (1920, 1081)
-novas: 4 prontas: 553 erros: 0
+lista: 408; faltam: 0
+novas: 0 prontas: 553 erros: 0
