@@ -4,6 +4,7 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 18h04 (colado) | hs3f9r | /world/grandes-exploradores-aviacao | Saint-Exupéry 1920 (antes 'contain', agora preenche) | 43,6% 24,3%, zoom 1,068, só aqui | regras.json, espelho |
 | 20/12 18h03 (colado) | tkfxcn | /world/grandes-exploradores (Últimos) | Louis Blériot (bleriot-retrato-1908) | 50% 0%, só aqui | regras.json, espelho |
 | 20/12 18h00 (colado) | sydqie | /world/castles (Masada) | cas-masada | 50% 34,9%, só aqui | regras.json, espelho |
 | 20/12 17h58 (colado) | gv4s2c | /world/morcegos (Reprodução) | recém-nascido (morc-newborn; antes 'contain', agora preenche o quadro) | 36,2% 55,6%, zoom 1,035, só aqui | regras.json, espelho |
