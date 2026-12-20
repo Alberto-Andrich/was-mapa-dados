@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T14:57:37Z",
+ "at": "2026-12-20T18:25:17Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 15,
+ "hoje": 16,
  "dias": {
-  "2026-12-20": 15,
+  "2026-12-20": 16,
   "2026-12-19": 86,
   "2026-12-18": 41,
   "2026-12-17": 33,
@@ -20,6 +20,14 @@
   "2026-12-07": 162
  },
  "itens": [
+  {
+   "t": "2026-12-20T15:24-03:00",
+   "hora": true,
+   "secao": "Home",
+   "titulo": "Neste dia na aventura",
+   "link": "https://was-mirror.webflow.io/",
+   "publicado": true
+  },
   {
    "t": "2026-12-20T12:10-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Tema (todos os Destinos)",
    "titulo": "Semáforo no \"Quando ir\"",
    "link": "https://was-mirror.webflow.io/destinations/lake-assal",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T17:45-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Quedas de Kalandula, em Angola, a cortina",
-   "link": "https://was-mirror.webflow.io/destinations/kalandula-falls",
    "publicado": true
   }
  ]
