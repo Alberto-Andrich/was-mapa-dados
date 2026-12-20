@@ -13,3 +13,18 @@
 
 ## Desfazer
 Colar `mapa-da-aventura-head-antes.html` e `mapa-da-aventura-footer-antes.html` na página e publicar só o espelho.
+
+## Mini mapa (08h00)
+- `v1/mini/mini-mapa-v78.js` (destinos, = v77) e `v1/mini/mini-mapa-v130.js` (exploradores, = v129): as 9 camadas (`mapa-*.json`) saem primeiro do Worker (`v1/mapa-aventura/`); o CDN do Webflow fica de reserva.
+- Rodapés dos modelos Destinos (6b0837c91c01a8c7356ac753) e Grandes exploradores (6b0837c0a87db1ef502abea0) trocados e relidos idênticos (`template-*-footer-antes/depois.html`). Espelho publicado; Salvador carrega o v78.
+- Falta: as 11 páginas da Burocracia ainda usam o v129 (trocar para v130 quando mexer nelas).
+
+## Fotos dos popups do Mapa da aventura (08h00)
+- 500 fotos geradas em `v1/leves` (480/960/1600) e os JSONs de `v1/mapa-aventura/` apontam para `<chave>-960.webp` no Worker.
+
+## Fotos dos corpos do CMS (08h20)
+- Chave da API (`WEBFLOW_TOKEN_CMS`, segredo do GitHub, criada pelo Alberto às 08h10; CMS leitura e escrita, Sites leitura).
+- Workflow manual **Trafego corpos leves** (`ferramentas/trafego/corpos_leves.py`): troca `<img src>` do Webflow pela cópia leve do Worker (`-960`, ou `-1600` nas classes de capa/galeria) e guarda o original em `data-orig`. O Webflow tira o atributo `onerror`; não há volta automática, mas todas as cópias existem no repositório.
+- Teste: 2.265 corpos, 17.150 fotos, 80 sem cópia (quase todas imagens localizadas -pt/-en). Piloto (8 corpos PT da África) conferido nos dois temas; depois gravados os 2.257 restantes. Espelho publicado; Salvador, Columbus (EN) e Vernadsky (FR): ~30 fotos do Worker por página, 0 quebradas.
+- Backup dos corpos antes: `backup-webflow/trafego-corpos-2026-12-20/*.json.gz` (o do piloto está no commit do teste, `relatorio-teste.tsv`). Desfazer: script que lê o `.json.gz` e grava `valor` de volta (PATCH por item e língua).
+- **Não publicar no domínio oficial sem o Alberto:** o espelho e o oficial são o mesmo site; o oficial só muda quando ele publicar lá.
