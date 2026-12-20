@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T14:31:46Z",
+ "at": "2026-12-20T14:51:51Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 11,
+ "hoje": 14,
  "dias": {
-  "2026-12-20": 11,
+  "2026-12-20": 14,
   "2026-12-19": 86,
   "2026-12-18": 41,
   "2026-12-17": 33,
@@ -20,6 +20,30 @@
   "2026-12-07": 162
  },
  "itens": [
+  {
+   "t": "2026-12-20T12:10-03:00",
+   "hora": true,
+   "secao": "Endereços",
+   "titulo": "As pastas do site passaram a ter nome em inglês",
+   "link": "https://was-mirror.webflow.io/world",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-20T12:00-03:00",
+   "hora": true,
+   "secao": "Serviços",
+   "titulo": "Burocracia de viagem",
+   "link": "https://was-mirror.webflow.io/burocracia",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-20T11:50-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino em Andorra",
+   "link": "https://was-mirror.webflow.io/destinations/madriu-perafita-claror-valley",
+   "publicado": false
+  },
   {
    "t": "2026-12-20T11:32-03:00",
    "hora": true,
@@ -314,30 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Parque Nacional do Banc d’Arguin",
    "link": "https://was-mirror.webflow.io/destinations/banc-d-arguin-national-park",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T17:45-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Asmara, na Eritreia, a capital modernista",
-   "link": "https://was-mirror.webflow.io/destinations/asmara",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T17:45-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Parque Nacional de Odzala-Kokoua",
-   "link": "https://was-mirror.webflow.io/destinations/odzala-kokoua-national-park",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T17:45-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Parque Nacional de Rusizi, no Burundi",
-   "link": "https://was-mirror.webflow.io/destinations/rusizi-national-park",
    "publicado": true
   }
  ]
