@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 18h26",
+ "versao": "2026-12-20 18h32",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -389,6 +389,16 @@
    "arq": "6b26fe086b6ff2376707edcc_vpinzon-estatua-palos",
    "pos": "47.4% 20.6%",
    "z": 1.262
+  },
+  {
+   "id": "frmra4",
+   "pag": [
+    "/world/unsung-heroes",
+    "/world/herois-invisiveis"
+   ],
+   "sel": "#herois-lista img",
+   "arq": "6b1eebe31f29302286e710ab_Pedro_Nunes_April_2009-1a-33dcd1f6",
+   "pos": "57.8% 0%"
   }
  ]
 }
