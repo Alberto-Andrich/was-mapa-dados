@@ -4,6 +4,14 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 17h30 (colado) | dfw8vp | /world/territorios-de-aventura (Guias) | Etosha (etosha-hero) | 50% 100%, só aqui | regras.json + aplicar-1.0.0 (rodapé do site), espelho |
+| 20/12 17h30 (colado) | jfh7lt | /world/territorios-de-aventura (Guias) | Banff (banff-hero) | 50% 31,5%, só aqui | idem |
+| 20/12 17h30 (colado) | cv0o8z | /world/territorios-de-aventura (Guias) | Pantanal (pantanal-hero2) | 50% 0%, só aqui | idem |
+| 20/12 17h30 (colado) | rdjhni | /world/territorios-de-aventura (Guias) | Chapada dos Veadeiros (veadeiros-hero) | 50% 100%, só aqui | idem |
+| 20/12 17h30 (colado) | k44810 | /world/territorios-de-aventura (Reportagens) | Cambridge Bay (cb-hero) | 50% 100%, só aqui | idem |
+| 20/12 16h46 (formulário) | xnvb60 | / (painel Navios da ciência) | PSM_V57_D097_Hms_beagle | 45% 68,2%, zoom 1,03, só aqui | idem (vence o 50% 88% do rodízio 2.2.7) |
+| 20/12 16h45 (formulário) | 58cygq | / (faixa Perrengues) | Santos Dumont, Phase of an accident | 59,3% 39%, zoom 1,05, só aqui | idem |
+| 20/12 17h25 | ? | ? | ? | 50% 72%, zoom 104% (nº 6 da lista do Alberto) | NÃO CHEGOU (o formulário só recebeu os 2 acima); pedir ao Alberto para copiar |
 | 20/12 15h42 | ei4o24 | / (Neste dia, 20/12) | miniatura Lewis e Clark (Detail_Lewis___Clark_at_Three_Forks) | 50% 16%, só aqui | neste-dia 1.1.6, espelho 15h48 |
 | 20/12 15h42 | 1o5vy3 | / (Neste dia, 20/12) | miniatura Hubert Wilkins 1931 | 50% 33%, só aqui | neste-dia 1.1.6, espelho 15h48 |
 | 20/12 15h37 | zot7v7 | / (painel Navios da ciência) | PSM_V57_D097_Hms_beagle (leves-h 1600) | 50% 88%, zoom ~1, só aqui | rodízio 2.2.7, espelho 15h48 |

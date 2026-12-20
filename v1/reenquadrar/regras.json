@@ -1,0 +1,13 @@
+{
+  "versao": "2026-12-20 17h50",
+  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
+  "regras": [
+    {"id": "58cygq", "pag": ["/"], "sel": "#faixa-perrengues img", "arq": "Phase_of_an_accident", "pos": "59.3% 39%", "z": 1.05},
+    {"id": "xnvb60", "pag": ["/"], "sel": "#capa-navios-da-ciencia img.capa-img", "arq": "PSM_V57_D097_Hms_beagle", "pos": "45% 68.2%", "z": 1.03},
+    {"id": "k44810", "pag": ["/world/territorios-de-aventura"], "sel": "#reportagens img.ds-card-img", "arq": "6b0951e6a14199eab173e4be", "pos": "50% 100%"},
+    {"id": "rdjhni", "pag": ["/world/territorios-de-aventura"], "sel": "#guias img.ds-card-img", "arq": "6b075a02265e18baec657950", "pos": "50% 100%"},
+    {"id": "cv0o8z", "pag": ["/world/territorios-de-aventura"], "sel": "#guias img.ds-card-img", "arq": "6b0827b18cf6b5750fde1272", "pos": "50% 0%"},
+    {"id": "jfh7lt", "pag": ["/world/territorios-de-aventura"], "sel": "#guias img.ds-card-img", "arq": "6b079763665deadded5bf3b2", "pos": "50% 31.5%"},
+    {"id": "dfw8vp", "pag": ["/world/territorios-de-aventura"], "sel": "#guias img.ds-card-img", "arq": "6b082a00a358840d1067a76f", "pos": "50% 100%"}
+  ]
+}
