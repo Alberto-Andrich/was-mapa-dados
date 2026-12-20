@@ -43,3 +43,7 @@ Desfazer: deixar a página `/reenquadrar` como rascunho (sai do espelho na próx
 - 1.0.4 (20/12/2026): a caixa "Não sou um robô" passa a aparecer por cima do painel (faltava z-index).
 - 1.0.5 (20/12/2026): botão "Limpar lista" nos Pedidos (pede confirmação e avisa quantos ainda não foram enviados nem copiados). Os pedidos recebidos ficam registrados em backup-webflow/reenquadrar-pedidos/LOG.md.
 - 1.0.6 (20/12/2026): tocar fora da foto que está em ajuste cancela o ajuste (pedido do Alberto 16h12).
+
+
+## 1.0.8 (20/12/2026, 17h30)
+No Chrome do Alberto a caixa "Não sou um robô" não aparecia. Agora a caixa acompanha o painel enquanto a confirmação está aberta, e há o botão "A caixa não apareceu? Guardar e copiar o pedido". Se a caixa não carregar visível em 5 s, isso acontece sozinho: o pedido vai para Pedidos (marcado como não enviado) e é copiado; o Alberto cola na conversa e o Claude registra em backup-webflow/reenquadrar-pedidos/LOG.md e aplica.
