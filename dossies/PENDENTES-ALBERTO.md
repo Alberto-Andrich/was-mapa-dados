@@ -8,7 +8,6 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
-| 11 | B | 20/12 19h25 | Perfil de Flávio Leão: currículo analisado. Duas divergências: Santiago→Lisboa (perfil 740 km, currículo 540 km) e ano de Mucungo (perfil 2023, currículo 2022). | Dizer qual vale e se aprova as inclusões propostas |
 | 10 | B | 20/12 18h47 | Foto de Oleg e Sophie Bely (A1.1): pedido do Alberto para anotar que é preciso pedir a foto ao Igor. | Pedir a foto ao Igor e mandar para o Claude quando chegar |
 | 3 | B | 20/12 17h03 | Rotina do Radar: vai propor até 4 assuntos novos (inclui o corte dos dias gratuitos nos parques dos EUA, 16/12). A 1ª rodada (17h05) foi cancelada sozinha; disparada de novo às 18h23. | Aprovar ou recusar as propostas quando chegarem |
 | 7 | C | 20/12 17h03 | A tarefa agendada antiga "Radar WAS atualização semanal" (desligada) ainda existe (conferido 18h23); só pode ser apagada no claude.ai. | Apagar no claude.ai, em Tarefas agendadas. 18h57: não encontrou; pediu para lembrar depois |
@@ -16,6 +15,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 ## Resolvidas
 | Desde | O quê | Resposta |
 |---|---|---|
+| 20/12 19h25 | Perfil de Flávio Leão (currículo) | 19h27: 540 km e Mucungo 2022 pelo currículo; aprovou as inclusões; ressalvas desnecessárias; vive entre Ouro Branco e Paraty. 19h45: gravado nas 4 línguas e publicado no espelho |
 | 20/12 19h01 | Exploradores fora das categorias | 19h30: as 11 páginas de categoria passam a ler o campo Categorias do CMS (script wascatexploradores 1.0.0); Bill Stone em Espaço (19h09) |
 | 20/12 18h30 | Fotos dos 2 destinos no CDN do Webflow ou no Worker | 18h57: WORKER (tarefa do Claude) |
 | 20/12 16h00 | Imagem nova do Mapa da aventura na home (salvar em Downloads e ler) | 18h57: AUTORIZO (tarefa do Claude) |
