@@ -70,8 +70,50 @@
  },
  "40fe21ecc3": {
   "termo": "Lake Superior waves storm",
-  "candidatas": [],
-  "recusadas": []
+  "candidatas": [
+   {
+    "titulo": "File:North Shore Trip - Oct 2017 - Waves Crashing Over the Two Harbors Breakwater (26301993359).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/North_Shore_Trip_-_Oct_2017_-_Waves_Crashing_Over_the_Two_Harbors_Breakwater_%2826301993359%29.jpg/1920px-North_Shore_Trip_-_Oct_2017_-_Waves_Crashing_Over_the_Two_Harbors_Breakwater_%2826301993359%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:North_Shore_Trip_-_Oct_2017_-_Waves_Crashing_Over_the_Two_Harbors_Breakwater_(26301993359).jpg",
+    "lic": "CC BY-SA 2.0",
+    "autor": "Pete Markham from Loretto, USA",
+    "w": 3261,
+    "h": 2174
+   },
+   {
+    "titulo": "File:North Shore Trip - Oct 2017 - Waves Crashing Over the Two Harbors Breakwater (38025498796).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/North_Shore_Trip_-_Oct_2017_-_Waves_Crashing_Over_the_Two_Harbors_Breakwater_%2838025498796%29.jpg/1920px-North_Shore_Trip_-_Oct_2017_-_Waves_Crashing_Over_the_Two_Harbors_Breakwater_%2838025498796%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:North_Shore_Trip_-_Oct_2017_-_Waves_Crashing_Over_the_Two_Harbors_Breakwater_(38025498796).jpg",
+    "lic": "CC BY-SA 2.0",
+    "autor": "Pete Markham from Loretto, USA",
+    "w": 3121,
+    "h": 2081
+   },
+   {
+    "titulo": "File:Agate (shoreline of Lake Superior, Upper Peninsula of Michigan, USA) 3.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Agate_%28shoreline_of_Lake_Superior%2C_Upper_Peninsula_of_Michigan%2C_USA%29_3.jpg/1920px-Agate_%28shoreline_of_Lake_Superior%2C_Upper_Peninsula_of_Michigan%2C_USA%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Agate_(shoreline_of_Lake_Superior,_Upper_Peninsula_of_Michigan,_USA)_3.jpg",
+    "lic": "CC BY 2.0",
+    "autor": "James St. John",
+    "w": 1987,
+    "h": 1818
+   },
+   {
+    "titulo": "File:Agate (shoreline of Lake Superior, Upper Peninsula of Michigan, USA) 2.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Agate_%28shoreline_of_Lake_Superior%2C_Upper_Peninsula_of_Michigan%2C_USA%29_2.jpg/1920px-Agate_%28shoreline_of_Lake_Superior%2C_Upper_Peninsula_of_Michigan%2C_USA%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Agate_(shoreline_of_Lake_Superior,_Upper_Peninsula_of_Michigan,_USA)_2.jpg",
+    "lic": "CC BY 2.0",
+    "autor": "James St. John",
+    "w": 2317,
+    "h": 1995
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Leafield - Lake Superior shipwrecks.jpg",
+    "largura 600"
+   ]
+  ]
  },
  "01b5c1c2d9": {
   "termo": "File:Sargassum and Kelp.jpg",
@@ -185,8 +227,82 @@
  },
  "a998f36bd4": {
   "termo": "Indochinese leopard",
-  "candidatas": [],
-  "recusadas": []
+  "candidatas": [
+   {
+    "titulo": "File:Indochinese leopard.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Indochinese_leopard.jpg/1920px-Indochinese_leopard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Indochinese_leopard.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Tomáš Najer",
+    "w": 2560,
+    "h": 1200
+   },
+   {
+    "titulo": "File:Panthera pardus delacouri 05 MWNH 376.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Panthera_pardus_delacouri_05_MWNH_376.jpg/1920px-Panthera_pardus_delacouri_05_MWNH_376.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Panthera_pardus_delacouri_05_MWNH_376.jpg",
+    "lic": "CC BY-SA 3.0",
+    "autor": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden",
+    "w": 4288,
+    "h": 2848
+   },
+   {
+    "titulo": "File:Panthera pardus delacouri 04 MWNH 376.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Panthera_pardus_delacouri_04_MWNH_376.jpg/1920px-Panthera_pardus_delacouri_04_MWNH_376.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Panthera_pardus_delacouri_04_MWNH_376.jpg",
+    "lic": "CC BY-SA 3.0",
+    "autor": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden",
+    "w": 4288,
+    "h": 2848
+   },
+   {
+    "titulo": "File:Panthera pardus delacouri 03 MWNH 376.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Panthera_pardus_delacouri_03_MWNH_376.jpg/1920px-Panthera_pardus_delacouri_03_MWNH_376.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Panthera_pardus_delacouri_03_MWNH_376.jpg",
+    "lic": "CC BY-SA 3.0",
+    "autor": "Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden",
+    "w": 4288,
+    "h": 2848
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Screenshot 20230319 165407 Gallery.jpg",
+    "largura 322"
+   ],
+   [
+    "File:Panthera pardus delacourii.png",
+    "largura 363"
+   ],
+   [
+    "File:Une victime (léopard), montagne Ba Ra.jpg",
+    "licença Attribution"
+   ],
+   [
+    "File:Panthera pardus subspecies map.png",
+    "largura 889"
+   ],
+   [
+    "File:Namtok Mae Surin, Forest, Thailand.jpg",
+    "figura/mapa/pintura"
+   ],
+   [
+    "File:Namtok Mae Surin, Hills 2, Thailand.jpg",
+    "figura/mapa/pintura"
+   ],
+   [
+    "File:Namtok Mae Surin, Sunset in the mountains 2, Thailand.jpg",
+    "figura/mapa/pintura"
+   ],
+   [
+    "File:Namtok Mae Surin, Waterfall, Thailand.jpg",
+    "figura/mapa/pintura"
+   ],
+   [
+    "File:Prionailurus bengalensis bengalensis 702917182 (cropped).jpg",
+    "largura 970"
+   ]
+  ]
  },
  "4436ce95d6": {
   "termo": "File:Kangchenjunga, India.jpg",
@@ -235,7 +351,53 @@
  },
  "92179a827a": {
   "termo": "Roman Space Telescope mirror",
-  "candidatas": [],
-  "recusadas": []
+  "candidatas": [
+   {
+    "titulo": "File:Roman Space Telescope primary mirror.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Roman_Space_Telescope_primary_mirror.jpg/1920px-Roman_Space_Telescope_primary_mirror.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Roman_Space_Telescope_primary_mirror.jpg",
+    "lic": "Public domain",
+    "autor": "NASA/Chris Gunn",
+    "w": 6953,
+    "h": 4635
+   },
+   {
+    "titulo": "File:Roman and Hubble Space Telescope Mirror Comparison Turntables (SVS15072 - Roman Mirrors).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Roman_and_Hubble_Space_Telescope_Mirror_Comparison_Turntables_%28SVS15072_-_Roman_Mirrors%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Roman_and_Hubble_Space_Telescope_Mirror_Comparison_Turntables_(SVS15072_-_Roman_Mirrors).jpg",
+    "lic": "Public domain",
+    "autor": "NASA's Scientific Visualization Studio - eMITS/Scott Wiessinger, eMITS/Jenny McE",
+    "w": 1920,
+    "h": 1080
+   },
+   {
+    "titulo": "File:Nancy Grace Roman Space Telescope Illustrations (Roman Space Telescope Animation1 Still2).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/be/Nancy_Grace_Roman_Space_Telescope_Illustrations_%28Roman_Space_Telescope_Animation1_Still2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nancy_Grace_Roman_Space_Telescope_Illustrations_(Roman_Space_Telescope_Animation1_Still2).jpg",
+    "lic": "Public domain",
+    "autor": "NASA",
+    "w": 1280,
+    "h": 720
+   },
+   {
+    "titulo": "File:Nancy Grace Roman Space Telescope Illustrations (Roman Space Telescope Animation2 Still).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Nancy_Grace_Roman_Space_Telescope_Illustrations_%28Roman_Space_Telescope_Animation2_Still%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Nancy_Grace_Roman_Space_Telescope_Illustrations_(Roman_Space_Telescope_Animation2_Still).jpg",
+    "lic": "Public domain",
+    "autor": "NASA",
+    "w": 1280,
+    "h": 720
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Nancy Grace Roman Space Telescope Illustrations (roman-cgi-still).jpg",
+    "largura 960"
+   ],
+   [
+    "File:Roman Primary Mirror Completed at L3Harris (SVS14461 - Mirror overlay ).gif",
+    "largura 800"
+   ]
+  ]
  }
 }
