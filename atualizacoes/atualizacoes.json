@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T00:47:25Z",
+ "at": "2026-12-20T00:54:16Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2026-12-19": 79,
+  "2026-12-19": 80,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T21:53-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "No perfil de Colombo, \"San Salvador\" agora leva à ilha",
+   "link": "https://was-mirror.webflow.io/explorers/christopher-columbus",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T21:44-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Santuário de Mlilwane, em Essuatíni, safári",
    "link": "https://was-mirror.webflow.io/destinations/mlilwane-wildlife-sanctuary",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T15:17-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Tsingy de Bemaraha, em Madagascar",
-   "link": "https://was-mirror.webflow.io/destinations/tsingy-de-bemaraha-national-park",
    "publicado": true
   }
  ]
