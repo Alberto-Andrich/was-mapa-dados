@@ -78,3 +78,7 @@ Colar `mapa-da-aventura-head-antes.html` e `mapa-da-aventura-footer-antes.html` 
 - A home do espelho baixa `wasmosaico-1.0.5.js` + `wasmosaicolivros-1.2.3.js` (CDN do Webflow), e este busca `wasmos6.txt` (92 KB) a cada visita, mas a home NÃO tem nenhum card `[data-livro]`: o download é inútil.
 - Os dois scripts não estão nos scripts aplicados da home (get_page_scripts), nem no código da página, nem no código do site → vêm de um **Code Embed no Designer** (só o Alberto). Fila do Alberto: apagar esse embed da home (ou me dizer onde está). Não mexi.
 - Idem para `logo WAS 2-B.png` (578 MB no mês): é a imagem do logo no cabeçalho/rodapé do Designer.
+
+## Logos (chat 54, 10h19, Alberto no Designer)
+- Alberto trocou no Designer o logo do topo (`manu-masterlogo`, era `logo WAS WEBCLIP WEBFLOW.webp` 256 px, 16,9 KB) por `logo-topo-170.webp` (170 px, ~10 KB) e o do rodapé (`footer-logolink-img`, era `logo WAS 2-B.webp` 400 px, 15,7 KB; 578 MB no mês) por `logo-rodape-200.webp` (200 px, ~10 KB). Arquivos feitos por mim a partir dos originais (baixados pelo workflow Baixar). Espelho publicado por mim (só subdomínio); conferido nos 2 temas.
+- Desfazer: no Designer, Replace image com os arquivos antigos (continuam nos Assets).
