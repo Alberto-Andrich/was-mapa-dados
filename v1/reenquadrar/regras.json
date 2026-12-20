@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 19h05",
+ "versao": "2026-12-20 19h10",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -105,6 +105,34 @@
    "arq": "6b0a199923b41b561e12f31f_morc-noctilio",
    "pos": "41.2% 100%",
    "z": 1.194
+  },
+  {
+   "id": "zzsrlz",
+   "pag": [
+    "/world/morcegos"
+   ],
+   "sel": "#colonias img.dw-img",
+   "arq": "6b0a199b25bb24cd84d7ff42_morc-tadarida",
+   "pos": "50% 71.7%"
+  },
+  {
+   "id": "5kxy5u",
+   "pag": [
+    "/world/morcegos"
+   ],
+   "sel": "#reproducao img.dw-img",
+   "arq": "6b0a199223b41b561e12efe5_morc-maefilhote",
+   "pos": "50% 100%"
+  },
+  {
+   "id": "gv4s2c",
+   "pag": [
+    "/world/morcegos"
+   ],
+   "sel": "#reproducao img.dw-img",
+   "arq": "6b0a1991b55aeb293772a566_morc-newborn",
+   "pos": "36.2% 55.6%",
+   "z": 1.035
   }
  ]
 }
