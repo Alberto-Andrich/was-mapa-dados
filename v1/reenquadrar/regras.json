@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 18h47",
+ "versao": "2026-12-20 18h50",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -745,6 +745,90 @@
    "arq": "6b08e211113d87102446e37a_aleixo-belov-retrato",
    "pos": "60.5% 97.6%",
    "z": 1.174
+  },
+  {
+   "id": "tkudix",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b099aef9839dd8cfa935dad_joseph-banks-retrato",
+   "pos": "0.3% 96.4%",
+   "z": 1.145
+  },
+  {
+   "id": "gtwecn",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b09963be638428c4c885c2a_cr-r-vancouver",
+   "pos": "100% 37.4%",
+   "z": 1.065
+  },
+  {
+   "id": "yfytzz",
+   "pag": [
+    "/world/great-explorers-poles",
+    "/world/grandes-exploradores-polos"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b06f3ddb349a5d36c9a5432_shackleton-retrato-beresford",
+   "pos": "56.4% 12.9%"
+  },
+  {
+   "id": "8nxbe2",
+   "pag": [
+    "/world/great-explorers-poles",
+    "/world/grandes-exploradores-polos"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b06f24b0419854805cba94d_amundsen-retrato",
+   "pos": "58.1% 64.9%",
+   "z": 1.076
+  },
+  {
+   "id": "6wmwzv",
+   "pag": [
+    "/world/great-explorers-poles",
+    "/world/grandes-exploradores-polos"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b07400f242bdbfedebabe64_nansen-retrato",
+   "pos": "50% 25%"
+  },
+  {
+   "id": "00g0ym",
+   "pag": [
+    "/world/great-explorers-poles",
+    "/world/grandes-exploradores-polos"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b0c6b9eac6dd2f88e456cf2_robert-peary-sem-filete",
+   "pos": "49.6% 10.2%"
+  },
+  {
+   "id": "yprpt3",
+   "pag": [
+    "/world/great-explorers-poles",
+    "/world/grandes-exploradores-polos"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b07400ee3211301b357f1fa_scott-retrato",
+   "pos": "49.4% 25.6%",
+   "z": 1.199
+  },
+  {
+   "id": "yv4ieu",
+   "pag": [
+    "/world/great-explorers-poles",
+    "/world/grandes-exploradores-polos"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b0740108132dc1550384414_ousland-retrato",
+   "pos": "41.1% 18%"
   }
  ]
 }
