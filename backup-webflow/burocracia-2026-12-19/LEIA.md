@@ -36,3 +36,9 @@ Pedido do Alberto (chat 51, 23h30; chat 52, 23h35): Serviço 2, Burocracia, come
 - Outros serviços: rodapés de /radar e /alerta-was de volta para `outros-servicos-1.0.0.js`.
 - Workflow: apagar `.github/workflows/burocracia.yml`.
 - Publicar só o espelho.
+
+## 1.0.4 (20/12/2026, chat WAS Inicial 57, pedidos do Alberto 12h02 e 12h04)
+- **Fundo do mapa sempre escuro** (#0a1622, o padrão do mini mapa): no tema claro o passe do tema (`was-tema-css`, regra `[data-tc="alt"]`) pintava o `.wmm` de bege #efece5. O card ao lado continua branco no claro (pedido).
+- **Título, abertura e conteúdo num painel só**: nas páginas com `[data-buro]`, `header.pg-avex-section`, `section.dw-section` e `[data-buro]` ficam com o mesmo fundo (#e9e4d8 no claro, #0d1117 no escuro), sem a linha embaixo do título e com menos espaço entre eles; o sobretítulo "Serviço WAS · Burocracia de viagem" saiu (repetia o H1). Seletor com 7 IDs, porque `was-aj-117` usa 6 IDs com `!important` em `[data-wsalt]`.
+- 11 rodapés trocados para 1.0.4 (~12h07). Espelho publicado e conferido em /burocracia e /burocracia-nepal?pass=US nos 2 temas: 0 textos baixos, fora o crédito do mini mapa (1,09, componente, já conhecido).
+- Desfazer: rodapés de volta para `burocracia-1.0.3.js`.
