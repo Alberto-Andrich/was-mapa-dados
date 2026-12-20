@@ -4,6 +4,14 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 (colado) | 2heqtm | /world/great-explorers-oceans-and-navigation | Infante Dom Henrique (antes 'contain') | 62,6% 86,6%, só aqui | regras.json, espelho |
+| 20/12 (colado) | e9m5e0 | /world/great-explorers-mountains | Eric Shipton | 50% 0%, só aqui | regras.json, espelho |
+| 20/12 (colado) | 79ww6d | /world/great-explorers-mountains | Chris Bonington | 50% 58,7%, só aqui | regras.json, espelho |
+| 20/12 (colado) | vwivsm | /world/great-explorers-mountains | Alberto De Agostini | 50% 49,2%, só aqui | regras.json, espelho |
+| 20/12 (colado) | daspz8 | /world/great-explorers-mountains | Johannes Rebmann | 50% 27,3%, só aqui | regras.json, espelho |
+| 20/12 (colado) | 5ntcox | /world/great-explorers-mountains | Hans Meyer | 10,2% 42,8%, zoom 1,071, só aqui | regras.json, espelho |
+| 20/12 (colado) | mf7j79 | /world/great-explorers-mountains | Reinhold Messner (antes 'contain') | 41,4% 45%, só aqui | regras.json, espelho |
+| 20/12 (colado) | 33gb7z | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 49,7% 20,8%, zoom 1,012, só aqui | regras.json, espelho |
 | 20/12 (colado) | v395uv | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 50% 33,3%, só aqui | regras.json, espelho |
 | 20/12 (colado) | m16odb | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 85% 22,1%, zoom 1,048, só aqui | regras.json, espelho |
 | 20/12 (colado) | 8ouda4 | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 53% 24,4%, zoom 1,052, só aqui | regras.json, espelho |
