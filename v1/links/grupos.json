@@ -1,5 +1,5 @@
 {
- "_leia": "Grupos e casais (regra de ouro do Alberto 04/12/2026): cada membro citado, junto ou separado, leva ao mesmo destino. Lido pelo xclinks1 1.0.3 e somado à tabela #xc-var de /dados-lugares. Mudar aqui = só push (sem mexer no Webflow). 18/12/2026 (WAS Inicial 21): os perfis conjuntos antigos foram separados; os nomes da equipe de Stuck (1913) levam a /explorers/hudson-stuck e a expressão \"Lewis e Clark\" a /explorers/meriwether-lewis (antes iam para harper-and-stuck e lewis-and-clark, pela tabela #xc-var de /dados-lugares). 19/12/2026 (WAS Inicial 26): \"Susi e Chuma\" leva a /explorers/james-chuma e \"Nain Singh e Kintup\" a /explorers/nain-singh (os perfis conjuntos antigos susi-and-chuma e nain-singh-and-kintup viraram rascunho).",
+ "_leia": "Grupos e casais (regra de ouro do Alberto 04/12/2026): cada membro citado, junto ou separado, leva ao mesmo destino. Lido pelo xclinks1 1.0.3 e somado à tabela #xc-var de /dados-lugares. Mudar aqui = só push (sem mexer no Webflow). 18/12/2026 (WAS Inicial 21): os perfis conjuntos antigos foram separados; os nomes da equipe de Stuck (1913) levam a /explorers/hudson-stuck e a expressão \"Lewis e Clark\" a /explorers/meriwether-lewis (antes iam para harper-and-stuck e lewis-and-clark, pela tabela #xc-var de /dados-lugares). 19/12/2026 (WAS Inicial 26): \"Susi e Chuma\" leva a /explorers/james-chuma e \"Nain Singh e Kintup\" a /explorers/nain-singh (os perfis conjuntos antigos susi-and-chuma e nain-singh-and-kintup viraram rascunho). 19/12/2026 (WAS Inicial 48): campo \"o\" = correções globais (nome exato -> endereço), aplicadas pelo xclinks1 1.0.4 por cima da tabela #xc-var (que manda \"Svalbard\"/\"Spitsbergen\" para /mundo-was/o-salto); só vale se o endereço existir em /dados-lugares.",
  "v": {
   "/aventureiros-e-exploradores/roy-rudnick-e-michelle-weiss": [
    "Roy Rudnick e Michelle Weiss",
@@ -147,5 +147,12 @@
    "Nain Singh y Kintup",
    "Nain Singh et Kintup"
   ]
+ },
+ "o": {
+  "Svalbard": "/destinations/svalbard",
+  "Spitsbergen": "/destinations/svalbard",
+  "Spitzbergen": "/destinations/svalbard",
+  "Spitzberg": "/destinations/svalbard",
+  "San Salvador": "/destinations/san-salvador-island"
  }
 }
