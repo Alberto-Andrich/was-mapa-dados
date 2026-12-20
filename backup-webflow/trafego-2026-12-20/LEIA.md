@@ -73,3 +73,8 @@ Colar `mapa-da-aventura-head-antes.html` e `mapa-da-aventura-footer-antes.html` 
 - Teste (1234) → piloto 8 itens (1243; Buhl EN conferido nos 2 temas) → 65 restantes (09h49). 73 itens-língua, 76 fotos, todos em Grandes exploradores. Espelho publicado; /fr/explorers/flavio-leao conferido nos 2 temas (16 fotos do Worker, 0 quebradas).
 - Sobra só `lugar-manaslu-monal.jpg` (4 corpos): o arquivo não existe mais no Webflow (HTTP 403) → a foto já está quebrada nesses corpos; não gasta tráfego. Vai para a fila de conteúdo (trocar ou tirar a foto).
 - Desfazer: backups `backup-webflow/trafego-corpos-2026-12-20-1243/` e `-1247/` (gravar `valor` de volta).
+
+## wasmos6 da home (chat 54, 09h55)
+- A home do espelho baixa `wasmosaico-1.0.5.js` + `wasmosaicolivros-1.2.3.js` (CDN do Webflow), e este busca `wasmos6.txt` (92 KB) a cada visita, mas a home NÃO tem nenhum card `[data-livro]`: o download é inútil.
+- Os dois scripts não estão nos scripts aplicados da home (get_page_scripts), nem no código da página, nem no código do site → vêm de um **Code Embed no Designer** (só o Alberto). Fila do Alberto: apagar esse embed da home (ou me dizer onde está). Não mexi.
+- Idem para `logo WAS 2-B.png` (578 MB no mês): é a imagem do logo no cabeçalho/rodapé do Designer.
