@@ -14,19 +14,23 @@ def api(p):
     p.update({'format': 'json', 'action': 'query', 'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size', 'iiurlwidth': '1600'})
     u = 'https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode(p)
     with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r: return json.load(r)
+RUINS = {}
+FORA = re.compile(r'\b(figure|fig\.|chart|diagram|map|graph|boarding|painting|zookeys|doi|plate|stamp|logo)\b', re.I)
 def limpa(x): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', x or ''))).strip()
 def cands(termo):
     if termo.startswith('File:'): d = api({'titles': termo})
     else: d = api({'generator': 'search', 'gsrsearch': termo + ' filetype:bitmap', 'gsrnamespace': '6', 'gsrlimit': '20'})
     pg = sorted((d.get('query') or {}).get('pages', {}).values(), key=lambda p: p.get('index', 0))
-    out = []
+    out = []; ruins = []
     for p in pg:
         ii = (p.get('imageinfo') or [{}])[0]; m = ii.get('extmetadata') or {}
         lic = limpa((m.get('LicenseShortName') or {}).get('value'))
-        if not OK.match(lic) or ii.get('width', 0) < 1000: continue
-        if (m.get('Restrictions') or {}).get('value'): continue
+        if not OK.match(lic): ruins.append((p['title'], 'licença ' + lic)); continue
+        if ii.get('width', 0) < 1000: ruins.append((p['title'], 'largura %s' % ii.get('width'))); continue
+        if not termo.startswith('File:') and FORA.search(p['title'] + ' ' + limpa((m.get('ImageDescription') or {}).get('value'))[:300]): ruins.append((p['title'], 'figura/mapa/pintura')); continue
         autor = limpa((m.get('Artist') or {}).get('value'))[:80] or 'autor desconhecido'
         out.append({'titulo': p['title'], 'thumb': ii.get('thumburl') or ii['url'], 'pagina': ii.get('descriptionurl'), 'lic': lic, 'autor': autor, 'w': ii.get('width'), 'h': ii.get('height')})
+    RUINS[termo] = ruins[:12]
     return out
 dados = json.load(open(NOTAS)); rel = {}
 for n in dados['notas']:
@@ -34,7 +38,7 @@ for n in dados['notas']:
     if not t or (n.get('img') and not n.get('img_ilustr')): continue
     try: c = cands(t)
     except Exception as e: rel[n['id']] = {'termo': t, 'erro': repr(e)[:200]}; print('erro', n['id'], e); continue
-    rel[n['id']] = {'termo': t, 'candidatas': c[:4]}
+    rel[n['id']] = {'termo': t, 'candidatas': c[:4], 'recusadas': RUINS.get(t, [])}
     if not c: print('nada', n['id'], t); continue
     e = c[0]
     if n.get('img_src') != e['thumb']:
