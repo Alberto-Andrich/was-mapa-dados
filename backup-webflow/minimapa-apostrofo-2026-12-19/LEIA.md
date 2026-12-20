@@ -9,7 +9,9 @@
 **Feito:**
 - 21h10 Banc d'Arguin (item `6b26e80239313c7314428a55`, coleção Destinos `6b0837c81c01a8c7356ac72e`): ' → ’ só nos nomes do `data-mm` (2 por língua), PT/EN/ES/FR gravados e publicados no espelho. Conferido: mapa aparece (753 px) nos temas claro e escuro; JSON válido em /en, /es, /fr.
 
-**Falta (próximo chat):** `mount-karthala` e `the-baths`, 4 línguas cada, mesma receita.
+- 21h25 Karthala (item `6b26de5cd5543979ef632a32`): M'vouni → M’vouni no `data-mm` (1 por língua), 4 línguas gravadas e publicadas. Conferido: mapa aparece (753 px) nos dois temas; JSON válido em /en, /es, /fr. Obs.: logo após publicar, a aba aberta mostrou a versão antiga em cache; com `?w=77` abriu a nova.
+
+**Falta:** `the-baths` (4 línguas), mesma receita.
 
 **Receita:** `list_collection_items` com `allCmsLocales:true` e filtro `slug eq` (limit 4, `_save_result_to_file`) → `python3 ferramentas/minimapa-apostrofo/fix.py <arquivo> <apelido>` (troca só dentro do `data-mm`, valida o JSON e grava um JSON por locale com id, cmsLocaleId, name e corpo) → `update_collection_items` um locale por vez (PT: `name`+`corpo`; EN/ES/FR: só `corpo` com `cmsLocaleId`) → `publish_site` só espelho → conferir no Chrome (altura da figura e canvas/svg, temas claro e escuro, fetch /en /es /fr).
 
