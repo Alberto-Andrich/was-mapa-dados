@@ -22,7 +22,7 @@ else:
   upd=[];new=[]
   for lg in ['pt','en','es','fr']:
     fd=build.fielddata(D,lg,{'fileId':fid,'url':url,'alt':D[lg]['alt']},icon)
-    fd['corpo']=(build.corpo_guerra if D.get('modo')=='guerra' else build.corpo)(D,lg,url)
+    fd['corpo']=(build.corpo_guerra if D.get('modo')=='guerra' else build.corpo)(D,lg,f"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/{D['key']}-1600.webp")  # 20/12: foto do corpo pelo Worker (tráfego)
     if D.get('explorers'): fd['exploradores-que-passaram-por-aqui']=D['explorers']
     json.dump(fd,open(f'{OUT}/{D["slug"]}-{lg}.json','w'),ensure_ascii=False,indent=1)
     if lg=='pt': fd.pop('slug');upd.append({'id':item,'cmsLocaleId':LOC['pt'],'isDraft':False,'fieldData':fd})
