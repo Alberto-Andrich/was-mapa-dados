@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T18:51:48Z",
+ "at": "2026-12-20T19:20:22Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 22,
+ "hoje": 24,
  "dias": {
-  "2026-12-20": 22,
+  "2026-12-20": 24,
   "2026-12-19": 86,
   "2026-12-18": 41,
   "2026-12-17": 33,
@@ -20,6 +20,22 @@
   "2026-12-07": 162
  },
  "itens": [
+  {
+   "t": "2026-12-20T16:18-03:00",
+   "hora": true,
+   "secao": "Serviços",
+   "titulo": "Burocracia de viagem",
+   "link": "https://was-mirror.webflow.io/travel-requirements",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-20T16:18-03:00",
+   "hora": true,
+   "secao": "Ferramenta interna",
+   "titulo": "Reenquadrar 1.0.6",
+   "link": "https://was-mirror.webflow.io/reenquadrar",
+   "publicado": true
+  },
   {
    "t": "2026-12-20T15:48-03:00",
    "hora": true,
@@ -322,22 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Níger, no modelo de país em guerra",
    "link": "https://was-mirror.webflow.io/destinations/niger",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T19:28-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Mali, no modelo de país em guerra",
-   "link": "https://was-mirror.webflow.io/destinations/mali",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T19:17-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Novos perfis dos irmãos Pinzón, capitães da Pinta",
-   "link": "https://was-mirror.webflow.io/explorers/martin-alonso-pinzon",
    "publicado": true
   }
  ]
