@@ -4,6 +4,14 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 (colado) | 6mdv48 | /world/great-explorers-jungles-and-rainforests | William More Gabb | 50% 19,2%, só aqui | regras.json, espelho |
+| 20/12 (colado) | nkti34 | /world/great-explorers-jungles-and-rainforests | Juan Vázquez de Coronado | 0,4% 27%, zoom 1,089, só aqui | regras.json, espelho |
+| 20/12 (colado) | hu2thh | /world/great-explorers-jungles-and-rainforests | Richard Spruce (antes 'contain') | 50% 50%, só aqui | regras.json, espelho |
+| 20/12 (colado) | 7jvwlu | /world/great-explorers-jungles-and-rainforests | Percy Fawcett | 50% 66,8%, só aqui | regras.json, espelho |
+| 20/12 (colado) | paqaqr | /world/great-explorers-jungles-and-rainforests | Marechal Rondon (antes 'contain') | 50% 22,2%, só aqui | regras.json, espelho |
+| 20/12 (colado) | kz1znt | /world/great-explorers-jungles-and-rainforests | Henri Coudreau (antes 'contain') | 55,1% 46,5%, só aqui | regras.json, espelho |
+| 20/12 (colado) | p7qt5j | /world/great-explorers-jungles-and-rainforests | Henry Walter Bates | 37,7% 99,7%, zoom 1,131, só aqui | regras.json, espelho |
+| 20/12 (colado) | qnstyn | /world/great-explorers-jungles-and-rainforests | Alfred Russel Wallace | 31,3% 100%, zoom 1,084, só aqui | regras.json, espelho |
 | 20/12 (colado) | saw26b | /world/great-explorers-jungles-and-rainforests | Carl von Martius | 0,7% 37,7%, zoom 1,19, só aqui | regras.json, espelho |
 | 20/12 (colado) | hq2chs | /world/great-explorers-jungles-and-rainforests | Alexander von Humboldt | 100% 100%, zoom 1,124, só aqui | regras.json, espelho |
 | 20/12 (colado) | 5mpm38 | /world/great-explorers-jungles-and-rainforests | Pedro Teixeira | 0,8% 83,4%, zoom 1,188, só aqui | regras.json, espelho |
