@@ -4,6 +4,8 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 17h55 (colado) | 8qk0c5 | /world/morcegos (Enxergar com o som) | morcego-de-ferradura | 50% 73,7%, só aqui | regras.json, espelho |
+| 20/12 17h55 (colado) | qprgdz | /world/morcegos (abertura, imagem de fundo) | morc-hero | 50% 77,9%, só aqui | regras.json + aplicar 1.0.4 (fundo), espelho |
 | 20/12 17h30 (colado) | dfw8vp | /world/territorios-de-aventura (Guias) | Etosha (etosha-hero) | 50% 100%, só aqui | regras.json + aplicar-1.0.0 (rodapé do site), espelho |
 | 20/12 17h30 (colado) | jfh7lt | /world/territorios-de-aventura (Guias) | Banff (banff-hero) | 50% 31,5%, só aqui | idem |
 | 20/12 17h30 (colado) | cv0o8z | /world/territorios-de-aventura (Guias) | Pantanal (pantanal-hero2) | 50% 0%, só aqui | idem |
