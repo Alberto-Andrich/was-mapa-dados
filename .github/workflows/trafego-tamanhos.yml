@@ -1,0 +1,28 @@
+# Tráfego do Webflow (20/12/2026): mede o tamanho dos assets do site no CDN do Webflow.
+name: Trafego tamanhos
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ferramentas/trafego/assets.tsv'
+      - 'ferramentas/trafego/tamanhos.py'
+      - '.github/workflows/trafego-tamanhos.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: trafego-tamanhos
+jobs:
+  medir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u ferramentas/trafego/tamanhos.py ferramentas/trafego/assets.tsv ferramentas/trafego/tamanhos.tsv | tee ferramentas/trafego/ultimo-log.txt
+      - name: Publicar
+        run: |
+          git config user.name "WAS trafego"
+          git config user.email "actions@users.noreply.github.com"
+          git add ferramentas/trafego/tamanhos.tsv ferramentas/trafego/ultimo-log.txt
+          git diff --cached --quiet && exit 0
+          git commit -m "Trafego: tamanhos dos assets $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0; sleep 5; done; exit 1
