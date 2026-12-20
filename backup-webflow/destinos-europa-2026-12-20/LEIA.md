@@ -19,3 +19,9 @@ Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia 
 - Busca do Commons deu "cirrussearch-too-busy" (dica 174): categorias `Bastei`, `Schrammsteine` e `generator=images` dos artigos resolveram.
 - Avisos: EUA nível 2 por terrorismo (13/5/2025). Fatos: parque 12/9/1990, 93,5 km²; Bastei 194 m; pontes 1824 e 1851; Malerweg 112 a 116 km em 8 etapas; regras de escalada (sem magnésio, sem pedra molhada).
 - Conferido no espelho: escuro e claro 129 textos, 0 baixos; capa do Worker; nenhuma foto do CDN no corpo; mini mapa presente; EN/ES/FR 200. Tema voltou ao escuro.
+
+## Andorra: vale do Madriu-Perafita-Claror, 20/12 (chat 56), gravado ~11h52 (espelho: publicar)
+- Item `6b27ea554be7bfcbf388ace9`, slug `madriu-perafita-claror-valley`, 4 línguas, `e51.py`, semáforo jun.–set. Alerta `["ad"]`. Fila `e51-vale-do-madriu.json` (gravar; conferido igual nas 4 línguas).
+- Foto `Vall del Madriu-Perafita-Claror - 101.jpg`, Ferran Llorens, CC BY-SA 2.0; capa `Vall_del_Madriu-Perafita-Claror_-_101-6f7cebaa`. Candidatas não usadas: `_-_35-654916dc`, `_-_53-69cd059c`, `Vall_del_Madriu_11-447eab55`.
+- Fatos: UNESCO 2004 (ampliação 2006), 4.247 ha (9 a 10% do país), zona tampão 4.092 ha, Ramsar 28/8/2013 (~350 áreas úmidas; Estany de l’Illa 12,5 ha), sem estradas, GR7/GR11. EUA nível 1 (21/5/2026).
+- **O espelho não foi publicado depois do Madriu** (esperando os redirecionamentos da troca de pastas): conferir no próximo publish.
