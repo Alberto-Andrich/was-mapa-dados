@@ -4,6 +4,7 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 18h08 (colado) | id68or | /world/grandes-exploradores-ciencia | Marechal Rondon (antes 'contain') | 81,5% 21,8%, zoom 1,003 (ignorado), só aqui | regras.json, espelho |
 | 20/12 18h07 (colado) | uyuyfc | /world/grandes-exploradores-cavernas-e-mundo-subterraneo | Édouard-Alfred Martel (antes 'contain') | 54,6% 24,5%, zoom 1,037, só aqui | regras.json, espelho |
 | 20/12 18h06 (colado) | 1ugb0a | /world/grandes-exploradores-aviacao | Didier Daurat (antes 'contain') | 50% 0%, só aqui | regras.json, espelho |
 | 20/12 18h06 (colado) | ozulnx | /world/grandes-exploradores-aviacao | Auguste Piccard (pc-retrato) | 65,6% 99,7%, zoom 1,143, só aqui | regras.json, espelho |
