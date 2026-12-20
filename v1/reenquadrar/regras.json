@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 18h57",
+ "versao": "2026-12-20 18h58",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -1069,6 +1069,17 @@
    "arq": "6b075b84a0c7def6f1d98dff_hum-retrato",
    "pos": "100% 100%",
    "z": 1.124
+  },
+  {
+   "id": "saw26b",
+   "pag": [
+    "/world/great-explorers-jungles-and-rainforests",
+    "/world/grandes-exploradores-selvas-e-florestas-tropicais"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b07606540ff2f354e3fc62b_mar-retrato",
+   "pos": "0.7% 37.7%",
+   "z": 1.19
   }
  ]
 }
