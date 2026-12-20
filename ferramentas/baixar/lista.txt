@@ -29,3 +29,6 @@ https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b1645a15d35221bc6e7
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/5cb5ef6c6cf2f5ca394d36e0_logo%20WAS%202-B.webp
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/5d1fe4f5946d402d7b64eafc_logo%20WAS%20WEBCLIP%20WEBFLOW.webp
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0a50aef10249f44f402228_wasmos6.txt
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b1863012d4a51baf8b49cf3%2Fwasmosaicolivros-1.2.47.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b18127ecae8876e121de3d4_wasmos46.txt
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b1862e5d5552c41d3bf1c0b_wasmos47.txt
