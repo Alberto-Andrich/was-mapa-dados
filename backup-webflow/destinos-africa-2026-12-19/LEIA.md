@@ -218,7 +218,7 @@ Guiné (conferir o nível, dica 125: se for nível 2, gerador comum `e33.py`); d
 - Conferido (navegador embutido, espelho): PT nos dois temas pelo botão de tema, 133 textos, 0 baixos; capa do Worker 1600 × 1067; nenhuma foto do CDN no corpo; EN/ES/FR 200 com o título certo. O mini mapa não montou com o navegador fora da tela (mesmo caso da Burocracia): **Alberto olhar no celular**.
 - Desfazer: `unpublish` / rascunho do item. Nunca apagar.
 
-## Mayotte (França), 20/12 (chat WAS Inicial 54), espelho publicado ~10h16
+## Mayotte (França), 20/12 (chat WAS Inicial 54), espelho publicado ~10h13
 - Item `6b27d37141363cf07908bbcb`, slug `mayotte`, 4 línguas, ícone mergulho, categorias Ilhas, Mergulho, Vida selvagem. Gerador `e47.py`; "Quando ir": seca mai.–out. (baleias jul.–out.), chuvas e ciclones dez.–abr., nov. transição. Alerta: `"mayotte":["yt"]`.
 - Foto `N'Gouja.jpg`, Frédéric Ducarme, CC BY-SA 4.0 (`hemeroteca/busca/perfil-cs-yt-ngouja.txt`); capa `N_Gouja-e6814c49` (1600 × 1190). Candidatas geradas e não usadas: `Ngouja_Beach__Mayotte___30600851543_` (VillageHero, tem crédito escrito na foto), `Ngouja_Beach_3`, `Adansonia_digitata_N_Gouja`. As buscas "lagon", "Dziani", "Choungui", "sable blanc" não deram foto horizontal ≥ 1600 px com licença livre.
 - Fluxo novo usado do começo ao fim: PT pelo MCP (a capa ficou vazia porque o Worker ainda não tinha publicado o arquivo); EN/ES/FR criados pelo MCP só com nome e slug; corpos e capa (URL do Worker, sem fileId) gravados pelo workflow **CMS gravar** (`ferramentas/cms/fila/e47-mayotte.json`), conferidos iguais nas 4 línguas. og:image saiu com o asset novo.
