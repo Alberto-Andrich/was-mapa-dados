@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 18h24",
+ "versao": "2026-12-20 18h26",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -378,6 +378,17 @@
    "arq": "6b0788680a3b807f6c903f55_ie-retrato",
    "pos": "36.9% 22.2%",
    "z": 1.057
+  },
+  {
+   "id": "02cpid",
+   "pag": [
+    "/world/great-explorers",
+    "/world/grandes-exploradores"
+   ],
+   "sel": "#ultimos img.dw-card-img",
+   "arq": "6b26fe086b6ff2376707edcc_vpinzon-estatua-palos",
+   "pos": "47.4% 20.6%",
+   "z": 1.262
   }
  ]
 }
