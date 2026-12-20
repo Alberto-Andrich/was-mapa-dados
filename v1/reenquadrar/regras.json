@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 19h15",
+ "versao": "2026-12-20 19h25",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -142,6 +142,15 @@
    "sel": "#masada img.dw-img",
    "arq": "6b0a19728abca1fc6d243271_cas-masada",
    "pos": "50% 34.9%"
+  },
+  {
+   "id": "tkfxcn",
+   "pag": [
+    "/world/grandes-exploradores"
+   ],
+   "sel": "#ultimos img.dw-card-img",
+   "arq": "6b26031c64f1f79593ae4a4b_bleriot-retrato-1908",
+   "pos": "50% 0%"
   }
  ]
 }
