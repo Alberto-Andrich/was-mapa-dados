@@ -1,0 +1,26 @@
+# 20/12/2026 (chat WAS Inicial 54): grava itens do CMS a partir de ferramentas/cms/fila/<arquivo>.json (corpos longos sem passar pelo chat).
+# Só roda à mão. Segredo WEBFLOW_TOKEN_CMS. Modo "teste" só lê e faz backup. Depois de "gravar", publicar SÓ o espelho (publish_site, customDomains []).
+name: CMS gravar
+on:
+  workflow_dispatch:
+    inputs:
+      arquivo: { description: 'caminho do JSON (ferramentas/cms/fila/...)', required: true }
+      modo: { description: 'teste ou gravar', default: 'teste', required: true }
+permissions:
+  contents: write
+concurrency: cms-gravar
+jobs:
+  gravar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u ferramentas/cms/gravar.py "${{ inputs.arquivo }}" "${{ inputs.modo }}"
+        env:
+          WEBFLOW_TOKEN_CMS: ${{ secrets.WEBFLOW_TOKEN_CMS }}
+      - name: Guardar backup
+        run: |
+          git config user.name "WAS cms"; git config user.email "actions@users.noreply.github.com"
+          git add backup-webflow/cms-gravar; git diff --cached --quiet && exit 0
+          git commit -m "CMS gravar (${{ inputs.modo }}): ${{ inputs.arquivo }}"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done; exit 1
