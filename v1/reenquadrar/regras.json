@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 18h34",
+ "versao": "2026-12-20 18h35",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -465,6 +465,27 @@
    "arq": "6b1eee894d8162bf80344e11_Bildnis_der_Maria_Sibylla_Merian__1679-78fa9e82",
    "pos": "53% 24.4%",
    "z": 1.052
+  },
+  {
+   "id": "m16odb",
+   "pag": [
+    "/world/unsung-heroes",
+    "/world/herois-invisiveis"
+   ],
+   "sel": "#herois-lista img",
+   "arq": "6b25ba13b4cd362598ffaff3_susi-chuma-foto",
+   "pos": "85% 22.1%",
+   "z": 1.048
+  },
+  {
+   "id": "v395uv",
+   "pag": [
+    "/world/unsung-heroes",
+    "/world/herois-invisiveis"
+   ],
+   "sel": "#herois-lista img",
+   "arq": "6b25b3bb72636522a6d5c9c0_Nain-singh-41850428",
+   "pos": "50% 33.3%"
   }
  ]
 }
