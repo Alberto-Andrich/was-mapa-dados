@@ -16,7 +16,7 @@
 5. Campos de imagem do CMS (cards/og:image) continuam no CDN do Webflow: avaliar depois.
 
 ## C. Conteúdo novo
-1. ~~Santa Helena~~ · ~~Mayotte~~ (chat 54) · ~~**Saara Ocidental**~~ **FEITO (chat 55, 10h59)**: item `6b27dcd2611af0a040a8bc88`, `e48.py`, modo alerta. **A África está completa** (46 países + territórios da lista).
+1. ~~Santa Helena~~ · ~~Mayotte~~ (chat 54) · ~~**Saara Ocidental**~~ **FEITO (chat 55, 10h59)**: item `6b27dcd2611af0a040a8bc88`, `e48.py`, modo alerta. A fila da África deste relatório terminou (conferir na lista do LEIA da África se sobrou algum país sem destino).
 2. Alberto conferir no celular os mini mapas de Santa Helena, Mayotte e Saara Ocidental (com o navegador fora da tela não montam). ~~"Compartilhar" de Mayotte~~ conferido (16,8 nos dois temas).
 2b. Próximo de conteúdo: Europa, Ásia, Oceania e territórios (item 3 abaixo), na ordem das listas de `PERGUNTAS-PENDENTES.md`.
 
