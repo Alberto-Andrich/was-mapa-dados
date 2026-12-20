@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 20h25",
+ "versao": "2026-12-20 18h24",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -326,6 +326,27 @@
    "arq": "6b099aef9839dd8cfa935dad_joseph-banks-retrato",
    "pos": "0% 100%",
    "z": 1.116
+  },
+  {
+   "id": "6q25yj",
+   "pag": [
+    "/world/great-explorers-deserts-and-great-crossings",
+    "/world/grandes-exploradores-desertos-e-grandes-travessias"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b07886824dcb7cb00fc0072_gb-retrato",
+   "pos": "48% 38.2%"
+  },
+  {
+   "id": "aqd19q",
+   "pag": [
+    "/world/great-explorers-deserts-and-great-crossings",
+    "/world/grandes-exploradores-desertos-e-grandes-travessias"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b0788680a3b807f6c903f55_ie-retrato",
+   "pos": "36.9% 22.2%",
+   "z": 1.057
   }
  ]
 }
