@@ -4,6 +4,8 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 17h57 (colado) | 3m0uh8 | /world/morcegos (Os caçadores) | morcego-pescador (morc-noctilio) | 41,2% 100%, zoom 1,194, só aqui | regras.json + aplicar 1.0.5, espelho |
+| 20/12 17h56 (colado) | vk0phu | /world/morcegos (Gigantes e minúsculos) | morcego-de-Kitti | 80,3% 79%, zoom 1,04, só aqui | idem |
 | 20/12 17h55 (colado) | 8qk0c5 | /world/morcegos (Enxergar com o som) | morcego-de-ferradura | 50% 73,7%, só aqui | regras.json, espelho |
 | 20/12 17h55 (colado) | qprgdz | /world/morcegos (abertura, imagem de fundo) | morc-hero | 50% 77,9%, só aqui | regras.json + aplicar 1.0.4 (fundo), espelho |
 | 20/12 17h30 (colado) | dfw8vp | /world/territorios-de-aventura (Guias) | Etosha (etosha-hero) | 50% 100%, só aqui | regras.json + aplicar-1.0.0 (rodapé do site), espelho |

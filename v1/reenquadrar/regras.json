@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 19h00",
+ "versao": "2026-12-20 19h05",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -85,6 +85,26 @@
    "sel": "#ecolocalizacao img.dw-img",
    "arq": "6b0a1991169db2019778c68e_morc-ferradura",
    "pos": "50% 73.7%"
+  },
+  {
+   "id": "vk0phu",
+   "pag": [
+    "/world/morcegos"
+   ],
+   "sel": "#tamanhos img.dw-img",
+   "arq": "6b0a199879bb3c704cceb96d_morc-kitti",
+   "pos": "80.3% 79%",
+   "z": 1.04
+  },
+  {
+   "id": "3m0uh8",
+   "pag": [
+    "/world/morcegos"
+   ],
+   "sel": "#cacadores img.dw-img",
+   "arq": "6b0a199923b41b561e12f31f_morc-noctilio",
+   "pos": "41.2% 100%",
+   "z": 1.194
   }
  ]
 }
