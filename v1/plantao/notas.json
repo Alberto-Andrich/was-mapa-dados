@@ -212,9 +212,9 @@
     }
    },
    "img": "40fe21ecc3",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Marquette_Exploring_Shores_of_Lake_Superior.jpg/1920px-Marquette_Exploring_Shores_of_Lake_Superior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/North_Shore_Trip_-_Oct_2017_-_Waves_Crashing_Over_the_Two_Harbors_Breakwater_%2826301993359%29.jpg/1920px-North_Shore_Trip_-_Oct_2017_-_Waves_Crashing_Over_the_Two_Harbors_Breakwater_%2826301993359%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Dewey Albinson, Wikimedia Commons, Public domain"
+   "img_credito": "Pete Markham from Loretto, USA, Wikimedia Commons, CC BY-SA 2.0"
   },
   {
    "id": "01b5c1c2d9",
@@ -639,7 +639,11 @@
       "Une nouvelle analyse montre pourtant que ces forêts restent le plus grand habitat d’un seul tenant parmi les zones étudiées : le retour est possible si les collets cessent."
      ]
     }
-   }
+   },
+   "img": "a998f36bd4",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Indochinese_leopard.jpg/1920px-Indochinese_leopard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Tomáš Najer, Wikimedia Commons, CC BY-SA 4.0"
   },
   {
    "id": "80795a4d96",
@@ -855,9 +859,9 @@
     }
    },
    "img": "92179a827a",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Scheme_of_Roman_Space_Telescope.png/1920px-Scheme_of_Roman_Space_Telescope.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Roman_Space_Telescope_primary_mirror.jpg/1920px-Roman_Space_Telescope_primary_mirror.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "NASA, Wikimedia Commons, Public domain"
+   "img_credito": "NASA/Chris Gunn, Wikimedia Commons, Public domain"
   },
   {
    "id": "3cc2202b04",
