@@ -1,0 +1,192 @@
+/* Plantão WAS 1.0.0 (20/12/2026, chat "WAS Inicial 61", pedido do Alberto 20h06): página "Notícias de agora / Plantão WAS".
+   Feed cronológico estilo wire (mobile-first): filtros por categoria (Terra, Oceanos, Espaço, Aventura) e por idioma (PT/ES/EN/FR),
+   destaque do plantão, linha do tempo por dia, selo "Curadoria WAS · Fonte: X", licença de cada nota e link "Fonte original".
+   Dados: v1/plantao/notas.json (resumos originais da WAS nas 4 línguas; imagens só de domínio público ou licença aberta, em v1/plantao/img/).
+   Temas claro e escuro com regras de 3 IDs (vencem o passe automático do tema). Desfazer: tirar a linha do rodapé da página. */
+(function(){
+if(window.__wasPlantao1)return;window.__wasPlantao1=1;
+var SRC=(document.currentScript&&document.currentScript.src)||'';
+if(!/plantao-/.test(SRC)){var ss=document.querySelectorAll('script[src*="plantao-1."]');if(ss.length)SRC=ss[ss.length-1].src;}
+var BASE=/plantao-/.test(SRC)?SRC.replace(/[^\/]*$/,''):'https://was-mapa-dados.albertoandrich.workers.dev/v1/plantao/';
+var p=location.pathname,L=/^\/en(\/|$)/.test(p)?1:/^\/es(\/|$)/.test(p)?2:/^\/fr(\/|$)/.test(p)?3:0;
+var LG=['pt','en','es','fr'],LOC=['pt-BR','en-GB','es-ES','fr-FR'];
+var T={
+h1:['Plantão WAS','WAS Newswire','Plantão WAS','Fil WAS'],
+sub:['Notícias de agora','News right now','Noticias de ahora','L’actualité en direct'],
+intro:['Notas rápidas e diárias sobre exploração, descobertas, oceanos e mergulho, espaço e esportes de aventura. Cada nota é um resumo original da WAS, com o link da fonte.',
+ 'Quick daily notes on exploration, discoveries, oceans and diving, space and adventure sports. Every note is an original WAS summary that links to its source.',
+ 'Notas rápidas y diarias sobre exploración, descubrimientos, océanos y buceo, espacio y deportes de aventura. Cada nota es un resumen original de la WAS, con el enlace de la fuente.',
+ 'Des brèves quotidiennes sur l’exploration, les découvertes, les océans et la plongée, l’espace et les sports d’aventure. Chaque brève est un résumé original de la WAS, avec le lien vers la source.'],
+vivo:['Ao vivo','Live','En vivo','En direct'],
+atual:['Atualizado ','Updated ','Actualizado ','Mis à jour '],
+n24:['{n} notas nas últimas 24 horas','{n} notes in the last 24 hours','{n} notas en las últimas 24 horas','{n} brèves ces dernières 24 heures'],
+todas:['Tudo','All','Todo','Tout'],
+cat:{terra:['Terra','Earth','Tierra','Terre'],oceanos:['Oceanos','Oceans','Océanos','Océans'],espaco:['Espaço','Space','Espacio','Espace'],aventura:['Aventura','Adventure','Aventura','Aventure']},
+catl:{terra:['Exploração e ciência de campo','Exploration and field science','Exploración y ciencia de campo','Exploration et science de terrain'],oceanos:['Oceanos e mergulho','Oceans and diving','Océanos y buceo','Océans et plongée'],espaco:['Espaço e observação da Terra','Space and Earth observation','Espacio y observación de la Tierra','Espace et observation de la Terre'],aventura:['Esportes de aventura','Adventure sports','Deportes de aventura','Sports d’aventure']},
+idioma:['Idioma das notas','Language of the notes','Idioma de las notas','Langue des brèves'],
+filtrar:['Filtrar por tema','Filter by topic','Filtrar por tema','Filtrer par thème'],
+destaque:['Destaque do plantão','Top story','Destacado','À la une'],
+hoje:['Hoje','Today','Hoy','Aujourd’hui'],ontem:['Ontem','Yesterday','Ayer','Hier'],
+selo:['Curadoria WAS · Fonte: ','Curated by WAS · Source: ','Curaduría WAS · Fuente: ','Sélection WAS · Source : '],
+fonte:['Fonte original','Original source','Fuente original','Source originale'],
+copiar:['Copiar link','Copy link','Copiar enlace','Copier le lien'],copiado:['Link copiado','Link copied','Enlace copiado','Lien copié'],
+img:['Imagem: ','Image: ','Imagen: ','Image : '],
+lic:{pd:['Domínio público','Public domain','Dominio público','Domaine public'],
+ 'cc-by-nd':['Fonte em CC BY-ND 4.0 · resumo original da WAS','Source under CC BY-ND 4.0 · original WAS summary','Fuente en CC BY-ND 4.0 · resumen original de la WAS','Source sous CC BY-ND 4.0 · résumé original de la WAS'],
+ 'cc-by-sa-igo':['Imagem CC BY-SA 3.0 IGO','Image CC BY-SA 3.0 IGO','Imagen CC BY-SA 3.0 IGO','Image CC BY-SA 3.0 IGO'],
+ com:['Resumo original da WAS','Original WAS summary','Resumen original de la WAS','Résumé original de la WAS']},
+nada:['Nenhuma nota neste tema por enquanto. Volte mais tarde: o plantão é atualizado todos os dias.','No notes on this topic yet. Check back later: the newswire is updated every day.','Todavía no hay notas sobre este tema. Vuelva más tarde: el plantão se actualiza todos los días.','Aucune brève sur ce thème pour l’instant. Revenez plus tard : le fil est mis à jour chaque jour.'],
+erro:['Não foi possível carregar o plantão agora. Tente de novo em alguns minutos.','The newswire could not be loaded right now. Please try again in a few minutes.','No fue posible cargar el plantão ahora. Inténtelo de nuevo en unos minutos.','Impossible de charger le fil pour le moment. Réessayez dans quelques minutes.'],
+sobre:['Como funciona','How it works','Cómo funciona','Comment ça marche'],
+sobretx:['A WAS acompanha todos os dias as fontes abaixo, escolhe só o que é exploração, ciência de campo, oceanos, espaço e aventura, e escreve um resumo curto e original em quatro línguas. Textos de veículos comerciais nunca são copiados: o link leva sempre à reportagem original. Conteúdo da NASA é de domínio público; o de fontes em Creative Commons traz a licença indicada.',
+ 'Every day WAS follows the sources below, picks only exploration, field science, oceans, space and adventure, and writes a short, original summary in four languages. Text from commercial outlets is never copied: the link always leads to the original report. NASA content is public domain; content from Creative Commons sources carries the stated licence.',
+ 'La WAS sigue todos los días las fuentes de abajo, elige solo lo que es exploración, ciencia de campo, océanos, espacio y aventura, y escribe un resumen corto y original en cuatro idiomas. Nunca se copian textos de medios comerciales: el enlace lleva siempre al reportaje original. El contenido de la NASA es de dominio público; el de fuentes Creative Commons lleva la licencia indicada.',
+ 'Chaque jour, la WAS suit les sources ci-dessous, ne retient que l’exploration, la science de terrain, les océans, l’espace et l’aventure, et rédige un résumé court et original en quatre langues. Les textes des médias commerciaux ne sont jamais copiés : le lien mène toujours à l’article original. Les contenus de la NASA sont du domaine public ; ceux des sources Creative Commons portent la licence indiquée.'],
+fontes:['Fontes acompanhadas','Sources we follow','Fuentes que seguimos','Sources suivies'],
+erroAviso:['Viu um erro? Avise a WAS.','Spotted a mistake? Tell WAS.','¿Vio un error? Avise a la WAS.','Une erreur ? Prévenez la WAS.'],
+mais:['Mostrar mais notas','Show more notes','Mostrar más notas','Afficher plus de brèves']
+};
+var FONTES=[['terra',['ScienceDaily','The Conversation','Mongabay','Mongabay Brasil']],['oceanos',['InDEPTH Magazine','DeeperBlue','DIVE Magazine','Scuba Diving']],['espaco',['NASA','NASA Science','NASA Image of the Day','NASA APOD','ESA']],['aventura',['ExplorersWeb','Gripped','GearJunkie']]];
+var CATS=['terra','oceanos','espaco','aventura'];
+var ICO={
+terra:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19 9 8l4 6 3-4 5 9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="17" cy="6" r="2" fill="currentColor"/></svg>',
+oceanos:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 14c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2M2 19c2.5 0 2.5-2 5-2s2.5 2 5 2 2.5-2 5-2 2.5 2 5 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+espaco:'<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="1.8"/><ellipse cx="12" cy="12" rx="10.5" ry="3.6" transform="rotate(-20 12 12)" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>',
+aventura:'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M12 4l7 3-7 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 21h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>'};
+var K='html:not(#pl_a):not(#pl_b):not(#pl_c)',KC='html[data-tema="claro"]:not(#pl_a):not(#pl_b):not(#pl_c)',KE='html[data-tema="escuro"]:not(#pl_a):not(#pl_b):not(#pl_c)';
+function css(){if(document.getElementById('pl-css1'))return;var s=document.createElement('style');s.id='pl-css1';
+var claro='--pl-bg:#e9e4d8;--pl-card:#fffdf8;--pl-tx:#1a1d21;--pl-mu:#4a5361;--pl-bd:#d6d0c2;--pl-ch:#f1ece1;--pl-ln:#c9c1af;--pl-red:#b90000;--pl-terra:#2f6b3f;--pl-oceanos:#0a5e8f;--pl-espaco:#4b3bc4;--pl-aventura:#b33c00;--pl-sh:0 1px 2px rgba(0,0,0,.06),0 8px 24px rgba(40,30,10,.08)';
+var escuro='--pl-bg:#0d1117;--pl-card:#161b22;--pl-tx:#eef1f5;--pl-mu:#b4bcc8;--pl-bd:#2c3440;--pl-ch:#1f2630;--pl-ln:#2f3946;--pl-red:#ff4d42;--pl-terra:#6fcf88;--pl-oceanos:#5cc2ff;--pl-espaco:#a99cff;--pl-aventura:#ff9a5c;--pl-sh:0 1px 2px rgba(0,0,0,.4),0 10px 28px rgba(0,0,0,.35)';
+s.textContent=
+'.pl{'+claro+'}html[data-tema="escuro"] .pl{'+escuro+'}'+KC+' .pl{'+claro+'}'+KE+' .pl{'+escuro+'}'+
+K+' [data-plantao="pagina"]{background:var(--pl-bg)!important;padding:28px 0 64px!important}'+
+K+' .pl,'+K+' .pl *{box-sizing:border-box}'+
+K+' .pl{max-width:1180px;margin:0 auto;padding:0 16px;color:var(--pl-tx)!important;font-size:16px;line-height:1.55}'+
+K+' .pl :where(h2,h3,p,small,time,b){color:inherit!important;background:none}'+
+/* faixa ao vivo */
+K+' .pl-top{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin:0 0 18px}'+
+K+' .pl-live{display:inline-flex;align-items:center;gap:8px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:12px;color:var(--pl-red)!important;border:1.5px solid var(--pl-red);border-radius:999px;padding:5px 12px 5px 10px}'+
+K+' .pl-live i{width:9px;height:9px;border-radius:50%;background:var(--pl-red);box-shadow:0 0 0 0 var(--pl-red);animation:plp 1.8s infinite}'+
+'@keyframes plp{0%{box-shadow:0 0 0 0 rgba(255,60,50,.55)}70%{box-shadow:0 0 0 9px rgba(255,60,50,0)}100%{box-shadow:0 0 0 0 rgba(255,60,50,0)}}'+
+'@media (prefers-reduced-motion:reduce){.pl-live i{animation:none!important}}'+
+K+' .pl-meta{color:var(--pl-mu)!important;font-size:14px}'+
+K+' .pl-intro{font-size:18px;max-width:760px;margin:0 0 22px;color:var(--pl-tx)!important}'+
+/* barra de filtros */
+K+' .pl-bar{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;justify-content:space-between;padding:10px 0 12px;margin:0 0 18px;background:var(--pl-bg);border-bottom:1px solid var(--pl-bd)}'+
+K+' .pl-chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px}'+
+K+' .pl-chips::-webkit-scrollbar{display:none}'+
+K+' .pl-chip{flex:none;display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:8px 14px;border-radius:999px;border:1.5px solid var(--pl-bd);background:var(--pl-card)!important;color:var(--pl-tx)!important;font:600 14px/1 inherit;cursor:pointer;transition:border-color .2s,background .2s}'+
+K+' .pl-chip svg{width:18px;height:18px}'+K+' .pl-chip .pl-ci{display:inline-flex;color:var(--c)!important}'+K+' .pl-chip[aria-pressed="true"] .pl-ci{color:inherit!important}'+
+K+' .pl-chip em{font-style:normal;font-size:12px;color:var(--pl-mu)!important;font-weight:600}'+
+K+' .pl-chip[aria-pressed="true"]{background:var(--pl-tx)!important;color:var(--pl-bg)!important;border-color:var(--pl-tx)}'+
+K+' .pl-chip[aria-pressed="true"] em{color:var(--pl-bg)!important;opacity:.8}'+
+K+' .pl-chip:focus-visible,'+K+' .pl-lg button:focus-visible,'+K+' .pl a:focus-visible,'+K+' .pl-cp:focus-visible{outline:3px solid var(--pl-oceanos);outline-offset:2px}'+
+K+' .pl-lg{display:inline-flex;border:1.5px solid var(--pl-bd);border-radius:10px;overflow:hidden;background:var(--pl-card)}'+
+K+' .pl-lg button{min-width:44px;min-height:40px;border:0;background:transparent!important;color:var(--pl-mu)!important;font:700 13px/1 inherit;letter-spacing:.06em;cursor:pointer}'+
+K+' .pl-lg button[aria-pressed="true"]{background:var(--pl-tx)!important;color:var(--pl-bg)!important}'+
+K+' .pl-lgw{display:flex;align-items:center;gap:8px}'+K+' .pl-lgw small{font-size:12px;color:var(--pl-mu)!important}'+
+/* grade */
+K+' .pl-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}'+
+'@media (min-width:1060px){'+K+' .pl-grid{grid-template-columns:minmax(0,1fr) 300px}'+K+' .pl-side{position:sticky;top:84px;align-self:start}}'+
+/* destaque */
+K+' .pl-hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr);border-radius:16px;overflow:hidden;background:var(--pl-card);box-shadow:var(--pl-sh);border:1px solid var(--pl-bd);margin:0 0 30px}'+
+'@media (min-width:760px){'+K+' .pl-hero{grid-template-columns:1.15fr 1fr}}'+
+K+' .pl-hero figure{margin:0;position:relative;min-height:220px;background:#0b0f14}'+
+K+' .pl-hero img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:16/10}'+
+K+' .pl-hero .pl-hb{padding:20px 22px 22px;display:flex;flex-direction:column;gap:10px}'+
+K+' .pl-hero h2{font-size:clamp(22px,2.6vw,30px);line-height:1.18;margin:0;font-weight:800}'+
+K+' .pl-flag{position:absolute;top:12px;left:12px;background:var(--pl-red)!important;color:#fff!important;font:800 11px/1 inherit;letter-spacing:.1em;text-transform:uppercase;padding:7px 10px;border-radius:6px}'+
+/* linha do tempo */
+K+' .pl-day{display:flex;align-items:center;gap:12px;margin:8px 0 14px;font:800 13px/1 inherit;letter-spacing:.12em;text-transform:uppercase;color:var(--pl-mu)!important}'+
+K+' .pl-day:after{content:"";flex:1;height:1px;background:var(--pl-bd)}'+
+K+' .pl-tl{list-style:none;margin:0 0 26px;padding:0;position:relative}'+
+K+' .pl-tl:before{content:"";position:absolute;left:58px;top:6px;bottom:6px;width:2px;background:var(--pl-ln)}'+
+K+' .pl-it{position:relative;display:grid;grid-template-columns:48px minmax(0,1fr);gap:22px;margin:0 0 16px;scroll-margin-top:90px}'+
+K+' .pl-it time{font:700 13px/1.2 inherit;color:var(--pl-mu)!important;text-align:right;padding-top:18px;font-variant-numeric:tabular-nums}'+
+K+' .pl-dot{position:absolute;left:52px;top:17px;width:14px;height:14px;border-radius:50%;background:var(--pl-bg);border:3px solid var(--c)}'+
+K+' .pl-card{background:var(--pl-card);border:1px solid var(--pl-bd);border-left:4px solid var(--c);border-radius:12px;padding:16px 18px 14px;box-shadow:var(--pl-sh);transition:box-shadow .25s,transform .25s}'+
+K+' .pl-it.pl-alvo .pl-card{box-shadow:0 0 0 3px var(--c),var(--pl-sh)}'+
+K+' .pl-k{display:inline-flex;align-items:center;gap:6px;font:800 12px/1 inherit;letter-spacing:.1em;text-transform:uppercase;color:var(--c)!important;margin:0 0 8px}'+
+K+' .pl-k svg{width:16px;height:16px}'+
+K+' .pl-card h3{font-size:clamp(18px,1.9vw,21px);line-height:1.25;margin:0 0 8px;font-weight:800}'+
+K+' .pl-card p,'+K+' .pl-hero p{margin:0 0 8px;font-size:15.5px;color:var(--pl-tx)!important}'+
+K+' .pl-card figure{margin:10px 0 10px;border-radius:10px;overflow:hidden;background:#0b0f14}'+
+K+' .pl-card figure img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}'+
+K+' .pl-cr{display:block;font-size:12px;color:var(--pl-mu)!important;margin:4px 0 0}'+
+K+' .pl-ft{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:12px 0 0;padding:10px 0 0;border-top:1px dashed var(--pl-bd)}'+
+K+' .pl-seal{display:inline-flex;align-items:center;gap:6px;font:700 12.5px/1.2 inherit;color:var(--pl-tx)!important;background:var(--pl-ch)!important;border:1px solid var(--pl-bd);border-radius:999px;padding:6px 11px}'+
+K+' .pl-seal b{font-weight:800}'+K+' .pl-seal svg{width:14px;height:14px;color:var(--pl-red)!important}'+
+K+' .pl-lic{font-size:12px;color:var(--pl-mu)!important}'+
+K+' .pl a.pl-src{margin-left:auto;display:inline-flex;align-items:center;gap:5px;min-height:36px;font:800 14px/1 inherit;color:var(--pl-tx)!important;text-decoration:underline;text-decoration-color:var(--c);text-decoration-thickness:2px;text-underline-offset:4px}'+
+K+' .pl a.pl-src:hover{color:var(--c)!important}'+
+K+' .pl-cp{min-width:36px;min-height:36px;border:1px solid var(--pl-bd);border-radius:8px;background:transparent!important;color:var(--pl-mu)!important;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}'+
+K+' .pl-cp svg{width:16px;height:16px}'+
+K+' .pl-more{display:block;margin:6px auto 0;min-height:46px;padding:0 22px;border-radius:999px;border:1.5px solid var(--pl-tx);background:transparent!important;color:var(--pl-tx)!important;font:700 15px/1 inherit;cursor:pointer}'+
+K+' .pl-empty{padding:28px;border:1px dashed var(--pl-bd);border-radius:12px;color:var(--pl-mu)!important;text-align:center}'+
+/* lateral */
+K+' .pl-box{background:var(--pl-card);border:1px solid var(--pl-bd);border-radius:14px;padding:18px 18px 16px;margin:0 0 16px}'+
+K+' .pl-box h2{font-size:15px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 10px;font-weight:800}'+
+K+' .pl-box p{font-size:14px;color:var(--pl-mu)!important;margin:0}'+
+K+' .pl-src-g{margin:0 0 10px}'+K+' .pl-src-g span{display:flex;align-items:center;gap:6px;font:800 12px/1 inherit;letter-spacing:.08em;text-transform:uppercase;color:var(--c)!important;margin:0 0 4px}'+
+K+' .pl-src-g span svg{width:15px;height:15px}'+K+' .pl-src-g small{display:block;font-size:13.5px;color:var(--pl-tx)!important;line-height:1.45}'+
+K+' .pl-box a{color:var(--pl-tx)!important;text-decoration:underline;text-underline-offset:3px;font-weight:700;font-size:14px}'+
+'@media (max-width:640px){'+K+' .pl-tl:before{left:8px}'+K+' .pl-it{grid-template-columns:minmax(0,1fr);gap:6px;padding-left:28px}'+K+' .pl-it time{text-align:left;padding:0}'+K+' .pl-dot{left:2px;top:2px}'+K+' .pl-card{padding:14px 14px 12px}'+K+' .pl-intro{font-size:16.5px}'+K+' .pl-lgw small{display:none}}';
+document.head.appendChild(s);}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function lsg(k){try{return localStorage.getItem(k);}catch(e){return null;}}
+function lss(k,v){try{localStorage.setItem(k,v);}catch(e){}}
+var st={cat:'tudo',lg:LG[L],max:14},D=null,root=null;
+(function(){var q=new URLSearchParams(location.search);var c=q.get('cat');if(c&&CATS.indexOf(c)>=0)st.cat=c;var l=q.get('lang')||lsg('was-plantao-lg');if(l&&LG.indexOf(l)>=0)st.lg=l;})();
+function txt(n){return n.t[st.lg]||n.t[LG[L]]||n.t.en||n.t.pt;}
+function hora(d){return d.toLocaleTimeString(LOC[L],{hour:'2-digit',minute:'2-digit'});}
+function dia(d){var h=new Date();h.setHours(0,0,0,0);var x=new Date(d);x.setHours(0,0,0,0);var df=Math.round((h-x)/864e5);if(df===0)return T.hoje[L];if(df===1)return T.ontem[L];return d.toLocaleDateString(LOC[L],{weekday:'long',day:'numeric',month:'long'});}
+function rel(d){var s=(Date.now()-d)/1e3;try{var r=new Intl.RelativeTimeFormat(LOC[L],{numeric:'auto'});if(s<3600)return r.format(-Math.max(1,Math.round(s/60)),'minute');if(s<86400)return r.format(-Math.round(s/3600),'hour');return r.format(-Math.round(s/86400),'day');}catch(e){return d.toLocaleString(LOC[L]);}}
+var SEAL='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z" fill="currentColor" opacity=".18"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+var LINK='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
+function img(n,cls){if(!n.img)return'';var a=esc(txt(n).alt||txt(n).titulo);return'<figure><img src="'+BASE+'img/'+esc(n.img)+'-960.webp" srcset="'+BASE+'img/'+esc(n.img)+'-480.webp 480w,'+BASE+'img/'+esc(n.img)+'-960.webp 960w" sizes="(min-width:1060px) 640px,100vw" alt="'+a+'" loading="'+(cls?'eager':'lazy')+'" decoding="async"></figure>';}
+function rodape(n){var x=txt(n);return'<div class="pl-ft"><span class="pl-seal">'+SEAL+'<span>'+esc(T.selo[L])+'<b>'+esc(n.fonte)+'</b></span></span><span class="pl-lic">'+esc((T.lic[n.lic]||T.lic.com)[L])+(n.img_credito?' · '+esc(T.img[L]+n.img_credito):'')+'</span>'+
+'<button type="button" class="pl-cp" data-id="'+esc(n.id)+'" aria-label="'+esc(T.copiar[L])+'" title="'+esc(T.copiar[L])+'">'+LINK+'</button>'+
+'<a class="pl-src" href="'+esc(n.link)+'" target="_blank" rel="noopener" hreflang="'+esc(n.lang_fonte||'en')+'">'+esc(T.fonte[L])+' <span aria-hidden="true">↗</span></a></div>';}
+function corpo(n){var x=txt(n);return(x.resumo||[]).map(function(p){return'<p>'+esc(p)+'</p>';}).join('');}
+function kick(n){return'<span class="pl-k">'+ICO[n.cat]+esc(T.cat[n.cat][L])+'</span>';}
+function lista(){var ns=D.notas.filter(function(n){return st.cat==='tudo'||n.cat===st.cat;});return ns;}
+function desenha(){var ns=lista(),h='',lg=st.lg;
+var hero=null;for(var i=0;i<ns.length;i++)if(ns[i].img&&Date.now()-new Date(ns[i].data)<4*864e5){hero=ns[i];break;}
+if(hero){var x=txt(hero);h+='<article class="pl-hero" id="n-'+esc(hero.id)+'" style="--c:var(--pl-'+hero.cat+')" lang="'+lg+'"><figure>'+img(hero,1).replace(/^<figure>|<\/figure>$/g,'')+'<span class="pl-flag">'+esc(T.destaque[L])+'</span></figure><div class="pl-hb">'+kick(hero)+'<h2>'+esc(x.titulo)+'</h2>'+corpo(hero)+rodape(hero)+'</div></article>';}
+var resto=ns.filter(function(n){return n!==hero;}),ult='',abre=false,mostra=resto.slice(0,st.max);
+if(!ns.length)h+='<div class="pl-empty">'+esc(T.nada[L])+'</div>';
+mostra.forEach(function(n){var d=new Date(n.data),dd=dia(d);if(dd!==ult){if(abre)h+='</ol>';h+='<h2 class="pl-day">'+esc(dd)+'</h2><ol class="pl-tl">';ult=dd;abre=true;}
+var x=txt(n);h+='<li class="pl-it" id="n-'+esc(n.id)+'" style="--c:var(--pl-'+n.cat+')"><time datetime="'+esc(n.data)+'" title="'+esc(rel(d))+'">'+esc(hora(d))+'</time><span class="pl-dot" aria-hidden="true"></span><article class="pl-card" lang="'+lg+'">'+kick(n)+'<h3>'+esc(x.titulo)+'</h3>'+img(n)+corpo(n)+rodape(n)+'</article></li>';});
+if(abre)h+='</ol>';
+if(resto.length>st.max)h+='<button type="button" class="pl-more">'+esc(T.mais[L])+' ('+(resto.length-st.max)+')</button>';
+root.querySelector('.pl-feed').innerHTML=h;
+root.querySelectorAll('.pl-chip').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-c')===st.cat?'true':'false');});
+root.querySelectorAll('.pl-lg button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-l')===st.lg?'true':'false');});}
+function conta(c){var n=0;D.notas.forEach(function(x){if(c==='tudo'||x.cat===c)n++;});return n;}
+function monta(pg){css();
+var chips='<button type="button" class="pl-chip" data-c="tudo">'+esc(T.todas[L])+' <em>'+conta('tudo')+'</em></button>'+CATS.map(function(c){return'<button type="button" class="pl-chip" data-c="'+c+'" style="--c:var(--pl-'+c+')"><span class="pl-ci">'+ICO[c]+'</span>'+esc(T.cat[c][L])+' <em>'+conta(c)+'</em></button>';}).join('');
+var lgs=LG.map(function(l){return'<button type="button" data-l="'+l+'" lang="'+l+'">'+l.toUpperCase()+'</button>';}).join('');
+var at=new Date(D.atualizado||Date.now()),n24=D.notas.filter(function(n){return Date.now()-new Date(n.data)<864e5;}).length;
+var fontes=FONTES.map(function(f){return'<div class="pl-src-g" style="--c:var(--pl-'+f[0]+')"><span>'+ICO[f[0]]+esc(T.catl[f[0]][L])+'</span><small>'+f[1].map(esc).join(' · ')+'</small></div>';}).join('');
+var erroHref=['/contact/report-an-error','/en/contact/report-an-error','/es/contact/report-an-error','/fr/contact/report-an-error'][L];
+pg.innerHTML='<div class="pl"><div class="pl-top"><span class="pl-live"><i></i>'+esc(T.vivo[L])+'</span><span class="pl-meta">'+esc(T.atual[L]+rel(at))+' · '+esc(T.n24[L].replace('{n}',n24))+'</span></div>'+
+'<p class="pl-intro">'+esc(T.intro[L])+'</p>'+
+'<div class="pl-bar"><div class="pl-chips" role="group" aria-label="'+esc(T.filtrar[L])+'">'+chips+'</div><div class="pl-lgw"><small>'+esc(T.idioma[L])+'</small><div class="pl-lg" role="group" aria-label="'+esc(T.idioma[L])+'">'+lgs+'</div></div></div>'+
+'<div class="pl-grid"><div class="pl-feed" aria-live="polite"></div><aside class="pl-side"><div class="pl-box"><h2>'+esc(T.sobre[L])+'</h2><p>'+esc(T.sobretx[L])+'</p></div><div class="pl-box"><h2>'+esc(T.fontes[L])+'</h2>'+fontes+'</div><div class="pl-box"><a href="'+erroHref+'">'+esc(T.erroAviso[L])+'</a></div></aside></div></div>';
+root=pg;desenha();
+pg.addEventListener('click',function(e){var b=e.target.closest('button');if(!b||!pg.contains(b))return;
+if(b.classList.contains('pl-chip')){st.cat=b.getAttribute('data-c');st.max=14;desenha();var u=new URL(location.href);if(st.cat==='tudo')u.searchParams.delete('cat');else u.searchParams.set('cat',st.cat);history.replaceState(null,'',u);}
+else if(b.parentNode.classList.contains('pl-lg')){st.lg=b.getAttribute('data-l');lss('was-plantao-lg',st.lg);desenha();}
+else if(b.classList.contains('pl-more')){st.max+=14;desenha();}
+else if(b.classList.contains('pl-cp')){var u2=location.origin+location.pathname+'#n-'+b.getAttribute('data-id');var ok=function(){b.title=T.copiado[L];b.setAttribute('aria-label',T.copiado[L]);b.style.color='var(--pl-terra)';};try{navigator.clipboard.writeText(u2).then(ok,function(){prompt('',u2);});}catch(x){prompt('',u2);}}});
+if(location.hash&&/^#n-/.test(location.hash)){var id=location.hash.slice(3);var nn=D.notas.filter(function(x){return x.id===id;})[0];if(nn){st.cat='tudo';st.max=Math.max(st.max,D.notas.indexOf(nn)+2);desenha();}
+setTimeout(function(){var el=document.getElementById('n-'+id);if(el){el.classList.add('pl-alvo');el.scrollIntoView({block:'start'});}},350);}}
+function iniciar(){var pg=document.querySelector('[data-plantao="pagina"],[data-alerta="pagina"],[data-recordes="pagina"]');
+if(!pg){pg=document.createElement('section');var ban=document.querySelectorAll('header,[role="banner"]');var ref=ban.length?ban[ban.length-1]:null;var h=document.querySelector('main')||document.body;
+if(ref&&ref.parentNode)ref.parentNode.insertBefore(pg,ref.nextSibling);else h.insertBefore(pg,h.firstChild);}
+pg.setAttribute('data-plantao','pagina');pg.removeAttribute('data-alerta');pg.removeAttribute('data-recordes');css();
+fetch(BASE+'notas.json?h='+Math.floor(Date.now()/36e5),{cache:'no-cache'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+d.notas=(d.notas||[]).filter(function(n){return n.t&&CATS.indexOf(n.cat)>=0;}).sort(function(a,b){return new Date(b.data)-new Date(a.data);});D=d;monta(pg);})
+.catch(function(){pg.innerHTML='<div class="pl"><div class="pl-empty">'+esc(T.erro[L])+'</div></div>';});}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',iniciar);else iniciar();
+})();
