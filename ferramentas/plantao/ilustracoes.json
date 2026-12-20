@@ -15,7 +15,7 @@
   "recusadas": []
  },
  "h-challenger-1872": {
-  "termo": "HMS Challenger 1872",
+  "termo": "File:Challenger H2017 82 2.jpg",
   "candidatas": [
    {
     "titulo": "File:Challenger H2017 82 2.jpg",
@@ -25,169 +25,56 @@
     "autor": "Herbert Swire",
     "w": 1600,
     "h": 765
-   },
-   {
-    "titulo": "File:HMS Challenger (1858).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/HMS_Challenger_%281858%29.jpg/1920px-HMS_Challenger_%281858%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:HMS_Challenger_(1858).jpg",
-    "lic": "Public domain",
-    "autor": "Unidentified engraver",
-    "w": 2000,
-    "h": 1371
-   },
-   {
-    "titulo": "File:H.M.S. Challenger - ILN 1872.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/ce/H.M.S._Challenger_-_ILN_1872.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:H.M.S._Challenger_-_ILN_1872.jpg",
-    "lic": "Public domain",
-    "autor": "Unidentified engraver",
-    "w": 1462,
-    "h": 1050
-   },
-   {
-    "titulo": "File:Challenger expedition.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/95/Challenger_expedition.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Challenger_expedition.jpg",
-    "lic": "Public domain",
-    "autor": "http://www.zamboanga.com/history/histor8.jpg",
-    "w": 1140,
-    "h": 810
    }
   ],
-  "recusadas": [
-   [
-    "File:FMIB 36357 HMS 'Challenger' Preparing to Sound, 1872.jpeg",
-    "largura 794"
-   ],
-   [
-    "File:Queen Charlotte, Tongataboo, Friendly Islands, during the Challenger Voyage.jpg",
-    "largura 550"
-   ],
-   [
-    "File:The cruise of Her Majesty's ship \"Challenger\" - voyages over many seas, scenes in many lands (1877) (14781161674).jpg",
-    "licença No restrictions"
-   ],
-   [
-    "File:The voyage of the \"Challenger\" - the Atlantic - a preliminary account of the general results of the exploring voyage of H.M.S. \"Challenger\" during the year 1873 and the early part of the year 1876 (14741721746).jpg",
-    "licença No restrictions"
-   ],
-   [
-    "File:The voyage of the \"Challenger\" - the Atlantic - a preliminary account of the general results of the exploring voyage of H.M.S. \"Challenger\" during the year 1873 and the early part of the year 1876 (14741688956).jpg",
-    "licença No restrictions"
-   ],
-   [
-    "File:The voyage of the \"Challenger\" - the Atlantic - a preliminary account of the general results of the exploring voyage of H.M.S. \"Challenger\" during the year 1873 and the early part of the year 1876 (14741716736).jpg",
-    "licença No restrictions"
-   ],
-   [
-    "File:The voyage of the \"Challenger\" - the Atlantic - a preliminary account of the general results of the exploring voyage of H.M.S. \"Challenger\" during the year 1873 and the early part of the year 1876 (14741720406).jpg",
-    "licença No restrictions"
-   ],
-   [
-    "File:The voyage of the \"Challenger\" - the Atlantic - a preliminary account of the general results of the exploring voyage of H.M.S. \"Challenger\" during the year 1873 and the early part of the year 1876 (14578075358).jpg",
-    "licença No restrictions"
-   ]
-  ]
+  "recusadas": []
  },
  "h-wright-1903": {
-  "termo": "Wright Flyer 1903 first flight",
-  "candidatas": [],
+  "termo": "File:First flight2.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:First flight2.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/First_flight2.jpg/1920px-First_flight2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:First_flight2.jpg",
+    "lic": "Public domain",
+    "autor": "John T. Daniels",
+    "w": 6603,
+    "h": 4280
+   }
+  ],
   "recusadas": []
  },
  "h-amundsen-1911": {
-  "termo": "Amundsen South Pole 1911",
-  "candidatas": [],
+  "termo": "Polheim Amundsen 1911",
+  "candidatas": [
+   {
+    "titulo": "File:Scotts Gruppe am Polheim-Zelt Amundsens.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Scotts_Gruppe_am_Polheim-Zelt_Amundsens.jpg/1920px-Scotts_Gruppe_am_Polheim-Zelt_Amundsens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Scotts_Gruppe_am_Polheim-Zelt_Amundsens.jpg",
+    "lic": "Public domain",
+    "autor": "Henry Bowers",
+    "w": 2795,
+    "h": 1959
+   },
+   {
+    "titulo": "File:Ein entsetzlicher Ort.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Ein_entsetzlicher_Ort.jpg/1920px-Ein_entsetzlicher_Ort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ein_entsetzlicher_Ort.jpg",
+    "lic": "Public domain",
+    "autor": "Edward Wilson",
+    "w": 2813,
+    "h": 2001
+   }
+  ],
   "recusadas": []
  },
  "40fe21ecc3": {
-  "termo": "Lake Superior Marquette shore",
-  "candidatas": [
-   {
-    "titulo": "File:Marquette Exploring Shores of Lake Superior.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Marquette_Exploring_Shores_of_Lake_Superior.jpg/1920px-Marquette_Exploring_Shores_of_Lake_Superior.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Marquette_Exploring_Shores_of_Lake_Superior.jpg",
-    "lic": "Public domain",
-    "autor": "Dewey Albinson",
-    "w": 1978,
-    "h": 750
-   },
-   {
-    "titulo": "File:Dewey Albinson, \"Marquette Exploring Shores of Lake Superior,\" U.S. Post Office and Courthouse, Marquette, MI.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Dewey_Albinson%2C_%22Marquette_Exploring_Shores_of_Lake_Superior%2C%22_U.S._Post_Office_and_Courthouse%2C_Marquette%2C_MI.jpg/1920px-Dewey_Albinson%2C_%22Marquette_Exploring_Shores_of_Lake_Superior%2C%22_U.S._Post_Office_and_Courthouse%2C_Marquette%2C_MI.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Dewey_Albinson,_%22Marquette_Exploring_Shores_of_Lake_Superior,%22_U.S._Post_Office_and_Courthouse,_Marquette,_MI.jpg",
-    "lic": "Public domain",
-    "autor": "Unknown photographer",
-    "w": 6964,
-    "h": 5431
-   },
-   {
-    "titulo": "File:Sketch of the Shore Line of Lake Superior Showing the Position of Marquette, Michigan - DPLA - c0bc258283c383a0837a0408a69d5723.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Sketch_of_the_Shore_Line_of_Lake_Superior_Showing_the_Position_of_Marquette%2C_Michigan_-_DPLA_-_c0bc258283c383a0837a0408a69d5723.jpg/1920px-Sketch_of_the_Shore_Line_of_Lake_Superior_Showing_the_Position_of_Marquette%2C_Michigan_-_DPLA_-_c0bc258283c383a0837a0408a69d5723.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Sketch_of_the_Shore_Line_of_Lake_Superior_Showing_the_Position_of_Marquette,_Michigan_-_DPLA_-_c0bc258283c383a0837a0408a69d5723.jpg",
-    "lic": "Public domain",
-    "autor": "War Department. Office of the Chief of Engineers. 1818-9/18/1947",
-    "w": 4448,
-    "h": 3342
-   },
-   {
-    "titulo": "File:View on the shore, Bay of Marquette, by Carbutt, John, 1832-1905.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/View_on_the_shore%2C_Bay_of_Marquette%2C_by_Carbutt%2C_John%2C_1832-1905.jpg/1920px-View_on_the_shore%2C_Bay_of_Marquette%2C_by_Carbutt%2C_John%2C_1832-1905.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:View_on_the_shore,_Bay_of_Marquette,_by_Carbutt,_John,_1832-1905.jpg",
-    "lic": "Public domain",
-    "autor": "Carbutt, John, 1832-1905 -- Photographer",
-    "w": 2737,
-    "h": 1358
-   }
-  ],
-  "recusadas": [
-   [
-    "File:Henry B. Smith - Lake Superior shipwrecks.jpg",
-    "largura 592"
-   ],
-   [
-    "File:Granot Loma.jpg",
-    "largura 800"
-   ],
-   [
-    "File:A lake tour to picturesque Mackinac via the D. and C (1890) (14577461898).jpg",
-    "licença No restrictions"
-   ],
-   [
-    "File:A lake tour to picturesque Mackinac via the D. and C (1890) (14764172325).jpg",
-    "licença No restrictions"
-   ],
-   [
-    "File:Picturesque America; or, The land we live in. A delineation by pen and pencil of the mountains, rivers, lakes, forests, water-falls, shores, cañons, valleys, cities, and other picturesque features of (14763972475).jpg",
-    "licença No restrictions"
-   ],
-   [
-    "File:Michigan official directory and legislative manual for the years (1903) (14763128795).jpg",
-    "licença No restrictions"
-   ],
-   [
-    "File:John Stine Stands above the Engine of the Freighter \"Indiana\".jpg",
-    "largura 630"
-   ],
-   [
-    "File:Martin Burke and Lisa Mibach Write Report on the Rudder of the Freighter \"Indiana\".jpg",
-    "largura 485"
-   ],
-   [
-    "File:Surface geology and agricultural conditions of Michigan (1917) (14782554122).jpg",
-    "licença No restrictions"
-   ],
-   [
-    "File:The North and West illustrated for tourist, business and pleasure travel - The popular resorts of California, Nevada, Idaho, Montana, Utah, Wyoming, Colorado, Nebraska, Dakota, Iowa, Illinois, (14562227208).jpg",
-    "licença No restrictions"
-   ],
-   [
-    "File:Annual Reports of the Department of the Interior for the Fiscal Year Ended June 30, 1900-Twenty-First Annual Report of the United States Geological Society (1901) (14781440601).jpg",
-    "licença No restrictions"
-   ]
-  ]
+  "termo": "Lake Superior waves storm",
+  "candidatas": [],
+  "recusadas": []
  },
  "01b5c1c2d9": {
-  "termo": "rhodolith",
+  "termo": "File:Sargassum and Kelp.jpg",
   "candidatas": [
    {
     "titulo": "File:Sargassum and Kelp.jpg",
@@ -197,64 +84,12 @@
     "autor": "California Sea Grant",
     "w": 3456,
     "h": 4608
-   },
-   {
-    "titulo": "File:Climate change stressors and rhodolith holobiont fitness.webp",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Climate_change_stressors_and_rhodolith_holobiont_fitness.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Climate_change_stressors_and_rhodolith_holobiont_fitness.webp",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Giselle S. Cavalcanti, Priya Shukla, Megan Morris, Bárbara Ribeiro, Mariah Foley",
-    "w": 1418,
-    "h": 719
-   },
-   {
-    "titulo": "File:Rhodolith bed physiognomy impacted by warmer and more acidified waters.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Rhodolith_bed_physiognomy_impacted_by_warmer_and_more_acidified_waters.jpg/1920px-Rhodolith_bed_physiognomy_impacted_by_warmer_and_more_acidified_waters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Rhodolith_bed_physiognomy_impacted_by_warmer_and_more_acidified_waters.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Horta, P.A., Riul, P., Amado Filho, G.M., Gurgel, C.F.D., Berchez, F., Nunes, J.",
-    "w": 2324,
-    "h": 2975
-   },
-   {
-    "titulo": "File:Messinian rhodolith top.JPG",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Messinian_rhodolith_top.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Messinian_rhodolith_top.JPG",
-    "lic": "CC BY-SA 3.0",
-    "autor": "Verisimilus",
-    "w": 1404,
-    "h": 1194
    }
   ],
-  "recusadas": [
-   [
-    "File:Rhodoliths (10.3897-zookeys.1032.63431) Figure 4.jpg",
-    "figura/mapa/pintura"
-   ],
-   [
-    "File:Communities found in rhodolith beds.jpg",
-    "largura 900"
-   ],
-   [
-    "File:Hydrolithon reinboldii - characteristic mauve coloured rhodolith in Fiji (7341794518).jpg",
-    "largura 718"
-   ],
-   [
-    "File:Benthic microhabitats (10.7717-peerj.10531) Figure 4.png",
-    "figura/mapa/pintura"
-   ],
-   [
-    "File:Macroalgae (10.3897-BDJ.12.e122350) Figure 1.jpg",
-    "figura/mapa/pintura"
-   ],
-   [
-    "File:Rhodolitica occulta (10.3897-zookeys.1032.63431) Figure 2.jpg",
-    "figura/mapa/pintura"
-   ]
-  ]
+  "recusadas": []
  },
  "11c72ec59b": {
-  "termo": "Monte Fitz Roy",
+  "termo": "File:Fitz Roy framed trees (colour balans).jpg",
   "candidatas": [
    {
     "titulo": "File:Fitz Roy framed trees (colour balans).jpg",
@@ -264,53 +99,17 @@
     "autor": "Jenny Mealing (colour balans adjusted by Lycaon)",
     "w": 2304,
     "h": 3072
-   },
-   {
-    "titulo": "File:Monte Fitz Roy - Parque Nacional Los Glaciares - panoramio (1).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Monte_Fitz_Roy_-_Parque_Nacional_Los_Glaciares_-_panoramio_%281%29.jpg/1920px-Monte_Fitz_Roy_-_Parque_Nacional_Los_Glaciares_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Monte_Fitz_Roy_-_Parque_Nacional_Los_Glaciares_-_panoramio_(1).jpg",
-    "lic": "CC BY-SA 3.0",
-    "autor": "littletroll",
-    "w": 4493,
-    "h": 2066
-   },
-   {
-    "titulo": "File:Caltén, Monte Fitz Roy - Argentina.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Calt%C3%A9n%2C_Monte_Fitz_Roy_-_Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Calt%C3%A9n,_Monte_Fitz_Roy_-_Argentina.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Chreownl",
-    "w": 1366,
-    "h": 768
-   },
-   {
-    "titulo": "File:Monte Fitz Roy, Patagonia - Argentina.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Monte_Fitz_Roy%2C_Patagonia_-_Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Monte_Fitz_Roy,_Patagonia_-_Argentina.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Chreownl",
-    "w": 1366,
-    "h": 768
    }
   ],
-  "recusadas": [
-   [
-    "File:Monte Fitz Roy.jpg",
-    "largura 800"
-   ],
-   [
-    "File:Fitz Roy, amanecer 1994 04.jpg",
-    "largura 995"
-   ]
-  ]
+  "recusadas": []
  },
  "5f1627b64b": {
-  "termo": "scuba diver fish school",
+  "termo": "scuba diver",
   "candidatas": [],
   "recusadas": []
  },
  "f6aa6395ef": {
-  "termo": "Baja California peninsula from space",
+  "termo": "File:The Gulf of California separates mainland Mexico from the Baja California Peninsula (iss073e0865795).jpg",
   "candidatas": [
    {
     "titulo": "File:The Gulf of California separates mainland Mexico from the Baja California Peninsula (iss073e0865795).jpg",
@@ -320,52 +119,12 @@
     "autor": "NASA Johnson Space Center",
     "w": 5504,
     "h": 8256
-   },
-   {
-    "titulo": "File:Baja peninsula (mexico) 250m.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Baja_peninsula_%28mexico%29_250m.jpg/1920px-Baja_peninsula_%28mexico%29_250m.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Baja_peninsula_(mexico)_250m.jpg",
-    "lic": "Public domain",
-    "autor": "autor desconhecido",
-    "w": 3600,
-    "h": 4800
-   },
-   {
-    "titulo": "File:Pacific Ocean near the Baja California Peninsula (34716279002).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Pacific_Ocean_near_the_Baja_California_Peninsula_%2834716279002%29.jpg/1920px-Pacific_Ocean_near_the_Baja_California_Peninsula_%2834716279002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Pacific_Ocean_near_the_Baja_California_Peninsula_(34716279002).jpg",
-    "lic": "CC BY 2.0",
-    "autor": "Antti Lipponen",
-    "w": 7074,
-    "h": 4898
-   },
-   {
-    "titulo": "File:Fire on Baja California Peninsula (MODIS 2021-01-18).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Fire_on_Baja_California_Peninsula_%28MODIS_2021-01-18%29.jpg/1920px-Fire_on_Baja_California_Peninsula_%28MODIS_2021-01-18%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Fire_on_Baja_California_Peninsula_(MODIS_2021-01-18).jpg",
-    "lic": "Public domain",
-    "autor": "MODIS Land Rapid Response Team, NASA GSFC",
-    "w": 2008,
-    "h": 1555
    }
   ],
-  "recusadas": [
-   [
-    "File:STS099-706-089 - STS-099 - Earth observations of the Baja Peninsula taken from OV-105 during STS-99 - DPLA - 3ecd401a7e73031750ad3dfe17340d8d.jpg",
-    "largura 640"
-   ],
-   [
-    "File:STS099-706-087 - STS-099 - Earth observations of the Baja Peninsula taken from OV-105 during STS-99 - DPLA - 4fac5a4ef4468880e82a8dc9df7edb49.jpg",
-    "largura 640"
-   ],
-   [
-    "File:STS099-706-088 - STS-099 - Earth observations of the Baja Peninsula taken from OV-105 during STS-99 - DPLA - 9a1897acea369b9056fcd51c8e2c303a.jpg",
-    "largura 640"
-   ]
-  ]
+  "recusadas": []
  },
  "ed5c717333": {
-  "termo": "Dragonfly Titan rotorcraft",
+  "termo": "File:Dragonfly-landing.png",
   "candidatas": [
    {
     "titulo": "File:Dragonfly-landing.png",
@@ -375,60 +134,12 @@
     "autor": "NASA/JHU-APL",
     "w": 1920,
     "h": 1080
-   },
-   {
-    "titulo": "File:Dragonfly spacecraft components.png",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Dragonfly_spacecraft_components.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Dragonfly_spacecraft_components.png",
-    "lic": "Public domain",
-    "autor": "NASA/JHUAPL/AGU",
-    "w": 1366,
-    "h": 510
-   },
-   {
-    "titulo": "File:Dragonfly Concept Art 2024.webp",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/3/31/Dragonfly_Concept_Art_2024.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Dragonfly_Concept_Art_2024.webp",
-    "lic": "Public domain",
-    "autor": "Steve Gribben/NASA/Johns Hopkins APL",
-    "w": 1536,
-    "h": 972
-   },
-   {
-    "titulo": "File:2026-05-12-Dragonfly Suspended Tap Test in VTL-8415.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/2026-05-12-Dragonfly_Suspended_Tap_Test_in_VTL-8415.jpg/1920px-2026-05-12-Dragonfly_Suspended_Tap_Test_in_VTL-8415.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:2026-05-12-Dragonfly_Suspended_Tap_Test_in_VTL-8415.jpg",
-    "lic": "Public domain",
-    "autor": "NASA/Johns Hopkins APL/Ed Whitman",
-    "w": 3000,
-    "h": 1999
    }
   ],
-  "recusadas": [
-   [
-    "File:Boarding-pass-Send your name to Titan on Dragonfly.jpg",
-    "figura/mapa/pintura"
-   ],
-   [
-    "File:Dragonfly spacecraft landing.png",
-    "largura 985"
-   ],
-   [
-    "File:Selk crater on Titan.jpg",
-    "largura 840"
-   ],
-   [
-    "File:Wonderwall Color.jpg",
-    "largura 173"
-   ],
-   [
-    "File:Lrc-2022-b701 p-03161.jpg",
-    "largura 985"
-   ]
-  ]
+  "recusadas": []
  },
  "0fbd8fcf87": {
-  "termo": "Broad Peak",
+  "termo": "File:7 15 BroadPeak.jpg",
   "candidatas": [
    {
     "titulo": "File:7 15 BroadPeak.jpg",
@@ -438,39 +149,12 @@
     "autor": "Kogo",
     "w": 1194,
     "h": 768
-   },
-   {
-    "titulo": "File:Broad Peak MWitkowska.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Broad_Peak_MWitkowska.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Broad_Peak_MWitkowska.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Monika Witkowska",
-    "w": 1037,
-    "h": 778
-   },
-   {
-    "titulo": "File:Broad Peak in July 2006.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Broad_Peak_in_July_2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Broad_Peak_in_July_2006.jpg",
-    "lic": "CC BY 3.0",
-    "autor": "Svy123",
-    "w": 1600,
-    "h": 1200
-   },
-   {
-    "titulo": "File:Sommet du Broad Peak (8051m).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sommet_du_Broad_Peak_%288051m%29.jpg/1920px-Sommet_du_Broad_Peak_%288051m%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Sommet_du_Broad_Peak_(8051m).jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Antoinepara",
-    "w": 2704,
-    "h": 1520
    }
   ],
   "recusadas": []
  },
  "07ee247a4e": {
-  "termo": "narwhal Monodon monoceros",
+  "termo": "File:Pod Monodon monoceros.jpg",
   "candidatas": [
    {
     "titulo": "File:Pod Monodon monoceros.jpg",
@@ -480,64 +164,12 @@
     "autor": "Dr. Kristin Laidre, Polar Science Center, UW NOAA/OAR/OER",
     "w": 2801,
     "h": 1449
-   },
-   {
-    "titulo": "File:Monodon monoceros (cranio Narvalo, Narwhal skull), museo di Bologna.JPG",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Monodon_monoceros_%28cranio_Narvalo%2C_Narwhal_skull%29%2C_museo_di_Bologna.JPG/1920px-Monodon_monoceros_%28cranio_Narvalo%2C_Narwhal_skull%29%2C_museo_di_Bologna.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Monodon_monoceros_(cranio_Narvalo,_Narwhal_skull),_museo_di_Bologna.JPG",
-    "lic": "CC BY-SA 3.0",
-    "autor": "Marco Vinci",
-    "w": 4320,
-    "h": 3240
-   },
-   {
-    "titulo": "File:Horn of the narwhal (Monodon monoceros), or horn of the unic Wellcome V0018439.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Horn_of_the_narwhal_%28Monodon_monoceros%29%2C_or_horn_of_the_unic_Wellcome_V0018439.jpg/1920px-Horn_of_the_narwhal_%28Monodon_monoceros%29%2C_or_horn_of_the_unic_Wellcome_V0018439.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Horn_of_the_narwhal_(Monodon_monoceros),_or_horn_of_the_unic_Wellcome_V0018439.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "autor desconhecido",
-    "w": 4500,
-    "h": 1064
-   },
-   {
-    "titulo": "File:Monodon monoceros pod.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Monodon_monoceros_pod.jpg/1920px-Monodon_monoceros_pod.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Monodon_monoceros_pod.jpg",
-    "lic": "Public domain",
-    "autor": "Dr. Kristin Laidre, Polar Science Center, UW NOAA/OAR/OER",
-    "w": 2197,
-    "h": 1742
    }
   ],
-  "recusadas": [
-   [
-    "File:EB1911 Cetacea - Fig. 8.—Upper surface of the Skull of male Narwhal (Monodon monoceros).jpg",
-    "largura 174"
-   ],
-   [
-    "File:A polar bear (Ursus maritimus) scavenging a narwhal whale (Monodon monoceros) carcass - journal.pone.0060797.g001-A.png",
-    "figura/mapa/pintura"
-   ],
-   [
-    "File:FMIB 34111 Monodon monoceros Linne Narwhal.jpeg",
-    "largura 653"
-   ],
-   [
-    "File:Monodon monoceros range in ak.png",
-    "figura/mapa/pintura"
-   ],
-   [
-    "File:Em - Monodon monoceros 1.jpg",
-    "largura 800"
-   ],
-   [
-    "File:Em - Monodon monoceros 2.jpg",
-    "largura 800"
-   ]
-  ]
+  "recusadas": []
  },
  "4d4323725d": {
-  "termo": "Belize Barrier Reef coral",
+  "termo": "File:Belize Barrier Reef - 55444838772.jpg",
   "candidatas": [
    {
     "titulo": "File:Belize Barrier Reef - 55444838772.jpg",
@@ -547,45 +179,28 @@
     "autor": "xiquinhosilva",
     "w": 3000,
     "h": 2000
-   },
-   {
-    "titulo": "File:Belize Barrier Reef - 55444838217.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Belize_Barrier_Reef_-_55444838217.jpg/1920px-Belize_Barrier_Reef_-_55444838217.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Belize_Barrier_Reef_-_55444838217.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "xiquinhosilva",
-    "w": 2000,
-    "h": 3000
-   },
-   {
-    "titulo": "File:Belize Barrier Reef - 55445965394.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Belize_Barrier_Reef_-_55445965394.jpg/1920px-Belize_Barrier_Reef_-_55445965394.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Belize_Barrier_Reef_-_55445965394.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "xiquinhosilva",
-    "w": 3000,
-    "h": 2000
-   },
-   {
-    "titulo": "File:Belize Barrier Reef - 55445964784.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Belize_Barrier_Reef_-_55445964784.jpg/1920px-Belize_Barrier_Reef_-_55445964784.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Belize_Barrier_Reef_-_55445964784.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "xiquinhosilva",
-    "w": 3000,
-    "h": 2000
    }
   ],
   "recusadas": []
  },
  "a998f36bd4": {
-  "termo": "Panthera pardus delacouri",
+  "termo": "Indochinese leopard",
   "candidatas": [],
   "recusadas": []
  },
  "4436ce95d6": {
-  "termo": "Kangchenjunga",
-  "candidatas": [],
+  "termo": "File:Kangchenjunga, India.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Kangchenjunga, India.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/57/Kangchenjunga%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Kangchenjunga,_India.jpg",
+    "lic": "CC BY 2.0",
+    "autor": "My Discovery",
+    "w": 1024,
+    "h": 683
+   }
+  ],
   "recusadas": []
  },
  "de39b53619": {
@@ -604,7 +219,7 @@
   "recusadas": []
  },
  "eb32caf762": {
-  "termo": "Tatra mountains winter",
+  "termo": "File:Tatra mountains western side 2.jpg",
   "candidatas": [
    {
     "titulo": "File:Tatra mountains western side 2.jpg",
@@ -614,142 +229,13 @@
     "autor": "Piotr J",
     "w": 2048,
     "h": 1536
-   },
-   {
-    "titulo": "File:Winter in Tatry Mountains - Poland.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Winter_in_Tatry_Mountains_-_Poland.jpg/1920px-Winter_in_Tatry_Mountains_-_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Winter_in_Tatry_Mountains_-_Poland.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Radek Kucharski",
-    "w": 7952,
-    "h": 4473
-   },
-   {
-    "titulo": "File:Winter in Tatras, Poland (55156292085).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Winter_in_Tatras%2C_Poland_%2855156292085%29.jpg/1920px-Winter_in_Tatras%2C_Poland_%2855156292085%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Winter_in_Tatras,_Poland_(55156292085).jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Radek Kucharski from Warsaw, Poland",
-    "w": 5304,
-    "h": 6584
-   },
-   {
-    "titulo": "File:Stanisław Witkiewicz - Winter landscape from the Tatra Mountains - MP 720 - National Museum in Warsaw.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Stanis%C5%82aw_Witkiewicz_-_Winter_landscape_from_the_Tatra_Mountains_-_MP_720_-_National_Museum_in_Warsaw.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Stanis%C5%82aw_Witkiewicz_-_Winter_landscape_from_the_Tatra_Mountains_-_MP_720_-_National_Museum_in_Warsaw.jpg",
-    "lic": "Public domain",
-    "autor": "Stanisław Witkiewicz",
-    "w": 1607,
-    "h": 2500
    }
   ],
-  "recusadas": [
-   [
-    "File:Witkiewicz Winter landscape.jpg",
-    "largura 481"
-   ],
-   [
-    "File:Stefan Filipkiewicz - Góry – pejzaż tatrzański zimą.jpg",
-    "largura 789"
-   ]
-  ]
+  "recusadas": []
  },
  "92179a827a": {
-  "termo": "Roman Space Telescope",
-  "candidatas": [
-   {
-    "titulo": "File:Scheme of Roman Space Telescope.png",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Scheme_of_Roman_Space_Telescope.png/1920px-Scheme_of_Roman_Space_Telescope.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Scheme_of_Roman_Space_Telescope.png",
-    "lic": "Public domain",
-    "autor": "NASA",
-    "w": 1972,
-    "h": 1168
-   },
-   {
-    "titulo": "File:Dr. Nancy Roman - GPN-2002-000212.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Dr._Nancy_Roman_-_GPN-2002-000212.jpg/1920px-Dr._Nancy_Roman_-_GPN-2002-000212.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Dr._Nancy_Roman_-_GPN-2002-000212.jpg",
-    "lic": "Public domain",
-    "autor": "NASA",
-    "w": 2946,
-    "h": 2278
-   },
-   {
-    "titulo": "File:High-Gain Antenna for Roman Space Telescope.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/41/High-Gain_Antenna_for_Roman_Space_Telescope.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:High-Gain_Antenna_for_Roman_Space_Telescope.jpg",
-    "lic": "Public domain",
-    "autor": "Chris Gunn",
-    "w": 1041,
-    "h": 1301
-   },
-   {
-    "titulo": "File:Optical Telescope Assembly for the Roman Space Telescope.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Optical_Telescope_Assembly_for_the_Roman_Space_Telescope.jpg/1920px-Optical_Telescope_Assembly_for_the_Roman_Space_Telescope.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Optical_Telescope_Assembly_for_the_Roman_Space_Telescope.jpg",
-    "lic": "Public domain",
-    "autor": "NASA/Chris Gunn",
-    "w": 3916,
-    "h": 4870
-   }
-  ],
-  "recusadas": [
-   [
-    "File:Roman phatSIM context annotated.jpg",
-    "figura/mapa/pintura"
-   ],
-   [
-    "File:Roman Sep2019 noBG small.png",
-    "largura 561"
-   ]
-  ]
- },
- "3cc2202b04": {
-  "termo": "limestone cave interior",
-  "candidatas": [
-   {
-    "titulo": "File:Ice formations and icicles on limestone cave at Keila-Joa.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Ice_formations_and_icicles_on_limestone_cave_at_Keila-Joa.jpg/1920px-Ice_formations_and_icicles_on_limestone_cave_at_Keila-Joa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Ice_formations_and_icicles_on_limestone_cave_at_Keila-Joa.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Wiki Asmah",
-    "w": 3024,
-    "h": 4032
-   },
-   {
-    "titulo": "File:Photo Caudano Caves. Two speleologists exploring the interior of the cavity, rich in limestone formations 1957 - Touring Club Italiano 07 0460.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/52/Photo_Caudano_Caves._Two_speleologists_exploring_the_interior_of_the_cavity%2C_rich_in_limestone_formations_1957_-_Touring_Club_Italiano_07_0460.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Photo_Caudano_Caves._Two_speleologists_exploring_the_interior_of_the_cavity,_rich_in_limestone_formations_1957_-_Touring_Club_Italiano_07_0460.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Unknown authorUnknown author",
-    "w": 1509,
-    "h": 1537
-   },
-   {
-    "titulo": "File:Otaki Limestone Cave.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Otaki_Limestone_Cave.jpg/1920px-Otaki_Limestone_Cave.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Otaki_Limestone_Cave.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "ブルーノ・プラス",
-    "w": 3648,
-    "h": 2736
-   },
-   {
-    "titulo": "File:Dixon Cave (Mammoth Cave National Park, Kentucky, USA) 2 (8329376001).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Dixon_Cave_%28Mammoth_Cave_National_Park%2C_Kentucky%2C_USA%29_2_%288329376001%29.jpg/1920px-Dixon_Cave_%28Mammoth_Cave_National_Park%2C_Kentucky%2C_USA%29_2_%288329376001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Dixon_Cave_(Mammoth_Cave_National_Park,_Kentucky,_USA)_2_(8329376001).jpg",
-    "lic": "CC BY 2.0",
-    "autor": "James St. John",
-    "w": 4000,
-    "h": 3000
-   }
-  ],
-  "recusadas": [
-   [
-    "File:Coxs cave Cheddar Gorge.jpg",
-    "largura 640"
-   ]
-  ]
+  "termo": "Roman Space Telescope mirror",
+  "candidatas": [],
+  "recusadas": []
  }
 }
