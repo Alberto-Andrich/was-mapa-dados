@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 18h54",
+ "versao": "2026-12-20 18h57",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -986,6 +986,89 @@
    "arq": "6b08dfb8f8515d17f740a843_rae-retrato",
    "pos": "0.2% 50.6%",
    "z": 1.104
+  },
+  {
+   "id": "k2tr3z",
+   "pag": [
+    "/world/great-explorers-rivers-and-great-descents",
+    "/world/grandes-exploradores-rios-e-grandes-descidas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b081229168a87bd5edc5998_hs-retrato",
+   "pos": "34% 80%"
+  },
+  {
+   "id": "2jqt2r",
+   "pag": [
+    "/world/great-explorers-rivers-and-great-descents",
+    "/world/grandes-exploradores-rios-e-grandes-descidas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b08122913473cef8c1afe43_jq-retrato",
+   "pos": "50% 49.2%"
+  },
+  {
+   "id": "92hccw",
+   "pag": [
+    "/world/great-explorers-rivers-and-great-descents",
+    "/world/grandes-exploradores-rios-e-grandes-descidas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b079c71cf7290105a3bc248_pt-retrato",
+   "pos": "1.2% 100%",
+   "z": 1.131
+  },
+  {
+   "id": "bewxu1",
+   "pag": [
+    "/world/great-explorers-rivers-and-great-descents",
+    "/world/grandes-exploradores-rios-e-grandes-descidas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b081eb45d4b717496a1d607_dl-retrato",
+   "pos": "50% 60.5%"
+  },
+  {
+   "id": "xtwthf",
+   "pag": [
+    "/world/great-explorers-rivers-and-great-descents",
+    "/world/grandes-exploradores-rios-e-grandes-descidas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b081eb4a358840d1064c071_hs-retrato",
+   "pos": "50% 50%"
+  },
+  {
+   "id": "lmgz74",
+   "pag": [
+    "/world/great-explorers-rivers-and-great-descents",
+    "/world/grandes-exploradores-rios-e-grandes-descidas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b07557ab0419839303371ce_cdr-retrato",
+   "pos": "50% 44.5%"
+  },
+  {
+   "id": "5mpm38",
+   "pag": [
+    "/world/great-explorers-jungles-and-rainforests",
+    "/world/grandes-exploradores-selvas-e-florestas-tropicais"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b079c71cf7290105a3bc248_pt-retrato",
+   "pos": "0.8% 83.4%",
+   "z": 1.188
+  },
+  {
+   "id": "hq2chs",
+   "pag": [
+    "/world/great-explorers-jungles-and-rainforests",
+    "/world/grandes-exploradores-selvas-e-florestas-tropicais"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b075b84a0c7def6f1d98dff_hum-retrato",
+   "pos": "100% 100%",
+   "z": 1.124
   }
  ]
 }

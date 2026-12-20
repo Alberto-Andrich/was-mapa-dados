@@ -4,6 +4,14 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 (colado) | hq2chs | /world/great-explorers-jungles-and-rainforests | Alexander von Humboldt | 100% 100%, zoom 1,124, só aqui | regras.json, espelho |
+| 20/12 (colado) | 5mpm38 | /world/great-explorers-jungles-and-rainforests | Pedro Teixeira | 0,8% 83,4%, zoom 1,188, só aqui | regras.json, espelho |
+| 20/12 (colado) | lmgz74 | /world/great-explorers-rivers-and-great-descents | Henri Coudreau (antes 'contain') | 50% 44,5%, só aqui | regras.json, espelho |
+| 20/12 (colado) | xtwthf | /world/great-explorers-rivers-and-great-descents | Henry Morton Stanley (antes 'contain') | 50% 50%, só aqui | regras.json, espelho |
+| 20/12 (colado) | bewxu1 | /world/great-explorers-rivers-and-great-descents | David Livingstone | 50% 60,5%, só aqui | regras.json, espelho |
+| 20/12 (colado) | 92hccw | /world/great-explorers-rivers-and-great-descents | Pedro Teixeira | 1,2% 100%, zoom 1,131, só aqui | regras.json, espelho |
+| 20/12 (colado) | 2jqt2r | /world/great-explorers-rivers-and-great-descents | Jacques Cartier | 50% 49,2%, só aqui | regras.json, espelho |
+| 20/12 (colado) | k2tr3z | /world/great-explorers-rivers-and-great-descents | Hernando de Soto | 34% 80%, só aqui | regras.json, espelho |
 | 20/12 (colado) | c6wj07 | /world/great-explorers-poles | John Rae | 0,2% 50,6%, zoom 1,104, só aqui | regras.json, espelho |
 | 20/12 (colado) | nacc5h | /world/great-explorers-poles | Vivian Fuchs (antes 'contain') | 46,3% 36,1%, zoom 1,048, só aqui | regras.json, espelho |
 | 20/12 (colado) | up1g3l | /world/great-explorers-poles | Frank Hurley (antes 'contain') | 50,3% 4,7%, só aqui | regras.json, espelho |
