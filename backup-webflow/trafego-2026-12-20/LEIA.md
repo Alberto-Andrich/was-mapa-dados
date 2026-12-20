@@ -50,3 +50,18 @@ Colar `mapa-da-aventura-head-antes.html` e `mapa-da-aventura-footer-antes.html` 
 - Page Views e Sessions: "–" (sem Analyze).
 - Cobrança (ajuda do Webflow): 1º mês acima do limite não é cobrado ("surge protection"); se o 2º mês seguido (4/1–3/2/2027) também passar de 50 GB, o plano é promovido automaticamente e cobrado.
 - Código do site (head + rodapé) = ~26 KB, repetido em cada página (maior parte comentários).
+
+## Tráfego dia a dia (print do Alberto, 09h21; dias em UTC)
+| Dia | GB | | Dia | GB |
+|---|---|---|---|---|
+| 04/12 | 10,11 | | 13/12 | 9,92 |
+| 05/12 | 24,37 | | 14/12 | 31,73 |
+| 06/12 | 14,23 | | 15/12 | 37,72 |
+| 07/12 | 11,21 | | 16/12 | 26,75 |
+| 08/12 | 2,86 | | 17/12 | 23,52 |
+| 09/12 | 2,34 | | 18/12 | 18,00 |
+| 10/12 | 1,50 | | 19/12 | 23,78 |
+| 11/12 | 1,00 | | 20/12 | 5,15 (até 12h12 UTC, parcial) |
+| 12/12 | 1,15 | | | |
+- Duas ondas: 4–7/12 (~60 GB) e 13–19/12 (~172 GB). Em 8–12/12 o site gastou ~1–3 GB/dia, apesar de 97 commits em 11/12 e 96 em 12/12: o gasto NÃO acompanha o ritmo do nosso trabalho (19/12, com 525 commits, gastou o mesmo que 17/12, com 152) → sinal de robôs externos.
+- 20/12: 5,15 GB em ~12 h (ritmo ~10 GB/dia), quase todo ANTES das medidas das 08h–09h10 (Brasília) fazerem efeito. Medir de novo em 21 e 22/12.
