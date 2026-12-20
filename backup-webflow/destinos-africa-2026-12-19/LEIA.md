@@ -190,3 +190,12 @@ Nigéria, Camarões e Guiné (conferir o nível da Guiné, dica 125); depois San
 
 ## Próximos (depois do chat 49)
 Camarões (`e44.py`, modo guerra/alerta: conferir o nível), Guiné (conferir o nível, dica 125); depois Santa Helena, Mayotte e Saara Ocidental.
+
+## Camarões, 19/12 (chat WAS Inicial 50), espelho publicado 23h01
+- **Camarões**, `6b2735b780ed56f6dc3aa005`, slug `cameroon`; foto `6b2735b680ed56f6dc3a9ffe` (Les chutes de la Lobe, Ritzylaura, CC BY-SA 4.0; entrou já na criação). Candidatas: Mount Cameroon Sunset (Dotcsm), Moody sunrise in Rhumsiki (pessoas pequenas ao fundo), Mount Cameroon on a sunny day 01 (telhados na frente). Buscas `perfil-cs-cm-*` (monte, lobe, rhumsiki, dja, foumban, limbe).
+- **Avisos (1 WebSearch, 19/12):** EUA **nível 2** "tome cuidado redobrado" (aviso de 15/5/2026), com **Noroeste, Sudoeste e Extremo Norte no nível 4**; Reino Unido: contra toda viagem ao Noroeste, a quase todo o Extremo Norte (exceto arredores de Maroua), a Bakassi e às faixas de 40 km das fronteiras com a Nigéria e a RCA; **Canadá** (no lugar da Austrália, que a busca não trouxe): alto grau de cautela. **Avaliação (dicas 129 e 140):** não é guerra aberta nem alerta máximo nacional, e o nível é mais baixo que o da Nigéria → estrutura do modo guerra com texto de **alerta regional** ("Tenha cuidado redobrado em Camarões e não vá às regiões em alerta máximo"; Turismo "possível com cautela; três regiões em alerta máximo").
+- Exploradora ligada: Mary Kingsley (subiu o monte Camarões em 1895). Alternativas: Pico Basilé, Loango, Odzala-Kokoua. Parecidos: Kilimanjaro, Manu, Capadócia, Cataratas Vitória. País `["cm"]`. `e44.py`.
+- Corpos gravados por mim, um locale por vez. Conferido no Chrome: escuro 0 textos baixos; claro só os créditos brancos dos cards-link (falso positivo). Mini mapa montado (753 px; mede 63 px antes de rolar até ele). EN/ES/FR 200. 404 de cache no `?w=5050` logo após publicar; ok no `?w=50501` ~2 min depois. Tema voltou ao escuro; aba fechada. Desfazer: `unpublish_collection_items` com o id. Nunca apagar.
+
+## Próximos (depois do chat 50)
+Guiné (conferir o nível, dica 125: se for nível 2, gerador comum `e33.py`); depois Santa Helena e Mayotte (gerador comum) e o Saara Ocidental (nome neutro).
