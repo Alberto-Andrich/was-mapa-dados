@@ -1,4 +1,4 @@
-/* burocracia-1.0.3 (20/12/2026, chat 56, pedido do Alberto 11h31): contraste dos botões do mapa no tema claro (ícones e "Plano" legíveis), painel ao lado do mapa (embaixo no celular) com o resumo do passaporte e o país tocado; o toque no mapa mostra o resumo em vez de sair da página. Antes: 1.0.2. */
+/* burocracia-1.0.3 (20/12/2026, chat 56, pedido do Alberto 11h31): contraste dos botões do mapa no tema claro (ícones e "Plano" legíveis), painel ao lado do mapa (embaixo no celular) com o resumo do passaporte e o país tocado; o toque no mapa mostra o resumo em vez de sair da página. Aceita também os endereços novos em inglês (/travel-requirements, /travel-requirements-<país>, /alerts): os links seguem o endereço da página aberta. Antes: 1.0.2. */
 /* Burocracia WAS 1.0.2 (19/12/2026 23h53): = 1.0.1 + ícones da legenda e selos sempre com letra branca (no tema claro o passe automático do tema pintava o "?" de escuro sobre cinza, contraste 2,2).
    Burocracia WAS 1.0.1 (19/12/2026 23h50): = 1.0.0 + mapa enquadra os países do piloto (página) ou o país (ficha) depois da abertura do mini mapa, se a pessoa não mexeu; sem título repetido.
    Burocracia WAS 1.0.0 (19/12/2026, chat WAS Inicial 52): Serviço 2, piloto.
@@ -13,7 +13,7 @@ var BASE=(document.currentScript&&document.currentScript.src)?document.currentSc
 var AL=BASE.replace(/burocracia\/$/,'alerta/');
 var p=location.pathname,L=/^\/en(\/|$)/.test(p)?1:/^\/es(\/|$)/.test(p)?2:/^\/fr(\/|$)/.test(p)?3:0,PRE=['','/en','/es','/fr'][L];
 var LOC=['pt-BR','en-GB','es-ES','fr-FR'][L];
-var mPag=/\/burocracia\/?$/.test(p),mFic=p.match(/\/burocracia-([a-z-]+)\/?$/);
+var mPag=/\/(burocracia|travel-requirements)\/?$/.test(p),mFic=p.match(/\/(?:burocracia|travel-requirements)-([a-z-]+)\/?$/);var NOVO=/travel-requirements/.test(p);function SL(k){var s=D.p[k].slug;return NOVO?s.replace(/^burocracia-/,'travel-requirements-'):s;}
 if(!mPag&&!mFic)return;
 function T(a){return a[L];}
 var X={
@@ -137,14 +137,14 @@ function cores(){return {type:'FeatureCollection',features:(GEO.features||[]).ma
 function mapa(fig,centro){if(!window.WASmini)return;var cfg={k:'D',so:1,pts:[],sel:-1};if(centro)cfg.c=centro;
 var o=window.WASmini.monta(fig,cfg);if(!o||!o.pronto)return;
 var poe=function(){if(PNL&&document.contains(PNL))return;var fw=fig.querySelector('.wmm-fw');PNL=document.createElement('div');PNL.className='bu-pn';PNL.setAttribute('aria-live','polite');
-if(fw&&getComputedStyle(fw).display!=='none'){fw.appendChild(PNL);}else{PNL.className='bu-pn bu-pnb';fig.parentNode.insertBefore(PNL,fig.nextSibling);}painel(mFic?(Object.keys(D.p).filter(function(q){return D.p[q].slug===mFic[0].replace(/^\/|\/$/g,'');})[0]||null):null);};
+if(fw&&getComputedStyle(fw).display!=='none'){fw.appendChild(PNL);}else{PNL.className='bu-pn bu-pnb';fig.parentNode.insertBefore(PNL,fig.nextSibling);}painel(mFic?(Object.keys(D.p).filter(function(q){return SL(q)===mFic[0].replace(/^\/|\/$/g,'');})[0]||null):null);};
 o.pronto.then(poe).catch(function(){});setTimeout(poe,1500);
 Promise.all([o.pronto,jget(BASE+'paises.geojson')]).then(function(r){GEO=r[1];var map=o.map;if(!map)return;MP=map;
 var add=function(){if(map.getSource('bu'))return;map.addSource('bu',{type:'geojson',data:cores()});
 var ant=(map.getStyle().layers||[]).filter(function(l){return l.type==='symbol';})[0];
 map.addLayer({id:'bu-fill',type:'fill',source:'bu',paint:{'fill-color':['get','c'],'fill-opacity':0.72}},ant&&ant.id);
 map.addLayer({id:'bu-line',type:'line',source:'bu',paint:{'line-color':'#ffffff','line-width':1,'line-opacity':0.85}},ant&&ant.id);
-map.on('click','bu-fill',function(e){var f=e.features&&e.features[0];if(!f)return;var k=f.properties.iso;if(!D.p[k])return;if(mFic){if(D.p[k].slug!==mFic[0].replace(/^\/|\/$/g,''))location.href=PRE+'/'+D.p[k].slug+'?pass='+PS;return;}painel(k);if(PNL&&PNL.classList.contains('bu-pnb')&&PNL.scrollIntoView)PNL.scrollIntoView({block:'nearest',behavior:'smooth'});});
+map.on('click','bu-fill',function(e){var f=e.features&&e.features[0];if(!f)return;var k=f.properties.iso;if(!D.p[k])return;if(mFic){if(SL(k)!==mFic[0].replace(/^\/|\/$/g,''))location.href=PRE+'/'+SL(k)+'?pass='+PS;return;}painel(k);if(PNL&&PNL.classList.contains('bu-pnb')&&PNL.scrollIntoView)PNL.scrollIntoView({block:'nearest',behavior:'smooth'});});
 map.on('mouseenter','bu-fill',function(){map.getCanvas().style.cursor='pointer';});map.on('mouseleave','bu-fill',function(){map.getCanvas().style.cursor='';});};
 var mexeu=0;['dragstart','wheel','touchstart'].forEach(function(ev){map.getCanvasContainer().addEventListener(ev,function(){mexeu=1;},{passive:true});});
 var bb=function(fs){var w=180,s=90,e=-180,n=-90;(function v(c){if(typeof c[0]==='number'){if(c[0]<w)w=c[0];if(c[0]>e)e=c[0];if(c[1]<s)s=c[1];if(c[1]>n)n=c[1];}else c.forEach(v);})(fs.map(function(f){return f.geometry.coordinates;}));return [[w,s],[e,n]];};
@@ -153,7 +153,7 @@ if(map.isStyleLoaded())add();else map.once('load',add);setTimeout(add,2500);setT
 function pinta(){if(MP&&MP.getSource('bu')&&GEO)MP.getSource('bu').setData(cores());painel(PK);}
 var PNL=null,PK=null;
 function painel(k){PK=k||null;if(!PNL||!D)return;var h='';
-if(PK&&D.p[PK]){var x=D.p[PK].pp[PS]||{};h=(mFic?'':'<button type="button" data-pv>'+T(X.pnv)+'</button>')+'<h4><img src="'+AL+'bandeiras/'+PK+'.png" alt="">'+esc(nomeP(PK))+'</h4>'+(PK===PS.toLowerCase()?'<p>'+T(X.casa)+'</p>':selo(x.r)+(x.dias?'<p>'+T(X.estadia).replace('%d',x.dias)+(x.ext?', '+T(X.ext).replace('%d',x.ext):'')+'.</p>':''))+(mFic?'':'<p><a href="'+PRE+'/'+D.p[PK].slug+'?pass='+PS+'">'+T(X.ficha)+' →</a></p>');}
+if(PK&&D.p[PK]){var x=D.p[PK].pp[PS]||{};h=(mFic?'':'<button type="button" data-pv>'+T(X.pnv)+'</button>')+'<h4><img src="'+AL+'bandeiras/'+PK+'.png" alt="">'+esc(nomeP(PK))+'</h4>'+(PK===PS.toLowerCase()?'<p>'+T(X.casa)+'</p>':selo(x.r)+(x.dias?'<p>'+T(X.estadia).replace('%d',x.dias)+(x.ext?', '+T(X.ext).replace('%d',x.ext):'')+'.</p>':''))+(mFic?'':'<p><a href="'+PRE+'/'+SL(PK)+'?pass='+PS+'">'+T(X.ficha)+' →</a></p>');}
 else{var n={};Object.keys(D.p).forEach(function(q){var x=D.p[q].pp[PS];if(!x||q===PS.toLowerCase())return;var c=cat(x.r);n[c]=(n[c]||0)+1;});
 h='<h4><img src="'+AL+'bandeiras/'+PS.toLowerCase()+'.png" alt="">'+esc(T(X.pnt).replace('%p',T(PN[PS])))+'</h4><p class="bu-m">'+T(X.pnn).replace('%n',Object.keys(D.p).length)+'</p><ul>'+['ok','eta','ev','vr','ban','unc'].filter(function(c){return n[c];}).map(function(c){return '<li><i style="background:'+CAT[c][0]+'" aria-hidden="true">'+CAT[c][1]+'</i><b>'+n[c]+'</b> '+esc(T(CATN[c]))+'</li>';}).join('')+'</ul><p class="bu-m">'+T(X.pnd)+'</p>';}
 PNL.innerHTML=h;var v=PNL.querySelector('[data-pv]');if(v)v.addEventListener('click',function(){painel(null);});}
@@ -166,7 +166,7 @@ pbar()+'<div class="bu-q"><label for="bu-in" class="bu-m">'+T(X.busca)+'</label>
 '<p class="bu-m">'+T(X.mapa)+'</p><figure class="bu-map" aria-label="'+esc(T(X.mapa))+'"></figure>'+legenda()+
 '<h3>'+T(X.paises)+'</h3><div class="bu-g"></div>'+credito()+'</section>';
 var g=el.querySelector('.bu-g');
-function cards(){g.innerHTML=ks.map(function(k){return '<a class="bu-c" href="'+PRE+'/'+D.p[k].slug+'?pass='+PS+'"><span class="bu-cn"><img src="'+AL+'bandeiras/'+k+'.png" alt="">'+esc(nomeP(k))+'</span>'+linha(k)+'<span class="bu-cl">'+T(X.ficha)+' →</span></a>';}).join('');}
+function cards(){g.innerHTML=ks.map(function(k){return '<a class="bu-c" href="'+PRE+'/'+SL(k)+'?pass='+PS+'"><span class="bu-cn"><img src="'+AL+'bandeiras/'+k+'.png" alt="">'+esc(nomeP(k))+'</span>'+linha(k)+'<span class="bu-cl">'+T(X.ficha)+' →</span></a>';}).join('');}
 cards();ligaPbar(el,function(){cards();pinta();});mapa(el.querySelector('.bu-map'));
 var inp=el.querySelector('#bu-in'),sg=el.querySelector('#bu-sg'),sel=-1,hits=[];
 function sa(s){return (s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
@@ -174,7 +174,7 @@ function mostra(){var q=sa(inp.value.trim());if(!q){sg.hidden=true;inp.setAttrib
 hits=ks.filter(function(k){return (NM[k]||[]).concat([D.p[k].en,k]).some(function(n){return sa(n).indexOf(q)>=0;});});sel=hits.length?0:-1;
 sg.innerHTML=hits.length?hits.map(function(k,i){return '<li role="option" id="bu-o'+i+'" aria-selected="'+(i===sel)+'" data-k="'+k+'">'+esc(nomeP(k))+'</li>';}).join(''):'<li role="option" aria-disabled="true">'+T(X.nada)+'</li>';
 sg.hidden=false;inp.setAttribute('aria-expanded','true');}
-function vai(k){location.href=PRE+'/'+D.p[k].slug+'?pass='+PS;}
+function vai(k){location.href=PRE+'/'+SL(k)+'?pass='+PS;}
 inp.addEventListener('input',mostra);
 inp.addEventListener('keydown',function(e){if(e.key==='ArrowDown'||e.key==='ArrowUp'){if(!hits.length)return;e.preventDefault();sel=(sel+(e.key==='ArrowDown'?1:hits.length-1))%hits.length;sg.querySelectorAll('li').forEach(function(li,i){li.setAttribute('aria-selected',String(i===sel));});inp.setAttribute('aria-activedescendant','bu-o'+sel);}
 else if(e.key==='Enter'&&sel>=0&&hits[sel]){e.preventDefault();vai(hits[sel]);}else if(e.key==='Escape'){sg.hidden=true;}});
@@ -200,9 +200,9 @@ var ds=(BX&&BX.d&&BX.d[k])||[];
 el.innerHTML='<section class="bu" id="burocracia"><p class="bu-k">'+T(X.kick)+' · '+T(X.h1)+'</p><div class="bu-hd"><img src="'+AL+'bandeiras/'+k+'.png" alt=""><h2>'+esc(nomeP(k))+'</h2></div><div class="bu-av"><p><strong>'+T(X.aviso)+'</strong></p></div>'+pbar()+
 '<div class="bu-cp"></div><figure class="bu-map" aria-label="'+esc(T(X.mapa))+'"></figure>'+legenda()+
 (ds.length?'<div class="bu-b"><h3>'+T(X.dest)+'</h3><p>'+ds.map(function(d){return '<a href="'+PRE+'/destinations/'+esc(d[0])+'">'+esc(d[1][L]||d[1][0])+'</a>';}).join(' · ')+'</p></div>':'')+
-'<div class="bu-b"><p>⚠ <a href="'+PRE+'/alerta-was?pais='+k.toUpperCase()+'">'+T(X.alerta)+'</a></p></div>'+
+'<div class="bu-b"><p>⚠ <a href="'+PRE+'/'+(NOVO?'alerts':'alerta-was')+'?pais='+k.toUpperCase()+'">'+T(X.alerta)+'</a></p></div>'+
 '<div class="bu-b"><h3>'+T(X.fontes)+'</h3><ul class="bu-tl">'+(c.fontes||[]).filter(Boolean).map(function(f){return '<li><a href="'+esc(f.url)+'" target="_blank" rel="noopener">'+esc(f.name||f.url)+'</a>'+(f.lastVerified?' · '+T(X.conf)+' '+dt(f.lastVerified):'')+'</li>';}).join('')+'</ul><p class="bu-m">'+T(X.atual)+' '+dt(c.atual)+'.</p></div>'+
-'<p><a href="'+PRE+'/burocracia?pass='+PS+'">'+T(X.todas)+'</a></p>'+credito()+'</section>';
+'<p><a href="'+PRE+'/'+(NOVO?'travel-requirements':'burocracia')+'?pass='+PS+'">'+T(X.todas)+'</a></p>'+credito()+'</section>';
 var cp=el.querySelector('.bu-cp');cp.innerHTML=corpo();ligaPbar(el,function(){cp.innerHTML=corpo();pinta();});
 var pg=(window.__paisesGeo||{})[k];mapa(el.querySelector('.bu-map'),pg?[pg[0],pg[1],nomeP(k)]:null);}
 function credito(){return '<p class="bu-cr bu-m">'+T(X.cred)+'<a href="https://travelrequirements.info/data/" target="_blank" rel="noopener">TravelRequirements.info — Entry Requirements Dataset</a>, AXG Sp. z o.o., <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>'+T(X.mud)+' '+T(X.mapaf)+'</p>';}
@@ -221,6 +221,6 @@ pg.setAttribute('data-buro','pagina');pg.removeAttribute('data-recordes');pg.rem
 Promise.all([jget(BASE+'dados.json'),jget(AL+'paises.json').catch(function(){return {p:{}};}),jget(AL+'paises-busca.json').catch(function(){return null;}),jget(AL+'paises-geo.json').catch(function(){return {p:{}};})]).then(function(r){
 D=r[0];BX=r[2];window.__paisesGeo=r[3].p||{};Object.keys(D.p).forEach(function(k){NM[k]=(r[1].p[k]&&r[1].p[k].n)||null;});
 if(D.passaportes.indexOf(PS)<0)PS='BR';
-if(mPag)principal(pg);else{var k=Object.keys(D.p).filter(function(k){return D.p[k].slug===mFic[0].replace(/^\/|\/$/g,'');})[0];if(k)ficha(pg,k);}}).catch(function(){});}
+if(mPag)principal(pg);else{var k=Object.keys(D.p).filter(function(k){return SL(k)===mFic[0].replace(/^\/|\/$/g,'');})[0];if(k)ficha(pg,k);}}).catch(function(){});}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',iniciar);else iniciar();
 })();

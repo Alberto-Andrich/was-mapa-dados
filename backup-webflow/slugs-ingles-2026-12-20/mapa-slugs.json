@@ -1,0 +1,1130 @@
+[
+ {
+  "id": "6b27414c225a58cb2d82071e",
+  "titulo": "Burocracia: Canadá",
+  "rascunho": false,
+  "antes": "/burocracia-canada",
+  "depois": "/travel-requirements-canada",
+  "slug_novo": "travel-requirements-canada"
+ },
+ {
+  "id": "6b27414b80ed56f6dc3c9d05",
+  "titulo": "Burocracia: Indonésia",
+  "rascunho": false,
+  "antes": "/burocracia-indonesia",
+  "depois": "/travel-requirements-indonesia",
+  "slug_novo": "travel-requirements-indonesia"
+ },
+ {
+  "id": "6b27414ac46ad96859eac735",
+  "titulo": "Burocracia: Austrália",
+  "rascunho": false,
+  "antes": "/burocracia-australia",
+  "depois": "/travel-requirements-australia",
+  "slug_novo": "travel-requirements-australia"
+ },
+ {
+  "id": "6b274149b6e60066769ddaa8",
+  "titulo": "Burocracia: Quênia",
+  "rascunho": false,
+  "antes": "/burocracia-kenya",
+  "depois": "/travel-requirements-kenya",
+  "slug_novo": "travel-requirements-kenya"
+ },
+ {
+  "id": "6b2741498cc26aabb1b89a15",
+  "titulo": "Burocracia: Islândia",
+  "rascunho": false,
+  "antes": "/burocracia-iceland",
+  "depois": "/travel-requirements-iceland",
+  "slug_novo": "travel-requirements-iceland"
+ },
+ {
+  "id": "6b2741487c0444bf13872a19",
+  "titulo": "Burocracia: Chile",
+  "rascunho": false,
+  "antes": "/burocracia-chile",
+  "depois": "/travel-requirements-chile",
+  "slug_novo": "travel-requirements-chile"
+ },
+ {
+  "id": "6b274147abddd31f1a4a1e27",
+  "titulo": "Burocracia: Argentina",
+  "rascunho": false,
+  "antes": "/burocracia-argentina",
+  "depois": "/travel-requirements-argentina",
+  "slug_novo": "travel-requirements-argentina"
+ },
+ {
+  "id": "6b274145b6e60066769dd91e",
+  "titulo": "Burocracia: Tanzânia",
+  "rascunho": false,
+  "antes": "/burocracia-tanzania",
+  "depois": "/travel-requirements-tanzania",
+  "slug_novo": "travel-requirements-tanzania"
+ },
+ {
+  "id": "6b274145fdab2014a65c7c7f",
+  "titulo": "Burocracia: Peru",
+  "rascunho": false,
+  "antes": "/burocracia-peru",
+  "depois": "/travel-requirements-peru",
+  "slug_novo": "travel-requirements-peru"
+ },
+ {
+  "id": "6b27414475958e90525e474c",
+  "titulo": "Burocracia: Nepal",
+  "rascunho": false,
+  "antes": "/burocracia-nepal",
+  "depois": "/travel-requirements-nepal",
+  "slug_novo": "travel-requirements-nepal"
+ },
+ {
+  "id": "6b2740e198044dd0f43c036a",
+  "titulo": "Burocracia de viagem",
+  "rascunho": false,
+  "antes": "/burocracia",
+  "depois": "/travel-requirements",
+  "slug_novo": "travel-requirements"
+ },
+ {
+  "id": "6b2650aa507dee01bda269d8",
+  "titulo": "Navios da ciência",
+  "rascunho": false,
+  "antes": "/mundo-was/navios-da-ciencia",
+  "depois": "/world/science-ships",
+  "slug_novo": "science-ships"
+ },
+ {
+  "id": "6b24966343e5a0682f03e1c2",
+  "titulo": "Jornais e revistas",
+  "rascunho": false,
+  "antes": "/conteudo/jornais-e-revistas",
+  "depois": "/content/newspapers-and-magazines",
+  "slug_novo": "newspapers-and-magazines"
+ },
+ {
+  "id": "6b247dc9699b26eac907a3bb",
+  "titulo": "Alerta WAS",
+  "rascunho": false,
+  "antes": "/alerta-was",
+  "depois": "/alerts",
+  "slug_novo": "alerts"
+ },
+ {
+  "id": "6b234f508fadc3c8b11db4d3",
+  "titulo": "Reenquadrar fotos",
+  "rascunho": false,
+  "antes": "/reenquadrar",
+  "depois": "/reframe",
+  "slug_novo": "reframe"
+ },
+ {
+  "id": "6b217d8fbfa5a36009395d01",
+  "titulo": "Astrofotografia",
+  "rascunho": false,
+  "antes": "/mundo-was/astrofotografia",
+  "depois": "/world/astrophotography",
+  "slug_novo": "astrophotography"
+ },
+ {
+  "id": "6b215f3d78cd091d87000ce2",
+  "titulo": "Auroras boreal e austral",
+  "rascunho": false,
+  "antes": "/mundo-was/auroras",
+  "depois": "/world/auroras",
+  "slug_novo": "auroras"
+ },
+ {
+  "id": "6b1f4bb5ffba7115ce3e5660",
+  "titulo": "Destaque do dia",
+  "rascunho": false,
+  "antes": "/mundo-was/destaque-do-dia",
+  "depois": "/world/highlight-of-the-day",
+  "slug_novo": "highlight-of-the-day"
+ },
+ {
+  "id": "6b1ed8bdc9fcd0593566d25b",
+  "titulo": "Heróis Invisíveis",
+  "rascunho": false,
+  "antes": "/mundo-was/herois-invisiveis",
+  "depois": "/world/unsung-heroes",
+  "slug_novo": "unsung-heroes"
+ },
+ {
+  "id": "6b1ec11f324727c95a950283",
+  "titulo": "A guerra silenciosa que desenhou o mapa do mundo",
+  "rascunho": false,
+  "antes": "/mundo-was/continentes",
+  "depois": "/world/continents",
+  "slug_novo": "continents"
+ },
+ {
+  "id": "6b1b192103e58b4daa73b3a2",
+  "titulo": "Áudios",
+  "rascunho": false,
+  "antes": "/conteudo/audios",
+  "depois": "/content/audio",
+  "slug_novo": "audio"
+ },
+ {
+  "id": "6b1a6137ad18f187d149ac16",
+  "titulo": "Guias de destino",
+  "rascunho": false,
+  "antes": "/guias-de-destino",
+  "depois": "/destination-guides",
+  "slug_novo": "destination-guides"
+ },
+ {
+  "id": "6b190f44c92bf912355b2ebb",
+  "titulo": "Expedições históricas",
+  "rascunho": false,
+  "antes": "/mundo-was/expedicoes-historicas",
+  "depois": "/world/historic-expeditions",
+  "slug_novo": "historic-expeditions"
+ },
+ {
+  "id": "6b15ef3fdbe4e1135bc47fc2",
+  "titulo": "Em breve (teaser lançamento)",
+  "rascunho": false,
+  "antes": "/em-breve-k7x27",
+  "depois": "/coming-soon-k7x27",
+  "slug_novo": "coming-soon-k7x27"
+ },
+ {
+  "id": "6b14b72839e01decf635c538",
+  "titulo": "O risco calculado: como os aventureiros decidem",
+  "rascunho": false,
+  "antes": "/mundo-was/risco-calculado",
+  "depois": "/world/calculated-risk",
+  "slug_novo": "calculated-risk"
+ },
+ {
+  "id": "6b14ab4240c7c6b848da2e64",
+  "titulo": "O tempo manda",
+  "rascunho": false,
+  "antes": "/mundo-was/previsao-do-tempo",
+  "depois": "/world/weather",
+  "slug_novo": "weather"
+ },
+ {
+  "id": "6b1492c8ed8b0ebd24b16e6e",
+  "titulo": "Fora da sala: o que a aventura ensina às crianças",
+  "rascunho": false,
+  "antes": "/mundo-was/aventura-na-educacao",
+  "depois": "/world/adventure-in-education",
+  "slug_novo": "adventure-in-education"
+ },
+ {
+  "id": "6b13879a104624a9d9a63e50",
+  "titulo": "Mapas",
+  "rascunho": false,
+  "antes": "/conteudo/mapas",
+  "depois": "/content/maps",
+  "slug_novo": "maps"
+ },
+ {
+  "id": "6b121eba6c6c9cc0ff3e3ea2",
+  "titulo": "Documentos",
+  "rascunho": false,
+  "antes": "/conteudo/documentos",
+  "depois": "/content/documents",
+  "slug_novo": "documents"
+ },
+ {
+  "id": "6b11a20bd20bc9d2ee9905d3",
+  "titulo": "Filmoteca",
+  "rascunho": false,
+  "antes": "/conteudo/filmoteca",
+  "depois": "/content/film-library",
+  "slug_novo": "film-library"
+ },
+ {
+  "id": "6b1111c0a996c19c9e460849",
+  "titulo": "Expedições parceiras",
+  "rascunho": false,
+  "antes": "/mundo-was/expedicoes-parceiras",
+  "depois": "/world/partner-expeditions",
+  "slug_novo": "partner-expeditions"
+ },
+ {
+  "id": "6b10f6cfefc8083c5299018d",
+  "titulo": "Reportar um erro",
+  "rascunho": false,
+  "antes": "/contato/reportar-erro",
+  "depois": "/contact/report-an-error",
+  "slug_novo": "report-an-error"
+ },
+ {
+  "id": "6b0e31a5681df8e5f82f187a",
+  "titulo": "Folha de fotos (uso interno)",
+  "rascunho": false,
+  "antes": "/folha-de-fotos-uso-interno",
+  "depois": "/photo-sheet-internal",
+  "slug_novo": "photo-sheet-internal"
+ },
+ {
+  "id": "6b0ad216f2af4eb156caf76f",
+  "titulo": "As joias vivas da Costa Rica",
+  "rascunho": false,
+  "antes": "/mundo-was/joias-vivas-da-costa-rica",
+  "depois": "/world/living-jewels-of-costa-rica",
+  "slug_novo": "living-jewels-of-costa-rica"
+ },
+ {
+  "id": "6b0ad1b84342a0a174743515",
+  "titulo": "Descobertas por Acaso",
+  "rascunho": false,
+  "antes": "/accidental-discoveries",
+  "depois": "/accidental-discoveries",
+  "slug_novo": "accidental-discoveries"
+ },
+ {
+  "id": "6b0a46f8eddb0b21c3b4a554",
+  "titulo": "Perrengues da Aventura",
+  "rascunho": false,
+  "antes": "/mishaps",
+  "depois": "/mishaps",
+  "slug_novo": "mishaps"
+ },
+ {
+  "id": "6b0a440eada01b2355e7d117",
+  "titulo": "Recordes e extremos",
+  "rascunho": false,
+  "antes": "/records",
+  "depois": "/records",
+  "slug_novo": "records"
+ },
+ {
+  "id": "6b0a3068afb3fe157194a78a",
+  "titulo": "Neste dia na aventura",
+  "rascunho": false,
+  "antes": "/on-this-day",
+  "depois": "/on-this-day",
+  "slug_novo": "on-this-day"
+ },
+ {
+  "id": "6b0a1ccafc5b63800b099193",
+  "titulo": "Muralhas: mil anos de castelos",
+  "rascunho": false,
+  "antes": "/mundo-was/castles",
+  "depois": "/world/castles",
+  "slug_novo": "castles"
+ },
+ {
+  "id": "6b0a1b3234b147d21a8efa3b",
+  "titulo": "Quantos morcegos tem o mundo?",
+  "rascunho": false,
+  "antes": "/mundo-was/morcegos",
+  "depois": "/world/bats",
+  "slug_novo": "bats"
+ },
+ {
+  "id": "6b0999d809fedcf35e42f05c",
+  "titulo": "Costa Rica",
+  "rascunho": false,
+  "antes": "/mundo-was/costa-rica",
+  "depois": "/world/costa-rica",
+  "slug_novo": "costa-rica"
+ },
+ {
+  "id": "6b0999d3ad170b60858dd81c",
+  "titulo": "Rotas e caminhos",
+  "rascunho": false,
+  "antes": "/mundo-was/rotas-e-caminhos",
+  "depois": "/world/routes-and-trails",
+  "slug_novo": "routes-and-trails"
+ },
+ {
+  "id": "6b098554864ce792bcfd2c31",
+  "titulo": "Radar WAS",
+  "rascunho": false,
+  "antes": "/radar",
+  "depois": "/radar",
+  "slug_novo": "radar"
+ },
+ {
+  "id": "6b09554a50215357bb0f9a4c",
+  "titulo": "Cambridge Bay: a vila inuíte que virou base da ciência no Ártico",
+  "rascunho": false,
+  "antes": "/mundo-was/cambridge-bay",
+  "depois": "/world/cambridge-bay",
+  "slug_novo": "cambridge-bay"
+ },
+ {
+  "id": "6b08de55294819f286eea67d",
+  "titulo": "Roteiros WAS",
+  "rascunho": false,
+  "antes": "/mundo-was/roteiros",
+  "depois": "/world/itineraries",
+  "slug_novo": "itineraries"
+ },
+ {
+  "id": "6b08dd88a7af5f0e8fd1b242",
+  "titulo": "Palavra do presidente",
+  "rascunho": false,
+  "antes": "/sobre-a-was/palavra-do-presidente",
+  "depois": "/about/presidents-message",
+  "slug_novo": "presidents-message"
+ },
+ {
+  "id": "6b08b0ee1969eb7b674378a0",
+  "titulo": "Antártica: o continente que não tem dono",
+  "rascunho": false,
+  "antes": "/mundo-was/antarctica",
+  "depois": "/world/antarctica",
+  "slug_novo": "antarctica"
+ },
+ {
+  "id": "6b08a285c44d213f8736d02b",
+  "titulo": "O ano em que o Pantanal queimou",
+  "rascunho": false,
+  "antes": "/mundo-was/incendios-do-pantanal-2020",
+  "depois": "/world/pantanal-fires-2020",
+  "slug_novo": "pantanal-fires-2020"
+ },
+ {
+  "id": "6b08a0f2946755de047e2197",
+  "titulo": "Passagem Noroeste: o atalho de gelo entre dois oceanos",
+  "rascunho": false,
+  "antes": "/mundo-was/northwest-passage",
+  "depois": "/world/northwest-passage",
+  "slug_novo": "northwest-passage"
+ },
+ {
+  "id": "6b089d97bf3aaccfd8d4bc4a",
+  "titulo": "Huni Kuin: a gente verdadeira do Rio Jordão",
+  "rascunho": false,
+  "antes": "/mundo-was/huni-kuin",
+  "depois": "/world/huni-kuin",
+  "slug_novo": "huni-kuin"
+ },
+ {
+  "id": "6b089005180e2184ebe837db",
+  "titulo": "Pantanal: o pulso das águas",
+  "rascunho": false,
+  "antes": "/mundo-was/pantanal",
+  "depois": "/world/pantanal",
+  "slug_novo": "pantanal"
+ },
+ {
+  "id": "6b08761378c05527ab9b0659",
+  "titulo": "Dados dos lugares (uso interno)",
+  "rascunho": false,
+  "antes": "/dados-lugares",
+  "depois": "/places-data",
+  "slug_novo": "places-data"
+ },
+ {
+  "id": "6b0867dafb450f25f6af3d67",
+  "titulo": "O Salto: um caiaque, uma geleira e o paralelo 80",
+  "rascunho": false,
+  "antes": "/mundo-was/o-salto",
+  "depois": "/world/the-leap",
+  "slug_novo": "the-leap"
+ },
+ {
+  "id": "6b0862d842ce9c09a6cfad5a",
+  "titulo": "Nordeste da Groenlândia: o parque no fim da terra",
+  "rascunho": false,
+  "antes": "/mundo-was/northeast-greenland",
+  "depois": "/world/northeast-greenland",
+  "slug_novo": "northeast-greenland"
+ },
+ {
+  "id": "6b08422034d26254202755ff",
+  "titulo": "Parque Nacional Sagarmatha",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-sagarmatha",
+  "depois": "/world/sagarmatha-national-park",
+  "slug_novo": "sagarmatha-national-park"
+ },
+ {
+  "id": "6b083c5a62cf93e2a378fbc8",
+  "titulo": "Reserva de Caça de Moremi",
+  "rascunho": true,
+  "antes": "/mundo-was/reserva-de-caca-de-moremi",
+  "depois": "/world/moremi-game-reserve",
+  "slug_novo": "moremi-game-reserve"
+ },
+ {
+  "id": "6b0834a0bab11ca76b92a2d9",
+  "titulo": "Grandes exploradores: Espaço e estratosfera",
+  "rascunho": false,
+  "antes": "/mundo-was/grandes-exploradores-espaco-e-estratosfera",
+  "depois": "/world/great-explorers-space-and-stratosphere",
+  "slug_novo": "great-explorers-space-and-stratosphere"
+ },
+ {
+  "id": "6b083119d150fbc54f47501e",
+  "titulo": "Parque Nacional do Kilimanjaro",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-do-kilimanjaro",
+  "depois": "/world/kilimanjaro-national-park",
+  "slug_novo": "kilimanjaro-national-park"
+ },
+ {
+  "id": "6b082dde062c95cfb2c69ff7",
+  "titulo": "Grandes exploradores: Cavernas e mundo subterrâneo",
+  "rascunho": false,
+  "antes": "/mundo-was/grandes-exploradores-cavernas-e-mundo-subterraneo",
+  "depois": "/world/great-explorers-caves-and-underground",
+  "slug_novo": "great-explorers-caves-and-underground"
+ },
+ {
+  "id": "6b082c86a9488dc3d5aa2575",
+  "titulo": "Parque Nacional Etosha",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-de-etosha",
+  "depois": "/world/etosha-national-park",
+  "slug_novo": "etosha-national-park"
+ },
+ {
+  "id": "6b082487caa7ca67520e6617",
+  "titulo": "Parque Nacional Kruger",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-kruger",
+  "depois": "/world/kruger-national-park",
+  "slug_novo": "kruger-national-park"
+ },
+ {
+  "id": "6b0823c962cf93e2a3744302",
+  "titulo": "Grandes exploradores: Rios e grandes descidas",
+  "rascunho": false,
+  "antes": "/mundo-was/grandes-exploradores-rios-e-grandes-descidas",
+  "depois": "/world/great-explorers-rivers-and-great-descents",
+  "slug_novo": "great-explorers-rivers-and-great-descents"
+ },
+ {
+  "id": "6b081e12b28c7d82ad88e991",
+  "titulo": "Parque Nacional do Serengeti",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-do-serengeti",
+  "depois": "/world/serengeti-national-park",
+  "slug_novo": "serengeti-national-park"
+ },
+ {
+  "id": "6b081ca5bab11ca76b8dbcc4",
+  "titulo": "Grandes exploradores: Selvas e florestas tropicais",
+  "rascunho": false,
+  "antes": "/mundo-was/grandes-exploradores-selvas-e-florestas-tropicais",
+  "depois": "/world/great-explorers-jungles-and-rainforests",
+  "slug_novo": "great-explorers-jungles-and-rainforests"
+ },
+ {
+  "id": "6b0819219e33fccb6a7d1389",
+  "titulo": "Parque Nacional de Sarek",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-de-sarek",
+  "depois": "/world/sarek-national-park",
+  "slug_novo": "sarek-national-park"
+ },
+ {
+  "id": "6b0813a794b1cb38e1965a9e",
+  "titulo": "Parque Nacional dos Lagos de Plitvice",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-dos-lagos-de-plitvice",
+  "depois": "/world/plitvice-lakes-national-park",
+  "slug_novo": "plitvice-lakes-national-park"
+ },
+ {
+  "id": "6b08132c5ea55ff62a54c589",
+  "titulo": "Brejões: a conexão debaixo da caverna",
+  "rascunho": false,
+  "antes": "/mundo-was/brejoes-connection",
+  "depois": "/world/brejoes-connection",
+  "slug_novo": "brejoes-connection"
+ },
+ {
+  "id": "6b08111f9e65b4d1cf73b288",
+  "titulo": "Rota Polar: a Passagem Noroeste num catamarã sem motor",
+  "rascunho": false,
+  "antes": "/mundo-was/rota-polar",
+  "depois": "/world/polar-route",
+  "slug_novo": "polar-route"
+ },
+ {
+  "id": "6b080e4b19cdf79e922230b3",
+  "titulo": "Parque Nacional Vatnajökull",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-vatnajokull",
+  "depois": "/world/vatnajokull-national-park",
+  "slug_novo": "vatnajokull-national-park"
+ },
+ {
+  "id": "6b079f60d5a645e8c1acc3ea",
+  "titulo": "Mundo por Terra: duas voltas ao mundo num Land Rover",
+  "rascunho": false,
+  "antes": "/mundo-was/mundo-por-terra",
+  "depois": "/world/world-by-land",
+  "slug_novo": "world-by-land"
+ },
+ {
+  "id": "6b079e41de5e590d946aa357",
+  "titulo": "Parque Nacional do Nordeste da Groenlândia",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-do-nordeste-da-groenlandia",
+  "depois": "/world/northeast-greenland-national-park",
+  "slug_novo": "northeast-greenland-national-park"
+ },
+ {
+  "id": "6b07999a4b33e63d63367f88",
+  "titulo": "Parque Nacional Banff",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-banff",
+  "depois": "/world/banff-national-park",
+  "slug_novo": "banff-national-park"
+ },
+ {
+  "id": "6b0795e60a3b807f6c93d7e3",
+  "titulo": "Inuit: viver onde o mar congela",
+  "rascunho": false,
+  "antes": "/mundo-was/inuit",
+  "depois": "/world/inuit",
+  "slug_novo": "inuit"
+ },
+ {
+  "id": "6b07954553e2eabd92cac7d1",
+  "titulo": "Parque Nacional e Reserva Denali",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-e-reserva-denali",
+  "depois": "/world/denali-national-park-and-preserve",
+  "slug_novo": "denali-national-park-and-preserve"
+ },
+ {
+  "id": "6b0791630a3b807f6c9261bc",
+  "titulo": "Territórios de Aventura",
+  "rascunho": false,
+  "antes": "/mundo-was/territorios-de-aventura",
+  "depois": "/world/adventure-territories",
+  "slug_novo": "adventure-territories"
+ },
+ {
+  "id": "6b07911a0f330f2dd956db67",
+  "titulo": "Parque Nacional do Grand Canyon",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-do-grand-canyon",
+  "depois": "/world/grand-canyon-national-park",
+  "slug_novo": "grand-canyon-national-park"
+ },
+ {
+  "id": "6b078f9b95e59b5213c0a4ba",
+  "titulo": "Yellowstone: a vida sobre o supervulcão",
+  "rascunho": false,
+  "antes": "/mundo-was/yellowstone",
+  "depois": "/world/yellowstone",
+  "slug_novo": "yellowstone"
+ },
+ {
+  "id": "6b078c720f330f2dd955e716",
+  "titulo": "Parque Nacional de Yosemite",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-de-yosemite",
+  "depois": "/world/yosemite-national-park",
+  "slug_novo": "yosemite-national-park"
+ },
+ {
+  "id": "6b078946cb57fb9d43b47f37",
+  "titulo": "Parque Nacional de Yellowstone",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-de-yellowstone",
+  "depois": "/world/yellowstone-national-park",
+  "slug_novo": "yellowstone-national-park"
+ },
+ {
+  "id": "6b0787455aa453847bd44a5d",
+  "titulo": "Grandes exploradores: Desertos e grandes travessias",
+  "rascunho": false,
+  "antes": "/mundo-was/grandes-exploradores-desertos-e-grandes-travessias",
+  "depois": "/world/great-explorers-deserts-and-great-crossings",
+  "slug_novo": "great-explorers-deserts-and-great-crossings"
+ },
+ {
+  "id": "6b0784db19dc5e766c887a47",
+  "titulo": "Parque Nacional Corcovado",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-corcovado",
+  "depois": "/world/corcovado-national-park",
+  "slug_novo": "corcovado-national-park"
+ },
+ {
+  "id": "6b078129718c679eb4208a11",
+  "titulo": "Parque Nacional do Manu",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-del-manu",
+  "depois": "/world/manu-national-park",
+  "slug_novo": "manu-national-park"
+ },
+ {
+  "id": "6b077d1d05765b0ef1f15b75",
+  "titulo": "Parque Nacional Canaima",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-canaima",
+  "depois": "/world/canaima-national-park",
+  "slug_novo": "canaima-national-park"
+ },
+ {
+  "id": "6b0776f0464c5350bf0ed44f",
+  "titulo": "Parque Nacional Galápagos",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-galapagos",
+  "depois": "/world/galapagos-national-park",
+  "slug_novo": "galapagos-national-park"
+ },
+ {
+  "id": "6b07731b475828bb6f08970f",
+  "titulo": "Parque Nacional Los Glaciares",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-los-glaciares",
+  "depois": "/world/los-glaciares-national-park",
+  "slug_novo": "los-glaciares-national-park"
+ },
+ {
+  "id": "6b076f18a22d395413e24a9f",
+  "titulo": "Parque Nacional Torres del Paine",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-torres-del-paine",
+  "depois": "/world/torres-del-paine-national-park",
+  "slug_novo": "torres-del-paine-national-park"
+ },
+ {
+  "id": "6b076b1b7e9370f4cb763638",
+  "titulo": "Parque Nacional do Itatiaia",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-do-itatiaia",
+  "depois": "/world/itatiaia-national-park",
+  "slug_novo": "itatiaia-national-park"
+ },
+ {
+  "id": "6b07672a38419d505237e45f",
+  "titulo": "Parque Nacional da Serra da Capivara",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-da-serra-da-capivara",
+  "depois": "/world/serra-da-capivara-national-park",
+  "slug_novo": "serra-da-capivara-national-park"
+ },
+ {
+  "id": "6b0763365fc137988eb919f6",
+  "titulo": "Parque Nacional do Pantanal Matogrossense",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-do-pantanal-matogrossense",
+  "depois": "/world/pantanal-matogrossense-national-park",
+  "slug_novo": "pantanal-matogrossense-national-park"
+ },
+ {
+  "id": "6b075f5a532bdf3aae2070b5",
+  "titulo": "Parque Nacional Marinho de Fernando de Noronha",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-marinho-de-fernando-de-noronha",
+  "depois": "/world/fernando-de-noronha-marine-national-park",
+  "slug_novo": "fernando-de-noronha-marine-national-park"
+ },
+ {
+  "id": "6b075b8ee5625201fbab4dbe",
+  "titulo": "Parque Nacional da Chapada dos Veadeiros",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-da-chapada-dos-veadeiros",
+  "depois": "/world/chapada-dos-veadeiros-national-park",
+  "slug_novo": "chapada-dos-veadeiros-national-park"
+ },
+ {
+  "id": "6b0758ef3ca17c7561d8f6c0",
+  "titulo": "Socotra: a ilha do sangue de dragão",
+  "rascunho": false,
+  "antes": "/mundo-was/socotra",
+  "depois": "/world/socotra",
+  "slug_novo": "socotra"
+ },
+ {
+  "id": "6b07572909e2d1d327cf1512",
+  "titulo": "Parque Nacional da Chapada Diamantina",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-da-chapada-diamantina",
+  "depois": "/world/chapada-diamantina-national-park",
+  "slug_novo": "chapada-diamantina-national-park"
+ },
+ {
+  "id": "6b0753af4b7de77b5fe8134a",
+  "titulo": "Parque Nacional dos Lençóis Maranhenses",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-dos-lencois-maranhenses",
+  "depois": "/world/lencois-maranhenses-national-park",
+  "slug_novo": "lencois-maranhenses-national-park"
+ },
+ {
+  "id": "6b07393ee3211301b3556095",
+  "titulo": "Parque Nacional do Iguaçu",
+  "rascunho": true,
+  "antes": "/mundo-was/parque-nacional-do-iguacu",
+  "depois": "/world/iguacu-national-park",
+  "slug_novo": "iguacu-national-park"
+ },
+ {
+  "id": "6b072e4ec1da4130bfc80325",
+  "titulo": "Mapa da aventura no mundo",
+  "rascunho": false,
+  "antes": "/mundo-was/mapa-da-aventura",
+  "depois": "/world/adventure-map",
+  "slug_novo": "adventure-map"
+ },
+ {
+  "id": "6b07281cd0b10324ea21dc46",
+  "titulo": "Linha do tempo da WAS",
+  "rascunho": false,
+  "antes": "/sobre-a-was/linha-do-tempo",
+  "depois": "/about/timeline",
+  "slug_novo": "timeline"
+ },
+ {
+  "id": "6b071199dd974e98018d8876",
+  "titulo": "Além do Bojador: os portugueses que abriram os oceanos",
+  "rascunho": false,
+  "antes": "/mundo-was/a-saga-da-navegacao-portuguesa",
+  "depois": "/world/portuguese-navigators",
+  "slug_novo": "portuguese-navigators"
+ },
+ {
+  "id": "6b07081c173f1c06bda13113",
+  "titulo": "O correio tem de passar: a Aéropostale",
+  "rascunho": false,
+  "antes": "/mundo-was/a-saga-da-aeropostale",
+  "depois": "/world/aeropostale",
+  "slug_novo": "aeropostale"
+ },
+ {
+  "id": "6b06f69f90b17d0290b56ca3",
+  "titulo": "Grandes exploradores: Ciência",
+  "rascunho": false,
+  "antes": "/mundo-was/grandes-exploradores-ciencia",
+  "depois": "/world/great-explorers-science",
+  "slug_novo": "great-explorers-science"
+ },
+ {
+  "id": "6b06f69f19afdea11e46b37d",
+  "titulo": "Grandes exploradores: Sertão e povos indígenas",
+  "rascunho": false,
+  "antes": "/mundo-was/grandes-exploradores-sertao-e-povos-indigenas",
+  "depois": "/world/great-explorers-backlands-and-indigenous-peoples",
+  "slug_novo": "great-explorers-backlands-and-indigenous-peoples"
+ },
+ {
+  "id": "6b06f69fdfd29715e058f7eb",
+  "titulo": "Grandes exploradores: Montanhas",
+  "rascunho": false,
+  "antes": "/mundo-was/grandes-exploradores-montanhas",
+  "depois": "/world/great-explorers-mountains",
+  "slug_novo": "great-explorers-mountains"
+ },
+ {
+  "id": "6b06f69d37effe81a4904646",
+  "titulo": "Grandes exploradores: Aviação",
+  "rascunho": false,
+  "antes": "/mundo-was/grandes-exploradores-aviacao",
+  "depois": "/world/great-explorers-aviation",
+  "slug_novo": "great-explorers-aviation"
+ },
+ {
+  "id": "6b06f69c0419854805cc699c",
+  "titulo": "Grandes exploradores: Oceanos e navegação",
+  "rascunho": false,
+  "antes": "/mundo-was/grandes-exploradores-oceanos-e-navegacao",
+  "depois": "/world/great-explorers-oceans-and-navigation",
+  "slug_novo": "great-explorers-oceans-and-navigation"
+ },
+ {
+  "id": "6b06f69beba49f251069b7e9",
+  "titulo": "Grandes exploradores: Polos",
+  "rascunho": false,
+  "antes": "/mundo-was/grandes-exploradores-polos",
+  "depois": "/world/great-explorers-poles",
+  "slug_novo": "great-explorers-poles"
+ },
+ {
+  "id": "6b06eba4a94eb08bc36d10e3",
+  "titulo": "Grandes exploradores",
+  "rascunho": false,
+  "antes": "/mundo-was/grandes-exploradores",
+  "depois": "/world/great-explorers",
+  "slug_novo": "great-explorers"
+ },
+ {
+  "id": "64deae254b5dc28b3180417c",
+  "titulo": "Autores",
+  "rascunho": true,
+  "antes": "/conteudo/autores",
+  "depois": "/content/authors",
+  "slug_novo": "authors"
+ },
+ {
+  "id": "64deae254b5dc28b31804268",
+  "titulo": "Histórico de Atividades",
+  "rascunho": false,
+  "antes": "/sobre-a-was/historico-de-atividades",
+  "depois": "/about/activity-history",
+  "slug_novo": "activity-history"
+ },
+ {
+  "id": "64deae254b5dc28b318042c6",
+  "titulo": "RTB-STYLES",
+  "rascunho": false,
+  "antes": "/site-styles/rte-conteudogeral",
+  "depois": "/site-styles/rte-conteudogeral",
+  "slug_novo": "rte-conteudogeral"
+ },
+ {
+  "id": "64deae254b5dc28b318042ba",
+  "titulo": "Order Confirmation",
+  "rascunho": false,
+  "antes": "/order-confirmation",
+  "depois": "/order-confirmation",
+  "slug_novo": "order-confirmation"
+ },
+ {
+  "id": "64deae254b5dc28b318042bc",
+  "titulo": "Checkout (PayPal)",
+  "rascunho": false,
+  "antes": "/paypal-checkout",
+  "depois": "/paypal-checkout",
+  "slug_novo": "paypal-checkout"
+ },
+ {
+  "id": "64deae254b5dc28b318041c8",
+  "titulo": "Checkout",
+  "rascunho": false,
+  "antes": "/checkout",
+  "depois": "/checkout",
+  "slug_novo": "checkout"
+ },
+ {
+  "id": "64deae254b5dc28b3180426f",
+  "titulo": "Loja WAS",
+  "rascunho": true,
+  "antes": "/e-commerce/loja-was",
+  "depois": "/e-commerce/was-store",
+  "slug_novo": "was-store"
+ },
+ {
+  "id": "64deae254b5dc28b318042c7",
+  "titulo": "RTE ENTREVISTA",
+  "rascunho": false,
+  "antes": "/site-styles/rte-entrevista",
+  "depois": "/site-styles/rte-entrevista",
+  "slug_novo": "rte-entrevista"
+ },
+ {
+  "id": "64deae254b5dc28b31804256",
+  "titulo": "Enviar Galeria de Fotos",
+  "rascunho": false,
+  "antes": "/area-restrita/enviar-galeria-de-fotos",
+  "depois": "/members-area/submit-photo-gallery",
+  "slug_novo": "submit-photo-gallery"
+ },
+ {
+  "id": "64deae254b5dc28b318041c0",
+  "titulo": "Cadastrar Live",
+  "rascunho": false,
+  "antes": "/area-restrita/cadastrar-live",
+  "depois": "/members-area/register-live",
+  "slug_novo": "register-live"
+ },
+ {
+  "id": "64deae254b5dc28b3180426e",
+  "titulo": "Logo da WAS",
+  "rascunho": false,
+  "antes": "/downloads/logo-da-was",
+  "depois": "/downloads/was-logo",
+  "slug_novo": "was-logo"
+ },
+ {
+  "id": "64deae254b5dc28b3180426b",
+  "titulo": "Biblioteca",
+  "rascunho": false,
+  "antes": "/conteudo/literatura-recomendada",
+  "depois": "/content/library",
+  "slug_novo": "library"
+ },
+ {
+  "id": "64deae254b5dc28b318041bd",
+  "titulo": "Blog",
+  "rascunho": true,
+  "antes": "/conteudo/blog",
+  "depois": "/content/blog",
+  "slug_novo": "blog"
+ },
+ {
+  "id": "64deae254b5dc28b31804250",
+  "titulo": "Entrevistas",
+  "rascunho": true,
+  "antes": "/conteudo/entrevistas",
+  "depois": "/content/interviews",
+  "slug_novo": "interviews"
+ },
+ {
+  "id": "64deae254b5dc28b318041c3",
+  "titulo": "Cadastrar Parceiro Operacional",
+  "rascunho": false,
+  "antes": "/area-restrita/cadastrar-parceiro-operacional",
+  "depois": "/members-area/register-operating-partner",
+  "slug_novo": "register-operating-partner"
+ },
+ {
+  "id": "64deae254b5dc28b318041c7",
+  "titulo": "Canal WAS",
+  "rascunho": true,
+  "antes": "/conteudo/canal-was",
+  "depois": "/content/was-channel",
+  "slug_novo": "was-channel"
+ },
+ {
+  "id": "64deae254b5dc28b318041be",
+  "titulo": "Cadastrar Associado",
+  "rascunho": false,
+  "antes": "/area-restrita/cadastrar-associado",
+  "depois": "/members-area/register-member",
+  "slug_novo": "register-member"
+ },
+ {
+  "id": "64deae254b5dc28b318041c2",
+  "titulo": "Cadastrar Colaborador",
+  "rascunho": false,
+  "antes": "/area-restrita/cadastrar-colaborador",
+  "depois": "/members-area/register-contributor",
+  "slug_novo": "register-contributor"
+ },
+ {
+  "id": "64deae254b5dc28b3180425e",
+  "titulo": "Expedições",
+  "rascunho": false,
+  "antes": "/mundo-was/expedicoes",
+  "depois": "/world/expeditions",
+  "slug_novo": "expeditions"
+ },
+ {
+  "id": "64deae254b5dc28b3180425f",
+  "titulo": "Exploradores e Aventureiros",
+  "rascunho": false,
+  "antes": "/mundo-was/exploradores-e-aventureiros",
+  "depois": "/world/explorers-and-adventurers",
+  "slug_novo": "explorers-and-adventurers"
+ },
+ {
+  "id": "64deae254b5dc28b318042c3",
+  "titulo": "Quem Somos",
+  "rascunho": false,
+  "antes": "/sobre-a-was/quem-somos",
+  "depois": "/about/who-we-are",
+  "slug_novo": "who-we-are"
+ },
+ {
+  "id": "64deae254b5dc28b318042a3",
+  "titulo": "Onde Estamos",
+  "rascunho": false,
+  "antes": "/sobre-a-was/onde-estamos",
+  "depois": "/about/where-we-are",
+  "slug_novo": "where-we-are"
+ },
+ {
+  "id": "64deae254b5dc28b318042a2",
+  "titulo": "O que fazemos",
+  "rascunho": false,
+  "antes": "/sobre-a-was/o-que-fazemos",
+  "depois": "/about/what-we-do",
+  "slug_novo": "what-we-do"
+ },
+ {
+  "id": "64deae254b5dc28b318041ec",
+  "titulo": "Conhecendo a WAS",
+  "rascunho": false,
+  "antes": "/sobre-a-was/conhecendo-a-was",
+  "depois": "/about/meet-the-was",
+  "slug_novo": "meet-the-was"
+ },
+ {
+  "id": "64deae254b5dc28b3180416a",
+  "titulo": "404",
+  "rascunho": false,
+  "antes": "/404",
+  "depois": "/404",
+  "slug_novo": "404"
+ },
+ {
+  "id": "64deae254b5dc28b31804253",
+  "titulo": "Enviar Arquivos",
+  "rascunho": false,
+  "antes": "/area-restrita/enviar-arquivos",
+  "depois": "/members-area/upload-files",
+  "slug_novo": "upload-files"
+ },
+ {
+  "id": "64deae254b5dc28b31804315",
+  "titulo": "Uma foto, uma história",
+  "rascunho": true,
+  "antes": "/mundo-was/uma-foto-uma-historia",
+  "depois": "/world/one-photo-one-story",
+  "slug_novo": "one-photo-one-story"
+ },
+ {
+  "id": "64deae254b5dc28b318041c1",
+  "titulo": "Cadastrar Mailing",
+  "rascunho": false,
+  "antes": "/contato/cadastrar-mailing",
+  "depois": "/contact/mailing-list",
+  "slug_novo": "mailing-list"
+ },
+ {
+  "id": "64deae254b5dc28b318041bf",
+  "titulo": "Cadastrar Empresa Benefício",
+  "rascunho": false,
+  "antes": "/area-restrita/cadastrar-empresa-beneficio",
+  "depois": "/members-area/register-benefit-company",
+  "slug_novo": "register-benefit-company"
+ },
+ {
+  "id": "64deae254b5dc28b31804266",
+  "titulo": "Galerias de Fotos",
+  "rascunho": false,
+  "antes": "/conteudo/galerias-de-fotos",
+  "depois": "/content/photo-galleries",
+  "slug_novo": "photo-galleries"
+ },
+ {
+  "id": "64deae254b5dc28b31804169",
+  "titulo": "Password",
+  "rascunho": false,
+  "antes": "/401",
+  "depois": "/401",
+  "slug_novo": "401"
+ },
+ {
+  "id": "64deae254b5dc28b31804254",
+  "titulo": "Enviar Conteúdo",
+  "rascunho": false,
+  "antes": "/area-restrita/enviar-conteudo",
+  "depois": "/members-area/submit-content",
+  "slug_novo": "submit-content"
+ },
+ {
+  "id": "64deae254b5dc28b318042bd",
+  "titulo": "Apoie a WAS",
+  "rascunho": false,
+  "antes": "/membros/planos",
+  "depois": "/membership/plans",
+  "slug_novo": "plans"
+ },
+ {
+  "id": "64deae254b5dc28b3180425a",
+  "titulo": "Enviar Mensagem",
+  "rascunho": false,
+  "antes": "/contato/enviar-mensagem",
+  "depois": "/contact/send-a-message",
+  "slug_novo": "send-a-message"
+ },
+ {
+  "id": "64deae254b5dc28b318042c8",
+  "titulo": "Buscar no Site",
+  "rascunho": false,
+  "antes": "/search",
+  "depois": "/search",
+  "slug_novo": "search"
+ }
+]
