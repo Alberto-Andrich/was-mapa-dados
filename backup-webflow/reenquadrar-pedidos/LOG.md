@@ -4,6 +4,7 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 18h11 (colado) | yxbsxp | /world/grandes-exploradores-ciencia | Joseph Banks | 0% 100%, zoom 1,116, só aqui | regras.json, espelho |
 | 20/12 18h11 (colado) | v4hhho | /world/grandes-exploradores-ciencia | Ferdinand Hayden (antes 'contain') | 98,9% 33%, zoom 1,044, só aqui | regras.json, espelho |
 | 20/12 18h10 (colado) | yrq1n4 | /world/grandes-exploradores-ciencia | Alfred Wegener (antes 'contain') | 78,4% 21,1%, zoom 1,032, só aqui | regras.json, espelho |
 | 20/12 18h10 (colado) | 1zn8yn | /world/grandes-exploradores-ciencia | Carl von Martius | 11,4% 40,6%, zoom 1,162, só aqui | idem |
