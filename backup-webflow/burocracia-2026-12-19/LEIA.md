@@ -1,0 +1,38 @@
+# Burocracia de viagem (Serviço 2), piloto — 19/12/2026, 23h40–23h58 (chat WAS Inicial 52)
+
+Pedido do Alberto (chat 51, 23h30; chat 52, 23h35): Serviço 2, Burocracia, começando pelo piloto de 10 países dos destinos atuais; passaportes Brasil (padrão), EUA, França e Espanha; base aberta Entry Requirements Dataset (CC BY 4.0) com fonte oficial e data de cada fato, crédito e o aviso "confirme no consulado ou site oficial antes de viajar"; página com busca por país e o mapa da WAS colorido pela exigência de visto; ficha por país; 4 línguas; SEO; item no menu Serviços. Só no espelho.
+
+## O que existe
+1. **Dados** (Worker): `v1/burocracia/dados.json` (65 KB; 10 países × 4 passaportes), gerado por `ferramentas/burocracia/gerar.py` a partir do clone de `github.com/travel-requirements/entry-requirements` (TravelRequirements.info, AXG Sp. z o.o., CC BY 4.0; versão da base: fichas revistas entre 12 e 15/10/2026). Por país: exigência por passaporte (tipo, dias, prorrogação, tipos de visto com taxa e link oficial, nota original, fonte e data), validade do passaporte, vacinas exigidas (febre amarela, pólio; malária só como "recomendada, converse com um médico"), seguro, passagem de volta, comprovação de dinheiro, formulários, multa por excesso de estadia, fontes principais e data da ficha.
+   - Países do piloto: Nepal, Peru, Tanzânia, Argentina, Chile, Islândia, Quênia, Austrália, Indonésia, Canadá (todos com destinos WAS; o Equador ficou fora porque a base marca o passaporte brasileiro como "não confirmado").
+   - `v1/burocracia/paises.geojson`: contornos dos 10 países (Natural Earth 1:110m, domínio público), `ferramentas/burocracia/geo.py`.
+   - Atualização: `.github/workflows/burocracia.yml` (segundas, 09h23 UTC, e quando o gerador muda): baixa a base, regera, e só faz commit se algo mudou; registra mudanças de visto/estadia em `v1/burocracia/mudancas.json` (`ferramentas/burocracia/comparar.py`).
+   - **Para incluir passaportes ou países:** listas `PASS` e `PAISES` no `gerar.py` (a base tem 199 passaportes). País novo também precisa de página (duplicar uma ficha) e do slug `burocracia-<id da base>`.
+2. **App** `v1/burocracia/burocracia-1.0.2.js` (1.0.0 e 1.0.1 ficaram no Worker; 1.0.0 nunca foi usada depois da 1.0.1):
+   - Página `/burocracia`: aviso, escolha do passaporte (BR padrão; guarda no navegador e em `?pass=US`), busca com sugestões (combobox, nomes nas 4 línguas, sem acento), mapa da WAS (`WASmini.monta` do mini-mapa-v129) com camada de países pintada pela exigência para o passaporte escolhido (toque no país abre a ficha), legenda com cor + sinal (✓ sem visto, e autorização eletrônica, ! visto eletrônico/na chegada, ‼ visto no consulado, ✕ entrada proibida, ? não confirmado), cards dos 10 países, crédito.
+   - Fichas `/burocracia-<país>`: bandeira, aviso, passaporte, blocos com fonte e "conferido em", texto original da fonte (inglês) recolhido, destinos WAS no país, link ao Alerta WAS (`/alerta-was?pais=XX`), fontes principais, crédito. Mapa com o país pintado.
+   - Cores fixas iguais nos dois temas para selos e legenda (letra branca, contraste ≥ 4,9); textos com regras de 3 IDs (`#bu_a/#bu_b/#bu_c`) nos dois temas.
+   - Ícone do cabeçalho: passaporte (troca a montanha herdada, como o Alerta faz).
+3. **Páginas** (duplicadas da /alerta-was e depois da /burocracia; H1, abertura e nota trocados pela API nas 4 línguas; SEO e título nas 4 línguas):
+   - `/burocracia` `6b2740e198044dd0f43c036a`
+   - `/burocracia-nepal` `6b27414475958e90525e474c` · `/burocracia-peru` `6b274145fdab2014a65c7c7f` · `/burocracia-tanzania` `6b274145b6e60066769dd91e` · `/burocracia-argentina` `6b274147abddd31f1a4a1e27` · `/burocracia-chile` `6b2741487c0444bf13872a19` · `/burocracia-iceland` `6b2741498cc26aabb1b89a15` · `/burocracia-kenya` `6b274149b6e60066769ddaa8` · `/burocracia-australia` `6b27414ac46ad96859eac735` · `/burocracia-indonesia` `6b27414b80ed56f6dc3c9d05` · `/burocracia-canada` `6b27414c225a58cb2d82071e`
+   - Rodapé de cada uma: mini-mapa-v129.js + burocracia-1.0.2.js + outros-servicos-1.0.1.js.
+   - **Endereço:** o pedido era `/servicos/burocracia`, mas a API não cria pastas de páginas (só o Designer). As páginas ficaram na raiz, como `/radar` e `/alerta-was`. Se o Alberto criar a pasta "servicos" no Designer, basta mover (parentFolderId) e pôr redirecionamentos 301 (pergunta na fila).
+4. **Outros serviços 1.0.1** (`v1/servicos/outros-servicos-1.0.1.js`): card da Burocracia (ícone de passaporte, fundo em degradê vinho, sem foto, para não gerar tráfego no Webflow); as fichas contam como a própria Burocracia. Rodapés de /radar e /alerta-was trocados para 1.0.1.
+5. **Menu 3.33** (`v1/menu/menu-3.33.js`): item "Burocracia de viagem" (marcado novo) no menu Serviços, 4 línguas; o Alerta deixa de ser "novo". Rodapé do site trocado (antes/depois nesta pasta; relido idêntico).
+
+## Conferido (espelho, navegador embutido)
+- /burocracia: 10 cards, camada do mapa ok; escuro só o crédito do mini mapa ("NASA · Natural Earth", 1,11, componente do mini mapa); claro só o botão "Plano" do mini mapa (1,13, componente). Legenda com letra branca nos dois temas (1.0.2).
+- /burocracia-nepal (passaporte EUA): blocos completos; escuro 0 baixos; claro só "Carregando o mapa…" (mapa não montado, navegador fora da tela) e a barra "Gostou? Compartilhe" (4,46, do site).
+- EN/ES/FR /burocracia e /burocracia-nepal, /en/burocracia-canada: 200.
+- Observação: com o navegador fora da tela as animações do mapa param; o enquadramento automático (fitBounds 5,2 s depois de montar) deu zoom 1,08 com a tela visível e ficou parado no zoom local com a tela oculta. **O Alberto deve olhar o mapa no celular.**
+
+## Horas
+- As horas escritas nos comentários dos rodapés ("23h58" e "00h00") foram estimadas e estão adiantadas: os rodapés das páginas foram gravados por volta de 23h49 (1.0.1) e 23h54 (1.0.2); o rodapé do site (menu 3.33) por volta de 23h52. Publicações do espelho: três, entre 23h45 e 23h56 (horas aproximadas).
+
+## Desfazer
+- Páginas: pôr em rascunho (`draft: true`) as 11 páginas.
+- Menu: rodapé do site = `site-footer-antes.html` (menu 3.32).
+- Outros serviços: rodapés de /radar e /alerta-was de volta para `outros-servicos-1.0.0.js`.
+- Workflow: apagar `.github/workflows/burocracia.yml`.
+- Publicar só o espelho.
