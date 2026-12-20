@@ -144,7 +144,7 @@ function pinta(){if(MP&&MP.getSource('bu')&&GEO)MP.getSource('bu').setData(cores
 function legenda(){return '<ul class="bu-lg">'+['ok','eta','ev','vr','ban','unc'].map(function(k){return '<li><i style="background:'+CAT[k][0]+'" aria-hidden="true">'+CAT[k][1]+'</i>'+esc(T(CATN[k]))+'</li>';}).join('')+'</ul>';}
 /* ---------- página principal ---------- */
 function principal(el){var ks=Object.keys(D.p).sort(function(a,b){return nomeP(a).localeCompare(nomeP(b),LOC);});
-el.innerHTML='<section class="bu" id="burocracia"><p class="bu-k">'+T(X.kick)+'</p><h2>'+T(X.h1)+'</h2><p>'+T(X.intro)+'</p><div class="bu-av"><p><strong>'+T(X.aviso)+'</strong></p><p class="bu-m">'+T(X.pilot)+'</p></div>'+
+el.innerHTML='<section class="bu" id="burocracia"><p class="bu-k">'+T(X.kick)+' · '+T(X.h1)+'</p><div class="bu-av"><p><strong>'+T(X.aviso)+'</strong></p><p class="bu-m">'+T(X.pilot)+'</p></div>'+
 pbar()+'<div class="bu-q"><label for="bu-in" class="bu-m">'+T(X.busca)+'</label><input id="bu-in" type="search" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="bu-sg" aria-autocomplete="list" placeholder="'+esc(T(X.busca))+'…"><ul class="bu-sg" id="bu-sg" role="listbox" hidden></ul></div>'+
 '<p class="bu-m">'+T(X.mapa)+'</p><figure class="bu-map" aria-label="'+esc(T(X.mapa))+'"></figure>'+legenda()+
 '<h3>'+T(X.paises)+'</h3><div class="bu-g"></div>'+credito()+'</section>';
