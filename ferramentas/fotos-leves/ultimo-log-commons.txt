@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 421; faltam: 4
-ok 2022083109_Talwaechter_Bastei_und_Nebelfelder_2022-a17465e3 (1920, 1280)
-ok Bastei__24613217232_-e84334f5 (1920, 1278)
-ok Bastei__24704664356_-be96acf1 (1920, 1278)
-ok Bastei_Bridge_-_panoramio-b9f78cbb (1920, 1273)
-novas: 4 prontas: 566 erros: 0
+lista: 425; faltam: 4
+ok Vall_del_Madriu_11-447eab55 (1920, 1080)
+ok Vall_del_Madriu-Perafita-Claror_-_101-6f7cebaa (1920, 1280)
+ok Vall_del_Madriu-Perafita-Claror_-_35-654916dc (1920, 1280)
+ok Vall_del_Madriu-Perafita-Claror_-_53-69cd059c (1920, 1280)
+novas: 4 prontas: 570 erros: 0
