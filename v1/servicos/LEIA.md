@@ -16,3 +16,8 @@
 - Radar: apagar o rodapé da página (volta a ficar vazio). Backup: `backup-webflow/outros-servicos-2026-12-18/`.
 - Alerta: tirar a linha do `outros-servicos-1.0.0.js` do rodapé (o resto fica igual ao backup `alerta-rodape-antes.html`).
 - Publicar só o espelho.
+
+## 1.0.1 (19/12/2026, ~23h50, Brasília, chat WAS Inicial 52)
+- = 1.0.0 + Burocracia de viagem (`/burocracia`): ícone de passaporte, fundo em degradê vinho (sem foto, para não pesar no tráfego do Webflow). As fichas `/burocracia-<país>` contam como a própria Burocracia (não mostram o card dela).
+- Rodapés: /radar e /alerta-was trocados para 1.0.1; as 11 páginas da Burocracia já carregam 1.0.1.
+- Desfazer: voltar os rodapés de /radar e /alerta-was para 1.0.0. LEIA: `backup-webflow/burocracia-2026-12-19/LEIA.md`.

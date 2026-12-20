@@ -1,0 +1,39 @@
+# Burocracia WAS (Serviço 2), 19/12/2026, chat WAS Inicial 52: baixa toda semana o Entry Requirements Dataset
+# (TravelRequirements.info, AXG Sp. z o.o., CC BY 4.0) e regera v1/burocracia/dados.json e paises.geojson.
+# Registra em v1/burocracia/mudancas.json o que mudou em visto e estadia. Sem mudança real, não faz commit.
+# Para incluir países ou passaportes: listas PAISES e PASS em ferramentas/burocracia/gerar.py.
+# Desfazer: apagar este arquivo (os dados ficam como estão).
+name: Burocracia WAS
+on:
+  schedule:
+    - cron: '23 9 * * 1'
+  push:
+    branches: [main]
+    paths: ['ferramentas/burocracia/**', '.github/workflows/burocracia.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: burocracia
+jobs:
+  dados:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Baixar a base e gerar
+        run: |
+          mkdir -p /tmp/erd /tmp/ne
+          git clone -q --depth 1 https://github.com/travel-requirements/entry-requirements /tmp/erd/src
+          curl -fsSL https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_admin_0_countries.geojson -o /tmp/ne/ne110.geojson
+          cp v1/burocracia/dados.json /tmp/antigo.json || true
+          python3 -I ferramentas/burocracia/gerar.py /tmp/erd/src v1/burocracia
+          python3 -I ferramentas/burocracia/comparar.py /tmp/antigo.json v1/burocracia/dados.json v1/burocracia/mudancas.json
+          python3 -I ferramentas/burocracia/geo.py /tmp/ne/ne110.geojson v1/burocracia/dados.json v1/burocracia/paises.geojson
+      - name: Publicar
+        run: |
+          git config user.name "WAS burocracia"; git config user.email "actions@users.noreply.github.com"
+          git add v1/burocracia/dados.json v1/burocracia/paises.geojson
+          [ -f v1/burocracia/mudancas.json ] && git add v1/burocracia/mudancas.json
+          git diff --cached --quiet && { echo "sem mudança"; exit 0; }
+          git commit -q -m "Burocracia WAS: dados atualizados"
+          git pull -q --rebase origin main && git push -q
