@@ -27,7 +27,7 @@ Registro completo: `backup-webflow/trafego-2026-12-20/LEIA.md`. Levantamento: `f
 - WASlegendas 1.0.24: créditos dos cards (300 KB em toda página) no Worker.
 - 280 fotos sem cópia leve geradas.
 **Falta (Alberto, no computador):**
-1. **Publicar no domínio oficial** (tudo acima só vale no worldadventuresociety.org depois disso). Perguntar/combinar com ele.
+1. ~~Publicar no domínio oficial~~ **NÃO precisa (Alberto, 20/12 08h58):** o domínio oficial ainda tem o site antigo, estático e pequeno; o portal pesado só existe no espelho. Logo, **o tráfego de ~200 GB vem do espelho (was-mirror.webflow.io)**, e as mudanças do chat 53 já valem onde o tráfego acontece. O passo mais importante do Alberto passa a ser **"Disable Webflow subdomain indexing"** (o Cloudflare não fica na frente do webflow.io).
 2. robots.txt (texto em `dossies/TRAFEGO-WEBFLOW-2026-12-19.md`), "Disable Webflow subdomain indexing", Cloudflare na frente do domínio (e-mail Google: MX/SPF/DKIM/DMARC/verificação com nuvem cinza), painel de uso (gráfico por dia).
 **Falta (Claude, pequeno):**
 3. 11 páginas da Burocracia ainda com mini mapa v129 → v130.
