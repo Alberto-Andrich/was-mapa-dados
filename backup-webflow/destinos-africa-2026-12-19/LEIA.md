@@ -177,3 +177,6 @@ Chade, Nigéria, Camarões e Guiné (conferir o nível da Guiné); depois Santa 
 
 ## Próximos (depois do chat 46)
 Nigéria, Camarões e Guiné (conferir o nível da Guiné, dica 125); depois Santa Helena, Mayotte e Saara Ocidental. Antes ou junto: consertar o `data-mm` das 6 páginas acima.
+
+## Datas automáticas no gerador (19/12/2026 22h14, chat 48; item B7 do relatório)
+`build.py`: o `dateModified` do JSON-LD, a data de "Informações práticas conferidas em…"/"Avisos conferidos pela WAS em…" (4 línguas) e o `publicado-em`/`atualizado-em` do `fielddata` deixaram de ser fixos (2026-12-19). Agora vêm de `WAS_DATA=AAAA-MM-DD` (variável de ambiente), ou de `D['data']` no `eNN.py`, ou da data de hoje em Brasília. Teste: com `WAS_DATA=2026-12-19` os corpos de e33 (comum) e e42 (guerra) saem idênticos aos de antes (md5 nas 4 línguas); com outra data, as 4 línguas mudam certo ("1er décembre" no francês). Os destinos já publicados não mudam.
