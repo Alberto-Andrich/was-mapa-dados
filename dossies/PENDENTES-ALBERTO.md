@@ -8,6 +8,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
+| 8 | A | 20/12 18h30 | Leva 4 de endereços em inglês feita (11 páginas: área restrita, /reframe, /downloads/was-logo, loja). Até importar a lista nova, os endereços antigos dessas páginas dão 404. | Importar redirects-WAS-2026-12-20-leva4.csv (825 regras): print, Delete all, Import com cabeçalho, conferir 825 |
 | 3 | B | 20/12 17h03 | Rotina do Radar: vai propor até 4 assuntos novos (inclui o corte dos dias gratuitos nos parques dos EUA, 16/12). A 1ª rodada (17h05) foi cancelada sozinha; disparada de novo às 18h23. | Aprovar ou recusar as propostas quando chegarem |
 | 4 | B | 20/12 16h00 (chat 58) | Imagem nova do Mapa da aventura na home: autorizar o navegador embutido a salvar mapa-capa-home.png na pasta Downloads e o Claude a ler essa pasta (só leitura). Pedido de novo às 18h25. | Autorizar ou não |
 | 7 | C | 20/12 17h03 | A tarefa agendada antiga "Radar WAS atualização semanal" (desligada) ainda existe (conferido 18h23); só pode ser apagada no claude.ai. | Apagar no claude.ai, em Tarefas agendadas |
