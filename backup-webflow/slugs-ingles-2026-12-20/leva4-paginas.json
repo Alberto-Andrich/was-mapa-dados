@@ -1,0 +1,78 @@
+[
+{
+"velho": "/contato/area-restrita/enviar-galeria-de-fotos",
+"novo": "/contact/members-area/submit-photo-gallery"
+},
+{
+"velho": "/contact/members-area/enviar-galeria-de-fotos",
+"novo": "/contact/members-area/submit-photo-gallery"
+},
+{
+"velho": "/contato/area-restrita/cadastrar-live",
+"novo": "/contact/members-area/register-live"
+},
+{
+"velho": "/contact/members-area/cadastrar-live",
+"novo": "/contact/members-area/register-live"
+},
+{
+"velho": "/contato/area-restrita/cadastrar-parceiro-operacional",
+"novo": "/contact/members-area/register-operating-partner"
+},
+{
+"velho": "/contact/members-area/cadastrar-parceiro-operacional",
+"novo": "/contact/members-area/register-operating-partner"
+},
+{
+"velho": "/contato/area-restrita/cadastrar-associado",
+"novo": "/contact/members-area/register-member"
+},
+{
+"velho": "/contact/members-area/cadastrar-associado",
+"novo": "/contact/members-area/register-member"
+},
+{
+"velho": "/contato/area-restrita/cadastrar-colaborador",
+"novo": "/contact/members-area/register-contributor"
+},
+{
+"velho": "/contact/members-area/cadastrar-colaborador",
+"novo": "/contact/members-area/register-contributor"
+},
+{
+"velho": "/contato/area-restrita/enviar-arquivos",
+"novo": "/contact/members-area/upload-files"
+},
+{
+"velho": "/contact/members-area/enviar-arquivos",
+"novo": "/contact/members-area/upload-files"
+},
+{
+"velho": "/contato/area-restrita/cadastrar-empresa-beneficio",
+"novo": "/contact/members-area/register-benefit-company"
+},
+{
+"velho": "/contact/members-area/cadastrar-empresa-beneficio",
+"novo": "/contact/members-area/register-benefit-company"
+},
+{
+"velho": "/contato/area-restrita/enviar-conteudo",
+"novo": "/contact/members-area/submit-content"
+},
+{
+"velho": "/contact/members-area/enviar-conteudo",
+"novo": "/contact/members-area/submit-content"
+},
+{
+"velho": "/reenquadrar",
+"novo": "/reframe"
+},
+{
+"velho": "/downloads/logo-da-was",
+"novo": "/downloads/was-logo"
+},
+{
+"velho": "/e-commerce/loja-was",
+"novo": "/e-commerce/was-store"
+}
+]
