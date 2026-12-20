@@ -4,6 +4,13 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 (colado) | c6wj07 | /world/great-explorers-poles | John Rae | 0,2% 50,6%, zoom 1,104, só aqui | regras.json, espelho |
+| 20/12 (colado) | nacc5h | /world/great-explorers-poles | Vivian Fuchs (antes 'contain') | 46,3% 36,1%, zoom 1,048, só aqui | regras.json, espelho |
+| 20/12 (colado) | up1g3l | /world/great-explorers-poles | Frank Hurley (antes 'contain') | 50,3% 4,7%, só aqui | regras.json, espelho |
+| 20/12 (colado) | ibd7bg | /world/great-explorers-poles | Carsten Borchgrevink (antes 'contain') | 56,4% 10,5%, só aqui | regras.json, espelho |
+| 20/12 (colado) | 9dzdxw | /world/great-explorers-poles | Adrien de Gerlache | 99,4% 26,7%, zoom 1,112, só aqui | regras.json, espelho |
+| 20/12 (colado) | siyzep | /world/great-explorers-poles | Jules Dumont d’Urville | 100% 14,6%, zoom 1,08, só aqui | regras.json, espelho |
+| 20/12 (colado) | nys29o | /world/great-explorers-poles | Fabian von Bellingshausen | 50% 75,3%, só aqui | regras.json, espelho |
 | 20/12 (colado) | t74x0d | /world/great-explorers-poles | Henry Hudson (antes 'contain') | 100% 2,1%, só aqui | regras.json, espelho |
 | 20/12 (colado) | knc6zf | /world/great-explorers-poles | Martin Frobisher | 50% 3,8%, só aqui | regras.json, espelho |
 | 20/12 (colado) | 6xp6ed | /world/great-explorers-poles | Julius Payer (antes 'contain') | 38,6% 24,1%, só aqui | regras.json, espelho |
