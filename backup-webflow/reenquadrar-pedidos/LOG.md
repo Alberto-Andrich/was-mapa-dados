@@ -4,6 +4,7 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 (colado) | frmra4 | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 57,8% 0%, só aqui | regras.json, espelho |
 | 20/12 (colado) | 02cpid | /world/great-explorers | Vicente Yáñez Pinzón | 47,4% 20,6%, zoom 1,262, só aqui | regras.json, espelho |
 | 20/12 (colado) | aqd19q | /world/great-explorers-deserts-and-great-crossings | Isabelle Eberhardt | 36,9% 22,2%, zoom 1,057, só aqui | regras.json, espelho |
 | 20/12 (colado) | 6q25yj | /world/great-explorers-deserts-and-great-crossings | Gertrude Bell (antes 'contain') | 48% 38,2%, só aqui | regras.json, espelho |
