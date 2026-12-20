@@ -25,7 +25,8 @@
   {
    "id": "k44810",
    "pag": [
-    "/world/territorios-de-aventura"
+    "/world/territorios-de-aventura",
+    "/world/adventure-territories"
    ],
    "sel": "#reportagens img.ds-card-img",
    "arq": "6b0951e6a14199eab173e4be",
@@ -34,7 +35,8 @@
   {
    "id": "rdjhni",
    "pag": [
-    "/world/territorios-de-aventura"
+    "/world/territorios-de-aventura",
+    "/world/adventure-territories"
    ],
    "sel": "#guias img.ds-card-img",
    "arq": "6b075a02265e18baec657950",
@@ -43,7 +45,8 @@
   {
    "id": "cv0o8z",
    "pag": [
-    "/world/territorios-de-aventura"
+    "/world/territorios-de-aventura",
+    "/world/adventure-territories"
    ],
    "sel": "#guias img.ds-card-img",
    "arq": "6b0827b18cf6b5750fde1272",
@@ -52,7 +55,8 @@
   {
    "id": "jfh7lt",
    "pag": [
-    "/world/territorios-de-aventura"
+    "/world/territorios-de-aventura",
+    "/world/adventure-territories"
    ],
    "sel": "#guias img.ds-card-img",
    "arq": "6b079763665deadded5bf3b2",
@@ -61,7 +65,8 @@
   {
    "id": "dfw8vp",
    "pag": [
-    "/world/territorios-de-aventura"
+    "/world/territorios-de-aventura",
+    "/world/adventure-territories"
    ],
    "sel": "#guias img.ds-card-img",
    "arq": "6b082a00a358840d1067a76f",
@@ -70,7 +75,8 @@
   {
    "id": "qprgdz",
    "pag": [
-    "/world/morcegos"
+    "/world/morcegos",
+    "/world/bats"
    ],
    "tipo": "fundo",
    "sel": "header.pg-avex-section",
@@ -80,7 +86,8 @@
   {
    "id": "8qk0c5",
    "pag": [
-    "/world/morcegos"
+    "/world/morcegos",
+    "/world/bats"
    ],
    "sel": "#ecolocalizacao img.dw-img",
    "arq": "6b0a1991169db2019778c68e_morc-ferradura",
@@ -89,7 +96,8 @@
   {
    "id": "vk0phu",
    "pag": [
-    "/world/morcegos"
+    "/world/morcegos",
+    "/world/bats"
    ],
    "sel": "#tamanhos img.dw-img",
    "arq": "6b0a199879bb3c704cceb96d_morc-kitti",
@@ -99,7 +107,8 @@
   {
    "id": "3m0uh8",
    "pag": [
-    "/world/morcegos"
+    "/world/morcegos",
+    "/world/bats"
    ],
    "sel": "#cacadores img.dw-img",
    "arq": "6b0a199923b41b561e12f31f_morc-noctilio",
@@ -109,7 +118,8 @@
   {
    "id": "zzsrlz",
    "pag": [
-    "/world/morcegos"
+    "/world/morcegos",
+    "/world/bats"
    ],
    "sel": "#colonias img.dw-img",
    "arq": "6b0a199b25bb24cd84d7ff42_morc-tadarida",
@@ -118,7 +128,8 @@
   {
    "id": "5kxy5u",
    "pag": [
-    "/world/morcegos"
+    "/world/morcegos",
+    "/world/bats"
    ],
    "sel": "#reproducao img.dw-img",
    "arq": "6b0a199223b41b561e12efe5_morc-maefilhote",
@@ -127,7 +138,8 @@
   {
    "id": "gv4s2c",
    "pag": [
-    "/world/morcegos"
+    "/world/morcegos",
+    "/world/bats"
    ],
    "sel": "#reproducao img.dw-img",
    "arq": "6b0a1991b55aeb293772a566_morc-newborn",
@@ -146,7 +158,8 @@
   {
    "id": "tkfxcn",
    "pag": [
-    "/world/grandes-exploradores"
+    "/world/grandes-exploradores",
+    "/world/great-explorers"
    ],
    "sel": "#ultimos img.dw-card-img",
    "arq": "6b26031c64f1f79593ae4a4b_bleriot-retrato-1908",
@@ -155,7 +168,8 @@
   {
    "id": "hs3f9r",
    "pag": [
-    "/world/grandes-exploradores-aviacao"
+    "/world/grandes-exploradores-aviacao",
+    "/world/great-explorers-aviation"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b0701370419854805ced25c_sx-retrato-1920",
@@ -165,7 +179,8 @@
   {
    "id": "w27lo6",
    "pag": [
-    "/world/grandes-exploradores-aviacao"
+    "/world/grandes-exploradores-aviacao",
+    "/world/great-explorers-aviation"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b06f207bc3fefa44328fa8e_guillaumet-retrato",
@@ -175,7 +190,8 @@
   {
    "id": "errjmh",
    "pag": [
-    "/world/grandes-exploradores-aviacao"
+    "/world/grandes-exploradores-aviacao",
+    "/world/great-explorers-aviation"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b0768b29ddc1c89f550db1a_sd-retrato",
@@ -184,7 +200,8 @@
   {
    "id": "8dehr8",
    "pag": [
-    "/world/grandes-exploradores-aviacao"
+    "/world/grandes-exploradores-aviacao",
+    "/world/great-explorers-aviation"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b07718f9e0de59e14505a2d_lb-retrato",
@@ -194,7 +211,8 @@
   {
    "id": "ozulnx",
    "pag": [
-    "/world/grandes-exploradores-aviacao"
+    "/world/grandes-exploradores-aviacao",
+    "/world/great-explorers-aviation"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b077a079e28acb14f3cbd7e_pc-retrato",
@@ -204,7 +222,8 @@
   {
    "id": "1ugb0a",
    "pag": [
-    "/world/grandes-exploradores-aviacao"
+    "/world/grandes-exploradores-aviacao",
+    "/world/great-explorers-aviation"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b08bafe4c4662bd5519f3cf_didier-daurat-retrato",
@@ -213,7 +232,8 @@
   {
    "id": "uyuyfc",
    "pag": [
-    "/world/grandes-exploradores-cavernas-e-mundo-subterraneo"
+    "/world/grandes-exploradores-cavernas-e-mundo-subterraneo",
+    "/world/great-explorers-caves-and-underground"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b0829faa98b78480c703ea2_mt-retrato",
@@ -223,7 +243,8 @@
   {
    "id": "id68or",
    "pag": [
-    "/world/grandes-exploradores-ciencia"
+    "/world/grandes-exploradores-ciencia",
+    "/world/great-explorers-science"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b06eb56a9aca99513b3aa1e_rondon-retrato-salvador",
@@ -232,7 +253,8 @@
   {
    "id": "p9vpz4",
    "pag": [
-    "/world/grandes-exploradores-ciencia"
+    "/world/grandes-exploradores-ciencia",
+    "/world/great-explorers-science"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b07557952994017285bfacc_cou-retrato",
@@ -241,7 +263,8 @@
   {
    "id": "o9dkfg",
    "pag": [
-    "/world/grandes-exploradores-ciencia"
+    "/world/grandes-exploradores-ciencia",
+    "/world/great-explorers-science"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b07557ab0419839303371ce_cdr-retrato",
@@ -250,7 +273,8 @@
   {
    "id": "70ubwv",
    "pag": [
-    "/world/grandes-exploradores-ciencia"
+    "/world/grandes-exploradores-ciencia",
+    "/world/great-explorers-science"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b075b84a0c7def6f1d98dff_hum-retrato",
@@ -260,7 +284,8 @@
   {
    "id": "ixkqmr",
    "pag": [
-    "/world/grandes-exploradores-ciencia"
+    "/world/grandes-exploradores-ciencia",
+    "/world/great-explorers-science"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b075b848bb90a66ca6aed68_bat-retrato",
@@ -270,7 +295,8 @@
   {
    "id": "4tvab2",
    "pag": [
-    "/world/grandes-exploradores-ciencia"
+    "/world/grandes-exploradores-ciencia",
+    "/world/great-explorers-science"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b075b84a0c7def6f1d98e1b_wal-retrato",
@@ -280,7 +306,8 @@
   {
    "id": "0qqpk7",
    "pag": [
-    "/world/grandes-exploradores-ciencia"
+    "/world/grandes-exploradores-ciencia",
+    "/world/great-explorers-science"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b0760651daea3c1c4b76305_cook-retrato",
@@ -290,7 +317,8 @@
   {
    "id": "1zn8yn",
    "pag": [
-    "/world/grandes-exploradores-ciencia"
+    "/world/grandes-exploradores-ciencia",
+    "/world/great-explorers-science"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b07606540ff2f354e3fc62b_mar-retrato",
@@ -300,7 +328,8 @@
   {
    "id": "yrq1n4",
    "pag": [
-    "/world/grandes-exploradores-ciencia"
+    "/world/grandes-exploradores-ciencia",
+    "/world/great-explorers-science"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b08817484a414f4f7ba18c1_wegener-retrato",
@@ -310,7 +339,8 @@
   {
    "id": "v4hhho",
    "pag": [
-    "/world/grandes-exploradores-ciencia"
+    "/world/grandes-exploradores-ciencia",
+    "/world/great-explorers-science"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b089ad8cfa4387be007174a_ferdinand-hayden-retrato",
@@ -320,7 +350,8 @@
   {
    "id": "yxbsxp",
    "pag": [
-    "/world/grandes-exploradores-ciencia"
+    "/world/grandes-exploradores-ciencia",
+    "/world/great-explorers-science"
    ],
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b099aef9839dd8cfa935dad_joseph-banks-retrato",
