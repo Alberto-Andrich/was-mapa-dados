@@ -21,10 +21,11 @@ def pega(u):
             print('  ', e, flush=True); time.sleep(5)
     raise RuntimeError(u)
 def info(f):
-    q = urllib.parse.urlencode({'action': 'query', 'titles': 'File:' + f, 'prop': 'imageinfo', 'iiprop': 'url|size|mediatype', 'format': 'json'})
+    q = urllib.parse.urlencode({'action': 'query', 'titles': 'File:' + f, 'prop': 'imageinfo', 'iiprop': 'url|size|mediatype|extmetadata', 'iiextmetadatafilter': 'LicenseShortName|Artist|Credit|DateTimeOriginal', 'format': 'json'})
     d = json.loads(pega('https://commons.wikimedia.org/w/api.php?' + q))
     p = next(iter(d['query']['pages'].values()))
     ii = p['imageinfo'][0]
+    global META; META = {k: (v or {}).get('value') for k, v in (ii.get('extmetadata') or {}).items()}
     return float(ii.get('duration') or 0), ii['url']
 def apara(im, lim=22):
     g = im.convert('L'); w, h = g.size; px = g.load()
@@ -63,5 +64,5 @@ for iid, slug, f in json.load(open('ferramentas/filmes/filmes.json')):
     n, i, t, im = esc[0]
     for w in (1280, 480):
         c = im.copy(); c.thumbnail((w, w)); c.save(f'{OUT}/{slug}-{w}.webp', quality=82)
-    res[slug] = {'id': iid, 'arquivo': f, 'segundo': t, 'indice': i, 'duracao': dur, 'ficha': 'https://commons.wikimedia.org/wiki/File:' + f.replace(' ', '_')}
+    res[slug] = {'id': iid, 'arquivo': f, 'segundo': t, 'indice': i, 'duracao': dur, 'ficha': 'https://commons.wikimedia.org/wiki/File:' + f.replace(' ', '_'), 'meta': META}
     json.dump(res, open(OUT + '/capas.json', 'w'), ensure_ascii=False, indent=1)
