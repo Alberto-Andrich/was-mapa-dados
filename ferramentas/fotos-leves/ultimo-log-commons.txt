@@ -1,6 +1,7 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 389; faltam: 2
-ok Camels_in_the_Labyrinthe__Maze__sandstone_area_of_the_Ennedi-f13204cc (1920, 1280)
-ok Ourini_Arch_at_sunset__Ennedi__Chad__40598172781_-25a29ecf (1920, 1280)
-novas: 2 prontas: 534 erros: 0
+lista: 392; faltam: 3
+ok OBUDU_MOUNTAINS_MORNING-4b55b659 (1920, 1282)
+ok Osun-Osogbo_Sacred_shrine_02-a7937b91 (1920, 1282)
+ok OsunOsogbo_Shrine_Sunset_over_the_Osun_River-7faea643 (1920, 1280)
+novas: 3 prontas: 537 erros: 0
