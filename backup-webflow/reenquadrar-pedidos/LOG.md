@@ -4,6 +4,13 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 (colado) | lpe31h | /world/great-explorers-backlands-and-indigenous-peoples | Fernão Dias Pais | 0% 59,9%, zoom 1,051, só aqui | regras.json, espelho |
+| 20/12 (colado) | wvlcgo | /world/great-explorers-backlands-and-indigenous-peoples | Hernando de Soto | 34% 79,6%, só aqui | regras.json, espelho |
+| 20/12 (colado) | whjzsl | /world/great-explorers-backlands-and-indigenous-peoples | Pedro Teixeira | 0% 86,2%, zoom 1,203, só aqui | regras.json, espelho |
+| 20/12 (colado) | 1kzfbc | /world/great-explorers-backlands-and-indigenous-peoples | Carl von Martius | 7,3% 35%, zoom 1,192, só aqui | regras.json, espelho |
+| 20/12 (colado) | 2bxoib | /world/great-explorers-backlands-and-indigenous-peoples | Henri Coudreau (antes 'contain') | 36,2% 44,8%, só aqui | regras.json, espelho |
+| 20/12 (colado) | fx5p1a | /world/great-explorers-backlands-and-indigenous-peoples | Percy Fawcett | 50% 63,5%, só aqui | regras.json, espelho |
+| 20/12 (colado) | o0qlns | /world/great-explorers-backlands-and-indigenous-peoples | Marechal Rondon (antes 'contain') | 50% 24,2%, só aqui | regras.json, espelho |
 | 20/12 (colado) | 6mdv48 | /world/great-explorers-jungles-and-rainforests | William More Gabb | 50% 19,2%, só aqui | regras.json, espelho |
 | 20/12 (colado) | nkti34 | /world/great-explorers-jungles-and-rainforests | Juan Vázquez de Coronado | 0,4% 27%, zoom 1,089, só aqui | regras.json, espelho |
 | 20/12 (colado) | hu2thh | /world/great-explorers-jungles-and-rainforests | Richard Spruce (antes 'contain') | 50% 50%, só aqui | regras.json, espelho |

@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 19h00",
+ "versao": "2026-12-20 19h03",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -1163,6 +1163,79 @@
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b09963bbe039f2772251d82_cr-r-gabb",
    "pos": "50% 19.2%"
+  },
+  {
+   "id": "o0qlns",
+   "pag": [
+    "/world/great-explorers-backlands-and-indigenous-peoples",
+    "/world/grandes-exploradores-sertao-e-povos-indigenas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b06eb56a9aca99513b3aa1e_rondon-retrato-salvador",
+   "pos": "50% 24.2%"
+  },
+  {
+   "id": "fx5p1a",
+   "pag": [
+    "/world/great-explorers-backlands-and-indigenous-peoples",
+    "/world/grandes-exploradores-sertao-e-povos-indigenas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b0755798a8627405fd4dc8e_faw-retrato",
+   "pos": "50% 63.5%"
+  },
+  {
+   "id": "2bxoib",
+   "pag": [
+    "/world/great-explorers-backlands-and-indigenous-peoples",
+    "/world/grandes-exploradores-sertao-e-povos-indigenas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b07557ab0419839303371ce_cdr-retrato",
+   "pos": "36.2% 44.8%"
+  },
+  {
+   "id": "1kzfbc",
+   "pag": [
+    "/world/great-explorers-backlands-and-indigenous-peoples",
+    "/world/grandes-exploradores-sertao-e-povos-indigenas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b07606540ff2f354e3fc62b_mar-retrato",
+   "pos": "7.3% 35%",
+   "z": 1.192
+  },
+  {
+   "id": "whjzsl",
+   "pag": [
+    "/world/great-explorers-backlands-and-indigenous-peoples",
+    "/world/grandes-exploradores-sertao-e-povos-indigenas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b079c71cf7290105a3bc248_pt-retrato",
+   "pos": "0% 86.2%",
+   "z": 1.203
+  },
+  {
+   "id": "wvlcgo",
+   "pag": [
+    "/world/great-explorers-backlands-and-indigenous-peoples",
+    "/world/grandes-exploradores-sertao-e-povos-indigenas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b081229168a87bd5edc5998_hs-retrato",
+   "pos": "34% 79.6%"
+  },
+  {
+   "id": "lpe31h",
+   "pag": [
+    "/world/great-explorers-backlands-and-indigenous-peoples",
+    "/world/grandes-exploradores-sertao-e-povos-indigenas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b0f685da589291ea4f0ec88_fernao-dias-retrato-bernardelli",
+   "pos": "0% 59.9%",
+   "z": 1.051
   }
  ]
 }
