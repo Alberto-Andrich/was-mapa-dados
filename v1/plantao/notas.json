@@ -124,7 +124,11 @@
       "Ce fut le premier vol contrôlé et soutenu d’un avion à moteur. Le même jour, Wilbur a réalisé le vol le plus long : 59 secondes et environ 260 mètres."
      ]
     }
-   }
+   },
+   "img": "h-wright-1903",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/First_flight2.jpg/1920px-First_flight2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "John T. Daniels, Wikimedia Commons, Public domain"
   },
   {
    "id": "h-amundsen-1911",
@@ -163,7 +167,11 @@
       "Ils furent les premiers à y parvenir. L’équipe britannique de Robert Falcon Scott y arriva environ cinq semaines plus tard, le 17 janvier 1912, et ne survécut pas au retour."
      ]
     }
-   }
+   },
+   "img": "h-amundsen-1911",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Scotts_Gruppe_am_Polheim-Zelt_Amundsens.jpg/1920px-Scotts_Gruppe_am_Polheim-Zelt_Amundsens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Henry Bowers, Wikimedia Commons, Public domain"
   },
   {
    "id": "40fe21ecc3",
@@ -716,7 +724,11 @@
       "L’ascension a comporté un bivouac imprévu et quelques gelures, mais la cordée a atteint le sommet."
      ]
     }
-   }
+   },
+   "img": "4436ce95d6",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Kangchenjunga%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_ilustr": true,
+   "img_credito": "My Discovery, Wikimedia Commons, CC BY 2.0"
   },
   {
    "id": "de39b53619",
