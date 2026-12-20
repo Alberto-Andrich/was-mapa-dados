@@ -1,11 +1,11 @@
-# Relatório do que ainda falta fazer (19/12/2026, 23h32, fim do chat WAS Inicial 51)
+# Relatório do que ainda falta fazer (19/12/2026, 23h58, fim do chat WAS Inicial 52)
 
 Pedido do Alberto (chat 47): **resolver primeiro os problemas do site que não precisem dele no computador (ele está no celular), antes de conteúdo novo** (África e o resto ficam depois).
 
 ## A. Esperando o Alberto
 1. **Semáforo do "Quando ir" (tema 1.1.30):** teste visual dele; ajustes, se vierem, passam na frente de tudo.
 2. ~~Serviços 2 e 3: aprovar o escopo~~ **DECIDIDO no chat 51 (23h30): prioridade = Serviço 2, Burocracia, começando pelo piloto de 10 países; passaportes Brasil (padrão), EUA, França e Espanha** (outros entram depois sem retrabalho). Serviço 3 (Saúde) fica para depois.
-3. **Perguntas abertas:** 1 a 20 do dossiê 2014 (menos a 18); 26 (script `wasfotossecoes` no Designer, opcional); 27 (pôr "Navios da ciência" no menu ou não); **29 (chat 48): regravar os 52 corpos com links para os perfis conjuntos antigos (vários chats) ou deixar a correção no navegador?** (A 28, página 404, RESOLVIDA no chat 47: tema 1.1.31.)
+3. **Perguntas abertas:** 30 (chat 52): criar a pasta "servicos" no Designer para mover a Burocracia para /servicos/burocracia, ou deixar na raiz como /radar e /alerta-was? 1 a 20 do dossiê 2014 (menos a 18); 26 (script `wasfotossecoes` no Designer, opcional); 27 (pôr "Navios da ciência" no menu ou não); **29 (chat 48): regravar os 52 corpos com links para os perfis conjuntos antigos (vários chats) ou deixar a correção no navegador?** (A 28, página 404, RESOLVIDA no chat 47: tema 1.1.31.)
 4. **Só ele, no Designer:** apagar o Curaçao duplicado; contagem de destinos parada em 100; imagem Open Graph em 5 modelos; H1 e textos fixos de /alerta-was.
 5. **Fim da fila (item 11):** textos de conflito do Alerta; onde fica a página Megaflash; e-mail à BnF (oferecido).
 
@@ -19,10 +19,24 @@ Pedido do Alberto (chat 47): **resolver primeiro os problemas do site que não p
 7. ~~`build.py` com datas fixas~~ **FEITO** (22h10): gerador da África com datas automáticas (`WAS_DATA`).
 8. Para o Alberto olhar no computador: mapas da Sodebo (`pl=1`) e dos perfis v114 a v117 (pergunta 10).
 
-## B2. PRIORIDADE DO CHAT 52: Serviço 2, Burocracia (piloto)
-Escopo em `dossies/ESCOPO-SERVICOS-2-3-2026-12-18.md`. Piloto: 10 países dos destinos atuais; passaportes BR (padrão), US, FR, ES; base *Entry Requirements Dataset* (TravelRequirements.info, CC BY 4.0, GitHub `travel-requirements/entry-requirements`), com fonte e data de cada fato e crédito; página `/servicos/burocracia` (busca por país + mapa da WAS colorido pela exigência de visto) + ficha por país; 4 línguas; temas claro e escuro; item do menu Serviços. Licenças de aventura e bloco nos destinos ficam para as etapas seguintes. Só no espelho.
+## B0. PRIORIDADE NOVA (chat 52, 23h40): tráfego do Webflow (~200 GB num plano de 50 GB)
+Diagnóstico e passo a passo em `dossies/TRAFEGO-WEBFLOW-2026-12-19.md`.
+1. **Só o Alberto (no computador):** robots.txt bloqueando robôs de IA (texto pronto no arquivo); "Disable Webflow subdomain indexing"; Cloudflare na frente do domínio oficial (Block AI bots, Bot Fight Mode, cache); olhar o painel de uso e o Billing. **Esperando resposta dele.**
+2. **Claude:** levantamento pela API das imagens do CMS mais pesadas (bytes por item, maiores primeiro) e troca por versões comprimidas, aos poucos (processo "Fotos leves"). Começar pelo levantamento (só API, nenhuma página aberta).
+3. Regra reforçada: nada de fotos novas do Webflow em cards de serviço (o card da Burocracia usa degradê, sem foto).
 
-## C. Conteúdo novo (depois do Serviço 2)
+## B2. Serviço 2, Burocracia — PILOTO FEITO no chat 52 (23h55)
+`/burocracia` + 10 fichas `/burocracia-<país>` (Nepal, Peru, Tanzânia, Argentina, Chile, Islândia, Quênia, Austrália, Indonésia, Canadá), passaportes BR/US/FR/ES, mapa da WAS pintado, 4 línguas, SEO, menu 3.33, Outros serviços 1.0.1, workflow semanal. LEIA `backup-webflow/burocracia-2026-12-19/LEIA.md`.
+Falta (próximas etapas, na ordem):
+1. **Alberto olhar no celular** (mapa enquadrando os países; com o navegador embutido fora da tela não deu para ver a animação).
+2. Pasta `/servicos/` no Designer (só o Alberto) se ele quiser o endereço `/servicos/burocracia`; depois mover as 11 páginas e pôr 301 (pergunta 30).
+3. Etapa 2: mais países (os 199) — página por país custa 1 chamada de criação + textos; pensar em criar em lote (10 por chamada) e só para países com destino WAS primeiro.
+4. Mais passaportes (lista `PASS` no gerador; ex.: Portugal, Argentina, Alemanha, Reino Unido).
+5. Etapa 3: licenças de aventura (curadoria WAS, fonte oficial, por destino: Nepal TIMS/parques, Aconcágua, Kilimanjaro, Denali, Galápagos, Torres del Paine, Antártica, Svalbard).
+6. Etapa 4: bloco "Burocracia" em cada destino.
+7. Open Graph com imagem nas 11 páginas (hoje sem imagem).
+
+## C. Conteúdo novo (depois do B0)
 1. África: ~~Nigéria (`e43`)~~ **FEITA no chat 49** (22h40, alerta alto, EUA nível 3); ~~Camarões (`e44`)~~ **FEITO no chat 50** (23h01, alerta regional, EUA nível 2 com 3 regiões no nível 4); ~~Guiné~~ **FEITA no chat 51** (23h21): destino **Futa Jalom (Fouta Djallon)**, `e45.py`, gerador comum.
 2. Territórios da África: **Santa Helena e Mayotte** (gerador comum, `e46.py`/`e47.py` copiando o `e45.py`); **Saara Ocidental** (alerta, nome neutro). Depois do Serviço 2.
 3. Depois da África: Europa, Ásia, Oceania e territórios (listas em `PERGUNTAS-PENDENTES.md`, 17/12).
@@ -30,7 +44,8 @@ Escopo em `dossies/ESCOPO-SERVICOS-2-3-2026-12-18.md`. Piloto: 10 países dos de
 5. Mapas do espaço: globo e viagem do artefato; Voyager com sistema solar animado.
 6. Doações e campanhas no site: estudo e opções.
 
-## C2. Fim da fila (chats 49 a 51)
+## C2. Fim da fila (chats 49 a 52)
+- Chat 52: Santa Helena, Mayotte e Saara Ocidental NÃO começados (o chat foi do piloto da Burocracia e do diagnóstico do tráfego).
 - Chat 51: perfis de **Gaspard Mollien** e **René Caillié** não existem (citados sem link no Futa Jalom); candidatos a novos perfis.
 - Conferir os avisos do Reino Unido e da Austrália para a Nigéria (citados sem data; não conferidos na busca de 19/12) e acrescentar a data nas fontes, se o Alberto quiser.
 - Camarões cita EUA, Reino Unido e **Canadá** (a busca não trouxe a Austrália). Se o Alberto quiser a Austrália também, acrescentar.
