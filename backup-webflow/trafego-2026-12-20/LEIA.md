@@ -72,4 +72,4 @@ Colar `mapa-da-aventura-head-antes.html` e `mapa-da-aventura-footer-antes.html` 
 - `corpos_leves.py`: backup novo por rodada (`trafego-corpos-2026-12-20-HHMM`, não sobrescreve o de 08h20) e lista `sem-leve.txt` do que ficou sem cópia.
 - Teste (1234) → piloto 8 itens (1243; Buhl EN conferido nos 2 temas) → 65 restantes (09h49). 73 itens-língua, 76 fotos, todos em Grandes exploradores. Espelho publicado; /fr/explorers/flavio-leao conferido nos 2 temas (16 fotos do Worker, 0 quebradas).
 - Sobra só `lugar-manaslu-monal.jpg` (4 corpos): o arquivo não existe mais no Webflow (HTTP 403) → a foto já está quebrada nesses corpos; não gasta tráfego. Vai para a fila de conteúdo (trocar ou tirar a foto).
-- Desfazer: backups `backup-webflow/trafego-corpos-2026-12-20-1243/` e `-1249*/` (gravar `valor` de volta).
+- Desfazer: backups `backup-webflow/trafego-corpos-2026-12-20-1243/` e `-1247/` (gravar `valor` de volta).
