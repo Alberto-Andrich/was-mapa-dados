@@ -20,3 +20,8 @@ https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b078cf21aeb5eceaa46
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b078cf2370ac459635dbfec_mapa-visao-mundial-v1-4096.jpg
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0960409f2263c9023e4008_calota-norte-v1.png
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0a27f15c255e3b4fed4cab_mapa-castelos-v2.json
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b1645b2cb77458a074842e9_waslegendas-1.0.23.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b12d060d7cf5edd4e5ca95c%2Fxcfotografos-1.2.1.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b0a50c4115cd62fd3c4e1d9%2Fwasmosaicolivros-1.2.3.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b13dd36f60a8893715ae2df%2Fwasgecred-1.0.0.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b16204ed9ef002d050f0cdb%2Fwasnestedialoader-1.1.4.js
