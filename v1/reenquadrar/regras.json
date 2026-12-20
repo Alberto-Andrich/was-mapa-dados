@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 18h43",
+ "versao": "2026-12-20 18h44",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -653,6 +653,87 @@
    "arq": "6b077a079e28acb14f3cbd7e_pc-retrato",
    "pos": "44.6% 100%",
    "z": 1.126
+  },
+  {
+   "id": "25wz9c",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b079684eadc3e66eef8b931_jc-retrato",
+   "pos": "86.2% 100%",
+   "z": 1.304
+  },
+  {
+   "id": "2kw9o7",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b0c6b9dd276a2e89a28bb38_fernao-mendes-pinto-sem-filete",
+   "pos": "100% 41.2%"
+  },
+  {
+   "id": "n22l8r",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b08122913473cef8c1afe43_jq-retrato",
+   "pos": "50% 51.9%"
+  },
+  {
+   "id": "exoh44",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b08122949261a095122d30d_at-retrato",
+   "pos": "74.6% 17.5%"
+  },
+  {
+   "id": "38msh1",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b088b2a65297c06c7907fcc_frobisher-retrato",
+   "pos": "50% 6.4%"
+  },
+  {
+   "id": "s0leqs",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b088e1590b7bb21407e8d8f_hudson-retrato",
+   "pos": "43.7% 5.9%"
+  },
+  {
+   "id": "kiht27",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b08b7a1dc075e92ac7fe16d_robert-fitzroy-retrato",
+   "pos": "48.2% 68.5%"
+  },
+  {
+   "id": "cgmjng",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b08bdc37ed5d091bc8a4a61_bellingshausen-retrato",
+   "pos": "50% 71.2%"
   }
  ]
 }
