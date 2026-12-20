@@ -1,0 +1,34 @@
+# Plantão WAS (20/12/2026, chat "WAS Inicial 62"): imagens ilustrativas livres do Wikimedia Commons para as notas sem imagem
+# (ferramentas/plantao/ilustrar.py + ilustrar-termos.json), depois baixa as cópias leves para v1/plantao/img/ (imagens.py).
+# Disparar: gh api -X POST repos/Alberto-Andrich/was-mapa-dados/actions/workflows/plantao-ilustrar.yml/dispatches -f ref=main
+# Desfazer: apagar este arquivo; tirar img/img_src/img_credito/img_ilustr das notas no notas.json.
+name: Plantao WAS ilustrar
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'ferramentas/plantao/ilustrar.py'
+      - 'ferramentas/plantao/ilustrar-termos.json'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: plantao-was
+jobs:
+  ilustrar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Escolher e baixar
+        run: |
+          pip install -q pillow
+          python3 ferramentas/plantao/ilustrar.py
+          python3 ferramentas/plantao/imagens.py
+      - name: Publicar
+        run: |
+          git config user.name "WAS plantao"
+          git config user.email "actions@users.noreply.github.com"
+          git add v1/plantao/notas.json v1/plantao/img ferramentas/plantao/ilustracoes.json
+          if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
+          git commit -q -m "Plantão WAS: imagens ilustrativas"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 7; done; exit 1
