@@ -18,6 +18,7 @@ BIG = re.compile(r'gal|dw-img|dw-fig|hero|abertura|capa', re.I)
 LEV = set(re.sub(r'-(480|960|1600)\.webp$', '', f) for f in os.listdir('v1/leves'))
 HOJE = time.strftime('%Y-%m-%d')
 BK = f'backup-webflow/trafego-corpos-{HOJE}'
+if os.path.exists(BK): BK += time.strftime('-%H%M')  # 20/12: não sobrescrever o backup de uma rodada anterior do mesmo dia
 
 def api(metodo, caminho, corpo=None):
     for t in range(6):

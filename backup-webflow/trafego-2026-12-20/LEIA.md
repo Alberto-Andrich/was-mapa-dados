@@ -65,3 +65,4 @@ Colar `mapa-da-aventura-head-antes.html` e `mapa-da-aventura-footer-antes.html` 
 | 12/12 | 1,15 | | | |
 - Duas ondas: 4–7/12 (~60 GB) e 13–19/12 (~172 GB). Em 8–12/12 o site gastou ~1–3 GB/dia, apesar de 97 commits em 11/12 e 96 em 12/12: o gasto NÃO acompanha o ritmo do nosso trabalho (19/12, com 525 commits, gastou o mesmo que 17/12, com 152) → sinal de robôs externos.
 - 20/12: 5,15 GB em ~12 h (ritmo ~10 GB/dia), quase todo ANTES das medidas das 08h–09h10 (Brasília) fazerem efeito. Medir de novo em 21 e 22/12.
+- 09h27: o painel só separa por arquivo ou por tipo de arquivo (não por página). Arquivos = 20,03 GB às 12h26 UTC. Candidato rápido: `logo WAS 2-B.png` (578 MB no mês, em todas as páginas) → Worker, se não estiver preso no Designer.
