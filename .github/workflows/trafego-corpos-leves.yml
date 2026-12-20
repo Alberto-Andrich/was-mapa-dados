@@ -1,0 +1,30 @@
+# Tráfego do Webflow (20/12/2026): troca nos corpos do CMS as fotos originais do Webflow pelas cópias leves do Worker.
+# Só roda à mão (Actions → Trafego corpos leves → Run workflow). Precisa do segredo WEBFLOW_TOKEN_CMS (CMS leitura e escrita).
+# Modo "teste" não muda nada (só relatório e backup). Depois de "gravar", publicar SÓ o espelho (publish_site, customDomains []).
+name: Trafego corpos leves
+on:
+  workflow_dispatch:
+    inputs:
+      modo: { description: 'teste ou gravar', default: 'teste', required: true }
+      colecoes: { description: 'ids das coleções, separados por vírgula (vazio = todas)', default: '', required: false }
+      limite: { description: 'máximo de itens-língua a gravar', default: '100000', required: false }
+permissions:
+  contents: write
+concurrency: trafego-corpos
+jobs:
+  corpos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u ferramentas/trafego/corpos_leves.py "${{ inputs.modo }}"
+        env:
+          WEBFLOW_TOKEN_CMS: ${{ secrets.WEBFLOW_TOKEN_CMS }}
+          COLECOES: ${{ inputs.colecoes }}
+          LIMITE: ${{ inputs.limite }}
+      - name: Guardar backup e relatório
+        run: |
+          git config user.name "WAS trafego"; git config user.email "actions@users.noreply.github.com"
+          git add backup-webflow/trafego-corpos-*; git diff --cached --quiet && exit 0
+          git commit -m "Trafego: corpos leves (${{ inputs.modo }}) $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done; exit 1
