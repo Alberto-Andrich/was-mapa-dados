@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T00:21:13Z",
+ "at": "2026-12-20T00:38:10Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2026-12-19": 77,
+  "2026-12-19": 78,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T21:37-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Mini mapa de The Baths voltou a aparecer",
+   "link": "https://was-mirror.webflow.io/destinations/the-baths",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T21:25-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Cachoeira de Maletsunyane, no Lesoto",
    "link": "https://was-mirror.webflow.io/destinations/maletsunyane-falls",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T15:17-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Parque Nacional do Lago Malawi, em Cape",
-   "link": "https://was-mirror.webflow.io/destinations/lake-malawi-national-park",
    "publicado": true
   }
  ]
