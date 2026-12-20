@@ -1,4 +1,4 @@
-# Relatório do que ainda falta fazer (19/12/2026, 22h47, fim do chat WAS Inicial 49)
+# Relatório do que ainda falta fazer (19/12/2026, 23h05, fim do chat WAS Inicial 50)
 
 Pedido do Alberto (chat 47): **resolver primeiro os problemas do site que não precisem dele no computador (ele está no celular), antes de conteúdo novo** (África e o resto ficam depois).
 
@@ -20,15 +20,16 @@ Pedido do Alberto (chat 47): **resolver primeiro os problemas do site que não p
 8. Para o Alberto olhar no computador: mapas da Sodebo (`pl=1`) e dos perfis v114 a v117 (pergunta 10).
 
 ## C. Conteúdo novo (depois dos problemas; a seção B que não depende do Alberto acabou no chat 48)
-1. África, modo guerra: ~~Nigéria (`e43`)~~ **FEITA no chat 49** (22h40, alerta alto, EUA nível 3); **Camarões** (`e44`, conferir o nível antes); Guiné (conferir o nível antes, dica 125).
+1. África: ~~Nigéria (`e43`)~~ **FEITA no chat 49** (22h40, alerta alto, EUA nível 3); ~~Camarões (`e44`)~~ **FEITO no chat 50** (23h01, alerta regional, EUA nível 2 com 3 regiões no nível 4); **Guiné**: nível conferido no chat 50 = **nível 2, sem regiões no 4** → **gerador comum** (`e33.py`, com "Quando ir" e semáforo), dados na dica 146 do dossiê 2305. **Próximo item.**
 2. Territórios da África: Santa Helena e Mayotte (gerador comum, `e33.py`); Saara Ocidental (alerta, nome neutro).
 3. Depois da África: Europa, Ásia, Oceania e territórios (listas em `PERGUNTAS-PENDENTES.md`, 17/12).
 4. Pauta: grande reportagem sobre aventura e deficiência.
 5. Mapas do espaço: globo e viagem do artefato; Voyager com sistema solar animado.
 6. Doações e campanhas no site: estudo e opções.
 
-## C2. Fim da fila (chat 49)
+## C2. Fim da fila (chats 49 e 50)
 - Conferir os avisos do Reino Unido e da Austrália para a Nigéria (citados sem data; não conferidos na busca de 19/12) e acrescentar a data nas fontes, se o Alberto quiser.
+- Camarões cita EUA, Reino Unido e **Canadá** (a busca não trouxe a Austrália). Se o Alberto quiser a Austrália também, acrescentar.
 
 ## D. Condicionais e só se o Alberto pedir
 - Se o Neste dia ou a Linha do tempo forem regerados: `ferramentas/migrar_duplas/migrar.py`. Corpos PT de Peck, Markham e Buhl quando regravados.
