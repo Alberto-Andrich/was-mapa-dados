@@ -4,6 +4,7 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 18h06 (colado) | ozulnx | /world/grandes-exploradores-aviacao | Auguste Piccard (pc-retrato) | 65,6% 99,7%, zoom 1,143, só aqui | regras.json, espelho |
 | 20/12 18h05 (colado) | 8dehr8 | /world/grandes-exploradores-aviacao | Charles Lindbergh (lb-retrato) | 14,7% 98,8%, zoom 1,126, só aqui | regras.json, espelho |
 | 20/12 18h05 (colado) | errjmh | /world/grandes-exploradores-aviacao | Santos-Dumont (sd-retrato) | 50% 100%, só aqui | regras.json, espelho |
 | 20/12 18h05 (colado) | w27lo6 | /world/grandes-exploradores-aviacao | Henri Guillaumet | 13,5% 0%, zoom 1,086, só aqui | regras.json, espelho |

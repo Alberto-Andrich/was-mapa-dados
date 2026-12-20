@@ -190,6 +190,16 @@
    "arq": "6b07718f9e0de59e14505a2d_lb-retrato",
    "pos": "14.7% 98.8%",
    "z": 1.126
+  },
+  {
+   "id": "ozulnx",
+   "pag": [
+    "/world/grandes-exploradores-aviacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b077a079e28acb14f3cbd7e_pc-retrato",
+   "pos": "65.6% 99.7%",
+   "z": 1.143
   }
  ]
 }
