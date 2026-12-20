@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T10:57:00Z",
+ "at": "2026-12-20T11:27:53Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 1,
+ "hoje": 2,
  "dias": {
-  "2026-12-20": 1,
+  "2026-12-20": 2,
   "2026-12-19": 86,
   "2026-12-18": 41,
   "2026-12-17": 33,
@@ -20,6 +20,14 @@
   "2026-12-07": 162
  },
  "itens": [
+  {
+   "t": "2026-12-20T08:26-03:00",
+   "hora": true,
+   "secao": "Técnica",
+   "titulo": "Tráfego do Webflow",
+   "link": "https://was-mirror.webflow.io/destinations/salvador",
+   "publicado": true
+  },
   {
    "t": "2026-12-20T07:55-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Pico Cão Grande, em São Tomé e Príncipe",
    "link": "https://was-mirror.webflow.io/destinations/pico-cao-grande",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T16:29-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Lago Assal, em Djibuti, o ponto mais baixo",
-   "link": "https://was-mirror.webflow.io/destinations/lake-assal",
    "publicado": true
   }
  ]
