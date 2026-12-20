@@ -1,11 +1,11 @@
-# Relatório do que ainda falta fazer (19/12/2026, atualizado às 22h12 no chat WAS Inicial 48; versão anterior: 21h27, fim do chat 47)
+# Relatório do que ainda falta fazer (19/12/2026, 22h21, fim do chat WAS Inicial 48)
 
 Pedido do Alberto (chat 47): **resolver primeiro os problemas do site que não precisem dele no computador (ele está no celular), antes de conteúdo novo** (África e o resto ficam depois).
 
 ## A. Esperando o Alberto
 1. **Semáforo do "Quando ir" (tema 1.1.30):** teste visual dele; ajustes, se vierem, passam na frente de tudo.
 2. **Serviços 2 e 3 (fila item 1):** aprovar o escopo em `dossies/ESCOPO-SERVICOS-2-3-2026-12-18.md`.
-3. **Perguntas abertas:** 1 a 20 do dossiê 2014 (menos a 18); 26 (script `wasfotossecoes` no Designer, opcional); 27 (pôr "Navios da ciência" no menu ou não). (A 28, página 404, RESOLVIDA no chat 47: tema 1.1.31.)
+3. **Perguntas abertas:** 1 a 20 do dossiê 2014 (menos a 18); 26 (script `wasfotossecoes` no Designer, opcional); 27 (pôr "Navios da ciência" no menu ou não); **29 (chat 48): regravar os 52 corpos com links para os perfis conjuntos antigos (vários chats) ou deixar a correção no navegador?** (A 28, página 404, RESOLVIDA no chat 47: tema 1.1.31.)
 4. **Só ele, no Designer:** apagar o Curaçao duplicado; contagem de destinos parada em 100; imagem Open Graph em 5 modelos; H1 e textos fixos de /alerta-was.
 5. **Fim da fila (item 11):** textos de conflito do Alerta; onde fica a página Megaflash; e-mail à BnF (oferecido).
 
@@ -19,7 +19,7 @@ Pedido do Alberto (chat 47): **resolver primeiro os problemas do site que não p
 7. ~~`build.py` com datas fixas~~ **FEITO** (22h10): gerador da África com datas automáticas (`WAS_DATA`).
 8. Para o Alberto olhar no computador: mapas da Sodebo (`pl=1`) e dos perfis v114 a v117 (pergunta 10).
 
-## C. Conteúdo novo (depois dos problemas)
+## C. Conteúdo novo (depois dos problemas; a seção B que não depende do Alberto acabou no chat 48)
 1. África, modo guerra: Nigéria (`e43`), Camarões; Guiné (conferir o nível antes, dica 125).
 2. Territórios da África: Santa Helena e Mayotte (gerador comum, `e33.py`); Saara Ocidental (alerta, nome neutro).
 3. Depois da África: Europa, Ásia, Oceania e territórios (listas em `PERGUNTAS-PENDENTES.md`, 17/12).
