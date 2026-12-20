@@ -4,6 +4,8 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 (colado) | aqd19q | /world/great-explorers-deserts-and-great-crossings | Isabelle Eberhardt | 36,9% 22,2%, zoom 1,057, só aqui | regras.json, espelho |
+| 20/12 (colado) | 6q25yj | /world/great-explorers-deserts-and-great-crossings | Gertrude Bell (antes 'contain') | 48% 38,2%, só aqui | regras.json, espelho |
 | 20/12 18h11 (colado) | yxbsxp | /world/grandes-exploradores-ciencia | Joseph Banks | 0% 100%, zoom 1,116, só aqui | regras.json, espelho |
 | 20/12 18h11 (colado) | v4hhho | /world/grandes-exploradores-ciencia | Ferdinand Hayden (antes 'contain') | 98,9% 33%, zoom 1,044, só aqui | regras.json, espelho |
 | 20/12 18h10 (colado) | yrq1n4 | /world/grandes-exploradores-ciencia | Alfred Wegener (antes 'contain') | 78,4% 21,1%, zoom 1,032, só aqui | regras.json, espelho |
