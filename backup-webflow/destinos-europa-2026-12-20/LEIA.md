@@ -25,3 +25,8 @@ Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia 
 - Foto `Vall del Madriu-Perafita-Claror - 101.jpg`, Ferran Llorens, CC BY-SA 2.0; capa `Vall_del_Madriu-Perafita-Claror_-_101-6f7cebaa`. Candidatas não usadas: `_-_35-654916dc`, `_-_53-69cd059c`, `Vall_del_Madriu_11-447eab55`.
 - Fatos: UNESCO 2004 (ampliação 2006), 4.247 ha (9 a 10% do país), zona tampão 4.092 ha, Ramsar 28/8/2013 (~350 áreas úmidas; Estany de l’Illa 12,5 ha), sem estradas, GR7/GR11. EUA nível 1 (21/5/2026).
 - **O espelho não foi publicado depois do Madriu** (esperando os redirecionamentos da troca de pastas): conferir no próximo publish.
+
+## Bélgica: Hautes Fagnes (High Fens), 20/12 (chat 56), gravado ~11h57 (espelho: publicar)
+- Item `6b27ec6d4be7bfcbf38940eb`, slug `high-fens`, 4 línguas, `e52.py`, semáforo abr.–out. Alerta `["be"]`. Fila `e52-hautes-fagnes.json` (gravar, conferido nas 4 línguas).
+- Foto `Paysage des Hautes Fagnes.jpg`, Timothy Cohen, CC BY 4.0 (pessoa de costas, pequena); capa `Paysage_des_Hautes_Fagnes-76cd0505`. Não usadas: `Hohes_Venn_im_Mai-be83562`, `Traumlandschaft-d638f365`, `R_serve_Naturelle_des_Hautes_Fagnes__Parc_Naturel_Hautes_Fag-47804c03`. A gruta de Han ficou de fora: fotos fracas no Commons (2592 px, interiores); o perfil de Martel existe (`/explorers/edouard-alfred-martel`) e pode ligar um futuro destino de Han.
+- Fatos: reserva 1957, ~4.500 ha (a maior e mais antiga da Bélgica), Signal de Botrange 694 m, Ramsar 24/3/2003, zonas B/C/D, bandeira diária, Diploma Europeu do Conselho da Europa (sem ano no texto), Croix des Fiancés jan. 1871 "segundo a tradição". EUA nível 2 terrorismo (23/7/2026).
