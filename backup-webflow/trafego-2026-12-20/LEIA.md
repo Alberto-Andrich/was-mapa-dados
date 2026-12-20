@@ -38,3 +38,15 @@ Colar `mapa-da-aventura-head-antes.html` e `mapa-da-aventura-footer-antes.html` 
 - "Webflow subdomain indexing" já estava desligada: o espelho serve "User-agent: * / Disallow: /". O tráfego pesado vinha de robôs que ignoram o robots.txt.
 - robots.txt (lista de robôs de IA e SEO) colado e salvo pelo Alberto; vale para o domínio oficial no lançamento. Espelho publicado só no subdomínio; robots.txt do espelho conferido (continua bloqueando tudo).
 - 09h10: "Allow Artificial Intelligence Bots" = Off (Traffic controls), confirmado pelo Alberto; espelho publicado de novo (só subdomínio).
+
+## Burocracia com mini mapa v130 (chat 54, 09h13)
+- Rodapés das 11 páginas da Burocracia (`/burocracia` e as 10 fichas): `mini-mapa-v129.js` → `mini-mapa-v130.js` (camadas do Worker). Antes/depois em `burocracia/`. Durante a gravação, o rodapé do Nepal ficou ~1 min com um texto errado; regravado certo na chamada seguinte, antes da publicação. Espelho publicado (só subdomínio).
+- Desfazer: colar `burocracia/<página>-footer-antes.html` e publicar só o espelho.
+
+## Painel de uso do Webflow (chat 54, 09h13, print do Alberto; dados de 20/12 12h12 UTC, com até 24 h de atraso)
+- Mês de cobrança: 4/12/2026 a 3/1/2027. **Total 245,34 GB (490% de 50 GB)**; média 14,43 GB/dia; pico **37,72 GB em 15/12**; o painel aponta salto em 16/12 (26,75 GB, 2,2× a média de 7 dias de 12,19 GB); +551% contra 3/11–3/12 (≈ 37,7 GB, abaixo do limite → este é o 1º mês acima).
+- Curva acumulada: 4–7/12 sobe até ~58 GB; 7–12/12 quase parada; **13–19/12 sobe forte (~25–37 GB/dia)**; 19→20/12 achata (dia 20 incompleto).
+- **Arquivos (assets) = só 19,89 GB (8%)**: imagens 95%, scripts 3%, outros 2%. Maiores: `logo WAS 2-B.png` 577,8 MB; `.webp` 302 MB; `capa-v12-rotas299.jpg` 277,6 MB; `cas-sigiriya.webp` 209,7 MB; `ant-paradise.jpg` 204 MB. **Os outros ~225 GB (92%) não são arquivos: são as próprias páginas (HTML)** — visitas/robôs às milhares de páginas do CMS em 4 línguas.
+- Page Views e Sessions: "–" (sem Analyze).
+- Cobrança (ajuda do Webflow): 1º mês acima do limite não é cobrado ("surge protection"); se o 2º mês seguido (4/1–3/2/2027) também passar de 50 GB, o plano é promovido automaticamente e cobrado.
+- Código do site (head + rodapé) = ~26 KB, repetido em cada página (maior parte comentários).
