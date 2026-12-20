@@ -4,6 +4,14 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 (colado) | yv4ieu | /world/great-explorers-poles | Børge Ousland (antes 'contain') | 41,1% 18%, só aqui | regras.json, espelho |
+| 20/12 (colado) | yprpt3 | /world/great-explorers-poles | Robert Falcon Scott | 49,4% 25,6%, zoom 1,199, só aqui | regras.json, espelho |
+| 20/12 (colado) | 00g0ym | /world/great-explorers-poles | Robert Peary | 49,6% 10,2%, só aqui | regras.json, espelho |
+| 20/12 (colado) | 6wmwzv | /world/great-explorers-poles | Fridtjof Nansen (antes 'contain') | 50% 25%, só aqui | regras.json, espelho |
+| 20/12 (colado) | 8nxbe2 | /world/great-explorers-poles | Roald Amundsen | 58,1% 64,9%, zoom 1,076, só aqui | regras.json, espelho |
+| 20/12 (colado) | yfytzz | /world/great-explorers-poles | Ernest Shackleton (antes 'contain') | 56,4% 12,9%, só aqui | regras.json, espelho |
+| 20/12 (colado) | gtwecn | /world/great-explorers-oceans-and-navigation | George Vancouver | 100% 37,4%, zoom 1,065, só aqui | regras.json, espelho |
+| 20/12 (colado) | tkudix | /world/great-explorers-oceans-and-navigation | Joseph Banks | 0,3% 96,4%, zoom 1,145, só aqui | regras.json, espelho |
 | 20/12 (colado) | at4d7x | /world/great-explorers-oceans-and-navigation | Aleixo Belov | 60,5% 97,6%, zoom 1,174, só aqui | regras.json, espelho |
 | 20/12 (colado) | cgmjng | /world/great-explorers-oceans-and-navigation | Fabian von Bellingshausen | 50% 71,2%, só aqui | regras.json, espelho |
 | 20/12 (colado) | kiht27 | /world/great-explorers-oceans-and-navigation | Robert FitzRoy | 48,2% 68,5%, só aqui | regras.json, espelho |
