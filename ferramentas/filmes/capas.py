@@ -20,10 +20,10 @@ def pega(u):
             print('  ', e, flush=True); time.sleep(5)
     raise RuntimeError(u)
 def info(f):
-    q = urllib.parse.urlencode({'action': 'query', 'titles': 'File:' + f, 'prop': 'imageinfo|videoinfo', 'iiprop': 'url|size|mediatype', 'viprop': 'size', 'format': 'json'})
+    q = urllib.parse.urlencode({'action': 'query', 'titles': 'File:' + f, 'prop': 'imageinfo', 'iiprop': 'url|size|mediatype', 'format': 'json'})
     d = json.loads(pega('https://commons.wikimedia.org/w/api.php?' + q))
     p = next(iter(d['query']['pages'].values()))
-    ii = (p.get('videoinfo') or p.get('imageinfo'))[0]
+    ii = p['imageinfo'][0]
     return float(ii.get('duration') or 0), ii['url']
 def nota(im):
     g = im.convert('L'); st = ImageStat.Stat(g); m, s = st.mean[0], st.stddev[0]
