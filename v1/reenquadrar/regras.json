@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 19h55",
+ "versao": "2026-12-20 20h00",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -237,6 +237,35 @@
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b07557952994017285bfacc_cou-retrato",
    "pos": "50% 27.9%"
+  },
+  {
+   "id": "o9dkfg",
+   "pag": [
+    "/world/grandes-exploradores-ciencia"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b07557ab0419839303371ce_cdr-retrato",
+   "pos": "50% 42%"
+  },
+  {
+   "id": "70ubwv",
+   "pag": [
+    "/world/grandes-exploradores-ciencia"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b075b84a0c7def6f1d98dff_hum-retrato",
+   "pos": "87.1% 94.8%",
+   "z": 1.153
+  },
+  {
+   "id": "ixkqmr",
+   "pag": [
+    "/world/grandes-exploradores-ciencia"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b075b848bb90a66ca6aed68_bat-retrato",
+   "pos": "78.8% 78.1%",
+   "z": 1.322
   }
  ]
 }
