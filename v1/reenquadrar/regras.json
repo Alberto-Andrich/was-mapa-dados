@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 18h35",
+ "versao": "2026-12-20 18h39",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -486,6 +486,88 @@
    "sel": "#herois-lista img",
    "arq": "6b25b3bb72636522a6d5c9c0_Nain-singh-41850428",
    "pos": "50% 33.3%"
+  },
+  {
+   "id": "33gb7z",
+   "pag": [
+    "/world/unsung-heroes",
+    "/world/herois-invisiveis"
+   ],
+   "sel": "#herois-lista img",
+   "arq": "6b25b3bb72636522a6d5c9c6_Kinthup-db49cce3",
+   "pos": "49.7% 20.8%",
+   "z": 1.012
+  },
+  {
+   "id": "mf7j79",
+   "pag": [
+    "/world/great-explorers-mountains",
+    "/world/grandes-exploradores-montanhas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b0700718505165058fcd6d3_messner-retrato-2026-v2",
+   "pos": "41.4% 45%"
+  },
+  {
+   "id": "5ntcox",
+   "pag": [
+    "/world/great-explorers-mountains",
+    "/world/grandes-exploradores-montanhas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b089e1ce8e8ba7f05bc2fdb_hans-meyer-retrato",
+   "pos": "10.2% 42.8%",
+   "z": 1.071
+  },
+  {
+   "id": "daspz8",
+   "pag": [
+    "/world/great-explorers-mountains",
+    "/world/grandes-exploradores-montanhas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b0c6b9d905b8748909775bb_johannes-rebmann-sem-filete",
+   "pos": "50% 27.3%"
+  },
+  {
+   "id": "vwivsm",
+   "pag": [
+    "/world/great-explorers-mountains",
+    "/world/grandes-exploradores-montanhas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b15aaccc4ee95e051078b50_alberto-de-agostini-retrato",
+   "pos": "50% 49.2%"
+  },
+  {
+   "id": "79ww6d",
+   "pag": [
+    "/world/great-explorers-mountains",
+    "/world/grandes-exploradores-montanhas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b08b25ec0d5e4be2726a638_chris-bonington-retrato",
+   "pos": "50% 58.7%"
+  },
+  {
+   "id": "e9m5e0",
+   "pag": [
+    "/world/great-explorers-mountains",
+    "/world/grandes-exploradores-montanhas"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b08af1e1a5cb0a1d95e27f4_eric-shipton-retrato",
+   "pos": "50% 0%"
+  },
+  {
+   "id": "2heqtm",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b070f45f36c00408cdd1424_hen-retrato",
+   "pos": "62.6% 86.6%"
   }
  ]
 }
