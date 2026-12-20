@@ -228,6 +228,15 @@
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b06eb56a9aca99513b3aa1e_rondon-retrato-salvador",
    "pos": "81.5% 21.8%"
+  },
+  {
+   "id": "p9vpz4",
+   "pag": [
+    "/world/grandes-exploradores-ciencia"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b07557952994017285bfacc_cou-retrato",
+   "pos": "50% 27.9%"
   }
  ]
 }
