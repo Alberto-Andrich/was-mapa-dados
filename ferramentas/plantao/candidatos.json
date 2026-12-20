@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-20T23:22+00:00",
+ "gerado": "2026-12-20T23:50+00:00",
  "status": {
   "sd-sci": "ok 46 de 60",
   "sd-env": "ok 26 de 60",
@@ -16,10 +16,22 @@
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 0 de 15",
   "explorersweb": "ok 19 de 63",
-  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
+  "gripped": "ok 10 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "b3cc69ac0c",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Joe Kinder, 46, Climbs Death of Villains 5.15a",
+   "link": "https://gripped.com/news/joe-kinder-46-climbs-death-of-villains-5-15a/",
+   "data": "2026-12-20T21:16:20+00:00",
+   "desc": "Joe Kinder has repeated Death of Villains, a route he originally bolted and for which Kai Lightner made the first ascent The post Joe Kinder, 46, Climbs Death of Villains 5.15a appeared first on Gripped Magazine .",
+   "img": ""
+  },
   {
    "id": "63e08ac614",
    "feed": "deeperblue",
@@ -30,6 +42,30 @@
    "link": "https://www.deeperblue.com/chilean-hospital-seeks-to-repair-hyperbaric-chamber-in-the-wake-of-divers-death/",
    "data": "2026-12-20T18:00:00+00:00",
    "desc": "A hospital in Chile is completing the paperwork for a contract to repair its hyperbaric chamber folioing the death of a diver who was unable to use it, with work expected to take up to three months.",
+   "img": ""
+  },
+  {
+   "id": "3e9acda532",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Holiday Gift Ideas for Climbers Who Already Have It All",
+   "link": "https://gripped.com/profiles/holiday-gift-ideas-for-climbers-who-already-have-it-all/",
+   "data": "2026-12-20T17:33:18+00:00",
+   "desc": "It can be hard to buy a present for a climber who seemingly already has everything – here are a few ideas The post Holiday Gift Ideas for Climbers Who Already Have It All appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
+   "id": "7cb8020112",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Jérôme St-Michel Climbs Cobra Crack in Squamish",
+   "link": "https://gripped.com/news/jerome-st-michel-climbs-cobra-crack-in-squamish/",
+   "data": "2026-12-20T14:56:49+00:00",
+   "desc": "La Sportiva has dropped a new video featuring Jérôme St-Michel's ascent of Cobra Crack 5.14 trad earlier this year The post Jérôme St-Michel Climbs Cobra Crack in Squamish appeared first on Gripped Magazine .",
    "img": ""
   },
   {
@@ -81,6 +117,18 @@
    "img": ""
   },
   {
+   "id": "44ade7089c",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "New Utah V15 Has One of the Hardest Moves in the World",
+   "link": "https://gripped.com/news/new-hardest-move-ive-done-zach-galla-opens-v15-in-utah/",
+   "data": "2026-12-19T20:14:10+00:00",
+   "desc": "Zach Galla FAs and Ben Hanna repeats Life After Death V15 in Little Cottonwood Canyon The post New Utah V15 Has One of the Hardest Moves in the World appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
    "id": "01b5c1c2d9",
    "feed": "deeperblue",
    "fonte": "DeeperBlue",
@@ -114,6 +162,18 @@
    "link": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
    "data": "2026-12-19T09:56:31+00:00",
    "desc": "RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems in the Brazilian Amazon. Known as piabeiros, these fishermen are often overlooked in the global aquarium industry, a market estimated to be worth up to […]",
+   "img": ""
+  },
+  {
+   "id": "51b09cac45",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Mountain Author Ed Douglas Talks Writing and Climbing",
+   "link": "https://gripped.com/books-podcast/mountain-author-ed-douglas-talks-writing-and-climbing/",
+   "data": "2026-12-19T08:56:47+00:00",
+   "desc": "Ed Douglas is an award-winning British mountaineer and writer whose acclaimed books and journalism explore the people, cultures, history and landscapes of the Himalaya and the wider mountain world The post Mountain Author Ed Douglas Talks Writing and Climbing appeared first on Gripped Magazine .",
    "img": ""
   },
   {
@@ -321,6 +381,18 @@
    "img": ""
   },
   {
+   "id": "8506674948",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "New 300-metre M6 Up Snowy North Face in Italy",
+   "link": "https://gripped.com/news/new-300-metre-m6-up-snowy-north-face-in-italy/",
+   "data": "2026-12-18T15:30:40+00:00",
+   "desc": "Conditions on Rauchkofel were nearly perfect for a team of three to fire up a new route in a push The post New 300-metre M6 Up Snowy North Face in Italy appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
    "id": "d03701f8d4",
    "feed": "divemag",
    "fonte": "DIVE Magazine",
@@ -501,6 +573,18 @@
    "img": ""
   },
   {
+   "id": "5c12e28ef0",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Mélissa Le Nevé Climbs Greenspit 5.14a Trad",
+   "link": "https://gripped.com/news/melissa-le-neve-climbs-greenspit-5-14a-trad/",
+   "data": "2026-12-18T01:19:26+00:00",
+   "desc": "\"Learning to place my gear while climbing in this crack roof was a pretty good adventure!\" – Le Nevé The post Mélissa Le Nevé Climbs Greenspit 5.14a Trad appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
    "id": "d2b58a3fd5",
    "feed": "mongabay",
    "fonte": "Mongabay",
@@ -522,6 +606,18 @@
    "link": "https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/",
    "data": "2026-12-17T19:35:43+00:00",
    "desc": "Leopards have all but vanished from the forests of eastern Cambodia and southern Laos, killed off by hunters’ snares that also stripped the land of the large hoofed animals the cats depend on for food. Yet those forests still form the largest connected stretch of leopard habitat among the areas studied in a new analysis […]",
+   "img": ""
+  },
+  {
+   "id": "68132e4397",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Climbing Fighting for a Place at 2032 Olympics",
+   "link": "https://gripped.com/indoor-climbing/climbing-fighting-for-a-place-at-2032-olympics/",
+   "data": "2026-12-17T19:23:45+00:00",
+   "desc": "Climbing remains a candidate sport for Brisbane 2032, with a final IOC decision expected in April 2027 following further evaluation The post Climbing Fighting for a Place at 2032 Olympics appeared first on Gripped Magazine .",
    "img": ""
   },
   {
@@ -582,6 +678,18 @@
    "link": "https://explorersweb.com/new-japanese-route-on-6000m-peak-near-kangchenjunga/",
    "data": "2026-12-17T17:01:47+00:00",
    "desc": "Despite an unplanned bivy and some frostbite, two Japanese have made a first ascent of 6,300m Kyabura Peak in eastern Nepal.",
+   "img": ""
+  },
+  {
+   "id": "f8039c172c",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Will Bosi Says V19 or V20 Could be Possible",
+   "link": "https://gripped.com/news/will-bosi-says-v19-or-v20-could-be-possible/",
+   "data": "2026-12-17T15:36:03+00:00",
+   "desc": "\"I think we still have the potential to push the hardest grade quite a bit maybe to V19 or even V20 in the years to come but I think this will come from longer boulders like Exodia rather than from single moves like Burden.\" - Will Bosi The post Will Bosi Says V19 or V20 Could be Possible appeared first on Gripped Magazine .",
    "img": ""
   },
   {
@@ -798,6 +906,18 @@
    "link": "https://theconversation.com/nz-companies-have-big-climate-ambitions-how-many-match-what-science-demands-298965",
    "data": "2026-12-16T22:36:10+00:00",
    "desc": "New research explores why some of NZ’s largest companies embrace ambitious emissions reduction targets while others are reluctant to commit to them.",
+   "img": ""
+  },
+  {
+   "id": "515b14b57d",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Jakob Schubert Talks About His Send of DNA 5.15d",
+   "link": "https://gripped.com/news/jakob-schubert-talks-about-his-send-of-dna-5-15d/",
+   "data": "2026-12-16T20:15:10+00:00",
+   "desc": "A new 4K video of Schubert's 5.15d ascent has been released with his added full commentary The post Jakob Schubert Talks About His Send of DNA 5.15d appeared first on Gripped Magazine .",
    "img": ""
   },
   {
