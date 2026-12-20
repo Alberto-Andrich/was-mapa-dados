@@ -4,6 +4,7 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 18h00 (colado) | sydqie | /world/castles (Masada) | cas-masada | 50% 34,9%, só aqui | regras.json, espelho |
 | 20/12 17h58 (colado) | gv4s2c | /world/morcegos (Reprodução) | recém-nascido (morc-newborn; antes 'contain', agora preenche o quadro) | 36,2% 55,6%, zoom 1,035, só aqui | regras.json, espelho |
 | 20/12 17h58 (colado) | 5kxy5u | /world/morcegos (Reprodução) | mãe e filhote (morc-maefilhote) | 50% 100%, só aqui | idem |
 | 20/12 17h57 (colado) | zzsrlz | /world/morcegos (Colônias e longevidade) | morcego-de-cauda-livre (morc-tadarida) | 50% 71,7%, só aqui | idem |
