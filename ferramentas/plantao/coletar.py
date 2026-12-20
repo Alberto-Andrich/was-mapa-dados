@@ -63,8 +63,18 @@ def data(s):
 
 def loc(e): return e.tag.split('}')[-1]
 
+def conserta(xmlb):
+    s = xmlb.decode('utf-8', 'replace')
+    for fim in ('</rss>', '</feed>', '</rdf:RDF>'):
+        k = s.rfind(fim)
+        if k > 0: s = s[:k + len(fim)]; break
+    s = re.sub(r'&(?!(?:[a-zA-Z][a-zA-Z0-9]*|#[0-9]+|#x[0-9a-fA-F]+);)', '&amp;', s)
+    s = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', s)
+    return s.encode('utf-8')
+
 def itens(xmlb):
-    raiz = ET.fromstring(xmlb)
+    try: raiz = ET.fromstring(xmlb)
+    except ET.ParseError: raiz = ET.fromstring(conserta(xmlb))
     out = []
     for e in raiz.iter():
         t = loc(e)

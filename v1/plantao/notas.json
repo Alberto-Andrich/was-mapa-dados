@@ -1,1 +1,682 @@
-{"atualizado":"","notas":[]}
+{
+ "atualizado": "2026-12-20T23:21+00:00",
+ "notas": [
+  {
+   "id": "40fe21ecc3",
+   "cat": "oceanos",
+   "fonte": "DeeperBlue",
+   "link": "https://www.deeperblue.com/wooden-schooner-tom-boy-lost-in-1880-found-upright-in-lake-superior/",
+   "lic": "com",
+   "data": "2026-12-20T06:00:00+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Escuna perdida em 1880 é achada de pé no Lago Superior",
+     "resumo": [
+      "A Great Lakes Shipwreck Historical Society encontrou a escuna de madeira Tom Boy, desaparecida em 1880, ainda em pé no fundo do Lago Superior, perto de Marquette, Michigan.",
+      "Naufrágios de água doce e fria costumam se conservar muito bem, o que faz dos Grandes Lagos um destino disputado pelo mergulho técnico."
+     ]
+    },
+    "es": {
+     "titulo": "Una goleta perdida en 1880 aparece en pie en el lago Superior",
+     "resumo": [
+      "La Great Lakes Shipwreck Historical Society encontró la goleta de madera Tom Boy, perdida en 1880, todavía en pie en el fondo del lago Superior, cerca de Marquette, Michigan.",
+      "Los naufragios en agua dulce y fría suelen conservarse muy bien, lo que convierte a los Grandes Lagos en un destino codiciado del buceo técnico."
+     ]
+    },
+    "en": {
+     "titulo": "Schooner lost in 1880 found upright in Lake Superior",
+     "resumo": [
+      "The Great Lakes Shipwreck Historical Society has located the wooden schooner Tom Boy, lost in 1880, still standing upright on the bed of Lake Superior near Marquette, Michigan.",
+      "Cold fresh water tends to preserve wrecks remarkably well, which makes the Great Lakes a prized destination for technical divers."
+     ]
+    },
+    "fr": {
+     "titulo": "Une goélette perdue en 1880 retrouvée debout dans le lac Supérieur",
+     "resumo": [
+      "La Great Lakes Shipwreck Historical Society a localisé la goélette en bois Tom Boy, perdue en 1880, toujours debout au fond du lac Supérieur, près de Marquette (Michigan).",
+      "L’eau douce et froide conserve très bien les épaves, ce qui fait des Grands Lacs une destination prisée de la plongée technique."
+     ]
+    }
+   }
+  },
+  {
+   "id": "01b5c1c2d9",
+   "cat": "oceanos",
+   "fonte": "DeeperBlue",
+   "link": "https://www.deeperblue.com/worlds-largest-tropical-marine-forest-mapped/",
+   "lic": "com",
+   "data": "2026-12-19T18:00:00+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Cientistas brasileiros mapeiam a maior floresta marinha tropical conhecida",
+     "resumo": [
+      "Pesquisadores do Brasil mapearam o que descrevem como a maior floresta marinha tropical conhecida do mundo, com pelo menos 14.500 km² de fundo do mar.",
+      "Florestas de algas abrigam peixes e invertebrados e funcionam como berçário: conhecer seu tamanho é o primeiro passo para protegê-las."
+     ]
+    },
+    "es": {
+     "titulo": "Científicos brasileños cartografían el mayor bosque marino tropical conocido",
+     "resumo": [
+      "Investigadores de Brasil cartografiaron lo que describen como el mayor bosque marino tropical conocido del mundo, con al menos 14.500 km² de fondo marino.",
+      "Los bosques de algas dan refugio a peces e invertebrados y sirven de criadero: conocer su tamaño es el primer paso para protegerlos."
+     ]
+    },
+    "en": {
+     "titulo": "Brazilian scientists map the largest known tropical marine forest",
+     "resumo": [
+      "Researchers in Brazil have mapped what they call the world’s largest known tropical marine forest, covering at least 14,500 km² of seabed.",
+      "Seaweed forests shelter fish and invertebrates and act as nurseries: knowing how big they are is the first step to protecting them."
+     ]
+    },
+    "fr": {
+     "titulo": "Des scientifiques brésiliens cartographient la plus grande forêt marine tropicale connue",
+     "resumo": [
+      "Des chercheurs brésiliens ont cartographié ce qu’ils décrivent comme la plus grande forêt marine tropicale connue au monde, sur au moins 14 500 km² de fond marin.",
+      "Les forêts d’algues abritent poissons et invertébrés et servent de nurseries : connaître leur étendue est la première étape pour les protéger."
+     ]
+    }
+   }
+  },
+  {
+   "id": "11c72ec59b",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/weekend-warm-up-first-winter-ascent-of-the-casarotto-route-on-fitz-roy/",
+   "lic": "com",
+   "data": "2026-12-19T13:36:39+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Filme mostra a primeira escalada invernal da via Casarotto, no Fitz Roy",
+     "resumo": [
+      "Um documentário acompanha a primeira ascensão de inverno da via Casarotto, no Pilar Goretta do Fitz Roy, na Patagônia.",
+      "O filme também homenageia o italiano Renato Casarotto, que abriu a via e é um dos nomes lendários do alpinismo solitário."
+     ]
+    },
+    "es": {
+     "titulo": "Un filme muestra la primera invernal de la vía Casarotto en el Fitz Roy",
+     "resumo": [
+      "Un documental sigue la primera ascensión invernal de la vía Casarotto, en el Pilar Goretta del Fitz Roy, en la Patagonia.",
+      "La película también rinde homenaje al italiano Renato Casarotto, que abrió la vía y es una leyenda del alpinismo en solitario."
+     ]
+    },
+    "en": {
+     "titulo": "Film follows the first winter ascent of the Casarotto route on Fitz Roy",
+     "resumo": [
+      "A documentary follows the first winter ascent of the Casarotto route on Fitz Roy’s Goretta Pillar in Patagonia.",
+      "It is also a tribute to Italy’s Renato Casarotto, who opened the line and remains a legend of solo alpinism."
+     ]
+    },
+    "fr": {
+     "titulo": "Un film sur la première hivernale de la voie Casarotto au Fitz Roy",
+     "resumo": [
+      "Un documentaire suit la première ascension hivernale de la voie Casarotto, sur le pilier Goretta du Fitz Roy, en Patagonie.",
+      "Le film rend aussi hommage à l’Italien Renato Casarotto, qui a ouvert la voie et reste une légende de l’alpinisme en solitaire."
+     ]
+    }
+   }
+  },
+  {
+   "id": "5f1627b64b",
+   "cat": "oceanos",
+   "fonte": "DeeperBlue",
+   "link": "https://www.deeperblue.com/wild-fish-can-tell-individual-divers-apart/",
+   "lic": "com",
+   "data": "2026-12-19T06:00:00+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Peixes selvagens reconhecem cada mergulhador",
+     "resumo": [
+      "Um novo estudo mostrou que sargos selvagens conseguem distinguir um mergulhador de outro, mesmo quando os dois usam equipamento idêntico.",
+      "O resultado reforça que os peixes percebem muito mais do que se supunha sobre quem entra no seu ambiente."
+     ]
+    },
+    "es": {
+     "titulo": "Los peces salvajes reconocen a cada buceador",
+     "resumo": [
+      "Un nuevo estudio mostró que los sargos salvajes distinguen a un buceador de otro, incluso cuando ambos llevan un equipo idéntico.",
+      "El resultado refuerza que los peces perciben mucho más de lo que se creía sobre quién entra en su entorno."
+     ]
+    },
+    "en": {
+     "titulo": "Wild fish can tell divers apart",
+     "resumo": [
+      "A new study found that wild seabream can distinguish one scuba diver from another, even when both wear identical gear.",
+      "It adds to evidence that fish notice far more than we assumed about who enters their world."
+     ]
+    },
+    "fr": {
+     "titulo": "Les poissons sauvages reconnaissent chaque plongeur",
+     "resumo": [
+      "Une nouvelle étude montre que des sars sauvages distinguent un plongeur d’un autre, même quand les deux portent un équipement identique.",
+      "Le résultat confirme que les poissons perçoivent bien plus qu’on ne le pensait sur ceux qui entrent dans leur milieu."
+     ]
+    }
+   }
+  },
+  {
+   "id": "f6aa6395ef",
+   "cat": "terra",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+   "lic": "com",
+   "data": "2026-12-19T02:35:19+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Forças perto do Japão ajudaram a separar a Baja California do México",
+     "resumo": [
+      "Simulações em computador indicam que duas zonas de subducção perto do Japão criaram tensão através do Pacífico e ajudaram a arrancar a península da Baja California do continente, há cerca de 12 milhões de anos.",
+      "Esse empurrão teria adiantado em 30 a 80 milhões de anos a formação do Golfo da Califórnia."
+     ]
+    },
+    "es": {
+     "titulo": "Fuerzas cerca de Japón ayudaron a separar Baja California de México",
+     "resumo": [
+      "Simulaciones por computadora indican que dos zonas de subducción cerca de Japón generaron tensión a través del Pacífico y ayudaron a separar la península de Baja California del continente hace unos 12 millones de años.",
+      "Ese empuje habría adelantado entre 30 y 80 millones de años la formación del golfo de California."
+     ]
+    },
+    "en": {
+     "titulo": "Forces near Japan helped split Baja California from Mexico",
+     "resumo": [
+      "Computer simulations suggest that two subduction zones near Japan built up stress across the Pacific and helped pull the Baja California peninsula away from the mainland about 12 million years ago.",
+      "That push may have brought forward the birth of the Gulf of California by 30 to 80 million years."
+     ]
+    },
+    "fr": {
+     "titulo": "Des forces près du Japon ont aidé à détacher la Basse-Californie du Mexique",
+     "resumo": [
+      "Des simulations numériques indiquent que deux zones de subduction proches du Japon ont créé des tensions à travers le Pacifique et aidé à arracher la péninsule de Basse-Californie au continent il y a environ 12 millions d’années.",
+      "Cette poussée aurait avancé de 30 à 80 millions d’années la formation du golfe de Californie."
+     ]
+    }
+   }
+  },
+  {
+   "id": "efb79c180f",
+   "cat": "espaco",
+   "fonte": "NASA Image of the Day",
+   "link": "https://www.nasa.gov/image-detail/iss075e0311075/",
+   "lic": "pd",
+   "data": "2026-12-18T17:10:00+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Festa de fim de ano a 400 km de altura",
+     "resumo": [
+      "Quatro engenheiros de voo da Expedição 75 posaram para um retrato de festas no módulo Unity da Estação Espacial Internacional.",
+      "A estação dá cerca de 16 voltas na Terra por dia: a tripulação vê o Sol nascer e se pôr várias vezes em cada “noite de festa”."
+     ],
+     "alt": "Quatro astronautas da Expedição 75 com enfeites de fim de ano no módulo Unity da Estação Espacial Internacional"
+    },
+    "es": {
+     "titulo": "Fiesta de fin de año a 400 km de altura",
+     "resumo": [
+      "Cuatro ingenieros de vuelo de la Expedición 75 posaron para un retrato navideño en el módulo Unity de la Estación Espacial Internacional.",
+      "La estación da unas 16 vueltas a la Tierra al día: la tripulación ve salir y ponerse el Sol varias veces en cada “noche de fiesta”."
+     ],
+     "alt": "Cuatro astronautas de la Expedición 75 con adornos navideños en el módulo Unity de la Estación Espacial Internacional"
+    },
+    "en": {
+     "titulo": "Holiday cheer 400 km up",
+     "resumo": [
+      "Four Expedition 75 flight engineers posed for a festive portrait in the International Space Station’s Unity module.",
+      "The station circles Earth about 16 times a day, so the crew sees several sunrises and sunsets on every “holiday night”."
+     ],
+     "alt": "Four Expedition 75 astronauts with holiday decorations in the Unity module of the International Space Station"
+    },
+    "fr": {
+     "titulo": "Les fêtes à 400 km d’altitude",
+     "resumo": [
+      "Quatre ingénieurs de vol de l’Expédition 75 ont posé pour un portrait de fêtes dans le module Unity de la Station spatiale internationale.",
+      "La station fait environ 16 fois le tour de la Terre par jour : l’équipage voit le Soleil se lever et se coucher plusieurs fois à chaque « nuit de fête »."
+     ],
+     "alt": "Quatre astronautes de l’Expédition 75 avec des décorations de fêtes dans le module Unity de la Station spatiale internationale"
+    }
+   },
+   "img": "efb79c180f",
+   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
+   "img_credito": "NASA"
+  },
+  {
+   "id": "ed5c717333",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
+   "lic": "pd",
+   "data": "2026-12-18T16:56:28+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Dragonfly ganha o instrumento que vai ler a química de Titã",
+     "resumo": [
+      "O espectrômetro de raios gama e nêutrons DraGNS foi instalado no fim de novembro no Dragonfly, o helicóptero da NASA que está sendo montado no Laboratório de Física Aplicada da Johns Hopkins.",
+      "A missão vai à lua Titã, de Saturno, coberta de névoa, e o instrumento vai identificar os elementos químicos do solo onde o Dragonfly pousar."
+     ]
+    },
+    "es": {
+     "titulo": "Dragonfly recibe el instrumento que leerá la química de Titán",
+     "resumo": [
+      "El espectrómetro de rayos gamma y neutrones DraGNS se instaló a fines de noviembre en Dragonfly, el helicóptero de la NASA que se ensambla en el Laboratorio de Física Aplicada de Johns Hopkins.",
+      "La misión irá a Titán, la luna brumosa de Saturno, y el instrumento identificará los elementos químicos del suelo donde Dragonfly aterrice."
+     ]
+    },
+    "en": {
+     "titulo": "Dragonfly gets the instrument that will read Titan’s chemistry",
+     "resumo": [
+      "The DraGNS gamma-ray and neutron spectrometer was fitted in late November to Dragonfly, the NASA rotorcraft being assembled at the Johns Hopkins Applied Physics Laboratory.",
+      "The mission is bound for Saturn’s hazy moon Titan, where the instrument will identify the chemical elements in the ground wherever Dragonfly lands."
+     ]
+    },
+    "fr": {
+     "titulo": "Dragonfly reçoit l’instrument qui lira la chimie de Titan",
+     "resumo": [
+      "Le spectromètre à rayons gamma et à neutrons DraGNS a été installé fin novembre sur Dragonfly, le giravion de la NASA en cours d’assemblage au Laboratoire de physique appliquée de Johns Hopkins.",
+      "La mission part pour Titan, la lune brumeuse de Saturne, où l’instrument identifiera les éléments chimiques du sol à chaque atterrissage de Dragonfly."
+     ]
+    }
+   }
+  },
+  {
+   "id": "0fbd8fcf87",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/urubko-shkel-head-to-broad-peak-while-for-others-permit-waits-drag-on/",
+   "lic": "com",
+   "data": "2026-12-18T15:41:48+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Urubko e Shkel partem para o Broad Peak no inverno; outros esperam licença",
+     "resumo": [
+      "Denis Urubko e Shkel seguem para tentar o Broad Peak no inverno, no Paquistão.",
+      "Enquanto isso, uma segunda equipe para a mesma montanha e um alpinista europeu que quer escalar o Rakaposhi (7.788 m) esperam há um tempo fora do comum pelas licenças."
+     ]
+    },
+    "es": {
+     "titulo": "Urubko y Shkel parten al Broad Peak invernal; otros esperan permiso",
+     "resumo": [
+      "Denis Urubko y Shkel van a intentar el Broad Peak en invierno, en Pakistán.",
+      "Mientras tanto, un segundo equipo para la misma montaña y un alpinista europeo que quiere escalar el Rakaposhi (7.788 m) llevan un tiempo inusualmente largo esperando los permisos."
+     ]
+    },
+    "en": {
+     "titulo": "Urubko and Shkel head for winter Broad Peak while others wait for permits",
+     "resumo": [
+      "Denis Urubko and Shkel are on their way to attempt Broad Peak in winter, in Pakistan.",
+      "Meanwhile, a second team for the same mountain and a lone European climber hoping to climb 7,788 m Rakaposhi have waited an unusually long time for permits."
+     ]
+    },
+    "fr": {
+     "titulo": "Urubko et Shkel partent pour le Broad Peak hivernal, d’autres attendent leur permis",
+     "resumo": [
+      "Denis Urubko et Shkel se dirigent vers le Broad Peak pour une tentative hivernale, au Pakistan.",
+      "Pendant ce temps, une deuxième équipe pour la même montagne et un alpiniste européen qui vise le Rakaposhi (7 788 m) attendent leurs permis depuis un temps inhabituellement long."
+     ]
+    }
+   }
+  },
+  {
+   "id": "07ee247a4e",
+   "cat": "terra",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+   "lic": "com",
+   "data": "2026-12-18T02:54:17+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Ártico mais quente pode deixar o narval sem comida",
+     "resumo": [
+      "Com o aquecimento das águas do Ártico, focas e narvais podem passar a disputar mais o mesmo alimento, segundo um novo estudo.",
+      "O narval seria o mais afetado: sua dieta muito específica dificulta a adaptação a um ecossistema marinho em plena mudança."
+     ]
+    },
+    "es": {
+     "titulo": "Un Ártico más cálido podría dejar sin comida al narval",
+     "resumo": [
+      "Con el calentamiento de las aguas del Ártico, focas y narvales podrían competir más por el mismo alimento, según un nuevo estudio.",
+      "El narval sería el más afectado: su dieta muy especializada le dificulta adaptarse a un ecosistema marino en pleno cambio."
+     ]
+    },
+    "en": {
+     "titulo": "A warmer Arctic could leave narwhals short of food",
+     "resumo": [
+      "As Arctic waters warm, seals and narwhals may compete harder for the same prey, a new study suggests.",
+      "Narwhals would be hit hardest: their highly specialised diet makes it harder to adapt to a marine ecosystem in rapid change."
+     ]
+    },
+    "fr": {
+     "titulo": "Un Arctique plus chaud pourrait affamer le narval",
+     "resumo": [
+      "Avec le réchauffement des eaux arctiques, phoques et narvals pourraient se disputer davantage les mêmes proies, selon une nouvelle étude.",
+      "Le narval serait le plus touché : son régime très spécialisé l’aide peu à s’adapter à un écosystème marin en pleine mutation."
+     ]
+    }
+   }
+  },
+  {
+   "id": "4d4323725d",
+   "cat": "oceanos",
+   "fonte": "Mongabay",
+   "link": "https://news.mongabay.com/short-article/2026/12/mesoamerican-reef-hits-record-low-as-coral-cover-falls-by-nearly-half/",
+   "lic": "cc-by-nd",
+   "data": "2026-12-18T01:59:57+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Recife Mesoamericano atinge o pior nível já registrado",
+     "resumo": [
+      "O novo boletim de saúde do Recife Mesoamericano mostra a cobertura de corais quase pela metade, a mais baixa já registrada.",
+      "O sistema se estende por mais de mil quilômetros no Caribe, do México a Belize, Guatemala e Honduras, e é a maior barreira de recifes do hemisfério ocidental."
+     ]
+    },
+    "es": {
+     "titulo": "El Arrecife Mesoamericano marca su peor nivel registrado",
+     "resumo": [
+      "El nuevo informe de salud del Arrecife Mesoamericano muestra que la cobertura de coral cayó casi a la mitad, la más baja jamás registrada.",
+      "El sistema se extiende más de mil kilómetros por el Caribe, de México a Belice, Guatemala y Honduras, y es la mayor barrera de arrecifes del hemisferio occidental."
+     ]
+    },
+    "en": {
+     "titulo": "Mesoamerican Reef hits a record low",
+     "resumo": [
+      "The latest health report card for the Mesoamerican Reef shows coral cover has fallen by nearly half, the lowest on record.",
+      "The system runs for more than a thousand kilometres along the Caribbean, from Mexico to Belize, Guatemala and Honduras, and is the largest barrier reef in the Western Hemisphere."
+     ]
+    },
+    "fr": {
+     "titulo": "Le récif mésoaméricain au plus bas jamais mesuré",
+     "resumo": [
+      "Le dernier bulletin de santé du récif mésoaméricain montre une couverture corallienne réduite de près de moitié, la plus faible jamais mesurée.",
+      "Le système s’étend sur plus de mille kilomètres dans les Caraïbes, du Mexique au Belize, au Guatemala et au Honduras, et forme la plus grande barrière récifale de l’hémisphère occidental."
+     ]
+    }
+   }
+  },
+  {
+   "id": "a998f36bd4",
+   "cat": "terra",
+   "fonte": "Mongabay",
+   "link": "https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/",
+   "lic": "cc-by-nd",
+   "data": "2026-12-17T19:35:43+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Ainda há floresta para o leopardo voltar ao Sudeste Asiático",
+     "resumo": [
+      "Os leopardos quase sumiram do leste do Camboja e do sul do Laos, mortos por armadilhas de laço que também acabaram com as presas de que dependem.",
+      "Uma nova análise mostra, porém, que essas florestas são a maior área contínua de habitat entre as estudadas: a volta é possível, se os laços pararem."
+     ]
+    },
+    "es": {
+     "titulo": "Aún queda bosque para que el leopardo vuelva al Sudeste Asiático",
+     "resumo": [
+      "Los leopardos casi desaparecieron del este de Camboya y del sur de Laos, víctimas de trampas de lazo que también acabaron con sus presas.",
+      "Un nuevo análisis muestra, sin embargo, que esos bosques forman la mayor área continua de hábitat entre las estudiadas: el regreso es posible si cesan los lazos."
+     ]
+    },
+    "en": {
+     "titulo": "Enough forest remains for leopards to return to Southeast Asia",
+     "resumo": [
+      "Leopards have nearly vanished from eastern Cambodia and southern Laos, killed by wire snares that also wiped out the hoofed prey they need.",
+      "A new analysis finds those forests are still the largest connected habitat among the areas studied: a comeback is possible if the snaring stops."
+     ]
+    },
+    "fr": {
+     "titulo": "Il reste assez de forêt pour le retour du léopard en Asie du Sud-Est",
+     "resumo": [
+      "Les léopards ont presque disparu de l’est du Cambodge et du sud du Laos, tués par des pièges à collet qui ont aussi décimé leurs proies.",
+      "Une nouvelle analyse montre pourtant que ces forêts restent le plus grand habitat d’un seul tenant parmi les zones étudiées : le retour est possible si les collets cessent."
+     ]
+    }
+   }
+  },
+  {
+   "id": "80795a4d96",
+   "cat": "espaco",
+   "fonte": "NASA Image of the Day",
+   "link": "https://www.nasa.gov/image-detail/northern-coalsack-nebula/",
+   "lic": "pd",
+   "data": "2026-12-17T17:15:00+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Hubble fecha o ano com a Nebulosa do Saco de Carvão do Norte",
+     "resumo": [
+      "A última “Foto do Mês” de 2026 do ESA/Hubble mostra uma região de formação de estrelas raramente vista, identificada pela primeira vez em imagens do próprio telescópio.",
+      "Nuvens escuras como essa são feitas de poeira e gás frios, a matéria-prima de novas estrelas."
+     ],
+     "alt": "Nuvens escuras de poeira recortadas contra um campo de estrelas na Nebulosa do Saco de Carvão do Norte"
+    },
+    "es": {
+     "titulo": "El Hubble cierra el año con la Nebulosa del Saco de Carbón del Norte",
+     "resumo": [
+      "La última “Imagen del Mes” de 2026 del ESA/Hubble muestra una región de formación estelar poco vista, identificada por primera vez en imágenes del propio telescopio.",
+      "Las nubes oscuras como esta están hechas de polvo y gas fríos, la materia prima de nuevas estrellas."
+     ],
+     "alt": "Nubes oscuras de polvo recortadas sobre un campo de estrellas en la Nebulosa del Saco de Carbón del Norte"
+    },
+    "en": {
+     "titulo": "Hubble ends the year with the Northern Coalsack Nebula",
+     "resumo": [
+      "The last ESA/Hubble Picture of the Month of 2026 shows a rarely seen star-forming region, first identified in images from the telescope itself.",
+      "Dark clouds like this one are made of cold dust and gas, the raw material of new stars."
+     ],
+     "alt": "Dark dust clouds silhouetted against a field of stars in the Northern Coalsack Nebula"
+    },
+    "fr": {
+     "titulo": "Hubble termine l’année avec la nébuleuse du Sac à charbon du Nord",
+     "resumo": [
+      "La dernière « Image du mois » 2026 d’ESA/Hubble montre une région de formation d’étoiles rarement observée, repérée d’abord sur des images du télescope lui-même.",
+      "Les nuages sombres comme celui-ci sont faits de poussière et de gaz froids, la matière première des nouvelles étoiles."
+     ],
+     "alt": "Nuages de poussière sombres se découpant sur un champ d’étoiles dans la nébuleuse du Sac à charbon du Nord"
+    }
+   },
+   "img": "80795a4d96",
+   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
+   "img_credito": "ESA/Hubble & NASA (CC BY 4.0)"
+  },
+  {
+   "id": "4436ce95d6",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/new-japanese-route-on-6000m-peak-near-kangchenjunga/",
+   "lic": "com",
+   "data": "2026-12-17T17:01:47+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Japoneses abrem via nova no Kyabura Peak, perto do Kangchenjunga",
+     "resumo": [
+      "Dois alpinistas japoneses fizeram a primeira ascensão do Kyabura Peak, de 6.300 m, no leste do Nepal.",
+      "A escalada teve um bivaque fora do plano e alguns casos de congelamento, mas a dupla chegou ao cume."
+     ]
+    },
+    "es": {
+     "titulo": "Japoneses abren vía nueva en el Kyabura Peak, cerca del Kangchenjunga",
+     "resumo": [
+      "Dos alpinistas japoneses lograron la primera ascensión del Kyabura Peak, de 6.300 m, en el este de Nepal.",
+      "Hubo un vivac imprevisto y algunas congelaciones, pero la cordada llegó a la cumbre."
+     ]
+    },
+    "en": {
+     "titulo": "Japanese pair open a new route on Kyabura Peak, near Kangchenjunga",
+     "resumo": [
+      "Two Japanese climbers made the first ascent of 6,300 m Kyabura Peak in eastern Nepal.",
+      "The climb involved an unplanned bivouac and some frostbite, but the pair reached the summit."
+     ]
+    },
+    "fr": {
+     "titulo": "Deux Japonais ouvrent une voie au Kyabura Peak, près du Kangchenjunga",
+     "resumo": [
+      "Deux alpinistes japonais ont réussi la première ascension du Kyabura Peak (6 300 m), dans l’est du Népal.",
+      "L’ascension a comporté un bivouac imprévu et quelques gelures, mais la cordée a atteint le sommet."
+     ]
+    }
+   }
+  },
+  {
+   "id": "de39b53619",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/dane-steadman-frees-difficult-winter-route-in-the-high-tatras/",
+   "lic": "com",
+   "data": "2026-12-17T15:28:02+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Dane Steadman faz a primeira livre invernal da “Orient Express”, nos Altos Tatras",
+     "resumo": [
+      "O americano Dane Steadman fez a primeira ascensão livre de inverno da via “Orient Express”, nos Altos Tatras da Eslováquia.",
+      "A via resistia havia 23 anos a uma escalada totalmente livre, ou seja, sem usar o equipamento para progredir."
+     ]
+    },
+    "es": {
+     "titulo": "Dane Steadman logra la primera libre invernal de la “Orient Express” en los Altos Tatras",
+     "resumo": [
+      "El estadounidense Dane Steadman hizo la primera ascensión libre invernal de la vía “Orient Express”, en los Altos Tatras de Eslovaquia.",
+      "La vía llevaba 23 años resistiendo un encadenamiento totalmente libre, es decir, sin usar el material para progresar."
+     ]
+    },
+    "en": {
+     "titulo": "Dane Steadman frees the “Orient Express” in winter in the High Tatras",
+     "resumo": [
+      "American Dane Steadman made the first winter free ascent of the “Orient Express” route in Slovakia’s High Tatras.",
+      "The line had resisted a complete free ascent, without pulling on gear to progress, for 23 years."
+     ]
+    },
+    "fr": {
+     "titulo": "Dane Steadman réussit la première hivernale en libre de « Orient Express » dans les Hautes Tatras",
+     "resumo": [
+      "L’Américain Dane Steadman a réalisé la première ascension hivernale en libre de la voie « Orient Express », dans les Hautes Tatras slovaques.",
+      "La voie résistait depuis 23 ans à une ascension entièrement libre, c’est-à-dire sans s’aider du matériel pour progresser."
+     ]
+    }
+   }
+  },
+  {
+   "id": "eb32caf762",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/the-debate-over-third-party-avalanche-apps/",
+   "lic": "com",
+   "data": "2026-12-17T14:32:45+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Resgate dos Tatras alerta contra apps não oficiais de avalanche",
+     "resumo": [
+      "O serviço de resgate de montanha dos Tatras poloneses (TOPR) fez um aviso incomum: não confie em versões não oficiais dos seus boletins de avalanche.",
+      "Sites e aplicativos que redesenham os gráficos ou reinterpretam a previsão podem mudar o sentido da informação. Na montanha, consulte sempre a fonte oficial."
+     ]
+    },
+    "es": {
+     "titulo": "El rescate de los Tatras advierte contra apps no oficiales de aludes",
+     "resumo": [
+      "El servicio de rescate de montaña de los Tatras polacos (TOPR) emitió un aviso poco habitual: no confiar en versiones no oficiales de sus boletines de aludes.",
+      "Webs y aplicaciones que rediseñan los gráficos o reinterpretan el pronóstico pueden cambiar el sentido de la información. En la montaña, consulte siempre la fuente oficial."
+     ]
+    },
+    "en": {
+     "titulo": "Tatra rescuers warn against unofficial avalanche apps",
+     "resumo": [
+      "The Polish Tatra mountain rescue service (TOPR) issued an unusual warning: do not rely on unofficial versions of its avalanche bulletins.",
+      "Websites and apps that redesign the graphics or reinterpret the forecast can change what it means. In the mountains, always check the official source."
+     ]
+    },
+    "fr": {
+     "titulo": "Les secours des Tatras mettent en garde contre les applis d’avalanche non officielles",
+     "resumo": [
+      "Le service de secours en montagne des Tatras polonaises (TOPR) a lancé un avertissement inhabituel : ne pas se fier aux versions non officielles de ses bulletins d’avalanche.",
+      "Les sites et applis qui redessinent les graphiques ou réinterprètent la prévision peuvent en changer le sens. En montagne, consultez toujours la source officielle."
+     ]
+    }
+   }
+  },
+  {
+   "id": "92179a827a",
+   "cat": "espaco",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
+   "lic": "com",
+   "data": "2026-12-17T02:57:16+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Telescópio Roman registra 300 milhões de estrelas numa só imagem",
+     "resumo": [
+      "O Telescópio Espacial Roman, da NASA, captou cerca de 300 milhões de estrelas num panorama da Via Láctea com 10 bilhões de pixels, e sua visão já ficou ainda mais nítida.",
+      "O plano é fazer “filmes” do céu que podem revelar mais de 100 mil planetas, mundos errantes e buracos negros escondidos."
+     ]
+    },
+    "es": {
+     "titulo": "El telescopio Roman capta 300 millones de estrellas en una sola imagen",
+     "resumo": [
+      "El Telescopio Espacial Roman, de la NASA, captó unos 300 millones de estrellas en un panorama de la Vía Láctea de 10.000 millones de píxeles, y su visión ya es aún más nítida.",
+      "El plan es hacer “películas” del cielo que podrían revelar más de 100.000 planetas, mundos errantes y agujeros negros ocultos."
+     ]
+    },
+    "en": {
+     "titulo": "Roman telescope captures 300 million stars in one image",
+     "resumo": [
+      "NASA’s Roman Space Telescope recorded some 300 million stars in a 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper.",
+      "The plan is to make sky “movies” that could reveal more than 100,000 planets, rogue worlds and hidden black holes."
+     ]
+    },
+    "fr": {
+     "titulo": "Le télescope Roman capte 300 millions d’étoiles en une seule image",
+     "resumo": [
+      "Le télescope spatial Roman de la NASA a saisi quelque 300 millions d’étoiles dans un panorama de la Voie lactée de 10 milliards de pixels, et sa vision est depuis devenue encore plus nette.",
+      "L’objectif : tourner des « films » du ciel capables de révéler plus de 100 000 planètes, des mondes errants et des trous noirs cachés."
+     ]
+    }
+   }
+  },
+  {
+   "id": "3cc2202b04",
+   "cat": "terra",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213004702.htm",
+   "lic": "com",
+   "data": "2026-12-17T02:04:31+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Paredes de cavernas guardam DNA humano antigo",
+     "resumo": [
+      "Pesquisadores mostraram que as paredes de cavernas podem conservar, por milhares de anos, vestígios invisíveis de DNA de pessoas pré-históricas.",
+      "A técnica pode ajudar a descobrir quem viveu nesses abrigos e, um dia, quem pintou algumas das primeiras obras de arte da humanidade."
+     ]
+    },
+    "es": {
+     "titulo": "Las paredes de las cuevas guardan ADN humano antiguo",
+     "resumo": [
+      "Investigadores demostraron que las paredes de las cuevas pueden conservar durante miles de años rastros invisibles del ADN de personas prehistóricas.",
+      "La técnica podría ayudar a saber quién vivió en esos refugios y, algún día, quién pintó algunas de las primeras obras de arte de la humanidad."
+     ]
+    },
+    "en": {
+     "titulo": "Cave walls hold ancient human DNA",
+     "resumo": [
+      "Researchers have shown that cave walls can keep invisible traces of prehistoric people’s DNA for thousands of years.",
+      "The method could help reveal who lived in these shelters and, one day, who painted some of humanity’s earliest artworks."
+     ]
+    },
+    "fr": {
+     "titulo": "Les parois des grottes gardent de l’ADN humain ancien",
+     "resumo": [
+      "Des chercheurs ont montré que les parois des grottes peuvent conserver pendant des milliers d’années des traces invisibles d’ADN d’humains préhistoriques.",
+      "La méthode pourrait aider à savoir qui vivait dans ces abris et, un jour, qui a peint certaines des premières œuvres d’art de l’humanité."
+     ]
+    }
+   }
+  }
+ ]
+}
