@@ -20,7 +20,8 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 20/12 17h36 | Pedido nº 6 do Reenquadrar que não chegou | 18h22: ignorar; ele pede de novo se precisar |
 | 20/12 16h16 | Fotos que sumiram em Destinos e Recordes | 18h22: normalizou |
 | 20/12 18h10 | Leva 4 de endereços em inglês (21 páginas) | 18h22: fazer agora (tarefa do Claude) |
-| 20/12 18h15 | Lembretes | 18h22: 3 por dia, 9h, 16h e 19h (tarefa agendada criada às 18h23) |
+| 20/12 18h15 | Lembretes | 18h22: 3 por dia; 18h27: corrigido para 9h, 14h e 19h (tarefa agendada "WAS: lembrete das pendências do Alberto") |
+| 20/12 18h22 | Fotos da Suíça Saxônica e das Hautes Fagnes | 18h30: as fotos livres já escolhidas na criação (Bastei, de Neuwieser, CC BY-SA 2.0; passarela, de Timothy Cohen, CC BY 4.0) gravadas no campo Foto principal; espelho publicado |
 | 20/12 18h10 | Importar o CSV de 301 da leva 3 (749 regras) | 18h14: importado; testado às 18h20 (6 endereços antigos certos) |
 | 20/12 (chat 58) | reCAPTCHA da ferramenta Reenquadrar no Chrome (A1.4) | 17h29: caixa some; decidido usar "copiar e colar" (Reenquadrar 1.0.9, sem reCAPTCHA) |
 | 20/12 16h36 | Rotina semanal do Radar | 17h00: religar e rodar agora (tarefa nova criada e disparada) |
