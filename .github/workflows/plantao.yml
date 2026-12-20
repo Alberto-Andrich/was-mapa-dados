@@ -1,0 +1,47 @@
+# Plantão WAS (20/12/2026, pedido do Alberto 20h06): a cada 2 horas lê os feeds RSS oficiais e grava a fila de curadoria
+# (ferramentas/plantao/candidatos.json); quando v1/plantao/notas.json muda, baixa as imagens livres das notas para v1/plantao/img/.
+# O site lê só v1/plantao/notas.json (resumos originais da WAS em PT/ES/EN/FR, revisados antes de entrar).
+# Pode ser disparado à mão: gh api -X POST repos/Alberto-Andrich/was-mapa-dados/actions/workflows/plantao.yml/dispatches -f ref=main
+# Desfazer: apagar este arquivo (a página continua mostrando o último notas.json publicado).
+name: Plantao WAS
+on:
+  schedule:
+    - cron: '23 */2 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'ferramentas/plantao/coletar.py'
+      - 'ferramentas/plantao/imagens.py'
+      - 'v1/plantao/notas.json'
+      - '.github/workflows/plantao.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: plantao-was
+jobs:
+  plantao:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Coletar feeds
+        run: python3 ferramentas/plantao/coletar.py
+      - name: Imagens livres das notas
+        run: |
+          pip install -q pillow
+          python3 ferramentas/plantao/imagens.py
+      - name: Publicar se mudou
+        run: |
+          git config user.name "WAS plantao"
+          git config user.email "actions@users.noreply.github.com"
+          rm -rf /tmp/pl && mkdir -p /tmp/pl/img && cp ferramentas/plantao/candidatos.json /tmp/pl/ && cp -r v1/plantao/img/. /tmp/pl/img/ 2>/dev/null || true
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            mkdir -p v1/plantao/img && cp /tmp/pl/candidatos.json ferramentas/plantao/ && cp -r /tmp/pl/img/. v1/plantao/img/ 2>/dev/null || true
+            git add ferramentas/plantao/candidatos.json v1/plantao/img
+            if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
+            git commit -q -m "Plantão WAS: coleta automática"
+            if git push -q origin HEAD:main; then echo "publicado"; exit 0; fi
+            sleep $((i * 7))
+          done
+          exit 1
