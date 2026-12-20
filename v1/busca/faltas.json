@@ -369,7 +369,8 @@
   "/travel-requirements-nepal",
   "/travel-requirements-peru",
   "/travel-requirements-tanzania",
-  "/world/destaque-do-dia"
+  "/world/destaque-do-dia",
+  "/world/highlight-of-the-day"
  ],
  "sem_resumo": [
   "/parceiros-institucionais/adventure-sports-fair",
@@ -711,8 +712,6 @@
   "/conteudo-geral/saiba-mais-sobre-a-hipotermia",
   "/conteudo-geral/sanner-moraes-canionismo",
   "/conteudo-geral/voo-para-lukla-e-primeiro-dia-de-trekking",
-  "/destinations/high-fens",
-  "/destinations/saxon-switzerland-national-park",
   "/expedicoes/o-salto-parte-1",
   "/expedicoes/o-salto-parte-2",
   "/galerias/alberto-andrich-a-beleza-oculta-da-natureza",
@@ -1260,7 +1259,8 @@
   "/planos-de-associacao/070-explorer",
   "/planos-de-associacao/100-pioneer",
   "/planos-de-associacao/plano-300-staff",
-  "/world/expedicoes-historicas"
+  "/world/expedicoes-historicas",
+  "/world/historic-expeditions"
  ],
  "seo_sem_meta_description": [
   "/conteudo-geral/a-aventura-de-viver",
