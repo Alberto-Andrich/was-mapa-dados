@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T18:25:17Z",
+ "at": "2026-12-20T18:37:20Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 16,
+ "hoje": 20,
  "dias": {
-  "2026-12-20": 16,
+  "2026-12-20": 20,
   "2026-12-19": 86,
   "2026-12-18": 41,
   "2026-12-17": 33,
@@ -20,6 +20,38 @@
   "2026-12-07": 162
  },
  "itens": [
+  {
+   "t": "2026-12-20T15:35-03:00",
+   "hora": true,
+   "secao": "Filmoteca",
+   "titulo": "Cada filme ganhou a capa no alto da página, com crédito",
+   "link": "https://was-mirror.webflow.io/films/nanook-of-the-north",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-20T15:35-03:00",
+   "hora": true,
+   "secao": "Home",
+   "titulo": "Destinos de Aventura",
+   "link": "https://was-mirror.webflow.io/",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-20T15:35-03:00",
+   "hora": true,
+   "secao": "Ferramenta interna",
+   "titulo": "Reenquadrar 1.0.2",
+   "link": "https://was-mirror.webflow.io/reenquadrar",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-20T15:30-03:00",
+   "hora": true,
+   "secao": "Grandes reportagens",
+   "titulo": "Navios da ciência",
+   "link": "https://was-mirror.webflow.io/world/navios-da-ciencia",
+   "publicado": true
+  },
   {
    "t": "2026-12-20T15:24-03:00",
    "hora": true,
@@ -306,38 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Líbia, no modelo de país em guerra",
    "link": "https://was-mirror.webflow.io/destinations/libya",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T18:36-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Sudão do Sul, no modelo de país em guerra",
-   "link": "https://was-mirror.webflow.io/destinations/south-sudan",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T18:29-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Sudão, no modelo de país em guerra",
-   "link": "https://was-mirror.webflow.io/destinations/sudan",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T18:20-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Somália, no modelo de país em guerra",
-   "link": "https://was-mirror.webflow.io/destinations/somalia",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T17:56-03:00",
-   "hora": true,
-   "secao": "Tema (todos os Destinos)",
-   "titulo": "Semáforo no \"Quando ir\"",
-   "link": "https://was-mirror.webflow.io/destinations/lake-assal",
    "publicado": true
   }
  ]
