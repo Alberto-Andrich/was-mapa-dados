@@ -36,9 +36,8 @@ nome = os.path.basename(arq).rsplit('.', 1)[0]
 with gzip.open(f"backup-webflow/cms-gravar/{nome}-{time.strftime('%H%M')}.json.gz", 'wt', encoding='utf-8') as g: json.dump(antes, g, ensure_ascii=False)
 if modo == 'gravar':
     novos = [x for x in itens if x.get('_novo')]; velhos = [x for x in itens if not x.get('_novo')]
-    for x in novos:  # variante de língua de um item que já existe (mesmo formato do create com id do MCP)
-        r = api('POST', f'/collections/{col}/items', {'items': [{'id': x['id'], 'cmsLocaleIds': [x['cmsLocaleId']], 'isDraft': False, 'fieldData': x['fieldData']}]})
-        print('criada', x['cmsLocaleId'], str(r)[:200], flush=True); time.sleep(1.5)
+    if novos:  # 20/12: POST /collections/{id}/items com "id" CRIA ITEM NOVO (erro do chat 54). Crie a língua antes pelo MCP (create_collection_items com id) e rode de novo.
+        raise SystemExit('faltam línguas: ' + ', '.join(x['cmsLocaleId'] for x in novos) + ' (crie pelo MCP com id e rode de novo)')
     for i in range(0, len(velhos), 50):
         lote = [{'id': x['id'], 'cmsLocaleId': x['cmsLocaleId'], 'isDraft': False, 'fieldData': x['fieldData']} for x in velhos[i:i + 50]]
         r = api('PATCH', f'/collections/{col}/items', {'items': lote})
