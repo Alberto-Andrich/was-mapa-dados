@@ -4,6 +4,14 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 (colado) | t74x0d | /world/great-explorers-poles | Henry Hudson (antes 'contain') | 100% 2,1%, só aqui | regras.json, espelho |
+| 20/12 (colado) | knc6zf | /world/great-explorers-poles | Martin Frobisher | 50% 3,8%, só aqui | regras.json, espelho |
+| 20/12 (colado) | 6xp6ed | /world/great-explorers-poles | Julius Payer (antes 'contain') | 38,6% 24,1%, só aqui | regras.json, espelho |
+| 20/12 (colado) | ie70li | /world/great-explorers-poles | Alfred Wegener (antes 'contain') | 83,1% 7,1%, só aqui | regras.json, espelho |
+| 20/12 (colado) | pht0ph | /world/great-explorers-poles | Ejnar Mikkelsen | 64,9% 25,1%, zoom 1,506, só aqui | regras.json, espelho |
+| 20/12 (colado) | 328o0i | /world/great-explorers-poles | Ludvig Mylius-Erichsen | 100% 21,6%, zoom 1,088, só aqui | regras.json, espelho |
+| 20/12 (colado) | 1aknyd | /world/great-explorers-poles | John Franklin | 86,1% 29,4%, zoom 1,127, só aqui | regras.json, espelho |
+| 20/12 (colado) | bdfhy8 | /world/great-explorers-poles | Willem Barentsz | 100% 100%, só aqui | regras.json, espelho |
 | 20/12 (colado) | yv4ieu | /world/great-explorers-poles | Børge Ousland (antes 'contain') | 41,1% 18%, só aqui | regras.json, espelho |
 | 20/12 (colado) | yprpt3 | /world/great-explorers-poles | Robert Falcon Scott | 49,4% 25,6%, zoom 1,199, só aqui | regras.json, espelho |
 | 20/12 (colado) | 00g0ym | /world/great-explorers-poles | Robert Peary | 49,6% 10,2%, só aqui | regras.json, espelho |
