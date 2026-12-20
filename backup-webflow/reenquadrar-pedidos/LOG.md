@@ -4,6 +4,14 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 (colado) | cgmjng | /world/great-explorers-oceans-and-navigation | Fabian von Bellingshausen | 50% 71,2%, só aqui | regras.json, espelho |
+| 20/12 (colado) | kiht27 | /world/great-explorers-oceans-and-navigation | Robert FitzRoy | 48,2% 68,5%, só aqui | regras.json, espelho |
+| 20/12 (colado) | s0leqs | /world/great-explorers-oceans-and-navigation | Henry Hudson (antes 'contain') | 43,7% 5,9%, só aqui | regras.json, espelho |
+| 20/12 (colado) | 38msh1 | /world/great-explorers-oceans-and-navigation | Martin Frobisher | 50% 6,4%, só aqui | regras.json, espelho |
+| 20/12 (colado) | exoh44 | /world/great-explorers-oceans-and-navigation | Abel Tasman (antes 'contain') | 74,6% 17,5%, só aqui | regras.json, espelho |
+| 20/12 (colado) | n22l8r | /world/great-explorers-oceans-and-navigation | Jacques Cartier | 50% 51,9%, só aqui | regras.json, espelho |
+| 20/12 (colado) | 2kw9o7 | /world/great-explorers-oceans-and-navigation | Fernão Mendes Pinto | 100% 41,2%, só aqui | regras.json, espelho |
+| 20/12 (colado) | 25wz9c | /world/great-explorers-oceans-and-navigation | Giovanni Caboto (antes 'contain') | 86,2% 100%, zoom 1,304, só aqui | regras.json, espelho |
 | 20/12 (colado) | 24ekan | /world/great-explorers-oceans-and-navigation | Auguste Piccard | 44,6% 100%, zoom 1,126, só aqui | regras.json, espelho |
 | 20/12 (colado) | 6vnuz2 | /world/great-explorers-oceans-and-navigation | Thor Heyerdahl | 54,9% 100%, zoom 1,024, só aqui | regras.json, espelho |
 | 20/12 (colado) | mqi1tt | /world/great-explorers-oceans-and-navigation | James Cook | 100% 100%, zoom 1,224, só aqui | regras.json, espelho |
