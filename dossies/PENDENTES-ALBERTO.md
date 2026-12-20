@@ -9,6 +9,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
 | 9 | B | 20/12 18h30 | As fotos da Suíça Saxônica e das Hautes Fagnes, ao entrar no campo Foto principal do CMS, foram copiadas pelo Webflow para o CDN dele (regra: nada novo no CDN). As fotos também estão no Worker. | Dizer se deixa assim ou se o Claude tira do campo e faz Destinos de Aventura ler a foto do Worker (versão nova do script) |
+| 10 | B | 20/12 18h47 | Foto de Oleg e Sophie Bely (A1.1): pedido do Alberto para anotar que é preciso pedir a foto ao Igor. | Pedir a foto ao Igor e mandar para o Claude quando chegar |
 | 3 | B | 20/12 17h03 | Rotina do Radar: vai propor até 4 assuntos novos (inclui o corte dos dias gratuitos nos parques dos EUA, 16/12). A 1ª rodada (17h05) foi cancelada sozinha; disparada de novo às 18h23. | Aprovar ou recusar as propostas quando chegarem |
 | 4 | B | 20/12 16h00 (chat 58) | Imagem nova do Mapa da aventura na home: autorizar o navegador embutido a salvar mapa-capa-home.png na pasta Downloads e o Claude a ler essa pasta (só leitura). Pedido de novo às 18h25. | Autorizar ou não |
 | 7 | C | 20/12 17h03 | A tarefa agendada antiga "Radar WAS atualização semanal" (desligada) ainda existe (conferido 18h23); só pode ser apagada no claude.ai. | Apagar no claude.ai, em Tarefas agendadas |

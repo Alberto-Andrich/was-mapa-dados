@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 18h52",
+ "versao": "2026-12-20 18h54",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -912,6 +912,80 @@
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b088e1590b7bb21407e8d8f_hudson-retrato",
    "pos": "100% 2.1%"
+  },
+  {
+   "id": "nys29o",
+   "pag": [
+    "/world/great-explorers-poles",
+    "/world/grandes-exploradores-polos"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b08bdc37ed5d091bc8a4a61_bellingshausen-retrato",
+   "pos": "50% 75.3%"
+  },
+  {
+   "id": "siyzep",
+   "pag": [
+    "/world/great-explorers-poles",
+    "/world/grandes-exploradores-polos"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b0c6b9d77d6d4459f519174_jules-dumont-durville-sem-filete",
+   "pos": "100% 14.6%",
+   "z": 1.08
+  },
+  {
+   "id": "9dzdxw",
+   "pag": [
+    "/world/great-explorers-poles",
+    "/world/grandes-exploradores-polos"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b08c35448e9f74ebd028dd8_gerlache-retrato",
+   "pos": "99.4% 26.7%",
+   "z": 1.112
+  },
+  {
+   "id": "ibd7bg",
+   "pag": [
+    "/world/great-explorers-poles",
+    "/world/grandes-exploradores-polos"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b08c55a860cb5a9c0b03027_borchgrevink-retrato",
+   "pos": "56.4% 10.5%"
+  },
+  {
+   "id": "up1g3l",
+   "pag": [
+    "/world/great-explorers-poles",
+    "/world/grandes-exploradores-polos"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b08d386ca776430ef716a02_hurley-retrato",
+   "pos": "50.3% 4.7%"
+  },
+  {
+   "id": "nacc5h",
+   "pag": [
+    "/world/great-explorers-poles",
+    "/world/grandes-exploradores-polos"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b08d5d7757ca4dfa5004bd8_fuchs-retrato",
+   "pos": "46.3% 36.1%",
+   "z": 1.048
+  },
+  {
+   "id": "c6wj07",
+   "pag": [
+    "/world/great-explorers-poles",
+    "/world/grandes-exploradores-polos"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b08dfb8f8515d17f740a843_rae-retrato",
+   "pos": "0.2% 50.6%",
+   "z": 1.104
   }
  ]
 }
