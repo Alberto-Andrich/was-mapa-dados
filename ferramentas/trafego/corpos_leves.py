@@ -36,6 +36,7 @@ def chave(u):
     b = urllib.parse.unquote(u.split('?')[0].rsplit('/', 1)[-1])
     return re.sub(r'[^A-Za-z0-9_-]', '_', re.sub(r'\.[A-Za-z0-9]+$', '', b))
 
+SEM = set()  # URLs sem cópia leve (lista gravada em sem-leve.txt)
 IMG = re.compile(r'<img\b[^>]*>', re.I)
 SRC = re.compile(r'''\bsrc=(["'])(https://cdn\.prod\.website-files\.com/[^"']+\.(?:jpe?g|png|webp))\1''', re.I)
 def troca(html, cont):
@@ -44,7 +45,7 @@ def troca(html, cont):
         s = SRC.search(tag)
         if not s or 'data-orig=' in tag or 'srcset=' in tag: return tag
         u = s.group(2); k = chave(u)
-        if re.search(r'-p-\d+$', k) or k not in LEV: cont['sem'] += 1; return tag
+        if re.search(r'-p-\d+$', k) or k not in LEV: cont['sem'] += 1; SEM.add(u); return tag
         cls = re.search(r'''class=(["'])([^"']*)\1''', tag)
         w = 1600 if (cls and BIG.search(cls.group(2))) else 960
         q = s.group(1); cont['trocadas'] += 1
@@ -89,6 +90,7 @@ def main():
                 api('PATCH', f'/collections/{cid}/items', {'items': lote}); gravados += len(lote); time.sleep(1.5)
         print(cid, 'itens-língua com troca:', len(mud), flush=True)
     open(f'{BK}/relatorio-{MODO}.tsv', 'w').write('\n'.join(rel) + '\n')
+    open(f'{BK}/sem-leve.txt', 'w').write('\n'.join(sorted(SEM)) + '\n')
     print('TOTAL', total, 'gravados', gravados, 'modo', MODO)
 
 main()
