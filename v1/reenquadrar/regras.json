@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 20h20",
+ "versao": "2026-12-20 20h25",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -316,6 +316,16 @@
    "arq": "6b089ad8cfa4387be007174a_ferdinand-hayden-retrato",
    "pos": "98.9% 33%",
    "z": 1.044
+  },
+  {
+   "id": "yxbsxp",
+   "pag": [
+    "/world/grandes-exploradores-ciencia"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b099aef9839dd8cfa935dad_joseph-banks-retrato",
+   "pos": "0% 100%",
+   "z": 1.116
   }
  ]
 }
