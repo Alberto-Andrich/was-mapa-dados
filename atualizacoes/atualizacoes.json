@@ -1,9 +1,10 @@
 {
- "at": "2026-12-20T02:57:29Z",
+ "at": "2026-12-20T10:57:00Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 40,
+ "hoje": 1,
  "dias": {
+  "2026-12-20": 1,
   "2026-12-19": 86,
   "2026-12-18": 41,
   "2026-12-17": 33,
@@ -16,10 +17,17 @@
   "2026-12-10": 0,
   "2026-12-09": 38,
   "2026-12-08": 1,
-  "2026-12-07": 162,
-  "2026-12-06": 109
+  "2026-12-07": 162
  },
  "itens": [
+  {
+   "t": "2026-12-20T07:55-03:00",
+   "hora": true,
+   "secao": "Técnica",
+   "titulo": "Tráfego do Webflow",
+   "link": "https://was-mirror.webflow.io/mundo-was/mapa-da-aventura",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T23:55-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Lago Assal, em Djibuti, o ponto mais baixo",
    "link": "https://was-mirror.webflow.io/destinations/lake-assal",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T16:29-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Ganvié, no Benim, a vila sobre palafitas",
-   "link": "https://was-mirror.webflow.io/destinations/ganvie",
    "publicado": true
   }
  ]
