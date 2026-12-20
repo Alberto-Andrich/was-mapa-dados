@@ -4,6 +4,14 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 (colado) | 24ekan | /world/great-explorers-oceans-and-navigation | Auguste Piccard | 44,6% 100%, zoom 1,126, só aqui | regras.json, espelho |
+| 20/12 (colado) | 6vnuz2 | /world/great-explorers-oceans-and-navigation | Thor Heyerdahl | 54,9% 100%, zoom 1,024, só aqui | regras.json, espelho |
+| 20/12 (colado) | mqi1tt | /world/great-explorers-oceans-and-navigation | James Cook | 100% 100%, zoom 1,224, só aqui | regras.json, espelho |
+| 20/12 (colado) | 4rj97e | /world/great-explorers-oceans-and-navigation | Jacques Cousteau | 50% 25,3%, só aqui | regras.json, espelho |
+| 20/12 (colado) | q6xxw4 | /world/great-explorers-oceans-and-navigation | Ernest Shackleton (antes 'contain') | 52,6% 21%, só aqui | regras.json, espelho |
+| 20/12 (colado) | gh1hva | /world/great-explorers-oceans-and-navigation | Vasco da Gama (antes 'contain') | 48,7% 39,6%, só aqui | regras.json, espelho |
+| 20/12 (colado) | 2otdpz | /world/great-explorers-oceans-and-navigation | Américo Vespúcio | 39,5% 100%, zoom 1,143, só aqui | regras.json, espelho |
+| 20/12 (colado) | i3al1k | /world/great-explorers-oceans-and-navigation | Bartolomeu Dias | 67,5% 0%, zoom 1,171, só aqui | regras.json, espelho |
 | 20/12 (colado) | 2heqtm | /world/great-explorers-oceans-and-navigation | Infante Dom Henrique (antes 'contain') | 62,6% 86,6%, só aqui | regras.json, espelho |
 | 20/12 (colado) | e9m5e0 | /world/great-explorers-mountains | Eric Shipton | 50% 0%, só aqui | regras.json, espelho |
 | 20/12 (colado) | 79ww6d | /world/great-explorers-mountains | Chris Bonington | 50% 58,7%, só aqui | regras.json, espelho |

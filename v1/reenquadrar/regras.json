@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 18h39",
+ "versao": "2026-12-20 18h43",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -568,6 +568,91 @@
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b070f45f36c00408cdd1424_hen-retrato",
    "pos": "62.6% 86.6%"
+  },
+  {
+   "id": "i3al1k",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b070f46c10bfd21f33534bd_dias-estatua",
+   "pos": "67.5% 0%",
+   "z": 1.171
+  },
+  {
+   "id": "2otdpz",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b079128c387e756c84e5309_av-retrato",
+   "pos": "39.5% 100%",
+   "z": 1.143
+  },
+  {
+   "id": "gh1hva",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b070f465fcd909a51bd4e66_gama-retrato",
+   "pos": "48.7% 39.6%"
+  },
+  {
+   "id": "q6xxw4",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b06f3ddb349a5d36c9a5432_shackleton-retrato-beresford",
+   "pos": "52.6% 21%"
+  },
+  {
+   "id": "4rj97e",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b07557952994017285bfacc_cou-retrato",
+   "pos": "50% 25.3%"
+  },
+  {
+   "id": "mqi1tt",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b0760651daea3c1c4b76305_cook-retrato",
+   "pos": "100% 100%",
+   "z": 1.224
+  },
+  {
+   "id": "6vnuz2",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b0771919ece3225eae786bc_th-retrato",
+   "pos": "54.9% 100%",
+   "z": 1.024
+  },
+  {
+   "id": "24ekan",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b077a079e28acb14f3cbd7e_pc-retrato",
+   "pos": "44.6% 100%",
+   "z": 1.126
   }
  ]
 }
