@@ -8,6 +8,9 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
+| 13 | A | 20/12 20h32 | Página Plantão WAS no espelho (fora do menu): avaliar visual e conteúdo | Abrir was-mirror.webflow.io/news-now (e /en/news-now) e dizer o que mudar; dizer quando entra no menu e em que lugar |
+| 14 | B | 20/12 20h32 | Plantão: notas hoje ficam num arquivo do Worker (sem custo, revisadas pelo Claude). Para virar automático com IA e coleção "Notícias / Wire" no CMS (esquema em ferramentas/plantao/PROJETO-PLANTAO.md) é preciso: (a) ordem para criar a coleção (cria página-modelo /wire/... que vai ao domínio oficial na publicação); (b) conta Make.com ou n8n e chave da API de IA | Dizer se quer a coleção no CMS e a automação, ou se segue com o arquivo do Worker atualizado nos chats |
+| 15 | C | 20/12 20h32 | Plantão: frequência das notas | Dizer quantas notas por dia (sugestão: 6 a 10) e se pode haver nota sem imagem |
 | 11 | A | 20/12 19h58 | Mini-mapa novo (Plano achatado nos polos) no espelho: o navegador do Claude não desenha mapas 3D, então a conferência visual é dele | Abrir was-mirror.webflow.io/explorers/flavio-leao no celular ou no computador, tocar em Plano e afastar; dizer se ficou bom |
 | 12 | B | 20/12 20h06 | Capa nova da home (Mapa da aventura achatado): ainda em ajuste (faltam os símbolos das camadas); o Claude mostra a versão 2 antes de pedir a troca no Designer | Avaliar a versão 2 quando o Claude mandar |
 | 10 | B | 20/12 18h47 | Foto de Oleg e Sophie Bely (A1.1): pedido do Alberto para anotar que é preciso pedir a foto ao Igor. | Pedir a foto ao Igor e mandar para o Claude quando chegar |
