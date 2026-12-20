@@ -28,3 +28,8 @@ Colar `mapa-da-aventura-head-antes.html` e `mapa-da-aventura-footer-antes.html` 
 - Teste: 2.265 corpos, 17.150 fotos, 80 sem cópia (quase todas imagens localizadas -pt/-en). Piloto (8 corpos PT da África) conferido nos dois temas; depois gravados os 2.257 restantes. Espelho publicado; Salvador, Columbus (EN) e Vernadsky (FR): ~30 fotos do Worker por página, 0 quebradas.
 - Backup dos corpos antes: `backup-webflow/trafego-corpos-2026-12-20/*.json.gz` (o do piloto está no commit do teste, `relatorio-teste.tsv`). Desfazer: script que lê o `.json.gz` e grava `valor` de volta (PATCH por item e língua).
 - **Não publicar no domínio oficial sem o Alberto:** o espelho e o oficial são o mesmo site; o oficial só muda quando ele publicar lá.
+
+## Créditos dos cards (08h36)
+- `wascredcards-12` (299 KB, baixado por TODAS as páginas pelo script do site WASlegendas) foi para o Worker: `v1/legendas/wascredcards-12.json`; `v1/legendas/waslegendas-1.0.24.js` = 1.0.23 com esse endereço.
+- Registrado como script hospedado `waslegendas` versão 1.0.24 (SRI sha384-xlePHeMRtH9nYwHT2nalCtCFQbdHwxrNoSfclv+0ILyjZnDpEn2jjPTVL1X2WCKb, conferido no navegador) e aplicado no site (add_site_script, rodapé). **A 1ª publicação depois do add_site_script ainda saiu com o 1.0.23; a 2ª (1 min depois) saiu com o 1.0.24.** Salvador: 18 créditos nos cards, arquivo vindo do Worker.
+- Desfazer: `add_site_script` waslegendas versão 1.0.23 e publicar só o espelho.
