@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 19h30",
+ "versao": "2026-12-20 19h35",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -161,6 +161,16 @@
    "arq": "6b0701370419854805ced25c_sx-retrato-1920",
    "pos": "43.6% 24.3%",
    "z": 1.068
+  },
+  {
+   "id": "w27lo6",
+   "pag": [
+    "/world/grandes-exploradores-aviacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b06f207bc3fefa44328fa8e_guillaumet-retrato",
+   "pos": "13.5% 0%",
+   "z": 1.086
   }
  ]
 }
