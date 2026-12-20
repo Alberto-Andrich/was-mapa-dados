@@ -1,0 +1,128 @@
+[
+ {
+  "id": "6b24966343e5a0682f03e1c2",
+  "velho": "/conteudo/jornais-e-revistas",
+  "novo": "/content/newspapers-and-magazines",
+  "slug": "newspapers-and-magazines",
+  "meio": "/content/jornais-e-revistas"
+ },
+ {
+  "id": "6b1b192103e58b4daa73b3a2",
+  "velho": "/conteudo/audios",
+  "novo": "/content/audio",
+  "slug": "audio",
+  "meio": "/content/audios"
+ },
+ {
+  "id": "6b13879a104624a9d9a63e50",
+  "velho": "/conteudo/mapas",
+  "novo": "/content/maps",
+  "slug": "maps",
+  "meio": "/content/mapas"
+ },
+ {
+  "id": "6b121eba6c6c9cc0ff3e3ea2",
+  "velho": "/conteudo/documentos",
+  "novo": "/content/documents",
+  "slug": "documents",
+  "meio": "/content/documentos"
+ },
+ {
+  "id": "6b11a20bd20bc9d2ee9905d3",
+  "velho": "/conteudo/filmoteca",
+  "novo": "/content/film-library",
+  "slug": "film-library",
+  "meio": "/content/filmoteca"
+ },
+ {
+  "id": "6b10f6cfefc8083c5299018d",
+  "velho": "/contato/reportar-erro",
+  "novo": "/contact/report-an-error",
+  "slug": "report-an-error",
+  "meio": "/contact/reportar-erro"
+ },
+ {
+  "id": "6b08dd88a7af5f0e8fd1b242",
+  "velho": "/sobre-a-was/palavra-do-presidente",
+  "novo": "/about/presidents-message",
+  "slug": "presidents-message",
+  "meio": "/about/palavra-do-presidente"
+ },
+ {
+  "id": "6b07281cd0b10324ea21dc46",
+  "velho": "/sobre-a-was/linha-do-tempo",
+  "novo": "/about/timeline",
+  "slug": "timeline",
+  "meio": "/about/linha-do-tempo"
+ },
+ {
+  "id": "64deae254b5dc28b31804268",
+  "velho": "/sobre-a-was/historico-de-atividades",
+  "novo": "/about/activity-history",
+  "slug": "activity-history",
+  "meio": "/about/historico-de-atividades"
+ },
+ {
+  "id": "64deae254b5dc28b3180426b",
+  "velho": "/conteudo/literatura-recomendada",
+  "novo": "/content/library",
+  "slug": "library",
+  "meio": "/content/literatura-recomendada"
+ },
+ {
+  "id": "64deae254b5dc28b318042c3",
+  "velho": "/sobre-a-was/quem-somos",
+  "novo": "/about/who-we-are",
+  "slug": "who-we-are",
+  "meio": "/about/quem-somos"
+ },
+ {
+  "id": "64deae254b5dc28b318042a3",
+  "velho": "/sobre-a-was/onde-estamos",
+  "novo": "/about/where-we-are",
+  "slug": "where-we-are",
+  "meio": "/about/onde-estamos"
+ },
+ {
+  "id": "64deae254b5dc28b318042a2",
+  "velho": "/sobre-a-was/o-que-fazemos",
+  "novo": "/about/what-we-do",
+  "slug": "what-we-do",
+  "meio": "/about/o-que-fazemos"
+ },
+ {
+  "id": "64deae254b5dc28b318041ec",
+  "velho": "/sobre-a-was/conhecendo-a-was",
+  "novo": "/about/meet-the-was",
+  "slug": "meet-the-was",
+  "meio": "/about/conhecendo-a-was"
+ },
+ {
+  "id": "64deae254b5dc28b318041c1",
+  "velho": "/contato/cadastrar-mailing",
+  "novo": "/contact/mailing-list",
+  "slug": "mailing-list",
+  "meio": "/contact/cadastrar-mailing"
+ },
+ {
+  "id": "64deae254b5dc28b31804266",
+  "velho": "/conteudo/galerias-de-fotos",
+  "novo": "/content/photo-galleries",
+  "slug": "photo-galleries",
+  "meio": "/content/galerias-de-fotos"
+ },
+ {
+  "id": "64deae254b5dc28b318042bd",
+  "velho": "/membros/planos",
+  "novo": "/membership/plans",
+  "slug": "plans",
+  "meio": "/membership/planos"
+ },
+ {
+  "id": "64deae254b5dc28b3180425a",
+  "velho": "/contato/enviar-mensagem",
+  "novo": "/contact/send-a-message",
+  "slug": "send-a-message",
+  "meio": "/contact/enviar-mensagem"
+ }
+]
