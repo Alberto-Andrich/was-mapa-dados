@@ -39,7 +39,13 @@ for n in dados['notas']:
     try: c = cands(t)
     except Exception as e: rel[n['id']] = {'termo': t, 'erro': repr(e)[:200]}; print('erro', n['id'], e); continue
     rel[n['id']] = {'termo': t, 'candidatas': c[:4], 'recusadas': RUINS.get(t, [])}
-    if not c: print('nada', n['id'], t); continue
+    if not c:
+        if n.get('img_ilustr'):
+            for k in ('img', 'img_src', 'img_credito', 'img_ilustr'): n.pop(k, None)
+            for w in (480, 960):
+                f = os.path.join(RAIZ, 'v1/plantao/img/%s-%d.webp' % (n['id'], w))
+                if os.path.exists(f): os.remove(f)
+        print('nada', n['id'], t); continue
     e = c[0]
     if n.get('img_src') != e['thumb']:
         for w in (480, 960):
