@@ -66,3 +66,10 @@ Colar `mapa-da-aventura-head-antes.html` e `mapa-da-aventura-footer-antes.html` 
 - Duas ondas: 4–7/12 (~60 GB) e 13–19/12 (~172 GB). Em 8–12/12 o site gastou ~1–3 GB/dia, apesar de 97 commits em 11/12 e 96 em 12/12: o gasto NÃO acompanha o ritmo do nosso trabalho (19/12, com 525 commits, gastou o mesmo que 17/12, com 152) → sinal de robôs externos.
 - 20/12: 5,15 GB em ~12 h (ritmo ~10 GB/dia), quase todo ANTES das medidas das 08h–09h10 (Brasília) fazerem efeito. Medir de novo em 21 e 22/12.
 - 09h27: o painel só separa por arquivo ou por tipo de arquivo (não por página). Arquivos = 20,03 GB às 12h26 UTC. Candidato rápido: `logo WAS 2-B.png` (578 MB no mês, em todas as páginas) → Worker, se não estiver preso no Designer.
+
+## Últimas fotos dos corpos sem cópia leve (chat 54, 09h30–09h50)
+- 31 imagens localizadas (en/es/fr: infográficos do Flávio Leão, mapas de Fernão Dias, Lund, Burton e dos 9 da Costa Rica) + 15 retratos `-1600.webp` (Buhl, Aston, Cox, Markham, Ederle, Peck, Stone, Vescovo, Cabeza de Vaca, Bingham, A. R. Ferreira, Snethlage, Euclides, Florence, Langsdorff) entraram em `ferramentas/fotos-leves/galerias-lista.txt`; cópias 480/960/1600 geradas e conferidas no Worker (92 arquivos, 0 faltando).
+- `corpos_leves.py`: backup novo por rodada (`trafego-corpos-2026-12-20-HHMM`, não sobrescreve o de 08h20) e lista `sem-leve.txt` do que ficou sem cópia.
+- Teste (1234) → piloto 8 itens (1243; Buhl EN conferido nos 2 temas) → 65 restantes (09h49). 73 itens-língua, 76 fotos, todos em Grandes exploradores. Espelho publicado; /fr/explorers/flavio-leao conferido nos 2 temas (16 fotos do Worker, 0 quebradas).
+- Sobra só `lugar-manaslu-monal.jpg` (4 corpos): o arquivo não existe mais no Webflow (HTTP 403) → a foto já está quebrada nesses corpos; não gasta tráfego. Vai para a fila de conteúdo (trocar ou tirar a foto).
+- Desfazer: backups `backup-webflow/trafego-corpos-2026-12-20-1243/` e `-1249*/` (gravar `valor` de volta).
