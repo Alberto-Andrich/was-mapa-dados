@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 18h32",
+ "versao": "2026-12-20 18h34",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -399,6 +399,72 @@
    "sel": "#herois-lista img",
    "arq": "6b1eebe31f29302286e710ab_Pedro_Nunes_April_2009-1a-33dcd1f6",
    "pos": "57.8% 0%"
+  },
+  {
+   "id": "vxp8ym",
+   "pag": [
+    "/world/unsung-heroes",
+    "/world/herois-invisiveis"
+   ],
+   "sel": "#herois-lista img",
+   "arq": "6b1eeba57c5d8da4c584384c_John_Harrison__1693_-_1776__RMG_RP7416-3d3b1c9f",
+   "pos": "44.7% 47.4%",
+   "z": 1.713
+  },
+  {
+   "id": "419e5g",
+   "pag": [
+    "/world/unsung-heroes",
+    "/world/herois-invisiveis"
+   ],
+   "sel": "#herois-lista img",
+   "arq": "6b1ef0e159e5ae19bcf68d55_Sir_Francis_Beaufort_by_Stephen_Pearce-49ee63b5",
+   "pos": "100% 56.8%",
+   "z": 1.139
+  },
+  {
+   "id": "yzravs",
+   "pag": [
+    "/world/unsung-heroes",
+    "/world/herois-invisiveis"
+   ],
+   "sel": "#herois-lista img",
+   "arq": "6b1eecb9f5ae49fdc4e39193_LadyJaneFranklin-9699c59d",
+   "pos": "56.4% 41.8%",
+   "z": 1.232
+  },
+  {
+   "id": "bzmhb6",
+   "pag": [
+    "/world/unsung-heroes",
+    "/world/herois-invisiveis"
+   ],
+   "sel": "#herois-lista img",
+   "arq": "6b1eee486653390a431b358c_Jeanne_Barret_Madlla_Bare-52688e6d",
+   "pos": "59.1% 10.2%",
+   "z": 1.046
+  },
+  {
+   "id": "ax0abz",
+   "pag": [
+    "/world/unsung-heroes",
+    "/world/herois-invisiveis"
+   ],
+   "sel": "#herois-lista img",
+   "arq": "6b1ee539c854890e51b824ee_6b1ee1c5d1657cd473ed920c_explorador-aime-bonpland-retrato",
+   "pos": "56.6% 33%",
+   "z": 1.122
+  },
+  {
+   "id": "8ouda4",
+   "pag": [
+    "/world/unsung-heroes",
+    "/world/herois-invisiveis"
+   ],
+   "sel": "#herois-lista img",
+   "arq": "6b1eee894d8162bf80344e11_Bildnis_der_Maria_Sibylla_Merian__1679-78fa9e82",
+   "pos": "53% 24.4%",
+   "z": 1.052
   }
  ]
 }

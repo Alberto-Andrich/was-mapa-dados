@@ -4,6 +4,12 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 (colado) | 8ouda4 | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 53% 24,4%, zoom 1,052, só aqui | regras.json, espelho |
+| 20/12 (colado) | ax0abz | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 56,6% 33%, zoom 1,122, só aqui | regras.json, espelho |
+| 20/12 (colado) | bzmhb6 | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 59,1% 10,2%, zoom 1,046, só aqui | regras.json, espelho |
+| 20/12 (colado) | yzravs | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 56,4% 41,8%, zoom 1,232, só aqui | regras.json, espelho |
+| 20/12 (colado) | 419e5g | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 100% 56,8%, zoom 1,139, só aqui | regras.json, espelho |
+| 20/12 (colado) | vxp8ym | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 44,7% 47,4%, zoom 1,713, só aqui | regras.json, espelho |
 | 20/12 (colado) | frmra4 | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 57,8% 0%, só aqui | regras.json, espelho |
 | 20/12 (colado) | 02cpid | /world/great-explorers | Vicente Yáñez Pinzón | 47,4% 20,6%, zoom 1,262, só aqui | regras.json, espelho |
 | 20/12 (colado) | aqd19q | /world/great-explorers-deserts-and-great-crossings | Isabelle Eberhardt | 36,9% 22,2%, zoom 1,057, só aqui | regras.json, espelho |
