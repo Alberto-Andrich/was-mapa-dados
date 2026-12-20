@@ -1,4 +1,9 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 408; faltam: 0
-novas: 0 prontas: 553 erros: 0
+lista: 413; faltam: 5
+ok Borde_de_la_peninsula_de_Rio_de_Oro__en_Dajla__Sahara_Occide-e427f076 (1920, 946)
+ok Dunes_blanches_dakhla-f06d6c48 (1920, 1280)
+ok D_sert_de_Dakhla__dunes_blanches_-e889935 (1920, 1280)
+ok Kitesurfing_in_Dakhla__Western_Sahara-f21d5013 (1920, 1079)
+ok Plage_PK25_Dakhla-dc15143e (1920, 771)
+novas: 5 prontas: 558 erros: 0
