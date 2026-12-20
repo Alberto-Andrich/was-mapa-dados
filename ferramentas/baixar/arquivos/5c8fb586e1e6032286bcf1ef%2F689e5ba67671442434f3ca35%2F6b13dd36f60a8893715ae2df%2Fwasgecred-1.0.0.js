@@ -1,0 +1,6 @@
+(function(){var U='https://was-mapa-dados.albertoandrich.workers.dev/v1/home/ge-creditos-1.0.0.json';
+function lg(){var p=location.pathname.split('/')[1];return /^(en|es|fr)$/.test(p)?p:'pt';}
+function css(){if(document.getElementById('ge-cred-css'))return;var s=document.createElement('style');s.id='ge-cred-css';s.textContent='#grandes-exploradores-home .ge-cred{font-size:11px;line-height:1.35;opacity:.62;margin:6px 0 8px;font-style:normal;letter-spacing:0}';document.head.appendChild(s);}
+function go(d){css();var L=lg();var c=document.querySelectorAll('#grandes-exploradores-home .dw-card');for(var i=0;i<c.length;i++){var a=c[i].querySelector('a[href*="/explorers/"]');var im=c[i].querySelector('img');if(!a||!im||c[i].querySelector('.ge-cred'))continue;var sl=a.getAttribute('href').split('/').filter(Boolean).pop();var t=d[sl]&&(d[sl][L]||d[sl].pt);if(!t)continue;var e=document.createElement('div');e.className='ge-cred';e.textContent=t;im.insertAdjacentElement('afterend',e);}}
+function run(){if(!document.getElementById('grandes-exploradores-home'))return;fetch(U).then(function(r){return r.json();}).then(go).catch(function(){});}
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}})();
