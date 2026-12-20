@@ -9,13 +9,13 @@ NOTAS = os.path.join(RAIZ, 'v1/plantao/notas.json')
 SAIDA = os.path.join(RAIZ, 'ferramentas/plantao/ilustracoes.json')
 UA = {'User-Agent': 'WAS-Plantao/1.0 (https://github.com/Alberto-Andrich/was-mapa-dados)'}
 TERMOS = json.load(open(os.path.join(RAIZ, 'ferramentas/plantao/ilustrar-termos.json')))
-OK = re.compile(r'^(public domain|pd|cc0|cc by(-sa)? \d(\.\d)?( [a-z]+)?)$', re.I)
+OK = re.compile(r'^(public domain|no restrictions|pd|cc0|cc by(-sa)? \d(\.\d)?( [a-z]+)?)$', re.I)
 def api(p):
     p.update({'format': 'json', 'action': 'query', 'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size', 'iiurlwidth': '1600'})
     u = 'https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode(p)
     with urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=60) as r: return json.load(r)
 RUINS = {}
-FORA = re.compile(r'\b(figure|fig\.|chart|diagram|map|graph|boarding|painting|zookeys|doi|plate|stamp|logo)\b', re.I)
+FORA = re.compile(r'\b(figure|fig\.|chart|diagram|map|graph|boarding|painting|mural|scheme|schematic|zookeys|doi|plate|stamp|logo)\b', re.I)
 def limpa(x): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', x or ''))).strip()
 def cands(termo):
     if termo.startswith('File:'): d = api({'titles': termo})
