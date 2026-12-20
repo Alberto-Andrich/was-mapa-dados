@@ -180,3 +180,13 @@ Nigéria, Camarões e Guiné (conferir o nível da Guiné, dica 125); depois San
 
 ## Datas automáticas no gerador (19/12/2026 22h10, chat 48; item B7 do relatório)
 `build.py`: o `dateModified` do JSON-LD, a data de "Informações práticas conferidas em…"/"Avisos conferidos pela WAS em…" (4 línguas) e o `publicado-em`/`atualizado-em` do `fielddata` deixaram de ser fixos (2026-12-19). Agora vêm de `WAS_DATA=AAAA-MM-DD` (variável de ambiente), ou de `D['data']` no `eNN.py`, ou da data de hoje em Brasília. Teste: com `WAS_DATA=2026-12-19` os corpos de e33 (comum) e e42 (guerra) saem idênticos aos de antes (md5 nas 4 línguas); com outra data, as 4 línguas mudam certo ("1er décembre" no francês). Os destinos já publicados não mudam.
+
+## Nigéria, 19/12 (chat WAS Inicial 49), espelho publicado 22h40
+- **Nigéria**, `6b272fb4a6c2e421bb97096f`, slug `nigeria`; foto `6b2730ad6881de4584bd5bcd` (OBUDU MOUNTAINS MORNING, Laminartosin, CC BY-SA 4.0). Candidatas descartadas: OsunOsogbo Shrine Sunset (marca d’água com e-mail), Osun-Osogbo Sacred shrine 02 (mato genérico). Zuma Rock não aparece na busca do Commons (`perfil-cs-ng-zuma`/`zuma2` vazias).
+- **Avisos (1 WebSearch, 19/12):** EUA **nível 3** "reconsidere a viagem" (aviso de 12/6/2026), vários estados no nível 4 (23 desde abril); saída autorizada de funcionários não essenciais de Abuja em 8/4/2026. Reino Unido e Austrália: citados sem data (não conferidos nesta busca). **Dica 129 aplicada:** não é guerra aberta nem alerta máximo nacional → estrutura do modo guerra com texto de **"alerta alto"** ("Reconsidere a viagem à Nigéria e não vá aos estados em alerta máximo").
+- Explorador ligado: Mungo Park (morreu em Bussa, 1806). Alternativas: Kakum, Ganvié, Loango. Parecidos: Uluru, Bwindi, Iguaçu, Pantanal. País `["ng"]`. `e43.py`.
+- Foto `null` na criação; entrou no 1º update ~4 min depois do commit da capa. Corpos gravados por mim, um locale por vez.
+- Conferido no Chrome: escuro 0 textos baixos; claro só os créditos brancos dos cards-link (falso positivo). Mini mapa montado (753 px). EN/ES/FR 200. 404 de cache no `?w=4949`, ok no `?w=49491`. Tema voltou ao escuro; aba fechada. Desfazer: `unpublish_collection_items` com o id. Nunca apagar.
+
+## Próximos (depois do chat 49)
+Camarões (`e44.py`, modo guerra/alerta: conferir o nível), Guiné (conferir o nível, dica 125); depois Santa Helena, Mayotte e Saara Ocidental.
