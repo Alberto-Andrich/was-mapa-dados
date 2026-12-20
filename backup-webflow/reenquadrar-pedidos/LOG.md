@@ -4,6 +4,8 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 (colado) | v395uv | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 50% 33,3%, só aqui | regras.json, espelho |
+| 20/12 (colado) | m16odb | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 85% 22,1%, zoom 1,048, só aqui | regras.json, espelho |
 | 20/12 (colado) | 8ouda4 | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 53% 24,4%, zoom 1,052, só aqui | regras.json, espelho |
 | 20/12 (colado) | ax0abz | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 56,6% 33%, zoom 1,122, só aqui | regras.json, espelho |
 | 20/12 (colado) | bzmhb6 | /world/unsung-heroes | Cartógrafos e cosmógrafos (9) | 59,1% 10,2%, zoom 1,046, só aqui | regras.json, espelho |
