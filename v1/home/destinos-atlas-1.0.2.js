@@ -1,0 +1,119 @@
+/* 1.0.2 (20/12/2026): a contagem parava em 100 quando a lista do Worker chegava depois de 2,5 s (a faixa já estava montada só com os 100 do Webflow). Agora os destinos que chegam depois entram no rodízio e as abas e o "N de M" são refeitos. Desfazer: voltar o src do rodapé da Home para destinos-atlas-1.0.1.js. */
+/* 1.0.1 (17/12/2026 10h51, pedido do Alberto): as abas de regiao so rolam na horizontal no celular e no tablet.
+   Com overflow-x:auto o navegador tambem deixava a faixa rolar na vertical (a aba ativa passava 1 px da caixa).
+   Correcao: overflow-y hidden; a linha cinza vira sombra interna e a aba perde a margem negativa (mesmo desenho).
+   Resto identico a 1.0.0. Desfazer: voltar o src do rodape da Home para destinos-atlas-1.0.0.js. */
+(function(){try{if(document.getElementById('was-destinos-abas-h'))return;var st=document.createElement('style');st.id='was-destinos-abas-h';st.textContent='#destinos-home .dsa-tabs{overflow-y:hidden;overscroll-behavior-x:contain;border-bottom:0;box-shadow:inset 0 -1px 0 var(--dl)}#destinos-home .dsa-tab{margin-bottom:0}';(document.head||document.documentElement).appendChild(st)}catch(e){}})();
+/* WAS · Destinos de Aventura na home (Atlas de campo) · 1.0.0 (13/12/2026, Alberto 18h02)
+   Antes era um <script> dentro do rodape da Home (copia em backup-webflow/rodizio-destinos-2026-12-13/atlas-inline-antes.html).
+   Novo: antes de montar a faixa, busca no Worker a lista de TODOS os destinos publicados (/v1/cms/destinos-home-1.json?l=<lingua>)
+   e acrescenta os que a lista do Webflow nao trouxe (ela para em 100). Assim o sorteio e as abas usam todos.
+   Se o Worker demorar mais de 2,5 s ou falhar, monta so com os itens da pagina, como antes.
+   Desfazer: no rodape da Home, voltar o bloco antigo (arquivo acima) no lugar do <script src> deste arquivo. */
+/* 26/11: Destinos na home (Atlas de campo): abas por continente, 5 por vez, palco. Link = /destinations/ + data-slug (campo slug do CMS). Textos em PT/EN/ES pela tabela T. */
+(function(){
+  var LGx=(location.pathname.match(/^\/(en|es|fr)(?=\/|$)/)||[])[1]||'pt',feito=false;
+  function montar(){if(feito)return;feito=true;
+
+  var LG=(location.pathname.match(/^\/(en|es|fr)(?=\/|$)/)||[])[1]||'pt';
+  var T={pt:{all:'Todos',explore:'Explorar o destino',more:'Sortear outros cinco',of:'de',filter:'Filtrar destinos por continente'},
+         en:{all:'All',explore:'Explore the destination',more:'Show five others',of:'of',filter:'Filter destinations by continent'},
+         es:{all:'Todos',explore:'Explorar el destino',more:'Mostrar otros cinco',of:'de',filter:'Filtrar destinos por continente'},
+         fr:{all:'Tous',explore:'Explorer la destination',more:'Tirer cinq autres',of:'sur',filter:'Filtrer les destinations par continent'}}[LG];
+  /* 04/12 FR: continentes vêm do CMS em PT; traduz antes de montar as abas */
+  /* 13/12 (Alberto): "América Central" passa a "América Central e Caribe" nas 4 línguas; EN e ES também traduzidos (antes saíam em PT); título da faixa = "Destinos de Aventura". Desfazer: backup-webflow/caribe-2026-12-13/LEIA.md */
+  var CONT_FR={'Ásia':'Asie','América do Sul':'Amérique du Sud','Oceania':'Océanie','África':'Afrique','Europa':'Europe','América do Norte':'Amérique du Nord','Antártida':'Antarctique','Antártica':'Antarctique','América Central':'Amérique centrale et Caraïbes','Ártico':'Arctique'};
+  var CONT={pt:{'América Central':'América Central e Caribe'},
+    en:{'Ásia':'Asia','América do Sul':'South America','Oceania':'Oceania','África':'Africa','Europa':'Europe','América do Norte':'North America','Antártida':'Antarctica','Antártica':'Antarctica','América Central':'Central America & the Caribbean','Ártico':'Arctic'},
+    es:{'Ásia':'Asia','América do Sul':'América del Sur','Oceania':'Oceanía','África':'África','Europa':'Europa','América do Norte':'América del Norte','Antártida':'Antártida','Antártica':'Antártida','América Central':'Centroamérica y el Caribe','Ártico':'Ártico'},
+    fr:CONT_FR}[LG];
+  [].forEach.call(document.querySelectorAll('#destinos-home .dst-cont'),function(e){var k=e.textContent.trim();if(CONT[k])e.textContent=CONT[k]});
+  var hd=document.querySelector('#destinos-home .home-galeria-head'); if(hd) hd.textContent={pt:'Destinos de Aventura',en:'Adventure Destinations',es:'Destinos de Aventura',fr:'Destinations d’aventure'}[LG];
+  var root=document.getElementById('destinos-home'); if(!root) return;
+  /* 13/12: o Webflow mostra no máximo 100 itens por Collection List. Para passar de 100, duplique a lista no Designer (mesma classe dst-list) e marque "começar no item 101" (e 201 numa terceira). Este bloco junta todas as listas, sem repetir slug; abas e contagens saem sempre de todos os itens. */
+  var lists=[].slice.call(root.querySelectorAll('.dst-list')), list=lists[0]; if(!list) return;
+  /* 13/12 18h10 (Alberto): itens que o Webflow nao trouxe (limite de 100) vem do Worker e entram no rodizio */
+  function addExtra(D){var novos=[];if(!D||!D.length)return novos;var tpl=root.querySelector('.dst-item');if(!tpl)return novos;var tem={};[].forEach.call(root.querySelectorAll('.dst-link'),function(a){tem[a.getAttribute('data-slug')]=1});
+   D.forEach(function(d){if(tem[d.s])return;tem[d.s]=1;var it=tpl.cloneNode(true);it.hidden=true;it.classList.remove('is-active');var a=it.querySelector('.dst-link');a.setAttribute('data-slug',d.s);a.setAttribute('href','/destinations/'+d.s);
+    var im=it.querySelector('.dst-foto');if(im){im.removeAttribute('srcset');im.removeAttribute('data-orig');im.onerror=null;im.setAttribute('src',d.f);im.setAttribute('alt',d.alt||d.n);im.style.objectPosition=''}
+    var cr=it.querySelector('.dst-foto ~ *:not(.dst-txt)');
+    [['.dst-nome',d.n],['.dst-cont',d.c],['.dst-cat',d.cat],['.dst-resumo',d.r]].forEach(function(p){var e=it.querySelector(p[0]);if(e)e.textContent=p[1]});
+    [].forEach.call(it.querySelectorAll('.dst-foto ~ div:not(.dst-txt), [class*=cred]'),function(e){if(!e.closest('.dst-txt'))e.parentNode.removeChild(e)});
+    var ce=it.querySelector('.dst-cont');if(ce&&CONT[ce.textContent.trim()])ce.textContent=CONT[ce.textContent.trim()];
+    list.appendChild(it);novos.push(it)});return novos}
+  addExtra(window.WAS_DEST_EXTRA);
+  [].forEach.call(root.querySelectorAll('.dst-cont'),function(e){var k=e.textContent.trim();if(CONT[k])e.textContent=CONT[k]});
+  var seenS={}, items=[].slice.call(root.querySelectorAll('.dst-item')).filter(function(it){var a=it.querySelector('.dst-link'),s=a&&a.getAttribute('data-slug');if(!s)return true;if(seenS[s]){it.parentNode.removeChild(it);return false}seenS[s]=1;return true});
+  lists.slice(1).forEach(function(l){items.forEach(function(it){if(it.parentNode===l)list.appendChild(it)});var w=l.closest('.w-dyn-list');(w&&w!==list.closest('.w-dyn-list')?w:l).style.display='none'});
+  if(!items.length){ var f=document.getElementById('faixa-destinos'); (f||root).style.display='none'; return; }
+  var POS={'bwindi-mountain-gorillas':'50% 72%','ss-thistlegorm':'70% 50%','moremi-game-reserve':'62% 50%','pantanal-matogrossense-national-park':'50% 40%'};
+  var txt=function(el,sel){var n=el.querySelector(sel);return n?n.textContent.trim():''};
+  function prep(it){
+    var a=it.querySelector('.dst-link'), im=it.querySelector('.dst-foto'), s=a&&a.getAttribute('data-slug');
+    if(a&&s) a.setAttribute('href','/destinations/'+s);
+    if(im&&s&&POS[s]) im.style.objectPosition=POS[s];
+    if(im){ im.removeAttribute('sizes'); if(window.WASLEVEIMG) WASLEVEIMG(im,480); } /* leves */
+  }
+  items.forEach(prep);
+  var stage=root.querySelector('.dsa-stage');
+  stage.setAttribute('aria-live','polite');
+  stage.innerHTML='<figure class="dsa-stage-fig"><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACw="></figure><div class="dsa-stage-txt"><div class="dsa-stage-meta"></div><h3 class="dsa-stage-nome"></h3><p class="dsa-stage-resumo"></p><a class="dsa-stage-link" href="#">'+T.explore+' <span aria-hidden="true">→</span></a></div>';
+  var stageImg=stage.querySelector('img'), sMeta=stage.querySelector('.dsa-stage-meta'), sNome=stage.querySelector('.dsa-stage-nome'), sRes=stage.querySelector('.dsa-stage-resumo'), sLink=stage.querySelector('.dsa-stage-link');
+  var countEl=root.querySelector('.dsa-index-count'), tabsEl=root.querySelector('.dsa-tabs');
+  tabsEl.setAttribute('role','tablist'); tabsEl.setAttribute('aria-label',T.filter);
+  var moreBtn=document.createElement('button'); moreBtn.type='button'; moreBtn.className='dsa-more'; moreBtn.innerHTML=T.more+'<span aria-hidden="true">↻</span>';
+  root.querySelector('.dsa-index').appendChild(moreBtn);
+  var canHover=window.matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function shuffle(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+  var counts={}; items.forEach(function(it){var c=txt(it,'.dst-cont'); if(c) counts[c]=(counts[c]||0)+1;});
+  var conts=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a]||a.localeCompare(b,LG)});
+  function tab(label,val,n){var b=document.createElement('button');b.type='button';b.className='dsa-tab';b.setAttribute('role','tab');b.setAttribute('data-val',val);b.innerHTML=label+'<sup>'+n+'</sup>';tabsEl.appendChild(b);return b}
+  tab(T.all,'',items.length); conts.forEach(function(c){tab(c,c,counts[c])});
+  tabsEl.addEventListener('click',function(e){var b=e.target.closest('.dsa-tab'); if(b) select(b.getAttribute('data-val'),true);});
+  var swapT;
+  function setStage(it){
+    items.forEach(function(x){x.classList.toggle('is-active',x===it)});
+    var im=it.querySelector('.dst-foto'), orig=im?(im.getAttribute('data-orig')||im.currentSrc||im.src):'', src=window.WASLEVE?WASLEVE(orig,1600):orig; /* leves */
+    var cat=txt(it,'.dst-cat'); sMeta.textContent=txt(it,'.dst-cont')+(cat?'  ·  '+cat:'');
+    sNome.textContent=txt(it,'.dst-nome'); sRes.textContent=txt(it,'.dst-resumo');
+    sLink.href=it.querySelector('.dst-link').getAttribute('href');
+    sLink.setAttribute('aria-label',T.explore+': '+txt(it,'.dst-nome'));
+    if(!src||stageImg.getAttribute('data-src')===src) return;
+    stageImg.setAttribute('data-src',src); clearTimeout(swapT); stageImg.classList.add('is-out');
+    swapT=setTimeout(function(){var pre=new Image(); pre.onload=pre.onerror=function(ev){
+      if(stageImg.getAttribute('data-src')!==src) return;
+      stageImg.src=(ev&&ev.type==='error')?orig:src; stageImg.alt=im.alt||''; stageImg.style.objectPosition=im.style.objectPosition||''; stageImg.classList.remove('is-out');
+    }; pre.src=src;},reduce?0:160);
+  }
+  var TOTAL=5, skip=1, PER=TOTAL-skip, pool=[]; /* 30/11 (Alberto): o destaque sai da lista: 1 no palco + 4 na lista, em qualquer tela. Antes: skip=canHover?0:1 */
+  function render(){
+    items.forEach(function(it){it.hidden=true});
+    var shown=pool.slice(skip,skip+PER);
+    if(skip&&pool[0]) setStage(pool[0]);
+    shown.forEach(function(it){it.hidden=false; list.appendChild(it)});
+    if(!skip&&shown[0]) setStage(shown[0]);
+    countEl.textContent=Math.min(TOTAL,pool.length)+' '+T.of+' '+pool.length;
+    moreBtn.hidden=pool.length<=TOTAL;
+  }
+  function select(val,user){
+    [].forEach.call(tabsEl.children,function(b){var on=b.getAttribute('data-val')===val; b.setAttribute('aria-selected',String(on)); if(on&&user&&b.scrollIntoView) b.scrollIntoView({block:'nearest',inline:'nearest'})});
+    pool=shuffle(items.filter(function(it){return !val||txt(it,'.dst-cont')===val}));
+    render();
+  }
+  moreBtn.addEventListener('click',function(){pool=pool.slice(TOTAL).concat(shuffle(pool.slice(0,TOTAL))); render();});
+  function preview(e){var it=e.target.closest('.dst-item'); if(it&&!it.hidden) setStage(it)}
+  if(canHover){ list.addEventListener('mouseover',preview); list.addEventListener('mouseleave',function(){ if(pool[0]) setStage(pool[0]); }); }
+  list.addEventListener('focusin',preview);
+  select('',false);
+  /* 1.0.2: se a lista do Worker chegar depois de montar (mais de 2,5 s), acrescenta os destinos e refaz abas e contagens */
+  window.__wasDestTarde=function(D){var n=addExtra(D);if(!n.length)return;n.forEach(prep);items=items.concat(n);
+    counts={};items.forEach(function(it){var c=txt(it,'.dst-cont');if(c)counts[c]=(counts[c]||0)+1});
+    conts=Object.keys(counts).sort(function(a,b){return counts[b]-counts[a]||a.localeCompare(b,LG)});
+    var sel=tabsEl.querySelector('[aria-selected="true"]'),cur=sel?sel.getAttribute('data-val'):'';
+    [].slice.call(tabsEl.querySelectorAll('.dsa-tab')).forEach(function(b){b.parentNode.removeChild(b)});
+    tab(T.all,'',items.length);conts.forEach(function(c){tab(c,c,counts[c])});select(cur||'',false)};
+}
+  var t=setTimeout(montar,2500);
+  fetch('https://was-mapa-dados.albertoandrich.workers.dev/v1/cms/destinos-home-1.json?l='+LGx).then(function(r){return r.ok?r.json():null}).then(function(j){if(j&&j.itens)window.WAS_DEST_EXTRA=j.itens;clearTimeout(t);if(feito&&j&&j.itens&&window.__wasDestTarde)window.__wasDestTarde(j.itens);else montar()}).catch(function(){clearTimeout(t);montar()});
+})();
