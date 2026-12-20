@@ -8,6 +8,8 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
+| 11 | A | 20/12 19h58 | Mini-mapa novo (Plano achatado nos polos) no espelho: o navegador do Claude não desenha mapas 3D, então a conferência visual é dele | Abrir was-mirror.webflow.io/explorers/flavio-leao no celular ou no computador, tocar em Plano e afastar; dizer se ficou bom |
+| 12 | B | 20/12 20h06 | Capa nova da home (Mapa da aventura achatado): ainda em ajuste (faltam os símbolos das camadas); o Claude mostra a versão 2 antes de pedir a troca no Designer | Avaliar a versão 2 quando o Claude mandar |
 | 10 | B | 20/12 18h47 | Foto de Oleg e Sophie Bely (A1.1): pedido do Alberto para anotar que é preciso pedir a foto ao Igor. | Pedir a foto ao Igor e mandar para o Claude quando chegar |
 | 3 | B | 20/12 17h03 | Rotina do Radar: vai propor até 4 assuntos novos (inclui o corte dos dias gratuitos nos parques dos EUA, 16/12). A 1ª rodada (17h05) foi cancelada sozinha; disparada de novo às 18h23. | Aprovar ou recusar as propostas quando chegarem |
 | 7 | C | 20/12 17h03 | A tarefa agendada antiga "Radar WAS atualização semanal" (desligada) ainda existe (conferido 18h23); só pode ser apagada no claude.ai. | Apagar no claude.ai, em Tarefas agendadas. 18h57: não encontrou; pediu para lembrar depois |
