@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T12:51:05Z",
+ "at": "2026-12-20T13:05:41Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 4,
+ "hoje": 5,
  "dias": {
-  "2026-12-20": 4,
+  "2026-12-20": 5,
   "2026-12-19": 86,
   "2026-12-18": 41,
   "2026-12-17": 33,
@@ -20,6 +20,14 @@
   "2026-12-07": 162
  },
  "itens": [
+  {
+   "t": "2026-12-20T10:05-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino na África",
+   "link": "https://was-mirror.webflow.io/destinations/saint-helena-island",
+   "publicado": true
+  },
   {
    "t": "2026-12-20T09:50-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Parque Nacional de Outamba-Kilimi, em Serra",
    "link": "https://was-mirror.webflow.io/destinations/outamba-kilimi-national-park",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T16:58-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Robertsport, na Libéria, as praias de surfe",
-   "link": "https://was-mirror.webflow.io/destinations/robertsport",
    "publicado": true
   }
  ]
