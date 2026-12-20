@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T14:04:19Z",
+ "at": "2026-12-20T14:21:16Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 9,
+ "hoje": 10,
  "dias": {
-  "2026-12-20": 9,
+  "2026-12-20": 10,
   "2026-12-19": 86,
   "2026-12-18": 41,
   "2026-12-17": 33,
@@ -20,6 +20,14 @@
   "2026-12-07": 162
  },
  "itens": [
+  {
+   "t": "2026-12-20T11:20-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Primeiro destino da fila da Europa",
+   "link": "https://was-mirror.webflow.io/destinations/alps-of-albania-national-park",
+   "publicado": true
+  },
   {
    "t": "2026-12-20T11:05-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Reserva Natural de Abuko, na Gâmbia",
    "link": "https://was-mirror.webflow.io/destinations/abuko-nature-reserve",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T17:20-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Koutammakou, no Togo e no Benim, o país",
-   "link": "https://was-mirror.webflow.io/destinations/koutammakou",
    "publicado": true
   }
  ]
