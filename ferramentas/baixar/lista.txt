@@ -25,3 +25,4 @@ https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b0a50c4115cd62fd3c4e1d9%2Fwasmosaicolivros-1.2.3.js
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b13dd36f60a8893715ae2df%2Fwasgecred-1.0.0.js
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b16204ed9ef002d050f0cdb%2Fwasnestedialoader-1.1.4.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b1645a15d35221bc6e7e106_wascredcards-12.txt
