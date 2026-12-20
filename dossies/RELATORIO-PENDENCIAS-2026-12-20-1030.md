@@ -8,7 +8,7 @@
 **Falta:**
 1. **Alberto, 21 e 22/12:** mandar o número do dia no "View details" do painel (meta: perto de 1–3 GB/dia). Se uma onda nova passar de ~5 GB/dia: estudar senha no espelho (pergunta 31).
 2. **Mosaico 1.2.47 (o maior que sobrou):** perfis de exploradores, biblioteca e reportagens chamam `wasmosaicolivros-1.2.47.js` (CDN), que baixa `wasmos46/47.txt` (~333 KB cada). Fazer como no 1.2.4: copiar os dados para `v1/livros/`, versão nova no Worker com fotos leves, e trocar o MOS em versões novas de `perfil-livros`, `perfil-livros-explorador`, `reportagem-livros`, `bib-complemento` (e o rodapé/script registrado de quem os chama).
-3. ~~Conferir a home~~ **FEITO (10h33):** rodapé com `livros-home-1.0.1`; mosaico 6/6 fotos do Worker.
+3. ~~Conferir a home~~ **FEITO (10h28):** rodapé com `livros-home-1.0.1`; mosaico 6/6 fotos do Worker.
 4. `lugar-manaslu-monal.jpg`: o arquivo não existe mais no Webflow; a foto está quebrada em 4 corpos (fila de conteúdo).
 5. Campos de imagem do CMS (cards/og:image) continuam no CDN do Webflow: avaliar depois.
 

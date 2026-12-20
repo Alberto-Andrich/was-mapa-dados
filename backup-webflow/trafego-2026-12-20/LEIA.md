@@ -83,8 +83,8 @@ Colar `mapa-da-aventura-head-antes.html` e `mapa-da-aventura-footer-antes.html` 
 - Alberto trocou no Designer o logo do topo (`manu-masterlogo`, era `logo WAS WEBCLIP WEBFLOW.webp` 256 px, 16,9 KB) por `logo-topo-170.webp` (170 px, ~10 KB) e o do rodapé (`footer-logolink-img`, era `logo WAS 2-B.webp` 400 px, 15,7 KB; 578 MB no mês) por `logo-rodape-200.webp` (200 px, ~10 KB). Arquivos feitos por mim a partir dos originais (baixados pelo workflow Baixar). Espelho publicado por mim (só subdomínio); conferido nos 2 temas.
 - Desfazer: no Designer, Replace image com os arquivos antigos (continuam nos Assets).
 
-## Mosaico da Biblioteca da home (chat 54, 10h22–10h33)
+## Mosaico da Biblioteca da home (chat 54, 10h22–10h28)
 - O `wasmos6` (92 KB) É usado: monta as imagens dos cards da Biblioteca da home (5 `[data-livro]`). Antes: `wasmosaicolivros-1.2.3.js` e `wasmos6.txt` do CDN, e as fotos do mosaico pelos originais do CDN.
-- Agora: `v1/livros/wasmos6.json` + `v1/livros/wasmosaicolivros-1.2.4.js` (fotos pelas cópias `-480` de `v1/leves`, com volta ao original se faltar; 422 fotos geradas) + `v1/home/livros-home-1.0.1.js` (o 1.0.0 reinjetava o 1.2.3 do CDN). Rodapé da home trocado duas vezes (10h22 e 10h31); antes/depois em `home/`. Espelho publicado; conferido: livros-home 1.0.1, mosaico 1.2.4, wasmos6 do Worker, 6 de 6 fotos do Worker, 0 do CDN.
+- Agora: `v1/livros/wasmos6.json` + `v1/livros/wasmosaicolivros-1.2.4.js` (fotos pelas cópias `-480` de `v1/leves`, com volta ao original se faltar; 422 fotos geradas) + `v1/home/livros-home-1.0.1.js` (o 1.0.0 reinjetava o 1.2.3 do CDN). Rodapé da home trocado duas vezes (10h22 e 10h27); antes/depois em `home/`. Espelho publicado; conferido: livros-home 1.0.1, mosaico 1.2.4, wasmos6 do Worker, 6 de 6 fotos do Worker, 0 do CDN.
 - Desfazer: colar `home/home-footer-antes.html` no rodapé da home e publicar só o espelho.
 - **Próximo (maior):** `wasmosaicolivros-1.2.47` (perfis, biblioteca, reportagens) baixa `wasmos46/47` (~333 KB) do CDN.
