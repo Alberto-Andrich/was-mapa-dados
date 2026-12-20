@@ -1,1 +1,12 @@
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0ffe28e736e1937a19d2df_wasmosaico-1.0.5.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b1ae0aaf0538610d9ecbea2_mapa-aventura-v92.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0784fcadf9a1553b20fcb7_mapa-aventura-v11.css
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b072ee13de981040a7cc9d7_mapa-destaques-v1.json
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0735d7184722d706a702af_mapa-baleias-v1.json
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0741a9d44a3f2fe561ec97_mapa-cumes-v1.json
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b07587b5dc7da548cd96105_mapa-mergulho-trekking-v1.json
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b075fe81300f2affd046d00_mapa-camadas2-v1.json
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b086a1b4f50d24db57daff2_mapa-vulcoes-v2.json
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0795558772554683a682a5_mapa-fauna-ativ-v1.json
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0798bd825ed8800e80cd4f_mapa-naufragios-v1.json
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0a15d1ada01b2355e122dc_mapa-cavernas-v3.json
