@@ -4,6 +4,7 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 18h09 (colado) | 4tvab2 | /world/grandes-exploradores-ciencia | Alfred Russel Wallace | 38,9% 100%, zoom 1,091, só aqui | regras.json, espelho |
 | 20/12 18h09 (colado) | ixkqmr | /world/grandes-exploradores-ciencia | Henry Walter Bates | 78,8% 78,1%, zoom 1,322, só aqui | regras.json, espelho |
 | 20/12 18h09 (colado) | 70ubwv | /world/grandes-exploradores-ciencia | Humboldt | 87,1% 94,8%, zoom 1,153, só aqui | idem |
 | 20/12 18h08 (colado) | o9dkfg | /world/grandes-exploradores-ciencia | Henri Coudreau (antes 'contain') | 50% 42%, só aqui | idem |
