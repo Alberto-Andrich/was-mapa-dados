@@ -96,3 +96,7 @@ Colar `mapa-da-aventura-head-antes.html` e `mapa-da-aventura-footer-antes.html` 
 - Conferido no espelho: Biblioteca (1.689 fotos, 1.060 do Worker; as outras 626 voltaram ao original porque as cópias leves ainda estavam sendo geradas), Amundsen (18/18 Worker), Beto Pandiani (24/24), /mundo-was/rota-polar (12/12); contraste dos cards nos temas claro e escuro pelo botão de tema: 0 textos baixos.
 - **Achado:** os perfis de exploradores ainda baixam `wasmosaicolivros-1.2.3.js` + `wasmos6.txt` (92 KB) do CDN, que não estão em nenhum script nem código de página ou do site → vêm de um **Code Embed no Designer** do modelo Grandes exploradores (só o Alberto pode apagar; fila do Alberto). Outras páginas que ainda tenham o script de página `wasmosaicolivros` 1.2.47 continuam funcionando (não achei outras nas 5 conferidas).
 - Desfazer: Biblioteca e modelo de exploradores: `add_page_script` com `wasmosaicolivros` 1.2.47 e `bibcomplemento`/`reportagemlivros` 1.0.0; rodapés: colar os `*-antes.html`; publicar só o espelho.
+
+## Mosaico antigo removido do modelo Grandes exploradores (chat 57, 13h25)
+- O Alberto apagou no Designer a linha `wasmosaicolivros-1.2.3.js` do Code Embed da seção "Para ler" (2º dw-section, embaixo da Collection List). As linhas `wasidiomascss-1.0.0.js` e `wasidiomas-1.0.0.js` ficaram.
+- Espelho publicado; conferido em /explorers/vicente-yanez-pinzon: não baixa mais `wasmosaicolivros-1.2.3.js` nem `wasmos6.txt` (92 KB por visita de perfil); o 1.2.48 e o `wasmos47.json` vêm do Worker.
