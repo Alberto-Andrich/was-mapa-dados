@@ -148,7 +148,7 @@ var o=window.WASmini.monta(fig,cfg);if(!o||!o.pronto)return;
 var poe=function(){if(PNL&&document.contains(PNL))return;var fw=fig.querySelector('.wmm-fw');PNL=document.createElement('div');PNL.className='bu-pn';PNL.setAttribute('aria-live','polite');
 var fwl=fw?fw.getBoundingClientRect().width:0;if(fw&&getComputedStyle(fw).display!=='none'&&!/baixo/.test(fw.className)&&fwl>=180){if(fwl<280)PNL.className='bu-pn bu-pnc';fw.appendChild(PNL);}else{PNL.className='bu-pn bu-pnb';fig.parentNode.insertBefore(PNL,fig.nextSibling);}painel(mFic?(Object.keys(D.p).filter(function(q){return SL(q)===mFic[0].replace(/^\/|\/$/g,'');})[0]||null):null);};
 o.pronto.then(poe).catch(function(){});setTimeout(poe,1500);
-Promise.all([o.pronto,jget(BASE+'paises.geojson')]).then(function(r){GEO=r[1];var map=o.map;if(!map)return;MP=map;
+Promise.all([o.pronto,jget(BASE+'paises-v2.geojson')]).then(function(r){GEO=r[1];var map=o.map;if(!map)return;MP=map;
 var add=function(){if(map.getSource('bu'))return;map.addSource('bu',{type:'geojson',data:cores()});
 var ant=(map.getStyle().layers||[]).filter(function(l){return l.type==='symbol';})[0];
 map.addLayer({id:'bu-fill',type:'fill',source:'bu',paint:{'fill-color':['get','c'],'fill-opacity':0.72}},ant&&ant.id);
