@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 417; faltam: 4
-ok Clouds_lifting_on_Valbona-Theth_pass-29b979c2 (1920, 1440)
-ok Dinaric_Alps__view_from_Theth_-_Valbona_Pass-3105078a (1920, 1440)
-ok Theth_Valley__June_2024-333a4e9b (1920, 1280)
-ok Valbon___44468261602_-d1a08f40 (1920, 1280)
-novas: 4 prontas: 562 erros: 0
+lista: 421; faltam: 4
+ok 2022083109_Talwaechter_Bastei_und_Nebelfelder_2022-a17465e3 (1920, 1280)
+ok Bastei__24613217232_-e84334f5 (1920, 1278)
+ok Bastei__24704664356_-be96acf1 (1920, 1278)
+ok Bastei_Bridge_-_panoramio-b9f78cbb (1920, 1273)
+novas: 4 prontas: 566 erros: 0
