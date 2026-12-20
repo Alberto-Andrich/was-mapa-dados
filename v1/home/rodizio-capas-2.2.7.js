@@ -1,5 +1,7 @@
 /* WAS · rodízio das capas da home · 2.2.7 (20/12/2026 15h40, pedido do Alberto pela ferramenta Reenquadrar) = 2.2.6 + painel Navios da ciência
-   enquadrado mais embaixo (object-position 50% 88%): aparecem as pessoas e corta mais dos mastros. Desfazer: voltar o src para rodizio-capas-2.2.6.js. */
+   enquadrado mais embaixo (object-position 50% 88%): aparecem as pessoas e corta mais dos mastros; e a home volta a rolar no tablet. Desfazer: voltar o src para rodizio-capas-2.2.6.js. */
+/* 2.2.7 (20/12): no tablet (768 a 991 px) a classe .home-body do Designer tinha overflow:hidden e a página não rolava com a roda do mouse nem com o teclado; agora igual ao celular (só corta na horizontal). */
+(function(){try{if(document.getElementById('was-home-rolagem'))return;var s=document.createElement('style');s.id='was-home-rolagem';s.textContent='@media (max-width:991px){body.home-body{overflow:visible!important;overflow-x:clip!important}}';(document.head||document.documentElement).appendChild(s)}catch(e){}})();
 /* WAS · rodízio das capas da home · 2.2.6 (19/12/2026 09h41, pedido do Alberto às 09h39) = 2.2.5 + enquadramento da foto do perrengue
    "A água que ficou no deserto" (retrato de Xuanzang com o ajudante, MET, foto vertical) na faixa Perrengues da Aventura: o quadro 16:10
    com object-position 50% 60% mostrava o corpo e cortava o rosto do monge; agora 50% 30% mostra os dois rostos. A regra vai pelo
