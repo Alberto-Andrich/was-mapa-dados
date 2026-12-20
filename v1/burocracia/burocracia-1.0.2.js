@@ -1,4 +1,4 @@
-/* Burocracia WAS 1.0.2 (19/12/2026 23h56): = 1.0.1 + ícones da legenda e selos sempre com letra branca (no tema claro o passe automático do tema pintava o "?" de escuro sobre cinza, contraste 2,2).
+/* Burocracia WAS 1.0.2 (19/12/2026 23h53): = 1.0.1 + ícones da legenda e selos sempre com letra branca (no tema claro o passe automático do tema pintava o "?" de escuro sobre cinza, contraste 2,2).
    Burocracia WAS 1.0.1 (19/12/2026 23h50): = 1.0.0 + mapa enquadra os países do piloto (página) ou o país (ficha) depois da abertura do mini mapa, se a pessoa não mexeu; sem título repetido.
    Burocracia WAS 1.0.0 (19/12/2026, chat WAS Inicial 52): Serviço 2, piloto.
    Página /burocracia (busca, passaporte, mapa da WAS colorido pela exigência de visto, lista) e fichas /burocracia-<país>.
