@@ -3,6 +3,7 @@ Para cada filme de filmes.json [id, slug, arquivo do Commons]: lê a duração n
 (miniaturas "seek" do Commons, 1280 px) em 12%, 25%, 38%, 50%, 62% e 75% do vídeo, escolhe o mais nítido
 e claro (desvio-padrão do cinza, sem quadro escuro ou de letreiro) e grava em v1/filmes/capas/<slug>-1280.webp
 e -480.webp, mais os candidatos em v1/filmes/capas/cand/<slug>-<i>.jpg (480 px) e capas.json com a escolha.
+Bordas pretas (tarjas) são cortadas (apara).
 Uso: python3 capas.py [slug forçado=indice ...]"""
 import io, json, os, sys, time, urllib.parse, urllib.request, hashlib
 from PIL import Image, ImageStat, ImageFilter
@@ -25,6 +26,19 @@ def info(f):
     p = next(iter(d['query']['pages'].values()))
     ii = p['imageinfo'][0]
     return float(ii.get('duration') or 0), ii['url']
+def apara(im, lim=22):
+    g = im.convert('L'); w, h = g.size; px = g.load()
+    def col(x): return sum(px[x, y] for y in range(0, h, 4)) / len(range(0, h, 4))
+    def lin(y): return sum(px[x, y] for x in range(0, w, 4)) / len(range(0, w, 4))
+    x0 = 0
+    while x0 < w // 3 and col(x0) < lim: x0 += 1
+    x1 = w - 1
+    while x1 > w * 2 // 3 and col(x1) < lim: x1 -= 1
+    y0 = 0
+    while y0 < h // 3 and lin(y0) < lim: y0 += 1
+    y1 = h - 1
+    while y1 > h * 2 // 3 and lin(y1) < lim: y1 -= 1
+    return im.crop((x0 + 2, y0 + 2, x1 - 1, y1 - 1)) if (x0 or y0 or x1 < w - 1 or y1 < h - 1) else im
 def nota(im):
     g = im.convert('L'); st = ImageStat.Stat(g); m, s = st.mean[0], st.stddev[0]
     bordas = ImageStat.Stat(g.filter(ImageFilter.FIND_EDGES)).mean[0]
@@ -39,7 +53,7 @@ for iid, slug, f in json.load(open('ferramentas/filmes/filmes.json')):
     for i, fr in enumerate((0.12, 0.25, 0.38, 0.50, 0.62, 0.75)):
         t = max(1, int(dur * fr)) if dur else 1 + i * 5
         u = f'https://upload.wikimedia.org/wikipedia/commons/thumb/{md5[0]}/{md5[:2]}/{arq}/1280px-seek%3D{t}-{arq}.jpg'
-        try: im = Image.open(io.BytesIO(pega(u))).convert('RGB')
+        try: im = apara(Image.open(io.BytesIO(pega(u))).convert('RGB'))
         except Exception as e: print('  falhou', t, e, flush=True); continue
         n = nota(im); cands.append((n, i, t, im)); print('  ', i, t, round(n, 1), flush=True)
         c = im.copy(); c.thumbnail((480, 480)); c.save(f'{OUT}/cand/{slug}-{i}.jpg', quality=80)
