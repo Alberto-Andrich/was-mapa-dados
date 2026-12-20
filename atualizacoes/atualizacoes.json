@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T00:38:10Z",
+ "at": "2026-12-20T00:47:25Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2026-12-19": 78,
+  "2026-12-19": 79,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T21:44-03:00",
+   "hora": true,
+   "secao": "Tema (fundo no claro)",
+   "titulo": "A página de busca deixou de ficar com fundo preto",
+   "link": "https://was-mirror.webflow.io/search",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T21:37-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Tsingy de Bemaraha, em Madagascar",
    "link": "https://was-mirror.webflow.io/destinations/tsingy-de-bemaraha-national-park",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T15:17-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Cachoeira de Maletsunyane, no Lesoto",
-   "link": "https://was-mirror.webflow.io/destinations/maletsunyane-falls",
    "publicado": true
   }
  ]
