@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T02:05:45Z",
+ "at": "2026-12-20T02:23:03Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2026-12-19": 84,
+  "2026-12-19": 85,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T23:21-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino Futa Jalom",
+   "link": "https://was-mirror.webflow.io/destinations/fouta-djallon",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T23:01-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Parque Nacional de Ichkeul, na Tunísia",
    "link": "https://was-mirror.webflow.io/destinations/ichkeul-national-park",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T16:08-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Parque Nacional das Aves do Djoudj",
-   "link": "https://was-mirror.webflow.io/destinations/djoudj-national-bird-sanctuary",
    "publicado": true
   }
  ]
