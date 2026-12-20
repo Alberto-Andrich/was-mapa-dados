@@ -7,7 +7,7 @@ Pedido do Alberto (16/12/2026, 23h17): uma página escondida onde ele reenquadra
 1. A página escondida `/reenquadrar` do espelho (was-mirror.webflow.io) carrega `reenquadrar-<versão>.js`. Ela não aparece no menu, tem `noindex` e fica fora do sitemap. No domínio oficial a ferramenta não faz nada (só funciona em `*.webflow.io`).
 2. A página abre qualquer endereço do site num quadro (mesma origem), com o layout real. Larguras: "Este aparelho", Celular (390 px), Tablet (820 px), Computador (1440 px, reduzido para caber na tela).
 3. Modo "Escolher foto": um toque numa foto (`img` ou imagem de fundo em CSS) abre o ajuste. Arrastar move a foto dentro do quadro; pinça, roda do mouse, a barra ou os botões − e + dão zoom (de 100% a 400%). A página mostra o resultado na própria foto; a parte que fica de fora aparece esmaecida em volta do quadro, com as linhas dos terços por cima.
-4. Modo "Navegar": os links funcionam, para chegar a qualquer página.
+4. Navegação (1.0.7, 20/12/2026): no modo "Escolher foto", um toque numa foto abre o ajuste; um toque num link sem foto leva à página, e botões, abas e menus do site funcionam. Botões ← e → no topo voltam e avançam. Quando a foto escolhida é também um link, o painel mostra "Abrir o link →". O modo "Navegar" continua (tudo passa direto, inclusive fotos com link).
 5. "Salvar pedido" grava o pedido no formulário "Contato do Site" da própria página `/reenquadrar` (cópia da página "Reportar um erro"). O nome vem como "Reenquadrar /caminho" e a mensagem começa por `[REENQUADRAR v1]`, seguida de um JSON. Cada envio também gera o e-mail de aviso de formulário do Webflow.
 6. O Claude lê os pedidos pela API do Webflow (formulário da página `/reenquadrar`) e aplica.
 
