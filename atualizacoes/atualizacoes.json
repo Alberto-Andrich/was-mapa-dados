@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T19:20:22Z",
+ "at": "2026-12-20T23:33:07Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 24,
+ "hoje": 25,
  "dias": {
-  "2026-12-20": 24,
+  "2026-12-20": 25,
   "2026-12-19": 86,
   "2026-12-18": 41,
   "2026-12-17": 33,
@@ -20,6 +20,14 @@
   "2026-12-07": 162
  },
  "itens": [
+  {
+   "t": "2026-12-20T20:29-03:00",
+   "hora": true,
+   "secao": "Plantão WAS",
+   "titulo": "Página nova /news-now",
+   "link": "https://was-mirror.webflow.io/news-now",
+   "publicado": false
+  },
   {
    "t": "2026-12-20T16:18-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Burkina Faso, no modelo de país em guerra",
    "link": "https://was-mirror.webflow.io/destinations/burkina-faso",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T19:35-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Níger, no modelo de país em guerra",
-   "link": "https://was-mirror.webflow.io/destinations/niger",
    "publicado": true
   }
  ]
