@@ -20,3 +20,9 @@ Sessão: tarefa agendada "Radar WAS semanal" (rodada extra de 20/12, 17h), https
 2. Não deu para conferir a Home do espelho nem a página do El Niño desta sessão (rede bloqueia was-mirror.webflow.io e o Worker pelo terminal; o WebFetch é barrado pelo robots do espelho). O Worker respondeu versao 2026-12-20 e o workflow conferiu o CMS "igual" nas 4 línguas. Falta olhar a aba "Última semana" no navegador.
 3. Equilíbrio: antes das propostas, 6 em alta, 6 em baixa e 1 neutro. Com os 5 novos aprovados: 9 em alta e 8 em baixa.
 4. Aprovados pelo Alberto em 20/12 (no chat desta rotina): os 5 assuntos novos — dias grátis nos parques dos EUA, seca de neve nos EUA, Refúgio da Onça-Pintada (propostas de 20/12) e Lago Manly e Wiinipaakw (propostas de 12/12).
+
+## Os 5 assuntos aprovados: onde parou (20/12/2026, noite)
+- Rascunho completo, 4 línguas, com campos do CMS: `novos-itens-rascunho.json` (aqui). Faltam só as fotos: marcadores `{{IMG}}`, `{{LEGENDA}}` e `{{CREDITO}}` (Manly e Wiinipaakw usam `{{IMG}}` e já têm legenda e crédito).
+- Bloqueio: esta sessão não abre o Wikimedia Commons, e o modo automático barrou baixar os dados de licença pelo workflow "Baixar arquivos" do GitHub. Sem licença conferida, nada foi criado no CMS e nada entrou em `radar-dados.json`.
+- `foto-principal` fica vazio de propósito (nada novo no CDN do Webflow); a foto vai no corpo e no `img` do JSON, pelo Worker.
+- Próximos passos com as fotos: pôr as imagens no Worker → criar os itens no CMS (PT e depois EN/ES/FR com o mesmo id) → publicar só o espelho → mover as 5 propostas para `ativos` e pôr o FR em `radar-fr.json`.
