@@ -4,6 +4,7 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 (colado) | at4d7x | /world/great-explorers-oceans-and-navigation | Aleixo Belov | 60,5% 97,6%, zoom 1,174, só aqui | regras.json, espelho |
 | 20/12 (colado) | cgmjng | /world/great-explorers-oceans-and-navigation | Fabian von Bellingshausen | 50% 71,2%, só aqui | regras.json, espelho |
 | 20/12 (colado) | kiht27 | /world/great-explorers-oceans-and-navigation | Robert FitzRoy | 48,2% 68,5%, só aqui | regras.json, espelho |
 | 20/12 (colado) | s0leqs | /world/great-explorers-oceans-and-navigation | Henry Hudson (antes 'contain') | 43,7% 5,9%, só aqui | regras.json, espelho |

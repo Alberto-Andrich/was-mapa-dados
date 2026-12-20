@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 18h44",
+ "versao": "2026-12-20 18h47",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -734,6 +734,17 @@
    "sel": "#exploradores img.dw-card-img",
    "arq": "6b08bdc37ed5d091bc8a4a61_bellingshausen-retrato",
    "pos": "50% 71.2%"
+  },
+  {
+   "id": "at4d7x",
+   "pag": [
+    "/world/great-explorers-oceans-and-navigation",
+    "/world/grandes-exploradores-oceanos-e-navegacao"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b08e211113d87102446e37a_aleixo-belov-retrato",
+   "pos": "60.5% 97.6%",
+   "z": 1.174
   }
  ]
 }
