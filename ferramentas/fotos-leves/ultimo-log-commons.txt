@@ -1,8 +1,4 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 400; faltam: 4
-ok Chute_de_Ditinn_022-50781f47 (1920, 1325)
-ok Chute_de_Ditinn_en_2022_05-fca0103b (1920, 1440)
-ok Chute_de_Ditinn_en_2022_20-1c3897c (1920, 1325)
-ok Chute_de_Ditinn-4f310b08 (1920, 1440)
-novas: 4 prontas: 545 erros: 0
+lista: 400; faltam: 0
+novas: 0 prontas: 545 erros: 0
