@@ -4,6 +4,7 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 (colado) | saw26b | /world/great-explorers-jungles-and-rainforests | Carl von Martius | 0,7% 37,7%, zoom 1,19, só aqui | regras.json, espelho |
 | 20/12 (colado) | hq2chs | /world/great-explorers-jungles-and-rainforests | Alexander von Humboldt | 100% 100%, zoom 1,124, só aqui | regras.json, espelho |
 | 20/12 (colado) | 5mpm38 | /world/great-explorers-jungles-and-rainforests | Pedro Teixeira | 0,8% 83,4%, zoom 1,188, só aqui | regras.json, espelho |
 | 20/12 (colado) | lmgz74 | /world/great-explorers-rivers-and-great-descents | Henri Coudreau (antes 'contain') | 50% 44,5%, só aqui | regras.json, espelho |
