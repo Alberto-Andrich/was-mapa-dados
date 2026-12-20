@@ -5,7 +5,13 @@
   "segundo": 60,
   "indice": 5,
   "duracao": 80.599,
-  "ficha": "https://commons.wikimedia.org/wiki/File:En_las_ruinas_de_Chan_Chan.webm"
+  "ficha": "https://commons.wikimedia.org/wiki/File:En_las_ruinas_de_Chan_Chan.webm",
+  "meta": {
+   "DateTimeOriginal": "1940s<div style=\"display: none;\">date QS:P,+1940-00-00T00:00:00Z/8</div>",
+   "Credit": "This file is from the <a rel=\"nofollow\" class=\"external text\" href=\"http://bnp.gob.pe/\">National Library of Peru</a>, and is available online at <span class=\"url\"><a rel=\"nofollow\" class=\"external text\" href=\"https://bibliotecadigital.bnp.gob.pe/items/38ffb1f3-7ab4-4455-bf42-807e5cab1763\">bibliotecadigital.bnp.gob.pe/items/38ffb1f3-7ab4-4455-bf42-807e5cab1763</a></span>.",
+   "Artist": "Productora Huascarán",
+   "LicenseShortName": "PDM-owner"
+  }
  },
  "in-the-land-of-the-head-hunters": {
   "id": "6b11bce80ccd28bf5f7c8bdd",
@@ -13,7 +19,13 @@
   "segundo": 1204,
   "indice": 3,
   "duracao": 2409.977,
-  "ficha": "https://commons.wikimedia.org/wiki/File:In_the_Land_of_the_Head_Hunters_(1914).webm"
+  "ficha": "https://commons.wikimedia.org/wiki/File:In_the_Land_of_the_Head_Hunters_(1914).webm",
+  "meta": {
+   "DateTimeOriginal": "1914",
+   "Credit": "<a rel=\"nofollow\" class=\"external text\" href=\"http://kickass.to/in-the-land-of-the-head-hunters-avi-t735127.html\">Torrent</a> (copyrighted soundtrack and documentary part removed)",
+   "Artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Edward_S._Curtis\" class=\"extiw\" title=\"w:en:Edward S. Curtis\"><span title=\"American photographer (1868-1952)\">Edward S. Curtis</span></a></bdi>",
+   "LicenseShortName": "Public domain"
+  }
  },
  "amazonas-o-maior-rio-do-mundo": {
   "id": "6b11bce80ccd28bf5f7c8bdb",
@@ -21,7 +33,13 @@
   "segundo": 7,
   "indice": 0,
   "duracao": 65.361,
-  "ficha": "https://commons.wikimedia.org/wiki/File:Amazonas,_O_Maior_Rio_do_Mundo_(1918_-_1920)_-_Trechos_-_Silvino_Santos_-_Cinema_Brasileiro.webm"
+  "ficha": "https://commons.wikimedia.org/wiki/File:Amazonas,_O_Maior_Rio_do_Mundo_(1918_-_1920)_-_Trechos_-_Silvino_Santos_-_Cinema_Brasileiro.webm",
+  "meta": {
+   "DateTimeOriginal": "2023-10-30",
+   "Credit": "<bdi lang=\"en\" dir=\"ltr\"><a href=\"//commons.wikimedia.org/wiki/Commons:YouTube_files\" title=\"Commons:YouTube files\">YouTube</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/watch?v=LEw0sAuJK3E\"><bdi lang=\"\">Amazonas, O Maior Rio do Mundo (1918 - 1920) - Trechos - Silvino Santos - Cinema Brasileiro</bdi></a> – View/save archived versions on <a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/*/https://www.youtube.com/watch?v=LEw0sAuJK3E\">archive.org</a></bdi>",
+   "Artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/@CinemaBrasileiroArchives\">Cinema Brasileiro Archives [CBA</a>]",
+   "LicenseShortName": "Public domain"
+  }
  },
  "no-paiz-das-amazonas": {
   "id": "6b11bce80ccd28bf5f7c8bd9",
@@ -29,7 +47,13 @@
   "segundo": 3824,
   "indice": 3,
   "duracao": 7648.307,
-  "ficha": "https://commons.wikimedia.org/wiki/File:No_País_das_Amazonas_documentary_-_1922_-_Joaquim_Gonçalves_de_Araújo_&_Silvino_Santos.webm"
+  "ficha": "https://commons.wikimedia.org/wiki/File:No_País_das_Amazonas_documentary_-_1922_-_Joaquim_Gonçalves_de_Araújo_&_Silvino_Santos.webm",
+  "meta": {
+   "DateTimeOriginal": "2018-11-28",
+   "Credit": "<bdi lang=\"en\" dir=\"ltr\"><a href=\"//commons.wikimedia.org/wiki/Commons:YouTube_files\" title=\"Commons:YouTube files\">YouTube</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/watch?v=tvrmKzojh8Y\"><bdi lang=\"\">No País das Amazonas documentary | 1922 | Joaquim Gonçalves de Araújo &amp; Silvino Santos</bdi></a> – View/save archived versions on <a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/*/https://www.youtube.com/watch?v=tvrmKzojh8Y\">archive.org</a></bdi>",
+   "Artist": "<a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/@DocumentaryArchiveOnline\">Documentary Archive</a>",
+   "LicenseShortName": "Public domain"
+  }
  },
  "apollo-8-genesis-reading": {
   "id": "6b11bce80ccd28bf5f7c8bd7",
@@ -37,7 +61,13 @@
   "segundo": 54,
   "indice": 2,
   "duracao": 142.613,
-  "ficha": "https://commons.wikimedia.org/wiki/File:Apollo_8_Genesis_Reading.webm"
+  "ficha": "https://commons.wikimedia.org/wiki/File:Apollo_8_Genesis_Reading.webm",
+  "meta": {
+   "DateTimeOriginal": "1968-12-24",
+   "Credit": "NASA History Office",
+   "Artist": "NASA and the crew of Apollo 8",
+   "LicenseShortName": "Public domain"
+  }
  },
  "the-eagle-has-landed": {
   "id": "6b11bce80ccd28bf5f7c8bd5",
@@ -45,7 +75,12 @@
   "segundo": 1057,
   "indice": 4,
   "duracao": 1705.94,
-  "ficha": "https://commons.wikimedia.org/wiki/File:The_Eagle_Has_Landed_-_The_Flight_of_Apollo_11.webm"
+  "ficha": "https://commons.wikimedia.org/wiki/File:The_Eagle_Has_Landed_-_The_Flight_of_Apollo_11.webm",
+  "meta": {
+   "DateTimeOriginal": "1969",
+   "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/details/gov.archives.arc.45017\">https://archive.org/details/gov.archives.arc.45017</a>",
+   "LicenseShortName": "Public domain"
+  }
  },
  "preparativos-kon-tiki": {
   "id": "6b11bce80ccd28bf5f7c8bd3",
@@ -53,7 +88,13 @@
   "segundo": 22,
   "indice": 2,
   "duracao": 58.959,
-  "ficha": "https://commons.wikimedia.org/wiki/File:Preparativos_de_la_expedición_Kon_Tiki.webm"
+  "ficha": "https://commons.wikimedia.org/wiki/File:Preparativos_de_la_expedición_Kon_Tiki.webm",
+  "meta": {
+   "DateTimeOriginal": "circa 1947<div style=\"display: none;\">date QS:P,+1947-00-00T00:00:00Z/9,P1480,Q5727902</div>",
+   "Credit": "This file is from the <a rel=\"nofollow\" class=\"external text\" href=\"http://bnp.gob.pe/\">National Library of Peru</a>, and is available online at <span class=\"url\"><a rel=\"nofollow\" class=\"external text\" href=\"https://bibliotecadigital.bnp.gob.pe/items/1675fab5-ed81-41d0-a6fb-7a9f7927f98c\">bibliotecadigital.bnp.gob.pe/items/1675fab5-ed81-41d0-a6fb-7a9f7927f98c</a></span>.",
+   "Artist": "National Films del Perú",
+   "LicenseShortName": "PDM-owner"
+  }
  },
  "agricultural-explorations-ceylon-sumatra-java": {
   "id": "6b11bce80ccd28bf5f7c8bd1",
@@ -61,7 +102,13 @@
   "segundo": 151,
   "indice": 0,
   "duracao": 1266.3600000000001,
-  "ficha": "https://commons.wikimedia.org/wiki/File:Agricultural_Explorations_in_Ceylon,_Sumatra,_and_Java_1925-1926.webm"
+  "ficha": "https://commons.wikimedia.org/wiki/File:Agricultural_Explorations_in_Ceylon,_Sumatra,_and_Java_1925-1926.webm",
+  "meta": {
+   "DateTimeOriginal": "between 1925 and 1926<div style=\"display: none;\">date QS:P,+1925-00-00T00:00:00Z/8,P1319,+1925-00-00T00:00:00Z/9,P1326,+1926-00-00T00:00:00Z/9</div>",
+   "Credit": "<a rel=\"nofollow\" class=\"external free\" data-mw-original-href=\"http://tellus.ars.usda.gov/stories/articles/plant-explorers-on-film\" href=\"https://tellus.ars.usda.gov/stories/articles/plant-explorers-on-film\">http://tellus.ars.usda.gov/stories/articles/plant-explorers-on-film</a>",
+   "Artist": "United States Department of Agriculture",
+   "LicenseShortName": "Public domain"
+  }
  },
  "moana": {
   "id": "6b11bce80ccd28bf5f7c8bcf",
@@ -69,7 +116,13 @@
   "segundo": 2693,
   "indice": 3,
   "duracao": 5386.0,
-  "ficha": "https://commons.wikimedia.org/wiki/File:Moana_(1926).webm"
+  "ficha": "https://commons.wikimedia.org/wiki/File:Moana_(1926).webm",
+  "meta": {
+   "DateTimeOriginal": "1926",
+   "Credit": "<bdi lang=\"en\" dir=\"ltr\"><a href=\"//commons.wikimedia.org/wiki/Commons:YouTube_files\" title=\"Commons:YouTube files\">YouTube</a>: <a rel=\"nofollow\" class=\"external text\" href=\"https://www.youtube.com/watch?v=cXWxqWcqu_8\"><bdi lang=\"\">Moana - Robert Flaherty - 1926</bdi></a> – View/save archived versions on <a rel=\"nofollow\" class=\"external text\" href=\"https://web.archive.org/web/*/https://www.youtube.com/watch?v=cXWxqWcqu_8\">archive.org</a></bdi>",
+   "Artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Robert_J._Flaherty\" class=\"extiw\" title=\"w:en:Robert J. Flaherty\"><span title=\"American documentary filmmaker (1884-1951)\">Robert J. Flaherty</span></a></bdi>",
+   "LicenseShortName": "Public domain"
+  }
  },
  "chang": {
   "id": "6b11bce80ccd28bf5f7c8bcd",
@@ -77,7 +130,13 @@
   "segundo": 1527,
   "indice": 2,
   "duracao": 4021.016,
-  "ficha": "https://commons.wikimedia.org/wiki/File:Chang_A_Drama_of_the_Wilderness_(1927).webm"
+  "ficha": "https://commons.wikimedia.org/wiki/File:Chang_A_Drama_of_the_Wilderness_(1927).webm",
+  "meta": {
+   "DateTimeOriginal": "1927",
+   "Credit": "<a rel=\"nofollow\" class=\"external text\" href=\"https://ia804709.us.archive.org/25/items/chang-a-drama-of-the-wilderness_1927/chang-a-drama-of-the-wilderness_1927.mp4\">IA</a>",
+   "Artist": "Merian C. Cooper and Ernest B. Schoedsack",
+   "LicenseShortName": "Public domain"
+  }
  },
  "grass": {
   "id": "6b11bce80ccd28bf5f7c8bcb",
@@ -85,7 +144,13 @@
   "segundo": 1595,
   "indice": 2,
   "duracao": 4199.999,
-  "ficha": "https://commons.wikimedia.org/wiki/File:Grass_(1925).webm"
+  "ficha": "https://commons.wikimedia.org/wiki/File:Grass_(1925).webm",
+  "meta": {
+   "DateTimeOriginal": "1925",
+   "Credit": "<a href=\"//archive.org/details/1925-grass-a-nations-battle-for-life\" class=\"extiw\" title=\"iarchive:1925-grass-a-nations-battle-for-life\"><bdi class=\"description en\" lang=\"en\" dir=\"ltr\">Internet Archive identifier:</bdi> 1925-grass-a-nations-battle-for-life</a>",
+   "Artist": "Merian C. Cooper  and  Ernest B. Schoedsack",
+   "LicenseShortName": "Public domain"
+  }
  },
  "with-byrd-at-the-south-pole": {
   "id": "6b11bce80ccd28bf5f7c8bc9",
@@ -93,7 +158,13 @@
   "segundo": 2474,
   "indice": 3,
   "duracao": 4948.0470000000005,
-  "ficha": "https://commons.wikimedia.org/wiki/File:With_Byrd_at_the_South_Pole_(1930).webm"
+  "ficha": "https://commons.wikimedia.org/wiki/File:With_Byrd_at_the_South_Pole_(1930).webm",
+  "meta": {
+   "DateTimeOriginal": "1930",
+   "Credit": "<i>With Byrd at the South Pole</i>",
+   "Artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Julian_Johnson\" class=\"extiw\" title=\"w:en:Julian Johnson\"><span title=\"American surgeon and author of several books on Eastern spirituality (1873-1939)\">Julian Johnson</span></a></bdi>",
+   "LicenseShortName": "Public domain"
+  }
  },
  "nanook-of-the-north": {
   "id": "6b11bce80ccd28bf5f7c8bc7",
@@ -101,7 +172,13 @@
   "segundo": 2341,
   "indice": 3,
   "duracao": 4683.167,
-  "ficha": "https://commons.wikimedia.org/wiki/File:Nanook_of_the_North.webm"
+  "ficha": "https://commons.wikimedia.org/wiki/File:Nanook_of_the_North.webm",
+  "meta": {
+   "DateTimeOriginal": "1922",
+   "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://archive.org/details/NanookOfTheNorth-HD\">https://archive.org/details/NanookOfTheNorth-HD</a>",
+   "Artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Robert_J._Flaherty\" class=\"extiw\" title=\"w:en:Robert J. Flaherty\"><span title=\"American documentary filmmaker (1884-1951)\">Robert J. Flaherty</span></a></bdi>",
+   "LicenseShortName": "Public domain"
+  }
  },
  "the-great-white-silence": {
   "id": "6b11bce80ccd28bf5f7c8bc5",
@@ -109,6 +186,12 @@
   "segundo": 4000,
   "indice": 4,
   "duracao": 6452.446,
-  "ficha": "https://commons.wikimedia.org/wiki/File:The_Great_White_Silence_(1924)_by_Herbert_Ponting.webm"
+  "ficha": "https://commons.wikimedia.org/wiki/File:The_Great_White_Silence_(1924)_by_Herbert_Ponting.webm",
+  "meta": {
+   "DateTimeOriginal": "1924",
+   "Credit": "<a rel=\"nofollow\" class=\"external free\" href=\"https://yts.mx/movies/the-great-white-silence-1922\">https://yts.mx/movies/the-great-white-silence-1922</a>",
+   "Artist": "<bdi><a href=\"https://en.wikipedia.org/wiki/en:Herbert_Ponting\" class=\"extiw\" title=\"w:en:Herbert Ponting\"><span title=\"English photographer and explorer (1870–1935)\">Herbert Ponting</span></a></bdi>",
+   "LicenseShortName": "Public domain"
+  }
  }
 }
