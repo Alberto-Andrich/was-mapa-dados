@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T13:45:43Z",
+ "at": "2026-12-20T14:04:19Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 8,
+ "hoje": 9,
  "dias": {
-  "2026-12-20": 8,
+  "2026-12-20": 9,
   "2026-12-19": 86,
   "2026-12-18": 41,
   "2026-12-17": 33,
@@ -20,6 +20,14 @@
   "2026-12-07": 162
  },
  "itens": [
+  {
+   "t": "2026-12-20T11:05-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino na África",
+   "link": "https://was-mirror.webflow.io/destinations/western-sahara",
+   "publicado": true
+  },
   {
    "t": "2026-12-20T10:44-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Koutammakou, no Togo e no Benim, o país",
    "link": "https://was-mirror.webflow.io/destinations/koutammakou",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T17:20-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Arquipélago dos Bijagós, na Guiné-Bissau",
-   "link": "https://was-mirror.webflow.io/destinations/bijagos-archipelago",
    "publicado": true
   }
  ]
