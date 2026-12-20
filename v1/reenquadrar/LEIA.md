@@ -41,3 +41,4 @@ Desfazer: deixar a página `/reenquadrar` como rascunho (sai do espelho na próx
 - 1.0.2 (20/12/2026): botão "Copiar todos" na lista de Pedidos (copia de uma vez os pedidos não enviados, para colar na conversa). O envio pelo formulário falha porque o formulário "Contato do Site" agora tem reCAPTCHA; enquanto isso, o caminho é "Copiar todos".
 - 1.0.3 (20/12/2026): "Salvar pedido" abre uma confirmação dentro do painel, com "Só neste lugar / Em todo o site" e o reCAPTCHA do formulário ("Não sou um robô") para marcar; "Enviar pedido" manda. O aviso de salvo diz onde aplicar. Sem reCAPTCHA na página (ou em ?teste=1), envia direto.
 - 1.0.4 (20/12/2026): a caixa "Não sou um robô" passa a aparecer por cima do painel (faltava z-index).
+- 1.0.5 (20/12/2026): botão "Limpar lista" nos Pedidos (pede confirmação e avisa quantos ainda não foram enviados nem copiados). Os pedidos recebidos ficam registrados em backup-webflow/reenquadrar-pedidos/LOG.md.
