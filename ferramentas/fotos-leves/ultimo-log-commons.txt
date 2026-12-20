@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 396; faltam: 4
-ok Les_chutes_de_la_Lobe-80fb0ff8 (1920, 1440)
-ok Moody_sunrise_in_Rhumsiki-6cc561 (1920, 1280)
-ok Mount_Cameroon_Sunset-4a9dff87 (1920, 1440)
-ok Mount_Cameroon_on_a_sunny_day_01-a622a80f (1920, 812)
-novas: 4 prontas: 541 erros: 0
+lista: 400; faltam: 4
+ok Chute_de_Ditinn_022-50781f47 (1920, 1325)
+ok Chute_de_Ditinn_en_2022_05-fca0103b (1920, 1440)
+ok Chute_de_Ditinn_en_2022_20-1c3897c (1920, 1325)
+ok Chute_de_Ditinn-4f310b08 (1920, 1440)
+novas: 4 prontas: 545 erros: 0
