@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T14:51:51Z",
+ "at": "2026-12-20T14:57:37Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 14,
+ "hoje": 15,
  "dias": {
-  "2026-12-20": 14,
+  "2026-12-20": 15,
   "2026-12-19": 86,
   "2026-12-18": 41,
   "2026-12-17": 33,
@@ -34,6 +34,14 @@
    "secao": "Serviços",
    "titulo": "Burocracia de viagem",
    "link": "https://was-mirror.webflow.io/burocracia",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-20T11:57-03:00",
+   "hora": true,
+   "secao": "Destinos",
+   "titulo": "Novo destino na Bélgica",
+   "link": "https://was-mirror.webflow.io/destinations/high-fens",
    "publicado": false
   },
   {
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Quedas de Kalandula, em Angola, a cortina",
    "link": "https://was-mirror.webflow.io/destinations/kalandula-falls",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T17:45-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Parque Nacional do Banc d’Arguin",
-   "link": "https://was-mirror.webflow.io/destinations/banc-d-arguin-national-park",
    "publicado": true
   }
  ]
