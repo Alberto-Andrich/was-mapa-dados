@@ -8,17 +8,18 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
-| 1 | B | 20/12 16h29 | Destinos sem foto principal no CMS: Suíça Saxônica (saxon-switzerland-national-park) e Hautes Fagnes (high-fens). Aparecem sem foto no Destinos de Aventura. | Pôr a foto (ou pedir que o Claude procure uma livre) |
-| 2 | B | 20/12 17h36 | Pedido nº 6 do Reenquadrar (17h25, posição 50% 72%, zoom 104%) não chegou ao Claude. | Copiar da lista de Pedidos e colar no chat |
-| 3 | B | 20/12 17h03 | Rotina do Radar: a rodada de hoje vai propor até 4 assuntos novos (inclui o corte dos dias gratuitos nos parques dos EUA, 16/12). Assunto novo só entra com aprovação. | Aprovar/recusar as propostas quando a rodada terminar |
-| 4 | C | 20/12 17h03 | A tarefa agendada antiga "Radar WAS atualização semanal" (desligada) ficou duplicada com a nova. | Se quiser, apagar a antiga no claude.ai |
-| 5 | B | 20/12 16h00 (chat 58) | Imagem nova do Mapa da aventura na home (relatório A0.2): autorização para o navegador embutido salvar o PNG em Downloads e ler essa pasta. | Autorizar ou não |
-| 6 | C | 20/12 16h16 (chat 58) | Fotos que sumiram em Destinos e Recordes (A0.3): voltaram às 16h17; confirmar se não voltou a acontecer. | Confirmar |
-| 7 | C | 20/12 18h10 | Leva 4 de endereços em inglês: 21 páginas (8 da área restrita, 6 internas, 7 rascunhos). Fazer agora ou depois? | Dizer quando |
+| 3 | B | 20/12 17h03 | Rotina do Radar: vai propor até 4 assuntos novos (inclui o corte dos dias gratuitos nos parques dos EUA, 16/12). A 1ª rodada (17h05) foi cancelada sozinha; disparada de novo às 18h23. | Aprovar ou recusar as propostas quando chegarem |
+| 4 | B | 20/12 16h00 (chat 58) | Imagem nova do Mapa da aventura na home: autorizar o navegador embutido a salvar mapa-capa-home.png na pasta Downloads e o Claude a ler essa pasta (só leitura). Pedido de novo às 18h25. | Autorizar ou não |
+| 7 | C | 20/12 17h03 | A tarefa agendada antiga "Radar WAS atualização semanal" (desligada) ainda existe (conferido 18h23); só pode ser apagada no claude.ai. | Apagar no claude.ai, em Tarefas agendadas |
 
 ## Resolvidas
 | Desde | O quê | Resposta |
 |---|---|---|
+| 20/12 16h29 | Fotos dos destinos sem foto (Suíça Saxônica, Hautes Fagnes) | 18h22: "Procure fotos livres" (tarefa do Claude) |
+| 20/12 17h36 | Pedido nº 6 do Reenquadrar que não chegou | 18h22: ignorar; ele pede de novo se precisar |
+| 20/12 16h16 | Fotos que sumiram em Destinos e Recordes | 18h22: normalizou |
+| 20/12 18h10 | Leva 4 de endereços em inglês (21 páginas) | 18h22: fazer agora (tarefa do Claude) |
+| 20/12 18h15 | Lembretes | 18h22: 3 por dia, 9h, 16h e 19h (tarefa agendada criada às 18h23) |
 | 20/12 18h10 | Importar o CSV de 301 da leva 3 (749 regras) | 18h14: importado; testado às 18h20 (6 endereços antigos certos) |
 | 20/12 (chat 58) | reCAPTCHA da ferramenta Reenquadrar no Chrome (A1.4) | 17h29: caixa some; decidido usar "copiar e colar" (Reenquadrar 1.0.9, sem reCAPTCHA) |
 | 20/12 16h36 | Rotina semanal do Radar | 17h00: religar e rodar agora (tarefa nova criada e disparada) |
