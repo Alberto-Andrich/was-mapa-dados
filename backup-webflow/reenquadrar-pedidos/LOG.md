@@ -4,6 +4,7 @@ Cada pedido recebido (pelo formulário da página /reenquadrar ou colado na conv
 
 | Recebido | id | Página | Foto | Pedido | Feito |
 |---|---|---|---|---|---|
+| 20/12 18h08 (colado) | p9vpz4 | /world/grandes-exploradores-ciencia | Jacques Cousteau | 50% 27,9%, só aqui | regras.json, espelho |
 | 20/12 18h08 (colado) | id68or | /world/grandes-exploradores-ciencia | Marechal Rondon (antes 'contain') | 81,5% 21,8%, zoom 1,003 (ignorado), só aqui | regras.json, espelho |
 | 20/12 18h07 (colado) | uyuyfc | /world/grandes-exploradores-cavernas-e-mundo-subterraneo | Édouard-Alfred Martel (antes 'contain') | 54,6% 24,5%, zoom 1,037, só aqui | regras.json, espelho |
 | 20/12 18h06 (colado) | 1ugb0a | /world/grandes-exploradores-aviacao | Didier Daurat (antes 'contain') | 50% 0%, só aqui | regras.json, espelho |
