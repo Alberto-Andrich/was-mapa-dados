@@ -38,3 +38,4 @@ Se o envio falhar, o pedido fica em "Pedidos" (lista guardada só no aparelho) c
 - 1.0.1 (17/12/2026): a ferramenta e as camadas de ajuste levam a classe `tema-escuro`, que o script do tema deixa de lado (no tema claro ele repintava os botões e o painel); a dica "Toque na foto" fica embaixo, longe do menu do site.
 
 Desfazer: deixar a página `/reenquadrar` como rascunho (sai do espelho na próxima publicação) ou tirar o script do rodapé dela. Nenhum arquivo do site depende desta ferramenta.
+- 1.0.2 (20/12/2026): botão "Copiar todos" na lista de Pedidos (copia de uma vez os pedidos não enviados, para colar na conversa). O envio pelo formulário falha porque o formulário "Contato do Site" agora tem reCAPTCHA; enquanto isso, o caminho é "Copiar todos".
