@@ -10,3 +10,13 @@ https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b086a1b4f50d24db57d
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0795558772554683a682a5_mapa-fauna-ativ-v1.json
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0798bd825ed8800e80cd4f_mapa-naufragios-v1.json
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0a15d1ada01b2355e122dc_mapa-cavernas-v3.json
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b072ea689d94968472fa4c9_mapa-areas-protegidas-v2.json
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b074a49c870a8cbbddabf75_mapa-base-natural-earth-v2.json
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b074a53169166aab64f6c4b_mapa-divisas-estados-v1.json
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b074cbae389b55c067b5273_mapa-relevo-oeste-v1.png
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b074cc21041671607c29050_mapa-relevo-leste-v1.png
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b075398265e18baec641588_mapa-batimetria-v1.json
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b078cf21aeb5eceaa4606fb_mapa-visao-mundial-v1-2048.jpg
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b078cf2370ac459635dbfec_mapa-visao-mundial-v1-4096.jpg
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0960409f2263c9023e4008_calota-norte-v1.png
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0a27f15c255e3b4fed4cab_mapa-castelos-v2.json
