@@ -199,3 +199,11 @@ Camarões (`e44.py`, modo guerra/alerta: conferir o nível), Guiné (conferir o 
 
 ## Próximos (depois do chat 50)
 Guiné (conferir o nível, dica 125: se for nível 2, gerador comum `e33.py`); depois Santa Helena e Mayotte (gerador comum) e o Saara Ocidental (nome neutro).
+
+## Guiné: Futa Jalom (Fouta Djallon), 19/12 (chat WAS Inicial 51), espelho publicado 23h21
+- Item `6b2739d02e3632f6ae4a5fff`, slug `fouta-djallon`, ícone expedição, gerador comum (`e45.py`, copiado do `e33.py`), com "Quando ir" (seca e fresca nov.–fev.; chuvas fortes jun.–set.) e semáforo. País `["gn"]`.
+- Foto `Chute de Ditinn.jpg`, Aboubacarkhoraa, CC BY-SA 4.0 (`perfil-cs-gn-ditinn`); capa `Chute_de_Ditinn-4f310b08`; asset `6b2739d02e3632f6ae4a5ff9`. Outras capas geradas e não usadas: `Chute_de_Ditinn_022`, `_en_2022_05` (só a trilha), `_en_2022_20`. As buscas "Fouta Djallon", "Kambadaga", "Doucki", "Dalaba", "Pita" não trouxeram fotos ≥ 1200 px.
+- Segurança: EUA nível 2 (25/2/2026), Reino Unido sem recomendação contra viagem, Canadá alto grau de cautela (dados da dica 146; sem nova busca). Mollien (1818) e Caillié (1827) citados sem link (sem perfil no site).
+- Corpos gravados por mim, um locale por vez. Conferido no Chrome em was-mirror.webflow.io: claro e escuro 0 textos baixos, mini mapa montado (753 px), EN/ES/FR 200.
+- **Erro e correção:** publiquei primeiro com `publish_collection_items` (proibido pela regra de ouro 2). Conferido: o domínio oficial não serve nenhum destino da África (cameroon, nigeria e fouta-djallon dão 404 lá), então nada foi ao site oficial. Em seguida publiquei do jeito certo: `publish_site` com `customDomains: []` e `publishToWebflowSubdomain: true`. Conferir no espelho (was-mirror.webflow.io), não em worldadventuresociety.org.
+- Desfazer: `unpublish` com o id. Nunca apagar.
