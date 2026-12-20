@@ -12,3 +12,10 @@ Gerador em `gerador/` (copiado do da África: `build.py` com região Europa e co
 
 ## Próximos
 Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia e Herzegovina, Bulgária, Dinamarca…
+
+## Alemanha: Suíça Saxônica, 20/12 (chat 56), espelho publicado ~11h31
+- Item `6b27e57fbb0c9ed04a60e716`, slug `saxon-switzerland-national-park`, 4 línguas, ícone parque nacional, `e50.py`; semáforo abr.–out. Alerta `["de"]`. Fila `ferramentas/cms/fila/e50-suica-saxonica.json` (CMS gravar direto em modo gravar, conferido igual nas 4 línguas). Novo: `gerador/fila.py <eNN> <nome>` monta a fila a partir do `mk.py rest`.
+- Foto `Bastei (24613217232).jpg`, Neuwieser from Germany, CC BY-SA 2.0; capa `Bastei__24613217232_-e84334f5` (1600 × 1065). Candidatas não usadas: `Bastei__24704664356_-be96acf1` (Elba e Lilienstein), `2022083109_Talwaechter_Bastei_und_Nebelfelder_2022-a17465e3`, `Bastei_Bridge_-_panoramio-b9f78cbb`.
+- Busca do Commons deu "cirrussearch-too-busy" (dica 174): categorias `Bastei`, `Schrammsteine` e `generator=images` dos artigos resolveram.
+- Avisos: EUA nível 2 por terrorismo (13/5/2025). Fatos: parque 12/9/1990, 93,5 km²; Bastei 194 m; pontes 1824 e 1851; Malerweg 112 a 116 km em 8 etapas; regras de escalada (sem magnésio, sem pedra molhada).
+- Conferido no espelho: escuro e claro 129 textos, 0 baixos; capa do Worker; nenhuma foto do CDN no corpo; mini mapa presente; EN/ES/FR 200. Tema voltou ao escuro.
