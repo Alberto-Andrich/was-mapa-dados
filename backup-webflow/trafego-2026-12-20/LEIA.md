@@ -37,4 +37,4 @@ Colar `mapa-da-aventura-head-antes.html` e `mapa-da-aventura-footer-antes.html` 
 ## Painel SEO do Webflow (09h05, Alberto)
 - "Webflow subdomain indexing" já estava desligada: o espelho serve "User-agent: * / Disallow: /". O tráfego pesado vinha de robôs que ignoram o robots.txt.
 - robots.txt (lista de robôs de IA e SEO) colado e salvo pelo Alberto; vale para o domínio oficial no lançamento. Espelho publicado só no subdomínio; robots.txt do espelho conferido (continua bloqueando tudo).
-- A confirmar: "Allow Artificial Intelligence Bots" = Off (Traffic controls).
+- 09h10: "Allow Artificial Intelligence Bots" = Off (Traffic controls), confirmado pelo Alberto; espelho publicado de novo (só subdomínio).
