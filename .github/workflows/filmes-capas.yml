@@ -1,0 +1,28 @@
+# 20/12 13h50 (chat 57): capas dos filmes da Filmoteca a partir de quadros do vídeo no Commons (ferramentas/filmes/capas.py).
+# Desfazer: apagar este arquivo, ferramentas/filmes e v1/filmes/capas.
+name: Filmes capas
+on:
+  workflow_dispatch:
+    inputs:
+      forca:
+        description: 'slug=indice separados por espaço (opcional)'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency: filmes-capas
+jobs:
+  capas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - run: python3 -u ferramentas/filmes/capas.py ${{ github.event.inputs.forca }}
+      - run: |
+          git config user.name "WAS filmes capas"
+          git config user.email "actions@users.noreply.github.com"
+          git add v1/filmes
+          git diff --cached --quiet && exit 0
+          git commit -m "Filmes: capas $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done; exit 1
