@@ -1,0 +1,623 @@
+[
+{
+"id": "6b2650aa507dee01bda269d8",
+"velho": "/mundo-was/navios-da-ciencia",
+"meio": "/world/navios-da-ciencia",
+"novo": "/world/science-ships",
+"slug": "science-ships",
+"draft": false,
+"pub": "/world/navios-da-ciencia"
+},
+{
+"id": "6b217d8fbfa5a36009395d01",
+"velho": "/mundo-was/astrofotografia",
+"meio": "/world/astrofotografia",
+"novo": "/world/astrophotography",
+"slug": "astrophotography",
+"draft": false,
+"pub": "/world/astrofotografia"
+},
+{
+"id": "6b1f4bb5ffba7115ce3e5660",
+"velho": "/mundo-was/destaque-do-dia",
+"meio": "/world/destaque-do-dia",
+"novo": "/world/highlight-of-the-day",
+"slug": "highlight-of-the-day",
+"draft": false,
+"pub": "/world/destaque-do-dia"
+},
+{
+"id": "6b1ed8bdc9fcd0593566d25b",
+"velho": "/mundo-was/herois-invisiveis",
+"meio": "/world/herois-invisiveis",
+"novo": "/world/unsung-heroes",
+"slug": "unsung-heroes",
+"draft": false,
+"pub": "/world/herois-invisiveis"
+},
+{
+"id": "6b1ec11f324727c95a950283",
+"velho": "/mundo-was/continentes",
+"meio": "/world/continentes",
+"novo": "/world/continents",
+"slug": "continents",
+"draft": false,
+"pub": "/world/continentes"
+},
+{
+"id": "6b190f44c92bf912355b2ebb",
+"velho": "/mundo-was/expedicoes-historicas",
+"meio": "/world/expedicoes-historicas",
+"novo": "/world/historic-expeditions",
+"slug": "historic-expeditions",
+"draft": false,
+"pub": "/world/expedicoes-historicas"
+},
+{
+"id": "6b14b72839e01decf635c538",
+"velho": "/mundo-was/risco-calculado",
+"meio": "/world/risco-calculado",
+"novo": "/world/calculated-risk",
+"slug": "calculated-risk",
+"draft": false,
+"pub": "/world/risco-calculado"
+},
+{
+"id": "6b14ab4240c7c6b848da2e64",
+"velho": "/mundo-was/previsao-do-tempo",
+"meio": "/world/previsao-do-tempo",
+"novo": "/world/weather",
+"slug": "weather",
+"draft": false,
+"pub": "/world/previsao-do-tempo"
+},
+{
+"id": "6b1492c8ed8b0ebd24b16e6e",
+"velho": "/mundo-was/aventura-na-educacao",
+"meio": "/world/aventura-na-educacao",
+"novo": "/world/adventure-in-education",
+"slug": "adventure-in-education",
+"draft": false,
+"pub": "/world/aventura-na-educacao"
+},
+{
+"id": "6b1111c0a996c19c9e460849",
+"velho": "/mundo-was/expedicoes-parceiras",
+"meio": "/world/expedicoes-parceiras",
+"novo": "/world/partner-expeditions",
+"slug": "partner-expeditions",
+"draft": false,
+"pub": "/world/expedicoes-parceiras"
+},
+{
+"id": "6b0ad216f2af4eb156caf76f",
+"velho": "/mundo-was/joias-vivas-da-costa-rica",
+"meio": "/world/joias-vivas-da-costa-rica",
+"novo": "/world/living-jewels-of-costa-rica",
+"slug": "living-jewels-of-costa-rica",
+"draft": false,
+"pub": "/world/joias-vivas-da-costa-rica"
+},
+{
+"id": "6b0a1b3234b147d21a8efa3b",
+"velho": "/mundo-was/morcegos",
+"meio": "/world/morcegos",
+"novo": "/world/bats",
+"slug": "bats",
+"draft": false,
+"pub": "/world/morcegos"
+},
+{
+"id": "6b0999d3ad170b60858dd81c",
+"velho": "/mundo-was/rotas-e-caminhos",
+"meio": "/world/rotas-e-caminhos",
+"novo": "/world/routes-and-trails",
+"slug": "routes-and-trails",
+"draft": false,
+"pub": "/world/rotas-e-caminhos"
+},
+{
+"id": "6b08de55294819f286eea67d",
+"velho": "/mundo-was/roteiros",
+"meio": "/world/roteiros",
+"novo": "/world/itineraries",
+"slug": "itineraries",
+"draft": false,
+"pub": "/world/roteiros"
+},
+{
+"id": "6b08a285c44d213f8736d02b",
+"velho": "/mundo-was/incendios-do-pantanal-2020",
+"meio": "/world/incendios-do-pantanal-2020",
+"novo": "/world/pantanal-fires-2020",
+"slug": "pantanal-fires-2020",
+"draft": false,
+"pub": "/world/incendios-do-pantanal-2020"
+},
+{
+"id": "6b0867dafb450f25f6af3d67",
+"velho": "/mundo-was/o-salto",
+"meio": "/world/o-salto",
+"novo": "/world/the-leap",
+"slug": "the-leap",
+"draft": false,
+"pub": "/world/o-salto"
+},
+{
+"id": "6b08422034d26254202755ff",
+"velho": "/mundo-was/parque-nacional-sagarmatha",
+"meio": "/world/parque-nacional-sagarmatha",
+"novo": "/world/sagarmatha-national-park",
+"slug": "sagarmatha-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-sagarmatha"
+},
+{
+"id": "6b083c5a62cf93e2a378fbc8",
+"velho": "/mundo-was/reserva-de-caca-de-moremi",
+"meio": "/world/reserva-de-caca-de-moremi",
+"novo": "/world/moremi-game-reserve",
+"slug": "moremi-game-reserve",
+"draft": true,
+"pub": "/world/reserva-de-caca-de-moremi"
+},
+{
+"id": "6b0834a0bab11ca76b92a2d9",
+"velho": "/mundo-was/grandes-exploradores-espaco-e-estratosfera",
+"meio": "/world/grandes-exploradores-espaco-e-estratosfera",
+"novo": "/world/great-explorers-space-and-stratosphere",
+"slug": "great-explorers-space-and-stratosphere",
+"draft": false,
+"pub": "/world/grandes-exploradores-espaco-e-estratosfera"
+},
+{
+"id": "6b083119d150fbc54f47501e",
+"velho": "/mundo-was/parque-nacional-do-kilimanjaro",
+"meio": "/world/parque-nacional-do-kilimanjaro",
+"novo": "/world/kilimanjaro-national-park",
+"slug": "kilimanjaro-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-do-kilimanjaro"
+},
+{
+"id": "6b082dde062c95cfb2c69ff7",
+"velho": "/mundo-was/grandes-exploradores-cavernas-e-mundo-subterraneo",
+"meio": "/world/grandes-exploradores-cavernas-e-mundo-subterraneo",
+"novo": "/world/great-explorers-caves-and-underground",
+"slug": "great-explorers-caves-and-underground",
+"draft": false,
+"pub": "/world/grandes-exploradores-cavernas-e-mundo-subterraneo"
+},
+{
+"id": "6b082c86a9488dc3d5aa2575",
+"velho": "/mundo-was/parque-nacional-de-etosha",
+"meio": "/world/parque-nacional-de-etosha",
+"novo": "/world/etosha-national-park",
+"slug": "etosha-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-de-etosha"
+},
+{
+"id": "6b082487caa7ca67520e6617",
+"velho": "/mundo-was/parque-nacional-kruger",
+"meio": "/world/parque-nacional-kruger",
+"novo": "/world/kruger-national-park",
+"slug": "kruger-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-kruger"
+},
+{
+"id": "6b0823c962cf93e2a3744302",
+"velho": "/mundo-was/grandes-exploradores-rios-e-grandes-descidas",
+"meio": "/world/grandes-exploradores-rios-e-grandes-descidas",
+"novo": "/world/great-explorers-rivers-and-great-descents",
+"slug": "great-explorers-rivers-and-great-descents",
+"draft": false,
+"pub": "/world/grandes-exploradores-rios-e-grandes-descidas"
+},
+{
+"id": "6b081e12b28c7d82ad88e991",
+"velho": "/mundo-was/parque-nacional-do-serengeti",
+"meio": "/world/parque-nacional-do-serengeti",
+"novo": "/world/serengeti-national-park",
+"slug": "serengeti-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-do-serengeti"
+},
+{
+"id": "6b081ca5bab11ca76b8dbcc4",
+"velho": "/mundo-was/grandes-exploradores-selvas-e-florestas-tropicais",
+"meio": "/world/grandes-exploradores-selvas-e-florestas-tropicais",
+"novo": "/world/great-explorers-jungles-and-rainforests",
+"slug": "great-explorers-jungles-and-rainforests",
+"draft": false,
+"pub": "/world/grandes-exploradores-selvas-e-florestas-tropicais"
+},
+{
+"id": "6b0819219e33fccb6a7d1389",
+"velho": "/mundo-was/parque-nacional-de-sarek",
+"meio": "/world/parque-nacional-de-sarek",
+"novo": "/world/sarek-national-park",
+"slug": "sarek-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-de-sarek"
+},
+{
+"id": "6b0813a794b1cb38e1965a9e",
+"velho": "/mundo-was/parque-nacional-dos-lagos-de-plitvice",
+"meio": "/world/parque-nacional-dos-lagos-de-plitvice",
+"novo": "/world/plitvice-lakes-national-park",
+"slug": "plitvice-lakes-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-dos-lagos-de-plitvice"
+},
+{
+"id": "6b08111f9e65b4d1cf73b288",
+"velho": "/mundo-was/rota-polar",
+"meio": "/world/rota-polar",
+"novo": "/world/polar-route",
+"slug": "polar-route",
+"draft": false,
+"pub": "/world/rota-polar"
+},
+{
+"id": "6b080e4b19cdf79e922230b3",
+"velho": "/mundo-was/parque-nacional-vatnajokull",
+"meio": "/world/parque-nacional-vatnajokull",
+"novo": "/world/vatnajokull-national-park",
+"slug": "vatnajokull-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-vatnajokull"
+},
+{
+"id": "6b079f60d5a645e8c1acc3ea",
+"velho": "/mundo-was/mundo-por-terra",
+"meio": "/world/mundo-por-terra",
+"novo": "/world/world-by-land",
+"slug": "world-by-land",
+"draft": false,
+"pub": "/world/mundo-por-terra"
+},
+{
+"id": "6b079e41de5e590d946aa357",
+"velho": "/mundo-was/parque-nacional-do-nordeste-da-groenlandia",
+"meio": "/world/parque-nacional-do-nordeste-da-groenlandia",
+"novo": "/world/northeast-greenland-national-park",
+"slug": "northeast-greenland-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-do-nordeste-da-groenlandia"
+},
+{
+"id": "6b07999a4b33e63d63367f88",
+"velho": "/mundo-was/parque-nacional-banff",
+"meio": "/world/parque-nacional-banff",
+"novo": "/world/banff-national-park",
+"slug": "banff-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-banff"
+},
+{
+"id": "6b07954553e2eabd92cac7d1",
+"velho": "/mundo-was/parque-nacional-e-reserva-denali",
+"meio": "/world/parque-nacional-e-reserva-denali",
+"novo": "/world/denali-national-park-and-preserve",
+"slug": "denali-national-park-and-preserve",
+"draft": true,
+"pub": "/world/parque-nacional-e-reserva-denali"
+},
+{
+"id": "6b0791630a3b807f6c9261bc",
+"velho": "/mundo-was/territorios-de-aventura",
+"meio": "/world/territorios-de-aventura",
+"novo": "/world/adventure-territories",
+"slug": "adventure-territories",
+"draft": false,
+"pub": "/world/territorios-de-aventura"
+},
+{
+"id": "6b07911a0f330f2dd956db67",
+"velho": "/mundo-was/parque-nacional-do-grand-canyon",
+"meio": "/world/parque-nacional-do-grand-canyon",
+"novo": "/world/grand-canyon-national-park",
+"slug": "grand-canyon-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-do-grand-canyon"
+},
+{
+"id": "6b078c720f330f2dd955e716",
+"velho": "/mundo-was/parque-nacional-de-yosemite",
+"meio": "/world/parque-nacional-de-yosemite",
+"novo": "/world/yosemite-national-park",
+"slug": "yosemite-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-de-yosemite"
+},
+{
+"id": "6b078946cb57fb9d43b47f37",
+"velho": "/mundo-was/parque-nacional-de-yellowstone",
+"meio": "/world/parque-nacional-de-yellowstone",
+"novo": "/world/yellowstone-national-park",
+"slug": "yellowstone-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-de-yellowstone"
+},
+{
+"id": "6b0787455aa453847bd44a5d",
+"velho": "/mundo-was/grandes-exploradores-desertos-e-grandes-travessias",
+"meio": "/world/grandes-exploradores-desertos-e-grandes-travessias",
+"novo": "/world/great-explorers-deserts-and-great-crossings",
+"slug": "great-explorers-deserts-and-great-crossings",
+"draft": false,
+"pub": "/world/grandes-exploradores-desertos-e-grandes-travessias"
+},
+{
+"id": "6b0784db19dc5e766c887a47",
+"velho": "/mundo-was/parque-nacional-corcovado",
+"meio": "/world/parque-nacional-corcovado",
+"novo": "/world/corcovado-national-park",
+"slug": "corcovado-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-corcovado"
+},
+{
+"id": "6b078129718c679eb4208a11",
+"velho": "/mundo-was/parque-nacional-del-manu",
+"meio": "/world/parque-nacional-del-manu",
+"novo": "/world/manu-national-park",
+"slug": "manu-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-del-manu"
+},
+{
+"id": "6b077d1d05765b0ef1f15b75",
+"velho": "/mundo-was/parque-nacional-canaima",
+"meio": "/world/parque-nacional-canaima",
+"novo": "/world/canaima-national-park",
+"slug": "canaima-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-canaima"
+},
+{
+"id": "6b0776f0464c5350bf0ed44f",
+"velho": "/mundo-was/parque-nacional-galapagos",
+"meio": "/world/parque-nacional-galapagos",
+"novo": "/world/galapagos-national-park",
+"slug": "galapagos-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-galapagos"
+},
+{
+"id": "6b07731b475828bb6f08970f",
+"velho": "/mundo-was/parque-nacional-los-glaciares",
+"meio": "/world/parque-nacional-los-glaciares",
+"novo": "/world/los-glaciares-national-park",
+"slug": "los-glaciares-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-los-glaciares"
+},
+{
+"id": "6b076f18a22d395413e24a9f",
+"velho": "/mundo-was/parque-nacional-torres-del-paine",
+"meio": "/world/parque-nacional-torres-del-paine",
+"novo": "/world/torres-del-paine-national-park",
+"slug": "torres-del-paine-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-torres-del-paine"
+},
+{
+"id": "6b076b1b7e9370f4cb763638",
+"velho": "/mundo-was/parque-nacional-do-itatiaia",
+"meio": "/world/parque-nacional-do-itatiaia",
+"novo": "/world/itatiaia-national-park",
+"slug": "itatiaia-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-do-itatiaia"
+},
+{
+"id": "6b07672a38419d505237e45f",
+"velho": "/mundo-was/parque-nacional-da-serra-da-capivara",
+"meio": "/world/parque-nacional-da-serra-da-capivara",
+"novo": "/world/serra-da-capivara-national-park",
+"slug": "serra-da-capivara-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-da-serra-da-capivara"
+},
+{
+"id": "6b0763365fc137988eb919f6",
+"velho": "/mundo-was/parque-nacional-do-pantanal-matogrossense",
+"meio": "/world/parque-nacional-do-pantanal-matogrossense",
+"novo": "/world/pantanal-matogrossense-national-park",
+"slug": "pantanal-matogrossense-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-do-pantanal-matogrossense"
+},
+{
+"id": "6b075f5a532bdf3aae2070b5",
+"velho": "/mundo-was/parque-nacional-marinho-de-fernando-de-noronha",
+"meio": "/world/parque-nacional-marinho-de-fernando-de-noronha",
+"novo": "/world/fernando-de-noronha-marine-national-park",
+"slug": "fernando-de-noronha-marine-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-marinho-de-fernando-de-noronha"
+},
+{
+"id": "6b075b8ee5625201fbab4dbe",
+"velho": "/mundo-was/parque-nacional-da-chapada-dos-veadeiros",
+"meio": "/world/parque-nacional-da-chapada-dos-veadeiros",
+"novo": "/world/chapada-dos-veadeiros-national-park",
+"slug": "chapada-dos-veadeiros-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-da-chapada-dos-veadeiros"
+},
+{
+"id": "6b07572909e2d1d327cf1512",
+"velho": "/mundo-was/parque-nacional-da-chapada-diamantina",
+"meio": "/world/parque-nacional-da-chapada-diamantina",
+"novo": "/world/chapada-diamantina-national-park",
+"slug": "chapada-diamantina-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-da-chapada-diamantina"
+},
+{
+"id": "6b0753af4b7de77b5fe8134a",
+"velho": "/mundo-was/parque-nacional-dos-lencois-maranhenses",
+"meio": "/world/parque-nacional-dos-lencois-maranhenses",
+"novo": "/world/lencois-maranhenses-national-park",
+"slug": "lencois-maranhenses-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-dos-lencois-maranhenses"
+},
+{
+"id": "6b07393ee3211301b3556095",
+"velho": "/mundo-was/parque-nacional-do-iguacu",
+"meio": "/world/parque-nacional-do-iguacu",
+"novo": "/world/iguacu-national-park",
+"slug": "iguacu-national-park",
+"draft": true,
+"pub": "/world/parque-nacional-do-iguacu"
+},
+{
+"id": "6b072e4ec1da4130bfc80325",
+"velho": "/mundo-was/mapa-da-aventura",
+"meio": "/world/mapa-da-aventura",
+"novo": "/world/adventure-map",
+"slug": "adventure-map",
+"draft": false,
+"pub": "/world/mapa-da-aventura"
+},
+{
+"id": "6b071199dd974e98018d8876",
+"velho": "/mundo-was/a-saga-da-navegacao-portuguesa",
+"meio": "/world/a-saga-da-navegacao-portuguesa",
+"novo": "/world/portuguese-navigators",
+"slug": "portuguese-navigators",
+"draft": false,
+"pub": "/world/a-saga-da-navegacao-portuguesa"
+},
+{
+"id": "6b07081c173f1c06bda13113",
+"velho": "/mundo-was/a-saga-da-aeropostale",
+"meio": "/world/a-saga-da-aeropostale",
+"novo": "/world/aeropostale",
+"slug": "aeropostale",
+"draft": false,
+"pub": "/world/a-saga-da-aeropostale"
+},
+{
+"id": "6b06f69f90b17d0290b56ca3",
+"velho": "/mundo-was/grandes-exploradores-ciencia",
+"meio": "/world/grandes-exploradores-ciencia",
+"novo": "/world/great-explorers-science",
+"slug": "great-explorers-science",
+"draft": false,
+"pub": "/world/grandes-exploradores-ciencia"
+},
+{
+"id": "6b06f69f19afdea11e46b37d",
+"velho": "/mundo-was/grandes-exploradores-sertao-e-povos-indigenas",
+"meio": "/world/grandes-exploradores-sertao-e-povos-indigenas",
+"novo": "/world/great-explorers-backlands-and-indigenous-peoples",
+"slug": "great-explorers-backlands-and-indigenous-peoples",
+"draft": false,
+"pub": "/world/grandes-exploradores-sertao-e-povos-indigenas"
+},
+{
+"id": "6b06f69fdfd29715e058f7eb",
+"velho": "/mundo-was/grandes-exploradores-montanhas",
+"meio": "/world/grandes-exploradores-montanhas",
+"novo": "/world/great-explorers-mountains",
+"slug": "great-explorers-mountains",
+"draft": false,
+"pub": "/world/grandes-exploradores-montanhas"
+},
+{
+"id": "6b06f69d37effe81a4904646",
+"velho": "/mundo-was/grandes-exploradores-aviacao",
+"meio": "/world/grandes-exploradores-aviacao",
+"novo": "/world/great-explorers-aviation",
+"slug": "great-explorers-aviation",
+"draft": false,
+"pub": "/world/grandes-exploradores-aviacao"
+},
+{
+"id": "6b06f69c0419854805cc699c",
+"velho": "/mundo-was/grandes-exploradores-oceanos-e-navegacao",
+"meio": "/world/grandes-exploradores-oceanos-e-navegacao",
+"novo": "/world/great-explorers-oceans-and-navigation",
+"slug": "great-explorers-oceans-and-navigation",
+"draft": false,
+"pub": "/world/grandes-exploradores-oceanos-e-navegacao"
+},
+{
+"id": "6b06f69beba49f251069b7e9",
+"velho": "/mundo-was/grandes-exploradores-polos",
+"meio": "/world/grandes-exploradores-polos",
+"novo": "/world/great-explorers-poles",
+"slug": "great-explorers-poles",
+"draft": false,
+"pub": "/world/grandes-exploradores-polos"
+},
+{
+"id": "6b06eba4a94eb08bc36d10e3",
+"velho": "/mundo-was/grandes-exploradores",
+"meio": "/world/grandes-exploradores",
+"novo": "/world/great-explorers",
+"slug": "great-explorers",
+"draft": false,
+"pub": "/world/grandes-exploradores"
+},
+{
+"id": "64deae254b5dc28b3180417c",
+"velho": "/conteudo/autores",
+"meio": "/content/autores",
+"novo": "/content/authors",
+"slug": "authors",
+"draft": true,
+"pub": "/content/autores"
+},
+{
+"id": "64deae254b5dc28b31804250",
+"velho": "/conteudo/entrevistas",
+"meio": "/content/entrevistas",
+"novo": "/content/interviews",
+"slug": "interviews",
+"draft": true,
+"pub": "/content/entrevistas"
+},
+{
+"id": "64deae254b5dc28b318041c7",
+"velho": "/conteudo/canal-was",
+"meio": "/content/canal-was",
+"novo": "/content/was-channel",
+"slug": "was-channel",
+"draft": true,
+"pub": "/content/canal-was"
+},
+{
+"id": "64deae254b5dc28b3180425e",
+"velho": "/mundo-was/expedicoes",
+"meio": "/world/expedicoes",
+"novo": "/world/expeditions",
+"slug": "expeditions",
+"draft": false,
+"pub": "/world/expedicoes"
+},
+{
+"id": "64deae254b5dc28b3180425f",
+"velho": "/mundo-was/exploradores-e-aventureiros",
+"meio": "/world/exploradores-e-aventureiros",
+"novo": "/world/explorers-and-adventurers",
+"slug": "explorers-and-adventurers",
+"draft": false,
+"pub": "/world/exploradores-e-aventureiros"
+},
+{
+"id": "64deae254b5dc28b31804315",
+"velho": "/mundo-was/uma-foto-uma-historia",
+"meio": "/world/uma-foto-uma-historia",
+"novo": "/world/one-photo-one-story",
+"slug": "one-photo-one-story",
+"draft": true,
+"pub": "/world/uma-foto-uma-historia"
+}
+]
