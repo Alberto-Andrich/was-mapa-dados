@@ -47,3 +47,9 @@ Desfazer: deixar a página `/reenquadrar` como rascunho (sai do espelho na próx
 
 ## 1.0.8 (20/12/2026, 17h30)
 No Chrome do Alberto a caixa "Não sou um robô" não aparecia. Agora a caixa acompanha o painel enquanto a confirmação está aberta, e há o botão "A caixa não apareceu? Guardar e copiar o pedido". Se a caixa não carregar visível em 5 s, isso acontece sozinho: o pedido vai para Pedidos (marcado como não enviado) e é copiado; o Alberto cola na conversa e o Claude registra em backup-webflow/reenquadrar-pedidos/LOG.md e aplica.
+
+
+## 1.0.9 (20/12/2026, 17h45; pedidos do Alberto 17h29)
+- Sem reCAPTCHA: "Salvar pedido" guarda o pedido em Pedidos e copia; o Alberto cola na conversa. O formulário deixa de ser usado (só em `?teste=1` a confirmação antiga aparece).
+- Cada pedido tem × para apagar (para tirar os já mandados e copiar só os novos).
+- Rotação de −15° a +15° (barra e botões ↺ ↻ de 0,5°), com zoom mínimo automático para não aparecer canto vazio. Só em fotos `<img>`. O pedido leva `depois.rot` (graus; + = sentido horário). Para aplicar: `transform: rotate(<rot>deg) scale(<z>)` com `transform-origin` = `depois.pos`, e o recorte com `overflow:hidden` no quadro (ou `clip-path`).
