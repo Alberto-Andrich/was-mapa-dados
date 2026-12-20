@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-20 18h58",
+ "versao": "2026-12-20 19h00",
  "nota": "Enquadramentos pedidos pela ferramenta Reenquadrar e aplicados por aplicar-*.js (rodapé do site). Uma regra por pedido; o mais novo no fim vence. Registro: backup-webflow/reenquadrar-pedidos/LOG.md.",
  "regras": [
   {
@@ -1080,6 +1080,89 @@
    "arq": "6b07606540ff2f354e3fc62b_mar-retrato",
    "pos": "0.7% 37.7%",
    "z": 1.19
+  },
+  {
+   "id": "qnstyn",
+   "pag": [
+    "/world/great-explorers-jungles-and-rainforests",
+    "/world/grandes-exploradores-selvas-e-florestas-tropicais"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b075b84a0c7def6f1d98e1b_wal-retrato",
+   "pos": "31.3% 100%",
+   "z": 1.084
+  },
+  {
+   "id": "p7qt5j",
+   "pag": [
+    "/world/great-explorers-jungles-and-rainforests",
+    "/world/grandes-exploradores-selvas-e-florestas-tropicais"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b075b848bb90a66ca6aed68_bat-retrato",
+   "pos": "37.7% 99.7%",
+   "z": 1.131
+  },
+  {
+   "id": "kz1znt",
+   "pag": [
+    "/world/great-explorers-jungles-and-rainforests",
+    "/world/grandes-exploradores-selvas-e-florestas-tropicais"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b07557ab0419839303371ce_cdr-retrato",
+   "pos": "55.1% 46.5%"
+  },
+  {
+   "id": "paqaqr",
+   "pag": [
+    "/world/great-explorers-jungles-and-rainforests",
+    "/world/grandes-exploradores-selvas-e-florestas-tropicais"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b06eb56a9aca99513b3aa1e_rondon-retrato-salvador",
+   "pos": "50% 22.2%"
+  },
+  {
+   "id": "7jvwlu",
+   "pag": [
+    "/world/great-explorers-jungles-and-rainforests",
+    "/world/grandes-exploradores-selvas-e-florestas-tropicais"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b0755798a8627405fd4dc8e_faw-retrato",
+   "pos": "50% 66.8%"
+  },
+  {
+   "id": "hu2thh",
+   "pag": [
+    "/world/great-explorers-jungles-and-rainforests",
+    "/world/grandes-exploradores-selvas-e-florestas-tropicais"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b081eb49e65b4d1cf75e9ca_rs-retrato",
+   "pos": "50% 50%"
+  },
+  {
+   "id": "nkti34",
+   "pag": [
+    "/world/great-explorers-jungles-and-rainforests",
+    "/world/grandes-exploradores-selvas-e-florestas-tropicais"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b0c6b9dd9551283e4378f17_juan-vazquez-de-coronado-sem-filete",
+   "pos": "0.4% 27%",
+   "z": 1.089
+  },
+  {
+   "id": "6mdv48",
+   "pag": [
+    "/world/great-explorers-jungles-and-rainforests",
+    "/world/grandes-exploradores-selvas-e-florestas-tropicais"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b09963bbe039f2772251d82_cr-r-gabb",
+   "pos": "50% 19.2%"
   }
  ]
 }
