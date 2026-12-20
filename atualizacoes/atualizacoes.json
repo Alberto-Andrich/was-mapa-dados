@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T01:04:55Z",
+ "at": "2026-12-20T01:10:14Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2026-12-19": 81,
+  "2026-12-19": 82,
   "2026-12-18": 41,
   "2026-12-17": 33,
   "2026-12-16": 39,
@@ -20,6 +20,14 @@
   "2026-12-06": 109
  },
  "itens": [
+  {
+   "t": "2026-12-19T22:09-03:00",
+   "hora": true,
+   "secao": "Grandes exploradores",
+   "titulo": "Grandes exploradores 35 perfis recentes ganharam o ícone do cabeçalho",
+   "link": "https://was-mirror.webflow.io/explorers/william-clark",
+   "publicado": true
+  },
   {
    "t": "2026-12-19T22:03-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Vallée de Mai, nas Seicheles, a floresta",
    "link": "https://was-mirror.webflow.io/destinations/vallee-de-mai-nature-reserve",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T16:08-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Le Morne Brabant, em Maurício, a montanha",
-   "link": "https://was-mirror.webflow.io/destinations/le-morne-brabant",
    "publicado": true
   }
  ]
