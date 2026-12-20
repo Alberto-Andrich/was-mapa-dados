@@ -276,6 +276,16 @@
    "arq": "6b075b84a0c7def6f1d98e1b_wal-retrato",
    "pos": "38.9% 100%",
    "z": 1.091
+  },
+  {
+   "id": "0qqpk7",
+   "pag": [
+    "/world/grandes-exploradores-ciencia"
+   ],
+   "sel": "#exploradores img.dw-card-img",
+   "arq": "6b0760651daea3c1c4b76305_cook-retrato",
+   "pos": "100% 100%",
+   "z": 1.247
   }
  ]
 }
