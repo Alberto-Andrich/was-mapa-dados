@@ -1,0 +1,103 @@
+{
+ "versao": "2026-12-20",
+ "nota": "Propostas do Radar de 20/12/2026, ainda NÃO aprovadas pelo Alberto e fora de radar-dados.json. Mesmo formato e mesmos passos de radar-propostas-2026-12-12.json (criar a página /radar/<slug> no Webflow nas 4 línguas, foto livre pelo Worker, tirar u/u2/fr, mover para ativos e pôr fr em radar-fr.json com a chave fnv1a32(t[0])). img vazio = falta foto. As propostas de 12/12 (Lago Manly e Wiinipaakw) seguem pendentes.",
+ "propostas": [
+  {
+   "k": "radar",
+   "slug": "us-national-parks-fewer-free-days-2027",
+   "s": "neg",
+   "i": 1,
+   "r": "men",
+   "pub": "2026-12-20",
+   "atu": "2026-12-14",
+   "ch": [
+    "Parques",
+    "Parks",
+    "Parques"
+   ],
+   "t": [
+    "Parques nacionais dos EUA terão só 5 dias grátis em 2027",
+    "US national parks will have only 5 free-entry days in 2027",
+    "Los parques nacionales de EE. UU. tendrán solo 5 días gratis en 2027"
+   ],
+   "x": [
+    "Em 14 de dezembro, o Departamento do Interior anunciou 5 dias de entrada gratuita para 2027, metade dos 10 de antes, e só para residentes nos EUA. Visitantes estrangeiros pagam a entrada normal e podem comprar o passe anual pelo Recreation.gov.",
+    "On 14 December the Interior Department announced 5 fee-free days for 2027, half the previous 10, and only for US residents. Foreign visitors pay the regular fee and can buy the annual pass on Recreation.gov.",
+    "El 14 de diciembre, el Departamento del Interior anunció 5 días de entrada gratuita para 2027, la mitad de los 10 anteriores, y solo para residentes en EE. UU. Los visitantes extranjeros pagan la entrada normal y pueden comprar el pase anual en Recreation.gov."
+   ],
+   "img": "",
+   "u": "https://www.doi.gov/node/68761",
+   "u2": "https://abc7.com/story/department-interior-cut-fee-free-days-national-parks-2027/20169021/",
+   "fr": [
+    "Parcs",
+    "Parcs nationaux américains : seulement 5 jours gratuits en 2027",
+    "Le 14 décembre, le département de l’Intérieur a annoncé 5 jours d’entrée gratuite pour 2027, deux fois moins que les 10 précédents, et seulement pour les résidents des États-Unis. Les visiteurs étrangers paient le tarif normal et peuvent acheter le pass annuel sur Recreation.gov.",
+    ""
+   ]
+  },
+  {
+   "k": "radar",
+   "slug": "us-snow-drought-el-nino-2026",
+   "s": "neg",
+   "i": 2,
+   "r": "sem",
+   "pub": "2026-12-20",
+   "atu": "2026-12-17",
+   "ch": [
+    "Neve",
+    "Snow",
+    "Nieve"
+   ],
+   "t": [
+    "Seca de neve nos EUA: o inverno começa sem branco",
+    "Snow drought in the US: winter starts without the white",
+    "Sequía de nieve en EE. UU.: el invierno empieza sin blanco"
+   ],
+   "x": [
+    "Em meados de dezembro, a NOAA falava em “seca de neve” na costa leste, nos Grandes Lagos, no Meio-Oeste e no oeste montanhoso. Denver tinha menos de 3 cm, contra os 30 cm de costume. Quem planeja esqui ou travessia na neve deve ter plano B; só as Rochosas do sul receberam neve.",
+    "By mid-December NOAA was describing a “snow drought” across the East Coast, the Great Lakes, the Midwest and the mountain West. Denver had under an inch, against the usual foot. Anyone planning skiing or snow treks needs a plan B; only the southern Rockies have had snow.",
+    "A mediados de diciembre, la NOAA hablaba de “sequía de nieve” en la costa este, los Grandes Lagos, el Medio Oeste y el oeste montañoso. Denver tenía menos de 3 cm, frente a los 30 cm habituales. Quien planee esquí o travesías en la nieve necesita un plan B; solo las Rocosas del sur recibieron nieve."
+   ],
+   "img": "",
+   "u": "https://news.northeastern.edu/2026/12/17/snow-drought-super-el-nino/",
+   "fr": [
+    "Neige",
+    "Sécheresse de neige aux États-Unis : l’hiver commence sans blanc",
+    "Mi-décembre, la NOAA parlait de « sécheresse de neige » sur la côte Est, les Grands Lacs, le Midwest et l’Ouest montagneux. Denver avait moins de 3 cm, contre 30 cm d’habitude. Pour le ski ou les traversées à skis, prévoyez un plan B ; seules les Rocheuses du Sud ont reçu de la neige.",
+    ""
+   ]
+  },
+  {
+   "k": "radar",
+   "slug": "pantanal-jaguar-wildlife-refuge",
+   "s": "pos",
+   "i": 2,
+   "r": "sem",
+   "pub": "2026-12-20",
+   "atu": "2026-12-10",
+   "ch": [
+    "Fauna",
+    "Wildlife",
+    "Fauna"
+   ],
+   "t": [
+    "Refúgio da Onça-Pintada liga parques no Pantanal",
+    "Jaguar Wildlife Refuge links parks in the Pantanal",
+    "Un refugio del jaguar une parques en el Pantanal"
+   ],
+   "x": [
+    "Em 10 de dezembro, Mato Grosso criou o Refúgio de Vida Silvestre da Onça-Pintada, com 45 mil hectares no complexo do rio Cuiabá. Ele liga o Parque Nacional do Pantanal Mato-Grossense ao Parque Estadual Encontro das Águas, um dos melhores lugares do mundo para ver onças, e fecha um corredor de 3,5 milhões de hectares com a Bolívia.",
+    "On 10 December, Mato Grosso created the Jaguar Wildlife Refuge, 45,000 hectares in the Cuiabá River complex. It links Pantanal Matogrossense National Park with Encontro das Águas State Park, one of the best places in the world to see jaguars, and completes a 3.5-million-hectare corridor with Bolivia.",
+    "El 10 de diciembre, Mato Grosso creó el Refugio de Vida Silvestre del Jaguar, con 45.000 hectáreas en el complejo del río Cuiabá. Une el Parque Nacional del Pantanal Matogrossense con el Parque Estatal Encontro das Águas, uno de los mejores lugares del mundo para ver jaguares, y cierra un corredor de 3,5 millones de hectáreas con Bolivia."
+   ],
+   "img": "",
+   "u": "https://panthera.org/newsroom/brazil-creates-landmark-jaguar-wildlife-refuge-securing-missing-link-35-million-hectare",
+   "fr": [
+    "Faune",
+    "Un refuge du jaguar relie des parcs du Pantanal",
+    "Le 10 décembre, le Mato Grosso a créé le refuge de faune sauvage du Jaguar, 45 000 hectares dans le complexe du fleuve Cuiabá. Il relie le parc national du Pantanal Mato-Grossense au parc d’État Encontro das Águas, l’un des meilleurs endroits au monde pour voir des jaguars, et complète un corridor de 3,5 millions d’hectares avec la Bolivie.",
+    ""
+   ]
+  }
+ ]
+}
