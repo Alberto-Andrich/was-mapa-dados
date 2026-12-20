@@ -33,3 +33,8 @@ Colar `mapa-da-aventura-head-antes.html` e `mapa-da-aventura-footer-antes.html` 
 - `wascredcards-12` (299 KB, baixado por TODAS as páginas pelo script do site WASlegendas) foi para o Worker: `v1/legendas/wascredcards-12.json`; `v1/legendas/waslegendas-1.0.24.js` = 1.0.23 com esse endereço.
 - Registrado como script hospedado `waslegendas` versão 1.0.24 (SRI sha384-xlePHeMRtH9nYwHT2nalCtCFQbdHwxrNoSfclv+0ILyjZnDpEn2jjPTVL1X2WCKb, conferido no navegador) e aplicado no site (add_site_script, rodapé). **A 1ª publicação depois do add_site_script ainda saiu com o 1.0.23; a 2ª (1 min depois) saiu com o 1.0.24.** Salvador: 18 créditos nos cards, arquivo vindo do Worker.
 - Desfazer: `add_site_script` waslegendas versão 1.0.23 e publicar só o espelho.
+
+## Painel SEO do Webflow (09h05, Alberto)
+- "Webflow subdomain indexing" já estava desligada: o espelho serve "User-agent: * / Disallow: /". O tráfego pesado vinha de robôs que ignoram o robots.txt.
+- robots.txt (lista de robôs de IA e SEO) colado e salvo pelo Alberto; vale para o domínio oficial no lançamento. Espelho publicado só no subdomínio; robots.txt do espelho conferido (continua bloqueando tudo).
+- A confirmar: "Allow Artificial Intelligence Bots" = Off (Traffic controls).
