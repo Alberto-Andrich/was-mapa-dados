@@ -1,10 +1,10 @@
 {
- "at": "2026-12-20T18:37:20Z",
+ "at": "2026-12-20T18:51:48Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 20,
+ "hoje": 22,
  "dias": {
-  "2026-12-20": 20,
+  "2026-12-20": 22,
   "2026-12-19": 86,
   "2026-12-18": 41,
   "2026-12-17": 33,
@@ -20,6 +20,22 @@
   "2026-12-07": 162
  },
  "itens": [
+  {
+   "t": "2026-12-20T15:48-03:00",
+   "hora": true,
+   "secao": "Home",
+   "titulo": "Neste dia",
+   "link": "https://was-mirror.webflow.io/",
+   "publicado": true
+  },
+  {
+   "t": "2026-12-20T15:48-03:00",
+   "hora": true,
+   "secao": "Endereços",
+   "titulo": "Mais 18 páginas com endereço em inglês",
+   "link": "https://was-mirror.webflow.io/content/film-library",
+   "publicado": true
+  },
   {
    "t": "2026-12-20T15:35-03:00",
    "hora": true,
@@ -322,22 +338,6 @@
    "secao": "Grandes exploradores",
    "titulo": "Novos perfis dos irmãos Pinzón, capitães da Pinta",
    "link": "https://was-mirror.webflow.io/explorers/martin-alonso-pinzon",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T19:17-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Perfil de Cristóvão Colombo ganhou links para Martín",
-   "link": "https://was-mirror.webflow.io/explorers/christopher-columbus",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T18:43-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Líbia, no modelo de país em guerra",
-   "link": "https://was-mirror.webflow.io/destinations/libya",
    "publicado": true
   }
  ]
