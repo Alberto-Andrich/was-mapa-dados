@@ -1,6 +1,6 @@
-# Relatório do que ainda falta fazer (19/12/2026, 21h15, fim do chat WAS Inicial 47)
+# Relatório do que ainda falta fazer (19/12/2026, 21h27, fim do chat WAS Inicial 47)
 
-Pedido do Alberto (chat 47): **resolver primeiro os problemas do site, antes de conteúdo novo** (África e o resto ficam depois).
+Pedido do Alberto (chat 47): **resolver primeiro os problemas do site que não precisem dele no computador (ele está no celular), antes de conteúdo novo** (África e o resto ficam depois).
 
 ## A. Esperando o Alberto
 1. **Semáforo do "Quando ir" (tema 1.1.30):** teste visual dele; ajustes, se vierem, passam na frente de tudo.
