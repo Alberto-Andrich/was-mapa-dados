@@ -10,6 +10,11 @@ Gerador em `gerador/` (copiado do da África: `build.py` com região Europa e co
 - Conferido no espelho (navegador embutido, botão de tema): escuro e claro 127 textos, 0 baixos; capa do Worker 1600 × 1200; nenhuma foto do CDN no corpo; mini mapa presente; EN/ES/FR 200 com o título certo. Tema voltou ao escuro. Mini mapa: Alberto olhar no celular.
 - Desfazer: rascunho do item (`isDraft: true`). Nunca apagar.
 
+## Estônia: Parque Nacional de Lahemaa, 21/12 (chat 66)
+- Item `6b290670fb74da596f444e44`, slug `lahemaa-national-park`, 4 línguas, ícone parque nacional, `e58.py` (corpo normal), semáforo mai.–set. (jan., fev. e out. intermediários). Alerta `["ee"]`. Fila `e58-lahemaa.json`. Na criação PT a foto-principal voltou vazia (Worker); o CMS gravar preenche.
+- Foto `Hommik Viru rabas.jpg`, Abrget47j, CC BY-SA 3.0 (passarela do Viru raba com névoa ao amanhecer); capa `Hommik_Viru_rabas-c0191fc8`. Não usadas: `Sunrise_at_viru_bog-f03f9e6b` (panorâmica larga), `Altja_paadikuurid-d8a8ca72` (galpões de Altja na neve), `N_mmeveski_juga_Lahemaal-b5729c72` (cascata). Busca `perfil-cs-ee-*`, `perfil-wpimg-ee-lahemaa`.
+- Fatos e "depende da fonte": 1971 (1º PN da URSS; dia 1/6 ou 1/7 conforme a fonte, por isso só o ano), 747 km² com 274,9 km² de mar (725 km² em fontes antigas), >70% floresta, >100 km de trilhas, 4 baías (Kolga, Hara, Eru, Käsmu), passarela do Viru raba 3,5 km, base de submarinos de Hara (anos 1950). EUA nível 1 (31/3/2026).
+
 ## Próximos
 Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia e Herzegovina, Bulgária, Dinamarca…
 
@@ -64,4 +69,4 @@ Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia 
 - Conferido no espelho (Chrome): escuro e claro 110 textos, 0 baixos; capa do Worker; 0 fotos do CDN no corpo; mini mapa; EN/ES/FR 200. Tema de volta no escuro.
 
 ## Próximos (depois do chat 65)
-Estônia (EUA nível 1, 31/3/2026), Finlândia (nível 1, 13/3/2026), França (nível 2, 21/10/2026), Hungria (nível 1, 15/4/2026), Irlanda, Kosovo, Letônia, Liechtenstein, Lituânia, Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
+Finlândia (nível 1, 13/3/2026), França (nível 2, 21/10/2026), Hungria (nível 1, 15/4/2026), Irlanda, Kosovo, Letônia, Liechtenstein, Lituânia, Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
