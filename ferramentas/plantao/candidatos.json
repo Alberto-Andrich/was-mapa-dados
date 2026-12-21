@@ -1,25 +1,97 @@
 {
- "gerado": "2026-12-21T12:57+00:00",
+ "gerado": "2026-12-21T15:54+00:00",
  "status": {
-  "sd-sci": "ok 43 de 60",
-  "sd-env": "ok 25 de 60",
+  "sd-sci": "ok 49 de 60",
+  "sd-env": "ok 33 de 60",
   "conv": "ok 7 de 25",
   "mongabay": "ok 21 de 32",
   "mongabay-br": "ok 5 de 20",
   "indepth": "ok 0 de 10",
   "deeperblue": "ok 23 de 30",
-  "divemag": "ok 5 de 10",
+  "divemag": "ok 7 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
   "nasa-iotd": "ok 6 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 0 de 15",
-  "explorersweb": "ok 20 de 63",
-  "gripped": "ok 10 de 10",
+  "explorersweb": "ok 18 de 63",
+  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "7d18bd3a05",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+   "data": "2026-12-21T15:00:28+00:00",
+   "desc": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
+   "img": ""
+  },
+  {
+   "id": "b035a7d1ea",
+   "feed": "divemag",
+   "fonte": "DIVE Magazine",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "PADI celebrates 60th anniversary with inaugural AmbassaDiver Summit",
+   "link": "https://divemagazine.com/scuba-diving-news/padi-celebrates-60th-anniversary-with-inaugural-ambassadiver-summit",
+   "data": "2026-12-21T14:24:16+00:00",
+   "desc": "PADI has rounded off its 60th anniversary year with its inaugural AmbassaDiver Summit on Australia’s Great Barrier Reef, bringing together […] The post PADI celebrates 60th anniversary with inaugural AmbassaDiver Summit appeared first on DIVE Magazine .",
+   "img": ""
+  },
+  {
+   "id": "53219799b9",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+   "data": "2026-12-21T13:00:53+00:00",
+   "desc": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells. Understanding this mysterious biological process could pave the way for powerful new genome-editing technologies.",
+   "img": ""
+  },
+  {
+   "id": "018a55fb9f",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+   "data": "2026-12-21T10:18:40+00:00",
+   "desc": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
+   "img": ""
+  },
+  {
+   "id": "dbc7d3dfff",
+   "feed": "divemag",
+   "fonte": "DIVE Magazine",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "French Navy diver dies during training exercise off Corsica",
+   "link": "https://divemagazine.com/scuba-diving-news/french-navy-diver-dies-during-training-exercise-off-corsica",
+   "data": "2026-12-21T10:18:00+00:00",
+   "desc": "A French Navy diver has died and a second has been hospitalised following a diving accident off the southern coast […] The post French Navy diver dies during training exercise off Corsica appeared first on DIVE Magazine .",
+   "img": ""
+  },
+  {
+   "id": "92a15eaca0",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "data": "2026-12-21T08:45:11+00:00",
+   "desc": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage. More recent field trials of a related feed nearly halved winter colony losses, revealing the remarkable potential of improved bee nutrition.",
+   "img": ""
+  },
   {
    "id": "ff2ba6cd0a",
    "feed": "explorersweb",
@@ -78,6 +150,18 @@
    "link": "https://gripped.com/news/apply-now-to-get-funding-for-your-next-climbing-trip-john-lauchlan-award/",
    "data": "2026-12-21T04:01:57+00:00",
    "desc": "Canadians can apply now to receive funding from the John Lauchlan Award for climbs taking place in 2027 The post Apply Now to Get Funding for Your Next Climbing Trip | John Lauchlan Award appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
+   "id": "77f6f16cf7",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Scientists discover a better way to make materials glow in the dark",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
+   "data": "2026-12-21T04:01:18+00:00",
+   "desc": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
    "img": ""
   },
   {
@@ -141,6 +225,18 @@
    "img": ""
   },
   {
+   "id": "60a6087441",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
+   "data": "2026-12-20T14:22:17+00:00",
+   "desc": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C (8.5°F) warmer than today. The discovery suggests that sustained warming could have profound consequences for the future of Greenland’s ice sheet.",
+   "img": ""
+  },
+  {
    "id": "37c059789e",
    "feed": "deeperblue",
    "fonte": "DeeperBlue",
@@ -150,6 +246,18 @@
    "link": "https://www.deeperblue.com/seeing-the-ocean-through-animal-mounted-cameras-a-bbc-earth-oceans-film/",
    "data": "2026-12-20T14:00:00+00:00",
    "desc": "BBC Earth Oceans shows marine life behavior from the animal's own point of view, using specially designed animal-mounted cameras, in a 9-minute film.",
+   "img": ""
+  },
+  {
+   "id": "1c40985d05",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Scientists discover a hidden weakness in “forever chemicals”",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+   "data": "2026-12-20T12:30:54+00:00",
+   "desc": "Scientists have captured previously elusive chemical reactions that reveal how “forever chemicals” break apart under extreme heat. The discovery could unlock more effective ways to destroy PFAS while reducing harmful byproducts, energy consumption, and treatment costs.",
    "img": ""
   },
   {
@@ -213,6 +321,42 @@
    "img": ""
   },
   {
+   "id": "ec039b7c27",
+   "feed": "sd-env",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Rising seas are quietly swallowing thousands of acres of American farmland",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213035457.htm",
+   "data": "2026-12-19T15:04:49+00:00",
+   "desc": "Ghost forests have become striking symbols of rising seas, but coastal farmland may be disappearing even faster. Researchers discovered that saltwater intrusion is transforming farmland into marshland at nearly twice the rate observed in forests, with approximately 25,000 acres of agricultural land lost across the Chesapeake and Delaware Bay watersheds between 1984 and 2022.",
+   "img": ""
+  },
+  {
+   "id": "ada98ff0ad",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "South Pole Telescope reveals the clearest map yet of the invisible universe",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215010432.htm",
+   "data": "2026-12-19T14:39:40+00:00",
+   "desc": "Using ancient light from the Big Bang, scientists have created their most sensitive map yet of how matter is distributed across the universe. The remarkable achievement could unlock secrets about dark matter, mysterious particles, and the earliest moments of cosmic history.",
+   "img": ""
+  },
+  {
+   "id": "ce62a9e9af",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Mars may still be capable of supporting life today, scientists say",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215225728.htm",
+   "data": "2026-12-19T13:56:59+00:00",
+   "desc": "Mars repeatedly experienced conditions capable of supporting life over billions of years, alternating between warm, wet environments and cold, dry landscapes. Scientists are now exploring whether hidden pockets of habitability could persist today, raising intriguing possibilities for the discovery of Martian life.",
+   "img": ""
+  },
+  {
    "id": "11c72ec59b",
    "feed": "explorersweb",
    "fonte": "ExplorersWeb",
@@ -222,6 +366,18 @@
    "link": "https://explorersweb.com/weekend-warm-up-first-winter-ascent-of-the-casarotto-route-on-fitz-roy/",
    "data": "2026-12-19T13:36:39+00:00",
    "desc": "This film documents the first winter ascent of the Casarotto route on Fitz Roy's Goretta Pillar. It is also a tribute to Renato Casarotto himself.",
+   "img": ""
+  },
+  {
+   "id": "54444c6ff5",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "A single volcanic eruption could plunge Earth into centuries of cold",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
+   "data": "2026-12-19T13:30:03+00:00",
+   "desc": "Scientists have discovered that powerful volcanic eruptions likely triggered Earth's mysterious centuries-long cold periods by setting off a cascading series of climate disruptions. The findings reveal how a single eruption could potentially alter ocean currents, expand glaciers, and keep parts of the planet cold for generations.",
    "img": ""
   },
   {
@@ -402,18 +558,6 @@
    "link": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/",
    "data": "2026-12-18T16:41:21+00:00",
    "desc": "“Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are questions that I was asked a number of times by different people in the hallways of the Meridian Center in Yerevan, Armenia, where the latest U.N. biodiversity conference, COP17, was held. […]",
-   "img": ""
-  },
-  {
-   "id": "f202404365",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "EIC: Earth Science Technology Office",
-   "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
-   "data": "2026-12-18T16:00:00+00:00",
-   "desc": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
    "img": ""
   },
   {
@@ -785,7 +929,7 @@
    "titulo": "Why some Indigenous people voted to keep oil flowing in Ecuador’s Yasuní",
    "link": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni/",
    "data": "2026-12-17T14:02:28+00:00",
-   "desc": "A recent paper published in Geoforum finds that the acceptance of oil extraction in Ecuador’s Yasuní National Park among some Indigenous communities is shaped by environmental pressures, unmet needs and a calculated analysis of costs and benefits depending on how close an oil project is. The communities are among those which voted to keep the […]",
+   "desc": "A recent paper published in Geoforum finds that the acceptance of oil extraction in Ecuador’s Yasuní National Park among some Indigenous communities is shaped by environmental pressures, unmet needs and the costs and benefits of extraction depending on how close an oil project is. The communities are among those which voted to keep the Ishpingo-Tambococha-Tiputini […]",
    "img": ""
   },
   {
@@ -870,6 +1014,18 @@
    "link": "https://www.deeperblue.com/sea-turtle-deaths-in-philippine-waters-reach-159/",
    "data": "2026-12-17T06:00:00+00:00",
    "desc": "Dead sea turtles recovered in Romblon province in the central Philippines have climbed to 159 as of Wednesday afternoon (December 16), with investigators still searching for the cause.",
+   "img": ""
+  },
+  {
+   "id": "eb90202683",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261217005712.htm",
+   "data": "2026-12-17T05:57:12+00:00",
+   "desc": "Physicists have discovered that an extraordinarily thin coating of environmental carbon-based molecules can control how electrical charge flows between colliding particles, solving a longstanding scientific mystery. The breakthrough could help explain the tiny electrical sparks that may have kick-started life on Earth and contributed to the formation of planets.",
    "img": ""
   },
   {
@@ -1486,7 +1642,7 @@
   },
   {
    "id": "32cac11c6c",
-   "feed": "sd-sci",
+   "feed": "sd-env",
    "fonte": "ScienceDaily",
    "cat": "terra",
    "lic": "com",
@@ -1506,18 +1662,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
    "data": "2026-12-13T12:28:40+00:00",
    "desc": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and unlock secrets of its early history.",
-   "img": ""
-  },
-  {
-   "id": "37ea5d43a8",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Astronomers discover a record-breaking pair of supermassive black holes",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209235644.htm",
-   "data": "2026-12-13T12:14:08+00:00",
-   "desc": "NASA’s Chandra X-ray Observatory has helped uncover the closest confirmed pair of supermassive black holes from the first two billion years of cosmic history. Separated by just 570 light-years, the two giants could eventually collide and merge, shedding light on how enormous black holes grow.",
    "img": ""
   },
   {
@@ -1665,18 +1809,6 @@
    "img": ""
   },
   {
-   "id": "08b5e423f6",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Venus’ scorching surface may be hiding evidence of a lost watery world",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209060238.htm",
-   "data": "2026-12-12T00:41:38+00:00",
-   "desc": "Venus may be a scorching, inhospitable world today, but its rocks could hold hidden clues to a much wetter past. Using a sophisticated NASA simulation chamber, researchers recreated the planet’s extreme surface conditions and discovered that its atmosphere can transform water-bearing minerals into new minerals capable of surviving intense heat and pressure. These minerals could preserve evidence of a time when Venus ",
-   "img": ""
-  },
-  {
    "id": "b69bb0edf0",
    "feed": "explorersweb",
    "fonte": "ExplorersWeb",
@@ -1735,18 +1867,6 @@
    "data": "2026-12-11T15:18:00+00:00",
    "desc": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday.",
    "img": "https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg"
-  },
-  {
-   "id": "92e204dc86",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "AI beats humans at creative writing but has one surprising weakness",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
-   "data": "2026-12-11T12:54:29+00:00",
-   "desc": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity. Working together, they achieved a balance of creativity and originality that neither could match independently.",
-   "img": ""
   },
   {
    "id": "ea196ac39a",
@@ -1867,42 +1987,6 @@
    "data": "2026-12-10T16:13:00+00:00",
    "desc": "A spacesuit replica is seen at Italian Space Day, Tuesday, Dec. 8, 2026 at the Embassy of Italy in Washington.",
    "img": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg"
-  },
-  {
-   "id": "22c4ba5f6b",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Yosemite: New Rescue Report Highlights Aging Gear Failures",
-   "link": "https://explorersweb.com/yosemite-new-rescue-report-highlights-aging-gear-failures/",
-   "data": "2026-12-10T15:32:01+00:00",
-   "desc": "The two most complex rescues involved failures of existing equipment or the rock supporting it. But 2026 fatalities were at their lowest level since 2020.",
-   "img": ""
-  },
-  {
-   "id": "cc848d6b8a",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "New Footage Shows Climber Surviving Avalanche on Annapurna",
-   "link": "https://explorersweb.com/new-footage-shows-climber-surviving-avalanche-on-annapurna/",
-   "data": "2026-12-10T14:11:13+00:00",
-   "desc": "Recently released footage shows what it's like to survive an avalanche on Annapurna. The climber and a companion were on their way down when the slide hit.",
-   "img": ""
-  },
-  {
-   "id": "ef44f893a6",
-   "feed": "sd-env",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Modern cars emit less pollution, but their exhaust holds a toxic surprise",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
-   "data": "2026-12-10T13:30:51+00:00",
-   "desc": "Researchers have uncovered a hidden trade-off in cleaner vehicle technology: as overall emissions decline, potentially harmful chemicals can account for a growing share of exhaust. Surprisingly, one tested hybrid produced substantially more of certain toxic pollutants and higher estimated health risks than a comparable conventional car under specific driving conditions.",
-   "img": ""
   },
   {
    "id": "c9668c312d",
