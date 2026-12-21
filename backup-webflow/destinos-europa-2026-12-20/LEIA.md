@@ -120,3 +120,12 @@ Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia 
 
 ## Próximos (depois do chat 66; próximo gerador e67)
 Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
+
+## Luxemburgo: Mullerthal Trail, 21/12 (chat 67), espelho publicado ~10h20
+- Item `6b29265e208faa8bb02ec706`, slug `mullerthal-trail`, 4 línguas, ícone expedição (o país não tem parque nacional; dica 251), kicker "Trilha · Luxemburgo", `e67.py`. Alerta `["lu"]`. Fila `e67-mullerthal-trail.json` (gravar; conferido igual nas 4 línguas).
+- Foto `Along the Mullerthal Trail, Luxembourg.jpg`, rboed*, CC BY 2.0; capa `Along_the_Mullerthal_Trail__Luxembourg-80ef1df0`. Candidatas não usadas: `Mullerthal_Trail__Luxembourg-27358742` (ponte), `Waldbillig__LU___..._4499-d0357744` e `_4521-de2fda66` (marca M da trilha). Categoria do Commons `Mullerthal Trail` resolveu; `Mullerthal (region)` e `Schiessentümpel` vieram vazias.
+- Fatos: 112 km em 3 rotas (36,7/39,7/37,7 km), 185–420 m, Leading Quality Trails; Natur- & Geopark Mëllerdall 2016 (256 km², 11 municípios), UNESCO Global Geopark 13–21/4/2022; transporte público grátis. EUA nível 1 (8/4/2026; nível 2 só no norte por munição não detonada).
+- Conferido no espelho: escuro 128 textos (só o botão Compartilhar, falso alarme do fundo translúcido), claro 2 no limite (4,46: legenda do semáforo e crédito, componentes de todos os destinos); capa do Worker; EN/ES/FR 200. Tema voltou ao escuro.
+
+## Próximos (depois do chat 67; próximo gerador e68)
+Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (Białowieża), Reino Unido, República Tcheca, Romênia…
