@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 441; faltam: 4
-ok Image_7_Rila_lakes_-_Bliznaka_and_Haramiata_Peak-6ad24d6b (1920, 1253)
-ok Lakes_of_Musala-bbb16d68 (1920, 1280)
-ok _______________-31e0da3d (1920, 1222)
-ok _______________________________-6874564b (1920, 1280)
-novas: 4 prontas: 589 erros: 0
+lista: 445; faltam: 4
+ok 447DK_M_ns_Klint__15328817088_-f57e0f3f (1920, 1271)
+ok Mons_Klint_Klippen-8e738cb8 (1920, 1280)
+ok M_ns_Klint__Cliffs__-_Store_Klinteskov__Borre__Denmark_-_Aug-8becd42f (1920, 1371)
+ok M_ns_Klint_chalk_cliffs_1-b9e18763 (1920, 1280)
+novas: 4 prontas: 593 erros: 0
