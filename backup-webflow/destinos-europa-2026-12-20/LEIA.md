@@ -127,5 +127,11 @@ Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega,
 - Fatos: 112 km em 3 rotas (36,7/39,7/37,7 km), 185–420 m, Leading Quality Trails; Natur- & Geopark Mëllerdall 2016 (256 km², 11 municípios), UNESCO Global Geopark 13–21/4/2022; transporte público grátis. EUA nível 1 (8/4/2026; nível 2 só no norte por munição não detonada).
 - Conferido no espelho: escuro 128 textos (só o botão Compartilhar, falso alarme do fundo translúcido), claro 2 no limite (4,46: legenda do semáforo e crédito, componentes de todos os destinos); capa do Worker; EN/ES/FR 200. Tema voltou ao escuro.
 
-## Próximos (depois do chat 67; próximo gerador e68)
-Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (Białowieża), Reino Unido, República Tcheca, Romênia…
+## Macedônia do Norte: Galičica, 21/12 (chat 67), espelho publicado ~10h27
+- Item `6b292858d76704eb29d2e57f`, slug `galicica-national-park`, 4 línguas, ícone parque nacional, `e68.py`. Alerta `["mk"]`. Fila `e68-galicica.json` (gravar; conferido igual nas 4 línguas).
+- Foto `Panorama View of Ohrid and Prespa Lakes from top of Galicica (2).jpg`, Liridon, CC BY-SA 4.0; capa `Panorama_View_of_Ohrid_and_Prespa_Lakes_from_top_of_Galicica-863e9b88`. Candidatas: `Ljubanishta_od_Galicica-65fad9ef`, `Galichica_pogled_2013-f6225960` (estrada em curvas), `Autumnal_scene_of_nature_on_the_Gali_ica-2692493e`. A categoria certa no Commons é `Galičica` (a `Galičica National Park` vem vazia).
+- Fatos: 1958, ~227 km², Magaro 2.255 m, Ohrid 695 m / Prespa ~850 m, ~2/3 no patrimônio UNESCO de Ohrid (1979/1980, ampliado 2019), taxa de cume no Magaro desde 2014. EUA nível 1 (10/9/2026).
+- Conferido: escuro 128 textos, 0 baixos; claro só os 2 de 4,46 do modelo (legenda do semáforo e crédito da foto, em todos os destinos); EN/ES/FR 200.
+
+## Próximos (depois do chat 67; próximo gerador e69)
+Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (Białowieża), Reino Unido, República Tcheca, Romênia…
