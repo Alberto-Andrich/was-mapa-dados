@@ -8,9 +8,11 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
-| 26 | C | 21/12 15h05 | Rússia na fila da Europa: o site já tem 7 destinos russos (Elbrus, no continente Europa, Murmansk, Kola, Baikal, Wrangel, Chelyuskin, Passagem do Nordeste). O Claude pulou a Rússia (uma página nova em modo alerta acrescentaria pouco). Também: Espanha (3 destinos) e Suécia (Sarek) já têm destino; a Eslovênia (2 cavernas) ganhou o Triglav mesmo assim. | Responder: pular a Rússia (sim/não) e, para países que já têm destino, fazer guia novo ou pular. Sem resposta, o Claude segue fazendo os países que faltam e pula só a Rússia. |
+| 27 | A | 21/12 17h55 | Home mais leve (aprovado 17h02): as Collection Lists "destinos-home" e "livros-pool" têm 100 itens cada (~180 KB de HTML em toda visita), mas os scripts já montam tudo pelo Worker. | No Designer, na Home: selecionar cada uma das 2 Collection Lists → engrenagem (Settings) → Limit items = 1 → Save; NÃO clicar em Publish; avisar o Claude (ele publica só o espelho e confere). Passo a passo no chat 70 e em backup-webflow/html-leve-2026-12-21/LEIA.md. |
 
 ## Resolvidas
+
+- 26 (21/12 17h02, chat 70): a Rússia ENTRA (maior país do mundo; mais destinos pela extensão; a guerra não muda isso) e Espanha e Suécia ganham guia novo. Ex.: Kamchatka, Altai e outros que o site ainda não tem.
 
 - 18 (21/12 16h55, chat 70): o Alberto autorizou tirar o wasreportagenshome (1.1.8, footer) da home. Tirado e espelho publicado; conferido: o script não carrega, a faixa escondida não existe mais e as 5 fotos do CDN (ant-paradise-p-1600 etc.) não baixam. Desfazer: add_page_script wasreportagenshome 1.1.8 footer na home 64deae254b5dc28b31804160.
 - 31 (21/12 16h55): senha no espelho: o Alberto vai estudar; NÃO mexer antes de consultá-lo.
