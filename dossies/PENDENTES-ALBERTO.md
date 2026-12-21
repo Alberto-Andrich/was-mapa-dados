@@ -9,6 +9,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
 | 3 | B | 20/12 17h03 | Rotina do Radar: vai propor até 4 assuntos novos (inclui o corte dos dias gratuitos nos parques dos EUA, 16/12). A 1ª rodada (17h05) foi cancelada sozinha; disparada de novo às 18h23. | Aprovar ou recusar as propostas quando chegarem |
+| 21 | B | 21/12 08h29 | Burocracia: mini mapa de localização nos cards (país em destaque, vizinhos com fronteiras, anel nos pequenos), no lugar da silhueta. Prévia só no navegador; burocracia-1.0.17 + minimapas-v2.json prontos no Worker, não registrados | Aprovar ou pedir ajuste (tamanho, zoom, posição, cores) |
 | 20 | B | 21/12 02h00 | Capa v2 já no espelho (script wascapamapaw 1.1.0, preload e og:image trocados). Falta a troca no Designer: elemento Image da capa por Code Embed (passo a passo em backup-webflow/capa-v2-2026-12-21/PASSO-A-PASSO-DESIGNER.md, mostrado no chat 64) | Fazer o passo a passo quando puder (print antes de apagar) e avisar; não clicar em Publish |
 | 18 | C | 21/12 00h35 | Home: o script wasreportagenshome (faixa de Grandes reportagens, de 29/11) foi corrigido (1.1.8), mas a faixa dele fica escondida porque o rodízio das capas 2.x já põe uma Grande reportagem no topo. | Responder: tirar o script da home (mais leve) ou deixar como está |
 
