@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 469; faltam: 4
-ok Boats_near_Ross_Castle-307631cb (1920, 1440)
-ok Killarney-National-Park_Ladies-View-a54e7e0a (1920, 1280)
-ok Ladies_View_in_summer__Ring_of_Kerry__Killarney_National_Par-ae79367d (1920, 1016)
-ok View_From_Torc_Mountain_Over_Killarney_Lakes-6b6792b1 (1920, 1080)
-novas: 4 prontas: 617 erros: 0
+lista: 473; faltam: 4
+ok Arian_muhaxhiri_photography__1__Gjeravica-66b66bf (1920, 1280)
+ok Bjeshk_t_e_Nemuna_National_Park_-_Rugova_Valley-6142565a (1920, 1280)
+ok Die_Gryka_e_Rugov_s_ist_eine_25_Kilometer_lange_Schlucht_bei-af34361f (1920, 1139)
+ok Maja_e_Gjeravic_s__De_an-5f4dfcd1 (1920, 1282)
+novas: 4 prontas: 621 erros: 0
