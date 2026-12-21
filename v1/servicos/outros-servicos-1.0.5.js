@@ -1,0 +1,117 @@
+/* outros-servicos-1.0.5 (20/12/2026 23h24, pedido do Alberto 23h23): = 1.0.4 + botão de cada card preso ao canto inferior direito do card (não mais a uma distância fixa do texto); cards da mesma linha com a mesma altura. Desfazer: voltar para 1.0.4. */
+/* outros-servicos-1.0.4 (20/12/2026 23h14, chat "WAS Inicial 62", pedido do Alberto 23h14): = 1.0.3 + até 4 cards por linha (mais linhas quando houver mais serviços), coluna de 1440 px, cards centralizados; texto nunca sai do card (Radar cortava, Alerta encostava na borda): min-width 0, quebra de palavra, respiro de 22 px. Desfazer: voltar para 1.0.3. */
+/* Outros serviços 1.0.3 (20/12/2026 23h08, chat "WAS Inicial 62", pedido do Alberto 23h08): = 1.0.2 + Plantão WAS (/news-now). Cada página de serviço mostra todos os outros: Plantão, Radar, Alerta e Burocracia. Desfazer: voltar o rodapé para 1.0.2. */
+/* Outros serviços 1.0.2 (20/12/2026, chat 57): = 1.0.1 + endereços novos em inglês: /alerts e /travel-requirements (as fichas /travel-requirements-<país> contam como a Burocracia). Antes: 1.0.1. */
+/* Outros serviços da WAS 1.0.1 (19/12/2026 23h57, Brasília): = 1.0.0 + Burocracia de viagem (/burocracia, ícone de passaporte, sem foto) e as fichas /burocracia-<país> contam como a própria Burocracia.
+   Outros serviços da WAS 1.0.0 (18/12/2026 14h20, Brasília)
+   Seção curta e chamativa no fim de cada página de serviço, com um card para cada um dos OUTROS serviços.
+   Hoje: /radar mostra o Alerta WAS; /alerta-was mostra o Radar WAS. Para um serviço novo, basta um item a mais em SV.
+   Entra antes da barra final de compartilhar (.wl-shb.wl-shp-f) ou, se ela não existir, antes do rodapé do site.
+   Cor própria nos dois temas (vinho #6e1010), diferente do painel anterior (bege #e9e4d8 / #0d1117) e do seguinte
+   (barra de compartilhar #f7f5f0 / #000), com a regra de 3 IDs para o tema não repintar.
+   Desfazer: tirar a linha deste script do rodapé da página. */
+(function () {
+  if (window.__wasOutrosServ) return; window.__wasOutrosServ = 1; window.__wasOutrosServ103 = 1;
+  var p = location.pathname, L = /^\/en(\/|$)/.test(p) ? 1 : /^\/es(\/|$)/.test(p) ? 2 : /^\/fr(\/|$)/.test(p) ? 3 : 0;
+  var PRE = ['', '/en', '/es', '/fr'][L], rel = p.replace(/^\/(en|es|fr)(?=\/|$)/, '') || '/';
+  var C = 'https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/';
+  var ICO = {
+    plantao: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="1.6" fill="currentColor"/><path d="M12 10.5 8.5 21M12 10.5l3.5 10.5M9.6 17.6h4.8M8.2 5.6a5.5 5.5 0 0 0 0 6.8M15.8 5.6a5.5 5.5 0 0 1 0 6.8M5.6 3.4a9 9 0 0 0 0 11.2M18.4 3.4a9 9 0 0 1 0 11.2"/></svg>',
+    radar: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/><path d="M12 12 L19 5"/></svg>',
+    alerta: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 L22 20 H2 Z"/><path d="M12 9.5 v5"/><circle cx="12" cy="17.3" r=".9" fill="currentColor"/></svg>',
+    buro: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2.5" width="14" height="19" rx="2"/><circle cx="12" cy="10" r="3.6"/><path d="M8.4 10h7.2M12 6.4c-1.4 1.9-1.4 5.3 0 7.2M12 6.4c1.4 1.9 1.4 5.3 0 7.2M9 17h6"/></svg>'
+  };
+  var SV = [
+    { k: 'plantao', path: '/news-now', img: 'https://was-mapa-dados.albertoandrich.workers.dev/v1/plantao/img/efb79c180f-960.webp',
+      n: ['Plantão WAS', 'WAS Newswire', 'Plantão WAS', 'Fil WAS'],
+      t: ['Notícias de agora da exploração e da aventura', 'Breaking news from exploration and adventure', 'Noticias de ahora de la exploración y la aventura', 'L’actualité de l’exploration et de l’aventure'],
+      d: ['As notícias do dia em exploração, oceanos, espaço, aventura, ciência e história, com resumo da WAS em 4 línguas e link para a fonte.', 'The day’s news in exploration, oceans, space, adventure, science and history, summarised by WAS in 4 languages with a link to the source.', 'Las noticias del día en exploración, océanos, espacio, aventura, ciencia e historia, con resumen de la WAS en 4 idiomas y enlace a la fuente.', 'L’actualité du jour en exploration, océans, espace, aventure, science et histoire, résumée par la WAS en 4 langues avec le lien vers la source.'],
+      b: ['Abrir o Plantão WAS', 'Open WAS Newswire', 'Abrir el Plantão WAS', 'Ouvrir le Fil WAS'] },
+    { k: 'radar', path: '/radar', img: C + '6b09937196f9d3645c8dd4ed_rdr-him-abertura.jpg',
+      n: ['Radar WAS', 'WAS Radar', 'Radar WAS', 'Radar WAS'],
+      t: ['Altos e baixos do mundo da aventura', 'Highs and lows of the adventure world', 'Altibajos del mundo de la aventura', 'Hauts et bas du monde de l’aventure'],
+      d: ['Os assuntos do momento para quem viaja e explora: temporadas, regras, clima, fauna, custos e segurança.', 'What is changing now for those who travel and explore: seasons, rules, weather, wildlife, costs and safety.', 'Lo que está cambiando ahora para quien viaja y explora: temporadas, reglas, clima, fauna, costos y seguridad.', 'Ce qui change en ce moment pour ceux qui voyagent et explorent : saisons, règles, météo, faune, coûts et sécurité.'],
+      b: ['Abrir o Radar WAS', 'Open WAS Radar', 'Abrir el Radar WAS', 'Ouvrir le Radar WAS'] },
+    { k: 'alerta', path: '/alerts', img: C + '6b084c8f2f17e79e3b228df3_lugar-etna-iss-p-800.jpg',
+      n: ['Alerta WAS', 'WAS Alert', 'Alerta WAS', 'Alerte WAS'],
+      t: ['Onde ter cuidado extra antes de viajar', 'Where to take extra care before you travel', 'Dónde tener cuidado extra antes de viajar', 'Où redoubler de prudence avant de partir'],
+      d: ['Guerras, avisos de viagem, desastres e epidemias, de fontes oficiais, atualizados a cada 3 horas.', 'Wars, travel advisories, disasters and epidemics, from official sources, updated every 3 hours.', 'Guerras, avisos de viaje, desastres y epidemias, de fuentes oficiales, actualizados cada 3 horas.', 'Guerres, avis aux voyageurs, catastrophes et épidémies, de sources officielles, mis à jour toutes les 3 heures.'],
+      b: ['Abrir o Alerta WAS', 'Open WAS Alert', 'Abrir la Alerta WAS', 'Ouvrir l’Alerte WAS'] },
+    { k: 'buro', path: '/travel-requirements', img: '',
+      n: ['Burocracia de viagem', 'Travel paperwork', 'Burocracia de viaje', 'Formalités de voyage'],
+      t: ['O que você precisa para entrar em cada país', 'What you need to enter each country', 'Lo que necesitas para entrar en cada país', 'Ce qu’il faut pour entrer dans chaque pays'],
+      d: ['Visto, validade do passaporte, vacinas exigidas, seguro e formulários, com fonte oficial e data, para o seu passaporte.', 'Visa, passport validity, required vaccinations, insurance and forms, with official source and date, for your passport.', 'Visado, validez del pasaporte, vacunas exigidas, seguro y formularios, con fuente oficial y fecha, para tu pasaporte.', 'Visa, validité du passeport, vaccins exigés, assurance et formulaires, avec source officielle et date, pour votre passeport.'],
+      b: ['Abrir a Burocracia', 'Open Travel paperwork', 'Abrir la Burocracia', 'Ouvrir les Formalités'] }
+  ];
+  var T = {
+    k: ['Serviços da WAS', 'WAS services', 'Servicios de la WAS', 'Services de la WAS'],
+    h: ['Consulte também os outros serviços da WAS', 'Check out the other WAS services too', 'Consulta también los otros servicios de la WAS', 'Découvrez aussi les autres services de la WAS'],
+    p: ['Informação com data e fonte para planejar a sua próxima aventura.', 'Dated, sourced information to plan your next adventure.', 'Información con fecha y fuente para planificar tu próxima aventura.', 'Des informations datées et sourcées pour préparer votre prochaine aventure.']
+  };
+  var atual = SV.filter(function (s) { return rel === s.path || rel.indexOf(s.path + '/') === 0 || rel.indexOf(s.path + '-') === 0; })[0];
+  if (!atual) return;
+  var outros = SV.filter(function (s) { return s !== atual; });
+  if (!outros.length) return;
+
+  var A = 'html:not(#os_x):not(#os_y):not(#os_z) ';
+  var css = '' +
+    A + '.os-sec{background:#6e1010!important;color:#fff!important;padding:56px 24px 60px;margin:0;font-family:Lato,system-ui,sans-serif;border-top:4px solid #b90000}' +
+    A + '.os-sec *{box-sizing:border-box}' +
+    A + '.os-in{max-width:1100px;margin:0 auto}' +
+    A + '.os-k{font:700 12px/1 Montserrat,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#ffd7cc!important;margin:0 0 10px}' +
+    A + '.os-h{font:700 clamp(24px,3.2vw,34px)/1.2 Montserrat,system-ui,sans-serif;color:#fff!important;margin:0 0 8px}' +
+    A + '.os-p{font-size:17px;line-height:1.5;color:#f3e3df!important;margin:0 0 26px;max-width:640px}' +
+    A + '.os-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}' +
+    A + '.os-c{display:grid;grid-template-columns:1fr;background:#2a0707!important;border:1px solid rgba(255,255,255,.18);border-radius:8px;overflow:hidden;color:#fff!important;text-decoration:none!important;transition:transform .2s,box-shadow .2s}' +
+    A + '.os-c:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(0,0,0,.35)}' +
+    A + '.os-c:focus-visible{outline:3px solid #fff;outline-offset:3px}' +
+    A + '.os-f{position:relative;aspect-ratio:16/9;background:#1a0505 center/cover no-repeat}' +
+    A + '.os-i{position:absolute;left:14px;bottom:14px;width:48px;height:48px;border-radius:8px;background:#b90000!important;display:grid;place-items:center;box-shadow:0 4px 12px rgba(0,0,0,.4)}' +
+    A + '.os-i svg{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;color:#fff}' +
+    A + '.os-t{padding:18px 20px 20px;display:flex;flex-direction:column;gap:6px}' +
+    A + '.os-n{font:700 22px/1.2 Montserrat,system-ui,sans-serif;color:#fff!important;margin:0}' +
+    A + '.os-tg{font:700 12px/1.3 Montserrat,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#ffb8a8!important}' +
+    A + '.os-d{font-size:16px;line-height:1.5;color:#ecdcd8!important;margin:2px 0 10px}' +
+    A + '.os-b{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:5px;background:#fff!important;color:#6e1010!important;font:700 15px/1 Montserrat,system-ui,sans-serif}' +
+    A + '.os-c:hover .os-b{background:#ffe9e3!important}' +
+    '@media (min-width:760px){' + A + '.os-g.os-1{grid-template-columns:1fr}' + A + '.os-1 .os-c{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}' + A + '.os-1 .os-f{aspect-ratio:auto;min-height:250px}' + A + '.os-1 .os-t{justify-content:center;padding:28px 30px}}' +
+    '@media (prefers-reduced-motion:reduce){' + A + '.os-c{transition:none}' + A + '.os-c:hover{transform:none}}';
+  css += A + '.os-in{max-width:1440px}' + A + '.os-g{display:flex;flex-wrap:wrap;justify-content:center;gap:20px}' + A + '.os-g>.os-c{flex:0 1 calc((100% - 60px)/4);min-width:0;grid-template-columns:minmax(0,1fr)}' + A + '.os-t{min-width:0;padding:18px 22px 22px}' + A + '.os-n,' + A + '.os-tg,' + A + '.os-d{overflow-wrap:break-word;min-width:0;max-width:100%}' + A + '.os-b{max-width:100%;white-space:normal;line-height:1.2;padding:10px 16px}' + '@media (max-width:1099px){' + A + '.os-g>.os-c{flex-basis:calc((100% - 20px)/2)}}' + '@media (max-width:640px){' + A + '.os-g>.os-c{flex-basis:100%}}' + '@media (min-width:760px){' + A + '.os-g.os-1>.os-c{flex-basis:100%;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}';
+  css += A + '.os-g>.os-c{display:flex;flex-direction:column}' + A + '.os-g>.os-c>.os-t{flex:1 1 auto}' + A + '.os-g>.os-c .os-d{margin-bottom:16px}' + A + '.os-g>.os-c .os-b{margin-top:auto;align-self:flex-end}' + '@media (min-width:760px){' + A + '.os-g.os-1>.os-c{display:grid}}';
+  var st = document.createElement('style'); st.id = 'os-css'; st.textContent = css; (document.head || document.documentElement).appendChild(st);
+
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  var sec = document.createElement('section');
+  sec.className = 'os-sec'; sec.setAttribute('data-outros-servicos', '1.0.0'); sec.setAttribute('aria-labelledby', 'os-h');
+  sec.innerHTML = '<div class="os-in"><p class="os-k">' + esc(T.k[L]) + '</p><h2 class="os-h" id="os-h">' + esc(T.h[L]) + '</h2><p class="os-p">' + esc(T.p[L]) + '</p>' +
+    '<div class="os-g' + (outros.length === 1 ? ' os-1' : '') + '">' + outros.map(function (s) {
+      return '<a class="os-c" href="' + PRE + s.path + '"><span class="os-f"' + (s.img ? ' style="background-image:url(\'' + s.img + '\')"' : ' style="background:linear-gradient(135deg,#8a1414,#3a0909)"') + '><span class="os-i">' + ICO[s.k] + '</span></span>' +
+        '<span class="os-t"><span class="os-tg">' + esc(s.t[L]) + '</span><span class="os-n">' + esc(s.n[L]) + '</span><span class="os-d">' + esc(s.d[L]) + '</span><span class="os-b">' + esc(s.b[L]) + ' <span aria-hidden="true">→</span></span></span></a>';
+    }).join('') + '</div></div>';
+
+  function lugar() {
+    var sh = document.querySelector('.wl-shb.wl-shp-f');
+    var ft = document.querySelector('footer,[role="contentinfo"]');
+    var alvo = sh || (ft && ft.parentElement === document.body ? ft : null);
+    if (alvo) { if (sec.nextElementSibling !== alvo) alvo.parentElement.insertBefore(sec, alvo); return !!sh; }
+    if (!sec.parentElement) document.body.appendChild(sec);
+    return false;
+  }
+  function go() {
+    /* 1.0.3: espera o conteúdo principal da página de serviço ficar pronto (ficha da Burocracia, Plantão, Alerta), para a seção não aparecer primeiro e ser empurrada para baixo */
+    var t0 = Date.now();
+    (function espera() {
+      var app = document.querySelector('[data-buro],[data-plantao="pagina"],[data-alerta="pagina"],[data-radar]');
+      var pronto = !app || app.getBoundingClientRect().height > 500 || Date.now() - t0 > 7000;
+      if (!pronto) { setTimeout(espera, 250); return; }
+      segue();
+    })();
+  }
+  function segue() {
+    var ok = lugar(); if (ok) return;
+    var t0 = Date.now(), mo = new MutationObserver(function () { if (lugar() || Date.now() - t0 > 8000) mo.disconnect(); });
+    mo.observe(document.body, { childList: true });
+    setTimeout(function () { mo.disconnect(); lugar(); }, 8000);
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+})();
