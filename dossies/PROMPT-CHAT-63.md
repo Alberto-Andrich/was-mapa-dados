@@ -29,6 +29,7 @@ Fila, na ordem:
 (7) Reenquadrar 1.0.11 com alças tipo Lightroom.
 (8) Categorias dos exploradores no CMS e regerar v1/exploradores/cat.
 (9) Europa (Bielorrússia em modo alerta, Bósnia etc.).
+(10) Depois, o resto da FILA-TRABALHO.md (Neste dia, exploradores dos Polos, Laços de aventura etc.).
 Sem prioridade: guia do Carnê ATA, com link nos dois sentidos com a Burocracia; widget no celular para aprovar o Plantão.
 
 REGRA PERMANENTE: ao terminar as tarefas do chat, gere sozinho, sem esperar pedido, primeiro o relatório do que ainda falta fazer, depois o dossiê novo e o prompt do chat seguinte. Mostre na tela o relatório e o prompt inteiro, e inclua esta mesma regra no prompt gerado. Nunca pare uma tarefa pela metade por causa do chat cheio: termine a que está em andamento e avise.
