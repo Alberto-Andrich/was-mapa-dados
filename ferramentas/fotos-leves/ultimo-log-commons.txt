@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 509; faltam: 4
-ok 2025-07-12_View_from_the_trail_to_Jablan_Lake_1-b00fd8d4 (1920, 1280)
-ok Durmitor_-_Bobotov_kuk-34e1e8d2 (1920, 1280)
-ok Durmitor_-_Mali_meded_and_Crno_jezero-406a6527 (1920, 1278)
-ok Durmitor_National_Park_in_Montenegro_01-620d60fb (1920, 1281)
-novas: 4 prontas: 657 erros: 0
+lista: 513; faltam: 4
+ok Besseggen_Ridge__Norway__14679689190_-4d29fade (1920, 1272)
+ok Besseggen_above_Gjende-1275b287 (1920, 1280)
+ok Besseggen_ridge-70c4c5bd (1920, 1280)
+ok Bessvatnet-Besseggen-Gjende-c2c68123 (1920, 1302)
+novas: 4 prontas: 661 erros: 0
