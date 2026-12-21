@@ -1,0 +1,121 @@
+/* WAS site-head (estilos) 1.0.0 (21/12/2026, chat 70): código que ficava escrito no head do site (Site settings > Custom code), agora num arquivo do Worker para cada página ficar mais leve (tráfego do Webflow). Conteúdo igual, na mesma ordem. Versões novas: nunca editar este arquivo; fazer 1.0.1. Desfazer: colar de volta backup-webflow/html-leve-2026-12-21/site-head-antes.html.
+ * Histórico (comentários que estavam no código):
+ * 20/12 19h50 Tema 1.1.35 = 1.1.34 + ponte também para as 69 páginas da leva 3 (/world e /content em inglês). Desfazer: voltar para tema-1.1.34.js.
+ * 20/12 15h40 Tema 1.1.34 = 1.1.33 + ponte também para as 18 páginas renomeadas de About, Content, Contact e Membership. Desfazer: voltar a tema-1.1.33.js
+ * 20/12 12h05 Tema 1.1.33 = 1.1.32 + ponte dos endereços em inglês (pastas world/content/about/contact/membership). Desfazer: voltar a tema-1.1.32.js
+ * 19/12 21h44 Tema 1.1.32 = 1.1.31 + camada de fundo no tema claro ao trocar o tema (busca ficava preta). Desfazer: voltar a tema-1.1.31.js
+ * 19/12 20h55 Tema 1.1.31 = 1.1.30 + pagina 404 legivel no tema claro (titulo e aviso #1a1d21, link #a3180f) + fundo relido depois de trocar o tema (desfazer: voltar para tema-1.1.30.js)
+ * 19/12 17h58 Tema 1.1.30 = 1.1.29 + semaforo no Quando ir dos Destinos (verde melhor, amarelo possivel, laranja pior, vermelho so impedimento; sinais ✓ ! − ✕) (desfazer: voltar para tema-1.1.29.js)
+ * 17/12 19h05 Tema 1.1.29 = 1.1.28 + abas nao selecionadas do Radar e dos Destinos com a mesma cor no claro (desfazer: voltar para tema-1.1.28.js)
+ * 15/12 Tema 1.1.28: igual a 1.1.27 + botao com 3 modos (claro: sol branco; escuro: lua azul-noite; auto: sol/lua + AUTO, segue o sistema). Primeira visita no automatico. Desfazer: trocar 1.1.28 por 1.1.27 na linha abaixo e publicar so o espelho
+ * 13/12 WAS menu: "Territórios de Aventura" em Destinos e mapas > Explore, nos 4 idiomas (o menu v3.24 continua no footer; este bloco so acrescenta o link). Desfazer: apagar daqui ate "fim menu territorios". Backup: backup-webflow/menu-territorios-2026-12-13
+ * fim menu territorios
+ * 13/12 WAS menu: "Heróis Invisíveis" em Gente > Grandes exploradores, nos 4 idiomas (o menu v3.25 continua no footer; este bloco so acrescenta o link). Desfazer: apagar daqui ate "fim menu herois". Backup: backup-webflow/herois-invisiveis-2026-12-13/site-head-antes-menu-herois.html
+ * fim menu herois
+ * WAS foco das fotos v1 (26/11/2026): enquadramento revisado por assistente de design. Para desfazer, apagar daqui ate "fim foco das fotos". Lista completa em /mnt/project-files/enquadramento-fotos/
+ * fim foco das fotos
+ * WAS menu: Mapa da aventura so com o icone (27/11/2026, pedido do Alberto). Ao passar o mouse (ou focar com o teclado) abre uma gavetinha por cima do item seguinte com o nome. O nome continua no aria-label e no title. Para desfazer, apagar daqui ate "fim mapa so icone". Detalhes em /mnt/project-files/backup-webflow/menu-mapa-icone-2026-11-27/LEIA.md
+ * fim mapa so icone
+ * WAS foco das fotos v2 (item 50, 05/12/2026): cabeca e olhos inteiros nas 22 fotos B da auditoria (relatorio https://claude.ai/artifact/CTywyBtVkBobNnvysyH4vS). Sobrepoe a v1 acima. Para desfazer, apagar daqui ate "fim foco v2". Registro backup-webflow/item50-fotos-2026-12-05/LEIA.md
+ * fim foco v2
+ * WAS fotos leves 1.0.2 (08/12/2026; 1.0.2 = nao mexe em imagens com versao por idioma, nome terminado em -pt/-en/-es/-fr, ex. infograficos das reportagens; 1.0.1 = + Galerias e pagina do Radar, trafego do Webflow; pedido do Alberto): em perfis, destinos, reportagens, Perrengues, Descobertas e Radar, as fotos "lazy" sem srcset viram copia WebP 960/1600 px servida pela Cloudflare (repo was-mapa-dados v1/leves). Se a copia faltar, tenta o outro tamanho e depois volta sozinha ao original. Desfazer: apagar daqui ate "fim fotos leves". Registro backup-webflow/trafego-fotos-paginas-2026-12-07/LEIA.md
+ * fim fotos leves
+ */
+.pg-avex-img,.cpg-galerias-sobreoautor-linksobreoautor-img{object-fit:cover}
+img[src*="5c9d535eb44d14fd08b240a4"]:not(#destinos-home img){object-position:28% 34%!important}
+img[src*="5ce5af2986efef0312198b6a"]:not(#destinos-home img){object-position:68% 80%!important}
+img[src*="5d025caf8d13022f30c11b7a"]:not(#destinos-home img){object-position:46% 14%!important}
+img[src*="6b07061bfeac54df991b7479"]:not(#destinos-home img){object-position:52% 40%!important}
+img[src*="6b070ddfc10bfd21f334a769"]:not(#destinos-home img){object-position:54% 25%!important}
+img[src*="6b0737a3210cd98b21371853"]:not(#destinos-home img){object-position:20% 100%!important}
+img[src*="6b07400f242bdbfedebabe64"]:not(#destinos-home img){object-position:26% 10%!important}
+img[src*="6b07400f3de981040a80a180"]:not(#destinos-home img){object-position:22% 18%!important}
+img[src*="6b07573a9a1a121330fb7b24"]:not(#destinos-home img){object-position:31% 40%!important}
+img[src*="6b07573b40f21ab382539e3a"]:not(#destinos-home img){object-position:50% 10%!important}
+img[src*="6b07573c2993398286b23148"]:not(#destinos-home img){object-position:50% 35%!important}
+img[src*="6b075dbdf3d583da277816e6"]:not(#destinos-home img){object-position:34% 98%!important}
+img[src*="6b076187c7a10fe11d0b68f5"]:not(#destinos-home img){object-position:82% 50%!important}
+img[src*="6b076d7a9ddc1c89f551f99e"]:not(#destinos-home img){object-position:50% 10%!important}
+img[src*="6b0770f0442ca3f6250668fe"]:not(#destinos-home img){object-position:50% 10%!important}
+img[src*="6b0770f19e1f6acada7bef74"]:not(#destinos-home img){object-position:50% 25%!important}
+img[src*="6b0770f39ece3225eae74517"]:not(#destinos-home img){object-position:50% 15%!important}
+img[src*="6b0774ed1c4759915c0b3a67"]:not(#destinos-home img){object-position:50% 80%!important}
+img[src*="6b0774ed7760130f079dbace"]:not(#destinos-home img){object-position:44% 100%!important}
+img[src*="6b077a0729adae08e8b8d0f5"]:not(#destinos-home img){object-position:34% 72%!important}
+img[src*="6b077b26bb32bd4009a6926a"]:not(#destinos-home img){object-position:50% 30%!important}
+img[src*="6b077b28efbc495b052f7dc0"]:not(#destinos-home img){object-position:26% 100%!important}
+img[src*="6b078350f19306ae19409125"]:not(#destinos-home img){object-position:28% 40%!important}
+img[src*="6b078803cb5864e967c59c1c"]:not(#destinos-home img){object-position:50% 70%!important}
+img[src*="6b078d47dce0472fbde586e5"]:not(#destinos-home img){object-position:50% 25%!important}
+img[src*="6b078d4e957c8cae25b5b990"]:not(#destinos-home img){object-position:50% 25%!important}
+img[src*="6b078d51995192a57250120a"]:not(#destinos-home img){object-position:50% 15%!important}
+img[src*="6b078f03d7cbd630ce6b3f5b"]:not(#destinos-home img){object-position:50% 8%!important}
+img[src*="6b078f05995192a57250724e"]:not(#destinos-home img){object-position:28% 82%!important}
+img[src*="6b0793593e7264be1143c382"]:not(#destinos-home img){object-position:60% 34%!important}
+img[src*="6b07935a9ddccc1436536bed"]:not(#destinos-home img){object-position:50% 30%!important}
+img[src*="6b07935c91e18a9a59f6ad5b"]:not(#destinos-home img){object-position:36% 34%!important}
+img[src*="6b079376875e98dfe79e7a1a"]:not(#destinos-home img){object-position:48% 38%!important}
+img[src*="6b079378eadc3e66eef7f7f6"]:not(#destinos-home img){object-position:68% 36%!important}
+img[src*="6b079390665deadded5b9731"]:not(#destinos-home img){object-position:34% 2%!important}
+img[src*="6b0793d5dce0472fbde69c8f"]:not(#destinos-home img){object-position:50% 15%!important}
+img[src*="6b07976625fccbd285c2bbfb"]:not(#destinos-home img){object-position:50% 30%!important}
+img[src*="6b079e0e3c0d6d373b939410"]:not(#destinos-home img){object-position:2% 68%!important}
+img[src*="6b079e0f20c41daf4df0959f"]:not(#destinos-home img){object-position:50% 15%!important}
+img[src*="6b079ecd1bc6a5583a707ea0"]:not(#destinos-home img){object-position:16% 80%!important}
+img[src*="6b079ece005cc00c25fe0363"]:not(#destinos-home img){object-position:24% 40%!important}
+img[src*="6b080dd65b43c707d2fc86bb"]:not(#destinos-home img){object-position:55% 0%!important}
+img[src*="6b080dd6caa7ca67520a5695"]:not(#destinos-home img){object-position:36% 100%!important}
+img[src*="6b081109e4cbe203435b5b83"]:not(#destinos-home img){object-position:72% 28%!important}
+img[src*="6b081229168a87bd5edc5998"]:not(#destinos-home img){object-position:34% 72%!important}
+img[src*="6b0812ed4669da9f1b718ec3"]:not(#destinos-home img){object-position:0% 34%!important}
+img[src*="6b081abc995cb711db7a6e5f"]:not(#destinos-home img){object-position:94% 42%!important}
+img[src*="6b081acafc3eb6e14abf1e7d"]:not(#destinos-home img){object-position:0% 78%!important}
+img[src*="6b081acafc3eb6e14abf1e9d"]:not(#destinos-home img){object-position:40% 70%!important}
+img[src*="6b081c17a6a875e9c7c330d7"]:not(#destinos-home img){object-position:34% 0%!important}
+img[src*="6b08226e1c01a8c7356458ef"]:not(#destinos-home img){object-position:50% 30%!important}
+img[src*="6b08226ecc7695a1041e0a1c"]:not(#destinos-home img){object-position:50% 75%!important}
+img[src*="6b0829fff18f4da4a6ddf7a6"]:not(#destinos-home img){object-position:50% 10%!important}
+img[src*="6b082f8fbab11ca76b91585c"]:not(#destinos-home img){object-position:0% 34%!important}
+img[src*="6b0839a9755d6a794a285d0a"]:not(#destinos-home img){object-position:72% 48%!important}
+img[src*="6b083a4119cdf79e922936d9"]:not(#destinos-home img){object-position:50% 25%!important}
+img[src*="6b083ffe2bf102007ad08ee1"]:not(#destinos-home img){object-position:50% 72%!important}
+img[src*="6b084c688ea04abf320d9101"]:not(#destinos-home img){object-position:34% 24%!important}
+img[src*="6b084c68d47c7e3c540d9fe6"]:not(#destinos-home img){object-position:60% 50%!important}
+img[src*="6b084c6a2022c17268a94883"]:not(#destinos-home img){object-position:70% 50%!important}
+img[src*="6b084c8c3be7917538542cf6"]:not(#destinos-home img){object-position:30% 50%!important}
+img[src*="6b084cd8d47c7e3c540dcb37"]:not(#destinos-home img){object-position:30% 68%!important}
+img[src*="6b09963ee638428c4c885cb9"]:not(#destinos-home img){object-position:50% 30%!important}
+img[src*="6b0c6b6e6245e4c633779f36"]:not(#destinos-home img){object-position:50% 30%!important}
+img[src*="6b0c6b9eac6dd2f88e456cf2"]:not(#destinos-home img){object-position:22% 18%!important}
+img[src*="6b0c6b9dd276a2e89a28bb38"]:not(#destinos-home img){object-position:55% 0%!important}
+img[src*="6b09963bbe039f2772251d82"]:not(#destinos-home img){object-position:50% 30%!important}
+
+.wn .wn-map{margin-right:6px}
+@media (max-width:1149px){.wn .wn-map .wn-l{display:none!important}}
+@media (min-width:1150px){
+.wn .wn-map.wn-map{position:relative;z-index:5;flex:none;width:44px;overflow:visible;background:transparent}
+.wn .wn-map.wn-map:hover{background:transparent}
+.wn .wn-map .wn-q{position:relative;z-index:2}
+.wn .wn-map .wn-l.wn-w{position:absolute;left:0;top:0;height:44px;display:flex;align-items:center;padding:0 16px 0 44px;background:var(--v);border-radius:4px;white-space:nowrap;z-index:1;clip-path:inset(0 calc(100% - 44px) 0 0 round 4px);transition:clip-path .22s ease,background-color .15s}
+.wn .wn-map:hover .wn-l.wn-w,.wn .wn-map:focus-visible .wn-l.wn-w{clip-path:inset(0 0 0 0 round 4px);background:var(--v2)}
+}
+/* 10/12/2026 12h45 (Alberto): no celular e no tablet o icone do menu (3 linhas e o X de fechar) ficava encostado a esquerda do botao; centralizado. Desfazer: apagar esta linha e a seguinte. */
+@media (max-width:1149px){.wn .wn-n{align-items:center;justify-content:center}}
+
+img[src*="6b0c6b9d905b8748909775bb"]:not(#destinos-home img){object-position:50% 0%!important}
+img[src*="6b0c6b9d77d6d4459f519174"]:not(#destinos-home img){object-position:50% 0%!important}
+img[src*="6b0c6b9eac6dd2f88e456cf2"]:not(#destinos-home img){object-position:50% 0%!important}
+img[src*="6b07557952994017285bfacc"]:not(#destinos-home img){object-position:50% 12%!important}
+img[src*="6b096647e5c3cdb7adaee0d7"]:not(#destinos-home img){object-position:50% 12%!important}
+img[src*="6b09961d6688f7fff5503364"]:not(#destinos-home img){object-position:50% 8%!important}
+img[src*="6b08ac2e946755de047f3f7d"]:not(#destinos-home img){object-position:50% 22%!important}
+img[src*="6b075b84a0c7def6f1d98dff"]:not(#destinos-home img){object-position:50% 20%!important}
+img[src*="5c9f9c43b7e3ed07471c399d"]:not(#destinos-home img){object-position:50% 25%!important}
+img[src*="5cfd9cc91c26ab3552068b39"]:not(#destinos-home img){object-position:50% 0%!important}
+img[src*="6b07935a9ddccc1436536bed"]:not(#destinos-home img){object-position:50% 15%!important}
+img[src*="6b09a6e5b7c46b2da14e4230"]:not(#destinos-home img){object-position:50% 15%!important}
+img[src*="6b077a0729adae08e8b8d0f5"]:not(#destinos-home img){object-position:50% 8%!important}
+img[src*="6b09907435f4061ffbc2a3ac"]:not(#destinos-home img){object-position:50% 0%!important}
+img[src*="6b0fff802d0c3b4a34129f86"]:not(#destinos-home img){object-position:50% 0%!important}
+img[src*="6b084c692cd6d29e21853275"]:not(#destinos-home img){object-position:50% 20%!important}
+img.ds-gal-img[src*="6b08226ecc7695a1041e0a1c"]:not(#destinos-home img),img.ds-card-img[src*="6b084c692cd6d29e21853275"]:not(#destinos-home img),img.ds-card-img[src*="6b0700718505165058fcd6d3"]:not(#destinos-home img),img.dw-card-img[src*="6b0c6b6e6245e4c633779f36"]:not(#destinos-home img),.gp-card img[src*="6b0c6b6e6245e4c633779f36"]:not(#destinos-home img),img.ds-card-img[src*="5d025caf8d13022f30c11b7a"]:not(#destinos-home img){object-fit:contain!important;object-position:50% 50%!important;background:#15191d}
