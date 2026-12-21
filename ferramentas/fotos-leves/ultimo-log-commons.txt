@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 532; faltam: 4
-ok Muntii_Retezat_02-a85afc9f (1920, 1440)
-ok Muntii_Retezat_03-a849f49e (1920, 1440)
-ok Retezat_Mountain_-_Bucura_Lake_02-95c1f8b5 (1920, 1285)
-ok Retezat_National-38193f3e (1920, 1440)
-novas: 4 prontas: 680 erros: 0
+lista: 536; faltam: 4
+ok Paraglide_and_Cesta_tower_-_San_Marino_-_GT_06_-_2024_04_30-93e62b89 (1920, 1205)
+ok San_Marino_001-c51866ad (1920, 1280)
+ok San_marino__veduta_del_monte_titano_01-47678dbf (1920, 1280)
+ok Torre_Guaita__San_Marino__large_view-692bb303 (1920, 1332)
+novas: 4 prontas: 684 erros: 0
