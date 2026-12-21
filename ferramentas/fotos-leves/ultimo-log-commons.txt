@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 465; faltam: 4
-ok Aggtelek_-_Baradla-b1372010 (1920, 1285)
-ok Baradla_Cave_Vass-8ca85b69 (1920, 915)
-ok Baradla_barlang_-_panoramio-5c173f00 (1920, 1280)
-ok Giant_s_Hall_Baradla_cave__Hungary__-_panoramio-81ff7ab3 (1920, 1280)
-novas: 4 prontas: 613 erros: 0
+lista: 469; faltam: 4
+ok Boats_near_Ross_Castle-307631cb (1920, 1440)
+ok Killarney-National-Park_Ladies-View-a54e7e0a (1920, 1280)
+ok Ladies_View_in_summer__Ring_of_Kerry__Killarney_National_Par-ae79367d (1920, 1016)
+ok View_From_Torc_Mountain_Over_Killarney_Lakes-6b6792b1 (1920, 1080)
+novas: 4 prontas: 617 erros: 0
