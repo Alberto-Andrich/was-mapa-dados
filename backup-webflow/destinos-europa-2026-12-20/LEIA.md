@@ -57,6 +57,7 @@ Gerador em `gerador/` (copiado do da África: `build.py` com região Europa e co
 - Item `6b29160bec44d700c4f1309f`, slug `furstensteig`, 4 línguas, ícone expedição (o país não tem parque nacional), kicker "Trilha de montanha · Liechtenstein", `e65.py` (corpo normal), semáforo jun.–set. Alerta `["li"]`. Fila `e65-furstensteig.json`.
 - Foto `Na trase Fürstensteig - panoramio.jpg`, Pavel Špindler, CC BY 3.0; capa `Na_trase_F_rstensteig_-_panoramio-97ecf845`. Não usadas: `Na_trase_F_rstensteig_-_panoramio__1_-309f69ea`, `F_rstensteig-fc3deade` (CC0, paredão), `Drei_Schwestern_vom_Garsellikopf-489c31ca`. Busca `perfil-cs-li-*`.
 - Fatos: aberto em 1898 (quem construiu não está confirmado; o texto não atribui), ~1 km na face oeste do Alpspitz, cabos; circuito de 6 km a partir de Gaflei (1.483 m), 2h30; travessia até Planken 5–6 h; Drei Schwestern 2.052 m; Gafadurahütte (LAV); Grauspitz 2.599 m; corrida de tochas em 15/8. EUA nível 1 (22/5/2025).
+- Conferido no espelho (Chrome) ~09h08: PT/EN/ES/FR 200; capa do Worker; 0 fotos do CDN no corpo; mini mapa; escuro e claro 44 textos, 0 baixos. Tema de volta no escuro.
 
 ## Próximos
 Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia e Herzegovina, Bulgária, Dinamarca…
