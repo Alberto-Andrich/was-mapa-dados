@@ -1,6 +1,53 @@
 {
- "atualizado": "2026-12-20T23:50+00:00",
+ "atualizado": "2026-12-21T04:48+00:00",
  "notas": [
+  {
+   "id": "ha-2026-12-21-1933",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/about/linha-do-tempo#lt-n715",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-21T03:05:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 93 anos: Morre Knud Rasmussen, explorador da Groenlândia e do Ártico",
+     "resumo": [
+      "21 de dezembro de 1933. Morre Knud Rasmussen, explorador da Groenlândia e do Ártico.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
+     ],
+     "alt": "Há 93 anos: Morre Knud Rasmussen, explorador da Groenlândia e do Ártico"
+    },
+    "en": {
+     "titulo": "93 years ago: Knud Rasmussen, explorer of Greenland and the Arctic, dies",
+     "resumo": [
+      "21 December 1933. Knud Rasmussen, explorer of Greenland and the Arctic, dies.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
+     ],
+     "alt": "93 years ago: Knud Rasmussen, explorer of Greenland and the Arctic, dies"
+    },
+    "es": {
+     "titulo": "Hace 93 años: Muere Knud Rasmussen, explorador de Groenlandia y del Ártico",
+     "resumo": [
+      "21 de diciembre de 1933. Muere Knud Rasmussen, explorador de Groenlandia y del Ártico.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
+     ],
+     "alt": "Hace 93 años: Muere Knud Rasmussen, explorador de Groenlandia y del Ártico"
+    },
+    "fr": {
+     "titulo": "Il y a 93 ans : Knud Rasmussen, explorer of Greenland and the Arctic, dies",
+     "resumo": [
+      "21 décembre 1933. Mort de Knud Rasmussen, explorateur du Groenland et de l’Arctique.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
+     ],
+     "alt": "Il y a 93 ans : Knud Rasmussen, explorer of Greenland and the Arctic, dies"
+    }
+   },
+   "img": "ha-2026-12-21-1933",
+   "img_credito": "Public domain · Wikimedia Commons"
+  },
   {
    "id": "h-apollo8-1968",
    "cat": "historia",
