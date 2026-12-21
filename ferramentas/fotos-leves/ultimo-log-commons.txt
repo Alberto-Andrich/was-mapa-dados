@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 536; faltam: 4
-ok Paraglide_and_Cesta_tower_-_San_Marino_-_GT_06_-_2024_04_30-93e62b89 (1920, 1205)
-ok San_Marino_001-c51866ad (1920, 1280)
-ok San_marino__veduta_del_monte_titano_01-47678dbf (1920, 1280)
-ok Torre_Guaita__San_Marino__large_view-692bb303 (1920, 1332)
-novas: 4 prontas: 684 erros: 0
+lista: 540; faltam: 4
+ok Banjska_stena_-_Tara_01-6d31732f (1920, 1440)
+ok Peru_ac-a7d80361 (1920, 1440)
+ok Vidikovac_Banjska_stena_i_pogled_na_jezero_Peru_ac_i_kanjon_-3c55cb7a (1920, 768)
+ok Vidikovac_Banjska_stena__Nacionalni_park_Tara-7e81b374 (1920, 1080)
+novas: 4 prontas: 688 erros: 0
