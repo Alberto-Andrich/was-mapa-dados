@@ -49,3 +49,5 @@ Pedido do Alberto (chat 51, 23h30; chat 52, 23h35): Serviço 2, Burocracia, come
 - Scripts: 1.0.16 (v1, nunca aplicada), 1.0.17 (v2; aplicada 08h45), 1.0.18 (ponto nos micro-países sem contorno: va, mo, mc, nr; aplicada 08h50 e publicada no espelho). Rodapé da página 6b2740e198044dd0f43c036a; antes: `footer-antes-1.0.17.html`. Desfazer: voltar para burocracia-1.0.15.js.
 - Conferido: 199/199 cards com mapinha, escuro e claro. Esperando a avaliação do Alberto (pendência B21).
 - Obs.: o endereço antigo /servicos/burocracia redireciona para /servicos/travel-requirements, que dá 404 no espelho; a página certa é /travel-requirements. Corrigir o redirecionamento (pendente).
+- 09h15: 1.0.19 aplicada e publicada no espelho (pedido do Alberto 09h08): no escuro, mar #3d4b5d, vizinhos #65758b com fronteira #9aabc2, borda #556377; no claro, mar #c5d3de, vizinhos #e6dfcf com fronteira #8f8572, borda #bfb6a4; país #ff8a80 (escuro) / #a3180f (claro). Conferido: 199/199 mapinhas, data-tema claro/escuro certos.
+- 1.0.16 a 1.0.19 ficam no rodapé livre da página (não são script registrado), como as versões anteriores da Burocracia.
