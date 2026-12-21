@@ -42,3 +42,10 @@ Pedido do Alberto (chat 51, 23h30; chat 52, 23h35): Serviço 2, Burocracia, come
 - **Título, abertura e conteúdo num painel só**: nas páginas com `[data-buro]`, `header.pg-avex-section`, `section.dw-section` e `[data-buro]` ficam com o mesmo fundo (#e9e4d8 no claro, #0d1117 no escuro), sem a linha embaixo do título e com menos espaço entre eles; o sobretítulo "Serviço WAS · Burocracia de viagem" saiu (repetia o H1). Seletor com 7 IDs, porque `was-aj-117` usa 6 IDs com `!important` em `[data-wsalt]`.
 - 11 rodapés trocados para 1.0.4 (~12h07). Espelho publicado e conferido em /burocracia e /burocracia-nepal?pass=US nos 2 temas: 0 textos baixos, fora o crédito do mini mapa (1,09, componente, já conhecido).
 - Desfazer: rodapés de volta para `burocracia-1.0.3.js`.
+
+## 21/12/2026 (chat 66): mini mapa de localização nos cards (pedido do Alberto 08h13)
+- O Alberto achou a silhueta de fundo (1.0.13) confusa, "parecendo uma mancha". No lugar: mapinha de ~96x72 px no rodapé do card, à direita do "Ver a ficha": país em destaque (cor do link), vizinhos com fronteiras, mar; anel nos países pequenos, ponto+anel nos micro-países.
+- Dados: `v1/burocracia/minimapas-v2.json` (gerado por `ferramentas/burocracia/minimapas.py` de Natural Earth 1:50m, baixado de raw.githubusercontent.com/nvkelso/natural-earth-vector). Formato `{iso: [W, H, vizinhos, país, raio_anel, cx, cy]}`, grade 120x90, ~467 KB (~140 KB gzip). `minimapas-v1.json` tinha a Austrália, Índia, Indonésia, Malásia, Nova Zelândia e Papua-Nova Guiné erradas (código repetido em ilhas no Natural Earth); não usar.
+- Scripts: 1.0.16 (v1, nunca aplicada), 1.0.17 (v2; aplicada 08h45), 1.0.18 (ponto nos micro-países sem contorno: va, mo, mc, nr; aplicada 08h50 e publicada no espelho). Rodapé da página 6b2740e198044dd0f43c036a; antes: `footer-antes-1.0.17.html`. Desfazer: voltar para burocracia-1.0.15.js.
+- Conferido: 199/199 cards com mapinha, escuro e claro. Esperando a avaliação do Alberto (pendência B21).
+- Obs.: o endereço antigo /servicos/burocracia redireciona para /servicos/travel-requirements, que dá 404 no espelho; a página certa é /travel-requirements. Corrigir o redirecionamento (pendente).
