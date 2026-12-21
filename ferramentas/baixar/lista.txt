@@ -57,3 +57,4 @@ https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b2821d917b8a12db46b4d95%2Fwasnestedialoader-1.1.6.js
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b13dd36f60a8893715ae2df%2Fwasgecred-1.0.0.js
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b1eec0fd6ab520dee97eabf%2Fwas300rotas-1.0.0.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b12d4eeffd7519f39c7191d_wasmos8.txt
