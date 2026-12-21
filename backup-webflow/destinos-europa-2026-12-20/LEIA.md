@@ -51,6 +51,7 @@ Gerador em `gerador/` (copiado do da África: `build.py` com região Europa e co
 - Item `6b29144c2c4acac37aa57749`, slug `gauja-national-park`, 4 línguas, ícone parque nacional, `e64.py` (corpo normal), semáforo mai.–set. Alerta `["lv"]`. Fila `e64-gauja.json`.
 - Foto `Skats uz Velnalas klintīm.jpg`, Laaciz, CC BY-SA 4.0 (falésia refletida no Gauja); capa `Skats_uz_Velnalas_klint_m-b608f2e4`. Não usadas: `Gaujas_senleja_Sigulda_1-85e36bc8` (CC0, vale com Turaida ao longe), `Gaujas_ruden_-b5f35401` (vale no outono), `Zvartes_Iezis-3-daaecbc6`. Busca `perfil-cs-lv-*`.
 - Fatos: fundado 14/9/1973 (1º e maior PN da Letônia), 91.786 ha (917,45 a 917,87 km² conforme a fonte); arenito devoniano 350–370 Ma; >500 monumentos; Gūtmaņa ala, a gruta mais espaçosa dos bálticos; Natura 2000 desde 2004; caminhadas em Sigulda desde o séc. XIX; Turaida 1214; ~900 plantas, 149 aves (o texto diz "mais de 140"). EUA nível 1 (1/4/2026).
+- Conferido no espelho (Chrome) ~09h00: PT/EN/ES/FR 200; capa do Worker; 0 fotos do CDN no corpo; mini mapa; escuro e claro 44 textos, 0 baixos. Tema de volta no escuro.
 
 ## Próximos
 Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia e Herzegovina, Bulgária, Dinamarca…
