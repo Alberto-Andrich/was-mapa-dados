@@ -1,0 +1,229 @@
+{
+ "atualizado": "2026-12-21T21:32+00:00",
+ "notas": [
+  {
+   "id": "c2511438a5",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+   "lic": "pd",
+   "data": "2026-12-21T16:36:57+00:00",
+   "lang_fonte": "en",
+   "img": "c2511438a5",
+   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/1-odyssey-triptych-1.jpg",
+   "img_credito": "Imagem: NASA/JPL-Caltech/ASU",
+   "t": {
+    "pt": {
+     "titulo": "As últimas imagens de Marte da sonda Odyssey",
+     "resumo": [
+      "A 2001 Mars Odyssey, da NASA, encerrou a missão em 7 de dezembro, quando os tanques indicaram que o combustível estava quase no fim. Nas últimas imagens, feitas pela câmera THEMIS, aparecem crateras e o monte Sharp, na borda da cratera Gale, onde trabalha o jipe Curiosity.",
+      "Em 25 anos em órbita, a sonda deu 110.816 voltas em Marte e fez cerca de 1,5 milhão de imagens. Seus mapas de gelo e da composição do solo ainda ajudam a escolher locais de pouso."
+     ],
+     "alt": "Três faixas em tons de cinza com crateras de Marte, as últimas imagens da sonda Odyssey"
+    },
+    "en": {
+     "titulo": "Odyssey’s last pictures of Mars",
+     "resumo": [
+      "NASA’s 2001 Mars Odyssey ended its mission on 7 December, when its tanks showed it was almost out of fuel. Its final images, taken by the THEMIS camera, show craters and Mount Sharp on the rim of Gale Crater, where the Curiosity rover works.",
+      "In 25 years in orbit the spacecraft circled Mars 110,816 times and took about 1.5 million images. Its maps of ice and surface chemistry still help scientists choose landing sites."
+     ],
+     "alt": "Three grayscale strips of cratered Martian terrain, Odyssey’s final images"
+    },
+    "es": {
+     "titulo": "Las últimas imágenes de Marte de la sonda Odyssey",
+     "resumo": [
+      "La 2001 Mars Odyssey, de la NASA, terminó su misión el 7 de diciembre, cuando sus tanques indicaron que casi no le quedaba combustible. Sus últimas imágenes, tomadas por la cámara THEMIS, muestran cráteres y el monte Sharp, en el borde del cráter Gale, donde trabaja el rover Curiosity.",
+      "En 25 años en órbita, la sonda dio 110.816 vueltas a Marte y tomó cerca de 1,5 millones de imágenes. Sus mapas de hielo y de la composición del suelo aún ayudan a elegir sitios de aterrizaje."
+     ],
+     "alt": "Tres franjas en escala de grises con cráteres de Marte, las últimas imágenes de la sonda Odyssey"
+    },
+    "fr": {
+     "titulo": "Les dernières images de Mars de la sonde Odyssey",
+     "resumo": [
+      "La sonde 2001 Mars Odyssey de la NASA a terminé sa mission le 7 décembre, quand ses réservoirs ont indiqué qu’elle n’avait presque plus de carburant. Ses dernières images, prises par la caméra THEMIS, montrent des cratères et le mont Sharp, au bord du cratère Gale, où travaille le rover Curiosity.",
+      "En 25 ans d’orbite, la sonde a fait 110 816 fois le tour de Mars et pris environ 1,5 million d’images. Ses cartes de la glace et de la composition du sol aident encore à choisir des sites d’atterrissage."
+     ],
+     "alt": "Trois bandes en niveaux de gris montrant des cratères martiens, les dernières images d’Odyssey"
+    }
+   }
+  },
+  {
+   "id": "3139b81164",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+   "lic": "pd",
+   "data": "2026-12-21T20:28:21+00:00",
+   "lang_fonte": "en",
+   "img": "3139b81164",
+   "img_src": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a011200/a011271/image1_original.jpg",
+   "img_credito": "Imagem: NASA",
+   "t": {
+    "pt": {
+     "titulo": "Sol e gravidade da Lua poupam o combustível da sonda LRO",
+     "resumo": [
+      "Desde maio de 2023, a equipe da Lunar Reconnaissance Orbiter, da NASA, gira a sonda cerca de duas vezes por dia para que a luz do Sol e a gravidade da Lua freiem suas rodas de reação. Antes, esse ajuste exigia acionar os propulsores a cada 18 dias e gastava a maior parte do combustível.",
+      "Planejada para três anos, a missão já se aproxima de duas décadas. Restam cerca de 9 kg de propelente, e a equipe calcula que a sonda pode seguir até por volta de 2040."
+     ],
+     "alt": "A Lua vista do espaço"
+    },
+    "en": {
+     "titulo": "Sunlight and lunar gravity save LRO’s fuel",
+     "resumo": [
+      "Since May 2023, the team behind NASA’s Lunar Reconnaissance Orbiter has turned the spacecraft about twice a day so that sunlight and the Moon’s gravity slow its reaction wheels. That job used to require thruster firings every 18 days and consumed most of the fuel.",
+      "Planned to last three years, the mission is now nearing two decades. About 20 pounds (9 kg) of propellant remain, and the team estimates the spacecraft could keep going until around 2040."
+     ],
+     "alt": "The Moon seen from space"
+    },
+    "es": {
+     "titulo": "El Sol y la gravedad lunar ahorran el combustible de la sonda LRO",
+     "resumo": [
+      "Desde mayo de 2023, el equipo del Lunar Reconnaissance Orbiter, de la NASA, gira la sonda unas dos veces al día para que la luz del Sol y la gravedad de la Luna frenen sus ruedas de reacción. Antes, ese ajuste exigía encender los propulsores cada 18 días y gastaba la mayor parte del combustible.",
+      "Planeada para tres años, la misión ya se acerca a dos décadas. Quedan unos 9 kg de propelente y el equipo calcula que la sonda puede seguir hasta alrededor de 2040."
+     ],
+     "alt": "La Luna vista desde el espacio"
+    },
+    "fr": {
+     "titulo": "Le Soleil et la gravité lunaire économisent le carburant de LRO",
+     "resumo": [
+      "Depuis mai 2023, l’équipe du Lunar Reconnaissance Orbiter de la NASA oriente la sonde environ deux fois par jour pour que la lumière du Soleil et la gravité de la Lune freinent ses roues de réaction. Auparavant, il fallait allumer les propulseurs tous les 18 jours, ce qui consommait l’essentiel du carburant.",
+      "Prévue pour trois ans, la mission approche des deux décennies. Il reste environ 9 kg d’ergols, et l’équipe estime que la sonde pourrait durer jusque vers 2040."
+     ],
+     "alt": "La Lune vue de l’espace"
+    }
+   }
+  },
+  {
+   "id": "187348d20a",
+   "cat": "terra",
+   "fonte": "Mongabay",
+   "link": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
+   "lic": "cc-by-nd",
+   "data": "2026-12-21T18:59:31+00:00",
+   "lang_fonte": "en",
+   "img_ilustr": true,
+   "t": {
+    "pt": {
+     "titulo": "Musaranho do Colorado é o primeiro mamífero terrestre novo dos EUA em 88 anos",
+     "resumo": [
+      "Uma equipe da Universidade do Colorado em Boulder, liderada por Christy McCain, descreveu o Sorex miipuvuchi, encontrado em florestas das Montanhas San Juan, no sudoeste do Colorado, entre 2.300 e 2.600 m de altitude. O nome vem da língua ute e quer dizer “minúsculo”.",
+      "O corpo mede cerca de 7,6 cm. Imagens 3D de raios X dos crânios e análises de DNA mostraram que era uma espécie nova. O último mamífero terrestre novo dos EUA tinha sido um camundongo do Texas, em 1938. O estudo saiu no Journal of Mammalogy."
+     ],
+     "alt": "Imagem ilustrativa: um musaranho do gênero Sorex"
+    },
+    "en": {
+     "titulo": "Colorado shrew is the first new US land mammal in 88 years",
+     "resumo": [
+      "A University of Colorado Boulder team led by Christy McCain has described Sorex miipuvuchi, found in forests of the San Juan Mountains in southwestern Colorado, between 2,300 and 2,600 m above sea level. The name comes from the Ute language and means “tiny”.",
+      "Its body is about 7.6 cm long. 3D X-ray imaging of the skulls and DNA analysis showed it was a new species. The previous new US land mammal was a Texas pocket mouse named in 1938. The study appeared in the Journal of Mammalogy."
+     ],
+     "alt": "Illustrative image: a shrew of the genus Sorex"
+    },
+    "es": {
+     "titulo": "Una musaraña de Colorado, el primer mamífero terrestre nuevo de EE. UU. en 88 años",
+     "resumo": [
+      "Un equipo de la Universidad de Colorado en Boulder, dirigido por Christy McCain, describió Sorex miipuvuchi, hallada en bosques de las montañas San Juan, en el suroeste de Colorado, entre 2.300 y 2.600 m de altitud. El nombre viene de la lengua ute y significa “diminuto”.",
+      "Su cuerpo mide unos 7,6 cm. Imágenes 3D de rayos X de los cráneos y análisis de ADN mostraron que era una especie nueva. El anterior mamífero terrestre nuevo de EE. UU. fue un ratón de Texas, en 1938. El estudio salió en el Journal of Mammalogy."
+     ],
+     "alt": "Imagen ilustrativa: una musaraña del género Sorex"
+    },
+    "fr": {
+     "titulo": "Une musaraigne du Colorado, premier mammifère terrestre nouveau des États-Unis depuis 88 ans",
+     "resumo": [
+      "Une équipe de l’université du Colorado à Boulder, menée par Christy McCain, a décrit Sorex miipuvuchi, trouvée dans les forêts des monts San Juan, dans le sud-ouest du Colorado, entre 2 300 et 2 600 m d’altitude. Son nom vient de la langue ute et signifie « minuscule ».",
+      "Son corps mesure environ 7,6 cm. L’imagerie 3D aux rayons X des crânes et l’analyse de l’ADN ont montré qu’il s’agit d’une espèce nouvelle. Le précédent mammifère terrestre nouveau des États-Unis était une souris du Texas, en 1938. L’étude est parue dans le Journal of Mammalogy."
+     ],
+     "alt": "Image d’illustration : une musaraigne du genre Sorex"
+    }
+   }
+  },
+  {
+   "id": "98fc9243c5",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/kobusch-starts-everest-solo-climb-but-the-odds-are-against-him/",
+   "lic": "com",
+   "data": "2026-12-21T16:39:52+00:00",
+   "lang_fonte": "en",
+   "img_ilustr": true,
+   "t": {
+    "pt": {
+     "titulo": "Jost Kobusch parte para o Everest sozinho no inverno, pela quarta vez",
+     "resumo": [
+      "O alemão Jost Kobusch começa sua quarta tentativa de escalar o Everest sozinho no inverno, pela difícil Aresta Oeste. A aclimatação foi ruim: tempestades bloquearam um pico de 7.000 m nos Annapurnas, ele recuou a 6.800 m no Lhotse Shar e tratou uma infecção pulmonar em Lukla.",
+      "A primeira meta é passar dos 7.537 m que alcançou na Aresta Oeste na temporada 2024–25."
+     ],
+     "alt": "Imagem ilustrativa: o Everest"
+    },
+    "en": {
+     "titulo": "Jost Kobusch sets off for a fourth solo winter try on Everest",
+     "resumo": [
+      "German climber Jost Kobusch is starting his fourth attempt to climb Everest alone in winter, via the difficult West Ridge. Acclimatization went badly: storms blocked a 7,000 m peak in the Annapurna region, he turned back at 6,800 m on Lhotse Shar, and he was treated for a lung infection in Lukla.",
+      "His first goal is to get above the 7,537 m he reached on the West Ridge in the 2024–25 season."
+     ],
+     "alt": "Illustrative image: Mount Everest"
+    },
+    "es": {
+     "titulo": "Jost Kobusch parte hacia el Everest en solitario e invierno, por cuarta vez",
+     "resumo": [
+      "El alemán Jost Kobusch inicia su cuarto intento de escalar el Everest en solitario y en invierno, por la difícil arista oeste. La aclimatación salió mal: las tormentas le cerraron un pico de 7.000 m en los Annapurnas, se retiró a 6.800 m en el Lhotse Shar y fue tratado de una infección pulmonar en Lukla.",
+      "Su primera meta es superar los 7.537 m que alcanzó en la arista oeste en la temporada 2024–25."
+     ],
+     "alt": "Imagen ilustrativa: el Everest"
+    },
+    "fr": {
+     "titulo": "Jost Kobusch repart seul vers l’Everest en hiver, pour la quatrième fois",
+     "resumo": [
+      "L’Allemand Jost Kobusch entame sa quatrième tentative d’ascension de l’Everest en solitaire et en hiver, par la difficile arête ouest. L’acclimatation s’est mal passée : des tempêtes ont bloqué un sommet de 7 000 m dans les Annapurnas, il a renoncé à 6 800 m au Lhotse Shar et a été soigné pour une infection pulmonaire à Lukla.",
+      "Son premier objectif est de dépasser les 7 537 m atteints sur l’arête ouest lors de la saison 2024-2025."
+     ],
+     "alt": "Image d’illustration : l’Everest"
+    }
+   }
+  },
+  {
+   "id": "60a6087441",
+   "cat": "ciencia",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
+   "lic": "com",
+   "data": "2026-12-20T14:22:17+00:00",
+   "lang_fonte": "en",
+   "img_ilustr": true,
+   "t": {
+    "pt": {
+     "titulo": "Base secreta da Guerra Fria revela Groenlândia sem gelo há 416 mil anos",
+     "resumo": [
+      "Sedimento retirado de quase 1,6 km abaixo da superfície do gelo em Camp Century, antiga base secreta do Exército dos EUA na Groenlândia, mostra que o local estava descoberto há cerca de 416 mil anos, com verões uns 4,7 °C mais quentes que hoje. O gelo teria recuado mais de 95 km na região.",
+      "A equipe da Universidade de Buffalo comparou moléculas de gordura deixadas por bactérias. Como verões parecidos, há 5 a 10 mil anos, não descobriram o local, os autores sugerem que a duração do calor pesa tanto quanto sua intensidade. O estudo saiu na Climate of the Past."
+     ],
+     "alt": "Imagem ilustrativa: Camp Century, na Groenlândia"
+    },
+    "en": {
+     "titulo": "Cold War secret base shows Greenland was ice-free 416,000 years ago",
+     "resumo": [
+      "Sediment taken from nearly a mile below the ice surface at Camp Century, a former secret US Army base in Greenland, shows the site was ice-free about 416,000 years ago, with summers about 4.7 °C warmer than today. The ice would have retreated more than 60 miles (about 97 km) in the region.",
+      "The University at Buffalo team compared fatty molecules left by bacteria. Because similar summers 5,000 to 10,000 years ago did not uncover the site, the authors suggest how long warmth lasts matters as much as how strong it is. The study appeared in Climate of the Past."
+     ],
+     "alt": "Illustrative image: Camp Century, Greenland"
+    },
+    "es": {
+     "titulo": "Una base secreta de la Guerra Fría revela una Groenlandia sin hielo hace 416.000 años",
+     "resumo": [
+      "Sedimento extraído de casi 1,6 km bajo la superficie del hielo en Camp Century, antigua base secreta del Ejército de EE. UU. en Groenlandia, muestra que el lugar estaba sin hielo hace unos 416.000 años, con veranos unos 4,7 °C más cálidos que hoy. El hielo habría retrocedido más de 95 km en la región.",
+      "El equipo de la Universidad de Buffalo comparó moléculas de grasa dejadas por bacterias. Como veranos parecidos, hace 5.000 a 10.000 años, no destaparon el lugar, los autores sugieren que la duración del calor pesa tanto como su intensidad. El estudio salió en Climate of the Past."
+     ],
+     "alt": "Imagen ilustrativa: Camp Century, en Groenlandia"
+    },
+    "fr": {
+     "titulo": "Une base secrète de la guerre froide révèle un Groenland sans glace il y a 416 000 ans",
+     "resumo": [
+      "Des sédiments prélevés à près de 1,6 km sous la surface de la glace à Camp Century, ancienne base secrète de l’armée américaine au Groenland, montrent que le site était libre de glace il y a environ 416 000 ans, avec des étés environ 4,7 °C plus chauds qu’aujourd’hui. La glace aurait reculé de plus de 95 km dans la région.",
+      "L’équipe de l’université de Buffalo a comparé des molécules grasses laissées par des bactéries. Comme des étés semblables, il y a 5 000 à 10 000 ans, n’ont pas découvert le site, les auteurs suggèrent que la durée de la chaleur compte autant que son intensité. L’étude est parue dans Climate of the Past."
+     ],
+     "alt": "Image d’illustration : Camp Century, au Groenland"
+    }
+   }
+  }
+ ]
+}
