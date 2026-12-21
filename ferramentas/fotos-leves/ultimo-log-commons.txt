@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 540; faltam: 4
-ok Banjska_stena_-_Tara_01-6d31732f (1920, 1440)
-ok Peru_ac-a7d80361 (1920, 1440)
-ok Vidikovac_Banjska_stena_i_pogled_na_jezero_Peru_ac_i_kanjon_-3c55cb7a (1920, 768)
-ok Vidikovac_Banjska_stena__Nacionalni_park_Tara-7e81b374 (1920, 1080)
-novas: 4 prontas: 688 erros: 0
+lista: 544; faltam: 4
+ok Autumn_at_Bohinj_lake-87540c01 (1920, 1281)
+ok Autumn_in_the_valley_of_the_seven_lakes_in_Julian_Alps-b519be82 (1920, 1281)
+ok Bovec_Trenta_Razor_und_Triglav_17072018_3960-81a0166d (1920, 1281)
+ok Triglav__44564226025_-2069a7ed (1920, 1080)
+novas: 4 prontas: 692 erros: 0
