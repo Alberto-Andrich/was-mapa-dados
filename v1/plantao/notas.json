@@ -102,7 +102,6 @@
    "lic": "com",
    "data": "2026-12-21T16:39:52+00:00",
    "lang_fonte": "en",
-   "img_ilustr": true,
    "t": {
     "pt": {
      "titulo": "Jost Kobusch parte para o Everest sozinho no inverno, pela quarta vez",
@@ -136,10 +135,7 @@
      ],
      "alt": "Image d’illustration : l’Everest"
     }
-   },
-   "img": "98fc9243c5",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
+   }
   },
   {
    "id": "c2511438a5",
@@ -637,8 +633,8 @@
     }
    },
    "img": "60a6087441",
-   "img_src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Camp_Century_layout_color.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "img_credito": "Zygerth, Wikimedia Commons, CC BY-SA 4.0"
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Camp_Century_trench_construction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_credito": "U.S. Army Corps of Engineers, Cold Regions Research and Engineering Laboratory, Wikimedia Commons, Public domain"
   },
   {
    "id": "40fe21ecc3",
@@ -806,11 +802,7 @@
       "Le résultat confirme que les poissons perçoivent bien plus qu’on ne le pensait sur ceux qui entrent dans leur milieu."
      ]
     }
-   },
-   "img": "5f1627b64b",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg/1920px-Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "W.Strickling, Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "f6aa6395ef",
