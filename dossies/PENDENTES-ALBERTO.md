@@ -9,17 +9,17 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
 | 16 | A | 20/12 21h00 | **Grande reportagem Heinz Stücke (1940–2026), 1ª prioridade, para rodar à noite enquanto o Alberto dorme.** Prompt completo em `ferramentas/reportagens/heinz-stucke-PROMPT.md` (4 línguas, 3 infográficos, galeria só com fotos livres da Category:Heinz Stücke no Commons). Conferir cada fato em fonte fidedigna antes (morte em 22/07/2026, recorde da Artemis II etc.) | **Avisar o Claude quando for dormir**; o Claude lembra a cada resposta até lá |
-| 11 | A | 20/12 19h58 | Mini-mapa novo (Plano achatado nos polos) no espelho: o navegador do Claude não desenha mapas 3D, então a conferência visual é dele | Abrir was-mirror.webflow.io/explorers/flavio-leao no celular ou no computador, tocar em Plano e afastar; dizer se ficou bom |
 | 12 | B | 20/12 20h06 | Capa nova da home (Mapa da aventura achatado): ainda em ajuste (faltam os símbolos das camadas); o Claude mostra a versão 2 antes de pedir a troca no Designer | Avaliar a versão 2 quando o Claude mandar |
 | 10 | B | 20/12 18h47 | Foto de Oleg e Sophie Bely (A1.1): pedido do Alberto para anotar que é preciso pedir a foto ao Igor. | Pedir a foto ao Igor e mandar para o Claude quando chegar |
 | 3 | B | 20/12 17h03 | Rotina do Radar: vai propor até 4 assuntos novos (inclui o corte dos dias gratuitos nos parques dos EUA, 16/12). A 1ª rodada (17h05) foi cancelada sozinha; disparada de novo às 18h23. | Aprovar ou recusar as propostas quando chegarem |
 | 7 | C | 20/12 17h03 | A tarefa agendada antiga "Radar WAS atualização semanal" (desligada) ainda existe (conferido 18h23); só pode ser apagada no claude.ai. | Apagar no claude.ai, em Tarefas agendadas. 18h57: não encontrou; pediu para lembrar depois |
 
-| 17 | B | 20/12 22h45 | Plantão: tarefa agendada que prepara as notas e notifica no celular para aprovar | Confirmar horários (sugestão: 8h40 e 17h40) e dizer quantas notas por rodada |
 
 ## Resolvidas
 | Desde | O quê | Resposta |
 |---|---|---|
+| 20/12 22h45 | Plantão: rotina de aprovação pelo celular (17) | 22h48: sim, 8h40 e 17h40, até 5 notas por rodada. Criada 22h52: tarefa agendada "Plantão WAS: rodada de notas para aprovar" (trig_01DfziCKBnMNU37YakTSShhn, aprovação automática, notificação no celular); 1ª rodada 21/12 8h40 |
+| 20/12 20h32 | Mini-mapa no Plano do Flávio Leão (11) | 22h45: viu faixas em cima e embaixo; corrigido 22h50 (mini-mapa v133 / destinos-v81, para em 83° N/S), espelho publicado |
 | 20/12 20h32 | Plantão: arquivo do Worker ou coleção no CMS com IA (14) | 22h41: segue com o arquivo do Worker; quer aprovar as notas pelo celular, com notificação |
 | 20/12 20h32 | Plantão: quando e onde entra no menu (13) | 21h42: no menu Serviços. Feito 21h47 (menu 3.36, marcado novo, 4 línguas), espelho |
 | 20/12 20h32 | Plantão: frequência e nota sem imagem (15) | 21h14: pode haver nota sem foto, mas sempre dar preferência a notas com foto; nota muito importante entra mesmo sem foto. (Quantidade por dia: não disse) |
