@@ -1180,7 +1180,11 @@
      ],
      "alt": "Image d’illustration d’un fossile de scorpion préhistorique"
     }
-   }
+   },
+   "img": "78760fa9c9",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Brontoscorpio_anglicus_material_%28Praearcturus_gigas%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_ilustr": true,
+   "img_credito": "Richard J. Howard, Russell J. Garwood, Gregory D. Edgecombe, David A. Legg, Wikimedia Commons, CC BY 4.0"
   }
  ]
 }
