@@ -32,3 +32,5 @@ https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0a50aef10249f44f40
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b1863012d4a51baf8b49cf3%2Fwasmosaicolivros-1.2.47.js
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b18127ecae8876e121de3d4_wasmos46.txt
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b1862e5d5552c41d3bf1c0b_wasmos47.txt
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b164240ea59aab8a59abf55_wassugestoes01.json
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b1661d47a4c641495a7fda5_wasdestav-1.0.0.js
