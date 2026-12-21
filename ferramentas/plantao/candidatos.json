@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21T20:59+00:00",
+ "gerado": "2026-12-21T21:35+00:00",
  "status": {
   "sd-sci": "ok 49 de 60",
   "sd-env": "ok 33 de 60",
@@ -12,7 +12,7 @@
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
-  "nasa-iotd": "ok 5 de 60",
+  "nasa-iotd": "ok 6 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 0 de 15",
   "explorersweb": "ok 18 de 63",
@@ -20,6 +20,30 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "717fa5069c",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "NASA Looks Ahead to Moon Base Mission Control",
+   "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+   "data": "2026-12-21T21:05:16+00:00",
+   "desc": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
+   "img": ""
+  },
+  {
+   "id": "abb05f6f13",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Combatting trafficking: Giant African rats demonstrate scent detection skills at California zoo",
+   "link": "https://news.mongabay.com/short-article/2026/12/combatting-trafficking-giant-african-rats-demonstrate-scent-detection-skills-at-california-zoo/",
+   "data": "2026-12-21T21:03:42+00:00",
+   "desc": "Some rats are heroes. African giant pouched rats have an extraordinary sense of smell and can be trained to detect everything from landmines and tuberculosis to illegal wildlife products to help stop trafficking. APOPO, a nonprofit rat training organization based in the Sokoine University of Agriculture (SUA) in Tanzania is in the final stage of training giant […]",
+   "img": ""
+  },
   {
    "id": "3139b81164",
    "feed": "nasa-news",
@@ -43,6 +67,18 @@
    "data": "2026-12-21T20:25:40+00:00",
    "desc": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
    "img": ""
+  },
+  {
+   "id": "ae7a0e5b81",
+   "feed": "nasa-iotd",
+   "fonte": "NASA Image of the Day",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "link": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
+   "data": "2026-12-21T19:57:00+00:00",
+   "desc": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida.",
+   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg"
   },
   {
    "id": "9c60b82d89",
@@ -597,18 +633,6 @@
    "img": ""
   },
   {
-   "id": "ad3cfad87f",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-   "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-   "data": "2026-12-18T23:22:21+00:00",
-   "desc": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled \"Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).”",
-   "img": ""
-  },
-  {
    "id": "fddc35b526",
    "feed": "mongabay",
    "fonte": "Mongabay",
@@ -894,18 +918,6 @@
    "link": "https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/",
    "data": "2026-12-17T19:35:43+00:00",
    "desc": "Leopards have all but vanished from the forests of eastern Cambodia and southern Laos, killed off by hunters’ snares that also stripped the land of the large hoofed animals the cats depend on for food. Yet those forests still form the largest connected stretch of leopard habitat among the areas studied in a new analysis […]",
-   "img": ""
-  },
-  {
-   "id": "7c78eda786",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits",
-   "link": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/",
-   "data": "2026-12-17T19:04:43+00:00",
-   "desc": "When the European Union’s Deforestation Regulation was drafted, it encompassed the rubber industry, whose plantations are considered a major driver of tree loss. But after industry lobbying, the rules no longer include a key part of the business: retreaded tires used on buses, trucks, and other vehicles. The retreaded and used tire sector is vast. […]",
    "img": ""
   },
   {
