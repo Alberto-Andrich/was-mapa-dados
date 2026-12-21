@@ -21,6 +21,14 @@ for f in json.load(open(ne, encoding='utf-8'))['features']:
         iso = {'Kosovo': 'xk', 'N. Cyprus': 'zz-cy', 'Somaliland': 'zz-so'}.get(p.get('NAME'), '')
     feats.append((iso, shape(f['geometry']).buffer(0)))
 
+# o Natural Earth repete o código de alguns países em ilhas e territórios (ex.: AU nas ilhas Ashmore e Cartier):
+# junta todas as partes com o mesmo código num só país, para um não sobrescrever o outro
+from shapely.ops import unary_union
+_g = {}
+for iso, g in feats:
+    _g.setdefault(iso, []).append(g)
+feats = [(iso, unary_union(gs) if len(gs) > 1 else gs[0]) for iso, gs in _g.items()]
+
 def partes(g):
     return list(g.geoms) if isinstance(g, MultiPolygon) else [g]
 
