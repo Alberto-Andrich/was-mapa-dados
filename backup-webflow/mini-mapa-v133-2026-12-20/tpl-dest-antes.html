@@ -1,0 +1,20 @@
+<!-- 20/12 11h03 contraste: anos da linha do tempo no tema escuro (#ef5a48; era #b90000 sobre preto, 3,06) em todas as seções dos destinos (modo alerta: Saara Ocidental, Camarões etc.). Desfazer: apagar este bloco. -->
+<style>html[data-tema="escuro"] .dw-tl-y{color:#ef5a48!important}</style>
+<!-- 15/12 v77 = v75 + v76 + um mapa so no Nordeste da Groenlandia (desfazer: voltar para v75) -->
+<!-- 15/12 06h50 mini mapa v75 = v68 + versoes v69 a v74 + um mapa so no Iguacu e na Chapada dos Veadeiros (desfazer: voltar para v68) -->
+<!-- 13/12 mini mapa v68: ficha fixa à direita, mapa na largura da coluna (desfazer: voltar para v65; backup-webflow/mini-mapa-v68-2026-12-13) -->
+<!-- WAS mini mapa interativo da seção Mapa da WAS (v58 05/12 = francês; v59b 05/12 = sem rótulo repetido + camada M vale como mergulho; v60 05/12 = textos dos mapas em francês; v61 05/12 = ficha fechada no celular; v62 05/12 = um dedo move o mapa; v64 06/12 = mapa das trilhas do Iguaçu dinâmico, cfg.figtall; v65 06/12 = sem faixas da calota no mapa plano; 07/12 mesmo v65 servido pela Cloudflare para poupar tráfego do Webflow) -->
+<!-- 20/12 tráfego: mini mapa v78 = v77 com as camadas no Worker (Webflow só de reserva). Desfazer: voltar para v77 -->
+<!-- 20/12 20h20 REGRA DE OURO dos mapas: mini mapa mini-mapa-destinos-v80 = Plano achatado nos polos como no Mapa da aventura (Patterson). Desfazer: voltar para mini-mapa-v78. LEIA: backup-webflow/mini-mapa-v132-2026-12-20/LEIA.md -->
+<script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-destinos-v80.js" defer></script>
+<!-- WAS 08/12 "O que você pode ver aqui" (iNaturalist) nos guias listados em v1/fauna/guias.json; wasespecies = painel e galeria de fotos (abaixo do menu) -->
+<script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/fauna/wasespecies-1.0.2.js" defer></script>
+<script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/fauna/wasguiafauna-1.2.2.js" defer></script>
+<!-- 13/12 (Alberto): região "América Central" passa a "América Central e Caribe" no kicker dos guias, nas 4 línguas, sem regravar o corpo no CMS. Desfazer: apagar este bloco (backup-webflow/caribe-2026-12-13/LEIA.md) -->
+<script id="was-regiao-caribe-js">(function(){var R=[[/\bAmérica Central(?! e Caribe)\s*$/,'América Central e Caribe'],[/\bCentral America(?! & the Caribbean)\s*$/i,'Central America & the Caribbean'],[/\b(Centroamérica|América Central)(?! y el Caribe)\s*$/,'Centroamérica y el Caribe'],[/\bAmérique centrale(?! et Caraïbes)\s*$/i,'Amérique centrale et Caraïbes']];var L=(location.pathname.match(/^\/(en|es|fr)(?=\/|$)/)||[])[1]||'pt',r=R[{pt:0,en:1,es:2,fr:3}[L]];[].forEach.call(document.querySelectorAll('.dw-kicker,.ds-kicker'),function(k){var t=k.textContent;if(r[0].test(t))k.textContent=t.replace(r[0],r[1])})})();</script>
+<!-- 13/12 capas (v2): foto de abertura e ponto de foco por destino; fotos novas de Bwindi, Tijuca, Ometepe, Estreito de Bering e Tortuguero, sem regravar o corpo no CMS. Desfazer: backup-webflow/fotos-trocadas-2026-12-13/LEIA.md -->
+<script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/capas/capa-foco-1.0.2.js" defer></script>
+<!-- 13/12 links-perfis 1.0.0: link no texto do destino Estreito de Torres para Luís Vaz de Torres (o mesmo script dos perfis). Desfazer: apagar este bloco (backup-webflow/links-pass-2026-12-13/LEIA.md). -->
+<script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/links/links-perfis-1.0.0.js" defer></script>
+<!-- 15/12 trocas de texto 1.0.0: Groenlandia, texto do mapa no singular (um mapa da WAS), 4 linguas, sem regravar o corpo no CMS. Desfazer: apagar este bloco (backup-webflow/groenlandia-mapa-2026-12-15/LEIA.md) -->
+<script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/textos/trocas-1.0.0.js" defer></script>
