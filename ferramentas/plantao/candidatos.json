@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-21T04:53+00:00",
+ "gerado": "2026-12-21T05:58+00:00",
  "status": {
   "sd-sci": "ok 45 de 60",
   "sd-env": "ok 25 de 60",
   "conv": "ok 7 de 25",
-  "mongabay": "ok 22 de 32",
+  "mongabay": "ok 21 de 32",
   "mongabay-br": "ok 5 de 20",
   "indepth": "ok 0 de 10",
   "deeperblue": "ok 23 de 30",
@@ -20,6 +20,18 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "ac9e7a3356",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+   "data": "2026-12-21T05:05:00+00:00",
+   "desc": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
+   "img": ""
+  },
   {
    "id": "c1b69970d9",
    "feed": "gripped",
@@ -366,18 +378,6 @@
    "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
    "data": "2026-12-18T16:00:00+00:00",
    "desc": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants to universities, corporations, and other institutions to explore new instrument designs and information systems. One such example is the […]",
-   "img": ""
-  },
-  {
-   "id": "a2882a89d3",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
-   "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
-   "data": "2026-12-18T15:42:24+00:00",
-   "desc": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping robots that could explore one of Saturn’s moons. The multi-phase program funds early-stage ideas that could transform future NASA missions […]",
    "img": ""
   },
   {
@@ -882,18 +882,6 @@
    "link": "https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/",
    "data": "2026-12-17T03:30:52+00:00",
    "desc": "There’s more than one way to restore a selectively logged tropical forest. From “active” techniques that involve planting trees and clearing woody vines that might slow their growth, to allowing degraded areas to regenerate naturally (“passive”), an array of techniques have been tried and tested. However, new research from Malaysian Borneo suggests these contrasting approaches […]",
-   "img": ""
-  },
-  {
-   "id": "370d574720",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "The year in rainforests 2026",
-   "link": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/",
-   "data": "2026-12-17T03:07:19+00:00",
-   "desc": "By one measure, 2026 brought some welcome news about the world’s forests. Global deforestation fell by 15% in 2025 to just over 7 million hectares, according to the Forest Declaration Assessment. It was the biggest annual decline since the assessment’s 2018–20 baseline period. Loss of humid tropical primary forest fell by more than a third. […]",
    "img": ""
   },
   {
@@ -1950,18 +1938,6 @@
    "link": "https://www.deeperblue.com/beneath-the-sea-expo-in-2027-canceled-organizers-encourage-visitors-and-exhibitors-to-attend-scuba-show-in-atlantic-city-instead/",
    "data": "2026-12-10T06:00:00+00:00",
    "desc": "The 2027 Beneath the Sea show will no longer be taking place, and the Scuba Show in Atlantic City, New Jersey will now be the main US East Coast consumer event for underwater enthusiasts.",
-   "img": ""
-  },
-  {
-   "id": "3e6ada449d",
-   "feed": "nasa-apod",
-   "fonte": "NASA APOD",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Toward the Galactic Center with Roman",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
-   "data": "2026-12-10T05:05:00+00:00",
-   "desc": "Explanation: There are 300 million stars in the full resolution version of this image from the Galactic Center . It is one of the first seven images from NASA 's Roman Space Telescope released this week . After its launch in August 30, 2026 , Roman completed its three-month journey to L2, an Earth-Sun Lagrange point . The first images , obtained during its commissioning phase, showcase its remarkable capabilities. Fo",
    "img": ""
   },
   {
