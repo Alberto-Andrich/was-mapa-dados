@@ -53,3 +53,9 @@ No Chrome do Alberto a caixa "Não sou um robô" não aparecia. Agora a caixa ac
 - Sem reCAPTCHA: "Salvar pedido" guarda o pedido em Pedidos e copia; o Alberto cola na conversa. O formulário deixa de ser usado (só em `?teste=1` a confirmação antiga aparece).
 - Cada pedido tem × para apagar (para tirar os já mandados e copiar só os novos).
 - Rotação de −15° a +15° (barra e botões ↺ ↻ de 0,5°), com zoom mínimo automático para não aparecer canto vazio. Só em fotos `<img>`. O pedido leva `depois.rot` (graus; + = sentido horário). Para aplicar: `transform: rotate(<rot>deg) scale(<z>)` com `transform-origin` = `depois.pos`, e o recorte com `overflow:hidden` no quadro (ou `clip-path`).
+
+## 1.0.11 (21/12/2026, chat "WAS Inicial 64")
+Alças tipo Lightroom na moldura da foto em ajuste, no lugar das duas barras (que ficam escondidas):
+- **Bordas** (barrinha branca no meio de cada lado): arrastar para fora dá mais zoom, para dentro dá menos, sempre a partir do centro do quadro.
+- **Quinas** (círculo azul com seta curva, por fora de cada canto): arrastar em volta da foto gira de −15° a +15°, com zoom mínimo automático. Só em fotos `<img>`; em fundo CSS as quinas não aparecem.
+- Continuam: arrastar o miolo move; pinça e roda dão zoom; botões − + ↺ ↻ para ajuste fino; números no painel. O pedido (JSON) não mudou.
