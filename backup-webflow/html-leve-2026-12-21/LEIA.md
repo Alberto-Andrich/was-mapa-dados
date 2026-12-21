@@ -33,3 +33,9 @@ Espelho: 7 modelos + home pt/fr; claro e escuro (localStorage e botão, 3 estado
 - ~~Home: listas de 100 para 1 item~~ FEITO 18h00 pelo Alberto (dsa-wrapper e lvh-wrapper, Limit items = 1).
 - **Modelos (Code Embeds no Designer):** Destinos e Grandes exploradores ainda têm ~9 KB de estilos/scripts em Code Embeds (galeria ds-gal 3,4 KB; "Para ler" 2,7 KB; outros). Só pelo Designer; avaliar depois.
 - Registrados inline hospedados no CDN do Webflow (wasidiomas, wasexphistmapas etc.): candidatos a ir para o Worker.
+
+## Code Embeds e dados do modelo Destinos (21/12 18h20–18h40)
+- O Alberto trocou no Designer (Destinos Template) 3 Code Embeds por 1 linha cada: `emb-dest-xc-1.0.0.js` (Exploradores que passaram por aqui), `emb-dest-para-ler-1.0.0.js` (+ wasidiomascss/wasidiomas do CDN como antes + **mosaico 1.2.4 do Worker** no lugar do 1.2.3 do CDN), `emb-galeria-1.0.0.js`. Conteúdo antigo: `embeds/dest3.html`, `dest4.html`, `dest5.html`.
+- Script de página do modelo Destinos: `wasmosaicolivros` 1.2.47 → **1.2.48** (dados do Worker; o 1.2.47 baixava `wasmos47.txt`, 333 KB, do CDN) e `wasdestav` 1.0.0 → **1.0.1** (registrado do Worker, SRI; dados enxutos `v1/destinos/wasdestav-dados-1.json`, 14 KB, só os 21 aventureiros usados; o 1.0.0 baixava `wassugestoes01.json`, 212 KB, do CDN). Desfazer: add_page_script wasmosaicolivros 1.2.47 e wasdestav 1.0.0 (footer) na página 6b0837c91c01a8c7356ac753.
+- Resultado: cada visita nova a um destino deixou de baixar ~550 KB de dados do CDN do Webflow (wasmos6 92 KB + wasmos47 333 KB + wassugestoes01 212 KB, sem compressão). HTML do destino: 20,8 → ~18,3 KB transferidos.
+- Conferido (Aconcágua, Raja Ampat pt/en, Monte Everest, Chapada Diamantina): galeria abre/fecha, "Para ler" traduzido com capas do Worker, cartões de exploradores e de aventureiros da WAS com foto do Worker, claro/escuro, 0 erros, nenhum desses arquivos do CDN.
