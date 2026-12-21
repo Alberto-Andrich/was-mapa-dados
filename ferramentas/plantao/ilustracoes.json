@@ -1,16 +1,7 @@
 {
  "018a55fb9f": {
-  "termo": "ozone hole",
+  "termo": "File:Maximum Ozone Hole Area for 1985.jpg",
   "candidatas": [
-   {
-    "titulo": "File:CFCs & Ozone.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/CFCs_%26_Ozone.jpg/1920px-CFCs_%26_Ozone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:CFCs_%26_Ozone.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Nicole Leihe",
-    "w": 1956,
-    "h": 1500
-   },
    {
     "titulo": "File:Maximum Ozone Hole Area for 1985.jpg",
     "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Maximum_Ozone_Hole_Area_for_1985.jpg/1920px-Maximum_Ozone_Hole_Area_for_1985.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -19,52 +10,9 @@
     "autor": "NASA/Goddard Space Flight Center Scientific Visualization Studio",
     "w": 2560,
     "h": 1920
-   },
-   {
-    "titulo": "File:Ozone hole recovery.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Ozone_hole_recovery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Ozone_hole_recovery.jpg",
-    "lic": "Public domain",
-    "autor": "NASA",
-    "w": 1024,
-    "h": 574
-   },
-   {
-    "titulo": "File:Ozone Hole Over Antarctica Reaches Annual Maximum (NESDIS 2015-12-19).png",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Ozone_Hole_Over_Antarctica_Reaches_Annual_Maximum_%28NESDIS_2015-12-19%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Ozone_Hole_Over_Antarctica_Reaches_Annual_Maximum_(NESDIS_2015-12-19).png",
-    "lic": "Public domain",
-    "autor": "NOAA",
-    "w": 1920,
-    "h": 1080
    }
   ],
-  "recusadas": [
-   [
-    "File:NASA and NOAA Announce Ozone Hole is a Double Record Breaker.png",
-    "largura 716"
-   ],
-   [
-    "File:Ozone hole area.jpg",
-    "largura 792"
-   ],
-   [
-    "File:Southern Hemisphere Ozone Hole, 1979 (50700749826).png",
-    "largura 716"
-   ],
-   [
-    "File:Ozone hole area in Finnish.png",
-    "largura 792"
-   ],
-   [
-    "File:Satellite Image of Ozone Hole in 1987.jpg",
-    "figura/mapa/pintura"
-   ],
-   [
-    "File:Ozone hole extension 2023 ESA25113351.png",
-    "licença Attribution"
-   ]
-  ]
+  "recusadas": []
  },
  "92a15eaca0": {
   "termo": "File:CSIRO ScienceImage 7077 European honeybees Apis mellifera in a hive.jpg",
