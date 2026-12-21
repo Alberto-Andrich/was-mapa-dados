@@ -8,9 +8,10 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
-| 27 | A | 21/12 17h28 | Home mais leve (aprovado 17h02): as Collection Lists "destinos-home" e "livros-pool" têm 100 itens cada (~180 KB de HTML em toda visita), mas os scripts já montam tudo pelo Worker. | No Designer, na Home: selecionar cada uma das 2 Collection Lists → engrenagem (Settings) → Limit items = 1 → Save; NÃO clicar em Publish; avisar o Claude (ele publica só o espelho e confere). Passo a passo no chat 70 e em backup-webflow/html-leve-2026-12-21/LEIA.md. |
 
 ## Resolvidas
+
+- 27 (21/12 17h52–18h00, chat 70): o Alberto limitou no Designer as listas dsa-wrapper (destinos-home) e lvh-wrapper (livros-pool) a 1 item (Limit items, Show 1, Skip 0). Espelho publicado 2×. Home: 80 KB → 22,3 KB transferidos (HTML 271 → 92 KB). Conferido: 281 destinos nas abas (todos com foto), 5 livros na Biblioteca, capa ok, claro/escuro, 0 erros. Desfazer: Limit items desligado nas duas listas.
 
 - 26 (21/12 17h02, chat 70): a Rússia ENTRA (maior país do mundo; mais destinos pela extensão; a guerra não muda isso) e Espanha e Suécia ganham guia novo. Ex.: Kamchatka, Altai e outros que o site ainda não tem.
 
