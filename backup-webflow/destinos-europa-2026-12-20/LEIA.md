@@ -145,5 +145,12 @@ Luxemburgo, Macedônia do Norte, Moldávia, Mônaco, Montenegro, Noruega, Paíse
 - Fatos: UNESCO lista indicativa 22/2/2017 (anfiteatro 3,5 × 1,5 km, 14 km do Dniester); grutas desde o séc. XIV, túneis de 1820; Shehr al-Jedid (Horda Dourada, séc. XIV). EUA nível 2 (7/7/2026).
 - Conferido: escuro 0 baixos; claro só os 2 de 4,46 do modelo; EN/ES/FR 200.
 
-## Próximos (depois do chat 67; próximo gerador e71)
-Mônaco, Montenegro, Noruega, Países Baixos, Polônia (Białowieża), Reino Unido, República Tcheca, Romênia…
+## Mônaco: Reserva Marinha do Larvotto, 21/12 (chat 68), NÃO publicado (Worker parado; publicar depois da assinatura da Cloudflare)
+- Item `6b2959a4c0e2cc1f64d6fa3d`, slug `larvotto-marine-reserve`, 4 línguas, ícone mergulho, kicker "Mergulho · Mônaco", `e71.py`. Alerta `["mc"]`. Fila `e71-larvotto.json` (gravar 13h55; conferido igual nas 4 línguas).
+- **Sem Foto principal no CMS** (regra: nada de campo de imagem do CMS para foto nova): a foto vai no corpo, pelo Worker, e na home pelo FOTOW de `v1/home/destinos-atlas-1.0.6.js` (trocar o rodapé da Home de 1.0.5 para 1.0.6 depois que o Worker voltar). `fila.py` agora tira a foto-principal da fila.
+- Foto `Larvotto Monaco IMG 1127.jpg`, Alexander-93, CC BY-SA 4.0; capa `Larvotto_Monaco_IMG_1127-f7864247`. Candidatas: `Larvotto_Monaco_IMG_1138-fa0da669`, `View_from_Larvotto_Beach__2022_-76c7be8a` (panorâmica), `Larvotto_-_panoramio-3f007b9a`. A categoria certa é `Larvotto (Monaco)` (as outras vêm vazias).
+- Fatos: reserva de 1976 (Rainier III; ~33 ha até 600 m), Spélugues 1986 (1,9 ha, coral vermelho), Ramsar 918 desde 20/8/1997 (23 ha), posidônia ~14 ha, gestão AMPN, área marinha educativa 2019. EUA nível 2 (28/5/2025, terrorismo e protestos).
+- Falta (depois do Worker): publicar o espelho, conferir nos 2 temas, EN/ES/FR 200.
+
+## Próximos (depois do chat 68; próximo gerador e72)
+Montenegro, Noruega, Países Baixos, Polônia (Białowieża), Reino Unido, República Tcheca, Romênia…
