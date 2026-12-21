@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 473; faltam: 4
-ok Arian_muhaxhiri_photography__1__Gjeravica-66b66bf (1920, 1280)
-ok Bjeshk_t_e_Nemuna_National_Park_-_Rugova_Valley-6142565a (1920, 1280)
-ok Die_Gryka_e_Rugov_s_ist_eine_25_Kilometer_lange_Schlucht_bei-af34361f (1920, 1139)
-ok Maja_e_Gjeravic_s__De_an-5f4dfcd1 (1920, 1282)
-novas: 4 prontas: 621 erros: 0
+lista: 477; faltam: 4
+ok Gaujas_ruden_-b5f35401 (1920, 1280)
+ok Gaujas_senleja_Sigulda_1-85e36bc8 (1920, 1280)
+ok Skats_uz_Velnalas_klint_m-b608f2e4 (1920, 1278)
+ok Zvartes_Iezis-3-daaecbc6 (1920, 1278)
+novas: 4 prontas: 625 erros: 0
