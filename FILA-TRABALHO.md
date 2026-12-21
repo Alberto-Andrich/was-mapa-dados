@@ -5,6 +5,7 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 - **1ª PRIORIDADE (Alberto 20/12 21h00): grande reportagem Heinz Stücke**, começar quando o Alberto avisar que vai dormir. Prompt: `ferramentas/reportagens/heinz-stucke-PROMPT.md`; pendência 16 em `dossies/PENDENTES-ALBERTO.md`. Até lá, seguir a fila normal de chat em chat e lembrá-lo no fim de cada resposta.
 - **RÁPIDO (Alberto 20/12 21h15): Beto Bandiani e Igor Belli na galeria de Grandes exploradores** (perfis nas 4 línguas, fatos conferidos em fonte fidedigna, foto livre ou pedir ao Alberto).
 - **Plantão, categoria História (Alberto 20/12 21h33):** acompanhar a Linha do tempo e o Neste dia ("O que aconteceu hoje na aventura") do portal e publicar no Plantão as entradas do dia, com "Há X anos" e link para a página do fato dentro do portal da WAS (não para fonte externa). Fazer a cada rodada de notas.
+- **Mapa da aventura (capa nova da home), Alberto 20/12 21h36:** adorou ("ficou maravilhoso"); sentiu falta dos ícones das outras camadas (vulcões, naufrágios, cavernas etc.). Não mexer agora; olhar depois (é o item A1(b) do relatório: versão 2 com os símbolos das camadas).
 - **Home (Alberto 20/12 21h14): painel do Plantão WAS logo abaixo do mapa (2º item da home)**: 2 destaques grandes (qualquer categoria) + fileira de 5 cards pequenos, um de cada: Terra, Oceanos, Espaço, Aventura, História, sem repetir os de cima.
 
 - Perfil de Pei Xiu, dos Heróis Invisíveis. O texto está em `ferramentas/herois/saida/`, se o fork a1889 não terminar.
