@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 505; faltam: 4
-ok Larvotto_-_panoramio-3f007b9a (1920, 1440)
-ok Larvotto_Monaco_IMG_1127-f7864247 (1920, 1280)
-ok Larvotto_Monaco_IMG_1138-fa0da669 (1920, 1280)
-ok View_from_Larvotto_Beach__2022_-76c7be8a (1920, 657)
-novas: 4 prontas: 653 erros: 0
+lista: 509; faltam: 4
+ok 2025-07-12_View_from_the_trail_to_Jablan_Lake_1-b00fd8d4 (1920, 1280)
+ok Durmitor_-_Bobotov_kuk-34e1e8d2 (1920, 1280)
+ok Durmitor_-_Mali_meded_and_Crno_jezero-406a6527 (1920, 1278)
+ok Durmitor_National_Park_in_Montenegro_01-620d60fb (1920, 1281)
+novas: 4 prontas: 657 erros: 0
