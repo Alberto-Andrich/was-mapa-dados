@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21T20:47+00:00",
+ "gerado": "2026-12-21T20:55+00:00",
  "status": {
   "sd-sci": "ok 49 de 60",
   "sd-env": "ok 33 de 60",
@@ -20,6 +20,30 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "3139b81164",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+   "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+   "data": "2026-12-21T20:28:21+00:00",
+   "desc": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
+   "img": ""
+  },
+  {
+   "id": "7ecca652a1",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+   "link": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+   "data": "2026-12-21T20:25:40+00:00",
+   "desc": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
+   "img": ""
+  },
   {
    "id": "ae7a0e5b81",
    "feed": "nasa-iotd",
@@ -606,30 +630,6 @@
    "link": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
    "data": "2026-12-18T21:16:42+00:00",
    "desc": "PRAGUE (AP) — Perfectly symmetrical conifers have long seemed to be a nonnegotiable part of Christmas in the Czech Republic. But Christmas tree shoppers in Prague now have an alternative to those picture-perfect trees grown on farms. A byproduct of forest thinning, some of these trees are crooked, or have branches where you might not […]",
-   "img": ""
-  },
-  {
-   "id": "49192e3bcb",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
-   "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
-   "data": "2026-12-18T20:21:49+00:00",
-   "desc": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, […]",
-   "img": ""
-  },
-  {
-   "id": "51ed0d5ecf",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "NASA Takes Quantum Communications to Skies",
-   "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-   "data": "2026-12-18T19:22:10+00:00",
-   "desc": "In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications. This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum […]",
    "img": ""
   },
   {
