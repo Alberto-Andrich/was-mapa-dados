@@ -21,12 +21,12 @@ Regras:
 
 Pendências comigo: tudo que você me perguntar ou pedir e eu não responder vai para dossies/PENDENTES-ALBERTO.md, por prioridade. Repita as perguntas abertas no fim das respostas (os lembretes saem às 9h, 14h e 19h).
 
-Perguntas abertas comigo (21/12 09h25; confira o PENDENTES-ALBERTO.md, que manda): B22 aprovar as 5 propostas do Plantão das 8h47 (na conversa da tarefa agendada do Plantão); B21 avaliar os mapinhas da Burocracia 1.0.19 nos dois temas (https://was-mirror.webflow.io/travel-requirements); B20 fazer no Designer a troca da capa (Image → Code Embed; passo a passo em backup-webflow/capa-v2-2026-12-21/PASSO-A-PASSO-DESIGNER.md, print antes de apagar, sem Publish); B3 aprovar ou recusar as propostas do Radar; C18 tirar o script wasreportagenshome da home ou deixar. A foto de Oleg e Sophie Bely já foi pedida ao Igor; aguarde.
+Perguntas abertas comigo (21/12 09h25; confira o PENDENTES-ALBERTO.md, que manda): B22 aprovar as 5 propostas do Plantão das 8h47 (na conversa da tarefa agendada do Plantão); B21 avaliar os mapinhas da Burocracia 1.0.21 nos dois temas (https://was-mirror.webflow.io/travel-requirements); B20 fazer no Designer a troca da capa (Image → Code Embed; passo a passo em backup-webflow/capa-v2-2026-12-21/PASSO-A-PASSO-DESIGNER.md, print antes de apagar, sem Publish); B3 aprovar ou recusar as propostas do Radar; C18 tirar o script wasreportagenshome da home ou deixar. A foto de Oleg e Sophie Bely já foi pedida ao Igor; aguarde.
 
 Fila: primeiro as coisas mais fáceis e rápidas, depois as grandes e complexas. A grande reportagem do Heinz Stücke fica para DEPOIS das outras tarefas (pedido meu de 21/12 00h22).
 Rápidas:
 (1) Se já passou das 17h40 de 21/12: conferir a 2ª rodada do Plantão (tarefa trig_01DfziCKBnMNU37YakTSShhn) e se eu aprovei as propostas das 8h47. Se ainda não passou, deixe para depois das grandes.
-(2) Se eu responder sobre os mapinhas da Burocracia: ajustar numa versão nova (1.0.20 em diante), aplicar e publicar só o espelho, conferir nos 2 temas.
+(2) Se eu responder sobre os mapinhas da Burocracia: ajustar numa versão nova (1.0.22 em diante), aplicar e publicar só o espelho, conferir nos 2 temas.
 (3) Corrigir o redirecionamento quebrado /servicos/burocracia → /servicos/travel-requirements (404 no espelho; a página certa é /travel-requirements).
 (4) Se eu avisar que fiz a troca da capa no Designer: conferir meu print, publicar só o espelho, tirar o script wascapamapaw da home e conferir a capa nas 4 línguas e nos 2 temas.
 Grandes e complexas:
