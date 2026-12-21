@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 477; faltam: 4
-ok Gaujas_ruden_-b5f35401 (1920, 1280)
-ok Gaujas_senleja_Sigulda_1-85e36bc8 (1920, 1280)
-ok Skats_uz_Velnalas_klint_m-b608f2e4 (1920, 1278)
-ok Zvartes_Iezis-3-daaecbc6 (1920, 1278)
-novas: 4 prontas: 625 erros: 0
+lista: 481; faltam: 4
+ok Drei_Schwestern_vom_Garsellikopf-489c31ca (1920, 1080)
+ok F_rstensteig-fc3deade (1920, 1440)
+ok Na_trase_F_rstensteig_-_panoramio__1_-309f69ea (1920, 1272)
+ok Na_trase_F_rstensteig_-_panoramio-97ecf845 (1920, 1272)
+novas: 4 prontas: 629 erros: 0
