@@ -1,0 +1,25 @@
+"""20/12/2026 23h55 (chat WAS Inicial 62): busca fotos livres no Wikimedia Commons para escolher à mão.
+Lê consultas.txt (1 busca por linha), grava resultados.json (título, licença, tamanho, autor) e miniaturas 480 px em mini/.
+Só guarda licenças livres (domínio público, CC0, CC BY, CC BY-SA). Desfazer: apagar esta pasta e o workflow buscar-commons.yml."""
+import json, os, re, urllib.parse, urllib.request, hashlib, time
+UA = 'WAS-buscar-commons/1.0 (https://github.com/Alberto-Andrich/was-mapa-dados; https://worldadventuresociety.org) python-urllib'
+D = os.path.dirname(os.path.abspath(__file__))
+OK = re.compile(r'(public domain|^pd|cc0|cc by(-sa)? [0-9.]+$|cc by(-sa)?$|no restrictions)', re.I)
+def get(u):
+    r = urllib.request.Request(u, headers={'User-Agent': UA})
+    return urllib.request.urlopen(r, timeout=60).read()
+res = []; os.makedirs(os.path.join(D, 'mini'), exist_ok=True)
+for q in [l.strip() for l in open(os.path.join(D, 'consultas.txt'), encoding='utf8') if l.strip()]:
+    u = 'https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'generator': 'search', 'gsrnamespace': 6, 'gsrsearch': q + ' filetype:bitmap', 'gsrlimit': 12, 'prop': 'imageinfo', 'iiprop': 'extmetadata|size|url', 'iiurlwidth': 480, 'iiextmetadatafilter': 'LicenseShortName|Artist|ImageDescription', 'format': 'json'})
+    try: d = json.loads(get(u))
+    except Exception as e: print('erro', q, e); continue
+    for p in (d.get('query', {}).get('pages', {}) or {}).values():
+        ii = (p.get('imageinfo') or [{}])[0]; m = ii.get('extmetadata', {})
+        lic = (m.get('LicenseShortName') or {}).get('value', '')
+        if not OK.search(lic.strip()) or ii.get('width', 0) < 1200: continue
+        k = hashlib.md5(p['title'].encode()).hexdigest()[:10]
+        try: open(os.path.join(D, 'mini', k + '.jpg'), 'wb').write(get(ii['thumburl'])); time.sleep(1)
+        except Exception as e: print('mini', e); continue
+        res.append({'q': q, 'k': k, 't': p['title'], 'lic': lic, 'w': ii.get('width'), 'h': ii.get('height'), 'autor': re.sub('<[^>]+>', '', (m.get('Artist') or {}).get('value', ''))[:120], 'desc': re.sub('<[^>]+>', '', (m.get('ImageDescription') or {}).get('value', ''))[:200]})
+json.dump(res, open(os.path.join(D, 'resultados.json'), 'w', encoding='utf8'), ensure_ascii=False, indent=1)
+print(len(res), 'resultados')

@@ -1,0 +1,25 @@
+# 20/12/2026 23h55 (chat WAS Inicial 62): busca fotos livres no Commons (ferramentas/buscar-commons). Roda quando consultas.txt muda.
+# Desfazer: apagar este arquivo e a pasta ferramentas/buscar-commons.
+name: Buscar Commons
+on:
+  push:
+    branches: [main]
+    paths: ['ferramentas/buscar-commons/consultas.txt']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: buscar-commons
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u ferramentas/buscar-commons/buscar.py
+      - run: |
+          git config user.name "WAS buscar commons"
+          git config user.email "actions@users.noreply.github.com"
+          git add ferramentas/buscar-commons
+          git diff --cached --quiet && exit 0
+          git commit -m "Buscar Commons: $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done; exit 1
