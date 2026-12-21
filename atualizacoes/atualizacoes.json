@@ -1,10 +1,10 @@
 {
- "at": "2026-12-21T03:44:28Z",
+ "at": "2026-12-21T03:54:37Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 3,
+ "hoje": 4,
  "dias": {
-  "2026-12-21": 3,
+  "2026-12-21": 4,
   "2026-12-20": 25,
   "2026-12-19": 86,
   "2026-12-18": 41,
@@ -20,6 +20,14 @@
   "2026-12-08": 1
  },
  "itens": [
+  {
+   "t": "2026-12-21T01:03-03:00",
+   "hora": true,
+   "secao": "Burocracia de viagem",
+   "titulo": "Status do Carnê ATA em cada ficha",
+   "link": "https://was-mirror.webflow.io/",
+   "publicado": false
+  },
   {
    "t": "2026-12-21T00:40-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Mini mapa de Banc d’Arguin voltou a aparecer",
    "link": "https://was-mirror.webflow.io/destinations/banc-d-arguin-national-park",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T20:58-03:00",
-   "hora": true,
-   "secao": "Tema (página 404)",
-   "titulo": "Página \"não encontrada\" legível no tema claro",
-   "link": "https://was-mirror.webflow.io/pagina-inexistente",
    "publicado": true
   }
  ]
