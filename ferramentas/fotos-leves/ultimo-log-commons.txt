@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 489; faltam: 4
-ok Along_the_Mullerthal_Trail__Luxembourg-80ef1df0 (1920, 1270)
-ok Mullerthal_Trail__Luxembourg-27358742 (1920, 1270)
-ok Waldbillig__LU___Tal_der_Schwarzen_Ernz_--_2015_--_4499-d0357744 (1920, 1280)
-ok Waldbillig__LU___Tal_der_Schwarzen_Ernz_--_2015_--_4521-de2fda66 (1920, 1191)
-novas: 4 prontas: 637 erros: 0
+lista: 493; faltam: 4
+ok Autumnal_scene_of_nature_on_the_Gali_ica-2692493e (1920, 1025)
+ok Galichica_pogled_2013-f6225960 (1920, 1133)
+ok Ljubanishta_od_Galicica-65fad9ef (1920, 1080)
+ok Panorama_View_of_Ohrid_and_Prespa_Lakes_from_top_of_Galicica-863e9b88 (1920, 1028)
+novas: 4 prontas: 641 erros: 0
