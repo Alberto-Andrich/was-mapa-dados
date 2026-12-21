@@ -40,6 +40,12 @@ Gerador em `gerador/` (copiado do da África: `build.py` com região Europa e co
 - Fatos: PN 1932 (doação do Muckross Estate por Bourn e Vincent em memória de Maud, morta em 1929; Bourn Vincent Memorial Park ~4.300 ha); hoje 10.289 ha; reserva da biosfera 1981 (1982 no Lonely Planet); único rebanho nativo de veado-vermelho; maior carvalhal antigo e teixal de Reenadinna; Ladies View (1861, rainha Vitória); Torc ~20 m; Ross Castle séc. XV. EUA nível 1 (20/3/2026). Irlanda fora do Schengen.
 - Conferido no espelho (Chrome) ~08h45: PT/EN/ES/FR 200; capa do Worker; 0 fotos do CDN no corpo; mini mapa; escuro e claro 44 textos, 0 baixos. Tema de volta no escuro.
 
+## Kosovo: Parque Nacional Bjeshkët e Nemuna (Prokletije, garganta de Rugova), 21/12 (chat 66)
+- Item `6b291299d9cc940197d0a434`, slug `bjeshket-e-nemuna-national-park`, 4 línguas, ícone parque nacional, `e63.py` (corpo normal, sem modo alerta: EUA nível 2 no país e nível 3 só no norte, longe do parque), semáforo jun.–set. Alerta `["xk"]`. Fila `e63-bjeshket-e-nemuna.json`.
+- Texto neutro sobre o status (dica 175): independência declarada em 2008, a Sérvia não reconhece, reconhecimento varia; nomes em albanês e sérvio (Peja/Peć, Gjeravica/Đeravica, Deçan/Dečani). Aviso prático: quem entra no Kosovo por outro país pode ser barrado ao seguir para a Sérvia (state.gov).
+- Foto `Die Gryka e Rugovës ist eine 25 Kilometer lange Schlucht bei Peja, Kosovo - panoramio.jpg`, Martin Furtscheg, CC BY 3.0; capa `Die_Gryka_e_Rugov_s_ist_eine_25_Kilometer_lange_Schlucht_bei-af34361f`. Não usadas: `Bjeshk_t_e_Nemuna_National_Park_-_Rugova_Valley-6142565a` (lago na floresta, Mike Norton), `Maja_e_Gjeravic_s__De_an-5f4dfcd1` (lago de Gjeravica), `Arian_muhaxhiri_photography__1__Gjeravica-66b66bf` (riacho com caminhantes). Busca `perfil-cs-xk-*`.
+- Fatos e "depende da fonte": lei de 13/12/2012 (anúncio da AMMK em 24/12/2012: 62.488 ha; Wikipedia: 63.028 ha); de 500 a 2.656 m (Gjeravica, "segunda mais alta" do Kosovo em algumas fontes: o texto não diz a posição); lago de Gjeravica ~2.200 m; >1.000 plantas; proposta de proteção em 2003; Visoki Dečani UNESCO 2004. EUA nível 2 (25/8/2026).
+
 ## Próximos
 Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia e Herzegovina, Bulgária, Dinamarca…
 
@@ -94,4 +100,4 @@ Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia 
 - Conferido no espelho (Chrome): escuro e claro 110 textos, 0 baixos; capa do Worker; 0 fotos do CDN no corpo; mini mapa; EN/ES/FR 200. Tema de volta no escuro.
 
 ## Próximos (depois do chat 65)
-Kosovo, Letônia, Liechtenstein, Lituânia, Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
+Letônia, Liechtenstein, Lituânia, Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
