@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-21T00:36+00:00",
+ "gerado": "2026-12-21T04:47+00:00",
  "status": {
-  "sd-sci": "ok 46 de 60",
-  "sd-env": "ok 26 de 60",
+  "sd-sci": "ok 45 de 60",
+  "sd-env": "ok 25 de 60",
   "conv": "ok 7 de 25",
-  "mongabay": "ok 21 de 32",
+  "mongabay": "ok 22 de 32",
   "mongabay-br": "ok 5 de 20",
   "indepth": "ok 0 de 10",
   "deeperblue": "ok 23 de 30",
@@ -16,10 +16,34 @@
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 0 de 15",
   "explorersweb": "ok 19 de 63",
-  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
+  "gripped": "ok 10 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "c1b69970d9",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Apply Now to Get Funding for Your Next Climbing Trip | John Lauchlan Award",
+   "link": "https://gripped.com/news/apply-now-to-get-funding-for-your-next-climbing-trip-john-lauchlan-award/",
+   "data": "2026-12-21T04:01:57+00:00",
+   "desc": "Canadians can apply now to receive funding from the John Lauchlan Award for climbs taking place in 2027 The post Apply Now to Get Funding for Your Next Climbing Trip | John Lauchlan Award appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
+   "id": "60a7c2cba1",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "In memoriam: 94 lives devoted to nature",
+   "link": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/",
+   "data": "2026-12-21T01:36:55+00:00",
+   "desc": "2026 was another year of notable losses in conservation. They range from the world famous like Raoni Metuktire, Birutė Galdikas, Peter Raven, and Ted Turner to the less well known, like Justin Claude Rakotoarisoa, Marcilene Liana Guajajara, Mona Khalil, and Filip Damen. Some, like Lydia Möcklinghoff and Alexine Keuroghlian spent decades primarily studying a single […]",
+   "img": ""
+  },
   {
    "id": "b3cc69ac0c",
    "feed": "gripped",
@@ -906,18 +930,6 @@
    "link": "https://theconversation.com/nz-companies-have-big-climate-ambitions-how-many-match-what-science-demands-298965",
    "data": "2026-12-16T22:36:10+00:00",
    "desc": "New research explores why some of NZ’s largest companies embrace ambitious emissions reduction targets while others are reluctant to commit to them.",
-   "img": ""
-  },
-  {
-   "id": "515b14b57d",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Jakob Schubert Talks About His Send of DNA 5.15d",
-   "link": "https://gripped.com/news/jakob-schubert-talks-about-his-send-of-dna-5-15d/",
-   "data": "2026-12-16T20:15:10+00:00",
-   "desc": "A new 4K video of Schubert's 5.15d ascent has been released with his added full commentary The post Jakob Schubert Talks About His Send of DNA 5.15d appeared first on Gripped Magazine .",
    "img": ""
   },
   {
@@ -1950,18 +1962,6 @@
    "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
    "data": "2026-12-10T05:05:00+00:00",
    "desc": "Explanation: There are 300 million stars in the full resolution version of this image from the Galactic Center . It is one of the first seven images from NASA 's Roman Space Telescope released this week . After its launch in August 30, 2026 , Roman completed its three-month journey to L2, an Earth-Sun Lagrange point . The first images , obtained during its commissioning phase, showcase its remarkable capabilities. Fo",
-   "img": ""
-  },
-  {
-   "id": "96f60b594c",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm",
-   "data": "2026-12-10T03:10:07+00:00",
-   "desc": "An expedition to the Mariana Trench has uncovered evidence of the deepest explosive underwater volcanic eruptions ever recorded. Scientists discovered volcanic rocks in an unexpected location where conditions are generally considered unfavorable for magma formation.",
    "img": ""
   },
   {
