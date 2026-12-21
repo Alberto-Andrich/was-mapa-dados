@@ -8,7 +8,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
-| 27 | A | 21/12 17h55 | Home mais leve (aprovado 17h02): as Collection Lists "destinos-home" e "livros-pool" têm 100 itens cada (~180 KB de HTML em toda visita), mas os scripts já montam tudo pelo Worker. | No Designer, na Home: selecionar cada uma das 2 Collection Lists → engrenagem (Settings) → Limit items = 1 → Save; NÃO clicar em Publish; avisar o Claude (ele publica só o espelho e confere). Passo a passo no chat 70 e em backup-webflow/html-leve-2026-12-21/LEIA.md. |
+| 27 | A | 21/12 17h28 | Home mais leve (aprovado 17h02): as Collection Lists "destinos-home" e "livros-pool" têm 100 itens cada (~180 KB de HTML em toda visita), mas os scripts já montam tudo pelo Worker. | No Designer, na Home: selecionar cada uma das 2 Collection Lists → engrenagem (Settings) → Limit items = 1 → Save; NÃO clicar em Publish; avisar o Claude (ele publica só o espelho e confere). Passo a passo no chat 70 e em backup-webflow/html-leve-2026-12-21/LEIA.md. |
 
 ## Resolvidas
 
