@@ -152,5 +152,15 @@ Luxemburgo, Macedônia do Norte, Moldávia, Mônaco, Montenegro, Noruega, Paíse
 - Fatos: reserva de 1976 (Rainier III; ~33 ha até 600 m), Spélugues 1986 (1,9 ha, coral vermelho), Ramsar 918 desde 20/8/1997 (23 ha), posidônia ~14 ha, gestão AMPN, área marinha educativa 2019. EUA nível 2 (28/5/2025, terrorismo e protestos).
 - Falta (depois do Worker): publicar o espelho, conferir nos 2 temas, EN/ES/FR 200.
 
-## Próximos (depois do chat 68; próximo gerador e72)
-Montenegro, Noruega, Países Baixos, Polônia (Białowieża), Reino Unido, República Tcheca, Romênia…
+## Montenegro: Durmitor, 21/12 (chat 68), NÃO publicado
+- Item `6b295b96c2472753ae7df216`, slug `durmitor-national-park`, ícone parque nacional, `e72.py`. Alerta `["me"]`. Fila `e72-durmitor.json` (gravar ~14h05; conferido igual nas 4 línguas). Sem Foto principal (FOTOW no destinos-atlas-1.0.6).
+- Foto `Durmitor - Mali meded and Crno jezero.jpg`, Mercy (Commons), CC BY-SA 3.0; capa `Durmitor_-_Mali_meded_and_Crno_jezero-406a6527`. Candidatas: `Durmitor_National_Park_in_Montenegro_01-620d60fb` (casas de madeira), `2025-07-12_View_from_the_trail_to_Jablan_Lake_1-b00fd8d4`, `Durmitor_-_Bobotov_kuk-34e1e8d2`. Categoria `Durmitor National Park` (200 arquivos).
+- Fatos: parque 1952, ~39.000 ha, 500–2.523 m, 48 picos > 2.000 m, UNESCO 1980 (ajuste 2005), biosfera do Tara 1976, cânion ~1.300 m, ponte Đurđevića Tara 1940 (arco explodido em 1942). EUA nível 1 (27/8/2026).
+
+## Noruega: Jotunheimen, 21/12 (chat 68), NÃO publicado
+- Item `6b295d05ba7fb6bd68d53771`, slug `jotunheimen-national-park`, ícone parque nacional, `e73.py`. Alerta `["no"]`. Fila `e73-jotunheimen.json`. Sem Foto principal (FOTOW).
+- Foto `Besseggen above Gjende.jpg`, Silverkey (Mickaël Delcey), CC BY-SA 4.0; capa `Besseggen_above_Gjende-1275b287`. Candidatas: `Bessvatnet-Besseggen-Gjende-c2c68123`, `Besseggen_Ridge__Norway__14679689190_-4d29fade`, `Besseggen_ridge-70c4c5bd`. Categoria `Besseggen` (70).
+- Fatos: parque dez./1980, 1.151 km², Galdhøpiggen 2.469 m, 250+ picos > 1.900 m, Besseggen ~14 km 6–8 h com o barco Gjendesheim–Memurubu (20 min), Peer Gynt 1867. EUA nível 1 (6/7/2026).
+
+## Próximos (depois do chat 68; próximo gerador e74)
+Países Baixos, Polônia (Białowieża), Reino Unido, República Tcheca, Romênia…
