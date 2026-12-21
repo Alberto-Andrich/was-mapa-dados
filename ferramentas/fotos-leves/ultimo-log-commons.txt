@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 461; faltam: 4
-ok Lac_Blanc__Pralognan__2019__1_-97c51e46 (1920, 1079)
-ok Reflet_du_col_du_Soufre_2819m__dans_le_lac_Blanc_2429m___1_-bc418a3f (1920, 1079)
-ok Vanoise_National_Park_2023-51a97b35 (1920, 1280)
-ok Vanoise_National_park__France__July_18__2016_-95f620f3 (1920, 1280)
-novas: 4 prontas: 609 erros: 0
+lista: 465; faltam: 4
+ok Aggtelek_-_Baradla-b1372010 (1920, 1285)
+ok Baradla_Cave_Vass-8ca85b69 (1920, 915)
+ok Baradla_barlang_-_panoramio-5c173f00 (1920, 1280)
+ok Giant_s_Hall_Baradla_cave__Hungary__-_panoramio-81ff7ab3 (1920, 1280)
+novas: 4 prontas: 613 erros: 0
