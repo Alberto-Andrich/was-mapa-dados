@@ -1,25 +1,61 @@
 {
- "gerado": "2026-12-21T05:58+00:00",
+ "gerado": "2026-12-21T12:52+00:00",
  "status": {
-  "sd-sci": "ok 45 de 60",
+  "sd-sci": "ok 44 de 60",
   "sd-env": "ok 25 de 60",
   "conv": "ok 7 de 25",
   "mongabay": "ok 21 de 32",
   "mongabay-br": "ok 5 de 20",
   "indepth": "ok 0 de 10",
   "deeperblue": "ok 23 de 30",
-  "divemag": "ok 7 de 10",
+  "divemag": "ok 5 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
   "nasa-iotd": "ok 6 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 0 de 15",
-  "explorersweb": "ok 19 de 63",
+  "explorersweb": "ok 20 de 63",
   "gripped": "ok 10 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "ff2ba6cd0a",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Top 10 Expeditions of 2026: #10 - New Route on Peru's Hardest Peak",
+   "link": "https://explorersweb.com/top-10-expeditions-of-2026-10-new-route-on-perus-hardest-peak/",
+   "data": "2026-12-21T08:00:57+00:00",
+   "desc": "A small team set a new route on Chacraraju West, a peak so notorious that one climber said it would take \"siege or suicide, or perhaps both,\" to summit it.",
+   "img": ""
+  },
+  {
+   "id": "42e4a60c42",
+   "feed": "deeperblue",
+   "fonte": "DeeperBlue",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "PSS Launches Updated MyPSS App",
+   "link": "https://www.deeperblue.com/pss-launches-updated-mypss-app/",
+   "data": "2026-12-21T06:00:00+00:00",
+   "desc": "Professional Scuba Schools Worldwide (PSS) has announced the launch of the latest version of its MyPSS App for instructors, dive centers and recreational divers.",
+   "img": ""
+  },
+  {
+   "id": "396ce43e31",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Taiwan’s ‘Forest Grandma,’ 83, runs for office to save an urban woodland",
+   "link": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland/",
+   "data": "2026-12-21T05:41:16+00:00",
+   "desc": "In southwestern Taiwan’s Ciaotou district, an 83-year-old former factory worker is running for office to save a 154-hectare (380-acre) urban forest from destruction, reports contributor Aylin Ho for Mongabay. Chiang Huang-nu, locally known as “Forest Grandma,” has for decades worked at the historic Ciaotou Sugar Refinery located north of the Kaohsiung city center. She’s also […]",
+   "img": ""
+  },
   {
    "id": "ac9e7a3356",
    "feed": "nasa-news",
@@ -870,18 +906,6 @@
    "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
    "data": "2026-12-17T05:05:00+00:00",
    "desc": "Explanation: Do you make a wish when you see a shooting star? You could have made about fifty wishes per hour when the Geminids meteor shower peaked this year on the night of December 13. This composite image was taken in Torraño , Spain , one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approachin",
-   "img": ""
-  },
-  {
-   "id": "f68a9f8a52",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "In logged forests, leaving nature alone may be better for the birds, Borneo study shows",
-   "link": "https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/",
-   "data": "2026-12-17T03:30:52+00:00",
-   "desc": "There’s more than one way to restore a selectively logged tropical forest. From “active” techniques that involve planting trees and clearing woody vines that might slow their growth, to allowing degraded areas to regenerate naturally (“passive”), an array of techniques have been tried and tested. However, new research from Malaysian Borneo suggests these contrasting approaches […]",
    "img": ""
   },
   {
@@ -1890,54 +1914,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261209060225.htm",
    "data": "2026-12-10T12:52:44+00:00",
    "desc": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor. The planet will likely remain hidden from transit observations for decades, offering surprising clues about how giant planets form and migrate.",
-   "img": ""
-  },
-  {
-   "id": "5988b14870",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Our obsession with perfect sleep may be what’s keeping us awake",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm",
-   "data": "2026-12-10T12:14:59+00:00",
-   "desc": "A fascinating exploration of 3,000 years of sleep history uncovers bizarre remedies, dangerous treatments, and surprising myths that challenge our assumptions about how humans should sleep. Researchers reveal that our ancestors struggled with insomnia just as we do today, offering a reassuring perspective on our modern obsession with perfect sleep.",
-   "img": ""
-  },
-  {
-   "id": "612c3bde8b",
-   "feed": "divemag",
-   "fonte": "DIVE Magazine",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Roman wreck off Croatia reveals cargo of 350 North African amphorae",
-   "link": "https://divemagazine.com/scuba-diving-news/late-roman-shipwreck-scedro-croatia-350-amphorae",
-   "data": "2026-12-10T11:32:00+00:00",
-   "desc": "A survey off Šćedro has mapped around 350 North African amphorae, giving archaeologists a provisional fourth-century date for the Croatian wreck. The post Roman wreck off Croatia reveals cargo of 350 North African amphorae appeared first on DIVE Magazine .",
-   "img": ""
-  },
-  {
-   "id": "54903e642d",
-   "feed": "divemag",
-   "fonte": "DIVE Magazine",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "QUIZ: Sea Anemones",
-   "link": "https://divemagazine.com/quizzes/quiz-sea-anemones",
-   "data": "2026-12-10T09:00:00+00:00",
-   "desc": "How much do you know about the fascinating world of sea anemones? Put your marine wildlife knowledge to the test […] The post QUIZ: Sea Anemones appeared first on DIVE Magazine .",
-   "img": ""
-  },
-  {
-   "id": "2bb726cb91",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Beneath The Sea Expo In 2027 Canceled; Organizers Encourage Visitors and Exhibitors to Attend Scuba Show in Atlantic City Instead",
-   "link": "https://www.deeperblue.com/beneath-the-sea-expo-in-2027-canceled-organizers-encourage-visitors-and-exhibitors-to-attend-scuba-show-in-atlantic-city-instead/",
-   "data": "2026-12-10T06:00:00+00:00",
-   "desc": "The 2027 Beneath the Sea show will no longer be taking place, and the Scuba Show in Atlantic City, New Jersey will now be the main US East Coast consumer event for underwater enthusiasts.",
    "img": ""
   },
   {
