@@ -1,0 +1,5 @@
+/* WAS sem-ampliar 1.0.0 (wassemampliar) (21/12/2026, chat 70): código que ficava escrito no footer dos modelos Perrengues e Grandes exploradores (código de página do modelo), agora no Worker para cada página ficar mais leve. Conteúdo igual. Nunca editar: fazer versão nova. Desfazer: colar de volta backup-webflow/html-leve-2026-12-21/modelos/.
+ * Histórico (comentários que estavam no código):
+ * wassemampliar 1.0.0, item 50, 05/12/2026: foto pequena do corpo nao e ampliada mais de 1,5x (fica nitida, centralizada). Desfazer: apagar este bloco.
+ */
+(function(){function f(i){var w=i.getBoundingClientRect().width;if(!i.naturalWidth||!w)return;if(i.naturalWidth*1.5<w){i.style.maxWidth=Math.round(i.naturalWidth*1.5)+'px';i.style.marginLeft='auto';i.style.marginRight='auto';i.style.display='block'}}function all(){document.querySelectorAll('.dw-img').forEach(f)}document.addEventListener('load',function(e){var t=e.target;if(t.classList&&t.classList.contains('dw-img'))f(t)},true);window.addEventListener('load',all);setTimeout(all,2500)})();
