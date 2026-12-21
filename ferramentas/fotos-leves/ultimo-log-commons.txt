@@ -1,8 +1,7 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 517; faltam: 4
-ok Kwelder_Schiermonnikoog_Oostpunt_Karrepad_Balg_Oosterstrand-d7d240ca (1920, 1440)
-ok Schiermonnikoog__51160859387_-2032dcb2 (1920, 1080)
-ok Schiermonnikoog_-_De_Oorsprong-4292f0c1 (1920, 1280)
-ok Schiermonnikoog-Noordzeestrand-a70b4a26 (1920, 1440)
-novas: 4 prontas: 665 erros: 0
+lista: 520; faltam: 3
+ok 7241_June_2021_in_Bia_owie_a_Forest-74032223 (1920, 1280)
+ok Bialowieza_strikte_reservaat_-_Bielowieza_strict_reserve_-_d-33c06a24 (1920, 1214)
+ok Bia_owieski_Park_Narodowy_0100_01-d930c844 (1920, 1280)
+novas: 3 prontas: 668 erros: 0
