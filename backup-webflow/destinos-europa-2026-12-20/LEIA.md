@@ -184,5 +184,10 @@ Luxemburgo, Macedônia do Norte, Moldávia, Mônaco, Montenegro, Noruega, Paíse
 - Foto `Brama Pravčicka, Pravčická brána (26).jpg`, MOs810, CC BY 4.0; capa `Brama_Prav_icka__Prav_ick__br_na__26_-42f8733c`. Candidatas: `Prebisch-Tor-999412e6` (CC0), `Luftbild_Prebischtor_01-98632722` (aérea), `Brama_Prav_icka__Prav_ick__br_na__10_-b0f19079` (trilha queimada). Categoria `Pravčická brána` (37); as do parque vêm vazias.
 - Fatos: parque 1/1/2000, ~80 km², arco 26,5 m de vão / 16 m, Ninho do Falcão 1881, proibido andar no arco desde 1982, incêndio de 7/2022 (>1.000 ha). Não é mais o parque mais novo do país (Křivoklátsko, 2022): o texto não diz isso. EUA nível 1 (8/1/2026).
 
-## Próximos (depois do chat 68; próximo gerador e78)
-Romênia…
+## Romênia: Retezat, 21/12 (chat 69), NÃO publicado
+- Item `6b296870c76430aaa849de70`, slug `retezat-national-park`, ícone parque nacional, `e78.py`. Alerta `["ro"]`. Fila `e78-retezat.json`. Sem Foto principal (FOTOW em `v1/home/destinos-atlas-1.0.7.js`, que substitui o 1.0.6 no rodapé da Home quando o Worker voltar).
+- Foto `Muntii Retezat 02.jpg`, Gugalcrom123, CC BY-SA 4.0; capa `Muntii_Retezat_02-a85afc9f` (vale com pinheiros-anões e crista de granito). Candidatas: `Retezat_Mountain_-_Bucura_Lake_02-95c1f8b5` (Thalpha, CC BY 3.0; Bucura com neblina e uma camurça), `Muntii_Retezat_03-a849f49e`, `Retezat_National-38193f3e`. Só a categoria `Retezat National Park` tem arquivos (14); `Bucura Lake`, `Peleaga Peak`, `Zănoaga Lake` e `Retezat Mountains` vêm vazias.
+- Fatos: parque 1935 (primeiro do país), 38.047 ha, Peleaga 2.509 m, ~80 lagos glaciais, Bucura ~2.040 m (maior), Zănoaga 29 m (mais fundo), biosfera UNESCO 1979, Gemenele, administração 1999, lei 2000. Acesso Cârnic (trem a Ohaba de sub Piatră) e Gura Apei. Ursos na segurança. EUA nível 1 (14/10/2025).
+
+## Próximos (depois do chat 69; próximo gerador e79)
+Rússia (nível 4: modo alerta, e53.py), San Marino, Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta), Vaticano…
