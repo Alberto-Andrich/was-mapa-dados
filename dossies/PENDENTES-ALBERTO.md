@@ -8,6 +8,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
+| 32 | Alta | 21/12 20h43 | Home: trocar a linha do mosaico (wasmosaico-1.0.5, 47 KB por visita do CDN) pela linha do Worker, no Code Embed da seção Galerias (Designer) | Seguir o passo a passo do chat 70 e avisar "feito" |
 
 ## Resolvidas
 
