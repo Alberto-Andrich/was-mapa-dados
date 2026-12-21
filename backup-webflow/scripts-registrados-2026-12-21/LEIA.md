@@ -20,3 +20,8 @@ Pedido do Alberto: "Leve os outros scripts ao worker... Sempre faça backup ante
 - Home: set_page_scripts com a lista antiga.
 - Páginas: colar de volta os arquivos `*-antes.html`.
 - Depois, publicar só o espelho.
+
+## Modelos (21/12, 20h40)
+- Antes: `modelos-scripts-antes.json` (destinations, explorers, aventureiros, historic e films).
+- Depois: os mesmos scripts, na mesma ordem, trocados pelas cópias do Worker (ids novos, terminados em "w"): wasmapatelacheiaw 1.1.0, wasmapatoquew 1.0.12, wasaudiosnaspaginasw 1.0.0, wasmapasfrw 1.0.0, wasancorasw 1.0.0, waslivrobotoes101w 1.0.1, wasparalerfrw 1.0.1, avfundow 1.1.0. O conteúdo é idêntico, e o integrity confere com o dos originais hospedados.
+- Desfazer: set_page_scripts com a lista do JSON e publicar só o espelho.
