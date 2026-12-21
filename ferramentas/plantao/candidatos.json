@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-21T21:35+00:00",
+ "gerado": "2026-12-21T21:38+00:00",
  "status": {
   "sd-sci": "ok 49 de 60",
   "sd-env": "ok 33 de 60",
@@ -10,7 +10,7 @@
   "deeperblue": "ok 24 de 30",
   "divemag": "ok 7 de 10",
   "scubadiving": "ok 0 de 10",
-  "nasa-news": "ok 10 de 10",
+  "nasa-news": "ok 9 de 10",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
   "nasa-iotd": "ok 6 de 60",
   "nasa-apod": "ok 11 de 30",
@@ -606,18 +606,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
    "data": "2026-12-19T04:11:40+00:00",
    "desc": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide. Researchers at UC Riverside discovered that male honeybees produce protective acids in their seminal fluid to prevent the spread of Nosema, a parasite that damages the gut and can cause bees to starve from the inside out.",
-   "img": ""
-  },
-  {
-   "id": "5e09d106f5",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
-   "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
-   "data": "2026-12-19T03:21:02+00:00",
-   "desc": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due […]",
    "img": ""
   },
   {
