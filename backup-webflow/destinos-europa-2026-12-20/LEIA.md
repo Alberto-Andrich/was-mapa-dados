@@ -202,5 +202,10 @@ Luxemburgo, Macedônia do Norte, Moldávia, Mônaco, Montenegro, Noruega, Paíse
 - Foto `Banjska stena - Tara 01.jpg`, Gorana Gomirac (VMRS), CC BY-SA 4.0; capa `Banjska_stena_-_Tara_01-6d31732f`. Candidatas: `Vidikovac_Banjska_stena_i_pogled_na_jezero_Peru_ac_i_kanjon_-3c55cb7a` (panorâmica 2,5:1), `Vidikovac_Banjska_stena__Nacionalni_park_Tara-7e81b374`, `Peru_ac-a7d80361` (represa). Categoria boa: `Perućac Lake` (60); `Tara National Park`, `Tara (mountain)` e `Banjska stena` vêm vazias.
 - Fatos: parque 7/1981, 249,92 km² (ampliado 2015, era 191,75), Kozji rid (Zvijezda) 1.591 m, 10 mirantes, ~60 ursos (2019), abeto de Pančić (1875), represa de Bajina Bašta 1966. EUA nível 2 (27/8/2026, crime).
 
-## Próximos (depois do chat 69; próximo gerador e81)
+## Eslovênia: Parque Nacional Triglav, 21/12 (chat 69), NÃO publicado
+- Item `6b296ed2f4c5ddee8f4da33d`, slug `triglav-national-park`, ícone parque nacional, `e81.py`. Alerta `["si"]` (a Eslovênia já tinha postojna-cave e skocjan-caves). Fila `e81-triglav.json`. Sem Foto principal (FOTOW em `destinos-atlas-1.0.7.js`).
+- Foto `Autumn at Bohinj lake.jpg`, Dreamy Pixel, CC BY 4.0; capa `Autumn_at_Bohinj_lake-87540c01`. Candidatas: `Bovec_Trenta_Razor_und_Triglav_17072018_3960-81a0166d` (Jaritz), `Autumn_in_the_valley_of_the_seven_lakes_in_Julian_Alps-b519be82`, `Triglav__44564226025_-2069a7ed`. Categorias boas: `Triglav National Park`, `Triglav`, `Lake Bohinj`, `Triglav Lakes Valley`, `Vintgar Gorge`.
+- Fatos: arrendamento do Vale dos Lagos 1924, parque 1961, forma atual 1981 (838 km²), ~880 km² desde 2010 (4% do país), Triglav 2.864 m, Kredarica 2.515 m, biosfera Alpes Julianos 2003. EUA nível 1 (15/5/2026).
+
+## Próximos (depois do chat 69; próximo gerador e82)
 Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta), Vaticano…
