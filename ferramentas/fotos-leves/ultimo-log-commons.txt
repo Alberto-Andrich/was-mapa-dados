@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 437; faltam: 4
-ok NP_001_nacionalni_park_sutjeska_trnovacko_jezero_i_maglic-c1640b45 (1920, 1275)
-ok Peru_ica_u_magli-3ddc2273 (1920, 1182)
-ok _______2-45d1b77c (1920, 1281)
-ok _________2-9e9957de (1920, 1187)
-novas: 4 prontas: 585 erros: 0
+lista: 441; faltam: 4
+ok Image_7_Rila_lakes_-_Bliznaka_and_Haramiata_Peak-6ad24d6b (1920, 1253)
+ok Lakes_of_Musala-bbb16d68 (1920, 1280)
+ok _______________-31e0da3d (1920, 1222)
+ok _______________________________-6874564b (1920, 1280)
+novas: 4 prontas: 589 erros: 0
