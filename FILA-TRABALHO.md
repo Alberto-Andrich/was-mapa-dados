@@ -119,3 +119,8 @@ O que ainda precisa de um assistente quando houver vaga. O limite é de 20 traba
 ## Pedido do Alberto (18/12/2026, 09h35): para depois
 - **Doações e campanhas no site**, além dos planos de membro apoiador: a pessoa poder doar (doação avulsa) e apoiar campanhas específicas.
 - Estudar como operacionalizar isso dentro do próprio site (meio de pagamento, recibo, página de campanha com meta e andamento, 4 línguas). Trazer opções para o Alberto decidir.
+
+- (20/12 23h19, pedido do Alberto, sem prioridade) Guia completo sobre o Carnê ATA (para quem sai do Brasil: como tirar na CNI/Receita, custos, garantia, lista de bens, carimbos, devolução, países e usos aceitos, eATA digital até 2028, drones). Ligar nos dois sentidos com a Burocracia de viagem (bloco #equipamento da burocracia-1.0.10 e resumo nas fichas).
+- (20/12 23h19) Burocracia: depois, status por país do Carnê ATA nas fichas (aceita? para quais usos?), a partir da lista oficial da ICC/WCO.
+- (20/12 23h18) Card da Burocracia em Outros serviços está sem foto (img vazio no outros-servicos): escolher uma imagem (Worker).
+- (20/12 23h11) Burocracia: países pintados também na vista Globo (hoje só no Plano).
