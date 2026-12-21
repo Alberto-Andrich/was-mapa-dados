@@ -42,3 +42,4 @@ https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b12d535b60de64df0f2
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b1aac01a23b02c254b1b1f1_wasmapatoque-1.0.12.js
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b095c28e72928fe84a49808%2Fwasidiomascss-1.0.0.js
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b095c288ab6cc6fb1061683%2Fwasidiomas-1.0.0.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b12d4fdb60de64df0f23a7f_wasmosaicolivros-1.2.5.js
