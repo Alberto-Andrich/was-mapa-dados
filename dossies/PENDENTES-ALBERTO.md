@@ -9,10 +9,12 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
 | 3 | B | 20/12 17h03 | Rotina do Radar: vai propor até 4 assuntos novos (inclui o corte dos dias gratuitos nos parques dos EUA, 16/12). A 1ª rodada (17h05) foi cancelada sozinha; disparada de novo às 18h23. | Aprovar ou recusar as propostas quando chegarem |
-| 19 | B | 21/12 01h42 | Capa v2 da home: Mapa da aventura com os símbolos e cores de cada camada (vulcões, naufrágios, cavernas, cumes, baleias etc.). Imagens enviadas no chat 64 (v2-1600.jpg e v2-zoom.jpg); já no Worker (v1/home/mapa-capa-v2-*.webp), nada trocado no site. | Aprovar (eu registro capa-mapa 1.1.0 no espelho e preparo o passo a passo do Designer) ou pedir ajustes |
+| 20 | B | 21/12 02h05 | Capa v2 já no espelho (script wascapamapaw 1.1.0, preload e og:image trocados). Falta a troca no Designer: elemento Image da capa por Code Embed (passo a passo em backup-webflow/capa-v2-2026-12-21/PASSO-A-PASSO-DESIGNER.md, mostrado no chat 64) | Fazer o passo a passo quando puder (print antes de apagar) e avisar; não clicar em Publish |
 | 18 | C | 21/12 00h35 | Home: o script wasreportagenshome (faixa de Grandes reportagens, de 29/11) foi corrigido (1.1.8), mas a faixa dele fica escondida porque o rodízio das capas 2.x já põe uma Grande reportagem no topo. | Responder: tirar o script da home (mais leve) ou deixar como está |
 
 ## Resolvidas
+
+- 19 (21/12 01h55): "Capa aprovada". Capa v2 registrada no espelho (wascapamapaw 1.1.0), preload da home e og:image (home e report-an-error) para a v2; publicado e conferido 02h03.
 
 - 16 (21/12 00h22): o Alberto foi dormir e pediu que a grande reportagem do Heinz Stücke fique para DEPOIS das outras tarefas da fila (deixa de ser 1ª prioridade). Está no fim da fila do chat 63.
 
