@@ -89,7 +89,10 @@
      ],
      "alt": "Image d’illustration : une musaraigne du genre Sorex"
     }
-   }
+   },
+   "img": "187348d20a",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sorex_cinereus%2C_Harwich%2C_Chatham%2C_Ontario%2C_Canada_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_credito": "Original: rpoort; this edit: MPF, Wikimedia Commons, CC BY 4.0"
   },
   {
    "id": "98fc9243c5",
@@ -133,7 +136,10 @@
      ],
      "alt": "Image d’illustration : l’Everest"
     }
-   }
+   },
+   "img": "98fc9243c5",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
   },
   {
    "id": "c2511438a5",
@@ -629,7 +635,10 @@
      ],
      "alt": "Image d’illustration : Camp Century, au Groenland"
     }
-   }
+   },
+   "img": "60a6087441",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/1/17/Camp_Century_layout_color.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_credito": "Zygerth, Wikimedia Commons, CC BY-SA 4.0"
   },
   {
    "id": "40fe21ecc3",
@@ -797,7 +806,11 @@
       "Le résultat confirme que les poissons perçoivent bien plus qu’on ne le pensait sur ceux qui entrent dans leur milieu."
      ]
     }
-   }
+   },
+   "img": "5f1627b64b",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg/1920px-Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "W.Strickling, Wikimedia Commons, CC BY-SA 4.0"
   },
   {
    "id": "f6aa6395ef",
