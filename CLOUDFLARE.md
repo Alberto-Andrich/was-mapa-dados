@@ -28,6 +28,7 @@ A solução definitiva escolhida pelo Alberto: a Cloudflare serve os mesmos arqu
   `workers_dev: true` mantém o endereço .workers.dev ligado a cada build.
 - `.assetsignore`: o que NÃO é publicado: `.git`, `.github`, `fontes` (atalho para as fontes brutas, que ficam fora do repositório),
   `src`, `dev`, `ferramentas`, `revisao`, `wrangler.jsonc`, `.assetsignore`, `node_modules`.
+  Desde 21/12/2026 13h15 (chat 68, autorizado pelo Alberto): também `backup-webflow` e `hemeroteca`. O repositório chegou a 20.061 arquivos publicáveis (limite 20.000 do plano gratuito) e todos os builds falharam de 21/12 10h15 até a correção. Essas pastas são só de trabalho (o site só usa v1/ e i18n/). Contagem: `git ls-files | grep -vE '^(\.github|fontes|src|dev|ferramentas|revisao|worker|node_modules|backup-webflow|hemeroteca)/' | wc -l`.
 - `_headers`: libera o acesso do site aos dados (CORS):
   ```
   /*
