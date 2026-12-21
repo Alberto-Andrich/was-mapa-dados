@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 497; faltam: 4
-ok 2025_Dwejra_coast-6f187b56 (1920, 1371)
-ok Dwejra_Bay__Gozo__Malta__48264341621_-7a130915 (1920, 1280)
-ok Dwejra_coast_2025-05-02-2ac3e2b1 (1920, 1218)
-ok Inland_Sea_Dwejra_on_Gozo-1fdba12 (1920, 1551)
-novas: 4 prontas: 645 erros: 0
+lista: 501; faltam: 4
+ok Lunca_R_utului_la_Orheiul_Vechi-a66530ca (1920, 1280)
+ok Manastirea_de_pe_stinca_Orheiul_Vechi-3d2234b5 (1920, 1272)
+ok Old_Orhei_Moldova-2a9c423a (1920, 1280)
+ok Old_Orhei_dramatic_landscape-efa8df11 (1920, 1280)
+novas: 4 prontas: 649 erros: 0
