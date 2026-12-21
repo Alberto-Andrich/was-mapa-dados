@@ -26,6 +26,7 @@ Gerador em `gerador/` (copiado do da África: `build.py` com região Europa e co
 - Item `6b290a19d21d67de9e51dba0`, slug `vanoise-national-park`, 4 línguas, ícone parque nacional, `e60.py` (corpo normal; 1º destino francês do site), semáforo jul.–set. (inverno, jun. e out. intermediários). Alerta `["fr"]`. Fila `e60-vanoise.json`.
 - Foto `Lac Blanc, Pralognan, 2019 (1).jpg`, Ibex73, CC BY-SA 4.0; capa `Lac_Blanc__Pralognan__2019__1_-97c51e46`. Não usadas: `Reflet_du_col_du_Soufre_2819m__dans_le_lac_Blanc_2429m___1_-bc418a3f`, `Vanoise_National_park__France__July_18__2016_-95f620f3` (terraço de refúgio), `Vanoise_National_Park_2023-51a97b35` (trilha num vale). Busca `perfil-cs-fr-*`, `perfil-wpimg-fr-vanoise`.
 - Fatos e "depende da fonte": decreto de 6/7/1963 (1º PN francês, criado pelo íbex); coração 528 a 535 km²; Grande Casse 3.855 m (3.852 na Universalis); 107 picos > 3.000 m; ~400 km de trilhas; 16 refúgios do parque; 1.400 plantas; 1.250 km² com o Gran Paradiso (gemelagem 1972); lei de 2006; projeto de estação de esqui no coração derrubado no fim dos anos 1960; Col de la Vanoise 2.517 m; Lac Blanc 2.429 m (refúgio de Péclet-Polset). Cães e drones proibidos no coração. EUA nível 2 (21/10/2026).
+- Conferido no espelho (Chrome) ~08h17: PT/EN/ES/FR 200; capa do Worker; 0 fotos do CDN no corpo; mini mapa; escuro e claro 44 textos, 0 baixos. Tema de volta no escuro.
 
 ## Próximos
 Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia e Herzegovina, Bulgária, Dinamarca…
