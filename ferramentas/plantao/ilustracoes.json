@@ -305,8 +305,18 @@
   "recusadas": []
  },
  "78760fa9c9": {
-  "termo": "fossil scorpion Devonian",
-  "candidatas": [],
+  "termo": "File:Brontoscorpio anglicus material (Praearcturus gigas).png",
+  "candidatas": [
+   {
+    "titulo": "File:Brontoscorpio anglicus material (Praearcturus gigas).png",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/14/Brontoscorpio_anglicus_material_%28Praearcturus_gigas%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Brontoscorpio_anglicus_material_(Praearcturus_gigas).png",
+    "lic": "CC BY 4.0",
+    "autor": "Richard J. Howard, Russell J. Garwood, Gregory D. Edgecombe, David A. Legg",
+    "w": 1262,
+    "h": 1126
+   }
+  ],
   "recusadas": []
  }
 }
