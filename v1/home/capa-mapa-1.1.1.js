@@ -1,0 +1,9 @@
+/* WAS capa-mapa 1.1.0 (21/12/2026, v2 com os simbolos das camadas): capa da home com a imagem nova do Mapa da aventura achatada nos polos (Patterson), servida pelo Worker (v1/home/mapa-capa-v2-*.webp). Provisorio ate o Alberto trocar o elemento Image (span.wascapa-img) por um Code Embed. Desfazer: tirar o script registrado wascapamapaw da home. */
+(function(){var W='https://was-mapa-dados.albertoandrich.workers.dev/v1/home/mapa-capa-v2-',S=W+'480.webp 480w,'+W+'960.webp 960w,'+W+'1600.webp 1600w,'+W+'2400.webp 2400w';
+function f(){var i=document.querySelector('.wascapa-img img');if(!i||i.__w)return !!i;i.__w=1;i.removeAttribute('loading');i.setAttribute('sizes','100vw');i.setAttribute('srcset',S);i.setAttribute('src',W+'1600.webp');return true}
+if(f())return;var mo=new MutationObserver(function(){if(f())mo.disconnect()});mo.observe(document.documentElement,{childList:true,subtree:true});document.addEventListener('DOMContentLoaded',function(){f();mo.disconnect()})})();
+/* WAS capa-mapa 1.1.1 (21/12/2026 10h40, chat 67, pedido do Alberto: home mais rapida) = 1.1.0 + as fotos das faixas de #materias-home so carregam depois que o rodizio escolhe as faixas (DOMContentLoaded + 80 ms). Antes, as fotos das faixas que o rodizio manda para a reserva escondida (castelos 700 KB, auroras, reportagem sorteada etc., ~1 MB) baixavam a toa em toda visita. Desfazer: voltar o registro wascapamapaw para capa-mapa-1.1.0.js. */
+(function(){try{var d=document.documentElement,st=document.createElement('style');st.id='was-faixas-espera';st.textContent='html:not(.was-faixas-ok) #materias-home .home-materia-faixa img[loading="lazy"]{display:none!important}';(document.head||d).appendChild(st);
+function ok(){d.classList.add('was-faixas-ok')}
+function dep(){setTimeout(ok,80)}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',dep);else dep();setTimeout(ok,6000)}catch(e){document.documentElement.classList.add('was-faixas-ok')}})();
