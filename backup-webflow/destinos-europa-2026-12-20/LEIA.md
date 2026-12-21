@@ -197,5 +197,10 @@ Luxemburgo, Macedônia do Norte, Moldávia, Mônaco, Montenegro, Noruega, Paíse
 - Foto `Torre Guaita (San Marino) large view.jpg`, Terragio67, CC BY-SA 4.0; capa `Torre_Guaita__San_Marino__large_view-692bb303`. Candidatas: `Paraglide_and_Cesta_tower_-_San_Marino_-_GT_06_-_2024_04_30-93e62b89`, `San_marino__veduta_del_monte_titano_01-47678dbf`, `San_Marino_001-c51866ad`. Categoria `Monte Titano` (36) e `Three Towers of San Marino` (13); `Guaita`, `Cesta (San Marino)` e `Passo delle Streghe` vêm vazias.
 - Fatos: 61 km², fundação tradicional 3/9/301, Titano 739 m, Guaita séc. XI, Cesta séc. XIII (museu de armas, 1956), Montale séc. XIV (fechada), UNESCO 2008 (55 ha). Não é UE nem Schengen, fronteira aberta com a Itália. EUA nível 2 (10/9/2026).
 
-## Próximos (depois do chat 69; próximo gerador e80)
+## Sérvia: Parque Nacional Tara, 21/12 (chat 69), NÃO publicado
+- Item `6b296d1cced59b91dba6d537`, slug `tara-national-park-serbia`, ícone parque nacional, `e80.py`. Alerta `["rs"]`. Fila `e80-tara.json`. Sem Foto principal (FOTOW em `destinos-atlas-1.0.7.js`).
+- Foto `Banjska stena - Tara 01.jpg`, Gorana Gomirac (VMRS), CC BY-SA 4.0; capa `Banjska_stena_-_Tara_01-6d31732f`. Candidatas: `Vidikovac_Banjska_stena_i_pogled_na_jezero_Peru_ac_i_kanjon_-3c55cb7a` (panorâmica 2,5:1), `Vidikovac_Banjska_stena__Nacionalni_park_Tara-7e81b374`, `Peru_ac-a7d80361` (represa). Categoria boa: `Perućac Lake` (60); `Tara National Park`, `Tara (mountain)` e `Banjska stena` vêm vazias.
+- Fatos: parque 7/1981, 249,92 km² (ampliado 2015, era 191,75), Kozji rid (Zvijezda) 1.591 m, 10 mirantes, ~60 ursos (2019), abeto de Pančić (1875), represa de Bajina Bašta 1966. EUA nível 2 (27/8/2026, crime).
+
+## Próximos (depois do chat 69; próximo gerador e81)
 Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta), Vaticano…
