@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-21T21:43+00:00",
+ "gerado": "2026-12-21T23:10+00:00",
  "status": {
   "sd-sci": "ok 49 de 60",
   "sd-env": "ok 33 de 60",
   "conv": "ok 7 de 25",
-  "mongabay": "ok 22 de 32",
+  "mongabay": "ok 23 de 32",
   "mongabay-br": "ok 5 de 20",
   "indepth": "ok 0 de 10",
   "deeperblue": "ok 24 de 30",
@@ -16,10 +16,34 @@
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 0 de 15",
   "explorersweb": "ok 18 de 63",
-  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
+  "gripped": "ok 9 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "bd01c2ae58",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "NASA Awards Contracts to Expand Moon Base Development",
+   "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+   "data": "2026-12-21T22:06:50+00:00",
+   "desc": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
+   "img": ""
+  },
+  {
+   "id": "13bac8a63f",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Caribbean fish conservation must look beyond reefs (commentary)",
+   "link": "https://news.mongabay.com/2026/12/caribbean-fish-conservation-must-look-beyond-reefs-commentary/",
+   "data": "2026-12-21T21:54:50+00:00",
+   "desc": "Protecting Caribbean reef fish requires more than conserving the reefs where adults are most visible. It also means paying attention to the coastal habitats young fish use, the environmental pressures affecting those places, and the connections between shorelines and reef ecosystems. Caribbean marine conservation should give these nearshore environments a more consistent place in monitoring […]",
+   "img": ""
+  },
   {
    "id": "717fa5069c",
    "feed": "nasa-news",
@@ -586,14 +610,14 @@
   },
   {
    "id": "74ab0f7bf7",
-   "feed": "nasa-news",
-   "fonte": "NASA",
+   "feed": "nasa-apod",
+   "fonte": "NASA APOD",
    "cat": "espaco",
    "lic": "pd",
-   "titulo": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+   "titulo": "Pinhole Panorama Solargraph",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
    "data": "2026-12-19T05:05:00+00:00",
-   "desc": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama […]",
+   "desc": "Explanation: The annual drift of the Sun's daily arc through planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinhole projecting an image on photographic paper, was u",
    "img": ""
   },
   {
