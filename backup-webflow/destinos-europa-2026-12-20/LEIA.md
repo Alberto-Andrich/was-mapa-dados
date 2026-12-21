@@ -14,6 +14,7 @@ Gerador em `gerador/` (copiado do da África: `build.py` com região Europa e co
 - Item `6b290670fb74da596f444e44`, slug `lahemaa-national-park`, 4 línguas, ícone parque nacional, `e58.py` (corpo normal), semáforo mai.–set. (jan., fev. e out. intermediários). Alerta `["ee"]`. Fila `e58-lahemaa.json`. Na criação PT a foto-principal voltou vazia (Worker); o CMS gravar preenche.
 - Foto `Hommik Viru rabas.jpg`, Abrget47j, CC BY-SA 3.0 (passarela do Viru raba com névoa ao amanhecer); capa `Hommik_Viru_rabas-c0191fc8`. Não usadas: `Sunrise_at_viru_bog-f03f9e6b` (panorâmica larga), `Altja_paadikuurid-d8a8ca72` (galpões de Altja na neve), `N_mmeveski_juga_Lahemaal-b5729c72` (cascata). Busca `perfil-cs-ee-*`, `perfil-wpimg-ee-lahemaa`.
 - Fatos e "depende da fonte": 1971 (1º PN da URSS; dia 1/6 ou 1/7 conforme a fonte, por isso só o ano), 747 km² com 274,9 km² de mar (725 km² em fontes antigas), >70% floresta, >100 km de trilhas, 4 baías (Kolga, Hara, Eru, Käsmu), passarela do Viru raba 3,5 km, base de submarinos de Hara (anos 1950). EUA nível 1 (31/3/2026).
+- Conferido no espelho (Chrome) ~08h05: PT/EN/ES/FR 200; capa do Worker; 0 fotos do CDN no corpo; mini mapa presente; escuro e claro 44 textos do corpo, 0 baixos. Tema de volta no escuro.
 
 ## Próximos
 Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia e Herzegovina, Bulgária, Dinamarca…
