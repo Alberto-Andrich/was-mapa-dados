@@ -32,6 +32,7 @@ Gerador em `gerador/` (copiado do da África: `build.py` com região Europa e co
 - Item `6b290ec9ec44d700c4eff4be`, slug `aggtelek-national-park`, 4 línguas, ícone caverna, `e61.py` (corpo normal), semáforo abr.–out. (inverno intermediário; grutas abertas o ano todo). Alerta `["hu"]`. Fila `e61-aggtelek.json`.
 - Foto `Baradla barlang - panoramio.jpg`, Hanc Tomasz, CC BY-SA 3.0 (galeria com visitantes); capa `Baradla_barlang_-_panoramio-5c173f00`. Não usadas: `Aggtelek_-_Baradla-b1372010`, `Giant_s_Hall_Baradla_cave__Hungary__-_panoramio-81ff7ab3`, `Baradla_Cave_Vass-8ca85b69` (mapa antigo de Imre Vass). Busca `perfil-cs-hu-*`, `perfil-wpimg-hu-aggtelek`.
 - Fatos e "depende da fonte": PN 1985 (área protegida 1978), 198,92 km² (20.700 ha na UNESCO); ~280 grutas; Baradla-Domica 21 a 26 km (um quarto na Eslováquia); 1ª menção escrita 1549; mapa no início do séc. XIX; reserva da biosfera 1979; UNESCO 1995 (sítio 725, o mesmo da gruta de Dobšiná citada no Paraíso Eslovaco); ~230 km de Budapeste; criação de cavalos hucul em Jósvafő. EUA nível 1 (15/4/2026).
+- Conferido no espelho (Chrome) ~08h37: PT/EN/ES/FR 200; capa do Worker; 0 fotos do CDN no corpo; mini mapa; escuro e claro 44 textos, 0 baixos. Tema de volta no escuro.
 
 ## Próximos
 Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia e Herzegovina, Bulgária, Dinamarca…
