@@ -9,9 +9,11 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
 | 26 | C | 21/12 15h05 | Rússia na fila da Europa: o site já tem 7 destinos russos (Elbrus, no continente Europa, Murmansk, Kola, Baikal, Wrangel, Chelyuskin, Passagem do Nordeste). O Claude pulou a Rússia (uma página nova em modo alerta acrescentaria pouco). Também: Espanha (3 destinos) e Suécia (Sarek) já têm destino; a Eslovênia (2 cavernas) ganhou o Triglav mesmo assim. | Responder: pular a Rússia (sim/não) e, para países que já têm destino, fazer guia novo ou pular. Sem resposta, o Claude segue fazendo os países que faltam e pula só a Rússia. |
-| 18 | C | 21/12 00h35 | Home: o script wasreportagenshome (faixa de Grandes reportagens, de 29/11) foi corrigido (1.1.8), mas a faixa dele fica escondida porque o rodízio das capas 2.x já põe uma Grande reportagem no topo. | Só no computador (21/12 09h56: quer mais detalhes antes; ele avisa). Levar: o que o script faz, quanto pesa, o que muda se sair, como desfazer. Depois responder: tirar ou deixar (21/12 09h57: Alberto faz quando estiver no computador e avisa; não lembrar até ele avisar) |
 
 ## Resolvidas
+
+- 18 (21/12 16h55, chat 70): o Alberto autorizou tirar o wasreportagenshome (1.1.8, footer) da home. Tirado e espelho publicado; conferido: o script não carrega, a faixa escondida não existe mais e as 5 fotos do CDN (ant-paradise-p-1600 etc.) não baixam. Desfazer: add_page_script wasreportagenshome 1.1.8 footer na home 64deae254b5dc28b31804160.
+- 31 (21/12 16h55): senha no espelho: o Alberto vai estudar; NÃO mexer antes de consultá-lo.
 
 - 23 (21/12 16h46–16h50, chat 70): o Alberto fez Delete all + Import da leva 5 (829 regras, sucesso). Espelho publicado 2× (a 1ª não pegou). Testado: /servicos/burocracia → /travel-requirements, /en e /es idem, /burocracia-nepal → /travel-requirements-nepal, /en/burocracia → /en/travel-requirements, todos 200.
 
