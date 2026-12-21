@@ -1,10 +1,10 @@
 {
- "at": "2026-12-21T03:30:10Z",
+ "at": "2026-12-21T03:36:29Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 1,
+ "hoje": 2,
  "dias": {
-  "2026-12-21": 1,
+  "2026-12-21": 2,
   "2026-12-20": 25,
   "2026-12-19": 86,
   "2026-12-18": 41,
@@ -20,6 +20,14 @@
   "2026-12-08": 1
  },
  "itens": [
+  {
+   "t": "2026-12-21T00:34-03:00",
+   "hora": true,
+   "secao": "Home",
+   "titulo": "Wasreportagenshome 1.1.8",
+   "link": "https://was-mirror.webflow.io/",
+   "publicado": false
+  },
   {
    "t": "2026-12-21T00:27-03:00",
    "hora": true,
@@ -330,14 +338,6 @@
    "secao": "Destinos",
    "titulo": "Novo destino Chade, no modelo de país em alerta máximo",
    "link": "https://was-mirror.webflow.io/destinations/chad",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T20:15-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino República Centro-Africana, no modelo",
-   "link": "https://was-mirror.webflow.io/destinations/central-african-republic",
    "publicado": true
   }
  ]
