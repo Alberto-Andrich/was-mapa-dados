@@ -1,0 +1,220 @@
+{
+ "atualizado": "2026-12-21T12:25+00:00",
+ "rodada": "extra 21/12/2026 09h25 (Brasília)",
+ "ilustrar": {
+  "7e15e9648e": "File:Sei whale mother and calf Christin Khan NOAA.jpg",
+  "9fba0a342f": "volcanic hot spring California",
+  "d5e370baf8": "zircon crystal microscope"
+ },
+ "notas": [
+  {
+   "id": "462101fd6d",
+   "cat": "espaco",
+   "fonte": "NASA Image of the Day",
+   "link": "https://www.nasa.gov/image-detail/earth-from-distance-ega/",
+   "lic": "pd",
+   "data": "2026-12-16T16:56:00+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "OSIRIS-APEX fotografa a Terra ao passar de raspão",
+     "resumo": [
+      "A sonda OSIRIS-APEX, da NASA, registrou a Terra em 23 de setembro de 2025, quando passou a cerca de 3.400 km da superfície do planeta.",
+      "A missão é a continuação da OSIRIS-REx, que trouxe amostras do asteroide Bennu, e agora segue rumo ao asteroide Apófis."
+     ],
+     "alt": "A Terra vista de perto pela câmera da sonda OSIRIS-APEX durante a passagem de setembro de 2025"
+    },
+    "en": {
+     "titulo": "OSIRIS-APEX snaps Earth on a close pass",
+     "resumo": [
+      "NASA’s OSIRIS-APEX spacecraft imaged Earth on 23 September 2025 as it flew about 3,400 km (2,100 miles) above the surface.",
+      "The mission continues OSIRIS-REx, which returned samples from asteroid Bennu, and is now bound for asteroid Apophis."
+     ],
+     "alt": "Earth seen up close by the OSIRIS-APEX spacecraft camera during its September 2025 pass"
+    },
+    "es": {
+     "titulo": "OSIRIS-APEX fotografía la Tierra en un paso rasante",
+     "resumo": [
+      "La sonda OSIRIS-APEX, de la NASA, captó la Tierra el 23 de septiembre de 2025, cuando pasó a unos 3.400 km de la superficie del planeta.",
+      "La misión es la continuación de OSIRIS-REx, que trajo muestras del asteroide Bennu, y ahora se dirige al asteroide Apofis."
+     ],
+     "alt": "La Tierra vista de cerca por la cámara de la sonda OSIRIS-APEX durante el paso de septiembre de 2025"
+    },
+    "fr": {
+     "titulo": "OSIRIS-APEX photographie la Terre en la frôlant",
+     "resumo": [
+      "La sonde OSIRIS-APEX de la NASA a photographié la Terre le 23 septembre 2025, en passant à environ 3 400 km de sa surface.",
+      "La mission prolonge OSIRIS-REx, qui a rapporté des échantillons de l’astéroïde Bennu, et se dirige désormais vers l’astéroïde Apophis."
+     ],
+     "alt": "La Terre vue de près par la caméra de la sonde OSIRIS-APEX lors du passage de septembre 2025"
+    }
+   },
+   "img": "462101fd6d",
+   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/stowcam-ega-image-index1842.png",
+   "img_credito": "NASA"
+  },
+  {
+   "id": "10413ddc38",
+   "cat": "terra",
+   "fonte": "NASA Image of the Day",
+   "link": "https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/",
+   "lic": "pd",
+   "data": "2026-12-14T19:09:00+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Ciclones gêmeos giram em sentidos opostos no Oceano Índico",
+     "resumo": [
+      "Dois ciclones tropicais rodopiavam um de cada lado da linha do Equador, sobre o Oceano Índico, nesta imagem do instrumento VIIRS, a bordo do satélite NOAA-20, feita em 10 de dezembro de 2026.",
+      "Por causa da rotação da Terra, ciclones giram no sentido anti-horário no hemisfério norte e no horário no hemisfério sul."
+     ],
+     "alt": "Imagem de satélite com dois ciclones tropicais, um de cada lado do Equador, sobre o Oceano Índico"
+    },
+    "en": {
+     "titulo": "Twin cyclones spin in opposite directions over the Indian Ocean",
+     "resumo": [
+      "Two tropical cyclones swirled on either side of the equator over the Indian Ocean in this image from the VIIRS instrument on the NOAA-20 satellite, taken on 10 December 2026.",
+      "Because of Earth’s rotation, cyclones turn anticlockwise in the Northern Hemisphere and clockwise in the Southern Hemisphere."
+     ],
+     "alt": "Satellite image of two tropical cyclones, one on each side of the equator, over the Indian Ocean"
+    },
+    "es": {
+     "titulo": "Ciclones gemelos giran en sentidos opuestos en el océano Índico",
+     "resumo": [
+      "Dos ciclones tropicales giraban uno a cada lado del ecuador, sobre el océano Índico, en esta imagen del instrumento VIIRS del satélite NOAA-20, tomada el 10 de diciembre de 2026.",
+      "Por la rotación de la Tierra, los ciclones giran en sentido antihorario en el hemisferio norte y horario en el hemisferio sur."
+     ],
+     "alt": "Imagen satelital con dos ciclones tropicales, uno a cada lado del ecuador, sobre el océano Índico"
+    },
+    "fr": {
+     "titulo": "Des cyclones jumeaux tournent en sens inverse sur l’océan Indien",
+     "resumo": [
+      "Deux cyclones tropicaux tourbillonnaient de part et d’autre de l’équateur, au-dessus de l’océan Indien, sur cette image de l’instrument VIIRS du satellite NOAA-20, prise le 10 décembre 2026.",
+      "En raison de la rotation de la Terre, les cyclones tournent dans le sens antihoraire dans l’hémisphère Nord et dans le sens horaire dans l’hémisphère Sud."
+     ],
+     "alt": "Image satellite de deux cyclones tropicaux, un de chaque côté de l’équateur, au-dessus de l’océan Indien"
+    }
+   },
+   "img": "10413ddc38",
+   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/twincyclones-vir-20261210-lrg.jpg",
+   "img_credito": "NASA / NOAA"
+  },
+  {
+   "id": "7e15e9648e",
+   "cat": "oceanos",
+   "fonte": "DeeperBlue",
+   "link": "https://www.deeperblue.com/sei-whale-moves-from-endangered-to-vulnerable/",
+   "lic": "com",
+   "data": "2026-12-15T18:00:00+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Baleia-sei deixa a categoria “em perigo” da Lista Vermelha",
+     "resumo": [
+      "Na atualização mais recente da Lista Vermelha da IUCN, a baleia-sei passou de “em perigo” para “vulnerável”.",
+      "A mudança reflete sinais de recuperação da espécie depois de décadas de proteção internacional."
+     ]
+    },
+    "en": {
+     "titulo": "Sei whale moves off the Red List’s “endangered” category",
+     "resumo": [
+      "In the latest IUCN Red List update, the sei whale has moved from Endangered to Vulnerable.",
+      "The change reflects signs of recovery after decades of international protection."
+     ]
+    },
+    "es": {
+     "titulo": "La ballena sei sale de la categoría “en peligro” de la Lista Roja",
+     "resumo": [
+      "En la última actualización de la Lista Roja de la UICN, la ballena sei pasó de “en peligro” a “vulnerable”.",
+      "El cambio refleja señales de recuperación de la especie tras décadas de protección internacional."
+     ]
+    },
+    "fr": {
+     "titulo": "Le rorqual boréal quitte la catégorie « en danger » de la Liste rouge",
+     "resumo": [
+      "Dans la dernière mise à jour de la Liste rouge de l’UICN, le rorqual boréal passe de « en danger » à « vulnérable ».",
+      "Ce changement traduit des signes de rétablissement après des décennies de protection internationale."
+     ]
+    }
+   }
+  },
+  {
+   "id": "9fba0a342f",
+   "cat": "ciencia",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261211205703.htm",
+   "lic": "com",
+   "data": "2026-12-15T03:49:38+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "“Ameba de fogo” vive em água quase fervente",
+     "resumo": [
+      "Uma ameba recém-descoberta em fontes termais vulcânicas da Califórnia se reproduz a 63 °C e resiste a 70 °C formando uma camada externa de proteção.",
+      "Até agora se achava impossível que organismos de células complexas vivessem nessas temperaturas. Os cientistas identificaram adaptações genéticas e moleculares que podem explicar essa resistência."
+     ]
+    },
+    "en": {
+     "titulo": "“Fire amoeba” thrives in near-scalding water",
+     "resumo": [
+      "A newly discovered amoeba from volcanic hot springs in California reproduces at 63 °C (145 °F) and survives 70 °C (158 °F) by forming a protective outer layer.",
+      "Such temperatures were thought impossible for organisms with complex cells. Scientists identified genetic and molecular adaptations that may explain its heat tolerance."
+     ]
+    },
+    "es": {
+     "titulo": "Una “ameba de fuego” vive en agua casi hirviendo",
+     "resumo": [
+      "Una ameba recién descubierta en fuentes termales volcánicas de California se reproduce a 63 °C y resiste 70 °C formando una capa externa protectora.",
+      "Se creía imposible que organismos de células complejas vivieran a esas temperaturas. Los científicos identificaron adaptaciones genéticas y moleculares que podrían explicar su resistencia."
+     ]
+    },
+    "fr": {
+     "titulo": "Une « amibe de feu » vit dans une eau presque brûlante",
+     "resumo": [
+      "Une amibe découverte dans des sources chaudes volcaniques de Californie se reproduit à 63 °C et survit à 70 °C en formant une couche externe protectrice.",
+      "On pensait ces températures impossibles pour des organismes à cellules complexes. Les scientifiques ont identifié des adaptations génétiques et moléculaires qui pourraient expliquer cette résistance."
+     ]
+    }
+   }
+  },
+  {
+   "id": "d5e370baf8",
+   "cat": "terra",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
+   "lic": "com",
+   "data": "2026-12-15T12:37:07+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Cristais mais antigos da Terra sugerem continentes há mais de 4 bilhões de anos",
+     "resumo": [
+      "Cristais antigos do oeste da Austrália trazem indícios de que a Terra já formava continentes e reciclava sua crosta há mais de 4 bilhões de anos.",
+      "A descoberta desafia teorias sobre o planeta jovem e sugere que ambientes habitáveis surgiram muito cedo na história da Terra."
+     ]
+    },
+    "en": {
+     "titulo": "Earth’s oldest crystals hint at continents over 4 billion years ago",
+     "resumo": [
+      "Ancient crystals from Western Australia suggest that Earth was already forming continents and recycling its crust more than 4 billion years ago.",
+      "The finding challenges long-held ideas about the young planet and suggests habitable environments appeared very early in Earth’s history."
+     ]
+    },
+    "es": {
+     "titulo": "Los cristales más antiguos de la Tierra apuntan a continentes hace más de 4.000 millones de años",
+     "resumo": [
+      "Cristales antiguos del oeste de Australia indican que la Tierra ya formaba continentes y reciclaba su corteza hace más de 4.000 millones de años.",
+      "El hallazgo desafía teorías sobre el planeta joven y sugiere que los ambientes habitables surgieron muy pronto en la historia de la Tierra."
+     ]
+    },
+    "fr": {
+     "titulo": "Les plus vieux cristaux de la Terre évoquent des continents il y a plus de 4 milliards d’années",
+     "resumo": [
+      "D’anciens cristaux d’Australie-Occidentale indiquent que la Terre formait déjà des continents et recyclait sa croûte il y a plus de 4 milliards d’années.",
+      "La découverte remet en cause des théories sur la jeune planète et suggère que des environnements habitables sont apparus très tôt dans l’histoire de la Terre."
+     ]
+    }
+   }
+  }
+ ]
+}
