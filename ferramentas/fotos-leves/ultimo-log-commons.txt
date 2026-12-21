@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 457; faltam: 4
-ok Kanjonin_kurkistus_by_Savinajoki_in_Oulanka_National_Park__S-a8ed5257 (1920, 1279)
-ok Kiutak_ng_s_of_Oulankajoki_towards_northeast_in_Oulanka_Nati-b744d1d0 (1920, 1234)
-ok Kiutak_ng_s_rapids7-1de9a202 (1920, 1280)
-ok Oulanka_National_Park__Finland__54124204489_-30ffa5ed (1920, 1281)
-novas: 4 prontas: 605 erros: 0
+lista: 461; faltam: 4
+ok Lac_Blanc__Pralognan__2019__1_-97c51e46 (1920, 1079)
+ok Reflet_du_col_du_Soufre_2819m__dans_le_lac_Blanc_2429m___1_-bc418a3f (1920, 1079)
+ok Vanoise_National_Park_2023-51a97b35 (1920, 1280)
+ok Vanoise_National_park__France__July_18__2016_-95f620f3 (1920, 1280)
+novas: 4 prontas: 609 erros: 0
