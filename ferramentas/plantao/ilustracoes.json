@@ -1,4 +1,81 @@
 {
+ "018a55fb9f": {
+  "termo": "Antarctic ozone hole",
+  "candidatas": [],
+  "recusadas": []
+ },
+ "92a15eaca0": {
+  "termo": "Apis mellifera brood comb",
+  "candidatas": [
+   {
+    "titulo": "File:Brood of Apis mellifera infested by Tropilaelaps.png",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Brood_of_Apis_mellifera_infested_by_Tropilaelaps.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Brood_of_Apis_mellifera_infested_by_Tropilaelaps.png",
+    "lic": "Public domain",
+    "autor": "Lilia I. de Guzman (A) & Kitiphong Khongphinitbunjong (B)",
+    "w": 1002,
+    "h": 351
+   },
+   {
+    "titulo": "File:Newly Created Brood Comb with Capped Brood and Larva.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Newly_Created_Brood_Comb_with_Capped_Brood_and_Larva.JPG/1920px-Newly_Created_Brood_Comb_with_Capped_Brood_and_Larva.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Newly_Created_Brood_Comb_with_Capped_Brood_and_Larva.JPG",
+    "lic": "CC BY-SA 3.0",
+    "autor": "Chris Severn",
+    "w": 2272,
+    "h": 1704
+   },
+   {
+    "titulo": "File:Apis mellifera Bee brood.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Apis_mellifera_Bee_brood.jpg/1920px-Apis_mellifera_Bee_brood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Apis_mellifera_Bee_brood.jpg",
+    "lic": "CC BY 2.0",
+    "autor": "Monika Fischer",
+    "w": 2000,
+    "h": 1154
+   },
+   {
+    "titulo": "File:CSIRO ScienceImage 7077 European honeybees Apis mellifera in a hive.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/CSIRO_ScienceImage_7077_European_honeybees_Apis_mellifera_in_a_hive.jpg/1920px-CSIRO_ScienceImage_7077_European_honeybees_Apis_mellifera_in_a_hive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_7077_European_honeybees_Apis_mellifera_in_a_hive.jpg",
+    "lic": "CC BY 3.0",
+    "autor": "Nick Pitsas, CSIRO",
+    "w": 2657,
+    "h": 1779
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Plate II. Drone cells (R, upper L), foul-brood worker-cells.jpg",
+    "figura/mapa/pintura"
+   ],
+   [
+    "File:Rayon couvain.jpg",
+    "largura 709"
+   ],
+   [
+    "File:Broodcomb.jpg",
+    "largura 554"
+   ],
+   [
+    "File:Olderbrood 0010.jpg",
+    "largura 250"
+   ],
+   [
+    "File:Néctar, pólen - panoramio.jpg",
+    "largura 800"
+   ],
+   [
+    "File:Cria operária - panoramio.jpg",
+    "largura 800"
+   ]
+  ]
+ },
+ "ff2ba6cd0a": {
+  "termo": "Chacraraju",
+  "candidatas": [],
+  "recusadas": []
+ },
  "h-apollo8-1968": {
   "termo": "File:NASA-Apollo8-Dec24-Earthrise.jpg",
   "candidatas": [
@@ -315,6 +392,48 @@
     "autor": "Richard J. Howard, Russell J. Garwood, Gregory D. Edgecombe, David A. Legg",
     "w": 1262,
     "h": 1126
+   }
+  ],
+  "recusadas": []
+ },
+ "0eb515f8a4": {
+  "termo": "whale shark Ningaloo",
+  "candidatas": [
+   {
+    "titulo": "File:Whale shark Australia.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/95/Whale_shark_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Whale_shark_Australia.jpg",
+    "lic": "CC BY-SA 3.0",
+    "autor": "No machine-readable author provided. Mbz1 assumed (based on copyright claims).",
+    "w": 1536,
+    "h": 1445
+   },
+   {
+    "titulo": "File:Whale Shark Ningaloo.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Whale_Shark_Ningaloo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Whale_Shark_Ningaloo.jpg",
+    "lic": "CC BY 2.0",
+    "autor": "NeilsPhotography",
+    "w": 1312,
+    "h": 918
+   },
+   {
+    "titulo": "File:Whale Shark photo taken at Ningaloo Reef on the 27th March 2016.png",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Whale_Shark_photo_taken_at_Ningaloo_Reef_on_the_27th_March_2016.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Whale_Shark_photo_taken_at_Ningaloo_Reef_on_the_27th_March_2016.png",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Stephenw04",
+    "w": 1334,
+    "h": 750
+   },
+   {
+    "titulo": "File:Whale shark (Rhincodon typus) (16222515872).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Whale_shark_%28Rhincodon_typus%29_%2816222515872%29.jpg/1920px-Whale_shark_%28Rhincodon_typus%29_%2816222515872%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Whale_shark_(Rhincodon_typus)_(16222515872).jpg",
+    "lic": "CC BY-SA 2.0",
+    "autor": "Sylke Rohrlach from Sydney",
+    "w": 5472,
+    "h": 3648
    }
   ],
   "recusadas": []

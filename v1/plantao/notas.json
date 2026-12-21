@@ -88,8 +88,7 @@
      ],
      "alt": "Image d’illustration du trou d’ozone au-dessus de l’Antarctique"
     }
-   },
-   "img_ilustr": true
+   }
   },
   {
    "id": "92a15eaca0",
@@ -133,7 +132,10 @@
      "alt": "Image d’illustration d’abeilles sur des rayons de couvain"
     }
    },
-   "img_ilustr": true
+   "img_ilustr": true,
+   "img": "92a15eaca0",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Brood_of_Apis_mellifera_infested_by_Tropilaelaps.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_credito": "Lilia I. de Guzman (A) & Kitiphong Khongphinitbunjong (B), Wikimedia Commons, Public domain"
   },
   {
    "id": "ff2ba6cd0a",
@@ -176,8 +178,7 @@
      ],
      "alt": "Image d’illustration du Chacraraju, dans la cordillère Blanche"
     }
-   },
-   "img_ilustr": true
+   }
   },
   {
    "id": "ha-2026-12-21-1933",
@@ -1406,7 +1407,10 @@
      "alt": "Image d’illustration d’un requin-baleine à Ningaloo"
     }
    },
-   "img_ilustr": true
+   "img_ilustr": true,
+   "img": "0eb515f8a4",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/9/95/Whale_shark_Australia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_credito": "No machine-readable author provided. Mbz1 assumed (based on copyright claims)., Wikimedia Commons, CC BY-SA 3.0"
   }
  ]
 }
