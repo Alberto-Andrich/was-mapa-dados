@@ -1,0 +1,15 @@
+/* WAS galerias-indice-cedo 1.0.0 (21/12/2026, chat 70; pedido do Alberto: economia de trafego do Webflow, "fotos em alta" das galerias).
+ * Pagina Galerias de Fotos (/conteudo/galerias-de-fotos): as 30 capas eram fotos grandes do Webflow (cerca de 7 MB por visita).
+ * No cabecalho: bloqueia a foto de fundo original dos cartoes .pg-galeria-item e poe a copia WebP do Worker (v1/leves, 480 ou 960 px). Se a copia faltar, volta sozinha a original.
+ * Nunca editar: fazer versao nova. Desfazer: apagar a linha deste script do cabecalho da pagina (backup-webflow/galerias-indice-2026-12-21/LEIA.md). */
+(function(){
+var st=document.createElement('style');st.textContent='.pg-galeria-item{background-image:none!important}';document.head.appendChild(st);
+var W='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/';
+function key(u){var b;try{b=decodeURIComponent(u.split('?')[0].split('/').pop())}catch(e){return null}return b.replace(/\.[A-Za-z0-9]+$/,'').replace(/[^A-Za-z0-9_-]/g,'_')}
+function run(){var w=(window.devicePixelRatio||1)>1.4?960:480;
+[].forEach.call(document.querySelectorAll('.pg-galeria-item'),function(it){if(it.getAttribute('data-leve'))return;var bg=it.style.backgroundImage||'',m=/url\(["']?([^"')]+)/.exec(bg);it.setAttribute('data-leve','1');
+function put(v){it.style.setProperty('background-image',v,'important')}
+if(!m||m[1].indexOf('website-files.com')<0){if(bg)put(bg);return}
+var k=key(m[1]);if(!k){put(bg);return}var L=W+k+'-'+w+'.webp';put('url("'+L+'")');var t=new Image();t.onerror=function(){put(bg)};t.src=L})}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run();
+})();
