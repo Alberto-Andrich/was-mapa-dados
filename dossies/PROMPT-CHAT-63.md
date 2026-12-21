@@ -18,18 +18,22 @@ Pendências comigo: tudo que você me perguntar ou pedir e eu não responder vai
 
 Perguntas abertas comigo (21/12 00h11; confira o PENDENTES-ALBERTO.md, que manda): A16 me avisar quando eu for dormir, para você rodar a grande reportagem do Heinz Stücke; B3 aprovar ou recusar as propostas do Radar. A foto de Oleg e Sophie Bely já foi pedida ao Igor; aguarde.
 
-Fila, na ordem:
-(0) Se eu disser que vou dormir: grande reportagem do Heinz Stücke (ferramentas/reportagens/heinz-stucke-PROMPT.md), 1ª prioridade. Até lá, me lembre em cada resposta.
-(1) Beto Bandiani e Igor Belli na galeria de Grandes exploradores (rápido).
-(2) Conferir a 1ª rodada do Plantão das 8h40 (tarefa trig_01DfziCKBnMNU37YakTSShhn).
+Fila: primeiro as coisas mais fáceis e rápidas, depois as grandes e complexas.
+(0) Se eu disser que vou dormir: grande reportagem do Heinz Stücke (ferramentas/reportagens/heinz-stucke-PROMPT.md), 1ª prioridade, na hora em que eu avisar. Até lá, me lembre em cada resposta.
+Rápidas:
+(1) Conferir a 1ª rodada do Plantão das 8h40 (tarefa trig_01DfziCKBnMNU37YakTSShhn).
+(2) Beto Pandiani e Igor Bely na galeria de Grandes exploradores (nomes corrigidos: Pandiani, não Bandiani; Bely, não Belli). Perfis nas 4 línguas, fatos conferidos.
 (3) Home: wasreportagenshome-1.1.7.js recusado por SRI; corrigir com versão nova.
-(4) Capa v2 da home com os símbolos das camadas (vulcões, naufrágios, cavernas); me mostrar antes da troca no Designer.
-(5) Plantão: História automática pelo Neste dia e pela Linha do tempo ("Há X anos", link interno); foto da nota de Ciência.
-(6) Burocracia: status do Carnê ATA por país nas fichas.
-(7) Reenquadrar 1.0.11 com alças tipo Lightroom.
-(8) Categorias dos exploradores no CMS e regerar v1/exploradores/cat.
-(9) Europa (Bielorrússia em modo alerta, Bósnia etc.).
-(10) Depois, o resto da FILA-TRABALHO.md (Neste dia, exploradores dos Polos, Laços de aventura etc.).
+(4) Plantão: foto livre para a nota de Ciência que está sem imagem.
+Médias:
+(5) Burocracia: status do Carnê ATA por país nas fichas.
+(6) Categorias dos exploradores no CMS e regerar v1/exploradores/cat.
+Grandes e complexas:
+(7) Capa v2 da home com os símbolos das camadas (vulcões, naufrágios, cavernas); me mostrar antes da troca no Designer.
+(8) Plantão: História automática pelo Neste dia e pela Linha do tempo ("Há X anos", link interno).
+(9) Reenquadrar 1.0.11 com alças tipo Lightroom.
+(10) Europa (Bielorrússia em modo alerta, Bósnia etc.).
+(11) Depois, o resto da FILA-TRABALHO.md (Neste dia, exploradores dos Polos, Laços de aventura etc.).
 Sem prioridade: guia do Carnê ATA, com link nos dois sentidos com a Burocracia; widget no celular para aprovar o Plantão.
 
 REGRA PERMANENTE: ao terminar as tarefas do chat, gere sozinho, sem esperar pedido, primeiro o relatório do que ainda falta fazer, depois o dossiê novo e o prompt do chat seguinte. Mostre na tela o relatório e o prompt inteiro, e inclua esta mesma regra no prompt gerado. Nunca pare uma tarefa pela metade por causa do chat cheio: termine a que está em andamento e avise.

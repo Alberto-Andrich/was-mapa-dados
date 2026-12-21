@@ -3,7 +3,7 @@
 O que ainda precisa de um assistente quando houver vaga. O limite é de 20 trabalhando ao mesmo tempo.
 
 - **1ª PRIORIDADE (Alberto 20/12 21h00): grande reportagem Heinz Stücke**, começar quando o Alberto avisar que vai dormir. Prompt: `ferramentas/reportagens/heinz-stucke-PROMPT.md`; pendência 16 em `dossies/PENDENTES-ALBERTO.md`. Até lá, seguir a fila normal de chat em chat e lembrá-lo no fim de cada resposta.
-- **RÁPIDO (Alberto 20/12 21h15): Beto Bandiani e Igor Belli na galeria de Grandes exploradores** (perfis nas 4 línguas, fatos conferidos em fonte fidedigna, foto livre ou pedir ao Alberto).
+- **RÁPIDO (Alberto 20/12 21h15): Beto Pandiani e Igor Bely na galeria de Grandes exploradores** (perfis nas 4 línguas, fatos conferidos em fonte fidedigna, foto livre ou pedir ao Alberto).
 - **Plantão, categoria História (Alberto 20/12 21h33):** acompanhar a Linha do tempo e o Neste dia ("O que aconteceu hoje na aventura") do portal e publicar no Plantão as entradas do dia, com "Há X anos" e link para a página do fato dentro do portal da WAS (não para fonte externa). Fazer a cada rodada de notas.
 - **Mapa da aventura (capa nova da home), Alberto 20/12 21h36:** adorou ("ficou maravilhoso"); sentiu falta dos ícones das outras camadas (vulcões, naufrágios, cavernas etc.). Não mexer agora; olhar depois (é o item A1(b) do relatório: versão 2 com os símbolos das camadas).
 - **Widget no celular para aprovar as rodadas do Plantão** (Alberto 20/12 22h48): mostra a rodada pendente e abre a conversa de aprovação; fazer depois que a rotina rodar a 1ª vez.

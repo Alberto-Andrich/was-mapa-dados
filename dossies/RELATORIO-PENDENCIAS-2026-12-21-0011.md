@@ -19,7 +19,7 @@
 
 ## O que falta, por prioridade
 1. **(A) Grande reportagem do Heinz Stücke**: 1ª prioridade. Começa quando o Alberto disser que vai dormir. Prompt em ferramentas/reportagens/heinz-stucke-PROMPT.md.
-2. **(A, rápido) Beto Bandiani e Igor Belli** na galeria de Grandes exploradores: perfis nas 4 línguas, com fatos conferidos.
+2. **(A, rápido) Beto Pandiani e Igor Bely** na galeria de Grandes exploradores: perfis nas 4 línguas, com fatos conferidos.
 3. **Home**: o script wasreportagenshome-1.1.7.js é recusado por SRI (o hash não confere). Investigar e fazer uma versão nova registrada com o hash certo.
 4. **Capa v2 da home** (Mapa da aventura com os símbolos das camadas: vulcões, naufrágios, cavernas): tarefa do Claude. Mostrar ao Alberto antes da troca no Designer.
 5. **Plantão**:
