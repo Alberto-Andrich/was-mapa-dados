@@ -1,7 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 520; faltam: 3
-ok 7241_June_2021_in_Bia_owie_a_Forest-74032223 (1920, 1280)
-ok Bialowieza_strikte_reservaat_-_Bielowieza_strict_reserve_-_d-33c06a24 (1920, 1214)
-ok Bia_owieski_Park_Narodowy_0100_01-d930c844 (1920, 1280)
-novas: 3 prontas: 668 erros: 0
+lista: 524; faltam: 4
+ok Herdwick_Sheep_below_Great_Gable_Lake_District_2022_01-249cb4ad (1920, 1200)
+ok View_down_to_Wastwater_from_the_summit_of_Scafell_-_geograph-a0a9c040 (1920, 1280)
+ok Wasdale_Head_and_Great_Gable-8d1b5bd4 (1920, 1187)
+ok Wast_Water__31672128247_-d3f64c8 (1920, 1281)
+novas: 4 prontas: 672 erros: 0
