@@ -58,3 +58,10 @@ https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b13dd36f60a8893715ae2df%2Fwasgecred-1.0.0.js
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b1eec0fd6ab520dee97eabf%2Fwas300rotas-1.0.0.js
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b12d4eeffd7519f39c7191d_wasmos8.txt
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b15dabe472579236bb02f10%2Fwasmapatelacheia-1.1.0.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b1b2220b3f9dcaed1b75116%2Fwasaudiosnaspaginas-1.0.0.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b138d233e577c5f2b8e1218%2Fwasancoras-1.0.0.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b16388303a8c8412925abd0%2Fwasparalerfr-1.0.1.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b08ab13e06f660474c732a0%2Favfundo-1.1.0.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b131fd1b3aa94fe89a904b2_wasmapasfr-1.0.0.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b18139f1b7dbee281fb13d1_waslivrobotoes-1.0.1.js
