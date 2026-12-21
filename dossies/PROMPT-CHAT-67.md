@@ -21,14 +21,14 @@ Regras:
 
 Pendências comigo: tudo que você me perguntar ou pedir e eu não responder vai para dossies/PENDENTES-ALBERTO.md, por prioridade. Repita as perguntas abertas no fim das respostas (os lembretes saem às 9h, 14h e 19h).
 
-Perguntas abertas comigo (21/12 09h25; confira o PENDENTES-ALBERTO.md, que manda): B22 aprovar as 5 propostas do Plantão das 8h47 (na conversa da tarefa agendada do Plantão); B20 fazer no Designer a troca da capa (Image → Code Embed; passo a passo em backup-webflow/capa-v2-2026-12-21/PASSO-A-PASSO-DESIGNER.md, print antes de apagar, sem Publish); B3 aprovar ou recusar as propostas do Radar; C18 tirar o script wasreportagenshome da home ou deixar. A foto de Oleg e Sophie Bely já foi pedida ao Igor; aguarde.
+Perguntas abertas comigo (21/12 09h57; confira o PENDENTES-ALBERTO.md, que manda): nenhuma para cobrar agora. Plantão (B22) e Radar (B3) já resolvidos. B20 (troca da capa no Designer: Image → Code Embed; passo a passo em backup-webflow/capa-v2-2026-12-21/PASSO-A-PASSO-DESIGNER.md, print antes de apagar, sem Publish) e C18 (script wasreportagenshome na home) ficam para quando eu estiver no computador: eu aviso e decidimos juntos; não me cobre antes disso. A foto de Oleg e Sophie Bely já foi pedida ao Igor; aguarde.
 
 Fila: primeiro as coisas mais fáceis e rápidas, depois as grandes e complexas. A grande reportagem do Heinz Stücke fica para DEPOIS das outras tarefas (pedido meu de 21/12 00h22).
 Rápidas:
-(1) Se já passou das 17h40 de 21/12: conferir a 2ª rodada do Plantão (tarefa trig_01DfziCKBnMNU37YakTSShhn) e se eu aprovei as propostas das 8h47. Se ainda não passou, deixe para depois das grandes.
+(1) Se já passou das 17h40 de 21/12: conferir a 2ª rodada do Plantão (tarefa trig_01DfziCKBnMNU37YakTSShhn). As propostas das 8h47 já foram resolvidas por mim. Se ainda não passou das 17h40, deixe para depois das grandes.
 (2) Mapinhas da Burocracia aprovados (1.0.21, 21/12 09h41); nada a fazer, a não ser que eu peça ajuste (versão nova 1.0.22 em diante).
 (3) Corrigir o redirecionamento quebrado /servicos/burocracia → /servicos/travel-requirements (404 no espelho; a página certa é /travel-requirements).
-(4) Se eu avisar que fiz a troca da capa no Designer: conferir meu print, publicar só o espelho, tirar o script wascapamapaw da home e conferir a capa nas 4 línguas e nos 2 temas.
+(4) Só quando eu avisar que fiz a troca da capa no Designer: conferir meu print, publicar só o espelho, tirar o script wascapamapaw da home e conferir a capa nas 4 línguas e nos 2 temas.
 Grandes e complexas:
 (5) Europa: seguir a fila a partir do Luxemburgo (depois Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega…), um destino de cada vez (dicas 168/177/242/250; próximo gerador e67). Modo alerta (e53.py) onde os avisos mandarem não viajar; território de status disputado sem "não viaje": dica 252.
 (6) Depois, o resto da FILA-TRABALHO.md (Neste dia, exploradores dos Polos, Laços de aventura, Destaque do dia na home etc.).
