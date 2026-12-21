@@ -173,5 +173,11 @@ Luxemburgo, Macedônia do Norte, Moldávia, Mônaco, Montenegro, Noruega, Paíse
 - Fatos: reserva 1921, parque 11/8/1932, 10.501,9 ha (4.747 estrita), UNESCO 1979 (ampliado 1992 e 2014), último bisão selvagem 1919, volta em 1929. EUA nível 1 (5/6/2025).
 - Ligação: a página da Bielorrússia (belovezhskaya-pushcha) cita o PN de Białowieża só no texto; quando publicar, pode virar card de Alternativas (dica 247), numa versão nova do e53.
 
-## Próximos (depois do chat 68; próximo gerador e76)
-Reino Unido, República Tcheca, Romênia…
+## Reino Unido: Lake District, 21/12 (chat 68), NÃO publicado
+- Item `6b296404103c7145492cd614`, slug `lake-district-national-park`, ícone parque nacional, `e76.py`. Alerta `["gb"]`. Fila `e76-lake-district.json`. Sem Foto principal (FOTOW).
+- Foto `Wasdale Head and Great Gable.jpg`, John260660, CC BY-SA 4.0; capa `Wasdale_Head_and_Great_Gable-8d1b5bd4`. Candidatas: `Wast_Water__31672128247_-d3f64c8`, `Herdwick_Sheep_below_Great_Gable_Lake_District_2022_01-249cb4ad`. Categorias `Wast Water` e `Scafell Pike` (a `Lake District National Park` vem vazia).
+- Fatos: parque 9/5/1951, 2.362 km², Scafell Pike 978 m (memorial 1919), UNESCO 2017 (paisagem cultural), ampliado 2016. EUA nível 2 (9/9/2026; terrorismo, protestos, crime).
+- Níveis dos EUA já levantados (para os próximos): Rep. Tcheca 1 (8/1/2026), Romênia 1 (14/10/2025), Sérvia 2 (27/8/2026, crime), Eslovênia 1 (15/5/2026), Espanha 2 (1/8/2026), Suécia 2 (18/5/2026), Suíça 1 (14/8/2026), San Marino 2 (10/9/2026), Rússia 4 (29/12/2025), Ucrânia 4 (28/8/2026), Vaticano 2 (10/9/2026), Portugal 1, Itália 2, Grécia 1, Alemanha 2, Croácia 1, Áustria 1.
+
+## Próximos (depois do chat 68; próximo gerador e77)
+República Tcheca, Romênia…
