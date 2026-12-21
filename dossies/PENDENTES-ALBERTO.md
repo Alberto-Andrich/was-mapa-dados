@@ -9,12 +9,13 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
 | 16 | A | 20/12 21h00 | **Grande reportagem Heinz Stücke (1940–2026), 1ª prioridade, para rodar à noite enquanto o Alberto dorme.** Prompt completo em `ferramentas/reportagens/heinz-stucke-PROMPT.md` (4 línguas, 3 infográficos, galeria só com fotos livres da Category:Heinz Stücke no Commons). Conferir cada fato em fonte fidedigna antes (morte em 22/07/2026, recorde da Artemis II etc.) | **Avisar o Claude quando for dormir**; o Claude lembra a cada resposta até lá |
-| 10 | B | 20/12 18h47 | Foto de Oleg e Sophie Bely (A1.1): pedido do Alberto para anotar que é preciso pedir a foto ao Igor. | Pedir a foto ao Igor e mandar para o Claude quando chegar |
 | 3 | B | 20/12 17h03 | Rotina do Radar: vai propor até 4 assuntos novos (inclui o corte dos dias gratuitos nos parques dos EUA, 16/12). A 1ª rodada (17h05) foi cancelada sozinha; disparada de novo às 18h23. | Aprovar ou recusar as propostas quando chegarem |
-| 7 | C | 20/12 17h03 | A tarefa agendada antiga "Radar WAS atualização semanal" (desligada) ainda existe (conferido 18h23); só pode ser apagada no claude.ai. | Apagar no claude.ai, em Tarefas agendadas. 18h57: não encontrou; pediu para lembrar depois |
 
 
 ## Resolvidas
+
+- 7 (20/12 23h51): o Alberto apagou a tarefa agendada antiga do Radar.
+- 10 (20/12 23h57): o Alberto pediu ao Igor a foto de Oleg e Sophie Bely (texto do Claude); aguardar a foto chegar.
 
 - 12 (20/12 23h32): capa v2 da home não é decisão dele agora; é tarefa do Claude (terminar com os símbolos das camadas e mostrar). Está na FILA.
 | Desde | O quê | Resposta |
