@@ -10,7 +10,6 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 |---|---|---|---|---|
 | 3 | B | 20/12 17h03 | Rotina do Radar: vai propor até 4 assuntos novos (inclui o corte dos dias gratuitos nos parques dos EUA, 16/12). A 1ª rodada (17h05) foi cancelada sozinha; disparada de novo às 18h23. | Aprovar ou recusar as propostas quando chegarem |
 | 22 | B | 21/12 08h47 | Plantão: a rodada das 8h40 gravou 5 propostas de notas (ferramentas/plantao/propostas-2026-12-21-08h47.json: História, Ciência, Espaço, Oceanos, Aventura; 1 com foto) e pediu aprovação na conversa da própria tarefa agendada | Responder lá: "aprova 1, 3…", "aprova todas" ou "nenhuma" |
-| 21 | B | 21/12 08h29 | Burocracia: mini mapa de localização nos cards no lugar da silhueta. Está no espelho na 1.0.21 (09h15), com as cores pedidas às 09h08 (escuro: cinza-médio azulado; claro: tons claros, sem preto). Prints "Mini mapas 1.0.21 - tema escuro/claro" | Olhar https://was-mirror.webflow.io/travel-requirements nos dois temas e aprovar ou pedir ajuste (tamanho, zoom, posição, cores) |
 | 20 | B | 21/12 02h00 | Capa v2 já no espelho (script wascapamapaw 1.1.0, preload e og:image trocados). Falta a troca no Designer: elemento Image da capa por Code Embed (passo a passo em backup-webflow/capa-v2-2026-12-21/PASSO-A-PASSO-DESIGNER.md, mostrado no chat 64) | Fazer o passo a passo quando puder (print antes de apagar) e avisar; não clicar em Publish |
 | 18 | C | 21/12 00h35 | Home: o script wasreportagenshome (faixa de Grandes reportagens, de 29/11) foi corrigido (1.1.8), mas a faixa dele fica escondida porque o rodízio das capas 2.x já põe uma Grande reportagem no topo. | Responder: tirar o script da home (mais leve) ou deixar como está |
 
@@ -48,3 +47,5 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 20/12 18h10 | Importar o CSV de 301 da leva 3 (749 regras) | 18h14: importado; testado às 18h20 (6 endereços antigos certos) |
 | 20/12 (chat 58) | reCAPTCHA da ferramenta Reenquadrar no Chrome (A1.4) | 17h29: caixa some; decidido usar "copiar e colar" (Reenquadrar 1.0.9, sem reCAPTCHA) |
 | 20/12 16h36 | Rotina semanal do Radar | 17h00: religar e rodar agora (tarefa nova criada e disparada) |
+
+- Resolvida 21/12 09h41: B21 — Alberto aprovou os mapinhas da Burocracia 1.0.21 ("Agora os mapinhas ficaram corretos").
