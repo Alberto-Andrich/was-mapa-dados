@@ -1,0 +1,32 @@
+{
+ "dest3": {
+  "arquivo": "emb-dest-xc-1.0.0.js",
+  "novo": "<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/emb-dest-xc-1.0.0.js\" integrity=\"sha384-uVeUUlXWEfTQEMzvLGF6tScuzGqk5SfBPqlE1FCYqJAfELQPJdYaIVcYl+zRc/iu\" crossorigin=\"anonymous\"></script>",
+  "antes": 780,
+  "depois": 210
+ },
+ "expl4": {
+  "arquivo": "emb-expl-xc-1.0.0.js",
+  "novo": "<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/emb-expl-xc-1.0.0.js\" integrity=\"sha384-iXtczIS5N9jx1iqYc4FuyD6rK5fCYTElrH86AOLHKsz4/u9ThEgYAGSXw9/AzMTy\" crossorigin=\"anonymous\"></script>",
+  "antes": 776,
+  "depois": 210
+ },
+ "dest4": {
+  "arquivo": "emb-dest-para-ler-1.0.0.js",
+  "novo": "<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/emb-dest-para-ler-1.0.0.js\" integrity=\"sha384-Qp0UbGXBDST0oKxJCY4lIdrhM2uHZQfCRPxHdjKNV7jWWphr0KngX8QXsUI6OGTI\" crossorigin=\"anonymous\"></script>\n<script src=\"https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b095c28e72928fe84a49808%2Fwasidiomascss-1.0.0.js\"></script>\n<script src=\"https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b095c288ab6cc6fb1061683%2Fwasidiomas-1.0.0.js\"></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/livros/wasmosaicolivros-1.2.4.js\"></script>",
+  "antes": 3218,
+  "depois": 649
+ },
+ "expl5": {
+  "arquivo": "emb-expl-para-ler-1.0.0.js",
+  "novo": "<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/emb-expl-para-ler-1.0.0.js\" integrity=\"sha384-8QQC9rBxVg9By8wWOMPgcBYcfiSsE3Jaoaogn9mde3AVLw2ELj2Vk6NXoe+VTWq9\" crossorigin=\"anonymous\"></script>\n<script src=\"https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b095c28e72928fe84a49808%2Fwasidiomascss-1.0.0.js\"></script>\n<script src=\"https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b095c288ab6cc6fb1061683%2Fwasidiomas-1.0.0.js\"></script>",
+  "antes": 2899,
+  "depois": 539
+ },
+ "dest5": {
+  "arquivo": "emb-galeria-1.0.0.js",
+  "novo": "<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/site/emb-galeria-1.0.0.js\" integrity=\"sha384-i4nfQbgX3Ivr4q2mE99IIRZiwfqpurqBzE6nEJg6+IoTBrHI/RYnm66rGBya+F59\" crossorigin=\"anonymous\"></script>",
+  "antes": 3383,
+  "depois": 210
+ }
+}
