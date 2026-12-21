@@ -1,8 +1,4 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 429; faltam: 4
-ok Hohes_Venn_im_Mai-be83562 (1920, 1280)
-ok Paysage_des_Hautes_Fagnes-76cd0505 (1920, 1283)
-ok R_serve_Naturelle_des_Hautes_Fagnes__Parc_Naturel_Hautes_Fag-47804c03 (1920, 1280)
-ok Traumlandschaft-d638f365 (1920, 1280)
-novas: 4 prontas: 574 erros: 0
+lista: 429; faltam: 0
+novas: 0 prontas: 574 erros: 0
