@@ -20,7 +20,7 @@ Gerador em `gerador/` (copiado do da África: `build.py` com região Europa e co
 - Item `6b290852ec44d700c4edd0b7`, slug `oulanka-national-park`, 4 línguas, ícone parque nacional, `e59.py` (corpo normal), semáforo jun.–set. (fev.–abr. e out. intermediários). Alerta `["fi"]`. Fila `e59-oulanka.json`.
 - Foto `Kiutaköngäs of Oulankajoki towards northeast … 2021 June.jpg`, Ximonic (Simo Räsänen), CC BY-SA 3.0; capa `Kiutak_ng_s_of_Oulankajoki_towards_northeast_in_Oulanka_Nati-b744d1d0`. Não usadas: `Kanjonin_kurkistus_by_Savinajoki_in_Oulanka_National_Park__S-a8ed5257`, `Kiutak_ng_s_rapids7-1de9a202`, `Oulanka_National_Park__Finland__54124204489_-30ffa5ed` (Ninara). Busca `perfil-cs-fi-*`, `perfil-wpimg-fi-oulanka`.
 - Fatos e "depende da fonte": PN 1956 (com outros 6), ampliado 1982 e 1989; 270 km² (290 pela Metsähallitus, folheto 05/2022); Karhunkierros 82 km, aberta 1954, mantida jun.–out., ~4 dias; Pieni Karhunkierros 12 km; Kanjonin kurkkaus 6 km; proposta de parque 1897; estação de pesquisa 1966; 187.400 visitas em 2024; vizinho do PN Paanajärvi (Rússia). Texto não diz se os postos de fronteira estão abertos (só "não há passagem pelo parque"). EUA nível 1 (13/3/2026).
-- Conferido no espelho (Chrome) ~08h14: PT/EN/ES/FR 200; capa do Worker; 0 fotos do CDN no corpo; mini mapa; escuro e claro 44 textos, 0 baixos. Tema de volta no escuro.
+- Conferido no espelho (Chrome) ~08h09: PT/EN/ES/FR 200; capa do Worker; 0 fotos do CDN no corpo; mini mapa; escuro e claro 44 textos, 0 baixos. Tema de volta no escuro.
 
 ## Próximos
 Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia e Herzegovina, Bulgária, Dinamarca…
