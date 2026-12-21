@@ -47,6 +47,11 @@ Gerador em `gerador/` (copiado do da África: `build.py` com região Europa e co
 - Fatos e "depende da fonte": lei de 13/12/2012 (anúncio da AMMK em 24/12/2012: 62.488 ha; Wikipedia: 63.028 ha); de 500 a 2.656 m (Gjeravica, "segunda mais alta" do Kosovo em algumas fontes: o texto não diz a posição); lago de Gjeravica ~2.200 m; >1.000 plantas; proposta de proteção em 2003; Visoki Dečani UNESCO 2004. EUA nível 2 (25/8/2026).
 - Conferido no espelho (Chrome) ~08h53: PT/EN/ES/FR 200; capa do Worker; 0 fotos do CDN no corpo; mini mapa; escuro e claro 44 textos, 0 baixos. Tema de volta no escuro.
 
+## Letônia: Parque Nacional de Gauja, 21/12 (chat 66)
+- Item `6b29144c2c4acac37aa57749`, slug `gauja-national-park`, 4 línguas, ícone parque nacional, `e64.py` (corpo normal), semáforo mai.–set. Alerta `["lv"]`. Fila `e64-gauja.json`.
+- Foto `Skats uz Velnalas klintīm.jpg`, Laaciz, CC BY-SA 4.0 (falésia refletida no Gauja); capa `Skats_uz_Velnalas_klint_m-b608f2e4`. Não usadas: `Gaujas_senleja_Sigulda_1-85e36bc8` (CC0, vale com Turaida ao longe), `Gaujas_ruden_-b5f35401` (vale no outono), `Zvartes_Iezis-3-daaecbc6`. Busca `perfil-cs-lv-*`.
+- Fatos: fundado 14/9/1973 (1º e maior PN da Letônia), 91.786 ha (917,45 a 917,87 km² conforme a fonte); arenito devoniano 350–370 Ma; >500 monumentos; Gūtmaņa ala, a gruta mais espaçosa dos bálticos; Natura 2000 desde 2004; caminhadas em Sigulda desde o séc. XIX; Turaida 1214; ~900 plantas, 149 aves (o texto diz "mais de 140"). EUA nível 1 (1/4/2026).
+
 ## Próximos
 Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia e Herzegovina, Bulgária, Dinamarca…
 
@@ -101,4 +106,4 @@ Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia 
 - Conferido no espelho (Chrome): escuro e claro 110 textos, 0 baixos; capa do Worker; 0 fotos do CDN no corpo; mini mapa; EN/ES/FR 200. Tema de volta no escuro.
 
 ## Próximos (depois do chat 65)
-Letônia, Liechtenstein, Lituânia, Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
+Liechtenstein, Lituânia, Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
