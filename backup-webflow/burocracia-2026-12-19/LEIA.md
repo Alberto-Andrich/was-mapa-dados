@@ -58,8 +58,8 @@ Pedido do Alberto (chat 51, 23h30; chat 52, 23h35): Serviço 2, Burocracia, come
 - Espelho publicado ~09h28. Não conferido no navegador nesta sessão (o espelho e o Worker não abrem daqui); conferir nos dois temas.
 - Desfazer: principal → burocracia-1.0.19.js; fichas → burocracia-1.0.15.js.
 
-## 21/12 09h40 — Burocracia 1.0.21 (chat 66, pedido do Alberto 09h25)
+## 21/12 09h35 — Burocracia 1.0.21 (chat 66, pedido do Alberto 09h25)
 - Problema: no celular, abrindo a página já no tema claro, o mini mapa dos cards ficava escuro. Causa: o passo automático do tema (tema-1.1.35, data-tcf/data-tcs) marca formas SVG de cor clara e as pinta de #1a1d21 com !important. Trocando de tema pelo botão não acontecia, por isso o teste anterior não pegou.
-- 1.0.21 = 1.0.20 (da outra sessão, mapa grande claro) + !important nas cores do mini mapa (seletores com 3 :not(#id), ganham do tema). Rodapé trocado, espelho publicado 09h40. Conferido: claro ao abrir 199/199 certos, escuro 199/199. Desfazer: burocracia-1.0.20.js.
+- 1.0.21 = 1.0.20 (da outra sessão, mapa grande claro) + !important nas cores do mini mapa (seletores com 3 :not(#id), ganham do tema). Rodapé trocado, espelho publicado ~09h33 (o comentário do rodapé diz 09h40 por engano). Conferido: claro ao abrir 199/199 certos, escuro 199/199. Desfazer: burocracia-1.0.20.js.
 - INCIDENTE: às 09h28 este chat gravou por engano um burocracia-1.0.20.js por cima do 1.0.20 da outra sessão (commit 05cc8828). Restaurado idêntico ao commit 22d8abf7 no commit c736cdb9; o Worker serviu a versão errada por poucos minutos. Lição (dica 257): antes de criar versão nova, faça git pull e ls da pasta logo antes do commit, porque a outra sessão pode ter criado o mesmo número nesse intervalo.
 - Teste de tema daqui em diante: além do botão, abrir a página com localStorage.wasTema='claro' e recarregar (dica 258).
