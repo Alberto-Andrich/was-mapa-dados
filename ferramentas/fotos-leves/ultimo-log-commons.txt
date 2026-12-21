@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 493; faltam: 4
-ok Autumnal_scene_of_nature_on_the_Gali_ica-2692493e (1920, 1025)
-ok Galichica_pogled_2013-f6225960 (1920, 1133)
-ok Ljubanishta_od_Galicica-65fad9ef (1920, 1080)
-ok Panorama_View_of_Ohrid_and_Prespa_Lakes_from_top_of_Galicica-863e9b88 (1920, 1028)
-novas: 4 prontas: 641 erros: 0
+lista: 497; faltam: 4
+ok 2025_Dwejra_coast-6f187b56 (1920, 1371)
+ok Dwejra_Bay__Gozo__Malta__48264341621_-7a130915 (1920, 1280)
+ok Dwejra_coast_2025-05-02-2ac3e2b1 (1920, 1218)
+ok Inland_Sea_Dwejra_on_Gozo-1fdba12 (1920, 1551)
+novas: 4 prontas: 645 erros: 0
