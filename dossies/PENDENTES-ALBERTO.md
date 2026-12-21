@@ -8,6 +8,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
+| 16 | A | 20/12 21h00 | **Grande reportagem Heinz Stücke (1940–2026), 1ª prioridade, para rodar à noite enquanto o Alberto dorme.** Prompt completo em `ferramentas/reportagens/heinz-stucke-PROMPT.md` (4 línguas, 3 infográficos, galeria só com fotos livres da Category:Heinz Stücke no Commons). Conferir cada fato em fonte fidedigna antes (morte em 22/07/2026, recorde da Artemis II etc.) | **Avisar o Claude quando for dormir**; o Claude lembra a cada resposta até lá |
 | 13 | A | 20/12 20h32 | Página Plantão WAS no espelho (fora do menu): avaliar visual e conteúdo | Abrir was-mirror.webflow.io/news-now (e /en/news-now) e dizer o que mudar; dizer quando entra no menu e em que lugar |
 | 14 | B | 20/12 20h32 | Plantão: notas hoje ficam num arquivo do Worker (sem custo, revisadas pelo Claude). Para virar automático com IA e coleção "Notícias / Wire" no CMS (esquema em ferramentas/plantao/PROJETO-PLANTAO.md) é preciso: (a) ordem para criar a coleção (cria página-modelo /wire/... que vai ao domínio oficial na publicação); (b) conta Make.com ou n8n e chave da API de IA | Dizer se quer a coleção no CMS e a automação, ou se segue com o arquivo do Worker atualizado nos chats |
 | 15 | C | 20/12 20h32 | Plantão: frequência das notas | Dizer quantas notas por dia (sugestão: 6 a 10) e se pode haver nota sem imagem |
