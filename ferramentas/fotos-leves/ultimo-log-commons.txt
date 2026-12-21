@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 513; faltam: 4
-ok Besseggen_Ridge__Norway__14679689190_-4d29fade (1920, 1272)
-ok Besseggen_above_Gjende-1275b287 (1920, 1280)
-ok Besseggen_ridge-70c4c5bd (1920, 1280)
-ok Bessvatnet-Besseggen-Gjende-c2c68123 (1920, 1302)
-novas: 4 prontas: 661 erros: 0
+lista: 517; faltam: 4
+ok Kwelder_Schiermonnikoog_Oostpunt_Karrepad_Balg_Oosterstrand-d7d240ca (1920, 1440)
+ok Schiermonnikoog__51160859387_-2032dcb2 (1920, 1080)
+ok Schiermonnikoog_-_De_Oorsprong-4292f0c1 (1920, 1280)
+ok Schiermonnikoog-Noordzeestrand-a70b4a26 (1920, 1440)
+novas: 4 prontas: 665 erros: 0
