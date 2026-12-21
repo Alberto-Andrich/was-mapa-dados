@@ -139,5 +139,11 @@ Luxemburgo, Macedônia do Norte, Moldávia, Mônaco, Montenegro, Noruega, Paíse
 - Fatos: Azure Window 28 m, caiu 8/3/2017; Blue Hole (PADI: ~15 m média, 25 m máx.); Inland Sea com túnel de ~60 m; torre de Dwejra 1652; Natura 2000; lista indicativa da UNESCO (Qawra/Dwejra). EUA nível 1 (9/7/2026).
 - Conferido: escuro 0 baixos; claro só os 2 de 4,46 do modelo; EN/ES/FR 200.
 
-## Próximos (depois do chat 67; próximo gerador e70)
-Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (Białowieża), Reino Unido, República Tcheca, Romênia…
+## Moldávia: Orheiul Vechi, 21/12 (chat 67), espelho publicado ~10h43
+- Item `6b292c2ce6b75194de622778`, slug `orheiul-vechi`, 4 línguas, ícone caverna (mosteiro na rocha), kicker "Desfiladeiro · Moldávia", `e70.py`. Modo normal (EUA nível 2 por munição não detonada; nível 3 só na Transnístria, fora do destino). Alerta `["md"]`. Fila `e70-orheiul-vechi.json`.
+- Foto `Old Orhei dramatic landscape.jpg`, Sovernigo, CC BY-SA 4.0; capa `Old_Orhei_dramatic_landscape-efa8df11`. Candidatas: `Old_Orhei_Moldova-2a9c423a`, `Lunca_R_utului_la_Orheiul_Vechi-a66530ca`, `Manastirea_de_pe_stinca_Orheiul_Vechi-3d2234b5`. Categoria `Orheiul Vechi` (200 arquivos).
+- Fatos: UNESCO lista indicativa 22/2/2017 (anfiteatro 3,5 × 1,5 km, 14 km do Dniester); grutas desde o séc. XIV, túneis de 1820; Shehr al-Jedid (Horda Dourada, séc. XIV). EUA nível 2 (7/7/2026).
+- Conferido: escuro 0 baixos; claro só os 2 de 4,46 do modelo; EN/ES/FR 200.
+
+## Próximos (depois do chat 67; próximo gerador e71)
+Mônaco, Montenegro, Noruega, Países Baixos, Polônia (Białowieża), Reino Unido, República Tcheca, Romênia…
