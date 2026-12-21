@@ -10,3 +10,5 @@ wrangler.jsonc
 node_modules
 CLOUDFLARE.md
 worker/
+backup-webflow
+hemeroteca
