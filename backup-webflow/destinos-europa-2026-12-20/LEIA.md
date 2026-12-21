@@ -189,5 +189,13 @@ Luxemburgo, Macedônia do Norte, Moldávia, Mônaco, Montenegro, Noruega, Paíse
 - Foto `Muntii Retezat 02.jpg`, Gugalcrom123, CC BY-SA 4.0; capa `Muntii_Retezat_02-a85afc9f` (vale com pinheiros-anões e crista de granito). Candidatas: `Retezat_Mountain_-_Bucura_Lake_02-95c1f8b5` (Thalpha, CC BY 3.0; Bucura com neblina e uma camurça), `Muntii_Retezat_03-a849f49e`, `Retezat_National-38193f3e`. Só a categoria `Retezat National Park` tem arquivos (14); `Bucura Lake`, `Peleaga Peak`, `Zănoaga Lake` e `Retezat Mountains` vêm vazias.
 - Fatos: parque 1935 (primeiro do país), 38.047 ha, Peleaga 2.509 m, ~80 lagos glaciais, Bucura ~2.040 m (maior), Zănoaga 29 m (mais fundo), biosfera UNESCO 1979, Gemenele, administração 1999, lei 2000. Acesso Cârnic (trem a Ohaba de sub Piatră) e Gura Apei. Ursos na segurança. EUA nível 1 (14/10/2025).
 
-## Próximos (depois do chat 69; próximo gerador e79)
-Rússia (nível 4: modo alerta, e53.py), San Marino, Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta), Vaticano…
+## Rússia: PULADA no chat 69 (pergunta para o Alberto, fim da fila)
+- A Rússia já tem 7 destinos (destinos-paises.json): mount-elbrus (continente Europa), murmansk, kola-superdeep-borehole, lake-baikal, wrangel-island, cape-chelyuskin, northeast-passage. Uma página nova em modo alerta acrescentaria pouco; ficou para o Alberto decidir.
+
+## San Marino: Monte Titano e as Três Torres, 21/12 (chat 69), NÃO publicado
+- Item `6b296b8e98102a1d73d17bc8`, slug `mount-titano-three-towers`, ícone expedição (país sem parque nacional, dica 251), kicker "Trilha de montanha · San Marino", `e79.py`. Alerta `["sm"]`. Fila `e79-monte-titano.json`. Sem Foto principal (FOTOW em `destinos-atlas-1.0.7.js`).
+- Foto `Torre Guaita (San Marino) large view.jpg`, Terragio67, CC BY-SA 4.0; capa `Torre_Guaita__San_Marino__large_view-692bb303`. Candidatas: `Paraglide_and_Cesta_tower_-_San_Marino_-_GT_06_-_2024_04_30-93e62b89`, `San_marino__veduta_del_monte_titano_01-47678dbf`, `San_Marino_001-c51866ad`. Categoria `Monte Titano` (36) e `Three Towers of San Marino` (13); `Guaita`, `Cesta (San Marino)` e `Passo delle Streghe` vêm vazias.
+- Fatos: 61 km², fundação tradicional 3/9/301, Titano 739 m, Guaita séc. XI, Cesta séc. XIII (museu de armas, 1956), Montale séc. XIV (fechada), UNESCO 2008 (55 ha). Não é UE nem Schengen, fronteira aberta com a Itália. EUA nível 2 (10/9/2026).
+
+## Próximos (depois do chat 69; próximo gerador e80)
+Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta), Vaticano…
