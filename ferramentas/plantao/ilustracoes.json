@@ -106,8 +106,86 @@
  },
  "5f1627b64b": {
   "termo": "scuba diver",
-  "candidatas": [],
-  "recusadas": []
+  "candidatas": [
+   {
+    "titulo": "File:Ship wreck Carnatic 2017-04-22 Egypt-7947.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg/1920px-Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "W.Strickling",
+    "w": 2954,
+    "h": 2214
+   },
+   {
+    "titulo": "File:Ice tube.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ice_tube.jpg/1920px-Ice_tube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ice_tube.jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Erwan AMICE",
+    "w": 4256,
+    "h": 2832
+   },
+   {
+    "titulo": "File:Scuba diver SCTLD antibiotic paste.png",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/25/Scuba_diver_SCTLD_antibiotic_paste.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Scuba_diver_SCTLD_antibiotic_paste.png",
+    "lic": "Public domain",
+    "autor": "Joe Snyder/NOAA",
+    "w": 1153,
+    "h": 939
+   },
+   {
+    "titulo": "File:Scuba diver hand signal P for plastic.png",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/78/Scuba_diver_hand_signal_P_for_plastic.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Scuba_diver_hand_signal_P_for_plastic.png",
+    "lic": "CC BY-SA 3.0",
+    "autor": "Eric Hamiter",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Scuba diver laser photogrammetry shipwreck.png",
+    "largura 433"
+   ],
+   [
+    "File:Underwater photograph of a recreational scuba diver in Playa del Carmen 2006.jpg",
+    "largura 691"
+   ],
+   [
+    "File:Wisconsin Shipwreck Coast National Marine Sanctuary scuba diver on ship.png",
+    "largura 432"
+   ],
+   [
+    "File:Florida Keys National Marine Sanctuary scuba diver filmng coral reef nursery.png",
+    "largura 607"
+   ],
+   [
+    "File:NOAA scuba diver surveying bleached corals.jpg",
+    "largura 960"
+   ],
+   [
+    "File:Scuba diver practising a no mask swim.jpg",
+    "largura 720"
+   ],
+   [
+    "File:Joseph S. Fay with scuba diver.png",
+    "largura 936"
+   ],
+   [
+    "File:A scuba diver with arms positioned ready for ascent.jpg",
+    "largura 540"
+   ],
+   [
+    "File:A scuba diver blowing a bubble ring.jpg",
+    "largura 540"
+   ],
+   [
+    "File:Molasses Reef diver transplants sea plume.png",
+    "largura 745"
+   ]
+  ]
  },
  "f6aa6395ef": {
   "termo": "File:The Gulf of California separates mainland Mexico from the Baja California Peninsula (iss073e0865795).jpg",
@@ -275,68 +353,82 @@
   "recusadas": []
  },
  "c06be56795": {
-  "termo": "Herculaneum papyrus",
-  "candidatas": [],
+  "termo": "File:Heruclaneum Papyrus 1521 f001r, British Library 01.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Heruclaneum Papyrus 1521 f001r, British Library 01.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Heruclaneum_Papyrus_1521_f001r%2C_British_Library_01.jpg/1920px-Heruclaneum_Papyrus_1521_f001r%2C_British_Library_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Heruclaneum_Papyrus_1521_f001r,_British_Library_01.jpg",
+    "lic": "Public domain",
+    "autor": "unknown, held at British Library",
+    "w": 2000,
+    "h": 1432
+   }
+  ],
   "recusadas": []
  },
  "ddf7d46007": {
   "termo": "Pyrenees winter snow mountains",
-  "candidatas": [],
-  "recusadas": []
- },
- "78760fa9c9": {
-  "termo": "fossil scorpion Devonian",
   "candidatas": [
    {
-    "titulo": "File:Brontoscorpio anglicus material (Praearcturus gigas).png",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/14/Brontoscorpio_anglicus_material_%28Praearcturus_gigas%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Brontoscorpio_anglicus_material_(Praearcturus_gigas).png",
-    "lic": "CC BY 4.0",
-    "autor": "Richard J. Howard, Russell J. Garwood, Gregory D. Edgecombe, David A. Legg",
-    "w": 1262,
-    "h": 1126
+    "titulo": "File:Snow in the Pyrenees Mountains (MODIS 2026-05-22).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Snow_in_the_Pyrenees_Mountains_%28MODIS_2026-05-22%29.jpg/1920px-Snow_in_the_Pyrenees_Mountains_%28MODIS_2026-05-22%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Snow_in_the_Pyrenees_Mountains_(MODIS_2026-05-22).jpg",
+    "lic": "Public domain",
+    "autor": "MODIS Land Rapid Response Team, NASA GSFC",
+    "w": 2622,
+    "h": 2177
    },
    {
-    "titulo": "File:Brontoscorpio.png",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Brontoscorpio.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Brontoscorpio.png",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Tim Bertelink",
-    "w": 1500,
-    "h": 1012
+    "titulo": "File:Crossing the Pyrenees Mountains - 51103673733.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Crossing_the_Pyrenees_Mountains_-_51103673733.jpg/1920px-Crossing_the_Pyrenees_Mountains_-_51103673733.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Crossing_the_Pyrenees_Mountains_-_51103673733.jpg",
+    "lic": "CC BY 2.0",
+    "autor": "Mike McBey",
+    "w": 3461,
+    "h": 1434
    },
    {
-    "titulo": "File:20210123 Outdated Brontoscorpio anglicus size estimation.png",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/8/89/20210123_Outdated_Brontoscorpio_anglicus_size_estimation.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:20210123_Outdated_Brontoscorpio_anglicus_size_estimation.png",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Junnn11",
-    "w": 1500,
-    "h": 700
+    "titulo": "File:Pyrénées (163444705).jpeg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Pyr%C3%A9n%C3%A9es_%28163444705%29.jpeg/1920px-Pyr%C3%A9n%C3%A9es_%28163444705%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pyr%C3%A9n%C3%A9es_(163444705).jpeg",
+    "lic": "CC BY 3.0",
+    "autor": "Hareski",
+    "w": 2048,
+    "h": 740
    },
    {
-    "titulo": "File:20201227 Pterygotus anglicus.png",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/20201227_Pterygotus_anglicus.png/1920px-20201227_Pterygotus_anglicus.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:20201227_Pterygotus_anglicus.png",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Junnn11",
-    "w": 2750,
-    "h": 1200
+    "titulo": "File:124.San Vicente de Labuerda nieve.JPG",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/124.San_Vicente_de_Labuerda_nieve.JPG/1920px-124.San_Vicente_de_Labuerda_nieve.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:124.San_Vicente_de_Labuerda_nieve.JPG",
+    "lic": "CC BY 3.0",
+    "autor": "Juan R. Lascorz",
+    "w": 2672,
+    "h": 1616
    }
   ],
   "recusadas": [
    [
-    "File:Notable fossil scorpion species Dunlop Garwood 2024.png",
-    "figura/mapa/pintura"
+    "File:The return of snow to the Pyrenees (Copernicus 2026-12-01).webp",
+    "licença Attribution"
    ],
    [
-    "File:Waeringoscorpio hefteri PWL20075000-LS.png",
-    "largura 459"
+    "File:First snowfall of the season over the Pyrenees (Copernicus 2025-11-12).png",
+    "licença Attribution"
    ],
    [
-    "File:Brontoscorpio anglicus.jpg",
-    "largura 525"
+    "File:First snowfall of the season over the Pyrenees (Copernicus 2025-11-12).webp",
+    "licença Attribution"
+   ],
+   [
+    "File:Valle de Tena dic 08.jpg",
+    "largura 800"
    ]
   ]
+ },
+ "78760fa9c9": {
+  "termo": "fossil scorpion Devonian",
+  "candidatas": [],
+  "recusadas": []
  }
 }

@@ -386,7 +386,11 @@
       "Le résultat confirme que les poissons perçoivent bien plus qu’on ne le pensait sur ceux qui entrent dans leur milieu."
      ]
     }
-   }
+   },
+   "img": "5f1627b64b",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg/1920px-Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "W.Strickling, Wikimedia Commons, CC BY-SA 4.0"
   },
   {
    "id": "f6aa6395ef",
@@ -1086,7 +1090,11 @@
      ],
      "alt": "Image d’illustration : fragment carbonisé de papyrus d’Herculanum, encadré"
     }
-   }
+   },
+   "img": "c06be56795",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Heruclaneum_Papyrus_1521_f001r%2C_British_Library_01.jpg/1920px-Heruclaneum_Papyrus_1521_f001r%2C_British_Library_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "unknown, held at British Library, Wikimedia Commons, Public domain"
   },
   {
    "id": "ddf7d46007",
@@ -1129,7 +1137,11 @@
      ],
      "alt": "Image d’illustration de montagnes enneigées des Pyrénées"
     }
-   }
+   },
+   "img": "ddf7d46007",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Snow_in_the_Pyrenees_Mountains_%28MODIS_2026-05-22%29.jpg/1920px-Snow_in_the_Pyrenees_Mountains_%28MODIS_2026-05-22%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "MODIS Land Rapid Response Team, NASA GSFC, Wikimedia Commons, Public domain"
   },
   {
    "id": "78760fa9c9",
@@ -1172,11 +1184,7 @@
      ],
      "alt": "Image d’illustration d’un fossile de scorpion préhistorique"
     }
-   },
-   "img": "78760fa9c9",
-   "img_src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Brontoscorpio_anglicus_material_%28Praearcturus_gigas%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "img_ilustr": true,
-   "img_credito": "Richard J. Howard, Russell J. Garwood, Gregory D. Edgecombe, David A. Legg, Wikimedia Commons, CC BY 4.0"
+   }
   }
  ]
 }
