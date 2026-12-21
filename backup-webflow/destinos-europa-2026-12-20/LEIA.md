@@ -119,7 +119,7 @@ Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia 
 - Conferido no espelho (Chrome): escuro e claro 110 textos, 0 baixos; capa do Worker; 0 fotos do CDN no corpo; mini mapa; EN/ES/FR 200. Tema de volta no escuro.
 
 ## Próximos (depois do chat 66; próximo gerador e67)
-Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
+Luxemburgo, Macedônia do Norte, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
 
 ## Luxemburgo: Mullerthal Trail, 21/12 (chat 67), espelho publicado ~10h20
 - Item `6b29265e208faa8bb02ec706`, slug `mullerthal-trail`, 4 línguas, ícone expedição (o país não tem parque nacional; dica 251), kicker "Trilha · Luxemburgo", `e67.py`. Alerta `["lu"]`. Fila `e67-mullerthal-trail.json` (gravar; conferido igual nas 4 línguas).
@@ -133,5 +133,11 @@ Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega,
 - Fatos: 1958, ~227 km², Magaro 2.255 m, Ohrid 695 m / Prespa ~850 m, ~2/3 no patrimônio UNESCO de Ohrid (1979/1980, ampliado 2019), taxa de cume no Magaro desde 2014. EUA nível 1 (10/9/2026).
 - Conferido: escuro 128 textos, 0 baixos; claro só os 2 de 4,46 do modelo (legenda do semáforo e crédito da foto, em todos os destinos); EN/ES/FR 200.
 
-## Próximos (depois do chat 67; próximo gerador e69)
+## Malta: Dwejra (Gozo), 21/12 (chat 67), espelho publicado ~10h35
+- Item `6b292a4490d446fa625ebf60`, slug `dwejra-gozo`, 4 línguas, ícone mergulho, kicker "Mergulho · Malta", `e69.py`. Alerta `["mt"]`. Fila `e69-dwejra.json` (gravar; conferido igual nas 4 línguas).
+- Foto `Inland Sea Dwejra on Gozo.jpg`, Simongozo, CC BY-SA 4.0; capa `Inland_Sea_Dwejra_on_Gozo-1fdba12` (atenção: hash de 7 caracteres). Candidatas: `2025_Dwejra_coast-6f187b56` (Fungus Rock e ondas, CC0), `Dwejra_Bay__Gozo__Malta__48264341621_-7a130915`, `Dwejra_coast_2025-05-02-2ac3e2b1`. Só a categoria `Dwejra` tem arquivos.
+- Fatos: Azure Window 28 m, caiu 8/3/2017; Blue Hole (PADI: ~15 m média, 25 m máx.); Inland Sea com túnel de ~60 m; torre de Dwejra 1652; Natura 2000; lista indicativa da UNESCO (Qawra/Dwejra). EUA nível 1 (9/7/2026).
+- Conferido: escuro 0 baixos; claro só os 2 de 4,46 do modelo; EN/ES/FR 200.
+
+## Próximos (depois do chat 67; próximo gerador e70)
 Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (Białowieża), Reino Unido, República Tcheca, Romênia…
