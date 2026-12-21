@@ -35,3 +35,10 @@ https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b1862e5d5552c41d3bf
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b164240ea59aab8a59abf55_wassugestoes01.json
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b1661d47a4c641495a7fda5_wasdestav-1.0.0.js
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b164252a34a2763fabdf4e5_wascontinue-1.1.0.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b19a974617e3218ba7a1b55_wasexphistmapas-1.11.0.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0ffe28e736e1937a19d2df_wasmosaico-1.0.5.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b18166f3b1ced2ca85a4eeb_waslivrobotoes-1.2.12.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b12d535b60de64df0f24ba1_paraler-1.1.6.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b1aac01a23b02c254b1b1f1_wasmapatoque-1.0.12.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b095c28e72928fe84a49808%2Fwasidiomascss-1.0.0.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b095c288ab6cc6fb1061683%2Fwasidiomas-1.0.0.js

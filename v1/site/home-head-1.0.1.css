@@ -1,0 +1,113 @@
+/* WAS home-head 1.0.1 (21/12/2026, chat 70): = 1.0.0 + bloqueio da foto de fundo original das galerias enquanto a copia leve do Worker entra (classe was-gal-bloq posta por home-cedo-1.0.0.js). Nunca editar: fazer versao nova. Desfazer: voltar o link para home-head-1.0.0.css. */
+/* WAS home-head 1.0.1 (estilos) (21/12/2026, chat 70): código que ficava escrito no head da Home (código de página), agora no Worker para a página ficar mais leve. Conteúdo igual. Nunca editar: fazer versão nova. Desfazer: colar de volta backup-webflow/html-leve-2026-12-21/home/.
+ * Histórico:
+ * 21/12 chat 64: preload da capa v2 (Worker); antes capa-v12-rotas299 do CDN, ver backup-webflow/capa-v2-2026-12-21/home-head-antes.html
+ * 13/12 17h40-18h30 (Alberto): abas de Destinos de Aventura e o "5 de N" com o total real do CMS (via Worker); 1.0.1 = hover claro no Indice de campo; 1.0.2 = fundos do Mapa e do Altos e baixos trocados no tema claro; 1.0.3 = titulo "Biblioteca"; 1.0.4 = barra vertical vermelha nos titulos das faixas no tema claro. Desfazer: voltar para versao anterior ou apagar daqui ate "fim contagens destinos". Registro backup-webflow/worker-cms-2026-12-13/LEIA.md
+ * fim contagens destinos
+ */
+/* era <style id="was-ge-uma-linha"> */
+/* 26/11: Grandes exploradores = 1 linha de 5; tablet/celular = 1 linha que desliza */
+#grandes-exploradores-home .ge-4col{grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+#grandes-exploradores-home .dw-card-p{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:991px){#grandes-exploradores-home .ge-4col{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:40%;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:10px;gap:14px}#grandes-exploradores-home .ge-4col>.dw-card{scroll-snap-align:start}}
+@media (max-width:767px){#grandes-exploradores-home .ge-4col{grid-auto-columns:62%}}
+@media (max-width:479px){#grandes-exploradores-home .ge-4col{grid-auto-columns:78%}}
+/* era <style id="was-gal-sorteio"> */
+.home-galeria-list .home-galeria-item:nth-child(n+2){display:none}
+/* era <style id="was-destinos-atlas"> */
+/* 26/11: Destinos na home, direção A "Atlas de campo" */
+#destinos-home{--dl:#262d37;--dm:#9aa3ad;--dt:#e6e6e6;--dw:#fff;--dr:#b90000;--db:#11161d}
+#destinos-home .dsa-lead{max-width:820px;margin:14px 0 0;font:300 clamp(17px,1.25vw,19px)/1.55 Lato,sans-serif;color:var(--dm)}
+#destinos-home .dsa-tabs{display:flex;gap:clamp(18px,2.2vw,34px);margin:clamp(28px,3vw,44px) 0 0;border-bottom:1px solid var(--dl);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+#destinos-home .dsa-tabs::-webkit-scrollbar{display:none}
+#destinos-home .dsa-tab{flex:0 0 auto;-webkit-appearance:none;appearance:none;background:none;border:0;border-bottom:2px solid transparent;margin-bottom:-1px;padding:14px 0 13px;color:var(--dm);font:600 14px/1 Montserrat,sans-serif;cursor:pointer;white-space:nowrap;transition:color .2s,border-color .2s}
+#destinos-home .dsa-tab sup{font:400 11px/1 Lato,sans-serif;margin-left:4px;color:#6b747e;vertical-align:4px}
+#destinos-home .dsa-tab:hover{color:var(--dt)}
+#destinos-home .dsa-tab[aria-selected="true"]{color:var(--dw);border-bottom-color:var(--dw)}
+#destinos-home .dsa-tab:focus-visible,#destinos-home .dst-link:focus-visible,#destinos-home .dsa-more:focus-visible,#destinos-home .dsa-stage-link:focus-visible{outline:2px solid #fff;outline-offset:3px}
+#destinos-home .dsa-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:clamp(32px,4vw,64px);margin-top:clamp(28px,3vw,44px);align-items:start}
+#destinos-home .dsa-stage-fig{display:block;margin:0;aspect-ratio:3/2;background:var(--db);overflow:hidden}
+#destinos-home .dsa-stage-fig img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;transition:opacity .35s ease}
+#destinos-home .dsa-stage-fig img.is-out{opacity:0}
+#destinos-home .dsa-stage-txt{padding-top:26px;max-width:820px;min-height:210px}
+#destinos-home .dsa-stage-meta{font:400 12px/1.4 Lato,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--dm)}
+#destinos-home .dsa-stage-nome{margin:10px 0 0;font:700 clamp(26px,2.5vw,42px)/1.12 Montserrat,sans-serif;color:var(--dw);text-transform:none}
+#destinos-home .dsa-stage-resumo{margin:14px 0 0;font:300 clamp(17px,1.2vw,19px)/1.6 Lato,sans-serif;color:var(--dt);max-width:680px}
+#destinos-home .dsa-stage-link{display:inline-block;margin-top:16px;color:var(--dw);font:600 15px/1 Montserrat,sans-serif;text-decoration:none;padding:6px 0;border-bottom:2px solid var(--dr)}
+#destinos-home .dsa-stage-link span{display:inline-block;transition:transform .2s}
+#destinos-home .dsa-stage-link:hover span{transform:translateX(4px)}
+#destinos-home .dsa-index-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-bottom:12px;font:400 12px/1.4 Lato,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--dm)}
+#destinos-home .dst-list{counter-reset:dst;border-bottom:1px solid var(--dl)}
+#destinos-home .dst-item[hidden],#destinos-home .w-dyn-empty{display:none}
+#destinos-home .dst-link{counter-increment:dst;display:grid;grid-template-columns:28px clamp(120px,10.5vw,168px) minmax(0,1fr);gap:18px;align-items:center;padding:16px 14px 16px 0;border-top:1px solid var(--dl);color:inherit;text-decoration:none;transition:background-color .2s}
+#destinos-home .dst-link::before{content:counter(dst,decimal-leading-zero);font:600 13px/1 Montserrat,sans-serif;color:#6b747e;padding-left:4px;transition:color .2s}
+#destinos-home .dst-foto{display:block;width:100%;max-width:none;aspect-ratio:3/2;height:auto;object-fit:cover;object-position:50% 50%}
+#destinos-home .dst-txt{display:flex;flex-wrap:wrap;align-items:baseline;min-width:0}
+#destinos-home .dst-nome{flex:1 0 100%;margin:0 0 5px;font:600 16px/1.3 Montserrat,sans-serif;color:var(--dt);text-transform:none;transition:color .2s}
+#destinos-home .dst-cont{flex:0 0 auto;white-space:nowrap}
+#destinos-home .dst-cat{flex:1 1 0;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#destinos-home .dst-cont,#destinos-home .dst-cat{font:400 13px/1.4 Lato,sans-serif;color:var(--dm)}
+#destinos-home .dst-cont::after{content:"·";margin:0 6px}
+#destinos-home .dst-resumo{flex:1 0 100%;margin:8px 0 0;font:300 15px/1.5 Lato,sans-serif;color:var(--dm);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#destinos-home .dst-item.is-active .dst-link{background:var(--db)}
+#destinos-home .dst-item.is-active .dst-link::before{color:var(--dr)}
+#destinos-home .dst-item.is-active .dst-nome{color:var(--dw)}
+@media (hover:hover){#destinos-home .dst-link:hover .dst-nome{color:var(--dw)}}
+#destinos-home .dsa-more{-webkit-appearance:none;appearance:none;background:none;border:0;margin-top:16px;padding:8px 0;color:var(--dw);font:600 14px/1 Montserrat,sans-serif;cursor:pointer}
+#destinos-home .dsa-more[hidden]{display:none}
+#destinos-home .dsa-more span{display:inline-block;margin-left:6px;color:var(--dm)}
+#destinos-home .dw-btns{margin-top:clamp(40px,4vw,64px)}
+@media (max-width:1100px){#destinos-home .dsa-tabs{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:40px}#destinos-home .dsa-grid{grid-template-columns:1fr}#destinos-home .dsa-stage-txt{min-height:0}#destinos-home .dst-link{grid-template-columns:28px 150px minmax(0,1fr)}}
+@media (max-width:700px){#destinos-home .dst-link{grid-template-columns:96px minmax(0,1fr);gap:14px;padding-right:0}#destinos-home .dst-link::before{display:none}#destinos-home .dst-nome{font-size:15px}#destinos-home .dst-resumo{display:none}#destinos-home .dsa-stage-txt{padding-top:20px}}
+@media (prefers-reduced-motion:reduce){#destinos-home *{transition:none!important}}
+/* era <style id="was-livros-home"> */
+/* 27/11: Literatura recomendada na home: 1 destaque (livros com análise, campo destaque-na-home) + 4 sorteados de estantes diferentes. Imagem = mosaico da biblioteca (wasmosaicolivros); sem mosaico, foto livre ou capa. */
+#livros-home{--ll:#262d37;--lm:#9aa3ad;--lt:#e6e6e6;--lw:#fff;--lr:#b90000;--lb:#11161d}
+#livros-home .lvh-lead{max-width:820px;margin:14px 0 0;font:300 clamp(17px,1.25vw,19px)/1.55 Lato,sans-serif;color:var(--lm)}
+#livros-home .w-dyn-empty,#livros-home .w-dyn-bind-empty,#livros-home .w-condition-invisible{display:none!important}
+#livros-home:not(.lvh-ready) .lvh-items{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:24px;margin-top:32px}
+#livros-home:not(.lvh-ready) .lvh-item:nth-child(n+6){display:none}
+#livros-home.lvh-ready .lvh-pool{display:none}
+#livros-home .lvh-grid{display:block;margin-top:clamp(28px,3vw,44px)}
+#livros-home .lvh-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,2.2vw,34px) clamp(18px,1.8vw,28px);margin-top:clamp(40px,4vw,64px)}
+#livros-home .lvh-link{display:block;color:inherit;text-decoration:none}
+#livros-home .lvh-link:focus-visible{outline:2px solid #fff;outline-offset:4px}
+#livros-home .lvh-fig{position:relative;margin:0;aspect-ratio:1/1;background:var(--lb);overflow:hidden}
+#livros-home .lvh-fig .was-mos{width:100%;height:100%;margin:0}
+#livros-home .was-mos ~ .lvh-fig{display:none}
+#livros-home .is-main .lvh-link>.was-mos{max-width:600px;width:100%}
+#livros-home .lvh-foto{display:block;width:100%;height:100%;max-width:none;object-fit:cover;transition:transform .5s ease}
+#livros-home .lvh-fig .lvh-capa{display:none}
+#livros-home .is-capa .lvh-fig .lvh-capa{display:block;width:100%;height:100%;max-width:none;object-fit:contain;padding:14px;box-sizing:border-box}
+#livros-home .lvh-txt{padding-top:16px}
+#livros-home .lvh-meta{font:400 12px/1.4 Lato,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--lm)}
+#livros-home .lvh-meta b{font-weight:700;color:var(--lw)}
+#livros-home .lvh-nome{margin:8px 0 0;font:600 17px/1.3 Montserrat,sans-serif;color:var(--lt);text-transform:none;transition:color .2s}
+#livros-home .lvh-autor{margin-top:4px;font:400 14px/1.45 Lato,sans-serif;color:var(--lm)}
+#livros-home .lvh-pq{margin:8px 0 0;font:300 15px/1.5 Lato,sans-serif;color:var(--lm);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+#livros-home .lvh-idiomas{margin-top:10px}
+#livros-home .lvh-mais{display:none}
+#livros-home [data-bib=cred]{display:block;margin-top:10px;font:400 11px/1.45 Lato,sans-serif;color:#6b747e}
+@media (hover:hover){#livros-home .lvh-link:hover .lvh-nome{color:var(--lw)}#livros-home .lvh-link:hover .lvh-foto{transform:scale(1.03)}}
+#livros-home .is-main .lvh-link{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,4vw,64px);align-items:center}
+#livros-home .is-main .lvh-fig{max-width:600px;width:100%}
+#livros-home .is-main .lvh-txt{padding-top:0;max-width:820px}
+#livros-home .is-main .lvh-nome{margin-top:12px;font:700 clamp(28px,2.6vw,44px)/1.12 Montserrat,sans-serif;color:var(--lw)}
+#livros-home .is-main .lvh-autor{font-size:clamp(15px,1.15vw,18px);margin-top:10px}
+#livros-home .is-main .lvh-pq{display:block;-webkit-line-clamp:unset;margin-top:16px;font-size:clamp(17px,1.25vw,20px);line-height:1.6;color:var(--lt);max-width:680px}
+#livros-home .is-main .lvh-idiomas{padding-top:16px}
+#livros-home .is-main .lvh-mais{display:inline-block;margin-top:20px;color:var(--lw);font:600 15px/1 Montserrat,sans-serif;padding:6px 0;border-bottom:2px solid var(--lr)}
+#livros-home .is-main [data-bib=cred]{margin-top:18px;font-size:12px}
+#livros-home .dw-btns{margin-top:clamp(40px,4vw,64px)}
+@media (max-width:991px){#livros-home .lvh-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:767px){#livros-home .is-main .lvh-link{grid-template-columns:1fr;gap:20px}#livros-home .is-main .lvh-fig,#livros-home .is-main .lvh-link>.was-mos{max-width:none}}
+@media (max-width:600px){#livros-home .lvh-list{grid-template-columns:1fr;gap:0;border-bottom:1px solid var(--ll)}
+#livros-home .lvh-list .lvh-link{display:grid;grid-template-columns:104px minmax(0,1fr);gap:14px;align-items:start;padding:16px 0;border-top:1px solid var(--ll)}
+#livros-home .lvh-list .lvh-txt{padding-top:0}#livros-home .lvh-list .lvh-nome{margin-top:4px;font-size:15px}#livros-home .lvh-list .lvh-pq,#livros-home .lvh-list .lvh-idiomas{display:none}}
+@media (prefers-reduced-motion:reduce){#livros-home *{transition:none!important}}
+/* era <style id="was-rec-filetes"> */
+/* 30/11 (Alberto): corta os filetes de digitalizacao da foto do Gjoa; desfazer = apagar este bloco */
+.rx-ph img[src*="7248439178"]{transform:scale(1.05)}
+.rx-ph:hover img[src*="7248439178"]{transform:scale(1.08)}
+
+.was-gal-bloq .home-galeria-item{background-image:none!important}
