@@ -179,5 +179,10 @@ Luxemburgo, Macedônia do Norte, Moldávia, Mônaco, Montenegro, Noruega, Paíse
 - Fatos: parque 9/5/1951, 2.362 km², Scafell Pike 978 m (memorial 1919), UNESCO 2017 (paisagem cultural), ampliado 2016. EUA nível 2 (9/9/2026; terrorismo, protestos, crime).
 - Níveis dos EUA já levantados (para os próximos): Rep. Tcheca 1 (8/1/2026), Romênia 1 (14/10/2025), Sérvia 2 (27/8/2026, crime), Eslovênia 1 (15/5/2026), Espanha 2 (1/8/2026), Suécia 2 (18/5/2026), Suíça 1 (14/8/2026), San Marino 2 (10/9/2026), Rússia 4 (29/12/2025), Ucrânia 4 (28/8/2026), Vaticano 2 (10/9/2026), Portugal 1, Itália 2, Grécia 1, Alemanha 2, Croácia 1, Áustria 1.
 
-## Próximos (depois do chat 68; próximo gerador e77)
-República Tcheca, Romênia…
+## República Tcheca: Suíça Boêmia, 21/12 (chat 68), NÃO publicado
+- Item `6b2965711a304cd8cddee2cd`, slug `bohemian-switzerland-national-park`, ícone parque nacional, `e77.py`. Alerta `["cz"]`. Fila `e77-suica-boemia.json`. Sem Foto principal (FOTOW).
+- Foto `Brama Pravčicka, Pravčická brána (26).jpg`, MOs810, CC BY 4.0; capa `Brama_Prav_icka__Prav_ick__br_na__26_-42f8733c`. Candidatas: `Prebisch-Tor-999412e6` (CC0), `Luftbild_Prebischtor_01-98632722` (aérea), `Brama_Prav_icka__Prav_ick__br_na__10_-b0f19079` (trilha queimada). Categoria `Pravčická brána` (37); as do parque vêm vazias.
+- Fatos: parque 1/1/2000, ~80 km², arco 26,5 m de vão / 16 m, Ninho do Falcão 1881, proibido andar no arco desde 1982, incêndio de 7/2022 (>1.000 ha). Não é mais o parque mais novo do país (Křivoklátsko, 2022): o texto não diz isso. EUA nível 1 (8/1/2026).
+
+## Próximos (depois do chat 68; próximo gerador e78)
+Romênia…
