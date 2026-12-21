@@ -207,5 +207,10 @@ Luxemburgo, Macedônia do Norte, Moldávia, Mônaco, Montenegro, Noruega, Paíse
 - Foto `Autumn at Bohinj lake.jpg`, Dreamy Pixel, CC BY 4.0; capa `Autumn_at_Bohinj_lake-87540c01`. Candidatas: `Bovec_Trenta_Razor_und_Triglav_17072018_3960-81a0166d` (Jaritz), `Autumn_in_the_valley_of_the_seven_lakes_in_Julian_Alps-b519be82`, `Triglav__44564226025_-2069a7ed`. Categorias boas: `Triglav National Park`, `Triglav`, `Lake Bohinj`, `Triglav Lakes Valley`, `Vintgar Gorge`.
 - Fatos: arrendamento do Vale dos Lagos 1924, parque 1961, forma atual 1981 (838 km²), ~880 km² desde 2010 (4% do país), Triglav 2.864 m, Kredarica 2.515 m, biosfera Alpes Julianos 2003. EUA nível 1 (15/5/2026).
 
-## Próximos (depois do chat 69; próximo gerador e82)
+## Suíça: Parque Nacional Suíço, 21/12 (chat 69), NÃO publicado
+- Item `6b29707c36b132bddd9ea6a9`, slug `swiss-national-park`, ícone parque nacional, `e82.py`. Alerta `["ch"]`. Fila `e82-parque-nacional-suico.json`. Sem Foto principal (FOTOW em `destinos-atlas-1.0.7.js`).
+- Foto `Alp Trupchun.jpg`, Anita.Lea1996, CC BY-SA 3.0; capa `Alp_Trupchun-d04e9527` (lariços dourados). Candidatas: `Bergtocht_van_Pras_ras_door_het_Val_Trupchun_naar_Alp_Purche-b564a192` (trilha), `Alp_la_Schera-ef266fe8` (2:1, lago de Livigno ao fundo), `Beobachtung_im_Nationalpark-40a01c4c` (gente com binóculos). Categorias boas: `Swiss National Park` (200), `Val Trupchun` (52), `Ofenpass`; `Macun` vem vazia.
+- Fatos: 1/8/1914, 170,3 km², UICN Ia (única nos Alpes), 21 rotas e 80+ km de trilhas, Trupchun 1932, Macun 2000, centro de Zernez 2008, regras com multa (cão proibido, só dormir na Chamanna Cluozza). EUA nível 1 (14/8/2026).
+
+## Próximos (depois do chat 69; próximo gerador e83)
 Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta), Vaticano…
