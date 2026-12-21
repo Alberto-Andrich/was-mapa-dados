@@ -8,8 +8,8 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
-| 20 | B | 21/12 02h00 | Capa v2 já no espelho (script wascapamapaw 1.1.0, preload e og:image trocados). Falta a troca no Designer: elemento Image da capa por Code Embed (passo a passo em backup-webflow/capa-v2-2026-12-21/PASSO-A-PASSO-DESIGNER.md, mostrado no chat 64) | Só no computador (21/12 09h56: está na rua, no celular; ele avisa quando estiver no computador). Fazer o passo a passo (print antes de apagar) e avisar; não clicar em Publish |
-| 18 | C | 21/12 00h35 | Home: o script wasreportagenshome (faixa de Grandes reportagens, de 29/11) foi corrigido (1.1.8), mas a faixa dele fica escondida porque o rodízio das capas 2.x já põe uma Grande reportagem no topo. | Só no computador (21/12 09h56: quer mais detalhes antes; ele avisa). Levar: o que o script faz, quanto pesa, o que muda se sair, como desfazer. Depois responder: tirar ou deixar |
+| 20 | B | 21/12 02h00 | Capa v2 já no espelho (script wascapamapaw 1.1.0, preload e og:image trocados). Falta a troca no Designer: elemento Image da capa por Code Embed (passo a passo em backup-webflow/capa-v2-2026-12-21/PASSO-A-PASSO-DESIGNER.md, mostrado no chat 64) | Só no computador (21/12 09h56: está na rua, no celular; ele avisa quando estiver no computador). Fazer o passo a passo (print antes de apagar) e avisar; não clicar em Publish (21/12 09h57: Alberto faz quando estiver no computador e avisa; não lembrar até ele avisar) |
+| 18 | C | 21/12 00h35 | Home: o script wasreportagenshome (faixa de Grandes reportagens, de 29/11) foi corrigido (1.1.8), mas a faixa dele fica escondida porque o rodízio das capas 2.x já põe uma Grande reportagem no topo. | Só no computador (21/12 09h56: quer mais detalhes antes; ele avisa). Levar: o que o script faz, quanto pesa, o que muda se sair, como desfazer. Depois responder: tirar ou deixar (21/12 09h57: Alberto faz quando estiver no computador e avisa; não lembrar até ele avisar) |
 
 ## Resolvidas
 
@@ -50,3 +50,5 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 20/12 16h36 | Rotina semanal do Radar | 17h00: religar e rodar agora (tarefa nova criada e disparada) |
 
 - Resolvida 21/12 09h41: B21 — Alberto aprovou os mapinhas da Burocracia 1.0.21 ("Agora os mapinhas ficaram corretos").
+- Resolvidas 21/12 09h57: B22 (propostas do Plantão) e B3 (Radar) — Alberto: "Plantão e radar estão resolvidos".
+- 21/12 09h57: B20 (capa no Designer) e C18 (wasreportagenshome na home) ficam para quando Alberto estiver no computador; ele avisa e decidimos juntos. Não cobrar nos lembretes.
