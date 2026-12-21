@@ -16,5 +16,5 @@ for i,d in B.items():
 out='v1/exploradores/cat'
 for k,v in cats.items():
     v.sort(key=lambda x:x['L']['pt']['n'])
-    json.dump({'v':'2026-12-20','cat':k,'itens':v},open(f'{out}/{k}.json','w'),ensure_ascii=False,separators=(',',':'))
+    json.dump({'v':(re.search(r'\d{4}-\d{2}-\d{2}',sys.argv[1]) or [None])[0] or '2026-12-20','cat':k,'itens':v},open(f'{out}/{k}.json','w'),ensure_ascii=False,separators=(',',':'))
     print(k,len(v),os.path.getsize(f'{out}/{k}.json'))
