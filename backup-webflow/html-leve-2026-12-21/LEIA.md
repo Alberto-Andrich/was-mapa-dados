@@ -13,7 +13,7 @@ Regra: código que ficava escrito dentro das páginas foi para arquivos do Worke
 ## Medição (HTML transferido, comprimido; mesma página antes/depois)
 | Página | Antes | Depois | Queda |
 |---|---|---|---|
-| Home | 80 KB | 65 KB | −19% |
+| Home | 80 KB | 22,3 KB | −72% (65 KB antes de limitar as 2 listas a 1 item) |
 | Destino (Aconcágua) | 32 KB | 20,8 KB | −35% |
 | Perfil (Humboldt) | 28 KB | 15,5 KB | −45% |
 | Reportagem (Inuit) | 40 KB | 31,1 KB | −22% |
@@ -30,6 +30,6 @@ Espelho: 7 modelos + home pt/fr; claro e escuro (localStorage e botão, 3 estado
 - Publicar só o espelho 2×.
 
 ## Falta (Alberto, Designer)
-- **Home:** Collection Lists "destinos-home" e "livros-pool" de 100 para 1 item (Limit items). Os scripts já montam tudo pelo Worker (destinos-atlas usa 1 cartão como molde; livros-home cria os cartões). Ganho estimado: ~180 KB de HTML bruto na home (de 271 KB).
+- ~~Home: listas de 100 para 1 item~~ FEITO 18h00 pelo Alberto (dsa-wrapper e lvh-wrapper, Limit items = 1).
 - **Modelos (Code Embeds no Designer):** Destinos e Grandes exploradores ainda têm ~9 KB de estilos/scripts em Code Embeds (galeria ds-gal 3,4 KB; "Para ler" 2,7 KB; outros). Só pelo Designer; avaliar depois.
 - Registrados inline hospedados no CDN do Webflow (wasidiomas, wasexphistmapas etc.): candidatos a ir para o Worker.
