@@ -59,6 +59,11 @@ Gerador em `gerador/` (copiado do da África: `build.py` com região Europa e co
 - Fatos: aberto em 1898 (quem construiu não está confirmado; o texto não atribui), ~1 km na face oeste do Alpspitz, cabos; circuito de 6 km a partir de Gaflei (1.483 m), 2h30; travessia até Planken 5–6 h; Drei Schwestern 2.052 m; Gafadurahütte (LAV); Grauspitz 2.599 m; corrida de tochas em 15/8. EUA nível 1 (22/5/2025).
 - Conferido no espelho (Chrome) ~09h08: PT/EN/ES/FR 200; capa do Worker; 0 fotos do CDN no corpo; mini mapa; escuro e claro 44 textos, 0 baixos. Tema de volta no escuro.
 
+## Lituânia: Parque Nacional do Istmo da Curlândia (Kuršių nerija), 21/12 (chat 66)
+- Item `6b291923cd0c3e6662948818`, slug `curonian-spit-national-park`, 4 línguas, ícone parque nacional, `e66.py` (corpo normal), semáforo jun.–ago. (abr.–mai. e set.–out. intermediários). Alerta `["lt"]` (a parte russa do istmo não tem página). Fila `e66-istmo-curlandia.json`.
+- Foto `Curonian Spit 2019-08-21-1.jpg`, Alexey Komarov, CC BY-SA 4.0; capa `Curonian_Spit_2019-08-21-1-4606f7d6`. Não usadas: `Curonian_Spit_2019-08-21-3-462918d4`, `Hohe_D_ne_Nida__2022_-b5354cb1`, `Kurische_Nehrung_Blick_von_der_Parnidden-D_ne_1-ea7a5ec8`. Busca `perfil-cs-lt-*`, `perfil-wpimg-lt-*` (a categoria certa no Commons é "Curonian Spit National Park (Lithuania)").
+- Fatos e "depende da fonte": PN 1991; 264,64 a 273,89 km² (9.764 ha de terra + 16.700 ha de água); istmo ~98 km com a parte russa; dunas média 35 m, até 60 m; Parnidis 52 m (já teve 60); UNESCO 2000 (sítio 994, paisagem cultural, com a Rússia); duna de proteção desde 1803; casa de Thomas Mann 1930; taxa ambiental para veículos em Neringa. EUA nível 1 (28/4/2026).
+
 ## Próximos
 Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia e Herzegovina, Bulgária, Dinamarca…
 
@@ -113,4 +118,4 @@ Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia 
 - Conferido no espelho (Chrome): escuro e claro 110 textos, 0 baixos; capa do Worker; 0 fotos do CDN no corpo; mini mapa; EN/ES/FR 200. Tema de volta no escuro.
 
 ## Próximos (depois do chat 65)
-Lituânia, Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
+Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
