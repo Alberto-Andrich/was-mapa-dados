@@ -53,6 +53,11 @@ Gerador em `gerador/` (copiado do da África: `build.py` com região Europa e co
 - Fatos: fundado 14/9/1973 (1º e maior PN da Letônia), 91.786 ha (917,45 a 917,87 km² conforme a fonte); arenito devoniano 350–370 Ma; >500 monumentos; Gūtmaņa ala, a gruta mais espaçosa dos bálticos; Natura 2000 desde 2004; caminhadas em Sigulda desde o séc. XIX; Turaida 1214; ~900 plantas, 149 aves (o texto diz "mais de 140"). EUA nível 1 (1/4/2026).
 - Conferido no espelho (Chrome) ~09h00: PT/EN/ES/FR 200; capa do Worker; 0 fotos do CDN no corpo; mini mapa; escuro e claro 44 textos, 0 baixos. Tema de volta no escuro.
 
+## Liechtenstein: Fürstensteig e Drei Schwestern, 21/12 (chat 66)
+- Item `6b29160bec44d700c4f1309f`, slug `furstensteig`, 4 línguas, ícone expedição (o país não tem parque nacional), kicker "Trilha de montanha · Liechtenstein", `e65.py` (corpo normal), semáforo jun.–set. Alerta `["li"]`. Fila `e65-furstensteig.json`.
+- Foto `Na trase Fürstensteig - panoramio.jpg`, Pavel Špindler, CC BY 3.0; capa `Na_trase_F_rstensteig_-_panoramio-97ecf845`. Não usadas: `Na_trase_F_rstensteig_-_panoramio__1_-309f69ea`, `F_rstensteig-fc3deade` (CC0, paredão), `Drei_Schwestern_vom_Garsellikopf-489c31ca`. Busca `perfil-cs-li-*`.
+- Fatos: aberto em 1898 (quem construiu não está confirmado; o texto não atribui), ~1 km na face oeste do Alpspitz, cabos; circuito de 6 km a partir de Gaflei (1.483 m), 2h30; travessia até Planken 5–6 h; Drei Schwestern 2.052 m; Gafadurahütte (LAV); Grauspitz 2.599 m; corrida de tochas em 15/8. EUA nível 1 (22/5/2025).
+
 ## Próximos
 Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia e Herzegovina, Bulgária, Dinamarca…
 
@@ -107,4 +112,4 @@ Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia 
 - Conferido no espelho (Chrome): escuro e claro 110 textos, 0 baixos; capa do Worker; 0 fotos do CDN no corpo; mini mapa; EN/ES/FR 200. Tema de volta no escuro.
 
 ## Próximos (depois do chat 65)
-Liechtenstein, Lituânia, Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
+Lituânia, Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
