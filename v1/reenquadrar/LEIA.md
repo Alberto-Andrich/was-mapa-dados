@@ -59,4 +59,4 @@ Alças tipo Lightroom na moldura da foto em ajuste, no lugar das duas barras (qu
 - **Bordas** (barrinha branca no meio de cada lado): arrastar para fora dá mais zoom, para dentro dá menos, sempre a partir do centro do quadro.
 - **Quinas** (círculo azul com seta curva, por fora de cada canto): arrastar em volta da foto gira de −15° a +15°, com zoom mínimo automático. Só em fotos `<img>`; em fundo CSS as quinas não aparecem.
 - Continuam: arrastar o miolo move; pinça e roda dão zoom; botões − + ↺ ↻ para ajuste fino; números no painel. O pedido (JSON) não mudou.
-- Conferido no espelho (02h03): alças das bordas dão zoom (138%), quinas giram (+12,7°); Cancelar volta ao original. Ferramenta só no tema escuro (classe tema-escuro).
+- Conferido no espelho (02h00): alças das bordas dão zoom (138%), quinas giram (+12,7°); Cancelar volta ao original. Ferramenta só no tema escuro (classe tema-escuro).
