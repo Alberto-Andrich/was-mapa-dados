@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 481; faltam: 4
-ok Drei_Schwestern_vom_Garsellikopf-489c31ca (1920, 1080)
-ok F_rstensteig-fc3deade (1920, 1440)
-ok Na_trase_F_rstensteig_-_panoramio__1_-309f69ea (1920, 1272)
-ok Na_trase_F_rstensteig_-_panoramio-97ecf845 (1920, 1272)
-novas: 4 prontas: 629 erros: 0
+lista: 485; faltam: 4
+ok Curonian_Spit_2019-08-21-1-4606f7d6 (1920, 1280)
+ok Curonian_Spit_2019-08-21-3-462918d4 (1920, 1280)
+ok Hohe_D_ne_Nida__2022_-b5354cb1 (1920, 1183)
+ok Kurische_Nehrung_Blick_von_der_Parnidden-D_ne_1-ea7a5ec8 (1920, 1060)
+novas: 4 prontas: 633 erros: 0
