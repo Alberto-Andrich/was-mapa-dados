@@ -8,12 +8,13 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
-| 3 | B | 20/12 17h03 | Rotina do Radar: vai propor até 4 assuntos novos (inclui o corte dos dias gratuitos nos parques dos EUA, 16/12). A 1ª rodada (17h05) foi cancelada sozinha; disparada de novo às 18h23. | Aprovar ou recusar as propostas quando chegarem |
-| 22 | B | 21/12 08h47 | Plantão: a rodada das 8h40 gravou 5 propostas de notas (ferramentas/plantao/propostas-2026-12-21-08h47.json: História, Ciência, Espaço, Oceanos, Aventura; 1 com foto) e pediu aprovação na conversa da própria tarefa agendada | Responder lá: "aprova 1, 3…", "aprova todas" ou "nenhuma" |
-| 20 | B | 21/12 02h00 | Capa v2 já no espelho (script wascapamapaw 1.1.0, preload e og:image trocados). Falta a troca no Designer: elemento Image da capa por Code Embed (passo a passo em backup-webflow/capa-v2-2026-12-21/PASSO-A-PASSO-DESIGNER.md, mostrado no chat 64) | Fazer o passo a passo quando puder (print antes de apagar) e avisar; não clicar em Publish |
-| 18 | C | 21/12 00h35 | Home: o script wasreportagenshome (faixa de Grandes reportagens, de 29/11) foi corrigido (1.1.8), mas a faixa dele fica escondida porque o rodízio das capas 2.x já põe uma Grande reportagem no topo. | Responder: tirar o script da home (mais leve) ou deixar como está |
+| 20 | B | 21/12 02h00 | Capa v2 já no espelho (script wascapamapaw 1.1.0, preload e og:image trocados). Falta a troca no Designer: elemento Image da capa por Code Embed (passo a passo em backup-webflow/capa-v2-2026-12-21/PASSO-A-PASSO-DESIGNER.md, mostrado no chat 64) | Só no computador (21/12 09h56: está na rua, no celular; ele avisa quando estiver no computador). Fazer o passo a passo (print antes de apagar) e avisar; não clicar em Publish |
+| 18 | C | 21/12 00h35 | Home: o script wasreportagenshome (faixa de Grandes reportagens, de 29/11) foi corrigido (1.1.8), mas a faixa dele fica escondida porque o rodízio das capas 2.x já põe uma Grande reportagem no topo. | Só no computador (21/12 09h56: quer mais detalhes antes; ele avisa). Levar: o que o script faz, quanto pesa, o que muda se sair, como desfazer. Depois responder: tirar ou deixar |
 
 ## Resolvidas
+
+- 3 (21/12 09h56): o Alberto confirmou que aprovou ontem à noite (20/12, na conversa da rotina do Radar) os 5 assuntos novos: dias grátis nos parques dos EUA, seca de neve nos EUA, Refúgio da Onça-Pintada, Lago Manly e Wiinipaakw. Falta trabalho do Claude: fotos com licença conferida, CMS, espelho e radar-dados.json (ver backup-webflow/radar-rotina-2026-12-20/LEIA.md).
+- 22 (21/12, manhã): o Alberto aprovou as notas do Plantão na conversa da tarefa agendada do Plantão.
 
 - 21/12 08h00 (pedido do Alberto): o prompt de cada chat novo começa com (1) renomear o chat em sequência ("WAS Inicial 67" etc.) e (2) a frase clara de que ele autoriza anexar o repo Alberto-Andrich/was-mapa-dados com permissão de push. Guardado em dossies/NOTAS-PROXIMO-PROMPT.md e aplicado no prompt do chat 67.
 
