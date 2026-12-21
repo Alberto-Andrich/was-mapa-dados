@@ -1,4 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 429; faltam: 0
-novas: 0 prontas: 576 erros: 0
+lista: 433; faltam: 4
+ok BelarusBNP09-9261951d (1920, 1440)
+ok Belovezhskaya_Pushcha_N_P-2de3e356 (1920, 1280)
+ok Bialowieza_Forest_Trees-55e10df3 (1920, 1280)
+ok ___________________________-cad680bb (1920, 1280)
+novas: 4 prontas: 581 erros: 0
