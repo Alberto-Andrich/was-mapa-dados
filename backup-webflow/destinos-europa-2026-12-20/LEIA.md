@@ -28,6 +28,11 @@ Gerador em `gerador/` (copiado do da África: `build.py` com região Europa e co
 - Fatos e "depende da fonte": decreto de 6/7/1963 (1º PN francês, criado pelo íbex); coração 528 a 535 km²; Grande Casse 3.855 m (3.852 na Universalis); 107 picos > 3.000 m; ~400 km de trilhas; 16 refúgios do parque; 1.400 plantas; 1.250 km² com o Gran Paradiso (gemelagem 1972); lei de 2006; projeto de estação de esqui no coração derrubado no fim dos anos 1960; Col de la Vanoise 2.517 m; Lac Blanc 2.429 m (refúgio de Péclet-Polset). Cães e drones proibidos no coração. EUA nível 2 (21/10/2026).
 - Conferido no espelho (Chrome) ~08h17: PT/EN/ES/FR 200; capa do Worker; 0 fotos do CDN no corpo; mini mapa; escuro e claro 44 textos, 0 baixos. Tema de volta no escuro.
 
+## Hungria: Parque Nacional de Aggtelek (gruta de Baradla), 21/12 (chat 66)
+- Item `6b290ec9ec44d700c4eff4be`, slug `aggtelek-national-park`, 4 línguas, ícone caverna, `e61.py` (corpo normal), semáforo abr.–out. (inverno intermediário; grutas abertas o ano todo). Alerta `["hu"]`. Fila `e61-aggtelek.json`.
+- Foto `Baradla barlang - panoramio.jpg`, Hanc Tomasz, CC BY-SA 3.0 (galeria com visitantes); capa `Baradla_barlang_-_panoramio-5c173f00`. Não usadas: `Aggtelek_-_Baradla-b1372010`, `Giant_s_Hall_Baradla_cave__Hungary__-_panoramio-81ff7ab3`, `Baradla_Cave_Vass-8ca85b69` (mapa antigo de Imre Vass). Busca `perfil-cs-hu-*`, `perfil-wpimg-hu-aggtelek`.
+- Fatos e "depende da fonte": PN 1985 (área protegida 1978), 198,92 km² (20.700 ha na UNESCO); ~280 grutas; Baradla-Domica 21 a 26 km (um quarto na Eslováquia); 1ª menção escrita 1549; mapa no início do séc. XIX; reserva da biosfera 1979; UNESCO 1995 (sítio 725, o mesmo da gruta de Dobšiná citada no Paraíso Eslovaco); ~230 km de Budapeste; criação de cavalos hucul em Jósvafő. EUA nível 1 (15/4/2026).
+
 ## Próximos
 Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia e Herzegovina, Bulgária, Dinamarca…
 
@@ -82,4 +87,4 @@ Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia 
 - Conferido no espelho (Chrome): escuro e claro 110 textos, 0 baixos; capa do Worker; 0 fotos do CDN no corpo; mini mapa; EN/ES/FR 200. Tema de volta no escuro.
 
 ## Próximos (depois do chat 65)
-Hungria (nível 1, 15/4/2026), Irlanda, Kosovo, Letônia, Liechtenstein, Lituânia, Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
+Irlanda, Kosovo, Letônia, Liechtenstein, Lituânia, Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
