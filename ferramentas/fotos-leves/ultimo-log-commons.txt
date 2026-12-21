@@ -1,8 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
-lista: 544; faltam: 4
-ok Autumn_at_Bohinj_lake-87540c01 (1920, 1281)
-ok Autumn_in_the_valley_of_the_seven_lakes_in_Julian_Alps-b519be82 (1920, 1281)
-ok Bovec_Trenta_Razor_und_Triglav_17072018_3960-81a0166d (1920, 1281)
-ok Triglav__44564226025_-2069a7ed (1920, 1080)
-novas: 4 prontas: 692 erros: 0
+lista: 548; faltam: 4
+ok Alp_Trupchun-d04e9527 (1920, 1280)
+ok Alp_la_Schera-ef266fe8 (1920, 960)
+ok Beobachtung_im_Nationalpark-40a01c4c (1920, 1081)
+ok Bergtocht_van_Pras_ras_door_het_Val_Trupchun_naar_Alp_Purche-b564a192 (1920, 1280)
+novas: 4 prontas: 696 erros: 0
