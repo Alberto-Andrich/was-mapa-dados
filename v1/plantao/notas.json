@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T04:52+00:00",
+ "atualizado": "2026-12-21T12:50+00:00",
  "notas": [
   {
    "id": "ha-2026-12-21-1933",
@@ -430,6 +430,98 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/The_Gulf_of_California_separates_mainland_Mexico_from_the_Baja_California_Peninsula_%28iss073e0865795%29.jpg/1920px-The_Gulf_of_California_separates_mainland_Mexico_from_the_Baja_California_Peninsula_%28iss073e0865795%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "NASA Johnson Space Center, Wikimedia Commons, Public domain"
+  },
+  {
+   "id": "51ed0d5ecf",
+   "cat": "ciencia",
+   "fonte": "NASA",
+   "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
+   "lic": "pd",
+   "data": "2026-12-18T19:22:10+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "NASA troca fótons um a um entre avião e estação em solo",
+     "resumo": [
+      "Em outubro, uma equipe da NASA enviou partículas individuais de luz entre um avião Pilatus PC-12 e uma estação no telhado do Centro de Pesquisa Glenn, em Cleveland. É a primeira vez que pesquisadores dos EUA fazem isso.",
+      "O teste é um passo rumo a redes de comunicação quântica seguras; os próximos ensaios vão tentar distribuir emaranhamento entre lugares distantes."
+     ],
+     "alt": "Estação em solo no telhado de um prédio da NASA, apontada para o avião que passa no céu"
+    },
+    "en": {
+     "titulo": "NASA passes single photons between a plane and the ground",
+     "resumo": [
+      "In October, a NASA team sent individual particles of light between a Pilatus PC-12 aircraft and a ground station on a rooftop at Glenn Research Center in Cleveland, a first for US researchers.",
+      "The test is a step towards secure quantum communication networks; later campaigns will try to share entanglement between distant sites."
+     ],
+     "alt": "Ground station on the roof of a NASA building, pointed at the aircraft flying overhead"
+    },
+    "es": {
+     "titulo": "La NASA intercambia fotones uno a uno entre un avión y tierra",
+     "resumo": [
+      "En octubre, un equipo de la NASA envió partículas individuales de luz entre un avión Pilatus PC-12 y una estación en la azotea del Centro de Investigación Glenn, en Cleveland, algo inédito para investigadores de EE. UU.",
+      "La prueba es un paso hacia redes de comunicación cuántica seguras; las próximas campañas intentarán repartir entrelazamiento entre lugares lejanos."
+     ],
+     "alt": "Estación terrestre en la azotea de un edificio de la NASA, apuntando al avión que pasa por el cielo"
+    },
+    "fr": {
+     "titulo": "La NASA échange des photons un par un entre un avion et le sol",
+     "resumo": [
+      "En octobre, une équipe de la NASA a envoyé des particules de lumière individuelles entre un avion Pilatus PC-12 et une station installée sur un toit du centre de recherche Glenn, à Cleveland, une première pour des chercheurs américains.",
+      "L’essai prépare des réseaux de communication quantique sécurisés ; les prochaines campagnes tenteront de partager de l’intrication entre des sites éloignés."
+     ],
+     "alt": "Station au sol sur le toit d’un bâtiment de la NASA, pointée vers l’avion qui passe au-dessus"
+    }
+   },
+   "img": "51ed0d5ecf",
+   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06766.jpg",
+   "img_credito": "NASA / Jef Janis"
+  },
+  {
+   "id": "721a690e87",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+   "lic": "pd",
+   "data": "2026-12-18T17:10:13+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Clima de festa a bordo da Estação Espacial",
+     "resumo": [
+      "Os astronautas Jessica Watkins, Luke Delaney e Anil Menon, da NASA, e Joshua Kutryk, da Agência Espacial Canadense, posaram para um retrato de fim de ano no módulo Unity da Estação Espacial Internacional.",
+      "A foto foi feita em 14 de dezembro de 2026 e divulgada pela NASA."
+     ],
+     "alt": "Quatro astronautas posam juntos para um retrato de fim de ano no módulo Unity da Estação Espacial Internacional"
+    },
+    "en": {
+     "titulo": "Holiday spirit aboard the Space Station",
+     "resumo": [
+      "NASA astronauts Jessica Watkins, Luke Delaney and Anil Menon, with Canadian Space Agency astronaut Joshua Kutryk, gathered for a holiday portrait in the Unity module of the International Space Station.",
+      "The photo was taken on 14 December 2026 and released by NASA."
+     ],
+     "alt": "Four astronauts pose together for a holiday portrait in the Unity module of the International Space Station"
+    },
+    "es": {
+     "titulo": "Ambiente de fiesta a bordo de la Estación Espacial",
+     "resumo": [
+      "Los astronautas Jessica Watkins, Luke Delaney y Anil Menon, de la NASA, y Joshua Kutryk, de la Agencia Espacial Canadiense, posaron para un retrato navideño en el módulo Unity de la Estación Espacial Internacional.",
+      "La foto se tomó el 14 de diciembre de 2026 y la difundió la NASA."
+     ],
+     "alt": "Cuatro astronautas posan juntos para un retrato navideño en el módulo Unity de la Estación Espacial Internacional"
+    },
+    "fr": {
+     "titulo": "Ambiance de fête à bord de la Station spatiale",
+     "resumo": [
+      "Les astronautes Jessica Watkins, Luke Delaney et Anil Menon, de la NASA, et Joshua Kutryk, de l’Agence spatiale canadienne, ont posé pour un portrait de fin d’année dans le module Unity de la Station spatiale internationale.",
+      "La photo a été prise le 14 décembre 2026 et diffusée par la NASA."
+     ],
+     "alt": "Quatre astronautes posent ensemble pour un portrait de fin d’année dans le module Unity de la Station spatiale internationale"
+    }
+   },
+   "img": "721a690e87",
+   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
+   "img_credito": "NASA"
   },
   {
    "id": "efb79c180f",
@@ -952,6 +1044,135 @@
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/SantaCruz-CuevaManos-P2210651b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "img_ilustr": true,
    "img_credito": "Mariano, Wikimedia Commons, Public domain"
+  },
+  {
+   "id": "c06be56795",
+   "cat": "ciencia",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+   "lic": "com",
+   "data": "2026-12-16T12:15:43+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Chumbo na tinta pode ajudar a ler os pergaminhos de Herculano",
+     "resumo": [
+      "Os rolos de papiro de Herculano foram carbonizados pela erupção do Vesúvio em 79 d.C. e não podem ser abertos sem se desfazer. Uma equipe da UC Berkeley e do NIST achou traços de chumbo em parte das letras.",
+      "Como o raio X distingue o chumbo do papiro com mais facilidade que a tinta de carbono, os autores propõem procurar chumbo antes de escolher quais rolos “desenrolar” virtualmente. O estudo saiu na PLOS One."
+     ],
+     "alt": "Imagem ilustrativa de um rolo de papiro carbonizado de Herculano"
+    },
+    "en": {
+     "titulo": "Lead in the ink could help read the Herculaneum scrolls",
+     "resumo": [
+      "The Herculaneum papyri were carbonised by the eruption of Vesuvius in 79 CE and fall apart if opened. A team from UC Berkeley and NIST found traces of lead in some of the lettering.",
+      "Because X-rays tell lead from papyrus more easily than carbon ink, the authors suggest screening scrolls for lead before choosing which to unroll virtually. The study appeared in PLOS One."
+     ],
+     "alt": "Illustrative image of a carbonised Herculaneum papyrus scroll"
+    },
+    "es": {
+     "titulo": "El plomo en la tinta podría ayudar a leer los papiros de Herculano",
+     "resumo": [
+      "Los rollos de papiro de Herculano quedaron carbonizados por la erupción del Vesubio en el 79 d. C. y se deshacen si se abren. Un equipo de UC Berkeley y del NIST halló rastros de plomo en parte de las letras.",
+      "Como los rayos X distinguen el plomo del papiro con más facilidad que la tinta de carbono, los autores proponen buscar plomo antes de elegir qué rollos “desenrollar” virtualmente. El estudio salió en PLOS One."
+     ],
+     "alt": "Imagen ilustrativa de un rollo de papiro carbonizado de Herculano"
+    },
+    "fr": {
+     "titulo": "Du plomb dans l’encre pourrait aider à lire les papyrus d’Herculanum",
+     "resumo": [
+      "Les rouleaux de papyrus d’Herculanum ont été carbonisés par l’éruption du Vésuve en 79 apr. J.-C. et s’effritent si on les ouvre. Une équipe de l’UC Berkeley et du NIST a trouvé des traces de plomb dans une partie des lettres.",
+      "Les rayons X distinguant le plomb du papyrus plus facilement que l’encre au carbone, les auteurs proposent de rechercher le plomb avant de choisir les rouleaux à « dérouler » virtuellement. L’étude est parue dans PLOS One."
+     ],
+     "alt": "Image d’illustration d’un rouleau de papyrus carbonisé d’Herculanum"
+    }
+   }
+  },
+  {
+   "id": "ddf7d46007",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/alpinist-survives-50-meter-fall-night-alone-in-the-pyrenees/",
+   "lic": "com",
+   "data": "2026-12-15T14:10:21+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Alpinista sobrevive a queda de 50 metros e quase um dia sozinho nos Pireneus",
+     "resumo": [
+      "Em 7 de dezembro, o escalador basco Iban, de 36 anos, caiu cerca de 50 metros de cabeça num corredor íngreme ao descer o Ronglet (2.180 m), no lado francês dos Pireneus.",
+      "Com o tornozelo muito ferido, passou cerca de 22 horas na encosta gelada até ser achado por policiais de montanha do PGHM de Oloron-Sainte-Marie, que ouviram seu apito. Saiu de helicóptero e já teve alta."
+     ],
+     "alt": "Imagem ilustrativa de montanhas nevadas dos Pireneus"
+    },
+    "en": {
+     "titulo": "Climber survives 50-metre fall and nearly a day alone in the Pyrenees",
+     "resumo": [
+      "On 7 December, 36-year-old Basque climber Iban fell about 50 metres headfirst down a steep couloir while descending Ronglet (2,180 m), on the French side of the Pyrenees.",
+      "With a badly injured ankle, he spent about 22 hours on the frozen slope until PGHM Oloron-Sainte-Marie mountain police heard his whistle. He was flown out by helicopter and has left hospital."
+     ],
+     "alt": "Illustrative image of snowy Pyrenees mountains"
+    },
+    "es": {
+     "titulo": "Un alpinista sobrevive a una caída de 50 metros y casi un día solo en los Pirineos",
+     "resumo": [
+      "El 7 de diciembre, el escalador vasco Iban, de 36 años, cayó unos 50 metros de cabeza por un corredor empinado al bajar del Ronglet (2.180 m), en la vertiente francesa de los Pirineos.",
+      "Con el tobillo muy dañado, pasó unas 22 horas en la ladera helada hasta que la policía de montaña del PGHM de Oloron-Sainte-Marie oyó su silbato. Lo evacuaron en helicóptero y ya recibió el alta."
+     ],
+     "alt": "Imagen ilustrativa de montañas nevadas de los Pirineos"
+    },
+    "fr": {
+     "titulo": "Un alpiniste survit à une chute de 50 mètres et à près d’un jour seul dans les Pyrénées",
+     "resumo": [
+      "Le 7 décembre, le grimpeur basque Iban, 36 ans, a chuté d’environ 50 mètres la tête la première dans un couloir raide en descendant le Ronglet (2 180 m), côté français des Pyrénées.",
+      "La cheville gravement blessée, il a passé environ 22 heures sur la pente gelée avant que les gendarmes du PGHM d’Oloron-Sainte-Marie n’entendent son sifflet. Évacué en hélicoptère, il est sorti de l’hôpital."
+     ],
+     "alt": "Image d’illustration de montagnes enneigées des Pyrénées"
+    }
+   }
+  },
+  {
+   "id": "78760fa9c9",
+   "cat": "terra",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+   "lic": "com",
+   "data": "2026-12-15T12:52:46+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Escorpião de um metro viveu antes das primeiras árvores",
+     "resumo": [
+      "Pesquisadores da Universidade de Manchester e do Museu de História Natural de Londres confirmaram que o fóssil Praearcturus gigas, descrito em 1871 como um crustáceo, é na verdade um escorpião, o maior já conhecido.",
+      "O animal media cerca de 1 metro, tinha pinças de mais de 16 cm e viveu há uns 415 milhões de anos onde hoje ficam a Inglaterra e o País de Gales. O estudo saiu na revista Palaeontology."
+     ],
+     "alt": "Imagem ilustrativa de fóssil de escorpião pré-histórico"
+    },
+    "en": {
+     "titulo": "A metre-long scorpion lived before the first trees",
+     "resumo": [
+      "Researchers from the University of Manchester and the Natural History Museum in London confirmed that the fossil Praearcturus gigas, described in 1871 as a crustacean, is in fact a scorpion, the largest ever known.",
+      "It was about 1 metre long, had pincers over 16 cm long and lived some 415 million years ago in what is now England and Wales. The study appeared in Palaeontology."
+     ],
+     "alt": "Illustrative image of a prehistoric scorpion fossil"
+    },
+    "es": {
+     "titulo": "Un escorpión de un metro vivió antes de los primeros árboles",
+     "resumo": [
+      "Investigadores de la Universidad de Manchester y del Museo de Historia Natural de Londres confirmaron que el fósil Praearcturus gigas, descrito en 1871 como un crustáceo, es en realidad un escorpión, el más grande que se conoce.",
+      "Medía cerca de 1 metro, tenía pinzas de más de 16 cm y vivió hace unos 415 millones de años en lo que hoy son Inglaterra y Gales. El estudio salió en la revista Palaeontology."
+     ],
+     "alt": "Imagen ilustrativa de un fósil de escorpión prehistórico"
+    },
+    "fr": {
+     "titulo": "Un scorpion d’un mètre vivait avant les premiers arbres",
+     "resumo": [
+      "Des chercheurs de l’université de Manchester et du Natural History Museum de Londres ont confirmé que le fossile Praearcturus gigas, décrit en 1871 comme un crustacé, est en réalité un scorpion, le plus grand connu.",
+      "Il mesurait environ 1 mètre, portait des pinces de plus de 16 cm et vivait il y a quelque 415 millions d’années sur l’actuelle Angleterre et le pays de Galles. L’étude est parue dans Palaeontology."
+     ],
+     "alt": "Image d’illustration d’un fossile de scorpion préhistorique"
+    }
+   }
   }
  ]
 }
