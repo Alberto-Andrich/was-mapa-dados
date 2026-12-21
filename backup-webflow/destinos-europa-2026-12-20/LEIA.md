@@ -167,5 +167,11 @@ Luxemburgo, Macedônia do Norte, Moldávia, Mônaco, Montenegro, Noruega, Paíse
 - Foto `Schiermonnikoog (51160859387).jpg`, Sebastiaan ter Burg, CC BY 2.0; capa `Schiermonnikoog__51160859387_-2032dcb2` (16:9). Candidatas: `Kwelder_Schiermonnikoog_Oostpunt_Karrepad_Balg_Oosterstrand-d7d240ca`, `Schiermonnikoog-Noordzeestrand-a70b4a26`, `Schiermonnikoog_-_De_Oorsprong-4292f0c1`. Categoria boa: `Nature of Schiermonnikoog` (140); `Schiermonnikoog National Park` só tem 1.
 - Fatos: 1º parque nacional do país (1989), ~5.400 ha, Ramsar 29/8/2000, Mar de Wadden UNESCO 2009, ~950 moradores e 300 mil visitantes/ano, balsa de Lauwersoog ~45 min, sem carro de turista, faróis de 1854. EUA nível 2 (18/8/2026, terrorismo).
 
-## Próximos (depois do chat 68; próximo gerador e75)
-Polônia (Białowieża), Reino Unido, República Tcheca, Romênia…
+## Polônia: Białowieża, 21/12 (chat 68), NÃO publicado
+- Item `6b2961a179b8b52203d19bc8`, slug `bialowieza-national-park`, ícone parque nacional, `e75.py`. Alerta `["pl"]`. Fila `e75-bialowieza.json`. Sem Foto principal (FOTOW). Modo normal; na segurança, frase neutra sobre a zona de acesso proibido na fronteira com a Bielorrússia (desde 6/2024, prorrogada).
+- Foto `Bialowieza strikte reservaat - ... - Allium ursinum.jpg`, Bouke ten Cate, CC BY 4.0; capa `Bialowieza_strikte_reservaat_-_Bielowieza_strict_reserve_-_d-33c06a24`. Candidatas: `7241_June_2021_in_Bia_owie_a_Forest-74032223` (CC0), `Bia_owieski_Park_Narodowy_0100_01-d930c844` (portão), `Bialowieza_Forest_Trees-55e10df3`. Categoria `Białowieża Forest` (200); `Białowieża National Park` vem vazia.
+- Fatos: reserva 1921, parque 11/8/1932, 10.501,9 ha (4.747 estrita), UNESCO 1979 (ampliado 1992 e 2014), último bisão selvagem 1919, volta em 1929. EUA nível 1 (5/6/2025).
+- Ligação: a página da Bielorrússia (belovezhskaya-pushcha) cita o PN de Białowieża só no texto; quando publicar, pode virar card de Alternativas (dica 247), numa versão nova do e53.
+
+## Próximos (depois do chat 68; próximo gerador e76)
+Reino Unido, República Tcheca, Romênia…
