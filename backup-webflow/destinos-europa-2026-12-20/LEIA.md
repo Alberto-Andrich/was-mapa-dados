@@ -162,5 +162,10 @@ Luxemburgo, Macedônia do Norte, Moldávia, Mônaco, Montenegro, Noruega, Paíse
 - Foto `Besseggen above Gjende.jpg`, Silverkey (Mickaël Delcey), CC BY-SA 4.0; capa `Besseggen_above_Gjende-1275b287`. Candidatas: `Bessvatnet-Besseggen-Gjende-c2c68123`, `Besseggen_Ridge__Norway__14679689190_-4d29fade`, `Besseggen_ridge-70c4c5bd`. Categoria `Besseggen` (70).
 - Fatos: parque dez./1980, 1.151 km², Galdhøpiggen 2.469 m, 250+ picos > 1.900 m, Besseggen ~14 km 6–8 h com o barco Gjendesheim–Memurubu (20 min), Peer Gynt 1867. EUA nível 1 (6/7/2026).
 
-## Próximos (depois do chat 68; próximo gerador e74)
-Países Baixos, Polônia (Białowieża), Reino Unido, República Tcheca, Romênia…
+## Países Baixos: Schiermonnikoog, 21/12 (chat 68), NÃO publicado
+- Item `6b295efc407ef2d9ee8441cc`, slug `schiermonnikoog-national-park`, ícone parque nacional, `e74.py`. Alerta `["nl"]`. Fila `e74-schiermonnikoog.json`. Sem Foto principal (FOTOW).
+- Foto `Schiermonnikoog (51160859387).jpg`, Sebastiaan ter Burg, CC BY 2.0; capa `Schiermonnikoog__51160859387_-2032dcb2` (16:9). Candidatas: `Kwelder_Schiermonnikoog_Oostpunt_Karrepad_Balg_Oosterstrand-d7d240ca`, `Schiermonnikoog-Noordzeestrand-a70b4a26`, `Schiermonnikoog_-_De_Oorsprong-4292f0c1`. Categoria boa: `Nature of Schiermonnikoog` (140); `Schiermonnikoog National Park` só tem 1.
+- Fatos: 1º parque nacional do país (1989), ~5.400 ha, Ramsar 29/8/2000, Mar de Wadden UNESCO 2009, ~950 moradores e 300 mil visitantes/ano, balsa de Lauwersoog ~45 min, sem carro de turista, faróis de 1854. EUA nível 2 (18/8/2026, terrorismo).
+
+## Próximos (depois do chat 68; próximo gerador e75)
+Polônia (Białowieża), Reino Unido, República Tcheca, Romênia…
