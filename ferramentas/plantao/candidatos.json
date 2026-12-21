@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-21T15:54+00:00",
+ "gerado": "2026-12-21T20:47+00:00",
  "status": {
   "sd-sci": "ok 49 de 60",
   "sd-env": "ok 33 de 60",
   "conv": "ok 7 de 25",
-  "mongabay": "ok 21 de 32",
+  "mongabay": "ok 22 de 32",
   "mongabay-br": "ok 5 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 23 de 30",
+  "deeperblue": "ok 24 de 30",
   "divemag": "ok 7 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
@@ -16,10 +16,118 @@
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 0 de 15",
   "explorersweb": "ok 18 de 63",
-  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
+  "gripped": "ok 9 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "ae7a0e5b81",
+   "feed": "nasa-iotd",
+   "fonte": "NASA Image of the Day",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "link": "https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/",
+   "data": "2026-12-21T19:57:00+00:00",
+   "desc": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida.",
+   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg"
+  },
+  {
+   "id": "9c60b82d89",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "SpaceX Super Heavy Booster Heads to Launch Pad",
+   "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+   "data": "2026-12-21T19:56:24+00:00",
+   "desc": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
+   "img": ""
+  },
+  {
+   "id": "ffeea16e37",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Michaela Kiersch Sending Juneru V15",
+   "link": "https://gripped.com/news/michaela-kiersch-sending-juneru-v15/",
+   "data": "2026-12-21T19:54:06+00:00",
+   "desc": "The American climber sent the Spanish problem in a single session on her 32nd birthday The post Michaela Kiersch Sending Juneru V15 appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
+   "id": "187348d20a",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Tiny Colorado shrew is the first new US land mammal named in 88 years",
+   "link": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
+   "data": "2026-12-21T18:59:31+00:00",
+   "desc": "For the first time in 88 years, scientists have named a new-to-science mammal from the United States. It’s a tiny shrew from the mountains of southwestern Colorado state, about as long as an index finger and lighter than a ping-pong ball. “It’s incredibly exciting to find a new species, especially a mammal, right here in […]",
+   "img": ""
+  },
+  {
+   "id": "42169fb50a",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "How a Galápagos flycatcher is winning the battle against habitat loss",
+   "link": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
+   "data": "2026-12-21T18:53:54+00:00",
+   "desc": "A few years ago, the brujo flycatcher (Pyrocephalus nanus), a small bird endemic to the Galápagos Archipelago, in Ecuador, was close to extinction on Santa Cruz Island. Now, the species’ population is starting to recover with the help of scientists and conservationists. Although the results are encouraging, the bird’s survival still depends on protecting the […]",
+   "img": ""
+  },
+  {
+   "id": "6518d6135c",
+   "feed": "deeperblue",
+   "fonte": "DeeperBlue",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "Documentary Reveals Waste In Utila’s Mangroves",
+   "link": "https://www.deeperblue.com/documentary-reveals-waste-in-utilas-mangroves/",
+   "data": "2026-12-21T18:00:00+00:00",
+   "desc": "\"A Dot in the Ocean,\" a new documentary filmed on Utila, Honduras, reveals the waste hidden in the island's mangroves, a side of Utila few divers ever see.",
+   "img": ""
+  },
+  {
+   "id": "8bb6055ff5",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "We now know what the Jurassic era sounded like",
+   "link": "https://news.mongabay.com/short-article/2026/12/we-now-know-what-the-jurassic-era-sounded-like/",
+   "data": "2026-12-21T17:28:06+00:00",
+   "desc": "Scientists used fossilized insects found in China’s Inner Mongolia to recreate the sounds of a Jurassic-era forest.",
+   "img": ""
+  },
+  {
+   "id": "98fc9243c5",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Kobusch Starts Everest Solo Climb, But the Odds Are Against Him",
+   "link": "https://explorersweb.com/kobusch-starts-everest-solo-climb-but-the-odds-are-against-him/",
+   "data": "2026-12-21T16:39:52+00:00",
+   "desc": "The German climber is on his fourth attempt to climb Everest solo in winter via the difficult West Ridge, but his acclimatization has not gone well.",
+   "img": ""
+  },
+  {
+   "id": "c2511438a5",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
+   "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
+   "data": "2026-12-21T16:36:57+00:00",
+   "desc": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
+   "img": ""
+  },
   {
    "id": "7d18bd3a05",
    "feed": "nasa-news",
@@ -102,6 +210,18 @@
    "link": "https://explorersweb.com/top-10-expeditions-of-2026-10-new-route-on-perus-hardest-peak/",
    "data": "2026-12-21T08:00:57+00:00",
    "desc": "A small team set a new route on Chacraraju West, a peak so notorious that one climber said it would take \"siege or suicide, or perhaps both,\" to summit it.",
+   "img": ""
+  },
+  {
+   "id": "63aef6713b",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "The Philippines is planning more than 80 offshore wind farms. Fishers are alarmed",
+   "link": "https://news.mongabay.com/2026/12/the-philippines-is-planning-more-than-80-offshore-wind-farms-fishers-are-alarmed/",
+   "data": "2026-12-21T07:00:44+00:00",
+   "desc": "CAMARINES SUR, Philippines — Alfred Manimba felt a jolt of fear up his back and jumped from his hammock as he saw a group of men measure and survey the lot around his home in 2025. The 66-year old fisher and farmer, head of the local village association, lives a few minutes’ walk from the […]",
    "img": ""
   },
   {
@@ -513,18 +633,6 @@
    "img": ""
   },
   {
-   "id": "721a690e87",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Space Station Festivities",
-   "link": "https://www.nasa.gov/image-article/space-station-festivities/",
-   "data": "2026-12-18T17:10:13+00:00",
-   "desc": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026. Image credit: NASA",
-   "img": ""
-  },
-  {
    "id": "efb79c180f",
    "feed": "nasa-iotd",
    "fonte": "NASA Image of the Day",
@@ -535,18 +643,6 @@
    "data": "2026-12-18T17:10:00+00:00",
    "desc": "Four Expedition 75 flight engineers pose for a festive holiday portrait aboard the International Space Station's Unity module.",
    "img": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg"
-  },
-  {
-   "id": "ed5c717333",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-   "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-   "data": "2026-12-18T16:56:28+00:00",
-   "desc": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November. Dragonfly is scheduled to launch in July […]",
-   "img": ""
   },
   {
    "id": "0c5d16367c",
@@ -813,18 +909,6 @@
    "img": ""
   },
   {
-   "id": "68132e4397",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Climbing Fighting for a Place at 2032 Olympics",
-   "link": "https://gripped.com/indoor-climbing/climbing-fighting-for-a-place-at-2032-olympics/",
-   "data": "2026-12-17T19:23:45+00:00",
-   "desc": "Climbing remains a candidate sport for Brisbane 2032, with a final IOC decision expected in April 2027 following further evaluation The post Climbing Fighting for a Place at 2032 Olympics appeared first on Gripped Magazine .",
-   "img": ""
-  },
-  {
    "id": "7c78eda786",
    "feed": "mongabay",
    "fonte": "Mongabay",
@@ -846,18 +930,6 @@
    "link": "https://www.deeperblue.com/french-navy-recovers-divers-body/",
    "data": "2026-12-17T18:00:00+00:00",
    "desc": "The body of a French Navy diver was recovered today after he had gone missing during a training exercise off the coast of Corsica.",
-   "img": ""
-  },
-  {
-   "id": "c0a5c65a77",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Advanced geographic knowledge can help us move toward sustainability, together (commentary)",
-   "link": "https://news.mongabay.com/2026/12/advanced-geographic-knowledge-can-help-us-move-toward-sustainability-together-commentary/",
-   "data": "2026-12-17T17:40:03+00:00",
-   "desc": "We are living through an extraordinary paradox. Our knowledge and technological capabilities have never been greater, yet our ability to apply them collectively to the most serious challenges facing the planet remains inadequate. We possess enormous amounts of information, but we often lack a shared understanding of what is happening. We have powerful tools, but […]",
    "img": ""
   },
   {
@@ -885,18 +957,6 @@
    "img": ""
   },
   {
-   "id": "f8039c172c",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Will Bosi Says V19 or V20 Could be Possible",
-   "link": "https://gripped.com/news/will-bosi-says-v19-or-v20-could-be-possible/",
-   "data": "2026-12-17T15:36:03+00:00",
-   "desc": "\"I think we still have the potential to push the hardest grade quite a bit maybe to V19 or even V20 in the years to come but I think this will come from longer boulders like Exodia rather than from single moves like Burden.\" - Will Bosi The post Will Bosi Says V19 or V20 Could be Possible appeared first on Gripped Magazine .",
-   "img": ""
-  },
-  {
    "id": "de39b53619",
    "feed": "explorersweb",
    "fonte": "ExplorersWeb",
@@ -918,18 +978,6 @@
    "link": "https://explorersweb.com/the-debate-over-third-party-avalanche-apps/",
    "data": "2026-12-17T14:32:45+00:00",
    "desc": "The Polish Tatra Mountain Rescue Service (TOPR) issued an unusual statement today warning mountain users against relying on unofficial versions of its avalanche bulletins. TOPR is concerned about the growing number of websites and applications that reproduce official forecasts but redesign their graphics, change how information is presented, or introduce their own interpretations. The organization believes these modi",
-   "img": ""
-  },
-  {
-   "id": "e5b8d11592",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Why some Indigenous people voted to keep oil flowing in Ecuador’s Yasuní",
-   "link": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni/",
-   "data": "2026-12-17T14:02:28+00:00",
-   "desc": "A recent paper published in Geoforum finds that the acceptance of oil extraction in Ecuador’s Yasuní National Park among some Indigenous communities is shaped by environmental pressures, unmet needs and the costs and benefits of extraction depending on how close an oil project is. The communities are among those which voted to keep the Ishpingo-Tambococha-Tiputini […]",
    "img": ""
   },
   {
@@ -1038,18 +1086,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
    "data": "2026-12-17T05:50:58+00:00",
    "desc": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable. The breakthrough could unlock a new generation of sustainable alternatives to plastics, with applications ranging from everyday packaging to advanced electronics.",
-   "img": ""
-  },
-  {
-   "id": "f3e703b8e0",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Sri Lanka’s elephants suffer social breakdown as habitat degrades",
-   "link": "https://news.mongabay.com/short-article/2026/12/sri-lankas-elephants-suffer-social-breakdown-as-habitat-degrades/",
-   "data": "2026-12-17T05:24:27+00:00",
-   "desc": "Deaths and disappearance of adult female elephants in Sri Lanka’s Udawalawe National Park has triggered a major breakdown in elephant social networks there, according to a 12-year study, reports contributor Malaka Rodrigo for Mongabay. Researchers monitored 443 female Asian elephants (Elephas maximus) in Udawalawe between 2007 and 2018, and found that once-interconnected elephant communities had […]",
    "img": ""
   },
   {
@@ -1963,30 +1999,6 @@
    "data": "2026-12-10T23:18:24+00:00",
    "desc": "Unprecedented bleaching is becoming normal. That should alarm us – not diminish our concern.",
    "img": ""
-  },
-  {
-   "id": "280eb23fde",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Antarctica's Highest Weather Station Installed Near Vinson's Summit",
-   "link": "https://explorersweb.com/antarcticas-highest-weather-station-installed-near-vinsons-summit/",
-   "data": "2026-12-10T18:28:57+00:00",
-   "desc": "Actual temperature measurements from Vinson's summit will now be available remotely. The solar-powered station lies off the regular climbing route.",
-   "img": ""
-  },
-  {
-   "id": "6a357ba3b3",
-   "feed": "nasa-iotd",
-   "fonte": "NASA Image of the Day",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Replica Spacesuit at Embassy of Italy",
-   "link": "https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/",
-   "data": "2026-12-10T16:13:00+00:00",
-   "desc": "A spacesuit replica is seen at Italian Space Day, Tuesday, Dec. 8, 2026 at the Embassy of Italy in Washington.",
-   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/55696944157-65bb477c31-o.jpg"
   },
   {
    "id": "c9668c312d",
