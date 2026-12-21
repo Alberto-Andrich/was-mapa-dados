@@ -2,6 +2,7 @@
 # (ferramentas/plantao/candidatos.json); quando v1/plantao/notas.json muda, baixa as imagens livres das notas para v1/plantao/img/.
 # O site lê só v1/plantao/notas.json (resumos originais da WAS em PT/ES/EN/FR, revisados antes de entrar).
 # Pode ser disparado à mão: gh api -X POST repos/Alberto-Andrich/was-mapa-dados/actions/workflows/plantao.yml/dispatches -f ref=main
+# 21/12/2026: passo "História automática" (ferramentas/plantao/historia_auto.py) grava até 3 notas "Há X anos" do dia a partir do Neste dia e da Linha do tempo.
 # Desfazer: apagar este arquivo (a página continua mostrando o último notas.json publicado).
 name: Plantao WAS
 on:
@@ -12,6 +13,7 @@ on:
     paths:
       - 'ferramentas/plantao/coletar.py'
       - 'ferramentas/plantao/imagens.py'
+      - 'ferramentas/plantao/historia_auto.py'
       - 'v1/plantao/notas.json'
       - '.github/workflows/plantao.yml'
   workflow_dispatch:
@@ -30,6 +32,8 @@ jobs:
         run: |
           pip install -q pillow
           python3 ferramentas/plantao/imagens.py
+      - name: História automática
+        run: python3 ferramentas/plantao/historia_auto.py
       - name: Publicar se mudou
         run: |
           git config user.name "WAS plantao"
@@ -38,9 +42,10 @@ jobs:
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
             mkdir -p v1/plantao/img && cp /tmp/pl/candidatos.json ferramentas/plantao/ && cp -r /tmp/pl/img/. v1/plantao/img/ 2>/dev/null || true
-            git add ferramentas/plantao/candidatos.json v1/plantao/img
+            python3 ferramentas/plantao/historia_auto.py
+            git add -A ferramentas/plantao/candidatos.json v1/plantao/img v1/plantao/notas.json
             if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
-            git commit -q -m "Plantão WAS: coleta automática"
+            git commit -q -m "Plantão WAS: coleta automática e História do dia"
             if git push -q origin HEAD:main; then echo "publicado"; exit 0; fi
             sleep $((i * 7))
           done
