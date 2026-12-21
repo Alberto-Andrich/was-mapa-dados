@@ -34,6 +34,11 @@ Gerador em `gerador/` (copiado do da África: `build.py` com região Europa e co
 - Fatos e "depende da fonte": PN 1985 (área protegida 1978), 198,92 km² (20.700 ha na UNESCO); ~280 grutas; Baradla-Domica 21 a 26 km (um quarto na Eslováquia); 1ª menção escrita 1549; mapa no início do séc. XIX; reserva da biosfera 1979; UNESCO 1995 (sítio 725, o mesmo da gruta de Dobšiná citada no Paraíso Eslovaco); ~230 km de Budapeste; criação de cavalos hucul em Jósvafő. EUA nível 1 (15/4/2026).
 - Conferido no espelho (Chrome) ~08h37: PT/EN/ES/FR 200; capa do Worker; 0 fotos do CDN no corpo; mini mapa; escuro e claro 44 textos, 0 baixos. Tema de volta no escuro.
 
+## Irlanda: Parque Nacional de Killarney, 21/12 (chat 66)
+- Item `6b2910b71c7dc7feeffc96d3`, slug `killarney-national-park`, 4 línguas, ícone parque nacional, `e62.py` (corpo normal), semáforo mai.–set. (resto do ano intermediário). Alerta `["ie"]`. Fila `e62-killarney.json`.
+- Foto `Ladies View in summer, Ring of Kerry, Killarney National Park.jpg`, Marco Ober, CC BY-SA 4.0; capa `Ladies_View_in_summer__Ring_of_Kerry__Killarney_National_Par-ae79367d`. Não usadas: `Killarney-National-Park_Ladies-View-a54e7e0a`, `View_From_Torc_Mountain_Over_Killarney_Lakes-6b6792b1`, `Boats_near_Ross_Castle-307631cb`. Busca `perfil-cs-ie-*`, `perfil-wpimg-ie-killarney`.
+- Fatos: PN 1932 (doação do Muckross Estate por Bourn e Vincent em memória de Maud, morta em 1929; Bourn Vincent Memorial Park ~4.300 ha); hoje 10.289 ha; reserva da biosfera 1981 (1982 no Lonely Planet); único rebanho nativo de veado-vermelho; maior carvalhal antigo e teixal de Reenadinna; Ladies View (1861, rainha Vitória); Torc ~20 m; Ross Castle séc. XV. EUA nível 1 (20/3/2026). Irlanda fora do Schengen.
+
 ## Próximos
 Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia e Herzegovina, Bulgária, Dinamarca…
 
@@ -88,4 +93,4 @@ Alemanha, Andorra, Bélgica, Bielorrússia (modo alerta: EUA nível 4), Bósnia 
 - Conferido no espelho (Chrome): escuro e claro 110 textos, 0 baixos; capa do Worker; 0 fotos do CDN no corpo; mini mapa; EN/ES/FR 200. Tema de volta no escuro.
 
 ## Próximos (depois do chat 65)
-Irlanda, Kosovo, Letônia, Liechtenstein, Lituânia, Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
+Kosovo, Letônia, Liechtenstein, Lituânia, Luxemburgo, Macedônia do Norte, Malta, Moldávia, Mônaco, Montenegro, Noruega, Países Baixos, Polônia (candidato: PN de Białowieża, já citado na página da Bielorrússia), Reino Unido, República Tcheca, Romênia…
