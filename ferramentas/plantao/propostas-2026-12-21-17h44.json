@@ -1,0 +1,227 @@
+{
+ "atualizado": "2026-12-21T20:44+00:00",
+ "notas": [
+  {
+   "id": "7d18bd3a05",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+   "lic": "pd",
+   "data": "2026-12-21T15:00:28+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Hubble ajuda a abrir o “ovo” do planeta anão Haumea",
+     "resumo": [
+      "Acompanhando por cerca de 20 anos as órbitas das duas luas de Haumea em dados do Hubble, uma equipe liderada por Ben Proudfoot, da Universidade da Flórida Central, concluiu que o planeta anão tem camadas: um núcleo rochoso coberto por um manto de gelo de uns 160 km de espessura.",
+      "Haumea gira uma vez a cada 3,9 horas, tão rápido que ficou achatado como um ovo deitado. O estudo saiu no The Astrophysical Journal Letters."
+     ],
+     "alt": "Ilustração do planeta anão Haumea, alongado como um ovo"
+    },
+    "en": {
+     "titulo": "Hubble helps crack dwarf planet Haumea’s “egg”",
+     "resumo": [
+      "By tracking the orbits of Haumea’s two moons in about 20 years of Hubble data, a team led by Ben Proudfoot of the University of Central Florida found that the dwarf planet is layered: a rocky core under an icy mantle roughly 160 km thick.",
+      "Haumea spins once every 3.9 hours, so fast that it has been stretched into an egg-like shape. The study appeared in The Astrophysical Journal Letters."
+     ],
+     "alt": "Illustration of the dwarf planet Haumea, stretched like an egg"
+    },
+    "es": {
+     "titulo": "El Hubble ayuda a abrir el “huevo” del planeta enano Haumea",
+     "resumo": [
+      "Siguiendo durante unos 20 años las órbitas de las dos lunas de Haumea en datos del Hubble, un equipo dirigido por Ben Proudfoot, de la Universidad de Florida Central, concluyó que el planeta enano tiene capas: un núcleo rocoso cubierto por un manto de hielo de unos 160 km de espesor.",
+      "Haumea gira una vez cada 3,9 horas, tan rápido que quedó alargado como un huevo. El estudio salió en The Astrophysical Journal Letters."
+     ],
+     "alt": "Ilustración del planeta enano Haumea, alargado como un huevo"
+    },
+    "fr": {
+     "titulo": "Hubble aide à percer l’« œuf » de la planète naine Haumea",
+     "resumo": [
+      "En suivant pendant une vingtaine d’années les orbites des deux lunes de Haumea dans les données de Hubble, une équipe menée par Ben Proudfoot, de l’université de Floride centrale, a conclu que la planète naine est stratifiée : un noyau rocheux sous un manteau de glace d’environ 160 km d’épaisseur.",
+      "Haumea tourne sur elle-même en 3,9 heures, si vite qu’elle s’est allongée comme un œuf. L’étude est parue dans The Astrophysical Journal Letters."
+     ],
+     "alt": "Illustration de la planète naine Haumea, allongée comme un œuf"
+    }
+   },
+   "img": "7d18bd3a05",
+   "img_src": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1920&fm=jpg",
+   "img_credito": "Ilustração: NASA, ESA, CSA, Ralf Crawford (STScI)"
+  },
+  {
+   "id": "018a55fb9f",
+   "cat": "terra",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+   "lic": "com",
+   "data": "2026-12-21T10:18:40+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Buraco de ozônio da Antártida está entre os maiores em quase 50 anos",
+     "resumo": [
+      "Em 20 de setembro de 2026, o buraco na camada de ozônio sobre a Antártida chegou a 27,3 milhões de km², maior que o próprio continente e 31% acima da média de 2004 a 2024, segundo medições do satélite Copernicus Sentinel-5P divulgadas pela ESA.",
+      "A causa foi um vórtice polar forte e duradouro. A perda de ozônio ficou perto da média, e a recuperação de longo prazo prevista pelo Protocolo de Montreal continua no rumo."
+     ],
+     "alt": "Imagem ilustrativa do buraco de ozônio sobre a Antártida"
+    },
+    "en": {
+     "titulo": "Antarctic ozone hole among the largest in nearly 50 years",
+     "resumo": [
+      "On 20 September 2026 the ozone hole over Antarctica reached 27.3 million km², larger than the continent itself and 31% above the 2004–2024 average, according to Copernicus Sentinel-5P measurements released by ESA.",
+      "An unusually strong, long-lasting polar vortex was to blame. Ozone loss was close to average, and the long-term recovery driven by the Montreal Protocol remains on track."
+     ],
+     "alt": "Illustrative image of the ozone hole over Antarctica"
+    },
+    "es": {
+     "titulo": "El agujero de ozono antártico, entre los mayores en casi 50 años",
+     "resumo": [
+      "El 20 de septiembre de 2026, el agujero de la capa de ozono sobre la Antártida llegó a 27,3 millones de km², más que el propio continente y un 31 % por encima de la media de 2004 a 2024, según mediciones del satélite Copernicus Sentinel-5P difundidas por la ESA.",
+      "La causa fue un vórtice polar fuerte y persistente. La pérdida de ozono quedó cerca de la media, y la recuperación a largo plazo prevista por el Protocolo de Montreal sigue en camino."
+     ],
+     "alt": "Imagen ilustrativa del agujero de ozono sobre la Antártida"
+    },
+    "fr": {
+     "titulo": "Le trou d’ozone antarctique parmi les plus grands depuis près de 50 ans",
+     "resumo": [
+      "Le 20 septembre 2026, le trou de la couche d’ozone au-dessus de l’Antarctique a atteint 27,3 millions de km², plus que le continent lui-même et 31 % au-dessus de la moyenne 2004-2024, selon les mesures du satellite Copernicus Sentinel-5P publiées par l’ESA.",
+      "En cause, un vortex polaire puissant et persistant. La perte d’ozone est restée proche de la moyenne, et le rétablissement à long terme prévu par le protocole de Montréal reste sur la bonne voie."
+     ],
+     "alt": "Image d’illustration du trou d’ozone au-dessus de l’Antarctique"
+    }
+   },
+   "img_ilustr": true
+  },
+  {
+   "id": "92a15eaca0",
+   "cat": "ciencia",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+   "lic": "com",
+   "data": "2026-12-21T08:45:11+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Levedura com os esteróis do pólen multiplica crias das abelhas",
+     "resumo": [
+      "Abelhas não produzem esteróis e dependem do pólen para obtê-los. Uma equipe liderada pela Universidade de Oxford modificou com CRISPR a levedura Yarrowia lipolytica para fabricar os seis principais esteróis do corpo das abelhas.",
+      "Em estufa, sem pólen de fora, colmeias alimentadas com ela criaram até 15 vezes mais larvas até a fase de pupa. Num teste de campo em 2026, um alimento parecido elevou a sobrevivência no inverno de 71% para 85%."
+     ],
+     "alt": "Imagem ilustrativa de abelhas sobre favos de cria"
+    },
+    "en": {
+     "titulo": "Yeast carrying pollen sterols boosts honeybee brood",
+     "resumo": [
+      "Bees cannot make sterols and must get them from pollen. A team led by the University of Oxford used CRISPR to engineer the yeast Yarrowia lipolytica to produce the six main sterols found in bee tissue.",
+      "In greenhouse trials with no outside pollen, colonies fed the yeast raised up to 15 times as many larvae to the pupal stage. In a 2026 field trial, a related feed raised winter survival from 71% to 85%."
+     ],
+     "alt": "Illustrative image of honeybees on brood comb"
+    },
+    "es": {
+     "titulo": "Una levadura con los esteroles del polen multiplica las crías de abejas",
+     "resumo": [
+      "Las abejas no producen esteroles y los obtienen del polen. Un equipo dirigido por la Universidad de Oxford modificó con CRISPR la levadura Yarrowia lipolytica para fabricar los seis esteroles principales del cuerpo de las abejas.",
+      "En invernadero, sin polen exterior, las colmenas alimentadas con ella criaron hasta 15 veces más larvas hasta la fase de pupa. En una prueba de campo en 2026, un alimento similar elevó la supervivencia invernal del 71 % al 85 %."
+     ],
+     "alt": "Imagen ilustrativa de abejas sobre panales de cría"
+    },
+    "fr": {
+     "titulo": "Une levure porteuse des stérols du pollen multiplie le couvain des abeilles",
+     "resumo": [
+      "Les abeilles ne fabriquent pas de stérols et les tirent du pollen. Une équipe menée par l’université d’Oxford a modifié par CRISPR la levure Yarrowia lipolytica pour produire les six principaux stérols des tissus d’abeille.",
+      "En serre, sans pollen extérieur, les colonies nourries avec elle ont élevé jusqu’à 15 fois plus de larves jusqu’au stade de nymphe. Lors d’un essai de terrain en 2026, un aliment voisin a fait passer la survie hivernale de 71 % à 85 %."
+     ],
+     "alt": "Image d’illustration d’abeilles sur des rayons de couvain"
+    }
+   },
+   "img_ilustr": true
+  },
+  {
+   "id": "ff2ba6cd0a",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/top-10-expeditions-of-2026-10-new-route-on-perus-hardest-peak/",
+   "lic": "com",
+   "data": "2026-12-21T08:00:57+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Via nova no temido Chacraraju Oeste, no Peru",
+     "resumo": [
+      "Os peruanos Raymond Eckland, Jon Zerain e Josue Sanchez abriram a via Shumaq Warmi no Chacraraju Oeste (6.108 m), na Cordilheira Branca, montanha famosa por ser uma das mais difíceis do Peru.",
+      "Os 850 m finais, íngremes e expostos, foram graduados WI4+ M5 90°, ED, VI. A escalada abre a lista das 10 melhores expedições de 2026 do ExplorersWeb."
+     ],
+     "alt": "Imagem ilustrativa do Chacraraju, na Cordilheira Branca"
+    },
+    "en": {
+     "titulo": "New route on feared Chacraraju West, Peru",
+     "resumo": [
+      "Peruvian climbers Raymond Eckland, Jon Zerain and Josue Sanchez opened Shumaq Warmi on Chacraraju West (6,108 m) in the Cordillera Blanca, a peak known as one of Peru’s hardest.",
+      "The steep, exposed final 850 m were graded WI4+ M5 90°, ED, VI. The climb opens ExplorersWeb’s list of the top 10 expeditions of 2026."
+     ],
+     "alt": "Illustrative image of Chacraraju in the Cordillera Blanca"
+    },
+    "es": {
+     "titulo": "Vía nueva en el temido Chacraraju Oeste, Perú",
+     "resumo": [
+      "Los peruanos Raymond Eckland, Jon Zerain y Josue Sanchez abrieron la vía Shumaq Warmi en el Chacraraju Oeste (6.108 m), en la Cordillera Blanca, una montaña célebre por ser de las más difíciles del Perú.",
+      "Los 850 m finales, empinados y expuestos, se graduaron WI4+ M5 90°, ED, VI. La escalada abre la lista de las 10 mejores expediciones de 2026 de ExplorersWeb."
+     ],
+     "alt": "Imagen ilustrativa del Chacraraju, en la Cordillera Blanca"
+    },
+    "fr": {
+     "titulo": "Nouvelle voie sur le redouté Chacraraju Ouest, au Pérou",
+     "resumo": [
+      "Les Péruviens Raymond Eckland, Jon Zerain et Josue Sanchez ont ouvert Shumaq Warmi au Chacraraju Ouest (6 108 m), dans la cordillère Blanche, un sommet réputé parmi les plus durs du Pérou.",
+      "Les 850 derniers mètres, raides et exposés, ont été cotés WI4+ M5 90°, ED, VI. L’ascension ouvre le top 10 des expéditions 2026 d’ExplorersWeb."
+     ],
+     "alt": "Image d’illustration du Chacraraju, dans la cordillère Blanche"
+    }
+   },
+   "img_ilustr": true
+  },
+  {
+   "id": "0eb515f8a4",
+   "cat": "oceanos",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
+   "lic": "com",
+   "data": "2026-12-12T13:36:16+00:00",
+   "lang_fonte": "en",
+   "t": {
+    "pt": {
+     "titulo": "Câmeras presas a tubarões-baleia revelam como o maior peixe se alimenta",
+     "resumo": [
+      "Pesquisadoras instalaram câmeras na nadadeira dorsal de tubarões-baleia jovens no Recife Ningaloo, na Austrália Ocidental, e registraram 36 comportamentos diferentes, da superfície até o fundo, a 70 m.",
+      "Na maior parte do tempo, os animais usam seis formas de alimentação de pouco esforço, como planar de boca aberta até o fundo, e só aceleram na superfície ao achar enxames densos de krill. O estudo saiu na Marine Biology."
+     ],
+     "alt": "Imagem ilustrativa de tubarão-baleia em Ningaloo"
+    },
+    "en": {
+     "titulo": "Cameras on whale sharks show how the biggest fish feeds",
+     "resumo": [
+      "Researchers fitted cameras to the dorsal fins of juvenile whale sharks at Ningaloo Reef, Western Australia, and logged 36 distinct behaviours, from the surface down to the seafloor at 70 m.",
+      "Most of the time the sharks used six low-effort feeding styles, such as gliding open-mouthed down to the bottom, switching to active surface feeding only on dense krill swarms. The study appeared in Marine Biology."
+     ],
+     "alt": "Illustrative image of a whale shark at Ningaloo"
+    },
+    "es": {
+     "titulo": "Cámaras en tiburones ballena revelan cómo come el pez más grande",
+     "resumo": [
+      "Investigadoras colocaron cámaras en la aleta dorsal de tiburones ballena jóvenes en el arrecife Ningaloo, en Australia Occidental, y registraron 36 comportamientos distintos, desde la superficie hasta el fondo, a 70 m.",
+      "La mayor parte del tiempo usan seis formas de alimentarse con poco esfuerzo, como planear con la boca abierta hacia el fondo, y solo aceleran en superficie al hallar enjambres densos de kril. El estudio salió en Marine Biology."
+     ],
+     "alt": "Imagen ilustrativa de un tiburón ballena en Ningaloo"
+    },
+    "fr": {
+     "titulo": "Des caméras sur des requins-baleines montrent comment se nourrit le plus grand poisson",
+     "resumo": [
+      "Des chercheuses ont fixé des caméras sur la nageoire dorsale de jeunes requins-baleines au récif Ningaloo, en Australie-Occidentale, et noté 36 comportements distincts, de la surface jusqu’au fond, à 70 m.",
+      "La plupart du temps, ils utilisent six modes d’alimentation peu coûteux, comme planer bouche ouverte vers le fond, et ne s’activent en surface que face à des essaims denses de krill. L’étude est parue dans Marine Biology."
+     ],
+     "alt": "Image d’illustration d’un requin-baleine à Ningaloo"
+    }
+   },
+   "img_ilustr": true
+  }
+ ]
+}
