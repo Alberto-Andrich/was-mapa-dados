@@ -1,8 +1,8 @@
-# 21/12 (chat 71). uso: python3 fecha.py <eNN> <nome-da-fila> <item> [atlas-versao]
+# 21/12 (chat 71). uso: python3 fecha.py <eNN> <nome-da-fila> <item>
 # Faz de uma vez: mk.py rest, fila.py, alerta (destinos-paises.json), FOTOW no destinos-atlas novo (ainda não servido) e a nota no LEIA. Não faz commit.
 # Criação do item: 1 chamada do MCP create_collection_items com items:[{allCmsLocales:true,isDraft:false,fieldData:{name,slug}}] cria as 4 línguas com o mesmo id; o CMS gravar escreve o resto.
 import sys,os,subprocess,importlib,re,json,html
-n,nome,item=sys.argv[1:4]; v=sys.argv[4] if len(sys.argv)>4 else '1.0.8'
+n,nome,item=sys.argv[1:4]
 g=os.path.dirname(os.path.abspath(__file__)); os.chdir(g); sys.path.insert(0,g)
 R=os.path.abspath(g+'/../../..'); D=importlib.import_module(n).D
 W='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/%s-1600.webp'%D['key']
@@ -22,12 +22,10 @@ p=f'{R}/v1/alerta/destinos-paises.json'; s=open(p,encoding='utf8').read(); d=jso
 if D['slug'] not in d:
   ult=list(d)[-1]; m=re.search(re.escape(json.dumps(ult))+r'\s*:\s*\[[^\]]*\]',s); s=s[:m.end()]+', '+json.dumps(D['slug'])+': ["'+D['cc'].lower()+'"]'+s[m.end():]
   assert json.loads(s)['d'][D['slug']]; open(p,'w',encoding='utf8').write(s)
-a=f'{R}/v1/home/destinos-atlas-{v}.js'
-if not os.path.exists(a):
-  x,y,z=v.split('.'); s=open(f'{R}/v1/home/destinos-atlas-{x}.{y}.{int(z)-1}.js',encoding='utf8').read(); open(a,'w',encoding='utf8').write(s)
+a=f'{R}/ferramentas/destinos/atlas-rascunho.js'  # rascunho fora do v1: o Worker serve o v1 na hora; ao publicar, copiar para v1/home/destinos-atlas-X.Y.Z.js (nome nunca servido)
 s=open(a,encoding='utf8').read()
 if "'"+D['slug']+"':[" not in s:
   alt=D['pt']['alt'].replace("'","’"); s=s.replace('var FOTOW={',"var FOTOW={'%s':['%s','%s'],"%(D['slug'],W,alt),1); open(a,'w',encoding='utf8').write(s)
 subprocess.run(['node','--check',a],check=True)
-open(g+'/../LEIA.md','a',encoding='utf8').write(f"\n## {n} · {D['pt']['name'].split(' — ')[0]} ({D['cc']}), {D['data']}\n- Item `{item}`, slug `{D['slug']}`, fila `{n}-{nome}.json`, alerta `{D['cc'].lower()}`, atlas {v}. Foto `{D['photo_file']}`, {D['photo_author']}, {D['photo_lic']}; chave `{D['key']}`.\n")
+open(g+'/../LEIA.md','a',encoding='utf8').write(f"\n## {n} · {D['pt']['name'].split(' — ')[0]} ({D['cc']}), {D['data']}\n- Item `{item}`, slug `{D['slug']}`, fila `{n}-{nome}.json`, alerta `{D['cc'].lower()}`, atlas-rascunho. Foto `{D['photo_file']}`, {D['photo_author']}, {D['photo_lic']}; chave `{D['key']}`.\n")
 print('ok',D['slug'],[len(json.load(open(f'../{D["slug"]}-{l}.json'))['corpo']) for l in L])

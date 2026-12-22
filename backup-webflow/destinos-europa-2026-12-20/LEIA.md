@@ -226,3 +226,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e84 · Cúpula de São Pedro e Via Francígena (VA), 2026-12-21
 - Item `6b29cd5b89807bc72bff3ae3`, slug `st-peters-dome-vatican`, fila `e84-vaticano.json`, alerta `va`, atlas 1.0.8. Foto `St Peter's Square, Vatican City - April 2007.jpg`, Diliff, CC BY-SA 3.0; chave `St_Peter_s_Square__Vatican_City_-_April_2007-763489ae`.
+
+## e87 · Kamchatka (RU), 2026-12-21
+- Item `6b29cf952880e216cd01ea5b`, slug `kamchatka-volcanoes`, fila `e87-kamchatka.json`, alerta `ru`, atlas-rascunho. Foto `Долина гейзеров (2018).jpg`, Malupasic, CC BY-SA 4.0; chave `_________________2018_-70d0aae9`.
