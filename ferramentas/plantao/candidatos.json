@@ -1,11 +1,11 @@
 {
- "gerado": "2026-12-22T06:54+00:00",
+ "gerado": "2026-12-22T08:25+00:00",
  "status": {
   "sd-sci": "ok 47 de 60",
   "sd-env": "ok 33 de 60",
   "conv": "ok 6 de 25",
-  "mongabay": "ok 23 de 32",
-  "mongabay-br": "ok 5 de 20",
+  "mongabay": "ok 24 de 32",
+  "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
   "deeperblue": "ok 24 de 30",
   "divemag": "ok 7 de 10",
@@ -15,11 +15,35 @@
   "nasa-iotd": "ok 6 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 0 de 15",
-  "explorersweb": "ok 18 de 63",
-  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
+  "explorersweb": "ok 19 de 63",
+  "gripped": "ok 9 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "6934546f44",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Top 10 Expeditions of 2026: #9 - Cross-Canada Canoeists",
+   "link": "https://explorersweb.com/top-10-expeditions-of-2026-9-cross-canada-canoeists/",
+   "data": "2026-12-22T08:05:06+00:00",
+   "desc": "Will Vyse, Nolan Aziz, and Georges Kirijian weren't the first to paddle across Canada in one year, but their 8,100km route might be the most interesting.",
+   "img": ""
+  },
+  {
+   "id": "669ac8434b",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Cashew boom puts sacred forests under pressure",
+   "link": "https://news.mongabay.com/short-article/2026/12/cashew-boom-puts-sacred-forests-under-pressure/",
+   "data": "2026-12-22T07:24:19+00:00",
+   "desc": "As Cambodia’s cashew industry expands rapidly to satisfy a rising global demand, Indigenous Kuy communities say that new plantations are encroaching on forests that contain sacred sites and places of cultural importance. They allege that one of Cambodia’s leading cashew companies is responsible for clearing the forest. The company denies the allegations.",
+   "img": ""
+  },
   {
    "id": "80e9cb19b0",
    "feed": "deeperblue",
@@ -1986,6 +2010,18 @@
    "link": "https://divemagazine.com/scuba-diving-travel/beyond-the-great-blue-hole-diving-belize",
    "data": "2026-12-11T10:00:00+00:00",
    "desc": "Mark ‘Crowley’ Russell pays a visit to Belize and finds they know exactly what they’ve got, and won’t wait until it’s gone The post Beyond the Great Blue Hole – diving Belize’s Barrier Reef appeared first on DIVE Magazine .",
+   "img": ""
+  },
+  {
+   "id": "3cc6f2eff8",
+   "feed": "mongabay-br",
+   "fonte": "Mongabay Brasil",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Cientistas acham pistas sobre anfíbios que sumiram de uma floresta em SP há 50 anos",
+   "link": "https://brasil.mongabay.com/2026/12/investigacao-fungo-pode-ter-matado-anfibios-da-mata-atlantica-nos-anos-1970-e-1980/",
+   "data": "",
+   "desc": "Nos anos 1970 e 1980, anfíbios começaram a morrer na Mata Atlântica. Na época, pesquisadores levantaram diversas hipóteses, de ondas intensas de frio à chuva ácida. Agora, cientistas acreditam ter solucionado esse mistério. O principal suspeito é o fungo Batrachochytrium dendrobatidis (Bd), altamente contagioso, que causa nos anfíbios uma doença infecciosa e mortal da pele, […] The post Cientistas acham pistas sobre ",
    "img": ""
   },
   {
