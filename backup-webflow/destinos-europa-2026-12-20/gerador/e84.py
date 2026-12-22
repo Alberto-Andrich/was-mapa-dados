@@ -1,6 +1,6 @@
 # Vaticano: fim da Via Francígena e subida à cúpula de São Pedro, chat 71, 21/12/2026. EUA nível 2 (10/9/2026). País sem parque nacional (dica 251).
 D = dict(
- data='2026-12-21', slug='st-peters-dome-vatican', cc='VA', geo=(41.9022, 12.4533), key='__KEY__',
+ data='2026-12-21', slug='st-peters-dome-vatican', cc='VA', geo=(41.9022, 12.4533), key='St_Peter_s_Square__Vatican_City_-_April_2007-763489ae',
  continente='8c4a3d02468585a110b74708155c59ae',
  photo_author='Diliff', photo_lic='CC BY-SA 3.0', photo_page='https://commons.wikimedia.org/wiki/File:St_Peter%27s_Square,_Vatican_City_-_April_2007.jpg',
  photo_file="St Peter's Square, Vatican City - April 2007.jpg", icon='expedicao', explorers=[],

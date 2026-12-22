@@ -223,3 +223,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e86 · Parque Nacional de Abisko (SE), 2026-12-21
 - Item `6b29ce87b3ab431f161f35e7`, slug `abisko-national-park`, fila `e86-abisko.json`, alerta `se`, atlas 1.0.8. Foto `Lapporten over Torneträsk, Norrbotten, Sweden, 2015 April.jpg`, Ximonic (Simo Räsänen), CC BY-SA 4.0; chave `Lapporten_over_Tornetr_sk__Norrbotten__Sweden__2015_April-62edf26a`.
+
+## e84 · Cúpula de São Pedro e Via Francígena (VA), 2026-12-21
+- Item `6b29cd5b89807bc72bff3ae3`, slug `st-peters-dome-vatican`, fila `e84-vaticano.json`, alerta `va`, atlas 1.0.8. Foto `St Peter's Square, Vatican City - April 2007.jpg`, Diliff, CC BY-SA 3.0; chave `St_Peter_s_Square__Vatican_City_-_April_2007-763489ae`.
