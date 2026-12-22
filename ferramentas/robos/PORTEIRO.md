@@ -1,5 +1,8 @@
 # Porteiro do domínio oficial (22/12/2026, autorizado pelo Alberto às 11h49 para PREPARAR, sem ligar)
-**Estado: pronto e DESLIGADO.** Só liga com a rota no painel do Cloudflare, e só quando o Alberto mandar.
+**Estado: LIGADO desde 22/12/2026, ~19h58** (ordem do Alberto às 19h49), pelas `routes` do wrangler.jsonc. Desligar: tirar `routes` e subir NÃO apaga as rotas já criadas; apagar em Workers Routes no painel do domínio.
+**O portal novo está publicado no domínio oficial desde 22/12, 20h02**, escondido. NUNCA desligar as rotas antes da abertura: exporia o site. Site antigo: 400 páginas em backup-webflow/oficial-antigo-2026-12-22/ e backup do Webflow 6b2afef5dc48ca3d7e01bee1.
+**Publicar daqui em diante (até nova ordem):** espelho sempre; oficial (customDomains 69f8963bf7ee04af9b3b503c e 69f8963bf7ee04af9b3b501c) para os testes da semana e, sem falta, no dia 31 à tarde.
+**Idioma da entrada (/):** pelo país (request.cf.country), listas em worker/porteiro.js; fora delas, inglês; BE, CH, LU, CA, Magrebe etc.: francês só se o aparelho estiver em francês; escolha nos botões fica 30 dias (cookie was_lg); robôs não são desviados. Ensaiar: workers.dev/?pais=FR.
 
 ## O que faz até 31/12/2026 23h59 UTC (20h59 em Brasília)
 - `/`, `/en`, `/es`, `/fr`: teaser 3.1.1 servido inteiro pelo Worker. **Zero tráfego do Webflow e não exige publicar o site no domínio oficial.** Com SEO nas 4 línguas (título, descrição, canonical, hreflang, og, dados estruturados).
