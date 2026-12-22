@@ -212,9 +212,32 @@ function json(obj, status = 200, extra = {}) {
   });
 }
 
+// 22/12/2026 (chat 72, pedido do Alberto 09h39): endereço próprio de cada nota do Plantão, para o WhatsApp e as redes mostrarem a foto e o título da nota.
+// /v1/c/<id>?l=pt|en|es|fr&e=1 (e=1: volta ao espelho). Quem abre no navegador cai direto na nota em /news-now#n-<id>. Desfazer: tirar esta função e a linha que a chama.
+const ESC = t => String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+async function notaCompartilhada(url, env) {
+  const id = decodeURIComponent(url.pathname.slice('/v1/c/'.length)).replace(/[^A-Za-z0-9_-]/g, '').slice(0, 80);
+  const l = ['en', 'es', 'fr'].includes(url.searchParams.get('l')) ? url.searchParams.get('l') : 'pt';
+  const base = url.searchParams.get('e') === '1' ? 'https://was-mirror.webflow.io' : 'https://www.worldadventuresociety.org';
+  let nota = null;
+  try { nota = ((await (await env.ASSETS.fetch(new Request(url.origin + '/v1/plantao/notas.json'))).json()).notas || []).find(n => n.id === id) || null; } catch (e) {}
+  const t = nota && nota.t && (nota.t[l] || nota.t.pt) || {};
+  const nome = { pt: 'Plantão WAS', en: 'WAS Newswire', es: 'Plantão WAS', fr: 'Fil WAS' }[l];
+  const destino = base + (l === 'pt' ? '' : '/' + l) + '/news-now' + (nota ? '#n-' + id : '');
+  const img = url.origin + (nota && nota.img ? '/v1/plantao/img/' + encodeURIComponent(nota.img) + '-960.webp' : '/v1/teaser/og/plantao.jpg');
+  const desc = (Array.isArray(t.resumo) ? t.resumo[0] : t.resumo) || '';
+  const tit = t.titulo || nome;
+  const h = '<!doctype html><html lang="' + (l === 'pt' ? 'pt-BR' : l) + '"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>' + ESC(tit) + ' · ' + nome + '</title>'
+    + '<meta name="robots" content="noindex, follow"><link rel="canonical" href="' + ESC(destino.split('#')[0]) + '"><meta name="description" content="' + ESC(desc.slice(0, 300)) + '">'
+    + '<meta property="og:type" content="article"><meta property="og:site_name" content="World Adventure Society"><meta property="og:title" content="' + ESC(tit) + '"><meta property="og:description" content="' + ESC(desc.slice(0, 300)) + '"><meta property="og:image" content="' + ESC(img) + '"><meta property="og:url" content="' + ESC(url.origin + url.pathname + url.search) + '"><meta name="twitter:card" content="summary_large_image">'
+    + '<meta http-equiv="refresh" content="1;url=' + ESC(destino) + '"><script>location.replace(' + JSON.stringify(destino) + ')</script></head><body style="background:#0b1017;color:#fff;font:18px Arial,sans-serif;padding:40px"><a style="color:#fff" href="' + ESC(destino) + '">' + ESC(tit) + '</a></body></html>';
+  return new Response(h, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300' } });
+}
+
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
+    if (url.pathname.startsWith('/v1/c/')) return notaCompartilhada(url, env);
     const dest = url.pathname === ROTA_DEST, expl = url.pathname === ROTA_EXPL, serie = url.pathname === ROTA_SERIE, livros = url.pathname === ROTA_LIVROS, bib = url.pathname === ROTA_BIB;
     if (url.pathname === ROTA_LPERF) { if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503); const sl = (url.searchParams.get('s') || '').replace(/[^a-z0-9-]/g, '').slice(0, 80), lgp = LOCALES[url.searchParams.get('l')] ? url.searchParams.get('l') : 'pt'; const ch = new Request(url.origin + ROTA_LPERF + '?s=' + sl + '&l=' + lgp + '&c=4'); const g = await caches.default.match(ch); if (g) return g; try { const r = json(await livrosPerfil(env.WEBFLOW_TOKEN, lgp, sl), 200, { 'cache-control': 'public, max-age=' + CACHE_S }); ctx.waitUntil(caches.default.put(ch, r.clone())); return r; } catch (e) { return json({ erro: 'api indisponível' }, 503, { 'cache-control': 'no-store' }); } }
     if (url.pathname === ROTA_AVF) { if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503); const lg = ['pt','en','es','fr'].includes(url.searchParams.get('l')) ? url.searchParams.get('l') : 'pt'; const ch = new Request(url.origin + ROTA_AVF + '?c=1&l=' + lg); const g = await caches.default.match(ch); if (g) return g; try { const r = json(await aventureirosFrases(env.WEBFLOW_TOKEN, lg), 200, { 'cache-control': 'public, max-age=' + CACHE_S }); ctx.waitUntil(caches.default.put(ch, r.clone())); return r; } catch (e) { return json({ erro: 'api indisponível' }, 503, { 'cache-control': 'no-store' }); } }
