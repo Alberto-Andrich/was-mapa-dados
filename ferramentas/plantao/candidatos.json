@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-22T16:00+00:00",
+ "gerado": "2026-12-22T21:07+00:00",
  "status": {
   "sd-sci": "ok 50 de 60",
   "sd-env": "ok 36 de 60",
-  "conv": "ok 6 de 25",
+  "conv": "ok 7 de 25",
   "mongabay": "ok 24 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
@@ -12,14 +12,110 @@
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 9 de 10",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
-  "nasa-iotd": "ok 5 de 60",
+  "nasa-iotd": "ok 6 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 0 de 15",
-  "explorersweb": "ok 19 de 63",
-  "gripped": "ok 9 de 10",
+  "explorersweb": "ok 17 de 63",
+  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "672bfcba4e",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+   "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+   "data": "2026-12-22T20:29:55+00:00",
+   "desc": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
+   "img": ""
+  },
+  {
+   "id": "8bf8a3b493",
+   "feed": "conv",
+   "fonte": "The Conversation",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "NZ neighbourhoods are getting hotter. Planners must make room for trees and wildlife",
+   "link": "https://theconversation.com/nz-neighbourhoods-are-getting-hotter-planners-must-make-room-for-trees-and-wildlife-298344",
+   "data": "2026-12-22T18:52:53+00:00",
+   "desc": "As New Zealand gets hotter, cities will need more urban biodiversity to reduce heat exposure and protect people’s health.",
+   "img": ""
+  },
+  {
+   "id": "b116be9160",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Young Maasai warriors swap lion-killing for Olympic sports to test prowess",
+   "link": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
+   "data": "2026-12-22T18:34:59+00:00",
+   "desc": "At least 140 youthful warriors-in-waiting turned up for the seventh edition of the Maasai Olympics, with a resolve to eschew the tradition of killing lions to mark their ascent to manhood — and to instead protect the threatened cats. The conservation tournament was held in Kimana, in the Greater Amboseli Ecosystem, a dramatic savannah-scape dotted […]",
+   "img": ""
+  },
+  {
+   "id": "8cb060c64d",
+   "feed": "deeperblue",
+   "fonte": "DeeperBlue",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "Great Barrier Reef Faces Record Bleaching Risk",
+   "link": "https://www.deeperblue.com/great-barrier-reef-faces-record-bleaching-risk/",
+   "data": "2026-12-22T18:00:00+00:00",
+   "desc": "A new forecast warns that the Great Barrier Reef could face its biggest coral bleaching event within months.",
+   "img": ""
+  },
+  {
+   "id": "d9cd09574c",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Two Tough Mixed Climbs in the Alps",
+   "link": "https://explorersweb.com/two-tough-mixed-climbs-in-the-alps/",
+   "data": "2026-12-22T16:55:35+00:00",
+   "desc": "Two M6+ and M7 mixed routes have just been opened in the Swiss and Italian Alps, thanks to great early-season conditions.",
+   "img": ""
+  },
+  {
+   "id": "9282095f6f",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Papua’s ‘noken mothers’ fear loss of customary forests could threaten cultural heritage",
+   "link": "https://news.mongabay.com/2026/12/papuas-noken-mothers-fear-loss-of-customary-forests-could-threaten-cultural-heritage/",
+   "data": "2026-12-22T16:01:53+00:00",
+   "desc": "SOUTH SORONG, Indonesia — Devianti Sesa has long moved freely through the forests of her Nafswa community’s customary territory in the Teminabuan area of Southwest Papua province, in eastern Indonesia. But the 37-year-old worries that could change amid tension between state conservation policies and customary forest use in one of Asia’s largest intact rainforests. “For […]",
+   "img": ""
+  },
+  {
+   "id": "a63d4eb145",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Space Out in the Large Magellanic Cloud",
+   "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+   "data": "2026-12-22T15:57:10+00:00",
+   "desc": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
+   "img": ""
+  },
+  {
+   "id": "4e0405e7b4",
+   "feed": "nasa-iotd",
+   "fonte": "NASA Image of the Day",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Space Out in the Large Magellanic Cloud",
+   "link": "https://www.nasa.gov/image-detail/lmc-bar/",
+   "data": "2026-12-22T15:57:00+00:00",
+   "desc": "The Large Magellanic Cloud, imaged here by NASA’s Nancy Grace Roman Space Telescope, is a satellite galaxy of our Milky Way.",
+   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg"
+  },
   {
    "id": "b88b9ccb04",
    "feed": "gripped",
@@ -405,18 +501,6 @@
    "img": ""
   },
   {
-   "id": "7d18bd3a05",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
-   "data": "2026-12-21T15:00:28+00:00",
-   "desc": "Haumea is a tough egg to crack, but data collected by Hubble is helping unscramble some of this dwarf planet’s perplexing nature.",
-   "img": ""
-  },
-  {
    "id": "b035a7d1ea",
    "feed": "divemag",
    "fonte": "DIVE Magazine",
@@ -538,14 +622,14 @@
   },
   {
    "id": "ac9e7a3356",
-   "feed": "nasa-news",
-   "fonte": "NASA",
+   "feed": "nasa-apod",
+   "fonte": "NASA APOD",
    "cat": "espaco",
    "lic": "pd",
-   "titulo": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+   "titulo": "NGC 1365: The Great Barred Spiral Galaxy",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
    "data": "2026-12-21T05:05:00+00:00",
-   "desc": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
+   "desc": "Explanation: Have you heard of island universes ? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365 , called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly . However, it is not completely isolated, as it is part of the Fornax Cluster of Galaxies . The central bar is easily visible (compare it w",
    "img": ""
   },
   {
@@ -1017,18 +1101,6 @@
    "img": ""
   },
   {
-   "id": "5b6d921c1a",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Nepal’s ‘Pure as Paradise’ tourism hub struggles with a waste crisis",
-   "link": "https://news.mongabay.com/2026/12/nepals-pure-as-paradise-tourism-hub-struggles-with-a-waste-crisis/",
-   "data": "2026-12-18T06:11:12+00:00",
-   "desc": "POKHARA, Nepal — There are days, sometimes weeks, when the streets of Pokhara, Nepal’s main tourism hub, are littered with piles of garbage. Visitors from around the world who flock here for the fresh Himalayan mountain air end up being hit with the stench of rotting garbage instead. Nepal promotes the city, the country’s second […]",
-   "img": ""
-  },
-  {
    "id": "e65cfb9d51",
    "feed": "deeperblue",
    "fonte": "DeeperBlue",
@@ -1062,18 +1134,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261215075930.htm",
    "data": "2026-12-18T04:27:59+00:00",
    "desc": "An endangered Australian frog has been hiding a remarkable optical secret: color-shifting skin that shimmers between blue and green. The discovery may explain how frogs use sophisticated tricks of light to enhance their defenses against predators.",
-   "img": ""
-  },
-  {
-   "id": "7fb4b4c706",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Why are tropical insects being ignored by science?",
-   "link": "https://news.mongabay.com/short-article/2026/12/why-are-tropical-insects-being-ignored-by-science/",
-   "data": "2026-12-18T04:07:17+00:00",
-   "desc": "Roughly 80% of all insect species inhabit the tropics, yet global research, funding and conservation efforts remain overwhelmingly concentrated in temperate regions. In a recent study, researchers have identified why tropical insects remain poorly understood, reports Mongabay’s Jeremy Hance. Between 13 million and 40 million insect species are estimated to reside in tropical ecosystems. These […]",
    "img": ""
   },
   {
@@ -1998,54 +2058,6 @@
    "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
    "data": "2026-12-12T05:05:00+00:00",
    "desc": "Explanation: Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower . Even though most meteor shower parents are comets, 3200 Phaethon is a known and closely tracked near-Earth asteroid with a 1.4 year orbital period. Rocky and sun-baked , its perihelion or closest approach to the Sun is well within",
-   "img": ""
-  },
-  {
-   "id": "b69bb0edf0",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Guide Justin Sackett Dies in U.S. Climbing Accident",
-   "link": "https://explorersweb.com/everest-guide-justin-sackett-dies-in-u-s-climbing-accident/",
-   "data": "2026-12-11T18:07:23+00:00",
-   "desc": "The 29-year-old died in a fall while climbing Dragontail Peak in Washington State. He was familiar with the Triple Couloir route where he fell.",
-   "img": ""
-  },
-  {
-   "id": "4587a9eb2d",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Even Norway's Mountains Are Becoming More Dangerous",
-   "link": "https://explorersweb.com/even-norways-mountains-are-becoming-more-dangerous/",
-   "data": "2026-12-11T18:00:14+00:00",
-   "desc": "A study in a mountainous part of Norway with all 29 of its highest peaks has shown that even this area is not immune from rockfall and glacier collapse.",
-   "img": ""
-  },
-  {
-   "id": "4b17642cb5",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Underwater Hypoxic Blackout Prevention Foundation Mourns Death of Co-Founder Dusty Milner Jr.",
-   "link": "https://www.deeperblue.com/underwater-hypoxic-blackout-prevention-foundation-mourns-death-of-co-founder-dusty-milner-jr/",
-   "data": "2026-12-11T18:00:00+00:00",
-   "desc": "The Underwater Hypoxic Blackout Prevention Foundation this week announced the death of the organization's co-founder Gene \"Dusty\" Milner Jr at the age of 74.",
-   "img": ""
-  },
-  {
-   "id": "2e7f9f321c",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Attempt on 7,000m Peak in Zanskar",
-   "link": "https://explorersweb.com/attempt-on-7000m-peak-in-zanskar/",
-   "data": "2026-12-11T16:08:26+00:00",
-   "desc": "This fall, Esteban Daligault took on his first Himalayan expedition, in northern India's Zanskar Range, after a promising early career in the Alps.",
    "img": ""
   },
   {
