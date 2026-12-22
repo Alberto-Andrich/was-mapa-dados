@@ -1,0 +1,2 @@
+HTTP 200 application/json; charset=utf-8
+{"batchcomplete":"","query":{"pages":{"32164909":{"pageid":32164909,"ns":6,"title":"File:The remains of Lalomanu village (10729795903).jpg","imagerepository":"local","imageinfo":[{"size":337881,"width":1024,"height":768,"extmetadata":{"ImageDescription":{"value":"The remains of Lalomanu village after a tsunami struck Samoa in 2009.","source":"commons-desc-page"},"Artist":{"value":"AusAID","source":"commons-desc-page"},"LicenseShortName":{"value":"CC BY 2.0","source":"commons-desc-page","hidden":""}}}]}}}}
