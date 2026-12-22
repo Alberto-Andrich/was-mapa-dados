@@ -231,7 +231,7 @@ async function notaCompartilhada(url, env) {
     + '<meta name="robots" content="noindex, follow"><link rel="canonical" href="' + ESC(destino.split('#')[0]) + '"><meta name="description" content="' + ESC(desc.slice(0, 300)) + '">'
     + '<meta property="og:type" content="article"><meta property="og:site_name" content="World Adventure Society"><meta property="og:title" content="' + ESC(tit) + '"><meta property="og:description" content="' + ESC(desc.slice(0, 300)) + '"><meta property="og:image" content="' + ESC(img) + '"><meta property="og:url" content="' + ESC(url.origin + url.pathname + url.search) + '"><meta name="twitter:card" content="summary_large_image">'
     + '<meta http-equiv="refresh" content="1;url=' + ESC(destino) + '"><script>location.replace(' + JSON.stringify(destino) + ')</script></head><body style="background:#0b1017;color:#fff;font:18px Arial,sans-serif;padding:40px"><a style="color:#fff" href="' + ESC(destino) + '">' + ESC(tit) + '</a></body></html>';
-  return new Response(h, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300' } });
+  return new Response(h, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300', 'access-control-allow-origin': '*' } });
 }
 
 export default {
