@@ -69,6 +69,7 @@ User-agent: BLEXBot
 Disallow: /
 
 User-agent: *
+Crawl-delay: 10
 Disallow: /*?
 Disallow: /search
 
