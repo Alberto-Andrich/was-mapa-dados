@@ -1,7 +1,7 @@
 # Gera v1/teaser/teaser-<V>.js e .css e o HTML da página do teaser, a partir da versão 2.0.12 (backup) e dos dados daqui.
 # Uso: python3 ferramentas/teaser/gera.py   (nunca regravar uma versão já publicada: suba V)
 import json,os,re
-V='3.0.4'; TELAS='5'
+V='3.0.5'; TELAS='5'
 BK='backup-webflow/teaser-3.0.0-2026-12-22/'
 old=open(BK+'6b166d9d3d7daba1067adc15_wasteaser-2.0.12.js').read()
 css=open(BK+'6b166d9dcb69bc08eacc6451_wasteaser-2.0.9.css').read()
@@ -288,6 +288,8 @@ css+="""
 @media (max-width:767px){.wt-herocred{font-size:11px}.wt-rfig figcaption,.wt-p figcaption,.wt-rc p,.wt-bk figcaption{font-size:11px}.wt-m{padding:18px 14px 20px}.wt-m h3{font-size:17px}.wt-m p{font-size:15px}.wt-m svg{width:32px;height:32px}.wt-lg a{padding:10px 14px;font-size:13px}}
 @media (max-width:991px){.wt-row{gap:22px}.wt-rtx{padding-top:4px}}
 @media (max-width:480px){.wt-mgrid{gap:10px}}
+/* 22/12 09h22, Alberto: créditos menores (reportagens 12 -> 9, exploradores 11 -> 9) */
+.wt .wt-rc p,.wt .wt-p figcaption{font-size:9px;line-height:1.4}
 """
 css=css.replace('figcaption','.wt-fc')
 B0='https://was-mapa-dados.albertoandrich.workers.dev/v1/'
