@@ -1,0 +1,30 @@
+name: Copia do site antigo
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  copia:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 1 }
+      - run: |
+          python3 - <<'P'
+          import urllib.request,re,os,time,gzip,json
+          O='https://www.worldadventuresociety.org'; D='backup-webflow/oficial-antigo-2026-12-22'; os.makedirs(D,exist_ok=True)
+          def g(u):
+              return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0 (copia WAS)'}),timeout=60).read()
+          urls=[O+'/',O+'/robots.txt',O+'/sitemap.xml']
+          try: urls+=re.findall(r'<loc>([^<]+)</loc>',g(O+'/sitemap.xml').decode())
+          except Exception as e: print('sitemap',e)
+          home=g(O+'/').decode('utf8','replace'); urls+=[O+h for h in re.findall(r'href="(/[^"#?]*)"',home)]
+          urls=list(dict.fromkeys(urls)); print(len(urls),'enderecos'); ok={}
+          for u in urls[:400]:
+              try:
+                  b=g(u); n=re.sub(r'[^A-Za-z0-9._-]+','_',u.replace(O,'').strip('/')) or 'home'
+                  if b.lstrip()[:1]==b'<' or 'robots' in u: gzip.open(f'{D}/{n}.gz','wb').write(b); ok[u]=[n+'.gz',len(b)]
+              except Exception as e: ok[u]=str(e)[:80]
+              time.sleep(.3)
+          json.dump(ok,open(D+'/indice.json','w'),indent=1,ensure_ascii=False); print(sum(isinstance(v,list) for v in ok.values()),'salvas')
+          P
+          git config user.name robo; git config user.email robo@was; git add backup-webflow; git commit -qm "Copia do site oficial antigo (22/12/2026)" || true
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 5; done

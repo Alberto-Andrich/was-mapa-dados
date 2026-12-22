@@ -6,6 +6,27 @@ const OFICIAL = 'www.worldadventuresociety.org', RAIZ = 'worldadventuresociety.o
 const HASH = 'a50fde3d3c1ba2458b20425f12cba1f96f4a00ba3a36f1ef910417ae60bb1c10'; // SHA-256 da chave; a chave não fica no repositório
 const LIXO = /^\/(wp-|wordpress|xmlrpc|cgi-bin|phpmyadmin|vendor\/|\.env|\.git|\.aws|\.vscode)|\.(php\d?|aspx?|jsp|cgi|env|sql|bak)$/i;
 const LINGUAS = ['en', 'es', 'fr'];
+// Idioma pelo país do visitante (Alberto, 22/12/2026 19h49): fora destas listas, inglês
+const PAIS = {};
+'BR PT AO MZ CV GW ST TL'.split(' ').forEach(c => PAIS[c] = 'pt');
+'ES AD MX AR CO CL PE VE EC GT CU BO DO HN PY SV NI CR PA UY PR GQ'.split(' ').forEach(c => PAIS[c] = 'es');
+'FR MC GP MQ GF RE YT NC PF PM WF BL MF SN CI ML BF NE TG BJ GN CD CG GA CM TD CF DJ KM MG HT'.split(' ').forEach(c => PAIS[c] = 'fr');
+// países com mais de uma língua: francês só se o aparelho estiver em francês; senão, inglês
+const MISTO = new Set('BE CH LU CA MA DZ TN RW BI VU SC MU LB'.split(' '));
+const ROBO = /bot\b|bot\/|crawl|spider|slurp|facebookexternalhit|whatsapp|telegram|preview|embedly|lighthouse/i;
+export function linguaDoVisitante(req, pais) {
+  const c = (req.headers.get('cookie') || '').match(/(?:^|;\s*)was_lg=(pt|en|es|fr)\b/);
+  if (c) return c[1]; // quem escolheu nos botões fica com a escolha
+  if (ROBO.test(req.headers.get('user-agent') || '')) return 'pt'; // buscadores e prévias leem cada endereço como ele é
+  if (MISTO.has(pais)) return /^\s*fr\b/i.test(req.headers.get('accept-language') || '') ? 'fr' : 'en';
+  return PAIS[pais] || 'en';
+}
+// só na entrada principal: devolve o desvio para a língua do visitante, ou null se for português
+export function desvioDeIdioma(req, url, pais) {
+  if (url.pathname !== '/') return null;
+  const lg = linguaDoVisitante(req, pais);
+  return lg === 'pt' ? null : vai('/' + lg + url.search, 302, { 'cache-control': 'private, no-store', vary: 'Cookie, Accept-Language, User-Agent' });
+}
 export const ehOficial = h => h === OFICIAL || h === RAIZ;
 
 async function confere(chave) {
@@ -25,6 +46,7 @@ export function linguaDoTeaser(p) {
 export function teaser(req, lg, indexar, agora = Date.now()) {
   const resta = Math.max(0, Math.floor((ABERTURA - agora) / 1000));
   const h = { 'content-type': 'text/html; charset=utf-8', 'content-language': lg === 'pt' ? 'pt-BR' : lg, 'cache-control': 'public, max-age=' + Math.min(60, resta), 'x-content-type-options': 'nosniff', 'referrer-policy': 'strict-origin-when-cross-origin', 'x-frame-options': 'SAMEORIGIN' };
+  if (lg === 'pt') h['cache-control'] = 'private, no-cache'; // a entrada depende do visitante
   if (!indexar) h['x-robots-tag'] = 'noindex, nofollow';
   return new Response(req.method === 'HEAD' ? null : TEASER[lg].replace('%ROBOTS%', indexar ? 'index, follow, max-image-preview:large' : 'noindex, nofollow'), { headers: h });
 }
@@ -56,7 +78,7 @@ export async function porteiro(req, url, agora = Date.now()) {
   if (p === '/sitemap.xml') return new Response('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ['/', ...LINGUAS.map(l => '/' + l)].map(x => `<url><loc>https://${OFICIAL}${x}</loc></url>`).join('') + '</urlset>\n', { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=600' } });
   if (p === '/favicon.ico') return vai('https://was-mapa-dados.albertoandrich.workers.dev/v1/teaser/img/5d1fe4f5946d402d7b64eafc_logo_WAS_WEBCLIP_WEBFLOW-480.webp', 302, { 'cache-control': 'public, max-age=86400' });
   const lg = linguaDoTeaser(p);
-  if (lg) return teaser(req, lg, true, agora);
+  if (lg) return desvioDeIdioma(req, url, req.cf && req.cf.country) || teaser(req, lg, true, agora);
   // qualquer outra página: volta ao teaser na mesma língua. 302 = provisório, para o Google não esquecer os endereços
   const m = p.match(/^\/(en|es|fr)\//);
   return vai(m ? '/' + m[1] : '/', 302);

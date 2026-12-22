@@ -2,7 +2,7 @@
 import { porteiro, ABERTURA } from '../../worker/porteiro.js';
 const K = process.argv[2]; let passou = 0, ruim = 0;
 globalThis.fetch = async r => new Response('SITE', { headers: { 'cache-control': 'public, max-age=99' } });
-const vai = async (u, o = {}, t = ABERTURA - 864e5) => { const r = new Request(u, { redirect: 'manual', ...o }); return porteiro(r, new URL(u), t); };
+const vai = async (u, o = {}, t = ABERTURA - 864e5) => { const r = new Request(u, { redirect: 'manual', ...o }); Object.defineProperty(r, 'cf', { value: { country: o.pais || 'BR' } }); return porteiro(r, new URL(u), t); };
 const W = 'https://www.worldadventuresociety.org';
 const ok = (n, c) => { c ? passou++ : (ruim++, console.log('FALHOU', n)); };
 let r, t;
@@ -22,7 +22,11 @@ r = await vai(W + '/', { method: 'POST', body: 'x' }); ok('post', r.status === 4
 r = await vai(W + '/', { method: 'HEAD' }); ok('head', r.status === 200 && await r.text() === '');
 r = await vai(W + '/robots.txt'); ok('robots', (await r.text()).includes('Allow: /'));
 r = await vai(W + '/sitemap.xml'); ok('sitemap', (await r.text()).split('<loc>').length === 5);
-r = await vai(W + '/', {}, ABERTURA - 1000); ok('1 s antes', (await r.text()).includes('wt-hero') && r.headers.get('cache-control') === 'public, max-age=1');
+r = await vai(W + '/en', {}, ABERTURA - 1000); ok('1 s antes', (await r.text()).includes('wt-hero') && r.headers.get('cache-control') === 'public, max-age=1');
 r = await vai(W + '/', {}, ABERTURA); ok('na hora', await r.text() === 'SITE');
 r = await vai(W + '/library', {}, ABERTURA + 1); ok('depois', await r.text() === 'SITE');
+for (const [pais, para, h] of [['BR', null], ['PT', null], ['AR', '/es'], ['ES', '/es'], ['FR', '/fr'], ['SN', '/fr'], ['US', '/en'], ['JP', '/en'], ['DE', '/en'], ['XX', '/en'], ['CH', '/fr', { 'accept-language': 'fr-CH,fr;q=0.9' }], ['CH', '/en', { 'accept-language': 'de-CH' }], ['US', null, { cookie: 'x=1; was_lg=pt' }], ['BR', '/en', { cookie: 'was_lg=en' }], ['US', null, { 'user-agent': 'Mozilla/5.0 (compatible; Googlebot/2.1)' }], ['US', null, { 'user-agent': 'WhatsApp/2.23' }]]) { r = await vai(W + '/?utm=a', { pais, headers: h || {} }); ok('idioma ' + pais + JSON.stringify(h || ''), para ? r.status === 302 && r.headers.get('location') === para + '?utm=a' : r.status === 200); }
+r = await vai(W + '/fr', { pais: 'BR' }); ok('/fr do Brasil fica em francês', r.status === 200 && (await r.text()).includes('lang="fr"'));
+r = await vai(W + '/', { pais: 'US', headers: { cookie: 'was_porta=' + K } }); ok('link secreto não desvia', await r.text() === 'SITE');
+r = await vai(W + '/', { pais: 'US' }, ABERTURA); ok('depois da abertura não desvia', await r.text() === 'SITE');
 console.log('passou', passou, 'falhou', ruim);
