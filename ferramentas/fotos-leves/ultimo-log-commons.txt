@@ -1,30 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 696 erros: 0
-lista: 24; faltam: 24
-ok 001_Oto_o_en_el_ca__n_de_A_isclo-89cdb62a (1920, 1231)
-ok 0433Ac__Kizhi_Island-6b78f71a (1920, 1273)
-ok 20221226_-_Abisko_-_Aurore_bor_ale_1-104e6fff (1920, 1440)
-ok A_sunny_day_in_Abisko_National_Park-fdeba938 (1920, 1280)
-ok Abisko_nationalpark_i_gryningsljuset-6091df2b (1920, 1280)
-ok J20_945_Valle_de_Ordesa-ca08601b (1920, 1280)
-ok Kizhi_06-2017_img08_Pogost_view-b54efd76 (1920, 1080)
-ok Lapporten_over_Tornetr_sk__Norrbotten__Sweden__2015_April-62edf26a (1920, 1280)
-ok Lenapilaren_-_uitzicht_over_de_Lena-5704bf02 (1920, 1280)
-ok Ordesa_valley__50250514173_-9aef9525 (1920, 1272)
-ok R_o_Arazas_and_Monte_Perdido-580d7a6b (1920, 1280)
-ok Winter_Petros_in_the_Carpathians-42900cbc (1920, 1272)
-ok ________________________________________-8ce563fd (1920, 1280)
-ok _____________________-2ba274c0 (1920, 1280)
-ok __________________________________-b9a87a8c (1920, 1280)
-ok _______________Z30_7906-88832ef9 (1920, 1280)
-ok _____________________________________________________-9447c27 (1920, 1280)
-ok _______________2015__070_-78ca2200 (1920, 1272)
-ok _______________2015__121_-662ff1c5 (1920, 1272)
-ok _________________________-a087392e (1920, 1280)
-ok _______________2-1e5fff51 (1920, 1440)
-ok ___________________-883ad11c (1920, 905)
-ok ___________________________-6639c1f0 (1920, 1281)
-ok _______________-bfd3f0e7 (1920, 1277)
-novas: 24 prontas: 720 erros: 0
+novas: 0 prontas: 720 erros: 0
+lista: 24; faltam: 0
+novas: 0 prontas: 720 erros: 0
