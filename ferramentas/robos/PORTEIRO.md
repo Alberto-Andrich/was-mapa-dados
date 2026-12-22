@@ -20,3 +20,6 @@ Ensaio, fora do Google: https://was-mapa-dados.albertoandrich.workers.dev/ (e /e
 4. Conferir: 4 línguas, uma página interna, sem www, link secreto, formulário com reCAPTCHA (envio real), e-mail.
 Desligar: apagar as duas rotas (segundos). Plano gratuito do Workers: 100 mil pedidos por dia; medir, e decidir antes da abertura se a rota fica.
 Pendente: teste da passagem Cloudflare > Webflow com nuvem laranja; pt. e en. (Weglot antigo) seguem fora do porteiro.
+
+## Medição (pronta, sem código ainda)
+`WAS_GA=G-XXXX node ferramentas/teaser/porteiro_html.mjs 3.1.1` inclui GA4 + aviso de cookies nas 4 línguas. O Google só é chamado depois do "Aceitar"; "Cookies" no fim da página reabre a escolha. Eventos: `generate_lead` (inscrição enviada com sucesso; marcar como evento principal no GA4, servirá ao Ad Grants) e `share`. Testado em 22/12 com código falso. Sem WAS_GA nada entra: **a cada teaser novo, repetir o comando com o código.** Conta só quem aceita; o total de pessoas fica no Cloudflare.
