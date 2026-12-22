@@ -120,7 +120,7 @@ for s, f, lt, X in cands:
         t[lg] = {'titulo': ha(lg, X) + SEP[lg] + tit.rstrip('.'), 'resumo': corta(ps)}
     n = {'id': nid, 'cat': 'historia', 'auto': 1,
          'fonte': 'WAS · ' + ('Linha do tempo' if lt else 'Neste dia'),
-         'link': f'/#lt-{lt["id"]}' if lt else f'/on-this-day#{md}',
+         'link': f'/#lt-{lt["id"]}' if lt else f'/on-this-day#{md}-{f["y"]}',
          'int': 'lt' if lt else 'nd', 'lic': 'com', 'lang_fonte': 'pt',
          'data': f'{hoje.isoformat()}T03:{5 + len(novas):02d}:00+00:00', 't': t}
     p = f.get('p') or {}
