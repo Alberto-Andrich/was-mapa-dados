@@ -1,7 +1,7 @@
 # Gera v1/teaser/teaser-<V>.js e .css e o HTML da página do teaser, a partir da versão 2.0.12 (backup) e dos dados daqui.
 # Uso: python3 ferramentas/teaser/gera.py   (nunca regravar uma versão já publicada: suba V)
 import json,os,re
-V='3.0.6'; TELAS='5'
+V='3.1.0'; TELAS='5'
 BK='backup-webflow/teaser-3.0.0-2026-12-22/'
 old=open(BK+'6b166d9d3d7daba1067adc15_wasteaser-2.0.12.js').read()
 css=open(BK+'6b166d9dcb69bc08eacc6451_wasteaser-2.0.9.css').read()
@@ -17,6 +17,9 @@ def bloco(ini,fim):
     a=old.index(ini); return a,old.index(fim,a)
 # ---------- textos ----------
 T={
+'kmo':['Veja o mundo','See the world','Mira el mundo','Voir le monde'],
+'hmo':['As fotos que fazem a gente querer partir','The photos that make you want to set off','Las fotos que dan ganas de partir','Les photos qui donnent envie de partir'],
+'omo':['Ver outras fotos','See other photos','Ver otras fotos','Voir d’autres photos'],
 'k2':['O portal novo','The new website','El nuevo portal','Le nouveau portail'],
 'i2':['Um portal feito para explorar: cada lugar leva a um explorador, cada explorador a uma rota, cada rota a uma história e a um livro.','A website made for exploring: every place leads to an explorer, every explorer to a route, every route to a story and a book.','Un portal hecho para explorar: cada lugar lleva a un explorador, cada explorador a una ruta, cada ruta a una historia y a un libro.','Un portail fait pour explorer : chaque lieu mène à un explorateur, chaque explorateur à une route, chaque route à une histoire et à un livre.'],
 'done':['Chegou o dia: o novo portal da WAS está no ar.','The day has come: the new WAS website is live.','Llegó el día: el nuevo portal de la WAS ya está en línea.','Le jour est arrivé : le nouveau portail de la WAS est en ligne.'],
@@ -230,6 +233,20 @@ try{fetch(W+'cms/contagens-1.json').then(function(r){return r.json()}).then(func
 [0,1,2].forEach(function(g){h='';F.filter(function(f){return f.g==g}).forEach(function(f,k){var rev=(k+g)%2==1,fig=f.info?TLINFO():'<div class="wt-dev"><div class="wt-bar"><i></i><i></i><i></i><span>worldadventuresociety.org</span></div><div class="wt-scr '+(f.sc?'sc':'kb')+'"><img src="'+W+'teaser/telas-"""+TELAS+r"""/'+f.k+'-'+LG+'.webp" alt="'+esc(x(TELA))+': '+esc(x(f.t))+'" loading="lazy" decoding="async"></div></div><figcaption>'+esc(x(TELA))+'</figcaption>';
 h+='<section class="wt-row'+(rev?' rev':'')+'"><figure class="wt-rfig wt-rv '+(rev?'r':'l')+'">'+fig+'</figure><div class="wt-rtx wt-rv"><span class="wt-tag">'+x(NOVO)+'</span><h3>'+esc(x(f.t))+'</h3><p>'+esc(x(f.p))+'</p><ul>'+f.b.map(function(b,j){return '<li style="transition-delay:'+(.25+j*.15)+'s">'+esc(x(b))+'</li>'}).join('')+'</ul></div>'+(f.bk?BOOKS():'')+'</section>'});$('wt-rows'+g).innerHTML=h});
 """+tail[b:]
+# mosaico (22/12 10h25): 10 fotos (6 no celular), cada uma de um tema; a cada 5 s uma delas troca
+a=tail.index("[0,1,2].forEach(function(g){h='';F.filter"); tail=tail[:a]+r"""(function(){var s=document.createElement('section');s.className='wt-sec wt-mos';s.innerHTML='<p class="wt-k2 wt-rv">'+esc(x(T.kmo))+'</p><h2 class="wt-h2 wt-rv">'+esc(x(T.hmo))+'</h2><div class="wt-mo wt-rv" id="wt-mo"></div><div class="wt-outros"><button type="button" class="wt-sb" id="wt-omo">'+esc(x(T.omo))+'</button></div>';$('wt-nums').parentNode.insertBefore(s,$('wt-nums').nextSibling);
+var N=innerWidth<768?6:10,q={},g=$('wt-mo'),vis=false,cur=[],ult=-1;
+function tira(t){if(!q[t]||!q[t].length)q[t]=shuf(MO.filter(function(m){return m[1]==t&&cur.indexOf(m)<0}));return q[t].pop()}
+var temas=[];MO.forEach(function(m){if(temas.indexOf(m[1])<0)temas.push(m[1])});
+function fig(m){return '<img src="'+W+'teaser/mos/'+m[0]+'.webp" alt="'+esc(nm(m[2]))+'" width="720" height="540" decoding="async"><div class="wt-moc"><b>'+esc(nm(m[2]))+'</b><span>'+esc(m[3])+'</span></div>'}
+function tudo(){cur=[];shuf(temas).slice(0,N).forEach(function(t){cur.push(tira(t))});g.innerHTML=cur.map(function(m){return '<div class="wt-mof"><div class="wt-moi on">'+fig(m)+'</div></div>'}).join('')}
+function troca(){if(!vis||document.hidden)return;var c=g.children,k;do{k=Math.floor(Math.random()*c.length)}while(k==ult||(c[k].matches&&c[k].matches(':hover')));ult=k;
+var em=cur.map(function(m){return m[1]}),livres=temas.filter(function(t){return em.indexOf(t)<0}),m=tira(livres.length&&Math.random()<.7?livres[Math.floor(Math.random()*livres.length)]:em[k]);if(!m)return;
+var d=document.createElement('div');d.className='wt-moi';d.innerHTML=fig(m);var im=d.querySelector('img'),cel=c[k];im.onload=function(){if(!cel.parentNode)return;cur[k]=m;cel.appendChild(d);void d.offsetWidth;d.classList.add('on');setTimeout(function(){while(cel.children.length>1)cel.removeChild(cel.firstChild)},1500)}}
+function comeca(){if(!cur.length)tudo()}
+if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis)comeca()},{rootMargin:'300px'}).observe(g);else{vis=true;comeca()}
+setInterval(troca,5000);$('wt-omo').addEventListener('click',tudo)})();
+"""+tail[a:]
 # exploradores: dez sorteados entre os mais famosos, sem repetir até acabar a lista
 a=tail.index("h='';P.forEach"); b=tail.index("h='';M.forEach"); tail=tail[:a]+r"""var fila=[],QTD=innerWidth<768?4:10; /* 22/12 08h02, Alberto: no celular, 4 */
 function dez(){var s=[];while(s.length<QTD){if(!fila.length)fila=shuf(P.filter(function(p){return s.indexOf(p)<0}));s.push(fila.pop())}return s}
@@ -260,7 +277,8 @@ head=re.sub(r"var C1=.*?;\n","var W=window.WAS_TESTE||'https://was-mapa-dados.al
 mid=old[old.index('function fr(s)'):old.index('var T={')]
 CR="var CRM="+J(['Imagem: Mapa da aventura, World Adventure Society.','Image: Adventure Map, World Adventure Society.','Imagen: Mapa de la aventura, World Adventure Society.','Image : Carte de l’aventure, World Adventure Society.'])+";\n"
 tela=old[old.index('var TELA='):old.index('var N=')]
-js=head+mid+t+tela+'var N='+J(N)+';\n'+Fjs+'var P='+J(P).replace('],["','],\n["')+';\n'+M+r+SH+CR+'var HF='+J(hero)+';\n'+TL+BKC+tail
+MOS='var MO='+J(json.load(open('ferramentas/teaser/mosaico.json')))+';\n'
+js=head+mid+t+tela+MOS+'var N='+J(N)+';\n'+Fjs+'var P='+J(P).replace('],["','],\n["')+';\n'+M+r+SH+CR+'var HF='+J(hero)+';\n'+TL+BKC+tail
 js=js.replace("function wc(a)","function wc_(a)") if 'wc(' not in js.replace('function wc(a)','') else js
 js=js.replace('<figcaption>','<div class="wt-fc">').replace('</figcaption>','</div>') # o script de legendas do site alinha todo figcaption; aqui não
 assert 'website-files' not in js, re.findall(r'.{40}website-files.{60}',js)
@@ -288,6 +306,14 @@ css+="""
 @media (max-width:767px){.wt-herocred{font-size:11px}.wt-rfig figcaption,.wt-p figcaption,.wt-rc p,.wt-bk figcaption{font-size:11px}.wt-m{padding:18px 14px 20px}.wt-m h3{font-size:17px}.wt-m p{font-size:15px}.wt-m svg{width:32px;height:32px}.wt-lg a{padding:10px 14px;font-size:13px}}
 @media (max-width:991px){.wt-row{gap:22px}.wt-rtx{padding-top:4px}}
 @media (max-width:480px){.wt-mgrid{gap:10px}}
+.wt-mo{display:grid;grid-template-columns:repeat(5,1fr);gap:clamp(6px,.7vw,12px);margin-top:36px;min-height:200px}
+.wt-mof{position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:5px;background:#11161d}
+.wt-moi{position:absolute;inset:0;opacity:0;transition:opacity 1.3s ease}.wt-moi.on{opacity:1}
+.wt-moi img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 6s ease}.wt-mof:hover img{transform:scale(1.07)}
+.wt-moc{position:absolute;left:0;right:0;bottom:0;padding:34px 12px 9px;background:linear-gradient(transparent,rgba(0,0,0,.82));color:#fff;text-align:left}
+.wt-moc b{display:block;font-family:Montserrat,Arial,sans-serif;font-weight:600;font-size:13px;line-height:1.25}.wt-moc span{display:block;font-size:9px;line-height:1.35;color:#d5dae0;margin-top:2px}
+.wt-mos .wt-outros{justify-content:flex-start;margin-top:20px}
+@media (max-width:767px){.wt-mo{grid-template-columns:repeat(2,1fr);margin-top:24px}.wt-moc{padding:26px 8px 6px}.wt-moc b{font-size:12px}}
 /* 22/12 09h22, Alberto: créditos menores (reportagens 12 -> 9, exploradores 11 -> 9) */
 .wt .wt-rc p,.wt .wt-p figcaption{font-size:9px;line-height:1.4}
 """
