@@ -33,6 +33,7 @@ export async function porteiro(req, url, agora = Date.now()) {
   const p = url.pathname;
   if (p.startsWith('/.well-known/')) return fetch(req); // renovação do certificado do Webflow
   if (LIXO.test(p)) return texto('404', 404, { 'cache-control': 'public, max-age=86400' }); // varredura de robô: nem chega ao Webflow
+  if (url.protocol === 'http:') return vai('https://' + OFICIAL + p + url.search, 301, { 'cache-control': 'public, max-age=3600' });
   if (url.hostname === RAIZ) return vai('https://' + OFICIAL + p + url.search, 301, { 'cache-control': 'public, max-age=3600' });
   if (agora >= ABERTURA) return fetch(req);
 

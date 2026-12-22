@@ -10,6 +10,8 @@ for (const [p, l, x] of [['/', 'pt-BR', 'A aventura vai ganhar'], ['/en', 'en', 
 r = await vai(W + '/aventureiros-e-exploradores/x'); ok('interna', r.status === 302 && r.headers.get('location') === '/');
 r = await vai(W + '/en/library'); ok('interna en', r.headers.get('location') === '/en');
 r = await vai('https://worldadventuresociety.org/en?a=1'); ok('raiz', r.status === 301 && r.headers.get('location') === W + '/en?a=1');
+r = await vai('http://www.worldadventuresociety.org/fr'); ok('http', r.status === 301 && r.headers.get('location') === W + '/fr');
+r = await vai('http://www.worldadventuresociety.org/.well-known/x'); ok('http certificado', await r.text() === 'SITE');
 r = await vai(W + '/wp-login.php'); ok('lixo', r.status === 404);
 r = await vai(W + '/.well-known/acme-challenge/x'); ok('certificado', await r.text() === 'SITE');
 r = await vai(W + '/porta/errada'); ok('chave errada', r.status === 302 && !r.headers.get('set-cookie'));
