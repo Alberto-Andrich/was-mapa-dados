@@ -65,3 +65,5 @@ https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef%2F689e5ba67671442434f3ca35%2F6b08ab13e06f660474c732a0%2Favfundo-1.1.0.js
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b131fd1b3aa94fe89a904b2_wasmapasfr-1.0.0.js
 https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b18139f1b7dbee281fb13d1_waslivrobotoes-1.0.1.js
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b166d9dcb69bc08eacc6451_wasteaser-2.0.9.css
+https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b166d9d3d7daba1067adc15_wasteaser-2.0.12.js
