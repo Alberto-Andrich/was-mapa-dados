@@ -1,7 +1,7 @@
 # Gera v1/teaser/teaser-<V>.js e .css e o HTML da página do teaser, a partir da versão 2.0.12 (backup) e dos dados daqui.
 # Uso: python3 ferramentas/teaser/gera.py   (nunca regravar uma versão já publicada: suba V)
 import json,os,re
-V='3.1.0'; TELAS='5'
+V='3.1.1'; TELAS='5'
 BK='backup-webflow/teaser-3.0.0-2026-12-22/'
 old=open(BK+'6b166d9d3d7daba1067adc15_wasteaser-2.0.12.js').read()
 css=open(BK+'6b166d9dcb69bc08eacc6451_wasteaser-2.0.9.css').read()
@@ -236,13 +236,17 @@ h+='<section class="wt-row'+(rev?' rev':'')+'"><figure class="wt-rfig wt-rv '+(r
 # mosaico (22/12 10h25): 10 fotos (6 no celular), cada uma de um tema; a cada 5 s uma delas troca
 a=tail.index("[0,1,2].forEach(function(g){h='';F.filter"); tail=tail[:a]+r"""(function(){var s=document.createElement('section');s.className='wt-sec wt-mos';s.innerHTML='<p class="wt-k2 wt-rv">'+esc(x(T.kmo))+'</p><h2 class="wt-h2 wt-rv">'+esc(x(T.hmo))+'</h2><div class="wt-mo wt-rv" id="wt-mo"></div><div class="wt-outros"><button type="button" class="wt-sb" id="wt-omo">'+esc(x(T.omo))+'</button></div>';$('wt-nums').parentNode.insertBefore(s,$('wt-nums').nextSibling);
 var N=innerWidth<768?6:10,q={},g=$('wt-mo'),vis=false,cur=[],ult=-1;
-function tira(t){if(!q[t]||!q[t].length)q[t]=shuf(MO.filter(function(m){return m[1]==t&&cur.indexOf(m)<0}));return q[t].pop()}
+/* 22/12 12h06, Alberto: nunca dois quadros do mesmo fotógrafo ao mesmo tempo */
+var espera=false;function autor(m){return m[3].split(',')[0].trim().toLowerCase()}
+function tira(t){var au=cur.map(autor);function livre(m){return au.indexOf(autor(m))<0}
+for(var v=0;v<2;v++){if(v||!q[t]||!q[t].length)q[t]=shuf(MO.filter(function(m){return m[1]==t&&cur.indexOf(m)<0}));for(var i=q[t].length-1;i>=0;i--)if(livre(q[t][i]))return q[t].splice(i,1)[0]}
+return null}
 var temas=[];MO.forEach(function(m){if(temas.indexOf(m[1])<0)temas.push(m[1])});
 function fig(m){return '<img src="'+W+'teaser/mos/'+m[0]+'.webp" alt="'+esc(nm(m[2]))+'" width="720" height="540" decoding="async"><div class="wt-moc"><b>'+esc(nm(m[2]))+'</b><span>'+esc(m[3])+'</span></div>'}
-function tudo(){cur=[];shuf(temas).slice(0,N).forEach(function(t){cur.push(tira(t))});g.innerHTML=cur.map(function(m){return '<div class="wt-mof"><div class="wt-moi on">'+fig(m)+'</div></div>'}).join('')}
-function troca(){if(!vis||document.hidden)return;var c=g.children,k;do{k=Math.floor(Math.random()*c.length)}while(k==ult||(c[k].matches&&c[k].matches(':hover')));ult=k;
+function tudo(){cur=[];espera=false;var ts=shuf(temas),j=0;while(cur.length<N&&j<ts.length*3){var m=tira(ts[j++%ts.length]);if(m)cur.push(m)}g.innerHTML=cur.map(function(m){return '<div class="wt-mof"><div class="wt-moi on">'+fig(m)+'</div></div>'}).join('')}
+function troca(){if(!vis||document.hidden||espera)return;var c=g.children,k;do{k=Math.floor(Math.random()*c.length)}while(k==ult||(c[k].matches&&c[k].matches(':hover')));ult=k;
 var em=cur.map(function(m){return m[1]}),livres=temas.filter(function(t){return em.indexOf(t)<0}),m=tira(livres.length&&Math.random()<.7?livres[Math.floor(Math.random()*livres.length)]:em[k]);if(!m)return;
-var d=document.createElement('div');d.className='wt-moi';d.innerHTML=fig(m);var im=d.querySelector('img'),cel=c[k];im.onload=function(){if(!cel.parentNode)return;cur[k]=m;cel.appendChild(d);void d.offsetWidth;d.classList.add('on');setTimeout(function(){while(cel.children.length>1)cel.removeChild(cel.firstChild)},1500)}}
+var d=document.createElement('div');d.className='wt-moi';d.innerHTML=fig(m);var im=d.querySelector('img'),cel=c[k];espera=d;im.onerror=function(){if(espera==d)espera=false};im.onload=function(){if(espera==d)espera=false;if(!cel.parentNode)return;cur[k]=m;cel.appendChild(d);void d.offsetWidth;d.classList.add('on');setTimeout(function(){while(cel.children.length>1)cel.removeChild(cel.firstChild)},1500)}}
 function comeca(){if(!cur.length)tudo()}
 if('IntersectionObserver' in window)new IntersectionObserver(function(e){vis=e[0].isIntersecting;if(vis)comeca()},{rootMargin:'300px'}).observe(g);else{vis=true;comeca()}
 setInterval(troca,5000);$('wt-omo').addEventListener('click',tudo)})();

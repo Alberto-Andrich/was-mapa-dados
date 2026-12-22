@@ -2,7 +2,7 @@
 **Estado: pronto e DESLIGADO.** Só liga com a rota no painel do Cloudflare, e só quando o Alberto mandar.
 
 ## O que faz até 31/12/2026 23h59 UTC (20h59 em Brasília)
-- `/`, `/en`, `/es`, `/fr`: teaser 3.1.0 servido inteiro pelo Worker. **Zero tráfego do Webflow e não exige publicar o site no domínio oficial.** Com SEO nas 4 línguas (título, descrição, canonical, hreflang, og, dados estruturados).
+- `/`, `/en`, `/es`, `/fr`: teaser 3.1.1 servido inteiro pelo Worker. **Zero tráfego do Webflow e não exige publicar o site no domínio oficial.** Com SEO nas 4 línguas (título, descrição, canonical, hreflang, og, dados estruturados).
 - Qualquer outra página: 302 para o teaser na mesma língua. Sem www: 301 para www. robots.txt e sitemap.xml próprios (só as 4 páginas).
 - Varredura de robô (/wp-login.php, /.env…): 404 na borda, antes e depois da abertura.
 - `/.well-known/` passa sempre (certificado do Webflow).
