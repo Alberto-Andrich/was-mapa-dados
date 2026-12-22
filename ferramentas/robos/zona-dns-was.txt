@@ -1,0 +1,31 @@
+$ORIGIN worldadventuresociety.org.
+$TTL 300
+worldadventuresociety.org. 300 IN A 198.202.211.1
+nmq2kbtz6irz.worldadventuresociety.org. 300 IN CNAME gv-hcpifgqbdktuw7.dv.googlehosted.com.
+www.worldadventuresociety.org. 300 IN CNAME cdn.webflow.com.
+pt.worldadventuresociety.org. 300 IN CNAME 39096a0c.translate-cf.weglot.io.
+relatorios.worldadventuresociety.org. 300 IN CNAME relatorio.locaweb.com.br.
+gerenciador.worldadventuresociety.org. 300 IN CNAME gerenciador.locaweb.com.br.
+autodiscover.worldadventuresociety.org. 300 IN CNAME autodiscover.email.locaweb.com.br.
+smtp.worldadventuresociety.org. 300 IN CNAME pop.worldadventuresociety.org.
+ftp.worldadventuresociety.org. 300 IN CNAME worldadventuresociety.org.
+pop.worldadventuresociety.org. 300 IN CNAME mail.ita.locamail.com.br.
+wap.worldadventuresociety.org. 300 IN CNAME worldadventuresociety.org.
+imap.worldadventuresociety.org. 300 IN CNAME pop.worldadventuresociety.org.
+relatorio.worldadventuresociety.org. 300 IN CNAME relatorio.locaweb.com.br.
+calendario.worldadventuresociety.org. 300 IN CNAME calendario.locaweb.com.br.
+en.worldadventuresociety.org. 300 IN CNAME 39096a0c.translate-cf.weglot.io.
+webmail.worldadventuresociety.org. 300 IN CNAME webmail.ita.locamail.com.br.
+mail.worldadventuresociety.org. 300 IN CNAME pop.worldadventuresociety.org.
+painel.worldadventuresociety.org. 300 IN CNAME painel.locaweb.com.br.
+mobile.worldadventuresociety.org. 300 IN CNAME pop.worldadventuresociety.org.
+h22bdiplbc4e.worldadventuresociety.org. 300 IN CNAME gv-ruo63c6u2weak4.dv.googlehosted.com.
+pda.worldadventuresociety.org. 300 IN CNAME pop.worldadventuresociety.org.
+pop3.worldadventuresociety.org. 300 IN CNAME pop.worldadventuresociety.org.
+worldadventuresociety.org. 300 IN MX 1 aspmx.l.google.com.
+worldadventuresociety.org. 300 IN MX 5 alt1.aspmx.l.google.com.
+worldadventuresociety.org. 300 IN MX 5 alt2.aspmx.l.google.com.
+worldadventuresociety.org. 300 IN MX 10 alt3.aspmx.l.google.com.
+worldadventuresociety.org. 300 IN MX 10 alt4.aspmx.l.google.com.
+_webflow.worldadventuresociety.org. 300 IN TXT "one-time-verification=60a44e5a-fca1-4fac-a317-edc046223554"
+_webflow.worldadventuresociety.org. 300 IN TXT "one-time-verification=06feac5e-133a-4674-80b0-e554f0074818"
