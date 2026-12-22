@@ -1,5 +1,5 @@
-v1/teaser/telas-5/andrich-pt.webp (1000, 1875) 133 KB
-v1/teaser/telas-5/andrich-en.webp (1000, 1875) 136 KB
-v1/teaser/telas-5/andrich-es.webp (1000, 1875) 135 KB
-v1/teaser/telas-5/andrich-fr.webp (1000, 1875) 133 KB
-Webflow, soma dos content-length: 2.9 MB
+v1/teaser/telas-5/andrich2-pt.webp (1000, 1875) 133 KB
+v1/teaser/telas-5/andrich2-en.webp (1000, 1875) 137 KB
+v1/teaser/telas-5/andrich2-es.webp (1000, 1875) 135 KB
+v1/teaser/telas-5/andrich2-fr.webp (1000, 1875) 134 KB
+Webflow, soma dos content-length: 3.5 MB
