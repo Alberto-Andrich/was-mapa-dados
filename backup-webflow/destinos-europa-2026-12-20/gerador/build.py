@@ -79,6 +79,8 @@ def u800(u): return u.replace('-1600.webp', '-800.webp') if _tem800(u) else u
 def hero(u, alt):
     ss = f' srcset="{u800(u)} 800w, {u} 1600w" sizes="(max-width: 1440px) 96vw, 1380px"' if _tem800(u) else ''
     return f'<img src="{u}"{ss} alt="{H.escape(alt, quote=True)}" class="ds-hero-img" fetchpriority="high" decoding="async">'
+ASIA='0a3cdd631394d6dfc8e90c02ad27061a'; OCEANIA='001e999a9102628208e64ba8dbaa8d37'
+REG = {ASIA:{'pt':'Ásia','en':'Asia','es':'Asia','fr':'Asie'}, OCEANIA:{'pt':'Oceania','en':'Oceania','es':'Oceanía','fr':'Océanie'}}
 SITE = 'https://worldadventuresociety.org'
 def url_lg(D, lg): return f"{SITE}{'' if lg == 'pt' else '/' + lg}/destinations/{D['slug']}"
 _BC = {'pt': 'Mapa da aventura', 'en': 'Adventure Map', 'es': 'Mapa de la aventura', 'fr': 'Carte de l’aventure'}
@@ -100,7 +102,7 @@ def corpo(D, lg, img_url):
     stats = ''.join(f'<div class="dw-stat"><div class="dw-stat-n">{a}</div><div class="dw-stat-t">{b}</div></div>' for a, b in c['stats'])
     nav = ''.join(f'<a href="#{i}" class="dw-nav-a">{n}</a>' for i, n in zip(IDS, s['nav']))
     out = ['<div data-rt-embed-type="true">']
-    out.append(f'<section id="inicio" class="dw-section"><div class="dw-wrap"><div class="dw-kicker">{s["kick"]} · {c["kick"]} · {s["reg"]}</div>'
+    out.append(f'<section id="inicio" class="dw-section"><div class="dw-wrap"><div class="dw-kicker">{s["kick"]} · {c["kick"]} · {REG.get(D.get("continente"),{}).get(lg) or s["reg"]}</div>'
                f'<p class="dw-lead">{c["lead"]}</p>'
                f'<figure class="ds-hero">{hero(img_url, c["alt"])}<figcaption class="dw-cap">{cap}</figcaption></figure>'
                f'<div class="dw-grid2"><div>{"".join(P(x) for x in c["intro"])}</div><div class="dw-facts">{facts}</div></div>'
