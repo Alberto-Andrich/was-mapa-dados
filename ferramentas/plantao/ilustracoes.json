@@ -566,5 +566,62 @@
    }
   ],
   "recusadas": []
+ },
+ "717fa5069c": {
+  "termo": "Mission Control Center Houston Johnson",
+  "candidatas": [],
+  "recusadas": []
+ },
+ "a9d5510134": {
+  "termo": "Bazaruto Archipelago",
+  "candidatas": [],
+  "recusadas": []
+ },
+ "b88b9ccb04": {
+  "termo": "Vernal Fall Yosemite",
+  "candidatas": [],
+  "recusadas": []
+ },
+ "1b13cff698": {
+  "termo": "Passer montanus tree sparrow",
+  "candidatas": [
+   {
+    "titulo": "File:Passer montanus malaccensis @ Kuala Lumpur, Malaysia (1).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Passer_montanus_malaccensis_%40_Kuala_Lumpur%2C_Malaysia_%281%29.jpg/1920px-Passer_montanus_malaccensis_%40_Kuala_Lumpur%2C_Malaysia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Passer_montanus_malaccensis_@_Kuala_Lumpur,_Malaysia_(1).jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Peter P. Othagoer",
+    "w": 2908,
+    "h": 1636
+   },
+   {
+    "titulo": "File:Eurasian tree sparrow at Tennōji Park in Osaka, December 2015.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Eurasian_tree_sparrow_at_Tenn%C5%8Dji_Park_in_Osaka%2C_December_2015.jpg/1920px-Eurasian_tree_sparrow_at_Tenn%C5%8Dji_Park_in_Osaka%2C_December_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Eurasian_tree_sparrow_at_Tenn%C5%8Dji_Park_in_Osaka,_December_2015.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Laitche",
+    "w": 3901,
+    "h": 1987
+   },
+   {
+    "titulo": "File:Tree Sparrow August 2007 Osaka Japan.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/98/Tree_Sparrow_August_2007_Osaka_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Tree_Sparrow_August_2007_Osaka_Japan.jpg",
+    "lic": "Public domain",
+    "autor": "Laitche",
+    "w": 1920,
+    "h": 1285
+   },
+   {
+    "titulo": "File:Tree Sparrow (Passer montanus), Nepal 02.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Tree_Sparrow_%28Passer_montanus%29%2C_Nepal_02.jpg/1920px-Tree_Sparrow_%28Passer_montanus%29%2C_Nepal_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Tree_Sparrow_(Passer_montanus),_Nepal_02.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Nrik kiran",
+    "w": 3699,
+    "h": 2466
+   }
+  ],
+  "recusadas": []
  }
 }
