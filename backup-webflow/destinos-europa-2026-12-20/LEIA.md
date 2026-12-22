@@ -217,3 +217,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e83 · Parque Nacional dos Cárpatos e Hoverla (UA), 2026-12-21
 - Item `6b29cca17cd5b1f23a23186a`, slug `carpathian-national-nature-park`, fila `e83-carpatos-ucrania.json`, alerta `ua`, atlas 1.0.8. Foto `Говерла і великий тур.jpg`, Nata Mostova, CC BY-SA 4.0; chave `_____________________-2ba274c0`.
+
+## e85 · Parque Nacional de Ordesa e Monte Perdido (ES), 2026-12-21
+- Item `6b29cdcc5463cec8d3e23380`, slug `ordesa-y-monte-perdido-national-park`, fila `e85-ordesa.json`, alerta `es`, atlas 1.0.8. Foto `Río Arazas and Monte Perdido.jpg`, Martin Stiburek, CC BY-SA 4.0; chave `R_o_Arazas_and_Monte_Perdido-580d7a6b`.
