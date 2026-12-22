@@ -12,3 +12,7 @@ CLOUDFLARE.md
 worker/
 backup-webflow
 hemeroteca
+dossies
+atualizacoes
+*.md
+redirects-WAS-limpo.csv

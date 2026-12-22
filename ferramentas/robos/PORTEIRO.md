@@ -1,0 +1,22 @@
+# Porteiro do domínio oficial (22/12/2026, autorizado pelo Alberto às 11h49 para PREPARAR, sem ligar)
+**Estado: pronto e DESLIGADO.** Só liga com a rota no painel do Cloudflare, e só quando o Alberto mandar.
+
+## O que faz até 31/12/2026 23h59 UTC (20h59 em Brasília)
+- `/`, `/en`, `/es`, `/fr`: teaser 3.1.0 servido inteiro pelo Worker. **Zero tráfego do Webflow e não exige publicar o site no domínio oficial.** Com SEO nas 4 línguas (título, descrição, canonical, hreflang, og, dados estruturados).
+- Qualquer outra página: 302 para o teaser na mesma língua. Sem www: 301 para www. robots.txt e sitemap.xml próprios (só as 4 páginas).
+- Varredura de robô (/wp-login.php, /.env…): 404 na borda, antes e depois da abertura.
+- `/.well-known/` passa sempre (certificado do Webflow).
+- Link secreto `/porta/<chave>`: grava cookie de 14 dias e mostra o que estiver publicado no Webflow oficial (hoje, o site ANTIGO). `/porta/sair` volta a ver o teaser. No repositório só há o SHA-256 da chave (`HASH` em worker/porteiro.js); a chave foi dada ao Alberto no chat.
+- Na hora: passa a entregar o Webflow oficial sozinho, e quem está com o teaser aberto recarrega em até 40 s. **O site novo tem de estar publicado no domínio oficial antes disso**, senão aparece o antigo.
+
+## Arquivos
+worker/porteiro.js (regras), worker/teaser-html.js (gerado), ferramentas/teaser/porteiro_html.mjs (`node ferramentas/teaser/porteiro_html.mjs <versão>` a cada teaser novo), ferramentas/teaser/porteiro_teste.mjs (`node ... <chave>`: 20 testes).
+Ensaio, fora do Google: https://was-mapa-dados.albertoandrich.workers.dev/ (e /en, /es, /fr).
+
+## Ligar (depois de o Cloudflare mostrar "Active")
+1. SSL/TLS: modo Full.
+2. DNS: nuvem LARANJA só em `worldadventuresociety.org` (A) e `www`. O resto continua cinza. Esperar o certificado ficar ativo; conferir que o site antigo abre.
+3. Workers & Pages > was-mapa-dados > Settings > Domains & Routes > Add > Route: `www.worldadventuresociety.org/*` e depois `worldadventuresociety.org/*`, zona worldadventuresociety.org, falha "Fail open".
+4. Conferir: 4 línguas, uma página interna, sem www, link secreto, formulário com reCAPTCHA (envio real), e-mail.
+Desligar: apagar as duas rotas (segundos). Plano gratuito do Workers: 100 mil pedidos por dia; medir, e decidir antes da abertura se a rota fica.
+Pendente: teste da passagem Cloudflare > Webflow com nuvem laranja; pt. e en. (Weglot antigo) seguem fora do porteiro.
