@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T21:07+00:00",
+ "gerado": "2026-12-22T21:11+00:00",
  "status": {
   "sd-sci": "ok 50 de 60",
   "sd-env": "ok 36 de 60",
@@ -16,7 +16,7 @@
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 0 de 15",
   "explorersweb": "ok 17 de 63",
-  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
+  "gripped": "ok 9 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
@@ -57,6 +57,18 @@
    "img": ""
   },
   {
+   "id": "0d12ebf7eb",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "This Is Pepa Šindel’s Hardest First Ascent",
+   "link": "https://gripped.com/news/this-is-pepa-sindels-hardest-first-ascent/",
+   "data": "2026-12-22T18:24:05+00:00",
+   "desc": "Šindel established RataChug 5.15a, the hardest line in Krpcovo, Slovakia The post This Is Pepa Šindel’s Hardest First Ascent appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
    "id": "8cb060c64d",
    "feed": "deeperblue",
    "fonte": "DeeperBlue",
@@ -78,6 +90,18 @@
    "link": "https://explorersweb.com/two-tough-mixed-climbs-in-the-alps/",
    "data": "2026-12-22T16:55:35+00:00",
    "desc": "Two M6+ and M7 mixed routes have just been opened in the Swiss and Italian Alps, thanks to great early-season conditions.",
+   "img": ""
+  },
+  {
+   "id": "90fa984280",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Old Slovakia Mixed Route Freed with M9 Pitch",
+   "link": "https://gripped.com/news/old-slovakia-mixed-route-freed-with-m9-pitch/",
+   "data": "2026-12-22T16:27:12+00:00",
+   "desc": "Dane Steadman unlocked a pitch that climbers have been trying to free for decades The post Old Slovakia Mixed Route Freed with M9 Pitch appeared first on Gripped Magazine .",
    "img": ""
   },
   {
@@ -885,18 +909,6 @@
    "img": ""
   },
   {
-   "id": "51b09cac45",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Mountain Author Ed Douglas Talks Writing and Climbing",
-   "link": "https://gripped.com/books-podcast/mountain-author-ed-douglas-talks-writing-and-climbing/",
-   "data": "2026-12-19T08:56:47+00:00",
-   "desc": "Ed Douglas is an award-winning British mountaineer and writer whose acclaimed books and journalism explore the people, cultures, history and landscapes of the Himalaya and the wider mountain world The post Mountain Author Ed Douglas Talks Writing and Climbing appeared first on Gripped Magazine .",
-   "img": ""
-  },
-  {
    "id": "5f1627b64b",
    "feed": "deeperblue",
    "fonte": "DeeperBlue",
@@ -1002,18 +1014,6 @@
    "link": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
    "data": "2026-12-18T15:37:13+00:00",
    "desc": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 2027, when El Niño is expected to subside. The El Niño Explorer, built by French-Brazilian company […]",
-   "img": ""
-  },
-  {
-   "id": "8506674948",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "New 300-metre M6 Up Snowy North Face in Italy",
-   "link": "https://gripped.com/news/new-300-metre-m6-up-snowy-north-face-in-italy/",
-   "data": "2026-12-18T15:30:40+00:00",
-   "desc": "Conditions on Rauchkofel were nearly perfect for a team of three to fire up a new route in a push The post New 300-metre M6 Up Snowy North Face in Italy appeared first on Gripped Magazine .",
    "img": ""
   },
   {
