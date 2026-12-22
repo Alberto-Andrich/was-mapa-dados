@@ -232,3 +232,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e88 · Montes Altai e Belukha (RU), 2026-12-21
 - Item `6b29d010abd25fcd7873a471`, slug `altai-mountains-belukha`, fila `e88-altai.json`, alerta `ru`, atlas-rascunho. Foto `Sunset at Kucherla lake.jpg`, Dmitry A. Mottl, CC BY-SA 3.0; chave `Sunset_at_Kucherla_lake-e78c961a`.
+
+## e89 · Pilares de Lena (RU), 2026-12-21
+- Item `6b29d081b40bf9bb8cece77f`, slug `lena-pillars`, fila `e89-pilares-de-lena.json`, alerta `ru`, atlas-rascunho. Foto `Ленские столбы 2015 (121).JPG`, LxAndrew, CC BY-SA 4.0; chave `_______________2015__121_-662ff1c5`.
