@@ -8,6 +8,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
+| 33 | Alta | 21/12 21h25 | Robôs: o robots.txt do domínio oficial ainda tem só a linha do Sitemap (conferido 21/12). Decidir: (a) regras no robots.txt (vale ao publicar no domínio oficial); (b) Cloudflare na frente do domínio (DNS), com Block AI bots e cache do HTML | Escolher a, b ou as duas; Claude dá o passo a passo |
 
 ## Resolvidas
 
