@@ -1,4 +1,4 @@
-import { porteiro, ehOficial, linguaDoTeaser, teaser } from './porteiro.js';
+import { porteiro, ehOficial, linguaDoTeaser, teaser, desvioDeIdioma } from './porteiro.js';
 /* WAS · Worker was-mapa-dados com a rota de contagens do CMS (ligado em 13/12/2026, 14h55, por pedido do Alberto).
    AINDA NÃO ESTÁ NO AR. Só entra quando o Alberto tiver criado o segredo WEBFLOW_TOKEN
    (token SÓ DE LEITURA do CMS) e der a ordem. Ver dev/worker-cms/LEIA.md.
@@ -239,7 +239,7 @@ export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
     if (ehOficial(url.hostname) && !url.pathname.startsWith('/v1/')) return porteiro(req, url);
-    const previa = linguaDoTeaser(url.pathname); if (previa && !ehOficial(url.hostname)) return teaser(req, previa, false); // ensaio do teaser em workers.dev, fora do Google
+    const previa = linguaDoTeaser(url.pathname); if (previa && !ehOficial(url.hostname)) return desvioDeIdioma(req, url, url.searchParams.get('pais') || (req.cf && req.cf.country)) || teaser(req, previa, false); // ensaio do teaser em workers.dev, fora do Google
     if (url.pathname.startsWith('/v1/c/')) return notaCompartilhada(url, env);
     const dest = url.pathname === ROTA_DEST, expl = url.pathname === ROTA_EXPL, serie = url.pathname === ROTA_SERIE, livros = url.pathname === ROTA_LIVROS, bib = url.pathname === ROTA_BIB;
     if (url.pathname === ROTA_LPERF) { if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503); const sl = (url.searchParams.get('s') || '').replace(/[^a-z0-9-]/g, '').slice(0, 80), lgp = LOCALES[url.searchParams.get('l')] ? url.searchParams.get('l') : 'pt'; const ch = new Request(url.origin + ROTA_LPERF + '?s=' + sl + '&l=' + lgp + '&c=4'); const g = await caches.default.match(ch); if (g) return g; try { const r = json(await livrosPerfil(env.WEBFLOW_TOKEN, lgp, sl), 200, { 'cache-control': 'public, max-age=' + CACHE_S }); ctx.waitUntil(caches.default.put(ch, r.clone())); return r; } catch (e) { return json({ erro: 'api indisponível' }, 503, { 'cache-control': 'no-store' }); } }
