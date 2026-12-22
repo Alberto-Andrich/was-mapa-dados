@@ -10,12 +10,14 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 |---|---|---|---|---|
 | 33 | Alta | 21/12 21h25 | Robôs: o robots.txt do domínio oficial ainda tem só a linha do Sitemap (conferido 21/12). Decidir: (a) regras no robots.txt (vale ao publicar no domínio oficial); (b) Cloudflare na frente do domínio (DNS), com Block AI bots e cache do HTML | Escolher a, b ou as duas; Claude dá o passo a passo |
 | 34 | Média | 21/12 22h58 | Canonical: as páginas não dizem ao Google qual é o endereço oficial | Webflow > engrenagem do site (Site settings) > Publishing: ver qual domínio está marcado como "Default" (com ou sem www). Depois, Site settings > SEO > "Global canonical tag URL": escrever https:// + esse domínio, sem barra no fim, e Save Changes. Não clicar em Publish; passa a valer na próxima publicação |
-| 35 | Alta | 22/12 05h27 | Onde o domínio worldadventuresociety.org está registrado (Registro.br, GoDaddy, Cloudflare, outro)? Necessário para pôr o Cloudflare na frente (33-B) antes do lançamento de 31/12 | Responder o nome do registrador |
+| 33-B | Alta | 22/12 05h37 | Cloudflare na frente do domínio (registrado na Locaweb): passo a passo em ferramentas/robos/PASSO-A-PASSO-CLOUDFLARE-DOMINIO.md | No computador: passo 1 (print de toda a zona de DNS na Locaweb) e mandar no chat |
 | 36 | Média | 22/12 05h24 | Print diário do uso de banda no painel do Webflow (só o painel mostra) | Mandar 1 print por dia |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 
 ## Resolvidas
+
+- 35 (22/12 05h32, chat 72): o domínio worldadventuresociety.org está registrado na **Locaweb**.
 
 - 32 (21/12 21h07, chat 70): o Alberto trocou no Designer os atributos do elemento Script da Home (mosaico): src para o Worker, mais integrity e crossorigin. Testado no espelho: o mosaico mostra as 18 fotos, e o script vem do Worker.
 
