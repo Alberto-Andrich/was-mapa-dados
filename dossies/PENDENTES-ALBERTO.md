@@ -95,3 +95,5 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - 22/12 12h13: registro do .org já aponta para drew/savanna (RDAP). Falta "Active", certificado, nuvem laranja (@ e www) e rota do porteiro.
 - 22/12 12h46: domínio ATIVO no Cloudflare, SSL Full, certificado Universal Active. Próximo: nuvem laranja em www, testar, depois raiz; depois rotas do porteiro (só com a ordem do Alberto).
 - 22/12 12h53: nuvem laranja em www e na raiz (A). Testado: site antigo abre por GRU, TLS 1.3, o2o ok; raiz leva ao www; NS e MX já vêm só do Cloudflare. Falta: GA4 (G-…), ordem do Alberto e as 2 rotas do porteiro. Teste de e-mail pedido.
+- 22/12 12h55: e-mail testado por ele nos dois sentidos, certo. 12h56: Alberto saiu, continua depois.
+- **RETOMAR AQUI:** (1) ele cria o GA4 e manda o G-…; (2) gerar com WAS_GA, subir, testar no ensaio; (3) ele manda "pode ligar o porteiro" → passar os cliques das 2 rotas (Workers Routes, Fail open); (4) testar 4 línguas, formulário real; (5) só então ele envia o texto do WhatsApp.
