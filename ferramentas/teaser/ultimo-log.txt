@@ -1,22 +1,5 @@
-v1/teaser/telas-5/explorador-pt.webp (1000, 1875) 107 KB
-v1/teaser/telas-5/aventureiro-pt.webp (1000, 1875) 116 KB
-v1/teaser/telas-5/destino-pt.webp (1000, 1875) 123 KB
-v1/teaser/telas-5/alerta-pt.webp (1000, 1719) 127 KB
-v1/teaser/telas-5/burocracia-pt.webp (1000, 1641) 146 KB
-v1/teaser/telas-5/explorador-en.webp (1000, 1875) 108 KB
-v1/teaser/telas-5/aventureiro-en.webp (1000, 1875) 114 KB
-v1/teaser/telas-5/destino-en.webp (1000, 1875) 121 KB
-v1/teaser/telas-5/alerta-en.webp (1000, 1719) 127 KB
-v1/teaser/telas-5/burocracia-en.webp (1000, 1641) 141 KB
-v1/teaser/telas-5/explorador-es.webp (1000, 1875) 110 KB
-v1/teaser/telas-5/aventureiro-es.webp (1000, 1875) 115 KB
-v1/teaser/telas-5/destino-es.webp (1000, 1875) 125 KB
-v1/teaser/telas-5/alerta-es.webp (1000, 1719) 124 KB
-v1/teaser/telas-5/burocracia-es.webp (1000, 1641) 139 KB
-v1/teaser/telas-5/explorador-fr.webp (1000, 1875) 112 KB
-v1/teaser/telas-5/aventureiro-fr.webp (1000, 1875) 116 KB
-v1/teaser/telas-5/destino-fr.webp (1000, 1875) 122 KB
-v1/teaser/telas-5/livros-fr.webp (1000, 1562) 120 KB
-v1/teaser/telas-5/alerta-fr.webp (1000, 1719) 137 KB
-v1/teaser/telas-5/burocracia-fr.webp (1000, 1641) 141 KB
-Webflow, soma dos content-length: 20.3 MB
+v1/teaser/telas-5/andrich-pt.webp (1000, 1875) 133 KB
+v1/teaser/telas-5/andrich-en.webp (1000, 1875) 136 KB
+v1/teaser/telas-5/andrich-es.webp (1000, 1875) 135 KB
+v1/teaser/telas-5/andrich-fr.webp (1000, 1875) 133 KB
+Webflow, soma dos content-length: 2.9 MB
