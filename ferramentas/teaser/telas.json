@@ -1,14 +1,95 @@
-{"v":"3","linguas":["pt"],"telas":[
-{"k":"mapa","u":"/world/adventure-map","h":800,"espera":16000},
-{"k":"explorador","u":"/explorers/roald-amundsen","h":2400},
-{"k":"aventureiro","u":"/aventureiros-e-exploradores/beto-pandiani","h":2400},
-{"k":"reportagem","u":"/world/antarctica","h":2400},
-{"k":"destino","u":"/destinations/torres-del-paine-national-park","h":2400},
-{"k":"livros","u":"/content/library","h":2000},
-{"k":"radar","u":"/radar","h":2200},
-{"k":"plantao","u":"/news-now","h":2200},
-{"k":"alerta","u":"/alerts","h":2200,"espera":10000},
-{"k":"burocracia","u":"/travel-requirements","h":2200,"espera":10000},
-{"k":"jornais","u":"/content/newspapers-and-magazines","h":2200,"espera":9000},
-{"k":"filmes","u":"/content/film-library","h":2200}
-]}
+{
+"v": "4",
+"linguas": [
+"pt",
+"en",
+"es",
+"fr"
+],
+"telas": [
+{
+"k": "mapa",
+"u": "/world/adventure-map",
+"h": 800,
+"espera": 16000,
+"y": 0,
+"clicar": [
+"Começar",
+"Start",
+"Empezar",
+"Commencer",
+"Comenzar"
+]
+},
+{
+"k": "explorador",
+"u": "/explorers/roald-amundsen",
+"h": 2400,
+"y": 130
+},
+{
+"k": "aventureiro",
+"u": "/aventureiros-e-exploradores/beto-pandiani",
+"h": 2400,
+"y": 100
+},
+{
+"k": "reportagem",
+"u": "/world/antarctica",
+"h": 2400,
+"y": 0
+},
+{
+"k": "destino",
+"u": "/destinations/torres-del-paine-national-park",
+"h": 2400,
+"y": 130
+},
+{
+"k": "livros",
+"u": "/content/library",
+"h": 2000,
+"y": 300
+},
+{
+"k": "radar",
+"u": "/radar",
+"h": 2200,
+"y": 850
+},
+{
+"k": "plantao",
+"u": "/news-now",
+"h": 2200,
+"y": 120
+},
+{
+"k": "alerta",
+"u": "/alerts",
+"h": 2200,
+"espera": 10000,
+"y": 720
+},
+{
+"k": "burocracia",
+"u": "/travel-requirements",
+"h": 2100,
+"espera": 10000,
+"y": 600
+},
+{
+"k": "jornais",
+"u": "/content/newspapers-and-magazines",
+"h": 2300,
+"espera": 9000,
+"y": 280
+},
+{
+"k": "filmes",
+"u": "/content/film-library",
+"h": 2400,
+"y": 1540
+}
+],
+"refazer": 1
+}
