@@ -229,3 +229,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e87 · Kamchatka (RU), 2026-12-21
 - Item `6b29cf952880e216cd01ea5b`, slug `kamchatka-volcanoes`, fila `e87-kamchatka.json`, alerta `ru`, atlas-rascunho. Foto `Долина гейзеров (2018).jpg`, Malupasic, CC BY-SA 4.0; chave `_________________2018_-70d0aae9`.
+
+## e88 · Montes Altai e Belukha (RU), 2026-12-21
+- Item `6b29d010abd25fcd7873a471`, slug `altai-mountains-belukha`, fila `e88-altai.json`, alerta `ru`, atlas-rascunho. Foto `Sunset at Kucherla lake.jpg`, Dmitry A. Mottl, CC BY-SA 3.0; chave `Sunset_at_Kucherla_lake-e78c961a`.
