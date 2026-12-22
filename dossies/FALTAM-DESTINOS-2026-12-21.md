@@ -1,5 +1,7 @@
 # Países sem destino no site (21/12/2026 21h45)
 
+> Atualização 21/12 22h58 (chat 71): a Europa está completa (e83 a e91, com Rússia). A ordem e os lugares sugeridos da Ásia e da Oceania estão em RELATORIO-PENDENCIAS-2026-12-21-2258.md.
+
 Comparação de `v1/alerta/destinos-paises.json` (177 países com destino) com a lista ISO. África e América do Sul estão completas.
 
 ## Ordem combinada com o Alberto (21/12 21h40): Europa → Ásia → Oceania → o resto
