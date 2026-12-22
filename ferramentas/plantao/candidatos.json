@@ -1,18 +1,18 @@
 {
- "gerado": "2026-12-22T12:39+00:00",
+ "gerado": "2026-12-22T16:00+00:00",
  "status": {
-  "sd-sci": "ok 46 de 60",
-  "sd-env": "ok 33 de 60",
+  "sd-sci": "ok 50 de 60",
+  "sd-env": "ok 36 de 60",
   "conv": "ok 6 de 25",
   "mongabay": "ok 24 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 23 de 30",
+  "deeperblue": "ok 24 de 30",
   "divemag": "ok 8 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 9 de 10",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
-  "nasa-iotd": "ok 6 de 60",
+  "nasa-iotd": "ok 5 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 0 de 15",
   "explorersweb": "ok 19 de 63",
@@ -20,6 +20,90 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "b88b9ccb04",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Brent Barghahn Climbs Magic Line 5.14c in Yosemite",
+   "link": "https://gripped.com/news/brent-barghahn-climbs-magic-line-5-14c-in-yosemite/",
+   "data": "2026-12-22T15:45:17+00:00",
+   "desc": "Brent Barghahn makes the ninth known ascent of the splitter test-piece The post Brent Barghahn Climbs Magic Line 5.14c in Yosemite appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
+   "id": "5b236d5999",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+   "data": "2026-12-22T15:37:12+00:00",
+   "desc": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+   "img": ""
+  },
+  {
+   "id": "2994defe80",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "For an Australian parrot facing extinction, new forestry rules may bring change — or more of the same",
+   "link": "https://news.mongabay.com/2026/12/for-an-australian-parrot-facing-extinction-new-forestry-rules-may-bring-change-or-more-of-the-same/",
+   "data": "2026-12-22T15:08:59+00:00",
+   "desc": "HOBART, Australia — October marks the transition from winter to summer across southern Australia. In Tasmania, Australia’s island state, another seasonal marker is observed each year: the return of the migratory swift parrot, the world’s fastest parrot and one of its most threatened birds. After wintering on the Australian mainland, the parrots (Lathamus discolor) fly […]",
+   "img": ""
+  },
+  {
+   "id": "803f2e0a0b",
+   "feed": "deeperblue",
+   "fonte": "DeeperBlue",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "Eight Hours With the SS United States",
+   "link": "https://www.deeperblue.com/ss-united-states-eight-hours-photo-essay/",
+   "data": "2026-12-22T14:00:00+00:00",
+   "desc": "Eight hours on a media boat off Destin-Fort Walton Beach, Florida, as the SS United States went down on 11 November 2026.",
+   "img": ""
+  },
+  {
+   "id": "518b52d197",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+   "data": "2026-12-22T13:59:40+00:00",
+   "desc": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created it.",
+   "img": ""
+  },
+  {
+   "id": "9cbfdf17db",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Supermassive black holes may be hurtling through galaxies at millions of miles an hour",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213035426.htm",
+   "data": "2026-12-22T13:00:35+00:00",
+   "desc": "Astronomers analyzing nearly 100,000 quasars have uncovered compelling evidence that supermassive black holes can be violently kicked out of the centers of their galaxies following powerful cosmic collisions. When two black holes merge, unevenly emitted gravitational waves can propel the resulting black hole at speeds of several million kilometers per hour, potentially sending it swinging through its galaxy like a gi",
+   "img": ""
+  },
+  {
+   "id": "60f5fedd78",
+   "feed": "divemag",
+   "fonte": "DIVE Magazine",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "DIVE Magazine Winter 2026/27",
+   "link": "https://divemagazine.com/print-issues/dive-magazine-winter-2026-27",
+   "data": "2026-12-22T12:46:41+00:00",
+   "desc": "Issue # 44: An eye for the ocean DIVE’s Winter ’26/27 magazine is on its way to press! Packed as […] The post DIVE Magazine Winter 2026/27 appeared first on DIVE Magazine .",
+   "img": ""
+  },
   {
    "id": "c46116a403",
    "feed": "divemag",
@@ -33,15 +117,15 @@
    "img": ""
   },
   {
-   "id": "60f5fedd78",
-   "feed": "divemag",
-   "fonte": "DIVE Magazine",
-   "cat": "oceanos",
+   "id": "a9d5510134",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
    "lic": "com",
-   "titulo": "DIVE Magazine Winter 2026/27",
-   "link": "https://divemagazine.com/print-issues/dive-magazine-winter-2026-27",
-   "data": "2026-12-22T10:18:30+00:00",
-   "desc": "Issue # 44: An eye for the ocean DIVE’s Winter ’26/27 magazine is here! Packed as always with great writing […] The post DIVE Magazine Winter 2026/27 appeared first on DIVE Magazine .",
+   "titulo": "Ancient forests swallowed by the ocean have become thriving underwater reefs",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+   "data": "2026-12-22T11:51:55+00:00",
+   "desc": "Ancient forests swallowed by rising seas thousands of years ago have become extraordinary underwater ecosystems that rival coral reefs in fish biodiversity. These hidden peat reefs may also harbor significant reserves of ancient carbon and provide critical refuges for marine life as coral reefs decline.",
    "img": ""
   },
   {
@@ -81,6 +165,18 @@
    "img": ""
   },
   {
+   "id": "1b13cff698",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Hong Kong’s urban sparrow population plunges to historic low, census finds",
+   "link": "https://news.mongabay.com/short-article/2026/12/hong-kongs-urban-sparrow-population-plunges-to-historic-low-census-finds/",
+   "data": "2026-12-22T06:42:36+00:00",
+   "desc": "The urban population of Eurasian tree sparrows in Hong Kong has fallen to a record low, according to data from the Hong Kong Bird Watching Society (HKBWS). The HKBWS census shows that the sparrows (Passer montanus) have declined to approximately 208,000 individuals, representing an 8% single-year drop and a 30% decline over the past decade. […]",
+   "img": ""
+  },
+  {
    "id": "80e9cb19b0",
    "feed": "deeperblue",
    "fonte": "DeeperBlue",
@@ -102,6 +198,18 @@
    "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
    "data": "2026-12-22T05:05:00+00:00",
    "desc": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]",
+   "img": ""
+  },
+  {
+   "id": "089e725800",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "This bacteria-powered computer gets more powerful as it grows",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+   "data": "2026-12-22T03:47:23+00:00",
+   "desc": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
    "img": ""
   },
   {
@@ -186,18 +294,6 @@
    "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
    "data": "2026-12-21T20:28:21+00:00",
    "desc": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
-   "img": ""
-  },
-  {
-   "id": "7ecca652a1",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
-   "link": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
-   "data": "2026-12-21T20:25:40+00:00",
-   "desc": "2026 has been a banner year for NASA Science and I am excited to share a review of many of the highlights that have defined it. Join me as we take a look back at the milestones that defined the year, revisiting the groundbreaking discoveries and extraordinary missions that expanded the boundaries of what humanity can achieve in the cosmos for the benefit of all.",
    "img": ""
   },
   {
@@ -345,6 +441,18 @@
    "img": ""
   },
   {
+   "id": "1a485c7564",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261221073127.htm",
+   "data": "2026-12-21T12:31:27+00:00",
+   "desc": "Scientists have unlocked a natural brain cleanup mechanism that removes existing Alzheimer’s-related plaques and preserves cognitive function in mice. The discovery could pave the way for therapies that harness the remarkable abilities of the brain’s own support cells.",
+   "img": ""
+  },
+  {
    "id": "018a55fb9f",
    "feed": "sd-sci",
    "fonte": "ScienceDaily",
@@ -430,14 +538,14 @@
   },
   {
    "id": "ac9e7a3356",
-   "feed": "nasa-apod",
-   "fonte": "NASA APOD",
+   "feed": "nasa-news",
+   "fonte": "NASA",
    "cat": "espaco",
    "lic": "pd",
-   "titulo": "NGC 1365: The Great Barred Spiral Galaxy",
+   "titulo": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
    "data": "2026-12-21T05:05:00+00:00",
-   "desc": "Explanation: Have you heard of island universes ? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365 , called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly . However, it is not completely isolated, as it is part of the Fornax Cluster of Galaxies . The central bar is easily visible (compare it w",
+   "desc": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. NGC 1365: […]",
    "img": ""
   },
   {
@@ -837,13 +945,13 @@
    "img": ""
   },
   {
-   "id": "f14d58de08",
+   "id": "ac93accc68",
    "feed": "mongabay",
    "fonte": "Mongabay",
    "cat": "terra",
    "lic": "cc-by-nd",
    "titulo": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
-   "link": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny/",
+   "link": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny__trashed/",
    "data": "2026-12-18T14:21:35+00:00",
    "desc": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC), overseen by Vantara, an organization founded by Anant Ambani, son of one of India’s richest men, Mukesh Ambani. The MoU was signed on Nov. 24, […]",
    "img": ""
@@ -969,18 +1077,6 @@
    "img": ""
   },
   {
-   "id": "32039eec8f",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Rohingya refugees in Bangladesh use traditional agroforestry to restore degraded landscapes",
-   "link": "https://news.mongabay.com/short-article/2026/12/rohingya-refugees-in-bangladesh-use-traditional-agroforestry-to-restore-degraded-landscapes/",
-   "data": "2026-12-18T03:56:54+00:00",
-   "desc": "Bangladesh is home to the world’s largest refugee settlement; hundreds of thousands of ethnic Rohingya people from Myanmar have settled there. Mongabay contributor Ata Ullah for reports that Rohingya families are reviving ancestral farming techniques to rehabilitate hillsides stripped by shelter construction. Following an influx of Rohingya refugees fleeing Myanmar in 2017, more than 1,500 […]",
-   "img": ""
-  },
-  {
    "id": "07ee247a4e",
    "feed": "sd-sci",
    "fonte": "ScienceDaily",
@@ -990,30 +1086,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
    "data": "2026-12-18T02:54:17+00:00",
    "desc": "Warming Arctic waters could intensify competition for food between seals and narwhals as the marine ecosystem undergoes dramatic changes. Narwhals may be particularly vulnerable because their highly specialized diet could make it harder for them to adapt.",
-   "img": ""
-  },
-  {
-   "id": "4d4323725d",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Mesoamerican Reef hits record low as coral cover falls by nearly half",
-   "link": "https://news.mongabay.com/short-article/2026/12/mesoamerican-reef-hits-record-low-as-coral-cover-falls-by-nearly-half/",
-   "data": "2026-12-18T01:59:57+00:00",
-   "desc": "The Mesoamerican Reef stretches more than a thousand kilometers along the Caribbean coast from Mexico to Belize, Guatemala and Honduras. It’s the largest barrier reef system in the Western Hemisphere and a crucial ecosystem for marine life and local communities. However, the latest Mesoamerican Reef Report Card paints an alarming picture for the health of […]",
-   "img": ""
-  },
-  {
-   "id": "5c12e28ef0",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Mélissa Le Nevé Climbs Greenspit 5.14a Trad",
-   "link": "https://gripped.com/news/melissa-le-neve-climbs-greenspit-5-14a-trad/",
-   "data": "2026-12-18T01:19:26+00:00",
-   "desc": "\"Learning to place my gear while climbing in this crack roof was a pretty good adventure!\" – Le Nevé The post Mélissa Le Nevé Climbs Greenspit 5.14a Trad appeared first on Gripped Magazine .",
    "img": ""
   },
   {
@@ -1474,7 +1546,7 @@
   },
   {
    "id": "ceb8840a21",
-   "feed": "sd-sci",
+   "feed": "sd-env",
    "fonte": "ScienceDaily",
    "cat": "terra",
    "lic": "com",
@@ -1749,18 +1821,6 @@
    "img": ""
   },
   {
-   "id": "5a971145a0",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Scientists uncover a surprising reason why some children struggle with math",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261210215159.htm",
-   "data": "2026-12-14T02:02:12+00:00",
-   "desc": "Mathematical success may depend on more than an ability to work with numbers, with researchers identifying language comprehension and logical reasoning as two of the strongest cognitive predictors of math skills. The findings could transform how educators identify and address the underlying causes of mathematical difficulties.",
-   "img": ""
-  },
-  {
    "id": "daf957e99f",
    "feed": "deeperblue",
    "fonte": "DeeperBlue",
@@ -1987,18 +2047,6 @@
    "data": "2026-12-11T16:08:26+00:00",
    "desc": "This fall, Esteban Daligault took on his first Himalayan expedition, in northern India's Zanskar Range, after a promising early career in the Alps.",
    "img": ""
-  },
-  {
-   "id": "6ea087800f",
-   "feed": "nasa-iotd",
-   "fonte": "NASA Image of the Day",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Close Black Hole Pair Confirmed by Chandra",
-   "link": "https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/",
-   "data": "2026-12-11T15:18:00+00:00",
-   "desc": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday.",
-   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg"
   },
   {
    "id": "3cc6f2eff8",
