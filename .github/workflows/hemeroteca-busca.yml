@@ -27,14 +27,17 @@ jobs:
               f = 'hemeroteca/busca/' + k + '.txt'
               if os.path.exists(f): continue
               st, ct, b = 0, '', b''
-              for t in range(2):
+              for t in range(4):
                   try:
                       r = urllib.request.urlopen(urllib.request.Request(u, headers=UA), timeout=90)
                       st, ct, b = r.status, r.headers.get('Content-Type', ''), r.read(400000); break
                   except urllib.error.HTTPError as e:
-                      st, ct, b = e.code, e.headers.get('Content-Type', ''), e.read(3000); break
+                      st, ct, b = e.code, e.headers.get('Content-Type', ''), e.read(3000)
+                      if e.code == 429: time.sleep(45); continue  # 21/12 chat 71: espera e tenta de novo
+                      break
                   except Exception as e:
                       st, b = -1, str(e).encode(); time.sleep(8)
+              if st == 429: print(k, 'fica para a proxima rodada'); continue
               open(f, 'wb').write(f'HTTP {st} {ct}\n'.encode() + b)
               print(k, st, len(b)); time.sleep(3)
           PY
