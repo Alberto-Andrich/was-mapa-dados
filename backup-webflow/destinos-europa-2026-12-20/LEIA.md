@@ -235,3 +235,9 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e89 · Pilares de Lena (RU), 2026-12-21
 - Item `6b29d081b40bf9bb8cece77f`, slug `lena-pillars`, fila `e89-pilares-de-lena.json`, alerta `ru`, atlas-rascunho. Foto `Ленские столбы 2015 (121).JPG`, LxAndrew, CC BY-SA 4.0; chave `_______________2015__121_-662ff1c5`.
+
+## e90 · Kizhi (RU), 2026-12-21
+- Item `6b29d3ad2b4fee322e6c7bc7`, slug `kizhi-island-karelia`, fila `e90-kizhi.json`, alerta `ru`, atlas-rascunho. Foto `Деревянная церковь на острове Кижи.jpg`, Olarati, CC BY-SA 4.0; chave `__________________________________-b9a87a8c`.
+
+## e91 · Planalto de Putorana (RU), 2026-12-21
+- Item `6b29d3ad2b4fee322e6c7bcc`, slug `putorana-plateau`, fila `e91-putorana.json`, alerta `ru`, atlas-rascunho. Foto `Тишина озера Дюпкун.jpg`, Александр Лещёнок, CC BY-SA 4.0; chave `___________________-883ad11c`.
