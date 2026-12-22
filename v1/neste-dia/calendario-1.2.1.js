@@ -83,7 +83,7 @@ function hashFato(h){return(h.match(/^(\d\d-\d\d)-(-?\d+)$/)||[])}
 function vaiFato(k,ano){var l=M[k]||[],i=-1;for(var j=0;j<l.length;j++)if(String(l[j].y)==ano){i=j;break}if(i<0)return;
   var vivo=true,n=0,ev=['wheel','touchstart','pointerdown','keydown'];function fim(){vivo=false;ev.forEach(function(x){removeEventListener(x,fim,true)})}
   ev.forEach(function(x){addEventListener(x,fim,{capture:true,passive:true})});
-  (function vai(){if(!vivo||!dl.open)return;var a=dl.querySelector('.ndc-db').children[i];if(a){a.classList.add('ndc-alvo');a.scrollIntoView({block:'start',behavior:'instant'})}if(++n<16)setTimeout(vai,250);else fim()})()}
+  (function vai(){if(!vivo||!dl.open)return;var a=dl.querySelector('.ndc-db').children[i];if(a){a.classList.add('ndc-alvo');a.style.scrollMarginTop=(dl.querySelector('.ndc-dh').offsetHeight+8)+'px';a.scrollIntoView({block:'start',behavior:'instant'})}if(++n<16)setTimeout(vai,250);else fim()})()}
 function lerHash(){var h=location.hash.slice(1),hf=hashFato(h);if(hf[1]&&valida(hf[1])){mesV=+hf[1].slice(0,2);desenha();abre(hf[1],false);vaiFato(hf[1],hf[2]);return}if(valida(h)){mesV=+h.slice(0,2);desenha();abre(h,false)}else if(/^\d\d$/.test(h)&&+h>=1&&+h<=12){mesV=+h;fecha();desenha()}}
 window.addEventListener('hashchange',lerHash);
 grade.innerHTML='<p class="ndc-erro" style="opacity:.6">…</p>';
