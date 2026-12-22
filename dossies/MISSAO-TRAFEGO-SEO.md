@@ -26,3 +26,8 @@ Amostra: Parque Nacional Suíço, Grand Canyon, Hekla, Victoria Falls e os 9 nov
 ### Home, 21/12/2026, chat 71
 - **Feito:** 20 destinos (e49 a e70) não tinham foto de reserva no script, e 9 apareciam sem foto. `destinos-atlas-1.0.11`.
 - **Falta:** logo depois de publicar, a primeira visita pode esperar mais de 8 s pela lista de destinos (o Worker refaz `v1/cms/destinos-home-1.json` na hora). Fazer o Worker servir a lista antiga enquanto refaz (stale-while-revalidate) em `worker/index.js`, ROTA_DEST.
+
+## Diário do consumo do Webflow (prints do Alberto; meta: menos de ~1,6 GB por dia)
+| Quando | Dia | Acumulado do ciclo (4/12 a 3/1) | Nota |
+|---|---|---|---|
+| 22/12 06h08 | 22/12 parcial: 374,68 MB | 261,23 GB (522% de 50 GB) | Dia anterior: 4,8 GB (Alberto). Pico do ciclo: 37,72 GB em 15/12. No ritmo, fecharia entre ~1,0 GB (dia contado em UTC) e ~1,5 GB (dia em Brasília); o painel pode atrasar |
