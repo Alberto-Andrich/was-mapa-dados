@@ -1,6 +1,97 @@
 {
- "atualizado": "2026-12-21T21:33+00:00",
+ "atualizado": "2026-12-22T06:55+00:00",
  "notas": [
+  {
+   "id": "ha-2026-12-22-2018",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n717",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-22T03:06:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 8 anos: Um desmoronamento do vulcão Anak Krakatau, \"filho do Krakatoa\", provoca um tsunami que mata mais de 400 pessoas na Indonésia",
+     "resumo": [
+      "22 de dezembro de 2018. Um desmoronamento do vulcão Anak Krakatau, \"filho do Krakatoa\", provoca um tsunami que mata mais de 400 pessoas na Indonésia.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
+     ],
+     "alt": "Há 8 anos: Um desmoronamento do vulcão Anak Krakatau, \"filho do Krakatoa\", provoca um tsunami que mata mais de 400 pessoas na Indonésia"
+    },
+    "en": {
+     "titulo": "8 years ago: A collapse of the Anak Krakatau volcano, \"child of Krakatoa\", triggers a tsunami that kills more than 400 people in Indonesia",
+     "resumo": [
+      "22 December 2018. A collapse of the Anak Krakatau volcano, \"child of Krakatoa\", triggers a tsunami that kills more than 400 people in Indonesia.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
+     ],
+     "alt": "8 years ago: A collapse of the Anak Krakatau volcano, \"child of Krakatoa\", triggers a tsunami that kills more than 400 people in Indonesia"
+    },
+    "es": {
+     "titulo": "Hace 8 años: Un derrumbe del volcán Anak Krakatau, \"hijo del Krakatoa\", provoca un tsunami que mata a más de 400 personas en Indonesia",
+     "resumo": [
+      "22 de diciembre de 2018. Un derrumbe del volcán Anak Krakatau, \"hijo del Krakatoa\", provoca un tsunami que mata a más de 400 personas en Indonesia.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
+     ],
+     "alt": "Hace 8 años: Un derrumbe del volcán Anak Krakatau, \"hijo del Krakatoa\", provoca un tsunami que mata a más de 400 personas en Indonesia"
+    },
+    "fr": {
+     "titulo": "Il y a 8 ans : Un effondrement du volcan Anak Krakatau, « l’enfant du Krakatoa », provoque un tsunami qui tue plus de 400 personnes en Indonésie",
+     "resumo": [
+      "22 décembre 2018. Un effondrement du volcan Anak Krakatau, « l’enfant du Krakatoa », provoque un tsunami qui tue plus de 400 personnes en Indonésie.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
+     ],
+     "alt": "Il y a 8 ans : Un effondrement du volcan Anak Krakatau, « l’enfant du Krakatoa », provoque un tsunami qui tue plus de 400 personnes en Indonésie"
+    }
+   },
+   "img": "ha-2026-12-22-2018",
+   "img_credito": "Indonesian National Armed Forces · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "ha-2026-12-22-1938",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-c7",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-22T03:05:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 88 anos: Um celacanto, peixe que se julgava extinto, aparece na África do Sul",
+     "resumo": [
+      "22 de dezembro de 1938. Um celacanto, peixe que se julgava extinto desde a época dos dinossauros, aparece na rede de um pesqueiro perto de East London, na África do Sul. A curadora Marjorie Courtenay-Latimer percebe que é um achado raro.",
+      "Marjorie Courtenay-Latimer, curadora do museu de East London, na África do Sul, encontra entre os peixes de um pesqueiro um celacanto, grupo conhecido só por fósseis e tido como extinto desde a época dos dinossauros.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
+     ]
+    },
+    "en": {
+     "titulo": "88 years ago: A coelacanth, a fish thought extinct, turns up in South Africa",
+     "resumo": [
+      "22 December 1938. A coelacanth, a fish thought to have died out in the age of the dinosaurs, turns up in a trawler's net near East London, South Africa. Museum curator Marjorie Courtenay-Latimer realises it is a rare find.",
+      "Marjorie Courtenay-Latimer, curator of the East London museum in South Africa, finds among a trawler’s catch a coelacanth, a group known only from fossils and thought extinct since the age of the dinosaurs.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
+     ]
+    },
+    "es": {
+     "titulo": "Hace 88 años: Aparece en Sudáfrica un celacanto, un pez que se creía extinto",
+     "resumo": [
+      "22 de diciembre de 1938. Un celacanto, pez que se creía extinto desde la época de los dinosaurios, aparece en la red de un pesquero cerca de East London, en Sudáfrica. La conservadora Marjorie Courtenay-Latimer se da cuenta de que es un hallazgo raro.",
+      "Marjorie Courtenay-Latimer, conservadora del museo de East London, en Sudáfrica, encuentra entre la pesca de un barco un celacanto, grupo conocido solo por fósiles y que se creía extinto desde la época de los dinosaurios.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
+     ]
+    },
+    "fr": {
+     "titulo": "Il y a 88 ans : A coelacanth, a fish thought extinct, turns up in South Africa",
+     "resumo": [
+      "22 décembre 1938. Un cœlacanthe, poisson qu’on croyait disparu depuis l’époque des dinosaures, apparaît dans le filet d’un chalutier près d’East London, en Afrique du Sud. La conservatrice Marjorie Courtenay-Latimer comprend qu’il s’agit d’une découverte rare.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
+     ]
+    }
+   }
+  },
   {
    "id": "3139b81164",
    "cat": "espaco",
