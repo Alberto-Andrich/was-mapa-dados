@@ -1,7 +1,7 @@
 # Gera v1/teaser/teaser-<V>.js e .css e o HTML da página do teaser, a partir da versão 2.0.12 (backup) e dos dados daqui.
 # Uso: python3 ferramentas/teaser/gera.py   (nunca regravar uma versão já publicada: suba V)
 import json,os,re
-V='3.0.1'; TELAS='5'
+V='3.0.2'; TELAS='5'
 BK='backup-webflow/teaser-3.0.0-2026-12-22/'
 old=open(BK+'6b166d9d3d7daba1067adc15_wasteaser-2.0.12.js').read()
 css=open(BK+'6b166d9dcb69bc08eacc6451_wasteaser-2.0.9.css').read()
@@ -25,7 +25,7 @@ T={
  'En 2026, la World Adventure Society celebra 10 años de actividad. Para cerrar esta primera década, un regalo para quienes viven la aventura: el nuevo portal de la WAS abre el 31 de diciembre, a las 23:59 UTC (20:59 en Belo Horizonte). Mapas, exploradores, destinos, reportajes, noticias, libros y películas, en cuatro idiomas.',
  'En 2026, la World Adventure Society fête ses 10 ans d’activité. Pour clore cette première décennie, un cadeau à tous ceux qui vivent l’aventure : le nouveau portail de la WAS ouvre le 31 décembre, à 23 h 59 UTC (20 h 59 à Belo Horizonte). Cartes, explorateurs, destinations, reportages, actualités, livres et films, en quatre langues.'],
 'mx':['E mais de duzentos outros esperam por você.','And more than two hundred others are waiting for you.','Y más de doscientos otros te esperan.','Et plus de deux cents autres vous attendent.'],
-'outros':['Sortear outros dez','Draw another ten','Sortear otros diez','Tirer dix autres au sort'],
+'outros':['Sortear outros','Draw others','Sortear otros','En tirer d’autres au sort'],
 'ksv':['Serviços da WAS','WAS services','Servicios de la WAS','Les services de la WAS'],
 'hsv':['Antes de partir, passe por aqui','Before you set off, stop by here','Antes de partir, pasa por aquí','Avant de partir, passez par ici'],
 'isv':['O que acontece agora no mundo da aventura e o que você precisa saber antes de fazer a mala.','What is happening right now in the world of adventure, and what you need to know before you pack.','Lo que ocurre ahora en el mundo de la aventura y lo que necesitas saber antes de hacer la maleta.','Ce qui se passe en ce moment dans le monde de l’aventure, et ce qu’il faut savoir avant de boucler sa valise.'],
@@ -231,7 +231,8 @@ try{fetch(W+'cms/contagens-1.json').then(function(r){return r.json()}).then(func
 h+='<section class="wt-row'+(rev?' rev':'')+'"><figure class="wt-rfig wt-rv '+(rev?'r':'l')+'">'+fig+'</figure><div class="wt-rtx wt-rv"><span class="wt-tag">'+x(NOVO)+'</span><h3>'+esc(x(f.t))+'</h3><p>'+esc(x(f.p))+'</p><ul>'+f.b.map(function(b,j){return '<li style="transition-delay:'+(.25+j*.15)+'s">'+esc(x(b))+'</li>'}).join('')+'</ul></div>'+(f.bk?BOOKS():'')+'</section>'});$('wt-rows'+g).innerHTML=h});
 """+tail[b:]
 # exploradores: dez sorteados entre os mais famosos, sem repetir até acabar a lista
-a=tail.index("h='';P.forEach"); b=tail.index("h='';M.forEach"); tail=tail[:a]+r"""var fila=[],QTD=10;function dez(){var s=[];while(s.length<QTD){if(!fila.length)fila=shuf(P.filter(function(p){return s.indexOf(p)<0}));s.push(fila.pop())}return s}
+a=tail.index("h='';P.forEach"); b=tail.index("h='';M.forEach"); tail=tail[:a]+r"""var fila=[],QTD=innerWidth<768?4:10; /* 22/12 08h02, Alberto: no celular, 4 */
+function dez(){var s=[];while(s.length<QTD){if(!fila.length)fila=shuf(P.filter(function(p){return s.indexOf(p)<0}));s.push(fila.pop())}return s}
 function cards(vis){$('wt-pgrid').innerHTML=dez().map(function(p,k){return '<figure class="wt-p wt-rv" style="transition-delay:'+(k%5)*.1+'s"><div class="wt-pw"><img src="'+W+'teaser/ex/'+p[0]+'.webp" alt="'+esc(nm(p[1]))+'" width="600" height="800"'+(vis?'':' loading="lazy"')+' decoding="async"></div><h3>'+esc(nm(p[1]))+'</h3><span class="d">'+esc(x(p[2]))+'</span><figcaption>'+esc(x(p[3]))+'</figcaption></figure>'}).join('');if(vis)setTimeout(function(){$('wt-pgrid').querySelectorAll('.wt-rv').forEach(function(c){c.classList.add('vis')})},60)}
 cards();$('wt-outros').addEventListener('click',function(){cards(1)});
 """+tail[b:]
