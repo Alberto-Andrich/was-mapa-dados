@@ -21,3 +21,6 @@ Arquivo para colar: `ferramentas/robos/robots-2026-12-21.txt`.
 ## Conferir depois da publicação oficial
 - Abrir https://worldadventuresociety.org/robots.txt: tem que aparecer o texto novo.
 - O espelho continua mostrando "Disallow: /" (fechado).
+
+## 21/12 21h38
+O campo do painel já tinha as regras de 19/12, salvas mas nunca publicadas no domínio oficial. A versão nova junta as duas: mantém o `Crawl-delay: 10` de 19/12 e acrescenta Timpibot, BLEXBot, `Disallow: /*?` e `/search`.
