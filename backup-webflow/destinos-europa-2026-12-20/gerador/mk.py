@@ -15,6 +15,7 @@ if mode=='create':
   worker=f"https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/{D['key']}-1600.webp"
   fd=build.fielddata(D,'pt',{'url':worker,'alt':D['pt']['alt']},icon)
   if D.get('explorers'): fd['exploradores-que-passaram-por-aqui']=D['explorers']
+  fd.pop('foto-principal',None)  # dica 269
   json.dump(fd,open(f'{OUT}/{D["slug"]}-pt-criacao.json','w'),ensure_ascii=False,indent=1)
   print(json.dumps([{'cmsLocaleIds':[LOC['pt']],'isDraft':False,'fieldData':fd}],ensure_ascii=False))
 else:
