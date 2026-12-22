@@ -354,11 +354,7 @@
      ],
      "alt": "Image d’illustration de la région du pôle Sud lunaire"
     }
-   },
-   "img": "bd01c2ae58",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/The_Lunar_South_Pole_%28LROC237%29.tiff/lossy-page1-1920px-The_Lunar_South_Pole_%28LROC237%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "NASA/GSFC/Arizona State University, Wikimedia Commons, Public domain"
+   }
   },
   {
    "id": "3139b81164",
@@ -757,7 +753,11 @@
      ],
      "alt": "Image d’illustration de la queue d’une baleine à bosse"
     }
-   }
+   },
+   "img": "eb4bb863cf",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/073_Humpback_whale_tail_in_Ballena_Marine_National_Park_Photo_by_Giles_Laurent.jpg/1920px-073_Humpback_whale_tail_in_Ballena_Marine_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Giles Laurent, Wikimedia Commons, CC BY-SA 4.0"
   },
   {
    "id": "018a55fb9f",
