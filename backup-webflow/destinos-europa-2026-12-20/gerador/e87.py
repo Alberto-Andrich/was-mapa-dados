@@ -40,7 +40,7 @@ D['pt'] = dict(
  facts=[('Onde', 'extremo leste da Rússia, na Ásia'), ('Tamanho', 'cerca de 1.200 km de comprimento'), ('Ponto mais alto', 'Klyuchevskaya Sopka, cerca de 4.750 m'),
         ('Proteção', 'Patrimônio Mundial da UNESCO desde 1996'), ('Porta de entrada', 'Petropavlovsk-Kamchatsky, só por avião ou navio'), ('Avisos', 'EUA, Reino Unido e Canadá: não viajar à Rússia')],
  stats=[('~160', 'vulcões'), ('29', 'vulcões ativos'), ('4.750 m', 'a Klyuchevskaya Sopka'), ('1941', 'descoberta do Vale dos Gêiseres')],
- alt_h='Alternativas: outros lugares do Círculo de Fogo e do gelo',
+ alt_h='Alternativas: outros lugares de fogo e gelo',
  alt_p='Vulcão ativo, fonte quente, urso pescando salmão: dá para viver partes de Kamchatka em outros países. A WAS já tem guias destes lugares:',
  alts=[('/destinations/sakurajima', 'Japão · Ásia', 'Sakurajima', 'Um vulcão que solta cinza quase todo dia, em frente a uma cidade, com mirantes e fontes quentes.'),
        ('/destinations/alaska', 'EUA · América do Norte', 'Alasca', 'Ursos-pardos, salmões, geleiras e vulcões do outro lado do mesmo oceano.'),
