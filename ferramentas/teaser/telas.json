@@ -1,5 +1,5 @@
 {
-"v": "4",
+"v": "5",
 "linguas": [
 "pt",
 "en",
@@ -25,13 +25,13 @@
 "k": "explorador",
 "u": "/explorers/roald-amundsen",
 "h": 2400,
-"y": 130
+"y": 0
 },
 {
 "k": "aventureiro",
 "u": "/aventureiros-e-exploradores/beto-pandiani",
 "h": 2400,
-"y": 100
+"y": 0
 },
 {
 "k": "reportagem",
@@ -43,13 +43,14 @@
 "k": "destino",
 "u": "/destinations/torres-del-paine-national-park",
 "h": 2400,
-"y": 130
+"y": 0
 },
 {
 "k": "livros",
 "u": "/content/library",
 "h": 2000,
-"y": 300
+"y": 300,
+"espera": 12000
 },
 {
 "k": "radar",
@@ -68,14 +69,14 @@
 "u": "/alerts",
 "h": 2200,
 "espera": 10000,
-"y": 720
+"y": 650
 },
 {
 "k": "burocracia",
 "u": "/travel-requirements",
 "h": 2100,
 "espera": 10000,
-"y": 600
+"y": 735
 },
 {
 "k": "jornais",
@@ -91,5 +92,5 @@
 "y": 1540
 }
 ],
-"refazer": 1
+"refazer": 0
 }
