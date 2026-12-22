@@ -1,18 +1,6 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 720 erros: 0
-lista: 36; faltam: 12
-ok Jezero_Akkem_a_mas_v_B_luchy-85bdf385 (1920, 1440)
-ok Klyuchevskaya_Sopka_eruption_-_Kamchatka__Russian_Federation-65c40b8f (1920, 1280)
-ok Petersdom_Aussichtsplattform-c259fc90 (1920, 1080)
-ok S__Pietro_May_2022-15-a649373f (1920, 1406)
-ok St_Peter_s_Square__Vatican_City_-_April_2007-763489ae (1920, 1078)
-ok Sunset_at_Kucherla_lake-e78c961a (1920, 1280)
-ok Vatican_City_and_St__Peter_Square_evening_twilight_aerial_vi-196560ee (1920, 1280)
-ok __________________________-4e61ea7 (1920, 1440)
-ok _____________________________-_____-b5d5d983 (1920, 1280)
-ok _________________2018_-70d0aae9 (1920, 1077)
-ok ______________-a3b60b82 (1920, 1440)
-ok _____________________________________-6c646295 (1920, 1280)
-novas: 12 prontas: 732 erros: 0
+novas: 0 prontas: 732 erros: 0
+lista: 36; faltam: 0
+novas: 0 prontas: 732 erros: 0
