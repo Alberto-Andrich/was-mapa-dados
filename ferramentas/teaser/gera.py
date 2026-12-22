@@ -1,7 +1,7 @@
 # Gera v1/teaser/teaser-<V>.js e .css e o HTML da página do teaser, a partir da versão 2.0.12 (backup) e dos dados daqui.
 # Uso: python3 ferramentas/teaser/gera.py   (nunca regravar uma versão já publicada: suba V)
 import json,os,re
-V='3.0.5'; TELAS='5'
+V='3.0.6'; TELAS='5'
 BK='backup-webflow/teaser-3.0.0-2026-12-22/'
 old=open(BK+'6b166d9d3d7daba1067adc15_wasteaser-2.0.12.js').read()
 css=open(BK+'6b166d9dcb69bc08eacc6451_wasteaser-2.0.9.css').read()
@@ -90,7 +90,7 @@ F(0,'reportagem',['Grandes reportagens','Feature stories','Grandes reportajes','
  [['Mais de 25 reportagens, com mapas e infográficos','More than 25 stories, with maps and infographics','Más de 25 reportajes, con mapas e infografías','Plus de 25 reportages, avec cartes et infographies'],
   ['Fotos com crédito e fatos conferidos em fonte aberta','Credited photos and facts checked against open sources','Fotos con crédito y datos verificados en fuente abierta','Photos créditées et faits vérifiés dans des sources ouvertes'],
   ['“Para ler”: os livros para ir mais fundo em cada tema','“Further reading”: books to go deeper into each subject','“Para leer”: los libros para profundizar en cada tema','« À lire » : les livres pour aller plus loin sur chaque sujet']]),
-F(0,'andrich',['Aventureiros','Adventurers','Aventureros','Aventuriers'],
+F(0,'andrich2',['Aventureiros','Adventurers','Aventureros','Aventuriers'],
  ['Quem vive a aventura hoje: velejadores, montanhistas, mergulhadores, pilotos, cineastas e as expedições da WAS.','Those living adventure today: sailors, mountaineers, divers, pilots, filmmakers and the WAS expeditions.','Quienes viven la aventura hoy: navegantes, montañistas, buzos, pilotos, cineastas y las expediciones de la WAS.','Ceux qui vivent l’aventure aujourd’hui : navigateurs, alpinistes, plongeurs, pilotes, cinéastes et les expéditions de la WAS.'],
  [['Perfis longos, com mapa das expedições','In-depth profiles, with expedition maps','Perfiles extensos, con mapa de las expediciones','Portraits détaillés, avec la carte des expéditions'],
   ['Fotos e vídeos das viagens','Photos and videos of the journeys','Fotos y videos de los viajes','Photos et vidéos des voyages'],
