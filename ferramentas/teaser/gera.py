@@ -306,7 +306,7 @@ for k in('h1','lead','h2','hx','hsv','hac','he','h3'): foot=re.sub(r'(<(h1|h2|p)
 foot=re.sub(r'<script src="[^"]*wasteaser[^"]*"></script>',f'<script src="{B0}teaser/teaser-{V}.js"></script>',foot)
 hd=re.sub(r'<link rel="preload"[^>]*>',f'<link rel="preload" as="image" href="{B0}home/mapa-capa-v2-1600.webp" media="(max-width:850px)">\n<link rel="preload" as="image" href="{B0}home/mapa-capa-v2-2400.webp" media="(min-width:851px)">',hd)
 hd=re.sub(r'https://[^"]*wasteaser-2\.0\.9\.css',f'{B0}teaser/teaser-{V}.css',hd)
-hd+="\n<script>/* teaser sempre escuro, qualquer que seja o tema do aparelho */(function(){var H=document.documentElement;function e(){if(H.getAttribute('data-tema')!=='escuro')H.setAttribute('data-tema','escuro')}e();new MutationObserver(e).observe(H,{attributes:true,attributeFilter:['data-tema']})})()</script>"
+hd+="\n<style>@media (max-width:991px){.wt .wt-rtx{margin-top:14px}}</style>\n<script>/* teaser sempre escuro, qualquer que seja o tema do aparelho */(function(){var H=document.documentElement;function e(){if(H.getAttribute('data-tema')!=='escuro')H.setAttribute('data-tema','escuro')}e();new MutationObserver(e).observe(H,{attributes:true,attributeFilter:['data-tema']})})()</script>"
 assert 'website-files' not in foot+hd
 open(f'v1/teaser/teaser-{V}.js','w').write(js); open(f'v1/teaser/teaser-{V}.css','w').write(css)
 open(f'ferramentas/teaser/head-{V}.html','w').write(hd); open(f'ferramentas/teaser/footer-{V}.html','w').write(foot)
