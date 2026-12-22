@@ -94,3 +94,4 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - 22/12 12h24: painel Google para Organizações Sem Fins Lucrativos achado (login pelo Gmail pessoal do Alberto, não pelo e-mail da WAS). Workspace APROVADO; Ad Grants, YouTube e créditos do Maps ainda NÃO ativados ("Começar"). Plano: pedir Ad Grants logo após o lançamento; incluir o e-mail da WAS em Administradores.
 - 22/12 12h13: registro do .org já aponta para drew/savanna (RDAP). Falta "Active", certificado, nuvem laranja (@ e www) e rota do porteiro.
 - 22/12 12h46: domínio ATIVO no Cloudflare, SSL Full, certificado Universal Active. Próximo: nuvem laranja em www, testar, depois raiz; depois rotas do porteiro (só com a ordem do Alberto).
+- 22/12 12h53: nuvem laranja em www e na raiz (A). Testado: site antigo abre por GRU, TLS 1.3, o2o ok; raiz leva ao www; NS e MX já vêm só do Cloudflare. Falta: GA4 (G-…), ordem do Alberto e as 2 rotas do porteiro. Teste de e-mail pedido.
