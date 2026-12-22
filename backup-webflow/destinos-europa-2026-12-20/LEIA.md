@@ -247,3 +247,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e93 · Jebel Jais (AE), 2026-12-22
 - Item `6b2a32cf9d7dc35ca8a27f1d`, slug `jebel-jais`, fila `e93-jebel-jais.json`, alerta `ae`, atlas-rascunho. Foto `Jebel Jais Mountain Ranges as viewed from Ras Al Khaimah, United Arab Emirates.jpg`, Ginevrajocosa88, CC0; chave `Jebel_Jais_Mountain_Ranges_as_viewed_from_Ras_Al_Khaimah__Un-2a6ab185`.
+
+## e94 · Monte Aragats (AM), 2026-12-22
+- Item `6b2a3527920453f9540ef30f`, slug `mount-aragats`, fila `e94-mount-aragats.json`, alerta `am`, atlas-rascunho. Foto `Aragats 2019-05-12.jpg`, Armenak Margarian, CC BY-SA 4.0; chave `Aragats_2019-05-12-848ade56`.
