@@ -244,3 +244,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e92 · Parque Nacional de Band-e Amir (AF), 2026-12-22
 - Item `6b2a30c763f714c80168ef1a`, slug `band-e-amir-national-park`, fila `e92-band-e-amir.json`, alerta `af`, atlas-rascunho. Foto `Band-e-Amir National Park.jpg`, U.S. Department of State, Public domain; chave `Band-e-Amir_National_Park-754f82fb`.
+
+## e93 · Jebel Jais (AE), 2026-12-22
+- Item `6b2a32cf9d7dc35ca8a27f1d`, slug `jebel-jais`, fila `e93-jebel-jais.json`, alerta `ae`, atlas-rascunho. Foto `Jebel Jais Mountain Ranges as viewed from Ras Al Khaimah, United Arab Emirates.jpg`, Ginevrajocosa88, CC0; chave `Jebel_Jais_Mountain_Ranges_as_viewed_from_Ras_Al_Khaimah__Un-2a6ab185`.
