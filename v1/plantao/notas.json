@@ -88,7 +88,11 @@
      ],
      "alt": "Image d’illustration d’un canot sur une rivière canadienne"
     }
-   }
+   },
+   "img": "6934546f44",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Canoeing_in_Algonquin_Park%2C_Canada.jpg/1920px-Canoeing_in_Algonquin_Park%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Acqumen Enterprises, Wikimedia Commons, CC BY-SA 3.0"
   },
   {
    "id": "6c2d31b95e",
@@ -265,7 +269,11 @@
      ],
      "alt": "Image d’illustration d’une grenouille volante du genre Rhacophorus"
     }
-   }
+   },
+   "img": "14b5009013",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Rhacophorus_nigropalmatus.jpg/1920px-Rhacophorus_nigropalmatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Rushenb, Wikimedia Commons, CC BY-SA 4.0"
   },
   {
    "id": "9c6d389793",
@@ -489,7 +497,11 @@
      ],
      "alt": "Image d’illustration : une musaraigne du genre Sorex"
     }
-   }
+   },
+   "img": "187348d20a",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sorex_cinereus%2C_Harwich%2C_Chatham%2C_Ontario%2C_Canada_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_ilustr": true,
+   "img_credito": "Original: rpoort; this edit: MPF, Wikimedia Commons, CC BY 4.0"
   },
   {
    "id": "42169fb50a",
@@ -755,9 +767,9 @@
     }
    },
    "img": "eb4bb863cf",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/073_Humpback_whale_tail_in_Ballena_Marine_National_Park_Photo_by_Giles_Laurent.jpg/1920px-073_Humpback_whale_tail_in_Ballena_Marine_National_Park_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Humpback_whale_surfacing_off_Arraial_do_Cabo%2C_Brazil.jpg/1920px-Humpback_whale_surfacing_off_Arraial_do_Cabo%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Giles Laurent, Wikimedia Commons, CC BY-SA 4.0"
+   "img_credito": "Wilfredo Rodríguez (Wilfredor), Wikimedia Commons, CC0"
   },
   {
    "id": "018a55fb9f",
@@ -1332,7 +1344,11 @@
       "Le résultat confirme que les poissons perçoivent bien plus qu’on ne le pensait sur ceux qui entrent dans leur milieu."
      ]
     }
-   }
+   },
+   "img": "5f1627b64b",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg/1920px-Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "W.Strickling, Wikimedia Commons, CC BY-SA 4.0"
   },
   {
    "id": "f6aa6395ef",
