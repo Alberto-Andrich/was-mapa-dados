@@ -11,3 +11,18 @@ Vale para todo chat e entra em TODO prompt gerado. Palavras do Alberto, resumida
 6. **Amostragem por tipo de página:** a cada tipo de página trabalhado, olhar aquela e mais 2 ou 3 da mesma categoria, procurar o que otimizar e anotar abaixo. Poucas páginas: a regra de não abrir muitas continua.
 
 ## Achados por tipo de página
+
+### Destinos (`/destinations/*`), 21/12/2026, chat 71
+Amostra: Parque Nacional Suíço, Grand Canyon, Hekla, Victoria Falls e os 9 novos.
+- HTML leve: 12 KB transferidos (37 a 41 KB abertos). Os antigos com galeria têm 53 a 70 KB abertos.
+- **Feito:** og:image dos destinos sem Foto principal (`backup-webflow/og-destinos-2026-12-21/LEIA.md`).
+- **Feito:** 5.577 links internos em 8 coleções iam por 301; agora apontam para o endereço final. Ferramenta `ferramentas/trafego/otimiza_corpos.py`, workflow "Trafego otimiza corpos" (teste ou gravar). Backup em `backup-webflow/trafego-corpos-otimiza-2026-12-22*`.
+- **Feito:** 1.127 fotos principais (nos destinos, 4 línguas) sem `lazy`, com `fetchpriority="high"` e versão menor quando existe.
+- **Feito no gerador:** foto de 800 px para celular, dados estruturados com o endereço na língua da página, BreadcrumbList.
+- **Falta:** versão de 800/960 px para as fotos antigas de `v1/leves-h` e `v1/leves` que só têm 1600 (cerca de 700 e 1.950); dá para gerar a partir do próprio 1600 e rodar o otimiza de novo.
+- **Falta (painel, item 34 do Alberto):** o site não tem etiqueta canonical. Webflow: Site settings > SEO > Global canonical tag URL.
+- **Falta:** aplicar o truque do og:image nos outros modelos que não têm imagem de compartilhamento (Recordes e os que a nota de 17/12 lista).
+
+### Home, 21/12/2026, chat 71
+- **Feito:** 20 destinos (e49 a e70) não tinham foto de reserva no script, e 9 apareciam sem foto. `destinos-atlas-1.0.11`.
+- **Falta:** logo depois de publicar, a primeira visita pode esperar mais de 8 s pela lista de destinos (o Worker refaz `v1/cms/destinos-home-1.json` na hora). Fazer o Worker servir a lista antiga enquanto refaz (stale-while-revalidate) em `worker/index.js`, ROTA_DEST.
