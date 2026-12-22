@@ -250,3 +250,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e94 · Monte Aragats (AM), 2026-12-22
 - Item `6b2a3527920453f9540ef30f`, slug `mount-aragats`, fila `e94-mount-aragats.json`, alerta `am`, atlas-rascunho. Foto `Aragats 2019-05-12.jpg`, Armenak Margarian, CC BY-SA 4.0; chave `Aragats_2019-05-12-848ade56`.
+
+## e95 · Vulcões de lama de Gobustan (AZ), 2026-12-22
+- Item `6b2a362d0a68634780267fb3`, slug `gobustan-mud-volcanoes`, fila `e95-gobustan-lama.json`, alerta `az`, atlas-rascunho. Foto `Bala Bahar Mud Volcano 1. Photo by Uzeyir Mikayilov.jpg`, Uzeyir Mikayilov, CC BY-SA 4.0; chave `Bala_Bahar_Mud_Volcano_1__Photo_by_Uzeyir_Mikayilov-2c7dd5c1`.
