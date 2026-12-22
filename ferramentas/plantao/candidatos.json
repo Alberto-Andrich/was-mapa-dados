@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T12:15+00:00",
+ "gerado": "2026-12-22T12:23+00:00",
  "status": {
   "sd-sci": "ok 46 de 60",
   "sd-env": "ok 33 de 60",
@@ -10,7 +10,7 @@
   "deeperblue": "ok 23 de 30",
   "divemag": "ok 7 de 10",
   "scubadiving": "ok 0 de 10",
-  "nasa-news": "ok 9 de 10",
+  "nasa-news": "falhou: RuntimeError('sem resposta: https://www.nasa.gov/news-release/feed/')",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
   "nasa-iotd": "ok 6 de 60",
   "nasa-apod": "ok 11 de 30",
