@@ -24,6 +24,8 @@ jobs:
           python3 -u ferramentas/fotos-leves/gerar.py v1/recordes/recordes-dados.json v1/recordes/img 2>&1 | tee ferramentas/fotos-leves/ultimo-log.txt || true
           python3 -u ferramentas/fotos-leves/commons.py ferramentas/fotos-leves/commons-lista.txt v1/leves-c 2>&1 | tee ferramentas/fotos-leves/ultimo-log-commons.txt || true
           LARGURAS=1600 python3 -u ferramentas/fotos-leves/commons.py ferramentas/fotos-leves/commons-capas.txt v1/leves-h 2>&1 | tee -a ferramentas/fotos-leves/ultimo-log-commons.txt || true
+          # 21/12 (chat 71): lista nova com 2 larguras (celular 800 e tela grande 1600), para srcset
+          LARGURAS=1600,800 python3 -u ferramentas/fotos-leves/commons.py ferramentas/fotos-leves/commons-capas-2.txt v1/leves-h 2>&1 | tee -a ferramentas/fotos-leves/ultimo-log-commons.txt || true
           ls v1/leves > /tmp/leves.txt; python3 -u ferramentas/fotos-leves/linha.py . v1/leves-c/indice.json /tmp/leves.txt || true
       - name: Publicar se mudou
         run: |
