@@ -1,18 +1,18 @@
 {
- "gerado": "2026-12-22T08:25+00:00",
+ "gerado": "2026-12-22T12:12+00:00",
  "status": {
-  "sd-sci": "ok 47 de 60",
+  "sd-sci": "ok 46 de 60",
   "sd-env": "ok 33 de 60",
   "conv": "ok 6 de 25",
   "mongabay": "ok 24 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 24 de 30",
+  "deeperblue": "ok 23 de 30",
   "divemag": "ok 7 de 10",
   "scubadiving": "ok 0 de 10",
-  "nasa-news": "ok 9 de 10",
+  "nasa-news": "falhou: RuntimeError('sem resposta: https://www.nasa.gov/news-release/feed/')",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
-  "nasa-iotd": "ok 6 de 60",
+  "nasa-iotd": "falhou: RuntimeError('sem resposta: https://www.nasa.gov/feeds/iotd-feed/')",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 0 de 15",
   "explorersweb": "ok 19 de 63",
@@ -20,6 +20,30 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "60f5fedd78",
+   "feed": "divemag",
+   "fonte": "DIVE Magazine",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "DIVE Magazine Winter 2026/27",
+   "link": "https://divemagazine.com/print-issues/dive-magazine-winter-2026-27",
+   "data": "2026-12-22T10:18:30+00:00",
+   "desc": "Issue # 44: An eye for the ocean DIVE’s Winter ’26/27 magazine is here! Packed as always with great writing […] The post DIVE Magazine Winter 2026/27 appeared first on DIVE Magazine .",
+   "img": ""
+  },
+  {
+   "id": "943da24cda",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "10 notable books on conservation and the environment published in 2026",
+   "link": "https://news.mongabay.com/2026/12/10-notable-books-on-conservation-and-the-environment-published-in-2026__trashed/",
+   "data": "2026-12-22T09:00:20+00:00",
+   "desc": "Taking action to address the environmental challenges that face humanity requires deep understanding. The authors whose books are highlighted on Mongabay’s 2026 list often start by acknowledging what’s happening around us in rigorous detail — the declines in species across deserts and in the oceans, the effects of rising temperatures on farms and wetlands, the […]",
+   "img": ""
+  },
   {
    "id": "6934546f44",
    "feed": "explorersweb",
@@ -978,18 +1002,6 @@
    "link": "https://gripped.com/news/melissa-le-neve-climbs-greenspit-5-14a-trad/",
    "data": "2026-12-18T01:19:26+00:00",
    "desc": "\"Learning to place my gear while climbing in this crack roof was a pretty good adventure!\" – Le Nevé The post Mélissa Le Nevé Climbs Greenspit 5.14a Trad appeared first on Gripped Magazine .",
-   "img": ""
-  },
-  {
-   "id": "d2b58a3fd5",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Brazilian authorities arrest German citizen with more than 900 live ants at airport",
-   "link": "https://news.mongabay.com/short-article/2026/12/brazilian-authorities-arrest-german-citizen-with-more-than-900-live-ants-at-airport/",
-   "data": "2026-12-17T22:30:07+00:00",
-   "desc": "On Dec. 15, 2026, Brazil’s Federal Police announced they arrested a German citizen attempting to board a flight from Brazil to Germany with 949 ant nests with queens of native species. The ant nests are estimated to be worth some 900,000 reais ($156,200). Authorities were initially tipped off about an intruder at the Santa Lúcia […]",
    "img": ""
   },
   {
@@ -1975,42 +1987,6 @@
    "data": "2026-12-11T15:18:00+00:00",
    "desc": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday.",
    "img": "https://www.nasa.gov/wp-content/uploads/2026/12/doubleagn-illus-labeled.jpg"
-  },
-  {
-   "id": "ea196ac39a",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Earth may owe its existence to giant magnetic storms on dying stars",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261210215145.htm",
-   "data": "2026-12-11T11:19:31+00:00",
-   "desc": "Powerful magnetic storms and a gigantic eruption on the red giant Mira have revealed a previously overlooked mechanism for spreading the building blocks of stars, planets, and life throughout the galaxy. The discovery challenges decades of astronomical thinking and could rewrite part of the story of our own cosmic origins.",
-   "img": ""
-  },
-  {
-   "id": "32306c8f96",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Cyclone Kaani Halts Maldives Diving As Rare Storm Crosses Southern Atolls",
-   "link": "https://www.deeperblue.com/cyclone-kaani-maldives-diving/",
-   "data": "2026-12-11T10:29:21+00:00",
-   "desc": "The first major storm to make landfall in the Maldives since 1878 has passed with no deaths reported, but there is no word yet on when diving restarts.",
-   "img": ""
-  },
-  {
-   "id": "a66bc8ad98",
-   "feed": "divemag",
-   "fonte": "DIVE Magazine",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Beyond the Great Blue Hole – diving Belize’s Barrier Reef",
-   "link": "https://divemagazine.com/scuba-diving-travel/beyond-the-great-blue-hole-diving-belize",
-   "data": "2026-12-11T10:00:00+00:00",
-   "desc": "Mark ‘Crowley’ Russell pays a visit to Belize and finds they know exactly what they’ve got, and won’t wait until it’s gone The post Beyond the Great Blue Hole – diving Belize’s Barrier Reef appeared first on DIVE Magazine .",
-   "img": ""
   },
   {
    "id": "3cc6f2eff8",
