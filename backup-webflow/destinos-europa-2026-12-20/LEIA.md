@@ -220,3 +220,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e85 · Parque Nacional de Ordesa e Monte Perdido (ES), 2026-12-21
 - Item `6b29cdcc5463cec8d3e23380`, slug `ordesa-y-monte-perdido-national-park`, fila `e85-ordesa.json`, alerta `es`, atlas 1.0.8. Foto `Río Arazas and Monte Perdido.jpg`, Martin Stiburek, CC BY-SA 4.0; chave `R_o_Arazas_and_Monte_Perdido-580d7a6b`.
+
+## e86 · Parque Nacional de Abisko (SE), 2026-12-21
+- Item `6b29ce87b3ab431f161f35e7`, slug `abisko-national-park`, fila `e86-abisko.json`, alerta `se`, atlas 1.0.8. Foto `Lapporten over Torneträsk, Norrbotten, Sweden, 2015 April.jpg`, Ximonic (Simo Räsänen), CC BY-SA 4.0; chave `Lapporten_over_Tornetr_sk__Norrbotten__Sweden__2015_April-62edf26a`.
