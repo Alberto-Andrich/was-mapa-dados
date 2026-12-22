@@ -83,3 +83,7 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - Resolvida 21/12 09h41: B21 — Alberto aprovou os mapinhas da Burocracia 1.0.21 ("Agora os mapinhas ficaram corretos").
 - Resolvidas 21/12 09h57: B22 (propostas do Plantão) e B3 (Radar) — Alberto: "Plantão e radar estão resolvidos".
 - 21/12 09h57: B20 (capa no Designer) e C18 (wasreportagenshome na home) ficam para quando Alberto estiver no computador; ele avisa e decidimos juntos. Não cobrar nos lembretes.
+
+## 22/12, 12h: domínio no Cloudflare
+- Nameservers trocados na Locaweb às 11h44 (drew e savanna.ns.cloudflare.com). 29 registros importados, todos em cinza. Aguardando "Active".
+- Porteiro pronto e desligado: ferramentas/robos/PORTEIRO.md. Falta o Alberto mandar ligar.
