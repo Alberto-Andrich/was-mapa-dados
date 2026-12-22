@@ -135,7 +135,11 @@
      ],
      "alt": "Image d’illustration : maquette de la sonde Gaia de l’ESA"
     }
-   }
+   },
+   "img": "6c2d31b95e",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Maquette_de_Gaia_salon_du_Bourget_2013_DSC_0191.JPG/1920px-Maquette_de_Gaia_salon_du_Bourget_2013_DSC_0191.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Pline, Wikimedia Commons, CC BY-SA 3.0"
   },
   {
    "id": "ha-2026-12-22-2018",
@@ -501,7 +505,11 @@
      ],
      "alt": "Image d’illustration : une musaraigne du genre Sorex"
     }
-   }
+   },
+   "img": "187348d20a",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sorex_cinereus%2C_Harwich%2C_Chatham%2C_Ontario%2C_Canada_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_ilustr": true,
+   "img_credito": "Original: rpoort; this edit: MPF, Wikimedia Commons, CC BY 4.0"
   },
   {
    "id": "42169fb50a",
@@ -544,7 +552,11 @@
      ],
      "alt": "Image d’illustration : forêt de Scalesia sur l’île Santa Cruz, aux Galápagos"
     }
-   }
+   },
+   "img": "42169fb50a",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/4/43/LosGemelos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_ilustr": true,
+   "img_credito": "Dallas Krentzel, Wikimedia Commons, CC BY 2.0"
   },
   {
    "id": "98fc9243c5",
@@ -587,7 +599,11 @@
      ],
      "alt": "Image d’illustration : l’Everest"
     }
-   }
+   },
+   "img": "98fc9243c5",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
   },
   {
    "id": "c2511438a5",
