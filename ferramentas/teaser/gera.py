@@ -17,6 +17,9 @@ def bloco(ini,fim):
     a=old.index(ini); return a,old.index(fim,a)
 # ---------- textos ----------
 T={
+'k2':['O portal novo','The new website','El nuevo portal','Le nouveau portail'],
+'i2':['Um portal feito para explorar: cada lugar leva a um explorador, cada explorador a uma rota, cada rota a uma história e a um livro.','A website made for exploring: every place leads to an explorer, every explorer to a route, every route to a story and a book.','Un portal hecho para explorar: cada lugar lleva a un explorador, cada explorador a una ruta, cada ruta a una historia y a un libro.','Un portail fait pour explorer : chaque lieu mène à un explorateur, chaque explorateur à une route, chaque route à une histoire et à un livre.'],
+'done':['Chegou o dia: o novo portal da WAS está no ar.','The day has come: the new WAS website is live.','Llegó el día: el nuevo portal de la WAS ya está en línea.','Le jour est arrivé : le nouveau portail de la WAS est en ligne.'],
 'lead':['Em 2026, a World Adventure Society celebra 10 anos de atividade. Para fechar essa primeira década, um presente para quem vive a aventura: o novo portal da WAS abre em 31 de dezembro, às 23h59 UTC (20h59 em Belo Horizonte). Mapas, exploradores, destinos, reportagens, notícias, livros e filmes, em quatro idiomas.',
  'In 2026, the World Adventure Society celebrates 10 years of activity. To close this first decade, a gift for everyone who lives for adventure: the new WAS website opens on December 31, at 23:59 UTC (8:59 PM in Belo Horizonte). Maps, explorers, destinations, feature stories, news, books and films, in four languages.',
  'En 2026, la World Adventure Society celebra 10 años de actividad. Para cerrar esta primera década, un regalo para quienes viven la aventura: el nuevo portal de la WAS abre el 31 de diciembre, a las 23:59 UTC (20:59 en Belo Horizonte). Mapas, exploradores, destinos, reportajes, noticias, libros y películas, en cuatro idiomas.',
@@ -241,6 +244,7 @@ sub("var b=e.target.querySelector('[data-n]');if(b)countUp(b)","var b=e.target.q
 a=tail.index("root.querySelectorAll('.wt-scr.sc img')"); b=tail.index('\n',a); tail=tail[:a]+"root.querySelectorAll('.wt-scr.sc img').forEach(function(im){function f(){if(im.clientHeight)im.style.setProperty('--d',Math.min(0,im.parentNode.clientHeight-im.clientHeight)+'px')}if(im.complete)f();im.addEventListener('load',f);addEventListener('resize',f)});"+tail[b:]
 # formulário: telefone opcional e autorização do WhatsApp
 sub("ok.hidden=true;er.hidden=true;bt.disabled=true;","""var tel=f.elements['Telefone'].value.trim(),wa=f.elements['WhatsApp'].checked,dg=tel.replace(/\\D/g,'');
+if(L==0&&tel&&!/^(\\+|00)/.test(tel)&&/^0?[1-9]\\d{9,10}$/.test(dg)){tel='+55 '+dg.replace(/^0/,'');dg=tel.replace(/\\D/g,'');f.elements['Telefone'].value=tel}
 if(tel&&(dg.length<8||dg.length>15||!/^(\\+|00)/.test(tel))){er.textContent=x(T.ftx);er.hidden=false;f.elements['Telefone'].focus();return}
 if(tel&&!wa){er.textContent=x(T.fwx);er.hidden=false;f.elements['WhatsApp'].focus();return}er.textContent=x(T.fer);
 ok.hidden=true;er.hidden=true;bt.disabled=true;""")
@@ -275,6 +279,7 @@ css+="""
 @media (max-width:1199px){.wt-mgrid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:991px){.wt-mgrid{grid-template-columns:repeat(2,1fr)}.wt-numsin{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:767px){.wt-herocred{font-size:11px}.wt-rfig figcaption,.wt-p figcaption,.wt-rc p,.wt-bk figcaption{font-size:11px}.wt-m{padding:18px 14px 20px}.wt-m h3{font-size:17px}.wt-m p{font-size:15px}.wt-m svg{width:32px;height:32px}.wt-lg a{padding:10px 14px;font-size:13px}}
+@media (max-width:991px){.wt-row{gap:22px}.wt-rtx{padding-top:4px}}
 @media (max-width:480px){.wt-mgrid{gap:10px}}
 """
 B0='https://was-mapa-dados.albertoandrich.workers.dev/v1/'

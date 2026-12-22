@@ -171,4 +171,5 @@ html,body{background:#000!important;margin:0}
 @media (max-width:1199px){.wt-mgrid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:991px){.wt-mgrid{grid-template-columns:repeat(2,1fr)}.wt-numsin{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:767px){.wt-herocred{font-size:11px}.wt-rfig figcaption,.wt-p figcaption,.wt-rc p,.wt-bk figcaption{font-size:11px}.wt-m{padding:18px 14px 20px}.wt-m h3{font-size:17px}.wt-m p{font-size:15px}.wt-m svg{width:32px;height:32px}.wt-lg a{padding:10px 14px;font-size:13px}}
+@media (max-width:991px){.wt-row{gap:22px}.wt-rtx{padding-top:4px}}
 @media (max-width:480px){.wt-mgrid{gap:10px}}
