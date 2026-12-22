@@ -2,3 +2,5 @@ lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
 novas: 0 prontas: 696 erros: 0
+lista: 0; faltam: 0
+novas: 0 prontas: 696 erros: 0
