@@ -28,10 +28,11 @@
 "y": 0
 },
 {
-"k": "aventureiro",
-"u": "/aventureiros-e-exploradores/beto-pandiani",
+"k": "andrich",
+"u": "/aventureiros-e-exploradores/al-andrich",
 "h": 2400,
-"y": 0
+"y": 0,
+"espera": 9000
 },
 {
 "k": "reportagem",
