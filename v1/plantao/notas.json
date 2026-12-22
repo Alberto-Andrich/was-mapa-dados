@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-22T12:10+00:00",
+ "atualizado": "2026-12-22T12:20+00:00",
  "notas": [
   {
    "id": "h-hayden-1887",
@@ -87,6 +87,49 @@
       "L’itinéraire a traversé des rivières isolées, le lac Supérieur et un long tronçon à contre-courant sur la rivière de la Paix, avec des portages allant jusqu’à 18 km. ExplorersWeb a classé la traversée parmi les 10 grandes expéditions de 2026."
      ],
      "alt": "Image d’illustration d’un canot sur une rivière canadienne"
+    }
+   }
+  },
+  {
+   "id": "6c2d31b95e",
+   "cat": "espaco",
+   "fonte": "NASA APOD",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-22T05:05:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Estrelas “dançam e cantam” com os dados da sonda Gaia",
+     "resumo": [
+      "Um vídeo feito com dados da sonda Gaia, da ESA, mostra o movimento de 8.000 estrelas escolhidas ao acaso entre 2014 e 2020, ampliado mais de 100 mil vezes. Em 11 anos de missão, a Gaia mediu a posição de bilhões de objetos no céu.",
+      "O vídeo mostra o movimento real das estrelas pela Via Láctea e o “rodopio” aparente causado pela órbita da Terra e da Gaia em volta do Sol, a paralaxe. Para as 100 estrelas mais brilhantes, esses movimentos viram som. Animação e sonificação de Valentin Reichel."
+     ],
+     "alt": "Imagem ilustrativa da sonda Gaia"
+    },
+    "en": {
+     "titulo": "Stars “dance and sing” with data from Gaia",
+     "resumo": [
+      "A video made from data from ESA’s Gaia spacecraft shows the motion of 8,000 randomly chosen stars between 2014 and 2020, amplified more than 100,000 times. Over its 11-year mission, Gaia measured the positions of billions of objects in the sky.",
+      "It shows the stars’ real motion through the Milky Way and the apparent “twirl” caused by Earth and Gaia orbiting the Sun, known as parallax. For the 100 brightest stars, these motions are turned into sound. Animation and sonification by Valentin Reichel."
+     ],
+     "alt": "Illustrative image of the Gaia spacecraft"
+    },
+    "es": {
+     "titulo": "Las estrellas “bailan y cantan” con los datos de Gaia",
+     "resumo": [
+      "Un vídeo hecho con datos de la sonda Gaia, de la ESA, muestra el movimiento de 8.000 estrellas elegidas al azar entre 2014 y 2020, ampliado más de 100.000 veces. En 11 años de misión, Gaia midió la posición de miles de millones de objetos del cielo.",
+      "Muestra el movimiento real de las estrellas por la Vía Láctea y el “giro” aparente causado por la órbita de la Tierra y de Gaia alrededor del Sol, la paralaje. Para las 100 estrellas más brillantes, esos movimientos se convierten en sonido. Animación y sonificación de Valentin Reichel."
+     ],
+     "alt": "Imagen ilustrativa de la sonda Gaia"
+    },
+    "fr": {
+     "titulo": "Les étoiles « dansent et chantent » avec les données de Gaia",
+     "resumo": [
+      "Une vidéo réalisée avec les données de la sonde Gaia, de l’ESA, montre le mouvement de 8 000 étoiles choisies au hasard entre 2014 et 2020, amplifié plus de 100 000 fois. En 11 ans de mission, Gaia a mesuré la position de milliards d’objets du ciel.",
+      "On y voit le mouvement réel des étoiles dans la Voie lactée et la « pirouette » apparente due à l’orbite de la Terre et de Gaia autour du Soleil, la parallaxe. Pour les 100 étoiles les plus brillantes, ces mouvements deviennent du son. Animation et sonification de Valentin Reichel."
+     ],
+     "alt": "Image d’illustration de la sonde Gaia"
     }
    }
   },
@@ -225,6 +268,52 @@
    }
   },
   {
+   "id": "9c6d389793",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-21T23:43:48+00:00",
+   "img": "9c6d389793",
+   "img_src": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/msl/2026/curiosity-rover-updates/december/https___mars.nasa.gov_msl-raw-images_proj_msl_redops_ods_surface_sol_05109_opgs_edr_fcam_FRB_851049762EDR_F1271740FHAZ00302M_.JPG?w=1024&h=1024&fit=clip",
+   "img_credito": "Imagem: NASA/JPL-Caltech",
+   "t": {
+    "pt": {
+     "titulo": "Curiosity sobe o “Valle Grande” no inverno de Marte",
+     "resumo": [
+      "O jipe-robô Curiosity continua a subir o “Valle Grande”, na cratera Gale. Com o inverno marciano, a energia é curta, e a equipe priorizou fotografar as camadas de sedimentos, que registram a deposição e a erosão que depois escavou o vale.",
+      "Entre os sóis 5104 e 5110, o robô analisou rochas como “Salmon Arm”, “Spirit Island” e “Pine Marsh” com os instrumentos APXS, MAHLI e o laser do ChemCam, e fez mosaicos com a Mastcam."
+     ],
+     "alt": "Vista da câmera dianteira do Curiosity em Marte, sol 5109"
+    },
+    "en": {
+     "titulo": "Curiosity climbs “Valle Grande” in the Martian winter",
+     "resumo": [
+      "The Curiosity rover keeps climbing “Valle Grande” in Gale crater. With Mars in winter, power is limited, and the team focused on imaging sedimentary layers that record deposition and the later erosion that carved the valley.",
+      "Between sols 5104 and 5110, the rover studied rocks such as “Salmon Arm”, “Spirit Island” and “Pine Marsh” with APXS, MAHLI and the ChemCam laser, and took Mastcam mosaics."
+     ],
+     "alt": "Curiosity front camera view on Mars, sol 5109"
+    },
+    "es": {
+     "titulo": "Curiosity sube el “Valle Grande” en el invierno marciano",
+     "resumo": [
+      "El rover Curiosity sigue subiendo el “Valle Grande”, en el cráter Gale. Con el invierno en Marte, la energía escasea, y el equipo se centró en fotografiar las capas de sedimentos, que registran la deposición y la erosión que luego excavó el valle.",
+      "Entre los soles 5104 y 5110, el robot analizó rocas como “Salmon Arm”, “Spirit Island” y “Pine Marsh” con APXS, MAHLI y el láser de ChemCam, y tomó mosaicos con la Mastcam."
+     ],
+     "alt": "Vista de la cámara delantera de Curiosity en Marte, sol 5109"
+    },
+    "fr": {
+     "titulo": "Curiosity gravit « Valle Grande » en plein hiver martien",
+     "resumo": [
+      "Le rover Curiosity poursuit son ascension de « Valle Grande », dans le cratère Gale. En hiver martien, l’énergie est limitée, et l’équipe a privilégié l’imagerie des couches sédimentaires, qui gardent la trace du dépôt puis de l’érosion qui a creusé la vallée.",
+      "Entre les sols 5104 et 5110, le robot a étudié des roches comme « Salmon Arm », « Spirit Island » et « Pine Marsh » avec APXS, MAHLI et le laser de ChemCam, et réalisé des mosaïques avec la Mastcam."
+     ],
+     "alt": "Vue de la caméra avant de Curiosity sur Mars, sol 5109"
+    }
+   }
+  },
+  {
    "id": "bd01c2ae58",
    "cat": "espaco",
    "fonte": "NASA",
@@ -314,6 +403,52 @@
    }
   },
   {
+   "id": "9c60b82d89",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-21T19:56:24+00:00",
+   "img": "9c60b82d89",
+   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg",
+   "img_credito": "Foto: NASA/John Kraus",
+   "t": {
+    "pt": {
+     "titulo": "Primeiro foguete Super Heavy na Flórida segue para a plataforma",
+     "resumo": [
+      "Em 17 de dezembro, o Super Heavy Booster 24, da SpaceX, foi levado ao Complexo de Lançamento 39A, no Centro Espacial Kennedy. É o primeiro propulsor desse tipo a chegar à Flórida.",
+      "Ele passará por testes antes do primeiro lançamento da Starship a partir do Kennedy. A Starship vai apoiar o programa Artemis, da NASA, incluindo a missão de demonstração Artemis III e futuros pousos tripulados na Lua."
+     ],
+     "alt": "Propulsor Super Heavy da SpaceX sendo transportado no Centro Espacial Kennedy"
+    },
+    "en": {
+     "titulo": "First Super Heavy booster in Florida rolls to the pad",
+     "resumo": [
+      "On 17 December, SpaceX’s Super Heavy Booster 24 was moved to Launch Complex 39A at Kennedy Space Center. It is the first booster of its kind to arrive in Florida.",
+      "It will undergo testing ahead of the first Starship launch from Kennedy. Starship will support NASA’s Artemis programme, including the Artemis III demonstration mission and future crewed Moon landings."
+     ],
+     "alt": "SpaceX Super Heavy booster being transported at Kennedy Space Center"
+    },
+    "es": {
+     "titulo": "El primer cohete Super Heavy en Florida avanza hacia la plataforma",
+     "resumo": [
+      "El 17 de diciembre, el Super Heavy Booster 24 de SpaceX fue trasladado al Complejo de Lanzamiento 39A del Centro Espacial Kennedy. Es el primer propulsor de este tipo que llega a Florida.",
+      "Pasará por pruebas antes del primer lanzamiento de Starship desde Kennedy. Starship apoyará el programa Artemis de la NASA, incluida la misión de demostración Artemis III y futuros alunizajes tripulados."
+     ],
+     "alt": "Propulsor Super Heavy de SpaceX durante su traslado en el Centro Espacial Kennedy"
+    },
+    "fr": {
+     "titulo": "Le premier propulseur Super Heavy de Floride rejoint le pas de tir",
+     "resumo": [
+      "Le 17 décembre, le Super Heavy Booster 24 de SpaceX a été transporté vers le complexe de lancement 39A du Centre spatial Kennedy. C’est le premier propulseur de ce type à arriver en Floride.",
+      "Il subira des essais avant le premier lancement de Starship depuis Kennedy. Starship soutiendra le programme Artemis de la NASA, dont la mission de démonstration Artemis III et de futurs alunissages habités."
+     ],
+     "alt": "Propulseur Super Heavy de SpaceX transporté au Centre spatial Kennedy"
+    }
+   }
+  },
+  {
    "id": "187348d20a",
    "cat": "terra",
    "fonte": "Mongabay",
@@ -353,6 +488,49 @@
       "Son corps mesure environ 7,6 cm. L’imagerie 3D aux rayons X des crânes et l’analyse de l’ADN ont montré qu’il s’agit d’une espèce nouvelle. Le précédent mammifère terrestre nouveau des États-Unis était une souris du Texas, en 1938. L’étude est parue dans le Journal of Mammalogy."
      ],
      "alt": "Image d’illustration : une musaraigne du genre Sorex"
+    }
+   }
+  },
+  {
+   "id": "42169fb50a",
+   "cat": "terra",
+   "fonte": "Mongabay",
+   "link": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
+   "lic": "cc-by-nd",
+   "lang_fonte": "en",
+   "data": "2026-12-21T18:53:54+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Passarinho “brujo” se recupera em Galápagos",
+     "resumo": [
+      "O papa-moscas brujo (Pyrocephalus nanus), ave que só existe em Galápagos, tinha cerca de 30 indivíduos na ilha Santa Cruz em 2016. Hoje são quase 100, segundo a Fundação Charles Darwin.",
+      "A ave resiste em 19 hectares de floresta de Scalesia restaurada. Contra a mosca invasora Philornis downsi, cujas larvas atacam os filhotes, os cientistas deixam material de ninho tratado com inseticida perto dos territórios. A temporada de 2026 foi a melhor já registrada, com 57 filhotes que deixaram o ninho."
+     ],
+     "alt": "Imagem ilustrativa do papa-moscas de Galápagos"
+    },
+    "en": {
+     "titulo": "Galápagos “brujo” flycatcher is bouncing back",
+     "resumo": [
+      "The brujo flycatcher (Pyrocephalus nanus), a bird found only in the Galápagos, numbered about 30 on Santa Cruz Island in 2016. There are now almost 100, according to the Charles Darwin Foundation.",
+      "It survives in 19 hectares of restored Scalesia forest. To fight the invasive Philornis downsi fly, whose larvae attack chicks, scientists leave insecticide-treated nesting material near territories. The 2026 season was the best on record, with 57 fledglings."
+     ],
+     "alt": "Illustrative image of the Galápagos flycatcher"
+    },
+    "es": {
+     "titulo": "El mosquero “brujo” de Galápagos se recupera",
+     "resumo": [
+      "El mosquero brujo (Pyrocephalus nanus), ave que solo vive en Galápagos, tenía unos 30 individuos en la isla Santa Cruz en 2016. Hoy son casi 100, según la Fundación Charles Darwin.",
+      "Sobrevive en 19 hectáreas de bosque de Scalesia restaurado. Contra la mosca invasora Philornis downsi, cuyas larvas atacan a los polluelos, los científicos dejan material de nido tratado con insecticida cerca de los territorios. La temporada de 2026 fue la mejor registrada, con 57 volantones."
+     ],
+     "alt": "Imagen ilustrativa del mosquero de Galápagos"
+    },
+    "fr": {
+     "titulo": "Le moucherolle « brujo » des Galápagos se rétablit",
+     "resumo": [
+      "Le moucherolle brujo (Pyrocephalus nanus), oiseau qui ne vit qu’aux Galápagos, comptait environ 30 individus sur l’île Santa Cruz en 2016. Ils sont près de 100 aujourd’hui, selon la Fondation Charles Darwin.",
+      "Il survit dans 19 hectares de forêt de Scalesia restaurée. Contre la mouche invasive Philornis downsi, dont les larves s’attaquent aux oisillons, les scientifiques déposent près des territoires des matériaux de nid traités à l’insecticide. La saison 2026 a été la meilleure jamais enregistrée, avec 57 jeunes à l’envol."
+     ],
+     "alt": "Image d’illustration du moucherolle des Galápagos"
     }
    }
   },
@@ -494,6 +672,49 @@
    "img": "7d18bd3a05",
    "img_src": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1920&fm=jpg",
    "img_credito": "Ilustração: NASA, ESA, CSA, Ralf Crawford (STScI)"
+  },
+  {
+   "id": "53219799b9",
+   "cat": "ciencia",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261218015837.htm",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-21T13:00:53+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Verme descarta 61% do próprio DNA ao se desenvolver",
+     "resumo": [
+      "O nematoide Auanema rhodense apaga cerca de 61% do seu DNA no embrião. Só duas células, as que darão origem a óvulos e espermatozoides, guardam o genoma inteiro: cerca de 180 milhões de letras, contra 60 milhões no resto do corpo.",
+      "O DNA é cortado em 28 pontos, e os sete cromossomos viram 14. O material descartado é quase todo repetitivo, com cerca de 3% dos genes. O estudo, das universidades de Warwick e Stanford e do Instituto Wellcome Sanger, saiu na revista PNAS."
+     ],
+     "alt": "Imagem ilustrativa de nematoide ao microscópio"
+    },
+    "en": {
+     "titulo": "Worm discards 61% of its own DNA as it develops",
+     "resumo": [
+      "The nematode Auanema rhodense deletes about 61% of its DNA in the embryo. Only two cells, those that will become eggs and sperm, keep the whole genome: about 180 million letters, against 60 million in the rest of the body.",
+      "The DNA is cut at 28 points, turning seven chromosomes into 14. The discarded material is mostly repetitive, with about 3% of the genes. The study, by the universities of Warwick and Stanford and the Wellcome Sanger Institute, appeared in PNAS."
+     ],
+     "alt": "Illustrative image of a nematode under the microscope"
+    },
+    "es": {
+     "titulo": "Un gusano descarta el 61% de su propio ADN al desarrollarse",
+     "resumo": [
+      "El nematodo Auanema rhodense borra cerca del 61% de su ADN en el embrión. Solo dos células, las que darán origen a óvulos y espermatozoides, conservan el genoma completo: unos 180 millones de letras, frente a 60 millones en el resto del cuerpo.",
+      "El ADN se corta en 28 puntos y los siete cromosomas pasan a ser 14. El material descartado es casi todo repetitivo, con un 3% de los genes. El estudio, de las universidades de Warwick y Stanford y del Instituto Wellcome Sanger, salió en la revista PNAS."
+     ],
+     "alt": "Imagen ilustrativa de un nematodo al microscopio"
+    },
+    "fr": {
+     "titulo": "Un ver se débarrasse de 61 % de son propre ADN",
+     "resumo": [
+      "Le nématode Auanema rhodense élimine environ 61 % de son ADN chez l’embryon. Seules deux cellules, celles qui donneront ovules et spermatozoïdes, gardent le génome entier : environ 180 millions de lettres, contre 60 millions dans le reste du corps.",
+      "L’ADN est coupé en 28 points et les sept chromosomes deviennent 14. Le matériel éliminé est surtout répétitif, avec environ 3 % des gènes. L’étude, des universités de Warwick et Stanford et du Wellcome Sanger Institute, est parue dans PNAS."
+     ],
+     "alt": "Image d’illustration d’un nématode au microscope"
+    }
+   }
   },
   {
    "id": "eb4bb863cf",
