@@ -61,62 +61,8 @@
  },
  "187348d20a": {
   "termo": "Sorex shrew",
-  "candidatas": [
-   {
-    "titulo": "File:Sorex cinereus, Harwich, Chatham, Ontario, Canada 1 (crop).jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sorex_cinereus%2C_Harwich%2C_Chatham%2C_Ontario%2C_Canada_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Sorex_cinereus,_Harwich,_Chatham,_Ontario,_Canada_1_(crop).jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Original: rpoort; this edit: MPF",
-    "w": 1500,
-    "h": 1000
-   },
-   {
-    "titulo": "File:Sorex cinereus, Billings National Historical Park, Woodstock, Vermont, USA 1 (crop).jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Sorex_cinereus%2C_Billings_National_Historical_Park%2C_Woodstock%2C_Vermont%2C_USA_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Sorex_cinereus,_Billings_National_Historical_Park,_Woodstock,_Vermont,_USA_1_(crop).jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Original: er-birds; this edit: MPF",
-    "w": 1500,
-    "h": 1000
-   },
-   {
-    "titulo": "File:Common Shrew - Sorex araneus - geograph.org.uk - 6913050.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg/1920px-Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg",
-    "lic": "CC BY-SA 2.0",
-    "autor": "M J Richardson",
-    "w": 4635,
-    "h": 3478
-   },
-   {
-    "titulo": "File:Common Shrew - Sorex araneus - geograph.org.uk - 6914485.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg/1920px-Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg",
-    "lic": "CC BY-SA 2.0",
-    "autor": "M J Richardson",
-    "w": 3321,
-    "h": 2490
-   }
-  ],
-  "recusadas": [
-   [
-    "File:Common Shrew or Eurasian Shrew (Sorex araneus) - geograph.org.uk - 1368508.jpg",
-    "largura 640"
-   ],
-   [
-    "File:Found dead, common shrew (Sorex aranaeus) - geograph.org.uk - 1368889.jpg",
-    "largura 640"
-   ],
-   [
-    "File:Sorex vagrans.jpg",
-    "largura 814"
-   ],
-   [
-    "File:Sorex minutus.jpg",
-    "largura 800"
-   ]
-  ]
+  "candidatas": [],
+  "recusadas": []
  },
  "42169fb50a": {
   "termo": "File:LosGemelos.jpg",
@@ -197,71 +143,19 @@
   ]
  },
  "53219799b9": {
-  "termo": "nematode microscope",
+  "termo": "File:Adult Caenorhabditis elegans.jpg",
   "candidatas": [
    {
-    "titulo": "File:Nematode Steinernema feltiae.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/27/Nematode_Steinernema_feltiae.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Nematode_Steinernema_feltiae.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Dirk8B",
-    "w": 1591,
-    "h": 589
-   },
-   {
-    "titulo": "File:An omnivorous nematode in the laboratory.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/An_omnivorous_nematode_in_the_laboratory.jpg/1920px-An_omnivorous_nematode_in_the_laboratory.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:An_omnivorous_nematode_in_the_laboratory.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Sharadch",
-    "w": 6016,
-    "h": 4000
-   },
-   {
-    "titulo": "File:Ancylostoma duodenale female, Under microscope 2024.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Ancylostoma_duodenale_female%2C_Under_microscope_2024.jpg/1920px-Ancylostoma_duodenale_female%2C_Under_microscope_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Ancylostoma_duodenale_female,_Under_microscope_2024.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Nour Dawod",
-    "w": 3060,
-    "h": 4080
-   },
-   {
-    "titulo": "File:Ascaris female 200x section.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Ascaris_female_200x_section.jpg/1920px-Ascaris_female_200x_section.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Ascaris_female_200x_section.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Massimo brizzi",
-    "w": 6405,
-    "h": 4320
+    "titulo": "File:Adult Caenorhabditis elegans.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Adult_Caenorhabditis_elegans.jpg/1920px-Adult_Caenorhabditis_elegans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Adult_Caenorhabditis_elegans.jpg",
+    "lic": "CC BY-SA 2.5",
+    "autor": "The original uploader was Kbradnam at English Wikipedia. (Original text: Zeynep ",
+    "w": 6424,
+    "h": 2113
    }
   ],
-  "recusadas": [
-   [
-    "File:Huffmanela hamo egg - microscope line drawing.png",
-    "largura 982"
-   ],
-   [
-    "File:Nematode Caenorhabditis Elegans (cropped).jpg",
-    "largura 980"
-   ],
-   [
-    "File:Helicotylenchus-dihystera-females-light-microscope-photographs-a-Infected-Ficus.png",
-    "largura 850"
-   ],
-   [
-    "File:ATE Conference and nematodes (10679088384).jpg",
-    "largura 599"
-   ],
-   [
-    "File:Head end of female Skrjabinema ovis nematodes obtained from domestic sheep.jpg",
-    "largura 460"
-   ],
-   [
-    "File:Posterior end of male Baruscapillaria anseris nematodes obtained from domestic goose.jpg",
-    "largura 788"
-   ]
-  ]
+  "recusadas": []
  },
  "eb4bb863cf": {
   "termo": "File:Humpback whale surfacing off Arraial do Cabo, Brazil.jpg",
