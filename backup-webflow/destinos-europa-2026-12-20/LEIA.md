@@ -253,3 +253,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e95 · Vulcões de lama de Gobustan (AZ), 2026-12-22
 - Item `6b2a362d0a68634780267fb3`, slug `gobustan-mud-volcanoes`, fila `e95-gobustan-lama.json`, alerta `az`, atlas-rascunho. Foto `Bala Bahar Mud Volcano 1. Photo by Uzeyir Mikayilov.jpg`, Uzeyir Mikayilov, CC BY-SA 4.0; chave `Bala_Bahar_Mud_Volcano_1__Photo_by_Uzeyir_Mikayilov-2c7dd5c1`.
+
+## e96 · Sundarbans (BD), 2026-12-22
+- Item `6b2a37a50e9b286455686f85`, slug `sundarbans-bangladesh`, fila `e96-sundarbans.json`, alerta `bd`, atlas-rascunho. Foto `Beauty of Sundarban Mangrove.jpg`, MD Sajjad Hossain, CC0; chave `Beauty_of_Sundarban_Mangrove-eeb87ce7`.

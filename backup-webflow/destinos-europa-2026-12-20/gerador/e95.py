@@ -1,4 +1,4 @@
-# Azerbaijão: vulcões de lama de Gobustan (transcontinental), chat 72, 22/12/2026. EUA nível 3 (5/3/2026).
+# Azerbaijão: vulcões de lama de Gobustan (transcontinental), chat 72, 22/12/2026. EUA nível 3 (28/4/2026).
 D = dict(
  data='2026-12-22', slug='gobustan-mud-volcanoes', cc='AZ', geo=(39.9960, 49.4030), key='Bala_Bahar_Mud_Volcano_1__Photo_by_Uzeyir_Mikayilov-2c7dd5c1',
  continente='0a3cdd631394d6dfc8e90c02ad27061a',
@@ -16,10 +16,10 @@ D = dict(
 )
 SRC = [
  ('https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/azerbaijan-travel-advisory.html', {
-  'pt': 'Departamento de Estado dos EUA: aviso de viagem para o Azerbaijão, nível 3 (5/3/2026), consultado em 22/12/2026',
-  'en': 'U.S. Department of State: travel advisory for Azerbaijan, level 3 (5/3/2026), checked on 22/12/2026',
-  'es': 'Departamento de Estado de EE. UU.: aviso de viaje para Azerbaiyán, nivel 3 (5/3/2026), consultado el 22/12/2026',
-  'fr': 'Département d’État des États-Unis : avis aux voyageurs pour l’Azerbaïdjan, niveau 3 (5/3/2026), consulté le 22/12/2026'}),
+  'pt': 'Departamento de Estado dos EUA: aviso de viagem para o Azerbaijão, nível 3 (28/4/2026), consultado em 22/12/2026',
+  'en': 'U.S. Department of State: travel advisory for Azerbaijan, level 3 (28/4/2026), checked on 22/12/2026',
+  'es': 'Departamento de Estado de EE. UU.: aviso de viaje para Azerbaiyán, nivel 3 (28/4/2026), consultado el 22/12/2026',
+  'fr': 'Département d’État des États-Unis : avis aux voyageurs pour l’Azerbaïdjan, niveau 3 (28/4/2026), consulté le 22/12/2026'}),
  ('https://www.gov.uk/foreign-travel-advice/azerbaijan', {
   'pt': 'Governo do Reino Unido (FCDO): aviso de viagem para o Azerbaijão', 'en': 'UK Government (FCDO): Azerbaijan travel advice',
   'es': 'Gobierno del Reino Unido (FCDO): aviso de viaje para Azerbaiyán', 'fr': 'Gouvernement du Royaume-Uni (FCDO) : conseils aux voyageurs pour l’Azerbaïdjan'}),
