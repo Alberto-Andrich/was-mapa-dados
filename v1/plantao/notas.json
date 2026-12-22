@@ -505,7 +505,11 @@
      ],
      "alt": "Image d’illustration : une musaraigne du genre Sorex"
     }
-   }
+   },
+   "img": "187348d20a",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sorex_cinereus%2C_Harwich%2C_Chatham%2C_Ontario%2C_Canada_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_ilustr": true,
+   "img_credito": "Original: rpoort; this edit: MPF, Wikimedia Commons, CC BY 4.0"
   },
   {
    "id": "42169fb50a",
@@ -595,11 +599,7 @@
      ],
      "alt": "Image d’illustration : l’Everest"
     }
-   },
-   "img": "98fc9243c5",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
+   }
   },
   {
    "id": "c2511438a5",
@@ -2248,7 +2248,11 @@
      ],
      "alt": "Image d’illustration de la salle de contrôle de mission de la NASA à Houston"
     }
-   }
+   },
+   "img": "717fa5069c",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg/1920px-Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Adam Cuerden, Wikimedia Commons, Public domain"
   },
   {
    "id": "a9d5510134",
@@ -2291,7 +2295,11 @@
      ],
      "alt": "Image d’illustration de l’archipel de Bazaruto, au Mozambique"
     }
-   }
+   },
+   "img": "a9d5510134",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bazaruto-Island-2009.jpg/1920px-Bazaruto-Island-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Bjørn Christian Tørrissen, Wikimedia Commons, CC BY-SA 3.0"
   },
   {
    "id": "b88b9ccb04",
@@ -2377,11 +2385,7 @@
      ],
      "alt": "Image d’illustration d’un moineau friquet"
     }
-   },
-   "img": "1b13cff698",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Passer_montanus_malaccensis_%40_Kuala_Lumpur%2C_Malaysia_%281%29.jpg/1920px-Passer_montanus_malaccensis_%40_Kuala_Lumpur%2C_Malaysia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Peter P. Othagoer, Wikimedia Commons, CC BY 4.0"
+   }
   }
  ]
 }
