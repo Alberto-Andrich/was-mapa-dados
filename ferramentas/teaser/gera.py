@@ -1,7 +1,7 @@
 # Gera v1/teaser/teaser-<V>.js e .css e o HTML da página do teaser, a partir da versão 2.0.12 (backup) e dos dados daqui.
 # Uso: python3 ferramentas/teaser/gera.py   (nunca regravar uma versão já publicada: suba V)
 import json,os,re
-V='3.0.0'; TELAS='5'
+V='3.0.1'; TELAS='5'
 BK='backup-webflow/teaser-3.0.0-2026-12-22/'
 old=open(BK+'6b166d9d3d7daba1067adc15_wasteaser-2.0.12.js').read()
 css=open(BK+'6b166d9dcb69bc08eacc6451_wasteaser-2.0.9.css').read()
@@ -261,6 +261,7 @@ CR="var CRM="+J(['Imagem: Mapa da aventura, World Adventure Society.','Image: Ad
 tela=old[old.index('var TELA='):old.index('var N=')]
 js=head+mid+t+tela+'var N='+J(N)+';\n'+Fjs+'var P='+J(P).replace('],["','],\n["')+';\n'+M+r+SH+CR+'var HF='+J(hero)+';\n'+TL+BKC+tail
 js=js.replace("function wc(a)","function wc_(a)") if 'wc(' not in js.replace('function wc(a)','') else js
+js=js.replace('<figcaption>','<div class="wt-fc">').replace('</figcaption>','</div>') # o script de legendas do site alinha todo figcaption; aqui não
 assert 'website-files' not in js, re.findall(r'.{40}website-files.{60}',js)
 assert not re.search(r"\bC[12]\+",js), re.findall(r".{30}\bC[12]\+.{40}",js)
 css+="""
@@ -282,6 +283,7 @@ css+="""
 @media (max-width:991px){.wt-row{gap:22px}.wt-rtx{padding-top:4px}}
 @media (max-width:480px){.wt-mgrid{gap:10px}}
 """
+css=css.replace('figcaption','.wt-fc')
 B0='https://was-mapa-dados.albertoandrich.workers.dev/v1/'
 LG1=B0+'teaser/img/5d1fe4f5946d402d7b64eafc_logo_WAS_WEBCLIP_WEBFLOW-480.webp'; LG2=B0+'teaser/img/5cb5ef6c6cf2f5ca394d36e0_logo_WAS_2-B-480.webp'
 foot=open(BK+'footer.html').read(); hd=open(BK+'head.html').read()
@@ -304,6 +306,7 @@ for k in('h1','lead','h2','hx','hsv','hac','he','h3'): foot=re.sub(r'(<(h1|h2|p)
 foot=re.sub(r'<script src="[^"]*wasteaser[^"]*"></script>',f'<script src="{B0}teaser/teaser-{V}.js"></script>',foot)
 hd=re.sub(r'<link rel="preload"[^>]*>',f'<link rel="preload" as="image" href="{B0}home/mapa-capa-v2-1600.webp" media="(max-width:850px)">\n<link rel="preload" as="image" href="{B0}home/mapa-capa-v2-2400.webp" media="(min-width:851px)">',hd)
 hd=re.sub(r'https://[^"]*wasteaser-2\.0\.9\.css',f'{B0}teaser/teaser-{V}.css',hd)
+hd+="\n<script>/* teaser sempre escuro, qualquer que seja o tema do aparelho */(function(){var H=document.documentElement;function e(){if(H.getAttribute('data-tema')!=='escuro')H.setAttribute('data-tema','escuro')}e();new MutationObserver(e).observe(H,{attributes:true,attributeFilter:['data-tema']})})()</script>"
 assert 'website-files' not in foot+hd
 open(f'v1/teaser/teaser-{V}.js','w').write(js); open(f'v1/teaser/teaser-{V}.css','w').write(css)
 open(f'ferramentas/teaser/head-{V}.html','w').write(hd); open(f'ferramentas/teaser/footer-{V}.html','w').write(foot)
