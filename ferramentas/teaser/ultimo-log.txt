@@ -1,13 +1,53 @@
-v1/teaser/telas-3/mapa-pt.webp (1000, 625) 61 KB
-v1/teaser/telas-3/explorador-pt.webp (1000, 1875) 107 KB
-v1/teaser/telas-3/aventureiro-pt.webp (1000, 1875) 116 KB
-v1/teaser/telas-3/reportagem-pt.webp (1000, 1875) 156 KB
-v1/teaser/telas-3/destino-pt.webp (1000, 1875) 123 KB
-v1/teaser/telas-3/livros-pt.webp (1000, 1562) 108 KB
-v1/teaser/telas-3/radar-pt.webp (1000, 1719) 119 KB
-v1/teaser/telas-3/plantao-pt.webp (1000, 1719) 175 KB
-v1/teaser/telas-3/alerta-pt.webp (1000, 1719) 108 KB
-v1/teaser/telas-3/burocracia-pt.webp (1000, 1719) 129 KB
-v1/teaser/telas-3/jornais-pt.webp (1000, 1719) 152 KB
-v1/teaser/telas-3/filmes-pt.webp (1000, 1719) 74 KB
-Webflow, soma dos content-length: 13.9 MB
+tutorial: fechou
+v1/teaser/telas-4/mapa-pt.webp (1000, 625) 104 KB
+v1/teaser/telas-4/explorador-pt.webp (1000, 1875) 111 KB
+v1/teaser/telas-4/aventureiro-pt.webp (1000, 1875) 120 KB
+v1/teaser/telas-4/reportagem-pt.webp (1000, 1875) 156 KB
+v1/teaser/telas-4/destino-pt.webp (1000, 1875) 131 KB
+v1/teaser/telas-4/livros-pt.webp (1000, 1562) 122 KB
+v1/teaser/telas-4/radar-pt.webp (1000, 1719) 134 KB
+v1/teaser/telas-4/plantao-pt.webp (1000, 1719) 188 KB
+v1/teaser/telas-4/alerta-pt.webp (1000, 1719) 129 KB
+v1/teaser/telas-4/burocracia-pt.webp (1000, 1641) 134 KB
+v1/teaser/telas-4/jornais-pt.webp (1000, 1797) 175 KB
+v1/teaser/telas-4/filmes-pt.webp (1000, 1875) 105 KB
+tutorial: fechou
+v1/teaser/telas-4/mapa-en.webp (1000, 625) 103 KB
+v1/teaser/telas-4/explorador-en.webp (1000, 1875) 111 KB
+v1/teaser/telas-4/aventureiro-en.webp (1000, 1875) 119 KB
+v1/teaser/telas-4/reportagem-en.webp (1000, 1875) 152 KB
+v1/teaser/telas-4/destino-en.webp (1000, 1875) 130 KB
+v1/teaser/telas-4/livros-en.webp (1000, 1562) 116 KB
+v1/teaser/telas-4/radar-en.webp (1000, 1719) 130 KB
+v1/teaser/telas-4/plantao-en.webp (1000, 1719) 181 KB
+v1/teaser/telas-4/alerta-en.webp (1000, 1719) 130 KB
+v1/teaser/telas-4/burocracia-en.webp (1000, 1641) 132 KB
+v1/teaser/telas-4/jornais-en.webp (1000, 1797) 174 KB
+v1/teaser/telas-4/filmes-en.webp (1000, 1875) 105 KB
+tutorial: fechou
+v1/teaser/telas-4/mapa-es.webp (1000, 625) 104 KB
+v1/teaser/telas-4/explorador-es.webp (1000, 1875) 113 KB
+v1/teaser/telas-4/aventureiro-es.webp (1000, 1875) 120 KB
+v1/teaser/telas-4/reportagem-es.webp (1000, 1875) 156 KB
+v1/teaser/telas-4/destino-es.webp (1000, 1875) 133 KB
+v1/teaser/telas-4/livros-es.webp (1000, 1562) 117 KB
+v1/teaser/telas-4/radar-es.webp (1000, 1719) 135 KB
+v1/teaser/telas-4/plantao-es.webp (1000, 1719) 183 KB
+v1/teaser/telas-4/alerta-es.webp (1000, 1719) 126 KB
+v1/teaser/telas-4/burocracia-es.webp (1000, 1641) 131 KB
+v1/teaser/telas-4/jornais-es.webp (1000, 1797) 178 KB
+v1/teaser/telas-4/filmes-es.webp (1000, 1875) 111 KB
+tutorial: fechou
+v1/teaser/telas-4/mapa-fr.webp (1000, 625) 96 KB
+v1/teaser/telas-4/explorador-fr.webp (1000, 1875) 114 KB
+v1/teaser/telas-4/aventureiro-fr.webp (1000, 1875) 120 KB
+v1/teaser/telas-4/reportagem-fr.webp (1000, 1875) 160 KB
+v1/teaser/telas-4/destino-fr.webp (1000, 1875) 131 KB
+v1/teaser/telas-4/livros-fr.webp (1000, 1562) 7 KB
+v1/teaser/telas-4/radar-fr.webp (1000, 1719) 130 KB
+v1/teaser/telas-4/plantao-fr.webp (1000, 1719) 182 KB
+v1/teaser/telas-4/alerta-fr.webp (1000, 1719) 140 KB
+v1/teaser/telas-4/burocracia-fr.webp (1000, 1641) 133 KB
+v1/teaser/telas-4/jornais-fr.webp (1000, 1797) 174 KB
+v1/teaser/telas-4/filmes-fr.webp (1000, 1875) 107 KB
+Webflow, soma dos content-length: 59.2 MB
