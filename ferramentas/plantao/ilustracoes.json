@@ -61,62 +61,8 @@
  },
  "187348d20a": {
   "termo": "Sorex shrew",
-  "candidatas": [
-   {
-    "titulo": "File:Sorex cinereus, Harwich, Chatham, Ontario, Canada 1 (crop).jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sorex_cinereus%2C_Harwich%2C_Chatham%2C_Ontario%2C_Canada_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Sorex_cinereus,_Harwich,_Chatham,_Ontario,_Canada_1_(crop).jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Original: rpoort; this edit: MPF",
-    "w": 1500,
-    "h": 1000
-   },
-   {
-    "titulo": "File:Sorex cinereus, Billings National Historical Park, Woodstock, Vermont, USA 1 (crop).jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Sorex_cinereus%2C_Billings_National_Historical_Park%2C_Woodstock%2C_Vermont%2C_USA_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Sorex_cinereus,_Billings_National_Historical_Park,_Woodstock,_Vermont,_USA_1_(crop).jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Original: er-birds; this edit: MPF",
-    "w": 1500,
-    "h": 1000
-   },
-   {
-    "titulo": "File:Common Shrew - Sorex araneus - geograph.org.uk - 6913050.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg/1920px-Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg",
-    "lic": "CC BY-SA 2.0",
-    "autor": "M J Richardson",
-    "w": 4635,
-    "h": 3478
-   },
-   {
-    "titulo": "File:Common Shrew - Sorex araneus - geograph.org.uk - 6914485.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg/1920px-Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg",
-    "lic": "CC BY-SA 2.0",
-    "autor": "M J Richardson",
-    "w": 3321,
-    "h": 2490
-   }
-  ],
-  "recusadas": [
-   [
-    "File:Common Shrew or Eurasian Shrew (Sorex araneus) - geograph.org.uk - 1368508.jpg",
-    "largura 640"
-   ],
-   [
-    "File:Found dead, common shrew (Sorex aranaeus) - geograph.org.uk - 1368889.jpg",
-    "largura 640"
-   ],
-   [
-    "File:Sorex vagrans.jpg",
-    "largura 814"
-   ],
-   [
-    "File:Sorex minutus.jpg",
-    "largura 800"
-   ]
-  ]
+  "candidatas": [],
+  "recusadas": []
  },
  "42169fb50a": {
   "termo": "File:LosGemelos.jpg",
@@ -564,7 +510,7 @@
   "recusadas": []
  },
  "717fa5069c": {
-  "termo": "Mission Control Houston",
+  "termo": "File:Eugene F. Kranz at his console at the NASA Mission Control Center.jpg",
   "candidatas": [
    {
     "titulo": "File:Eugene F. Kranz at his console at the NASA Mission Control Center.jpg",
@@ -574,52 +520,12 @@
     "autor": "Adam Cuerden",
     "w": 4108,
     "h": 3253
-   },
-   {
-    "titulo": "File:Roger B. Chaffee at a console in the Mission Control Center, Houston, during the Gemini-Titan 3 flight.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Roger_B._Chaffee_at_a_console_in_the_Mission_Control_Center%2C_Houston%2C_during_the_Gemini-Titan_3_flight.jpg/1920px-Roger_B._Chaffee_at_a_console_in_the_Mission_Control_Center%2C_Houston%2C_during_the_Gemini-Titan_3_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Roger_B._Chaffee_at_a_console_in_the_Mission_Control_Center,_Houston,_during_the_Gemini-Titan_3_flight.jpg",
-    "lic": "Public domain",
-    "autor": "NASA",
-    "w": 4708,
-    "h": 3354
-   },
-   {
-    "titulo": "File:Mission control on flight day 14.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Mission_control_on_flight_day_14.jpg/1920px-Mission_control_on_flight_day_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Mission_control_on_flight_day_14.jpg",
-    "lic": "Public domain",
-    "autor": "Robert Markowitz",
-    "w": 8187,
-    "h": 5458
-   },
-   {
-    "titulo": "File:Christopher Kraft Mission Control Center.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Christopher_Kraft_Mission_Control_Center.jpg/1920px-Christopher_Kraft_Mission_Control_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Christopher_Kraft_Mission_Control_Center.jpg",
-    "lic": "Public domain",
-    "autor": "James Blair",
-    "w": 3000,
-    "h": 2285
    }
   ],
-  "recusadas": [
-   [
-    "File:Buzz in Mission Control - cropped.jpg",
-    "largura 793"
-   ],
-   [
-    "File:Anna Menon at NASA Mission Control Houston Texas to direct ISS US EVA 28.jpg",
-    "largura 798"
-   ],
-   [
-    "File:Mission Control center of NASA.png",
-    "largura 780"
-   ]
-  ]
+  "recusadas": []
  },
  "a9d5510134": {
-  "termo": "Bazaruto",
+  "termo": "File:Bazaruto-Island-2009.jpg",
   "candidatas": [
    {
     "titulo": "File:Bazaruto-Island-2009.jpg",
@@ -629,72 +535,12 @@
     "autor": "Bjørn Christian Tørrissen",
     "w": 3453,
     "h": 2060
-   },
-   {
-    "titulo": "File:Bazaruto-Island-East-Coast-From-South.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Bazaruto-Island-East-Coast-From-South.jpg/1920px-Bazaruto-Island-East-Coast-From-South.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Bazaruto-Island-East-Coast-From-South.jpg",
-    "lic": "CC BY-SA 3.0",
-    "autor": "Bjørn Christian Tørrissen",
-    "w": 3456,
-    "h": 2592
-   },
-   {
-    "titulo": "File:A boat on Bazaruto Island Mozambique.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/A_boat_on_Bazaruto_Island_Mozambique.jpg/1920px-A_boat_on_Bazaruto_Island_Mozambique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:A_boat_on_Bazaruto_Island_Mozambique.jpg",
-    "lic": "CC BY-SA 3.0",
-    "autor": "FrogsLegs71",
-    "w": 12000,
-    "h": 9000
-   },
-   {
-    "titulo": "File:Bazaruto Island Mozambique from air.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Bazaruto_Island_Mozambique_from_air.jpg/1920px-Bazaruto_Island_Mozambique_from_air.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Bazaruto_Island_Mozambique_from_air.jpg",
-    "lic": "CC BY-SA 3.0",
-    "autor": "Tom Corser",
-    "w": 4621,
-    "h": 3461
    }
   ],
-  "recusadas": [
-   [
-    "File:Bazaruto-argipel, a.png",
-    "largura 272"
-   ],
-   [
-    "File:Bazaruto island.jpg",
-    "largura 639"
-   ],
-   [
-    "File:Bazaruto Archipelago National Park, Mozambique.jpg",
-    "licença Attribution"
-   ],
-   [
-    "File:Bazaruto Archipelago National Park (154448 - oli2 20240803).jpg",
-    "largura 720"
-   ],
-   [
-    "File:Bazaruto Archipelago National Park (154448 - zm oli2 20240803).jpg",
-    "largura 720"
-   ],
-   [
-    "File:Santa Carolina Island, Bazaruto Archipelago National Park, Mozambique (cropped).jpg",
-    "licença Attribution"
-   ],
-   [
-    "File:Ilha de Santa Carolina, Bazaruto Archipelago National Park (154448 - oli2 20240803 lrg) (cropped).jpg",
-    "largura 815"
-   ],
-   [
-    "File:Mozambique Bazaruto 250px.png",
-    "largura 250"
-   ]
-  ]
+  "recusadas": []
  },
  "b88b9ccb04": {
-  "termo": "Vernal Fall",
+  "termo": "Yosemite Valley granite",
   "candidatas": [],
   "recusadas": []
  },
