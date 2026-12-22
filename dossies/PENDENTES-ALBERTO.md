@@ -87,3 +87,5 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 ## 22/12, 12h: domínio no Cloudflare
 - Nameservers trocados na Locaweb às 11h44 (drew e savanna.ns.cloudflare.com). 29 registros importados, todos em cinza. Aguardando "Active".
 - Porteiro pronto e desligado: ferramentas/robos/PORTEIRO.md. Falta o Alberto mandar ligar.
+- Ensaio do porteiro conferido no ar às 12h (4 línguas, 0 fotos quebradas, dossiês agora 404). reCAPTCHA: aceita www.worldadventuresociety.org, recusa workers.dev (esperado). Falta envio real do formulário.
+- **45. Medição de visitas:** nem o site oficial nem o espelho têm código do Google Analytics (conferido 22/12). Proposta: GA4 + Search Console + Cloudflare. PERGUNTAS: a WAS já tem conta no Google Analytics? Já está aprovada no Google para Organizações Sem Fins Lucrativos? Para Ad Grants, a inscrição no "Avise-me"/newsletter serve de conversão.
