@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T12:23+00:00",
+ "gerado": "2026-12-22T12:35+00:00",
  "status": {
   "sd-sci": "ok 46 de 60",
   "sd-env": "ok 33 de 60",
@@ -8,9 +8,9 @@
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
   "deeperblue": "ok 23 de 30",
-  "divemag": "ok 7 de 10",
+  "divemag": "ok 8 de 10",
   "scubadiving": "ok 0 de 10",
-  "nasa-news": "falhou: RuntimeError('sem resposta: https://www.nasa.gov/news-release/feed/')",
+  "nasa-news": "ok 9 de 10",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
   "nasa-iotd": "ok 6 de 60",
   "nasa-apod": "ok 11 de 30",
@@ -20,6 +20,18 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "c46116a403",
+   "feed": "divemag",
+   "fonte": "DIVE Magazine",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "Serious safety concerns raised as try diver goes missing off Pattaya",
+   "link": "https://divemagazine.com/scuba-diving-news/try-diver-missing-pattaya-safety-concerns",
+   "data": "2026-12-22T12:24:47+00:00",
+   "desc": "A search is currently underway for a 31-year-old Indian woman who went missing during a try dive experience off the […] The post Serious safety concerns raised as try diver goes missing off Pattaya appeared first on DIVE Magazine .",
+   "img": ""
+  },
   {
    "id": "60f5fedd78",
    "feed": "divemag",
