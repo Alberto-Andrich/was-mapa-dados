@@ -69,6 +69,26 @@ def card(meta, h, p):
     m = f'<div class="ds-meta">{meta}</div>' if meta else ''
     return f'<div class="ds-card"><div class="ds-card-body">{m}<h3 class="dw-card-h">{h}</h3><p class="dw-card-p">{p}</p></div></div>'
 
+# 21/12 (chat 71, missão tráfego/SEO): foto principal com prioridade e versão de 800 px para o celular (quando existe -800.webp no Worker);
+# figura do mapa usa a de 800; dados estruturados com o endereço da página na língua e trilha de navegação (BreadcrumbList).
+_REPO = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
+def _tem800(u):
+    f = u.split('/v1/leves-h/')[-1].replace('-1600.webp', '-800.webp')
+    return u.endswith('-1600.webp') and os.path.exists(os.path.join(_REPO, 'v1', 'leves-h', f))
+def u800(u): return u.replace('-1600.webp', '-800.webp') if _tem800(u) else u
+def hero(u, alt):
+    ss = f' srcset="{u800(u)} 800w, {u} 1600w" sizes="(max-width: 1440px) 96vw, 1380px"' if _tem800(u) else ''
+    return f'<img src="{u}"{ss} alt="{H.escape(alt, quote=True)}" class="ds-hero-img" fetchpriority="high" decoding="async">'
+SITE = 'https://worldadventuresociety.org'
+def url_lg(D, lg): return f"{SITE}{'' if lg == 'pt' else '/' + lg}/destinations/{D['slug']}"
+_BC = {'pt': 'Mapa da aventura', 'en': 'Adventure Map', 'es': 'Mapa de la aventura', 'fr': 'Carte de l’aventure'}
+def trilha(D, lg):
+    pre = SITE + ('' if lg == 'pt' else '/' + lg)
+    return {"@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "WAS", "item": pre or SITE},
+        {"@type": "ListItem", "position": 2, "name": _BC[lg], "item": pre + '/mundo-was/mapa-da-aventura'},
+        {"@type": "ListItem", "position": 3, "name": D[lg]['name'].split(' — ')[0]}]}
+
 def P(t): return f'<p class="dw-p">{t}</p>'
 def LI(t): return f'<li class="ds-li">{t}</li>'
 
@@ -82,7 +102,7 @@ def corpo(D, lg, img_url):
     out = ['<div data-rt-embed-type="true">']
     out.append(f'<section id="inicio" class="dw-section"><div class="dw-wrap"><div class="dw-kicker">{s["kick"]} · {c["kick"]} · {s["reg"]}</div>'
                f'<p class="dw-lead">{c["lead"]}</p>'
-               f'<figure class="ds-hero"><img src="{img_url}" alt="{H.escape(c["alt"], quote=True)}" class="ds-hero-img" loading="lazy"><figcaption class="dw-cap">{cap}</figcaption></figure>'
+               f'<figure class="ds-hero">{hero(img_url, c["alt"])}<figcaption class="dw-cap">{cap}</figcaption></figure>'
                f'<div class="dw-grid2"><div>{"".join(P(x) for x in c["intro"])}</div><div class="dw-facts">{facts}</div></div>'
                f'<div class="dw-stats">{stats}</div><div class="dw-nav">{nav}</div></div></section>')
     h = s['h2']
@@ -90,7 +110,7 @@ def corpo(D, lg, img_url):
                f'<div class="dw-cards">{"".join(card(*x) for x in c["todo"])}</div></div></section>')
     mm = json.dumps(D['mm'], ensure_ascii=False, separators=(',', ':'))
     out.append(f'<section id="mapa" class="dw-section"><div class="dw-wrap"><h2 class="dw-h2">{h[1]}</h2>{P(c["map_p"])}'
-               f"<figure class=\"ds-fig-map\" data-mm='{mm}'><img src=\"{img_url}\" alt=\"{H.escape(c['map_alt'], quote=True)}\" class=\"dw-img\" loading=\"lazy\"><figcaption class=\"dw-cap\">{s['mapcap']}</figcaption></figure>"
+               f"<figure class=\"ds-fig-map\" data-mm='{mm}'><img src=\"{u800(img_url)}\" alt=\"{H.escape(c['map_alt'], quote=True)}\" class=\"dw-img\" loading=\"lazy\"><figcaption class=\"dw-cap\">{s['mapcap']}</figcaption></figure>"
                f'<div class="dw-btns"><a href="/mundo-was/mapa-da-aventura" class="dw-btn">{s["btnmap"]}</a></div></div></section>')
     months = ''.join(f'<div class="ds-m-{k}">{m}</div>' for k, m in zip(D['months'], s['months']))
     k = D.get('legend', {}).get(lg, s['key'])
@@ -114,12 +134,12 @@ def corpo(D, lg, img_url):
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "TouristAttraction", "name": c['name'], "description": c['lead'],
          "geo": {"@type": "GeoCoordinates", "latitude": lat, "longitude": lon}, "image": img_url,
-         "url": f"https://worldadventuresociety.org/destinations/{D['slug']}",
+         "url": url_lg(D, lg),
          "address": {"@type": "PostalAddress", "addressCountry": D['cc']},
          "sameAs": D['sameAs'], "alternateName": D['alt_names']},
-        {"@type": "Article", "headline": c['headline'], "image": img_url, "inLanguage": s['lang'], "dateModified": data_iso(D),
+        {"@type": "Article", "headline": c['headline'], "mainEntityOfPage": url_lg(D, lg), "datePublished": data_iso(D), "image": img_url, "inLanguage": s['lang'], "dateModified": data_iso(D),
          "author": {"@type": "Organization", "name": "World Adventure Society"},
-         "publisher": {"@type": "Organization", "name": "World Adventure Society", "url": "https://worldadventuresociety.org"}}]}
+         "publisher": {"@type": "Organization", "name": "World Adventure Society", "url": "https://worldadventuresociety.org"}}, trilha(D, lg)]}
     out.append('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(',', ':')) + '</script></div>')
     return ''.join(out)
 
@@ -176,7 +196,7 @@ def corpo_guerra(D, lg, img_url):
     out = ['<div data-rt-embed-type="true">']
     out.append(f'<section id="inicio" class="dw-section"><div class="dw-wrap"><div class="dw-kicker">{s["kick"]} · {c["kick"]}</div>'
                f'<p class="dw-lead">{c["lead"]}</p>'
-               f'<figure class="ds-hero"><img src="{img_url}" alt="{H.escape(c["alt"], quote=True)}" class="ds-hero-img" loading="lazy"><figcaption class="dw-cap">{cap}</figcaption></figure>'
+               f'<figure class="ds-hero">{hero(img_url, c["alt"])}<figcaption class="dw-cap">{cap}</figcaption></figure>'
                f'<div class="dw-grid2"><div>{"".join(P(x) for x in c["intro"])}</div><div class="dw-facts">{facts_html(c["facts"])}</div></div>'
                f'<div class="dw-stats">{stats}</div><div class="dw-nav">{nav}</div></div></section>')
     out.append(f'<section id="aviso" class="ds-sec-alt"><div class="dw-wrap"><h2 class="dw-h2">{h[0]}</h2><div class="ds-note">{c["note"]}</div>'
@@ -187,7 +207,7 @@ def corpo_guerra(D, lg, img_url):
                f'<div class="dw-cards">{"".join(card(*x) for x in c["todo"])}</div></div></section>')
     mm = json.dumps(D['mm'], ensure_ascii=False, separators=(',', ':'))
     out.append(f'<section id="mapa" class="dw-section"><div class="dw-wrap"><h2 class="dw-h2">{h[3]}</h2>{P(c["map_p"])}'
-               f"<figure class=\"ds-fig-map\" data-mm='{mm}'><img src=\"{img_url}\" alt=\"{H.escape(c['map_alt'], quote=True)}\" class=\"dw-img\" loading=\"lazy\"><figcaption class=\"dw-cap\">{s['mapcap']}</figcaption></figure>"
+               f"<figure class=\"ds-fig-map\" data-mm='{mm}'><img src=\"{u800(img_url)}\" alt=\"{H.escape(c['map_alt'], quote=True)}\" class=\"dw-img\" loading=\"lazy\"><figcaption class=\"dw-cap\">{s['mapcap']}</figcaption></figure>"
                f'<div class="dw-btns"><a href="/mundo-was/mapa-da-aventura" class="dw-btn">{s["btnmap"]}</a></div></div></section>')
     out.append(f'<section id="natureza" class="ds-sec-alt"><div class="dw-wrap"><h2 class="dw-h2">{h[4]}</h2>{"".join(P(x) for x in c["nature"])}</div></section>')
     tl = ''.join(f'<div class="dw-tl-item"><div class="dw-tl-dot"></div><div class="dw-tl-y">{a}</div><div class="dw-tl-t">{b}</div></div>' for a, b in c['tl'])
@@ -211,11 +231,11 @@ def corpo_guerra(D, lg, img_url):
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Place", "name": c['name'], "description": c['lead'],
          "geo": {"@type": "GeoCoordinates", "latitude": lat, "longitude": lon}, "image": img_url,
-         "url": f"https://worldadventuresociety.org/destinations/{D['slug']}",
+         "url": url_lg(D, lg),
          "address": {"@type": "PostalAddress", "addressCountry": D['cc']},
          "sameAs": D['sameAs'], "alternateName": D['alt_names']},
-        {"@type": "Article", "headline": c['headline'], "image": img_url, "inLanguage": s['lang'], "dateModified": data_iso(D),
+        {"@type": "Article", "headline": c['headline'], "mainEntityOfPage": url_lg(D, lg), "datePublished": data_iso(D), "image": img_url, "inLanguage": s['lang'], "dateModified": data_iso(D),
          "author": {"@type": "Organization", "name": "World Adventure Society"},
-         "publisher": {"@type": "Organization", "name": "World Adventure Society", "url": "https://worldadventuresociety.org"}}]}
+         "publisher": {"@type": "Organization", "name": "World Adventure Society", "url": "https://worldadventuresociety.org"}}, trilha(D, lg)]}
     out.append('<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(',', ':')) + '</script></div>')
     return ''.join(out)
