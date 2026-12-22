@@ -8,9 +8,10 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
-| 32 | Alta | 21/12 20h43 | Home: trocar a linha do mosaico (wasmosaico-1.0.5, 47 KB por visita do CDN) pela linha do Worker, no Code Embed da seção Galerias (Designer) | Seguir o passo a passo do chat 70 e avisar "feito" |
 
 ## Resolvidas
+
+- 32 (21/12 21h07, chat 70): o Alberto trocou no Designer os atributos do elemento Script da Home (mosaico): src para o Worker, mais integrity e crossorigin. Testado no espelho: o mosaico mostra as 18 fotos, e o script vem do Worker.
 
 - 27 (21/12 17h52–18h00, chat 70): o Alberto limitou no Designer as listas dsa-wrapper (destinos-home) e lvh-wrapper (livros-pool) a 1 item (Limit items, Show 1, Skip 0). Espelho publicado 2×. Home: 80 KB → 22,3 KB transferidos (HTML 271 → 92 KB). Conferido: 281 destinos nas abas (todos com foto), 5 livros na Biblioteca, capa ok, claro/escuro, 0 erros. Desfazer: Limit items desligado nas duas listas.
 
