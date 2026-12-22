@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T21:11+00:00",
+ "gerado": "2026-12-22T21:37+00:00",
  "status": {
   "sd-sci": "ok 50 de 60",
   "sd-env": "ok 36 de 60",
@@ -20,6 +20,30 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "3ff48b420f",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Volunteer fire brigades face hurdles and funding gaps as Brazil’s Amazon burns",
+   "link": "https://news.mongabay.com/2026/12/volunteer-fire-brigades-face-hurdles-and-funding-gaps-as-brazils-amazon-burns/",
+   "data": "2026-12-22T21:15:13+00:00",
+   "desc": "Beyond fighting outbreaks, units build resilient communities in an increasingly flammable rainforest.",
+   "img": ""
+  },
+  {
+   "id": "abb45cfb54",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "What’s in a name? For little-known kelp forests, the chance at protection",
+   "link": "https://news.mongabay.com/podcast/2026/12/whats-in-a-name-for-little-known-kelp-forests-the-chance-at-protection/",
+   "data": "2026-12-22T21:08:05+00:00",
+   "desc": "Swati Thiyagarajan and Craig Foster are two of the filmmakers behind the Oscar-winning documentary feature My Octopus Teacher, which won for Best Documentary Feature at the 93rd Academy Awards in 2020. Their organization, the Sea Change Project, has been documenting the biodiversity of the Great African Seaforest, one of only a few named kelp forests […]",
+   "img": ""
+  },
   {
    "id": "672bfcba4e",
    "feed": "nasa-news",
@@ -1074,30 +1098,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
    "data": "2026-12-18T12:40:54+00:00",
    "desc": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state. Their remarkable resilience, along with their surprising vulnerability to Martian soil, could reveal important clues about the survival of Earth-based life on other planets.",
-   "img": ""
-  },
-  {
-   "id": "823b3bb6fc",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Afro-Brazilian sacred groves can help cities be greener and beat the heat, study shows",
-   "link": "https://news.mongabay.com/2026/12/afro-brazilian-sacred-groves-can-help-cities-be-greener-and-beat-the-heat-study-shows/",
-   "data": "2026-12-18T10:00:31+00:00",
-   "desc": "In Candomblé, an Afro-Brazilian religion rooted in West and Central African spiritual traditions and influenced by Catholicism, elements of nature, such as trees, leaves and forests are regarded as divine forces. The religion spread throughout Brazil during the transatlantic slave trade, particularly in Salvador da Bahia, a coastal city in the country’s northeast, which is […]",
-   "img": ""
-  },
-  {
-   "id": "07a6a46960",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Can lab-grown coral save threatened reefs?",
-   "link": "https://news.mongabay.com/short-article/2026/12/can-lab-grown-coral-save-threatened-reefs/",
-   "data": "2026-12-18T08:41:03+00:00",
-   "desc": "As coral reefs around the world face increasing threats to their survival, more scientists are turning to a conservation technique that would help give baby corals a headstart in life. Coral IVF refers to the method where scientists fertilize embryos in the lab, and allow them to grow under a controlled setting. The technique not […]",
    "img": ""
   },
   {
