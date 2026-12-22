@@ -86,7 +86,7 @@ def trilha(D, lg):
     pre = SITE + ('' if lg == 'pt' else '/' + lg)
     return {"@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "WAS", "item": pre or SITE},
-        {"@type": "ListItem", "position": 2, "name": _BC[lg], "item": pre + '/mundo-was/mapa-da-aventura'},
+        {"@type": "ListItem", "position": 2, "name": _BC[lg], "item": pre + '/world/adventure-map'},
         {"@type": "ListItem", "position": 3, "name": D[lg]['name'].split(' — ')[0]}]}
 
 def P(t): return f'<p class="dw-p">{t}</p>'
@@ -111,7 +111,7 @@ def corpo(D, lg, img_url):
     mm = json.dumps(D['mm'], ensure_ascii=False, separators=(',', ':'))
     out.append(f'<section id="mapa" class="dw-section"><div class="dw-wrap"><h2 class="dw-h2">{h[1]}</h2>{P(c["map_p"])}'
                f"<figure class=\"ds-fig-map\" data-mm='{mm}'><img src=\"{u800(img_url)}\" alt=\"{H.escape(c['map_alt'], quote=True)}\" class=\"dw-img\" loading=\"lazy\"><figcaption class=\"dw-cap\">{s['mapcap']}</figcaption></figure>"
-               f'<div class="dw-btns"><a href="/mundo-was/mapa-da-aventura" class="dw-btn">{s["btnmap"]}</a></div></div></section>')
+               f'<div class="dw-btns"><a href="/world/adventure-map" class="dw-btn">{s["btnmap"]}</a></div></div></section>')
     months = ''.join(f'<div class="ds-m-{k}">{m}</div>' for k, m in zip(D['months'], s['months']))
     k = D.get('legend', {}).get(lg, s['key'])
     out.append(f'<section id="quando-ir" class="ds-sec-alt"><div class="dw-wrap"><h2 class="dw-h2">{h[2]}</h2>{"".join(P(x) for x in c["when"])}'
@@ -129,7 +129,7 @@ def corpo(D, lg, img_url):
     out.append(f'<section id="historia" class="dw-section"><div class="dw-wrap"><h2 class="dw-h2">{h[7]}</h2>{hist}<div class="dw-tl">{tl}</div></div></section>')
     src = ''.join(f'<p class="dw-small"><a href="{u}" class="dw-link" target="_blank" rel="noopener">{t}</a></p>' for u, t in c['src'])
     out.append(f'<section id="creditos" class="ds-sec-alt"><div class="dw-wrap"><h2 class="dw-h2">{h[8]}</h2>{P(s["cred_p"].replace("{DATA}", data_txt(D, lg)))}{src}<p class="dw-small">{s["cred_s"]}</p>'
-               f'<div class="dw-btns"><a href="/mundo-was/mapa-da-aventura" class="dw-btn">{s["btnmap"]}</a><a href="/mundo-was/grandes-exploradores" class="dw-btn">{s["btnexp"]}</a></div></div></section>')
+               f'<div class="dw-btns"><a href="/world/adventure-map" class="dw-btn">{s["btnmap"]}</a><a href="/world/great-explorers" class="dw-btn">{s["btnexp"]}</a></div></div></section>')
     lat, lon = D['geo']
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "TouristAttraction", "name": c['name'], "description": c['lead'],
@@ -208,7 +208,7 @@ def corpo_guerra(D, lg, img_url):
     mm = json.dumps(D['mm'], ensure_ascii=False, separators=(',', ':'))
     out.append(f'<section id="mapa" class="dw-section"><div class="dw-wrap"><h2 class="dw-h2">{h[3]}</h2>{P(c["map_p"])}'
                f"<figure class=\"ds-fig-map\" data-mm='{mm}'><img src=\"{u800(img_url)}\" alt=\"{H.escape(c['map_alt'], quote=True)}\" class=\"dw-img\" loading=\"lazy\"><figcaption class=\"dw-cap\">{s['mapcap']}</figcaption></figure>"
-               f'<div class="dw-btns"><a href="/mundo-was/mapa-da-aventura" class="dw-btn">{s["btnmap"]}</a></div></div></section>')
+               f'<div class="dw-btns"><a href="/world/adventure-map" class="dw-btn">{s["btnmap"]}</a></div></div></section>')
     out.append(f'<section id="natureza" class="ds-sec-alt"><div class="dw-wrap"><h2 class="dw-h2">{h[4]}</h2>{"".join(P(x) for x in c["nature"])}</div></section>')
     tl = ''.join(f'<div class="dw-tl-item"><div class="dw-tl-dot"></div><div class="dw-tl-y">{a}</div><div class="dw-tl-t">{b}</div></div>' for a, b in c['tl'])
     hist = "".join(P(x) for x in c["hist"])
@@ -216,7 +216,7 @@ def corpo_guerra(D, lg, img_url):
         assert t in hist, (lg, t)
         hist = hist.replace(t, f'<a href="{href}" class="dw-link">{t}</a>', 1)
     out.append(f'<section id="historia" class="dw-section"><div class="dw-wrap"><h2 class="dw-h2">{h[5]}</h2>{hist}<div class="dw-tl">{tl}</div>'
-               f'<div class="dw-btns"><a href="/mundo-was/grandes-exploradores" class="dw-btn">{s["btnexp"]}</a></div></div></section>')
+               f'<div class="dw-btns"><a href="/world/great-explorers" class="dw-btn">{s["btnexp"]}</a></div></div></section>')
     world = ''.join(cardlink(x[0], *x[1:], g['more']) if x[0] else card(*x[1:]) for x in c['world'])
     out.append(f'<section id="no-mundo" class="ds-sec-alt"><div class="dw-wrap"><h2 class="dw-h2">{h[6]}</h2>{P(c["world_p"])}<div class="dw-cards">{world}</div></div></section>')
     bg = 'dw-section'
@@ -226,7 +226,7 @@ def corpo_guerra(D, lg, img_url):
         bg = 'ds-sec-alt'
     src = ''.join(f'<p class="dw-small"><a href="{u}" class="dw-link" target="_blank" rel="noopener">{t}</a></p>' for u, t in c['src'])
     out.append(f'<section id="creditos" class="{bg}"><div class="dw-wrap"><h2 class="dw-h2">{h[8]}</h2>{P(g["cred_p"].replace("{DATA}", data_txt(D, lg)))}{src}<p class="dw-small">{s["cred_s"]}</p>'
-               f'<div class="dw-btns"><a href="/mundo-was/mapa-da-aventura" class="dw-btn">{s["btnmap"]}</a><a href="/mundo-was/grandes-exploradores" class="dw-btn">{s["btnexp"]}</a></div></div></section>')
+               f'<div class="dw-btns"><a href="/world/adventure-map" class="dw-btn">{s["btnmap"]}</a><a href="/world/great-explorers" class="dw-btn">{s["btnexp"]}</a></div></div></section>')
     lat, lon = D['geo']
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Place", "name": c['name'], "description": c['lead'],

@@ -214,3 +214,6 @@ Luxemburgo, Macedônia do Norte, Moldávia, Mônaco, Montenegro, Noruega, Paíse
 
 ## Próximos (depois do chat 69; próximo gerador e83)
 Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta), Vaticano…
+
+## e83 · Parque Nacional dos Cárpatos e Hoverla (UA), 2026-12-21
+- Item `6b29cca17cd5b1f23a23186a`, slug `carpathian-national-nature-park`, fila `e83-carpatos-ucrania.json`, alerta `ua`, atlas 1.0.8. Foto `Говерла і великий тур.jpg`, Nata Mostova, CC BY-SA 4.0; chave `_____________________-2ba274c0`.
