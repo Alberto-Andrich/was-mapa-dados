@@ -61,8 +61,62 @@
  },
  "187348d20a": {
   "termo": "Sorex shrew",
-  "candidatas": [],
-  "recusadas": []
+  "candidatas": [
+   {
+    "titulo": "File:Sorex cinereus, Harwich, Chatham, Ontario, Canada 1 (crop).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sorex_cinereus%2C_Harwich%2C_Chatham%2C_Ontario%2C_Canada_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sorex_cinereus,_Harwich,_Chatham,_Ontario,_Canada_1_(crop).jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Original: rpoort; this edit: MPF",
+    "w": 1500,
+    "h": 1000
+   },
+   {
+    "titulo": "File:Sorex cinereus, Billings National Historical Park, Woodstock, Vermont, USA 1 (crop).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Sorex_cinereus%2C_Billings_National_Historical_Park%2C_Woodstock%2C_Vermont%2C_USA_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sorex_cinereus,_Billings_National_Historical_Park,_Woodstock,_Vermont,_USA_1_(crop).jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Original: er-birds; this edit: MPF",
+    "w": 1500,
+    "h": 1000
+   },
+   {
+    "titulo": "File:Common Shrew - Sorex araneus - geograph.org.uk - 6913050.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg/1920px-Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg",
+    "lic": "CC BY-SA 2.0",
+    "autor": "M J Richardson",
+    "w": 4635,
+    "h": 3478
+   },
+   {
+    "titulo": "File:Common Shrew - Sorex araneus - geograph.org.uk - 6914485.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg/1920px-Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg",
+    "lic": "CC BY-SA 2.0",
+    "autor": "M J Richardson",
+    "w": 3321,
+    "h": 2490
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Common Shrew or Eurasian Shrew (Sorex araneus) - geograph.org.uk - 1368508.jpg",
+    "largura 640"
+   ],
+   [
+    "File:Found dead, common shrew (Sorex aranaeus) - geograph.org.uk - 1368889.jpg",
+    "largura 640"
+   ],
+   [
+    "File:Sorex vagrans.jpg",
+    "largura 814"
+   ],
+   [
+    "File:Sorex minutus.jpg",
+    "largura 800"
+   ]
+  ]
  },
  "42169fb50a": {
   "termo": "File:LosGemelos.jpg",
@@ -81,66 +135,8 @@
  },
  "98fc9243c5": {
   "termo": "Mount Everest west ridge",
-  "candidatas": [
-   {
-    "titulo": "File:Everest West Ridge, Mount Everest, Himalayas.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Everest_West_Ridge,_Mount_Everest,_Himalayas.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Vyacheslav Argenberg",
-    "w": 3409,
-    "h": 2688
-   },
-   {
-    "titulo": "File:Hillary Step near Everest top (retouched).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Hillary_Step_near_Everest_top_%28retouched%29.jpg/1920px-Hillary_Step_near_Everest_top_%28retouched%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Hillary_Step_near_Everest_top_(retouched).jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Debasish biswas kolkata Derivative work MagentaGreen",
-    "w": 2816,
-    "h": 2112
-   },
-   {
-    "titulo": "File:Mount Everest, the reconnaissance, 1921 (1922) (14745980196).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Mount_Everest%2C_the_reconnaissance%2C_1921_%281922%29_%2814745980196%29.jpg/1920px-Mount_Everest%2C_the_reconnaissance%2C_1921_%281922%29_%2814745980196%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Mount_Everest,_the_reconnaissance,_1921_(1922)_(14745980196).jpg",
-    "lic": "No restrictions",
-    "autor": "Internet Archive Book Images",
-    "w": 2128,
-    "h": 1530
-   },
-   {
-    "titulo": "File:ISS056-E-201412 - View of Himalayas - Mount Everest (East side) - Changtse Peak - Pumori - West Lingtren - West Rongbuk Glacier (cropped).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg/1920px-ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_(East_side)_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_(cropped).jpg",
-    "lic": "Public domain",
-    "autor": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
-    "w": 2644,
-    "h": 1772
-   }
-  ],
-  "recusadas": [
-   [
-    "File:Mount Everest, West Ridge.jpg",
-    "largura 513"
-   ],
-   [
-    "File:Everest with West Ridge (cropped).jpg",
-    "largura 581"
-   ],
-   [
-    "File:Mt Everest north face marked01.png",
-    "largura 720"
-   ],
-   [
-    "File:North face marked.png",
-    "largura 720"
-   ],
-   [
-    "File:Lage des Mount Everest.PNG",
-    "largura 500"
-   ]
-  ]
+  "candidatas": [],
+  "recusadas": []
  },
  "53219799b9": {
   "termo": "File:Adult Caenorhabditis elegans.jpg",
@@ -568,60 +564,143 @@
   "recusadas": []
  },
  "717fa5069c": {
-  "termo": "Mission Control Center Houston Johnson",
-  "candidatas": [],
-  "recusadas": []
+  "termo": "Mission Control Houston",
+  "candidatas": [
+   {
+    "titulo": "File:Eugene F. Kranz at his console at the NASA Mission Control Center.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg/1920px-Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg",
+    "lic": "Public domain",
+    "autor": "Adam Cuerden",
+    "w": 4108,
+    "h": 3253
+   },
+   {
+    "titulo": "File:Roger B. Chaffee at a console in the Mission Control Center, Houston, during the Gemini-Titan 3 flight.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Roger_B._Chaffee_at_a_console_in_the_Mission_Control_Center%2C_Houston%2C_during_the_Gemini-Titan_3_flight.jpg/1920px-Roger_B._Chaffee_at_a_console_in_the_Mission_Control_Center%2C_Houston%2C_during_the_Gemini-Titan_3_flight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Roger_B._Chaffee_at_a_console_in_the_Mission_Control_Center,_Houston,_during_the_Gemini-Titan_3_flight.jpg",
+    "lic": "Public domain",
+    "autor": "NASA",
+    "w": 4708,
+    "h": 3354
+   },
+   {
+    "titulo": "File:Mission control on flight day 14.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Mission_control_on_flight_day_14.jpg/1920px-Mission_control_on_flight_day_14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mission_control_on_flight_day_14.jpg",
+    "lic": "Public domain",
+    "autor": "Robert Markowitz",
+    "w": 8187,
+    "h": 5458
+   },
+   {
+    "titulo": "File:Christopher Kraft Mission Control Center.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Christopher_Kraft_Mission_Control_Center.jpg/1920px-Christopher_Kraft_Mission_Control_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Christopher_Kraft_Mission_Control_Center.jpg",
+    "lic": "Public domain",
+    "autor": "James Blair",
+    "w": 3000,
+    "h": 2285
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Buzz in Mission Control - cropped.jpg",
+    "largura 793"
+   ],
+   [
+    "File:Anna Menon at NASA Mission Control Houston Texas to direct ISS US EVA 28.jpg",
+    "largura 798"
+   ],
+   [
+    "File:Mission Control center of NASA.png",
+    "largura 780"
+   ]
+  ]
  },
  "a9d5510134": {
-  "termo": "Bazaruto Archipelago",
-  "candidatas": [],
-  "recusadas": []
+  "termo": "Bazaruto",
+  "candidatas": [
+   {
+    "titulo": "File:Bazaruto-Island-2009.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bazaruto-Island-2009.jpg/1920px-Bazaruto-Island-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bazaruto-Island-2009.jpg",
+    "lic": "CC BY-SA 3.0",
+    "autor": "Bjørn Christian Tørrissen",
+    "w": 3453,
+    "h": 2060
+   },
+   {
+    "titulo": "File:Bazaruto-Island-East-Coast-From-South.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Bazaruto-Island-East-Coast-From-South.jpg/1920px-Bazaruto-Island-East-Coast-From-South.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bazaruto-Island-East-Coast-From-South.jpg",
+    "lic": "CC BY-SA 3.0",
+    "autor": "Bjørn Christian Tørrissen",
+    "w": 3456,
+    "h": 2592
+   },
+   {
+    "titulo": "File:A boat on Bazaruto Island Mozambique.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/A_boat_on_Bazaruto_Island_Mozambique.jpg/1920px-A_boat_on_Bazaruto_Island_Mozambique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:A_boat_on_Bazaruto_Island_Mozambique.jpg",
+    "lic": "CC BY-SA 3.0",
+    "autor": "FrogsLegs71",
+    "w": 12000,
+    "h": 9000
+   },
+   {
+    "titulo": "File:Bazaruto Island Mozambique from air.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Bazaruto_Island_Mozambique_from_air.jpg/1920px-Bazaruto_Island_Mozambique_from_air.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bazaruto_Island_Mozambique_from_air.jpg",
+    "lic": "CC BY-SA 3.0",
+    "autor": "Tom Corser",
+    "w": 4621,
+    "h": 3461
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Bazaruto-argipel, a.png",
+    "largura 272"
+   ],
+   [
+    "File:Bazaruto island.jpg",
+    "largura 639"
+   ],
+   [
+    "File:Bazaruto Archipelago National Park, Mozambique.jpg",
+    "licença Attribution"
+   ],
+   [
+    "File:Bazaruto Archipelago National Park (154448 - oli2 20240803).jpg",
+    "largura 720"
+   ],
+   [
+    "File:Bazaruto Archipelago National Park (154448 - zm oli2 20240803).jpg",
+    "largura 720"
+   ],
+   [
+    "File:Santa Carolina Island, Bazaruto Archipelago National Park, Mozambique (cropped).jpg",
+    "licença Attribution"
+   ],
+   [
+    "File:Ilha de Santa Carolina, Bazaruto Archipelago National Park (154448 - oli2 20240803 lrg) (cropped).jpg",
+    "largura 815"
+   ],
+   [
+    "File:Mozambique Bazaruto 250px.png",
+    "largura 250"
+   ]
+  ]
  },
  "b88b9ccb04": {
-  "termo": "Vernal Fall Yosemite",
+  "termo": "Vernal Fall",
   "candidatas": [],
   "recusadas": []
  },
  "1b13cff698": {
   "termo": "Passer montanus tree sparrow",
-  "candidatas": [
-   {
-    "titulo": "File:Passer montanus malaccensis @ Kuala Lumpur, Malaysia (1).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Passer_montanus_malaccensis_%40_Kuala_Lumpur%2C_Malaysia_%281%29.jpg/1920px-Passer_montanus_malaccensis_%40_Kuala_Lumpur%2C_Malaysia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Passer_montanus_malaccensis_@_Kuala_Lumpur,_Malaysia_(1).jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Peter P. Othagoer",
-    "w": 2908,
-    "h": 1636
-   },
-   {
-    "titulo": "File:Eurasian tree sparrow at Tennōji Park in Osaka, December 2015.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Eurasian_tree_sparrow_at_Tenn%C5%8Dji_Park_in_Osaka%2C_December_2015.jpg/1920px-Eurasian_tree_sparrow_at_Tenn%C5%8Dji_Park_in_Osaka%2C_December_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Eurasian_tree_sparrow_at_Tenn%C5%8Dji_Park_in_Osaka,_December_2015.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Laitche",
-    "w": 3901,
-    "h": 1987
-   },
-   {
-    "titulo": "File:Tree Sparrow August 2007 Osaka Japan.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/98/Tree_Sparrow_August_2007_Osaka_Japan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Tree_Sparrow_August_2007_Osaka_Japan.jpg",
-    "lic": "Public domain",
-    "autor": "Laitche",
-    "w": 1920,
-    "h": 1285
-   },
-   {
-    "titulo": "File:Tree Sparrow (Passer montanus), Nepal 02.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Tree_Sparrow_%28Passer_montanus%29%2C_Nepal_02.jpg/1920px-Tree_Sparrow_%28Passer_montanus%29%2C_Nepal_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Tree_Sparrow_(Passer_montanus),_Nepal_02.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Nrik kiran",
-    "w": 3699,
-    "h": 2466
-   }
-  ],
+  "candidatas": [],
   "recusadas": []
  }
 }
