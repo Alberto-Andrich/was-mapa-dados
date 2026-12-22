@@ -1,7 +1,7 @@
 # Gera v1/teaser/teaser-<V>.js e .css e o HTML da página do teaser, a partir da versão 2.0.12 (backup) e dos dados daqui.
 # Uso: python3 ferramentas/teaser/gera.py   (nunca regravar uma versão já publicada: suba V)
 import json,os,re
-V='3.0.2'; TELAS='5'
+V='3.0.3'; TELAS='5'
 BK='backup-webflow/teaser-3.0.0-2026-12-22/'
 old=open(BK+'6b166d9d3d7daba1067adc15_wasteaser-2.0.12.js').read()
 css=open(BK+'6b166d9dcb69bc08eacc6451_wasteaser-2.0.9.css').read()
@@ -278,6 +278,11 @@ css+="""
 .wt-grp{padding-top:clamp(90px,11vw,170px)}
 .wt-cons[hidden]{display:none}
 .wt-mgrid{grid-template-columns:repeat(4,1fr)}
+/* 22/12 08h04, Alberto: setas das reportagens à esquerda, vermelhas, laranja no hover */
+.wt-arws{justify-content:flex-start;gap:14px;margin:30px 0 26px}
+.wt .wt-arws button{width:60px;height:60px;border:0;background:var(--r);color:#fff;font-size:36px;font-weight:700;display:flex;align-items:center;justify-content:center;padding:0 0 5px;box-shadow:0 6px 22px rgba(185,0,0,.4);transition:background .2s,transform .2s}
+.wt .wt-arws button:hover,.wt .wt-arws button:focus-visible{background:#f0641e;transform:scale(1.08)}
+@media (max-width:767px){.wt .wt-arws{display:none}}
 @media (max-width:1199px){.wt-mgrid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:991px){.wt-mgrid{grid-template-columns:repeat(2,1fr)}.wt-numsin{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:767px){.wt-herocred{font-size:11px}.wt-rfig figcaption,.wt-p figcaption,.wt-rc p,.wt-bk figcaption{font-size:11px}.wt-m{padding:18px 14px 20px}.wt-m h3{font-size:17px}.wt-m p{font-size:15px}.wt-m svg{width:32px;height:32px}.wt-lg a{padding:10px 14px;font-size:13px}}
