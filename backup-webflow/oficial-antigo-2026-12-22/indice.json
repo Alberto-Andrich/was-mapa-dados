@@ -1,0 +1,1602 @@
+{
+ "https://www.worldadventuresociety.org/": [
+  "home.gz",
+  33748
+ ],
+ "https://www.worldadventuresociety.org/robots.txt": [
+  "robots.txt.gz",
+  58
+ ],
+ "https://www.worldadventuresociety.org/sitemap.xml": [
+  "sitemap.xml.gz",
+  71849
+ ],
+ "https://www.worldadventuresociety.org": [
+  "home.gz",
+  33748
+ ],
+ "https://www.worldadventuresociety.org/conteudo/autores": [
+  "conteudo_autores.gz",
+  19203
+ ],
+ "https://www.worldadventuresociety.org/conteudo/blog": [
+  "conteudo_blog.gz",
+  27899
+ ],
+ "https://www.worldadventuresociety.org/contato/cadastrar-mailing": [
+  "contato_cadastrar-mailing.gz",
+  16724
+ ],
+ "https://www.worldadventuresociety.org/conteudo/canal-was": [
+  "conteudo_canal-was.gz",
+  17865
+ ],
+ "https://www.worldadventuresociety.org/checkout": [
+  "checkout.gz",
+  53844
+ ],
+ "https://www.worldadventuresociety.org/sobre-a-was/conhecendo-a-was": [
+  "sobre-a-was_conhecendo-a-was.gz",
+  63513
+ ],
+ "https://www.worldadventuresociety.org/conteudo/entrevistas": [
+  "conteudo_entrevistas.gz",
+  18148
+ ],
+ "https://www.worldadventuresociety.org/contato/enviar-mensagem": [
+  "contato_enviar-mensagem.gz",
+  16168
+ ],
+ "https://www.worldadventuresociety.org/mundo-was/expedicoes": [
+  "mundo-was_expedicoes.gz",
+  16696
+ ],
+ "https://www.worldadventuresociety.org/mundo-was/exploradores-e-aventureiros": [
+  "mundo-was_exploradores-e-aventureiros.gz",
+  26395
+ ],
+ "https://www.worldadventuresociety.org/conteudo/galerias-de-fotos": [
+  "conteudo_galerias-de-fotos.gz",
+  27603
+ ],
+ "https://www.worldadventuresociety.org/sobre-a-was/historico-de-atividades": [
+  "sobre-a-was_historico-de-atividades.gz",
+  100349
+ ],
+ "https://www.worldadventuresociety.org/conteudo/literatura-recomendada": [
+  "conteudo_literatura-recomendada.gz",
+  85068
+ ],
+ "https://www.worldadventuresociety.org/downloads/logo-da-was": [
+  "downloads_logo-da-was.gz",
+  14198
+ ],
+ "https://www.worldadventuresociety.org/e-commerce/loja-was": [
+  "e-commerce_loja-was.gz",
+  39345
+ ],
+ "https://www.worldadventuresociety.org/sobre-a-was/o-que-fazemos": [
+  "sobre-a-was_o-que-fazemos.gz",
+  21232
+ ],
+ "https://www.worldadventuresociety.org/sobre-a-was/onde-estamos": [
+  "sobre-a-was_onde-estamos.gz",
+  28905
+ ],
+ "https://www.worldadventuresociety.org/order-confirmation": [
+  "order-confirmation.gz",
+  28762
+ ],
+ "https://www.worldadventuresociety.org/paypal-checkout": [
+  "paypal-checkout.gz",
+  33511
+ ],
+ "https://www.worldadventuresociety.org/membros/planos": [
+  "membros_planos.gz",
+  37867
+ ],
+ "https://www.worldadventuresociety.org/sobre-a-was/quem-somos": [
+  "sobre-a-was_quem-somos.gz",
+  40145
+ ],
+ "https://www.worldadventuresociety.org/site-styles/rte-conteudogeral": [
+  "site-styles_rte-conteudogeral.gz",
+  6566
+ ],
+ "https://www.worldadventuresociety.org/site-styles/rte-entrevista": [
+  "site-styles_rte-entrevista.gz",
+  7988
+ ],
+ "https://www.worldadventuresociety.org/search": [
+  "search.gz",
+  14919
+ ],
+ "https://www.worldadventuresociety.org/mundo-was/uma-foto-uma-historia": [
+  "mundo-was_uma-foto-uma-historia.gz",
+  47111
+ ],
+ "https://www.worldadventuresociety.org/waslives/de-bicicleta-no-tajiquistao-parte-1": [
+  "waslives_de-bicicleta-no-tajiquistao-parte-1.gz",
+  41867
+ ],
+ "https://www.worldadventuresociety.org/waslives/de-bicicleta-no-tajiquistao-parte-2": [
+  "waslives_de-bicicleta-no-tajiquistao-parte-2.gz",
+  32737
+ ],
+ "https://www.worldadventuresociety.org/waslives/na-natureza-selvagem-do-alaska": [
+  "waslives_na-natureza-selvagem-do-alaska.gz",
+  39382
+ ],
+ "https://www.worldadventuresociety.org/waslives/nos-himalaias-de-bicicleta-parte-1": [
+  "waslives_nos-himalaias-de-bicicleta-parte-1.gz",
+  32003
+ ],
+ "https://www.worldadventuresociety.org/waslives/nos-himalaias-de-bicicleta-parte-2": [
+  "waslives_nos-himalaias-de-bicicleta-parte-2.gz",
+  31972
+ ],
+ "https://www.worldadventuresociety.org/waslives/observando-baleias-parte-1": [
+  "waslives_observando-baleias-parte-1.gz",
+  39257
+ ],
+ "https://www.worldadventuresociety.org/waslives/observando-baleias-parte-2": [
+  "waslives_observando-baleias-parte-2.gz",
+  39225
+ ],
+ "https://www.worldadventuresociety.org/elementos/agua": [
+  "elementos_agua.gz",
+  13218
+ ],
+ "https://www.worldadventuresociety.org/elementos/ar": [
+  "elementos_ar.gz",
+  13216
+ ],
+ "https://www.worldadventuresociety.org/elementos/fogo": [
+  "elementos_fogo.gz",
+  13218
+ ],
+ "https://www.worldadventuresociety.org/elementos/nao-se-aplica": [
+  "elementos_nao-se-aplica.gz",
+  13227
+ ],
+ "https://www.worldadventuresociety.org/elementos/outros": [
+  "elementos_outros.gz",
+  13220
+ ],
+ "https://www.worldadventuresociety.org/elementos/terra": [
+  "elementos_terra.gz",
+  13219
+ ],
+ "https://www.worldadventuresociety.org/indicacoes-de-sites/challenging-your-dreams": [
+  "indicacoes-de-sites_challenging-your-dreams.gz",
+  17020
+ ],
+ "https://www.worldadventuresociety.org/indicacoes-de-sites/global-overland": [
+  "indicacoes-de-sites_global-overland.gz",
+  17012
+ ],
+ "https://www.worldadventuresociety.org/indicacoes-de-sites/mundo-por-terra": [
+  "indicacoes-de-sites_mundo-por-terra.gz",
+  17012
+ ],
+ "https://www.worldadventuresociety.org/indicacoes-de-sites/overlanders-colombia": [
+  "indicacoes-de-sites_overlanders-colombia.gz",
+  17017
+ ],
+ "https://www.worldadventuresociety.org/planos-de-associacao/010-freedom": [
+  "planos-de-associacao_010-freedom.gz",
+  20172
+ ],
+ "https://www.worldadventuresociety.org/planos-de-associacao/030-smart": [
+  "planos-de-associacao_030-smart.gz",
+  19556
+ ],
+ "https://www.worldadventuresociety.org/planos-de-associacao/040-family": [
+  "planos-de-associacao_040-family.gz",
+  19804
+ ],
+ "https://www.worldadventuresociety.org/planos-de-associacao/050-corporate": [
+  "planos-de-associacao_050-corporate.gz",
+  19836
+ ],
+ "https://www.worldadventuresociety.org/planos-de-associacao/060-adventure": [
+  "planos-de-associacao_060-adventure.gz",
+  19731
+ ],
+ "https://www.worldadventuresociety.org/planos-de-associacao/070-explorer": [
+  "planos-de-associacao_070-explorer.gz",
+  19876
+ ],
+ "https://www.worldadventuresociety.org/planos-de-associacao/100-pioneer": [
+  "planos-de-associacao_100-pioneer.gz",
+  19776
+ ],
+ "https://www.worldadventuresociety.org/planos-de-associacao/plano-300-staff": [
+  "planos-de-associacao_plano-300-staff.gz",
+  19645
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/adventure-crossroads-x-celebracao-de-aventura-e-exploracao-em-vitoria-es": [
+  "historico-de-atividades_adventure-crossroads-x-celebracao-de-aventura-e-exploracao-em-vitoria-es.gz",
+  16345
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/aventuras-pelo-mundo-was-realiza-exposicao-fotografica-no-metro-sp": [
+  "historico-de-atividades_aventuras-pelo-mundo-was-realiza-exposicao-fotografica-no-metro-sp.gz",
+  17156
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/cacada-as-luzes-do-norte-a-jornada-de-marco-brotto-e-al-andrich-pelo-artico-inexplorado": [
+  "historico-de-atividades_cacada-as-luzes-do-norte-a-jornada-de-marco-brotto-e-al-andrich-pelo-artico-inexplorado.gz",
+  17213
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/crescimento-e-expansao-a-participacao-da-was-no-sport-expo-show-em-curitiba": [
+  "historico-de-atividades_crescimento-e-expansao-a-participacao-da-was-no-sport-expo-show-em-curitiba.gz",
+  16164
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/diretoria-da-world-adventure-society-assina-ata-constitutiva": [
+  "historico-de-atividades_diretoria-da-world-adventure-society-assina-ata-constitutiva.gz",
+  16318
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/edital-de-convocacao": [
+  "historico-de-atividades_edital-de-convocacao.gz",
+  15728
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/ii-adventure-crossroads-uma-celebracao-inesquecivel-da-aventura-e-exploracao": [
+  "historico-de-atividades_ii-adventure-crossroads-uma-celebracao-inesquecivel-da-aventura-e-exploracao.gz",
+  16026
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/iii-adventure-crossroads-um-marco-de-conhecimento-e-experiencia": [
+  "historico-de-atividades_iii-adventure-crossroads-um-marco-de-conhecimento-e-experiencia.gz",
+  16549
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/iv-adventure-crossroads-reunindo-pioneiros-da-aventura-em-prol-da-educacao-e-preservacao-ambiental": [
+  "historico-de-atividades_iv-adventure-crossroads-reunindo-pioneiros-da-aventura-em-prol-da-educacao-e-preservacao-ambiental.gz",
+  15911
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/ix-adventure-crossroads-celebrando-a-aventura-com-palestrantes-experientes": [
+  "historico-de-atividades_ix-adventure-crossroads-celebrando-a-aventura-com-palestrantes-experientes.gz",
+  15598
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/lancamento-oficial-da-world-adventure-society-momento-memoravel": [
+  "historico-de-atividades_lancamento-oficial-da-world-adventure-society-momento-memoravel.gz",
+  17402
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/mike-o-shea-embaixador-da-aventura-e-defensor-das-comunidades-dos-himalaias": [
+  "historico-de-atividades_mike-o-shea-embaixador-da-aventura-e-defensor-das-comunidades-dos-himalaias.gz",
+  15908
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/parceria-pelo-planeta-was-apoia-instituto-route-brasil-em-evento-de-limpeza-de-praia": [
+  "historico-de-atividades_parceria-pelo-planeta-was-apoia-instituto-route-brasil-em-evento-de-limpeza-de-praia.gz",
+  17787
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/prevencao-de-acidentes-em-aventuras-especialistas-se-reunem-para-dialogo-importante-na-world-adventure-society": [
+  "historico-de-atividades_prevencao-de-acidentes-em-aventuras-especialistas-se-reunem-para-dialogo-importante-na-world-adventure-society.gz",
+  16809
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/sete-cumes-embaixador-da-was-na-india-busca-apoio-para-projeto": [
+  "historico-de-atividades_sete-cumes-embaixador-da-was-na-india-busca-apoio-para-projeto.gz",
+  16457
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/treinamento-was-no-nepal-embaixadores-was-de-nepal-e-singapura-colaboram-na-educacao-ambiental-para-criancas-e-jovens": [
+  "historico-de-atividades_treinamento-was-no-nepal-embaixadores-was-de-nepal-e-singapura-colaboram-na-educacao-ambiental-para-criancas-e-jovens.gz",
+  18255
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/v-adventure-crossroads-celebrando-a-diversidade-e-inclusao-no-mundo-da-aventura": [
+  "historico-de-atividades_v-adventure-crossroads-celebrando-a-diversidade-e-inclusao-no-mundo-da-aventura.gz",
+  15797
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/vi-adventure-crossroads-versao-outdoor-na-pedra-bela-vista-um-marco-na-historia-da-world-adventure-society": [
+  "historico-de-atividades_vi-adventure-crossroads-versao-outdoor-na-pedra-bela-vista-um-marco-na-historia-da-world-adventure-society.gz",
+  16964
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/vii-adventure-crossroads-encontro-de-gigantes-da-aventura-em-sao-paulo": [
+  "historico-de-atividades_vii-adventure-crossroads-encontro-de-gigantes-da-aventura-em-sao-paulo.gz",
+  16787
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/viii-adventure-crossroads-belo-horizonte-recebe-palestras-inspiradoras-de-leo-hipertensao-e-al-andrich": [
+  "historico-de-atividades_viii-adventure-crossroads-belo-horizonte-recebe-palestras-inspiradoras-de-leo-hipertensao-e-al-andrich.gz",
+  15425
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/was-apoia-campeonato-nacional-de-boulde-na-india": [
+  "historico-de-atividades_was-apoia-campeonato-nacional-de-boulde-na-india.gz",
+  15967
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/was-completa-sua-primeira-expedicao-oficial-travessias-extremas-salar-de-uyuni": [
+  "historico-de-atividades_was-completa-sua-primeira-expedicao-oficial-travessias-extremas-salar-de-uyuni.gz",
+  17162
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/was-inicia-filmagens-de-documentario-sobre-baleias-jubarte": [
+  "historico-de-atividades_was-inicia-filmagens-de-documentario-sobre-baleias-jubarte.gz",
+  16426
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/was-inova-com-lives-inspiradoras-conectando-e-promovendo-a-aventura-responsavel": [
+  "historico-de-atividades_was-inova-com-lives-inspiradoras-conectando-e-promovendo-a-aventura-responsavel.gz",
+  17136
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/was-lanca-primeira-base-em-socorro-sp-e-realiza-vi-adventure-crossroads": [
+  "historico-de-atividades_was-lanca-primeira-base-em-socorro-sp-e-realiza-vi-adventure-crossroads.gz",
+  16830
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/was-marca-presenca-no-padi-dive-festival-2016": [
+  "historico-de-atividades_was-marca-presenca-no-padi-dive-festival-2016.gz",
+  16742
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/was-realiza-primeiro-adventure-crossroads-em-parceria-com-adventure-sports-fair-em-sao-paulo": [
+  "historico-de-atividades_was-realiza-primeiro-adventure-crossroads-em-parceria-com-adventure-sports-fair-em-sao-paulo.gz",
+  16686
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/world-adventure-society-apoia-acao-de-remocao-de-lixo-do-monte-roraima": [
+  "historico-de-atividades_world-adventure-society-apoia-acao-de-remocao-de-lixo-do-monte-roraima.gz",
+  22914
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/x-adventure-crossroads-academia-militar-agulhas-negras-aman-recebe-a-was-com-entusiasmo": [
+  "historico-de-atividades_x-adventure-crossroads-academia-militar-agulhas-negras-aman-recebe-a-was-com-entusiasmo.gz",
+  17650
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/xi-adventure-crossroads-refletindo-sobre-o-encontro-inspirador-entre-aventura-e-conhecimento": [
+  "historico-de-atividades_xi-adventure-crossroads-refletindo-sobre-o-encontro-inspirador-entre-aventura-e-conhecimento.gz",
+  16001
+ ],
+ "https://www.worldadventuresociety.org/historico-de-atividades/xiii-adventure-crossroads-aconteceu-no-ultimo-fim-de-semana-em-curitiba": [
+  "historico-de-atividades_xiii-adventure-crossroads-aconteceu-no-ultimo-fim-de-semana-em-curitiba.gz",
+  16582
+ ],
+ "https://www.worldadventuresociety.org/canal-was/vertical-adventures": [
+  "canal-was_vertical-adventures.gz",
+  13233
+ ],
+ "https://www.worldadventuresociety.org/parceiros-institucionais/adventure-sports-fair": [
+  "parceiros-institucionais_adventure-sports-fair.gz",
+  23493
+ ],
+ "https://www.worldadventuresociety.org/parceiros-institucionais/atac-treinamentos": [
+  "parceiros-institucionais_atac-treinamentos.gz",
+  23516
+ ],
+ "https://www.worldadventuresociety.org/parceiros-institucionais/aventurebox": [
+  "parceiros-institucionais_aventurebox.gz",
+  23778
+ ],
+ "https://www.worldadventuresociety.org/parceiros-institucionais/cap-clube-alpino-paulista": [
+  "parceiros-institucionais_cap-clube-alpino-paulista.gz",
+  23432
+ ],
+ "https://www.worldadventuresociety.org/parceiros-institucionais/day-off": [
+  "parceiros-institucionais_day-off.gz",
+  23782
+ ],
+ "https://www.worldadventuresociety.org/parceiros-institucionais/duffel-bag": [
+  "parceiros-institucionais_duffel-bag.gz",
+  23734
+ ],
+ "https://www.worldadventuresociety.org/parceiros-institucionais/jornada-cientifica-de-montanhismo": [
+  "parceiros-institucionais_jornada-cientifica-de-montanhismo.gz",
+  28061
+ ],
+ "https://www.worldadventuresociety.org/parceiros-institucionais/liga-animal": [
+  "parceiros-institucionais_liga-animal.gz",
+  27492
+ ],
+ "https://www.worldadventuresociety.org/parceiros-institucionais/my-safe-sport": [
+  "parceiros-institucionais_my-safe-sport.gz",
+  23375
+ ],
+ "https://www.worldadventuresociety.org/parceiros-institucionais/seguros-ecotrip": [
+  "parceiros-institucionais_seguros-ecotrip.gz",
+  23684
+ ],
+ "https://www.worldadventuresociety.org/parceiros-institucionais/seulixomeu": [
+  "parceiros-institucionais_seulixomeu.gz",
+  23357
+ ],
+ "https://www.worldadventuresociety.org/parceiros-institucionais/ueb-uniao-dos-escoteiros-do-brasil": [
+  "parceiros-institucionais_ueb-uniao-dos-escoteiros-do-brasil.gz",
+  23400
+ ],
+ "https://www.worldadventuresociety.org/parceiros-institucionais/waterislife": [
+  "parceiros-institucionais_waterislife.gz",
+  28437
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/al-andrich": [
+  "aventureiros-e-exploradores_al-andrich.gz",
+  24119
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/alcides-falanghe-e-tatiana-zanardi": [
+  "aventureiros-e-exploradores_alcides-falanghe-e-tatiana-zanardi.gz",
+  22799
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/ale-dupont": [
+  "aventureiros-e-exploradores_ale-dupont.gz",
+  20148
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/alexandre-socci": [
+  "aventureiros-e-exploradores_alexandre-socci.gz",
+  22134
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/allan-piccinin": [
+  "aventureiros-e-exploradores_allan-piccinin.gz",
+  22030
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/alvanir-jornada-oliveira": [
+  "aventureiros-e-exploradores_alvanir-jornada-oliveira.gz",
+  19855
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/arthur-simoes": [
+  "aventureiros-e-exploradores_arthur-simoes.gz",
+  23187
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/beto-pandiani": [
+  "aventureiros-e-exploradores_beto-pandiani.gz",
+  21133
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/bruno-vargas": [
+  "aventureiros-e-exploradores_bruno-vargas.gz",
+  19456
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/carolina-schrappe": [
+  "aventureiros-e-exploradores_carolina-schrappe.gz",
+  20718
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/celso-cavallini": [
+  "aventureiros-e-exploradores_celso-cavallini.gz",
+  19440
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/coronel-leite": [
+  "aventureiros-e-exploradores_coronel-leite.gz",
+  19516
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/cristian-dimitrius": [
+  "aventureiros-e-exploradores_cristian-dimitrius.gz",
+  19603
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/danilo-espana-e-luah-galvao": [
+  "aventureiros-e-exploradores_danilo-espana-e-luah-galvao.gz",
+  19609
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/fernando-barros": [
+  "aventureiros-e-exploradores_fernando-barros.gz",
+  22469
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/gustavo-ziller": [
+  "aventureiros-e-exploradores_gustavo-ziller.gz",
+  22518
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/karina-oliani": [
+  "aventureiros-e-exploradores_karina-oliani.gz",
+  21826
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/liz-parkinson": [
+  "aventureiros-e-exploradores_liz-parkinson.gz",
+  19515
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/madhusudan-deepak-patidar": [
+  "aventureiros-e-exploradores_madhusudan-deepak-patidar.gz",
+  20186
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/marcio-lisa": [
+  "aventureiros-e-exploradores_marcio-lisa.gz",
+  19848
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/marco-brotto": [
+  "aventureiros-e-exploradores_marco-brotto.gz",
+  19372
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/marcos-palhares": [
+  "aventureiros-e-exploradores_marcos-palhares.gz",
+  22712
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/marlon-macarini": [
+  "aventureiros-e-exploradores_marlon-macarini.gz",
+  19529
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/max-fercondini": [
+  "aventureiros-e-exploradores_max-fercondini.gz",
+  19601
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/maximo-kausch": [
+  "aventureiros-e-exploradores_maximo-kausch.gz",
+  19502
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/mike-oshea": [
+  "aventureiros-e-exploradores_mike-oshea.gz",
+  20281
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/roy-rudnick-e-michelle-weiss": [
+  "aventureiros-e-exploradores_roy-rudnick-e-michelle-weiss.gz",
+  22382
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/ruver-bandeira": [
+  "aventureiros-e-exploradores_ruver-bandeira.gz",
+  21864
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/sabrina-marmirolli-paschoal": [
+  "aventureiros-e-exploradores_sabrina-marmirolli-paschoal.gz",
+  19818
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/sanner-moraes": [
+  "aventureiros-e-exploradores_sanner-moraes.gz",
+  22761
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/silvio-martins": [
+  "aventureiros-e-exploradores_silvio-martins.gz",
+  20140
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/thiago-salles": [
+  "aventureiros-e-exploradores_thiago-salles.gz",
+  19449
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/tiago-santa-ritta": [
+  "aventureiros-e-exploradores_tiago-santa-ritta.gz",
+  19881
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/valter-patrial": [
+  "aventureiros-e-exploradores_valter-patrial.gz",
+  20956
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/vicente-albanez": [
+  "aventureiros-e-exploradores_vicente-albanez.gz",
+  19973
+ ],
+ "https://www.worldadventuresociety.org/aventureiros-e-exploradores/waldemar-niclevicz": [
+  "aventureiros-e-exploradores_waldemar-niclevicz.gz",
+  19878
+ ],
+ "https://www.worldadventuresociety.org/staff/adalberto-nunes-da-silva": [
+  "staff_adalberto-nunes-da-silva.gz",
+  17014
+ ],
+ "https://www.worldadventuresociety.org/staff/adson-lins": [
+  "staff_adson-lins.gz",
+  17000
+ ],
+ "https://www.worldadventuresociety.org/staff/al-andrich": [
+  "staff_al-andrich.gz",
+  17000
+ ],
+ "https://www.worldadventuresociety.org/staff/alan-de-paula": [
+  "staff_alan-de-paula.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/alcides-falanghe": [
+  "staff_alcides-falanghe.gz",
+  17006
+ ],
+ "https://www.worldadventuresociety.org/staff/ale-dupont": [
+  "staff_ale-dupont.gz",
+  17000
+ ],
+ "https://www.worldadventuresociety.org/staff/alessandra-andrich": [
+  "staff_alessandra-andrich.gz",
+  17008
+ ],
+ "https://www.worldadventuresociety.org/staff/alessandro-venturini": [
+  "staff_alessandro-venturini.gz",
+  17010
+ ],
+ "https://www.worldadventuresociety.org/staff/alex-benacon": [
+  "staff_alex-benacon.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/alex-mildenberger": [
+  "staff_alex-mildenberger.gz",
+  17007
+ ],
+ "https://www.worldadventuresociety.org/staff/alexandre-socci": [
+  "staff_alexandre-socci.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/allan-piccinin": [
+  "staff_allan-piccinin.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/alvanir-jornada-oliveira": [
+  "staff_alvanir-jornada-oliveira.gz",
+  17014
+ ],
+ "https://www.worldadventuresociety.org/staff/amandio-palhares": [
+  "staff_amandio-palhares.gz",
+  17006
+ ],
+ "https://www.worldadventuresociety.org/staff/amanha-andrich": [
+  "staff_amanha-andrich.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/anazelia-tedesco": [
+  "staff_anazelia-tedesco.gz",
+  17006
+ ],
+ "https://www.worldadventuresociety.org/staff/babu-sunuwar": [
+  "staff_babu-sunuwar.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/barbara-moraes": [
+  "staff_barbara-moraes.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/baruc-venditto": [
+  "staff_baruc-venditto.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/bruno-vargas": [
+  "staff_bruno-vargas.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/cai-yinzhou": [
+  "staff_cai-yinzhou.gz",
+  17001
+ ],
+ "https://www.worldadventuresociety.org/staff/camila-mata": [
+  "staff_camila-mata.gz",
+  17001
+ ],
+ "https://www.worldadventuresociety.org/staff/carol-oliveira": [
+  "staff_carol-oliveira.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/charles-sampaio": [
+  "staff_charles-sampaio.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/chicco-mattos": [
+  "staff_chicco-mattos.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/cristian-dimitrius": [
+  "staff_cristian-dimitrius.gz",
+  17008
+ ],
+ "https://www.worldadventuresociety.org/staff/cristiano-muller": [
+  "staff_cristiano-muller.gz",
+  17006
+ ],
+ "https://www.worldadventuresociety.org/staff/daniel-rosa": [
+  "staff_daniel-rosa.gz",
+  17001
+ ],
+ "https://www.worldadventuresociety.org/staff/daniela-carneiro": [
+  "staff_daniela-carneiro.gz",
+  17006
+ ],
+ "https://www.worldadventuresociety.org/staff/danilo-ferrero": [
+  "staff_danilo-ferrero.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/deepak-patidar": [
+  "staff_deepak-patidar.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/ed": [
+  "staff_ed.gz",
+  16992
+ ],
+ "https://www.worldadventuresociety.org/staff/ed-bergsteiger": [
+  "staff_ed-bergsteiger.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/eduardo-nery": [
+  "staff_eduardo-nery.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/elias-maio": [
+  "staff_elias-maio.gz",
+  17000
+ ],
+ "https://www.worldadventuresociety.org/staff/eric-henderson": [
+  "staff_eric-henderson.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/erwan-philippe": [
+  "staff_erwan-philippe.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/fabiana-senna": [
+  "staff_fabiana-senna.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/fatih-cakaci": [
+  "staff_fatih-cakaci.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/fernanda-paiva": [
+  "staff_fernanda-paiva.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/fernando-barros": [
+  "staff_fernando-barros.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/flavio-munaretto-amaral": [
+  "staff_flavio-munaretto-amaral.gz",
+  17013
+ ],
+ "https://www.worldadventuresociety.org/staff/fred-furtado": [
+  "staff_fred-furtado.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/geraldo-wilton": [
+  "staff_geraldo-wilton.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/glauco-fattore": [
+  "staff_glauco-fattore.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/gonzalo-sayavedra": [
+  "staff_gonzalo-sayavedra.gz",
+  17007
+ ],
+ "https://www.worldadventuresociety.org/staff/goyo-lopez-solares": [
+  "staff_goyo-lopez-solares.gz",
+  17008
+ ],
+ "https://www.worldadventuresociety.org/staff/hadi-akkouh": [
+  "staff_hadi-akkouh.gz",
+  17001
+ ],
+ "https://www.worldadventuresociety.org/staff/haroldo-castro": [
+  "staff_haroldo-castro.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/helio-araujo": [
+  "staff_helio-araujo.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/helton-laufer": [
+  "staff_helton-laufer.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/helton-nogas": [
+  "staff_helton-nogas.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/henrique-saldanha": [
+  "staff_henrique-saldanha.gz",
+  17007
+ ],
+ "https://www.worldadventuresociety.org/staff/hudson-lima": [
+  "staff_hudson-lima.gz",
+  17001
+ ],
+ "https://www.worldadventuresociety.org/staff/ingrid-decker": [
+  "staff_ingrid-decker.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/iversen-boscoli": [
+  "staff_iversen-boscoli.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/jaime-rios": [
+  "staff_jaime-rios.gz",
+  17000
+ ],
+ "https://www.worldadventuresociety.org/staff/jan-pollak": [
+  "staff_jan-pollak.gz",
+  17000
+ ],
+ "https://www.worldadventuresociety.org/staff/janair-siqueira": [
+  "staff_janair-siqueira.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/jean-baptiste-gerberon": [
+  "staff_jean-baptiste-gerberon.gz",
+  17012
+ ],
+ "https://www.worldadventuresociety.org/staff/jefferson-costa": [
+  "staff_jefferson-costa.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/jiajian-koh": [
+  "staff_jiajian-koh.gz",
+  17001
+ ],
+ "https://www.worldadventuresociety.org/staff/jim-davis-almeida": [
+  "staff_jim-davis-almeida.gz",
+  17007
+ ],
+ "https://www.worldadventuresociety.org/staff/jorge-hirose": [
+  "staff_jorge-hirose.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/joselle-pinheiro": [
+  "staff_joselle-pinheiro.gz",
+  17006
+ ],
+ "https://www.worldadventuresociety.org/staff/juca-ygarape": [
+  "staff_juca-ygarape.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/julio-lobo": [
+  "staff_julio-lobo.gz",
+  17000
+ ],
+ "https://www.worldadventuresociety.org/staff/junia-belfort": [
+  "staff_junia-belfort.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/jyothi-rongala": [
+  "staff_jyothi-rongala.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/karina-haldrea": [
+  "staff_karina-haldrea.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/karina-oliani": [
+  "staff_karina-oliani.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/karol-meyer": [
+  "staff_karol-meyer.gz",
+  17001
+ ],
+ "https://www.worldadventuresociety.org/staff/katia-valadares": [
+  "staff_katia-valadares.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/keli-crixtina": [
+  "staff_keli-crixtina.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/kelson-rodrigues": [
+  "staff_kelson-rodrigues.gz",
+  17006
+ ],
+ "https://www.worldadventuresociety.org/staff/ken-surritte": [
+  "staff_ken-surritte.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/krushnaa-patil": [
+  "staff_krushnaa-patil.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/lemuel-araujo": [
+  "staff_lemuel-araujo.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/lilian-del-gaudio": [
+  "staff_lilian-del-gaudio.gz",
+  17007
+ ],
+ "https://www.worldadventuresociety.org/staff/liz-parkinson": [
+  "staff_liz-parkinson.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/lucio-flavo-marini-adorno": [
+  "staff_lucio-flavo-marini-adorno.gz",
+  17015
+ ],
+ "https://www.worldadventuresociety.org/staff/luiz-trivelatto": [
+  "staff_luiz-trivelatto.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/luzivan-russo-de-oliveira": [
+  "staff_luzivan-russo-de-oliveira.gz",
+  17015
+ ],
+ "https://www.worldadventuresociety.org/staff/magno-souza": [
+  "staff_magno-souza.gz",
+  17001
+ ],
+ "https://www.worldadventuresociety.org/staff/magnus-olzon": [
+  "staff_magnus-olzon.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/maka": [
+  "staff_maka.gz",
+  16994
+ ],
+ "https://www.worldadventuresociety.org/staff/marcela-lins": [
+  "staff_marcela-lins.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/marcela-tenorio": [
+  "staff_marcela-tenorio.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/marcelo-batista-serra": [
+  "staff_marcelo-batista-serra.gz",
+  17011
+ ],
+ "https://www.worldadventuresociety.org/staff/marcio-prates": [
+  "staff_marcio-prates.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/marco-brotto": [
+  "staff_marco-brotto.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/marco-brotto-2": [
+  "staff_marco-brotto-2.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/marcos-henrique-mascarenhas": [
+  "staff_marcos-henrique-mascarenhas.gz",
+  17017
+ ],
+ "https://www.worldadventuresociety.org/staff/marcus-delacqua": [
+  "staff_marcus-delacqua.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/marlon-macarini": [
+  "staff_marlon-macarini.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/matias-ola": [
+  "staff_matias-ola.gz",
+  17000
+ ],
+ "https://www.worldadventuresociety.org/staff/matt-maynard": [
+  "staff_matt-maynard.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/matt-traver": [
+  "staff_matt-traver.gz",
+  17001
+ ],
+ "https://www.worldadventuresociety.org/staff/mauricio-oliveira": [
+  "staff_mauricio-oliveira.gz",
+  17007
+ ],
+ "https://www.worldadventuresociety.org/staff/melissa-jones": [
+  "staff_melissa-jones.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/michel-zylberberg": [
+  "staff_michel-zylberberg.gz",
+  17007
+ ],
+ "https://www.worldadventuresociety.org/staff/mike-oshea": [
+  "staff_mike-oshea.gz",
+  17000
+ ],
+ "https://www.worldadventuresociety.org/staff/mila-mikhanovskaia": [
+  "staff_mila-mikhanovskaia.gz",
+  17008
+ ],
+ "https://www.worldadventuresociety.org/staff/milton-nogueira": [
+  "staff_milton-nogueira.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/musa-ibrahim": [
+  "staff_musa-ibrahim.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/nadine-moosdorf": [
+  "staff_nadine-moosdorf.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/nora-audra": [
+  "staff_nora-audra.gz",
+  17000
+ ],
+ "https://www.worldadventuresociety.org/staff/odimar-lopez": [
+  "staff_odimar-lopez.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/pablo-casado": [
+  "staff_pablo-casado.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/pamela-salinas": [
+  "staff_pamela-salinas.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/pati-antunes": [
+  "staff_pati-antunes.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/patricia-almeida": [
+  "staff_patricia-almeida.gz",
+  17006
+ ],
+ "https://www.worldadventuresociety.org/staff/paulo-renato-de-carvalho-dias": [
+  "staff_paulo-renato-de-carvalho-dias.gz",
+  17019
+ ],
+ "https://www.worldadventuresociety.org/staff/pemba-sherpa": [
+  "staff_pemba-sherpa.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/priscilla-swellen": [
+  "staff_priscilla-swellen.gz",
+  17007
+ ],
+ "https://www.worldadventuresociety.org/staff/puana-queiroz": [
+  "staff_puana-queiroz.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/rafael-balestieri": [
+  "staff_rafael-balestieri.gz",
+  17007
+ ],
+ "https://www.worldadventuresociety.org/staff/raj-tamang": [
+  "staff_raj-tamang.gz",
+  17000
+ ],
+ "https://www.worldadventuresociety.org/staff/rangel-andrade": [
+  "staff_rangel-andrade.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/reinaldo-figueiredo": [
+  "staff_reinaldo-figueiredo.gz",
+  17009
+ ],
+ "https://www.worldadventuresociety.org/staff/renata-de-oliveira": [
+  "staff_renata-de-oliveira.gz",
+  17008
+ ],
+ "https://www.worldadventuresociety.org/staff/richard-rasmussen": [
+  "staff_richard-rasmussen.gz",
+  17007
+ ],
+ "https://www.worldadventuresociety.org/staff/rob-flood": [
+  "staff_rob-flood.gz",
+  16999
+ ],
+ "https://www.worldadventuresociety.org/staff/rodrigo-yaitul": [
+  "staff_rodrigo-yaitul.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/romina-cultrera": [
+  "staff_romina-cultrera.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/sandro-abreu": [
+  "staff_sandro-abreu.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/sanjib-raj-khanal": [
+  "staff_sanjib-raj-khanal.gz",
+  17007
+ ],
+ "https://www.worldadventuresociety.org/staff/saulo-giordane": [
+  "staff_saulo-giordane.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/sergio-franco": [
+  "staff_sergio-franco.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/sergio-franco-2": [
+  "staff_sergio-franco-2.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/sergio-jimenez": [
+  "staff_sergio-jimenez.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/shafraz-naeem": [
+  "staff_shafraz-naeem.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/silvio-martins": [
+  "staff_silvio-martins.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/simba-munyambo": [
+  "staff_simba-munyambo.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/sonia-paz": [
+  "staff_sonia-paz.gz",
+  16999
+ ],
+ "https://www.worldadventuresociety.org/staff/stella-kleinrath": [
+  "staff_stella-kleinrath.gz",
+  17006
+ ],
+ "https://www.worldadventuresociety.org/staff/stephanie-vidigal": [
+  "staff_stephanie-vidigal.gz",
+  17007
+ ],
+ "https://www.worldadventuresociety.org/staff/sunil-sharma": [
+  "staff_sunil-sharma.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/swellen-fraga": [
+  "staff_swellen-fraga.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/sylvio-gomes": [
+  "staff_sylvio-gomes.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/tania-brotto-haddad": [
+  "staff_tania-brotto-haddad.gz",
+  17009
+ ],
+ "https://www.worldadventuresociety.org/staff/tatiana-zanardi": [
+  "staff_tatiana-zanardi.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/tenzin-jamtsho": [
+  "staff_tenzin-jamtsho.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/tereza-romero": [
+  "staff_tereza-romero.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/thais-tovar": [
+  "staff_thais-tovar.gz",
+  17001
+ ],
+ "https://www.worldadventuresociety.org/staff/thiago-salles": [
+  "staff_thiago-salles.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/tiago-santa-ritta": [
+  "staff_tiago-santa-ritta.gz",
+  17007
+ ],
+ "https://www.worldadventuresociety.org/staff/tim-druett": [
+  "staff_tim-druett.gz",
+  17000
+ ],
+ "https://www.worldadventuresociety.org/staff/unluer-kocan": [
+  "staff_unluer-kocan.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/valter-patrial": [
+  "staff_valter-patrial.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/vanessa-coslop": [
+  "staff_vanessa-coslop.gz",
+  17004
+ ],
+ "https://www.worldadventuresociety.org/staff/veri-bressane": [
+  "staff_veri-bressane.gz",
+  17003
+ ],
+ "https://www.worldadventuresociety.org/staff/veronica-penido": [
+  "staff_veronica-penido.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/vicente-albanez": [
+  "staff_vicente-albanez.gz",
+  17005
+ ],
+ "https://www.worldadventuresociety.org/staff/vitor-braga": [
+  "staff_vitor-braga.gz",
+  17001
+ ],
+ "https://www.worldadventuresociety.org/staff/volker-braun": [
+  "staff_volker-braun.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/staff/walbert-alcoforado": [
+  "staff_walbert-alcoforado.gz",
+  17008
+ ],
+ "https://www.worldadventuresociety.org/staff/wilfredo-yaconis": [
+  "staff_wilfredo-yaconis.gz",
+  17006
+ ],
+ "https://www.worldadventuresociety.org/staff/wuilder-copa": [
+  "staff_wuilder-copa.gz",
+  17002
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/a-aventura-de-viver": [
+  "conteudo-geral_a-aventura-de-viver.gz",
+  37742
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/a-coragem-e-a-arrogancia": [
+  "conteudo-geral_a-coragem-e-a-arrogancia.gz",
+  53165
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/a-corrupcao": [
+  "conteudo-geral_a-corrupcao.gz",
+  52323
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/a-danca-da-luz-e-da-sombra": [
+  "conteudo-geral_a-danca-da-luz-e-da-sombra.gz",
+  52310
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/a-descoberta-de-um-pais-nobre": [
+  "conteudo-geral_a-descoberta-de-um-pais-nobre.gz",
+  54548
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/abencoado": [
+  "conteudo-geral_abencoado.gz",
+  43310
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/bahamas-mergulho-com-tubaroes": [
+  "conteudo-geral_bahamas-mergulho-com-tubaroes.gz",
+  42232
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/canion-5-diamantes": [
+  "conteudo-geral_canion-5-diamantes.gz",
+  39008
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/chegando-a-capital-dos-sherpas": [
+  "conteudo-geral_chegando-a-capital-dos-sherpas.gz",
+  43329
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/de-sao-paulo-para-o-caribe-nossa-vida-no-catamara-ocean-eyes": [
+  "conteudo-geral_de-sao-paulo-para-o-caribe-nossa-vida-no-catamara-ocean-eyes.gz",
+  51812
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/egito": [
+  "conteudo-geral_egito.gz",
+  41673
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/entrevista-com-arthur-simoes-o-mundo-ao-lado": [
+  "conteudo-geral_entrevista-com-arthur-simoes-o-mundo-ao-lado.gz",
+  91038
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/entrevista-com-marcos-palhares-o-ceu-nao-e-o-limite": [
+  "conteudo-geral_entrevista-com-marcos-palhares-o-ceu-nao-e-o-limite.gz",
+  91092
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/expedicoes-culturais-marrakech": [
+  "conteudo-geral_expedicoes-culturais-marrakech.gz",
+  91706
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/faca-fotos-mais-coloridas-qual-o-maior-desafio": [
+  "conteudo-geral_faca-fotos-mais-coloridas-qual-o-maior-desafio.gz",
+  42800
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/iniciando-na-aventura-de-mergulho": [
+  "conteudo-geral_iniciando-na-aventura-de-mergulho.gz",
+  42365
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/introducao-a-fotografia-de-natureza-capturando-a-beleza-natural": [
+  "conteudo-geral_introducao-a-fotografia-de-natureza-capturando-a-beleza-natural.gz",
+  83828
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/introducao-a-fotografia-de-natureza-tipos-de-cameras": [
+  "conteudo-geral_introducao-a-fotografia-de-natureza-tipos-de-cameras.gz",
+  98208
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/mergulho-em-cavernas-cenote-dos-pisos-um-dos-mais-bonitos-da-peninsula-de-yucatan-no-mexico": [
+  "conteudo-geral_mergulho-em-cavernas-cenote-dos-pisos-um-dos-mais-bonitos-da-peninsula-de-yucatan-no-mexico.gz",
+  39628
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/meu-caminho-pelo-sertao-do-rosa": [
+  "conteudo-geral_meu-caminho-pelo-sertao-do-rosa.gz",
+  44734
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/o-novo-normal-e-a-escalada-no-combate-a-outro-virus": [
+  "conteudo-geral_o-novo-normal-e-a-escalada-no-combate-a-outro-virus.gz",
+  36702
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/o-que-e-alimentacao-sustentavel": [
+  "conteudo-geral_o-que-e-alimentacao-sustentavel.gz",
+  51763
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/para-que-serve-a-tempestade": [
+  "conteudo-geral_para-que-serve-a-tempestade.gz",
+  58328
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/pedreira-do-bigua-em-laranjal-paulista-opcao-para-os-mergulhadores-de-sao-paulo": [
+  "conteudo-geral_pedreira-do-bigua-em-laranjal-paulista-opcao-para-os-mergulhadores-de-sao-paulo.gz",
+  39528
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/per-siga-seu-sonho": [
+  "conteudo-geral_per-siga-seu-sonho.gz",
+  51546
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/remada-de-circum-navegacao-da-ilhabela-de-surfski-3-dias": [
+  "conteudo-geral_remada-de-circum-navegacao-da-ilhabela-de-surfski-3-dias.gz",
+  56351
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/saiba-mais-sobre-a-hipotermia": [
+  "conteudo-geral_saiba-mais-sobre-a-hipotermia.gz",
+  38126
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/sanner-moraes-canionismo": [
+  "conteudo-geral_sanner-moraes-canionismo.gz",
+  83320
+ ],
+ "https://www.worldadventuresociety.org/conteudo-geral/voo-para-lukla-e-primeiro-dia-de-trekking": [
+  "conteudo-geral_voo-para-lukla-e-primeiro-dia-de-trekking.gz",
+  43396
+ ],
+ "https://www.worldadventuresociety.org/temas/4x4": [
+  "temas_4x4.gz",
+  14307
+ ],
+ "https://www.worldadventuresociety.org/temas/aconcagua": [
+  "temas_aconcagua.gz",
+  14313
+ ],
+ "https://www.worldadventuresociety.org/temas/aeroespacial": [
+  "temas_aeroespacial.gz",
+  14316
+ ],
+ "https://www.worldadventuresociety.org/temas/afeganistao": [
+  "temas_afeganistao.gz",
+  14315
+ ],
+ "https://www.worldadventuresociety.org/temas/africa": [
+  "temas_africa.gz",
+  14310
+ ],
+ "https://www.worldadventuresociety.org/temas/altiplano": [
+  "temas_altiplano.gz",
+  14313
+ ],
+ "https://www.worldadventuresociety.org/temas/america-do-sul": [
+  "temas_america-do-sul.gz",
+  14318
+ ],
+ "https://www.worldadventuresociety.org/temas/andes": [
+  "temas_andes.gz",
+  14309
+ ],
+ "https://www.worldadventuresociety.org/temas/animais": [
+  "temas_animais.gz",
+  14311
+ ],
+ "https://www.worldadventuresociety.org/temas/argentina": [
+  "temas_argentina.gz",
+  14313
+ ],
+ "https://www.worldadventuresociety.org/temas/artico": [
+  "temas_artico.gz",
+  14310
+ ],
+ "https://www.worldadventuresociety.org/temas/audiovisual": [
+  "temas_audiovisual.gz",
+  14315
+ ],
+ "https://www.worldadventuresociety.org/temas/aurora-boreal": [
+  "temas_aurora-boreal.gz",
+  14317
+ ],
+ "https://www.worldadventuresociety.org/temas/aventuras": [
+  "temas_aventuras.gz",
+  14313
+ ],
+ "https://www.worldadventuresociety.org/temas/base-jump": [
+  "temas_base-jump.gz",
+  14313
+ ],
+ "https://www.worldadventuresociety.org/temas/bicicleta": [
+  "temas_bicicleta.gz",
+  14313
+ ],
+ "https://www.worldadventuresociety.org/temas/bolivia": [
+  "temas_bolivia.gz",
+  14311
+ ],
+ "https://www.worldadventuresociety.org/temas/brasil": [
+  "temas_brasil.gz",
+  14310
+ ],
+ "https://www.worldadventuresociety.org/temas/caiaque": [
+  "temas_caiaque.gz",
+  14311
+ ],
+ "https://www.worldadventuresociety.org/temas/canionismo": [
+  "temas_canionismo.gz",
+  14314
+ ],
+ "https://www.worldadventuresociety.org/temas/canoagem": [
+  "temas_canoagem.gz",
+  14312
+ ],
+ "https://www.worldadventuresociety.org/temas/canoas": [
+  "temas_canoas.gz",
+  14310
+ ],
+ "https://www.worldadventuresociety.org/temas/casais": [
+  "temas_casais.gz",
+  14310
+ ],
+ "https://www.worldadventuresociety.org/temas/chile": [
+  "temas_chile.gz",
+  14309
+ ],
+ "https://www.worldadventuresociety.org/temas/ciclismo": [
+  "temas_ciclismo.gz",
+  14312
+ ],
+ "https://www.worldadventuresociety.org/temas/cicloturismo": [
+  "temas_cicloturismo.gz",
+  14316
+ ],
+ "https://www.worldadventuresociety.org/temas/cultura": [
+  "temas_cultura.gz",
+  14311
+ ],
+ "https://www.worldadventuresociety.org/temas/desafios": [
+  "temas_desafios.gz",
+  14312
+ ],
+ "https://www.worldadventuresociety.org/temas/deserto": [
+  "temas_deserto.gz",
+  14311
+ ],
+ "https://www.worldadventuresociety.org/temas/esporte": [
+  "temas_esporte.gz",
+  14311
+ ],
+ "https://www.worldadventuresociety.org/temas/eventos": [
+  "temas_eventos.gz",
+  14311
+ ],
+ "https://www.worldadventuresociety.org/temas/expedicoes": [
+  "temas_expedicoes.gz",
+  14314
+ ],
+ "https://www.worldadventuresociety.org/temas/exploracao": [
+  "temas_exploracao.gz",
+  14314
+ ],
+ "https://www.worldadventuresociety.org/temas/finlandia": [
+  "temas_finlandia.gz",
+  14313
+ ],
+ "https://www.worldadventuresociety.org/temas/fitz-roy": [
+  "temas_fitz-roy.gz",
+  14312
+ ],
+ "https://www.worldadventuresociety.org/temas/fotografia": [
+  "temas_fotografia.gz",
+  14314
+ ],
+ "https://www.worldadventuresociety.org/temas/fotos-humanizadas": [
+  "temas_fotos-humanizadas.gz",
+  14321
+ ],
+ "https://www.worldadventuresociety.org/temas/galeria-de-videos": [
+  "temas_galeria-de-videos.gz",
+  14321
+ ],
+ "https://www.worldadventuresociety.org/temas/geleira": [
+  "temas_geleira.gz",
+  14311
+ ],
+ "https://www.worldadventuresociety.org/temas/gelo": [
+  "temas_gelo.gz",
+  14308
+ ],
+ "https://www.worldadventuresociety.org/temas/grecia": [
+  "temas_grecia.gz",
+  14310
+ ],
+ "https://www.worldadventuresociety.org/temas/historia": [
+  "temas_historia.gz",
+  14312
+ ],
+ "https://www.worldadventuresociety.org/temas/ilhas": [
+  "temas_ilhas.gz",
+  14309
+ ],
+ "https://www.worldadventuresociety.org/temas/inverno": [
+  "temas_inverno.gz",
+  14311
+ ],
+ "https://www.worldadventuresociety.org/temas/jalapao": [
+  "temas_jalapao.gz",
+  14311
+ ],
+ "https://www.worldadventuresociety.org/temas/manguistau": [
+  "temas_manguistau.gz",
+  14314
+ ],
+ "https://www.worldadventuresociety.org/temas/marrocos": [
+  "temas_marrocos.gz",
+  14312
+ ],
+ "https://www.worldadventuresociety.org/temas/mendoza": [
+  "temas_mendoza.gz",
+  14311
+ ],
+ "https://www.worldadventuresociety.org/temas/mergulho": [
+  "temas_mergulho.gz",
+  14312
+ ],
+ "https://www.worldadventuresociety.org/temas/mergulho-em-caverna": [
+  "temas_mergulho-em-caverna.gz",
+  14323
+ ],
+ "https://www.worldadventuresociety.org/temas/montanha": [
+  "temas_montanha.gz",
+  14312
+ ],
+ "https://www.worldadventuresociety.org/temas/montanhismo": [
+  "temas_montanhismo.gz",
+  14315
+ ],
+ "https://www.worldadventuresociety.org/temas/motociclismo": [
+  "temas_motociclismo.gz",
+  14316
+ ],
+ "https://www.worldadventuresociety.org/temas/mundo-arabe": [
+  "temas_mundo-arabe.gz",
+  14315
+ ],
+ "https://www.worldadventuresociety.org/temas/noite": [
+  "temas_noite.gz",
+  14309
+ ],
+ "https://www.worldadventuresociety.org/temas/noruega": [
+  "temas_noruega.gz",
+  14311
+ ],
+ "https://www.worldadventuresociety.org/temas/oceanos": [
+  "temas_oceanos.gz",
+  14311
+ ],
+ "https://www.worldadventuresociety.org/temas/off-road": [
+  "temas_off-road.gz",
+  14312
+ ],
+ "https://www.worldadventuresociety.org/temas/onca-pintada": [
+  "temas_onca-pintada.gz",
+  14316
+ ],
+ "https://www.worldadventuresociety.org/temas/overlanding": [
+  "temas_overlanding.gz",
+  14315
+ ],
+ "https://www.worldadventuresociety.org/temas/paisagens": [
+  "temas_paisagens.gz",
+  14313
+ ],
+ "https://www.worldadventuresociety.org/temas/paleontologia": [
+  "temas_paleontologia.gz",
+  14317
+ ],
+ "https://www.worldadventuresociety.org/temas/pantanal": [
+  "temas_pantanal.gz",
+  14312
+ ],
+ "https://www.worldadventuresociety.org/temas/paramotor": [
+  "temas_paramotor.gz",
+  14313
+ ],
+ "https://www.worldadventuresociety.org/temas/paraquedismo": [
+  "temas_paraquedismo.gz",
+  14316
+ ],
+ "https://www.worldadventuresociety.org/temas/patagonia": [
+  "temas_patagonia.gz",
+  14313
+ ],
+ "https://www.worldadventuresociety.org/temas/polar": [
+  "temas_polar.gz",
+  14309
+ ],
+ "https://www.worldadventuresociety.org/temas/producao": [
+  "temas_producao.gz",
+  14312
+ ],
+ "https://www.worldadventuresociety.org/temas/resgate": [
+  "temas_resgate.gz",
+  14311
+ ],
+ "https://www.worldadventuresociety.org/temas/revistas": [
+  "temas_revistas.gz",
+  14312
+ ],
+ "https://www.worldadventuresociety.org/temas/russia": [
+  "temas_russia.gz",
+  14310
+ ],
+ "https://www.worldadventuresociety.org/temas/salar-de-uyuni": [
+  "temas_salar-de-uyuni.gz",
+  14318
+ ],
+ "https://www.worldadventuresociety.org/temas/series": [
+  "temas_series.gz",
+  14310
+ ],
+ "https://www.worldadventuresociety.org/temas/snorkel": [
+  "temas_snorkel.gz",
+  14311
+ ],
+ "https://www.worldadventuresociety.org/temas/suecia": [
+  "temas_suecia.gz",
+  14310
+ ],
+ "https://www.worldadventuresociety.org/temas/sustentabilidade": [
+  "temas_sustentabilidade.gz",
+  14320
+ ],
+ "https://www.worldadventuresociety.org/temas/svalbard": [
+  "temas_svalbard.gz",
+  14312
+ ]
+}
