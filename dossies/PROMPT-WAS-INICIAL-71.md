@@ -9,13 +9,19 @@ Chat "WAS Inicial 71". Clone o repo GitHub Alberto-Andrich/was-mapa-dados (add_r
 - dossies/NOTAS-PROXIMO-PROMPT.md.
 Veja se há dossiê mais novo (ls dossies | grep DOSSIE | sort | tail -3). Atenção: outra sessão minha também dá push no repo. Faça sempre git pull --rebase (commite antes) e confira se a versão já existe antes de criar uma nova.
 
-PRIORIDADE ABSOLUTA DESTE CHAT: voltar a fazer os destinos (pedido meu de 21/12 21h31).
-Fila da Europa, um destino de cada vez, próximo gerador e83:
-(1) Ucrânia: nível 4, modo alerta (e53.py).
-(2) Vaticano: país sem parque nacional (dica 251).
-(3) Espanha e Suécia: guias novos, mesmo já tendo destinos.
-(4) Rússia: ENTRA, com vários destinos novos. É o maior país do mundo, e nós não temos nada a ver com a guerra. Não repetir os 7 que já existem (mount-elbrus, murmansk, kola-superdeep-borehole, lake-baikal, wrangel-island, cape-chelyuskin, northeast-passage). Ideias: vulcões de Kamchatka, Montes Altai, Pilares de Lena, planalto de Putorana, Carélia/Kizhi.
-Para todos: dicas 168/177/242/250/266/269/275–280; níveis dos EUA no fim do LEIA. Cada destino novo entra no FOTOW de um destinos-atlas-1.0.8 (o 1.0.7 está no ar). Publicar está liberado de novo, só no espelho.
+PRIORIDADES DESTE CHAT (pedido meu de 21/12 21h40):
+1. Renomear o chat (acima): é a primeira coisa.
+2. Seguir com os destinos, em sequência, até terminar todos os países que faltam em todos os continentes: Europa → Ásia → Oceania → o resto. A lista está em dossies/FALTAM-DESTINOS-2026-12-21.md; África e América do Sul já estão completas. Um destino de cada vez; próximo gerador e83.
+   Europa:
+   (a) Ucrânia: nível 4, modo alerta (e53.py).
+   (b) Vaticano: país sem parque nacional (dica 251).
+   (c) Espanha e Suécia: guias novos, mesmo já tendo destinos.
+   (d) Rússia: ENTRA, com vários destinos novos. É o maior país do mundo, e nós não temos nada a ver com a guerra. Não repetir os 7 que já existem (mount-elbrus, murmansk, kola-superdeep-borehole, lake-baikal, wrangel-island, cape-chelyuskin, northeast-passage). Ideias: vulcões de Kamchatka, Montes Altai, Pilares de Lena, planalto de Putorana, Carélia/Kizhi.
+   Ásia: seguir a lista do FALTAM-DESTINOS.
+   - Os transcontinentais (Chipre, Geórgia, Armênia, Azerbaijão) entram nos dois continentes, com nota.
+   - Modo alerta onde os avisos mandarem não viajar; territórios de status disputado: dica 252.
+   Depois, a Oceania e o resto.
+   Para todos: dicas 168/177/242/250/266/269/275–280; níveis dos EUA no fim do LEIA. Cada destino novo entra no FOTOW de um destinos-atlas novo (1.0.8, 1.0.9…; o 1.0.7 está no ar). Publicar está liberado de novo, só no espelho; junte vários destinos por publicação.
 
 Regras:
 - Tudo só no espelho: publish_site com customDomains [] e publishToWebflowSubdomain true, 2 vezes com ~60 s de intervalo (a primeira costuma não pegar). NUNCA publish_collection_items. Confira em was-mirror.webflow.io e me avise quando estiver no ar.
@@ -42,7 +48,7 @@ Perguntas abertas comigo (21/12 21h35; o PENDENTES-ALBERTO.md é que vale):
 - 33-A, robots.txt: já está pronto em ferramentas/robos/PASSO-A-PASSO-ROBOTS.md. Eu colo no painel, e ele vale na próxima publicação oficial.
 - 31 (senha do espelho): vou estudar. Não mude antes de me consultar.
 
-Depois dos destinos:
+Quando os destinos permitirem (ex.: esperando um workflow):
 (5) Acompanhar o consumo do Webflow em 22 e 23/12 (meta abaixo de ~1,6 GB por dia; RELATORIO-ECONOMIA-2026-12-21.md).
 (6) Levar ao Worker os scripts que ainda vêm do CDN nas grandes reportagens (páginas estáticas, por amostragem) e no modelo de galerias (wasgalidiomas). Os que estão dentro de blocos de código vão com passo a passo para mim.
 (7) Conferir a 2ª rodada do Plantão (trig_01DfziCKBnMNU37YakTSShhn), só conferir (dica 256).
