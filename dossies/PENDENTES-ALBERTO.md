@@ -102,3 +102,4 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - Achado: o texto do Mapa na Home diz "mais de 6 mil áreas protegidas"; o mapa tem 10.511. Corrigir nas 4 línguas.
 - 22/12 20h04: en. e pt.worldadventuresociety.org (Weglot antigo) dão erro 1014 do Cloudflare; não vazam o site. Corrigir: nuvem laranja nos dois (clique dele) + rota no Worker desviando para /en e /. Há um link para en.worldadventuresociety.org na Home nova: achar e tirar.
 - 22/12 20h09: envio REAL do formulário no domínio oficial OK (nome, e-mail, telefone, autorizações, idioma e origem chegaram por e-mail do Webflow). Antes de divulgar: código G- (opcional) e prévia do link no WhatsApp.
+- 22/12 20h35: GA4 no teaser (G-XGVYVG8CFB). Falta: albertoandrich@gmail.com como 2º administrador do GA; marcar generate_lead como evento principal; pôr o GA no PORTAL (com aviso de cookies nas 4 línguas) antes de 31/12; ligar Search Console.
