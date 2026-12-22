@@ -241,3 +241,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e91 · Planalto de Putorana (RU), 2026-12-21
 - Item `6b29d3ad2b4fee322e6c7bcc`, slug `putorana-plateau`, fila `e91-putorana.json`, alerta `ru`, atlas-rascunho. Foto `Тишина озера Дюпкун.jpg`, Александр Лещёнок, CC BY-SA 4.0; chave `___________________-883ad11c`.
+
+## e92 · Parque Nacional de Band-e Amir (AF), 2026-12-22
+- Item `6b2a30c763f714c80168ef1a`, slug `band-e-amir-national-park`, fila `e92-band-e-amir.json`, alerta `af`, atlas-rascunho. Foto `Band-e-Amir National Park.jpg`, U.S. Department of State, Public domain; chave `Band-e-Amir_National_Park-754f82fb`.
