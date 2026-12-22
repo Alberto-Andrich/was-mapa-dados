@@ -25,8 +25,11 @@ with sync_playwright() as p:
                 pg.goto(B+('' if l=='pt' else '/'+l)+t['u'],wait_until='domcontentloaded',timeout=60000)
                 pg.wait_for_timeout(t.get('espera',6000))
                 if t.get('css'): pg.add_style_tag(content=t['css'])
+                if t.get('clicar'):
+                    r=pg.evaluate('''n=>{const b=[...document.querySelectorAll('button,a')].filter(e=>e.offsetParent&&e.closest('[class*=tut],[id*=tut],[role=dialog]'));const x=b.find(e=>/^(×|✕|x)$/i.test(e.textContent.trim())||/fechar|close|cerrar|fermer/i.test(e.getAttribute('aria-label')||''));if(x){x.click();return 'fechou'}return b.map(e=>e.className+':'+e.textContent.trim()).join('|')}''',t['clicar']); print('tutorial:',r)
+                    pg.wait_for_timeout(4000)
                 h=t.get('h',800)
-                for y in range(0,h,600): pg.evaluate('y=>scrollTo(0,y)',y); pg.wait_for_timeout(500)
+                for y in range(0,h+t.get('y',0),600): pg.evaluate('y=>scrollTo(0,y)',y); pg.wait_for_timeout(500)
                 if t.get('sel'): pg.evaluate("s=>{const e=document.querySelector(s);if(e)scrollTo(0,e.getBoundingClientRect().top+scrollY-(%d))}"%t.get('folga',90),t['sel'])
                 else: pg.evaluate('scrollTo(0,%d)'%t.get('y',0))
                 pg.wait_for_timeout(1500)
@@ -34,7 +37,7 @@ with sync_playwright() as p:
                 tiles=[]
                 if h<=800: pg.screenshot(path='/tmp/a.png'); im=Image.open('/tmp/a.png').convert('RGB')
                 else:
-                    pg.screenshot(path='/tmp/a.png',full_page=True); im=Image.open('/tmp/a.png').convert('RGB'); y0=int(y0*im.width/1280); im=im.crop((0,y0,im.width,min(im.height,y0+h)))
+                    pg.screenshot(path='/tmp/a.png',full_page=True); y0=t.get('y',0); im=Image.open('/tmp/a.png').convert('RGB'); y0=int(y0*im.width/1280); im=im.crop((0,y0,im.width,min(im.height,y0+h)))
                 im=im.resize((1000,round(im.height*1000/im.width)),Image.LANCZOS); im.save(f,'WEBP',quality=74,method=6)
                 print(f,im.size,os.path.getsize(f)//1024,'KB')
             except Exception as e: print('ERRO',f,str(e)[:200])
