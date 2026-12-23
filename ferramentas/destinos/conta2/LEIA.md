@@ -167,3 +167,4 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
   - Pamukkale usa foto com Licença Arte Livre (FAL): é livre para uso comercial, mas confira se o template aceita esse nome de licença.
   - Ordem sugerida: Luxor primeiro (eclipse de 02/08/2027), depois Quebrada de Humahuaca (carnaval de 06 a 09/02/2027) e Rovaniemi (inverno).
 - 23/12/2026 19h48: lote 8 completo. Partes A e B prontas; Parte C, e213 a e237, 25 de 25. check.py OK em todos; nome, autor e licença das fotos batem com a lista conferida no Commons.
+- - Lote 9, Parte A, plano de segurança "Se eu não voltar": pronto às 23/12/2026 20h53 em `servico-plano.md` (4 línguas, 19 campos, 6 obrigatórios). Sem confirmar: número da polícia da Nova Zelândia para quem liga de fora (as duas páginas oficiais divergem); regra das 24 horas para adultos na França e na Espanha. O texto de privacidade só vale se nada for guardado no servidor.
