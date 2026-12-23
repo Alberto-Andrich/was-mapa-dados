@@ -286,3 +286,15 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e106 · Lago Karakul (TJ), 2026-12-23
 - Item `6b2bd2bacedf2ee8cf819a69`, slug `karakul-lake-tajikistan`, fila `e106-tadjiquistao.json`, alerta `tj`, atlas-rascunho. Foto `Karakul_lake_Tajikistan.jpg`, Ekrem Canli, CC BY-SA 3.0; chave `Karakul_lake_Tajikistan-a2990fa2`.
+
+## e109 · Caverna de Kong Lor (LA), 2026-12-23
+- Item `6b2bd4d2cbdc5b587d25bb89`, slug `kong-lor-cave`, fila `e109-laos.json`, alerta `la`, atlas-rascunho. Foto `20171120_Wlot_jaskini_Kong_Lor_w_Laosie_3663_DxO.jpg`, Jakub Hałun, CC BY-SA 4.0; chave `20171120_Wlot_jaskini_Kong_Lor_w_Laosie_3663_DxO-3a3ceec8`.
+
+## e110 · Atol Baa e baía de Hanifaru (MV), 2026-12-23
+- Item `6b2bd4d2cbdc5b587d25bb8e`, slug `baa-atoll-hanifaru-bay`, fila `e110-maldivas.json`, alerta `mv`, atlas-rascunho. Foto `Manta_alfredi_Maldives.JPG`, Ahmed Abdul Rahman, CC BY-SA 3.0; chave `Manta_alfredi_Maldives-28b4ccbd`.
+
+## e111 · Hegra (SA), 2026-12-23
+- Item `6b2bd4d2cbdc5b587d25bb93`, slug `hegra-alula`, fila `e111-arabia-saudita.json`, alerta `sa`, atlas-rascunho. Foto `Qasr_al-Bint_necropolis,_Tomb_21,_Hegra_(Mada'in_Salih),_the_kingdom's_second_Nabatean_capital_after_Petra,_Saudi_Arabia_-_53535196660.jpg`, Following Hadrian (Carole Raddato), CC BY-SA 2.0; chave `Qasr_al-Bint_necropolis__Tomb_21__Hegra__Mada_in_Salih___the-f0a8cf01`.
+
+## e112 · Ilha de Jaco (TL), 2026-12-23
+- Item `6b2bd4d2cbdc5b587d25bb98`, slug `jaco-island`, fila `e112-timor-leste.json`, alerta `tl`, atlas-rascunho. Foto `JIS_-_Beach_and_turquoise_waters_on_Jaco_Island,_Timor-Leste,_2019.jpg`, Josep M. Gracia, CC BY-SA 4.0; chave `JIS_-_Beach_and_turquoise_waters_on_Jaco_Island__Timor-Leste-cc013d76`.
