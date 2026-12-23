@@ -592,3 +592,63 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e212 · Bonito (BR), 2026-12-23
 - Item `6b2c2d72bf882065ea5ff9af`, slug `bonito`, fila `e212-bonito.json`, alerta `br`, atlas-rascunho. Foto `FlavioAndre RioSucuri Bonito MS (40367785564).jpg`, Flavio André / MTur Destinos, Public domain; chave `FlavioAndre_RioSucuri_Bonito_MS__40367785564_-c2b1137b`.
+
+## e213 · Luxor e o Vale dos Reis (EG), 2026-12-23
+- Item `6b2c4dae8539b8d1e1763fd8`, slug `luxor-valley-of-the-kings`, fila `e213-luxor-valley-of-the-kings.json`, alerta `eg`, atlas-rascunho. Foto `Luxor Temple R04.jpg`, Marc Ryckaert, CC BY 3.0; chave `Luxor_Temple_R04-d87f739`.
+
+## e214 · Pirâmides de Gizé (EG), 2026-12-23
+- Item `6b2c4dae8539b8d1e1763fdd`, slug `pyramids-of-giza`, fila `e214-pyramids-of-giza.json`, alerta `eg`, atlas-rascunho. Foto `Pyramids of Giza and boat pit.jpg`, kallerna, CC BY-SA 3.0; chave `Pyramids_of_Giza_and_boat_pit-71639b62`.
+
+## e215 · Monte Roraima (BR), 2026-12-23
+- Item `6b2c4dae8539b8d1e1763fe2`, slug `mount-roraima`, fila `e215-mount-roraima.json`, alerta `br`, atlas-rascunho. Foto `Monte Roraima e Kukenan Tepui no retorno a casa.jpg`, Ney Teixeira de Freitas Guimarães Filho, CC BY-SA 4.0; chave `Monte_Roraima_e_Kukenan_Tepui_no_retorno_a_casa-8e3a6a66`.
+
+## e216 · Antelope Canyon e Horseshoe Bend (US), 2026-12-23
+- Item `6b2c4dae8539b8d1e1763fe7`, slug `antelope-canyon-horseshoe-bend`, fila `e216-antelope-canyon-horseshoe-bend.json`, alerta `us`, atlas-rascunho. Foto `Horseshoe Bend Arizona dllu.jpg`, Dllu, CC BY-SA 4.0; chave `Horseshoe_Bend_Arizona_dllu-ad45bdc7`.
+
+## e217 · Grande Muralha da China (CN), 2026-12-23
+- Item `6b2c4dae8539b8d1e1763fec`, slug `great-wall-of-china-beijing`, fila `e217-great-wall-of-china-beijing.json`, alerta `cn`, atlas-rascunho. Foto `20090529 Great Wall 8185.jpg`, Jakub Hałun, CC BY-SA 3.0; chave `20090529_Great_Wall_8185-9742763b`.
+
+## e218 · Chichén Itzá e os cenotes de Yucatán (MX), 2026-12-23
+- Item `6b2c4dae8539b8d1e1763ff1`, slug `chichen-itza-and-yucatan-cenotes`, fila `e218-chichen-itza-and-yucatan-cenotes.json`, alerta `mx`, atlas-rascunho. Foto `Chichen Itza 2.jpg`, Daniel Schwen, CC BY-SA 4.0; chave `Chichen_Itza_2-26138e80`.
+
+## e219 · Caminito del Rey (ES), 2026-12-23
+- Item `6b2c4dae8539b8d1e1763ff6`, slug `caminito-del-rey`, fila `e219-caminito-del-rey.json`, alerta `es`, atlas-rascunho. Foto `Caminito del Rey, Nichos de San Cristobal y Viaducto ferroviario.jpg`, Malopez 21, CC BY-SA 4.0; chave `Caminito_del_Rey__Nichos_de_San_Cristobal_y_Viaducto_ferrovi-b16bcf66`.
+
+## e220 · Bryce Canyon (US), 2026-12-23
+- Item `6b2c4dae8539b8d1e1763ffb`, slug `bryce-canyon-national-park`, fila `e220-bryce-canyon-national-park.json`, alerta `us`, atlas-rascunho. Foto `Bryce Amphitheater from Sunrise Point, Bryce Canyon National Park, Utah.jpg`, Christian David, CC BY-SA 4.0; chave `Bryce_Amphitheater_from_Sunrise_Point__Bryce_Canyon_National-830bedfa`.
+
+## e221 · Parque Nacional Grand Teton (US), 2026-12-23
+- Item `6b2c4dae8539b8d1e1764000`, slug `grand-teton-national-park`, fila `e221-grand-teton-national-park.json`, alerta `us`, atlas-rascunho. Foto `Central Teton range WY1.jpg`, Acroterion, CC BY-SA 4.0; chave `Central_Teton_range_WY1-10e4466e`.
+
+## e222 · Costa de Nā Pali (US), 2026-12-23
+- Item `6b2c4dae8539b8d1e1764005`, slug `na-pali-coast`, fila `e222-na-pali-coast.json`, alerta `us`, atlas-rascunho. Foto `Na Pali Coast Kauai Hawaii (32406276598).jpg`, dronepicr, CC BY 2.0; chave `Na_Pali_Coast_Kauai_Hawaii__32406276598_-a52f66c5`.
+
+## e223 · Ilha Grande (BR), 2026-12-23
+- Item `6b2c4dafb44bdc67fadbe900`, slug `ilha-grande`, fila `e223-ilha-grande.json`, alerta `br`, atlas-rascunho. Foto `Praia de Lopes Mendes em Ilha Grande RJ.jpg`, Cibele Brugnera, CC BY-SA 4.0; chave `Praia_de_Lopes_Mendes_em_Ilha_Grande_RJ-f35919b5`.
+
+## e224 · Alter do Chão (BR), 2026-12-23
+- Item `6b2c4dafb44bdc67fadbe905`, slug `alter-do-chao`, fila `e224-alter-do-chao.json`, alerta `br`, atlas-rascunho. Foto `Ilha do Amor, Álter do Chão.JPG`, Lais Castro, CC BY-SA 4.0; chave `Ilha_do_Amor___lter_do_Ch_o-5749b1`.
+
+## e229 · Geirangerfjord (NO), 2026-12-23
+- Item `6b2c4dafb44bdc67fadbe90a`, slug `geirangerfjord`, fila `e229-geirangerfjord.json`, alerta `no`, atlas-rascunho. Foto `Fiordo de Geiranger desde Flydalsjuvet, Noruega, 2019-09-07, DD 59.jpg`, Diego Delso, CC BY-SA 4.0; chave `Fiordo_de_Geiranger_desde_Flydalsjuvet__Noruega__2019-09-07_-c973a64b`.
+
+## e230 · Rovaniemi e Lapônia finlandesa (FI), 2026-12-23
+- Item `6b2c4dafb44bdc67fadbe90f`, slug `rovaniemi-finnish-lapland`, fila `e230-rovaniemi-finnish-lapland.json`, alerta `fi`, atlas-rascunho. Foto `20150220 123002-Lapponia Rovaniemi-P2200525- (17089424675).jpg`, Alex Zanuccoli, CC BY-SA 2.0; chave `20150220_123002-Lapponia_Rovaniemi-P2200525-__17089424675_-eb0194da`.
+
+## e231 · Calçada dos Gigantes (GB), 2026-12-23
+- Item `6b2c4dafb44bdc67fadbe914`, slug `giants-causeway`, fila `e231-giants-causeway.json`, alerta `gb`, atlas-rascunho. Foto `Giant's Causeway (14).JPG`, Chmee2, CC BY 3.0; chave `Giant_s_Causeway__14_-24a107dd`.
+
+## e232 · Pamukkale (TR), 2026-12-23
+- Item `6b2c4dafb44bdc67fadbe919`, slug `pamukkale`, fila `e232-pamukkale.json`, alerta `tr`, atlas-rascunho. Foto `TR Pamukkale White Terraces asv2020-02 img14.jpg`, A.Savin, FAL; chave `TR_Pamukkale_White_Terraces_asv2020-02_img14-8b98b8a1`.
+
+## e233 · Kumano Kodo (JP), 2026-12-23
+- Item `6b2c4dafb44bdc67fadbe91e`, slug `kumano-kodo`, fila `e233-kumano-kodo.json`, alerta `jp`, atlas-rascunho. Foto `Nachikatsuura Seiganto-ji Three-Storied Pagoda & Nachi Falls 02.jpg`, Zairon, CC BY 4.0; chave `Nachikatsuura_Seiganto-ji_Three-Storied_Pagoda___Nachi_Falls-3cd14b08`.
+
+## e234 · Vale de Hunza (PK), 2026-12-23
+- Item `6b2c4dafb44bdc67fadbe923`, slug `hunza-valley`, fila `e234-hunza-valley.json`, alerta `pk`, atlas-rascunho. Foto `Hunza Valley, view from Eagle's Nest.jpg`, Alllexxxis, CC BY-SA 4.0; chave `Hunza_Valley__view_from_Eagle_s_Nest-c0d62d6f`.
+
+## e235 · Zanzibar (TZ), 2026-12-23
+- Item `6b2c4dafb44bdc67fadbe928`, slug `zanzibar`, fila `e235-zanzibar.json`, alerta `tz`, atlas-rascunho. Foto `Nungwi Beach, Zanzibar, Tanzania (south view from Z Hotel).jpg`, Paul W, CC0; chave `Nungwi_Beach__Zanzibar__Tanzania__south_view_from_Z_Hotel_-ef9dda89`.
+
+## e236 · Garden Route e Otter Trail (ZA), 2026-12-23
+- Item `6b2c4dafb44bdc67fadbe92d`, slug `garden-route-otter-trail`, fila `e236-garden-route-otter-trail.json`, alerta `za`, atlas-rascunho. Foto `Storms River Mouth.jpg`, Russell James Smith, CC BY 2.0; chave `Storms_River_Mouth-1b7adce3`.
