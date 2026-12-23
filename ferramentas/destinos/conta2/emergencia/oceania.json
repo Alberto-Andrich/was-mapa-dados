@@ -1,0 +1,524 @@
+{
+ "AU": {
+  "pais": "Austrália",
+  "policia": "000",
+  "ambulancia": "000",
+  "bombeiros": "000",
+  "geral": "000",
+  "resgate_montanha": null,
+  "resgate_mar": "1800 641 792 / +61 2 6230 6811",
+  "obs": {
+   "pt": "Para resgate no mar, o primeiro número vale dentro do país e o segundo, fora dele. O 112 também funciona em celular e telefone por satélite.",
+   "en": "For sea rescue, the first number works inside the country and the second from abroad. 112 also works from mobile and satellite phones.",
+   "es": "Para rescate en el mar, el primer número sirve dentro del país y el segundo, desde fuera. El 112 también funciona en móviles y teléfonos satelitales.",
+   "fr": "Pour le secours en mer, le premier numéro sert dans le pays et le second depuis l’étranger. Le 112 marche aussi depuis un mobile ou un téléphone satellite."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/australia/getting-help",
+   "https://amsa.gov.au/contact",
+   "https://www.amsa.gov.au/vessels-operators/incident-reporting?page=99"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "NZ": {
+  "pais": "Nova Zelândia",
+  "policia": "111",
+  "ambulancia": "111",
+  "bombeiros": "111",
+  "geral": "111",
+  "resgate_montanha": "111",
+  "resgate_mar": "111 / 0508 472 269 / +64 4 577 8030",
+  "obs": {
+   "pt": "Perdeu-se na trilha ou na montanha: ligue 111 e peça a polícia (Police). No mar perto da costa, também 111; em alto-mar, a central de resgate atende nos outros dois números, e o último vale do exterior.",
+   "en": "Lost on a trail or in the mountains: call 111 and ask for Police. At sea near the coast, also 111; offshore, the rescue centre answers on the other two numbers, and the last one works from abroad.",
+   "es": "Si te pierdes en un sendero o en la montaña: llama al 111 y pide la policía (Police). En el mar cerca de la costa, también 111; en alta mar, el centro de rescate atiende en los otros dos números, y el último sirve desde el extranjero.",
+   "fr": "Perdu sur un sentier ou en montagne : appelez le 111 et demandez la police (Police). En mer près des côtes, aussi le 111 ; au large, le centre de secours répond aux deux autres numéros, et le dernier sert depuis l’étranger."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/new-zealand/getting-help",
+   "https://nzsar.cwp.govt.nz/about-us-2/contact-us",
+   "https://nzsar.cwp.govt.nz/nzs-sar/awareness/determining-the-sar-category-1-or-2",
+   "https://www.linz.govt.nz/system/files/2025-06/Contact%20details%20for%20Maritime%20New%20Zealand%20offices%20-%20July%202025%20-%20June%202026.pdf"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "FJ": {
+  "pais": "Fiji",
+  "policia": "917 / 911",
+  "ambulancia": "911",
+  "bombeiros": "910",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 917 é a linha de emergência da polícia; o 911 é o número geral.",
+   "en": "917 is the police emergency line; 911 is the general number.",
+   "es": "El 917 es la línea de emergencia de la policía; el 911 es el número general.",
+   "fr": "Le 917 est la ligne d’urgence de la police ; le 911 est le numéro général."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/fiji/getting-help",
+   "https://www.smartraveller.gov.au/destinations/pacific/fiji",
+   "https://travel.gc.ca/assistance/embassies-consulates/fiji"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "KI": {
+  "pais": "Kiribati",
+  "policia": null,
+  "ambulancia": "994",
+  "bombeiros": null,
+  "geral": "999",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "As fontes oficiais discordam. Polícia: 992 (Reino Unido e Estados Unidos) ou 192 (Canadá e Irlanda). Bombeiros: 993 ou 193. Pergunte o número certo na pousada ao chegar.",
+   "en": "Official sources disagree. Police: 992 (United Kingdom and United States) or 192 (Canada and Ireland). Fire: 993 or 193. Ask your lodge for the right number when you arrive.",
+   "es": "Las fuentes oficiales no coinciden. Policía: 992 (Reino Unido y Estados Unidos) o 192 (Canadá e Irlanda). Bomberos: 993 o 193. Pregunta el número correcto en la posada al llegar.",
+   "fr": "Les sources officielles ne concordent pas. Police : 992 (Royaume-Uni et États-Unis) ou 192 (Canada et Irlande). Pompiers : 993 ou 193. Demandez le bon numéro à votre logement en arrivant."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/kiribati/getting-help",
+   "https://travel.gc.ca/assistance/embassies-consulates/kiribati",
+   "https://www.osac.gov/Content/Report/6bde924c-977d-4c21-95ac-1df27fd0c9ea",
+   "https://dfa.ie/travel/travel-advice/a-z-list-of-countries/kiribati/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MH": {
+  "pais": "Ilhas Marshall",
+  "policia": "+692 625 8666 / +692 625 2333",
+  "ambulancia": null,
+  "bombeiros": null,
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Não há número central: estes são da polícia de Majuro. Para ambulância, as fontes oficiais dão números diferentes (625 4142 e 625 4111); peça ajuda no hotel ou na polícia.",
+   "en": "There is no central number: these belong to the police in Majuro. For an ambulance, official sources give different numbers (625 4142 and 625 4111); ask your hotel or the police for help.",
+   "es": "No hay número central: estos son de la policía de Majuro. Para ambulancia, las fuentes oficiales dan números distintos (625 4142 y 625 4111); pide ayuda en el hotel o a la policía.",
+   "fr": "Il n’y a pas de numéro central : ceux-ci sont ceux de la police de Majuro. Pour une ambulance, les sources officielles donnent des numéros différents (625 4142 et 625 4111) ; demandez de l’aide à l’hôtel ou à la police."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/marshall-islands/getting-help",
+   "https://www.smartraveller.gov.au/destinations/pacific/marshall-islands",
+   "https://travel.gc.ca/assistance/embassies-consulates/marshall-islands",
+   "https://www.cia.gov/the-world-factbook/countries/marshall-islands/travel-facts"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "FM": {
+  "pais": "Micronésia",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": "+1 671 355 4824",
+  "obs": {
+   "pt": "Ambulâncias são raras fora das ilhas principais. O resgate no mar é coordenado pela Guarda Costeira dos Estados Unidos, em Guam.",
+   "en": "Ambulances are rare outside the main islands. Sea rescue is coordinated by the United States Coast Guard, in Guam.",
+   "es": "Las ambulancias son raras fuera de las islas principales. El rescate en el mar lo coordina la Guardia Costera de Estados Unidos, en Guam.",
+   "fr": "Les ambulances sont rares hors des îles principales. Le secours en mer est coordonné par les garde-côtes des États-Unis, à Guam."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/micronesia/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/federated-states-of-micronesia.html",
+   "https://www.pacificarea.uscg.mil/Our-Organization/Oceania-District/Oceania-District-Units/US-Coast-Guard-Forces-Micronesia-Sector-Guam/",
+   "https://pacificarea.uscg.mil/Our-Organization/District-14/D14-Units/US-Coast-Guard-Forces-Micronesia-Sector-Guam/Backup03112022"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "NR": {
+  "pais": "Nauru (Naoero)",
+  "policia": "110",
+  "ambulancia": "111",
+  "bombeiros": "112",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Atenção: aqui o 112 chama só os bombeiros.",
+   "en": "Note: here 112 reaches only the fire service.",
+   "es": "Atención: aquí el 112 llama solo a los bomberos.",
+   "fr": "Attention : ici, le 112 n’appelle que les pompiers."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/nauru/getting-help",
+   "https://travel.gc.ca/assistance/embassies-consulates/nauru"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "PW": {
+  "pais": "Palau",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": "+1 671 355 4824",
+  "obs": {
+   "pt": "O resgate no mar é coordenado pela Guarda Costeira dos Estados Unidos, em Guam.",
+   "en": "Sea rescue is coordinated by the United States Coast Guard, in Guam.",
+   "es": "El rescate en el mar lo coordina la Guardia Costera de Estados Unidos, en Guam.",
+   "fr": "Le secours en mer est coordonné par les garde-côtes des États-Unis, à Guam."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/palau/getting-help",
+   "https://www.smartraveller.gov.au/destinations/pacific/palau",
+   "https://www.pacificarea.uscg.mil/Our-Organization/Oceania-District/Oceania-District-Units/US-Coast-Guard-Forces-Micronesia-Sector-Guam/",
+   "https://pacificarea.uscg.mil/Our-Organization/District-14/D14-Units/US-Coast-Guard-Forces-Micronesia-Sector-Guam/Backup03112022"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "PG": {
+  "pais": "Papua-Nova Guiné",
+  "policia": "112",
+  "ambulancia": "111",
+  "bombeiros": "110",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O atendimento é incerto fora de Port Moresby. O Canadá informa 000 para a polícia da capital; Reino Unido e Austrália informam 112. Tenha à mão o telefone do hotel e de uma empresa de segurança ou ambulância particular.",
+   "en": "Response is uncertain outside Port Moresby. Canada gives 000 for police in the capital; the United Kingdom and Australia give 112. Keep the number of your hotel and of a private security or ambulance company at hand.",
+   "es": "La respuesta es incierta fuera de Port Moresby. Canadá indica 000 para la policía de la capital; Reino Unido y Australia indican 112. Ten a mano el teléfono del hotel y de una empresa privada de seguridad o ambulancia.",
+   "fr": "La réponse est incertaine hors de Port Moresby. Le Canada indique le 000 pour la police de la capitale ; le Royaume-Uni et l’Australie indiquent le 112. Gardez le numéro de l’hôtel et d’une société privée de sécurité ou d’ambulance."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/papua-new-guinea/getting-help",
+   "https://www.smartraveller.gov.au/destinations/pacific/papua-new-guinea",
+   "https://travel.gc.ca/assistance/embassies-consulates/papua-new-guinea"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "WS": {
+  "pais": "Samoa",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/samoa/getting-help",
+   "https://www.smartraveller.gov.au/destinations/pacific/samoa",
+   "https://travel.gc.ca/assistance/embassies-consulates/samoa",
+   "https://travel.state.gov/en/international-travel/travel-advisories/samoa.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SB": {
+  "pais": "Ilhas Salomão",
+  "policia": "999",
+  "ambulancia": "111",
+  "bombeiros": "988",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "977 / +677 21609",
+  "obs": {
+   "pt": "No resgate no mar, o 977 é gratuito dentro do país. Ambulâncias só funcionam bem em Honiara.",
+   "en": "For sea rescue, 977 is free inside the country. Ambulances are reliable only in Honiara.",
+   "es": "En el rescate en el mar, el 977 es gratuito dentro del país. Las ambulancias solo son fiables en Honiara.",
+   "fr": "Pour le secours en mer, le 977 est gratuit dans le pays. Les ambulances ne sont fiables qu’à Honiara."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/solomon-islands/getting-help",
+   "https://www.smartraveller.gov.au/destinations/pacific/solomon-islands",
+   "https://www.sima.gov.sb/?p=3",
+   "https://travel.state.gov/en/international-travel/travel-advisories/solomon-islands.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "TO": {
+  "pais": "Tonga",
+  "policia": "922",
+  "ambulancia": "933",
+  "bombeiros": "999",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/tonga/getting-help",
+   "https://www.smartraveller.gov.au/destinations/pacific/tonga"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "TV": {
+  "pais": "Tuvalu",
+  "policia": "911",
+  "ambulancia": "999",
+  "bombeiros": "000",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O Canadá informa só o 911, para qualquer emergência. Na dúvida, ligue 911 e peça o serviço de que precisa.",
+   "en": "Canada gives only 911, for any emergency. If in doubt, call 911 and ask for the service you need.",
+   "es": "Canadá indica solo el 911, para cualquier emergencia. En caso de duda, llama al 911 y pide el servicio que necesitas.",
+   "fr": "Le Canada n’indique que le 911, pour toute urgence. Dans le doute, appelez le 911 et demandez le service voulu."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/tuvalu/getting-help",
+   "https://travel.gc.ca/assistance/embassies-consulates/tuvalu"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "VU": {
+  "pais": "Vanuatu",
+  "policia": "111 / 22222",
+  "ambulancia": "115",
+  "bombeiros": "113",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "A ambulância do 115 atende só Port Vila e Luganville. Nas outras ilhas, vá ao posto de saúde mais perto.",
+   "en": "The ambulance on 115 covers only Port Vila and Luganville. On other islands, go to the nearest health post.",
+   "es": "La ambulancia del 115 atiende solo Port Vila y Luganville. En las otras islas, ve al puesto de salud más cercano.",
+   "fr": "L’ambulance du 115 ne couvre que Port-Vila et Luganville. Dans les autres îles, allez au poste de santé le plus proche."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/vanuatu/getting-help",
+   "https://www.smartraveller.gov.au/destinations/pacific/vanuatu",
+   "https://travel.gc.ca/assistance/embassies-consulates/vanuatu"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "NC": {
+  "pais": "Nova Caledônia",
+  "policia": "17",
+  "ambulancia": "15",
+  "bombeiros": "18",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "16",
+  "obs": {
+   "pt": "Atendimento em francês. O 16 é só para emergências no mar.",
+   "en": "Calls are answered in French. 16 is only for emergencies at sea.",
+   "es": "Atienden en francés. El 16 es solo para emergencias en el mar.",
+   "fr": "Réponse en français. Le 16 ne sert que pour les urgences en mer."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/new-caledonia/getting-help",
+   "https://www.smartraveller.gov.au/destinations/pacific/new-caledonia",
+   "https://www.mer.gouv.fr/sites/default/files/2024-03/Sauvetage%20remorquage%20assistance_4p-18a.pdf"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "PF": {
+  "pais": "Polinésia Francesa",
+  "policia": "17",
+  "ambulancia": "15",
+  "bombeiros": "18",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "16",
+  "obs": {
+   "pt": "Atendimento em francês. O 16 é só para emergências no mar.",
+   "en": "Calls are answered in French. 16 is only for emergencies at sea.",
+   "es": "Atienden en francés. El 16 es solo para emergencias en el mar.",
+   "fr": "Réponse en français. Le 16 ne sert que pour les urgences en mer."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/french-polynesia/getting-help",
+   "https://www.smartraveller.gov.au/destinations/pacific/french-polynesia",
+   "https://www.mer.gouv.fr/sites/default/files/2024-03/Sauvetage%20remorquage%20assistance_4p-18a.pdf"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CK": {
+  "pais": "Ilhas Cook",
+  "policia": "999",
+  "ambulancia": "998",
+  "bombeiros": "996",
+  "geral": "999",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 999 cai na polícia, que passa a chamada ao hospital ou aos bombeiros.",
+   "en": "999 goes to the police, who pass the call to the hospital or the fire service.",
+   "es": "El 999 llega a la policía, que pasa la llamada al hospital o a los bomberos.",
+   "fr": "Le 999 aboutit à la police, qui transmet l’appel à l’hôpital ou aux pompiers."
+  },
+  "fontes": [
+   "https://travel.gc.ca/assistance/embassies-consulates/cook-islands",
+   "https://www.mfa.gov.sg/countries-regions/c/cook-islands/travel-page",
+   "https://cookislands.travel/faq"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "NU": {
+  "pais": "Niue",
+  "policia": "999",
+  "ambulancia": "999",
+  "bombeiros": "999",
+  "geral": "999",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O hospital também atende direto: +683 4100.",
+   "en": "The hospital can also be called directly: +683 4100.",
+   "es": "El hospital también atiende directo: +683 4100.",
+   "fr": "L’hôpital répond aussi en direct : +683 4100."
+  },
+  "fontes": [
+   "https://gov.nu/notice-board",
+   "https://travel.gc.ca/assistance/embassies-consulates/niue",
+   "https://www.smartraveller.gov.au/destinations/pacific/niue"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "AS": {
+  "pais": "Samoa Americana",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://travel.gc.ca/assistance/embassies-consulates/american-samoa",
+   "https://www.frommers.com/destinations/american-samoa/fast-facts"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GU": {
+  "pais": "Guam",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": "+1 671 355 4824",
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://pacificarea.uscg.mil/Our-Organization/District-14/D14-Units/US-Coast-Guard-Forces-Micronesia-Sector-Guam",
+   "https://www.pacificarea.uscg.mil/Our-Organization/Oceania-District/Oceania-District-Units/US-Coast-Guard-Forces-Micronesia-Sector-Guam/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MP": {
+  "pais": "Ilhas Marianas do Norte",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": "+1 671 355 4824",
+  "obs": {
+   "pt": "O resgate no mar é coordenado pela Guarda Costeira dos Estados Unidos, em Guam.",
+   "en": "Sea rescue is coordinated by the United States Coast Guard, in Guam.",
+   "es": "El rescate en el mar lo coordina la Guardia Costera de Estados Unidos, en Guam.",
+   "fr": "Le secours en mer est coordonné par les garde-côtes des États-Unis, à Guam."
+  },
+  "fontes": [
+   "https://www.fcc.gov/file/17567/download",
+   "https://www.pacificarea.uscg.mil/Our-Organization/Oceania-District/Oceania-District-Units/US-Coast-Guard-Forces-Micronesia-Sector-Guam/",
+   "https://pacificarea.uscg.mil/Our-Organization/District-14/D14-Units/US-Coast-Guard-Forces-Micronesia-Sector-Guam/Backup03112022"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "NF": {
+  "pais": "Ilha Norfolk",
+  "policia": "000",
+  "ambulancia": "000",
+  "bombeiros": "000",
+  "geral": "000",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Uma gravação pede para apertar 1 (hospital ou ambulância), 2 (polícia) ou 3 (bombeiros). Se o 000 falhar, como em 2025: hospital 23333, polícia 22222, bombeiros 22049.",
+   "en": "A recording asks you to press 1 (hospital or ambulance), 2 (police) or 3 (fire). If 000 fails, as in 2025: hospital 23333, police 22222, fire 22049.",
+   "es": "Una grabación pide pulsar 1 (hospital o ambulancia), 2 (policía) o 3 (bomberos). Si el 000 falla, como en 2025: hospital 23333, policía 22222, bomberos 22049.",
+   "fr": "Un message demande d’appuyer sur 1 (hôpital ou ambulance), 2 (police) ou 3 (pompiers). Si le 000 tombe en panne, comme en 2025 : hôpital 23333, police 22222, pompiers 22049."
+  },
+  "fontes": [
+   "https://www.nirc.gov.au/Your-council/News-Articles/Emergency-Phone-System-Process",
+   "https://www.nirc.gov.au/Your-council/News-Items/000-Emergency-Number"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "WF": {
+  "pais": "Wallis e Futuna",
+  "policia": "17",
+  "ambulancia": "15",
+  "bombeiros": "18",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Atendimento em francês. De telefone fixo, o número geral também é 721772.",
+   "en": "Calls are answered in French. From a landline, the general number is also 721772.",
+   "es": "Atienden en francés. Desde un teléfono fijo, el número general también es 721772.",
+   "fr": "Réponse en français. Depuis un poste fixe, le numéro général est aussi le 721772."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/wallis-and-futuna/getting-help"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "TK": {
+  "pais": "Tokelau",
+  "policia": null,
+  "ambulancia": null,
+  "bombeiros": null,
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Não há número central de emergência nem ambulância. Ao chegar, descubra onde ficam a polícia e o posto de saúde do atol. Casos graves dependem de barco até Samoa.",
+   "en": "There is no central emergency number and no ambulance. When you arrive, find out where the atoll’s police and clinic are. Serious cases depend on a boat to Samoa.",
+   "es": "No hay número central de emergencia ni ambulancia. Al llegar, averigua dónde están la policía y el puesto de salud del atolón. Los casos graves dependen de un barco hasta Samoa.",
+   "fr": "Il n’y a ni numéro central d’urgence ni ambulance. En arrivant, repérez la police et le poste de santé de l’atoll. Les cas graves dépendent d’un bateau vers les Samoa."
+  },
+  "fontes": [
+   "https://travel.gc.ca/assistance/embassies-consulates/tokelau",
+   "https://gov.uk/foreign-travel-advice/cook-islands-tokelau-and-niue/health"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "PN": {
+  "pais": "Ilhas Pitcairn",
+  "policia": "984 0141",
+  "ambulancia": null,
+  "bombeiros": null,
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Há só um policial, sem bombeiros nem ambulância, e não existe rede de celular. Peça a qualquer morador para chamar ajuda pelo rádio VHF.",
+   "en": "There is only one police officer, with no fire service or ambulance, and no mobile network. Ask any islander to call for help on VHF radio.",
+   "es": "Hay un solo policía, sin bomberos ni ambulancia, y no existe red móvil. Pide a cualquier habitante que llame ayuda por radio VHF.",
+   "fr": "Il n’y a qu’un policier, sans pompiers ni ambulance, et aucun réseau mobile. Demandez à un habitant d’appeler à l’aide par radio VHF."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/pitcairn-island/getting-help",
+   "https://www.gov.uk/foreign-travel-advice/pitcairn-island/health"
+  ],
+  "conferido": "2026-12-23"
+ }
+}
