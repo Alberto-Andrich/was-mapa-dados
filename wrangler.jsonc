@@ -9,7 +9,10 @@
   // Porteiro no dominio oficial (ligado em 22/12/2026, ordem do Alberto 19h49). Ver ferramentas/robos/PORTEIRO.md
   "routes": [
     { "pattern": "www.worldadventuresociety.org/*", "zone_name": "worldadventuresociety.org" },
-    { "pattern": "worldadventuresociety.org/*", "zone_name": "worldadventuresociety.org" }
+    { "pattern": "worldadventuresociety.org/*", "zone_name": "worldadventuresociety.org" },
+    // endereços do tradutor antigo; só valem quando a nuvem deles ficar laranja (item 48)
+    { "pattern": "en.worldadventuresociety.org/*", "zone_name": "worldadventuresociety.org" },
+    { "pattern": "pt.worldadventuresociety.org/*", "zone_name": "worldadventuresociety.org" }
   ],
   "assets": { "directory": "./", "binding": "ASSETS" }
 }

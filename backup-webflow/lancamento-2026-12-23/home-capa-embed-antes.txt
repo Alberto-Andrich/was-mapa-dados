@@ -1,0 +1,46 @@
+<style>
+.wascapa{background:#000;padding:0 0 64px;margin:0}
+.wascapa .so-leitor{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.wascapa .wascapa-titulo{max-width:1440px;margin:0 auto;box-sizing:border-box;padding:clamp(18px,2.6vw,40px) clamp(16px,3vw,44px) clamp(14px,1.8vw,26px);display:flex;flex-direction:column;gap:8px;color:#fff}
+.wascapa .wascapa-chapeu{margin:0;display:flex;align-items:center;gap:10px;font:600 clamp(11px,1vw,14px)/1.2 Montserrat,system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.wascapa .wascapa-chapeu::before{content:"";width:12px;height:12px;background:#b90000;flex:none}
+.wascapa .wascapa-h{margin:0;font:700 clamp(32px,4.4vw,68px)/1.04 Montserrat,system-ui,sans-serif;color:#fff;text-wrap:balance}
+/* 06/12/2026: icone perereca do mapa dobrado no titulo (pedido do Alberto). Desfazer: apagar esta linha e as 2 seguintes */
+.wascapa .wascapa-h{display:flex;align-items:center;gap:.3em}
+.wascapa .wascapa-h::before{content:"";flex:none;width:.9em;height:.9em;border-radius:4px;background:#b90000 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 16l15-5 20 6 17-5v38l-17 5-20-6-15 5z'/%3E%3Cpath d='M21 11v38M41 17v38M45 19l6 6M51 19l-6 6'/%3E%3Cg fill='%23fff' stroke='none'%3E%3Ccircle cx='12' cy='44' r='1.9'/%3E%3Ccircle cx='16' cy='39' r='1.9'/%3E%3Ccircle cx='21' cy='35' r='1.9'/%3E%3Ccircle cx='27' cy='36' r='1.9'/%3E%3Ccircle cx='33' cy='32' r='1.9'/%3E%3Ccircle cx='37' cy='27' r='1.9'/%3E%3Ccircle cx='42' cy='24' r='1.9'/%3E%3C/g%3E%3C/svg%3E") center/74% no-repeat}
+/* 06/12/2026: frase motivacional + paragrafo (pedido do Alberto). Antes: .wascapa-sub 400 clamp(15px,1.25vw,20px) #cfd6dd, sem .wascapa-txt */
+.wascapa .wascapa-sub{margin:4px 0 0;max-width:820px;font:600 clamp(17px,1.5vw,24px)/1.35 Lato,system-ui,sans-serif;color:#fff;text-wrap:balance}
+.wascapa .wascapa-txt{margin:0;max-width:820px;font:400 clamp(14px,1.05vw,17px)/1.55 Lato,system-ui,sans-serif;color:#b4bdc6}
+.wascapa a.wascapa-link{position:relative;display:block;max-width:1440px;margin:0 auto;aspect-ratio:2400/1216;overflow:hidden;background:#0a1622;color:#fff;text-decoration:none}
+.wascapa .wascapa-img{position:absolute;inset:0;display:block}
+.wascapa .wascapa-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:filter .3s}
+.wascapa .wascapa-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 78%,rgba(0,0,0,.3) 100%);pointer-events:none}
+.wascapa .wascapa-botao{position:absolute;z-index:2;left:50%;bottom:clamp(12px,2.2vw,32px);transform:translateX(-50%);display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-height:44px;padding:12px 22px;border-radius:5px;background:#b90000;color:#fff;font:600 15px/1 Montserrat,system-ui,sans-serif;white-space:nowrap;box-shadow:0 4px 18px rgba(0,0,0,.6)}
+.wascapa a.wascapa-link:hover img{filter:brightness(1.06)}
+.wascapa a.wascapa-link:hover .wascapa-botao{background:#d40000}
+.wascapa a.wascapa-link:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+@media (max-width:767px){
+.wascapa{padding-bottom:40px}
+.wascapa .wascapa-titulo{padding:18px 16px 14px;gap:6px}
+.wascapa .wascapa-h{font-size:30px}
+.wascapa .wascapa-sub{font-size:17px}
+.wascapa .wascapa-txt{font-size:14px}
+.wascapa a.wascapa-link{aspect-ratio:auto;background:#000;display:flex;flex-direction:column;align-items:center;padding-bottom:0}
+.wascapa .wascapa-img{position:relative;inset:auto;width:100%;aspect-ratio:2400/1216}
+.wascapa .wascapa-img::after{display:none}
+.wascapa .wascapa-botao{position:static;transform:none;box-shadow:none;margin-top:16px}
+}
+@media (prefers-reduced-motion:reduce){.wascapa .wascapa-img img{transition:none}}
+</style>
+<div class="wascapa" id="mapa-da-aventura"><h1 class="so-leitor" data-t="h1">World Adventure Society: mapa da aventura, com parques, grandes cumes, mergulho, trekkings, grandes trilhas, polos, travessias, bike, off-road, expedições e baleias</h1>
+<div class="wascapa-titulo"><p class="wascapa-chapeu">World Adventure Society</p><h2 class="wascapa-h" data-t="h">Mapa da aventura</h2><p class="wascapa-sub" data-t="sub">Viaje no tempo com os grandes exploradores e escolha a sua próxima aventura.</p><p class="wascapa-txt" data-t="txt">Quase 300 rotas de descobridores, navegadores, aviadores e expedições polares; mais de 500 lugares de aventura, de cumes e cavernas a naufrágios e vulcões; e mais de 6 mil áreas protegidas, dos polos aos oceanos.</p></div>
+<a class="wascapa-link" href="/mundo-was/mapa-da-aventura" aria-label="Abrir o Mapa da aventura em tela cheia">
+<span class="wascapa-img"><img src="https://was-mapa-dados.albertoandrich.workers.dev/v1/home/mapa-capa-v2-1600.webp" srcset="https://was-mapa-dados.albertoandrich.workers.dev/v1/home/mapa-capa-v2-480.webp 480w, https://was-mapa-dados.albertoandrich.workers.dev/v1/home/mapa-capa-v2-960.webp 960w, https://was-mapa-dados.albertoandrich.workers.dev/v1/home/mapa-capa-v2-1600.webp 1600w, https://was-mapa-dados.albertoandrich.workers.dev/v1/home/mapa-capa-v2-2400.webp 2400w" sizes="100vw" alt="Mapa-múndi do Alasca à Sibéria, da Groenlândia à Antártica, com os pontos de aventura da WAS e as rotas das grandes expedições" width="2400" height="1216" fetchpriority="high" decoding="async"></span>
+<span class="wascapa-botao" data-t="b">Abrir o mapa</span>
+</a></div>
+<script>(function(){var c=document.getElementById('mapa-da-aventura');if(!c)return;var p=location.pathname,L=/^\/en(\/|$)/.test(p)?'en':/^\/es(\/|$)/.test(p)?'es':/^\/fr(\/|$)/.test(p)?'fr':((document.documentElement.lang||'').slice(0,2));if(L!=='en'&&L!=='es'&&L!=='fr')return;
+var T={en:{h1:'World Adventure Society: the Adventure Map, with parks, great summits, diving, treks, long trails, the poles, crossings, bike, off-road, expeditions and whales',h:'Adventure Map',sub:'Travel through time with the great explorers and choose your next adventure.',txt:'Nearly 300 routes of discoverers, navigators, aviators and polar expeditions; more than 500 adventure spots, from summits and caves to shipwrecks and volcanoes; and over 6,000 protected areas, from the poles to the oceans.',b:'Open the map',a:'Open the Adventure Map full screen',alt:'World map from Alaska to Siberia, from Greenland to Antarctica, with the WAS adventure spots and the routes of the great expeditions'},
+fr:{h1:'World Adventure Society : la Carte de l’aventure, avec parcs, grands sommets, plongée, treks, grands sentiers, pôles, traversées, vélo, tout-terrain, expéditions et baleines',h:'Carte de l’aventure',sub:'Voyagez dans le temps avec les grands explorateurs et choisissez votre prochaine aventure.',txt:'Près de 300 routes de découvreurs, de navigateurs, d’aviateurs et d’expéditions polaires ; plus de 500 lieux d’aventure, des sommets et des grottes aux épaves et aux volcans ; et plus de 6 000 aires protégées, des pôles aux océans.',b:'Ouvrir la carte',a:'Ouvrir la Carte de l’aventure en plein écran',alt:'Carte du monde, de l’Alaska à la Sibérie et du Groenland à l’Antarctique, avec les lieux d’aventure de la WAS et les routes des grandes expéditions'},
+es:{h1:'World Adventure Society: el Mapa de la aventura, con parques, grandes cumbres, buceo, trekkings, grandes senderos, polos, travesías, bici, off-road, expediciones y ballenas',h:'Mapa de la aventura',sub:'Viaja en el tiempo con los grandes exploradores y elige tu próxima aventura.',txt:'Casi 300 rutas de descubridores, navegantes, aviadores y expediciones polares; más de 500 lugares de aventura, de cumbres y cuevas a naufragios y volcanes; y más de 6 mil áreas protegidas, de los polos a los océanos.',b:'Abrir el mapa',a:'Abrir el Mapa de la aventura en pantalla completa',alt:'Mapamundi de Alaska a Siberia, de Groenlandia a la Antártida, con los puntos de aventura de la WAS y las rutas de las grandes expediciones'}}[L];
+c.querySelectorAll('[data-t]').forEach(function(e){var k=e.getAttribute('data-t');if(T[k])e.textContent=T[k]});
+var a=c.querySelector('a.wascapa-link');a.setAttribute('aria-label',T.a);a.setAttribute('href','/'+L+'/mundo-was/mapa-da-aventura');var i=c.querySelector('img');if(i)i.alt=T.alt;})();</script>
