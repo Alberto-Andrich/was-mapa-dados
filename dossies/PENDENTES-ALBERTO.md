@@ -150,3 +150,9 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - Marrakech (Alberto, 23/12, 19h30): foi no início de 2014, numa viagem feita de propósito como aventura cultural, passando por vários lugares; Marrakech foi um deles. Objetivo da viagem e da coluna: "registrar coisas interessantes, culturais, valiosas". Os nomes das fotos já publicadas na matéria indicam 4 e 5/2/2014. Perguntado: quais foram os outros lugares e se o Louvre foi na mesma viagem.
 - Lembranças de Marrakech (Alberto, 23/12, 19h31): a primeira coisa foi o aeroporto, que achou muito bonito; depois o hotel, "muito legal", com cara de clube de exploradores, meio inglês, dos anos 1700 ou 1800 (vai levantar o nome); foi ao "Le Jardin de l'Agdal", que ele ligou ao Yves Saint Laurent. ATENÇÃO: o jardim do Saint Laurent é o Majorelle (há foto dele na matéria, 5/2/2014, 13h55); Les Jardins de l'Agdal é o hotel e spa da outra foto (5/2, 12h52). Ele vai completar vendo as fotos no computador.
 - Depois de Marrakech (Alberto, 23/12, 19h32): foi de TREM de Marrakech para CASABLANCA. "Foi bem interessante também a viagem, inclusive teve perrengue." Perguntado: qual foi o perrengue. Possível 2ª matéria da série de 2014 e, se ele quiser, também um texto em Perrengues da Aventura.
+
+### SÉRIE "11 países em 31 dias" (Alberto, 23/12, 19h34): APROVADA por ele ("vamos fazer essa série")
+- Início de 2014, uma viagem só, acompanhado. 11 países em 31 dias, todos na Europa, menos Marrocos. O Louvre foi nessa viagem.
+- Citou: Marrocos, França (Louvre), Hungria, Escócia, Portugal, Holanda, Bélgica, Itália, Malta, Alemanha = 10. FALTA 1 (ele vai se lembrar).
+- Falta: a ordem dos lugares, as datas, com quem foi (e se quer citar a pessoa), o perrengue do trem.
+- Ideia: página de abertura com o mapa do caminho + uma matéria por lugar, na coluna Aventuras Culturais, com fotos dele fora do Webflow (Worker).
