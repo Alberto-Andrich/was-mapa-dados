@@ -1,4 +1,86 @@
 {
+ "b116be9160": {
+  "termo": "Amboseli National Park Kilimanjaro",
+  "candidatas": [
+   {
+    "titulo": "File:Kilimanjaro from Amboseli.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kilimanjaro_from_Amboseli.jpg/1920px-Kilimanjaro_from_Amboseli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Sergey Pesterev",
+    "w": 3043,
+    "h": 2036
+   },
+   {
+    "titulo": "File:Amboseli National Park and Mt. Kilimanjaro.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Amboseli_National_Park_and_Mt._Kilimanjaro.jpg/1920px-Amboseli_National_Park_and_Mt._Kilimanjaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Amboseli_National_Park_and_Mt._Kilimanjaro.jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Ninaras",
+    "w": 5860,
+    "h": 3907
+   },
+   {
+    "titulo": "File:Elephants Kili 2.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/52/Elephants_Kili_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Elephants_Kili_2.jpg",
+    "lic": "CC BY-SA 2.5",
+    "autor": "M. Disdero",
+    "w": 1600,
+    "h": 1200
+   },
+   {
+    "titulo": "File:Kilimanjaro from Amboseli National Park.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/46/Kilimanjaro_from_Amboseli_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli_National_Park.jpg",
+    "lic": "CC BY 2.0",
+    "autor": "Ninara",
+    "w": 1400,
+    "h": 773
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Elephants at Amboseli national park against Mount Kilimanjaro.jpg",
+    "largura 800"
+   ]
+  ]
+ },
+ "8cb060c64d": {
+  "termo": "bleached coral Great Barrier Reef",
+  "candidatas": [],
+  "recusadas": []
+ },
+ "b88b9ccb04": {
+  "termo": "File:Half Dome with Eastern Yosemite Valley (50MP).jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Half Dome with Eastern Yosemite Valley (50MP).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg/1920px-Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Half_Dome_with_Eastern_Yosemite_Valley_(50MP).jpg",
+    "lic": "CC BY-SA 3.0",
+    "autor": "Thomas Wolf, www.foto-tw.de",
+    "w": 8884,
+    "h": 5629
+   }
+  ],
+  "recusadas": []
+ },
+ "a9d5510134": {
+  "termo": "File:Bazaruto-Island-2009.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Bazaruto-Island-2009.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bazaruto-Island-2009.jpg/1920px-Bazaruto-Island-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Bazaruto-Island-2009.jpg",
+    "lic": "CC BY-SA 3.0",
+    "autor": "Bjørn Christian Tørrissen",
+    "w": 3453,
+    "h": 2060
+   }
+  ],
+  "recusadas": []
+ },
  "6934546f44": {
   "termo": "File:Canoeing in Algonquin Park, Canada.jpg",
   "candidatas": [
@@ -10,6 +92,21 @@
     "autor": "Acqumen Enterprises",
     "w": 2048,
     "h": 1536
+   }
+  ],
+  "recusadas": []
+ },
+ "1b13cff698": {
+  "termo": "File:Passer montanus malaccensis @ Kuala Lumpur, Malaysia (1).jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Passer montanus malaccensis @ Kuala Lumpur, Malaysia (1).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Passer_montanus_malaccensis_%40_Kuala_Lumpur%2C_Malaysia_%281%29.jpg/1920px-Passer_montanus_malaccensis_%40_Kuala_Lumpur%2C_Malaysia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Passer_montanus_malaccensis_@_Kuala_Lumpur,_Malaysia_(1).jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Peter P. Othagoer",
+    "w": 2908,
+    "h": 1636
    }
   ],
   "recusadas": []
@@ -59,64 +156,25 @@
   ],
   "recusadas": []
  },
- "187348d20a": {
-  "termo": "Sorex shrew",
+ "717fa5069c": {
+  "termo": "File:Eugene F. Kranz at his console at the NASA Mission Control Center.jpg",
   "candidatas": [
    {
-    "titulo": "File:Sorex cinereus, Harwich, Chatham, Ontario, Canada 1 (crop).jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sorex_cinereus%2C_Harwich%2C_Chatham%2C_Ontario%2C_Canada_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Sorex_cinereus,_Harwich,_Chatham,_Ontario,_Canada_1_(crop).jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Original: rpoort; this edit: MPF",
-    "w": 1500,
-    "h": 1000
-   },
-   {
-    "titulo": "File:Sorex cinereus, Billings National Historical Park, Woodstock, Vermont, USA 1 (crop).jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Sorex_cinereus%2C_Billings_National_Historical_Park%2C_Woodstock%2C_Vermont%2C_USA_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Sorex_cinereus,_Billings_National_Historical_Park,_Woodstock,_Vermont,_USA_1_(crop).jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Original: er-birds; this edit: MPF",
-    "w": 1500,
-    "h": 1000
-   },
-   {
-    "titulo": "File:Common Shrew - Sorex araneus - geograph.org.uk - 6913050.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg/1920px-Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg",
-    "lic": "CC BY-SA 2.0",
-    "autor": "M J Richardson",
-    "w": 4635,
-    "h": 3478
-   },
-   {
-    "titulo": "File:Common Shrew - Sorex araneus - geograph.org.uk - 6914485.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg/1920px-Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg",
-    "lic": "CC BY-SA 2.0",
-    "autor": "M J Richardson",
-    "w": 3321,
-    "h": 2490
+    "titulo": "File:Eugene F. Kranz at his console at the NASA Mission Control Center.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg/1920px-Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg",
+    "lic": "Public domain",
+    "autor": "Adam Cuerden",
+    "w": 4108,
+    "h": 3253
    }
   ],
-  "recusadas": [
-   [
-    "File:Common Shrew or Eurasian Shrew (Sorex araneus) - geograph.org.uk - 1368508.jpg",
-    "largura 640"
-   ],
-   [
-    "File:Found dead, common shrew (Sorex aranaeus) - geograph.org.uk - 1368889.jpg",
-    "largura 640"
-   ],
-   [
-    "File:Sorex vagrans.jpg",
-    "largura 814"
-   ],
-   [
-    "File:Sorex minutus.jpg",
-    "largura 800"
-   ]
-  ]
+  "recusadas": []
+ },
+ "187348d20a": {
+  "termo": "Sorex shrew",
+  "candidatas": [],
+  "recusadas": []
  },
  "42169fb50a": {
   "termo": "File:LosGemelos.jpg",
@@ -135,66 +193,8 @@
  },
  "98fc9243c5": {
   "termo": "Mount Everest west ridge",
-  "candidatas": [
-   {
-    "titulo": "File:Everest West Ridge, Mount Everest, Himalayas.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Everest_West_Ridge,_Mount_Everest,_Himalayas.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Vyacheslav Argenberg",
-    "w": 3409,
-    "h": 2688
-   },
-   {
-    "titulo": "File:Hillary Step near Everest top (retouched).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Hillary_Step_near_Everest_top_%28retouched%29.jpg/1920px-Hillary_Step_near_Everest_top_%28retouched%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Hillary_Step_near_Everest_top_(retouched).jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Debasish biswas kolkata Derivative work MagentaGreen",
-    "w": 2816,
-    "h": 2112
-   },
-   {
-    "titulo": "File:Mount Everest, the reconnaissance, 1921 (1922) (14745980196).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Mount_Everest%2C_the_reconnaissance%2C_1921_%281922%29_%2814745980196%29.jpg/1920px-Mount_Everest%2C_the_reconnaissance%2C_1921_%281922%29_%2814745980196%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Mount_Everest,_the_reconnaissance,_1921_(1922)_(14745980196).jpg",
-    "lic": "No restrictions",
-    "autor": "Internet Archive Book Images",
-    "w": 2128,
-    "h": 1530
-   },
-   {
-    "titulo": "File:ISS056-E-201412 - View of Himalayas - Mount Everest (East side) - Changtse Peak - Pumori - West Lingtren - West Rongbuk Glacier (cropped).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg/1920px-ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_(East_side)_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_(cropped).jpg",
-    "lic": "Public domain",
-    "autor": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
-    "w": 2644,
-    "h": 1772
-   }
-  ],
-  "recusadas": [
-   [
-    "File:Mount Everest, West Ridge.jpg",
-    "largura 513"
-   ],
-   [
-    "File:Everest with West Ridge (cropped).jpg",
-    "largura 581"
-   ],
-   [
-    "File:Mt Everest north face marked01.png",
-    "largura 720"
-   ],
-   [
-    "File:North face marked.png",
-    "largura 720"
-   ],
-   [
-    "File:Lage des Mount Everest.PNG",
-    "largura 500"
-   ]
-  ]
+  "candidatas": [],
+  "recusadas": []
  },
  "53219799b9": {
   "termo": "File:Adult Caenorhabditis elegans.jpg",
@@ -393,8 +393,86 @@
  },
  "5f1627b64b": {
   "termo": "scuba diver",
-  "candidatas": [],
-  "recusadas": []
+  "candidatas": [
+   {
+    "titulo": "File:Ship wreck Carnatic 2017-04-22 Egypt-7947.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg/1920px-Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "W.Strickling",
+    "w": 2954,
+    "h": 2214
+   },
+   {
+    "titulo": "File:Ice tube.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ice_tube.jpg/1920px-Ice_tube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ice_tube.jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Erwan AMICE",
+    "w": 4256,
+    "h": 2832
+   },
+   {
+    "titulo": "File:Scuba diver SCTLD antibiotic paste.png",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/25/Scuba_diver_SCTLD_antibiotic_paste.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Scuba_diver_SCTLD_antibiotic_paste.png",
+    "lic": "Public domain",
+    "autor": "Joe Snyder/NOAA",
+    "w": 1153,
+    "h": 939
+   },
+   {
+    "titulo": "File:Scuba diver hand signal P for plastic.png",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/78/Scuba_diver_hand_signal_P_for_plastic.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Scuba_diver_hand_signal_P_for_plastic.png",
+    "lic": "CC BY-SA 3.0",
+    "autor": "Eric Hamiter",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Scuba diver laser photogrammetry shipwreck.png",
+    "largura 433"
+   ],
+   [
+    "File:Underwater photograph of a recreational scuba diver in Playa del Carmen 2006.jpg",
+    "largura 691"
+   ],
+   [
+    "File:Wisconsin Shipwreck Coast National Marine Sanctuary scuba diver on ship.png",
+    "largura 432"
+   ],
+   [
+    "File:Florida Keys National Marine Sanctuary scuba diver filmng coral reef nursery.png",
+    "largura 607"
+   ],
+   [
+    "File:NOAA scuba diver surveying bleached corals.jpg",
+    "largura 960"
+   ],
+   [
+    "File:Scuba diver practising a no mask swim.jpg",
+    "largura 720"
+   ],
+   [
+    "File:Joseph S. Fay with scuba diver.png",
+    "largura 936"
+   ],
+   [
+    "File:A scuba diver with arms positioned ready for ascent.jpg",
+    "largura 540"
+   ],
+   [
+    "File:A scuba diver blowing a bubble ring.jpg",
+    "largura 540"
+   ],
+   [
+    "File:Molasses Reef diver transplants sea plume.png",
+    "largura 745"
+   ]
+  ]
  },
  "f6aa6395ef": {
   "termo": "File:The Gulf of California separates mainland Mexico from the Baja California Peninsula (iss073e0865795).jpg",
@@ -617,66 +695,6 @@
     "autor": "NeilsPhotography",
     "w": 1312,
     "h": 918
-   }
-  ],
-  "recusadas": []
- },
- "717fa5069c": {
-  "termo": "File:Eugene F. Kranz at his console at the NASA Mission Control Center.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Eugene F. Kranz at his console at the NASA Mission Control Center.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg/1920px-Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg",
-    "lic": "Public domain",
-    "autor": "Adam Cuerden",
-    "w": 4108,
-    "h": 3253
-   }
-  ],
-  "recusadas": []
- },
- "a9d5510134": {
-  "termo": "File:Bazaruto-Island-2009.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Bazaruto-Island-2009.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bazaruto-Island-2009.jpg/1920px-Bazaruto-Island-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Bazaruto-Island-2009.jpg",
-    "lic": "CC BY-SA 3.0",
-    "autor": "Bjørn Christian Tørrissen",
-    "w": 3453,
-    "h": 2060
-   }
-  ],
-  "recusadas": []
- },
- "b88b9ccb04": {
-  "termo": "File:Half Dome with Eastern Yosemite Valley (50MP).jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Half Dome with Eastern Yosemite Valley (50MP).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg/1920px-Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Half_Dome_with_Eastern_Yosemite_Valley_(50MP).jpg",
-    "lic": "CC BY-SA 3.0",
-    "autor": "Thomas Wolf, www.foto-tw.de",
-    "w": 8884,
-    "h": 5629
-   }
-  ],
-  "recusadas": []
- },
- "1b13cff698": {
-  "termo": "File:Passer montanus malaccensis @ Kuala Lumpur, Malaysia (1).jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Passer montanus malaccensis @ Kuala Lumpur, Malaysia (1).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Passer_montanus_malaccensis_%40_Kuala_Lumpur%2C_Malaysia_%281%29.jpg/1920px-Passer_montanus_malaccensis_%40_Kuala_Lumpur%2C_Malaysia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Passer_montanus_malaccensis_@_Kuala_Lumpur,_Malaysia_(1).jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Peter P. Othagoer",
-    "w": 2908,
-    "h": 1636
    }
   ],
   "recusadas": []
