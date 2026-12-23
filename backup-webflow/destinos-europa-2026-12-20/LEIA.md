@@ -334,3 +334,24 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e108 · Garganta de Taroko (TW), 2026-12-23
 - Item `6b2be0deba7776f0c6c7ba5a`, slug `taroko-gorge`, fila `e108-taiwan.json`, alerta `tw`, atlas-rascunho. Foto `20190417_Taroko_Gorge-23.jpg`, Balon Greyjoy, CC0; chave `20190417_Taroko_Gorge-23-d7bafa46`.
+
+## e130 · Parque Bouma (FJ), 2026-12-23
+- Item `6b2be0deba7776f0c6c7ba5f`, slug `bouma-national-heritage-park`, fila `e130-fiji.json`, alerta `fj`, atlas-rascunho. Foto `Taveuni, Fiji looking toward Matagi.jpg`, Barry Peters, CC BY 2.0; chave `Taveuni__Fiji_looking_toward_Matagi-a419c4e9`.
+
+## e131 · Ilhas Rochosas (PW), 2026-12-23
+- Item `6b2be0deba7776f0c6c7ba64`, slug `rock-islands-palau`, fila `e131-palau.json`, alerta `pw`, atlas-rascunho. Foto `Rock-Islands-Palau-1-2016-sea-view-Luka-Peternel.jpg`, Luka Peternel, CC BY-SA 4.0; chave `Rock-Islands-Palau-1-2016-sea-view-Luka-Peternel-35946d68`.
+
+## e132 · Tavurvur (PG), 2026-12-23
+- Item `6b2be0deba7776f0c6c7ba69`, slug `tavurvur-rabaul`, fila `e132-papua.json`, alerta `pg`, atlas-rascunho. Foto `Tavurvur volcano edit.jpg`, Taro Taylor, Richard Bartz, CC BY 2.0; chave `Tavurvur_volcano_edit-cb014569`.
+
+## e133 · To Sua (WS), 2026-12-23
+- Item `6b2be0deba7776f0c6c7ba6e`, slug `to-sua-ocean-trench`, fila `e133-samoa.json`, alerta `ws`, atlas-rascunho. Foto `To Sua Ocean Trench.jpg`, Gelu Purcelu, CC BY-SA 4.0; chave `To_Sua_Ocean_Trench-574408d5`.
+
+## e134 · Vavaʻu (TO), 2026-12-23
+- Item `6b2be0deba7776f0c6c7ba73`, slug `vavau-tonga`, fila `e134-tonga.json`, alerta `to`, atlas-rascunho. Foto `Humpback Whale-Megaptera novaeangliae (16632454150).jpg`, Sylke Rohrlach, CC BY-SA 2.0; chave `Humpback_Whale-Megaptera_novaeangliae__16632454150_-c4bf2c0e`.
+
+## e135 · Lagoa de Marovo (SB), 2026-12-23
+- Item `6b2be0deba7776f0c6c7ba78`, slug `marovo-lagoon`, fila `e135-salomao.json`, alerta `sb`, atlas-rascunho. Foto `Marovo Lagoon (16 August 2008).jpg`, Xplore Dive, CC BY 2.0; chave `Marovo_Lagoon__16_August_2008_-e967aff7`.
+
+## e136 · Nan Madol (FM), 2026-12-23
+- Item `6b2be1f4c2d1fbad469252a9`, slug `nan-madol`, fila `e136-micronesia.json`, alerta `fm`, atlas-rascunho. Foto `Nan Madol and canal.jpg`, Uhooep, CC BY-SA 4.0; chave `Nan_Madol_and_canal-621365e9`.
