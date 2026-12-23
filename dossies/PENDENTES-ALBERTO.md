@@ -16,7 +16,6 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 49 | Média | 22/12 20h42 | Google Analytics: marcar `generate_lead` como evento principal e confirmar se albertoandrich@gmail.com é Administrador | Administrador > Eventos, com passo a passo |
 | 50 | Baixa | 22/12 21h58 | Canal do WhatsApp da WAS (= item 40) e filtro do Gmail para as inscrições | Dizer se quer |
 | 51 | Baixa | 22/12 20h47 | Painel escuro da WAS com os números do Analytics, depois do lançamento | Sim ou não |
-| 54 | Alta | 23/12 | Cloudflare, Security > Settings > Bot traffic: conferir por print. NUNCA pôr Training em Block (desde 15/9/2026 isso bloqueia também Googlebot e Bingbot). Queremos Search, Agent e Training em Allow e Bot Fight Mode desligado: o Worker já barra os robôs de cópia por nome | No computador, print primeiro |
 | 60 | **Alta** | 23/12 12h20 | **Assinatura pessoal dele em PNG com fundo transparente**, para os certificados dos fotógrafos (ele pediu: "você me cobra isso") | Mandar o PNG no chat. NUNCA pôr no repositório, que é público |
 | 61 | Média | 23/12 12h13 | Menu "Gente": trocar para "Exploradores" e passar Embaixadores, Conselho e Staff para o menu A WAS? (outras: Protagonistas, Quem explora, Pessoas, Rostos) | Sim, ou qual nome |
 | 62 | Média | 23/12 12h11 | Menu novo de pesquisa, antes de Acervo; sugestão de nome: "Ciência". Só entra com o termo com o Instituto Museu das Cachoeiras assinado e o material em mãos | Nome; mandar datas, medidas, participantes e fotos |
@@ -131,3 +130,5 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - 55: 23/12 09h56: SUSPENSO. Sem doação, apoio, associação nem conta bancária no lançamento. Primeiro a regularização da WAS com a contabilidade, em janeiro de 2027. Não lembrar disso antes de janeiro.
 
 - 23/12: 58 respondida (Saúde do viajante primeiro, depois Resgate, com assistentes). 59 respondida (12h15 a 12h20): certificado aprovado no formato 4 (foto inteira, fundo azul-noite), caminho aprovado, página pública de agradecimento em janeiro.
+
+- 23/12 13h10: 54 fechada por print: Search, Training e Agents em Allow; Bot Fight Mode e AI Labyrinth desligados; Managed ruleset ligado. Bot Preference Sync ligado, sem efeito enquanto tudo estiver em Allow (documentação da Cloudflare). Nada a mudar.
