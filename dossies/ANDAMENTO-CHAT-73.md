@@ -27,3 +27,4 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - [x] e102 Turcomenistão no ar; atlas 1.0.15 (inclui Tailândia e Turcomenistão). Próximo: 1.0.16.
 - [ ] e103 Quirguistão (Song-Kul): texto pronto; falta a foto (trocar 'PENDENTE'). Próximo gerador novo: e104.
 - [ ] Alberto no computador: esperando a nuvem laranja em en e pt (item 48); depois item 54, 49, 36.
+- [x] 23/12 10h41: menu 3.39 no ar: 'Destinos e mapas' virou só 'Destinos' (EN/FR Destinations, ES Destinos). Conferido PT escuro, EN claro e FR celular claro.
