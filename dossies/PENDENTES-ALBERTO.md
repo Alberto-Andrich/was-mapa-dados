@@ -164,3 +164,4 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - Conferido 20h27: MX no Google (certo). NÃO existem SPF, DKIM (google._domainkey) nem DMARC.
 - Ordem: 1) ele confirma as contas; 2) SPF + DKIM hoje; 3) DMARC p=none só 48 h depois (26/12 à noite); 4) teste antes de 31/12.
 - Perguntado: quais contas existem no Google Admin, quais novas ele quer e quem lê cada uma. NUNCA pedir senha.
+- Instagram (23/12, 20h32): o post de 22/12 (Reel) teve 47 curtidas, 8 comentários, 7 repostagens, 11 compartilhamentos, 2 salvos. Agradecimento curto entregue. Carrossel de 23/12 refeito com 5 fotos do Alexandre Socci (versão 2) e entregue com tutorial.

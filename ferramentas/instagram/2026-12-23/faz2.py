@@ -5,15 +5,15 @@ from PIL import Image,ImageDraw,ImageFont
 R=os.path.abspath(os.path.join(os.path.dirname(__file__),'../../..'))+'/'; O=sys.argv[1]; W,H=1080,1350; RED=(185,0,0)
 A=R+'ferramentas/baixar/arquivos/'
 F=[('5ca2c0b315e9ae837b6e04dd_aa_20170604_060204.webp', 0.6, 'Via Láctea sobre o Salar de Uyuni', 'Milky Way over the Uyuni Salt Flat', 'BOLÍVIA · 2017', 'Alberto Andrich'),
-('6b08701d4471991e841d134a_64b871d40c18691703e49efb_%2540Alexandre.Socci_Svalbard-0606.jpeg', 0.55, 'Fim de dia sobre as geleiras', 'Last light over the glaciers', 'SVALBARD, NORUEGA · NORWAY · 2012', 'Alexandre Socci'),
+('6b08701d4471991e841d134a_64b871d40c18691703e49efb_%2540Alexandre.Socci_Svalbard-0606.jpeg', 0.55, 'Céu rosado sobre as geleiras', 'Pink sky over the glaciers', 'SVALBARD, NORUEGA · NORWAY · 2012', 'Alexandre Socci'),
 ('6b089fcfa88e59e2b7396903_ipn-onca-tronco.webp', 0.4, 'Onça-pintada no Pantanal Mato-Grossense', 'Jaguar in the Pantanal', 'BRASIL · BRAZIL', 'Alberto Andrich'),
-('6b08701e4471991e841d144e_5d4f3e08ee94c3f6ef02fdba__MG_9067.jpeg', 0.4, 'Caiaques no Ártico', 'Kayaks in the Arctic', 'SVALBARD, NORUEGA · NORWAY · 2012', 'Alexandre Socci'),
+('6b08701e4471991e841d144e_5d4f3e08ee94c3f6ef02fdba__MG_9067.jpeg', 0.46, 'Caiaques no Ártico', 'Kayaks in the Arctic', 'SVALBARD, NORUEGA · NORWAY · 2012', 'Alexandre Socci'),
 ('5ca36e2aab12cd1961bd6c13_aa_20160307_093053-3.webp', 0.5, 'Fervedouro no Jalapão', 'Crystal-clear spring in Jalapão', 'BRASIL · BRAZIL · 2016', 'Alberto Andrich'),
 ('6b0870224471991e841d158b_5d4f3e588620ae24dc432c29__MG_0187.jpeg', 0.24, 'Com o caiaque no alto da geleira', 'Carrying a kayak along the glacier edge', 'SVALBARD, NORUEGA · NORWAY · 2012', 'Alexandre Socci'),
 ('6b08707faf8603712b0c910e_64b7fd1433321ff535ae651e_aa_20170603_174849-2.jpeg', 0.6, 'Acampamento no Salar de Uyuni', 'Camp on the Uyuni Salt Flat', 'BOLÍVIA · 2017', 'Alberto Andrich'),
-('6b08701f4471991e841d149a_5d4f3e1c8ab9f534b50a3f20__MG_9139.jpeg', 0.48, 'Diante do arco de gelo', 'Facing the ice arch', 'SVALBARD, NORUEGA · NORWAY · 2012', 'Alexandre Socci'),
+('6b08701c4471991e841d12ee_5d4f4029a53fc702d5a96043__MG_9360.jpeg', 0.74, 'Morsa descansando no gelo', 'Walrus resting on the ice', 'SVALBARD, NORUEGA · NORWAY · 2012', 'Alexandre Socci'),
 ('64e62bc2d7a941b67b994788_aa_20160419_172011-3.webp', 0.3, 'Buritis na Lagoa das Araras, Mato Grosso', 'Buriti palms at Lagoa das Araras', 'BRASIL · BRAZIL · 2016', 'Alberto Andrich'),
-('6b08701c4471991e841d1276_5d4f40208ab9f5dd110a439e__MG_9010.jpeg', 0.36, 'O veleiro e o iceberg', 'The sailboat and the iceberg', 'SVALBARD, NORUEGA · NORWAY · 2012', 'Alexandre Socci')]
+('6b08701c4471991e841d1276_5d4f40208ab9f5dd110a439e__MG_9010.jpeg', 0.40, 'O veleiro e o iceberg', 'The sailboat and the iceberg', 'SVALBARD, NORUEGA · NORWAY · 2012', 'Alexandre Socci')]
 def ft(t,p):
     f=ImageFont.truetype('/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf',t); f.set_variation_by_axes([p]); return f
 def fundo(arq,cx,alto=0,baixo=.78):
