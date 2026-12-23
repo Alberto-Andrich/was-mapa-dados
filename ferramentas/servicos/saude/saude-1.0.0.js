@@ -54,7 +54,10 @@
     malQ: ['Há malária no país?', 'Is there malaria in the country?', '¿Hay malaria en el país?', 'Y a-t-il du paludisme dans le pays ?'],
     areas: ['Onde', 'Where', 'Dónde', 'Où'],
     malM: ['Converse com um médico sobre a prevenção.', 'Talk to a doctor about prevention.', 'Consulta a un médico sobre la prevención.', 'Parlez de la prévention avec un médecin.'],
-    vac: ['Vacinas que a CDC lista', 'Vaccines listed by the CDC', 'Vacunas que indican los CDC', 'Vaccins indiqués par les CDC'],
+    vac: ['Vacinas', 'Vaccines', 'Vacunas', 'Vaccins'],
+    vacG: ['Confira se as vacinas de rotina estão em dia e pergunte ao médico sobre hepatite A, febre tifoide e raiva: depende do seu roteiro.', 'Check that your routine vaccines are up to date and ask a doctor about hepatitis A, typhoid and rabies: it depends on your route.', 'Comprueba que tus vacunas de rutina estén al día y pregunta al médico por la hepatitis A, la fiebre tifoidea y la rabia: depende de tu ruta.', 'Vérifiez que vos vaccins de routine sont à jour et interrogez un médecin sur l’hépatite A, la typhoïde et la rage : tout dépend de votre itinéraire.'],
+    vacP: ['Para este destino, pergunte também sobre', 'For this destination, also ask about', 'Para este destino, pregunta también por', 'Pour cette destination, demandez aussi'],
+    vacL: ['Lista completa da CDC, por destino (em inglês)', 'Full CDC list by destination', 'Lista completa de los CDC, por destino (en inglés)', 'Liste complète des CDC, par destination (en anglais)'],
     vacN: ['Nem todas servem para todo viajante. Um médico diz quais valem para você.', 'Not every vaccine is for every traveller. A doctor can tell you which apply to you.', 'No todas son para todos los viajeros. Un médico te dirá cuáles te corresponden.', 'Tous ne concernent pas chaque voyageur. Un médecin vous dira lesquels sont utiles pour vous.'],
     obs: ['Observação', 'Note', 'Observación', 'Remarque'],
     fontes: ['Fontes', 'Sources', 'Fuentes', 'Sources'],
@@ -190,14 +193,14 @@
     var c = P[k], ex = { todos: T(X.eTodos), de_risco: T(X.eRisco), nao: T(X.eNao) }[c.fa_exige] || '';
     var ri = c.fa_risco === true ? T(X.sim) : c.fa_risco === false ? T(X.nao) : c.fa_risco === 'parte' ? T(X.parte) : '';
     var ma = { sim: T(X.sim), parte: T(X.parte), nao: T(X.nao) }[c.malaria] || '', temMal = c.malaria === 'sim' || c.malaria === 'parte';
-    var va = Array.isArray(c.vacinas) ? c.vacinas : [];
+    var va = (Array.isArray(c.vacinas) ? c.vacinas : c.vacinas_parcial || []).filter(function (v) { return !/^(rotina|hep-a|febre-tifoide|raiva)$/.test(v); }); // lista por país é parcial: nunca apresentar como completa
     return '<div class="sv-hd">' + band(k, 'sv-b2') + '<h2 class="sv-h" tabindex="-1">' + esc(nome(k)) + '</h2><button type="button" class="sv-bt" data-fecha>' + esc(T(X.limpa)) + '</button></div>' +
       '<div class="sv-g"><div class="sv-c"><h3>' + esc(T(X.fa)) + '</h3><dl>' + linha(X.faE, ex) +
       (ex && c.fa_exige !== 'nao' ? linha(X.idade, idade(c.fa_idade)) : '') +
       (c.fa_exige === 'de_risco' ? linha(X.trans, transito(c.fa_transito_h)) : '') +
       linha(X.faR, ri) + '</dl></div>' +
       '<div class="sv-c"><h3>' + esc(T(X.mal)) + '</h3><dl>' + linha(X.malQ, ma) + (temMal ? linha(X.areas, tx(c.malaria_areas)) : '') + '</dl>' + (temMal ? '<p>' + esc(T(X.malM)) + '</p>' : '') + '</div>' +
-      '<div class="sv-c"><h3>' + esc(T(X.vac)) + '</h3>' + (va.length ? '<ul class="sv-v">' + va.map(function (v) { return '<li>' + esc(tx(V[v]) || v) + '</li>'; }).join('') + '</ul><p class="sv-m">' + esc(T(X.vacN)) + '</p>' : '<p class="sv-sd">' + esc(T(X.sem)) + '</p>') + '</div></div>' +
+      '<div class="sv-c"><h3>' + esc(T(X.vac)) + '</h3><p>' + esc(T(X.vacG)) + '</p>' + (va.length ? '<p class="sv-m">' + esc(T(X.vacP)) + '</p><ul class="sv-v">' + va.map(function (v) { return '<li>' + esc(tx(V[v]) || v) + '</li>'; }).join('') + '</ul>' : '') + '<p><a href="https://wwwnc.cdc.gov/travel/destinations/list" target="_blank" rel="noopener">' + esc(T(X.vacL)) + '</a></p></div></div>' +
       (tx(c.obs) ? '<div class="sv-c" style="margin-bottom:16px"><h3>' + esc(T(X.obs)) + '</h3><p>' + esc(tx(c.obs)) + '</p></div>' : '') +
       '<div class="sv-lk"><a class="sv-bt" href="' + PRE + '/alerts?pais=' + k.toUpperCase() + '">' + esc(T(X.vejaA)) + '</a><a class="sv-bt" href="' + PRE + '/travel-requirements?pais=' + k + '">' + esc(T(X.vejaB)) + '</a></div>' +
       fontes(c.fontes, c.conferido);
