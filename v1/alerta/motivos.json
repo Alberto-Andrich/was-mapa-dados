@@ -1,0 +1,1036 @@
+{
+"v": 1,
+"nota": "Gerado por ferramentas/alerta/motivos.py. Não editar à mão.",
+"t": {
+"guerra": [
+"guerra",
+"war",
+"guerra",
+"guerre"
+],
+"conflito": [
+"conflito armado",
+"armed conflict",
+"conflicto armado",
+"conflit armé"
+],
+"risco": [
+"risco de conflito armado",
+"risk of armed conflict",
+"riesgo de conflicto armado",
+"risque de conflit armé"
+],
+"terror": [
+"terrorismo",
+"terrorism",
+"terrorismo",
+"terrorisme"
+],
+"sequestro": [
+"sequestros",
+"kidnapping",
+"secuestros",
+"enlèvements"
+],
+"crime": [
+"criminalidade",
+"crime",
+"delincuencia",
+"criminalité"
+],
+"instab": [
+"distúrbios civis",
+"civil unrest",
+"disturbios civiles",
+"troubles civils"
+],
+"prisao": [
+"prisão arbitrária",
+"wrongful detention",
+"detención arbitraria",
+"détention arbitraire"
+],
+"saude": [
+"riscos à saúde",
+"health risks",
+"riesgos para la salud",
+"risques sanitaires"
+],
+"ebola": [
+"surto de ebola",
+"Ebola outbreak",
+"brote de ébola",
+"épidémie d’Ebola"
+],
+"desastre": [
+"desastres naturais",
+"natural disasters",
+"desastres naturales",
+"catastrophes naturelles"
+],
+"minas": [
+"minas terrestres",
+"landmines",
+"minas terrestres",
+"mines terrestres"
+],
+"explosivos": [
+"explosivos não detonados",
+"unexploded weapons",
+"explosivos sin detonar",
+"engins non explosés"
+],
+"fronteira": [
+"tensão na fronteira",
+"border tensions",
+"tensión en la frontera",
+"tensions à la frontière"
+],
+"falta": [
+"escassez de energia",
+"energy shortages",
+"escasez de energía",
+"pénurie d’énergie"
+],
+"consular": [
+"ajuda consular limitada",
+"limited consular help",
+"ayuda consular limitada",
+"aide consulaire limitée"
+],
+"leis": [
+"aplicação arbitrária das leis",
+"arbitrary enforcement of laws",
+"aplicación arbitraria de las leyes",
+"application arbitraire des lois"
+],
+"etnica": [
+"violência étnica",
+"ethnic violence",
+"violencia étnica",
+"violences ethniques"
+],
+"militar": [
+"operações militares",
+"military operations",
+"operaciones militares",
+"opérations militaires"
+],
+"armados": [
+"grupos armados",
+"armed groups",
+"grupos armados",
+"groupes armés"
+],
+"pirataria": [
+"pirataria",
+"piracy",
+"piratería",
+"piraterie"
+]
+},
+"p": {
+"af": {
+"m": [
+"terror",
+"sequestro",
+"prisao",
+"instab",
+"crime",
+"saude",
+"desastre"
+],
+"d": [
+"Os governos dos EUA e do Reino Unido desaconselham qualquer viagem. Há risco de detenção arbitrária (inclusive de turistas), de sequestro e de atentados, e os viajantes são vigiados pelas autoridades do Talibã. Terremotos são frequentes e o atendimento médico é limitado. Os EUA não têm embaixada no país desde 2021.",
+"The US and UK governments advise against all travel. There is a risk of wrongful detention (including of tourists), kidnapping and terrorist attacks, and travellers are watched by the Taliban authorities. Earthquakes are frequent and medical care is limited. The US has had no embassy in the country since 2021.",
+"Los gobiernos de EE. UU. y del Reino Unido desaconsejan todo viaje. Hay riesgo de detención arbitraria (también de turistas), de secuestro y de atentados, y las autoridades talibanes vigilan a los viajeros. Los terremotos son frecuentes y la atención médica es limitada. EE. UU. no tiene embajada en el país desde 2021.",
+"Les gouvernements américain et britannique déconseillent tout voyage. Il existe un risque de détention arbitraire (y compris de touristes), d’enlèvement et d’attentat, et les voyageurs sont surveillés par les autorités talibanes. Les séismes sont fréquents et les soins médicaux limités. Les États-Unis n’ont plus d’ambassade dans le pays depuis 2021."
+],
+"c": "2026-12-18"
+},
+"bf": {
+"m": [
+"terror",
+"sequestro",
+"crime",
+"instab",
+"saude"
+],
+"d": [
+"O Reino Unido desaconselha qualquer viagem a todo o país, pelo risco de atentados e de sequestros por grupos armados e pela situação política instável. Não há embaixada britânica no país.",
+"The UK advises against all travel to the whole country, because of the risk of attacks and kidnappings by armed groups and the unstable political situation. There is no British embassy in the country.",
+"El Reino Unido desaconseja todo viaje a todo el país, por el riesgo de atentados y secuestros por grupos armados y la situación política inestable. No hay embajada británica en el país.",
+"Le Royaume-Uni déconseille tout voyage dans l’ensemble du pays, en raison du risque d’attentats et d’enlèvements par des groupes armés et de la situation politique instable. Il n’y a pas d’ambassade britannique dans le pays."
+],
+"c": "2026-12-18"
+},
+"by": {
+"m": [
+"prisao",
+"instab",
+"consular"
+],
+"d": [
+"O Reino Unido desaconselha qualquer viagem. Quem já fez algo que as autoridades considerem ilegal, inclusive no exterior, corre risco de prisão. Há ainda um risco, considerado baixo, de a guerra na Ucrânia se estender ao país. A Bielorrússia não reconhece dupla nacionalidade.",
+"The UK advises against all travel. Anyone who has done something the authorities consider illegal, including abroad, risks arrest. There is also a risk, considered low, that the war in Ukraine could spread to the country. Belarus does not recognise dual nationality.",
+"El Reino Unido desaconseja todo viaje. Quien haya hecho algo que las autoridades consideren ilegal, también en el extranjero, corre riesgo de arresto. Hay además un riesgo, considerado bajo, de que la guerra en Ucrania se extienda al país. Bielorrusia no reconoce la doble nacionalidad.",
+"Le Royaume-Uni déconseille tout voyage. Toute personne ayant fait quelque chose que les autorités jugent illégal, y compris à l’étranger, risque l’arrestation. Il existe aussi un risque, jugé faible, que la guerre en Ukraine s’étende au pays. La Biélorussie ne reconnaît pas la double nationalité."
+],
+"c": "2026-12-18"
+},
+"cd": {
+"m": [
+"conflito",
+"ebola",
+"sequestro",
+"crime",
+"terror",
+"instab"
+],
+"d": [
+"O alerta vale para partes do país. O Reino Unido desaconselha qualquer viagem ao leste (Kivu do Norte e do Sul, Ituri, Haut-Uélé, Maniema, Tanganyika e Haut-Lomami), à faixa de 50 km da fronteira com a República Centro-Africana e ao território de Kwamouth; em Kinshasa, aos distritos de N'djili e Kimbanseke, só o essencial. Há combates nos Kivus, ataques de drones perto de Kisangani e um surto de ebola, declarado emergência internacional pela OMS em maio de 2026.",
+"The alert covers parts of the country. The UK advises against all travel to the east (North and South Kivu, Ituri, Haut-Uélé, Maniema, Tanganyika and Haut-Lomami), within 50 km of the Central African Republic border and to Kwamouth territory; in Kinshasa, only essential travel to the N'djili and Kimbanseke districts. There is fighting in the Kivus, drone attacks near Kisangani and an Ebola outbreak, declared an international emergency by the WHO in May 2026.",
+"La alerta vale para partes del país. El Reino Unido desaconseja todo viaje al este (Kivu del Norte y del Sur, Ituri, Haut-Uélé, Maniema, Tanganica y Haut-Lomami), a la franja de 50 km de la frontera con la República Centroafricana y al territorio de Kwamouth; en Kinsasa, solo lo esencial a los distritos de N'djili y Kimbanseke. Hay combates en los Kivus, ataques con drones cerca de Kisangani y un brote de ébola, declarado emergencia internacional por la OMS en mayo de 2026.",
+"L’alerte concerne une partie du pays. Le Royaume-Uni déconseille tout voyage dans l’Est (Nord- et Sud-Kivu, Ituri, Haut-Uélé, Maniema, Tanganyika et Haut-Lomami), à moins de 50 km de la frontière centrafricaine et dans le territoire de Kwamouth ; à Kinshasa, seulement l’essentiel dans les communes de N’djili et Kimbanseke. Des combats ont lieu dans les Kivus, des drones frappent près de Kisangani et une épidémie d’Ebola sévit, déclarée urgence internationale par l’OMS en mai 2026."
+],
+"c": "2026-12-18"
+},
+"cf": {
+"m": [
+"armados",
+"sequestro",
+"crime",
+"instab",
+"terror",
+"saude"
+],
+"d": [
+"O Reino Unido desaconselha qualquer viagem à maior parte do país e, na capital, Bangui (inclusive o aeroporto), só viagens essenciais, por causa da situação política e de segurança. Não há embaixada britânica no país, e a ajuda consular é muito limitada.",
+"The UK advises against all travel to most of the country and only essential travel to the capital, Bangui (including the airport), because of the political and security situation. There is no British embassy in the country, and consular help is very limited.",
+"El Reino Unido desaconseja todo viaje a la mayor parte del país y, en la capital, Bangui (incluido el aeropuerto), solo los viajes esenciales, por la situación política y de seguridad. No hay embajada británica en el país, y la ayuda consular es muy limitada.",
+"Le Royaume-Uni déconseille tout voyage dans la majeure partie du pays et, dans la capitale, Bangui (aéroport compris), seulement les déplacements essentiels, en raison de la situation politique et sécuritaire. Il n’y a pas d’ambassade britannique dans le pays, et l’aide consulaire est très limitée."
+],
+"c": "2026-12-18"
+},
+"ht": {
+"m": [
+"crime",
+"sequestro",
+"instab",
+"terror",
+"saude"
+],
+"d": [
+"O Reino Unido desaconselha qualquer viagem a todo o país, pela situação de segurança muito instável. Não há diplomatas britânicos no Haiti; o atendimento é feito pela embaixada na República Dominicana.",
+"The UK advises against all travel to the whole country, because of the highly volatile security situation. There are no British diplomats in Haiti; help is given by the embassy in the Dominican Republic.",
+"El Reino Unido desaconseja todo viaje a todo el país, por la situación de seguridad muy inestable. No hay diplomáticos británicos en Haití; la atención la presta la embajada en la República Dominicana.",
+"Le Royaume-Uni déconseille tout voyage dans l’ensemble du pays, en raison d’une situation sécuritaire très instable. Il n’y a pas de diplomates britanniques en Haïti ; l’aide est assurée par l’ambassade en République dominicaine."
+],
+"c": "2026-12-18"
+},
+"iq": {
+"m": [
+"conflito",
+"terror",
+"sequestro",
+"crime",
+"instab",
+"saude"
+],
+"d": [
+"O alerta muda de região para região. O Reino Unido desaconselha qualquer viagem a Kirkuk, Ninawa, Salah al-Din, Sadr City e partes de Anbar, Diyala e das fronteiras com Irã, Arábia Saudita e Kuwait; no resto do país, inclusive Bagdá, Basra, Najaf, Karbala e a Região do Curdistão, só viagens essenciais. O motivo principal é o conflito regional desde o início de 2026, com ataques, retaliações e fechamentos do espaço aéreo.",
+"The alert varies by region. The UK advises against all travel to Kirkuk, Ninawa, Salah al-Din, Sadr City and parts of Anbar, Diyala and the borders with Iran, Saudi Arabia and Kuwait; elsewhere, including Baghdad, Basra, Najaf, Karbala and the Kurdistan Region, only essential travel. The main reason is the regional conflict since early 2026, with strikes, retaliation and airspace closures.",
+"La alerta cambia según la región. El Reino Unido desaconseja todo viaje a Kirkuk, Nínive, Saladino, Ciudad Sadr y partes de Al Anbar, Diala y las fronteras con Irán, Arabia Saudita y Kuwait; en el resto del país, incluidos Bagdad, Basora, Nayaf, Kerbala y la Región del Kurdistán, solo los viajes esenciales. El motivo principal es el conflicto regional desde inicios de 2026, con ataques, represalias y cierres del espacio aéreo.",
+"L’alerte varie selon les régions. Le Royaume-Uni déconseille tout voyage à Kirkouk, Ninive, Salah ad-Din, Sadr City et dans une partie de l’Anbar, de la Diyala et des frontières avec l’Iran, l’Arabie saoudite et le Koweït ; ailleurs, y compris Bagdad, Bassora, Nadjaf, Kerbala et la région du Kurdistan, seulement les déplacements essentiels. La raison principale est le conflit régional depuis début 2026, avec frappes, représailles et fermetures de l’espace aérien."
+],
+"c": "2026-12-18"
+},
+"ir": {
+"m": [
+"conflito",
+"prisao",
+"terror",
+"sequestro",
+"instab"
+],
+"d": [
+"O Reino Unido desaconselha qualquer viagem. Estrangeiros e binacionais correm alto risco de prisão e de detenção longa. O conflito regional desde o início de 2026 trouxe danos à infraestrutura, possíveis fechamentos de fronteiras e aeroportos e internet limitada.",
+"The UK advises against all travel. Foreign and dual nationals face a high risk of arrest and long detention. The regional conflict since early 2026 has brought damage to infrastructure, possible border and airport closures and limited internet access.",
+"El Reino Unido desaconseja todo viaje. Extranjeros y personas con doble nacionalidad corren un alto riesgo de arresto y de detención prolongada. El conflicto regional desde inicios de 2026 trajo daños a la infraestructura, posibles cierres de fronteras y aeropuertos e internet limitado.",
+"Le Royaume-Uni déconseille tout voyage. Les étrangers et les binationaux courent un risque élevé d’arrestation et de longue détention. Le conflit régional depuis début 2026 a endommagé les infrastructures et peut entraîner la fermeture de frontières et d’aéroports ; l’accès à internet est limité."
+],
+"c": "2026-12-18"
+},
+"kp": {
+"m": [
+"prisao",
+"fronteira",
+"consular"
+],
+"d": [
+"Os critérios diferem. O governo dos EUA pede que não se viaje ao país (e proíbe o uso do passaporte americano para entrar), enquanto o Reino Unido desaconselha as viagens que não sejam essenciais. Os motivos citados são a tensão na península coreana, detenções de estrangeiros, fronteiras quase fechadas desde 2020 e a falta de internet e telefone. A embaixada britânica em Pyongyang está fechada.",
+"The criteria differ. The US government asks people not to travel to the country (and bars the use of US passports to enter), while the UK advises against all but essential travel. The reasons given are tension on the Korean peninsula, detentions of foreigners, borders mostly closed since 2020 and the lack of internet and phone access. The British embassy in Pyongyang is closed.",
+"Los criterios difieren. El gobierno de EE. UU. pide no viajar al país (y prohíbe usar el pasaporte estadounidense para entrar), mientras que el Reino Unido desaconseja los viajes que no sean esenciales. Los motivos citados son la tensión en la península coreana, detenciones de extranjeros, fronteras casi cerradas desde 2020 y la falta de internet y teléfono. La embajada británica en Pyongyang está cerrada.",
+"Les critères diffèrent. Le gouvernement américain demande de ne pas se rendre dans le pays (et interdit d’y entrer avec un passeport américain), tandis que le Royaume-Uni déconseille les déplacements non essentiels. Les raisons citées sont la tension dans la péninsule coréenne, la détention d’étrangers, des frontières presque fermées depuis 2020 et l’absence d’internet et de téléphone. L’ambassade britannique à Pyongyang est fermée."
+],
+"c": "2026-12-18"
+},
+"lb": {
+"m": [
+"conflito",
+"terror",
+"sequestro",
+"instab",
+"crime"
+],
+"d": [
+"O alerta vale para partes do país. O Reino Unido desaconselha qualquer viagem ao sul, a Nabatieh, a partes de Beirute e dos subúrbios do sul, do Monte Líbano, do Beqaa, de Baalbek-Hermel e de Akkar e aos campos de refugiados palestinos; no resto de Beirute e em Trípoli, só viagens essenciais. Desde março há ataques aéreos e de foguetes, e o cessar-fogo de junho não encerrou os combates. Protestos podem bloquear estradas, inclusive a do aeroporto.",
+"The alert covers parts of the country. The UK advises against all travel to the south, Nabatieh, parts of Beirut and its southern suburbs, Mount Lebanon, the Beqaa, Baalbek-Hermel and Akkar, and the Palestinian refugee camps; elsewhere in Beirut and in Tripoli, only essential travel. Since March there have been air and rocket strikes, and the June ceasefire has not ended the fighting. Protests can block roads, including the airport road.",
+"La alerta vale para partes del país. El Reino Unido desaconseja todo viaje al sur, a Nabatieh, a partes de Beirut y sus suburbios del sur, del Monte Líbano, del Beqaa, de Baalbek-Hermel y de Akkar y a los campos de refugiados palestinos; en el resto de Beirut y en Trípoli, solo los viajes esenciales. Desde marzo hay ataques aéreos y con cohetes, y el alto el fuego de junio no puso fin a los combates. Las protestas pueden bloquear carreteras, incluida la del aeropuerto.",
+"L’alerte concerne une partie du pays. Le Royaume-Uni déconseille tout voyage dans le Sud, à Nabatiyé, dans une partie de Beyrouth et de sa banlieue sud, du Mont-Liban, de la Békaa, de Baalbek-Hermel et du Akkar, ainsi que dans les camps de réfugiés palestiniens ; ailleurs à Beyrouth et à Tripoli, seulement l’essentiel. Depuis mars, des frappes aériennes et des tirs de roquettes ont lieu, et le cessez-le-feu de juin n’a pas mis fin aux combats. Des manifestations peuvent bloquer les routes, dont celle de l’aéroport."
+],
+"c": "2026-12-18"
+},
+"ly": {
+"m": [
+"armados",
+"terror",
+"sequestro",
+"crime",
+"instab",
+"saude"
+],
+"d": [
+"O Reino Unido desaconselha qualquer viagem à maior parte do país e, em Trípoli, Benghazi, Al-Bayda, Derna, Misrata e Jebel Akhdar, só viagens essenciais. A situação de segurança é instável e a ajuda consular é limitada.",
+"The UK advises against all travel to most of the country and only essential travel to Tripoli, Benghazi, Al-Bayda, Derna, Misrata and Jebel Akhdar. The security situation is unstable and consular help is limited.",
+"El Reino Unido desaconseja todo viaje a la mayor parte del país y, en Trípoli, Bengasi, Al-Bayda, Derna, Misrata y Yebel Ajdar, solo los viajes esenciales. La situación de seguridad es inestable y la ayuda consular es limitada.",
+"Le Royaume-Uni déconseille tout voyage dans la majeure partie du pays et, à Tripoli, Benghazi, al-Bayda, Derna, Misrata et dans le Djebel Akhdar, seulement les déplacements essentiels. La situation sécuritaire est instable et l’aide consulaire limitée."
+],
+"c": "2026-12-18"
+},
+"ml": {
+"m": [
+"terror",
+"sequestro",
+"crime",
+"instab",
+"saude"
+],
+"d": [
+"O Reino Unido desaconselha qualquer viagem a todo o país, inclusive Bamako. Grupos armados bloqueiam estradas importantes do sul e do oeste, há atentados nas rodovias e o risco de sequestro é alto. Sair do país por terra é considerado perigoso.",
+"The UK advises against all travel to the whole country, including Bamako. Armed groups are blockading key roads in the south and west, there are attacks on the highways and the risk of kidnapping is high. Leaving the country overland is considered dangerous.",
+"El Reino Unido desaconseja todo viaje a todo el país, incluida Bamako. Grupos armados bloquean carreteras importantes del sur y del oeste, hay atentados en las rutas y el riesgo de secuestro es alto. Salir del país por tierra se considera peligroso.",
+"Le Royaume-Uni déconseille tout voyage dans l’ensemble du pays, Bamako compris. Des groupes armés bloquent des routes importantes du sud et de l’ouest, des attaques visent les grands axes et le risque d’enlèvement est élevé. Quitter le pays par la route est jugé dangereux."
+],
+"c": "2026-12-18"
+},
+"mm": {
+"m": [
+"conflito",
+"instab",
+"crime",
+"saude"
+],
+"d": [
+"O alerta muda de região para região. O Reino Unido desaconselha qualquer viagem aos estados Chin, Kachin, Kayah, Kayin, Mon e Rakhine, às regiões Sagaing e Magway, ao norte do Shan e de Mandalay e a grande parte de Tanintharyi e de Bago; no resto, só viagens essenciais em várias áreas. O conflito armado está cada vez mais instável, e o governo militar pode impor restrições de viagem a qualquer momento.",
+"The alert varies by region. The UK advises against all travel to Chin, Kachin, Kayah, Kayin, Mon and Rakhine states, Sagaing and Magway regions, northern Shan and Mandalay and much of Tanintharyi and Bago; elsewhere, only essential travel to several areas. The armed conflict is increasingly volatile, and the military government can impose travel restrictions at any time.",
+"La alerta cambia según la región. El Reino Unido desaconseja todo viaje a los estados Chin, Kachin, Kayah, Kayin, Mon y Rakáin, a las regiones de Sagaing y Magway, al norte del Shan y de Mandalay y a gran parte de Tanintharyi y de Bago; en el resto, solo los viajes esenciales en varias zonas. El conflicto armado es cada vez más inestable, y el gobierno militar puede imponer restricciones de viaje en cualquier momento.",
+"L’alerte varie selon les régions. Le Royaume-Uni déconseille tout voyage dans les États Chin, Kachin, Kayah, Kayin, Mon et Rakhine, les régions de Sagaing et Magway, le nord du Shan et de Mandalay et une grande partie du Tanintharyi et de Bago ; ailleurs, seulement l’essentiel dans plusieurs zones. Le conflit armé est de plus en plus instable, et le gouvernement militaire peut imposer des restrictions de déplacement à tout moment."
+],
+"c": "2026-12-18"
+},
+"ne": {
+"m": [
+"terror",
+"sequestro",
+"instab",
+"crime",
+"saude"
+],
+"d": [
+"O Reino Unido desaconselha qualquer viagem a todo o país, inclusive Niamey. Em 2026 aumentaram os sequestros de estrangeiros, e há risco de atentados em todo o território, inclusive perto do palácio presidencial e do aeroporto da capital. O país vive instabilidade política desde o golpe militar de julho de 2023.",
+"The UK advises against all travel to the whole country, including Niamey. Kidnappings of foreigners have increased in 2026, and there is a risk of attacks nationwide, including near the presidential palace and the capital’s airport. The country has been politically unstable since the military coup of July 2023.",
+"El Reino Unido desaconseja todo viaje a todo el país, incluida Niamey. En 2026 aumentaron los secuestros de extranjeros, y hay riesgo de atentados en todo el territorio, también cerca del palacio presidencial y del aeropuerto de la capital. El país vive inestabilidad política desde el golpe militar de julio de 2023.",
+"Le Royaume-Uni déconseille tout voyage dans l’ensemble du pays, Niamey compris. Les enlèvements d’étrangers ont augmenté en 2026, et le risque d’attentat existe sur tout le territoire, y compris près du palais présidentiel et de l’aéroport de la capitale. Le pays connaît une instabilité politique depuis le coup d’État militaire de juillet 2023."
+],
+"c": "2026-12-18"
+},
+"ru": {
+"m": [
+"guerra",
+"prisao",
+"terror",
+"instab"
+],
+"d": [
+"O Reino Unido desaconselha qualquer viagem, por causa da guerra na Ucrânia (ataques de drones e voos interrompidos), do risco de detenção, inclusive por atos no exterior, e do risco de atentados nas grandes cidades. Há poucos voos para a Europa, e binacionais podem ser convocados ao serviço militar e impedidos de sair do país.",
+"The UK advises against all travel, because of the war in Ukraine (drone attacks and disrupted flights), the risk of detention, including for acts abroad, and the risk of attacks in major cities. There are few flights to Europe, and dual nationals may be conscripted and barred from leaving the country.",
+"El Reino Unido desaconseja todo viaje, por la guerra en Ucrania (ataques con drones y vuelos interrumpidos), el riesgo de detención, también por actos en el extranjero, y el riesgo de atentados en las grandes ciudades. Hay pocos vuelos a Europa, y las personas con doble nacionalidad pueden ser llamadas al servicio militar e impedidas de salir del país.",
+"Le Royaume-Uni déconseille tout voyage, en raison de la guerre en Ukraine (attaques de drones et vols perturbés), du risque de détention, y compris pour des actes commis à l’étranger, et du risque d’attentat dans les grandes villes. Les vols vers l’Europe sont rares, et les binationaux peuvent être mobilisés et empêchés de quitter le pays."
+],
+"c": "2026-12-18"
+},
+"sd": {
+"m": [
+"guerra",
+"sequestro",
+"terror",
+"crime",
+"instab",
+"saude"
+],
+"d": [
+"O Reino Unido desaconselha qualquer viagem, inclusive a Cartum, por causa do conflito militar; os cessar-fogos acordados foram rompidos várias vezes. Só no Triângulo de Hala'ib e em Bir Tawil o alerta é de viagens apenas essenciais. A embaixada britânica está fechada e não há retiradas organizadas.",
+"The UK advises against all travel, including to Khartoum, because of the military conflict; agreed ceasefires have been broken several times. Only in the Hala'ib Triangle and Bir Tawil is the advice limited to essential travel. The British embassy is closed and there are no organised evacuations.",
+"El Reino Unido desaconseja todo viaje, incluso a Jartum, por el conflicto militar; los altos el fuego acordados se rompieron varias veces. Solo en el Triángulo de Hala'ib y en Bir Tawil la alerta se limita a los viajes esenciales. La embajada británica está cerrada y no hay evacuaciones organizadas.",
+"Le Royaume-Uni déconseille tout voyage, Khartoum compris, en raison du conflit militaire ; les cessez-le-feu conclus ont été rompus à plusieurs reprises. Seuls le triangle de Hala’ib et Bir Tawil font l’objet d’un avis limité aux déplacements essentiels. L’ambassade britannique est fermée et aucune évacuation n’est organisée."
+],
+"c": "2026-12-18"
+},
+"so": {
+"m": [
+"terror",
+"conflito",
+"sequestro",
+"crime",
+"instab",
+"saude"
+],
+"d": [
+"O Reino Unido desaconselha qualquer viagem ao país, inclusive à Somalilândia; só nas regiões de Awdal, Maroodijeh e Sahil o alerta é de viagens apenas essenciais. O motivo é a ameaça de grupos terroristas e a violência contínua, com aumento recente dos combates perto de Mogadíscio.",
+"The UK advises against all travel to the country, including Somaliland; only in the Awdal, Maroodijeh and Sahil regions is the advice limited to essential travel. The reason is the threat from terrorist groups and ongoing violence, with a recent rise in fighting near Mogadishu.",
+"El Reino Unido desaconseja todo viaje al país, incluida Somalilandia; solo en las regiones de Awdal, Maroodijeh y Sahil la alerta se limita a los viajes esenciales. El motivo es la amenaza de grupos terroristas y la violencia continua, con un aumento reciente de los combates cerca de Mogadiscio.",
+"Le Royaume-Uni déconseille tout voyage dans le pays, Somaliland compris ; seules les régions d’Awdal, de Maroodijeh et de Sahil font l’objet d’un avis limité aux déplacements essentiels. La raison est la menace de groupes terroristes et la violence persistante, avec une hausse récente des combats près de Mogadiscio."
+],
+"c": "2026-12-18"
+},
+"ss": {
+"m": [
+"conflito",
+"crime",
+"sequestro",
+"instab",
+"saude"
+],
+"d": [
+"O Reino Unido desaconselha qualquer viagem a todo o país, por causa da violência armada, do crime e de uma situação política que pode piorar rapidamente. O aeroporto de Juba e o espaço aéreo podem fechar sem aviso, e a ajuda consular é muito limitada.",
+"The UK advises against all travel to the whole country, because of armed violence, crime and a political situation that could worsen quickly. Juba airport and the airspace may close without notice, and consular help is very limited.",
+"El Reino Unido desaconseja todo viaje a todo el país, por la violencia armada, la delincuencia y una situación política que puede empeorar rápidamente. El aeropuerto de Juba y el espacio aéreo pueden cerrarse sin aviso, y la ayuda consular es muy limitada.",
+"Le Royaume-Uni déconseille tout voyage dans l’ensemble du pays, en raison de la violence armée, de la criminalité et d’une situation politique qui peut se dégrader rapidement. L’aéroport de Djouba et l’espace aérien peuvent fermer sans préavis, et l’aide consulaire est très limitée."
+],
+"c": "2026-12-18"
+},
+"sy": {
+"m": [
+"conflito",
+"terror",
+"sequestro",
+"crime",
+"instab"
+],
+"d": [
+"O Reino Unido desaconselha qualquer viagem a todo o país, pela segurança imprevisível, pelo risco de atentados e pela tensão regional desde o início de 2026, que pode trazer ataques e fechamento do espaço aéreo. Não há ajuda consular britânica dentro da Síria.",
+"The UK advises against all travel to the whole country, because of unpredictable security, the risk of terrorist attacks and regional tension since early 2026, which can bring strikes and airspace closures. There is no British consular help inside Syria.",
+"El Reino Unido desaconseja todo viaje a todo el país, por la seguridad imprevisible, el riesgo de atentados y la tensión regional desde inicios de 2026, que puede traer ataques y cierres del espacio aéreo. No hay ayuda consular británica dentro de Siria.",
+"Le Royaume-Uni déconseille tout voyage dans l’ensemble du pays, en raison d’une sécurité imprévisible, du risque d’attentat et de la tension régionale depuis début 2026, qui peut entraîner des frappes et la fermeture de l’espace aérien. Aucune aide consulaire britannique n’est disponible en Syrie."
+],
+"c": "2026-12-18"
+},
+"td": {
+"m": [
+"armados",
+"terror",
+"sequestro",
+"crime",
+"instab",
+"saude"
+],
+"d": [
+"O alerta muda de região para região. O Reino Unido desaconselha qualquer viagem a 80 km da fronteira com a Líbia, a 30 km das demais fronteiras, ao Tibesti, ao oeste de Kanem e à região do lago Chade; no resto do país, inclusive N'Djamena, só viagens essenciais. A ajuda consular é feita a distância, a partir de Iaundé, e uma retirada pode não ser possível.",
+"The alert varies by region. The UK advises against all travel within 80 km of the Libyan border, within 30 km of the other borders, to Tibesti, western Kanem and the Lake Chad region; elsewhere, including N'Djamena, only essential travel. Consular help is given remotely from Yaoundé, and evacuation may not be possible.",
+"La alerta cambia según la región. El Reino Unido desaconseja todo viaje a 80 km de la frontera con Libia, a 30 km de las demás fronteras, al Tibesti, al oeste de Kanem y a la región del lago Chad; en el resto del país, incluida Yamena, solo los viajes esenciales. La ayuda consular se presta a distancia desde Yaundé, y una evacuación puede no ser posible.",
+"L’alerte varie selon les régions. Le Royaume-Uni déconseille tout voyage à moins de 80 km de la frontière libyenne et de 30 km des autres frontières, dans le Tibesti, l’ouest du Kanem et la région du lac Tchad ; ailleurs, N’Djamena compris, seulement les déplacements essentiels. L’aide consulaire est assurée à distance depuis Yaoundé, et une évacuation pourrait être impossible."
+],
+"c": "2026-12-18"
+},
+"ua": {
+"m": [
+"guerra",
+"instab"
+],
+"d": [
+"O Reino Unido desaconselha qualquer viagem à Crimeia e à maior parte do país, inclusive Kiev; no oeste (Lviv, Zakarpattia, Ivano-Frankivsk, Ternopil, Chernivtsi e partes de Volyn, Rivne e Zhytomyr), só viagens essenciais. Ataques de mísseis e drones são frequentes, há cortes de luz e de água, o espaço aéreo está fechado e vigora a lei marcial.",
+"The UK advises against all travel to Crimea and most of the country, including Kyiv; in the west (Lviv, Zakarpattia, Ivano-Frankivsk, Ternopil, Chernivtsi and parts of Volyn, Rivne and Zhytomyr), only essential travel. Missile and drone attacks are frequent, there are power and water cuts, the airspace is closed and martial law is in force.",
+"El Reino Unido desaconseja todo viaje a Crimea y a la mayor parte del país, incluida Kiev; en el oeste (Leópolis, Transcarpatia, Ivano-Frankivsk, Ternópil, Chernivtsí y partes de Volinia, Rivne y Zhitómir), solo los viajes esenciales. Los ataques con misiles y drones son frecuentes, hay cortes de luz y de agua, el espacio aéreo está cerrado y rige la ley marcial.",
+"Le Royaume-Uni déconseille tout voyage en Crimée et dans la majeure partie du pays, Kyiv compris ; dans l’Ouest (Lviv, Transcarpatie, Ivano-Frankivsk, Ternopil, Tchernivtsi et une partie de la Volhynie, de Rivne et de Jytomyr), seulement l’essentiel. Les attaques de missiles et de drones sont fréquentes, l’électricité et l’eau sont coupées par moments, l’espace aérien est fermé et la loi martiale est en vigueur."
+],
+"c": "2026-12-18"
+},
+"ug": {
+"m": [
+"ebola",
+"terror",
+"crime",
+"instab"
+],
+"d": [
+"Os critérios diferem. O governo dos EUA pede que não se viaje ao país (nível 4 de 4), citando o surto de ebola na região, crime violento, ameaça de atentados (inclusive em parques nacionais) e protestos; destaca Karamoja, as fronteiras com o Sudão do Sul e a RD Congo e o Parque Nacional Queen Elizabeth. O Reino Unido não desaconselha viagens ao país e recomenda cuidados contra o ebola. Quem chega da RD Congo pode ter de cumprir quarentena de 21 dias.",
+"The criteria differ. The US government asks people not to travel to the country (level 4 of 4), citing the Ebola outbreak in the region, violent crime, the threat of attacks (including in national parks) and protests; it highlights Karamoja, the borders with South Sudan and the DR Congo and Queen Elizabeth National Park. The UK does not advise against travel to the country and recommends precautions against Ebola. Travellers arriving from the DR Congo may have to quarantine for 21 days.",
+"Los criterios difieren. El gobierno de EE. UU. pide no viajar al país (nivel 4 de 4), citando el brote de ébola en la región, la delincuencia violenta, la amenaza de atentados (también en parques nacionales) y las protestas; destaca Karamoja, las fronteras con Sudán del Sur y la RD del Congo y el Parque Nacional Queen Elizabeth. El Reino Unido no desaconseja viajar al país y recomienda precauciones contra el ébola. Quien llega de la RD del Congo puede tener que cumplir una cuarentena de 21 días.",
+"Les critères diffèrent. Le gouvernement américain demande de ne pas se rendre dans le pays (niveau 4 sur 4), en citant l’épidémie d’Ebola dans la région, la criminalité violente, la menace d’attentats (y compris dans les parcs nationaux) et les manifestations ; il signale le Karamoja, les frontières avec le Soudan du Sud et la RD Congo et le parc national Queen Elizabeth. Le Royaume-Uni ne déconseille pas les voyages dans le pays et recommande des précautions contre Ebola. Les voyageurs venant de RD Congo peuvent devoir observer une quarantaine de 21 jours."
+],
+"c": "2026-12-18"
+},
+"ye": {
+"m": [
+"guerra",
+"terror",
+"sequestro",
+"crime",
+"instab",
+"saude"
+],
+"d": [
+"O Reino Unido desaconselha qualquer viagem a todo o país, inclusive à ilha de Socotra. O risco de escalada é alto, com ataques houthis a navios e à Arábia Saudita desde julho de 2026. Em Socotra há confrontos ocasionais entre facções, e pirataria e terrorismo nas águas próximas. A embaixada britânica está suspensa e não há retiradas.",
+"The UK advises against all travel to the whole country, including Socotra Island. The risk of escalation is high, with Houthi attacks on shipping and on Saudi Arabia since July 2026. On Socotra there are occasional clashes between factions, and piracy and terrorism in nearby waters. The British embassy is suspended and there are no evacuations.",
+"El Reino Unido desaconseja todo viaje a todo el país, incluida la isla de Socotra. El riesgo de escalada es alto, con ataques hutíes a barcos y a Arabia Saudita desde julio de 2026. En Socotra hay enfrentamientos ocasionales entre facciones, y piratería y terrorismo en las aguas cercanas. La embajada británica está suspendida y no hay evacuaciones.",
+"Le Royaume-Uni déconseille tout voyage dans l’ensemble du pays, île de Socotra comprise. Le risque d’escalade est élevé, avec des attaques houthies contre des navires et l’Arabie saoudite depuis juillet 2026. À Socotra, des affrontements entre factions ont lieu par moments, et la piraterie et le terrorisme menacent les eaux voisines. L’ambassade britannique est suspendue et aucune évacuation n’est prévue."
+],
+"c": "2026-12-18"
+},
+"ae": {
+"m": [
+"terror",
+"conflito"
+],
+"d": [
+"O aviso cita os houthis, grupo do Iêmen apoiado pelo Irã.",
+"The advisory cites the Houthis, a Yemeni group backed by Iran.",
+"El aviso cita a los hutíes, grupo de Yemen apoyado por Irán.",
+"L’avis cite les Houthis, groupe du Yémen soutenu par l’Iran."
+],
+"c": "2026-12-23"
+},
+"bh": {
+"m": [
+"terror",
+"conflito"
+],
+"d": [
+"O aviso cita ataques dos houthis, grupo do Iêmen apoiado pelo Irã, e riscos para a aviação na região.",
+"The advisory cites attacks by the Houthis, a Yemeni group backed by Iran, and aviation risks in the region.",
+"El aviso cita ataques de los hutíes, grupo de Yemen apoyado por Irán, y riesgos para la aviación en la región.",
+"L’avis cite des attaques des Houthis, groupe du Yémen soutenu par l’Iran, et des risques pour l’aviation dans la région."
+],
+"c": "2026-12-23"
+},
+"qa": {
+"m": [
+"risco"
+],
+"d": [
+"O aviso cita ataques dos houthis, grupo do Iêmen apoiado pelo Irã, e riscos para a aviação na região.",
+"The advisory cites attacks by the Houthis, a Yemeni group backed by Iran, and aviation risks in the region.",
+"El aviso cita ataques de los hutíes, grupo de Yemen apoyado por Irán, y riesgos para la aviación en la región.",
+"L’avis cite des attaques des Houthis, groupe du Yémen soutenu par l’Iran, et des risques pour l’aviation dans la région."
+],
+"c": "2026-12-23"
+},
+"jo": {
+"m": [
+"terror",
+"conflito",
+"crime"
+],
+"d": [
+"O aviso cita os houthis, grupo do Iêmen apoiado pelo Irã.",
+"The advisory cites the Houthis, a Yemeni group backed by Iran.",
+"El aviso cita a los hutíes, grupo de Yemen apoyado por Irán.",
+"L’avis cite les Houthis, groupe du Yémen soutenu par l’Iran."
+],
+"c": "2026-12-23"
+},
+"om": {
+"m": [
+"risco",
+"terror"
+],
+"d": [
+"O aviso cita os houthis, grupo do Iêmen apoiado pelo Irã.",
+"The advisory cites the Houthis, a Yemeni group backed by Iran.",
+"El aviso cita a los hutíes, grupo de Yemen apoyado por Irán.",
+"L’avis cite les Houthis, groupe du Yémen soutenu par l’Iran."
+],
+"c": "2026-12-23"
+},
+"kw": {
+"m": [
+"risco",
+"minas",
+"crime"
+],
+"d": [
+"Há minas e munição não detonada em áreas de deserto e de praia. O aviso cita também os houthis, grupo do Iêmen apoiado pelo Irã.",
+"There are landmines and unexploded ordnance in desert and beach areas. The advisory also cites the Houthis, a Yemeni group backed by Iran.",
+"Hay minas y munición sin detonar en zonas de desierto y de playa. El aviso cita también a los hutíes, grupo de Yemen apoyado por Irán.",
+"Il y a des mines et des munitions non explosées dans des zones de désert et de plage. L’avis cite aussi les Houthis, groupe du Yémen soutenu par l’Iran."
+],
+"c": "2026-12-23"
+},
+"sa": {
+"m": [
+"conflito",
+"terror",
+"leis"
+],
+"d": [
+"Há risco de ataques de drones e mísseis do Irã e dos houthis, de proibição de saída do país e de punição por publicações em redes sociais.",
+"There is a risk of drone and missile attacks by Iran and the Houthis, of exit bans and of punishment for social media posts.",
+"Hay riesgo de ataques con drones y misiles de Irán y de los hutíes, de prohibición de salir del país y de castigo por publicaciones en redes sociales.",
+"Il existe un risque d’attaques de drones et de missiles de l’Iran et des Houthis, d’interdiction de quitter le pays et de sanctions pour des publications sur les réseaux sociaux."
+],
+"c": "2026-12-23"
+},
+"az": {
+"m": [
+"terror",
+"conflito",
+"minas"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"bi": {
+"m": [
+"instab",
+"crime",
+"saude"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"co": {
+"m": [
+"crime",
+"terror",
+"sequestro",
+"instab",
+"desastre"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"et": {
+"m": [
+"conflito",
+"terror",
+"sequestro",
+"crime",
+"instab"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"gt": {
+"m": [
+"crime",
+"terror"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"gw": {
+"m": [
+"instab",
+"saude"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"gy": {
+"m": [
+"crime"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"hn": {
+"m": [
+"crime",
+"terror"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"il": {
+"m": [
+"terror",
+"instab"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"ke": {
+"m": [
+"crime",
+"terror",
+"sequestro",
+"instab",
+"saude"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"mr": {
+"m": [
+"terror",
+"crime",
+"saude"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"mo": {
+"m": [
+"consular",
+"leis"
+],
+"d": [
+"Diplomatas americanos precisam de visto para entrar em Macau, mesmo numa emergência, e isso pode levar uma semana ou mais.",
+"US diplomats need a visa to enter Macau, even in an emergency, which can take a week or longer.",
+"Los diplomáticos estadounidenses necesitan visado para entrar en Macao, incluso en una emergencia, y eso puede tardar una semana o más.",
+"Les diplomates américains ont besoin d’un visa pour entrer à Macao, même en cas d’urgence, ce qui peut prendre une semaine ou plus."
+],
+"c": "2026-12-23"
+},
+"ng": {
+"m": [
+"terror",
+"sequestro",
+"crime",
+"instab",
+"saude"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"ni": {
+"m": [
+"prisao",
+"crime",
+"saude"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"pg": {
+"m": [
+"crime",
+"instab",
+"sequestro",
+"saude",
+"desastre"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"pk": {
+"m": [
+"terror",
+"sequestro",
+"crime"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"rw": {
+"m": [
+"crime",
+"instab",
+"saude"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"ve": {
+"m": [
+"crime",
+"sequestro",
+"terror",
+"saude",
+"desastre"
+],
+"d": null,
+"c": "2026-12-23"
+},
+"ps": {
+"m": [
+"terror",
+"conflito",
+"instab",
+"saude"
+],
+"d": [
+"Para Gaza, o aviso dos EUA é o máximo: não viajar (nível 4 de 4).",
+"For Gaza, the US advisory is the highest: do not travel (level 4 of 4).",
+"Para Gaza, el aviso de EE. UU. es el máximo: no viajar (nivel 4 de 4).",
+"Pour Gaza, l’avis des États-Unis est au maximum : ne pas s’y rendre (niveau 4 sur 4)."
+],
+"c": "2026-12-23"
+},
+"am": {
+"m": [
+"fronteira"
+],
+"d": [
+"O alerta vale para a faixa de 5 km da fronteira leste com o Azerbaijão e para a estrada entre Ijevan e Noyemberyan.",
+"The warning covers the 5 km strip along the eastern border with Azerbaijan and the road between Ijevan and Noyemberyan.",
+"La alerta vale para la franja de 5 km de la frontera este con Azerbaiyán y para la carretera entre Ijevan y Noyemberyan.",
+"L’alerte concerne la bande de 5 km le long de la frontière est avec l’Azerbaïdjan et la route entre Idjevan et Noyemberian."
+],
+"c": "2026-12-23"
+},
+"bj": {
+"m": [
+"terror",
+"sequestro",
+"crime"
+],
+"d": [
+"O alerta vale para o norte: parques W e Pendjari, fronteira com Burkina Faso e áreas perto do Níger e da Nigéria.",
+"The warning covers the north: W and Pendjari parks, the Burkina Faso border and areas near Niger and Nigeria.",
+"La alerta vale para el norte: parques W y Pendjari, frontera con Burkina Faso y zonas cercanas a Níger y Nigeria.",
+"L’alerte concerne le nord : parcs du W et de la Pendjari, frontière avec le Burkina Faso et zones proches du Niger et du Nigeria."
+],
+"c": "2026-12-23"
+},
+"cg": {
+"m": [
+"crime",
+"armados"
+],
+"d": [
+"O alerta vale para a faixa de 50 km da fronteira com a República Centro-Africana, por causa da instabilidade no país vizinho.",
+"The warning covers the 50 km strip along the Central African Republic border, because of instability in the neighbouring country.",
+"La alerta vale para la franja de 50 km de la frontera con la República Centroafricana, por la inestabilidad en el país vecino.",
+"L’alerte concerne la bande de 50 km le long de la frontière avec la République centrafricaine, en raison de l’instabilité du pays voisin."
+],
+"c": "2026-12-23"
+},
+"ci": {
+"m": [
+"terror",
+"sequestro",
+"armados"
+],
+"d": [
+"O alerta vale para a faixa das fronteiras com Burkina Faso e Mali, o Parque Nacional de Comoé e a fronteira com a Libéria.",
+"The warning covers the strip along the Burkina Faso and Mali borders, Comoé National Park and the Liberian border.",
+"La alerta vale para la franja de las fronteras con Burkina Faso y Malí, el Parque Nacional de Comoé y la frontera con Liberia.",
+"L’alerte concerne les abords des frontières avec le Burkina Faso et le Mali, le parc national de la Comoé et la frontière avec le Liberia."
+],
+"c": "2026-12-23"
+},
+"cm": {
+"m": [
+"terror",
+"sequestro",
+"armados",
+"crime",
+"pirataria"
+],
+"d": [
+"O alerta vale para as regiões Noroeste, Sudoeste e Extremo Norte, a península de Bakassi e as fronteiras com Nigéria, Chade e República Centro-Africana.",
+"The warning covers the North-West, South-West and Far-North regions, the Bakassi Peninsula and the borders with Nigeria, Chad and the Central African Republic.",
+"La alerta vale para las regiones Noroeste, Suroeste y Extremo Norte, la península de Bakassi y las fronteras con Nigeria, Chad y la República Centroafricana.",
+"L’alerte concerne les régions du Nord-Ouest, du Sud-Ouest et de l’Extrême-Nord, la péninsule de Bakassi et les frontières avec le Nigeria, le Tchad et la République centrafricaine."
+],
+"c": "2026-12-23"
+},
+"cu": {
+"m": [
+"falta",
+"instab"
+],
+"d": [
+"A rede elétrica já caiu várias vezes, falta combustível, inclusive para aviões, e companhias aéreas suspenderam voos.",
+"The power grid has collapsed several times, fuel is short, including for aircraft, and airlines have suspended flights.",
+"La red eléctrica ha colapsado varias veces, falta combustible, también para aviones, y varias aerolíneas han suspendido vuelos.",
+"Le réseau électrique s’est effondré plusieurs fois, le carburant manque, y compris pour les avions, et des compagnies ont suspendu leurs vols."
+],
+"c": "2026-12-23"
+},
+"dj": {
+"m": [
+"fronteira",
+"minas"
+],
+"d": [
+"O alerta vale para a fronteira com a Eritreia, disputada desde os combates de 2008, onde há minas sem sinalização.",
+"The warning covers the border with Eritrea, disputed since the fighting of 2008, where there are unmarked landmines.",
+"La alerta vale para la frontera con Eritrea, disputada desde los combates de 2008, donde hay minas sin señalizar.",
+"L’alerte concerne la frontière avec l’Érythrée, disputée depuis les combats de 2008, où se trouvent des mines non signalées."
+],
+"c": "2026-12-23"
+},
+"dz": {
+"m": [
+"terror",
+"sequestro"
+],
+"d": [
+"O alerta vale para as faixas de 30 km das fronteiras com Líbia, Mauritânia, Mali, Níger e Tunísia.",
+"The warning covers the 30 km strips along the borders with Libya, Mauritania, Mali, Niger and Tunisia.",
+"La alerta vale para las franjas de 30 km de las fronteras con Libia, Mauritania, Malí, Níger y Túnez.",
+"L’alerte concerne les bandes de 30 km le long des frontières avec la Libye, la Mauritanie, le Mali, le Niger et la Tunisie."
+],
+"c": "2026-12-23"
+},
+"eg": {
+"m": [
+"terror",
+"militar",
+"crime"
+],
+"d": [
+"O alerta vale para o norte do Sinai, a fronteira com a Líbia e o Deserto Ocidental. Luxor, Assuã e os principais oásis ficam fora dele.",
+"The warning covers North Sinai, the Libyan border and the Western Desert. Luxor, Aswan and the main oases are outside it.",
+"La alerta vale para el norte del Sinaí, la frontera con Libia y el Desierto Occidental. Luxor, Asuán y los principales oasis quedan fuera.",
+"L’alerte concerne le Nord-Sinaï, la frontière avec la Libye et le désert Occidental. Louxor, Assouan et les principales oasis n’en font pas partie."
+],
+"c": "2026-12-23"
+},
+"eh": {
+"m": [
+"conflito"
+],
+"d": [
+"O alerta vale para os dois lados do Berm, a linha militar que divide o território. Já houve disparos de foguetes através dela.",
+"The warning covers both sides of the Berm, the military line that divides the territory. Rockets have been fired across it.",
+"La alerta vale para los dos lados del Berm, la línea militar que divide el territorio. Ya hubo disparos de cohetes a través de ella.",
+"L’alerte concerne les deux côtés du Berm, la ligne militaire qui divise le territoire. Des roquettes ont déjà été tirées par-dessus."
+],
+"c": "2026-12-23"
+},
+"er": {
+"m": [
+"fronteira",
+"militar",
+"minas"
+],
+"d": [
+"Há tensão alta com a Etiópia. Nas faixas de 25 km das fronteiras o Reino Unido desaconselha qualquer viagem; no resto do país, só o essencial.",
+"Tension with Ethiopia is high. The UK advises against all travel within 25 km of the borders, and all but essential travel to the rest of the country.",
+"Hay mucha tensión con Etiopía. En las franjas de 25 km de las fronteras el Reino Unido desaconseja todo viaje; en el resto del país, solo lo esencial.",
+"La tension avec l’Éthiopie est forte. Le Royaume-Uni déconseille tout voyage à moins de 25 km des frontières et, ailleurs, tout voyage non essentiel."
+],
+"c": "2026-12-23"
+},
+"ge": {
+"m": [
+"prisao",
+"explosivos",
+"consular"
+],
+"d": [
+"O alerta vale para a Abecásia e a Ossétia do Sul, regiões ocupadas pela Rússia, e para as áreas junto a elas.",
+"The warning covers Abkhazia and South Ossetia, regions occupied by Russia, and the areas next to them.",
+"La alerta vale para Abjasia y Osetia del Sur, regiones ocupadas por Rusia, y para las zonas contiguas.",
+"L’alerte concerne l’Abkhazie et l’Ossétie du Sud, régions occupées par la Russie, et les zones voisines."
+],
+"c": "2026-12-23"
+},
+"in": {
+"m": [
+"terror",
+"etnica",
+"fronteira"
+],
+"d": [
+"O alerta vale para Jammu e Caxemira (terrorismo), o estado de Manipur (violência étnica) e a faixa de 10 km da fronteira com o Paquistão.",
+"The warning covers Jammu and Kashmir (terrorism), the state of Manipur (ethnic violence) and the 10 km strip along the Pakistan border.",
+"La alerta vale para Jammu y Cachemira (terrorismo), el estado de Manipur (violencia étnica) y la franja de 10 km de la frontera con Pakistán.",
+"L’alerte concerne le Jammu-et-Cachemire (terrorisme), l’État du Manipur (violences ethniques) et la bande de 10 km le long de la frontière avec le Pakistan."
+],
+"c": "2026-12-23"
+},
+"md": {
+"m": [
+"guerra",
+"consular"
+],
+"d": [
+"O alerta vale só para a Transnístria, região fora do controle do governo moldavo e vizinha da guerra na Ucrânia.",
+"The warning covers only Transnistria, a region outside the control of the Moldovan government and next to the war in Ukraine.",
+"La alerta vale solo para Transnistria, región fuera del control del Gobierno moldavo y vecina de la guerra en Ucrania.",
+"L’alerte ne concerne que la Transnistrie, région hors du contrôle du gouvernement moldave et voisine de la guerre en Ukraine."
+],
+"c": "2026-12-23"
+},
+"mz": {
+"m": [
+"terror",
+"conflito"
+],
+"d": [
+"O alerta vale para partes do norte, nas províncias de Cabo Delgado, Nampula e Niassa, inclusive perto da Reserva do Niassa.",
+"The warning covers parts of the north, in the provinces of Cabo Delgado, Nampula and Niassa, including near the Niassa Reserve.",
+"La alerta vale para partes del norte, en las provincias de Cabo Delgado, Nampula y Niassa, también cerca de la Reserva de Niassa.",
+"L’alerte concerne des parties du nord, dans les provinces de Cabo Delgado, Nampula et Niassa, y compris près de la réserve de Niassa."
+],
+"c": "2026-12-23"
+},
+"ph": {
+"m": [
+"terror",
+"conflito"
+],
+"d": [
+"O alerta vale para Mindanao e o arquipélago de Sulu, no sul, onde há combates entre o exército e insurgentes. Camiguin, Dinagat e Siargao ficam fora dele.",
+"The warning covers Mindanao and the Sulu archipelago, in the south, where the army and insurgents clash. Camiguin, Dinagat and Siargao are outside it.",
+"La alerta vale para Mindanao y el archipiélago de Joló, en el sur, donde hay combates entre el ejército e insurgentes. Camiguín, Dinagat y Siargao quedan fuera.",
+"L’alerte concerne Mindanao et l’archipel de Sulu, au sud, où l’armée et des insurgés s’affrontent. Camiguin, Dinagat et Siargao n’en font pas partie."
+],
+"c": "2026-12-23"
+},
+"tg": {
+"m": [
+"sequestro",
+"armados"
+],
+"d": [
+"O alerta vale para o extremo norte, na região de Savanes, pela insegurança na vizinha Burkina Faso.",
+"The warning covers the far north, in the Savanes region, because of insecurity in neighbouring Burkina Faso.",
+"La alerta vale para el extremo norte, en la región de Savanes, por la inseguridad en la vecina Burkina Faso.",
+"L’alerte concerne l’extrême nord, dans la région des Savanes, en raison de l’insécurité au Burkina Faso voisin."
+],
+"c": "2026-12-23"
+},
+"tn": {
+"m": [
+"terror",
+"militar"
+],
+"d": [
+"O alerta vale para as áreas das fronteiras com a Argélia e a Líbia e para as montanhas da região de Kasserine.",
+"The warning covers the areas along the Algerian and Libyan borders and the mountains of the Kasserine region.",
+"La alerta vale para las zonas de las fronteras con Argelia y Libia y para las montañas de la región de Kasserine.",
+"L’alerte concerne les zones frontalières de l’Algérie et de la Libye et les montagnes de la région de Kasserine."
+],
+"c": "2026-12-23"
+},
+"tr": {
+"m": [
+"conflito",
+"terror"
+],
+"d": [
+"O alerta vale só para a faixa de 10 km da fronteira com a Síria.",
+"The warning covers only the 10 km strip along the Syrian border.",
+"La alerta vale solo para la franja de 10 km de la frontera con Siria.",
+"L’alerte ne concerne que la bande de 10 km le long de la frontière avec la Syrie."
+],
+"c": "2026-12-23"
+}
+}
+}

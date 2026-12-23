@@ -12,6 +12,7 @@ on:
     paths:
       - 'ferramentas/alerta/gerar_alertas.py'
       - 'v1/alerta/conflitos.json'
+      - 'v1/alerta/motivos.json'
       - '.github/workflows/alerta-was.yml'
   workflow_dispatch:
 permissions:

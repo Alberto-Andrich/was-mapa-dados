@@ -265,7 +265,21 @@ def _():
             f=[{'n': 'OMS / WHO', 'u': url}], nome_doenca_en=doenca if nomes == [doenca] * 4 and doenca not in ('Mpox', 'Dengue', 'Zika') else None))
 
 # ---------- Avisos de viagem (EUA e Reino Unido) ----------
-AV = {}
+AV, MAXN = {}, {}
+# 23/12/2026 (pedido do Alberto 08h05): todo aviso diz o MOTIVO. A WAS escreve em v1/alerta/motivos.json (ferramentas/alerta/motivos.py); país novo, ou motivo novo no texto
+# dos EUA ("due to ..."), entra sozinho por estas palavras. Fonte alterada depois da nossa leitura vai para revisao.json.
+MOT = json.load(open(P('v1/alerta/motivos.json')))
+PALAVRA = [('terror', r'terroris'), ('sequestro', r'kidnap|hostage'), ('guerra', r'\bwar\b'), ('conflito', r'armed conflict|\bfighting\b|\bclashes\b'), ('ebola', r'\bebola\b'),
+           ('crime', r'\bcrime\b|criminal|banditry'), ('instab', r'\bunrest\b|protests|political instability'), ('prisao', r'wrongful(?:ly)? detain|wrongful detention|arbitrary (?:arrest|detention)'),
+           ('minas', r'landmine'), ('saude', r'\bhealth\b|outbreak'), ('desastre', r'natural disaster|earthquake|volcan|hurricane|tsunami'), ('leis', r'arbitrary enforcement'), ('pirataria', r'\bpiracy\b'), ('fronteira', r'border tension')]
+def limpa(h): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', str(h or '')))).strip()
+def motivos(t): return [k for k, r in PALAVRA if re.search(r, t, re.I)]
+def porque(resumo):
+    # só a primeira frase com "due to": é a que explica o nível do país inteiro
+    m = re.search(r'\bdue to (.{3,260}?)(?:\.|;|$)', limpa(resumo), re.I)
+    return motivos(m.group(1)) if m else []
+def dia(x):
+    m = re.search(r'\d{4}-\d{2}-\d{2}', str(x or '')); return m.group(0) if m else ''
 @fonte('eua')
 def _():
     j = jbaixar('https://cadataapi.state.gov/api/TravelAdvisories')
@@ -278,7 +292,8 @@ def _():
         if not c:
             log('  EUA sem país reconhecido:', t); continue
         if lv >= 3:
-            AV.setdefault(c, {})['eua'] = (lv, a.get('Link') or 'https://travel.state.gov/'); n += 1
+            MAXN[c] = max(MAXN.get(c, 0), lv)  # território com mais de um aviso (Gaza 4, Cisjordânia 3): vale o mais alto
+            AV.setdefault(c, {})['eua'] = (lv, a.get('Link') or 'https://travel.state.gov/', porque(a.get('Summary')), dia(a.get('Updated') or a.get('Published'))); n += 1
     log('  EUA níveis 3 e 4:', n)
 @fonte('reino-unido')
 def _():
@@ -293,19 +308,20 @@ def _():
             return None
         det = d.get('details') or {}
         nome = ((det.get('country') or {}).get('name')) or d.get('title') or f.get('title') or ''
-        return (nome, det.get('alert_status') or [], base)
+        w = next((limpa(x.get('body')) for x in det.get('parts') or [] if x.get('slug') == 'warnings-and-insurance'), '')
+        return (nome, det.get('alert_status') or [], base, motivos(w), dia(det.get('updated_at')))
     with ThreadPoolExecutor(8) as ex:
         res = list(ex.map(um, filhos))
     ok = [r for r in res if r]
     if len(ok) < 0.8 * max(1, len(filhos)): raise RuntimeError(f'só {len(ok)} de {len(filhos)} países responderam')
     n = 0
-    for nome, st, base in ok:
+    for nome, st, base, mw, du in ok:
         c = iso(nome)
         if not c or not st: continue
         if 'avoid_all_travel_to_whole_country' in st: nv = 4
         elif 'avoid_all_travel_to_parts' in st or 'avoid_all_but_essential_travel_to_whole_country' in st: nv = 3
         else: continue
-        AV.setdefault(c, {})['uk'] = (nv, 'https://www.gov.uk' + base); n += 1
+        AV.setdefault(c, {})['uk'] = (nv, 'https://www.gov.uk' + base, mw, du, 'avoid_all_but_essential_travel_to_whole_country' in st); n += 1
     log('  Reino Unido com alerta:', n, 'de', len(ok))
 
 _vistos = set(); _novos = []
@@ -319,10 +335,11 @@ ITENS[:] = _novos
 CONF = {}
 try: CONF = json.load(open(P('v1/alerta/conflitos.json'))).get('paises', {})
 except Exception: pass
-REV = []
+REV, REVM = [], []
+RASC = {k for k, v in MOT['p'].items() if v.get('c') == '2026-12-18'}
 for c, a in sorted(AV.items()):
     eua, uk = a.get('eua'), a.get('uk')
-    g = 3 if (eua and eua[0] == 4) or (uk and uk[0] == 4) else 2
+    g = 3 if MAXN.get(c) == 4 or (eua and eua[0] == 4) or (uk and uk[0] == 4) else 2
     fr = []
     if eua: fr.append({'n': 'U.S. Department of State', 'u': eua[1]})
     if uk: fr.append({'n': 'UK FCDO', 'u': uk[1]})
@@ -333,11 +350,38 @@ for c, a in sorted(AV.items()):
         else: frases[0].append('o governo dos EUA pede que se reconsidere a viagem (nível 3 de 4)'); frases[1].append('the US government advises reconsidering travel (level 3 of 4)'); frases[2].append('el gobierno de EE. UU. pide reconsiderar el viaje (nivel 3 de 4)'); frases[3].append('le gouvernement des États-Unis demande de reconsidérer le voyage (niveau 3 sur 4)')
     if uk:
         if uk[0] == 4: frases[0].append('o governo do Reino Unido desaconselha qualquer viagem a todo o país'); frases[1].append('the UK government advises against all travel to the whole country'); frases[2].append('el gobierno del Reino Unido desaconseja todo viaje a todo el país'); frases[3].append('le gouvernement du Royaume-Uni déconseille tout voyage dans l’ensemble du pays')
+        elif uk[4]: frases[0].append('o governo do Reino Unido desaconselha qualquer viagem ao país que não seja essencial'); frases[1].append('the UK government advises against all but essential travel to the country'); frases[2].append('el gobierno del Reino Unido desaconseja todo viaje al país que no sea esencial'); frases[3].append('le gouvernement du Royaume-Uni déconseille tout voyage non essentiel dans le pays')
         else: frases[0].append('o governo do Reino Unido desaconselha viagens a partes do país'); frases[1].append('the UK government advises against travel to parts of the country'); frases[2].append('el gobierno del Reino Unido desaconseja viajar a partes del país'); frases[3].append('le gouvernement du Royaume-Uni déconseille de se rendre dans certaines parties du pays')
     j_ = [' e ', ' and ', ' y ', ' et ']
-    txt = [(j_[i].join(frases[i]))[:1].upper() + (j_[i].join(frases[i]))[1:] + '.' for i in range(4)]
-    it = dict(id='aviso-' + c, src='avisos', t='aviso', g=g, p=[c], lat=None, lon=None, d=HOJE.isoformat(), ate=HOJE.isoformat(),
-              tit=[f'Aviso de viagem: {p_[0]}', f'Travel advisory: {p_[1]}', f'Aviso de viaje: {p_[2]}', f'Avis aux voyageurs : {p_[3]}'], txt=txt, f=fr, rev=False)
+    maiu = lambda t: t[:1].upper() + t[1:]
+    cur = MOT['p'].get(c); mo = list(cur['m']) if cur else []
+    novos = [k for k in (eua[2] if eua else []) if k not in mo]
+    # sinônimos que a WAS já cobre com termo mais exato não entram de novo
+    PAR = {'conflito': ('guerra', 'risco', 'armados'), 'guerra': ('conflito',), 'saude': ('ebola',), 'instab': ('conflito', 'guerra', 'falta'), 'fronteira': ('conflito',)}
+    novos = [k for k in novos if not any(q in mo for q in PAR.get(k, ()))]
+    if not cur and not novos and uk: novos = uk[2]
+    mo += novos
+    def lista(ks, i):
+        ns = [MOT['t'][k][i] for k in ks]; e = ' e ' if i == 2 and re.match(r'i(?!e)|hi(?!e)', ns[-1]) else j_[i]  # espanhol: "e" antes de i
+        return ns[0] if len(ns) == 1 else ', '.join(ns[:-1]) + e + ns[-1]
+    ROT = ['Motivo', 'Reason', 'Motivo', 'Motif']; ROTS = ['Motivos', 'Reasons', 'Motivos', 'Motifs']
+    SEM = ['Motivo: a fonte oficial não detalha; veja no link.', 'Reason: not detailed by the official source; see the link.', 'Motivo: la fuente oficial no lo detalla; véalo en el enlace.', 'Motif : non précisé par la source officielle ; voir le lien.']
+    dp = [': ', ': ', ': ', chr(160) + ': ']
+    det = cur.get('d') if cur else None
+    txt = []
+    for i in range(4):
+        fs_ = frases[i]
+        # os textos longos já contam o que o Reino Unido diz: ali só falta a frase dos EUA, quando o texto não a traz
+        if det and c in RASC: fs_ = [] if re.search(r'EUA|EE\. UU\.|\bUS\b|États-Unis|américain', det[i]) else frases[i][:1] if eua else []
+        q = maiu(j_[i].join(fs_)) + '.' if fs_ else ''
+        cab = (ROT if len(mo) == 1 else ROTS)[i] + dp[i] + lista(mo, i) + '.' if mo else SEM[i].replace(' :', chr(160) + ':').replace(' ;', chr(160) + ';')
+        txt.append(' '.join(x for x in (cab, det[i] if det else '', q) if x))
+    if mo: tit_ = [p_[i] + dp[i] + lista(mo[:3], i) for i in range(4)]
+    else: tit_ = [f'Aviso de viagem: {p_[0]}', f'Travel advisory: {p_[1]}', f'Aviso de viaje: {p_[2]}', f'Avis aux voyageurs{chr(160)}: {p_[3]}']
+    it = dict(id='aviso-' + c, src='avisos', t='aviso', g=g, p=[c], lat=None, lon=None, d=HOJE.isoformat(), ate=HOJE.isoformat(), tit=tit_, txt=txt, mot=mo, f=fr, rev=False)
+    mudou = max([x[3] for x in (eua, uk) if x] or [''])
+    if not cur or novos or (mudou and mudou > cur['c']):
+        REVM.append({'p': c, 'nome': p_[0], 'porque': 'país novo' if not cur else ('motivo novo: ' + ', '.join(novos) if novos else 'fonte mudou em ' + mudou), 'fontes': fr})
     r = CONF.get(c)
     if r and r.get('tit') and r.get('txt'):
         it.update(t='conflito', tit=r['tit'], txt=r['txt'], rev=True, revisado=r.get('revisado'))
@@ -363,7 +407,7 @@ saida = {'v': 1, 'atualizado': AGORA.strftime('%Y-%m-%dT%H:%M:%SZ'), 'fontes_ok'
 if len(ITENS) == 0 and ANT:
     sys.exit('nenhum item nesta rodada e havia itens antes: não publicado')
 json.dump(saida, open(P('v1/alerta/alertas.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
-json.dump({'atualizado': saida['atualizado'], 'sem_texto_revisado': REV,
+json.dump({'atualizado': saida['atualizado'], 'sem_texto_revisado': REV, 'motivos_a_revisar': REVM,
            'doencas_sem_traducao': sorted({x.get('nome_doenca_en') for x in ITENS if x.get('nome_doenca_en')})},
           open(P('v1/alerta/revisao.json'), 'w'), ensure_ascii=False, indent=1)
 log('total', len(ITENS), 'itens;', 'países com alerta:', len(porpais), '; fila de revisão:', len(REV), '; falhas:', FALHA)
