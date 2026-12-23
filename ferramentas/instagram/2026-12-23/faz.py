@@ -12,7 +12,7 @@ F=[('5ca2c0b315e9ae837b6e04dd_aa_20170604_060204.webp',.60,'Via Láctea sobre o 
 ('5ca36fd1af774ac1de28dbbf_aa_20160308_153318.webp',.42,'Cachoeira no Jalapão','Waterfall in Jalapão','BRASIL · BRAZIL · 2016'),
 ('5ca2bdb33aece2e1708c6ced_aa_20170603_124603.webp',.5,'Cactos gigantes em Uyuni','Giant cacti in Uyuni','BOLÍVIA · 2017'),
 ('5ca37955db5d2e77bbe991df_aa_20180504_071504-2.webp',.27,'Rafting no Jalapão','Rafting in Jalapão','BRASIL · BRAZIL · 2018'),
-('64e62bc2d7a941b67b994788_aa_20160419_172011-3.webp',.30,'Buritis no Jalapão, Tocantins','Buriti palms in Jalapão, Tocantins','BRASIL · BRAZIL · 2016'),
+('64e62bc2d7a941b67b994788_aa_20160419_172011-3.webp',.30,'Buritis na Lagoa das Araras, Mato Grosso','Buriti palms at Lagoa das Araras','BRASIL · BRAZIL · 2016'),
 ('5ca2b75a6fab67f4bc477d0f_aa_20170531_175159.webp',.5,'Último sol no Salar de Uyuni','Last light on the Uyuni Salt Flat','BOLÍVIA · 2017')]
 def ft(t,p):
     f=ImageFont.truetype('/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf',t); f.set_variation_by_axes([p]); return f

@@ -1,0 +1,21 @@
+# Divisão do trabalho entre as duas contas (23/12/2026)
+**Conta 1 (chats "WAS Inicial NN"):** publica, mexe no Webflow, no Worker, no porteiro, no Alerta e no Instagram; faz os destinos da Ásia (e98 em diante) e fecha os da conta 2.
+**Conta 2 ("WAS Conta 2"):** só pesquisa e escreve destinos da OCEANIA. Grava só nesta pasta.
+
+## A conta 2 pode
+- Criar arquivos em `ferramentas/destinos/conta2/`, com estes números reservados: e130 Fiji, e131 Palau, e132 Papua-Nova Guiné, e133 Samoa, e134 Tonga, e135 Ilhas Salomão, e136 Micronésia, e137 Ilhas Marshall, e138 Kiribati, e139 Tuvalu, e140 Nauru. Um de cada vez, com commit e push a cada destino pronto.
+## A conta 2 não pode
+- Usar o Webflow, publicar, criar item no CMS ou editar qualquer arquivo fora desta pasta (nem dossies, nem v1, nem worker, nem ferramentas/cms).
+- Rodar `fecha.py`, `sobe.sh` ou `dispara.sh`.
+
+## Formato
+Copiar o modelo `backup-webflow/destinos-europa-2026-12-20/gerador/e97.py` (Butão), com todas as chaves e as mesmas quantidades de itens nas 4 línguas.
+- `continente='001e999a9102628208e64ba8dbaa8d37'` (Oceania). `key='PENDENTE'`: a conta 1 gera a foto.
+- Foto: arquivo do Wikimedia Commons, paisagem, com 2000 px de largura ou mais, licença livre (nada de NC ou ND). Preencher photo_author, photo_lic, photo_page e photo_file, e abrir a página da foto para conferir autor e licença.
+- Avisos de viagem (EUA e Reino Unido) conferidos no dia, com data. Se mandarem não viajar: modelo `e83.py`.
+- Preços, vistos e horários com fonte oficial e data. O que não der para confirmar fica de fora.
+- Texto próprio, frases curtas, sem clichê. Título SEO até 65 caracteres; descrição até 185.
+- Antes de cada país, ver em `v1/alerta/destinos-paises.json` se ele já tem destino.
+- Conferir: `python3 -m py_compile eNNN.py` e comparar as chaves das 4 línguas.
+## Andamento
+A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.

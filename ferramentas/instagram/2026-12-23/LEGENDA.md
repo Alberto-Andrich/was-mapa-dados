@@ -1,6 +1,6 @@
 # Instagram 23/12/2026: "10 anos em 10 imagens"
 11 imagens (10 fotos do Alberto + chamada). Gerar: `python3 faz.py <pasta>`. Fotos originais em ferramentas/baixar/arquivos.
-Lugares confirmados pelo Alberto em 23/12 08h30: onça, Pantanal Mato-Grossense; buritis, Jalapão (TO).
+Lugares confirmados pelo Alberto em 23/12 08h30: onça, Pantanal Mato-Grossense; buritis, Lagoa das Araras, Mato Grosso (corrigido por ele às 08h43).
 
 10 anos em 10 imagens. 🌎
 
