@@ -310,3 +310,21 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e118 · Phnom Kulen (KH), 2026-12-23
 - Item `6b2bd88874cd73fe4b0dbed5`, slug `phnom-kulen`, fila `e118-camboja.json`, alerta `kh`, atlas-rascunho. Foto `Phnom_Kulen,_Cambodia_(2211417201).jpg`, yeowatzup, CC BY 2.0; chave `Phnom_Kulen__Cambodia__2211417201_-980d7e46`.
+
+## e115 · Sungei Buloh (SG), 2026-12-23
+- Item `6b2bdbd1c5ca0356b9ab5d59`, slug `sungei-buloh-wetland-reserve`, fila `e115-singapura.json`, alerta `sg`, atlas-rascunho. Foto `Sungei_Buloh_Wetland_Reserve_202408_10.jpg`, FN-082, CC BY-SA 4.0; chave `Sungei_Buloh_Wetland_Reserve_202408_10-1cee6c7a`.
+
+## e116 · Montanhas de Chimgan (UZ), 2026-12-23
+- Item `6b2bdbd1c5ca0356b9ab5d5e`, slug `chimgan-mountains`, fila `e116-uzbequistao.json`, alerta `uz`, atlas-rascunho. Foto `Chimgan_09.jpg`, LBM1948, CC BY-SA 4.0; chave `Chimgan_09-4ff19aa7`.
+
+## e119 · Pântanos da Mesopotâmia (IQ), 2026-12-23
+- Item `6b2bdbd1c5ca0356b9ab5d63`, slug `mesopotamian-marshes`, fila `e119-iraque.json`, alerta `iq`, atlas-rascunho. Foto `The_marshes_of_Iraq.jpg`, Taisir Mahdi, CC BY-SA 4.0; chave `The_marshes_of_Iraq-beed31c1`.
+
+## e120 · Ilha de Failaka (KW), 2026-12-23
+- Item `6b2bdbd1c5ca0356b9ab5d68`, slug `failaka-island`, fila `e120-kuwait.json`, alerta `kw`, atlas-rascunho. Foto `Failaka_Island.jpg`, ரோஜா, CC BY-SA 3.0; chave `Failaka_Island-ad9ea37d`.
+
+## e121 · Recifes de Tubbataha (PH), 2026-12-23
+- Item `6b2bdbd1c5ca0356b9ab5d6d`, slug `tubbataha-reefs-natural-park`, fila `e121-filipinas.json`, alerta `ph`, atlas-rascunho. Foto `Tubbataha_Park_Ranger_Station.jpg`, Dianathegreat2018, CC BY-SA 4.0; chave `Tubbataha_Park_Ranger_Station-c64a5ca`.
+
+## e122 · Lago Inle (MM), 2026-12-23
+- Item `6b2bdbd1c5ca0356b9ab5d72`, slug `inle-lake`, fila `e122-mianmar.json`, alerta `mm`, atlas-rascunho. Foto `Inle-See-In_Dein-58-Pagodenwald-gje.jpg`, Gerd Eichmann, CC BY-SA 4.0; chave `Inle-See-In_Dein-58-Pagodenwald-gje-aa99de35`.
