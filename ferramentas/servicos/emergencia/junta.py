@@ -3,7 +3,7 @@
 
 Uso:  python3 junta.py [pasta de entrada] [arquivo de saída]
 Entrada: {"br": {...}}, {"paises": {"br": {...}}} ou lista de objetos com "iso".
-Campos: policia, ambulancia, bombeiros, geral, resgate_montanha, resgate_mar (texto, lista de textos ou null),
+Campos: policia, ambulancia, bombeiros, geral, resgate_montanha, resgate_mar (texto, dois números com ' / ', lista ou null),
 obs ({pt,en,es,fr} ou null), fontes (endereços ou {nome,url}), conferido (AAAA-MM-DD).
 Os nomes nas 4 línguas vêm de v1/alerta/paises.json (CLDR); v1/burocracia só tem o nome em inglês.
 Entrada com erro não é gravada, e o script termina com código 1. Nada é corrigido nem deduzido aqui.
@@ -38,14 +38,18 @@ def confere(c, hoje):
         if v is None:
             r[campo] = None
             continue
+        if isinstance(v, str) and ' / ' in v:  # a conta 2 separa dois números com ' / '; a ordem fica
+            v = v.split(' / ')
         lista = v if isinstance(v, list) else [v]
         for n in lista:
             if not isinstance(n, str) or not CERTO.fullmatch(n.strip()) or len(re.sub(r'\D', '', n)) < 2:
-                erros.append(f'{campo}: número inválido {n!r} (só dígitos, espaço, + ou *; vários números vão em lista)')
+                erros.append(f'{campo}: número inválido {n!r} (só dígitos, espaço, + ou *; vários números vão em lista ou com ' / ')')
         if not lista:
             erros.append(f'{campo}: lista vazia (use null)')
         r[campo] = [n.strip() if isinstance(n, str) else n for n in lista] if isinstance(v, list) else (v.strip() if isinstance(v, str) else v)
     obs = c.get('obs')
+    if isinstance(obs, dict) and not any(obs.get(g) for g in LINGUAS):
+        obs = None  # as 4 línguas vazias: sem observação
     if obs is not None:
         falta = LINGUAS if not isinstance(obs, dict) else [g for g in LINGUAS if not isinstance(obs.get(g), str) or not obs[g].strip()]
         if falta:
@@ -70,7 +74,7 @@ def confere(c, hoje):
         r['conferido'] = d.isoformat()
     except (TypeError, ValueError):
         erros.append(f'conferido inválido: {c.get("conferido")!r}')
-    sobra = set(c) - set(NUMEROS) - {'obs', 'fontes', 'conferido', 'iso', 'nome'}
+    sobra = set(c) - set(NUMEROS) - {'obs', 'fontes', 'conferido', 'iso', 'nome', 'pais'}
     if sobra:
         avisos.append('campos ignorados: ' + ', '.join(sorted(sobra)))
     return r, erros, avisos
