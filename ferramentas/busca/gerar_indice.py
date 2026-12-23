@@ -20,9 +20,10 @@ ERRO = 'ERRO'  # falha de rede/limite (≠ página que não existe)
 def get(url, tries=6):
     for k in range(tries):
         try:
-            r = subprocess.run(['curl', '-s', '-L', '--max-time', '40', '-w', '\n%{http_code}', url], capture_output=True, timeout=60)
-            body, _, code = r.stdout.decode('utf-8', 'replace').rpartition('\n')
-            if code == '200': return body
+            r = subprocess.run(['curl', '-s', '-L', '--max-time', '40', '-w', '\n%{http_code} %{url_effective}', url], capture_output=True, timeout=60)
+            body, _, fim = r.stdout.decode('utf-8', 'replace').rpartition('\n'); code, _, final = fim.partition(' ')
+            # 23/12/2026: endereço antigo que redireciona (/mundo-was/x -> /world/x) repetia a página na busca
+            if code == '200': return 'REDIR' if final.split('?')[0].rstrip('/') != url.split('?')[0].rstrip('/') else body
             if code in ('404', '410'): return None
         except Exception: pass
         time.sleep(3 * (k + 1))
@@ -42,6 +43,7 @@ def ler(path, lg):
     url = BASE + ('' if lg == 'pt' else '/' + lg) + (path if path != '/' else ('/' if lg == 'pt' else ''))
     s = get(url)
     if s is None or s == ERRO: return s
+    if s == 'REDIR': return None  # a página já entra pelo endereço novo
     if re.search(r'<meta[^>]*name="robots"[^>]*noindex', s) or re.search(r'content="noindex', s): return 'noindex'
     t = re.search(r'<title>(.*?)</title>', s, re.S)
     t = txt(t.group(1)) if t else ''
