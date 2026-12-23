@@ -1,7 +1,12 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 769 erros: 0
-lista: 74; faltam: 1
-ok Riding_at_Song_Kol_lake-894ee302 (1920, 640)
-novas: 1 prontas: 770 erros: 0
+novas: 0 prontas: 770 erros: 0
+lista: 80; faltam: 6
+ok 20171120_Wlot_jaskini_Kong_Lor_w_Laosie_3663_DxO-3a3ceec8 (1920, 1007)
+ok 20190417_Taroko_Gorge-23-d7bafa46 (1920, 1280)
+ok A_mystical_canyon_of_Qadisha__Holy__Valley_in_northern_Leban-8908e54a (1920, 1440)
+ok Manta_alfredi_Maldives-28b4ccbd (1920, 1440)
+ok Qasr_al-Bint_necropolis__Tomb_21__Hegra__Mada_in_Salih___the-f0a8cf01 (1920, 1282)
+ok Seoraksan_National_Park_panorama_3-ac1ba8c1 (1920, 1280)
+novas: 6 prontas: 776 erros: 0
