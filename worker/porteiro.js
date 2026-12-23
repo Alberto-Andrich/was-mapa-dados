@@ -71,6 +71,10 @@ export function completa(r, url, ensaio) {
   } catch (e) { return r; }
 }
 
+// 23/12/2026, pedido do Alberto: páginas de apoio, doação e associação fora do ar até a WAS regularizar os papéis. Desfazer: apagar APOIO e as 2 linhas que o usam.
+const APOIO = /^(\/(?:en|es|fr))?\/(?:membership|membros|members|miembros|membres|planos-de-associacao)(?:\/|$)/;
+const semApoio = p => { const m = p.match(APOIO); return m ? vai((m[1] || '') + '/about/meet-the-was', 302, { 'cache-control': 'no-store' }) : null; };
+
 export async function porteiro(req, url, agora = Date.now()) {
   const p = url.pathname;
   if (p.startsWith('/.well-known/')) return fetch(req); // renovação do certificado do Webflow
@@ -81,7 +85,7 @@ export async function porteiro(req, url, agora = Date.now()) {
   if (agora >= ABERTURA) {
     if (p === '/robots.txt') return texto(ROBOTS, 200, { 'cache-control': 'public, max-age=3600' });
     if (COPIA.test(req.headers.get('user-agent') || '')) return texto('403', 403, { 'cache-control': 'no-store' });
-    return completa(await fetch(req), url, false);
+    return semApoio(p) || completa(await fetch(req), url, false);
   }
 
   if (p === '/porta/sair') return vai('/', 302, { 'set-cookie': 'was_porta=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax' });
@@ -92,6 +96,7 @@ export async function porteiro(req, url, agora = Date.now()) {
   }
   const c = (req.headers.get('cookie') || '').match(/(?:^|;\s*)was_porta=([^;]+)/);
   if (c && await confere(c[1])) {
+    const d = semApoio(p); if (d) return d;
     const r = completa(await fetch(req), url, true), s = new Response(r.body, r);
     s.headers.set('x-robots-tag', 'noindex, nofollow');
     s.headers.set('cache-control', 'private, no-store');

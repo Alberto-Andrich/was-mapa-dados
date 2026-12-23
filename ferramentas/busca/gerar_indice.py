@@ -14,7 +14,7 @@ BASE = opt('--base', 'https://was-mirror.webflow.io').rstrip('/')
 ANT = opt('--antigo', '')
 THREADS = int(opt('--threads', '12'))
 OUT = args[0] if args else 'indice.json'
-EXCL = re.compile(r'^/(checkout|order-confirmation|paypal-checkout|search|folha-de-fotos-uso-interno|membros|dados-lugares|product)(/|$)')
+EXCL = re.compile(r'^/(checkout|order-confirmation|paypal-checkout|search|folha-de-fotos-uso-interno|membros|membership|planos-de-associacao|dados-lugares|product)(/|$)')
 
 ERRO = 'ERRO'  # falha de rede/limite (≠ página que não existe)
 def get(url, tries=6):

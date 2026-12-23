@@ -1,3 +1,5 @@
+> **23/12/2026 09h56: a parte de doações e apoio está SUSPENSA** até a regularização da WAS (cartório e contabilidade, janeiro de 2027). A parte de pesquisa continua valendo. Ver backup-webflow/sem-apoio-2026-12-23/LEIA.md.
+
 # Plano: valor da pesquisa, doações e apoio mensal (pedido do Alberto, 23/12/2026 08h53)
 1. **Até 31/12:** doação avulsa por Pix (CNPJ) em `/membership/plans`, se a conta existir (item 55). Alinhar os planos antigos `/planos-de-associacao/*` (dizem "associado") com a regra atual "apoiador não é associado". Propor o texto e pedir o OK dele antes de mudar.
 2. **Janeiro:** apoio mensal (cartão, Pix Automático e cartão internacional). Antes: contador confirma recibo, impostos e estatuto. Passo a passo com ele no computador.
