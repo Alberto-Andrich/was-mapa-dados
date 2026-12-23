@@ -3,7 +3,7 @@ D = dict(
  data='2026-12-23', slug='ulu-temburong-national-park', cc='BN', geo=(4.478, 115.2077), key='Over_borneo-4f8bf0fc',
  continente='0a3cdd631394d6dfc8e90c02ad27061a',
  photo_author='Brendan', photo_lic='CC BY-SA 2.0', photo_page='https://commons.wikimedia.org/wiki/File:Over_borneo.jpg',
- photo_file='Over_borneo.jpg', icon='floresta', explorers=[],
+ photo_file='Over_borneo.jpg', icon='parque-nacional', explorers=[],
  sameAs=['https://en.wikipedia.org/wiki/Ulu_Temburong_National_Park'],
  alt_names=['Ulu Temburong', 'Ulu Temburong National Park', 'Taman Negara Ulu Temburong', 'Parque Nacional Ulu Temburong', 'Parc national d’Ulu Temburong', 'Temburong', 'Batu Apoi', 'Kuala Belalong', 'Batang Duri', 'Bangar', 'Brunei', 'Brunéi', 'Bornéu', 'Borneo', 'Bornéo'],
  mm={'k': 'D', 'c': [115.2077, 4.478, 'Ulu Temburong'], 'bb': [114.80, 115.45, 4.22, 5.02],

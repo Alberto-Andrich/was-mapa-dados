@@ -259,3 +259,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e97 · Ninho do Tigre (BT), 2026-12-22
 - Item `6b2b34e3926c8a45457b3a4b`, slug `paro-taktsang-tigers-nest`, fila `e97-butao.json`, alerta `bt`, atlas-rascunho. Foto `Bhutan-Paro-136-Taktshang-Tigernest-gje.jpg`, Gerd Eichmann, CC BY-SA 4.0; chave `Bhutan-Paro-136-Taktshang-Tigernest-gje-72c07eb7`.
+
+## e98 · Ulu Temburong (BN), 2026-12-23
+- Item `6b2bb6e42cda925d7f1293c6`, slug `ulu-temburong-national-park`, fila `e98-brunei.json`, alerta `bn`, atlas-rascunho. Foto `Over_borneo.jpg`, Brendan, CC BY-SA 2.0; chave `Over_borneo-4f8bf0fc`.
