@@ -87,3 +87,8 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - Listas novas: dossies/lista-destinos-famosos.md (lote 9 sugerido) e dossies/rotas-novas/LISTA.md (36 rotas candidatas).
 - Prompts dados: Gemini etapa 3; ChatGPT lote 3 (rotas do Pacífico e do Índico).
 - Capas do post de 29/12 aprovadas (18h16). "Outra coisa" = "O Olhar do Explorador" (falta saber o que é).
+
+## 23/12, 19h55
+- Lote 8: 20 destinos publicados (e213 a e224 e e229 a e236), os 20 endereços respondem 200; amostras Luxor (escuro) e Ilha Grande EN (claro). Home com destinos-atlas-1.0.29.js. Faltam e225 a e228 e e237: publicar juntos (e226, e227 e e237 já entregues). Usar /home/claude/g73/lote8.py (cópia de lote7.py) com os números como argumento.
+- Coluna "Aventuras Culturais": nome novo na matéria de Marrakech (só existe em português). Série "11 países em 31 dias", início de 2014: tudo em PENDENTES-ALBERTO.md.
+- Índice da busca: rodar depois dos 5 que faltam.
