@@ -265,3 +265,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e99 · Kazbegi (GE), 2026-12-23
 - Item `6b2bb7d827a58c537f5965ce`, slug `kazbegi-gergeti`, fila `e99-georgia.json`, alerta `ge`, atlas-rascunho. Foto `Gergeti_Trinity_Church_and_Kuru_mountain_range_as_seen_from_Kazbek_slopes,_Georgia.jpg`, Vyacheslav Argenberg, CC BY 4.0; chave `Gergeti_Trinity_Church_and_Kuru_mountain_range_as_seen_from_-5584a352`.
+
+## e100 · Cânion Charyn (KZ), 2026-12-23
+- Item `6b2bc10bddd66a96d93fb707`, slug `charyn-canyon`, fila `e100-cazaquistao.json`, alerta `kz`, atlas-rascunho. Foto `Charyn_Canyon,_Kazakhstan_02.jpg`, Bgag, CC0; chave `Charyn_Canyon__Kazakhstan_02-aaa16d66`.
