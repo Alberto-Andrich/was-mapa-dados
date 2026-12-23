@@ -1,13 +1,12 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 801 erros: 0
-lista: 112; faltam: 7
-ok Forbidden_Island_Lookout__Saipan__Northern_Mariana_Islands__-166edbed (1920, 1281)
-ok Kingston__Norfolk_Island-175cccb7 (1920, 1312)
-ok Maina_Island__Aitutaki_Lagoon__Cook_Islands-d23c3ea2 (1920, 1440)
-ok Ofu_Beach_American_Samoa_US_National_Park_Service-82f0831a (1920, 1275)
-ok Ritidian_Point_at_Guam__29610014224_-c6819c69 (1920, 1281)
-ok Togo_Chasm-89ecbd4e (1920, 1182)
-ok Wallis_le_lac_Lalolalo-b1da2902 (1920, 1280)
-novas: 7 prontas: 808 erros: 0
+novas: 0 prontas: 808 erros: 0
+lista: 118; faltam: 6
+ok Approaching_Bounty_Bay_-_panoramio-c2b9a0e4 (1920, 1080)
+ok Calf_of_Man_Isle_of_Man-2a7bd7f2 (1920, 1440)
+ok Horseshoe_Bay_beach__Bermuda_IMG_0349-6374b205 (1920, 1280)
+ok Ile_aux_Marins_03_08_2019-1ee1e7ee (1920, 1272)
+ok Rock_of_Gibraltar_South_View-2b54e66 (1920, 1276)
+ok Waterfall_at_Gasadalur__Faroe_Islands-d450eb36 (1920, 1440)
+novas: 6 prontas: 814 erros: 0
