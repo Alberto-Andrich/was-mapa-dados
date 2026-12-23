@@ -1,52 +1,182 @@
 {
- "atualizado": "2026-12-23T11:43+00:00",
+ "atualizado": "2026-12-23T11:58+00:00",
  "notas": [
   {
-   "id": "ha-2026-12-23-1986",
+   "id": "h-voyager-1986",
    "cat": "historia",
-   "auto": 1,
    "fonte": "WAS · Linha do tempo",
    "link": "/#lt-n719",
    "int": "lt",
    "lic": "com",
    "lang_fonte": "pt",
-   "data": "2026-12-23T03:05:00+00:00",
+   "data": "2026-12-23T11:50:00+00:00",
+   "img": "h-voyager-1986",
+   "img_credito": "NASA/Thomas Harrop · Domínio público · Wikimedia Commons",
    "t": {
     "pt": {
-     "titulo": "Há 40 anos: O avião Voyager, de Dick Rutan e Jeana Yeager, pousa na Califórnia após a primeira volta ao mundo sem escalas nem reabastecimento",
+     "titulo": "Há 40 anos, o Voyager completava a primeira volta ao mundo sem escalas",
      "resumo": [
-      "23 de dezembro de 1986. O avião Voyager, de Dick Rutan e Jeana Yeager, pousa na Califórnia após a primeira volta ao mundo sem escalas nem reabastecimento.",
-      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
+      "Em 23 de dezembro de 1986, Dick Rutan e Jeana Yeager pousaram o avião Voyager na base aérea de Edwards, na Califórnia, depois de 9 dias, 3 minutos e 44 segundos no ar e mais de 40 mil quilômetros.",
+      "Foi a primeira volta ao mundo de avião sem escalas nem reabastecimento. Projetado por Burt Rutan, irmão de Dick, o Voyager tinha mais de 33 metros de envergadura e quase todo o interior tomado por tanques de combustível. Hoje está no Museu Nacional do Ar e do Espaço, em Washington."
      ],
-     "alt": "Há 40 anos: O avião Voyager, de Dick Rutan e Jeana Yeager, pousa na Califórnia após a primeira volta ao mundo sem escalas nem reabastecimento"
+     "alt": "O avião Voyager na volta da viagem ao redor do mundo, em 1986"
     },
     "en": {
-     "titulo": "40 years ago: The Voyager aircraft, flown by Dick Rutan and Jeana Yeager, lands in California after the first non-stop, non-refuelled flight around the world",
+     "titulo": "40 years ago, Voyager completed the first non-stop flight around the world",
      "resumo": [
-      "23 December 1986. The Voyager aircraft, flown by Dick Rutan and Jeana Yeager, lands in California after the first non-stop, non-refuelled flight around the world.",
-      "This event is on the Timeline of adventure and discovery, by WAS."
+      "On 23 December 1986, Dick Rutan and Jeana Yeager landed the Voyager aircraft at Edwards Air Force Base, California, after 9 days, 3 minutes and 44 seconds aloft and more than 40,000 kilometres.",
+      "It was the first round-the-world flight without stopping or refuelling. Designed by Burt Rutan, Dick’s brother, Voyager had a wingspan of more than 33 metres and almost all its interior taken up by fuel tanks. It is now at the National Air and Space Museum in Washington."
      ],
-     "alt": "40 years ago: The Voyager aircraft, flown by Dick Rutan and Jeana Yeager, lands in California after the first non-stop, non-refuelled flight around the world"
+     "alt": "The Voyager aircraft returning from its round-the-world flight in 1986"
     },
     "es": {
-     "titulo": "Hace 40 años: El avión Voyager, de Dick Rutan y Jeana Yeager, aterriza en California tras la primera vuelta al mundo sin escalas ni repostaje",
+     "titulo": "Hace 40 años, el Voyager completaba la primera vuelta al mundo sin escalas",
      "resumo": [
-      "23 de diciembre de 1986. El avión Voyager, de Dick Rutan y Jeana Yeager, aterriza en California tras la primera vuelta al mundo sin escalas ni repostaje.",
-      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
+      "El 23 de diciembre de 1986, Dick Rutan y Jeana Yeager aterrizaron el avión Voyager en la base aérea de Edwards, en California, tras 9 días, 3 minutos y 44 segundos en el aire y más de 40.000 kilómetros.",
+      "Fue la primera vuelta al mundo en avión sin escalas ni repostaje. Diseñado por Burt Rutan, hermano de Dick, el Voyager tenía más de 33 metros de envergadura y casi todo su interior ocupado por depósitos de combustible. Hoy está en el Museo Nacional del Aire y del Espacio, en Washington."
      ],
-     "alt": "Hace 40 años: El avión Voyager, de Dick Rutan y Jeana Yeager, aterriza en California tras la primera vuelta al mundo sin escalas ni repostaje"
+     "alt": "El avión Voyager al regresar de su vuelta al mundo, en 1986"
     },
     "fr": {
-     "titulo": "Il y a 40 ans : L’avion Voyager, de Dick Rutan et Jeana Yeager, se pose en Californie après le premier tour du monde sans escale ni ravitaillement",
+     "titulo": "Il y a 40 ans, Voyager bouclait le premier tour du monde sans escale",
      "resumo": [
-      "23 décembre 1986. L’avion Voyager, de Dick Rutan et Jeana Yeager, se pose en Californie après le premier tour du monde sans escale ni ravitaillement.",
-      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
+      "Le 23 décembre 1986, Dick Rutan et Jeana Yeager ont posé l’avion Voyager sur la base aérienne d’Edwards, en Californie, après 9 jours, 3 minutes et 44 secondes de vol et plus de 40 000 kilomètres.",
+      "Ce fut le premier tour du monde en avion sans escale ni ravitaillement. Conçu par Burt Rutan, frère de Dick, Voyager avait plus de 33 mètres d’envergure et presque tout son intérieur occupé par des réservoirs. Il est aujourd’hui au National Air and Space Museum de Washington."
      ],
-     "alt": "Il y a 40 ans : L’avion Voyager, de Dick Rutan et Jeana Yeager, se pose en Californie après le premier tour du monde sans escale ni ravitaillement"
+     "alt": "L’avion Voyager au retour de son tour du monde, en 1986"
     }
-   },
-   "img": "ha-2026-12-23-1986",
-   "img_credito": "NASA/Thomas Harrop · Public domain · Wikimedia Commons"
+   }
+  },
+  {
+   "id": "b116be9160",
+   "cat": "terra",
+   "fonte": "Mongabay",
+   "link": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
+   "lic": "cc-by-nd",
+   "lang_fonte": "en",
+   "data": "2026-12-22T18:34:59+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Jovens massais trocam a caça ao leão por provas esportivas no Quênia",
+     "resumo": [
+      "Pelo menos 140 jovens guerreiros massais participaram da sétima edição das Olimpíadas Massais, em Kimana, no ecossistema de Amboseli, no Quênia.",
+      "O torneio substitui a antiga tradição de matar leões para marcar a passagem à vida adulta: em vez disso, os jovens medem forças em provas esportivas e se comprometem a proteger os felinos, que estão ameaçados."
+     ],
+     "alt": "Imagem ilustrativa do Parque Nacional de Amboseli, no Quênia"
+    },
+    "en": {
+     "titulo": "Young Maasai swap lion hunting for athletics in Kenya",
+     "resumo": [
+      "At least 140 young Maasai warriors took part in the seventh Maasai Olympics, held in Kimana, in Kenya’s Greater Amboseli ecosystem.",
+      "The tournament replaces the old tradition of killing lions to mark the passage to manhood: instead, the young men test their strength in sporting events and pledge to protect the threatened big cats."
+     ],
+     "alt": "Illustrative image of Amboseli National Park, Kenya"
+    },
+    "es": {
+     "titulo": "Jóvenes masáis cambian la caza del león por pruebas deportivas en Kenia",
+     "resumo": [
+      "Al menos 140 jóvenes guerreros masáis participaron en la séptima edición de las Olimpiadas Masáis, en Kimana, en el ecosistema de Amboseli, en Kenia.",
+      "El torneo sustituye la antigua tradición de matar leones para marcar el paso a la edad adulta: en su lugar, los jóvenes miden sus fuerzas en pruebas deportivas y se comprometen a proteger a los felinos, que están amenazados."
+     ],
+     "alt": "Imagen ilustrativa del Parque Nacional de Amboseli, en Kenia"
+    },
+    "fr": {
+     "titulo": "Au Kenya, de jeunes Massaï troquent la chasse au lion contre le sport",
+     "resumo": [
+      "Au moins 140 jeunes guerriers massaï ont participé à la septième édition des Olympiades massaï, à Kimana, dans l’écosystème d’Amboseli, au Kenya.",
+      "Le tournoi remplace l’ancienne tradition consistant à tuer un lion pour marquer le passage à l’âge adulte : les jeunes se mesurent désormais dans des épreuves sportives et s’engagent à protéger ces félins menacés."
+     ],
+     "alt": "Image d’illustration du parc national d’Amboseli, au Kenya"
+    }
+   }
+  },
+  {
+   "id": "8cb060c64d",
+   "cat": "oceanos",
+   "fonte": "Carbon Brief",
+   "link": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-22T18:00:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Grande Barreira de Corais pode ter branqueamento catastrófico até maio",
+     "resumo": [
+      "Uma previsão do Climate Risk Lab e do Centro de Supercomputação de Barcelona aponta risco “severo” de branqueamento para 77% dos recifes do Oceano Índico, da Grande Barreira de Corais e do Triângulo de Coral entre dezembro de 2026 e maio de 2027.",
+      "Na Grande Barreira, os recifes em risco até fevereiro são nove vezes mais numerosos do que seriam sem a mudança do clima, e em muitas áreas mais da metade dos corais pode ser afetada. Um El Niño forte agrava o quadro, mas o aquecimento global é o principal motor, dizem os autores."
+     ],
+     "alt": "Imagem ilustrativa de corais branqueados"
+    },
+    "en": {
+     "titulo": "Great Barrier Reef could face catastrophic bleaching by May",
+     "resumo": [
+      "A forecast by the Climate Risk Lab and the Barcelona Supercomputing Center puts 77% of reefs in the Indian Ocean, the Great Barrier Reef and the Coral Triangle at “severe” risk of bleaching between December 2026 and May 2027.",
+      "On the Great Barrier Reef, nine times more reefs will be at risk by February than in a world without climate change, and in many areas more than half the corals could be affected. A strong El Niño adds to the threat, but global warming is the main driver, the authors say."
+     ],
+     "alt": "Illustrative image of bleached corals"
+    },
+    "es": {
+     "titulo": "La Gran Barrera de Coral podría sufrir un blanqueamiento catastrófico hasta mayo",
+     "resumo": [
+      "Un pronóstico del Climate Risk Lab y del Centro de Supercomputación de Barcelona señala un riesgo «severo» de blanqueamiento para el 77% de los arrecifes del océano Índico, la Gran Barrera de Coral y el Triángulo de Coral entre diciembre de 2026 y mayo de 2027.",
+      "En la Gran Barrera, los arrecifes en riesgo hasta febrero son nueve veces más que sin el cambio climático, y en muchas zonas más de la mitad de los corales podría verse afectada. Un El Niño fuerte agrava la situación, pero el calentamiento global es el motor principal, según los autores."
+     ],
+     "alt": "Imagen ilustrativa de corales blanqueados"
+    },
+    "fr": {
+     "titulo": "La Grande Barrière de corail menacée d’un blanchissement catastrophique d’ici mai",
+     "resumo": [
+      "Une prévision du Climate Risk Lab et du Centre de supercalcul de Barcelone place 77 % des récifs de l’océan Indien, de la Grande Barrière de corail et du Triangle de corail en risque « sévère » de blanchissement entre décembre 2026 et mai 2027.",
+      "Sur la Grande Barrière, les récifs menacés d’ici février sont neuf fois plus nombreux que sans le changement climatique, et dans bien des zones plus de la moitié des coraux pourrait être touchée. Un El Niño puissant aggrave la menace, mais le réchauffement est le moteur principal, selon les auteurs."
+     ],
+     "alt": "Image d’illustration de coraux blanchis"
+    }
+   }
+  },
+  {
+   "id": "4e0405e7b4",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://www.nasa.gov/image-detail/lmc-bar/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-22T15:57:00+00:00",
+   "img": "4e0405e7b4",
+   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/stsci-01m912a0qa0jkbn3a99gavhwzq.jpg",
+   "t": {
+    "pt": {
+     "titulo": "Telescópio Roman mostra milhões de estrelas na Grande Nuvem de Magalhães",
+     "resumo": [
+      "A NASA destacou uma imagem da barra central da Grande Nuvem de Magalhães, galáxia satélite da Via Láctea a cerca de 163 mil anos-luz, feita pelo Telescópio Espacial Nancy Grace Roman.",
+      "As observações, de 9 e 10 de novembro, somam cerca de 28 horas e registraram de 10 a 15 milhões de estrelas numa área de uns 4.600 anos-luz. No céu, a galáxia inteira ocupa uma região duas vezes mais alta e dez vezes mais larga que a Lua cheia."
+     ],
+     "alt": "Estrelas da Grande Nuvem de Magalhães vistas pelo Telescópio Roman"
+    },
+    "en": {
+     "titulo": "Roman telescope shows millions of stars in the Large Magellanic Cloud",
+     "resumo": [
+      "NASA featured an image of the central bar of the Large Magellanic Cloud, a satellite galaxy of the Milky Way about 163,000 light-years away, taken by the Nancy Grace Roman Space Telescope.",
+      "The observations, made on 9 and 10 November, total about 28 hours and recorded 10 to 15 million stars across an area some 4,600 light-years wide. In the sky, the whole galaxy covers a region twice as tall and ten times as wide as the full Moon."
+     ],
+     "alt": "Stars of the Large Magellanic Cloud seen by the Roman telescope"
+    },
+    "es": {
+     "titulo": "El telescopio Roman muestra millones de estrellas en la Gran Nube de Magallanes",
+     "resumo": [
+      "La NASA destacó una imagen de la barra central de la Gran Nube de Magallanes, galaxia satélite de la Vía Láctea a unos 163.000 años luz, tomada por el Telescopio Espacial Nancy Grace Roman.",
+      "Las observaciones, del 9 y 10 de noviembre, suman unas 28 horas y registraron de 10 a 15 millones de estrellas en un área de unos 4.600 años luz. En el cielo, la galaxia entera ocupa una región dos veces más alta y diez veces más ancha que la Luna llena."
+     ],
+     "alt": "Estrellas de la Gran Nube de Magallanes vistas por el telescopio Roman"
+    },
+    "fr": {
+     "titulo": "Le télescope Roman dévoile des millions d’étoiles dans le Grand Nuage de Magellan",
+     "resumo": [
+      "La NASA a mis en avant une image de la barre centrale du Grand Nuage de Magellan, galaxie satellite de la Voie lactée située à environ 163 000 années-lumière, prise par le télescope spatial Nancy Grace Roman.",
+      "Les observations, des 9 et 10 novembre, totalisent environ 28 heures et ont enregistré de 10 à 15 millions d’étoiles sur une zone d’environ 4 600 années-lumière. Dans le ciel, la galaxie entière couvre une région deux fois plus haute et dix fois plus large que la pleine Lune."
+     ],
+     "alt": "Étoiles du Grand Nuage de Magellan vues par le télescope Roman"
+    }
+   }
   },
   {
    "id": "b88b9ccb04",
