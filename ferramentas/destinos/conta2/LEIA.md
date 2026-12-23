@@ -122,3 +122,10 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e211 Desfiladeiro de Samaria, 23/12/2026 17h10: 4 línguas. EUA nível 1 na Grécia (23/10/2025); Reino Unido não desaconselha (18/12/2026). Fechado até pelo menos 09/04/2027: conferir a data real de abertura. Horários de ônibus e barco são da tabela de 2024.
 - e208 El Nido e Palawan, 23/12/2026 17h11: 4 línguas. EUA nível 2 (01/09/2026), nível 4 em Sulu; Reino Unido desaconselha Sulu e oeste e centro de Mindanao (21/12/2026). El Nido fora dessas áreas, por leitura nossa do mapa. Sem confirmar: tabela oficial dos passeios e situação do banho na orla.
 - e209 Cradle Mountain e Tasmânia, 23/12/2026 17h11: 4 línguas. EUA nível 1 (18/08/2026); Reino Unido não desaconselha (21/12/2026). Há incêndios ativos na ilha em 22 e 23/12/2026: reler os alertas dos parques no dia de publicar e atualizar safe[2].
+- Dúvidas do lote 7 (para o Alberto e a Conta 1 decidirem; nada disso trava a publicação):
+  - Monte Sinai (e200) e Bonito (e212) estão no modelo normal, com o aviso no resumo. Bonito fica na faixa de 160 km da fronteira que os EUA põem no nível 4; o mosteiro do Sinai fica no limite da área nível 4. Se preferir o modelo de guerra, avise.
+  - Reabrir o aviso no dia de publicar: Amboseli (o surto de ebola acabou em 23/12/2026 e os EUA podem baixar o nível), Borobudur e Merapi (nível do vulcão), Cradle Mountain (incêndios), Monument Valley (estrada do vale), Olympic (estradas fechadas).
+  - Reler quando saírem as regras de 2027: Rocky Mountain (fim de fevereiro), Arches (fevereiro), Cinque Terre e Preikestolen (março), Landmannalaugar, Kotor e Samaria (abril).
+  - Seguro obrigatório na Tanzânia continental desde 01/10/2026: os guias do Serengeti e do Kilimanjaro, que não são desta pasta, precisam dizer isso.
+  - Ordem sugerida: Caminho de Santiago primeiro (o Ano Santo começa em 31/12/2026).
+- 23/12/2026 17h11: lote 7 completo, e188 a e212, 25 de 25. check.py OK em todos.
