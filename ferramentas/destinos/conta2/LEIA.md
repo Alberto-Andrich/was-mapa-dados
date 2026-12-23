@@ -4,6 +4,9 @@
 
 ## A conta 2 pode
 - Criar arquivos em `ferramentas/destinos/conta2/`, com estes números reservados: e130 Fiji, e131 Palau, e132 Papua-Nova Guiné, e133 Samoa, e134 Tonga, e135 Ilhas Salomão, e136 Micronésia, e137 Ilhas Marshall, e138 Kiribati, e139 Tuvalu, e140 Nauru. Um de cada vez, com commit e push a cada destino pronto.
+- **Lote 2 (23/12, 12h):** territórios, nesta ordem: e141 Ilhas Cook, e142 Niue, e143 Samoa Americana, e144 Guam, e145 Marianas do Norte, e146 Ilha Norfolk, e147 Wallis e Futuna, e148 Tokelau, e149 Pitcairn, e150 Bermudas, e151 Saint-Pierre e Miquelon, e152 Ilhas Faroé, e153 Gibraltar, e154 Ilha de Man, e155 Jersey, e156 Guernsey, e157 Åland. O `continente` dos que não são da Oceania: copiar de um guia da mesma região na pasta do gerador.
+- **Lote 3 (23/12, 12h): telefones de emergência por país**, base do serviço "Resgate e emergência". Um arquivo por continente: `emergencia/africa.json`, `europa.json`, `asia.json`, `oceania.json`, `americas.json`. Para cada país (código ISO de 2 letras): `policia`, `ambulancia`, `bombeiros`, `geral`, `resgate_montanha`, `resgate_mar`, `obs` em pt/en/es/fr, `fontes` (endereços) e `conferido` (data). Só vale fonte oficial (governo, polícia, gov.uk, travel.state.gov) ou duas fontes independentes que concordem. O que não for confirmado fica `null`, nunca um palpite: um número errado aqui pode custar uma vida.
+- **Assistentes:** pode abrir até 4 ao mesmo tempo, cada um com números próprios. Só a conversa principal faz commit e push. Antes do push, reler cada texto e conferir medidas, avisos e fontes.
 ## A conta 2 não pode
 - Usar o Webflow, publicar, criar item no CMS ou editar qualquer arquivo fora desta pasta (nem dossies, nem v1, nem worker, nem ferramentas/cms).
 - Rodar `fecha.py`, `sobe.sh` ou `dispara.sh`.
