@@ -13,6 +13,15 @@ def opt(k, d):
 BASE = opt('--base', 'https://was-mirror.webflow.io').rstrip('/')
 ANT = opt('--antigo', '')
 THREADS = int(opt('--threads', '12'))
+# 23/12/2026 (tráfego do Webflow): antes, cada rodada relia as ~7.100 páginas sem compressão (cerca de 0,3 GB), várias vezes por dia.
+# Agora lê comprimido e só: as páginas novas, as que começam com --forcar (prefixos separados por vírgula) e um rodízio de 1/56
+# das antigas por rodada de 3 h (todas são relidas em 7 dias). --forcar tudo relê o site inteiro.
+FORCAR = [x for x in opt('--forcar', '').split(',') if x.strip()]
+def reler(p):
+    if 'tudo' in FORCAR or p not in ANTIGO: return True
+    if any(p.startswith(x.strip()) for x in FORCAR): return True
+    import zlib
+    return zlib.crc32(p.encode()) % 56 == int(time.time() // 10800) % 56
 OUT = args[0] if args else 'indice.json'
 EXCL = re.compile(r'^/(checkout|order-confirmation|paypal-checkout|search|folha-de-fotos-uso-interno|membros|membership|planos-de-associacao|dados-lugares|product)(/|$)')
 
@@ -20,7 +29,7 @@ ERRO = 'ERRO'  # falha de rede/limite (≠ página que não existe)
 def get(url, tries=6):
     for k in range(tries):
         try:
-            r = subprocess.run(['curl', '-s', '-L', '--max-time', '40', '-w', '\n%{http_code} %{url_effective}', url], capture_output=True, timeout=60)
+            r = subprocess.run(['curl', '-s', '-L', '--compressed', '--max-time', '40', '-w', '\n%{http_code} %{url_effective}', url], capture_output=True, timeout=60)
             body, _, fim = r.stdout.decode('utf-8', 'replace').rpartition('\n'); code, _, final = fim.partition(' ')
             # 23/12/2026: endereço antigo que redireciona (/mundo-was/x -> /world/x) repetia a página na busca
             if code == '200': return 'REDIR' if final.split('?')[0].rstrip('/') != url.split('?')[0].rstrip('/') else body
@@ -90,7 +99,9 @@ def main():
     paths = sorted(p for p in paths if not EXCL.match(p) and p not in fora)
     print('páginas:', len(paths), file=sys.stderr)
     itens, novos_fora = [], []
+    print('a ler nesta rodada:', sum(map(reler, paths)), file=sys.stderr)
     def um(p):
+        if not reler(p): return p, ANTIGO[p]
         pt = ler(p, 'pt')
         if pt is None: return p, None
         if pt == ERRO:  # não conseguiu ler agora: mantém o que já estava no índice

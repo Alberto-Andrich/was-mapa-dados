@@ -19,6 +19,11 @@ on:
       - 'ENTRADAS-NO-SITE.md'
       - '.github/workflows/busca-indice.yml'
   workflow_dispatch:
+    inputs:
+      forcar:
+        description: 'Prefixos para reler (ex.: /destinations/,/world/) ou tudo. Vazio = novas + rodízio'
+        required: false
+        default: ''
 permissions:
   contents: write
 concurrency: busca-indice
@@ -32,8 +37,10 @@ jobs:
         if: github.event_name == 'push'
         run: sleep 240
       - name: Gerar índice
+        env:
+          FORCAR: ${{ github.event.inputs.forcar }}
         run: |
-          python3 ferramentas/busca/gerar_indice.py /tmp/novo.json --antigo v1/busca/indice.json --threads 4
+          python3 ferramentas/busca/gerar_indice.py /tmp/novo.json --antigo v1/busca/indice.json --threads 4 --forcar "$FORCAR"
           python3 - <<'PY'
           import json, sys
           n = json.load(open('/tmp/novo.json')); a = json.load(open('v1/busca/indice.json'))
