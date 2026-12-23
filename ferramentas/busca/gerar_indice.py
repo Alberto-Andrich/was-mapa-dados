@@ -129,6 +129,11 @@ def main():
     sem_d = [e['p'] for e in itens if not e['l']['pt'][1]]
     if ERROS: print('falhas de leitura (mantido o anterior):', len(ERROS), ERROS[:20], file=sys.stderr)
     print(json.dumps({'itens': len(itens), 'erros': len(ERROS), 'sem_imagem': len(sem_i), 'sem_resumo': len(sem_d)}), file=sys.stderr)
+    try: velho = json.load(open(ANT.replace('indice.json', 'faltas.json')))  # páginas não relidas nesta rodada: mantém o que já se sabia
+    except Exception: velho = {}
+    for c, k in (('i', 'seo_sem_og_image'), ('d', 'seo_sem_meta_description')):
+        for p in velho.get(k, []):
+            if p in ANTIGO and not reler(p) and c not in RESERVA.setdefault(p, []): RESERVA[p].append(c)
     json.dump({'sem_imagem': sem_i, 'sem_resumo': sem_d,
                'seo_sem_og_image': sorted(p for p, f in RESERVA.items() if 'i' in f),
                'seo_sem_meta_description': sorted(p for p, f in RESERVA.items() if 'd' in f)}, open(OUT.replace('.json', '-faltas.json'), 'w'), ensure_ascii=False, indent=1)
