@@ -1,0 +1,1143 @@
+{
+ "AL": {
+  "pais": "Albânia",
+  "policia": "112 / 129",
+  "ambulancia": "127",
+  "bombeiros": "128",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "125",
+  "obs": {
+   "pt": "O 112 é o número geral. Para a polícia, o governo britânico indica 112 e o canadense, 129.",
+   "en": "112 is the general number. For the police, the UK government lists 112 and the Canadian government lists 129.",
+   "es": "El 112 es el número general. Para la policía, el gobierno británico indica 112 y el canadiense, 129.",
+   "fr": "Le 112 est le numéro général. Pour la police, le gouvernement britannique indique le 112 et le gouvernement canadien le 129."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/albania/getting-help",
+   "https://travel.gc.ca/assistance/embassies-consulates/albania",
+   "https://itu.int/net/itu-t/inrdb/e129_important_numbers.aspx"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "AD": {
+  "pais": "Andorra",
+  "policia": "110",
+  "ambulancia": "116",
+  "bombeiros": "118",
+  "geral": "112",
+  "resgate_montanha": "112",
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 112 atende qualquer emergência e é o número do resgate em montanha.",
+   "en": "112 takes any emergency and is the mountain rescue number.",
+   "es": "El 112 atiende cualquier emergencia y es el número del rescate en montaña.",
+   "fr": "Le 112 répond à toutes les urgences et c’est le numéro du secours en montagne."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/andorra/getting-help",
+   "https://travel.gc.ca/assistance/embassies-consulates/andorra",
+   "https://itu.int/net/itu-t/inrdb/e129_important_numbers.aspx",
+   "https://exteriores.gob.es/Consulados/andorra/es/ViajarA/Paginas/Seguridad-y-otros-aspectos.aspx"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "AT": {
+  "pais": "Áustria",
+  "policia": "133",
+  "ambulancia": "144",
+  "bombeiros": "122",
+  "geral": "112",
+  "resgate_montanha": "140",
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 140 é o chamado de resgate em montanha e só funciona de dentro da Áustria.",
+   "en": "140 is the mountain rescue number and works only from within Austria.",
+   "es": "El 140 es el número de rescate en montaña y solo funciona dentro de Austria.",
+   "fr": "Le 140 est le numéro du secours en montagne et ne fonctionne que depuis l’Autriche."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/austria/getting-help",
+   "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/notrufnummern",
+   "https://www.alpenverein.de/artikel/notruf-und-rettung-in-den-alpen_3802c636-0bd1-4f83-a33a-e9b266bd51d8"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BY": {
+  "pais": "Belarus",
+  "policia": "102",
+  "ambulancia": "103",
+  "bombeiros": "101",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 112 leva à mesma central do 101, a dos bombeiros e do resgate; para polícia ou ambulância, ligue direto.",
+   "en": "112 reaches the same centre as 101, the fire and rescue service; for police or ambulance, dial directly.",
+   "es": "El 112 lleva a la misma central que el 101, la de bomberos y rescate; para policía o ambulancia, marque directamente.",
+   "fr": "Le 112 aboutit au même centre que le 101, celui des pompiers et secours ; pour la police ou l’ambulance, appelez directement."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/belarus/getting-help",
+   "https://lepel.vitebsk-region.gov.by/dopolnitelnyj-telefonnyj-nomer-mchs-112-zarabotaet-v-belarusi-s-1-ijulja-12391/en",
+   "https://en.wikipedia.org/wiki/112_(emergency_telephone_number)"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BE": {
+  "pais": "Bélgica",
+  "policia": "112 / 101",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "+32 59 70 10 00",
+  "obs": {
+   "pt": "O 101 chama só a polícia. O telefone do mar é o do centro de resgate MRCC de Ostende.",
+   "en": "101 reaches the police only. The sea number is the MRCC rescue centre in Ostend.",
+   "es": "El 101 llama solo a la policía. El teléfono del mar es el del centro de rescate MRCC de Ostende.",
+   "fr": "Le 101 joint seulement la police. Le numéro en mer est celui du centre de sauvetage MRCC d’Ostende."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/belgium/getting-help",
+   "https://112.be/en/frequently-asked-questions",
+   "https://agentschapmdk.be/en/mrcc"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BA": {
+  "pais": "Bósnia e Herzegovina",
+  "policia": "122",
+  "ambulancia": "124",
+  "bombeiros": "123",
+  "geral": null,
+  "resgate_montanha": "+387 63 112 233",
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Não conte com o 112: a União Europeia diz que ele ainda não está em uso no país, embora o Canadá o liste. O telefone de montanha é o da união dos serviços de resgate.",
+   "en": "Do not rely on 112: the European Union says it is not yet in use in the country, although Canada lists it. The mountain number is that of the union of rescue services.",
+   "es": "No cuente con el 112: la Unión Europea dice que aún no está en uso en el país, aunque Canadá lo incluye. El teléfono de montaña es el de la unión de servicios de rescate.",
+   "fr": "Ne comptez pas sur le 112 : l’Union européenne dit qu’il n’est pas encore en service dans le pays, même si le Canada le mentionne. Le numéro de montagne est celui de l’union des services de secours."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/bosnia-and-herzegovina/getting-help",
+   "https://travel.gc.ca/assistance/embassies-consulates/bosnia-and-herzegovina",
+   "https://mzv.gov.cz/sarajevo/cz/viza_a_konzularni_informace/doporuceni_a_varovani/X2026_06_19_horska_turistika.html",
+   "https://www.eeas.europa.eu/delegations/bosnia-and-herzegovina/introducing-112-emergency-number-across-bosnia-and-herzegovina-important-better-coordinated_en"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BG": {
+  "pais": "Bulgária",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": "1470 / +359 2 963 2000",
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 1470 chama o resgate em montanha do celular; o 112 também aciona o socorro na montanha.",
+   "en": "1470 reaches mountain rescue from a mobile; 112 also works for help in the mountains.",
+   "es": "El 1470 llama al rescate en montaña desde el móvil; el 112 también sirve para pedir ayuda en la montaña.",
+   "fr": "Le 1470 joint le secours en montagne depuis un mobile ; le 112 fonctionne aussi en montagne."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/bulgaria/getting-help",
+   "https://en.redcross.bg/advice/incident_mountain",
+   "https://tourism.government.bg/en/node/348",
+   "https://www.alpine-rescue.org/system/production/article/documents/file/004/712/8d909ca33b20a282e938e677c32ba7c165c300156fe7f7c35ee607ef15739d46/20231231-International%20Emergency%20Telephone%20Codes.pdf?1704040377"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "HR": {
+  "pais": "Croácia",
+  "policia": "112 / 192",
+  "ambulancia": "112 / 194",
+  "bombeiros": "112 / 193",
+  "geral": "112",
+  "resgate_montanha": "112",
+  "resgate_mar": "195 / 112",
+  "obs": {
+   "pt": "O resgate em montanha e em cavernas é chamado pelo 112.",
+   "en": "Mountain and cave rescue is called through 112.",
+   "es": "El rescate en montaña y en cuevas se pide por el 112.",
+   "fr": "Le secours en montagne et en grotte s’appelle par le 112."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/croatia/getting-help",
+   "https://vlada.gov.hr/need-emergency-help/16125",
+   "https://gov.hr/en/195-maritime-search-and-rescue-service/1188",
+   "https://www.alpine-rescue.org/system/production/article/documents/file/004/712/8d909ca33b20a282e938e677c32ba7c165c300156fe7f7c35ee607ef15739d46/20231231-International%20Emergency%20Telephone%20Codes.pdf?1704040377",
+   "https://hgss.hr/en/?p=2072"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CY": {
+  "pais": "Chipre",
+  "policia": "112 / 199",
+  "ambulancia": "112 / 199",
+  "bombeiros": "112 / 199",
+  "geral": "112 / 199",
+  "resgate_montanha": null,
+  "resgate_mar": "1441",
+  "obs": {
+   "pt": "No norte da ilha o governo australiano indica o 155 para qualquer emergência.",
+   "en": "In the north of the island the Australian government lists 155 for all emergencies.",
+   "es": "En el norte de la isla el gobierno australiano indica el 155 para cualquier emergencia.",
+   "fr": "Dans le nord de l’île, le gouvernement australien indique le 155 pour toute urgence."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/cyprus/getting-help",
+   "https://www.smartraveller.gov.au/destinations/europe/cyprus",
+   "https://www.visitcyprus.com/?p=268987",
+   "https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CZ": {
+  "pais": "Tchéquia",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": "1210",
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 1210 é a linha direta do resgate em montanha.",
+   "en": "1210 is the direct mountain rescue line.",
+   "es": "El 1210 es la línea directa del rescate en montaña.",
+   "fr": "Le 1210 est la ligne directe du secours en montagne."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/czech-republic/getting-help",
+   "https://www.horskasluzba.cz/cz/horska-sluzba/cenik-specialnich-vykonu?mobile=1",
+   "https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "DK": {
+  "pais": "Dinamarca",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "+45 7285 0380",
+  "obs": {
+   "pt": "O telefone do mar é o do centro de resgate marítimo JRCC, 24 horas.",
+   "en": "The sea number is the JRCC maritime rescue centre, open 24 hours.",
+   "es": "El teléfono del mar es el del centro de rescate marítimo JRCC, 24 horas.",
+   "fr": "Le numéro en mer est celui du centre de sauvetage maritime JRCC, 24 heures."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/denmark/getting-help",
+   "https://www.forsvaret.dk/globalassets/fko---sovarnet/svk/dokumenter/jrcc/-sar-cooperation-plan-2026-final-.pdf",
+   "https://digital-strategy.ec.europa.eu/en/policies/112"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "EE": {
+  "pais": "Estônia",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "112",
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/estonia/getting-help",
+   "https://www.politsei.ee/en/sea-and-air-rescue",
+   "https://digital-strategy.ec.europa.eu/en/policies/112"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "FI": {
+  "pais": "Finlândia",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "+358 294 1000",
+  "obs": {
+   "pt": "No mar, ligue para o resgate marítimo; em lagos e rios, para o 112.",
+   "en": "At sea, call maritime rescue; on lakes and rivers, call 112.",
+   "es": "En el mar, llame al rescate marítimo; en lagos y ríos, al 112.",
+   "fr": "En mer, appelez le sauvetage maritime ; sur les lacs et rivières, le 112."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/finland/getting-help",
+   "https://www.suomi.fi/citizen/safety-and-security/emergencies-and-security/guide/what-to-do-in-an-emergency/falling-into-water",
+   "https://www.traficom.fi/en/news/boater-make-necessary-preparations-heading-out-water"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "FR": {
+  "pais": "França",
+  "policia": "17",
+  "ambulancia": "15",
+  "bombeiros": "18",
+  "geral": "112",
+  "resgate_montanha": "112",
+  "resgate_mar": "196",
+  "obs": {
+   "pt": "Quem não ouve ou não fala usa o 114 por SMS, chat ou vídeo. Na montanha, ligue 112.",
+   "en": "People who are deaf or cannot speak can use 114 by text, chat or video. In the mountains, call 112.",
+   "es": "Las personas sordas o que no hablan usan el 114 por SMS, chat o vídeo. En la montaña, llame al 112.",
+   "fr": "Les personnes sourdes ou qui ne parlent pas utilisent le 114 par SMS, tchat ou vidéo. En montagne, appelez le 112."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/france/getting-help",
+   "https://www.gendarmerie.interieur.gouv.fr/gendinfo/dossiers/missions-en-montagne-la-gendarmerie-aux-sommets/pghm-domestiquer-la-montagne",
+   "https://www.mer.gouv.fr/comment-alerter-les-secours-en-mer",
+   "https://www.alpine-rescue.org/system/production/article/documents/file/004/712/8d909ca33b20a282e938e677c32ba7c165c300156fe7f7c35ee607ef15739d46/20231231-International%20Emergency%20Telephone%20Codes.pdf?1704040377",
+   "https://www.alpenverein.de/artikel/notruf-und-rettung-in-den-alpen_3802c636-0bd1-4f83-a33a-e9b266bd51d8"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "DE": {
+  "pais": "Alemanha",
+  "policia": "110",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": "112",
+  "resgate_mar": "+49 421 536870",
+  "obs": {
+   "pt": "O telefone do mar é o do centro de resgate MRCC de Bremen, 24 horas.",
+   "en": "The sea number is the MRCC rescue centre in Bremen, open 24 hours.",
+   "es": "El teléfono del mar es el del centro de rescate MRCC de Bremen, 24 horas.",
+   "fr": "Le numéro en mer est celui du centre de sauvetage MRCC de Brême, 24 heures."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/germany/getting-help",
+   "https://www.alpenverein.de/artikel/notruf-und-rettung-in-den-alpen_3802c636-0bd1-4f83-a33a-e9b266bd51d8",
+   "https://www.seenotretter.de/short-summary",
+   "https://digital-strategy.ec.europa.eu/en/policies/112"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GR": {
+  "pais": "Grécia",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "108",
+  "obs": {
+   "pt": "O 108 é o número da guarda costeira.",
+   "en": "108 is the coast guard number.",
+   "es": "El 108 es el número de la guardia costera.",
+   "fr": "Le 108 est le numéro des garde-côtes."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/greece/getting-help",
+   "https://www.gov.gr/el/sdg/healthcare/national-emergency-numbers/general/108",
+   "https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "HU": {
+  "pais": "Hungria",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/hungary/getting-help",
+   "https://en.wikipedia.org/wiki/112_(emergency_telephone_number)",
+   "https://digital-strategy.ec.europa.eu/en/policies/112"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "IS": {
+  "pais": "Islândia",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": "112",
+  "resgate_mar": "112",
+  "obs": {
+   "pt": "O 112 aciona também as equipes de resgate e a guarda costeira. Deixe o roteiro em safetravel.is.",
+   "en": "112 also calls out the rescue teams and the coast guard. Leave your travel plan at safetravel.is.",
+   "es": "El 112 también activa los equipos de rescate y la guardia costera. Deje su itinerario en safetravel.is.",
+   "fr": "Le 112 mobilise aussi les équipes de secours et les garde-côtes. Laissez votre itinéraire sur safetravel.is."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/iceland/getting-help",
+   "https://www.112.is/en/samstarfsadilar"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "IE": {
+  "pais": "Irlanda",
+  "policia": "112 / 999",
+  "ambulancia": "112 / 999",
+  "bombeiros": "112 / 999",
+  "geral": "112 / 999",
+  "resgate_montanha": "112 / 999",
+  "resgate_mar": "112 / 999",
+  "obs": {
+   "pt": "Os dois números são gratuitos. No mar, peça a guarda costeira.",
+   "en": "Both numbers are free. At sea, ask for the Coast Guard.",
+   "es": "Los dos números son gratuitos. En el mar, pida la guardia costera.",
+   "fr": "Les deux numéros sont gratuits. En mer, demandez les garde-côtes."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/ireland/getting-help",
+   "https://www.gov.ie/en/service/89da6-how-to-contact-emergency-services-in-ireland",
+   "https://www.gov.ie/en/publication/a22ba6-list-of-mountain-rescue-teams-in-ireland"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "IT": {
+  "pais": "Itália",
+  "policia": "112",
+  "ambulancia": "118",
+  "bombeiros": "115",
+  "geral": "112",
+  "resgate_montanha": "118 / 112",
+  "resgate_mar": "1530",
+  "obs": {
+   "pt": "Na montanha, o 118 aciona o socorro alpino. O 1530, da guarda costeira, é gratuito e atende 24 horas.",
+   "en": "In the mountains, 118 calls out alpine rescue. 1530, the coast guard, is free and open 24 hours.",
+   "es": "En la montaña, el 118 activa el socorro alpino. El 1530, de la guardia costera, es gratuito y atiende 24 horas.",
+   "fr": "En montagne, le 118 mobilise le secours alpin. Le 1530, des garde-côtes, est gratuit et répond 24 heures."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/italy/getting-help",
+   "https://www.italia.it/it/italia/informazioni/numeri-emergenza-e-assistenza",
+   "https://www.mit.gov.it/index.php/come-fare-per/sicurezza/sicurezza-mare/1530-emergenza-mare",
+   "https://www.alpine-rescue.org/system/production/article/documents/file/004/712/8d909ca33b20a282e938e677c32ba7c165c300156fe7f7c35ee607ef15739d46/20231231-International%20Emergency%20Telephone%20Codes.pdf?1704040377",
+   "https://www.alpenverein.de/artikel/notruf-und-rettung-in-den-alpen_3802c636-0bd1-4f83-a33a-e9b266bd51d8"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "XK": {
+  "pais": "Kosovo",
+  "policia": "192",
+  "ambulancia": "194",
+  "bombeiros": "193",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "De telefone fixo, os números diretos têm só dois dígitos: polícia 92, bombeiros 93, ambulância 94.",
+   "en": "From a landline the direct numbers have only two digits: police 92, fire 93, ambulance 94.",
+   "es": "Desde un teléfono fijo los números directos tienen solo dos cifras: policía 92, bomberos 93, ambulancia 94.",
+   "fr": "Depuis un fixe, les numéros directs n’ont que deux chiffres : police 92, pompiers 93, ambulance 94."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/kosovo/getting-help",
+   "https://ambpristina.esteri.it/en/chi-siamo/numeri-di-emergenza/",
+   "https://travel.gc.ca/assistance/embassies-consulates/kosovo"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "LV": {
+  "pais": "Letônia",
+  "policia": "110 / 112",
+  "ambulancia": "113 / 112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "+371 67323103 / +371 29476101",
+  "obs": {
+   "pt": "Os telefones do mar são os do centro de resgate MRCC de Riga; a prefeitura de Riga indica também o 115.",
+   "en": "The sea numbers are those of the MRCC rescue centre in Riga; the city of Riga also lists 115.",
+   "es": "Los teléfonos del mar son los del centro de rescate MRCC de Riga; el ayuntamiento de Riga indica también el 115.",
+   "fr": "Les numéros en mer sont ceux du centre de sauvetage MRCC de Riga ; la ville de Riga indique aussi le 115."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/latvia/getting-help",
+   "https://www.riga.lv/en/emergency-cases",
+   "https://coastguard.europa.eu/index.php/national-authorities/latvia",
+   "https://portal.emsa.europa.eu/web/dona/country-profiles/latvia/search-and-rescue"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "LI": {
+  "pais": "Liechtenstein",
+  "policia": "117",
+  "ambulancia": "144",
+  "bombeiros": "118",
+  "geral": "112",
+  "resgate_montanha": "117 / 1414",
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 1414 é o resgate aéreo suíço Rega. O Clube Alpino Alemão indica o 144 para chamar o resgate em montanha.",
+   "en": "1414 is the Swiss air rescue service Rega. The German Alpine Club lists 144 to call mountain rescue.",
+   "es": "El 1414 es el rescate aéreo suizo Rega. El Club Alpino Alemán indica el 144 para llamar al rescate en montaña.",
+   "fr": "Le 1414 est le secours aérien suisse Rega. Le Club alpin allemand indique le 144 pour appeler le secours en montagne."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/liechtenstein/getting-help",
+   "https://www.landespolizei.li/en/addresses/rescue-and-aid-organizations",
+   "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-bevoelkerungsschutz/sicher-informiert-im-notfall_mai-2026.pdf",
+   "https://tourismus.li/en/activities/welcome-to-malbun/important-guest-information/important-phone-numbers/",
+   "https://www.alpenverein.de/artikel/notruf-und-rettung-in-den-alpen_3802c636-0bd1-4f83-a33a-e9b266bd51d8"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "LT": {
+  "pais": "Lituânia",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "+370 46 391257 / +370 46 391258",
+  "obs": {
+   "pt": "Os telefones do mar são os do centro de resgate MRCC.",
+   "en": "The sea numbers are those of the MRCC rescue centre.",
+   "es": "Los teléfonos del mar son los del centro de rescate MRCC.",
+   "fr": "Les numéros en mer sont ceux du centre de sauvetage MRCC."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/lithuania/getting-help",
+   "https://www.oronavigacija.lt/a1/aip/01_19Feb2026/2026-02-19-000000/pdf/EY-GEN-3.6.pdf",
+   "https://portal.emsa.europa.eu/web/dona/country-profiles/lithuania/search-and-rescue"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "LU": {
+  "pais": "Luxemburgo",
+  "policia": "113",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/luxembourg/getting-help",
+   "https://en.wikipedia.org/wiki/112_(emergency_telephone_number)",
+   "https://digital-strategy.ec.europa.eu/en/policies/112"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MT": {
+  "pais": "Malta",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "112",
+  "obs": {
+   "pt": "O 112 aciona também as Forças Armadas, que fazem o resgate no mar.",
+   "en": "112 also reaches the Armed Forces, which carry out sea rescue.",
+   "es": "El 112 también activa a las Fuerzas Armadas, que hacen el rescate en el mar.",
+   "fr": "Le 112 joint aussi les Forces armées, qui assurent le sauvetage en mer."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/malta/getting-help",
+   "https://afm.gov.mt/operations-centre/",
+   "https://digital-strategy.ec.europa.eu/en/policies/112"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MD": {
+  "pais": "Moldávia",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/moldova/getting-help",
+   "https://en.wikipedia.org/wiki/112_(emergency_telephone_number)"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MC": {
+  "pais": "Mônaco",
+  "policia": "17 / 112",
+  "ambulancia": "112 / 18",
+  "bombeiros": "18 / 112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O governo britânico indica 112 do celular e 18 do fixo. O governo belga lista o 15 para ambulância.",
+   "en": "The UK government lists 112 from a mobile and 18 from a landline. The Belgian government lists 15 for an ambulance.",
+   "es": "El gobierno británico indica 112 desde el móvil y 18 desde un fijo. El gobierno belga indica el 15 para ambulancia.",
+   "fr": "Le gouvernement britannique indique le 112 depuis un mobile et le 18 depuis un fixe. Le gouvernement belge indique le 15 pour l’ambulance."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/monaco/getting-help",
+   "https://monservicepublic.gouv.mc/en/themes/security-and-prevention/household-safety/household-accidents/household-fires",
+   "https://diplomatie.belgium.be/fr/pays/monaco/voyager-monaco-conseils-aux-voyageurs/securite-generale-monaco",
+   "https://www.hellomonaco.com/how-to/useful-information/useful-phone-numbers-in-monaco"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "ME": {
+  "pais": "Montenegro",
+  "policia": "122",
+  "ambulancia": "124",
+  "bombeiros": "123",
+  "geral": "112",
+  "resgate_montanha": "112",
+  "resgate_mar": "129",
+  "obs": {
+   "pt": "O 112 também aciona o resgate em montanha, com atendentes em mais de uma língua.",
+   "en": "112 also calls out mountain rescue, with operators in more than one language.",
+   "es": "El 112 también activa el rescate en montaña, con operadores en más de un idioma.",
+   "fr": "Le 112 mobilise aussi le secours en montagne, avec des opérateurs en plusieurs langues."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/montenegro/getting-help",
+   "https://ekip.me/media/documents/1676028022_Saopstenje_dan_112_feb_2023_(003).PDF",
+   "https://gov.me/en/article/maritime-search-and-rescue-subdivision"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "NL": {
+  "pais": "Países Baixos",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "0900 0111 / +31 88 958 4000",
+  "obs": {
+   "pt": "O 0900 0111 é o número de alarme da guarda costeira; o outro é a linha operacional, em formato internacional.",
+   "en": "0900 0111 is the coast guard alarm number; the other is its operations line, an international-format number.",
+   "es": "El 0900 0111 es el número de alarma de la guardia costera; el otro es su línea operativa, en formato internacional.",
+   "fr": "Le 0900 0111 est le numéro d’alarme des garde-côtes ; l’autre est leur ligne opérationnelle, au format international."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/netherlands/getting-help",
+   "https://www.defensie.nl/binaries/defensie/documenten/publicaties/2019/12/16/baz1/BaZ1_Nederlands_2024.pdf",
+   "https://knrm.nl/images/preventie/KNRM%20Helpt%20Handleiding%202024.pdf"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MK": {
+  "pais": "Macedônia do Norte",
+  "policia": "192",
+  "ambulancia": "194",
+  "bombeiros": "193",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 112 foi anunciado em 2021 como número único; os números diretos continuam valendo e são os que os governos estrangeiros indicam.",
+   "en": "112 was announced in 2021 as the single number; the direct numbers still work and are the ones foreign governments list.",
+   "es": "El 112 se anunció en 2021 como número único; los números directos siguen vigentes y son los que indican los gobiernos extranjeros.",
+   "fr": "Le 112 a été annoncé en 2021 comme numéro unique ; les numéros directs restent valables et sont ceux qu’indiquent les gouvernements étrangers."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/north-macedonia/getting-help",
+   "https://travel.gc.ca/assistance/embassies-consulates/north-macedonia",
+   "https://www.smartraveller.gov.au/destinations/north-macedonia",
+   "https://mia.mk/en/story/north-macedonia-introduces-single-emergency-number-e112",
+   "https://en.wikipedia.org/wiki/112_(emergency_telephone_number)"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "NO": {
+  "pais": "Noruega",
+  "policia": "112",
+  "ambulancia": "113",
+  "bombeiros": "110",
+  "geral": null,
+  "resgate_montanha": "112",
+  "resgate_mar": "112 / 120",
+  "obs": {
+   "pt": "Não há número único: o 112 é o da polícia, que coordena o resgate na montanha. No mar, 112 é para perigo e 120 para pedir assistência.",
+   "en": "There is no single number: 112 is the police, who coordinate mountain rescue. At sea, 112 is for distress and 120 for assistance.",
+   "es": "No hay número único: el 112 es el de la policía, que coordina el rescate en la montaña. En el mar, 112 es para peligro y 120 para pedir asistencia.",
+   "fr": "Il n’y a pas de numéro unique : le 112 est celui de la police, qui coordonne le secours en montagne. En mer, le 112 sert en cas de détresse et le 120 pour une assistance."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/norway/getting-help",
+   "https://www.dnt.no/en/mountaincode",
+   "https://www.kystverket.no/contentassets/385eb4f9bdec4cb1bcc70f64b6d52283/2025_nodprosedyre_v130325.pdf",
+   "https://www.hovedredningssentralen.no/english/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "PL": {
+  "pais": "Polônia",
+  "policia": "997",
+  "ambulancia": "999",
+  "bombeiros": "998",
+  "geral": "112",
+  "resgate_montanha": "985 / +48 601 100 300",
+  "resgate_mar": "985 / +48 601 100 100",
+  "obs": {
+   "pt": "O 112 atende todas as emergências. O 601 100 100 é o socorro na água e o 601 100 300, o da montanha.",
+   "en": "112 takes all emergencies. 601 100 100 is water rescue and 601 100 300 is mountain rescue.",
+   "es": "El 112 atiende todas las emergencias. El 601 100 100 es el rescate en el agua y el 601 100 300, el de montaña.",
+   "fr": "Le 112 répond à toutes les urgences. Le 601 100 100 est le secours en eau et le 601 100 300, celui en montagne."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/poland/getting-help",
+   "https://www.gov.pl/web/psse-szczecinek/telefony-ratunkowe",
+   "https://topr.pl/?p=839",
+   "https://www.gov.pl/web/kwpsp-gdansk/bezpieczny-wypoczynek-nad-woda"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "PT": {
+  "pais": "Portugal",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "+351 214 401 919",
+  "obs": {
+   "pt": "O telefone do mar é o do centro de busca e salvamento MRCC de Lisboa; o 112 também serve.",
+   "en": "The sea number is the MRCC search and rescue centre in Lisbon; 112 also works.",
+   "es": "El teléfono del mar es el del centro de búsqueda y salvamento MRCC de Lisboa; el 112 también sirve.",
+   "fr": "Le numéro en mer est celui du centre de recherche et de sauvetage MRCC de Lisbonne ; le 112 fonctionne aussi."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/portugal/getting-help",
+   "https://www.novaims.unl.pt/vlobo/Projectos/icarus/03_20120510_MRCC%20Lisboa%20SAR%20EXPONOR.pdf",
+   "https://www.orcas.pt/post/how-to-call-for-help-on-the-sea-portugal-spain-france",
+   "https://digital-strategy.ec.europa.eu/en/policies/112"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "RO": {
+  "pais": "Romênia",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": "112",
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 112 também aciona o Salvamont, o resgate em montanha.",
+   "en": "112 also reaches Salvamont, the mountain rescue service.",
+   "es": "El 112 también activa Salvamont, el rescate en montaña.",
+   "fr": "Le 112 joint aussi Salvamont, le secours en montagne."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/romania/getting-help",
+   "https://www.mediafax.ro/social/recomandari-pentru-turistul-montan-de-la-salvamont-romania-sfaturile-pe-care-sa-le-urmezi-23758369/amp",
+   "https://digital-strategy.ec.europa.eu/en/policies/112"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "RU": {
+  "pais": "Rússia",
+  "policia": "102",
+  "ambulancia": "103",
+  "bombeiros": "101",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 112 liga a todos os serviços.",
+   "en": "112 connects to all services.",
+   "es": "El 112 conecta con todos los servicios.",
+   "fr": "Le 112 donne accès à tous les services."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/russia/getting-help",
+   "https://www.mos.ru/services/pereezd-v-moskve/adaptation/emergency/",
+   "https://en.wikipedia.org/wiki/112_(emergency_telephone_number)"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SM": {
+  "pais": "San Marino",
+  "policia": "112 / 113",
+  "ambulancia": "118",
+  "bombeiros": "115",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/san-marino/getting-help",
+   "https://travel.gc.ca/assistance/embassies-consulates/san-marino",
+   "https://www.itu.int/net/itu-t/inrdb/e129_important_numbers.aspx?country=87"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "RS": {
+  "pais": "Sérvia",
+  "policia": "192",
+  "ambulancia": "194",
+  "bombeiros": "193",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Prefira os números diretos: o governo britânico lista o 112 para tudo, mas em 2024 a imprensa local dizia que o sistema ainda não funcionava.",
+   "en": "Prefer the direct numbers: the UK government lists 112 for everything, but in 2024 local media said the system was not yet working.",
+   "es": "Prefiera los números directos: el gobierno británico indica el 112 para todo, pero en 2024 la prensa local decía que el sistema aún no funcionaba.",
+   "fr": "Préférez les numéros directs : le gouvernement britannique indique le 112 pour tout, mais en 2024 la presse locale disait que le système ne fonctionnait pas encore."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/serbia/getting-help",
+   "https://travel.gc.ca/assistance/embassies-consulates/serbia",
+   "https://n1info.rs/vesti/dacic-ocekuje-se-da-od-polovine-naredne-godine-sistem-112-pocne-da-radi/",
+   "https://vreme.com/?p=4838775"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SK": {
+  "pais": "Eslováquia",
+  "policia": "158",
+  "ambulancia": "155",
+  "bombeiros": "150",
+  "geral": "112",
+  "resgate_montanha": "153 / 18 300",
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 153 é o novo número do resgate em montanha, ativo desde 15 de dezembro de 2026; o 18 300 continua funcionando.",
+   "en": "153 is the new mountain rescue number, active since 15 December 2026; 18 300 still works.",
+   "es": "El 153 es el nuevo número del rescate en montaña, activo desde el 15 de diciembre de 2026; el 18 300 sigue funcionando.",
+   "fr": "Le 153 est le nouveau numéro du secours en montagne, actif depuis le 15 décembre 2026 ; le 18 300 fonctionne toujours."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/slovakia/getting-help",
+   "https://mzv.gov.cz/bratislava/cz/vizove_a_konzularni_informace/cestovani_na_slovensko/dulezite_kontakty_prvni_pomoci.html",
+   "https://www.teraz.sk/najnovsie/nove-cislo-153-pomohlo-privolat-hors/1015978-clanok.html",
+   "https://www.noviny.sk/slovensko/1301041-horska-zachranna-sluzba-nove-tiesnove-cislo-153-geolokacia"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SI": {
+  "pais": "Eslovênia",
+  "policia": "113",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": "112",
+  "resgate_mar": "112 / +386 5 663 2108",
+  "obs": {
+   "pt": "O 112 aciona também o resgate em montanha e em cavernas. O telefone fixo é o do centro de resgate marítimo de Koper.",
+   "en": "112 also calls out mountain and cave rescue. The landline is the maritime rescue centre in Koper.",
+   "es": "El 112 también activa el rescate en montaña y en cuevas. El teléfono fijo es el del centro de rescate marítimo de Koper.",
+   "fr": "Le 112 mobilise aussi le secours en montagne et en grotte. Le numéro fixe est celui du centre de sauvetage maritime de Koper."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/slovenia/getting-help",
+   "https://www.gov.si/en/topics/emergency-call/",
+   "https://www.gov.si/teme/napotki-prebivalcem-ob-nesrecah-na-morju/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "ES": {
+  "pais": "Espanha",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": "112 / 062",
+  "resgate_mar": "900 202 202",
+  "obs": {
+   "pt": "O 062 é o da Guarda Civil, que faz resgate em montanha. O telefone do mar é o do Salvamento Marítimo.",
+   "en": "062 is the Civil Guard, which carries out mountain rescue. The sea number is Salvamento Marítimo.",
+   "es": "El 062 es el de la Guardia Civil, que hace rescate en montaña. El teléfono del mar es el de Salvamento Marítimo.",
+   "fr": "Le 062 est celui de la Garde civile, qui assure le secours en montagne. Le numéro en mer est celui de Salvamento Marítimo."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/spain/getting-help",
+   "https://www.alpine-rescue.org/system/production/article/documents/file/004/712/8d909ca33b20a282e938e677c32ba7c165c300156fe7f7c35ee607ef15739d46/20231231-International%20Emergency%20Telephone%20Codes.pdf?1704040377",
+   "https://web.guardiacivil.es/export/sites/guardiaCivil/documentos/Consejos/rescate_en_montana.pdf",
+   "https://www.seeibiza.com/emergency/coastal-rescue-675994",
+   "https://www.orcas.pt/post/how-to-call-for-help-on-the-sea-portugal-spain-france"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SE": {
+  "pais": "Suécia",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": "112",
+  "resgate_mar": "112",
+  "obs": {
+   "pt": "No mar, ligue 112 e peça “sjöräddning”.",
+   "en": "At sea, call 112 and ask for “sjöräddning” (sea rescue).",
+   "es": "En el mar, llame al 112 y pida “sjöräddning”.",
+   "fr": "En mer, appelez le 112 et demandez « sjöräddning »."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/sweden/getting-help",
+   "https://polisen.se/om-polisen/polisens-arbete/fjallraddarna/",
+   "https://www.transportstyrelsen.se/sv/sjofart/fritidsbatar/sjosakerhet/pa-sjon/om-olyckan-ar-framme"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CH": {
+  "pais": "Suíça",
+  "policia": "117",
+  "ambulancia": "144",
+  "bombeiros": "118",
+  "geral": "112",
+  "resgate_montanha": "1414",
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 1414 é o resgate aéreo Rega. No cantão do Valais, chame o 144.",
+   "en": "1414 is the Rega air rescue service. In the canton of Valais, call 144.",
+   "es": "El 1414 es el rescate aéreo Rega. En el cantón del Valais, llame al 144.",
+   "fr": "Le 1414 est le secours aérien Rega. Dans le canton du Valais, appelez le 144."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/switzerland/getting-help",
+   "https://www.rega.ch/en/emergency-number-1414",
+   "https://www.alpenverein.de/artikel/notruf-und-rettung-in-den-alpen_3802c636-0bd1-4f83-a33a-e9b266bd51d8",
+   "https://www.alpine-rescue.org/system/production/article/documents/file/004/712/8d909ca33b20a282e938e677c32ba7c165c300156fe7f7c35ee607ef15739d46/20231231-International%20Emergency%20Telephone%20Codes.pdf?1704040377"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "UA": {
+  "pais": "Ucrânia",
+  "policia": "102",
+  "ambulancia": "103",
+  "bombeiros": "101",
+  "geral": null,
+  "resgate_montanha": "101",
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 101 chama também o resgate em montanha.",
+   "en": "101 also reaches mountain rescue.",
+   "es": "El 101 también llama al rescate en montaña.",
+   "fr": "Le 101 joint aussi le secours en montagne."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/ukraine/getting-help",
+   "https://mvs.gov.ua/en/press-center/news/z-pocatku-roku-girski-posukovo-ryatuvalni-pidrozdili-dsns-ukrayini-vryatuvali-534-lyudini",
+   "https://en.wikipedia.org/wiki/112_(emergency_telephone_number)"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GB": {
+  "pais": "Reino Unido",
+  "policia": "999 / 112",
+  "ambulancia": "999 / 112",
+  "bombeiros": "999 / 112",
+  "geral": "999 / 112",
+  "resgate_montanha": "999 / 112",
+  "resgate_mar": "999 / 112",
+  "obs": {
+   "pt": "Na montanha, peça a polícia e depois o resgate em montanha; no litoral, peça a guarda costeira.",
+   "en": "In the mountains, ask for the police and then mountain rescue; on the coast, ask for the Coastguard.",
+   "es": "En la montaña, pida la policía y luego el rescate en montaña; en la costa, pida la guardia costera.",
+   "fr": "En montagne, demandez la police puis le secours en montagne ; sur la côte, demandez les garde-côtes."
+  },
+  "fontes": [
+   "https://gov.uk/guidance/999-and-112-the-uks-national-emergency-numbers",
+   "https://hmcoastguard.uk/in-an-emergency",
+   "https://www.scottishmountainrescue.org/?p=50",
+   "https://www.alpine-rescue.org/system/production/article/documents/file/004/712/8d909ca33b20a282e938e677c32ba7c165c300156fe7f7c35ee607ef15739d46/20231231-International%20Emergency%20Telephone%20Codes.pdf?1704040377"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "VA": {
+  "pais": "Vaticano",
+  "policia": null,
+  "ambulancia": "118",
+  "bombeiros": "115",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Para a polícia as fontes divergem entre 112 e 113, e nenhuma delas é oficial.",
+   "en": "For the police the sources differ between 112 and 113, and none of them is official.",
+   "es": "Para la policía las fuentes discrepan entre 112 y 113, y ninguna es oficial.",
+   "fr": "Pour la police, les sources divergent entre le 112 et le 113, et aucune n’est officielle."
+  },
+  "fontes": [
+   "https://www.tcs.ch/it/camping-viaggi/informazioni-turistiche/informazioni-paese/vaticano.php",
+   "https://en.wikipedia.org/wiki/112_(emergency_telephone_number)"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SJ": {
+  "pais": "Svalbard e Jan Mayen",
+  "policia": "112",
+  "ambulancia": "113",
+  "bombeiros": "110 / +47 911 09 700",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Telefone por satélite não completa o 112: ligue +47 79 02 12 22, o plantão do governador. Números válidos para Svalbard.",
+   "en": "Satellite phones cannot reach 112: call +47 79 02 12 22, the governor’s duty officer. Numbers valid for Svalbard.",
+   "es": "El teléfono satelital no comunica con el 112: llame al +47 79 02 12 22, la guardia del gobernador. Números válidos para Svalbard.",
+   "fr": "Un téléphone satellite ne joint pas le 112 : appelez le +47 79 02 12 22, la permanence du gouverneur. Numéros valables pour le Svalbard."
+  },
+  "fontes": [
+   "https://www.sysselmesteren.no/en/contact/",
+   "https://www.unn.no/en/avdelinger/prehospital-klinikk/Longyearbyen-Hospital/",
+   "https://www.lokalstyre.no/en/longyearbyen-local-council/contact/on-call-phones",
+   "https://forskningsradet.no/en/svalbard-science-forum/research-permissions/saftey-in-svalbard"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "FO": {
+  "pais": "Ilhas Faroé",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://visitfaroeislands.com/useful-numbers-service",
+   "https://visitfaroeislands.com/plan-your-stay/staying-safe/health-safety",
+   "https://en.wikipedia.org/wiki/112_(emergency_telephone_number)"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GI": {
+  "pais": "Gibraltar",
+  "policia": "999",
+  "ambulancia": "999",
+  "bombeiros": "999",
+  "geral": "999",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Número único; na gravação, tecle 1 para polícia, 2 para ambulância ou 3 para bombeiros.",
+   "en": "Single number; on the recording, press 1 for police, 2 for ambulance or 3 for fire.",
+   "es": "Número único; en la grabación, pulse 1 para policía, 2 para ambulancia o 3 para bomberos.",
+   "fr": "Numéro unique ; à l’écoute du message, tapez 1 pour la police, 2 pour l’ambulance ou 3 pour les pompiers."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/gibraltar/getting-help",
+   "https://www.police.gi/news/new-999-emergency-number-1251",
+   "https://travel.gc.ca/assistance/embassies-consulates/gibraltar"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "IM": {
+  "pais": "Ilha de Man",
+  "policia": "999",
+  "ambulancia": "999",
+  "bombeiros": "999",
+  "geral": "999",
+  "resgate_montanha": null,
+  "resgate_mar": "999",
+  "obs": {
+   "pt": "No mar ou no litoral, peça a guarda costeira.",
+   "en": "At sea or on the coast, ask for the Coastguard.",
+   "es": "En el mar o en la costa, pida la guardia costera.",
+   "fr": "En mer ou sur la côte, demandez les garde-côtes."
+  },
+  "fontes": [
+   "https://gov.im/coastguard",
+   "https://gov.im/ambulance",
+   "https://www.gov.im/categories/home-and-neighbourhood/emergency-services/fire-and-rescue-service",
+   "https://manxhub.pages.dev/emergency",
+   "https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "JE": {
+  "pais": "Jersey",
+  "policia": "999 / 112",
+  "ambulancia": "999 / 112",
+  "bombeiros": "999 / 112",
+  "geral": "999 / 112",
+  "resgate_montanha": null,
+  "resgate_mar": "999 / 112",
+  "obs": {
+   "pt": "No mar, peça a guarda costeira de Jersey.",
+   "en": "At sea, ask for the Jersey Coastguard.",
+   "es": "En el mar, pida la guardia costera de Jersey.",
+   "fr": "En mer, demandez les garde-côtes de Jersey."
+  },
+  "fontes": [
+   "https://www.gov.je/LifeEvents/MovingToJersey/WhenYouArrive/Pages/ContactEmergencyServices.aspx",
+   "https://gov.je/StayingSafe/EmergencyPlanning/pages/reportinganemergency.aspx"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GG": {
+  "pais": "Guernsey",
+  "policia": "999 / 112",
+  "ambulancia": "999 / 112",
+  "bombeiros": "999 / 112",
+  "geral": "999 / 112",
+  "resgate_montanha": null,
+  "resgate_mar": "999 / 112",
+  "obs": {
+   "pt": "A ambulância pode ser cobrada de quem não tem seguro.",
+   "en": "The ambulance may be charged to people without insurance.",
+   "es": "La ambulancia puede cobrarse a quien no tiene seguro.",
+   "fr": "L’ambulance peut être facturée aux personnes sans assurance."
+  },
+  "fontes": [
+   "https://gov.gg/ambulance",
+   "https://www.gov.gg/article/153459/Fire-and-Rescue-Service",
+   "https://www.noonsite.com/place/channel-islands/view/emergencies",
+   "https://www.bailiwickexpress.com/news-ge/guernsey-ports-remind-boaters-of-the-three-ps/",
+   "https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "AX": {
+  "pais": "Ilhas Åland",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "+358 294 1000 / 112",
+  "obs": {
+   "pt": "No mar, chame o resgate marítimo; o 112 também serve.",
+   "en": "At sea, call maritime rescue; 112 also works.",
+   "es": "En el mar, llame al rescate marítimo; el 112 también sirve.",
+   "fr": "En mer, appelez le sauvetage maritime ; le 112 fonctionne aussi."
+  },
+  "fontes": [
+   "https://jomala.ax/alarmcentralen",
+   "https://www.kokar.ax/noednummer-och-alarmsignaler?lang=en",
+   "https://www.alandliving.ax/en/welcome-guide/newcomers-guide/health-services-and-medical-care",
+   "https://regeringen.ax/node/206280"
+  ],
+  "conferido": "2026-12-23"
+ }
+}
