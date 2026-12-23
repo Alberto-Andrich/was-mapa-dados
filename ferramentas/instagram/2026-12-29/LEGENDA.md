@@ -5,7 +5,7 @@ Carrossel de 8 telas (1080x1350). Gerar: `python3 faz.py <pasta>`. Só "Diamante
 
 Cinco livros para viajar sem sair de casa. 📖
 
-Começamos pelo nosso: "Diamante: a história de um caminho", de Flávio Leão, publicado pela World Adventure Society em 2024. É o diário de quase mil quilômetros a pé, aos 65 anos, de Ouro Branco a Diamantina.
+Começamos pelo nosso: "Diamante: a história de um caminho", de Flávio Leão, publicado pela World Adventure Society em 2024. É o diário de quase mil quilômetros a pé, em 29 etapas, de Ouro Branco a Diamantina.
 
 Os outros quatro estão na nossa Biblioteca: dois livros de Flávio Leão sobre a Estrada Real, a Passagem Noroeste de Beto Pandiani e Igor Bely e as voltas ao mundo de Roy Rudnick e Michelle Weiss.
 
@@ -17,7 +17,7 @@ A Biblioteca, com mais de 400 livros, abre no novo portal da WAS em 31 de dezemb
 
 Five books for travelling without leaving home. 📖
 
-We start with our own: "Diamante: a história de um caminho", by Flávio Leão, published by the World Adventure Society in 2024. It is the diary of nearly a thousand kilometres on foot, at the age of 65, from Ouro Branco to Diamantina, Brazil.
+We start with our own: "Diamante: a história de um caminho", by Flávio Leão, published by the World Adventure Society in 2024. It is the diary of nearly a thousand kilometres on foot, in 29 stages, from Ouro Branco to Diamantina, Brazil.
 
 The other four are in our Library: two books by Flávio Leão on the Estrada Real, the Northwest Passage by Beto Pandiani and Igor Bely, and the journeys around the world of Roy Rudnick and Michelle Weiss.
 

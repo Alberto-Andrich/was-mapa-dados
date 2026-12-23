@@ -46,7 +46,7 @@ def tela(n,num,k,selo,tit,autor,fr,a,b,meio,cr,h=620):
     y=886; f=min((cabe(s,42,600) for s in fr),key=lambda f:f.size)
     for s in fr: d.text((M,y),s,font=f,fill='white'); y+=56
     rota(d,1116,a,b,meio); d.text((M,1240),cr,font=ft(26,500),fill=CZ); salva(q,n)
-tela(2,'1/5','diamante','PUBLICADO PELA WAS',('Diamante:','a história','de um','caminho'),('Flávio Leão, 2024',),('O diário de uma caminhada pela Estrada Real,','feita aos 65 anos.'),'Ouro Branco','Diamantina','quase 1.000 km a pé','Capa: Marcos Leão')
+tela(2,'1/5','diamante','PUBLICADO PELA WAS',('Diamante:','a história','de um','caminho'),('Flávio Leão, 2024',),('O diário de uma caminhada pela Estrada Real,','feita em seis temporadas.'),'Ouro Branco','Diamantina','quase 1.000 km a pé','Capa: Marcos Leão')
 tela(4,'2/5','volta','NA NOSSA BIBLIOTECA',('De Volta','à Estrada','Real'),('Flávio Leão, 1999',),('O primeiro livro publicado no Brasil','sobre a Estrada Real.'),'Rio de Janeiro','Ouro Preto','cerca de 480 km a pé','Capa: edição de Flávio Leão')
 tela(5,'3/5','ouro','NA NOSSA BIBLIOTECA',('Caminho','do Ouro,','Caminho','do Mar'),('Flávio Leão, 2006',),('A viagem pelo Caminho Velho, com a história','do ouro, dos tropeiros e dos escravizados.'),'Paraty','Ouro Preto','mais de 600 km a pé','Capa: Quanta')
 tela(6,'4/5','polar','NA NOSSA BIBLIOTECA',('Rota','Polar'),('Beto Pandiani','e Igor Bely'),('A Passagem Noroeste num catamarã sem motor.','Fotos de Alberto Andrich, Alexandre Socci','e Igor Bely.'),'Tuktoyaktuk','Arctic Bay','Ártico, 2022','Capa: Terra Virgem')
