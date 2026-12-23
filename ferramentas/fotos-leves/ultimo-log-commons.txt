@@ -1,14 +1,12 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 785 erros: 0
-lista: 97; faltam: 8
-ok Humpback_Whale-Megaptera_novaeangliae__16632454150_-c4bf2c0e (1920, 1280)
-ok Marovo_Lagoon__16_August_2008_-e967aff7 (1920, 1280)
-ok Muharraq_Bayt_Siyadi_4-9afdfd (1920, 1440)
-ok Nan_Madol_and_canal-621365e9 (1920, 1440)
-ok Rock-Islands-Palau-1-2016-sea-view-Luka-Peternel-35946d68 (1920, 1260)
-ok Taveuni__Fiji_looking_toward_Matagi-a419c4e9 (1920, 1292)
-ok Tavurvur_volcano_edit-cb014569 (1920, 1271)
-ok To_Sua_Ocean_Trench-574408d5 (1920, 1280)
-novas: 8 prontas: 793 erros: 0
+novas: 0 prontas: 793 erros: 0
+lista: 103; faltam: 6
+ok Bikini_Atoll_Nuclear_Test_Site-115017-af0e17f3 (1920, 1280)
+ok Grande_Collonade_Street_Palmyra_Syria-c003340b (1920, 1440)
+ok ISS-65_Heaven_Lake__Paektu_Mountain__China_and_North_Korea-534fa40d (1920, 1280)
+ok Kiritimati_or_Christmas_Island__14375789084_-a4016d34 (1920, 1019)
+ok Living_on_a_Blue_Planet_-_Nauru-af2d5a09 (1920, 965)
+ok Tuvalu_-_Funafuti_-_Beach-349caae6 (1920, 1276)
+novas: 6 prontas: 799 erros: 0
