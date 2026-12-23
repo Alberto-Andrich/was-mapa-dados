@@ -26,7 +26,7 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 
 - 44: 23/12 08h30: SIM. Descrição nova nos cartões e na 1ª frase do perfil.
 - 47: 23/12 08h30: não há outra planilha além do que já temos; "Pamela" é sem acento; o 029 pode ser refeito se precisar.
-- 52: 23/12 08h30: onça, Pantanal Mato-Grossense; buritis, Jalapão (Tocantins).
+- 52: 23/12 08h30: onça, Pantanal Mato-Grossense; buritis, Lagoa das Araras, Mato Grosso (corrigido 08h43).
 - 53: 23/12 08h30: autorizado; lembrete das 14h de 31/12 agendado (trig_01P3cXkP4TS4tBCLiWCaeNEr).
 
 - 33-A: 23/12 (chat 73): feito como recomendado, pelo porteiro; vale sozinho a partir da abertura. O Alberto pode pedir para mudar.
