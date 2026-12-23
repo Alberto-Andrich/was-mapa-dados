@@ -49,3 +49,6 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - [x] Resgate e emergência no ar às 12h56: /emergency-numbers, página 6b2be9bca2411284e6fabf24, 243 países, menu 3.45, outros-servicos 1.0.8. Ligação nos destinos: v1/destinos/servicos-destino-1.0.0.js no template 6b0837c91c01a8c7356ac753.
 - [x] Instagram 27/12 (carrossel) e 28/12 (Reel do mapa) entregues com legenda. 29/12 (livros) pronto em ferramentas/instagram/2026-12-29, espera as respostas do item 64.
 - [x] Instagram 30/12 e 31/12 (3 peças, feed e story) entregues; legendas em ferramentas/instagram/2026-12-30-31/LEGENDAS.md.
+- [x] 13h03: amostra de 5 páginas (FR home, ES radar, EN Plantão, EN Magalhães, FR grandes exploradores): sem rolagem lateral, 1 H1 em cada. As datas do Plantão (2,7) e o H1 da home (1,2) são falsos positivos.
+- [ ] Juntar na próxima versão do menu (3.46, com a resposta do item 61): (a) ⚠ dentro de botão vermelho quase invisível (`.tc-btnr .aw-mk`, usar #ffd166); (b) números pequenos das abas do Radar no escuro, 3,8 a 4 (`.rdh-tab sup`, usar #aab3bd).
+- [ ] Emergência: rodar `junta.py` de novo (a conta 2 passou o espanhol para o tratamento informal às 12h58), gravar como paises-2.json e usar numa emergencia-1.0.2.js. Juntar com a altitude (lote 4) na Saúde.
