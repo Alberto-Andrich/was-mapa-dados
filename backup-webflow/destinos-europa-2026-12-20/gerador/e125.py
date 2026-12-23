@@ -3,7 +3,7 @@
 # FOTO A CONFERIR: a página do arquivo não abriu; licença, tamanho e legenda vieram do texto da página no resultado da busca. O autor é o usuário que enviou o arquivo (17/10/2005).
 D = dict(
  modo='guerra', data='2026-12-23',
- slug='palmyra', cc='SY', geo=(34.5514, 38.2681), key='PENDENTE',
+ slug='palmyra', cc='SY', geo=(34.5514, 38.2681), key='Grande_Collonade_Street_Palmyra_Syria-c003340b',
  continente='0a3cdd631394d6dfc8e90c02ad27061a',
  photo_author='Xvlun', photo_lic='CC BY-SA 2.5',
  photo_page='https://commons.wikimedia.org/wiki/File:Grande_Collonade_Street_Palmyra_Syria.jpg',

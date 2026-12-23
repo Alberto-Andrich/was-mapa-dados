@@ -3,7 +3,7 @@
 # FOTO A CONFERIR: vista do espaço (NASA); licença, tamanho e descrição vieram do texto da página no resultado da busca, a página em si não foi aberta.
 D = dict(
  modo='guerra', data='2026-12-23',
- slug='mount-paektu', cc='KP', geo=(41.9933, 128.0775), key='PENDENTE',
+ slug='mount-paektu', cc='KP', geo=(41.9933, 128.0775), key='ISS-65_Heaven_Lake__Paektu_Mountain__China_and_North_Korea-534fa40d',
  continente='0a3cdd631394d6dfc8e90c02ad27061a',
  photo_author='NASA', photo_lic={'pt': 'domínio público', 'en': 'public domain', 'es': 'dominio público', 'fr': 'domaine public'},
  photo_page='https://commons.wikimedia.org/wiki/File:ISS-65_Heaven_Lake,_Paektu_Mountain,_China_and_North_Korea.jpg',
