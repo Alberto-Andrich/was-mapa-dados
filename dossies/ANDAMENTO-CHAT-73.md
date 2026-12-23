@@ -10,3 +10,6 @@
 Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_element_settings_tool, chave "code" (static_text), sem o Designer.
 - [x] 23/12 08h05, Alerta WAS com MOTIVO: todo aviso de viagem diz por quê (título e começo do texto, 4 línguas). Textos em ferramentas/alerta/motivos.py -> v1/alerta/motivos.json; o gerador completa sozinho com o que a fonte dos EUA disser ("due to ...") e põe em revisao.json (motivos_a_revisar) país novo, motivo novo ou fonte alterada depois da nossa leitura. Não precisou de script nem de publicação no Webflow. Os 23 textos de nível máximo pesquisados em 18/12 entraram no detalhe; seguem com o rótulo "Texto automático" até o Alberto revisar.
 - Corrigido junto: Reino Unido "só o essencial" para o país inteiro (Cuba, Eritreia, Coreia do Norte...) aparecia como "partes do país"; Palestina passou ao nível máximo (Gaza é nível 4 nos EUA).
+- [x] 23/12 08h30: descrição nova do Alberto na 1ª frase do perfil (4 línguas) e nos cartões (wasdestav 1.0.2 + wasdestav-dados-2; wascontinue 1.1.2 + wassugestoes02). Desfazer: versões 1.0.1 e 1.1.1; backup do perfil em backup-webflow/lancamento-2026-12-23. Publicado 2 vezes (08h39 e 08h41).
+- [x] Lembrete de 31/12 às 14h agendado (trig_01P3cXkP4TS4tBCLiWCaeNEr). Lista única até o lançamento: dossies/CHECKLIST-ATE-31-12.md.
+- Perfil dele: /aventureiros-e-exploradores/al-andrich.
