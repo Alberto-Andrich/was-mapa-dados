@@ -27,6 +27,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 69 | **COBRAR** (já esses dias) | 23/12 15h34 | Grande reportagem sobre comida na aventura: "a comida dos aventureiros". Pediu para eu perguntar já, porque vem essa e várias outras | Ângulo, histórias dele e fotos próprias; e a lista das outras reportagens |
 | 70 | Média | 23/12 15h42 | Blog dele: ter sempre "expedições culturais" e a seção "o olhar do observador" | Explicar o que quer em cada uma e com que frequência |
 | 71 | **COBRAR** | 23/12 15h42 | "Me lembre que eu preciso lembrar de algo que eu tenho que escrever para o site": esqueceu o quê | Perguntar se já lembrou |
+| 72 | Média | 23/12 | Colar os segundos prompts no ChatGPT (lote 2, 20 lugares) e no Gemini (calendário 2027, versão 2), mostrados na tela em 23/12 à tarde | As respostas dos dois |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 

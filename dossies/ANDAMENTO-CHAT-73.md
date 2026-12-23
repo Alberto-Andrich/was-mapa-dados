@@ -63,3 +63,10 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - [ ] Gemini e ChatGPT do Alberto: calendário da aventura 2027 e conferência de 20 destinos. Conferir tudo antes de usar.
 - [ ] Reler avisos: Petra, Angkor, Tayrona, Machu Picchu (31/12); Huascarán depois de 31/03/2027.
 - [x] 23/12, 15h50: lote 6 (e178 a e187) no ar, atlas 1.0.27; 383 destinos, 242 de 243 países e territórios (falta Tokelau, guardado). Altitude: 71 destinos (altitudes-2, saude 1.0.5, servicos-destino 1.0.3); faltam Ladakh, Cotopaxi e Colca. Lote 7 (e188 a e212) escrito para a conta 2: PROMPT-4.md.
+
+## 23/12, tarde: revisão do ChatGPT e do Gemini
+- ChatGPT (20 destinos, regras 2027): preços batem com os nossos. Corrigidos e publicados nas 4 línguas (regras-2027-lote1.json): Bromo (Rp 255 mil, todos os dias), Teide (vagas até 56 dias antes, segundas 7h), Torres del Paine (W fechado jun/jul 2026, O fechado no inverno), Rinjani (trilhas fechadas de 1º/01 a 30 ou 31/03/2027).
+- Sem mudança, já certos: Grand Canyon, Everest/Sagarmatha, Lençóis, Noronha.
+- Gemini (calendário 2027): 2 erros achados. O eclipse anular de 6/2/2027 cruza sul do Chile e da Argentina, costa do Uruguai e uma ponta do Brasil (NASA/Space.com); o Dakar 2027 larga de Loulé/Faro em 9/1. Não usar o calendário sem conferir item por item.
+- Pauta: eclipse anular de 6/2/2027 (Plantão/reportagem em janeiro) e eclipse total de 2/8/2027.
+- Reler em fim de março: reabertura do Rinjani.
