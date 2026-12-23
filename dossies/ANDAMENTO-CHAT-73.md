@@ -81,3 +81,9 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - Capas do post de 29/12 aprovadas. Página de espera 3.1.4 no ar ("Mais de 400"); contador automático: 407 destinos (o número 408 dito antes contava christoffelpark duas vezes).
 - ChatGPT lote 2: dossies/chatgpt-regras-2027-lote2.md. Bate quase todo com os nossos guias. Corrigidos (regras-2027-lote2.json): Tayrona (bilheteria no dia, sem reserva; datas de 2027 fixas), Machu Picchu (datas da cota de 5.600), Banff (camping 22/01, grátis só para canadenses), Lençóis (regras do ICMBio).
 - Gemini etapa 2 conferida em dossies/calendario-2027/CONFERENCIA.md.
+
+## 23/12, 19h05
+- Mapa cronológico 1.8.5 publicado: nomes de oceanos, continentes, 195 países, regiões e rotas; o globo gira até o fato da caixinha ao abrir e ao soltar a régua (antes ficava parado no Atlântico). Rodapé da página 6b072e4ec1da4130bfc80325. O mapa GEOGRÁFICO também não tem nomes de países: perguntado ao Alberto.
+- Listas novas: dossies/lista-destinos-famosos.md (lote 9 sugerido) e dossies/rotas-novas/LISTA.md (36 rotas candidatas).
+- Prompts dados: Gemini etapa 3; ChatGPT lote 3 (rotas do Pacífico e do Índico).
+- Capas do post de 29/12 aprovadas (18h16). "Outra coisa" = "O Olhar do Explorador" (falta saber o que é).
