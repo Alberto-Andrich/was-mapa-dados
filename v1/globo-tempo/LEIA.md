@@ -237,3 +237,4 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Desfazer: no rodapé da página do mapa, voltar para globo-tempo-1.7.5.js.
 
 - 1.8.4 (23/12, 18h55): ao abrir e ao soltar a régua, o globo gira até o fato daquele ano. Antes ficava parado no Atlântico (centro fixo -25, 20), e por isso o Pacífico e o Índico pareciam vazios.
+- 1.8.5 (23/12, 18h58): o giro vai para o fato que está na caixinha (na 1.8.4 ia para o último fato da data). É a versão em uso.
