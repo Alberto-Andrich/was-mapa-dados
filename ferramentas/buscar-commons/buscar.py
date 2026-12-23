@@ -1,18 +1,23 @@
 """20/12/2026 23h55 (chat WAS Inicial 62): busca fotos livres no Wikimedia Commons para escolher à mão.
 Lê consultas.txt (1 busca por linha), grava resultados.json (título, licença, tamanho, autor) e miniaturas 480 px em mini/.
 Só guarda licenças livres (domínio público, CC0, CC BY, CC BY-SA). Desfazer: apagar esta pasta e o workflow buscar-commons.yml."""
-import json, os, re, urllib.parse, urllib.request, hashlib, time
+import json, os, re, urllib.error, urllib.parse, urllib.request, hashlib, time
 UA = 'WAS-buscar-commons/1.0 (https://github.com/Alberto-Andrich/was-mapa-dados; https://worldadventuresociety.org) python-urllib'
 D = os.path.dirname(os.path.abspath(__file__))
 OK = re.compile(r'(public domain|^pd|cc0|cc by(-sa)? [0-9.]+$|cc by(-sa)?$|no restrictions)', re.I)
 def get(u):
-    r = urllib.request.Request(u, headers={'User-Agent': UA})
-    return urllib.request.urlopen(r, timeout=60).read()
+    # 23/12/2026: o Commons devolve 429 quando há muitos pedidos seguidos; espera e tenta de novo
+    for n in range(5):
+        try: return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=60).read()
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or n == 4: raise
+            time.sleep(min(60, int(e.headers.get('Retry-After') or 0) or 10 * (n + 1)))
 res = []; os.makedirs(os.path.join(D, 'mini'), exist_ok=True)
 for q in [l.strip() for l in open(os.path.join(D, 'consultas.txt'), encoding='utf8') if l.strip()]:
-    u = 'https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'generator': 'search', 'gsrnamespace': 6, 'gsrsearch': q + ' filetype:bitmap', 'gsrlimit': 12, 'prop': 'imageinfo', 'iiprop': 'extmetadata|size|url', 'iiurlwidth': 480, 'iiextmetadatafilter': 'LicenseShortName|Artist|ImageDescription', 'format': 'json'})
+    u = 'https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'generator': 'search', 'gsrnamespace': 6, 'gsrsearch': q + ' filetype:bitmap', 'gsrlimit': 8, 'prop': 'imageinfo', 'iiprop': 'extmetadata|size|url', 'iiurlwidth': 480, 'iiextmetadatafilter': 'LicenseShortName|Artist|ImageDescription', 'format': 'json'})
     try: d = json.loads(get(u))
     except Exception as e: print('erro', q, e); continue
+    time.sleep(2)
     for p in (d.get('query', {}).get('pages', {}) or {}).values():
         ii = (p.get('imageinfo') or [{}])[0]; m = ii.get('extmetadata', {})
         lic = (m.get('LicenseShortName') or {}).get('value', '')
