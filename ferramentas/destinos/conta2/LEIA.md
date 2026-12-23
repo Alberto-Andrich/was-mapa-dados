@@ -143,3 +143,4 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e221 Parque Nacional Grand Teton, 23/12/2026 18h35: 4 línguas. Reino Unido sem desaconselhar (20/11/2026). Taggart Lake fechado de 01/05 a 15/11/2027. Sem confirmar: preço dos campings em 2027.
 - e222 Costa de Nā Pali, 23/12/2026 18h35: 4 línguas. Furacão Lowell em 07/09/2026: reaberturas conferidas no aviso oficial de 12/11/2026; rever antes de publicar. Sem confirmar: estacionamento noturno em Hāʻena, porto de Port Allen.
 - e223 Ilha Grande, 23/12/2026 18h35: 4 línguas. EUA nível 2 (31/08/2026); Reino Unido não cita Angra. Taxa de turismo suspensa desde 11/11/2026: rever antes de publicar. Sem confirmar: altura do Pico do Papagaio (959 m usado, outras fontes 982).
+- e224 Alter do Chão, 23/12/2026 18h35: 4 línguas, com alerta de fumaça no resumo (emergência de saúde desde 27/11/2026, 180 dias): rever ar e fogo antes de publicar. Sem confirmar: taxa da Flona, datas do Sairé 2027.
