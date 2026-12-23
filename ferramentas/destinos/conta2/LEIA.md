@@ -19,3 +19,4 @@ Copiar o modelo `backup-webflow/destinos-europa-2026-12-20/gerador/e106.py` (Tad
 - Conferir: `python3 -m py_compile eNNN.py` e comparar as chaves das 4 línguas.
 ## Andamento
 A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
+- e130 Fiji, 23/12/2026 11h32: pronto. Sem confirmar em fonte oficial: preço da entrada das cachoeiras de Tavoro (um resort informa 50 dólares fijianos; ficou fora do texto). A foto mostra a costa de Taveuni; não há foto livre das cachoeiras em paisagem com 2000 px.
