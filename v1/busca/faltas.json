@@ -662,7 +662,9 @@
   "/destinations/bjeshket-e-nemuna-national-park",
   "/destinations/bohemian-switzerland-national-park",
   "/destinations/carpathian-national-nature-park",
+  "/destinations/charyn-canyon",
   "/destinations/curonian-spit-national-park",
+  "/destinations/darvaza-gas-crater",
   "/destinations/durmitor-national-park",
   "/destinations/dwejra-gozo",
   "/destinations/furstensteig",
@@ -673,6 +675,8 @@
   "/destinations/jebel-jais",
   "/destinations/jotunheimen-national-park",
   "/destinations/kamchatka-volcanoes",
+  "/destinations/kazbegi-gergeti",
+  "/destinations/khao-sok-national-park",
   "/destinations/killarney-national-park",
   "/destinations/kizhi-island-karelia",
   "/destinations/lake-district-national-park",
@@ -692,6 +696,7 @@
   "/destinations/swiss-national-park",
   "/destinations/tara-national-park-serbia",
   "/destinations/triglav-national-park",
+  "/destinations/ulu-temburong-national-park",
   "/expedicoes/o-salto-parte-1",
   "/expedicoes/o-salto-parte-2",
   "/guias-de-destino/cachoeiras-e-rios",
@@ -735,15 +740,7 @@
   "/historico-de-atividades/xiii-adventure-crossroads-aconteceu-no-ultimo-fim-de-semana-em-curitiba",
   "/indicacoes-de-literatura/passagem-noroeste-2022",
   "/indicacoes-de-literatura/uma-vida-inteira-de-amor-ao-mar",
-  "/parceiros-institucionais/jornada-cientifica-de-montanhismo",
-  "/planos-de-associacao/010-freedom",
-  "/planos-de-associacao/030-smart",
-  "/planos-de-associacao/040-family",
-  "/planos-de-associacao/050-corporate",
-  "/planos-de-associacao/060-adventure",
-  "/planos-de-associacao/070-explorer",
-  "/planos-de-associacao/100-pioneer",
-  "/planos-de-associacao/plano-300-staff"
+  "/parceiros-institucionais/jornada-cientifica-de-montanhismo"
  ],
  "seo_sem_meta_description": [
   "/conteudo-geral/a-aventura-de-viver",
@@ -797,14 +794,6 @@
   "/historico-de-atividades/was-realiza-primeiro-adventure-crossroads-em-parceria-com-adventure-sports-fair-em-sao-paulo",
   "/historico-de-atividades/xi-adventure-crossroads-refletindo-sobre-o-encontro-inspirador-entre-aventura-e-conhecimento",
   "/historico-de-atividades/xiii-adventure-crossroads-aconteceu-no-ultimo-fim-de-semana-em-curitiba",
-  "/parceiros-institucionais/jornada-cientifica-de-montanhismo",
-  "/planos-de-associacao/010-freedom",
-  "/planos-de-associacao/030-smart",
-  "/planos-de-associacao/040-family",
-  "/planos-de-associacao/050-corporate",
-  "/planos-de-associacao/060-adventure",
-  "/planos-de-associacao/070-explorer",
-  "/planos-de-associacao/100-pioneer",
-  "/planos-de-associacao/plano-300-staff"
+  "/parceiros-institucionais/jornada-cientifica-de-montanhismo"
  ]
 }
