@@ -1,12 +1,16 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 831 erros: 0
-lista: 141; faltam: 6
-ok 20171126_Angkor_Wat_4712_DxO-a316dff9 (1920, 1272)
-ok Amphitheatre_Drakensberg-9cfda259 (1920, 1280)
-ok Grinnell_Glacier_Overlook_at_Glacier_National_Park__MT__DSC_-7aa89b71 (1920, 1280)
-ok Lost_City_Ruins-bf45afe6 (1920, 1077)
-ok Nevado_Piramide_de_Garcilaso_desde_la_laguna_Par_n-162e7c0f (1920, 1440)
-ok View_of_sea_from_Titov_Island__Ha_Long_Bay__Vietnam__2024012-b25bc2ab (1920, 1282)
-novas: 6 prontas: 837 erros: 0
+novas: 0 prontas: 837 erros: 0
+lista: 151; faltam: 10
+ok 205_-_Vall_e_de_Colca_-_Panorama_-_Juin_2010_-_10-144a2673 (1920, 704)
+ok Cotopaxi_National_Park_Cotopaxi_seen_from_the_trail_around_L-e746afdd (1920, 1259)
+ok Dragon_blood_tree_forest__Socotra__Yemen-9bfa6220 (1920, 931)
+ok Erg_Chebbi_sunset-78397d0b (1920, 1281)
+ok North_face_of_Ben_Nevis-e58b35bf (1920, 1440)
+ok Pangong_Lake__Ladakh__India_05-b29c844e (1920, 1080)
+ok Restos_de_la_Catedral_de_San_Pablo__Macao__2013-08-08__DD_02-e05be17c (1920, 1207)
+ok Roussanou_Monastery__Meteora-911289a6 (1920, 1280)
+ok Simien_Mountains_Landscape__Ethiopia__2462794039_-30eb4750 (1920, 1277)
+ok Spirit_Island_on_Maligne_Lake1-2b4b58b8 (1920, 1187)
+novas: 10 prontas: 847 erros: 0
