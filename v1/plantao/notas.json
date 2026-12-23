@@ -135,11 +135,7 @@
      ],
      "alt": "Image d’illustration du parc national d’Amboseli, au Kenya"
     }
-   },
-   "img": "b116be9160",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kilimanjaro_from_Amboseli.jpg/1920px-Kilimanjaro_from_Amboseli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Sergey Pesterev, Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "8cb060c64d",
@@ -1012,7 +1008,11 @@
      ],
      "alt": "Image d’illustration : l’Everest"
     }
-   }
+   },
+   "img": "98fc9243c5",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
   },
   {
    "id": "c2511438a5",
@@ -1773,11 +1773,7 @@
       "Le résultat confirme que les poissons perçoivent bien plus qu’on ne le pensait sur ceux qui entrent dans leur milieu."
      ]
     }
-   },
-   "img": "5f1627b64b",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg/1920px-Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "W.Strickling, Wikimedia Commons, CC BY-SA 4.0"
+   }
   },
   {
    "id": "f6aa6395ef",
