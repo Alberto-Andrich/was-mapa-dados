@@ -19,6 +19,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 51 | Baixa | 22/12 20h47 | Painel escuro da WAS com os números do Analytics, depois do lançamento | Sim ou não |
 | 54 | Alta | 23/12 | Cloudflare: ligar as opções contra robôs no painel, antes de 31/12 | No computador, com passo a passo (CHECKLIST-ATE-31-12.md, A2) |
 | 55 | Alta | 23/12 08h55 | Apoio e doações: a WAS tem conta bancária ativa no CNPJ, com chave Pix? (para receber já em 31/12). Nunca pedir senha nem número de conta no chat nem gravar aqui | Sim ou não |
+| 56 | Alta | 23/12 09h50 | As páginas dizem "Pautado e revisado pelo Conselho Editorial. Redigido com IA". Alguém do Conselho lê cada página? Se não, mudar para uma frase exata antes do lançamento (sugestão: "Pauta do Conselho Editorial. Redigido com IA, com fontes citadas") | Qual frase usar |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 
