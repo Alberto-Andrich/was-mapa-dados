@@ -336,7 +336,7 @@ CONF = {}
 try: CONF = json.load(open(P('v1/alerta/conflitos.json'))).get('paises', {})
 except Exception: pass
 REV, REVM = [], []
-RASC = {k for k, v in MOT['p'].items() if v.get('c') == '2026-12-18'}
+RASC = {k for k, v in MOT['p'].items() if v.get('r')}
 for c, a in sorted(AV.items()):
     eua, uk = a.get('eua'), a.get('uk')
     g = 3 if MAXN.get(c) == 4 or (eua and eua[0] == 4) or (uk and uk[0] == 4) else 2

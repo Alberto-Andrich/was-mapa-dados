@@ -8,3 +8,5 @@
 - [ ] Obrigatórios que restam: testes do portal por amostragem (4 línguas, 2 temas, celular), opções contra robôs no painel do Cloudflare, última publicação em 31/12.
 - [ ] Instagram 24/12: mensagem de Natal com foto dele.
 Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_element_settings_tool, chave "code" (static_text), sem o Designer.
+- [x] 23/12 08h05, Alerta WAS com MOTIVO: todo aviso de viagem diz por quê (título e começo do texto, 4 línguas). Textos em ferramentas/alerta/motivos.py -> v1/alerta/motivos.json; o gerador completa sozinho com o que a fonte dos EUA disser ("due to ...") e põe em revisao.json (motivos_a_revisar) país novo, motivo novo ou fonte alterada depois da nossa leitura. Não precisou de script nem de publicação no Webflow. Os 23 textos de nível máximo pesquisados em 18/12 entraram no detalhe; seguem com o rótulo "Texto automático" até o Alberto revisar.
+- Corrigido junto: Reino Unido "só o essencial" para o país inteiro (Cuba, Eritreia, Coreia do Norte...) aparecia como "partes do país"; Palestina passou ao nível máximo (Gaza é nível 4 nos EUA).
