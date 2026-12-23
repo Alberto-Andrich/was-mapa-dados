@@ -304,3 +304,9 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e114 · Vale de Qadisha (LB), 2026-12-23
 - Item `6b2bd71d88dfde87fceb684c`, slug `qadisha-valley`, fila `e114-libano.json`, alerta `lb`, atlas-rascunho. Foto `A_mystical_canyon_of_Qadisha_(Holy)_Valley_in_northern_Lebanon.jpg`, Vyacheslav Argenberg, CC BY 4.0; chave `A_mystical_canyon_of_Qadisha__Holy__Valley_in_northern_Leban-8908e54a`.
+
+## e117 · Gobi Gurvansaikhan (MN), 2026-12-23
+- Item `6b2bd88874cd73fe4b0dbed0`, slug `gobi-gurvansaikhan-national-park`, fila `e117-mongolia.json`, alerta `mn`, atlas-rascunho. Foto `Khongoryn_Els_05.jpg`, Bernard Gagnon, CC0; chave `Khongoryn_Els_05-bfc7a0e6`.
+
+## e118 · Phnom Kulen (KH), 2026-12-23
+- Item `6b2bd88874cd73fe4b0dbed5`, slug `phnom-kulen`, fila `e118-camboja.json`, alerta `kh`, atlas-rascunho. Foto `Phnom_Kulen,_Cambodia_(2211417201).jpg`, yeowatzup, CC BY 2.0; chave `Phnom_Kulen__Cambodia__2211417201_-980d7e46`.
