@@ -85,7 +85,8 @@
     }
     function pr(sel, x) { return r(sel, x, x); }
     var st = document.createElement('style'); st.id = 'er-css';
-    st.textContent =
+    var UNE = 'html:has(#was-emergencia):not(#er_a):not(#er_b):not(#er_c):not(#er_d):not(#er_e):not(#er_f):not(#er_g)', UNC = 'html[data-tema="claro"]:has(#was-emergencia):not(#er_a):not(#er_b):not(#er_c):not(#er_d):not(#er_e):not(#er_f):not(#er_g)'; /* título, abertura e conteúdo num painel só */
+    st.textContent = '@media screen{' + UNE + ' header.pg-avex-section,' + UNE + ' section.dw-section,' + UNE + ' #was-emergencia,' + UNE + ' body{background:#0d1117!important;border:0!important}' + UNC + ' header.pg-avex-section,' + UNC + ' section.dw-section,' + UNC + ' #was-emergencia,' + UNC + ' body{background:#e9e4d8!important;border:0!important}' + UNE + ' #was-emergencia section{background:transparent!important}' + UNE + ' section.dw-section{padding-bottom:0!important}' + UNE + ' #was-emergencia{padding-top:12px!important}}' +
       r('', 'display:block;background:#0d1117!important;color:#e6edf3!important;padding:48px 0 56px;font-family:Lato,system-ui,sans-serif;font-size:17px;line-height:1.55;overflow-wrap:break-word', 'background:#e9e4d8!important;color:#1a1d21!important') +
       r(' *', 'box-sizing:border-box') + r(' [hidden]', 'display:none!important') +
       r(' .er', 'max-width:1472px;margin:0 auto;padding:0 16px') +
@@ -200,7 +201,8 @@
   function fichaHtml(k, c, velha, pedido) {
     var nm = tx(c.nome) || k.toUpperCase(), g = tel(c.geral).length;
     var forte = g && !['policia', 'ambulancia', 'bombeiros'].some(function (f) { return tel(c[f]).length; });
-    var ordem = g ? ['geral', 'policia', 'ambulancia', 'bombeiros'] : ['policia', 'ambulancia', 'bombeiros', 'geral'];
+    var tres = tel(c.policia).length && tel(c.ambulancia).length && tel(c.bombeiros).length; /* sem número geral, mas com os três: não há geral, e o quadro vazio confundia */
+    var ordem = g ? ['geral', 'policia', 'ambulancia', 'bombeiros'] : tres ? ['policia', 'ambulancia', 'bombeiros'] : ['policia', 'ambulancia', 'bombeiros', 'geral'];
     return '<div class="er-hd">' + band(k, 'er-b2') + '<h2 class="er-h" tabindex="-1">' + esc(nm) + '</h2></div>' +
       (velha ? '<div class="er-vl" role="alert"><p><b>' + esc(T(X.velha)).replace('%d', dt(velha)) + (pedido ? ' ' + esc(T(X.outra)).replace('%p', esc(nm)) : '') + '</b></p><button type="button" class="er-bt er-gd" data-denovo>' + esc(T(X.denovo)) + '</button></div>' : '') +
       '<div class="er-g">' + ordem.concat(['resgate_montanha', 'resgate_mar']).map(function (f) { return cartao(f, c, f === 'geral' && forte); }).join('') + '</div>' +
@@ -338,15 +340,22 @@
     var gs = q('.er-gs'); gs.innerHTML = '<p class="er-m">' + esc(T(X.carga)) + '</p>';
     jget('guias').then(function (g) { G = g; guias(); dadosEstruturados(); }).catch(function () { erro(gs, carregaGuias); });
   }
+  function icone() { /* boia de resgate no lugar do ícone herdado */
+    var i = document.querySelector('.ds-head-icon'); if (!i) return;
+    i.removeAttribute('srcset'); i.alt = '';
+    i.src = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="24"/><circle cx="32" cy="32" r="10"/><path d="M25 9.500l2.500 13M39 9.500l-2.500 13M25 54.500l2.500-13M39 54.500l-2.500-13M9.500 25l13 2.500M9.500 39l13-2.500M54.500 25l-13 2.500M54.500 39l-13-2.500"/></svg>');
+  }
   function iniciar() {
-    el = document.getElementById('was-emergencia'); if (!el) return;
+    el = document.getElementById('was-emergencia') || document.querySelector('[data-recordes="pagina"]'); if (!el) return;
+    el.id = 'was-emergencia'; el.removeAttribute('data-recordes');
     var dl = LG.indexOf(el.getAttribute('data-lang')), m = path.match(/^\/(en|es|fr)(\/|$)/);
     L = dl >= 0 ? dl : m ? LG.indexOf(m[1]) : 0; PRE = L ? '/' + LG[L] : ''; LOC = ['pt-BR', 'en-GB', 'es-ES', 'fr-FR'][L];
     el.setAttribute('lang', ['pt-BR', 'en', 'es', 'fr'][L]);
     css();
     /* H1 único: se a página do Webflow já tem um H1, o título daqui vira H2 */
-    var h = document.querySelector('h1') && !el.contains(document.querySelector('h1')) ? 'h2' : 'h1';
-    el.innerHTML = '<div class="er"><p class="er-k">' + esc(T(X.kick)) + '</p><' + h + ' class="er-t">' + esc(T(X.h1)) + '</' + h + '><p class="er-in">' + esc(T(X.intro)) + '</p>' +
+    var h0 = document.querySelector('h1'), fora = h0 && !el.contains(h0); /* 1.0.1: com o H1 e a abertura já na página, não repete */
+    if (fora) icone();
+    el.innerHTML = '<div class="er">' + (fora ? '' : '<p class="er-k">' + esc(T(X.kick)) + '</p><h1 class="er-t">' + esc(T(X.h1)) + '</h1><p class="er-in">' + esc(T(X.intro)) + '</p>') +
       '<div class="er-av" role="note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 7v6M12 16.8v.2"/></svg><p>' + esc(T(X.aviso)) + '</p></div>' +
       '<div class="er-busca" hidden><h2 class="er-h">' + esc(T(X.pais)) + '</h2><div class="er-q"><label for="er-in">' + esc(T(X.busca)) + '</label><div class="er-cx">' +
       '<input id="er-in" type="text" role="combobox" autocomplete="off" autocapitalize="off" spellcheck="false" aria-expanded="false" aria-controls="er-ls" aria-autocomplete="list" aria-describedby="er-dc">' +

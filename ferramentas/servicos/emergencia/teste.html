@@ -18,4 +18,4 @@ var f=window.fetch;window.fetch=function(a,b){a=String(a);
 if(falha&&/paises\.json$/.test(a))return Promise.reject(new Error('sem internet (teste)'));
 if(/guias\.json$/.test(a))a='guias.json';else if(real&&/paises\.json$/.test(a))a='paises.json';return f.call(window,a,b);};})();
 </script>
-<script src="emergencia-1.0.0.js"></script></body></html>
+<script src="emergencia-1.0.1.js"></script></body></html>

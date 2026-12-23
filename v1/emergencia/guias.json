@@ -1,0 +1,424 @@
+{
+ "versao": "1.0.0",
+ "conferido": "2026-10-30",
+ "guias": [
+  {
+   "id": "ligar",
+   "titulo": {
+    "pt": "O que dizer ao ligar",
+    "en": "What to say when you call",
+    "es": "Qué decir al llamar",
+    "fr": "Que dire quand vous appelez"
+   },
+   "resumo": {
+    "pt": "Quatro respostas prontas: onde, o que houve, quantas pessoas e o seu contato.",
+    "en": "Have four answers ready: where, what happened, how many people and how to reach you.",
+    "es": "Cuatro respuestas listas: dónde, qué pasó, cuántas personas y tu contacto.",
+    "fr": "Quatre réponses prêtes : où, ce qui s’est passé, combien de personnes et votre contact."
+   },
+   "itens": [
+    {
+     "pt": "Onde: comece pelo lugar exato. Diga cidade, rua ou trilha, um ponto de referência e, se puder, as coordenadas do celular. Se você não está no local, avise.",
+     "en": "Where: start with the exact place. Give the town, street or trail, a landmark and, if you can, the coordinates from your phone. If you are not at the scene, say so.",
+     "es": "Dónde: empieza por el lugar exacto. Di la ciudad, la calle o el sendero, un punto de referencia y, si puedes, las coordenadas del móvil. Si no estás en el lugar, avísalo.",
+     "fr": "Où : commencez par le lieu exact. Donnez la ville, la rue ou le sentier, un point de repère et, si possible, les coordonnées du téléphone. Si vous n’êtes pas sur place, dites-le."
+    },
+    {
+     "pt": "O que houve: queda, incêndio, agressão, pessoa perdida. Uma frase curta basta; o atendente pergunta o resto.",
+     "en": "What happened: a fall, a fire, an assault, a missing person. One short sentence is enough; the operator will ask for the rest.",
+     "es": "Qué pasó: una caída, un incendio, una agresión, una persona perdida. Basta una frase corta; el operador preguntará lo demás.",
+     "fr": "Ce qui s’est passé : chute, incendie, agression, personne disparue. Une phrase courte suffit ; l’opérateur demandera le reste."
+    },
+    {
+     "pt": "Quantas pessoas: diga quantas estão feridas ou em perigo. Na montanha, conte também como estão o tempo e a visibilidade, porque o voo do helicóptero depende disso.",
+     "en": "How many people: say how many are hurt or in danger. In the mountains, describe the weather and visibility too, because they decide whether a helicopter can fly.",
+     "es": "Cuántas personas: di cuántas están heridas o en peligro. En la montaña, cuenta también cómo están el tiempo y la visibilidad, porque de eso depende que vuele el helicóptero.",
+     "fr": "Combien de personnes : dites combien sont blessées ou en danger. En montagne, décrivez aussi la météo et la visibilité, car le vol de l’hélicoptère en dépend."
+    },
+    {
+     "pt": "Contato: dê seu nome e o número do telefone, com o código do país. Depois deixe a linha livre, porque podem ligar de volta.",
+     "en": "Contact: give your name and phone number, with the country code. Then keep the line free, because they may call you back.",
+     "es": "Contacto: da tu nombre y tu número de teléfono, con el código del país. Después deja la línea libre, porque pueden devolverte la llamada.",
+     "fr": "Contact : donnez votre nom et votre numéro, avec l’indicatif du pays. Laissez ensuite la ligne libre, car on peut vous rappeler."
+    },
+    {
+     "pt": "Se a situação mudar, ligue outra vez. Se ligou por engano, não desligue: explique que está tudo bem.",
+     "en": "If things change, call again. If you called by mistake, do not hang up: explain that everything is fine.",
+     "es": "Si la situación cambia, vuelve a llamar. Si llamaste por error, no cuelgues: explica que todo está bien.",
+     "fr": "Si la situation change, rappelez. En cas d’appel par erreur, ne raccrochez pas : expliquez que tout va bien."
+    }
+   ],
+   "alerta": [
+    {
+     "pt": "Só desligue quando o atendente disser que pode.",
+     "en": "Hang up only when the operator tells you to.",
+     "es": "Cuelga solo cuando el operador te lo indique.",
+     "fr": "Ne raccrochez que lorsque l’opérateur vous le dit."
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "112.be (Bélgica / Belgium)",
+     "url": "https://112.be/en/how-call/how-call-112",
+     "conferido": "2026-12-23"
+    },
+    {
+     "nome": "oesterreich.gv.at (Áustria / Austria)",
+     "url": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500327",
+     "conferido": "2026-12-23"
+    },
+    {
+     "nome": "EENA: 112",
+     "url": "https://eena.org/about-112/whats-112-all-about/",
+     "conferido": "2026-12-23"
+    }
+   ],
+   "conferido": "2026-12-23"
+  },
+  {
+   "id": "sinais",
+   "titulo": {
+    "pt": "Sinais de socorro",
+    "en": "Distress signals",
+    "es": "Señales de socorro",
+    "fr": "Signaux de détresse"
+   },
+   "resumo": {
+    "pt": "Sem telefone, ainda dá para pedir ajuda na montanha, para uma aeronave e no mar.",
+    "en": "Without a phone you can still call for help in the mountains, to an aircraft and at sea.",
+    "es": "Sin teléfono, aún puedes pedir ayuda en la montaña, a una aeronave y en el mar.",
+    "fr": "Sans téléphone, on peut encore demander de l’aide en montagne, à un aéronef et en mer."
+   },
+   "itens": [
+    {
+     "pt": "Na montanha: faça 6 sinais em um minuto, um a cada 10 segundos, com apito, lanterna ou voz. Pare um minuto e repita. A resposta de quem ouviu são 3 sinais por minuto.",
+     "en": "In the mountains: give 6 signals in one minute, one every 10 seconds, with a whistle, torch or your voice. Pause for a minute and repeat. The reply from anyone who hears you is 3 signals a minute.",
+     "es": "En la montaña: haz 6 señales en un minuto, una cada 10 segundos, con silbato, linterna o voz. Para un minuto y repite. Quien te oye responde con 3 señales por minuto.",
+     "fr": "En montagne : émettez 6 signaux en une minute, un toutes les 10 secondes, au sifflet, à la lampe ou à la voix. Faites une pause d’une minute, puis recommencez. La réponse est de 3 signaux par minute."
+    },
+    {
+     "pt": "Para um helicóptero, use o corpo. Os dois braços para o alto formam um Y: sim, preciso de ajuda. Um braço para o alto e o outro para baixo lembram um N: não preciso.",
+     "en": "For a helicopter, use your body. Both arms raised make a Y: yes, I need help. One arm up and the other down suggest an N: no, I do not.",
+     "es": "Para un helicóptero, usa el cuerpo. Los dos brazos en alto forman una Y: sí, necesito ayuda. Un brazo arriba y el otro abajo recuerdan una N: no la necesito.",
+     "fr": "Pour un hélicoptère, servez-vous de votre corps. Les deux bras levés forment un Y : oui, j’ai besoin d’aide. Un bras levé et l’autre baissé évoquent un N : non, pas besoin."
+    },
+    {
+     "pt": "Para um avião, desenhe letras grandes no chão, com algo que contraste com o fundo: V pede ajuda, X pede ajuda médica, Y é sim, N é não. Uma seta mostra para onde você vai.",
+     "en": "For a plane, lay out large letters on the ground with something that stands out: V asks for help, X asks for medical help, Y is yes, N is no. An arrow shows which way you are going.",
+     "es": "Para un avión, forma letras grandes en el suelo con algo que contraste: V pide ayuda, X pide ayuda médica, Y es sí, N es no. Una flecha muestra hacia dónde vas.",
+     "fr": "Pour un avion, tracez de grandes lettres au sol avec un matériau qui contraste : V demande de l’aide, X une aide médicale, Y veut dire oui, N non. Une flèche indique votre direction."
+    },
+    {
+     "pt": "Antes de o helicóptero chegar perto, prenda mochilas, roupas e tudo o que possa voar.",
+     "en": "Before the helicopter gets close, secure packs, clothing and anything that could blow away.",
+     "es": "Antes de que el helicóptero se acerque, sujeta mochilas, ropa y todo lo que pueda volar.",
+     "fr": "Avant que l’hélicoptère n’approche, attachez sacs, vêtements et tout ce qui pourrait s’envoler."
+    },
+    {
+     "pt": "No mar: ponha o rádio VHF no canal 16 e diga “Mayday” três vezes, “this is” e o nome do barco três vezes. Repita “Mayday” e o nome. Depois informe posição, problema, ajuda necessária e número de pessoas a bordo, e termine com “over”.",
+     "en": "At sea: set the VHF radio to channel 16 and say “Mayday” three times, “this is” and the boat’s name three times. Repeat “Mayday” and the name. Then give your position, the problem, the help you need and the number of people on board, and end with “over”.",
+     "es": "En el mar: pon la radio VHF en el canal 16 y di “Mayday” tres veces, “this is” y el nombre del barco tres veces. Repite “Mayday” y el nombre. Luego da la posición, el problema, la ayuda que necesitas y cuántas personas hay a bordo, y termina con “over”.",
+     "fr": "En mer : réglez la radio VHF sur le canal 16 et dites « Mayday » trois fois, « this is » et le nom du bateau trois fois. Répétez « Mayday » et le nom. Donnez ensuite la position, le problème, l’aide nécessaire et le nombre de personnes à bord, puis terminez par « over »."
+    },
+    {
+     "pt": "Sem resposta, repita a chamada. Se não há risco de vida, a palavra é “Pan-Pan”, não “Mayday”.",
+     "en": "If nobody answers, repeat the call. If no life is at risk, the words are “Pan-Pan”, not “Mayday”.",
+     "es": "Si nadie responde, repite la llamada. Si no hay peligro de muerte, se dice “Pan-Pan”, no “Mayday”.",
+     "fr": "Sans réponse, répétez l’appel. Si aucune vie n’est en danger, on dit « Pan-Pan », et non « Mayday »."
+    }
+   ],
+   "alerta": [
+    {
+     "pt": "Use sinais de socorro só em perigo real. Nos Estados Unidos, um Mayday falso é crime.",
+     "en": "Use distress signals only in real danger. In the United States, a false Mayday is a crime.",
+     "es": "Usa señales de socorro solo en peligro real. En Estados Unidos, un Mayday falso es delito.",
+     "fr": "N’utilisez ces signaux qu’en cas de danger réel. Aux États-Unis, un faux Mayday est un délit pénal."
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Deutscher Alpenverein (DAV)",
+     "url": "https://www.alpenverein.de/files/BBS_tippinfos_10240.pdf",
+     "conferido": "2026-12-23"
+    },
+    {
+     "nome": "oesterreich.gv.at (Áustria / Austria)",
+     "url": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500327",
+     "conferido": "2026-12-23"
+    },
+    {
+     "nome": "GOV.UK: Life Saving Signals (PDF)",
+     "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/1035412/Life_Saving_Signals.pdf",
+     "conferido": "2026-12-23"
+    },
+    {
+     "nome": "US Coast Guard Navigation Center",
+     "url": "https://navcen.uscg.gov/node/210",
+     "conferido": "2026-12-23"
+    },
+    {
+     "nome": "National Safe Boating Council / USCG (PDF)",
+     "url": "https://www.safeboatingcouncil.org/wp-content/uploads/2021/01/vhf-national-safe-boating-council-uscg-brochure-web.pdf",
+     "conferido": "2026-12-23"
+    },
+    {
+     "nome": "The Great Outdoors: Signals",
+     "url": "https://www.pressreader.com/uk/the-great-outdoors-uk/20220301/282574496433619",
+     "conferido": "2026-12-23"
+    }
+   ],
+   "conferido": "2026-12-23"
+  },
+  {
+   "id": "satelite",
+   "titulo": {
+    "pt": "Sinalizador e satélite",
+    "en": "Beacons and satellite",
+    "es": "Balizas y satélite",
+    "fr": "Balises et satellite"
+   },
+   "resumo": {
+    "pt": "O que cada aparelho faz, e os países em que ele pode dar problema com a lei.",
+    "en": "What each device does, and the countries where it can get you into legal trouble.",
+    "es": "Qué hace cada aparato y en qué países puede traerte problemas legales.",
+    "fr": "Ce que fait chaque appareil, et les pays où il peut poser un problème légal."
+   },
+   "itens": [
+    {
+     "pt": "Sinalizador pessoal (PLB): você aciona à mão e ele manda um pedido de socorro em 406 MHz, por satélite, às autoridades de busca e resgate. Registre o aparelho antes da viagem: é o registro que diz quem você é.",
+     "en": "Personal locator beacon (PLB): you switch it on by hand and it sends a distress alert on 406 MHz, by satellite, to search and rescue authorities. Register it before the trip: the registration tells them who you are.",
+     "es": "Baliza personal (PLB): la activas a mano y envía una alerta en 406 MHz, por satélite, a las autoridades de búsqueda y rescate. Regístrala antes del viaje: el registro les dice quién eres.",
+     "fr": "Balise personnelle (PLB) : vous la déclenchez à la main et elle envoie une alerte sur 406 MHz, par satellite, aux autorités de recherche et de sauvetage. Enregistrez-la avant le départ : c’est ce qui permet de vous identifier."
+    },
+    {
+     "pt": "Comunicador por satélite: antes de comprar ou alugar, pergunte se ele funciona no seu destino, se exige plano ativo, se recebe mensagens além de enviar e quem atende o botão SOS.",
+     "en": "Satellite communicator: before you buy or rent one, ask whether it works at your destination, whether it needs an active plan, whether it receives messages as well as sending them, and who answers the SOS button.",
+     "es": "Comunicador por satélite: antes de comprarlo o alquilarlo, pregunta si funciona en tu destino, si exige un plan activo, si recibe mensajes además de enviarlos y quién atiende el botón SOS.",
+     "fr": "Communicateur par satellite : avant d’acheter ou de louer, demandez s’il fonctionne à destination, s’il exige un abonnement actif, s’il reçoit aussi des messages et qui répond au bouton SOS."
+    },
+    {
+     "pt": "SOS do celular por satélite: no iPhone 14 ou mais novo, serve para mandar texto à emergência quando não há rede. É preciso estar ao ar livre, com céu aberto, e só funciona em alguns países. Tente ligar primeiro. Em outras marcas, veja a lista do fabricante.",
+     "en": "Phone SOS via satellite: on iPhone 14 or later, it lets you text emergency services when there is no network. You need to be outdoors with a clear view of the sky, and it works only in some countries. Try calling first. For other brands, check the maker’s list.",
+     "es": "SOS del móvil por satélite: en el iPhone 14 o posterior, sirve para escribir a emergencias cuando no hay red. Hay que estar al aire libre, con el cielo despejado de obstáculos, y solo funciona en algunos países. Intenta llamar primero. En otras marcas, mira la lista del fabricante.",
+     "fr": "SOS par satellite du téléphone : sur iPhone 14 ou plus récent, il permet d’écrire aux secours sans réseau. Il faut être dehors, avec une vue dégagée du ciel, et il ne marche que dans certains pays. Essayez d’abord d’appeler. Pour les autres marques, voyez la liste du fabricant."
+    },
+    {
+     "pt": "Na Índia, ter ou usar telefone por satélite sem licença é ilegal, mesmo em conexão. O governo britânico avisa que a regra pode valer também para GPS de mão ou de bicicleta.",
+     "en": "In India, having or using a satellite phone without a licence is illegal, even in transit. The UK government warns that the rule may also cover handheld or cycling GPS units.",
+     "es": "En India, tener o usar un teléfono por satélite sin licencia es ilegal, incluso en tránsito. El Gobierno británico avisa de que la norma puede incluir los GPS de mano o de bicicleta.",
+     "fr": "En Inde, posséder ou utiliser un téléphone satellite sans licence est illégal, même en transit. Le gouvernement britannique prévient que la règle peut aussi viser les GPS de randonnée ou de vélo."
+    },
+    {
+     "pt": "Uma lista da OSAC, do governo dos EUA, cita restrições ou licença também em Bangladesh, Chade, China, Coreia do Norte, Cuba, Etiópia, Mianmar, Rússia, Sri Lanka, Sudão e Turcomenistão. Ela não traz data e não é completa: pergunte à embaixada do destino antes de levar o aparelho.",
+     "en": "A list by OSAC, a US government body, also mentions restrictions or licences in Bangladesh, Chad, China, Cuba, Ethiopia, Myanmar, North Korea, Russia, Sri Lanka, Sudan and Turkmenistan. It is undated and not complete: ask the embassy of your destination before you pack the device.",
+     "es": "Una lista de OSAC, del Gobierno de EE. UU., cita restricciones o licencias también en Bangladés, Chad, China, Corea del Norte, Cuba, Etiopía, Myanmar, Rusia, Sri Lanka, Sudán y Turkmenistán. No lleva fecha ni es completa: pregunta a la embajada del destino antes de llevar el aparato.",
+     "fr": "Une liste de l’OSAC, organisme du gouvernement américain, cite aussi des restrictions ou des licences au Bangladesh, en Birmanie, en Chine, en Corée du Nord, à Cuba, en Éthiopie, en Russie, au Soudan, au Sri Lanka, au Tchad et au Turkménistan. Elle n’est ni datée ni complète : interrogez l’ambassade du pays avant d’emporter l’appareil."
+    }
+   ],
+   "alerta": [
+    {
+     "pt": "Acione o sinalizador ou o SOS só em perigo grave e imediato. Se foi sem querer, avise logo o serviço de resgate.",
+     "en": "Trigger a beacon or SOS only in grave and immediate danger. If it was an accident, tell the rescue service at once.",
+     "es": "Activa la baliza o el SOS solo en peligro grave e inmediato. Si fue sin querer, avisa enseguida al servicio de rescate.",
+     "fr": "Ne déclenchez la balise ou le SOS qu’en cas de danger grave et immédiat. Si c’est une erreur, prévenez aussitôt les secours."
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "NOAA SARSAT: 406 MHz beacons",
+     "url": "https://www.sarsat.noaa.gov/emergency-406-beacons/",
+     "conferido": "2026-12-20"
+    },
+    {
+     "nome": "Apple: Emergency SOS via satellite",
+     "url": "https://support.apple.com/en-euro/101573",
+     "conferido": "2026-12-22"
+    },
+    {
+     "nome": "GOV.UK: India, safety and security",
+     "url": "https://www.gov.uk/foreign-travel-advice/india/safety-and-security",
+     "conferido": "2026-12-22"
+    },
+    {
+     "nome": "OSAC: satellite phones",
+     "url": "https://www.osac.gov/Content/Report/1a7f1fde-f79c-431e-b567-15f4ae87b64b",
+     "conferido": null
+    }
+   ],
+   "conferido": "2026-12-20"
+  },
+  {
+   "id": "seguro",
+   "titulo": {
+    "pt": "Seguro com resgate e remoção",
+    "en": "Insurance with rescue and evacuation",
+    "es": "Seguro con rescate y evacuación",
+    "fr": "Assurance avec secours et évacuation"
+   },
+   "resumo": {
+    "pt": "As perguntas para fazer antes de contratar, com a resposta por escrito.",
+    "en": "The questions to ask before you buy, with the answers in writing.",
+    "es": "Las preguntas que hacer antes de contratar, con la respuesta por escrito.",
+    "fr": "Les questions à poser avant de souscrire, avec une réponse écrite."
+   },
+   "itens": [
+    {
+     "pt": "O resgate está incluído? Pergunte por busca, resgate em montanha ou no mar e helicóptero, e qual é o valor máximo de cada um.",
+     "en": "Is rescue included? Ask about search, mountain or sea rescue and helicopters, and the maximum amount for each.",
+     "es": "¿Está incluido el rescate? Pregunta por búsqueda, rescate en montaña o en el mar y helicóptero, y cuál es el importe máximo de cada uno.",
+     "fr": "Les secours sont-ils inclus ? Demandez pour la recherche, le secours en montagne ou en mer et l’hélicoptère, avec le plafond de chacun."
+    },
+    {
+     "pt": "A remoção está incluída? Confira a ambulância, a transferência para outro hospital e a volta para casa por motivo médico, que muitas vezes são cobradas à parte.",
+     "en": "Is evacuation included? Check ambulances, transfer to another hospital and medical travel home, which are often charged separately.",
+     "es": "¿Está incluida la evacuación? Comprueba la ambulancia, el traslado a otro hospital y el regreso a casa por motivo médico, que a menudo se cobran aparte.",
+     "fr": "L’évacuation est-elle incluse ? Vérifiez l’ambulance, le transfert vers un autre hôpital et le retour médical chez vous, souvent facturés à part."
+    },
+    {
+     "pt": "Sua atividade está coberta? Diga o nome de cada uma e pergunte por limites de altitude, de profundidade e por exigência de guia.",
+     "en": "Is your activity covered? Name each one and ask about altitude and depth limits and whether a guide is required.",
+     "es": "¿Está cubierta tu actividad? Nombra cada una y pregunta por límites de altitud y de profundidad y si exigen guía.",
+     "fr": "Votre activité est-elle couverte ? Citez chacune et demandez s’il y a des limites d’altitude ou de profondeur, ou un guide obligatoire."
+    },
+    {
+     "pt": "Quem aciona o resgate? Pergunte se a seguradora precisa autorizar antes, se paga direto ou só reembolsa, e guarde o telefone de 24 horas.",
+     "en": "Who calls the rescue? Ask whether the insurer must approve it first, whether it pays directly or only refunds you, and save its 24-hour phone number.",
+     "es": "¿Quién activa el rescate? Pregunta si la aseguradora debe autorizarlo antes, si paga directamente o solo reembolsa, y guarda su teléfono de 24 horas.",
+     "fr": "Qui déclenche les secours ? Demandez si l’assureur doit donner son accord, s’il paie directement ou rembourse, et gardez son numéro joignable 24 heures sur 24."
+    },
+    {
+     "pt": "O que tira a cobertura? Pergunte por doença que você já tem, álcool e destinos que o governo manda evitar. Declare suas condições de saúde.",
+     "en": "What cancels the cover? Ask about conditions you already have, alcohol and destinations your government advises against. Declare your health conditions.",
+     "es": "¿Qué anula la cobertura? Pregunta por enfermedades previas, alcohol y destinos que tu gobierno desaconseja. Declara tus condiciones de salud.",
+     "fr": "Qu’est-ce qui annule la garantie ? Demandez pour les maladies déjà connues, l’alcool et les destinations déconseillées par votre gouvernement. Déclarez vos problèmes de santé."
+    },
+    {
+     "pt": "O cartão europeu de saúde (EHIC) e o britânico (GHIC) não substituem o seguro: não pagam resgate em montanha nem a volta para casa.",
+     "en": "The European (EHIC) and UK (GHIC) health cards do not replace insurance: they do not pay for mountain rescue or for getting you home.",
+     "es": "La tarjeta sanitaria europea (EHIC) y la británica (GHIC) no sustituyen al seguro: no pagan el rescate en montaña ni el regreso a casa.",
+     "fr": "La carte européenne d’assurance maladie (EHIC) et la carte britannique (GHIC) ne remplacent pas l’assurance : elles ne paient ni le secours en montagne ni le rapatriement."
+    }
+   ],
+   "alerta": [
+    {
+     "pt": "Em perigo, ligue primeiro para a emergência local. A seguradora vem depois.",
+     "en": "In danger, call the local emergency number first. The insurer comes after.",
+     "es": "En peligro, llama primero a la emergencia local. La aseguradora viene después.",
+     "fr": "En cas de danger, appelez d’abord les secours locaux. L’assureur vient ensuite."
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "GOV.UK: Foreign travel insurance",
+     "url": "https://www.gov.uk/guidance/foreign-travel-insurance",
+     "conferido": "2026-12-23"
+    },
+    {
+     "nome": "GOV.UK: Winter sports",
+     "url": "https://www.gov.uk/government/publications/winter-sports",
+     "conferido": "2026-12-23"
+    },
+    {
+     "nome": "NaTHNaC: Travel insurance",
+     "url": "https://travelhealthpro.org.uk/factsheet/10/travel-insurance",
+     "conferido": "2026-12-23"
+    }
+   ],
+   "conferido": "2026-12-23"
+  },
+  {
+   "id": "consulado",
+   "titulo": {
+    "pt": "Consulado e embaixada",
+    "en": "Consulates and embassies",
+    "es": "Consulado y embajada",
+    "fr": "Consulat et ambassade"
+   },
+   "resumo": {
+    "pt": "Como achar o seu, e quando vale a pena ligar.",
+    "en": "How to find yours, and when it is worth calling.",
+    "es": "Cómo encontrar el tuyo y cuándo conviene llamar.",
+    "fr": "Comment trouver le vôtre, et quand appeler."
+   },
+   "itens": [
+    {
+     "pt": "Brasil: na página do Itamaraty (gov.br/mre), abra “Embaixadas, consulados, missões” ou “Portal Consular”. Procure no site do posto o telefone de plantão, que é para emergências.",
+     "en": "Brazil: on the Foreign Ministry’s site (gov.br/mre), open “Embaixadas, consulados, missões” or “Portal Consular”. Look on the consulate’s own page for the “plantão” number, which is for emergencies.",
+     "es": "Brasil: en la página de Itamaraty (gov.br/mre), abre “Embaixadas, consulados, missões” o “Portal Consular”. Busca en la página del consulado el teléfono de guardia (“plantão”), que es para emergencias.",
+     "fr": "Brésil : sur le site du ministère des Affaires étrangères (gov.br/mre), ouvrez « Embaixadas, consulados, missões » ou « Portal Consular ». Cherchez sur la page du consulat le numéro de permanence (« plantão »), réservé aux urgences."
+    },
+    {
+     "pt": "Estados Unidos: procure a embaixada mais próxima em travel.state.gov. Se não conseguir falar com ela, ligue para +1 202-501-4444 do exterior ou 1-888-407-4747 dos EUA e do Canadá.",
+     "en": "United States: find the nearest embassy at travel.state.gov. If you cannot reach it, call +1 202-501-4444 from abroad or 1-888-407-4747 from the US and Canada.",
+     "es": "Estados Unidos: busca la embajada más cercana en travel.state.gov. Si no logras hablar con ella, llama al +1 202-501-4444 desde el extranjero o al 1-888-407-4747 desde EE. UU. y Canadá.",
+     "fr": "États-Unis : cherchez l’ambassade la plus proche sur travel.state.gov. Si elle ne répond pas, appelez le +1 202-501-4444 depuis l’étranger ou le 1-888-407-4747 depuis les États-Unis et le Canada."
+    },
+    {
+     "pt": "Reino Unido: procure embaixada, alto comissariado ou consulado em gov.uk. O atendimento de Londres funciona 24 horas: +44 20 7008 5000.",
+     "en": "United Kingdom: find an embassy, high commission or consulate at gov.uk. The London line is open 24 hours: +44 20 7008 5000.",
+     "es": "Reino Unido: busca embajada, alta comisión o consulado en gov.uk. La línea de Londres atiende las 24 horas: +44 20 7008 5000.",
+     "fr": "Royaume-Uni : cherchez une ambassade, un haut-commissariat ou un consulat sur gov.uk. La ligne de Londres répond 24 heures sur 24 : +44 20 7008 5000."
+    },
+    {
+     "pt": "União Europeia: se o seu país não tem embaixada nem consulado onde você está, fora da UE, peça ajuda ao de qualquer outro país do bloco. O site consular-protection.ec.europa.eu mostra quais existem.",
+     "en": "European Union: if your country has no embassy or consulate where you are, outside the EU, ask any other member state’s for help. The site consular-protection.ec.europa.eu shows which ones are there.",
+     "es": "Unión Europea: si tu país no tiene embajada ni consulado donde estás, fuera de la UE, pide ayuda a los de cualquier otro país miembro. La web consular-protection.ec.europa.eu muestra cuáles hay.",
+     "fr": "Union européenne : si votre pays n’a ni ambassade ni consulat là où vous êtes, hors de l’UE, adressez-vous à ceux d’un autre État membre. Le site consular-protection.ec.europa.eu indique lesquels sont présents."
+    },
+    {
+     "pt": "O consulado costuma ajudar com passaporte perdido, prisão, crime, acidente grave e aviso à família. O britânico, por exemplo, não paga hospital nem organiza a volta médica.",
+     "en": "A consulate can usually help with a lost passport, an arrest, a crime, a serious accident and contacting your family. The British one, for example, does not pay hospital bills or arrange medical travel home.",
+     "es": "El consulado suele ayudar con pasaporte perdido, detención, delito, accidente grave y aviso a la familia. El británico, por ejemplo, no paga el hospital ni organiza el regreso médico.",
+     "fr": "Un consulat aide en général en cas de passeport perdu, d’arrestation, de délit, d’accident grave et pour prévenir la famille. Le consulat britannique, par exemple, ne paie pas l’hôpital et n’organise pas le rapatriement médical."
+    },
+    {
+     "pt": "Antes de viajar, anote no papel o endereço e o telefone de plantão do seu consulado.",
+     "en": "Before you travel, write down on paper the address and emergency phone number of your consulate.",
+     "es": "Antes de viajar, anota en papel la dirección y el teléfono de guardia de tu consulado.",
+     "fr": "Avant de partir, notez sur papier l’adresse et le numéro d’urgence de votre consulat."
+    }
+   ],
+   "alerta": [
+    {
+     "pt": "O consulado não faz resgate. Em perigo, ligue primeiro para a emergência local.",
+     "en": "A consulate does not carry out rescues. In danger, call the local emergency number first.",
+     "es": "El consulado no hace rescates. En peligro, llama primero a la emergencia local.",
+     "fr": "Un consulat n’effectue pas de sauvetage. En cas de danger, appelez d’abord les secours locaux."
+    }
+   ],
+   "fontes": [
+    {
+     "nome": "Itamaraty (Brasil)",
+     "url": "https://www.gov.br/mre/pt-br/",
+     "conferido": "2026-12-23"
+    },
+    {
+     "nome": "U.S. Department of State: Help Abroad",
+     "url": "https://travel.state.gov/helpabroad",
+     "conferido": "2026-12-23"
+    },
+    {
+     "nome": "GOV.UK: Consular assistance",
+     "url": "https://www.gov.uk/guidance/consular-assistance-how-the-foreign-commonwealth-development-office-provides-support",
+     "conferido": "2026-12-23"
+    },
+    {
+     "nome": "GOV.UK: In hospital abroad",
+     "url": "https://gov.uk/guidance/in-hospital-abroad",
+     "conferido": "2026-12-23"
+    },
+    {
+     "nome": "European Commission: Consular protection",
+     "url": "https://commission.europa.eu/strategy-and-policy/policies/justice-and-fundamental-rights/eu-citizenship/consular-protection_en",
+     "conferido": "2026-10-30"
+    },
+    {
+     "nome": "EU: representation offices",
+     "url": "https://consular-protection.ec.europa.eu/representation-offices_en",
+     "conferido": "2026-10-30"
+    }
+   ],
+   "conferido": "2026-10-30"
+  }
+ ]
+}

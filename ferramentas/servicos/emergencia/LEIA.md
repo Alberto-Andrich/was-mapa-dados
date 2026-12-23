@@ -3,7 +3,7 @@
 Nada foi publicado. O `paises.json` desta pasta é parcial: 75 países da Ásia e da Oceania, os que a outra conta (lote 3) já tinha entregado em 23/12. Rodar `junta.py` de novo quando chegarem África, Europa e Américas.
 
 ## Arquivos
-- `emergencia-1.0.0.js`: a página inteira, dentro de `#was-emergencia`.
+- `emergencia-1.0.1.js`: a página inteira, dentro de `#was-emergencia`.
 - `guias.json`: 5 guias nas 4 línguas, com fontes e data de leitura de cada uma. A data do guia é a da fonte lida há mais tempo.
 - `junta.py`: junta e valida `ferramentas/destinos/conta2/emergencia/*.json` e grava `paises.json`.
 - `teste.html` e `exemplo/`: teste local, com 3 países e números inventados. **Não publicar.**
@@ -22,9 +22,9 @@ Nesta pasta: `python3 -m http.server 8099` e abrir `http://localhost:8099/teste.
 
 ## Publicar
 1. Rodar `junta.py` e conferir por amostragem os números na fonte.
-2. Copiar `paises.json`, `guias.json` e `emergencia-1.0.0.js` para `v1/emergencia/` e publicar o Worker, com CORS liberado para o site.
+2. Copiar `paises.json`, `guias.json` e `emergencia-1.0.1.js` para `v1/emergencia/` e publicar o Worker, com CORS liberado para o site.
 3. No Webflow, criar a página `emergency-numbers` nas 4 línguas, com `<div id="was-emergencia"></div>` entre o cabeçalho e o rodapé.
-4. No rodapé da página: `<script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/emergencia/emergencia-1.0.0.js" defer></script>`.
+4. No rodapé da página: `<script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/emergencia/emergencia-1.0.1.js" defer></script>`.
 5. H1: o melhor é não ter outro. Se o cabeçalho tiver um, o título daqui vira H2.
 6. Título e descrição da tabela abaixo. Canônico: `/emergency-numbers` da própria língua, sem `?pais=`.
 7. Só publicar depois que `/travel-health` estiver no ar: a ficha tem link para ela.
