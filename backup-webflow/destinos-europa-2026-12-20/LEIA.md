@@ -268,3 +268,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e100 · Cânion Charyn (KZ), 2026-12-23
 - Item `6b2bc10bddd66a96d93fb707`, slug `charyn-canyon`, fila `e100-cazaquistao.json`, alerta `kz`, atlas-rascunho. Foto `Charyn_Canyon,_Kazakhstan_02.jpg`, Bgag, CC0; chave `Charyn_Canyon__Kazakhstan_02-aaa16d66`.
+
+## e101 · Khao Sok (TH), 2026-12-23
+- Item `6b2bc2708e9f40aed2859356`, slug `khao-sok-national-park`, fila `e101-tailandia.json`, alerta `th`, atlas-rascunho. Foto `Karst_formations_on_Cheow_Lan_Lake,_Thailand.jpg`, Vyacheslav Argenberg, CC BY 4.0; chave `Karst_formations_on_Cheow_Lan_Lake__Thailand-1ffc2099`.
