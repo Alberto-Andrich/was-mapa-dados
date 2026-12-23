@@ -1,12 +1,7 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 793 erros: 0
-lista: 103; faltam: 6
-ok Bikini_Atoll_Nuclear_Test_Site-115017-af0e17f3 (1920, 1280)
-ok Grande_Collonade_Street_Palmyra_Syria-c003340b (1920, 1440)
-ok ISS-65_Heaven_Lake__Paektu_Mountain__China_and_North_Korea-534fa40d (1920, 1280)
-ok Kiritimati_or_Christmas_Island__14375789084_-a4016d34 (1920, 1019)
-ok Living_on_a_Blue_Planet_-_Nauru-af2d5a09 (1920, 965)
-ok Tuvalu_-_Funafuti_-_Beach-349caae6 (1920, 1276)
-novas: 6 prontas: 799 erros: 0
+novas: 0 prontas: 799 erros: 0
+lista: 104; faltam: 1
+ok Helicopter_rescue_on_Dog_Mountain__29942070966_-31f369d4 (1920, 1281)
+novas: 1 prontas: 800 erros: 0
