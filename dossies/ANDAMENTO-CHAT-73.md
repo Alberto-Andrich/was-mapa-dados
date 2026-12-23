@@ -52,3 +52,13 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - [x] 13h03: amostra de 5 páginas (FR home, ES radar, EN Plantão, EN Magalhães, FR grandes exploradores): sem rolagem lateral, 1 H1 em cada. As datas do Plantão (2,7) e o H1 da home (1,2) são falsos positivos.
 - [ ] Juntar na próxima versão do menu (3.46, com a resposta do item 61): (a) ⚠ dentro de botão vermelho quase invisível (`.tc-btnr .aw-mk`, usar #ffd166); (b) números pequenos das abas do Radar no escuro, 3,8 a 4 (`.rdh-tab sup`, usar #aab3bd).
 - [ ] Emergência: rodar `junta.py` de novo (a conta 2 passou o espanhol para o tratamento informal às 12h58), gravar como paises-2.json e usar numa emergencia-1.0.2.js. Juntar com a altitude (lote 4) na Saúde.
+
+## 23/12, 13h20 a 15h
+- [x] Menu 3.48 (Exploradores; Embaixadores, Conselho e Staff em A WAS), tema 1.1.37, melhorar 1.0.5: frase da revisão por amostragem (menu troca a assinatura antiga).
+- [x] Destinos: e141 a e147, e149 a e157 (353 no total); e148 Tokelau guardado. Famosos e158 a e177: itens criados, fila rodando, atlas 1.0.26. Lote 6 (e178 a e187) com a conta 2.
+- [x] Altitude: v1/saude/altitudes-1.json (65 destinos), saude 1.0.4, servicos-destino 1.0.2. Falta juntar os altos do lote 5 (Machu Picchu, Mont Blanc, Matterhorn, Fuji, Huascarán, Drakensberg).
+- [x] Emergência 1.0.2 (paises-2.json). Página de espera 3.1.3 (353 destinos, Saúde e Resgate).
+- [x] Busca: índice sem repetição (gerador ignora redirecionamento), wasbusca 1.1.2 com seções certas; o parâmetro é ?query= (aceita ?q=). Script no elemento e0630471 da página 64deae254b5dc28b318042c8.
+- [x] Página de erro nova: pagina404 1.0.2. /temas/... vazios: noindex, fora do sitemap e desvio para a busca no porteiro (testes 44 ok). Títulos SEO em conteudo-geral e historias.
+- [ ] Gemini e ChatGPT do Alberto: calendário da aventura 2027 e conferência de 20 destinos. Conferir tudo antes de usar.
+- [ ] Reler avisos: Petra, Angkor, Tayrona, Machu Picchu (31/12); Huascarán depois de 31/03/2027.

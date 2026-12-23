@@ -469,3 +469,21 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e171 · Aoraki/Mount Cook (NZ), 2026-12-23
 - Item `6b2c0895b1c48664dbf6e7d1`, slug `aoraki-mount-cook`, fila `e171-aoraki.json`, alerta `nz`, atlas-rascunho. Foto `Icebergs in Hooker Glacier Lake in front of Aoraki Mount Cook.jpg`, Pseudopanax, CC BY 3.0; chave `Icebergs_in_Hooker_Glacier_Lake_in_front_of_Aoraki_Mount_Coo-727b8aca`.
+
+## e172 · Baía de Ha Long (VN), 2026-12-23
+- Item `6b2c0970b49a1f0c2345d764`, slug `ha-long-bay`, fila `e172-ha-long.json`, alerta `vn`, atlas-rascunho. Foto `View of sea from Titov Island, Ha Long Bay, Vietnam, 20240128 1337 3732.jpg`, Jakub Hałun, CC BY 4.0; chave `View_of_sea_from_Titov_Island__Ha_Long_Bay__Vietnam__2024012-b25bc2ab`.
+
+## e173 · Angkor (KH), 2026-12-23
+- Item `6b2c0970b49a1f0c2345d769`, slug `angkor`, fila `e173-angkor.json`, alerta `kh`, atlas-rascunho. Foto `20171126 Angkor Wat 4712 DxO.jpg`, Jakub Hałun, CC BY-SA 4.0; chave `20171126_Angkor_Wat_4712_DxO-a316dff9`.
+
+## e174 · Tayrona e Ciudad Perdida (CO), 2026-12-23
+- Item `6b2c0970b49a1f0c2345d76e`, slug `tayrona-ciudad-perdida`, fila `e174-tayrona.json`, alerta `co`, atlas-rascunho. Foto `Lost City Ruins.jpg`, Gavin Rough, CC BY 2.0; chave `Lost_City_Ruins-bf45afe6`.
+
+## e175 · Huascarán e Cordilheira Branca (PE), 2026-12-23
+- Item `6b2c0970b49a1f0c2345d773`, slug `huascaran-cordillera-blanca`, fila `e175-huascaran.json`, alerta `pe`, atlas-rascunho. Foto `Nevado Piramide de Garcilaso desde la laguna Parón.jpg`, PercyDextre, CC BY-SA 4.0; chave `Nevado_Piramide_de_Garcilaso_desde_la_laguna_Par_n-162e7c0f`.
+
+## e176 · Drakensberg (ZA), 2026-12-23
+- Item `6b2c0970b49a1f0c2345d778`, slug `drakensberg`, fila `e176-drakensberg.json`, alerta `za`, atlas-rascunho. Foto `Amphitheatre Drakensberg.jpg`, Bothar, {'pt': 'domínio público', 'en': 'public domain', 'es': 'dominio público', 'fr': 'domaine public'}; chave `Amphitheatre_Drakensberg-9cfda259`.
+
+## e177 · Parque Nacional Glacier (US), 2026-12-23
+- Item `6b2c0970b49a1f0c2345d77d`, slug `glacier-national-park-montana`, fila `e177-glacier.json`, alerta `us`, atlas-rascunho. Foto `Grinnell Glacier Overlook at Glacier National Park, MT (DSC 0597).jpg`, Trougnouf (Benoit Brummer), CC BY 4.0; chave `Grinnell_Glacier_Overlook_at_Glacier_National_Park__MT__DSC_-7aa89b71`.
