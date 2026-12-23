@@ -9,7 +9,7 @@
 - Rodar `fecha.py`, `sobe.sh` ou `dispara.sh`.
 
 ## Formato
-Copiar o modelo `backup-webflow/destinos-europa-2026-12-20/gerador/e97.py` (Butão), com todas as chaves e as mesmas quantidades de itens nas 4 línguas.
+Copiar o modelo `backup-webflow/destinos-europa-2026-12-20/gerador/e106.py` (Tadjiquistão), com todas as chaves e as mesmas quantidades de itens nas 4 línguas.
 - `continente='001e999a9102628208e64ba8dbaa8d37'` (Oceania). `key='PENDENTE'`: a conta 1 gera a foto.
 - Foto: arquivo do Wikimedia Commons, paisagem, com 2000 px de largura ou mais, licença livre (nada de NC ou ND). Preencher photo_author, photo_lic, photo_page e photo_file, e abrir a página da foto para conferir autor e licença.
 - Avisos de viagem (EUA e Reino Unido) conferidos no dia, com data. Se mandarem não viajar: modelo `e83.py`.

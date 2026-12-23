@@ -277,3 +277,12 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e103 · Song-Kul (KG), 2026-12-23
 - Item `6b2bd137b0c0a80f709e111d`, slug `song-kul`, fila `e103-quirguistao.json`, alerta `kg`, atlas-rascunho. Foto `Riding_at_Song_Kol_lake.jpg`, Kondephy, CC BY-SA 4.0; chave `Riding_at_Song_Kol_lake-894ee302`.
+
+## e104 · Jebel Shams (OM), 2026-12-23
+- Item `6b2bd2fd45ad96cea3def375`, slug `jebel-shams`, fila `e104-oma.json`, alerta `om`, atlas-rascunho. Foto `Canyon_at_Jebel_Shams,_Oman.jpg`, Christoph Strässler, CC BY-SA 2.0; chave `Canyon_at_Jebel_Shams__Oman-526fa96`.
+
+## e105 · Khor Al Adaid (QA), 2026-12-23
+- Item `6b2bd2fd45ad96cea3def37a`, slug `khor-al-adaid`, fila `e105-catar.json`, alerta `qa`, atlas-rascunho. Foto `Khor_al-Udeid_01.jpg`, LBM1948, CC BY-SA 4.0; chave `Khor_al-Udeid_01-884d4fb0`.
+
+## e106 · Lago Karakul (TJ), 2026-12-23
+- Item `6b2bd2bacedf2ee8cf819a69`, slug `karakul-lake-tajikistan`, fila `e106-tadjiquistao.json`, alerta `tj`, atlas-rascunho. Foto `Karakul_lake_Tajikistan.jpg`, Ekrem Canli, CC BY-SA 3.0; chave `Karakul_lake_Tajikistan-a2990fa2`.
