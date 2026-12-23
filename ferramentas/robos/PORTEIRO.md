@@ -34,3 +34,6 @@ Conta GA "WAS Site", propriedade e fluxo "Site WAS", login worldadventuresociety
 - **en. e pt.worldadventuresociety.org:** desvio 301 e rotas prontos; só valem quando a nuvem dos dois ficar laranja (item 48).
 - Testes: porteiro_teste.mjs (41) + simulador miniflare@4 (16 casos, compatibilidade 2026-08-01). Mudou a medição? Arquivo com nome novo e trocar `MEDICAO` em porteiro.js.
 - Desfazer: tirar `completa(...)` das duas chamadas e subir.
+
+## Trocar o CSS ou o JS do teaser ou de qualquer página do Worker (lição de 23/12/2026, 08h50)
+Durante cerca de 1 minuto a Cloudflare serve a página nova num ponto e ainda não tem o arquivo novo em outro: a página aparece sem estilo. Fazer sempre em **dois envios**: primeiro só os arquivos novos em `v1/`; esperar o endereço novo responder 200; depois o HTML (`worker/teaser-html.js`) que aponta para eles. Vale para o dia 31.
