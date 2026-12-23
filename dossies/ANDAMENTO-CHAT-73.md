@@ -22,3 +22,4 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - EUA: Omã nível 3 (9/4/2026); Chipre a conferir (página nova diz nível 1, 1/6/2026; a antiga, nível 3, 3/3/2026); Quirguistão nível 1 (10/2/2026).
 - [ ] Conta 2 (Oceania): instruções em ferramentas/destinos/conta2/. Quando houver eNNN.py lá: conferir, gerar foto, mover para o gerador e fechar.
 - [ ] Análise e plano de apoio: PLANO-APOIO-E-PESQUISA-2027.md.
+- [x] Instagram 24/12: post e story de Natal enviados ao Alberto (ferramentas/instagram/2026-12-24). Próxima peça: 26/12, 'quem foi o primeiro a…?' (25/12 é só story: usar o de Natal).
