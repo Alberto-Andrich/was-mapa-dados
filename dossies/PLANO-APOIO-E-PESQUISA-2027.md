@@ -6,3 +6,8 @@
 5. **Google Ad Grants** com o portal no ar (ver RELATORIO).
 6. **2027:** três temas fundos propostos: rotas históricas, nomes antigos dos lugares, cavernas e mergulho. Falta ele confirmar.
 Não usar no site superlativos que não dá para provar.
+
+## Caminho da pesquisa (ideias do Alberto, 23/12 09h44)
+- Primeiro, colaborar com quem já pesquisa: Sociedade Brasileira de Espeleologia, Instituto Museu das Cachoeiras e outros com termo de cooperação; ele quer procurar também o Instituto Histórico e Geográfico de Minas Gerais.
+- Depois, equipe interna com temas próprios. Já em curso: cavernas (filme lançado) e baleias (bióloga marinha, muito material filmado).
+- Etapas propostas: (1) papel da WAS nas parcerias: registro em foto, filme, mapa e divulgação; (2) organizar o que já foi filmado, com data, lugar, autor e direitos; (3) primeiro estudo em coautoria; (4) linha própria, com coordenador científico e comitê.
