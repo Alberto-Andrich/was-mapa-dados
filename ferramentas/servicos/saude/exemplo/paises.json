@@ -1,0 +1,383 @@
+{
+ "xa": {
+  "nome": {
+   "pt": "País Exemplo Parte",
+   "en": "Sample Country Part",
+   "es": "País Ejemplo Parte",
+   "fr": "Pays Exemple Partie"
+  },
+  "fa_risco": "parte",
+  "fa_exige": "de_risco",
+  "fa_idade": 9,
+  "fa_transito_h": 12,
+  "malaria": "parte",
+  "malaria_areas": {
+   "pt": "Texto de exemplo: áreas abaixo de 1.800 m no norte e no leste do país",
+   "en": "Sample text: areas below 1,800 m in the north and east",
+   "es": "Texto de ejemplo: zonas por debajo de 1.800 m en el norte y el este",
+   "fr": "Texte d’exemple : zones situées sous 1 800 m dans le nord et l’est"
+  },
+  "vacinas": [
+   "exemplo_a",
+   "exemplo_b"
+  ],
+  "obs": {
+   "pt": "Texto de exemplo para testar a observação.",
+   "en": "Sample text to test the note.",
+   "es": "Texto de ejemplo para probar la observación.",
+   "fr": "Texte d’exemple pour tester la remarque."
+  },
+  "fontes": [
+   {
+    "nome": "Fonte de exemplo (não é dado real)",
+    "url": "https://example.org/"
+   }
+  ],
+  "conferido": "2026-12-23"
+ },
+ "xb": {
+  "nome": {
+   "pt": "País Exemplo Todos",
+   "en": "Sample Country All",
+   "es": "País Ejemplo Todos",
+   "fr": "Pays Exemple Tous"
+  },
+  "fa_risco": true,
+  "fa_exige": "todos",
+  "fa_idade": 12,
+  "fa_transito_h": null,
+  "malaria": "sim",
+  "malaria_areas": null,
+  "vacinas": [
+   "exemplo_a",
+   "codigo_sem_nome"
+  ],
+  "obs": null,
+  "fontes": [
+   {
+    "nome": "Fonte de exemplo (não é dado real)",
+    "url": "https://example.org/"
+   }
+  ],
+  "conferido": "2026-12-23"
+ },
+ "xc": {
+  "nome": {
+   "pt": "País Exemplo Não",
+   "en": "Sample Country No",
+   "es": "País Ejemplo No",
+   "fr": "Pays Exemple Non"
+  },
+  "fa_risco": false,
+  "fa_exige": "nao",
+  "fa_idade": null,
+  "fa_transito_h": null,
+  "malaria": "nao",
+  "malaria_areas": null,
+  "vacinas": [
+   "exemplo_a"
+  ],
+  "obs": null,
+  "fontes": [
+   {
+    "nome": "Fonte de exemplo (não é dado real)",
+    "url": "https://example.org/"
+   }
+  ],
+  "conferido": "2026-12-23"
+ },
+ "xd": {
+  "nome": {
+   "pt": "País Exemplo Sem Dado",
+   "en": "Sample Country Unknown",
+   "es": "País Ejemplo Sin Dato",
+   "fr": "Pays Exemple Sans Donnée"
+  },
+  "fa_risco": null,
+  "fa_exige": null,
+  "fa_idade": null,
+  "fa_transito_h": null,
+  "malaria": null,
+  "malaria_areas": null,
+  "vacinas": null,
+  "obs": null,
+  "fontes": [],
+  "conferido": null
+ },
+ "ya": {
+  "nome": {
+   "pt": "Lugar de teste 1",
+   "en": "Test place 1",
+   "es": "Lugar de prueba 1",
+   "fr": "Lieu de test 1"
+  },
+  "fa_risco": null,
+  "fa_exige": null,
+  "fa_idade": null,
+  "fa_transito_h": null,
+  "malaria": null,
+  "malaria_areas": null,
+  "vacinas": [],
+  "obs": null,
+  "fontes": [
+   {
+    "nome": "Fonte de exemplo (não é dado real)",
+    "url": "https://example.org/"
+   }
+  ],
+  "conferido": "2026-12-23"
+ },
+ "yb": {
+  "nome": {
+   "pt": "Lugar de teste 2",
+   "en": "Test place 2",
+   "es": "Lugar de prueba 2",
+   "fr": "Lieu de test 2"
+  },
+  "fa_risco": null,
+  "fa_exige": null,
+  "fa_idade": null,
+  "fa_transito_h": null,
+  "malaria": null,
+  "malaria_areas": null,
+  "vacinas": [],
+  "obs": null,
+  "fontes": [
+   {
+    "nome": "Fonte de exemplo (não é dado real)",
+    "url": "https://example.org/"
+   }
+  ],
+  "conferido": "2026-12-23"
+ },
+ "yc": {
+  "nome": {
+   "pt": "Lugar de teste 3",
+   "en": "Test place 3",
+   "es": "Lugar de prueba 3",
+   "fr": "Lieu de test 3"
+  },
+  "fa_risco": null,
+  "fa_exige": null,
+  "fa_idade": null,
+  "fa_transito_h": null,
+  "malaria": null,
+  "malaria_areas": null,
+  "vacinas": [],
+  "obs": null,
+  "fontes": [
+   {
+    "nome": "Fonte de exemplo (não é dado real)",
+    "url": "https://example.org/"
+   }
+  ],
+  "conferido": "2026-12-23"
+ },
+ "yd": {
+  "nome": {
+   "pt": "Lugar de teste 4",
+   "en": "Test place 4",
+   "es": "Lugar de prueba 4",
+   "fr": "Lieu de test 4"
+  },
+  "fa_risco": null,
+  "fa_exige": null,
+  "fa_idade": null,
+  "fa_transito_h": null,
+  "malaria": null,
+  "malaria_areas": null,
+  "vacinas": [],
+  "obs": null,
+  "fontes": [
+   {
+    "nome": "Fonte de exemplo (não é dado real)",
+    "url": "https://example.org/"
+   }
+  ],
+  "conferido": "2026-12-23"
+ },
+ "ye": {
+  "nome": {
+   "pt": "Lugar de teste 5",
+   "en": "Test place 5",
+   "es": "Lugar de prueba 5",
+   "fr": "Lieu de test 5"
+  },
+  "fa_risco": null,
+  "fa_exige": null,
+  "fa_idade": null,
+  "fa_transito_h": null,
+  "malaria": null,
+  "malaria_areas": null,
+  "vacinas": [],
+  "obs": null,
+  "fontes": [
+   {
+    "nome": "Fonte de exemplo (não é dado real)",
+    "url": "https://example.org/"
+   }
+  ],
+  "conferido": "2026-12-23"
+ },
+ "yf": {
+  "nome": {
+   "pt": "Lugar de teste 6",
+   "en": "Test place 6",
+   "es": "Lugar de prueba 6",
+   "fr": "Lieu de test 6"
+  },
+  "fa_risco": null,
+  "fa_exige": null,
+  "fa_idade": null,
+  "fa_transito_h": null,
+  "malaria": null,
+  "malaria_areas": null,
+  "vacinas": [],
+  "obs": null,
+  "fontes": [
+   {
+    "nome": "Fonte de exemplo (não é dado real)",
+    "url": "https://example.org/"
+   }
+  ],
+  "conferido": "2026-12-23"
+ },
+ "yg": {
+  "nome": {
+   "pt": "Lugar de teste 7",
+   "en": "Test place 7",
+   "es": "Lugar de prueba 7",
+   "fr": "Lieu de test 7"
+  },
+  "fa_risco": null,
+  "fa_exige": null,
+  "fa_idade": null,
+  "fa_transito_h": null,
+  "malaria": null,
+  "malaria_areas": null,
+  "vacinas": [],
+  "obs": null,
+  "fontes": [
+   {
+    "nome": "Fonte de exemplo (não é dado real)",
+    "url": "https://example.org/"
+   }
+  ],
+  "conferido": "2026-12-23"
+ },
+ "yh": {
+  "nome": {
+   "pt": "Lugar de teste 8",
+   "en": "Test place 8",
+   "es": "Lugar de prueba 8",
+   "fr": "Lieu de test 8"
+  },
+  "fa_risco": null,
+  "fa_exige": null,
+  "fa_idade": null,
+  "fa_transito_h": null,
+  "malaria": null,
+  "malaria_areas": null,
+  "vacinas": [],
+  "obs": null,
+  "fontes": [
+   {
+    "nome": "Fonte de exemplo (não é dado real)",
+    "url": "https://example.org/"
+   }
+  ],
+  "conferido": "2026-12-23"
+ },
+ "yi": {
+  "nome": {
+   "pt": "Lugar de teste 9",
+   "en": "Test place 9",
+   "es": "Lugar de prueba 9",
+   "fr": "Lieu de test 9"
+  },
+  "fa_risco": null,
+  "fa_exige": null,
+  "fa_idade": null,
+  "fa_transito_h": null,
+  "malaria": null,
+  "malaria_areas": null,
+  "vacinas": [],
+  "obs": null,
+  "fontes": [
+   {
+    "nome": "Fonte de exemplo (não é dado real)",
+    "url": "https://example.org/"
+   }
+  ],
+  "conferido": "2026-12-23"
+ },
+ "yj": {
+  "nome": {
+   "pt": "Lugar de teste 10",
+   "en": "Test place 10",
+   "es": "Lugar de prueba 10",
+   "fr": "Lieu de test 10"
+  },
+  "fa_risco": null,
+  "fa_exige": null,
+  "fa_idade": null,
+  "fa_transito_h": null,
+  "malaria": null,
+  "malaria_areas": null,
+  "vacinas": [],
+  "obs": null,
+  "fontes": [
+   {
+    "nome": "Fonte de exemplo (não é dado real)",
+    "url": "https://example.org/"
+   }
+  ],
+  "conferido": "2026-12-23"
+ },
+ "yk": {
+  "nome": {
+   "pt": "Lugar de teste 11",
+   "en": "Test place 11",
+   "es": "Lugar de prueba 11",
+   "fr": "Lieu de test 11"
+  },
+  "fa_risco": null,
+  "fa_exige": null,
+  "fa_idade": null,
+  "fa_transito_h": null,
+  "malaria": null,
+  "malaria_areas": null,
+  "vacinas": [],
+  "obs": null,
+  "fontes": [
+   {
+    "nome": "Fonte de exemplo (não é dado real)",
+    "url": "https://example.org/"
+   }
+  ],
+  "conferido": "2026-12-23"
+ },
+ "yl": {
+  "nome": {
+   "pt": "Lugar de teste 12",
+   "en": "Test place 12",
+   "es": "Lugar de prueba 12",
+   "fr": "Lieu de test 12"
+  },
+  "fa_risco": null,
+  "fa_exige": null,
+  "fa_idade": null,
+  "fa_transito_h": null,
+  "malaria": null,
+  "malaria_areas": null,
+  "vacinas": [],
+  "obs": null,
+  "fontes": [
+   {
+    "nome": "Fonte de exemplo (não é dado real)",
+    "url": "https://example.org/"
+   }
+  ],
+  "conferido": "2026-12-23"
+ }
+}

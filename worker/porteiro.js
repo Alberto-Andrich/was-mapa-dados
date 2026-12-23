@@ -75,7 +75,31 @@ export function completa(r, url, ensaio) {
 const APOIO = /^(\/(?:en|es|fr))?\/(?:membership|membros|members|miembros|membres|planos-de-associacao|contact\/members-area\/register-(?:member|benefit-company))(?:\/|$)/;
 const semApoio = p => { const m = p.match(APOIO); return m ? vai((m[1] || '') + '/about/meet-the-was', 302, { 'cache-control': 'no-store' }) : null; };
 
-export async function porteiro(req, url, agora = Date.now()) {
+// Cópia das páginas na borda da Cloudflare (23/12/2026, missão tráfego): o visitante recebe a cópia guardada e o Webflow só é consultado de novo a cada 10 minutos por página.
+// Se o Webflow cair, a última cópia boa (até 7 dias) continua no ar. Buscas, formulários e outros métodos passam direto. Resposta diz x-was-copia: nova | guardada | socorro | direto.
+const VALE = 600, SOCORRO = 604800;
+const RASTRO = /^(utm_\w+|fbclid|gclid|gbraid|wbraid|msclkid|igsh|igshid|mc_cid|mc_eid|_gl|ref_src|ensaio-cache)$/i; // marcas de campanha não criam cópia nova
+const marca = (r, como) => { const s = new Response(r.body, r); s.headers.set('x-was-copia', como); s.headers.delete('x-was-hora'); if (como !== 'direto') s.headers.set('cache-control', 'public, max-age=60'); return s; };
+export async function pagina(req, url, ctx, agora = Date.now(), cofre = globalThis.caches && caches.default) {
+  if (!cofre || req.method !== 'GET' || /^\/(?:(?:en|es|fr)\/)?search(?:\/|$)/.test(url.pathname) || /^\/(?:\.|v1\/)/.test(url.pathname)) return fetch(req);
+  const limpa = new URL(url); limpa.hash = ''; [...limpa.searchParams.keys()].forEach(k => RASTRO.test(k) && limpa.searchParams.delete(k));
+  if (limpa.search) return fetch(req); // outros parâmetros: não guarda, para ninguém encher o cofre
+  let velha;
+  try { velha = await cofre.match(new Request(limpa.href)); } catch (e) { return fetch(req); }
+  if (velha && agora - Number(velha.headers.get('x-was-hora')) < VALE * 1000) return marca(velha, 'guardada');
+  let r;
+  try { r = await fetch(new Request(limpa.href, { headers: { 'user-agent': req.headers.get('user-agent') || 'WAS', accept: 'text/html,*/*' }, redirect: 'manual' })); }
+  catch (e) { if (velha) return marca(velha, 'socorro'); throw e; }
+  if ((r.status >= 500 || r.status === 429) && velha) return marca(velha, 'socorro');
+  if (r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return r;
+  const g = new Response(r.clone().body, r); ['set-cookie', 'vary', 'age', 'expires'].forEach(h => g.headers.delete(h));
+  g.headers.set('cache-control', 'public, s-maxage=' + SOCORRO); g.headers.set('x-was-hora', String(agora));
+  const poe = Promise.resolve(cofre.put(new Request(limpa.href), g)).catch(() => {});
+  if (ctx && ctx.waitUntil) ctx.waitUntil(poe); else await poe;
+  return marca(r, 'nova');
+}
+
+export async function porteiro(req, url, agora = Date.now(), ctx) {
   const p = url.pathname;
   if (p.startsWith('/.well-known/')) return fetch(req); // renovação do certificado do Webflow
   if (LIXO.test(p)) return texto('404', 404, { 'cache-control': 'public, max-age=86400' }); // varredura de robô: nem chega ao Webflow
@@ -85,7 +109,7 @@ export async function porteiro(req, url, agora = Date.now()) {
   if (agora >= ABERTURA) {
     if (p === '/robots.txt') return texto(ROBOTS, 200, { 'cache-control': 'public, max-age=3600' });
     if (COPIA.test(req.headers.get('user-agent') || '')) return texto('403', 403, { 'cache-control': 'no-store' });
-    return semApoio(p) || completa(await fetch(req), url, false);
+    return semApoio(p) || completa(await pagina(req, url, ctx), url, false);
   }
 
   if (p === '/porta/sair') return vai('/', 302, { 'set-cookie': 'was_porta=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax' });
@@ -97,7 +121,7 @@ export async function porteiro(req, url, agora = Date.now()) {
   const c = (req.headers.get('cookie') || '').match(/(?:^|;\s*)was_porta=([^;]+)/);
   if (c && await confere(c[1])) {
     const d = semApoio(p); if (d) return d;
-    const r = completa(await fetch(req), url, true), s = new Response(r.body, r);
+    const r = completa(url.searchParams.has('ensaio-cache') ? await pagina(req, url, ctx) : await fetch(req), url, true), s = new Response(r.body, r);
     s.headers.set('x-robots-tag', 'noindex, nofollow');
     s.headers.set('cache-control', 'private, no-store');
     return s;

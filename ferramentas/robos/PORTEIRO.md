@@ -37,3 +37,10 @@ Conta GA "WAS Site", propriedade e fluxo "Site WAS", login worldadventuresociety
 
 ## Trocar o CSS ou o JS do teaser ou de qualquer página do Worker (lição de 23/12/2026, 08h50)
 Durante cerca de 1 minuto a Cloudflare serve a página nova num ponto e ainda não tem o arquivo novo em outro: a página aparece sem estilo. Fazer sempre em **dois envios**: primeiro só os arquivos novos em `v1/`; esperar o endereço novo responder 200; depois o HTML (`worker/teaser-html.js`) que aponta para eles. Vale para o dia 31.
+
+## Cópia das páginas na borda (23/12/2026)
+- Função `pagina` em worker/porteiro.js. Depois da abertura, cada página HTML fica guardada na Cloudflare: 10 minutos valendo, e até 7 dias como socorro se o Webflow cair ou recusar por excesso de tráfego.
+- Consequência: uma mudança publicada pode levar até 10 minutos para aparecer a todos.
+- Não guarda: busca, formulários, endereços com outros parâmetros, respostas diferentes de 200. Marcas de campanha (utm_, fbclid etc.) usam a mesma cópia.
+- Ensaio antes da abertura: com o cookie do link secreto, abrir uma página com `?ensaio-cache=1` e ver o cabeçalho `x-was-copia` (nova, guardada, socorro).
+- Teste: `node ferramentas/robos/copia_teste.mjs` (14). Desfazer: trocar `pagina(req, url, ctx)` por `fetch(req)` nas 2 linhas de `porteiro`.
