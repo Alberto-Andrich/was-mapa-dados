@@ -1,6 +1,6 @@
 # Resgate e emergência: página /emergency-numbers (1.0.0, 23/12/2026)
 
-Nada foi publicado. O `paises.json` desta pasta é parcial: 75 países da Ásia e da Oceania, os que a outra conta (lote 3) já tinha entregado em 23/12. Rodar `junta.py` de novo quando chegarem África, Europa e Américas.
+Dados completos em 23/12/2026: 243 países e territórios. Página 6b2be9bca2411284e6fabf24, menu 3.45, outros-servicos 1.0.8, ligação nos destinos: v1/destinos/servicos-destino-1.0.0.js.
 
 ## Arquivos
 - `emergencia-1.0.1.js`: a página inteira, dentro de `#was-emergencia`.
