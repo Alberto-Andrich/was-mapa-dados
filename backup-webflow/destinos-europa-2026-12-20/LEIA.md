@@ -271,3 +271,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e101 · Khao Sok (TH), 2026-12-23
 - Item `6b2bc2708e9f40aed2859356`, slug `khao-sok-national-park`, fila `e101-tailandia.json`, alerta `th`, atlas-rascunho. Foto `Karst_formations_on_Cheow_Lan_Lake,_Thailand.jpg`, Vyacheslav Argenberg, CC BY 4.0; chave `Karst_formations_on_Cheow_Lan_Lake__Thailand-1ffc2099`.
+
+## e102 · Darvaza (TM), 2026-12-23
+- Item `6b2bc59b45c0864b858ea205`, slug `darvaza-gas-crater`, fila `e102-turcomenistao.json`, alerta `tm`, atlas-rascunho. Foto `The_Door_to_Hell.jpg`, flydime, CC BY-SA 2.0; chave `The_Door_to_Hell-3e8b1910`.
