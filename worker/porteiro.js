@@ -77,7 +77,7 @@ const semApoio = p => { const m = p.match(APOIO); return m ? vai((m[1] || '') + 
 
 // 23/12/2026: as 90 páginas /temas/... do site antigo estão vazias. Quem chega nelas vai para a busca do mesmo tema, e elas saem do mapa do site.
 const VAZIA = /^(\/(?:en|es|fr))?\/temas\/([a-z0-9-]+)\/?$/;
-const semVazia = p => { const m = p.match(VAZIA); return m ? vai((m[1] || '') + '/search?q=' + encodeURIComponent(m[2].replace(/-/g, ' ')), 301, { 'cache-control': 'public, max-age=3600' }) : null; };
+const semVazia = p => { const m = p.match(VAZIA); return m ? vai((m[1] || '') + '/search?query=' + encodeURIComponent(m[2].replace(/-/g, ' ')), 301, { 'cache-control': 'public, max-age=3600' }) : null; };
 const caminho = u => { try { return new URL(u).pathname; } catch (e) { return ''; } };
 export const limpaSitemap = x => x.replace(/<url>[\s\S]*?<\/url>\s*/g, b => { const p = caminho((b.match(/<loc>\s*([^<\s]+)/) || [])[1]); return VAZIA.test(p) || APOIO.test(p) ? '' : b; });
 async function sitemap(req) {
