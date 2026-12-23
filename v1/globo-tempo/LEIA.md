@@ -235,3 +235,5 @@ O arquivo de dados é gerado por `ferramentas/globo_tempo.py`. Rode o gerador de
 - Nomes no modo cronológico: oceanos (de longe `wt-oc`, de perto `nom-agua`), continentes (`wt-ct`), 195 países (`wt-pa`), regiões (`nom-terra`) e rotas (`wt-rn`, clicáveis; de longe as 12 mais recentes até a data, de perto todas). 4 línguas.
 - Dados: `nomes-paises-2.json`, feito por `ferramentas/globo-tempo/nomes-paises.js` (npm world-countries + Intl do Node). 1.8.0 a 1.8.2 foram só testes, nunca publicadas.
 - Desfazer: no rodapé da página do mapa, voltar para globo-tempo-1.7.5.js.
+
+- 1.8.4 (23/12, 18h55): ao abrir e ao soltar a régua, o globo gira até o fato daquele ano. Antes ficava parado no Atlântico (centro fixo -25, 20), e por isso o Pacífico e o Índico pareciam vazios.
