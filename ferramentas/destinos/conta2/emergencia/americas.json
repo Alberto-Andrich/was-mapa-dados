@@ -30,7 +30,7 @@
   "obs": {
    "pt": "O 911 atende polícia e ambulância. O 107 só existe em Buenos Aires e em algumas cidades; fora delas, ligue 911.",
    "en": "911 reaches the police and an ambulance. 107 only works in Buenos Aires and some other towns; elsewhere, call 911.",
-   "es": "El 911 atiende policía y ambulancia. El 107 solo existe en Buenos Aires y en algunas localidades; fuera de ellas, llame al 911.",
+   "es": "El 911 atiende policía y ambulancia. El 107 solo existe en Buenos Aires y en algunas localidades; fuera de ellas, llama al 911.",
    "fr": "Le 911 répond pour la police et l’ambulance. Le 107 n’existe qu’à Buenos Aires et dans quelques villes ; ailleurs, appelez le 911."
   },
   "fontes": [
@@ -112,7 +112,7 @@
   "obs": {
    "pt": "Em La Paz, a ambulância também atende no 165. A ambulância pública é pouco confiável: tenha à mão o telefone de um hospital.",
    "en": "In La Paz, an ambulance can also be reached on 165. Public ambulances are unreliable: keep a hospital’s phone number at hand.",
-   "es": "En La Paz, la ambulancia también atiende en el 165. La ambulancia pública es poco fiable: tenga a mano el teléfono de un hospital.",
+   "es": "En La Paz, la ambulancia también atiende en el 165. La ambulancia pública es poco fiable: ten a mano el teléfono de un hospital.",
    "fr": "À La Paz, l’ambulance répond aussi au 165. Les ambulances publiques sont peu fiables : gardez le numéro d’un hôpital à portée de main."
   },
   "fontes": [
@@ -565,7 +565,7 @@
   "obs": {
    "pt": "O 911 ainda está em testes, só em alguns distritos de Lima. Na montanha, o resgate pode levar horas ou dias: vá com guia. Para ambulância, o Canadá indica o 116 e a Austrália, o 117.",
    "en": "911 is still being tested, only in some districts of Lima. In the mountains, rescue can take hours or days: go with a guide. For an ambulance, Canada gives 116 and Australia gives 117.",
-   "es": "El 911 aún está en pruebas, solo en algunos distritos de Lima. En la montaña, el rescate puede tardar horas o días: vaya con guía. Para ambulancia, Canadá indica el 116 y Australia, el 117.",
+   "es": "El 911 aún está en pruebas, solo en algunos distritos de Lima. En la montaña, el rescate puede tardar horas o días: ve con guía. Para ambulancia, Canadá indica el 116 y Australia, el 117.",
    "fr": "Le 911 est encore en test, dans quelques districts de Lima seulement. En montagne, les secours peuvent mettre des heures ou des jours : partez avec un guide. Pour l’ambulance, le Canada indique le 116 et l’Australie, le 117."
   },
   "fontes": [
@@ -957,7 +957,7 @@
   "obs": {
    "pt": "No mar, também +500 28100 (tecle 9) ou canal 16 de VHF. Fora do expediente, o hospital atende no 28052.",
    "en": "At sea, also +500 28100 (press 9) or VHF channel 16. Out of hours, the hospital answers on 28052.",
-   "es": "En el mar, también +500 28100 (marque 9) o canal 16 de VHF. Fuera de horario, el hospital atiende en el 28052.",
+   "es": "En el mar, también +500 28100 (marca 9) o canal 16 de VHF. Fuera de horario, el hospital atiende en el 28052.",
    "fr": "En mer, aussi le +500 28100 (tapez 9) ou le canal 16 de la VHF. Hors des heures d’ouverture, l’hôpital répond au 28052."
   },
   "fontes": [
@@ -1181,7 +1181,7 @@
   "obs": {
    "pt": "Não há número de emergência. O primeiro socorro vem do navio ou da expedição, e quem viaja paga a busca, o resgate e a retirada: contrate seguro que cubra isso.",
    "en": "There is no emergency number. First help comes from your ship or expedition, and travellers pay for search, rescue and evacuation: get insurance that covers it.",
-   "es": "No hay número de emergencia. El primer auxilio viene del barco o de la expedición, y el viajero paga la búsqueda, el rescate y la evacuación: contrate un seguro que lo cubra.",
+   "es": "No hay número de emergencia. El primer auxilio viene del barco o de la expedición, y el viajero paga la búsqueda, el rescate y la evacuación: contrata un seguro que lo cubra.",
    "fr": "Il n’y a pas de numéro d’urgence. Les premiers secours viennent du navire ou de l’expédition, et le voyageur paie la recherche, le sauvetage et l’évacuation : prenez une assurance qui les couvre."
   },
   "fontes": [
