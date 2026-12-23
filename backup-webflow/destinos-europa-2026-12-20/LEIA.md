@@ -517,3 +517,78 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e187 · Macau (MO), 2026-12-23
 - Item `6b2c117db61fe18b9a608afb`, slug `macau`, fila `e187-macau.json`, alerta `mo`, atlas-rascunho. Foto `Restos de la Catedral de San Pablo, Macao, 2013-08-08, DD 02.jpg`, Diego Delso, CC BY-SA 3.0; chave `Restos_de_la_Catedral_de_San_Pablo__Macao__2013-08-08__DD_02-e05be17c`.
+
+## e188 · Rapa Nui (CL), 2026-12-23
+- Item `6b2c2d71c8e43fc4945627f4`, slug `rapa-nui-easter-island`, fila `e188-rapa-nui-easter-island.json`, alerta `cl`, atlas-rascunho. Foto `Ahu Tongariki - Easter Island (5956406190).jpg`, TravelingOtter, CC BY 2.0; chave `Ahu_Tongariki_-_Easter_Island__5956406190_-67cd50bf`.
+
+## e189 · Bariloche e Nahuel Huapi (AR), 2026-12-23
+- Item `6b2c2d71c8e43fc4945627f9`, slug `bariloche-nahuel-huapi`, fila `e189-bariloche-nahuel-huapi.json`, alerta `ar`, atlas-rascunho. Foto `Llao Llao Peninsula.jpg`, Fernando, CC BY-SA 4.0; chave `Llao_Llao_Peninsula-3bf673a1`.
+
+## e190 · Cinque Terre (IT), 2026-12-23
+- Item `6b2c2d71c8e43fc4945627fe`, slug `cinque-terre`, fila `e190-cinque-terre.json`, alerta `it`, atlas-rascunho. Foto `Vernazza harbour panorama, Cinque Terre, Liguria, Italy, April 2026.jpg`, Mathieu Chollet, CC BY-SA 4.0; chave `Vernazza_harbour_panorama__Cinque_Terre__Liguria__Italy__Apr-65598b52`.
+
+## e191 · Caminho de Santiago (ES), 2026-12-23
+- Item `6b2c2d71c8e43fc494562803`, slug `camino-de-santiago`, fila `e191-camino-de-santiago.json`, alerta `es`, atlas-rascunho. Foto `Por el Camino 03 - By the Way 03.jpg`, Random username 083794703875938, CC0; chave `Por_el_Camino_03_-_By_the_Way_03-a3847b35`.
+
+## e192 · Picos de Europa (ES), 2026-12-23
+- Item `6b2c2d71c8e43fc494562808`, slug `picos-de-europa-national-park`, fila `e192-picos-de-europa-national-park.json`, alerta `es`, atlas-rascunho. Foto `Lago Enol (Lagos de Covadonga, Picos de Europa, Asturias, España).JPG`, Tanja Freibott, CC BY-SA 3.0 es; chave `Lago_Enol__Lagos_de_Covadonga__Picos_de_Europa__Asturias__Es-d9ccffb0`.
+
+## e193 · Madeira, levadas e picos (PT), 2026-12-23
+- Item `6b2c2d71c8e43fc49456280d`, slug `madeira-levadas-and-peaks`, fila `e193-madeira-levadas-and-peaks.json`, alerta `pt`, atlas-rascunho. Foto `View from Miradouro do Pico do Arieiro - Madeira 03.jpg`, H. Zell, CC BY-SA 3.0; chave `View_from_Miradouro_do_Pico_do_Arieiro_-_Madeira_03-a12b8241`.
+
+## e194 · Jungfrau e Lauterbrunnen (CH), 2026-12-23
+- Item `6b2c2d71c8e43fc494562812`, slug `jungfrau-lauterbrunnen`, fila `e194-jungfrau-lauterbrunnen.json`, alerta `ch`, atlas-rascunho. Foto `1 lauterbrunnen valley wengen 2022.jpg`, Chensiyuan, CC BY-SA 4.0; chave `1_lauterbrunnen_valley_wengen_2022-37418a4b`.
+
+## e195 · Landmannalaugar e Laugavegur (IS), 2026-12-23
+- Item `6b2c2d71c8e43fc494562817`, slug `landmannalaugar-laugavegur`, fila `e195-landmannalaugar-laugavegur.json`, alerta `is`, atlas-rascunho. Foto `Landmannalaugar, Iceland 04.jpg`, Michal Klajban, CC BY-SA 4.0; chave `Landmannalaugar__Iceland_04-dad974f0`.
+
+## e196 · Preikestolen (NO), 2026-12-23
+- Item `6b2c2d71c8e43fc49456281c`, slug `preikestolen`, fila `e196-preikestolen.json`, alerta `no`, atlas-rascunho. Foto `Preikestolen-lysefjord-tunliweb.jpg`, Svein Magne Tunli, CC BY-SA 4.0; chave `Preikestolen-lysefjord-tunliweb-9b5435b5`.
+
+## e197 · Ngorongoro (TZ), 2026-12-23
+- Item `6b2c2d71c8e43fc494562821`, slug `ngorongoro-crater`, fila `e197-ngorongoro-crater.json`, alerta `tz`, atlas-rascunho. Foto `Paisaje en la zona de conservación de Ngorongoro, Tanzania, 2024-05-27, DD 56.jpg`, Diego Delso, CC BY-SA 4.0; chave `Paisaje_en_la_zona_de_conservaci_n_de_Ngorongoro__Tanzania__-18d0373b`.
+
+## e198 · Amboseli (KE), 2026-12-23
+- Item `6b2c2d71c8e43fc494562826`, slug `amboseli-national-park`, fila `e198-amboseli-national-park.json`, alerta `ke`, atlas-rascunho. Foto `Amboseli National Park and Mt. Kilimanjaro.jpg`, Ninaras, CC BY 4.0; chave `Amboseli_National_Park_and_Mt__Kilimanjaro-227a6ee2`.
+
+## e199 · Fish River Canyon (NA), 2026-12-23
+- Item `6b2c2d71c8e43fc49456282b`, slug `fish-river-canyon`, fila `e199-fish-river-canyon.json`, alerta `na`, atlas-rascunho. Foto `Fish River Canyon, Namibia (2017).jpg`, Olga Ernst, CC BY-SA 4.0; chave `Fish_River_Canyon__Namibia__2017_-fab1e604`.
+
+## e200 · Monte Sinai e Santa Catarina (EG), 2026-12-23
+- Item `6b2c2d71c8e43fc494562830`, slug `mount-sinai-saint-catherine`, fila `e200-mount-sinai-saint-catherine.json`, alerta `eg`, atlas-rascunho. Foto `Katharinenkloster Sinai BW 2.jpg`, Berthold Werner, CC BY-SA 3.0; chave `Katharinenkloster_Sinai_BW_2-4dac3983`.
+
+## e201 · Arches e Canyonlands (US), 2026-12-23
+- Item `6b2c2d72bf882065ea5ff978`, slug `arches-canyonlands-moab`, fila `e201-arches-canyonlands-moab.json`, alerta `us`, atlas-rascunho. Foto `Delicate Arch sunset.jpg`, Ymaup, CC BY-SA 3.0; chave `Delicate_Arch_sunset-62ef88d3`.
+
+## e202 · Monument Valley (US), 2026-12-23
+- Item `6b2c2d72bf882065ea5ff97d`, slug `monument-valley`, fila `e202-monument-valley.json`, alerta `us`, atlas-rascunho. Foto `West Mitten Butte, Monument Valley, Arizona.jpg`, Christian David, CC BY-SA 4.0; chave `West_Mitten_Butte__Monument_Valley__Arizona-6fb55281`.
+
+## e203 · Parque Nacional das Montanhas Rochosas (US), 2026-12-23
+- Item `6b2c2d72bf882065ea5ff982`, slug `rocky-mountain-national-park`, fila `e203-rocky-mountain-national-park.json`, alerta `us`, atlas-rascunho. Foto `Rocky Mountains around Mount Ida, Rocky Mountains National Park 20110824 1.jpg`, DXR, CC BY-SA 4.0; chave `Rocky_Mountains_around_Mount_Ida__Rocky_Mountains_National_P-abb4513`.
+
+## e204 · Parque Nacional Olympic (US), 2026-12-23
+- Item `6b2c2d72bf882065ea5ff987`, slug `olympic-national-park`, fila `e204-olympic-national-park.json`, alerta `us`, atlas-rascunho. Foto `Hurricane Ridge - Olympic National Park, Washington.jpg`, TravelingOtter, CC BY-SA 2.0; chave `Hurricane_Ridge_-_Olympic_National_Park__Washington-caa64bf4`.
+
+## e205 · Sapa e Fansipan (VN), 2026-12-23
+- Item `6b2c2d72bf882065ea5ff98c`, slug `sapa-and-fansipan`, fila `e205-sapa-and-fansipan.json`, alerta `vn`, atlas-rascunho. Foto `Mường Hoa Valley 11.jpg`, Christophe95, CC BY-SA 4.0; chave `M__ng_Hoa_Valley_11-e4dad86d`.
+
+## e206 · Jeju e Hallasan (KR), 2026-12-23
+- Item `6b2c2d72bf882065ea5ff991`, slug `jeju-hallasan`, fila `e206-jeju-hallasan.json`, alerta `kr`, atlas-rascunho. Foto `Seongsan Ilchulbong from the air.jpg`, Korea.net / Korean Culture and Information Service, CC BY-SA 2.0; chave `Seongsan_Ilchulbong_from_the_air-56fe9cfc`.
+
+## e207 · Borobudur e Merapi (ID), 2026-12-23
+- Item `6b2c2d72bf882065ea5ff996`, slug `borobudur-merapi`, fila `e207-borobudur-merapi.json`, alerta `id`, atlas-rascunho. Foto `Borobudur-Temple-Park Indonesia Stupas-of-Borobudur-02.jpg`, CEphoto, Uwe Aranas, CC BY-SA 3.0; chave `Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-02-d7264271`.
+
+## e208 · El Nido e Palawan (PH), 2026-12-23
+- Item `6b2c2d72bf882065ea5ff99b`, slug `el-nido-palawan`, fila `e208-el-nido-palawan.json`, alerta `ph`, atlas-rascunho. Foto `Limestone islands in Bacuit Bay, El Nido, Palawan, Philippines.jpg`, Vyacheslav Argenberg, CC BY 4.0; chave `Limestone_islands_in_Bacuit_Bay__El_Nido__Palawan__Philippin-bc82122b`.
+
+## e209 · Cradle Mountain e Tasmânia (AU), 2026-12-23
+- Item `6b2c2d72bf882065ea5ff9a0`, slug `cradle-mountain-tasmania`, fila `e209-cradle-mountain-tasmania.json`, alerta `au`, atlas-rascunho. Foto `Boat shed and Cradle Mountain at Dove Lake, Tas.jpg`, Thennicke, CC BY-SA 4.0; chave `Boat_shed_and_Cradle_Mountain_at_Dove_Lake__Tas-187cbf2d`.
+
+## e210 · Kotor e a baía de Kotor (ME), 2026-12-23
+- Item `6b2c2d72bf882065ea5ff9a5`, slug `bay-of-kotor`, fila `e210-bay-of-kotor.json`, alerta `me`, atlas-rascunho. Foto `Boka kotorska - view from Kotor city wall.jpg`, Pudelek (Marcin Szala), CC BY-SA 3.0; chave `Boka_kotorska_-_view_from_Kotor_city_wall-202c64b0`.
+
+## e211 · Desfiladeiro de Samaria (GR), 2026-12-23
+- Item `6b2c2d72bf882065ea5ff9aa`, slug `samaria-gorge`, fila `e211-samaria-gorge.json`, alerta `gr`, atlas-rascunho. Foto `Φαράγγι Σαμαριάς 3754.jpg`, C messier, CC BY-SA 4.0; chave `_________________3754-fdf83cb9`.
+
+## e212 · Bonito (BR), 2026-12-23
+- Item `6b2c2d72bf882065ea5ff9af`, slug `bonito`, fila `e212-bonito.json`, alerta `br`, atlas-rascunho. Foto `FlavioAndre RioSucuri Bonito MS (40367785564).jpg`, Flavio André / MTur Destinos, Public domain; chave `FlavioAndre_RioSucuri_Bonito_MS__40367785564_-c2b1137b`.
