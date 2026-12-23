@@ -104,10 +104,10 @@
    },
    "itens": [
     {
-     "pt": "A malária é transmitida por mosquitos que picam sobretudo do anoitecer ao amanhecer. Os que passam dengue, zika e chikungunya picam também de dia. Proteja-se em todos os horários.",
-     "en": "Malaria is spread by mosquitoes that bite mostly between dusk and dawn. Those that carry dengue, Zika and chikungunya also bite by day. Protect yourself at all hours.",
-     "es": "La malaria la transmiten mosquitos que pican sobre todo entre el anochecer y el amanecer. Los del dengue, el zika y el chikunguña pican también de día. Protégete a todas horas.",
-     "fr": "Le paludisme est transmis par des moustiques qui piquent surtout du crépuscule à l’aube. Ceux de la dengue, du Zika et du chikungunya piquent aussi le jour. Protégez-vous à toute heure."
+     "pt": "A malária é transmitida por mosquitos que picam sobretudo do anoitecer ao amanhecer. Os que passam dengue, zika e chikungunya picam mais ao amanhecer e no fim da tarde. Proteja-se em todos os horários.",
+     "en": "Malaria is spread by mosquitoes that bite mostly between dusk and dawn. Those that carry dengue, Zika and chikungunya bite most around dawn and dusk. Protect yourself at all hours.",
+     "es": "La malaria la transmiten mosquitos que pican sobre todo entre el anochecer y el amanecer. Los del dengue, el zika y el chikunguña pican más al amanecer y al atardecer. Protégete a todas horas.",
+     "fr": "Le paludisme est transmis par des moustiques qui piquent surtout du crépuscule à l’aube. Ceux de la dengue, du Zika et du chikungunya piquent davantage à l’aube et en fin de journée. Protégez-vous à toute heure."
     },
     {
      "pt": "Se o destino tem malária, converse com um médico algumas semanas antes: só ele pode dizer se você precisa de remédio preventivo e qual.",
@@ -233,10 +233,10 @@
      "fr": "Impossible de garder les liquides, ou grande faiblesse."
     },
     {
-     "pt": "A diarreia não passa em alguns dias, ou é um bebê ou uma criança pequena: eles desidratam mais depressa.",
-     "en": "The diarrhoea does not clear in a few days, or the patient is a baby or small child: they dehydrate faster.",
-     "es": "La diarrea no cede en unos días, o se trata de un bebé o un niño pequeño: se deshidratan antes.",
-     "fr": "La diarrhée ne passe pas en quelques jours, ou il s’agit d’un bébé ou d’un jeune enfant : ils se déshydratent plus vite."
+     "pt": "A diarreia não passa em alguns dias, ou é um bebê ou uma criança pequena: o risco de desidratar é maior.",
+     "en": "The diarrhoea does not clear in a few days, or the patient is a baby or small child: their risk of dehydration is higher.",
+     "es": "La diarrea no cede en unos días, o se trata de un bebé o un niño pequeño: el riesgo de deshidratación es mayor.",
+     "fr": "La diarrhée ne passe pas en quelques jours, ou il s’agit d’un bébé ou d’un jeune enfant : le risque de déshydratation est plus élevé."
     }
    ],
    "fontes": [
@@ -306,10 +306,10 @@
    ],
    "alerta": [
     {
-     "pt": "Confusão, fala ou andar alterados, ou sonolência em quem passou frio.",
-     "en": "Confusion, altered speech or walking, or drowsiness in someone who has been cold.",
-     "es": "Confusión, habla o marcha alteradas, o somnolencia en quien ha pasado frío.",
-     "fr": "Confusion, parole ou démarche altérée, ou somnolence chez une personne qui a eu froid."
+     "pt": "Confusão, falta de coordenação ou perda de consciência em quem passou frio.",
+     "en": "Confusion, loss of coordination or loss of consciousness in someone who has been cold.",
+     "es": "Confusión, falta de coordinación o pérdida de conocimiento en quien ha pasado frío.",
+     "fr": "Confusion, perte de coordination ou de connaissance chez une personne qui a eu froid."
     },
     {
      "pt": "Pele que continua dormente, arroxeada ou com bolhas, sobretudo com sangue.",

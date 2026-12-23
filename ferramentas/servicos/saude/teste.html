@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<!-- Teste local. Na pasta: python3 -m http.server 8099 e abrir
+     http://localhost:8099/teste.html?l=fr&tema=claro&pais=xa  (l = pt, en, es, fr; real=1 usa os paises.json e vacinas.json desta pasta) -->
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Teste: Saúde do viajante</title>
+<style>body{margin:0;background:#000}#ex{margin:0;padding:10px 16px;background:#ffd84d;color:#000;font:700 16px/1.4 system-ui}</style></head>
+<body><p id="ex">Página de teste. Os países são inventados; os guias são os de verdade.</p>
+<div id="was-saude"></div>
+<script>
+(function(){var u=new URLSearchParams(location.search),real=u.get('real')==='1';
+if(u.get('tema')==='claro')document.documentElement.setAttribute('data-tema','claro');
+document.getElementById('was-saude').setAttribute('data-lang',u.get('l')||'pt');
+if(real)document.getElementById('ex').textContent='Página de teste com os dados reais desta pasta.';
+window.WAS_SAUDE_BASE=real?'./':'exemplo/';
+var f=window.fetch;window.fetch=function(a,b){return f.call(window,a==='exemplo/guias.json'?'guias.json':a,b);};})();
+</script>
+<script src="saude-1.0.0.js"></script></body></html>

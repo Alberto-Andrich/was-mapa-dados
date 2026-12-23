@@ -238,7 +238,7 @@ async function notaCompartilhada(url, env) {
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
-    if (ehOficial(url.hostname) && !url.pathname.startsWith('/v1/')) return porteiro(req, url);
+    if (ehOficial(url.hostname) && !url.pathname.startsWith('/v1/')) return porteiro(req, url, Date.now(), ctx);
     const previa = linguaDoTeaser(url.pathname); if (previa && !ehOficial(url.hostname)) return desvioDeIdioma(req, url, url.searchParams.get('pais') || (req.cf && req.cf.country)) || teaser(req, previa, false); // ensaio do teaser em workers.dev, fora do Google
     if (url.pathname.startsWith('/v1/c/')) return notaCompartilhada(url, env);
     const dest = url.pathname === ROTA_DEST, expl = url.pathname === ROTA_EXPL, serie = url.pathname === ROTA_SERIE, livros = url.pathname === ROTA_LIVROS, bib = url.pathname === ROTA_BIB;
