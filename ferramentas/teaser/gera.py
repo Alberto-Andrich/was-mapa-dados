@@ -1,7 +1,7 @@
 # Gera v1/teaser/teaser-<V>.js e .css e o HTML da página do teaser, a partir da versão 2.0.12 (backup) e dos dados daqui.
 # Uso: python3 ferramentas/teaser/gera.py   (nunca regravar uma versão já publicada: suba V)
 import json,os,re
-V='3.1.2'; TELAS='5'
+V='3.1.3'; TELAS='5'
 BK='backup-webflow/teaser-3.0.0-2026-12-22/'
 old=open(BK+'6b166d9d3d7daba1067adc15_wasteaser-2.0.12.js').read()
 css=open(BK+'6b166d9dcb69bc08eacc6451_wasteaser-2.0.9.css').read()
@@ -62,7 +62,7 @@ for k,v in T.items():
     else: t=t.replace('var T={','var T={\n'+k+':'+J(v)+',',1)
 # ---------- números (k = chave da contagem ao vivo) ----------
 N=[[10500,'+',['áreas protegidas no mapa','protected areas on the map','áreas protegidas en el mapa','aires protégées sur la carte'],''],
-[295,'',['destinos de aventura','adventure destinations','destinos de aventura','destinations d’aventure'],'destinos'],
+[353,'',['destinos de aventura','adventure destinations','destinos de aventura','destinations d’aventure'],'destinos'],
 [246,'',['exploradores','explorers','exploradores','explorateurs'],'exploradores'],
 [486,'',['livros','books','libros','livres'],'livros'],
 [300,'+',['rotas e caminhos no mapa','routes and trails on the map','rutas y caminos en el mapa','routes et chemins sur la carte'],''],
@@ -86,7 +86,7 @@ F(0,'explorador',['Grandes exploradores','Great explorers','Grandes exploradores
   ['Heróis Invisíveis: guias, cartógrafos e cientistas que fizeram tudo acontecer','Invisible Heroes: the guides, cartographers and scientists who made it all happen','Héroes Invisibles: guías, cartógrafos y científicos que lo hicieron posible','Héros invisibles : guides, cartographes et savants qui ont tout rendu possible']]),
 'LINHA',
 F(0,'destino',['Destinos de aventura','Adventure destinations','Destinos de aventura','Destinations d’aventure'],
- ['Quase 300 parques, montanhas, mares e caminhos pelo mundo, prontos para inspirar a próxima viagem.','Nearly 300 parks, mountains, seas and trails around the world, ready to inspire your next trip.','Casi 300 parques, montañas, mares y caminos por el mundo, listos para inspirar el próximo viaje.','Près de 300 parcs, montagnes, mers et chemins du monde entier, prêts à inspirer votre prochain voyage.'],
+ ['Mais de 350 parques, montanhas, mares e caminhos pelo mundo, prontos para inspirar a próxima viagem.','More than 350 parks, mountains, seas and trails around the world, ready to inspire your next trip.','Más de 350 parques, montañas, mares y caminos por el mundo, listos para inspirar el próximo viaje.','Plus de 350 parcs, montagnes, mers et chemins du monde entier, prêts à inspirer votre prochain voyage.'],
  [['Como chegar, melhor época, custos e o que fazer','How to get there, best season, costs and what to do','Cómo llegar, mejor época, costos y qué hacer','Accès, meilleure saison, budget et que faire'],
   ['Mapa, espécies do lugar e os exploradores que passaram por lá','Map, local wildlife and the explorers who passed through','Mapa, especies del lugar y los exploradores que pasaron por allí','Carte, espèces du lieu et explorateurs qui y sont passés'],
   ['Lugares parecidos no mundo, para comparar e sonhar','Similar places around the world, to compare and dream','Lugares parecidos en el mundo, para comparar y soñar','Des lieux semblables dans le monde, pour comparer et rêver']]),
@@ -177,6 +177,8 @@ extra=[
 ['map',['Mapas históricos','Historic maps','Mapas históricos','Cartes historiques'],['O mundo como era imaginado, de Hereford a Mercator, com zoom.','The world as it was imagined, from Hereford to Mercator, with zoom.','El mundo como se lo imaginaba, de Hereford a Mercator, con zoom.','Le monde tel qu’on l’imaginait, de Hereford à Mercator, avec zoom.']],
 ['doc',['Cartas e diários','Letters and journals','Cartas y diarios','Lettres et journaux de bord'],['Colombo, Cook, Darwin, Amundsen e outros, nas próprias palavras.','Columbus, Cook, Darwin, Amundsen and others, in their own words.','Colón, Cook, Darwin, Amundsen y otros, en sus propias palabras.','Colomb, Cook, Darwin, Amundsen et d’autres, dans leurs propres mots.']],
 ['aud',['Vozes da aventura','Voices of adventure','Voces de la aventura','Voix de l’aventure'],['Shackleton em 1910, o sinal do Sputnik, Gagarin e a Apollo 11, em áudio original.','Shackleton in 1910, the Sputnik signal, Gagarin and Apollo 11, in original audio.','Shackleton en 1910, la señal del Sputnik, Gagarin y el Apolo 11, en audio original.','Shackleton en 1910, le signal de Spoutnik, Gagarine et Apollo 11, en audio original.']],
+['cruz',['Saúde do viajante','Travel health','Salud del viajero','Santé du voyageur'],['Vacinas, malária e guias curtos de saúde, país por país, com fontes oficiais.','Vaccines, malaria and short health guides, country by country, with official sources.','Vacunas, malaria y guías cortas de salud, país por país, con fuentes oficiales.','Vaccins, paludisme et guides santé courts, pays par pays, avec des sources officielles.']],
+['boia',['Resgate e emergência','Rescue and emergency','Rescate y emergencia','Secours et urgences'],['Os telefones de emergência de 243 países e territórios, com fonte e data.','Emergency numbers for 243 countries and territories, with source and date.','Los teléfonos de emergencia de 243 países y territorios, con fuente y fecha.','Les numéros d’urgence de 243 pays et territoires, avec source et date.']],
 ['paw',['Fauna dos destinos','Wildlife of the destinations','Fauna de los destinos','La faune des destinations'],['As espécies que você pode encontrar em cada lugar.','The species you may come across in each place.','Las especies que puedes encontrar en cada lugar.','Les espèces que vous pouvez croiser dans chaque lieu.']]]
 M=msrc[:-2]+',\n'+',\n'.join(J(e) for e in extra)+'];\n'
 # ---------- reportagens ----------
@@ -218,7 +220,9 @@ hero:G+'<circle cx="20" cy="13" r="7"/><path d="M7 35c0-8 6-12 13-12s13 4 13 12"
 map:G+'<path d="M5 10l10-4 10 4 10-4v24l-10 4-10-4-10 4z"/><path d="M15 6v24M25 10v24" stroke="#b90000"/></g>',
 doc:G+'<path d="M10 5h15l6 6v24H10z"/><path d="M25 5v6h6"/><path d="M15 18h11M15 23h11M15 28h7" stroke="#b90000"/></g>',
 aud:G+'<path d="M15 9a5 5 0 0 1 10 0v10a5 5 0 0 1-10 0z"/><path d="M9 18a11 11 0 0 0 22 0M20 29v6M14 35h12" stroke="#b90000"/></g>',
-paw:G+'<ellipse cx="20" cy="27" rx="8" ry="6.500" stroke="#b90000"/><circle cx="9" cy="18" r="3"/><circle cx="16" cy="11" r="3"/><circle cx="24" cy="11" r="3"/><circle cx="31" cy="18" r="3"/></g>'};
+paw:G+'<ellipse cx="20" cy="27" rx="8" ry="6.500" stroke="#b90000"/><circle cx="9" cy="18" r="3"/><circle cx="16" cy="11" r="3"/><circle cx="24" cy="11" r="3"/><circle cx="31" cy="18" r="3"/></g>',
+cruz:G+'<circle cx="20" cy="20" r="15"/><path d="M20 12v16M12 20h16" stroke="#b90000"/></g>',
+boia:G+'<circle cx="20" cy="20" r="15"/><circle cx="20" cy="20" r="6.500" stroke="#b90000"/><path d="M9.400 9.400l6 6M30.600 9.400l-6 6M9.400 30.600l6-6M30.600 30.600l-6-6"/></g>'};
 """
 a=old.index('var TL='); b=old.index('var BKC='); TL=old[a:b]
 a=old.index('var BKC='); b=old.index('function BOOKS'); BKC=re.sub(r'"([0-9a-f]{24}_capa[^"]+)"',lambda m:'"'+leve(m.group(1),480)+'"',old[a:b])
