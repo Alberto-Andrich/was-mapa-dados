@@ -1,25 +1,181 @@
 {
- "gerado": "2026-12-23T12:31+00:00",
+ "gerado": "2026-12-23T19:13+00:00",
  "status": {
-  "sd-sci": "ok 50 de 60",
-  "sd-env": "ok 36 de 60",
+  "sd-sci": "ok 49 de 60",
+  "sd-env": "ok 37 de 60",
   "conv": "ok 7 de 25",
-  "mongabay": "ok 23 de 32",
+  "mongabay": "ok 24 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
   "deeperblue": "ok 26 de 30",
   "divemag": "ok 9 de 10",
   "scubadiving": "ok 0 de 10",
-  "nasa-news": "ok 9 de 10",
+  "nasa-news": "ok 10 de 10",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
-  "nasa-iotd": "ok 6 de 60",
+  "nasa-iotd": "ok 7 de 60",
   "nasa-apod": "ok 11 de 30",
-  "esa-eo": "ok 0 de 15",
+  "esa-eo": "ok 1 de 15",
   "explorersweb": "ok 18 de 63",
-  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
+  "gripped": "ok 9 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "2ad20f9d97",
+   "feed": "deeperblue",
+   "fonte": "DeeperBlue",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "Autonomous Vessel To Patrol Australian Marine Parks",
+   "link": "https://www.deeperblue.com/autonomous-vessel-to-patrol-australian-marine-parks/",
+   "data": "2026-12-23T18:00:00+00:00",
+   "desc": "Parks Australia and the Reef Authority have launched a joint operation using an autonomous vessel to monitor the Coral Sea and Great Barrier Reef marine parks.",
+   "img": ""
+  },
+  {
+   "id": "3697408abb",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
+   "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "data": "2026-12-23T17:00:09+00:00",
+   "desc": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s […]",
+   "img": ""
+  },
+  {
+   "id": "8599d39819",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+   "data": "2026-12-23T16:02:41+00:00",
+   "desc": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more […]",
+   "img": ""
+  },
+  {
+   "id": "0842423861",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Young people take on the challenges of protecting the natural world in 2026",
+   "link": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/",
+   "data": "2026-12-23T16:00:33+00:00",
+   "desc": "Mongabay explored several youth conservation initiatives in 2026, highlighting the inspiring ways young people globally are helping conserve nature. Mongabay Kids launches Wild Guardians: A free education initiative to engage children with nature Mongabay Kids has launched Wild Guardians, a free multimedia educational series that connects upper elementary students with nature and to help inspire them to […]",
+   "img": ""
+  },
+  {
+   "id": "8ce6807d7f",
+   "feed": "nasa-iotd",
+   "fonte": "NASA Image of the Day",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Christmas in Low Earth Orbit",
+   "link": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
+   "data": "2026-12-23T15:55:00+00:00",
+   "desc": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption \" It's beginning to look a lot like Christmas in low Earth orbit....\"",
+   "img": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg"
+  },
+  {
+   "id": "9a7fbc32d1",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Christmas in Low Earth Orbit",
+   "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
+   "data": "2026-12-23T15:53:02+00:00",
+   "desc": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption ” It’s beginning to look a lot like Christmas in low Earth orbit….” International Space Station crews have marked Thanksgiving, Christmas, Hanukkah, the new year, birthdays, and national holidays as they circle the planet every 90 minutes. Keep up […]",
+   "img": ""
+  },
+  {
+   "id": "fff2a78ede",
+   "feed": "esa-eo",
+   "fonte": "ESA",
+   "cat": "espaco",
+   "lic": "cc-by-sa-igo",
+   "titulo": "Watch live: Italy expands IRIDE constellation",
+   "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/watch-live-italy-expands-iride-constellation",
+   "data": "2026-12-23T15:15:00+00:00",
+   "desc": "The next six satellites in the IRIDE constellation will be launched on board a Vega-C rocket on 28 December at 10:44 CET. Watch live coverage from 10:25 CET.",
+   "img": "https://media.esa.int/global/public/common/image/2026/11/402585/image-thumb__402585__fit_large/nimbus-sar-iride.9fc8d363.webp"
+  },
+  {
+   "id": "bb5585a6d3",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
+   "link": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/",
+   "data": "2026-12-23T15:14:20+00:00",
+   "desc": "For the first time in more than 20 years, an annual report on the state of the Arctic was published without support from the U.S. government’s National Oceanic and Atmospheric Administration (NOAA). Human-induced climate change is causing the Arctic to warm faster than any other region. Arctic meltwater in turn contributes to sea level rise […]",
+   "img": ""
+  },
+  {
+   "id": "9e6ce64c7d",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Jost Kobusch Stops Short of Camp 1 on Everest West Ridge",
+   "link": "https://explorersweb.com/jost-kobusch-stops-short-of-camp-1-on-everest-west-ridge/",
+   "data": "2026-12-23T14:56:27+00:00",
+   "desc": "Jost Kobusch finally started up Everest today, bound for Camp 1 at 5,700m -- but his tracker locates him slightly lower than planned.",
+   "img": ""
+  },
+  {
+   "id": "21b5987578",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy",
+   "link": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/",
+   "data": "2026-12-23T14:49:58+00:00",
+   "desc": "“I have no doubt that Jeff and Lauren deeply care about nature,” Cristián Samper, a managing director at the Bezos Earth Fund, says of the Amazon.com billionaire and his wife. He cites not only Bezos’s philanthropic spending, but also his own experiences traveling with the tech mogul through some of the world’s most important forest […]",
+   "img": ""
+  },
+  {
+   "id": "dabda378e3",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "A trip through a wolf’s gut helps blueberries grow",
+   "link": "https://news.mongabay.com/short-article/2026/12/a-trip-through-a-wolfs-gut-helps-blueberries-grow/",
+   "data": "2026-12-23T14:00:21+00:00",
+   "desc": "In July and August, the gray wolves of northern Minnesota have a considerable appetite for fruit. At the height of the season, berries can account for 83% of an adult wolf’s weekly diet. Blueberries seem to benefit from being eaten, reports Mongabay’s Liz Kimbrough. Researchers writing in Biology Letters found that seeds recovered from wolf […]",
+   "img": ""
+  },
+  {
+   "id": "978de1371f",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+   "data": "2026-12-23T12:41:56+00:00",
+   "desc": "The James Webb Space Telescope has uncovered the most distant Little Red Dot ever discovered, dating back to just 400 to 500 million years after the Big Bang. These mysterious cosmic objects may represent an early stage in the formation of supermassive black holes. The discovery offers a rare glimpse into the infant universe and could help explain how enormous black holes grew so astonishingly quickly.",
+   "img": ""
+  },
+  {
+   "id": "d0ede57ded",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
+   "data": "2026-12-23T12:20:43+00:00",
+   "desc": "The dramatic rescue and reunion of an orphaned elephant calf reveals the remarkable intelligence, communication skills, and lifelong family bonds of African elephants. Scientists are uncovering the secrets of these complex societies to help protect elephants in a rapidly changing world.",
+   "img": ""
+  },
   {
    "id": "ac7380454c",
    "feed": "deeperblue",
@@ -89,7 +245,7 @@
    "titulo": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
    "data": "2026-12-23T05:05:00+00:00",
-   "desc": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]",
+   "desc": "APODScienceAPODAPOD: 2026 December 23 – The…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing Corpse in SNR G156.2+5.7 Explanation: What is at the center of this supernova […]",
    "img": ""
   },
   {
@@ -213,6 +369,18 @@
    "img": ""
   },
   {
+   "id": "fce454b5ac",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074042.htm",
+   "data": "2026-12-22T19:08:51+00:00",
+   "desc": "A newly discovered star hurtling around the Milky Way’s supermassive black hole could push Einstein’s theory of gravity to its limits. Its extreme orbit may help scientists uncover subtle flaws in our understanding of gravity and bring them closer to solving one of the biggest mysteries in physics.",
+   "img": ""
+  },
+  {
    "id": "8bf8a3b493",
    "feed": "conv",
    "fonte": "The Conversation",
@@ -222,6 +390,18 @@
    "link": "https://theconversation.com/nz-neighbourhoods-are-getting-hotter-planners-must-make-room-for-trees-and-wildlife-298344",
    "data": "2026-12-22T18:52:53+00:00",
    "desc": "As New Zealand gets hotter, cities will need more urban biodiversity to reduce heat exposure and protect people’s health.",
+   "img": ""
+  },
+  {
+   "id": "ff33cbc4ff",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "A bizarre contagious cancer is spreading from fish to fish",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261222065129.htm",
+   "data": "2026-12-22T18:40:30+00:00",
+   "desc": "Scientists have discovered a remarkably unusual cancer that spreads directly between catfish, with living tumor cells behaving like infectious parasites. The disease may have existed for centuries and suggests that contagious cancers could be more widespread in nature than previously thought.",
    "img": ""
   },
   {
@@ -485,7 +665,7 @@
    "titulo": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
    "data": "2026-12-22T05:05:00+00:00",
-   "desc": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and […]",
+   "desc": "APODScienceAPODAPOD: 2026 December 22 –…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and Sing with Gaia Explanation: How do stars move across the sky? ESA’s Gaia […]",
    "img": ""
   },
   {
@@ -525,18 +705,6 @@
    "img": ""
   },
   {
-   "id": "bd01c2ae58",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "NASA Awards Contracts to Expand Moon Base Development",
-   "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-   "data": "2026-12-21T22:06:50+00:00",
-   "desc": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two options, is valued at approximately $160 million for integration, testing, and delivering LID-1 to the lunar surface […]",
-   "img": ""
-  },
-  {
    "id": "13bac8a63f",
    "feed": "mongabay",
    "fonte": "Mongabay",
@@ -546,18 +714,6 @@
    "link": "https://news.mongabay.com/2026/12/caribbean-fish-conservation-must-look-beyond-reefs-commentary/",
    "data": "2026-12-21T21:54:50+00:00",
    "desc": "Protecting Caribbean reef fish requires more than conserving the reefs where adults are most visible. It also means paying attention to the coastal habitats young fish use, the environmental pressures affecting those places, and the connections between shorelines and reef ecosystems. Caribbean marine conservation should give these nearshore environments a more consistent place in monitoring […]",
-   "img": ""
-  },
-  {
-   "id": "717fa5069c",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "NASA Looks Ahead to Moon Base Mission Control",
-   "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-   "data": "2026-12-21T21:05:16+00:00",
-   "desc": "NASA leaders and Apollo flight director Gene Kranz came together at Johnson Space Center to share the agency’s vision for Moon Base Mission Control.",
    "img": ""
   },
   {
@@ -813,18 +969,6 @@
    "img": ""
   },
   {
-   "id": "60a7c2cba1",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "In memoriam: 94 lives devoted to nature",
-   "link": "https://news.mongabay.com/2026/12/in-memoriam-94-lives-devoted-to-nature/",
-   "data": "2026-12-21T01:36:55+00:00",
-   "desc": "2026 was another year of notable losses in conservation. They range from the world famous like Raoni Metuktire, Birutė Galdikas, Peter Raven, and Ted Turner to the less well known, like Justin Claude Rakotoarisoa, Marcilene Liana Guajajara, Mona Khalil, and Filip Damen. Some, like Lydia Möcklinghoff and Alexine Keuroghlian spent decades primarily studying a single […]",
-   "img": ""
-  },
-  {
    "id": "b3cc69ac0c",
    "feed": "gripped",
    "fonte": "Gripped",
@@ -1029,18 +1173,6 @@
    "img": ""
   },
   {
-   "id": "6c8a3d6f3a",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "When the Amazon is your aquarium",
-   "link": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
-   "data": "2026-12-19T09:56:31+00:00",
-   "desc": "RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems in the Brazilian Amazon. Known as piabeiros, these fishermen are often overlooked in the global aquarium industry, a market estimated to be worth up to […]",
-   "img": ""
-  },
-  {
    "id": "5f1627b64b",
    "feed": "deeperblue",
    "fonte": "DeeperBlue",
@@ -1086,18 +1218,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
    "data": "2026-12-19T02:35:19+00:00",
    "desc": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago. Advanced computer simulations reveal that two interacting subduction zones generated additional stress across the vast Pacific Ocean, potentially accelerating the formation of the Gulf of California by 30 to 80 million years.",
-   "img": ""
-  },
-  {
-   "id": "fddc35b526",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Prague shoppers snap up ‘imperfect’ Christmas trees from Czech forests",
-   "link": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
-   "data": "2026-12-18T21:16:42+00:00",
-   "desc": "PRAGUE (AP) — Perfectly symmetrical conifers have long seemed to be a nonnegotiable part of Christmas in the Czech Republic. But Christmas tree shoppers in Prague now have an alternative to those picture-perfect trees grown on farms. A byproduct of forest thinning, some of these trees are crooked, or have branches where you might not […]",
    "img": ""
   },
   {
@@ -1557,18 +1677,6 @@
    "img": ""
   },
   {
-   "id": "aca6f42cda",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Scientists discover the brain’s secret weapon against cancer",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
-   "data": "2026-12-16T03:15:28+00:00",
-   "desc": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite. By suppressing calcium signals inside glioma cells, inhibitory neurons effectively dampen the molecular machinery that drives tumor growth.",
-   "img": ""
-  },
-  {
    "id": "5ce6b624df",
    "feed": "sd-sci",
    "fonte": "ScienceDaily",
@@ -1738,7 +1846,7 @@
   },
   {
    "id": "9fba0a342f",
-   "feed": "sd-sci",
+   "feed": "sd-env",
    "fonte": "ScienceDaily",
    "cat": "terra",
    "lic": "com",
@@ -2022,66 +2130,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
    "data": "2026-12-13T00:55:40+00:00",
    "desc": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer research.",
-   "img": ""
-  },
-  {
-   "id": "269d6726f2",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "The Maldives Announces Manta Ray Nursery",
-   "link": "https://www.deeperblue.com/the-maldives-announces-manta-ray-nursery/",
-   "data": "2026-12-12T18:00:00+00:00",
-   "desc": "A new study has confirmed Maamunagau Lagoon in the Maldives’ Raa Atoll as the country’s first scientifically recognized reef manta ray nursery.",
-   "img": ""
-  },
-  {
-   "id": "0e8d42c0ae",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Weekend Warm-Up: Etterklang",
-   "link": "https://explorersweb.com/weekend-warm-up-etterklang/",
-   "data": "2026-12-12T14:00:04+00:00",
-   "desc": "Fear is something every big-mountain skier deals with but not all have to overcome how that fear echoes early memories, as Tonje Kvivik has.",
-   "img": ""
-  },
-  {
-   "id": "0eb515f8a4",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Shark-mounted cameras reveal the secret lives of the world’s largest fish",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261210215202.htm",
-   "data": "2026-12-12T13:36:16+00:00",
-   "desc": "Shark-mounted cameras have revealed that whale sharks are surprisingly versatile feeders, casually snacking at depths previously overlooked by researchers. Their diverse feeding strategies may explain how the world's largest fish thrives in oceans where food is often scarce.",
-   "img": ""
-  },
-  {
-   "id": "2fc80589fd",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
-   "data": "2026-12-12T13:10:49+00:00",
-   "desc": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole. Captured in just nine hours, the unprecedented image allows astronomers to reconstruct billions of years of cosmic history.",
-   "img": ""
-  },
-  {
-   "id": "7323f8f463",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "NASA’s Roman Telescope captures 2 million stars in a breathtaking billion-pixel image",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
-   "data": "2026-12-12T12:54:50+00:00",
-   "desc": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding of the lives and deaths of stars.",
    "img": ""
   },
   {
