@@ -66,7 +66,7 @@ mega('rep')+mega('terr')+mega('expl')+mega('serv')+mega('acer')+mega('was')+
 '<div class="wn-dr" id="wn-dr" hidden><div class="wn-dr-in"><a class="wn-bmap" href="'+mapa+'">'+G+t('Abrir o Mapa da aventura')+'</a><p class="wn-nt">'+t('Novidades')+'</p><div class="wn-row">'+
 NOV.map(function(n){return '<a class="wn-card" href="'+n[2]+'"><span class="wn-ph" data-bg="'+n[3]+'"></span><span class="wn-tx"><span class="wn-k">'+e(n[0])+'</span><strong>'+e(n[1])+'</strong></span></a>'}).join('')+
 '</div><div class="wn-acs">'+ac('rep')+ac('terr')+ac('expl')+ac('serv')+ac('acer')+ac('was')+'</div><div class="wn-ft"><div class="wn-lk"><a href="/contact/cadastrar-mailing">'+t('Newsletter')+'</a><a href="/search">'+t('Buscar')+'</a></div>@@LG@@</div></div></div></div>';
-html=html.split('href="/mundo-was/territorios-de-aventura"').join('data-terr-av="1" href="/mundo-was/territorios-de-aventura"'); /* 3.41: antes entrava pelo site-head, que contava com Destinos em primeiro */
+html=html.split('href="'+M+'territorios-de-aventura"').join('data-terr-av="1" href="'+M+'territorios-de-aventura"'); /* 3.42: antes entrava pelo site-head, que contava com Destinos em primeiro */
 html=html.split('href="/on-this-day"').join('data-nd-menu="1" href="/on-this-day"');
 html=html.split('href="/about/palavra-do-presidente"').join('data-pp="1" data-wn="1" href="/about/palavra-do-presidente"');
 if(PF)html=html.replace(/href="\/(?!\/)/g,'href="'+PF+'/');
@@ -108,7 +108,7 @@ function init(){
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();
 })();
 
-/* 3.41 (23/12/2026, pedido do Alberto 10h44 a 11h35): mapa sempre a esquerda (depois do botao de menu); seletor de tema no fim, a direita. O tema-*.js e o ajustes-*.js criam os dois botoes; aqui eles so mudam de lugar. */
+/* 3.42 (23/12/2026, pedido do Alberto 10h44 a 11h35): mapa sempre a esquerda (depois do botao de menu); seletor de tema no fim, a direita. O tema-*.js e o ajustes-*.js criam os dois botoes; aqui eles so mudam de lugar. */
 (function(){
  function lugar(){
   var gs=document.querySelectorAll('.wn .wn-in>.wn-g');if(gs.length<2)return false;var esq=gs[0],dir=gs[gs.length-1],ham=esq.querySelector('.wn-n'),t=document.querySelector('.wn-bar .wn-tema'),m=document.querySelector('.wn-bar .wn-mapa-btn'),noMapa=/mapa-da-aventura\/?$/.test(location.pathname);
@@ -123,4 +123,4 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
 /* 3.38 (23/12/2026, pedido do Alberto 09h56): sem doacao, apoio nem associacao por enquanto. Desfazer: voltar ao menu-3.37.js */
 (function(){var s=document.createElement('style');s.id='was-sem-apoio';s.textContent='#apoie-e-participe,#w-tabs-0-data-w-tab-6,#w-tabs-0-data-w-pane-6,a[href$="#apoie-e-participe"],a[href*="/membership/"],a[href*="/membros/planos"],a[href*="/planos-de-associacao"]{display:none!important}';(document.head||document.documentElement).appendChild(s)})();
 /* 3.39 (23/12/2026, pedido do Alberto 10h36): 'Destinos e mapas' virou 'Destinos'; o mapa ja tem icone proprio na barra */
-/* 3.41: menus Historias (reportagens e series), Destinos, Gente, Servicos | Acervo (menu proprio), A WAS. Desfazer: voltar ao menu-3.39.js */
+/* 3.42: menus Historias (reportagens e series), Destinos, Gente, Servicos | Acervo (menu proprio), A WAS. Desfazer: voltar ao menu-3.39.js */
