@@ -31,3 +31,4 @@ Amostra: Parque Nacional Suíço, Grand Canyon, Hekla, Victoria Falls e os 9 nov
 | Quando | Dia | Acumulado do ciclo (4/12 a 3/1) | Nota |
 |---|---|---|---|
 | 22/12 06h08 | 22/12 parcial: 374,68 MB | 261,23 GB (522% de 50 GB) | Dia anterior: 4,8 GB (Alberto). Pico do ciclo: 37,72 GB em 15/12. No ritmo, fecharia entre ~1,0 GB (dia contado em UTC) e ~1,5 GB (dia em Brasília); o painel pode atrasar |
+| 22/12 19h52 | 22/12 parcial: 1,1 GB | 261,95 GB | O painel mostra "Assets" = 20,93 GB no ciclo: o resto são páginas (HTML). Domínio oficial atrás do porteiro desde 19h58 |

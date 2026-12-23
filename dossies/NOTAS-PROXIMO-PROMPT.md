@@ -7,4 +7,4 @@ O prompt do próximo chat COMEÇA com:
 Repetir estas duas linhas no início de todos os prompts gerados daqui em diante.
 
 # Missão permanente (pedido do Alberto, 21/12/2026 21h43)
-Todo prompt gerado leva, logo depois das prioridades, o bloco "MISSÃO: TRÁFEGO, SEO E GENTE FELIZ NO SITE" (texto em dossies/PROMPT-WAS-INICIAL-72.md), que aponta para dossies/MISSAO-TRAFEGO-SEO.md. Nunca tirar.
+Todo prompt gerado leva, logo depois das prioridades, o bloco "MISSÃO: TRÁFEGO, SEO E GENTE FELIZ NO SITE" (texto em dossies/PROMPT-WAS-INICIAL-73.md), que aponta para dossies/MISSAO-TRAFEGO-SEO.md. Nunca tirar.

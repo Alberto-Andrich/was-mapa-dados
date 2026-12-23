@@ -1,7 +1,7 @@
 import cv2, numpy as np, json, math, subprocess, os, sys
 from PIL import Image, ImageDraw, ImageFont
 R='/home/claude/was-mapa-dados/'; W,H,F=1080,1920,30
-FT=json.load(open('/tmp/fotos.json')); RED=(185,0,0)
+FT=json.load(open(''+__import__('os').path.dirname(__import__('os').path.abspath(__file__))+'/fotos.json')); RED=(185,0,0)
 def rd(p): return np.array(Image.open(p).convert('RGB'))
 def sharp(a,k=.45): b=cv2.GaussianBlur(a,(0,0),1.6); return cv2.addWeighted(a,1+k,b,-k,0)
 _c={}
