@@ -133,3 +133,4 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - 23/12/2026 18h07: Parte A do lote 8 pronta, calendario-2027.md. Sem confirmar: 12 eventos, com o motivo de cada um na tabela.
 - 23/12/2026 18h20: Parte B do lote 8 pronta, pesquisa-comida.md, 25 histórias. O que tem uma fonte só está marcado em cada história; licenças das imagens conferidas no Commons.
 - e213 Luxor e o Vale dos Reis, 23/12/2026 18h20: 4 línguas, com o eclipse de 02/08/2027. EUA nível 2 (24/11/2026); Reino Unido deixa Luxor fora do alerta do deserto (04/12/2026). Sem confirmar: tumba de Nefertari, horário dos monumentos no dia do eclipse, visto para brasileiros.
+- e214 Pirâmides de Gizé, 23/12/2026 18h20: 4 línguas. EUA nível 2 (24/11/2026); Reino Unido desaconselha o deserto a oeste, não cita as pirâmides (04/12/2026). A pirâmide de Quéfren sobe para 500 libras em 01/04/2027: atualizar. Sem confirmar: horário (o site oficial e os guias divergem).
