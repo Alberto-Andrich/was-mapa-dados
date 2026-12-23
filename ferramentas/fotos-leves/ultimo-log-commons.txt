@@ -1,10 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 778 erros: 0
-lista: 86; faltam: 4
-ok Failaka_Island-ad9ea37d (1920, 1440)
-ok Khongoryn_Els_05-bfc7a0e6 (1920, 1280)
-ok Phnom_Kulen__Cambodia__2211417201_-980d7e46 (1920, 1440)
-ok The_marshes_of_Iraq-beed31c1 (1920, 1280)
-novas: 4 prontas: 782 erros: 0
+novas: 0 prontas: 782 erros: 0
+lista: 88; faltam: 2
+ok Sharp_Island__Hong_Kong_04-4e95fe18 (1920, 1440)
+ok Tubbataha_Park_Ranger_Station-c64a5ca (1920, 1159)
+novas: 2 prontas: 784 erros: 0
