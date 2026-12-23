@@ -153,7 +153,7 @@
       r(' .er-v', 'margin:0 0 12px;padding:0 0 0 20px;list-style:disc') + r(' .er-v li', 'margin:0 0 4px') +
       r(' .er-lk', 'display:flex;flex-wrap:wrap;gap:12px;margin:0 0 16px') +
       r(' .er-fo', 'font-size:16px') + r(' .er-fo ul', 'list-style:none;margin:0;padding:0') + r(' .er-fo li', 'margin:0') +
-      r(' .er-fo a', 'display:inline-flex;align-items:center;min-height:44px') + r(' .er-fo p', 'margin:0 0 4px') +
+      r(' .er-fo a', 'display:inline-flex;align-items:center;min-height:44px;min-width:44px') + r(' .er-fo p', 'margin:0 0 4px') +
       /* guias */
       r(' .er-gs', 'max-width:980px;margin-top:16px') +
       r(' .er-gi', 'margin:0 0 12px;border:1px solid #2d3748;border-radius:10px;overflow:hidden;background:#161b22!important;scroll-margin-top:90px', 'background:#fff!important;border-color:#d8d1c2') +
