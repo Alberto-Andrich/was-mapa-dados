@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T19:13+00:00",
+ "gerado": "2026-12-23T20:50+00:00",
  "status": {
   "sd-sci": "ok 49 de 60",
   "sd-env": "ok 37 de 60",
@@ -15,11 +15,23 @@
   "nasa-iotd": "ok 7 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 1 de 15",
-  "explorersweb": "ok 18 de 63",
+  "explorersweb": "ok 19 de 63",
   "gripped": "ok 9 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "8e578979cc",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Kobusch's Delayed Update: He's in Camp 1 on Everest, After All",
+   "link": "https://explorersweb.com/kobuschs-delayed-update-hes-in-camp-1-on-everest-after-all/",
+   "data": "2026-12-23T20:49:32+00:00",
+   "desc": "The climber did reach Camp 1 at 5,700m for the night, contrary to what his tracker, which was meant to provide real-time updates, showed.",
+   "img": ""
+  },
   {
    "id": "2ad20f9d97",
    "feed": "deeperblue",
