@@ -400,3 +400,30 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e147 · Lago Lalolalo (WF), 2026-12-23
 - Item `6b2bf74316cc9e490addb2c6`, slug `lake-lalolalo-wallis`, fila `e147-lalolalo.json`, alerta `wf`, atlas-rascunho. Foto `Wallis le lac Lalolalo.jpg`, Vogensto, CC BY-SA 4.0; chave `Wallis_le_lac_Lalolalo-b1da2902`.
+
+## e149 · Bounty Bay (PN), 2026-12-23
+- Item `6b2bfa4d16ab16bfe1b05299`, slug `bounty-bay-pitcairn`, fila `e149-bounty-bay.json`, alerta `pn`, atlas-rascunho. Foto `Approaching Bounty Bay - panoramio.jpg`, Henning Axt, CC BY-SA 3.0; chave `Approaching_Bounty_Bay_-_panoramio-c2b9a0e4`.
+
+## e150 · Horseshoe Bay (BM), 2026-12-23
+- Item `6b2bfa4d16ab16bfe1b0529e`, slug `horseshoe-bay-bermuda`, fila `e150-horseshoe-bay.json`, alerta `bm`, atlas-rascunho. Foto `Horseshoe Bay beach, Bermuda IMG 0349.jpg`, Captain-tucker, CC BY-SA 4.0; chave `Horseshoe_Bay_beach__Bermuda_IMG_0349-6374b205`.
+
+## e151 · Île aux Marins (PM), 2026-12-23
+- Item `6b2bfa4d16ab16bfe1b052a3`, slug `ile-aux-marins`, fila `e151-ile-aux-marins.json`, alerta `pm`, atlas-rascunho. Foto `Ile aux Marins 03 08 2019.jpg`, Sebastien Mirouze Paulirou, CC BY-SA 4.0; chave `Ile_aux_Marins_03_08_2019-1ee1e7ee`.
+
+## e152 · Múlafossur e Gásadalur (FO), 2026-12-23
+- Item `6b2bfa4d16ab16bfe1b052a8`, slug `mulafossur-gasadalur`, fila `e152-mulafossur.json`, alerta `fo`, atlas-rascunho. Foto `Waterfall at Gasadalur, Faroe Islands.jpg`, Felipe Tofani, CC BY-SA 2.0; chave `Waterfall_at_Gasadalur__Faroe_Islands-d450eb36`.
+
+## e153 · Rochedo de Gibraltar (GI), 2026-12-23
+- Item `6b2bfa4d16ab16bfe1b052ad`, slug `rock-of-gibraltar`, fila `e153-gibraltar.json`, alerta `gi`, atlas-rascunho. Foto `Rock of Gibraltar South View.jpg`, Joe Vinent, CC BY 3.0; chave `Rock_of_Gibraltar_South_View-2b54e66`.
+
+## e154 · Calf of Man (IM), 2026-12-23
+- Item `6b2bfa4d16ab16bfe1b052b2`, slug `calf-of-man`, fila `e154-calf-of-man.json`, alerta `im`, atlas-rascunho. Foto `Calf of Man Isle of Man.jpg`, Travelling Britain, CC BY-SA 4.0; chave `Calf_of_Man_Isle_of_Man-2a7bd7f2`.
+
+## e155 · La Corbière (JE), 2026-12-23
+- Item `6b2bfa9a370154d6dd3d82be`, slug `la-corbiere-jersey`, fila `e155-la-corbiere.json`, alerta `je`, atlas-rascunho. Foto `Corbière Lighthouse, Jersey (Unsplash).jpg`, Luke Porter, CC0; chave `Corbi_re_Lighthouse__Jersey__Unsplash_-8b37e2c8`.
+
+## e156 · La Coupée (GG), 2026-12-23
+- Item `6b2bfa9a370154d6dd3d82c3`, slug `la-coupee-sark`, fila `e156-la-coupee.json`, alerta `gg`, atlas-rascunho. Foto `Sark Coupee.jpg`, Clemensfranz, CC BY-SA 3.0; chave `Sark_Coupee-4c1b444b`.
+
+## e157 · Kökar (AX), 2026-12-23
+- Item `6b2bfa9a370154d6dd3d82c8`, slug `kokar-aland`, fila `e157-kokar.json`, alerta `ax`, atlas-rascunho. Foto `Kökar aerial.jpg`, kallerna, CC BY-SA 4.0; chave `K_kar_aerial-94cd215e`.
