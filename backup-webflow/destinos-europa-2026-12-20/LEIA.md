@@ -274,3 +274,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e102 · Darvaza (TM), 2026-12-23
 - Item `6b2bc59b45c0864b858ea205`, slug `darvaza-gas-crater`, fila `e102-turcomenistao.json`, alerta `tm`, atlas-rascunho. Foto `The_Door_to_Hell.jpg`, flydime, CC BY-SA 2.0; chave `The_Door_to_Hell-3e8b1910`.
+
+## e103 · Song-Kul (KG), 2026-12-23
+- Item `6b2bd137b0c0a80f709e111d`, slug `song-kul`, fila `e103-quirguistao.json`, alerta `kg`, atlas-rascunho. Foto `Riding_at_Song_Kol_lake.jpg`, Kondephy, CC BY-SA 4.0; chave `Riding_at_Song_Kol_lake-894ee302`.
