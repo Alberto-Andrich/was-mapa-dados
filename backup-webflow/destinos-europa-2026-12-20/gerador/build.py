@@ -80,7 +80,7 @@ def hero(u, alt):
     ss = f' srcset="{u800(u)} 800w, {u} 1600w" sizes="(max-width: 1440px) 96vw, 1380px"' if _tem800(u) else ''
     return f'<img src="{u}"{ss} alt="{H.escape(alt, quote=True)}" class="ds-hero-img" fetchpriority="high" decoding="async">'
 ASIA='0a3cdd631394d6dfc8e90c02ad27061a'; OCEANIA='001e999a9102628208e64ba8dbaa8d37'
-REG = {ASIA:{'pt':'Ásia','en':'Asia','es':'Asia','fr':'Asie'}, OCEANIA:{'pt':'Oceania','en':'Oceania','es':'Oceanía','fr':'Océanie'}}
+REG = {'f4da0caf1f775c104b6fbc06bc609dd1':{'pt': 'América do Sul', 'en': 'South America', 'es': 'América del Sur', 'fr': 'Amérique du Sud'}, '238e0940e5cb58e657aef7cd81ef2c80':{'pt': 'América do Norte', 'en': 'North America', 'es': 'América del Norte', 'fr': 'Amérique du Nord'}, 'd52c4bb953694d98fa3dccaf1a298af1':{'pt': 'África', 'en': 'Africa', 'es': 'África', 'fr': 'Afrique'}, 'b1781d39465414bac2f2d14da0d8927e':{'pt': 'América Central e Caribe', 'en': 'Central America and the Caribbean', 'es': 'América Central y el Caribe', 'fr': 'Amérique centrale et Caraïbes'}, ASIA:{'pt':'Ásia','en':'Asia','es':'Asia','fr':'Asie'}, OCEANIA:{'pt':'Oceania','en':'Oceania','es':'Oceanía','fr':'Océanie'}}
 SITE = 'https://worldadventuresociety.org'
 def url_lg(D, lg): return f"{SITE}{'' if lg == 'pt' else '/' + lg}/destinations/{D['slug']}"
 _BC = {'pt': 'Mapa da aventura', 'en': 'Adventure Map', 'es': 'Mapa de la aventura', 'fr': 'Carte de l’aventure'}
