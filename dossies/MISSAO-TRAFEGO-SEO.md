@@ -20,12 +20,12 @@ Amostra: Parque Nacional Suíço, Grand Canyon, Hekla, Victoria Falls e os 9 nov
 - **Feito:** 1.127 fotos principais (nos destinos, 4 línguas) sem `lazy`, com `fetchpriority="high"` e versão menor quando existe.
 - **Feito no gerador:** foto de 800 px para celular, dados estruturados com o endereço na língua da página, BreadcrumbList.
 - **Falta:** versão de 800/960 px para as fotos antigas de `v1/leves-h` e `v1/leves` que só têm 1600 (cerca de 700 e 1.950); dá para gerar a partir do próprio 1600 e rodar o otimiza de novo.
-- **Falta (painel, item 34 do Alberto):** o site não tem etiqueta canonical. Webflow: Site settings > SEO > Global canonical tag URL.
+- **FEITO 23/12 (chat 73):** canonical pelo porteiro, no domínio oficial.
 - **Falta:** aplicar o truque do og:image nos outros modelos que não têm imagem de compartilhamento (Recordes e os que a nota de 17/12 lista).
 
 ### Home, 21/12/2026, chat 71
 - **Feito:** 20 destinos (e49 a e70) não tinham foto de reserva no script, e 9 apareciam sem foto. `destinos-atlas-1.0.11`.
-- **Falta:** logo depois de publicar, a primeira visita pode esperar mais de 8 s pela lista de destinos (o Worker refaz `v1/cms/destinos-home-1.json` na hora). Fazer o Worker servir a lista antiga enquanto refaz (stale-while-revalidate) em `worker/index.js`, ROTA_DEST.
+- **FEITO 23/12 (chat 73):** o Worker entrega a lista guardada na hora e refaz por trás; botão do mapa sem 301; texto das áreas protegidas corrigido (mais de 10 mil). Antes: logo depois de publicar, a primeira visita podia esperar mais de 8 s pela lista de destinos (o Worker refaz `v1/cms/destinos-home-1.json` na hora). Fazer o Worker servir a lista antiga enquanto refaz (stale-while-revalidate) em `worker/index.js`, ROTA_DEST.
 
 ## Diário do consumo do Webflow (prints do Alberto; meta: menos de ~1,6 GB por dia)
 | Quando | Dia | Acumulado do ciclo (4/12 a 3/1) | Nota |
