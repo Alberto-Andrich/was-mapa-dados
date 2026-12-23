@@ -4,6 +4,8 @@ Regra do Alberto (20/12/2026 18h15): nada fica sem resposta. Toda pergunta, dúv
 
 Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
+> Itens técnicos: o Alberto faz SEMPRE pelo computador. Quando ele avisar que está no computador, passar um a um. Lista completa com ordem: dossies/CHECKLIST-ATE-31-12.md
+
 ## Abertas
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
@@ -11,19 +13,21 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 36 | Média | 22/12 05h24 | Print diário do uso de banda no painel do Webflow (só o painel mostra) | 1º print recebido 22/12 06h08. Próximos: hoje mais tarde e amanhã |
 | 40 | Média | 22/12 07h08 | Canal do WhatsApp da WAS para avisar no lançamento (recomendado); envio automático (WhatsApp empresarial da Meta) fica para depois | Criar o canal e mandar o link, para o botão no teaser |
 | 43 | Média | 22/12 09h25 | Reportagens do teaser: em tela larga o aumento de 30% é aplicado duas vezes (.wt-strip dentro de .wt-sec); corrigir? | Sim ou não |
-| 44 | Baixa | 22/12 10h12 | Descrição nova do Alberto (pesquisador, documentarista, fotógrafo e fundador) também nos cartões de sugestão (wassugestoes01, wasdestav-dados-1) e na 1ª frase do perfil ("Fotógrafo e documentarista...")? | Sim ou não |
 | 46 | Média | 22/12 | Página nova do Facebook, do zero, com orientação | Quando ele quiser começar |
-| 47 | Média | 22/12 19h20 | Certificados: existe uma "planilha do registro" além do CSV? "Pamela" é sem acento? Refazer o 029 (España/Espanha)? | Responder as três |
-| 48 | Média | 22/12 20h04 | Nuvem laranja em `en` e `pt` (DNS do Cloudflare). O desvio já está pronto no Worker (23/12); só falta este clique | Dois cliques, com passo a passo |
+| 48 | Alta | 22/12 20h04 | Nuvem laranja em `en` e `pt` (DNS do Cloudflare). O desvio já está pronto no Worker (23/12); só falta este clique | Dois cliques, com passo a passo |
 | 49 | Média | 22/12 20h42 | Google Analytics: marcar `generate_lead` como evento principal e confirmar se albertoandrich@gmail.com é Administrador | Administrador > Eventos, com passo a passo |
 | 50 | Baixa | 22/12 21h58 | Canal do WhatsApp da WAS (= item 40) e filtro do Gmail para as inscrições | Dizer se quer |
 | 51 | Baixa | 22/12 20h47 | Painel escuro da WAS com os números do Analytics, depois do lançamento | Sim ou não |
-| 52 | Baixa | 22/12 23h40 | Carrossel de 23/12: onde foram feitas a foto da onça (02) e a dos buritis (09, abril de 2016)? | Dizer os lugares |
-| 53 | Alta | 23/12 | Lembrete de 31/12 às 14h (última publicação): o modo automático recusou criar. O das 21h02 (conferência) está agendado | Autorizar no chat |
+| 54 | Alta | 23/12 | Cloudflare: ligar as opções contra robôs no painel, antes de 31/12 | No computador, com passo a passo (CHECKLIST-ATE-31-12.md, A2) |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 
 ## Resolvidas
+
+- 44: 23/12 08h30: SIM. Descrição nova nos cartões e na 1ª frase do perfil.
+- 47: 23/12 08h30: não há outra planilha além do que já temos; "Pamela" é sem acento; o 029 pode ser refeito se precisar.
+- 52: 23/12 08h30: onça, Pantanal Mato-Grossense; buritis, Jalapão (Tocantins).
+- 53: 23/12 08h30: autorizado; lembrete das 14h de 31/12 agendado (trig_01P3cXkP4TS4tBCLiWCaeNEr).
 
 - 33-A: 23/12 (chat 73): feito como recomendado, pelo porteiro; vale sozinho a partir da abertura. O Alberto pode pedir para mudar.
 - 34: 23/12 (chat 73): canonical posto pelo porteiro em todas as páginas do domínio oficial; o campo no painel do Webflow não é mais necessário.
