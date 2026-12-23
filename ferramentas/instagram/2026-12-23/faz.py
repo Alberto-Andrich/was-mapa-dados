@@ -5,14 +5,14 @@ from PIL import Image,ImageDraw,ImageFont
 R=os.path.abspath(os.path.join(os.path.dirname(__file__),'../../..'))+'/'; O=sys.argv[1]; W,H=1080,1350; RED=(185,0,0)
 A=R+'ferramentas/baixar/arquivos/'
 F=[('5ca2c0b315e9ae837b6e04dd_aa_20170604_060204.webp',.60,'Via Láctea sobre o Salar de Uyuni','Milky Way over the Uyuni Salt Flat','BOLÍVIA · 2017'),
-('6b089fcfa88e59e2b7396903_ipn-onca-tronco.webp',.40,'Onça-pintada','Jaguar','BRASIL · BRAZIL'),
+('6b089fcfa88e59e2b7396903_ipn-onca-tronco.webp',.40,'Onça-pintada no Pantanal Mato-Grossense','Jaguar in the Pantanal','BRASIL · BRAZIL'),
 ('5ca36e2aab12cd1961bd6c13_aa_20160307_093053-3.webp',.5,'Fervedouro no Jalapão','Crystal-clear spring in Jalapão','BRASIL · BRAZIL · 2016'),
 ('6b08707faf8603712b0c910e_64b7fd1433321ff535ae651e_aa_20170603_174849-2.jpeg',.60,'Acampamento no Salar de Uyuni','Camp on the Uyuni Salt Flat','BOLÍVIA · 2017'),
 ('5ca377dbbd0509e76e0e032f_aa_20180502_174626-3.webp',.68,'Fim de tarde nas dunas do Jalapão','Sunset at the Jalapão dunes','BRASIL · BRAZIL · 2018'),
 ('5ca36fd1af774ac1de28dbbf_aa_20160308_153318.webp',.42,'Cachoeira no Jalapão','Waterfall in Jalapão','BRASIL · BRAZIL · 2016'),
 ('5ca2bdb33aece2e1708c6ced_aa_20170603_124603.webp',.5,'Cactos gigantes em Uyuni','Giant cacti in Uyuni','BOLÍVIA · 2017'),
 ('5ca37955db5d2e77bbe991df_aa_20180504_071504-2.webp',.27,'Rafting no Jalapão','Rafting in Jalapão','BRASIL · BRAZIL · 2018'),
-('64e62bc2d7a941b67b994788_aa_20160419_172011-3.webp',.30,'Buritis espelhados na água','Buriti palms mirrored in the water','BRASIL · BRAZIL · 2016'),
+('64e62bc2d7a941b67b994788_aa_20160419_172011-3.webp',.30,'Buritis no Jalapão, Tocantins','Buriti palms in Jalapão, Tocantins','BRASIL · BRAZIL · 2016'),
 ('5ca2b75a6fab67f4bc477d0f_aa_20170531_175159.webp',.5,'Último sol no Salar de Uyuni','Last light on the Uyuni Salt Flat','BOLÍVIA · 2017')]
 def ft(t,p):
     f=ImageFont.truetype('/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf',t); f.set_variation_by_axes([p]); return f
