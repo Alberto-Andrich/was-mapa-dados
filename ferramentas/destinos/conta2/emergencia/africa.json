@@ -975,10 +975,10 @@
   "resgate_montanha": "+27 21 937 0300",
   "resgate_mar": "+27 87 094 9774 / 112",
   "obs": {
-   "pt": "O 112 é para celular e atende todas as emergências. O número de montanha é o da província do Cabo Ocidental, onde fica a Cidade do Cabo; nas outras, ligue 112. O do mar é o da NSRI.",
-   "en": "112 is for mobile phones and covers every emergency. The mountain number is for the Western Cape province, where Cape Town is; elsewhere, call 112. The sea number is the NSRI.",
-   "es": "El 112 es para móvil y atiende todas las emergencias. El número de montaña es el de la provincia del Cabo Occidental, donde está Ciudad del Cabo; en las demás, llama al 112. El del mar es el de la NSRI.",
-   "fr": "Le 112 est réservé aux portables et couvre toutes les urgences. Le numéro de montagne est celui de la province du Cap-Occidental, où se trouve Le Cap ; ailleurs, appelez le 112. Celui de la mer est la NSRI."
+   "pt": "O 112 é para celular e atende todas as emergências. O número de montanha é o da província do Cabo Ocidental, onde fica a Cidade do Cabo. No Drakensberg (KwaZulu-Natal), é 0800 205 334. Nas outras, ligue 112. O do mar é o da NSRI.",
+   "en": "112 is for mobile phones and covers every emergency. The mountain number is for the Western Cape province, where Cape Town is. In the Drakensberg (KwaZulu-Natal), it is 0800 205 334. Elsewhere, call 112. The sea number is the NSRI.",
+   "es": "El 112 es para móvil y atiende todas las emergencias. El número de montaña es el de la provincia del Cabo Occidental, donde está Ciudad del Cabo. En el Drakensberg (KwaZulu-Natal), es el 0800 205 334. En las demás, llama al 112. El del mar es el de la NSRI.",
+   "fr": "Le 112 est réservé aux portables et couvre toutes les urgences. Le numéro de montagne est celui de la province du Cap-Occidental, où se trouve Le Cap. Dans le Drakensberg (KwaZulu-Natal), c’est le 0800 205 334. Ailleurs, appelez le 112. Celui de la mer est la NSRI."
   },
   "fontes": [
    "https://www.gov.uk/foreign-travel-advice/south-africa/getting-help",
