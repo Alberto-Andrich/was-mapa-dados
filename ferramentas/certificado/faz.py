@@ -5,7 +5,7 @@ import numpy as np
 from PIL import Image,ImageDraw,ImageFont
 R=os.path.abspath(os.path.join(os.path.dirname(__file__),'../..'))+'/'; foto,nome,tit,onde,lic,num,data,sai=sys.argv[1:9]; cx=float(sys.argv[9]) if len(sys.argv)>9 else .5
 W,H=3508,2480; PAPEL=(250,247,240); INK=(18,24,32); CZ=(92,98,106); RED=(170,12,12); G='/usr/share/fonts/truetype/google-fonts/ofl/'
-MONT=G+'montserrat/Montserrat[wght].ttf'; SERIF=[f for f in glob.glob(G+'playfairdisplay/PlayfairDisplay*wght*.ttf') if 'Italic' not in f][0]; SI=glob.glob(G+'playfairdisplay/PlayfairDisplay-Italic*.ttf')[0]
+MONT=G+'montserrat/Montserrat[wght].ttf'; SERIF='/usr/share/fonts/truetype/google-fonts/Lora-Variable.ttf'; SI='/usr/share/fonts/truetype/google-fonts/Lora-Italic-Variable.ttf'
 def ft(p,t,w):
     f=ImageFont.truetype(p,t); f.set_variation_by_axes([w]); return f
 q=Image.new('RGB',(W,H),PAPEL); d=ImageDraw.Draw(q)
