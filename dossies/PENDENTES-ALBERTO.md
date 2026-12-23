@@ -138,3 +138,10 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - 23/12 13h10: 54 fechada por print: Search, Training e Agents em Allow; Bot Fight Mode e AI Labyrinth desligados; Managed ruleset ligado. Bot Preference Sync ligado, sem efeito enquanto tudo estiver em Allow (documentação da Cloudflare). Nada a mudar.
 
 - 23/12 13h12: 56 respondida (eu decido a frase; conselheiros leem por amostragem; quando houver equilíbrio, entra o nome do conselheiro que revisou cada página). 13h13: 61 respondida (Gente vira Exploradores; Embaixadores, Conselho e Staff vão para A WAS).
+
+## Coluna "Aventuras Culturais" (Alberto, 23/12/2026, 18h34 e 18h50)
+- Ele se lembrou do que quer escrever: matérias como a de Marrakech (/conteudo-geral/expedicoes-culturais-marrakech, 5/9/2023). A próxima seria o Museu do Louvre; depois, muitas outras.
+- NOME: "Aventuras Culturais", no lugar de "Expedições culturais" (expedição pede logística e lugar remoto).
+- A fazer: trocar o nome na matéria de Marrakech, nas 4 línguas, sem mudar o endereço da página.
+- Perguntado: ele já foi ao Louvre? Tem fotos dele? Pode gravar por voz as lembranças do Louvre e de Marrakech?
+- "O Olhar do Explorador" é outra coluna; falta ele dizer o que entra nela.
