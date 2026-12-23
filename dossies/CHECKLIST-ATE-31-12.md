@@ -3,7 +3,7 @@ Pedido do Alberto (23/12 08h30): não deixar passar nada. O que é técnico ele 
 
 ## A. O Alberto faz, no computador (nesta ordem)
 1. [ ] Cloudflare: nuvem laranja em `en` e em `pt` (item 48). O desvio já está pronto. Conferir depois: https://en.worldadventuresociety.org/ cai em /en.
-2. [ ] Cloudflare: opções contra robôs do painel (item 54). Cuidado: não ligar nada que bloqueie Google, Bing ou as prévias do WhatsApp, nem que desafie visitante comum. Print antes de mudar.
+2. [ ] Cloudflare: opções contra robôs do painel (item 54). Cuidado: não ligar nada que bloqueie Google, Bing ou as prévias do WhatsApp, nem que desafie visitante comum. Print antes de mudar. Atenção (23/12): Training em Block derruba Googlebot/Bingbot; deixar Search, Agent e Training em Allow e Bot Fight Mode desligado (não aceita exceção).
 3. [ ] Google Analytics: `generate_lead` como evento principal e conferir se ele é Administrador (item 49).
 4. [ ] Webflow: print do consumo de banda (item 36), hoje e de novo no dia 30.
 5. [ ] Canal do WhatsApp da WAS: criar e mandar o link (item 40). Vale mais se sair antes do dia 31.

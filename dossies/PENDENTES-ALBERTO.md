@@ -13,11 +13,11 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 36 | Média | 22/12 05h24 | Print diário do uso de banda no painel do Webflow (só o painel mostra) | 1º print recebido 22/12 06h08. Próximos: hoje mais tarde e amanhã |
 | 40 | Média | 22/12 07h08 | Canal do WhatsApp da WAS para avisar no lançamento (recomendado); envio automático (WhatsApp empresarial da Meta) fica para depois | Criar o canal e mandar o link, para o botão no teaser |
 | 46 | Média | 22/12 | Página nova do Facebook, do zero, com orientação | Quando ele quiser começar |
-| 48 | Alta | 22/12 20h04 | Nuvem laranja em `en` e `pt` (DNS do Cloudflare). O desvio já está pronto no Worker (23/12); só falta este clique | Dois cliques, com passo a passo |
 | 49 | Média | 22/12 20h42 | Google Analytics: marcar `generate_lead` como evento principal e confirmar se albertoandrich@gmail.com é Administrador | Administrador > Eventos, com passo a passo |
 | 50 | Baixa | 22/12 21h58 | Canal do WhatsApp da WAS (= item 40) e filtro do Gmail para as inscrições | Dizer se quer |
 | 51 | Baixa | 22/12 20h47 | Painel escuro da WAS com os números do Analytics, depois do lançamento | Sim ou não |
-| 54 | Alta | 23/12 | Cloudflare: ligar as opções contra robôs no painel, antes de 31/12 | No computador, com passo a passo (CHECKLIST-ATE-31-12.md, A2) |
+| 54 | Alta | 23/12 | Cloudflare, Security > Settings > Bot traffic: conferir por print. NUNCA pôr Training em Block (desde 15/9/2026 isso bloqueia também Googlebot e Bingbot). Queremos Search, Agent e Training em Allow e Bot Fight Mode desligado: o Worker já barra os robôs de cópia por nome | No computador, print primeiro |
+| 57 | Alta | 23/12 10h48 | Ordem do menu: (A) mapa, Destinos, Gente, Conteúdo, Serviços / A WAS, lupa, idioma, tema; (B) igual, com Serviços antes de Conteúdo; (C) Conteúdo em primeiro | Não mexer antes da resposta |
 | 56 | Alta | 23/12 09h50 | As páginas dizem "Pautado e revisado pelo Conselho Editorial. Redigido com IA". Alguém do Conselho lê cada página? Se não, mudar para uma frase exata antes do lançamento (sugestão: "Pauta do Conselho Editorial. Redigido com IA, com fontes citadas") | Qual frase usar |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
