@@ -145,3 +145,5 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - A fazer: trocar o nome na matéria de Marrakech, nas 4 línguas, sem mudar o endereço da página.
 - Perguntado: ele já foi ao Louvre? Tem fotos dele? Pode gravar por voz as lembranças do Louvre e de Marrakech?
 - "O Olhar do Explorador" é outra coluna; falta ele dizer o que entra nela.
+- RESPONDIDO (23/12, 19h07): já foi ao Louvre e tem muitas fotos; vai mandar as lembranças do Louvre e de Marrakech (tem fotos dos dois). Tem Salvador (sem o Museu do Mar) e o tambor de crioula em São Luís do Maranhão. NÃO tem fotos de Istambul, do Museu Egípcio do Cairo nem do Museu Nacional do Rio: tirar da lista da coluna. Tem muitos outros registros, de que não se lembra agora.
+- Ordem: 1 Marrakech (reescrever), 2 Louvre, 3 Tambor de crioula. Continua em aberto: o que entra em "O Olhar do Explorador".
