@@ -1,26 +1,11 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 872 erros: 0
-lista: 196; faltam: 20
-ok 20090529_Great_Wall_8185-9742763b (1920, 1277)
-ok 20150220_123002-Lapponia_Rovaniemi-P2200525-__17089424675_-eb0194da (1920, 1440)
-ok Bryce_Amphitheater_from_Sunrise_Point__Bryce_Canyon_National-830bedfa (1920, 1280)
-ok Caminito_del_Rey__Nichos_de_San_Cristobal_y_Viaducto_ferrovi-b16bcf66 (1920, 1280)
-ok Central_Teton_range_WY1-10e4466e (1920, 1280)
-ok Chichen_Itza_2-26138e80 (1920, 640)
-ok Fiordo_de_Geiranger_desde_Flydalsjuvet__Noruega__2019-09-07_-c973a64b (1920, 1283)
-ok Giant_s_Causeway__14_-24a107dd (1920, 1271)
-ok Horseshoe_Bend_Arizona_dllu-ad45bdc7 (1920, 1439)
-ok Hunza_Valley__view_from_Eagle_s_Nest-c0d62d6f (1920, 1234)
-ok Ilha_do_Amor___lter_do_Ch_o-5749b1 (1920, 1440)
-ok Luxor_Temple_R04-d87f739 (1920, 1157)
-ok Monte_Roraima_e_Kukenan_Tepui_no_retorno_a_casa-8e3a6a66 (1920, 1280)
-ok Na_Pali_Coast_Kauai_Hawaii__32406276598_-a52f66c5 (1920, 1280)
-ok Nachikatsuura_Seiganto-ji_Three-Storied_Pagoda___Nachi_Falls-3cd14b08 (1920, 1433)
-ok Nungwi_Beach__Zanzibar__Tanzania__south_view_from_Z_Hotel_-ef9dda89 (1920, 1080)
-ok Praia_de_Lopes_Mendes_em_Ilha_Grande_RJ-f35919b5 (1920, 1280)
-ok Pyramids_of_Giza_and_boat_pit-71639b62 (1920, 1280)
-ok Storms_River_Mouth-1b7adce3 (1920, 1276)
-ok TR_Pamukkale_White_Terraces_asv2020-02_img14-8b98b8a1 (1920, 1281)
-novas: 20 prontas: 892 erros: 0
+novas: 0 prontas: 892 erros: 0
+lista: 201; faltam: 5
+ok Arenal_Volcano_02-fdfa7b97 (1920, 1280)
+ok Carretera_Austral_-_Leones-25b1d8d3 (1920, 1281)
+ok Lower_Kitandara_Lake-10c3f399 (1920, 1440)
+ok Parque_Nacional_de_Anavilhanas_GuilhonAmaz_nia__15_-dcb25cf5 (1920, 1440)
+ok Purmamarca_-_Cerro_de_los_Siete_Colores__Hill_of_Seven_Color-8f3e378d (1920, 1226)
+novas: 5 prontas: 897 erros: 0
