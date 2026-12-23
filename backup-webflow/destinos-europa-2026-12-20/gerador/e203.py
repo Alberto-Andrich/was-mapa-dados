@@ -1,0 +1,280 @@
+# Parque Nacional das Montanhas Rochosas (Rocky Mountain), Colorado, conta 2, 23/12/2026. Reserva com horário: regras de 2026; o NPS ainda não publicou 2027. Reino Unido não desaconselha nenhuma área (página de 20/11/2026). Taxa extra de US$ 100 para não residentes.
+D = dict(
+ data='2026-12-23', slug='rocky-mountain-national-park', cc='US', geo=(40.3466, -105.7364), key='Rocky_Mountains_around_Mount_Ida__Rocky_Mountains_National_P-abb4513',
+ continente='238e0940e5cb58e657aef7cd81ef2c80',
+ photo_author='DXR', photo_lic='CC BY-SA 4.0', photo_page='https://commons.wikimedia.org/wiki/File:Rocky_Mountains_around_Mount_Ida,_Rocky_Mountains_National_Park_20110824_1.jpg',
+ photo_file='Rocky Mountains around Mount Ida, Rocky Mountains National Park 20110824 1.jpg', icon='parque-nacional', explorers=[],
+ sameAs=['https://en.wikipedia.org/wiki/Rocky_Mountain_National_Park', 'https://www.nps.gov/romo/'],
+ alt_names=['Rocky Mountain National Park', 'RMNP', 'Rocky Mountain', 'Parque Nacional das Montanhas Rochosas', 'Parque Nacional de las Montañas Rocosas', 'Parc national de Rocky Mountain', 'Parc national des Montagnes Rocheuses', 'Trail Ridge Road', 'Bear Lake', 'Emerald Lake', 'Dream Lake', 'Longs Peak', 'Estes Park', 'Grand Lake', 'Old Fall River Road', 'Colorado'],
+ mm={'k': 'D', 'c': [-105.7364, 40.3466, 'Rocky Mountain'], 'bb': [-106.10, -105.30, 40.05, 40.60],
+     'pts': [[-105.5221, 40.3770, 'Estes Park', 'poi'], [-105.8237, 40.2505, 'Grand Lake', 'poi'], [-105.6151, 40.2550, 'Longs Peak', 'poi']]},
+ months=['lo', 'lo', 'lo', 'lo', 'lo', 'mid', 'hi', 'hi', 'hi', 'mid', 'lo', 'lo'],
+ legend={'pt': ('Estrada do alto aberta e trilhas limpas, jul. a set.', 'Neve no alto, jun., ou dias frios, out.', 'Estrada do alto fechada na maior parte, nov. a maio'),
+         'en': ('High road open and trails clear, Jul to Sep', 'Snow up high, Jun, or cold days, Oct', 'High road mostly closed, Nov to May'),
+         'es': ('Carretera alta abierta y senderos limpios, jul. a sept.', 'Nieve arriba, jun., o días fríos, oct.', 'Carretera alta casi siempre cerrada, nov. a mayo'),
+         'fr': ('Route d’altitude ouverte et sentiers dégagés, juil. à sept.', 'Neige en altitude, juin, ou jours froids, oct.', 'Route d’altitude surtout fermée, nov. à mai')},
+)
+def _s(pt, en, es, fr): return {'pt': pt, 'en': en, 'es': es, 'fr': fr}
+SRC = [
+ ('https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm', _s(
+  'Parque Rocky Mountain: reserva com horário em 2026, consultado em 23/12/2026', 'Rocky Mountain National Park: timed entry in 2026, checked on 23/12/2026',
+  'Parque Rocky Mountain: reserva con horario en 2026, consultado el 23/12/2026', 'Parc de Rocky Mountain : réservation horaire en 2026, consulté le 23/12/2026')),
+ ('https://www.nps.gov/romo/learn/news/rocky-mountain-national-park-announces-2026-timed-entry-reservation-system.htm', _s(
+  'Parque Rocky Mountain: anúncio da reserva de 2026 (18/02/2026)', 'Rocky Mountain National Park: 2026 reservation announcement (18/02/2026)',
+  'Parque Rocky Mountain: anuncio de la reserva de 2026 (18/02/2026)', 'Parc de Rocky Mountain : annonce de la réservation 2026 (18/02/2026)')),
+ ('https://travel.yahoo.com/advice/travel-tips/articles/why-rocky-mountain-kept-timed-221729905.html', _s(
+  'Yahoo Travel: por que o parque manteve a reserva (02/06/2026)', 'Yahoo Travel: why the park kept reservations (02/06/2026)', 'Yahoo Travel: por qué el parque mantuvo la reserva (02/06/2026)', 'Yahoo Travel : pourquoi le parc a gardé la réservation (02/06/2026)')),
+ ('https://gograndlake.com/rocky-mountain-national-park/must-know/', _s(
+  'Turismo de Grand Lake: preços do parque em 2026', 'Grand Lake tourism: park fees in 2026', 'Turismo de Grand Lake: precios del parque en 2026', 'Tourisme de Grand Lake : tarifs du parc en 2026')),
+ ('https://www.nps.gov/romo/planyourvisit/fees.htm', _s(
+  'NPS: preços de entrada e passes do parque', 'NPS: park entrance fees and passes',
+  'NPS: precios de entrada y pases del parque', 'NPS : tarifs d’entrée et pass du parc')),
+ ('https://www.nps.gov/aboutus/entrance-fee-prices.htm', _s(
+  'Serviço Nacional de Parques: parques com taxa de não residente', 'National Park Service: parks with the nonresident fee', 'Servicio de Parques Nacionales: parques con tarifa de no residente', 'Service des parcs nationaux : parcs avec tarif de non-résident')),
+ ('https://www.nps.gov/aboutus/nonresident-fees.htm', _s(
+  'Serviço Nacional de Parques: taxa para não residentes (08/12/2026)', 'National Park Service: nonresident fees (08/12/2026)', 'Servicio de Parques Nacionales: tarifa para no residentes (08/12/2026)', 'Service des parcs nationaux : tarif des non-résidents (08/12/2026)')),
+ ('https://www.doi.gov/node/68416', _s(
+  'Departamento do Interior dos EUA: a mudança de 2027 para excursões', 'U.S. Department of the Interior: the 2027 change for tours', 'Departamento del Interior de EE. UU.: el cambio de 2027 para excursiones', 'Département de l’Intérieur des États-Unis : le changement de 2027 pour les excursions')),
+ ('https://www.nps.gov/romo/learn/news/rocky-mountain-national-park-to-move-to-cashless-fee-collection-starting-june-1.htm', _s(
+  'Parque Rocky Mountain: pagamento sem dinheiro vivo, desde 2023', 'Rocky Mountain National Park: cashless payment, since 2023', 'Parque Rocky Mountain: pago sin efectivo, desde 2023', 'Parc de Rocky Mountain : paiement sans espèces, depuis 2023')),
+ ('https://www.nps.gov/romo/planyourvisit/road_status.htm', _s(
+  'Parque Rocky Mountain: estradas (07/12/2026)', 'Rocky Mountain National Park: roads (07/12/2026)', 'Parque Rocky Mountain: carreteras (07/12/2026)', 'Parc de Rocky Mountain : routes (07/12/2026)')),
+ ('https://www.nps.gov/romo/learn/news/trail-ridge-road-closes-to-through-travel-for-winter-2026-2027-season.htm', _s(
+  'Parque Rocky Mountain: Trail Ridge Road fecha para o inverno (13/11/2026)', 'Rocky Mountain National Park: Trail Ridge Road closes for winter (13/11/2026)', 'Parque Rocky Mountain: Trail Ridge Road cierra por el invierno (13/11/2026)', 'Parc de Rocky Mountain : Trail Ridge Road ferme pour l’hiver (13/11/2026)')),
+ ('https://npshistory.com/publications/romo/newspaper/summer-2026.pdf', _s(
+  'Parque Rocky Mountain: jornal do verão de 2026', 'Rocky Mountain National Park: summer 2026 newspaper', 'Parque Rocky Mountain: periódico del verano de 2026', 'Parc de Rocky Mountain : journal de l’été 2026')),
+ ('https://www.npshistory.com/publications/romo/brochures/facts-2026.pdf', _s(
+  'Parque Rocky Mountain: números do parque, 2026', 'Rocky Mountain National Park: park facts, 2026', 'Parque Rocky Mountain: datos del parque, 2026', 'Parc de Rocky Mountain : chiffres du parc, 2026')),
+ ('https://www.nps.gov/thingstodo/romo_emeraldlake.htm', _s(
+  'Serviço Nacional de Parques: trilha Emerald Lake', 'National Park Service: Emerald Lake trail', 'Servicio de Parques Nacionales: sendero Emerald Lake', 'Service des parcs nationaux : sentier Emerald Lake')),
+ ('https://www.nps.gov/romo/planyourvisit/longs_peak_faq.htm', _s(
+  'Parque Rocky Mountain: perguntas sobre Longs Peak', 'Rocky Mountain National Park: Longs Peak questions', 'Parque Rocky Mountain: preguntas sobre Longs Peak', 'Parc de Rocky Mountain : questions sur Longs Peak')),
+ ('https://nps.gov/romo/planyourvisit/shuttle-buses-and-public-transit.htm', _s(
+  'Parque Rocky Mountain: ônibus do parque', 'Rocky Mountain National Park: shuttles', 'Parque Rocky Mountain: autobuses del parque', 'Parc de Rocky Mountain : navettes')),
+ ('https://ridebustang.com/estes-park/', _s(
+  'Bustang: linha Denver a Estes Park, 2026', 'Bustang: Denver to Estes Park route, 2026', 'Bustang: línea Denver a Estes Park, 2026', 'Bustang : ligne Denver à Estes Park, 2026')),
+ ('https://www.denvergazette.com/2026/05/22/bustang-from-denver-to-rocky-mountain-national-park-resumes-service-saturday/', _s(
+  'Denver Gazette: datas do Bustang em 2026 (22/05/2026)', 'Denver Gazette: Bustang dates in 2026 (22/05/2026)', 'Denver Gazette: fechas del Bustang en 2026 (22/05/2026)', 'Denver Gazette : dates du Bustang en 2026 (22/05/2026)')),
+ ('https://home.nps.gov/romo/planyourvisit/distances-and-elevations.htm', _s(
+  'Parque Rocky Mountain: distâncias e altitudes', 'Rocky Mountain National Park: distances and elevations', 'Parque Rocky Mountain: distancias y altitudes', 'Parc de Rocky Mountain : distances et altitudes')),
+ ('https://www.nps.gov/romo/acute_mountain_sickness.htm', _s(
+  'Parque Rocky Mountain: mal de altitude', 'Rocky Mountain National Park: altitude sickness', 'Parque Rocky Mountain: mal de altura', 'Parc de Rocky Mountain : mal des montagnes')),
+ ('https://nps.gov/romo/planyourvisit/lightning-safety.htm', _s(
+  'Parque Rocky Mountain: raios', 'Rocky Mountain National Park: lightning', 'Parque Rocky Mountain: rayos', 'Parc de Rocky Mountain : foudre')),
+ ('https://www.nps.gov/thingstodo/romo_watchelk.htm', _s(
+  'Serviço Nacional de Parques: ver uapitis', 'National Park Service: watching elk', 'Servicio de Parques Nacionales: ver uapitíes', 'Service des parcs nationaux : observer les wapitis')),
+ ('https://www.nps.gov/thingstodo/wildlife-viewing-in-rmnp.htm', _s(
+  'Serviço Nacional de Parques: distância dos animais', 'National Park Service: distance from wildlife', 'Servicio de Parques Nacionales: distancia de los animales', 'Service des parcs nationaux : distance avec les animaux')),
+ ('https://www.nps.gov/romo/learn/nature/elk.htm', _s(
+  'Parque Rocky Mountain: a volta dos uapitis', 'Rocky Mountain National Park: the return of elk', 'Parque Rocky Mountain: el regreso de los uapitíes', 'Parc de Rocky Mountain : le retour des wapitis')),
+ ('https://www.nps.gov/romo/learn/nature/moose.htm', _s(
+  'Parque Rocky Mountain: alces', 'Rocky Mountain National Park: moose', 'Parque Rocky Mountain: alces', 'Parc de Rocky Mountain : élans')),
+ ('https://www.nps.gov/thingstodo/winter-driving-in-rmnp.htm', _s(
+  'Serviço Nacional de Parques: dirigir no inverno', 'National Park Service: winter driving', 'Servicio de Parques Nacionales: conducir en invierno', 'Service des parcs nationaux : conduite en hiver')),
+ ('https://www.nps.gov/romo/planyourvisit/winter-recreation.htm', _s(
+  'Parque Rocky Mountain: inverno (20/03/2026)', 'Rocky Mountain National Park: winter (20/03/2026)', 'Parque Rocky Mountain: invierno (20/03/2026)', 'Parc de Rocky Mountain : hiver (20/03/2026)')),
+ ('https://www.nps.gov/romo/planyourvisit/weather-ep.htm', _s(
+  'Parque Rocky Mountain: médias de Estes Park', 'Rocky Mountain National Park: Estes Park averages', 'Parque Rocky Mountain: medias de Estes Park', 'Parc de Rocky Mountain : moyennes d’Estes Park')),
+ ('https://www.nps.gov/romo/planyourvisit/all-about-weather.htm', _s(
+  'Parque Rocky Mountain: clima, leste e oeste', 'Rocky Mountain National Park: weather, east and west', 'Parque Rocky Mountain: clima, este y oeste', 'Parc de Rocky Mountain : climat, est et ouest')),
+ ('https://www.gov.uk/foreign-travel-advice/usa', _s(
+  'Governo do Reino Unido: conselhos para os Estados Unidos (20/11/2026), consultado em 23/12/2026', 'UK Government: USA travel advice (20/11/2026), checked on 23/12/2026',
+  'Gobierno del Reino Unido: consejos para Estados Unidos (20/11/2026), consultado el 23/12/2026', 'Gouvernement du Royaume-Uni : conseils pour les États-Unis (20/11/2026), consulté le 23/12/2026')),
+ ('https://www.gov.uk/foreign-travel-advice/usa/safety-and-security', _s(
+  'Governo do Reino Unido: segurança nos Estados Unidos', 'UK Government: safety in the USA', 'Gobierno del Reino Unido: seguridad en Estados Unidos', 'Gouvernement du Royaume-Uni : sécurité aux États-Unis')),
+ ('https://www.gov.uk/foreign-travel-advice/usa/entry-requirements', _s(
+  'Governo do Reino Unido: regras de entrada nos Estados Unidos', 'UK Government: entry requirements for the USA', 'Gobierno del Reino Unido: requisitos de entrada en Estados Unidos', 'Gouvernement du Royaume-Uni : conditions d’entrée aux États-Unis')),
+ ('https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html', _s(
+  'Departamento de Estado dos EUA: países com isenção de visto', 'U.S. Department of State: Visa Waiver Program countries', 'Departamento de Estado de EE. UU.: países con exención de visado', 'Département d’État des États-Unis : pays exemptés de visa')),
+ ('https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html', _s(
+  'Departamento de Estado dos EUA: taxas de visto', 'U.S. Department of State: visa fees', 'Departamento de Estado de EE. UU.: tasas de visado', 'Département d’État des États-Unis : frais de visa')),
+ ('https://public-inspection.federalregister.gov/2026-20185.pdf', _s(
+  'Federal Register: taxa do ESTA para 2027 (01/10/2026)', 'Federal Register: ESTA fee for 2027 (01/10/2026)', 'Federal Register: tasa del ESTA para 2027 (01/10/2026)', 'Federal Register : frais de l’ESTA pour 2027 (01/10/2026)')),
+ ('https://www.nps.gov/romo/learn/historyculture/brief.htm', _s(
+  'Parque Rocky Mountain: breve história', 'Rocky Mountain National Park: brief history', 'Parque Rocky Mountain: breve historia', 'Parc de Rocky Mountain : brève histoire')),
+ ('https://www.nps.gov/romo/learn/historyculture/trail_ridge_road_history.htm', _s(
+  'Parque Rocky Mountain: história da Trail Ridge Road', 'Rocky Mountain National Park: Trail Ridge Road history', 'Parque Rocky Mountain: historia de la Trail Ridge Road', 'Parc de Rocky Mountain : histoire de la Trail Ridge Road')),
+ ('https://nps.gov/romo/learn/historyculture/time_line_of_historic_events.htm', _s(
+  'Parque Rocky Mountain: linha do tempo', 'Rocky Mountain National Park: timeline', 'Parque Rocky Mountain: cronología', 'Parc de Rocky Mountain : chronologie')),
+ ('https://en.wikipedia.org/wiki/Longs_Peak', _s('Wikipédia: Longs Peak', 'Wikipedia: Longs Peak', 'Wikipedia: Longs Peak', 'Wikipédia : Longs Peak')),
+ ('https://wikiwand.com/en/articles/Rocky_Mountain_National_Park', _s(
+  'Wikipédia: Parque Nacional das Montanhas Rochosas', 'Wikipedia: Rocky Mountain National Park', 'Wikipedia: Parque Nacional de las Montañas Rocosas', 'Wikipédia : parc national de Rocky Mountain')),
+]
+def _src(lg): return [(u, t[lg]) for u, t in SRC]
+
+D['pt'] = dict(
+ name='Parque Nacional das Montanhas Rochosas — a estrada que passa dos 3.700 metros',
+ headline='Parque Rocky Mountain: reserva, preço, Trail Ridge Road e melhor época',
+ kick='Parque nacional · Colorado',
+ resumo='Precisa reservar? No verão de 2026, sim, para entrar das 9h às 14h, e o dia quase todo na estrada de Bear Lake. As regras de 2027 ainda não tinham saído em 23 de dezembro de 2026. A entrada custa 30 dólares por carro por um dia, e quem mora fora dos Estados Unidos paga mais 100 por pessoa. Julho, agosto e setembro são os melhores meses.',
+ seo_t='Parque Rocky Mountain: reserva, preço e melhor época | WAS',
+ seo_d='Guia do Rocky Mountain, no Colorado: reserva com horário, preço, taxa de 100 dólares, Trail Ridge Road, Bear Lake, altitude e como ir de Denver.',
+ cats='Montanhas, Trilhas, Parques nacionais',
+ lead='A última árvore ficou para trás e a estrada continua subindo. Dos dois lados há capim curto e amarelado, dobrado pelo vento. As montanhas em volta são arredondadas e ainda guardam manchas de neve em agosto. Você desce do carro, anda vinte passos e perde o fôlego. É a altitude avisando.',
+ alt='Montanhas arredondadas com manchas de neve, floresta escura no vale e tundra de capim amarelado na frente, sob céu azul com nuvens brancas',
+ cap='Montanhas em volta do Mount Ida, em agosto.',
+ intro=['O parque fica no Colorado, a noroeste de Denver. A Trail Ridge Road cruza as montanhas por 77 km e chega a 3.713 metros. Um terço do parque é tundra, acima da linha das árvores. Dá para ir por conta própria. Dois dias bastam para a estrada e para Bear Lake; com três, cabe o lado oeste.',
+        'Há dois tipos de reserva. A comum vale para o parque sem Bear Lake. A outra, chamada Timed Entry+, inclui Bear Lake Road. Sem ela, em 2026, só se entrava ali antes das 5h ou depois das 18h. Yosemite, Arches e Glacier largaram a reserva em 2026. Aqui ela ficou, porque o parque é pequeno para tanta gente.'],
+ facts=[('Onde', 'Colorado, Estados Unidos, entre Estes Park e Grand Lake'), ('Entrada', '30 dólares por carro por 1 dia ou 35 por 7, mais 100 por não residente de 16 anos ou mais (2026)'), ('Reserva', 'Sim no verão de 2026, por 2 dólares. Regras de 2027 ainda não publicadas'),
+        ('Temporada', 'julho a setembro'), ('Tempo', '2 a 3 dias'), ('Trail Ridge Road', 'em 2026, aberta de 29 de maio a 13 de novembro')],
+ stats=[('3.713 m', 'no alto da Trail Ridge Road'), ('4.346 m', 'em Longs Peak'), ('571 km', 'de trilhas'), ('4,18 milhões', 'visitantes em 2025')],
+ todo_p='Comece cedo. À tarde a tempestade chega rápido, e no alto não há onde se esconder.',
+ todo=[('De carro', 'Trail Ridge Road', 'Cerca de 1 h 30 sem paradas, e quase 18 km dela passam dos 3.500 metros. Não há posto de gasolina dentro do parque: abasteça antes. A Old Fall River Road, de terra e mão única, costuma abrir de julho ao começo de outubro.'),
+       ('A mais buscada', 'Emerald Lake', 'Sai de Bear Lake e passa por outros dois lagos, Nymph e Dream. São 5,1 km de ida e volta, com 247 metros de subida. O lago está a 3.082 metros. Volte ao carro até o meio-dia.'),
+       ('Fácil', 'Bear Lake', 'A volta no lago é curta e fica a 2.888 metros. De maio a outubro um ônibus grátis passa a cada 10 ou 15 minutos, saindo do Park & Ride. A estrada até lá abre o ano todo.'),
+       ('Só com experiência', 'Longs Peak', 'O parque é direto: não é caminhada, é escalada em rocha exposta. São uns 24 km de ida e volta e de 10 a 15 horas. Saia antes do amanhecer. O período com menos gelo vai de meados de julho a meados de setembro.'),
+       ('No outono', 'O chamado dos uapitis', 'Em setembro e outubro os machos disputam as fêmeas e soltam um grito agudo. Vá ao fim da tarde a Moraine Park ou Horseshoe Park. De 1º de setembro a 31 de outubro, alguns campos fecham para quem anda a pé, das 17h às 10h. Veja da estrada.')],
+ map_p='O mapa mostra o parque Rocky Mountain, Estes Park, a leste, Grand Lake, a oeste, e Longs Peak. Posições aproximadas.',
+ map_alt='Mapa do norte do Colorado com o parque Rocky Mountain, Estes Park, Grand Lake e Longs Peak',
+ when=['Em Estes Park a máxima média é de 26 °C em julho, 25 °C em agosto e 21 °C em setembro. No alto faz bem mais frio, e pode nevar até em julho. As flores da tundra abrem do fim de junho ao começo de agosto. Junho ainda tem neve nas trilhas.',
+       'A Trail Ridge Road costuma abrir na última semana de maio. Fecha em outubro ou novembro, conforme a neve: em 2025 foi em 25 de outubro. No inverno Bear Lake continua aberto e não se pede reserva. Há caminhada na neve com guarda-parque, de meados de janeiro a meados de março. O carro precisa de pneu de inverno ou corrente quando a regra do Colorado está valendo.'],
+ get_p='Estes Park, a leste, fica perto de Bear Lake e das trilhas famosas. Grand Lake, a oeste, é mais chuvosa e dá mais chance de ver alces. São 79 km entre as duas pela Trail Ridge Road, que fecha no inverno. Na primeira viagem, fique em Estes Park.',
+ get=[('De carro', 'O aeroporto de Denver fica a cerca de 123 km da entrada de Beaver Meadows, do lado de Estes Park.'),
+      ('De Denver sem carro', 'O ônibus Bustang rodou nos fins de semana e feriados de 23 de maio a 27 de setembro de 2026. Saía da Union Station às 7h e às 8h, chegava três horas depois e voltava às 15h15 e às 16h15. Custava 7,50 dólares por trecho. Quem vai nele não precisa da reserva, só da entrada. As datas de 2027 saem na primavera de lá.'),
+      ('Dentro do parque', 'Do ponto final do Bustang saem os ônibus grátis para Bear Lake e Moraine Park. De Estes Park há o Hiker Shuttle, por 2 dólares, com reserva. Nenhum deles cruza a Trail Ridge Road.')],
+ cost=['Por carro são 30 dólares por um dia ou 35 por sete. De moto, 25 ou 30. A pé, de bicicleta ou de ônibus, 15 ou 20 por pessoa. Quem não mora nos Estados Unidos soma 100 a partir dos 16 anos: um casal de fora paga 230 por um dia. O passe anual de não residente custa 250 e vale para todos no carro, então compensa com três adultos. O parque só aceita cartão. São preços de 2026; não achamos os de 2027. A reserva sai no Recreation.gov, por 2 dólares. Em 2026 as vendas abriram em 1º de maio, às 8h, e depois no dia 1º de cada mês para o mês seguinte. Outras vagas saíam às 19h da véspera. O período ia de 22 de maio a 12 de outubro, e até 18 de outubro em Bear Lake. O anúncio de 2026 foi em 18 de fevereiro, então olhe a página do parque a partir daí.',
+       'Para brasileiros é preciso o visto de turista, com taxa de 185 dólares. Britânicos, franceses, espanhóis e portugueses viajam com o ESTA, que custa 40,62 dólares e cobre até 90 dias. O passaporte tem de valer durante toda a viagem. Confirme com a imigração antes de comprar a passagem.'],
+ safe=['Não existe aviso dos Estados Unidos sobre o próprio país, então vale o do Reino Unido. Ele não desaconselha nenhuma área. A última mudança, em 20 de novembro de 2026, tirou um alerta de atrasos nos voos. O texto trata uma tentativa de atentado no país como muito provável e diz que o crime violento raramente chega aos turistas.',
+       'A altitude pega qualquer um acima de uns 2.400 metros. Estes Park está a 2.293, e a estrada passa dos 3.700. Durma uma noite na cidade antes de subir, beba água e coma leve. Dor de cabeça e enjoo são o sinal para parar. Se vomitar, perder o fôlego parado ou andar sem equilíbrio, desça na hora e procure ajuda.',
+       'De junho a setembro caem raios quase sempre à tarde. Esteja abaixo da linha das árvores até o meio-dia. Ouviu trovão? Volte para o carro e espere 30 minutos depois do último. Não se abrigue debaixo de pedra saliente nem de árvore isolada.',
+       'Fique a 23 metros dos uapitis e a 37 metros de ursos e alces. O uapiti macho ataca no outono. O parque tem de 20 a 24 ursos-negros: nunca deixe comida na barraca. Se topar com um, recue devagar, sem correr. Em emergência, ligue 911.'],
+ nature=['Aqui vivem 280 espécies de aves e 66 de mamíferos. Os uapitis tinham quase sumido em 1890, caçados para vender carne. Em 1913 e 1914 trouxeram 49 deles de Yellowstone. Os alces foram trazidos à região em 1978 e aparecem mais no vale Kawuneeche, a oeste.',
+         'A divisória continental corta o parque ao meio. De um lado a água vai para o Atlântico, do outro para o Pacífico. O lado oeste recebe mais chuva e neve: uns 507 mm por ano em Grand Lake, contra 333 em Estes Park.'],
+ hist=['Os utes usaram estes vales por séculos, e os arapahos chegaram por volta de 1800. Em 1868 o grupo de John Wesley Powell fez a primeira subida registrada de Longs Peak. O naturalista Enos Mills, dono de uma pousada, passou anos pedindo um parque.',
+       'O presidente Woodrow Wilson assinou a lei em 26 de janeiro de 1915. A primeira estrada, a Fall River, era estreita e difícil. A Trail Ridge começou em 1929, com até 150 operários e só uns quatro meses de trabalho por ano. Chegou a Grand Lake em 1938.'],
+ tl=[('1868', 'Primeira subida registrada de Longs Peak.'), ('1915', 'O parque nacional é criado.'),
+     ('1932', 'A Trail Ridge Road chega a Fall River Pass.'), ('1978', 'Os alces são trazidos para a região.')],
+ src=_src('pt'),
+)
+D['en'] = dict(
+ name='Rocky Mountain National Park — the road that climbs past 3,700 metres',
+ headline='Rocky Mountain National Park: reservations, fees and Trail Ridge Road',
+ kick='National park · Colorado',
+ resumo='Do you need a reservation? In summer 2026, yes, to enter from 9am to 2pm, and for most of the day on Bear Lake Road. The 2027 rules were not out on 23 December 2026. Entry costs $30 per car for one day, and people who live outside the United States pay another $100 each. July, August and September are the best months.',
+ seo_t='Rocky Mountain National Park: reservations, fees, tips | WAS',
+ seo_d='Rocky Mountain guide, Colorado: timed entry reservations, fees, the $100 charge, Trail Ridge Road, Bear Lake, altitude and how to come from Denver.',
+ cats='Mountains, Trails, National parks',
+ lead='The last tree is behind you and the road keeps climbing. On both sides there is short yellow grass, bent by the wind. The mountains around are rounded and still hold patches of snow in August. You get out of the car, walk twenty steps and run out of breath. That is the altitude speaking.',
+ alt='Rounded mountains with patches of snow, dark forest in the valley and yellowish tundra grass in front, under a blue sky with white clouds',
+ cap='Mountains around Mount Ida, in August.',
+ intro=['The park is in Colorado, north-west of Denver. Trail Ridge Road crosses the mountains for 77 km and tops out at 3,713 metres. A third of the park is tundra, above the tree line. You can go on your own. Two days cover the road and Bear Lake; with three, you can add the west side.',
+        'There are two kinds of reservation. The basic one covers the park without Bear Lake. The other, called Timed Entry+, includes Bear Lake Road. Without it, in 2026, you could only get in there before 5am or after 6pm. Yosemite, Arches and Glacier dropped reservations in 2026. Here they stayed, because the park is small for so many people.'],
+ facts=[('Where', 'Colorado, United States, between Estes Park and Grand Lake'), ('Entry', '$30 per car for 1 day or $35 for 7, plus $100 per non-resident aged 16 or over (2026)'), ('Reservation', 'Yes in summer 2026, for $2. The 2027 rules are not published yet'),
+        ('Season', 'July to September'), ('Time', '2 to 3 days'), ('Trail Ridge Road', 'in 2026, open from 29 May to 13 November')],
+ stats=[('3,713 m', 'at the top of Trail Ridge Road'), ('4,346 m', 'at Longs Peak'), ('571 km', 'of trails'), ('4.18 million', 'visitors in 2025')],
+ todo_p='Start early. In the afternoon storms arrive fast, and up high there is nowhere to hide.',
+ todo=[('By car', 'Trail Ridge Road', 'About 1 h 30 without stops, and almost 18 km of it lie above 3,500 metres. There is no petrol inside the park: fill up first. Old Fall River Road, unpaved and one-way, usually opens from July to early October.'),
+       ('The most wanted', 'Emerald Lake', 'It starts at Bear Lake and passes two other lakes, Nymph and Dream. It is 5.1 km there and back, with 247 metres of climbing. The lake is at 3,082 metres. Be back at the car by midday.'),
+       ('Easy', 'Bear Lake', 'The walk round the lake is short, at 2,888 metres. From May to October a free shuttle comes every 10 to 15 minutes from the Park & Ride. The road there is open all year.'),
+       ('Only with experience', 'Longs Peak', 'The park is blunt: this is not a hike, it is a climb on exposed rock. It is about 24 km there and back and takes 10 to 15 hours. Leave before dawn. The time with least ice runs from mid-July to mid-September.'),
+       ('In autumn', 'The elk call', 'In September and October the bulls compete for the cows and let out a high scream. Go to Moraine Park or Horseshoe Park late in the day. From 1 September to 31 October some meadows are closed to walkers from 5pm to 10am. Watch from the road.')],
+ map_p='The map shows Rocky Mountain National Park, Estes Park to the east, Grand Lake to the west and Longs Peak. Positions are approximate.',
+ map_alt='Map of northern Colorado with Rocky Mountain National Park, Estes Park, Grand Lake and Longs Peak',
+ when=['In Estes Park the average high is 26 °C in July, 25 °C in August and 21 °C in September. Up high it is much colder, and it can snow even in July. The tundra flowers open from late June to early August. June still has snow on the trails.',
+       'Trail Ridge Road usually opens in the last week of May. It closes in October or November, depending on snow: in 2025 it was 25 October. In winter Bear Lake stays open and no reservation is asked for. Rangers lead snow walks from mid-January to mid-March. Your car needs winter tyres or chains when Colorado’s rule is in force.'],
+ get_p='Estes Park, in the east, is close to Bear Lake and the famous trails. Grand Lake, in the west, is wetter and gives you a better chance of moose. They are 79 km apart on Trail Ridge Road, which closes in winter. On a first trip, stay in Estes Park.',
+ get=[('By car', 'Denver airport is about 123 km from the Beaver Meadows entrance, on the Estes Park side.'),
+      ('From Denver without a car', 'The Bustang coach ran on weekends and holidays from 23 May to 27 September 2026. It left Union Station at 7am and 8am, arrived three hours later and returned at 3.15pm and 4.15pm. It cost $7.50 each way. Its passengers do not need the reservation, only the entry pass. The 2027 dates come out there in spring.'),
+      ('Inside the park', 'From the last Bustang stop, free shuttles go to Bear Lake and Moraine Park. From Estes Park there is the Hiker Shuttle, for $2, with a booking. None of them crosses Trail Ridge Road.')],
+ cost=['A car pays $30 for one day or $35 for seven. A motorcycle, $25 or $30. On foot, by bike or by bus, $15 or $20 per person. Anyone who does not live in the United States adds $100 from the age of 16: a couple from abroad pays $230 for one day. The non-resident annual pass costs $250 and covers everyone in the car, so it pays off with three adults. The park takes cards only. These are 2026 prices; we did not find those for 2027. Reservations are on Recreation.gov, for $2. In 2026 sales opened on 1 May, at 8am, and then on the 1st of each month for the month after. More places came out at 7pm the night before. The period ran from 22 May to 12 October, and to 18 October at Bear Lake. The 2026 announcement came on 18 February, so watch the park page from then.',
+       'British, French, Spanish and Portuguese visitors travel on an ESTA, which costs $40.62 and covers up to 90 days. For Brazilians a tourist visa is required, with a $185 fee. The passport has to be valid for the whole trip. Confirm with immigration before you buy a ticket.'],
+ safe=['There is no United States advisory for the country itself, so we go by the United Kingdom’s. It advises against no area. The latest change, on 20 November 2026, removed an alert on flight delays. The text treats an attempted attack in the country as very likely and says violent crime rarely reaches tourists.',
+       'Altitude can hit anyone above about 2,400 metres. Estes Park is at 2,293, and the road goes past 3,700. Sleep one night in town before you go up, drink water and eat lightly. A headache and nausea are the sign to stop. If you vomit, are breathless at rest or walk off balance, go down at once and get help.',
+       'From June to September lightning strikes, mostly in the afternoon. Be below the tree line by midday. Heard thunder? Go back to the car and wait 30 minutes after the last clap. Do not shelter under overhanging rock or a lone tree.',
+       'Stay 23 metres from elk and 37 metres from bears and moose. Bull elk charge in autumn. The park has 20 to 24 black bears: never leave food in the tent. If you meet one, back away slowly, without running. In an emergency, call 911.'],
+ nature=['There are 280 species of birds and 66 of mammals here. Elk had almost vanished by 1890, hunted for the meat trade. In 1913 and 1914 people brought 49 of them from Yellowstone. Moose were brought to the region in 1978 and show up most in the Kawuneeche Valley, in the west.',
+         'The Continental Divide cuts the park in half. On one side the water goes to the Atlantic, on the other to the Pacific. The west gets more rain and snow: about 507 mm a year in Grand Lake, against 333 in Estes Park.'],
+ hist=['The Ute used these valleys for centuries, and the Arapaho arrived around 1800. In 1868 John Wesley Powell’s party made the first recorded climb of Longs Peak. The naturalist Enos Mills, who owned a lodge, spent years asking for a park.',
+       'President Woodrow Wilson signed the law on 26 January 1915. The first road, Fall River, was narrow and hard to drive. Trail Ridge was begun in 1929, with up to 150 workers and only about four months of work a year. It reached Grand Lake in 1938.'],
+ tl=[('1868', 'First recorded climb of Longs Peak.'), ('1915', 'The national park is created.'),
+     ('1932', 'Trail Ridge Road reaches Fall River Pass.'), ('1978', 'Moose are brought to the region.')],
+ src=_src('en'),
+)
+D['es'] = dict(
+ name='Parque Nacional de las Montañas Rocosas — la carretera que pasa de 3.700 metros',
+ headline='Parque Rocky Mountain: reserva, precio, Trail Ridge Road y mejor época',
+ kick='Parque nacional · Colorado',
+ resumo='¿Necesitas reserva? En el verano de 2026, sí, para entrar de 9:00 a 14:00, y casi todo el día en la carretera de Bear Lake. Las reglas de 2027 aún no habían salido el 23 de diciembre de 2026. La entrada cuesta 30 dólares por coche por un día, y quien vive fuera de Estados Unidos paga otros 100 por persona. Julio, agosto y septiembre son los mejores meses.',
+ seo_t='Parque Rocky Mountain: reserva, precio y mejor época | WAS',
+ seo_d='Guía de Rocky Mountain, en Colorado: reserva con horario, precio, tarifa de 100 dólares, Trail Ridge Road, Bear Lake, altitud y cómo ir desde Denver.',
+ cats='Montañas, Senderos, Parques nacionales',
+ lead='El último árbol quedó atrás y la carretera sigue subiendo. A los dos lados hay hierba corta y amarillenta, doblada por el viento. Las montañas de alrededor son redondeadas y aún guardan manchas de nieve en agosto. Bajas del coche, das veinte pasos y te falta el aire. Es la altitud, que avisa.',
+ alt='Montañas redondeadas con manchas de nieve, bosque oscuro en el valle y tundra de hierba amarillenta delante, bajo un cielo azul con nubes blancas',
+ cap='Montañas alrededor del Mount Ida, en agosto.',
+ intro=['El parque está en Colorado, al noroeste de Denver. La Trail Ridge Road cruza las montañas durante 77 km y llega a 3.713 metros. Un tercio del parque es tundra, por encima del límite de los árboles. Puedes ir por tu cuenta. Dos días bastan para la carretera y Bear Lake; con tres, cabe el lado oeste.',
+        'Hay dos tipos de reserva. La normal vale para el parque sin Bear Lake. La otra, llamada Timed Entry+, incluye Bear Lake Road. Sin ella, en 2026, solo se entraba allí antes de las 5:00 o después de las 18:00. Yosemite, Arches y Glacier dejaron la reserva en 2026. Aquí siguió, porque el parque es pequeño para tanta gente.'],
+ facts=[('Dónde', 'Colorado, Estados Unidos, entre Estes Park y Grand Lake'), ('Entrada', '30 dólares por coche por 1 día o 35 por 7, más 100 por no residente de 16 años o más (2026)'), ('Reserva', 'Sí en el verano de 2026, por 2 dólares. Reglas de 2027 aún sin publicar'),
+        ('Temporada', 'julio a septiembre'), ('Tiempo', '2 o 3 días'), ('Trail Ridge Road', 'en 2026, abierta del 29 de mayo al 13 de noviembre')],
+ stats=[('3.713 m', 'en lo alto de la Trail Ridge Road'), ('4.346 m', 'en Longs Peak'), ('571 km', 'de senderos'), ('4,18 millones', 'visitantes en 2025')],
+ todo_p='Empieza temprano. Por la tarde la tormenta llega rápido, y arriba no hay dónde esconderse.',
+ todo=[('En coche', 'Trail Ridge Road', 'Cerca de 1 h 30 sin paradas, y casi 18 km pasan de los 3.500 metros. No hay gasolinera dentro del parque: llena antes el depósito. La Old Fall River Road, de tierra y de un solo sentido, suele abrir de julio a principios de octubre.'),
+       ('La más buscada', 'Emerald Lake', 'Sale de Bear Lake y pasa por otros dos lagos, Nymph y Dream. Son 5,1 km de ida y vuelta, con 247 metros de subida. El lago está a 3.082 metros. Vuelve al coche antes del mediodía.'),
+       ('Fácil', 'Bear Lake', 'La vuelta al lago es corta y está a 2.888 metros. De mayo a octubre un autobús gratis pasa cada 10 o 15 minutos desde el Park & Ride. La carretera hasta allí abre todo el año.'),
+       ('Solo con experiencia', 'Longs Peak', 'El parque es claro: no es una caminata, es una escalada en roca expuesta. Son unos 24 km de ida y vuelta y de 10 a 15 horas. Sal antes del amanecer. El periodo con menos hielo va de mediados de julio a mediados de septiembre.'),
+       ('En otoño', 'La berrea de los uapitíes', 'En septiembre y octubre los machos se disputan a las hembras y lanzan un grito agudo. Ve al final de la tarde a Moraine Park o Horseshoe Park. Del 1 de septiembre al 31 de octubre algunos prados cierran a quien va a pie, de 17:00 a 10:00. Mira desde la carretera.')],
+ map_p='El mapa muestra el parque Rocky Mountain, Estes Park, al este, Grand Lake, al oeste, y Longs Peak. Posiciones aproximadas.',
+ map_alt='Mapa del norte de Colorado con el parque Rocky Mountain, Estes Park, Grand Lake y Longs Peak',
+ when=['En Estes Park la máxima media es de 26 °C en julio, 25 °C en agosto y 21 °C en septiembre. Arriba hace mucho más frío, y puede nevar hasta en julio. Las flores de la tundra se abren de finales de junio a principios de agosto. Junio todavía tiene nieve en los senderos.',
+       'La Trail Ridge Road suele abrir la última semana de mayo. Cierra en octubre o noviembre, según la nieve: en 2025 fue el 25 de octubre. En invierno Bear Lake sigue abierto y no se pide reserva. Hay paseos por la nieve con guardaparques, de mediados de enero a mediados de marzo. El coche necesita neumáticos de invierno o cadenas cuando la norma de Colorado está activa.'],
+ get_p='Estes Park, al este, está cerca de Bear Lake y de los senderos famosos. Grand Lake, al oeste, es más lluvioso y te da más opciones de ver alces. Hay 79 km entre los dos por la Trail Ridge Road, que cierra en invierno. En el primer viaje, quédate en Estes Park.',
+ get=[('En coche', 'El aeropuerto de Denver está a unos 123 km de la entrada de Beaver Meadows, del lado de Estes Park.'),
+      ('Desde Denver sin coche', 'El autobús Bustang circuló los fines de semana y festivos del 23 de mayo al 27 de septiembre de 2026. Salía de Union Station a las 7:00 y a las 8:00, llegaba tres horas después y volvía a las 15:15 y a las 16:15. Costaba 7,50 dólares por trayecto. Quien va en él no necesita la reserva, solo la entrada. Las fechas de 2027 salen en la primavera de allí.'),
+      ('Dentro del parque', 'De la última parada del Bustang salen los autobuses gratis a Bear Lake y Moraine Park. Desde Estes Park está el Hiker Shuttle, por 2 dólares, con reserva. Ninguno cruza la Trail Ridge Road.')],
+ cost=['Por coche son 30 dólares por un día o 35 por siete. En moto, 25 o 30. A pie, en bici o en autobús, 15 o 20 por persona. Quien no vive en Estados Unidos suma 100 desde los 16 años: una pareja de fuera paga 230 por un día. El pase anual de no residente cuesta 250 y vale para todos los del coche, así que compensa con tres adultos. El parque solo acepta tarjeta. Son precios de 2026; no encontramos los de 2027. La reserva sale en Recreation.gov, por 2 dólares. En 2026 la venta abrió el 1 de mayo, a las 8:00, y luego el día 1 de cada mes para el mes siguiente. Otras plazas salían a las 19:00 de la víspera. El periodo iba del 22 de mayo al 12 de octubre, y hasta el 18 de octubre en Bear Lake. El anuncio de 2026 fue el 18 de febrero, así que mira la página del parque desde entonces.',
+       'Españoles, franceses, portugueses y británicos viajan con el ESTA, que cuesta 40,62 dólares y cubre hasta 90 días. Para los brasileños hace falta el visado de turista, con una tasa de 185 dólares. El pasaporte tiene que valer durante todo el viaje. Confírmalo con inmigración antes de comprar el billete.'],
+ safe=['No existe un aviso de Estados Unidos sobre su propio país, así que vale el del Reino Unido. No desaconseja ninguna zona. El último cambio, del 20 de noviembre de 2026, quitó una alerta de retrasos en los vuelos. El texto trata un intento de atentado en el país como muy probable y dice que el crimen violento rara vez llega a los turistas.',
+       'La altitud puede afectar a cualquiera por encima de unos 2.400 metros. Estes Park está a 2.293, y la carretera pasa de 3.700. Duerme una noche en el pueblo antes de subir, bebe agua y come ligero. El dolor de cabeza y las náuseas son la señal para parar. Si vomitas, te falta el aire en reposo o caminas sin equilibrio, baja enseguida y busca ayuda.',
+       'De junio a septiembre caen rayos, casi siempre por la tarde. Estate por debajo del límite de los árboles antes del mediodía. ¿Oíste un trueno? Vuelve al coche y espera 30 minutos después del último. No te refugies bajo una roca saliente ni un árbol aislado.',
+       'Quédate a 23 metros de los uapitíes y a 37 metros de osos y alces. El uapití macho embiste en otoño. El parque tiene de 20 a 24 osos negros: nunca dejes comida en la tienda. Si te cruzas con uno, retrocede despacio, sin correr. En una emergencia, llama al 911.'],
+ nature=['Aquí viven 280 especies de aves y 66 de mamíferos. Los uapitíes casi habían desaparecido en 1890, cazados para vender la carne. En 1913 y 1914 trajeron 49 de Yellowstone. Los alces llegaron a la región en 1978, traídos por el hombre, y se ven más en el valle Kawuneeche, al oeste.',
+         'La divisoria continental corta el parque por la mitad. De un lado el agua va al Atlántico, del otro al Pacífico. El oeste recibe más lluvia y nieve: unos 507 mm al año en Grand Lake, frente a 333 en Estes Park.'],
+ hist=['Los utes usaron estos valles durante siglos, y los arapahos llegaron hacia 1800. En 1868 el grupo de John Wesley Powell hizo la primera subida registrada a Longs Peak. El naturalista Enos Mills, dueño de un albergue, pasó años pidiendo un parque.',
+       'El presidente Woodrow Wilson firmó la ley el 26 de enero de 1915. La primera carretera, la Fall River, era estrecha y difícil. La Trail Ridge empezó en 1929, con hasta 150 obreros y solo unos cuatro meses de trabajo al año. Llegó a Grand Lake en 1938.'],
+ tl=[('1868', 'Primera subida registrada a Longs Peak.'), ('1915', 'Se crea el parque nacional.'),
+     ('1932', 'La Trail Ridge Road llega a Fall River Pass.'), ('1978', 'Traen alces a la región.')],
+ src=_src('es'),
+)
+D['fr'] = dict(
+ name='Parc national de Rocky Mountain — la route qui dépasse 3 700 mètres',
+ headline='Rocky Mountain : réservation, tarifs, Trail Ridge Road et saisons',
+ kick='Parc national · Colorado',
+ resumo='Faut-il réserver ? L’été 2026, oui, pour entrer de 9 h à 14 h, et presque toute la journée sur la route de Bear Lake. Les règles de 2027 n’étaient pas sorties le 23 décembre 2026. L’entrée coûte 30 dollars par voiture pour un jour, et qui vit hors des États-Unis paie 100 de plus par personne. Juillet, août et septembre sont les meilleurs mois.',
+ seo_t='Parc de Rocky Mountain : réservation, tarifs, saisons | WAS',
+ seo_d='Guide de Rocky Mountain, au Colorado : réservation horaire, tarifs, supplément de 100 dollars, Trail Ridge Road, Bear Lake, altitude, accès de Denver.',
+ cats='Montagnes, Sentiers, Parcs nationaux',
+ lead='Le dernier arbre est derrière vous et la route monte encore. Des deux côtés, une herbe courte et jaunie plie sous le vent. Les montagnes autour sont arrondies et gardent des plaques de neige en août. Vous sortez de la voiture, faites vingt pas et perdez le souffle. C’est l’altitude qui prévient.',
+ alt='Montagnes arrondies avec des plaques de neige, forêt sombre dans la vallée et toundra d’herbe jaunie devant, sous un ciel bleu aux nuages blancs',
+ cap='Les montagnes autour du Mount Ida, en août.',
+ intro=['Le parc est au Colorado, au nord-ouest de Denver. La Trail Ridge Road traverse les montagnes sur 77 km et monte à 3 713 mètres. Un tiers du parc est de la toundra, au-dessus de la limite des arbres. On peut y aller seul. Deux jours suffisent pour la route et Bear Lake ; avec trois, vous ajoutez le côté ouest.',
+        'Il y a deux réservations. La simple vaut pour le parc sans Bear Lake. L’autre, appelée Timed Entry+, comprend Bear Lake Road. Sans elle, en 2026, on n’y entrait qu’avant 5 h ou après 18 h. Yosemite, Arches et Glacier ont abandonné la réservation en 2026. Ici, elle est restée, car le parc est petit pour autant de monde.'],
+ facts=[('Où', 'Colorado, États-Unis, entre Estes Park et Grand Lake'), ('Entrée', '30 dollars par voiture pour 1 jour ou 35 pour 7, plus 100 par non-résident de 16 ans ou plus (2026)'), ('Réservation', 'Oui l’été 2026, pour 2 dollars. Règles de 2027 pas encore publiées'),
+        ('Saison', 'juillet à septembre'), ('Durée', '2 à 3 jours'), ('Trail Ridge Road', 'en 2026, ouverte du 29 mai au 13 novembre')],
+ stats=[('3 713 m', 'en haut de la Trail Ridge Road'), ('4 346 m', 'à Longs Peak'), ('571 km', 'de sentiers'), ('4,18 millions', 'de visiteurs en 2025')],
+ todo_p='Commencez tôt. L’après-midi, l’orage arrive vite, et là-haut il n’y a nulle part où s’abriter.',
+ todo=[('En voiture', 'Trail Ridge Road', 'Environ 1 h 30 sans arrêt, et près de 18 km passent au-dessus de 3 500 mètres. Pas de station-service dans le parc : faites le plein avant. L’Old Fall River Road, en terre et à sens unique, ouvre en général de juillet à début octobre.'),
+       ('La plus demandée', 'Emerald Lake', 'Le sentier part de Bear Lake et passe par deux autres lacs, Nymph et Dream. Comptez 5,1 km aller-retour, avec 247 mètres de montée. Le lac est à 3 082 mètres. Soyez de retour à la voiture avant midi.'),
+       ('Facile', 'Bear Lake', 'Le tour du lac est court, à 2 888 mètres. De mai à octobre, une navette gratuite passe toutes les 10 à 15 minutes depuis le Park & Ride. La route qui y mène ouvre toute l’année.'),
+       ('Avec de l’expérience', 'Longs Peak', 'Le parc est clair : ce n’est pas une randonnée, c’est une escalade sur du rocher exposé. Comptez environ 24 km aller-retour et 10 à 15 heures. Partez avant l’aube. La période avec le moins de glace va de mi-juillet à mi-septembre.'),
+       ('En automne', 'Le brame des wapitis', 'En septembre et octobre, les mâles se disputent les femelles et poussent un cri aigu. Allez en fin de journée à Moraine Park ou Horseshoe Park. Du 1er septembre au 31 octobre, certains prés sont fermés aux piétons de 17 h à 10 h. Regardez depuis la route.')],
+ map_p='La carte montre le parc de Rocky Mountain, Estes Park, à l’est, Grand Lake, à l’ouest, et Longs Peak. Positions approximatives.',
+ map_alt='Carte du nord du Colorado avec le parc de Rocky Mountain, Estes Park, Grand Lake et Longs Peak',
+ when=['À Estes Park, la maximale moyenne est de 26 °C en juillet, 25 °C en août et 21 °C en septembre. En altitude, il fait bien plus froid, et il peut neiger même en juillet. Les fleurs de la toundra s’ouvrent de fin juin à début août. En juin, il reste de la neige sur les sentiers.',
+       'La Trail Ridge Road ouvre en général la dernière semaine de mai. Elle ferme en octobre ou novembre, selon la neige : en 2025, ce fut le 25 octobre. L’hiver, Bear Lake reste ouvert et aucune réservation n’est demandée. Des rangers guident des marches dans la neige de mi-janvier à mi-mars. La voiture doit avoir des pneus d’hiver ou des chaînes quand la règle du Colorado s’applique.'],
+ get_p='Estes Park, à l’est, est près de Bear Lake et des sentiers connus. Grand Lake, à l’ouest, est plus arrosé et offre plus de chances de voir un élan. Il y a 79 km entre les deux par la Trail Ridge Road, fermée l’hiver. Pour un premier voyage, logez à Estes Park.',
+ get=[('En voiture', 'L’aéroport de Denver est à environ 123 km de l’entrée de Beaver Meadows, du côté d’Estes Park.'),
+      ('De Denver sans voiture', 'Le car Bustang a roulé les week-ends et jours fériés du 23 mai au 27 septembre 2026. Il partait d’Union Station à 7 h et à 8 h, arrivait trois heures plus tard et repartait à 15 h 15 et à 16 h 15. Il coûtait 7,50 dollars par trajet. Ses passagers n’ont pas besoin de la réservation, seulement de l’entrée. Les dates de 2027 sortent là-bas au printemps.'),
+      ('Dans le parc', 'Du dernier arrêt du Bustang partent les navettes gratuites vers Bear Lake et Moraine Park. D’Estes Park, il y a le Hiker Shuttle, à 2 dollars, sur réservation. Aucune ne traverse la Trail Ridge Road.')],
+ cost=['En voiture, c’est 30 dollars pour un jour ou 35 pour sept. À moto, 25 ou 30. À pied, à vélo ou en bus, 15 ou 20 par personne. Qui ne vit pas aux États-Unis ajoute 100 dès 16 ans : un couple étranger paie 230 pour un jour. Le pass annuel de non-résident coûte 250 et vaut pour toute la voiture, il est donc rentable à trois adultes. Le parc n’accepte que la carte. Ce sont les prix de 2026 ; nous n’avons pas trouvé ceux de 2027. La réservation se fait sur Recreation.gov, pour 2 dollars. En 2026, la vente a ouvert le 1er mai, à 8 h, puis le 1er de chaque mois pour le mois suivant. D’autres places sortaient à 19 h la veille. La période allait du 22 mai au 12 octobre, et jusqu’au 18 octobre à Bear Lake. L’annonce de 2026 est tombée le 18 février, regardez donc la page du parc à partir de là.',
+       'Français, Espagnols, Portugais et Britanniques voyagent avec l’ESTA, qui coûte 40,62 dollars et couvre 90 jours au plus. Pour les Brésiliens, il faut le visa de tourisme, avec 185 dollars de frais. Le passeport doit être valable pendant tout le voyage. Vérifiez auprès de l’immigration avant d’acheter le billet.'],
+ safe=['Il n’existe pas d’avis des États-Unis sur leur propre pays, nous suivons donc celui du Royaume-Uni. Il ne déconseille aucune zone. Le dernier changement, le 20 novembre 2026, a retiré une alerte sur des retards de vols. Le texte tient une tentative d’attentat dans le pays pour très probable et dit que la criminalité violente atteint rarement les touristes.',
+       'L’altitude peut toucher n’importe qui au-dessus de 2 400 mètres environ. Estes Park est à 2 293, et la route dépasse 3 700. Dormez une nuit en ville avant de monter, buvez de l’eau et mangez léger. Mal de tête et nausée sont le signal pour s’arrêter. Si vous vomissez, manquez d’air au repos ou marchez sans équilibre, descendez tout de suite et demandez de l’aide.',
+       'De juin à septembre, la foudre tombe surtout l’après-midi. Soyez sous la limite des arbres avant midi. Vous entendez le tonnerre ? Retournez à la voiture et attendez 30 minutes après le dernier coup. Ne vous abritez pas sous un rocher en surplomb ni sous un arbre isolé.',
+       'Restez à 23 mètres des wapitis et à 37 mètres des ours et des élans. Le wapiti mâle charge en automne. Le parc compte de 20 à 24 ours noirs : ne laissez jamais de nourriture dans la tente. Si vous en croisez un, reculez lentement, sans courir. En cas d’urgence, appelez le 911.'],
+ nature=['Ici vivent 280 espèces d’oiseaux et 66 de mammifères. Les wapitis avaient presque disparu en 1890, chassés pour vendre leur viande. En 1913 et 1914, on en fit venir 49 de Yellowstone. Les élans furent amenés dans la région en 1978 et se voient surtout dans la vallée Kawuneeche, à l’ouest.',
+         'La ligne de partage des eaux coupe le parc en deux. D’un côté l’eau va vers l’Atlantique, de l’autre vers le Pacifique. L’ouest reçoit plus de pluie et de neige : environ 507 mm par an à Grand Lake, contre 333 à Estes Park.'],
+ hist=['Les Utes ont utilisé ces vallées pendant des siècles, et les Arapahos sont arrivés vers 1800. En 1868, le groupe de John Wesley Powell fit la première ascension connue de Longs Peak. Le naturaliste Enos Mills, qui tenait une auberge, passa des années à demander un parc.',
+       'Le président Woodrow Wilson signa la loi le 26 janvier 1915. La première route, la Fall River, était étroite et difficile. La Trail Ridge commença en 1929, avec jusqu’à 150 ouvriers et seulement quatre mois de travail par an environ. Elle atteignit Grand Lake en 1938.'],
+ tl=[('1868', 'Première ascension connue de Longs Peak.'), ('1915', 'Le parc national est créé.'),
+     ('1932', 'La Trail Ridge Road atteint Fall River Pass.'), ('1978', 'Des élans sont amenés dans la région.')],
+ src=_src('fr'),
+)
