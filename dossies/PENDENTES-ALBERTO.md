@@ -156,3 +156,4 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - Citou: Marrocos, França (Louvre), Hungria, Escócia, Portugal, Holanda, Bélgica, Itália, Malta, Alemanha = 10. FALTA 1 (ele vai se lembrar).
 - Falta: a ordem dos lugares, as datas, com quem foi (e se quer citar a pessoa), o perrengue do trem.
 - Ideia: página de abertura com o mapa do caminho + uma matéria por lugar, na coluna Aventuras Culturais, com fotos dele fora do Webflow (Worker).
+- (23/12, 19h35) Foi à mesquita Hassan II, em Casablanca: "maravilhosa", tem boas fotos. O perrengue do trem ele conta mais tarde (lembrar em 24/12, sem insistir antes).
