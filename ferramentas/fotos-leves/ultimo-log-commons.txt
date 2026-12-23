@@ -1,7 +1,13 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 800 erros: 0
-lista: 105; faltam: 1
-ok Got_Water___12071031845_-97ed8fff (1920, 1278)
-novas: 1 prontas: 801 erros: 0
+novas: 0 prontas: 801 erros: 0
+lista: 112; faltam: 7
+ok Forbidden_Island_Lookout__Saipan__Northern_Mariana_Islands__-166edbed (1920, 1281)
+ok Kingston__Norfolk_Island-175cccb7 (1920, 1312)
+ok Maina_Island__Aitutaki_Lagoon__Cook_Islands-d23c3ea2 (1920, 1440)
+ok Ofu_Beach_American_Samoa_US_National_Park_Service-82f0831a (1920, 1275)
+ok Ritidian_Point_at_Guam__29610014224_-c6819c69 (1920, 1281)
+ok Togo_Chasm-89ecbd4e (1920, 1182)
+ok Wallis_le_lac_Lalolalo-b1da2902 (1920, 1280)
+novas: 7 prontas: 808 erros: 0
