@@ -652,3 +652,18 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e236 · Garden Route e Otter Trail (ZA), 2026-12-23
 - Item `6b2c4dafb44bdc67fadbe92d`, slug `garden-route-otter-trail`, fila `e236-garden-route-otter-trail.json`, alerta `za`, atlas-rascunho. Foto `Storms River Mouth.jpg`, Russell James Smith, CC BY 2.0; chave `Storms_River_Mouth-1b7adce3`.
+
+## e225 · Anavilhanas e Novo Airão (BR), 2026-12-23
+- Item `6b2c5ba2f3cceebe456f23d0`, slug `anavilhanas`, fila `e225-anavilhanas.json`, alerta `br`, atlas-rascunho. Foto `Parque Nacional de Anavilhanas GuilhonAmazônia (15).jpg`, GuilhonAmazonia, CC BY-SA 4.0; chave `Parque_Nacional_de_Anavilhanas_GuilhonAmaz_nia__15_-dcb25cf5`.
+
+## e226 · Arenal e Monteverde (CR), 2026-12-23
+- Item `6b2c5ba2f3cceebe456f23d5`, slug `arenal-monteverde`, fila `e226-arenal-monteverde.json`, alerta `cr`, atlas-rascunho. Foto `Arenal Volcano 02.jpg`, Bernard Gagnon, CC0; chave `Arenal_Volcano_02-fdfa7b97`.
+
+## e227 · Carretera Austral (CL), 2026-12-23
+- Item `6b2c5ba2f3cceebe456f23da`, slug `carretera-austral`, fila `e227-carretera-austral.json`, alerta `cl`, atlas-rascunho. Foto `Carretera Austral - Leones.JPG`, Rakela, CC BY-SA 3.0; chave `Carretera_Austral_-_Leones-25b1d8d3`.
+
+## e228 · Quebrada de Humahuaca (AR), 2026-12-23
+- Item `6b2c5ba2f3cceebe456f23df`, slug `quebrada-de-humahuaca`, fila `e228-quebrada-de-humahuaca.json`, alerta `ar`, atlas-rascunho. Foto `Purmamarca - Cerro de los Siete Colores (Hill of Seven Colors).jpg`, P. Hughes, CC BY 4.0; chave `Purmamarca_-_Cerro_de_los_Siete_Colores__Hill_of_Seven_Color-8f3e378d`.
+
+## e237 · Montanhas Rwenzori (UG), 2026-12-23
+- Item `6b2c5ba2f3cceebe456f23e4`, slug `rwenzori-mountains`, fila `e237-rwenzori-mountains.json`, alerta `ug`, atlas-rascunho. Foto `Lower Kitandara Lake.jpg`, Rafał Kozubek, CC BY-SA 4.0; chave `Lower_Kitandara_Lake-10c3f399`.
