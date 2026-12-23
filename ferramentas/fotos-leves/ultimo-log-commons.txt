@@ -1,36 +1,13 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 732 erros: 0
-lista: 66; faltam: 30
-ok _Aragats-9c9daecb (1920, 1280)
-ok A_rainbow_in_Akamas_Peninsula__Cyprus-1b49e1d0 (1920, 1280)
-ok Akamas-blue-lagoon-463c5258 (1920, 1280)
-ok Akamas-fontana-amorosa-69b36d73 (1920, 1280)
-ok Aragats_1-11a6d20b (1920, 1280)
-ok Aragats_2019-05-12-848ade56 (1920, 1130)
-ok Aragats_3-11c8d209 (1920, 1280)
-ok Aragats_crater_04-6f57df72 (1920, 1440)
-ok Bala_Bahar_Mud_Volcano_1__Photo_by_Uzeyir_Mikayilov-2c7dd5c1 (1920, 1440)
-ok Bamd_e_Amir_Valley-3ebd7c7a (1920, 1280)
-ok Band-e-Amir_National_Park-2-fcce3244 (1920, 1440)
-ok Band-e-Amir_National_Park-5-fc791a43 (1920, 1440)
-ok Band-e-Amir_National_Park-6-fc8a3340 (1920, 1440)
-ok Band-e-Amir_National_Park-754f82fb (1920, 1440)
-ok Beauty_of_Sundarban_Mangrove-eeb87ce7 (1920, 1371)
-ok Bhutan_okt-nov_2010__LW-c9587cd1 (1920, 1275)
-ok Bhutan-Paro-130-Taktshang-Tigernest-gje-b8d11231 (1920, 1280)
-ok Bhutan-Paro-136-Taktshang-Tigernest-gje-72c07eb7 (1920, 1280)
-ok Creeks_of_Sundarbans-9f9284d7 (1920, 1280)
-ok DSC8188-Pano_Band-E_Amir_National_Park-8fdbfcb6 (1920, 960)
-ok Gergeti_Trinity_Church_and_Kuru_mountain_range_as_seen_from_-5584a352 (1920, 1276)
-ok Gergeti_church_of_sameba__3_-22fb22dc (1920, 1280)
-ok Jais_Mountain__Jebel_Jais_-5dfce8c7 (1920, 1280)
-ok Jebel_Jais_Mountain_Ranges_as_viewed_from_Ras_Al_Khaimah__Un-2a6ab185 (1920, 1440)
-ok Kazbegi_National_Park_2022-09-10-3-f7f0f112 (1920, 1282)
-ok King_of_the_Mangroves-4728dbca (1920, 1280)
-ok Modvulkan-4cfa5c7b (1920, 1440)
-ok Over_borneo-4f8bf0fc (1920, 1280)
-ok Sundarban_Riverside-196e52fa (1920, 1440)
-ok View_from_Jabal_Jais-4714eec7 (1920, 1272)
-novas: 30 prontas: 762 erros: 0
+novas: 0 prontas: 762 erros: 0
+lista: 73; faltam: 7
+ok Canyon_at_Jebel_Shams__Oman-526fa96 (1920, 1080)
+ok Charyn_Canyon__Kazakhstan_02-aaa16d66 (1920, 1152)
+ok JIS_-_Beach_and_turquoise_waters_on_Jaco_Island__Timor-Leste-cc013d76 (1920, 1275)
+ok Karakul_lake_Tajikistan-a2990fa2 (1920, 1301)
+ok Karst_formations_on_Cheow_Lan_Lake__Thailand-1ffc2099 (1920, 1280)
+ok Khor_al-Udeid_01-884d4fb0 (1920, 1275)
+ok The_Door_to_Hell-3e8b1910 (1920, 1280)
+novas: 7 prontas: 769 erros: 0
