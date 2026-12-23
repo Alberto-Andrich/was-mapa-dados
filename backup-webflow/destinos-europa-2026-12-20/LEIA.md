@@ -298,3 +298,9 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e112 · Ilha de Jaco (TL), 2026-12-23
 - Item `6b2bd4d2cbdc5b587d25bb98`, slug `jaco-island`, fila `e112-timor-leste.json`, alerta `tl`, atlas-rascunho. Foto `JIS_-_Beach_and_turquoise_waters_on_Jaco_Island,_Timor-Leste,_2019.jpg`, Josep M. Gracia, CC BY-SA 4.0; chave `JIS_-_Beach_and_turquoise_waters_on_Jaco_Island__Timor-Leste-cc013d76`.
+
+## e113 · Península de Akamas (CY), 2026-12-23
+- Item `6b2bd71d88dfde87fceb6847`, slug `akamas-peninsula`, fila `e113-chipre.json`, alerta `cy`, atlas-rascunho. Foto `Akamas-blue-lagoon.jpg`, Mboesch, CC BY-SA 4.0; chave `Akamas-blue-lagoon-463c5258`.
+
+## e114 · Vale de Qadisha (LB), 2026-12-23
+- Item `6b2bd71d88dfde87fceb684c`, slug `qadisha-valley`, fila `e114-libano.json`, alerta `lb`, atlas-rascunho. Foto `A_mystical_canyon_of_Qadisha_(Holy)_Valley_in_northern_Lebanon.jpg`, Vyacheslav Argenberg, CC BY 4.0; chave `A_mystical_canyon_of_Qadisha__Holy__Valley_in_northern_Leban-8908e54a`.

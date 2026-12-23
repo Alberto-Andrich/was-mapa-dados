@@ -10,7 +10,7 @@ D = dict(
  sameAs=['https://en.wikipedia.org/wiki/Kadisha_Valley', 'https://whc.unesco.org/en/list/850/'],
  alt_names=['Qadisha', 'Kadisha', 'Qadisha Valley', 'Kadisha Valley', 'Ouadi Qadisha', 'Wadi Qadisha', 'وادي قاديشا', 'Holy Valley', 'Vale Santo', 'Valle Santo', 'Vallée sainte', 'Vallée de la Qadisha', 'Qannubin', 'Qozhaya', 'Bsharri', 'Bcharré', 'Horsh Arz el-Rab', 'Cedars of God', 'Cedros de Deus', 'Líbano', 'Lebanon', 'Liban'],
  mm={'k': 'D', 'c': [35.9500, 34.2500, 'Qadisha'], 'bb': [35.75, 36.15, 34.12, 34.45],
-     'pts': []},
+     'pts': [[36.0111, 34.2508, 'Bsharri', 'poi'], [35.8497, 34.4367, 'Tripoli', 'poi']]},
  xl={},
 )
 SRC = [

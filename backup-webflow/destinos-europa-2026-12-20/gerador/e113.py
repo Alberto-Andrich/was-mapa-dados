@@ -8,7 +8,7 @@ D = dict(
  sameAs=['https://en.wikipedia.org/wiki/Akamas'],
  alt_names=['Akamas', 'Ακάμας', 'Akamas Peninsula', 'Península de Akamas', 'Péninsule d’Akamas', 'Akamas National Forest Park', 'Blue Lagoon', 'Lagoa Azul', 'Laguna Azul', 'Lagon bleu', 'Baths of Aphrodite', 'Loutra tis Afroditis', 'Banhos de Afrodite', 'Avakas Gorge', 'Lara Bay', 'Fontana Amorosa', 'Latchi', 'Polis Chrysochous', 'Paphos', 'Pafos', 'Chipre', 'Cyprus', 'Chypre'],
  mm={'k': 'D', 'c': [32.3456, 35.0561, 'Loutra tis Afroditis'], 'bb': [32.15, 32.60, 34.80, 35.15],
-     'pts': []},
+     'pts': [[32.4260, 35.0360, 'Polis', 'poi'], [32.3950, 35.0400, 'Latchi', 'poi']]},
  months=['lo', 'lo', 'lo', 'mid', 'hi', 'hi', 'mid', 'mid', 'hi', 'hi', 'mid', 'lo'],
  legend={'pt': ('Pouca chuva e mar agradável, maio, jun., set. e out.', 'Mar fresco em abr., calor em jul. e ago., mais chuva em nov.', 'Meses mais chuvosos e mar frio, dez. a mar.'),
          'en': ('Little rain and pleasant sea, May, Jun, Sep and Oct', 'Cool sea in Apr, heat in Jul and Aug, more rain in Nov', 'Wettest months and cold sea, Dec to Mar'),
