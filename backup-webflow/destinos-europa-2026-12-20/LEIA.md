@@ -355,3 +355,27 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e136 · Nan Madol (FM), 2026-12-23
 - Item `6b2be1f4c2d1fbad469252a9`, slug `nan-madol`, fila `e136-micronesia.json`, alerta `fm`, atlas-rascunho. Foto `Nan Madol and canal.jpg`, Uhooep, CC BY-SA 4.0; chave `Nan_Madol_and_canal-621365e9`.
+
+## e123 · Caminho das Pérolas (BH), 2026-12-23
+- Item `6b2be606367ae1572288c14b`, slug `muharraq-pearling-path`, fila `e123-bahrein.json`, alerta `bh`, atlas-rascunho. Foto `Muharraq_Bayt_Siyadi_4.jpg`, Zairon, CC BY-SA 4.0; chave `Muharraq_Bayt_Siyadi_4-9afdfd`.
+
+## e124 · Sharp Island (HK), 2026-12-23
+- Item `6b2be606367ae1572288c150`, slug `hong-kong-geopark-sharp-island`, fila `e124-hongkong.json`, alerta `hk`, atlas-rascunho. Foto `Sharp_Island,_Hong_Kong_04.jpg`, Underwaterbuffalo, CC BY-SA 4.0; chave `Sharp_Island__Hong_Kong_04-4e95fe18`.
+
+## e125 · Palmira (SY), 2026-12-23
+- Item `6b2be606367ae1572288c155`, slug `palmyra`, fila `e125-siria.json`, alerta `sy`, atlas-rascunho. Foto `Grande_Collonade_Street_Palmyra_Syria.jpg`, Xvlun, CC BY-SA 2.5; chave `Grande_Collonade_Street_Palmyra_Syria-c003340b`.
+
+## e126 · Monte Paektu (KP), 2026-12-23
+- Item `6b2be606367ae1572288c15a`, slug `mount-paektu`, fila `e126-paektu.json`, alerta `kp`, atlas-rascunho. Foto `ISS-65_Heaven_Lake,_Paektu_Mountain,_China_and_North_Korea.jpg`, NASA, {'pt': 'domínio público', 'en': 'public domain', 'es': 'dominio público', 'fr': 'domaine public'}; chave `ISS-65_Heaven_Lake__Paektu_Mountain__China_and_North_Korea-534fa40d`.
+
+## e137 · Atol de Bikini (MH), 2026-12-23
+- Item `6b2be606367ae1572288c15f`, slug `bikini-atoll`, fila `e137-marshall.json`, alerta `mh`, atlas-rascunho. Foto `Bikini Atoll Nuclear Test Site-115017.jpg`, Ron Van Oers / UNESCO, CC BY-SA 3.0 IGO; chave `Bikini_Atoll_Nuclear_Test_Site-115017-af0e17f3`.
+
+## e138 · Kiritimati (KI), 2026-12-23
+- Item `6b2be606367ae1572288c164`, slug `kiritimati`, fila `e138-kiribati.json`, alerta `ki`, atlas-rascunho. Foto `Kiritimati or Christmas Island (14375789084).jpg`, Calvin Smith, CC BY 2.0; chave `Kiritimati_or_Christmas_Island__14375789084_-a4016d34`.
+
+## e139 · Funafuti (TV), 2026-12-23
+- Item `6b2be606367ae1572288c169`, slug `funafuti`, fila `e139-tuvalu.json`, alerta `tv`, atlas-rascunho. Foto `Tuvalu - Funafuti - Beach.jpg`, mrlins, CC BY 2.0; chave `Tuvalu_-_Funafuti_-_Beach-349caae6`.
+
+## e140 · Baía de Anibare (NR), 2026-12-23
+- Item `6b2be606367ae1572288c16e`, slug `anibare-bay`, fila `e140-nauru.json`, alerta `nr`, atlas-rascunho. Foto `Living on a Blue Planet - Nauru.jpg`, Hadi Zaher, CC BY 2.0; chave `Living_on_a_Blue_Planet_-_Nauru-af2d5a09`.
