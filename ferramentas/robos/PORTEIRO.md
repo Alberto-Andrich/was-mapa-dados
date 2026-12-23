@@ -27,3 +27,10 @@ Pendente: teste da passagem Cloudflare > Webflow com nuvem laranja; pt. e en. (W
 ## Medição (LIGADA em 22/12/2026, 20h35: G-XGVYVG8CFB, já fixo no gerador; não precisa mais de WAS_GA)
 Conta GA "WAS Site", propriedade e fluxo "Site WAS", login worldadventuresociety@gmail.com. Só mede no domínio oficial, não no ensaio.
 `WAS_GA=G-XXXX node ferramentas/teaser/porteiro_html.mjs 3.1.1` inclui GA4 + aviso de cookies nas 4 línguas. O Google só é chamado depois do "Aceitar"; "Cookies" no fim da página reabre a escolha. Eventos: `generate_lead` (inscrição enviada com sucesso; marcar como evento principal no GA4, servirá ao Ad Grants) e `share`. Testado em 22/12 com código falso. Sem WAS_GA nada entra: **a cada teaser novo, repetir o comando com o código.** Conta só quem aceita; o total de pessoas fica no Cloudflare.
+
+## 23/12/2026 (chat 73): o que o porteiro passou a fazer
+- **Páginas do portal** (link secreto e depois da abertura): `completa()` acrescenta, com HTMLRewriter, o **canonical** (se a página não tiver) e a **medição** `/v1/site/medicao-1.0.0.js` (GA4 só depois do Aceitar, 4 línguas, temas claro e escuro, botão "Cookies" no rodapé). Nada disso foi posto no Webflow. No link secreto as visitas vão como grupo "ensaio", traffic_type internal.
+- **Depois da abertura:** `/robots.txt` vem de worker/robots.js (fonte: ferramentas/robos/robots-2026-12-23.txt; prévias de WhatsApp, Facebook, LinkedIn e X liberadas); robôs de cópia para IA e de SEO (lista `COPIA`) levam 403 na borda.
+- **en. e pt.worldadventuresociety.org:** desvio 301 e rotas prontos; só valem quando a nuvem dos dois ficar laranja (item 48).
+- Testes: porteiro_teste.mjs (41) + simulador miniflare@4 (16 casos, compatibilidade 2026-08-01). Mudou a medição? Arquivo com nome novo e trocar `MEDICAO` em porteiro.js.
+- Desfazer: tirar `completa(...)` das duas chamadas e subir.

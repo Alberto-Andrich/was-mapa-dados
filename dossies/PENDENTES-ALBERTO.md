@@ -8,22 +8,25 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 
 | # | Prior. | Desde | O quê | Ação do Alberto |
 |---|---|---|---|---|
-| 33 | Alta (metade feita) | 21/12 21h25 | Robôs: o robots.txt do domínio oficial ainda tem só a linha do Sitemap (conferido 21/12). Decidir: (a) regras no robots.txt (vale ao publicar no domínio oficial); (b) Cloudflare na frente do domínio (DNS), com Block AI bots e cache do HTML | (b) feito em 22/12, falta ligar as opções contra robôs. (a) decidir antes do dia 31: o Claude recomenda servir ferramentas/robos/robots-2026-12-21.txt pelo porteiro depois da abertura |
-| 34 | Média | 21/12 22h58 | Canonical: as páginas não dizem ao Google qual é o endereço oficial | Webflow > engrenagem do site (Site settings) > Publishing: ver qual domínio está marcado como "Default" (com ou sem www). Depois, Site settings > SEO > "Global canonical tag URL": escrever https:// + esse domínio, sem barra no fim, e Save Changes. Não clicar em Publish; passa a valer na próxima publicação |
 | 36 | Média | 22/12 05h24 | Print diário do uso de banda no painel do Webflow (só o painel mostra) | 1º print recebido 22/12 06h08. Próximos: hoje mais tarde e amanhã |
 | 40 | Média | 22/12 07h08 | Canal do WhatsApp da WAS para avisar no lançamento (recomendado); envio automático (WhatsApp empresarial da Meta) fica para depois | Criar o canal e mandar o link, para o botão no teaser |
 | 43 | Média | 22/12 09h25 | Reportagens do teaser: em tela larga o aumento de 30% é aplicado duas vezes (.wt-strip dentro de .wt-sec); corrigir? | Sim ou não |
 | 44 | Baixa | 22/12 10h12 | Descrição nova do Alberto (pesquisador, documentarista, fotógrafo e fundador) também nos cartões de sugestão (wassugestoes01, wasdestav-dados-1) e na 1ª frase do perfil ("Fotógrafo e documentarista...")? | Sim ou não |
 | 46 | Média | 22/12 | Página nova do Facebook, do zero, com orientação | Quando ele quiser começar |
 | 47 | Média | 22/12 19h20 | Certificados: existe uma "planilha do registro" além do CSV? "Pamela" é sem acento? Refazer o 029 (España/Espanha)? | Responder as três |
-| 48 | Média | 22/12 20h04 | Nuvem laranja em `en` e `pt` (DNS do Cloudflare), para o Claude desviar os endereços antigos do tradutor, que hoje dão erro 1014 | Dois cliques, com passo a passo |
+| 48 | Média | 22/12 20h04 | Nuvem laranja em `en` e `pt` (DNS do Cloudflare). O desvio já está pronto no Worker (23/12); só falta este clique | Dois cliques, com passo a passo |
 | 49 | Média | 22/12 20h42 | Google Analytics: marcar `generate_lead` como evento principal e confirmar se albertoandrich@gmail.com é Administrador | Administrador > Eventos, com passo a passo |
 | 50 | Baixa | 22/12 21h58 | Canal do WhatsApp da WAS (= item 40) e filtro do Gmail para as inscrições | Dizer se quer |
 | 51 | Baixa | 22/12 20h47 | Painel escuro da WAS com os números do Analytics, depois do lançamento | Sim ou não |
+| 52 | Baixa | 22/12 23h40 | Carrossel de 23/12: onde foram feitas a foto da onça (02) e a dos buritis (09, abril de 2016)? | Dizer os lugares |
+| 53 | Alta | 23/12 | Lembrete de 31/12 às 14h (última publicação): o modo automático recusou criar. O das 21h02 (conferência) está agendado | Autorizar no chat |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 
 ## Resolvidas
+
+- 33-A: 23/12 (chat 73): feito como recomendado, pelo porteiro; vale sozinho a partir da abertura. O Alberto pode pedir para mudar.
+- 34: 23/12 (chat 73): canonical posto pelo porteiro em todas as páginas do domínio oficial; o campo no painel do Webflow não é mais necessário.
 
 - 33-B: 22/12: FEITO. Domínio no Cloudflare, ativo, nuvem laranja em www e raiz; e-mail testado.
 - 37: 22/12 19h49: aprovado; teaser no domínio oficial pelo Worker (porteiro).
