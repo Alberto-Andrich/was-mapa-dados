@@ -141,3 +141,4 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e219 Caminito del Rey, 23/12/2026 18h34: 4 línguas. Preços conferidos no site oficial em 23/12. EUA nível 2 (01/08/2026); Reino Unido sem desaconselhar (18/12/2026). Sem confirmar: segundas-feiras fechadas em 2027.
 - e220 Bryce Canyon, 23/12/2026 18h34: 4 línguas. Reino Unido sem desaconselhar (20/11/2026). Sem confirmar: dia de volta do ônibus em abril de 2027, festival de astronomia de 2027.
 - e221 Parque Nacional Grand Teton, 23/12/2026 18h35: 4 línguas. Reino Unido sem desaconselhar (20/11/2026). Taggart Lake fechado de 01/05 a 15/11/2027. Sem confirmar: preço dos campings em 2027.
+- e222 Costa de Nā Pali, 23/12/2026 18h35: 4 línguas. Furacão Lowell em 07/09/2026: reaberturas conferidas no aviso oficial de 12/11/2026; rever antes de publicar. Sem confirmar: estacionamento noturno em Hāʻena, porto de Port Allen.
