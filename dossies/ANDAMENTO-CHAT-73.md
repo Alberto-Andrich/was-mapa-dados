@@ -13,3 +13,12 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - [x] 23/12 08h30: descrição nova do Alberto na 1ª frase do perfil (4 línguas) e nos cartões (wasdestav 1.0.2 + wasdestav-dados-2; wascontinue 1.1.2 + wassugestoes02). Desfazer: versões 1.0.1 e 1.1.1; backup do perfil em backup-webflow/lancamento-2026-12-23. Publicado 2 vezes (08h39 e 08h41).
 - [x] Lembrete de 31/12 às 14h agendado (trig_01P3cXkP4TS4tBCLiWCaeNEr). Lista única até o lançamento: dossies/CHECKLIST-ATE-31-12.md.
 - Perfil dele: /aventureiros-e-exploradores/al-andrich.
+- [x] 23/12 08h43: Alerta WAS, todo cartão no padrão "País: o que há" (ou "Mundo:", "Oceano …:", "Vários países:"). Texto original fica em `b`; o padrão é aplicado no fim do gerar_alertas.py.
+- [x] 23/12 08h50: teaser 3.1.2, aumento duplicado corrigido (item 43). Lição no PORTEIRO.md: dois envios.
+- [x] Foto 09 do Instagram: Lagoa das Araras, Mato Grosso.
+- [x] Destinos: e98 Brunei, e99 Geórgia, e100 Cazaquistão, e101 Tailândia (gravados e publicados às 09h45 e 09h47); atlas 1.0.14 no ar, sem a Tailândia (entra no 1.0.15). Próximo gerador: **e102**.
+- [ ] Turcomenistão (Darvaza): pesquisa feita em 23/12: o fogo caiu muito desde 2025 (Turkmengaz: quase três vezes menor), ainda queima em nov./2026; visto só com carta-convite e guia. Foto `The_Door_to_Hell-3e8b1910` (flydime, CC BY-SA 2.0) é antiga: a legenda tem de dizer. Fontes: central-asia.guide, turkmenistantrip.com, Wikipédia.
+- Fotos prontas: Omã (Christoph Strässler, CC BY-SA 2.0), Catar (LBM1948, CC BY-SA 4.0), Tajiquistão/Karakul (Ekrem Canli, CC BY-SA 3.0), Timor-Leste/Jaco (Josep M. Gracia, CC BY-SA 4.0), Chipre/Akamas-blue-lagoon (Mboesch, CC BY-SA 4.0).
+- EUA: Omã nível 3 (9/4/2026); Chipre a conferir (página nova diz nível 1, 1/6/2026; a antiga, nível 3, 3/3/2026); Quirguistão nível 1 (10/2/2026).
+- [ ] Conta 2 (Oceania): instruções em ferramentas/destinos/conta2/. Quando houver eNNN.py lá: conferir, gerar foto, mover para o gerador e fechar.
+- [ ] Análise e plano de apoio: PLANO-APOIO-E-PESQUISA-2027.md.
