@@ -1,25 +1,109 @@
 {
- "gerado": "2026-12-23T02:40+00:00",
+ "gerado": "2026-12-23T11:42+00:00",
  "status": {
   "sd-sci": "ok 50 de 60",
   "sd-env": "ok 36 de 60",
   "conv": "ok 7 de 25",
-  "mongabay": "ok 24 de 32",
+  "mongabay": "ok 23 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
   "deeperblue": "ok 25 de 30",
-  "divemag": "ok 8 de 10",
+  "divemag": "ok 9 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 9 de 10",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
   "nasa-iotd": "ok 6 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 0 de 15",
-  "explorersweb": "ok 17 de 63",
+  "explorersweb": "ok 18 de 63",
   "gripped": "ok 9 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "60f5fedd78",
+   "feed": "divemag",
+   "fonte": "DIVE Magazine",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "DIVE Magazine Winter 2026/27",
+   "link": "https://divemagazine.com/print-issues/dive-magazine-winter-2026-27",
+   "data": "2026-12-23T10:01:19+00:00",
+   "desc": "Issue # 44: An eye for the ocean DIVE’s Winter ’26/27 magazine is on its way to press! Packed as […] The post DIVE Magazine Winter 2026/27 appeared first on DIVE Magazine .",
+   "img": ""
+  },
+  {
+   "id": "4731e2058e",
+   "feed": "divemag",
+   "fonte": "DIVE Magazine",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "Calls for investigation after Chilean diver dies during hyperbaric chamber closure",
+   "link": "https://divemagazine.com/scuba-diving-news/calls-for-investigation-after-chilean-diver-dies-during-hyperbaric-chamber-closure",
+   "data": "2026-12-23T09:28:00+00:00",
+   "desc": "Authorities in Chile have called for an investigation after a commercial diver died from severe decompression sickness (DCS) while the […] The post Calls for investigation after Chilean diver dies during hyperbaric chamber closure appeared first on DIVE Magazine .",
+   "img": ""
+  },
+  {
+   "id": "fad7c1ecbe",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Top 10 Expeditions of 2026: #8 - Bartek Ziemski Skis Everest",
+   "link": "https://explorersweb.com/top-10-expeditions-of-2026-8-bartek-ziemski-skis-everest/",
+   "data": "2026-12-23T08:00:58+00:00",
+   "desc": "Famous, well-funded skiers got the attention, but a Polish guy on a shoestring budget skied down Everest and Lhotse without oxygen, support, or drones.",
+   "img": ""
+  },
+  {
+   "id": "931b66157a",
+   "feed": "deeperblue",
+   "fonte": "DeeperBlue",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "Instructor Cleared Over Fatal Lake Thun Dive",
+   "link": "https://www.deeperblue.com/instructor-cleared-over-fatal-lake-thun-dive/",
+   "data": "2026-12-23T06:00:00+00:00",
+   "desc": "Switzerland's Federal Supreme Court has acquitted a scuba diving instructor of negligent homicide following the death of a student during a training dive in Lake Thun.",
+   "img": ""
+  },
+  {
+   "id": "8270e0a4d3",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+   "data": "2026-12-23T05:05:00+00:00",
+   "desc": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. The Missing […]",
+   "img": ""
+  },
+  {
+   "id": "4dc686ddb6",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
+   "link": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
+   "data": "2026-12-23T03:00:21+00:00",
+   "desc": "COLOMBO – In the deep, current-swept straits of eastern Indonesia, protecting an elusive ocean predator begins on the shoreline. For marine conservationist Rafid Shidqi, co-founder and project leader of Thresher Shark Indonesia (TSI), safeguarding the endangered pelagic shark means rewriting the traditional conservation playbook — replacing top-down restrictions with trust, partnership, and shared stewardship. Workin",
+   "img": ""
+  },
+  {
+   "id": "39b5c6ab6a",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
+   "link": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
+   "data": "2026-12-23T02:41:29+00:00",
+   "desc": "Doves are portrayed as very clever birds in Bangladesh, the South Asian deltaic country with strong cultural bonds to paddy cultivation. The Bangla adageBaar baar Ghughu tumi kheye jao dhan, eibar Ghughu tomar bodhibo poran or “You, dove, eat my paddy again and again, now I will kill you, dove,” testifies to the abundance of […]",
+   "img": ""
+  },
   {
    "id": "c80e4d9328",
    "feed": "deeperblue",
@@ -297,18 +381,6 @@
    "img": ""
   },
   {
-   "id": "60f5fedd78",
-   "feed": "divemag",
-   "fonte": "DIVE Magazine",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "DIVE Magazine Winter 2026/27",
-   "link": "https://divemagazine.com/print-issues/dive-magazine-winter-2026-27",
-   "data": "2026-12-22T12:46:41+00:00",
-   "desc": "Issue # 44: An eye for the ocean DIVE’s Winter ’26/27 magazine is on its way to press! Packed as […] The post DIVE Magazine Winter 2026/27 appeared first on DIVE Magazine .",
-   "img": ""
-  },
-  {
    "id": "c46116a403",
    "feed": "divemag",
    "fonte": "DIVE Magazine",
@@ -486,18 +558,6 @@
    "link": "https://news.mongabay.com/short-article/2026/12/combatting-trafficking-giant-african-rats-demonstrate-scent-detection-skills-at-california-zoo/",
    "data": "2026-12-21T21:03:42+00:00",
    "desc": "Some rats are heroes. African giant pouched rats have an extraordinary sense of smell and can be trained to detect everything from landmines and tuberculosis to illegal wildlife products to help stop trafficking. APOPO, a nonprofit rat training organization based in the Sokoine University of Agriculture (SUA) in Tanzania is in the final stage of training giant […]",
-   "img": ""
-  },
-  {
-   "id": "3139b81164",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-   "link": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-   "data": "2026-12-21T20:28:21+00:00",
-   "desc": "LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver that previously accounted for most of the spacecraft’s fuel use.",
    "img": ""
   },
   {
@@ -1041,18 +1101,6 @@
    "img": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg"
   },
   {
-   "id": "0c5d16367c",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
-   "link": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/",
-   "data": "2026-12-18T16:41:21+00:00",
-   "desc": "“Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are questions that I was asked a number of times by different people in the hallways of the Meridian Center in Yerevan, Armenia, where the latest U.N. biodiversity conference, COP17, was held. […]",
-   "img": ""
-  },
-  {
    "id": "0fbd8fcf87",
    "feed": "explorersweb",
    "fonte": "ExplorersWeb",
@@ -1065,18 +1113,6 @@
    "img": ""
   },
   {
-   "id": "575c19a732",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "New interactive map shows how El Niño could reshape rainfall and temperatures",
-   "link": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
-   "data": "2026-12-18T15:37:13+00:00",
-   "desc": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 2027, when El Niño is expected to subside. The El Niño Explorer, built by French-Brazilian company […]",
-   "img": ""
-  },
-  {
    "id": "d03701f8d4",
    "feed": "divemag",
    "fonte": "DIVE Magazine",
@@ -1086,18 +1122,6 @@
    "link": "https://divemagazine.com/scuba-diving-travel/curacaos-dive-sites-mapped-in-new-free-field-guide",
    "data": "2026-12-18T15:05:56+00:00",
    "desc": "Dive Curaçao’s 116-page digital field guide turns the island’s famous shore-diving freedom into a simple plan: pick a site, tap […] The post Curaçao’s dive sites mapped in new free field guide appeared first on DIVE Magazine .",
-   "img": ""
-  },
-  {
-   "id": "ac93accc68",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Vantara’s 10-year conservation deal with Madagascar draws scrutiny",
-   "link": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny__trashed/",
-   "data": "2026-12-18T14:21:35+00:00",
-   "desc": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC), overseen by Vantara, an organization founded by Anant Ambani, son of one of India’s richest men, Mukesh Ambani. The MoU was signed on Nov. 24, […]",
    "img": ""
   },
   {
@@ -2046,30 +2070,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261212012807.htm",
    "data": "2026-12-12T12:54:50+00:00",
    "desc": "NASA’s Roman Space Telescope has captured an extraordinary billion-pixel panorama of the Carina Nebula Complex, revealing more than 2 million stars in unprecedented cosmic detail. Accomplished in just nine hours, the remarkable feat offers a glimpse of how Roman could revolutionize our understanding of the lives and deaths of stars.",
-   "img": ""
-  },
-  {
-   "id": "ec17f3498a",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "GMGI And MITRE Team Up To Build An Ocean Map",
-   "link": "https://www.deeperblue.com/gmgi-and-mitre-team-up-to-build-an-ocean-map/",
-   "data": "2026-12-12T06:00:00+00:00",
-   "desc": "The Gloucester Marine Genomics Institute (GMGI) has partnered with MITRE to build a first-of-its-kind Living Ocean Atlas.",
-   "img": ""
-  },
-  {
-   "id": "0d37df0cd3",
-   "feed": "nasa-apod",
-   "fonte": "NASA APOD",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Phaethon's Brood",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-   "data": "2026-12-12T05:05:00+00:00",
-   "desc": "Explanation: Based on its well-measured orbit, 3200 Phaethon (sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annual Geminid Meteor Shower . Even though most meteor shower parents are comets, 3200 Phaethon is a known and closely tracked near-Earth asteroid with a 1.4 year orbital period. Rocky and sun-baked , its perihelion or closest approach to the Sun is well within",
    "img": ""
   },
   {

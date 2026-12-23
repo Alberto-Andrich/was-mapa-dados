@@ -1,6 +1,100 @@
 {
- "atualizado": "2026-12-22T21:05+00:00",
+ "atualizado": "2026-12-23T11:43+00:00",
  "notas": [
+  {
+   "id": "ha-2026-12-23-1986",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n719",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-23T03:05:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 40 anos: O avião Voyager, de Dick Rutan e Jeana Yeager, pousa na Califórnia após a primeira volta ao mundo sem escalas nem reabastecimento",
+     "resumo": [
+      "23 de dezembro de 1986. O avião Voyager, de Dick Rutan e Jeana Yeager, pousa na Califórnia após a primeira volta ao mundo sem escalas nem reabastecimento.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
+     ],
+     "alt": "Há 40 anos: O avião Voyager, de Dick Rutan e Jeana Yeager, pousa na Califórnia após a primeira volta ao mundo sem escalas nem reabastecimento"
+    },
+    "en": {
+     "titulo": "40 years ago: The Voyager aircraft, flown by Dick Rutan and Jeana Yeager, lands in California after the first non-stop, non-refuelled flight around the world",
+     "resumo": [
+      "23 December 1986. The Voyager aircraft, flown by Dick Rutan and Jeana Yeager, lands in California after the first non-stop, non-refuelled flight around the world.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
+     ],
+     "alt": "40 years ago: The Voyager aircraft, flown by Dick Rutan and Jeana Yeager, lands in California after the first non-stop, non-refuelled flight around the world"
+    },
+    "es": {
+     "titulo": "Hace 40 años: El avión Voyager, de Dick Rutan y Jeana Yeager, aterriza en California tras la primera vuelta al mundo sin escalas ni repostaje",
+     "resumo": [
+      "23 de diciembre de 1986. El avión Voyager, de Dick Rutan y Jeana Yeager, aterriza en California tras la primera vuelta al mundo sin escalas ni repostaje.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
+     ],
+     "alt": "Hace 40 años: El avión Voyager, de Dick Rutan y Jeana Yeager, aterriza en California tras la primera vuelta al mundo sin escalas ni repostaje"
+    },
+    "fr": {
+     "titulo": "Il y a 40 ans : L’avion Voyager, de Dick Rutan et Jeana Yeager, se pose en Californie après le premier tour du monde sans escale ni ravitaillement",
+     "resumo": [
+      "23 décembre 1986. L’avion Voyager, de Dick Rutan et Jeana Yeager, se pose en Californie après le premier tour du monde sans escale ni ravitaillement.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
+     ],
+     "alt": "Il y a 40 ans : L’avion Voyager, de Dick Rutan et Jeana Yeager, se pose en Californie après le premier tour du monde sans escale ni ravitaillement"
+    }
+   },
+   "img": "ha-2026-12-23-1986",
+   "img_credito": "NASA/Thomas Harrop · Public domain · Wikimedia Commons"
+  },
+  {
+   "id": "b88b9ccb04",
+   "cat": "aventura",
+   "fonte": "Gripped",
+   "link": "https://gripped.com/news/brent-barghahn-climbs-magic-line-5-14c-in-yosemite/",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-22T15:45:17+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Brent Barghahn repete a “Magic Line”, 5.14c em móvel, em Yosemite",
+     "resumo": [
+      "O escalador americano Brent Barghahn fez a nona ascensão conhecida da “Magic Line”, uma fissura de grau 5.14c no Vale de Yosemite, nos Estados Unidos.",
+      "A via é uma das escaladas em proteção móvel mais difíceis do mundo e foi associada a Ron Kauk e ao filho dele, Lonnie Kauk, que a liberou."
+     ],
+     "alt": "Imagem ilustrativa do Vale de Yosemite"
+    },
+    "en": {
+     "titulo": "Brent Barghahn repeats Yosemite’s “Magic Line”, 5.14c trad",
+     "resumo": [
+      "American climber Brent Barghahn has made the ninth known ascent of “Magic Line”, a 5.14c splitter crack in Yosemite Valley, United States.",
+      "The route is one of the hardest trad climbs in the world and is linked to Ron Kauk and his son Lonnie Kauk, who freed it."
+     ],
+     "alt": "Illustrative image of Yosemite Valley"
+    },
+    "es": {
+     "titulo": "Brent Barghahn repite la “Magic Line”, 5.14c en clásica, en Yosemite",
+     "resumo": [
+      "El escalador estadounidense Brent Barghahn hizo la novena ascensión conocida de la “Magic Line”, una fisura de grado 5.14c en el valle de Yosemite, Estados Unidos.",
+      "La vía es una de las escaladas en clásica más difíciles del mundo y está ligada a Ron Kauk y a su hijo Lonnie Kauk, que la liberó."
+     ],
+     "alt": "Imagen ilustrativa del valle de Yosemite"
+    },
+    "fr": {
+     "titulo": "Brent Barghahn répète « Magic Line », 5.14c en terrain d’aventure, au Yosemite",
+     "resumo": [
+      "Le grimpeur américain Brent Barghahn a réalisé la neuvième ascension connue de « Magic Line », une fissure cotée 5.14c dans la vallée du Yosemite, aux États-Unis.",
+      "La voie compte parmi les escalades en terrain d’aventure les plus dures du monde ; elle est liée à Ron Kauk et à son fils Lonnie Kauk, qui l’a libérée."
+     ],
+     "alt": "Image d’illustration de la vallée du Yosemite"
+    }
+   },
+   "img": "b88b9ccb04",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg/1920px-Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Thomas Wolf, www.foto-tw.de, Wikimedia Commons, CC BY-SA 3.0"
+  },
   {
    "id": "h-hayden-1887",
    "cat": "historia",
@@ -48,6 +142,53 @@
    }
   },
   {
+   "id": "a9d5510134",
+   "cat": "oceanos",
+   "fonte": "ScienceDaily",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-22T11:51:55+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Florestas engolidas pelo mar viraram recifes em Moçambique",
+     "resumo": [
+      "No arquipélago de Bazaruto, em Moçambique, cientistas estudaram “recifes de turfa”: restos de antigos pântanos e florestas costeiras, com 300 a 5 mil anos, que o mar inundou e onde a vida marinha se instalou, a 2–4 metros de profundidade.",
+      "Cada um dos três recifes pesquisados abrigava de 26 a 36 espécies de peixes pequenos, mesmo sem corais vivos. Algumas amostras têm até 40% de carbono orgânico. O estudo, liderado por Mario Lebrato, saiu na Scientific Reports."
+     ],
+     "alt": "Imagem ilustrativa da ilha de Bazaruto, em Moçambique"
+    },
+    "en": {
+     "titulo": "Forests swallowed by the sea have become reefs in Mozambique",
+     "resumo": [
+      "In Mozambique’s Bazaruto Archipelago, scientists studied “peat reefs”: remains of old coastal swamps and forests, 300 to 5,000 years old, flooded by the sea and colonised by marine life at depths of 2–4 metres.",
+      "Each of the three reefs surveyed held 26 to 36 species of small fish, despite having no living coral. Some samples contain up to 40% organic carbon. The study, led by Mario Lebrato, was published in Scientific Reports."
+     ],
+     "alt": "Illustrative image of Bazaruto Island, Mozambique"
+    },
+    "es": {
+     "titulo": "Bosques tragados por el mar se convirtieron en arrecifes en Mozambique",
+     "resumo": [
+      "En el archipiélago de Bazaruto, en Mozambique, científicos estudiaron “arrecifes de turba”: restos de antiguos pantanos y bosques costeros, de 300 a 5.000 años, que el mar inundó y que la vida marina colonizó, a 2–4 metros de profundidad.",
+      "Cada uno de los tres arrecifes estudiados albergaba de 26 a 36 especies de peces pequeños, aunque no tiene corales vivos. Algunas muestras contienen hasta un 40 % de carbono orgánico. El estudio, dirigido por Mario Lebrato, salió en Scientific Reports."
+     ],
+     "alt": "Imagen ilustrativa de la isla de Bazaruto, Mozambique"
+    },
+    "fr": {
+     "titulo": "Des forêts englouties par la mer sont devenues des récifs au Mozambique",
+     "resumo": [
+      "Dans l’archipel de Bazaruto, au Mozambique, des scientifiques ont étudié des « récifs de tourbe » : restes d’anciens marécages et forêts côtières, vieux de 300 à 5 000 ans, envahis par la mer puis colonisés par la vie marine, entre 2 et 4 mètres de profondeur.",
+      "Chacun des trois récifs étudiés abritait 26 à 36 espèces de petits poissons, sans aucun corail vivant. Certains échantillons contiennent jusqu’à 40 % de carbone organique. L’étude, menée par Mario Lebrato, est parue dans Scientific Reports."
+     ],
+     "alt": "Image d’illustration de l’île de Bazaruto, au Mozambique"
+    }
+   },
+   "img": "a9d5510134",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bazaruto-Island-2009.jpg/1920px-Bazaruto-Island-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Bjørn Christian Tørrissen, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
    "id": "6934546f44",
    "cat": "aventura",
    "fonte": "ExplorersWeb",
@@ -93,6 +234,53 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Canoeing_in_Algonquin_Park%2C_Canada.jpg/1920px-Canoeing_in_Algonquin_Park%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Acqumen Enterprises, Wikimedia Commons, CC BY-SA 3.0"
+  },
+  {
+   "id": "1b13cff698",
+   "cat": "terra",
+   "fonte": "Mongabay",
+   "link": "https://news.mongabay.com/short-article/2026/12/hong-kongs-urban-sparrow-population-plunges-to-historic-low-census-finds/",
+   "lic": "cc-by-nd",
+   "lang_fonte": "en",
+   "data": "2026-12-22T06:42:36+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Pardais de Hong Kong caem ao menor número já contado",
+     "resumo": [
+      "O censo anual da Sociedade de Observação de Aves de Hong Kong estimou cerca de 208 mil pardais-montezes (Passer montanus) nas áreas urbanas, o menor número desde o início das contagens, em 2016.",
+      "A queda foi de 8% em um ano e de 30% em uma década. Prédios de vidro liso, com menos lugar para ninhos, e o calor urbano estão entre as causas possíveis, mas nenhuma foi confirmada."
+     ],
+     "alt": "Imagem ilustrativa de um pardal-montês"
+    },
+    "en": {
+     "titulo": "Hong Kong’s sparrows fall to the lowest count on record",
+     "resumo": [
+      "The Hong Kong Bird Watching Society’s annual census estimated about 208,000 Eurasian tree sparrows (Passer montanus) in urban areas, the lowest since counts began in 2016.",
+      "That is an 8% drop in one year and 30% over a decade. Smooth glass towers with fewer nesting spots and urban heat are among possible causes, but none has been confirmed."
+     ],
+     "alt": "Illustrative image of a Eurasian tree sparrow"
+    },
+    "es": {
+     "titulo": "Los gorriones de Hong Kong caen a la cifra más baja registrada",
+     "resumo": [
+      "El censo anual de la Sociedad de Observación de Aves de Hong Kong estimó unos 208.000 gorriones molineros (Passer montanus) en las zonas urbanas, la cifra más baja desde que empezaron los conteos, en 2016.",
+      "La caída fue del 8 % en un año y del 30 % en una década. Los edificios de vidrio liso, con menos sitios para anidar, y el calor urbano están entre las causas posibles, pero ninguna se ha confirmado."
+     ],
+     "alt": "Imagen ilustrativa de un gorrión molinero"
+    },
+    "fr": {
+     "titulo": "Les moineaux de Hong Kong tombent à leur plus bas niveau connu",
+     "resumo": [
+      "Le recensement annuel de la Société d’observation des oiseaux de Hong Kong estime à environ 208 000 le nombre de moineaux friquets (Passer montanus) en ville, le plus bas depuis le début des comptages, en 2016.",
+      "La baisse atteint 8 % en un an et 30 % en dix ans. Les tours de verre lisse, offrant moins de sites de nidification, et la chaleur urbaine figurent parmi les causes possibles, sans qu’aucune soit confirmée."
+     ],
+     "alt": "Image d’illustration d’un moineau friquet"
+    }
+   },
+   "img": "1b13cff698",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Passer_montanus_malaccensis_%40_Kuala_Lumpur%2C_Malaysia_%281%29.jpg/1920px-Passer_montanus_malaccensis_%40_Kuala_Lumpur%2C_Malaysia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Peter P. Othagoer, Wikimedia Commons, CC BY 4.0"
   },
   {
    "id": "6c2d31b95e",
@@ -371,6 +559,53 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/The_Lunar_South_Pole_%28LROC237%29.tiff/lossy-page1-1920px-The_Lunar_South_Pole_%28LROC237%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "NASA/GSFC/Arizona State University, Wikimedia Commons, Public domain"
+  },
+  {
+   "id": "717fa5069c",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-21T21:05:16+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Gene Kranz e a NASA discutem o centro de controle da futura base na Lua",
+     "resumo": [
+      "Em 21 de dezembro, o administrador da NASA, Jared Isaacman, e o lendário diretor de voo das missões Apollo, Gene Kranz, reuniram-se no Centro Espacial Johnson, em Houston, para falar do controle de missão da Moon Base.",
+      "A Moon Base é o posto lunar permanente planejado pela NASA, onde astronautas do programa Artemis vão morar e trabalhar. A conversa, com o gerente do programa, Carlos García-Galán, e a diretora de voo-chefe, Emily Nelson, tratou de como as equipes serão apoiadas a partir da Terra."
+     ],
+     "alt": "Gene Kranz em seu console no Centro de Controle de Missão da NASA, na época das missões Apollo"
+    },
+    "en": {
+     "titulo": "Gene Kranz and NASA discuss mission control for the future Moon Base",
+     "resumo": [
+      "On 21 December, NASA Administrator Jared Isaacman and legendary Apollo flight director Gene Kranz met at Johnson Space Center in Houston to talk about mission control for Moon Base.",
+      "Moon Base is NASA’s planned permanent lunar outpost, where Artemis astronauts will live and work. The talk, with programme manager Carlos García-Galán and chief flight director Emily Nelson, covered how crews will be supported from Earth."
+     ],
+     "alt": "Gene Kranz at his console in NASA’s Mission Control Center during the Apollo era"
+    },
+    "es": {
+     "titulo": "Gene Kranz y la NASA hablan del centro de control de la futura base lunar",
+     "resumo": [
+      "El 21 de diciembre, el administrador de la NASA, Jared Isaacman, y el legendario director de vuelo de las misiones Apolo, Gene Kranz, se reunieron en el Centro Espacial Johnson, en Houston, para hablar del control de misión de la Moon Base.",
+      "La Moon Base es el puesto lunar permanente que planea la NASA, donde vivirán y trabajarán los astronautas de Artemis. En la charla, con el gerente del programa, Carlos García-Galán, y la directora de vuelo jefa, Emily Nelson, se habló de cómo se apoyará a las tripulaciones desde la Tierra."
+     ],
+     "alt": "Gene Kranz en su consola del Centro de Control de Misión de la NASA, en la época del Apolo"
+    },
+    "fr": {
+     "titulo": "Gene Kranz et la NASA évoquent le contrôle de mission de la future base lunaire",
+     "resumo": [
+      "Le 21 décembre, l’administrateur de la NASA, Jared Isaacman, et le légendaire directeur de vol des missions Apollo, Gene Kranz, se sont retrouvés au Centre spatial Johnson, à Houston, pour parler du contrôle de mission de la Moon Base.",
+      "La Moon Base est l’avant-poste lunaire permanent prévu par la NASA, où les astronautes d’Artemis vivront et travailleront. L’échange, avec le responsable du programme, Carlos García-Galán, et la directrice de vol en chef, Emily Nelson, a porté sur la manière d’épauler les équipages depuis la Terre."
+     ],
+     "alt": "Gene Kranz à sa console du centre de contrôle de mission de la NASA, à l’époque d’Apollo"
+    }
+   },
+   "img": "717fa5069c",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg/1920px-Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Adam Cuerden, Wikimedia Commons, Public domain"
   },
   {
    "id": "3139b81164",
@@ -2210,194 +2445,6 @@
    "img": "0eb515f8a4",
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Whale_Shark_Ningaloo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "img_credito": "NeilsPhotography, Wikimedia Commons, CC BY 2.0"
-  },
-  {
-   "id": "717fa5069c",
-   "cat": "espaco",
-   "fonte": "NASA",
-   "link": "https://www.nasa.gov/image-article/nasa-looks-ahead-to-moon-base-mission-control/",
-   "lic": "pd",
-   "lang_fonte": "en",
-   "data": "2026-12-21T21:05:16+00:00",
-   "t": {
-    "pt": {
-     "titulo": "Gene Kranz e a NASA discutem o centro de controle da futura base na Lua",
-     "resumo": [
-      "Em 21 de dezembro, o administrador da NASA, Jared Isaacman, e o lendário diretor de voo das missões Apollo, Gene Kranz, reuniram-se no Centro Espacial Johnson, em Houston, para falar do controle de missão da Moon Base.",
-      "A Moon Base é o posto lunar permanente planejado pela NASA, onde astronautas do programa Artemis vão morar e trabalhar. A conversa, com o gerente do programa, Carlos García-Galán, e a diretora de voo-chefe, Emily Nelson, tratou de como as equipes serão apoiadas a partir da Terra."
-     ],
-     "alt": "Gene Kranz em seu console no Centro de Controle de Missão da NASA, na época das missões Apollo"
-    },
-    "en": {
-     "titulo": "Gene Kranz and NASA discuss mission control for the future Moon Base",
-     "resumo": [
-      "On 21 December, NASA Administrator Jared Isaacman and legendary Apollo flight director Gene Kranz met at Johnson Space Center in Houston to talk about mission control for Moon Base.",
-      "Moon Base is NASA’s planned permanent lunar outpost, where Artemis astronauts will live and work. The talk, with programme manager Carlos García-Galán and chief flight director Emily Nelson, covered how crews will be supported from Earth."
-     ],
-     "alt": "Gene Kranz at his console in NASA’s Mission Control Center during the Apollo era"
-    },
-    "es": {
-     "titulo": "Gene Kranz y la NASA hablan del centro de control de la futura base lunar",
-     "resumo": [
-      "El 21 de diciembre, el administrador de la NASA, Jared Isaacman, y el legendario director de vuelo de las misiones Apolo, Gene Kranz, se reunieron en el Centro Espacial Johnson, en Houston, para hablar del control de misión de la Moon Base.",
-      "La Moon Base es el puesto lunar permanente que planea la NASA, donde vivirán y trabajarán los astronautas de Artemis. En la charla, con el gerente del programa, Carlos García-Galán, y la directora de vuelo jefa, Emily Nelson, se habló de cómo se apoyará a las tripulaciones desde la Tierra."
-     ],
-     "alt": "Gene Kranz en su consola del Centro de Control de Misión de la NASA, en la época del Apolo"
-    },
-    "fr": {
-     "titulo": "Gene Kranz et la NASA évoquent le contrôle de mission de la future base lunaire",
-     "resumo": [
-      "Le 21 décembre, l’administrateur de la NASA, Jared Isaacman, et le légendaire directeur de vol des missions Apollo, Gene Kranz, se sont retrouvés au Centre spatial Johnson, à Houston, pour parler du contrôle de mission de la Moon Base.",
-      "La Moon Base est l’avant-poste lunaire permanent prévu par la NASA, où les astronautes d’Artemis vivront et travailleront. L’échange, avec le responsable du programme, Carlos García-Galán, et la directrice de vol en chef, Emily Nelson, a porté sur la manière d’épauler les équipages depuis la Terre."
-     ],
-     "alt": "Gene Kranz à sa console du centre de contrôle de mission de la NASA, à l’époque d’Apollo"
-    }
-   },
-   "img": "717fa5069c",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg/1920px-Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Adam Cuerden, Wikimedia Commons, Public domain"
-  },
-  {
-   "id": "a9d5510134",
-   "cat": "oceanos",
-   "fonte": "ScienceDaily",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212075351.htm",
-   "lic": "com",
-   "lang_fonte": "en",
-   "data": "2026-12-22T11:51:55+00:00",
-   "t": {
-    "pt": {
-     "titulo": "Florestas engolidas pelo mar viraram recifes em Moçambique",
-     "resumo": [
-      "No arquipélago de Bazaruto, em Moçambique, cientistas estudaram “recifes de turfa”: restos de antigos pântanos e florestas costeiras, com 300 a 5 mil anos, que o mar inundou e onde a vida marinha se instalou, a 2–4 metros de profundidade.",
-      "Cada um dos três recifes pesquisados abrigava de 26 a 36 espécies de peixes pequenos, mesmo sem corais vivos. Algumas amostras têm até 40% de carbono orgânico. O estudo, liderado por Mario Lebrato, saiu na Scientific Reports."
-     ],
-     "alt": "Imagem ilustrativa da ilha de Bazaruto, em Moçambique"
-    },
-    "en": {
-     "titulo": "Forests swallowed by the sea have become reefs in Mozambique",
-     "resumo": [
-      "In Mozambique’s Bazaruto Archipelago, scientists studied “peat reefs”: remains of old coastal swamps and forests, 300 to 5,000 years old, flooded by the sea and colonised by marine life at depths of 2–4 metres.",
-      "Each of the three reefs surveyed held 26 to 36 species of small fish, despite having no living coral. Some samples contain up to 40% organic carbon. The study, led by Mario Lebrato, was published in Scientific Reports."
-     ],
-     "alt": "Illustrative image of Bazaruto Island, Mozambique"
-    },
-    "es": {
-     "titulo": "Bosques tragados por el mar se convirtieron en arrecifes en Mozambique",
-     "resumo": [
-      "En el archipiélago de Bazaruto, en Mozambique, científicos estudiaron “arrecifes de turba”: restos de antiguos pantanos y bosques costeros, de 300 a 5.000 años, que el mar inundó y que la vida marina colonizó, a 2–4 metros de profundidad.",
-      "Cada uno de los tres arrecifes estudiados albergaba de 26 a 36 especies de peces pequeños, aunque no tiene corales vivos. Algunas muestras contienen hasta un 40 % de carbono orgánico. El estudio, dirigido por Mario Lebrato, salió en Scientific Reports."
-     ],
-     "alt": "Imagen ilustrativa de la isla de Bazaruto, Mozambique"
-    },
-    "fr": {
-     "titulo": "Des forêts englouties par la mer sont devenues des récifs au Mozambique",
-     "resumo": [
-      "Dans l’archipel de Bazaruto, au Mozambique, des scientifiques ont étudié des « récifs de tourbe » : restes d’anciens marécages et forêts côtières, vieux de 300 à 5 000 ans, envahis par la mer puis colonisés par la vie marine, entre 2 et 4 mètres de profondeur.",
-      "Chacun des trois récifs étudiés abritait 26 à 36 espèces de petits poissons, sans aucun corail vivant. Certains échantillons contiennent jusqu’à 40 % de carbone organique. L’étude, menée par Mario Lebrato, est parue dans Scientific Reports."
-     ],
-     "alt": "Image d’illustration de l’île de Bazaruto, au Mozambique"
-    }
-   },
-   "img": "a9d5510134",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bazaruto-Island-2009.jpg/1920px-Bazaruto-Island-2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Bjørn Christian Tørrissen, Wikimedia Commons, CC BY-SA 3.0"
-  },
-  {
-   "id": "b88b9ccb04",
-   "cat": "aventura",
-   "fonte": "Gripped",
-   "link": "https://gripped.com/news/brent-barghahn-climbs-magic-line-5-14c-in-yosemite/",
-   "lic": "com",
-   "lang_fonte": "en",
-   "data": "2026-12-22T15:45:17+00:00",
-   "t": {
-    "pt": {
-     "titulo": "Brent Barghahn repete a “Magic Line”, 5.14c em móvel, em Yosemite",
-     "resumo": [
-      "O escalador americano Brent Barghahn fez a nona ascensão conhecida da “Magic Line”, uma fissura de grau 5.14c no Vale de Yosemite, nos Estados Unidos.",
-      "A via é uma das escaladas em proteção móvel mais difíceis do mundo e foi associada a Ron Kauk e ao filho dele, Lonnie Kauk, que a liberou."
-     ],
-     "alt": "Imagem ilustrativa do Vale de Yosemite"
-    },
-    "en": {
-     "titulo": "Brent Barghahn repeats Yosemite’s “Magic Line”, 5.14c trad",
-     "resumo": [
-      "American climber Brent Barghahn has made the ninth known ascent of “Magic Line”, a 5.14c splitter crack in Yosemite Valley, United States.",
-      "The route is one of the hardest trad climbs in the world and is linked to Ron Kauk and his son Lonnie Kauk, who freed it."
-     ],
-     "alt": "Illustrative image of Yosemite Valley"
-    },
-    "es": {
-     "titulo": "Brent Barghahn repite la “Magic Line”, 5.14c en clásica, en Yosemite",
-     "resumo": [
-      "El escalador estadounidense Brent Barghahn hizo la novena ascensión conocida de la “Magic Line”, una fisura de grado 5.14c en el valle de Yosemite, Estados Unidos.",
-      "La vía es una de las escaladas en clásica más difíciles del mundo y está ligada a Ron Kauk y a su hijo Lonnie Kauk, que la liberó."
-     ],
-     "alt": "Imagen ilustrativa del valle de Yosemite"
-    },
-    "fr": {
-     "titulo": "Brent Barghahn répète « Magic Line », 5.14c en terrain d’aventure, au Yosemite",
-     "resumo": [
-      "Le grimpeur américain Brent Barghahn a réalisé la neuvième ascension connue de « Magic Line », une fissure cotée 5.14c dans la vallée du Yosemite, aux États-Unis.",
-      "La voie compte parmi les escalades en terrain d’aventure les plus dures du monde ; elle est liée à Ron Kauk et à son fils Lonnie Kauk, qui l’a libérée."
-     ],
-     "alt": "Image d’illustration de la vallée du Yosemite"
-    }
-   },
-   "img": "b88b9ccb04",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg/1920px-Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Thomas Wolf, www.foto-tw.de, Wikimedia Commons, CC BY-SA 3.0"
-  },
-  {
-   "id": "1b13cff698",
-   "cat": "terra",
-   "fonte": "Mongabay",
-   "link": "https://news.mongabay.com/short-article/2026/12/hong-kongs-urban-sparrow-population-plunges-to-historic-low-census-finds/",
-   "lic": "cc-by-nd",
-   "lang_fonte": "en",
-   "data": "2026-12-22T06:42:36+00:00",
-   "t": {
-    "pt": {
-     "titulo": "Pardais de Hong Kong caem ao menor número já contado",
-     "resumo": [
-      "O censo anual da Sociedade de Observação de Aves de Hong Kong estimou cerca de 208 mil pardais-montezes (Passer montanus) nas áreas urbanas, o menor número desde o início das contagens, em 2016.",
-      "A queda foi de 8% em um ano e de 30% em uma década. Prédios de vidro liso, com menos lugar para ninhos, e o calor urbano estão entre as causas possíveis, mas nenhuma foi confirmada."
-     ],
-     "alt": "Imagem ilustrativa de um pardal-montês"
-    },
-    "en": {
-     "titulo": "Hong Kong’s sparrows fall to the lowest count on record",
-     "resumo": [
-      "The Hong Kong Bird Watching Society’s annual census estimated about 208,000 Eurasian tree sparrows (Passer montanus) in urban areas, the lowest since counts began in 2016.",
-      "That is an 8% drop in one year and 30% over a decade. Smooth glass towers with fewer nesting spots and urban heat are among possible causes, but none has been confirmed."
-     ],
-     "alt": "Illustrative image of a Eurasian tree sparrow"
-    },
-    "es": {
-     "titulo": "Los gorriones de Hong Kong caen a la cifra más baja registrada",
-     "resumo": [
-      "El censo anual de la Sociedad de Observación de Aves de Hong Kong estimó unos 208.000 gorriones molineros (Passer montanus) en las zonas urbanas, la cifra más baja desde que empezaron los conteos, en 2016.",
-      "La caída fue del 8 % en un año y del 30 % en una década. Los edificios de vidrio liso, con menos sitios para anidar, y el calor urbano están entre las causas posibles, pero ninguna se ha confirmado."
-     ],
-     "alt": "Imagen ilustrativa de un gorrión molinero"
-    },
-    "fr": {
-     "titulo": "Les moineaux de Hong Kong tombent à leur plus bas niveau connu",
-     "resumo": [
-      "Le recensement annuel de la Société d’observation des oiseaux de Hong Kong estime à environ 208 000 le nombre de moineaux friquets (Passer montanus) en ville, le plus bas depuis le début des comptages, en 2016.",
-      "La baisse atteint 8 % en un an et 30 % en dix ans. Les tours de verre lisse, offrant moins de sites de nidification, et la chaleur urbaine figurent parmi les causes possibles, sans qu’aucune soit confirmée."
-     ],
-     "alt": "Image d’illustration d’un moineau friquet"
-    }
-   },
-   "img": "1b13cff698",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Passer_montanus_malaccensis_%40_Kuala_Lumpur%2C_Malaysia_%281%29.jpg/1920px-Passer_montanus_malaccensis_%40_Kuala_Lumpur%2C_Malaysia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Peter P. Othagoer, Wikimedia Commons, CC BY 4.0"
   }
  ]
 }
