@@ -66,3 +66,5 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e163 Zion, 23/12/2026 14h22: 4 línguas. Reino Unido não desaconselha (20/11/2026). ATENÇÃO: o sorteio de Angels Landing da primavera de 2027 abre em 1º/01/2027; vale publicar antes. Sem confirmar: datas do ônibus em 2027 e demais preços de 2027.
 - e164 Matterhorn e Zermatt, 23/12/2026 14h22: 4 línguas. EUA nível 1 (14/08/2026); Reino Unido não desaconselha (01/12/2026). Sem confirmar: preço do Gornergrat no verão de 2027 e diária da Hörnlihütte. Em francês o título usa Cervin.
 - e165 Sossusvlei e Deadvlei, 23/12/2026 14h22: 4 línguas. EUA nível 2 (15/05/2026); Reino Unido não desaconselha (10/12/2025). Sem confirmar: regra dos 4x4 nos últimos 5 km (mudou em maio de 2026) e preço exato do transporte na areia.
+- e157 Åland, corrigido 23/12/2026 14h22: o ETIAS não tem data para começar (a Comissão Europeia retirou o prazo). Se já foi publicado, trocar a frase na página.
+- e157 Åland, corrigido 23/12/2026 14h22: o ETIAS não tem data para começar (a Comissão Europeia retirou o prazo). Se já foi publicado, trocar a frase na página.
