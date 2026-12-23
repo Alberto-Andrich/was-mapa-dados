@@ -1,7 +1,7 @@
 # Gera v1/teaser/teaser-<V>.js e .css e o HTML da página do teaser, a partir da versão 2.0.12 (backup) e dos dados daqui.
 # Uso: python3 ferramentas/teaser/gera.py   (nunca regravar uma versão já publicada: suba V)
 import json,os,re
-V='3.1.3'; TELAS='5'
+V='3.1.4'; TELAS='5'
 BK='backup-webflow/teaser-3.0.0-2026-12-22/'
 old=open(BK+'6b166d9d3d7daba1067adc15_wasteaser-2.0.12.js').read()
 css=open(BK+'6b166d9dcb69bc08eacc6451_wasteaser-2.0.9.css').read()
@@ -62,7 +62,7 @@ for k,v in T.items():
     else: t=t.replace('var T={','var T={\n'+k+':'+J(v)+',',1)
 # ---------- números (k = chave da contagem ao vivo) ----------
 N=[[10500,'+',['áreas protegidas no mapa','protected areas on the map','áreas protegidas en el mapa','aires protégées sur la carte'],''],
-[353,'',['destinos de aventura','adventure destinations','destinos de aventura','destinations d’aventure'],'destinos'],
+[407,'',['destinos de aventura','adventure destinations','destinos de aventura','destinations d’aventure'],'destinos'],
 [246,'',['exploradores','explorers','exploradores','explorateurs'],'exploradores'],
 [486,'',['livros','books','libros','livres'],'livros'],
 [300,'+',['rotas e caminhos no mapa','routes and trails on the map','rutas y caminos en el mapa','routes et chemins sur la carte'],''],
@@ -86,7 +86,7 @@ F(0,'explorador',['Grandes exploradores','Great explorers','Grandes exploradores
   ['Heróis Invisíveis: guias, cartógrafos e cientistas que fizeram tudo acontecer','Invisible Heroes: the guides, cartographers and scientists who made it all happen','Héroes Invisibles: guías, cartógrafos y científicos que lo hicieron posible','Héros invisibles : guides, cartographes et savants qui ont tout rendu possible']]),
 'LINHA',
 F(0,'destino',['Destinos de aventura','Adventure destinations','Destinos de aventura','Destinations d’aventure'],
- ['Mais de 350 parques, montanhas, mares e caminhos pelo mundo, prontos para inspirar a próxima viagem.','More than 350 parks, mountains, seas and trails around the world, ready to inspire your next trip.','Más de 350 parques, montañas, mares y caminos por el mundo, listos para inspirar el próximo viaje.','Plus de 350 parcs, montagnes, mers et chemins du monde entier, prêts à inspirer votre prochain voyage.'],
+ ['Mais de 400 parques, montanhas, mares e caminhos pelo mundo, prontos para inspirar a próxima viagem.','More than 400 parks, mountains, seas and trails around the world, ready to inspire your next trip.','Más de 400 parques, montañas, mares y caminos por el mundo, listos para inspirar el próximo viaje.','Plus de 400 parcs, montagnes, mers et chemins du monde entier, prêts à inspirer votre prochain voyage.'],
  [['Como chegar, melhor época, custos e o que fazer','How to get there, best season, costs and what to do','Cómo llegar, mejor época, costos y qué hacer','Accès, meilleure saison, budget et que faire'],
   ['Mapa, espécies do lugar e os exploradores que passaram por lá','Map, local wildlife and the explorers who passed through','Mapa, especies del lugar y los exploradores que pasaron por allí','Carte, espèces du lieu et explorateurs qui y sont passés'],
   ['Lugares parecidos no mundo, para comparar e sonhar','Similar places around the world, to compare and dream','Lugares parecidos en el mundo, para comparar y soñar','Des lieux semblables dans le monde, pour comparer et rêver']]),
