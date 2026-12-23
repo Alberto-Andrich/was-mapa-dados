@@ -427,3 +427,45 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e157 · Kökar (AX), 2026-12-23
 - Item `6b2bfa9a370154d6dd3d82c8`, slug `kokar-aland`, fila `e157-kokar.json`, alerta `ax`, atlas-rascunho. Foto `Kökar aerial.jpg`, kallerna, CC BY-SA 4.0; chave `K_kar_aerial-94cd215e`.
+
+## e158 · Machu Picchu e Trilha Inca (PE), 2026-12-23
+- Item `6b2c08911bcdac593d27a6de`, slug `machu-picchu`, fila `e158-machu-picchu.json`, alerta `pe`, atlas-rascunho. Foto `Machu Picchu, Perú, 2015-07-30, DD 39.JPG`, Diego Delso, CC BY-SA 4.0; chave `Machu_Picchu__Per___2015-07-30__DD_39-b05dd626`.
+
+## e159 · Mont Blanc e Chamonix (FR), 2026-12-23
+- Item `6b2c08911bcdac593d27a6e3`, slug `mont-blanc-chamonix`, fila `e159-mont-blanc.json`, alerta `fr`, atlas-rascunho. Foto `Panorama of Aiguille du Midi station and Mont Blanc glaciers, Chamonix, Haute-Savoie.jpg`, Christian David, CC BY-SA 4.0; chave `Panorama_of_Aiguille_du_Midi_station_and_Mont_Blanc_glaciers-71db1c3e`.
+
+## e160 · Tre Cime di Lavaredo (IT), 2026-12-23
+- Item `6b2c08911bcdac593d27a6e8`, slug `tre-cime-di-lavaredo-dolomites`, fila `e160-tre-cime.json`, alerta `it`, atlas-rascunho. Foto `Tre Cime di Lavaredo from Monte Specie, Val Pusteria, Trentino-Alto Adige, Italy, 2025 October.jpg`, Ximonic (Simo Räsänen), CC BY-SA 4.0; chave `Tre_Cime_di_Lavaredo_from_Monte_Specie__Val_Pusteria__Trenti-9b9ccf2d`.
+
+## e161 · Monte Fuji (JP), 2026-12-23
+- Item `6b2c08911bcdac593d27a6ed`, slug `mount-fuji`, fila `e161-fuji.json`, alerta `jp`, atlas-rascunho. Foto `Fuji Kawaguchi 457.JPG`, Marion & Christoph Aistleitner, CC0; chave `Fuji_Kawaguchi_457-372e0afc`.
+
+## e162 · Petra (JO), 2026-12-23
+- Item `6b2c08911bcdac593d27a6f2`, slug `petra`, fila `e162-petra.json`, alerta `jo`, atlas-rascunho. Foto `El Monasterio, Petra, Jordania, 2011-09-30, DD 01.JPG`, Diego Delso, CC BY-SA 4.0; chave `El_Monasterio__Petra__Jordania__2011-09-30__DD_01-f0b811ab`.
+
+## e163 · Parque Nacional de Zion (US), 2026-12-23
+- Item `6b2c08911bcdac593d27a6f7`, slug `zion-national-park`, fila `e163-zion.json`, alerta `us`, atlas-rascunho. Foto `Overlook trail view - Zion Canyon.jpg`, Óðinn, CC BY-SA 2.5 ca; chave `Overlook_trail_view_-_Zion_Canyon-50bcfda4`.
+
+## e164 · Matterhorn e Zermatt (CH), 2026-12-23
+- Item `6b2c08911bcdac593d27a6fc`, slug `matterhorn-zermatt`, fila `e164-matterhorn.json`, alerta `ch`, atlas-rascunho. Foto `CH.VS.Zermatt 2021-10-17 Matterhorn 8726.jpg`, Roy Egloff, CC BY-SA 4.0; chave `CH_VS_Zermatt_2021-10-17_Matterhorn_8726-3b9819ab`.
+
+## e165 · Sossusvlei e Deadvlei (NA), 2026-12-23
+- Item `6b2c0895b1c48664dbf6e7b3`, slug `sossusvlei-deadvlei`, fila `e165-sossusvlei.json`, alerta `na`, atlas-rascunho. Foto `Dead Vlei, Sossusvlei, Namibia, 2018-08-06, DD 086.jpg`, Diego Delso, CC BY-SA 4.0; chave `Dead_Vlei__Sossusvlei__Namibia__2018-08-06__DD_086-304791b2`.
+
+## e166 · Delta do Okavango (BW), 2026-12-23
+- Item `6b2c0895b1c48664dbf6e7b8`, slug `okavango-delta`, fila `e166-okavango.json`, alerta `bw`, atlas-rascunho. Foto `Vista aérea del delta del Okavango, Botsuana, 2018-08-01, DD 39.jpg`, Diego Delso, CC BY-SA 4.0; chave `Vista_a_rea_del_delta_del_Okavango__Botsuana__2018-08-01__DD-a6ea5737`.
+
+## e167 · Ilhas Lofoten (NO), 2026-12-23
+- Item `6b2c0895b1c48664dbf6e7bd`, slug `lofoten-islands`, fila `e167-lofoten.json`, alerta `no`, atlas-rascunho. Foto `Reine in Lofoten, Norway, 2012 October.jpg`, Ximonic (Simo Räsänen), CC BY-SA 3.0; chave `Reine_in_Lofoten__Norway__2012_October-e3ab60d1`.
+
+## e168 · Trolltunga (NO), 2026-12-23
+- Item `6b2c0895b1c48664dbf6e7c2`, slug `trolltunga`, fila `e168-trolltunga.json`, alerta `no`, atlas-rascunho. Foto `Trolltunga 2.jpg`, Steinar Talmoen, CC BY-SA 3.0; chave `Trolltunga_2-90b83b9b`.
+
+## e169 · Ilha de Skye (GB), 2026-12-23
+- Item `6b2c0895b1c48664dbf6e7c7`, slug `isle-of-skye`, fila `e169-skye.json`, alerta `gb`, atlas-rascunho. Foto `North over the Quiraing, Isle of Skye.jpg`, Colin, CC BY-SA 4.0; chave `North_over_the_Quiraing__Isle_of_Skye-961af502`.
+
+## e170 · Tongariro Alpine Crossing (NZ), 2026-12-23
+- Item `6b2c0895b1c48664dbf6e7cc`, slug `tongariro-alpine-crossing`, fila `e170-tongariro.json`, alerta `nz`, atlas-rascunho. Foto `Emerald Lakes, NZ.jpg`, Du Hugin Skulblaka, CC BY-SA 4.0; chave `Emerald_Lakes__NZ-1939b7c8`.
+
+## e171 · Aoraki/Mount Cook (NZ), 2026-12-23
+- Item `6b2c0895b1c48664dbf6e7d1`, slug `aoraki-mount-cook`, fila `e171-aoraki.json`, alerta `nz`, atlas-rascunho. Foto `Icebergs in Hooker Glacier Lake in front of Aoraki Mount Cook.jpg`, Pseudopanax, CC BY 3.0; chave `Icebergs_in_Hooker_Glacier_Lake_in_front_of_Aoraki_Mount_Coo-727b8aca`.
