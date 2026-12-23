@@ -17,7 +17,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 46 | Média | 22/12 | Página nova do Facebook, do zero, com orientação | Quando ele quiser começar |
 | 47 | Média | 22/12 19h20 | Certificados: existe uma "planilha do registro" além do CSV? "Pamela" é sem acento? Refazer o 029 (España/Espanha)? | Responder as três |
 | 48 | Média | 22/12 20h04 | Nuvem laranja em `en` e `pt` (DNS do Cloudflare), para o Claude desviar os endereços antigos do tradutor, que hoje dão erro 1014 | Dois cliques, com passo a passo |
-| 49 | Média | 22/12 20h42 | Google Analytics: marcar `generate_lead` como evento principal | Administrador > Eventos, com passo a passo |
+| 49 | Média | 22/12 20h42 | Google Analytics: marcar `generate_lead` como evento principal e confirmar se albertoandrich@gmail.com é Administrador | Administrador > Eventos, com passo a passo |
 | 50 | Baixa | 22/12 21h58 | Canal do WhatsApp da WAS (= item 40) e filtro do Gmail para as inscrições | Dizer se quer |
 | 51 | Baixa | 22/12 20h47 | Painel escuro da WAS com os números do Analytics, depois do lançamento | Sim ou não |
 
