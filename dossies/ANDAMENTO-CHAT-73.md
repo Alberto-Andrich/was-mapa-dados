@@ -29,3 +29,5 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - [ ] Alberto no computador: esperando a nuvem laranja em en e pt (item 48); depois item 54, 49, 36.
 - [x] 23/12 10h41: menu 3.39 no ar: 'Destinos e mapas' virou só 'Destinos' (EN/FR Destinations, ES Destinos). Conferido PT escuro, EN claro e FR celular claro.
 - [x] 23/12: item 48 feito pelo Alberto (nuvem laranja em en e pt); testado: en -> /en, pt -> /. Parecer do menu enviado, esperando decisão (item 57).
+- [x] e103 Quirguistão (Song-Kul) no ar 23/12 ~10h55, item 6b2bd137b0c0a80f709e111d; atlas 1.0.16. Próximo atlas: 1.0.17.
+- [ ] Assistente escrevendo e104 (Omã) e e105 (Catar); eu escrevo e106 (Tadjiquistão). Fotos pedidas: Arábia Saudita (Hegra), Taiwan (Taroko), Coreia do Sul (Seoraksan), Laos (Kong Lor), Maldivas (manta), Líbano (Qadisha).
