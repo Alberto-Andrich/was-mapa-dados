@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T11:42+00:00",
+ "gerado": "2026-12-23T12:26+00:00",
  "status": {
   "sd-sci": "ok 50 de 60",
   "sd-env": "ok 36 de 60",
@@ -7,7 +7,7 @@
   "mongabay": "ok 23 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 25 de 30",
+  "deeperblue": "ok 26 de 30",
   "divemag": "ok 9 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 9 de 10",
@@ -20,6 +20,18 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "ac7380454c",
+   "feed": "deeperblue",
+   "fonte": "DeeperBlue",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "Caribbean Manta Rays Show Fishing Gear Scars",
+   "link": "https://www.deeperblue.com/caribbean-manta-rays-show-fishing-gear-scars/",
+   "data": "2026-12-23T12:00:00+00:00",
+   "desc": "A new study has found that one in 10 Atlantic manta rays carry injuries from fishing gear and vessel strikes.",
+   "img": ""
+  },
   {
    "id": "60f5fedd78",
    "feed": "divemag",

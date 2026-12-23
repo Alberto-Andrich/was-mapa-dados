@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-23T11:58+00:00",
+ "atualizado": "2026-12-23T12:27+00:00",
  "notas": [
   {
    "id": "h-voyager-1986",
@@ -46,6 +46,53 @@
      "alt": "L’avion Voyager au retour de son tour du monde, en 1986"
     }
    }
+  },
+  {
+   "id": "ha-2026-12-23-1880",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n718",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-23T03:05:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 146 anos: Nasce Ejnar Mikkelsen, explorador dinamarquês que passou mais de dois anos perdido no nordeste da Groenlândia",
+     "resumo": [
+      "23 de dezembro de 1880. Nasce Ejnar Mikkelsen, explorador dinamarquês que passou mais de dois anos perdido no nordeste da Groenlândia.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
+     ],
+     "alt": "Há 146 anos: Nasce Ejnar Mikkelsen, explorador dinamarquês que passou mais de dois anos perdido no nordeste da Groenlândia"
+    },
+    "en": {
+     "titulo": "146 years ago: Ejnar Mikkelsen is born, the Danish explorer who spent over two years stranded in northeast Greenland",
+     "resumo": [
+      "23 December 1880. Ejnar Mikkelsen is born, the Danish explorer who spent over two years stranded in northeast Greenland.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
+     ],
+     "alt": "146 years ago: Ejnar Mikkelsen is born, the Danish explorer who spent over two years stranded in northeast Greenland"
+    },
+    "es": {
+     "titulo": "Hace 146 años: Nace Ejnar Mikkelsen, explorador danés que pasó más de dos años perdido en el noreste de Groenlandia",
+     "resumo": [
+      "23 de diciembre de 1880. Nace Ejnar Mikkelsen, explorador danés que pasó más de dos años perdido en el noreste de Groenlandia.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
+     ],
+     "alt": "Hace 146 años: Nace Ejnar Mikkelsen, explorador danés que pasó más de dos años perdido en el noreste de Groenlandia"
+    },
+    "fr": {
+     "titulo": "Il y a 146 ans : Naissance d’Ejnar Mikkelsen, explorateur danois qui resta perdu plus de deux ans dans le nord-est du Groenland",
+     "resumo": [
+      "23 décembre 1880. Naissance d’Ejnar Mikkelsen, explorateur danois qui resta perdu plus de deux ans dans le nord-est du Groenland.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
+     ],
+     "alt": "Il y a 146 ans : Naissance d’Ejnar Mikkelsen, explorateur danois qui resta perdu plus de deux ans dans le nord-est du Groenland"
+    }
+   },
+   "img": "ha-2026-12-23-1880",
+   "img_credito": "Ernest de Koven Leffingwell · Public domain · Wikimedia Commons"
   },
   {
    "id": "b116be9160",
