@@ -1,0 +1,1251 @@
+{
+ "DZ": {
+  "pais": "Argélia",
+  "policia": "17 / 1548",
+  "ambulancia": "14 / 1021",
+  "bombeiros": "14",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Fora das cidades quem atende é a Gendarmaria: 1055.",
+   "en": "Outside the cities, the Gendarmerie responds: 1055.",
+   "es": "Fuera de las ciudades responde la Gendarmería: 1055.",
+   "fr": "Hors des villes, c’est la Gendarmerie qui répond : 1055."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/algeria/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/algeria.html",
+   "https://travel.gc.ca/destinations/algeria"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "AO": {
+  "pais": "Angola",
+  "policia": "111",
+  "ambulancia": "112",
+  "bombeiros": "115",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "As fontes oficiais divergem. A polícia angolana anunciou em 2020 a troca do 113 pelo 111, então só em Luanda e Benguela; nas outras províncias, procure o comando municipal.",
+   "en": "Official sources disagree. In 2020 the Angolan police announced that 111 replaced 113, at that time only in Luanda and Benguela; in other provinces, contact the municipal police command.",
+   "es": "Las fuentes oficiales difieren. En 2020 la policía angoleña anunció que el 111 sustituía al 113, entonces solo en Luanda y Benguela; en las demás provincias, acuda al mando municipal.",
+   "fr": "Les sources officielles divergent. En 2020, la police angolaise a annoncé que le 111 remplaçait le 113, alors uniquement à Luanda et Benguela ; dans les autres provinces, adressez-vous au commandement municipal."
+  },
+  "fontes": [
+   "https://travel.state.gov/en/international-travel/travel-advisories/angola.html",
+   "https://www.gov.uk/foreign-travel-advice/angola/getting-help",
+   "https://www.smartraveller.gov.au/destinations/africa/angola",
+   "https://travel.gc.ca/destinations/angola",
+   "https://www.verangola.net/va/en/052020/Defense/19868/Police-have-deactivated-the-number-113-In-case-of-emergency-you-should-call-111.htm"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BJ": {
+  "pais": "Benim",
+  "policia": "117",
+  "ambulancia": "112",
+  "bombeiros": "118",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O socorro é muito limitado. O 112 é o SAMU; o Reino Unido indica o 118 também para ambulância.",
+   "en": "Emergency response is very limited. 112 is the SAMU medical service; the UK also lists 118 for ambulances.",
+   "es": "La respuesta de emergencia es muy limitada. El 112 es el SAMU; el Reino Unido indica también el 118 para ambulancias.",
+   "fr": "Les secours sont très limités. Le 112 est le SAMU ; le Royaume-Uni indique aussi le 118 pour les ambulances."
+  },
+  "fontes": [
+   "https://travel.state.gov/en/international-travel/travel-advisories/benin.html",
+   "https://www.gov.uk/foreign-travel-advice/benin/getting-help",
+   "https://travel.gc.ca/destinations/benin",
+   "https://beninwebtv.bj/en/telecoms-arcep-benin-publishes-the-official-list-of-emergency-and-assistance-short-numbers/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BW": {
+  "pais": "Botsuana",
+  "policia": "999",
+  "ambulancia": "997",
+  "bombeiros": "998",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/botswana/getting-help",
+   "https://travel.gc.ca/destinations/botswana"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BF": {
+  "pais": "Burkina Faso",
+  "policia": "17",
+  "ambulancia": "18",
+  "bombeiros": "18",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Fora de Uagadugu é improvável que o socorro responda. Os Estados Unidos indicam também o 15 para ambulância.",
+   "en": "Outside Ouagadougou, emergency services are unlikely to respond. The United States also lists 15 for ambulances.",
+   "es": "Fuera de Uagadugú es poco probable que respondan los servicios de emergencia. Estados Unidos indica también el 15 para ambulancias.",
+   "fr": "Hors de Ouagadougou, les secours ont peu de chances de répondre. Les États-Unis indiquent aussi le 15 pour les ambulances."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/burkina-faso/getting-help",
+   "https://www.smartraveller.gov.au/destinations/africa/burkina-faso",
+   "https://travel.state.gov/en/international-travel/travel-advisories/burkina-faso.html",
+   "https://travel.gc.ca/destinations/burkina-faso"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BI": {
+  "pais": "Burundi",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 112 muitas vezes não atende, e fora de Bujumbura quase não há socorro. A Cruz Vermelha atende no 109. As fontes oficiais divergem sobre a polícia (112, 113 ou 117) e os bombeiros (112, 113 ou 118).",
+   "en": "112 often goes unanswered, and there is almost no emergency service outside Bujumbura. The Red Cross answers on 109. Official sources disagree on police (112, 113 or 117) and fire (112, 113 or 118).",
+   "es": "El 112 a menudo no contesta y fuera de Buyumbura casi no hay servicios de emergencia. La Cruz Roja atiende en el 109. Las fuentes oficiales difieren sobre la policía (112, 113 o 117) y los bomberos (112, 113 o 118).",
+   "fr": "Le 112 ne répond souvent pas et il n’y a presque pas de secours hors de Bujumbura. La Croix-Rouge répond au 109. Les sources officielles divergent pour la police (112, 113 ou 117) et les pompiers (112, 113 ou 118)."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/burundi/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/burundi.html",
+   "https://www.smartraveller.gov.au/destinations/africa/burundi",
+   "https://travel.gc.ca/destinations/burundi",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/burundi/conseils-aux-voyageurs-contacts-utiles"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CV": {
+  "pais": "Cabo Verde",
+  "policia": "132",
+  "ambulancia": "130",
+  "bombeiros": "131",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/cape-verde/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/cabo-verde.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CM": {
+  "pais": "Camarões",
+  "policia": "117",
+  "ambulancia": "119",
+  "bombeiros": "118",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "A ambulância só existe nas grandes cidades e demora; em Iaundê há também o 112. O Reino Unido indica o 119 para os bombeiros.",
+   "en": "Ambulances exist only in major cities and are slow; Yaoundé also has 112. The UK lists 119 for the fire service.",
+   "es": "Solo hay ambulancias en las grandes ciudades y tardan; en Yaundé existe también el 112. El Reino Unido indica el 119 para los bomberos.",
+   "fr": "Les ambulances n’existent que dans les grandes villes et sont lentes ; à Yaoundé, il y a aussi le 112. Le Royaume-Uni indique le 119 pour les pompiers."
+  },
+  "fontes": [
+   "https://travel.state.gov/en/international-travel/travel-advisories/cameroon.html",
+   "https://travel.gc.ca/destinations/cameroon",
+   "https://www.gov.uk/foreign-travel-advice/cameroon/getting-help",
+   "https://www.smartraveller.gov.au/destinations/africa/cameroon"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CF": {
+  "pais": "República Centro-Africana",
+  "policia": "117",
+  "ambulancia": null,
+  "bombeiros": "118",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Os números não são confiáveis e fora de Bangui dificilmente alguém responde. Segundo os Estados Unidos, não há serviço de ambulância; as outras fontes oficiais divergem sobre o número.",
+   "en": "Emergency numbers are unreliable, and a response outside Bangui is unlikely. According to the United States there is no ambulance service; other official sources disagree on the number.",
+   "es": "Los números no son fiables y fuera de Bangui es difícil que alguien responda. Según Estados Unidos no hay servicio de ambulancias; las demás fuentes oficiales difieren sobre el número.",
+   "fr": "Les numéros ne sont pas fiables et une réponse est peu probable hors de Bangui. Selon les États-Unis, il n’y a pas de service d’ambulance ; les autres sources officielles divergent sur le numéro."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/central-african-republic/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/central-african-republic.html",
+   "https://travel.gc.ca/destinations/central-african-republic"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "TD": {
+  "pais": "Chade",
+  "policia": "2121",
+  "ambulancia": null,
+  "bombeiros": "18",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 2121 substituiu o antigo número verde da polícia, que alguns governos ainda publicam. As fontes oficiais divergem sobre a ambulância: vá direto ao hospital.",
+   "en": "2121 replaced the old police toll-free number, which some governments still publish. Official sources disagree on ambulances: go straight to a hospital.",
+   "es": "El 2121 sustituyó al antiguo número gratuito de la policía, que algunos gobiernos aún publican. Las fuentes oficiales difieren sobre la ambulancia: vaya directamente al hospital.",
+   "fr": "Le 2121 a remplacé l’ancien numéro vert de la police, que certains gouvernements publient encore. Les sources officielles divergent pour l’ambulance : allez directement à l’hôpital."
+  },
+  "fontes": [
+   "https://travel.state.gov/en/international-travel/travel-advisories/chad.html",
+   "https://www.alwihdainfo.com/Tchad-La-Police-nationale-lance-le-numero-vert-2121-pour-les-citoyens_a86840.html",
+   "https://www.gov.uk/foreign-travel-advice/chad/getting-help",
+   "https://www.smartraveller.gov.au/destinations/africa/chad"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "KM": {
+  "pais": "Comores",
+  "policia": "17",
+  "ambulancia": "+269 772 03 73 / +269 773 26 04",
+  "bombeiros": "18",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Os números de ambulância são de hospitais: 772 03 73 em Mohéli e 773 26 04 na Grande Comore. O Reino Unido publica outros números para polícia (117) e bombeiros (113 ou 114).",
+   "en": "The ambulance numbers are hospitals: 772 03 73 on Mohéli and 773 26 04 on Grande Comore. The UK publishes different numbers for police (117) and fire (113 or 114).",
+   "es": "Los números de ambulancia son de hospitales: 772 03 73 en Mohéli y 773 26 04 en Gran Comora. El Reino Unido publica otros números para la policía (117) y los bomberos (113 o 114).",
+   "fr": "Les numéros d’ambulance sont ceux d’hôpitaux : 772 03 73 à Mohéli et 773 26 04 en Grande Comore. Le Royaume-Uni publie d’autres numéros pour la police (117) et les pompiers (113 ou 114)."
+  },
+  "fontes": [
+   "https://travel.state.gov/en/international-travel/travel-advisories/comoros.html",
+   "https://travel.gc.ca/destinations/comoros",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/comores/conseils-aux-voyageurs-contacts-utiles",
+   "https://www.gov.uk/foreign-travel-advice/comoros/getting-help"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CG": {
+  "pais": "Congo",
+  "policia": "117",
+  "ambulancia": null,
+  "bombeiros": "118",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O Reino Unido avisa que não há central única e que os telefones podem falhar. Leve anotado o contato de um hospital; não há número de ambulância confirmado.",
+   "en": "The UK warns that there is no central emergency number and that phones can be unreliable. Carry a hospital's contact details; no ambulance number is confirmed.",
+   "es": "El Reino Unido advierte que no hay un número central y que los teléfonos pueden fallar. Lleve anotado el contacto de un hospital; no hay número de ambulancia confirmado.",
+   "fr": "Le Royaume-Uni avertit qu’il n’y a pas de numéro central et que les téléphones peuvent être peu fiables. Gardez les coordonnées d’un hôpital ; aucun numéro d’ambulance n’est confirmé."
+  },
+  "fontes": [
+   "https://travel.gc.ca/destinations/congo-brazzaville",
+   "https://www.osac.gov/Content/Report/308f1391-85bf-4969-92bf-1d1463068927"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CD": {
+  "pais": "República Democrática do Congo",
+  "policia": "112",
+  "ambulancia": null,
+  "bombeiros": "118",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Os números valem só para Kinshasa e, segundo os Estados Unidos, podem não atender. Não há número nacional de ambulância: ligue direto para um hospital.",
+   "en": "These numbers are for Kinshasa only and, according to the United States, may not be answered. There is no national ambulance number: call a hospital directly.",
+   "es": "Estos números solo sirven para Kinsasa y, según Estados Unidos, pueden no contestar. No hay número nacional de ambulancias: llame directamente a un hospital.",
+   "fr": "Ces numéros ne valent que pour Kinshasa et, selon les États-Unis, peuvent rester sans réponse. Il n’y a pas de numéro national d’ambulance : appelez directement un hôpital."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/democratic-republic-of-the-congo/getting-help",
+   "https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CI": {
+  "pais": "Costa do Marfim",
+  "policia": "110 / 111 / 170",
+  "ambulancia": "185",
+  "bombeiros": "180",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Em algumas regiões o socorro é limitado ou não existe, e não há salvamento no mar.",
+   "en": "In some areas rescue services are limited or non-existent, and there is no sea rescue.",
+   "es": "En algunas zonas los servicios de rescate son limitados o inexistentes, y no hay salvamento marítimo.",
+   "fr": "Dans certaines régions, les secours sont limités ou inexistants, et il n’y a pas de sauvetage en mer."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/cote-d-ivoire/getting-help",
+   "https://travel.gc.ca/destinations/cote-d-ivoire-ivory-coast"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "DJ": {
+  "pais": "Djibuti",
+  "policia": "17",
+  "ambulancia": "18 / +253 21 35 09 62 / +253 21 35 27 12",
+  "bombeiros": "18",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Os Estados Unidos indicam o 999 para a polícia e o 119 para ambulância na área de Balbala.",
+   "en": "The United States lists 999 for police and 119 for ambulances in the Balbala area.",
+   "es": "Estados Unidos indica el 999 para la policía y el 119 para ambulancias en la zona de Balbala.",
+   "fr": "Les États-Unis indiquent le 999 pour la police et le 119 pour les ambulances dans le secteur de Balbala."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/djibouti/getting-help",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/djibouti/conseils-aux-voyageurs-contacts-utiles",
+   "https://www.smartraveller.gov.au/destinations/africa/djibouti",
+   "https://travel.state.gov/en/international-travel/travel-advisories/djibouti.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "EG": {
+  "pais": "Egito",
+  "policia": "122",
+  "ambulancia": "123",
+  "bombeiros": "180",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "A polícia de turismo atende no 126.",
+   "en": "The tourist police answer on 126.",
+   "es": "La policía de turismo atiende en el 126.",
+   "fr": "La police touristique répond au 126."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/egypt/getting-help",
+   "https://travel.gc.ca/destinations/egypt"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GQ": {
+  "pais": "Guiné Equatorial",
+  "policia": "113 / 114",
+  "ambulancia": null,
+  "bombeiros": "115",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Os números muitas vezes não funcionam. A Espanha avisa que não há ambulâncias e as outras fontes oficiais divergem sobre o número: vá ao hospital por conta própria.",
+   "en": "The numbers are often out of service. Spain warns that there are no ambulances, and other official sources disagree on the number: get to a hospital on your own.",
+   "es": "Los números a menudo no funcionan. España advierte que no hay ambulancias y las demás fuentes oficiales difieren sobre el número: vaya al hospital por sus propios medios.",
+   "fr": "Les numéros sont souvent hors service. L’Espagne avertit qu’il n’y a pas d’ambulances et les autres sources officielles divergent sur le numéro : rendez-vous à l’hôpital par vos propres moyens."
+  },
+  "fontes": [
+   "https://travel.state.gov/en/international-travel/travel-advisories/equatorial-guinea.html",
+   "https://www.exteriores.gob.es/Embajadas/malabo/es/ViajarA/Paginas/Recomendaciones-de-viaje.aspx",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/guinee-equatoriale/conseils-aux-voyageurs-contacts-utiles",
+   "https://travel.gc.ca/destinations/equatorial-guinea"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "ER": {
+  "pais": "Eritreia",
+  "policia": "113",
+  "ambulancia": "114",
+  "bombeiros": "116",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O Reino Unido indica outro número de ambulância: 122244.",
+   "en": "The UK lists a different ambulance number: 122244.",
+   "es": "El Reino Unido indica otro número de ambulancia: 122244.",
+   "fr": "Le Royaume-Uni indique un autre numéro d’ambulance : 122244."
+  },
+  "fontes": [
+   "https://www.smartraveller.gov.au/destinations/africa/eritrea",
+   "https://travel.gc.ca/destinations/eritrea",
+   "https://www.gov.uk/foreign-travel-advice/eritrea/getting-help"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SZ": {
+  "pais": "Essuatíni",
+  "policia": "999",
+  "ambulancia": "977",
+  "bombeiros": "933",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O Canadá e a Austrália indicam o 999 também para outras emergências.",
+   "en": "Canada and Australia also list 999 for other emergencies.",
+   "es": "Canadá y Australia indican el 999 también para otras emergencias.",
+   "fr": "Le Canada et l’Australie indiquent aussi le 999 pour d’autres urgences."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/eswatini/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/eswatini.html",
+   "https://www.smartraveller.gov.au/destinations/africa/eswatini",
+   "https://travel.gc.ca/destinations/eswatini"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "ET": {
+  "pais": "Etiópia",
+  "policia": "991 / 911",
+  "ambulancia": "907",
+  "bombeiros": "939 / 991",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "As fontes oficiais divergem: Austrália e Canadá indicam o 991 para qualquer emergência; o Reino Unido, o 911. O 907 é a ambulância da Cruz Vermelha em Adis Abeba.",
+   "en": "Official sources disagree: Australia and Canada give 991 for any emergency; the United Kingdom gives 911. 907 is the Red Cross ambulance in Addis Ababa.",
+   "es": "Las fuentes oficiales difieren: Australia y Canadá indican el 991 para cualquier emergencia; el Reino Unido, el 911. El 907 es la ambulancia de la Cruz Roja en Adís Abeba.",
+   "fr": "Les sources officielles divergent : l’Australie et le Canada indiquent le 991 pour toute urgence ; le Royaume-Uni, le 911. Le 907 est l’ambulance de la Croix-Rouge à Addis-Abeba."
+  },
+  "fontes": [
+   "https://www.smartraveller.gov.au/destinations/africa/ethiopia",
+   "https://travel.gc.ca/destinations/ethiopia",
+   "https://travel.state.gov/en/international-travel/travel-advisories/ethiopia.html",
+   "https://www.gov.uk/foreign-travel-advice/ethiopia/getting-help",
+   "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/afrika/etiopie/cestovani/health_care.html",
+   "https://www.itu.int/en/ITU-D/Regional-Presence/Africa/Documents/PRIDA%202019-2/Information%20note%20_%20Ethiopia%20[EN].pdf"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GA": {
+  "pais": "Gabão",
+  "policia": "177 / 1722",
+  "ambulancia": "1300",
+  "bombeiros": "18",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O atendimento costuma ser só em francês e nenhum número é garantido. O 18 vale para Libreville; as fontes oficiais divergem sobre os bombeiros no resto do país (112 ou 177).",
+   "en": "Operators often speak only French and no number is guaranteed. 18 is for Libreville; official sources disagree on the fire service elsewhere (112 or 177).",
+   "es": "Suelen atender solo en francés y ningún número está garantizado. El 18 sirve para Libreville; las fuentes oficiales difieren sobre los bomberos en el resto del país (112 o 177).",
+   "fr": "Les opérateurs ne parlent souvent que français et aucun numéro n’est garanti. Le 18 vaut pour Libreville ; les sources officielles divergent pour les pompiers ailleurs (112 ou 177)."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/gabon/getting-help",
+   "https://travel.gc.ca/destinations/gabon",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/gabon/conseils-aux-voyageurs-contacts-utiles",
+   "https://travel.state.gov/en/international-travel/travel-advisories/gabon.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GM": {
+  "pais": "Gâmbia",
+  "policia": "117",
+  "ambulancia": "116",
+  "bombeiros": "118",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O Reino Unido avisa que não há central nacional: peça no local o número da delegacia e dos bombeiros mais próximos.",
+   "en": "The UK warns that there is no national emergency line: ask locally for the numbers of the nearest police and fire stations.",
+   "es": "El Reino Unido advierte que no hay una central nacional: pida en el lugar el número de la comisaría y de los bomberos más cercanos.",
+   "fr": "Le Royaume-Uni avertit qu’il n’existe pas de numéro national : demandez sur place ceux du poste de police et de la caserne les plus proches."
+  },
+  "fontes": [
+   "https://www.smartraveller.gov.au/destinations/africa/gambia",
+   "https://travel.state.gov/en/international-travel/travel-advisories/the-gambia.html",
+   "https://www.my-gambia.com/mymagazine/services-that-every-tourist-should-know/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GH": {
+  "pais": "Gana",
+  "policia": "112 / 191",
+  "ambulancia": "112 / 193",
+  "bombeiros": "112 / 192",
+  "geral": "112",
+  "resgate_montanha": "112",
+  "resgate_mar": "112",
+  "obs": {
+   "pt": "O 112 atende todos os serviços, inclusive resgate na montanha e no mar.",
+   "en": "112 covers all services, including mountain and sea rescue.",
+   "es": "El 112 atiende todos los servicios, incluido el rescate en montaña y en el mar.",
+   "fr": "Le 112 couvre tous les services, y compris les secours en montagne et en mer."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/ghana/getting-help",
+   "https://travel.gc.ca/destinations/ghana",
+   "https://travel.state.gov/en/international-travel/travel-advisories/ghana.html",
+   "https://www.smartraveller.gov.au/destinations/africa/ghana"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GN": {
+  "pais": "Guiné",
+  "policia": "117",
+  "ambulancia": null,
+  "bombeiros": null,
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O Reino Unido avisa que o país não tem serviços de emergência, e não há ambulância: vá direto a uma clínica. As fontes oficiais divergem sobre os bombeiros (18 ou 1717); a Gendarmaria atende no 122.",
+   "en": "The UK warns that the country has no emergency services, and there are no ambulances: go straight to a clinic. Official sources disagree on the fire service (18 or 1717); the Gendarmerie answers on 122.",
+   "es": "El Reino Unido advierte que el país no tiene servicios de emergencia, y no hay ambulancias: vaya directamente a una clínica. Las fuentes oficiales difieren sobre los bomberos (18 o 1717); la Gendarmería atiende en el 122.",
+   "fr": "Le Royaume-Uni avertit que le pays n’a pas de services d’urgence, et il n’y a pas d’ambulances : allez directement dans une clinique. Les sources officielles divergent pour les pompiers (18 ou 1717) ; la Gendarmerie répond au 122."
+  },
+  "fontes": [
+   "https://travel.state.gov/en/international-travel/travel-advisories/guinea.html",
+   "https://www.smartraveller.gov.au/destinations/africa/guinea",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/guinee/conseils-aux-voyageurs-contacts-utiles",
+   "https://travel.gc.ca/destinations/guinea"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GW": {
+  "pais": "Guiné-Bissau",
+  "policia": "117",
+  "ambulancia": null,
+  "bombeiros": null,
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "As fontes oficiais divergem sobre ambulância (119 ou 1313) e bombeiros (118 ou 1313). Uma linha gratuita de saúde e socorro, o 1919 ou o 2020 conforme a operadora, encaminha a hospitais, mas não manda ambulância.",
+   "en": "Official sources disagree on ambulance (119 or 1313) and fire (118 or 1313). A free health and rescue line, 1919 or 2020 depending on the mobile operator, refers callers to hospitals but does not send ambulances.",
+   "es": "Las fuentes oficiales difieren sobre ambulancia (119 o 1313) y bomberos (118 o 1313). Una línea gratuita de salud y socorro, el 1919 o el 2020 según el operador, deriva a hospitales, pero no envía ambulancias.",
+   "fr": "Les sources officielles divergent pour l’ambulance (119 ou 1313) et les pompiers (118 ou 1313). Une ligne gratuite de santé et de secours, le 1919 ou le 2020 selon l’opérateur, oriente vers les hôpitaux mais n’envoie pas d’ambulance."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/guinea-bissau/getting-help",
+   "https://travel.gc.ca/destinations/guinea-bissau",
+   "https://travel.state.gov/en/international-travel/travel-advisories/guinea-bissau.html",
+   "https://observador.pt/2024/07/08/guineenses-tem-pela-primeira-vez-uma-linha-de-socorro-e-encaminhamento-com-apoio-de-portugal/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "KE": {
+  "pais": "Quênia",
+  "policia": "999 / 112",
+  "ambulancia": "999 / 112",
+  "bombeiros": "999 / 112",
+  "geral": "999 / 112",
+  "resgate_montanha": null,
+  "resgate_mar": "+254 707 430 108",
+  "obs": {
+   "pt": "O número de resgate no mar é o da Guarda Costeira do Quênia.",
+   "en": "The sea rescue number is the Kenya Coast Guard Service.",
+   "es": "El número de rescate en el mar es el de la Guardia Costera de Kenia.",
+   "fr": "Le numéro de secours en mer est celui des garde-côtes du Kenya."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/kenya/getting-help",
+   "https://travel.gc.ca/destinations/kenya",
+   "https://travel.state.gov/en/international-travel/travel-advisories/kenya.html",
+   "https://kcgs.go.ke/contact"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "LS": {
+  "pais": "Lesoto",
+  "policia": "112 / +266 2232 2099",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Não há resgate de montanha confiável. A França indica outros números: 123 para a polícia, 121 para o hospital e 122 para os bombeiros.",
+   "en": "There is no reliable mountain rescue. France lists other numbers: 123 for police, 121 for hospital and 122 for fire.",
+   "es": "No hay rescate de montaña fiable. Francia indica otros números: 123 para la policía, 121 para el hospital y 122 para los bomberos.",
+   "fr": "Il n’y a pas de secours en montagne fiable. La France indique d’autres numéros : 123 pour la police, 121 pour l’hôpital et 122 pour les pompiers."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/lesotho/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/lesotho.html",
+   "https://travel.gc.ca/destinations/lesotho",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/lesotho/conseils-aux-voyageurs-contacts-utiles"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "LR": {
+  "pais": "Libéria",
+  "policia": "911",
+  "ambulancia": "5888 / 911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 911 pode não atender. Tenha um plano para ir por conta própria à delegacia ou ao hospital.",
+   "en": "911 may go unanswered. Have a plan to reach a police station or hospital on your own.",
+   "es": "El 911 puede no contestar. Tenga un plan para llegar por su cuenta a la comisaría o al hospital.",
+   "fr": "Le 911 peut rester sans réponse. Prévoyez de rejoindre un poste de police ou un hôpital par vos propres moyens."
+  },
+  "fontes": [
+   "https://travel.state.gov/en/international-travel/travel-advisories/liberia.html",
+   "https://www.smartraveller.gov.au/destinations/africa/liberia",
+   "https://travel.gc.ca/destinations/liberia"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "LY": {
+  "pais": "Líbia",
+  "policia": "1515 / 1415",
+  "ambulancia": "1515 / 1415",
+  "bombeiros": "1515 / 1415",
+  "geral": "1515 / 1415",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 1515 é o número nacional; o 1415 é o de Trípoli, segundo o governo tcheco. Não conte com o socorro, que pode não existir em partes do país.",
+   "en": "1515 is the national number; 1415 is for Tripoli, according to the Czech government. Do not count on help, which may not exist in parts of the country.",
+   "es": "El 1515 es el número nacional; el 1415 es el de Trípoli, según el gobierno checo. No cuente con la ayuda, que puede no existir en partes del país.",
+   "fr": "Le 1515 est le numéro national ; le 1415 est celui de Tripoli, selon le gouvernement tchèque. Ne comptez pas sur les secours, qui peuvent ne pas exister dans certaines régions."
+  },
+  "fontes": [
+   "https://travel.state.gov/en/international-travel/travel-advisories/libya.html",
+   "https://www.gov.uk/foreign-travel-advice/libya/getting-help",
+   "https://www.smartraveller.gov.au/destinations/africa/libya",
+   "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/afrika/libye/cestovani/health_care.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MG": {
+  "pais": "Madagascar",
+  "policia": "117",
+  "ambulancia": "124 / 117",
+  "bombeiros": "118",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 117 e o 118 são para celular; do telefone fixo, disque 17 e 18. A Gendarmaria atende no 119.",
+   "en": "117 and 118 are for mobile phones; from a landline, dial 17 and 18. The Gendarmerie answers on 119.",
+   "es": "El 117 y el 118 son para móvil; desde un fijo, marque 17 y 18. La Gendarmería atiende en el 119.",
+   "fr": "Le 117 et le 118 sont pour les portables ; depuis un fixe, composez le 17 et le 18. La Gendarmerie répond au 119."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/madagascar/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/madagascar.html",
+   "https://travel.gc.ca/destinations/madagascar",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/madagascar/conseils-aux-voyageurs-contacts-utiles"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MW": {
+  "pais": "Malaui",
+  "policia": "997 / 990",
+  "ambulancia": "998",
+  "bombeiros": "999",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Os números não são confiáveis. Pergunte ao hotel ou à polícia quais são os da região.",
+   "en": "The numbers are unreliable. Ask your hotel or the police for the local ones.",
+   "es": "Los números no son fiables. Pregunte en el hotel o a la policía cuáles son los de la zona.",
+   "fr": "Les numéros ne sont pas fiables. Demandez à l’hôtel ou à la police ceux de la région."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/malawi/getting-help",
+   "https://travel.gc.ca/destinations/malawi"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "ML": {
+  "pais": "Mali",
+  "policia": "17",
+  "ambulancia": "15",
+  "bombeiros": "18",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O socorro é muito limitado: prepare-se para arranjar transporte por conta própria.",
+   "en": "Emergency response is very limited: be ready to arrange your own transport.",
+   "es": "La respuesta de emergencia es muy limitada: prepárese para conseguir transporte por su cuenta.",
+   "fr": "Les secours sont très limités : soyez prêt à organiser votre propre transport."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/mali/getting-help",
+   "https://travel.gc.ca/destinations/mali"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MR": {
+  "pais": "Mauritânia",
+  "policia": "117",
+  "ambulancia": "101",
+  "bombeiros": "118",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "As autoridades podem não atender. Os Estados Unidos indicam o 118 para ambulância.",
+   "en": "The authorities may not answer. The United States lists 118 for ambulances.",
+   "es": "Las autoridades pueden no contestar. Estados Unidos indica el 118 para ambulancias.",
+   "fr": "Les autorités peuvent ne pas répondre. Les États-Unis indiquent le 118 pour les ambulances."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/mauritania/getting-help",
+   "https://www.smartraveller.gov.au/destinations/africa/mauritania",
+   "https://travel.state.gov/en/international-travel/travel-advisories/mauritania.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MU": {
+  "pais": "Maurício",
+  "policia": "999 / 112",
+  "ambulancia": "114",
+  "bombeiros": "115",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "+230 212 2747",
+  "obs": {
+   "pt": "O 114 é a ambulância pública (SAMU). O número de resgate no mar é o da Guarda Costeira.",
+   "en": "114 is the public ambulance (SAMU). The sea rescue number is the Coast Guard.",
+   "es": "El 114 es la ambulancia pública (SAMU). El número de rescate en el mar es el de la Guardia Costera.",
+   "fr": "Le 114 est l’ambulance publique (SAMU). Le numéro de secours en mer est celui des garde-côtes."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/mauritius/getting-help",
+   "https://travel.gc.ca/destinations/mauritius",
+   "https://travel.state.gov/en/international-travel/travel-advisories/mauritius.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MA": {
+  "pais": "Marrocos",
+  "policia": "190",
+  "ambulancia": "150",
+  "bombeiros": "150",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Do telefone fixo, disque 19 para a polícia e 15 para ambulância e bombeiros. Fora das cidades, chame a Gendarmaria Real no 177. Poucos atendentes falam inglês.",
+   "en": "From a landline, dial 19 for police and 15 for ambulance and fire. Outside cities, call the Gendarmerie Royale on 177. Few operators speak English.",
+   "es": "Desde un fijo, marque 19 para la policía y 15 para ambulancia y bomberos. Fuera de las ciudades, llame a la Gendarmería Real al 177. Pocos operadores hablan inglés.",
+   "fr": "Depuis un fixe, composez le 19 pour la police et le 15 pour l’ambulance et les pompiers. Hors des villes, appelez la Gendarmerie royale au 177. Peu d’opérateurs parlent anglais."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/morocco/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/morocco.html",
+   "https://travel.gc.ca/destinations/morocco",
+   "https://www.smartraveller.gov.au/destinations/africa/morocco"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MZ": {
+  "pais": "Moçambique",
+  "policia": "112 / 119",
+  "ambulancia": "117 / 112",
+  "bombeiros": "198 / 112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Segundo os Estados Unidos, as linhas e as ambulâncias públicas em geral não funcionam. Se o 112 não completar, vá à delegacia ou ao hospital mais próximo.",
+   "en": "According to the United States, the hotlines and public ambulances are generally not working. If 112 does not connect, go to the nearest police station or hospital.",
+   "es": "Según Estados Unidos, las líneas y las ambulancias públicas en general no funcionan. Si el 112 no conecta, vaya a la comisaría o al hospital más cercano.",
+   "fr": "Selon les États-Unis, les lignes et les ambulances publiques ne fonctionnent généralement pas. Si le 112 ne répond pas, allez au poste de police ou à l’hôpital le plus proche."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/mozambique/getting-help",
+   "https://www.smartraveller.gov.au/destinations/africa/mozambique",
+   "https://travel.state.gov/en/international-travel/travel-advisories/mozambique.html",
+   "https://travel.gc.ca/destinations/mozambique"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "NA": {
+  "pais": "Namíbia",
+  "policia": "10111 / 112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 112 é para celular. Em Windhoek, bombeiros e ambulância atendem no +264 61 211 111. O Canadá indica o 10177 para ambulância e o 998 para bombeiros.",
+   "en": "112 is for mobile phones. In Windhoek, fire and ambulance answer on +264 61 211 111. Canada lists 10177 for ambulance and 998 for fire.",
+   "es": "El 112 es para móvil. En Windhoek, bomberos y ambulancia atienden en el +264 61 211 111. Canadá indica el 10177 para ambulancia y el 998 para bomberos.",
+   "fr": "Le 112 est pour les portables. À Windhoek, pompiers et ambulance répondent au +264 61 211 111. Le Canada indique le 10177 pour l’ambulance et le 998 pour les pompiers."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/namibia/getting-help",
+   "https://travel.gc.ca/destinations/namibia",
+   "https://nampol.gov.na/tourist-awareness",
+   "https://www.windhoekcc.org.na/wp-content/uploads/2026/02/Website-Visitor-Savety-Tips.pdf"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "NE": {
+  "pais": "Níger",
+  "policia": "17",
+  "ambulancia": "15",
+  "bombeiros": "18",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Os serviços existem, mas podem falhar.",
+   "en": "The services exist but may be unreliable.",
+   "es": "Los servicios existen, pero pueden fallar.",
+   "fr": "Les services existent mais peuvent être défaillants."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/niger/getting-help",
+   "https://travel.gc.ca/destinations/niger"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "NG": {
+  "pais": "Nigéria",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 112 pode falhar e não há serviço nacional de ambulância. O Canadá indica também o 199.",
+   "en": "112 can be unreliable and there is no national ambulance service. Canada also lists 199.",
+   "es": "El 112 puede fallar y no hay servicio nacional de ambulancias. Canadá indica también el 199.",
+   "fr": "Le 112 peut être défaillant et il n’y a pas de service national d’ambulance. Le Canada indique aussi le 199."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/nigeria/getting-help",
+   "https://travel.gc.ca/destinations/nigeria",
+   "https://travel.state.gov/en/international-travel/travel-advisories/nigeria.html",
+   "https://www.smartraveller.gov.au/destinations/africa/nigeria"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "RW": {
+  "pais": "Ruanda",
+  "policia": "112",
+  "ambulancia": "912 / 112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "110",
+  "obs": {
+   "pt": "O 112 pode não atender. O Reino Unido indica o 111 para os bombeiros. O 110 é a linha oficial para problemas na água.",
+   "en": "112 may go unanswered. The UK lists 111 for the fire service. 110 is the official line for maritime problems.",
+   "es": "El 112 puede no contestar. El Reino Unido indica el 111 para los bomberos. El 110 es la línea oficial para problemas en el agua.",
+   "fr": "Le 112 peut rester sans réponse. Le Royaume-Uni indique le 111 pour les pompiers. Le 110 est la ligne officielle pour les problèmes sur l’eau."
+  },
+  "fontes": [
+   "https://www.gov.rw/emergency",
+   "https://www.smartraveller.gov.au/destinations/africa/rwanda",
+   "https://www.gov.uk/foreign-travel-advice/rwanda/getting-help",
+   "https://travel.gc.ca/destinations/rwanda"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "ST": {
+  "pais": "São Tomé e Príncipe",
+  "policia": "113 / +239 222 22 22",
+  "ambulancia": "+239 222 22 22 / 112",
+  "bombeiros": "112",
+  "geral": "+239 222 22 22",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/sao-tome-and-principe.html",
+   "https://travel.gc.ca/destinations/sao-tome-and-principe"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SN": {
+  "pais": "Senegal",
+  "policia": "17",
+  "ambulancia": "15 / 1515",
+  "bombeiros": "18",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Reino Unido e Canadá indicam o 15 para ambulância; no país usa-se também o 1515 (SAMU). A imprensa noticiou em novembro de 2026 o 112 como número único de polícia, gendarmaria e bombeiros. Fora de Dacar a ambulância é rara.",
+   "en": "The United Kingdom and Canada give 15 for an ambulance; 1515 (SAMU) is also used locally. In November 2026 the press reported 112 as a single number for police, gendarmerie and fire. Ambulances are rare outside Dakar.",
+   "es": "El Reino Unido y Canadá indican el 15 para ambulancia; en el país se usa también el 1515 (SAMU). En noviembre de 2026 la prensa informó del 112 como número único de policía, gendarmería y bomberos. Fuera de Dakar la ambulancia es escasa.",
+   "fr": "Le Royaume-Uni et le Canada indiquent le 15 pour l’ambulance ; sur place, on utilise aussi le 1515 (SAMU). En novembre 2026, la presse a annoncé le 112 comme numéro unique pour la police, la gendarmerie et les pompiers. Hors de Dakar, les ambulances sont rares."
+  },
+  "fontes": [
+   "https://travel.state.gov/en/international-travel/travel-advisories/senegal.html",
+   "https://www.gov.uk/foreign-travel-advice/senegal/getting-help",
+   "https://travel.gc.ca/destinations/senegal",
+   "https://senego.com/services/numeros-urgence",
+   "https://fr.allafrica.com/stories/202611050358.html",
+   "https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SC": {
+  "pais": "Seicheles",
+  "policia": "999",
+  "ambulancia": "151 / 999",
+  "bombeiros": "999",
+  "geral": "999",
+  "resgate_montanha": null,
+  "resgate_mar": "+248 429 09 00",
+  "obs": {
+   "pt": "O número de resgate no mar é o da Guarda Costeira.",
+   "en": "The sea rescue number is the Coast Guard.",
+   "es": "El número de rescate en el mar es el de la Guardia Costera.",
+   "fr": "Le numéro de secours en mer est celui des garde-côtes."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/seychelles/getting-help",
+   "https://travel.gc.ca/destinations/seychelles",
+   "https://travel.state.gov/en/international-travel/travel-advisories/seychelles.html",
+   "https://www.smartraveller.gov.au/destinations/africa/seychelles"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SL": {
+  "pais": "Serra Leoa",
+  "policia": "112",
+  "ambulancia": "117 / 110",
+  "bombeiros": "113 / 112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Números da lista oficial de 2026 do regulador do país; outros governos ainda publicam números diferentes. As chamadas podem não ser atendidas.",
+   "en": "Numbers from the national regulator's official 2026 list; other governments still publish different ones. Calls may go unanswered.",
+   "es": "Números de la lista oficial de 2026 del regulador del país; otros gobiernos aún publican números distintos. Las llamadas pueden no ser atendidas.",
+   "fr": "Numéros de la liste officielle 2026 du régulateur du pays ; d’autres gouvernements en publient encore de différents. Les appels peuvent rester sans réponse."
+  },
+  "fontes": [
+   "https://natca.gov.sl/wp-content/uploads/2026/03/SHORT-CODE-USERS.pdf",
+   "https://travel.gc.ca/destinations/sierra-leone",
+   "https://www.gov.uk/foreign-travel-advice/sierra-leone/getting-help"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SO": {
+  "pais": "Somália",
+  "policia": "888",
+  "ambulancia": "999 / 446",
+  "bombeiros": "555",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Os números podem falhar. O 446 é a linha gratuita do Crescente Vermelho.",
+   "en": "The numbers can be unreliable. 446 is the free Red Crescent line.",
+   "es": "Los números pueden fallar. El 446 es la línea gratuita de la Media Luna Roja.",
+   "fr": "Les numéros peuvent être défaillants. Le 446 est la ligne gratuite du Croissant-Rouge."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/somalia/getting-help",
+   "https://travel.gc.ca/destinations/somalia"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "ZA": {
+  "pais": "África do Sul",
+  "policia": "10111",
+  "ambulancia": "10177 / 112",
+  "bombeiros": "10177 / 112",
+  "geral": "112",
+  "resgate_montanha": "+27 21 937 0300",
+  "resgate_mar": "+27 87 094 9774 / 112",
+  "obs": {
+   "pt": "O 112 é para celular e atende todas as emergências. O número de montanha é o da província do Cabo Ocidental, onde fica a Cidade do Cabo; nas outras, ligue 112. O do mar é o da NSRI.",
+   "en": "112 is for mobile phones and covers every emergency. The mountain number is for the Western Cape province, where Cape Town is; elsewhere, call 112. The sea number is the NSRI.",
+   "es": "El 112 es para móvil y atiende todas las emergencias. El número de montaña es el de la provincia del Cabo Occidental, donde está Ciudad del Cabo; en las demás, llama al 112. El del mar es el de la NSRI.",
+   "fr": "Le 112 est réservé aux portables et couvre toutes les urgences. Le numéro de montagne est celui de la province du Cap-Occidental, où se trouve Le Cap ; ailleurs, appelez le 112. Celui de la mer est la NSRI."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/south-africa/getting-help",
+   "https://www.smartraveller.gov.au/destinations/africa/south-africa",
+   "https://travel.gc.ca/destinations/south-africa",
+   "https://mcsa.org.za/activities/mountain-rescue/emergency-phone-numbers/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SS": {
+  "pais": "Sudão do Sul",
+  "policia": "777",
+  "ambulancia": null,
+  "bombeiros": null,
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Não há número público de ambulância, e o Reino Unido avisa que o país não tem central de emergência. O 777 foi criado para Juba.",
+   "en": "There is no public ambulance number, and the UK warns that the country has no central emergency numbers. 777 was set up for Juba.",
+   "es": "No hay número público de ambulancias y el Reino Unido advierte que el país no tiene central de emergencias. El 777 se creó para Yuba.",
+   "fr": "Il n’y a pas de numéro public d’ambulance et le Royaume-Uni avertit que le pays n’a pas de numéro d’urgence central. Le 777 a été créé pour Djouba."
+  },
+  "fontes": [
+   "https://travel.state.gov/en/international-travel/travel-advisories/south-sudan.html",
+   "https://travel.gc.ca/destinations/south-sudan",
+   "https://www.smartraveller.gov.au/destinations/africa/south-sudan",
+   "https://www.radiotamazuj.org/en/news/article/new-police-emergency-number-in-juba-is-777"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SD": {
+  "pais": "Sudão",
+  "policia": "999",
+  "ambulancia": null,
+  "bombeiros": null,
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "País em guerra: o socorro muitas vezes não responde e, segundo os Estados Unidos, os números médicos não funcionam. As fontes oficiais divergem sobre ambulância (333 ou 999) e bombeiros (777 ou 999).",
+   "en": "Country at war: emergency services often do not respond and, according to the United States, medical numbers are out of service. Official sources disagree on ambulance (333 or 999) and fire (777 or 999).",
+   "es": "País en guerra: los servicios de emergencia a menudo no responden y, según Estados Unidos, los números médicos no funcionan. Las fuentes oficiales difieren sobre ambulancia (333 o 999) y bomberos (777 o 999).",
+   "fr": "Pays en guerre : les secours ne répondent souvent pas et, selon les États-Unis, les numéros médicaux sont hors service. Les sources officielles divergent pour l’ambulance (333 ou 999) et les pompiers (777 ou 999)."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/sudan/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/sudan.html",
+   "https://travel.gc.ca/destinations/sudan",
+   "https://www.smartraveller.gov.au/destinations/africa/sudan"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "TZ": {
+  "pais": "Tanzânia",
+  "policia": "112",
+  "ambulancia": "112 / 115",
+  "bombeiros": "112 / 114",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Para o Kilimanjaro, confirme antes com a agência como funciona a retirada médica e se o seguro cobre.",
+   "en": "For Kilimanjaro, check beforehand with the operator how medical evacuation works and whether your insurance covers it.",
+   "es": "Para el Kilimanjaro, confirme antes con la agencia cómo funciona la evacuación médica y si el seguro la cubre.",
+   "fr": "Pour le Kilimandjaro, vérifiez au préalable avec l’agence le protocole d’évacuation médicale et la couverture de votre assurance."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/tanzania/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/tanzania.html",
+   "https://travel.gc.ca/destinations/tanzania",
+   "https://www.smartraveller.gov.au/destinations/africa/tanzania"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "TG": {
+  "pais": "Togo",
+  "policia": "117",
+  "ambulancia": "8200",
+  "bombeiros": "118",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Do celular, a polícia atende também no 161; a Gendarmaria, no 172. A ambulância é rara.",
+   "en": "From a mobile, police also answer on 161; the Gendarmerie on 172. Ambulances are rare.",
+   "es": "Desde el móvil, la policía atiende también en el 161; la Gendarmería, en el 172. Las ambulancias son escasas.",
+   "fr": "Depuis un portable, la police répond aussi au 161 ; la Gendarmerie au 172. Les ambulances sont rares."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/togo/getting-help",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/togo/conseils-aux-voyageurs-contacts-utiles",
+   "https://travel.gc.ca/destinations/togo",
+   "https://travel.state.gov/en/international-travel/travel-advisories/togo.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "TN": {
+  "pais": "Tunísia",
+  "policia": "197",
+  "ambulancia": "190",
+  "bombeiros": "198",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Fora das cidades, chame a Guarda Nacional no 193.",
+   "en": "Outside towns and cities, call the National Guard on 193.",
+   "es": "Fuera de las ciudades, llame a la Guardia Nacional al 193.",
+   "fr": "Hors des villes, appelez la Garde nationale au 193."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/tunisia/getting-help",
+   "https://travel.gc.ca/destinations/tunisia",
+   "https://www.diplomatie.gouv.fr/fr/information-par-pays/tunisie/conseils-aux-voyageurs-contacts-utiles"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "UG": {
+  "pais": "Uganda",
+  "policia": "999 / 112",
+  "ambulancia": "999 / 112",
+  "bombeiros": "999 / 112",
+  "geral": "999 / 112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Os Estados Unidos indicam o 911 para ambulância.",
+   "en": "The United States lists 911 for ambulances.",
+   "es": "Estados Unidos indica el 911 para ambulancias.",
+   "fr": "Les États-Unis indiquent le 911 pour les ambulances."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/uganda/getting-help",
+   "https://www.pulse.ug/story/police-publish-national-emergency-crime-reporting-hotlines-2026031011583031146",
+   "https://www.smartraveller.gov.au/destinations/africa/uganda",
+   "https://travel.gc.ca/destinations/uganda",
+   "https://travel.state.gov/en/international-travel/travel-advisories/uganda.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "ZM": {
+  "pais": "Zâmbia",
+  "policia": "991 / 999",
+  "ambulancia": "992 / 999",
+  "bombeiros": "993 / 999",
+  "geral": "999",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O Canadá avisa que a central só funciona em Lusaka: fora dali, leve anotados os contatos da polícia e do hospital locais.",
+   "en": "Canada warns that the emergency numbers are centralised only in Lusaka: elsewhere, carry the contacts of the local police and hospital.",
+   "es": "Canadá advierte que la central solo funciona en Lusaka: fuera de allí, lleve anotados los contactos de la policía y del hospital locales.",
+   "fr": "Le Canada avertit que les numéros ne sont centralisés qu’à Lusaka : ailleurs, gardez les coordonnées de la police et de l’hôpital locaux."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/zambia/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/zambia.html",
+   "https://www.smartraveller.gov.au/destinations/africa/zambia"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "ZW": {
+  "pais": "Zimbábue",
+  "policia": "999 / 995 / 112",
+  "ambulancia": "999 / 994 / 112",
+  "bombeiros": "999 / 993 / 112",
+  "geral": "999 / 112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 112 é para celular; o 993, o 994 e o 995 são da rede fixa. O socorro pode ser limitado.",
+   "en": "112 is for mobile phones; 993, 994 and 995 are on the fixed network. Emergency services may be limited.",
+   "es": "El 112 es para móvil; el 993, el 994 y el 995 son de la red fija. Los servicios de emergencia pueden ser limitados.",
+   "fr": "Le 112 est pour les portables ; le 993, le 994 et le 995 sont sur le réseau fixe. Les secours peuvent être limités."
+  },
+  "fontes": [
+   "https://www.smartraveller.gov.au/destinations/africa/zimbabwe",
+   "https://travel.gc.ca/destinations/zimbabwe",
+   "https://www.gov.uk/foreign-travel-advice/zimbabwe/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/zimbabwe.html",
+   "https://www.itu.int/dms_pub/itu-t/oth/02/02/T02020000E90004PDFE.pdf"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "EH": {
+  "pais": "Saara Ocidental",
+  "policia": "150",
+  "ambulancia": "150",
+  "bombeiros": "150",
+  "geral": "150",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "No Marrocos, que administra a maior parte do território, a polícia é no 190. Se o 150 não atender, tente esse número.",
+   "en": "In Morocco, which administers most of the territory, the police are on 190. If 150 does not answer, try that number.",
+   "es": "En Marruecos, que administra la mayor parte del territorio, la policía atiende en el 190. Si el 150 no responde, prueba ese número.",
+   "fr": "Au Maroc, qui administre la plus grande partie du territoire, la police répond au 190. Si le 150 ne répond pas, essayez ce numéro."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/western-sahara/getting-help",
+   "https://en.wikipedia.org/wiki/List_of_emergency_telephone_numbers",
+   "https://www.gov.uk/foreign-travel-advice/morocco/getting-help"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "RE": {
+  "pais": "Reunião",
+  "policia": "17 / 112",
+  "ambulancia": "15 / 112",
+  "bombeiros": "18 / 112",
+  "geral": "112",
+  "resgate_montanha": "+262 262 93 09 30",
+  "resgate_mar": "196 / +262 262 43 43 43",
+  "obs": {
+   "pt": "O resgate de montanha é do pelotão especializado da Gendarmaria (PGHM). Para trilhas, o Canadá recomenda seguro que cubra helicóptero.",
+   "en": "Mountain rescue is run by the Gendarmerie's specialist unit (PGHM). For hiking, Canada recommends insurance that covers helicopter rescue.",
+   "es": "El rescate de montaña es del pelotón especializado de la Gendarmería (PGHM). Para senderismo, Canadá recomienda un seguro que cubra el helicóptero.",
+   "fr": "Les secours en montagne sont assurés par le peloton spécialisé de la Gendarmerie (PGHM). Pour la randonnée, le Canada recommande une assurance couvrant l’hélicoptère."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/reunion/getting-help",
+   "https://travel.gc.ca/destinations/reunion",
+   "https://en.reunion.fr/organize/holiday-tips/questions-answers/useful-numbers",
+   "https://www.departement974.fr/sites/default/files/livret_conseils_aux_randonneurs_1_compressed.pdf"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "YT": {
+  "pais": "Mayotte",
+  "policia": "17 / 112",
+  "ambulancia": "15 / 112",
+  "bombeiros": "18 / 112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "196",
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/mayotte/getting-help",
+   "https://travel.gc.ca/destinations/mayotte"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SH": {
+  "pais": "Santa Helena, Ascensão e Tristão da Cunha",
+  "policia": "999",
+  "ambulancia": "911 / 999",
+  "bombeiros": "999",
+  "geral": "999",
+  "resgate_montanha": null,
+  "resgate_mar": "999",
+  "obs": {
+   "pt": "Em Santa Helena, a ambulância é no 911; em Ascensão, no 999. Em Tristão da Cunha, ligue 5000 para ambulância e 5111 para a polícia.",
+   "en": "On St Helena the ambulance number is 911; on Ascension it is 999. On Tristan da Cunha, call 5000 for an ambulance and 5111 for police.",
+   "es": "En Santa Elena la ambulancia es el 911; en Ascensión, el 999. En Tristán de Acuña, llame al 5000 para ambulancia y al 5111 para la policía.",
+   "fr": "À Sainte-Hélène, l’ambulance est au 911 ; à l’Ascension, au 999. À Tristan da Cunha, appelez le 5000 pour l’ambulance et le 5111 pour la police."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/st-helena-ascension-and-tristan-da-cunha/getting-help",
+   "https://www.sainthelena.gov.sh/?p=24701",
+   "https://www.sainthelena.gov.sh/st-helena/government/portfolios/safety-security-and-home-affairs/sea-rescue-service/"
+  ],
+  "conferido": "2026-12-23"
+ }
+}
