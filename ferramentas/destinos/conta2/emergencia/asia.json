@@ -1,0 +1,1082 @@
+{
+ "AF": {
+  "pais": "Afeganistão",
+  "policia": "119",
+  "ambulancia": "102",
+  "bombeiros": "112",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 102 é o número de ambulância em Cabul; cada província tem o seu, e o serviço público é limitado. O governo da Austrália diz que não há número centralizado.",
+   "en": "102 is the ambulance number in Kabul; each province has its own, and public service is limited. The Australian government says there is no centralised number.",
+   "es": "El 102 es el número de ambulancia en Kabul; cada provincia tiene el suyo y el servicio público es limitado. El gobierno de Australia dice que no hay un número centralizado.",
+   "fr": "Le 102 est le numéro d’ambulance à Kaboul ; chaque province a le sien et le service public est limité. Le gouvernement australien indique qu’il n’existe pas de numéro centralisé."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/afghanistan/getting-help",
+   "https://www.gov.uk/foreign-travel-advice/afghanistan/health",
+   "https://travel.gc.ca/destinations/afghanistan",
+   "https://travel.state.gov/en/international-travel/travel-advisories/afghanistan.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "AM": {
+  "pais": "Armênia",
+  "policia": "112 / 102",
+  "ambulancia": "112 / 103",
+  "bombeiros": "112 / 101",
+  "geral": "112 / 911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 112 é o número único desde fevereiro de 2026; o governo britânico ainda indica o 911. Em áreas remotas de montanha, o socorro pode demorar.",
+   "en": "112 has been the single number since February 2026; the UK government still lists 911. In remote mountain areas, help may take a long time.",
+   "es": "El 112 es el número único desde febrero de 2026; el gobierno británico todavía indica el 911. En zonas remotas de montaña, la ayuda puede tardar.",
+   "fr": "Le 112 est le numéro unique depuis février 2026 ; le gouvernement britannique indique encore le 911. Dans les zones de montagne isolées, les secours peuvent tarder."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/armenia/getting-help",
+   "https://travel.gc.ca/destinations/armenia",
+   "https://travel.state.gov/en/international-travel/travel-advisories/armenia.html",
+   "https://armenpress.am/en/article/1258567"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "AZ": {
+  "pais": "Azerbaijão",
+  "policia": "102",
+  "ambulancia": "103",
+  "bombeiros": "101",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "112",
+  "obs": {
+   "pt": "O 112 é a linha gratuita do Ministério de Situações de Emergência: incêndios, resgate na água e casos em que os outros números não atendem. A ambulância pode demorar.",
+   "en": "112 is the free line of the Ministry of Emergency Situations: fires, water rescue and cases when the other numbers do not answer. Ambulances may be slow.",
+   "es": "El 112 es la línea gratuita del Ministerio de Situaciones de Emergencia: incendios, rescate en el agua y casos en que los otros números no responden. La ambulancia puede tardar.",
+   "fr": "Le 112 est la ligne gratuite du ministère des Situations d’urgence : incendies, sauvetage dans l’eau et cas où les autres numéros ne répondent pas. L’ambulance peut tarder."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/azerbaijan/getting-help",
+   "https://travel.gc.ca/destinations/azerbaijan",
+   "https://travel.state.gov/en/international-travel/travel-advisories/azerbaijan.html",
+   "https://fhn.gov.az/en/education/112-call-center"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BH": {
+  "pais": "Bahrein",
+  "policia": "999",
+  "ambulancia": "999",
+  "bombeiros": "999",
+  "geral": "999",
+  "resgate_montanha": null,
+  "resgate_mar": "+973 17700000",
+  "obs": {
+   "pt": "Para acidente de trânsito leve, sem feridos, use o 199.",
+   "en": "For a minor traffic accident with no injuries, use 199.",
+   "es": "Para un accidente de tráfico leve, sin heridos, use el 199.",
+   "fr": "Pour un accident de la route léger, sans blessé, utilisez le 199."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/bahrain/getting-help",
+   "https://travel.gc.ca/destinations/bahrain",
+   "https://travel.state.gov/en/international-travel/travel-advisories/bahrain.html",
+   "https://aim.mtt.gov.bh/eAIP/2022-10-06-AIRAC/html/eAIP/OB-GEN-3.6-en-BH.html",
+   "https://www.newsofbahrain.com/bahrain/108081.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BD": {
+  "pais": "Bangladesh",
+  "policia": "999",
+  "ambulancia": "999",
+  "bombeiros": "999",
+  "geral": "999",
+  "resgate_montanha": null,
+  "resgate_mar": "16111",
+  "obs": {
+   "pt": "O atendente do 999 pode não falar inglês. O 16111 é a linha de emergência da Guarda Costeira.",
+   "en": "The 999 operator may not speak English. 16111 is the Coast Guard emergency line.",
+   "es": "El operador del 999 puede no hablar inglés. El 16111 es la línea de emergencia de la Guardia Costera.",
+   "fr": "L’opérateur du 999 peut ne pas parler anglais. Le 16111 est la ligne d’urgence des garde-côtes."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/bangladesh/getting-help",
+   "https://travel.gc.ca/destinations/bangladesh",
+   "https://travel.state.gov/en/international-travel/travel-advisories/bangladesh.html",
+   "https://bdnews24.com/bangladesh/04bdfb48816e",
+   "https://www.bssnews.net/district/417893",
+   "https://www.dhakatribune.com/bangladesh/nation/420977/coast-guard-rescues-13-fishermen-from-deep-sea"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BT": {
+  "pais": "Butão",
+  "policia": "113",
+  "ambulancia": "112",
+  "bombeiros": "110",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Atenção: aqui o 112 é só a ambulância, não um número geral.",
+   "en": "Note: here 112 is only the ambulance, not a general number.",
+   "es": "Atención: aquí el 112 es solo la ambulancia, no un número general.",
+   "fr": "Attention : ici, le 112 est uniquement l’ambulance, pas un numéro général."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/bhutan/getting-help",
+   "https://travel.gc.ca/destinations/bhutan"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BN": {
+  "pais": "Brunei",
+  "policia": "993",
+  "ambulancia": "991",
+  "bombeiros": "995",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O número de busca e resgate é o 998; as fontes não dizem se ele vale para mar ou montanha.",
+   "en": "The search and rescue number is 998; the sources do not say whether it covers sea or mountain.",
+   "es": "El número de búsqueda y rescate es el 998; las fuentes no dicen si sirve para mar o montaña.",
+   "fr": "Le numéro de recherche et sauvetage est le 998 ; les sources ne précisent pas s’il couvre la mer ou la montagne."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/brunei/getting-help",
+   "https://travel.gc.ca/destinations/brunei",
+   "https://www.smartraveller.gov.au/destinations/asia/brunei-darussalam"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "KH": {
+  "pais": "Camboja",
+  "policia": "117",
+  "ambulancia": "119",
+  "bombeiros": "118",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O governo britânico avisa que há casos de chamadas de emergência não atendidas. Tenha também o telefone de um hospital e do seu seguro.",
+   "en": "The UK government warns that emergency calls have gone unanswered. Also keep the phone number of a hospital and of your insurer.",
+   "es": "El gobierno británico avisa de que hay llamadas de emergencia sin respuesta. Tenga también el teléfono de un hospital y de su seguro.",
+   "fr": "Le gouvernement britannique signale que des appels d’urgence sont restés sans réponse. Gardez aussi le numéro d’un hôpital et celui de votre assurance."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/cambodia/getting-help",
+   "https://travel.gc.ca/destinations/cambodia"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CN": {
+  "pais": "China",
+  "policia": "110",
+  "ambulancia": "120",
+  "bombeiros": "119",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "12395",
+  "obs": {
+   "pt": "Acidentes de trânsito: 122.",
+   "en": "Traffic accidents: 122.",
+   "es": "Accidentes de tráfico: 122.",
+   "fr": "Accidents de la route : 122."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/china/getting-help",
+   "https://travel.gc.ca/destinations/china"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GE": {
+  "pais": "Geórgia",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": "112",
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O aplicativo 112 Georgia permite pedir ajuda em inglês. Na montanha, a resposta pode ser limitada.",
+   "en": "The 112 Georgia app lets you ask for help in English. In the mountains, response may be limited.",
+   "es": "La aplicación 112 Georgia permite pedir ayuda en inglés. En la montaña, la respuesta puede ser limitada.",
+   "fr": "L’application 112 Georgia permet de demander de l’aide en anglais. En montagne, les secours peuvent être limités."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/georgia/getting-help",
+   "https://travel.gc.ca/destinations/georgia",
+   "https://www.smartraveller.gov.au/destinations/europe/georgia",
+   "https://mia.police.ge/en/shss-s-mashvelebma-mkinvartsverze-mkof-turists-dakhmareba-aghmouchines/11012"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "HK": {
+  "pais": "Hong Kong",
+  "policia": "999",
+  "ambulancia": "999",
+  "bombeiros": "999",
+  "geral": "999",
+  "resgate_montanha": "999 / 112",
+  "resgate_mar": "+852 2233 7999",
+  "obs": {
+   "pt": "Nas trilhas, ligue 999 ou, do celular, 112. O número do mar é o do Centro de Coordenação de Resgate Marítimo, 24 horas.",
+   "en": "On the trails, call 999 or, from a mobile, 112. The sea number is the Maritime Rescue Co-ordination Centre, 24 hours.",
+   "es": "En los senderos, llame al 999 o, desde el móvil, al 112. El número del mar es el del Centro de Coordinación de Rescate Marítimo, 24 horas.",
+   "fr": "Sur les sentiers, appelez le 999 ou, depuis un mobile, le 112. Le numéro pour la mer est celui du centre de coordination du sauvetage maritime, 24 heures."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/hong-kong/getting-help",
+   "https://travel.gc.ca/destinations/hong-kong",
+   "https://hkfsd.gov.hk/eng/cep_edu/emergency/mountain_act/safety_hints_mountain.html",
+   "https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_gac/cou_wha_whe_sat.html",
+   "https://www.mardep.gov.hk/en/public-services/port-services/search-and-rescue/index.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "IN": {
+  "pais": "Índia",
+  "policia": "112 / 100",
+  "ambulancia": "112 / 102",
+  "bombeiros": "112 / 101",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "1554",
+  "obs": {
+   "pt": "O 112 atende em inglês, hindi e outros idiomas. Em partes do sul, a ambulância também atende no 108.",
+   "en": "112 answers in English, Hindi and other languages. In parts of the south, the ambulance also answers on 108.",
+   "es": "El 112 atiende en inglés, hindi y otros idiomas. En partes del sur, la ambulancia también atiende en el 108.",
+   "fr": "Le 112 répond en anglais, en hindi et dans d’autres langues. Dans certaines régions du sud, l’ambulance répond aussi au 108."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/india/getting-help",
+   "https://travel.gc.ca/destinations/india",
+   "https://travel.state.gov/en/international-travel/travel-advisories/india.html",
+   "https://www.smartraveller.gov.au/destinations/asia/india",
+   "https://indiancoastguard.gov.in/sites/default/files/202309180601580700580SAFEWATERSAUG2023.pdf"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "ID": {
+  "pais": "Indonésia",
+  "policia": "110",
+  "ambulancia": "119 / 118",
+  "bombeiros": "113 / 112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "115",
+  "obs": {
+   "pt": "As fontes oficiais divergem: para ambulância, os EUA citam também o 113, que o governo da Indonésia indica para bombeiros. O 115 é a agência de busca e resgate, Basarnas.",
+   "en": "Official sources differ: for ambulance, the US also lists 113, which the Indonesian government gives for firefighters. 115 is the search and rescue agency, Basarnas.",
+   "es": "Las fuentes oficiales difieren: para ambulancia, EE. UU. cita también el 113, que el gobierno de Indonesia indica para bomberos. El 115 es la agencia de búsqueda y rescate, Basarnas.",
+   "fr": "Les sources officielles divergent : pour l’ambulance, les États-Unis citent aussi le 113, que le gouvernement indonésien attribue aux pompiers. Le 115 est l’agence de recherche et sauvetage, Basarnas."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/indonesia/getting-help",
+   "https://www.smartraveller.gov.au/destinations/asia/indonesia",
+   "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+   "https://travel.gc.ca/destinations/indonesia",
+   "https://indonesiabaik.id/infografis/nomor-telepon-darurat-saat-kondisi-gawat",
+   "https://katadata.co.id/lifestyle/varia/6aebb816dc64c/daftar-nomor-darurat-indonesia-yang-bisa-dihubungi-saat-siaga-darurat"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "IR": {
+  "pais": "Irã",
+  "policia": "110",
+  "ambulancia": "115",
+  "bombeiros": "125",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/iran/getting-help",
+   "https://travel.gc.ca/destinations/iran",
+   "https://www.smartraveller.gov.au/destinations/middle-east/iran"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "IQ": {
+  "pais": "Iraque",
+  "policia": "911 / 104",
+  "ambulancia": "122 / 911",
+  "bombeiros": "115 / 911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 911 atende em árabe, curdo, inglês, persa e turco. As ambulâncias podem ter pouco equipamento.",
+   "en": "911 answers in Arabic, Kurdish, English, Persian and Turkish. Ambulances may have little equipment.",
+   "es": "El 911 atiende en árabe, kurdo, inglés, persa y turco. Las ambulancias pueden tener poco equipo.",
+   "fr": "Le 911 répond en arabe, en kurde, en anglais, en persan et en turc. Les ambulances peuvent être peu équipées."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/iraq/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/iraq.html",
+   "https://ina.iq/eng/37665-interior-ministry-911-receives-calls-in-5-languages.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "IL": {
+  "pais": "Israel",
+  "policia": "100",
+  "ambulancia": "101",
+  "bombeiros": "102",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/israel/getting-help",
+   "https://travel.gc.ca/destinations/israel-the-west-bank-and-the-gaza-strip"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "PS": {
+  "pais": "Palestina",
+  "policia": "100",
+  "ambulancia": "101",
+  "bombeiros": "102",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "As fontes não separam a Cisjordânia de Gaza.",
+   "en": "The sources do not separate the West Bank from Gaza.",
+   "es": "Las fuentes no separan Cisjordania de Gaza.",
+   "fr": "Les sources ne distinguent pas la Cisjordanie de Gaza."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/palestine/getting-help",
+   "https://travel.gc.ca/destinations/israel-the-west-bank-and-the-gaza-strip"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "JP": {
+  "pais": "Japão",
+  "policia": "110",
+  "ambulancia": "119",
+  "bombeiros": "119",
+  "geral": null,
+  "resgate_montanha": "110 / 119",
+  "resgate_mar": "118",
+  "obs": {
+   "pt": "Na montanha, ligue para a polícia ou para os bombeiros; no mar, para a Guarda Costeira.",
+   "en": "In the mountains, call the police or the fire service; at sea, the Coast Guard.",
+   "es": "En la montaña, llame a la policía o a los bomberos; en el mar, a la Guardia Costera.",
+   "fr": "En montagne, appelez la police ou les pompiers ; en mer, les garde-côtes."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/japan/getting-help",
+   "https://travel.gc.ca/destinations/japan",
+   "https://www.fujisan-climb.jp/en/in-case-of-emergency/",
+   "https://www.kaiho.mlit.go.jp/e/mission/saving_lives.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "JO": {
+  "pais": "Jordânia",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/jordan/getting-help",
+   "https://travel.gc.ca/destinations/jordan"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "KZ": {
+  "pais": "Cazaquistão",
+  "policia": "102",
+  "ambulancia": "103",
+  "bombeiros": "101",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/kazakhstan/getting-help",
+   "https://travel.gc.ca/destinations/kazakhstan",
+   "https://travel.state.gov/en/international-travel/travel-advisories/kazakhstan.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "KW": {
+  "pais": "Kuwait",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/kuwait/getting-help",
+   "https://travel.gc.ca/destinations/kuwait"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "KG": {
+  "pais": "Quirguistão",
+  "policia": "102",
+  "ambulancia": "103",
+  "bombeiros": "101",
+  "geral": "112",
+  "resgate_montanha": "112",
+  "resgate_mar": null,
+  "obs": {
+   "pt": "A polícia turística da região de Issyk-Kul atende em inglês e russo: +996 705 00 91 02.",
+   "en": "The tourist police in the Issyk-Kul region answer in English and Russian: +996 705 00 91 02.",
+   "es": "La policía turística de la región de Issyk-Kul atiende en inglés y ruso: +996 705 00 91 02.",
+   "fr": "La police touristique de la région d’Issyk-Koul répond en anglais et en russe : +996 705 00 91 02."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/getting-help",
+   "https://travel.gc.ca/destinations/kyrgyzstan",
+   "https://www.24.kg/proisshestvija/379886_pohod_vgoryi_edva_nezakonchilsya_bedoy_turista_evakuirovali_shijinyi_ratseka/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "LA": {
+  "pais": "Laos",
+  "policia": "1191",
+  "ambulancia": "1195",
+  "bombeiros": "1190",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Há poucas ambulâncias; um táxi até o hospital pode ser mais rápido. Listas antigas trazem os números sem o 1 inicial.",
+   "en": "Ambulances are scarce; a taxi to the hospital may be faster. Older lists show the numbers without the leading 1.",
+   "es": "Hay pocas ambulancias; un taxi al hospital puede ser más rápido. Las listas antiguas muestran los números sin el 1 inicial.",
+   "fr": "Les ambulances sont rares ; un taxi jusqu’à l’hôpital peut être plus rapide. D’anciennes listes donnent les numéros sans le 1 initial."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/laos/getting-help",
+   "https://travel.gc.ca/destinations/laos",
+   "https://travel.state.gov/en/international-travel/travel-advisories/laos.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "LB": {
+  "pais": "Líbano",
+  "policia": "112",
+  "ambulancia": "140",
+  "bombeiros": "175",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 140 é a Cruz Vermelha Libanesa. Para incêndio, os EUA indicam o 112. A ambulância pode demorar.",
+   "en": "140 is the Lebanese Red Cross. For fire, the US lists 112. Ambulances may be slow.",
+   "es": "El 140 es la Cruz Roja Libanesa. Para incendios, EE. UU. indica el 112. La ambulancia puede tardar.",
+   "fr": "Le 140 est la Croix-Rouge libanaise. Pour un incendie, les États-Unis indiquent le 112. L’ambulance peut tarder."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/lebanon/getting-help",
+   "https://travel.gc.ca/destinations/lebanon",
+   "https://travel.state.gov/en/international-travel/travel-advisories/lebanon.html",
+   "https://um.dk/libanon/en/travel-and-residence/emergencys/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MO": {
+  "pais": "Macau",
+  "policia": "999",
+  "ambulancia": "999",
+  "bombeiros": "999",
+  "geral": "999",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O governo da Austrália diz que o 110 e o 112 também atendem todas as emergências.",
+   "en": "The Australian government says 110 and 112 also answer all emergencies.",
+   "es": "El gobierno de Australia dice que el 110 y el 112 también atienden todas las emergencias.",
+   "fr": "Le gouvernement australien indique que le 110 et le 112 répondent aussi à toutes les urgences."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/macao/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/macau.html",
+   "https://www.smartraveller.gov.au/destinations/asia/macau"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MY": {
+  "pais": "Malásia",
+  "policia": "999",
+  "ambulancia": "999",
+  "bombeiros": "999",
+  "geral": "999",
+  "resgate_montanha": null,
+  "resgate_mar": "999",
+  "obs": {
+   "pt": "O governo britânico indica também o 994 para bombeiros e o 112 para ambulância pelo celular.",
+   "en": "The UK government also lists 994 for the fire service and 112 for an ambulance from a mobile.",
+   "es": "El gobierno británico indica también el 994 para bomberos y el 112 para ambulancia desde el móvil.",
+   "fr": "Le gouvernement britannique indique aussi le 994 pour les pompiers et le 112 pour une ambulance depuis un mobile."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/malaysia/getting-help",
+   "https://travel.gc.ca/destinations/malaysia",
+   "https://travel.state.gov/en/international-travel/travel-advisories/malaysia.html",
+   "https://www.civildefence.gov.my/999-emergency-services/?lang=en",
+   "https://bernama.com/en/general/news.php?id=2257037"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MV": {
+  "pais": "Maldivas",
+  "policia": "911 / 119",
+  "ambulancia": "911 / 102",
+  "bombeiros": "911 / 118",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": "911",
+  "obs": {
+   "pt": "O 911 é o número único desde novembro de 2024. As fontes divergem: Reino Unido e Canadá ainda listam os números antigos, e os EUA indicam o 112 para ambulância. Fora de Malé e Hulhumalé, a ambulância é pouco confiável.",
+   "en": "911 has been the single number since November 2024. Sources differ: the UK and Canada still list the old numbers, and the US gives 112 for ambulance. Outside Malé and Hulhumalé, ambulances are unreliable.",
+   "es": "El 911 es el número único desde noviembre de 2024. Las fuentes difieren: el Reino Unido y Canadá aún listan los números antiguos, y EE. UU. indica el 112 para ambulancia. Fuera de Malé y Hulhumalé, la ambulancia es poco fiable.",
+   "fr": "Le 911 est le numéro unique depuis novembre 2024. Les sources divergent : le Royaume-Uni et le Canada donnent encore les anciens numéros, et les États-Unis indiquent le 112 pour l’ambulance. Hors de Malé et Hulhumalé, l’ambulance est peu fiable."
+  },
+  "fontes": [
+   "https://www.police.gov.mv/important-contacts",
+   "https://edition.mv/uk/37502",
+   "https://www.smartraveller.gov.au/destinations/asia/maldives",
+   "https://www.gov.uk/foreign-travel-advice/maldives/getting-help",
+   "https://travel.gc.ca/destinations/maldives",
+   "https://travel.state.gov/en/international-travel/travel-advisories/maldives.html",
+   "https://raajje.mv/82681",
+   "https://avas.mv/en/46451"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MN": {
+  "pais": "Mongólia",
+  "policia": "102",
+  "ambulancia": "103",
+  "bombeiros": "101",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Os atendentes em geral não falam inglês. O 105 é a linha de resposta a emergências.",
+   "en": "Responders usually do not speak English. 105 is the emergency response line.",
+   "es": "Los operadores por lo general no hablan inglés. El 105 es la línea de respuesta a emergencias.",
+   "fr": "Les secours ne parlent généralement pas anglais. Le 105 est la ligne d’intervention d’urgence."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/mongolia/getting-help",
+   "https://travel.gc.ca/destinations/mongolia",
+   "https://travel.state.gov/en/international-travel/travel-advisories/mongolia.html",
+   "https://crc.gov.mn/list/harilcaa-holboony-jlchilgee/en?show=196"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MM": {
+  "pais": "Mianmar",
+  "policia": "199",
+  "ambulancia": "192",
+  "bombeiros": "191",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/myanmar/getting-help",
+   "https://travel.gc.ca/destinations/myanmar",
+   "https://www.smartraveller.gov.au/destinations/asia/myanmar"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "NP": {
+  "pais": "Nepal",
+  "policia": "100",
+  "ambulancia": "102",
+  "bombeiros": "101",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "A polícia turística atende em inglês no 1144. As fontes não trazem número público de resgate de montanha: combine antes com a agência de trekking e o seguro.",
+   "en": "The tourist police answer in English on 1144. The sources give no public mountain rescue number: arrange it beforehand with your trekking agency and insurer.",
+   "es": "La policía turística atiende en inglés en el 1144. Las fuentes no dan un número público de rescate de montaña: acuérdelo antes con la agencia de trekking y el seguro.",
+   "fr": "La police touristique répond en anglais au 1144. Les sources ne donnent pas de numéro public de secours en montagne : prévoyez-le avant avec l’agence de trekking et l’assurance."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/nepal/getting-help",
+   "https://travel.gc.ca/destinations/nepal",
+   "https://travel.state.gov/en/international-travel/travel-advisories/nepal.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "KP": {
+  "pais": "Coreia do Norte",
+  "policia": null,
+  "ambulancia": null,
+  "bombeiros": null,
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Não há número centralizado de emergência, segundo o governo do Canadá. Peça ao guia ou ao hotel os contatos da polícia e do hospital.",
+   "en": "There is no centralised emergency number, according to the Canadian government. Ask your guide or hotel for police and hospital contacts.",
+   "es": "No hay un número centralizado de emergencia, según el gobierno de Canadá. Pida al guía o al hotel los contactos de la policía y del hospital.",
+   "fr": "Il n’existe pas de numéro d’urgence centralisé, selon le gouvernement canadien. Demandez au guide ou à l’hôtel les contacts de la police et de l’hôpital."
+  },
+  "fontes": [
+   "https://travel.gc.ca/destinations/north-korea"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "OM": {
+  "pais": "Omã",
+  "policia": "9999",
+  "ambulancia": "9999",
+  "bombeiros": "9999",
+  "geral": "9999",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/oman/getting-help",
+   "https://travel.gc.ca/destinations/oman",
+   "https://www.smartraveller.gov.au/destinations/middle-east/oman"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "PK": {
+  "pais": "Paquistão",
+  "policia": "15",
+  "ambulancia": "1122 / 115",
+  "bombeiros": "1122 / 16",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O serviço de ambulância falta ou é pouco confiável em muitas áreas.",
+   "en": "Ambulance service is absent or unreliable in many areas.",
+   "es": "El servicio de ambulancia falta o es poco fiable en muchas zonas.",
+   "fr": "Le service d’ambulance est absent ou peu fiable dans de nombreuses zones."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/pakistan/getting-help",
+   "https://travel.gc.ca/destinations/pakistan",
+   "https://travel.state.gov/en/international-travel/travel-advisories/pakistan.html",
+   "https://www.smartraveller.gov.au/destinations/asia/pakistan"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "PH": {
+  "pais": "Filipinas",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 911 é gratuito e funciona 24 horas.",
+   "en": "911 is free and works 24 hours.",
+   "es": "El 911 es gratuito y funciona las 24 horas.",
+   "fr": "Le 911 est gratuit et fonctionne 24 heures par jour."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/philippines/getting-help",
+   "https://travel.gc.ca/destinations/philippines",
+   "https://calabarzon.dilg.gov.ph/one-number-for-all-emergencies-unified-911-to-launch-nationwide/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "QA": {
+  "pais": "Catar",
+  "policia": "999",
+  "ambulancia": "999",
+  "bombeiros": "999",
+  "geral": "999",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/qatar/getting-help",
+   "https://travel.gc.ca/destinations/qatar"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SA": {
+  "pais": "Arábia Saudita",
+  "policia": "911 / 999",
+  "ambulancia": "911 / 997",
+  "bombeiros": "911 / 998",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": "911 / 994",
+  "obs": {
+   "pt": "Sem chip saudita, ligue 112. No mar, use o 911 nas regiões de Meca, Medina e Leste e o 994 nas demais.",
+   "en": "Without a Saudi SIM card, call 112. At sea, use 911 in the Makkah, Madinah and Eastern regions and 994 elsewhere.",
+   "es": "Sin tarjeta SIM saudí, llame al 112. En el mar, use el 911 en las regiones de La Meca, Medina y Oriental y el 994 en las demás.",
+   "fr": "Sans carte SIM saoudienne, appelez le 112. En mer, utilisez le 911 dans les régions de La Mecque, de Médine et de l’Est, et le 994 ailleurs."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/saudi-arabia/getting-help",
+   "https://travel.gc.ca/destinations/saudi-arabia",
+   "https://travel.state.gov/en/international-travel/travel-advisories/saudi-arabia.html",
+   "https://www.cst.gov.sa/en/about/Numbering",
+   "https://saudigazette.com.sa/article/665962/saudi-arabia/border-guard-rescues-citizen-after-boat-breaks-down-at-sea"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SG": {
+  "pais": "Singapura",
+  "policia": "999",
+  "ambulancia": "995",
+  "bombeiros": "995",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "+65 6226 5539",
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/singapore/getting-help",
+   "https://travel.gc.ca/destinations/singapore",
+   "https://www.mpa.gov.sg/port-marine-ops/port-safety-security/search-rescue"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "KR": {
+  "pais": "Coreia do Sul",
+  "policia": "112",
+  "ambulancia": "119",
+  "bombeiros": "119",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "119",
+  "obs": {
+   "pt": "Há serviço de intérprete para inglês. O 1330 é a linha de apoio ao turista, em vários idiomas.",
+   "en": "An English interpretation service is available. 1330 is the travel helpline, in several languages.",
+   "es": "Hay servicio de intérprete para inglés. El 1330 es la línea de ayuda al turista, en varios idiomas.",
+   "fr": "Un service d’interprétation en anglais est disponible. Le 1330 est la ligne d’aide aux touristes, en plusieurs langues."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/south-korea/getting-help",
+   "https://travel.gc.ca/destinations/south-korea",
+   "https://aim.koca.go.kr/eaipPub/Package/2025-03-06/html/eAIP/KR-GEN-3.6-en-GB.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "LK": {
+  "pais": "Sri Lanka",
+  "policia": "119 / 118",
+  "ambulancia": "1990 / +94 11 269 1111",
+  "bombeiros": "110",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 1990 é gratuito e cobre todos os distritos; o número fixo é de Colombo. As fontes divergem sobre os bombeiros: o Reino Unido indica o 111, mas Canadá e Austrália indicam o 110.",
+   "en": "1990 is free and covers all districts; the landline is in Colombo. Sources differ on the fire service: the UK lists 111, but Canada and Australia list 110.",
+   "es": "El 1990 es gratuito y cubre todos los distritos; el número fijo es de Colombo. Las fuentes difieren sobre los bomberos: el Reino Unido indica el 111, pero Canadá y Australia indican el 110.",
+   "fr": "Le 1990 est gratuit et couvre tous les districts ; le numéro fixe est à Colombo. Les sources divergent sur les pompiers : le Royaume-Uni indique le 111, mais le Canada et l’Australie indiquent le 110."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/sri-lanka/getting-help",
+   "https://travel.gc.ca/destinations/sri-lanka",
+   "https://travel.state.gov/en/international-travel/travel-advisories/sri-lanka.html",
+   "https://www.smartraveller.gov.au/destinations/asia/sri-lanka",
+   "https://www.1990.lk/faq/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SY": {
+  "pais": "Síria",
+  "policia": "112",
+  "ambulancia": "110",
+  "bombeiros": "113",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Os serviços podem ser limitados por causa do conflito, e os atendentes em geral não falam inglês.",
+   "en": "Services may be limited because of the conflict, and operators usually do not speak English.",
+   "es": "Los servicios pueden ser limitados a causa del conflicto, y los operadores por lo general no hablan inglés.",
+   "fr": "Les services peuvent être limités à cause du conflit, et les opérateurs ne parlent généralement pas anglais."
+  },
+  "fontes": [
+   "https://travel.gc.ca/destinations/syria",
+   "https://www.smartraveller.gov.au/destinations/middle-east/syria",
+   "https://travel.state.gov/en/international-travel/travel-advisories/syria.html",
+   "https://sana.sy/locals/2450356/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "TW": {
+  "pais": "Taiwan",
+  "policia": "110",
+  "ambulancia": "119",
+  "bombeiros": "119",
+  "geral": null,
+  "resgate_montanha": "119",
+  "resgate_mar": "118",
+  "obs": {
+   "pt": "Na montanha, sem sinal da sua operadora, o 112 tenta usar a rede de outra.",
+   "en": "In the mountains, with no signal from your carrier, 112 tries to use another network.",
+   "es": "En la montaña, sin señal de su operador, el 112 intenta usar la red de otro.",
+   "fr": "En montagne, sans signal de votre opérateur, le 112 tente d’utiliser un autre réseau."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/taiwan/getting-help",
+   "https://travel.gc.ca/destinations/taiwan",
+   "https://travel.state.gov/en/international-travel/travel-advisories/taiwan.html",
+   "https://english.taichung.gov.tw/2371185/post"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "TJ": {
+  "pais": "Tajiquistão",
+  "policia": "102 / 02",
+  "ambulancia": "103 / 03",
+  "bombeiros": "101 / 01",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Do celular, use os números de três dígitos; do fixo, os de dois. Os atendentes não falam inglês, e fora de Duchambe a ambulância é pouco confiável.",
+   "en": "From a mobile, use the three-digit numbers; from a landline, the two-digit ones. Operators do not speak English, and outside Dushanbe ambulances are unreliable.",
+   "es": "Desde el móvil, use los números de tres dígitos; desde un fijo, los de dos. Los operadores no hablan inglés, y fuera de Dusambé la ambulancia es poco fiable.",
+   "fr": "Depuis un mobile, utilisez les numéros à trois chiffres ; depuis un fixe, ceux à deux. Les opérateurs ne parlent pas anglais et, hors de Douchanbé, l’ambulance est peu fiable."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/tajikistan/getting-help",
+   "https://travel.gc.ca/destinations/tajikistan",
+   "https://travel.state.gov/en/international-travel/travel-advisories/tajikistan.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "TH": {
+  "pais": "Tailândia",
+  "policia": "191",
+  "ambulancia": "1669",
+  "bombeiros": "199",
+  "geral": "191",
+  "resgate_montanha": null,
+  "resgate_mar": "1199",
+  "obs": {
+   "pt": "A polícia turística atende no 1155.",
+   "en": "The tourist police answer on 1155.",
+   "es": "La policía turística atiende en el 1155.",
+   "fr": "La police touristique répond au 1155."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/thailand/getting-help",
+   "https://travel.gc.ca/destinations/thailand",
+   "https://thailand.go.th/event-detail/003_003",
+   "https://thailand.go.th/issue-focus-detail/003_004"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "TL": {
+  "pais": "Timor-Leste",
+  "policia": "112 / +670 331 1380",
+  "ambulancia": "110 / +670 331 1044",
+  "bombeiros": "115 / +670 331 0340",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Os números de emergência não são confiáveis, segundo o governo britânico: tente também o fixo.",
+   "en": "Emergency numbers are unreliable, according to the UK government: also try the landline.",
+   "es": "Los números de emergencia no son fiables, según el gobierno británico: pruebe también el fijo.",
+   "fr": "Les numéros d’urgence ne sont pas fiables, selon le gouvernement britannique : essayez aussi le fixe."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/timor-leste/getting-help",
+   "https://travel.gc.ca/destinations/timor-leste-east-timor",
+   "https://travel.state.gov/en/international-travel/travel-advisories/timor-leste.html",
+   "https://www.smartraveller.gov.au/destinations/asia/timor-leste"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "TR": {
+  "pais": "Turquia",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "112 / 158",
+  "obs": {
+   "pt": "O 112 reúne polícia, ambulância, bombeiros, guarda costeira e defesa civil em todo o país.",
+   "en": "112 brings together police, ambulance, fire, coast guard and civil protection nationwide.",
+   "es": "El 112 reúne policía, ambulancia, bomberos, guardia costera y protección civil en todo el país.",
+   "fr": "Le 112 regroupe police, ambulance, pompiers, garde-côtes et protection civile dans tout le pays."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/turkey/getting-help",
+   "https://travel.gc.ca/destinations/turkiye",
+   "https://www.112.gov.tr/kurumlar/112.gov.tr/IcSite/aksaray/Tanitim/AcilDurumKlavuzu.pdf",
+   "https://www.hurriyet.com.tr/gundem/tum-acil-numaralar-112de-toplandi-41914102",
+   "https://en.goc.gov.tr/kurumlar/en.goc/Brosurler/8_acil_durumlar_ENG-2.pdf"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "TM": {
+  "pais": "Turcomenistão",
+  "policia": "02 / 002",
+  "ambulancia": "03 / 003",
+  "bombeiros": "01 / 001",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Do fixo, use os números de dois dígitos; do celular, os de três.",
+   "en": "From a landline, use the two-digit numbers; from a mobile, the three-digit ones.",
+   "es": "Desde un fijo, use los números de dos dígitos; desde el móvil, los de tres.",
+   "fr": "Depuis un fixe, utilisez les numéros à deux chiffres ; depuis un mobile, ceux à trois."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/turkmenistan/getting-help",
+   "https://travel.gc.ca/destinations/turkmenistan"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "AE": {
+  "pais": "Emirados Árabes Unidos",
+  "policia": "999",
+  "ambulancia": "998",
+  "bombeiros": "997",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "996",
+  "obs": {
+   "pt": "O 995 é a linha de busca e resgate. Em acidente no mar fora de Abu Dhabi e Dubai, o governo manda ligar para o 999.",
+   "en": "995 is the search and rescue line. For an accident at sea outside Abu Dhabi and Dubai, the government says to call 999.",
+   "es": "El 995 es la línea de búsqueda y rescate. En un accidente en el mar fuera de Abu Dabi y Dubái, el gobierno indica llamar al 999.",
+   "fr": "Le 995 est la ligne de recherche et sauvetage. Pour un accident en mer hors d’Abou Dhabi et de Dubaï, le gouvernement demande d’appeler le 999."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/getting-help",
+   "https://travel.gc.ca/destinations/united-arab-emirates",
+   "https://u.ae/en/information-and-services/justice-safety-and-the-law/handling-emergencies/important-phone-numbers-",
+   "https://u.ae/en/information-and-services/justice-safety-and-the-law/handling-emergencies/in-case-of-a-marine-accident--"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "UZ": {
+  "pais": "Uzbequistão",
+  "policia": "102",
+  "ambulancia": "103",
+  "bombeiros": "101",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 112 é o número único mais novo, e os antigos continuam valendo. O 1173 é a linha de apoio ao turista, com atendimento em inglês.",
+   "en": "112 is the newer single number, and the old ones still work. 1173 is the tourist helpline, answered in English.",
+   "es": "El 112 es el número único más nuevo, y los antiguos siguen funcionando. El 1173 es la línea de ayuda al turista, con atención en inglés.",
+   "fr": "Le 112 est le numéro unique plus récent, et les anciens fonctionnent toujours. Le 1173 est la ligne d’aide aux touristes, avec réponse en anglais."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/uzbekistan/getting-help",
+   "https://travel.gc.ca/destinations/uzbekistan",
+   "https://travel.state.gov/en/international-travel/travel-advisories/uzbekistan.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "VN": {
+  "pais": "Vietnã",
+  "policia": "113",
+  "ambulancia": "115",
+  "bombeiros": "114",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "+84 24 3768 3050",
+  "obs": {
+   "pt": "O atendimento é só em vietnamita: peça ajuda a alguém que fale a língua. O 112 é a linha nacional de busca e resgate.",
+   "en": "Calls are answered only in Vietnamese: ask someone who speaks it to help. 112 is the national search and rescue line.",
+   "es": "Solo se atiende en vietnamita: pida ayuda a alguien que hable el idioma. El 112 es la línea nacional de búsqueda y rescate.",
+   "fr": "On répond uniquement en vietnamien : demandez l’aide de quelqu’un qui parle la langue. Le 112 est la ligne nationale de recherche et sauvetage."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/vietnam/getting-help",
+   "https://travel.gc.ca/destinations/vietnam",
+   "https://travel.state.gov/en/international-travel/travel-advisories/vietnam.html",
+   "https://vmrcc.gov.vn/en/contact-us"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "YE": {
+  "pais": "Iêmen",
+  "policia": "199 / 194",
+  "ambulancia": null,
+  "bombeiros": "191",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "As fontes oficiais divergem sobre a ambulância: Reino Unido e Austrália indicam o 191; os EUA, o 199. Com o conflito, o socorro pode não vir, e os atendentes podem não falar inglês.",
+   "en": "Official sources differ on the ambulance: the UK and Australia list 191; the US, 199. Because of the conflict, help may not come, and operators may not speak English.",
+   "es": "Las fuentes oficiales difieren sobre la ambulancia: el Reino Unido y Australia indican el 191; EE. UU., el 199. Por el conflicto, la ayuda puede no llegar, y los operadores pueden no hablar inglés.",
+   "fr": "Les sources officielles divergent sur l’ambulance : le Royaume-Uni et l’Australie indiquent le 191 ; les États-Unis, le 199. À cause du conflit, les secours peuvent ne pas venir, et les opérateurs peuvent ne pas parler anglais."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/yemen/getting-help",
+   "https://www.gov.uk/foreign-travel-advice/yemen/health",
+   "https://travel.state.gov/en/international-travel/travel-advisories/yemen.html",
+   "https://travel.gc.ca/destinations/yemen",
+   "https://www.smartraveller.gov.au/destinations/middle-east/yemen"
+  ],
+  "conferido": "2026-12-23"
+ }
+}
