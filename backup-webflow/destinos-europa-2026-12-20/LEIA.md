@@ -487,3 +487,33 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e177 · Parque Nacional Glacier (US), 2026-12-23
 - Item `6b2c0970b49a1f0c2345d77d`, slug `glacier-national-park-montana`, fila `e177-glacier.json`, alerta `us`, atlas-rascunho. Foto `Grinnell Glacier Overlook at Glacier National Park, MT (DSC 0597).jpg`, Trougnouf (Benoit Brummer), CC BY 4.0; chave `Grinnell_Glacier_Overlook_at_Glacier_National_Park__MT__DSC_-7aa89b71`.
+
+## e178 · Ladakh (IN), 2026-12-23
+- Item `6b2c117db61fe18b9a608ace`, slug `ladakh`, fila `e178-ladakh.json`, alerta `in`, atlas-rascunho. Foto `Pangong Lake, Ladakh, India 05.jpg`, Geet Arts, CC BY-SA 4.0; chave `Pangong_Lake__Ladakh__India_05-b29c844e`.
+
+## e179 · Montanhas Simien (ET), 2026-12-23
+- Item `6b2c117db61fe18b9a608ad3`, slug `simien-mountains`, fila `e179-simien.json`, alerta `et`, atlas-rascunho. Foto `Simien Mountains Landscape, Ethiopia (2462794039).jpg`, A. Davey, CC BY 2.0; chave `Simien_Mountains_Landscape__Ethiopia__2462794039_-30eb4750`.
+
+## e180 · Vulcão Cotopaxi (EC), 2026-12-23
+- Item `6b2c117db61fe18b9a608ad8`, slug `cotopaxi-volcano`, fila `e180-cotopaxi.json`, alerta `ec`, atlas-rascunho. Foto `Cotopaxi National Park Cotopaxi seen from the trail around Laguna de Limpiopungo 02.jpg`, Ymblanter, CC BY-SA 4.0; chave `Cotopaxi_National_Park_Cotopaxi_seen_from_the_trail_around_L-e746afdd`.
+
+## e181 · Merzouga e Erg Chebbi (MA), 2026-12-23
+- Item `6b2c117db61fe18b9a608add`, slug `merzouga-erg-chebbi`, fila `e181-merzouga.json`, alerta `ma`, atlas-rascunho. Foto `Erg Chebbi sunset.jpg`, Thomas Fuhrmann, CC BY-SA 4.0; chave `Erg_Chebbi_sunset-78397d0b`.
+
+## e182 · Ben Nevis (GB), 2026-12-23
+- Item `6b2c117db61fe18b9a608ae2`, slug `ben-nevis`, fila `e182-ben-nevis.json`, alerta `gb`, atlas-rascunho. Foto `North face of Ben Nevis.jpg`, Corrie camper, CC BY-SA 4.0; chave `North_face_of_Ben_Nevis-e58b35bf`.
+
+## e183 · Parque Nacional Jasper (CA), 2026-12-23
+- Item `6b2c117db61fe18b9a608ae7`, slug `jasper-national-park`, fila `e183-jasper.json`, alerta `ca`, atlas-rascunho. Foto `Spirit Island on Maligne Lake1.jpg`, Bernd Thaller, CC BY 2.0; chave `Spirit_Island_on_Maligne_Lake1-2b4b58b8`.
+
+## e184 · Meteora (GR), 2026-12-23
+- Item `6b2c117db61fe18b9a608aec`, slug `meteora`, fila `e184-meteora.json`, alerta `gr`, atlas-rascunho. Foto `Roussanou Monastery, Meteora.jpg`, Bernard Gagnon, CC BY-SA 4.0; chave `Roussanou_Monastery__Meteora-911289a6`.
+
+## e185 · Socotra (YE), 2026-12-23
+- Item `6b2c117db61fe18b9a608af1`, slug `socotra`, fila `e185-socotra.json`, alerta `ye`, atlas-rascunho. Foto `Dragon blood tree forest, Socotra, Yemen.jpg`, Valerian Guillot, CC BY 2.0; chave `Dragon_blood_tree_forest__Socotra__Yemen-9bfa6220`.
+
+## e186 · Cânion do Colca (PE), 2026-12-23
+- Item `6b2c117db61fe18b9a608af6`, slug `colca-canyon`, fila `e186-colca.json`, alerta `pe`, atlas-rascunho. Foto `205 - Vallée de Colca - Panorama - Juin 2010 - 10.jpg`, Martin St-Amant (S23678), CC BY-SA 3.0; chave `205_-_Vall_e_de_Colca_-_Panorama_-_Juin_2010_-_10-144a2673`.
+
+## e187 · Macau (MO), 2026-12-23
+- Item `6b2c117db61fe18b9a608afb`, slug `macau`, fila `e187-macau.json`, alerta `mo`, atlas-rascunho. Foto `Restos de la Catedral de San Pablo, Macao, 2013-08-08, DD 02.jpg`, Diego Delso, CC BY-SA 3.0; chave `Restos_de_la_Catedral_de_San_Pablo__Macao__2013-08-08__DD_02-e05be17c`.
