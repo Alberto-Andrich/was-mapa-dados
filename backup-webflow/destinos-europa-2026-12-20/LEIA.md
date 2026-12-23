@@ -328,3 +328,9 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e122 · Lago Inle (MM), 2026-12-23
 - Item `6b2bdbd1c5ca0356b9ab5d72`, slug `inle-lake`, fila `e122-mianmar.json`, alerta `mm`, atlas-rascunho. Foto `Inle-See-In_Dein-58-Pagodenwald-gje.jpg`, Gerd Eichmann, CC BY-SA 4.0; chave `Inle-See-In_Dein-58-Pagodenwald-gje-aa99de35`.
+
+## e107 · Seoraksan (KR), 2026-12-23
+- Item `6b2be0deba7776f0c6c7ba55`, slug `seoraksan-national-park`, fila `e107-coreia-do-sul.json`, alerta `kr`, atlas-rascunho. Foto `Seoraksan_National_Park_panorama_3.jpg`, kallerna, CC BY-SA 4.0; chave `Seoraksan_National_Park_panorama_3-ac1ba8c1`.
+
+## e108 · Garganta de Taroko (TW), 2026-12-23
+- Item `6b2be0deba7776f0c6c7ba5a`, slug `taroko-gorge`, fila `e108-taiwan.json`, alerta `tw`, atlas-rascunho. Foto `20190417_Taroko_Gorge-23.jpg`, Balon Greyjoy, CC0; chave `20190417_Taroko_Gorge-23-d7bafa46`.
