@@ -1,53 +1,11 @@
 {
  "b116be9160": {
   "termo": "Amboseli National Park Kilimanjaro",
-  "candidatas": [
-   {
-    "titulo": "File:Kilimanjaro from Amboseli.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kilimanjaro_from_Amboseli.jpg/1920px-Kilimanjaro_from_Amboseli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Sergey Pesterev",
-    "w": 3043,
-    "h": 2036
-   },
-   {
-    "titulo": "File:Amboseli National Park and Mt. Kilimanjaro.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Amboseli_National_Park_and_Mt._Kilimanjaro.jpg/1920px-Amboseli_National_Park_and_Mt._Kilimanjaro.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Amboseli_National_Park_and_Mt._Kilimanjaro.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Ninaras",
-    "w": 5860,
-    "h": 3907
-   },
-   {
-    "titulo": "File:Elephants Kili 2.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/5/52/Elephants_Kili_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Elephants_Kili_2.jpg",
-    "lic": "CC BY-SA 2.5",
-    "autor": "M. Disdero",
-    "w": 1600,
-    "h": 1200
-   },
-   {
-    "titulo": "File:Kilimanjaro from Amboseli National Park.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/4/46/Kilimanjaro_from_Amboseli_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli_National_Park.jpg",
-    "lic": "CC BY 2.0",
-    "autor": "Ninara",
-    "w": 1400,
-    "h": 773
-   }
-  ],
-  "recusadas": [
-   [
-    "File:Elephants at Amboseli national park against Mount Kilimanjaro.jpg",
-    "largura 800"
-   ]
-  ]
+  "candidatas": [],
+  "recusadas": []
  },
  "8cb060c64d": {
-  "termo": "bleached coral Great Barrier Reef",
+  "termo": "coral bleaching",
   "candidatas": [],
   "recusadas": []
  },
@@ -193,8 +151,66 @@
  },
  "98fc9243c5": {
   "termo": "Mount Everest west ridge",
-  "candidatas": [],
-  "recusadas": []
+  "candidatas": [
+   {
+    "titulo": "File:Everest West Ridge, Mount Everest, Himalayas.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Everest_West_Ridge,_Mount_Everest,_Himalayas.jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Vyacheslav Argenberg",
+    "w": 3409,
+    "h": 2688
+   },
+   {
+    "titulo": "File:Hillary Step near Everest top (retouched).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Hillary_Step_near_Everest_top_%28retouched%29.jpg/1920px-Hillary_Step_near_Everest_top_%28retouched%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Hillary_Step_near_Everest_top_(retouched).jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Debasish biswas kolkata Derivative work MagentaGreen",
+    "w": 2816,
+    "h": 2112
+   },
+   {
+    "titulo": "File:Mount Everest, the reconnaissance, 1921 (1922) (14745980196).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Mount_Everest%2C_the_reconnaissance%2C_1921_%281922%29_%2814745980196%29.jpg/1920px-Mount_Everest%2C_the_reconnaissance%2C_1921_%281922%29_%2814745980196%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mount_Everest,_the_reconnaissance,_1921_(1922)_(14745980196).jpg",
+    "lic": "No restrictions",
+    "autor": "Internet Archive Book Images",
+    "w": 2128,
+    "h": 1530
+   },
+   {
+    "titulo": "File:ISS056-E-201412 - View of Himalayas - Mount Everest (East side) - Changtse Peak - Pumori - West Lingtren - West Rongbuk Glacier (cropped).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg/1920px-ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_(East_side)_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_(cropped).jpg",
+    "lic": "Public domain",
+    "autor": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+    "w": 2644,
+    "h": 1772
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Mount Everest, West Ridge.jpg",
+    "largura 513"
+   ],
+   [
+    "File:Everest with West Ridge (cropped).jpg",
+    "largura 581"
+   ],
+   [
+    "File:Mt Everest north face marked01.png",
+    "largura 720"
+   ],
+   [
+    "File:North face marked.png",
+    "largura 720"
+   ],
+   [
+    "File:Lage des Mount Everest.PNG",
+    "largura 500"
+   ]
+  ]
  },
  "53219799b9": {
   "termo": "File:Adult Caenorhabditis elegans.jpg",
@@ -393,86 +409,8 @@
  },
  "5f1627b64b": {
   "termo": "scuba diver",
-  "candidatas": [
-   {
-    "titulo": "File:Ship wreck Carnatic 2017-04-22 Egypt-7947.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg/1920px-Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "W.Strickling",
-    "w": 2954,
-    "h": 2214
-   },
-   {
-    "titulo": "File:Ice tube.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ice_tube.jpg/1920px-Ice_tube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Ice_tube.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Erwan AMICE",
-    "w": 4256,
-    "h": 2832
-   },
-   {
-    "titulo": "File:Scuba diver SCTLD antibiotic paste.png",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/25/Scuba_diver_SCTLD_antibiotic_paste.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Scuba_diver_SCTLD_antibiotic_paste.png",
-    "lic": "Public domain",
-    "autor": "Joe Snyder/NOAA",
-    "w": 1153,
-    "h": 939
-   },
-   {
-    "titulo": "File:Scuba diver hand signal P for plastic.png",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/78/Scuba_diver_hand_signal_P_for_plastic.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Scuba_diver_hand_signal_P_for_plastic.png",
-    "lic": "CC BY-SA 3.0",
-    "autor": "Eric Hamiter",
-    "w": 1000,
-    "h": 1000
-   }
-  ],
-  "recusadas": [
-   [
-    "File:Scuba diver laser photogrammetry shipwreck.png",
-    "largura 433"
-   ],
-   [
-    "File:Underwater photograph of a recreational scuba diver in Playa del Carmen 2006.jpg",
-    "largura 691"
-   ],
-   [
-    "File:Wisconsin Shipwreck Coast National Marine Sanctuary scuba diver on ship.png",
-    "largura 432"
-   ],
-   [
-    "File:Florida Keys National Marine Sanctuary scuba diver filmng coral reef nursery.png",
-    "largura 607"
-   ],
-   [
-    "File:NOAA scuba diver surveying bleached corals.jpg",
-    "largura 960"
-   ],
-   [
-    "File:Scuba diver practising a no mask swim.jpg",
-    "largura 720"
-   ],
-   [
-    "File:Joseph S. Fay with scuba diver.png",
-    "largura 936"
-   ],
-   [
-    "File:A scuba diver with arms positioned ready for ascent.jpg",
-    "largura 540"
-   ],
-   [
-    "File:A scuba diver blowing a bubble ring.jpg",
-    "largura 540"
-   ],
-   [
-    "File:Molasses Reef diver transplants sea plume.png",
-    "largura 745"
-   ]
-  ]
+  "candidatas": [],
+  "recusadas": []
  },
  "f6aa6395ef": {
   "termo": "File:The Gulf of California separates mainland Mexico from the Baja California Peninsula (iss073e0865795).jpg",
