@@ -29,7 +29,7 @@ for (const [pais, para, h] of [['BR', null], ['PT', null], ['AR', '/es'], ['ES',
 r = await vai(W + '/fr', { pais: 'BR' }); ok('/fr do Brasil fica em francês', r.status === 200 && (await r.text()).includes('lang="fr"'));
 r = await vai(W + '/', { pais: 'US', headers: { cookie: 'was_porta=' + K } }); ok('link secreto não desvia', await r.text() === 'SITE');
 r = await vai(W + '/', { pais: 'US' }, ABERTURA); ok('depois da abertura não desvia', await r.text() === 'SITE');
-r = await vai(W + '/es/temas/mergulho-em-caverna', {}, ABERTURA + 1); ok('tema vazio vai para a busca', r.status === 301 && r.headers.get('location') === '/es/search?q=mergulho%20em%20caverna');
+r = await vai(W + '/es/temas/mergulho-em-caverna', {}, ABERTURA + 1); ok('tema vazio vai para a busca', r.status === 301 && r.headers.get('location') === '/es/search?query=mergulho%20em%20caverna');
 r = await vai(W + '/temas-de-viagem', {}, ABERTURA + 1); ok('nome parecido não desvia', await r.text() === 'SITE');
 { const { limpaSitemap } = await import('../../worker/porteiro.js'); const u = x => `<url>\n<loc>https://www.worldadventuresociety.org${x}</loc>\n<xhtml:link rel="alternate" hreflang="en" href="https://www.worldadventuresociety.org/en${x}"/>\n</url>\n`;
   const s = limpaSitemap('<urlset>' + u('/a') + u('/temas/x') + u('/en/temas/y') + u('/membership/plans') + u('/destinations/temas') + '</urlset>'); ok('sitemap limpo', (s.match(/<loc>/g) || []).length === 2 && s.endsWith('</urlset>') && s.includes('/destinations/temas')); }
