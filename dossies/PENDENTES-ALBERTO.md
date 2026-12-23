@@ -159,3 +159,8 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - (23/12, 19h35) Foi à mesquita Hassan II, em Casablanca: "maravilhosa", tem boas fotos. O perrengue do trem ele conta mais tarde (lembrar em 24/12, sem insistir antes).
 - (23/12, 19h38) O 11º país é o VATICANO. Lista completa: Marrocos, França, Hungria, Escócia, Portugal, Holanda, Bélgica, Itália, Malta, Alemanha, Vaticano. Perguntado: subiu à cúpula?
 - (23/12, 19h42) VATICANO: não subiu à cúpula; estava fechada, com bloqueios e segurança, parecia que ia ter um evento (ele não sabe o que era); chovia. Tem uma foto bonita de duas mulheres com sombrinhas coloridas na chuva: candidata a abertura (ver se os rostos aparecem). ROMA: Coliseu, "bonito, interessante"; acha que tem foto do Senado (provável Cúria Júlia, conferir na foto); dia cinzento, luz difícil. Foi com a ESPOSA; perguntado se ela aparece com nome.
+
+## E-mails da WAS (Alberto, 23/12, 20h25: fazer hoje, depois do Instagram)
+- Conferido 20h27: MX no Google (certo). NÃO existem SPF, DKIM (google._domainkey) nem DMARC.
+- Ordem: 1) ele confirma as contas; 2) SPF + DKIM hoje; 3) DMARC p=none só 48 h depois (26/12 à noite); 4) teste antes de 31/12.
+- Perguntado: quais contas existem no Google Admin, quais novas ele quer e quem lê cada uma. NUNCA pedir senha.
