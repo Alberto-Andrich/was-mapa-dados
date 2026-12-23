@@ -12,3 +12,7 @@ const C=[[[-101,47],['América do Norte','North America','América del Norte','A
 C.forEach((x,i)=>out.push({k:'c',z:0,p:x[0],n:x[1],s:i}));
 console.log(out.length, out.slice(0,200).map(o=>o.c+' '+o.n[0]).join(', '));
 fs.writeFileSync('/home/claude/was-mapa-dados/v1/globo-tempo/nomes-paises-1.json',JSON.stringify(out));
+// v2: oceanos para o globo visto de longe (o mapa só os mostra a partir do zoom 1,2)
+const O=[[[-38,30],['Atlântico Norte','North Atlantic','Atlántico Norte','Atlantique Nord']],[[-15,-28],['Atlântico Sul','South Atlantic','Atlántico Sur','Atlantique Sud']],[[-155,27],['Pacífico Norte','North Pacific','Pacífico Norte','Pacifique Nord']],[[-125,-30],['Pacífico Sul','South Pacific','Pacífico Sur','Pacifique Sud']],[[78,-20],['Oceano Índico','Indian Ocean','Océano Índico','Océan Indien']],[[-150,80],['Oceano Ártico','Arctic Ocean','Océano Ártico','Océan Arctique']],[[90,-61],['Oceano Antártico','Southern Ocean','Océano Antártico','Océan Austral']]];
+O.forEach((x,i)=>out.push({k:'o',z:0,p:x[0],n:x[1],s:i}));
+fs.writeFileSync('/home/claude/was-mapa-dados/v1/globo-tempo/nomes-paises-2.json',JSON.stringify(out));
