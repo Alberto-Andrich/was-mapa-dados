@@ -76,3 +76,8 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - Lote 8 entregue à conta 2: ferramentas/destinos/conta2/PROMPT-5.md (calendário, comida, e213 a e237).
 - Corrigidos: seguro obrigatório da Tanzânia (Serengeti e Kilimanjaro), idade da criança em Sossusvlei, continente errado ("Europa") no topo de 25 guias (gerador build.py arrumado), espaço entre seções nos guias antigos em EN e ES (rodapé do modelo Destinos), ícone do Caminho de Santiago.
 - Reler: Amboseli (aviso dos EUA nível 3 por ebola, pode baixar), Monument Valley (estrada do vale), Olympic (estradas), Merapi (nível III), Tasmânia (incêndios). Regras de 2027: Rocky Mountain e Arches (fev), Cinque Terre e Preikestolen (mar), Landmannalaugar, Kotor e Samaria (abr).
+
+## 23/12, 18h30
+- Capas do post de 29/12 aprovadas. Página de espera 3.1.4 no ar ("Mais de 400"); contador automático: 407 destinos (o número 408 dito antes contava christoffelpark duas vezes).
+- ChatGPT lote 2: dossies/chatgpt-regras-2027-lote2.md. Bate quase todo com os nossos guias. Corrigidos (regras-2027-lote2.json): Tayrona (bilheteria no dia, sem reserva; datas de 2027 fixas), Machu Picchu (datas da cota de 5.600), Banff (camping 22/01, grátis só para canadenses), Lençóis (regras do ICMBio).
+- Gemini etapa 2 conferida em dossies/calendario-2027/CONFERENCIA.md.
