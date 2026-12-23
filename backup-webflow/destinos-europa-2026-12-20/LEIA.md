@@ -379,3 +379,24 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e140 · Baía de Anibare (NR), 2026-12-23
 - Item `6b2be606367ae1572288c16e`, slug `anibare-bay`, fila `e140-nauru.json`, alerta `nr`, atlas-rascunho. Foto `Living on a Blue Planet - Nauru.jpg`, Hadi Zaher, CC BY 2.0; chave `Living_on_a_Blue_Planet_-_Nauru-af2d5a09`.
+
+## e141 · Lagoa de Aitutaki (CK), 2026-12-23
+- Item `6b2bf74316cc9e490addb2a8`, slug `aitutaki-lagoon`, fila `e141-aitutaki.json`, alerta `ck`, atlas-rascunho. Foto `Maina Island, Aitutaki Lagoon, Cook Islands.jpg`, Patrick Nunn, CC BY-SA 4.0; chave `Maina_Island__Aitutaki_Lagoon__Cook_Islands-d23c3ea2`.
+
+## e142 · Togo Chasm (NU), 2026-12-23
+- Item `6b2bf74316cc9e490addb2ad`, slug `togo-chasm-niue`, fila `e142-togo-chasm.json`, alerta `nu`, atlas-rascunho. Foto `Togo Chasm.jpg`, Pseudopanax, Public domain; chave `Togo_Chasm-89ecbd4e`.
+
+## e143 · Praia de Ofu (AS), 2026-12-23
+- Item `6b2bf74316cc9e490addb2b2`, slug `ofu-beach-american-samoa`, fila `e143-ofu.json`, alerta `as`, atlas-rascunho. Foto `Ofu Beach American Samoa US National Park Service.jpg`, U.S. National Park Service, Public domain; chave `Ofu_Beach_American_Samoa_US_National_Park_Service-82f0831a`.
+
+## e144 · Ritidian Point (GU), 2026-12-23
+- Item `6b2bf74316cc9e490addb2b7`, slug `ritidian-point-guam`, fila `e144-ritidian.json`, alerta `gu`, atlas-rascunho. Foto `Ritidian Point at Guam (29610014224).jpg`, 白士 李, CC BY 2.0; chave `Ritidian_Point_at_Guam__29610014224_-c6819c69`.
+
+## e145 · Forbidden Island (MP), 2026-12-23
+- Item `6b2bf74316cc9e490addb2bc`, slug `forbidden-island-saipan`, fila `e145-forbidden-island.json`, alerta `mp`, atlas-rascunho. Foto `Forbidden Island Lookout, Saipan, Northern Mariana Islands, November 23, 2025.jpg`, Gage Skidmore, CC BY-SA 4.0; chave `Forbidden_Island_Lookout__Saipan__Northern_Mariana_Islands__-166edbed`.
+
+## e146 · Kingston (NF), 2026-12-23
+- Item `6b2bf74316cc9e490addb2c1`, slug `kingston-norfolk-island`, fila `e146-kingston-norfolk.json`, alerta `nf`, atlas-rascunho. Foto `Kingston, Norfolk Island.jpg`, thinboyfatter, CC BY 2.0; chave `Kingston__Norfolk_Island-175cccb7`.
+
+## e147 · Lago Lalolalo (WF), 2026-12-23
+- Item `6b2bf74316cc9e490addb2c6`, slug `lake-lalolalo-wallis`, fila `e147-lalolalo.json`, alerta `wf`, atlas-rascunho. Foto `Wallis le lac Lalolalo.jpg`, Vogensto, CC BY-SA 4.0; chave `Wallis_le_lac_Lalolalo-b1da2902`.
