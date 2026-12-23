@@ -88,7 +88,11 @@
      ],
      "alt": "Image d’illustration de l’inlandsis du Groenland"
     }
-   }
+   },
+   "img": "bb5585a6d3",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Helicopter_is_taking_off_Greenland_ice_sheet_1.jpg/1920px-Helicopter_is_taking_off_Greenland_ice_sheet_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Brocken Inaglory, Wikimedia Commons, CC BY-SA 3.0"
   },
   {
    "id": "9e6ce64c7d",
@@ -174,7 +178,11 @@
      ],
      "alt": "Image d’illustration d’une raie manta"
     }
-   }
+   },
+   "img": "ac7380454c",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Giant_Manta_AdF.jpg/1920px-Giant_Manta_AdF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Arturo de Frias Marques, Wikimedia Commons, CC BY-SA 4.0"
   },
   {
    "id": "h-voyager-1986",
@@ -497,7 +505,11 @@
      ],
      "alt": "Image d’illustration de la mission Apollo 17 dans la vallée de Taurus-Littrow"
     }
-   }
+   },
+   "img": "518b52d197",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/NASA_Apollo_17_Lunar_Roving_Vehicle.jpg/1920px-NASA_Apollo_17_Lunar_Roving_Vehicle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "NASA / Harrison H. Schmitt, Wikimedia Commons, Public domain"
   },
   {
    "id": "h-hayden-1887",
@@ -1234,11 +1246,7 @@
      ],
      "alt": "Image d’illustration : l’Everest"
     }
-   },
-   "img": "98fc9243c5",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
+   }
   },
   {
    "id": "c2511438a5",

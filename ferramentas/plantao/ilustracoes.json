@@ -1,4 +1,131 @@
 {
+ "bb5585a6d3": {
+  "termo": "Greenland ice sheet",
+  "candidatas": [
+   {
+    "titulo": "File:Helicopter is taking off Greenland ice sheet 1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Helicopter_is_taking_off_Greenland_ice_sheet_1.jpg/1920px-Helicopter_is_taking_off_Greenland_ice_sheet_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Helicopter_is_taking_off_Greenland_ice_sheet_1.jpg",
+    "lic": "CC BY-SA 3.0",
+    "autor": "Brocken Inaglory",
+    "w": 2212,
+    "h": 1350
+   },
+   {
+    "titulo": "File:Naajaat panorama 2007-08-09 2 cropped USM downsampled edit.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Naajaat_panorama_2007-08-09_2_cropped_USM_downsampled_edit.jpg/1920px-Naajaat_panorama_2007-08-09_2_cropped_USM_downsampled_edit.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Naajaat_panorama_2007-08-09_2_cropped_USM_downsampled_edit.jpg",
+    "lic": "CC BY-SA 3.0",
+    "autor": "Naajaat_panorama_2007-08-09_2_cropped_USM_downsampled.jpg: Original photos by Ki",
+    "w": 5224,
+    "h": 1124
+   },
+   {
+    "titulo": "File:Greenland ice sheet USGS.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Greenland_ice_sheet_USGS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Greenland_ice_sheet_USGS.jpg",
+    "lic": "Public domain",
+    "autor": "autor desconhecido",
+    "w": 1600,
+    "h": 1058
+   },
+   {
+    "titulo": "File:Thomas make in 20170907 on Greenland ice sheet DSC7127.tif",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Thomas_make_in_20170907_on_Greenland_ice_sheet_DSC7127.tif/lossy-page1-1920px-Thomas_make_in_20170907_on_Greenland_ice_sheet_DSC7127.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Thomas_make_in_20170907_on_Greenland_ice_sheet_DSC7127.tif",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Thomas Chu (Instagram）",
+    "w": 6016,
+    "h": 4016
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Greenland ice sheet thinning rate.png",
+    "largura 334"
+   ],
+   [
+    "File:Unusual gain of ice and snow mass on the Greenland ice sheet (Copernicus).jpg",
+    "licença Attribution"
+   ],
+   [
+    "File:Laurentide ice sheet map.jpg",
+    "figura/mapa/pintura"
+   ],
+   [
+    "File:Greenland Ice Sheet in 3D Cutaway (GSFC 20171208 Archive e000832).jpg",
+    "largura 640"
+   ]
+  ]
+ },
+ "9e6ce64c7d": {
+  "termo": "Everest West Ridge",
+  "candidatas": [],
+  "recusadas": []
+ },
+ "ac7380454c": {
+  "termo": "manta ray Mobula birostris",
+  "candidatas": [
+   {
+    "titulo": "File:Giant Manta AdF.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Giant_Manta_AdF.jpg/1920px-Giant_Manta_AdF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Giant_Manta_AdF.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Arturo de Frias Marques",
+    "w": 3000,
+    "h": 1987
+   },
+   {
+    "titulo": "File:Giant oceanic manta ray.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Giant_oceanic_manta_ray.jpg/1920px-Giant_oceanic_manta_ray.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Giant_oceanic_manta_ray.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Daniel Sasse",
+    "w": 6000,
+    "h": 4000
+   },
+   {
+    "titulo": "File:Okinawa Giant oceanic manta ray.png",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Okinawa_Giant_oceanic_manta_ray.png/1920px-Okinawa_Giant_oceanic_manta_ray.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Okinawa_Giant_oceanic_manta_ray.png",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Hiroya02",
+    "w": 3000,
+    "h": 2000
+   },
+   {
+    "titulo": "File:Mobula birostris 459064540.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Mobula_birostris_459064540.jpg/1920px-Mobula_birostris_459064540.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mobula_birostris_459064540.jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Alicia Christman",
+    "w": 2048,
+    "h": 1536
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Manta birostris-Thailand3.jpg",
+    "largura 864"
+   ],
+   [
+    "File:Manta birostris-Thailand6.jpg",
+    "largura 800"
+   ],
+   [
+    "File:Mobula birostris 263903187.jpg",
+    "largura 960"
+   ],
+   [
+    "File:Mobula birostris 263902270.jpg",
+    "largura 960"
+   ],
+   [
+    "File:Mobula birostris 263902478.jpg",
+    "largura 960"
+   ]
+  ]
+ },
  "b116be9160": {
   "termo": "File:Kilimanjaro from Amboseli.jpg",
   "candidatas": [
@@ -43,6 +170,65 @@
    }
   ],
   "recusadas": []
+ },
+ "518b52d197": {
+  "termo": "Apollo 17 Taurus-Littrow",
+  "candidatas": [
+   {
+    "titulo": "File:NASA Apollo 17 Lunar Roving Vehicle.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/NASA_Apollo_17_Lunar_Roving_Vehicle.jpg/1920px-NASA_Apollo_17_Lunar_Roving_Vehicle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:NASA_Apollo_17_Lunar_Roving_Vehicle.jpg",
+    "lic": "Public domain",
+    "autor": "NASA / Harrison H. Schmitt",
+    "w": 3000,
+    "h": 3000
+   },
+   {
+    "titulo": "File:Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg/1920px-Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Apollo_17_Harrison_H._Schmitt_and_Tracy%27s_Rock_-_AS17-140-21493%2BAS17-140-21497_2025.jpg",
+    "lic": "Public domain",
+    "autor": "Eugene A. CernanPhotomontage by User:Grunpfnul",
+    "w": 17758,
+    "h": 8463
+   },
+   {
+    "titulo": "File:Taurus-Littrow valley AS17-P-3026.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Taurus-Littrow_valley_AS17-P-3026.jpg/1920px-Taurus-Littrow_valley_AS17-P-3026.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Taurus-Littrow_valley_AS17-P-3026.jpg",
+    "lic": "Public domain",
+    "autor": "NASA",
+    "w": 4500,
+    "h": 2532
+   },
+   {
+    "titulo": "File:Apollo 17 Cernan on moon.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Apollo_17_Cernan_on_moon.jpg/1920px-Apollo_17_Cernan_on_moon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Apollo_17_Cernan_on_moon.jpg",
+    "lic": "Public domain",
+    "autor": "NASA / Harrison H. Schmitt",
+    "w": 3904,
+    "h": 4029
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Taurus-littrow-valley.jpg",
+    "largura 621"
+   ],
+   [
+    "File:Taurus-Littrow valley 4078 h3.jpg",
+    "largura 556"
+   ],
+   [
+    "File:Apollo 17. Taurus Littrow valley. Detailed cross sections.png",
+    "figura/mapa/pintura"
+   ],
+   [
+    "File:Apollo 15 MapCam image of Taurus-Littrow valley.jpg",
+    "largura 400"
+   ]
+  ]
  },
  "a9d5510134": {
   "termo": "File:Bazaruto-Island-2009.jpg",
@@ -171,66 +357,8 @@
  },
  "98fc9243c5": {
   "termo": "Mount Everest west ridge",
-  "candidatas": [
-   {
-    "titulo": "File:Everest West Ridge, Mount Everest, Himalayas.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Everest_West_Ridge,_Mount_Everest,_Himalayas.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Vyacheslav Argenberg",
-    "w": 3409,
-    "h": 2688
-   },
-   {
-    "titulo": "File:Hillary Step near Everest top (retouched).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Hillary_Step_near_Everest_top_%28retouched%29.jpg/1920px-Hillary_Step_near_Everest_top_%28retouched%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Hillary_Step_near_Everest_top_(retouched).jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Debasish biswas kolkata Derivative work MagentaGreen",
-    "w": 2816,
-    "h": 2112
-   },
-   {
-    "titulo": "File:Mount Everest, the reconnaissance, 1921 (1922) (14745980196).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Mount_Everest%2C_the_reconnaissance%2C_1921_%281922%29_%2814745980196%29.jpg/1920px-Mount_Everest%2C_the_reconnaissance%2C_1921_%281922%29_%2814745980196%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Mount_Everest,_the_reconnaissance,_1921_(1922)_(14745980196).jpg",
-    "lic": "No restrictions",
-    "autor": "Internet Archive Book Images",
-    "w": 2128,
-    "h": 1530
-   },
-   {
-    "titulo": "File:ISS056-E-201412 - View of Himalayas - Mount Everest (East side) - Changtse Peak - Pumori - West Lingtren - West Rongbuk Glacier (cropped).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg/1920px-ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_(East_side)_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_(cropped).jpg",
-    "lic": "Public domain",
-    "autor": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
-    "w": 2644,
-    "h": 1772
-   }
-  ],
-  "recusadas": [
-   [
-    "File:Mount Everest, West Ridge.jpg",
-    "largura 513"
-   ],
-   [
-    "File:Everest with West Ridge (cropped).jpg",
-    "largura 581"
-   ],
-   [
-    "File:Mt Everest north face marked01.png",
-    "largura 720"
-   ],
-   [
-    "File:North face marked.png",
-    "largura 720"
-   ],
-   [
-    "File:Lage des Mount Everest.PNG",
-    "largura 500"
-   ]
-  ]
+  "candidatas": [],
+  "recusadas": []
  },
  "53219799b9": {
   "termo": "File:Adult Caenorhabditis elegans.jpg",
