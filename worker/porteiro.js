@@ -1,10 +1,17 @@
 // Porteiro do domínio oficial (22/12/2026). Até a abertura, todos veem só o teaser; quem tem o link secreto vê o site.
 // Só age em worldadventuresociety.org, e só depois que a rota for ligada no painel do Cloudflare. Guia: ferramentas/robos/PORTEIRO.md
 import TEASER from './teaser-html.js';
+import ROBOTS from './robots.js';
 export const ABERTURA = Date.UTC(2026, 11, 31, 23, 59, 0); // 20h59 em Brasília
 const OFICIAL = 'www.worldadventuresociety.org', RAIZ = 'worldadventuresociety.org';
 const HASH = 'a50fde3d3c1ba2458b20425f12cba1f96f4a00ba3a36f1ef910417ae60bb1c10'; // SHA-256 da chave; a chave não fica no repositório
 const LIXO = /^\/(wp-|wordpress|xmlrpc|cgi-bin|phpmyadmin|vendor\/|\.env|\.git|\.aws|\.vscode)|\.(php\d?|aspx?|jsp|cgi|env|sql|bak)$/i;
+// Cópia para treino de IA e ferramentas comerciais de SEO: 403 na borda depois da abertura, sem chegar ao Webflow. Mesma lista do robots.txt.
+// Buscadores (Google, Bing, DuckDuckGo, Yandex) e buscas de IA que citam o site (OAI-SearchBot, ChatGPT-User, PerplexityBot, Claude-User) passam.
+const COPIA = /GPTBot|ClaudeBot|anthropic-ai|CCBot|Bytespider|meta-externalagent|FacebookBot|Amazonbot|cohere-ai|Diffbot|ImagesiftBot|Omgili|Timpibot|PetalBot|AhrefsBot|SemrushBot|MJ12bot|DotBot|DataForSeoBot|BLEXBot/i;
+// endereços do tradutor antigo (Weglot): vão para a mesma página no site novo
+const ANTIGOS = { 'en.worldadventuresociety.org': '/en', 'pt.worldadventuresociety.org': '' };
+const MEDICAO = '/v1/site/medicao-1.0.0.js';
 const LINGUAS = ['en', 'es', 'fr'];
 // Idioma pelo país do visitante (Alberto, 22/12/2026 19h49): fora destas listas, inglês
 const PAIS = {};
@@ -27,7 +34,7 @@ export function desvioDeIdioma(req, url, pais) {
   const lg = linguaDoVisitante(req, pais);
   return lg === 'pt' ? null : vai('/' + lg + url.search, 302, { 'cache-control': 'private, no-store', vary: 'Cookie, Accept-Language, User-Agent' });
 }
-export const ehOficial = h => h === OFICIAL || h === RAIZ;
+export const ehOficial = h => h === OFICIAL || h === RAIZ || h in ANTIGOS;
 
 async function confere(chave) {
   if (!chave || chave.length > 100) return false;
@@ -51,13 +58,31 @@ export function teaser(req, lg, indexar, agora = Date.now()) {
   return new Response(req.method === 'HEAD' ? null : TEASER[lg].replace('%ROBOTS%', indexar ? 'index, follow, max-image-preview:large' : 'noindex, nofollow'), { headers: h });
 }
 
+// Páginas do portal: acrescenta o canonical (se faltar) e a medição com aviso de cookies. Se algo falhar, a página segue como veio.
+export function completa(r, url, ensaio) {
+  if (typeof HTMLRewriter === 'undefined' || r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return r;
+  try {
+    let tem = false;
+    const canon = 'https://' + OFICIAL + (url.pathname.replace(/\/+$/, '') || '/').replace(/[<>"]/g, encodeURIComponent);
+    return new HTMLRewriter()
+      .on('link[rel="canonical"]', { element() { tem = true; } })
+      .on('head', { element(e) { e.onEndTag(f => { if (!tem) f.before('<link rel="canonical" href="' + canon.replace(/&/g, '&amp;') + '">', { html: true }); f.before('<script defer src="' + MEDICAO + '"' + (ensaio ? ' data-ensaio' : '') + '></script>', { html: true }); }); } })
+      .transform(r);
+  } catch (e) { return r; }
+}
+
 export async function porteiro(req, url, agora = Date.now()) {
   const p = url.pathname;
   if (p.startsWith('/.well-known/')) return fetch(req); // renovação do certificado do Webflow
   if (LIXO.test(p)) return texto('404', 404, { 'cache-control': 'public, max-age=86400' }); // varredura de robô: nem chega ao Webflow
+  if (url.hostname in ANTIGOS) return vai('https://' + OFICIAL + ((ANTIGOS[url.hostname] + p).replace(/\/+$/, '') || '/') + url.search, 301, { 'cache-control': 'public, max-age=3600' });
   if (url.protocol === 'http:') return vai('https://' + OFICIAL + p + url.search, 301, { 'cache-control': 'public, max-age=3600' });
   if (url.hostname === RAIZ) return vai('https://' + OFICIAL + p + url.search, 301, { 'cache-control': 'public, max-age=3600' });
-  if (agora >= ABERTURA) return fetch(req);
+  if (agora >= ABERTURA) {
+    if (p === '/robots.txt') return texto(ROBOTS, 200, { 'cache-control': 'public, max-age=3600' });
+    if (COPIA.test(req.headers.get('user-agent') || '')) return texto('403', 403, { 'cache-control': 'no-store' });
+    return completa(await fetch(req), url, false);
+  }
 
   if (p === '/porta/sair') return vai('/', 302, { 'set-cookie': 'was_porta=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax' });
   if (p.startsWith('/porta/')) {
@@ -67,7 +92,7 @@ export async function porteiro(req, url, agora = Date.now()) {
   }
   const c = (req.headers.get('cookie') || '').match(/(?:^|;\s*)was_porta=([^;]+)/);
   if (c && await confere(c[1])) {
-    const r = await fetch(req), s = new Response(r.body, r);
+    const r = completa(await fetch(req), url, true), s = new Response(r.body, r);
     s.headers.set('x-robots-tag', 'noindex, nofollow');
     s.headers.set('cache-control', 'private, no-store');
     return s;

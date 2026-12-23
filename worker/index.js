@@ -253,13 +253,21 @@ export default {
     const lg = LOCALES[url.searchParams.get('l')] ? url.searchParams.get('l') : 'pt';
     const cache = caches.default;
     const chave = new Request(url.origin + (dest ? ROTA_DEST + '?l=' + lg : expl ? ROTA_EXPL + '?c=3&l=' + lg : serie ? ROTA_SERIE + '?c=' + sc + '&l=' + lg : livros ? ROTA_LIVROS + '?l=' + lg : bib ? ROTA_BIB + '?l=' + lg : ROTA));
-    const guardado = await cache.match(chave);
-    if (guardado) return guardado;
-    try {
+    // 23/12/2026: entrega a cópia guardada na hora e refaz a lista por trás (antes, quem chegava com a cópia vencida esperava mais de 8 s)
+    const refaz = async () => {
       const corpo = bib ? await livrosBib(env.WEBFLOW_TOKEN, lg) : livros ? await livrosHome(env.WEBFLOW_TOKEN, lg) : serie ? await serieHome(env.WEBFLOW_TOKEN, lg, sc) : dest ? await destinosHome(env.WEBFLOW_TOKEN, lg) : expl ? await exploradoresHome(env.WEBFLOW_TOKEN, lg) : await montar(env.WEBFLOW_TOKEN);
-      const resp = json(corpo, 200, { 'cache-control': `public, max-age=${CACHE_S}` });
-      ctx.waitUntil(cache.put(chave, resp.clone()));
-      return resp;
+      const c = json(corpo, 200, { 'cache-control': 'public, max-age=86400', 'x-was-t': String(Date.now()) });
+      await cache.put(chave, c.clone());
+      return c;
+    };
+    const entrega = r => { const s = new Response(r.body, r); s.headers.set('cache-control', `public, max-age=${CACHE_S}`); return s; };
+    const guardado = await cache.match(chave);
+    if (guardado) {
+      if (Date.now() - Number(guardado.headers.get('x-was-t') || 0) > CACHE_S * 1000) ctx.waitUntil(refaz().catch(() => {}));
+      return entrega(guardado);
+    }
+    try {
+      return entrega(await refaz());
     } catch (e) {
       return json({ erro: 'api indisponível' }, 503, { 'cache-control': 'no-store' });
     }

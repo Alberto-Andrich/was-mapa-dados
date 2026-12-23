@@ -1,0 +1,60 @@
+/* WAS · Medição do portal (23/12/2026). Google Analytics só depois do "Aceitar". Entra pelo porteiro (worker/porteiro.js), só no domínio oficial.
+   A escolha (localStorage was_ck) é a mesma do teaser. No ensaio (link secreto) mostra o aviso, mas marca as visitas como "ensaio". */
+(function () {
+  'use strict';
+  if (window.wasCookies) return;
+  var ID = 'G-XGVYVG8CFB', K = 'was_ck', on = false, D = document, me = D.currentScript, ensaio = !!(me && me.hasAttribute('data-ensaio'));
+  var m = location.pathname.match(/^\/(en|es|fr)(?:\/|$)/), L = m ? m[1] : 'pt';
+  var T = {
+    pt: ['Usamos cookies do Google Analytics para saber quantas pessoas visitam o site e de onde vêm. Só com a sua autorização.', 'Aceitar', 'Recusar', 'Cookies'],
+    en: ['We use Google Analytics cookies to learn how many people visit the site and where they come from. Only with your permission.', 'Accept', 'Decline', 'Cookies'],
+    es: ['Usamos cookies de Google Analytics para saber cuántas personas visitan el sitio y de dónde vienen. Solo con tu autorización.', 'Aceptar', 'Rechazar', 'Cookies'],
+    fr: ['Nous utilisons des cookies Google Analytics pour savoir combien de personnes visitent le site et d’où elles viennent. Uniquement avec votre accord.', 'Accepter', 'Refuser', 'Cookies']
+  }[L];
+  function le() { try { return localStorage.getItem(K); } catch (e) { return null; } }
+  function gr(v) { try { localStorage.setItem(K, v); } catch (e) {} }
+  function liga() {
+    if (on || !/(^|\.)worldadventuresociety\.org$/.test(location.hostname)) return;
+    on = true; window['ga-disable-' + ID] = false; window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    window.gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted' });
+    window.gtag('js', new Date());
+    var c = { content_group: ensaio ? 'ensaio' : 'portal' }; if (ensaio) c.traffic_type = 'internal';
+    window.gtag('config', ID, c);
+    var s = D.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ID; D.head.appendChild(s);
+  }
+  function desliga() {
+    window['ga-disable-' + ID] = true; on = false;
+    D.cookie.split(';').forEach(function (c) { var n = c.split('=')[0].trim(); if (/^_ga/.test(n)) ['', '; domain=.worldadventuresociety.org', '; domain=' + location.hostname].forEach(function (d) { D.cookie = n + '=; Max-Age=0; path=/' + d; }); });
+  }
+  function estilo() {
+    if (D.getElementById('was-ck-css')) return;
+    var s = D.createElement('style'); s.id = 'was-ck-css';
+    s.textContent = '#was-ck{position:fixed;left:16px;right:16px;bottom:16px;z-index:2147483000;max-width:620px;margin:0 auto;padding:16px 18px;box-sizing:border-box;background:#11161d;color:#e6e6e6;border:1px solid #262d37;border-top:4px solid #b90000;border-radius:6px;font:400 15px/1.5 Lato,Arial,sans-serif;box-shadow:0 10px 40px rgba(0,0,0,.45)}' +
+      '#was-ck p{margin:0 0 12px;color:inherit;font:inherit}#was-ck div{display:flex;gap:10px;flex-wrap:wrap}' +
+      '#was-ck button{flex:1 1 120px;min-height:44px;padding:8px 18px;border:1px solid #6b7480;border-radius:4px;background:#1b222b;color:#fff;font:700 15px Lato,Arial,sans-serif;cursor:pointer;-webkit-user-select:none;user-select:none}' +
+      'html[data-tema="claro"] #was-ck{background:#fff;color:#1b222b;border-color:#c9c3b6;border-top-color:#b90000}html[data-tema="claro"] #was-ck button{background:#f7f5f0;color:#1b222b;border-color:#6b7480}' +
+      'html #was-ck#was-ck button:hover{background:#b90000;border-color:#b90000;color:#fff}#was-ck button:focus-visible{outline:3px solid #b90000;outline-offset:2px}' +
+      '#was-ck-l{display:block;margin:0 auto;padding:12px;background:none;border:0;color:#9aa3ad;font:400 13px Lato,Arial,sans-serif;text-decoration:underline;cursor:pointer;-webkit-user-select:none;user-select:none}#was-ck-l:hover{color:#fff}@media print{#was-ck,#was-ck-l{display:none}}';
+    D.head.appendChild(s);
+  }
+  function pede() {
+    if (D.getElementById('was-ck')) return; estilo();
+    var d = D.createElement('section'), p = D.createElement('p'), v = D.createElement('div'); d.id = 'was-ck'; d.setAttribute('aria-label', T[3]); p.textContent = T[0];
+    [[T[2], '0', desliga], [T[1], '1', liga]].forEach(function (x) { var b = D.createElement('button'); b.type = 'button'; b.textContent = x[0]; b.onclick = function () { gr(x[1]); x[2](); d.remove(); }; v.appendChild(b); });
+    d.appendChild(p); d.appendChild(v); D.body.appendChild(d);
+  }
+  function ev(n, p) { if (on && window.gtag) window.gtag('event', n, p || {}); }
+  function inicio() {
+    var v = le(); if (v === '1') liga(); else if (v !== '0') pede();
+    var fs = D.querySelectorAll('footer,.w-section[class*="footer" i],[class*="footer" i]'), f = fs[0];
+    if (f && !D.getElementById('was-ck-l')) { estilo(); var l = D.createElement('button'); l.type = 'button'; l.id = 'was-ck-l'; l.textContent = T[3]; l.onclick = pede; f.appendChild(l); }
+    // inscrição enviada com sucesso: o Webflow mostra o .w-form-done do formulário
+    Array.prototype.forEach.call(D.querySelectorAll('.w-form'), function (w) {
+      var ok = w.querySelector('.w-form-done'), fo = w.querySelector('form'), ja = false; if (!ok || !fo) return;
+      new MutationObserver(function () { if (!ja && getComputedStyle(ok).display !== 'none') { ja = true; ev('generate_lead', { form_name: fo.getAttribute('data-name') || fo.id || 'formulario', lead_source: 'portal' }); } }).observe(ok, { attributes: true, attributeFilter: ['style', 'class'] });
+    });
+  }
+  window.wasCookies = pede;
+  if (D.readyState === 'loading') D.addEventListener('DOMContentLoaded', inicio); else inicio();
+})();
