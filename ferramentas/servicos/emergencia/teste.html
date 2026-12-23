@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<!-- Teste local. Nesta pasta: python3 -m http.server 8099 e abrir
+     http://localhost:8099/teste.html?l=en&tema=claro&pais=xa  (l = pt, en, es, fr; pais = xa, xb, xc)
+     real=1 usa o paises.json desta pasta, feito por junta.py; falha=1 simula a falta de internet. -->
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Teste: Resgate e emergência</title>
+<style>body{margin:0;background:#000}#ex{margin:0;padding:10px 16px;background:#ffd84d;color:#000;font:700 16px/1.4 system-ui}</style></head>
+<body><p id="ex">EXEMPLO: países e telefones inventados. Não use estes números. Os guias são os de verdade.</p>
+<main><div id="was-emergencia"></div></main>
+<footer style="color:#fff;padding:16px">Rodapé de teste</footer>
+<script>
+(function(){var u=new URLSearchParams(location.search),real=u.get('real')==='1',falha=u.get('falha')==='1';
+if(u.get('tema')==='claro')document.documentElement.setAttribute('data-tema','claro');
+document.getElementById('was-emergencia').setAttribute('data-lang',u.get('l')||'pt');
+if(real)document.getElementById('ex').textContent='Página de teste com os dados reais desta pasta.';
+window.WAS_EMERGENCIA_BASE='exemplo/';
+var f=window.fetch;window.fetch=function(a,b){a=String(a);
+if(falha&&/paises\.json$/.test(a))return Promise.reject(new Error('sem internet (teste)'));
+if(/guias\.json$/.test(a))a='guias.json';else if(real&&/paises\.json$/.test(a))a='paises.json';return f.call(window,a,b);};})();
+</script>
+<script src="emergencia-1.0.0.js"></script></body></html>

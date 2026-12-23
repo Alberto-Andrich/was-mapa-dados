@@ -1,0 +1,84 @@
+{
+ "v": 1,
+ "nota": "PAÍSES E NÚMEROS INVENTADOS, só para teste. Não publicar.",
+ "paises": {
+  "xa": {
+   "policia": "000 1",
+   "ambulancia": "000 2",
+   "bombeiros": [
+    "000 3",
+    "000 33"
+   ],
+   "geral": "000",
+   "resgate_montanha": "+00 000 000 0000",
+   "resgate_mar": "*000",
+   "obs": {
+    "pt": "País inventado para teste. Este texto mostra uma observação de tamanho comum, com duas ou três frases. Nenhum número desta ficha existe.",
+    "en": "Invented country for testing. This text shows a note of ordinary length, with two or three sentences. None of the numbers here exist.",
+    "es": "País inventado para pruebas. Este texto muestra una observación de longitud normal, con dos o tres frases. Ningún número de esta ficha existe.",
+    "fr": "Pays inventé pour les tests. Ce texte montre une remarque de longueur ordinaire, en deux ou trois phrases. Aucun numéro de cette fiche n’existe."
+   },
+   "nome": {
+    "pt": "Montanhália (exemplo)",
+    "en": "Mountainia (example)",
+    "es": "Montañalia (ejemplo)",
+    "fr": "Montagnalie (exemple)"
+   },
+   "fontes": [
+    {
+     "nome": "Fonte de exemplo 1",
+     "url": "https://example.org/policia"
+    },
+    {
+     "nome": "Fonte de exemplo 2",
+     "url": "https://example.org/resgate"
+    }
+   ],
+   "conferido": "2026-12-23"
+  },
+  "xb": {
+   "policia": null,
+   "ambulancia": null,
+   "bombeiros": null,
+   "geral": "000",
+   "resgate_montanha": null,
+   "resgate_mar": null,
+   "obs": null,
+   "nome": {
+    "pt": "Ilha Só-Geral (exemplo)",
+    "en": "General-Only Island (example)",
+    "es": "Isla Solo-General (ejemplo)",
+    "fr": "Île Numéro-Unique (exemple)"
+   },
+   "fontes": [
+    {
+     "nome": "Fonte de exemplo 1",
+     "url": "https://example.org/policia"
+    }
+   ],
+   "conferido": "2026-12-22"
+  },
+  "xc": {
+   "policia": "000 9",
+   "ambulancia": null,
+   "bombeiros": null,
+   "geral": null,
+   "resgate_montanha": null,
+   "resgate_mar": null,
+   "obs": null,
+   "nome": {
+    "pt": "República de Quase Nada Confirmado (exemplo)",
+    "en": "Republic of Almost Nothing Confirmed (example)",
+    "es": "República de Casi Nada Confirmado (ejemplo)",
+    "fr": "République de Presque Rien de Confirmé (exemple)"
+   },
+   "fontes": [
+    {
+     "nome": "Fonte de exemplo 1",
+     "url": "https://example.org/policia"
+    }
+   ],
+   "conferido": "2026-12-21"
+  }
+ }
+}
