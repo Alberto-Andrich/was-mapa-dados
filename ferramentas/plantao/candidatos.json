@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-22T21:37+00:00",
+ "gerado": "2026-12-23T02:40+00:00",
  "status": {
   "sd-sci": "ok 50 de 60",
   "sd-env": "ok 36 de 60",
@@ -7,7 +7,7 @@
   "mongabay": "ok 24 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 24 de 30",
+  "deeperblue": "ok 25 de 30",
   "divemag": "ok 8 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 9 de 10",
@@ -20,6 +20,66 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "c80e4d9328",
+   "feed": "deeperblue",
+   "fonte": "DeeperBlue",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "Norwegian Rescue Diver Honored With IMO Bravery Award",
+   "link": "https://www.deeperblue.com/norwegian-rescue-diver-honored-with-imo-bravery-award/",
+   "data": "2026-12-23T02:00:00+00:00",
+   "desc": "Adrian Willyson Brask has been posthumously awarded the International Maritime Organization's (IMO) 2026 Award for Exceptional Bravery at Sea.",
+   "img": ""
+  },
+  {
+   "id": "575ce76efa",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Clearing peatlands in West Kalimantan expose loophole in pulp and paper giant APP’s sustainability pledge",
+   "link": "https://news.mongabay.com/2026/12/clearing-peatlands-in-west-kalimantan-expose-loophole-in-pulp-and-paper-giant-apps-sustainability-pledge/",
+   "data": "2026-12-23T01:50:33+00:00",
+   "desc": "A supplier to one of the largest pulp and paper companies in the world has been clearing peatlands in Indonesia’s West Kalimantan province at a time when plantation companies operating in the country are under intense scrutiny for their management of ecologically sensitive areas. Satellite image analysis found that more than 400 hectares (990 acres) […]",
+   "img": ""
+  },
+  {
+   "id": "ba06ce0c08",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Landslide kills at least 23 in Peru as El Niño brings heavy rains",
+   "link": "https://news.mongabay.com/short-article/2026/12/landslide-kills-at-least-23-in-peru-as-el-nino-brings-heavy-rains/",
+   "data": "2026-12-22T22:56:18+00:00",
+   "desc": "LIMA, Peru (AP) — A landslide buried cars and buses on a remote stretch of highway in Peru, killing at least 23 people, including five children, authorities said Tuesday. The landslide struck in the municipality of San Gabán along the Interoceanic Highway, a winding, often narrow road linking Peru’s coast to cities in Brazil. “It’s […]",
+   "img": ""
+  },
+  {
+   "id": "892ee1f748",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+   "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+   "data": "2026-12-22T22:28:49+00:00",
+   "desc": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile […]",
+   "img": ""
+  },
+  {
+   "id": "7f39814c48",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+   "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+   "data": "2026-12-22T21:57:06+00:00",
+   "desc": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times. NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown […]",
+   "img": ""
+  },
   {
    "id": "3ff48b420f",
    "feed": "mongabay",
@@ -453,18 +513,6 @@
    "img": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg"
   },
   {
-   "id": "9c60b82d89",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "SpaceX Super Heavy Booster Heads to Launch Pad",
-   "link": "https://www.nasa.gov/image-article/spacex-super-heavy-booster-heads-to-launch-pad/",
-   "data": "2026-12-21T19:56:24+00:00",
-   "desc": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida. The first Super Heavy booster to arrive in Florida is being moved to the pad for prelaunch testing ahead of the first Starship launch from Kennedy. SpaceX’s Starship will support NASA’s […]",
-   "img": ""
-  },
-  {
    "id": "ffeea16e37",
    "feed": "gripped",
    "fonte": "Gripped",
@@ -534,18 +582,6 @@
    "link": "https://explorersweb.com/kobusch-starts-everest-solo-climb-but-the-odds-are-against-him/",
    "data": "2026-12-21T16:39:52+00:00",
    "desc": "The German climber is on his fourth attempt to climb Everest solo in winter via the difficult West Ridge, but his acclimatization has not gone well.",
-   "img": ""
-  },
-  {
-   "id": "c2511438a5",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "NASA Odyssey’s Final Images of Mars Show Cratered Landscape",
-   "link": "https://www.nasa.gov/missions/odyssey/nasa-odysseys-final-images-of-mars-show-cratered-landscape/",
-   "data": "2026-12-21T16:36:57+00:00",
-   "desc": "For 25 years, NASA’s 2001 Mars Odyssey orbiter mapped the ice, chemical makeup, and elements of the Red Planet’s surface, providing data that scientists still use today when looking for potential landing sites. Odyssey’s mission at Mars came to an end on Dec. 7, when the spacecraft’s propellant tanks indicated it was almost out of […]",
    "img": ""
   },
   {
@@ -1062,30 +1098,6 @@
    "link": "https://news.mongabay.com/2026/12/vantaras-10-year-conservation-deal-with-madagascar-draws-scrutiny__trashed/",
    "data": "2026-12-18T14:21:35+00:00",
    "desc": "Madagascar’s Ministry of Environment and Sustainable Development has entered a 10-year Memorandum of Understanding (MoU) to support wildlife conservation and rehabilitation with the Greens Zoological Rescue and Rehabilitation Centre (GZRRC), overseen by Vantara, an organization founded by Anant Ambani, son of one of India’s richest men, Mukesh Ambani. The MoU was signed on Nov. 24, […]",
-   "img": ""
-  },
-  {
-   "id": "316ddfead7",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "More than 60,000 wildlife specimens seized in annual global operation involving 139 countries",
-   "link": "https://news.mongabay.com/2026/12/more-than-60000-wildlife-specimens-seized-in-annual-global-operation-involving-139-countries/",
-   "data": "2026-12-18T13:17:07+00:00",
-   "desc": "Authorities across 139 countries seized more than 60,000 wildlife specimens — including live animals and birds, as well as rhino horns, pangolin scales and illegally harvested timber — in a single month as part of a coordinated international operation on wildlife trafficking. Led by INTERPOL and the World Customs Organization (WCO), and supported by the […]",
-   "img": ""
-  },
-  {
-   "id": "0dbe5ad7d1",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "In the Peruvian Andes, women farmers protect medicinal plants from mining",
-   "link": "https://news.mongabay.com/2026/12/peruvian-andes-women-farmers-medicinal-plants-mining/",
-   "data": "2026-12-18T12:47:59+00:00",
-   "desc": "Yolanda Polo Campo navigates the páramo with ease. Walking briskly across this high-mountain wetland ecosystem, more than 4,200 meters (13,800 feet) above sea level in northern Peru, she keeps her eyes on the ground. She can recognize a plant’s leaves at first glance, even from a long distance. “This is chinchango (Clinopodium nubigenum),” the 46-year-old […]",
    "img": ""
   },
   {
