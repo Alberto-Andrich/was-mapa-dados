@@ -262,3 +262,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e98 · Ulu Temburong (BN), 2026-12-23
 - Item `6b2bb6e42cda925d7f1293c6`, slug `ulu-temburong-national-park`, fila `e98-brunei.json`, alerta `bn`, atlas-rascunho. Foto `Over_borneo.jpg`, Brendan, CC BY-SA 2.0; chave `Over_borneo-4f8bf0fc`.
+
+## e99 · Kazbegi (GE), 2026-12-23
+- Item `6b2bb7d827a58c537f5965ce`, slug `kazbegi-gergeti`, fila `e99-georgia.json`, alerta `ge`, atlas-rascunho. Foto `Gergeti_Trinity_Church_and_Kuru_mountain_range_as_seen_from_Kazbek_slopes,_Georgia.jpg`, Vyacheslav Argenberg, CC BY 4.0; chave `Gergeti_Trinity_Church_and_Kuru_mountain_range_as_seen_from_-5584a352`.
