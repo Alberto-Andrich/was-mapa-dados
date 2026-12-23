@@ -1,10 +1,12 @@
 # Gera v1/teaser/teaser-<V>.js e .css e o HTML da página do teaser, a partir da versão 2.0.12 (backup) e dos dados daqui.
 # Uso: python3 ferramentas/teaser/gera.py   (nunca regravar uma versão já publicada: suba V)
 import json,os,re
-V='3.1.1'; TELAS='5'
+V='3.1.2'; TELAS='5'
 BK='backup-webflow/teaser-3.0.0-2026-12-22/'
 old=open(BK+'6b166d9d3d7daba1067adc15_wasteaser-2.0.12.js').read()
 css=open(BK+'6b166d9dcb69bc08eacc6451_wasteaser-2.0.9.css').read()
+# .wt-strip fica dentro de .wt-sec e .wt-foot dentro de .wt-end: sem isto o aumento de tela larga valia duas vezes (item 43, 23/12/2026)
+css=css.replace('.wt-row,.wt-strip,.wt-end,.wt-lgtop,.wt-foot{zoom','.wt-row,.wt-end,.wt-lgtop{zoom')
 J=lambda o:json.dumps(o,ensure_ascii=False,separators=(',',':'))
 have=set(os.listdir('v1/leves')); mine=set(os.listdir('v1/teaser/img'))
 def leve(f,w):

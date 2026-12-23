@@ -12,7 +12,6 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 |---|---|---|---|---|
 | 36 | Média | 22/12 05h24 | Print diário do uso de banda no painel do Webflow (só o painel mostra) | 1º print recebido 22/12 06h08. Próximos: hoje mais tarde e amanhã |
 | 40 | Média | 22/12 07h08 | Canal do WhatsApp da WAS para avisar no lançamento (recomendado); envio automático (WhatsApp empresarial da Meta) fica para depois | Criar o canal e mandar o link, para o botão no teaser |
-| 43 | Média | 22/12 09h25 | Reportagens do teaser: em tela larga o aumento de 30% é aplicado duas vezes (.wt-strip dentro de .wt-sec); corrigir? | Sim ou não |
 | 46 | Média | 22/12 | Página nova do Facebook, do zero, com orientação | Quando ele quiser começar |
 | 48 | Alta | 22/12 20h04 | Nuvem laranja em `en` e `pt` (DNS do Cloudflare). O desvio já está pronto no Worker (23/12); só falta este clique | Dois cliques, com passo a passo |
 | 49 | Média | 22/12 20h42 | Google Analytics: marcar `generate_lead` como evento principal e confirmar se albertoandrich@gmail.com é Administrador | Administrador > Eventos, com passo a passo |
@@ -120,3 +119,4 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - 22/12 20h57: texto do WhatsApp com pedido de compartilhar APROVADO por ele em PT; versões EN/ES/FR entregues no chat (links /en, /es, /fr; só UTC). GA conferido em tempo real 20h42. Instagram e LinkedIn entregues em PT, sem resposta ainda; oferecidas imagens (feed, stories, LinkedIn) e painel escuro da WAS com dados do GA para depois do lançamento.
 - 22/12 22h: Reel de 23 s (Instagram), capa e versão Status/LinkedIn entregues; código em ferramentas/reel (fotos.json lido de /tmp/fotos.json). WhatsApp dele restrito por 24 h desde ~21h50 de 22/12: não disparar em massa; sugeridos Status, Canal da WAS, listas pequenas. GA 21h54: 8 usuários, 1 generate_lead (falta marcar como evento principal).
 - 22/12 22h36: REEL PUBLICADO no Instagram da WAS (perfil parado: último post 16/8, anterior 18/7/2023). 4 inscrições reais no "Avise-me" até 22h10. Ele quer ajuda contínua para reerguer o perfil. Proposto calendário 23–31/12; aguarda o ok para produzir as peças. Falta: story com figurinha de link, fixar o Reel, LinkedIn, Canal do WhatsApp.
+- 43: 23/12 08h47: sim, corrigir. Feito no teaser 3.1.2 (faixa de reportagens e rodapé).
