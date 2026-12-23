@@ -10,7 +10,7 @@ Entrada com erro não é gravada, e o script termina com código 1. Nada é corr
 """
 import datetime, json, re, sys
 from pathlib import Path
-from urllib.parse import urlparse
+from urllib.parse import unquote, urlparse
 
 AQUI = Path(__file__).resolve().parent
 REPO = AQUI.parents[2]
@@ -43,7 +43,7 @@ def confere(c, hoje):
         lista = v if isinstance(v, list) else [v]
         for n in lista:
             if not isinstance(n, str) or not CERTO.fullmatch(n.strip()) or len(re.sub(r'\D', '', n)) < 2:
-                erros.append(f'{campo}: número inválido {n!r} (só dígitos, espaço, + ou *; vários números vão em lista ou com ' / ')')
+                erros.append(f'{campo}: número inválido {n!r} (só dígitos, espaço, + ou *; vários números vão em lista ou separados por espaço, barra, espaço)')
         if not lista:
             erros.append(f'{campo}: lista vazia (use null)')
         r[campo] = [n.strip() if isinstance(n, str) else n for n in lista] if isinstance(v, list) else (v.strip() if isinstance(v, str) else v)
@@ -65,6 +65,12 @@ def confere(c, hoje):
             continue
         nome = f.get('nome') if isinstance(f, dict) else None
         r['fontes'].append({'nome': nome or re.sub(r'^www\.', '', p.netloc), 'url': url})
+    # mesmo site em mais de uma fonte: o nome ganha o fim do endereço, para distinguir
+    sites = [f['nome'] for f in r['fontes']]
+    for f in r['fontes']:
+        fim = [x for x in urlparse(f['url']).path.split('/') if x]
+        if sites.count(f['nome']) > 1 and fim:
+            f['nome'] += ': ' + unquote(fim[-1])[:40]
     if not r['fontes']:
         erros.append('sem fonte')
     try:

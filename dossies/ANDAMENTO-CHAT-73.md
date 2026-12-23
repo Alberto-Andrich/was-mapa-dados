@@ -39,3 +39,12 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - [x] Menu 3.42 no ar 23/12 ~11h56: mapa, Histórias, Destinos, Gente, Serviços | Acervo, A WAS, lupa, idioma, tema (item 57 encerrado; ele aprovou 11h35). Atlas 1.0.20; e115, e116, e119 a e122 no ar. Faltam publicar e107 Coreia do Sul e e108 Taiwan (escritos).
 - [ ] Conta 2: e130 a e135 entregues no GitHub; falta eu gerar fotos, revisar e publicar. SEMPRE dar ao Alberto um relatório do que ela entregar (pedido de 23/12 11h35). Prompt 2 em conta2/PROMPT-2.md.
 - [ ] Tráfego: HTML comprimido 8 a 22 KB por página; arquivos comuns do Webflow ~207 KB na 1ª visita. Tarefa antes de 31/12: cache do HTML na borda (porteiro.js, depois da abertura).
+
+## 23/12, 12h10 a 12h40
+- [x] Menu 3.43 (Histórias com sugestões lado a lado) no ar e conferido; depois 3.44 (+ Saúde do viajante em Serviços).
+- [x] 17 destinos: Coreia do Sul, Taiwan e 7 da Oceania (atlas 1.0.21); Bahrein e123, Hong Kong e124, Síria e125, Coreia do Norte e126, Ilhas Marshall e137, Kiribati e138, Tuvalu e139, Nauru e140 (atlas 1.0.22). Oceania completa.
+- [x] Saúde do viajante no ar: /travel-health, página 6b2be745aa1d90d85a1958fa, v1/saude/saude-1.0.2.js, dados de 241 países. Guia: ferramentas/servicos/saude/LEIA.md e LEIA-pagina.md. Falta: revisão por profissional de saúde; bloco "Saúde" nos destinos; avisos de altitude (lote 4 da conta 2).
+- [x] Porteiro com cópia das páginas na borda (função pagina; ensaio com ?ensaio-cache=1: 738 ms -> 33 ms). Guia: ferramentas/robos/PORTEIRO.md.
+- [x] Certificado dos fotógrafos aprovado (formato 4): ferramentas/certificado/faz.py. Falta a assinatura em PNG (item 60). Lista de 26 fotógrafos e mensagens em /home/claude/privado/fotografos (fora do repositório; dados públicos de crédito e canal).
+- [ ] Resgate e emergência: página em ferramentas/servicos/emergencia (assistente), telefones na conta 2 (lote 3: Ásia e Oceania já entregues).
+- [ ] Instagram 27/12 e 29/12 com assistente; 28/12 Reel do mapa; 30/12 "Falta 1 dia"; 31/12 "É hoje" e "Está no ar".

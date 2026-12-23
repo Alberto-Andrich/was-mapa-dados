@@ -1,6 +1,6 @@
 # Resgate e emergência: página /emergency-numbers (1.0.0, 23/12/2026)
 
-Nada foi publicado. Falta o `paises.json` verdadeiro: a outra conta ainda não entregou os telefones (lote 3).
+Nada foi publicado. O `paises.json` desta pasta é parcial: 75 países da Ásia e da Oceania, os que a outra conta (lote 3) já tinha entregado em 23/12. Rodar `junta.py` de novo quando chegarem África, Europa e Américas.
 
 ## Arquivos
 - `emergencia-1.0.0.js`: a página inteira, dentro de `#was-emergencia`.
@@ -49,6 +49,7 @@ O script escreve os dados schema.org (WebPage, caminho da página e fontes).
 - A última ficha aberta fica no aparelho (`localStorage`, chave `was-emergencia-ficha`) e aparece com a data se os dados não carregarem.
 
 ## Limites e pendências
+- **Telefones:** Coreia do Norte (`kp`) e Tokelau (`tk`) estão sem nenhum número confirmado; Coreia do Norte e Wallis e Futuna (`wf`) têm só uma fonte.
 - **Sem internet:** a ficha guardada só aparece se o navegador ainda tiver a página e o script. Abrir o site do zero sem sinal não funciona; para isso seria preciso um service worker no domínio do site. Por isso a página sugere imprimir ou salvar em PDF.
 - **Números com `*`:** alguns celulares não ligam por link com asterisco. Se houver algum, testar em iPhone e Android.
 - **Guias:** a leitura das fontes foi feita por resumo automático de cópias guardadas. Reler no original antes de publicar.
