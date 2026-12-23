@@ -140,11 +140,11 @@
       '@media (max-width:991px){' + r(' .er-g', 'grid-template-columns:repeat(2,minmax(0,1fr))') + '}@media (max-width:600px){' + r(' .er-g', 'grid-template-columns:minmax(0,1fr)') + '}' +
       r(' .er-c', 'background:#161b22!important;border:1px solid #2d3748;border-radius:10px;padding:18px 20px', 'background:#fff!important;border-color:#d8d1c2') +
       r(' .er-c>:last-child', 'margin-bottom:0') +
-      r(' .er-n', 'display:flex;flex-direction:column') + r(' .er-n h3', 'flex:1 0 auto') +
+      r(' .er-n', 'display:flex;flex-direction:column') +
       r(' .er-tl', 'width:100%;margin:0 0 8px;padding:10px 12px;gap:12px;font-size:clamp(26px,2.4vw,34px);line-height:1.15;font-variant-numeric:tabular-nums') +
       r(' .er-tl svg', 'flex:0 0 24px;width:24px;height:24px;fill:currentColor') +
       r(' .er-ds', 'grid-column:1/-1;border:2px solid #e05a4f', 'border-color:#b90000') + r(' .er-ds .er-tl', 'font-size:clamp(40px,6vw,64px);max-width:560px') + r(' .er-ds h3', 'font-size:22px') +
-      r(' .er-ac', 'display:flex;flex-wrap:wrap;gap:12px;margin-left:auto') + r(' .er-ac .er-bt', 'margin-left:0') +
+      r(' .er-ac', 'display:flex;flex-wrap:wrap;gap:12px;margin:0 0 12px') + r(' .er-lg', 'font-size:22px') +
       r(' .er-vl', 'border-left:0;background:#1c2330!important;border:1px solid #e05a4f;border-radius:8px;padding:14px 18px;margin:0 0 16px', 'background:#fff!important;border-color:#b90000') +
       r(' .er-pr', 'display:none') +
       r(' dl', 'margin:0 0 12px') + r(' dt', 'font-weight:400;font-size:16px;color:#aeb8c5!important;margin:0', 'color:#4a5360!important') +
@@ -167,7 +167,7 @@
       r(' .er-al', 'background:#3a1214!important;border-radius:8px;padding:14px 18px;margin:18px 0 14px', 'background:#fbe9e6!important') +
       r(' .er-al h4', 'font:700 17px/1.3 Montserrat,system-ui,sans-serif;margin:0 0 8px;color:#ffb4ab!important', 'color:#8f1010!important') +
       r(' .er-al ul', 'margin:0;padding:0 0 0 20px;list-style:disc') + r(' .er-al li', 'margin:0 0 6px;max-width:75ch') +
-      '@media (max-width:600px){' + r('', 'padding:32px 0 40px') + r(' .er-in', 'font-size:17px') + r(' .er-ac', 'margin-left:0;width:100%') + r(' .er-ac .er-bt', 'flex:1 1 auto;padding:9px 12px') + r(' .er-lk .er-bt', 'width:100%') + r(' .er-c', 'padding:14px 16px') + r(' .er-g', 'gap:12px') + '}' +
+      '@media (max-width:600px){' + r('', 'padding:32px 0 40px') + r(' .er-in', 'font-size:17px') + r(' .er-ac .er-bt', 'flex:1 1 auto;padding:9px 12px') + r(' .er-lk .er-bt', 'width:100%') + r(' .er-c', 'padding:14px 16px') + r(' .er-g', 'gap:12px') + '}' +
       '@media (prefers-reduced-motion:reduce){' + r(' *, .er-gb::after', 'transition:none!important') + '}' +
       '@media print{@page{margin:12mm}.er-np{display:none!important}html,body{background:#fff!important;margin:0!important;padding:0!important;min-height:0!important;height:auto!important}' +
       pr('', 'background:#fff!important;color:#000!important;padding:0;font-size:11pt;line-height:1.35') + pr(' .er', 'padding:0;max-width:none') +
@@ -193,7 +193,7 @@
   function cartao(campo, c, forte) {
     var ns = tel(c[campo]), t = esc(T(X[campo]));
     return '<div class="er-c er-n' + (forte ? ' er-ds' : '') + '" data-campo="' + campo + '"><h3>' + t + '</h3>' + (ns.length ? ns.map(function (n) {
-      return '<a class="er-bt er-vm er-tl" href="tel:' + n.replace(/[^\d+*]/g, '') + '" aria-label="' + t + ': ' + esc(T(X.liga)) + ' ' + esc(n) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>' + esc(n.replace(/ /g, '\u00a0')) + '</span></a>';
+      return '<a class="er-bt er-vm er-tl' + (n.length > 11 ? ' er-lg' : '') + '" href="tel:' + n.replace(/[^\d+*]/g, '') + '" aria-label="' + t + ': ' + esc(T(X.liga)) + ' ' + esc(n) + '"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.6 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>' + esc(n.replace(/ /g, '\u00a0')) + '</span></a>';
     }).join('') + (forte ? '<p>' + esc(T(X.geralP)) + '</p>' : '') : '<p class="er-sd">' + esc(T(X.sem)) + '</p>') + '</div>';
   }
   /* c = registro do país; velha = data em que a ficha foi guardada, quando os dados não carregam */
@@ -201,11 +201,12 @@
     var nm = tx(c.nome) || k.toUpperCase(), g = tel(c.geral).length;
     var forte = g && !['policia', 'ambulancia', 'bombeiros'].some(function (f) { return tel(c[f]).length; });
     var ordem = g ? ['geral', 'policia', 'ambulancia', 'bombeiros'] : ['policia', 'ambulancia', 'bombeiros', 'geral'];
-    return '<div class="er-hd">' + band(k, 'er-b2') + '<h2 class="er-h" tabindex="-1">' + esc(nm) + '</h2><div class="er-ac"><button type="button" class="er-bt er-vm" data-imprime>' + esc(T(X.imp)) + '</button><button type="button" class="er-bt" data-fecha>' + esc(T(X.limpa)) + '</button></div></div>' +
+    return '<div class="er-hd">' + band(k, 'er-b2') + '<h2 class="er-h" tabindex="-1">' + esc(nm) + '</h2></div>' +
       (velha ? '<div class="er-vl" role="alert"><p><b>' + esc(T(X.velha)).replace('%d', dt(velha)) + (pedido ? ' ' + esc(T(X.outra)).replace('%p', esc(nm)) : '') + '</b></p><button type="button" class="er-bt er-gd" data-denovo>' + esc(T(X.denovo)) + '</button></div>' : '') +
       '<div class="er-g">' + ordem.concat(['resgate_montanha', 'resgate_mar']).map(function (f) { return cartao(f, c, f === 'geral' && forte); }).join('') + '</div>' +
       (tx(c.obs) ? '<div class="er-c" style="margin-bottom:16px"><h3>' + esc(T(X.obs)) + '</h3><p>' + esc(tx(c.obs)) + '</p></div>' : '') +
       '<p class="er-m er-gd" data-guardada hidden></p>' +
+      '<div class="er-ac"><button type="button" class="er-bt er-vm" data-imprime>' + esc(T(X.imp)) + '</button><button type="button" class="er-bt" data-fecha>' + esc(T(X.limpa)) + '</button></div>' +
       '<div class="er-lk"><a class="er-bt" href="' + PRE + '/alerts?pais=' + k.toUpperCase() + '">' + esc(T(X.vejaA)) + '</a><a class="er-bt" href="' + PRE + '/travel-health?pais=' + k + '">' + esc(T(X.vejaS)) + '</a><a class="er-bt" href="' + PRE + '/travel-requirements?pais=' + k + '">' + esc(T(X.vejaB)) + '</a></div>' +
       fontes(c.fontes, c.conferido) + '<p class="er-pr">' + esc(T(X.h1)) + ', World Adventure Society: ' + esc(location.host + path) + '?pais=' + k + '</p>';
   }
