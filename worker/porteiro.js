@@ -72,7 +72,7 @@ export function completa(r, url, ensaio) {
 }
 
 // 23/12/2026, pedido do Alberto: páginas de apoio, doação e associação fora do ar até a WAS regularizar os papéis. Desfazer: apagar APOIO e as 2 linhas que o usam.
-const APOIO = /^(\/(?:en|es|fr))?\/(?:membership|membros|members|miembros|membres|planos-de-associacao)(?:\/|$)/;
+const APOIO = /^(\/(?:en|es|fr))?\/(?:membership|membros|members|miembros|membres|planos-de-associacao|contact\/members-area\/register-(?:member|benefit-company))(?:\/|$)/;
 const semApoio = p => { const m = p.match(APOIO); return m ? vai((m[1] || '') + '/about/meet-the-was', 302, { 'cache-control': 'no-store' }) : null; };
 
 export async function porteiro(req, url, agora = Date.now()) {
