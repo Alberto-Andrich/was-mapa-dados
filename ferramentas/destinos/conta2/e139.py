@@ -45,7 +45,7 @@ def _src(lg): return [(u, t[lg]) for u, t in SRC]
 
 D['pt'] = dict(
  name='Funafuti — as ilhotas protegidas e a pista-praça de Tuvalu',
- headline='Funafuti, em Tuvalu: seis ilhotas vazias, uma lagoa enorme e uma capital mais estreita que um campo de futebol',
+ headline='Funafuti, em Tuvalu: seis ilhotas vazias, uma lagoa enorme e uma ilha que em alguns trechos tem 20 metros de largura',
  kick='Atol e recifes · Tuvalu',
  resumo='Tuvalu é um dos países menos visitados do mundo e um dos mais baixos. No lado oeste da lagoa de Funafuti, uma reserva guarda recifes e seis ilhotas sem moradores. No lado leste vive a capital, em volta de uma pista de avião que à tarde vira praça. É uma viagem simples e inesquecível.',
  seo_t='Funafuti (Tuvalu): guia da lagoa e das ilhotas | WAS',
@@ -89,7 +89,7 @@ D['pt'] = dict(
 )
 D['en'] = dict(
  name='Funafuti — the protected islets and the runway square of Tuvalu',
- headline='Funafuti, Tuvalu: six empty islets, a huge lagoon and a capital narrower than a football pitch',
+ headline='Funafuti, Tuvalu: six empty islets, a huge lagoon and an island only 20 metres wide in places',
  kick='Atoll and reefs · Tuvalu',
  resumo='Tuvalu is one of the least visited countries in the world and one of the lowest. On the west side of the Funafuti lagoon, a reserve protects reefs and six islets with no residents. On the east side lives the capital, around an airstrip that turns into a town square in the afternoon. It is a simple, unforgettable trip.',
  seo_t='Funafuti (Tuvalu): a guide to the lagoon and islets | WAS',
@@ -133,7 +133,7 @@ D['en'] = dict(
 )
 D['es'] = dict(
  name='Funafuti — los islotes protegidos y la pista-plaza de Tuvalu',
- headline='Funafuti, en Tuvalu: seis islotes vacíos, una laguna enorme y una capital más estrecha que un campo de fútbol',
+ headline='Funafuti, en Tuvalu: seis islotes vacíos, una laguna enorme y una isla que en algunos tramos mide 20 metros de ancho',
  kick='Atolón y arrecifes · Tuvalu',
  resumo='Tuvalu es uno de los países menos visitados del mundo y uno de los más bajos. Al oeste de la laguna de Funafuti, una reserva protege arrecifes y seis islotes sin habitantes. Al este vive la capital, alrededor de una pista de avión que por la tarde se vuelve plaza. Es un viaje sencillo e inolvidable.',
  seo_t='Funafuti (Tuvalu): guía de la laguna y los islotes | WAS',
@@ -177,7 +177,7 @@ D['es'] = dict(
 )
 D['fr'] = dict(
  name='Funafuti — les îlots protégés et la piste-place des Tuvalu',
- headline='Funafuti, aux Tuvalu : six îlots vides, un immense lagon et une capitale plus étroite qu’un terrain de football',
+ headline='Funafuti, aux Tuvalu : six îlots vides, un immense lagon et une île large de 20 mètres par endroits',
  kick='Atoll et récifs · Tuvalu',
  resumo='Les Tuvalu sont l’un des pays les moins visités du monde et l’un des plus bas. À l’ouest du lagon de Funafuti, une réserve protège des récifs et six îlots sans habitants. À l’est vit la capitale, autour d’une piste d’avion qui devient une place l’après-midi. C’est un voyage simple et inoubliable.',
  seo_t='Funafuti (Tuvalu) : guide du lagon et des îlots | WAS',
