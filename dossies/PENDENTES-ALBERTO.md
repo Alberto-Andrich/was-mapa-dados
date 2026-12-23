@@ -18,7 +18,6 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 50 | Baixa | 22/12 21h58 | Canal do WhatsApp da WAS (= item 40) e filtro do Gmail para as inscrições | Dizer se quer |
 | 51 | Baixa | 22/12 20h47 | Painel escuro da WAS com os números do Analytics, depois do lançamento | Sim ou não |
 | 54 | Alta | 23/12 | Cloudflare: ligar as opções contra robôs no painel, antes de 31/12 | No computador, com passo a passo (CHECKLIST-ATE-31-12.md, A2) |
-| 55 | Alta | 23/12 09h42 | Conta da WAS para receber doações: ainda não existe; ele quer aberta até o lançamento. Orientado: Cora hoje (aceita associação; ata de posse) e Asaas depois, para doação mensal | Dizer se a ata da diretoria está registrada e com mandato em vigor; avisar quando enviar o pedido |
 | 56 | Alta | 23/12 09h50 | As páginas dizem "Pautado e revisado pelo Conselho Editorial. Redigido com IA". Alguém do Conselho lê cada página? Se não, mudar para uma frase exata antes do lançamento (sugestão: "Pauta do Conselho Editorial. Redigido com IA, com fontes citadas") | Qual frase usar |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
@@ -122,3 +121,5 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - 22/12 22h: Reel de 23 s (Instagram), capa e versão Status/LinkedIn entregues; código em ferramentas/reel (fotos.json lido de /tmp/fotos.json). WhatsApp dele restrito por 24 h desde ~21h50 de 22/12: não disparar em massa; sugeridos Status, Canal da WAS, listas pequenas. GA 21h54: 8 usuários, 1 generate_lead (falta marcar como evento principal).
 - 22/12 22h36: REEL PUBLICADO no Instagram da WAS (perfil parado: último post 16/8, anterior 18/7/2023). 4 inscrições reais no "Avise-me" até 22h10. Ele quer ajuda contínua para reerguer o perfil. Proposto calendário 23–31/12; aguarda o ok para produzir as peças. Falta: story com figurinha de link, fixar o Reel, LinkedIn, Canal do WhatsApp.
 - 43: 23/12 08h47: sim, corrigir. Feito no teaser 3.1.2 (faixa de reportagens e rodapé).
+
+- 55: 23/12 09h56: SUSPENSO. Sem doação, apoio, associação nem conta bancária no lançamento. Primeiro a regularização da WAS com a contabilidade, em janeiro de 2027. Não lembrar disso antes de janeiro.
