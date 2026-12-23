@@ -62,3 +62,4 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - [x] Página de erro nova: pagina404 1.0.2. /temas/... vazios: noindex, fora do sitemap e desvio para a busca no porteiro (testes 44 ok). Títulos SEO em conteudo-geral e historias.
 - [ ] Gemini e ChatGPT do Alberto: calendário da aventura 2027 e conferência de 20 destinos. Conferir tudo antes de usar.
 - [ ] Reler avisos: Petra, Angkor, Tayrona, Machu Picchu (31/12); Huascarán depois de 31/03/2027.
+- [x] 23/12, 15h50: lote 6 (e178 a e187) no ar, atlas 1.0.27; 383 destinos, 242 de 243 países e territórios (falta Tokelau, guardado). Altitude: 71 destinos (altitudes-2, saude 1.0.5, servicos-destino 1.0.3); faltam Ladakh, Cotopaxi e Colca. Lote 7 (e188 a e212) escrito para a conta 2: PROMPT-4.md.
