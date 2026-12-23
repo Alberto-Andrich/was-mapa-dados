@@ -5,8 +5,18 @@
   "recusadas": []
  },
  "8cb060c64d": {
-  "termo": "coral bleaching",
-  "candidatas": [],
+  "termo": "File:Coral Reef Bleaching.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Coral Reef Bleaching.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Coral_Reef_Bleaching.jpg/1920px-Coral_Reef_Bleaching.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Coral_Reef_Bleaching.jpg",
+    "lic": "CC BY 2.0",
+    "autor": "Jay Galvin",
+    "w": 4261,
+    "h": 2661
+   }
+  ],
   "recusadas": []
  },
  "b88b9ccb04": {
@@ -151,66 +161,8 @@
  },
  "98fc9243c5": {
   "termo": "Mount Everest west ridge",
-  "candidatas": [
-   {
-    "titulo": "File:Everest West Ridge, Mount Everest, Himalayas.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Everest_West_Ridge,_Mount_Everest,_Himalayas.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Vyacheslav Argenberg",
-    "w": 3409,
-    "h": 2688
-   },
-   {
-    "titulo": "File:Hillary Step near Everest top (retouched).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Hillary_Step_near_Everest_top_%28retouched%29.jpg/1920px-Hillary_Step_near_Everest_top_%28retouched%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Hillary_Step_near_Everest_top_(retouched).jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Debasish biswas kolkata Derivative work MagentaGreen",
-    "w": 2816,
-    "h": 2112
-   },
-   {
-    "titulo": "File:Mount Everest, the reconnaissance, 1921 (1922) (14745980196).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Mount_Everest%2C_the_reconnaissance%2C_1921_%281922%29_%2814745980196%29.jpg/1920px-Mount_Everest%2C_the_reconnaissance%2C_1921_%281922%29_%2814745980196%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Mount_Everest,_the_reconnaissance,_1921_(1922)_(14745980196).jpg",
-    "lic": "No restrictions",
-    "autor": "Internet Archive Book Images",
-    "w": 2128,
-    "h": 1530
-   },
-   {
-    "titulo": "File:ISS056-E-201412 - View of Himalayas - Mount Everest (East side) - Changtse Peak - Pumori - West Lingtren - West Rongbuk Glacier (cropped).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg/1920px-ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_(East_side)_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_(cropped).jpg",
-    "lic": "Public domain",
-    "autor": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
-    "w": 2644,
-    "h": 1772
-   }
-  ],
-  "recusadas": [
-   [
-    "File:Mount Everest, West Ridge.jpg",
-    "largura 513"
-   ],
-   [
-    "File:Everest with West Ridge (cropped).jpg",
-    "largura 581"
-   ],
-   [
-    "File:Mt Everest north face marked01.png",
-    "largura 720"
-   ],
-   [
-    "File:North face marked.png",
-    "largura 720"
-   ],
-   [
-    "File:Lage des Mount Everest.PNG",
-    "largura 500"
-   ]
-  ]
+  "candidatas": [],
+  "recusadas": []
  },
  "53219799b9": {
   "termo": "File:Adult Caenorhabditis elegans.jpg",
