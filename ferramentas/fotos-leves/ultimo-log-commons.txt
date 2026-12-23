@@ -1,8 +1,10 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 776 erros: 0
-lista: 82; faltam: 2
-ok Chimgan_09-4ff19aa7 (1920, 1275)
-ok Sungei_Buloh_Wetland_Reserve_202408_10-1cee6c7a (1920, 1245)
-novas: 2 prontas: 778 erros: 0
+novas: 0 prontas: 778 erros: 0
+lista: 86; faltam: 4
+ok Failaka_Island-ad9ea37d (1920, 1440)
+ok Khongoryn_Els_05-bfc7a0e6 (1920, 1280)
+ok Phnom_Kulen__Cambodia__2211417201_-980d7e46 (1920, 1440)
+ok The_marshes_of_Iraq-beed31c1 (1920, 1280)
+novas: 4 prontas: 782 erros: 0
