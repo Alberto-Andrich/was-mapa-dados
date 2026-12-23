@@ -1,9 +1,20 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 814 erros: 0
-lista: 121; faltam: 3
-ok Corbi_re_Lighthouse__Jersey__Unsplash_-8b37e2c8 (1920, 1280)
-ok K_kar_aerial-94cd215e (1920, 1114)
-ok Sark_Coupee-4c1b444b (1920, 1285)
-novas: 3 prontas: 817 erros: 0
+novas: 0 prontas: 817 erros: 0
+lista: 135; faltam: 14
+ok CH_VS_Zermatt_2021-10-17_Matterhorn_8726-3b9819ab (1920, 1280)
+ok Dead_Vlei__Sossusvlei__Namibia__2018-08-06__DD_086-304791b2 (1920, 1283)
+ok El_Monasterio__Petra__Jordania__2011-09-30__DD_01-f0b811ab (1920, 1269)
+ok Emerald_Lakes__NZ-1939b7c8 (1920, 1440)
+ok Fuji_Kawaguchi_457-372e0afc (1920, 1280)
+ok Icebergs_in_Hooker_Glacier_Lake_in_front_of_Aoraki_Mount_Coo-727b8aca (1920, 1276)
+ok Machu_Picchu__Per___2015-07-30__DD_39-b05dd626 (1920, 1649)
+ok North_over_the_Quiraing__Isle_of_Skye-961af502 (1920, 1280)
+ok Overlook_trail_view_-_Zion_Canyon-50bcfda4 (1920, 1087)
+ok Panorama_of_Aiguille_du_Midi_station_and_Mont_Blanc_glaciers-71db1c3e (1920, 768)
+ok Reine_in_Lofoten__Norway__2012_October-e3ab60d1 (1920, 1445)
+ok Tre_Cime_di_Lavaredo_from_Monte_Specie__Val_Pusteria__Trenti-9b9ccf2d (1920, 1280)
+ok Trolltunga_2-90b83b9b (1920, 1280)
+ok Vista_a_rea_del_delta_del_Okavango__Botsuana__2018-08-01__DD-a6ea5737 (1920, 1281)
+novas: 14 prontas: 831 erros: 0
