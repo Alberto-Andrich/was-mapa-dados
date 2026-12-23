@@ -23,3 +23,7 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - [ ] Conta 2 (Oceania): instruções em ferramentas/destinos/conta2/. Quando houver eNNN.py lá: conferir, gerar foto, mover para o gerador e fechar.
 - [ ] Análise e plano de apoio: PLANO-APOIO-E-PESQUISA-2027.md.
 - [x] Instagram 24/12: post e story de Natal enviados ao Alberto (ferramentas/instagram/2026-12-24). Próxima peça: 26/12, 'quem foi o primeiro a…?' (25/12 é só story: usar o de Natal).
+- [x] 23/12 09h56: apoio, doação e associação fora do site (menu 3.38, porteiro, 8 planos, 3 páginas, busca). Ver backup-webflow/sem-apoio-2026-12-23/LEIA.md. Publicado 10h05 e 10h07; conferido.
+- [x] e102 Turcomenistão no ar; atlas 1.0.15 (inclui Tailândia e Turcomenistão). Próximo: 1.0.16.
+- [ ] e103 Quirguistão (Song-Kul): texto pronto; falta a foto (trocar 'PENDENTE'). Próximo gerador novo: e104.
+- [ ] Alberto no computador: esperando a nuvem laranja em en e pt (item 48); depois item 54, 49, 36.
