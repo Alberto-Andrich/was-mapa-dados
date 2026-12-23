@@ -83,7 +83,9 @@ def fmt(x, l, nd=1):
 
 ANT = {}
 try:
-    for it in json.load(open(P('v1/alerta/alertas.json'))).get('itens', []): ANT.setdefault(it.get('src'), []).append(it)
+    for it in json.load(open(P('v1/alerta/alertas.json'))).get('itens', []):
+        if it.get('b'): it['tit'], it['txt'] = it['b']  # volta ao texto sem "País:" (o padrão é aplicado no fim, uma vez só)
+        ANT.setdefault(it.get('src'), []).append(it)
 except Exception: pass
 ITENS, OK, FALHA = [], [], []
 def fonte(nome):
@@ -242,13 +244,16 @@ def _():
         doenca, lugar = (partes + [''])[:2]
         if not lugar and ',' in t:
             doenca, lugar = [x.strip() for x in t.split(',', 1)]
+        if not lugar:  # "Nipah virus infection-India": hífen colado; só vale se o fim for exatamente um país
+            h = re.match(r'(.+)[–—-]([^–—-]+)$', t)
+            if h and (norm(h.group(2)) in NOME or norm(h.group(2)) in SIN): doenca, lugar = h.group(1).strip(), h.group(2).strip()
         c = [x for x in [iso(y) for y in re.split(r',| and ', lugar)] if x]
         nomes = next((n for k, n in DOENCA.items() if k in doenca.lower()), None)
         if not nomes:
             if not re.search(r'virus|fever|disease|infection|outbreak|syndrome|influenza|pox', doenca, re.I):
                 log('  OMS ignorado (não é surto):', t); continue
             nomes = [doenca] * 4
-        REG = {'global': ['vários países', 'several countries', 'varios países', 'plusieurs pays'], 'multi-country': ['vários países', 'several countries', 'varios países', 'plusieurs pays'],
+        REG = {'global': ['Mundo', 'World', 'Mundo', 'Monde'], 'multi-country': ['Vários países', 'Several countries', 'Varios países', 'Plusieurs pays'],
                'african region': ['África (região da OMS)', 'Africa (WHO region)', 'África (región de la OMS)', 'Afrique (région de l’OMS)'],
                'region of the americas': ['Américas (região da OMS)', 'Americas (WHO region)', 'Américas (región de la OMS)', 'Amériques (région de l’OMS)'],
                'eastern mediterranean': ['Mediterrâneo Oriental (região da OMS)', 'Eastern Mediterranean (WHO region)', 'Mediterráneo Oriental (región de la OMS)', 'Méditerranée orientale (région de l’OMS)']}
@@ -257,7 +262,7 @@ def _():
         tit_ = [f'{nomes[i]}{chr(160) + ":" if i == 3 else ":"} {l[i]}' if l[i] else nomes[i] for i in range(4)]
         url = 'https://www.who.int/emergencies/disease-outbreak-news/item/' + (v.get('UrlName') or '')
         ITENS.append(dict(id='oms-' + (v.get('UrlName') or norm(t).replace(' ', '-'))[:80], src='oms', t='epidemia', g=2, p=c, lat=None, lon=None, d=d, ate=d,
-            tit=tit_,
+            tit=nomes, lug=None if c else l if any(l) else None,
             txt=['Surto notificado pela Organização Mundial da Saúde. Antes de viajar, confira vacinas e cuidados com um serviço de saúde do viajante.',
                  'Outbreak reported by the World Health Organization. Before travelling, check vaccines and precautions with a travel health service.',
                  'Brote notificado por la Organización Mundial de la Salud. Antes de viajar, consulte vacunas y precauciones con un servicio de salud del viajero.',
@@ -327,7 +332,7 @@ def _():
 _vistos = set(); _novos = []
 for x in ITENS:
     if x['t'] == 'epidemia':
-        k = (x['tit'][1].split(':')[0], tuple(sorted(x['p'])) or x['tit'][1])
+        k = (x['tit'][1], tuple(sorted(x['p'])) or str(x.get('lug')))
         if k in _vistos: continue
         _vistos.add(k)
     _novos.append(x)
@@ -391,6 +396,33 @@ for c, a in sorted(AV.items()):
     ITENS.append(it)
 if not AV and ('eua' in FALHA and 'reino-unido' in FALHA):
     ITENS.extend(ANT.get('avisos', []))
+
+# ---------- título padrão: "País: o que acontece" em TODOS os cartões (pedido do Alberto, 23/12/2026 08h39) ----------
+E_ = [' e ', ' and ', ' y ', ' et ']; DP = [': ', ': ', ': ', chr(160) + ': ']
+MAR = {'al': ['Oceano Atlântico', 'Atlantic Ocean', 'Océano Atlántico', 'Océan Atlantique'], 'ep': ['Oceano Pacífico', 'Pacific Ocean', 'Océano Pacífico', 'Océan Pacifique']}
+FIXO = re.compile(r'(Ebola|Lassa|Marburg|Nipah|Zika|Oropouche|Rift|Crimean|Middle East|Legionell|Hurricane|Kilauea|[A-Z]{2,})')
+def onde(x):
+    ps = x.get('p') or []
+    if ps:
+        r = []
+        for i in range(4):
+            ns = [pn(c, i) for c in ps]
+            r.append(ns[0] if len(ns) == 1 else ', '.join(ns[:-1]) + E_[i] + ns[-1] if len(ns) <= 3 else ', '.join(ns[:3]) + [' e outros', ' and others', ' y otros', ' et d’autres'][i])
+        return r
+    if x.get('lug'): return x['lug']
+    if x['t'] == 'ciclone': return MAR['al' if (x.get('id') or '').startswith('nhc-al') or (x.get('lon') is not None and -75 < x['lon'] < 20) else 'ep'] if x['src'] == 'nhc' else ['Mar aberto', 'Open sea', 'Mar abierto', 'Haute mer']
+    if x.get('lat') is not None: return ['Mar aberto', 'Open sea', 'Mar abierto', 'Haute mer']
+    return ['Vários países', 'Several countries', 'Varios países', 'Plusieurs pays']
+for x in ITENS:
+    if x['t'] in ('aviso', 'conflito') and x['src'] == 'avisos': continue
+    base = [x['tit'], x['txt']]; o = onde(x); tit, txt = [], []
+    for i in range(4):
+        w = x['tit'][i]
+        manter = FIXO.match(w) or (i == 1 and x['t'] in ('vulcao', 'ciclone'))  # em inglês, nome próprio primeiro: "Kilauea volcano active"
+        tit.append(o[i] + DP[i] + (w if manter else w[:1].lower() + w[1:]))
+        y = x['txt'][i]; lista_ = ', '.join(pn(c, i) for c in x.get('p') or [])
+        txt.append(y[len(lista_) + 2:] if lista_ and y.startswith(lista_ + '. ') else y)
+    x['b'], x['tit'], x['txt'] = base, tit, txt
 
 # ---------- gravar ----------
 ITENS.sort(key=lambda x: (-x['g'], x['t'] != 'conflito', x['t'] != 'aviso', x.get('d') or ''), reverse=False)
