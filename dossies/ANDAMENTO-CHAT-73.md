@@ -31,3 +31,6 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - [x] 23/12: item 48 feito pelo Alberto (nuvem laranja em en e pt); testado: en -> /en, pt -> /. Parecer do menu enviado, esperando decisão (item 57).
 - [x] e103 Quirguistão (Song-Kul) no ar 23/12 ~10h55, item 6b2bd137b0c0a80f709e111d; atlas 1.0.16. Próximo atlas: 1.0.17.
 - [ ] Assistente escrevendo e104 (Omã) e e105 (Catar); eu escrevo e106 (Tadjiquistão). Fotos pedidas: Arábia Saudita (Hegra), Taiwan (Taroko), Coreia do Sul (Seoraksan), Laos (Kong Lor), Maldivas (manta), Líbano (Qadisha).
+- [x] e104 Omã (6b2bd2fd45ad96cea3def375), e105 Catar (6b2bd2fd45ad96cea3def37a), e106 Tadjiquistão (6b2bd2bacedf2ee8cf819a69) no CMS; atlas 1.0.17. Próximo atlas: 1.0.18.
+- [ ] Assistentes: e107 Coreia do Sul, e108 Taiwan, e109 Laos, e110 Maldivas, e111 Arábia Saudita, e112 Timor-Leste. Faltam na Ásia: Chipre, Líbano (foto pronta), Camboja, Mongólia, Filipinas, Kuwait, Singapura, Uzbequistão, Hong Kong, Bahrein, Iraque, Mianmar.
+- [ ] Menu (item 57), proposta de 10h55: mapa, Histórias, Destinos, Gente, Serviços / Acervo, A WAS, lupa, idioma, tema. Esperando o sim do Alberto. Histórias = Grandes reportagens + Séries; Acervo vira menu próprio.
