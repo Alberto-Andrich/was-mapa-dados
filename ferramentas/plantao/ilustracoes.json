@@ -1,11 +1,21 @@
 {
  "bb5585a6d3": {
-  "termo": "Greenland ice sheet",
-  "candidatas": [],
+  "termo": "File:Helicopter is taking off Greenland ice sheet 1.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Helicopter is taking off Greenland ice sheet 1.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Helicopter_is_taking_off_Greenland_ice_sheet_1.jpg/1920px-Helicopter_is_taking_off_Greenland_ice_sheet_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Helicopter_is_taking_off_Greenland_ice_sheet_1.jpg",
+    "lic": "CC BY-SA 3.0",
+    "autor": "Brocken Inaglory",
+    "w": 2212,
+    "h": 1350
+   }
+  ],
   "recusadas": []
  },
  "9e6ce64c7d": {
-  "termo": "Everest Kala Patthar",
+  "termo": "File:Everest, Himalayas.jpg",
   "candidatas": [
    {
     "titulo": "File:Everest, Himalayas.jpg",
@@ -15,40 +25,23 @@
     "autor": "Vyacheslav Argenberg",
     "w": 4032,
     "h": 2688
-   },
-   {
-    "titulo": "File:Everest, Nuptse, Khumbu Glacier, Nepal, Himalayas.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Everest%2C_Nuptse%2C_Khumbu_Glacier%2C_Nepal%2C_Himalayas.jpg/1920px-Everest%2C_Nuptse%2C_Khumbu_Glacier%2C_Nepal%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Everest,_Nuptse,_Khumbu_Glacier,_Nepal,_Himalayas.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Vyacheslav Argenberg",
-    "w": 3806,
-    "h": 2688
-   },
-   {
-    "titulo": "File:Everest kalapatthar crop.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Everest_kalapatthar_crop.jpg/1920px-Everest_kalapatthar_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Everest_kalapatthar_crop.jpg",
-    "lic": "CC BY-SA 2.5",
-    "autor": "Photo by Pavel Novak",
-    "w": 2299,
-    "h": 2811
-   },
-   {
-    "titulo": "File:Sunset view of Everest.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Sunset_view_of_Everest.jpg/1920px-Sunset_view_of_Everest.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Sunset_view_of_Everest.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Nir B. Gurung",
-    "w": 6000,
-    "h": 4000
    }
   ],
   "recusadas": []
  },
  "ac7380454c": {
-  "termo": "manta ray Mobula birostris",
-  "candidatas": [],
+  "termo": "File:Giant Manta AdF.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Giant Manta AdF.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Giant_Manta_AdF.jpg/1920px-Giant_Manta_AdF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Giant_Manta_AdF.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Arturo de Frias Marques",
+    "w": 3000,
+    "h": 1987
+   }
+  ],
   "recusadas": []
  },
  "b116be9160": {
@@ -97,8 +90,18 @@
   "recusadas": []
  },
  "518b52d197": {
-  "termo": "Apollo 17 Taurus-Littrow",
-  "candidatas": [],
+  "termo": "File:NASA Apollo 17 Lunar Roving Vehicle.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:NASA Apollo 17 Lunar Roving Vehicle.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/NASA_Apollo_17_Lunar_Roving_Vehicle.jpg/1920px-NASA_Apollo_17_Lunar_Roving_Vehicle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:NASA_Apollo_17_Lunar_Roving_Vehicle.jpg",
+    "lic": "Public domain",
+    "autor": "NASA / Harrison H. Schmitt",
+    "w": 3000,
+    "h": 3000
+   }
+  ],
   "recusadas": []
  },
  "a9d5510134": {
