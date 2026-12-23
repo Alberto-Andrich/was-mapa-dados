@@ -20,3 +20,4 @@ Copiar o modelo `backup-webflow/destinos-europa-2026-12-20/gerador/e106.py` (Tad
 ## Andamento
 A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e130 Fiji, 23/12/2026 11h32: pronto. Sem confirmar em fonte oficial: preço da entrada das cachoeiras de Tavoro (um resort informa 50 dólares fijianos; ficou fora do texto). A foto mostra a costa de Taveuni; não há foto livre das cachoeiras em paisagem com 2000 px.
+- e131 Palau, 23/12/2026 11h36: pronto. A validade das licenças (5 dias) segue o turismo oficial; um folheto antigo de Koror fala em 10. A contagem de medusas de set./2026 vem de um site que cita a Coral Reef Research Foundation. Visto do Brasil: vale a regra geral de 30 dias na chegada; não achei lista oficial com o nome do país.
