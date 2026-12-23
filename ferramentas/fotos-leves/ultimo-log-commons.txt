@@ -1,8 +1,7 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 782 erros: 0
-lista: 88; faltam: 2
-ok Sharp_Island__Hong_Kong_04-4e95fe18 (1920, 1440)
-ok Tubbataha_Park_Ranger_Station-c64a5ca (1920, 1159)
-novas: 2 prontas: 784 erros: 0
+novas: 0 prontas: 784 erros: 0
+lista: 89; faltam: 1
+ok Inle-See-In_Dein-58-Pagodenwald-gje-aa99de35 (1920, 1169)
+novas: 1 prontas: 785 erros: 0
