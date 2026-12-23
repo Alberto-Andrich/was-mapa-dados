@@ -1,0 +1,969 @@
+{
+ "la-rinconada": {
+  "max_m": 5100,
+  "dorme_m": 5000,
+  "nota": {
+   "pt": "Parte mais alta da cidade, a 5.100 m; noite no centro, a cerca de 5.000 m.",
+   "en": "Highest part of the town, at 5,100 m; night in the centre, at about 5,000 m.",
+   "es": "Parte más alta de la ciudad, a 5.100 m; noche en el centro, a unos 5.000 m.",
+   "fr": "Partie la plus haute de la ville, à 5 100 m ; nuit dans le centre, à environ 5 000 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/La_Rinconada,_Peru"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "atacama-desert": {
+  "max_m": 4320,
+  "dorme_m": 2400,
+  "nota": {
+   "pt": "Gêiseres de El Tatio, a 4.320 m; noite em San Pedro de Atacama, a cerca de 2.400 m.",
+   "en": "El Tatio geysers, at 4,320 m; night in San Pedro de Atacama, at about 2,400 m.",
+   "es": "Géiseres de El Tatio, a 4.320 m; noche en San Pedro de Atacama, a unos 2.400 m.",
+   "fr": "Geysers d’El Tatio, à 4 320 m ; nuit à San Pedro de Atacama, à environ 2 400 m."
+  },
+  "fontes": [
+   "https://dicaschile.com.br/san-pedro-de-atacama/altitudes-dos-passeios-em-san-pedro-do-atacama-e-como-se-preparar/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "salar-de-uyuni": {
+  "max_m": 4850,
+  "dorme_m": 4200,
+  "nota": {
+   "pt": "Gêiseres Sol de Mañana, a 4.850 m, no circuito de 3 dias com as lagoas, que costuma ter uma noite em refúgio a 4.200 m ou mais; o salar fica a cerca de 3.650 m.",
+   "en": "Sol de Mañana geysers, at 4,850 m, on the 3-day circuit with the lagoons, which often includes a night in a refuge at 4,200 m or higher; the salt flat itself is at about 3,650 m.",
+   "es": "Géiseres Sol de Mañana, a 4.850 m, en el circuito de 3 días con las lagunas, que suele incluir una noche en un refugio a 4.200 m o más; el salar está a unos 3.650 m.",
+   "fr": "Geysers Sol de Mañana, à 4 850 m, sur le circuit de 3 jours avec les lagunes, qui comprend souvent une nuit en refuge à 4 200 m ou plus ; le salar est à environ 3 650 m."
+  },
+  "fontes": [
+   "https://bushop.com/bolivia/guides/laguna-colorada-and-laguna-verde-uyuni-s-colored-lakes-guide/",
+   "https://wetravel.com/trips/salar-de-uyuni-3-day-tour-geo-trek-tours-84864613",
+   "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "chimborazo": {
+  "max_m": 5000,
+  "dorme_m": 2754,
+  "nota": {
+   "pt": "Refúgio Whymper, a 5.000 m, aonde chega o visitante comum; noite em Riobamba, a 2.754 m; o cume tem 6.263 m.",
+   "en": "Whymper refuge, at 5,000 m, as far as most visitors go; night in Riobamba, at 2,754 m; the summit is 6,263 m.",
+   "es": "Refugio Whymper, a 5.000 m, hasta donde llega el visitante común; noche en Riobamba, a 2.754 m; la cumbre tiene 6.263 m.",
+   "fr": "Refuge Whymper, à 5 000 m, où s’arrêtent la plupart des visiteurs ; nuit à Riobamba, à 2 754 m ; le sommet est à 6 263 m."
+  },
+  "fontes": [
+   "https://summitpost.org/chimborazo-refuge/577330",
+   "https://en.wikipedia.org/wiki/Riobamba"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "caparao-national-park": {
+  "max_m": 2892,
+  "dorme_m": 2370,
+  "nota": {
+   "pt": "Cume do Pico da Bandeira, a 2.892 m; noite no acampamento do Terreirão, a 2.370 m.",
+   "en": "Summit of Pico da Bandeira, at 2,892 m; night at the Terreirão campsite, at 2,370 m.",
+   "es": "Cumbre del Pico da Bandeira, a 2.892 m; noche en el campamento de Terreirão, a 2.370 m.",
+   "fr": "Sommet du Pico da Bandeira, à 2 892 m ; nuit au camping de Terreirão, à 2 370 m."
+  },
+  "fontes": [
+   "https://www.icmbio.gov.br/parnacaparao/images/stories/FOLDER_CAPARAO.pdf"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "pico-da-neblina-national-park": {
+  "max_m": 2995,
+  "dorme_m": 2000,
+  "nota": {
+   "pt": "Cume do Pico da Neblina, a 2.995 m; noite no acampamento-base da Bacia do Gelo, a cerca de 2.000 m.",
+   "en": "Summit of Pico da Neblina, at 2,995 m; night at the Bacia do Gelo base camp, at about 2,000 m.",
+   "es": "Cumbre del Pico da Neblina, a 2.995 m; noche en el campamento base de Bacia do Gelo, a unos 2.000 m.",
+   "fr": "Sommet du Pico da Neblina, à 2 995 m ; nuit au camp de base de Bacia do Gelo, à environ 2 000 m."
+  },
+  "fontes": [
+   "https://portalamazonia.com/meio-ambiente/pico-da-neblina-expedicao-icmbio/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "ojos-del-salado": {
+  "max_m": 6893,
+  "dorme_m": 5825,
+  "nota": {
+   "pt": "Cume do vulcão, a 6.893 m; última noite no refúgio Tejos, a 5.825 m.",
+   "en": "Summit of the volcano, at 6,893 m; last night at the Tejos refuge, at 5,825 m.",
+   "es": "Cumbre del volcán, a 6.893 m; última noche en el refugio Tejos, a 5.825 m.",
+   "fr": "Sommet du volcan, à 6 893 m ; dernière nuit au refuge Tejos, à 5 825 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Ojos_del_Salado"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "broad-peak": {
+  "max_m": 5585,
+  "dorme_m": 4800,
+  "nota": {
+   "pt": "Passo Gondogoro La, no trekking do Baltoro; noite no Ali Camp (cume: 8.051 m).",
+   "en": "Gondogoro La pass on the Baltoro trek; night at Ali Camp (summit: 8,051 m).",
+   "es": "Paso Gondogoro La, en el trekking del Baltoro; noche en Ali Camp (cumbre: 8.051 m).",
+   "fr": "Col du Gondogoro La, sur le trek du Baltoro ; nuit à Ali Camp (sommet : 8 051 m)."
+  },
+  "fontes": [
+   "https://iantaylortrekking.com/blog/daily-distances-on-the-k2-base-camp-trek/",
+   "https://www.altituderando.com/Camp-de-base-du-K2-par-le-glacier-du-Baltoro-d-Askole",
+   "https://en.wikipedia.org/wiki/Eight-thousander"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "gasherbrum-i": {
+  "max_m": 5585,
+  "dorme_m": 4800,
+  "nota": {
+   "pt": "Passo Gondogoro La, no trekking do Baltoro; noite no Ali Camp (cume: 8.080 m).",
+   "en": "Gondogoro La pass on the Baltoro trek; night at Ali Camp (summit: 8,080 m).",
+   "es": "Paso Gondogoro La, en el trekking del Baltoro; noche en Ali Camp (cumbre: 8.080 m).",
+   "fr": "Col du Gondogoro La, sur le trek du Baltoro ; nuit à Ali Camp (sommet : 8 080 m)."
+  },
+  "fontes": [
+   "https://iantaylortrekking.com/blog/daily-distances-on-the-k2-base-camp-trek/",
+   "https://www.altituderando.com/Camp-de-base-du-K2-par-le-glacier-du-Baltoro-d-Askole",
+   "https://en.wikipedia.org/wiki/Eight-thousander"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "annapurna-i": {
+  "max_m": 5416,
+  "dorme_m": 4450,
+  "nota": {
+   "pt": "Passo Thorong La, no Circuito do Annapurna, com noite em Thorong Phedi; no campo-base, visita e noite ficam a 4.130 m (cume: 8.091 m).",
+   "en": "Thorong La pass on the Annapurna Circuit, with a night at Thorong Phedi; at base camp, visit and night are at 4,130 m (summit: 8,091 m).",
+   "es": "Paso Thorong La, en el Circuito del Annapurna, con noche en Thorong Phedi; en el campo base, visita y noche están a 4.130 m (cumbre: 8.091 m).",
+   "fr": "Col du Thorong La, sur le tour des Annapurnas, avec nuit à Thorong Phedi ; au camp de base, visite et nuit sont à 4 130 m (sommet : 8 091 m)."
+  },
+  "fontes": [
+   "https://www.magicalnepal.com/travel-guide/annapurna/annapurna-circuit-trek-altitude-profile/",
+   "https://www.tourradar.com/hiking-trekking-guide/annapurna-base-camp-trek",
+   "https://en.wikipedia.org/wiki/Eight-thousander"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "nanga-parbat": {
+  "max_m": 4114,
+  "dorme_m": 3300,
+  "nota": {
+   "pt": "Planalto de Deosai, a cerca de 4.114 m em média; noite em Fairy Meadows (cume: 8.125 m).",
+   "en": "Deosai plateau, at about 4,114 m on average; night at Fairy Meadows (summit: 8,125 m).",
+   "es": "Meseta de Deosai, a cerca de 4.114 m de media; noche en Fairy Meadows (cumbre: 8.125 m).",
+   "fr": "Plateau de Deosai, à environ 4 114 m en moyenne ; nuit à Fairy Meadows (sommet : 8 125 m)."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Deosai_National_Park",
+   "https://en.wikipedia.org/wiki/Fairy_Meadows",
+   "https://www.bucketlistly.blog/posts/fairy-meadows-hiking-nanga-parbat-base-camp-pakistan",
+   "https://en.wikipedia.org/wiki/Eight-thousander"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "manaslu": {
+  "max_m": 5160,
+  "dorme_m": 4460,
+  "nota": {
+   "pt": "Passo Larkya La, a cerca de 5.160 m, no circuito do Manaslu; noite em Dharamsala (cume: 8.163 m).",
+   "en": "Larkya La pass, at about 5,160 m, on the Manaslu Circuit; night in Dharamsala (summit: 8,163 m).",
+   "es": "Paso Larkya La, a cerca de 5.160 m, en el circuito del Manaslu; noche en Dharamsala (cumbre: 8.163 m).",
+   "fr": "Col du Larkya La, à environ 5 160 m, sur le tour du Manaslu ; nuit à Dharamsala (sommet : 8 163 m)."
+  },
+  "fontes": [
+   "https://www.magicalnepal.com/travel-guide/manaslu/manaslu-circuit-trek-altitude/",
+   "https://en.wikipedia.org/wiki/Eight-thousander"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "dhaulagiri": {
+  "max_m": 5360,
+  "dorme_m": 5050,
+  "nota": {
+   "pt": "French Pass, no circuito do Dhaulagiri; noite no Hidden Valley, a cerca de 5.050 m (cume: 8.167 m).",
+   "en": "French Pass on the Dhaulagiri Circuit; night in Hidden Valley, at about 5,050 m (summit: 8,167 m).",
+   "es": "French Pass, en el circuito del Dhaulagiri; noche en Hidden Valley, a cerca de 5.050 m (cumbre: 8.167 m).",
+   "fr": "French Pass, sur le tour du Dhaulagiri ; nuit dans la Hidden Valley, à environ 5 050 m (sommet : 8 167 m)."
+  },
+  "fontes": [
+   "https://www.magicalnepal.com/trip/dhaulagiri-circuit-trek/",
+   "https://altitudehimalaya.com/annapurna-region",
+   "https://en.wikipedia.org/wiki/Eight-thousander"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "cho-oyu": {
+  "max_m": 5357,
+  "dorme_m": 4790,
+  "nota": {
+   "pt": "Topo do Gokyo Ri, no trekking; noite na vila de Gokyo (cume: 8.188 m).",
+   "en": "Top of Gokyo Ri on the trek; night in Gokyo village (summit: 8,188 m).",
+   "es": "Cima del Gokyo Ri, en el trekking; noche en la aldea de Gokyo (cumbre: 8.188 m).",
+   "fr": "Sommet du Gokyo Ri, lors du trek ; nuit au village de Gokyo (sommet : 8 188 m)."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Gokyo_Ri",
+   "https://en.wikivoyage.org/wiki/Gokyo",
+   "https://en.wikipedia.org/wiki/Eight-thousander"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "makalu": {
+  "max_m": 4870,
+  "dorme_m": 4870,
+  "nota": {
+   "pt": "Campo-base do Makalu, onde também se dorme (cume: 8.485 m).",
+   "en": "Makalu base camp, where trekkers also sleep (summit: 8,485 m).",
+   "es": "Campo base del Makalu, donde también se duerme (cumbre: 8.485 m).",
+   "fr": "Camp de base du Makalu, où l’on dort aussi (sommet : 8 485 m)."
+  },
+  "fontes": [
+   "https://www.nepalhikingteam.com/package/makalu-base-camp-trek",
+   "https://en.wikipedia.org/wiki/Eight-thousander"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "lhotse": {
+  "max_m": 5546,
+  "dorme_m": 4730,
+  "nota": {
+   "pt": "Topo do Chhukung Ri, no trekking; noite na vila de Chhukung (cume: 8.516 m).",
+   "en": "Top of Chhukung Ri on the trek; night in Chhukung village (summit: 8,516 m).",
+   "es": "Cima del Chhukung Ri, en el trekking; noche en la aldea de Chhukung (cumbre: 8.516 m).",
+   "fr": "Sommet du Chhukung Ri, lors du trek ; nuit au village de Chhukung (sommet : 8 516 m)."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Chukhung",
+   "https://en.wikipedia.org/wiki/Eight-thousander"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "kangchenjunga": {
+  "max_m": 5143,
+  "dorme_m": 4785,
+  "nota": {
+   "pt": "Campo-base norte (Pangpema), no trekking; noite em Lhonak (cume: 8.586 m).",
+   "en": "North base camp (Pangpema) on the trek; night in Lhonak (summit: 8,586 m).",
+   "es": "Campo base norte (Pangpema), en el trekking; noche en Lhonak (cumbre: 8.586 m).",
+   "fr": "Camp de base nord (Pangpema), lors du trek ; nuit à Lhonak (sommet : 8 586 m)."
+  },
+  "fontes": [
+   "https://www.magicalnepal.com/trip/kanchenjunga-north-base-camp-trek/",
+   "https://en.wikipedia.org/wiki/Eight-thousander"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "k2": {
+  "max_m": 5150,
+  "dorme_m": 4600,
+  "nota": {
+   "pt": "Campo-base do K2, a cerca de 5.150 m, no trekking; noite em Concordia (cume: 8.611 m).",
+   "en": "K2 base camp, at about 5,150 m, on the trek; night at Concordia (summit: 8,611 m).",
+   "es": "Campo base del K2, a cerca de 5.150 m, en el trekking; noche en Concordia (cumbre: 8.611 m).",
+   "fr": "Camp de base du K2, à environ 5 150 m, lors du trek ; nuit à Concordia (sommet : 8 611 m)."
+  },
+  "fontes": [
+   "https://www.altituderando.com/Camp-de-base-du-K2-par-le-glacier-du-Baltoro-d-Askole",
+   "https://iantaylortrekking.com/blog/daily-distances-on-the-k2-base-camp-trek/",
+   "https://en.wikipedia.org/wiki/Eight-thousander"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "carstensz-pyramid": {
+  "max_m": 4884,
+  "dorme_m": 4200,
+  "nota": {
+   "pt": "Cume da Pirâmide Carstensz; noite no campo-base, a cerca de 4.200 m.",
+   "en": "Summit of Carstensz Pyramid; night at base camp, at about 4,200 m.",
+   "es": "Cumbre de la Pirámide de Carstensz; noche en el campo base, a cerca de 4.200 m.",
+   "fr": "Sommet de la pyramide Carstensz ; nuit au camp de base, à environ 4 200 m."
+  },
+  "fontes": [
+   "https://alpenglowexpeditions.com/expedition/carstensz-pyramid-expedition",
+   "https://explorersweb.com/carstensz-pyramid-a-climbers-guide/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "vinson-massif": {
+  "max_m": 4892,
+  "dorme_m": 3850,
+  "nota": {
+   "pt": "Cume do Vinson; noite no acampamento alto, a cerca de 3.850 m.",
+   "en": "Summit of Vinson; night at high camp, at about 3,850 m.",
+   "es": "Cumbre del Vinson; noche en el campamento alto, a cerca de 3.850 m.",
+   "fr": "Sommet du Vinson ; nuit au camp supérieur, à environ 3 850 m."
+  },
+  "fontes": [
+   "https://explorersweb.com/mount-vinson-a-climbers-guide/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "mount-elbrus": {
+  "max_m": 5642,
+  "dorme_m": 3845,
+  "nota": {
+   "pt": "Cume do Elbrus; noite nos refúgios da rota sul, a cerca de 3.845 m.",
+   "en": "Summit of Elbrus; night in the south route huts, at about 3,845 m.",
+   "es": "Cumbre del Elbrus; noche en los refugios de la ruta sur, a cerca de 3.845 m.",
+   "fr": "Sommet de l’Elbrouz ; nuit dans les refuges de la voie sud, à environ 3 845 m."
+  },
+  "fontes": [
+   "https://thebmc.co.uk/how-to-climb-elbrus"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "mount-everest": {
+  "max_m": 5545,
+  "dorme_m": 5164,
+  "nota": {
+   "pt": "Mirante de Kala Patthar, no trekking ao campo-base; noite em Gorak Shep (cume: 8.849 m).",
+   "en": "Kala Patthar viewpoint on the base camp trek; night in Gorak Shep (summit: 8,849 m).",
+   "es": "Mirador de Kala Patthar, en el trekking al campo base; noche en Gorak Shep (cumbre: 8.849 m).",
+   "fr": "Point de vue du Kala Patthar, sur le trek du camp de base ; nuit à Gorak Shep (sommet : 8 849 m)."
+  },
+  "fontes": [
+   "https://nepalhikingteam.com/everest-base-camp-guide",
+   "https://en.wikipedia.org/wiki/Eight-thousander"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "virunga-national-park": {
+  "max_m": 3470,
+  "dorme_m": 3470,
+  "nota": {
+   "pt": "Cume do Nyiragongo, a 3.470 m, para quem sobe o vulcão, com noite nos abrigos do cume, à mesma altitude.",
+   "en": "Summit of Nyiragongo, at 3,470 m, for those who climb the volcano, with a night in the summit shelters at the same altitude.",
+   "es": "Cumbre del Nyiragongo, a 3.470 m, para quien sube al volcán, con noche en los refugios de la cumbre, a la misma altitud.",
+   "fr": "Sommet du Nyiragongo, à 3 470 m, pour ceux qui gravissent le volcan, avec une nuit dans les abris du sommet, à la même altitude."
+  },
+  "fontes": [
+   "https://visit.virunga.org/treks/nyiragongo-volcano-trek/",
+   "https://chaloafrica.com/accommodation/nyiragongo-volcano-summit-shelters-virunga-drc"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "mount-rinjani": {
+  "max_m": 3726,
+  "dorme_m": 2639,
+  "nota": {
+   "pt": "Cume do Rinjani; noite no acampamento da borda da cratera, em Sembalun.",
+   "en": "Summit of Rinjani; night at the Sembalun crater rim camp.",
+   "es": "Cumbre del Rinjani; noche en el campamento del borde del cráter, en Sembalun.",
+   "fr": "Sommet du Rinjani ; nuit au camp du bord du cratère, à Sembalun."
+  },
+  "fontes": [
+   "https://travelguidestip.com/mount-rinjani-trekking/",
+   "https://www.tourhq.com/article/mount-rinjani-opens-in-april-a-trekking-season-2026"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "ol-doinyo-lengai": {
+  "max_m": 2962,
+  "dorme_m": null,
+  "nota": {
+   "pt": "Cume do vulcão, a 2.962 m; a subida é feita de madrugada, sem dormir na montanha.",
+   "en": "Summit of the volcano, at 2,962 m; the climb is done overnight, without sleeping on the mountain.",
+   "es": "Cumbre del volcán, a 2.962 m; la subida se hace de madrugada, sin dormir en la montaña.",
+   "fr": "Sommet du volcan, à 2 962 m ; l’ascension se fait de nuit, sans dormir sur la montagne."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Ol_Doinyo_Lengai",
+   "https://altezzatravel.com/articles/lengai"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "mount-nyiragongo": {
+  "max_m": 3470,
+  "dorme_m": 3470,
+  "nota": {
+   "pt": "Borda da cratera, a 3.470 m; noite nos abrigos do cume, à mesma altitude.",
+   "en": "Crater rim, at 3,470 m; night in the summit shelters, at the same altitude.",
+   "es": "Borde del cráter, a 3.470 m; noche en los refugios de la cumbre, a la misma altitud.",
+   "fr": "Bord du cratère, à 3 470 m ; nuit dans les abris du sommet, à la même altitude."
+  },
+  "fontes": [
+   "https://visit.virunga.org/treks/nyiragongo-volcano-trek/",
+   "https://chaloafrica.com/accommodation/nyiragongo-volcano-summit-shelters-virunga-drc"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "villarrica-volcano": {
+  "max_m": 2847,
+  "dorme_m": null,
+  "nota": {
+   "pt": "Borda da cratera, no cume, a 2.847 m; a subida é de um dia e a noite é em Pucón, bem mais abaixo.",
+   "en": "Crater rim at the summit, at 2,847 m; the climb takes one day and the night is in Pucón, much lower down.",
+   "es": "Borde del cráter, en la cumbre, a 2.847 m; la subida es de un día y la noche es en Pucón, mucho más abajo.",
+   "fr": "Bord du cratère, au sommet, à 2 847 m ; l’ascension se fait en un jour et la nuit se passe à Pucón, bien plus bas."
+  },
+  "fontes": [
+   "https://es.wikipedia.org/wiki/Volc%C3%A1n_Villarrica"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "mount-bromo": {
+  "max_m": 2770,
+  "dorme_m": 2217,
+  "nota": {
+   "pt": "Mirante de Penanjakan, no nascer do sol; noite na vila de Cemoro Lawang.",
+   "en": "Penanjakan viewpoint at sunrise; night in Cemoro Lawang village.",
+   "es": "Mirador de Penanjakan, al amanecer; noche en la aldea de Cemoro Lawang.",
+   "fr": "Point de vue de Penanjakan, au lever du soleil ; nuit au village de Cemoro Lawang."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Mount_Bromo",
+   "https://en.wikipedia.org/wiki/Cemoro_Lawang"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "mount-teide": {
+  "max_m": 3715,
+  "dorme_m": 3260,
+  "nota": {
+   "pt": "Cume do Teide, a 3.715 m, com teleférico até 3.555 m; noite no refúgio de Altavista, a 3.260 m.",
+   "en": "Summit of Teide, at 3,715 m, with a cable car up to 3,555 m; night at the Altavista refuge, at 3,260 m.",
+   "es": "Cumbre del Teide, a 3.715 m, con teleférico hasta 3.555 m; noche en el refugio de Altavista, a 3.260 m.",
+   "fr": "Sommet du Teide, à 3 715 m, avec un téléphérique jusqu’à 3 555 m ; nuit au refuge d’Altavista, à 3 260 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Teide",
+   "https://www.volcanoteide.com/en/altaviste_refuge"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "kilimanjaro-national-park": {
+  "max_m": 5895,
+  "dorme_m": 4673,
+  "nota": {
+   "pt": "Cume (Uhuru Peak); noite no acampamento Barafu.",
+   "en": "Summit (Uhuru Peak); night at Barafu Camp.",
+   "es": "Cumbre (Uhuru Peak); noche en el campamento Barafu.",
+   "fr": "Sommet (Uhuru Peak) ; nuit au camp Barafu."
+  },
+  "fontes": [
+   "https://altezzatravel.com/articles/the-height-of-mount-kilimanjaro",
+   "https://altezzatravel.com/articles/barafu-camp"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "manu-national-park": {
+  "max_m": 3750,
+  "dorme_m": 3399,
+  "nota": {
+   "pt": "Mirante de Tres Cruces, a cerca de 3.750 m; noite em Cusco antes da viagem, a 3.399 m, e depois em lodges mais baixos.",
+   "en": "Tres Cruces viewpoint, at about 3,750 m; night in Cusco before the trip, at 3,399 m, then in lower lodges.",
+   "es": "Mirador de Tres Cruces, a unos 3.750 m; noche en Cusco antes del viaje, a 3.399 m, y después en lodges más bajos.",
+   "fr": "Belvédère de Tres Cruces, à environ 3 750 m ; nuit à Cusco avant le voyage, à 3 399 m, puis dans des lodges plus bas."
+  },
+  "fontes": [
+   "https://www.marvelousperu.com/?p=6353",
+   "https://andina.pe/ingles/noticia-seven-mustsee-attractions-for-tourists-visiting-paucartambo-cusco-566241.aspx",
+   "https://en.wikipedia.org/wiki/Cusco"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "canaima-national-park": {
+  "max_m": 2810,
+  "dorme_m": null,
+  "nota": {
+   "pt": "Topo do Monte Roraima, a 2.810 m, só para quem faz a caminhada de vários dias; o Salto Ángel e a vila de Canaima ficam bem mais abaixo.",
+   "en": "Top of Mount Roraima, at 2,810 m, only for those on the multi-day trek; Angel Falls and Canaima village are much lower.",
+   "es": "Cima del monte Roraima, a 2.810 m, solo para quien hace la caminata de varios días; el Salto Ángel y el pueblo de Canaima están mucho más abajo.",
+   "fr": "Sommet du mont Roraima, à 2 810 m, seulement pour ceux qui font le trek de plusieurs jours ; le Salto Ángel et le village de Canaima sont bien plus bas."
+  },
+  "fontes": [
+   "https://www.summitpost.org/mountain/rock/151790/monte-roraima.html",
+   "https://thetrekblog.squarespace.com/blog/2024/1/23/venezuela-mount-roraima-nym2n"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "yosemite-national-park": {
+  "max_m": 3031,
+  "dorme_m": 2627,
+  "nota": {
+   "pt": "Tioga Pass, na estrada, a 3.031 m; noite em Tuolumne Meadows, a 2.627 m.",
+   "en": "Tioga Pass, by road, at 3,031 m; night at Tuolumne Meadows, at 2,627 m.",
+   "es": "Tioga Pass, por carretera, a 3.031 m; noche en Tuolumne Meadows, a 2.627 m.",
+   "fr": "Tioga Pass, par la route, à 3 031 m ; nuit à Tuolumne Meadows, à 2 627 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Tioga_Pass",
+   "https://en.wikipedia.org/wiki/Tuolumne_Meadows"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "sagarmatha-national-park": {
+  "max_m": 5545,
+  "dorme_m": 5164,
+  "nota": {
+   "pt": "Mirante de Kala Patthar, na trilha do Everest; noite em Gorak Shep.",
+   "en": "Kala Patthar viewpoint on the Everest trail; night in Gorak Shep.",
+   "es": "Mirador de Kala Patthar, en la ruta del Everest; noche en Gorak Shep.",
+   "fr": "Point de vue du Kala Patthar, sur le sentier de l’Everest ; nuit à Gorak Shep."
+  },
+  "fontes": [
+   "https://nepalhikingteam.com/everest-base-camp-guide"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "yellowstone-national-park": {
+  "max_m": 3115,
+  "dorme_m": 2408,
+  "nota": {
+   "pt": "Trilha do Mount Washburn, a 3.115 m, e estrada até 2.700 m no Dunraven Pass; noite em Canyon, a 2.408 m.",
+   "en": "Mount Washburn trail, at 3,115 m, and road up to 2,700 m at Dunraven Pass; night at Canyon, at 2,408 m.",
+   "es": "Sendero del Mount Washburn, a 3.115 m, y carretera hasta 2.700 m en Dunraven Pass; noche en Canyon, a 2.408 m.",
+   "fr": "Sentier du Mount Washburn, à 3 115 m, et route jusqu’à 2 700 m au Dunraven Pass ; nuit à Canyon, à 2 408 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Mount_Washburn",
+   "https://en.wikipedia.org/wiki/Dunraven_Pass",
+   "https://www.recreation.gov/camping/campgrounds/10400226"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "grand-canyon-national-park": {
+  "max_m": 2683,
+  "dorme_m": 2074,
+  "nota": {
+   "pt": "Mirante Point Imperial, na Borda Norte, a 2.683 m; noite na vila da Borda Sul, a 2.074 m.",
+   "en": "Point Imperial viewpoint, on the North Rim, at 2,683 m; night in the South Rim village, at 2,074 m.",
+   "es": "Mirador Point Imperial, en el Borde Norte, a 2.683 m; noche en el pueblo del Borde Sur, a 2.074 m.",
+   "fr": "Belvédère de Point Imperial, sur la rive nord, à 2 683 m ; nuit au village de la rive sud, à 2 074 m."
+  },
+  "fontes": [
+   "https://www.nps.gov/places/000/point-imperial.htm",
+   "https://en.wikipedia.org/wiki/Grand_Canyon_Village,_Arizona"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "itatiaia-national-park": {
+  "max_m": 2791,
+  "dorme_m": 2350,
+  "nota": {
+   "pt": "Pico das Agulhas Negras, a 2.791 m; noite no Abrigo Rebouças, a 2.350 m.",
+   "en": "Agulhas Negras peak, at 2,791 m; night at the Rebouças shelter, at 2,350 m.",
+   "es": "Pico das Agulhas Negras, a 2.791 m; noche en el refugio Rebouças, a 2.350 m.",
+   "fr": "Pic des Agulhas Negras, à 2 791 m ; nuit au refuge Rebouças, à 2 350 m."
+  },
+  "fontes": [
+   "https://www.icmbio.gov.br/parnaitatiaia/en/guia-do-visitante/76-atrativos.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "aconcagua": {
+  "max_m": 6961,
+  "dorme_m": 5960,
+  "nota": {
+   "pt": "Cume do Aconcágua; noite no acampamento Cólera, a cerca de 5.960 m.",
+   "en": "Summit of Aconcagua; night at Cólera camp, at about 5,960 m.",
+   "es": "Cumbre del Aconcagua; noche en el campamento Cólera, a cerca de 5.960 m.",
+   "fr": "Sommet de l’Aconcagua ; nuit au camp Cólera, à environ 5 960 m."
+  },
+  "fontes": [
+   "https://www.theuiaa.org/aconcagua"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "mount-etna": {
+  "max_m": 3000,
+  "dorme_m": 1910,
+  "nota": {
+   "pt": "Passeio guiado com teleférico e 4x4, até 3.000 m; noite no Rifugio Sapienza, a 1.910 m; as crateras do cume, quando abertas, passam de 3.300 m.",
+   "en": "Guided trip by cable car and 4x4, up to 3,000 m; night at Rifugio Sapienza, at 1,910 m; the summit craters, when open, are above 3,300 m.",
+   "es": "Excursión guiada con teleférico y 4x4, hasta 3.000 m; noche en el Rifugio Sapienza, a 1.910 m; los cráteres de la cumbre, cuando están abiertos, superan los 3.300 m.",
+   "fr": "Excursion guidée en téléphérique et 4x4, jusqu’à 3 000 m ; nuit au Rifugio Sapienza, à 1 910 m ; les cratères du sommet, quand ils sont ouverts, dépassent 3 300 m."
+  },
+  "fontes": [
+   "https://www.funiviaetna.com/en/",
+   "https://en.wikipedia.org/wiki/Mount_Etna",
+   "https://bluekeys.it/it/blog/visiting-mount-etna"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "pico-de-orizaba": {
+  "max_m": 5636,
+  "dorme_m": 4250,
+  "nota": {
+   "pt": "Cume do vulcão, a 5.636 m; noite no refúgio Piedra Grande, a 4.250 m.",
+   "en": "Summit of the volcano, at 5,636 m; night at the Piedra Grande hut, at 4,250 m.",
+   "es": "Cumbre del volcán, a 5.636 m; noche en el refugio Piedra Grande, a 4.250 m.",
+   "fr": "Sommet du volcan, à 5 636 m ; nuit au refuge Piedra Grande, à 4 250 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Pico_de_Orizaba"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "mariposa-monarca": {
+  "max_m": 3200,
+  "dorme_m": 2560,
+  "nota": {
+   "pt": "Santuário El Rosario, a 3.200 m; noite em Angangueo, a 2.560 m.",
+   "en": "El Rosario sanctuary, at 3,200 m; night in Angangueo, at 2,560 m.",
+   "es": "Santuario El Rosario, a 3.200 m; noche en Angangueo, a 2.560 m.",
+   "fr": "Sanctuaire El Rosario, à 3 200 m ; nuit à Angangueo, à 2 560 m."
+  },
+  "fontes": [
+   "https://www.mexicodesconocido.com.mx/mariposa-monarca-santuarios-mexico.html",
+   "https://en.wikipedia.org/wiki/Angangueo"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "iztaccihuatl-popocatepetl": {
+  "max_m": 5230,
+  "dorme_m": 4720,
+  "nota": {
+   "pt": "Cume do Iztaccíhuatl, a 5.230 m; noite no refúgio Grupo de los Cien, a 4.720 m.",
+   "en": "Summit of Iztaccíhuatl, at 5,230 m; night at the Grupo de los Cien hut, at 4,720 m.",
+   "es": "Cumbre del Iztaccíhuatl, a 5.230 m; noche en el refugio Grupo de los Cien, a 4.720 m.",
+   "fr": "Sommet de l’Iztaccíhuatl, à 5 230 m ; nuit au refuge Grupo de los Cien, à 4 720 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Iztaccihuatl",
+   "https://www.explore-share.com/es/trip/ascenso-al-refugio-grupo-de-los-cien-en-el-volcan-iztaccihuatl-en-el-parque-nacional-izta-popo-zoquiapan-en-mexico/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "toubkal-national-park": {
+  "max_m": 4167,
+  "dorme_m": 3207,
+  "nota": {
+   "pt": "Cume do Toubkal, a 4.167 m; noite no refúgio, a 3.207 m.",
+   "en": "Summit of Toubkal, at 4,167 m; night at the refuge, at 3,207 m.",
+   "es": "Cumbre del Toubkal, a 4.167 m; noche en el refugio, a 3.207 m.",
+   "fr": "Sommet du Toubkal, à 4 167 m ; nuit au refuge, à 3 207 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Toubkal"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "volcanoes-national-park": {
+  "max_m": 3711,
+  "dorme_m": 1883,
+  "nota": {
+   "pt": "Cume do Bisoke, a 3.711 m, para quem sobe o vulcão; noite em Musanze, a 1.883 m.",
+   "en": "Summit of Bisoke, at 3,711 m, for those who climb the volcano; night in Musanze, at 1,883 m.",
+   "es": "Cumbre del Bisoke, a 3.711 m, para quien sube al volcán; noche en Musanze, a 1.883 m.",
+   "fr": "Sommet du Bisoke, à 3 711 m, pour ceux qui gravissent le volcan ; nuit à Musanze, à 1 883 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Mount_Bisoke",
+   "https://en.wikipedia.org/wiki/Ruhengeri"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "pico-do-fogo": {
+  "max_m": 2829,
+  "dorme_m": 1733,
+  "nota": {
+   "pt": "Cume do Pico do Fogo, a 2.829 m; noite na Chã das Caldeiras, a 1.733 m.",
+   "en": "Summit of Pico do Fogo, at 2,829 m; night in Chã das Caldeiras, at 1,733 m.",
+   "es": "Cumbre del Pico do Fogo, a 2.829 m; noche en Chã das Caldeiras, a 1.733 m.",
+   "fr": "Sommet du Pico do Fogo, à 2 829 m ; nuit à Chã das Caldeiras, à 1 733 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Pico_do_Fogo",
+   "https://www.visorando.com/randonnee-montee-au-volcan-pico-de-fogo/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "pico-basile": {
+  "max_m": 3011,
+  "dorme_m": null,
+  "nota": {
+   "pt": "Cume do Pico Basilé, a 3.011 m, com estrada até perto do topo; a visita é de um dia, a partir de Malabo.",
+   "en": "Summit of Pico Basilé, at 3,011 m, with a road to near the top; it is a day trip from Malabo.",
+   "es": "Cumbre del Pico Basilé, a 3.011 m, con carretera hasta cerca de la cima; la visita es de un día, desde Malabo.",
+   "fr": "Sommet du Pico Basilé, à 3 011 m, avec une route jusque près du sommet ; la visite se fait en un jour depuis Malabo."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Pico_Basil%C3%A9"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "cameroon": {
+  "max_m": 4040,
+  "dorme_m": 2860,
+  "nota": {
+   "pt": "Cume do monte Camarões, a 4.040 m, para quem faz a subida; noite no abrigo Hut 2, a 2.860 m.",
+   "en": "Summit of Mount Cameroon, at 4,040 m, for those who climb it; night at Hut 2, at 2,860 m.",
+   "es": "Cumbre del monte Camerún, a 4.040 m, para quien hace la subida; noche en el refugio Hut 2, a 2.860 m.",
+   "fr": "Sommet du mont Cameroun, à 4 040 m, pour ceux qui font l’ascension ; nuit au refuge Hut 2, à 2 860 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Mount_Cameroon",
+   "https://www.summitpost.org/mount-cameroon/652152"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "rila-national-park": {
+  "max_m": 2925,
+  "dorme_m": 2389,
+  "nota": {
+   "pt": "Cume do Musala, a 2.925 m; noite no refúgio Musala, a 2.389 m.",
+   "en": "Summit of Musala, at 2,925 m; night at the Musala hut, at 2,389 m.",
+   "es": "Cumbre del Musala, a 2.925 m; noche en el refugio Musala, a 2.389 m.",
+   "fr": "Sommet du Musala, à 2 925 m ; nuit au refuge Musala, à 2 389 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Musala",
+   "https://10adventures.com/hikes/rila/mount-musala-hike/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "vanoise-national-park": {
+  "max_m": 2518,
+  "dorme_m": 2518,
+  "nota": {
+   "pt": "Col de la Vanoise, com noite no refúgio do colo, a 2.518 m.",
+   "en": "Col de la Vanoise, with a night at the refuge on the pass, at 2,518 m.",
+   "es": "Col de la Vanoise, con noche en el refugio del collado, a 2.518 m.",
+   "fr": "Col de la Vanoise, avec une nuit au refuge du col, à 2 518 m."
+  },
+  "fontes": [
+   "https://www.refuges.info/point/147/refuge-garde/refuge-du-Col-de-la-Vanoise/en/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "bjeshket-e-nemuna-national-park": {
+  "max_m": 2656,
+  "dorme_m": null,
+  "nota": {
+   "pt": "Cume do Gjeravica, a 2.656 m, para quem sobe a montanha; a noite é nos vales, mais abaixo.",
+   "en": "Summit of Gjeravica, at 2,656 m, for those who climb it; nights are in the valleys, lower down.",
+   "es": "Cumbre del Gjeravica, a 2.656 m, para quien sube la montaña; la noche es en los valles, más abajo.",
+   "fr": "Sommet du Gjeravica, à 2 656 m, pour ceux qui le gravissent ; la nuit se passe dans les vallées, plus bas."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Gjeravica"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "durmitor-national-park": {
+  "max_m": 2523,
+  "dorme_m": 1456,
+  "nota": {
+   "pt": "Cume do Bobotov Kuk, a 2.523 m; noite em Žabljak, a 1.456 m.",
+   "en": "Summit of Bobotov Kuk, at 2,523 m; night in Žabljak, at 1,456 m.",
+   "es": "Cumbre del Bobotov Kuk, a 2.523 m; noche en Žabljak, a 1.456 m.",
+   "fr": "Sommet du Bobotov Kuk, à 2 523 m ; nuit à Žabljak, à 1 456 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Bobotov_Kuk",
+   "https://en.wikipedia.org/wiki/%C5%BDabljak"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "retezat-national-park": {
+  "max_m": 2509,
+  "dorme_m": 2040,
+  "nota": {
+   "pt": "Cume do Peleaga, a 2.509 m; noite no acampamento do Lago Bucura, a 2.040 m.",
+   "en": "Summit of Peleaga, at 2,509 m; night at the Lake Bucura campsite, at 2,040 m.",
+   "es": "Cumbre del Peleaga, a 2.509 m; noche en el campamento del lago Bucura, a 2.040 m.",
+   "fr": "Sommet du Peleaga, à 2 509 m ; nuit au camping du lac Bucura, à 2 040 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Peleaga",
+   "https://en.wikipedia.org/wiki/Bucura_Lake"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "triglav-national-park": {
+  "max_m": 2864,
+  "dorme_m": 2515,
+  "nota": {
+   "pt": "Cume do Triglav, a 2.864 m, para quem sobe a montanha; noite no refúgio Kredarica, a 2.515 m.",
+   "en": "Summit of Triglav, at 2,864 m, for those who climb it; night at the Kredarica hut, at 2,515 m.",
+   "es": "Cumbre del Triglav, a 2.864 m, para quien sube la montaña; noche en el refugio Kredarica, a 2.515 m.",
+   "fr": "Sommet du Triglav, à 2 864 m, pour ceux qui le gravissent ; nuit au refuge Kredarica, à 2 515 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Triglav",
+   "https://www.refuges.info/point/9485/refuge-garde/triglavski-dom-na-Kredarici/en/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "swiss-national-park": {
+  "max_m": 2945,
+  "dorme_m": 1471,
+  "nota": {
+   "pt": "Munt Baselgia, na trilha dos lagos de Macun, a 2.945 m; noite em Zernez, a 1.471 m.",
+   "en": "Munt Baselgia, on the Macun lakes trail, at 2,945 m; night in Zernez, at 1,471 m.",
+   "es": "Munt Baselgia, en el sendero de los lagos de Macun, a 2.945 m; noche en Zernez, a 1.471 m.",
+   "fr": "Munt Baselgia, sur le sentier des lacs de Macun, à 2 945 m ; nuit à Zernez, à 1 471 m."
+  },
+  "fontes": [
+   "https://www.graubuenden.ch/en/tours/national-park-zernez-munt-baselgia-macun-lakes-alp-zeznina-lavin"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "ordesa-y-monte-perdido-national-park": {
+  "max_m": 3355,
+  "dorme_m": 2200,
+  "nota": {
+   "pt": "Cume do Monte Perdido, a 3.355 m, para quem sobe a montanha; noite no refúgio de Góriz, a 2.200 m; a trilha da Cola de Caballo fica bem mais abaixo.",
+   "en": "Summit of Monte Perdido, at 3,355 m, for those who climb it; night at the Góriz refuge, at 2,200 m; the Cola de Caballo trail is much lower.",
+   "es": "Cumbre del Monte Perdido, a 3.355 m, para quien sube la montaña; noche en el refugio de Góriz, a 2.200 m; el sendero de la Cola de Caballo está mucho más abajo.",
+   "fr": "Sommet du Mont-Perdu, à 3 355 m, pour ceux qui le gravissent ; nuit au refuge de Góriz, à 2 200 m ; le sentier de la Cola de Caballo est bien plus bas."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Monte_Perdido",
+   "https://alberguesyrefugios.com/goriz/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "kamchatka-volcanoes": {
+  "max_m": 2741,
+  "dorme_m": null,
+  "nota": {
+   "pt": "Cume do vulcão Avachinsky; a subida sai de um acampamento a 900 m e costuma ser feita em um dia.",
+   "en": "Summit of Avachinsky volcano; the climb starts from a camp at 900 m and is usually done in a day.",
+   "es": "Cumbre del volcán Avachinsky; la subida sale de un campamento a 900 m y suele hacerse en un día.",
+   "fr": "Sommet du volcan Avatchinski ; la montée part d’un camp à 900 m et se fait en général en un jour."
+  },
+  "fontes": [
+   "https://kamchatkaland.com/tour/avachinsky-volcano"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "altai-mountains-belukha": {
+  "max_m": 3060,
+  "dorme_m": 2034,
+  "nota": {
+   "pt": "Passo Kara-Tyurek, no trekking ao pé da Belukha; noite junto ao lago Akkem.",
+   "en": "Kara-Tyurek pass on the trek to the foot of Belukha; night by Lake Akkem.",
+   "es": "Paso Kara-Tyurek, en el trekking al pie del Beluja; noche junto al lago Akkem.",
+   "fr": "Col de Kara-Tiourek, sur le trek au pied de la Beloukha ; nuit au bord du lac Akkem."
+  },
+  "fontes": [
+   "https://www.uvisitrussia.com/karatyurek-pass/",
+   "https://www.plantarium.ru/lang/en/page/landscapes/point/9147/of/211.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "band-e-amir-national-park": {
+  "max_m": 2900,
+  "dorme_m": 2500,
+  "nota": {
+   "pt": "Lagos de Band-e Amir, a cerca de 2.900 m; noite em Bamiyan, a cerca de 2.500 m.",
+   "en": "Band-e Amir lakes, at about 2,900 m; night in Bamiyan, at about 2,500 m.",
+   "es": "Lagos de Band-e Amir, a cerca de 2.900 m; noche en Bamiyán, a cerca de 2.500 m.",
+   "fr": "Lacs de Band-e Amir, à environ 2 900 m ; nuit à Bamiyan, à environ 2 500 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Band-e_Amir_National_Park",
+   "https://en.wikivoyage.org/wiki/Bamiyan"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "mount-aragats": {
+  "max_m": 3888,
+  "dorme_m": 3200,
+  "nota": {
+   "pt": "Cume sul do Aragats; noite junto ao lago Kari, a cerca de 3.200 m.",
+   "en": "South summit of Aragats; night by Lake Kari, at about 3,200 m.",
+   "es": "Cumbre sur del Aragats; noche junto al lago Kari, a cerca de 3.200 m.",
+   "fr": "Sommet sud de l’Aragats ; nuit au bord du lac Kari, à environ 3 200 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Mount_Aragats",
+   "https://horizonguides.com/caucasus/armenia/mount-aragats"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "paro-taktsang-tigers-nest": {
+  "max_m": 3120,
+  "dorme_m": 2200,
+  "nota": {
+   "pt": "Mosteiro do Ninho do Tigre; noite em Paro, a cerca de 2.200 m.",
+   "en": "Tiger’s Nest monastery; night in Paro, at about 2,200 m.",
+   "es": "Monasterio del Nido del Tigre; noche en Paro, a cerca de 2.200 m.",
+   "fr": "Monastère du Nid du Tigre ; nuit à Paro, à environ 2 200 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Paro_Taktsang",
+   "https://www.windhorsetours.com/sights/paro"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "song-kul": {
+  "max_m": 3447,
+  "dorme_m": 3016,
+  "nota": {
+   "pt": "Passo Kalmak-Ashuu, na estrada até o lago; noite em iurta na margem.",
+   "en": "Kalmak-Ashuu pass on the road to the lake; night in a yurt on the shore.",
+   "es": "Paso Kalmak-Ashuu, en la carretera al lago; noche en yurta en la orilla.",
+   "fr": "Col de Kalmak-Ashuu, sur la route du lac ; nuit en yourte sur la rive."
+  },
+  "fontes": [
+   "https://kyrgyzstan-tourism.com/tours/express-lake-song-kol-tour/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "jebel-shams": {
+  "max_m": 2997,
+  "dorme_m": null,
+  "nota": {
+   "pt": "Cume sul, a 2.997 m, para quem faz a trilha W4; a trilha mais comum, a Balcony Walk, fica bem mais abaixo.",
+   "en": "South summit, at 2,997 m, for those who hike route W4; the usual trail, the Balcony Walk, is much lower.",
+   "es": "Cumbre sur, a 2997 m, para quien hace la ruta W4; el sendero más común, el Balcony Walk, queda mucho más abajo.",
+   "fr": "Sommet sud, à 2 997 m, pour ceux qui suivent l’itinéraire W4 ; le sentier le plus courant, le Balcony Walk, est bien plus bas."
+  },
+  "fontes": [
+   "https://roughguides.com/oman/western-hajar/jebel-shams"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "karakul-lake-tajikistan": {
+  "max_m": 4655,
+  "dorme_m": 3936,
+  "nota": {
+   "pt": "Passo Ak-Baital, na rodovia do Pamir; noite na vila de Karakul, a cerca de 3.936 m.",
+   "en": "Ak-Baital pass on the Pamir Highway; night in Karakul village, at about 3,936 m.",
+   "es": "Paso Ak-Baital, en la carretera del Pamir; noche en la aldea de Karakul, a cerca de 3.936 m.",
+   "fr": "Col d’Ak-Baïtal, sur la route du Pamir ; nuit au village de Karakul, à environ 3 936 m."
+  },
+  "fontes": [
+   "https://www.nomadsland.travel/en/offers/private-tours/osh-murgab",
+   "https://nomadsland.travel/en/before-you-go/tajikistan/villages/karakul"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "chimgan-mountains": {
+  "max_m": 3309,
+  "dorme_m": 1620,
+  "nota": {
+   "pt": "Cume do Grande Chimgan, a 3.309 m, para quem sobe a montanha; noite na vila, a cerca de 1.620 m.",
+   "en": "Summit of Greater Chimgan, at 3,309 m, for those who climb the mountain; night in the village, at about 1,620 m.",
+   "es": "Cumbre del Gran Chimgan, a 3309 m, para quien sube la montaña; noche en el pueblo, a unos 1620 m.",
+   "fr": "Sommet du Grand Chimgan, à 3 309 m, pour ceux qui gravissent la montagne ; nuit au village, à environ 1 620 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Greater_Chimgan",
+   "https://en.wikipedia.org/wiki/Chimgan"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "mount-paektu": {
+  "max_m": 2744,
+  "dorme_m": 1300,
+  "nota": {
+   "pt": "Cume do Paektu (pico Janggun); noite em Samjiyon, a cerca de 1.300 m.",
+   "en": "Summit of Paektu (Janggun Peak); night in Samjiyon, at about 1,300 m.",
+   "es": "Cumbre del Paektu (pico Janggun); noche en Samjiyon, a cerca de 1.300 m.",
+   "fr": "Sommet du Paektu (pic Janggun) ; nuit à Samjiyon, à environ 1 300 m."
+  },
+  "fontes": [
+   "https://en.wikipedia.org/wiki/Paektu_Mountain",
+   "https://koryogroup.com/blog/samjiyon-north-korea-a-complete-guide"
+  ],
+  "conferido": "2026-12-23"
+ }
+}
