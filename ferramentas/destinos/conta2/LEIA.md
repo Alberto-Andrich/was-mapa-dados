@@ -147,3 +147,4 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e229 Geirangerfjord, 23/12/2026 19h17: 4 línguas. EUA nível 1 (06/07/2026); Reino Unido sem desaconselhar (01/12/2026). Rever em março: balsa Geiranger-Hellesylt (Fjord1 suspensa desde 04/09/2026) e data de abertura da Trollstigen.
 - e232 Pamukkale, 23/12/2026 19h17: 4 línguas. EUA nível 2 (09/06/2026); Reino Unido só contra a faixa da Síria (18/11/2026). Ingresso sobe de 30 para 35 euros em 01/04/2027: atualizar. Foto com Licença Arte Livre (FAL).
 - e230 Rovaniemi e Lapônia finlandesa, 23/12/2026 19h17: 4 línguas. EUA nível 1 (13/03/2026); Reino Unido sem desaconselhar (18/12/2026). Fronteira com a Rússia fechada. Sem confirmar: preço do ônibus 8.
+- e231 Calçada dos Gigantes, 23/12/2026 19h18: 4 línguas. EUA nível 2 para o Reino Unido (09/09/2026). Acesso grátis às pedras confirmado no National Trust. Sem confirmar: preços de 2027 e calendário do trem a vapor.
