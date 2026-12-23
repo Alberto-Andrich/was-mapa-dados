@@ -131,3 +131,4 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
   - Ordem sugerida: Caminho de Santiago primeiro (o Ano Santo começa em 31/12/2026).
 - 23/12/2026 17h11: lote 7 completo, e188 a e212, 25 de 25. check.py OK em todos.
 - 23/12/2026 18h07: Parte A do lote 8 pronta, calendario-2027.md. Sem confirmar: 12 eventos, com o motivo de cada um na tabela.
+- 23/12/2026 18h20: Parte B do lote 8 pronta, pesquisa-comida.md, 25 histórias. O que tem uma fonte só está marcado em cada história; licenças das imagens conferidas no Commons.
