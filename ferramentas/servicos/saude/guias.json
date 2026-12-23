@@ -201,10 +201,10 @@
      "fr": "Si l’eau du robinet n’est pas sûre, n’en buvez pas, ne vous brossez pas les dents avec et refusez les glaçons. Bouteilles : uniquement si elles sont scellées."
     },
     {
-     "pt": "Na trilha, ferver por 1 minuto resolve para vírus, bactérias e parasitas. Muitos filtros portáteis não seguram vírus, e alguns parasitas resistem ao cloro: veja no rótulo o que o seu método elimina.",
-     "en": "On the trail, boiling for 1 minute deals with viruses, bacteria and parasites. Many portable filters do not stop viruses, and some parasites resist chlorine: check the label for what your method removes.",
-     "es": "En ruta, hervir durante 1 minuto elimina virus, bacterias y parásitos. Muchos filtros portátiles no retienen los virus y algunos parásitos resisten el cloro: mira en la etiqueta qué elimina tu método.",
-     "fr": "En randonnée, faire bouillir l’eau 1 minute élimine virus, bactéries et parasites. Beaucoup de filtres portables n’arrêtent pas les virus et certains parasites résistent au chlore : lisez sur l’étiquette ce que votre méthode élimine."
+     "pt": "Na trilha, ferver por 1 minuto (3 minutos acima de 2.000 m) resolve para vírus, bactérias e parasitas. Muitos filtros portáteis não seguram vírus, e alguns parasitas resistem ao cloro: veja no rótulo o que o seu método elimina.",
+     "en": "On the trail, boiling for 1 minute (3 minutes above 2,000 m) deals with viruses, bacteria and parasites. Many portable filters do not stop viruses, and some parasites resist chlorine: check the label for what your method removes.",
+     "es": "En ruta, hervir durante 1 minuto (3 minutos por encima de 2.000 m) elimina virus, bacterias y parásitos. Muchos filtros portátiles no retienen los virus y algunos parásitos resisten el cloro: mira en la etiqueta qué elimina tu método.",
+     "fr": "En randonnée, faire bouillir l’eau 1 minute (3 minutes au-dessus de 2 000 m) élimine virus, bactéries et parasites. Beaucoup de filtres portables n’arrêtent pas les virus et certains parasites résistent au chlore : lisez sur l’étiquette ce que votre méthode élimine."
     },
     {
      "pt": "Lave as mãos com água e sabão antes de comer e depois do banheiro. Sem água, use álcool em gel com pelo menos 60% de álcool.",
@@ -249,6 +249,11 @@
      "nome": "CDC Yellow Book: Water Disinfection for Travelers",
      "url": "https://www.cdc.gov/yellow-book/hcp/preparing-international-travelers/water-disinfection-for-travelers.html",
      "conferido": "2026-12-22"
+    },
+    {
+     "nome": "CDC: Water Treatment Options When Hiking, Camping, or Traveling",
+     "url": "https://www.cdc.gov/drinking-water/prevention/water-treatment-hiking-camping-traveling.html",
+     "conferido": "2026-12-23"
     },
     {
      "nome": "CDC Yellow Book: Travelers’ Diarrhea",

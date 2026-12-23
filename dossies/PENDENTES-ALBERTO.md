@@ -17,8 +17,10 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 50 | Baixa | 22/12 21h58 | Canal do WhatsApp da WAS (= item 40) e filtro do Gmail para as inscrições | Dizer se quer |
 | 51 | Baixa | 22/12 20h47 | Painel escuro da WAS com os números do Analytics, depois do lançamento | Sim ou não |
 | 54 | Alta | 23/12 | Cloudflare, Security > Settings > Bot traffic: conferir por print. NUNCA pôr Training em Block (desde 15/9/2026 isso bloqueia também Googlebot e Bingbot). Queremos Search, Agent e Training em Allow e Bot Fight Mode desligado: o Worker já barra os robôs de cópia por nome | No computador, print primeiro |
-| 58 | Média | 23/12 12h00 | Serviços novos: por qual começar? Recomendação: Resgate e emergência por país, depois Saúde do viajante | A conta 2 já levanta os telefones |
-| 59 | Média | 23/12 12h00 | Certificado para fotógrafos: aprovar o modelo e o jeito de avisar (página pública com pedido de certificado + mensagens uma a uma aos autores das fotos principais; sem coleta de e-mails em massa) | Modelo em ferramentas/certificado/ |
+| 60 | **Alta** | 23/12 12h20 | **Assinatura pessoal dele em PNG com fundo transparente**, para os certificados dos fotógrafos (ele pediu: "você me cobra isso") | Mandar o PNG no chat. NUNCA pôr no repositório, que é público |
+| 61 | Média | 23/12 12h13 | Menu "Gente": trocar para "Exploradores" e passar Embaixadores, Conselho e Staff para o menu A WAS? (outras: Protagonistas, Quem explora, Pessoas, Rostos) | Sim, ou qual nome |
+| 62 | Média | 23/12 12h11 | Menu novo de pesquisa, antes de Acervo; sugestão de nome: "Ciência". Só entra com o termo com o Instituto Museu das Cachoeiras assinado e o material em mãos | Nome; mandar datas, medidas, participantes e fotos |
+| 63 | Baixa | 23/12 12h22 | Fotógrafos, em janeiro: Gorana Gomirac hoje assina Cerovac (qual nome no certificado?); três autores passaram a foto para "todos os direitos reservados" no Flickr (Darvaza, Tavurvur e baleia de Tonga): manter ou trocar? | Decidir em janeiro |
 | 56 | Alta | 23/12 09h50 | As páginas dizem "Pautado e revisado pelo Conselho Editorial. Redigido com IA". Alguém do Conselho lê cada página? Se não, mudar para uma frase exata antes do lançamento (sugestão: "Pauta do Conselho Editorial. Redigido com IA, com fontes citadas") | Qual frase usar |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
@@ -124,3 +126,5 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - 43: 23/12 08h47: sim, corrigir. Feito no teaser 3.1.2 (faixa de reportagens e rodapé).
 
 - 55: 23/12 09h56: SUSPENSO. Sem doação, apoio, associação nem conta bancária no lançamento. Primeiro a regularização da WAS com a contabilidade, em janeiro de 2027. Não lembrar disso antes de janeiro.
+
+- 23/12: 58 respondida (Saúde do viajante primeiro, depois Resgate, com assistentes). 59 respondida (12h15 a 12h20): certificado aprovado no formato 4 (foto inteira, fundo azul-noite), caminho aprovado, página pública de agradecimento em janeiro.

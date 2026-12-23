@@ -4,7 +4,7 @@
 import sys,os,math
 from PIL import Image,ImageDraw,ImageFont
 R=os.path.abspath(os.path.join(os.path.dirname(__file__),'../..'))+'/'; foto,nome,tit,onde,lic,num,data,sai=sys.argv[1:9]
-W,H=3508,2480; FUNDO=(13,17,23); RED=(170,12,12); VM=(224,48,48); BR=(255,255,255); TX=(226,230,235); CL=(168,176,186)
+W,H=3508,2480; FUNDO=(10,17,34); RED=(170,12,12); VM=(224,48,48); BR=(255,255,255); TX=(226,230,235); CL=(168,176,186)
 MONT='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf'
 def ft(t,w): f=ImageFont.truetype(MONT,t); f.set_variation_by_axes([w]); return f
 def lt(e,t): return ImageFont.truetype(R+'ferramentas/certificado/fontes/Lato-%s.ttf'%e,t)
@@ -14,9 +14,9 @@ def cabe(s,t,w,m):
 c=Image.new('RGB',(W*2,H*2),FUNDO); dc=ImageDraw.Draw(c)
 for (ox,oy,r0,n) in ((W*1.0,-H*.10,640,8),(-W*.03,H*1.08,420,6)):
     for k in range(n):
-        r=r0+k*160; dc.line([((ox+(r+36*math.sin(3*t+k*.5))*1.35*math.cos(t))*2,(oy+(r+36*math.sin(3*t+k*.5))*math.sin(t))*2) for t in (j*math.pi/180 for j in range(0,362,2))],fill=(30,37,46),width=6)
+        r=r0+k*160; dc.line([((ox+(r+36*math.sin(3*t+k*.5))*1.35*math.cos(t))*2,(oy+(r+36*math.sin(3*t+k*.5))*math.sin(t))*2) for t in (j*math.pi/180 for j in range(0,362,2))],fill=(32,44,68),width=7)
 q=c.resize((W,H),Image.LANCZOS); d=ImageDraw.Draw(q)
-d.rectangle((105,105,W-105,H-165),outline=(74,84,96),width=4); d.rectangle((133,133,W-133,H-193),outline=RED,width=4)
+d.rectangle((105,105,W-105,H-165),outline=(80,94,116),width=4); d.rectangle((133,133,W-133,H-193),outline=RED,width=4)
 # foto inteira
 im=Image.open(foto).convert('RGB'); X0,Y0,BW,BH=260,270,1560,1400; e=min(BW/im.width,BH/im.height); fw,fh=round(im.width*e),round(im.height*e)
 fx=X0+(BW-fw)//2; fy=Y0+(BH-fh)//2; M=16
@@ -44,7 +44,13 @@ y=par(1150,f'for the photograph “{tit}”, chosen for its beauty and quality t
 y=par(y+26,'By sharing your work freely, you help bring adventure, science and exploration to readers around the world. Thank you.',lt('Italic',46),66,CL)
 assert y<1860,('texto longo',y)
 h2=logo('5cb5ef6c6cf2f5ca394d36e0_logo_WAS_2-B-1600.webp',330,W/2,1905); esp(W/2,1905+h2+20,'EST. 2016',ft(28,600),CL,6)
-yb=2030; d.line((X0,yb,X0+760,yb),fill=(190,197,205),width=4); d.text((X0,yb+22),'Alberto Andrich',font=ft(40,700),fill=BR); d.text((X0,yb+80),'Founder, World Adventure Society',font=lt('Regular',36),fill=CL)
+yb=2030
+# assinatura do Alberto: PNG transparente, caminho em WAS_ASSINATURA. NUNCA guardar no repositório, que é público.
+ass=os.environ.get('WAS_ASSINATURA')
+if ass:
+    a=Image.open(ass).convert('RGBA'); a=a.crop(a.getbbox()); e=min(620/a.width,190/a.height); a=a.resize((round(a.width*e),round(a.height*e)),Image.LANCZOS)
+    branca=Image.new('RGBA',a.size,(238,242,248,255)); branca.putalpha(a.getchannel('A')); q.paste(branca,(X0+60,yb+18-a.height),branca)
+d.line((X0,yb,X0+760,yb),fill=(190,197,205),width=4); d.text((X0,yb+22),'Alberto Andrich',font=ft(40,700),fill=BR); d.text((X0,yb+80),'Founder, World Adventure Society',font=lt('Regular',36),fill=CL)
 def dr(y,s,f,c): d.text((W-X0-f.getlength(s),y),s,font=f,fill=c)
 dr(yb-36,data,ft(40,700),BR); dr(yb+22,'No. '+num,lt('Regular',36),CL); dr(yb+68,'worldadventuresociety.org',lt('Regular',36),CL)
 esp(W/2,H-140,'WORLD ADVENTURE SOCIETY · FOUNDED IN 2016',ft(26,600),CL,5)

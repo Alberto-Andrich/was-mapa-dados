@@ -1,0 +1,224 @@
+[
+ {
+  "iso": "bd",
+  "campo": "febre amarela",
+  "cdc": [
+   "de_risco",
+   12,
+   12
+  ],
+  "oms": [
+   "de_risco",
+   12,
+   0
+  ]
+ },
+ {
+  "iso": "bo",
+  "campo": "febre amarela",
+  "cdc": [
+   "todos",
+   12,
+   null
+  ],
+  "oms": [
+   "de_risco",
+   12,
+   null
+  ]
+ },
+ {
+  "iso": "bw",
+  "campo": "febre amarela",
+  "cdc": [
+   "de_risco",
+   12,
+   12
+  ],
+  "oms": [
+   "de_risco",
+   12,
+   0
+  ]
+ },
+ {
+  "iso": "cc",
+  "campo": "febre amarela",
+  "cdc": [
+   "de_risco",
+   12,
+   12
+  ],
+  "oms": "não consta na lista"
+ },
+ {
+  "iso": "co",
+  "campo": "febre amarela",
+  "cdc": [
+   "todos",
+   12,
+   null
+  ],
+  "oms": [
+   "de_risco",
+   12,
+   12
+  ]
+ },
+ {
+  "iso": "gn",
+  "campo": "febre amarela",
+  "cdc": [
+   "todos",
+   9,
+   null
+  ],
+  "oms": [
+   "de_risco",
+   9,
+   null
+  ]
+ },
+ {
+  "iso": "iq",
+  "campo": "febre amarela",
+  "cdc": [
+   "de_risco",
+   9,
+   12
+  ],
+  "oms": "não consta na lista"
+ },
+ {
+  "iso": "jo",
+  "campo": "febre amarela",
+  "cdc": [
+   "de_risco",
+   12,
+   12
+  ],
+  "oms": "não consta na lista"
+ },
+ {
+  "iso": "lr",
+  "campo": "febre amarela",
+  "cdc": [
+   "de_risco",
+   12,
+   null
+  ],
+  "oms": [
+   "de_risco",
+   9,
+   null
+  ]
+ },
+ {
+  "iso": "ms",
+  "campo": "febre amarela",
+  "cdc": [
+   "de_risco",
+   12,
+   12
+  ],
+  "oms": [
+   "de_risco",
+   12,
+   0
+  ]
+ },
+ {
+  "iso": "nc",
+  "campo": "febre amarela",
+  "cdc": [
+   "de_risco",
+   12,
+   12
+  ],
+  "oms": [
+   "de_risco",
+   12,
+   null
+  ]
+ },
+ {
+  "iso": "nf",
+  "campo": "febre amarela",
+  "cdc": [
+   "de_risco",
+   12,
+   12
+  ],
+  "oms": "não consta na lista"
+ },
+ {
+  "iso": "pg",
+  "campo": "febre amarela",
+  "cdc": [
+   "de_risco",
+   12,
+   12
+  ],
+  "oms": [
+   "de_risco",
+   12,
+   0
+  ]
+ },
+ {
+  "iso": "sc",
+  "campo": "febre amarela",
+  "cdc": [
+   "de_risco",
+   12,
+   12
+  ],
+  "oms": [
+   "de_risco",
+   12,
+   0
+  ]
+ },
+ {
+  "iso": "sn",
+  "campo": "febre amarela",
+  "cdc": [
+   "de_risco",
+   9,
+   12
+  ],
+  "oms": [
+   "de_risco",
+   9,
+   0
+  ]
+ },
+ {
+  "iso": "st",
+  "campo": "febre amarela",
+  "cdc": [
+   "de_risco",
+   12,
+   12
+  ],
+  "oms": [
+   "de_risco",
+   12,
+   0
+  ]
+ },
+ {
+  "iso": "sz",
+  "campo": "febre amarela",
+  "cdc": [
+   "de_risco",
+   9,
+   12
+  ],
+  "oms": [
+   "de_risco",
+   9,
+   0
+  ]
+ }
+]
