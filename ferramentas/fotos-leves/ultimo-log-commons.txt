@@ -1,16 +1,31 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 837 erros: 0
-lista: 151; faltam: 10
-ok 205_-_Vall_e_de_Colca_-_Panorama_-_Juin_2010_-_10-144a2673 (1920, 704)
-ok Cotopaxi_National_Park_Cotopaxi_seen_from_the_trail_around_L-e746afdd (1920, 1259)
-ok Dragon_blood_tree_forest__Socotra__Yemen-9bfa6220 (1920, 931)
-ok Erg_Chebbi_sunset-78397d0b (1920, 1281)
-ok North_face_of_Ben_Nevis-e58b35bf (1920, 1440)
-ok Pangong_Lake__Ladakh__India_05-b29c844e (1920, 1080)
-ok Restos_de_la_Catedral_de_San_Pablo__Macao__2013-08-08__DD_02-e05be17c (1920, 1207)
-ok Roussanou_Monastery__Meteora-911289a6 (1920, 1280)
-ok Simien_Mountains_Landscape__Ethiopia__2462794039_-30eb4750 (1920, 1277)
-ok Spirit_Island_on_Maligne_Lake1-2b4b58b8 (1920, 1187)
-novas: 10 prontas: 847 erros: 0
+novas: 0 prontas: 847 erros: 0
+lista: 176; faltam: 25
+ok 1_lauterbrunnen_valley_wengen_2022-37418a4b (1920, 1291)
+ok Ahu_Tongariki_-_Easter_Island__5956406190_-67cd50bf (1920, 1280)
+ok Amboseli_National_Park_and_Mt__Kilimanjaro-227a6ee2 (1920, 1280)
+ok Boat_shed_and_Cradle_Mountain_at_Dove_Lake__Tas-187cbf2d (1920, 1099)
+ok Boka_kotorska_-_view_from_Kotor_city_wall-202c64b0 (1920, 1440)
+ok Borobudur-Temple-Park_Indonesia_Stupas-of-Borobudur-02-d7264271 (1920, 1280)
+ok Delicate_Arch_sunset-62ef88d3 (1920, 1080)
+ok Fish_River_Canyon__Namibia__2017_-fab1e604 (1920, 1272)
+ok FlavioAndre_RioSucuri_Bonito_MS__40367785564_-c2b1137b (1920, 1280)
+ok Hurricane_Ridge_-_Olympic_National_Park__Washington-caa64bf4 (1920, 1280)
+ok Katharinenkloster_Sinai_BW_2-4dac3983 (1920, 1285)
+ok Lago_Enol__Lagos_de_Covadonga__Picos_de_Europa__Asturias__Es-d9ccffb0 (1920, 1440)
+ok Landmannalaugar__Iceland_04-dad974f0 (1920, 1250)
+ok Limestone_islands_in_Bacuit_Bay__El_Nido__Palawan__Philippin-bc82122b (1920, 1280)
+ok Llao_Llao_Peninsula-3bf673a1 (1920, 1280)
+ok M__ng_Hoa_Valley_11-e4dad86d (1920, 1025)
+ok Paisaje_en_la_zona_de_conservaci_n_de_Ngorongoro__Tanzania__-18d0373b (1920, 1280)
+ok Por_el_Camino_03_-_By_the_Way_03-a3847b35 (1920, 1192)
+ok Preikestolen-lysefjord-tunliweb-9b5435b5 (1920, 1280)
+ok Rocky_Mountains_around_Mount_Ida__Rocky_Mountains_National_P-abb4513 (1920, 1200)
+ok Seongsan_Ilchulbong_from_the_air-56fe9cfc (1920, 1251)
+ok Vernazza_harbour_panorama__Cinque_Terre__Liguria__Italy__Apr-65598b52 (1920, 1440)
+ok View_from_Miradouro_do_Pico_do_Arieiro_-_Madeira_03-a12b8241 (1920, 1280)
+ok West_Mitten_Butte__Monument_Valley__Arizona-6fb55281 (1920, 1280)
+ok _________________3754-fdf83cb9 (1920, 1450)
+novas: 25 prontas: 872 erros: 0
