@@ -46,5 +46,6 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - [x] Saúde do viajante no ar: /travel-health, página 6b2be745aa1d90d85a1958fa, v1/saude/saude-1.0.2.js, dados de 241 países. Guia: ferramentas/servicos/saude/LEIA.md e LEIA-pagina.md. Falta: revisão por profissional de saúde; bloco "Saúde" nos destinos; avisos de altitude (lote 4 da conta 2).
 - [x] Porteiro com cópia das páginas na borda (função pagina; ensaio com ?ensaio-cache=1: 738 ms -> 33 ms). Guia: ferramentas/robos/PORTEIRO.md.
 - [x] Certificado dos fotógrafos aprovado (formato 4): ferramentas/certificado/faz.py. Falta a assinatura em PNG (item 60). Lista de 26 fotógrafos e mensagens em /home/claude/privado/fotografos (fora do repositório; dados públicos de crédito e canal).
-- [ ] Resgate e emergência: página em ferramentas/servicos/emergencia (assistente), telefones na conta 2 (lote 3: Ásia e Oceania já entregues).
-- [ ] Instagram 27/12 e 29/12 com assistente; 28/12 Reel do mapa; 30/12 "Falta 1 dia"; 31/12 "É hoje" e "Está no ar".
+- [x] Resgate e emergência no ar às 12h56: /emergency-numbers, página 6b2be9bca2411284e6fabf24, 243 países, menu 3.45, outros-servicos 1.0.8. Ligação nos destinos: v1/destinos/servicos-destino-1.0.0.js no template 6b0837c91c01a8c7356ac753.
+- [x] Instagram 27/12 (carrossel) e 28/12 (Reel do mapa) entregues com legenda. 29/12 (livros) pronto em ferramentas/instagram/2026-12-29, espera as respostas do item 64.
+- [ ] Instagram 30/12 "Falta 1 dia" e 31/12 "É hoje" e "Está no ar".
