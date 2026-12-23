@@ -93,7 +93,7 @@
     }
     var st = document.createElement('style'); st.id = 'sv-css';
     var UNE = 'html:has(#was-saude):not(#sv_a):not(#sv_b):not(#sv_c):not(#sv_d):not(#sv_e):not(#sv_f):not(#sv_g)', UNC = 'html[data-tema="claro"]:has(#was-saude):not(#sv_a):not(#sv_b):not(#sv_c):not(#sv_d):not(#sv_e):not(#sv_f):not(#sv_g)'; /* título, abertura e conteúdo num painel só, como na Burocracia */
-    st.textContent = UNE + ' header.pg-avex-section,' + UNE + ' section.dw-section,' + UNE + ' #was-saude{background:#0d1117!important;border:0!important}' + UNC + ' header.pg-avex-section,' + UNC + ' section.dw-section,' + UNC + ' #was-saude{background:#e9e4d8!important;border:0!important}' + UNE + ' section.dw-section{padding-bottom:0!important}' + UNE + ' #was-saude{padding-top:12px!important}' +
+    st.textContent = UNE + ' header.pg-avex-section,' + UNE + ' section.dw-section,' + UNE + ' #was-saude{background:#0d1117!important;border:0!important}' + UNC + ' header.pg-avex-section,' + UNC + ' section.dw-section,' + UNC + ' #was-saude{background:#e9e4d8!important;border:0!important}' + UNE + ' body{background:#0d1117!important}' + UNC + ' body{background:#e9e4d8!important}' + UNE + ' #was-saude section{background:transparent!important}' + UNE + ' section.dw-section{padding-bottom:0!important}' + UNE + ' #was-saude{padding-top:12px!important}' +
       r('', 'display:block;background:#0d1117!important;color:#e6edf3!important;padding:48px 0 56px;font-family:Lato,system-ui,sans-serif;font-size:17px;line-height:1.55;overflow-wrap:break-word', 'background:#e9e4d8!important;color:#1a1d21!important') +
       r(' *', 'box-sizing:border-box') + r(' [hidden]', 'display:none!important') +
       r(' .sv', 'max-width:1472px;margin:0 auto;padding:0 16px') +
@@ -198,7 +198,7 @@
     return '<div class="sv-hd">' + band(k, 'sv-b2') + '<h2 class="sv-h" tabindex="-1">' + esc(nome(k)) + '</h2><button type="button" class="sv-bt" data-fecha>' + esc(T(X.limpa)) + '</button></div>' +
       '<div class="sv-g"><div class="sv-c"><h3>' + esc(T(X.fa)) + '</h3><dl>' + linha(X.faE, ex) +
       (ex && c.fa_exige !== 'nao' ? linha(X.idade, idade(c.fa_idade)) : '') +
-      (c.fa_exige === 'de_risco' ? linha(X.trans, transito(c.fa_transito_h)) : '') +
+      (c.fa_exige === 'de_risco' && typeof c.fa_transito_h === 'number' ? linha(X.trans, transito(c.fa_transito_h)) : '') +
       linha(X.faR, ri) + '</dl></div>' +
       '<div class="sv-c"><h3>' + esc(T(X.mal)) + '</h3><dl>' + linha(X.malQ, ma) + (temMal ? linha(X.areas, tx(c.malaria_areas)) : '') + '</dl>' + (temMal ? '<p>' + esc(T(X.malM)) + '</p>' : '') + '</div>' +
       '<div class="sv-c"><h3>' + esc(T(X.vac)) + '</h3><p>' + esc(T(X.vacG)) + '</p>' + (va.length ? '<p class="sv-m">' + esc(T(X.vacP)) + '</p><ul class="sv-v">' + va.map(function (v) { return '<li>' + esc(tx(V[v]) || v) + '</li>'; }).join('') + '</ul>' : '') + '<p><a href="https://wwwnc.cdc.gov/travel/destinations/list" target="_blank" rel="noopener">' + esc(T(X.vacL)) + '</a></p></div></div>' +

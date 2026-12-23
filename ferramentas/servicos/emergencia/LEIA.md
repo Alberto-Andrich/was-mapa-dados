@@ -12,7 +12,7 @@ Nada foi publicado. Falta o `paises.json` verdadeiro: a outra conta ainda não e
 ## Juntar os telefones
 `python3 -B junta.py`, nesta pasta. Entrada com erro fica de fora e aparece como RECUSADO; o script termina com código 1. Corrigir na origem e rodar de novo.
 - Recusa: sem fonte, código ISO desconhecido, número com outro caractere, `obs` sem uma das 4 línguas, sem data ou com data futura, país repetido.
-- Dois números no mesmo campo vão em lista: `["193", "911"]`. `"193/911"` é recusado.
+- Dois números no mesmo campo: `"193 / 911"`, com espaços, ou lista. Viram dois botões, na mesma ordem. `"193/911"`, sem espaços, é recusado.
 - Campo que não veio vira `null`, com aviso.
 - Os nomes nas 4 línguas vêm de `v1/alerta/paises.json`. O `v1/burocracia` só tem o nome em inglês.
 - O script confere a forma, não se o número está certo.

@@ -92,7 +92,8 @@
       return sel.split(',').map(function (s) { return A + s; }).join(',') + '{' + esc_ + '}' + (cla ? sel.split(',').map(function (s) { return C + s; }).join(',') + '{' + cla + '}' : '');
     }
     var st = document.createElement('style'); st.id = 'sv-css';
-    st.textContent =
+    var UNE = 'html:has(#was-saude):not(#sv_a):not(#sv_b):not(#sv_c):not(#sv_d):not(#sv_e):not(#sv_f):not(#sv_g)', UNC = 'html[data-tema="claro"]:has(#was-saude):not(#sv_a):not(#sv_b):not(#sv_c):not(#sv_d):not(#sv_e):not(#sv_f):not(#sv_g)'; /* título, abertura e conteúdo num painel só, como na Burocracia */
+    st.textContent = UNE + ' header.pg-avex-section,' + UNE + ' section.dw-section,' + UNE + ' #was-saude{background:#0d1117!important;border:0!important}' + UNC + ' header.pg-avex-section,' + UNC + ' section.dw-section,' + UNC + ' #was-saude{background:#e9e4d8!important;border:0!important}' + UNE + ' body{background:#0d1117!important}' + UNC + ' body{background:#e9e4d8!important}' + UNE + ' #was-saude section{background:transparent!important}' + UNE + ' section.dw-section{padding-bottom:0!important}' + UNE + ' #was-saude{padding-top:12px!important}' +
       r('', 'display:block;background:#0d1117!important;color:#e6edf3!important;padding:48px 0 56px;font-family:Lato,system-ui,sans-serif;font-size:17px;line-height:1.55;overflow-wrap:break-word', 'background:#e9e4d8!important;color:#1a1d21!important') +
       r(' *', 'box-sizing:border-box') + r(' [hidden]', 'display:none!important') +
       r(' .sv', 'max-width:1472px;margin:0 auto;padding:0 16px') +
@@ -197,7 +198,7 @@
     return '<div class="sv-hd">' + band(k, 'sv-b2') + '<h2 class="sv-h" tabindex="-1">' + esc(nome(k)) + '</h2><button type="button" class="sv-bt" data-fecha>' + esc(T(X.limpa)) + '</button></div>' +
       '<div class="sv-g"><div class="sv-c"><h3>' + esc(T(X.fa)) + '</h3><dl>' + linha(X.faE, ex) +
       (ex && c.fa_exige !== 'nao' ? linha(X.idade, idade(c.fa_idade)) : '') +
-      (c.fa_exige === 'de_risco' ? linha(X.trans, transito(c.fa_transito_h)) : '') +
+      (c.fa_exige === 'de_risco' && typeof c.fa_transito_h === 'number' ? linha(X.trans, transito(c.fa_transito_h)) : '') +
       linha(X.faR, ri) + '</dl></div>' +
       '<div class="sv-c"><h3>' + esc(T(X.mal)) + '</h3><dl>' + linha(X.malQ, ma) + (temMal ? linha(X.areas, tx(c.malaria_areas)) : '') + '</dl>' + (temMal ? '<p>' + esc(T(X.malM)) + '</p>' : '') + '</div>' +
       '<div class="sv-c"><h3>' + esc(T(X.vac)) + '</h3><p>' + esc(T(X.vacG)) + '</p>' + (va.length ? '<p class="sv-m">' + esc(T(X.vacP)) + '</p><ul class="sv-v">' + va.map(function (v) { return '<li>' + esc(tx(V[v]) || v) + '</li>'; }).join('') + '</ul>' : '') + '<p><a href="https://wwwnc.cdc.gov/travel/destinations/list" target="_blank" rel="noopener">' + esc(T(X.vacL)) + '</a></p></div></div>' +
@@ -313,15 +314,22 @@
     var gs = q('.sv-gs'); gs.innerHTML = '<p class="sv-m">' + esc(T(X.carga)) + '</p>';
     jget('guias').then(function (g) { G = g; guias(); dadosEstruturados(); }).catch(function () { erro(gs, carregaGuias); });
   }
+  function icone() { /* cruz com batimento no lugar da montanha herdada */
+    var i = document.querySelector('.ds-head-icon'); if (!i) return;
+    i.removeAttribute('srcset'); i.alt = '';
+    i.src = 'data:image/svg+xml,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M24 8h16v16h16v16H40v16H24V40H8V24h16z"/><path d="M14 32h9l4-7 6 14 5-10 3 3h9"/></svg>');
+  }
   function iniciar() {
-    el = document.getElementById('was-saude'); if (!el) return;
+    el = document.getElementById('was-saude') || document.querySelector('[data-recordes="pagina"]'); if (!el) return;
+    el.id = 'was-saude'; el.removeAttribute('data-recordes');
     var dl = LG.indexOf(el.getAttribute('data-lang')), m = path.match(/^\/(en|es|fr)(\/|$)/);
     L = dl >= 0 ? dl : m ? LG.indexOf(m[1]) : 0; PRE = L ? '/' + LG[L] : ''; LOC = ['pt-BR', 'en-GB', 'es-ES', 'fr-FR'][L];
     el.setAttribute('lang', ['pt-BR', 'en', 'es', 'fr'][L]);
     css();
     /* H1 único: se a página do Webflow já tem um H1, o título daqui vira H2 */
-    var h = document.querySelector('h1') && !el.contains(document.querySelector('h1')) ? 'h2' : 'h1';
-    el.innerHTML = '<div class="sv"><p class="sv-k">' + esc(T(X.kick)) + '</p><' + h + ' class="sv-t">' + esc(T(X.h1)) + '</' + h + '><p class="sv-in">' + esc(T(X.intro)) + '</p>' +
+    var h0 = document.querySelector('h1'), fora = h0 && !el.contains(h0); /* 1.0.1: com o H1, a abertura e o aviso já na página, não repete */
+    if (fora) icone();
+    el.innerHTML = '<div class="sv">' + (fora ? '' : '<p class="sv-k">' + esc(T(X.kick)) + '</p><h1 class="sv-t">' + esc(T(X.h1)) + '</h1><p class="sv-in">' + esc(T(X.intro)) + '</p>') +
       '<div class="sv-av" role="note"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 7v6M12 16.8v.2"/></svg><p>' + esc(T(X.aviso)) + '</p></div>' +
       '<div class="sv-busca" hidden><h2 class="sv-h">' + esc(T(X.pais)) + '</h2><div class="sv-q"><label for="sv-in">' + esc(T(X.busca)) + '</label><div class="sv-cx">' +
       '<input id="sv-in" type="text" role="combobox" autocomplete="off" autocapitalize="off" spellcheck="false" aria-expanded="false" aria-controls="sv-ls" aria-autocomplete="list" aria-describedby="sv-dc">' +

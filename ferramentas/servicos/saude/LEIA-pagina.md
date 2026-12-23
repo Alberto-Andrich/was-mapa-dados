@@ -1,10 +1,10 @@
 # Saúde do viajante: página /travel-health (1.0.0, 23/12/2026)
 
-Nada foi publicado.
+**No ar desde 23/12/2026, 12h32 (Brasília)**, no portal ainda fechado: página `6b2be745aa1d90d85a1958fa` (duplicada da Burocracia), menu 3.44, outros-servicos 1.0.7. Versões: 1.0.1 usa o H1 e a abertura da página; 1.0.2 esconde a linha de conexão sem dado e acerta o fundo das seções. Quadro de vacinas: nunca mostra a lista por país como completa; aponta para a lista oficial da CDC.
 
 ## Arquivos
 - `guias.json`: 7 guias nas 4 línguas, com fontes. Cada fonte tem a sua data de leitura; a data do guia é a da fonte lida há mais tempo.
-- `saude-1.0.0.js`: a página inteira, dentro de `#was-saude`.
+- `saude-1.0.2.js`: a página inteira, dentro de `#was-saude`.
 - `teste.html` e `exemplo/`: teste local, com países inventados. **Não publicar.**
 - `capturas/`: telas em 360 e 1280 px, pt e fr, claro e escuro.
 - `paises.json` e `vacinas.json`: feitos por outro assistente.
@@ -13,9 +13,9 @@ Nada foi publicado.
 Nesta pasta: `python3 -m http.server 8099` e abrir `http://localhost:8099/teste.html?l=fr&tema=claro&pais=xa`. Com `real=1`, usa os `paises.json` e `vacinas.json` desta pasta.
 
 ## Publicar
-1. Copiar `paises.json`, `vacinas.json`, `guias.json` e `saude-1.0.0.js` para `v1/saude/` e publicar o Worker. O JSON precisa responder com CORS liberado para o site.
+1. Copiar `paises.json`, `vacinas.json`, `guias.json` e `saude-1.0.2.js` para `v1/saude/` e publicar o Worker. O JSON precisa responder com CORS liberado para o site.
 2. No Webflow, criar a página `travel-health` nas 4 línguas, com um elemento `<div id="was-saude"></div>` entre o cabeçalho e o rodapé.
-3. No rodapé da página: `<script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/saude/saude-1.0.0.js" defer></script>`.
+3. No rodapé da página: `<script src="https://was-mapa-dados.albertoandrich.workers.dev/v1/saude/saude-1.0.2.js" defer></script>`.
 4. H1: se o cabeçalho já tiver um H1, o título daqui vira H2. O melhor é não ter outro H1. Se tiver, ele precisa dizer "Saúde do viajante" na língua da página.
 5. Preencher título e descrição (tabela abaixo). Endereço canônico: `/travel-health` da própria língua, sem `?pais=`.
 6. Conferir nos dois temas, em celular e computador, com 2 ou 3 países.
