@@ -70,3 +70,9 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - Gemini (calendário 2027): 2 erros achados. O eclipse anular de 6/2/2027 cruza sul do Chile e da Argentina, costa do Uruguai e uma ponta do Brasil (NASA/Space.com); o Dakar 2027 larga de Loulé/Faro em 9/1. Não usar o calendário sem conferir item por item.
 - Pauta: eclipse anular de 6/2/2027 (Plantão/reportagem em janeiro) e eclipse total de 2/8/2027.
 - Reler em fim de março: reabertura do Rinjani.
+
+## 23/12, 17h18 a 18h05: lote 7 da conta 2
+- 25 destinos (e188 a e212) publicados nas 4 línguas; atlas da home 1.0.28; total 408 destinos.
+- Lote 8 entregue à conta 2: ferramentas/destinos/conta2/PROMPT-5.md (calendário, comida, e213 a e237).
+- Corrigidos: seguro obrigatório da Tanzânia (Serengeti e Kilimanjaro), idade da criança em Sossusvlei, continente errado ("Europa") no topo de 25 guias (gerador build.py arrumado), espaço entre seções nos guias antigos em EN e ES (rodapé do modelo Destinos), ícone do Caminho de Santiago.
+- Reler: Amboseli (aviso dos EUA nível 3 por ebola, pode baixar), Monument Valley (estrada do vale), Olympic (estradas), Merapi (nível III), Tasmânia (incêndios). Regras de 2027: Rocky Mountain e Arches (fev), Cinque Terre e Preikestolen (mar), Landmannalaugar, Kotor e Samaria (abr).
