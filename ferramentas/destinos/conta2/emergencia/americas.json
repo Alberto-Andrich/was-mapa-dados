@@ -1,0 +1,1192 @@
+{
+ "AG": {
+  "pais": "Antígua e Barbuda",
+  "policia": "911 / 999",
+  "ambulancia": "911 / 999",
+  "bombeiros": "911 / 999",
+  "geral": "911 / 999",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/antigua-and-barbuda/getting-help",
+   "https://travel.gc.ca/destinations/antigua-and-barbuda"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "AR": {
+  "pais": "Argentina",
+  "policia": "911 / 101",
+  "ambulancia": "107 / 911",
+  "bombeiros": "100",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "106",
+  "obs": {
+   "pt": "O 911 atende polícia e ambulância. O 107 só existe em Buenos Aires e em algumas cidades; fora delas, ligue 911.",
+   "en": "911 reaches the police and an ambulance. 107 only works in Buenos Aires and some other towns; elsewhere, call 911.",
+   "es": "El 911 atiende policía y ambulancia. El 107 solo existe en Buenos Aires y en algunas localidades; fuera de ellas, llame al 911.",
+   "fr": "Le 911 répond pour la police et l’ambulance. Le 107 n’existe qu’à Buenos Aires et dans quelques villes ; ailleurs, appelez le 911."
+  },
+  "fontes": [
+   "https://www.argentina.gob.ar/tema/emergencias",
+   "https://www.gov.uk/foreign-travel-advice/argentina/getting-help",
+   "https://travel.gc.ca/destinations/argentina"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BS": {
+  "pais": "Bahamas",
+  "policia": "911 / 919",
+  "ambulancia": "911 / 919",
+  "bombeiros": "911 / 919",
+  "geral": "911 / 919",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/bahamas/getting-help",
+   "https://www.smartraveller.gov.au/destinations/americas/bahamas"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BB": {
+  "pais": "Barbados",
+  "policia": "211",
+  "ambulancia": "511",
+  "bombeiros": "311",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Cada serviço tem o seu número: não há um único para tudo.",
+   "en": "Each service has its own number: there is no single number for all.",
+   "es": "Cada servicio tiene su número: no hay uno único para todo.",
+   "fr": "Chaque service a son numéro : il n’y en a pas un seul pour tout."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/barbados/getting-help",
+   "https://travel.gc.ca/destinations/barbados"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BZ": {
+  "pais": "Belize",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/belize/getting-help",
+   "https://travel.gc.ca/destinations/belize",
+   "https://www.smartraveller.gov.au/destinations/americas/belize"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BO": {
+  "pais": "Bolívia",
+  "policia": "110",
+  "ambulancia": "118",
+  "bombeiros": "119",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Em La Paz, a ambulância também atende no 165. A ambulância pública é pouco confiável: tenha à mão o telefone de um hospital.",
+   "en": "In La Paz, an ambulance can also be reached on 165. Public ambulances are unreliable: keep a hospital’s phone number at hand.",
+   "es": "En La Paz, la ambulancia también atiende en el 165. La ambulancia pública es poco fiable: tenga a mano el teléfono de un hospital.",
+   "fr": "À La Paz, l’ambulance répond aussi au 165. Les ambulances publiques sont peu fiables : gardez le numéro d’un hôpital à portée de main."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/bolivia/getting-help",
+   "https://www.smartraveller.gov.au/destinations/americas/bolivia",
+   "https://travel.gc.ca/destinations/bolivia",
+   "https://travel.state.gov/en/international-travel/travel-advisories/bolivia.html",
+   "https://mzv.gov.cz/jnp/cz/encyklopedie_statu/jizni_amerika/bolivie/cestovani/health_care.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BR": {
+  "pais": "Brasil",
+  "policia": "190",
+  "ambulancia": "192",
+  "bombeiros": "193",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "185",
+  "obs": {
+   "pt": "O governo britânico também indica o 911 para a polícia. No mar e nos rios, a Marinha atende no 185.",
+   "en": "The UK government also lists 911 for the police. At sea and on rivers, the Navy answers on 185.",
+   "es": "El gobierno británico también indica el 911 para la policía. En el mar y los ríos, la Marina atiende en el 185.",
+   "fr": "Le gouvernement britannique indique aussi le 911 pour la police. En mer et sur les fleuves, la Marine répond au 185."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/brazil/getting-help",
+   "https://travel.gc.ca/destinations/brazil",
+   "https://www.smartraveller.gov.au/destinations/americas/brazil",
+   "https://www.marinha.mil.br/salvamarbrasil/node/74"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CA": {
+  "pais": "Canadá",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": "1 800 565 1582 / 1 800 463 4393 / 1 800 267 7270 / 1 800 567 5111",
+  "obs": {
+   "pt": "No mar, o número muda com a região. Nesta ordem: províncias do Atlântico, Quebec, Ontário (Grandes Lagos) e Colúmbia Britânica (Pacífico). Pelo rádio, use o canal 16 de VHF.",
+   "en": "At sea the number changes with the region. In this order: Atlantic provinces, Quebec, Ontario (Great Lakes) and British Columbia (Pacific). By radio, use VHF channel 16.",
+   "es": "En el mar, el número cambia según la región. En este orden: provincias del Atlántico, Quebec, Ontario (Grandes Lagos) y Columbia Británica (Pacífico). Por radio, usa el canal 16 de VHF.",
+   "fr": "En mer, le numéro change selon la région. Dans cet ordre : provinces de l’Atlantique, Québec, Ontario (Grands Lacs) et Colombie-Britannique (Pacifique). Par radio, utilisez le canal 16 en VHF."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/canada/getting-help",
+   "https://www.smartraveller.gov.au/destinations/americas/canada",
+   "https://notmar.gc.ca/publications/annual/section-d/d28-en",
+   "https://www.canada.ca/en/canadian-coast-guard/corporate/contact-us/emergency/report-search-rescue-incident.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CL": {
+  "pais": "Chile",
+  "policia": "133",
+  "ambulancia": "131",
+  "bombeiros": "132",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "137",
+  "obs": {
+   "pt": "Cada serviço tem o seu número. O 137 é o do resgate marítimo.",
+   "en": "Each service has its own number. 137 is for maritime rescue.",
+   "es": "Cada servicio tiene su número. El 137 es el del rescate marítimo.",
+   "fr": "Chaque service a son numéro. Le 137 est celui du sauvetage en mer."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/chile/getting-help",
+   "https://travel.gc.ca/destinations/chile",
+   "https://www.smartraveller.gov.au/destinations/americas/chile",
+   "https://travel.state.gov/en/international-travel/travel-advisories/chile.html",
+   "https://chile.travel/datos-utiles/seguridad/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CO": {
+  "pais": "Colômbia",
+  "policia": "123",
+  "ambulancia": "123",
+  "bombeiros": "123",
+  "geral": "123",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O governo britânico indica também o 119 para os bombeiros.",
+   "en": "The UK government also lists 119 for the fire service.",
+   "es": "El gobierno británico indica también el 119 para los bomberos.",
+   "fr": "Le gouvernement britannique indique aussi le 119 pour les pompiers."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/colombia/getting-help",
+   "https://travel.gc.ca/destinations/colombia",
+   "https://travel.state.gov/en/international-travel/travel-advisories/colombia.html",
+   "https://bogota.gov.co/mi-ciudad/seguridad/bomberos-de-bogota-lineas-y-canales-de-atencion-de-emergencias"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CR": {
+  "pais": "Costa Rica",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Bombeiros também no 118 e ambulância no 128, segundo o governo australiano.",
+   "en": "Fire also on 118 and ambulance on 128, according to the Australian government.",
+   "es": "Bomberos también en el 118 y ambulancia en el 128, según el gobierno australiano.",
+   "fr": "Pompiers aussi au 118 et ambulance au 128, selon le gouvernement australien."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/costa-rica/getting-help",
+   "https://www.smartraveller.gov.au/destinations/americas/costa-rica"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CU": {
+  "pais": "Cuba",
+  "policia": "106",
+  "ambulancia": "104",
+  "bombeiros": "105",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Cada serviço tem o seu número: não há um único para tudo.",
+   "en": "Each service has its own number: there is no single number for all.",
+   "es": "Cada servicio tiene su número: no hay uno único para todo.",
+   "fr": "Chaque service a son numéro : il n’y en a pas un seul pour tout."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/cuba/getting-help",
+   "https://www.smartraveller.gov.au/destinations/americas/cuba"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "DM": {
+  "pais": "Dominica",
+  "policia": "999",
+  "ambulancia": "999",
+  "bombeiros": "999",
+  "geral": "999",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Há poucas ambulâncias; muitas vezes é mais rápido ir de táxi ao hospital.",
+   "en": "Ambulances are scarce; a taxi to the hospital is often faster.",
+   "es": "Hay pocas ambulancias; a menudo es más rápido ir en taxi al hospital.",
+   "fr": "Les ambulances sont rares ; un taxi jusqu’à l’hôpital est souvent plus rapide."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/dominica/getting-help",
+   "https://travel.gc.ca/destinations/dominica",
+   "https://travel.state.gov/en/international-travel/travel-advisories/dominica.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "DO": {
+  "pais": "República Dominicana",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 911 não cobre todo o país. Polícia de turismo: +1 809 200 3500.",
+   "en": "911 does not cover the whole country. Tourist police: +1 809 200 3500.",
+   "es": "El 911 no cubre todo el país. Policía de turismo: +1 809 200 3500.",
+   "fr": "Le 911 ne couvre pas tout le pays. Police touristique : +1 809 200 3500."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/dominican-republic/getting-help",
+   "https://travel.gc.ca/destinations/dominican-republic",
+   "https://www.smartraveller.gov.au/destinations/americas/dominican-republic"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "EC": {
+  "pais": "Equador",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 911 vale em todo o território, 24 horas por dia.",
+   "en": "911 works throughout the country, 24 hours a day.",
+   "es": "El 911 funciona en todo el territorio, las 24 horas.",
+   "fr": "Le 911 fonctionne dans tout le pays, jour et nuit (24 h)."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/ecuador/getting-help",
+   "https://travel.gc.ca/destinations/ecuador",
+   "https://www.gob.ec/ecu-911/tramites/solicitud-atencion-emergencia-traves-diferentes-mecanismos-alerta"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SV": {
+  "pais": "El Salvador",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/el-salvador/getting-help",
+   "https://www.smartraveller.gov.au/destinations/americas/el-salvador"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GD": {
+  "pais": "Granada",
+  "policia": "911",
+  "ambulancia": "911 / 434",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": "399 / +1 473 444 1931",
+  "obs": {
+   "pt": "O 434 é a ambulância do hospital geral, em St George’s. Em Grenville é o 724 e, em Carriacou, o 774.",
+   "en": "434 is the ambulance of the General Hospital in St George’s. In Grenville it is 724 and in Carriacou 774.",
+   "es": "El 434 es la ambulancia del hospital general, en St George’s. En Grenville es el 724 y en Carriacou, el 774.",
+   "fr": "Le 434 est l’ambulance de l’hôpital général, à St George’s. À Grenville, c’est le 724 et à Carriacou, le 774."
+  },
+  "fontes": [
+   "https://www.gov.gd/emergency-services",
+   "https://rgpf.gd/index.php/citizen-safety/use-of-911",
+   "https://www.gov.uk/foreign-travel-advice/grenada/getting-help",
+   "https://travel.gc.ca/destinations/grenada"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GT": {
+  "pais": "Guatemala",
+  "policia": "110",
+  "ambulancia": "122 / 123",
+  "bombeiros": "122 / 123",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Assistência ao turista (PROATUR), 24 horas, em espanhol e inglês: 1500. Não há serviço de resgate de montanha.",
+   "en": "Tourist assistance (PROATUR), 24 hours, in Spanish and English: 1500. There is no mountain rescue service.",
+   "es": "Asistencia al turista (PROATUR), 24 horas, en español e inglés: 1500. No hay servicio de rescate de montaña.",
+   "fr": "Assistance aux touristes (PROATUR), jour et nuit (24 h), en espagnol et en anglais : 1500. Il n’y a pas de secours en montagne."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/guatemala/getting-help",
+   "https://travel.gc.ca/destinations/guatemala",
+   "https://www.smartraveller.gov.au/destinations/americas/guatemala"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GY": {
+  "pais": "Guiana",
+  "policia": "911",
+  "ambulancia": "913",
+  "bombeiros": "912",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Atenção: o 911 é só da polícia. A ambulância é o 913.",
+   "en": "Note: 911 is for the police only. The ambulance is 913.",
+   "es": "Atención: el 911 es solo de la policía. La ambulancia es el 913.",
+   "fr": "Attention : le 911 est réservé à la police. L’ambulance, c’est le 913."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/guyana/getting-help",
+   "https://www.smartraveller.gov.au/destinations/americas/guyana"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "HT": {
+  "pais": "Haiti",
+  "policia": "114",
+  "ambulancia": "116",
+  "bombeiros": "115",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O socorro pode não vir ou demorar muito por causa da insegurança. As fontes divergem: o governo britânico indica o 122 para a polícia; Estados Unidos, Canadá e Austrália, o 114.",
+   "en": "Help may not come or may take very long because of the security situation. Sources differ: the UK government lists 122 for the police; the United States, Canada and Australia list 114.",
+   "es": "La ayuda puede no llegar o tardar mucho por la inseguridad. Las fuentes difieren: el gobierno británico indica el 122 para la policía; Estados Unidos, Canadá y Australia, el 114.",
+   "fr": "Les secours peuvent ne pas venir ou tarder beaucoup à cause de l’insécurité. Les sources divergent : le gouvernement britannique indique le 122 pour la police ; les États-Unis, le Canada et l’Australie, le 114."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/haiti/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/haiti.html",
+   "https://travel.gc.ca/destinations/haiti",
+   "https://www.smartraveller.gov.au/destinations/americas/haiti"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "HN": {
+  "pais": "Honduras",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O governo australiano indica também o 195 para ambulância e o 198 para bombeiros.",
+   "en": "The Australian government also lists 195 for an ambulance and 198 for the fire service.",
+   "es": "El gobierno australiano indica también el 195 para ambulancia y el 198 para bomberos.",
+   "fr": "Le gouvernement australien indique aussi le 195 pour l’ambulance et le 198 pour les pompiers."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/honduras/getting-help",
+   "https://travel.gc.ca/destinations/honduras",
+   "https://travel.state.gov/en/international-travel/travel-advisories/honduras.html",
+   "https://www.smartraveller.gov.au/destinations/americas/honduras"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "JM": {
+  "pais": "Jamaica",
+  "policia": "119",
+  "ambulancia": "110",
+  "bombeiros": "110",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "A polícia tem um número; ambulância e bombeiros têm outro. O governo do Canadá indica o 911 para esses dois.",
+   "en": "The police have one number; ambulance and fire share another. The Canadian government lists 911 for those two.",
+   "es": "La policía tiene un número; ambulancia y bomberos comparten otro. El gobierno de Canadá indica el 911 para esos dos.",
+   "fr": "La police a un numéro ; l’ambulance et les pompiers en partagent un autre. Le gouvernement du Canada indique le 911 pour ces deux services."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/jamaica/getting-help",
+   "https://www.smartraveller.gov.au/destinations/americas/jamaica",
+   "https://travel.state.gov/en/international-travel/travel-advisories/jamaica.html",
+   "https://travel.gc.ca/destinations/jamaica",
+   "https://jis.gov.jm/keep-emergency-numbers-close-says-jfb/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MX": {
+  "pais": "México",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Auxílio na estrada (Ángeles Verdes): 078.",
+   "en": "Roadside help (Ángeles Verdes): 078.",
+   "es": "Auxilio en carretera (Ángeles Verdes): 078.",
+   "fr": "Dépannage routier (Ángeles Verdes) : 078."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/mexico/getting-help",
+   "https://travel.gc.ca/destinations/mexico",
+   "https://www.smartraveller.gov.au/destinations/americas/mexico"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "NI": {
+  "pais": "Nicarágua",
+  "policia": "118",
+  "ambulancia": "128",
+  "bombeiros": "115",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "As fontes divergem: o governo britânico indica só o 911, para todos os serviços; Canadá, Austrália e Estados Unidos indicam números separados.",
+   "en": "Sources differ: the UK government lists only 911, for all services; Canada, Australia and the United States list separate numbers.",
+   "es": "Las fuentes difieren: el gobierno británico indica solo el 911, para todos los servicios; Canadá, Australia y Estados Unidos indican números separados.",
+   "fr": "Les sources divergent : le gouvernement britannique indique seulement le 911, pour tous les services ; le Canada, l’Australie et les États-Unis donnent des numéros séparés."
+  },
+  "fontes": [
+   "https://travel.gc.ca/destinations/nicaragua",
+   "https://www.smartraveller.gov.au/destinations/americas/nicaragua",
+   "https://travel.state.gov/en/international-travel/travel-advisories/nicaragua.html",
+   "https://www.gov.uk/foreign-travel-advice/nicaragua/getting-help"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "PA": {
+  "pais": "Panamá",
+  "policia": "104 / 911",
+  "ambulancia": "911",
+  "bombeiros": "103 / 911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Fora das cidades há poucas ambulâncias.",
+   "en": "Outside the cities there are few ambulances.",
+   "es": "Fuera de las ciudades hay pocas ambulancias.",
+   "fr": "Hors des villes, il y a peu d’ambulances."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/panama/getting-help",
+   "https://travel.gc.ca/destinations/panama",
+   "https://travel.state.gov/en/international-travel/travel-advisories/panama.html",
+   "https://www.smartraveller.gov.au/destinations/americas/panama"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "PY": {
+  "pais": "Paraguai",
+  "policia": "911",
+  "ambulancia": "141",
+  "bombeiros": "132",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Fora de Assunção a ambulância pode não existir. Canadá e Austrália indicam o 911 também para as outras emergências.",
+   "en": "Outside Asunción there may be no ambulance. Canada and Australia list 911 for other emergencies too.",
+   "es": "Fuera de Asunción puede no haber ambulancia. Canadá y Australia indican el 911 también para las demás emergencias.",
+   "fr": "Hors d’Asunción, il n’y a parfois pas d’ambulance. Le Canada et l’Australie indiquent aussi le 911 pour les autres urgences."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/paraguay/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/paraguay.html",
+   "https://travel.gc.ca/destinations/paraguay",
+   "https://www.smartraveller.gov.au/destinations/americas/paraguay",
+   "https://asuncion.diplo.de/resource/blob/2574456/e499ca532a5e1a660cd203c5f598556f/notrufnummern-data.pdf"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "PE": {
+  "pais": "Peru",
+  "policia": "105",
+  "ambulancia": "106",
+  "bombeiros": "116",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 911 ainda está em testes, só em alguns distritos de Lima. Na montanha, o resgate pode levar horas ou dias: vá com guia. Para ambulância, o Canadá indica o 116 e a Austrália, o 117.",
+   "en": "911 is still being tested, only in some districts of Lima. In the mountains, rescue can take hours or days: go with a guide. For an ambulance, Canada gives 116 and Australia gives 117.",
+   "es": "El 911 aún está en pruebas, solo en algunos distritos de Lima. En la montaña, el rescate puede tardar horas o días: vaya con guía. Para ambulancia, Canadá indica el 116 y Australia, el 117.",
+   "fr": "Le 911 est encore en test, dans quelques districts de Lima seulement. En montagne, les secours peuvent mettre des heures ou des jours : partez avec un guide. Pour l’ambulance, le Canada indique le 116 et l’Australie, le 117."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/peru/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/peru.html",
+   "https://travel.gc.ca/destinations/peru",
+   "https://www.smartraveller.gov.au/destinations/americas/peru",
+   "https://larepublica.pe/sociedad/2026/05/26/mtc-ya-implemento-el-911-en-peru-se-realizaron-las-primeras-pruebas-reales-en-emergencias-427846"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "KN": {
+  "pais": "São Cristóvão e Névis",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "333",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "+1 869 465 8484 / +1 869 466 9280",
+  "obs": {
+   "pt": "Atenção: os bombeiros têm número próprio, o 333.",
+   "en": "Note: the fire service has its own number, 333.",
+   "es": "Atención: los bomberos tienen número propio, el 333.",
+   "fr": "Attention : les pompiers ont leur propre numéro, le 333."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis/getting-help",
+   "https://travel.gc.ca/destinations/saint-kitts-and-nevis",
+   "https://travel.state.gov/en/international-travel/travel-advisories/saint-kitts-and-nevis.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "LC": {
+  "pais": "Santa Lúcia",
+  "policia": "911 / 999",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Há poucas ambulâncias e a resposta pode demorar.",
+   "en": "Ambulances are few and the response can be slow.",
+   "es": "Hay pocas ambulancias y la respuesta puede tardar.",
+   "fr": "Les ambulances sont peu nombreuses et la réponse peut être lente."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/st-lucia/getting-help",
+   "https://travel.gc.ca/destinations/saint-lucia",
+   "https://travel.state.gov/en/international-travel/travel-advisories/saint-lucia.html",
+   "https://fire.govt.lc/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "VC": {
+  "pais": "São Vicente e Granadinas",
+  "policia": "999 / 911",
+  "ambulancia": "911",
+  "bombeiros": "911 / 999",
+  "geral": "911 / 999",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/st-vincent-and-the-grenadines/getting-help",
+   "https://travel.state.gov/en/international-travel/travel-advisories/saint-vincent-and-the-grenadines.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SR": {
+  "pais": "Suriname",
+  "policia": "115",
+  "ambulancia": "113",
+  "bombeiros": "110",
+  "geral": "115",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Os serviços de emergência podem ter limitações.",
+   "en": "Emergency services may be limited.",
+   "es": "Los servicios de emergencia pueden tener limitaciones.",
+   "fr": "Les services d’urgence peuvent être limités."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/suriname/getting-help",
+   "https://travel.gc.ca/destinations/suriname"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "TT": {
+  "pais": "Trinidad e Tobago",
+  "policia": "999",
+  "ambulancia": "811",
+  "bombeiros": "990",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "+1 868 634 4440",
+  "obs": {
+   "pt": "A ambulância também pode ser pedida no 990, segundo o governo australiano.",
+   "en": "An ambulance can also be requested on 990, according to the Australian government.",
+   "es": "La ambulancia también se puede pedir en el 990, según el gobierno australiano.",
+   "fr": "On peut aussi demander une ambulance au 990, selon le gouvernement australien."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago/getting-help",
+   "https://www.smartraveller.gov.au/destinations/americas/trinidad-and-tobago"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "US": {
+  "pais": "Estados Unidos",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/usa/getting-help",
+   "https://www.smartraveller.gov.au/destinations/americas/united-states-america"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "UY": {
+  "pais": "Uruguai",
+  "policia": "911",
+  "ambulancia": "911 / 105",
+  "bombeiros": "911 / 104",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O governo australiano indica discar 02911 fora de Montevidéu.",
+   "en": "The Australian government says to dial 02911 outside Montevideo.",
+   "es": "El gobierno australiano indica marcar 02911 fuera de Montevideo.",
+   "fr": "Le gouvernement australien indique de composer le 02911 hors de Montevideo."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/uruguay/getting-help",
+   "https://travel.gc.ca/destinations/uruguay",
+   "https://www.smartraveller.gov.au/destinations/americas/uruguay",
+   "https://www.gub.uy/ministerio-interior/comunicacion/noticias/centro-comando-unificado-integra-same-105-para-fortalecer-respuesta-ante"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "VE": {
+  "pais": "Venezuela",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "A ligação é gratuita, de fixo ou celular. Os atendentes podem não falar inglês.",
+   "en": "The call is free from landlines and mobiles. Operators may not speak English.",
+   "es": "La llamada es gratuita, desde fijo o móvil. Es posible que los operadores no hablen inglés.",
+   "fr": "L’appel est gratuit, d’un fixe ou d’un portable. Les opérateurs ne parlent pas toujours anglais."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/venezuela/getting-help",
+   "https://travel.gc.ca/destinations/venezuela",
+   "https://www.smartraveller.gov.au/destinations/americas/venezuela"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "AW": {
+  "pais": "Aruba",
+  "policia": "100",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "913",
+  "obs": {
+   "pt": "Atenção: a polícia tem número próprio, o 100. O 911 é de ambulância e bombeiros.",
+   "en": "Note: the police have their own number, 100. 911 is for ambulance and fire.",
+   "es": "Atención: la policía tiene número propio, el 100. El 911 es de ambulancia y bomberos.",
+   "fr": "Attention : la police a son propre numéro, le 100. Le 911 est pour l’ambulance et les pompiers."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/aruba/getting-help",
+   "https://travel.gc.ca/destinations/aruba"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "AI": {
+  "pais": "Anguila",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": "+1 264 497 2871",
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/anguilla/getting-help",
+   "https://travel.gc.ca/destinations/anguilla"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BQ": {
+  "pais": "Bonaire, Santo Eustáquio e Saba",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": "913",
+  "obs": {
+   "pt": "O governo britânico indica também o 912 para bombeiros.",
+   "en": "The UK government also lists 912 for the fire service.",
+   "es": "El gobierno británico indica también el 912 para los bomberos.",
+   "fr": "Le gouvernement britannique indique aussi le 912 pour les pompiers."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/bonaire-st-eustatius-saba/getting-help",
+   "https://travel.gc.ca/destinations/bonaire"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "CW": {
+  "pais": "Curaçao",
+  "policia": "911",
+  "ambulancia": "912",
+  "bombeiros": "911",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "913",
+  "obs": {
+   "pt": "Atenção: a ambulância é o 912; o 911 é de polícia e bombeiros.",
+   "en": "Note: the ambulance is 912; 911 is for police and fire.",
+   "es": "Atención: la ambulancia es el 912; el 911 es de policía y bomberos.",
+   "fr": "Attention : l’ambulance, c’est le 912 ; le 911 est pour la police et les pompiers."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/curacao/getting-help",
+   "https://travel.gc.ca/destinations/curacao"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "SX": {
+  "pais": "São Martinho (parte holandesa)",
+  "policia": "911",
+  "ambulancia": "912 / 911",
+  "bombeiros": "919",
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": "913",
+  "obs": {
+   "pt": "As fontes divergem sobre os bombeiros: os governos britânico e canadense indicam o 919; o dos Estados Unidos, o 120. Estes números não valem no lado francês da ilha.",
+   "en": "Sources differ on the fire service: the UK and Canadian governments list 919; the US government lists 120. These numbers do not apply on the French side of the island.",
+   "es": "Las fuentes difieren sobre los bomberos: los gobiernos británico y canadiense indican el 919; el de Estados Unidos, el 120. Estos números no valen en el lado francés de la isla.",
+   "fr": "Les sources divergent sur les pompiers : les gouvernements britannique et canadien indiquent le 919 ; celui des États-Unis, le 120. Ces numéros ne valent pas du côté français de l’île."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/st-maarten/getting-help",
+   "https://travel.gc.ca/destinations/sint-maarten",
+   "https://travel.state.gov/en/international-travel/travel-advisories/sint-maarten.html",
+   "https://www.nagico.com/st-maarten-emergency-numbers-2"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GP": {
+  "pais": "Guadalupe",
+  "policia": "17",
+  "ambulancia": "15",
+  "bombeiros": "18",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "196 / +596 596 70 92 92",
+  "obs": {
+   "pt": "O 112 atende todos os serviços.",
+   "en": "112 reaches all services.",
+   "es": "El 112 atiende todos los servicios.",
+   "fr": "Le 112 répond pour tous les services."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/guadeloupe/getting-help",
+   "https://travel.gc.ca/destinations/guadeloupe"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MQ": {
+  "pais": "Martinica",
+  "policia": "17",
+  "ambulancia": "15",
+  "bombeiros": "18",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "196 / +596 596 70 92 92",
+  "obs": {
+   "pt": "O 112 atende todos os serviços.",
+   "en": "112 reaches all services.",
+   "es": "El 112 atiende todos los servicios.",
+   "fr": "Le 112 répond pour tous les services."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/martinique/getting-help",
+   "https://travel.gc.ca/destinations/martinique"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BL": {
+  "pais": "São Bartolomeu",
+  "policia": "17",
+  "ambulancia": "15",
+  "bombeiros": "18",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 112 atende todos os serviços.",
+   "en": "112 reaches all services.",
+   "es": "El 112 atiende todos los servicios.",
+   "fr": "Le 112 répond pour tous les services."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/st-martin-and-st-barthelemy/getting-help",
+   "https://travel.gc.ca/destinations/saint-barthelemy"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MF": {
+  "pais": "São Martinho (parte francesa)",
+  "policia": "17",
+  "ambulancia": "15",
+  "bombeiros": "18",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 112 atende todos os serviços. No lado holandês da ilha os números são outros.",
+   "en": "112 reaches all services. On the Dutch side of the island the numbers are different.",
+   "es": "El 112 atiende todos los servicios. En el lado neerlandés de la isla los números son otros.",
+   "fr": "Le 112 répond pour tous les services. Du côté néerlandais de l’île, les numéros sont différents."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/st-martin-and-st-barthelemy/getting-help",
+   "https://travel.gc.ca/destinations/saint-martin"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GF": {
+  "pais": "Guiana Francesa",
+  "policia": "17",
+  "ambulancia": "15",
+  "bombeiros": "18",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 112 atende todos os serviços.",
+   "en": "112 reaches all services.",
+   "es": "El 112 atiende todos los servicios.",
+   "fr": "Le 112 répond pour tous les services."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/french-guiana/getting-help",
+   "https://travel.gc.ca/destinations/french-guiana",
+   "https://travel.state.gov/en/international-travel/travel-advisories/french-guiana.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "FK": {
+  "pais": "Ilhas Malvinas (Falkland)",
+  "policia": "999",
+  "ambulancia": "999",
+  "bombeiros": "999",
+  "geral": "999",
+  "resgate_montanha": null,
+  "resgate_mar": "999 / +500 28100",
+  "obs": {
+   "pt": "No mar, também +500 28100 (tecle 9) ou canal 16 de VHF. Fora do expediente, o hospital atende no 28052.",
+   "en": "At sea, also +500 28100 (press 9) or VHF channel 16. Out of hours, the hospital answers on 28052.",
+   "es": "En el mar, también +500 28100 (marque 9) o canal 16 de VHF. Fuera de horario, el hospital atiende en el 28052.",
+   "fr": "En mer, aussi le +500 28100 (tapez 9) ou le canal 16 de la VHF. Hors des heures d’ouverture, l’hôpital répond au 28052."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/falkland-islands/getting-help",
+   "https://travel.gc.ca/destinations/falkland-islands",
+   "https://www.gov.fk/maritimeauthority/contact-us/emergency-response/",
+   "https://falklands.gov.fk/22-visiting-the-falkland-islands/visiting-the-falklands-list/281-emergency-services"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GS": {
+  "pais": "Ilhas Geórgia do Sul e Sandwich do Sul",
+  "policia": null,
+  "ambulancia": null,
+  "bombeiros": null,
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Não há número público de emergência nem estrutura de resgate ou hospital para visitantes. O primeiro socorro vem do próprio navio; o Government Officer, em King Edward Point, dá ajuda básica e escuta o canal 16 de VHF.",
+   "en": "There is no public emergency number, nor any rescue facilities or hospital for visitors. First help comes from your own ship; the Government Officer at King Edward Point gives basic assistance and monitors VHF channel 16.",
+   "es": "No hay número público de emergencia ni medios de rescate u hospital para visitantes. El primer auxilio viene del propio barco; el Government Officer, en King Edward Point, da ayuda básica y escucha el canal 16 de VHF.",
+   "fr": "Il n’y a ni numéro d’urgence public, ni moyens de secours, ni hôpital pour les visiteurs. Les premiers secours viennent de votre navire ; le Government Officer, à King Edward Point, apporte une aide de base et veille le canal 16 de la VHF."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/south-georgia-and-south-sandwich-islands/getting-help",
+   "https://gov.gs/wp-content/uploads/2026/01/Visiting-South-Georgia-25-26-FINAL.pdf"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "GL": {
+  "pais": "Groenlândia",
+  "policia": "112",
+  "ambulancia": "112",
+  "bombeiros": "112",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": "+299 36 40 10",
+  "obs": {
+   "pt": "Se o 112 não atender, a polícia responde no +299 70 14 48. Fora das cidades, o resgate pode levar dias.",
+   "en": "If 112 does not answer, the police can be reached on +299 70 14 48. Outside the towns, rescue can take days.",
+   "es": "Si el 112 no responde, la policía atiende en el +299 70 14 48. Fuera de las ciudades, el rescate puede tardar días.",
+   "fr": "Si le 112 ne répond pas, la police est joignable au +299 70 14 48. Hors des villes, les secours peuvent mettre des jours."
+  },
+  "fontes": [
+   "https://travel.gc.ca/destinations/greenland",
+   "https://travel.state.gov/en/international-travel/travel-advisories/greenland.html",
+   "https://politi.dk/en/greenland-police",
+   "https://forsvaret.dk/en/organisation/joint-arctic-command/search-and-rescue-greenland"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "KY": {
+  "pais": "Ilhas Cayman",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": "911 / +1 345 649 6722",
+  "obs": {
+   "pt": "O 911 também aciona a polícia marítima e a câmara hiperbárica para mergulhadores.",
+   "en": "911 also reaches the marine police and the hyperbaric chamber for divers.",
+   "es": "El 911 también avisa a la policía marítima y a la cámara hiperbárica para buceadores.",
+   "fr": "Le 911 joint aussi la police maritime et le caisson hyperbare pour plongeurs."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/cayman-islands/getting-help",
+   "https://travel.gc.ca/destinations/cayman-islands"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "MS": {
+  "pais": "Montserrat",
+  "policia": "999 / 911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911 / 999",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Polícia, também em telefone fixo: +1 664 491 2555.",
+   "en": "Police, also on a landline: +1 664 491 2555.",
+   "es": "Policía, también en teléfono fijo: +1 664 491 2555.",
+   "fr": "Police, aussi sur ligne fixe : +1 664 491 2555."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/montserrat/getting-help",
+   "https://travel.gc.ca/destinations/montserrat"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "PR": {
+  "pais": "Porto Rico",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://travel.gc.ca/destinations/puerto-rico"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "TC": {
+  "pais": "Ilhas Turcas e Caicos",
+  "policia": "911 / 999",
+  "ambulancia": "911 / 999",
+  "bombeiros": "911 / 999",
+  "geral": "911 / 999",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/turks-and-caicos-islands/getting-help",
+   "https://travel.gc.ca/destinations/turks-and-caicos-islands"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "VG": {
+  "pais": "Ilhas Virgens Britânicas",
+  "policia": "999 / 911",
+  "ambulancia": "999 / 911",
+  "bombeiros": "999 / 911",
+  "geral": "999 / 911",
+  "resgate_montanha": null,
+  "resgate_mar": "767",
+  "obs": {
+   "pt": "O governo do Canadá diz que o 911 funciona a partir de telefone fixo. Resgate no mar (VISAR): 767, 24 horas, ou canal 16 de VHF.",
+   "en": "The Canadian government says 911 works from landlines. Rescue at sea (VISAR): 767, 24 hours, or VHF channel 16.",
+   "es": "El gobierno de Canadá dice que el 911 funciona desde teléfono fijo. Rescate en el mar (VISAR): 767, 24 horas, o canal 16 de VHF.",
+   "fr": "Le gouvernement du Canada dit que le 911 fonctionne depuis une ligne fixe. Secours en mer (VISAR) : 767, jour et nuit (24 h), ou canal 16 de la VHF."
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/british-virgin-islands/getting-help",
+   "https://travel.gc.ca/destinations/british-virgin-islands",
+   "https://travel.state.gov/en/international-travel/travel-advisories/british-virgin-islands.html"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "VI": {
+  "pais": "Ilhas Virgens Americanas",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 911 também recebe mensagem de texto.",
+   "en": "911 also accepts text messages.",
+   "es": "El 911 también recibe mensajes de texto.",
+   "fr": "Le 911 reçoit aussi les SMS."
+  },
+  "fontes": [
+   "https://vitema.vi.gov/?p=2360",
+   "https://vitema.vi.gov/us-virgin-islands-launches-life-saving-text-to-911-emergency-service/"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "BM": {
+  "pais": "Bermudas",
+  "policia": "911",
+  "ambulancia": "911",
+  "bombeiros": "911",
+  "geral": "911",
+  "resgate_montanha": null,
+  "resgate_mar": "911",
+  "obs": {
+   "pt": "",
+   "en": "",
+   "es": "",
+   "fr": ""
+  },
+  "fontes": [
+   "https://www.gov.uk/foreign-travel-advice/bermuda/getting-help",
+   "https://travel.gc.ca/destinations/bermuda"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "PM": {
+  "pais": "São Pedro e Miquelão",
+  "policia": "17",
+  "ambulancia": "15",
+  "bombeiros": "18",
+  "geral": "112",
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "O 112 atende todos os serviços.",
+   "en": "112 reaches all services.",
+   "es": "El 112 atiende todos los servicios.",
+   "fr": "Le 112 répond pour tous les services."
+  },
+  "fontes": [
+   "https://www.gendarmerie.interieur.gouv.fr/contact/trouver-ma-gendarmerie/brigade-de-saint-pierre-saint-pierre-et-miquelon-975",
+   "https://travel.gc.ca/destinations/saint-pierre-et-miquelon"
+  ],
+  "conferido": "2026-12-23"
+ },
+ "AQ": {
+  "pais": "Antártida",
+  "policia": null,
+  "ambulancia": null,
+  "bombeiros": null,
+  "geral": null,
+  "resgate_montanha": null,
+  "resgate_mar": null,
+  "obs": {
+   "pt": "Não há número de emergência. O primeiro socorro vem do navio ou da expedição, e quem viaja paga a busca, o resgate e a retirada: contrate seguro que cubra isso.",
+   "en": "There is no emergency number. First help comes from your ship or expedition, and travellers pay for search, rescue and evacuation: get insurance that covers it.",
+   "es": "No hay número de emergencia. El primer auxilio viene del barco o de la expedición, y el viajero paga la búsqueda, el rescate y la evacuación: contrate un seguro que lo cubra.",
+   "fr": "Il n’y a pas de numéro d’urgence. Les premiers secours viennent du navire ou de l’expédition, et le voyageur paie la recherche, le sauvetage et l’évacuation : prenez une assurance qui les couvre."
+  },
+  "fontes": [
+   "https://travel.gc.ca/destinations/antarctica"
+  ],
+  "conferido": "2026-12-23"
+ }
+}
