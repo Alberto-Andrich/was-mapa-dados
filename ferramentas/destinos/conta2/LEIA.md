@@ -139,3 +139,4 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e217 Grande Muralha da China, 23/12/2026 18h33: 4 línguas. EUA nível 2 (19/10/2026); Reino Unido sem desaconselhar (02/12/2026). Sem confirmar: quantos dias antes abre a venda de Badaling, multa atual da muralha selvagem.
 - e218 Chichén Itzá e cenotes, 23/12/2026 18h33: 4 línguas. EUA nível 2 no México e 1 em Yucatán (29/05/2026); Reino Unido não desaconselha (24/11/2026). Preço de 2027 não saiu: rever em janeiro o ingresso, o Visitax e o visto eletrônico.
 - e219 Caminito del Rey, 23/12/2026 18h34: 4 línguas. Preços conferidos no site oficial em 23/12. EUA nível 2 (01/08/2026); Reino Unido sem desaconselhar (18/12/2026). Sem confirmar: segundas-feiras fechadas em 2027.
+- e220 Bryce Canyon, 23/12/2026 18h34: 4 línguas. Reino Unido sem desaconselhar (20/11/2026). Sem confirmar: dia de volta do ônibus em abril de 2027, festival de astronomia de 2027.
