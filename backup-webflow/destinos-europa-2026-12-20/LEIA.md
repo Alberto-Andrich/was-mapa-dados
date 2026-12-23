@@ -256,3 +256,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e96 · Sundarbans (BD), 2026-12-22
 - Item `6b2a37a50e9b286455686f85`, slug `sundarbans-bangladesh`, fila `e96-sundarbans.json`, alerta `bd`, atlas-rascunho. Foto `Beauty of Sundarban Mangrove.jpg`, MD Sajjad Hossain, CC0; chave `Beauty_of_Sundarban_Mangrove-eeb87ce7`.
+
+## e97 · Ninho do Tigre (BT), 2026-12-22
+- Item `6b2b34e3926c8a45457b3a4b`, slug `paro-taktsang-tigers-nest`, fila `e97-butao.json`, alerta `bt`, atlas-rascunho. Foto `Bhutan-Paro-136-Taktshang-Tigernest-gje.jpg`, Gerd Eichmann, CC BY-SA 4.0; chave `Bhutan-Paro-136-Taktshang-Tigernest-gje-72c07eb7`.
