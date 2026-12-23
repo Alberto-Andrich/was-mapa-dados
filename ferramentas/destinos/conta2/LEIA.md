@@ -157,3 +157,13 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e227 Carretera Austral, 23/12/2026 19h48: 4 línguas. EUA nível 2 (19/08/2026); Reino Unido sem desaconselhar (03/12/2026), com alerta de El Niño. Sem confirmar: preços oficiais das barcas e dos parques, camping de Queulat, tabela de 2027.
 - e228 Quebrada de Humahuaca, 23/12/2026 19h48: 4 línguas. EUA nível 1 (10/07/2026); Reino Unido sem desaconselhar (07/05/2026). Sem confirmar: tarifas de 2027 do Trem Solar, entrada do Hornocal, preço das Salinas Grandes (fontes divergem).
 - e225 Anavilhanas e Novo Airão, 23/12/2026 19h48: 4 línguas. EUA nível 2 (31/08/2026); Reino Unido só desaconselha o rio Negro acima de Barcelos (17/11/2026). Rever antes de publicar: nível do rio e ar. Sem confirmar: preço atual do flutuante dos botos, regra de tocar nos botos.
+- Dúvidas do lote 8 (para o Alberto e a Conta 1 decidirem; nada disso trava a entrega):
+  - Alter do Chão (e224): publicar já com o alerta de fumaça no topo, ou esperar o ar melhorar? Está pronto para os dois casos.
+  - Monte Roraima (e215) e Rwenzori (e237) estão no modelo de aviso. Hunza (e234) está no modelo normal, com aviso forte, porque nenhum dos dois governos manda não ir ao vale; o país está no nível 3 dos EUA. Se preferir o modelo de aviso, avise.
+  - Monte Roraima fica em três países: se der, pôr BR, VE e GY em destinos-paises.json, para o alerta automático valer para os três.
+  - Reabrir os avisos no dia de publicar: Roraima, Hunza, Rwenzori (ebola no Congo e regras de volta), Alter do Chão e Anavilhanas (ar e rio), Ilha Grande (taxa de turismo suspensa), Nā Pali (parques depois do furacão), Carretera Austral (obras e chuva).
+  - Preços com data para mudar: Hierápolis-Pamukkale (35 euros), Quéfren (500 libras) e Medinet Habu (300 libras) em 01/04/2027; Chichén Itzá em janeiro.
+  - Reler em março ou abril de 2027: balsa de Geiranger e Trollstigen, ônibus de Bryce, vendas novas do Caminito del Rey.
+  - Pamukkale usa foto com Licença Arte Livre (FAL): é livre para uso comercial, mas confira se o template aceita esse nome de licença.
+  - Ordem sugerida: Luxor primeiro (eclipse de 02/08/2027), depois Quebrada de Humahuaca (carnaval de 06 a 09/02/2027) e Rovaniemi (inverno).
+- 23/12/2026 19h48: lote 8 completo. Partes A e B prontas; Parte C, e213 a e237, 25 de 25. check.py OK em todos; nome, autor e licença das fotos batem com a lista conferida no Commons.
