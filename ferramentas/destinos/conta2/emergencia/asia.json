@@ -76,7 +76,7 @@
   "obs": {
    "pt": "Para acidente de trânsito leve, sem feridos, use o 199.",
    "en": "For a minor traffic accident with no injuries, use 199.",
-   "es": "Para un accidente de tráfico leve, sin heridos, use el 199.",
+   "es": "Para un accidente de tráfico leve, sin heridos, usa el 199.",
    "fr": "Pour un accident de la route léger, sans blessé, utilisez le 199."
   },
   "fontes": [
@@ -164,7 +164,7 @@
   "obs": {
    "pt": "O governo britânico avisa que há casos de chamadas de emergência não atendidas. Tenha também o telefone de um hospital e do seu seguro.",
    "en": "The UK government warns that emergency calls have gone unanswered. Also keep the phone number of a hospital and of your insurer.",
-   "es": "El gobierno británico avisa de que hay llamadas de emergencia sin respuesta. Tenga también el teléfono de un hospital y de su seguro.",
+   "es": "El gobierno británico avisa de que hay llamadas de emergencia sin respuesta. Ten también el teléfono de un hospital y de tu seguro.",
    "fr": "Le gouvernement britannique signale que des appels d’urgence sont restés sans réponse. Gardez aussi le numéro d’un hôpital et celui de votre assurance."
   },
   "fontes": [
@@ -226,7 +226,7 @@
   "obs": {
    "pt": "Nas trilhas, ligue 999 ou, do celular, 112. O número do mar é o do Centro de Coordenação de Resgate Marítimo, 24 horas.",
    "en": "On the trails, call 999 or, from a mobile, 112. The sea number is the Maritime Rescue Co-ordination Centre, 24 hours.",
-   "es": "En los senderos, llame al 999 o, desde el móvil, al 112. El número del mar es el del Centro de Coordinación de Rescate Marítimo, 24 horas.",
+   "es": "En los senderos, llama al 999 o, desde el móvil, al 112. El número del mar es el del Centro de Coordinación de Rescate Marítimo, 24 horas.",
    "fr": "Sur les sentiers, appelez le 999 ou, depuis un mobile, le 112. Le numéro pour la mer est celui du centre de coordination du sauvetage maritime, 24 heures."
   },
   "fontes": [
@@ -378,7 +378,7 @@
   "obs": {
    "pt": "Na montanha, ligue para a polícia ou para os bombeiros; no mar, para a Guarda Costeira.",
    "en": "In the mountains, call the police or the fire service; at sea, the Coast Guard.",
-   "es": "En la montaña, llame a la policía o a los bomberos; en el mar, a la Guardia Costera.",
+   "es": "En la montaña, llama a la policía o a los bomberos; en el mar, a la Guardia Costera.",
    "fr": "En montagne, appelez la police ou les pompiers ; en mer, les garde-côtes."
   },
   "fontes": [
@@ -659,7 +659,7 @@
   "obs": {
    "pt": "Não há número centralizado de emergência, segundo o governo do Canadá. Peça ao guia ou ao hotel os contatos da polícia e do hospital.",
    "en": "There is no centralised emergency number, according to the Canadian government. Ask your guide or hotel for police and hospital contacts.",
-   "es": "No hay un número centralizado de emergencia, según el gobierno de Canadá. Pida al guía o al hotel los contactos de la policía y del hospital.",
+   "es": "No hay un número centralizado de emergencia, según el gobierno de Canadá. Pide al guía o al hotel los contactos de la policía y del hospital.",
    "fr": "Il n’existe pas de numéro d’urgence centralisé, selon le gouvernement canadien. Demandez au guide ou à l’hôtel les contacts de la police et de l’hôpital."
   },
   "fontes": [
@@ -762,7 +762,7 @@
   "obs": {
    "pt": "Sem chip saudita, ligue 112. No mar, use o 911 nas regiões de Meca, Medina e Leste e o 994 nas demais.",
    "en": "Without a Saudi SIM card, call 112. At sea, use 911 in the Makkah, Madinah and Eastern regions and 994 elsewhere.",
-   "es": "Sin tarjeta SIM saudí, llame al 112. En el mar, use el 911 en las regiones de La Meca, Medina y Oriental y el 994 en las demás.",
+   "es": "Sin tarjeta SIM saudí, llama al 112. En el mar, usa el 911 en las regiones de La Meca, Medina y Oriental y el 994 en las demás.",
    "fr": "Sans carte SIM saoudienne, appelez le 112. En mer, utilisez le 911 dans les régions de La Mecque, de Médine et de l’Est, et le 994 ailleurs."
   },
   "fontes": [
@@ -872,7 +872,7 @@
   "obs": {
    "pt": "Na montanha, sem sinal da sua operadora, o 112 tenta usar a rede de outra.",
    "en": "In the mountains, with no signal from your carrier, 112 tries to use another network.",
-   "es": "En la montaña, sin señal de su operador, el 112 intenta usar la red de otro.",
+   "es": "En la montaña, sin señal de tu operador, el 112 intenta usar la red de otro.",
    "fr": "En montagne, sans signal de votre opérateur, le 112 tente d’utiliser un autre réseau."
   },
   "fontes": [
@@ -894,7 +894,7 @@
   "obs": {
    "pt": "Do celular, use os números de três dígitos; do fixo, os de dois. Os atendentes não falam inglês, e fora de Duchambe a ambulância é pouco confiável.",
    "en": "From a mobile, use the three-digit numbers; from a landline, the two-digit ones. Operators do not speak English, and outside Dushanbe ambulances are unreliable.",
-   "es": "Desde el móvil, use los números de tres dígitos; desde un fijo, los de dos. Los operadores no hablan inglés, y fuera de Dusambé la ambulancia es poco fiable.",
+   "es": "Desde el móvil, usa los números de tres dígitos; desde un fijo, los de dos. Los operadores no hablan inglés, y fuera de Dusambé la ambulancia es poco fiable.",
    "fr": "Depuis un mobile, utilisez les numéros à trois chiffres ; depuis un fixe, ceux à deux. Les opérateurs ne parlent pas anglais et, hors de Douchanbé, l’ambulance est peu fiable."
   },
   "fontes": [
@@ -937,7 +937,7 @@
   "obs": {
    "pt": "Os números de emergência não são confiáveis, segundo o governo britânico: tente também o fixo.",
    "en": "Emergency numbers are unreliable, according to the UK government: also try the landline.",
-   "es": "Los números de emergencia no son fiables, según el gobierno británico: pruebe también el fijo.",
+   "es": "Los números de emergencia no son fiables, según el gobierno británico: prueba también el fijo.",
    "fr": "Les numéros d’urgence ne sont pas fiables, selon le gouvernement britannique : essayez aussi le fixe."
   },
   "fontes": [
@@ -982,7 +982,7 @@
   "obs": {
    "pt": "Do fixo, use os números de dois dígitos; do celular, os de três.",
    "en": "From a landline, use the two-digit numbers; from a mobile, the three-digit ones.",
-   "es": "Desde un fijo, use los números de dos dígitos; desde el móvil, los de tres.",
+   "es": "Desde un fijo, usa los números de dos dígitos; desde el móvil, los de tres.",
    "fr": "Depuis un fixe, utilisez les numéros à deux chiffres ; depuis un mobile, ceux à trois."
   },
   "fontes": [
@@ -1045,7 +1045,7 @@
   "obs": {
    "pt": "O atendimento é só em vietnamita: peça ajuda a alguém que fale a língua. O 112 é a linha nacional de busca e resgate.",
    "en": "Calls are answered only in Vietnamese: ask someone who speaks it to help. 112 is the national search and rescue line.",
-   "es": "Solo se atiende en vietnamita: pida ayuda a alguien que hable el idioma. El 112 es la línea nacional de búsqueda y rescate.",
+   "es": "Solo se atiende en vietnamita: pide ayuda a alguien que hable el idioma. El 112 es la línea nacional de búsqueda y rescate.",
    "fr": "On répond uniquement en vietnamien : demandez l’aide de quelqu’un qui parle la langue. Le 112 est la ligne nationale de recherche et sauvetage."
   },
   "fontes": [
