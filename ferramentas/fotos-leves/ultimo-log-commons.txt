@@ -1,7 +1,7 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 799 erros: 0
-lista: 104; faltam: 1
-ok Helicopter_rescue_on_Dog_Mountain__29942070966_-31f369d4 (1920, 1281)
-novas: 1 prontas: 800 erros: 0
+novas: 0 prontas: 800 erros: 0
+lista: 105; faltam: 1
+ok Got_Water___12071031845_-97ed8fff (1920, 1278)
+novas: 1 prontas: 801 erros: 0
