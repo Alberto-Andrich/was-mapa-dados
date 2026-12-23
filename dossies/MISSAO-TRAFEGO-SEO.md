@@ -32,3 +32,4 @@ Amostra: Parque Nacional Suíço, Grand Canyon, Hekla, Victoria Falls e os 9 nov
 |---|---|---|---|
 | 22/12 06h08 | 22/12 parcial: 374,68 MB | 261,23 GB (522% de 50 GB) | Dia anterior: 4,8 GB (Alberto). Pico do ciclo: 37,72 GB em 15/12. No ritmo, fecharia entre ~1,0 GB (dia contado em UTC) e ~1,5 GB (dia em Brasília); o painel pode atrasar |
 | 22/12 19h52 | 22/12 parcial: 1,1 GB | 261,95 GB | O painel mostra "Assets" = 20,93 GB no ciclo: o resto são páginas (HTML). Domínio oficial atrás do porteiro desde 19h58 |
+| 23/12 17h54 | 23/12 parcial: 1,15 GB (com várias publicações) | 263,59 GB (527%) | 22/12 fechou perto de 1,6 GB. Mês anterior (3/11 a 3/12): cerca de 38 GB, abaixo do limite; dezembro é o 1º mês acima. O ciclo que decide é 4/1 a 3/2: precisa fechar abaixo de 50 GB |
