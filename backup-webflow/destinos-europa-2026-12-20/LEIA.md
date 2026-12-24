@@ -667,3 +667,78 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e237 · Montanhas Rwenzori (UG), 2026-12-23
 - Item `6b2c5ba2f3cceebe456f23e4`, slug `rwenzori-mountains`, fila `e237-rwenzori-mountains.json`, alerta `ug`, atlas-rascunho. Foto `Lower Kitandara Lake.jpg`, Rafał Kozubek, CC BY-SA 4.0; chave `Lower_Kitandara_Lake-10c3f399`.
+
+## e238 · Cusco e Vale Sagrado (PE), 2026-12-23
+- Item `6b2c747a0d3638f58a994ef1`, slug `cusco-sacred-valley`, fila `e238-cusco-sacred-valley.json`, alerta `pe`, atlas-rascunho. Foto `Sacsayhuamán, Cusco, Perú, 2015-07-31, DD 05.JPG`, Diego Delso, CC BY-SA 4.0; chave `Sacsayhuam_n__Cusco__Per___2015-07-31__DD_05-1ca7529f`.
+
+## e239 · Lago Titicaca (PE), 2026-12-23
+- Item `6b2c747a0d3638f58a994ef6`, slug `lake-titicaca`, fila `e239-lake-titicaca.json`, alerta `pe`, atlas-rascunho. Foto `Vista del Lago Titicaca desde la Isla del Sol, marzo 2025.jpg`, Jawira, CC BY-SA 4.0; chave `Vista_del_Lago_Titicaca_desde_la_Isla_del_Sol__marzo_2025-2a5cf751`.
+
+## e240 · Linhas de Nazca (PE), 2026-12-23
+- Item `6b2c747a0d3638f58a994efb`, slug `nazca-lines`, fila `e240-nazca-lines.json`, alerta `pe`, atlas-rascunho. Foto `Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 52.JPG`, Diego Delso, CC BY-SA 4.0; chave `L_neas_de_Nazca__Nazca__Per___2015-07-29__DD_52-c5bda120`.
+
+## e241 · Teotihuacán (MX), 2026-12-23
+- Item `6b2c747a0d3638f58a994f00`, slug `teotihuacan`, fila `e241-teotihuacan.json`, alerta `mx`, atlas-rascunho. Foto `Pyramid of the Sun, Teotihuacan, from path to parking lot.jpg`, Daniel Case, CC BY-SA 3.0; chave `Pyramid_of_the_Sun__Teotihuacan__from_path_to_parking_lot-796648c7`.
+
+## e242 · Ouro Preto e a Estrada Real (BR), 2026-12-23
+- Item `6b2c747a0d3638f58a994f05`, slug `ouro-preto-estrada-real`, fila `e242-ouro-preto-estrada-real.json`, alerta `br`, atlas-rascunho. Foto `Ouro Preto por Rodrigo Tetsuo Argenton (4).jpg`, Rodrigo Tetsuo Argenton, CC BY-SA 4.0; chave `Ouro_Preto_por_Rodrigo_Tetsuo_Argenton__4_-527a55d9`.
+
+## e243 · Paraty e o Caminho do Ouro (BR), 2026-12-23
+- Item `6b2c747a0d3638f58a994f0a`, slug `paraty-gold-trail`, fila `e243-paraty-gold-trail.json`, alerta `br`, atlas-rascunho. Foto `Centro Histórico de Paraty - RJ (14042116675).jpg`, Marinelson Almeida - Traveling through Brazil, CC BY 2.0; chave `Centro_Hist_rico_de_Paraty_-_RJ__14042116675_-413a90de`.
+
+## e244 · Missões Jesuíticas (BR), 2026-12-23
+- Item `6b2c747a0d3638f58a994f0f`, slug `jesuit-missions-of-the-guarani`, fila `e244-jesuit-missions-of-the-guarani.json`, alerta `br`, atlas-rascunho. Foto `São Miguel das Missões Ruinas.jpg`, Nilson Cunha, CC BY-SA 4.0; chave `S_o_Miguel_das_Miss_es_Ruinas-60ed1a75`.
+
+## e245 · Cataratas do Niágara (US), 2026-12-23
+- Item `6b2c747a0d3638f58a994f14`, slug `niagara-falls`, fila `e245-niagara-falls.json`, alerta `us`, atlas-rascunho. Foto `Maid of the Mist VII approaching the Horseshoe Falls, West view 20170418 1.jpg`, DXR, CC BY-SA 4.0; chave `Maid_of_the_Mist_VII_approaching_the_Horseshoe_Falls__West_v-fda5dc97`.
+
+## e246 · L’Anse aux Meadows (CA), 2026-12-23
+- Item `6b2c747a0d3638f58a994f19`, slug `lanse-aux-meadows`, fila `e246-lanse-aux-meadows.json`, alerta `ca`, atlas-rascunho. Foto `L Anse aux Meadows.jpg`, Dylan Kereluk, CC BY 2.0; chave `L_Anse_aux_Meadows-95fa50f6`.
+
+## e247 · Acrópole de Atenas (GR), 2026-12-23
+- Item `6b2c747a0d3638f58a994f1e`, slug `acropolis-of-athens`, fila `e247-acropolis-of-athens.json`, alerta `gr`, atlas-rascunho. Foto `View of the Acropolis of Athens from Lycabettus, 20240531 1922 9902.jpg`, Jakub Hałun, CC BY 4.0; chave `View_of_the_Acropolis_of_Athens_from_Lycabettus__20240531_19-36d7f774`.
+
+## e248 · Pompeia (IT), 2026-12-23
+- Item `6b2c747a0d3638f58a994f23`, slug `pompeii`, fila `e248-pompeii.json`, alerta `it`, atlas-rascunho. Foto `Forum (Pompeii) and the Vesuvio.jpg`, Commonists, CC BY-SA 4.0; chave `Forum__Pompeii__and_the_Vesuvio-7c15b664`.
+
+## e249 · Coliseu e Roma antiga (IT), 2026-12-23
+- Item `6b2c747a0d3638f58a994f28`, slug `colosseum-ancient-rome`, fila `e249-colosseum-ancient-rome.json`, alerta `it`, atlas-rascunho. Foto `Colosseum of Rome and Roman forum.jpg`, Wilfredo Rodríguez (Wilfredor), CC0; chave `Colosseum_of_Rome_and_Roman_forum-fd0f2fb0`.
+
+## e250 · Alhambra de Granada (ES), 2026-12-23
+- Item `6b2c747b9ad66f8944a3ae35`, slug `alhambra-granada`, fila `e250-alhambra-granada.json`, alerta `es`, atlas-rascunho. Foto `Alhambra Granada Mirador san Nicolas.jpg`, Jebulon, Public domain; chave `Alhambra_Granada_Mirador_san_Nicolas-5eb481f7`.
+
+## e251 · Mont-Saint-Michel (FR), 2026-12-23
+- Item `6b2c747b9ad66f8944a3ae3a`, slug `mont-saint-michel`, fila `e251-mont-saint-michel.json`, alerta `fr`, atlas-rascunho. Foto `Mont St Michel in the afternoon.jpg`, Lynx1211, CC BY-SA 4.0; chave `Mont_St_Michel_in_the_afternoon-bb21072a`.
+
+## e252 · Stonehenge (GB), 2026-12-23
+- Item `6b2c747b9ad66f8944a3ae3f`, slug `stonehenge`, fila `e252-stonehenge.json`, alerta `gb`, atlas-rascunho. Foto `Stonehenge from the north.jpg`, Sumit Surai, CC BY-SA 4.0; chave `Stonehenge_from_the_north-8e8fc6ab`.
+
+## e253 · Lisboa dos navegadores (PT), 2026-12-23
+- Item `6b2c747b9ad66f8944a3ae44`, slug `belem-lisbon-and-sagres`, fila `e253-belem-lisbon-and-sagres.json`, alerta `pt`, atlas-rascunho. Foto `Torre de Belém, Lisboa, Portugal, 2012-05-12, DD 16.JPG`, Diego Delso, CC BY-SA 3.0; chave `Torre_de_Bel_m__Lisboa__Portugal__2012-05-12__DD_16-1c8c78c5`.
+
+## e254 · Istambul (TR), 2026-12-23
+- Item `6b2c747b9ad66f8944a3ae49`, slug `istanbul`, fila `e254-istanbul.json`, alerta `tr`, atlas-rascunho. Foto `Hagia Sophia Mars 2013 01.jpg`, Arild Vågen, CC BY-SA 3.0; chave `Hagia_Sophia_Mars_2013_01-48a20a70`.
+
+## e255 · Göbekli Tepe (TR), 2026-12-23
+- Item `6b2c747b9ad66f8944a3ae4e`, slug `gobekli-tepe`, fila `e255-gobekli-tepe.json`, alerta `tr`, atlas-rascunho. Foto `Göbekli Tepe, Urfa.jpg`, Teomancimit, CC BY-SA 3.0; chave `G_bekli_Tepe__Urfa-940386a6`.
+
+## e256 · Abu Simbel (EG), 2026-12-23
+- Item `6b2c747b9ad66f8944a3ae53`, slug `abu-simbel`, fila `e256-abu-simbel.json`, alerta `eg`, atlas-rascunho. Foto `The great temple of Abu simbel sidew view.JPG`, Abumalek ahmed mohamed, CC BY-SA 4.0; chave `The_great_temple_of_Abu_simbel_sidew_view-fbf2a0d2`.
+
+## e257 · Fez (MA), 2026-12-23
+- Item `6b2c747b9ad66f8944a3ae58`, slug `fez-medina`, fila `e257-fez-medina.json`, alerta `ma`, atlas-rascunho. Foto `Fez Medina, Morocco (6343784162).jpg`, yeowatzup, CC BY 2.0; chave `Fez_Medina__Morocco__6343784162_-4f05fd2b`.
+
+## e258 · Lalibela (ET), 2026-12-23
+- Item `6b2c747b9ad66f8944a3ae5d`, slug `lalibela`, fila `e258-lalibela.json`, alerta `et`, atlas-rascunho. Foto `Bete Giyorgis 01.jpg`, Bernard Gagnon, CC BY-SA 3.0; chave `Bete_Giyorgis_01-c1fc69f6`.
+
+## e259 · Samarcanda, Bukhara e Khiva (UZ), 2026-12-23
+- Item `6b2c747b9ad66f8944a3ae62`, slug `samarkand-bukhara-khiva`, fila `e259-samarkand-bukhara-khiva.json`, alerta `uz`, atlas-rascunho. Foto `Registan 01.jpg`, Bernard Gagnon, CC0; chave `Registan_01-73379c59`.
+
+## e260 · Taj Mahal, Agra (IN), 2026-12-23
+- Item `6b2c747b9ad66f8944a3ae67`, slug `taj-mahal-agra`, fila `e260-taj-mahal-agra.json`, alerta `in`, atlas-rascunho. Foto `Taj Mahal, Agra, India.jpg`, Yann, CC BY-SA 4.0; chave `Taj_Mahal__Agra__India-f2f4c221`.
+
+## e261 · Xi’an e o Exército de Terracota (CN), 2026-12-23
+- Item `6b2c747b9ad66f8944a3ae6c`, slug `xian-terracotta-army`, fila `e261-xian-terracotta-army.json`, alerta `cn`, atlas-rascunho. Foto `Terracotta Army - Pit 1, Xi'an, China (14148051222).jpg`, Joe Hart, CC BY 2.0; chave `Terracotta_Army_-_Pit_1__Xi_an__China__14148051222_-3e7ac829`.
+
+## e262 · Kyoto e Nara (JP), 2026-12-23
+- Item `6b2c7482cd9d3c51d0a88cd6`, slug `kyoto-nara`, fila `e262-kyoto-nara.json`, alerta `jp`, atlas-rascunho. Foto `Kiyomizu-dera, Kyoto, November 2016 -02.jpg`, Martin Falbisoner, CC BY-SA 4.0; chave `Kiyomizu-dera__Kyoto__November_2016_-02-a237edf0`.
