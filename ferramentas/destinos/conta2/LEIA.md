@@ -249,3 +249,4 @@ Partes A (`servico-plano.md`), B (`servico-listas.md`) e C (e238 a e262) entregu
 - e282 Vale do Vézère e Lascaux, 24/12/2026 00h50: Sem confirmar: preços e horários de Lascaux IV em 2027. Lascaux IV fecha de 04/01 a 05/02/2027. A abertura da venda de Font-de-Gaume vem de um guia.
 - e283 Skellig Michael, 24/12/2026 00h50: O OPW ainda não anunciou as datas de 2027; um barqueiro já vende de 10/05 a 30/09. Preços lidos nas páginas dos barqueiros.
 - e284 Costa dos Esqueletos, 24/12/2026 00h50: Sem confirmar em página oficial: preço de Cape Cross (as fontes divergem) e horário da permissão de trânsito (15h ou 13h).
+- e285 Varanasi, 24/12/2026 00h50: Preços de barco, templo e Sarnath vêm de guias de 2026, não de página oficial. O valor da fila paga do Kashi Vishwanath varia de fonte para fonte. Sem decisão final no caso Gyanvapi.
