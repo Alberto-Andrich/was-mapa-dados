@@ -232,3 +232,4 @@ Partes A (`servico-plano.md`), B (`servico-listas.md`) e C (e238 a e262) entregu
 - e266 Éfeso, 24/12/2026 00h02: Continente no arquivo: AS. Sem confirmar em página oficial: preço de 2027 (45 e 16 euros, imprensa turca, esperado para 1º de abril) e calendário da visita noturna de 2027. Rever em abril.
 - e267 Delfos e Olímpia, 24/12/2026 00h02: Sem confirmar: horário e preço dos ônibus KTEL (vêm do Frommer's); preço de 2027.
 - e268 Cnossos e a Creta minoica, 24/12/2026 00h02: Sem confirmar em página oficial: a hora marcada (dois guias de 2026 concordam; a bilheteria tickets.hh.gr não abre para leitura).
+- e269 Cartagena das Índias, 24/12/2026 00h02: Febre amarela para quem vem do Brasil: as fontes divergem, e o guia manda levar o certificado. O e174 afirma a exigência sem ressalva. Preço do castelo muda em 15/01/2027.
