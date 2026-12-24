@@ -343,3 +343,8 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - SALVO no Webflow, vai na PRÓXIMA publicação: menu 3.54 e busca 1.1.4 (Tribunal). Backup: backup-webflow/tribunal-2026-12-24/.
 - FORA da publicação: correção de Gizé (fila e214-gize-reino-unido-1.json, não rodada; perguntar de novo, porque a autorização dele não a citou).
 - CRÉDITO "/WAS": programa pronto (ferramentas/creditos-was/LEIA.md). PERGUNTAS: padronizar tudo em "Nome/WAS"? Somar "/WAS" onde há outro projeto (Rota Polar, Mundo por Terra, Green Pixel)?
+- 20h10 (chat 75): SALVO no CMS, espera a próxima publicação: menu 3.54, busca 1.1.4, crédito "/WAS" (72 itens-língua), avisos de segurança (avisos-abertura-1, 9 guias, 36 conferidos), galeria de Petra (prova do lote 1; as outras 59 já passaram no teste).
+- PERGUNTADO às 20h10: SIM para publicar isso no espelho e no oficial (2 vezes), junto com o mapa v99 quando ficar pronto e a correção de Gizé (fila e214-gize-reino-unido-1.json)?
+- 25/12 depois das 10h: rodar avisos-abertura-2-dia26.json (Japão), relendo a fonte antes. 27/12: reler El Salvador. 30/12: Semeru, Piton de la Fournaise, Saqqara. Calendário em conferencia-seguranca/RELEITURA-ABERTURA-2026-12-24.md.
+- Instagram 27, 28 e 29/12 ENTREGUES a ele no chat. Faltam 30 e 31.
+- Teto de 20.000 arquivos: o Workers Paid está assinado desde 21/12 (teto 100.000 com Wrangler 4.34+); conferir o primeiro build que passar de 20.000.
