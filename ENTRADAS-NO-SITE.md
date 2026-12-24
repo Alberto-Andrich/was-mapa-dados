@@ -929,3 +929,20 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 21/12/2026 ~00h50 · Burocracia de viagem · status do Carnê ATA em cada ficha (ICC 29/10/2026 + GOV.UK; Brasil suspenso desde 1º/1/2022; Rússia, Belarus e Ucrânia restritos; Taiwan com CPD) e correção do bloco #equipamento (dizia que o Brasil aceita desde 2016) · burocracia-1.0.15.js nas 9 páginas · só espelho · backup-webflow/burocracia-ata-2026-12-21/LEIA.md
 - 21/12/2026 ~01h00 · Grandes exploradores · kickers de 11 exploradores com o nome completo da categoria nas 4 línguas (ex.: "Oceanos · nascido em 1983" → "Oceanos e navegação · nascido em 1983"); v1/exploradores/cat regerado · só espelho · backup-webflow/exploradores-kickers-2026-12-21/LEIA.md
 - 24/12/2026 · Sobreviventes · Os seis de ʻAta · /survivors/six-tongans-ata-island · alimenta: plano de viagem, emergência; falta página de entrada
+- 24/12/2026 · Grandes exploradores · Ada Blackjack · /explorers/ada-blackjack · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Sidi Mubarak Bombay · /explorers/sidi-mubarak-bombay · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Suersaq (Hans Hendrik) · /explorers/hans-hendrik · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Taqulittuq · /explorers/taqulittuq · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Thanadelthur · /explorers/thanadelthur · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Matonabbee · /explorers/matonabbee · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Estevanico · /explorers/estevanico · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · York (Lewis e Clark) · /explorers/york · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Fanny Bullock Workman · /explorers/fanny-bullock-workman · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Isabella Bird · /explorers/isabella-bird · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Bessie Coleman · /explorers/bessie-coleman · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Ynés Mexía · /explorers/ynes-mexia · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Galmahra (Jackey Jackey) · /explorers/jackey-jackey · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Teodoro Sampaio · /explorers/teodoro-sampaio · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Hasekura Tsunenaga · /explorers/hasekura-tsunenaga · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Nakahama Manjirō · /explorers/nakahama-manjiro · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Destinos · Ilha de Marajó e Salar de Uyuni refeitos com segunda leitura

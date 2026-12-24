@@ -32,7 +32,8 @@ Scripts (`register_hosted_script`, depois `add_page_script` em `footer`; nunca `
 - `exploradorfoto` 1.0.0, `https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/explorador-foto-1.0.0.js`, `sha384-Zdf4tlWRjH6xuL2tSXZRFpxgnRcsm+BHYQSnertP7JpYGJvn+DMhHBBzqD9rgjJH`. Página `6b0837c91c01a8c7356ac753` (modelo Destinos).
 
 Atributo, com `set_settings` (a chave troca a lista inteira; por isso o atributo de hoje vai junto). Página `6b0837c91c01a8c7356ac753`, elemento `e0bd4003-8252-6251-8a39-e39127085743`, chave `attributes`:
-`[{"name_static":"data-xc-base","value_static":"/explorers/"},{"name_static":"data-foto","value_binding":{"source_type":"cms","collection_id":"6b0837c0a87db1ef502abe95","field_id":"CAMPO"}}]`
+**ATENÇÃO: esta chamada troca a lista INTEIRA de atributos. Ler antes (get_settings) e repetir todos, inclusive `data-xc-slug` (campo Slug, ed2453e7011bf0b444bcfd575954bf40): sem ele o cartão fica sem link. Aconteceu em 24/12, corrigido às 14h30.**
+`[{"name_static":"data-xc-slug","value_binding":{"source_type":"cms","collection_id":"6b0837c0a87db1ef502abe95","field_id":"ed2453e7011bf0b444bcfd575954bf40"}},{"name_static":"data-xc-base","value_static":"/explorers/"},{"name_static":"data-foto","value_binding":{"source_type":"cms","collection_id":"6b0837c0a87db1ef502abe95","field_id":"CAMPO"}}]`
 
 Os scripts só podem ser registrados depois que o Worker servir os dois arquivos (passo 2).
 
