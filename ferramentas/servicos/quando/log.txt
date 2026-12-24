@@ -1,4 +1,4 @@
-pt: 432 publicados, 401 com 12 meses, 31 sem; sem legenda 0; sem foto 28; sem coordenada 61; sem lugar 0
+pt: 432 publicados, 401 com 12 meses, 31 sem; sem foto []; em alerta máximo ['bwindi-mountain-gorillas', 'cape-chelyuskin', 'citadelle-laferriere', 'dead-sea', 'kola-superdeep-borehole', 'lake-baikal', 'lut-desert', 'mount-elbrus', 'mount-nyiragongo', 'murmansk', 'northeast-passage', 'wrangel-island']
    ('rwenzori-mountains', 0, 30193)
    ('mount-roraima', 0, 26852)
    ('socotra', 0, 21712)
@@ -30,7 +30,7 @@ pt: 432 publicados, 401 com 12 meses, 31 sem; sem legenda 0; sem foto 28; sem co
    ('somalia', 0, 19427)
    ('yemen', 0, 41180)
    ('virunga-national-park', 0, 36685)
-en: 432 publicados, 401 com 12 meses, 31 sem; sem legenda 0; sem foto 57; sem coordenada 61; sem lugar 0
+en: 432 publicados, 401 com 12 meses, 31 sem; sem foto []; em alerta máximo ['bwindi-mountain-gorillas', 'cape-chelyuskin', 'citadelle-laferriere', 'dead-sea', 'kola-superdeep-borehole', 'lake-baikal', 'lut-desert', 'mount-elbrus', 'mount-nyiragongo', 'murmansk', 'northeast-passage', 'wrangel-island']
    ('rwenzori-mountains', 0, 30495)
    ('mount-roraima', 0, 26903)
    ('socotra', 0, 21682)
@@ -62,7 +62,7 @@ en: 432 publicados, 401 com 12 meses, 31 sem; sem legenda 0; sem foto 57; sem co
    ('somalia', 0, 19409)
    ('yemen', 0, 41048)
    ('virunga-national-park', 0, 36403)
-es: 432 publicados, 401 com 12 meses, 31 sem; sem legenda 0; sem foto 57; sem coordenada 61; sem lugar 0
+es: 432 publicados, 401 com 12 meses, 31 sem; sem foto []; em alerta máximo ['bwindi-mountain-gorillas', 'cape-chelyuskin', 'citadelle-laferriere', 'dead-sea', 'kola-superdeep-borehole', 'lake-baikal', 'lut-desert', 'mount-elbrus', 'mount-nyiragongo', 'murmansk', 'northeast-passage', 'wrangel-island']
    ('rwenzori-mountains', 0, 30922)
    ('mount-roraima', 0, 27467)
    ('socotra', 0, 22077)
@@ -94,7 +94,7 @@ es: 432 publicados, 401 com 12 meses, 31 sem; sem legenda 0; sem foto 57; sem co
    ('somalia', 0, 19767)
    ('yemen', 0, 41532)
    ('virunga-national-park', 0, 37104)
-fr: 432 publicados, 401 com 12 meses, 31 sem; sem legenda 0; sem foto 29; sem coordenada 61; sem lugar 0
+fr: 432 publicados, 401 com 12 meses, 31 sem; sem foto []; em alerta máximo ['bwindi-mountain-gorillas', 'cape-chelyuskin', 'citadelle-laferriere', 'dead-sea', 'kola-superdeep-borehole', 'lake-baikal', 'lut-desert', 'mount-elbrus', 'mount-nyiragongo', 'murmansk', 'northeast-passage', 'wrangel-island']
    ('rwenzori-mountains', 0, 31834)
    ('mount-roraima', 0, 28367)
    ('socotra', 0, 22580)
@@ -126,3 +126,6 @@ fr: 432 publicados, 401 com 12 meses, 31 sem; sem legenda 0; sem foto 29; sem co
    ('somalia', 0, 20432)
    ('yemen', 0, 42372)
    ('virunga-national-park', 0, 37865)
+{'f4da0caf1f775c104b6fbc06bc609dd1': [('América do Sul', 35), ('Minas Gerais', 2), ('Rio de Janeiro', 2)], '238e0940e5cb58e657aef7cd81ef2c80': [('América do Norte', 25), ('Estados Unidos', 2), ('Kentucky, Tennessee e Virgínia', 1)], 'd52c4bb953694d98fa3dccaf1a298af1': [('África', 60), ('Egito', 1)], '0a3cdd631394d6dfc8e90c02ad27061a': [('Ásia', 60), ('Ártico russo', 3), ('Nepal', 3)], '8c4a3d02468585a110b74708155c59ae': [('Europa', 79), ('Itália', 2), ('Eslovênia', 2)], '001e999a9102628208e64ba8dbaa8d37': [('Oceania', 33), ('Polinésia Francesa', 2), ('Nova Zelândia', 1)], 'b1781d39465414bac2f2d14da0d8927e': [('América Central e Caribe', 30), ('América Central', 6), ('Panamá', 1)], '3dee4ad1453cb4ddf175fb591c7b9ac8': [('Antártida', 5), ('Oceano Austral', 1)]}
+[('Parques nacionais', 135), ('Patrimônio Mundial', 70), ('Montanhas', 67), ('Trilhas', 64), ('Trekking', 61), ('Vida selvagem', 49), ('Vulcões', 48), ('Ilhas', 42), ('Mergulho', 35), ('Expedições', 30), ('História', 23), ('Cavernas', 21), ('Desertos', 20), ('Lagos', 19), ('Grandes cumes', 19), ('Cachoeiras', 18), ('Cultura', 17), ('Aventura', 17), ('Patrimônio histórico', 16), ('Recordes', 13), ('Praias', 12), ('Florestas', 12), ('Cânions', 8), ('Aves', 8), ('Polos', 8), ('Rios', 7), ('Baleias', 7), ('Estradas', 6), ('Arqueologia', 5), ('Geologia', 5), ('Costa', 5), ('Montanhismo', 5), ('Litoral', 4), ('Escalada', 4), ('Fauna', 4), ('Cerrado', 4), ('Floresta', 3), ('Fiordes', 3), ('Patrimônio', 3), ('Mar', 3), ('Aldeias', 3), ('Safáris', 3), ('Vilas', 3), ('Cidades', 3), ('Caminhadas', 3), ('Gelo', 3), ('Travessias', 3), ('Rio', 2), ('Praia', 2), ('Longa distância', 2), ('Águas termais', 2), ('Neve', 2), ('Ruínas', 2), ('Cultura indígena', 2), ('Cidades históricas', 2), ('Patrimônio mundial', 2), ('Geleiras', 2), ('Dunas', 2), ('Reservas naturais', 2), ('Lagoas', 2)]
+miniaturas 401
