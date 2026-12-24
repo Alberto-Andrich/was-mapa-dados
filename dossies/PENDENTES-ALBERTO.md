@@ -176,3 +176,11 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - FEITO: serviços Se eu não voltar (/trip-plan) e Listas de equipamento (/packing-lists) publicados, nas 4 línguas, menu 3.49. Guia: ferramentas/servicos/LEIA-plano-e-listas.md.
 - FEITO: as 10 fichas da Burocracia na mesma versão (1.0.21); Chile e Peru estavam na 1.0.6.
 - PERGUNTA A ELE (e-mails da WAS): quais contas existem hoje, quais quer criar e quem lê cada uma. Depois: SPF + DKIM; DMARC p=none 48 h depois. Nunca pedir senha.
+
+## 24/12/2026, 9h50 (chat 74)
+- FEITO: calculadoras 1.0.1, saúde 1.0.6, emergência 1.0.3 e plano 1.0.2 no ar, depois de duas leituras. A equipe pode usar as calculadoras.
+- FEITO: 20 guias urgentes corrigidos e no ar (dossies/conferencia-seguranca/URGENTES-2026-12-24.md).
+- 79. TEASER (pedido dele, 9h35 e 9h41; "me fala o que você pensa antes de fazer qualquer coisa"): tirar "589 fotos em galerias". Proposta: na barra, "243 países e territórios com telefones de emergência"; na seção de fotos, "Novas galerias toda semana"; e "Novidades todos os dias" com frase (guia, explorador, galeria, serviço, artigo). ESPERA O SIM para fazer a 3.1.6.
+- 80. Havana, Asmara e Taï (só viagem essencial, Reino Unido): alerta forte no começo e manter o guia?
+- 81. Elbrus: tirar o roteiro e deixar história e aviso?
+- Conta 2: ele deixa terminar o que está fazendo; depois cola o PROMPT-10.
