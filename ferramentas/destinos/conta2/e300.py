@@ -255,3 +255,10 @@ D['fr'] = dict(
      ('1808', 'Les troupes de Napoléon mettent fin à la république.'), ('1991', 'Début du siège de huit mois.')],
  src=_src('fr'),
 )
+# fontes da 2a e da 3a leitura (24/12/2026)
+for _l, _f in {
+ 'pt': [('https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/', 'NHS: calor e insolação')],
+ 'en': [('https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/', 'NHS: heat exhaustion and heatstroke')],
+ 'es': [('https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/', 'NHS: agotamiento por calor e insolación')],
+ 'fr': [('https://www.nhs.uk/conditions/heat-exhaustion-and-heatstroke/', 'NHS : épuisement par la chaleur et coup de chaleur')],
+}.items(): D[_l]['src'] = list(D[_l]['src']) + _f

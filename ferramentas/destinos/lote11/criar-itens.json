@@ -1,0 +1,143 @@
+{
+ "collection_id": "6b0837c81c01a8c7356ac72e",
+ "request": {
+  "items": [
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Kuélap e Chachapoyas — a cidade murada do povo das nuvens",
+     "slug": "kuelap-chachapoyas"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Potosí — a cidade da prata e a montanha que a pagou",
+     "slug": "potosi-cerro-rico"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Colônia do Sacramento — a cidade disputada do Rio da Prata",
+     "slug": "colonia-del-sacramento"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Monte Albán e Oaxaca — a cidade zapoteca no alto do morro",
+     "slug": "monte-alban-oaxaca"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Sequoia e Kings Canyon — as maiores árvores do mundo, na Califórnia",
+     "slug": "sequoia-kings-canyon"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Great Smoky Mountains — as montanhas dos Cherokee e a Trilha dos Apalaches",
+     "slug": "great-smoky-mountains-appalachian-trail"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Rota 66 — de Chicago a Santa Monica pela estrada velha",
+     "slug": "route-66"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Sognefjord — o fiorde mais longo da Noruega, de barco e de trem",
+     "slug": "sognefjord"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Cabo Norte — o penhasco no fim da estrada da Noruega",
+     "slug": "nordkapp-north-cape"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Muralha de Adriano — a fronteira romana de mar a mar",
+     "slug": "hadrians-wall"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Glencoe e as Highlands — o vale dos MacDonald, na Escócia",
+     "slug": "glencoe-scottish-highlands"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Falésias de Moher — a parede da Irlanda sobre o Atlântico",
+     "slug": "cliffs-of-moher"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Dubrovnik — a cidade murada da República de Ragusa",
+     "slug": "dubrovnik"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Transilvânia — castelos, igrejas-fortaleza e a estrada dos ursos",
+     "slug": "transylvania"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Grande Zimbábue — a cidade de pedra dos antepassados dos xonas",
+     "slug": "great-zimbabwe"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Luang Prabang — templos e monges à beira do Mekong",
+     "slug": "luang-prabang"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Ayutthaya e Sukhothai — as duas antigas capitais do Sião",
+     "slug": "ayutthaya-and-sukhothai"
+    }
+   }
+  ]
+ }
+}

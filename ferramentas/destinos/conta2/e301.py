@@ -250,3 +250,10 @@ D['fr'] = dict(
      ('1974', 'Ouverture de la Transfăgărășan.'), ('1999', 'Sighișoara et d’autres villages à église fortifiée entrent au patrimoine mondial.')],
  src=_src('fr'),
 )
+# fontes da 2a e da 3a leitura (24/12/2026)
+for _l, _f in {
+ 'pt': [('https://agerpres.ro/2026/01/09/sibiu-mountain-rescuers-warn-tourists-about-several-avalanches-of-considerable-size-occurred-at-bale--1517541', 'Agerpres: avalanches no lago Bâlea (09/01/2026)')],
+ 'en': [('https://agerpres.ro/2026/01/09/sibiu-mountain-rescuers-warn-tourists-about-several-avalanches-of-considerable-size-occurred-at-bale--1517541', 'Agerpres: avalanches at Bâlea Lake (09/01/2026)')],
+ 'es': [('https://agerpres.ro/2026/01/09/sibiu-mountain-rescuers-warn-tourists-about-several-avalanches-of-considerable-size-occurred-at-bale--1517541', 'Agerpres: avalanchas en el lago Bâlea (09/01/2026)')],
+ 'fr': [('https://agerpres.ro/2026/01/09/sibiu-mountain-rescuers-warn-tourists-about-several-avalanches-of-considerable-size-occurred-at-bale--1517541', 'Agerpres : avalanches au lac Bâlea (09/01/2026)')],
+}.items(): D[_l]['src'] = list(D[_l]['src']) + _f

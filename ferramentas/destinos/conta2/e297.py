@@ -250,3 +250,10 @@ D['fr'] = dict(
      ('1987', 'Le mur entre au patrimoine mondial.'), ('2023', 'L’arbre de Sycamore Gap est coupé.')],
  src=_src('fr'),
 )
+# fontes da 2a e da 3a leitura (24/12/2026)
+for _l, _f in {
+ 'pt': [('https://www.cumberland.gov.uk/parks-culture-and-leisure/countryside-access/current-temporary-closures-public-right-way', 'Cumberland Council: caminhos fechados')],
+ 'en': [('https://www.cumberland.gov.uk/parks-culture-and-leisure/countryside-access/current-temporary-closures-public-right-way', 'Cumberland Council: closed paths')],
+ 'es': [('https://www.cumberland.gov.uk/parks-culture-and-leisure/countryside-access/current-temporary-closures-public-right-way', 'Cumberland Council: caminos cerrados')],
+ 'fr': [('https://www.cumberland.gov.uk/parks-culture-and-leisure/countryside-access/current-temporary-closures-public-right-way', 'Cumberland Council : chemins fermés')],
+}.items(): D[_l]['src'] = list(D[_l]['src']) + _f

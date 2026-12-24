@@ -258,3 +258,10 @@ D['fr'] = dict(
      ('1935', 'Le National Trust for Scotland achète la vallée.'), ('1961', 'Naissance de l’équipe de secours en montagne de Glencoe.')],
  src=_src('fr'),
 )
+# fontes da 2a e da 3a leitura (24/12/2026)
+for _l, _f in {
+ 'pt': [('https://www.sais.gov.uk/glencoe/', 'Scottish Avalanche Information Service: boletim de avalanche de Glencoe'), ('https://www.nhs.uk/conditions/hypothermia/', 'NHS: hipotermia')],
+ 'en': [('https://www.sais.gov.uk/glencoe/', 'Scottish Avalanche Information Service: Glencoe avalanche forecast'), ('https://www.nhs.uk/conditions/hypothermia/', 'NHS: hypothermia')],
+ 'es': [('https://www.sais.gov.uk/glencoe/', 'Scottish Avalanche Information Service: boletín de avalanchas de Glencoe'), ('https://www.nhs.uk/conditions/hypothermia/', 'NHS: hipotermia')],
+ 'fr': [('https://www.sais.gov.uk/glencoe/', 'Scottish Avalanche Information Service : bulletin d’avalanche de Glencoe'), ('https://www.nhs.uk/conditions/hypothermia/', 'NHS : hypothermie')],
+}.items(): D[_l]['src'] = list(D[_l]['src']) + _f
