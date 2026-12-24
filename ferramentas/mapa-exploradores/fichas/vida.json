@@ -3119,6 +3119,96 @@
    }
   }
  ],
+ "arnarulunnguaq": [
+  {
+   "lon": -51.72,
+   "lat": 64.18,
+   "nome": {
+    "pt": "Nuuk",
+    "en": "Nuuk",
+    "es": "Nuuk",
+    "fr": "Nuuk"
+   },
+   "data": {
+    "pt": "1921",
+    "en": "1921",
+    "es": "1921",
+    "fr": "1921"
+   },
+   "texto": {
+    "pt": "Perde o marido, Iggiannguaq, na véspera da partida, e decide seguir com a expedição.",
+    "en": "Loses her husband, Iggiannguaq, on the eve of departure and decides to go on with the expedition.",
+    "es": "Pierde a su marido, Iggiannguaq, en la víspera de la partida y decide seguir con la expedición.",
+    "fr": "Perd son mari, Iggiannguaq, la veille du départ et décide de poursuivre avec l’expédition."
+   }
+  },
+  {
+   "lon": -83.5,
+   "lat": 65.9,
+   "nome": {
+    "pt": "Ilha Dinamarquesa",
+    "en": "Danish Island",
+    "es": "Isla Danesa",
+    "fr": "Île Danoise"
+   },
+   "data": {
+    "pt": "1921–1923",
+    "en": "1921–1923",
+    "es": "1921–1923",
+    "fr": "1921–1923"
+   },
+   "texto": {
+    "pt": "Cuida das roupas de pele da base e ajuda nas escavações.",
+    "en": "Looks after the base’s fur clothing and helps with the digs.",
+    "es": "Cuida la ropa de piel de la base y ayuda en las excavaciones.",
+    "fr": "S’occupe des vêtements de fourrure de la base et aide aux fouilles."
+   }
+  },
+  {
+   "lon": -97.5,
+   "lat": 69.0,
+   "nome": {
+    "pt": "Ilha do Rei Guilherme",
+    "en": "King William Island",
+    "es": "Isla del Rey Guillermo",
+    "fr": "Île du Roi-Guillaume"
+   },
+   "data": {
+    "pt": "1923",
+    "en": "1923",
+    "es": "1923",
+    "fr": "1923"
+   },
+   "texto": {
+    "pt": "Trabalha nas escavações de Malirualik e desenha as tatuagens das mulheres inuítes.",
+    "en": "Works on the digs at Malirualik and draws the tattoos of Inuit women.",
+    "es": "Trabaja en las excavaciones de Malirualik y dibuja los tatuajes de las mujeres inuit.",
+    "fr": "Travaille aux fouilles de Malirualik et dessine les tatouages des femmes inuites."
+   }
+  },
+  {
+   "lon": -165.4,
+   "lat": 64.5,
+   "nome": {
+    "pt": "Nome",
+    "en": "Nome",
+    "es": "Nome",
+    "fr": "Nome"
+   },
+   "data": {
+    "pt": "1924",
+    "en": "1924",
+    "es": "1924",
+    "fr": "1924"
+   },
+   "texto": {
+    "pt": "Chega ao Pacífico com Rasmussen e Qaavigarsuaq, depois da viagem de trenó.",
+    "en": "Reaches the Pacific with Rasmussen and Qaavigarsuaq after the sledge journey.",
+    "es": "Llega al Pacífico con Rasmussen y Qaavigarsuaq, tras el viaje en trineo.",
+    "fr": "Atteint le Pacifique avec Rasmussen et Qaavigarsuaq, après le voyage en traîneau."
+   }
+  }
+ ],
  "auda-abu-tayi": [
   {
    "lon": 36.45,
@@ -6167,6 +6257,74 @@
     "en": "Livingstone died here in May 1873.",
     "es": "Livingstone murió aquí en mayo de 1873.",
     "fr": "Livingstone mourut ici en mai 1873."
+   }
+  }
+ ],
+ "dersu-uzala": [
+  {
+   "lon": 132.4,
+   "lat": 45.0,
+   "nome": {
+    "pt": "Lago Khanka",
+    "en": "Lake Khanka",
+    "es": "Lago Janka",
+    "fr": "Lac Khanka"
+   },
+   "data": {
+    "pt": "1902, no livro",
+    "en": "1902, in the book",
+    "es": "1902, en el libro",
+    "fr": "1902, dans le livre"
+   },
+   "texto": {
+    "pt": "No livro, salva Arsenyev de uma nevasca com um abrigo de capim. O diário só registra o encontro em 1906.",
+    "en": "In the book, he saves Arsenyev from a blizzard with a shelter of grass. The diary records their meeting only in 1906.",
+    "es": "En el libro, salva a Arséniev de una ventisca con un refugio de hierba. El diario solo registra el encuentro en 1906.",
+    "fr": "Dans le livre, il sauve Arseniev d’un blizzard grâce à un abri d’herbe. Le journal ne note leur rencontre qu’en 1906."
+   }
+  },
+  {
+   "lon": 135.3,
+   "lat": 44.35,
+   "nome": {
+    "pt": "Rio Tadushi",
+    "en": "Tadushi River",
+    "es": "Río Tadushi",
+    "fr": "Rivière Tadouchi"
+   },
+   "data": {
+    "pt": "1906",
+    "en": "1906",
+    "es": "1906",
+    "fr": "1906"
+   },
+   "texto": {
+    "pt": "Em agosto, encontra Arsenyev e aceita ser o guia da expedição.",
+    "en": "In August he meets Arsenyev and agrees to guide the expedition.",
+    "es": "En agosto encuentra a Arséniev y acepta ser el guía de la expedición.",
+    "fr": "En août, il rencontre Arseniev et accepte de guider l’expédition."
+   }
+  },
+  {
+   "lon": 135.05,
+   "lat": 48.45,
+   "nome": {
+    "pt": "Khabarovsk",
+    "en": "Khabarovsk",
+    "es": "Jabárovsk",
+    "fr": "Khabarovsk"
+   },
+   "data": {
+    "pt": "1908",
+    "en": "1908",
+    "es": "1908",
+    "fr": "1908"
+   },
+   "texto": {
+    "pt": "Quase sem ver, mora na casa de Arsenyev, mas não se acostuma à cidade e parte a pé.",
+    "en": "Almost blind, he lives in Arsenyev’s house but cannot get used to the city and leaves on foot.",
+    "es": "Casi ciego, vive en casa de Arséniev, pero no se acostumbra a la ciudad y se marcha a pie.",
+    "fr": "Presque aveugle, il vit chez Arseniev, mais ne se fait pas à la ville et repart à pied."
    }
   }
  ],
@@ -10814,6 +10972,52 @@
    }
   }
  ],
+ "ghulam-rassul-galwan": [
+  {
+   "lon": 77.25,
+   "lat": 38.4,
+   "nome": {
+    "pt": "Yarkand",
+    "en": "Yarkand",
+    "es": "Yarkand",
+    "fr": "Yarkand"
+   },
+   "data": {
+    "pt": "c. 1890",
+    "en": "c. 1890",
+    "es": "c. 1890",
+    "fr": "v. 1890"
+   },
+   "texto": {
+    "pt": "Com uns 12 anos, faz a viagem de Leh a Yarkand com Francis Younghusband.",
+    "en": "Aged about 12, he travels from Leh to Yarkand with Francis Younghusband.",
+    "es": "Con unos 12 años, viaja de Leh a Yarkand con Francis Younghusband.",
+    "fr": "Vers 12 ans, il va de Leh à Yarkand avec Francis Younghusband."
+   }
+  },
+  {
+   "lon": 77.4,
+   "lat": 35.4,
+   "nome": {
+    "pt": "Geleiras Rimo",
+    "en": "Rimo Glaciers",
+    "es": "Glaciares Rimo",
+    "fr": "Glaciers Rimo"
+   },
+   "data": {
+    "pt": "1914",
+    "en": "1914",
+    "es": "1914",
+    "fr": "1914"
+   },
+   "texto": {
+    "pt": "Chefia a caravana da expedição científica de Filippo de Filippi.",
+    "en": "Leads the caravan of Filippo de Filippi’s scientific expedition.",
+    "es": "Dirige la caravana de la expedición científica de Filippo de Filippi.",
+    "fr": "Dirige la caravane de l’expédition scientifique de Filippo de Filippi."
+   }
+  }
+ ],
  "gil-gonzalez-davila": [
   {
    "lon": -69.88,
@@ -12895,6 +13099,74 @@
     "en": "Dies in Edo, with the map unfinished.",
     "es": "Muere en Edo, con el mapa inacabado.",
     "fr": "Meurt à Edo, la carte inachevée."
+   }
+  }
+ ],
+ "isabel-godin-des-odonais": [
+  {
+   "lon": -77.75,
+   "lat": -1.6,
+   "nome": {
+    "pt": "Canelos",
+    "en": "Canelos",
+    "es": "Canelos",
+    "fr": "Canelos"
+   },
+   "data": {
+    "pt": "1769",
+    "en": "1769",
+    "es": "1769",
+    "fr": "1769"
+   },
+   "texto": {
+    "pt": "A varíola tinha esvaziado a aldeia; os carregadores fogem e o grupo segue de canoa.",
+    "en": "Smallpox had emptied the village; the porters flee and the party goes on by canoe.",
+    "es": "La viruela había vaciado la aldea; los porteadores huyen y el grupo sigue en canoa.",
+    "fr": "La variole avait vidé le village ; les porteurs s’enfuient et le groupe continue en pirogue."
+   }
+  },
+  {
+   "lon": -76.4,
+   "lat": -2.9,
+   "nome": {
+    "pt": "Andoas",
+    "en": "Andoas",
+    "es": "Andoas",
+    "fr": "Andoas"
+   },
+   "data": {
+    "pt": "1770",
+    "en": "1770",
+    "es": "1770",
+    "fr": "1770"
+   },
+   "texto": {
+    "pt": "Depois de dias sozinha na floresta, chega de canoa com os indígenas que a salvaram.",
+    "en": "After days alone in the forest, she arrives by canoe with the Indigenous people who saved her.",
+    "es": "Tras días sola en la selva, llega en canoa con los indígenas que la salvaron.",
+    "fr": "Après des jours seule en forêt, elle arrive en pirogue avec les Autochtones qui l’ont sauvée."
+   }
+  },
+  {
+   "lon": -51.8,
+   "lat": 3.9,
+   "nome": {
+    "pt": "Oiapoque",
+    "en": "Oyapock",
+    "es": "Oyapoque",
+    "fr": "Oyapock"
+   },
+   "data": {
+    "pt": "1770",
+    "en": "1770",
+    "es": "1770",
+    "fr": "1770"
+   },
+   "texto": {
+    "pt": "Em 22 de julho, reencontra o marido depois de cerca de vinte anos.",
+    "en": "On 22 July she rejoins her husband after about twenty years.",
+    "es": "El 22 de julio se reencuentra con su marido tras unos veinte años.",
+    "fr": "Le 22 juillet, elle retrouve son mari après une vingtaine d’années."
    }
   }
  ],
@@ -16301,6 +16573,74 @@
     "en": "Dies in Kawagoe, on October 20.",
     "es": "Muere en Kawagoe, el 20 de octubre.",
     "fr": "Meurt à Kawagoe, le 20 octobre."
+   }
+  }
+ ],
+ "kalpana-chawla": [
+  {
+   "lon": -105.3,
+   "lat": 40.0,
+   "nome": {
+    "pt": "Boulder",
+    "en": "Boulder",
+    "es": "Boulder",
+    "fr": "Boulder"
+   },
+   "data": {
+    "pt": "1988",
+    "en": "1988",
+    "es": "1988",
+    "fr": "1988"
+   },
+   "texto": {
+    "pt": "Termina o doutorado em engenharia aeroespacial na Universidade do Colorado.",
+    "en": "Completes her doctorate in aerospace engineering at the University of Colorado.",
+    "es": "Termina el doctorado en ingeniería aeroespacial en la Universidad de Colorado.",
+    "fr": "Termine son doctorat en génie aérospatial à l’université du Colorado."
+   }
+  },
+  {
+   "lon": -122.05,
+   "lat": 37.4,
+   "nome": {
+    "pt": "Centro Ames, da NASA",
+    "en": "NASA Ames",
+    "es": "Centro Ames, de la NASA",
+    "fr": "Centre Ames de la NASA"
+   },
+   "data": {
+    "pt": "1988",
+    "en": "1988",
+    "es": "1988",
+    "fr": "1988"
+   },
+   "texto": {
+    "pt": "Começa a estudar com computadores como o ar passa em volta das aeronaves.",
+    "en": "Begins using computers to study how air flows around aircraft.",
+    "es": "Empieza a estudiar con ordenadores cómo pasa el aire alrededor de las aeronaves.",
+    "fr": "Commence à étudier par ordinateur l’écoulement de l’air autour des aéronefs."
+   }
+  },
+  {
+   "lon": -80.65,
+   "lat": 28.57,
+   "nome": {
+    "pt": "Centro Espacial Kennedy",
+    "en": "Kennedy Space Center",
+    "es": "Centro Espacial Kennedy",
+    "fr": "Centre spatial Kennedy"
+   },
+   "data": {
+    "pt": "1997 e 2003",
+    "en": "1997 and 2003",
+    "es": "1997 y 2003",
+    "fr": "1997 et 2003"
+   },
+   "texto": {
+    "pt": "Parte duas vezes para o espaço no Columbia: STS-87 e STS-107.",
+    "en": "Leaves twice for space aboard Columbia: STS-87 and STS-107.",
+    "es": "Parte dos veces al espacio en el Columbia: STS-87 y STS-107.",
+    "fr": "Part deux fois pour l’espace à bord de Columbia : STS-87 et STS-107."
    }
   }
  ],
@@ -21363,6 +21703,96 @@
     "en": "Writes the Almagest and the Geography.",
     "es": "Escribe el Almagesto y la Geografía.",
     "fr": "Écrit l’Almageste et la Géographie."
+   }
+  }
+ ],
+ "rabban-bar-sauma": [
+  {
+   "lon": 79.9,
+   "lat": 37.1,
+   "nome": {
+    "pt": "Khotan",
+    "en": "Khotan",
+    "es": "Jotán",
+    "fr": "Khotan"
+   },
+   "data": {
+    "pt": "c. 1275",
+    "en": "c. 1275",
+    "es": "c. 1275",
+    "fr": "v. 1275"
+   },
+   "texto": {
+    "pt": "Uma guerra o prende ali por seis meses, no caminho para o oeste. A data é discutida.",
+    "en": "A war holds him there for six months on the way west. The date is debated.",
+    "es": "Una guerra lo retiene allí seis meses, camino del oeste. La fecha se discute.",
+    "fr": "Une guerre l’y retient six mois, sur la route de l’ouest. La date est débattue."
+   }
+  },
+  {
+   "lon": 29.0,
+   "lat": 41.0,
+   "nome": {
+    "pt": "Constantinopla",
+    "en": "Constantinople",
+    "es": "Constantinopla",
+    "fr": "Constantinople"
+   },
+   "data": {
+    "pt": "1287",
+    "en": "1287",
+    "es": "1287",
+    "fr": "1287"
+   },
+   "texto": {
+    "pt": "Como embaixador de Arghun, visita a cidade e admira a igreja de Santa Sofia.",
+    "en": "As Arghun’s ambassador, he visits the city and admires the church of Hagia Sophia.",
+    "es": "Como embajador de Arghun, visita la ciudad y admira la iglesia de Santa Sofía.",
+    "fr": "Ambassadeur d’Arghoun, il visite la ville et admire l’église Sainte-Sophie."
+   }
+  },
+  {
+   "lon": 2.35,
+   "lat": 48.9,
+   "nome": {
+    "pt": "Paris",
+    "en": "Paris",
+    "es": "París",
+    "fr": "Paris"
+   },
+   "data": {
+    "pt": "1287",
+    "en": "1287",
+    "es": "1287",
+    "fr": "1287"
+   },
+   "texto": {
+    "pt": "Passa um mês com o rei Filipe, o Belo, e se espanta com o número de estudantes.",
+    "en": "Spends a month with King Philip the Fair and marvels at the number of students.",
+    "es": "Pasa un mes con el rey Felipe el Hermoso y se asombra del número de estudiantes.",
+    "fr": "Passe un mois auprès du roi Philippe le Bel et s’étonne du nombre d’étudiants."
+   }
+  },
+  {
+   "lon": 12.5,
+   "lat": 41.9,
+   "nome": {
+    "pt": "Roma",
+    "en": "Rome",
+    "es": "Roma",
+    "fr": "Rome"
+   },
+   "data": {
+    "pt": "1288",
+    "en": "1288",
+    "es": "1288",
+    "fr": "1288"
+   },
+   "texto": {
+    "pt": "O papa Nicolau IV o recebe e lhe dá a comunhão no Domingo de Ramos.",
+    "en": "Pope Nicholas IV receives him and gives him communion on Palm Sunday.",
+    "es": "El papa Nicolás IV lo recibe y le da la comunión el Domingo de Ramos.",
+    "fr": "Le pape Nicolas IV le reçoit et lui donne la communion le dimanche des Rameaux."
    }
   }
  ],

@@ -18,6 +18,8 @@ Formato igual ao da Conta 2. **Segunda leitura: feita em 24/12/2026** (textos, f
 ## Dúvidas
 
 ### Fotos
+**Atualização de 24/12/2026, 20h30: as 16 fotos foram baixadas e vistas uma a uma.** `alt` e legendas reescritos nas 4 línguas pelo que se vê. Isabel: principal é o rio Pastaza; o retrato (176 x 270) está na seção Riobamba, sem ampliar. Galwan: principal é Leh; o retrato (488 x 533) está na seção do livro, sem ampliar. Hyecho: recorte novo só com o manuscrito. Chawla: saiu da legenda o nome do comandante, que não dava para conferir. Gruta 16: o catálogo da British Library (Photo 392/57) diz que, na versão publicada, os rolos foram desenhados sobre a foto; a legenda conta isso. Não conferido: a data "século 18" do retrato de Isabel (é o que o Commons diz, e a legenda diz assim). O texto abaixo é o de antes de ver as fotos.
+
 A página do Commons não abre daqui (nem por WebFetch). Autor e licença foram lidos no texto da página do arquivo que a busca devolveu, um por um, em 24/12/2026. Ninguém viu as imagens: os `alt` descrevem só o que a página do arquivo diz. Conferir com a foto baixada, em especial `Dersuuzala.jpg` (medida não lida) e a ponte de Tete.
 
 ### Endereços das fontes

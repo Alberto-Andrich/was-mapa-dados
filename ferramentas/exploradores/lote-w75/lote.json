@@ -1,6 +1,6 @@
 {
  "lote": "w75-1",
- "data": "2026-12-26",
+ "data": "2026-12-24",
  "perfis": [
   "arnarulunnguaq",
   "dersu",
@@ -23,7 +23,11 @@
    "manaus-meeting-of-waters": "6b2ce5128252e34827017d67"
   },
   "hyecho": {
-   "xian-terracotta-army": "6b2c747b9ad66f8944a3ae6c"
+   "xian-terracotta-army": "6b2c747b9ad66f8944a3ae6c",
+   "varanasi": "6b2ce5128252e34827017d9e"
+  },
+  "barsauma": {
+   "istanbul": "6b2c747b9ad66f8944a3ae49"
   }
  },
  "livros": {},
@@ -64,23 +68,27 @@
    "Ghulam Rasool Galwan"
   ]
  },
- "chaves": {},
+ "chaves": {
+  "hyecho": {
+   "main": "hyecho-manuscrito-gandhara"
+  }
+ },
  "notas_fotos": {
-  "arnarulunnguaq.main": "foto de três pessoas em pé, quase quadrada (2539 x 2915): ver o corte no card",
-  "arnarulunnguaq.sec": "conferir com o alt",
-  "dersu.main": "medida não lida: ver se tem tamanho para 1600",
-  "dersu.sec": "4608 x 3456, sem borda esperada",
-  "barsauma.main": "3172 x 2143",
-  "barsauma.sec": "vertical, 2166 x 3600",
-  "hyecho.main": "2656 x 1894; o arquivo tem caracteres chineses no nome e, talvez, transliteração sobre a imagem: olhar",
-  "hyecho.sec": "foto antiga: ver moldura; medida não lida",
-  "baptista.main": "2272 x 1704",
-  "baptista.sec": "gravura: ver margem; medida não lida",
-  "isabelgodin.main": "medida não lida: ver moldura e tamanho",
-  "isabelgodin.sec": "o nome termina em vírgula antes da extensão; conferir com o alt",
-  "galwan.main": "PEQUENA: 488 x 533; se ficar ruim em 1600, trocar a ordem com a de Leh",
-  "galwan.sec": "6000 x 4000",
-  "chawla.main": "2400 x 3000, vertical: ver o rosto no card",
-  "chawla.sec": "2980 x 1950"
+  "arnarulunnguaq.main": "vista; 1600 x 1837; as 3 pessoas de corpo inteiro",
+  "arnarulunnguaq.sec": "vista; sem borda",
+  "dersu.main": "vista; só 607 x 800, não ampliar",
+  "dersu.sec": "vista; sem borda",
+  "barsauma.main": "vista; duas imagens numa só (folha inteira e trecho)",
+  "barsauma.sec": "vista; vertical, com reflexo no vidro",
+  "hyecho.main": "vista; metade direita é transcrição impressa moderna; o site usa o recorte hyecho-manuscrito-gandhara",
+  "hyecho.sec": "vista; só 550 x 386, não ampliar",
+  "baptista.main": "vista; sem borda",
+  "baptista.sec": "vista; só 540 x 323, não ampliar",
+  "isabelgodin.main": "vista; sem borda",
+  "isabelgodin.sec": "vista; só 176 x 270, não ampliar",
+  "galwan.main": "vista; sem borda",
+  "galwan.sec": "vista; só 488 x 533, não ampliar",
+  "chawla.main": "vista; vertical",
+  "chawla.sec": "vista; sem borda"
  }
 }

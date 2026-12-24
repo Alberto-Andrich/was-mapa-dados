@@ -753,6 +753,33 @@
    "fr": "Transporta le courrier aérien au-dessus du Sahara et de la Patagonie et raconta ces voyages dans ses livres"
   }
  },
+ "arnarulunnguaq": {
+  "nasc_ano": 1896,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1933,
+   "aprox": false,
+   "lugar": {
+    "pt": "Avanersuaq",
+    "en": "Avanersuaq",
+    "es": "Avanersuaq",
+    "fr": "Avanersuaq"
+   },
+   "pais": {
+    "pt": "Groenlândia",
+    "en": "Greenland",
+    "es": "Groenlandia",
+    "fr": "Groenland"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Foi da Groenlândia ao Pacífico na Quinta Expedição Thule, de 1921 a 1924",
+   "en": "Went from Greenland to the Pacific on the Fifth Thule Expedition, 1921 to 1924",
+   "es": "Fue de Groenlandia al Pacífico en la Quinta Expedición Thule, de 1921 a 1924",
+   "fr": "Alla du Groenland au Pacifique avec la cinquième expédition Thulé, de 1921 à 1924"
+  }
+ },
  "auda-abu-tayi": {
   "nasc_ano": 1874,
   "nasc_aprox": true,
@@ -1431,6 +1458,33 @@
    "en": "Crossed Africa from coast to coast and reached Victoria Falls in 1855",
    "es": "Atravesó África de costa a costa y llegó a las cataratas Victoria en 1855",
    "fr": "Il traversa l’Afrique d’une côte à l’autre et atteignit les chutes Victoria en 1855"
+  }
+ },
+ "dersu-uzala": {
+  "nasc_ano": 1849,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1908,
+   "aprox": false,
+   "lugar": {
+    "pt": "Perto de Korfovskaya, ao sul de Khabarovsk",
+    "en": "Near Korfovskaya, south of Khabarovsk",
+    "es": "Cerca de Korfóvskaya, al sur de Jabárovsk",
+    "fr": "Près de Korfovskaïa, au sud de Khabarovsk"
+   },
+   "pais": {
+    "pt": "Rússia",
+    "en": "Russia",
+    "es": "Rusia",
+    "fr": "Russie"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Guiou as expedições de Arsenyev ao Sikhote-Alin em 1906 e 1907",
+   "en": "Guided Arsenyev’s expeditions to the Sikhote-Alin in 1906 and 1907",
+   "es": "Guio las expediciones de Arséniev al Sijoté-Alín en 1906 y 1907",
+   "fr": "Guida les expéditions d’Arseniev dans le Sikhote-Aline en 1906 et 1907"
   }
  },
  "didier-daurat": {
@@ -2593,6 +2647,23 @@
    "fr": "Première femme à traverser la Manche à la nage, en 1926"
   }
  },
+ "ghulam-rassul-galwan": {
+  "nasc_ano": 1878,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1925,
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Guiou expedições no Karakoram e na Ásia Central e contou essa vida em livro",
+   "en": "Guided expeditions in the Karakoram and Central Asia and told that life in a book",
+   "es": "Guio expediciones en el Karakórum y Asia Central y contó esa vida en un libro",
+   "fr": "Guida des expéditions dans le Karakoram et en Asie centrale et raconta cette vie dans un livre"
+  }
+ },
  "gil-gonzalez-davila": {
   "nasc_ano": 1480,
   "nasc_aprox": true,
@@ -3010,6 +3081,18 @@
    "fr": "Organisa et dirigea avec Harry Karstens la première ascension du Denali, en 1913"
   }
  },
+ "hyecho": {
+  "nasc_ano": 704,
+  "nasc_aprox": true,
+  "morte": null,
+  "vivo": false,
+  "feito": {
+   "pt": "Foi à Índia por mar, voltou por terra e deixou um diário da viagem",
+   "en": "Went to India by sea, returned by land and left a journal of the trip",
+   "es": "Fue a la India por mar, volvió por tierra y dejó un diario del viaje",
+   "fr": "Alla en Inde par mer, revint par terre et laissa un journal du voyage"
+  }
+ },
  "ibn-battuta": {
   "nasc_ano": 1304,
   "nasc_aprox": false,
@@ -3069,6 +3152,33 @@
    "en": "Surveyed Japan’s coastline over ten journeys; his team finished the map in 1821",
    "es": "Midió el litoral de Japón en diez viajes; su equipo terminó el mapa en 1821",
    "fr": "Mesura le littoral du Japon en dix voyages ; son équipe acheva la carte en 1821"
+  }
+ },
+ "isabel-godin-des-odonais": {
+  "nasc_ano": 1728,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1792,
+   "aprox": false,
+   "lugar": {
+    "pt": "Saint-Amand-Montrond",
+    "en": "Saint-Amand-Montrond",
+    "es": "Saint-Amand-Montrond",
+    "fr": "Saint-Amand-Montrond"
+   },
+   "pais": {
+    "pt": "França",
+    "en": "France",
+    "es": "Francia",
+    "fr": "France"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Desceu dos Andes ao Atlântico pela Amazônia e sobreviveu sozinha na floresta",
+   "en": "Went from the Andes to the Atlantic through the Amazon and survived alone in the forest",
+   "es": "Bajó de los Andes al Atlántico por la Amazonia y sobrevivió sola en la selva",
+   "fr": "Descendit des Andes à l’Atlantique par l’Amazonie et survécut seule en forêt"
   }
  },
  "isabella-bird": {
@@ -3871,6 +3981,33 @@
    "en": "First woman on the summit of Everest, in 1975",
    "es": "Primera mujer en la cumbre del Everest, en 1975",
    "fr": "Première femme au sommet de l’Everest, en 1975"
+  }
+ },
+ "kalpana-chawla": {
+  "nasc_ano": 1962,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2003,
+   "aprox": false,
+   "lugar": {
+    "pt": "No Columbia, sobre o Texas",
+    "en": "Aboard Columbia, over Texas",
+    "es": "En el Columbia, sobre Texas",
+    "fr": "À bord de Columbia, au-dessus du Texas"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Primeira mulher de origem indiana no espaço, em 1997",
+   "en": "First woman of Indian origin in space, in 1997",
+   "es": "Primera mujer de origen indio en el espacio, en 1997",
+   "fr": "Première femme d’origine indienne dans l’espace, en 1997"
   }
  },
  "kintup": {
@@ -4980,6 +5117,18 @@
    "fr": "Commanda la flotte portugaise qui atteignit le Brésil, le 22 avril 1500"
   }
  },
+ "pedro-joao-baptista": {
+  "nasc_ano": null,
+  "nasc_aprox": false,
+  "morte": null,
+  "vivo": false,
+  "feito": {
+   "pt": "Fez, com Amaro José, a primeira ligação por terra registrada entre Angola e Moçambique",
+   "en": "Made, with Amaro José, the first recorded overland link between Angola and Mozambique",
+   "es": "Hizo, con Amaro José, la primera conexión por tierra registrada entre Angola y Mozambique",
+   "fr": "Fit, avec Amaro José, la première liaison terrestre attestée entre l’Angola et le Mozambique"
+  }
+ },
  "pedro-nunes": {
   "nasc_ano": 1502,
   "nasc_aprox": false,
@@ -5243,6 +5392,33 @@
    "en": "The Geography, with the coordinates of some 8,000 places in the known world",
    "es": "La Geografía, con las coordenadas de unos 8.000 lugares del mundo conocido",
    "fr": "La Géographie, avec les coordonnées d’environ 8 000 lieux du monde connu"
+  }
+ },
+ "rabban-bar-sauma": {
+  "nasc_ano": 1220,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1294,
+   "aprox": false,
+   "lugar": {
+    "pt": "Bagdá",
+    "en": "Baghdad",
+    "es": "Bagdad",
+    "fr": "Bagdad"
+   },
+   "pais": {
+    "pt": "Iraque",
+    "en": "Iraq",
+    "es": "Irak",
+    "fr": "Irak"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Viajou da China à França e deixou um relato da Europa visto por um asiático",
+   "en": "Travelled from China to France and left an account of Europe seen by an Asian",
+   "es": "Viajó de China a Francia y dejó un relato de Europa vista por un asiático",
+   "fr": "Voyagea de la Chine à la France et laissa un récit de l’Europe vue par un Asiatique"
   }
  },
  "reinhold-messner": {
