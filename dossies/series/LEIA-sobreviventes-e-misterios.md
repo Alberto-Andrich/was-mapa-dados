@@ -13,3 +13,10 @@ Poon Lim; Alvarenga; Callahan; família Robertson; casal Bailey; Tami Ashcraft; 
 ## Mistérios (50)
 Vivaldi; frota do Mali; Cabot; Corte-Real; La Pérouse; Leichhardt; Andrée; Mallory e Irvine; Fawcett; Nungesser e Coli (100 anos em 8/5/2027); Paul Redfern (100 anos em 8/2027); Hyde; Amundsen; Ruess; Earhart; Rockefeller; Peng Jiamu; Flor de la Mar; Franklin; Mary Celeste; Waratah; Cyclops; Baychimo; Voo 19; Varig 967; MH370; Roanoke; nórdicos da Groenlândia; Punt; Gengis Khan; Alexandre; Paititi; Manuscrito 512; escrita do Indo; rongorongo; Linear A; disco de Festo; Voynich; Göbekli Tepe; Stonehenge; Nazca; moais; Planície dos Jarros; esferas da Costa Rica; geoglifos do Acre; Pedra do Ingá; Dyatlov; Sinal Wow! (50 anos em 15/8/2027); enguias; Hessdalen*.
 (*) ainda não conferido em nenhuma página.
+
+## CORREÇÃO (23/12/2026 23h30): 13 casos de Sobreviventes JÁ têm página em /mishaps (Perrengues)
+Poon Lim (poon-lim-raft); Callahan (callahan-adrift); Endurance, parcial (shackleton-remember-me); Ada Blackjack (ada-blackjack-wrangel); Mawson (mawson-double-sole); Nansen e Johansen (nansen-small-world); Joe Simpson (simpson-siula-grande); Koepcke (koepcke-amazon-walk); Cabeza de Vaca (cabeza-de-vaca-doctor); John King, parcial (burke-wills-dig-tree); Prosperi (prosperi-sahara); Tham Luang (tham-luang-rescue); Apollo 13 (apollo-13-square-filter).
+- NÃO criar segunda página (as duas brigariam na busca). A série aponta para a página que existe; se valer, a página cresce no mesmo endereço.
+- Casos realmente novos: 37. Estreia corrigida: jovens de Tonga; Antônio Sena; Tromelin; Tami Ashcraft; Alvarenga.
+- Mistérios com página parecida, de outro ângulo: Andrée (mishaps/andree-balloon-photos), Göbekli Tepe, geoglifos do Acre e Terror/Franklin (accidental-discoveries). Fazer só a pergunta em aberto e ligar uma à outra.
+- Tromelin e outros casos de escravidão NÃO entram na coleção Perrengues: pedem coleção própria.
