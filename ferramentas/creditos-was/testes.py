@@ -12,16 +12,16 @@ class Regra(unittest.TestCase):
     def fica(self, a, classe, **k):
         n, x = aplica(a, **k); self.assertEqual(n, a); self.assertEqual([y['classe'] for y in x], [classe])
     def test_soma(self):
-        for a, b in [('Foto: Alexandre Socci.', 'Foto: Alexandre Socci/WAS.'), ('Photo : Valter Patrial', 'Photo : Valter Patrial/WAS'),
-            ('Photo&nbsp;: Roy&nbsp;Rudnick et Michelle Weiss.', 'Photo&nbsp;: Roy&nbsp;Rudnick et Michelle Weiss/WAS.'),
-            ('Fotos: Roy Rudnick y Michelle Francine Weiss, 2016.', 'Fotos: Roy Rudnick y Michelle Francine Weiss/WAS, 2016.'),
-            ('Photos: Roy Rudnick &amp; Michelle Weiss.', 'Photos: Roy Rudnick &amp; Michelle Weiss/WAS.'),
-            ('Foto: <a href="/x">Ruver Bandeira</a>.', 'Foto: <a href="/x">Ruver Bandeira</a>/WAS.'),
-            ('Svalbard, © Alexandre Socci (reportagem <em>O Salto</em>)', 'Svalbard, © Alexandre Socci/WAS (reportagem <em>O Salto</em>)'),
-            ('Fotos: retrato, Fulano; galerias, Alberto Andrich; Brejões, filme', 'Fotos: retrato, Fulano; galerias, Alberto Andrich/WAS; Brejões, filme'),
-            ('Foto: Arthur Simões.', 'Foto: Arthur Simões/WAS.'), ('Photo : Igor Bely.', 'Photo : Igor Bely/WAS.'),
-            ('Photos: Alberto Andrich, Alexandre Socci and Igor Bely.', 'Photos: Alberto Andrich, Alexandre Socci and Igor Bely/WAS.'), ('Photo: Alberto Andrich, March 2013.', 'Photo: Alberto Andrich/WAS, March 2013.')]: self.muda(a, b)
-        self.muda('Alexandre Socci', 'Alexandre Socci/WAS', cru=True)
+        for a, b in [('Foto: Alexandre Socci.', 'Foto: Alexandre Socci / WAS.'), ('Photo : Valter Patrial', 'Photo : Valter Patrial / WAS'),
+            ('Photo&nbsp;: Roy&nbsp;Rudnick et Michelle Weiss.', 'Photo&nbsp;: Roy&nbsp;Rudnick et Michelle Weiss / WAS.'),
+            ('Fotos: Roy Rudnick y Michelle Francine Weiss, 2016.', 'Fotos: Roy Rudnick y Michelle Francine Weiss / WAS, 2016.'),
+            ('Photos: Roy Rudnick &amp; Michelle Weiss.', 'Photos: Roy Rudnick &amp; Michelle Weiss / WAS.'),
+            ('Foto: <a href="/x">Ruver Bandeira</a>.', 'Foto: <a href="/x">Ruver Bandeira</a> / WAS.'),
+            ('Svalbard, © Alexandre Socci (reportagem <em>O Salto</em>)', 'Svalbard, © Alexandre Socci / WAS (reportagem <em>O Salto</em>)'),
+            ('Fotos: retrato, Fulano; galerias, Alberto Andrich; Brejões, filme', 'Fotos: retrato, Fulano; galerias, Alberto Andrich / WAS; Brejões, filme'),
+            ('Foto: Arthur Simões.', 'Foto: Arthur Simões / WAS.'), ('Photo : Igor Bely.', 'Photo : Igor Bely / WAS.'),
+            ('Photos: Alberto Andrich, Alexandre Socci and Igor Bely.', 'Photos: Alberto Andrich, Alexandre Socci and Igor Bely / WAS.'), ('Photo: Alberto Andrich, March 2013.', 'Photo: Alberto Andrich / WAS, March 2013.')]: self.muda(a, b)
+        self.muda('Alexandre Socci', 'Alexandre Socci / WAS', cru=True)
     def test_nao_mexe(self):
         for a, c in [('Foto: Alexandre Socci/WAS.', 'ja-tem'), ('Foto: Alberto Andrich / WAS, 2013.', 'ja-tem'), ('Foto: Alberto Andrich / World Adventure Society.', 'ja-tem'),
             ('Foto: Alberto Andrich (acervo WAS).', 'ja-tem-outra-forma'), ('Foto: Alexandre Socci / Rota Polar.', 'outra-entidade'),
@@ -35,10 +35,10 @@ class Regra(unittest.TestCase):
         for a in ['Foto: Beto Pandiani.', 'Foto: Valter Patriani.', "<img alt='Foto: Alberto Andrich.'>", '<script type="application/ld+json">{"creditText":"Foto: Alberto Andrich"}</script>',
                   '<div data-mm=\'{"pt": "Foto: Alberto Andrich"}\'></div>']: self.assertEqual(aplica(a), (a, []))
     def test_opcoes(self):
-        self.muda('Foto: Alberto Andrich / WAS, 2013.', 'Foto: Alberto Andrich/WAS, 2013.', padronizar=True)
-        self.muda('Photo&nbsp;: Alberto Andrich / World Adventure Society.', 'Photo&nbsp;: Alberto Andrich/WAS.', padronizar=True)
-        self.muda('Foto: Alexandre Socci / Rota Polar.', 'Foto: Alexandre Socci/WAS / Rota Polar.', outra=True)
-        self.muda('Fotos: Igor Bely / Rota Polar; retrato', 'Fotos: Igor Bely/WAS / Rota Polar; retrato', outra=True)
+        self.muda('Foto: Alberto Andrich/WAS, 2013.', 'Foto: Alberto Andrich / WAS, 2013.', padronizar=True)
+        self.muda('Photo&nbsp;: Alberto Andrich / World Adventure Society.', 'Photo&nbsp;: Alberto Andrich / WAS.', padronizar=True)
+        self.muda('Foto: Alexandre Socci / Rota Polar.', 'Foto: Alexandre Socci / WAS / Rota Polar.', outra=True)
+        self.muda('Fotos: Igor Bely / Rota Polar; retrato', 'Fotos: Igor Bely / WAS / Rota Polar; retrato', outra=True)
     def test_nome_em_campo_fora(self):
         self.assertEqual(P.trata({'name': 'Foto: Alberto Andrich', 'autor-es': 'Roy Rudnick'}), ({}, []))
 
@@ -78,7 +78,7 @@ class ApiFalsa(unittest.TestCase):
     def test_teste_nao_grava(self): P.main('teste'); self.assertEqual(self.patches, 0)
     def test_grava_e_desfaz(self):
         self.mexe = ('tres', 'f'); P.main('gravar'); self.assertEqual(self.patches, 7)  # 8 trocas, 1 pulada porque mudou no meio
-        self.assertEqual(self.db['um', 'e']['corpo'], '<p>Foto: Alexandre Socci/WAS.</p>'); self.assertEqual(self.db['dois', 'p']['corpo'], '<p>Foto: Beto Pandiani.</p>')
+        self.assertEqual(self.db['um', 'e']['corpo'], '<p>Foto: Alexandre Socci / WAS.</p>'); self.assertEqual(self.db['dois', 'p']['corpo'], '<p>Foto: Beto Pandiani.</p>')
         self.assertEqual(self.db['tres', 'f']['corpo'], 'outra pessoa editou')
         pasta = 'backup-webflow/' + os.listdir('backup-webflow')[0]; P.desfazer(pasta)
         self.assertEqual(json.dumps(self.db['um', 'p']), self.orig); self.assertEqual(self.db['tres', 'f']['corpo'], 'outra pessoa editou')
