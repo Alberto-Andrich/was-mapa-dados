@@ -1,5 +1,5 @@
 D={
-'slug':'harrison-okene','id':'PENDENTE',
+'slug':'harrison-okene','id':'6b2cf48b2b71b21212fe4143',
 'nome':{'pt':'Harrison Okene','en':'Harrison Okene','es':'Harrison Okene','fr':'Harrison Okene'},
 'onde':{'pt':'Nigéria','en':'Nigeria','es':'Nigeria','fr':'Nigeria'},
 'quando':{'pt':'2013','en':'2013','es':'2013','fr':'2013'},
@@ -13,7 +13,7 @@ D={
 'en':'The story of the cook who survived 30 metres down in the tugboat Jascon-4, of the eleven crewmates who died and of the divers who found him.',
 'es':'La historia del cocinero que sobrevivió a 30 metros de fondo en el remolcador Jascon-4, de los once compañeros que murieron y de los buzos que lo hallaron.',
 'fr':'L’histoire du cuisinier qui a survécu à 30 mètres de fond dans le remorqueur Jascon-4, des onze collègues morts et des plongeurs qui l’ont trouvé.'},
-'foto':{'chave':'PENDENTE','arquivo':'The Niger delta.jpg','w':1600,
+'foto':{'chave':'The_Niger_delta-51b86c60','arquivo':'The Niger delta.jpg','w':1600,
 'alt':{'pt':'Imagem de satélite do delta do rio Níger, na Nigéria, em forma de leque, com o Atlântico embaixo','en':'Satellite image of the fan-shaped Niger River delta, in Nigeria, with the Atlantic below','es':'Imagen de satélite del delta del río Níger, en Nigeria, en forma de abanico, con el Atlántico abajo','fr':'Image satellite du delta du Niger, au Nigeria, en forme d’éventail, avec l’Atlantique en bas'},
 'leg':{'pt':'O delta do rio Níger, na Nigéria, em 2007. O rebocador afundou no mar em frente, perto de Escravos. Imagem: ESA, CC BY-SA 3.0 IGO, via','en':'The Niger River delta, in Nigeria, in 2007. The tugboat sank in the sea off this coast, near Escravos. Image: ESA, CC BY-SA 3.0 IGO, via','es':'El delta del río Níger, en Nigeria, en 2007. El remolcador se hundió en el mar de enfrente, cerca de Escravos. Imagen: ESA, CC BY-SA 3.0 IGO, vía','fr':'Le delta du Niger, au Nigeria, en 2007. Le remorqueur a coulé au large de cette côte, près d’Escravos. Image : ESA, CC BY-SA 3.0 IGO, via'}},
 'lead':{

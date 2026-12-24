@@ -1,5 +1,5 @@
 D={
-'slug':'maurice-and-maralyn-bailey','id':'PENDENTE',
+'slug':'maurice-and-maralyn-bailey','id':'6b2cf48b2b71b21212fe413e',
 'nome':{'pt':'Maurice e Maralyn Bailey','en':'Maurice and Maralyn Bailey','es':'Maurice y Maralyn Bailey','fr':'Maurice et Maralyn Bailey'},
 'onde':{'pt':'Oceano Pacífico','en':'Pacific Ocean','es':'Océano Pacífico','fr':'Océan Pacifique'},
 'quando':{'pt':'1973','en':'1973','es':'1973','fr':'1973'},
@@ -13,7 +13,7 @@ D={
 'en':'The story of the Baileys, who drifted for 118 days in the Pacific in 1973, and of how Maralyn kept them both alive. With sources and disagreements.',
 'es':'La historia de los Bailey, que pasaron 118 días a la deriva en el Pacífico en 1973, y de cómo Maralyn mantuvo vivos a los dos. Con fuentes.',
 'fr':'L’histoire des Bailey, 118 jours à la dérive dans le Pacifique en 1973, et de la façon dont Maralyn les a maintenus en vie. Avec sources.'},
-'foto':{'chave':'PENDENTE','arquivo':'ISS-38 Galapagos Islands.jpg','w':1600,
+'foto':{'chave':'ISS-38_Galapagos_Islands-e8eaedd6','arquivo':'ISS-38 Galapagos Islands.jpg','w':1600,
 'alt':{'pt':'As ilhas Galápagos vistas do espaço, cercadas pelo Pacífico','en':'The Galápagos Islands seen from space, surrounded by the Pacific','es':'Las islas Galápagos vistas desde el espacio, rodeadas por el Pacífico','fr':'Les îles Galápagos vues de l’espace, entourées par le Pacifique'},
 'leg':{'pt':'As ilhas Galápagos vistas da Estação Espacial Internacional. O casal ia para lá quando o barco afundou. Imagem: NASA, domínio público, via','en':'The Galápagos Islands seen from the International Space Station. The couple were on their way there when the boat sank. Image: NASA, public domain, via','es':'Las islas Galápagos vistas desde la Estación Espacial Internacional. El matrimonio iba hacia allí cuando se hundió el barco. Imagen: NASA, dominio público, vía','fr':'Les îles Galápagos vues de la Station spatiale internationale. Le couple s’y rendait quand le bateau a coulé. Image : NASA, domaine public, via'}},
 'lead':{
