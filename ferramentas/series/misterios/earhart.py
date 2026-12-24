@@ -2,7 +2,7 @@
 # Foto: "Amelia Earhart - GPN-2002-000211.jpg", Smithsonian Institution, catalogada pela NASA (GPN-2002-000211, SI-A-45874), domínio público, 2991 x 2367.
 # Página do Commons lida pelo índice da busca (a abertura direta falhou). A imagem não foi vista: olhar antes de publicar e ajustar o alt.
 D={
-'slug':'amelia-earhart-fred-noonan-1937','id':'PENDENTE','selo':'aberto',
+'slug':'amelia-earhart-fred-noonan-1937','id':'6b2cfc270798be12ee787d88','selo':'aberto',
 'nome':{'pt':'Amelia Earhart e Fred Noonan: onde caiu o Electra?','en':'Amelia Earhart and Fred Noonan: Where Did the Electra Go Down?','es':'Amelia Earhart y Fred Noonan: ¿dónde cayó el Electra?','fr':'Amelia Earhart et Fred Noonan : où est tombé l’Electra ?'},
 'onde':{'pt':'Pacífico, perto da ilha Howland','en':'Pacific, near Howland Island','es':'Pacífico, cerca de la isla Howland','fr':'Pacifique, près de l’île Howland'},
 'quando':{'pt':'2 de julho de 1937','en':'2 July 1937','es':'2 de julio de 1937','fr':'2 juillet 1937'},
@@ -16,7 +16,7 @@ D={
 'en':'The last messages, the Nikumaroro bones, the 2024 sonar image and the 2026 Taraia Object: what was announced and what was confirmed.',
 'es':'Los últimos mensajes, los huesos de Nikumaroro, el sonar de 2024 y el objeto Taraia de 2026: qué se anunció y qué se confirmó.',
 'fr':'Les derniers messages, les os de Nikumaroro, le sonar de 2024 et l’objet Taraia de 2026 : ce qui fut annoncé, ce qui est confirmé.'},
-'foto':{'chave':'PENDENTE','arquivo':'Amelia Earhart - GPN-2002-000211.jpg',
+'foto':{'chave':'Amelia_Earhart_-_GPN-2002-000211-13b156eb','arquivo':'Amelia Earhart - GPN-2002-000211.jpg',
 'alt':{'pt':'Amelia Earhart de pé diante do Lockheed Electra, o avião em que desapareceu em julho de 1937','en':'Amelia Earhart standing in front of the Lockheed Electra, the aircraft in which she disappeared in July 1937','es':'Amelia Earhart de pie delante del Lockheed Electra, el avión en el que desapareció en julio de 1937','fr':'Amelia Earhart debout devant le Lockheed Electra, l’avion dans lequel elle disparut en juillet 1937'},
 'leg':{'pt':'Amelia Earhart e o Lockheed Electra. Foto: Smithsonian Institution / NASA, domínio público, via','en':'Amelia Earhart and the Lockheed Electra. Photo: Smithsonian Institution / NASA, public domain, via','es':'Amelia Earhart y el Lockheed Electra. Foto: Smithsonian Institution / NASA, dominio público, vía','fr':'Amelia Earhart et le Lockheed Electra. Photo : Smithsonian Institution / NASA, domaine public, via'}},
 'lead':{
@@ -27,7 +27,7 @@ D={
 'corpo':{
 'pt':[
 ('h','O que se sabe'),
-('p','<a href="/explorers/amelia-earhart" class="dw-link">Amelia Earhart</a> tentava dar a volta ao mundo. Com ela ia Fred Noonan, navegador que tinha ajudado a traçar rotas aéreas do Pacífico. Já tinham voado cerca de 35 mil quilômetros. Saíram de Lae, na Nova Guiné, rumo a Howland, uma ilha de uns 4 quilômetros de comprimento, onde iam abastecer.'),
+('p','<a href="/explorers/amelia-earhart" class="dw-link">Amelia Earhart</a> tentava dar a volta ao mundo. Com ela ia Fred Noonan, navegador que tinha ajudado a traçar rotas aéreas do Pacífico. Já tinham voado cerca de 35 mil quilômetros. Saíram de Lae, na Nova Guiné, rumo a Howland, uma ilha de 2 a 3 quilômetros de comprimento, onde iam abastecer.'),
 ('p','Às 8h43, ela disse que voava sobre a linha 157-337, para norte e para sul. Era uma linha de posição, sem ponto de referência. Depois, silêncio.'),
 ('p','Para o Smithsonian, vários problemas se somaram: vento contra, nuvens, planejamento fraco, pouco treino com o rádio de bordo. Nenhum dos dois dominava o código Morse. A Marinha e a Guarda Costeira americanas procuraram até 18 de julho, em cerca de 650 mil km². Não acharam nada.'),
 ('h','O que se supõe'),
@@ -42,7 +42,7 @@ D={
 ('p','Quase sempre se fala só dela. Eram dois. Noonan tinha 44 anos e havia se casado com Mary Beatrice em março daquele ano. Ela também ficou à espera. O mesmo oceano guarda o <a href="/unsolved-mysteries/varig-flight-967" class="dw-link">voo Varig 967</a>.')],
 'en':[
 ('h','What is known'),
-('p','<a href="/explorers/amelia-earhart" class="dw-link">Amelia Earhart</a> was trying to fly around the world. With her was Fred Noonan, a navigator who had helped chart air routes across the Pacific. They had already covered about 35,000 kilometres. They left Lae, in New Guinea, for Howland, an island some 4 kilometres long, where they were to refuel.'),
+('p','<a href="/explorers/amelia-earhart" class="dw-link">Amelia Earhart</a> was trying to fly around the world. With her was Fred Noonan, a navigator who had helped chart air routes across the Pacific. They had already covered about 35,000 kilometres. They left Lae, in New Guinea, for Howland, an island 2 to 3 kilometres long, where they were to refuel.'),
 ('p','At 8:43 she said they were on the line 157-337, running north and south. It was a line of position with no reference point. Then, silence.'),
 ('p','The Smithsonian sees several problems adding up: headwinds, cloud, poor planning, too little training on the aircraft’s radio. Neither of them had mastered Morse code. The US Navy and Coast Guard searched until 18 July, over about 650,000 square kilometres. They found nothing.'),
 ('h','What is guessed'),
@@ -57,7 +57,7 @@ D={
 ('p','People mostly speak only of her. There were two of them. Noonan was 44 and had married Mary Beatrice that March. She was left waiting too. The same ocean holds <a href="/unsolved-mysteries/varig-flight-967" class="dw-link">Varig Flight 967</a>.')],
 'es':[
 ('h','Qué se sabe'),
-('p','<a href="/explorers/amelia-earhart" class="dw-link">Amelia Earhart</a> intentaba dar la vuelta al mundo. Con ella iba Fred Noonan, un navegante que había ayudado a trazar rutas aéreas del Pacífico. Ya habían volado unos 35.000 kilómetros. Salieron de Lae, en Nueva Guinea, hacia Howland, una isla de unos 4 kilómetros de largo, donde iban a repostar.'),
+('p','<a href="/explorers/amelia-earhart" class="dw-link">Amelia Earhart</a> intentaba dar la vuelta al mundo. Con ella iba Fred Noonan, un navegante que había ayudado a trazar rutas aéreas del Pacífico. Ya habían volado unos 35.000 kilómetros. Salieron de Lae, en Nueva Guinea, hacia Howland, una isla de 2 a 3 kilómetros de largo, donde iban a repostar.'),
 ('p','A las 8:43, ella dijo que volaban sobre la línea 157-337, hacia el norte y hacia el sur. Era una línea de posición, sin punto de referencia. Después, silencio.'),
 ('p','Para el Smithsonian se sumaron varios problemas: viento en contra, nubes, mala planificación y poco entrenamiento con la radio de a bordo. Ninguno de los dos dominaba el código Morse. La Marina y la Guardia Costera de Estados Unidos buscaron hasta el 18 de julio, en unos 650.000 km². No hallaron nada.'),
 ('h','Qué se supone'),
@@ -72,7 +72,7 @@ D={
 ('p','Casi siempre oyes hablar solo de ella. Eran dos. Noonan tenía 44 años y se había casado con Mary Beatrice en marzo de ese año. Ella también se quedó esperando. El mismo océano guarda el <a href="/unsolved-mysteries/varig-flight-967" class="dw-link">vuelo Varig 967</a>.')],
 'fr':[
 ('h','Ce que l’on sait'),
-('p','<a href="/explorers/amelia-earhart" class="dw-link">Amelia Earhart</a> tentait le tour du monde. Avec elle volait Fred Noonan, un navigateur qui avait aidé à tracer des routes aériennes du Pacifique. Ils avaient déjà parcouru environ 35 000 kilomètres. Ils quittèrent Lae, en Nouvelle-Guinée, pour Howland, une île d’environ 4 kilomètres de long, où ils devaient faire le plein.'),
+('p','<a href="/explorers/amelia-earhart" class="dw-link">Amelia Earhart</a> tentait le tour du monde. Avec elle volait Fred Noonan, un navigateur qui avait aidé à tracer des routes aériennes du Pacifique. Ils avaient déjà parcouru environ 35 000 kilomètres. Ils quittèrent Lae, en Nouvelle-Guinée, pour Howland, une île de 2 à 3 kilomètres de long, où ils devaient faire le plein.'),
 ('p','À 8 h 43, elle annonça qu’ils volaient sur la ligne 157-337, vers le nord et vers le sud. C’était une ligne de position, sans point de repère. Puis plus rien.'),
 ('p','Pour le Smithsonian, plusieurs problèmes se sont additionnés : vent contraire, nuages, préparation insuffisante, peu d’entraînement à la radio du bord. Aucun des deux ne maîtrisait le morse. La marine et les garde-côtes américains cherchèrent jusqu’au 18 juillet, sur environ 650 000 km². Ils ne trouvèrent rien.'),
 ('h','Ce que l’on suppose'),

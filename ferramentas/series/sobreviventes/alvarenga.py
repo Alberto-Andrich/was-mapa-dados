@@ -39,7 +39,7 @@ D={
 ('p','Só um dos dois voltou. Quase tudo o que se sabe da vida a bordo vem dele, em entrevistas e no livro <em>438 Days</em>, do jornalista Jonathan Franklin. O que tem apoio de fora é o começo, o fim e o caminho entre os dois.'),
 ('h','O que fica para quem viaja'),
 ('p','Olhe a previsão e os avisos da Marinha antes de sair, e não saia com tempo instável, nem para uma viagem curta. Leve mais de um meio de comunicação e uma radiobaliza registrada: o celular sozinho não basta. Alvarenga bebeu a própria urina quando faltou chuva. Os guias de sobrevivência mandam não fazer isso, porque desidrata mais.'),
-('p','Em terra, <a href="/trip-plan" class="dw-link">deixe o seu plano com alguém</a>, com a hora da volta, e guarde os <a href="/emergency-numbers" class="dw-link">telefones de emergência do lugar</a>. No Brasil, o resgate no mar atende no 185.')],
+('p','Em terra, <a href="/trip-plan" class="dw-link">deixe o seu plano com alguém</a>, com a hora da volta, e guarde os <a href="/emergency-numbers" class="dw-link">telefones de emergência do lugar</a>. No Brasil, o resgate no mar atende no 185. A bordo, longe do sinal de celular, peça socorro pelo canal 16 do rádio VHF.')],
 'en':[
 ('h','What went wrong'),
 ('p','A storm filled the boat with water, and the engine stopped. The two of them bailed without rest. Alvarenga called for help on the radio before he lost contact. To save the boat he cut the fishing line and lost gear and fish. The wind blew offshore for about five days.'),
@@ -57,7 +57,7 @@ D={
 ('p','Only one of the two came back. Almost everything we know about life on board comes from him, in interviews and in the book <em>438 Days</em>, by the journalist Jonathan Franklin. What has outside support is the beginning, the end and the path between them.'),
 ('h','What it leaves for travellers'),
 ('p','Check the forecast and the marine warnings before you go, and do not go out in unsettled weather, not even for a short trip. Carry more than one way to call for help and a registered emergency beacon: a mobile phone alone is not enough. Alvarenga drank his own urine when there was no rain. Survival guides say not to do this, because it dehydrates you more.'),
-('p','On land, <a href="/trip-plan" class="dw-link">leave your plan with someone</a>, with the time you will be back, and keep the <a href="/emergency-numbers" class="dw-link">local emergency numbers</a>. In Brazil, sea rescue answers on 185.')],
+('p','On land, <a href="/trip-plan" class="dw-link">leave your plan with someone</a>, with the time you will be back, and keep the <a href="/emergency-numbers" class="dw-link">local emergency numbers</a>. In Brazil, sea rescue answers on 185. On board, out of mobile range, call for help on VHF radio channel 16.')],
 'es':[
 ('h','Qué salió mal'),
 ('p','Un temporal llenó la barca de agua y el motor se paró. Los dos achicaban sin descanso. Alvarenga pidió ayuda por radio antes de perder el contacto. Para salvar la barca, cortó el palangre y perdió equipo y pescado. El viento sopló mar adentro durante unos cinco días.'),
@@ -75,7 +75,7 @@ D={
 ('p','Solo uno de los dos volvió. Casi todo lo que se sabe de la vida a bordo viene de él, en entrevistas y en el libro <em>438 Days</em>, del periodista Jonathan Franklin. Lo que tiene apoyo externo es el principio, el final y el camino entre los dos.'),
 ('h','Qué te deja si viajas'),
 ('p','Mira el pronóstico y los avisos marítimos antes de salir, y no salgas con tiempo inestable, ni para un viaje corto. Lleva más de un medio de comunicación y una radiobaliza registrada: el móvil solo no basta. Alvarenga bebió su propia orina cuando faltó la lluvia. Las guías de supervivencia dicen que no lo hagas, porque deshidrata más.'),
-('p','En tierra, <a href="/trip-plan" class="dw-link">deja tu plan a alguien</a>, con la hora de regreso, y guarda los <a href="/emergency-numbers" class="dw-link">teléfonos de emergencia del lugar</a>. En Brasil, el rescate en el mar atiende en el 185.')],
+('p','En tierra, <a href="/trip-plan" class="dw-link">deja tu plan a alguien</a>, con la hora de regreso, y guarda los <a href="/emergency-numbers" class="dw-link">teléfonos de emergencia del lugar</a>. En Brasil, el rescate en el mar atiende en el 185. A bordo, sin cobertura de móvil, pide socorro por el canal 16 de la radio VHF.')],
 'fr':[
 ('h','Ce qui a mal tourné'),
 ('p','Une tempête remplit le bateau d’eau et le moteur s’arrêta. Tous deux écopaient sans repos. Alvarenga appela à l’aide par radio avant de perdre le contact. Pour sauver le bateau, il coupa la ligne de pêche et perdit du matériel et du poisson. Le vent souffla vers le large pendant environ cinq jours.'),
@@ -93,5 +93,5 @@ D={
 ('p','Un seul des deux est revenu. Presque tout ce que l’on sait de la vie à bord vient de lui, dans des entretiens et dans le livre <em>438 Days</em>, du journaliste Jonathan Franklin. Ce qui est appuyé de l’extérieur, c’est le début, la fin et le trajet entre les deux.'),
 ('h','Ce qu’il en reste pour les voyageurs'),
 ('p','Regardez la météo et les avis aux navigateurs avant de partir, et ne sortez pas par temps instable, même pour une courte sortie. Emportez plus d’un moyen d’appeler et une balise de détresse enregistrée : le téléphone seul ne suffit pas. Alvarenga a bu sa propre urine quand la pluie manquait. Les guides de survie le déconseillent, car cela déshydrate davantage.'),
-('p','À terre, <a href="/trip-plan" class="dw-link">laissez votre plan à quelqu’un</a>, avec l’heure du retour, et gardez les <a href="/emergency-numbers" class="dw-link">numéros d’urgence du lieu</a>. Au Brésil, le secours en mer répond au 185.')]},
+('p','À terre, <a href="/trip-plan" class="dw-link">laissez votre plan à quelqu’un</a>, avec l’heure du retour, et gardez les <a href="/emergency-numbers" class="dw-link">numéros d’urgence du lieu</a>. Au Brésil, le secours en mer répond au 185. À bord, hors de portée du téléphone, appelez à l’aide sur le canal 16 de la radio VHF.')]},
 'fontes':[('University of Hawaiʻi at Mānoa (2014)','https://manoa.hawaii.edu/news/article.php?aId=6291'),('Jonathan Franklin, 438 Days (Reader’s Digest)','https://www.rd.com/article/man-stranded-sea-438-days/'),('NBC News (2014)','https://www.nbcnews.com/storyline/marshall-islands-castaway/castaway-goes-mexico-deliver-dead-friends-last-words-n53401'),('Al Jazeera (2014)','https://www.aljazeera.com/news/2014/2/16/castaways-arrival-surprised-islanders'),('UPI (2015)','https://www.upi.com/Top_News/World-News/2015/12/16/Longest-surviving-castaway-sued-for-1M-over-cannibalism-accusations/2181450282583/'),('Sobrasa (2023)','https://sobrasa.org/wp-content/uploads/2024/05/NAUFRAGIO-RECOMENDACAO.pdf')]}

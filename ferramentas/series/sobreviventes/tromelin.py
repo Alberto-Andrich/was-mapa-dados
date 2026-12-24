@@ -8,7 +8,7 @@ D={
 'en':'In 1761 a French ship was wrecked on a sandy islet with enslaved Malagasy people on board. The crew left and promised to return. Between 60 and 80 people stayed behind. Rescue came 15 years later, for seven women and a baby.',
 'es':'En 1761, un barco francés naufragó en un islote de arena con malgaches esclavizados a bordo. La tripulación se fue y prometió volver. Quedaron entre 60 y 80 personas. El rescate llegó 15 años después, para siete mujeres y un bebé.',
 'fr':'En 1761, un navire français fait naufrage sur un îlot de sable avec des Malgaches réduits en esclavage à son bord. L’équipage part et promet de revenir. De 60 à 80 personnes restent. Le secours arrive 15 ans plus tard, pour sept femmes et un bébé.'},
-'seo_t':{'pt':'Tromelin: os escravizados abandonados numa ilha | WAS','en':'Tromelin: the enslaved people left on an island | WAS','es':'Tromelin: los esclavizados abandonados en una isla | WAS','fr':'Tromelin : les esclaves abandonnés sur une île | WAS'},
+'seo_t':{'pt':'Tromelin: os escravizados abandonados numa ilha | WAS','en':'Tromelin: the enslaved people left on an island | WAS','es':'Tromelin: los esclavizados abandonados en una isla | WAS','fr':'Tromelin : les captifs abandonnés sur une île | WAS'},
 'seo_d':{'pt':'A história dos malgaxes escravizados que viveram 15 anos na ilha Tromelin, contada pelo que os arqueólogos franceses acharam nas casas deles.',
 'en':'The story of the enslaved Malagasy people who lived for 15 years on Tromelin island, told through what archaeologists found in their houses.',
 'es':'La historia de los malgaches esclavizados que vivieron 15 años en la isla Tromelin, contada por lo que los arqueólogos hallaron en sus casas.',
@@ -76,7 +76,7 @@ D={
 'fr':[
 ('h','Ce qu’on leur a fait'),
 ('p','L’<em>Utile</em> était un navire de la Compagnie française des Indes. Son capitaine, Jean de Lafargue, acheta environ 160 personnes à Foulepointe, à Madagascar, pour les vendre comme esclaves. Le gouverneur de l’actuelle île Maurice avait interdit ce commerce.'),
-('p','Dans la nuit du 31 juillet 1761, le navire heurta un récif. Les captifs étaient enfermés dans la cale. Environ 70 d’entre eux se noyèrent. Dans l’équipage, 18 hommes périrent aussi.'),
+('p','Dans la nuit du 31 juillet 1761, le navire heurta un récif. Les captifs étaient enfermés dans la cale. Environ 70 d’entre eux se noyèrent. Dans l’équipage, environ 18 hommes périrent aussi.'),
 ('p','Le lendemain matin, il y avait sur l’île environ 120 hommes d’équipage et, selon le compte le plus élevé, 88 Malgaches. On dressa deux camps séparés. Huit captifs moururent de soif dès le début, parce qu’on ne leur donna pas d’eau.'),
 ('p','En moins de deux mois, un bateau fut construit avec les restes du navire. Le 27 septembre, l’équipage partit à son bord. Les Malgaches restèrent, avec trois mois de vivres et la promesse d’un secours rapide. Le premier officier, Barthélémy Castellan du Vernet, réclama ce secours pendant des années. Le gouverneur, Antoine-Marie Desforges-Boucher, refusa plusieurs fois.'),
 ('h','Ce qu’ils ont construit'),
