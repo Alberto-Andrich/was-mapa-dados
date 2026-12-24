@@ -277,3 +277,8 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 ## IDEIA: CARDS DO MAPA (Alberto, 24/12/2026, 16h44) — "Não faça nada ainda, só me responda"
 - Foto do card está panorâmica demais. Destinos: 2 fotos lado a lado, ou carrossel com o dedo. Exploradores: foto dividindo espaço com ficha (nome, cidade e país de nascimento, anos de nascimento e morte, idade, local da morte e o grande feito).
 - Respondi a favor: foto em pé à esquerda, ficha à direita, feito embaixo; começar pelos exploradores. AGUARDA O SIM.
+
+## IDEIA: LUGARES DA VIDA E TESES NO MAPA (Alberto, 24/12/2026, 16h47)
+- O explorador deve aparecer também nos lugares relevantes por onde passou (ex.: Colombo na Espanhola).
+- "Onde existir um caminho alternativo, uma sombra de dúvida, eu acho que a gente tem que abordar", com aviso de que é tese, teoria ou suspeita. Ex.: Colombo português (Salvador Fernandes Zarco).
+- Respondi a favor: lugares da vida só ao tocar no explorador; no lugar, "quem passou por aqui"; tese com ponto tracejado e "?", card com o que diz a tese, o que diz a maioria e as fontes dos dois lados; nunca boato. AGUARDA O SIM para começar por Colombo.
