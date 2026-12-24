@@ -31,9 +31,9 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 73 | Média | 24/12 00h10 | Tom e tamanho da primeira história dos Sobreviventes, "Os seis de ʻAta" (/survivors/six-tongans-ata-island) | Dizer se está bom |
 | 74 | **Alta** | 24/12 07h39 | Abertura em 31/12: mostrar ao Google primeiro só os guias já relidos por uma pessoa e liberar os outros aos poucos (recomendado) | Sim ou não |
 | 75 | **Alta** | 24/12 07h39 | Quem do Conselho Editorial pode reler guias (5 por semana cada um já ajuda). O Claude prepara a ficha de leitura | Nomes |
-| 76 | Média | 24/12 07h55 | Página "Como fazemos": como a WAS pesquisa, usa IA, confere e corrige. Ajuda o leitor e o Google a confiar | Sim ou não |
-| 77 | Média | 24/12 07h55 | 158 fichas de /staff sem descrição: tirar da busca do Google (continuam no site) | Sim ou não |
-| 78 | Média | 24/12 07h55 | Perguntar ao suporte do Webflow se as línguas contam no limite de 20.000 itens do CMS (o texto da pergunta, em inglês, o Claude prepara) | Mandar a pergunta |
+| 76 | Média | 24/12 07h45 | Página "Como fazemos": como a WAS pesquisa, usa IA, confere e corrige. Ajuda o leitor e o Google a confiar | Sim ou não |
+| 77 | Média | 24/12 07h45 | 158 fichas de /staff sem descrição: tirar da busca do Google (continuam no site) | Sim ou não |
+| 78 | Média | 24/12 07h45 | Perguntar ao suporte do Webflow se as línguas contam no limite de 20.000 itens do CMS (o texto da pergunta, em inglês, o Claude prepara) | Mandar a pergunta |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 
