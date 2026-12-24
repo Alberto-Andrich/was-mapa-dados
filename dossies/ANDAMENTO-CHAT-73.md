@@ -92,3 +92,10 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - Lote 8: 20 destinos publicados (e213 a e224 e e229 a e236), os 20 endereços respondem 200; amostras Luxor (escuro) e Ilha Grande EN (claro). Home com destinos-atlas-1.0.29.js. Faltam e225 a e228 e e237: publicar juntos (e226, e227 e e237 já entregues). Usar /home/claude/g73/lote8.py (cópia de lote7.py) com os números como argumento.
 - Coluna "Aventuras Culturais": nome novo na matéria de Marrakech (só existe em português). Série "11 países em 31 dias", início de 2014: tudo em PENDENTES-ALBERTO.md.
 - Índice da busca: rodar depois dos 5 que faltam.
+
+## 23/12, 21h21 a 22h25
+- NO AR: Para onde ir (/when-to-go), Calendário 2027 (/adventure-calendar, 40 eventos), Calculadoras (/adventure-calculators), 4 línguas. menu-3.52 (Serviços em 3 colunas + 1 sugestão), outros-servicos-1.0.10 em todas as páginas de serviço. Guia: ferramentas/servicos/LEIA-quando-calendario-calculadoras.md.
+- ERRO e correção: publiquei o menu 3.52 antes de o Worker terminar (a compilação levou 9 minutos); o espelho ficou sem menu das 21h58 às 22h06. Agora: `ferramentas/cms/espera-worker.sh` tem de dizer PRONTO antes de qualquer publicação.
+- Recebido: ChatGPT lote 3 parte 1 (7 rotas do Pacífico); Gemini etapa 3 (8 itens). Prompts seguintes dados na tela.
+- Séries: dossies/series/LEIA-sobreviventes-e-misterios.md.
+- Conta 2: até e258. FALTA: processar o lote e238 em diante e comparar servico-listas.md com as listas no ar.
