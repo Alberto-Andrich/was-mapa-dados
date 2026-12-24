@@ -235,3 +235,4 @@ Partes A (`servico-plano.md`), B (`servico-listas.md`) e C (e238 a e262) entregu
 - e269 Cartagena das Índias, 24/12/2026 00h02: Febre amarela para quem vem do Brasil: as fontes divergem, e o guia manda levar o certificado. O e174 afirma a exigência sem ressalva. Preço do castelo muda em 15/01/2027.
 - e270 Choquequirao, 24/12/2026 00h02: Os EUA mandam não ir a Abancay e a Vilcabamba; Cachora, início da trilha, fica na província de Abancay. Nenhum aviso cita Choquequirao: usei o modelo comum, com o aviso no resumo. Sem confirmar: se fecha em 2027.
 - e271 Tiwanaku, 24/12/2026 00h10: Reabrir em janeiro de 2027: o governo pode pedir novo estado de exceção, e o aviso britânico de 02/12 ainda fala na greve. Sem confirmar: tarifa de 2027, trem turístico e hora de fechar (16h ou 17h).
+- e272 Cueva de las Manos, 24/12/2026 00h10: Sem confirmar: tarifa de 2027 e abertura em feriados. O endereço cuevadelasmanos.org hoje é um blog alheio com apostas: não apontar para lá.
