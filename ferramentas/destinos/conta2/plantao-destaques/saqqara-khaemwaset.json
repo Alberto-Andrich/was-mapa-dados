@@ -1,0 +1,423 @@
+{
+ "id": "destaque-2026-12-24-saqqara-khaemwaset",
+ "slug": "saqqara-khaemwaset-isetnofret",
+ "secao": "plantao",
+ "formato": "destaque-da-semana",
+ "cat": "terra",
+ "data": "2026-12-24",
+ "atualizado": "2026-12-24",
+ "etiqueta": {
+  "pt": "Plantão WAS · Destaque da Semana",
+  "en": "WAS Newswire · Story of the Week",
+  "es": "Plantão WAS · Destacado de la semana",
+  "fr": "Fil WAS · Le sujet de la semaine"
+ },
+ "assunto": {
+  "pt": "Arqueologia e história",
+  "en": "Archaeology and history",
+  "es": "Arqueología e historia",
+  "fr": "Archéologie et histoire"
+ },
+ "titulo": {
+  "pt": "Egito anuncia três sarcófagos ligados ao príncipe que restaurou pirâmides",
+  "en": "Egypt unveils three sarcophagi linked to the prince who restored pyramids",
+  "es": "Egipto anuncia tres sarcófagos ligados al príncipe que restauró pirámides",
+  "fr": "L’Égypte dévoile trois sarcophages liés au prince qui restaura des pyramides"
+ },
+ "linha_fina": {
+  "pt": "Um poço de 11 metros em Saqqara guardava os nomes de Khaemwaset, filho de Ramsés II, e da rainha Isetnofret. Especialistas já discutem de quem era cada peça, e se aquele era o túmulo original.",
+  "en": "An 11-metre shaft at Saqqara held the names of Khaemwaset, son of Ramses II, and Queen Isetnofret. Experts are already debating who owned each piece, and whether this was the original tomb.",
+  "es": "Un pozo de 11 metros en Saqqara guardaba los nombres de Khaemwaset, hijo de Ramsés II, y de la reina Isetnofret. Los especialistas ya discuten de quién era cada pieza y si aquella era la tumba original.",
+  "fr": "Un puits de 11 mètres à Saqqarah gardait les noms de Khâemouaset, fils de Ramsès II, et de la reine Isetnofret. Les spécialistes se demandent déjà à qui était chaque pièce, et si c’était bien la tombe d’origine."
+ },
+ "abertura": {
+  "pt": [
+   "No sul de Saqqara, a grande necrópole perto do Cairo, um poço de 11 metros leva a duas câmaras. Nelas, arqueólogos egípcios acharam três sarcófagos de cerca de 3.200 anos. Segundo o governo, um traz o nome da rainha Isetnofret I, mulher de Ramsés II. Os outros dois trazem o nome do filho deles, Khaemwaset, que mandou gravar inscrições em pirâmides quando elas já eram antigas. O anúncio foi feito em 21 de dezembro de 2026, com o primeiro-ministro Mostafa Madbouly."
+  ],
+  "en": [
+   "In southern Saqqara, the great necropolis near Cairo, an 11-metre shaft leads to two chambers. In them, Egyptian archaeologists found three sarcophagi about 3,200 years old. According to the government, one bears the name of Queen Isetnofret I, wife of Ramses II. The other two bear the name of their son, Khaemwaset, who had inscriptions carved on pyramids that were already ancient in his day. The find was announced on 21 December 2026, with Prime Minister Mostafa Madbouly present."
+  ],
+  "es": [
+   "En el sur de Saqqara, la gran necrópolis cercana a El Cairo, un pozo de 11 metros lleva a dos cámaras. En ellas, arqueólogos egipcios hallaron tres sarcófagos de unos 3.200 años. Según el Gobierno, uno lleva el nombre de la reina Isetnofret I, esposa de Ramsés II. Los otros dos llevan el nombre del hijo de ambos, Khaemwaset, que hizo grabar inscripciones en pirámides cuando ya eran antiguas. El anuncio se hizo el 21 de diciembre de 2026, con el primer ministro Mostafa Madbouly."
+  ],
+  "fr": [
+   "Dans le sud de Saqqarah, la grande nécropole proche du Caire, un puits de 11 mètres mène à deux chambres. Des archéologues égyptiens y ont trouvé trois sarcophages vieux d’environ 3 200 ans. Selon le gouvernement, l’un porte le nom de la reine Isetnofret Ire, épouse de Ramsès II. Les deux autres portent celui de leur fils, Khâemouaset, qui fit graver des inscriptions sur des pyramides déjà anciennes à son époque. L’annonce a eu lieu le 21 décembre 2026, en présence du Premier ministre Mostafa Madbouly."
+  ]
+ },
+ "secoes": [
+  {
+   "id": "poco",
+   "foto": 1,
+   "h2": {
+    "pt": "O que havia no fundo do poço",
+    "en": "What lay at the bottom of the shaft",
+    "es": "Qué había en el fondo del pozo",
+    "fr": "Ce qu’il y avait au fond du puits"
+   },
+   "ps": {
+    "pt": [
+     "A missão é do Conselho Supremo de Antiguidades com a Universidade Misr de Ciência e Tecnologia. A equipe de Adel El-Toukhy escava desde 2020 em Tabbet al-Geish, uma área bem menos explorada que a da Pirâmide de Degraus. O poço apareceu cerca de dois meses antes do anúncio.",
+     "Na primeira câmara, cheia de entulho, estavam dois sarcófagos de granito rosa: o da rainha e, a oeste dele, um atribuído a Khaemwaset. A segunda câmara estava lacrada. Dentro havia outro sarcófago de granito rosa, com o nome e os títulos do príncipe, vasos canópicos de alabastro, feitos para guardar os órgãos dos mortos, e amuletos de cornalina, turquesa e faiança.",
+     "A Associated Press cita ainda um sarcófago e “restos” em outro setor, sob a rampa. Não fica claro se é uma quarta peça ou uma das três, nem se os restos são humanos."
+    ],
+    "en": [
+     "The dig is run by the Supreme Council of Antiquities with Misr University for Science and Technology. Adel El-Toukhy’s team has been working since 2020 at Tabbet al-Geish, an area far less explored than the ground around the Step Pyramid. The shaft came to light about two months before the announcement.",
+     "The first chamber, full of rubble, held two pink granite sarcophagi: the queen’s and, to its west, one attributed to Khaemwaset. The second chamber was sealed. Inside were another pink granite sarcophagus, with the prince’s name and titles, alabaster canopic jars, made to hold the organs of the dead, and amulets of carnelian, turquoise and faience.",
+     "The Associated Press also mentions a sarcophagus and “remains” in another section, under the ramp. It is not clear whether this is a fourth piece or one of the three, or whether the remains are human."
+    ],
+    "es": [
+     "La misión es del Consejo Supremo de Antigüedades con la Universidad Misr de Ciencia y Tecnología. El equipo de Adel El-Toukhy excava desde 2020 en Tabbet al-Geish, una zona mucho menos explorada que la de la Pirámide Escalonada. El pozo apareció unos dos meses antes del anuncio.",
+     "En la primera cámara, llena de escombros, había dos sarcófagos de granito rosa: el de la reina y, al oeste, uno atribuido a Khaemwaset. La segunda cámara estaba sellada. Dentro había otro sarcófago de granito rosa, con el nombre y los títulos del príncipe, vasos canopos de alabastro, hechos para guardar los órganos de los muertos, y amuletos de cornalina, turquesa y fayenza.",
+     "Associated Press menciona además un sarcófago y “restos” en otro sector, bajo la rampa. No queda claro si es una cuarta pieza o una de las tres, ni si los restos son humanos."
+    ],
+    "fr": [
+     "La mission réunit le Conseil suprême des antiquités et l’université Misr pour la science et la technologie. L’équipe d’Adel El-Toukhy fouille depuis 2020 à Tabbet al-Geish, un secteur bien moins exploré que les abords de la pyramide à degrés. Le puits est apparu environ deux mois avant l’annonce.",
+     "La première chambre, pleine de gravats, abritait deux sarcophages de granit rose : celui de la reine et, à l’ouest, un autre attribué à Khâemouaset. La seconde chambre était scellée. Elle contenait un autre sarcophage de granit rose, au nom et aux titres du prince, des vases canopes en albâtre, faits pour garder les organes des morts, et des amulettes de cornaline, de turquoise et de faïence.",
+     "L’Associated Press signale aussi un sarcophage et des « restes » dans un autre secteur, sous la rampe. On ne sait pas s’il s’agit d’une quatrième pièce ou de l’une des trois, ni si ces restes sont humains."
+    ]
+   }
+  },
+  {
+   "id": "principe",
+   "foto": 0,
+   "h2": {
+    "pt": "O príncipe que pôs nomes nas pirâmides",
+    "en": "The prince who labelled the pyramids",
+    "es": "El príncipe que puso nombres a las pirámides",
+    "fr": "Le prince qui mit des noms sur les pyramides"
+   },
+   "ps": {
+    "pt": [
+     "Khaemwaset foi o quarto filho de Ramsés II, o faraó de [[Abu Simbel|/destinations/abu-simbel]]. Nunca reinou: morreu antes do pai. Foi sumo sacerdote do deus Ptah, em Mênfis, e fez obras no Serapeum, as galerias onde eram enterrados os touros sagrados de Ápis.",
+     "Também mandou gravar inscrições em monumentos com mais de mil anos, como as pirâmides de Djoser e de Unas, para lembrar de quem era cada um. Por isso é chamado de “primeiro egiptólogo”. O título é discutido. Para Campbell Price, egiptólogo da Universidade de Manchester, aquilo era também política e religião, e não restauração no sentido de hoje.",
+     "Onde ele foi enterrado é uma dúvida antiga. No século 19, o francês Auguste Mariette pensou ter achado o túmulo no Serapeum. O material era do enterro de um touro Ápis."
+    ],
+    "en": [
+     "Khaemwaset was the fourth son of Ramses II, the pharaoh of [[Abu Simbel|/destinations/abu-simbel]]. He never reigned: he died before his father. He was high priest of the god Ptah at Memphis and carried out works at the Serapeum, the galleries where the sacred Apis bulls were buried.",
+     "He also had inscriptions carved on monuments more than a thousand years old, such as the pyramids of Djoser and Unas, to recall who each belonged to. That is why he is called the “first Egyptologist”. The title is debated. For Campbell Price, an Egyptologist at the University of Manchester, this was also politics and religion, not restoration in today’s sense.",
+     "Where he was buried is an old question. In the 19th century, the Frenchman Auguste Mariette thought he had found the tomb in the Serapeum. The material came from the burial of an Apis bull."
+    ],
+    "es": [
+     "Khaemwaset fue el cuarto hijo de Ramsés II, el faraón de [[Abu Simbel|/destinations/abu-simbel]]. Nunca reinó: murió antes que su padre. Fue sumo sacerdote del dios Ptah, en Menfis, e hizo obras en el Serapeo, las galerías donde se enterraba a los toros sagrados de Apis.",
+     "También mandó grabar inscripciones en monumentos de más de mil años, como las pirámides de Zoser y de Unas, para recordar de quién era cada uno. Por eso se le llama “el primer egiptólogo”. El título se discute. Para Campbell Price, egiptólogo de la Universidad de Mánchester, aquello era también política y religión, no restauración en el sentido actual.",
+     "Dónde fue enterrado es una vieja incógnita. En el siglo XIX, el francés Auguste Mariette creyó haber hallado la tumba en el Serapeo. El material era del entierro de un toro Apis."
+    ],
+    "fr": [
+     "Khâemouaset était le quatrième fils de Ramsès II, le pharaon d’[[Abou Simbel|/destinations/abu-simbel]]. Il n’a jamais régné : il est mort avant son père. Grand prêtre du dieu Ptah à Memphis, il fit des travaux au Sérapéum, les galeries où l’on enterrait les taureaux sacrés Apis.",
+     "Il fit aussi graver des inscriptions sur des monuments vieux de plus de mille ans, comme les pyramides de Djéser et d’Ounas, pour rappeler à qui chacun appartenait. D’où son surnom de « premier égyptologue ». Le titre est discuté. Pour Campbell Price, égyptologue à l’université de Manchester, il s’agissait aussi de politique et de religion, et non de restauration au sens actuel.",
+     "Le lieu de sa sépulture est une vieille énigme. Au XIXe siècle, le Français Auguste Mariette crut avoir trouvé la tombe au Sérapéum. Le matériel provenait de l’enterrement d’un taureau Apis."
+    ]
+   }
+  },
+  {
+   "id": "duvidas",
+   "foto": 2,
+   "h2": {
+    "pt": "Túmulo ou esconderijo?",
+    "en": "Tomb or hiding place?",
+    "es": "¿Tumba o escondite?",
+    "fr": "Tombe ou cachette ?"
+   },
+   "ps": {
+    "pt": [
+     "O próprio chefe interino do Conselho de Antiguidades, Hisham El-Leithy, disse na televisão que o poço foi reusado como esconderijo de caixões, como outro famoso, em [[Luxor|/destinations/luxor-valley-of-the-kings]]. Segundo ele, mãe e filho podem ter sido enterrados antes em outro lugar. Peter Brand, da Universidade de Memphis, nos Estados Unidos, acha o túmulo pequeno e tosco. Para ele, é possível que o original tenha sido saqueado e os sarcófagos, levados para lá depois.",
+     "Os nomes também geram dúvida. Susanna Thomas, do Grande Museu Egípcio, lê em alguns vasos o nome de outro filho de Ramsés II, o príncipe Ramsés. Segundo ela, um dos sarcófagos parece ter sido doado a ele por Khaemwaset. O egiptólogo Mansour Boraik acha provável que seja desse irmão o sarcófago ao lado do da rainha. Para ele, o anúncio saiu antes de uma leitura cuidadosa das inscrições."
+    ],
+    "en": [
+     "The acting head of the Council of Antiquities himself, Hisham El-Leithy, said on television that the shaft was reused as a hiding place for coffins, like a famous one in [[Luxor|/destinations/luxor-valley-of-the-kings]]. In his view, mother and son may first have been buried elsewhere. Peter Brand, of the University of Memphis in the United States, finds the tomb small and crude. He thinks it possible that the original one was robbed and the sarcophagi were moved here later.",
+     "The names raise questions too. Susanna Thomas, of the Grand Egyptian Museum, reads on some of the jars the name of another son of Ramses II, Prince Ramses. One of the sarcophagi, she says, seems to have been donated to him by Khaemwaset. The Egyptologist Mansour Boraik thinks the sarcophagus beside the queen’s probably belongs to that brother. In his view, the announcement came before the inscriptions had been read carefully."
+    ],
+    "es": [
+     "El propio jefe interino del Consejo de Antigüedades, Hisham El-Leithy, dijo en televisión que el pozo se reutilizó como escondite de ataúdes, como otro famoso en [[Lúxor|/destinations/luxor-valley-of-the-kings]]. Según él, madre e hijo pudieron ser enterrados antes en otro lugar. A Peter Brand, de la Universidad de Memphis, en Estados Unidos, la tumba le parece pequeña y tosca. Cree posible que la original fuera saqueada y que los sarcófagos se llevaran allí después.",
+     "Los nombres también generan dudas. Susanna Thomas, del Gran Museo Egipcio, lee en algunos vasos el nombre de otro hijo de Ramsés II, el príncipe Ramsés. Según ella, uno de los sarcófagos parece haber sido donado a este por Khaemwaset. El egiptólogo Mansour Boraik cree probable que sea de ese hermano el sarcófago que está junto al de la reina. Para él, el anuncio llegó antes de una lectura cuidadosa de las inscripciones."
+    ],
+    "fr": [
+     "Le chef par intérim du Conseil des antiquités lui-même, Hisham El-Leithy, a dit à la télévision que le puits avait été réutilisé comme cachette de cercueils, à l’image d’une autre, célèbre, à [[Louxor|/destinations/luxor-valley-of-the-kings]]. Selon lui, la mère et le fils ont pu être enterrés ailleurs auparavant. Peter Brand, de l’université de Memphis, aux États-Unis, juge la tombe petite et grossière. Il estime possible que l’originale ait été pillée et que les sarcophages aient été déplacés ici plus tard.",
+     "Les noms posent aussi question. Susanna Thomas, du Grand Musée égyptien, lit sur certains vases le nom d’un autre fils de Ramsès II, le prince Ramsès. Selon elle, l’un des sarcophages semble lui avoir été offert par Khâemouaset. Pour l’égyptologue Mansour Boraik, le sarcophage voisin de celui de la reine est probablement celui de ce frère. À ses yeux, l’annonce est venue avant une lecture attentive des inscriptions."
+    ]
+   }
+  }
+ ],
+ "box": {
+  "h2": {
+   "pt": "O que a ciência ainda precisa confirmar",
+   "en": "What science still has to confirm",
+   "es": "Lo que la ciencia aún debe confirmar",
+   "fr": "Ce que la science doit encore confirmer"
+  },
+  "itens": {
+   "pt": [
+    "**Corpos.** O governo não disse se há restos mortais dentro dos três sarcófagos. Boraik afirma que os dois da primeira câmara estavam vazios. Ibrahem Badr, conservador da equipe, disse à Scientific American que os sarcófagos seriam abertos na semana seguinte e que nenhuma câmara foi saqueada.",
+    "**Donos.** Para a missão, um dos dois sarcófagos do príncipe pode ter sido feito ainda no começo da vida dele. Falta publicar a leitura completa das inscrições dos sarcófagos e dos vasos.",
+    "**Lugar.** Não se sabe se o poço foi o túmulo original ou um esconderijo posterior.",
+    "**Estudo.** Ainda não há artigo revisado por outros cientistas. Para a egiptóloga Monica Hanna, é essa publicação, e não a entrevista coletiva, que dirá quanto vale a descoberta.",
+    "**Visita.** O poço está fechado ao público, sem data de abertura. Também não se decidiu se as peças vão para um museu."
+   ],
+   "en": [
+    "**Bodies.** The government has not said whether there are remains inside the three sarcophagi. Boraik says the two in the first chamber were empty. Ibrahem Badr, a conservator on the team, told Scientific American that the sarcophagi would be opened the following week and that neither chamber had been looted.",
+    "**Owners.** The mission says one of the prince’s two sarcophagi may have been made early in his life. A full reading of the inscriptions on the sarcophagi and jars has yet to be published.",
+    "**Place.** It is not known whether the shaft was the original tomb or a later hiding place.",
+    "**Study.** There is no peer-reviewed paper yet. For the Egyptologist Monica Hanna, it is that publication, not the press conference, that will show how much the find matters.",
+    "**Visits.** The shaft is closed to the public, with no opening date. Nor has it been decided whether the pieces will go to a museum."
+   ],
+   "es": [
+    "**Cuerpos.** El Gobierno no ha dicho si hay restos mortales dentro de los tres sarcófagos. Boraik afirma que los dos de la primera cámara estaban vacíos. Ibrahem Badr, conservador del equipo, dijo a Scientific American que los sarcófagos se abrirían la semana siguiente y que ninguna cámara fue saqueada.",
+    "**Dueños.** Según la misión, uno de los dos sarcófagos del príncipe pudo hacerse al comienzo de su vida. Falta publicar la lectura completa de las inscripciones de los sarcófagos y de los vasos.",
+    "**Lugar.** No se sabe si el pozo fue la tumba original o un escondite posterior.",
+    "**Estudio.** Aún no hay un artículo revisado por otros científicos. Para la egiptóloga Monica Hanna, es esa publicación, y no la rueda de prensa, la que dirá cuánto vale el hallazgo.",
+    "**Visita.** El pozo está cerrado al público, sin fecha de apertura. Tampoco se ha decidido si las piezas irán a un museo."
+   ],
+   "fr": [
+    "**Corps.** Le gouvernement n’a pas dit s’il y a des restes humains dans les trois sarcophages. Boraik affirme que les deux de la première chambre étaient vides. Ibrahem Badr, restaurateur de l’équipe, a dit à Scientific American que les sarcophages seraient ouverts la semaine suivante et qu’aucune chambre n’avait été pillée.",
+    "**Propriétaires.** Selon la mission, l’un des deux sarcophages du prince a pu être fabriqué au début de sa vie. La lecture complète des inscriptions des sarcophages et des vases reste à publier.",
+    "**Lieu.** On ignore si le puits était la tombe d’origine ou une cachette plus tardive.",
+    "**Étude.** Aucun article relu par des pairs n’existe encore. Pour l’égyptologue Monica Hanna, c’est cette publication, et non la conférence de presse, qui dira ce que vaut la découverte.",
+    "**Visite.** Le puits est fermé au public, sans date d’ouverture. On n’a pas non plus décidé si les pièces iront dans un musée."
+   ]
+  }
+ },
+ "numeros": [
+  [
+   "11 m",
+   {
+    "pt": "de profundidade tem o poço",
+    "en": "the depth of the shaft",
+    "es": "de profundidad tiene el pozo",
+    "fr": "la profondeur du puits"
+   }
+  ],
+  [
+   "3",
+   {
+    "pt": "sarcófagos de granito rosa, em duas câmaras",
+    "en": "pink granite sarcophagi, in two chambers",
+    "es": "sarcófagos de granito rosa, en dos cámaras",
+    "fr": "sarcophages de granit rose, dans deux chambres"
+   }
+  ],
+  [
+   "3200",
+   {
+    "pt": "anos, mais ou menos, é a idade do conjunto",
+    "en": "years, roughly, is the age of the group",
+    "es": "años, más o menos, tiene el conjunto",
+    "fr": "ans environ, l’âge de l’ensemble"
+   }
+  ]
+ ],
+ "imagens": [
+  {
+   "posicao": "capa",
+   "arquivo": "Pyramid of Unas at Saqqara.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Pyramid_of_Unas_at_Saqqara.jpg",
+   "px": "4608×3072",
+   "autor": "Darer101",
+   "licenca": "CC BY-SA 4.0",
+   "credito": "Foto: Darer101, CC BY-SA 4.0, via Wikimedia Commons",
+   "legenda": {
+    "pt": "A pirâmide de Unas, em Saqqara, em março de 2023. Khaemwaset mandou gravar nela uma inscrição com o nome do faraó. O poço anunciado agora fica mais ao sul.",
+    "en": "The pyramid of Unas at Saqqara in March 2023. Khaemwaset had an inscription with the pharaoh’s name carved on it. The newly announced shaft lies further south.",
+    "es": "La pirámide de Unas, en Saqqara, en marzo de 2023. Khaemwaset hizo grabar en ella una inscripción con el nombre del faraón. El pozo anunciado ahora está más al sur.",
+    "fr": "La pyramide d’Ounas, à Saqqarah, en mars 2023. Khâemouaset y fit graver une inscription au nom du pharaon. Le puits annoncé aujourd’hui se trouve plus au sud."
+   },
+   "alt": {
+    "pt": "Pirâmide de Unas, em Saqqara, muito desgastada pelo tempo",
+    "en": "Pyramid of Unas at Saqqara, heavily worn by time",
+    "es": "Pirámide de Unas, en Saqqara, muy desgastada por el tiempo",
+    "fr": "Pyramide d’Ounas, à Saqqarah, très usée par le temps"
+   }
+  },
+  {
+   "posicao": "secao principe",
+   "arquivo": "Standing statue of Khaemweset in the British Museum.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:Standing_statue_of_Khaemweset_in_the_British_Museum.jpg",
+   "px": "1322×3524 (vertical)",
+   "autor": "Szilas",
+   "licenca": "CC BY-SA 4.0",
+   "credito": "Foto: Szilas, CC BY-SA 4.0, via Wikimedia Commons",
+   "legenda": {
+    "pt": "Estátua de Khaemwaset, de cerca de 1260 a.C., no Museu Britânico, em Londres.",
+    "en": "Statue of Khaemwaset, about 1260 BC, in the British Museum, London.",
+    "es": "Estatua de Khaemwaset, de hacia 1260 a. C., en el Museo Británico, en Londres.",
+    "fr": "Statue de Khâemouaset, vers 1260 av. J.-C., au British Museum, à Londres."
+   },
+   "alt": {
+    "pt": "Estátua de pedra de um homem de pé, de peruca curta e saiote, com o pé esquerdo à frente e um estandarte de cada lado",
+    "en": "Stone statue of a standing man in a short wig and kilt, left foot forward, with a standard on each side",
+    "es": "Estatua de piedra de un hombre de pie, con peluca corta y faldellín, el pie izquierdo adelantado y un estandarte a cada lado",
+    "fr": "Statue de pierre d’un homme debout, perruque courte et pagne, pied gauche en avant, une enseigne de chaque côté"
+   }
+  },
+  {
+   "posicao": "secao duvidas",
+   "arquivo": "By ovedc - Serapeum of Saqqara - 04.jpg",
+   "pagina": "https://commons.wikimedia.org/wiki/File:By_ovedc_-_Serapeum_of_Saqqara_-_04.jpg",
+   "px": "5312×2988",
+   "autor": "Ovedc",
+   "licenca": "CC BY-SA 4.0",
+   "credito": "Foto: Ovedc, CC BY-SA 4.0, via Wikimedia Commons",
+   "legenda": {
+    "pt": "O Serapeum de Saqqara, em outubro de 2017. No século 19, chegou-se a pensar que Khaemwaset estivesse enterrado ali.",
+    "en": "The Serapeum of Saqqara in October 2017. In the 19th century, Khaemwaset was thought to be buried there.",
+    "es": "El Serapeo de Saqqara, en octubre de 2017. En el siglo XIX se llegó a pensar que Khaemwaset estaba enterrado allí.",
+    "fr": "Le Sérapéum de Saqqarah, en octobre 2017. Au XIXe siècle, on a cru que Khâemouaset y était enterré."
+   },
+   "alt": {
+    "pt": "Interior do Serapeum de Saqqara",
+    "en": "Inside the Serapeum of Saqqara",
+    "es": "Interior del Serapeo de Saqqara",
+    "fr": "Intérieur du Sérapéum de Saqqarah"
+   }
+  }
+ ],
+ "leia_tambem": [
+  [
+   "/destinations/pyramids-of-giza",
+   {
+    "pt": "Pirâmides de Gizé",
+    "en": "Pyramids of Giza",
+    "es": "Pirámides de Guiza",
+    "fr": "Pyramides de Gizeh"
+   }
+  ],
+  [
+   "/destinations/luxor-valley-of-the-kings",
+   {
+    "pt": "Luxor e Vale dos Reis",
+    "en": "Luxor and the Valley of the Kings",
+    "es": "Lúxor y el Valle de los Reyes",
+    "fr": "Louxor et la Vallée des Rois"
+   }
+  ],
+  [
+   "/accidental-discoveries/tutankhamun-water-boy",
+   {
+    "pt": "Tutancâmon e o menino aguadeiro",
+    "en": "Tutankhamun and the water boy",
+    "es": "Tutankamón y el niño aguador",
+    "fr": "Toutânkhamon et le petit porteur d’eau"
+   }
+  ]
+ ],
+ "fontes": {
+  "pt": "Fontes consultadas em 24 de dezembro de 2026: Ahram Online; Associated Press; CBS News; Youm7; Scientific American; Live Science; Smithsonian Magazine; Egyptian Streets; Bab Misr; Archaeology Wiki; Museu Britânico; e Campbell Price, na revista Heritage (2022). Imagens: Wikimedia Commons.",
+  "en": "Sources consulted on 24 December 2026: Ahram Online; Associated Press; CBS News; Youm7; Scientific American; Live Science; Smithsonian Magazine; Egyptian Streets; Bab Misr; Archaeology Wiki; British Museum; and Campbell Price in the journal Heritage (2022). Images: Wikimedia Commons.",
+  "es": "Fuentes consultadas el 24 de diciembre de 2026: Ahram Online; Associated Press; CBS News; Youm7; Scientific American; Live Science; Smithsonian Magazine; Egyptian Streets; Bab Misr; Archaeology Wiki; Museo Británico; y Campbell Price, en la revista Heritage (2022). Imágenes: Wikimedia Commons.",
+  "fr": "Sources consultées le 24 décembre 2026 : Ahram Online ; Associated Press ; CBS News ; Youm7 ; Scientific American ; Live Science ; Smithsonian Magazine ; Egyptian Streets ; Bab Misr ; Archaeology Wiki ; British Museum ; et Campbell Price, dans la revue Heritage (2022). Images : Wikimedia Commons."
+ },
+ "seo_t": {
+  "pt": "Saqqara: três sarcófagos e o filho de Ramsés II | WAS",
+  "en": "Saqqara: three sarcophagi and a son of Ramses II | WAS",
+  "es": "Saqqara: tres sarcófagos y el hijo de Ramsés II | WAS",
+  "fr": "Saqqarah : trois sarcophages, un fils de Ramsès II | WAS"
+ },
+ "seo_d": {
+  "pt": "Poço de 11 metros em Saqqara tem sarcófagos com os nomes de Khaemwaset e da rainha Isetnofret. O que foi achado e o que falta confirmar.",
+  "en": "An 11-metre shaft at Saqqara holds sarcophagi naming Prince Khaemwaset and Queen Isetnofret. What was found, and what is still unconfirmed.",
+  "es": "Un pozo de 11 metros en Saqqara guarda sarcófagos con los nombres de Khaemwaset y la reina Isetnofret. Qué se halló y qué falta confirmar.",
+  "fr": "À Saqqarah, un puits de 11 mètres abrite des sarcophages aux noms de Khâemouaset et d’Isetnofret. Ce qui est trouvé, ce qui reste à confirmer."
+ },
+ "nota": {
+  "titulo": {
+   "pt": "Saqqara: três sarcófagos ligados à família de Ramsés II",
+   "en": "Saqqara: three sarcophagi linked to the family of Ramses II",
+   "es": "Saqqara: tres sarcófagos ligados a la familia de Ramsés II",
+   "fr": "Saqqarah : trois sarcophages liés à la famille de Ramsès II"
+  },
+  "resumo": {
+   "pt": [
+    "O Egito anunciou em 21 de dezembro um poço de 11 metros no sul de Saqqara com três sarcófagos de cerca de 3.200 anos. Segundo o governo, um é da rainha Isetnofret I, e dois trazem o nome do filho dela, o príncipe Khaemwaset.",
+    "Ele é chamado de “primeiro egiptólogo” por ter mandado gravar inscrições em pirâmides já antigas. Outros especialistas perguntam se todas as peças são dele e se o poço foi túmulo ou esconderijo."
+   ],
+   "en": [
+    "On 21 December, Egypt announced an 11-metre shaft in southern Saqqara with three sarcophagi about 3,200 years old. According to the government, one is Queen Isetnofret I’s and two bear the name of her son, Prince Khaemwaset.",
+    "He is called the “first Egyptologist” for having inscriptions carved on pyramids that were already ancient. Other experts ask whether every piece is his, and whether the shaft was a tomb or a hiding place."
+   ],
+   "es": [
+    "Egipto anunció el 21 de diciembre un pozo de 11 metros en el sur de Saqqara con tres sarcófagos de unos 3.200 años. Según el Gobierno, uno es de la reina Isetnofret I y dos llevan el nombre de su hijo, el príncipe Khaemwaset.",
+    "Se le llama “el primer egiptólogo” por haber hecho grabar inscripciones en pirámides ya antiguas. Otros especialistas se preguntan si todas las piezas son suyas y si el pozo fue tumba o escondite."
+   ],
+   "fr": [
+    "L’Égypte a annoncé le 21 décembre un puits de 11 mètres dans le sud de Saqqarah, avec trois sarcophages vieux d’environ 3 200 ans. Selon le gouvernement, l’un est celui de la reine Isetnofret Ire et deux portent le nom de son fils, le prince Khâemouaset.",
+    "On l’appelle le « premier égyptologue » pour avoir fait graver des inscriptions sur des pyramides déjà anciennes. D’autres spécialistes se demandent si toutes les pièces lui appartenaient, et si le puits était une tombe ou une cachette."
+   ]
+  }
+ },
+ "verificacao": [
+  [
+   "Ahram Online, 22/12/2026 (anúncio)",
+   "https://english.ahram.org.eg/NewsContent/1/1238/586390/Egypt/Tourism/Egypt-unearths-three-sarcophagi-linked-to-Ramses-I.aspx",
+   "Três sarcófagos; quinta temporada; câmara lacrada; não diz se há restos humanos"
+  ],
+  [
+   "Ahram Online, 22/12/2026 (perfil)",
+   "https://english.ahram.org.eg/News/586449.aspx",
+   "Quarto filho; Serapeum; monumentos; o que falta saber"
+  ],
+  [
+   "Al-Ahram, em árabe (comunicado do ministério)",
+   "https://gate.ahram.org.eg/News/6037516.aspx",
+   "Vasos canópicos, cornalina, turquesa e faiança"
+  ],
+  [
+   "Associated Press, na ABC News, 21/12/2026",
+   "https://abcnews.com/Technology/wireStory/archaeologists-egypt-discover-burial-shaft-linked-son-king-139093329",
+   "11 metros; cerca de dois meses antes; sarcófago e “remains” sob a rampa (não diz “human”); Monica Hanna"
+  ],
+  [
+   "CBS News, 21/12/2026",
+   "https://www.cbsnews.com/news/burial-shaft-treasures-king-ramses-ii-son-found-egypt/",
+   "Conta dois sarcófagos na câmara e outro sob a rampa: pode ser o terceiro, não um quarto"
+  ],
+  [
+   "Youm7, em árabe, 22/12/2026 (Adel El-Toukhy)",
+   "https://www.youm7.com/story/2026/12/22/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A8%D8%B9%D8%AB%D8%A9-%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D9%85%D8%B5%D8%B1-%D9%84%D9%84%D8%B9%D9%84%D9%88%D9%85-%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D8%B5%D9%8A%D8%B1-%D8%B9%D8%B1%D8%B6-%D8%AA%D9%88%D8%A7%D8%A8%D9%8A%D8%AA-%D9%85%D9%82%D8%A8%D8%B1%D8%A9/7664824",
+   "Três sarcófagos de granito rosa; corredor inclinado de uns 4 m; entulho; desde 2020"
+  ],
+  [
+   "El Balad, em árabe, 21/12/2026",
+   "https://www.elbalad.news/7227091",
+   "El-Leithy: poço usado como esconderijo em época tardia"
+  ],
+  [
+   "Scientific American, no Yahoo, 22/12/2026",
+   "https://www.yahoo.com/news/science/articles/newly-discovered-burial-shaft-egypt-142700176.html",
+   "Duas câmaras; conservador Ibrahem Badr; outros especialistas"
+  ],
+  [
+   "Live Science, no Yahoo, 23/12/2026",
+   "https://www.yahoo.com/news/science/articles/3-200-old-tomb-egyptian-191732046.html",
+   "Peter Brand, Susanna Thomas, Nico Staring, Campbell Price"
+  ],
+  [
+   "Smithsonian Magazine",
+   "https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/",
+   "Escavação desde 2020; visita sem data"
+  ],
+  [
+   "Egyptian Streets, 24/12/2026",
+   "https://egyptianstreets.com/2026/12/24/three-sarcophagi-ramses-ii-wife-son-khaemwaset-saqqara/",
+   "Hipótese do esconderijo, por El-Leithy; entulho; Boraik"
+  ],
+  [
+   "Bab Misr, em árabe",
+   "https://babmsr.com/the-temptation-of-prince-khaemwaset",
+   "Mansour Boraik: príncipe Ramsés, sarcófagos vazios"
+  ],
+  [
+   "Archaeology Wiki, 22/12/2026",
+   "https://www.archaeology.wiki/blog/2026/12/22/burial-crypt-of-the-egyptologist-prince-found-in-saqqara/",
+   "Descrição das duas câmaras; Mariette e o touro Ápis"
+  ],
+  [
+   "Campbell Price, Heritage 5(3), 2022 (revisado por pares)",
+   "https://mdpi.com/2571-9408/5/3/115",
+   "Inscrições nas pirâmides; crítica ao rótulo de primeiro egiptólogo"
+  ],
+  [
+   "Museu Britânico, EA947",
+   "https://www.britishmuseum.org/collection/object/Y_EA947",
+   "Descrição e data da estátua"
+  ]
+ ]
+}
