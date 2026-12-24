@@ -1,0 +1,20 @@
+# Para onde ir em cada mês: lê os destinos no CMS (API, sem abrir páginas) e atualiza v1/quando. Todo dia às 5h20 de Brasília e à mão.
+name: Quando ir
+on:
+  schedule: [{ cron: '20 8 * * *' }]
+  workflow_dispatch:
+permissions: { contents: write }
+concurrency: quando
+jobs:
+  ler:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u ferramentas/servicos/quando/coleta.py
+        env: { WEBFLOW_TOKEN_CMS: '${{ secrets.WEBFLOW_TOKEN_CMS }}' }
+      - run: |
+          git config user.name "WAS quando"; git config user.email "actions@users.noreply.github.com"
+          git add v1/quando ferramentas/servicos/quando/log.txt; git diff --cached --quiet && exit 0
+          git commit -m "Quando ir: meses dos destinos"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done; exit 1
