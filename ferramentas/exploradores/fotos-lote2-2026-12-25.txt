@@ -1,0 +1,51 @@
+# Fotos do lote 2 de Grandes exploradores (2026-12-25). Mesmo formato de ferramentas/fotos-leves/commons-capas-2.txt:
+# 1 nome de arquivo do Commons por linha; # é ignorado. Saída: v1/leves-h/<chave>-1600.webp e -800.webp.
+# Ordem do comentário: perfil, posição | chave | crédito com autor e licença | nota. Ninguém viu as fotos nesta sessão (o Commons não abre daqui).
+
+# ada-rogato, principal | Ada_Rogato__1936_-3a642358 | Ada Rogato, 1936. Fotógrafo desconhecido, fundo Correio da Manhã. Domínio público / Acervo Arquivo Nacional. | original em TIFF: o Commons entrega JPEG; foto de arquivo de 1936: ver se há moldura ou margem e recortar se preciso
+Ada Rogato (1936).tif
+
+# ada-rogato, segunda | Cessna_140__de_Ada_Rogato__Museu_da_TAM__8593622972_-49d07f05 | Cessna 140-A “Brasil”, PT-ADV, no Museu TAM, São Carlos, 10 de março de 2013. Foto de Ricardo Reis. Licença CC BY-SA 2.0. | foto de museu, sem borda esperada
+Cessna 140, de Ada Rogato, Museu da TAM (8593622972).jpg
+
+# couto-de-magalhaes, principal | J_nior__Jos__Ferraz_de_Almeida_-_Retrato_do_General_Jos__Cou-fd0452e3 | Retrato do General José Couto de Magalhães, óleo de Almeida Júnior, 1888. Reprodução de José Rosael e Hélio Nobre. Domínio público / Acervo Museu Paulista (USP). | pintura de corpo inteiro (vertical): ver moldura e o corte do rosto no card
+Júnior, José Ferraz de Almeida - Retrato do General José Couto de Magalhães.jpg
+
+# couto-de-magalhaes, segunda | Rio_Araguaia__Aruan___fronteira_entre_Goi_s_e_Mato_Grosso__a-a6b99c4f | O rio Araguaia em Aruanã, 2 de agosto de 2025. Foto de Fronteira. Licença CC BY-SA 4.0. | conferir com o alt: rio largo, barranco e pequena construção
+Rio Araguaia, Aruanã, fronteira entre Goiás e Mato Grosso, agosto de 2025 (26).jpg
+
+# mau-piailug, principal | Hokule_a-cdf28120 | A Hōkūleʻa chega a Honolulu, de volta do Taiti, em 1976. Foto de Phil Uhl. Licença CC BY-SA 3.0. | JÁ está em v1/leves-h (Hokule_a-cdf28120), vista e sem borda; não é retrato dele
+Hokule'a.jpg
+
+# mau-piailug, segunda | MauHokulea-6eaa683e | Nome de Mau no assento do navegador da Hōkūleʻa, em 2023. Foto de Matsujima. Licença CC BY-SA 4.0. | conferir a palavra Mau na viga e as flores
+MauHokulea.jpg
+
+# samuel-ajayi-crowther, principal | Bishop_Samuel_Ajayi_Crowther-b743a559 | Samuel Ajayi Crowther, gravura de autor não identificado, em Samuel Crowther, de Jesse Page, 1888. Domínio público. | PNG de gravura de livro: ver margem de papel em volta
+Bishop Samuel Ajayi Crowther.png
+
+# samuel-ajayi-crowther, segunda | Bishop_Samuel_Ajayi_Crowther_and_missionaries-4a91aa12 | Crowther com missionários em Keston, Kent, 1873. Autor desconhecido. Domínio público. | PNG de fotografia de 1873: é a segunda foto com mais chance de moldura ou borda
+Bishop Samuel Ajayi Crowther and missionaries.png
+
+# pasang-lhamu-sherpa, principal | Everest_nubtse-97eb3f14 | O Everest e o Nuptse vistos de Kala Patthar. Foto de Pavel Novak. Licença CC BY-SA 2.5. | paisagem do Everest, não é retrato; o Everest é a pirâmide escura à esquerda
+Everest nubtse.jpg
+
+# pasang-lhamu-sherpa, segunda | Dudh_Kosi_and_Surke_near_Lukla-ec2d415c | Surke e o rio Dudh Kosi, perto de Lukla. Foto de Goutam1962. Licença CC BY-SA 4.0. | conferir com o alt: aldeia no terraço da encosta
+Dudh Kosi and Surke near Lukla.jpg
+
+# ang-tharkay, principal | Nanda_Devi_peak_view_from_outer_Sanctuary_near_Bujgara_Jun_1-1441cd04 | O Nanda Devi visto de perto de Bujgara. Foto de Asmdorje. Licença CC BY-SA 4.0. | digitalização de foto ou slide de junho de 1980: ver borda preta
+Nanda Devi peak view from outer Sanctuary near Bujgara Jun 1980.jpg
+
+# ang-tharkay, segunda | Khumbu_Icefall_from_Kala_Patther-4965ac8d | A geleira do Khumbu vista de Kala Patthar. Foto de Goutam1962. Licença CC BY-SA 4.0. | nome do arquivo diz cascata de gelo; a legenda diz geleira ao pé da cascata: conferir o que aparece
+Khumbu Icefall from Kala Patther.jpg
+
+# zhang-qian, principal | ___-The_Chinese_Explorer_Zhang_Qian_on_a_Raft_MET_DT5362-fd18e8a6 | Zhang Qian numa jangada, rolo a tinta sobre papel de Maejima Sōyū, Japão, meados dos anos 1500. Metropolitan Museum of Art, Nova York. CC0. | rolo vertical do Met: ver margem do suporte e o corte no card
+張騫図-The Chinese Explorer Zhang Qian on a Raft MET DT5362.jpg
+
+# zhang-qian, segunda | ____Zhang_Qian_Tomb_-_51133640205-f4b2bb40 | O túmulo de Zhang Qian, Chenggu, 2 de agosto de 2020. Foto de hanming_huang. Licença CC BY-SA 2.0. | foto de 2020, sem borda esperada
+張騫墓 Zhang Qian Tomb - 51133640205.jpg
+
+# xu-xiake, principal | Xu_Xiake_statue__Huangshan__2021-10-18_01-d0df1951 | Estátua de Xu Xiake, Huangshan, 18 de outubro de 2021. Foto de Siyuwj. Licença CC BY-SA 4.0. | foto de 2021, sem borda esperada
+Xu Xiake statue, Huangshan, 2021-10-18 01.jpg
+
+# xu-xiake, segunda | Jiangyin_Xu_Xiake_Guju_2015_04_24_10-05-11-ea1fab22 | Qingshan Tang, na antiga casa de Xu Xiake, Jiangyin, 24 de abril de 2015. Foto de Zhangzhugang. Licença CC BY-SA 4.0. | foto de 2015, sem borda esperada
+Jiangyin Xu Xiake Guju 2015.04.24 10-05-11.jpg
