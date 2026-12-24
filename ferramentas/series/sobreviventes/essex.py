@@ -1,5 +1,5 @@
 D={
-'slug':'whaleship-essex','id':'PENDENTE',
+'slug':'whaleship-essex','id':'6b2cf48b2b71b21212fe414d',
 'nome':{'pt':'O baleeiro Essex','en':'The Whaleship Essex','es':'El ballenero Essex','fr':'Le baleinier Essex'},
 'onde':{'pt':'Oceano Pacífico','en':'Pacific Ocean','es':'Océano Pacífico','fr':'Océan Pacifique'},
 'quando':{'pt':'1820 e 1821','en':'1820 and 1821','es':'1820 y 1821','fr':'1820 et 1821'},
@@ -13,7 +13,7 @@ D={
 'en':'The 1820 wreck of the Essex, with the names of those who died and those who came home, the decision that cost lives and two survivors’ accounts.',
 'es':'El naufragio del Essex en 1820, con los nombres de quienes murieron y quienes volvieron, la decisión que costó vidas y las versiones de dos testigos.',
 'fr':'Le naufrage de l’Essex en 1820, avec les noms des morts et des survivants, la décision qui a coûté des vies et les récits de deux témoins.'},
-'foto':{'chave':'PENDENTE','arquivo':'Henderson-north.jpg','w':1600,
+'foto':{'chave':'Henderson-north-f7e97276','arquivo':'Henderson-north.jpg','w':1600,
 'alt':{'pt':'A costa norte da ilha Henderson, com paredes de rocha onde há cavernas','en':'The north coast of Henderson Island, with rock walls that hold caves','es':'La costa norte de la isla Henderson, con paredes de roca donde hay cuevas','fr':'La côte nord de l’île Henderson, avec des parois rocheuses percées de grottes'},
 'leg':{'pt':'A ilha Henderson, no arquipélago de Pitcairn, onde os botes pararam e três homens ficaram. Foto de 2000: Makemake, CC BY-SA 3.0, via','en':'Henderson Island, in the Pitcairn group, where the boats stopped and three men stayed. Photo from 2000: Makemake, CC BY-SA 3.0, via','es':'La isla Henderson, en el archipiélago de Pitcairn, donde pararon los botes y se quedaron tres hombres. Foto de 2000: Makemake, CC BY-SA 3.0, vía','fr':'L’île Henderson, dans l’archipel de Pitcairn, où les canots firent halte et où trois hommes restèrent. Photo de 2000 : Makemake, CC BY-SA 3.0, via'}},
 'lead':{

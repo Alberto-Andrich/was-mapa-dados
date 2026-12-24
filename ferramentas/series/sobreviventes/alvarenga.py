@@ -1,5 +1,5 @@
 D={
-'slug':'jose-salvador-alvarenga','id':'PENDENTE',
+'slug':'jose-salvador-alvarenga','id':'6b2cf48b2b71b21212fe412f',
 'nome':{'pt':'José Salvador Alvarenga','en':'José Salvador Alvarenga','es':'José Salvador Alvarenga','fr':'José Salvador Alvarenga'},
 'onde':{'pt':'Oceano Pacífico','en':'Pacific Ocean','es':'Océano Pacífico','fr':'Océan Pacifique'},
 'quando':{'pt':'2012 a 2014','en':'2012 to 2014','es':'2012 a 2014','fr':'2012 à 2014'},
@@ -13,7 +13,7 @@ D={
 'en':'The fact-checked story of José Salvador Alvarenga and Ezequiel Córdoba: the storm, the drift from Mexico to the Marshall Islands, and the doubts.',
 'es':'La historia verificada de José Salvador Alvarenga y Ezequiel Córdoba: el temporal, la deriva de México a las Islas Marshall y las dudas.',
 'fr':'L’histoire vérifiée de José Salvador Alvarenga et d’Ezequiel Córdoba : la tempête, la dérive du Mexique aux îles Marshall et les doutes.'},
-'foto':{'chave':'PENDENTE','arquivo':'EbonAtoll.jpg','w':1600,
+'foto':{'chave':'EbonAtoll-7c0fa3ca','arquivo':'EbonAtoll.jpg','w':1600,
 'alt':{'pt':'O atol Ebon visto do espaço: um anel de ilhotas em volta de uma lagoa, no meio do oceano','en':'Ebon Atoll seen from space: a ring of islets around a lagoon, in the middle of the ocean','es':'El atolón Ebon visto desde el espacio: un anillo de islotes alrededor de una laguna, en medio del océano','fr':'L’atoll d’Ebon vu de l’espace : un anneau d’îlots autour d’un lagon, au milieu de l’océan'},
 'leg':{'pt':'O atol Ebon, no sul das Ilhas Marshall, onde Alvarenga chegou. Imagem: NASA, domínio público, via','en':'Ebon Atoll, in the south of the Marshall Islands, where Alvarenga came ashore. Image: NASA, public domain, via','es':'El atolón Ebon, en el sur de las Islas Marshall, adonde llegó Alvarenga. Imagen: NASA, dominio público, vía','fr':'L’atoll d’Ebon, dans le sud des îles Marshall, où Alvarenga a touché terre. Image : NASA, domaine public, via'}},
 'lead':{

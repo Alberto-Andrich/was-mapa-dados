@@ -1,5 +1,5 @@
 D={
-'slug':'tami-oldham-ashcraft','id':'PENDENTE',
+'slug':'tami-oldham-ashcraft','id':'6b2cf48b2b71b21212fe412a',
 'nome':{'pt':'Tami Oldham Ashcraft','en':'Tami Oldham Ashcraft','es':'Tami Oldham Ashcraft','fr':'Tami Oldham Ashcraft'},
 'onde':{'pt':'Oceano Pacífico','en':'Pacific Ocean','es':'Océano Pacífico','fr':'Océan Pacifique'},
 'quando':{'pt':'1983','en':'1983','es':'1983','fr':'1983'},
@@ -13,7 +13,7 @@ D={
 'en':'The true story of Tami Oldham Ashcraft and Richard Sharp: Hurricane Raymond, a yacht without a mast and 41 days to Hilo, Hawaii. With sources.',
 'es':'La historia real de Tami Oldham Ashcraft y Richard Sharp: el huracán Raymond, el velero sin mástil y los 41 días hasta Hilo, en Hawái. Con fuentes.',
 'fr':'L’histoire vraie de Tami Oldham Ashcraft et Richard Sharp : l’ouragan Raymond, le voilier démâté et 41 jours jusqu’à Hilo, à Hawaï. Avec sources.'},
-'foto':{'chave':'PENDENTE','arquivo':"Hilo Bay from Liliu'okalani Park.JPG",'w':1600,
+'foto':{'chave':'Hilo_Bay_from_Liliu_okalani_Park-41194d0d','arquivo':"Hilo Bay from Liliu'okalani Park.JPG",'w':1600,
 'alt':{'pt':'A baía de Hilo, no Havaí, vista dos jardins Liliʻuokalani','en':'Hilo Bay, in Hawaii, seen from Liliʻuokalani Gardens','es':'La bahía de Hilo, en Hawái, vista desde los jardines Liliʻuokalani','fr':'La baie de Hilo, à Hawaï, vue depuis les jardins Liliʻuokalani'},
 'leg':{'pt':'A baía de Hilo, no Havaí, onde Tami chegou. Foto de 2013: AlaskaDave, CC BY-SA 3.0, via','en':'Hilo Bay, in Hawaii, where Tami arrived. Photo from 2013: AlaskaDave, CC BY-SA 3.0, via','es':'La bahía de Hilo, en Hawái, adonde llegó Tami. Foto de 2013: AlaskaDave, CC BY-SA 3.0, vía','fr':'La baie de Hilo, à Hawaï, où Tami est arrivée. Photo de 2013 : AlaskaDave, CC BY-SA 3.0, via'}},
 'lead':{

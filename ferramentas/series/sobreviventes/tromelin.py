@@ -1,5 +1,5 @@
 D={
-'slug':'forgotten-of-tromelin','id':'PENDENTE',
+'slug':'forgotten-of-tromelin','id':'6b2cf48b2b71b21212fe4134',
 'nome':{'pt':'Os esquecidos de Tromelin','en':'The Forgotten of Tromelin','es':'Los olvidados de Tromelin','fr':'Les oubliés de Tromelin'},
 'onde':{'pt':'Oceano Índico','en':'Indian Ocean','es':'Océano Índico','fr':'Océan Indien'},
 'quando':{'pt':'1761 a 1776','en':'1761 to 1776','es':'1761 a 1776','fr':'1761 à 1776'},
@@ -13,7 +13,7 @@ D={
 'en':'The story of the enslaved Malagasy people who lived for 15 years on Tromelin island, told through what archaeologists found in their houses.',
 'es':'La historia de los malgaches esclavizados que vivieron 15 años en la isla Tromelin, contada por lo que los arqueólogos hallaron en sus casas.',
 'fr':'L’histoire des Malgaches réduits en esclavage qui ont vécu 15 ans sur l’île Tromelin, racontée par ce que les archéologues ont trouvé chez eux.'},
-'foto':{'chave':'PENDENTE','arquivo':'Tromelin by franek2.jpg','w':1600,
+'foto':{'chave':'Tromelin_by_franek2-50690b80','arquivo':'Tromelin by franek2.jpg','w':1600,
 'alt':{'pt':'A ilha Tromelin, baixa e aberta ao vento, no oceano Índico','en':'Tromelin island, low and open to the wind, in the Indian Ocean','es':'La isla Tromelin, baja y abierta al viento, en el océano Índico','fr':'L’île Tromelin, basse et ouverte au vent, dans l’océan Indien'},
 'leg':{'pt':'A ilha Tromelin em 2012. Não há retrato das pessoas que viveram ali. Foto: franek2, CC BY-SA 3.0, via','en':'Tromelin island in 2012. There is no portrait of the people who lived there. Photo: franek2, CC BY-SA 3.0, via','es':'La isla Tromelin en 2012. No hay retrato de las personas que vivieron allí. Foto: franek2, CC BY-SA 3.0, vía','fr':'L’île Tromelin en 2012. Il n’existe aucun portrait des personnes qui y ont vécu. Photo : franek2, CC BY-SA 3.0, via'}},
 'lead':{

@@ -1,5 +1,5 @@
 D={
-'slug':'tony-bullimore','id':'PENDENTE',
+'slug':'tony-bullimore','id':'6b2cf48b2b71b21212fe4148',
 'nome':{'pt':'Tony Bullimore','en':'Tony Bullimore','es':'Tony Bullimore','fr':'Tony Bullimore'},
 'onde':{'pt':'Oceano Austral','en':'Southern Ocean','es':'Océano Austral','fr':'Océan Austral'},
 'quando':{'pt':'1997','en':'1997','es':'1997','fr':'1997'},
@@ -13,7 +13,7 @@ D={
 'en':'The 1997 rescue of Tony Bullimore and Thierry Dubois in the Southern Ocean: the lost keel, the frigate HMAS Adelaide and lessons for sailors.',
 'es':'El rescate de Tony Bullimore y Thierry Dubois en el Océano Austral, en 1997: la quilla perdida, la fragata HMAS Adelaide y lo que enseña.',
 'fr':'Le sauvetage de Tony Bullimore et Thierry Dubois dans l’océan Austral, en 1997 : la quille perdue, la frégate HMAS Adelaide et ce qu’il enseigne.'},
-'foto':{'chave':'PENDENTE','arquivo':'HMAS Adelaide Tobruk 1992.JPEG','w':1600,
+'foto':{'chave':'HMAS_Adelaide_Tobruk_1992-3d94e4e8','arquivo':'HMAS Adelaide Tobruk 1992.JPEG','w':1600,
 'alt':{'pt':'A fragata HMAS Adelaide navegando ao lado de outro navio da marinha australiana, o HMAS Tobruk','en':'The frigate HMAS Adelaide under way beside another Australian navy ship, HMAS Tobruk','es':'La fragata HMAS Adelaide navegando junto a otro barco de la marina australiana, el HMAS Tobruk','fr':'La frégate HMAS Adelaide naviguant près d’un autre navire de la marine australienne, le HMAS Tobruk'},
 'leg':{'pt':'A fragata do resgate, a HMAS Adelaide, cinco anos antes, ao lado do HMAS Tobruk. Foto de 1992: governo dos EUA, domínio público, via','en':'The rescue frigate, HMAS Adelaide, five years earlier, beside HMAS Tobruk. Photo from 1992: US government, public domain, via','es':'La fragata del rescate, la HMAS Adelaide, cinco años antes, junto al HMAS Tobruk. Foto de 1992: gobierno de EE. UU., dominio público, vía','fr':'La frégate du sauvetage, le HMAS Adelaide, cinq ans plus tôt, près du HMAS Tobruk. Photo de 1992 : gouvernement des États-Unis, domaine public, via'}},
 'lead':{

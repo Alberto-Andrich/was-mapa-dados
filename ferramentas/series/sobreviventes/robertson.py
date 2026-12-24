@@ -1,5 +1,5 @@
 D={
-'slug':'robertson-family','id':'PENDENTE',
+'slug':'robertson-family','id':'6b2cf48b2b71b21212fe4139',
 'nome':{'pt':'A família Robertson','en':'The Robertson Family','es':'La familia Robertson','fr':'La famille Robertson'},
 'onde':{'pt':'Oceano Pacífico','en':'Pacific Ocean','es':'Océano Pacífico','fr':'Océan Pacifique'},
 'quando':{'pt':'1972','en':'1972','es':'1972','fr':'1972'},
@@ -13,9 +13,9 @@ D={
 'en':'Six people, a 2.7-metre dinghy and 38 days in the Pacific: the story of the Robertson family and Robin Williams, with sources and what it teaches.',
 'es':'Seis personas, un bote de 2,7 metros y 38 días en el Pacífico: la historia de la familia Robertson y Robin Williams, con fuentes y lo que enseña.',
 'fr':'Six personnes, un canot de 2,7 mètres et 38 jours dans le Pacifique : l’histoire de la famille Robertson et de Robin Williams, avec ses sources.'},
-'foto':{'chave':'PENDENTE','arquivo':'National Maritime Museum Cornwall (8831).jpg','w':1600,
-'alt':{'pt':'O prédio do Museu Marítimo Nacional da Cornualha, em Falmouth, na Inglaterra','en':'The building of the National Maritime Museum Cornwall, in Falmouth, England','es':'El edificio del Museo Marítimo Nacional de Cornualles, en Falmouth, Inglaterra','fr':'Le bâtiment du Musée maritime national des Cornouailles, à Falmouth, en Angleterre'},
-'leg':{'pt':'O museu de Falmouth, na Inglaterra, que guarda o bote Ednamair. A família saiu deste porto em 1971. Foto: Nilfanion, CC BY-SA 4.0, via','en':'The museum in Falmouth, England, that keeps the dinghy Ednamair. The family sailed from this port in 1971. Photo: Nilfanion, CC BY-SA 4.0, via','es':'El museo de Falmouth, en Inglaterra, que guarda el bote Ednamair. La familia zarpó de este puerto en 1971. Foto: Nilfanion, CC BY-SA 4.0, vía','fr':'Le musée de Falmouth, en Angleterre, qui conserve le canot Ednamair. La famille est partie de ce port en 1971. Photo : Nilfanion, CC BY-SA 4.0, via'}},
+'foto':{'chave':'National_Maritime_Museum_Cornwall__8831_-5e115f99','arquivo':'National Maritime Museum Cornwall (8831).jpg','w':1600,
+'alt':{'pt':'Vitrine de museu com latas antigas de comida, um prato e etiquetas','en':'Museum display case with old food tins, a plate and labels','es':'Vitrina de museo con latas antiguas de comida, un plato y etiquetas','fr':'Vitrine de musée avec de vieilles boîtes de conserve, une assiette et des étiquettes'},
+'leg':{'pt':'Latas antigas de comida no museu de Falmouth, na Inglaterra, que guarda o bote Ednamair. A família saiu deste porto em 1971. Foto: Nilfanion, CC BY-SA 4.0, via','en':'Old food tins at the museum in Falmouth, England, that keeps the dinghy Ednamair. The family sailed from this port in 1971. Photo: Nilfanion, CC BY-SA 4.0, via','es':'Latas antiguas de comida en el museo de Falmouth, en Inglaterra, que guarda el bote Ednamair. La familia zarpó de este puerto en 1971. Foto: Nilfanion, CC BY-SA 4.0, vía','fr':'De vieilles boîtes de conserve au musée de Falmouth, en Angleterre, qui conserve le canot Ednamair. La famille est partie de ce port en 1971. Photo : Nilfanion, CC BY-SA 4.0, via'}},
 'lead':{
 'pt':'Dougal e Lyn Robertson venderam a fazenda na Inglaterra e compraram uma escuna de uns 50 anos, a Lucette. Queriam mostrar o mundo aos filhos. Saíram em janeiro de 1971. Um ano e meio depois, dois dias a oeste de Galápagos, o casco levou três pancadas.',
 'en':'Dougal and Lyn Robertson sold their farm in England and bought a schooner about 50 years old, the Lucette. They wanted to show their children the world. They left in January 1971. A year and a half later, two days west of the Galápagos, the hull took three blows.',
