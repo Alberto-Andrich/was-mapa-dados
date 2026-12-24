@@ -1,0 +1,229 @@
+publicados 482 | no mapa 482 | fora do mapa 0
+alerta 2 (não viaje): 49 | alerta 1 (cautela): 7
+{'sem foto com crédito': 0, 'no mar, perto da costa': 73, 'a menos de 25 km da fronteira': 13}
+sem categoria: burkina-faso, cameroon, central-african-republic, chad, ganvie, inle-lake, kola-superdeep-borehole, la-corbiere-jersey, lake-titicaca, libya, mali, niger, nigeria, rovaniemi-finnish-lapland, somalia, south-sudan, sudan, western-sahara
+fichas do mapa: 539 | com guia: 206 | áreas protegidas com guia: 134
+fora do mapa:
+atenção:
+  atenção cameroon: ponto do Google e centro do mini mapa a 526 km
+  atenção central-suriname-nature-reserve: ponto do Google e centro do mini mapa a 85 km
+  atenção great-barrier-reef-marine-park: ponto do Google e centro do mini mapa a 256 km
+  atenção kaziranga-national-park: ponto do Google e centro do mini mapa a 84 km
+  atenção libya: ponto do Google e centro do mini mapa a 687 km
+  atenção mali: ponto do Google e centro do mini mapa a 298 km
+  atenção new-caledonia: ponto do Google e centro do mini mapa a 150 km
+  atenção niger: ponto do Google e centro do mini mapa a 173 km
+  atenção nigeria: ponto do Google e centro do mini mapa a 161 km
+  atenção somalia: ponto do Google e centro do mini mapa a 514 km
+  atenção sudan: ponto do Google e centro do mini mapa a 411 km
+  atenção tassili-n-ajjer-national-park: ponto do Google e centro do mini mapa a 116 km
+  atenção virunga-national-park: ponto do Google e centro do mini mapa a 89 km
+  atenção western-sahara: ponto do Google e centro do mini mapa a 317 km
+  atenção yemen: ponto do Google e centro do mini mapa a 460 km
+ligações das fichas:
+  B acores-pico -> azores
+  B arquipelago-dos-abrolhos -> abrolhos-marine-national-park
+  B churchill -> churchill-manitoba
+  B estreito-de-gibraltar -> rock-of-gibraltar
+  B georgia-do-sul -> grytviken
+  B laguna-san-ignacio -> laguna-san-ignacio
+  B peninsula-antartica -> antarctic-peninsula
+  B peninsula-valdes -> valdes-peninsula
+  B svalbard -> svalbard
+  B vava-u -> vavau-tonga
+  C aconcagua -> aconcagua
+  C alpamayo -> huascaran-cordillera-blanca
+  C annapurna-i -> annapurna-i
+  C aoraki-monte-cook -> aoraki-mount-cook
+  C broad-peak -> broad-peak
+  C chimborazo -> chimborazo
+  C cho-oyu -> cho-oyu
+  C cotopaxi -> cotopaxi-volcano
+  C dedo-de-deus -> serra-dos-orgaos-national-park
+  C denali -> denali-national-park-and-preserve
+  C dhaulagiri -> dhaulagiri
+  C eiger -> jungfrau-lauterbrunnen
+  C elbrus -> mount-elbrus
+  C gasherbrum-i -> gasherbrum-i
+  C grand-teton -> grand-teton-national-park
+  C huascaran -> huascaran-cordillera-blanca
+  C jebel-toubkal -> toubkal-national-park
+  C k2 -> k2
+  C kangchenjunga -> kangchenjunga
+  C kilimanjaro -> kilimanjaro-national-park
+  C lhotse -> lhotse
+  C macico-vinson -> vinson-massif
+  C makalu -> makalu
+  C manaslu -> manaslu
+  C matterhorn-cervino -> matterhorn-zermatt
+  C mont-blanc -> mont-blanc-chamonix
+  C monte-everest -> mount-everest
+  C monte-fuji -> mount-fuji
+  C monte-kosciuszko -> mount-kosciuszko
+  C monte-roraima -> mount-roraima
+  C nanga-parbat -> nanga-parbat
+  C ojos-del-salado -> ojos-del-salado
+  C pico-da-bandeira -> caparao-national-park
+  C pico-da-neblina -> pico-da-neblina-national-park
+  C pico-das-agulhas-negras -> itatiaia-national-park
+  C pico-de-orizaba-citlaltepetl -> pico-de-orizaba
+  C puncak-jaya-carstensz -> carstensz-pyramid
+  D area-protegida-de-wadi-rum -> wadi-rum-protected-area
+  D parque-florestal-nacional-de-zhangjiajie -> zhangjiajie-national-forest-park
+  D parque-marinho-da-grande-barreira-de-corais -> great-barrier-reef-marine-park
+  D parque-nacional-banff -> banff-national-park
+  D parque-nacional-canaima -> canaima-national-park
+  D parque-nacional-corcovado -> corcovado-national-park
+  D parque-nacional-da-chapada-diamantina -> chapada-diamantina-national-park
+  D parque-nacional-da-chapada-dos-veadeiros -> chapada-dos-veadeiros-national-park
+  D parque-nacional-da-serra-da-capivara -> serra-da-capivara-national-park
+  D parque-nacional-de-etosha -> etosha-national-park
+  D parque-nacional-de-fiordland -> fiordland-national-park
+  D parque-nacional-de-kaziranga -> kaziranga-national-park
+  D parque-nacional-de-komodo -> komodo-national-park
+  D parque-nacional-de-sarek -> sarek-national-park
+  D parque-nacional-de-virunga -> virunga-national-park
+  D parque-nacional-de-yellowstone -> yellowstone-national-park
+  D parque-nacional-de-yosemite -> yosemite-national-park
+  D parque-nacional-del-manu -> manu-national-park
+  D parque-nacional-do-grand-canyon -> grand-canyon-national-park
+  D parque-nacional-do-iguacu -> iguazu-national-park
+  D parque-nacional-do-itatiaia -> itatiaia-national-park
+  D parque-nacional-do-kilimanjaro -> kilimanjaro-national-park
+  D parque-nacional-do-pantanal-matogrossense -> pantanal-matogrossense-national-park
+  D parque-nacional-do-serengeti -> serengeti-national-park
+  D parque-nacional-dos-lagos-de-plitvice -> plitvice-lakes-national-park
+  D parque-nacional-dos-lencois-maranhenses -> lencois-maranhenses-national-park
+  D parque-nacional-e-reserva-denali -> denali-national-park-and-preserve
+  D parque-nacional-galapagos -> galapagos-national-park
+  D parque-nacional-gunung-mulu -> gunung-mulu-national-park
+  D parque-nacional-kakadu -> kakadu-national-park
+  D parque-nacional-kruger -> kruger-national-park
+  D parque-nacional-los-glaciares -> los-glaciares-national-park
+  D parque-nacional-marinho-de-fernando-de-noronha -> fernando-de-noronha-marine-national-park
+  D parque-nacional-sagarmatha -> sagarmatha-national-park
+  D parque-nacional-torres-del-paine -> torres-del-paine-national-park
+  D parque-nacional-uluru-kata-tjuta -> uluru-kata-tjuta-national-park
+  D parque-nacional-vatnajokull -> vatnajokull-national-park
+  D reserva-de-caca-de-moremi -> moremi-game-reserve
+  G abrolhos -> abrolhos-marine-national-park
+  G bonaire -> bonaire-marine-park
+  G bonito-e-lagoa-misteriosa -> bonito
+  G cenotes-de-yucatan -> sac-actun
+  G fernando-de-noronha -> fernando-de-noronha-marine-national-park
+  G great-blue-hole -> great-blue-hole
+  G komodo -> komodo-national-park
+  G naufragio-do-thistlegorm -> ss-thistlegorm
+  G palau-blue-corner -> rock-islands-palau
+  G raja-ampat -> raja-ampat
+  G tubbataha -> tubbataha-reefs-natural-park
+  H bikini -> bikini-atoll
+  H corveta-ipiranga -> fernando-de-noronha-marine-national-park
+  H hms-bounty -> bounty-bay-pitcairn
+  H saint-christopher-em-ushuaia -> ushuaia
+  J alhambra -> alhambra-granada
+  J castillo-san-felipe-de-barajas -> cartagena-de-indias
+  K carretera-austral -> carretera-austral
+  K estrada-real -> ouro-preto-estrada-real
+  K ilhas-lofoten -> lofoten-islands
+  O costa-dos-esqueletos -> skeleton-coast
+  O erg-chebbi -> merzouga-erg-chebbi
+  O jalapao -> jalapao-state-park
+  O salar-de-uyuni -> salar-de-uyuni
+  P cabanas-de-scott-e-shackleton -> scott-shackleton-huts-ross-island
+  P churchill -> churchill-manitoba
+  P georgia-do-sul -> grytviken
+  P passagem-do-noroeste -> northwest-passage
+  P peninsula-antartica -> antarctic-peninsula
+  P svalbard -> svalbard
+  Q baloes-da-capadocia -> cappadocia-hot-air-balloons
+  Q caiaque-na-baia-de-ha-long -> ha-long-bay
+  Q caminito-del-rey -> caminito-del-rey
+  Q cavernas-de-waitomo -> waitomo-caves
+  Q escalada-na-serra-do-cipo -> serra-do-cipo-national-park
+  Q grutas-de-skocjan -> skocjan-caves
+  Q hang-son-doong -> hang-son-doong
+  Q mammoth-cave -> mammoth-cave
+  Q petar -> petar-caves
+  Q rafting-no-rio-tara -> tara-national-park-serbia
+  Q rafting-no-zambeze -> victoria-falls
+  Q the-narrows-em-zion -> zion-national-park
+  Q trilha-do-rio-do-boi -> aparados-da-serra-national-park
+  Q vallee-blanche -> mont-blanc-chamonix
+  T campo-base-do-everest -> mount-everest
+  T circuito-do-annapurna -> annapurna-i
+  T circuito-w-de-torres-del-paine -> torres-del-paine-national-park
+  T ciudad-perdida -> tayrona-ciudad-perdida
+  T glaciar-baltoro-e-campo-base-do-k2 -> k2
+  T grande-travessia-do-drakensberg -> drakensberg
+  T kalalau-trail -> na-pali-coast
+  T kumano-kodo -> kumano-kodo
+  T kungsleden -> abisko-national-park
+  T laugavegur -> landmannalaugar-laugavegur
+  T milford-track -> milford-track
+  T montes-simien -> simien-mountains
+  T overland-track -> cradle-mountain-tasmania
+  T tour-du-mont-blanc -> mont-blanc-chamonix
+  T travessia-dos-lencois-maranhenses -> lencois-maranhenses-national-park
+  T travessia-petropolis-teresopolis -> serra-dos-orgaos-national-park
+  T trilha-inca -> machu-picchu
+  T vale-do-pati -> chapada-diamantina-national-park
+  U travessias-extremas-salar-de-uyuni -> salar-de-uyuni
+  W bisoes-de-bialowieza -> bialowieza-national-park
+  W borboletas-monarca-de-michoacan -> mariposa-monarca
+  W botos-do-rio-negro -> anavilhanas
+  W condores-do-canion-do-colca -> colca-canyon
+  W gorilas-das-montanhas-em-bwindi -> bwindi-mountain-gorillas
+  W gorilas-no-parque-dos-vulcoes -> volcanoes-national-park
+  W grande-migracao-no-masai-mara -> masai-mara-national-reserve
+  W oncas-pintadas-no-pantanal -> pantanal-matogrossense-national-park
+  W pinguins-das-malvinas -> volunteer-point
+  W tartarugas-de-tortuguero -> tortuguero-national-park
+  X cabo-horn -> cape-horn
+  X estreito-de-gibraltar-a-nado -> rock-of-gibraltar
+  X passagem-de-drake -> drake-passage
+  Y abismo-anhumas -> bonito
+  Y carlsbad-caverns -> carlsbad-caverns
+  Y cavernas-de-gelo-do-vatnajokull -> vatnajokull-national-park
+  Y cavernas-de-waitomo -> waitomo-caves
+  Y cueva-de-las-manos -> cueva-de-las-manos
+  Y cuevas-del-drach -> caves-of-drach
+  Y deer-cave-e-sarawak-chamber -> gunung-mulu-national-park
+  Y eisriesenwelt -> eisriesenwelt
+  Y grotte-di-frasassi -> frasassi-caves
+  Y gruta-azul-de-capri -> blue-grotto-capri
+  Y gruta-de-postojna -> postojna-cave
+  Y gruta-do-lago-azul -> bonito
+  Y grutas-de-skocjan -> skocjan-caves
+  Y hang-son-doong -> hang-son-doong
+  Y lascaux -> vezere-valley-lascaux
+  Y mammoth-cave -> mammoth-cave
+  Y petar -> petar-caves
+  Y serra-da-capivara -> serra-da-capivara-national-park
+  Y sotano-de-las-golondrinas -> sotano-de-las-golondrinas
+  Z arenal -> arenal-monteverde
+  Z bromo -> mount-bromo
+  Z erta-ale -> erta-ale
+  Z etna -> mount-etna
+  Z eyjafjallajokull-e-fimmvorduhals -> fimmvorduhals-eyjafjallajokull
+  Z halla-san -> jeju-hallasan
+  Z hekla -> hekla
+  Z ijen -> kawah-ijen
+  Z iztaccihuatl -> iztaccihuatl-popocatepetl
+  Z kilauea -> kilauea
+  Z krakatoa -> krakatoa
+  Z montanha-do-pico -> mount-pico
+  Z monte-camaroes -> cameroon
+  Z nyiragongo -> mount-nyiragongo
+  Z ol-doinyo-lengai -> ol-doinyo-lengai
+  Z piton-de-la-fournaise -> piton-de-la-fournaise
+  Z rinjani -> mount-rinjani
+  Z sakurajima -> sakurajima
+  Z santorini -> santorini-volcano
+  Z stromboli -> stromboli
+  Z teide -> mount-teide
+  Z timanfaya -> timanfaya-national-park
+  Z tongariro-alpine-crossing -> tongariro-alpine-crossing
+  Z vesuvio -> mount-vesuvius
+  Z villarrica -> villarrica-volcano
+  Z yasur -> mount-yasur

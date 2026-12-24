@@ -1,0 +1,64 @@
+# Fotos dos 20 livros do lançamento (24/12/2026). Mesmo formato de ferramentas/fotos-leves/commons-capas-2.txt:
+# 1 nome de arquivo do Commons por linha; as linhas com # são ignoradas. A chave é calculada por commons.py e dá o nome em v1/leves-h:
+# <chave>-1600.webp e <chave>-800.webp. Ordem do comentário: livro | chave | autor | licença | enquadramento.
+# Nenhuma foto foi vista (o Commons não abre desta sessão). Medidas entre parênteses: página do arquivo, lida pelo buscador.
+
+# livro: longitude | John_Harrison__Gem_lde_-ecf77280 | Thomas King, 1767 | Domínio público | retrato pintado, deve ser em pé (medir com --lista): coluna estreita
+John Harrison (Gemälde).jpg
+
+# livro: in-the-heart-of-the-sea | Essex_photo_03_b-660e3b7c | Thomas Nickerson | Domínio público | pequena (700 x 539): 4x3; aparece com até 640 px de largura, sem ampliar no computador
+Essex photo 03 b.jpg
+
+# livro: 438-days | EbonAtoll-7c0fa3ca | NASA, 1984 | Domínio público | já está no Worker (não baixa de novo)
+EbonAtoll.jpg
+
+# livro: the-wager | Wreck_of_the_Wager-20054f77 | Autor desconhecido, 1768 | Domínio público | pequena e em pé (575 x 966): 9x16, até 400 px de largura; perde cerca de 5% na altura
+Wreck of the Wager.jpg
+
+# livro: we-the-navigators | Hokule_a-cdf28120 | Phil Uhl, 1976 | CC BY-SA 3.0 | medida não conferida; o quadro se ajusta
+Hokule'a.jpg
+
+# livro: in-the-kingdom-of-ice | USS_Jeannette_h52199-375f5257 | Autor desconhecido, 1878. Marinha dos EUA | Domínio público | pequena (663 x 434): 3x2; até 640 px de largura, sem ampliar no computador
+USS Jeannette;h52199.jpg
+
+# livro: the-lost-men | The_aurora-779092ca | Autor desconhecido, 1916 | Domínio público | em pé: coluna estreita, foto inteira
+The aurora.jpg
+
+# livro: lafricain-du-groenland | Tasiusaq-upernavik-archipelago-17c85ca7 | Algkalv, 2010 | CC BY-SA 3.0 | muito larga: quadro 2x1, 12x5 ou 3x1, conforme a medida real; no card quadrado perde as laterais
+Tasiusaq-upernavik-archipelago.jpg
+
+# livro: into-the-silence | 1921_Mount_Everest_expedition_members-b8fc75ec | Sandy Wollaston, 1921 | Domínio público | medida não conferida; o quadro se ajusta
+1921 Mount Everest expedition members.jpg
+
+# livro: the-climb | Anatoli_Boukreev_Memorial_at_Annapurna_Base_Camp-a6bfef6a | Fmd953, 2004 | Domínio público | medida não conferida; o quadro se ajusta
+Anatoli Boukreev Memorial at Annapurna Base Camp.jpg
+
+# livro: mountains-of-the-mind | Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog-7f63cfce | Caspar David Friedrich, c. 1818 | Domínio público | em pé: coluna estreita, foto inteira
+Caspar David Friedrich - Wanderer above the sea of fog.jpg
+
+# livro: the-living-mountain | Ben_Macdui_-_Flickr_-_Graham_Grinner_Lewis-ccf91b51 | Graham Lewis, 2008 | CC BY 2.0 | medida não conferida; o quadro se ajusta
+Ben Macdui - Flickr - Graham Grinner Lewis.jpg
+
+# livro: annapurna-a-womans-place | View_on_Annapurna_I__sickle_centre_and_Tilicho_-55c930a0 | Jean-Marie Hullot, 2014 | CC BY 2.0 | medida não conferida; o quadro se ajusta
+View on Annapurna I, sickle centre and Tilicho .jpg
+
+# livro: diarios-indios | Necklace_of_ocelot_teeth__Ka_apor_people__Urubu-Kaapor__-_So-3e600bf8 | Daderot, 2012 | CC0 (domínio público) | objeto de museu: olhar se o colar cabe no card quadrado
+Necklace of ocelot teeth, Ka'apor people (Urubu-Kaapor) - South American objects in the American Museum of Natural History - DSC06062.JPG
+
+# livro: o-povo-brasileiro | Memorial_Darcy_Ribeiro__Beijodromo___28492895791_-e5f892e1 | Júlio Minasi/Secom UnB, 2016 | CC BY 2.0 | medida não conferida; o quadro se ajusta
+Memorial Darcy Ribeiro (Beijodromo) (28492895791).jpg
+
+# livro: historia-dos-indios-no-brasil | Dan_a_dos_Tapuias-3bf7ba08 | Albert Eckhout | Domínio público | larga (3201 x 1831): 16x9, corte de 2%; no card quadrado perde as laterais
+Dança dos Tapuias.jpg
+
+# livro: a-vida-nao-e-util | Ailton_Krenak__5269420566_-90c75095 | Garapa/Produção Cultural no Brasil, 2010 | CC BY-SA 2.0 | retrato; o original parece ter menos de 1280 px (medir com --lista)
+Ailton Krenak (5269420566).jpg
+
+# livro: futuro-ancestral | Ponte_Engenheiro_Paulo_Maur_cio_Sampaio_sobre_o_Rio_Doce__Re-38fe00b7 | HVL, 2026 | CC BY 4.0 | a foto mostra uma ponte sobre o rio: olhar se serve
+Ponte Engenheiro Paulo Maurício Sampaio sobre o Rio Doce, Resplendor MG.JPG
+
+# livro: banzeiro-okoto | Rio_Xingu_-_Altamira-PA_06-756db517 | Túllio F, 2023 | CC BY-SA 4.0 | medida não conferida; o quadro se ajusta
+Rio Xingu - Altamira-PA 06.jpg
+
+# livro: the-last-days-of-the-incas | Sacsayhuam_n__Cusco__Per___2015-07-31__DD_38-19dd19b1 | Diego Delso, delso.photo, 2015 | CC BY-SA 4.0 | medida não conferida; o quadro se ajusta
+Sacsayhuamán, Cusco, Perú, 2015-07-31, DD 38.JPG

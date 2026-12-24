@@ -198,11 +198,14 @@ async function livrosHome(token, lg) {
   }).filter(x => x.s && x.n && x.c) };
 }
 
+// 24/12/2026: livro sem imagem no CMS usa a foto do Worker (campo de texto foto-de-compartilhamento-worker), na cópia de 800 px.
+// Quem tem imagem no CMS não muda. Desfazer: tirar esta linha e o fotoWorker(f) de livrosBib.
+const fotoWorker = f => { const u = String(f['foto-de-compartilhamento-worker'] || '').trim(); return u.startsWith('https://') ? u.replace(/-1600\.webp(?=$|\?)/, '-800.webp') : ''; };
 async function livrosBib(token, lg) {
   const itens = await todosPublicados(COLECOES.livros, token, LOCALES[lg] || LOCALES.pt);
   return { v: 1, l: lg, gerado: new Date().toISOString(), itens: itens.filter(it => it.fieldData && it.fieldData.publicar !== false).map(it => {
     const f = it.fieldData, fo = f['foto-do-card-livre'] || {}, c = f['img-thumb-1x1-600x600'] || {};
-    return { s: f.slug, n: f.name, e: ESTANTES[f.estante] || '', a: f['autor-es'] || '', y: f.ano || '', pq: f['por-que-ler'] || '', i: f['edicao-em-portugues'] || '', cr: f['credito-da-foto-do-card'] || '', h: f['link-do-card'] || '', f: fo.url || c.url || '', o: typeof f['ordem-na-estante'] === 'number' ? f['ordem-na-estante'] : 9999 };
+    return { s: f.slug, n: f.name, e: ESTANTES[f.estante] || '', a: f['autor-es'] || '', y: f.ano || '', pq: f['por-que-ler'] || '', i: f['edicao-em-portugues'] || '', cr: f['credito-da-foto-do-card'] || '', h: f['link-do-card'] || '', f: fo.url || c.url || fotoWorker(f), o: typeof f['ordem-na-estante'] === 'number' ? f['ordem-na-estante'] : 9999 };
   }).filter(x => x.s && x.n) };
 }
 
