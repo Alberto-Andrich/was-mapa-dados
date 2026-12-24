@@ -817,3 +817,54 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e287 · Cabanas de Scott e Shackleton (AQ), 2026-12-24
 - Item `6b2ce5128252e34827017da8`, slug `scott-shackleton-huts-ross-island`, fila `e287-scott-shackleton-huts-ross-island.json`, alerta `aq`, atlas-rascunho. Foto `Exterior of Scott's Hut at Cape Evans in Antarctica.jpg`, owamux, CC BY 2.0; chave `Exterior_of_Scott_s_Hut_at_Cape_Evans_in_Antarctica-afb97b49`.
+
+## e288 · Kuélap e Chachapoyas (PE), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e5029d`, slug `kuelap-chachapoyas`, fila `lote11`, alerta `pe`, atlas-rascunho. Foto `Complejo Arqueológico de Kuélap.jpg`, Ozesama, CC BY-SA 4.0; chave `Complejo_Arqueol_gico_de_Ku_lap-1b808bf`.
+
+## e289 · Potosí (BO), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e502a2`, slug `potosi-cerro-rico`, fila `lote11`, alerta `bo`, atlas-rascunho. Foto `Cerro Rico over Potosí, Bolivia.jpg`, Jbmurray, CC BY-SA 4.0; chave `Cerro_Rico_over_Potos___Bolivia-c6ff7086`.
+
+## e290 · Colônia do Sacramento (UY), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e502a7`, slug `colonia-del-sacramento`, fila `lote11`, alerta `uy`, atlas-rascunho. Foto `Colonia del Sacramento3 - Uruguay.jpg`, Diego Delso, CC BY-SA 3.0; chave `Colonia_del_Sacramento3_-_Uruguay-97a6798b`.
+
+## e291 · Monte Albán e Oaxaca (MX), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e502ac`, slug `monte-alban-oaxaca`, fila `lote11`, alerta `mx`, atlas-rascunho. Foto `Gran Plaza (8263560357).jpg`, Rob Young, CC BY 2.0; chave `Gran_Plaza__8263560357_-f7f7c8e6`.
+
+## e292 · Sequoia e Kings Canyon (US), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e502b1`, slug `sequoia-kings-canyon`, fila `lote11`, alerta `us`, atlas-rascunho. Foto `Sequoia National Park Giant Forest.jpg`, LGalcan, CC BY-SA 4.0; chave `Sequoia_National_Park_Giant_Forest-472a3c39`.
+
+## e293 · Great Smoky Mountains (US), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e502b6`, slug `great-smoky-mountains-appalachian-trail`, fila `lote11`, alerta `us`, atlas-rascunho. Foto `Blue Ridge (Great Smoky Mountains, Tennessee, USA) 4.jpg`, James St. John, CC BY 2.0; chave `Blue_Ridge__Great_Smoky_Mountains__Tennessee__USA__4-6447af72`.
+
+## e294 · Rota 66 (US), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e502bb`, slug `route-66`, fila `lote11`, alerta `us`, atlas-rascunho. Foto `Amboy (California, USA), Hist. Route 66 -- 2012 -- 1.jpg`, Dietmar Rabich, CC BY-SA 4.0; chave `Amboy__California__USA___Hist__Route_66_--_2012_--_1-8eb038c`.
+
+## e295 · Sognefjord (NO), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e502c0`, slug `sognefjord`, fila `lote11`, alerta `no`, atlas-rascunho. Foto `Nærøyfjord - The world's most beautiful fjord (32060543965).jpg`, Jorge Láscar, CC BY 2.0; chave `N_r_yfjord_-_The_world_s_most_beautiful_fjord__32060543965_-b376221a`.
+
+## e296 · Cabo Norte (NO), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e502c5`, slug `nordkapp-north-cape`, fila `lote11`, alerta `no`, atlas-rascunho. Foto `North Cape seen from Knivskjelvika.jpg`, Frankemann, CC BY-SA 4.0; chave `North_Cape_seen_from_Knivskjelvika-7b25eb71`.
+
+## e297 · Muralha de Adriano (GB), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e502ca`, slug `hadrians-wall`, fila `lote11`, alerta `gb`, atlas-rascunho. Foto `Hadrian's Wall on Housesteads Crags - 06.jpg`, Benjamin Smith, CC BY-SA 4.0; chave `Hadrian_s_Wall_on_Housesteads_Crags_-_06-3ec30ad3`.
+
+## e298 · Glencoe e as Highlands (GB), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e502cf`, slug `glencoe-scottish-highlands`, fila `lote11`, alerta `gb`, atlas-rascunho. Foto `The Three Sisters Valley, Glencoe, Scotland - 53744377929.jpg`, rboed*, CC BY 2.0; chave `The_Three_Sisters_Valley__Glencoe__Scotland_-_53744377929-31dedff4`.
+
+## e299 · Falésias de Moher (IE), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e502d4`, slug `cliffs-of-moher`, fila `lote11`, alerta `ie`, atlas-rascunho. Foto `Cliffs of Moher, County Clare, Ireland.jpg`, Barney Murphy, CC BY-SA 4.0; chave `Cliffs_of_Moher__County_Clare__Ireland-2bdff672`.
+
+## e300 · Dubrovnik (HR), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e502d9`, slug `dubrovnik`, fila `lote11`, alerta `hr`, atlas-rascunho. Foto `Dubrovnik as seen from Srđ - September 2017.jpg`, Martin Falbisoner, CC BY-SA 4.0; chave `Dubrovnik_as_seen_from_Sr__-_September_2017-ec92f9b2`.
+
+## e301 · Transilvânia (RO), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e502de`, slug `transylvania`, fila `lote11`, alerta `ro`, atlas-rascunho. Foto `Bran Castle TB1.jpg`, Todor Bozhinov, CC BY-SA 4.0; chave `Bran_Castle_TB1-e968b462`.
+
+## e302 · Grande Zimbábue (ZW), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e502e3`, slug `great-zimbabwe`, fila `lote11`, alerta `zw`, atlas-rascunho. Foto `Great-zim-aerial-looking-West.JPG`, Janice Bell, CC BY-SA 4.0; chave `Great-zim-aerial-looking-West-85f260cd`.
+
+## e304 · Luang Prabang (LA), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e502e8`, slug `luang-prabang`, fila `lote11`, alerta `la`, atlas-rascunho. Foto `View of Mount Phou Si and Mekong bank at sunset seen from Wat Chomphet in Luang Prabang Laos.jpg`, Basile Morin, CC BY-SA 4.0; chave `View_of_Mount_Phou_Si_and_Mekong_bank_at_sunset_seen_from_Wa-80b374e8`.
+
+## e305 · Ayutthaya e Sukhothai (TH), 2026-12-24
+- Item `6b2d5d5a6c83cbee27e502ed`, slug `ayutthaya-and-sukhothai`, fila `lote11`, alerta `th`, atlas-rascunho. Foto `Wat Mahathat Sukhothai at sunset.jpg`, Supanut Arunoprayote, CC BY 4.0; chave `Wat_Mahathat_Sukhothai_at_sunset-5c6f4d99`.
