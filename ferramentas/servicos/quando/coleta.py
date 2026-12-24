@@ -12,7 +12,7 @@ def api(p):
             raise SystemExit(f'{p}: {e.code} {e.read()[:300]}')
     raise SystemExit('muitas tentativas')
 tx=lambda s: html.unescape(re.sub(r'<[^>]+>','',s)).replace('\xa0',' ').strip()
-log=[]; sai={}
+log=[]; sai={}; QD=[]
 for lg,loc in LOC.items():
     its=[]; o=0
     while True:
@@ -23,7 +23,7 @@ for lg,loc in LOC.items():
     for it in its:
         f=it['fieldData']; b=f.get('corpo') or ''; slug=f.get('slug')
         ms=re.search(r'<div class="ds-months">(.*?)</div>\s*</div>',b,re.S); ms=re.findall(r'ds-m-(hi|mid|lo)',b[ms.start():ms.end()]) if ms else []
-        if len(ms)!=12: sem.append((slug,len(ms),len(b))); continue
+        if len(ms)!=12: sem.append((slug,len(ms),len(b))); (lg=='pt') and QD.append((slug,b)); continue
         q=b[b.index('ds-months'):]; k=re.search(r'<p class="dw-small">(.*?ds-key.*?)</p>',q,re.S); key=['','','']
         if k:
             for c,t in re.findall(r'<span class="ds-key-(hi|mid|lo)">[^<]*</span>(.*?)(?=<span class="ds-key|$)',k[1],re.S): key[['hi','mid','lo'].index(c)]=tx(t).strip(' ·')
@@ -37,5 +37,12 @@ for lg,loc in LOC.items():
     L.sort(key=lambda x:x['s']); sai[lg]=L
     log+=[f'{lg}: {len(its)} publicados, {len(L)} com 12 meses, {len(sem)} sem; sem legenda {sum(not any(x["k"]) for x in L)}; sem foto {sum(not x["f"] for x in L)}; sem coordenada {sum(not x["c"] for x in L)}; sem lugar {sum(not x["g"] for x in L)}']+[f'   {x}' for x in sem]
 os.makedirs('v1/quando',exist_ok=True)
+if os.environ.get('VER'):
+    with open('ferramentas/servicos/quando/sem-meses.txt','w') as g:
+        for sl,b in QD:
+            t=re.sub(r'\s+',' ',tx(re.sub(r'(<(?:h\d|p|div|li|section|tr|td)[ >])',r' | \1',re.sub(r'<(style|script)[^>]*>.*?</\1>','',b,flags=re.S))))
+            ac=[m.start() for m in re.finditer(r'(?i)quando ir|melhor época|quando visitar|melhores meses',t)]
+            i=ac[1] if len(ac)>1 else (ac[0] if ac else -1)
+            g.write(f'### {sl} [{len(ac)}]\n{t[i:i+1300] if i>=0 else t[:150]}\n')
 for lg,L in sai.items(): json.dump({'v':1,'d':L},open(f'v1/quando/meses-{N}-{lg}.json','w'),ensure_ascii=False,separators=(',',':'))
 open('ferramentas/servicos/quando/log.txt','w').write('\n'.join(log)+'\n'); print('\n'.join(log)[:4000])
