@@ -272,3 +272,4 @@ Partes A (`servico-plano.md`), B (`servico-listas.md`) e C (e238 a e262) entregu
 - Ninguém conferiu o desenho dos mapas: olhar pinos próximos, sobretudo e265, e274 e e282.
 - Lote 10 completo: partes A, B, C e D (e263 a e287), mais Tromelin e Antônio Sena.
 - Lote 10 completo às 24/12/2026 00h50: partes A, B, C e D (e263 a e287), mais serie-sobreviventes-2.md.
+- Lote 11, parte A, 24/12/2026 06h50: `avisos-antes-do-lancamento.md` e `correcoes-lote11.md`. Nenhum nível mudou. Trocar texto em e239 (estado de exceção da Bolívia acabou), e174 (febre amarela), e178 (só o leste de Ladakh e Leh ficam fora do nível 4) e e278 (ataques na capital); acréscimo em e162 (Ma'an). Serengeti e Kilimanjaro precisam do seguro obrigatório, e Bwindi, do aviso de nível 4: as frases estão prontas. Sem confirmar: o texto atual desses três guias antigos, que não achei no repositório. Reabrir tudo em 30 ou 31/12.
