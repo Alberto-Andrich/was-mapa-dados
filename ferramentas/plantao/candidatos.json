@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-24T00:33+00:00",
+ "gerado": "2026-12-24T09:04+00:00",
  "status": {
-  "sd-sci": "ok 49 de 60",
-  "sd-env": "ok 37 de 60",
+  "sd-sci": "ok 47 de 60",
+  "sd-env": "ok 35 de 60",
   "conv": "ok 7 de 25",
-  "mongabay": "ok 24 de 32",
+  "mongabay": "ok 25 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 27 de 30",
+  "deeperblue": "ok 26 de 30",
   "divemag": "ok 9 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
@@ -15,11 +15,59 @@
   "nasa-iotd": "ok 7 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 1 de 15",
-  "explorersweb": "ok 19 de 63",
+  "explorersweb": "ok 20 de 63",
   "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "908b32f2bf",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Top 10 Expeditions of 2026: #7 -- Ragazzo Rope-Solos Patagonia’s ‘Riders on the Storm’",
+   "link": "https://explorersweb.com/top-10-expeditions-of-2026-7-ragazzo-rope-solos-patagonias-riders-on-the-storm/",
+   "data": "2026-12-24T08:00:13+00:00",
+   "desc": "Stefano Ragazzo did the first rope-solo of 'Riders On the Storm' on Patagonia's Torres del Paine. And that was just the beginning.",
+   "img": ""
+  },
+  {
+   "id": "80bf05ecf1",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "These two traits spark demand for Australian reptiles in global pet trade, researchers find",
+   "link": "https://news.mongabay.com/2026/12/these-two-traits-spark-demand-for-australian-reptiles-in-global-pet-trade-researchers-find/",
+   "data": "2026-12-24T05:44:08+00:00",
+   "desc": "Reptiles are the second-most popular animals in the global pet trade, and Australia’s native species are in demand. In 2022, more than 100 of the country’s illegally exported reptiles were listed by CITES, the international treaty that regulates commercial trade in plants and animals to safeguard their survival. Despite the country’s near-total ban on commercial […]",
+   "img": ""
+  },
+  {
+   "id": "6d938dfcbf",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+   "data": "2026-12-24T05:05:00+00:00",
+   "desc": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
+   "img": ""
+  },
+  {
+   "id": "dd08fcb4ac",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Getting up close and personal with Tasmania’s tallest trees",
+   "link": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
+   "data": "2026-12-24T01:10:14+00:00",
+   "desc": "HOBART, Australia — Tasmania, an island roughly the size of Sri Lanka and Australia’s southernmost state, is home to a diverse range of forest systems. In the northwest is the Tarkine, the largest tract of temperate rainforest in Australia. In the east, the eucalypt-dominated forests of the Eastern Tiers are essential habitat for many iconic […]",
+   "img": ""
+  },
   {
    "id": "904a9c6ad9",
    "feed": "nasa-news",
@@ -694,14 +742,14 @@
   },
   {
    "id": "6c2d31b95e",
-   "feed": "nasa-news",
-   "fonte": "NASA",
+   "feed": "nasa-apod",
+   "fonte": "NASA APOD",
    "cat": "espaco",
    "lic": "pd",
-   "titulo": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+   "titulo": "Stars Dance and Sing with Gaia",
    "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
    "data": "2026-12-22T05:05:00+00:00",
-   "desc": "APODScienceAPODAPOD: 2026 December 22 –…Today’s APODArchiveSubmissionsSearch APODCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Stars Dance and Sing with Gaia Explanation: How do stars move across the sky? ESA’s Gaia […]",
+   "desc": "Explanation: How do stars move across the sky? ESA’s Gaia mission tracked the sky positions of billions of celestial objects over its 11-year mission. Today’s video shows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their dance across the sky: 1) proper motion is a star’s movement across the sky due to its true path through the Milky Way , and 2) parallax is the apparent “twirl” ",
    "img": ""
   },
   {
@@ -942,18 +990,6 @@
    "link": "https://www.deeperblue.com/pss-launches-updated-mypss-app/",
    "data": "2026-12-21T06:00:00+00:00",
    "desc": "Professional Scuba Schools Worldwide (PSS) has announced the launch of the latest version of its MyPSS App for instructors, dive centers and recreational divers.",
-   "img": ""
-  },
-  {
-   "id": "396ce43e31",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Taiwan’s ‘Forest Grandma,’ 83, runs for office to save an urban woodland",
-   "link": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland/",
-   "data": "2026-12-21T05:41:16+00:00",
-   "desc": "In southwestern Taiwan’s Ciaotou district, an 83-year-old former factory worker is running for office to save a 154-hectare (380-acre) urban forest from destruction, reports contributor Aylin Ho for Mongabay. Chiang Huang-nu, locally known as “Forest Grandma,” has for decades worked at the historic Ciaotou Sugar Refinery located north of the Kaohsiung city center. She’s also […]",
    "img": ""
   },
   {
@@ -2106,54 +2142,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
    "data": "2026-12-13T11:59:39+00:00",
    "desc": "Restoring temperate rainforests could slash downstream flood peaks by up to 40%, according to pioneering research from the University of Leeds. Their lush layers of mosses, ferns, and lichens act like giant natural sponges, offering a powerful defense against extreme rainfall.",
-   "img": ""
-  },
-  {
-   "id": "8bcc168ce8",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "New Edition Of Nudibranch & Sea Slug Identification Indo-Pacific Released",
-   "link": "https://www.deeperblue.com/new-edition-of-nudibranch-sea-slug-identification-indo-pacific-released/",
-   "data": "2026-12-13T06:00:00+00:00",
-   "desc": "New World Publications has announced the third edition of \"Nudibranch & Sea Slug Identification – Indo-Pacific.\"",
-   "img": ""
-  },
-  {
-   "id": "8221e6c908",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-   "data": "2026-12-13T05:47:04+00:00",
-   "desc": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine reptiles.",
-   "img": ""
-  },
-  {
-   "id": "48895e9bd3",
-   "feed": "nasa-apod",
-   "fonte": "NASA APOD",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Geminid Meteors over MAGIC Telescopes",
-   "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-   "data": "2026-12-13T05:05:00+00:00",
-   "desc": "Explanation: What's crashing into Earth's atmosphere? Last December it was gamma rays from across the universe and asteroid dust from across our Solar System . The dust grains originated from asteroid 3200 Phaethon , which produced last year's remarkably active Geminid meteor shower . This week, this year's Geminids should also be quite active. The featured composite wide-angle image collected meteors from thousands ",
-   "img": ""
-  },
-  {
-   "id": "4ab7311402",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "A forgotten part of the female body may hold clues to infertility and cancer",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
-   "data": "2026-12-13T00:55:40+00:00",
-   "desc": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important implications for fertility and cancer research.",
    "img": ""
   },
   {
