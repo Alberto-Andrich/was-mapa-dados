@@ -264,3 +264,4 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
   - seção Exploradores: a página principal com mapa de TODOS, separados por cor; cada categoria (polos, oceanos, sertão etc.) com mapa só dos seus.
 - Ordem: círculos para tudo (v96) > camada de exploradores (v97) > mapas nas páginas de exploradores. Dados: ferramentas/mapa-exploradores/.
 - Nada muda para a Conta 2: o lugar de nascimento dos perfis novos entra em nascimentos.json ao aplicar cada lote.
+- ROSETA OU FLOR (Alberto, 13h43): muitos no mesmo lugar (Londres, Lisboa) e zoom já próximo: o clique abre os exploradores em volta do centro, como pétalas. Repassado ao assistente do mapa; vale para todos os pontos.
