@@ -54,3 +54,29 @@ Página em ferramentas/series/misterios/fawcett.py. Selo: em aberto. Nada public
 - Mortos nas buscas: "até cem", citado por Grann sem conta confiável; Hemming conta um, Albert de Winton. Ano dele: 1934 (USP) ou 1935 (Hemming); escrito "meados da década de 1930".
 - Ficou fora: sumiço de Rattin e seus companheiros (só na cópia de Grann; Hemming conta zero mortos em 1932); quem matou De Winton; nome do avô de Vajuvi; Dulipé; bússola e anel; comuna teosófica; expedição de 1996; população estimada do Alto Xingu.
 - Foto: "Fires along the Rio Xingu, Brazil - NASA Earth Observatory.jpg", NASA, domínio público, 1440 x 960, lida no índice da busca, não vista. Mostra queimadas de 2011, e a legenda diz isso. O retrato PercyFawcett.jpg tem cerca de 705 px de largura na cópia do repositório: não serve. Alternativa com mais pixels do mesmo quadro: "Fires along the Rio Xingu, Brazil.JPG", 4288 x 2848 (licença não lida).
+
+## Lote 5, casos 1 a 3: conferidos na web em 24/12/2026
+Páginas em ferramentas/series/misterios/ (earhart.py, latham47.py, laperouse.py). Selo dos três: em aberto. Nada publicado. 'id' e 'chave' da foto: PENDENTE. As fontes foram lidas pelo WebFetch, que devolve um resumo da página: reler o original antes de citar palavra por palavra.
+### Caso 1, Amelia Earhart e Fred Noonan (/unsolved-mysteries/amelia-earhart-fred-noonan-1937)
+- Abertos: Purdue (19/10/2026), National Geographic (10/2026 e 2017), DocsTeach e página de documentos do Arquivo Nacional dos EUA, Smithsonian (Time and Navigation) e Smithsonian Magazine, PBS, Jantz 2018 (resumo), Cross e Wright 2015 (resumo), CNN pela ABC11, Wikipédia (só Noonan).
+- Taraia: a Purdue escreve "provavelmente" árvores grandes e "nenhuma prova conclusiva". A página usa "provavelmente". Partida: 6/10 (Purdue) ou 7/10 (National Geographic); ficou fora.
+- O ChatGPT não disse: tubo de aço de cerca de 75 cm, sem ligação provada; Cochrane e as mais de 15 buscas em Nikumaroro; Nauticos já buscou três vezes e procura de 8 a 10 milhões de dólares.
+- O Smithsonian (Time and Navigation) escreve 2 de junho: erro da página deles. O certo é 2 de julho.
+- Ficou fora: sinais de rádio depois do sumiço, caixa do sextante, Saipan em detalhe, área de 13.500 km² da Deep Sea Vision. Os 10 mil documentos do Arquivo Nacional não foram lidos, e a página diz isso.
+### Caso 2, Amundsen e o Latham 47 (/unsolved-mysteries/amundsen-latham-47-1928)
+- Abertos: MiA (expedição, equipe, tanque, avião), May e Lewis 2013 (resumo), Inventário da Normandia, National Geographic 2009, Kongsberg, Klikk/Vi Menn, Vågemot (só os primeiros 100 mil caracteres de 182 mil). NÃO abriu: Musée d'Orsay (robots); a frase do ChatGPT sobre os testes "terminados" ficou fora.
+- Divergências: segundo tanque em 10 ou 11/1/1929 (o próprio MiA; escrito "janeiro"); a Normandia diz que as três peças são de agosto de 1928 e estão em Tromsø, o MiA dá três datas e Sandefjord (seguimos o MiA, sem dizer onde estão). Área de 2009: 35 milhas quadradas (91 km²) na National Geographic, 34 milhas náuticas quadradas (117 km²) na Kongsberg; escrito "uns 100 km²".
+- Platen: Kristensen dá duas hipóteses (homens do Italia ou alguém do Latham), não só a do Latham como resumiu o ChatGPT. Lutnes, chefe da busca de 2009, discorda.
+- Ficou fora: SOS ouvido em 21/6, avistamentos de pescadores, objetos perdidos (Skittenelv, Håja, crânio de Auvær). Busca nova em 2024-2026: nenhuma encontrada.
+### Caso 3, La Pérouse e os sobreviventes de Vanikoro (/unsolved-mysteries/la-perouse-vanikoro-survivors)
+- Abertos: Alexandre François (entrevista de 2005 e os sete relatos traduzidos em Synkrētic, 2022), Musée national de la Marine, Académie des sciences d'outre-mer (sobre Galipaud e Jauneau), Milsom (Hakluyt, 2025), ANU e The Conversation (Hitchcock, 2017), DNC (27/11/2026). NÃO abriram: relatório do Western Australian Museum, livros do IRD (pedem VPN), resenha do JSO. O PDF do artigo de Hitchcock em laperouseheadland.com desvia para um site estranho: não ligar.
+- Achado novo: os contadores têm nome (Teliki Thomas, Rubenson Lono, Emele Mamuli, Kaspa Niu Maketi, Willy Usao). O ChatGPT não os citou.
+- O relato em tikopia fala em matança; os melanésios negam. François desconfia de motivo político (posse de terra). A página dá as duas versões e não acusa ninguém.
+- Divergências: naufrágio em maio (museu) ou junho de 1788 (Cols Bleus, visto só na busca); 220 ou 222 homens; sobreviventes 70 a 100 (Galipaud e Jauneau) ou cerca de 80 (Proner); barco pronto em dois meses (Thomas), partida em cinco meses (Dillon) ou seis (Hitchcock, só na busca). O museu põe Dumont d'Urville em 1827: é 1828.
+- Ficou fora: a tese de que os dois que ficaram eram tonganeses (fonte não aberta); cartas de Mongez leiloadas em 11/2026 (não conferidas); Utupua.
+- O site não tem perfil de La Pérouse no índice de busca: a página liga a Dumont d'Urville.
+### Fotos
+- O Commons não abre desta sessão. Autor, licença e tamanho vieram do texto que a busca devolve de cada arquivo ou de cópias dele. Ninguém viu as imagens.
+- Earhart: "Amelia Earhart - GPN-2002-000211.jpg", Smithsonian Institution / NASA, domínio público, 2991 x 2367.
+- Latham: "Phytoplankton Bloom in the Barents Sea (MODIS 2020-08-23).jpg", NASA GSFC, domínio público, 2835 x 2251. Mostra o mar, não o avião. Melhor, se passar de 1200 px: "Latham 47 Roald Amundsen 1928.jpg", Anders Beer Wilse; tamanho não confirmado.
+- La Pérouse: "Louis XVI et La Pérouse.jpg", Nicolas-André Monsiau, 1817, domínio público, 3172 x 2400. O memorial de Vanikoro que o ChatGPT indicou tem só 709 x 828: não serve.
