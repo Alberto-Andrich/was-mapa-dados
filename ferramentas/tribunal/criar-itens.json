@@ -1,0 +1,55 @@
+{
+ "collection_id": "<COL_T>",
+ "request": {
+  "items": [
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Quem chegou primeiro ao Brasil?",
+     "slug": "who-reached-brazil-first"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Onde nasceu Cristóvão Colombo?",
+     "slug": "where-was-columbus-born"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Peary ou Cook: quem chegou ao Polo Norte?",
+     "slug": "peary-cook-north-pole"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Quem subiu primeiro o Everest: 1924 ou 1953?",
+     "slug": "everest-first-summit-1924-or-1953"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Marco Polo foi mesmo à China?",
+     "slug": "did-marco-polo-reach-china"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Santos-Dumont ou irmãos Wright: quem voou primeiro?",
+     "slug": "first-flight-santos-dumont-wright-brothers"
+    }
+   }
+  ]
+ }
+}

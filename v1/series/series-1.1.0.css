@@ -1,0 +1,33 @@
+/* series 1.1.0 (24/12/2026, chat 74): = 1.0.0 + O Tribunal da História (/court-of-history): etiqueta da balança com quatro estados (empate, pende, todos, criterio), subtítulo da entrada e frase do cartão. A etiqueta vale também na página de cada caso (link no head do modelo). O desenho só enfeita: o texto diz tudo. Sobreviventes e Mistérios não mudam. Nunca editar: fazer versão nova. Guia: ferramentas/tribunal/APLICAR.md */
+#casos a.ds-card{display:block;height:100%;text-decoration:none}
+#casos .w-dyn-item{min-width:0}
+#casos a.ds-card>.ds-card-img{background:#1c2330}
+#casos a.ds-card:not(:has(>.ds-card-img)):not(.sr-sem)::before{content:"";display:block;height:220px;background:#1c2330}
+#casos .w-dyn-empty{display:none}
+#casos a.ds-card:focus-visible{outline:3px solid #ffb4ab;outline-offset:3px}
+html[data-tema="claro"] #casos a.ds-card:focus-visible{outline-color:#7a0d0d}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #casos .sr-selo{display:inline-block;margin:0 0 10px;padding:4px 10px;border-radius:4px;background:#3d4654!important;color:#fff!important;font:700 13px/1.35 Montserrat,system-ui,sans-serif;letter-spacing:0;text-transform:none}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #casos .sr-selo.sr-aberto{background:#1f4e79!important}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #casos .sr-selo.sr-quase{background:#1f6b3a!important}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #casos .sr-selo.sr-disputa{background:#855400!important}
+.dw-btns .dw-btn{-webkit-user-select:none;user-select:none}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) .dw-btns a.dw-btn:is(:hover,:focus-visible){background-color:#8f0000!important;color:#fff!important;filter:none!important}
+@media (max-width:767px){#casos a.ds-card:not(:has(>.ds-card-img)):not(.sr-sem)::before{height:200px}}
+
+/* --- O Tribunal da História --- */
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) .sr-bal{display:inline-flex;align-items:center;gap:9px;max-width:100%;box-sizing:border-box;padding:6px 13px 6px 10px;border:1px solid transparent;border-radius:4px;background:#3d4654!important;color:#fff!important;font:700 14px/1.3 Montserrat,system-ui,sans-serif;letter-spacing:0;text-transform:none}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #casos .sr-bal{display:flex;width:-moz-fit-content;width:fit-content;margin:0 0 14px}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) .sr-bal::before{content:"";flex:none;width:28px;height:24.5px;background:currentColor;-webkit-mask:var(--sr-b) 50% 50%/contain no-repeat;mask:var(--sr-b) 50% 50%/contain no-repeat}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) .sr-b-empate{background:#3d4654!important;--sr-b:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 28' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 4v21M10 25.5h12M5 9L27 9M5 9l-4 8M5 9l4 8M0.5 17a4.5 4 0 0 0 9 0zM27 9l-4 8M27 9l4 8M22.5 17a4.5 4 0 0 0 9 0z'/%3E%3C/svg%3E")}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) .sr-b-pende{background:#1f4e79!important;--sr-b:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 28' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 4v21M10 25.5h12M5 6.5L27 11.5M5 6.5l-4 8M5 6.5l4 8M0.5 14.5a4.5 4 0 0 0 9 0zM27 11.5l-4 8M27 11.5l4 8M22.5 19.5a4.5 4 0 0 0 9 0z'/%3E%3C/svg%3E")}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) .sr-b-todos{background:#1f6b3a!important;--sr-b:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 28' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 4v21M10 25.5h12M5 4.5L27 13.5M5 4.5l-4 8M5 4.5l4 8M0.5 12.5a4.5 4 0 0 0 9 0zM27 13.5l-4 8M27 13.5l4 8M22.5 21.5a4.5 4 0 0 0 9 0z'/%3E%3C/svg%3E")}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) .sr-b-criterio{background:#6b3f7f!important;--sr-b:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 28' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 4v21M10 25.5h12M5 5.5L27 13M27 5.5L5 13M5 13l-4 7M5 13l4 7M0.5 20a4.5 4 0 0 0 9 0zM27 13l-4 7M27 13l4 7M22.5 20a4.5 4 0 0 0 9 0z'/%3E%3C/svg%3E")}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) .sr-bal:not([class*="sr-b-"])::before{display:none}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) .sr-linha{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:24px}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) .sr-lido{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#inicio .dw-facts{margin-bottom:16px}
+#inicio p.dw-p[data-sub]{margin-bottom:16px;font:700 32px/1.2 Montserrat,system-ui,sans-serif}
+#casos .dw-card-p[data-frase]{margin-bottom:10px;font-size:17px;font-weight:700;line-height:1.4}
+#casos a.ds-card[data-slug="where-was-columbus-born"]>.ds-card-img{object-position:50% 12%}
+@media (max-width:767px){#inicio p.dw-p[data-sub]{font-size:25px}}
+@media (forced-colors:active){html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) .sr-bal{border-color:CanvasText}html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) .sr-bal::before{forced-color-adjust:none;background:CanvasText}}
