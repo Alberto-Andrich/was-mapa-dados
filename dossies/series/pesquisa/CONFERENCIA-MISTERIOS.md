@@ -1,0 +1,11 @@
+# Mistérios: conferência da pesquisa do ChatGPT (lote 4)
+## Parte 1, recebida 23/12/2026 23h48: casos 2 e 3 APROVADOS como pesquisa. FALTA o caso 1 (Fawcett), que ficou na resposta anterior do ChatGPT.
+### Varig 967
+- Obras de Mabe: a maioria das fontes diz 53 (BAAA, Google Arts and Culture, imprensa). O ChatGPT achou 54 e 63 e não viu que sites repetem 153. Escrever "53, segundo a maioria das fontes".
+- Distância do último contato: EASA 200 milhas náuticas (cerca de 370 km); Wikipédia 200 km (110 milhas náuticas); UOL 500 km. Possível troca de unidade. Não cravar número.
+- Comandante sobreviveu ao acidente da Varig em Paris (11/7/1973): bate.
+- Foto livre do próprio PP-VLU (Commons, CC BY-SA 2.0): reconferir a licença ao processar.
+### Mallory e Irvine
+- Bate com National Geographic, NBC, NPR e Live Science. Sem resultado público de DNA na busca de hoje. Escrever "atribuídos a Irvine".
+- Falta no texto do ChatGPT: os restos ficaram com a China Tibet Mountaineering Association (nota da National Geographic, Business Wire).
+- Livro The Everest Mystery (8/2026): não conferido por nós.
