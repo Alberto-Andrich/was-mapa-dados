@@ -1,0 +1,34 @@
+# 24/12/2026 (Alberto: "guias disponíveis hoje" na página Guias de destino). Refaz v1/guias/*.json depois de cada rodada do Índice da busca.
+# Não lê páginas do Webflow: usa o índice da busca e poucas chamadas à API (segredo WEBFLOW_TOKEN_CMS, o mesmo de "CMS gravar", aqui só leitura).
+# À mão: Actions > "Guias: totais" > Run workflow. Desfazer: apagar este arquivo (os números ficam parados no último valor).
+name: "Guias: totais"
+on:
+  workflow_run:
+    workflows: ["Índice da busca"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: guias-totais
+jobs:
+  totais:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - name: Gerar e publicar se mudou
+        env:
+          WEBFLOW_TOKEN_CMS: ${{ secrets.WEBFLOW_TOKEN_CMS }}
+        run: |
+          git config user.name "WAS guias"; git config user.email "actions@users.noreply.github.com"
+          for i in 1 2 3 4 5; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 -u ferramentas/guias/gerar_totais.py
+            git add v1/guias ferramentas/guias/ids.json
+            if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
+            git commit -q -m "Guias: totais atualizados $(date -u +%F)"
+            git push origin HEAD:main && exit 0
+            sleep $((5 * i))
+          done
+          exit 1

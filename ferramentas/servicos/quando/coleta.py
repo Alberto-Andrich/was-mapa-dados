@@ -1,7 +1,9 @@
 """Lê os destinos publicados (API do CMS, sem abrir páginas) e tira só o que já é público: nome, endereço, meses e legenda dos meses, lugar, coordenada e foto.
 Saída: v1/quando/meses-<n>-<língua>.json e ferramentas/servicos/quando/log.txt. Roda no GitHub (quando.yml), todo dia; versão nova de n só quando muda o formato."""
 import json,os,re,html,time,urllib.request,urllib.error,collections
-TOK=os.environ['WEBFLOW_TOKEN_CMS']; COL=os.environ.get('COL','6b0837c81c01a8c7356ac72e'); N=2
+TOK=os.environ['WEBFLOW_TOKEN_CMS']; COL=os.environ.get('COL','6b0837c81c01a8c7356ac72e'); N=3  # 24/12/2026: meses-3, sem os lugares desaconselhados (todo guia que virar 'não vá' entra em FORA)
+FORA=set('altai-mountains-belukha band-e-amir-national-park belovezhskaya-pushcha-national-park burkina-faso bwindi-mountain-gorillas cameroon canaima-national-park cape-chelyuskin carpathian-national-nature-park carstensz-pyramid central-african-republic chad citadelle-laferriere erta-ale inle-lake kamchatka-volcanoes kizhi-island-karelia kola-superdeep-borehole koutammakou lake-baikal lalibela lena-pillars libya lut-desert mali mesopotamian-marshes mount-elbrus mount-nyiragongo mount-paektu mount-roraima murmansk niger nigeria northeast-passage palmyra putorana-plateau qadisha-valley rusizi-national-park rwenzori-mountains simien-mountains socotra somalia south-sudan sudan tassili-n-ajjer-national-park virunga-national-park western-sahara wrangel-island yemen'.split())
+ESCONDE=set('mariposa-monarca barranca-del-cobre asmara old-havana hegra-alula tai-national-park'.split())
 LOC={'pt':'64deae2f4b5dc28b318084c2','en':'6b084c5316d65d07bf2c66dc','es':'6b084c5316d65d07bf2c66dd','fr':'6b0db0cbbd280a2da6c9d11f'}
 def api(p):
     for t in range(7):
@@ -28,6 +30,7 @@ for lg,loc in LOC.items():
     L=[]; sem=[]
     for it in its:
         f=it['fieldData']; b=re.sub(r"class='([^']*)'",r'class="\1"',f.get('corpo') or ''); slug=f.get('slug')
+        if slug in FORA: continue
         ms=re.search(r'<div class="ds-months">(.*?)</div>\s*</div>',b,re.S); ms=re.findall(r'ds-m-(hi|mid|lo)',b[ms.start():ms.end()]) if ms else []
         if len(ms)!=12: sem.append((slug,len(ms),len(b))); (lg=='pt') and QD.append((slug,b)); continue
         q=b[b.index('ds-months'):]; k=re.search(r'<p class="dw-small">(.*?ds-key.*?)</p>',q,re.S); key=['','','']
@@ -47,7 +50,7 @@ for lg,loc in LOC.items():
         if lg=='pt':
             CONT.setdefault(f.get('continente'),collections.Counter())[kk[-1] if kk else '']+=1
             for c in (f.get('categorias') or '').split(','): CAT[c.strip()]+=1
-        n,_,sub=f['name'].partition(' — '); L.append({'s':slug,'n':n,'t':sub,'r':f.get('continente'),'p':[PN[c]['n'][list(LOC).index(lg)] for c in ps if c in PN],'a':1 if al>=3 else 0,'m':''.join({'hi':'h','mid':'m','lo':'l'}[x] for x in ms),'k':'' if key[0].lower() in GER else key[0],'x':key[2]})
+        n,_,sub=f['name'].partition(' — '); L.append({'s':slug,'n':n,'t':sub,'r':f.get('continente'),'p':[PN[c]['n'][list(LOC).index(lg)] for c in ps if c in PN],'a':1 if al>=3 or slug in ESCONDE else 0,'m':''.join({'hi':'h','mid':'m','lo':'l'}[x] for x in ms),'k':'' if key[0].lower() in GER else key[0],'x':key[2]})
     L.sort(key=lambda x:x['s']); sai[lg]=L
     log+=[f'{lg}: {len(its)} publicados, {len(L)} com 12 meses, {len(sem)} sem; sem foto {[x["s"] for x in L if x["s"] not in FOTO]}; em alerta máximo {[x["s"] for x in L if x["a"]]}']+[f'   {x}' for x in sem]
 log+=[str({k:v.most_common(3) for k,v in CONT.items()}),str(CAT.most_common(60))]
