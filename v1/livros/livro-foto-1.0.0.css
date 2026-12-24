@@ -1,0 +1,40 @@
+/* WAS livro-foto 1.0.0 (24/12/2026): página do livro sem capa, com foto do Worker (campo de texto foto-de-compartilhamento-worker).
+   Só age quando o quadro [data-lv="foto-worker"] traz um endereço https em data-foto. Livro com capa: nada muda.
+   A proporção vem no fim do endereço (?f=3x2), por isso o espaço já nasce do tamanho certo e a página não pula.
+   As regras de computador repetem as do waslivrobotoes 1.2.12, para o desenho já nascer pronto.
+   Nunca editar: fazer versão nova. Desfazer: tirar o <link> do head do modelo do livro. */
+[data-lv="foto-worker"]:not([data-foto^="https://"]){display:none!important}
+[data-lv="foto-worker"][data-foto^="https://"]~.lv-mosaico,[data-lv="foto-worker"][data-foto^="https://"]~.lv-cred{display:none!important}
+[data-lv="foto-worker"]{--p:3/2;margin:4px auto 26px;max-width:640px;text-align:center}
+[data-lv="foto-worker"] img{display:block;width:100%;height:auto;aspect-ratio:var(--p);object-fit:cover;object-position:50% 50%;background:rgba(127,127,127,.18)}
+[data-lv="foto-worker"] .dw-cap{margin:10px 0 0;font-size:13px;line-height:1.45}
+[data-lv="foto-worker"][data-foto$="f=9x16"]{--p:9/16}
+[data-lv="foto-worker"][data-foto$="f=2x3"]{--p:2/3}
+[data-lv="foto-worker"][data-foto$="f=3x4"]{--p:3/4}
+[data-lv="foto-worker"][data-foto$="f=4x5"]{--p:4/5}
+[data-lv="foto-worker"][data-foto$="f=1x1"]{--p:1/1}
+[data-lv="foto-worker"][data-foto$="f=5x4"]{--p:5/4}
+[data-lv="foto-worker"][data-foto$="f=4x3"]{--p:4/3}
+[data-lv="foto-worker"][data-foto$="f=16x9"]{--p:16/9}
+[data-lv="foto-worker"][data-foto$="f=2x1"]{--p:2/1}
+[data-lv="foto-worker"][data-foto$="f=12x5"]{--p:12/5}
+[data-lv="foto-worker"][data-foto$="f=3x1"]{--p:3/1}
+[data-lv="foto-worker"]:is([data-foto$="f=9x16"],[data-foto$="f=2x3"],[data-foto$="f=3x4"],[data-foto$="f=4x5"],[data-foto$="f=1x1"]){max-width:400px}
+@media (max-width:767px){[data-lv="foto-worker"][data-foto$="f=9x16"]{max-width:280px}[data-lv="foto-worker"][data-foto$="f=2x3"]{max-width:320px}}
+[data-lv="foto-worker"][data-foto^="https://"]~.lv-lead{margin-bottom:28px}
+/* guarda o lugar do botão Compartilhar, que o livros-1.3.0 põe depois da frase */
+[data-lv="foto-worker"][data-foto^="https://"]~.lv-lead:not(:has(+.wl-shb)){margin-bottom:98px}
+/* o mesmo tamanho que o livros-1.3.0.css dá ao botão, para ele não crescer quando esse estilo chegar */
+[data-lv="foto-worker"][data-foto^="https://"]~.wl-shb{display:flex;margin:6px 0 26px}
+[data-lv="foto-worker"][data-foto^="https://"]~.wl-shb button{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;font:600 15px Montserrat,sans-serif}
+[data-lv="foto-worker"][data-foto^="https://"]~.wl-shb svg{width:18px;height:18px}
+@media (min-width:768px){
+.lv-topo>.dw-wrap:has(>[data-lv="foto-worker"][data-foto^="https://"]){display:grid!important;grid-template-columns:minmax(0,46%) minmax(0,1fr);grid-template-rows:repeat(8,auto) 1fr;column-gap:56px;align-items:start;text-align:left;max-width:1200px;margin-left:auto;margin-right:auto}
+.lv-topo>.dw-wrap:has(>[data-lv="foto-worker"]:is([data-foto$="f=9x16"],[data-foto$="f=2x3"],[data-foto$="f=3x4"],[data-foto$="f=4x5"],[data-foto$="f=1x1"])){grid-template-columns:minmax(0,34%) minmax(0,1fr)}
+.lv-topo>.dw-wrap:has(>[data-lv="foto-worker"][data-foto^="https://"])>*{grid-column:2;margin-left:0!important;margin-right:0!important;max-width:none;text-align:left!important}
+.lv-topo>.dw-wrap:has(>[data-lv="foto-worker"][data-foto^="https://"])>[data-lv="foto-worker"]{grid-column:1;grid-row:1/span 9;width:100%;margin-top:8px;margin-bottom:0}
+.lv-topo>.dw-wrap:has(>[data-lv="foto-worker"][data-foto^="https://"])>.lv-meta{justify-content:flex-start!important}
+.lv-topo>.dw-wrap:has(>[data-lv="foto-worker"][data-foto^="https://"])>.lv-h1{font-size:clamp(32px,3.4vw,52px)}
+.lv-topo>.dw-wrap:has(>[data-lv="foto-worker"][data-foto^="https://"])>.lv-selo{justify-self:start}
+[data-lv="foto-worker"][data-foto^="https://"]~.lv-lead:not(:has(+.wl-shb)){margin-bottom:104px}
+}
