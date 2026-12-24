@@ -184,3 +184,4 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e250 Alhambra de Granada, 23/12/2026 21h25: Rever antes de publicar: Torre de la Vela fechada desde os terremotos de agosto de 2026. Sem confirmar: tarifa de 2027 e antecedência exata da venda.
 - e251 Mont-Saint-Michel, 23/12/2026 21h25: Conferido: decreto de 13/12/2026 passa a abadia ao estabelecimento público do Monte. Sem confirmar: preço da abadia em 2027 e livreto oficial das marés de 2027.
 - e252 Stonehenge, 23/12/2026 21h29: Conferido por cálculo: solstício de 21/06/2027 às 15h11 locais. Sem confirmar no site oficial: preço (vem de guia independente) e regras do solstício de 2027.
+- e253 Lisboa dos navegadores, Belém e Sagres, 23/12/2026 21h29: Sem confirmar: preços de 2027 e limite diário da torre (900 ou 600). Rever antes de publicar: ascensores parados.
