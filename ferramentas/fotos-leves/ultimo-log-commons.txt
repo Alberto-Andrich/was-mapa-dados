@@ -1,8 +1,30 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 897 erros: 0
-lista: 203; faltam: 2
-ok Mt__Washburn_Dunraven_Pass_Trailhead__9321bafd-7544-4e97-9e0-34733b91 (1920, 1280)
-ok Woman_packing_backpack_before_a_hike__50730228403_-6318304f (1920, 1280)
-novas: 2 prontas: 899 erros: 0
+novas: 0 prontas: 899 erros: 0
+lista: 227; faltam: 24
+ok Alhambra_Granada_Mirador_san_Nicolas-5eb481f7 (1920, 914)
+ok Bete_Giyorgis_01-c1fc69f6 (1920, 1355)
+ok Centro_Hist_rico_de_Paraty_-_RJ__14042116675_-413a90de (1920, 1280)
+ok Colosseum_of_Rome_and_Roman_forum-fd0f2fb0 (1920, 1136)
+ok Fez_Medina__Morocco__6343784162_-4f05fd2b (1920, 1280)
+ok Forum__Pompeii__and_the_Vesuvio-7c15b664 (1920, 1268)
+ok G_bekli_Tepe__Urfa-940386a6 (1920, 1275)
+ok Hagia_Sophia_Mars_2013_01-48a20a70 (1920, 1282)
+ok L_Anse_aux_Meadows-95fa50f6 (1920, 837)
+ok L_neas_de_Nazca__Nazca__Per___2015-07-29__DD_52-c5bda120 (1920, 1165)
+ok Maid_of_the_Mist_VII_approaching_the_Horseshoe_Falls__West_v-fda5dc97 (1920, 1371)
+ok Mont_St_Michel_in_the_afternoon-bb21072a (1920, 1280)
+ok Ouro_Preto_por_Rodrigo_Tetsuo_Argenton__4_-527a55d9 (1920, 1280)
+ok Pyramid_of_the_Sun__Teotihuacan__from_path_to_parking_lot-796648c7 (1920, 1121)
+ok Registan_01-73379c59 (1920, 855)
+ok Sacsayhuam_n__Cusco__Per___2015-07-31__DD_05-1ca7529f (1920, 1040)
+ok Stonehenge_from_the_north-8e8fc6ab (1920, 1280)
+ok S_o_Miguel_das_Miss_es_Ruinas-60ed1a75 (1920, 1440)
+ok Taj_Mahal__Agra__India-f2f4c221 (1920, 1262)
+ok Terracotta_Army_-_Pit_1__Xi_an__China__14148051222_-3e7ac829 (1920, 1282)
+ok The_great_temple_of_Abu_simbel_sidew_view-fbf2a0d2 (1920, 1440)
+ok Torre_de_Bel_m__Lisboa__Portugal__2012-05-12__DD_16-1c8c78c5 (1920, 1472)
+ok View_of_the_Acropolis_of_Athens_from_Lycabettus__20240531_19-36d7f774 (1920, 1282)
+ok Vista_del_Lago_Titicaca_desde_la_Isla_del_Sol__marzo_2025-2a5cf751 (1920, 1080)
+novas: 24 prontas: 922 erros: 0
