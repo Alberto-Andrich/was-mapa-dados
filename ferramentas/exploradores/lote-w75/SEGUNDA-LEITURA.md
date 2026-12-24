@@ -12,7 +12,7 @@ Feita por quem não escreveu os perfis. Fontes abertas por WebFetch (lidas por t
 - **Kalpana Chawla:** a NASA escreve 30 d 14 h 54 min, mas 15 d 16 h 34 min + 15 d 22 h 20 min = 31 d 14 h 54 min. O texto diz "mais de 30 dias" e explica a diferença.
 
 ## Dúvidas que restam
-- Ninguém viu as fotos: conferir com os `alt` depois de baixar. Retrato de Galwan pequeno (488 x 533).
+- Fotos: vistas em 24/12/2026, 20h30 (ver ANDAMENTO.md).
 - Não abertos por inteiro: livros de Arsenyev, livro de Galwan (1923), diário de Hyecho. O artigo do Himal é pago a partir de certo ponto.
 - Fonte única ou fraca: Dunmore longe do rio (Wikipédia em inglês); 1.000 km em 1906 (Slaght); begar aplicado a Galwan e 30 a 40 dias até Yarkand (Himalayan Journal diz cerca de um mês; o 40 é da primeira leitura e combina com os 44 dias até Kashgar).
 - O artigo da UFSC sobre Isabel diverge da Wikipédia (casamento em 1740, aos 14 ou 15 anos; grupo de 8). Ficou dezembro de 1741, aos 13.
