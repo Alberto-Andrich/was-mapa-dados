@@ -197,3 +197,11 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - 82. Ícones do quadrado vermelho: aprova o grupo A (21) e as trocas do grupo B (9)? Folha entregue às 10h24. Celular continua com a barra fina?
 - 83. Socotra: reportagem /world/socotra promete "como ir com segurança em 2026 e 2027", mas os governos dizem para não ir. Reescrever antes de 31/12 (recomendado).
 - 84. Texto do aviso "Antes de ir": aprova? Recomendado um advogado ler antes do lançamento.
+
+## MAPA DA AVENTURA, a implementar (Alberto, 24/12/2026, 10h39 e 10h41)
+- Situação medida: o mapa (mapa-aventura-v93.js) só tem ligação para cerca de 70 dos 482 guias; as camadas são listas feitas à mão.
+- 1. Programação para o mapa se atualizar sozinho com tudo o que for cadastrado no site (guias, mergulho, vulcões, montanhas e picos, castelos, outros lugares e atividades).
+- 2. Camada nova: locais de grandes migrações (aves, mamíferos, baleias). Já existem rotas no mapa e uma camada de baleias.
+- 3. Página própria para cada tipo de conteúdo, com mapa só daquela categoria (ex.: Guias de destino com mapa só dos destinos), além dos filtros do mapa geral.
+- Base pronta para isso: pontos dos guias saem do corpo (data-mm), já lidos por ferramentas/servicos/quando/coleta.py; mini-mapa em v1/mini.
+- ANTES DO LANÇAMENTO, segurança: cerca de 17 fichas do mapa dão "o que fazer" e meses bons em lugares desaconselhados (CONVITES-2026-12-24.md, seção 3).
