@@ -1,7 +1,7 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 922 erros: 0
-lista: 228; faltam: 1
-ok Kiyomizu-dera__Kyoto__November_2016_-02-a237edf0 (1920, 1268)
-novas: 1 prontas: 923 erros: 0
+novas: 0 prontas: 923 erros: 0
+lista: 229; faltam: 1
+ok _Ata_150211247_3204891b17_o-e3690fb3 (1276, 883)
+novas: 1 prontas: 924 erros: 0
