@@ -165,3 +165,8 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - Ordem: 1) ele confirma as contas; 2) SPF + DKIM hoje; 3) DMARC p=none só 48 h depois (26/12 à noite); 4) teste antes de 31/12.
 - Perguntado: quais contas existem no Google Admin, quais novas ele quer e quem lê cada uma. NUNCA pedir senha.
 - Instagram (23/12, 20h32): o post de 22/12 (Reel) teve 47 curtidas, 8 comentários, 7 repostagens, 11 compartilhamentos, 2 salvos. Agradecimento curto entregue. Carrossel de 23/12 refeito com 5 fotos do Alexandre Socci (versão 2) e entregue com tutorial.
+
+## 23/12/2026, 21h (chat 73)
+- FEITO: serviços Se eu não voltar (/trip-plan) e Listas de equipamento (/packing-lists) publicados, nas 4 línguas, menu 3.49. Guia: ferramentas/servicos/LEIA-plano-e-listas.md.
+- FEITO: as 10 fichas da Burocracia na mesma versão (1.0.21); Chile e Peru estavam na 1.0.6.
+- PERGUNTA A ELE (e-mails da WAS): quais contas existem hoje, quais quer criar e quem lê cada uma. Depois: SPF + DKIM; DMARC p=none 48 h depois. Nunca pedir senha.
