@@ -120,6 +120,10 @@ Motivo: os Estados Unidos mantêm Uganda no nível 4. O surto de ebola em Uganda
 - es: <strong>Estados Unidos pide no viajar a Uganda.</strong> El país está en el nivel 4, “no viajes”, por delincuencia, salud, terrorismo y disturbios (4 de junio de 2026). El Reino Unido no desaconseja Bwindi, pero pide cuidado cerca de la frontera con el Congo (6 de noviembre de 2026). El brote de ébola en Uganda terminó el 27 de agosto; en el Congo continúa. Quien no es ciudadano estadounidense y ha estado en Uganda en los últimos 21 días no entra en Estados Unidos, por una regla válida hasta el 9 de enero de 2027, que puede renovarse. Verificación de la WAS, 24 de diciembre de 2026.
 - fr: <strong>Les États-Unis demandent de ne pas aller en Ouganda.</strong> Le pays est au niveau 4, « ne pas voyager », à cause de la criminalité, de la santé, du terrorisme et des troubles (4 juin 2026). Le Royaume-Uni ne déconseille pas Bwindi, mais appelle à la prudence près de la frontière du Congo (6 novembre 2026). La flambée d’Ebola en Ouganda a pris fin le 27 août ; au Congo, elle continue. Toute personne qui n’est pas citoyenne américaine et qui a séjourné en Ouganda dans les 21 derniers jours ne peut pas entrer aux États-Unis, selon une règle valable jusqu’au 9 janvier 2027 et renouvelable. Vérification de la WAS, 24 décembre 2026.
 
+### 8. e239 Titicaca e e271 Tiwanaku: detalhe opcional
+
+A frase de abertura do aviso americano para a Bolívia cita crime, distúrbios **e saúde**; a linha do histórico de 18/08/2026 cita só crime e distúrbios. Os nossos textos dizem crime e distúrbios. Não está errado, mas o novo guia de Potosí (e289) cita os três. Além disso, a página de Portugal (22/05/2026) desaconselha viagens não essenciais a toda a Bolívia: está no e289, e não nos dois antigos.
+
 ## O que olhar de novo em 30 ou 31/12
 
 - **Amboseli:** os EUA podem baixar o Quênia do nível 3, porque o ebola foi o motivo da subida. Se baixar, trocar o nível e a data em safe[0] e a última frase de safe[1].
