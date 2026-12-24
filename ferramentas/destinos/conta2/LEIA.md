@@ -195,3 +195,31 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e260 Taj Mahal, Agra, 23/12/2026 22h07: Sem confirmar: regra das 3 horas (a página oficial já não cita), limite diário em estudo, datas de lua cheia de abril de 2027 em diante. A casa de hóspedes está com andaimes.
 - e261 Xi'an e o Exército de Terracota, 23/12/2026 22h11: Conferido: isenção de visto até 31/12/2028. Sem confirmar no site oficial: venda 7 dias antes e teto de 65 mil por dia; trânsito de 240 horas em Xi'an vem de guia.
 - e262 Kyoto e Nara, 23/12/2026 22h22: Escrito pela conversa principal, com trechos da busca (as páginas não foram abertas inteiras). Preços dos templos, trens e reservas vêm de guias de 2026, não dos sites oficiais. Sem confirmar: início em junho de 2027 do preço de 2.000 ienes no castelo Nijo (imprensa) e data do ônibus a 360 ienes, que depende do governo japonês. Rever as datas das cerejeiras em março.
+
+## Dúvidas e avisos do lote 9 (23/12/2026)
+Partes A (`servico-plano.md`), B (`servico-listas.md`) e C (e238 a e262) entregues.
+
+**Publicar primeiro**
+- e248 Pompeia (bilhete único novo em 01/01/2027), e249 Coliseu e e262 Kyoto e Nara (cerejeiras no fim de março).
+- e251 Mont-Saint-Michel antes de e258 Lalibela, porque Lalibela tem link para ele.
+- e258, e259 (Samarcanda) e e260 (Taj Mahal) foram corrigidos depois do primeiro envio: usar a versão atual dos arquivos.
+
+**Decisões da Conta 1**
+- O alerta tem de valer para mais de um país: e239 (pe e bo), e244 (br, ar e py), e245 (us e ca).
+- e254 Istambul está como Europa (EU); pode virar Ásia (AS), se preferir.
+- Os links para exploradores estão na chave `xl`; `explorers` fica vazio de propósito.
+
+**Rever no dia de publicar**
+- Avisos de viagem: e239 (Bolívia), e255, e256 e e258.
+- Aberto ou fechado: e240 (voos), e241 (pirâmide da Lua), e242 (igreja), e244 (balsas), e250 (Torre de la Vela), e253 (ascensores), e259 (as fontes divergem se o trem até Khiva é diário).
+
+**Páginas antigas que podem precisar de ajuste**
+- e158 Machu Picchu: trem até Hidroeléctrica suspenso por queda de pedras (Perú21, 15 e 22/12/2026). Pela tabela oficial do Peru de 16/07/2026, portugueses têm 90 dias sem visto.
+- Guias da Europa que dizem que a ETIAS está "sem data": agora se fala no 2º trimestre de 2027, sem dia marcado.
+- e161 e e233: a imprensa divide-se entre magnitude 7,2 e 7,4 no terremoto de Hokkaido. Os textos usam 7,2, da página do Reino Unido.
+
+**Sem confirmar**
+- Parte A: número da polícia da Nova Zelândia para quem liga de fora, e a ideia de esperar 24 horas na França e na Espanha.
+- e262 Kyoto e Nara: preços e reservas vêm de guias de 2026; conferir nos sites oficiais dos templos antes de publicar.
+- Parte B: a exigência de guia no Corcovado e a lista de caverna não têm fonte brasileira.
+- - Lote 9 completo às 23/12/2026 22h22: partes A, B e C (e238 a e262). e259 e e260 corrigidos: frases sem fonte saíram ou ficaram mais cuidadosas.
