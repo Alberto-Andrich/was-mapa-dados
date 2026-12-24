@@ -190,3 +190,10 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - PEDIDO, ANTES DO LANÇAMENTO: visitar todos os modelos de página e pôr ícones dentro do quadrado vermelho do cabeçalho. Fazer por amostra (1 página por modelo), nos dois temas, com SVG nosso no Worker, nada novo no CDN do Webflow.
 - PEDIDO (24/12, 9h57): na página principal de Guias de destino, logo abaixo da abertura, "Guias disponíveis hoje" com o total de guias (contagem automática).
 - PARA O FUTURO (24/12, 10h00), trilhas e trekking: Cordilheira Huayhuash (Peru); trilhas de longo curso dos EUA (Appalachian Trail, Pacific Crest Trail, John Muir Trail, Continental Divide Trail...). Monte Roraima e Caminho de Santiago JÁ EXISTEM (/destinations/mount-roraima, /destinations/camino-de-santiago), mas não aparecem para ele em Trilhas e trekking: ver categorias.
+
+## 24/12/2026, 10h30 (chat 74)
+- FEITO: teaser 3.1.6 no ar; 63 guias da segunda leitura (34 + 29) no ar no portal escondido; Raja Ampat e monarcas incluídas.
+- REGRA NOVA dele (10h24): aviso "Antes de ir" no fim de destinos, lugares e atividades. Texto em ferramentas/aviso-aventura/TEXTO.md; em montagem.
+- 82. Ícones do quadrado vermelho: aprova o grupo A (21) e as trocas do grupo B (9)? Folha entregue às 10h24. Celular continua com a barra fina?
+- 83. Socotra: reportagem /world/socotra promete "como ir com segurança em 2026 e 2027", mas os governos dizem para não ir. Reescrever antes de 31/12 (recomendado).
+- 84. Texto do aviso "Antes de ir": aprova? Recomendado um advogado ler antes do lançamento.
