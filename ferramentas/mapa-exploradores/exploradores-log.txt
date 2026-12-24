@@ -1,6 +1,6 @@
 publicados 270 | no mapa 255 | sem ponto 15 | SEM REGISTRO 0
-por precisão: {'cidade': 214, 'pais': 11, 'disputado': 15, 'desconhecido': 2, 'regiao': 28}
-por confirmação: {'forte': 68, 'segunda': 119, 'sem_confirmacao': 83}
+por precisão: {'cidade': 214, 'regiao': 28, 'pais': 11, 'desconhecido': 2, 'disputado': 15}
+por confirmação: {'sem_confirmacao': 83, 'forte': 68, 'segunda': 119}
 por categoria: Oceanos e navegação 54, Polos 44, Desertos e grandes travessias 36, Montanhas 30, Heróis Invisíveis 25, Ciência 22, Aviação 16, Sertão e povos indígenas 12, Rios e grandes descidas 11, Espaço e estratosfera 10, Cavernas e mundo subterrâneo 6, Selvas e florestas tropicais 4
 {'sem ponto': 15}
 SEM REGISTRO em nascimentos.json (incluir, ver LEIA.md):
