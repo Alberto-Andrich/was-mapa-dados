@@ -286,3 +286,7 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 ## APROVADO (Alberto, 24/12/2026, 16h52): cards, lugares da vida e teses
 "Gostei bastante do que você explica acima... Eu aprovo que você faça desse jeito." Ordem: foto + ficha nos exploradores; lugares da vida; teses e dúvidas (Colombo primeiro); carrossel nos destinos. v99 do mapa. v98 NO AR às 16h48.
 REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, contar a tese, com aviso, defensores, posição da maioria e fontes dos dois lados.
+
+## IDEIA: SÉRIE DE DISPUTAS DA HISTÓRIA (Alberto, 24/12/2026, 16h54) — pediu só a minha leitura
+- Série de cards como Perrengues e Descobertas, sobre célebres discussões: Cabral ou outro no Brasil; Colombo do Alentejo ou de Gênova; etc. Pede nome convidativo.
+- Respondi a favor. Nome sugerido: "Quem tem razão?" (Who's Right? / ¿Quién tiene razón? / Qui a raison ?). Página: pergunta, lados, provas, onde a balança está hoje, ligações. 8 a 10 casos no lançamento se passarem na segunda leitura; senão, janeiro. AGUARDA O SIM e o nome.
