@@ -1,4 +1,4 @@
-# Fotos do lote Mariette de Grandes exploradores (2026-12-26). Mesmo formato de ferramentas/fotos-leves/commons-capas-2.txt:
+# Fotos do lote Mariette de Grandes exploradores (2026-12-24). Mesmo formato de ferramentas/fotos-leves/commons-capas-2.txt:
 # 1 nome de arquivo do Commons por linha; # é ignorado. Saída: v1/leves-h/<chave>-1600.webp e -800.webp.
 # Ordem do comentário: perfil, posição | chave | crédito com autor e licença | página no Commons | nota. O Commons não abre daqui: ver a nota de cada foto.
 
