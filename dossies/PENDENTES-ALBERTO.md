@@ -321,3 +321,4 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - MAPA (17h28): ícones mal desenhados em certo zoom, vários deles. MAPA (17h47): lentidão ao redesenhar, sobretudo ao aproximar; estudar otimização.
 - MAPA (17h34): estudar os vazios: Rússia, norte do Canadá, Alasca, Mongólia, China, Coreia, centro dos EUA, Amazônia, interior do Nordeste, Minas, Paraguai, Uruguai, Argentina, Peru, Colômbia, Madagascar.
 - CONTA 2 B: primeiro Destaque da Semana (Saqqara). Resposta em ferramentas/destinos/conta2/plantao-destaques/RESPOSTA-CONTA1.md. NÃO publicar sem o sim dele.
+- TEASER 3.1.13 (17h59): idiomas na ordem English, Español, Français, Português.

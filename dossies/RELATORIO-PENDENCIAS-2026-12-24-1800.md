@@ -1,6 +1,6 @@
 # Relatório do que falta (24/12/2026, 18h)
 
-**No ar, portal escondido:** 499 destinos, 270 exploradores, 506 livros, Burocracia com 203 países e territórios, mapa v98. **No ar, público:** teaser 3.1.12.
+**No ar, portal escondido:** 499 destinos, 270 exploradores, 506 livros, Burocracia com 203 países e territórios, mapa v98. **No ar, público:** teaser 3.1.13.
 
 ## Primeiro
 1. Mapa v99: corrigir as 2 teses que o mapa não alcança, conferir e publicar (`dossies/w74-parado/LEIA.md`).
