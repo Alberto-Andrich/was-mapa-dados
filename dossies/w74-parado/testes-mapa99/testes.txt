@@ -1,0 +1,7 @@
+FALHOU pt escuro 390 mapa vai à tese charles-francis-hall 0 [False, 195, -459.20001220703125, 0, 422]
+FALHOU pt escuro 390 mapa vai à tese vicente-yanez-pinzon 0 [False, -374.20001220703125, 611.7999877929688, 0, 422]
+pt escuro 390 108/110
+FALHOU en claro 390 mapa vai à tese charles-francis-hall 0 [False, 195, -459.20001220703125, 0, 422]
+FALHOU en claro 390 mapa vai à tese vicente-yanez-pinzon 0 [False, -387.79998779296875, 594, 0, 422]
+en claro 390 216/220
+FALHOU es claro 1440 mapa vai à tese charles-francis-hall 0 [False, 448, -220.1999969482422, 1094.40625, 0]

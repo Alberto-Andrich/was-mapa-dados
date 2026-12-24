@@ -1,0 +1,249 @@
+{
+ "court-of-history": {
+  "criar": {
+   "site_id": "5c8fb586e1e6032286bcf1ef",
+   "title": "O Tribunal da História",
+   "slug": "court-of-history",
+   "duplicateOf": "6b2ce9ed36a23c8c19255c08",
+   "draft": true,
+   "seo": {
+    "title": "O Tribunal da História: quem tem razão? | WAS",
+    "description": "As grandes disputas da exploração: Brasil, Colombo, Polo Norte, Everest, Marco Polo e o primeiro voo. As versões, as provas e a balança de hoje."
+   }
+  },
+  "set_text_pt": [
+   {
+    "element": "029b97b6-9ae0-93fe-d849-21645a9b14f9",
+    "text": "O Tribunal da História"
+   },
+   {
+    "element": "f69bc8ee-e7c3-6134-c730-db563fa65c7b",
+    "text": "Pinzón chegou ao Brasil antes de Cabral? Colombo era mesmo de Gênova? Quem voou primeiro? As grandes brigas da história da exploração vêm a este tribunal com nome, documento e data. Você ouve cada versão, vê as provas e descobre para onde a balança pende hoje. A WAS não dá sentença. O julgamento continua."
+   },
+   {
+    "element": "2001dbef-6d57-b7ac-5b24-461fa2a88492",
+    "text": "Regra da casa"
+   },
+   {
+    "element": "2001dbef-6d57-b7ac-5b24-461fa2a88494",
+    "text": "cada lado fala com os seus melhores argumentos; toda prova tem fonte"
+   },
+   {
+    "element": "2001dbef-6d57-b7ac-5b24-461fa2a88496",
+    "text": "A balança de cada caso"
+   },
+   {
+    "element": "2001dbef-6d57-b7ac-5b24-461fa2a88498",
+    "text": "empate, pende para um lado, quase todos de um lado ou depende do critério: é onde os estudos estão hoje, não uma sentença"
+   },
+   {
+    "element": "f69bc8ee-e7c3-6134-c730-db563fa65c8a",
+    "text": "Cada caso traz no fim as fontes de cada lado. Se você conhece uma fonte melhor, escreva para a WAS."
+   },
+   {
+    "element": "2b556144-7fd2-e8fb-6f0d-a4844208e570",
+    "text": "Os casos"
+   },
+   {
+    "element": "53d54995-70ea-f20a-08ee-b341067213fe",
+    "text": "Mais histórias de aventura"
+   },
+   {
+    "element": "53d54995-70ea-f20a-08ee-b34106721400",
+    "text": "Há perguntas que ninguém respondeu ainda. E há histórias de quem ficou sem saída e voltou vivo."
+   }
+  ],
+  "subtitulo_pt": "Quem tem razão?",
+  "botao1_pt": "Mistérios sem Resposta",
+  "head": "<link rel=\"stylesheet\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/series/series-1.1.0.css\">\n<meta name=\"was-icone\" content=\"tribunal\">\n<meta property=\"og:image\" content=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/teaser/og/tribunal.jpg\">",
+  "footer": "<!-- 24/12/2026 Entrada de O Tribunal da História (chat 74). Guia: ferramentas/tribunal/APLICAR.md. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/series/series-1.1.0.js\" defer></script>",
+  "linguas": {
+   "en": {
+    "localeId": "6b084c5316d65d07bf2c66d0",
+    "title": "The Court of History",
+    "seo": {
+     "title": "The Court of History: who’s right? | WAS",
+     "description": "The great disputes of exploration: Brazil, Columbus, the North Pole, Everest, Marco Polo and the first flight. Versions, evidence and today’s balance."
+    },
+    "nodes": [
+     {
+      "nodeId": "029b97b6-9ae0-93fe-d849-21645a9b14f9",
+      "text": "<h1 class=\"pg-avex-head-title\">The Court of History</h1>"
+     },
+     {
+      "nodeId": "SUB",
+      "text": "<p class=\"dw-p\">Who’s Right?</p>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c7b",
+      "text": "<p class=\"dw-lead\">Did Pinzón reach Brazil before Cabral? Was Columbus really from Genoa? Who flew first? The great quarrels in the history of exploration come to this court with names, documents and dates. You hear each version, look at the evidence and see which way the scales tip today. The WAS hands down no verdict. The trial goes on.</p>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88492",
+      "text": "<div class=\"dw-fact-l\">House rule</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88494",
+      "text": "<div class=\"dw-fact-v\">each side speaks with its best arguments; every piece of evidence has a source</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88496",
+      "text": "<div class=\"dw-fact-l\">The scales in each case</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88498",
+      "text": "<div class=\"dw-fact-v\">a tie, tips to one side, almost all on one side or depends on the criterion: it shows where the research stands today, not a verdict</div>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c8a",
+      "text": "<p class=\"dw-small\">Each case ends with the sources for each side. If you know a better source, write to the WAS.</p>"
+     },
+     {
+      "nodeId": "2b556144-7fd2-e8fb-6f0d-a4844208e570",
+      "text": "<h2 class=\"dw-h2\">The cases</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b341067213fe",
+      "text": "<h2 class=\"dw-h2\">More adventure stories</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b34106721400",
+      "text": "<p class=\"dw-p\">Some questions nobody has answered yet. And some stories are about people who ran out of options and came back alive.</p>"
+     },
+     {
+      "nodeId": "B1",
+      "text": "<a class=\"dw-btn\" data-wf-link-page-id=\"6b2ce9ed36a23c8c19255c08\">Unsolved Mysteries</a>"
+     },
+     {
+      "nodeId": "00d5ac89-429e-99fa-805d-bd696a16b132",
+      "text": "<a class=\"dw-btn\" data-wf-link-page-id=\"6b2ce9e2b8c0808bb6630fde\">Survivors</a>"
+     }
+    ]
+   },
+   "es": {
+    "localeId": "6b084c5316d65d07bf2c66d1",
+    "title": "El Tribunal de la Historia",
+    "seo": {
+     "title": "El Tribunal de la Historia: ¿quién tiene razón? | WAS",
+     "description": "Las grandes disputas de la exploración: Brasil, Colón, el Polo Norte, el Everest, Marco Polo y el primer vuelo. Versiones, pruebas y la balanza de hoy."
+    },
+    "nodes": [
+     {
+      "nodeId": "029b97b6-9ae0-93fe-d849-21645a9b14f9",
+      "text": "<h1 class=\"pg-avex-head-title\">El Tribunal de la Historia</h1>"
+     },
+     {
+      "nodeId": "SUB",
+      "text": "<p class=\"dw-p\">¿Quién tiene razón?</p>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c7b",
+      "text": "<p class=\"dw-lead\">¿Pinzón llegó a Brasil antes que Cabral? ¿Colón era de verdad de Génova? ¿Quién voló primero? Las grandes disputas de la historia de la exploración llegan a este tribunal con nombre, documento y fecha. Tú oyes cada versión, ves las pruebas y descubres hacia dónde se inclina hoy la balanza. La WAS no dicta sentencia. El juicio continúa.</p>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88492",
+      "text": "<div class=\"dw-fact-l\">Regla de la casa</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88494",
+      "text": "<div class=\"dw-fact-v\">cada lado habla con sus mejores argumentos; toda prueba tiene fuente</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88496",
+      "text": "<div class=\"dw-fact-l\">La balanza de cada caso</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88498",
+      "text": "<div class=\"dw-fact-v\">empate, se inclina hacia un lado, casi todos de un lado o depende del criterio: es donde están hoy los estudios, no una sentencia</div>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c8a",
+      "text": "<p class=\"dw-small\">Cada caso trae al final las fuentes de cada lado. Si conoces una fuente mejor, escribe a la WAS.</p>"
+     },
+     {
+      "nodeId": "2b556144-7fd2-e8fb-6f0d-a4844208e570",
+      "text": "<h2 class=\"dw-h2\">Los casos</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b341067213fe",
+      "text": "<h2 class=\"dw-h2\">Más historias de aventura</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b34106721400",
+      "text": "<p class=\"dw-p\">Hay preguntas que nadie ha respondido todavía. Y hay historias de quienes se quedaron sin salida y volvieron vivos.</p>"
+     },
+     {
+      "nodeId": "B1",
+      "text": "<a class=\"dw-btn\" data-wf-link-page-id=\"6b2ce9ed36a23c8c19255c08\">Misterios sin Respuesta</a>"
+     },
+     {
+      "nodeId": "00d5ac89-429e-99fa-805d-bd696a16b132",
+      "text": "<a class=\"dw-btn\" data-wf-link-page-id=\"6b2ce9e2b8c0808bb6630fde\">Supervivientes</a>"
+     }
+    ]
+   },
+   "fr": {
+    "localeId": "6b0db0cbbd280a2da6c9d11a",
+    "title": "Le Tribunal de l’Histoire",
+    "seo": {
+     "title": "Le Tribunal de l’Histoire : qui a raison ? | WAS",
+     "description": "Les grandes disputes de l’exploration : Brésil, Colomb, pôle Nord, Everest, Marco Polo et le premier vol. Versions, preuves et balance du jour."
+    },
+    "nodes": [
+     {
+      "nodeId": "029b97b6-9ae0-93fe-d849-21645a9b14f9",
+      "text": "<h1 class=\"pg-avex-head-title\">Le Tribunal de l’Histoire</h1>"
+     },
+     {
+      "nodeId": "SUB",
+      "text": "<p class=\"dw-p\">Qui a raison ?</p>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c7b",
+      "text": "<p class=\"dw-lead\">Pinzón a-t-il atteint le Brésil avant Cabral ? Colomb venait-il vraiment de Gênes ? Qui a volé le premier ? Les grandes querelles de l’exploration arrivent devant ce tribunal avec des noms, des documents et des dates. Vous entendez chaque version, voyez les preuves et découvrez où penche la balance. La WAS ne rend pas de verdict. Le procès continue.</p>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88492",
+      "text": "<div class=\"dw-fact-l\">Règle de la maison</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88494",
+      "text": "<div class=\"dw-fact-v\">chaque camp parle avec ses meilleurs arguments ; chaque preuve a sa source</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88496",
+      "text": "<div class=\"dw-fact-l\">La balance de chaque affaire</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88498",
+      "text": "<div class=\"dw-fact-v\">égalité, penche d’un côté, presque tous du même côté ou dépend du critère : c’est l’état actuel des recherches, pas un verdict</div>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c8a",
+      "text": "<p class=\"dw-small\">Chaque affaire cite à la fin les sources de chaque camp. Si vous connaissez une meilleure source, écrivez à la WAS.</p>"
+     },
+     {
+      "nodeId": "2b556144-7fd2-e8fb-6f0d-a4844208e570",
+      "text": "<h2 class=\"dw-h2\">Les affaires</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b341067213fe",
+      "text": "<h2 class=\"dw-h2\">Plus d’histoires d’aventure</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b34106721400",
+      "text": "<p class=\"dw-p\">Il y a des questions auxquelles personne n’a encore répondu. Et des histoires de gens sans issue, revenus vivants.</p>"
+     },
+     {
+      "nodeId": "B1",
+      "text": "<a class=\"dw-btn\" data-wf-link-page-id=\"6b2ce9ed36a23c8c19255c08\">Mystères sans réponse</a>"
+     },
+     {
+      "nodeId": "00d5ac89-429e-99fa-805d-bd696a16b132",
+      "text": "<a class=\"dw-btn\" data-wf-link-page-id=\"6b2ce9e2b8c0808bb6630fde\">Survivants</a>"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -24,8 +24,8 @@ D=pronto({
 'texto':{
 'pt':'''
 # O caso
-Quem chegou primeiro foram os povos indígenas, e isso ninguém discute. O crânio de Luzia, achado em Lagoa Santa, em Minas Gerais, estava numa camada de terra de cerca de 11 mil anos. Em 1500 viviam nessa terra entre 3 milhões de pessoas, na conta do IBGE, e 5 milhões, na da Funai.
-Por isso “descobrimento” é uma palavra ruim. A educadora Raquel Tremembé, do povo Tremembé, pergunta: “Como é que se descobre algo que já existia?” A disputa deste caso é menor: qual navegador europeu chegou primeiro?
+Quem chegou primeiro foram os povos indígenas, e isso ninguém discute. O crânio de Luzia, achado na Lapa Vermelha, em Pedro Leopoldo, na região de Lagoa Santa, em Minas Gerais, estava numa camada de terra de cerca de 11 mil anos. Em 1500 viviam nessa terra entre 3 milhões de pessoas, na conta do IBGE, e 5 milhões, na da Funai.
+A palavra “descobrimento”, portanto, conta a história do ponto de vista de quem veio de fora: para os europeus, a terra era nova; para quem morava nela, não. A disputa deste caso é menor: qual navegador europeu chegou primeiro?
 # As versões
 - **Foi Cabral.** [[/explorers/pedro-alvares-cabral|Pedro Álvares Cabral]] avistou o sul da Bahia em 22 de abril de 1500. Foi recebido pelos Tupiniquim. A chegada dele é a mais bem documentada, e é dela que nasce a presença portuguesa. O historiador Capistrano de Abreu defendeu isso em 1883: aceitava que os espanhóis vieram antes, mas dizia que, pelo efeito na sociedade, os portugueses é que contam. A conta dele deixa os indígenas de fora.
 - **Foi Pinzón.** [[/explorers/vicente-yanez-pinzon|Vicente Yáñez Pinzón]], que comandara a Niña em 1492, chegou em 26 de janeiro de 1500. Chamou o lugar de cabo de Santa María de la Consolación e seguiu até a foz do Amazonas. Entre os que o defendem estão Julio Izquierdo Labrado, Marcondes de Souza e, em 2026, a Revista de Historia Naval, da Espanha.
@@ -46,8 +46,8 @@ Um diário de bordo de Pinzón, com latitudes, resolveria o lugar. Para 1498, fa
 ''',
 'en':'''
 # The case
-Indigenous peoples came first, and nobody disputes that. The skull known as Luzia, found at Lagoa Santa in Minas Gerais, lay in a layer of earth about 11,000 years old. In 1500 between 3 million people, by the count of Brazil’s statistics institute (IBGE), and 5 million, by that of the Indigenous affairs agency (Funai), lived in this land.
-That makes “discovery” a poor word. The educator Raquel Tremembé, of the Tremembé people, asks how anyone can discover something that already existed. The dispute in this case is a smaller one: which European navigator came first?
+Indigenous peoples came first, and nobody disputes that. The skull known as Luzia, found at the Lapa Vermelha rock shelter in Pedro Leopoldo, in the Lagoa Santa region of Minas Gerais, lay in a layer of earth about 11,000 years old. In 1500 between 3 million people, by the count of Brazil’s statistics institute (IBGE), and 5 million, by that of the Indigenous affairs agency (Funai), lived in this land.
+The word “discovery”, then, tells the story from the newcomers’ point of view: the land was new to Europeans, but not to those who lived there. The dispute in this case is a smaller one: which European navigator came first?
 # The versions
 - **It was Cabral.** [[/explorers/pedro-alvares-cabral|Pedro Álvares Cabral]] sighted southern Bahia on 22 April 1500. The Tupiniquim people met him. His is the best documented arrival, and the Portuguese presence grew from it. The historian Capistrano de Abreu argued this in 1883: he accepted that Spaniards came earlier, but held that the Portuguese are the ones who count because of their effect on society. His reckoning leaves Indigenous peoples out.
 - **It was Pinzón.** [[/explorers/vicente-yanez-pinzon|Vicente Yáñez Pinzón]], who had captained the Niña in 1492, arrived on 26 January 1500. He named the place Cape Santa María de la Consolación and sailed on to the mouth of the Amazon. His defenders include Julio Izquierdo Labrado, Marcondes de Souza and, in 2026, Spain’s Revista de Historia Naval.
@@ -68,8 +68,8 @@ A logbook of Pinzón’s with latitudes would settle the place. For 1498 a secon
 ''',
 'es':'''
 # El caso
-Los primeros en llegar fueron los pueblos indígenas, y eso nadie lo discute. El cráneo de Luzia, hallado en Lagoa Santa, en Minas Gerais, estaba en una capa de tierra de unos 11.000 años. En 1500 vivían en esa tierra entre 3 millones de personas, según el instituto de estadística de Brasil (IBGE), y 5 millones, según el organismo de los pueblos indígenas (Funai).
-Por eso “descubrimiento” es una mala palabra. La educadora Raquel Tremembé, del pueblo tremembé, pregunta cómo se descubre algo que ya existía. La disputa de este caso es más pequeña: ¿qué navegante europeo llegó primero?
+Los primeros en llegar fueron los pueblos indígenas, y eso nadie lo discute. El cráneo de Luzia, hallado en el abrigo de Lapa Vermelha, en Pedro Leopoldo, en la región de Lagoa Santa, en Minas Gerais, estaba en una capa de tierra de unos 11.000 años. En 1500 vivían en esa tierra entre 3 millones de personas, según el instituto de estadística de Brasil (IBGE), y 5 millones, según el organismo de los pueblos indígenas (Funai).
+La palabra “descubrimiento”, por tanto, cuenta la historia desde el punto de vista de quien vino de fuera: para los europeos, la tierra era nueva; para quienes vivían en ella, no. La disputa de este caso es más pequeña: ¿qué navegante europeo llegó primero?
 # Las versiones
 - **Fue Cabral.** [[/explorers/pedro-alvares-cabral|Pedro Álvares Cabral]] avistó el sur de Bahía el 22 de abril de 1500. Lo recibieron los tupiniquim. Su llegada es la mejor documentada, y de ella nace la presencia portuguesa. El historiador Capistrano de Abreu lo defendió en 1883: aceptaba que los españoles vinieron antes, pero decía que, por su efecto en la sociedad, los que cuentan son los portugueses. Su cuenta deja fuera a los indígenas.
 - **Fue Pinzón.** [[/explorers/vicente-yanez-pinzon|Vicente Yáñez Pinzón]], que había mandado la Niña en 1492, llegó el 26 de enero de 1500. Llamó al lugar cabo de Santa María de la Consolación y siguió hasta la boca del Amazonas. Lo defienden, entre otros, Julio Izquierdo Labrado, Marcondes de Souza y, en 2026, la Revista de Historia Naval española.
@@ -90,8 +90,8 @@ Un diario de a bordo de Pinzón, con latitudes, resolvería el lugar. Para 1498 
 ''',
 'fr':'''
 # L’affaire
-Les premiers arrivés sont les peuples autochtones, et personne ne le conteste. Le crâne de Luzia, trouvé à Lagoa Santa, dans le Minas Gerais, reposait dans une couche de terre vieille d’environ 11 000 ans. En 1500, entre 3 millions de personnes, selon l’institut brésilien de statistique (IBGE), et 5 millions, selon l’organisme chargé des peuples autochtones (Funai), vivaient sur cette terre.
-« Découverte » est donc un mauvais mot. L’éducatrice Raquel Tremembé, du peuple tremembé, demande comment on peut découvrir ce qui existait déjà. La dispute de cette affaire est plus modeste : quel navigateur européen est arrivé le premier ?
+Les premiers arrivés sont les peuples autochtones, et personne ne le conteste. Le crâne de Luzia, trouvé à l’abri de Lapa Vermelha, à Pedro Leopoldo, dans la région de Lagoa Santa (Minas Gerais), reposait dans une couche de terre vieille d’environ 11 000 ans. En 1500, entre 3 millions de personnes, selon l’institut brésilien de statistique (IBGE), et 5 millions, selon l’organisme chargé des peuples autochtones (Funai), vivaient sur cette terre.
+Le mot « découverte » raconte donc l’histoire du point de vue des nouveaux venus : pour les Européens, cette terre était nouvelle ; pour ceux qui y vivaient, non. La dispute de cette affaire est plus modeste : quel navigateur européen est arrivé le premier ?
 # Les versions
 - **C’est Cabral.** [[/explorers/pedro-alvares-cabral|Pedro Álvares Cabral]] aperçut le sud de Bahia le 22 avril 1500. Les Tupiniquim l’accueillirent. Son arrivée est la mieux documentée, et la présence portugaise en découle. L’historien Capistrano de Abreu le soutint en 1883 : il admettait que des Espagnols étaient venus avant, mais jugeait que les Portugais comptent davantage par leur effet sur la société. Son calcul laisse de côté les autochtones.
 - **C’est Pinzón.** [[/explorers/vicente-yanez-pinzon|Vicente Yáñez Pinzón]], capitaine de la Niña en 1492, arriva le 26 janvier 1500. Il nomma l’endroit cap Santa María de la Consolación et poursuivit jusqu’à l’embouchure de l’Amazone. Parmi ses défenseurs : Julio Izquierdo Labrado, Marcondes de Souza et, en 2026, la Revista de Historia Naval espagnole.
@@ -116,7 +116,7 @@ Un journal de bord de Pinzón, avec des latitudes, fixerait le lieu. Pour 1498, 
 ('Pesquisa FAPESP, Luzia (2012)','https://revistapesquisa.fapesp.br/a-am%c3%a9rica-de-luzia/','povos indígenas'),
 ('Pesquisa FAPESP, os Tupiniquim e a conta do IBGE (2020)','https://revistapesquisa.fapesp.br/en/the-last-of-the-tupiniquim/','povos indígenas'),
 ('Pesquisa FAPESP, a conta da Funai','https://revistapesquisa.fapesp.br/diversidade-brasileira/','povos indígenas'),
-('Band, Raquel Tremembé (2026)','https://www.band.com.br/noticias/o-que-os-povos-indigenas-tem-a-comemorar-no-dia-19-de-abril-202604190530','povos indígenas'),
+('Agência Minas, Luzia e a Lapa Vermelha (2024)','https://www.agenciaminas.mg.gov.br/noticia/descoberta-de-luzia-um-dos-esqueletos-mais-antigos-das-americas-completa-50-anos','povos indígenas'),
 ('Capistrano de Abreu, O Descobrimento do Brasil','https://fundar.org.br/wp-content/uploads/2021/06/o-descobrimento-do-brasil.pdf','Cabral'),
 ('Revista de História, USP: as cartas de 1500 e 1501','https://revhistoria2.webhostusp.sti.usp.br/wp-content/uploads/revistas/043/A007N043.pdf','Cabral'),
 ('Julio Izquierdo Labrado, Huelva en su Historia','https://uhu.es/publicaciones/ojs/index.php/huelvahistoria/es/article/download/917/1463/3748','Pinzón'),

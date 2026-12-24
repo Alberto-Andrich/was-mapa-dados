@@ -1,0 +1,47 @@
+/* 1.1.0 (24/12/2026, chat 74): = 1.0.0 + a balança do Tribunal da História, reconhecida pelo <meta name="was-icone" content="tribunal"> que o head da entrada e do modelo trazem (não depende do número da página). Desfazer: voltar ao 1.0.0. */
+/* WAS ícones do cabeçalho 1.0.0 (24/12/2026). Põe o ícone branco no quadrado vermelho que está vazio.
+   Só CSS: o quadrado é o ::before do bloco do título, e o ícone entra como fundo dele. Cada modelo é
+   reconhecido pelo data-wf-page do <html>. Só baixa o ícone da página aberta.
+   No celular (até 767 px) o quadrado vira uma barra de 6 px, sem ícone, como já é hoje.
+   Desfazer: tirar o <link> do head do site. */
+html{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/expedicoes-1.svg")}
+html[data-wf-page="64deae254b5dc28b3180422a"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/uma-foto-uma-historia-1.svg")}
+html[data-wf-page="6b1a5d8ff97222441280ad12"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/guias-de-destino-1.svg")}
+html[data-wf-page="6b1a6137ad18f187d149ac16"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/guias-de-destino-1.svg")}
+html[data-wf-page="6b1914422cd4eee437582df8"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/expedicoes-historicas-1.svg")}
+html[data-wf-page="6b06eba4a94eb08bc36d10e3"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/grandes-exploradores-1.svg")}
+html[data-wf-page="64deae254b5dc28b3180425f"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/aventureiros-1.svg")}
+html[data-wf-page="64deae254b5dc28b31804249"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/videos-1.svg")}
+html[data-wf-page="64deae254b5dc28b31804268"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/historico-atividades-1.svg")}
+html[data-wf-page="64deae254b5dc28b3180422b"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/historico-atividades-1.svg")}
+html[data-wf-page="64deae254b5dc28b31804266"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/galerias-1.svg")}
+html[data-wf-page="6b07281cd0b10324ea21dc46"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/linha-do-tempo-1.svg")}
+html[data-wf-page="64deae254b5dc28b318042a2"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/o-que-fazemos-1.svg")}
+html[data-wf-page="6b06f69d37effe81a4904646"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/explorar-aviacao-1.svg")}
+html[data-wf-page="6b082dde062c95cfb2c69ff7"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/explorar-cavernas-1.svg")}
+html[data-wf-page="6b06f69f90b17d0290b56ca3"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/explorar-ciencia-1.svg")}
+html[data-wf-page="6b0787455aa453847bd44a5d"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/explorar-desertos-1.svg")}
+html[data-wf-page="6b0834a0bab11ca76b92a2d9"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/explorar-espaco-1.svg")}
+html[data-wf-page="6b06f69fdfd29715e058f7eb"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/explorar-montanhas-1.svg")}
+html[data-wf-page="6b06f69c0419854805cc699c"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/explorar-oceanos-1.svg")}
+html[data-wf-page="6b06f69beba49f251069b7e9"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/explorar-polos-1.svg")}
+html[data-wf-page="6b0823c962cf93e2a3744302"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/explorar-rios-1.svg")}
+html[data-wf-page="6b081ca5bab11ca76b8dbcc4"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/explorar-selvas-1.svg")}
+html[data-wf-page="6b06f69f19afdea11e46b37d"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/explorar-sertao-1.svg")}
+html[data-wf-page="64deae254b5dc28b31804250"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/entrevistas-1.svg")}
+html[data-wf-page="64deae254b5dc28b318041bd"]{--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/conteudo-geral-1.svg")}
+html:has(meta[name="was-icone"][content="tribunal"]){--was-ic:url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/tribunal-1.svg")}
+/* A. quadrados vazios. Quem já tem ícone (img.ds-head-icon com imagem) não muda. */
+@media (min-width:768px){
+html[data-wf-page] .pg-avex-head-div:not(:has(.ds-head-icon:not(.w-dyn-bind-empty)))::before,
+html[data-wf-page] .pg-historico-header-div:not(:has(.ds-head-icon:not(.w-dyn-bind-empty)))::before,
+html[data-wf-page] .cpg-historico-title-div:not(:has(.ds-head-icon:not(.w-dyn-bind-empty)))::before,
+html[data-wf-page] .cpg-videos-head:not(:has(.ds-head-icon:not(.w-dyn-bind-empty)))::before,
+html[data-wf-page] .cpg-umafoto-head:not(:has(.ds-head-icon:not(.w-dyn-bind-empty)))::before,
+html[data-wf-page] .pg-galeria-titlediv:not(:has(.ds-head-icon:not(.w-dyn-bind-empty)))::before,
+html[data-wf-page] .pg-expedicoes-head:not(:has(.ds-head-icon:not(.w-dyn-bind-empty)))::before,
+html[data-wf-page] .pg-equipe-div:not(:has(.ds-head-icon:not(.w-dyn-bind-empty)))::before,
+html[data-wf-page] .entrevistas-head:not(:has(.ds-head-icon:not(.w-dyn-bind-empty)))::before,
+html[data-wf-page] .pg-blog-title:not(:has(.ds-head-icon:not(.w-dyn-bind-empty)))::before,
+html[data-wf-page] .head-default.pgs-sobre:not(:has(.ds-head-icon:not(.w-dyn-bind-empty)))::before{background-image:var(--was-ic);background-repeat:no-repeat;background-position:50% 50%;background-size:62.5% 62.5%}
+}

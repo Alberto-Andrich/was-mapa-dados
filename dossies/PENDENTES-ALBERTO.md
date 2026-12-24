@@ -309,3 +309,15 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - Mostrar só ordens de grandeza com "+": 100+, 200+, 300+, 500+, 1000+. Nada de 270+ ou 520+. A conta real continua por trás. Destinos viram 500+ em 501; exploradores, 300+ em 301. Idiomas: nomes escritos embaixo. Teaser 3.1.8.
 - Burocracia de viagem: chegar a 201 (hoje 199) com territórios de regra própria; texto "países e territórios".
 ## REGRA (17h18): quando ele escreve no meio de um trabalho, responder e CONTINUAR automaticamente o que estava sendo feito, sem esperar ordem. Entra em todo prompt.
+- TRIBUNAL: 6 casos aprovados na leitura final (17h30). Prévias mandadas a ele: Brasil e Primeiro voo. AGUARDA: (1) povos indígenas abrindo o caso do Brasil, concorda?; (2) citação de Raquel Tremembé (Band, abril/2026), pode?; (3) SIM para o caso Santos-Dumont e Wright antes de publicar.
+
+## FIM DO WAS INICIAL 74 (24/12/2026, 17h23 a 17h56)
+- Bandwidth: 264,83 GB no ciclo (4/12 a 3/1); pico de 37,72 GB em 15/12; 180 MB em 24/12 até 17h23. Ele pediu para passar ao chat 75.
+- FEITO: contagem do teaser mostrava NaN (erro meu, 3.1.8 a 3.1.10); contagem some só no quarto de cima; crédito "/WAS" no mosaico do teaser (Alberto Andrich, Ruver Bandeira, Alexandre Socci, Valter Patrial, Roy Rudnick e Michelle Weiss). Teaser 3.1.12 no ar.
+- FALTA: "/WAS" nos créditos dessas pessoas no resto do portal. PERGUNTAS: Valter ou Walter Patrial? Arthur Simões e Igor Bely também são da WAS?
+- TRIBUNAL: Santos-Dumont × Wright, OK (17h56). Ibn Majid e Vasco da Gama (tese), OK (17h56). Brasil: Luzia corrigida (Lapa Vermelha, Pedro Leopoldo) e frase de Raquel Tremembé retirada, a pedido dele (17h42). Ele ainda vai ler o resto do caso Brasil.
+- LIVRO OBRIGATÓRIO no acervo: "O povo de Luzia: em busca dos primeiros americanos", Walter Alves Neves e Luís Beethoven Piló, Editora Globo, 2008. Ele leu. Ligar ao caso Brasil.
+- ÍCONES (17h35, REGRA): tudo sai com ícone; pode usar todos os que existem; a cada coisa nova, perguntar a ele qual ícone; melhorar o conjunto depois. Balança do Tribunal: aprovada.
+- MAPA (17h28): ícones mal desenhados em certo zoom, vários deles. MAPA (17h47): lentidão ao redesenhar, sobretudo ao aproximar; estudar otimização.
+- MAPA (17h34): estudar os vazios: Rússia, norte do Canadá, Alasca, Mongólia, China, Coreia, centro dos EUA, Amazônia, interior do Nordeste, Minas, Paraguai, Uruguai, Argentina, Peru, Colômbia, Madagascar.
+- CONTA 2 B: primeiro Destaque da Semana (Saqqara). Resposta em ferramentas/destinos/conta2/plantao-destaques/RESPOSTA-CONTA1.md. NÃO publicar sem o sim dele.
