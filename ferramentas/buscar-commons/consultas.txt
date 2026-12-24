@@ -1,5 +1,5 @@
-Torres del Paine towers
-Chelonia mydas swimming
-Cryptothele spider
-Orcinus orca
-green sea turtle
+intitle:"Green turtle swimming over coral reefs in Kona"
+intitle:"Killerwhales jumping"
+intitle:"Torres del Paine"
+intitle:"Chelonia mydas"
+intitle:"Cryptothele"
