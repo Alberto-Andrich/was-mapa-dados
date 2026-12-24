@@ -7,3 +7,6 @@ Vale para as duas contas, para todo chat e entra em TODO prompt.
 4. Todo guia manda o leitor confirmar no canal oficial antes de ir.
 5. Reler o que já está no ar vale mais do que escrever página nova.
 6. Página fraca ou parecida com outra: melhorar, juntar ou tirar da busca.
+
+## Aviso no fim das páginas (Alberto, 24/12/2026, 10h24)
+Todo destino, lugar aonde a pessoa pode querer ir e atividade termina com o aviso "Antes de ir" (`ferramentas/aviso-aventura/TEXTO.md`, 4 línguas): toda aventura tem risco; a WAS é a porta de entrada; quem decide confirma com autoridades locais, guias e agências experientes. O aviso NÃO dispensa a página de estar certa: as regras acima continuam valendo.
