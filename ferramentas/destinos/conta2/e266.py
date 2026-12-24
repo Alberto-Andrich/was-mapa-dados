@@ -6,7 +6,7 @@ D = dict(
  photo_file='Ephesus Celsus Library Façade.jpg', icon='expedicao', explorers=[],
  sameAs=['https://en.wikipedia.org/wiki/Ephesus', 'https://whc.unesco.org/en/list/1018'],
  alt_names=['Éfeso', 'Ephesus', 'Ephesos', 'Éphèse', 'Efes', 'Efes Antik Kenti', 'Efes Örenyeri', 'Apasa', 'Arsinoea', 'Ayasuluk', 'Ayasoluk', 'Selçuk', 'Selcuk', 'Biblioteca de Celso', 'Library of Celsus', 'Bibliothèque de Celsus', 'Templo de Ártemis', 'Temple of Artemis', 'Temple d’Artémis', 'Artemision', 'Terrace Houses', 'Casas em terraço', 'Casas adosadas', 'Yamaç Evler', 'Curetes Street', 'Şirince', 'Sirince', 'House of the Virgin Mary', 'Meryemana', 'Kuşadası', 'Izmir', 'Turquia', 'Türkiye', 'Turquía', 'Turquie'],
- mm={'k': 'D', 'c': [27.3419, 37.9411, 'Ephesus'], 'bb': [27.30, 27.48, 37.90, 37.98],
+ mm={'k': 'D', 'c': [27.3419, 37.9411, 'Ephesus'], 'bb': [27.30, 27.48, 37.90, 37.98], 'mz': 13,
      'pts': [[27.3667, 37.9500, 'Selçuk', 'poi'], [27.4331, 37.9414, 'Şirince', 'poi']]},
  months=['lo', 'lo', 'mid', 'hi', 'hi', 'mid', 'lo', 'lo', 'hi', 'hi', 'mid', 'lo'],
  legend={'pt': ('Dias agradáveis e pouca chuva, abr., maio, set. e out.', 'Mais chuva, mar. e nov., ou 31 °C sem sombra, jun.', 'Calor de 34 °C, jul. e ago., ou frio e chuva, dez. a fev.'),

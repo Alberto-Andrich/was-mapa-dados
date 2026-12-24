@@ -6,7 +6,7 @@ D = dict(
  photo_file='Isla Juan Fernandez (vista hacia Robinson Crusoe desde Montaña).jpg', icon='expedicao', explorers=[],
  sameAs=['https://en.wikipedia.org/wiki/Juan_Fern%C3%A1ndez_Islands', 'https://en.wikipedia.org/wiki/Robinson_Crusoe_Island'],
  alt_names=['Juan Fernández', 'Juan Fernandez', 'Archipiélago Juan Fernández', 'Arquipélago Juan Fernández', 'Juan Fernández Islands', 'Archipel Juan Fernández', 'Isla Robinson Crusoe', 'Ilha Robinson Crusoe', 'Robinson Crusoe Island', 'Île Robinson Crusoé', 'Más a Tierra', 'Más Afuera', 'Isla Alejandro Selkirk', 'Alexander Selkirk Island', 'Santa Clara', 'San Juan Bautista', 'Bahía Cumberland', 'Cumberland Bay', 'Mirador de Selkirk', 'El Yunque', 'Chile', 'Chili'],
- mm={'k': 'D', 'c': [-78.8333, -33.6333, 'San Juan Bautista'], 'bb': [-79.06, -78.74, -33.76, -33.57],
+ mm={'k': 'D', 'c': [-78.8333, -33.6333, 'San Juan Bautista'], 'bb': [-79.06, -78.66, -33.78, -33.55], 'mz': 12,
      'pts': [[-78.9286, -33.6667, 'Aeródromo', 'poi'], [-79.0014, -33.7019, 'Santa Clara', 'poi']]},
  months=['hi', 'hi', 'hi', 'mid', 'lo', 'lo', 'lo', 'lo', 'lo', 'mid', 'hi', 'hi'],
  legend={'pt': ('Mais seco e ameno, com voos de turismo, nov. a mar.', 'Poucos voos, abr. e out.', 'Chuva e sem voo comercial, mai. a set.'),
