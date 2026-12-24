@@ -1,0 +1,504 @@
+{
+ "survivors": {
+  "criar": {
+   "title": "Sobreviventes",
+   "slug": "survivors",
+   "duplicateOf": "6b0a46f8eddb0b21c3b4a554",
+   "seo": {
+    "title": "Sobreviventes: histórias reais de quem voltou vivo | WAS",
+    "description": "Naufrágios, quedas de avião, gelo e deserto: histórias reais de quem sobreviveu, com fontes, o que deu errado e o que cada pessoa fez para voltar."
+   }
+  },
+  "set_text_pt": [
+   {
+    "element": "029b97b6-9ae0-93fe-d849-21645a9b14f9",
+    "text": "Sobreviventes"
+   },
+   {
+    "element": "f69bc8ee-e7c3-6134-c730-db563fa65c7b",
+    "text": "Gente comum e grandes exploradores que ficaram sem barco, sem avião ou sem caminho, e voltaram vivos. Em cada história, procuramos três coisas: o que deu errado, o que a pessoa fez e o que fica para quem viaja."
+   },
+   {
+    "element": "2001dbef-6d57-b7ac-5b24-461fa2a88492",
+    "text": "Regra da casa"
+   },
+   {
+    "element": "2001dbef-6d57-b7ac-5b24-461fa2a88494",
+    "text": "quem morreu também tem nome; os fatos são conferidos em fonte, nada inventado"
+   },
+   {
+    "element": "2001dbef-6d57-b7ac-5b24-461fa2a88496",
+    "text": "Imagens"
+   },
+   {
+    "element": "2001dbef-6d57-b7ac-5b24-461fa2a88498",
+    "text": "fotos, gravuras e pinturas de uso livre, sempre com crédito"
+   },
+   {
+    "element": "f69bc8ee-e7c3-6134-c730-db563fa65c8a",
+    "text": "Cada história traz as fontes no fim. Algumas moram nos Perrengues da Aventura, e o cartão leva direto para lá. Se achar um erro, escreva para a WAS."
+   },
+   {
+    "element": "2b556144-7fd2-e8fb-6f0d-a4844208e570",
+    "text": "As histórias"
+   },
+   {
+    "element": "53d54995-70ea-f20a-08ee-b341067213fe",
+    "text": "Antes da sua viagem"
+   },
+   {
+    "element": "53d54995-70ea-f20a-08ee-b34106721400",
+    "text": "O que mais atrasa um resgate é ninguém saber para onde você foi. Deixe o seu plano com alguém antes de sair, ou siga para as histórias mais leves."
+   },
+   {
+    "element": "a26f323c-e006-0e20-1564-99293b01376e",
+    "text": "Deixar o meu plano"
+   },
+   {
+    "element": "c065ddb3-e4b7-5a62-4315-4507b27fad65",
+    "text": "Perrengues da Aventura"
+   }
+  ],
+  "set_link_pt": [
+   {
+    "element": "a26f323c-e006-0e20-1564-99293b01376e",
+    "linkType": "page",
+    "link": "6b2c5f149e124f13db34d015"
+   },
+   {
+    "element": "c065ddb3-e4b7-5a62-4315-4507b27fad65",
+    "linkType": "page",
+    "link": "6b0a46f8eddb0b21c3b4a554"
+   }
+  ],
+  "head": "<link rel=\"stylesheet\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/series/series-1.0.0.css\">\n<meta property=\"og:image\" content=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/teaser/og/sobreviventes.jpg\">",
+  "footer": "<!-- 24/12/2026 Página de entrada da série (chat 74). Guia: dossies/series/APLICAR-2026-12-24.md. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/series/series-1.0.0.js\" defer></script>",
+  "linguas": {
+   "en": {
+    "localeId": "6b084c5316d65d07bf2c66d0",
+    "title": "Survivors",
+    "seo": {
+     "title": "Survivors: true stories of people who made it back | WAS",
+     "description": "Shipwrecks, plane crashes, ice and desert: true, sourced stories of people who survived, what went wrong and what each of them did to get back."
+    },
+    "nodes": [
+     {
+      "nodeId": "029b97b6-9ae0-93fe-d849-21645a9b14f9",
+      "text": "<h1 class=\"pg-avex-head-title\">Survivors</h1>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c7b",
+      "text": "<p class=\"dw-lead\">Ordinary people and great explorers who lost their boat, their plane or their way, and came back alive. In each story we look for three things: what went wrong, what the person did and what it leaves for travellers.</p>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88492",
+      "text": "<div class=\"dw-fact-l\">House rule</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88494",
+      "text": "<div class=\"dw-fact-v\">those who died have names too; facts are checked against sources, nothing is made up</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88496",
+      "text": "<div class=\"dw-fact-l\">Images</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88498",
+      "text": "<div class=\"dw-fact-v\">free-to-use photos, prints and paintings, always credited</div>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c8a",
+      "text": "<p class=\"dw-small\">Each story lists its sources at the end. Some live in Adventure Mishaps, and the card takes you straight there. If you find a mistake, write to the WAS.</p>"
+     },
+     {
+      "nodeId": "2b556144-7fd2-e8fb-6f0d-a4844208e570",
+      "text": "<h2 class=\"dw-h2\">The stories</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b341067213fe",
+      "text": "<h2 class=\"dw-h2\">Before your own trip</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b34106721400",
+      "text": "<p class=\"dw-p\">A rescue is slower when nobody knows where you went. Leave your plan with someone before you set out, or carry on to some lighter stories.</p>"
+     },
+     {
+      "nodeId": "a26f323c-e006-0e20-1564-99293b01376e",
+      "text": "<a class=\"dw-btn\" href=\"/trip-plan\">Leave my plan</a>"
+     },
+     {
+      "nodeId": "c065ddb3-e4b7-5a62-4315-4507b27fad65",
+      "text": "<a class=\"dw-btn\" href=\"/mishaps\">Adventure Mishaps</a>"
+     }
+    ]
+   },
+   "es": {
+    "localeId": "6b084c5316d65d07bf2c66d1",
+    "title": "Supervivientes",
+    "seo": {
+     "title": "Supervivientes: historias reales de quienes volvieron | WAS",
+     "description": "Naufragios, accidentes de avión, hielo y desierto: historias reales de quienes sobrevivieron, con fuentes, qué salió mal y qué hizo cada persona."
+    },
+    "nodes": [
+     {
+      "nodeId": "029b97b6-9ae0-93fe-d849-21645a9b14f9",
+      "text": "<h1 class=\"pg-avex-head-title\">Supervivientes</h1>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c7b",
+      "text": "<p class=\"dw-lead\">Gente común y grandes exploradores que se quedaron sin barco, sin avión o sin camino, y volvieron vivos. En cada historia buscamos tres cosas: qué salió mal, qué hizo la persona y qué te deja si viajas.</p>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88492",
+      "text": "<div class=\"dw-fact-l\">Regla de la casa</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88494",
+      "text": "<div class=\"dw-fact-v\">quienes murieron también tienen nombre; los hechos se comprueban en las fuentes, nada inventado</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88496",
+      "text": "<div class=\"dw-fact-l\">Imágenes</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88498",
+      "text": "<div class=\"dw-fact-v\">fotos, grabados y pinturas de uso libre, siempre con crédito</div>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c8a",
+      "text": "<p class=\"dw-small\">Cada historia cita sus fuentes al final. Algunas viven en Percances de la Aventura, y la tarjeta te lleva directo allí. Si encuentras un error, escribe a la WAS.</p>"
+     },
+     {
+      "nodeId": "2b556144-7fd2-e8fb-6f0d-a4844208e570",
+      "text": "<h2 class=\"dw-h2\">Las historias</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b341067213fe",
+      "text": "<h2 class=\"dw-h2\">Antes de tu viaje</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b34106721400",
+      "text": "<p class=\"dw-p\">Un rescate tarda más cuando nadie sabe adónde fuiste. Deja tu plan a alguien antes de salir, o sigue con historias más ligeras.</p>"
+     },
+     {
+      "nodeId": "a26f323c-e006-0e20-1564-99293b01376e",
+      "text": "<a class=\"dw-btn\" href=\"/trip-plan\">Dejar mi plan</a>"
+     },
+     {
+      "nodeId": "c065ddb3-e4b7-5a62-4315-4507b27fad65",
+      "text": "<a class=\"dw-btn\" href=\"/mishaps\">Percances de la Aventura</a>"
+     }
+    ]
+   },
+   "fr": {
+    "localeId": "6b0db0cbbd280a2da6c9d11a",
+    "title": "Survivants",
+    "seo": {
+     "title": "Survivants : histoires vraies de ceux qui sont revenus | WAS",
+     "description": "Naufrages, accidents d’avion, glace et désert : histoires vraies et sourcées de ceux qui ont survécu, ce qui a mal tourné et ce qu’ils ont fait."
+    },
+    "nodes": [
+     {
+      "nodeId": "029b97b6-9ae0-93fe-d849-21645a9b14f9",
+      "text": "<h1 class=\"pg-avex-head-title\">Survivants</h1>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c7b",
+      "text": "<p class=\"dw-lead\">Des gens ordinaires et de grands explorateurs privés de bateau, d’avion ou de chemin, et revenus vivants. Dans chaque histoire, nous cherchons trois choses : ce qui a mal tourné, ce que la personne a fait et ce qu’il en reste pour les voyageurs.</p>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88492",
+      "text": "<div class=\"dw-fact-l\">Règle de la maison</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88494",
+      "text": "<div class=\"dw-fact-v\">ceux qui sont morts ont aussi un nom ; les faits sont vérifiés à la source, rien n’est inventé</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88496",
+      "text": "<div class=\"dw-fact-l\">Images</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88498",
+      "text": "<div class=\"dw-fact-v\">photos, gravures et peintures libres de droits, toujours créditées</div>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c8a",
+      "text": "<p class=\"dw-small\">Chaque histoire cite ses sources à la fin. Certaines se trouvent dans les Galères de l’aventure, et la carte vous y mène directement. Si vous trouvez une erreur, écrivez à la WAS.</p>"
+     },
+     {
+      "nodeId": "2b556144-7fd2-e8fb-6f0d-a4844208e570",
+      "text": "<h2 class=\"dw-h2\">Les histoires</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b341067213fe",
+      "text": "<h2 class=\"dw-h2\">Avant votre voyage</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b34106721400",
+      "text": "<p class=\"dw-p\">Un sauvetage est plus lent quand personne ne sait où vous êtes parti. Laissez votre plan à quelqu’un avant de partir, ou poursuivez avec des histoires plus légères.</p>"
+     },
+     {
+      "nodeId": "a26f323c-e006-0e20-1564-99293b01376e",
+      "text": "<a class=\"dw-btn\" href=\"/trip-plan\">Laisser mon plan</a>"
+     },
+     {
+      "nodeId": "c065ddb3-e4b7-5a62-4315-4507b27fad65",
+      "text": "<a class=\"dw-btn\" href=\"/mishaps\">Galères de l’aventure</a>"
+     }
+    ]
+   }
+  }
+ },
+ "unsolved-mysteries": {
+  "criar": {
+   "title": "Mistérios sem Resposta",
+   "slug": "unsolved-mysteries",
+   "duplicateOf": "6b0a46f8eddb0b21c3b4a554",
+   "seo": {
+    "title": "Mistérios sem Resposta: o que ainda não se sabe | WAS",
+    "description": "Aviões, navios e exploradores que sumiram, lugares e escritas sem explicação: o que se sabe, o que se supõe, o que já caiu e o que resolveria cada caso."
+   }
+  },
+  "set_text_pt": [
+   {
+    "element": "029b97b6-9ae0-93fe-d849-21645a9b14f9",
+    "text": "Mistérios sem Resposta"
+   },
+   {
+    "element": "f69bc8ee-e7c3-6134-c730-db563fa65c7b",
+    "text": "Aviões, navios e exploradores que sumiram, cidades que ninguém achou, escritas que ninguém lê. Em cada caso, separamos o que se sabe, o que se supõe e o que já caiu, e dizemos o que resolveria a pergunta."
+   },
+   {
+    "element": "2001dbef-6d57-b7ac-5b24-461fa2a88492",
+    "text": "Regra da casa"
+   },
+   {
+    "element": "2001dbef-6d57-b7ac-5b24-461fa2a88494",
+    "text": "sem sobrenatural; hipótese aparece como hipótese, e a obra de um povo é daquele povo"
+   },
+   {
+    "element": "2001dbef-6d57-b7ac-5b24-461fa2a88496",
+    "text": "Selo de cada caso"
+   },
+   {
+    "element": "2001dbef-6d57-b7ac-5b24-461fa2a88498",
+    "text": "em aberto, quase resolvido ou em disputa"
+   },
+   {
+    "element": "f69bc8ee-e7c3-6134-c730-db563fa65c8a",
+    "text": "Cada caso traz as fontes no fim. Se achar um erro ou uma pista nova, escreva para a WAS."
+   },
+   {
+    "element": "2b556144-7fd2-e8fb-6f0d-a4844208e570",
+    "text": "Os casos"
+   },
+   {
+    "element": "53d54995-70ea-f20a-08ee-b341067213fe",
+    "text": "Mais histórias de aventura"
+   },
+   {
+    "element": "53d54995-70ea-f20a-08ee-b34106721400",
+    "text": "Algumas respostas apareceram quando ninguém procurava. Outras histórias terminaram com todos de volta."
+   },
+   {
+    "element": "a26f323c-e006-0e20-1564-99293b01376e",
+    "text": "Descobertas por Acaso"
+   },
+   {
+    "element": "c065ddb3-e4b7-5a62-4315-4507b27fad65",
+    "text": "Sobreviventes"
+   }
+  ],
+  "set_link_pt": [
+   {
+    "element": "a26f323c-e006-0e20-1564-99293b01376e",
+    "linkType": "page",
+    "link": "6b0ad1b84342a0a174743515"
+   },
+   {
+    "element": "c065ddb3-e4b7-5a62-4315-4507b27fad65",
+    "linkType": "page",
+    "link": "<ID DA PÁGINA /survivors, passo 5>"
+   }
+  ],
+  "head": "<link rel=\"stylesheet\" href=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/series/series-1.0.0.css\">\n<meta property=\"og:image\" content=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/teaser/og/misterios.jpg\">",
+  "footer": "<!-- 24/12/2026 Página de entrada da série (chat 74). Guia: dossies/series/APLICAR-2026-12-24.md. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/series/series-1.0.0.js\" defer></script>",
+  "linguas": {
+   "en": {
+    "localeId": "6b084c5316d65d07bf2c66d0",
+    "title": "Unsolved Mysteries",
+    "seo": {
+     "title": "Unsolved Mysteries: what we still don’t know | WAS",
+     "description": "Vanished planes, ships and explorers, unexplained places and scripts: what is known, what is guessed, what has been ruled out and what would solve it."
+    },
+    "nodes": [
+     {
+      "nodeId": "029b97b6-9ae0-93fe-d849-21645a9b14f9",
+      "text": "<h1 class=\"pg-avex-head-title\">Unsolved Mysteries</h1>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c7b",
+      "text": "<p class=\"dw-lead\">Planes, ships and explorers that vanished, cities nobody has found, scripts nobody can read. In each case we separate what is known, what is guessed and what has been ruled out, and say what would settle the question.</p>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88492",
+      "text": "<div class=\"dw-fact-l\">House rule</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88494",
+      "text": "<div class=\"dw-fact-v\">nothing supernatural; a hypothesis is called a hypothesis, and a people’s work belongs to that people</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88496",
+      "text": "<div class=\"dw-fact-l\">Label on each case</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88498",
+      "text": "<div class=\"dw-fact-v\">open, nearly solved or disputed</div>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c8a",
+      "text": "<p class=\"dw-small\">Each case lists its sources at the end. If you find a mistake or a new lead, write to the WAS.</p>"
+     },
+     {
+      "nodeId": "2b556144-7fd2-e8fb-6f0d-a4844208e570",
+      "text": "<h2 class=\"dw-h2\">The cases</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b341067213fe",
+      "text": "<h2 class=\"dw-h2\">More adventure stories</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b34106721400",
+      "text": "<p class=\"dw-p\">Some answers turned up when nobody was looking. Other stories ended with everyone back home.</p>"
+     },
+     {
+      "nodeId": "a26f323c-e006-0e20-1564-99293b01376e",
+      "text": "<a class=\"dw-btn\" href=\"/accidental-discoveries\">Accidental Discoveries</a>"
+     },
+     {
+      "nodeId": "c065ddb3-e4b7-5a62-4315-4507b27fad65",
+      "text": "<a class=\"dw-btn\" href=\"/survivors\">Survivors</a>"
+     }
+    ]
+   },
+   "es": {
+    "localeId": "6b084c5316d65d07bf2c66d1",
+    "title": "Misterios sin Respuesta",
+    "seo": {
+     "title": "Misterios sin Respuesta: lo que aún no se sabe | WAS",
+     "description": "Aviones, barcos y exploradores perdidos, lugares y escrituras sin explicar: qué se sabe, qué se supone, qué se descartó y qué resolvería cada caso."
+    },
+    "nodes": [
+     {
+      "nodeId": "029b97b6-9ae0-93fe-d849-21645a9b14f9",
+      "text": "<h1 class=\"pg-avex-head-title\">Misterios sin Respuesta</h1>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c7b",
+      "text": "<p class=\"dw-lead\">Aviones, barcos y exploradores que desaparecieron, ciudades que nadie encontró, escrituras que nadie lee. En cada caso separamos lo que se sabe, lo que se supone y lo que ya se descartó, y decimos qué resolvería la pregunta.</p>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88492",
+      "text": "<div class=\"dw-fact-l\">Regla de la casa</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88494",
+      "text": "<div class=\"dw-fact-v\">nada sobrenatural; una hipótesis se presenta como hipótesis, y la obra de un pueblo es de ese pueblo</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88496",
+      "text": "<div class=\"dw-fact-l\">Sello de cada caso</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88498",
+      "text": "<div class=\"dw-fact-v\">abierto, casi resuelto o en disputa</div>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c8a",
+      "text": "<p class=\"dw-small\">Cada caso cita sus fuentes al final. Si encuentras un error o una pista nueva, escribe a la WAS.</p>"
+     },
+     {
+      "nodeId": "2b556144-7fd2-e8fb-6f0d-a4844208e570",
+      "text": "<h2 class=\"dw-h2\">Los casos</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b341067213fe",
+      "text": "<h2 class=\"dw-h2\">Más historias de aventura</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b34106721400",
+      "text": "<p class=\"dw-p\">Algunas respuestas aparecieron cuando nadie las buscaba. Otras historias terminaron con todos de vuelta.</p>"
+     },
+     {
+      "nodeId": "a26f323c-e006-0e20-1564-99293b01376e",
+      "text": "<a class=\"dw-btn\" href=\"/accidental-discoveries\">Descubrimientos por Casualidad</a>"
+     },
+     {
+      "nodeId": "c065ddb3-e4b7-5a62-4315-4507b27fad65",
+      "text": "<a class=\"dw-btn\" href=\"/survivors\">Supervivientes</a>"
+     }
+    ]
+   },
+   "fr": {
+    "localeId": "6b0db0cbbd280a2da6c9d11a",
+    "title": "Mystères sans réponse",
+    "seo": {
+     "title": "Mystères sans réponse : ce qu’on ignore encore | WAS",
+     "description": "Avions, navires et explorateurs disparus, lieux et écritures inexpliqués : ce qu’on sait, ce qu’on suppose, ce qui est écarté, ce qui trancherait."
+    },
+    "nodes": [
+     {
+      "nodeId": "029b97b6-9ae0-93fe-d849-21645a9b14f9",
+      "text": "<h1 class=\"pg-avex-head-title\">Mystères sans réponse</h1>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c7b",
+      "text": "<p class=\"dw-lead\">Des avions, des navires et des explorateurs disparus, des cités que personne n’a trouvées, des écritures que personne ne lit. Dans chaque cas, nous séparons ce qu’on sait, ce qu’on suppose et ce qui est écarté, et nous disons ce qui trancherait la question.</p>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88492",
+      "text": "<div class=\"dw-fact-l\">Règle de la maison</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88494",
+      "text": "<div class=\"dw-fact-v\">rien de surnaturel ; une hypothèse est présentée comme telle, et l’œuvre d’un peuple appartient à ce peuple</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88496",
+      "text": "<div class=\"dw-fact-l\">Étiquette de chaque cas</div>"
+     },
+     {
+      "nodeId": "2001dbef-6d57-b7ac-5b24-461fa2a88498",
+      "text": "<div class=\"dw-fact-v\">ouvert, presque résolu ou contesté</div>"
+     },
+     {
+      "nodeId": "f69bc8ee-e7c3-6134-c730-db563fa65c8a",
+      "text": "<p class=\"dw-small\">Chaque cas cite ses sources à la fin. Si vous trouvez une erreur ou une nouvelle piste, écrivez à la WAS.</p>"
+     },
+     {
+      "nodeId": "2b556144-7fd2-e8fb-6f0d-a4844208e570",
+      "text": "<h2 class=\"dw-h2\">Les cas</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b341067213fe",
+      "text": "<h2 class=\"dw-h2\">Plus d’histoires d’aventure</h2>"
+     },
+     {
+      "nodeId": "53d54995-70ea-f20a-08ee-b34106721400",
+      "text": "<p class=\"dw-p\">Certaines réponses sont apparues quand personne ne les cherchait. D’autres histoires se sont terminées avec tout le monde de retour.</p>"
+     },
+     {
+      "nodeId": "a26f323c-e006-0e20-1564-99293b01376e",
+      "text": "<a class=\"dw-btn\" href=\"/accidental-discoveries\">Découvertes par hasard</a>"
+     },
+     {
+      "nodeId": "c065ddb3-e4b7-5a62-4315-4507b27fad65",
+      "text": "<a class=\"dw-btn\" href=\"/survivors\">Survivants</a>"
+     }
+    ]
+   }
+  }
+ }
+}
