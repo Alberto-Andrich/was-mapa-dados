@@ -251,3 +251,4 @@ Partes A (`servico-plano.md`), B (`servico-listas.md`) e C (e238 a e262) entregu
 - e284 Costa dos Esqueletos, 24/12/2026 00h50: Sem confirmar em página oficial: preço de Cape Cross (as fontes divergem) e horário da permissão de trânsito (15h ou 13h).
 - e285 Varanasi, 24/12/2026 00h50: Preços de barco, templo e Sarnath vêm de guias de 2026, não de página oficial. O valor da fila paga do Kashi Vishwanath varia de fonte para fonte. Sem decisão final no caso Gyanvapi.
 - e286 Lhasa e o Potala, 24/12/2026 00h50: Texto sóbrio, com a posição da China e a do governo tibetano no exílio. Sem confirmar: fechamento a estrangeiros em 2027 e se a permissão sai para quem entrou sem visto. Preço do Potala vem de agências.
+- e287 Cabanas de Scott e Shackleton, 24/12/2026 00h50: Continente: Antártida. Preço e datas de 2027 e 2028 da Heritage Expeditions. Sem confirmar: gripe aviária na Ilha de Ross e visto da Nova Zelândia para brasileiros.
