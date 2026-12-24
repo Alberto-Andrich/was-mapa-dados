@@ -222,10 +222,10 @@ Partes A (`servico-plano.md`), B (`servico-listas.md`) e C (e238 a e262) entregu
 - Parte A: número da polícia da Nova Zelândia para quem liga de fora, e a ideia de esperar 24 horas na França e na Espanha.
 - e262 Kyoto e Nara: preços e reservas vêm de guias de 2026; conferir nos sites oficiais dos templos antes de publicar.
 - Parte B: a exigência de guia no Corcovado e a lista de caverna não têm fonte brasileira.
-- - Lote 9 completo às 23/12/2026 22h22: partes A, B e C (e238 a e262). e259 e e260 corrigidos: frases sem fonte saíram ou ficaram mais cuidadosas.
-- - Lote 10, parte A, 23/12/2026 23h15: correcoes-lote10.md. ETIAS em 13 guias (e157, e160, e164, e184, e190, e192 a e196, e211, e229, e230) e troca opcional em mais 6; 4 ajustes em e262; trem de Hidroeléctrica e visto de portugueses em e158. Sem confirmação oficial: preço do Kiyomizu-dera e do Ryoan-ji no site do templo.
-- - Lote 10, parte C, 23/12/2026 23h25: aniversarios-2027.md. As nove datas com fonte boa. Em disputa: latitude da Discovery (82°17' na época, 82°11' no recálculo), saída de Riedel e Taunay, dia da queda de Ruth Elder (13 ou 12/10) e nome do pescador do celacanto.
-- - Lote 10, parte B, 23/12/2026 23h35: serie-sobreviventes-1.md, dez casos com fontes, divergências e fotos. Sem confirmar: nomes dos onze mortos do Jascon-4, fim da ação da família de Ezequiel Córdoba, dia da partida e do resgate em ʻAta, datas de quatro mortes no Essex. Callahan já está nos Perrengues.
+- Lote 9 completo às 23/12/2026 22h22: partes A, B e C (e238 a e262). e259 e e260 corrigidos: frases sem fonte saíram ou ficaram mais cuidadosas.
+- Lote 10, parte A, 23/12/2026 23h15: correcoes-lote10.md. ETIAS em 13 guias (e157, e160, e164, e184, e190, e192 a e196, e211, e229, e230) e troca opcional em mais 6; 4 ajustes em e262; trem de Hidroeléctrica e visto de portugueses em e158. Sem confirmação oficial: preço do Kiyomizu-dera e do Ryoan-ji no site do templo.
+- Lote 10, parte C, 23/12/2026 23h25: aniversarios-2027.md. As nove datas com fonte boa. Em disputa: latitude da Discovery (82°17' na época, 82°11' no recálculo), saída de Riedel e Taunay, dia da queda de Ruth Elder (13 ou 12/10) e nome do pescador do celacanto.
+- Lote 10, parte B, 23/12/2026 23h35: serie-sobreviventes-1.md, dez casos com fontes, divergências e fotos. Sem confirmar: nomes dos onze mortos do Jascon-4, fim da ação da família de Ezequiel Córdoba, dia da partida e do resgate em ʻAta, datas de quatro mortes no Essex. Callahan já está nos Perrengues.
 - e263 Marrakech e o Alto Atlas, 23/12/2026 23h50: Sem confirmar: data da tabela do Majorelle (170 dirhams) e preço oficial dos túmulos saadianos e do El Badi (vêm do MoroccoMuseum); reabertura de Tinmel.
 - e264 Veneza, 23/12/2026 23h50: Rever depois de 31/12/2026: a prefeitura vai publicar as regras e isenções da taxa de 2027 em cda.ve.it. Sem confirmar: horário turístico da basílica e do Museu Naval; programa do Carnaval.
 - e265 Vale de Kathmandu, 24/12/2026 00h02: Sem confirmar: data da tabela de ingressos do turismo do Nepal; preço de táxi ficou de fora.
@@ -252,3 +252,23 @@ Partes A (`servico-plano.md`), B (`servico-listas.md`) e C (e238 a e262) entregu
 - e285 Varanasi, 24/12/2026 00h50: Preços de barco, templo e Sarnath vêm de guias de 2026, não de página oficial. O valor da fila paga do Kashi Vishwanath varia de fonte para fonte. Sem decisão final no caso Gyanvapi.
 - e286 Lhasa e o Potala, 24/12/2026 00h50: Texto sóbrio, com a posição da China e a do governo tibetano no exílio. Sem confirmar: fechamento a estrangeiros em 2027 e se a permissão sai para quem entrou sem visto. Preço do Potala vem de agências.
 - e287 Cabanas de Scott e Shackleton, 24/12/2026 00h50: Continente: Antártida. Preço e datas de 2027 e 2028 da Heritage Expeditions. Sem confirmar: gripe aviária na Ilha de Ross e visto da Nova Zelândia para brasileiros.
+
+## Dúvidas e avisos do lote 10 (24/12/2026)
+
+**Para o Alberto ou a Conta 1 decidirem (nada trava a entrega)**
+- e281 Klondike: o alerta precisa de dois países, us e ca. O arquivo aceita um só e está com CA.
+- e270 Choquequirao: os EUA mandam não ir a Abancay e a Vilcabamba, ao lado da trilha. Ficou no modelo comum, com o aviso no resumo. Se preferir, passar para o modelo de atenção especial.
+- e277 Palenque: Chiapas está no nível 3 dos EUA, e o Reino Unido só aceita viagem essencial na rodovia 199. Ficou no modelo comum, com o aviso no resumo.
+- Antônio Sena (serie-sobreviventes-2.md): há denúncia do MPF ligada ao voo. Conferir o resultado na Justiça Federal do Pará antes de publicar.
+- e174 Tayrona e Ciudad Perdida: afirma sem ressalva que o brasileiro precisa do certificado de febre amarela. As fontes de hoje divergem.
+
+**Rever no dia de publicar**
+- Avisos: e271 (Bolívia), e278 (Acatenango), e277 (Chiapas), e286 (Tibete).
+- Muda com data marcada: e264 (regras da taxa de Veneza, depois de 31/12), e269 (castelo, 15/01), e266 (Éfeso, 1º/04), e281 (reserva abre em 13/01), e282 (Lascaux IV reabre em 06/02).
+- Condição do dia: e274 (praia da Ponta Negra), e280 (água alta em Shark Valley).
+
+**Limites da pesquisa**
+- A ferramenta de leitura devolve um resumo da página, muitas vezes de cópia guardada, e não o texto inteiro. Alguns sites oficiais não abriram. Nesses casos o preço veio de guia, agência ou jornal, e a linha do Andamento diz qual.
+- Ninguém conferiu o desenho dos mapas: olhar pinos próximos, sobretudo e265, e274 e e282.
+- Lote 10 completo: partes A, B, C e D (e263 a e287), mais Tromelin e Antônio Sena.
+- Lote 10 completo às 24/12/2026 00h50: partes A, B, C e D (e263 a e287), mais serie-sobreviventes-2.md.
