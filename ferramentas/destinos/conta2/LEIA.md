@@ -244,3 +244,4 @@ Partes A (`servico-plano.md`), B (`servico-listas.md`) e C (e238 a e262) entregu
 - e278 Antigua Guatemala e o Lago Atitlán, 24/12/2026 00h23: Conferir no dia de publicar: o INGUAT pediu em 15/12/2026 para ninguém subir o Acatenango. Preços de ruínas, van e lanchas vêm de um guia local, não de órgão oficial. Última notícia da cianobactéria: 01/07/2026.
 - e274 Manaus e o Encontro das Águas, 24/12/2026 00h33: Sem confirmar: preço do barco da Ceasa e do táxi (guia sem data). A praia da Ponta Negra abre e fecha conforme o rio: conferir no dia.
 - e279 Mesa Verde, 24/12/2026 00h33: Sem confirmar: datas e preços dos tours de 2027 (saem no começo do ano) e a taxa extra de 250 dólares no visto dos EUA (fontes divergem). São 26 tribos associadas, pela lista do parque.
+- e280 Everglades, 24/12/2026 00h33: Sem confirmar: preços de caiaque e barco em Flamingo; taxa extra de 250 dólares no visto. Conferir no dia: água alta em Shark Valley.
