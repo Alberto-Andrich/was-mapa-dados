@@ -13,21 +13,21 @@
    },
    "tese": {
     "pt": "Colombo seria Salvador Fernandes Zarco, filho ilegítimo do duque de Beja, nascido na vila de Cuba. Teria ido à Espanha como agente secreto de D. João II, e o nome da ilha de Cuba lembraria a sua terra.",
-    "en": "Columbus was Salvador Fernandes Zarco, illegitimate son of the Duke of Beja, born in the town of Cuba. He went to Spain as a secret agent of King João II, and the island of Cuba was named after his home town. So the theory goes.",
+    "en": "The theory says that Columbus was Salvador Fernandes Zarco, illegitimate son of the Duke of Beja, born in the town of Cuba. He went to Spain as a secret agent of King João II, and the island of Cuba was named after his home town.",
     "es": "Colón sería Salvador Fernandes Zarco, hijo ilegítimo del duque de Beja, nacido en la villa de Cuba. Habría ido a España como agente secreto de Juan II de Portugal, y el nombre de la isla de Cuba recordaría su tierra.",
     "fr": "Colomb serait Salvador Fernandes Zarco, fils illégitime du duc de Beja, né dans le bourg de Cuba. Il serait allé en Espagne comme agent secret de Jean II du Portugal, et l’île de Cuba porterait le nom de son pays natal."
    },
    "defensores": {
-    "pt": "Mascarenhas Barreto, em livro de 1988, pôs o nascimento em Cuba. Antes dele, Pestana Júnior (1928) e Santos Ferreira e Ferreira de Serpa (1930) já o diziam português. Depois, Manuel Luciano da Silva e Fernando Branco.",
-    "en": "Mascarenhas Barreto placed the birth in Cuba in a 1988 book. Before him, Pestana Júnior (1928) and Santos Ferreira with Ferreira de Serpa (1930) had already called him Portuguese. Later came Manuel Luciano da Silva and Fernando Branco.",
-    "es": "Mascarenhas Barreto situó el nacimiento en Cuba en un libro de 1988. Antes, Pestana Júnior (1928) y Santos Ferreira con Ferreira de Serpa (1930) ya lo decían portugués. Después, Manuel Luciano da Silva y Fernando Branco.",
-    "fr": "Mascarenhas Barreto situa la naissance à Cuba dans un livre de 1988. Avant lui, Pestana Júnior (1928), puis Santos Ferreira et Ferreira de Serpa (1930) le disaient déjà portugais. Ensuite vinrent Manuel Luciano da Silva et Fernando Branco."
+    "pt": "Mascarenhas Barreto, em livro de 1988, pôs o nascimento em Cuba. Antes dele, Pestana Júnior (1928) e Santos Ferreira e Ferreira de Serpa (1930) já o diziam português. Depois, o médico Manuel Luciano da Silva divulgou a ideia.",
+    "en": "Mascarenhas Barreto placed the birth in Cuba in a 1988 book. Before him, Pestana Júnior (1928) and Santos Ferreira with Ferreira de Serpa (1930) had already called him Portuguese. Later the physician Manuel Luciano da Silva promoted the idea.",
+    "es": "Mascarenhas Barreto situó el nacimiento en Cuba en un libro de 1988. Antes, Pestana Júnior (1928) y Santos Ferreira con Ferreira de Serpa (1930) ya lo decían portugués. Después, el médico Manuel Luciano da Silva difundió la idea.",
+    "fr": "Mascarenhas Barreto situa la naissance à Cuba dans un livre de 1988. Avant lui, Pestana Júnior (1928), puis Santos Ferreira et Ferreira de Serpa (1930) le disaient déjà portugais. Ensuite, le médecin Manuel Luciano da Silva diffusa l’idée."
    },
    "maioria": {
-    "pt": "A grande maioria o tem por genovês: atos de notário de Gênova citam Colombo e o pai a partir de 1470. O historiador português Luís Filipe Thomaz refutou a tese em 2015: o nome da ilha é indígena, e Colombo a chamou de Juana.",
-    "en": "The great majority hold that he was Genoese: Genoa’s notarial records name Columbus and his father from 1470 on. The Portuguese historian Luís Filipe Thomaz refuted the theory in 2015: the island’s name is Indigenous, and Columbus called it Juana.",
-    "es": "La gran mayoría lo tiene por genovés: actas notariales de Génova citan a Colón y a su padre desde 1470. El historiador portugués Luís Filipe Thomaz refutó la tesis en 2015: el nombre de la isla es indígena, y Colón la llamó Juana.",
-    "fr": "La grande majorité le tient pour génois : des actes notariés de Gênes citent Colomb et son père dès 1470. L’historien portugais Luís Filipe Thomaz a réfuté la thèse en 2015 : le nom de l’île est autochtone, et Colomb l’appela Juana."
+    "pt": "Quase todos os historiadores o têm por genovês: atos de notário de Gênova citam o pai desde 1439 e Colombo em 1470. O historiador português Luís Filipe Thomaz refutou a tese em 2015: o nome da ilha é indígena, e Colombo a chamou de Juana.",
+    "en": "Almost all historians hold that he was Genoese: Genoa’s notarial records name his father from 1439 and Columbus in 1470. The Portuguese historian Luís Filipe Thomaz rebutted the theory in 2015: the island’s name is Indigenous, and Columbus called it Juana.",
+    "es": "Casi todos los historiadores lo tienen por genovés: actas notariales de Génova citan a su padre desde 1439 y a Colón en 1470. El historiador portugués Luís Filipe Thomaz refutó la tesis en 2015: el nombre de la isla es indígena, y Colón la llamó Juana.",
+    "fr": "Presque tous les historiens le tiennent pour génois : des actes notariés de Gênes citent son père dès 1439 et Colomb en 1470. L’historien portugais Luís Filipe Thomaz a réfuté la thèse en 2015 : le nom de l’île est autochtone, et Colomb l’appela Juana."
    },
    "peso": "rejeitada pela maioria",
    "fontes": [
@@ -75,10 +75,10 @@
     "fr": "L’historien péruvien Luis Ulloa, en 1927. Plus tard, l’Institut Nova Història, qui l’identifie au noble Joan Colom i Bertran."
    },
    "maioria": {
-    "pt": "Não há documento que a prove. A grafia “Colom” não basta, porque a escrita dos nomes variava. Joan Colom já constava como morto em 1488. Os papéis de Gênova e pelo menos 19 contemporâneos apontam para a Ligúria.",
-    "en": "No document proves it. The spelling “Colom” is not enough, because names were written in many ways. Joan Colom was already recorded as dead in 1488. The Genoa papers and at least 19 contemporaries point to Liguria.",
-    "es": "Ningún documento la prueba. La grafía “Colom” no basta, porque los nombres se escribían de muchas formas. Joan Colom ya constaba como muerto en 1488. Los papeles de Génova y al menos 19 contemporáneos apuntan a Liguria.",
-    "fr": "Aucun document ne la prouve. La graphie « Colom » ne suffit pas, car l’écriture des noms variait. Joan Colom figurait déjà comme mort en 1488. Les actes de Gênes et au moins 19 contemporains désignent la Ligurie."
+    "pt": "Não há documento que a prove. A grafia “Colom” não basta, porque a escrita dos nomes variava. Joan Colom já constava como morto em 1488. Os papéis de Gênova e mais de dez contemporâneos apontam para a Ligúria.",
+    "en": "No document proves it. The spelling “Colom” is not enough, because names were written in many ways. Joan Colom was already recorded as dead in 1488. The Genoa papers and more than ten contemporaries point to Liguria.",
+    "es": "Ningún documento la prueba. La grafía “Colom” no basta, porque los nombres se escribían de muchas formas. Joan Colom ya constaba como muerto en 1488. Los papeles de Génova y más de diez contemporáneos apuntan a Liguria.",
+    "fr": "Aucun document ne la prouve. La graphie « Colom » ne suffit pas, car l’écriture des noms variait. Joan Colom figurait déjà comme mort en 1488. Les actes de Gênes et plus de dix contemporains désignent la Ligurie."
    },
    "peso": "rejeitada pela maioria",
    "fontes": [
@@ -126,16 +126,16 @@
     "fr": "Colomb viendrait d’une famille juive de tisserands de soie de la région de Valence et aurait caché son origine. Un documentaire de la télévision espagnole affirma, le 12/10/2024, que l’ADN appuie cette idée."
    },
    "defensores": {
-    "pt": "O arquiteto catalão Francesc Albardaner. O legista José Antonio Lorente, da Universidade de Granada, chegou à mesma conclusão no documentário.",
-    "en": "The Catalan architect Francesc Albardaner. The forensic scientist José Antonio Lorente, of the University of Granada, reached the same conclusion in the documentary.",
-    "es": "El arquitecto catalán Francesc Albardaner. El forense José Antonio Lorente, de la Universidad de Granada, llegó a la misma conclusión en el documental.",
-    "fr": "L’architecte catalan Francesc Albardaner. Le médecin légiste José Antonio Lorente, de l’université de Grenade, arriva à la même conclusion dans le documentaire."
+    "pt": "O arquiteto catalão Francesc Albardaner. O legista José Antonio Lorente, da Universidade de Granada, diz que o DNA aponta uma origem judia no Mediterrâneo ocidental, sem fixar a cidade.",
+    "en": "The Catalan architect Francesc Albardaner. The forensic scientist José Antonio Lorente, of the University of Granada, says the DNA points to a Jewish origin in the western Mediterranean, without fixing the town.",
+    "es": "El arquitecto catalán Francesc Albardaner. El forense José Antonio Lorente, de la Universidad de Granada, dice que el ADN apunta a un origen judío en el Mediterráneo occidental, sin fijar la ciudad.",
+    "fr": "L’architecte catalan Francesc Albardaner. Le médecin légiste José Antonio Lorente, de l’université de Grenade, dit que l’ADN indique une origine juive en Méditerranée occidentale, sans fixer la ville."
    },
    "maioria": {
-    "pt": "Até dezembro de 2026, os dados do DNA não tinham saído em revista científica, e outros geneticistas cobram a publicação. O DNA também não prova a religião de ninguém. Historiadores como Restall e Fernández-Armesto mantêm Gênova.",
-    "en": "As of December 2026 the DNA data had not appeared in a scientific journal, and other geneticists are asking for them. Nor can DNA prove anyone’s religion. Historians such as Restall and Fernández-Armesto stand by Genoa.",
-    "es": "Hasta diciembre de 2026, los datos del ADN no habían salido en una revista científica, y otros genetistas piden que se publiquen. El ADN tampoco prueba la religión de nadie. Historiadores como Restall y Fernández-Armesto mantienen Génova.",
-    "fr": "En décembre 2026, les données ADN n’avaient toujours pas paru dans une revue scientifique, et d’autres généticiens les réclament. L’ADN ne prouve d’ailleurs la religion de personne. Des historiens comme Restall et Fernández-Armesto s’en tiennent à Gênes."
+    "pt": "Até dezembro de 2026, os dados do DNA não tinham saído em revista científica. Um cientista da equipe diz que um estudo já foi enviado a uma delas. O DNA também não prova a religião de ninguém. Historiadores como Restall e Fernández-Armesto mantêm Gênova.",
+    "en": "As of December 2026 the DNA data had not appeared in a scientific journal. One scientist on the team says a study has been submitted to one. Nor can DNA prove anyone’s religion. Historians such as Restall and Fernández-Armesto stand by Genoa.",
+    "es": "Hasta diciembre de 2026, los datos del ADN no habían salido en una revista científica. Un científico del equipo dice que ya se envió un estudio a una. El ADN tampoco prueba la religión de nadie. Historiadores como Restall y Fernández-Armesto mantienen Génova.",
+    "fr": "En décembre 2026, les données ADN n’avaient pas paru dans une revue scientifique. Un scientifique de l’équipe dit qu’une étude a été soumise à l’une d’elles. L’ADN ne prouve d’ailleurs la religion de personne. Des historiens comme Restall et Fernández-Armesto s’en tiennent à Gênes."
    },
    "peso": "rejeitada pela maioria",
    "fontes": [
@@ -219,6 +219,12 @@
      "u": "https://biblioteca.org.ar/libros/153775.pdf",
      "lado": "maioria",
      "data": "2026-12-24"
+    },
+    {
+     "t": "Euronews, 13/04/2026, sobre os limites do estudo",
+     "u": "https://www.euronews.com/2026/04/13/galician-genes-new-study-suggest-christopher-columbus-was-from-spanish-nobility",
+     "lado": "maioria",
+     "data": "2026-12-24"
     }
    ]
   },
@@ -291,10 +297,10 @@
     "fr": "Des autorités dominicaines. En 2006, le directeur du Phare de Colomb, Juan Bautista Mieses, l’a dit à la presse."
    },
    "maioria": {
-    "pt": "Em 2006, cientistas anunciaram que o DNA dos ossos de Sevilha combina com o do irmão de Colombo. Outros peritos acham esse DNA fraco demais. Pode haver partes do corpo nas duas cidades: a caixa dominicana não foi testada.",
-    "en": "In 2006 scientists announced that DNA from the Seville bones matched that of Columbus’s brother. Other experts find that DNA too poor. Parts of the body may lie in both cities: the Dominican box has not been tested.",
-    "es": "En 2006, unos científicos anunciaron que el ADN de los huesos de Sevilla coincide con el del hermano de Colón. Otros expertos lo ven demasiado débil. Puede haber partes en ambas ciudades: la caja dominicana no se ha analizado.",
-    "fr": "En 2006, des scientifiques annoncèrent que l’ADN des os de Séville concorde avec celui du frère de Colomb. D’autres experts le jugent trop dégradé. Le corps est peut-être dans les deux villes : la caisse dominicaine n’a pas été testée."
+    "pt": "Em 2006, cientistas anunciaram que o DNA dos ossos de Sevilha combina com o de Diego, irmão de Colombo. Outros acharam esse DNA fraco demais, e em 2024 a própria equipe passou a ver Diego como primo distante. A caixa dominicana não foi testada: pode haver restos nas duas cidades.",
+    "en": "In 2006 scientists announced that DNA from the Seville bones matched that of Diego, Columbus’s brother. Others found that DNA too poor, and in 2024 the team itself came to see Diego as a distant cousin. The Dominican box has not been tested: there may be remains in both cities.",
+    "es": "En 2006, unos científicos anunciaron que el ADN de los huesos de Sevilla coincide con el de Diego, hermano de Colón. Otros lo vieron demasiado débil, y en 2024 el propio equipo pasó a ver a Diego como primo lejano. La caja dominicana no se ha analizado: puede haber restos en ambas ciudades.",
+    "fr": "En 2006, des scientifiques annoncèrent que l’ADN des os de Séville concorde avec celui de Diego, frère de Colomb. D’autres le jugèrent trop dégradé, et en 2024 l’équipe elle-même vit en Diego un cousin éloigné. La caisse dominicaine n’a pas été testée : les deux villes ont peut-être des restes."
    },
    "peso": "em debate",
    "fontes": [
@@ -321,8 +327,8 @@
  ],
  "john-cabot": [
   {
-   "lon": -53.121,
-   "lat": 48.66,
+   "lon": -53.085,
+   "lat": 48.701,
    "tipo": "chegada",
    "ponto": "lugar",
    "titulo": {
@@ -388,7 +394,7 @@
     "pt": "Cabrillo seria João Rodrigues Cabrilho, nascido em Lapela, na freguesia de Cabril, em Montalegre. “Natural de Palma”, como ele declarou na Espanha, podia querer dizer só morador reconhecido, não o lugar onde nasceu.",
     "en": "On this view, Cabrillo was João Rodrigues Cabrilho, born in Lapela, in the parish of Cabril, Montalegre. “Native of Palma”, as he declared in Spain, could mean only an accepted resident, not the place of birth.",
     "es": "Cabrillo sería João Rodrigues Cabrilho, nacido en Lapela, en la parroquia de Cabril, en Montalegre. “Natural de Palma”, como declaró en España, podía significar solo vecino reconocido, no el lugar de nacimiento.",
-    "fr": "Cabrillo serait João Rodrigues Cabrilho, né à Lapela, dans la paroisse de Cabril, à Montalegre. « Naturel de Palma », comme il le déclara en Espagne, pouvait désigner un simple habitant reconnu, non le lieu de naissance."
+    "fr": "Cabrillo serait João Rodrigues Cabrilho, né à Lapela, dans la paroisse de Cabril, à Montalegre. « Natural de Palma », comme il le déclara en Espagne, pouvait désigner un simple habitant reconnu, non le lieu de naissance."
    },
    "defensores": {
     "pt": "O cronista Antonio de Herrera o chamou de português cerca de 60 anos depois da sua morte. Hoje, o pesquisador Paulo Afonso defende a origem em Cabril.",
@@ -419,6 +425,69 @@
     {
      "t": "Wendy Kramer, The Journal of San Diego History, 2016",
      "u": "https://sandiegohistory.org/journal/2016/july/juan-rodriguez-cabrillo-citizen-of-guatemala-and-native-of-palma-del-rio/",
+     "lado": "maioria",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "Julián B. Ruiz Rivera, resenha do livro de Wendy Kramer, 2019",
+     "u": "https://core.ac.uk/download/227043641.pdf",
+     "lado": "maioria",
+     "data": "2026-12-24"
+    }
+   ]
+  },
+  {
+   "lon": -5.283,
+   "lat": 37.7,
+   "tipo": "origem",
+   "ponto": "lugar",
+   "titulo": {
+    "pt": "Cabrillo nasceu em Palma del Río, na Espanha?",
+    "en": "Was Cabrillo born in Palma del Río, Spain?",
+    "es": "¿Cabrillo nació en Palma del Río, en España?",
+    "fr": "Cabrillo est-il né à Palma del Río, en Espagne ?"
+   },
+   "tese": {
+    "pt": "Em 1532, sob juramento, Cabrillo se disse “natural” de Palma de Micer Gilio. É a atual Palma del Río, em Córdoba.",
+    "en": "In 1532, under oath, Cabrillo said he was a “natural”, or native, of Palma de Micer Gilio. That is today’s Palma del Río, in Córdoba.",
+    "es": "En 1532, bajo juramento, Cabrillo se dijo “natural” de Palma de Micer Gilio. Es la actual Palma del Río, en Córdoba.",
+    "fr": "En 1532, sous serment, Cabrillo se dit « natural », c’est-à-dire natif, de Palma de Micer Gilio. C’est l’actuelle Palma del Río, près de Cordoue."
+   },
+   "defensores": {
+    "pt": "A historiadora Wendy Kramer, que achou os papéis em 2015, no Arquivo das Índias, em Sevilha. O historiador Julián Ruiz Rivera concorda com ela.",
+    "en": "The historian Wendy Kramer, who found the papers in 2015 in the Archive of the Indies, in Seville. The historian Julián Ruiz Rivera agrees with her.",
+    "es": "La historiadora Wendy Kramer, que halló los papeles en 2015 en el Archivo de Indias, en Sevilla. El historiador Julián Ruiz Rivera coincide con ella.",
+    "fr": "L’historienne Wendy Kramer, qui trouva ces papiers en 2015 aux Archives des Indes, à Séville. L’historien Julián Ruiz Rivera partage son avis."
+   },
+   "maioria": {
+    "pt": "É a hipótese com o documento mais forte, e ganhou espaço desde 2015. Do outro lado, o cronista Herrera o chamou de português, e o pesquisador Paulo Afonso lembra que “natural” podia ser só um morador reconhecido. Não há registro de nascimento.",
+    "en": "This is the theory with the strongest document, and it has gained ground since 2015. On the other side, the chronicler Herrera called him Portuguese, and the researcher Paulo Afonso notes that “natural” could mean only an accepted resident. There is no birth record.",
+    "es": "Es la hipótesis con el documento más fuerte, y ha ganado terreno desde 2015. Del otro lado, el cronista Herrera lo llamó portugués, y el investigador Paulo Afonso recuerda que “natural” podía ser solo un vecino reconocido. No hay partida de nacimiento.",
+    "fr": "C’est l’hypothèse au document le plus solide, et elle a gagné du terrain depuis 2015. En face, le chroniqueur Herrera le dit portugais, et le chercheur Paulo Afonso rappelle que « natural » pouvait désigner un simple habitant reconnu. Il n’y a pas d’acte de naissance."
+   },
+   "peso": "provável",
+   "fontes": [
+    {
+     "t": "Wendy Kramer, The Journal of San Diego History, 2016",
+     "u": "https://sandiegohistory.org/journal/2016/july/juan-rodriguez-cabrillo-citizen-of-guatemala-and-native-of-palma-del-rio/",
+     "lado": "tese",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "Julián B. Ruiz Rivera, resenha do livro de Wendy Kramer, 2019",
+     "u": "https://core.ac.uk/download/227043641.pdf",
+     "lado": "tese",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "Paulo Afonso, SciELO Preprints",
+     "u": "https://preprints.scielo.org/index.php/scielo/preprint/download/5255/version/5564/10388/10921",
+     "lado": "maioria",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "Diário de Notícias, 25/12/2025",
+     "u": "https://www.dn.pt/cultura/mapa-de-1604-do-florentino-neroni-o-documento-mais-antigo-com-o-nome-cabrilho-escrito-em-portugus",
      "lado": "maioria",
      "data": "2026-12-24"
     }
@@ -503,10 +572,10 @@
     "fr": "Francisco Adolfo de Varnhagen, au XIXe siècle, plaçait l’arrivée au Honduras. L’érudit Pietro Omodeo défend le voyage et parle de Tampico."
    },
    "maioria": {
-    "pt": "Muitos historiadores negam essa viagem: fora da carta, não há registro dela. Alonso de Hojeda jurou que levou Vespúcio consigo na viagem de 1499. As de 1499 e 1501 têm apoio bem melhor. Há quem volte a aceitar as quatro.",
-    "en": "Many historians reject this voyage: outside the letter there is no record of it. Alonso de Hojeda swore that he took Vespucci with him in 1499. The voyages of 1499 and 1501 are far better supported. Some scholars again accept all four.",
-    "es": "Muchos historiadores niegan ese viaje: fuera de la carta, no hay registro. Alonso de Hojeda juró que llevó a Vespucio en el viaje de 1499. Los de 1499 y 1501 tienen mucho mejor apoyo. Hay quien vuelve a aceptar los cuatro.",
-    "fr": "Bien des historiens rejettent ce voyage : hors de la lettre, il n’en reste aucune trace. Alonso de Hojeda jura avoir emmené Vespucci en 1499. Les voyages de 1499 et 1501 sont bien mieux attestés. Certains admettent de nouveau les quatre."
+    "pt": "A maioria dos historiadores duvida dessa viagem: fora da carta, não há registro dela. Alonso de Hojeda jurou que levou Vespúcio consigo na viagem de 1499. As de 1499 e 1501 têm apoio bem melhor. Há quem volte a aceitar as quatro.",
+    "en": "Most historians doubt this voyage: outside the letter there is no record of it. Alonso de Hojeda swore that he took Vespucci with him in 1499. The voyages of 1499 and 1501 are far better supported. Some scholars again accept all four.",
+    "es": "La mayoría de los historiadores duda de ese viaje: fuera de la carta, no hay registro. Alonso de Hojeda juró que llevó a Vespucio en el viaje de 1499. Los de 1499 y 1501 tienen mucho mejor apoyo. Hay quien vuelve a aceptar los cuatro.",
+    "fr": "La plupart des historiens doutent de ce voyage : hors de la lettre, il n’en reste aucune trace. Alonso de Hojeda jura avoir emmené Vespucci en 1499. Les voyages de 1499 et 1501 sont bien mieux attestés. Certains admettent de nouveau les quatre."
    },
    "peso": "em debate",
    "fontes": [
@@ -525,6 +594,12 @@
     {
      "t": "Edward G. Bourne, The American Historical Review, 1904",
      "u": "https://penelope.uchicago.edu/Thayer/E/Journals/AHR/10/1/The_Naming_of_America*.html",
+     "lado": "maioria",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "Wikipedia em inglês, resumo de quem aceita e quem nega cada viagem",
+     "u": "https://en.wikipedia.org/wiki/Amerigo_Vespucci",
      "lado": "maioria",
      "data": "2026-12-24"
     }
@@ -556,10 +631,10 @@
     "fr": "Francisco Adolfo de Varnhagen et l’amiral Max Justo Guedes. D’autres auteurs désignent d’autres points du Ceará, comme Ponta Grossa, à Icapuí."
    },
    "maioria": {
-    "pt": "A leitura tradicional é o cabo de Santo Agostinho, em Pernambuco. Cronistas antigos e testemunhas ouvidas num processo de 1513 dizem isso, e Julio Izquierdo Labrado a defende. O lugar exato segue em discussão.",
-    "en": "The traditional reading is Cape Santo Agostinho, in Pernambuco. Early chroniclers and witnesses heard in a lawsuit in 1513 say so, and Julio Izquierdo Labrado defends it. The exact place is still under discussion.",
-    "es": "La lectura tradicional es el cabo de Santo Agostinho, en Pernambuco. Lo dicen cronistas antiguos y testigos oídos en un pleito de 1513, y la defiende Julio Izquierdo Labrado. El lugar exacto sigue en discusión.",
-    "fr": "La lecture traditionnelle est le cap Santo Agostinho, au Pernambouc. Des chroniqueurs anciens et des témoins entendus lors d’un procès en 1513 le disent, et Julio Izquierdo Labrado la défend. Le lieu exact reste discuté."
+    "pt": "A leitura tradicional é o cabo de Santo Agostinho, em Pernambuco. O próprio Pinzón disse isso num processo em 1513, e o historiador Julio Izquierdo Labrado a defende. O lugar exato segue em discussão.",
+    "en": "The traditional reading is Cape Santo Agostinho, in Pernambuco. Pinzón himself said so in a lawsuit in 1513, and the historian Julio Izquierdo Labrado defends it. The exact place is still under discussion.",
+    "es": "La lectura tradicional es el cabo de Santo Agostinho, en Pernambuco. El propio Pinzón lo dijo en un pleito en 1513, y la defiende el historiador Julio Izquierdo Labrado. El lugar exacto sigue en discusión.",
+    "fr": "La lecture traditionnelle est le cap Santo Agostinho, au Pernambouc. Pinzón lui-même le dit lors d’un procès en 1513, et l’historien Julio Izquierdo Labrado la défend. Le lieu exact reste discuté."
    },
    "peso": "em debate",
    "fontes": [
@@ -597,16 +672,16 @@
     "fr": "En 1500, la flotte de Cabral aurait atteint la côte près de Rio do Fogo, au Rio Grande do Norte, et non Porto Seguro. Le mont de la lettre de Caminha serait la Serra Verde. Vents et courants y auraient porté les navires."
    },
    "defensores": {
-    "pt": "O historiador potiguar Lenine Pinto e, em estudo de 2025, os físicos Carlos Chesman (UFRN) e Cláudio Furtado (UFPB).",
-    "en": "The local historian Lenine Pinto and, in a 2025 study, the physicists Carlos Chesman (UFRN) and Cláudio Furtado (UFPB).",
-    "es": "El historiador local Lenine Pinto y, en un estudio de 2025, los físicos Carlos Chesman (UFRN) y Cláudio Furtado (UFPB).",
-    "fr": "L’historien local Lenine Pinto et, dans une étude de 2025, les physiciens Carlos Chesman (UFRN) et Cláudio Furtado (UFPB)."
+    "pt": "O historiador potiguar Lenine Pinto, que apontava Touros, e, em estudo de 2025, os físicos Carlos Chesman (UFRN) e Cláudio Furtado (UFPB), que apontam Rio do Fogo.",
+    "en": "The local historian Lenine Pinto, who pointed to Touros, and, in a 2025 study, the physicists Carlos Chesman (UFRN) and Cláudio Furtado (UFPB), who point to Rio do Fogo.",
+    "es": "El historiador local Lenine Pinto, que señalaba Touros, y, en un estudio de 2025, los físicos Carlos Chesman (UFRN) y Cláudio Furtado (UFPB), que señalan Rio do Fogo.",
+    "fr": "L’historien local Lenine Pinto, qui désignait Touros, et, dans une étude de 2025, les physiciens Carlos Chesman (UFRN) et Cláudio Furtado (UFPB), qui désignent Rio do Fogo."
    },
    "maioria": {
-    "pt": "A versão aceita é o sul da Bahia, terra dos tupiniquins, com apoio de mapas e de outros estudos da rota, como o de Max Justo Guedes, de 1975. Historiadoras ouvidas pela imprensa dizem que o novo estudo ignora esses trabalhos.",
-    "en": "The accepted version is southern Bahia, land of the Tupiniquim, backed by maps and other studies of the route, such as Max Justo Guedes’s of 1975. Historians interviewed by the press say the new study ignores that work.",
-    "es": "La versión aceptada es el sur de Bahía, tierra de los tupiniquim, con apoyo de mapas y de otros estudios de la ruta, como el de Max Justo Guedes, de 1975. Historiadoras consultadas por la prensa dicen que el nuevo estudio los ignora.",
-    "fr": "La version admise est le sud de Bahia, terre des Tupiniquim, appuyée par des cartes et d’autres études de la route, comme celle de Max Justo Guedes, en 1975. Des historiennes interrogées par la presse disent que la nouvelle étude les ignore."
+    "pt": "A versão aceita é o sul da Bahia, terra dos tupiniquins. Em 1500, mestre João, da própria frota, mediu ali 17 graus de latitude sul; Rio do Fogo fica a 5. A historiadora Ana Hutz diz que o novo estudo não cita trabalhos sobre a rota, como o de Max Justo Guedes, de 1975.",
+    "en": "The accepted version is southern Bahia, land of the Tupiniquim. In 1500 Master João, of the fleet itself, measured 17 degrees south there; Rio do Fogo lies at 5. The historian Ana Hutz says the new study does not cite work on the route, such as Max Justo Guedes’s of 1975.",
+    "es": "La versión aceptada es el sur de Bahía, tierra de los tupiniquim. En 1500, el maestre João, de la propia flota, midió allí 17 grados de latitud sur; Rio do Fogo está a 5. La historiadora Ana Hutz dice que el nuevo estudio no cita trabajos sobre la ruta, como el de Max Justo Guedes, de 1975.",
+    "fr": "La version admise est le sud de Bahia, terre des Tupiniquim. En 1500, maître João, membre de la flotte, y mesura 17 degrés de latitude sud ; Rio do Fogo est à 5. L’historienne Ana Hutz dit que la nouvelle étude ne cite pas les travaux sur la route, comme celui de Max Justo Guedes, en 1975."
    },
    "peso": "rejeitada pela maioria",
    "fontes": [
@@ -619,6 +694,18 @@
     {
      "t": "Folhapress, no Mais Goiás, 23/11/2025",
      "u": "https://www.maisgoias.com.br/brasil/fisicos-defendem-que-pedro-alvares-cabral-aportou-no-rio-grande-do-norte-nao-na-bahia/",
+     "lado": "maioria",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "Thaíz Araújo dos Santos, Universidade Estadual da Paraíba, 2020, sobre Lenine Pinto",
+     "u": "https://dspace.bc.uepb.edu.br/jspui/bitstream/123456789/22634/1/PDF%20-%20Tha%C3%ADz%20Ara%C3%BAjo%20dos%20Santos",
+     "lado": "tese",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "Revista Brasileira de Geografia, IBGE, sobre a latitude medida por mestre João",
+     "u": "https://rbg.ibge.gov.br/index.php/rbg/article/view/1837/1437",
      "lado": "maioria",
      "data": "2026-12-24"
     }
@@ -695,10 +782,10 @@
     "fr": "Frances Wood, alors responsable de la section chinoise de la British Library, dans un livre de 1995."
    },
    "maioria": {
-    "pt": "A maioria aceita a viagem. A muralha que se conhece hoje é bem posterior a ele. Em 2012, Hans Ulrich Vogel mostrou que Polo descreve moedas, sal e impostos com detalhes que as fontes chinesas confirmam.",
-    "en": "Most accept the journey. The Great Wall as we know it was built long after him. In 2012 Hans Ulrich Vogel showed that Polo describes money, salt and taxes in detail that Chinese sources confirm.",
-    "es": "La mayoría acepta el viaje. La muralla que se conoce hoy es muy posterior a él. En 2012, Hans Ulrich Vogel mostró que Polo describe monedas, sal e impuestos con detalles que las fuentes chinas confirman.",
-    "fr": "La plupart admettent le voyage. La muraille que l’on connaît est bien postérieure à lui. En 2012, Hans Ulrich Vogel montra que Polo décrit monnaies, sel et impôts avec des détails que confirment les sources chinoises."
+    "pt": "A grande maioria dos especialistas aceita a viagem. A muralha que se conhece hoje é bem posterior a ele. Em 2012, Hans Ulrich Vogel mostrou que Polo descreve moedas, sal e impostos com detalhes que as fontes chinesas confirmam.",
+    "en": "The great majority of specialists accept the journey. The Great Wall as we know it was built long after him. In 2012 Hans Ulrich Vogel showed that Polo describes money, salt and taxes in detail that Chinese sources confirm.",
+    "es": "La gran mayoría de los especialistas acepta el viaje. La muralla que se conoce hoy es muy posterior a él. En 2012, Hans Ulrich Vogel mostró que Polo describe monedas, sal e impuestos con detalles que las fuentes chinas confirman.",
+    "fr": "La grande majorité des spécialistes admettent le voyage. La muraille que l’on connaît est bien postérieure à lui. En 2012, Hans Ulrich Vogel montra que Polo décrit monnaies, sel et impôts avec des détails que confirment les sources chinoises."
    },
    "peso": "rejeitada pela maioria",
    "fontes": [
@@ -718,6 +805,12 @@
      "t": "Na Chang, Reviews in History, 2014",
      "u": "https://reviews.history.ac.uk/review/1667/print/",
      "lado": "maioria",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "China Daily, entrevista com Frances Wood, 17/08/2012",
+     "u": "https://www.chinadaily.com.cn/a/201208/17/WS5a2a0a17a3101a51ddf8e5c2.html",
+     "lado": "tese",
      "data": "2026-12-24"
     }
    ]
@@ -935,8 +1028,8 @@
  ],
  "sacagawea": [
   {
-   "lon": -108.912,
-   "lat": 42.999,
+   "lon": -108.914,
+   "lat": 42.993,
    "tipo": "morte",
    "ponto": "lugar",
    "titulo": {
@@ -946,22 +1039,22 @@
     "fr": "Sacagawea a-t-elle vécu jusqu’en 1884 ?"
    },
    "tese": {
-    "pt": "Ela teria voltado ao seu povo e morrido idosa na reserva de Wind River, em 9 de abril de 1884. É o que conta a tradição oral dos shoshones do leste, sobre uma mulher chamada Porivo.",
-    "en": "On this account, she returned to her people and died an old woman on the Wind River reservation on 9 April 1884. So says the oral tradition of the Eastern Shoshone, about a woman called Porivo.",
-    "es": "Habría vuelto con su pueblo y muerto anciana en la reserva de Wind River, el 9 de abril de 1884. Así lo cuenta la tradición oral de los shoshones del este, sobre una mujer llamada Porivo.",
-    "fr": "Elle serait revenue auprès de son peuple et morte âgée dans la réserve de Wind River, le 9 avril 1884. C’est ce que dit la tradition orale des Shoshones de l’Est, à propos d’une femme appelée Porivo."
+    "pt": "Ela teria voltado ao seu povo e morrido idosa na reserva de Wind River, em 9 de abril de 1884. É o que guarda a tradição oral dos shoshones do leste, sobre uma mulher chamada Porivo. A morta de 1812 seria outra esposa de Charbonneau.",
+    "en": "On this account, she returned to her people and died an old woman on the Wind River reservation on 9 April 1884. So the Eastern Shoshone oral tradition holds, about a woman called Porivo. The woman who died in 1812, it says, was another wife of Charbonneau.",
+    "es": "Habría vuelto con su pueblo y muerto anciana en la reserva de Wind River, el 9 de abril de 1884. Así lo guarda la tradición oral de los shoshones del este, sobre una mujer llamada Porivo. La muerta de 1812 sería otra esposa de Charbonneau.",
+    "fr": "Elle serait revenue auprès de son peuple et morte âgée dans la réserve de Wind River, le 9 avril 1884. C’est ce que garde la tradition orale des Shoshones de l’Est, à propos d’une femme appelée Porivo. La morte de 1812 serait une autre épouse de Charbonneau."
    },
    "defensores": {
-    "pt": "Shoshones do leste e a historiadora Grace Raymond Hebard, em livro de 1933. Já uma tradição hidatsa fala em 1869, em Montana.",
-    "en": "Eastern Shoshones and the historian Grace Raymond Hebard, in a 1933 book. A Hidatsa tradition, though, speaks of 1869, in Montana.",
-    "es": "Shoshones del este y la historiadora Grace Raymond Hebard, en un libro de 1933. Una tradición hidatsa, en cambio, habla de 1869, en Montana.",
-    "fr": "Des Shoshones de l’Est et l’historienne Grace Raymond Hebard, dans un livre de 1933. Une tradition hidatsa parle, elle, de 1869, au Montana."
+    "pt": "Shoshones do leste, o médico sioux Charles Eastman, nos anos 1920, e a historiadora Grace Raymond Hebard, em livro de 1933. Já a tradição dos hidatsas diz que ela era do povo deles e viveu até 1869.",
+    "en": "Eastern Shoshones, the Sioux physician Charles Eastman, in the 1920s, and the historian Grace Raymond Hebard, in a 1933 book. Hidatsa tradition, though, says she was one of their own people and lived until 1869.",
+    "es": "Shoshones del este, el médico sioux Charles Eastman, en los años 1920, y la historiadora Grace Raymond Hebard, en un libro de 1933. La tradición de los hidatsas, en cambio, dice que era de su pueblo y vivió hasta 1869.",
+    "fr": "Des Shoshones de l’Est, le médecin sioux Charles Eastman, dans les années 1920, et l’historienne Grace Raymond Hebard, dans un livre de 1933. La tradition des Hidatsas, elle, dit qu’elle était des leurs et vécut jusqu’en 1869."
    },
    "maioria": {
-    "pt": "A maioria aceita 20/12/1812, no Fort Manuel, em Dakota do Sul. Um escrivão anotou ali a morte da esposa shoshone de Charbonneau, sem dizer o nome. E William Clark a deu como morta numa lista feita entre 1825 e 1828.",
-    "en": "Most accept 20 December 1812, at Fort Manuel, in South Dakota. A clerk there noted the death of Charbonneau’s Shoshone wife, without naming her. And William Clark marked her as dead in a list made between 1825 and 1828.",
-    "es": "La mayoría acepta el 20/12/1812, en Fort Manuel, Dakota del Sur. Un escribiente anotó allí la muerte de la esposa shoshone de Charbonneau, sin dar el nombre. Y William Clark la dio por muerta en una lista hecha entre 1825 y 1828.",
-    "fr": "La plupart retiennent le 20/12/1812, à Fort Manuel, dans le Dakota du Sud. Un commis y nota la mort de l’épouse shoshone de Charbonneau, sans la nommer. Et William Clark la donna pour morte dans une liste établie entre 1825 et 1828."
+    "pt": "A maioria dos historiadores segue os papéis da época: 20/12/1812, no Fort Manuel, em Dakota do Sul. Um escrivão anotou ali a morte da esposa shoshone de Charbonneau, sem dizer o nome. E William Clark a deu como morta numa lista feita entre 1825 e 1828.",
+    "en": "Most historians follow the written records of the time: 20 December 1812, at Fort Manuel, in South Dakota. A clerk there noted the death of Charbonneau’s Shoshone wife, without naming her. And William Clark marked her as dead in a list made between 1825 and 1828.",
+    "es": "La mayoría de los historiadores sigue los papeles de la época: 20/12/1812, en Fort Manuel, Dakota del Sur. Un escribiente anotó allí la muerte de la esposa shoshone de Charbonneau, sin dar el nombre. Y William Clark la dio por muerta en una lista hecha entre 1825 y 1828.",
+    "fr": "La plupart des historiens suivent les écrits de l’époque : 20/12/1812, à Fort Manuel, dans le Dakota du Sud. Un commis y nota la mort de l’épouse shoshone de Charbonneau, sans la nommer. Et William Clark la donna pour morte dans une liste établie entre 1825 et 1828."
    },
    "peso": "rejeitada pela maioria",
    "fontes": [
@@ -981,6 +1074,24 @@
      "t": "Discover Lewis & Clark",
      "u": "https://lewis-clark.org/people/sacagawea/sacagaweas-death/",
      "lado": "maioria",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "Placa do Sacajawea Cemetery, Fort Washakie, em HMDB",
+     "u": "https://www.hmdb.org/m.asp?m=96203",
+     "lado": "tese",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "Project MUSE, epílogo sobre Porivo, Hebard e Eastman",
+     "u": "https://muse.jhu.edu/books/9781574414226/9781574414226-20.pdf",
+     "lado": "tese",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "Nação Mandan, Hidatsa e Arikara, no National Park Service (a versão hidatsa, 1869)",
+     "u": "https://www.nps.gov/articles/000/mandan-hidatsa-and-arikara-histories-of-sacagawea.htm",
+     "lado": "tese",
      "data": "2026-12-24"
     }
    ]
@@ -1013,8 +1124,8 @@
    "maioria": {
     "pt": "Os historiadores dos mapas não aceitam. O gelo de lá tem milhões de anos. O próprio Piri Reis escreveu que usou cartas portuguesas e um mapa de Colombo. O sul deve ser a costa da América do Sul, dobrada para caber no pergaminho.",
     "en": "Map historians do not accept it. The ice there is millions of years old. Piri Reis himself wrote that he used Portuguese charts and a map by Columbus. The south is probably the coast of South America, bent to fit the parchment.",
-    "es": "Los historiadores de los mapas no lo aceptan. El hielo de allí tiene millones de años. El propio Piri Reis escribió que usó cartas portuguesas y un mapa de Colón. El sur sería la costa de Sudamérica, doblada para caber en el pergamino.",
-    "fr": "Les historiens des cartes ne l’admettent pas. La glace y a des millions d’années. Piri Reis écrivit lui-même avoir utilisé des cartes portugaises et une carte de Colomb. Le sud serait la côte de l’Amérique du Sud, pliée pour tenir sur le parchemin."
+    "es": "Los historiadores de los mapas no lo aceptan. El hielo de allí tiene millones de años. El propio Piri Reis escribió que usó cartas portuguesas y un mapa de Colón. El sur debe de ser la costa de Sudamérica, doblada para caber en el pergamino.",
+    "fr": "Les historiens des cartes ne l’admettent pas. La glace y a des millions d’années. Piri Reis écrivit lui-même avoir utilisé des cartes portugaises et une carte de Colomb. Le sud est sans doute la côte de l’Amérique du Sud, courbée pour tenir sur le parchemin."
    },
    "peso": "rejeitada pela maioria",
    "fontes": [
@@ -1033,6 +1144,12 @@
     {
      "t": "Gregory McIntosh, The Piri Reis Map of 1513",
      "u": "https://muse.jhu.edu/book/21157",
+     "lado": "maioria",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "Paul Hoye e Paul Lunde, Aramco World, 1980 (as críticas)",
+     "u": "https://archive.aramcoworld.com/issue/198001/piri.reis.and.the.hapgood.hypotheses.htm",
      "lado": "maioria",
      "data": "2026-12-24"
     }
@@ -1125,9 +1242,15 @@
    "peso": "rejeitada pela maioria",
    "fontes": [
     {
-     "t": "History News Network, debate sobre o livro de Menzies",
-     "u": "https://www.hnn.us/article/18698",
+     "t": "The Christian Science Monitor, 29/01/2003, com as ideias de Menzies",
+     "u": "https://m.csmonitor.com/2003/0129/p03s01-ussc.html",
      "lado": "tese",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "History News Network, críticas ao livro de Menzies",
+     "u": "https://www.hnn.us/article/18698",
+     "lado": "maioria",
      "data": "2026-12-24"
     },
     {
@@ -1211,12 +1334,12 @@
     "fr": "Son fils Jamling, dans un livre de souvenirs, et l’alpiniste Ed Webster, dans un livre de 2000."
    },
    "maioria": {
-    "pt": "Aqui a tese ganhou força: muitos relatos recentes a seguem. A versão antiga, da autobiografia ditada por Tenzing, dá Thame, no Nepal, e alguns ainda a mantêm. A origem tibetana era assunto delicado na época.",
-    "en": "Here the theory has gained ground: many recent accounts follow it. The older version, in the autobiography Tenzing dictated, gives Thame, in Nepal, and some still keep to it. A Tibetan origin was a delicate matter at the time.",
-    "es": "Aquí la tesis ganó fuerza: muchos relatos recientes la siguen. La versión antigua, de la autobiografía que Tenzing dictó, da Thame, en Nepal, y algunos todavía la mantienen. El origen tibetano era un asunto delicado en la época.",
-    "fr": "Ici, la thèse a gagné du terrain : bien des récits récents la suivent. L’ancienne version, celle de l’autobiographie dictée par Tenzing, donne Thame, au Népal, et certains s’y tiennent encore. Une origine tibétaine était alors un sujet délicat."
+    "pt": "A tese ganhou força: muitos relatos recentes a seguem. Mas o próprio Tenzing disse, numa entrevista de 1985, que nasceu no Khumbu, no Nepal, de pais vindos do Tibete, e a sua autobiografia também dá o Nepal. Ele se dizia nepalês e também indiano.",
+    "en": "The theory has gained ground: many recent accounts follow it. But Tenzing himself said in a 1985 interview that he was born in Khumbu, Nepal, to parents from Tibet, and his autobiography also gives Nepal. He called himself Nepali and also Indian.",
+    "es": "La tesis ha ganado fuerza: muchos relatos recientes la siguen. Pero el propio Tenzing dijo, en una entrevista de 1985, que nació en el Khumbu, en Nepal, de padres llegados del Tíbet, y su autobiografía también da Nepal. Se decía nepalí y también indio.",
+    "fr": "La thèse a gagné du terrain : bien des récits récents la suivent. Mais Tenzing lui-même dit, dans un entretien de 1985, être né au Khumbu, au Népal, de parents venus du Tibet, et son autobiographie donne aussi le Népal. Il se disait népalais et aussi indien."
    },
-   "peso": "provável",
+   "peso": "em debate",
    "fontes": [
     {
      "t": "Nepali Times, sobre o livro de Ed Webster",
@@ -1239,6 +1362,12 @@
     {
      "t": "Lisa Choegyal, Nepali Times",
      "u": "https://nepalitimes.com/everest-70-years-on",
+     "lado": "tese",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "Lhakpa Norbu Sherpa, Nepali Times, com a entrevista de Tenzing em 1985",
+     "u": "https://nepalitimes.com/banner/was-tenzing-a-tibetan-nepali-or-indian-it-does-not-matter/",
      "lado": "maioria",
      "data": "2026-12-24"
     }
@@ -1258,22 +1387,22 @@
     "fr": "Charles Francis Hall a-t-il été empoisonné ?"
    },
    "tese": {
-    "pt": "Hall adoeceu depois de tomar um café a bordo do Polaris e morreu em 08/11/1871. Ele acusou o médico Emil Bessels de envenená-lo. Em 1968, exames do corpo acharam muito arsênico das últimas duas semanas de vida.",
-    "en": "Hall fell ill after drinking coffee aboard the Polaris and died on 8 November 1871. He accused the doctor, Emil Bessels, of poisoning him. In 1968 tests on the body found a lot of arsenic from his last two weeks.",
-    "es": "Hall enfermó después de tomar un café a bordo del Polaris y murió el 08/11/1871. Acusó al médico Emil Bessels de envenenarlo. En 1968, los análisis del cuerpo hallaron mucho arsénico de las dos últimas semanas.",
-    "fr": "Hall tomba malade après avoir bu un café à bord du Polaris et mourut le 08/11/1871. Il accusa le médecin Emil Bessels de l’empoisonner. En 1968, l’examen du corps révéla beaucoup d’arsenic absorbé dans les deux dernières semaines."
+    "pt": "Hall adoeceu depois de tomar um café a bordo do Polaris e morreu em 08/11/1871. Doente, acusou pessoas a bordo de envenená-lo, entre elas o médico Emil Bessels. Em 1968, exames do corpo acharam muito arsênico das últimas duas semanas de vida.",
+    "en": "Hall fell ill after drinking coffee aboard the Polaris and died on 8 November 1871. While ill, he accused people on board of poisoning him, among them the doctor, Emil Bessels. In 1968 tests on the body found a lot of arsenic from his last two weeks.",
+    "es": "Hall enfermó después de tomar un café a bordo del Polaris y murió el 08/11/1871. Ya enfermo, acusó de envenenarlo a personas de a bordo, entre ellas el médico Emil Bessels. En 1968, los análisis del cuerpo hallaron mucho arsénico de las dos últimas semanas.",
+    "fr": "Hall tomba malade après avoir bu un café à bord du Polaris et mourut le 08/11/1871. Malade, il accusa des gens du bord de l’empoisonner, dont le médecin Emil Bessels. En 1968, l’examen du corps révéla beaucoup d’arsenic absorbé dans les deux dernières semaines."
    },
    "defensores": {
-    "pt": "O próprio Hall levantou a suspeita. O biógrafo Chauncey Loomis, que abriu o túmulo, escreveu que, se houve crime, Bessels é o principal suspeito. O pesquisador Russell Potter também aponta para ele.",
-    "en": "Hall himself raised the suspicion. His biographer Chauncey Loomis, who opened the grave, wrote that if there was a crime, Bessels is the main suspect. The researcher Russell Potter also points to him.",
-    "es": "El propio Hall planteó la sospecha. Su biógrafo Chauncey Loomis, que abrió la tumba, escribió que, si hubo crimen, Bessels es el principal sospechoso. El investigador Russell Potter también apunta a él.",
-    "fr": "Hall lui-même exprima ce soupçon. Son biographe Chauncey Loomis, qui ouvrit la tombe, écrivit que, s’il y eut crime, Bessels est le principal suspect. Le chercheur Russell Potter le désigne aussi."
+    "pt": "O próprio Hall levantou a suspeita. O biógrafo Chauncey Loomis, que abriu o túmulo, escreveu que, se houve crime, Bessels é o principal suspeito. O pesquisador Russell Potter vê um motivo pessoal, mas diz que talvez nunca haja certeza.",
+    "en": "Hall himself raised the suspicion. His biographer Chauncey Loomis, who opened the grave, wrote that if there was a crime, Bessels is the main suspect. The researcher Russell Potter sees a personal motive, but says there may never be certainty.",
+    "es": "El propio Hall planteó la sospecha. Su biógrafo Chauncey Loomis, que abrió la tumba, escribió que, si hubo crimen, Bessels es el principal sospechoso. El investigador Russell Potter ve un motivo personal, pero dice que quizá nunca haya certeza.",
+    "fr": "Hall lui-même exprima ce soupçon. Son biographe Chauncey Loomis, qui ouvrit la tombe, écrivit que, s’il y eut crime, Bessels est le principal suspect. Le chercheur Russell Potter voit un motif personnel, mais dit qu’il n’y aura peut-être jamais de certitude."
    },
    "maioria": {
-    "pt": "Não há prova de assassinato. O inquérito da Marinha falou em derrame. O arsênico era remédio comum, e Hall pode ter tomado demais por conta própria. O próprio Loomis escreveu que a pergunta segue sem resposta.",
-    "en": "There is no proof of murder. The Navy inquiry spoke of a stroke. Arsenic was a common medicine, and Hall may have taken too much by himself. Loomis himself wrote that the question remains unanswered.",
-    "es": "No hay prueba de asesinato. La investigación de la Marina habló de un derrame. El arsénico era un remedio común, y Hall pudo tomar demasiado por su cuenta. El propio Loomis escribió que la pregunta sigue sin respuesta.",
-    "fr": "Rien ne prouve un meurtre. L’enquête de la Marine parla d’une attaque cérébrale. L’arsenic était un remède courant, et Hall a pu en prendre trop de lui-même. Loomis lui-même écrivit que la question reste sans réponse."
+    "pt": "É suspeita, não prova. Bessels disse ser inocente e nunca foi processado. O inquérito da Marinha falou em derrame. O arsênico era remédio comum, e Hall pode ter tomado demais por conta própria. O próprio Loomis escreveu que a pergunta segue sem resposta.",
+    "en": "This is suspicion, not proof. Bessels said he was innocent and was never charged. The Navy inquiry spoke of a stroke. Arsenic was a common medicine, and Hall may have taken too much by himself. Loomis himself wrote that the question remains unanswered.",
+    "es": "Es sospecha, no prueba. Bessels se declaró inocente y nunca fue procesado. La investigación de la Marina habló de un derrame. El arsénico era un remedio común, y Hall pudo tomar demasiado por su cuenta. El propio Loomis escribió que la pregunta sigue sin respuesta.",
+    "fr": "C’est un soupçon, pas une preuve. Bessels se dit innocent et ne fut jamais poursuivi. L’enquête de la Marine parla d’une attaque cérébrale. L’arsenic était un remède courant, et Hall a pu en prendre trop de lui-même. Loomis lui-même écrivit que la question reste sans réponse."
    },
    "peso": "em debate",
    "fontes": [
@@ -1292,6 +1421,12 @@
     {
      "t": "Chauncey Loomis, revista Arctic, 1982",
      "u": "https://journalhosting.ucalgary.ca/index.php/arctic/article/download/65402/49316/185432",
+     "lado": "maioria",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "Smithsonian, Museu Nacional de História Natural, 31/10/2024",
+     "u": "https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2024/10/31/the-murder-mystery-linking-a-bird-specimen-at-the-national-museum-of-natural-history-to-the-mysterious-death-of-an-arctic-explorer/",
      "lado": "maioria",
      "data": "2026-12-24"
     }
@@ -1347,6 +1482,12 @@
      "u": "https://csmonitor.com/1989/0327/dpear-f1.html",
      "lado": "maioria",
      "data": "2026-12-24"
+    },
+    {
+     "t": "Thomas D. Davies, Proceedings, U.S. Naval Institute, 1991",
+     "u": "https://www.usni.org/magazines/proceedings/1991/february/pole-last",
+     "lado": "tese",
+     "data": "2026-12-24"
     }
    ]
   }
@@ -1376,10 +1517,10 @@
     "fr": "Cook lui-même et la Frederick A. Cook Society, qui en 1995 œuvrait encore à le réhabiliter."
    },
    "maioria": {
-    "pt": "Poucos aceitam. Em 1909, a Universidade de Copenhague disse que não havia prova. Os registros que ele deixou na Groenlândia nunca foram achados. Também pesa contra ele a falsa subida ao monte McKinley, em 1906.",
-    "en": "Few accept it. In 1909 the University of Copenhagen said there was no proof. The records he left in Greenland were never found. His false ascent of Mount McKinley, in 1906, also weighs against him.",
-    "es": "Pocos lo aceptan. En 1909, la Universidad de Copenhague dijo que no había prueba. Los registros que dejó en Groenlandia nunca aparecieron. También pesa en su contra la falsa subida al monte McKinley, en 1906.",
-    "fr": "Peu l’admettent. En 1909, l’université de Copenhague dit qu’il n’y avait pas de preuve. Les notes qu’il avait laissées au Groenland ne furent jamais retrouvées. Sa fausse ascension du mont McKinley, en 1906, pèse aussi contre lui."
+    "pt": "Poucos aceitam. Em 1909, a Universidade de Copenhague disse que não havia prova. Os registros que ele deixou na Groenlândia nunca foram achados. Também pesa contra ele a subida ao monte McKinley (Denali), em 1906, hoje desacreditada.",
+    "en": "Few accept it. In 1909 the University of Copenhagen said there was no proof. The records he left in Greenland were never found. His claimed ascent of Mount McKinley (Denali) in 1906, now discredited, also weighs against him.",
+    "es": "Pocos lo aceptan. En 1909, la Universidad de Copenhague dijo que no había prueba. Los registros que dejó en Groenlandia nunca aparecieron. También pesa en su contra la subida al monte McKinley (Denali), en 1906, hoy desacreditada.",
+    "fr": "Peu l’admettent. En 1909, l’université de Copenhague dit qu’il n’y avait pas de preuve. Les notes qu’il avait laissées au Groenland ne furent jamais retrouvées. Son ascension du mont McKinley (Denali), en 1906, aujourd’hui discréditée, pèse aussi contre lui."
    },
    "peso": "rejeitada pela maioria",
    "fontes": [
@@ -1429,10 +1570,10 @@
     "fr": "Byrd lui-même et, à l’époque, la National Geographic Society, qui avait parrainé le vol."
    },
    "maioria": {
-    "pt": "Provavelmente não chegou. O diário, achado nos anos 1990, tem contas apagadas que não batem com o relatório. Em 2013, Gerald Newsom calculou que ele pode ter parado a até 125 km do polo. Se foi assim, o Norge chegou primeiro.",
-    "en": "He probably did not get there. The diary, found in the 1990s, has erased figures that do not match the report. In 2013 Gerald Newsom estimated he may have stopped up to 125 km short. If so, the Norge was first.",
-    "es": "Probablemente no llegó. El diario, hallado en los años 1990, tiene cuentas borradas que no coinciden con el informe. En 2013, Gerald Newsom calculó que pudo quedarse hasta a 125 km del polo. Si fue así, el Norge llegó primero.",
-    "fr": "Il n’y est sans doute pas arrivé. Le journal, retrouvé dans les années 1990, porte des calculs effacés qui ne concordent pas avec le rapport. En 2013, Gerald Newsom estima qu’il a pu s’arrêter jusqu’à 125 km du pôle. Le Norge serait alors le premier."
+    "pt": "Provavelmente não chegou. O diário, achado nos anos 1990, tem medições apagadas, mas legíveis, que não batem com o relatório. Em 2013, Gerald Newsom calculou que ele pode ter parado a até 125 km do polo. Se foi assim, o Norge chegou primeiro.",
+    "en": "He probably did not get there. The diary, found in the 1990s, has erased but legible readings that do not match the report. In 2013 Gerald Newsom estimated he may have stopped up to 125 km short. If so, the Norge was first.",
+    "es": "Probablemente no llegó. El diario, hallado en los años 1990, tiene mediciones borradas, pero legibles, que no coinciden con el informe. En 2013, Gerald Newsom calculó que pudo quedarse hasta a 125 km del polo. Si fue así, el Norge llegó primero.",
+    "fr": "Il n’y est sans doute pas arrivé. Le journal, retrouvé dans les années 1990, porte des mesures effacées, mais lisibles, qui ne concordent pas avec le rapport. En 2013, Gerald Newsom estima qu’il a pu s’arrêter jusqu’à 125 km du pôle. Le Norge serait alors le premier."
    },
    "peso": "em debate",
    "fontes": [
@@ -1446,6 +1587,12 @@
      "t": "Ohio State University, 2013",
      "u": "https://news.osu.edu/byrd-came-oh-so-close-but-probably-didnt-reach-north-pole/",
      "lado": "maioria",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "U.S. Naval Institute, First Flight Over the North Pole",
+     "u": "https://www.usni.org/archives/naval-history-blog/first-flight-over-north-pole",
+     "lado": "tese",
      "data": "2026-12-24"
     }
    ]
@@ -1500,6 +1647,12 @@
      "u": "https://www.nationalgeographic.com/adventure/article/sandy-irvine-body-found-everest",
      "lado": "maioria",
      "data": "2026-12-24"
+    },
+    {
+     "t": "American Alpine Journal, o Segundo Degrau e a opinião de Conrad Anker",
+     "u": "https://americanalpineclub.org/publications/aaj/second-step-history/",
+     "lado": "maioria",
+     "data": "2026-12-24"
     }
    ]
   }
@@ -1514,25 +1667,25 @@
     "pt": "Os ossos do rio Culuene eram de Fawcett?",
     "en": "Were the Culuene River bones Fawcett’s?",
     "es": "¿Los huesos del río Culuene eran de Fawcett?",
-    "fr": "Les os du fleuve Culuene étaient-ils ceux de Fawcett ?"
+    "fr": "Les os de la rivière Culuene étaient-ils ceux de Fawcett ?"
    },
    "tese": {
     "pt": "Em 1951, ossos achados junto ao rio Culuene, no Alto Xingu, foram apresentados como os de Percy Fawcett, sumido em 1925. O ponto marca só a região.",
     "en": "In 1951 bones found beside the Culuene River, in the Upper Xingu, were presented as those of Percy Fawcett, who vanished in 1925. The point marks only the region.",
     "es": "En 1951, unos huesos hallados junto al río Culuene, en el Alto Xingú, se presentaron como los de Percy Fawcett, desaparecido en 1925. El punto marca solo la región.",
-    "fr": "En 1951, des os trouvés près du fleuve Culuene, dans le Haut-Xingu, furent présentés comme ceux de Percy Fawcett, disparu en 1925. Le point n’indique que la région."
+    "fr": "En 1951, des os trouvés près de la rivière Culuene, dans le Haut-Xingu, furent présentés comme ceux de Percy Fawcett, disparu en 1925. Le point n’indique que la région."
    },
    "defensores": {
-    "pt": "O sertanista Orlando Villas-Bôas. Ele dizia que os Kalapalo lhe tinham contado a morte de Fawcett e mostrado o lugar.",
-    "en": "The backwoodsman Orlando Villas-Bôas. He said the Kalapalo had told him of Fawcett’s death and shown him the place.",
-    "es": "El sertanista Orlando Villas-Bôas. Decía que los Kalapalo le habían contado la muerte de Fawcett y mostrado el lugar.",
-    "fr": "Le sertaniste Orlando Villas-Bôas. Il disait que les Kalapalo lui avaient raconté la mort de Fawcett et montré l’endroit."
+    "pt": "O indigenista Orlando Villas-Bôas. Ele dizia que os Kalapalo lhe tinham contado a morte de Fawcett e mostrado o lugar.",
+    "en": "The Brazilian Indigenous-affairs agent Orlando Villas-Bôas. He said the Kalapalo had told him of Fawcett’s death and shown him the place.",
+    "es": "El indigenista Orlando Villas-Bôas. Decía que los Kalapalo le habían contado la muerte de Fawcett y mostrado el lugar.",
+    "fr": "L’indigéniste Orlando Villas-Bôas. Il disait que les Kalapalo lui avaient raconté la mort de Fawcett et montré l’endroit."
    },
    "maioria": {
-    "pt": "Os ossos não eram dele: foi o que concluíram os peritos em Londres, ainda em 1951. Os Kalapalo negam tê-lo matado. Contam que viram a fumaça do acampamento por alguns dias, até sumir. Ninguém sabe como ele morreu.",
-    "en": "The bones were not his: so concluded the experts in London, still in 1951. The Kalapalo deny killing him. They say they saw the smoke of his camp for a few days, until it stopped. No one knows how he died.",
-    "es": "Los huesos no eran suyos: así lo concluyeron los peritos en Londres, ya en 1951. Los Kalapalo niegan haberlo matado. Cuentan que vieron el humo del campamento unos días, hasta que cesó. Nadie sabe cómo murió.",
-    "fr": "Les os n’étaient pas les siens : ainsi conclurent les experts à Londres, dès 1951. Les Kalapalo nient l’avoir tué. Ils disent avoir vu la fumée de son camp quelques jours, puis plus rien. Nul ne sait comment il est mort."
+    "pt": "Os ossos não eram dele: foi o que concluíram os peritos em Londres, ainda em 1951. Os Kalapalo negam tê-lo matado. A sua história oral conta que viram a fumaça do acampamento por alguns dias, a leste, até sumir. Ninguém sabe como ele morreu.",
+    "en": "The bones were not his: so concluded the experts in London, still in 1951. The Kalapalo deny killing him. Their oral history says they saw the smoke of his camp to the east for a few days, until it stopped. No one knows how he died.",
+    "es": "Los huesos no eran suyos: así lo concluyeron los peritos en Londres, ya en 1951. Los Kalapalo niegan haberlo matado. Su historia oral cuenta que vieron el humo del campamento unos días, al este, hasta que cesó. Nadie sabe cómo murió.",
+    "fr": "Les os n’étaient pas les siens : ainsi conclurent les experts à Londres, dès 1951. Les Kalapalo nient l’avoir tué. Leur histoire orale dit qu’ils virent la fumée de son camp quelques jours, à l’est, puis plus rien. Nul ne sait comment il est mort."
    },
    "peso": "rejeitada pela maioria",
    "fontes": [
@@ -1551,6 +1704,18 @@
     {
      "t": "National Geographic, Percy Fawcett",
      "u": "https://www.nationalgeographic.com/history/article/percy-fawcett-search-lost-city-of-z?linkId=472178733",
+     "lado": "maioria",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "Alessandro Pezzati, Penn Museum, 2017: o relato kalapalo ouvido em 1931",
+     "u": "https://penn.museum/documents/publications/expedition/59-2/lost-explorer-59-2.pdf",
+     "lado": "maioria",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "David Grann, no History News Network: a história oral kalapalo",
+     "u": "https://www.historynewsnetwork.org/article/68881",
      "lado": "maioria",
      "data": "2026-12-24"
     }
@@ -1633,10 +1798,10 @@
     "fr": "Le journaliste Fred Goerner, dans un livre des années 1960. Puis Dick Spink, avec des récits d’habitants des Marshall."
    },
    "maioria": {
-    "pt": "Faltam provas físicas. Uma foto de 2017, dada como prova, era de 1935. As Marshall ficam a uns 1.300 km de Howland, e ela já avisava pelo rádio que o combustível estava no fim. O mais aceito é a queda no mar.",
-    "en": "Physical evidence is lacking. A photo shown as proof in 2017 dates from 1935. The Marshalls lie some 1,300 km from Howland, and she was already saying by radio that fuel was low. The most accepted view is a crash at sea.",
-    "es": "Faltan pruebas físicas. Una foto presentada como prueba en 2017 era de 1935. Las Marshall están a unos 1300 km de Howland, y ella ya avisaba por radio que quedaba poco combustible. Lo más aceptado es la caída al mar.",
-    "fr": "Les preuves matérielles manquent. Une photo présentée comme preuve en 2017 date de 1935. Les Marshall sont à quelque 1 300 km de Howland, et elle signalait déjà par radio que le carburant baissait. La chute en mer reste la version la plus admise."
+    "pt": "Faltam provas físicas. O Japão diz não ter documento da prisão, embora muitos papéis tenham sumido na guerra. Uma foto dada como prova em 2017 era de 1935. As Marshall ficam a uns 1.300 km de Howland, e ela já avisava que o combustível acabava. O mais aceito é a queda no mar.",
+    "en": "Physical evidence is lacking. Japan says it has no document of any arrest, though many papers were lost in the war. A photo shown as proof in 2017 dates from 1935. The Marshalls lie some 1,300 km from Howland, and she was already saying fuel was low. The most accepted view is a crash at sea.",
+    "es": "Faltan pruebas físicas. Japón dice no tener documentos de la detención, aunque muchos papeles se perdieron en la guerra. Una foto presentada como prueba en 2017 era de 1935. Las Marshall están a unos 1300 km de Howland, y a ella ya le quedaba poco combustible. Lo más aceptado es la caída al mar.",
+    "fr": "Les preuves matérielles manquent. Le Japon dit n’avoir aucun document d’arrestation, mais la guerre en a détruit beaucoup. Une photo donnée pour preuve en 2017 date de 1935. Les Marshall sont à 1 300 km environ de Howland, et le carburant manquait déjà. La version la plus admise est la chute en mer."
    },
    "peso": "rejeitada pela maioria",
    "fontes": [
@@ -1655,6 +1820,18 @@
     {
      "t": "National Geographic, as teorias",
      "u": "https://www.nationalgeographic.com/history/article/amelia-earhart-disappearance-theories-spd",
+     "lado": "maioria",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "NBC, 2017: a resposta dos ministérios japoneses",
+     "u": "https://www.nbcwashington.com/news/national-international/amelia-earhart-marshall-islands-photograph/2018076/",
+     "lado": "maioria",
+     "data": "2026-12-24"
+    },
+    {
+     "t": "National Geographic, 11/07/2017, sobre a foto de 1935",
+     "u": "https://www.nationalgeographic.com/history/article/amelia-earhart-lost-photograph-discredited-spd",
      "lado": "maioria",
      "data": "2026-12-24"
     }
