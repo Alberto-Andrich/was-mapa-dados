@@ -179,3 +179,4 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e245 Cataratas do Niágara, 23/12/2026 21h17: O alerta tem de valer para us e ca. Sem confirmar: datas e preços de 2027 dos barcos e dos fogos, passarelas abertas no inverno.
 - e246 L'Anse aux Meadows, 23/12/2026 21h19: Sem confirmar: datas de abertura de 2027 (a página oficial ainda mostra 2026) e tarifa da balsa de St. Barbe.
 - e247 Acrópole de Atenas, 23/12/2026 21h19: Sem confirmar: preço de 2027 e se o passe de 100 euros já está à venda. O EES vale desde 10/04/2026; a ETIAS é prometida para o 2º trimestre de 2027.
+- e248 Pompeia, 23/12/2026 21h23: Conferido: bilhete único de 26 euros a partir de 01/01/2027. Sem confirmar: quantos dias antes abre a venda.
