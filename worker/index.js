@@ -177,7 +177,9 @@ async function exploradoresHome(token, lg) {
   const itens = await todosPublicados(COLECOES.exploradores, token, LOCALES[lg] || LOCALES.pt);
   return { v: 1, l: lg, gerado: new Date().toISOString(), itens: itens.map(it => {
     const f = it.fieldData || {}, fo = f['foto-principal'] || {};
-    return { s: f.slug, n: f.name, k: f['kicker-do-card'] || f.categorias || '', r: f.resumo || '', f: fo.url || '', alt: fo.alt || '', cr: credito(f.corpo), p: f.paises || '', o: f.ordem == null ? '' : String(f.ordem), d: f['publicado-em'] || '' };
+    // 24/12/2026: perfil sem foto no CMS usa a foto do Worker (foto-de-compartilhamento-worker, cópia de 800 px) e o alt da 1ª foto do corpo. Quem tem foto no CMS não muda.
+    const alt1 = (/<img[^>]*\salt=(['"])([\s\S]*?)\1/.exec(f.corpo || '') || [])[2] || '';
+    return { s: f.slug, n: f.name, k: f['kicker-do-card'] || f.categorias || '', r: f.resumo || '', f: fo.url || fotoWorker(f), alt: fo.alt || (fo.url ? '' : alt1.replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&')), cr: credito(f.corpo), p: f.paises || '', o: f.ordem == null ? '' : String(f.ordem), d: f['publicado-em'] || '' };
   }).filter(x => x.s && x.n && x.f) };
 }
 
@@ -255,7 +257,7 @@ export default {
     if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503, { 'cache-control': 'no-store' });
     const lg = LOCALES[url.searchParams.get('l')] ? url.searchParams.get('l') : 'pt';
     const cache = caches.default;
-    const chave = new Request(url.origin + (dest ? ROTA_DEST + '?l=' + lg : expl ? ROTA_EXPL + '?c=3&l=' + lg : serie ? ROTA_SERIE + '?c=' + sc + '&l=' + lg : livros ? ROTA_LIVROS + '?l=' + lg : bib ? ROTA_BIB + '?l=' + lg : ROTA));
+    const chave = new Request(url.origin + (dest ? ROTA_DEST + '?l=' + lg : expl ? ROTA_EXPL + '?c=4&l=' + lg : serie ? ROTA_SERIE + '?c=' + sc + '&l=' + lg : livros ? ROTA_LIVROS + '?l=' + lg : bib ? ROTA_BIB + '?l=' + lg : ROTA));
     // 23/12/2026: entrega a cópia guardada na hora e refaz a lista por trás (antes, quem chegava com a cópia vencida esperava mais de 8 s)
     const refaz = async () => {
       const corpo = bib ? await livrosBib(env.WEBFLOW_TOKEN, lg) : livros ? await livrosHome(env.WEBFLOW_TOKEN, lg) : serie ? await serieHome(env.WEBFLOW_TOKEN, lg, sc) : dest ? await destinosHome(env.WEBFLOW_TOKEN, lg) : expl ? await exploradoresHome(env.WEBFLOW_TOKEN, lg) : await montar(env.WEBFLOW_TOKEN);

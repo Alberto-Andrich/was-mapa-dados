@@ -1,0 +1,99 @@
+# Fotos do lote 1 de Grandes exploradores (2026-12-24). Mesmo formato de ferramentas/fotos-leves/commons-capas-2.txt:
+# 1 nome de arquivo do Commons por linha; # é ignorado. Saída: v1/leves-h/<chave>-1600.webp e -800.webp.
+# Ordem do comentário: perfil, posição | chave | crédito com autor e licença | nota. Ninguém viu as fotos nesta sessão (o Commons não abre daqui).
+
+# ada-blackjack, principal | Ada_Blackjack_with_her_son_Bennett__1923-45e1417e | Ada Blackjack e o filho Bennett, 1923, autor desconhecido. Domínio público. | sem nota
+Ada Blackjack with her son Bennett, 1923.jpg
+
+# ada-blackjack, segunda | Ada_Blackjack_and_Vic_on_Donaldson-98f65a81 | Ada Blackjack e a gata Vic no Donaldson, do livro The Adventure of Wrangel Island, de Vilhjalmur Stefansson, 1925. Domínio público. | sem nota
+Ada Blackjack and Vic on Donaldson.jpg
+
+# sidi-mubarak-bombay, principal | Cameron_-_A_travers_l_Afrique_1881_p8-26c55a68 | Sidi Mubarak Bombay com dois companheiros, do livro À travers l’Afrique, de Verney Lovett Cameron, 1881. Domínio público. | sem nota
+Cameron - A travers l'Afrique 1881 p8.jpg
+
+# sidi-mubarak-bombay, segunda | Le_Tour_du_monde-09-p348-ac7d32a6 | Os “fiéis” de Speke e Grant, gravura a partir de fotografia de Royer, Le Tour du monde, volume 9, 1864. Domínio público. | sem nota
+Le Tour du monde-09-p348.jpg
+
+# hans-hendrik, principal | Hans_Hendrik_1883-2a0cb1d7 | Retrato de Hans Hendrik (Suersaq) em 1883. Gravura de Ida Falander, publicada em 1886 num livro de A. E. Nordenskiöld. Domínio público. | sem nota
+Hans Hendrik 1883.jpg
+
+# hans-hendrik, segunda | Hans_Hendrik__the_Esquimaux__with_his_daughter-wife____and_s-44639d3b | Hans Hendrik (Suersaq) no convés do Discovery, 20 de julho de 1875. Foto de Thomas Mitchell, Royal Museums Greenwich. Domínio público. | sem nota
+Hans Hendrik 'the Esquimaux' with his daughter-wife(?) and son on the upper deck of 'Discovery' (1873). RMG P39584.tiff
+
+# taqulittuq, principal | Tintype_of_Ebierbing__Joe__and_Tookoolito__Hannah_-95626c81 | Ferrótipo de Ebierbing (Ipiirvik) e Tookoolito (Taqulittuq), antes de 1876, autor desconhecido. Mystic Seaport Museum, 2015.4.4. Domínio público. | sem nota
+Tintype of Ebierbing (Joe) and Tookoolito (Hannah).png
+
+# taqulittuq, segunda | Arctic_Researches__And_Life_Amongst_the_Esquimaux__1865__fro-7647a45e | Gravura de abertura de “Arctic Researches”, de Charles Francis Hall, 1865. Domínio público. | sem nota
+Arctic Researches, And Life Amongst the Esquimaux, 1865 (frontispiece).jpg
+
+# thanadelthur, principal | York_Factory__Manitoba__2017_-e21a1368 | York Factory, Manitoba, 13 de julho de 2017. Foto de Travel Manitoba. Licença CC BY 2.0. | sem nota
+York Factory, Manitoba (2017).jpg
+
+# thanadelthur, segunda | Native_Map_Seventeen_Rivers_beyond_Churchill_1719__1969_-adc54371 | Mapa dos 17 rios além de Churchill, feito para James Knight com informação de denes, 1719; cópia de R. I. Ruggles (1969). Publicado por Manitoba Historical Maps. Licença CC BY 2.0. | sem nota
+Native Map Seventeen Rivers beyond Churchill 1719 (1969).jpg
+
+# matonabbee, principal | Churchill_Fort_Prince_of_Wales_1996-08-12-6b331d82 | Forte Prince of Wales, Churchill, Manitoba, 12 de agosto de 1996. Foto de Ansgar Walk. Licença CC BY-SA 2.5. | sem nota
+Churchill Fort Prince of Wales 1996-08-12.jpg
+
+# matonabbee, segunda | Kugluk-Bloody_Falls_Terriorial_Park-30a22a1 | Corredeiras e acampamento acima de Bloody Falls, Kugluk, Nunavut, 25 de julho de 2007. Foto de D. Gordon E. Robertson. Licença CC BY-SA 3.0. | sem nota
+Kugluk-Bloody Falls Terriorial Park.jpg
+
+# estevanico, principal | Azemmour_muraille_medina-photo_Bertrand_SOUBEYRAND-c7586ada | Muralha da medina de Azemmour, Marrocos, 13 de setembro de 2026. Foto de Bertrand Soubeyrand. Licença CC BY-SA 4.0. | sem nota
+Azemmour muraille medina-photo Bertrand SOUBEYRAND.jpg
+
+# estevanico, segunda | John_K__Hillers__Zuni_Pueblo__1879__NGA_136400-88132540 | Pueblo de Zuni, 1879. Foto de John K. Hillers, National Gallery of Art, Washington. CC0. | sem nota
+John K. Hillers, Zuni Pueblo, 1879, NGA 136400.jpg
+
+# york, principal | Lewis_and_Clark_at_Three_Forks_by_Edgar_S__Paxson__1912-2927c719 | Lewis and Clark at Three Forks, pintura de Edgar Samuel Paxson, 1912, Capitólio do Estado de Montana. Domínio público. | larga e baixa (1115x500): ver o corte quadrado do card
+Lewis and Clark at Three Forks by Edgar S. Paxson, 1912.jpg
+
+# york, segunda | Fort_Clatsop_replica_2007-37f7bdf5 | Réplica de Fort Clatsop, Oregon, 14 de outubro de 2007. Foto de Glenn Scofield Williams. Licença CC BY 2.0. | sem nota
+Fort Clatsop replica 2007.jpg
+
+# fanny-bullock-workman, principal | Maull___Fox_-_Fanny_Bullock_Workman-fa2a7f78 | Fanny Bullock Workman, retrato do estúdio Maull & Fox, Londres, entre 1890 e 1910; restauração de Adam Cuerden. Biblioteca do Congresso dos EUA. Domínio público. | sem nota
+Maull & Fox - Fanny Bullock Workman.jpg
+
+# fanny-bullock-workman, segunda | On_Silver_Throne_plateau_at_nearly_21_000_feet_LCCN93508278-760e39ef | Workman no platô Silver Throne, em 1912, imagem do livro dos Workman, de 1917. Biblioteca do Congresso dos EUA. Domínio público. | tem borda preta: ver e, se preciso, recortar (APLICAR-LOTES.md, passo 2)
+On Silver Throne plateau at nearly 21,000 feet LCCN93508278.jpg
+
+# isabella-bird, principal | Isabella_L__Bird-d1293ab0 | Isabella Bird, retrato de abertura de Journeys in Persia and Kurdistan, volume 1, 1891. Domínio público. | sem nota
+Isabella L. Bird.png
+
+# isabella-bird, segunda | The_Author_s_first_ride_in_Perak_LCCN93509597-a6a7572b | Bird num elefante em Perak, gravura de The Golden Chersonese and the Way Thither, 1883. Biblioteca do Congresso dos EUA. Domínio público. | tem borda preta: ver e, se preciso, recortar
+The Author's first ride in Perak LCCN93509597.jpg
+
+# bessie-coleman, principal | Bessie_Coleman__c1922-c4f998fd | Bessie Coleman, por volta de 1922. Foto de Dove & Porter. Miriam Matthews Photograph Collection, UCLA. Domínio público. | sem nota
+Bessie Coleman, c1922.jpg
+
+# bessie-coleman, segunda | Bessie_Coleman_and_her_plane__1922_-e21ae4ce | Bessie Coleman e o avião, 1922. Autor desconhecido. Miriam Matthews Photograph Collection, UCLA. Domínio público. | sem nota
+Bessie Coleman and her plane (1922).jpg
+
+# ynes-mexia, principal | Yn_s_Mex_a_2-eabe8dd5 | Ynés Mexía, retrato publicado em outubro de 1938. Autor desconhecido. The Bancroft Library. Domínio público. | sem nota
+Ynés Mexía 2.jpg
+
+# ynes-mexia, segunda | Manseriche_P1010440mod-da10b70e | O Marañón no Pongo de Manseriche, 7 de setembro de 2007. Foto de JYB Devot. Licença CC BY-SA 4.0. | sem nota
+Manseriche P1010440mod.jpg
+
+# jackey-jackey, principal | Kennedy___Jackey_memorials__1848_-7d6209d2 | Memorial a Edmund Kennedy e Jackey Jackey na igreja de St James, Sydney, 22 de setembro de 2016. Foto de Gerteugen. Licença CC BY-SA 4.0. | sem nota
+Kennedy & Jackey memorials (1848).jpg
+
+# jackey-jackey, segunda | Pajinka_including_Utingu_photographed_by_Ian_Cochrane-8f8e48e | Pajinka, a ponta do cabo York, 22 de junho de 2017. Foto de Ian Cochrane. Licença CC BY 2.0. | sem nota
+Pajinka including Utingu photographed by Ian Cochrane.jpg
+
+# teodoro-sampaio, principal | Teodoro_Sampaio_visita_os_campo_petrol_feros_de_Lobato__BA_-e01d8fa4 | Teodoro Sampaio em visita aos campos de petróleo de Lobato (Bahia), década de 1930, autor desconhecido. Domínio público / Acervo Arquivo Nacional (Fundo Correio da Manhã). | original em TIFF: o Commons entrega JPEG; ele é o segundo da esquerda
+Teodoro Sampaio visita os campo petrolíferos de Lobato (BA).tif
+
+# teodoro-sampaio, segunda | Mapa_do_rec_ncavo_baiano_elaborado_por_Theodoro_Fernandes_Sa-7add066c | Carta do Recôncavo da Bahia, de Theodoro Fernandes Sampaio, 1899, Litho-Typographia Reis & Companhia. Domínio público. | sem nota
+Mapa do recôncavo baiano elaborado por Theodoro Fernandes Sampaio em 1899 com apoio do Governo da Bahia. Editado e impresso na Litho Typographia Reis & Companhia.jpg
+
+# hasekura-tsunenaga, principal | Hasekura_in_Rome-835933f6 | Hasekura Tsunenaga in Rome, óleo, 1615, atribuído a Archita Ricci (antes a Claude Deruet). Coleção particular, Roma. Domínio público. | não trocar por Hasekura in Rome.jpg (416 px)
+Hasekura in Rome.JPG
+
+# hasekura-tsunenaga, segunda | HasekuraPrayer-5f350049 | Retrato de Hasekura Tsunenaga em oração, óleo sobre tela, 1615, autor não identificado. Museu da Cidade de Sendai. Domínio público. | sem nota
+HasekuraPrayer.jpg
+
+# nakahama-manjiro, principal | Manjiro_Nakahama_circa_1880__Millicent_Library_collection-8133d365 | Nakahama Manjirō, por volta de 1880. Fotógrafo não identificado; publicado em Fairhaven em 1918. Domínio público. | sem nota
+Manjiro Nakahama circa 1880, Millicent Library collection.jpg
+
+# nakahama-manjiro, segunda | Captain_William_Whitfield-9373f40d | Capitão William H. Whitfield. Fotógrafo não identificado; publicado em Fairhaven em 1918. Domínio público. | sem nota
+Captain William Whitfield.jpg
