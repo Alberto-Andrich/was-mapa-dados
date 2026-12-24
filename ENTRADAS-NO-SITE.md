@@ -7,6 +7,8 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 24/12 · Destinos · Cavernas do Peruaçu · /destinations/peruacu-caves · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Rota Lund e Lagoa Santa · /destinations/lund-route-lagoa-santa · alimenta: mapa, quando ir, busca, categorias, alerta
 - 24/12 · Livros · Longitude · /indicacoes-de-literatura/longitude · alimenta: livros, assuntos, exploradores citados
 - 24/12 · Livros · In the Heart of the Sea · /indicacoes-de-literatura/in-the-heart-of-the-sea · alimenta: livros, assuntos, exploradores citados
 - 24/12 · Livros · 438 Days · /indicacoes-de-literatura/438-days · alimenta: livros, assuntos, exploradores citados
