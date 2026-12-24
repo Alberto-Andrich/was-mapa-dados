@@ -198,6 +198,14 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - 83. Socotra: reportagem /world/socotra promete "como ir com segurança em 2026 e 2027", mas os governos dizem para não ir. Reescrever antes de 31/12 (recomendado).
 - 84. Texto do aviso "Antes de ir": aprova? Recomendado um advogado ler antes do lançamento.
 
+## CONTA 2: SEGUNDA LEITURA COMPLETA (24/12/2026, 11h03, entregue pelo Alberto às 11h22)
+- 194 guias relidos, 917 trocas (153 com erro grave, 41 leves). 100 já corrigidos no CMS; os outros 94 em 2 levas (seg-leitura2c-4 em diante e seg-leitura2d).
+- 85. Tassili: já passou para o modelo de guerra (feito, no ar).
+- 86. DECIDIR: Ilha de Moçambique (e303), publicar ou esperar? Recomendação: esperar.
+- 87. DECIDIR: refazer Ilha de Marajó e Salar de Uyuni (guias mais fracos)? Recomendação: sim, depois das correções de segurança.
+- 88. As 8 histórias dos Sobreviventes JÁ tiveram segunda leitura por outra pessoa (SERIES-2026-12-24.md) antes de ir ao ar.
+- TEASER 3.1.7: 239 com telefone de emergência (a lista tem 243 lugares; 4 não têm número público), no ar 24/12.
+
 ## MAPA DA AVENTURA, a implementar (Alberto, 24/12/2026, 10h39 e 10h41)
 - Situação medida: o mapa (mapa-aventura-v93.js) só tem ligação para cerca de 70 dos 482 guias; as camadas são listas feitas à mão.
 - 1. Programação para o mapa se atualizar sozinho com tudo o que for cadastrado no site (guias, mergulho, vulcões, montanhas e picos, castelos, outros lugares e atividades).
@@ -212,3 +220,12 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - Regra: cada tema ganha página própria, com mapa só dele. Tema novo (ex.: migrações, mamíferos aquáticos) = página nova.
 - O mesmo animal ou lugar pode estar em vários temas: a baleia entra em mamíferos aquáticos E em migrações. Cadastro único, com várias etiquetas; nunca repetir a ficha.
 - SÓ EXEMPLO, não é decisão: animais gigantes (baleia, elefante, rinoceronte, hipopótamo, girafa). Criar temas assim só quando ele decidir.
+
+## METAS DO LANÇAMENTO (Alberto, 24/12/2026, 11h29 e 11h30)
+- Livros: passar de 500 (hoje 486). 20 em preparo, dos 50 de dossies/plano-acervo/livros.md.
+- Exploradores: passar de 300 (hoje 246). Conta 2, PROMPT-11, cerca de 8 por dia até 30/12 às 12h; segunda leitura obrigatória. Aplicar no site por dia.
+- O teaser atualiza sozinho destinos, exploradores e livros (contagens-1.json, direto do Webflow). Conferido 24/12 11h33: 482, 246, 486. Os outros números da barra são fixos.
+
+## MAPA DA AVENTURA, medição (24/12/2026)
+- Hoje: 496 fichas feitas à mão em 9 arquivos (vulcões 51, cumes 50, cavernas 50, atividades 51, fauna 36, baleias 44, naufrágios 43, mergulho 33, trekking 31, castelos 30, outras 77), mais 10,5 mil áreas protegidas e as rotas.
+- Alberto (11h21): o mapa tem de refletir os números do portal todo, e o clique em um lugar tem de mostrar o card dele. É a próxima tarefa.
