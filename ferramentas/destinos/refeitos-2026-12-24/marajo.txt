@@ -1,0 +1,235 @@
+@resumo
+Entre o Amazonas e o Atlântico, no Pará, Marajó é a maior ilha flúvio-marinha do mundo. Em Chaves e Soure há muito mais búfalos que moradores. Vá pelos campos, pelas praias da reserva de Soure e pela cerâmica de quem viveu ali entre 400 e 1300.
+Between the Amazon and the Atlantic, in Pará, Marajó is the largest river-sea island in the world. In Chaves and Soure there are far more water buffalo than residents. Go for the grasslands, the beaches of the Soure reserve and the pottery of the people who lived there from 400 to 1300.
+Entre el Amazonas y el Atlántico, en Pará, Marajó es la mayor isla fluviomarina del mundo. En Chaves y Soure hay muchos más búfalos que habitantes. Ve por los campos, las playas de la reserva de Soure y la cerámica de quienes vivieron allí entre 400 y 1300.
+Entre l'Amazone et l'Atlantique, au Pará, Marajó est la plus grande île fluvio-maritime du monde. À Chaves et à Soure, il y a bien plus de buffles que d'habitants. Allez-y pour les savanes, les plages de la réserve de Soure et la céramique de ceux qui y ont vécu de 400 à 1300.
+@descricao
+Guia de Marajó, no Pará: lanchas de Belém a Soure, praias e marés, arraia, malária por município, búfalos, cerâmica marajoara e vilas da reserva.
+Marajó guide, in Pará: boats from Belém to Soure, beaches and tides, stingrays, malaria by municipality, buffalo, Marajoara pottery and reserve villages.
+Guía de Marajó, en Pará: lanchas de Belém a Soure, playas y mareas, rayas, malaria por municipio, búfalos, cerámica marajoara y pueblos de la reserva.
+Guide de Marajó, au Pará : bateaux de Belém à Soure, plages et marées, raies, paludisme par commune, buffles, céramique marajoara et villages de la réserve.
+@lead
+A lancha sai de Belém de manhã cedo e atravessa a baía. Do outro lado, em Soure, búfalos dividem a rua e a praia com os moradores. Aqui quem manda no dia é a maré: ela mostra quilômetros de areia, esconde a arraia e muda a hora do banho.
+The boat leaves Belém early in the morning and crosses the bay. On the other side, in Soure, water buffalo share the streets and the beach with the residents. Here the tide runs the day: it bares wide stretches of sand, hides the stingrays and sets the hour for a swim.
+La lancha sale de Belém temprano por la mañana y cruza la bahía. Al otro lado, en Soure, los búfalos comparten la calle y la playa con los vecinos. Aquí la que manda en el día es la marea: descubre largos bancos de arena, esconde a la raya y cambia la hora del baño.
+La vedette quitte Belém tôt le matin et traverse la baie. De l'autre côté, à Soure, les buffles partagent la rue et la plage avec les habitants. Ici, c'est la marée qui règle la journée : elle découvre de longs bancs de sable, cache les raies et change l'heure du bain.
+@p1
+Marajó fica na foz do Amazonas, entre o rio Pará e o oceano. O leste é de campo aberto, que alaga na chuva; o oeste é de floresta e de rio. As duas metades pedem viagens diferentes. Quase toda visita começa por Soure e Salvaterra, no leste, de frente para Belém.
+Marajó lies at the mouth of the Amazon, between the Pará River and the ocean. The east is open grassland that floods in the rains; the west is forest and rivers. The two halves call for different trips. Almost every visit starts in Soure and Salvaterra, in the east, facing Belém.
+Marajó está en la desembocadura del Amazonas, entre el río Pará y el océano. El este es campo abierto, que se inunda con las lluvias; el oeste es selva y río. Las dos mitades piden viajes distintos. Casi toda visita empieza por Soure y Salvaterra, en el este, frente a Belém.
+Marajó se trouve à l'embouchure de l'Amazone, entre le fleuve Pará et l'océan. L'est est une savane ouverte, inondée à la saison des pluies ; l'ouest, de la forêt et des rivières. Les deux moitiés demandent des voyages différents. Presque toutes les visites commencent par Soure et Salvaterra, à l'est, face à Belém.
+@p2
+Dá para ir por conta própria? A Soure e Salvaterra, sim: há lancha, pousada e praia perto da cidade. Reserve três dias inteiros, porque a maré e o barco mandam no horário. Para Anajás, Breves ou Chaves, combine antes com quem mora lá e leia a parte de malária.
+Can you go on your own? To Soure and Salvaterra, yes: there are boats, guesthouses and beaches near town. Allow three full days, because tides and boats set the timetable. For Anajás, Breves or Chaves, arrange it first with people who live there and read the part on malaria.
+¿Se puede ir por cuenta propia? A Soure y Salvaterra, sí: hay lancha, posada y playa cerca de la ciudad. Reserva tres días enteros, porque la marea y el barco mandan en el horario. Para Anajás, Breves o Chaves, acuérdalo antes con gente de allí y lee la parte de malaria.
+Peut-on y aller seul ? À Soure et Salvaterra, oui : il y a des bateaux, des pousadas et des plages près de la ville. Prévoyez trois jours pleins, car la marée et le bateau fixent les horaires. Pour Anajás, Breves ou Chaves, organisez-vous d'abord avec des gens du lieu et lisez la partie sur le paludisme.
+@f1
+Onde | Foz do Amazonas, Pará, Brasil
+Where | Mouth of the Amazon, Pará, Brazil
+Dónde | Desembocadura del Amazonas, Pará, Brasil
+Où | Embouchure de l'Amazone, Pará, Brésil
+@f2
+Área | cerca de 40.100 km²; outras contas chegam a 50 mil
+Area | about 40,100 km²; other counts reach 50,000
+Superficie | unos 40.100 km²; otras cuentas llegan a 50.000
+Superficie | environ 40 100 km² ; d'autres calculs vont jusqu'à 50 000
+@f3
+Porta de entrada | Belém, por lancha ou balsa
+Way in | Belém, by fast boat or car ferry
+Puerta de entrada | Belém, en lancha o ferry
+Porte d'entrée | Belém, en vedette ou en bac
+@f4
+Bases | Soure e Salvaterra
+Bases | Soure and Salvaterra
+Bases | Soure y Salvaterra
+Bases | Soure et Salvaterra
+@f5
+Tempo | 3 dias inteiros ou mais
+Time | 3 full days or more
+Tiempo | 3 días enteros o más
+Durée | 3 jours pleins ou plus
+@f6
+Meses secos | agosto a novembro
+Dry months | August to November
+Meses secos | agosto a noviembre
+Mois secs | août à novembre
+@s1
+269 mil | búfalos em Chaves, para uns 21 mil moradores (IBGE, 2025)
+269,000 | buffalo in Chaves, for some 21,000 residents (IBGE, 2025)
+269.000 | búfalos en Chaves, para unos 21.000 habitantes (IBGE, 2025)
+269 000 | buffles à Chaves, pour environ 21 000 habitants (IBGE, 2025)
+@s2
+400 a 1300 | os séculos da cultura marajoara
+400 to 1300 | the centuries of the Marajoara culture
+400 a 1300 | los siglos de la cultura marajoara
+400 à 1300 | les siècles de la culture marajoara
+@s3
+585 mm | de chuva em março, em Soure; em outubro, 23
+585 mm | of rain in March, in Soure; in October, 23
+585 mm | de lluvia en marzo, en Soure; en octubre, 23
+585 mm | de pluie en mars, à Soure ; en octobre, 23
+@s4
+2001 | ano em que a reserva de Soure foi criada
+2001 | year the Soure reserve was created
+2001 | año en que se creó la reserva de Soure
+2001 | année de création de la réserve de Soure
+@fazer
+Fique em Soure ou em Salvaterra e saia dali a cada dia. Pergunte na pousada a hora da maré antes de escolher a praia.
+Stay in Soure or Salvaterra and head out from there each day. Ask at your guesthouse for the tide times before you choose a beach.
+Quédate en Soure o en Salvaterra y sal desde allí cada día. Pregunta en la posada la hora de la marea antes de elegir la playa.
+Logez à Soure ou à Salvaterra et rayonnez à partir de là. Demandez à la pousada l'heure de la marée avant de choisir la plage.
+@c1
+Praia | Pesqueiro | A praia mais procurada de Soure fica dentro da reserva marinha e tem bancos de areia largos e dunas. Quem vive ali é a Vila do Pesqueiro, de pescadores. Num só dia de julho de 2026 a correnteza levou três crianças, e os guarda-vidas as tiraram da água. Tome banho perto deles e, se não houver nenhum, fique na areia.
+Beach | Pesqueiro | Soure's busiest beach is inside the marine reserve and has wide sandbanks and dunes. The people who live there are the fishing community of Vila do Pesqueiro. On a single day in July 2026 the current carried off three children, and lifeguards pulled them out. Swim near the lifeguards and, if there are none, stay on the sand.
+Playa | Pesqueiro | La playa más visitada de Soure está dentro de la reserva marina y tiene bancos de arena anchos y dunas. Allí vive la Vila do Pesqueiro, de pescadores. En un solo día de julio de 2026 la corriente arrastró a tres niños, y los socorristas los sacaron del agua. Báñate cerca de ellos y, si no hay ninguno, quédate en la arena.
+Plage | Pesqueiro | La plage la plus fréquentée de Soure est dans la réserve marine, avec de larges bancs de sable et des dunes. Ceux qui y vivent sont les pêcheurs de Vila do Pesqueiro. En une seule journée de juillet 2026, le courant a emporté trois enfants, et les sauveteurs les ont sortis de l'eau. Baignez-vous près d'eux et, s'il n'y en a pas, restez sur le sable.
+@c2
+Vilas | Céu e Caju-Una | São as outras duas comunidades de dentro da reserva. Vivem de peixe, caranguejo e roça, e recebem visita combinada. Vá com alguém do lugar, almoce ali e pergunte antes de fotografar.
+Villages | Céu and Caju-Una | These are the other two communities inside the reserve. They live from fish, crab and small plots, and receive visitors by arrangement. Go with someone local, have lunch there and ask before you take photos.
+Pueblos | Céu y Caju-Una | Son las otras dos comunidades de dentro de la reserva. Viven del pescado, el cangrejo y la huerta, y reciben visitas acordadas. Ve con alguien del lugar, almuerza allí y pregunta antes de hacer fotos.
+Villages | Céu et Caju-Una | Ce sont les deux autres communautés de la réserve. Elles vivent du poisson, du crabe et de petites cultures, et reçoivent sur rendez-vous. Allez-y avec quelqu'un du lieu, déjeunez sur place et demandez avant de photographier.
+@c3
+Barro | Cerâmica no Pacoval | No bairro do Pacoval, em Soure, Ronaldo Guedes e Cilene Andrade mantêm o ateliê Arte Mangue Marajó. Eles pesquisam as técnicas marajoaras, fazem peças novas e dão oficinas para gente dali. Combine a visita antes.
+Clay | Pottery in Pacoval | In the Pacoval district of Soure, Ronaldo Guedes and Cilene Andrade run the Arte Mangue Marajó studio. They research Marajoara techniques, make new pieces and run workshops for local people. Arrange your visit first.
+Barro | Cerámica en Pacoval | En el barrio de Pacoval, en Soure, Ronaldo Guedes y Cilene Andrade mantienen el taller Arte Mangue Marajó. Investigan las técnicas marajoaras, hacen piezas nuevas y dan talleres a la gente de allí. Acuerda antes la visita.
+Argile | La céramique à Pacoval | Dans le quartier de Pacoval, à Soure, Ronaldo Guedes et Cilene Andrade tiennent l'atelier Arte Mangue Marajó. Ils étudient les techniques marajoaras, créent de nouvelles pièces et animent des ateliers pour les habitants. Prenez rendez-vous.
+@c4
+Museu | Museu do Marajó | Fica em Cachoeira do Arari, nos campos. O padre Giovanni Gallo o criou nos anos 1970 para que o visitante mexesse nas peças, e hoje ele guarda cerâmica marajoara. No fim de 2025 abria todo dia, das 9h às 17h. Ligue antes: (91) 98593-0752.
+Museum | Museu do Marajó | It is in Cachoeira do Arari, out on the grasslands. Father Giovanni Gallo set it up in the 1970s so that visitors could handle the exhibits, and today it keeps Marajoara pottery. In late 2025 it opened daily from 9:00 to 17:00. Call first: +55 91 98593-0752.
+Museo | Museu do Marajó | Está en Cachoeira do Arari, en los campos. El padre Giovanni Gallo lo creó en los años 1970 para que el visitante tocara las piezas, y hoy guarda cerámica marajoara. A finales de 2025 abría todos los días, de 9 a 17 h. Llama antes: +55 91 98593-0752.
+Musée | Museu do Marajó | Il est à Cachoeira do Arari, dans la savane. Le père Giovanni Gallo l'a créé dans les années 1970 pour que le visiteur touche les objets, et il garde aujourd'hui de la céramique marajoara. Fin 2025, il ouvrait tous les jours de 9 h à 17 h. Appelez avant : +55 91 98593-0752.
+@c5
+Vila | Joanes | Fica a 17 km do centro de Salvaterra. Ao lado da igreja estão as ruínas de pedra de outra, do tempo das missões. Os estudiosos ainda discutem se foi obra de jesuítas ou de franciscanos. Não leve cacos do chão: é um sítio arqueológico.
+Village | Joanes | It is 17 km from the centre of Salvaterra. Next to the church stand the stone ruins of another one, from mission times. Scholars still debate whether Jesuits or Franciscans built it. Do not pick up shards: this is an archaeological site.
+Pueblo | Joanes | Está a 17 km del centro de Salvaterra. Junto a la iglesia quedan las ruinas de piedra de otra, de la época de las misiones. Los estudiosos aún discuten si fue obra de jesuitas o de franciscanos. No recojas fragmentos del suelo: es un sitio arqueológico.
+Village | Joanes | Il est à 17 km du centre de Salvaterra. À côté de l'église se dressent les ruines de pierre d'une autre, du temps des missions. Les chercheurs discutent encore : jésuites ou franciscains ? Ne ramassez pas de tessons : c'est un site archéologique.
+@c6
+Mesa | Queijo do Marajó | É feito de leite de búfala. Desde março de 2021 o nome é protegido e só vale para sete municípios da ilha, entre eles Soure, Salvaterra e Chaves. Nas fazendas de Soure dá para ver como se faz e provar, com hora marcada.
+Food | Marajó cheese | It is made from buffalo milk. Since March 2021 the name has been protected and applies only to seven municipalities of the island, among them Soure, Salvaterra and Chaves. On farms in Soure you can see how it is made and taste it, by appointment.
+Mesa | Queso de Marajó | Se hace con leche de búfala. Desde marzo de 2021 el nombre está protegido y solo vale para siete municipios de la isla, entre ellos Soure, Salvaterra y Chaves. En las fincas de Soure puedes ver cómo se hace y probarlo, con cita.
+Table | Le fromage de Marajó | Il est fait de lait de bufflonne. Depuis mars 2021, le nom est protégé et réservé à sept communes de l'île, dont Soure, Salvaterra et Chaves. Dans des fermes de Soure, on peut voir sa fabrication et le goûter, sur rendez-vous.
+@c7
+Onda | Pororoca de Chaves | É a maré que sobe o rio em forma de onda. Aparece no norte, no Canal do Perigoso, longe de Soure. O campeonato foi em junho em 2023 e no fim de abril em 2025. É onda para surfista com apoio de barco, não para banho. Chaves tem malária: leia a parte de segurança.
+Wave | The pororoca at Chaves | It is the tide running up the river as a wave. It appears in the north, in the Canal do Perigoso, far from Soure. The surf contest was held in June in 2023 and in late April in 2025. It is for surfers with boat support, not for swimming. Chaves has malaria: read the safety part.
+Ola | La pororoca de Chaves | Es la marea que sube el río en forma de ola. Aparece en el norte, en el Canal do Perigoso, lejos de Soure. El campeonato fue en junio en 2023 y a finales de abril en 2025. Es para surfistas con apoyo de barco, no para bañarse. En Chaves hay malaria: lee la parte de seguridad.
+Vague | La pororoca de Chaves | C'est la marée qui remonte le fleuve en formant une vague. Elle apparaît au nord, dans le Canal do Perigoso, loin de Soure. La compétition a eu lieu en juin en 2023 et fin avril en 2025. C'est pour des surfeurs suivis par un bateau, pas pour la baignade. Il y a du paludisme à Chaves : lisez la partie sécurité.
+@q1
+De janeiro a maio chove muito: em Soure a média passa de 340 mm por mês e chega a 585 em março. Os campos viram água e as estradas de terra somem. De agosto a novembro caem entre 23 e 53 mm por mês, e praia, campo e estrada ficam fáceis.
+From January to May it rains hard: in Soure the average is above 340 mm a month and reaches 585 in March. The grasslands turn to water and the dirt roads vanish. From August to November only 23 to 53 mm fall each month, and beach, field and road are easy.
+De enero a mayo llueve mucho: en Soure la media pasa de 340 mm al mes y llega a 585 en marzo. Los campos se vuelven agua y los caminos de tierra desaparecen. De agosto a noviembre caen entre 23 y 53 mm al mes, y playa, campo y camino son fáciles.
+De janvier à mai, il pleut beaucoup : à Soure, la moyenne dépasse 340 mm par mois et atteint 585 en mars. La savane devient un lac et les pistes disparaissent. D'août à novembre, il ne tombe que 23 à 53 mm par mois : plage, savane et piste sont faciles.
+@q2
+O calor quase não muda: a mínima média fica entre 24 e 26 °C o ano todo. Julho é mês de férias no Pará, com praia e lancha cheias. Um El Niño forte, previsto até o começo de 2027, pode trazer seca e calor acima dessas médias ao norte do Brasil, avisa o Reino Unido.
+The heat hardly changes: the average low is 24 to 26 °C all year. July is holiday time in Pará, with full beaches and boats. A strong El Niño, expected until early 2027, may bring drought and heat beyond these averages to northern Brazil, the United Kingdom warns.
+El calor casi no cambia: la mínima media está entre 24 y 26 °C todo el año. Julio es mes de vacaciones en Pará, con playas y lanchas llenas. Un El Niño fuerte, previsto hasta comienzos de 2027, puede traer sequía y calor por encima de esas medias al norte de Brasil, avisa el Reino Unido.
+La chaleur ne change guère : la minimale moyenne reste entre 24 et 26 °C toute l'année. Juillet est le mois des vacances au Pará, avec plages et bateaux pleins. Un fort El Niño, attendu jusqu'au début de 2027, peut apporter au nord du Brésil une sécheresse et une chaleur au-delà de ces moyennes, prévient le Royaume-Uni.
+@leg
+Meses secos | Transição e férias de julho | Chuva forte e campo alagado
+Dry months | In between, and July holidays | Heavy rain and flooded fields
+Meses secos | Transición y vacaciones de julio | Lluvia fuerte y campo inundado
+Mois secs | Transition et vacances de juillet | Fortes pluies et savane inondée
+@chegar
+Tudo parte de Belém. No Natal e no Ano-Novo, atenção: Banav, Master Motors e Navegação Ferreira avisaram que não navegam em 25 de dezembro de 2026 nem em 1º de janeiro de 2027; a agência estadual diz que outras empresas mantêm a rota. Só entre em barco autorizado, no terminal oficial, com colete para todos. Em setembro de 2022, uma lancha que a agência do estado considerou irregular, saída de um porto clandestino do Marajó, afundou, e 23 pessoas morreram. Leve documento com foto e chegue cedo: em feriado e em julho os lugares acabam.
+Everything starts in Belém. Take care at Christmas and New Year: Banav, Master Motors and Navegação Ferreira have said they will not sail on 25 December 2026 or 1 January 2027; the state agency says other companies keep the route. Only board an authorised boat, at the official terminal, with a life jacket for everyone. In September 2022 a boat that the state agency called unauthorised, out of an illegal dock on Marajó, sank, and 23 people died. Bring photo ID and arrive early: seats run out on holidays and in July.
+Todo parte de Belém. En Navidad y Año Nuevo, atención: Banav, Master Motors y Navegação Ferreira avisaron de que no navegan el 25 de diciembre de 2026 ni el 1 de enero de 2027; la agencia del estado dice que otras empresas mantienen la ruta. Sube solo a un barco autorizado, en el terminal oficial, con chaleco para todos. En septiembre de 2022, una lancha que la agencia del estado consideró irregular, salida de un puerto clandestino de Marajó, se hundió, y murieron 23 personas. Lleva un documento con foto y llega temprano: en festivos y en julio se acaban los asientos.
+Tout part de Belém. Attention à Noël et au Nouvel An : Banav, Master Motors et Navegação Ferreira ont annoncé qu'elles ne navigueraient ni le 25 décembre 2026 ni le 1er janvier 2027 ; l'agence de l'État dit que d'autres compagnies maintiennent la ligne. Ne montez que sur un bateau autorisé, au terminal officiel, avec un gilet de sauvetage pour chacun. En septembre 2022, une vedette jugée irrégulière par l'agence de l'État, partie d'un embarcadère clandestin de Marajó, a coulé, et 23 personnes sont mortes. Prenez une pièce d'identité avec photo et arrivez tôt : les jours fériés et en juillet, les places partent vite.
+@g1
+De lancha, direto a Soure | Sai do Terminal Hidroviário de Belém, na avenida Marechal Hermes, e leva cerca de 2 horas. Em julho de 2026 havia saídas de segunda a sábado, às 6h30 e às 8h30, e nenhuma no domingo. Em agosto, uma pousada de Soure citava também um catamarã às 7h30. Na volta, o último barco de sábado chegava a Belém às 7h40, e o único de domingo, às 15h30. Pergunte em Soure a que horas ele sai.
+By fast boat, straight to Soure | It leaves from Belém's river terminal, on Avenida Marechal Hermes, and takes about 2 hours. In July 2026 there were departures from Monday to Saturday, at 6:30 and 8:30, and none on Sunday. In August a Soure guesthouse also listed a catamaran at 7:30. Coming back, the last Saturday boat reached Belém at 7:40, and the only Sunday one at 15:30. Ask in Soure what time it leaves.
+En lancha, directo a Soure | Sale del Terminal Hidroviário de Belém, en la avenida Marechal Hermes, y tarda unas 2 horas. En julio de 2026 había salidas de lunes a sábado, a las 6:30 y a las 8:30, y ninguna el domingo. En agosto, una posada de Soure citaba también un catamarán a las 7:30. A la vuelta, el último barco del sábado llegaba a Belém a las 7:40, y el único del domingo, a las 15:30. Pregunta en Soure a qué hora sale.
+En vedette, directement à Soure | Elle part du terminal fluvial de Belém, avenue Marechal Hermes, et met environ 2 heures. En juillet 2026, il y avait des départs du lundi au samedi, à 6 h 30 et à 8 h 30, et aucun le dimanche. En août, une pousada de Soure citait aussi un catamaran à 7 h 30. Au retour, le dernier bateau du samedi arrivait à Belém à 7 h 40, et le seul du dimanche à 15 h 30. Demandez à Soure l'heure du départ.
+@g2
+Por Camará | O barco que vai ao porto de Camará, em Salvaterra, saía às 7h e às 13h de segunda a sábado, e às 8h no domingo (julho de 2026). De Camará, vans seguem para Salvaterra e Soure. Para entrar em Soure por terra ainda se cruza um rio de balsa.
+Via Camará | The boat to Camará port, in Salvaterra, left at 7:00 and 13:00 from Monday to Saturday, and at 8:00 on Sunday (July 2026). From Camará, vans go on to Salvaterra and Soure. To reach Soure by road you still cross a river by ferry.
+Por Camará | El barco al puerto de Camará, en Salvaterra, salía a las 7 y a las 13 h de lunes a sábado, y a las 8 h el domingo (julio de 2026). Desde Camará, furgonetas siguen a Salvaterra y Soure. Para entrar en Soure por tierra aún se cruza un río en ferry.
+Par Camará | Le bateau pour le port de Camará, à Salvaterra, partait à 7 h et à 13 h du lundi au samedi, et à 8 h le dimanche (juillet 2026). De Camará, des vans continuent vers Salvaterra et Soure. Pour entrer dans Soure par la route, il faut encore traverser une rivière en bac.
+@g3
+Com carro | A balsa sai de Icoaraci, em Belém, e chega a Camará em cerca de 2h30. Em fevereiro de 2026 o governo do Pará anunciou saídas de Icoaraci das 4h às 18h30 e volta de Camará às 7h30, 13h, 16h e 17h30. Reserve a vaga do carro antes.
+With a car | The car ferry leaves from Icoaraci, in Belém, and reaches Camará in about 2.5 hours. In February 2026 the Pará government announced departures from Icoaraci between 4:00 and 18:30, and returns from Camará at 7:30, 13:00, 16:00 and 17:30. Book the car's place first.
+Con coche | El ferry sale de Icoaraci, en Belém, y llega a Camará en unas 2 h 30. En febrero de 2026 el gobierno de Pará anunció salidas de Icoaraci de 4 a 18:30 h y vuelta desde Camará a las 7:30, 13, 16 y 17:30 h. Reserva antes la plaza del coche.
+En voiture | Le bac part d'Icoaraci, à Belém, et arrive à Camará en 2 h 30 environ. En février 2026, le gouvernement du Pará a annoncé des départs d'Icoaraci entre 4 h et 18 h 30, et des retours de Camará à 7 h 30, 13 h, 16 h et 17 h 30. Réservez d'abord la place de la voiture.
+@cus1
+Não achamos tabela oficial. Em agosto de 2026, uma pousada de Soure listava R$ 67 a R$ 80 na lancha ou no catamarã direto, R$ 45 até Camará, R$ 20 na van de lá a Soure e R$ 160 a R$ 215 pelo carro na balsa. Confirme no terminal. Leve dinheiro para as vilas, onde o sinal pode falhar, e acerte antes o valor de passeio, van e almoço.
+We found no official price list. In August 2026 a Soure guesthouse listed R$67 to R$80 for the direct boat or catamaran, R$45 to Camará, R$20 for the van from there to Soure and R$160 to R$215 for a car on the ferry (Brazilian reais). Check at the terminal. Carry cash for the villages, where the signal can fail, and agree the price of tours, vans and lunch first.
+No encontramos una tabla oficial. En agosto de 2026, una posada de Soure indicaba de R$ 67 a R$ 80 (reales) en la lancha o el catamarán directo, R$ 45 hasta Camará, R$ 20 en la furgoneta de allí a Soure y de R$ 160 a R$ 215 por el coche en el ferry. Confírmalo en el terminal. Lleva efectivo para los pueblos, donde la señal puede fallar, y acuerda antes el precio de paseo, furgoneta y almuerzo.
+Nous n'avons pas trouvé de grille officielle. En août 2026, une pousada de Soure indiquait de 67 à 80 reais pour la vedette ou le catamaran direct, 45 jusqu'à Camará, 20 pour le van de là à Soure et de 160 à 215 pour une voiture sur le bac. Vérifiez au terminal. Prenez des espèces pour les villages, où le réseau peut manquer, et fixez d'abord le prix des sorties, du van et du déjeuner.
+@cus2
+Paga melhor quem compra direto: do pescador, do ceramista, da queijaria. O escritório do ICMBio em Soure, na Terceira Rua, tira dúvidas sobre a reserva: (61) 99166-2619.
+Your money does more when you buy direct: from the fisher, the potter, the cheese maker. The ICMBio office in Soure, on Terceira Rua, answers questions about the reserve: +55 61 99166-2619.
+Tu dinero rinde más si compras directo: al pescador, al ceramista, a la quesería. La oficina del ICMBio en Soure, en la Terceira Rua, responde dudas sobre la reserva: +55 61 99166-2619.
+Votre argent est plus utile quand vous achetez en direct : au pêcheur, au céramiste, à la fromagerie. Le bureau de l'ICMBio à Soure, Terceira Rua, répond aux questions sur la réserve : +55 61 99166-2619.
+@seg_mare
+Maré: olhe a tábua do dia e pergunte aos Bombeiros antes de entrar na água. Na praia de Joanes, em Salvaterra, eles avisam que na maré cheia o fundo cai em poucos passos. Não passe da cintura, deixe as crianças a um braço de distância, e não entre depois de beber. Na areia, volte antes de a maré fechar o caminho.
+Tide: look at the day's tide table and ask the firefighters before you go in. At Joanes beach, in Salvaterra, they warn that at high tide the bottom drops away within a few steps. Go no deeper than your waist, keep children within arm's reach and do not swim after drinking. On the sand, turn back before the tide closes the way.
+Marea: mira la tabla del día y pregunta a los bomberos antes de entrar al agua. En la playa de Joanes, en Salvaterra, avisan de que con marea alta el fondo cae en pocos pasos. No pases de la cintura, ten a los niños a un brazo de distancia, y no entres si has bebido. En la arena, vuelve antes de que la marea cierre el paso.
+Marée : regardez la table du jour et demandez aux pompiers avant d'entrer dans l'eau. Sur la plage de Joanes, à Salvaterra, ils préviennent qu'à marée haute le fond tombe en quelques pas. N'allez pas plus loin que la taille, gardez les enfants à portée de bras et ne vous baignez pas après avoir bu. Sur le sable, revenez avant que la marée ne ferme le passage.
+@seg_malaria
+Malária: o risco muda por município. Em 2024, o Ministério da Saúde contou casos pegos ali em Bagre (2.575), Anajás (2.223), Oeiras do Pará (589), Chaves (551), Breves (520), Afuá (241), Portel (47) e Curralinho (44). Todos são da região do Marajó, embora Bagre, Oeiras e Portel fiquem fora da ilha. Ponta de Pedras, São Sebastião da Boa Vista e Santa Cruz do Arari tiveram dois ou três cada um. Soure, Salvaterra e Cachoeira do Arari não tiveram nenhum em três anos. Se for a um lugar com casos, fale com um médico antes e use repelente, manga comprida e mosquiteiro. Febre na viagem, ou até meses depois, pede exame no mesmo dia: vá a um posto e diga onde esteve.
+Malaria: the risk changes from one municipality to the next. In 2024 the Ministry of Health counted locally caught cases in Bagre (2,575), Anajás (2,223), Oeiras do Pará (589), Chaves (551), Breves (520), Afuá (241), Portel (47) and Curralinho (44). All belong to the Marajó region, although Bagre, Oeiras and Portel lie off the island. Ponta de Pedras, São Sebastião da Boa Vista and Santa Cruz do Arari had two or three each. Soure, Salvaterra and Cachoeira do Arari had none in three years. If you go where there are cases, see a doctor first and use repellent, long sleeves and a mosquito net. A fever during the trip, or even months later, calls for a test the same day: see a doctor and say where you have been.
+Malaria: el riesgo cambia según el municipio. En 2024, el Ministerio de Salud contó casos contraídos allí en Bagre (2.575), Anajás (2.223), Oeiras do Pará (589), Chaves (551), Breves (520), Afuá (241), Portel (47) y Curralinho (44). Todos son de la región de Marajó, aunque Bagre, Oeiras y Portel están fuera de la isla. Ponta de Pedras, São Sebastião da Boa Vista y Santa Cruz do Arari tuvieron dos o tres cada uno. Soure, Salvaterra y Cachoeira do Arari no tuvieron ninguno en tres años. Si vas a un lugar con casos, habla antes con un médico y usa repelente, manga larga y mosquitero. Si tienes fiebre en el viaje, o incluso meses después, hazte la prueba ese mismo día: ve al médico y di dónde estuviste.
+Paludisme : le risque change d'une commune à l'autre. En 2024, le ministère de la Santé a compté des cas contractés sur place à Bagre (2 575), Anajás (2 223), Oeiras do Pará (589), Chaves (551), Breves (520), Afuá (241), Portel (47) et Curralinho (44). Toutes sont dans la région de Marajó, même si Bagre, Oeiras et Portel se trouvent hors de l'île. Ponta de Pedras, São Sebastião da Boa Vista et Santa Cruz do Arari en ont eu deux ou trois chacune. Soure, Salvaterra et Cachoeira do Arari n'en ont eu aucun en trois ans. Si vous allez là où il y a des cas, voyez d'abord un médecin et utilisez répulsif, manches longues et moustiquaire. Une fièvre pendant le voyage, ou même des mois plus tard, demande un test le jour même : consultez et dites où vous êtes allé.
+@seg_chagas
+Açaí batido na hora: o Pará concentra cerca de 80% dos casos de doença de Chagas do país, e 89% vêm de alimento contaminado (Sespa, abril de 2026). Em 2025 foram 512 casos e oito mortes no estado. Pergunte se o fruto passou pela água a 80 °C por 10 segundos, o branqueamento. Sem essa resposta, não tome. Febre que não passa, inchaço no rosto ou falta de ar depois da viagem pedem médico.
+Freshly pulped açaí: Pará has about 80% of Brazil's Chagas disease cases, and 89% come from contaminated food (state health department, April 2026). In 2025 the state had 512 cases and eight deaths. Ask whether the fruit was dipped in water at 80 °C for 10 seconds, known as branqueamento. Without that answer, do not drink it. A fever that will not go, a swollen face or shortness of breath after the trip call for a doctor.
+Açaí recién batido: Pará concentra cerca del 80 % de los casos de la enfermedad de Chagas del país, y el 89 % viene de alimentos contaminados (secretaría de salud del estado, abril de 2026). En 2025 hubo 512 casos y ocho muertes en el estado. Pregunta si el fruto pasó por agua a 80 °C durante 10 segundos, el branqueamento. Sin esa respuesta, no lo tomes. Una fiebre que no pasa, la cara hinchada o la falta de aire después del viaje piden médico.
+Açaí pressé sur place : le Pará concentre environ 80 % des cas de maladie de Chagas du pays, et 89 % viennent d'aliments contaminés (santé publique de l'État, avril 2026). En 2025, l'État a compté 512 cas et huit morts. Demandez si le fruit est passé dans une eau à 80 °C pendant 10 secondes, le branqueamento. Sans réponse, n'en buvez pas. Une fièvre qui dure, un visage gonflé ou un essoufflement après le voyage demandent un médecin.
+@seg_socorro
+Socorro: em Soure há o Hospital Municipal Menino Deus, na 8ª Rua, (91) 3741-1425; em Salvaterra, o Hospital Dr. Almir Gabriel, (91) 3765-1250 (lista do Ministério da Saúde). São hospitais pequenos: caso grave pode ter de ir de barco a Belém. O Hospital Regional do Marajó fica em Breves, do outro lado da ilha, e tinha sete leitos de UTI para adultos em outubro de 2026. Leve seus remédios e um seguro que pague a remoção.
+Medical help: Soure has the Hospital Municipal Menino Deus, on 8ª Rua, +55 91 3741-1425; Salvaterra has the Hospital Dr. Almir Gabriel, +55 91 3765-1250 (Ministry of Health list). These are small hospitals: a serious case may have to go to Belém by boat. The Marajó Regional Hospital is in Breves, on the other side of the island, and had seven adult intensive care beds in October 2026. Bring your medicines and insurance that covers evacuation.
+Atención médica: en Soure está el Hospital Municipal Menino Deus, en la 8ª Rua, +55 91 3741-1425; en Salvaterra, el Hospital Dr. Almir Gabriel, +55 91 3765-1250 (lista del Ministerio de Salud). Son hospitales pequeños: un caso grave puede tener que ir en barco a Belém. El Hospital Regional de Marajó está en Breves, al otro lado de la isla, y tenía siete camas de UCI para adultos en octubre de 2026. Lleva tus medicinas y un seguro que pague el traslado.
+Secours : à Soure, il y a l'Hospital Municipal Menino Deus, 8ª Rua, +55 91 3741-1425 ; à Salvaterra, l'Hospital Dr. Almir Gabriel, +55 91 3765-1250 (liste du ministère de la Santé). Ce sont de petits hôpitaux : un cas grave peut devoir partir en bateau pour Belém. L'hôpital régional de Marajó est à Breves, de l'autre côté de l'île, et comptait sept lits de réanimation pour adultes en octobre 2026. Emportez vos médicaments et une assurance qui paie l'évacuation.
+@nat1
+A Reserva Extrativista Marinha de Soure existe desde 2001 e tem 29.578 hectares de mangue, praia e baía. O ICMBio diz que ali estão algumas das florestas de mangue mais altas do mundo. A área é das famílias que vivem do caranguejo e do peixe: respeite as regras delas e o lugar de cada barraca. Em 2023, o ICMBio contou 98 mil visitas.
+The Soure Marine Extractive Reserve dates from 2001 and has 29,578 hectares of mangrove, beach and bay. ICMBio, the parks agency, says it holds some of the tallest mangrove forests in the world. The area is for the families who live from crab and fish: respect their rules and their places on the beach. In 2023 ICMBio counted 98,000 visits.
+La Reserva Extractivista Marina de Soure existe desde 2001 y tiene 29.578 hectáreas de manglar, playa y bahía. El ICMBio, la agencia de parques, dice que allí están algunos de los manglares más altos del mundo. El área es de las familias que viven del cangrejo y del pescado: respeta sus reglas y su lugar en la playa. En 2023 el ICMBio contó 98.000 visitas.
+La réserve extractiviste marine de Soure existe depuis 2001 et couvre 29 578 hectares de mangrove, de plage et de baie. L'ICMBio, l'agence des parcs, dit qu'on y trouve certaines des plus hautes mangroves du monde. Elle est destinée aux familles qui vivent du crabe et du poisson : respectez leurs règles et leur place sur la plage. En 2023, l'ICMBio a compté 98 000 visites.
+@nat2
+O búfalo não é daqui. A Embrapa conta que o criador Vicente Chermont de Miranda trouxe os primeiros da Itália em 1895. Corre na ilha outra história, com mais de uma versão: a de búfalos vindos depois da Guiana Francesa, em barcaças que se partiram na costa. Em 2025 o IBGE contou 269 mil em Chaves, 103 mil em Soure e 60 mil em Cachoeira do Arari.
+The buffalo is not native. Embrapa, the state farm research agency, says the rancher Vicente Chermont de Miranda brought the first ones from Italy in 1895. Another story, with more than one version, is told on the island: that of buffalo that came later from French Guiana, on barges that broke up on the coast. In 2025 the statistics office, IBGE, counted 269,000 in Chaves, 103,000 in Soure and 60,000 in Cachoeira do Arari.
+El búfalo no es de aquí. Embrapa, el instituto agrario del Estado, cuenta que el ganadero Vicente Chermont de Miranda trajo los primeros de Italia en 1895. Por la isla corre otra historia, con más de una versión: la de búfalos llegados después de la Guayana Francesa, en barcazas que se rompieron en la costa. En 2025 el IBGE, instituto de estadística, contó 269.000 en Chaves, 103.000 en Soure y 60.000 en Cachoeira do Arari.
+Le buffle ne vient pas d'ici. L'Embrapa, l'institut agronomique public, raconte que l'éleveur Vicente Chermont de Miranda a fait venir les premiers d'Italie en 1895. Une autre histoire circule dans l'île, en plusieurs versions : celle de buffles venus plus tard de Guyane française, sur des barges brisées sur la côte. En 2025, l'institut de statistique, l'IBGE, en a compté 269 000 à Chaves, 103 000 à Soure et 60 000 à Cachoeira do Arari.
+@h1
+Gente vive em Marajó há pelo menos 3 ou 4 mil anos, conforme o estudo. Entre os anos 400 e 1300, nos campos do leste, viveram os povos que a arqueologia chama de marajoaras. Eles ergueram os tesos, montes de terra acima da cheia, e ali moraram e enterraram seus mortos em urnas pintadas.
+People have lived on Marajó for at least 3,000 or 4,000 years, depending on the study. Between the years 400 and 1300 the eastern grasslands were home to the peoples archaeology calls Marajoara. They raised tesos, earth mounds above the flood, where they lived and buried their dead in painted urns.
+En Marajó vive gente desde hace al menos 3.000 o 4.000 años, según el estudio. Entre los años 400 y 1300, en los campos del este, vivieron los pueblos que la arqueología llama marajoaras. Levantaron los tesos, montes de tierra por encima de la crecida, y allí vivieron y enterraron a sus muertos en urnas pintadas.
+Des gens vivent à Marajó depuis au moins 3 000 ou 4 000 ans, selon l'étude. Entre les années 400 et 1300, les savanes de l'est ont abrité les peuples que l'archéologie appelle Marajoara. Ils ont élevé les tesos, des buttes de terre au-dessus de la crue, où ils vivaient et enterraient leurs morts dans des urnes peintes.
+@h2
+Entre as peças há tangas de barro, triangulares. A arqueóloga Denise Schaan as ligou às mulheres e viu nelas as principais ceramistas; outros pesquisadores discordam. Muita urna saiu da ilha para coleções de fora desde o século 19. Hoje arqueólogos, museus e moradores discutem como trazer parte de volta.
+Among the pieces are triangular clay tangas, or pubic covers. The archaeologist Denise Schaan linked them to women and saw women as the main potters; other researchers disagree. Many urns have left the island for outside collections since the 19th century. Today archaeologists, museums and residents discuss how to bring some back.
+Entre las piezas hay tangas de barro, triangulares, que cubrían el pubis. La arqueóloga Denise Schaan las relacionó con las mujeres y vio en ellas a las principales ceramistas; otros investigadores no están de acuerdo. Muchas urnas salieron de la isla hacia colecciones de fuera desde el siglo 19. Hoy arqueólogos, museos y vecinos discuten cómo traer parte de vuelta.
+Parmi les pièces, il y a des tangas d'argile, des cache-sexe triangulaires. L'archéologue Denise Schaan les a reliées aux femmes, en qui elle voyait les principales potières ; d'autres chercheurs ne sont pas d'accord. Beaucoup d'urnes ont quitté l'île pour des collections extérieures depuis le 19e siècle. Aujourd'hui, archéologues, musées et habitants discutent du retour d'une partie d'entre elles.
+@h3
+No século 17 viviam aqui os Aruã e outros povos, que os portugueses juntavam sob o nome Nheengaíba. Eles resistiram à captura e à escravidão. Em 1655 venceram uma expedição do governador, e em 1659 fizeram a paz, negociada pelo padre Antônio Vieira. As missões, as mudanças forçadas e a revolta da Cabanagem, nos anos 1830, desfizeram esses povos na ilha. Parte dos Aruã foi para as Guianas e, mais tarde, para o rio Uaçá, no atual Amapá. Eles estão entre os antepassados do povo Galibi-Marworno.
+In the 17th century the Aruã and other peoples lived here; the Portuguese lumped them together as Nheengaíba. They fought capture and slavery. In 1655 they beat back an expedition sent by the governor, and in 1659 they made peace, negotiated by Father Antônio Vieira. Missions, forced moves and the Cabanagem revolt, in the 1830s, broke up these peoples on the island. Some of the Aruã went to the Guianas and later to the Uaçá River, in today's Amapá. They are among the ancestors of the Galibi-Marworno people.
+En el siglo 17 vivían aquí los aruã y otros pueblos, que los portugueses juntaban bajo el nombre de nheengaíba. Resistieron a la captura y a la esclavitud. En 1655 vencieron a una expedición del gobernador, y en 1659 hicieron la paz, negociada por el padre Antônio Vieira. Las misiones, los traslados forzados y la revuelta de la Cabanagem, en los años 1830, deshicieron a esos pueblos en la isla. Parte de los aruã se fue a las Guayanas y, más tarde, al río Uaçá, en el actual Amapá. Son parte de los antepasados del pueblo galibi-marworno.
+Au 17e siècle vivaient ici les Aruã et d'autres peuples, que les Portugais regroupaient sous le nom de Nheengaíba. Ils ont résisté à la capture et à l'esclavage. En 1655, ils ont repoussé une expédition du gouverneur, et en 1659 ils ont fait la paix, négociée par le père Antônio Vieira. Les missions, les déplacements forcés et la révolte de la Cabanagem, dans les années 1830, ont défait ces peuples dans l'île. Une partie des Aruã est partie vers les Guyanes, puis vers le fleuve Uaçá, dans l'actuel Amapá. Elle compte parmi les ancêtres du peuple Galibi-Marworno.
+@h4
+Em Salvaterra vivem comunidades quilombolas, de descendentes de africanos escravizados. Caldeirão, Bacabal, Bairro Alto, Mangueiras, Deus Ajude, Pau Furado e Rosário são algumas. Pelo Censo de 2022, os quilombolas são 30,8% dos moradores do município, e ainda esperam o título definitivo da terra. Em março de 2026 a Justiça Federal deu prazo ao governo para andar com os processos. Só visite se for convidado ou com alguém de lá.
+Salvaterra is home to quilombola communities, descendants of enslaved Africans. Caldeirão, Bacabal, Bairro Alto, Mangueiras, Deus Ajude, Pau Furado and Rosário are some of them. By the 2022 census, quilombolas are 30.8% of the municipality's residents, and they are still waiting for final title to their land. In March 2026 a federal court set the government deadlines to move the cases on. Visit only if invited or with someone from there.
+En Salvaterra viven comunidades quilombolas, de descendientes de africanos esclavizados. Caldeirão, Bacabal, Bairro Alto, Mangueiras, Deus Ajude, Pau Furado y Rosário son algunas. Según el censo de 2022, los quilombolas son el 30,8 % de los habitantes del municipio, y aún esperan el título definitivo de la tierra. En marzo de 2026 la justicia federal le puso plazos al gobierno para avanzar con los procesos. Visítalas solo si te invitan o con alguien de allí.
+À Salvaterra vivent des communautés quilombolas, descendantes d'Africains réduits en esclavage. Caldeirão, Bacabal, Bairro Alto, Mangueiras, Deus Ajude, Pau Furado et Rosário en font partie. Selon le recensement de 2022, les Quilombolas sont 30,8 % des habitants de la commune, et ils attendent encore le titre définitif de leurs terres. En mars 2026, la justice fédérale a fixé au gouvernement des délais pour faire avancer les dossiers. N'y allez que sur invitation ou avec quelqu'un du lieu.
+@t1
+400 | Começa a cultura marajoara nos campos do leste.
+400 | The Marajoara culture begins on the eastern grasslands.
+400 | Empieza la cultura marajoara en los campos del este.
+400 | La culture marajoara commence dans les savanes de l'est.
+@t2
+1659 | Os Aruã e seus vizinhos fazem a paz com os portugueses.
+1659 | The Aruã and their neighbours make peace with the Portuguese.
+1659 | Los aruã y sus vecinos hacen la paz con los portugueses.
+1659 | Les Aruã et leurs voisins font la paix avec les Portugais.
+@t3
+1895 | Chegam búfalos da Itália, segundo a Embrapa.
+1895 | Buffalo arrive from Italy, according to Embrapa.
+1895 | Llegan búfalos de Italia, según Embrapa.
+1895 | Des buffles arrivent d'Italie, selon l'Embrapa.
+@t4
+1989 | A Constituição do Pará faz do arquipélago uma área de proteção ambiental.
+1989 | Pará's constitution makes the archipelago an environmental protection area.
+1989 | La Constitución de Pará hace del archipiélago un área de protección ambiental.
+1989 | La Constitution du Pará fait de l'archipel une zone de protection de l'environnement.
+@t5
+2001 | É criada a Reserva Extrativista Marinha de Soure.
+2001 | The Soure Marine Extractive Reserve is created.
+2001 | Se crea la Reserva Extractivista Marina de Soure.
+2001 | Création de la réserve extractiviste marine de Soure.

@@ -1,0 +1,250 @@
+@resumo
+O maior deserto de sal do mundo tem 10.582 km² e fica a mais de 3.600 m de altitude, no sul da Bolívia. Com a chuva, vira espelho; no inverno, a noite pode descer a −15 °C. O circuito até San Pedro de Atacama dorme ainda mais alto: vá aclimatado.
+The world's largest salt flat covers 10,582 km² at more than 3,600 m above sea level, in southern Bolivia. Rain turns it into a mirror; in winter nights can drop to −15 °C. The circuit to San Pedro de Atacama sleeps higher still: go acclimatised.
+El mayor salar del mundo tiene 10.582 km² y está a más de 3.600 m de altitud, en el sur de Bolivia. Con la lluvia se vuelve espejo; en invierno, la noche puede bajar a −15 °C. El circuito a San Pedro de Atacama duerme aún más alto: ve aclimatado.
+Le plus grand désert de sel du monde couvre 10 582 km² à plus de 3 600 m d'altitude, dans le sud de la Bolivie. La pluie en fait un miroir ; en hiver, la nuit peut tomber à −15 °C. Le circuit vers San Pedro de Atacama dort encore plus haut : partez acclimaté.
+@descricao
+Guia do Salar de Uyuni: altitude onde se dorme, mal de altitude, frio, espelho d'água e estação de chuva, circuito até San Pedro e segurança dos carros.
+Salar de Uyuni guide: sleeping altitudes, altitude sickness, cold, the mirror and the rainy season, the San Pedro circuit and vehicle safety.
+Guía del Salar de Uyuni: altitud donde se duerme, mal de altura, frío, espejo y época de lluvias, circuito a San Pedro y seguridad de los coches.
+Guide du salar d'Uyuni : altitude des nuits, mal des montagnes, froid, miroir et saison des pluies, circuit vers San Pedro et sécurité des voitures.
+@lead
+O motorista para no meio do branco e desliga o motor. Não há árvore, nem cerca, nem som. Você anda vinte passos para a foto e volta respirando pela boca. São mais de 3.600 metros de altitude: aqui o corpo decide o ritmo da viagem.
+The driver stops in the middle of the white and turns off the engine. There is no tree, no fence, no sound. You walk twenty steps for a photo and come back breathing through your mouth. This is more than 3,600 metres up: here the body sets the pace of the trip.
+El chofer se detiene en medio del blanco y apaga el motor. No hay árbol, ni cerca, ni sonido. Caminas veinte pasos para la foto y vuelves respirando por la boca. Son más de 3.600 metros de altitud: aquí el cuerpo decide el ritmo del viaje.
+Le chauffeur s'arrête au milieu du blanc et coupe le moteur. Pas un arbre, pas une clôture, pas un bruit. Vous faites vingt pas pour la photo et revenez en respirant par la bouche. On est à plus de 3 600 mètres : ici, c'est le corps qui règle le rythme du voyage.
+@p1
+O salar ocupa 10.582 km² do Altiplano, no departamento de Potosí, e chega à borda de Oruro. A superfície inteira varia menos de um metro de altura. Em volta ficam vulcões, plantações de quinua e as comunidades que tiram sustento do sal, da lhama e, cada vez mais, do visitante.
+The salt flat covers 10,582 km² of the Altiplano, in the department of Potosí, reaching the edge of Oruro. Its whole surface varies by less than a metre in height. Around it are volcanoes, quinoa fields and the communities that live from salt, llamas and, more and more, visitors.
+El salar ocupa 10.582 km² del Altiplano, en el departamento de Potosí, y llega al borde de Oruro. Toda la superficie varía menos de un metro de altura. Alrededor hay volcanes, campos de quinua y las comunidades que viven de la sal, de la llama y, cada vez más, del visitante.
+Le salar couvre 10 582 km² de l'Altiplano, dans le département de Potosí, jusqu'au bord de celui d'Oruro. Toute sa surface varie de moins d'un mètre de hauteur. Autour, il y a des volcans, des champs de quinoa et les communautés qui vivent du sel, du lama et, de plus en plus, du visiteur.
+@p2
+Dá para ir por conta própria? Até a cidade de Uyuni, sim. No salar, vá com agência: não há estrada marcada, e quem se perde fica longe de socorro. O passeio de um dia fica na altitude de Uyuni. O de três dias sobe a quase 5.000 metros: só faça se já dormiu alto nas noites de antes.
+Can you go on your own? To the town of Uyuni, yes. On the salt flat, go with an agency: there is no marked road, and anyone who gets lost is far from help. The one-day tour stays at the altitude of Uyuni. The three-day one climbs to almost 5,000 metres: do it only if you have already slept high on the nights before.
+¿Se puede ir por cuenta propia? Hasta la ciudad de Uyuni, sí. En el salar, ve con agencia: no hay camino marcado, y quien se pierde queda lejos de la ayuda. El paseo de un día se queda a la altitud de Uyuni. El de tres días sube a casi 5.000 metros: hazlo solo si ya dormiste alto las noches anteriores.
+Peut-on y aller seul ? Jusqu'à la ville d'Uyuni, oui. Sur le salar, partez avec une agence : il n'y a pas de route balisée, et qui se perd est loin des secours. L'excursion d'un jour reste à l'altitude d'Uyuni. Celle de trois jours monte à près de 5 000 mètres : ne la faites que si vous avez déjà dormi en altitude les nuits d'avant.
+@f1
+Onde | Altiplano, sul da Bolívia
+Where | Altiplano, southern Bolivia
+Dónde | Altiplano, sur de Bolivia
+Où | Altiplano, sud de la Bolivie
+@f2
+Altitude do salar | cerca de 3.650 m
+Altitude of the salt flat | about 3,650 m
+Altitud del salar | unos 3.650 m
+Altitude du salar | environ 3 650 m
+@f3
+Ponto mais alto do circuito | uns 4.900 m, nos gêiseres
+Highest point of the circuit | about 4,900 m, at the geysers
+Punto más alto del circuito | unos 4.900 m, en los géiseres
+Point le plus haut du circuit | environ 4 900 m, aux geysers
+@f4
+Tempo | 1 dia, ou 3 dias com as lagunas
+Time | 1 day, or 3 days with the lagoons
+Tiempo | 1 día, o 3 días con las lagunas
+Durée | 1 jour, ou 3 jours avec les lagunes
+@f5
+Espelho | em geral, de janeiro a março
+Mirror | usually January to March
+Espejo | en general, de enero a marzo
+Miroir | en général, de janvier à mars
+@f6
+Moeda | boliviano, em dinheiro vivo
+Currency | boliviano, in cash
+Moneda | boliviano, en efectivo
+Monnaie | boliviano, en espèces
+@s1
+10.582 km² | de sal, segundo a NASA
+10,582 km² | of salt, according to NASA
+10.582 km² | de sal, según la NASA
+10 582 km² | de sel, selon la NASA
+@s2
+4.278 m | altitude da Laguna Colorada, onde muitos dormem
+4,278 m | altitude of Laguna Colorada, where many sleep
+4.278 m | altitud de la Laguna Colorada, donde muchos duermen
+4 278 m | altitude de la Laguna Colorada, où beaucoup dorment
+@s3
+−15 °C | mínima prevista em Uyuni no fim de junho de 2024
+−15 °C | low forecast in Uyuni in late June 2024
+−15 °C | mínima prevista en Uyuni a finales de junio de 2024
+−15 °C | minimale prévue à Uyuni fin juin 2024
+@s4
+3 a 4 h | de carro do salar ao atendimento médico, segundo os Estados Unidos
+3 to 4 h | by car from the salt flat to medical care, says the United States
+3 a 4 h | en coche del salar a la atención médica, según Estados Unidos
+3 à 4 h | de voiture du salar jusqu'aux soins, selon les États-Unis
+@fazer
+Os passeios saem da cidade de Uyuni em 4x4, em grupos de umas seis pessoas. Durma pelo menos duas noites na cidade antes de subir para as lagunas.
+Tours leave the town of Uyuni by 4x4, in groups of about six. Sleep at least two nights in town before you climb to the lagoons.
+Los paseos salen de la ciudad de Uyuni en 4x4, en grupos de unas seis personas. Duerme al menos dos noches en la ciudad antes de subir a las lagunas.
+Les excursions partent de la ville d'Uyuni en 4x4, par groupes d'environ six personnes. Dormez au moins deux nuits en ville avant de monter vers les lagunes.
+@c1
+Água | O espelho | Depois de dias de chuva, uma lâmina de água cobre o sal e devolve o céu. O carro anda devagar, com água salgada nas rodas. Leve botas de borracha, ou alugue na agência, e um pano para a câmera. Com água funda, o grupo fica na borda.
+Water | The mirror | After days of rain, a thin sheet of water covers the salt and gives back the sky. The car goes slowly, with salt water at its wheels. Bring rubber boots, or rent them from the agency, and a cloth for the camera. When the water is deep, groups stay at the edge.
+Agua | El espejo | Después de días de lluvia, una lámina de agua cubre la sal y devuelve el cielo. El coche va despacio, con agua salada en las ruedas. Lleva botas de goma, o alquílalas en la agencia, y un paño para la cámara. Con agua honda, el grupo se queda en el borde.
+Eau | Le miroir | Après des jours de pluie, une fine couche d'eau couvre le sel et renvoie le ciel. La voiture roule lentement, de l'eau salée aux roues. Prenez des bottes en caoutchouc, ou louez-les à l'agence, et un chiffon pour l'appareil photo. Quand l'eau est profonde, le groupe reste au bord.
+@c2
+Ilha | Incahuasi | Uma colina de pedra no meio do sal, coberta de cactos gigantes. A trilha até o alto é curta, mas a altitude cansa. Em geral ela fica fora do passeio de janeiro a abril, cercada de água. A entrada custava 30 bolivianos em 2026.
+Island | Incahuasi | A rocky hill in the middle of the salt, covered with giant cactus. The path to the top is short, but the altitude is tiring. It is usually left out of tours from January to April, when water surrounds it. Entry cost 30 bolivianos in 2026.
+Isla | Incahuasi | Una colina de piedra en medio de la sal, cubierta de cactus gigantes. El sendero hasta arriba es corto, pero la altitud cansa. En general queda fuera del paseo de enero a abril, rodeada de agua. La entrada costaba 30 bolivianos en 2026.
+Île | Incahuasi | Une colline de roche au milieu du sel, couverte de cactus géants. Le sentier jusqu'en haut est court, mais l'altitude fatigue. Elle est en général exclue des excursions de janvier à avril, entourée d'eau. L'entrée coûtait 30 bolivianos en 2026.
+@c3
+Vulcão | Tahua, Coqueza e o Tunupa | Na margem norte vivem as treze comunidades de Marka Tahua, aimarás, que cuidam desse lado do salar. Coqueza tem mirantes no pé do vulcão, e uma família de Chantani mantém um pequeno museu. Dormir ali deixa o dinheiro com quem mora no lugar.
+Volcano | Tahua, Coqueza and Tunupa | On the northern shore live the thirteen communities of Marka Tahua, Aymara people who look after that side of the salt flat. Coqueza has viewpoints at the foot of the volcano, and a family in Chantani runs a small museum. Sleeping there leaves your money with the people who live there.
+Volcán | Tahua, Coqueza y el Tunupa | En la orilla norte viven las trece comunidades de Marka Tahua, aymaras, que cuidan ese lado del salar. Coqueza tiene miradores al pie del volcán, y una familia de Chantani mantiene un pequeño museo. Dormir allí deja el dinero con quien vive en el lugar.
+Volcan | Tahua, Coqueza et le Tunupa | Sur la rive nord vivent les treize communautés de Marka Tahua, des Aymaras, qui veillent sur ce côté du salar. Coqueza a des belvédères au pied du volcan, et une famille de Chantani tient un petit musée. Y dormir laisse votre argent à ceux qui y vivent.
+@c4
+Sal | Colchani | A vila fica na borda leste, no caminho de quem vem de Uyuni. A cooperativa dos moradores raspa o sal, seca em montes, mói e ensaca. Compre direto na oficina deles e pergunte antes de fotografar quem trabalha.
+Salt | Colchani | The village is on the eastern edge, on the way from Uyuni. The residents' cooperative scrapes up the salt, dries it in heaps, grinds it and bags it. Buy direct from their workshops and ask before photographing people at work.
+Sal | Colchani | El pueblo está en el borde este, en el camino desde Uyuni. La cooperativa de los vecinos raspa la sal, la seca en montones, la muele y la embolsa. Compra directo en sus talleres y pregunta antes de fotografiar a quien trabaja.
+Sel | Colchani | Le village est au bord est, sur la route depuis Uyuni. La coopérative des habitants racle le sel, le sèche en tas, le moud et le met en sachets. Achetez directement dans leurs ateliers et demandez avant de photographier ceux qui travaillent.
+@c5
+Ferro | Cemitério de trens | Perto de Uyuni enferrujam as locomotivas da linha que levava prata e outros minérios ao Pacífico. Não suba nelas: há chapa solta e borda cortante. Vá cedo, antes de os grupos chegarem.
+Iron | Train cemetery | Near Uyuni rust the locomotives of the line that carried silver and other ores to the Pacific. Do not climb on them: there are loose plates and sharp edges. Go early, before the groups arrive.
+Hierro | Cementerio de trenes | Cerca de Uyuni se oxidan las locomotoras de la línea que llevaba plata y otros minerales al Pacífico. No te subas: hay chapas sueltas y bordes cortantes. Ve temprano, antes de que lleguen los grupos.
+Fer | Cimetière de trains | Près d'Uyuni rouillent les locomotives de la ligne qui portait l'argent et d'autres minerais vers le Pacifique. Ne montez pas dessus : il y a des tôles détachées et des bords coupants. Allez-y tôt, avant l'arrivée des groupes.
+@c6
+Lagunas | Reserva Eduardo Avaroa | É a segunda metade do passeio de três dias: Laguna Colorada, gêiseres Sol de Mañana e Laguna Verde. Três espécies de flamingo vivem ali. Não entre na lama da margem nem passe da linha nos gêiseres, onde o chão queima. O ingresso custava 150 bolivianos em 2026.
+Lagoons | Eduardo Avaroa reserve | This is the second half of the three-day tour: Laguna Colorada, the Sol de Mañana geysers and Laguna Verde. Three species of flamingo live there. Keep off the mud at the shore and behind the line at the geysers, where the ground burns. Entry cost 150 bolivianos in 2026.
+Lagunas | Reserva Eduardo Avaroa | Es la segunda mitad del paseo de tres días: Laguna Colorada, géiseres Sol de Mañana y Laguna Verde. Allí viven tres especies de flamenco. No pises el barro de la orilla ni pases la línea en los géiseres, donde el suelo quema. La entrada costaba 150 bolivianos en 2026.
+Lagunes | Réserve Eduardo Avaroa | C'est la seconde moitié du circuit de trois jours : Laguna Colorada, geysers Sol de Mañana et Laguna Verde. Trois espèces de flamants y vivent. Ne marchez pas dans la boue de la rive et restez derrière la ligne aux geysers, où le sol brûle. L'entrée coûtait 150 bolivianos en 2026.
+@q1
+Chuva: vai de dezembro a março e traz o espelho, sem data certa. Ela também fecha caminho. Em janeiro de 2022 ficou proibido cruzar o salar e ir a Incahuasi. Em março de 2025, com 30 cm de água na ilha e uns 50 na borda, o governo de Potosí só deixou entrar das 7h às 17h. Aceite mudar o roteiro.
+Rain: it runs from December to March and brings the mirror, on no fixed date. It also closes the way. In January 2022 crossing the salt flat and going to Incahuasi were banned. In March 2025, with 30 cm of water at the island and some 50 at the edge, the Potosí government allowed entry only from 7:00 to 17:00. Be ready to change your route.
+Lluvia: va de diciembre a marzo y trae el espejo, sin fecha fija. También cierra caminos. En enero de 2022 se prohibió cruzar el salar e ir a Incahuasi. En marzo de 2025, con 30 cm de agua en la isla y unos 50 en el borde, el gobierno de Potosí solo dejó entrar de 7 a 17 h. Acepta cambiar la ruta.
+Pluie : elle va de décembre à mars et apporte le miroir, sans date sûre. Elle ferme aussi le passage. En janvier 2022, il a été interdit de traverser le salar et d'aller à Incahuasi. En mars 2025, avec 30 cm d'eau à l'île et environ 50 au bord, le gouvernement de Potosí n'a permis l'entrée que de 7 h à 17 h. Acceptez de changer d'itinéraire.
+@q2
+Frio: em Uyuni, mesmo em dezembro a mínima normal é de 3 °C. No fim de junho de 2024 o serviço de meteorologia previu até −15 °C, a mínima mais baixa do Altiplano naqueles dias. Na Laguna Colorada, agências falam em −15 a −20 °C em junho e julho. O refúgio costuma não ter aquecimento no quarto: leve saco de dormir quente, gorro, luvas e roupa em camadas.
+Cold: in Uyuni even December has a normal low of 3 °C. In late June 2024 the weather service forecast down to −15 °C, the lowest on the Altiplano in those days. At Laguna Colorada, agencies speak of −15 to −20 °C in June and July. Lodges usually have no heating in the rooms: bring a warm sleeping bag, hat, gloves and layers.
+Frío: en Uyuni, incluso en diciembre la mínima normal es de 3 °C. A finales de junio de 2024 el servicio de meteorología previó hasta −15 °C, la mínima más baja del Altiplano en esos días. En la Laguna Colorada, las agencias hablan de −15 a −20 °C en junio y julio. El refugio no suele tener calefacción en el cuarto: lleva un saco de dormir abrigado, gorro, guantes y ropa en capas.
+Froid : à Uyuni, même en décembre, la minimale normale est de 3 °C. Fin juin 2024, le service météo prévoyait jusqu'à −15 °C, la minimale la plus basse de l'Altiplano ces jours-là. À la Laguna Colorada, les agences parlent de −15 à −20 °C en juin et juillet. Au refuge, les chambres ne sont en général pas chauffées : emportez un sac de couchage chaud, un bonnet, des gants et plusieurs couches.
+@q3
+Neve: não é comum, mas para tudo. Em agosto de 2026 uma nevasca fechou o aeroporto de Uyuni, e cerca de cem estrangeiros foram resgatados na região. Três ficaram mais de 30 horas presos na Laguna Colorada, com o carro quebrado. Veja a previsão na véspera e adie se a agência hesitar.
+Snow: it is not common, but it stops everything. In August 2026 a snowstorm closed Uyuni airport, and about a hundred foreigners were rescued in the region. Three were stuck for more than 30 hours at Laguna Colorada when their vehicle broke down. Check the forecast the day before and postpone if the agency hesitates.
+Nieve: no es común, pero lo para todo. En agosto de 2026 una nevada cerró el aeropuerto de Uyuni, y unos cien extranjeros fueron rescatados en la región. Tres quedaron más de 30 horas atrapados en la Laguna Colorada, con el coche averiado. Mira el pronóstico la víspera y aplaza si la agencia duda.
+Neige : elle n'est pas fréquente, mais elle arrête tout. En août 2026, une tempête a fermé l'aéroport d'Uyuni, et une centaine d'étrangers ont été secourus dans la région. Trois sont restés bloqués plus de 30 heures à la Laguna Colorada, leur voiture en panne. Regardez les prévisions la veille et reportez si l'agence hésite.
+@leg
+Espelho provável, com risco de caminho fechado | Sal quase sempre seco, noites menos frias | Sal seco e noites muito frias
+Mirror likely, with a risk of closed routes | Salt mostly dry, less cold nights | Dry salt and very cold nights
+Espejo probable, con riesgo de caminos cerrados | Sal casi siempre seca, noches menos frías | Sal seca y noches muy frías
+Miroir probable, avec risque de passage fermé | Sel presque toujours sec, nuits moins froides | Sel sec et nuits très froides
+@chegar
+A base é a cidade de Uyuni, na margem leste. Guarde um dia de folga antes do voo de volta para casa: voo atrasa e estrada fecha com bloqueio, chuva ou neve.
+The base is the town of Uyuni, on the eastern edge. Keep a spare day before your flight home: flights run late and roads close with blockades, rain or snow.
+La base es la ciudad de Uyuni, en el borde este. Guarda un día libre antes del vuelo de vuelta a casa: los vuelos se atrasan y la carretera se cierra por bloqueos, lluvia o nieve.
+La base est la ville d'Uyuni, au bord est. Gardez un jour de marge avant le vol du retour : les avions ont du retard et la route ferme à cause des blocages, de la pluie ou de la neige.
+@g1
+De avião | A BoA liga La Paz a Uyuni em cerca de uma hora; veja também a Ecojet. Você sai do avião já a mais de 3.600 metros. Em 2026 houve muitas mudanças de horário: confirme o voo na véspera.
+By air | BoA links La Paz and Uyuni in about an hour; check Ecojet too. You step off the plane already above 3,600 metres. In 2026 there were many schedule changes: confirm your flight the day before.
+En avión | BoA une La Paz y Uyuni en cerca de una hora; mira también Ecojet. Bajas del avión ya a más de 3.600 metros. En 2026 hubo muchos cambios de horario: confirma el vuelo la víspera.
+En avion | BoA relie La Paz à Uyuni en une heure environ ; voyez aussi Ecojet. Vous descendez de l'avion déjà à plus de 3 600 mètres. En 2026, il y a eu beaucoup de changements d'horaire : confirmez votre vol la veille.
+@g2
+De ônibus | Há linhas de La Paz, Oruro e Potosí. Em 1º de março de 2025, dois ônibus bateram de frente a cinco quilômetros de Uyuni e pelo menos 37 pessoas morreram. Escolha empresa voltada a turistas, com cinto, e prefira viajar de dia. No começo de dezembro de 2026 uma greve contra o preço do diesel parou os ônibus por mais de uma semana. Ela acabou por acordo no dia 9, mas o conflito não está resolvido: confirme a partida na véspera.
+By bus | There are services from La Paz, Oruro and Potosí. On 1 March 2025 two buses collided head-on five kilometres from Uyuni and at least 37 people died. Choose a company aimed at tourists, with seat belts, and travel by day if you can. In early December 2026 a strike over the price of diesel stopped the buses for more than a week. It ended with a deal on the 9th, but the dispute is not settled: confirm your departure the day before.
+En autobús | Hay líneas desde La Paz, Oruro y Potosí. El 1 de marzo de 2025, dos autobuses chocaron de frente a cinco kilómetros de Uyuni y murieron al menos 37 personas. Elige una empresa orientada a turistas, con cinturón, y viaja de día si puedes. A comienzos de diciembre de 2026, una huelga por el precio del diésel paró los autobuses más de una semana. Terminó con un acuerdo el día 9, pero el conflicto no está resuelto: confirma la salida la víspera.
+En bus | Il y a des lignes depuis La Paz, Oruro et Potosí. Le 1er mars 2025, deux bus se sont heurtés de front à cinq kilomètres d'Uyuni et au moins 37 personnes sont mortes. Choisissez une compagnie pour touristes, avec ceintures, et voyagez de jour si possible. Début décembre 2026, une grève contre le prix du diesel a arrêté les bus pendant plus d'une semaine. Elle a pris fin par un accord le 9, mais le conflit n'est pas réglé : confirmez votre départ la veille.
+@g3
+De trem | Em fevereiro de 2026 o governo prometeu trazer de volta o trem de Oruro a Uyuni. Não achamos prova de que ele esteja rodando. Não conte com ele sem confirmar com a Ferroviaria Andina.
+By train | In February 2026 the government promised to bring back the train from Oruro to Uyuni. We found no proof that it is running. Do not count on it without checking with Ferroviaria Andina.
+En tren | En febrero de 2026 el gobierno prometió recuperar el tren de Oruro a Uyuni. No encontramos prueba de que esté funcionando. No cuentes con él sin confirmarlo con Ferroviaria Andina.
+En train | En février 2026, le gouvernement a promis de relancer le train d'Oruro à Uyuni. Nous n'avons pas trouvé de preuve qu'il circule. N'y comptez pas sans vérifier auprès de Ferroviaria Andina.
+@g4
+Circuito até San Pedro de Atacama | São três dias e duas noites. A primeira noite costuma ser perto do salar, em Colcha K, San Juan ou Chuvica. A segunda é perto da Laguna Colorada, a 4.278 m, mais do que o CDC aconselha subir numa só noite. De janeiro a abril, a água pode mudar o roteiro e levar a segunda noite para Uyuni. O caminho sobe a uns 4.900 m nos gêiseres e cruza a fronteira no Hito Cajón, a 4.480 m. San Pedro fica a uns 2.400 m. No sentido contrário, de San Pedro para Uyuni, a subida é brusca: não a faça no dia seguinte à chegada. Pergunte à agência onde se dorme, a que altitude, e se o carro leva oxigênio.
+Circuit to San Pedro de Atacama | It takes three days and two nights. The first night is usually near the salt flat, in Colcha K, San Juan or Chuvica. The second is near Laguna Colorada, at 4,278 m, a bigger climb than the CDC advises for a single night. From January to April water can change the route and move the second night to Uyuni. The route rises to about 4,900 m at the geysers and crosses the border at Hito Cajón, at 4,480 m. San Pedro is at about 2,400 m. The other way, from San Pedro to Uyuni, the climb is abrupt: do not make it the day after you arrive. Ask the agency where you sleep, at what altitude, and whether the car carries oxygen.
+Circuito a San Pedro de Atacama | Son tres días y dos noches. La primera noche suele ser cerca del salar, en Colcha K, San Juan o Chuvica. La segunda es cerca de la Laguna Colorada, a 4.278 m, más de lo que el CDC aconseja subir en una sola noche. De enero a abril, el agua puede cambiar la ruta y llevar la segunda noche a Uyuni. El camino llega a unos 4.900 m en los géiseres y cruza la frontera en Hito Cajón, a 4.480 m. San Pedro está a unos 2.400 m. En sentido contrario, de San Pedro a Uyuni, la subida es brusca: no la hagas al día siguiente de llegar. Pregunta a la agencia dónde se duerme, a qué altitud y si el coche lleva oxígeno.
+Circuit vers San Pedro de Atacama | Il dure trois jours et deux nuits. La première nuit est souvent près du salar, à Colcha K, San Juan ou Chuvica. La seconde est près de la Laguna Colorada, à 4 278 m, plus que ce que le CDC conseille de monter en une seule nuit. De janvier à avril, l'eau peut changer l'itinéraire et déplacer la seconde nuit à Uyuni. La route grimpe à environ 4 900 m aux geysers et passe la frontière à Hito Cajón, à 4 480 m. San Pedro est à environ 2 400 m. Dans l'autre sens, de San Pedro à Uyuni, la montée est brutale : ne la faites pas le lendemain de votre arrivée. Demandez à l'agence où l'on dort, à quelle altitude, et si la voiture a de l'oxygène.
+@g5
+Na fronteira | Peça o carimbo de saída da Bolívia e o de entrada no Chile. Sem o carimbo de entrada na Bolívia, pode haver multa na saída. Guarde uns 15 bolivianos em dinheiro para a taxa de saída. O Chile é rígido com fruta, carne, laticínio e semente: declare ou deixe. A neve fecha o passo, e os horários que achamos não batem entre si: confirme com a agência e com a aduana chilena na véspera.
+At the border | Get the exit stamp from Bolivia and the entry stamp for Chile. Without a Bolivian entry stamp you may be fined on the way out. Keep about 15 bolivianos in cash for the exit fee. Chile is strict on fruit, meat, dairy and seeds: declare them or leave them. Snow closes the pass, and the opening hours we found do not agree: check with the agency and Chilean customs the day before.
+En la frontera | Pide el sello de salida de Bolivia y el de entrada a Chile. Sin el sello de entrada a Bolivia puede haber multa a la salida. Guarda unos 15 bolivianos en efectivo para la tasa de salida. Chile es estricto con fruta, carne, lácteos y semillas: declara o deja. La nieve cierra el paso, y los horarios que encontramos no coinciden: confirma con la agencia y con la aduana chilena la víspera.
+À la frontière | Demandez le tampon de sortie de Bolivie et celui d'entrée au Chili. Sans le tampon d'entrée en Bolivie, vous risquez une amende à la sortie. Gardez environ 15 bolivianos en espèces pour la taxe de sortie. Le Chili est strict sur les fruits, la viande, les laitages et les graines : déclarez ou laissez. La neige ferme le col, et les horaires trouvés ne concordent pas : vérifiez la veille auprès de l'agence et de la douane chilienne.
+@cus1
+Uma agência vendia o passeio de três dias saindo de Uyuni, em carro dividido por seis, a 229 dólares por pessoa em 2026 e anunciava 259 a partir de 1º de janeiro de 2027. Os ingressos ficam fora: 150 bolivianos na reserva Avaroa, 30 em Incahuasi e 30 nas termas de Polques. Cada parada de banheiro custa uns 6. Leve bolivianos em espécie.
+One agency sold the three-day tour from Uyuni, in a car shared by six, at 229 dollars a person in 2026 and announced 259 from 1 January 2027. Entry fees are extra: 150 bolivianos at the Avaroa reserve, 30 at Incahuasi and 30 at the Polques hot springs. Each toilet stop costs about 6. Carry bolivianos in cash.
+Una agencia vendía el paseo de tres días desde Uyuni, en coche compartido por seis, a 229 dólares por persona en 2026 y anunciaba 259 desde el 1 de enero de 2027. Las entradas van aparte: 150 bolivianos en la reserva Avaroa, 30 en Incahuasi y 30 en las termas de Polques. Cada parada de baño cuesta unos 6. Lleva bolivianos en efectivo.
+Une agence vendait le circuit de trois jours au départ d'Uyuni, en voiture partagée à six, 229 dollars par personne en 2026 et annonçait 259 à partir du 1er janvier 2027. Les entrées sont en plus : 150 bolivianos à la réserve Avaroa, 30 à Incahuasi et 30 aux sources de Polques. Chaque arrêt toilettes coûte environ 6. Prenez des bolivianos en espèces.
+@cus2
+O mais barato sai caro se o carro não presta. Antes de pagar, veja o carro, conte os cintos, olhe os pneus e o estepe e pergunte por rádio ou telefone por satélite, kit de primeiros socorros e oxigênio. Peça por escrito onde se dorme e o que acontece se a chuva fechar o caminho.
+The cheapest tour is costly if the car is bad. Before you pay, look at the car, count the seat belts, check the tyres and the spare, and ask about a radio or satellite phone, a first aid kit and oxygen. Get in writing where you sleep and what happens if rain closes the route.
+Lo más barato sale caro si el coche no sirve. Antes de pagar, mira el coche, cuenta los cinturones, revisa las ruedas y la de repuesto, y pregunta por radio o teléfono satelital, botiquín y oxígeno. Pide por escrito dónde se duerme y qué pasa si la lluvia cierra el camino.
+Le moins cher coûte cher si la voiture est mauvaise. Avant de payer, regardez la voiture, comptez les ceintures, vérifiez les pneus et la roue de secours, et demandez s'il y a radio ou téléphone satellite, trousse de secours et oxygène. Faites écrire où l'on dort et ce qui se passe si la pluie ferme la route.
+@cus3
+Visto: americanos e britânicos não precisam para turismo de até 90 dias por ano. O carimbo costuma dar só 30 dias no começo: olhe a data. Para brasileiros, sites de viagem também dizem que não há visto; confirme no consulado o prazo e se a carteira de identidade basta. A Bolívia pede o certificado de febre amarela a quem vem de país com risco, e o Brasil é um deles. Tome a vacina pelo menos 10 dias antes. O passaporte deve valer 6 meses.
+Visa: American and British visitors do not need one for tourism of up to 90 days a year. The stamp often gives only 30 days at first: look at the date. With another passport, check with the Bolivian consulate. Bolivia asks for a yellow fever certificate from anyone coming from a country with risk, and Brazil is one of them. Have the vaccine at least 10 days before. Your passport must be valid for 6 months.
+Visado: estadounidenses y británicos no lo necesitan para turismo de hasta 90 días al año. El sello suele dar solo 30 días al principio: mira la fecha. Si tienes otro pasaporte, consulta con el consulado de Bolivia. Bolivia pide el certificado de fiebre amarilla a quien viene de un país con riesgo, y Brasil es uno de ellos. Ponte la vacuna al menos 10 días antes. El pasaporte debe valer 6 meses.
+Visa : Américains et Britanniques n'en ont pas besoin pour un séjour touristique de 90 jours au plus par an. Le tampon ne donne souvent que 30 jours au début : regardez la date. Avec un autre passeport, voyez avec le consulat de Bolivie. La Bolivie demande le certificat de fièvre jaune à ceux qui viennent d'un pays à risque, dont le Brésil. Faites le vaccin au moins 10 jours avant. Le passeport doit être valable 6 mois.
+@seg_remedio
+Antes da viagem, pergunte ao médico sobre a acetazolamida, remédio que ajuda a prevenir o mal de altitude. O CDC trata como risco alto dormir acima de 3.400 m logo na primeira noite: é o caso de quem chega de avião a Uyuni. Grávidas: o conselho citado pelo CDC é não dormir acima de 3.050 m, e Uyuni fica mais alto. Criança pequena e quem tem doença do coração ou do pulmão precisam de consulta antes. Nenhum remédio substitui descer.
+Before the trip, ask your doctor about acetazolamide, a medicine that helps prevent altitude sickness. The CDC treats sleeping above 3,400 m on the very first night as high risk: that is the case if you fly into Uyuni. If you are pregnant, the advice given by the CDC is not to sleep above 3,050 m, and Uyuni is higher. Small children and anyone with heart or lung disease need medical advice first. No medicine replaces going down.
+Antes del viaje, pregunta al médico por la acetazolamida, un medicamento que ayuda a prevenir el mal de altura. El CDC considera de riesgo alto dormir por encima de 3.400 m ya la primera noche: es el caso de quien llega en avión a Uyuni. Embarazadas: el consejo que da el CDC es no dormir por encima de 3.050 m, y Uyuni está más alto. Los niños pequeños y quien tiene enfermedad del corazón o del pulmón necesitan una consulta antes. Ningún medicamento sustituye bajar.
+Avant le voyage, parlez à votre médecin de l'acétazolamide, un médicament qui aide à prévenir le mal des montagnes. Le CDC classe à haut risque une première nuit au-dessus de 3 400 m : c'est le cas si vous arrivez à Uyuni en avion. Femmes enceintes : le conseil donné par le CDC est de ne pas dormir au-dessus de 3 050 m, et Uyuni est plus haut. Les petits enfants et les malades du cœur ou des poumons ont besoin d'un avis médical avant. Aucun médicament ne remplace la descente.
+@seg_onde
+Onde se dorme, em metros: Uyuni e a margem do salar, cerca de 3.650; refúgios da Laguna Colorada, 4.278. A diferença passa dos 500 metros por noite do CDC. Durma pelo menos duas noites na altitude de Uyuni antes, e recuse o circuito se acordar com dor de cabeça.
+Where you sleep, in metres: Uyuni and the edge of the salt flat, about 3,650; lodges at Laguna Colorada, 4,278. The gap is more than the CDC's 500 metres a night. Sleep at least two nights at the altitude of Uyuni first, and turn the circuit down if you wake with a headache.
+Dónde se duerme, en metros: Uyuni y el borde del salar, unos 3.650; refugios de la Laguna Colorada, 4.278. La diferencia pasa de los 500 metros por noche del CDC. Duerme antes al menos dos noches a la altitud de Uyuni, y rechaza el circuito si despiertas con dolor de cabeza.
+Où l'on dort, en mètres : Uyuni et le bord du salar, environ 3 650 ; refuges de la Laguna Colorada, 4 278. L'écart dépasse les 500 mètres par nuit du CDC. Dormez d'abord au moins deux nuits à l'altitude d'Uyuni, et renoncez au circuit si vous vous réveillez avec un mal de tête.
+@seg_sos
+Emergência: polícia 110. Para ambulância, o Reino Unido indica o 118, e os Estados Unidos avisam que o serviço público não é confiável. Hospital costuma pedir pagamento na hora: tenha seguro que cubra resgate em altitude. Não beba água da torneira.
+Emergency: police 110. For an ambulance the United Kingdom gives 118, and the United States warns that the public service is unreliable. Hospitals often ask for payment up front: have insurance that covers rescue at altitude. Do not drink tap water.
+Emergencia: policía 110. Para ambulancia, el Reino Unido indica el 118, y Estados Unidos avisa de que el servicio público no es fiable. Los hospitales suelen pedir el pago por adelantado: ten un seguro que cubra el rescate en altitud. No bebas agua del grifo.
+Urgences : police 110. Pour une ambulance, le Royaume-Uni indique le 118, et les États-Unis préviennent que le service public n'est pas fiable. L'hôpital demande souvent un paiement d'avance : prenez une assurance qui couvre le secours en altitude. Ne buvez pas l'eau du robinet.
+@nat1
+Aqui houve lagos enormes. O Minchin cobriu quase toda a região e já tinha encolhido muito há uns 15 mil anos; ao secar, deixou o sal. A crosta tem em média 5 metros, segundo um estudo da NASA, e passa de 10 em muitos pontos. A chuva de cada ano dissolve e nivela a superfície de novo.
+There were once vast lakes here. Lake Minchin covered most of the region and had already shrunk a lot some 15,000 years ago; as it dried, it left the salt. The crust averages 5 metres, according to a NASA study, and is more than 10 in many places. Each year's rain dissolves and levels the surface again.
+Aquí hubo lagos enormes. El Minchin cubrió casi toda la región y ya se había reducido mucho hace unos 15.000 años; al secarse dejó la sal. La costra tiene de media 5 metros, según un estudio de la NASA, y pasa de 10 en muchos puntos. La lluvia de cada año disuelve y nivela otra vez la superficie.
+Il y avait ici d'immenses lacs. Le Minchin couvrait presque toute la région et avait déjà beaucoup rétréci il y a environ 15 000 ans ; en séchant, il a laissé le sel. La croûte fait 5 mètres en moyenne, selon une étude de la NASA, et plus de 10 en bien des endroits. La pluie de chaque année dissout et nivelle à nouveau la surface.
+@nat2
+Por ser plano e claro, o salar serve de régua para satélites que medem a altura da Terra, como o ICESat. Um grupo da Universidade da Califórnia mediu com GPS e achou ondulações de poucos centímetros a meio metro, que o olho não vê.
+Because it is flat and bright, the salt flat works as a ruler for satellites that measure the height of the Earth, such as ICESat. A University of California team surveyed it with GPS and found swells from a few centimetres to half a metre that the eye cannot see.
+Por ser plano y claro, el salar sirve de regla para satélites que miden la altura de la Tierra, como el ICESat. Un equipo de la Universidad de California lo midió con GPS y halló ondulaciones de pocos centímetros a medio metro, que el ojo no ve.
+Plat et clair, le salar sert de règle aux satellites qui mesurent la hauteur de la Terre, comme ICESat. Une équipe de l'université de Californie l'a mesuré au GPS et a trouvé des ondulations de quelques centimètres à un demi-mètre, invisibles à l'œil.
+@nat3
+Na Laguna Colorada vivem o flamingo-andino, o chileno e o de James, a parina-pequena. Ela é apontada como o lugar mais importante para a reprodução do flamingo-de-james. Fique longe dos bandos: o turismo sem controle atrapalha a reprodução.
+Laguna Colorada is home to the Andean, the Chilean and James's flamingo. It is described as the most important breeding site for James's flamingo. Keep away from the flocks: uncontrolled tourism disturbs their breeding.
+En la Laguna Colorada viven el flamenco andino, el chileno y el de James, la parina chica. Se la señala como el lugar más importante para la reproducción del flamenco de James. Mantente lejos de las bandadas: el turismo sin control altera su reproducción.
+La Laguna Colorada abrite le flamant des Andes, le flamant du Chili et celui de James. Elle est citée comme le site de reproduction le plus important du flamant de James. Restez loin des groupes : le tourisme sans contrôle perturbe leur reproduction.
+@h1
+Thunupa é o nome do vulcão do norte, e em Potosí há quem defenda que é também o nome verdadeiro do salar. A história mais contada fala de uma mulher maltratada pelo marido, que fugiu quando ainda amamentava; o leite dela se derramou e virou sal. Há outras versões, e numa delas Thunupa é um deus jovem.
+Thunupa is the name of the volcano to the north, and in Potosí some argue it is also the true name of the salt flat. The most common story tells of a woman mistreated by her husband who fled while still nursing; her milk spilled and became salt. There are other versions, and in one of them Thunupa is a young god.
+Thunupa es el nombre del volcán del norte, y en Potosí hay quien defiende que es también el nombre verdadero del salar. La historia más contada habla de una mujer maltratada por su marido que huyó cuando aún amamantaba; su leche se derramó y se volvió sal. Hay otras versiones, y en una de ellas Thunupa es un dios joven.
+Thunupa est le nom du volcan au nord, et à Potosí certains soutiennent que c'est aussi le vrai nom du salar. L'histoire la plus racontée parle d'une femme maltraitée par son mari, qui s'enfuit alors qu'elle allaitait encore ; son lait se répandit et devint sel. Il y a d'autres versions, et dans l'une d'elles Thunupa est un jeune dieu.
+@h2
+A cidade de Uyuni nasceu do trem. Foi fundada em 11 de julho de 1889, na linha que levava a prata da mina de Pulacayo, da Companhia Huanchaca, ao porto de Antofagasta. Quando a mineração caiu, as máquinas ficaram.
+The town of Uyuni was born of the railway. It was founded on 11 July 1889, on the line that took silver from the Pulacayo mine, of the Huanchaca Company, to the port of Antofagasta. When mining declined, the engines stayed.
+La ciudad de Uyuni nació del tren. Se fundó el 11 de julio de 1889, en la línea que llevaba la plata de la mina de Pulacayo, de la Compañía Huanchaca, al puerto de Antofagasta. Cuando la minería cayó, las máquinas se quedaron.
+La ville d'Uyuni est née du train. Elle a été fondée le 11 juillet 1889, sur la ligne qui portait l'argent de la mine de Pulacayo, de la Compagnie Huanchaca, au port d'Antofagasta. Quand la mine a décliné, les machines sont restées.
+@h3
+Hoje a disputa é pelo lítio, dissolvido na salmoura debaixo do sal. A Bolívia abriu uma fábrica em dezembro de 2023. Contratos com uma empresa russa e um grupo chinês ainda dependiam do Congresso em setembro de 2026. As comunidades de Nor Lípez temem ficar sem água e pedem consulta e estudo ambiental. Em 9 de dezembro de 2026 o presidente assinou na ilha Incahuasi um Pacto dos Salares; a central de Nor Lípez recusou e não foi.
+Today the dispute is over lithium, dissolved in the brine under the salt. Bolivia opened a plant in December 2023. Contracts with a Russian company and a Chinese group still depended on Congress in September 2026. The communities of Nor Lípez fear losing their water and ask for consultation and an environmental study. On 9 December 2026 the president signed a Pact of the Salt Flats on Incahuasi Island; the Nor Lípez federation refused and stayed away.
+Hoy la disputa es por el litio, disuelto en la salmuera bajo la sal. Bolivia abrió una planta en diciembre de 2023. Los contratos con una empresa rusa y un grupo chino aún dependían del Congreso en septiembre de 2026. Las comunidades de Nor Lípez temen quedarse sin agua y piden consulta y estudio ambiental. El 9 de diciembre de 2026 el presidente firmó en la isla Incahuasi un Pacto de los Salares; la central de Nor Lípez lo rechazó y no asistió.
+Aujourd'hui, le conflit porte sur le lithium, dissous dans la saumure sous le sel. La Bolivie a ouvert une usine en décembre 2023. Les contrats avec une entreprise russe et un groupe chinois dépendaient encore du Congrès en septembre 2026. Les communautés de Nor Lípez craignent de perdre leur eau et demandent une consultation et une étude environnementale. Le 9 décembre 2026, le président a signé sur l'île Incahuasi un Pacte des salars ; la fédération de Nor Lípez l'a refusé et n'est pas venue.
+@h4
+Entre maio e junho de 2017, a WAS fez a travessia do salar na sua primeira expedição oficial, Travessias Extremas.
+Between May and June 2017 WAS crossed the salt flat on its first official expedition, Travessias Extremas.
+Entre mayo y junio de 2017, la WAS cruzó el salar en su primera expedición oficial, Travessias Extremas.
+Entre mai et juin 2017, la WAS a traversé le salar lors de sa première expédition officielle, Travessias Extremas.
+@t1
+há c. 15 mil anos | O lago Minchin, que cobria a região, já tinha encolhido muito.
+c. 15,000 years ago | Lake Minchin, which had covered the region, has already shrunk a lot.
+hace c. 15.000 años | El lago Minchin, que cubría la región, ya se había reducido mucho.
+il y a env. 15 000 ans | Le lac Minchin, qui couvrait la région, avait déjà beaucoup rétréci.
+@t2
+1889 | Uyuni é fundada na linha do trem.
+1889 | Uyuni is founded on the railway line.
+1889 | Se funda Uyuni en la línea del tren.
+1889 | Uyuni est fondée sur la ligne de chemin de fer.
+@t3
+1973 | É criada a reserva Eduardo Avaroa.
+1973 | The Eduardo Avaroa reserve is created.
+1973 | Se crea la reserva Eduardo Avaroa.
+1973 | Création de la réserve Eduardo Avaroa.
+@t4
+2017 | Primeira expedição oficial da WAS.
+2017 | First official WAS expedition.
+2017 | Primera expedición oficial de la WAS.
+2017 | Première expédition officielle de la WAS.
+@t5
+2026 | Neve fora do comum em agosto; pacto sobre os salares em dezembro.
+2026 | Exceptional snow in August; a pact on the salt flats in December.
+2026 | Nieve excepcional en agosto; pacto sobre los salares en diciembre.
+2026 | Neige exceptionnelle en août ; pacte sur les salars en décembre.
