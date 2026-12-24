@@ -963,3 +963,11 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 24/12 · Destinos · Grande Zimbábue · /destinations/great-zimbabwe · alimenta: mapa, quando ir, busca, categorias, alerta
 - 24/12 · Destinos · Luang Prabang · /destinations/luang-prabang · alimenta: mapa, quando ir, busca, categorias, alerta
 - 24/12 · Destinos · Ayutthaya e Sukhothai · /destinations/ayutthaya-and-sukhothai · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12/2026 · Grandes exploradores · Ada Rogato · /explorers/ada-rogato · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Couto de Magalhães · /explorers/couto-de-magalhaes · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Mau Piailug · /explorers/mau-piailug · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Samuel Ajayi Crowther · /explorers/samuel-ajayi-crowther · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Pasang Lhamu Sherpa · /explorers/pasang-lhamu-sherpa · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Ang Tharkay · /explorers/ang-tharkay · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Zhang Qian · /explorers/zhang-qian · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Xu Xiake · /explorers/xu-xiake · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
