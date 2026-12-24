@@ -1,6 +1,6 @@
 # Séries Sobreviventes e Mistérios sem Resposta (pedido do Alberto, 23/12/2026 21h33)
 Documento completo (texto das séries, 50 + 50 casos, cuidados, estreia): https://claude.ai/artifact/TpGcbZFZexUENU797u27ej
-Decisão pendente do Alberto: aprovar as listas e a ordem de estreia (sugestão: Sobreviventes primeiro, em janeiro).
+APROVADAS pelo Alberto em 23/12/2026 23h12: as duas listas, "para serem feitas imediatamente".
 
 ## Regras
 - Sobreviventes: o que deu errado; o que a pessoa fez; o que fica (ligar a um serviço). Mortos têm nome. Crianças sem rosto nem dado pessoal. Canibalismo com sobriedade. Já nos Perrengues, não repetir: Selkirk, Isabel Godin, Bligh, Manjiro, Mungo Park.
