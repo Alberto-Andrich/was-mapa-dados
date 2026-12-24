@@ -141,52 +141,6 @@
    }
   },
   {
-   "id": "8ce6807d7f",
-   "cat": "espaco",
-   "fonte": "NASA",
-   "link": "https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/",
-   "lic": "pd",
-   "lang_fonte": "en",
-   "data": "2026-12-23T15:55:00+00:00",
-   "img": "8ce6807d7f",
-   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/hzwa3loxqaax3kf.jpg",
-   "img_credito": "NASA · Domínio público",
-   "t": {
-    "pt": {
-     "titulo": "Natal em órbita: a Estação Espacial entra no clima",
-     "resumo": [
-      "O astronauta Anil Menon, da NASA, publicou em 17 de dezembro esta imagem da Estação Espacial Internacional com a legenda “Está começando a parecer Natal na órbita baixa da Terra”.",
-      "As tripulações da estação costumam marcar Natal, Hanukkah, Ano-Novo e outras datas enquanto dão uma volta no planeta a cada 90 minutos."
-     ],
-     "alt": "Imagem de Natal publicada pelo astronauta Anil Menon a bordo da Estação Espacial Internacional"
-    },
-    "en": {
-     "titulo": "Christmas in orbit: the Space Station gets festive",
-     "resumo": [
-      "NASA astronaut Anil Menon posted this image from the International Space Station on 17 December with the caption “It’s beginning to look a lot like Christmas in low Earth orbit”.",
-      "Station crews usually mark Christmas, Hanukkah, the new year and other occasions while circling the planet every 90 minutes."
-     ],
-     "alt": "Christmas image posted by astronaut Anil Menon aboard the International Space Station"
-    },
-    "es": {
-     "titulo": "Navidad en órbita: la Estación Espacial se pone festiva",
-     "resumo": [
-      "El astronauta Anil Menon, de la NASA, publicó el 17 de diciembre esta imagen de la Estación Espacial Internacional con la frase “Empieza a parecer Navidad en la órbita baja terrestre”.",
-      "Las tripulaciones de la estación suelen celebrar Navidad, Janucá, Año Nuevo y otras fechas mientras dan una vuelta al planeta cada 90 minutos."
-     ],
-     "alt": "Imagen navideña publicada por el astronauta Anil Menon a bordo de la Estación Espacial Internacional"
-    },
-    "fr": {
-     "titulo": "Noël en orbite : la Station spatiale se met à l’heure des fêtes",
-     "resumo": [
-      "L’astronaute de la NASA Anil Menon a publié le 17 décembre cette image de la Station spatiale internationale, avec la légende « Ça commence à ressembler à Noël en orbite basse ».",
-      "Les équipages de la station fêtent souvent Noël, Hanoukka, le Nouvel An et d’autres dates en faisant le tour de la planète toutes les 90 minutes."
-     ],
-     "alt": "Image de Noël publiée par l’astronaute Anil Menon à bord de la Station spatiale internationale"
-    }
-   }
-  },
-  {
    "id": "dabda378e3",
    "cat": "terra",
    "fonte": "Mongabay",
