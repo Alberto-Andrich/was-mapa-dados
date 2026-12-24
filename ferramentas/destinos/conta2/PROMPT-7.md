@@ -16,8 +16,8 @@ PARTE A: CORREÇÕES RÁPIDAS (primeiro, até 1 hora)
 4. Escreva tudo em ferramentas/destinos/conta2/correcoes-lote10.md, com o texto antigo, o texto novo nas 4 línguas, a fonte e a data em que você abriu a página. Não mude os arquivos antigos: eu passo a lista para a Conta 1.
 
 PARTE B: SÉRIE "SOBREVIVENTES", OS 10 PRIMEIROS CASOS (só pesquisa)
-Leia antes dossies/series/LEIA-sobreviventes-e-misterios.md. A lista ainda espera a minha aprovação final, mas estes 10 servem de qualquer jeito.
-Casos: Poon Lim; José Salvador Alvarenga; Steven Callahan; família Robertson; casal Bailey; Tami Ashcraft; os jovens de ʻAta (Tonga); Harrison Okene; Tony Bullimore; baleeiro Essex.
+Leia antes dossies/series/LEIA-sobreviventes-e-misterios.md. A lista já está aprovada. Poon Lim e Callahan saíram daqui porque já têm página no site.
+Casos: os esquecidos de Tromelin; José Salvador Alvarenga; Antônio Sena (2021, Pará e Amapá); família Robertson; casal Bailey; Tami Ashcraft; os jovens de ʻAta (Tonga); Harrison Okene; Tony Bullimore; baleeiro Essex.
 1. Escreva ferramentas/destinos/conta2/serie-sobreviventes-1.md.
 2. Para cada caso: pelo menos 2 fontes fortes e independentes (museu, arquivo, jornal da época, livro do próprio sobrevivente, órgão oficial de resgate). Wikipédia serve só para achar a fonte.
 3. Em cada caso: o que deu errado; o que a pessoa fez, em ordem; quantos dias durou; quem morreu, com nome; o que ficou de aprendizado para quem viaja hoje; datas e lugares com coordenadas, quando a fonte der.
