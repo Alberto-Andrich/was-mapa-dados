@@ -26,7 +26,7 @@ D. O que se supõe: cada hipótese, quem a defende e o ponto fraco dela.
 E. O que já caiu: teorias e provas falsas, com quem as derrubou e quando.
 F. O que resolveria o caso, e se há busca ou estudo em andamento em 2026.
 G. Novidades de 2024 a 2026, com data.
-H. Quem costuma ficar de fora: povos indígenas, guias, familiares, pesquisadores locais. No caso Fawcett, procure o que os kalapalo contam.
+H. Quem costuma ficar de fora: povos indígenas, guias, familiares, pesquisadores locais.
 I. Lugares com latitude e longitude em graus decimais, e de onde veio cada coordenada. Use GeoNames, Wikidata ou fonte oficial. Não copie pontos de bases com licença não comercial (NC).
 J. De 2 a 4 imagens livres (domínio público, CC0, CC BY ou CC BY-SA; nunca NC nem ND), com o endereço da página da imagem, o autor e a licença. Se não achar, escreva "sem imagem livre".
 K. Fontes: pelo menos 3 por caso, com endereço completo.
