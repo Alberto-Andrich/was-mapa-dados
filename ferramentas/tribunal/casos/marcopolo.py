@@ -1,4 +1,4 @@
-# O Tribunal da História: Marco Polo foi à China? Pesquisa e 1a leitura em 24/12/2026.
+# O Tribunal da História: Marco Polo foi à China? Pesquisa e 1a leitura em 24/12/2026. Leitura final em 24/12/2026: ver LEITURA-FINAL.md.
 from ._base import pronto
 D=pronto({
 'slug':'did-marco-polo-reach-china','id':'','balanca':'quase',
@@ -30,10 +30,11 @@ D=pronto({
 - **Ele foi, e o livro prova.** É a posição de Igor de Rachewiltz, Morris Rossabi, Yang Zhijiu e Hans Ulrich Vogel, que conhecem as fontes mongóis, persas e chinesas.
 - **Ele foi, mas aumentou.** Quase todos os defensores aceitam isso. Polo se gaba de ter ajudado num cerco, o de Xiangyang, que terminou antes de ele chegar.
 # As provas
-**Os silêncios.** A muralha de pedra que o visitante vê hoje é, em grande parte, dos séculos 16 e 17. Polo vivia entre mongóis e estrangeiros, não entre chineses, e para os mongóis o chá e os pauzinhos não eram comuns. Outros viajantes da época também deixaram coisas de fora.
+**Os silêncios.** A muralha de pedra que o visitante vê hoje é, em grande parte, dos séculos 16 e 17. Polo vivia entre mongóis e estrangeiros, não entre chineses, e para os mongóis o chá e os pauzinhos não eram comuns. Odorico de Pordenone e Ibn Battuta, que viajaram depois dele, também não falam do chá.
 **Os nomes em persa.** O persa era a língua dos estrangeiros naquela corte. É natural que os nomes tenham vindo assim.
-**Os três enviados.** Este é o ponto mais forte. Polo conta que voltou por mar com a princesa Kököchin, noiva do governante da Pérsia, e dá o nome de três enviados: Oulatai, Apusca e Coja. Em 1941, Yang Zhijiu achou numa enciclopédia chinesa uma ordem de 1290 com esses três nomes. Um cronista persa também conta a chegada da princesa. Era um detalhe de escritório: difícil de saber de longe.
+**Os três enviados.** Este é o ponto mais forte. Polo conta que voltou por mar com a princesa Kököchin, noiva do governante da Pérsia, e dá o nome de três enviados: Oulatai, Apusca e Coja. Em 1941, Yang Zhijiu achou numa enciclopédia chinesa uma ordem de 1290 com esses três nomes. Polo diz ainda que só Coja chegou vivo. O cronista persa Rashid al-Din conta a chegada da princesa, e só cita Coja. Eram detalhes de escritório, difíceis de saber de longe.
 **O dinheiro e o sal.** Em 2012, Vogel comparou o que Polo diz sobre papel-moeda, conchas usadas como dinheiro, sal e impostos com os registros chineses. Bate, e com mais detalhe do que em qualquer outro autor ocidental, árabe ou persa da época.
+**O jarro.** Na basílica de São Marcos, em Veneza, há um jarro de porcelana chinesa. Em 2017, dois arqueólogos disseram que ele é da época de Polo e que provavelmente veio daquela viagem. É uma pista, não uma prova.
 **O que falta.** A ordem de 1290 não cita os Polo. Nenhum papel chinês os cita com certeza.
 # Onde a balança está hoje
 ! **Quase todos os especialistas aceitam que Marco Polo esteve na China.** Não é empate.
@@ -49,10 +50,11 @@ O sonho dos historiadores é um documento da China com o nome de um dos Polo. Um
 - **He went, and the book proves it.** This is the position of Igor de Rachewiltz, Morris Rossabi, Yang Zhijiu and Hans Ulrich Vogel, who know the Mongol, Persian and Chinese sources.
 - **He went, but he exaggerated.** Almost all his defenders accept this. Polo boasts of helping at a siege, that of Xiangyang, which ended before he arrived.
 # The evidence
-**The silences.** The stone wall that visitors see today dates largely from the 16th and 17th centuries. Polo lived among Mongols and foreigners, not among the Chinese, and for the Mongols tea and chopsticks were not common. Other travellers of the time left things out too.
+**The silences.** The stone wall that visitors see today dates largely from the 16th and 17th centuries. Polo lived among Mongols and foreigners, not among the Chinese, and for the Mongols tea and chopsticks were not common. Odoric of Pordenone and Ibn Battuta, who travelled after him, do not mention tea either.
 **The Persian names.** Persian was the language of foreigners at that court. It is natural that names reached him in that form.
-**The three envoys.** This is the strongest point. Polo says he came home by sea with Princess Kököchin, betrothed to the ruler of Persia, and gives the names of three envoys: Oulatai, Apusca and Coja. In 1941 Yang Zhijiu found, in a Chinese encyclopaedia, an order of 1290 with those three names. A Persian chronicler also records the princess’s arrival. It was an office detail, hard to know from far away.
+**The three envoys.** This is the strongest point. Polo says he came home by sea with Princess Kököchin, betrothed to the ruler of Persia, and gives the names of three envoys: Oulatai, Apusca and Coja. In 1941 Yang Zhijiu found, in a Chinese encyclopaedia, an order of 1290 with those three names. Polo adds that only Coja arrived alive. The Persian chronicler Rashid al-Din records the princess’s arrival, and names only Coja. These were office details, hard to know from far away.
 **The money and the salt.** In 2012 Vogel compared what Polo says about paper money, shells used as currency, salt and taxes with Chinese records. It matches, in more detail than in any other Western, Arab or Persian author of the time.
+**The jar.** St Mark’s Basilica in Venice holds a Chinese porcelain jar. In 2017 two archaeologists said it dates from Polo’s time and probably came from that journey. It is a clue, not proof.
 **What is missing.** The 1290 order does not name the Polos. No Chinese document names them for certain.
 # Where the scales stand today
 ! **Almost all specialists accept that Marco Polo was in China.** This is not a tie.
@@ -68,10 +70,11 @@ The historians’ dream is a document from China bearing the name of one of the 
 - **Fue, y el libro lo prueba.** Es la posición de Igor de Rachewiltz, Morris Rossabi, Yang Zhijiu y Hans Ulrich Vogel, que conocen las fuentes mongolas, persas y chinas.
 - **Fue, pero exageró.** Casi todos sus defensores lo aceptan. Polo presume de haber ayudado en un asedio, el de Xiangyang, que terminó antes de que él llegara.
 # Las pruebas
-**Los silencios.** La muralla de piedra que se visita hoy es, en gran parte, de los siglos XVI y XVII. Polo vivía entre mongoles y extranjeros, no entre chinos, y para los mongoles el té y los palillos no eran comunes. Otros viajeros de la época también dejaron cosas fuera.
+**Los silencios.** La muralla de piedra que se visita hoy es, en gran parte, de los siglos XVI y XVII. Polo vivía entre mongoles y extranjeros, no entre chinos, y para los mongoles el té y los palillos no eran comunes. Odorico de Pordenone e Ibn Battuta, que viajaron después de él, tampoco hablan del té.
 **Los nombres en persa.** El persa era la lengua de los extranjeros en aquella corte. Es natural que los nombres le llegaran así.
-**Los tres enviados.** Este es el punto más fuerte. Polo cuenta que volvió por mar con la princesa Kököchin, prometida del gobernante de Persia, y da el nombre de tres enviados: Oulatai, Apusca y Coja. En 1941, Yang Zhijiu halló en una enciclopedia china una orden de 1290 con esos tres nombres. Un cronista persa también cuenta la llegada de la princesa. Era un detalle de oficina, difícil de saber desde lejos.
+**Los tres enviados.** Este es el punto más fuerte. Polo cuenta que volvió por mar con la princesa Kököchin, prometida del gobernante de Persia, y da el nombre de tres enviados: Oulatai, Apusca y Coja. En 1941, Yang Zhijiu halló en una enciclopedia china una orden de 1290 con esos tres nombres. Polo añade que solo Coja llegó vivo. El cronista persa Rashid al-Din cuenta la llegada de la princesa, y solo cita a Coja. Eran detalles de oficina, difíciles de saber desde lejos.
 **El dinero y la sal.** En 2012, Vogel comparó lo que Polo dice del papel moneda, las conchas usadas como dinero, la sal y los impuestos con los registros chinos. Coincide, y con más detalle que en cualquier otro autor occidental, árabe o persa de la época.
+**El jarro.** En la basílica de San Marcos, en Venecia, hay un jarro de porcelana china. En 2017, dos arqueólogos dijeron que es de la época de Polo y que probablemente vino de aquel viaje. Es una pista, no una prueba.
 **Lo que falta.** La orden de 1290 no cita a los Polo. Ningún papel chino los cita con certeza.
 # Dónde está hoy la balanza
 ! **Casi todos los especialistas aceptan que Marco Polo estuvo en China.** No es un empate.
@@ -87,10 +90,11 @@ El sueño de los historiadores es un documento de China con el nombre de uno de 
 - **Il y est allé, et le livre le prouve.** C’est la position d’Igor de Rachewiltz, Morris Rossabi, Yang Zhijiu et Hans Ulrich Vogel, qui connaissent les sources mongoles, persanes et chinoises.
 - **Il y est allé, mais il a exagéré.** Presque tous ses défenseurs l’admettent. Polo se vante d’avoir aidé à un siège, celui de Xiangyang, terminé avant son arrivée.
 # Les preuves
-**Les silences.** La muraille de pierre que l’on visite aujourd’hui date en grande partie des XVIe et XVIIe siècles. Polo vivait parmi les Mongols et les étrangers, non parmi les Chinois, et chez les Mongols le thé et les baguettes n’étaient pas courants. D’autres voyageurs de l’époque ont eu eux aussi leurs oublis.
+**Les silences.** La muraille de pierre que l’on visite aujourd’hui date en grande partie des XVIe et XVIIe siècles. Polo vivait parmi les Mongols et les étrangers, non parmi les Chinois, et chez les Mongols le thé et les baguettes n’étaient pas courants. Odoric de Pordenone et Ibn Battuta, qui voyagèrent après lui, ne parlent pas du thé non plus.
 **Les noms en persan.** Le persan était la langue des étrangers à cette cour. Il est naturel que les noms lui soient parvenus ainsi.
-**Les trois envoyés.** C’est le point le plus fort. Polo raconte être rentré par mer avec la princesse Kököchin, promise au souverain de Perse, et donne le nom de trois envoyés : Oulatai, Apusca et Coja. En 1941, Yang Zhijiu trouva dans une encyclopédie chinoise un ordre de 1290 portant ces trois noms. Un chroniqueur persan rapporte aussi l’arrivée de la princesse. C’était un détail de bureau, difficile à connaître de loin.
+**Les trois envoyés.** C’est le point le plus fort. Polo raconte être rentré par mer avec la princesse Kököchin, promise au souverain de Perse, et donne le nom de trois envoyés : Oulatai, Apusca et Coja. En 1941, Yang Zhijiu trouva dans une encyclopédie chinoise un ordre de 1290 portant ces trois noms. Polo ajoute que seul Coja arriva vivant. Le chroniqueur persan Rashid al-Din rapporte l’arrivée de la princesse, et ne cite que Coja. C’étaient des détails de bureau, difficiles à connaître de loin.
 **L’argent et le sel.** En 2012, Vogel compara ce que Polo dit du papier-monnaie, des coquillages servant de monnaie, du sel et des impôts avec les registres chinois. Tout concorde, avec plus de détails que chez aucun autre auteur occidental, arabe ou persan de l’époque.
+**La jarre.** La basilique Saint-Marc, à Venise, conserve une jarre en porcelaine de Chine. En 2017, deux archéologues ont dit qu’elle date de l’époque de Polo et qu’elle vient probablement de ce voyage. C’est un indice, pas une preuve.
 **Ce qui manque.** L’ordre de 1290 ne cite pas les Polo. Aucun document chinois ne les cite avec certitude.
 # Où en est la balance aujourd’hui
 ! **Presque tous les spécialistes admettent que Marco Polo est allé en Chine.** Ce n’est pas une égalité.
@@ -103,7 +107,8 @@ Le rêve des historiens est un document de Chine portant le nom de l’un des Po
 ('Igor de Rachewiltz, Australian National University','https://openresearch-repository.anu.edu.au/bitstream/1885/41883/1/Marcopolo.html','foi'),
 ('Morris Rossabi, Columbia University','http://afe.easia.columbia.edu/mongols/pop/polo/mp_essay.htm','foi'),
 ('Universidade de Tübingen, o estudo de Hans Ulrich Vogel (2012)','https://www.sciencedaily.com/releases/2012/04/120416100439.htm','foi'),
-('European Journal of Archaeology, o jarro atribuído a Marco Polo','https://www.cambridge.org/core/journals/european-journal-of-archaeology/article/chinese-porcelain-jar-associated-with-marco-polo-a-discussion-from-an-archaeological-perspective/DE3C18BB07350811AB6A9A886B8F16BD','geral')],
+('World History Encyclopedia, Marco Polo','https://www.worldhistory.org/Marco_Polo/','geral'),
+('Lin Meicun e Ran Zhang, European Journal of Archaeology, o jarro (2017)','https://www.cambridge.org/core/journals/european-journal-of-archaeology/article/chinese-porcelain-jar-associated-with-marco-polo-a-discussion-from-an-archaeological-perspective/DE3C18BB07350811AB6A9A886B8F16BD','geral')],
 'ligacoes':['/explorers/marco-polo','/historic-expeditions/marco-polo-travels','/mishaps/marco-polo-prison','/indicacoes-de-literatura/did-marco-polo-go-to-china','/indicacoes-de-literatura/marco-polo-and-the-discovery-of-the-world','/destinations/venice','/destinations/great-wall-of-china-beijing','/content/maps','/world/great-explorers-deserts-and-great-crossings'],
 'fotos':[
 {'arquivo':'Yuan dynasty banknote with its printing plate 1287.jpg','autor':'PHGCOM','licenca':'CC BY-SA 3.0','tamanho':'2631 x 1918','uso':'abertura: é uma das provas do caso'},
