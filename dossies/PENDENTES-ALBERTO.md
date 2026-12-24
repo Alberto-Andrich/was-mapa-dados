@@ -299,3 +299,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 ## FOTO AMPLIADA E FOTOS DA CASA (Alberto, 24/12/2026, 17h06)
 - Toque na foto do card abre o carrossel ampliado; passa entre fotos; fecha no X ou fora. Repassado para a v99.
 - Ele e outros colaboradores da WAS têm fotos de destinos e podem fornecer: PRIORIDADE sobre o Commons. FALTA: a lista dos destinos (pedida 17h10) e autorização por escrito dos colaboradores (ofereci escrever a mensagem).
+
+## APROVADO: SÉRIE "O TRIBUNAL DA HISTÓRIA" (Alberto, 24/12/2026, 17h08: "é genial... É por aí que a gente vai")
+- Subtítulo "Quem tem razão?". EN The Court of History / Who's Right?; ES El Tribunal de la Historia / ¿Quién tiene razón?; FR Le Tribunal de l’Histoire / Qui a raison ?
+- 6 casos em preparo em ferramentas/tribunal/; lista de 40 para ele escolher. Mostrar UM caso inteiro a ele antes de publicar a série. Leitura final por quem não escreveu.
