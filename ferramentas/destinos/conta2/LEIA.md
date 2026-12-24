@@ -177,3 +177,4 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e243 Paraty e o Caminho do Ouro, 23/12/2026 21h15: Sem confirmar: data da Flip 2027, hora exata do fechamento noturno da estrada para Cunha, situação da obra do km 10,5, preço atual no quilombo do Campinho.
 - e244 Missões Jesuíticas, 23/12/2026 21h16: O alerta tem de valer para br, ar e py. Rever antes de publicar: balsas fechadas pela cheia de dezembro. Sem confirmar: ingresso e segunda-feira em São Miguel, hora do Som e Luz e da visita noturna de Trinidad no verão, visto do Paraguai para franceses, espanhóis e portugueses.
 - e245 Cataratas do Niágara, 23/12/2026 21h17: O alerta tem de valer para us e ca. Sem confirmar: datas e preços de 2027 dos barcos e dos fogos, passarelas abertas no inverno.
+- e246 L'Anse aux Meadows, 23/12/2026 21h19: Sem confirmar: datas de abertura de 2027 (a página oficial ainda mostra 2026) e tarifa da balsa de St. Barbe.
