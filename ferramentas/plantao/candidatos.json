@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-24T14:00+00:00",
+ "gerado": "2026-12-24T14:02+00:00",
  "status": {
   "sd-sci": "ok 46 de 60",
   "sd-env": "ok 33 de 60",
@@ -7,7 +7,7 @@
   "mongabay": "ok 25 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 25 de 30",
+  "deeperblue": "ok 26 de 30",
   "divemag": "ok 10 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
@@ -20,6 +20,18 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "4d0750278c",
+   "feed": "deeperblue",
+   "fonte": "DeeperBlue",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "The Year Underwater: What Divers Lost, Found And Broke In 2026",
+   "link": "https://www.deeperblue.com/the-year-underwater-2026/",
+   "data": "2026-12-24T14:00:00+00:00",
+   "desc": "The stories behind the numbers of 2026, from 4,018 Antarctic blue whales to a liner that sank hours late, and the questions still open for 2027.",
+   "img": ""
+  },
   {
    "id": "e774adef19",
    "feed": "explorersweb",
