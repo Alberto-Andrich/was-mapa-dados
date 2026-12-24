@@ -191,3 +191,4 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e258 Lalibela, 23/12/2026 21h50: Modelo de atenção especial (modo guerra), porque EUA (nível 4 em Amhara) e Reino Unido dizem para não viajar. Tem link para /destinations/mont-saint-michel (e251): publicar o e251 antes. Fontes divergem sobre a volta dos voos.
 - e257 Fez, 23/12/2026 22h05: Sem confirmar: visita à biblioteca Qarawiyyin, preço do cemitério judaico, data do Festival de Músicas Sacras de 2027, se a Bou Inania fecha para obra.
 - e259 Samarcanda, Bukhara e Khiva, 23/12/2026 22h05: Conferido: trem rápido até Khiva desde 05/05/2026. As fontes divergem se ele já é diário. Sem confirmar: ingresso da Bibi Khanum.
+- e258 corrigido às 23/12/2026 22h07: saíram duas frases sem fonte (Pero da Covilhã e o fim da história). Se a Conta 1 já pegou o arquivo, pegar de novo.
