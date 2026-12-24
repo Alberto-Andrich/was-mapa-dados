@@ -1,3 +1,67 @@
+# Mapa da aventura: v98, camada Exploradores (24/12/2026)
+
+Pedido do Alberto: cada explorador na cidade em que nasceu. **Nada foi aplicado nem publicado.** A v98 contém a v96 e a v97: aplicar só a v98.
+
+| Peça | O que faz |
+|---|---|
+| `ferramentas/mapa/versao_98.py` | Gera `mapa-aventura-v98.js` a partir da v97. Mexeu numa anterior? Rodar 96, 97 e 98, nesta ordem |
+| `v1/mapa-aventura/exploradores/exploradores-1-{pt,en,es,fr}.json` | 255 pessoas no mapa e 15 sem ponto. Gerados por `ferramentas/mapa-exploradores/gerar_exploradores.py` |
+
+- **Letra da camada:** `I`. Cada pessoa é um lugar próprio na conta dos círculos. O texto do círculo diz “5 lugares e 7 exploradores”.
+- **Card:** foto, categoria escrita, anos, “Nasceu em…”, aviso de ponto aproximado, de região ou disputado, link do perfil na língua da página e quem mais nasceu ali. No celular, a foto em pé aparece inteira.
+- **Anel tracejado:** região ou lugar disputado. Ponto aproximado de cidade certa (`p:"a"`) tem anel normal, e o card avisa.
+- **Quando carrega:** depois que o mapa apareceu. Se o arquivo falhar, a linha sai do painel e o resto segue igual.
+- **Busca:** quem tem a palavra no nome vem antes de quem só nasceu naquele lugar.
+- **Vindo do perfil** (`/explorers/...`), o mapa abre no ponto da pessoa.
+- **Mapa de uma categoria:** `?f=exploradores&cat=pol` (códigos em `cores.json`; o nome na língua da página também vale). Numa página própria: `<script>window.WAS_MAPA={f:'exploradores',cat:'pol'}</script>` antes do script do mapa. Ainda carrega o mapa inteiro, com as áreas protegidas; falta a versão leve.
+
+**Aplicar**
+1. Os 24 perfis novos precisam estar no ar; senão o link do card dá 404. Se algum não estiver, rodar “Mapa: exploradores”, que tira do mapa quem não está publicado.
+2. Enviar ao GitHub e esperar o Worker responder 200 em `mapa-aventura-v98.js` e em `exploradores/exploradores-1-pt.json`.
+3. No rodapé da página do Mapa da aventura (id `6b072e4ec1da4130bfc80325`), trocar só `mapa-aventura-v95.js` por `mapa-aventura-v98.js`. Publicar e olhar uma vez em cada tema.
+
+**Desfazer:** voltar a linha para `v97` (sem exploradores) ou `v95` (como antes).
+
+---
+
+# Mapa da aventura: v96 (círculos para tudo, mapa mais leve) e v97 (roseta), 24/12/2026
+
+Pedidos do Alberto (24/12/2026, 13h08 e 13h43). **Nada foi aplicado nem publicado.** A v97 contém a v96: aplicar só a v97. A v96 fica como volta curta.
+
+| Peça | O que faz |
+|---|---|
+| `ferramentas/mapa/versao_96.py` | Gera `v1/mapa-aventura/mapa-aventura-v96.js` a partir da v95. O CSS continua o v11 |
+| `ferramentas/mapa/versao_97.py` | Gera `mapa-aventura-v97.js` a partir da v96. Mexeu no 96? Rodar os dois, nesta ordem |
+
+**Círculos (v96)**
+- Todas as camadas de fichas entram no mesmo grupo (`agrupa`). O número é o total de **lugares** das camadas ligadas. Lugar = guia + fichas ligadas a ele + fichas de mesmo nome a menos de 60 km (`mkLugares`, campo `f.lu`); conta uma vez.
+- Dois círculos ficam sempre a 46 px ou mais (34 px do zoom 8 em diante; 58 px no globo de longe). O maior círculo tem 46 px.
+- O grupo depende do zoom (degraus de meio) e das camadas, nunca da posição: ao arrastar, nada é refeito. O MapLibre desenha só os blocos da tela; a visão mundial descarta o que está fora.
+- O lugar aberto sai do círculo e aparece com o próprio ícone; o círculo que ficaria por baixo dele vai para o lado.
+- **Áreas protegidas (10,5 mil):** só pontinhos, sem número, de longe e de perto. Com número, haveria quatro conjuntos de círculos coloridos (um por tipo) por cima dos vermelhos. O pontinho maior ainda junta várias áreas, e o toque aproxima.
+- Leitor de tela e teclado: `#mk-tela`, lista invisível do que está na tela (até 80), nas 4 línguas; Tab entra, setas andam.
+
+**Desempenho (v96)**
+- Visão mundial: ao arrastar, o fundo (imagem, pontinhos, rotas e nomes) é desenhado uma vez com margem e só desliza. `visMover` = mudou a posição; `visPedir` = mudou o conteúdo.
+- Os números das áreas eram elementos HTML reposicionados a cada quadro; saíram.
+- **Modo leve:** liga sozinho com pouca memória declarada (até 2 GB, ou até 4 GB com até 4 núcleos) ou quando metade dos quadros de um arrasto passa de 50 ms. Baixa a nitidez para 1,25, tira a sombra das rotas, não carrega a imagem de 4096 px (só quando ligado desde a abertura) e, na pinça, estica a imagem pronta. O iPhone não declara memória: lá só os quadros medidos decidem. Para comparar no mesmo aparelho: `?leve=1` liga, `?leve=0` desliga.
+
+**Roseta (v97)**
+- Do zoom 8 em diante, o toque no círculo abre as pétalas: até 8, uma volta; de 9 a 20, duas; acima de 20, a lista no card. De longe, o círculo aproxima; se os lugares estão no mesmo ponto, aproxima e já abre.
+- Genérica: `rosAbre([lng,lat], [{rotulo, sub, icone, retrato, cor, abrir}])`. `icone` = canvas ou endereço; `retrato` = foto, cortada em círculo; sem os dois, a inicial. Para testes: `window.__wasRoseta.abre(...)`.
+- Se o nome não couber embaixo da pétala (10 ou mais no celular), aparece com o mouse ou com o teclado, e o leitor de tela sempre lê.
+
+**Aplicar**
+1. Enviar ao GitHub `ferramentas/mapa/`, `mapa-aventura-v96.js` e `mapa-aventura-v97.js`; esperar o Worker responder 200 nos dois.
+2. No rodapé da página do Mapa da aventura (id `6b072e4ec1da4130bfc80325`), trocar só `mapa-aventura-v95.js` por `mapa-aventura-v97.js`. Se a linha ainda for de outra versão, trocar o número dela. O resto da linha não muda.
+3. Publicar e olhar uma vez em cada tema.
+
+**Desfazer:** voltar a linha para `mapa-aventura-v96.js` (sem a roseta) ou `mapa-aventura-v95.js` (como antes). Nenhum dado mudou.
+
+**Testes (24/12/2026):** Playwright, mapa simulado sem satélite, 4 línguas, claro e escuro, 390 e 1440. v97: círculos, busca e card, 492 de 492; flor, 99 de 99; globo, links e falhas de arquivo, sem erro. Não visto: celular de verdade.
+
+---
+
 # Mapa da aventura: guias de destino no mapa (v94, 24/12/2026)
 
 Pedido do Alberto (24/12/2026): o mapa reflete o portal todo, se atualiza sozinho, e o clique num lugar abre o card dele. Esta é a ETAPA 1 (guias). **Nada foi aplicado nem publicado.**
