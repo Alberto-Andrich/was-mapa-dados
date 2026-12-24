@@ -290,3 +290,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 ## IDEIA: SÉRIE DE DISPUTAS DA HISTÓRIA (Alberto, 24/12/2026, 16h54) — pediu só a minha leitura
 - Série de cards como Perrengues e Descobertas, sobre célebres discussões: Cabral ou outro no Brasil; Colombo do Alentejo ou de Gênova; etc. Pede nome convidativo.
 - Respondi a favor. Nome sugerido: "Quem tem razão?" (Who's Right? / ¿Quién tiene razón? / Qui a raison ?). Página: pergunta, lados, provas, onde a balança está hoje, ligações. 8 a 10 casos no lançamento se passarem na segunda leitura; senão, janeiro. AGUARDA O SIM e o nome.
+
+## REGRA: FOTOS DOS DESTINOS (Alberto, 24/12/2026, 16h55)
+- Mínimo de 3 fotos por destino no carrossel (duas inteiras e meia). "Não podemos nos esquecer da qualidade dessas fotografias. Isso é muito importante."
+- Medido: 135 guias com 7 ou mais fotos; 364 só com 1 (faltam 728). Lotes de 60, começando pelos mais procurados; foto fraca não entra; carrossel só no guia que tiver 3.
