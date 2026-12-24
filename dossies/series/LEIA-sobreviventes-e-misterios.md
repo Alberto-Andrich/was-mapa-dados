@@ -31,3 +31,9 @@ Poon Lim (poon-lim-raft); Callahan (callahan-adrift); Endurance, parcial (shackl
 - Os seis de ʻAta: /survivors/six-tongans-ata-island, item 6b2c89ed9feb926023104049, 4 línguas. Fonte: ferramentas/series/sobreviventes/ata.py. Montar: python3 -B ferramentas/series/monta.py sobreviventes ata; gravar: dispara.sh serie-ata.json fim.
 - Modelo conferido nos dois temas. FALTA no modelo: ícone no quadrado vermelho (está vazio), imagem de compartilhamento, script sem-ampliar.
 - Próximas: Tami Ashcraft e Alvarenga (pesquisa em conta2/serie-sobreviventes-1.md); depois Tromelin e Antônio Sena (conta 2 ainda pesquisa).
+
+## Situação em 24/12/2026, 8h15 (chat 74)
+- NO AR (espelho e oficial escondido): páginas de entrada /survivors (6b2ce9e2b8c0808bb6630fde) e /unsolved-mysteries (6b2ce9ed36a23c8c19255c08), menu 3.53, busca 1.1.3. 9 Sobreviventes (ata, ashcraft, alvarenga, tromelin, robertson, bailey, okene, bullimore, essex) e 13 Mistérios (fawcett, varig967, everest1924, manuscrito512, enguias, oiseaublanc, redfern, geoglifos, inga, cyclops, earhart, latham47, laperouse).
+- Todos passaram por 2a leitura: dossies/conferencia-seguranca/SERIES-2026-12-24.md, com a lista do que não se confirmou.
+- Receita: escrever .py; 2a leitura por outro; foto em commons-capas-2.txt e olhar a imagem; criar item no CMS; pôr id e chave; monta.py; juntar as filas; dispara.sh; publicar.
+- Pesquisa pronta, falta escrever: lote 5, caso 4 (Corte-Real). Faltam do ChatGPT os casos 5 a 10. Conta 2: serie-sobreviventes-3.md. Antônio Sena: NÃO escrever (réu em ação penal, sem sentença conhecida).
