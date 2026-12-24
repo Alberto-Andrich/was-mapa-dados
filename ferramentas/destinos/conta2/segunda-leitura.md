@@ -1,6 +1,6 @@
 # Segunda leitura dos guias publicados
 
-Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada guia não o escreveu. 35 guias relidos até agora.
+Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada guia não o escreveu. 46 guias relidos até agora.
 
 **Como usar**
 - "antigo" é o texto da cópia do site guardada no repositório (22/12, mais as filas gravadas depois), conferido por programa. Se o guia mudou desde então, procure a frase pelo sentido.
@@ -11,7 +11,7 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ## Resumo
 
-### Grave: pode matar ou ferir (23)
+### Grave: pode matar ou ferir (24)
 
 | Guia | Por quê |
 |---|---|
@@ -38,22 +38,33 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 | broad-peak | Indica por terra a Karakoram Highway, que o Reino Unido desaconselha entre Mansehra e Chilas; não traz aviso do país. |
 | gasherbrum-i | Indica por terra a Karakoram Highway, que o Reino Unido desaconselha entre Mansehra e Chilas; o aviso do país não tem nível nem data. |
 | ol-doinyo-lengai | Falta o seguro obrigatório, sem o qual a entrada pode ser negada, e o guia não diz que o vulcão está em erupção no topo. |
+| pico-cao-grande | O guia manda andar na floresta sem falar da cobra-preta venenosa nem do socorro escasso, e não cita a vacina exigida na entrada. |
 
-### Grave: fronteira, prisão, lugar fechado ou sem socorro (12)
+### Grave: fronteira, prisão, lugar fechado ou sem socorro (22)
 
 | Guia | Por quê |
 |---|---|
+| abuko-nature-reserve | Falta dizer que quem chega de país com risco de febre amarela, como o Brasil, precisa do certificado: sem ele, pode ser barrado. O resto é leve. O guia está certo no essencial; faltam regra de entrada, avisos com data e telefones. |
 | annapurna-i | O texto trata o guia como opcional ou incerto; os dois governos dizem que é obrigatório, com multa. |
 | asmara | O Reino Unido só aceita viagem essencial à Eritreia, Asmara incluída, pela tensão com a Etiópia; o guia não diz isso, nem avisa das minas e da detenção. Recomendo decidir com o Alberto se vira modelo de guerra: não é "não viaje" (EUA nível 2; Reino Unido "só essencial"), então proponho alerta na abertura e trocas. |
 | banc-d-arguin-national-park | O guia não diz que os EUA pedem para reconsiderar a viagem ao país inteiro (nível 3) nem que o visto na chegada acabou: sem e-visa o leitor é barrado. O parque está fora das zonas proibidas, então não é caso de modelo de guerra. |
 | bazaruto-archipelago-national-park | Estamos na temporada de ciclones, houve incêndio num resort da ilha no começo de dezembro, e o guia não fala da espera entre mergulho e voo (os hotéis fazem traslado de avião) nem da autorização de entrada. O lugar está fora das áreas de conflito. |
+| cherrapunji | : falta o visto exigido antes de embarcar, o guia registrado obrigatório nas trilhas e o nível 3 dos EUA para o nordeste. O resto é leve. |
+| djoudj-national-bird-sanctuary | Falta dizer que quem chega de país com risco de febre amarela, como o Brasil, precisa do certificado: sem ele, pode ser barrado. O resto é leve. O guia manda confirmar se o parque está aberto; faltam avisos com data, febre do Vale do Rift e cuidado com a fronteira. |
 | ganvie | O guia não cita o visto nem a vacina de febre amarela, exigidos para entrar no Benim. O lugar em si está fora das áreas de risco. |
+| ichkeul-national-park | : a visita sem autorização prévia é proibida desde outubro de 2025, e em março de 2026 mais gente era barrada do que admitida. O guia manda ir direto de carro. |
 | kakum-national-park | só pelo visto, que o guia não cita. O resto é leve. A passarela funcionava em agosto de 2025; não achei aviso oficial de fechamento. |
 | kawah-ijen | A máscara aparece como recomendada, mas a página oficial a lista como equipamento exigido. As datas de fechamento já passaram. |
+| kaziranga-national-park | só pelo visto exigido antes de embarcar e pelo nível 3 dos EUA para o nordeste, que o guia não cita. O parque está aberto e não achei outro erro sério. |
+| loango-national-park | Não diz que o visto se pede antes de embarcar nem que a vacina de febre amarela é exigida de todos. O resto:. O guia já cita visto, febre amarela, malária e bichos. Faltam o visto pedido antes, o risco no mar e os avisos com data. |
+| maletsunyane-falls | O guia descreve a estrada, a descida ao cânion e o frio sem dizer que na neve não há resgate, que não se dirige à noite e que há assalto armado a carros. O lugar está aberto e fora de área desaconselhada. |
 | manaslu | Enchente de 11/10/2026 no Budhi Gandaki: vale de Tsum bloqueado e trilha do circuito danificada; o guia não diz nada. |
+| masai-mara-national-reserve | O guia não diz que é preciso ter a autorização eletrônica (eTA) e o seguro de saúde antes de embarcar, nem que os EUA subiram o Quênia para o nível 3 em outubro. A reserva está fora das áreas desaconselhadas e aberta. |
 | mount-karthala | O guia não diz que quase não há socorro médico no país nem cita o alerta de 2022, e só fala do guia local como opção. |
 | old-havana | O Reino Unido só aceita viagem essencial a Cuba, os aeroportos estão sem combustível de avião, e o guia diz que Havana é "tranquila" e que dezembro é o período mais cheio. Não é caso automático de modelo de guerra (EUA nível 2; Reino Unido não proíbe toda viagem), mas o alerta tem de abrir a página. |
+| outamba-kilimi-national-park | só pela entrada no país: o guia trata a vacina de febre amarela como conversa com o médico, mas ela é obrigatória, e não cita visto nem formulário de saúde. O resto é leve. |
 | tai-national-park | A base indicada, a cidade de Taï, fica a poucos quilômetros do rio da fronteira com a Libéria. O Reino Unido só aceita viagem essencial a menos de 20 km dessa fronteira, por milícias violentas, e o guia não conta isso. Não é modelo de guerra automático (EUA nível 2; Reino Unido "só essencial"), mas o alerta tem de abrir a página. |
+| tsingy-de-bemaraha-national-park | Turistas foram assaltados à mão armada na estrada de Bekopaka em 11/11/2025, há ataques de quadrilhas com mortos no distrito de Belo-sur-Tsiribihina (dezembro de 2026) e o guia não diz nada. Também manda ir até novembro, mas em novembro de 2026 uns 30 carros ficaram presos pela água. |
 | volcanoes-national-park | O guia não fala do ebola nem da regra que barra quem passou pela RD do Congo nos últimos 30 dias, e não cita o nível 3 dos EUA. |
 
 ---
@@ -1966,6 +1977,86 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## pico-cao-grande (São Tomé e Príncipe)
+**Resultado:** TROCAR GRAVE. O guia manda andar na floresta sem falar da cobra-preta venenosa nem do socorro escasso, e não cita a vacina exigida na entrada.
+**Aviso:** EUA nível 2 (04/09/2026: só saúde); Reino Unido: nenhuma área desaconselhada (10/12/2025, válida em 24/12/2026). Região do guia: FORA de área desaconselhada.
+
+### Troca 1 (GRAVE): cobra-preta venenosa; socorro
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: Nas trilhas, leve capa de chuva, água e calçado firme; a floresta é escorregadia.
+- pt, novo: Vá sempre com guia local. A cobra-preta, uma naja venenosa, vive na ilha, e escaladores encontraram várias na mata do pico. Use bota alta e calça comprida, e olhe onde põe as mãos e os pés. Se for picado, mexa-se o menos possível e vá logo ao hospital: não corte nem amarre a ferida. O único hospital do país fica na capital, e não confirmamos se ele tem soro. Emergência: +239 222 22 22. Leve também capa de chuva, água e seguro com evacuação médica; a floresta é escorregadia.
+- en, antigo: On the trails, carry a rain jacket, water and sturdy shoes; the forest is slippery.
+- en, novo: Always go with a local guide. The cobra-preta, a venomous cobra, lives on the island, and climbers met several in the forest around the peak. Wear high boots and long trousers, and look where you put your hands and feet. If bitten, move as little as possible and get to hospital at once: do not cut or tie the wound. The country’s only hospital is in the capital, and we could not confirm that it has antivenom. Emergency: +239 222 22 22. Also carry a rain jacket, water and insurance with medical evacuation; the forest is slippery.
+- es, antigo: En los senderos, lleve chubasquero, agua y calzado firme; la selva es resbaladiza.
+- es, novo: Ve siempre con un guía local. La cobra-preta, una cobra venenosa, vive en la isla, y unos escaladores encontraron varias en la selva del pico. Usa botas altas y pantalón largo, y mira dónde pones las manos y los pies. Si te muerde, muévete lo menos posible y ve enseguida al hospital: no cortes ni ates la herida. El único hospital del país está en la capital, y no confirmamos que tenga antídoto. Emergencias: +239 222 22 22. Lleva también chubasquero, agua y un seguro con evacuación médica; la selva es resbaladiza.
+- fr, antigo: Sur les sentiers, emportez une veste de pluie, de l’eau et de bonnes chaussures ; la forêt est glissante.
+- fr, novo: Partez toujours avec un guide local. La cobra-preta, un cobra venimeux, vit sur l’île, et des grimpeurs en ont croisé plusieurs dans la forêt du pic. Portez des bottes hautes et un pantalon long, et regardez où vous posez les mains et les pieds. En cas de morsure, bougez le moins possible et gagnez l’hôpital aussitôt : n’incisez pas la plaie et ne posez pas de garrot. Le seul hôpital du pays est dans la capitale, et nous n’avons pas pu confirmer qu’il dispose d’un sérum. Urgences : +239 222 22 22. Emportez aussi une veste de pluie, de l’eau et une assurance avec évacuation médicale ; la forêt est glissante.
+- Fonte: https://americanalpineclub.org/publications/aaj/pico-cao-grande-first-ascent-of-leve-leve-and-free-ascents-of-nubivagant/; https://www.bradtguides.com/climbing-the-pico-de-sao-tome/; https://en.wikipedia.org/wiki/Naja_peroescobari; https://travel.state.gov/en/international-travel/travel-advisories/sao-tome-and-principe.html; https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/health; primeiros socorros: OMS, https://www.who.int/teams/control-of-neglected-tropical-diseases/snakebite-envenoming/treatment, lida em 24/12/2026
+
+### Troca 2 (GRAVE): vacina na entrada, visto, avisos com data
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: Antes de viajar, confira os avisos oficiais de viagem do seu país para São Tomé e Príncipe.
+- pt, novo: Leve o certificado de vacina contra a febre amarela. Os Estados Unidos dizem que ele é exigido de todos, até crianças; o Reino Unido, só de quem vem de país com risco, como o Brasil. Americanos e britânicos entram sem visto por até 15 dias: confirme a regra do seu passaporte. Os Estados Unidos pedem mais cautela, nível 2, por causa da saúde precária (04/09/2026). O Reino Unido não desaconselha nenhuma área (10/12/2025). Confira as duas páginas antes de ir.
+- en, antigo: Before travelling, check your country’s official travel advice for São Tomé and Príncipe.
+- en, novo: Carry your yellow fever vaccination certificate. The United States says everyone needs it, even children; the United Kingdom says only those coming from a country with risk, such as Brazil. US and UK citizens enter without a visa for up to 15 days: check the rule for your passport. The United States says to exercise increased caution, level 2, because of poor health care (04/09/2026). The United Kingdom advises against no area (10/12/2025). Check both pages before you go.
+- es, antigo: Antes de viajar, consulte los avisos oficiales de viaje de su país para Santo Tomé y Príncipe.
+- es, novo: Lleva el certificado de vacuna contra la fiebre amarilla. Estados Unidos dice que se exige a todos, incluso a los niños; el Reino Unido, solo a quien viene de un país con riesgo, como Brasil. Estadounidenses y británicos entran sin visado hasta 15 días: confirma la regla de tu pasaporte. Estados Unidos pide más cautela, nivel 2, por la mala atención de salud (04/09/2026). El Reino Unido no desaconseja ninguna zona (10/12/2025). Revisa las dos páginas antes de ir.
+- fr, antigo: Avant de partir, consultez les conseils officiels aux voyageurs de votre pays pour Sao Tomé-et-Principe.
+- fr, novo: Emportez votre certificat de vaccination contre la fièvre jaune. Les États-Unis disent qu’il est exigé de tous, même des enfants ; le Royaume-Uni, seulement de ceux qui viennent d’un pays à risque, comme le Brésil. Américains et Britanniques entrent sans visa jusqu’à 15 jours : vérifiez la règle pour votre passeport. Les États-Unis appellent à une prudence accrue, niveau 2, à cause de la faiblesse des soins (04/09/2026). Le Royaume-Uni ne déconseille aucune zone (10/12/2025). Consultez les deux pages avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/sao-tome-and-principe.html; https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe/entry-requirements; https://www.gov.uk/foreign-travel-advice/sao-tome-and-principe, lida em 24/12/2026
+
+### Troca 3 (leve): escalada: licença, chuva, resgate
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: Não tente escalar o pico sem equipe experiente: a parede é vertical e a rocha pode estar molhada.
+- pt, novo: Não tente escalar o pico sem equipe experiente. A parede é vertical, as vias passam de 450 m e a rocha molhada escorrega muito: uma equipe teve só 3 dias sem chuva em 26. Peça a autorização com pelo menos 3 meses. Não achamos serviço de resgate em montanha na ilha: o grupo precisa saber se tirar de lá sozinho.
+- en, antigo: Do not try to climb the peak without an experienced team: the wall is vertical and the rock may be wet.
+- en, novo: Do not try to climb the peak without an experienced team. The wall is vertical, the routes run past 450 m and wet rock is very slippery: one team had only 3 dry days out of 26. Ask for permission at least 3 months ahead. We found no mountain rescue service on the island: your group must be able to get itself out.
+- es, antigo: No intente escalar el pico sin un equipo experto: la pared es vertical y la roca puede estar mojada.
+- es, novo: No intentes escalar el pico sin un equipo experto. La pared es vertical, las vías pasan de 450 m y la roca mojada resbala mucho: un equipo tuvo solo 3 días sin lluvia de 26. Pide la autorización con al menos 3 meses. No encontramos servicio de rescate de montaña en la isla: el grupo debe poder salir por sus propios medios.
+- fr, antigo: N’essayez pas de gravir le pic sans équipe expérimentée : la paroi est verticale et la roche peut être mouillée.
+- fr, novo: N’essayez pas de gravir le pic sans équipe expérimentée. La paroi est verticale, les voies dépassent 450 m et la roche mouillée est très glissante : une équipe n’a eu que 3 jours sans pluie sur 26. Demandez l’autorisation au moins 3 mois à l’avance. Nous n’avons pas trouvé de service de secours en montagne sur l’île : le groupe doit pouvoir se sortir de là seul.
+- Fonte: https://americanalpineclub.org/publications/aaj/pico-cao-grande-first-ascent-of-leve-leve-and-free-ascents-of-nubivagant/; https://www.mountainproject.com/area/115170050/pico-cao-grande, lida em 24/12/2026
+
+**Conferido e certo:** malária o ano todo e no país inteiro, com remédio preventivo recomendado (FHI, saúde pública da Noruega); Pico de São Tomé em dois dias com guia (Bradt); 663 m e 370 m.
+**Não confirmado:** órgão que dá a autorização de escalada e o preço: só achei fonte de escaladores (Mountain Project). Soro contra a cobra-preta e estatística de picadas: nada confirmado; o texto diz a dúvida. Os 450 m são o comprimento da via; a altura da parede segue 370 m, sem contradição.
+**Parecido ou fraco:** não achei cópia de outro guia. As frases antigas em espanhol usam «usted»; só as trocas acima estão em «tú». Vale acertar a página inteira.
+
+---
+
+## abuko-nature-reserve (Gâmbia)
+**Resultado:** TROCAR GRAVE. Falta dizer que quem chega de país com risco de febre amarela, como o Brasil, precisa do certificado: sem ele, pode ser barrado. O resto é leve. O guia está certo no essencial; faltam regra de entrada, avisos com data e telefones.
+**Aviso:** EUA nível 2 (16/01/2026: crime, distúrbios e saúde); Reino Unido: nenhuma área desaconselhada (08/12/2026, válida em 21/12/2026). Região do guia: FORA.
+
+### Troca 1 (GRAVE): febre amarela, visto e taxa do aeroporto
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: Use repelente; a malária existe na Gâmbia: fale com um médico sobre prevenção.
+- pt, novo: O risco de malária é alto em toda a Gâmbia: use repelente e pergunte ao médico sobre remédio preventivo. Quem chega de país com risco de febre amarela, como o Brasil, precisa do certificado de vacina. O visto depende do passaporte: confirme com a imigração. O aeroporto cobra 20 dólares na chegada e na saída.
+- en, antigo: Use repellent; malaria is present in the Gambia: talk to a doctor about prevention.
+- en, novo: Malaria risk is high throughout the Gambia: use repellent and ask a doctor about preventive medicine. If you arrive from a country with yellow fever risk, such as Brazil, you need the vaccination certificate. Whether you need a visa depends on your passport: check with immigration. The airport charges US$20 on arrival and on departure.
+- es, antigo: Use repelente; hay malaria en Gambia: hable con un médico sobre prevención.
+- es, novo: El riesgo de malaria es alto en toda Gambia: usa repelente y pregunta al médico por medicina preventiva. Si llegas de un país con riesgo de fiebre amarilla, como Brasil, necesitas el certificado de vacuna. El visado depende de tu pasaporte: confírmalo con inmigración. El aeropuerto cobra 20 dólares a la llegada y a la salida.
+- fr, antigo: Utilisez un répulsif ; le paludisme est présent en Gambie : parlez de prévention à un médecin.
+- fr, novo: Le risque de paludisme est élevé dans toute la Gambie : utilisez un répulsif et interrogez un médecin sur un traitement préventif. Si vous arrivez d’un pays à risque de fièvre jaune, comme le Brésil, il vous faut le certificat de vaccination. Le visa dépend de votre passeport : vérifiez auprès de l’immigration. L’aéroport perçoit 20 dollars à l’arrivée et au départ.
+- Fonte: https://travelhealthpro.org.uk/countries/the-gambia; https://www.gov.uk/foreign-travel-advice/gambia/entry-requirements; https://travel.state.gov/en/international-travel/travel-advisories/the-gambia.html, lida em 24/12/2026
+
+### Troca 2 (leve): avisos oficiais com data; guia; lei; telefones
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: Antes de viajar, confira os avisos oficiais de viagem do seu país para a Gâmbia.
+- pt, novo: Os Estados Unidos pedem mais cautela na Gâmbia, nível 2, por crime, distúrbios e saúde precária (16/01/2026). O Reino Unido não desaconselha nenhuma área (08/12/2026). Combine o guia na entrada da reserva, não com quem aborda você na praia ou na rua. A lei pune relações entre pessoas do mesmo sexo com prisão longa. Confira as duas páginas antes de ir. Polícia: 117. Ambulância: 116. O socorro pode demorar: um táxi até o hospital pode ser mais rápido.
+- en, antigo: Before travelling, check your country’s official travel advice for the Gambia.
+- en, novo: The United States says to exercise increased caution in the Gambia, level 2, because of crime, unrest and poor health care (16/01/2026). The United Kingdom advises against no area (08/12/2026). Hire your guide at the reserve entrance, not from people who approach you on the beach or in the street. Same-sex relations are punished with long prison terms. Check both pages before you go. Police: 117. Ambulance: 116. Help can be slow: a taxi to the hospital may be faster.
+- es, antigo: Antes de viajar, consulte los avisos oficiales de viaje de su país para Gambia.
+- es, novo: Estados Unidos pide más cautela en Gambia, nivel 2, por crimen, disturbios y mala atención de salud (16/01/2026). El Reino Unido no desaconseja ninguna zona (08/12/2026). Contrata al guía en la entrada de la reserva, no con quien te aborda en la playa o en la calle. La ley castiga las relaciones entre personas del mismo sexo con penas largas de cárcel. Revisa las dos páginas antes de ir. Policía: 117. Ambulancia: 116. La ayuda puede tardar: un taxi hasta el hospital puede ser más rápido.
+- fr, antigo: Avant de partir, consultez les conseils officiels aux voyageurs de votre pays pour la Gambie.
+- fr, novo: Les États-Unis appellent à une prudence accrue en Gambie, niveau 2, à cause de la criminalité, des troubles et de la faiblesse des soins (16/01/2026). Le Royaume-Uni ne déconseille aucune zone (08/12/2026). Engagez votre guide à l’entrée de la réserve, pas auprès de ceux qui vous abordent sur la plage ou dans la rue. La loi punit les relations entre personnes de même sexe de longues peines de prison. Consultez les deux pages avant de partir. Police : 117. Ambulance : 116. Les secours peuvent tarder : un taxi vers l’hôpital peut être plus rapide.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/the-gambia.html; https://www.gov.uk/foreign-travel-advice/gambia; https://www.gov.uk/foreign-travel-advice/gambia/safety-and-security; telefones: paises-2.json do repo, lida em 24/12/2026
+
+**Conferido e certo:** crocodilos e cobras (Access Gambia cita cobra cuspideira, víbora e mamba-verde); entrada paga no portão; trilha plana de 4 km (Birdingplaces, atualizada em 13/01/2026); nenhuma notícia de fechamento.
+**Não confirmado:** preço e horário oficiais. Birdingplaces dá 35 dalasis e 6h30 às 18h, mas não é fonte oficial: não pôr no texto. Situação atual do orfanato de animais: sem fonte recente; trocar "tem também" por "teve, segundo as fontes" se quiserem ser estritos. Os EUA publicam outros números de emergência; usei os do repositório.
+**Parecido ou fraco:** não achei cópia de outro guia. As frases antigas em espanhol usam «usted»; só as trocas acima estão em «tú». Vale acertar a página inteira.
+
+---
+
 ## annapurna-i (Nepal)
 **Resultado:** TROCAR GRAVE. O texto trata o guia como opcional ou incerto; os dois governos dizem que é obrigatório, com multa.
 **Aviso:** EUA nível 2 (04/09/2026: enchentes, deslizamentos, terremotos), com "não viaje" só em Rasuwagadhi-Timure-Syafrubesi; Reino Unido: não desaconselha região na página do país (atualizada em 01/10/2026). Região do guia: fora.
@@ -2271,6 +2362,110 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## cherrapunji (Índia)
+**Resultado:** TROCAR GRAVE: falta o visto exigido antes de embarcar, o guia registrado obrigatório nas trilhas e o nível 3 dos EUA para o nordeste. O resto é leve.
+**Aviso:** EUA nível 2 na Índia e nível 3 (reconsidere) nos estados do nordeste (16/06/2025: terrorismo e violência); Meghalaya não está na lista de estados sem violência recente; Reino Unido (07/10/2026, válida em 24/12/2026): desaconselha Manipur, Jammu e Caxemira e a fronteira com o Paquistão; sem veto a Assam e Meghalaya, com alerta de choques na divisa dos dois e de bloqueios. Região do guia: DENTRO do nível 3 dos EUA, fora das áreas desaconselhadas pelo Reino Unido.
+
+### Troca 1 (GRAVE): guia registrado obrigatório nas trilhas
+- Onde: Custos
+- pt, antigo: Guias locais e motoristas cobram à parte. Combine o preço antes.
+- pt, novo: Desde julho de 2025, o distrito de East Khasi Hills, onde fica Sohra, exige guia registrado em trilhas e atividades ao ar livre. Sem ele, podem barrar você na trilha ou aplicar punição. Guias e motoristas cobram à parte: combine o preço antes. Confirme a regra com o turismo de Meghalaya. A hospedagem registra seus dados: leve documento.
+- en, antigo: Local guides and drivers charge separately. Agree on the price first.
+- en, novo: Since July 2025, East Khasi Hills district, where Sohra is, requires a registered guide for treks and outdoor activities. Without one you may be turned away from the trail or penalised. Guides and drivers charge separately: agree on the price first. Check the rule with Meghalaya Tourism. Your lodging registers your details: carry ID.
+- es, antigo: Los guías locales y los choferes cobran aparte. Acuerde el precio antes.
+- es, novo: Desde julio de 2025, el distrito de East Khasi Hills, donde está Sohra, exige guía registrado en senderos y actividades al aire libre. Sin él, te pueden negar el paso o sancionar. Guías y choferes cobran aparte: acuerda el precio antes. Confirma la regla con el turismo de Meghalaya. El alojamiento registra tus datos: lleva un documento.
+- fr, antigo: Les guides locaux et les chauffeurs se paient à part. Convenez du prix à l’avance.
+- fr, novo: Depuis juillet 2025, le district d’East Khasi Hills, où se trouve Sohra, exige un guide enregistré pour les randonnées et les activités de plein air. Sans lui, l’accès au sentier peut vous être refusé, ou vous pouvez être sanctionné. Guides et chauffeurs se paient à part : convenez du prix à l’avance. Vérifiez la règle auprès de l’office du tourisme du Meghalaya. Votre hébergement enregistre vos données : ayez une pièce d’identité.
+- Fonte: https://asianews.network/amid-rising-tourist-safety-concerns-indias-meghalaya-makes-registered-guides-mandatory-for-trekkers/ (02/07/2025); https://www.outlooktraveller.com/News/heres-why-meghalaya-has-made-tourist-registration-mandatory-at-all-accommodations (19/06/2025), lida em 24/12/2026
+
+### Troca 2 (GRAVE): visto, vacina e avisos oficiais com data
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: (acrescentar depois de) As terras são das comunidades khasi. Respeite as aldeias e peça licença antes de fotografar pessoas.
+- pt, novo: A Índia exige visto antes de embarcar. Há e-visa de turismo em indianvisaonline.gov.in: peça pelo menos 4 dias antes. Preencha também o cartão de chegada pela internet, até 72 horas antes. Quem vem de país com risco de febre amarela, como o Brasil, precisa do certificado; sem ele, pode ficar isolado por até 6 dias. Os Estados Unidos põem a Índia no nível 2 e o nordeste, onde fica Meghalaya, no nível 3, reconsidere a viagem, por terrorismo e violência (16/06/2025). O texto não põe Meghalaya entre os estados sem violência recente. O Reino Unido só desaconselha Manipur nesta parte do país, mas avisa de brigas na divisa entre Assam e Meghalaya e de bloqueios de estrada sem aviso (07/10/2026). Telefone por satélite sem licença dá prisão. Confira as duas páginas e o seu seguro antes de ir. Emergência: 112.
+- en, antigo: (acrescentar depois de) The land belongs to Khasi communities. Respect the villages and ask before photographing people.
+- en, novo: India requires a visa before boarding. There is a tourist e-visa at indianvisaonline.gov.in: apply at least 4 days ahead. Fill in the online arrival card too, up to 72 hours before. If you come from a country with yellow fever risk, such as Brazil, you need the certificate; without it you may be isolated for up to 6 days. The United States puts India at level 2 and the north-east, where Meghalaya is, at level 3, reconsider travel, because of terrorism and violence (16/06/2025). The text does not list Meghalaya among the states without recent violence. The United Kingdom only advises against Manipur in this part of the country, but warns of clashes on the Assam-Meghalaya border and of sudden road blockades (07/10/2026). A satellite phone without a licence can mean prison. Check both pages and your insurance before you go. Emergency: 112.
+- es, antigo: (acrescentar depois de) Las tierras son de las comunidades khasi. Respete las aldeas y pida permiso antes de fotografiar a las personas.
+- es, novo: India exige visado antes de embarcar. Hay e-visa de turismo en indianvisaonline.gov.in: pídelo al menos 4 días antes. Rellena también la tarjeta de llegada por internet, hasta 72 horas antes. Si vienes de un país con riesgo de fiebre amarilla, como Brasil, necesitas el certificado; sin él, te pueden aislar hasta 6 días. Estados Unidos pone a la India en el nivel 2 y al noreste, donde está Meghalaya, en el nivel 3, reconsidera el viaje, por terrorismo y violencia (16/06/2025). El texto no incluye a Meghalaya entre los estados sin violencia reciente. El Reino Unido solo desaconseja Manipur en esta parte del país, pero avisa de choques en el límite entre Assam y Meghalaya y de bloqueos de carretera sin aviso (07/10/2026). Un teléfono por satélite sin licencia puede llevarte a la cárcel. Revisa las dos páginas y tu seguro antes de ir. Emergencias: 112.
+- fr, antigo: (acrescentar depois de) Les terres appartiennent aux communautés khasi. Respectez les villages et demandez avant de photographier les gens.
+- fr, novo: L’Inde exige un visa avant l’embarquement. Il existe un e-visa touristique sur indianvisaonline.gov.in : demandez-le au moins 4 jours avant. Remplissez aussi la carte d’arrivée en ligne, jusqu’à 72 heures avant. Si vous venez d’un pays à risque de fièvre jaune, comme le Brésil, il vous faut le certificat ; sans lui, vous pouvez être isolé jusqu’à 6 jours. Les États-Unis placent l’Inde au niveau 2 et le nord-est, où se trouve le Meghalaya, au niveau 3, reconsidérez le voyage, à cause du terrorisme et des violences (16/06/2025). Le texte ne cite pas le Meghalaya parmi les États sans violence récente. Le Royaume-Uni ne déconseille que le Manipur dans cette partie du pays, mais signale des heurts à la limite entre l’Assam et le Meghalaya et des blocages de routes sans préavis (07/10/2026). Un téléphone satellite sans licence peut mener en prison. Consultez les deux pages et votre assurance avant de partir. Urgences : 112.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/india.html; https://www.gov.uk/foreign-travel-advice/india; https://www.gov.uk/foreign-travel-advice/india/regional-risks; https://www.gov.uk/foreign-travel-advice/india/entry-requirements; preços e prazos do e-visa: tabela oficial já conferida em conta2/e178.py (23/12/2026), lida em 24/12/2026
+
+### Troca 3 (leve): queda e poços das cachoeiras
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: Não chegue perto da beira dos penhascos nos mirantes, sobretudo com neblina.
+- pt, novo: Não chegue perto da beira dos penhascos nos mirantes, sobretudo com neblina, nem suba em pedra molhada para foto. Em abril de 2026, uma jovem de 15 anos caiu na cachoeira Wei Sawdong, em Sohra, quando tirava fotos, e morreu. Não entre nos poços nem nos riachos depois de chuva: a água sobe rápido. Pergunte ao guia onde é seguro.
+- en, antigo: Keep away from the cliff edges at viewpoints, especially in fog.
+- en, novo: Keep away from the cliff edges at viewpoints, especially in fog, and do not climb wet rock for a photo. In April 2026 a 15-year-old girl fell into Wei Sawdong falls, in Sohra, while taking photos, and died. Stay out of pools and streams after rain: the water rises fast. Ask your guide where it is safe.
+- es, antigo: No se acerque al borde de los acantilados en los miradores, sobre todo con niebla.
+- es, novo: No te acerques al borde de los acantilados en los miradores, sobre todo con niebla, ni subas a roca mojada para una foto. En abril de 2026, una joven de 15 años cayó en la cascada Wei Sawdong, en Sohra, mientras hacía fotos, y murió. No entres en pozas ni arroyos después de la lluvia: el agua sube rápido. Pregunta al guía dónde es seguro.
+- fr, antigo: Restez loin du bord des falaises aux belvédères, surtout par brouillard.
+- fr, novo: Restez loin du bord des falaises aux belvédères, surtout par brouillard, et ne montez pas sur un rocher mouillé pour une photo. En avril 2026, une jeune fille de 15 ans est tombée dans la cascade de Wei Sawdong, à Sohra, en prenant des photos, et elle est morte. N’entrez pas dans les bassins ni les ruisseaux après la pluie : l’eau monte vite. Demandez au guide où c’est sûr.
+- Fonte: https://www.indiatodayne.in/meghalaya/story/up-teen-missing-after-falling-into-waterfall-during-meghalaya-trip-1383631-2026-04-30 (30/04/2026); morte confirmada: https://boroktimes.com/15-year-old-tourist-from-uttar-pradesh-dies-after-fall-at-wei-sawdong-falls-in-sohra-meghalaya/ (30/04/2026), lida em 24/12/2026
+
+### Troca 4 (leve): estrada Guwahati a Shillong: disputa de táxis
+- Onde: Como chegar
+- pt, antigo: (acrescentar depois de) O aeroporto grande mais perto é o de Guwahati, em Assam, a cerca de 165 km. Shillong tem um aeroporto menor.
+- pt, novo: Em agosto de 2026, carros de Assam foram atacados em Shillong, com 16 feridos, e a estrada desde Guwahati ficou bloqueada por dias. Os dois estados anunciaram um acordo em setembro. Pergunte à hospedagem, na véspera, se táxi de Assam entra sem problema.
+- en, antigo: (acrescentar depois de) The nearest big airport is Guwahati, in Assam, about 165 km away. Shillong has a smaller airport.
+- en, novo: In August 2026 cars from Assam were attacked in Shillong, with 16 people injured, and the road from Guwahati was blocked for days. The two states announced an agreement in September. Ask your lodging the day before whether Assam taxis can enter without trouble.
+- es, antigo: (acrescentar depois de) El aeropuerto grande más cercano es el de Guwahati, en Assam, a unos 165 km. Shillong tiene un aeropuerto más pequeño.
+- es, novo: En agosto de 2026, atacaron autos de Assam en Shillong, con 16 heridos, y la carretera desde Guwahati estuvo bloqueada varios días. Los dos estados anunciaron un acuerdo en septiembre. Pregunta al alojamiento, la víspera, si los taxis de Assam entran sin problema.
+- fr, antigo: (acrescentar depois de) Le grand aéroport le plus proche est celui de Guwahati, dans l’Assam, à environ 165 km. Shillong a un aéroport plus petit.
+- fr, novo: En août 2026, des voitures de l’Assam ont été attaquées à Shillong, avec 16 blessés, et la route depuis Guwahati est restée bloquée plusieurs jours. Les deux États ont annoncé un accord en septembre. Demandez à votre hébergement, la veille, si les taxis de l’Assam passent sans problème.
+- Fonte: https://dailypioneer.com/news/assam-cabs-block-meghalaya-after-shillong-violence (21/08/2026); https://www.deccanchronicle.com/nation/assam-vehicles-still-barred-from-meghalaya-despite-govt-safety-pact-1981558 (23/08/2026); https://northeastindiaconnect.com/assam-meghalaya-tourist-taxi-standoff-resolved/ (08/09/2026), lida em 24/12/2026
+
+**Conferido e certo:** cerca de 3.000 a 3.500 degraus, Tyrna a 30 ou 45 minutos, melhor época de outubro a março (Meghalaya Tourism); monção com deslizamentos e enchentes repentinas (Reino Unido).
+**Não confirmado:** se a regra do guia é cobrada em todas as trilhas hoje: só achei imprensa, sem a ordem oficial, e um blog de 2026 que a repete. Permissão especial de área: não achei exigência para Meghalaya. Situação da estrada em dezembro de 2026: sem notícia nova; o texto manda perguntar. Malária: a TravelHealthPro põe esta parte da Índia em risco baixo.
+**Parecido ou fraco:** não achei cópia de outro guia. As frases antigas em espanhol usam «usted»; só as trocas acima estão em «tú». Vale acertar a página inteira.
+
+---
+
+## djoudj-national-bird-sanctuary (Senegal)
+**Resultado:** TROCAR GRAVE. Falta dizer que quem chega de país com risco de febre amarela, como o Brasil, precisa do certificado: sem ele, pode ser barrado. O resto é leve. O guia manda confirmar se o parque está aberto; faltam avisos com data, febre do Vale do Rift e cuidado com a fronteira.
+**Aviso:** EUA nível 1 (01/12/2025), nível 2 só em Casamança; Reino Unido: nenhuma área desaconselhada (15/10/2026, válida em 20/12/2026), com pedido de cuidado nas áreas remotas perto da Mauritânia e do Mali. Região do guia: FORA de área desaconselhada, dentro da faixa de cuidado junto à Mauritânia.
+
+### Troca 1 (leve): água, crocodilo, rio de fronteira
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: Não se aproxime das colônias de aves e siga as instruções do barqueiro.
+- pt, novo: Não se aproxime das colônias de aves e siga as instruções do barqueiro. Peça colete salva-vidas e não entre na água: há crocodilos. A Mauritânia começa do outro lado do rio: leve o passaporte e não cruze fora de posto oficial.
+- en, antigo: Do not approach the bird colonies and follow the boatman’s instructions.
+- en, novo: Do not approach the bird colonies and follow the boatman’s instructions. Ask for a life jacket and stay out of the water: there are crocodiles. Mauritania starts across the river: carry your passport and do not cross except at an official post.
+- es, antigo: No se acerque a las colonias de aves y siga las instrucciones del barquero.
+- es, novo: No te acerques a las colonias de aves y sigue las instrucciones del barquero. Pide chaleco salvavidas y no entres en el agua: hay cocodrilos. Mauritania empieza al otro lado del río: lleva el pasaporte y no cruces fuera de un puesto oficial.
+- fr, antigo: N’approchez pas des colonies d’oiseaux et suivez les consignes du piroguier.
+- fr, novo: N’approchez pas des colonies d’oiseaux et suivez les consignes du piroguier. Demandez un gilet de sauvetage et n’entrez pas dans l’eau : il y a des crocodiles. La Mauritanie commence de l’autre côté du fleuve : gardez votre passeport et ne traversez qu’à un poste officiel.
+- Fonte: https://www.gov.uk/foreign-travel-advice/senegal/regional-risks (fronteira). Crocodilos: o próprio guia. Colete: cuidado geral, lida em 24/12/2026
+
+### Troca 2 (GRAVE): saúde: malária, febre do Vale do Rift, febre amarela
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: Use repelente; a malária existe no Senegal: fale com um médico sobre prevenção.
+- pt, novo: O risco de malária é alto no Senegal: use repelente e pergunte ao médico sobre remédio preventivo. Em 2025, a região de Saint-Louis teve um surto de febre do Vale do Rift; o país somou 529 casos e 31 mortes até 30/11/2025. Evite mosquitos, não toque em gado e só coma carne e leite bem cozidos ou fervidos. Quem chega de país com risco de febre amarela, como o Brasil, precisa do certificado de vacina.
+- en, antigo: Use repellent; malaria is present in Senegal: talk to a doctor about prevention.
+- en, novo: Malaria risk is high in Senegal: use repellent and ask a doctor about preventive medicine. In 2025 the Saint-Louis region had an outbreak of Rift Valley fever; the country counted 529 cases and 31 deaths up to 30/11/2025. Avoid mosquitoes, do not touch livestock and only have meat and milk that are well cooked or boiled. If you arrive from a country with yellow fever risk, such as Brazil, you need the vaccination certificate.
+- es, antigo: Use repelente; hay malaria en Senegal: hable con un médico sobre prevención.
+- es, novo: El riesgo de malaria es alto en Senegal: usa repelente y pregunta al médico por medicina preventiva. En 2025, la región de Saint-Louis tuvo un brote de fiebre del Valle del Rift; el país sumó 529 casos y 31 muertes hasta el 30/11/2025. Evita los mosquitos, no toques ganado y toma solo carne y leche bien cocidas o hervidas. Si llegas de un país con riesgo de fiebre amarilla, como Brasil, necesitas el certificado de vacuna.
+- fr, antigo: Utilisez un répulsif ; le paludisme est présent au Sénégal : parlez de prévention à un médecin.
+- fr, novo: Le risque de paludisme est élevé au Sénégal : utilisez un répulsif et interrogez un médecin sur un traitement préventif. En 2025, la région de Saint-Louis a connu une épidémie de fièvre de la vallée du Rift ; le pays a compté 529 cas et 31 décès jusqu’au 30/11/2025. Évitez les moustiques, ne touchez pas le bétail et ne consommez que de la viande et du lait bien cuits ou bouillis. Si vous arrivez d’un pays à risque de fièvre jaune, comme le Brésil, il vous faut le certificat de vaccination.
+- Fonte: https://travelhealthpro.org.uk/country/192/senegal; https://travel.gc.ca/travelling/health-safety/travel-health-notices/542 (17/11/2025); https://www.gov.uk/foreign-travel-advice/senegal/entry-requirements, lida em 24/12/2026
+
+### Troca 3 (leve): avisos oficiais com data; lei; telefones
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: Antes de viajar, confira os avisos oficiais de viagem do seu país para o Senegal.
+- pt, novo: Os Estados Unidos põem o Senegal no nível 1, cuidado normal, e só Casamança, no sul, no nível 2, por crime e minas (01/12/2025). O Reino Unido não desaconselha nenhuma área (15/10/2026), mas pede cuidado em lugares remotos perto da Mauritânia. A lei pune relações entre pessoas do mesmo sexo com até 10 anos de prisão. Confira as duas páginas e se seu passaporte precisa de visto. Polícia: 17. Ambulância: 15 ou 1515, rara fora de Dacar.
+- en, antigo: Before travelling, check your country’s official travel advice for Senegal.
+- en, novo: The United States puts Senegal at level 1, normal precautions, and only Casamance, in the south, at level 2, because of crime and landmines (01/12/2025). The United Kingdom advises against no area (15/10/2026), but asks for care in remote places near Mauritania. Same-sex relations are punished with up to 10 years in prison. Check both pages and whether your passport needs a visa. Police: 17. Ambulance: 15 or 1515, rare outside Dakar.
+- es, antigo: Antes de viajar, consulte los avisos oficiales de viaje de su país para Senegal.
+- es, novo: Estados Unidos pone a Senegal en el nivel 1, precaución normal, y solo Casamance, en el sur, en el nivel 2, por crimen y minas (01/12/2025). El Reino Unido no desaconseja ninguna zona (15/10/2026), pero pide cuidado en lugares remotos cerca de Mauritania. La ley castiga las relaciones entre personas del mismo sexo con hasta 10 años de cárcel. Revisa las dos páginas y si tu pasaporte necesita visado. Policía: 17. Ambulancia: 15 o 1515, rara fuera de Dakar.
+- fr, antigo: Avant de partir, consultez les conseils officiels aux voyageurs de votre pays pour le Sénégal.
+- fr, novo: Les États-Unis placent le Sénégal au niveau 1, précautions normales, et seule la Casamance, au sud, au niveau 2, à cause de la criminalité et des mines (01/12/2025). Le Royaume-Uni ne déconseille aucune zone (15/10/2026), mais demande de la prudence dans les lieux isolés près de la Mauritanie. La loi punit les relations entre personnes de même sexe de peines allant jusqu’à 10 ans de prison. Consultez les deux pages et vérifiez si votre passeport exige un visa. Police : 17. Ambulance : 15 ou 1515, rare hors de Dakar.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/senegal.html; https://www.gov.uk/foreign-travel-advice/senegal; https://www.gov.uk/foreign-travel-advice/senegal/regional-risks; telefones: paises-2.json do repo, lida em 24/12/2026
+
+**Conferido e certo:** parque ativo: contagem de aves em 15/01/2026 (allAfrica) e novo plano de gestão em 18/11/2026 (Ndarinfo); temporada de novembro a junho (Au-Sénégal); nenhuma notícia de fechamento por gripe aviária nesta temporada.
+**Não confirmado:** preço. O Au-Sénégal dá 2.000 F de entrada, 5.000 F por carro e 4.000 F de piroga, 8h às 18h, passeio de cerca de 1h30, sem data; leitores citam valores maiores: não pôr no texto. A frase "a duração é de algumas horas" pode virar "cerca de 1h30, segundo um guia local". Surto de Rift em 2026: não achei boletim novo.
+**Parecido ou fraco:** não achei cópia de outro guia. As frases antigas em espanhol usam «usted»; só as trocas acima estão em «tú». Vale acertar a página inteira.
+
+---
+
 ## ganvie (Benim)
 **Resultado:** TROCAR GRAVE. O guia não cita o visto nem a vacina de febre amarela, exigidos para entrar no Benim. O lugar em si está fora das áreas de risco.
 **Aviso:** EUA nível 2 (07/01/2026: crime, terrorismo, distúrbios, sequestro); "não viaje" só na fronteira norte e nordeste. Reino Unido (atualizado em 04/11/2026, válido em 17/12/2026): não viajar ao extremo norte; só essencial em Alibori, Atacora e na faixa leste junto à Nigéria, de Tchaourou para o norte. Região do guia: FORA (sul do país).
@@ -2331,6 +2526,40 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 **Não confirmado:**
 - Há obras do governo em Ganvié e no embarcadouro (gouv.bj e AFD, só vistos na busca): não sei se mudam a visita hoje. Sugestão leve: "há obras de reforma; confirme de onde saem os barcos".
 - Preço do barco: o texto não dá valor.
+
+---
+
+## ichkeul-national-park (Tunísia)
+**Resultado:** TROCAR GRAVE: a visita sem autorização prévia é proibida desde outubro de 2025, e em março de 2026 mais gente era barrada do que admitida. O guia manda ir direto de carro.
+**Aviso:** EUA nível 2 (21/05/2026: terrorismo, crime e distúrbios), nível "não viajar" a menos de 16 km da Argélia e da Líbia e em montes do centro-oeste; Reino Unido (24/07/2026, válida em 24/12/2026): desaconselha partes de Jendouba, El Kef e Kasserine e o sul junto à Líbia. Região do guia: FORA, a mais de 80 km da Argélia (medida pelas coordenadas).
+
+### Troca 1 (GRAVE): autorização prévia obrigatória
+- Onde: Custos
+- pt, antigo: Confirme preços e horários com o parque ou com a operadora antes de ir.
+- pt, novo: Desde outubro de 2025, é preciso autorização prévia para visitar os parques nacionais da Tunísia. Peça por e-mail, pelo menos 7 dias antes, à Direção Geral das Florestas (DGF) e ao escritório regional de agricultura de Bizerte (CRDA). Grupos de mais de 4 pessoas precisam de agência ou associação. Em março de 2026, muita gente sem o papel foi barrada na entrada. Uma agência local pode pedir por você. Confirme também preços e horários.
+- en, antigo: Check prices and opening hours with the park or your operator before you go.
+- en, novo: Since October 2025, you need prior authorisation to visit Tunisia’s national parks. Request it by email, at least 7 days ahead, from the forestry department (DGF) and the regional agriculture office in Bizerte (CRDA). Groups of more than 4 people need an agency or association. In March 2026 many people without the paper were turned away at the gate. A local agency can apply for you. Check prices and opening hours too.
+- es, antigo: Confirme precios y horarios con el parque o con el operador antes de ir.
+- es, novo: Desde octubre de 2025, hace falta autorización previa para visitar los parques nacionales de Túnez. Pídela por correo electrónico, al menos 7 días antes, a la Dirección General de Bosques (DGF) y a la oficina regional de agricultura de Bizerta (CRDA). Los grupos de más de 4 personas necesitan una agencia o asociación. En marzo de 2026, a mucha gente sin el papel no la dejaron entrar. Una agencia local puede pedirla por ti. Confirma también precios y horarios.
+- fr, antigo: Vérifiez prix et horaires auprès du parc ou de l’agence avant de partir.
+- fr, novo: Depuis octobre 2025, il faut une autorisation préalable pour visiter les parcs nationaux de Tunisie. Demandez-la par e-mail, au moins 7 jours avant, à la Direction générale des forêts (DGF) et au commissariat régional au développement agricole de Bizerte (CRDA). Les groupes de plus de 4 personnes doivent passer par une agence ou une association. En mars 2026, beaucoup de visiteurs sans ce papier ont été refoulés à l’entrée. Une agence locale peut faire la demande pour vous. Vérifiez aussi les prix et les horaires.
+- Fonte: https://www.lapresse.tn/2025/10/09/une-autorisation-prealable-desormais-exigee-pour-la-visite-des-parcs-nationaux-et-des-reserves-naturelles/ (09/10/2025, comunicado do ministério); https://www.webdo.tn/fr/actualite/national/parc-national-dichkeul-les-refoules-plus-nombreux-que-les-admis/395392/ (29/03/2026), lida em 24/12/2026
+
+### Troca 2 (leve): avisos oficiais com data; telefones
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: Antes de viajar, confira os avisos oficiais de viagem do seu país para a Tunísia.
+- pt, novo: Os Estados Unidos pedem mais cautela na Tunísia, nível 2, por terrorismo, crime e distúrbios (21/05/2026), e pedem para não ir a menos de 16 km da Argélia e da Líbia. O Reino Unido desaconselha partes da fronteira com a Argélia, montes perto de Kasserine e o sul junto à Líbia (24/07/2026). Ichkeul fica fora dessas áreas, a mais de 80 km da Argélia. Leve documento, não fotografe postos militares e evite dirigir à noite. Confira as duas páginas antes de ir. Polícia: 197. Fora das cidades, Guarda Nacional: 193. Ambulância: 190.
+- en, antigo: Before travelling, check your country’s official travel advice for Tunisia.
+- en, novo: The United States says to exercise increased caution in Tunisia, level 2, because of terrorism, crime and unrest (21/05/2026), and not to go within 16 km of Algeria or Libya. The United Kingdom advises against parts of the Algerian border, mountains near Kasserine and the south next to Libya (24/07/2026). Ichkeul is outside these areas, more than 80 km from Algeria. Carry ID, do not photograph military posts and avoid driving at night. Check both pages before you go. Police: 197. Outside towns, National Guard: 193. Ambulance: 190.
+- es, antigo: Antes de viajar, consulte los avisos oficiales de viaje de su país para Túnez.
+- es, novo: Estados Unidos pide más cautela en Túnez, nivel 2, por terrorismo, crimen y disturbios (21/05/2026), y pide no ir a menos de 16 km de Argelia y Libia. El Reino Unido desaconseja partes de la frontera con Argelia, montes cerca de Kasserine y el sur junto a Libia (24/07/2026). Ichkeul queda fuera de esas zonas, a más de 80 km de Argelia. Lleva un documento, no fotografíes puestos militares y evita conducir de noche. Revisa las dos páginas antes de ir. Policía: 197. Fuera de las ciudades, Guardia Nacional: 193. Ambulancia: 190.
+- fr, antigo: Avant de partir, consultez les conseils officiels aux voyageurs de votre pays pour la Tunisie.
+- fr, novo: Les États-Unis appellent à une prudence accrue en Tunisie, niveau 2, à cause du terrorisme, de la criminalité et des troubles (21/05/2026), et demandent de ne pas aller à moins de 16 km de l’Algérie et de la Libye. Le Royaume-Uni déconseille des parties de la frontière algérienne, des monts près de Kasserine et le sud près de la Libye (24/07/2026). L’Ichkeul est hors de ces zones, à plus de 80 km de l’Algérie. Gardez une pièce d’identité, ne photographiez pas les postes militaires et évitez de conduire la nuit. Consultez les deux pages avant de partir. Police : 197. Hors des villes, Garde nationale : 193. Ambulance : 190.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/tunisia.html; https://www.gov.uk/foreign-travel-advice/tunisia; https://www.gov.uk/foreign-travel-advice/tunisia/safety-and-security; telefones: paises-2.json do repo, lida em 24/12/2026
+
+**Conferido e certo:** fora das áreas desaconselhadas; sem visto até 90 dias para americanos e britânicos.
+**Não confirmado:** se a regra vale do mesmo jeito para estrangeiros e os e-mails da DGF e do CRDA: as notícias não dizem. Não achei nota que cancele a regra. Não reabri as fontes de área, aves e datas históricas. No verão, há parque vizinho fechado por risco de fogo (Zaghouan, maio a outubro de 2026); para Ichkeul, um visitante relatou o mesmo em 2023: vale perguntar.
+**Parecido ou fraco:** não achei cópia de outro guia. As frases antigas em espanhol usam «usted»; só as trocas acima estão em «tú». Vale acertar a página inteira.
 
 ---
 
@@ -2442,6 +2671,154 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## kaziranga-national-park (Índia)
+**Resultado:** TROCAR GRAVE, só pelo visto exigido antes de embarcar e pelo nível 3 dos EUA para o nordeste, que o guia não cita. O parque está aberto e não achei outro erro sério.
+**Aviso:** EUA nível 2 na Índia e nível 3 (reconsidere) nos estados do nordeste (16/06/2025: terrorismo e violência); diz que não há relato recente de violência em Assam; Reino Unido (07/10/2026, válida em 24/12/2026): desaconselha Manipur, Jammu e Caxemira e a fronteira com o Paquistão; sem veto a Assam e Meghalaya, com alerta de choques na divisa dos dois e de bloqueios. Região do guia: DENTRO do nível 3 dos EUA, fora das áreas desaconselhadas pelo Reino Unido.
+
+### Troca 1 (GRAVE): visto, vacina e avisos oficiais com data (item novo; título: Avisos oficiais / Official advice / Avisos oficiales / Conseils officiels)
+- Onde: Dicas de segurança
+- pt, antigo: (acrescentar depois de) Drones são proibidos sem licença. Não jogue nada no chão e não alimente os animais.
+- pt, novo: A Índia exige visto antes de embarcar. Há e-visa de turismo em indianvisaonline.gov.in: peça pelo menos 4 dias antes. Preencha também o cartão de chegada pela internet, até 72 horas antes. Quem vem de país com risco de febre amarela, como o Brasil, precisa do certificado; sem ele, pode ficar isolado por até 6 dias. Os Estados Unidos põem a Índia no nível 2 e o nordeste, onde fica Assam, no nível 3, reconsidere a viagem, por terrorismo e violência (16/06/2025). O texto diz que não há relatos recentes de violência em Assam. O Reino Unido só desaconselha Manipur nesta parte do país, mas avisa de brigas na divisa entre Assam e Meghalaya e de bloqueios de estrada sem aviso (07/10/2026). Telefone por satélite sem licença dá prisão. Confira as duas páginas e o seu seguro antes de ir. Emergência: 112.
+- en, antigo: (acrescentar depois de) Drones are forbidden without a permit. Do not drop anything on the ground and do not feed the animals.
+- en, novo: India requires a visa before boarding. There is a tourist e-visa at indianvisaonline.gov.in: apply at least 4 days ahead. Fill in the online arrival card too, up to 72 hours before. If you come from a country with yellow fever risk, such as Brazil, you need the certificate; without it you may be isolated for up to 6 days. The United States puts India at level 2 and the north-east, where Assam is, at level 3, reconsider travel, because of terrorism and violence (16/06/2025). The text says there are no recent reports of violence in Assam. The United Kingdom only advises against Manipur in this part of the country, but warns of clashes on the Assam-Meghalaya border and of sudden road blockades (07/10/2026). A satellite phone without a licence can mean prison. Check both pages and your insurance before you go. Emergency: 112.
+- es, antigo: (acrescentar depois de) Los drones están prohibidos sin licencia. No tire nada al suelo y no alimente a los animales.
+- es, novo: India exige visado antes de embarcar. Hay e-visa de turismo en indianvisaonline.gov.in: pídelo al menos 4 días antes. Rellena también la tarjeta de llegada por internet, hasta 72 horas antes. Si vienes de un país con riesgo de fiebre amarilla, como Brasil, necesitas el certificado; sin él, te pueden aislar hasta 6 días. Estados Unidos pone a la India en el nivel 2 y al noreste, donde está Assam, en el nivel 3, reconsidera el viaje, por terrorismo y violencia (16/06/2025). El texto dice que no hay informes recientes de violencia en Assam. El Reino Unido solo desaconseja Manipur en esta parte del país, pero avisa de choques en el límite entre Assam y Meghalaya y de bloqueos de carretera sin aviso (07/10/2026). Un teléfono por satélite sin licencia puede llevarte a la cárcel. Revisa las dos páginas y tu seguro antes de ir. Emergencias: 112.
+- fr, antigo: (acrescentar depois de) Les drones sont interdits sans autorisation. Ne jetez rien par terre et ne nourrissez pas les animaux.
+- fr, novo: L’Inde exige un visa avant l’embarquement. Il existe un e-visa touristique sur indianvisaonline.gov.in : demandez-le au moins 4 jours avant. Remplissez aussi la carte d’arrivée en ligne, jusqu’à 72 heures avant. Si vous venez d’un pays à risque de fièvre jaune, comme le Brésil, il vous faut le certificat ; sans lui, vous pouvez être isolé jusqu’à 6 jours. Les États-Unis placent l’Inde au niveau 2 et le nord-est, où se trouve l’Assam, au niveau 3, reconsidérez le voyage, à cause du terrorisme et des violences (16/06/2025). Le texte indique qu’aucune violence récente n’est signalée en Assam. Le Royaume-Uni ne déconseille que le Manipur dans cette partie du pays, mais signale des heurts à la limite entre l’Assam et le Meghalaya et des blocages de routes sans préavis (07/10/2026). Un téléphone satellite sans licence peut mener en prison. Consultez les deux pages et votre assurance avant de partir. Urgences : 112.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/india.html; https://www.gov.uk/foreign-travel-advice/india; https://www.gov.uk/foreign-travel-advice/india/regional-risks; https://www.gov.uk/foreign-travel-advice/india/entry-requirements; preços e prazos do e-visa: tabela oficial já conferida em conta2/e178.py (23/12/2026), lida em 24/12/2026
+
+### Troca 2 (leve): ficar sentado no jipe
+- Onde: Dicas de segurança
+- pt, antigo: Rinocerontes e búfalos podem atacar. Só desça nos pontos marcados e siga o guia armado do parque.
+- pt, novo: Rinocerontes e búfalos podem atacar. Fique sentado e segure firme: em janeiro de 2025, uma mulher e a filha caíram de um jipe diante de rinocerontes e escaparam. Só desça nos pontos marcados e siga o guia armado do parque.
+- en, antigo: Rhinos and buffalo can charge. Only get out at marked points and follow the park's armed guide.
+- en, novo: Rhinos and buffalo can charge. Stay seated and hold on: in January 2025 a woman and her daughter fell from a jeep in front of rhinos and escaped. Only get out at marked points and follow the park’s armed guide.
+- es, antigo: Los rinocerontes y los búfalos pueden atacar. Baje solo en los puntos marcados y siga al guía armado del parque.
+- es, novo: Los rinocerontes y los búfalos pueden atacar. Quédate sentado y agárrate bien: en enero de 2025, una mujer y su hija cayeron de un jeep delante de rinocerontes y se salvaron. Baja solo en los puntos marcados y sigue al guía armado del parque.
+- fr, antigo: Les rhinocéros et les buffles peuvent charger. Ne descendez qu’aux points signalés et suivez le garde armé du parc.
+- fr, novo: Les rhinocéros et les buffles peuvent charger. Restez assis et tenez-vous bien : en janvier 2025, une femme et sa fille sont tombées d’une jeep devant des rhinocéros et s’en sont sorties. Ne descendez qu’aux points signalés et suivez le garde armé du parc.
+- Fonte: https://theprint.in/india/woman-daughter-escape-attack-by-rhino-during-safari-in-kaziranga/2433475 (título, na busca); https://www.freepressjournal.in/amp/india/on-camera-woman-daughter-escape-unscathed-after-falling-in-front-of-rhinos-from-speeding-jeep-in-kaziranga (título, na busca; janeiro de 2025), lida em 24/12/2026
+
+**Conferido e certo:** parque aberto: jipes desde 3 de outubro de 2026, elefantes desde 2 de novembro, nas 4 zonas de jipe (Sentinel Assam, 04/10 e 02/11/2026); horários 7h30 a 10h e 13h30 a 15h; 2.613 rinocerontes em 2022 e mais de 2.600 na conta citada em 17/09/2026; malária: risco baixo segundo a TravelHealthPro, e o guia já manda falar com o médico.
+**Não confirmado:** preço oficial: um guia de 2026 que copia a tabela oficial dá 650 rúpias de entrada para estrangeiros e jipe de 2.200 a 3.200; outro site dá 7.700 por jipe. O texto diz "cerca de" e manda confirmar: pode ficar. Dia exato de fechamento em 2027: não publicado; a página de turismo fala em fechamento de 1º de maio a 31 de outubro. Tensão em Karbi Anglong, ao sul: as notícias que achei são de dezembro de 2025.
+**Parecido ou fraco:** guia forte, sem cópia. As frases antigas em espanhol usam «usted»; as trocas estão em «tú». Vale acertar a página inteira.
+
+---
+
+## loango-national-park (Gabão)
+**Resultado:** TROCAR GRAVE. Não diz que o visto se pede antes de embarcar nem que a vacina de febre amarela é exigida de todos. O resto:. O guia já cita visto, febre amarela, malária e bichos. Faltam o visto pedido antes, o risco no mar e os avisos com data.
+**Aviso:** EUA nível 2 (30/03/2026: protestos, crime e saúde, sobretudo em Libreville e Port-Gentil); Reino Unido: nenhuma área desaconselhada (página de 10/12/2025, válida em 24/12/2026). França (15/09/2026): desaconselha fortemente a navegação de lazer no mar, por pirataria. Região do guia: FORA de área desaconselhada em terra; o passeio de baleias fica na zona do aviso francês.
+
+### Troca 1 (GRAVE): visto antes de embarcar; vacina para todos
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: O Gabão exige comprovante de vacina contra a febre amarela; confirme as regras de visto e de saúde antes de viajar.
+- pt, novo: O Gabão exige o certificado de vacina contra a febre amarela de todos a partir de 9 meses de idade. O Reino Unido diz que o visto deve ser pedido antes da viagem. Fale com a embaixada ou veja o portal evisa.dgdi.ga, e só compre a passagem depois.
+- en, antigo: Gabon requires proof of yellow fever vaccination; check visa and health rules before travelling.
+- en, novo: Gabon requires a yellow fever vaccination certificate from everyone aged 9 months or older. The United Kingdom says the visa must be requested before travelling. Contact the embassy or see evisa.dgdi.ga, and buy your ticket only after that.
+- es, antigo: Gabón exige comprobante de vacuna contra la fiebre amarilla; confirme las reglas de visado y de salud antes de viajar.
+- es, novo: Gabón exige el certificado de vacuna contra la fiebre amarilla a todos a partir de los 9 meses de edad. El Reino Unido dice que el visado se debe pedir antes del viaje. Habla con la embajada o mira evisa.dgdi.ga, y compra el billete solo después.
+- fr, antigo: Le Gabon exige une preuve de vaccination contre la fièvre jaune ; vérifiez les règles de visa et de santé avant de partir.
+- fr, novo: Le Gabon exige un certificat de vaccination contre la fièvre jaune de tous dès l’âge de 9 mois. Le Royaume-Uni indique que le visa se demande avant le voyage. Contactez l’ambassade ou consultez evisa.dgdi.ga, et n’achetez le billet qu’ensuite.
+- Fonte: https://www.gov.uk/foreign-travel-advice/gabon/entry-requirements; https://travelhealthpro.org.uk/countries/gabon; https://travel.state.gov/en/international-travel/travel-advisories/gabon.html; portal: https://visasnews.com/en/gabon-launches-new-free-tourist-e-visa-system/ (25/11/2025, não oficial), lida em 24/12/2026
+
+### Troca 2 (leve): água doce, hipopótamo na praia, barco
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: Não nade nas lagoas nem nos rios: há crocodilos e hipopótamos.
+- pt, novo: Não nade nas lagoas nem nos rios: há crocodilos, hipopótamos e risco de esquistossomose, doença de um verme da água doce. Na praia, nunca fique entre um hipopótamo e a água. Peça colete salva-vidas em todo passeio de barco.
+- en, antigo: Do not swim in the lagoons or rivers: there are crocodiles and hippos.
+- en, novo: Do not swim in the lagoons or rivers: there are crocodiles, hippos and a risk of schistosomiasis, a disease caused by a freshwater worm. On the beach, never stand between a hippo and the water. Ask for a life jacket on every boat trip.
+- es, antigo: No nade en las lagunas ni en los ríos: hay cocodrilos e hipopótamos.
+- es, novo: No nades en las lagunas ni en los ríos: hay cocodrilos, hipopótamos y riesgo de esquistosomiasis, una enfermedad causada por un gusano de agua dulce. En la playa, nunca te pongas entre un hipopótamo y el agua. Pide chaleco salvavidas en todo paseo en barco.
+- fr, antigo: Ne vous baignez pas dans les lagunes ni les rivières : il y a des crocodiles et des hippopotames.
+- fr, novo: Ne vous baignez pas dans les lagunes ni les rivières : il y a des crocodiles, des hippopotames et un risque de bilharziose, une maladie due à un ver d’eau douce. Sur la plage, ne vous placez jamais entre un hippopotame et l’eau. Demandez un gilet de sauvetage pour chaque sortie en bateau.
+- Fonte: https://travelhealthpro.org.uk/countries/gabon (esquistossomose). Colete e posição diante do hipopótamo: cuidado geral, sem fonte oficial do parque, lida em 24/12/2026
+
+### Troca 3 (leve): avisos oficiais com data; mar; voo interno; telefone
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: Antes de viajar, confira os avisos oficiais de viagem do seu país para o Gabão.
+- pt, novo: Os Estados Unidos pedem mais cautela no Gabão, nível 2, por protestos, crime e saúde precária (30/03/2026). O Reino Unido não desaconselha nenhuma área (10/12/2025), mas seus funcionários evitam voos internos de empresas gabonesas. A França desaconselha fortemente a navegação de lazer no mar, por pirataria (15/09/2026): isso pesa no passeio de baleias. Pergunte à operadora e ao seu seguro, e confira as três páginas antes de ir. Ambulância: 1300. Polícia: 177 ou 1722. O socorro perto do parque é escasso.
+- en, antigo: Before travelling, check your country’s official travel advice for Gabon.
+- en, novo: The United States says to exercise increased caution in Gabon, level 2, because of protests, crime and poor health care (30/03/2026). The United Kingdom advises against no area (10/12/2025), but its staff avoid domestic flights run by Gabonese airlines. France strongly advises against pleasure boating at sea because of piracy (15/09/2026): this matters for whale trips. Ask your operator and your insurer, and check all three pages before you go. Ambulance: 1300. Police: 177 or 1722. Help near the park is scarce.
+- es, antigo: Antes de viajar, consulte los avisos oficiales de viaje de su país para Gabón.
+- es, novo: Estados Unidos pide más cautela en Gabón, nivel 2, por protestas, crimen y mala atención de salud (30/03/2026). El Reino Unido no desaconseja ninguna zona (10/12/2025), pero sus funcionarios evitan los vuelos internos de compañías gabonesas. Francia desaconseja con firmeza la navegación de recreo en el mar, por piratería (15/09/2026): eso afecta a las salidas para ver ballenas. Pregunta al operador y a tu seguro, y revisa las tres páginas antes de ir. Ambulancia: 1300. Policía: 177 o 1722. Hay poca ayuda cerca del parque.
+- fr, antigo: Avant de partir, consultez les conseils officiels aux voyageurs de votre pays pour le Gabon.
+- fr, novo: Les États-Unis appellent à une prudence accrue au Gabon, niveau 2, à cause des manifestations, de la criminalité et de la faiblesse des soins (30/03/2026). Le Royaume-Uni ne déconseille aucune zone (10/12/2025), mais ses agents évitent les vols intérieurs des compagnies gabonaises. La France déconseille fortement la navigation de plaisance en mer, à cause de la piraterie (15/09/2026) : cela compte pour les sorties baleines. Interrogez l’agence et votre assurance, et consultez les trois pages avant de partir. Ambulance : 1300. Police : 177 ou 1722. Les secours sont rares près du parc.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/gabon.html; https://www.gov.uk/foreign-travel-advice/gabon; https://www.gov.uk/foreign-travel-advice/gabon/safety-and-security; https://www.diplomatie.gouv.fr/fr/information-par-pays/gabon/conseils-aux-voyageurs-securite; telefones: paises-2.json do repo, lida em 24/12/2026
+
+**Conferido e certo:** febre amarela obrigatória (EUA, Reino Unido); malária alta no país todo (TravelHealthPro); acesso de barco por Omboué e visita a gorilas em Akaka (roteiro Mammalwatching 2026, não oficial: licença de 550 euros).
+**Não confirmado:** não achei página do parque (ANPN) com preço, licença ou lugar aberto em dezembro de 2026. O guia já manda confirmar com a operadora: manter. Os EUA dizem que o Gabão anunciou em 18/12/2025 a suspensão de vistos para americanos; quem tem esse passaporte deve falar com a embaixada.
+**Parecido ou fraco:** não achei cópia de outro guia. As frases antigas em espanhol usam «usted»; só as trocas acima estão em «tú». Vale acertar a página inteira.
+
+---
+
+## maletsunyane-falls (Lesoto)
+**Resultado:** TROCAR GRAVE. O guia descreve a estrada, a descida ao cânion e o frio sem dizer que na neve não há resgate, que não se dirige à noite e que há assalto armado a carros. O lugar está aberto e fora de área desaconselhada.
+**Aviso:** EUA nível 2 (17/06/2026: crime e saúde), país todo. Reino Unido: não desaconselha nenhuma área (atualizado em 10/12/2025, válido em 24/12/2026). Região do guia: fora.
+
+### Troca 1 (GRAVE): estrada: noite, neve, assalto
+- Onde: Como chegar
+- pt, antigo: (acrescentar depois de) A estrada asfaltada sobe pelas montanhas em cerca de 3 horas.
+- pt, novo: Vá só de dia: à noite há gado na pista e assaltos a carros. Não pare para quem acena na estrada e, se for assaltado, não reaja. No inverno, veja a previsão antes de sair. Neve pode fechar as estradas da serra e, com mau tempo, o helicóptero de resgate não voa. Se houver alerta de neve, espere em Maseru. Leve cobertor, comida, água e tanque cheio.
+- en, antigo: (acrescentar depois de) The paved road climbs through the mountains in about 3 hours.
+- en, novo: Travel only in daylight: at night there is livestock on the road and cars are robbed. Do not stop for people who flag you down and, if you are robbed, do not resist. In winter, check the forecast before you leave. Snow can close the mountain roads and rescue helicopters cannot fly in bad weather. If there is a snow warning, wait in Maseru. Carry a blanket, food, water and a full tank.
+- es, antigo: (acrescentar depois de) La carretera asfaltada sube por las montañas en unas 3 horas.
+- es, novo: Viaja solo de día: de noche hay ganado en la vía y asaltos a coches. No pares si alguien te hace señas en la carretera y, si te asaltan, no te resistas. En invierno, mira el pronóstico antes de salir. La nieve puede cerrar las carreteras de montaña y, con mal tiempo, el helicóptero de rescate no vuela. Si hay alerta de nieve, espera en Maseru. Lleva manta, comida, agua y el tanque lleno.
+- fr, antigo: (acrescentar depois de) La route goudronnée monte dans les montagnes en 3 heures environ.
+- fr, novo: Roulez seulement de jour : la nuit, il y a du bétail sur la route et des voitures sont attaquées. Ne vous arrêtez pas si quelqu’un vous fait signe et, en cas d’agression, ne résistez pas. En hiver, regardez la météo avant de partir. La neige peut fermer les routes de montagne et, par mauvais temps, l’hélicoptère de secours ne vole pas. En cas d’alerte neige, attendez à Maseru. Prenez une couverture, de la nourriture, de l’eau et le plein.
+- Fonte: https://www.gov.uk/foreign-travel-advice/lesotho/safety-and-security; https://travel.state.gov/en/international-travel/travel-advisories/lesotho.html (17/06/2026); https://www.lena.gov.ls/people-remain-trapped-in-snow-despite-early-warning-messages/ (agência oficial, 10 de agosto, ano não informado: gente presa na neve e helicóptero sem voar), lida em 24/12/2026
+
+### Troca 2 (GRAVE): rapel: véspera, cancelamento, preço
+- Onde: O que fazer
+- pt, antigo: Exige treino antes e é feito por poucas pessoas por dia.
+- pt, novo: O treino é na véspera, num paredão de 25 m: reserve pelo menos dois dias. Custa 2.660 lotis por pessoa, ou 2.900 se você for sozinho, com o treino (até setembro de 2027). O hotel cancela se o tempo estiver ruim ou o rio muito cheio, e o treino é cobrado mesmo assim. Se cancelar, aceite. Pergunte antes sobre limite de peso e idade, como se sobe de volta e o plano de resgate. Leve um seguro que cubra rapel e remoção médica.
+- en, antigo: It requires training beforehand and only a few people do it each day.
+- en, novo: The training is the day before, on a 25 m cliff: allow at least two days. It costs 2,660 maloti per person, or 2,900 if you are alone, training included (until September 2027). The lodge cancels if the weather is bad or the river is too high, and the training is still charged. If they cancel, accept it. Ask first about weight and age limits, how you climb back up and the rescue plan. Have insurance that covers abseiling and medical evacuation.
+- es, antigo: Exige entrenamiento previo y lo hacen pocas personas al día.
+- es, novo: El entrenamiento es la víspera, en una pared de 25 m: reserva al menos dos días. Cuesta 2.660 lotis por persona, o 2.900 si vas solo, con el entrenamiento (hasta septiembre de 2027). El hotel cancela si hace mal tiempo o el río va muy crecido, y el entrenamiento se cobra igual. Si cancelan, acéptalo. Pregunta antes por el límite de peso y edad, cómo se sube de vuelta y el plan de rescate. Lleva un seguro que cubra rápel y evacuación médica.
+- fr, antigo: Il exige un entraînement préalable et seules quelques personnes le font chaque jour.
+- fr, novo: L’entraînement a lieu la veille, sur une paroi de 25 m : prévoyez au moins deux jours. Il coûte 2 660 maloti par personne, ou 2 900 si vous êtes seul, entraînement compris (jusqu’à septembre 2027). Le lodge annule si le temps est mauvais ou la rivière trop haute, et l’entraînement reste dû. S’il annule, acceptez. Demandez avant les limites de poids et d’âge, comment on remonte et le plan de secours. Ayez une assurance qui couvre le rappel et l’évacuation médicale.
+- Fonte: https://www.semonkonglodge.com/world-record-waterfall-abseil-at-maletsunyane-falls/ e https://www.semonkonglodge.com/semonkong-lodge-accommodation-and-activity-rates/ (atividades de 01/10/2026 a 30/09/2027), lida em 24/12/2026
+
+### Troca 3 (GRAVE): descida ao cânion: guia, cheia, raio
+- Onde: O que fazer
+- pt, antigo: Uma trilha íngreme desce até a base da queda, no meio da névoa. A volta é uma subida dura.
+- pt, novo: Uma trilha íngreme desce até a base da queda, no meio da névoa. A volta é uma subida dura. Vá com guia do hotel (330 lotis por grupo de até 4) e só com tempo firme: a pedra molhada escorrega e o rio sobe com a chuva. Não nade no poço. Comece cedo e volte antes das tempestades da tarde.
+- en, antigo: A steep trail goes down to the base of the falls, into the spray. The way back is a hard climb.
+- en, novo: A steep trail goes down to the base of the falls, into the spray. The way back is a hard climb. Go with a guide from the lodge (330 maloti per group of up to 4) and only in settled weather: wet rock is slippery and the river rises with rain. Do not swim in the pool. Start early and be back before the afternoon storms.
+- es, antigo: Un sendero empinado baja hasta la base de la caída, entre la niebla. La vuelta es una subida dura.
+- es, novo: Un sendero empinado baja hasta la base de la caída, entre la niebla. La vuelta es una subida dura. Ve con un guía del hotel (330 lotis por grupo de hasta 4) y solo con tiempo estable: la piedra mojada resbala y el río sube con la lluvia. No nades en la poza. Sal temprano y vuelve antes de las tormentas de la tarde.
+- fr, antigo: Un sentier raide descend jusqu’au pied de la chute, dans les embruns. Le retour est une montée difficile.
+- fr, novo: Un sentier raide descend jusqu’au pied de la chute, dans les embruns. Le retour est une montée difficile. Partez avec un guide du lodge (330 maloti par groupe de 4 au plus) et seulement par temps stable : la roche mouillée glisse et la rivière monte avec la pluie. Ne nagez pas dans le bassin. Partez tôt et revenez avant les orages de l’après-midi.
+- Fonte: https://www.semonkonglodge.com/semonkong-lodge-accommodation-and-activity-rates/ (guia até a base: LSL330 por 4 pessoas). Pedra molhada, rio e natação: prudência geral, lida em 24/12/2026
+
+### Troca 4 (leve): aviso oficial, entrada pela África do Sul e socorro
+- Onde: Segurança
+- pt, antigo: Antes de viajar, confira os avisos oficiais de viagem do seu país para o Lesoto.
+- pt, novo: Os Estados Unidos põem o Lesoto no nível 2, cautela maior, por crime e saúde (17 de junho de 2026). O Reino Unido não desaconselha nenhuma área (10 de dezembro de 2025, válido em 24 de dezembro de 2026). Não ande sozinho em lugar isolado nem à noite. Você entra e sai pela África do Sul e precisa cumprir também as regras dela, como o certificado de febre amarela para quem vem do Brasil. Leve 4 páginas livres no passaporte. Emergência: 112. O socorro é lento e não há resgate de montanha confiável: os hospitais bons ficam em Maseru e em Bloemfontein. Confira as duas páginas antes de ir.
+- en, antigo: Before travelling, check your country’s official travel advice for Lesotho.
+- en, novo: The United States puts Lesotho at level 2, increased caution, because of crime and health (17 June 2026). The United Kingdom does not advise against any area (10 December 2025, current on 24 December 2026). Do not walk alone in isolated places or at night. You enter and leave through South Africa and must also meet its rules, such as the yellow fever certificate for travellers from Brazil. Have 4 blank pages in your passport. Emergency number: 112. Help is slow and there is no reliable mountain rescue: the good hospitals are in Maseru and Bloemfontein. Check both pages before you go.
+- es, antigo: Antes de viajar, consulte los avisos oficiales de viaje de su país para Lesoto.
+- es, novo: Estados Unidos pone a Lesoto en el nivel 2, mayor precaución, por delincuencia y salud (17 de junio de 2026). El Reino Unido no desaconseja ninguna zona (10 de diciembre de 2025, vigente el 24 de diciembre de 2026). No camines solo por lugares aislados ni de noche. Entras y sales por Sudáfrica y debes cumplir también sus reglas, como el certificado de fiebre amarilla para quien viene de Brasil. Lleva 4 páginas libres en el pasaporte. Emergencias: 112. La ayuda es lenta y no hay rescate de montaña fiable: los buenos hospitales están en Maseru y en Bloemfontein. Revisa las dos páginas antes de ir.
+- fr, antigo: Avant de partir, consultez les conseils officiels aux voyageurs de votre pays pour le Lesotho.
+- fr, novo: Les États-Unis placent le Lesotho au niveau 2, prudence accrue, à cause de la criminalité et de la santé (17 juin 2026). Le Royaume-Uni ne déconseille aucune zone (10 décembre 2025, valable le 24 décembre 2026). Ne marchez pas seul dans un lieu isolé ni la nuit. On entre et on sort par l’Afrique du Sud, dont il faut aussi respecter les règles, comme le certificat de fièvre jaune pour qui vient du Brésil. Ayez 4 pages libres dans le passeport. Urgences : 112. Les secours sont lents et il n’y a pas de secours en montagne fiable : les bons hôpitaux sont à Maseru et à Bloemfontein. Consultez les deux pages avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/lesotho.html; https://www.gov.uk/foreign-travel-advice/lesotho; .../lesotho/entry-requirements (4 páginas, entrada pela África do Sul); .../lesotho/health; paises-2.json (112, sem resgate de montanha), lida em 24/12/2026
+
+**Conferido e certo:**
+- 204 m e recorde: site do hotel.
+- Guias só da casa e treino obrigatório: site do hotel.
+- Febre amarela: o Lesoto não exige certificado (TravelHealthPro); quem exige é a África do Sul.
+- Números iguais nas 4 línguas.
+
+**Não confirmado:**
+- Limite de peso e idade no rapel e como se sai do cânion: o site do hotel não diz. O texto novo manda perguntar.
+- Visto do Lesoto para brasileiros: não conferido. O Reino Unido só fala dos britânicos (90 dias). Não acrescentei.
+- “Não há grades” na borda: não conferido, mas é alerta prudente; manter.
+- Assalto a turistas em Semonkong: nenhum caso recente achado. O risco descrito é do país.
+
+**Parecido ou fraco:** curto, mas próprio; não repete outro guia.
+
+---
+
 ## manaslu (Nepal)
 **Resultado:** TROCAR GRAVE. Enchente de 11/10/2026 no Budhi Gandaki: vale de Tsum bloqueado e trilha do circuito danificada; o guia não diz nada.
 **Aviso:** EUA nível 2 (04/09/2026: enchentes, deslizamentos, terremotos), com "não viaje" só em Rasuwagadhi-Timure-Syafrubesi; Reino Unido: não desaconselha região na página do país (atualizada em 01/10/2026). Região do guia: fora do "não viaje"; o Reino Unido cita Gorkha entre os distritos afetados pela enchente.
@@ -2529,6 +2906,96 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 - Altitudes das aldeias variam entre fontes (até 150 m): por isso "cerca de".
 - Avalanche: não achei boletim oficial do Nepal por região; o texto manda perguntar na pousada ou ao guia.
 - Reabertura do vale de Tsum depois de 25/10/2026: dito como dúvida no texto novo.
+
+---
+
+## masai-mara-national-reserve (Quênia)
+**Resultado:** TROCAR GRAVE. O guia não diz que é preciso ter a autorização eletrônica (eTA) e o seguro de saúde antes de embarcar, nem que os EUA subiram o Quênia para o nível 3 em outubro. A reserva está fora das áreas desaconselhadas e aberta.
+**Aviso:** EUA nível 3 (19/10/2026: saúde, por causa do ebola, mais crime, sequestro, terrorismo, distúrbios e estradas); nível 4 em Eastleigh e Kibera (Nairóbi) e em condados do norte e do leste. Reino Unido (atualizado em 06/11/2026, válido em 23/12/2026): desaconselha partes do norte e do leste. Região do guia (Narok, sudoeste): FORA das duas listas; nenhuma das páginas cita Narok ou a Mara.
+
+### Troca 1 (GRAVE): eTA, seguro obrigatório e febre amarela
+- Onde: Como chegar
+- pt, antigo: (acrescentar depois de) Chega-se de avião pequeno ou de carro a partir de Nairóbi.
+- pt, novo: Antes de comprar a passagem, peça a autorização eletrônica de viagem (eTA) em etakenya.go.ke, com pelo menos 2 semanas de folga. Desde outubro de 2026 o pedido inclui um seguro de saúde obrigatório. O passaporte precisa valer 6 meses e ter 2 páginas livres. Quem chega de país com risco de febre amarela, como o Brasil, precisa do certificado de vacina.
+- en, antigo: (acrescentar depois de) You arrive by light aircraft or by road from Nairobi.
+- en, novo: Before you buy your ticket, apply for the electronic travel authorisation (eTA) at etakenya.go.ke, at least 2 weeks ahead. Since October 2026 the application includes mandatory health insurance. Your passport must be valid for 6 months and have 2 blank pages. Travellers from countries with yellow fever risk, such as Brazil, need a vaccination certificate.
+- es, antigo: (acrescentar depois de) Se llega en avioneta o por carretera desde Nairobi.
+- es, novo: Antes de comprar el pasaje, pide la autorización electrónica de viaje (eTA) en etakenya.go.ke, con al menos 2 semanas de margen. Desde octubre de 2026 la solicitud incluye un seguro de salud obligatorio. El pasaporte debe valer 6 meses y tener 2 páginas libres. Quien llega de un país con riesgo de fiebre amarilla, como Brasil, necesita el certificado de vacuna.
+- fr, antigo: (acrescentar depois de) On arrive en petit avion ou par la route depuis Nairobi.
+- fr, novo: Avant d’acheter votre billet, demandez l’autorisation électronique de voyage (eTA) sur etakenya.go.ke, au moins 2 semaines à l’avance. Depuis octobre 2026, la demande comprend une assurance santé obligatoire. Le passeport doit être valable 6 mois et avoir 2 pages libres. Les voyageurs venant d’un pays à risque de fièvre jaune, comme le Brésil, doivent avoir le certificat de vaccination.
+- Fonte: https://www.gov.uk/foreign-travel-advice/kenya/entry-requirements (eTA, seguro, passaporte, 2 semanas); https://www.travelcodex.com/kenya-mandatory-travel-insurance/ (início em 06/10/2026; imprensa); https://www.travelhealthpro.org.uk/country/117/kenya (febre amarela), lida em 24/12/2026
+
+### Troca 2 (GRAVE): aviso oficial, ebola e telefone de emergência
+- Onde: Segurança
+- pt, antigo: Antes de viajar, confira os avisos oficiais de viagem do seu país para o Quênia.
+- pt, novo: Os Estados Unidos põem o Quênia no nível 3, reconsidere a viagem, por saúde, crime, sequestro, terrorismo e distúrbios (19 de outubro de 2026). O nível 4, não viaje, vale para os bairros de Eastleigh e Kibera, em Nairóbi, e para condados do norte e do leste. O Reino Unido também desaconselha partes do norte e do leste (6 de novembro de 2026). Narok e a Masai Mara não estão nas duas listas. O motivo de saúde é o ebola: o Quênia teve 9 casos em outubro de 2026, o último no dia 19. O fim do surto era esperado para 23 de dezembro, mas não achamos a confirmação. Alguns países barram quem passou pelo Quênia: confira as regras da sua volta. Leia as duas páginas antes de ir e veja se o seguro vale com o nível 3. Emergência: 999 ou 112. Na reserva, avise primeiro o seu acampamento.
+- en, antigo: Before travelling, check your country’s official travel advice for Kenya.
+- en, novo: The United States puts Kenya at level 3, reconsider travel, because of health, crime, kidnapping, terrorism and unrest (19 October 2026). Level 4, do not travel, covers the Eastleigh and Kibera neighbourhoods of Nairobi and counties in the north and east. The United Kingdom also advises against parts of the north and east (6 November 2026). Narok and the Masai Mara are on neither list. The health reason is Ebola: Kenya had 9 cases in October 2026, the last on the 19th. The end of the outbreak was expected on 23 December, but we found no confirmation. Some countries bar people who have been in Kenya: check the rules for your trip home. Read both pages before you go and ask whether your insurance is valid at level 3. Emergency numbers: 999 or 112. In the reserve, tell your camp first.
+- es, antigo: Antes de viajar, consulte los avisos oficiales de viaje de su país para Kenia.
+- es, novo: Estados Unidos pone a Kenia en el nivel 3, reconsidera el viaje, por salud, delincuencia, secuestro, terrorismo y disturbios (19 de octubre de 2026). El nivel 4, no viajar, vale para los barrios de Eastleigh y Kibera, en Nairobi, y para condados del norte y del este. El Reino Unido también desaconseja partes del norte y del este (6 de noviembre de 2026). Narok y Masai Mara no están en ninguna de las dos listas. El motivo de salud es el ébola: Kenia tuvo 9 casos en octubre de 2026, el último el día 19. El fin del brote se esperaba para el 23 de diciembre, pero no encontramos la confirmación. Algunos países no dejan entrar a quien estuvo en Kenia: revisa las reglas de tu regreso. Lee las dos páginas antes de ir y pregunta si tu seguro vale con el nivel 3. Emergencias: 999 o 112. En la reserva, avisa primero a tu campamento.
+- fr, antigo: Avant de partir, consultez les conseils officiels aux voyageurs de votre pays pour le Kenya.
+- fr, novo: Les États-Unis placent le Kenya au niveau 3, reconsidérez votre voyage, à cause de la santé, de la criminalité, des enlèvements, du terrorisme et des troubles (19 octobre 2026). Le niveau 4, ne pas voyager, vise les quartiers d’Eastleigh et de Kibera, à Nairobi, et des comtés du nord et de l’est. Le Royaume-Uni déconseille aussi des parties du nord et de l’est (6 novembre 2026). Narok et le Masai Mara ne figurent sur aucune des deux listes. La raison de santé est Ebola : le Kenya a eu 9 cas en octobre 2026, le dernier le 19. La fin de l’épidémie était attendue pour le 23 décembre, mais nous n’avons pas trouvé la confirmation. Certains pays refusent les voyageurs passés par le Kenya : vérifiez les règles de votre retour. Lisez les deux pages avant de partir et demandez si votre assurance vaut au niveau 3. Urgences : 999 ou 112. Dans la réserve, prévenez d’abord votre camp.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/kenya.html (19/10/2026); https://www.gov.uk/foreign-travel-advice/kenya (06/11/2026, válida em 23/12/2026); OMS África, boletim da semana 49 de 2026 (9 casos, 2 mortes, último em 19/10): https://afro.who.int/sites/default/files/2026-12/%20Week%2049%20Situation%20Report.pdf; restrições de outros países: https://nation.africa/kenya/health/kenya-s-ebola-free-countdown-enters-final-stretch-as-travel-curbs-persist-11257236; telefones: paises-2.json, lida em 24/12/2026
+
+### Troca 3 (GRAVE): malária: risco alto
+- Onde: Segurança
+- pt, antigo: A malária existe na região: fale com um médico sobre prevenção e use repelente. Veja também a exigência de vacina contra febre amarela.
+- pt, novo: O risco de malária é alto, também na altitude da reserva: só Nairóbi e as terras acima de 2.500 m têm risco muito baixo. Consulte um médico umas 8 semanas antes sobre o remédio preventivo e use repelente. Febre durante a viagem ou até um ano depois da volta é urgência: procure um médico no mesmo dia e diga que esteve no Quênia.
+- en, antigo: Malaria is present in the region: talk to a doctor about prevention and use repellent. Also check the yellow fever vaccination requirement.
+- en, novo: Malaria risk is high, including at the altitude of the reserve: only Nairobi and land above 2,500 m have very low risk. See a doctor about 8 weeks ahead about preventive tablets and use repellent. A fever during the trip or up to a year after you return is urgent: see a doctor the same day and say you were in Kenya.
+- es, antigo: Hay malaria en la región: hable con un médico sobre prevención y use repelente. Consulte también la exigencia de vacuna contra la fiebre amarilla.
+- es, novo: El riesgo de malaria es alto, también a la altitud de la reserva: solo Nairobi y las tierras por encima de 2.500 m tienen un riesgo muy bajo. Consulta a un médico unas 8 semanas antes sobre las pastillas preventivas y usa repelente. La fiebre durante el viaje o hasta un año después de volver es una urgencia: ve al médico el mismo día y di que estuviste en Kenia.
+- fr, antigo: Le paludisme est présent dans la région : parlez de prévention à un médecin et utilisez un répulsif. Vérifiez aussi l’exigence de vaccination contre la fièvre jaune.
+- fr, novo: Le risque de paludisme est élevé, y compris à l’altitude de la réserve : seuls Nairobi et les terres au-dessus de 2 500 m ont un risque très faible. Consultez un médecin environ 8 semaines avant pour le traitement préventif et utilisez un répulsif. Une fièvre pendant le voyage ou jusqu’à un an après le retour est une urgence : consultez le jour même et dites que vous étiez au Kenya.
+- Fonte: https://www.travelhealthpro.org.uk/country/117/kenya (risco alto em todo o país, menos Nairóbi e acima de 2.500 m; a altitude da reserva no guia vai até 2.150 m). O prazo de um ano é a orientação médica geral para febre depois de viagem, lida em 24/12/2026
+
+### Troca 4 (leve): taxa de 2027, validade de 12 horas e pagamento
+- Onde: Custos
+- pt, antigo: (acrescentar depois de) As áreas de conservação cobram taxas próprias.
+- pt, novo: O bilhete vale 12 horas, das 6h às 18h, e não passa para o dia seguinte. Quem dorme dentro da reserva deve sair pelo portão, ou estar na pista de pouso, até as 10h do último dia, ou paga outra diária. Criança de 9 a 17 anos paga US$ 50. No Triângulo do Mara não aceitam dinheiro vivo: só cartão ou M-Pesa. Não achamos a tabela oficial de 2027. Em 2026 o valor caía para US$ 100 de janeiro a junho; pergunte ao condado de Narok ou à operadora se isso se repete.
+- en, antigo: (acrescentar depois de) The conservancies charge their own fees.
+- en, novo: The ticket is valid for 12 hours, from 6 am to 6 pm, and does not carry over to the next day. If you sleep inside the reserve, you must leave through the gate, or be at the airstrip, by 10 am on your last day, or pay another daily fee. Children aged 9 to 17 pay US$50. The Mara Triangle does not take cash: only cards or M-Pesa. We did not find the official 2027 rates. In 2026 the fee was US$100 from January to June; ask Narok County or your operator whether that will be repeated.
+- es, antigo: (acrescentar depois de) Las áreas de conservación cobran tarifas propias.
+- es, novo: La entrada vale 12 horas, de 6:00 a 18:00, y no pasa al día siguiente. Si duermes dentro de la reserva, debes salir por la puerta, o estar en la pista de aterrizaje, antes de las 10:00 del último día, o pagas otra tarifa diaria. Los niños de 9 a 17 años pagan US$ 50. En el Triángulo de Mara no aceptan efectivo: solo tarjeta o M-Pesa. No encontramos la tabla oficial de 2027. En 2026 el precio era de US$ 100 de enero a junio; pregunta al condado de Narok o a tu operador si se repite.
+- fr, antigo: (acrescentar depois de) Les conservatoires ont leurs propres droits.
+- fr, novo: Le billet vaut 12 heures, de 6 h à 18 h, et ne se reporte pas au lendemain. Si vous dormez dans la réserve, vous devez passer la porte, ou être à la piste d’atterrissage, avant 10 h le dernier jour, sinon vous payez un jour de plus. Les enfants de 9 à 17 ans paient 50 $ US. Le Triangle du Mara n’accepte pas d’espèces : seulement la carte ou M-Pesa. Nous n’avons pas trouvé les tarifs officiels de 2027. En 2026, le droit était de 100 $ US de janvier à juin ; demandez au comté de Narok ou à votre agence si cela se répète.
+- Fonte: https://www.masaimara.travel/park-entry-fees.php (só valores de 2026; site de viagem); https://www.maratriangle.org/conservation-fees-1 (oficial do Triângulo: 6h às 18h, sem dinheiro vivo), lida em 24/12/2026
+
+### Troca 5 (leve): sair do carro só em ponto autorizado; 25 m dos animais; cheias
+- Onde: Segurança
+- pt, antigo: Durante as travessias, os carros devem manter distância e não bloquear o caminho dos animais.
+- pt, novo: Durante as travessias, fique dentro do carro. Desde agosto de 2025, só se desce nos mirantes e pontos de piquenique marcados. O carro deve ficar a 25 m dos animais, sem bloquear o caminho deles, e no máximo 5 carros por animal. Nas chuvas, os rios Mara e Talek sobem rápido: em março de 2026 a enchente levou pontes e houve resgate de helicóptero. Não atravesse água na estrada e pergunte ao acampamento se ele fica em área que alaga.
+- en, antigo: During crossings, vehicles must keep their distance and not block the animals’ path.
+- en, novo: During crossings, stay in the vehicle. Since August 2025 you may get out only at marked viewpoints and picnic sites. Vehicles must stay 25 m from the animals, without blocking their path, with no more than 5 vehicles per sighting. In the rains, the Mara and Talek rivers rise fast: in March 2026 floods swept away bridges and people were rescued by helicopter. Do not drive through water on the road, and ask your camp whether it is in a flood area.
+- es, antigo: Durante los cruces, los vehículos deben mantener distancia y no bloquear el paso de los animales.
+- es, novo: Durante los cruces, quédate dentro del vehículo. Desde agosto de 2025 solo se baja en los miradores y zonas de pícnic señalados. El vehículo debe quedar a 25 m de los animales, sin bloquearles el paso, y con un máximo de 5 vehículos por avistamiento. Con las lluvias, los ríos Mara y Talek suben rápido: en marzo de 2026 la crecida se llevó puentes y hubo rescates en helicóptero. No cruces agua en el camino y pregunta al campamento si está en zona inundable.
+- fr, antigo: Pendant les traversées, les véhicules doivent garder leurs distances et ne pas bloquer le passage des animaux.
+- fr, novo: Pendant les traversées, restez dans le véhicule. Depuis août 2025, on ne descend qu’aux points de vue et aires de pique-nique signalés. Le véhicule doit rester à 25 m des animaux, sans bloquer leur passage, avec 5 véhicules au maximum par observation. Pendant les pluies, les rivières Mara et Talek montent vite : en mars 2026, la crue a emporté des ponts et il y a eu des secours par hélicoptère. Ne traversez pas l’eau sur la piste et demandez à votre camp s’il est en zone inondable.
+- Fonte: https://www.the-star.co.ke/counties/central/2025-08-22-ministry-outlines-measures-following-maasai-mara-breach-of-park-rules (22/08/2025); https://www.standardmedia.co.ke/business/national/article/2001542539/helicopter-rescue-as-flooded-rivers-damage-bridges-and-disrupt-camps-in-maasai-mara (08/03/2026; a notícia não dá o nome dos rios), lida em 24/12/2026
+
+### Troca 6 (leve): balão: o que perguntar
+- Onde: O que fazer
+- pt, antigo: É caro e precisa de reserva.
+- pt, novo: É caro e precisa de reserva. Escolha empresa com licença da autoridade de aviação do Quênia (KCAA) e pergunte sobre seguro e limite de vento. Já houve queda de balão com mortes na Mara. Se o piloto cancelar pelo tempo, aceite.
+- en, antigo: It is expensive and must be booked ahead.
+- en, novo: It is expensive and must be booked ahead. Choose a company licensed by Kenya’s aviation authority (KCAA) and ask about insurance and wind limits. There has been a fatal balloon crash in the Mara. If the pilot cancels because of the weather, accept it.
+- es, antigo: Es caro y requiere reserva.
+- es, novo: Es caro y requiere reserva. Elige una empresa con licencia de la autoridad de aviación de Kenia (KCAA) y pregunta por el seguro y el límite de viento. Ya hubo una caída de globo con muertos en el Mara. Si el piloto cancela por el tiempo, acéptalo.
+- fr, antigo: C’est cher et il faut réserver.
+- fr, novo: C’est cher et il faut réserver. Choisissez une société agréée par l’autorité de l’aviation du Kenya (KCAA) et demandez l’assurance et la limite de vent. Il y a déjà eu une chute de ballon mortelle dans le Mara. Si le pilote annule à cause de la météo, acceptez.
+- Fonte: https://www.irishexaminer.com/world/arid-30244084.html (título: dois mortos; visto só no resultado da busca, sem abrir), lida em 24/12/2026
+
+**Conferido e certo:**
+- US$ 100 até junho e US$ 200 de julho a dezembro de 2026: masaimara.travel.
+- Portões Sekenani, Talek, Musiara, Oloolaimutia; época da migração.
+- 999 e 112: gov.uk, travel.state.gov e paises-2.json.
+- Números iguais nas 4 línguas.
+
+**Não confirmado:**
+- Taxa de janeiro a junho de 2027: nenhuma fonte oficial achada. Dizer a dúvida (Troca 4).
+- Fim do ebola em 23/12/2026: esperado, sem anúncio achado. Reler a página dos EUA nos próximos dias, pois o nível pode cair.
+- Valor do seguro (imprensa: uns 44 dólares): fora do texto. Uma fonte diz que seguro do próprio país vale se cobrir 50.000 dólares; o Reino Unido fala em comprar no pedido.
+- Avião que saiu da pista na Mara em junho de 2026 e queda de um voo turístico para lá em outubro de 2025 (11 mortos): só títulos da busca; fora do texto.
 
 ---
 
@@ -2708,6 +3175,52 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## outamba-kilimi-national-park (Serra Leoa)
+**Resultado:** TROCAR GRAVE, só pela entrada no país: o guia trata a vacina de febre amarela como conversa com o médico, mas ela é obrigatória, e não cita visto nem formulário de saúde. O resto é leve.
+**Aviso:** EUA nível 2 (15/09/2025: crime, distúrbios e saúde), com pedido de não sair da península de Freetown à noite; Reino Unido: nenhuma área desaconselhada (19/06/2026, válida em 23/12/2026), com alerta de fechamento repentino da fronteira com a Guiné. Região do guia: FORA de área desaconselhada, mas na fronteira.
+
+### Troca 1 (GRAVE): vacina obrigatória, visto, formulário de saúde; Lassa
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: Use repelente; a malária existe em Serra Leoa: fale com um médico sobre prevenção e vacinas, incluindo a de febre amarela.
+- pt, novo: Para entrar, Serra Leoa exige o certificado de vacina contra a febre amarela, visto e um formulário de saúde preenchido até 72 horas antes em poep.npha.gov.sl. Há e-visa em evisa.sl. Sem isso, podem barrar você. A malária existe no país: use repelente e pergunte ao médico sobre remédio preventivo. Há também febre de Lassa, passada por ratos: guarde a comida em pote fechado e não toque em lugar com urina ou fezes de rato. Com febre, procure um médico e diga onde esteve.
+- en, antigo: Use repellent; malaria is present in Sierra Leone: talk to a doctor about prevention and vaccines, including yellow fever.
+- en, novo: To enter, Sierra Leone requires a yellow fever vaccination certificate, a visa and a health form completed within 72 hours before travel at poep.npha.gov.sl. There is an e-visa at evisa.sl. Without these you may be refused entry. Malaria is present: use repellent and ask a doctor about preventive medicine. There is also Lassa fever, spread by rats: keep food in closed containers and do not touch places with rat urine or droppings. If you get a fever, see a doctor and say where you have been.
+- es, antigo: Use repelente; hay malaria en Sierra Leona: hable con un médico sobre prevención y vacunas, incluida la de la fiebre amarilla.
+- es, novo: Para entrar, Sierra Leona exige el certificado de vacuna contra la fiebre amarilla, visado y un formulario de salud rellenado en las 72 horas anteriores en poep.npha.gov.sl. Hay e-visa en evisa.sl. Sin eso, te pueden negar la entrada. Hay malaria en el país: usa repelente y pregunta al médico por medicina preventiva. También hay fiebre de Lassa, que transmiten las ratas: guarda la comida en recipientes cerrados y no toques lugares con orina o heces de rata. Si tienes fiebre, ve al médico y di dónde has estado.
+- fr, antigo: Utilisez un répulsif ; le paludisme est présent en Sierra Leone : parlez de prévention et de vaccins, dont celui contre la fièvre jaune, à un médecin.
+- fr, novo: Pour entrer, la Sierra Leone exige le certificat de vaccination contre la fièvre jaune, un visa et un formulaire de santé rempli dans les 72 heures avant le voyage sur poep.npha.gov.sl. Il existe un e-visa sur evisa.sl. Sans cela, l’entrée peut vous être refusée. Le paludisme est présent : utilisez un répulsif et interrogez un médecin sur un traitement préventif. Il y a aussi la fièvre de Lassa, transmise par des rats : gardez la nourriture dans des récipients fermés et ne touchez pas les endroits souillés par leur urine ou leurs crottes. En cas de fièvre, consultez un médecin et dites où vous êtes allé.
+- Fonte: https://www.gov.uk/foreign-travel-advice/sierra-leone/entry-requirements; https://travel.state.gov/en/international-travel/travel-advisories/sierra-leone.html; https://travelhealthpro.org.uk/disease/101/lassa-fever, lida em 24/12/2026
+
+### Troca 2 (leve): canoa e hipopótamos
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: Mantenha distância dos hipopótamos, na água e fora dela; siga sempre o guia.
+- pt, novo: Hipopótamos matam: em 2023, um deles bateu num barco no Malaui, com 1 morto e 23 desaparecidos. Só entre na canoa com guia do parque e colete salva-vidas; se não houver colete, não vá. Peça para ficar longe do grupo e voltar se um animal afundar por perto. Em terra, nunca fique entre o hipopótamo e o rio, e não ande na margem à noite.
+- en, antigo: Keep your distance from hippos, in the water and on land; always follow the guide.
+- en, novo: Hippos kill: in 2023 one struck a boat in Malawi, leaving 1 dead and 23 missing. Get in the canoe only with a park guide and a life jacket; if there is no life jacket, do not go. Ask to stay far from the group and to turn back if an animal goes under nearby. On land, never stand between a hippo and the river, and do not walk the bank at night.
+- es, antigo: Mantenga la distancia con los hipopótamos, en el agua y fuera de ella; siga siempre al guía.
+- es, novo: Los hipopótamos matan: en 2023, uno golpeó un barco en Malaui, con 1 muerto y 23 desaparecidos. Sube a la canoa solo con un guía del parque y chaleco salvavidas; si no hay chaleco, no vayas. Pide que se mantenga lejos del grupo y que vuelva si un animal se hunde cerca. En tierra, nunca te pongas entre el hipopótamo y el río, y no camines por la orilla de noche.
+- fr, antigo: Restez à distance des hippopotames, dans l’eau comme sur la berge ; suivez toujours le guide.
+- fr, novo: Les hippopotames tuent : en 2023, l’un d’eux a heurté un bateau au Malawi, avec 1 mort et 23 disparus. Ne montez en pirogue qu’avec un guide du parc et un gilet de sauvetage ; sans gilet, n’y allez pas. Demandez à rester loin du groupe et à faire demi-tour si un animal plonge à proximité. À terre, ne vous placez jamais entre l’hippopotame et la rivière, et ne marchez pas sur la berge la nuit.
+- Fonte: https://www.aljazeera.com/news/2023/5/16/one-dead-23-missing-after-hippo-hits-boat-in-malawi-river (16/05/2023). Colete e distância: cuidado geral; não achei regra oficial do parque, lida em 24/12/2026
+
+### Troca 3 (leve): avisos com data; estrada de dia; fronteira; telefone
+- Onde: Segurança / Dicas de segurança
+- pt, antigo: Antes de viajar, confira os avisos oficiais de viagem do seu país para Serra Leoa.
+- pt, novo: Os Estados Unidos pedem mais cautela em Serra Leoa, nível 2, por crime, distúrbios e saúde precária, e pedem para não viajar fora da península de Freetown à noite (15/09/2025). São umas 6 horas e meia de Freetown ao parque: saia cedo. O Reino Unido não desaconselha nenhuma área (19/06/2026), mas avisa que a fronteira com a Guiné pode fechar de repente. Em fevereiro de 2026, a Guiné prendeu 16 agentes de Serra Leoa no distrito de Falaba. Leve o passaporte e não cruze a linha. Confira as duas páginas antes de ir. Emergência: 112. Ambulância: 117. Fora da capital, quase não há ambulância.
+- en, antigo: Before travelling, check your country’s official travel advice for Sierra Leone.
+- en, novo: The United States says to exercise increased caution in Sierra Leone, level 2, because of crime, unrest and poor health care, and not to travel outside the Freetown peninsula at night (15/09/2025). It takes about 6 and a half hours from Freetown to the park: leave early. The United Kingdom advises against no area (19/06/2026), but warns that the Guinea border can close at short notice. In February 2026 Guinea detained 16 Sierra Leonean officers in Falaba district. Carry your passport and do not cross the line. Check both pages before you go. Emergency: 112. Ambulance: 117. Outside the capital there are almost no ambulances.
+- es, antigo: Antes de viajar, consulte los avisos oficiales de viaje de su país para Sierra Leona.
+- es, novo: Estados Unidos pide más cautela en Sierra Leona, nivel 2, por crimen, disturbios y mala atención de salud, y pide no viajar fuera de la península de Freetown de noche (15/09/2025). Son unas 6 horas y media de Freetown al parque: sal temprano. El Reino Unido no desaconseja ninguna zona (19/06/2026), pero avisa que la frontera con Guinea puede cerrar de repente. En febrero de 2026, Guinea detuvo a 16 agentes de Sierra Leona en el distrito de Falaba. Lleva el pasaporte y no cruces la línea. Revisa las dos páginas antes de ir. Emergencias: 112. Ambulancia: 117. Fuera de la capital casi no hay ambulancias.
+- fr, antigo: Avant de partir, consultez les conseils officiels aux voyageurs de votre pays pour la Sierra Leone.
+- fr, novo: Les États-Unis appellent à une prudence accrue en Sierra Leone, niveau 2, à cause de la criminalité, des troubles et de la faiblesse des soins, et demandent de ne pas voyager de nuit hors de la péninsule de Freetown (15/09/2025). Il faut environ 6 heures et demie de Freetown au parc : partez tôt. Le Royaume-Uni ne déconseille aucune zone (19/06/2026), mais prévient que la frontière avec la Guinée peut fermer soudainement. En février 2026, la Guinée a arrêté 16 agents sierra-léonais dans le district de Falaba. Gardez votre passeport et ne franchissez pas la ligne. Consultez les deux pages avant de partir. Urgences : 112. Ambulance : 117. Hors de la capitale, il n’y a presque pas d’ambulances.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/sierra-leone.html; https://www.gov.uk/foreign-travel-advice/sierra-leone; https://www.gov.uk/foreign-travel-advice/sierra-leone/safety-and-security; https://www.gov.uk/foreign-travel-advice/sierra-leone/health; https://english.news.cn/africa/20260225/4868ac079711494885fd1fc66f26f2e8/c.html (25/02/2026); tempo: https://www.visitsierraleone.org/tour/outamba-kilimi-national-park; 112 e 117: paises-2.json do repo, lida em 24/12/2026
+
+**Conferido e certo:** balsas do Little Scarcies quebram e param o trânsito (Visit Sierra Leone); Kamakwie a cerca de 15 km; estação seca de novembro a abril.
+**Não confirmado:** preço, canoa e cabanas funcionando em dezembro de 2026: sem página oficial atual. O guia manda confirmar com a autoridade: manter. Febre de Lassa: a fonte diz que é endêmica no país e que o risco do turista é muito baixo; não achei dado do distrito do parque. O local exato da prisão de fevereiro é disputado (a Guiné diz que foi em seu território). O visto na chegada custa 80 dólares em dinheiro para britânicos; outros passaportes, confirmar.
+**Parecido ou fraco:** não achei cópia de outro guia. As frases antigas em espanhol usam «usted»; só as trocas acima estão em «tú». Vale acertar a página inteira.
+
+---
+
 ## tai-national-park (Costa do Marfim)
 **Resultado:** TROCAR GRAVE. A base indicada, a cidade de Taï, fica a poucos quilômetros do rio da fronteira com a Libéria. O Reino Unido só aceita viagem essencial a menos de 20 km dessa fronteira, por milícias violentas, e o guia não conta isso. Não é modelo de guerra automático (EUA nível 2; Reino Unido "só essencial"), mas o alerta tem de abrir a página.
 **Aviso:** EUA nível 2 (18/02/2026: crime, terrorismo, distúrbios, saúde, pirataria); nível 4 só na fronteira norte. Reino Unido (atualizado em 09/11/2026, válido em 21/12/2026): só viagem essencial a menos de 20 km da Libéria (violência de milícias); não viajar a menos de 40 km de Mali e Burkina Faso. Região do guia: a cidade de Taï e o oeste do parque estão DENTRO da faixa de 20 km; o leste fica fora.
@@ -2775,6 +3288,96 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 - Se as visitas aos chimpanzés estão abertas hoje: não confirmei com o OIPR. O texto já manda confirmar.
 - Voo para Man e San-Pédro: não conferido.
 - Se há entrada do parque pelo leste, fora dos 20 km: não confirmado.
+
+---
+
+## tsingy-de-bemaraha-national-park (Madagascar)
+**Resultado:** TROCAR GRAVE. Turistas foram assaltados à mão armada na estrada de Bekopaka em 11/11/2025, há ataques de quadrilhas com mortos no distrito de Belo-sur-Tsiribihina (dezembro de 2026) e o guia não diz nada. Também manda ir até novembro, mas em novembro de 2026 uns 30 carros ficaram presos pela água.
+**Aviso:** EUA nível 2 (05/12/2025: crime, distúrbios e saúde); nível 3 em Menabe ao SUL de Morondava e na estrada Tsiroanomandidy a Maintirano (que chega a Melaky). Reino Unido (atualizado em 16/11/2026, válido em 21/12/2026): não desaconselha área, mas pede operadora reconhecida entre Besalampy e Morombe, por assaltos violentos na estrada. Região do guia: FORA do nível 3, mas DENTRO do trecho em que o Reino Unido pede operadora.
+
+### Troca 1 (GRAVE): assalto armado na estrada de Bekopaka
+- Onde: Segurança
+- pt, antigo: Viaje na estrada só na estação seca e com motorista experiente.
+- pt, novo: Há assalto armado nesta estrada. Em 11 de novembro de 2025, às 8h da manhã, bandidos pararam um comboio de cinco 4×4 de turistas perto de Bekopaka e feriram um motorista. No começo de dezembro de 2026, ataques de ladrões de gado mataram moradores no distrito de Belo-sur-Tsiribihina. Vá só com operadora reconhecida, de dia, em comboio e na estação seca. Pergunte à operadora e à gendarmaria, na véspera, se a estrada está segura e se há escolta. Se a resposta for dúvida, não vá. Se for assaltado, não reaja. Evite descer o rio Tsiribihina de barco: o Reino Unido relata roubos armados a bordo.
+- en, antigo: Travel the road only in the dry season and with an experienced driver.
+- en, novo: There is armed robbery on this road. On 11 November 2025, at 8 in the morning, bandits stopped a convoy of five tourist 4×4s near Bekopaka and injured a driver. In early December 2026, raids by cattle thieves killed villagers in the district of Belo-sur-Tsiribihina. Go only with a recognised operator, by day, in a convoy and in the dry season. The day before, ask the operator and the gendarmerie whether the road is safe and whether there is an escort. If there is any doubt, do not go. If you are robbed, do not resist. Avoid going down the Tsiribihina river by boat: the United Kingdom reports armed robberies on board.
+- es, antigo: Recorra el camino solo en la estación seca y con un chofer con experiencia.
+- es, novo: Hay asaltos armados en este camino. El 11 de noviembre de 2025, a las 8 de la mañana, unos bandidos pararon un convoy de cinco 4×4 de turistas cerca de Bekopaka e hirieron a un chofer. A principios de diciembre de 2026, ataques de ladrones de ganado mataron a vecinos en el distrito de Belo-sur-Tsiribihina. Ve solo con un operador reconocido, de día, en convoy y en la estación seca. La víspera, pregunta al operador y a la gendarmería si el camino es seguro y si hay escolta. Si hay dudas, no vayas. Si te asaltan, no te resistas. Evita bajar el río Tsiribihina en barco: el Reino Unido informa de robos armados a bordo.
+- fr, antigo: Ne prenez la piste qu’en saison sèche et avec un chauffeur expérimenté.
+- fr, novo: Il y a des attaques à main armée sur cette piste. Le 11 novembre 2025, à 8 h du matin, des bandits ont arrêté un convoi de cinq 4×4 de touristes près de Bekopaka et blessé un chauffeur. Début décembre 2026, des raids de voleurs de bétail ont tué des habitants dans le district de Belo-sur-Tsiribihina. Partez seulement avec une agence reconnue, de jour, en convoi et en saison sèche. La veille, demandez à l’agence et à la gendarmerie si la piste est sûre et s’il y a une escorte. Au moindre doute, renoncez. En cas d’attaque, ne résistez pas. Évitez la descente du fleuve Tsiribihina en bateau : le Royaume-Uni signale des vols à main armée à bord.
+- Fonte: https://newsmada.com/?p=157121 (assalto de 11/11/2025); https://newsmada.com/2026/12/02/belo-sur-tsiribihina-les-raids-de-dahalo-sintensifient/ (02/12/2026); https://gov.uk/foreign-travel-advice/madagascar/regional-risks; https://www.gov.uk/foreign-travel-advice/madagascar/safety-and-security (rio Tsiribihina, comboio), lida em 24/12/2026
+
+### Troca 2 (GRAVE): hoje é estação de chuva; novembro já é risco; ciclone
+- Onde: Quando ir
+- pt, antigo: A melhor época é de maio a novembro, na estação seca, quando a estrada de terra é transitável.
+- pt, novo: A melhor época é de junho a outubro, na estação seca. Maio e novembro dependem da chuva do ano. No começo de novembro de 2026, cerca de 30 carros ficaram presos pela água em Bekopaka, e em 2022 o parque fechou em 16 de novembro. A temporada turística termina por volta de 15 de novembro.
+- en, antigo: The best time is May to November, in the dry season, when the dirt road is passable.
+- en, novo: The best time is June to October, in the dry season. May and November depend on that year’s rain. In early November 2026 about 30 vehicles were trapped by water at Bekopaka, and in 2022 the park closed on 16 November. The tourist season ends around 15 November.
+- es, antigo: La mejor época es de mayo a noviembre, en la estación seca, cuando el camino de tierra es transitable.
+- es, novo: La mejor época es de junio a octubre, en la estación seca. Mayo y noviembre dependen de la lluvia del año. A principios de noviembre de 2026, unos 30 vehículos quedaron atrapados por el agua en Bekopaka, y en 2022 el parque cerró el 16 de noviembre. La temporada turística termina hacia el 15 de noviembre.
+- fr, antigo: La meilleure période va de mai à novembre, en saison sèche, quand la piste est praticable.
+- fr, novo: La meilleure période va de juin à octobre, en saison sèche. Mai et novembre dépendent des pluies de l’année. Début novembre 2026, une trentaine de véhicules ont été bloqués par l’eau à Bekopaka, et en 2022 le parc a fermé le 16 novembre. La saison touristique se termine vers le 15 novembre.
+- Fonte: https://www.lexpress.mg/2026/11/tsingy-de-bemaraha-des-touristes.html (novembro de 2026); https://newsmada.com/?p=3840 (17/11/2022), lida em 24/12/2026
+
+### Troca 3 (GRAVE): não ir na chuva: estrada cortada e ciclone
+- Onde: Quando ir
+- pt, antigo: De dezembro a março, as chuvas cortam a estrada e partes do parque costumam fechar.
+- pt, novo: Não vá de dezembro a abril: as chuvas cortam a estrada, o parque costuma fechar e você pode ficar preso longe de um hospital. A temporada de ciclones vai de novembro a abril. Confirme com a Madagascar National Parks a data de reabertura antes de pagar.
+- en, antigo: From December to March the rains cut the road and parts of the park usually close.
+- en, novo: Do not go from December to April: the rains cut the road, the park usually closes and you could be stranded far from a hospital. The cyclone season runs from November to April. Check the reopening date with Madagascar National Parks before you pay.
+- es, antigo: De diciembre a marzo las lluvias cortan el camino y partes del parque suelen cerrar.
+- es, novo: No vayas de diciembre a abril: las lluvias cortan el camino, el parque suele cerrar y puedes quedar atrapado lejos de un hospital. La temporada de ciclones va de noviembre a abril. Confirma la fecha de reapertura con Madagascar National Parks antes de pagar.
+- fr, antigo: De décembre à mars, les pluies coupent la piste et une partie du parc ferme en général.
+- fr, novo: N’y allez pas de décembre à avril : les pluies coupent la piste, le parc ferme en général et vous pourriez rester bloqué loin d’un hôpital. La saison des cyclones va de novembre à avril. Vérifiez la date de réouverture auprès de Madagascar National Parks avant de payer.
+- Fonte: https://www.gov.uk/foreign-travel-advice/madagascar/safety-and-security (estradas secundárias de dezembro a abril; ciclones de novembro a abril), lida em 24/12/2026
+
+### Troca 4 (GRAVE): malária, peste e hospital longe
+- Onde: Segurança
+- pt, antigo: A malária existe na região: fale com um médico sobre prevenção.
+- pt, novo: Há malária na região: consulte um médico umas 8 semanas antes sobre o remédio preventivo e use repelente. De setembro a abril há casos de peste no país, sobretudo nas terras altas do centro: não toque em ratos e evite quem tosse. Febre, caroço dolorido ou tosse com sangue é urgência: procure um médico no mesmo dia, porque a peste se trata com antibiótico. Em Bekopaka não conte com hospital. Mesmo a capital só faz operações simples: tenha seguro com remoção aérea. Não beba água da torneira.
+- en, antigo: Malaria is present in the region: talk to a doctor about prevention.
+- en, novo: There is malaria in the region: see a doctor about 8 weeks ahead about preventive tablets and use repellent. From September to April there are plague cases in the country, mostly in the central highlands: do not touch rats and keep away from people who are coughing. Fever, a painful lump or coughing blood is urgent: see a doctor the same day, because plague is treated with antibiotics. Do not count on a hospital in Bekopaka. Even the capital handles only simple surgery: have insurance with air evacuation. Do not drink tap water.
+- es, antigo: Hay malaria en la región: hable con un médico sobre prevención.
+- es, novo: Hay malaria en la región: consulta a un médico unas 8 semanas antes sobre las pastillas preventivas y usa repelente. De septiembre a abril hay casos de peste en el país, sobre todo en las tierras altas del centro: no toques ratas y aléjate de quien tose. Fiebre, un bulto doloroso o tos con sangre es una urgencia: ve al médico el mismo día, porque la peste se trata con antibióticos. En Bekopaka no cuentes con un hospital. Incluso la capital solo hace operaciones sencillas: ten un seguro con evacuación aérea. No bebas agua del grifo.
+- fr, antigo: Le paludisme est présent dans la région : parlez de prévention à un médecin.
+- fr, novo: Il y a du paludisme dans la région : consultez un médecin environ 8 semaines avant pour le traitement préventif et utilisez un répulsif. De septembre à avril, il y a des cas de peste dans le pays, surtout sur les hautes terres du centre : ne touchez pas les rats et éloignez-vous des personnes qui toussent. Fièvre, ganglion douloureux ou toux avec du sang : c’est une urgence, consultez le jour même, car la peste se soigne avec des antibiotiques. Ne comptez pas sur un hôpital à Bekopaka. Même la capitale ne fait que des opérations simples : ayez une assurance avec évacuation aérienne. Ne buvez pas l’eau du robinet.
+- Fonte: https://www.gov.uk/foreign-travel-advice/madagascar/health; https://fr.allafrica.com/stories/202611090643.html (L’Express de Madagascar, novembro de 2026: temporada de setembro a abril). Sintomas e antibiótico: conhecimento médico geral (OMS), lida em 24/12/2026
+
+### Troca 5 (GRAVE): aviso oficial, política, entrada e emergência
+- Onde: Segurança
+- pt, antigo: Antes de viajar, confira os avisos oficiais de viagem do seu país para Madagascar.
+- pt, novo: Os Estados Unidos põem Madagascar no nível 2, cautela maior, por crime, distúrbios e saúde (5 de dezembro de 2025). O nível 3, reconsidere, vale para a região de Menabe ao sul de Morondava e para a estrada de Tsiroanomandidy a Maintirano: não use essas rotas. O Reino Unido pede operadora reconhecida nesta parte do oeste, por assaltos na estrada (16 de novembro de 2026). Em outubro de 2025, depois de protestos, um governo de transição tomou posse com os militares. Fique longe de protestos. Até 15 dias os britânicos entram sem visto e pagam 10 euros; de outros países, consulte a embaixada. Quem vem de país com risco de febre amarela, como o Brasil, precisa do certificado. Emergência: polícia 117, gendarmaria 119, ambulância 124. Confira as duas páginas antes de ir.
+- en, antigo: Before travelling, check your country’s official travel advice for Madagascar.
+- en, novo: The United States puts Madagascar at level 2, increased caution, because of crime, unrest and health (5 December 2025). Level 3, reconsider travel, covers the Menabe region south of Morondava and the road from Tsiroanomandidy to Maintirano: do not use those routes. The United Kingdom advises using a recognised operator in this part of the west because of highway robbery (16 November 2026). In October 2025, after protests, a transitional government took office with the military. Stay away from protests. British visitors enter without a visa for up to 15 days and pay 10 euros; from other countries, ask the embassy. Travellers from countries with yellow fever risk, such as Brazil, need the certificate. Emergency numbers: police 117, gendarmerie 119, ambulance 124. Check both pages before you go.
+- es, antigo: Antes de viajar, consulte los avisos oficiales de viaje de su país para Madagascar.
+- es, novo: Estados Unidos pone a Madagascar en el nivel 2, mayor precaución, por delincuencia, disturbios y salud (5 de diciembre de 2025). El nivel 3, reconsidera el viaje, vale para la región de Menabe al sur de Morondava y para la carretera de Tsiroanomandidy a Maintirano: no uses esas rutas. El Reino Unido pide ir con un operador reconocido en esta parte del oeste, por asaltos en la carretera (16 de noviembre de 2026). En octubre de 2025, tras las protestas, asumió un gobierno de transición con los militares. Aléjate de las protestas. Los británicos entran sin visado hasta 15 días y pagan 10 euros; desde otros países, consulta a la embajada. Quien viene de un país con riesgo de fiebre amarilla, como Brasil, necesita el certificado. Emergencias: policía 117, gendarmería 119, ambulancia 124. Revisa las dos páginas antes de ir.
+- fr, antigo: Avant de partir, consultez les conseils officiels aux voyageurs de votre pays pour Madagascar.
+- fr, novo: Les États-Unis placent Madagascar au niveau 2, prudence accrue, à cause de la criminalité, des troubles et de la santé (5 décembre 2025). Le niveau 3, reconsidérez votre voyage, vise la région du Menabe au sud de Morondava et la route de Tsiroanomandidy à Maintirano : n’empruntez pas ces itinéraires. Le Royaume-Uni demande de passer par une agence reconnue dans cette partie de l’ouest, à cause des attaques sur la route (16 novembre 2026). En octobre 2025, après des manifestations, un gouvernement de transition a pris le pouvoir avec les militaires. Évitez les manifestations. Les Britanniques entrent sans visa jusqu’à 15 jours et paient 10 euros ; pour les autres pays, demandez à l’ambassade. Les voyageurs venant d’un pays à risque de fièvre jaune, comme le Brésil, doivent avoir le certificat. Urgences : police 117, gendarmerie 119, ambulance 124. Consultez les deux pages avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/madagascar.html; https://www.gov.uk/foreign-travel-advice/madagascar; .../regional-risks; .../entry-requirements; governo militar: https://www.amnesty.org/fr/latest/campaigns/2026/11/a-year-after-the-military-coup-authoritarian-practices-dash-gen-z-aspirations-for-a-new-madagascar/ (título); números: paises-2.json, lida em 24/12/2026
+
+### Troca 6 (leve): barra de meses e quadro “Época”
+- Onde: quadro de fatos
+- pt, antigo: maio a novembro
+- pt, novo: junho a outubro; maio e novembro conforme a chuva
+- en, antigo: May to November
+- en, novo: June to October; May and November depending on the rain
+- es, antigo: mayo a noviembre
+- es, novo: junio a octubre; mayo y noviembre según la lluvia
+- fr, antigo: mai à novembre
+- fr, novo: juin à octobre ; mai et novembre selon les pluies
+- Fonte: as mesmas da Troca 2. Mudar também a cor de maio e novembro na barra de meses para “possível”, e abril para “chuva”, lida em 24/12/2026
+
+**Conferido e certo:**
+- Guia obrigatório por circuito, cadeirinha e mosquetão: coerentes.
+- 1990, primeiro Patrimônio Mundial do país; ampliação de 2023.
+- Entrada: em novembro de 2026 a MNP suspendeu o aumento; 65.000 ariary para estrangeiros em geral, sem confirmar Bemaraha. O guia não dá valor.
+- Números iguais nas 4 línguas.
+
+**Não confirmado:**
+- Se o parque está fechado hoje e quando reabre em 2027: nenhum anúncio oficial achado. O texto novo diz para confirmar.
+- Se há escolta da gendarmaria: a imprensa fala em mais vigilância depois do assalto, sem detalhe.
+- Visto de brasileiros: não conferido.
+- Ordem da eleição presidencial de 2027: a imprensa fala em pré-campanha; pode haver protestos.
 
 ---
 
