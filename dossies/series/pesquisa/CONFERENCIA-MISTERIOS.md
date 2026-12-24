@@ -9,3 +9,8 @@
 - Bate com National Geographic, NBC, NPR e Live Science. Sem resultado público de DNA na busca de hoje. Escrever "atribuídos a Irvine".
 - Falta no texto do ChatGPT: os restos ficaram com a China Tibet Mountaineering Association (nota da National Geographic, Business Wire).
 - Livro The Everest Mystery (8/2026): não conferido por nós.
+## Caso 4, Manuscrito 512, recebido 23/12/2026 23h52: APROVADO como pesquisa
+- Achado do documento: usar 1839, Manuel Ferreira Lagos (Langer, SciELO, conferido). A data de 1838 é a versão minoritária.
+- Fim das buscas de Benigno: 1846 (apoio retirado) e 1849 (encerradas, outro artigo na Redalyc). Dizer as duas coisas.
+- FALTOU: Richard Burton (Explorations of the Highlands of the Brazil, 1869), com a primeira tradução para o inglês, atribuída a Isabel Burton (Colavito); e Euclides da Cunha, que em Os sertões chama o caso de lenda (Redalyc). Acrescentar.
+- Ligar a Fawcett. Fotos: 10 páginas do manuscrito no Commons, domínio público. Conferir a licença ao processar.
