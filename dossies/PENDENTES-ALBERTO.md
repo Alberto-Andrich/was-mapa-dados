@@ -304,3 +304,8 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - Subtítulo "Quem tem razão?". EN The Court of History / Who's Right?; ES El Tribunal de la Historia / ¿Quién tiene razón?; FR Le Tribunal de l’Histoire / Qui a raison ?
 - 6 casos em preparo em ferramentas/tribunal/; lista de 40 para ele escolher. Mostrar UM caso inteiro a ele antes de publicar a série. Leitura final por quem não escreveu.
 - REGRA DA SÉRIE (Alberto, 17h09): "O julgamento continua. A WAS não está aqui para julgar ninguém, está aqui para reportar os fatos e a verdade, e apresentar as versões com base no direito de cada lado em tentar provar a verdade na qual acredita." Texto de abertura proposto a ele às 17h20.
+
+## TEASER: NÚMEROS REDONDOS (Alberto, 24/12/2026, 17h17) — REGRA
+- Mostrar só ordens de grandeza com "+": 100+, 200+, 300+, 500+, 1000+. Nada de 270+ ou 520+. A conta real continua por trás. Destinos viram 500+ em 501; exploradores, 300+ em 301. Idiomas: nomes escritos embaixo. Teaser 3.1.8.
+- Burocracia de viagem: chegar a 201 (hoje 199) com territórios de regra própria; texto "países e territórios".
+## REGRA (17h18): quando ele escreve no meio de um trabalho, responder e CONTINUAR automaticamente o que estava sendo feito, sem esperar ordem. Entra em todo prompt.
