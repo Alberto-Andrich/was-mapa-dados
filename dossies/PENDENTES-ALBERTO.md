@@ -258,4 +258,9 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 
 ## IDEIA: EXPLORADORES NO MAPA (Alberto, 24/12/2026, 13h39)
 - Ícone de pessoa na cidade natal de cada explorador, no Mapa da aventura; clique abre o card dele. Perguntou o que acho: resposta a favor, com cuidados (nascimento incerto dito no card; camada que liga e desliga; entra nos círculos). Aguarda o sim.
-- Ele autorizou? AINDA NÃO: esperar a resposta.
+- AUTORIZADO às 13h41: "pode implementar". Regras dele:
+  - o card do explorador TEM de dizer o local de nascimento;
+  - explorador novo entra no mapa sozinho;
+  - seção Exploradores: a página principal com mapa de TODOS, separados por cor; cada categoria (polos, oceanos, sertão etc.) com mapa só dos seus.
+- Ordem: círculos para tudo (v96) > camada de exploradores (v97) > mapas nas páginas de exploradores. Dados: ferramentas/mapa-exploradores/.
+- Nada muda para a Conta 2: o lugar de nascimento dos perfis novos entra em nascimentos.json ao aplicar cada lote.
