@@ -2,7 +2,7 @@
 # Foto: "Louis XVI et La Pérouse.jpg", quadro de Nicolas-André Monsiau, 1817, Palácio de Versalhes, domínio público, 3172 x 2400.
 # Página do Commons lida pelo índice da busca (a abertura direta falhou). A imagem não foi vista: olhar antes de publicar e ajustar o alt.
 D={
-'slug':'la-perouse-vanikoro-survivors','id':'PENDENTE','selo':'aberto',
+'slug':'la-perouse-vanikoro-survivors','id':'6b2cfc270798be12ee787d92','selo':'aberto',
 'nome':{'pt':'La Pérouse: o que houve com os sobreviventes de Vanikoro?','en':'La Pérouse: What Became of the Vanikoro Survivors?','es':'La Pérouse: ¿qué fue de los supervivientes de Vanikoro?','fr':'La Pérouse : que sont devenus les survivants de Vanikoro ?'},
 'onde':{'pt':'Vanikoro, Ilhas Salomão','en':'Vanikoro, Solomon Islands','es':'Vanikoro, Islas Salomón','fr':'Vanikoro, îles Salomon'},
 'quando':{'pt':'1788','en':'1788','es':'1788','fr':'1788'},
@@ -16,7 +16,7 @@ D={
 'en':'What the people of Vanikoro tell, what the digs confirmed and what is still unknown about La Pérouse’s men, lost in 1788.',
 'es':'Qué cuentan los habitantes de Vanikoro, qué confirmó la excavación y qué falta saber de los hombres de La Pérouse, perdidos en 1788.',
 'fr':'Ce que racontent les habitants de Vanikoro, ce que les fouilles ont confirmé et ce que l’on ignore des hommes de La Pérouse.'},
-'foto':{'chave':'PENDENTE','arquivo':'Louis XVI et La Pérouse.jpg',
+'foto':{'chave':'Louis_XVI_et_La_P_rouse-9b792046','arquivo':'Louis XVI et La Pérouse.jpg',
 'alt':{'pt':'Quadro de Nicolas-André Monsiau, de 1817: Luís XVI dá instruções a La Pérouse em 29 de junho de 1785','en':'Painting by Nicolas-André Monsiau, 1817: Louis XVI giving his instructions to La Pérouse on 29 June 1785','es':'Cuadro de Nicolas-André Monsiau, de 1817: Luis XVI da instrucciones a La Pérouse el 29 de junio de 1785','fr':'Tableau de Nicolas-André Monsiau, 1817 : Louis XVI donne ses instructions à La Pérouse le 29 juin 1785'},
 'leg':{'pt':'Luís XVI e La Pérouse, um mês antes da partida. Quadro de Nicolas-André Monsiau, 1817, Palácio de Versalhes, domínio público, via','en':'Louis XVI and La Pérouse, a month before departure. Painting by Nicolas-André Monsiau, 1817, Palace of Versailles, public domain, via','es':'Luis XVI y La Pérouse, un mes antes de la partida. Cuadro de Nicolas-André Monsiau, 1817, Palacio de Versalles, dominio público, vía','fr':'Louis XVI et La Pérouse, un mois avant le départ. Tableau de Nicolas-André Monsiau, 1817, château de Versailles, domaine public, via'}},
 'lead':{
@@ -28,7 +28,7 @@ D={
 'pt':[
 ('h','O que se sabe'),
 ('p','A expedição saiu de Brest em 1785, com duas fragatas, a Boussole e a Astrolabe, e uns 220 homens. Deixou a Austrália em 10 de março de 1788 e não foi mais vista. As duas bateram nos recifes de Vanikoro, provavelmente numa tempestade, em maio ou junho.'),
-('p','Foram os ilhéus que guardaram a notícia. Em 1826, em Tikopia, mostraram objetos franceses ao capitão irlandês Peter Dillon. Ele chegou a Vanikoro em 1827. <a href="/explorers/jules-dumont-durville" class="dw-link">Dumont d’Urville</a> foi em 1828 e ergueu um monumento.'),
+('p','Foram os ilhéus que guardaram a notícia. Em 1826, em Tikopia, o capitão irlandês Peter Dillon viu objetos franceses que vinham de Vanikoro. Ele chegou a Vanikoro em 1827. <a href="/explorers/jules-dumont-durville" class="dw-link">Dumont d’Urville</a> foi em 1828 e ergueu um monumento.'),
 ('p','Em 1999, a equipe do arqueólogo Jean-Christophe Galipaud achou o acampamento onde os relatos diziam: em Paiu. Havia moedas, instrumentos, porcelana chinesa. Em 2005, instrumentos científicos permitiram dizer qual destroço era de qual navio.'),
 ('h','O que contam em Vanikoro'),
 ('p','O linguista Alexandre François gravou, em 2005, cerca de doze relatos em quatro línguas da ilha. Uma delas, o lovono, tinha então cinco falantes. Todos dizem que houve gente viva em terra.'),
@@ -46,7 +46,7 @@ D={
 'en':[
 ('h','What is known'),
 ('p','The expedition left Brest in 1785 with two frigates, the Boussole and the Astrolabe, and some 220 men. It sailed from Australia on 10 March 1788 and was not seen again. Both ships struck the reefs of Vanikoro, probably in a storm, in May or June.'),
-('p','It was the islanders who kept the news alive. In 1826, on Tikopia, they showed French objects to the Irish captain Peter Dillon. He reached Vanikoro in 1827. <a href="/explorers/jules-dumont-durville" class="dw-link">Dumont d’Urville</a> came in 1828 and put up a monument.'),
+('p','It was the islanders who kept the news alive. In 1826, on Tikopia, the Irish captain Peter Dillon saw French objects that had come from Vanikoro. He reached Vanikoro in 1827. <a href="/explorers/jules-dumont-durville" class="dw-link">Dumont d’Urville</a> came in 1828 and put up a monument.'),
 ('p','In 1999 the team of the archaeologist Jean-Christophe Galipaud found the camp where the stories said it was: at Paiu. There were coins, instruments, Chinese porcelain. In 2005 scientific instruments showed which wreck was which ship.'),
 ('h','What people tell on Vanikoro'),
 ('p','In 2005 the linguist Alexandre François recorded about a dozen accounts in four languages of the island. One of them, Lovono, had five speakers at the time. All agree that there were people alive on shore.'),
@@ -64,7 +64,7 @@ D={
 'es':[
 ('h','Qué se sabe'),
 ('p','La expedición salió de Brest en 1785 con dos fragatas, la Boussole y la Astrolabe, y unos 220 hombres. Dejó Australia el 10 de marzo de 1788 y no se la volvió a ver. Las dos chocaron con los arrecifes de Vanikoro, probablemente en una tormenta, en mayo o junio.'),
-('p','Fueron los isleños quienes guardaron la noticia. En 1826, en Tikopia, enseñaron objetos franceses al capitán irlandés Peter Dillon. Él llegó a Vanikoro en 1827. <a href="/explorers/jules-dumont-durville" class="dw-link">Dumont d’Urville</a> fue en 1828 y levantó un monumento.'),
+('p','Fueron los isleños quienes guardaron la noticia. En 1826, en Tikopia, el capitán irlandés Peter Dillon vio objetos franceses que venían de Vanikoro. Él llegó a Vanikoro en 1827. <a href="/explorers/jules-dumont-durville" class="dw-link">Dumont d’Urville</a> fue en 1828 y levantó un monumento.'),
 ('p','En 1999, el equipo del arqueólogo Jean-Christophe Galipaud halló el campamento donde decían los relatos: en Paiu. Había monedas, instrumentos, porcelana china. En 2005, unos instrumentos científicos permitieron saber qué pecio era de cada barco.'),
 ('h','Qué cuentan en Vanikoro'),
 ('p','El lingüista Alexandre François grabó en 2005 una docena de relatos en cuatro lenguas de la isla. Una de ellas, el lovono, tenía entonces cinco hablantes. Todos dicen que hubo gente viva en tierra.'),
@@ -82,7 +82,7 @@ D={
 'fr':[
 ('h','Ce que l’on sait'),
 ('p','L’expédition quitta Brest en 1785 avec deux frégates, la Boussole et l’Astrolabe, et quelque 220 hommes. Elle partit d’Australie le 10 mars 1788 et on ne la revit plus. Les deux navires heurtèrent les récifs de Vanikoro, sans doute dans une tempête, en mai ou en juin.'),
-('p','Ce sont les insulaires qui ont gardé la nouvelle. En 1826, à Tikopia, ils montrèrent des objets français au capitaine irlandais Peter Dillon. Il atteignit Vanikoro en 1827. <a href="/explorers/jules-dumont-durville" class="dw-link">Dumont d’Urville</a> y vint en 1828 et dressa un monument.'),
+('p','Ce sont les insulaires qui ont gardé la nouvelle. En 1826, à Tikopia, le capitaine irlandais Peter Dillon vit des objets français venus de Vanikoro. Il atteignit Vanikoro en 1827. <a href="/explorers/jules-dumont-durville" class="dw-link">Dumont d’Urville</a> y vint en 1828 et dressa un monument.'),
 ('p','En 1999, l’équipe de l’archéologue Jean-Christophe Galipaud trouva le camp là où les récits le plaçaient : à Paiu. Il y avait des pièces de monnaie, des instruments, de la porcelaine chinoise. En 2005, des instruments scientifiques ont permis de dire quelle épave était celle de quel navire.'),
 ('h','Ce que l’on raconte à Vanikoro'),
 ('p','Le linguiste Alexandre François a enregistré en 2005 une douzaine de récits dans quatre langues de l’île. L’une d’elles, le lovono, comptait alors cinq locuteurs. Tous disent qu’il y eut des vivants à terre.'),

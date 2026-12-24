@@ -3,7 +3,7 @@
 # Página do Commons lida pelo índice da busca (a abertura direta falhou). A imagem não foi vista: olhar antes de publicar e ajustar o alt.
 # Melhor opção, se tiver 1200 px ou mais (tamanho não confirmado): "Latham 47 Roald Amundsen 1928.jpg", Anders Beer Wilse, Tromsø, 18/6/1928. Trocar também alt e leg.
 D={
-'slug':'amundsen-latham-47-1928','id':'PENDENTE','selo':'aberto',
+'slug':'amundsen-latham-47-1928','id':'6b2cfc270798be12ee787d8d','selo':'aberto',
 'nome':{'pt':'Amundsen e os seis do Latham 47','en':'Amundsen and the Six of the Latham 47','es':'Amundsen y los seis del Latham 47','fr':'Amundsen et les six du Latham 47'},
 'onde':{'pt':'Mar de Barents','en':'Barents Sea','es':'Mar de Barents','fr':'Mer de Barents'},
 'quando':{'pt':'18 de junho de 1928','en':'18 June 1928','es':'18 de junio de 1928','fr':'18 juin 1928'},
@@ -17,7 +17,7 @@ D={
 'en':'The six names, the last radio signal, the tank with a wooden plug and the 2009 search: what is known about Amundsen’s flying boat.',
 'es':'Los seis nombres, la última señal de radio, el depósito con un tapón de madera y la búsqueda de 2009: qué se sabe del hidroavión.',
 'fr':'Les six noms, le dernier signal radio, le réservoir au bouchon de bois et la recherche de 2009 : ce que l’on sait de l’hydravion.'},
-'foto':{'chave':'PENDENTE','arquivo':'Phytoplankton Bloom in the Barents Sea (MODIS 2020-08-23).jpg',
+'foto':{'chave':'Phytoplankton_Bloom_in_the_Barents_Sea__MODIS_2020-08-23_-ae2245bd','arquivo':'Phytoplankton Bloom in the Barents Sea (MODIS 2020-08-23).jpg',
 'alt':{'pt':'Imagem de satélite do mar de Barents em agosto de 2020, com manchas azul-turquesa de fitoplâncton na água','en':'Satellite image of the Barents Sea in August 2020, with turquoise swirls of phytoplankton in the water','es':'Imagen de satélite del mar de Barents en agosto de 2020, con manchas turquesa de fitoplancton en el agua','fr':'Image satellite de la mer de Barents en août 2020, avec des volutes turquoise de phytoplancton dans l’eau'},
 'leg':{'pt':'O mar de Barents, onde o Latham sumiu, visto por satélite em agosto de 2020. Foto: MODIS Land Rapid Response Team, NASA GSFC, domínio público, via','en':'The Barents Sea, where the Latham was lost, seen by satellite in August 2020. Photo: MODIS Land Rapid Response Team, NASA GSFC, public domain, via','es':'El mar de Barents, donde se perdió el Latham, visto por satélite en agosto de 2020. Foto: MODIS Land Rapid Response Team, NASA GSFC, dominio público, vía','fr':'La mer de Barents, où le Latham a disparu, vue par satellite en août 2020. Photo : MODIS Land Rapid Response Team, NASA GSFC, domaine public, via'}},
 'lead':{

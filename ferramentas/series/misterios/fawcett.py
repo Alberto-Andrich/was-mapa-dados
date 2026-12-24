@@ -32,7 +32,7 @@ D={
 ('p','Fawcett tinha 57 anos e procurava uma cidade antiga que chamava de “Z”. O grupo saiu de Cuiabá em abril. A carta vinha do Campo do Cavalo Morto, onde um cavalo dele morrera em 1920. Raleigh estava com a perna enfaixada e não quis voltar.'),
 ('p','A carta dá a posição: 11°43′ sul, 54°35′ oeste. Um despacho para os jornais traz 13°43′. São mais de 200 quilômetros de diferença. Pode ser erro. Os <a href="/explorers/villas-boas-brothers" class="dw-link">irmãos Villas-Bôas</a> achavam que era pista falsa, para despistar quem o seguisse.'),
 ('h','O que os kalapalo contam'),
-('p','Em 1931, o etnólogo Vincenzo Petrullo ouviu os kalapalo. Três brancos chegaram à aldeia. Os dois jovens estavam doentes, com feridas de picadas. Os kalapalo deram comida, avisaram do perigo e os levaram de canoa pelo rio Culuene. Por cinco dias viram a fumaça do acampamento, a leste. Depois, nada. Foram procurar e só acharam restos dos pousos.'),
+('p','Em 1931, o etnólogo Vincenzo Petrullo ouviu os kalapalo. Três brancos chegaram à aldeia. Os dois jovens estavam doentes, com feridas de picadas. Os kalapalo deram comida, avisaram do perigo e os atravessaram de canoa para o outro lado do rio Culuene. Por cinco dias viram a fumaça do acampamento, a leste. Depois, nada. Foram procurar e só acharam restos dos pousos.'),
 ('p','Décadas mais tarde, a antropóloga Ellen Basso gravou e traduziu um relato parecido. Em 2005, o jornalista David Grann ouviu o mesmo do chefe Vajuvi: seu povo não matou os ingleses.'),
 ('h','Os ossos de 1951'),
 ('p','Em abril de 1951, Orlando Villas-Bôas anunciou que os kalapalo tinham admitido as mortes e mostrado a cova. Os ossos foram a Londres. Três especialistas os examinaram para o Royal Anthropological Institute. A conclusão: não eram de Fawcett. O esqueleto media cerca de 1,67 metro; ele tinha 1,86. Brian, o filho mais novo, aceitou o laudo. Vajuvi disse a Grann que eram os ossos do avô dele.'),
@@ -47,7 +47,7 @@ D={
 ('p','Os construtores eram outros. Com os kuikuro, o arqueólogo Michael Heckenberger mapeou no Alto Xingu 28 povoados antigos, com praças, valas e estradas largas. Kuhikugu era o centro de um dos conjuntos. É obra dos antepassados dos povos que vivem ali hoje. Fawcett, escreveu Heckenberger, estava no lugar certo, atrás da coisa errada: cidades de pedra.'),
 ('h','O que resolveria'),
 ('l',['Restos humanos com DNA comparado ao da família.','Um objeto que comprovadamente estava com eles em 1925.','Os diários e mapas da última viagem.']),
-('p','A terra é dos povos do Xingu, e só se entra com licença deles. Para saber mais do homem, leia o perfil de <a href="/explorers/percy-fawcett" class="dw-link">Percy Fawcett</a>.')],
+('p','A terra é dos povos do Xingu, e só se entra com licença deles e autorização da Funai, o órgão indigenista do governo. Para saber mais do homem, leia o perfil de <a href="/explorers/percy-fawcett" class="dw-link">Percy Fawcett</a>.')],
 'en':[
 ('h','What is known'),
 ('p','Fawcett was 57 and was looking for an ancient city he called “Z”. The party left Cuiabá in April. The letter came from Dead Horse Camp, where a horse of his had died in 1920. Raleigh had a bandaged leg and refused to turn back.'),
@@ -68,7 +68,7 @@ D={
 ('p','The builders were other people. Working with the Kuikuro, the archaeologist Michael Heckenberger mapped 28 ancient settlements in the Upper Xingu, with plazas, ditches and wide roads. Kuhikugu was the centre of one cluster. It is the work of the ancestors of the peoples who live there now. Fawcett, Heckenberger wrote, was in the right place but after the wrong thing: cities of stone.'),
 ('h','What would solve it'),
 ('l',['Human remains with DNA matched to the family.','An object proven to have been with them in 1925.','The diaries and maps of the last journey.']),
-('p','The land belongs to the Xingu peoples, and visitors need their permission. For more on the man, read our profile of <a href="/explorers/percy-fawcett" class="dw-link">Percy Fawcett</a>.')],
+('p','The land belongs to the Xingu peoples, and visitors need their permission and authorisation from Funai, Brazil’s Indigenous affairs agency. For more on the man, read our profile of <a href="/explorers/percy-fawcett" class="dw-link">Percy Fawcett</a>.')],
 'es':[
 ('h','Qué se sabe'),
 ('p','Fawcett tenía 57 años y buscaba una ciudad antigua que llamaba “Z”. El grupo salió de Cuiabá en abril. La carta venía del Campamento del Caballo Muerto, donde había muerto un caballo suyo en 1920. Raleigh llevaba una pierna vendada y no quiso volver.'),
@@ -89,7 +89,7 @@ D={
 ('p','Los constructores eran otros. Con los kuikuro, el arqueólogo Michael Heckenberger cartografió en el Alto Xingú 28 poblados antiguos, con plazas, fosos y caminos anchos. Kuhikugu era el centro de uno de los conjuntos. Es obra de los antepasados de los pueblos que viven allí hoy. Fawcett, escribió Heckenberger, estaba en el lugar correcto, pero tras lo equivocado: ciudades de piedra.'),
 ('h','Qué lo resolvería'),
 ('l',['Restos humanos con ADN comparado con el de la familia.','Un objeto que se pruebe que llevaban en 1925.','Los diarios y mapas del último viaje.']),
-('p','La tierra es de los pueblos del Xingú, y solo se entra con su permiso. Si quieres saber más del hombre, lee el perfil de <a href="/explorers/percy-fawcett" class="dw-link">Percy Fawcett</a>.')],
+('p','La tierra es de los pueblos del Xingú, y solo se entra con su permiso y con autorización de la Funai, el organismo indigenista de Brasil. Si quieres saber más del hombre, lee el perfil de <a href="/explorers/percy-fawcett" class="dw-link">Percy Fawcett</a>.')],
 'fr':[
 ('h','Ce que l’on sait'),
 ('p','Fawcett avait 57 ans et cherchait une cité ancienne qu’il appelait « Z ». Le groupe quitta Cuiabá en avril. La lettre venait du camp du Cheval mort, où un de ses chevaux était mort en 1920. Raleigh avait la jambe bandée et refusa de rentrer.'),
@@ -110,5 +110,5 @@ D={
 ('p','Les bâtisseurs étaient d’autres gens. Avec les Kuikuro, l’archéologue Michael Heckenberger a cartographié dans le Haut-Xingu 28 sites habités anciens, avec des places, des fossés et de larges routes. Kuhikugu était le centre d’un des ensembles. C’est l’œuvre des ancêtres des peuples qui y vivent aujourd’hui. Fawcett, écrit Heckenberger, était au bon endroit, mais cherchait la mauvaise chose : des cités de pierre.'),
 ('h','Ce qui résoudrait l’affaire'),
 ('l',['Des restes humains dont l’ADN correspondrait à celui de la famille.','Un objet dont on prouverait qu’ils l’avaient en 1925.','Les carnets et les cartes du dernier voyage.']),
-('p','La terre est celle des peuples du Xingu, et l’on n’y entre qu’avec leur accord. Pour en savoir plus sur l’homme, lisez le portrait de <a href="/explorers/percy-fawcett" class="dw-link">Percy Fawcett</a>.')]},
+('p','La terre est celle des peuples du Xingu, et l’on n’y entre qu’avec leur accord et l’autorisation de la Funai, l’organisme brésilien chargé des affaires autochtones. Pour en savoir plus sur l’homme, lisez le portrait de <a href="/explorers/percy-fawcett" class="dw-link">Percy Fawcett</a>.')]},
 'fontes':[('Royal Anthropological Institute, Fawcett Papers (A69)','https://therai.org.uk/archives-and-manuscripts/archive-contents/fawcett-papers-a69/'),('Deborah Lavorato Leme, USP (2023)','https://www.teses.usp.br/teses/disponiveis/8/8138/tde-10102023-111008/publico/2023_DeborahLavoratoLeme_VCorr.pdf'),('Penn Museum, Expedition 59-2 (2017)','https://penn.museum/documents/publications/expedition/59-2/lost-explorer-59-2.pdf'),('Heckenberger et al., Science (2008)','https://repositorio.museu-goeldi.br/bitstreams/21b88114-dfbf-4924-b4ab-0a397846c00c/download'),('Michael Heckenberger, Scientific American','https://www.scientificamerican.com/article/lost-cities-of-the-amazon/'),('John Hemming, The Spectator (2017)','https://spectator.com/article/lost-city-of-fantasy/'),('Time (16/4/1951)','https://content.time.com/time/subscriber/article/0,33009,814702-1,00.html'),('David Grann, The New Yorker (2005)','https://www.newyorker.com/magazine/2005/09/19/the-lost-city-of-z'),('David Grann, History News Network','https://www.historynewsnetwork.org/article/the-journalist-as-historian-a-case-study'),('National Geographic (2024)','https://www.nationalgeographic.com/history/article/percy-fawcett-search-lost-city-of-z')]}
