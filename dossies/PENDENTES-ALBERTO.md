@@ -201,8 +201,8 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 ## CONTA 2: SEGUNDA LEITURA COMPLETA (24/12/2026, 11h03, entregue pelo Alberto às 11h22)
 - 194 guias relidos, 917 trocas (153 com erro grave, 41 leves). 100 já corrigidos no CMS; os outros 94 em 2 levas (seg-leitura2c-4 em diante e seg-leitura2d).
 - 85. Tassili: já passou para o modelo de guerra (feito, no ar).
-- 86. DECIDIR: Ilha de Moçambique (e303), publicar ou esperar? Recomendação: esperar.
-- 87. DECIDIR: refazer Ilha de Marajó e Salar de Uyuni (guias mais fracos)? Recomendação: sim, depois das correções de segurança.
+- 86. RESPONDIDA 11h37: ESPERAR, não publicar. Era: Ilha de Moçambique (e303), publicar ou esperar? Recomendação: esperar.
+- 87. RESPONDIDA 11h37: SIM, refazer depois das correções de segurança. Era: refazer Ilha de Marajó e Salar de Uyuni (guias mais fracos)? Recomendação: sim, depois das correções de segurança.
 - 88. As 8 histórias dos Sobreviventes JÁ tiveram segunda leitura por outra pessoa (SERIES-2026-12-24.md) antes de ir ao ar.
 - TEASER 3.1.7: 239 com telefone de emergência (a lista tem 243 lugares; 4 não têm número público), no ar 24/12.
 
@@ -229,3 +229,9 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 ## MAPA DA AVENTURA, medição (24/12/2026)
 - Hoje: 496 fichas feitas à mão em 9 arquivos (vulcões 51, cumes 50, cavernas 50, atividades 51, fauna 36, baleias 44, naufrágios 43, mergulho 33, trekking 31, castelos 30, outras 77), mais 10,5 mil áreas protegidas e as rotas.
 - Alberto (11h21): o mapa tem de refletir os números do portal todo, e o clique em um lugar tem de mostrar o card dele. É a próxima tarefa.
+
+## DECISÕES DO ALBERTO (24/12/2026, 11h37)
+- e303 Ilha de Moçambique: esperar. Marajó e Salar de Uyuni: refazer, depois das correções de segurança.
+- Alerta forte no começo basta em Havana, Taï, Pico da Neblina, Barranca del Cobre e Mariposa Monarca. Elbrus: sem roteiro. Asmara: só aviso e história. ("Faça como achar melhor, sempre com as nossas regras".)
+- Socotra: pode tirar da reportagem a parte de como ir (ele perguntou se isso iria para o guia).
+- Ícones do quadrado vermelho: folha reenviada às 11h38; aguarda o sim.
