@@ -1,31 +1,15 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 924 erros: 0
-lista: 254; faltam: 25
-ok Boudhanath_Stupa-IMG_7048-291c39d6 (1920, 1200)
-ok Chilkoot_Trail_Summit-a31b16de (1920, 957)
-ok Choquequirao__plaza_principal-28a26cba (1920, 1280)
-ok Cliff_Palace_from_Cliff_Palace_Overlook__Mesa_Verde_National-cf30d307 (1920, 1440)
-ok Colombia__Cartagena__Sector_Antiguo__Calle_35-bda0f9f7 (1920, 1280)
-ok Cueva_de_las_Manos-Santa_Cruz-Argentina-7e6772c9 (1920, 1440)
-ok Encontro_das__guas_-_Manaus-4f8d6749 (1920, 1280)
-ok Ephesus_Celsus_Library_Fa_ade-e4af5d44 (1920, 1488)
-ok Everglades_Pa-Hay-Oke_Swamp-323803f2 (1920, 1350)
-ok Exterior_of_Scott_s_Hut_at_Cape_Evans_in_Antarctica-afb97b49 (1920, 1080)
-ok Isla_Juan_Fernandez__vista_hacia_Robinson_Crusoe_desde_Monta-79fce30d (1920, 1440)
-ok Knossos_R01-f63f574c (1920, 1521)
-ok Koutoubia_minaret_from_the_city-41b77363 (1920, 1280)
-ok Lhasa-Potala-04-Suedseite-2014-gje-b46dea29 (1920, 1280)
-ok Panorama_of_Canal_Grande_and_Ponte_di_Rialto__Venice_-_Septe-38985a66 (1920, 853)
-ok Parque_Estadual_Tur_stico_do_Alto_Ribeira__PETAR_-_Andre_Daf-bcf22c95 (1920, 1280)
-ok Puerta_del_Sol_en_Tiwanaku__Bolivia_-f5c48435 (1920, 1440)
-ok Roque_Saint-Christophe-378821fc (1920, 1437)
-ok Rua_Portugal_S_o_Lu_s_Maranh_o_2025-6101-ff35f08a (1920, 1280)
-ok Schiffswrack_Zeila__Namibia_2014-a43fe396 (1920, 1272)
-ok Skellig_Michael_Views-3a59103c (1920, 1280)
-ok Temple_of_Apollo_at_Delphi_Panoramic-9091acb9 (1920, 1286)
-ok Temple_of_the_Inscriptions__view_from_The_Palace_-_Palenque_-71dc2cb3 (1920, 1215)
-ok Varanasi_2010_ghats1-5f00881c (1920, 1248)
-ok Volcan_de_Agua_desde_Cerro_de_la_Cruz-5f007ccb (1920, 1079)
-novas: 25 prontas: 949 erros: 0
+novas: 0 prontas: 949 erros: 0
+lista: 263; faltam: 9
+ok Anguille_d_Europe__Anguilla_anguilla___Ifremer_00673-78548_-e821ea8 (1920, 1083)
+ok Auyantepui_of_Venezuela-f8a9e6ff (1920, 1301)
+ok Carte_postale-Oiseau_blanc-1927-ac55634c (1200, 761)
+ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
+ok Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006-54139977 (1920, 1280)
+ok Manuscrito_512_01-c8c1ec66 (1358, 2012)
+ok PP-VLU_Boeing_707-323C-6d14ae90 (1920, 1328)
+ok Pedra_do_Ing__-_inscri__es_rupestres_entalhadas-333e5007 (1920, 1277)
+ok USS_Cyclops__1910-1918__-_19-N-13451-51d5eae7 (1920, 1334)
+novas: 8 prontas: 957 erros: 1
