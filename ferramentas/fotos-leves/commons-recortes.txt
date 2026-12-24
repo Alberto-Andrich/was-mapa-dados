@@ -161,3 +161,5 @@ Escultura conmemorativa da chegada da carabela La Pinta a Baiona - Galiza.jpg | 
 Vicente Yáñez Pinzón.jpg | 0,0,1,1 | vpinzon-estatua-palos
 08 - Viaje de Vicente Yañez Pinzón.jpg | 0,0,1,1 | vpinzon-viaje-1499-mapa
 Monumento a los Hermanos Pinzón.jpg | 0,0,1,1 | pinzon-monumento-palos
+On Silver Throne plateau at nearly 21,000 feet LCCN93508278.jpg | 0.075,0.05,0.945,0.94 | workman-silver-throne-1912
+The Author's first ride in Perak LCCN93509597.jpg | 0.04,0.13,0.94,0.82 | bird-perak-elefante-1883
