@@ -26,3 +26,8 @@ Poon Lim (poon-lim-raft); Callahan (callahan-adrift); Endurance, parcial (shackl
 - Mistérios: coleção 6b2c800ee0488ff0c5f956ec (/unsolved-mysteries), modelo 6b2c800ee0488ff0c5f956f2. Os mesmos campos, mais selo.
 - Modelos montados pela API: menu, H1 ligado ao Name, CSS, corpo ligado, rodapé; título e descrição SEO ligados aos campos. Receita: criar o elemento e só depois ligar ao campo (ligar na criação dá "not inside a CMS context").
 - FALTA: imagem de compartilhamento (ligar foto-do-worker), datas (was-datas) e assinatura, script sem-ampliar no rodapé, conferir com um item de teste nos dois temas e nas 4 línguas, páginas de entrada /survivors e /unsolved-mysteries, menu, busca.
+
+## Primeira história no espelho (24/12/2026 00h10)
+- Os seis de ʻAta: /survivors/six-tongans-ata-island, item 6b2c89ed9feb926023104049, 4 línguas. Fonte: ferramentas/series/sobreviventes/ata.py. Montar: python3 -B ferramentas/series/monta.py sobreviventes ata; gravar: dispara.sh serie-ata.json fim.
+- Modelo conferido nos dois temas. FALTA no modelo: ícone no quadrado vermelho (está vazio), imagem de compartilhamento, script sem-ampliar.
+- Próximas: Tami Ashcraft e Alvarenga (pesquisa em conta2/serie-sobreviventes-1.md); depois Tromelin e Antônio Sena (conta 2 ainda pesquisa).
