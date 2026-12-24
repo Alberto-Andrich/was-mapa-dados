@@ -1,11 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 1322 erros: 0
-lista: 393; faltam: 5
-ok 62_Meter_hoch_ist_die_Stufenpyramide_in_Sakkara__05-97ae4d1f (1920, 1163)
-ok By_ovedc_-_Serapeum_of_Saqqara_-_04-68a4a6ec (1920, 1080)
+novas: 0 prontas: 1327 erros: 0
+lista: 394; faltam: 2
+ok Auguste_Mariette_photography-129226bc (1288, 1855)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Khaemwaset_Restoration_Text_on_Pyramid_of_Unas_1-d0ed59b0 (1920, 1440)
-ok Standing_statue_of_Khaemweset_in_the_British_Museum-c8909963 (1322, 3524)
-novas: 4 prontas: 1326 erros: 1
+novas: 1 prontas: 1328 erros: 1
