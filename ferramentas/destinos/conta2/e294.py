@@ -240,3 +240,10 @@ D['fr'] = dict(
      ('1985', 'La route sort du réseau officiel.'), ('1987', 'Angel Delgadillo et ses voisins lancent le retour, à Seligman.')],
  src=_src('fr'),
 )
+# fontes da 2a e da 3a leitura (24/12/2026)
+for _l, _f in {
+ 'pt': [('https://www.nps.gov/moja/planyourvisit/safety.htm', 'National Park Service: segurança no Mojave'), ('https://www.weather.gov/wrn/tornado-sm', 'National Weather Service: o que fazer num tornado')],
+ 'en': [('https://www.nps.gov/moja/planyourvisit/safety.htm', 'National Park Service: safety in the Mojave'), ('https://www.weather.gov/wrn/tornado-sm', 'National Weather Service: what to do in a tornado')],
+ 'es': [('https://www.nps.gov/moja/planyourvisit/safety.htm', 'National Park Service: seguridad en el Mojave'), ('https://www.weather.gov/wrn/tornado-sm', 'National Weather Service: qué hacer en un tornado')],
+ 'fr': [('https://www.nps.gov/moja/planyourvisit/safety.htm', 'National Park Service : sécurité dans le Mojave'), ('https://www.weather.gov/wrn/tornado-sm', 'National Weather Service : que faire en cas de tornade')],
+}.items(): D[_l]['src'] = list(D[_l]['src']) + _f

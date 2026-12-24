@@ -251,3 +251,10 @@ D['fr'] = dict(
      ('1956', 'La route atteint le cap.'), ('1999', 'Le tunnel relie Magerøya au continent.')],
  src=_src('fr'),
 )
+# fontes da 2a e da 3a leitura (24/12/2026)
+for _l, _f in {
+ 'pt': [('https://www.nhs.uk/conditions/hypothermia/', 'NHS: hipotermia')],
+ 'en': [('https://www.nhs.uk/conditions/hypothermia/', 'NHS: hypothermia')],
+ 'es': [('https://www.nhs.uk/conditions/hypothermia/', 'NHS: hipotermia')],
+ 'fr': [('https://www.nhs.uk/conditions/hypothermia/', 'NHS : hypothermie')],
+}.items(): D[_l]['src'] = list(D[_l]['src']) + _f
