@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T10:53:47Z",
+ "atualizado": "2026-12-24T19:13:10Z",
  "sem_texto_revisado": [
   {
    "p": "af",
@@ -334,6 +334,48 @@
    ]
   }
  ],
- "motivos_a_revisar": [],
+ "motivos_a_revisar": [
+  {
+   "p": "ke",
+   "nome": "Quênia",
+   "porque": "fonte mudou em 2026-12-24",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.ken.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/kenya"
+    }
+   ]
+  },
+  {
+   "p": "mz",
+   "nome": "Moçambique",
+   "porque": "fonte mudou em 2026-12-24",
+   "fontes": [
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/mozambique"
+    }
+   ]
+  },
+  {
+   "p": "so",
+   "nome": "Somália",
+   "porque": "fonte mudou em 2026-12-24",
+   "fontes": [
+    {
+     "n": "U.S. Department of State",
+     "u": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.som.html"
+    },
+    {
+     "n": "UK FCDO",
+     "u": "https://www.gov.uk/foreign-travel-advice/somalia"
+    }
+   ]
+  }
+ ],
  "doencas_sem_traducao": []
 }
