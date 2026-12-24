@@ -1,25 +1,73 @@
 {
- "gerado": "2026-12-24T09:04+00:00",
+ "gerado": "2026-12-24T14:00+00:00",
  "status": {
-  "sd-sci": "ok 47 de 60",
-  "sd-env": "ok 35 de 60",
+  "sd-sci": "ok 46 de 60",
+  "sd-env": "ok 33 de 60",
   "conv": "ok 7 de 25",
   "mongabay": "ok 25 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 26 de 30",
-  "divemag": "ok 9 de 10",
+  "deeperblue": "ok 25 de 30",
+  "divemag": "ok 10 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
   "nasa-sci": "falhou: ParseError('not well-formed (invalid token): line 8, column 45')",
   "nasa-iotd": "ok 7 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 1 de 15",
-  "explorersweb": "ok 20 de 63",
-  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
+  "explorersweb": "ok 21 de 63",
+  "gripped": "ok 9 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "e774adef19",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Everest West Ridge Expeditions Raise Concern About China's Reaction",
+   "link": "https://explorersweb.com/everest-west-ridge-expeditions-raise-concern-about-chinas-reaction/",
+   "data": "2026-12-24T12:19:14+00:00",
+   "desc": "The West Ridge route on Everest is not only a significant problem in mountaineering -- it can also become a diplomatic problem that affects future climbers.",
+   "img": ""
+  },
+  {
+   "id": "2d556a593b",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Human-made noise changes 80% of species studied, analysis finds",
+   "link": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
+   "data": "2026-12-24T11:41:40+00:00",
+   "desc": "Traffic, jets, ship propellers and construction now reach almost every corner of the planet. A new global analysis shows this noise is changing how wild animals grow, behave and survive, with effects that spread from individual animals through entire populations and food webs. In a study published in November in Science, researchers at Queen’s University […]",
+   "img": ""
+  },
+  {
+   "id": "c96eac8bda",
+   "feed": "divemag",
+   "fonte": "DIVE Magazine",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "The Big DIVE Christmas Quiz",
+   "link": "https://divemagazine.com/quizzes/the-big-dive-christmas-quiz",
+   "data": "2026-12-24T10:00:00+00:00",
+   "desc": "How deep does your diving knowledge go? From marine life and underwater adventures to the world of scuba diving, put […] The post The Big DIVE Christmas Quiz appeared first on DIVE Magazine .",
+   "img": ""
+  },
+  {
+   "id": "678f81bc44",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "data": "2026-12-24T10:00:00+00:00",
+   "desc": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+   "img": ""
+  },
   {
    "id": "908b32f2bf",
    "feed": "explorersweb",
@@ -54,6 +102,18 @@
    "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
    "data": "2026-12-24T05:05:00+00:00",
    "desc": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Optical + […]",
+   "img": ""
+  },
+  {
+   "id": "28e248d08d",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Canadian Chic Scott Worked with Clint Eastwood on The Eiger Sanction",
+   "link": "https://gripped.com/news/canadian-chic-scott-worked-with-clint-eastwood-on-the-eiger-sanction/",
+   "data": "2026-12-24T02:35:55+00:00",
+   "desc": "Order of Canada recipient, Chic Scott, worked behind the scenes with the safety crew and climbing doubles The post Canadian Chic Scott Worked with Clint Eastwood on The Eiger Sanction appeared first on Gripped Magazine .",
    "img": ""
   },
   {
@@ -561,18 +621,6 @@
    "img": ""
   },
   {
-   "id": "a63d4eb145",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Space Out in the Large Magellanic Cloud",
-   "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-   "data": "2026-12-22T15:57:10+00:00",
-   "desc": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall and 10 times wider than a full moon covers. […]",
-   "img": ""
-  },
-  {
    "id": "4e0405e7b4",
    "feed": "nasa-iotd",
    "fonte": "NASA Image of the Day",
@@ -969,18 +1017,6 @@
    "img": ""
   },
   {
-   "id": "63aef6713b",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "The Philippines is planning more than 80 offshore wind farms. Fishers are alarmed",
-   "link": "https://news.mongabay.com/2026/12/the-philippines-is-planning-more-than-80-offshore-wind-farms-fishers-are-alarmed/",
-   "data": "2026-12-21T07:00:44+00:00",
-   "desc": "CAMARINES SUR, Philippines — Alfred Manimba felt a jolt of fear up his back and jumped from his hammock as he saw a group of men measure and survey the lot around his home in 2025. The 66-year old fisher and farmer, head of the local village association, lives a few minutes’ walk from the […]",
-   "img": ""
-  },
-  {
    "id": "42e4a60c42",
    "feed": "deeperblue",
    "fonte": "DeeperBlue",
@@ -1146,18 +1182,6 @@
    "link": "https://www.deeperblue.com/gmso-wins-noaa-fisheries-research-contract-its-first-federal-prime-award/",
    "data": "2026-12-20T02:00:00+00:00",
    "desc": "Greenwater Marine Sciences Offshore (GMSO) has been awarded its first prime NOAA Fisheries research contract.",
-   "img": ""
-  },
-  {
-   "id": "44ade7089c",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "New Utah V15 Has One of the Hardest Moves in the World",
-   "link": "https://gripped.com/news/new-hardest-move-ive-done-zach-galla-opens-v15-in-utah/",
-   "data": "2026-12-19T20:14:10+00:00",
-   "desc": "Zach Galla FAs and Ben Hanna repeats Life After Death V15 in Little Cottonwood Canyon The post New Utah V15 Has One of the Hardest Moves in the World appeared first on Gripped Magazine .",
    "img": ""
   },
   {
@@ -2094,54 +2118,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
    "data": "2026-12-14T04:16:38+00:00",
    "desc": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions.",
-   "img": ""
-  },
-  {
-   "id": "daf957e99f",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Our Biggest Cave Diving Exploration Project Yet – Krizna Jama in Slovenia",
-   "link": "https://www.deeperblue.com/our-biggest-cave-diving-exploration-project-yet-krizna-jama-in-slovenia/",
-   "data": "2026-12-13T14:00:00+00:00",
-   "desc": "Dive SAGA follows an international team setting up a two-week cave diving expedition in Krizna Jama, Slovenia, in a 14-minute first episode.",
-   "img": ""
-  },
-  {
-   "id": "32cac11c6c",
-   "feed": "sd-env",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Global fossil fuel emissions are finally falling, but there’s a catch",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
-   "data": "2026-12-13T13:10:55+00:00",
-   "desc": "Global fossil fuel emissions are expected to fall in 2026, but rising emissions from land-use changes are pushing total carbon dioxide emissions even higher. Scientists say rapidly expanding clean energy technologies could help reverse this trend and bring the world closer to a critical climate turning point.",
-   "img": ""
-  },
-  {
-   "id": "1187cc5eb5",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "NASA’s Roman Space Telescope captures a dazzling sea of 10 million stars",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212012810.htm",
-   "data": "2026-12-13T12:28:40+00:00",
-   "desc": "NASA’s Roman Space Telescope has captured an unprecedented view of more than 10 million stars in a neighboring galaxy, revealing a dynamic landscape of stellar activity. By tracking stars that rhythmically brighten and dim, Roman could help astronomers measure the universe with greater precision and unlock secrets of its early history.",
-   "img": ""
-  },
-  {
-   "id": "eab74a1c42",
-   "feed": "sd-env",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Restoring Britain’s lost rainforests could slash flood peaks by 40%",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
-   "data": "2026-12-13T11:59:39+00:00",
-   "desc": "Restoring temperate rainforests could slash downstream flood peaks by up to 40%, according to pioneering research from the University of Leeds. Their lush layers of mosses, ferns, and lichens act like giant natural sponges, offering a powerful defense against extreme rainfall.",
    "img": ""
   },
   {
