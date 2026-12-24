@@ -181,3 +181,4 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e247 Acrópole de Atenas, 23/12/2026 21h19: Sem confirmar: preço de 2027 e se o passe de 100 euros já está à venda. O EES vale desde 10/04/2026; a ETIAS é prometida para o 2º trimestre de 2027.
 - e248 Pompeia, 23/12/2026 21h23: Conferido: bilhete único de 26 euros a partir de 01/01/2027. Sem confirmar: quantos dias antes abre a venda.
 - e249 Coliseu e Roma antiga, 23/12/2026 21h24: Conferido: estudo de Warwick de 30/11/2026. Sem confirmar: aumento do ingresso em março de 2027 (só imprensa) e data do piso novo da arena.
+- e250 Alhambra de Granada, 23/12/2026 21h25: Rever antes de publicar: Torre de la Vela fechada desde os terremotos de agosto de 2026. Sem confirmar: tarifa de 2027 e antecedência exata da venda.
