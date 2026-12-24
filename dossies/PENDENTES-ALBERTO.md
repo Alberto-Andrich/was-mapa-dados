@@ -376,3 +376,5 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 20h29: SIM para publicar (espelho e oficial, 2 vezes) com destinos, avisos, Gizé, menu, busca, créditos e Petra; depois v99 e "Antes de embarcar" quando passarem. Ícone de pirâmide: SERVE. Crédito: padronizar em "Nome / WAS" (com espaços) e SOMAR onde há outro projeto ("Igor Bely / WAS / Rota Polar").
 - 20h38: concorda com a mudança do sarcófago (AP).
 - 20h40: DESTAQUE DA SEMANA fica DENTRO do Plantão WAS: fato de mais impacto, aprofundado, no lugar da simples nota. Pediu opinião ANTES de fazer. Opinião dada às 20h50 (alto do Plantão, página própria, anteriores, critério, nome). NÃO MONTAR antes da resposta.
+- 20h46: mapa v99: SIM para publicar depois do conserto.
+- 20h53: nome aprovado: "DESTAQUE DO PLANTÃO", dentro do Plantão, no desenho proposto às 20h50.
