@@ -6,7 +6,7 @@ D = dict(
  photo_file='Boudhanath Stupa-IMG 7048.jpg', icon='expedicao', explorers=[],
  sameAs=['https://en.wikipedia.org/wiki/Katmandu_Valley', 'https://whc.unesco.org/en/list/121/'],
  alt_names=['Kathmandu Valley', 'Vale de Kathmandu', 'Vale de Catmandu', 'Valle de Katmandú', 'Vallée de Katmandou', 'Kathmandu', 'Katmandu', 'Catmandu', 'Katmandú', 'Katmandou', 'Kantipur', 'Patan', 'Lalitpur', 'Bhaktapur', 'Bhadgaon', 'Hanuman Dhoka', 'Kathmandu Durbar Square', 'Patan Durbar Square', 'Bhaktapur Durbar Square', 'Swayambhu', 'Swayambhunath', 'Monkey Temple', 'Boudha', 'Boudhanath', 'Bauddhanath', 'Pashupati', 'Pashupatinath', 'Changu Narayan', 'Nyatapola', 'Kasthamandap', 'Kumari Ghar', 'Nepal Mandala', 'Thamel', 'Nepal', 'Népal'],
- mm={'k': 'D', 'c': [85.3086, 27.7039, 'Kathmandu'], 'bb': [85.25, 85.47, 27.62, 27.76],
+ mm={'k': 'D', 'c': [85.3086, 27.7039, 'Kathmandu'], 'bb': [85.25, 85.51, 27.62, 27.76], 'mz': 13,
      'pts': [[85.3250, 27.6733, 'Patan', 'poi'], [85.3619, 27.7214, 'Boudha', 'poi'], [85.4286, 27.6714, 'Bhaktapur', 'poi'], [85.4279, 27.7163, 'Changu Narayan', 'poi']]},
  months=['mid', 'mid', 'mid', 'mid', 'mid', 'lo', 'lo', 'lo', 'lo', 'hi', 'hi', 'mid'],
  legend={'pt': ('Pouca chuva e tempo ameno, out. e nov.', 'Seco, com ar mais poluído, dez. a abr., ou calor e primeiras chuvas, maio', 'Monção, com enchentes e deslizamentos, jun. a set.'),

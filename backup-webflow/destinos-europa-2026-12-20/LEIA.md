@@ -742,3 +742,78 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e262 · Kyoto e Nara (JP), 2026-12-23
 - Item `6b2c7482cd9d3c51d0a88cd6`, slug `kyoto-nara`, fila `e262-kyoto-nara.json`, alerta `jp`, atlas-rascunho. Foto `Kiyomizu-dera, Kyoto, November 2016 -02.jpg`, Martin Falbisoner, CC BY-SA 4.0; chave `Kiyomizu-dera__Kyoto__November_2016_-02-a237edf0`.
+
+## e263 · Marrakech e o Alto Atlas (MA), 2026-12-23
+- Item `6b2ce5128252e34827017d30`, slug `marrakech-high-atlas`, fila `e263-marrakech-high-atlas.json`, alerta `ma`, atlas-rascunho. Foto `Koutoubia minaret from the city.JPG`, Schorle, CC BY-SA 4.0; chave `Koutoubia_minaret_from_the_city-41b77363`.
+
+## e264 · Veneza (IT), 2026-12-23
+- Item `6b2ce5128252e34827017d35`, slug `venice`, fila `e264-venice.json`, alerta `it`, atlas-rascunho. Foto `Panorama of Canal Grande and Ponte di Rialto, Venice - September 2017.jpg`, Martin Falbisoner, CC BY-SA 4.0; chave `Panorama_of_Canal_Grande_and_Ponte_di_Rialto__Venice_-_Septe-38985a66`.
+
+## e265 · Vale de Kathmandu (NP), 2026-12-23
+- Item `6b2ce5128252e34827017d3a`, slug `kathmandu-valley`, fila `e265-kathmandu-valley.json`, alerta `np`, atlas-rascunho. Foto `Boudhanath Stupa-IMG 7048.jpg`, Bijay Chaurasia, CC BY-SA 4.0; chave `Boudhanath_Stupa-IMG_7048-291c39d6`.
+
+## e266 · Éfeso (TR), 2026-12-23
+- Item `6b2ce5128252e34827017d3f`, slug `ephesus`, fila `e266-ephesus.json`, alerta `tr`, atlas-rascunho. Foto `Ephesus Celsus Library Façade.jpg`, Benh LIEU SONG, CC BY-SA 3.0; chave `Ephesus_Celsus_Library_Fa_ade-e4af5d44`.
+
+## e267 · Delfos e Olímpia (GR), 2026-12-23
+- Item `6b2ce5128252e34827017d44`, slug `delphi-and-olympia`, fila `e267-delphi-and-olympia.json`, alerta `gr`, atlas-rascunho. Foto `Temple of Apollo at Delphi Panoramic.jpg`, Jason M Ramos, CC BY 2.0; chave `Temple_of_Apollo_at_Delphi_Panoramic-9091acb9`.
+
+## e268 · Cnossos e a Creta minoica (GR), 2026-12-23
+- Item `6b2ce5128252e34827017d49`, slug `knossos-minoan-crete`, fila `e268-knossos-minoan-crete.json`, alerta `gr`, atlas-rascunho. Foto `Knossos R01.jpg`, Marc Ryckaert, CC BY-SA 3.0; chave `Knossos_R01-f63f574c`.
+
+## e269 · Cartagena das Índias (CO), 2026-12-23
+- Item `6b2ce5128252e34827017d4e`, slug `cartagena-de-indias`, fila `e269-cartagena-de-indias.json`, alerta `co`, atlas-rascunho. Foto `Colombia, Cartagena, Sector Antiguo, Calle 35.jpg`, Dr. Thomas Liptak, CC BY-SA 4.0; chave `Colombia__Cartagena__Sector_Antiguo__Calle_35-bda0f9f7`.
+
+## e270 · Choquequirao (PE), 2026-12-23
+- Item `6b2ce5128252e34827017d53`, slug `choquequirao`, fila `e270-choquequirao.json`, alerta `pe`, atlas-rascunho. Foto `Choquequirao, plaza principal.jpg`, JORGE DIAZ RIVAS, CC BY-SA 4.0; chave `Choquequirao__plaza_principal-28a26cba`.
+
+## e271 · Tiwanaku (BO), 2026-12-23
+- Item `6b2ce5128252e34827017d58`, slug `tiwanaku`, fila `e271-tiwanaku.json`, alerta `bo`, atlas-rascunho. Foto `Puerta del Sol en Tiwanaku (Bolivia).jpg`, jmage, CC BY 2.0; chave `Puerta_del_Sol_en_Tiwanaku__Bolivia_-f5c48435`.
+
+## e272 · Cueva de las Manos (AR), 2026-12-23
+- Item `6b2ce5128252e34827017d5d`, slug `cueva-de-las-manos`, fila `e272-cueva-de-las-manos.json`, alerta `ar`, atlas-rascunho. Foto `Cueva de las Manos-Santa Cruz-Argentina.JPG`, Maxima20, CC BY-SA 3.0; chave `Cueva_de_las_Manos-Santa_Cruz-Argentina-7e6772c9`.
+
+## e273 · Arquipélago Juan Fernández (CL), 2026-12-24
+- Item `6b2ce5128252e34827017d62`, slug `juan-fernandez-islands`, fila `e273-juan-fernandez-islands.json`, alerta `cl`, atlas-rascunho. Foto `Isla Juan Fernandez (vista hacia Robinson Crusoe desde Montaña).jpg`, Serpentus, CC BY-SA 3.0; chave `Isla_Juan_Fernandez__vista_hacia_Robinson_Crusoe_desde_Monta-79fce30d`.
+
+## e274 · Manaus e o Encontro das Águas (BR), 2026-12-24
+- Item `6b2ce5128252e34827017d67`, slug `manaus-meeting-of-waters`, fila `e274-manaus-meeting-of-waters.json`, alerta `br`, atlas-rascunho. Foto `Encontro das Águas - Manaus.jpg`, Portal da Copa, CC BY 3.0 BR; chave `Encontro_das__guas_-_Manaus-4f8d6749`.
+
+## e275 · PETAR (BR), 2026-12-24
+- Item `6b2ce5128252e34827017d6c`, slug `petar-caves`, fila `e275-petar-caves.json`, alerta `br`, atlas-rascunho. Foto `Parque Estadual Turístico do Alto Ribeira, PETAR - Andre Daffara 01.jpg`, Andre Daffara, CC BY-SA 4.0; chave `Parque_Estadual_Tur_stico_do_Alto_Ribeira__PETAR_-_Andre_Daf-bcf22c95`.
+
+## e276 · São Luís do Maranhão (BR), 2026-12-24
+- Item `6b2ce5128252e34827017d71`, slug `sao-luis-maranhao`, fila `e276-sao-luis-maranhao.json`, alerta `br`, atlas-rascunho. Foto `Rua Portugal São Luís Maranhão 2025-6101.jpg`, Prburley, CC BY 4.0; chave `Rua_Portugal_S_o_Lu_s_Maranh_o_2025-6101-ff35f08a`.
+
+## e277 · Palenque (MX), 2026-12-24
+- Item `6b2ce5128252e34827017d76`, slug `palenque`, fila `e277-palenque.json`, alerta `mx`, atlas-rascunho. Foto `Temple of the Inscriptions, view from The Palace - Palenque Maya Site, Feb 2020.jpg`, Bernard DUPONT, CC BY-SA 2.0; chave `Temple_of_the_Inscriptions__view_from_The_Palace_-_Palenque_-71dc2cb3`.
+
+## e278 · Antigua Guatemala e o lago Atitlán (GT), 2026-12-24
+- Item `6b2ce5128252e34827017d7b`, slug `antigua-guatemala-and-lake-atitlan`, fila `e278-antigua-guatemala-and-lake-atitlan.json`, alerta `gt`, atlas-rascunho. Foto `Volcan de Agua desde Cerro de la Cruz.jpg`, Erik Cleves Kristensen, CC BY 2.0; chave `Volcan_de_Agua_desde_Cerro_de_la_Cruz-5f007ccb`.
+
+## e279 · Mesa Verde (US), 2026-12-24
+- Item `6b2ce5128252e34827017d80`, slug `mesa-verde-national-park`, fila `e279-mesa-verde-national-park.json`, alerta `us`, atlas-rascunho. Foto `Cliff Palace from Cliff Palace Overlook, Mesa Verde National Park, Mancos, CO.jpg`, w_lemay, CC BY-SA 2.0; chave `Cliff_Palace_from_Cliff_Palace_Overlook__Mesa_Verde_National-cf30d307`.
+
+## e280 · Everglades (US), 2026-12-24
+- Item `6b2ce5128252e34827017d85`, slug `everglades-national-park`, fila `e280-everglades-national-park.json`, alerta `us`, atlas-rascunho. Foto `Everglades Pa-Hay-Oke Swamp.jpg`, Daniel Kraft, CC BY-SA 3.0; chave `Everglades_Pa-Hay-Oke_Swamp-323803f2`.
+
+## e281 · Klondike e a Chilkoot Trail (CA), 2026-12-24
+- Item `6b2ce5128252e34827017d8a`, slug `klondike-chilkoot-trail`, fila `e281-klondike-chilkoot-trail.json`, alerta `ca`, atlas-rascunho. Foto `Chilkoot Trail Summit.jpg`, Alec Knowles, CC BY-SA 3.0; chave `Chilkoot_Trail_Summit-a31b16de`.
+
+## e282 · Vale do Vézère e Lascaux (FR), 2026-12-24
+- Item `6b2ce5128252e34827017d8f`, slug `vezere-valley-lascaux`, fila `e282-vezere-valley-lascaux.json`, alerta `fr`, atlas-rascunho. Foto `Roque Saint-Christophe.jpg`, Wester, CC BY 2.5; chave `Roque_Saint-Christophe-378821fc`.
+
+## e283 · Skellig Michael (IE), 2026-12-24
+- Item `6b2ce5128252e34827017d94`, slug `skellig-michael`, fila `e283-skellig-michael.json`, alerta `ie`, atlas-rascunho. Foto `Skellig Michael Views.jpg`, NoNameIsLeft, CC BY-SA 4.0; chave `Skellig_Michael_Views-3a59103c`.
+
+## e284 · Costa dos Esqueletos (NA), 2026-12-24
+- Item `6b2ce5128252e34827017d99`, slug `skeleton-coast`, fila `e284-skeleton-coast.json`, alerta `na`, atlas-rascunho. Foto `Schiffswrack Zeila, Namibia 2014.jpg`, Olga Ernst, CC BY-SA 4.0; chave `Schiffswrack_Zeila__Namibia_2014-a43fe396`.
+
+## e285 · Varanasi (IN), 2026-12-24
+- Item `6b2ce5128252e34827017d9e`, slug `varanasi`, fila `e285-varanasi.json`, alerta `in`, atlas-rascunho. Foto `Varanasi 2010 ghats1.jpg`, Marcin Białek, CC BY-SA 3.0; chave `Varanasi_2010_ghats1-5f00881c`.
+
+## e286 · Lhasa e o Potala (CN), 2026-12-24
+- Item `6b2ce5128252e34827017da3`, slug `lhasa-potala-palace`, fila `e286-lhasa-potala-palace.json`, alerta `cn`, atlas-rascunho. Foto `Lhasa-Potala-04-Suedseite-2014-gje.jpg`, Gerd Eichmann, CC BY-SA 4.0; chave `Lhasa-Potala-04-Suedseite-2014-gje-b46dea29`.
+
+## e287 · Cabanas de Scott e Shackleton (AQ), 2026-12-24
+- Item `6b2ce5128252e34827017da8`, slug `scott-shackleton-huts-ross-island`, fila `e287-scott-shackleton-huts-ross-island.json`, alerta `aq`, atlas-rascunho. Foto `Exterior of Scott's Hut at Cape Evans in Antarctica.jpg`, owamux, CC BY 2.0; chave `Exterior_of_Scott_s_Hut_at_Cape_Evans_in_Antarctica-afb97b49`.

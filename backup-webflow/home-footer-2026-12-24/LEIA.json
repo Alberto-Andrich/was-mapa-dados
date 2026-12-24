@@ -1,0 +1,7 @@
+{
+ "pagina": "64deae254b5dc28b31804160",
+ "location": "footer",
+ "antes": "destinos-atlas-1.0.32.js",
+ "depois": "destinos-atlas-1.0.33.js",
+ "nota": "Unica mudanca: a versao do atlas. Desfazer: voltar a 1.0.32 e publicar."
+}

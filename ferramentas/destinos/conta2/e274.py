@@ -6,7 +6,7 @@ D = dict(
  photo_file='Encontro das Águas - Manaus.jpg', icon='expedicao', explorers=[],
  sameAs=['https://en.wikipedia.org/wiki/Manaus', 'https://en.wikipedia.org/wiki/Meeting_of_Waters', 'https://whc.unesco.org/es/list/1774'],
  alt_names=['Manaus', 'Manaos', 'Manáos', 'Encontro das Águas', 'Meeting of Waters', 'Meeting of the Waters', 'Encuentro de las Aguas', 'Rencontre des eaux', 'Rio Negro', 'Solimões', 'Teatro Amazonas', 'Amazon Theatre', 'Amazonia Theaters', 'Teatros da Amazônia', 'Largo de São Sebastião', 'Mercado Adolpho Lisboa', 'MUSA', 'Museu da Amazônia', 'Ponta Negra', 'Porto da Ceasa', 'Janauari', 'Barra do Rio Negro', 'Amazonas', 'Amazônia', 'Amazon', 'Brazil', 'Brasil', 'Brésil'],
- mm={'k': 'D', 'c': [-60.0217, -3.1189, 'Manaus'], 'bb': [-60.30, -59.75, -3.30, -2.90],
+ mm={'k': 'D', 'c': [-60.0217, -3.1189, 'Manaus'], 'bb': [-60.15, -59.71, -3.24, -2.93],
      'pts': [[-59.90472, -3.13667, 'Encontro das Águas', 'poi'], [-60.1017, -3.0639, 'Ponta Negra', 'poi'], [-59.9398, -3.0072, 'MUSA', 'poi']]},
  months=['lo', 'lo', 'lo', 'lo', 'lo', 'hi', 'hi', 'hi', 'hi', 'mid', 'mid', 'lo'],
  legend={'pt': ('Menos chuva, jun. a set.', 'Chuva volta e rio baixo, out. e nov.', 'Muita chuva, dez. a maio'),

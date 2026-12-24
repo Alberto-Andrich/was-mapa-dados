@@ -6,7 +6,7 @@ D = dict(
  photo_file='Colombia, Cartagena, Sector Antiguo, Calle 35.jpg', icon='expedicao', explorers=[],
  sameAs=['https://en.wikipedia.org/wiki/Cartagena,_Colombia', 'https://whc.unesco.org/en/list/285/'],
  alt_names=['Cartagena', 'Cartagena das Índias', 'Cartagena de Indias', 'Cartagena, Colombia', 'Carthagène', 'Carthagène des Indes', 'Calamarí', 'Kalamarí', 'Ciudad Amurallada', 'Walled City', 'Cidade Murada', 'Getsemaní', 'Castillo San Felipe de Barajas', 'Castelo de San Felipe', 'San Pedro Claver', 'San Basilio de Palenque', 'Palenque', 'Islas del Rosario', 'Ilhas do Rosário', 'Rosario Islands', 'Îles du Rosaire', 'Barú', 'Playa Blanca', 'Bocagrande', 'Galeón San José'],
- mm={'k': 'D', 'c': [-75.5333, 10.4167, 'Cartagena'], 'bb': [-75.95, -75.05, 9.95, 10.60],
+ mm={'k': 'D', 'c': [-75.5333, 10.4167, 'Cartagena'], 'bb': [-75.95, -74.75, 9.95, 10.6],
      'pts': [[-75.7500, 10.1750, 'Islas del Rosario', 'poi'], [-75.1991, 10.1034, 'San Basilio de Palenque', 'poi']]},
  months=['hi', 'hi', 'hi', 'hi', 'mid', 'mid', 'mid', 'mid', 'mid', 'lo', 'lo', 'hi'],
  legend={'pt': ('Meses mais secos, dez. a abr.', 'Chuva moderada, mai. a set.', 'Mais chuva, out. e nov.'),

@@ -6,7 +6,7 @@ D = dict(
  photo_file='Lhasa-Potala-04-Suedseite-2014-gje.jpg', icon='expedicao', explorers=[],
  sameAs=['https://en.wikipedia.org/wiki/Potala_Palace', 'https://whc.unesco.org/en/list/707/'],
  alt_names=['Lhasa', 'Lhassa', 'Lasa', '拉萨', 'Potala', 'Potala Palace', 'Palácio de Potala', 'Palacio de Potala', 'Palais du Potala', '布达拉宫', 'Jokhang', 'Barkhor', 'Norbulingka', 'Drepung', 'Sera', 'Tibet', 'Tibete', 'Tíbet', 'Tibet Autonomous Region', 'Região Autônoma do Tibete', 'Región Autónoma del Tíbet', 'Région autonome du Tibet', 'Xizang', '西藏', 'Tibet Travel Permit'],
- mm={'k': 'D', 'c': [91.1169, 29.6578, 'Potala'], 'bb': [91.02, 91.17, 29.62, 29.72],
+ mm={'k': 'D', 'c': [91.1169, 29.6578, 'Potala'], 'bb': [91.02, 91.17, 29.62, 29.72], 'mz': 13,
      'pts': [[91.0475, 29.6764, 'Drepung', 'poi'], [91.1333, 29.6981, 'Sera', 'poi'], [91.0917, 29.6539, 'Norbulingka', 'poi']]},
  months=['mid', 'lo', 'lo', 'mid', 'hi', 'hi', 'mid', 'mid', 'hi', 'hi', 'mid', 'mid'],
  legend={'pt': ('Dias de 18 a 24 °C, maio, jun., set. e out.', 'Frio à noite, nov. a jan. e abr., ou chuva, jul. e ago.', 'Risco de a permissão parar, fev. e mar.'),
