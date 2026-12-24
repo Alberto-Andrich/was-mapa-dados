@@ -20,3 +20,9 @@ Poon Lim (poon-lim-raft); Callahan (callahan-adrift); Endurance, parcial (shackl
 - Casos realmente novos: 37. Estreia corrigida: jovens de Tonga; Antônio Sena; Tromelin; Tami Ashcraft; Alvarenga.
 - Mistérios com página parecida, de outro ângulo: Andrée (mishaps/andree-balloon-photos), Göbekli Tepe, geoglifos do Acre e Terror/Franklin (accidental-discoveries). Fazer só a pergunta em aberto e ligar uma à outra.
 - Tromelin e outros casos de escravidão NÃO entram na coleção Perrengues: pedem coleção própria.
+
+## Casa das séries no Webflow (criada 23/12/2026, ainda vazia e não publicada)
+- Sobreviventes: coleção 6b2c800d7b43ded2a36bdc8b (/survivors), modelo 6b2c800e7b43ded2a36bdce7. Campos: chapeu, resumo, titulo-seo, descricao-seo, corpo, quando, onde, foto-do-worker (link), atualizado-em.
+- Mistérios: coleção 6b2c800ee0488ff0c5f956ec (/unsolved-mysteries), modelo 6b2c800ee0488ff0c5f956f2. Os mesmos campos, mais selo.
+- Modelos montados pela API: menu, H1 ligado ao Name, CSS, corpo ligado, rodapé; título e descrição SEO ligados aos campos. Receita: criar o elemento e só depois ligar ao campo (ligar na criação dá "not inside a CMS context").
+- FALTA: imagem de compartilhamento (ligar foto-do-worker), datas (was-datas) e assinatura, script sem-ampliar no rodapé, conferir com um item de teste nos dois temas e nas 4 línguas, páginas de entrada /survivors e /unsolved-mysteries, menu, busca.
