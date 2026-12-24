@@ -1,6 +1,6 @@
 # Segunda leitura dos guias publicados
 
-Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada guia não o escreveu. 95 guias relidos até agora.
+Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada guia não o escreveu. 136 guias relidos até agora.
 
 **Como usar**
 - "antigo" é o texto da cópia do site guardada no repositório (22/12, mais as filas gravadas depois), conferido por programa. Se o guia mudou desde então, procure a frase pelo sentido.
@@ -11,7 +11,7 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ## Resumo
 
-### Grave: pode matar ou ferir (55)
+### Grave: pode matar ou ferir (79)
 
 | Guia | Por quê |
 |---|---|
@@ -70,8 +70,32 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 | azores | O guia junta mergulho, voo entre ilhas e subida ao Pico (2.351 m) sem dizer que é preciso esperar depois do mergulho. |
 | mount-vesuvius | O guia indica a cratera da Solfatara, fechada desde 2017 depois de três mortes, e não fala dos terremotos nos Campos Flégreos. O caminho da borda também mudou. |
 | victoria-falls | O guia não diz quem precisa de visto nem do certificado de febre amarela, e fala de rafting e da beira das quedas sem contar que houve mortes em novembro de 2025 e janeiro de 2026. |
+| fernando-de-noronha-marine-national-park | O guia manda nadar no Sueste com tubarões, mas o parque suspendeu as atividades no mar ali; e o roteiro de 5 dias termina com mergulho, véspera ou dia do voo. |
+| pico-da-neblina-national-park | A área está na faixa em que os EUA dizem para não viajar e o Reino Unido só aceita viagem essencial, e o guia não diz; malária não é citada numa das áreas de maior transmissão do país; vacina, atestado e seguro com resgate são obrigatórios. |
+| lencois-maranhenses-national-park | Em junho de 2026 um turista morreu ao atravessar uma lagoa a nado e outro ficou sem movimentos ao mergulhar de cabeça. O guia não avisa de nenhum dos dois riscos. |
+| kakadu-national-park | Deixa entender que há áreas onde o parque garante o banho, quando ele diz que o lugar seguro é a piscina do hotel; o visto "ou ETA" não vale para brasileiro; e Gunlom, Maguk e Cahills Crossing estão fechados hoje. |
+| great-barrier-reef-marine-park | Diz "visto eletrônico", mas a ETA não vale para brasileiro; sugere que a irukandji só aparece perto da costa e que as redes protegem; e um roteiro põe voo panorâmico logo depois de dois dias de mergulho. |
+| the-baths | Várias pessoas morreram na água em The Baths e Devil’s Bay desde 2022, e o guia só fala em "respeite as bandeiras". Também sugere a balsa das Ilhas Virgens Americanas sem dizer que o brasileiro precisa de visto dos EUA. |
+| grace-bay | O guia indica snorkel em Grace Bay e no Bight Reef e não diz que houve ataques de tubarão ali, com amputação em 2023. |
+| molinere-and-grand-etang | Falta a febre amarela exigida de quem chega do Brasil. O guia sugere mergulhar de manhã e subir a montanha à tarde, e trata um naufrágio de 50 m como mergulho para "avançados". |
+| saba | Falta a febre amarela exigida de quem chega do Brasil. O guia junta mergulho e subida a 887 m sem dizer que é preciso separar os dois. O trecho final do cume está fechado. |
+| sint-eustatius | Falta a febre amarela exigida de quem chega do Brasil. O guia junta mergulho e subida a 601 m sem separar os dois, e não diz que a ilha não tem câmara hiperbárica. |
+| bonaire-marine-park | Falta dizer que quem chega do Brasil precisa do certificado de febre amarela. Também faltam a corrente forte (morte em março de 2026), a espera para voar e a tensão com a Venezuela. |
+| trunk-bay | O guia diz que é território dos EUA, mas não que o brasileiro precisa de visto americano. Também não fala das ondas de inverno, justo na época mais cheia. |
+| itatiaia-national-park | O guia chama o verão de ótimo para poços e indica banho no Lago Azul, no rio Campo Belo, onde cabeça d’água matou gente em janeiro de 2019. O guia "obrigatório" nos cumes não está na norma do parque, mas a corda está. |
+| caparao-national-park | O parque orienta a não subir às áreas altas nem tomar banho em dia de chuva, e o guia não fala de raio nem dessa orientação; o número de vagas de camping está quatro vezes maior que o real. |
+| serra-dos-orgaos-national-park | O guia fala em pernoite no Açu e no Sino sem dizer que os abrigos não recebem ninguém para dormir: sem barraca, a noite é ao relento a 2.200 m. Falta também que o parque fecha às segundas. |
+| chapada-diamantina-national-park | A Fumacinha aparece sem alerta de chuva, e em novembro de 2026 duas mulheres ficaram presas no cânion pela cheia; o resto do texto já avisa bem das trombas d’água. |
+| chapada-dos-veadeiros-national-park | O roteiro de 1 dia põe banho à tarde no Vale da Lua sem falar de chuva; uma cabeça d’água matou um turista ali em dezembro de 2019. |
+| aparados-da-serra-national-park | O guia manda ao Cânion Fortaleza e só fala em "não ultrapassar as cercas"; em julho de 2025 uma menina de 11 anos morreu ao cair ali. Falta também o alerta de chuva forte do El Niño no Sul. |
+| salvador | A Igreja de São Francisco está fechada desde 05/02/2025, quando o teto caiu e matou uma turista, e o guia a põe no roteiro do primeiro dia. O guia chama o Porto da Barra de praia mais calma, mas os Bombeiros a listam entre os trechos com mais afogamentos. |
+| jalapao-state-park | O banho na Cachoeira da Velha não é permitido pela força da água e o guia só fala da praia calma ao lado. Também não diz que dunas e Serra do Espírito Santo só abrem com condutor credenciado e agendamento. |
+| pantanal-matogrossense-national-park | O guia oferece dormir em acampamento na beira do rio, dentro do país das onças. Um homem foi morto por onça dormindo em barraca na beira do Rio Paraguai em 2008. |
+| marajo-island | O guia manda às praias na seca e não fala de arraia: os Bombeiros contaram mais de 120 acidentes com animais aquáticos no Marajó de junho a outubro de 2022, a maioria com arraia. |
+| serra-da-canastra-national-park | O parque fechou a trilha entre as partes alta e baixa da Casca d’Anta e o Poço Profundo, por risco geológico. O guia não diz nada. |
+| chapada-dos-guimaraes-national-park | O guia diz que abre todos os dias, das 9h às 16h. O parque está fechado HOJE, 24/12, e fecha também em 25/12, 31/12 e 01/01. As cachoeiras só recebem entrada até o meio-dia e não há serviço de resgate. |
 
-### Grave: fronteira, prisão, lugar fechado ou sem socorro (31)
+### Grave: fronteira, prisão, lugar fechado ou sem socorro (36)
 
 | Guia | Por quê |
 |---|---|
@@ -96,28 +120,45 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 | masai-mara-national-reserve | O guia não diz que é preciso ter a autorização eletrônica (eTA) e o seguro de saúde antes de embarcar, nem que os EUA subiram o Quênia para o nível 3 em outubro. A reserva está fora das áreas desaconselhadas e aberta. |
 | mlilwane-wildlife-sanctuary | por um só item: não diz que quem vem do Brasil precisa do certificado de febre amarela e pode ser barrado na fronteira. No resto, trocas leves: o lugar é calmo e fora de área desaconselhada. |
 | montagne-pelee | Falta a exigência de febre amarela para quem vem do Brasil. O vulcão está em alerta amarelo e o texto não diz. |
+| moremi-game-reserve | Trata a febre amarela como algo a conferir, quando o certificado é exigido de quem sai do Brasil, e dá como aberta uma pista que o governo só libera sem chuva, em plena estação chuvosa. |
 | mount-karthala | O guia não diz que quase não há socorro médico no país nem cita o alerta de 2022, e só fala do guia local como opção. |
+| mount-kosciuszko | Não diz que brasileiro precisa de visto antes de embarcar. O resto é leve: sinais de hipotermia, sinalizador que se aluga e uma trilha de descida em obras. |
+| new-caledonia | Não diz que a vacina de febre amarela é obrigatória para quem chega do Brasil. Também não cita a crise de 2024, as proibições de banho por tubarão em 2026 nem a espera entre mergulho e voo. |
 | old-havana | O Reino Unido só aceita viagem essencial a Cuba, os aeroportos estão sem combustível de avião, e o guia diz que Havana é "tranquila" e que dezembro é o período mais cheio. Não é caso automático de modelo de guerra (EUA nível 2; Reino Unido não proíbe toda viagem), mas o alerta tem de abrir a página. |
 | outamba-kilimi-national-park | só pela entrada no país: o guia trata a vacina de febre amarela como conversa com o médico, mas ela é obrigatória, e não cita visto nem formulário de saúde. O resto é leve. |
 | pico-do-fogo | Não diz que quem chega do Brasil precisa do certificado de febre amarela: sem ele, o leitor pode ser barrado na entrada. |
 | raja-ampat | O guia manda ir a Wayag, fechada ao turismo desde junho de 2025, com bloqueio, ameaças e um caso de barco detido. |
+| san-salvador-island | Falta a febre amarela, que o turismo oficial exige de quem chega do Brasil. Faltam também tubarões, regras de barco e a espera para voar. |
 | santa-ana-volcano | Falta a exigência de febre amarela para quem vem do Brasil. Faltam também o estado de exceção e as restrições por vento na cratera. |
 | santorini-volcano | O guia diz que o teleférico funciona, mas a empresa o fechou de 1/12/2026 a 15/04/2027. Quem descer ao Porto Velho só volta pela escadaria. |
+| sint-maarten | Falta a febre amarela exigida de quem chega do Brasil e o formulário de entrada. Também falta dizer que não há câmara hiperbárica. |
 | tai-national-park | A base indicada, a cidade de Taï, fica a poucos quilômetros do rio da fronteira com a Libéria. O Reino Unido só aceita viagem essencial a menos de 20 km dessa fronteira, por milícias violentas, e o guia não conta isso. Não é modelo de guerra automático (EUA nível 2; Reino Unido "só essencial"), mas o alerta tem de abrir a página. |
 | volcanoes-national-park | O guia não fala do ebola nem da regra que barra quem passou pela RD do Congo nos últimos 30 dias, e não cita o nível 3 dos EUA. |
 | zona-colonial-santo-domingo | Quem vem de MG, ES, SP ou RJ sem o certificado de febre amarela pode ser barrado, e o guia não diz. O resto é leve. Nada perigoso; faltam o aviso com data, o e-ticket obrigatório e a regra de vacina para quem sai de quatro estados do Brasil. |
 
-### Leve (9)
+### Leve (21)
 
 | Guia | Por quê |
 |---|---|
+| abrolhos-marine-national-park | Texto certo no essencial; faltam a espera antes de voar, o socorro em alto-mar e o aviso oficial. |
+| emas-national-park | O guia manda ver os bichos ao amanhecer e ao entardecer, mas sem condutor o parque só abre das 8h às 17h. E indica um acesso que não está na lista do ICMBio. |
+| etosha-national-park | A febre amarela já está certa. O visto ficou vago (brasileiro não precisa para turismo), e o guia não conta os incêndios de 2025 e 2026. |
 | hang-son-doong | A segurança básica está certa. O que mudou: a expedição clássica está esgotada em 2027 e 2028, e há um roteiro de teste de 2 dias previsto para todo o ano de 2027. Faltam os limites de idade e saúde. |
+| jericoacoara-national-park | Leste e oeste estão invertidos no texto; a taxa está com data velha. |
 | laguna-san-ignacio | O guia é prudente. A temporada citada é a passada, falta dizer que é proibido nadar com as baleias, e o voo a partir de Tijuana pede um aviso. |
 | pitch-lake-caroni | mas com prioridade. O guia usa Port of Spain como base e não cita as áreas aonde os Estados Unidos dizem para não ir em hipótese alguma. |
+| piton-de-la-fournaise | O acesso descrito é o último publicado, mas o guia não diz o que fazer se a crise começar com você no Enclos, nem fala dos gases, nem dá telefone de resgate. |
 | port-royal | Falta o furacão Melissa: em outubro de 2026 as cabanas de Holywell e trilhas do parque ainda esperavam reparo. Falta também o alerta da estrada do aeroporto. |
 | sac-actun | O alerta principal, caverna só com certificação própria e guia, está certo e claro. Faltam os limites da zona de luz, o intervalo antes de voar e o aviso oficial com data. |
+| sakurajima | Nível 3 e raio de 2 km estão certos, mas a data do alerta é velha, a linha do tempo diz que o alerta subiu quando ele baixou, e falta o aviso dos governos. |
+| serra-da-capivara-national-park | Regras, preço e calor certos. Falta dizer quem criou a taxa e o que fazer em picada de cobra e insolação. |
+| serra-do-cipo-national-park | O alerta de cabeça d’água já está no texto, mas cita só 2024: em 2026 o parque fechou duas vezes por chuva, uma delas inteiro. |
 | sotano-de-las-golondrinas | A borda, o arnês e a corda já têm alerta certo; faltam o nível do aviso, os assaltos na estrada e a época em que a descida costuma fechar. |
+| stingray-city | O texto é correto e prudente. Faltam o que fazer se a raia ferir, a espera para voar, a câmara hiperbárica e os avisos com data. |
+| tijuca-national-park | Nada proibido nem perigoso no texto; faltam os horários de entrada das trilhas, a que horas começa a ficar tarde e o 193. |
 | timanfaya-national-park | Regras e rotas certas; o preço de 12 euros está velho (hoje 30) e falta o alerta de ondas e de calima. |
+| torres-strait | Visto, crocodilo, corrente e estação chuvosa já estão certos. Falta o que fazer numa picada de água-viva, a declaração de febre amarela e o aviso dos governos. |
+| valdes-peninsula | Nada no texto barra ou põe o leitor em perigo direto. Faltam o seguro de saúde, a espera entre mergulho e voo, o hantavírus e o aviso dos governos com data. |
 | vinson-massif | Custo, operador, frio e resgate conferem. Falta dizer os sinais de mal de altitude, e a frase sobre a licença só vale para quem vai com operador. |
 | yellowstone-national-park | Nada grave: as regras de água quente, bisões e ursos batem com o NPS. Uncle Tom’s Trail está fechada de vez e falta o frio do inverno. |
 
@@ -4822,6 +4863,1906 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## fernando-de-noronha-marine-national-park (Brasil)
+**Resultado:** TROCAR GRAVE. O guia manda nadar no Sueste com tubarões, mas o parque suspendeu as atividades no mar ali; e o roteiro de 5 dias termina com mergulho, véspera ou dia do voo.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido não desaconselha (válido em 23/12/2026, atualizado em 17/11/2026), salvo rios do oeste do Amazonas. Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): Baía do Sueste: mar fechado
+- Onde: O que fazer, Baía do Sueste (inteiro)
+- pt, antigo: Uma baía rasa e protegida, onde se nada com tartarugas e, com sorte, com tubarões e raias. O snorkel é feito com colete e em grupos controlados.
+- pt, novo: Uma baía rasa com mangue, para andar na areia e olhar o mar. Não entre na água: o parque suspendeu as atividades no mar ali, depois de ataques graves de tubarão em 2015 e 2022. O aviso continua no site do parque em dezembro de 2026.
+- en, antigo: A shallow, sheltered bay where you swim with turtles and, with luck, sharks and rays. Snorkeling is done with a life vest and in controlled groups.
+- en, novo: A shallow bay with mangroves, for walking on the sand and looking at the sea. Do not go in the water: the park has suspended sea activities there, after serious shark attacks in 2015 and 2022. The notice is still on the park’s website in December 2026.
+- es, antigo: Una bahía poco profunda y protegida, donde se nada con tortugas y, con suerte, con tiburones y rayas. El snorkel se hace con chaleco y en grupos controlados.
+- es, novo: Una bahía poco profunda con manglar, para caminar por la arena y mirar el mar. No entres al agua: el parque suspendió ahí las actividades en el mar, tras ataques graves de tiburón en 2015 y 2022. El aviso sigue en el sitio del parque en diciembre de 2026.
+- fr, antigo: Une baie peu profonde et abritée, où l’on nage avec les tortues et, avec de la chance, avec des requins et des raies. Le snorkeling se pratique avec un gilet et en groupes encadrés.
+- fr, novo: Une baie peu profonde avec une mangrove, pour marcher sur le sable et regarder la mer. N’entrez pas dans l’eau : le parc y a suspendu les activités en mer, après de graves attaques de requin en 2015 et 2022. L’avis figure toujours sur le site du parc en décembre 2026.
+- Fonte: https://www.parnanoronha.com.br/en/avisos (página de avisos do parque, sem data); https://ohoje.com/2025/12/29/praia-interditada-por-tubaroes/ (29/12/2025). Lida em 24/12/2026
+
+### Troca 2 (GRAVE): etiqueta do Sueste
+- Onde: O que fazer, linha acima de Baía do Sueste
+- pt, antigo: Mar de Fora · snorkel com colete
+- pt, novo: Mar de Fora · só da areia, mar fechado
+- en, antigo: Mar de Fora · snorkeling with a life vest
+- en, novo: Mar de Fora · from the sand only, sea closed
+- es, antigo: Mar de Fora · snorkel con chaleco
+- es, novo: Mar de Fora · solo desde la arena, mar cerrado
+- fr, antigo: Mar de Fora · snorkeling avec gilet
+- fr, novo: Mar de Fora · depuis le sable seulement, mer fermée
+- Fonte: a mesma da troca 1. Lida em 24/12/2026
+
+### Troca 3 (GRAVE): regras do parque citam snorkel no Sueste
+- Onde: Dicas de segurança, Regras do parque (inteiro)
+- pt, antigo: Respeite os horários de cada praia, o uso de colete no Sueste e as áreas fechadas na temporada de desova das tartarugas.
+- pt, novo: Respeite os horários de cada praia e as áreas fechadas na temporada de desova das tartarugas. No Sueste, ninguém entra no mar. O acesso à cachoeira do Sancho também está proibido, por risco de deslizamento e queda de pedras. Antes de sair, leia os avisos no site do parque ou pergunte no Centro de Visitantes.
+- en, antigo: Respect each beach's hours, the life-vest rule at Sueste and the areas closed during turtle nesting season.
+- en, novo: Respect each beach’s hours and the areas closed during turtle nesting season. At Sueste, nobody goes in the sea. Access to the Sancho waterfall is also banned, because of landslide and rockfall risk. Before you set out, read the notices on the park’s website or ask at the Visitor Center.
+- es, antigo: Respete los horarios de cada playa, el uso de chaleco en el Sueste y las áreas cerradas en la temporada de desove de las tortugas.
+- es, novo: Respeta los horarios de cada playa y las áreas cerradas en la temporada de desove de las tortugas. En el Sueste nadie entra al mar. También está prohibido el acceso a la cascada del Sancho, por riesgo de deslizamiento y caída de piedras. Antes de salir, lee los avisos en el sitio del parque o pregunta en el Centro de Visitantes.
+- fr, antigo: Respectez les horaires de chaque plage, le port du gilet au Sueste et les zones fermées pendant la saison de ponte des tortues.
+- fr, novo: Respectez les horaires de chaque plage et les zones fermées pendant la saison de ponte des tortues. Au Sueste, personne n’entre dans la mer. L’accès à la cascade du Sancho est aussi interdit, à cause du risque de glissement de terrain et de chute de pierres. Avant de sortir, lisez les avis sur le site du parc ou demandez au centre des visiteurs.
+- Fonte: https://www.parnanoronha.com.br/en/avisos. Lida em 24/12/2026
+
+### Troca 4 (GRAVE): roteiro: Sueste só da areia
+- Onde: Roteiros, 3 dias, Dia 2 (inteiro)
+- pt, antigo: Dia 2: Mirante dos Golfinhos ao amanhecer, Baía do Sueste e Praia do Leão.
+- pt, novo: Dia 2: Mirante dos Golfinhos ao amanhecer, Baía do Sueste (só da areia) e Praia do Leão.
+- en, antigo: Day 2: Dolphin Lookout at dawn, Baía do Sueste and Praia do Leão.
+- en, novo: Day 2: Dolphin Lookout at dawn, Baía do Sueste (from the sand only) and Praia do Leão.
+- es, antigo: Día 2: Mirador de los Delfines al amanecer, Baía do Sueste y Praia do Leão.
+- es, novo: Día 2: Mirador de los Delfines al amanecer, Baía do Sueste (solo desde la arena) y Praia do Leão.
+- fr, antigo: Jour 2 : belvédère des Dauphins au lever du jour, Baía do Sueste et Praia do Leão.
+- fr, novo: Jour 2 : belvédère des Dauphins au lever du jour, Baía do Sueste (depuis le sable seulement) et Praia do Leão.
+- Fonte: a mesma da troca 1; trilha dos Golfinhos abre às 6h30 (protocolo ICMBio 02/2022). Lida em 24/12/2026
+
+### Troca 5 (GRAVE): mergulho longe do voo, parte 1
+- Onde: Roteiros, 5 dias, Dia 4 (inteiro)
+- pt, antigo: Dia 4: Piscina da Atalaia agendada e Praia da Conceição.
+- pt, novo: Dia 4: mergulho de batismo ou com cilindro, de manhã, e fim de tarde na vila.
+- en, antigo: Day 4: a booked visit to Piscina da Atalaia and Praia da Conceição.
+- en, novo: Day 4: an introductory or scuba dive in the morning, and a late afternoon in the village.
+- es, antigo: Día 4: Piscina da Atalaia con reserva y Praia da Conceição.
+- es, novo: Día 4: bautismo de buceo o buceo con tanque por la mañana, y final de la tarde en la villa.
+- fr, antigo: Jour 4 : piscine d’Atalaia sur réservation et Praia da Conceição.
+- fr, novo: Jour 4 : baptême de plongée ou plongée en bouteille le matin, et fin d’après-midi au village.
+- Fonte: https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/. Lida em 24/12/2026
+
+### Troca 6 (GRAVE): mergulho longe do voo, parte 2
+- Onde: Roteiros, 5 dias, Dia 5 (inteiro)
+- pt, antigo: Dia 5: mergulho de batismo ou com cilindro e fim de tarde na vila.
+- pt, novo: Dia 5: Piscina da Atalaia agendada e Praia da Conceição, sem mergulho com cilindro antes do voo.
+- en, antigo: Day 5: an introductory or scuba dive and a late afternoon in the village.
+- en, novo: Day 5: a booked visit to Piscina da Atalaia and Praia da Conceição, with no scuba diving before the flight.
+- es, antigo: Día 5: bautismo de buceo o buceo con tanque y final de la tarde en la villa.
+- es, novo: Día 5: Piscina da Atalaia con reserva y Praia da Conceição, sin buceo con tanque antes del vuelo.
+- fr, antigo: Jour 5 : baptême de plongée ou plongée en bouteille et fin d’après-midi au village.
+- fr, novo: Jour 5 : piscine d’Atalaia sur réservation et Praia da Conceição, sans plongée en bouteille avant le vol.
+- Fonte: a mesma da troca 5. Lida em 24/12/2026
+
+### Troca 7 (GRAVE): esperar antes de voar
+- Onde: O que fazer, Mergulho com cilindro
+- pt, antigo: (acrescentar depois de) Noronha é um dos melhores lugares do Brasil para mergulhar: paredões, cavernas, tartarugas, raias e tubarões. Há mergulho de batismo para quem nunca mergulhou e saídas para quem tem credencial.
+- pt, novo: Deixe o mergulho longe do voo: espere pelo menos 12 horas depois de um só mergulho simples e 18 horas depois de vários mergulhos (DAN). Só se sai da ilha de avião ou de barco.
+- en, antigo: (acrescentar depois de) Noronha is one of the best places in Brazil to dive: walls, caves, turtles, rays and sharks. There are introductory dives for first-timers and outings for certified divers.
+- en, novo: Keep diving well away from your flight: wait at least 12 hours after a single simple dive and 18 hours after several dives (DAN). The only way off the island is by plane or boat.
+- es, antigo: (acrescentar depois de) Noronha es uno de los mejores lugares de Brasil para bucear: paredones, cuevas, tortugas, rayas y tiburones. Hay bautismos para quien nunca buceó y salidas para buceadores con certificación.
+- es, novo: Deja el buceo lejos del vuelo: espera al menos 12 horas después de una sola inmersión simple y 18 horas después de varias (DAN). De la isla solo se sale en avión o en barco.
+- fr, antigo: (acrescentar depois de) Noronha est l’un des meilleurs endroits du Brésil pour plonger : tombants, grottes, tortues, raies et requins. Il existe des baptêmes pour ceux qui n’ont jamais plongé et des sorties pour les plongeurs certifiés.
+- fr, novo: Éloignez la plongée du vol : attendez au moins 12 heures après une seule plongée simple et 18 heures après plusieurs plongées (DAN). On ne quitte l’île qu’en avion ou en bateau.
+- Fonte: a mesma da troca 5. Lida em 24/12/2026
+
+### Troca 8 (GRAVE): temporada de ondas e afogamento
+- Onde: Dicas de segurança, Mar de Fora
+- pt, antigo: (acrescentar depois de) O lado voltado para o Atlântico tem correntes e ondas fortes em boa parte do ano. Entre na água só onde o parque permite e siga as orientações dos condutores.
+- pt, novo: O Mar de Dentro também é perigoso de janeiro a maio, a temporada de ondas maiores. Em 9 de março de 2026 um turista morreu levado pelo mar na Praia do Meio. Pergunte ao guarda-vidas antes de entrar e não entre com bandeira preta, que marca praia sem guarda-vidas.
+- en, antigo: (acrescentar depois de) The side facing the Atlantic has strong currents and waves for much of the year. Only go in the water where the park allows it, and follow the guides' instructions.
+- en, novo: The Mar de Dentro is also dangerous from January to May, the season of bigger waves. On 9 March 2026 a tourist died after the sea swept him away at Praia do Meio. Ask the lifeguard before going in, and stay out where there is a black flag, which marks a beach with no lifeguard.
+- es, antigo: (acrescentar depois de) El lado que mira al Atlántico tiene corrientes y olas fuertes buena parte del año. Entre al agua solo donde el parque lo permite y siga las indicaciones de los conductores.
+- es, novo: El Mar de Dentro también es peligroso de enero a mayo, la temporada de olas más grandes. El 9 de marzo de 2026 murió un turista arrastrado por el mar en la Praia do Meio. Pregunta al salvavidas antes de entrar y no entres con bandera negra, que marca una playa sin salvavidas.
+- fr, antigo: (acrescentar depois de) Le côté tourné vers l’Atlantique connaît des courants et des vagues forts une bonne partie de l’année. N’entrez dans l’eau que là où le parc l’autorise et suivez les consignes des guides.
+- fr, novo: Le Mar de Dentro est lui aussi dangereux de janvier à mai, la saison des plus grosses vagues. Le 9 mars 2026, un touriste est mort emporté par la mer à la Praia do Meio. Demandez au sauveteur avant d’entrer dans l’eau et n’y allez pas s’il y a un drapeau noir, qui signale une plage sans sauveteur.
+- Fonte: https://www.parnanoronha.com.br/en/avisos ; https://www.diariodolitoral.com.br/cotidiano/perigo-no-mar-noronha-tera-praias-sem-guarda-vidas-ate-27-de-marco-mor/ (março de 2026). Lida em 24/12/2026
+
+### Troca 9 (GRAVE): queda de pedras na Baía dos Porcos
+- Onde: O que fazer, Baía dos Porcos
+- pt, antigo: (acrescentar depois de) Uma pequena enseada de pedras e piscinas naturais aos pés do Morro Dois Irmãos. Chega-se caminhando pelas rochas a partir da Cacimba do Padre, de preferência na maré baixa.
+- pt, novo: O lado esquerdo da praia e a piscina natural dali estão fechados por risco de queda de pedras. Só passe na maré baixa e com mar calmo, com o capacete que o parque exige no trecho a pé.
+- en, antigo: (acrescentar depois de) A small cove of rocks and natural pools at the foot of Morro Dois Irmãos. You reach it by walking over the rocks from Cacimba do Padre, ideally at low tide.
+- en, novo: The left side of the beach and the natural pool there are closed because of rockfall risk. Only cross at low tide and in calm seas, wearing the helmet the park requires on the stretch on foot.
+- es, antigo: (acrescentar depois de) Una pequeña ensenada de piedras y piscinas naturales al pie del Morro Dois Irmãos. Se llega caminando por las rocas desde la Cacimba do Padre, de preferencia con marea baja.
+- es, novo: El lado izquierdo de la playa y la piscina natural de ahí están cerrados por riesgo de caída de piedras. Pasa solo con marea baja y mar en calma, con el casco que el parque exige en el tramo a pie.
+- fr, antigo: (acrescentar depois de) Une petite crique de rochers et de piscines naturelles au pied du Morro Dois Irmãos. On y accède à pied par les rochers depuis la Cacimba do Padre, de préférence à marée basse.
+- fr, novo: Le côté gauche de la plage et sa piscine naturelle sont fermés à cause du risque de chute de pierres. Ne passez qu’à marée basse et par mer calme, avec le casque exigé par le parc sur la partie à pied.
+- Fonte: https://www.parnanoronha.com.br/en/avisos ; capacete: protocolo ICMBio 02/2022, https://www.parnanoronha.com.br/_files/ugd/2b2627_71ead94749664cae9df5f298378d3a5e.pdf. Lida em 24/12/2026
+
+### Troca 10 (leve): tubarão: caso de 2026
+- Onde: Dicas de segurança, Vida marinha
+- pt, antigo: (acrescentar depois de) Não toque, não persiga e não alimente tartarugas, tubarões ou peixes. Mantenha distância e nunca pise nos corais.
+- pt, novo: Não entre na água com comida nem jogue restos no mar. Em 9 de janeiro de 2026 uma turista foi mordida por um tubarão em mergulho livre na área da Anpesca.
+- en, antigo: (acrescentar depois de) Do not touch, chase or feed turtles, sharks or fish. Keep your distance and never step on coral.
+- en, novo: Do not go in the water with food or throw scraps into the sea. On 9 January 2026 a tourist was bitten by a shark while freediving in the Anpesca area.
+- es, antigo: (acrescentar depois de) No toque, no persiga ni alimente tortugas, tiburones o peces. Mantenga la distancia y nunca pise los corales.
+- es, novo: No entres al agua con comida ni tires restos al mar. El 9 de enero de 2026 un tiburón mordió a una turista que hacía buceo libre en la zona de Anpesca.
+- fr, antigo: (acrescentar depois de) Ne touchez pas, ne poursuivez pas et ne nourrissez pas les tortues, les requins ou les poissons. Gardez vos distances et ne marchez jamais sur les coraux.
+- fr, novo: N’entrez pas dans l’eau avec de la nourriture et ne jetez pas de restes à la mer. Le 9 janvier 2026, une touriste a été mordue par un requin en apnée dans la zone d’Anpesca.
+- Fonte: https://www.folhape.com.br/noticias/fernando-de-noronha-apos-incidente-com-tubarao-icmbio-faz/461675/ (15/01/2026). Lida em 24/12/2026
+
+### Troca 11 (leve): taxa muda em janeiro
+- Onde: Custos, Taxa de Preservação Ambiental
+- pt, antigo: (acrescentar depois de) R$ 105,79 por dia desde 1º de janeiro de 2026, com valor progressivo para estadias longas
+- pt, novo: ; o valor costuma subir em janeiro e o de 2027 ainda não tinha saído em 24 de dezembro de 2026: confira no site do governo da ilha
+- en, antigo: (acrescentar depois de) R$105.79 per day since January 1, 2026, with a progressive rate for long stays
+- en, novo: ; it usually goes up in January, and the 2027 rate was not out yet on 24 December 2026: check the island government’s website
+- es, antigo: (acrescentar depois de) R$105,79 por día desde el 1 de enero de 2026, con valor progresivo para estadías largas
+- es, novo: ; suele subir en enero y el valor de 2027 aún no había salido el 24 de diciembre de 2026: consulta el sitio del gobierno de la isla
+- fr, antigo: (acrescentar depois de) 105,79 R$ par jour depuis le 1er janvier 2026, avec un montant progressif pour les longs séjours
+- fr, novo:  ; il augmente en général en janvier et le tarif de 2027 n’était pas encore publié le 24 décembre 2026 : vérifiez sur le site du gouvernement de l’île
+- Fonte: reajustes de janeiro de 2024, 2025 e 2026: https://brasilturis.com.br/2026/01/02/taxa-de-preservacao-ambiental-em-fernando-de-noronha-tem-reajuste-de-44-em-2026/. Lida em 24/12/2026
+
+### Troca 12 (leve): aviso oficial e visto
+- Onde: Dicas de segurança, item novo depois de Pedras e ouriços
+- pt, antigo: (acrescentar depois de) Rochas escorregadias e ouriços-do-mar causam a maioria dos ferimentos. Use sapatilha nas áreas de pedra.
+- pt, novo: Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). O Reino Unido não desaconselha esta região (23 de dezembro de 2026). Leia o aviso do seu governo antes de ir. Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar. Outros países: veja com o consulado do Brasil. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185.
+- en, antigo: (acrescentar depois de) Slippery rocks and sea urchins cause most injuries. Wear water shoes in rocky areas.
+- en, novo: Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). The United Kingdom does not advise against this region (23 December 2026). Read your government’s advice before you go. Visa: holders of United States, Canadian or Australian passports need an e-Visa before boarding. Other countries: check with the Brazilian consulate. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185.
+- es, antigo: (acrescentar depois de) Las rocas resbaladizas y los erizos de mar causan la mayoría de las heridas. Use escarpines en las zonas de piedra.
+- es, novo: Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). El Reino Unido no desaconseja esta región (23 de diciembre de 2026). Lee el aviso de tu gobierno antes de ir. Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar. Otros países: consulta con el consulado de Brasil. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185.
+- fr, antigo: (acrescentar depois de) Les rochers glissants et les oursins causent la plupart des blessures. Portez des chaussons aquatiques dans les zones rocheuses.
+- fr, novo: Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Le Royaume-Uni ne déconseille pas cette région (23 décembre 2026). Lisez l’avis de votre gouvernement avant de partir. Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer. Autres pays : voyez avec le consulat du Brésil. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/brazil.html (31/08/2026); https://www.gov.uk/foreign-travel-advice/brazil (válido em 23/12/2026); visto e febre amarela: ver /home/claude/l11/bloco-brasil.md. Lida em 24/12/2026
+
+**Conferido e certo:** ingresso R$ 196,50 (brasileiros) e R$ 393, 10 dias, isenções (site do parque); Capim-Açu e Pontinha–Caieira com guia e agendamento; Atalaia com agendamento; Cacimba, Boldró e Conceição sem ingresso; proibido nadar na Baía dos Golfinhos; Centro de Visitantes no Boldró. Febre amarela: Pernambuco não está entre os estados com indicação de vacina (TravelHealthPro), por isso a linha não entra neste guia.
+
+**Não confirmado:** datas dos avisos do site do parque (a página não mostra); TPA de 2027 (não achada: reler em janeiro). Horário da escada do Sancho: há hora de descer e hora de subir (protocolo de 2022), o visitante deve perguntar na entrada. Capacidade da câmara hiperbárica da ilha: não conferida.
+
+---
+
+## pico-da-neblina-national-park (Brasil)
+**Resultado:** TROCAR GRAVE. A área está na faixa em que os EUA dizem para não viajar e o Reino Unido só aceita viagem essencial, e o guia não diz; malária não é citada numa das áreas de maior transmissão do país; vacina, atestado e seguro com resgate são obrigatórios.
+**Aviso:** EUA nível 2 no país (31/08/2026), mas "não viajar" a menos de 160 km da fronteira com Venezuela e Colômbia; Reino Unido: só viagem essencial no rio Negro e afluentes ao norte ou oeste de Barcelos (válido em 23/12/2026). Região do guia: DENTRO das duas áreas.
+
+### Troca 1 (GRAVE): aviso de não viajar
+- Onde: Segurança, item novo depois das regras da Terra Indígena
+- pt, antigo: (acrescentar depois de) Siga sempre as orientações dos guias yanomami e as regras de convivência na Terra Indígena.
+- pt, novo: Avisos oficiais: os Estados Unidos dizem para não viajar, por nenhum motivo, a menos de 160 km das fronteiras com a Venezuela e a Colômbia (31 de agosto de 2026). O pico e Maturacá ficam nessa faixa. O Reino Unido só aceita viagem essencial no rio Negro e nos afluentes acima de Barcelos, por causa de grupos armados e tráfico (23 de dezembro de 2026). A França desaconselha formalmente a fronteira com a Venezuela (15 de setembro de 2026). Ir contra o aviso do seu governo pode anular o seguro: pergunte por escrito à seguradora. Americanos, canadenses e australianos precisam de visto eletrônico (e-Visa) antes de embarcar.
+- en, antigo: (acrescentar depois de) Always follow the Yanomami guides’ instructions and the rules for visiting Indigenous land.
+- en, novo: Official advice: the United States says not to travel, for any reason, within 160 km of the borders with Venezuela and Colombia (31 August 2026). The peak and Maturacá are inside that strip. The United Kingdom advises against all but essential travel on the Rio Negro and its tributaries above Barcelos, because of armed groups and drug trafficking (23 December 2026). France formally advises against the Venezuelan border (15 September 2026). Going against your government’s advice can void your insurance: ask your insurer in writing. United States, Canadian and Australian visitors need an e-Visa before boarding.
+- es, antigo: (acrescentar depois de) Siga siempre las indicaciones de los guías yanomami y las reglas de convivencia en la Tierra Indígena.
+- es, novo: Avisos oficiales: Estados Unidos dice que no se viaje, por ningún motivo, a menos de 160 km de las fronteras con Venezuela y Colombia (31 de agosto de 2026). El pico y Maturacá están en esa franja. El Reino Unido solo acepta viajes esenciales en el río Negro y sus afluentes por encima de Barcelos, por grupos armados y narcotráfico (23 de diciembre de 2026). Francia desaconseja formalmente la frontera con Venezuela (15 de septiembre de 2026). Ir contra el aviso de tu gobierno puede anular el seguro: pregunta por escrito a la aseguradora. Estadounidenses, canadienses y australianos necesitan el visado electrónico (e-Visa) antes de embarcar.
+- fr, antigo: (acrescentar depois de) Suivez toujours les consignes des guides yanomami et les règles de visite en terre indigène.
+- fr, novo: Avis officiels : les États-Unis demandent de ne pas voyager, pour quelque raison que ce soit, à moins de 160 km des frontières avec le Venezuela et la Colombie (31 août 2026). Le pic et Maturacá sont dans cette bande. Le Royaume-Uni n’admet que les voyages essentiels sur le rio Negro et ses affluents en amont de Barcelos, à cause de groupes armés et du trafic de drogue (23 décembre 2026). La France déconseille formellement la frontière avec le Venezuela (15 septembre 2026). Aller contre l’avis de votre gouvernement peut annuler votre assurance : interrogez l’assureur par écrit. Américains, Canadiens et Australiens doivent avoir le visa électronique (e-Visa) avant d’embarquer.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/brazil.html (31/08/2026); https://www.gov.uk/foreign-travel-advice/brazil e https://gov.uk/foreign-travel-advice/brazil/regional-risks ; https://www.diplomatie.gouv.fr/fr/information-par-pays/bresil/conseils-aux-voyageurs-securite (15/09/2026). Lida em 24/12/2026
+
+### Troca 2 (GRAVE): malária, vacinas e atestado
+- Onde: Segurança, linha das vacinas (inteiro)
+- pt, antigo: Vacinas, exames e treinamento são definidos pela operadora antes da viagem; confirme com antecedência.
+- pt, novo: Há muita malária: o município de São Gabriel da Cachoeira teve 10.966 casos em 2024. Semanas antes da viagem, pergunte a um médico sobre remédio preventivo, que o CDC dos Estados Unidos recomenda para o Amazonas. Use repelente, manga comprida e mosquiteiro. Febre durante a viagem ou nos meses seguintes: procure um serviço de saúde no mesmo dia e diga onde esteve. O ICMBio exige comprovante de vacina contra febre amarela, tomada pelo menos 10 dias antes, e contra covid-19, e atestado médico para a atividade.
+- en, antigo: Vaccinations, medical checks and training are set by the operator before the trip; confirm well in advance.
+- en, novo: Malaria is common: the municipality of São Gabriel da Cachoeira had 10,966 cases in 2024. Weeks before the trip, ask a doctor about preventive medicine, which the US CDC recommends for Amazonas. Use repellent, long sleeves and a mosquito net. If you have a fever during the trip or in the months after it, see a health service the same day and say where you have been. ICMBio requires proof of vaccination against yellow fever, given at least 10 days before, and against covid-19, plus a medical certificate for the activity.
+- es, antigo: Vacunas, exámenes y entrenamiento los define la operadora antes del viaje; confírmelos con antelación.
+- es, novo: Hay mucha malaria: el municipio de São Gabriel da Cachoeira tuvo 10.966 casos en 2024. Semanas antes del viaje, pregunta a un médico por la medicación preventiva, que los CDC de Estados Unidos recomiendan para Amazonas. Usa repelente, manga larga y mosquitero. Si tienes fiebre durante el viaje o en los meses siguientes, ve a un servicio de salud el mismo día y di dónde has estado. El ICMBio exige comprobante de vacuna contra la fiebre amarilla, puesta al menos 10 días antes, y contra la covid-19, y certificado médico para la actividad.
+- fr, antigo: Vaccins, examens et entraînement sont fixés par l’opérateur avant le voyage ; vérifiez-les bien à l’avance.
+- fr, novo: Le paludisme est très présent : la commune de São Gabriel da Cachoeira a compté 10 966 cas en 2024. Des semaines avant le voyage, interrogez un médecin sur le traitement préventif, que les CDC des États-Unis recommandent pour l’Amazonas. Utilisez répulsif, manches longues et moustiquaire. En cas de fièvre pendant le voyage ou dans les mois qui suivent, consultez le jour même et dites où vous êtes allé. L’ICMBio exige une preuve de vaccination contre la fièvre jaune, faite au moins 10 jours avant, et contre la covid-19, ainsi qu’un certificat médical pour l’activité.
+- Fonte: edital ICMBio de credenciamento de 2026, item 7.1, https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/copy_of_SEI_023144826_Edital_de_Credenciamento.pdf ; casos: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/malaria/situacao-epidemiologica-da-malaria/indicadores/lista-de-municipios-pertencentes-as-areas-de-risco-04-11-2024 ; https://cdc.gov/yellow-book/hcp/americas-caribbean/brazil.html. Lida em 24/12/2026
+
+### Troca 3 (GRAVE): seguro com resgate e cobra
+- Onde: Segurança, linha do resgate
+- pt, antigo: (acrescentar depois de) Não há resgate rápido: qualquer evacuação depende de barco ou helicóptero.
+- pt, novo: O ICMBio exige seguro viagem que cubra resgate. Pergunte à operadora qual é o plano de resgate, se o grupo leva telefone satelital e quem tem curso de socorro em área remota. Cobra: lave com água e sabão, não faça torniquete, não corte nem sugue, e avise o guia na hora. Segundo o Ministério da Saúde, há soro contra jararaca no posto de saúde de Maturacá e no Hospital de Guarnição de São Gabriel da Cachoeira, (97) 3471-1413.
+- en, antigo: (acrescentar depois de) There is no quick rescue: any evacuation depends on boat or helicopter.
+- en, novo: ICMBio requires travel insurance that covers rescue. Ask the operator what the rescue plan is, whether the group carries a satellite phone and who is trained in remote-area first aid. Snakes: wash with soap and water, do not use a tourniquet, do not cut or suck the wound, and tell the guide at once. According to the Health Ministry, there is antivenom for lanceheads (jararaca) at the Maturacá health post and at the Hospital de Guarnição in São Gabriel da Cachoeira, (97) 3471-1413.
+- es, antigo: (acrescentar depois de) No hay rescate rápido: cualquier evacuación depende de lancha o helicóptero.
+- es, novo: El ICMBio exige un seguro de viaje que cubra el rescate. Pregunta a la operadora cuál es el plan de rescate, si el grupo lleva teléfono satelital y quién tiene formación de auxilio en zona remota. Serpientes: lava con agua y jabón, no hagas torniquete, no cortes ni succiones, y avisa al guía enseguida. Según el Ministerio de Salud, hay suero contra la yarará (jararaca) en el puesto de salud de Maturacá y en el Hospital de Guarnição de São Gabriel da Cachoeira, (97) 3471-1413.
+- fr, antigo: (acrescentar depois de) Pas de secours rapide : toute évacuation dépend d’un bateau ou d’un hélicoptère.
+- fr, novo: L’ICMBio exige une assurance voyage qui couvre le secours. Demandez à l’opérateur quel est le plan de secours, si le groupe a un téléphone satellite et qui est formé au secours en zone isolée. Serpents : lavez à l’eau et au savon, pas de garrot, n’incisez pas, n’aspirez pas, et prévenez aussitôt le guide. Selon le ministère de la Santé, il y a du sérum contre le jararaca au poste de santé de Maturacá et à l’Hospital de Guarnição de São Gabriel da Cachoeira, (97) 3471-1413.
+- Fonte: edital de 2026, itens 5.1, 4.6 e 7.1; soro: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia/amazonas. Lida em 24/12/2026
+
+### Troca 4 (leve): situação em 2026
+- Onde: Quando ir
+- pt, antigo: (acrescentar depois de) As expedições do Yaripo saem em datas fixas definidas pelas operadoras com os Yanomami; na temporada 2024/2025, foram 12 saídas entre setembro de 2024 e dezembro de 2025. Chove o ano todo na região: conte com lama, rios cheios e o cume quase sempre coberto de nuvens.
+- pt, novo: Em junho de 2026 o ICMBio credenciou quatro operadoras: Roraima Adventures, Vivalá, Trilhas Tur e Canarinha Turismo. O roteiro padrão do edital tem 11 dias e grupos de até 10 pessoas. Não achamos o calendário de 2027: peça a data por escrito e confira com o ICMBio se a visita está liberada.
+- en, antigo: (acrescentar depois de) Yaripo expeditions leave on fixed dates set by the operators with the Yanomami; in the 2024/2025 season there were 12 departures between September 2024 and December 2025. It rains all year: expect mud, high rivers and a summit almost always in cloud.
+- en, novo: In June 2026 ICMBio accredited four operators: Roraima Adventures, Vivalá, Trilhas Tur and Canarinha Turismo. The standard route in the call for operators takes 11 days, with groups of up to 10 people. We did not find the 2027 calendar: get the date in writing and check with ICMBio that visits are allowed.
+- es, antigo: (acrescentar depois de) Las expediciones del Yaripo salen en fechas fijas definidas por las operadoras con los yanomami; en la temporada 2024/2025 hubo 12 salidas entre septiembre de 2024 y diciembre de 2025. Llueve todo el año: cuente con barro, ríos crecidos y la cumbre casi siempre cubierta de nubes.
+- es, novo: En junio de 2026 el ICMBio acreditó a cuatro operadoras: Roraima Adventures, Vivalá, Trilhas Tur y Canarinha Turismo. La ruta estándar de la convocatoria dura 11 días, con grupos de hasta 10 personas. No encontramos el calendario de 2027: pide la fecha por escrito y confirma con el ICMBio que la visita está permitida.
+- fr, antigo: (acrescentar depois de) Les expéditions Yaripo partent à dates fixes, choisies par les opérateurs avec les Yanomami ; lors de la saison 2024/2025, il y a eu 12 départs entre septembre 2024 et décembre 2025. Il pleut toute l’année : comptez avec la boue, des rivières hautes et un sommet presque toujours dans les nuages.
+- fr, novo: En juin 2026, l’ICMBio a agréé quatre opérateurs : Roraima Adventures, Vivalá, Trilhas Tur et Canarinha Turismo. L’itinéraire type de l’appel dure 11 jours, avec des groupes de 10 personnes au plus. Nous n’avons pas trouvé le calendrier 2027 : demandez la date par écrit et vérifiez auprès de l’ICMBio que la visite est autorisée.
+- Fonte: resultado de 08 e 10/06/2026, https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/SEI_023580672_Resultado.pdf ; edital de 2026, itens 5.3 e 5.4. Lida em 24/12/2026
+
+**Conferido e certo:** visita só pelo Yaripo, com operadora credenciada; repasse de 8,5% (atualização do projeto, válida a partir de 2026); guias yanomami; sem visita por conta própria.
+
+**Não confirmado:** preço de 2026/27 (só achamos R$ 23.000 numa página da Vivalá com datas de 2025; o texto já manda consultar); calendário de saídas; se estrangeiro precisa de autorização própria da Funai: a operadora deve responder. O TravelHealthPro (britânico) classifica a malária na Amazônia como risco baixo e não indica remédio a todos; o CDC indica. Por isso o texto manda falar com um médico.
+
+---
+
+## lencois-maranhenses-national-park (Brasil)
+**Resultado:** TROCAR GRAVE. Em junho de 2026 um turista morreu ao atravessar uma lagoa a nado e outro ficou sem movimentos ao mergulhar de cabeça. O guia não avisa de nenhum dos dois riscos.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido: só desaconselha, salvo viagem essencial, rios do oeste do Amazonas (17/11/2026, válida em 23/12/2026). Região do guia: fora da área desaconselhada.
+
+### Troca 1 (GRAVE): mergulho de cabeça e travessia a nado
+- Onde: Dicas de segurança, Lagoas
+- pt, antigo: (acrescentar depois de) Algumas lagoas são fundas e têm desníveis repentinos. Não nade sozinho, e evite nadar depois de comer.
+- pt, novo: Entre andando e não mergulhe de cabeça: a água pode ser rasa. Não tente atravessar uma lagoa a nado. Em junho de 2026, um turista perdeu os movimentos do pescoço para baixo ao mergulhar em Barreirinhas, e outro morreu ao tentar atravessar uma lagoa em Santo Amaro.
+- en, antigo: (acrescentar depois de) Some lagoons are deep and have sudden drop-offs. Do not swim alone, and avoid swimming right after eating.
+- en, novo: Walk in and never dive head first: the water may be shallow. Do not try to swim across a lagoon. In June 2026 one visitor lost movement from the neck down after diving in Barreirinhas, and another died trying to swim across a lagoon in Santo Amaro.
+- es, antigo: (acrescentar depois de) Algunas lagunas son profundas y tienen desniveles repentinos. No nades solo y evita nadar después de comer.
+- es, novo: Entra caminando y no te tires de cabeza: el agua puede ser poco profunda. No intentes cruzar una laguna a nado. En junio de 2026, un turista perdió el movimiento del cuello para abajo al zambullirse en Barreirinhas, y otro murió al intentar cruzar una laguna en Santo Amaro.
+- fr, antigo: (acrescentar depois de) Certains lagons sont profonds et présentent des dénivelés soudains. Ne nagez pas seul et évitez de vous baigner après avoir mangé.
+- fr, novo: Entrez en marchant et ne plongez pas la tête la première : l’eau peut être peu profonde. N’essayez pas de traverser un lagon à la nage. En juin 2026, un touriste a perdu l’usage de son corps sous le cou après un plongeon à Barreirinhas, et un autre est mort en voulant traverser un lagon à Santo Amaro.
+- Fonte: O Imparcial, https://oimparcial.com.br/noticias/2026/06/turista-de-sp-que-mergulhou-em-lagoa-nos-lencois-maranhenses-perde-os-movimentos-do-pescoco-para-baixo/ (05/06/2026) e https://oimparcial.com.br/brasil/2026/06/turista-morre-apos-se-afogar-em-lagoa-nos-lencois-maranhenses/ (15/06/2026). Lidas em 24/12/2026
+
+### Troca 2 (leve): água na travessia a pé
+- Onde: Roteiros, Para aventureiros
+- pt, antigo: (acrescentar depois de) Para aventureiros: a travessia a pé é a melhor forma de conhecer os Lençóis. Você caminha cedo e no fim da tarde, para fugir do sol, nada em lagoas onde não há mais ninguém e dorme na casa de quem vive dentro do parque. Contrate guia credenciado e combine o transporte de bagagem. Pelas regras de 2026 do ICMBio, cada guia leva no máximo dez pessoas, os pontos de apoio pedem reserva antecipada e o grupo precisa carregar coletores para os dejetos. Vidro e fogueira são proibidos.
+- pt, novo: O ICMBio pede pelo menos três litros de água por pessoa por dia na travessia.
+- en, antigo: (acrescentar depois de) For adventurers: the crossing on foot is the best way to know the Lençóis. You walk early and late in the day to avoid the sun, swim in lagoons with no one else around and sleep in the homes of people who live inside the park. Hire a licensed guide and arrange luggage transport. Under the 2026 rules of ICMBio, the park agency, each guide takes ten people at most, the support points must be booked ahead and the group has to carry bags for human waste. Glass and campfires are banned.
+- en, novo: ICMBio asks for at least three litres of water per person per day on the crossing.
+- es, antigo: (acrescentar depois de) Para aventureros: la travesía a pie es la mejor forma de conocer los Lençóis. Caminas temprano y al final de la tarde para huir del sol, nadas en lagunas donde no hay nadie más y duermes en la casa de quienes viven dentro del parque. Contrata un guía acreditado y acuerda el transporte del equipaje. Según las reglas de 2026 del ICMBio, el organismo del parque, cada guía lleva como máximo a diez personas, los puntos de apoyo piden reserva previa y el grupo debe llevar bolsas para los desechos humanos. El vidrio y las fogatas están prohibidos.
+- es, novo: El ICMBio pide al menos tres litros de agua por persona y día en la travesía.
+- fr, antigo: (acrescentar depois de) Pour les aventuriers : la traversée à pied est la meilleure façon de découvrir les Lençóis. Vous marchez tôt le matin et en fin d’après-midi, pour fuir le soleil, vous nagez dans des lagons où il n’y a personne d’autre et vous dormez chez ceux qui vivent à l’intérieur du parc. Engagez un guide agréé et organisez le transport des bagages. Selon les règles de 2026 de l’ICMBio, l’organisme du parc, chaque guide emmène dix personnes au maximum, les points d’accueil se réservent à l’avance et le groupe doit emporter des sacs pour les déjections. Le verre et les feux de camp sont interdits.
+- fr, novo: L’ICMBio demande au moins trois litres d’eau par personne et par jour pour la traversée.
+- Fonte: ICMBio, Orientações ao visitante, https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/parna-dos-lencois-maranhenses/paginas-site-parna-dos-lencois-maranhenses-ma/orientacoes-ao-visitante, 14/08/2026, lida em 24/12/2026
+
+### Troca 3 (leve): lagoas de 2027 podem encher menos
+- Onde: Melhor época
+- pt, antigo: (acrescentar depois de) As lagoas não são alimentadas por rios: elas se formam com a chuva, que cai de janeiro a maio e fica presa sobre uma camada impermeável debaixo da areia. Por isso o parque muda completamente ao longo do ano. O nível depende do quanto choveu, e varia de um ano para o outro.
+- pt, novo: Atenção em 2027: com o El Niño, o INMET prevê menos chuva que o normal de janeiro a março no norte do Maranhão. As lagoas podem encher menos ou secar mais cedo. Peça à agência fotos da semana antes de comprar.
+- en, antigo: (acrescentar depois de) The lagoons are not fed by rivers: they form with the rain, which falls from January to May and is trapped above an impermeable layer beneath the sand. That is why the park changes completely through the year. Water levels depend on how much it rained and vary from year to year.
+- en, novo: Note for 2027: with El Niño, INMET, the Brazilian weather service, forecasts less rain than normal from January to March in northern Maranhão. The lagoons may fill less or dry sooner. Ask the agency for photos from that week before you buy.
+- es, antigo: (acrescentar depois de) Las lagunas no se alimentan de ríos: se forman con la lluvia, que cae de enero a mayo y queda atrapada sobre una capa impermeable bajo la arena. Por eso el parque cambia por completo a lo largo del año. El nivel depende de cuánto llovió y varía de un año a otro.
+- es, novo: Atención en 2027: con El Niño, el INMET, el servicio meteorológico de Brasil, prevé menos lluvia de lo normal de enero a marzo en el norte de Maranhão. Las lagunas pueden llenarse menos o secarse antes. Pide a la agencia fotos de esa semana antes de comprar.
+- fr, antigo: (acrescentar depois de) Les lagons ne sont pas alimentés par des rivières : ils se forment avec la pluie, qui tombe de janvier à mai et reste piégée sur une couche imperméable sous le sable. C’est pourquoi le parc change complètement au fil de l’année. Le niveau dépend de la quantité de pluie tombée et varie d’une année à l’autre.
+- fr, novo: Attention en 2027 : avec El Niño, l’INMET, le service météo du Brésil, prévoit moins de pluie que la normale de janvier à mars dans le nord du Maranhão. Les lagons peuvent moins se remplir ou s’assécher plus tôt. Demandez à l’agence des photos de la semaine avant d’acheter.
+- Fonte: INMET, Prognóstico de verão 2027, https://portal.inmet.gov.br/uploads/notastecnicas/Prognostico_verao_2027_CASC.pdf, dezembro de 2026, lida em 24/12/2026. O efeito nas lagoas é dedução nossa: por isso o texto diz "podem"
+
+### Troca 4 (leve): avisos oficiais, visto, vacina e telefones (bloco comum do Brasil)
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Leve dinheiro em espécie para Atins, Caburé e os oásis. Avise alguém do seu roteiro antes de entrar no parque.
+- pt, novo: Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). Pedem para não ir a favelas nem a menos de 160 km de boa parte das fronteiras terrestres. O Reino Unido só desaconselha viagens não essenciais a alguns rios do oeste do Amazonas (23 de dezembro de 2026). Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar, desde 10 de abril de 2025. Britânicos e espanhóis não precisam para turismo de até 90 dias. Outros países: veja com o consulado do Brasil. Febre amarela: o Brasil não exige a vacina da maioria dos visitantes, mas o Ministério da Saúde a recomenda no país inteiro. Tome pelo menos 10 dias antes. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Leia o aviso do seu governo antes de ir.
+- en, antigo: (acrescentar depois de) Bring cash for Atins, Caburé and the oases. Tell someone your route before entering the park.
+- en, novo: Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). It says not to go to favelas or within 160 km of most of the land borders. The United Kingdom only advises against non-essential travel on some rivers in western Amazonas (23 December 2026). Visa: holders of United States, Canadian or Australian passports have needed an e-Visa before boarding since 10 April 2025. British and Spanish visitors do not need one for tourism of up to 90 days. Other countries: check with the Brazilian consulate. Yellow fever: Brazil does not require the vaccine from most visitors, but the Ministry of Health recommends it for the whole country. Have it at least 10 days before. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Read your government’s advice before you go.
+- es, antigo: (acrescentar depois de) Lleva efectivo para Atins, Caburé y los oasis. Avisa a alguien de tu itinerario antes de entrar al parque.
+- es, novo: Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). Pide no ir a favelas ni a menos de 160 km de buena parte de las fronteras terrestres. El Reino Unido solo desaconseja los viajes no esenciales a algunos ríos del oeste de Amazonas (23 de diciembre de 2026). Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar, desde el 10 de abril de 2025. Británicos y españoles no lo necesitan para turismo de hasta 90 días. Otros países: consulta con el consulado de Brasil. Fiebre amarilla: Brasil no exige la vacuna a la mayoría de los visitantes, pero el Ministerio de Salud la recomienda en todo el país. Póntela al menos 10 días antes. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Lee el aviso de tu gobierno antes de ir.
+- fr, antigo: (acrescentar depois de) Prévoyez des espèces pour Atins, Caburé et les oasis. Informez quelqu’un de votre itinéraire avant d’entrer dans le parc.
+- fr, novo: Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Ils demandent de ne pas aller dans les favelas ni à moins de 160 km d’une bonne partie des frontières terrestres. Le Royaume-Uni déconseille seulement les voyages non essentiels sur certains fleuves de l’ouest de l’Amazonas (23 décembre 2026). Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer, depuis le 10 avril 2025. Britanniques et Espagnols n’en ont pas besoin pour un séjour touristique de 90 jours au plus. Autres pays : voyez avec le consulat du Brésil. Fièvre jaune : le Brésil n’exige pas le vaccin de la plupart des visiteurs, mais le ministère de la Santé le recommande dans tout le pays. Faites-le au moins 10 jours avant. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Lisez l’avis de votre gouvernement avant de partir.
+- Fonte: bloco comum /home/claude/l11/bloco-brasil.md (EUA: https://travel.state.gov/en/international-travel/travel-advisories/brazil.html, 31/08/2026; Reino Unido: https://www.gov.uk/foreign-travel-advice/brazil, atualizada em 17/11/2026, válida em 23/12/2026), lidas em 24/12/2026
+
+**Conferido e certo:** sem ingresso; só veículo e condutor credenciados; carro, moto, buggy e quadriciclo particulares proibidos no parque; álcool e fogueira proibidos (ICMBio, 14/08/2026). Dez pessoas por condutor e reserva nos pontos de apoio (visitelencoismaranhenses.com.br, 10/09/2026). Limite diário ainda em estudo, sem data (vamostrilhar.com.br, sem data na leitura). Lagoas cheias de junho a agosto.
+
+**Não confirmado:** a proibição de "comer dentro das lagoas" não está na página do ICMBio; manter não traz risco. Se o guia é obrigatório para todos: o ICMBio só diz que passeio e transporte são com credenciados; o texto pode ficar, é a opção segura. Preços: só guias comerciais, não reconferidos hoje.
+
+**Parecido ou fraco:** não. Guia completo.
+
+**Fonte da frase sobre febre amarela:** Nota Técnica 86/2026 do Ministério da Saúde (07/12/2026), que trata o Brasil inteiro como área de recomendação da vacina.
+
+---
+
+## kakadu-national-park (Austrália)
+**Resultado:** TROCAR GRAVE. Deixa entender que há áreas onde o parque garante o banho, quando ele diz que o lugar seguro é a piscina do hotel; o visto "ou ETA" não vale para brasileiro; e Gunlom, Maguk e Cahills Crossing estão fechados hoje.
+**Aviso:** EUA nível 1 (18/08/2026, precauções normais); Reino Unido não desaconselha nenhuma área e alerta para incêndios de outubro a fevereiro (21/12/2026). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): crocodilo e banho
+- Onde: Dicas de segurança, Crocodilos
+- pt, antigo: Crocodilos de água salgada vivem em rios, lagoas e até poços longe do mar. Não nade fora das áreas indicadas pelo parque, fique longe da beira da água e nunca limpe peixe na margem.
+- pt, novo: Crocodilos de água salgada já mataram pessoas no parque e podem estar em quase toda água, mesmo sem placa. Atacam até com água pelo joelho. O parque diz que o lugar mais seguro para nadar é a piscina pública ou do hotel: não entre em rio, lagoa ou poço de cachoeira, nem nos que aparecem neste guia. Fique a 10 metros da beira ao pescar, e a 50 metros para acampar, lavar louça ou limpar peixe.
+- en, antigo: Saltwater crocodiles live in rivers, lagoons and even pools far from the sea. Do not swim outside areas indicated by the park, stay away from the water's edge and never clean fish on the bank.
+- en, novo: Saltwater crocodiles have killed people and may be in most of the park’s water, even without a sign. They attack in knee-deep water. The park says the safest place to swim is a public or hotel pool: do not enter rivers, lagoons or plunge pools, including the ones in this guide. Stay 10 metres from the edge when fishing, and 50 metres away to camp, wash up or clean fish.
+- es, antigo: Los cocodrilos de agua salada viven en ríos, lagunas e incluso pozas lejos del mar. No nade fuera de las zonas indicadas por el parque, manténgase lejos de la orilla y nunca limpie pescado en la ribera.
+- es, novo: Los cocodrilos de agua salada han matado a personas y pueden estar en casi toda el agua del parque, aunque no haya cartel. Atacan incluso con el agua por la rodilla. El parque dice que el lugar más seguro para nadar es la piscina pública o del hotel: no entres en ríos, lagunas ni pozas de cascada, tampoco en las de esta guía. Quédate a 10 metros de la orilla al pescar, y a 50 metros para acampar, lavar o limpiar pescado.
+- fr, antigo: Les crocodiles marins vivent dans les rivières, les lagunes et même dans des bassins loin de la mer. Ne vous baignez pas en dehors des zones indiquées par le parc, tenez-vous à distance du bord de l’eau et ne nettoyez jamais de poisson sur la rive.
+- fr, novo: Les crocodiles marins ont tué des gens et peuvent se trouver dans presque toutes les eaux du parc, même sans panneau. Ils attaquent jusque dans l’eau aux genoux. Le parc dit que l’endroit le plus sûr pour nager est la piscine publique ou celle de l’hôtel : n’entrez pas dans les rivières, les lagunes ni les bassins de cascade, y compris ceux de ce guide. Restez à 10 mètres du bord pour pêcher, et à 50 mètres pour camper, faire la vaisselle ou nettoyer du poisson.
+- Fonte: Kakadu, https://kakadu.gov.au/plan/safety, sem data, lida em 24/12/2026
+
+### Troca 2 (GRAVE): fechado hoje
+- Onde: Melhor época, Fechamentos em 2026
+- pt, antigo: Fechamentos em 2026: na estação seca de 2026, Jim Jim Falls, Twin Falls, a trilha Escarpment Walk e o camping Karnamarr ficaram fechados, a pedido dos donos tradicionais, durante obras nas estradas. Confira o boletim de acesso do parque antes de ir.
+- pt, novo: Fechado em 24 de dezembro de 2026: Gunlom e Maguk, até a próxima estação seca; Jim Jim Falls, Twin Falls e o camping Karnamarr, pelo ano todo, por obras nas estradas pedidas pelos donos tradicionais; e Cahills Crossing, com a plataforma, porque o rio subiu e cobriu o acesso. Ubirr abre só das 14h ao pôr do sol. O parque prevê reabrir Jim Jim e Twin Falls na estação seca de 2027. Não entre em estrada alagada. Veja o boletim de acesso do parque no dia.
+- en, antigo: Closures in 2026: in the 2026 dry season, Jim Jim Falls, Twin Falls, the Escarpment Walk and Karnamarr campground were closed, at the request of the traditional owners, during road works. Check the park access report before you go.
+- en, novo: Closed on December 24, 2026: Gunlom and Maguk, until the next dry season; Jim Jim Falls, Twin Falls and Karnamarr campground, for the whole year, for road works requested by the traditional owners; and Cahills Crossing, with its platform, because the river rose and covered the access road. Ubirr opens only from 2 pm to sunset. The park expects to reopen Jim Jim and Twin Falls in the 2027 dry season. Do not enter a flooded road. Check the park access report on the day.
+- es, antigo: Cierres en 2026: en la estación seca de 2026, Jim Jim Falls, Twin Falls, el sendero Escarpment Walk y el camping Karnamarr estuvieron cerrados, a pedido de los dueños tradicionales, durante obras en las carreteras. Consulte el boletín de acceso del parque antes de ir.
+- es, novo: Cerrado el 24 de diciembre de 2026: Gunlom y Maguk, hasta la próxima estación seca; Jim Jim Falls, Twin Falls y el camping Karnamarr, todo el año, por obras en las carreteras pedidas por los dueños tradicionales; y Cahills Crossing, con la plataforma, porque el río subió y cubrió el acceso. Ubirr abre solo de las 14 h a la puesta del sol. El parque prevé reabrir Jim Jim y Twin Falls en la estación seca de 2027. No entres en una carretera inundada. Mira el boletín de acceso del parque ese mismo día.
+- fr, antigo: Fermetures en 2026 : pendant la saison sèche 2026, Jim Jim Falls, Twin Falls, le sentier Escarpment Walk et le camping de Karnamarr sont restés fermés, à la demande des propriétaires traditionnels, pendant des travaux sur les routes. Consultez le bulletin d’accès du parc avant de partir.
+- fr, novo: Fermé le 24 décembre 2026 : Gunlom et Maguk, jusqu’à la prochaine saison sèche ; Jim Jim Falls, Twin Falls et le camping de Karnamarr, toute l’année, pour des travaux routiers demandés par les propriétaires traditionnels ; et Cahills Crossing, avec sa plateforme, car la rivière est montée et a recouvert l’accès. Ubirr n’ouvre que de 14 h au coucher du soleil. Le parc prévoit de rouvrir Jim Jim et Twin Falls à la saison sèche 2027. Ne vous engagez pas sur une route inondée. Consultez le bulletin d’accès du parc le jour même.
+- Fonte: Kakadu, boletim de acesso, https://kakadu.gov.au/access, atualizado em 24/12/2026, lida em 24/12/2026; https://kakadu.gov.au/news/jim-jim-and-twin-falls-area-remain-closed-2026/, 01/06/2026. O boletim diz "fechamento sazonal" para Gunlom e Maguk, sem data de volta
+
+### Troca 3 (GRAVE): calor
+- Onde: Dicas de segurança, Calor
+- pt, antigo: Entre setembro e dezembro a temperatura passa dos 35 °C com muita umidade. Caminhe cedo, leve muita água e descanse nas horas quentes.
+- pt, novo: No verão a temperatura pode passar dos 40 °C com muita umidade. O parque pede: não caminhe depois das 11h no verão, leve 1 litro de água por pessoa por hora e nunca ande sozinho. Tontura, enjoo, confusão ou pele muito quente são sinais de insolação: pare, vá para a sombra, molhe o corpo e ligue 000. Quase todo o parque está sem sinal de celular, então deixe seu roteiro com alguém e veja onde ficam os aparelhos de chamada de emergência.
+- en, antigo: Between September and December the temperature goes above 35 °C with high humidity. Walk early, carry plenty of water and rest in the hottest hours.
+- en, novo: In summer the temperature can pass 40 °C with high humidity. The park asks you not to walk after 11 am in summer, to carry 1 litre of water per person per hour and never to walk alone. Dizziness, nausea, confusion or very hot skin are signs of heatstroke: stop, get into the shade, wet the body and call 000. Most of the park has no mobile signal, so leave your route with someone and note where the emergency call devices are.
+- es, antigo: Entre septiembre y diciembre la temperatura supera los 35 °C con mucha humedad. Camine temprano, lleve mucha agua y descanse en las horas de más calor.
+- es, novo: En verano la temperatura puede superar los 40 °C con mucha humedad. El parque pide no caminar después de las 11 h en verano, llevar 1 litro de agua por persona por hora y no andar nunca solo. Mareo, náuseas, confusión o piel muy caliente son señales de golpe de calor: para, ve a la sombra, moja el cuerpo y llama al 000. Casi todo el parque está sin señal de móvil, así que deja tu ruta con alguien y mira dónde están los aparatos de llamada de emergencia.
+- fr, antigo: Entre septembre et décembre, la température dépasse 35 °C avec une forte humidité. Marchez tôt, emportez beaucoup d’eau et reposez-vous aux heures chaudes.
+- fr, novo: En été, la température peut dépasser 40 °C avec une forte humidité. Le parc demande de ne pas marcher après 11 h en été, d’emporter 1 litre d’eau par personne et par heure et de ne jamais marcher seul. Vertiges, nausées, confusion ou peau très chaude sont des signes de coup de chaleur : arrêtez-vous, mettez-vous à l’ombre, mouillez le corps et appelez le 000. Presque tout le parc est sans réseau mobile : laissez votre itinéraire à quelqu’un et repérez les bornes d’appel d’urgence.
+- Fonte: Kakadu, https://kakadu.gov.au/plan/safety, sem data, lida em 24/12/2026. A lista de sinais e os primeiros socorros são redação da WAS; a página cita temperatura do corpo acima de 38,5 °C "entre outros sintomas"
+
+### Troca 4 (GRAVE): visto
+- Onde: Como chegar, Documento
+- pt, antigo: visto ou ETA da Austrália e passe do parque
+- pt, novo: passe do parque e visto; brasileiros precisam do visto de visitante, subclasse 600, porque a ETA não vale para passaporte brasileiro
+- en, antigo: Australian visa or ETA and park pass
+- en, novo: park pass and visa; Brazilian passport holders need a Visitor visa, subclass 600, because the ETA does not cover them
+- es, antigo: visado o ETA de Australia y pase del parque
+- es, novo: pase del parque y visa; con pasaporte brasileño necesitas la visa de visitante, subclase 600, porque la ETA no sirve
+- fr, antigo: visa ou ETA pour l’Australie et pass du parc
+- fr, novo: pass du parc et visa ; avec un passeport brésilien, il vous faut le visa de visiteur, sous-classe 600, car l’ETA n’est pas valable
+- Fonte: Embaixada da Austrália no Brasil, https://brazil.embassy.gov.au/bras/DIBP_visiting_options.html, sem data, lida em 24/12/2026
+
+### Troca 5 (leve): roteiro só na seca
+- Onde: Roteiros, Cinco dias, Dia 4
+- pt, antigo: Dia 4: Maguk e as piscinas de Gunlom.
+- pt, novo: Dia 4, só na estação seca: Maguk e o alto de Gunlom, se o boletim do parque disser que estão abertos.
+- en, antigo: Day 4: Maguk and the Gunlom pools.
+- en, novo: Day 4, dry season only: Maguk and the top of Gunlom, if the park report says they are open.
+- es, antigo: Día 4: Maguk y las piscinas de Gunlom.
+- es, novo: Día 4, solo en la estación seca: Maguk y lo alto de Gunlom, si el boletín del parque dice que están abiertos.
+- fr, antigo: Jour 4 : Maguk et les piscines de Gunlom.
+- fr, novo: Jour 4, en saison sèche seulement : Maguk et le haut de Gunlom, si le bulletin du parc les annonce ouverts.
+- Fonte: Kakadu, boletim de acesso, https://kakadu.gov.au/access, atualizado em 24/12/2026, lida em 24/12/2026
+
+### Troca 6 (leve): aviso e entrada (bloco comum da Austrália)
+- Onde: Dicas de segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Use repelente, principalmente ao entardecer perto das áreas úmidas.
+- pt, novo: Aviso oficial e entrada. Os Estados Unidos põem a Austrália no nível 1, precauções normais (18 de agosto de 2026). O Reino Unido não desaconselha nenhuma região e alerta para incêndios florestais e ondas de calor, com risco maior de outubro a fevereiro (21 de dezembro de 2026). Brasileiros precisam do visto de visitante, subclasse 600, antes de embarcar: a ETA e o eVisitor não valem para passaporte brasileiro. Conexão de até 72 horas pede o visto de trânsito, subclasse 771. Quem esteve no Brasil nos 6 dias antes de chegar tem de declarar isso na entrada: leve o certificado internacional de vacina contra a febre amarela. Confira as regras no site do governo australiano (Home Affairs) e leia o aviso do seu governo antes de ir. Emergência: 000.
+- en, antigo: (acrescentar depois de) Use repellent, especially at dusk near the wetlands.
+- en, novo: Official advice and entry. The United States puts Australia at level 1, normal precautions (18 August 2026). The United Kingdom does not advise against any region and warns of bushfires and heatwaves, with higher risk from October to February (21 December 2026). Brazilian passport holders need a Visitor visa, subclass 600, before boarding: the ETA and eVisitor do not cover Brazilian passports. A stopover of up to 72 hours needs a Transit visa, subclass 771. If you were in Brazil in the 6 days before you arrive, you must declare it on entry: carry the international yellow fever certificate. Check the rules on the Australian government site (Home Affairs) and read your government’s advice before you go. Emergency: 000.
+- es, antigo: (acrescentar depois de) Use repelente, sobre todo al atardecer cerca de los humedales.
+- es, novo: Aviso oficial y entrada. Estados Unidos pone a Australia en el nivel 1, precauciones normales (18 de agosto de 2026). El Reino Unido no desaconseja ninguna región y avisa de incendios forestales y olas de calor, con más riesgo de octubre a febrero (21 de diciembre de 2026). Con pasaporte brasileño necesitas la visa de visitante, subclase 600, antes de embarcar: la ETA y el eVisitor no sirven. Una conexión de hasta 72 horas pide la visa de tránsito, subclase 771. Si estuviste en Brasil en los 6 días antes de llegar, tienes que declararlo en la entrada: lleva el certificado internacional de vacuna contra la fiebre amarilla. Consulta las reglas en el sitio del gobierno australiano (Home Affairs) y lee el aviso de tu gobierno antes de ir. Emergencias: 000.
+- fr, antigo: (acrescentar depois de) Utilisez un répulsif, surtout en fin de journée près des zones humides.
+- fr, novo: Avis officiel et entrée. Les États-Unis placent l’Australie au niveau 1, précautions normales (18 août 2026). Le Royaume-Uni ne déconseille aucune région et met en garde contre les feux de forêt et les vagues de chaleur, avec un risque plus élevé d’octobre à février (21 décembre 2026). Avec un passeport brésilien, il vous faut le visa de visiteur, sous-classe 600, avant d’embarquer : l’ETA et l’eVisitor ne sont pas valables. Une escale de 72 heures au plus demande le visa de transit, sous-classe 771. Si vous étiez au Brésil dans les 6 jours avant l’arrivée, vous devez le déclarer à l’entrée : emportez le certificat international de vaccination contre la fièvre jaune. Vérifiez les règles sur le site du gouvernement australien (Home Affairs) et lisez l’avis de votre gouvernement avant de partir. Urgences : 000.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/australia.html, 18/08/2026; https://www.gov.uk/foreign-travel-advice/australia, 21/12/2026; visto: Embaixada da Austrália no Brasil, https://brazil.embassy.gov.au/bras/DIBP_visiting_options.html, sem data; febre amarela: https://www.health.gov.au/sites/default/files/2026-04/yellow-fever-fact-sheet.pdf, abril de 2026; 000: paises-2.json. Lidas em 24/12/2026
+
+**Conferido e certo:** passes de AUD 40, 20 e 100 na seca e 25, 12,50 e 65 no verão, 7 dias (kakadu.gov.au); Jim Jim e Twin Falls fechadas em 2026.
+
+**Não confirmado:** o que acontece sem o certificado de febre amarela: a ficha do governo diz que a entrada não é recusada, mas o viajante passa pelo agente de biossegurança; por isso o texto diz "declarar" e "levar", não "exigido". Data de reabertura de Gunlom e Maguk: não publicada. O serviço de meteorologia (BOM, 22/12/2026) acompanha possível formação de ciclone no Golfo de Carpentária e na costa do Kimberley; não pus no texto porque muda em dias.
+
+---
+
+## great-barrier-reef-marine-park (Austrália)
+**Resultado:** TROCAR GRAVE. Diz "visto eletrônico", mas a ETA não vale para brasileiro; sugere que a irukandji só aparece perto da costa e que as redes protegem; e um roteiro põe voo panorâmico logo depois de dois dias de mergulho.
+**Aviso:** EUA nível 1 (18/08/2026, precauções normais); Reino Unido não desaconselha nenhuma área e alerta para incêndios de outubro a fevereiro (21/12/2026). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): visto
+- Onde: Como chegar, Documento
+- pt, antigo: visto eletrônico para a Austrália
+- pt, novo: brasileiros precisam do visto de visitante, subclasse 600, antes de embarcar; a ETA não vale para passaporte brasileiro
+- en, antigo: electronic visa for Australia
+- en, novo: Brazilian passport holders need a Visitor visa, subclass 600, before boarding; the ETA does not cover them
+- es, antigo: visa electrónica para Australia
+- es, novo: con pasaporte brasileño necesitas la visa de visitante, subclase 600, antes de embarcar; la ETA no sirve
+- fr, antigo: visa électronique pour l’Australie
+- fr, novo: avec un passeport brésilien, il vous faut le visa de visiteur, sous-classe 600, avant d’embarquer ; l’ETA n’est pas valable
+- Fonte: Embaixada da Austrália no Brasil, https://brazil.embassy.gov.au/bras/DIBP_visiting_options.html, sem data, lida em 24/12/2026
+
+### Troca 2 (GRAVE): irukandji também nos recifes, e a rede não a segura
+- Onde: Melhor época, Águas-vivas
+- pt, antigo: Águas-vivas: de novembro a maio, a água-viva-caixa e a irukandji aparecem perto da costa. Use roupa de lycra no mar e respeite as áreas protegidas por rede nas praias.
+- pt, novo: Águas-vivas: de novembro a maio o risco é maior, mas há picadas o ano todo. A irukandji, de 1 a 2 cm, aparece na costa, nas ilhas e nos recifes, e passa pelas redes das praias. Use roupa de lycra de corpo inteiro no mar.
+- en, antigo: Jellyfish: from November to May, box jellyfish and Irukandji appear near the coast. Wear a lycra suit in the sea and respect the netted swimming areas on beaches.
+- en, novo: Jellyfish: the risk is higher from November to May, but stings happen all year. The Irukandji, 1 to 2 cm across, is found on the coast, around the islands and on the reefs, and it gets through beach nets. Wear a full-body lycra suit in the sea.
+- es, antigo: Medusas: de noviembre a mayo, la avispa de mar y la irukandji aparecen cerca de la costa. Use traje de lycra en el mar y respete las áreas protegidas con red en las playas.
+- es, novo: Medusas: de noviembre a mayo el riesgo es mayor, pero hay picaduras todo el año. La irukandji, de 1 a 2 cm, aparece en la costa, en las islas y en los arrecifes, y pasa por las redes de las playas. Usa traje de lycra de cuerpo entero en el mar.
+- fr, antigo: Méduses : de novembre à mai, la guêpe de mer et l’irukandji apparaissent près des côtes. Portez une combinaison en lycra dans l’eau et respectez les zones protégées par des filets sur les plages.
+- fr, novo: Méduses : de novembre à mai, le risque est plus élevé, mais il y a des piqûres toute l’année. L’irukandji, de 1 à 2 cm, se trouve sur la côte, autour des îles et sur les récifs, et traverse les filets des plages. Portez une combinaison intégrale en lycra dans l’eau.
+- Fonte: Governo de Queensland, https://www.qld.gov.au/emergency/safety/recreation/dangerous-marine, sem data; Whitsunday Regional Council, https://www.whitsundayrc.qld.gov.au/downloads/file/204/faqs-marine-stingers; sintomas: NT Health, https://health.nt.gov.au/media/pdf/phu/cdc-factsheets/irukandji-syndrome-nt-health-factsheet.pdf. Lidas em 24/12/2026; tamanho: https://beachsafe.org.au/surf-safety/irukandji
+
+### Troca 3 (GRAVE): o que fazer numa picada
+- Onde: Dicas de segurança, Águas-vivas
+- pt, antigo: De novembro a maio, use roupa de lycra no mar. Barcos levam vinagre para primeiros socorros.
+- pt, novo: De novembro a maio, use roupa de lycra de corpo inteiro no mar, também nos recifes. Os barcos levam vinagre. Se alguém for picado, tire da água, ligue 000 e jogue vinagre na picada. Não lave com água doce. A picada da irukandji quase não dói no começo: cerca de 30 minutos depois podem vir dor forte nas costas e na barriga, vômito, suor e falta de ar. Isso pode matar. Se a pessoa parar de respirar, faça massagem cardíaca. Não espere passar e não volte para o mar.
+- en, antigo: From November to May, wear a lycra suit in the sea. Boats carry vinegar for first aid.
+- en, novo: From November to May, wear a full-body lycra suit in the sea, on the reefs too. Boats carry vinegar. If someone is stung, get them out of the water, call 000 and pour vinegar on the sting. Do not rinse with fresh water. An Irukandji sting hardly hurts at first: about 30 minutes later, severe back and stomach pain, vomiting, sweating and trouble breathing can set in. It can kill. If the person stops breathing, start CPR. Do not wait for it to pass and do not go back into the sea.
+- es, antigo: De noviembre a mayo, use traje de lycra en el mar. Los barcos llevan vinagre para primeros auxilios.
+- es, novo: De noviembre a mayo, usa traje de lycra de cuerpo entero en el mar, también en los arrecifes. Los barcos llevan vinagre. Si alguien recibe una picadura, sácalo del agua, llama al 000 y echa vinagre en la picadura. No la laves con agua dulce. La picadura de la irukandji casi no duele al principio: unos 30 minutos después pueden venir dolor fuerte de espalda y vientre, vómitos, sudor y falta de aire. Puede matar. Si la persona deja de respirar, haz reanimación (RCP). No esperes a que pase y no vuelvas al mar.
+- fr, antigo: De novembre à mai, portez une combinaison en lycra dans la mer. Les bateaux ont du vinaigre pour les premiers secours.
+- fr, novo: De novembre à mai, portez une combinaison intégrale en lycra dans la mer, y compris sur les récifs. Les bateaux ont du vinaigre. Si quelqu’un est piqué, sortez-le de l’eau, appelez le 000 et versez du vinaigre sur la piqûre. Ne rincez pas à l’eau douce. La piqûre d’irukandji fait à peine mal au début : environ 30 minutes plus tard peuvent survenir de fortes douleurs au dos et au ventre, des vomissements, des sueurs et une gêne respiratoire. Elle peut tuer. Si la personne ne respire plus, commencez un massage cardiaque. N’attendez pas que cela passe et ne retournez pas dans la mer.
+- Fonte: Governo de Queensland, https://www.qld.gov.au/emergency/safety/recreation/dangerous-marine, sem data; Whitsunday Regional Council, https://www.whitsundayrc.qld.gov.au/downloads/file/204/faqs-marine-stingers; sintomas: NT Health, https://health.nt.gov.au/media/pdf/phu/cdc-factsheets/irukandji-syndrome-nt-health-factsheet.pdf. Lidas em 24/12/2026
+
+### Troca 4 (GRAVE): voo panorâmico depois de mergulho
+- Onde: Roteiros, Três dias, Dia 3
+- pt, antigo: Dia 3: floresta de Daintree ou voo panorâmico.
+- pt, novo: Dia 3: floresta de Daintree. Deixe o voo panorâmico para 18 a 24 horas depois do último mergulho com cilindro.
+- en, antigo: Day 3: Daintree rainforest or a scenic flight.
+- en, novo: Day 3: Daintree rainforest. Leave the scenic flight until 18 to 24 hours after your last scuba dive.
+- es, antigo: Día 3: selva de Daintree o vuelo panorámico.
+- es, novo: Día 3: selva de Daintree. Deja el vuelo panorámico para 18 a 24 horas después de la última inmersión con botella.
+- fr, antigo: Jour 3 : forêt de Daintree ou vol panoramique.
+- fr, novo: Jour 3 : forêt de Daintree. Attendez 18 à 24 heures après la dernière plongée avec bouteille pour le vol panoramique.
+- Fonte: DAN, https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/, lida em 24/12/2026
+
+### Troca 5 (GRAVE): voo para as Whitsunday depois de mergulho
+- Onde: Roteiros, Uma semana
+- pt, antigo: Voo até as Whitsunday.
+- pt, novo: Voo até as Whitsunday, 18 a 24 horas depois do último mergulho com cilindro.
+- en, antigo: Flight to the Whitsundays.
+- en, novo: Flight to the Whitsundays, 18 to 24 hours after your last scuba dive.
+- es, antigo: Vuelo a las Whitsunday.
+- es, novo: Vuelo a las Whitsunday, 18 a 24 horas después de la última inmersión con botella.
+- fr, antigo: Vol jusqu’aux Whitsunday.
+- fr, novo: Vol jusqu’aux Whitsunday, 18 à 24 heures après la dernière plongée avec bouteille.
+- Fonte: DAN, https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/, lida em 24/12/2026
+
+### Troca 6 (leve): a espera vale para voo panorâmico
+- Onde: Dicas de segurança, Mergulho e voo
+- pt, antigo: Espere pelo menos 18 a 24 horas entre o último mergulho e um voo.
+- pt, novo: Espere pelo menos 18 a 24 horas entre o último mergulho e qualquer voo, inclusive panorâmico, de helicóptero ou para Lady Elliot. Depois de vários dias de mergulho ou de parada de descompressão, espere mais.
+- en, antigo: Wait at least 18 to 24 hours between your last dive and a flight.
+- en, novo: Wait at least 18 to 24 hours between your last dive and any flight, including scenic flights, helicopters and the hop to Lady Elliot. After several days of diving or a decompression stop, wait longer.
+- es, antigo: Espere al menos 18 a 24 horas entre la última inmersión y un vuelo.
+- es, novo: Espera al menos 18 a 24 horas entre la última inmersión y cualquier vuelo, incluso panorámico, en helicóptero o a Lady Elliot. Después de varios días de buceo o de una parada de descompresión, espera más.
+- fr, antigo: Attendez au moins 18 à 24 heures entre la dernière plongée et un vol.
+- fr, novo: Attendez au moins 18 à 24 heures entre la dernière plongée et tout vol, y compris panoramique, en hélicoptère ou vers Lady Elliot. Après plusieurs jours de plongée ou un palier de décompression, attendez plus longtemps.
+- Fonte: DAN, https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/, lida em 24/12/2026
+
+### Troca 7 (leve): crocodilo sem placa
+- Onde: Dicas de segurança, Crocodilos
+- pt, antigo: Nos rios e mangues do norte há crocodilos-de-água-salgada. Respeite as placas e não nade nesses lugares.
+- pt, novo: No norte há crocodilos-de-água-salgada em rios, mangues, praias perto de foz e também em água doce. Pode haver crocodilo mesmo sem placa. Nade só em lugar indicado como seguro, fique longe da beira da água e redobre o cuidado à noite e de setembro a abril.
+- en, antigo: There are saltwater crocodiles in the rivers and mangroves of the north. Respect the signs and do not swim in those places.
+- en, novo: In the north there are saltwater crocodiles in rivers, mangroves, beaches near river mouths and also in fresh water. There may be crocodiles even where there is no sign. Swim only where it is marked as safe, stay back from the water’s edge and take extra care at night and from September to April.
+- es, antigo: En los ríos y manglares del norte hay cocodrilos de agua salada. Respete los carteles y no nade en esos lugares.
+- es, novo: En el norte hay cocodrilos de agua salada en ríos, manglares, playas cerca de desembocaduras y también en agua dulce. Puede haber cocodrilos aunque no haya cartel. Nada solo donde esté indicado como seguro, aléjate de la orilla y ten más cuidado de noche y de septiembre a abril.
+- fr, antigo: Dans les rivières et les mangroves du nord vivent des crocodiles marins. Respectez les panneaux et ne nagez pas à ces endroits.
+- fr, novo: Dans le nord, il y a des crocodiles marins dans les rivières, les mangroves, sur les plages proches des embouchures et aussi en eau douce. Il peut y en avoir même sans panneau. Nagez seulement là où c’est indiqué comme sûr, restez loin du bord de l’eau et redoublez de prudence la nuit et de septembre à avril.
+- Fonte: Governo de Queensland, https://www.qld.gov.au/emergency/safety/recreation/dangerous-marine, sem data, lida em 24/12/2026. A menção a praias perto de foz é redação da WAS
+
+### Troca 8 (leve): aviso e entrada (bloco comum da Austrália)
+- Onde: Dicas de segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) De dezembro a março, acompanhe os avisos do serviço de meteorologia australiano.
+- pt, novo: Aviso oficial e entrada. Os Estados Unidos põem a Austrália no nível 1, precauções normais (18 de agosto de 2026). O Reino Unido não desaconselha nenhuma região e alerta para incêndios florestais e ondas de calor, com risco maior de outubro a fevereiro (21 de dezembro de 2026). Brasileiros precisam do visto de visitante, subclasse 600, antes de embarcar: a ETA e o eVisitor não valem para passaporte brasileiro. Conexão de até 72 horas pede o visto de trânsito, subclasse 771. Quem esteve no Brasil nos 6 dias antes de chegar tem de declarar isso na entrada: leve o certificado internacional de vacina contra a febre amarela. Confira as regras no site do governo australiano (Home Affairs) e leia o aviso do seu governo antes de ir. Emergência: 000.
+- en, antigo: (acrescentar depois de) From December to March, follow the warnings from the Australian Bureau of Meteorology.
+- en, novo: Official advice and entry. The United States puts Australia at level 1, normal precautions (18 August 2026). The United Kingdom does not advise against any region and warns of bushfires and heatwaves, with higher risk from October to February (21 December 2026). Brazilian passport holders need a Visitor visa, subclass 600, before boarding: the ETA and eVisitor do not cover Brazilian passports. A stopover of up to 72 hours needs a Transit visa, subclass 771. If you were in Brazil in the 6 days before you arrive, you must declare it on entry: carry the international yellow fever certificate. Check the rules on the Australian government site (Home Affairs) and read your government’s advice before you go. Emergency: 000.
+- es, antigo: (acrescentar depois de) De diciembre a marzo, siga los avisos del servicio meteorológico australiano.
+- es, novo: Aviso oficial y entrada. Estados Unidos pone a Australia en el nivel 1, precauciones normales (18 de agosto de 2026). El Reino Unido no desaconseja ninguna región y avisa de incendios forestales y olas de calor, con más riesgo de octubre a febrero (21 de diciembre de 2026). Con pasaporte brasileño necesitas la visa de visitante, subclase 600, antes de embarcar: la ETA y el eVisitor no sirven. Una conexión de hasta 72 horas pide la visa de tránsito, subclase 771. Si estuviste en Brasil en los 6 días antes de llegar, tienes que declararlo en la entrada: lleva el certificado internacional de vacuna contra la fiebre amarilla. Consulta las reglas en el sitio del gobierno australiano (Home Affairs) y lee el aviso de tu gobierno antes de ir. Emergencias: 000.
+- fr, antigo: (acrescentar depois de) De décembre à mars, suivez les alertes du service météorologique australien.
+- fr, novo: Avis officiel et entrée. Les États-Unis placent l’Australie au niveau 1, précautions normales (18 août 2026). Le Royaume-Uni ne déconseille aucune région et met en garde contre les feux de forêt et les vagues de chaleur, avec un risque plus élevé d’octobre à février (21 décembre 2026). Avec un passeport brésilien, il vous faut le visa de visiteur, sous-classe 600, avant d’embarquer : l’ETA et l’eVisitor ne sont pas valables. Une escale de 72 heures au plus demande le visa de transit, sous-classe 771. Si vous étiez au Brésil dans les 6 jours avant l’arrivée, vous devez le déclarer à l’entrée : emportez le certificat international de vaccination contre la fièvre jaune. Vérifiez les règles sur le site du gouvernement australien (Home Affairs) et lisez l’avis de votre gouvernement avant de partir. Urgences : 000.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/australia.html, 18/08/2026; https://www.gov.uk/foreign-travel-advice/australia, 21/12/2026; visto: Embaixada da Austrália no Brasil, https://brazil.embassy.gov.au/bras/DIBP_visiting_options.html, sem data; febre amarela: https://www.health.gov.au/sites/default/files/2026-04/yellow-fever-fact-sheet.pdf, abril de 2026; 000: paises-2.json. Lidas em 24/12/2026
+
+**Conferido e certo:** taxa ambiental de AUD 8,50, 4,25 e teto de 24, com alta em 01/04/2027 (GBRMPA); 18 a 24 h entre mergulho e voo (DAN); águas-vivas de novembro a maio (Queensland).
+
+**Não confirmado:** o que acontece sem o certificado de febre amarela: a ficha do governo diz que a entrada não é recusada, mas o viajante passa pelo agente de biossegurança; por isso o texto diz "declarar" e "levar", não "exigido". Preço de passeios: não conferi.
+
+---
+
+## the-baths (Ilhas Virgens Britânicas)
+**Resultado:** TROCAR GRAVE. Várias pessoas morreram na água em The Baths e Devil’s Bay desde 2022, e o guia só fala em "respeite as bandeiras". Também sugere a balsa das Ilhas Virgens Americanas sem dizer que o brasileiro precisa de visto dos EUA.
+**Aviso:** EUA nível 1 (22/05/2026, precauções normais). Reino Unido: nenhuma área desaconselhada (03/11/2025, ainda atual em 22/12/2026). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): mortes no mar e significado das bandeiras
+- Onde: Segurança, item das bandeiras
+- pt, antigo: Respeite as bandeiras. Com mar agitado, não nade entre as rochas.
+- pt, novo: Bandeira vermelha: perigo, não nade, e nenhum barco pode usar as boias. Amarela: cuidado, e quem nada mal fica fora. No inverno as ondas do norte são o maior risco, mesmo com sol. Em 2 de fevereiro de 2022, um turista morreu em Devil’s Bay num dia de aviso de ondas altas. Em junho de 2023, duas mulheres morreram fazendo snorkel em The Baths na mesma semana. Em 12 de março de 2025, morreu um homem que tinha nadado do barco até a praia. Com mar agitado, não nade nem entre nas grutas, onde a onda joga a pessoa contra a pedra. Do barco, use colete ou bote e nunca nade sozinho. Veja o aviso do dia em bviddm.com. Emergência: 999 ou 911. Resgate no mar (VISAR): 767.
+- en, antigo: Follow the flags. When the sea is rough, do not swim among the boulders.
+- en, novo: Red flag: danger, do not swim, and no boat may use the moorings. Yellow: caution, and weak swimmers stay out. In winter the northern swell is the greatest risk, even on sunny days. On February 2, 2022, a tourist died at Devil’s Bay on a day with a high surf advisory. In June 2023, two women died while snorkelling at The Baths in the same week. On March 12, 2025, a man who had swum from a boat to the beach died. When the sea is rough, do not swim or enter the caves, where waves throw people against the rock. From a boat, use a life jacket or a dinghy and never swim alone. See the day’s advisory at bviddm.com. Emergency: 999 or 911. Rescue at sea (VISAR): 767.
+- es, antigo: Respete las banderas. Con el mar agitado, no nade entre las rocas.
+- es, novo: Bandera roja: peligro, no nades, y ningún barco puede usar las boyas. Amarilla: cuidado, y quien nada mal se queda fuera. En invierno el oleaje del norte es el mayor riesgo, incluso con sol. El 2 de febrero de 2022, un turista murió en Devil’s Bay en un día con aviso de olas altas. En junio de 2023, dos mujeres murieron haciendo esnórquel en The Baths en la misma semana. El 12 de marzo de 2025 murió un hombre que había nadado del barco a la playa. Con el mar agitado, no nades ni entres en las grutas, donde la ola lanza a la persona contra la roca. Desde el barco, usa chaleco o bote y nunca nades solo. Mira el aviso del día en bviddm.com. Emergencias: 999 o 911. Rescate en el mar (VISAR): 767.
+- fr, antigo: Respectez les drapeaux. Par mer agitée, ne nagez pas entre les rochers.
+- fr, novo: Drapeau rouge : danger, ne nagez pas, et aucun bateau ne peut utiliser les bouées. Jaune : prudence, et les nageurs faibles restent hors de l’eau. En hiver, la houle du nord est le plus grand risque, même par beau temps. Le 2 février 2022, un touriste est mort à Devil’s Bay un jour d’avis de fortes vagues. En juin 2023, deux femmes sont mortes en faisant du snorkeling à The Baths la même semaine. Le 12 mars 2025, un homme qui avait nagé du bateau à la plage est mort. Par mer agitée, ne nagez pas et n’entrez pas dans les grottes, où la vague projette les gens contre la roche. Depuis un bateau, utilisez un gilet ou une annexe et ne nagez jamais seul. Consultez l’avis du jour sur bviddm.com. Urgences : 999 ou 911. Secours en mer (VISAR) : 767.
+- Fonte: https://bvi.gov.vg/media-centre/pay-attention-safety-flags-when-visiting-territory-s-beaches (governo, 11/01/2019); https://www.virginislandsdailynews.com/news/tourist-drowns-off-virgin-gorda-on-day-high-surf-advisory-issued/article_5d5cada8-6a44-516b-8d58-c1593e08bb71.html (03/02/2022); https://www.virginislandsdailynews.com/2-visitors-drown-in-separate-incidents-at-the-baths-in-virgin-gorda/article_1d750b1b-d9b9-52d7-82dd-93e384bacccd.html (12/06/2023); https://www.284media.com/local/2025/03/17/tourist-drowns-at-the-baths (17/03/2025); telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+### Troca 2 (GRAVE): visto americano, cartão de entrada e taxa
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) Virgin Gorda tem um aeroporto pequeno. O aeroporto principal do território fica em Beef Island, ao lado de Tortola. De Tortola, balsas levam a Spanish Town. Também há balsas de St. Thomas e St. John, nas Ilhas Virgens Americanas.
+- pt, novo: St. Thomas e St. John são território dos Estados Unidos: para passar por lá, mesmo só para pegar a balsa ou fazer conexão, o brasileiro precisa de visto americano. Para as Ilhas Virgens Britânicas, o Brasil não está na lista de países que precisam de visto, e não há exigência de febre amarela na lista internacional. Preencha o cartão de entrada em bviedcard.gov.vg até 72 horas antes. Na chegada, paga-se uma taxa ambiental de US$ 10. Confirme as regras com o governo ou a companhia antes de ir.
+- en, antigo: (acrescentar depois de) Virgin Gorda has a small airport. The territory’s main airport is on Beef Island, next to Tortola. From Tortola, ferries go to Spanish Town. There are also ferries from St. Thomas and St. John, in the US Virgin Islands.
+- en, novo: St. Thomas and St. John are United States territory: to pass through, even just to catch the ferry or a connecting flight, Brazilians need a US visa. For the British Virgin Islands, Brazil is not on the list of countries that need a visa, and there is no yellow fever requirement on the international list. Fill in the entry card at bviedcard.gov.vg up to 72 hours ahead. On arrival you pay a US$10 environmental levy. Check the rules with the government or your carrier before you go.
+- es, antigo: (acrescentar depois de) Virgin Gorda tiene un aeropuerto pequeño. El aeropuerto principal del territorio está en Beef Island, junto a Tortola. Desde Tortola, los ferris van a Spanish Town. También hay ferris desde St. Thomas y St. John, en las Islas Vírgenes de EE. UU.
+- es, novo: St. Thomas y St. John son territorio de Estados Unidos: para pasar por allí, aunque sea solo para tomar el ferry o hacer escala, los brasileños necesitan visado estadounidense. Para las Islas Vírgenes Británicas, Brasil no está en la lista de países que necesitan visado, y no hay exigencia de fiebre amarilla en la lista internacional. Rellena la tarjeta de entrada en bviedcard.gov.vg hasta 72 horas antes. Al llegar se paga una tasa ambiental de US$ 10. Confirma las reglas con el gobierno o la compañía antes de ir.
+- fr, antigo: (acrescentar depois de) Virgin Gorda a un petit aéroport. L’aéroport principal du territoire est sur Beef Island, à côté de Tortola. Depuis Tortola, des ferries vont à Spanish Town. Il y a aussi des ferries depuis St. Thomas et St. John, dans les îles Vierges des États-Unis.
+- fr, novo: St. Thomas et St. John sont un territoire des États-Unis : pour y passer, même seulement pour prendre le ferry ou une correspondance, les Brésiliens ont besoin d’un visa américain. Pour les îles Vierges britanniques, le Brésil n’est pas sur la liste des pays soumis à visa, et la liste internationale n’exige pas la fièvre jaune. Remplissez la carte d’entrée sur bviedcard.gov.vg jusqu’à 72 heures avant. À l’arrivée, on paie une taxe environnementale de 10 $ US. Vérifiez les règles auprès du gouvernement ou de la compagnie avant de partir.
+- Fonte: https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html (Brasil fora da lista de isenção) e https://entrybrief.com/br-passport/us/ (guia comercial, 29/11/2026; visto também para trânsito); https://bvi.org.uk/visas/ (sem data); https://www.gov.vg/news/embarkationdisembarkation-cards-are-now-digital-vi; https://www.gov.uk/foreign-travel-advice/british-virgin-islands/entry-requirements (cartão e US$ 10); https://travelhealthpro.org.uk/countries/british-virgin-islands, lida em 24/12/2026
+
+### Troca 3 (leve): avisos oficiais, câmara e voo
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) O sol é forte. Use chapéu e protetor solar, e beba água.
+- pt, novo: Avisos oficiais. Os EUA põem as Ilhas Virgens Britânicas no nível 1 de 4, precauções normais (22 de maio de 2026). O Reino Unido não desaconselha nenhuma área (página atualizada em 3 de novembro de 2025). O atendimento médico é limitado e não há câmara hiperbárica no território: se mergulhar com cilindro, tenha seguro com remoção aérea e espere pelo menos 18 horas depois do último mergulho antes de voar (DAN). Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) The sun is strong. Wear a hat and sunscreen, and drink water.
+- en, novo: Official advice. The US puts the British Virgin Islands at level 1 of 4, normal precautions (May 22, 2026). The UK advises against no area (page updated November 3, 2025). Medical care is limited and there is no hyperbaric chamber in the territory: if you scuba dive, have insurance with air evacuation and wait at least 18 hours after your last dive before flying (DAN). Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) El sol es fuerte. Use sombrero y protector solar, y beba agua.
+- es, novo: Avisos oficiales. Estados Unidos pone a las Islas Vírgenes Británicas en el nivel 1 de 4, precauciones normales (22 de mayo de 2026). El Reino Unido no desaconseja ninguna zona (página actualizada el 3 de noviembre de 2025). La atención médica es limitada y no hay cámara hiperbárica en el territorio: si buceas con tanque, lleva seguro con evacuación aérea y espera al menos 18 horas después de la última inmersión antes de volar (DAN). Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Le soleil est fort. Portez un chapeau et de la crème solaire, et buvez de l’eau.
+- fr, novo: Avis officiels. Les États-Unis placent les îles Vierges britanniques au niveau 1 sur 4, précautions normales (22 mai 2026). Le Royaume-Uni ne déconseille aucune zone (page mise à jour le 3 novembre 2025). Les soins sont limités et il n’y a pas de caisson hyperbare sur le territoire : si vous plongez avec bouteille, prenez une assurance avec évacuation aérienne et attendez au moins 18 heures après la dernière plongée avant de prendre l’avion (DAN). Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/british-virgin-islands.html (22/05/2026; diz que não há câmara); https://www.gov.uk/foreign-travel-advice/british-virgin-islands (03/11/2025); https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/ (sem data), lida em 24/12/2026
+
+**Conferido e certo:** entrada paga, valor de 2021 (o texto diz a data e manda confirmar; não achei valor de 2026); furacões de junho a novembro; multa de até US$ 5.000 não reaberta.
+**Não confirmado:** causa médica das mortes de 2023 (a polícia tratou como afogamento, antes da autópsia). Aviso de ondas para hoje, 24/12/2026: não achei; conferir em bviddm.com.
+**Parecido ou fraco:** não.
+
+---
+
+## grace-bay (Ilhas Turks e Caicos)
+**Resultado:** TROCAR GRAVE. O guia indica snorkel em Grace Bay e no Bight Reef e não diz que houve ataques de tubarão ali, com amputação em 2023.
+**Aviso:** EUA nível 2 (07/07/2026, cautela reforçada por crime, sobretudo em Providenciales). Reino Unido: nenhuma área desaconselhada (13/03/2026, ainda atual em 24/12/2026). Região do guia: Providenciales, a ilha com mais crime, mas menos nas áreas turísticas.
+
+### Troca 1 (GRAVE): ataques de tubarão
+- Onde: Segurança, item das boias
+- pt, antigo: (acrescentar depois de) Nade dentro das áreas marcadas com boias. Barcos a motor circulam na baía, com limite de 15 milhas por hora.
+- pt, novo: Tubarões. Ataques são raros, mas houve quatro na ilha em poucos anos. Em setembro de 2021, um visitante foi mordido no pulso no Bight Reef. Em 24 de maio de 2023, uma visitante de 22 anos perdeu o pé fazendo snorkel perto do recife de Grace Bay. Em 23 de maio de 2024, um homem perdeu parte da perna no recife de Leeward. Em 7 de fevereiro de 2025, uma mulher perdeu as duas mãos em Blue Hills. Fique perto da praia e acompanhado. Não entre na água ao amanhecer, ao anoitecer ou com água turva, nem onde limpam peixe ou concha. Tire joias brilhantes. Se vir um tubarão, não chegue perto nem tente fotografar: saia da água com calma e avise. Emergência: 911 ou 999.
+- en, antigo: (acrescentar depois de) Swim inside the areas marked with buoys. Motor boats use the bay, with a 15 mph speed limit.
+- en, novo: Sharks. Attacks are rare, but there have been four on the island in a few years. In September 2021, a visitor was bitten on the wrist at Bight Reef. On May 24, 2023, a 22-year-old visitor lost a foot while snorkelling near the Grace Bay reef. On May 23, 2024, a man lost part of a leg on the Leeward reef. On February 7, 2025, a woman lost both hands at Blue Hills. Stay near the beach and with someone. Do not go in at dawn, at dusk or in murky water, or where fish or conch are cleaned. Take off shiny jewellery. If you see a shark, do not go near it or try to photograph it: leave the water calmly and tell others. Emergency: 911 or 999.
+- es, antigo: (acrescentar depois de) Nade dentro de las zonas marcadas con boyas. Por la bahía circulan lanchas, con un límite de 15 millas por hora.
+- es, novo: Tiburones. Los ataques son raros, pero hubo cuatro en la isla en pocos años. En septiembre de 2021, un visitante fue mordido en la muñeca en Bight Reef. El 24 de mayo de 2023, una visitante de 22 años perdió un pie haciendo esnórquel cerca del arrecife de Grace Bay. El 23 de mayo de 2024, un hombre perdió parte de una pierna en el arrecife de Leeward. El 7 de febrero de 2025, una mujer perdió las dos manos en Blue Hills. Quédate cerca de la playa y acompañado. No entres al amanecer, al anochecer ni con agua turbia, ni donde limpian pescado o caracoles. Quítate las joyas brillantes. Si ves un tiburón, no te acerques ni intentes fotografiarlo: sal del agua con calma y avisa. Emergencias: 911 o 999.
+- fr, antigo: (acrescentar depois de) Nagez dans les zones balisées par des bouées. Des bateaux à moteur circulent dans la baie, limités à 15 milles par heure.
+- fr, novo: Requins. Les attaques sont rares, mais il y en a eu quatre sur l’île en quelques années. En septembre 2021, un visiteur a été mordu au poignet à Bight Reef. Le 24 mai 2023, une visiteuse de 22 ans a perdu un pied en faisant du snorkeling près du récif de Grace Bay. Le 23 mai 2024, un homme a perdu une partie de la jambe sur le récif de Leeward. Le 7 février 2025, une femme a perdu les deux mains à Blue Hills. Restez près de la plage et accompagné. N’entrez pas dans l’eau à l’aube, au crépuscule ou quand elle est trouble, ni là où l’on nettoie poissons ou lambis. Enlevez les bijoux brillants. Si vous voyez un requin, ne l’approchez pas et n’essayez pas de le photographier : sortez de l’eau calmement et prévenez. Urgences : 911 ou 999.
+- Fonte: https://www.visittci.com/nature-and-history/flora-and-fauna/sharks (turismo das ilhas, sem data, lista de ataques e conselhos); https://www.cbsnews.com/news/us-woman-injured-shark-attack-in-turks-and-caicos (25/05/2023), lida em 24/12/2026
+
+### Troca 2 (leve): visto, munição, crime e avisos oficiais
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) O sol é forte. Prefira protetor solar mineral, que agride menos o recife, e use chapéu e camiseta.
+- pt, novo: Entrada e avisos oficiais. Brasileiros não precisam de visto para as Turks e Caicos, e não há exigência de febre amarela na lista internacional. Se o voo faz conexão nos Estados Unidos, o brasileiro precisa de visto americano. Os EUA pedem cautela reforçada (nível 2 de 4, 7 de julho de 2026) por crime, sobretudo em Providenciales. Use só táxi licenciado, evite lugares vazios à noite e não reaja a assalto. Arma ou munição na mala, mesmo uma bala ou cartucho vazio esquecido, pode dar 12 anos de prisão ou mais: revise a bagagem. O Reino Unido não desaconselha nenhuma área (página atualizada em 13 de março de 2026). Confira as regras e os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) The sun is strong. Choose mineral sunscreen, which is gentler on the reef, and wear a hat and shirt.
+- en, novo: Entry and official advice. Brazilians do not need a visa for Turks and Caicos, and there is no yellow fever requirement on the international list. If your flight connects in the United States, Brazilians need a US visa. The US advises increased caution (level 2 of 4, July 7, 2026) because of crime, mostly on Providenciales. Use only licensed taxis, avoid empty places at night and do not resist a robbery. A gun or ammunition in your luggage, even one forgotten bullet or empty shell, can mean 12 years in prison or more: check your bags. The UK advises against no area (page updated March 13, 2026). Check the rules and your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) El sol es fuerte. Prefiera protector solar mineral, menos dañino para el arrecife, y use sombrero y camiseta.
+- es, novo: Entrada y avisos oficiales. Los brasileños no necesitan visado para Turcas y Caicos, y no hay exigencia de fiebre amarilla en la lista internacional. Si el vuelo hace escala en Estados Unidos, los brasileños necesitan visado estadounidense. Estados Unidos pide mayor precaución (nivel 2 de 4, 7 de julio de 2026) por el crimen, sobre todo en Providenciales. Usa solo taxis autorizados, evita lugares vacíos de noche y no te resistas a un robo. Un arma o munición en la maleta, incluso una bala o un casquillo vacío olvidado, puede costar 12 años de prisión o más: revisa el equipaje. El Reino Unido no desaconseja ninguna zona (página actualizada el 13 de marzo de 2026). Consulta las reglas y los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Le soleil est fort. Préférez une crème solaire minérale, moins nocive pour le récif, et portez chapeau et tee-shirt.
+- fr, novo: Entrée et avis officiels. Les Brésiliens n’ont pas besoin de visa pour les Turques-et-Caïques, et la liste internationale n’exige pas la fièvre jaune. Si le vol fait escale aux États-Unis, les Brésiliens ont besoin d’un visa américain. Les États-Unis recommandent une prudence accrue (niveau 2 sur 4, 7 juillet 2026) en raison de la criminalité, surtout à Providenciales. Ne prenez que des taxis agréés, évitez les lieux déserts la nuit et ne résistez pas à un vol. Une arme ou des munitions dans vos bagages, même une balle ou une douille vide oubliée, peuvent valoir 12 ans de prison ou plus : vérifiez vos sacs. Le Royaume-Uni ne déconseille aucune zone (page mise à jour le 13 mars 2026). Vérifiez les règles et les conseils de votre pays avant de partir.
+- Fonte: https://gov.tc/bordercontrol/services/visa (Brasil isento); https://travelhealthpro.org.uk/countries/turks-and-caicos-islands; https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html (Brasil fora da lista de isenção) e https://entrybrief.com/br-passport/us/ (guia comercial, 29/11/2026; visto também para trânsito); https://travel.state.gov/en/international-travel/travel-advisories/turks-and-caicos-islands.html (07/07/2026); https://www.gov.uk/foreign-travel-advice/turks-and-caicos-islands (13/03/2026) e /safety-and-security, lida em 24/12/2026
+
+### Troca 3 (leve): mergulho: espera para voar e câmara
+- Onde: Como chegar, Passeio de barco
+- pt, antigo: (acrescentar depois de) Operadores saem das marinas de Turtle Cove e da área de Leeward para o recife, Little Water Cay e Half Moon Bay.
+- pt, novo: Se mergulhar com cilindro, espere pelo menos 18 horas depois do último mergulho antes de voar (DAN). Há uma câmara hiperbárica na clínica Associated Medical Practices, na Leeward Highway, em Providenciales. Antes de mergulhar, confirme com a operadora se ela está funcionando e se há oxigênio no barco.
+- en, antigo: (acrescentar depois de) Operators leave from the Turtle Cove and Leeward marinas for the reef, Little Water Cay and Half Moon Bay.
+- en, novo: If you scuba dive, wait at least 18 hours after your last dive before flying (DAN). There is a hyperbaric chamber at the Associated Medical Practices clinic, on Leeward Highway, Providenciales. Before you dive, check with your operator that it is working and that there is oxygen on the boat.
+- es, antigo: (acrescentar depois de) Los operadores salen de las marinas de Turtle Cove y de Leeward hacia el arrecife, Little Water Cay y Half Moon Bay.
+- es, novo: Si buceas con tanque, espera al menos 18 horas después de la última inmersión antes de volar (DAN). Hay una cámara hiperbárica en la clínica Associated Medical Practices, en Leeward Highway, Providenciales. Antes de bucear, confirma con tu operadora que funcione y que haya oxígeno en el barco.
+- fr, antigo: (acrescentar depois de) Les opérateurs partent des marinas de Turtle Cove et de Leeward vers le récif, Little Water Cay et Half Moon Bay.
+- fr, novo: Si vous plongez avec bouteille, attendez au moins 18 heures après la dernière plongée avant de prendre l’avion (DAN). Il y a un caisson hyperbare à la clinique Associated Medical Practices, sur Leeward Highway, à Providenciales. Avant de plonger, vérifiez auprès de votre club qu’il fonctionne et qu’il y a de l’oxygène à bord.
+- Fonte: https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/ (sem data); https://www.visittci.com/travel-info/health-and-medical-information/associated-medical-practices (turismo das ilhas, sem data); https://www.gov.uk/foreign-travel-advice/turks-and-caicos-islands/safety-and-security (oxigênio no barco), lida em 24/12/2026
+
+**Conferido e certo:** nadar dentro das boias; correnteza no canal de Little Water Cay (já no texto); furacões de junho a novembro (gov.uk); moeda.
+**Não confirmado:** taxa de US$ 5 em Little Water Cay (o texto já manda confirmar); limite de 15 milhas por hora não conferido em fonte aberta hoje.
+**Parecido ou fraco:** não.
+
+---
+
+## molinere-and-grand-etang (Granada)
+**Resultado:** TROCAR GRAVE. Falta a febre amarela exigida de quem chega do Brasil. O guia sugere mergulhar de manhã e subir a montanha à tarde, e trata um naufrágio de 50 m como mergulho para "avançados".
+**Aviso:** EUA nível 2 (05/01/2026, cautela reforçada por crime). Reino Unido: nenhuma área desaconselhada (10/12/2025, ainda atual em 26/11/2026). Região do guia: fora de área desaconselhada. Vulcão Kick 'em Jenny: alerta amarelo, exclusão de 1,5 km.
+
+### Troca 1 (GRAVE): mergulho de manhã e montanha à tarde
+- Onde: O que fazer, primeiro parágrafo
+- pt, antigo: Em Granada dá para mergulhar de manhã e caminhar na floresta à tarde: as distâncias são curtas.
+- pt, novo: As distâncias são curtas: dá para caminhar na floresta de manhã e fazer snorkel à tarde. Se for mergulhar com cilindro, não suba a montanha depois, porque a altitude logo após o mergulho pode causar doença descompressiva. Deixe a floresta para antes do mergulho ou para outro dia.
+- en, antigo: In Grenada you can dive in the morning and walk in the forest in the afternoon: distances are short.
+- en, novo: Distances are short: you can walk in the forest in the morning and snorkel in the afternoon. If you scuba dive, do not go up the mountain afterwards, because altitude soon after a dive can cause decompression sickness. Keep the forest for before the dive or for another day.
+- es, antigo: En Granada se puede bucear por la mañana y caminar por la selva por la tarde: las distancias son cortas.
+- es, novo: Las distancias son cortas: puedes caminar por la selva por la mañana y hacer snorkel por la tarde. Si buceas con tanque, no subas a la montaña después, porque la altura poco después de bucear puede causar enfermedad descompresiva. Deja la selva para antes del buceo o para otro día.
+- fr, antigo: À la Grenade, on peut plonger le matin et marcher en forêt l’après-midi : les distances sont courtes.
+- fr, novo: Les distances sont courtes : on peut marcher en forêt le matin et faire du snorkeling l’après-midi. Si vous plongez avec bouteille, ne montez pas en montagne ensuite, car l’altitude peu après une plongée peut provoquer un accident de décompression. Gardez la forêt pour avant la plongée ou pour un autre jour.
+- Fonte: https://www.scubadiving.com/altitude-after-diving (regra da DAN: esperar 12 a 18 h antes de ir a cerca de 600 m ou mais; o lago fica a 530 m e as trilhas sobem acima dele); https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/ (sem data), lida em 24/12/2026
+
+### Troca 2 (GRAVE): febre amarela e visto
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) O Aeroporto Internacional Maurice Bishop, na ponta sul da ilha, recebe voos dos Estados Unidos, do Reino Unido, do Canadá e de outras ilhas do Caribe.
+- pt, novo: Quem chega do Brasil, ou passou mais de 12 horas num aeroporto de lá, precisa do certificado internacional de vacina contra a febre amarela, a partir de 1 ano de idade. Tome a vacina pelo menos 10 dias antes. O passaporte deve valer pelo menos 6 meses depois da chegada. Guias de visto dizem que brasileiros entram sem visto por até 90 dias, mas não achamos a lista oficial: confirme com a imigração de Granada ou com a companhia aérea. Se o voo faz conexão nos Estados Unidos, o brasileiro precisa também de visto americano.
+- en, antigo: (acrescentar depois de) Maurice Bishop International Airport, at the island’s southern tip, has flights from the United States, the United Kingdom, Canada and other Caribbean islands.
+- en, novo: If you arrive from Brazil, or spent more than 12 hours in an airport there, you need the international yellow fever vaccination certificate, from 1 year of age. Get the vaccine at least 10 days before. Your passport should be valid for at least 6 months after arrival. Visa guides say Brazilians can enter without a visa for up to 90 days, but we did not find the official list: check with Grenada immigration or your airline. If your flight connects in the United States, Brazilians also need a US visa.
+- es, antigo: (acrescentar depois de) El Aeropuerto Internacional Maurice Bishop, en la punta sur de la isla, recibe vuelos de Estados Unidos, el Reino Unido, Canadá y otras islas del Caribe.
+- es, novo: Si llegas de Brasil, o pasaste más de 12 horas en un aeropuerto de ese país, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde 1 año de edad. Vacúnate al menos 10 días antes. El pasaporte debe valer al menos 6 meses después de la llegada. Las guías de visados dicen que los brasileños entran sin visado hasta 90 días, pero no encontramos la lista oficial: confírmalo con la inmigración de Granada o con la aerolínea. Si el vuelo hace escala en Estados Unidos, los brasileños necesitan también visado estadounidense.
+- fr, antigo: (acrescentar depois de) L’aéroport international Maurice Bishop, à la pointe sud de l’île, reçoit des vols des États-Unis, du Royaume-Uni, du Canada et d’autres îles des Caraïbes.
+- fr, novo: Si vous arrivez du Brésil, ou si vous avez passé plus de 12 heures dans un aéroport de ce pays, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 1 an. Faites-vous vacciner au moins 10 jours avant. Le passeport doit être valable au moins 6 mois après l’arrivée. Des guides de visas indiquent que les Brésiliens entrent sans visa jusqu’à 90 jours, mais nous n’avons pas trouvé la liste officielle : vérifiez auprès de l’immigration de la Grenade ou de la compagnie aérienne. Si le vol fait escale aux États-Unis, les Brésiliens ont aussi besoin d’un visa américain.
+- Fonte: https://travelhealthpro.org.uk/countries/grenada (sem data); https://www.gov.uk/foreign-travel-advice/grenada/entry-requirements; https://entrybrief.com/br-passport/gd/ (guia comercial; visto); https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html (Brasil fora da lista de isenção) e https://entrybrief.com/br-passport/us/ (guia comercial, 29/11/2026; visto também para trânsito); 10 dias: https://www.bahamas.com/entry-requirements (regra geral do certificado), lida em 24/12/2026
+
+### Troca 3 (GRAVE): Bianca C: só com formação técnica
+- Onde: Segurança, item do Bianca C
+- pt, antigo: O Bianca C fica a cerca de 50 metros e é só para mergulhadores avançados, com guia e planejamento de descompressão.
+- pt, novo: O fundo do Bianca C fica a cerca de 50 metros, abaixo do limite de 40 metros do mergulho recreativo. Um curso de avançado não basta: para ir ao fundo é preciso formação técnica e plano de descompressão. A proa fica a cerca de 27 metros e pode ter corrente; vá só com experiência e com guia local. Não entre no casco, que está desabando. Espere pelo menos 18 horas depois do último mergulho antes de voar, e mais tempo se fez descompressão (DAN). Um hospital da ilha (SAMS) abriu uma câmara hiperbárica em 2017, mas a DAN avisa que ela pode parar por manutenção ou falta de equipe: pergunte à operadora se está funcionando.
+- en, antigo: The Bianca C lies at about 50 metres and is for advanced divers only, with a guide and decompression planning.
+- en, novo: The bottom of the Bianca C lies at about 50 metres, below the 40-metre limit for recreational diving. An advanced course is not enough: going to the bottom takes technical training and a decompression plan. The bow is at about 27 metres and can have current; go only with experience and a local guide. Do not enter the hull, which is collapsing. Wait at least 18 hours after your last dive before flying, and longer if you did decompression (DAN). A hospital on the island (SAMS) opened a hyperbaric chamber in 2017, but DAN warns it may stop for maintenance or lack of staff: ask your operator whether it is working.
+- es, antigo: El Bianca C está a unos 50 metros y es solo para buzos avanzados, con guía y planificación de descompresión.
+- es, novo: El fondo del Bianca C está a unos 50 metros, por debajo del límite de 40 metros del buceo recreativo. Un curso avanzado no basta: para ir al fondo hace falta formación técnica y un plan de descompresión. La proa está a unos 27 metros y puede tener corriente; ve solo con experiencia y con guía local. No entres en el casco, que se está derrumbando. Espera al menos 18 horas después de la última inmersión antes de volar, y más tiempo si hiciste descompresión (DAN). Un hospital de la isla (SAMS) abrió una cámara hiperbárica en 2017, pero DAN avisa de que puede parar por mantenimiento o falta de personal: pregunta a tu operadora si funciona.
+- fr, antigo: Le Bianca C repose à environ 50 mètres et s’adresse aux plongeurs confirmés, avec guide et planification de la décompression.
+- fr, novo: Le fond du Bianca C est à environ 50 mètres, sous la limite de 40 mètres de la plongée loisir. Un niveau avancé ne suffit pas : pour aller au fond, il faut une formation technique et un plan de décompression. La proue est à environ 27 mètres et il peut y avoir du courant ; n’y allez qu’avec de l’expérience et un guide local. N’entrez pas dans la coque, qui s’effondre. Attendez au moins 18 heures après la dernière plongée avant de prendre l’avion, et plus longtemps après une plongée avec décompression (DAN). Un hôpital de l’île (SAMS) a ouvert un caisson hyperbare en 2017, mais DAN prévient qu’il peut s’arrêter pour entretien ou manque de personnel : demandez à votre club s’il fonctionne.
+- Fonte: https://dan.org/alert-diver/article/grenada/ (proa a cerca de 27 m, corrente, casco desabando, mergulho técnico); https://puregrenada.com/bianca-c-ship-wreck (50 m); https://dan.org/alert-diver/article/paralyzed-in-grenada/; https://nowgrenada.com/2017/05/sams-makes-major-strides-healthcare-spice-isle/ (17/05/2017); https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/ (sem data). O limite recreativo de 40 m é regra comum das certificadoras, sem página aberta hoje, lida em 24/12/2026
+
+### Troca 4 (GRAVE): Bianca C: etiqueta do cartão
+- Onde: O que fazer, etiqueta do cartão Naufrágio Bianca C
+- pt, antigo: mergulho avançado · cerca de 50 m
+- pt, novo: mergulho profundo · 27 a 50 m · fundo só com formação técnica
+- en, antigo: advanced diving · about 50 m
+- en, novo: deep dive · 27 to 50 m · bottom only with technical training
+- es, antigo: buceo avanzado · unos 50 m
+- es, novo: buceo profundo · 27 a 50 m · fondo solo con formación técnica
+- fr, antigo: plongée confirmée · environ 50 m
+- fr, novo: plongée profonde · 27 à 50 m · fond réservé à la formation technique
+- Fonte: https://dan.org/alert-diver/article/grenada/; https://puregrenada.com/bianca-c-ship-wreck, lida em 24/12/2026
+
+### Troca 5 (leve): Kick ’em Jenny: distância e nível
+- Onde: Segurança, item do vulcão
+- pt, antigo: O vulcão submarino Kick ’em Jenny tem zona de exclusão para barcos, que aumenta quando o alerta sobe.
+- pt, novo: O vulcão submarino Kick ’em Jenny está em alerta amarelo (consulta em 24 de dezembro de 2026). Nenhum barco pode chegar a menos de 1,5 km da cratera, nunca, e a distância aumenta quando o alerta sobe. Se for de barco a Carriacou, veja o nível em uwiseismic.com.
+- en, antigo: The Kick ’em Jenny submarine volcano has an exclusion zone for boats, which widens when the alert level rises.
+- en, novo: The Kick ’em Jenny submarine volcano is on yellow alert (checked on December 24, 2026). No boat may come within 1.5 km of the crater at any time, and the distance grows when the alert level rises. If you go to Carriacou by boat, check the level at uwiseismic.com.
+- es, antigo: El volcán submarino Kick ’em Jenny tiene una zona de exclusión para barcos, que se amplía cuando sube la alerta.
+- es, novo: El volcán submarino Kick ’em Jenny está en alerta amarilla (consulta del 24 de diciembre de 2026). Ningún barco puede acercarse a menos de 1,5 km del cráter, nunca, y la distancia aumenta cuando sube la alerta. Si vas en barco a Carriacou, mira el nivel en uwiseismic.com.
+- fr, antigo: Le volcan sous-marin Kick ’em Jenny a une zone d’exclusion pour les bateaux, élargie quand l’alerte monte.
+- fr, novo: Le volcan sous-marin Kick ’em Jenny est en alerte jaune (consulté le 24 décembre 2026). Aucun bateau ne peut s’approcher à moins de 1,5 km du cratère, jamais, et la distance augmente quand l’alerte monte. Si vous allez à Carriacou en bateau, vérifiez le niveau sur uwiseismic.com.
+- Fonte: https://uwiseismic.com/volcanoes/kick-em-jenny/ (sem data), lida em 24/12/2026
+
+### Troca 6 (leve): taxas da área marinha
+- Onde: Custos
+- pt, antigo: A área marinha protegida cobra uma taxa pequena, paga com uma pulseira, em geral já incluída no passeio.
+- pt, novo: A área marinha protegida cobra US$ 7 de entrada por visita desde 1º de outubro de 2026, mais US$ 10 por dia de snorkel ou mergulho. Pergunte se o passeio já inclui as taxas.
+- en, antigo: The marine protected area charges a small fee, paid with a wristband, usually included in the tour.
+- en, novo: The marine protected area has charged US$7 entry per visit since October 1, 2026, plus US$10 per day for snorkelling or diving. Ask whether the tour includes the fees.
+- es, antigo: El área marina protegida cobra una tasa pequeña, que se paga con una pulsera y suele estar incluida en la excursión.
+- es, novo: El área marina protegida cobra US$ 7 de entrada por visita desde el 1 de octubre de 2026, más US$ 10 por día de snorkel o buceo. Pregunta si la excursión incluye las tasas.
+- fr, antigo: L’aire marine protégée perçoit une petite taxe, payée avec un bracelet, en général incluse dans l’excursion.
+- fr, novo: L’aire marine protégée perçoit 7 US$ d’entrée par visite depuis le 1er octobre 2026, plus 10 US$ par jour de snorkeling ou de plongée. Demandez si l’excursion inclut ces taxes.
+- Fonte: https://www.puregrenada.com/gta-mpa-conservation-fees (turismo oficial, sem data), lida em 24/12/2026
+
+### Troca 7 (leve): avisos oficiais
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Nas trilhas de Grand Etang, use calçado com sola boa: lama e pedras molhadas são comuns. Não alimente os macacos.
+- pt, novo: Avisos oficiais. Os EUA pedem cautela reforçada em Granada (nível 2 de 4, 5 de janeiro de 2026) por crime. O Reino Unido não desaconselha nenhuma área (página atualizada em 10 de dezembro de 2025), mas avisa que as correntes enganam e que nem toda praia tem salva-vidas: pergunte antes de nadar. Evite lugares isolados à noite. Emergência: 911. Ambulância do hospital geral: 434. Guarda costeira: 399. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) On Grand Etang’s trails, wear shoes with good grip: mud and wet rocks are common. Do not feed the monkeys.
+- en, novo: Official advice. The US advises increased caution in Grenada (level 2 of 4, January 5, 2026) because of crime. The UK advises against no area (page updated December 10, 2025), but warns that currents are deceptive and not every beach has lifeguards: ask before you swim. Avoid isolated places at night. Emergency: 911. General Hospital ambulance: 434. Coast guard: 399. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) En los senderos de Grand Etang, use calzado con buen agarre: el barro y las piedras mojadas son comunes. No alimente a los monos.
+- es, novo: Avisos oficiales. Estados Unidos pide mayor precaución en Granada (nivel 2 de 4, 5 de enero de 2026) por el crimen. El Reino Unido no desaconseja ninguna zona (página actualizada el 10 de diciembre de 2025), pero avisa de que las corrientes engañan y de que no todas las playas tienen socorristas: pregunta antes de nadar. Evita lugares aislados de noche. Emergencias: 911. Ambulancia del hospital general: 434. Guardia costera: 399. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Sur les sentiers de Grand Etang, portez des chaussures qui accrochent bien : la boue et les pierres mouillées sont fréquentes. Ne nourrissez pas les singes.
+- fr, novo: Avis officiels. Les États-Unis recommandent une prudence accrue à la Grenade (niveau 2 sur 4, 5 janvier 2026) en raison de la criminalité. Le Royaume-Uni ne déconseille aucune zone (page mise à jour le 10 décembre 2025), mais prévient que les courants sont trompeurs et que toutes les plages n’ont pas de surveillants : renseignez-vous avant de nager. Évitez les lieux isolés la nuit. Urgences : 911. Ambulance de l’hôpital général : 434. Garde-côtes : 399. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/grenada.html (05/01/2026); https://www.gov.uk/foreign-travel-advice/grenada (10/12/2025) e /safety-and-security; telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+**Conferido e certo:** entrada de Grand Etang (US$ 2) e volta de 2 km ao lago (turismo oficial); licença local para dirigir; furacões e Beryl em julho de 2024 (gov.uk).
+**Não confirmado:** visto de brasileiro em fonte oficial de Granada (só guia comercial). O turismo oficial dá 5 km para a trilha das Seven Sisters; o guia fala em cerca de 2 horas ida e volta: vale perguntar no centro de visitantes. Estado das trilhas hoje não achado. Pedido dos EUA para instalar radar em Granada (outubro de 2025): sem efeito sobre turistas nos avisos lidos; voos foram cancelados em 03/01/2026.
+**Parecido ou fraco:** não.
+
+---
+
+## saba (Saba, Países Baixos Caribenhos)
+**Resultado:** TROCAR GRAVE. Falta a febre amarela exigida de quem chega do Brasil. O guia junta mergulho e subida a 887 m sem dizer que é preciso separar os dois. O trecho final do cume está fechado.
+**Aviso:** EUA nível 1 (20/08/2026, precauções normais; furtos, atendimento médico limitado). Reino Unido: nenhuma área desaconselhada (10/12/2025). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): febre amarela, visto e formulário de Sint Maarten
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) Não há voo direto de fora do Caribe. Quase todo mundo chega por Sint Maarten, de avião ou de barco.
+- pt, novo: Quem chega do Brasil precisa do certificado internacional de vacina contra a febre amarela. Sint Maarten, por onde quase todos passam, pede a partir dos 9 meses de idade. Tome a vacina pelo menos 10 dias antes. Brasileiros não precisam de visto para visita curta. O passaporte deve valer pelo menos 6 meses depois da chegada, e cada ilha tem a sua imigração. Para entrar em Sint Maarten, preencha antes o formulário grátis em entry.sx.
+- en, antigo: (acrescentar depois de) There are no direct flights from outside the Caribbean. Almost everyone arrives through Sint Maarten, by plane or by boat.
+- en, novo: If you arrive from Brazil, you need the international yellow fever vaccination certificate. Sint Maarten, where almost everyone connects, asks for it from 9 months of age. Get the vaccine at least 10 days before. Brazilians do not need a visa for a short visit. Your passport should be valid for at least 6 months after arrival, and each island has its own immigration control. To enter Sint Maarten, fill in the free form at entry.sx beforehand.
+- es, antigo: (acrescentar depois de) No hay vuelos directos desde fuera del Caribe. Casi todo el mundo llega por Sint Maarten, en avión o en barco.
+- es, novo: Si llegas de Brasil, necesitas el certificado internacional de vacunación contra la fiebre amarilla. Sint Maarten, por donde pasa casi todo el mundo, lo pide desde los 9 meses de edad. Vacúnate al menos 10 días antes. Los brasileños no necesitan visado para una visita corta. El pasaporte debe valer al menos 6 meses después de la llegada, y cada isla tiene su propio control de inmigración. Para entrar en Sint Maarten, rellena antes el formulario gratuito en entry.sx.
+- fr, antigo: (acrescentar depois de) Il n’y a pas de vol direct depuis l’extérieur des Caraïbes. Presque tout le monde arrive par Sint Maarten, en avion ou en bateau.
+- fr, novo: Si vous arrivez du Brésil, il vous faut le certificat international de vaccination contre la fièvre jaune. Sint Maarten, où presque tout le monde fait escale, le demande dès l’âge de 9 mois. Faites-vous vacciner au moins 10 jours avant. Les Brésiliens n’ont pas besoin de visa pour un court séjour. Le passeport doit être valable au moins 6 mois après l’arrivée, et chaque île a son propre contrôle d’immigration. Pour entrer à Sint Maarten, remplissez avant le formulaire gratuit sur entry.sx.
+- Fonte: https://travelhealthpro.org.uk/country/44/bonaire-caribbean-islands-netherlands (sem data); https://www.gov.uk/foreign-travel-advice/bonaire-st-eustatius-saba/entry-requirements; https://www.netherlandsworldwide.nl/caribbean-visa/visa-needed-caribbean (sem data; Brasil na lista sem visto); https://www.caribjournal.com/2026/11/25/travelers-to-st-maarten-must-do-this-1-thing-before-boarding-their-flight/ (25/11/2026); 10 dias: https://www.bahamas.com/entry-requirements (regra geral do certificado), lida em 24/12/2026
+
+### Troca 2 (GRAVE): não subir a montanha nem voar logo depois de mergulhar
+- Onde: Segurança, item da câmara hiperbárica
+- pt, antigo: (acrescentar depois de) Há uma câmara hiperbárica na ilha, mantida pela Saba Conservation Foundation, mas evite riscos: respeite tempos e profundidades.
+- pt, novo: Não suba o Mount Scenery no dia em que mergulhar. O cume tem 887 m, e a altitude com esforço logo depois do mergulho pode causar doença descompressiva. Suba num dia sem mergulho ou antes do primeiro. Espere pelo menos 18 horas depois do último mergulho antes de subir ou de voar (DAN).
+- en, antigo: (acrescentar depois de) There is a hyperbaric chamber on the island, run by the Saba Conservation Foundation, but avoid risks: respect times and depths.
+- en, novo: Do not climb Mount Scenery on a day you dive. The summit is at 887 m, and altitude with effort soon after a dive can cause decompression sickness. Climb on a day without diving, or before your first dive. Wait at least 18 hours after your last dive before you climb or fly (DAN).
+- es, antigo: (acrescentar depois de) Hay una cámara hiperbárica en la isla, a cargo de la Saba Conservation Foundation, pero evite riesgos: respete tiempos y profundidades.
+- es, novo: No subas al Mount Scenery el día que bucees. La cima está a 887 m, y la altura con esfuerzo poco después de bucear puede causar enfermedad descompresiva. Sube un día sin buceo o antes de la primera inmersión. Espera al menos 18 horas después de la última inmersión antes de subir o de volar (DAN).
+- fr, antigo: (acrescentar depois de) Il y a un caisson hyperbare sur l’île, géré par la Saba Conservation Foundation, mais évitez les risques : respectez durées et profondeurs.
+- fr, novo: Ne montez pas au Mount Scenery le jour où vous plongez. Le sommet est à 887 m, et l’altitude avec un effort peu après une plongée peut provoquer un accident de décompression. Montez un jour sans plongée ou avant la première. Attendez au moins 18 heures après la dernière plongée avant de monter ou de prendre l’avion (DAN).
+- Fonte: https://seasaba.com/concerning-altitude (centro de mergulho de Saba, sem data); https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/ (sem data); https://www.scubadiving.com/altitude-after-diving (regra da DAN para subir de carro ou a pé, cerca de 600 a 2.400 m), lida em 24/12/2026
+
+### Troca 3 (GRAVE): trecho final do cume fechado
+- Onde: Segurança, item dos degraus
+- pt, antigo: (acrescentar depois de) Os degraus do Mount Scenery ficam muito escorregadios com chuva. Use calçado com boa sola, leve água e confira a previsão antes de subir.
+- pt, novo: No boletim de novembro de 2026, a trilha principal está aberta, mas o ponto mais alto, no lado do Hell’s Gate Lookout, está fechado sem data para reabrir, porque o chão é instável. Pare na placa da escada. A Elfin Forest Trail também está fechada. Não suba na torre. Conte cerca de 2 horas e meia. Antes de sair, veja o boletim da Saba Conservation Foundation (sabapark.org) ou pergunte na Trail Shop, em Windwardside.
+- en, antigo: (acrescentar depois de) The steps on Mount Scenery get very slippery in rain. Wear shoes with good grip, carry water and check the forecast before you climb.
+- en, novo: In the November 2026 bulletin, the main trail is open, but the highest point, on the Hell’s Gate Lookout side, is closed with no reopening date because the ground is unstable. Stop at the sign on the stairs. The Elfin Forest Trail is closed too. Do not climb the tower. Allow about 2 and a half hours. Before you set out, see the Saba Conservation Foundation bulletin (sabapark.org) or ask at the Trail Shop in Windwardside.
+- es, antigo: (acrescentar depois de) Los escalones del Mount Scenery se vuelven muy resbaladizos con lluvia. Use calzado con buena suela, lleve agua y revise el pronóstico antes de subir.
+- es, novo: En el boletín de noviembre de 2026, el sendero principal está abierto, pero el punto más alto, del lado del Hell’s Gate Lookout, está cerrado sin fecha de reapertura, porque el suelo es inestable. Detente en el cartel de la escalera. El Elfin Forest Trail también está cerrado. No subas a la torre. Calcula unas 2 horas y media. Antes de salir, mira el boletín de la Saba Conservation Foundation (sabapark.org) o pregunta en la Trail Shop, en Windwardside.
+- fr, antigo: (acrescentar depois de) Les marches du Mount Scenery deviennent très glissantes sous la pluie. Portez des chaussures qui accrochent, emportez de l’eau et consultez la météo avant de monter.
+- fr, novo: Dans le bulletin de novembre 2026, le sentier principal est ouvert, mais le point le plus haut, côté Hell’s Gate Lookout, est fermé sans date de réouverture, car le sol est instable. Arrêtez-vous au panneau de l’escalier. L’Elfin Forest Trail est fermé aussi. Ne montez pas sur la tour. Comptez environ 2 heures et demie. Avant de partir, consultez le bulletin de la Saba Conservation Foundation (sabapark.org) ou demandez à la Trail Shop, à Windwardside.
+- Fonte: https://sabapark.org/wp-content/uploads/2026/10/SCF_Trail_Advisory_November_2026_final.pdf (situação em 26/10/2026); https://sabapark.org/mount-scenery-national-park/plan-your-hike/ (chão instável, 2h30), lida em 24/12/2026
+
+### Troca 4 (leve): barco: só o Makana
+- Onde: Como chegar, De barco
+- pt, antigo: Ferries ligam Sint Maarten a Fort Bay em cerca de uma hora e meia, alguns dias por semana. O mar pode estar agitado.
+- pt, novo: O barco Makana liga Sint Maarten a Fort Bay em cerca de 75 minutos, em alguns dias da semana. O Edge II, que fazia a mesma rota, foi vendido em abril de 2026 e não vai mais a Saba. O mar pode estar agitado e a viagem pode ser cancelada: não marque o voo de volta para o mesmo dia.
+- en, antigo: Ferries link Sint Maarten to Fort Bay in about an hour and a half, a few days a week. The sea can be rough.
+- en, novo: The Makana ferry links Sint Maarten to Fort Bay in about 75 minutes, on some days of the week. The Edge II, which ran the same route, was sold in April 2026 and no longer goes to Saba. The sea can be rough and trips can be cancelled: do not book your flight home for the same day.
+- es, antigo: Ferris unen Sint Maarten con Fort Bay en cerca de hora y media, algunos días por semana. El mar puede estar agitado.
+- es, novo: El barco Makana une Sint Maarten con Fort Bay en unos 75 minutos, algunos días de la semana. El Edge II, que hacía la misma ruta, se vendió en abril de 2026 y ya no va a Saba. El mar puede estar agitado y el viaje puede cancelarse: no reserves el vuelo de regreso para el mismo día.
+- fr, antigo: Des ferries relient Sint Maarten à Fort Bay en une heure et demie environ, certains jours de la semaine. La mer peut être agitée.
+- fr, novo: Le bateau Makana relie Sint Maarten à Fort Bay en 75 minutes environ, certains jours de la semaine. L’Edge II, qui faisait la même route, a été vendu en avril 2026 et ne va plus à Saba. La mer peut être agitée et la traversée peut être annulée : ne réservez pas votre vol de retour le même jour.
+- Fonte: https://www.sabaferry.com/makana (sem data); https://www.sabagov.nl/news/edge-ii-ferry-sold-services-to-saba-discontinued (13/04/2026), lida em 24/12/2026
+
+### Troca 5 (leve): avisos oficiais (bloco comum de Saba e Sint Eustatius)
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Antes de viajar, confira as regras de entrada para o Caribe Neerlandês e os avisos oficiais de viagem do seu país.
+- pt, novo: Avisos oficiais. Os EUA põem Saba e Sint Eustatius no nível 1 de 4, precauções normais (20 de agosto de 2026): há furtos e o atendimento médico é limitado. Casos graves costumam ir de avião para Sint Maarten, por isso tenha seguro com remoção aérea. O Reino Unido não desaconselha nenhuma área (página atualizada em 10 de dezembro de 2025). Emergência: 911. Resgate no mar: 913. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) Before you travel, check the entry rules for the Caribbean Netherlands and your country’s official travel advice.
+- en, novo: Official advice. The US puts Saba and Sint Eustatius at level 1 of 4, normal precautions (August 20, 2026): there is some theft and medical care is limited. Serious cases are often flown to Sint Maarten, so have insurance with air evacuation. The UK advises against no area (page updated December 10, 2025). Emergency: 911. Rescue at sea: 913. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) Antes de viajar, revise las reglas de entrada al Caribe Neerlandés y los avisos oficiales de viaje de su país.
+- es, novo: Avisos oficiales. Estados Unidos pone a Saba y Sint Eustatius en el nivel 1 de 4, precauciones normales (20 de agosto de 2026): hay hurtos y la atención médica es limitada. Los casos graves suelen ir en avión a Sint Maarten, así que lleva seguro con evacuación aérea. El Reino Unido no desaconseja ninguna zona (página actualizada el 10 de diciembre de 2025). Emergencias: 911. Rescate en el mar: 913. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Avant de partir, vérifiez les règles d’entrée aux Pays-Bas caribéens et les conseils officiels aux voyageurs de votre pays.
+- fr, novo: Avis officiels. Les États-Unis placent Saba et Sint Eustatius au niveau 1 sur 4, précautions normales (20 août 2026) : il y a des vols et les soins sont limités. Les cas graves partent souvent en avion vers Sint Maarten : prenez une assurance avec évacuation aérienne. Le Royaume-Uni ne déconseille aucune zone (page mise à jour le 10 décembre 2025). Urgences : 911. Secours en mer : 913. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/saba-and-sint-eustatius.html (20/08/2026); https://www.gov.uk/foreign-travel-advice/bonaire-st-eustatius-saba (10/12/2025); telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+**Conferido e certo:** câmara hiperbárica em Fort Bay (Departamento de Estado dos EUA, página de Saba, 2026); mergulho só de barco; 1.064 degraus (Saba Conservation Foundation); altitude de 887 m; vacina: o TravelHealthPro não lista exigência só para Saba, mas o governo britânico e o dos EUA dizem que há, e Sint Maarten exige.
+**Não confirmado:** taxa de US$ 3 por mergulho (a página do parque não foi reaberta hoje) e taxa da trilha: o texto já manda confirmar. Horários do Makana em dezembro de 2026. O nível de alerta do vulcão não foi achado em página do KNMI com data de 2026.
+**Parecido ou fraco:** não. Tem trechos iguais aos de Sint Eustatius (furacões, regras de entrada), aceitável.
+
+---
+
+## sint-eustatius (Sint Eustatius, Países Baixos Caribenhos)
+**Resultado:** TROCAR GRAVE. Falta a febre amarela exigida de quem chega do Brasil. O guia junta mergulho e subida a 601 m sem separar os dois, e não diz que a ilha não tem câmara hiperbárica.
+**Aviso:** EUA nível 1 (20/08/2026, precauções normais; furtos, atendimento médico limitado). Reino Unido: nenhuma área desaconselhada (10/12/2025). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): febre amarela, visto e formulário de Sint Maarten
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) Não há voo direto de fora do Caribe. A porta de entrada é Sint Maarten.
+- pt, novo: Quem chega do Brasil precisa do certificado internacional de vacina contra a febre amarela. Sint Maarten, por onde quase todos passam, pede a partir dos 9 meses de idade; Statia pede a partir dos 6 meses. Tome a vacina pelo menos 10 dias antes. Brasileiros não precisam de visto para visita curta. O passaporte deve valer pelo menos 6 meses depois da chegada, e cada ilha tem a sua imigração. Para entrar em Sint Maarten, preencha antes o formulário grátis em entry.sx.
+- en, antigo: (acrescentar depois de) There are no direct flights from outside the Caribbean. The gateway is Sint Maarten.
+- en, novo: If you arrive from Brazil, you need the international yellow fever vaccination certificate. Sint Maarten, where almost everyone connects, asks for it from 9 months of age; Statia asks for it from 6 months. Get the vaccine at least 10 days before. Brazilians do not need a visa for a short visit. Your passport should be valid for at least 6 months after arrival, and each island has its own immigration control. To enter Sint Maarten, fill in the free form at entry.sx beforehand.
+- es, antigo: (acrescentar depois de) No hay vuelos directos desde fuera del Caribe. La puerta de entrada es Sint Maarten.
+- es, novo: Si llegas de Brasil, necesitas el certificado internacional de vacunación contra la fiebre amarilla. Sint Maarten, por donde pasa casi todo el mundo, lo pide desde los 9 meses de edad; Statia lo pide desde los 6 meses. Vacúnate al menos 10 días antes. Los brasileños no necesitan visado para una visita corta. El pasaporte debe valer al menos 6 meses después de la llegada, y cada isla tiene su propio control de inmigración. Para entrar en Sint Maarten, rellena antes el formulario gratuito en entry.sx.
+- fr, antigo: (acrescentar depois de) Il n’y a pas de vol direct depuis l’extérieur des Caraïbes. La porte d’entrée est Sint Maarten.
+- fr, novo: Si vous arrivez du Brésil, il vous faut le certificat international de vaccination contre la fièvre jaune. Sint Maarten, où presque tout le monde fait escale, le demande dès l’âge de 9 mois ; Statia le demande dès 6 mois. Faites-vous vacciner au moins 10 jours avant. Les Brésiliens n’ont pas besoin de visa pour un court séjour. Le passeport doit être valable au moins 6 mois après l’arrivée, et chaque île a son propre contrôle d’immigration. Pour entrer à Sint Maarten, remplissez avant le formulaire gratuit sur entry.sx.
+- Fonte: https://travelhealthpro.org.uk/country/44/bonaire-caribbean-islands-netherlands (sem data); https://www.gov.uk/foreign-travel-advice/bonaire-st-eustatius-saba/entry-requirements; https://www.netherlandsworldwide.nl/caribbean-visa/visa-needed-caribbean (sem data; Brasil na lista sem visto); https://www.caribjournal.com/2026/11/25/travelers-to-st-maarten-must-do-this-1-thing-before-boarding-their-flight/ (25/11/2026); 10 dias: https://www.bahamas.com/entry-requirements (regra geral do certificado), lida em 24/12/2026
+
+### Troca 2 (GRAVE): mergulho, vulcão, voo e falta de câmara hiperbárica
+- Onde: Segurança, item do mergulho
+- pt, antigo: (acrescentar depois de) Mergulhe com um centro da ilha e siga o plano do guia. No parque marinho não se pode tirar nada do fundo, nem objetos antigos.
+- pt, novo: Statia não tem câmara hiperbárica; a mais próxima citada pelo governo dos EUA fica em Saba. Mergulhe com folga nos limites e tenha seguro de mergulho com remoção. Não suba o The Quill, de 601 m, no dia em que mergulhar: a altitude com esforço logo depois do mergulho pode causar doença descompressiva. Espere pelo menos 18 horas depois do último mergulho antes de subir ou de voar (DAN).
+- en, antigo: (acrescentar depois de) Dive with an island dive centre and follow your guide’s plan. Nothing may be taken from the marine park, including old objects.
+- en, novo: Statia has no hyperbaric chamber; the nearest one named by the US government is on Saba. Dive well within the limits and have dive insurance with evacuation. Do not climb The Quill, at 601 m, on a day you dive: altitude with effort soon after a dive can cause decompression sickness. Wait at least 18 hours after your last dive before you climb or fly (DAN).
+- es, antigo: (acrescentar depois de) Bucee con un centro de la isla y siga el plan del guía. En el parque marino no se puede sacar nada del fondo, ni objetos antiguos.
+- es, novo: Statia no tiene cámara hiperbárica; la más cercana que cita el gobierno de Estados Unidos está en Saba. Bucea con margen en los límites y lleva seguro de buceo con evacuación. No subas a The Quill, de 601 m, el día que bucees: la altura con esfuerzo poco después de bucear puede causar enfermedad descompresiva. Espera al menos 18 horas después de la última inmersión antes de subir o de volar (DAN).
+- fr, antigo: (acrescentar depois de) Plongez avec un centre de l’île et suivez le plan du guide. Dans le parc marin, on ne peut rien prélever, pas même des objets anciens.
+- fr, novo: Statia n’a pas de caisson hyperbare ; le plus proche cité par le gouvernement des États-Unis est à Saba. Plongez en gardant une marge et prenez une assurance plongée avec évacuation. Ne montez pas au Quill, à 601 m, le jour où vous plongez : l’altitude avec un effort peu après une plongée peut provoquer un accident de décompression. Attendez au moins 18 heures après la dernière plongée avant de monter ou de prendre l’avion (DAN).
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/saba-and-sint-eustatius.html (03/09/2026); https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/ (sem data); https://www.scubadiving.com/altitude-after-diving (regra da DAN para subir de carro ou a pé, cerca de 600 a 2.400 m), lida em 24/12/2026
+
+### Troca 3 (leve): resgates no The Quill
+- Onde: Segurança, item da Crater Trail
+- pt, antigo: (acrescentar depois de) Pergunte à STENAPA se as trilhas estão abertas.
+- pt, novo: Já houve gente perdida e ferida ali: em outubro de 2023, abelhas atacaram a equipe que buscava um homem perdido na cratera, e em fevereiro de 2025 um caminhante ferido precisou de resgate. Não vá sozinho, avise alguém da hora da volta e volte antes de escurecer. Se vir um enxame, afaste-se.
+- en, antigo: (acrescentar depois de) Ask STENAPA whether the trails are open.
+- en, novo: People have been lost and hurt there: in October 2023, bees attacked the team looking for a man lost in the crater, and in February 2025 an injured hiker had to be rescued. Do not go alone, tell someone when you will be back and return before dark. If you see a swarm, move away.
+- es, antigo: (acrescentar depois de) Pregunte a la STENAPA si los senderos están abiertos.
+- es, novo: Ya hubo gente perdida y herida allí: en octubre de 2023, unas abejas atacaron al equipo que buscaba a un hombre perdido en el cráter, y en febrero de 2025 hubo que rescatar a un caminante herido. No vayas solo, avisa a alguien de la hora de regreso y vuelve antes de que oscurezca. Si ves un enjambre, aléjate.
+- fr, antigo: (acrescentar depois de) Demandez à la STENAPA si les sentiers sont ouverts.
+- fr, novo: Des personnes s’y sont perdues ou blessées : en octobre 2023, des abeilles ont attaqué l’équipe qui cherchait un homme perdu dans le cratère, et en février 2025 un randonneur blessé a dû être secouru. N’y allez pas seul, prévenez quelqu’un de l’heure de retour et rentrez avant la nuit. Si vous voyez un essaim, éloignez-vous.
+- Fonte: https://www.stvincenttimes.com/st-eustatius-missing-quill-hiker-found-rescuers-attacked-by-bees/ (20/10/2023); https://www.statiagovernment.com/nieuwsoverzicht/artikel/successful-rescue-operation-conducted-at-the-quill-national-park (17/02/2025), lida em 24/12/2026
+
+### Troca 4 (leve): taxa das trilhas é obrigatória
+- Onde: Custos
+- pt, antigo: e guias falam em US$ 10 por ano para as trilhas.
+- pt, novo: e US$ 10 por ano civil para as trilhas, com etiqueta obrigatória.
+- en, antigo: and guides mention US$10 a year for the trails.
+- en, novo: and US$10 per calendar year for the trails, with a mandatory tag.
+- es, antigo: y las guías hablan de US$ 10 al año para los senderos.
+- es, novo: y US$ 10 por año calendario para los senderos, con etiqueta obligatoria.
+- fr, antigo: et des guides parlent de 10 dollars US par an pour les sentiers.
+- fr, novo: et 10 dollars US par année civile pour les sentiers, avec un badge obligatoire.
+- Fonte: https://statiagovernment.com/key-topics/tourism/nature-and-activities-hiking (governo da ilha, sem data), lida em 24/12/2026
+
+### Troca 5 (leve): avisos oficiais (bloco comum de Saba e Sint Eustatius)
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Antes de viajar, confira as regras de entrada para o Caribe Neerlandês e os avisos oficiais de viagem do seu país.
+- pt, novo: Avisos oficiais. Os EUA põem Saba e Sint Eustatius no nível 1 de 4, precauções normais (20 de agosto de 2026): há furtos e o atendimento médico é limitado. Casos graves costumam ir de avião para Sint Maarten, por isso tenha seguro com remoção aérea. O Reino Unido não desaconselha nenhuma área (página atualizada em 10 de dezembro de 2025). Emergência: 911. Resgate no mar: 913. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) Before you travel, check the entry rules for the Caribbean Netherlands and your country’s official travel advice.
+- en, novo: Official advice. The US puts Saba and Sint Eustatius at level 1 of 4, normal precautions (August 20, 2026): there is some theft and medical care is limited. Serious cases are often flown to Sint Maarten, so have insurance with air evacuation. The UK advises against no area (page updated December 10, 2025). Emergency: 911. Rescue at sea: 913. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) Antes de viajar, revise las reglas de entrada al Caribe Neerlandés y los avisos oficiales de viaje de su país.
+- es, novo: Avisos oficiales. Estados Unidos pone a Saba y Sint Eustatius en el nivel 1 de 4, precauciones normales (20 de agosto de 2026): hay hurtos y la atención médica es limitada. Los casos graves suelen ir en avión a Sint Maarten, así que lleva seguro con evacuación aérea. El Reino Unido no desaconseja ninguna zona (página actualizada el 10 de diciembre de 2025). Emergencias: 911. Rescate en el mar: 913. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Avant de partir, vérifiez les règles d’entrée aux Pays-Bas caribéens et les conseils officiels aux voyageurs de votre pays.
+- fr, novo: Avis officiels. Les États-Unis placent Saba et Sint Eustatius au niveau 1 sur 4, précautions normales (20 août 2026) : il y a des vols et les soins sont limités. Les cas graves partent souvent en avion vers Sint Maarten : prenez une assurance avec évacuation aérienne. Le Royaume-Uni ne déconseille aucune zone (page mise à jour le 10 décembre 2025). Urgences : 911. Secours en mer : 913. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/saba-and-sint-eustatius.html (20/08/2026); https://www.gov.uk/foreign-travel-advice/bonaire-st-eustatius-saba (10/12/2025); telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+**Conferido e certo:** The Quill com 601 m; Crater Trail reaberta em 11/03/2022 (BES Reporter, 15/03/2022); trilha escorregadia com chuva (governo da ilha); furacões de junho a novembro, com casos fortes em Statia (gov.uk).
+**Não confirmado:** se a Crater Trail está aberta hoje: o site da STENAPA não carregou, e uma notícia sem data fala em fechamento por abelhas. O texto já manda perguntar à STENAPA; manter. Também não achei boletim do vulcão com data de 2026.
+**Parecido ou fraco:** não. Tem trechos iguais aos de Saba, aceitável.
+
+---
+
+## bonaire-marine-park (Bonaire, Países Baixos Caribenhos)
+**Resultado:** TROCAR GRAVE. Falta dizer que quem chega do Brasil precisa do certificado de febre amarela. Também faltam a corrente forte (morte em março de 2026), a espera para voar e a tensão com a Venezuela.
+**Aviso:** EUA nível 1 (20/08/2026, precauções normais; furtos). Reino Unido: nenhuma área desaconselhada (página atualizada em 10/12/2025). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): febre amarela, visto e taxa de entrada
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) O aeroporto é o Flamingo, em Kralendijk. A capital fica na costa oeste, de frente para Klein Bonaire.
+- pt, novo: Quem chega do Brasil, ou passou mais de 12 horas num aeroporto de lá, precisa do certificado internacional de vacina contra a febre amarela, a partir dos 9 meses de idade. Tome a vacina pelo menos 10 dias antes. Brasileiros não precisam de visto para visita curta. O passaporte deve valer pelo menos 6 meses depois da chegada. Confirme com a companhia aérea antes de embarcar.
+- en, antigo: (acrescentar depois de) The airport is Flamingo, in Kralendijk. The capital is on the west coast, facing Klein Bonaire.
+- en, novo: If you arrive from Brazil, or spent more than 12 hours in an airport there, you need the international yellow fever vaccination certificate, from 9 months of age. Get the vaccine at least 10 days before. Brazilians do not need a visa for a short visit. Your passport should be valid for at least 6 months after arrival. Check with your airline before you board.
+- es, antigo: (acrescentar depois de) El aeropuerto es el Flamingo, en Kralendijk. La capital está en la costa oeste, frente a Klein Bonaire.
+- es, novo: Si llegas de Brasil, o pasaste más de 12 horas en un aeropuerto de ese país, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde los 9 meses de edad. Vacúnate al menos 10 días antes. Los brasileños no necesitan visado para una visita corta. El pasaporte debe valer al menos 6 meses después de la llegada. Confírmalo con la aerolínea antes de embarcar.
+- fr, antigo: (acrescentar depois de) L’aéroport est Flamingo, à Kralendijk. La capitale est sur la côte ouest, face à Klein Bonaire.
+- fr, novo: Si vous arrivez du Brésil, ou si vous avez passé plus de 12 heures dans un aéroport de ce pays, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 9 mois. Faites-vous vacciner au moins 10 jours avant. Les Brésiliens n’ont pas besoin de visa pour un court séjour. Le passeport doit être valable au moins 6 mois après l’arrivée. Vérifiez auprès de la compagnie aérienne avant d’embarquer.
+- Fonte: https://travelhealthpro.org.uk/country/44/bonaire-caribbean-islands-netherlands (sem data); https://www.netherlandsworldwide.nl/caribbean-visa/visa-needed-caribbean (sem data; Brasil na lista sem visto); https://www.gov.uk/foreign-travel-advice/bonaire-st-eustatius-saba/entry-requirements (passaporte e febre amarela); 10 dias: https://www.bahamas.com/entry-requirements (regra geral do certificado), lida em 24/12/2026
+
+### Troca 2 (GRAVE): corrente forte e espera para voar
+- Onde: Segurança, item novo depois do mergulho de orientação
+- pt, antigo: (acrescentar depois de) O mergulho de orientação é obrigatório na chegada.
+- pt, novo: A corrente pode levar para o mar aberto. Em 8 de março de 2026, um turista de 66 anos que fazia snorkel perto de Lac Bay, na costa leste, foi arrastado e morreu. Não entre sozinho, pergunte à operadora sobre a corrente do dia e, com vento forte, fique fora da água. Espere pelo menos 18 horas depois do último mergulho antes de voar (DAN). A ilha tem câmara hiperbárica, com atendimento 24 horas, segundo o InfoBonaire: confirme com a operadora. Emergência: 911. Resgate no mar: 913.
+- en, antigo: (acrescentar depois de) An orientation dive is mandatory on arrival.
+- en, novo: The current can carry you out to open sea. On March 8, 2026, a 66-year-old tourist snorkelling near Lac Bay, on the east coast, was swept out and died. Do not go in alone, ask your operator about the current that day and, in strong wind, stay out of the water. Wait at least 18 hours after your last dive before flying (DAN). The island has a hyperbaric chamber with 24-hour care, according to InfoBonaire: check with your operator. Emergency: 911. Rescue at sea: 913.
+- es, antigo: (acrescentar depois de) La inmersión de orientación es obligatoria al llegar.
+- es, novo: La corriente puede arrastrarte mar adentro. El 8 de marzo de 2026, un turista de 66 años que hacía esnórquel cerca de Lac Bay, en la costa este, fue arrastrado y murió. No entres solo, pregunta a tu operador por la corriente del día y, con viento fuerte, quédate fuera del agua. Espera al menos 18 horas después de la última inmersión antes de volar (DAN). La isla tiene cámara hiperbárica, con atención las 24 horas, según InfoBonaire: confírmalo con tu operador. Emergencias: 911. Rescate en el mar: 913.
+- fr, antigo: (acrescentar depois de) La plongée d’orientation est obligatoire à l’arrivée.
+- fr, novo: Le courant peut vous emporter au large. Le 8 mars 2026, un touriste de 66 ans qui faisait du snorkeling près de Lac Bay, sur la côte est, a été emporté et est mort. N’entrez pas seul dans l’eau, demandez à votre centre l’état du courant du jour et, par vent fort, restez hors de l’eau. Attendez au moins 18 heures après la dernière plongée avant de prendre l’avion (DAN). L’île a un caisson hyperbare, ouvert 24 heures sur 24, selon InfoBonaire : vérifiez auprès de votre centre. Urgences : 911. Secours en mer : 913.
+- Fonte: https://www.bes-reporter.com/news/police-and-justice/86858/tourist-dies-after-snorkeling-incident-at-lac-bay (09/03/2026); https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/ (sem data); https://infobonaire.com/bonaires-recompression-chamber-has-reopened/ (03/08/2023, revista em 26/07/2026); telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+### Troca 3 (leve): valor da taxa de turismo
+- Onde: Custos
+- pt, antigo: Bonaire tem também uma taxa de turismo do governo, separada da nature fee. Confirme o valor antes de ir.
+- pt, novo: O governo cobra também uma taxa de entrada, separada da nature fee: US$ 75 por pessoa a cada visita e US$ 10 para crianças de até 12 anos. Pague antes em tourismtax.bonairegov.com ou com cartão no aeroporto. Confirme o valor antes de ir.
+- en, antigo: Bonaire also has a government tourist tax, separate from the nature fee. Check the amount before you go.
+- en, novo: The government also charges an entry tax, separate from the nature fee: US$75 per person per visit and US$10 for children up to 12. Pay ahead at tourismtax.bonairegov.com or by card at the airport. Check the amount before you go.
+- es, antigo: Bonaire tiene además una tasa turística del gobierno, aparte de la nature fee. Confirme el valor antes de ir.
+- es, novo: El gobierno cobra además una tasa de entrada, aparte de la nature fee: US$ 75 por persona en cada visita y US$ 10 para niños de hasta 12 años. Paga antes en tourismtax.bonairegov.com o con tarjeta en el aeropuerto. Confirma el valor antes de ir.
+- fr, antigo: Bonaire a aussi une taxe touristique du gouvernement, distincte de la nature fee. Vérifiez le montant avant de partir.
+- fr, novo: Le gouvernement perçoit aussi une taxe d’entrée, distincte de la nature fee : 75 US$ par personne et par visite, et 10 US$ pour les enfants jusqu’à 12 ans. Payez à l’avance sur tourismtax.bonairegov.com ou par carte à l’aéroport. Vérifiez le montant avant de partir.
+- Fonte: https://tourismtax.bonairegov.com/ (sem data; US$ 75 e US$ 10), https://bonaire.com/en/travel-info/tourist-tax/ (guia comercial, 2026; idade das crianças), lida em 24/12/2026
+
+### Troca 4 (leve): avisos oficiais e Venezuela
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) As reservas Rainha Máxima e Rei Willem-Alexander são fechadas ao mergulho. Pontos podem fechar por causa da SCTLD: veja o mapa da STINAPA.
+- pt, novo: Avisos oficiais. Os EUA põem Bonaire no nível 1 de 4, precauções normais (20 de agosto de 2026), e citam furtos em áreas turísticas. O Reino Unido não desaconselha nenhuma área (página atualizada em 10 de dezembro de 2025). A ilha fica perto da Venezuela. Em 3 de janeiro de 2026, os EUA atacaram a Venezuela e os voos foram cancelados em Bonaire e em boa parte do Caribe. A restrição já acabou, mas em julho de 2026 a Defesa dos Países Baixos avisou que o espaço aéreo pode fechar de novo se a tensão subir. Tenha seguro e dias de folga, e confira o voo e os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) The Queen Máxima and King Willem-Alexander reserves are closed to diving. Sites may close because of SCTLD: check STINAPA’s map.
+- en, novo: Official advice. The US puts Bonaire at level 1 of 4, normal precautions (August 20, 2026), and mentions theft in tourist areas. The UK advises against no area (page updated December 10, 2025). The island is close to Venezuela. On January 3, 2026, the US struck Venezuela and flights were cancelled in Bonaire and much of the Caribbean. The restriction is over, but in July 2026 the Dutch Ministry of Defence warned that the airspace could close again if tension rises. Have insurance and spare days, and check your flight and your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) Las reservas Reina Máxima y Rey Guillermo Alejandro están cerradas al buceo. Algunos puntos pueden cerrar por la SCTLD: consulte el mapa de STINAPA.
+- es, novo: Avisos oficiales. Estados Unidos pone a Bonaire en el nivel 1 de 4, precauciones normales (20 de agosto de 2026), y menciona hurtos en zonas turísticas. El Reino Unido no desaconseja ninguna zona (página actualizada el 10 de diciembre de 2025). La isla está cerca de Venezuela. El 3 de enero de 2026, Estados Unidos atacó Venezuela y se cancelaron vuelos en Bonaire y en buena parte del Caribe. La restricción ya terminó, pero en julio de 2026 el Ministerio de Defensa neerlandés avisó de que el espacio aéreo puede cerrarse otra vez si sube la tensión. Lleva seguro y días de margen, y consulta tu vuelo y los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Les réserves Reine Máxima et Roi Willem-Alexander sont fermées à la plongée. Des sites peuvent fermer à cause de la SCTLD : consultez la carte de STINAPA.
+- fr, novo: Avis officiels. Les États-Unis placent Bonaire au niveau 1 sur 4, précautions normales (20 août 2026), et signalent des vols dans les zones touristiques. Le Royaume-Uni ne déconseille aucune zone (page mise à jour le 10 décembre 2025). L’île est proche du Venezuela. Le 3 janvier 2026, les États-Unis ont frappé le Venezuela et des vols ont été annulés à Bonaire et dans une grande partie des Caraïbes. La restriction est levée, mais en juillet 2026 le ministère néerlandais de la Défense a averti que l’espace aérien pourrait fermer de nouveau si la tension monte. Prenez une assurance et des jours de marge, et vérifiez votre vol et les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/bonaire.html (20/08/2026); https://www.gov.uk/foreign-travel-advice/bonaire-st-eustatius-saba (10/12/2025); https://www.wmur.com/article/airspace-and-travel-restrictions-on-much-of-caribbean-airspace-following-us-strikes-on-venezuela/69907883 (03/01/2026); https://safeairspace.net/summary/ (restrições retiradas); https://www.curacaochronicle.com/post/unknown/dutch-defense-warns-venezuela-instability-poses-security-risk-to-curacao-and-abc-islands (01/07/2026), lida em 24/12/2026
+
+**Conferido e certo:** nature fee de US$ 40 por ano civil, sem mudança anunciada para 2027 (STINAPA, perguntas frequentes; menores de 13 anos não pagam); mergulho de orientação obrigatório; 88 pontos; luvas e joelheiras proibidas; duas reservas fechadas; costa leste só para avançados (STINAPA, regras de mergulho).
+**Não confirmado:** se a SCTLD ainda fecha Klein Bonaire à tarde (o texto já diz que a fonte é a Wikipedia; não achei na STINAPA; pode sair). O endereço do hospital da câmara não apareceu. A página do governo de Bonaire diz que é seguro viajar, mas é de dezembro de 2025, anterior ao ataque; não usar.
+**Parecido ou fraco:** não. Espanhol da página usa "usted"; os textos novos usam "tú".
+
+---
+
+## trunk-bay (Ilhas Virgens Americanas, EUA)
+**Resultado:** TROCAR GRAVE. O guia diz que é território dos EUA, mas não que o brasileiro precisa de visto americano. Também não fala das ondas de inverno, justo na época mais cheia.
+**Aviso:** EUA: não publicam nível para o próprio território. Reino Unido (página dos EUA): nenhuma área desaconselhada na página principal (20/11/2026, ainda atual em 22/12/2026). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): visto dos EUA
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) St. John não tem aeroporto. Voe para o Aeroporto Cyril E. King (STT), em St. Thomas. De lá, vá de táxi ou carro alugado até Red Hook, na ponta leste da ilha. As Ilhas Virgens Americanas são território dos Estados Unidos.
+- pt, novo: Valem as regras de entrada dos Estados Unidos. O brasileiro precisa de visto de visitante (B1/B2) no passaporte antes de viajar, também se vier de balsa das Ilhas Virgens Britânicas. O ESTA não serve para passaporte brasileiro, e não há visto na chegada. Peça o visto com meses de antecedência. Cidadãos de países com isenção precisam do ESTA. Confira em travel.state.gov.
+- en, antigo: (acrescentar depois de) St. John has no airport. Fly to Cyril E. King Airport (STT) on St. Thomas. From there, take a taxi or rental car to Red Hook, at the east end of the island. The US Virgin Islands are a United States territory.
+- en, novo: United States entry rules apply. Brazilians need a visitor visa (B1/B2) in their passport before travelling, also when arriving by ferry from the British Virgin Islands. ESTA does not work for a Brazilian passport, and there is no visa on arrival. Apply months ahead. Citizens of visa waiver countries need an ESTA. Check at travel.state.gov.
+- es, antigo: (acrescentar depois de) St. John no tiene aeropuerto. Vuele al Aeropuerto Cyril E. King (STT), en St. Thomas. Desde allí, vaya en taxi o coche de alquiler hasta Red Hook, en el extremo este de la isla. Las Islas Vírgenes de EE. UU. son un territorio de Estados Unidos.
+- es, novo: Se aplican las reglas de entrada de Estados Unidos. Los brasileños necesitan visado de visitante (B1/B2) en el pasaporte antes de viajar, también si llegan en ferry desde las Islas Vírgenes Británicas. El ESTA no sirve para el pasaporte brasileño, y no hay visado a la llegada. Pide el visado con meses de antelación. Los ciudadanos de países con exención necesitan el ESTA. Consulta en travel.state.gov.
+- fr, antigo: (acrescentar depois de) St. John n’a pas d’aéroport. Prenez l’avion jusqu’à l’aéroport Cyril E. King (STT), à St. Thomas. De là, rejoignez Red Hook, à l’extrémité est de l’île, en taxi ou en voiture de location. Les îles Vierges des États-Unis sont un territoire américain.
+- fr, novo: Les règles d’entrée des États-Unis s’appliquent. Les Brésiliens ont besoin d’un visa de visiteur (B1/B2) dans leur passeport avant le voyage, même en arrivant par ferry depuis les îles Vierges britanniques. L’ESTA ne marche pas avec un passeport brésilien, et il n’y a pas de visa à l’arrivée. Demandez le visa des mois à l’avance. Les citoyens des pays exemptés ont besoin de l’ESTA. Vérifiez sur travel.state.gov.
+- Fonte: https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html (Brasil fora da lista de isenção) e https://entrybrief.com/br-passport/us/ (guia comercial, 29/11/2026; visto também para trânsito), lida em 24/12/2026
+
+### Troca 2 (GRAVE): ondas de inverno e bandeiras
+- Onde: Segurança, item dos salva-vidas
+- pt, antigo: (acrescentar depois de) Não há salva-vidas na Trunk Bay. Nade só se estiver seguro na água.
+- pt, novo: No inverno, frentes frias trazem ondas perigosas para a costa norte. Olhe a bandeira. Vermelha: mar extremamente perigoso, com ondas grandes e corrente de retorno forte, não entre. Amarela: ondas grandes e possível corrente. Verde: risco mínimo. Quanto mais longe da praia na trilha, mais agitada fica a água: não vá sozinho e volte antes de cansar. Em 4 de março de 2024, um homem de 49 anos que nadava longe da praia se afogou aqui. Se a corrente puxar, não lute contra ela: boie, nade de lado e peça ajuda. Emergência: 911 ou, do celular, (340) 776-9110.
+- en, antigo: (acrescentar depois de) There are no lifeguards at Trunk Bay. Only swim if you are confident in the water.
+- en, novo: In winter, cold fronts bring dangerous surf to the north shore. Look at the flag. Red: extremely hazardous sea, with large waves and strong rip currents, do not go in. Yellow: large waves and possible currents. Green: minimal hazard. The farther from the beach on the trail, the rougher the water: do not go alone and turn back before you tire. On March 4, 2024, a 49-year-old man swimming far from shore drowned here. If a current pulls you, do not fight it: float, swim sideways and call for help. Emergency: 911 or, from a cell phone, (340) 776-9110.
+- es, antigo: (acrescentar depois de) No hay socorristas en Trunk Bay. Nade solo si se siente seguro en el agua.
+- es, novo: En invierno, los frentes fríos traen olas peligrosas a la costa norte. Mira la bandera. Roja: mar extremadamente peligroso, con olas grandes y corriente de resaca fuerte, no entres. Amarilla: olas grandes y posible corriente. Verde: riesgo mínimo. Cuanto más lejos de la playa en el sendero, más agitada está el agua: no vayas solo y vuelve antes de cansarte. El 4 de marzo de 2024, un hombre de 49 años que nadaba lejos de la playa se ahogó aquí. Si la corriente te arrastra, no luches contra ella: flota, nada de lado y pide ayuda. Emergencias: 911 o, desde el móvil, (340) 776-9110.
+- fr, antigo: (acrescentar depois de) Il n’y a pas de maître-nageur à Trunk Bay. Ne nagez que si vous êtes à l’aise dans l’eau.
+- fr, novo: En hiver, les fronts froids apportent des vagues dangereuses sur la côte nord. Regardez le drapeau. Rouge : mer extrêmement dangereuse, grosses vagues et forts courants d’arrachement, n’entrez pas dans l’eau. Jaune : grosses vagues et courants possibles. Vert : risque minime. Plus on s’éloigne de la plage sur le sentier, plus l’eau est agitée : n’y allez pas seul et revenez avant d’être fatigué. Le 4 mars 2024, un homme de 49 ans qui nageait loin de la plage s’est noyé ici. Si un courant vous emporte, ne luttez pas : flottez, nagez sur le côté et demandez de l’aide. Urgences : 911 ou, depuis un portable, (340) 776-9110.
+- Fonte: https://www.nps.gov/viis/planyourvisit/safety.htm (parque; bandeiras e telefone); https://www.nps.gov/viis/planyourvisit/conditions.htm (ondas de inverno na costa norte); https://www.nps.gov/viis/planyourvisit/snorkeling.htm (água mais agitada longe da praia); https://viconsortium.com/vi-accidents/virgin-islands-drowning-incident-at-trunk-bay-beach-claims-life-of-massachusetts-man (05/03/2024), lida em 24/12/2026
+
+### Troca 3 (leve): avisos oficiais
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) O sol é forte. Use chapéu, camiseta e protetor solar, e beba água.
+- pt, novo: Avisos oficiais. Os EUA não dão nível de alerta para o próprio território. O Reino Unido não cita área desaconselhada na página principal dos Estados Unidos (atualizada em 20 de novembro de 2026). A lista internacional não exige febre amarela para as Ilhas Virgens Americanas. Não deixe nada de valor no carro. Se mergulhar com cilindro em St. John ou St. Thomas, espere pelo menos 18 horas depois do último mergulho antes de voar (DAN) e pergunte à operadora qual é a câmara hiperbárica em funcionamento. Confira os alertas do parque em nps.gov/viis antes de ir.
+- en, antigo: (acrescentar depois de) The sun is strong. Wear a hat, a shirt and sunscreen, and drink water.
+- en, novo: Official advice. The US gives no advisory level for its own territory. The UK names no area to avoid on its main United States page (updated November 20, 2026). The international list has no yellow fever requirement for the US Virgin Islands. Leave nothing valuable in the car. If you scuba dive on St. John or St. Thomas, wait at least 18 hours after your last dive before flying (DAN) and ask your operator which hyperbaric chamber is working. Check the park alerts at nps.gov/viis before you go.
+- es, antigo: (acrescentar depois de) El sol es fuerte. Use sombrero, camiseta y protector solar, y beba agua.
+- es, novo: Avisos oficiales. Estados Unidos no da nivel de alerta para su propio territorio. El Reino Unido no cita ninguna zona desaconsejada en su página principal de Estados Unidos (actualizada el 20 de noviembre de 2026). La lista internacional no exige fiebre amarilla para las Islas Vírgenes de EE. UU. No dejes nada de valor en el coche. Si buceas con tanque en St. John o St. Thomas, espera al menos 18 horas después de la última inmersión antes de volar (DAN) y pregunta a tu operadora qué cámara hiperbárica está funcionando. Consulta las alertas del parque en nps.gov/viis antes de ir.
+- fr, antigo: (acrescentar depois de) Le soleil est fort. Portez chapeau, tee-shirt et crème solaire, et buvez de l’eau.
+- fr, novo: Avis officiels. Les États-Unis ne donnent pas de niveau d’alerte pour leur propre territoire. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale des États-Unis (mise à jour le 20 novembre 2026). La liste internationale n’exige pas la fièvre jaune pour les îles Vierges des États-Unis. Ne laissez rien de valeur dans la voiture. Si vous plongez avec bouteille à St. John ou St. Thomas, attendez au moins 18 heures après la dernière plongée avant de prendre l’avion (DAN) et demandez à votre club quel caisson hyperbare fonctionne. Consultez les alertes du parc sur nps.gov/viis avant de partir.
+- Fonte: https://www.gov.uk/foreign-travel-advice/usa (20/11/2026); https://travelhealthpro.org.uk/country/242/usa-virgin-islands; https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/ (sem data); https://www.nps.gov/viis/planyourvisit/safety.htm (furtos em carros), lida em 24/12/2026
+
+**Conferido e certo:** US$ 5 por pessoa a partir de 16 anos, sem dinheiro desde 01/10/2026, metade para Senior e Access (NPS, página de 29/09/2026).
+**Não confirmado:** câmara do hospital Schneider, em St. Thomas: última notícia achada é de 2022, por isso o texto não a cita. Comprimento da trilha subaquática: a página de snorkel do parque fala em cerca de 300 pés (90 m) num trecho; o guia diz 200 m; não mudei. Em janeiro de 2026 um tubarão matou uma banhista em St. Croix, outra ilha; ficou fora do texto. Alertas do parque hoje não abriram.
+**Parecido ou fraco:** não.
+
+---
+
+## itatiaia-national-park (Brasil)
+**Resultado:** TROCAR GRAVE. O guia chama o verão de ótimo para poços e indica banho no Lago Azul, no rio Campo Belo, onde cabeça d’água matou gente em janeiro de 2019. O guia "obrigatório" nos cumes não está na norma do parque, mas a corda está.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido não desaconselha (válido em 23/12/2026, atualizado em 17/11/2026), salvo rios do oeste do Amazonas. Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): verão e banho nos poços
+- Onde: Quando ir, Dezembro a março (só a primeira frase)
+- pt, antigo: Verão chuvoso e quente na parte baixa, ótimo para cachoeiras e poços.
+- pt, novo: Verão chuvoso e quente na parte baixa. As cachoeiras ficam cheias, mas é a época de cabeça d’água: só entre nos poços em dia sem chuva na serra. O parque pode fechar os atrativos sem aviso.
+- en, antigo: A hot, rainy summer in the lower section, great for waterfalls and pools.
+- en, novo: A hot, rainy summer in the lower section. The waterfalls are full, but this is flash flood season: only go in the pools on days with no rain in the mountains. The park may close sites without notice.
+- es, antigo: Verano lluvioso y caluroso en la parte baja, ideal para cascadas y pozas.
+- es, novo: Verano lluvioso y caluroso en la parte baja. Las cascadas van llenas, pero es época de crecidas repentinas: entra en las pozas solo en días sin lluvia en la sierra. El parque puede cerrar los atractivos sin aviso.
+- fr, antigo: Été pluvieux et chaud dans la partie basse, idéal pour les cascades et les vasques.
+- fr, novo: Été pluvieux et chaud dans la partie basse. Les cascades sont pleines, mais c’est la saison des crues subites : n’entrez dans les vasques que les jours sans pluie en montagne. Le parc peut fermer les sites sans préavis.
+- Fonte: norma de visitação do parque (PROV 2024, a mais nova que achamos), https://pnitatiaia.com.br/wp-content/uploads/2023/04/PROV-PNI-2024.pdf ; https://pnitatiaia.com.br/en/. Lida em 24/12/2026
+
+### Troca 2 (GRAVE): Lago Azul e cabeça d’água
+- Onde: O que fazer, Lago Azul
+- pt, antigo: (acrescentar depois de) Um poço de água verde-esmeralda no Rio Campo Belo, cercado de pedras e mata. A água é gelada o ano todo.
+- pt, novo: Não entre se choveu ou se há nuvens escuras na serra. Em janeiro de 2019, cabeças d’água em Itatiaia mataram quatro pessoas, duas delas neste mesmo rio.
+- en, antigo: (acrescentar depois de) An emerald-green pool on the Campo Belo River, surrounded by rocks and forest. The water is cold year-round.
+- en, novo: Do not go in if it has rained or there are dark clouds over the mountains. In January 2019, flash floods in Itatiaia killed four people, two of them on this same river.
+- es, antigo: (acrescentar depois de) Una poza de agua verde esmeralda en el río Campo Belo, rodeada de piedras y bosque. El agua está helada todo el año.
+- es, novo: No entres si ha llovido o si hay nubes oscuras en la sierra. En enero de 2019, las crecidas repentinas en Itatiaia mataron a cuatro personas, dos de ellas en este mismo río.
+- fr, antigo: (acrescentar depois de) Une vasque d’eau vert émeraude sur la rivière Campo Belo, entourée de rochers et de forêt. L’eau est glacée toute l’année.
+- fr, novo: N’entrez pas dans l’eau s’il a plu ou s’il y a des nuages sombres sur la montagne. En janvier 2019, des crues subites à Itatiaia ont tué quatre personnes, dont deux sur cette même rivière.
+- Fonte: https://www.agazeta.com.br/brasil/correntezas-deixam-quatro-mortos-em-itatiaia-interior-do-rio-0119 (21/01/2019). Lida em 24/12/2026
+
+### Troca 3 (leve): sinais de cabeça d’água
+- Onde: Dicas de segurança, Rios
+- pt, antigo: (acrescentar depois de) Os rios da parte baixa enchem de repente depois de chuvas fortes nas cabeceiras. Saia da água se ela ficar turva ou subir.
+- pt, novo: Sinais de que a água vem: ela fica turva, corre mais forte e traz folhas e galhos. Saia logo para um lugar alto, longe do rio, e não tente atravessar. Sol onde você está não garante nada: a chuva pode estar na cabeceira.
+- en, antigo: (acrescentar depois de) Rivers in the lower section can rise suddenly after heavy rain upstream. Get out of the water if it turns murky or starts to rise.
+- en, novo: Signs that the water is coming: it turns murky, runs faster and carries leaves and branches. Get to high ground away from the river at once and do not try to cross. Sunshine where you are proves nothing: the rain may be falling upstream.
+- es, antigo: (acrescentar depois de) Los ríos de la parte baja crecen de repente tras lluvias fuertes en las cabeceras. Sal del agua si se enturbia o empieza a subir.
+- es, novo: Señales de que viene el agua: se enturbia, corre con más fuerza y trae hojas y ramas. Sal enseguida a un lugar alto, lejos del río, y no intentes cruzar. El sol donde estás no garantiza nada: la lluvia puede caer en la cabecera.
+- fr, antigo: (acrescentar depois de) Les rivières de la partie basse grossissent brusquement après de fortes pluies en amont. Sortez de l’eau si elle se trouble ou monte.
+- fr, novo: Signes que l’eau arrive : elle se trouble, accélère et charrie des feuilles et des branches. Gagnez aussitôt un point haut, loin de la rivière, et n’essayez pas de traverser. Le soleil là où vous êtes ne garantit rien : il peut pleuvoir en amont.
+- Fonte: https://www.agenciaminas.mg.gov.br/noticia/corpo-de-bombeiros-de-minas-gerais-alerta-para-o-risco-de-cabeca-d-agua-no-verao-120534 (Bombeiros de MG, 10/01/2024). Lida em 24/12/2026
+
+### Troca 4 (leve): raio
+- Onde: Dicas de segurança, Raios
+- pt, antigo: (acrescentar depois de) No verão, as tempestades de fim de tarde trazem raios. Saia cedo e esteja longe dos cumes no início da tarde.
+- pt, novo: Raio: se ouvir trovão, saia da água, dos cumes e das bordas e desça. Abrigue-se numa casa ou num carro fechado, nunca sob uma árvore isolada.
+- en, antigo: (acrescentar depois de) In summer, late-afternoon storms bring lightning. Start early and be off the summits by early afternoon.
+- en, novo: Lightning: if you hear thunder, leave the water, the summits and the edges and go down. Shelter in a house or a closed car, never under a lone tree.
+- es, antigo: (acrescentar depois de) En verano, las tormentas de la tarde traen rayos. Sal temprano y aléjate de las cumbres al comienzo de la tarde.
+- es, novo: Rayos: si oyes truenos, sal del agua, de las cumbres y de los bordes y baja. Refúgiate en una casa o en un auto cerrado, nunca bajo un árbol aislado.
+- fr, antigo: (acrescentar depois de) En été, les orages de fin d’après-midi apportent la foudre. Partez tôt et soyez loin des sommets en début d’après-midi.
+- fr, novo: Foudre : si vous entendez le tonnerre, quittez l’eau, les sommets et les rebords et descendez. Abritez-vous dans une maison ou une voiture fermée, jamais sous un arbre isolé.
+- Fonte: orientações do Inpe em https://catracalivre.com.br/noticias/fazer-evitar-durante-tempestade-raios-orientacoes-inpe-proteger/ e folheto da Defesa Civil do RS, https://defesacivil.rs.gov.br/upload/arquivos/202602/25125014-folder-descargas-eletricas.pdf. Lida em 24/12/2026
+
+### Troca 5 (leve): guia nos cumes: recomendado, não obrigatório
+- Onde: O que fazer, introdução (só este trecho)
+- pt, antigo: Na parte alta, os grandes cumes exigem guia credenciado;
+- pt, novo: Na parte alta, os grandes cumes exigem corda e equipamento, e o parque recomenda guia;
+- en, antigo: In the upper section, the big summits require an accredited guide;
+- en, novo: In the upper section, the big summits require a rope and gear, and the park recommends a guide;
+- es, antigo: En la parte alta, las grandes cumbres exigen guía acreditado;
+- es, novo: En la parte alta, las grandes cumbres exigen cuerda y equipo, y el parque recomienda guía;
+- fr, antigo: Dans la partie haute, les grands sommets exigent un guide agréé ;
+- fr, novo: Dans la partie haute, les grands sommets exigent une corde et du matériel, et le parc recommande un guide ;
+- Fonte: norma de visitação do parque (PROV 2024, a mais nova que achamos), https://pnitatiaia.com.br/wp-content/uploads/2023/04/PROV-PNI-2024.pdf ; https://pnitatiaia.com.br/en/. Lida em 24/12/2026
+
+### Troca 6 (leve): etiqueta das Agulhas Negras
+- Onde: O que fazer, linha acima de Pico das Agulhas Negras
+- pt, antigo: Dia inteiro · guia obrigatório
+- pt, novo: Dia inteiro · corda exigida, guia recomendado
+- en, antigo: Full day · guide required
+- en, novo: Full day · rope required, guide recommended
+- es, antigo: Día entero · guía obligatorio
+- es, novo: Día entero · cuerda exigida, guía recomendado
+- fr, antigo: Journée entière · guide obligatoire
+- fr, novo: Journée entière · corde exigée, guide recommandé
+- Fonte: norma de visitação do parque (PROV 2024, a mais nova que achamos), https://pnitatiaia.com.br/wp-content/uploads/2023/04/PROV-PNI-2024.pdf ; https://pnitatiaia.com.br/en/. Lida em 24/12/2026
+
+### Troca 7 (leve): etiqueta das Prateleiras
+- Onde: O que fazer, linha acima de Prateleiras
+- pt, antigo: Meio dia a dia inteiro · guia obrigatório no cume
+- pt, novo: Meio dia a dia inteiro · corda exigida no cume, guia recomendado
+- en, antigo: Half day to full day · guide required for the summit
+- en, novo: Half day to full day · rope required for the summit, guide recommended
+- es, antigo: Medio día a día entero · guía obligatorio en la cumbre
+- es, novo: Medio día a día entero · cuerda exigida en la cumbre, guía recomendado
+- fr, antigo: Demi-journée à journée entière · guide obligatoire pour le sommet
+- fr, novo: Demi-journée à journée entière · corde exigée au sommet, guide recommandé
+- Fonte: norma de visitação do parque (PROV 2024, a mais nova que achamos), https://pnitatiaia.com.br/wp-content/uploads/2023/04/PROV-PNI-2024.pdf ; https://pnitatiaia.com.br/en/. Lida em 24/12/2026
+
+### Troca 8 (leve): guia em Custos
+- Onde: Custos, Guia (inteiro)
+- pt, antigo: obrigatório para o Pico das Agulhas Negras e as Prateleiras; valor combinado com o guia credenciado
+- pt, novo: recomendado pelo parque para o Pico das Agulhas Negras e as Prateleiras e obrigatório em trilha noturna (norma de 2024); valor combinado com o guia credenciado
+- en, antigo: required for Pico das Agulhas Negras and the Prateleiras; fee agreed with the accredited guide
+- en, novo: recommended by the park for Pico das Agulhas Negras and the Prateleiras and required for night hikes (2024 rules); fee agreed with the accredited guide
+- es, antigo: obligatorio para el Pico das Agulhas Negras y las Prateleiras; precio acordado con el guía acreditado
+- es, novo: recomendado por el parque para el Pico das Agulhas Negras y las Prateleiras y obligatorio en senderos nocturnos (norma de 2024); precio acordado con el guía acreditado
+- fr, antigo: obligatoire pour le Pico das Agulhas Negras et les Prateleiras ; tarif à convenir avec le guide agréé
+- fr, novo: recommandé par le parc pour le Pico das Agulhas Negras et les Prateleiras et obligatoire pour les randonnées de nuit (règles de 2024) ; tarif à convenir avec le guide agréé
+- Fonte: norma de visitação do parque (PROV 2024, a mais nova que achamos), https://pnitatiaia.com.br/wp-content/uploads/2023/04/PROV-PNI-2024.pdf ; https://pnitatiaia.com.br/en/. Lida em 24/12/2026
+
+### Troca 9 (GRAVE): equipamento e hora-limite dos cumes
+- Onde: Dicas de segurança, Rocha
+- pt, antigo: (acrescentar depois de) Agulhas Negras e Prateleiras têm trechos de escalaminhada e exposição. Vá com guia credenciado, use calçado com boa aderência e não suba com a rocha molhada.
+- pt, novo: Para os cumes, o parque exige corda de 30 m, fita ou cadeirinha e mosquetões com trava, e recomenda capacete. Quem não sabe usar isso não deve subir sem guia. Comece até as 10h nas Agulhas Negras e até as 11h no cume das Prateleiras (norma de 2024: confirme na portaria).
+- en, antigo: (acrescentar depois de) Agulhas Negras and Prateleiras have exposed scrambling sections. Go with an accredited guide, wear shoes with good grip and do not climb when the rock is wet.
+- en, novo: For the summits, the park requires a 30 m rope, a sling or harness and locking carabiners, and recommends a helmet. If you do not know how to use them, do not climb without a guide. Start by 10 am for Agulhas Negras and by 11 am for the Prateleiras summit (2024 rules: confirm at the gate).
+- es, antigo: (acrescentar depois de) Las Agulhas Negras y las Prateleiras tienen tramos de trepada y exposición. Ve con guía acreditado, usa calzado con buena adherencia y no subas con la roca mojada.
+- es, novo: Para las cumbres, el parque exige cuerda de 30 m, cinta o arnés y mosquetones con seguro, y recomienda casco. Quien no sabe usarlos no debe subir sin guía. Empieza antes de las 10 h en las Agulhas Negras y antes de las 11 h en la cumbre de las Prateleiras (norma de 2024: confírmalo en la portería).
+- fr, antigo: (acrescentar depois de) Les Agulhas Negras et les Prateleiras comportent des passages d’escalade facile et exposés. Partez avec un guide agréé, portez des chaussures à bonne adhérence et ne montez pas sur la roche mouillée.
+- fr, novo: Pour les sommets, le parc exige une corde de 30 m, une sangle ou un baudrier et des mousquetons à vis, et recommande un casque. Si vous ne savez pas vous en servir, ne montez pas sans guide. Partez avant 10 h pour les Agulhas Negras et avant 11 h pour le sommet des Prateleiras (règles de 2024 : confirmez à l’entrée).
+- Fonte: norma de visitação do parque (PROV 2024, a mais nova que achamos), https://pnitatiaia.com.br/wp-content/uploads/2023/04/PROV-PNI-2024.pdf ; https://pnitatiaia.com.br/en/. Lida em 24/12/2026
+
+### Troca 10 (leve): Travessia Rui Braga
+- Onde: O que fazer, Travessia Rui Braga
+- pt, antigo: (acrescentar depois de) Uma travessia de dia inteiro que liga a parte alta à parte baixa, descendo dos campos de altitude até a mata. Pede preparo, planejamento de transporte e consulta prévia ao parque.
+- pt, novo: São 22 km, e o parque manda começar até as 10h. Na época das chuvas as travessias podem fechar.
+- en, antigo: (acrescentar depois de) A full-day traverse linking the upper section to the lower one, descending from the high grasslands into the forest. It requires fitness, transport planning and checking with the park in advance.
+- en, novo: It is 22 km, and the park says to start by 10 am. In the rainy season the traverses may be closed.
+- es, antigo: (acrescentar depois de) Una travesía de día entero que une la parte alta con la parte baja, bajando de los campos de altura hasta el bosque. Exige buena forma física, planificar el transporte y consultar antes al parque.
+- es, novo: Son 22 km, y el parque pide empezar antes de las 10 h. En la época de lluvias las travesías pueden cerrar.
+- fr, antigo: (acrescentar depois de) Une traversée d’une journée entière qui relie la partie haute à la partie basse, en descendant des prairies d’altitude jusqu’à la forêt. Elle demande une bonne condition physique, une organisation des transports et une consultation préalable du parc.
+- fr, novo: Elle fait 22 km, et le parc demande de partir avant 10 h. En saison des pluies, les traversées peuvent fermer.
+- Fonte: norma de visitação do parque (PROV 2024, a mais nova que achamos), https://pnitatiaia.com.br/wp-content/uploads/2023/04/PROV-PNI-2024.pdf ; https://pnitatiaia.com.br/en/. Lida em 24/12/2026
+
+### Troca 11 (leve): hipotermia
+- Onde: Dicas de segurança, Frio
+- pt, antigo: (acrescentar depois de) No inverno, as madrugadas da parte alta ficam abaixo de zero, e o vento aumenta a sensação de frio. Leve gorro, luvas, casaco quente e roupa impermeável, mesmo em dia de sol.
+- pt, novo: Sinais de hipotermia: tremor forte, reações lentas, confusão, vontade de deitar. Tire a roupa molhada, agasalhe a pessoa, dê bebida quente se ela estiver consciente e chame socorro.
+- en, antigo: (acrescentar depois de) In winter, nights in the upper section drop below freezing, and the wind makes it feel even colder. Bring a hat, gloves, a warm jacket and waterproof clothing, even on sunny days.
+- en, novo: Signs of hypothermia: strong shivering, slow reactions, confusion, wanting to lie down. Take off wet clothes, wrap the person up, give a hot drink if they are conscious and call for help.
+- es, antigo: (acrescentar depois de) En invierno, las madrugadas de la parte alta bajan de cero, y el viento aumenta la sensación de frío. Lleva gorro, guantes, abrigo y ropa impermeable, incluso en días de sol.
+- es, novo: Señales de hipotermia: temblor fuerte, reacciones lentas, confusión, ganas de acostarse. Quita la ropa mojada, abriga a la persona, dale una bebida caliente si está consciente y pide ayuda.
+- fr, antigo: (acrescentar depois de) En hiver, les petits matins de la partie haute descendent sous zéro, et le vent accentue la sensation de froid. Emportez bonnet, gants, veste chaude et vêtements imperméables, même par beau temps.
+- fr, novo: Signes d’hypothermie : forts frissons, réactions lentes, confusion, envie de s’allonger. Retirez les vêtements mouillés, couvrez la personne, donnez-lui une boisson chaude si elle est consciente et appelez les secours.
+- Fonte: https://www.msdmanuals.com/pt/casa/fatos-r%C3%A1pidos-les%C3%B5es-e-envenenamentos/les%C3%B5es-provocadas-pelo-frio/hipotermia (Manual MSD). Lida em 24/12/2026
+
+### Troca 12 (leve): cobra, aviso oficial, visto e vacina
+- Onde: Dicas de segurança, item novo depois de Estrada
+- pt, antigo: (acrescentar depois de) A BR-485 até o Posto Marcão é de terra e pedra. Dirija devagar e evite o trecho à noite.
+- pt, novo: Cobra: se for picado, lave com água e sabão, não faça torniquete, não corte nem sugue, e vá logo ao hospital. Têm soro, segundo o Ministério da Saúde: Resende, Hospital Municipal de Emergência, (24) 3381-2080. Ligue antes para confirmar. Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). O Reino Unido não desaconselha esta região (23 de dezembro de 2026). Leia o aviso do seu governo antes de ir. Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar. Outros países: veja com o consulado do Brasil. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Febre amarela: a vacina é indicada para esta região. Tome pelo menos 10 dias antes.
+- en, antigo: (acrescentar depois de) The BR-485 to Posto Marcão is a dirt-and-rock road. Drive slowly and avoid it at night.
+- en, novo: Snakes: if you are bitten, wash with soap and water, do not use a tourniquet, do not cut or suck the wound, and go to hospital at once. Antivenom is held, according to the Health Ministry, at: Resende, Hospital Municipal de Emergência, (24) 3381-2080. Call first to confirm. Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). The United Kingdom does not advise against this region (23 December 2026). Read your government’s advice before you go. Visa: holders of United States, Canadian or Australian passports need an e-Visa before boarding. Other countries: check with the Brazilian consulate. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Yellow fever: the vaccine is advised for this region. Have it at least 10 days before.
+- es, antigo: (acrescentar depois de) La BR-485 hasta el Posto Marcão es de tierra y piedra. Conduce despacio y evita el tramo de noche.
+- es, novo: Serpientes: si te muerde una, lava con agua y jabón, no hagas torniquete, no cortes ni succiones, y ve enseguida al hospital. Tienen suero, según el Ministerio de Salud: Resende, Hospital Municipal de Emergência, (24) 3381-2080. Llama antes para confirmar. Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). El Reino Unido no desaconseja esta región (23 de diciembre de 2026). Lee el aviso de tu gobierno antes de ir. Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar. Otros países: consulta con el consulado de Brasil. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Fiebre amarilla: se aconseja la vacuna para esta región. Póntela al menos 10 días antes.
+- fr, antigo: (acrescentar depois de) La BR-485 jusqu’au Posto Marcão est une piste de terre et de pierres. Roulez lentement et évitez ce tronçon de nuit.
+- fr, novo: Serpents : en cas de morsure, lavez à l’eau et au savon, pas de garrot, n’incisez pas, n’aspirez pas, et allez aussitôt à l’hôpital. Ont du sérum, selon le ministère de la Santé : Resende, Hospital Municipal de Emergência, (24) 3381-2080. Appelez avant pour confirmer. Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Le Royaume-Uni ne déconseille pas cette région (23 décembre 2026). Lisez l’avis de votre gouvernement avant de partir. Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer. Autres pays : voyez avec le consulat du Brésil. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Fièvre jaune : le vaccin est conseillé pour cette région. Faites-le au moins 10 jours avant.
+- Fonte: primeiros socorros: https://www.agenciaminas.mg.gov.br/noticia/especialista-do-hospital-joao-xxiii-explica-o-que-fazer-em-casos-de-acidentes-com-animais-peconhentos ; soro: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia/rio-de-janeiro ; https://travel.state.gov/en/international-travel/travel-advisories/brazil.html (31/08/2026); https://www.gov.uk/foreign-travel-advice/brazil (válido em 23/12/2026); visto e febre amarela: ver /home/claude/l11/bloco-brasil.md. Lida em 24/12/2026
+
+**Conferido e certo:** ingresso R$ 46 e R$ 23, R$ 5 para moradores (Gazeta SP, 28/04/2026; Catraca Livre, 22/04/2026); parte baixa de terça a domingo, 8h às 17h; parte alta 7h às 18h; estacionamento R$ 25 (site do parque). Nenhum fechamento achado hoje.
+
+**Não confirmado:** norma de visitação mais nova que a de 2024: não achamos; ingresso de 2027. No verão o sol se põe perto do horário de fechar a parte alta (18h): quem quer o pôr do sol no Rebouças deve perguntar na portaria ou dormir lá.
+
+---
+
+## caparao-national-park (Brasil)
+**Resultado:** TROCAR GRAVE. O parque orienta a não subir às áreas altas nem tomar banho em dia de chuva, e o guia não fala de raio nem dessa orientação; o número de vagas de camping está quatro vezes maior que o real.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido não desaconselha (válido em 23/12/2026, atualizado em 17/11/2026), salvo rios do oeste do Amazonas. Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): chuva, raio e cabeça d’água
+- Onde: Segurança, linha da chuva (inteiro)
+- pt, antigo: Com chuva, longe dos rios: no verão há risco de cabeça-d’água.
+- pt, novo: Em dia de chuva, não suba ao pico nem entre nas cachoeiras: é a orientação do parque. Raio: se ouvir trovão, saia da água, dos cumes e das bordas e desça. Abrigue-se numa casa ou num carro fechado, nunca sob uma árvore isolada. Sinais de que a água vem: ela fica turva, corre mais forte e traz folhas e galhos. Saia logo para um lugar alto, longe do rio, e não tente atravessar. Sol onde você está não garante nada: a chuva pode estar na cabeceira.
+- en, antigo: In rain, keep away from rivers: in summer there is a risk of flash floods.
+- en, novo: On rainy days, do not climb the peak or go in the waterfalls: that is the park’s advice. Lightning: if you hear thunder, leave the water, the summits and the edges and go down. Shelter in a house or a closed car, never under a lone tree. Signs that the water is coming: it turns murky, runs faster and carries leaves and branches. Get to high ground away from the river at once and do not try to cross. Sunshine where you are proves nothing: the rain may be falling upstream.
+- es, antigo: Con lluvia, lejos de los ríos: en verano hay riesgo de crecidas repentinas.
+- es, novo: En días de lluvia, no subas al pico ni entres en las cascadas: es la indicación del parque. Rayos: si oyes truenos, sal del agua, de las cumbres y de los bordes y baja. Refúgiate en una casa o en un auto cerrado, nunca bajo un árbol aislado. Señales de que viene el agua: se enturbia, corre con más fuerza y trae hojas y ramas. Sal enseguida a un lugar alto, lejos del río, y no intentes cruzar. El sol donde estás no garantiza nada: la lluvia puede caer en la cabecera.
+- fr, antigo: Sous la pluie, éloignez-vous des rivières : en été, les crues subites sont possibles.
+- fr, novo: Les jours de pluie, ne montez pas au pic et n’entrez pas dans les cascades : c’est la consigne du parc. Foudre : si vous entendez le tonnerre, quittez l’eau, les sommets et les rebords et descendez. Abritez-vous dans une maison ou une voiture fermée, jamais sous un arbre isolé. Signes que l’eau arrive : elle se trouble, accélère et charrie des feuilles et des branches. Gagnez aussitôt un point haut, loin de la rivière, et n’essayez pas de traverser. Le soleil là où vous êtes ne garantit rien : il peut pleuvoir en amont.
+- Fonte: https://diariodocomercio.com.br/variedades/chuva-cautela-cachoeiras-minas/ (03/12/2026, orientação do parque); orientações do Inpe em https://catracalivre.com.br/noticias/fazer-evitar-durante-tempestade-raios-orientacoes-inpe-proteger/ e folheto da Defesa Civil do RS, https://defesacivil.rs.gov.br/upload/arquivos/202602/25125014-folder-descargas-eletricas.pdf; https://www.agenciaminas.mg.gov.br/noticia/corpo-de-bombeiros-de-minas-gerais-alerta-para-o-risco-de-cabeca-d-agua-no-verao-120534 (Bombeiros de MG, 10/01/2024). Lida em 24/12/2026
+
+### Troca 2 (GRAVE): vagas de camping e reserva
+- Onde: O que fazer, Acampar na montanha (inteiro)
+- pt, antigo: Quatro áreas de camping, Tronqueira, Terreirão, Macieira e Casa Queimada, com 100 vagas cada, só com reserva.
+- pt, novo: Quatro áreas de camping, Tronqueira, Terreirão, Macieira e Casa Queimada, que juntas recebem até 100 pessoas por dia. Só com reserva, no site do parque, de seis meses a 20 dias antes, com nome, CPF e idade de cada um. Sem reserva no seu nome, a portaria não deixa entrar. Estrangeiro sem CPF deve escrever antes ao parque.
+- en, antigo: Four campsites, Tronqueira, Terreirão, Macieira and Casa Queimada, with 100 places each, by booking only.
+- en, novo: Four campsites, Tronqueira, Terreirão, Macieira and Casa Queimada, which together take up to 100 people a day. By booking only, on the park’s website, from six months to 20 days ahead, with each person’s name, CPF (Brazilian tax number) and age. With no booking in your name, the gate will not let you in. Foreigners without a CPF should write to the park first.
+- es, antigo: Cuatro áreas de camping, Tronqueira, Terreirão, Macieira y Casa Queimada, con 100 plazas cada una, solo con reserva.
+- es, novo: Cuatro áreas de camping, Tronqueira, Terreirão, Macieira y Casa Queimada, que juntas reciben hasta 100 personas por día. Solo con reserva, en el sitio del parque, de seis meses a 20 días antes, con nombre, CPF (número fiscal brasileño) y edad de cada uno. Sin reserva a tu nombre, la portería no te deja entrar. Si eres extranjero y no tienes CPF, escribe antes al parque.
+- fr, antigo: Quatre aires de camping, Tronqueira, Terreirão, Macieira et Casa Queimada, de 100 places chacune, sur réservation uniquement.
+- fr, novo: Quatre aires de camping, Tronqueira, Terreirão, Macieira et Casa Queimada, qui accueillent ensemble jusqu’à 100 personnes par jour. Sur réservation uniquement, sur le site du parc, de six mois à 20 jours avant, avec le nom, le CPF (numéro fiscal brésilien) et l’âge de chacun. Sans réservation à votre nom, on ne vous laisse pas entrer. Étranger sans CPF : écrivez d’abord au parc.
+- Fonte: https://prensamercosur.org/2026/11/01/camping-no-caparao-ganha-novo-sistema-de-reservas-neste-domingo/ (01/11/2026); https://www.folhavitoria.com.br/cultura/turismo/pico-da-bandeira-tem-novas-regras-para-acampar-veja-mudancas/ (08/06/2026). Lida em 24/12/2026
+
+### Troca 3 (GRAVE): subida de madrugada
+- Onde: O que fazer, Nascer do sol no cume
+- pt, antigo: (acrescentar depois de) Muitos sobem de madrugada a partir do Terreirão para ver o sol nascer sobre o mar de nuvens.
+- pt, novo: O parque só abre às 7h: para isso, é preciso dormir num acampamento, com reserva. Não suba sozinho. Em fevereiro de 2026 dois irmãos se perderam nessa subida, saindo da Casa Queimada às 2h, e o parque fechou durante as buscas.
+- en, antigo: (acrescentar depois de) Many hikers leave Terreirão before dawn to watch the sun rise over a sea of clouds.
+- en, novo: The park only opens at 7 am: to do this you must sleep at a campsite, with a booking. Do not go up alone. In February 2026 two brothers got lost on this climb after leaving Casa Queimada at 2 am, and the park closed during the search.
+- es, antigo: (acrescentar depois de) Muchos suben de madrugada desde Terreirão para ver salir el sol sobre el mar de nubes.
+- es, novo: El parque solo abre a las 7 h: para eso hay que dormir en un camping, con reserva. No subas solo. En febrero de 2026 dos hermanos se perdieron en esta subida, saliendo de Casa Queimada a las 2 h, y el parque cerró durante la búsqueda.
+- fr, antigo: (acrescentar depois de) Beaucoup partent de Terreirão avant l’aube pour voir le soleil se lever sur la mer de nuages.
+- fr, novo: Le parc n’ouvre qu’à 7 h : il faut donc dormir dans un camping, avec réservation. Ne montez pas seul. En février 2026, deux frères se sont perdus dans cette montée, partis de Casa Queimada à 2 h, et le parc a fermé pendant les recherches.
+- Fonte: https://www.em.com.br/gerais/2026/02/7362234-mg-buscas-por-irmaos-desaparecidos-no-parque-do-caparao-entram-no-3-dia.html (25/02/2026; foram achados depois, Tribuna Online); horário: Prensa Mercosur, 07/10/2026. A necessidade de acampar é dedução do horário de abertura. Lida em 24/12/2026
+
+### Troca 4 (leve): hipotermia
+- Onde: Segurança, roupa de frio
+- pt, antigo: (acrescentar depois de) Leve roupa de frio de verdade: no inverno o cume fica abaixo de zero, e venta muito.
+- pt, novo: Sinais de hipotermia: tremor forte, reações lentas, confusão, vontade de deitar. Tire a roupa molhada, agasalhe a pessoa, dê bebida quente se ela estiver consciente e chame socorro.
+- en, antigo: (acrescentar depois de) Bring real cold-weather clothing: in winter the summit drops below freezing, and it is very windy.
+- en, novo: Signs of hypothermia: strong shivering, slow reactions, confusion, wanting to lie down. Take off wet clothes, wrap the person up, give a hot drink if they are conscious and call for help.
+- es, antigo: (acrescentar depois de) Lleve ropa de frío de verdad: en invierno la cumbre baja de cero y hay mucho viento.
+- es, novo: Señales de hipotermia: temblor fuerte, reacciones lentas, confusión, ganas de acostarse. Quita la ropa mojada, abriga a la persona, dale una bebida caliente si está consciente y pide ayuda.
+- fr, antigo: (acrescentar depois de) Prévoyez de vrais vêtements chauds : en hiver, le sommet passe sous zéro, et le vent est fort.
+- fr, novo: Signes d’hypothermie : forts frissons, réactions lentes, confusion, envie de s’allonger. Retirez les vêtements mouillés, couvrez la personne, donnez-lui une boisson chaude si elle est consciente et appelez les secours.
+- Fonte: https://www.msdmanuals.com/pt/casa/fatos-r%C3%A1pidos-les%C3%B5es-e-envenenamentos/les%C3%B5es-provocadas-pelo-frio/hipotermia (Manual MSD); caso de 05/07/2025 no cume: https://eshoje.com.br/geral/cidades/2025/07/turista-sofre-hipotermia-no-pico-da-bandeira-e-e-resgatado-por-helicoptero-do-notaer/. Lida em 24/12/2026
+
+### Troca 5 (leve): estrada em dia de chuva
+- Onde: Custos
+- pt, antigo: (acrescentar depois de) A entrada no parque e as diárias de camping são gratuitas. O parque abre das 7h às 17h e fecha às quartas-feiras para manutenção. Para a subida diurna ao pico, a entrada vai das 7h às 9h, sem reserva; para acampar ou fazer a travessia com pernoite, é preciso reserva prévia.
+- pt, novo: Em Pedra Menina, com chuva, a estrada pode ficar só para 4x4 ou fechar. Pergunte à portaria no dia.
+- en, antigo: (acrescentar depois de) Entry to the park and camping are free. The park is open 7 am to 5 pm and closes on Wednesdays for maintenance. For a day climb to the peak, entry is from 7 to 9 am, with no booking; to camp or do the traverse with an overnight stay, you must book in advance.
+- en, novo: At Pedra Menina, in rain, the road may be limited to 4x4 vehicles or closed. Ask the gate on the day.
+- es, antigo: (acrescentar depois de) La entrada al parque y el camping son gratuitos. El parque abre de 7 a 17 h y cierra los miércoles por mantenimiento. Para la subida en el día al pico, la entrada es de 7 a 9 h, sin reserva; para acampar o hacer la travesía con pernocte, hace falta reserva previa.
+- es, novo: En Pedra Menina, con lluvia, la carretera puede quedar solo para 4x4 o cerrarse. Pregunta en la portería ese día.
+- fr, antigo: (acrescentar depois de) L’entrée du parc et le camping sont gratuits. Le parc ouvre de 7 h à 17 h et ferme le mercredi pour entretien. Pour l’ascension à la journée, on entre de 7 h à 9 h, sans réservation ; pour camper ou faire la traversée avec une nuit, il faut réserver à l’avance.
+- fr, novo: À Pedra Menina, sous la pluie, la route peut être réservée aux 4x4 ou fermée. Demandez à l’entrée le jour même.
+- Fonte: https://diariodocomercio.com.br/variedades/chuva-cautela-cachoeiras-minas/ (03/12/2026, orientação do parque). Lida em 24/12/2026
+
+### Troca 6 (leve): cobra, aviso oficial, visto e vacina
+- Onde: Segurança, item novo depois de Fogareiro
+- pt, antigo: (acrescentar depois de) Fogareiro é proibido no Pico da Bandeira; nos campings, só os portáteis a gás. Fogueira, nunca.
+- pt, novo: Cobra: se for picado, lave com água e sabão, não faça torniquete, não corte nem sugue, e vá logo ao hospital. Têm soro, segundo o Ministério da Saúde: Manhumirim, Hospital Padre Júlio Maria, (33) 3341-1569, no lado mineiro; Guaçuí, Pronto Atendimento, (28) 3553-0479, no lado capixaba. Ligue antes para confirmar. Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). O Reino Unido não desaconselha esta região (23 de dezembro de 2026). Leia o aviso do seu governo antes de ir. Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar. Outros países: veja com o consulado do Brasil. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Febre amarela: a vacina é indicada para esta região. Tome pelo menos 10 dias antes.
+- en, antigo: (acrescentar depois de) Stoves are banned on Pico da Bandeira; at campsites, only portable gas stoves. Never a campfire.
+- en, novo: Snakes: if you are bitten, wash with soap and water, do not use a tourniquet, do not cut or suck the wound, and go to hospital at once. Antivenom is held, according to the Health Ministry, at: Manhumirim, Hospital Padre Júlio Maria, (33) 3341-1569, on the Minas side; Guaçuí, Pronto Atendimento, (28) 3553-0479, on the Espírito Santo side. Call first to confirm. Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). The United Kingdom does not advise against this region (23 December 2026). Read your government’s advice before you go. Visa: holders of United States, Canadian or Australian passports need an e-Visa before boarding. Other countries: check with the Brazilian consulate. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Yellow fever: the vaccine is advised for this region. Have it at least 10 days before.
+- es, antigo: (acrescentar depois de) El hornillo está prohibido en el Pico da Bandeira; en los campings, solo los portátiles a gas. Fogatas, nunca.
+- es, novo: Serpientes: si te muerde una, lava con agua y jabón, no hagas torniquete, no cortes ni succiones, y ve enseguida al hospital. Tienen suero, según el Ministerio de Salud: Manhumirim, Hospital Padre Júlio Maria, (33) 3341-1569, en el lado de Minas; Guaçuí, Pronto Atendimento, (28) 3553-0479, en el lado de Espírito Santo. Llama antes para confirmar. Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). El Reino Unido no desaconseja esta región (23 de diciembre de 2026). Lee el aviso de tu gobierno antes de ir. Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar. Otros países: consulta con el consulado de Brasil. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Fiebre amarilla: se aconseja la vacuna para esta región. Póntela al menos 10 días antes.
+- fr, antigo: (acrescentar depois de) Le réchaud est interdit au Pico da Bandeira ; dans les campings, seulement les réchauds portatifs à gaz. Jamais de feu de camp.
+- fr, novo: Serpents : en cas de morsure, lavez à l’eau et au savon, pas de garrot, n’incisez pas, n’aspirez pas, et allez aussitôt à l’hôpital. Ont du sérum, selon le ministère de la Santé : Manhumirim, Hospital Padre Júlio Maria, (33) 3341-1569, côté Minas ; Guaçuí, Pronto Atendimento, (28) 3553-0479, côté Espírito Santo. Appelez avant pour confirmer. Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Le Royaume-Uni ne déconseille pas cette région (23 décembre 2026). Lisez l’avis de votre gouvernement avant de partir. Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer. Autres pays : voyez avec le consulat du Brésil. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Fièvre jaune : le vaccin est conseillé pour cette région. Faites-le au moins 10 jours avant.
+- Fonte: primeiros socorros: https://www.agenciaminas.mg.gov.br/noticia/especialista-do-hospital-joao-xxiii-explica-o-que-fazer-em-casos-de-acidentes-com-animais-peconhentos ; soro: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia/minas-gerais e /espirito-santo ; https://travel.state.gov/en/international-travel/travel-advisories/brazil.html (31/08/2026); https://www.gov.uk/foreign-travel-advice/brazil (válido em 23/12/2026); visto e febre amarela: ver /home/claude/l11/bloco-brasil.md. Lida em 24/12/2026
+
+**Conferido e certo:** fecha às quartas; 7h às 17h; subida diurna com entrada das 7h às 9h, sem reserva; lanterna obrigatória, a do celular não vale; 6 km + 6,9 km por Minas e 9 km + 4,2 km pelo Espírito Santo (Prensa Mercosur, 07/10/2026). Parque aberto: balanço de 10/12/2026 sem fechamento.
+
+**Não confirmado:** gratuidade da entrada e do camping: não achamos tabela oficial de 2026, o texto pode ficar com "confirme". Funcionamento em 25/12 e 1º/1: não informado.
+
+---
+
+## serra-dos-orgaos-national-park (Brasil)
+**Resultado:** TROCAR GRAVE. O guia fala em pernoite no Açu e no Sino sem dizer que os abrigos não recebem ninguém para dormir: sem barraca, a noite é ao relento a 2.200 m. Falta também que o parque fecha às segundas.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido não desaconselha (válido em 23/12/2026, atualizado em 17/11/2026), salvo rios do oeste do Amazonas. Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): leve barraca: abrigos fechados para dormir
+- Onde: Custos
+- pt, antigo: (acrescentar depois de) A entrada no parque é gratuita. Para acampar ou pernoitar no alto, como na travessia ou na Pedra do Sino, é preciso reservar antes pelo ICMBio, e há vagas limitadas. Guia não é obrigatório, mas é recomendado para a travessia, para o Morro do Açu e para os Portais de Hércules; escalada só com experiência ou com guia.
+- pt, novo: Leve barraca e saco de dormir: os abrigos do Açu e do Sino só abrem para cozinhar e não recebem pernoite. São 70 vagas em cada acampamento, e a reserva abre 2 meses antes. O parque fecha às segundas, menos em feriado e véspera. Quem vai dormir no alto entra das 7h às 22h; quem vai e volta no mesmo dia entra até as 10h. Confirme com o ICMBio antes de ir.
+- en, antigo: (acrescentar depois de) Entry to the park is free. To camp or spend the night on the high ground, as on the trek or at Pedra do Sino, you must book in advance with ICMBio, and places are limited. A guide is not required but is recommended for the trek, Morro do Açu and the Portais de Hércules; climb only with experience or with a guide.
+- en, novo: Bring a tent and sleeping bag: the Açu and Sino huts only open for cooking and do not take overnight guests. There are 70 places at each campsite, and booking opens 2 months ahead. The park closes on Mondays, except on public holidays and the day before one. If you are sleeping up high, enter between 7 am and 10 pm; if you are going up and back the same day, enter by 10 am. Confirm with ICMBio before you go.
+- es, antigo: (acrescentar depois de) La entrada al parque es gratuita. Para acampar o pernoctar en lo alto, como en la travesía o en la Pedra do Sino, hay que reservar antes con el ICMBio, y las plazas son limitadas. El guía no es obligatorio, pero se recomienda para la travesía, el Morro do Açu y los Portais de Hércules; escale solo con experiencia o con guía.
+- es, novo: Lleva carpa y saco de dormir: los refugios del Açu y del Sino solo abren para cocinar y no admiten pernocte. Hay 70 plazas en cada camping, y la reserva abre 2 meses antes. El parque cierra los lunes, salvo festivos y vísperas. Quien duerme arriba entra de 7 a 22 h; quien va y vuelve en el día entra antes de las 10 h. Confírmalo con el ICMBio antes de ir.
+- fr, antigo: (acrescentar depois de) L’entrée du parc est gratuite. Pour camper ou passer la nuit en altitude, comme sur la traversée ou à la Pedra do Sino, il faut réserver à l’avance auprès de l’ICMBio, et les places sont limitées. Un guide n’est pas obligatoire, mais il est conseillé pour la traversée, le Morro do Açu et les Portais de Hércules ; ne grimpez qu’avec de l’expérience ou avec un guide.
+- fr, novo: Emportez tente et sac de couchage : les refuges de l’Açu et du Sino n’ouvrent que pour cuisiner et n’accueillent personne la nuit. Il y a 70 places dans chaque camping, et la réservation ouvre 2 mois avant. Le parc ferme le lundi, sauf jour férié et veille de jour férié. Si vous dormez en altitude, entrez de 7 h à 22 h ; pour l’aller-retour dans la journée, entrez avant 10 h. Confirmez auprès de l’ICMBio avant de partir.
+- Fonte: norma de visitação ICMBio 01/2025, https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/PROV_Versao_final_01_2025_PARNASO.pdf (a cópia não mostra a data de assinatura). Lida em 24/12/2026
+
+### Troca 2 (GRAVE): raio e cabeça d’água
+- Onde: Segurança, linha dos poços
+- pt, antigo: (acrescentar depois de) No verão, não fique em poços e leitos de rio quando chove na serra: as trombas-d’água chegam sem aviso.
+- pt, novo: Sinais de que a água vem: ela fica turva, corre mais forte e traz folhas e galhos. Saia logo para um lugar alto, longe do rio, e não tente atravessar. Sol onde você está não garante nada: a chuva pode estar na cabeceira. Raio: se ouvir trovão, saia da água, dos cumes e das bordas e desça. Abrigue-se numa casa ou num carro fechado, nunca sob uma árvore isolada.
+- en, antigo: (acrescentar depois de) In summer, stay out of pools and riverbeds when it rains in the mountains: flash floods come without warning.
+- en, novo: Signs that the water is coming: it turns murky, runs faster and carries leaves and branches. Get to high ground away from the river at once and do not try to cross. Sunshine where you are proves nothing: the rain may be falling upstream. Lightning: if you hear thunder, leave the water, the summits and the edges and go down. Shelter in a house or a closed car, never under a lone tree.
+- es, antigo: (acrescentar depois de) En verano, no se quede en pozas ni en lechos de río cuando llueve en la sierra: las crecidas llegan sin aviso.
+- es, novo: Señales de que viene el agua: se enturbia, corre con más fuerza y trae hojas y ramas. Sal enseguida a un lugar alto, lejos del río, y no intentes cruzar. El sol donde estás no garantiza nada: la lluvia puede caer en la cabecera. Rayos: si oyes truenos, sal del agua, de las cumbres y de los bordes y baja. Refúgiate en una casa o en un auto cerrado, nunca bajo un árbol aislado.
+- fr, antigo: (acrescentar depois de) En été, ne restez pas dans les bassins ni dans le lit des rivières quand il pleut sur la montagne : les crues arrivent sans prévenir.
+- fr, novo: Signes que l’eau arrive : elle se trouble, accélère et charrie des feuilles et des branches. Gagnez aussitôt un point haut, loin de la rivière, et n’essayez pas de traverser. Le soleil là où vous êtes ne garantit rien : il peut pleuvoir en amont. Foudre : si vous entendez le tonnerre, quittez l’eau, les sommets et les rebords et descendez. Abritez-vous dans une maison ou une voiture fermée, jamais sous un arbre isolé.
+- Fonte: https://www.agenciaminas.mg.gov.br/noticia/corpo-de-bombeiros-de-minas-gerais-alerta-para-o-risco-de-cabeca-d-agua-no-verao-120534 (Bombeiros de MG, 10/01/2024); orientações do Inpe em https://catracalivre.com.br/noticias/fazer-evitar-durante-tempestade-raios-orientacoes-inpe-proteger/ e folheto da Defesa Civil do RS, https://defesacivil.rs.gov.br/upload/arquivos/202602/25125014-folder-descargas-eletricas.pdf. Lida em 24/12/2026
+
+### Troca 3 (leve): hipotermia
+- Onde: Segurança, frio no alto
+- pt, antigo: (acrescentar depois de) No alto, à noite, faz frio de inverno mesmo no verão; no inverno pode gear.
+- pt, novo: Sinais de hipotermia: tremor forte, reações lentas, confusão, vontade de deitar. Tire a roupa molhada, agasalhe a pessoa, dê bebida quente se ela estiver consciente e chame socorro.
+- en, antigo: (acrescentar depois de) At night on the high ground it is winter-cold even in summer; in winter there can be frost.
+- en, novo: Signs of hypothermia: strong shivering, slow reactions, confusion, wanting to lie down. Take off wet clothes, wrap the person up, give a hot drink if they are conscious and call for help.
+- es, antigo: (acrescentar depois de) Arriba, de noche, hace frío de invierno incluso en verano; en invierno puede helar.
+- es, novo: Señales de hipotermia: temblor fuerte, reacciones lentas, confusión, ganas de acostarse. Quita la ropa mojada, abriga a la persona, dale una bebida caliente si está consciente y pide ayuda.
+- fr, antigo: (acrescentar depois de) En altitude, la nuit, il fait un froid d’hiver même en été ; en hiver, il peut geler.
+- fr, novo: Signes d’hypothermie : forts frissons, réactions lentes, confusion, envie de s’allonger. Retirez les vêtements mouillés, couvrez la personne, donnez-lui une boisson chaude si elle est consciente et appelez les secours.
+- Fonte: https://www.msdmanuals.com/pt/casa/fatos-r%C3%A1pidos-les%C3%B5es-e-envenenamentos/les%C3%B5es-provocadas-pelo-frio/hipotermia (Manual MSD). Lida em 24/12/2026
+
+### Troca 4 (leve): escalada: agendamento e acidente de dezembro
+- Onde: O que fazer, Escalar
+- pt, antigo: (acrescentar depois de) O parque é um dos berços do montanhismo no Brasil. O Dedo de Deus foi escalado pela primeira vez em 1912; a Agulha do Diabo, de cerca de 2.050 m, é uma das escaladas mais procuradas do país.
+- pt, novo: Para escalar o Dedo de Deus é preciso agendar com o parque. Em 19 de dezembro de 2026 um montanhista de 52 anos morreu ali, ao descer de rapel na chuva. Não escale com chuva prevista.
+- en, antigo: (acrescentar depois de) The park is one of the birthplaces of Brazilian mountaineering. The Dedo de Deus was first climbed in 1912; the Agulha do Diabo (Devil’s Needle), about 2,050 m high, is one of the most sought-after climbs in the country.
+- en, novo: To climb the Dedo de Deus you must book with the park. On 19 December 2026 a 52-year-old climber died there while abseiling in the rain. Do not climb if rain is forecast.
+- es, antigo: (acrescentar depois de) El parque es una de las cunas del montañismo en Brasil. El Dedo de Deus se escaló por primera vez en 1912; la Agulha do Diabo (Aguja del Diablo), de unos 2.050 m, es una de las escaladas más buscadas del país.
+- es, novo: Para escalar el Dedo de Deus hay que reservar con el parque. El 19 de diciembre de 2026 murió allí un montañista de 52 años, al bajar en rápel con lluvia. No escales si se anuncia lluvia.
+- fr, antigo: (acrescentar depois de) Le parc est l’un des berceaux de l’alpinisme brésilien. Le Dedo de Deus a été gravi pour la première fois en 1912 ; l’Agulha do Diabo (aiguille du Diable), haute d’environ 2 050 m, est l’une des escalades les plus recherchées du pays.
+- fr, novo: Pour grimper le Dedo de Deus, il faut réserver auprès du parc. Le 19 décembre 2026, un alpiniste de 52 ans y est mort en descendant en rappel sous la pluie. Ne grimpez pas si la pluie est annoncée.
+- Fonte: norma de visitação ICMBio 01/2025, https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/PROV_Versao_final_01_2025_PARNASO.pdf (a cópia não mostra a data de assinatura); https://www.correio24horas.com.br/brasil/montanhista-de-52-anos-morre-apos-sofrer-queda-durante-rapel-no-dedo-de-deus-1226 (dezembro de 2026). Lida em 24/12/2026
+
+### Troca 5 (leve): resgate, cobra, aviso oficial, visto e vacina
+- Onde: Segurança, última linha
+- pt, antigo: (acrescentar depois de) Avise alguém sobre o seu roteiro e respeite os horários das sedes.
+- pt, novo: O parque não faz resgate: em acidente, ligue para os Bombeiros, 193. Cobra: se for picado, lave com água e sabão, não faça torniquete, não corte nem sugue, e vá logo ao hospital. Têm soro, segundo o Ministério da Saúde: Teresópolis, Hospital Constantino Ottaviano, (21) 2741-4900; Petrópolis, UPA Cascatinha, (24) 2246-8931. Ligue antes para confirmar. Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). O Reino Unido não desaconselha esta região (23 de dezembro de 2026). Leia o aviso do seu governo antes de ir. Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar. Outros países: veja com o consulado do Brasil. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Febre amarela: a vacina é indicada para esta região. Tome pelo menos 10 dias antes.
+- en, antigo: (acrescentar depois de) Tell someone your plans and respect the opening hours of the entrances.
+- en, novo: The park does not carry out rescues: in an accident, call the fire service, 193. Snakes: if you are bitten, wash with soap and water, do not use a tourniquet, do not cut or suck the wound, and go to hospital at once. Antivenom is held, according to the Health Ministry, at: Teresópolis, Hospital Constantino Ottaviano, (21) 2741-4900; Petrópolis, UPA Cascatinha, (24) 2246-8931. Call first to confirm. Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). The United Kingdom does not advise against this region (23 December 2026). Read your government’s advice before you go. Visa: holders of United States, Canadian or Australian passports need an e-Visa before boarding. Other countries: check with the Brazilian consulate. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Yellow fever: the vaccine is advised for this region. Have it at least 10 days before.
+- es, antigo: (acrescentar depois de) Avise a alguien de su itinerario y respete los horarios de las sedes.
+- es, novo: El parque no hace rescates: en un accidente, llama a los bomberos, 193. Serpientes: si te muerde una, lava con agua y jabón, no hagas torniquete, no cortes ni succiones, y ve enseguida al hospital. Tienen suero, según el Ministerio de Salud: Teresópolis, Hospital Constantino Ottaviano, (21) 2741-4900; Petrópolis, UPA Cascatinha, (24) 2246-8931. Llama antes para confirmar. Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). El Reino Unido no desaconseja esta región (23 de diciembre de 2026). Lee el aviso de tu gobierno antes de ir. Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar. Otros países: consulta con el consulado de Brasil. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Fiebre amarilla: se aconseja la vacuna para esta región. Póntela al menos 10 días antes.
+- fr, antigo: (acrescentar depois de) Prévenez quelqu’un de votre itinéraire et respectez les horaires des entrées.
+- fr, novo: Le parc n’assure pas les secours : en cas d’accident, appelez les pompiers, 193. Serpents : en cas de morsure, lavez à l’eau et au savon, pas de garrot, n’incisez pas, n’aspirez pas, et allez aussitôt à l’hôpital. Ont du sérum, selon le ministère de la Santé : Teresópolis, Hospital Constantino Ottaviano, (21) 2741-4900 ; Petrópolis, UPA Cascatinha, (24) 2246-8931. Appelez avant pour confirmer. Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Le Royaume-Uni ne déconseille pas cette région (23 décembre 2026). Lisez l’avis de votre gouvernement avant de partir. Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer. Autres pays : voyez avec le consulat du Brésil. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Fièvre jaune : le vaccin est conseillé pour cette région. Faites-le au moins 10 jours avant.
+- Fonte: norma de visitação ICMBio 01/2025, https://www.gov.br/icmbio/pt-br/centrais-de-conteudo/publicacoes/editais-diversos/editais-diversos-2026/PROV_Versao_final_01_2025_PARNASO.pdf (a cópia não mostra a data de assinatura); primeiros socorros: https://www.agenciaminas.mg.gov.br/noticia/especialista-do-hospital-joao-xxiii-explica-o-que-fazer-em-casos-de-acidentes-com-animais-peconhentos ; soro: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia/rio-de-janeiro ; https://travel.state.gov/en/international-travel/travel-advisories/brazil.html (31/08/2026); https://www.gov.uk/foreign-travel-advice/brazil (válido em 23/12/2026); visto e febre amarela: ver /home/claude/l11/bloco-brasil.md. Lida em 24/12/2026
+
+**Conferido e certo:** entrada gratuita; guia recomendado, não obrigatório; reserva para dormir no alto (norma 01/2025). Nenhum fechamento achado hoje, nem depois do acidente de 19/12.
+
+**Não confirmado:** data em que a norma 01/2025 entrou em vigor; se o ingresso volta a ser cobrado com a parceria que o ICMBio estuda para o parque em 2026.
+
+---
+
+## chapada-diamantina-national-park (Brasil)
+**Resultado:** TROCAR GRAVE. A Fumacinha aparece sem alerta de chuva, e em novembro de 2026 duas mulheres ficaram presas no cânion pela cheia; o resto do texto já avisa bem das trombas d’água.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido não desaconselha (válido em 23/12/2026, atualizado em 17/11/2026), salvo rios do oeste do Amazonas. Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): Fumacinha não é passeio de dia de chuva
+- Onde: O que há por perto, Fumacinha
+- pt, antigo: (acrescentar depois de) Trilha difícil de cerca de 18 km ida e volta, por dentro de um cânion, até uma queda de 100 m. Só com guia.
+- pt, novo: Não vá na época das chuvas nem com chuva prevista: o rio sobe e fecha a saída. Em novembro de 2026 duas mulheres ficaram presas no cânion de um dia para o outro e saíram de helicóptero. Em março, 18 visitantes e 3 guias passaram a noite num abrigo.
+- en, antigo: (acrescentar depois de) A hard trail of about 18 km round trip, inside a canyon, to a 100 m waterfall. Only with a guide.
+- en, novo: Do not go in the rainy season or when rain is forecast: the river rises and cuts off the way out. In November 2026 two women were trapped in the canyon overnight and left by helicopter. In March, 18 visitors and 3 guides spent the night in a rock shelter.
+- es, antigo: (acrescentar depois de) Sendero difícil de unos 18 km ida y vuelta, por dentro de un cañón, hasta una caída de 100 m. Solo con guía.
+- es, novo: No vayas en época de lluvias ni con lluvia anunciada: el río sube y cierra la salida. En noviembre de 2026 dos mujeres quedaron atrapadas en el cañón de un día para otro y salieron en helicóptero. En marzo, 18 visitantes y 3 guías pasaron la noche en un abrigo.
+- fr, antigo: (acrescentar depois de) Randonnée difficile d’environ 18 km aller-retour, à l’intérieur d’un canyon, jusqu’à une chute de 100 m. Uniquement avec un guide.
+- fr, novo: N’y allez pas en saison des pluies ni si la pluie est annoncée : la rivière monte et coupe la sortie. En novembre 2026, deux femmes sont restées bloquées dans le canyon d’un jour à l’autre et sont sorties en hélicoptère. En mars, 18 visiteurs et 3 guides ont passé la nuit dans un abri.
+- Fonte: https://www.correio24horas.com.br/bahia/tromba-dagua-deixa-duas-mulheres-ilhadas-em-trilha-famosa-da-chapada-diamantina-elas-foram-resgatadas-de-helicoptero-1126 (21/11/2026). Lida em 24/12/2026
+
+### Troca 2 (leve): Buracão: cânion a nado
+- Onde: O que fazer, Cachoeira do Buracão
+- pt, antigo: (acrescentar depois de) Em Ibicoara, no sul da Chapada: você nada por um cânion estreito até ficar diante de uma queda de mais de 80 m. Guia local obrigatório.
+- pt, novo: Use colete e não entre no cânion se choveu na serra: pergunte ao guia como está o rio no dia.
+- en, antigo: (acrescentar depois de) In Ibicoara, in the south of the Chapada: you swim through a narrow canyon until you face a drop of more than 80 m. A local guide is required.
+- en, novo: Wear a life jacket and do not enter the canyon if it has rained in the hills: ask the guide how the river is that day.
+- es, antigo: (acrescentar depois de) En Ibicoara, en el sur de la Chapada: se nada por un cañón estrecho hasta quedar frente a una caída de más de 80 m. Guía local obligatorio.
+- es, novo: Usa chaleco y no entres al cañón si ha llovido en la sierra: pregunta al guía cómo está el río ese día.
+- fr, antigo: (acrescentar depois de) À Ibicoara, dans le sud de la Chapada : vous nagez dans un canyon étroit jusqu’à vous retrouver face à une chute de plus de 80 m. Guide local obligatoire.
+- fr, novo: Portez un gilet et n’entrez pas dans le canyon s’il a plu sur la serra : demandez au guide l’état de la rivière ce jour-là.
+- Fonte: cautela deduzida do risco de cheia em cânion: https://www.correio24horas.com.br/bahia/tromba-dagua-deixa-duas-mulheres-ilhadas-em-trilha-famosa-da-chapada-diamantina-elas-foram-resgatadas-de-helicoptero-1126 (21/11/2026); https://www.agenciaminas.mg.gov.br/noticia/corpo-de-bombeiros-de-minas-gerais-alerta-para-o-risco-de-cabeca-d-agua-no-verao-120534 (Bombeiros de MG, 10/01/2024). Lida em 24/12/2026
+
+### Troca 3 (leve): sinais de tromba d’água
+- Onde: Dicas de segurança, Trombas d’água
+- pt, antigo: (acrescentar depois de) Na época das chuvas, saia do rio se a água ficar turva ou o barulho mudar. Nunca atravesse rio cheio.
+- pt, novo: Sinais de que a água vem: ela fica turva, corre mais forte e traz folhas e galhos. Saia logo para um lugar alto, longe do rio, e não tente atravessar. Sol onde você está não garante nada: a chuva pode estar na cabeceira.
+- en, antigo: (acrescentar depois de) In the rainy season, get out of the river if the water turns murky or its sound changes. Never cross a swollen river.
+- en, novo: Signs that the water is coming: it turns murky, runs faster and carries leaves and branches. Get to high ground away from the river at once and do not try to cross. Sunshine where you are proves nothing: the rain may be falling upstream.
+- es, antigo: (acrescentar depois de) En la época de lluvias, salga del río si el agua se enturbia o cambia el ruido. Nunca cruce un río crecido.
+- es, novo: Señales de que viene el agua: se enturbia, corre con más fuerza y trae hojas y ramas. Sal enseguida a un lugar alto, lejos del río, y no intentes cruzar. El sol donde estás no garantiza nada: la lluvia puede caer en la cabecera.
+- fr, antigo: (acrescentar depois de) En saison des pluies, sortez de la rivière si l’eau se trouble ou si le bruit change. Ne traversez jamais une rivière en crue.
+- fr, novo: Signes que l’eau arrive : elle se trouble, accélère et charrie des feuilles et des branches. Gagnez aussitôt un point haut, loin de la rivière, et n’essayez pas de traverser. Le soleil là où vous êtes ne garantit rien : il peut pleuvoir en amont.
+- Fonte: https://www.agenciaminas.mg.gov.br/noticia/corpo-de-bombeiros-de-minas-gerais-alerta-para-o-risco-de-cabeca-d-agua-no-verao-120534 (Bombeiros de MG, 10/01/2024). Lida em 24/12/2026
+
+### Troca 4 (leve): raio nos morros
+- Onde: Dicas de segurança, Borda dos paredões
+- pt, antigo: (acrescentar depois de) Na Fumaça e no Pai Inácio não há grades. Deite-se para olhar e fique longe da borda com vento.
+- pt, novo: Raio: se ouvir trovão, saia da água, dos cumes e das bordas e desça. Abrigue-se numa casa ou num carro fechado, nunca sob uma árvore isolada.
+- en, antigo: (acrescentar depois de) There are no railings at Fumaça or Pai Inácio. Lie down to look over, and stay away from the edge when it is windy.
+- en, novo: Lightning: if you hear thunder, leave the water, the summits and the edges and go down. Shelter in a house or a closed car, never under a lone tree.
+- es, antigo: (acrescentar depois de) En la Fumaça y en el Pai Inácio no hay barandas. Tiéndase para mirar y aléjese del borde cuando hay viento.
+- es, novo: Rayos: si oyes truenos, sal del agua, de las cumbres y de los bordes y baja. Refúgiate en una casa o en un auto cerrado, nunca bajo un árbol aislado.
+- fr, antigo: (acrescentar depois de) À la Fumaça et au Pai Inácio, il n’y a pas de garde-corps. Allongez-vous pour regarder et restez loin du bord quand il y a du vent.
+- fr, novo: Foudre : si vous entendez le tonnerre, quittez l’eau, les sommets et les rebords et descendez. Abritez-vous dans une maison ou une voiture fermée, jamais sous un arbre isolé.
+- Fonte: orientações do Inpe em https://catracalivre.com.br/noticias/fazer-evitar-durante-tempestade-raios-orientacoes-inpe-proteger/ e folheto da Defesa Civil do RS, https://defesacivil.rs.gov.br/upload/arquivos/202602/25125014-folder-descargas-eletricas.pdf. Lida em 24/12/2026
+
+### Troca 5 (leve): socorro demora
+- Onde: Dicas de segurança, Vá com guia
+- pt, antigo: (acrescentar depois de) Muitas trilhas não são sinalizadas e se cruzam. Guias credenciados conhecem os caminhos, as águas e os riscos. No Buracão, na Lapa Doce e no Poço Encantado, o guia é obrigatório.
+- pt, novo: No Pati o socorro pode levar dias: em 2025 uma turista com o pé quebrado esperou 72 horas e saiu de mula, por 16 km, porque o tempo não deixou o helicóptero voar. Avise alguém da sua rota e leve primeiros socorros.
+- en, antigo: (acrescentar depois de) Many trails are unmarked and cross one another. Accredited guides know the routes, the waters and the risks. At Buracão, Lapa Doce and Poço Encantado, a guide is required.
+- en, novo: In the Pati help can take days: in 2025 a tourist with a broken foot waited 72 hours and was carried out by mule, over 16 km, because the weather kept the helicopter on the ground. Tell someone your route and carry a first aid kit.
+- es, antigo: (acrescentar depois de) Muchos senderos no están señalizados y se cruzan. Los guías acreditados conocen los caminos, las aguas y los riesgos. En el Buracão, la Lapa Doce y el Poço Encantado, el guía es obligatorio.
+- es, novo: En el Pati la ayuda puede tardar días: en 2025 una turista con el pie roto esperó 72 horas y salió en mula, por 16 km, porque el tiempo no dejó volar al helicóptero. Avisa a alguien de tu ruta y lleva botiquín.
+- fr, antigo: (acrescentar depois de) Beaucoup de sentiers ne sont pas balisés et se croisent. Les guides agréés connaissent les chemins, les cours d’eau et les risques. Au Buracão, à la Lapa Doce et au Poço Encantado, le guide est obligatoire.
+- fr, novo: Dans le Pati, les secours peuvent mettre des jours : en 2025, une touriste au pied cassé a attendu 72 heures et est sortie à dos de mule, sur 16 km, car la météo empêchait l’hélicoptère de voler. Prévenez quelqu’un de votre itinéraire et emportez une trousse de secours.
+- Fonte: https://apublica.org/2025/06/resgates-em-trilhas-acidentes-de-turistas-na-chapada-diamantina/ (junho de 2025). Lida em 24/12/2026
+
+### Troca 6 (leve): fogo em dezembro de 2026
+- Onde: Dicas de segurança, Fogo
+- pt, antigo: (acrescentar depois de) Incêndios são a maior ameaça ao parque. Não acenda fogueiras e não jogue bitucas. Se vir fumaça, avise a brigada.
+- pt, novo: Em 18 de dezembro de 2026 um incêndio grande queimou parte do parque perto de Lençóis, na área do Lapão e do Barro Branco. O ICMBio o deu como controlado no dia 20. Pergunte se a trilha está aberta antes de ir.
+- en, antigo: (acrescentar depois de) Fires are the greatest threat to the park. Do not light campfires and do not throw away cigarette butts. If you see smoke, alert the fire brigade.
+- en, novo: On 18 December 2026 a large fire burned part of the park near Lençóis, in the Lapão and Barro Branco area. ICMBio reported it under control on the 20th. Ask whether the trail is open before you go.
+- es, antigo: (acrescentar depois de) Los incendios son la mayor amenaza para el parque. No encienda fogatas ni tire colillas. Si ve humo, avise a la brigada.
+- es, novo: El 18 de diciembre de 2026 un gran incendio quemó parte del parque cerca de Lençóis, en la zona de Lapão y Barro Branco. El ICMBio lo dio por controlado el día 20. Pregunta si el sendero está abierto antes de ir.
+- fr, antigo: (acrescentar depois de) Les incendies sont la plus grande menace pour le parc. N’allumez pas de feu et ne jetez pas de mégots. Si vous voyez de la fumée, prévenez la brigade.
+- fr, novo: Le 18 décembre 2026, un grand incendie a brûlé une partie du parc près de Lençóis, dans le secteur du Lapão et de Barro Branco. L’ICMBio l’a déclaré maîtrisé le 20. Demandez si le sentier est ouvert avant de partir.
+- Fonte: https://www.correio24horas.com.br/bahia/incendio-que-atingiu-parque-nacional-da-chapada-diamantina-e-mobilizou-50-pessoas-e-controlado-mas-equipes-seguem-em-campo-1226 (20/12/2026). Lida em 24/12/2026
+
+### Troca 7 (leve): feixe de luz não aparece no verão
+- Onde: Roteiros, 3 dias, Dia 3
+- pt, antigo: (acrescentar depois de) Dia 3: Poço Encantado e Poço Azul, perto do meio-dia para pegar o feixe de luz.
+- pt, novo: No Poço Encantado o feixe só aparece de abril a setembro.
+- en, antigo: (acrescentar depois de) Day 3: Poço Encantado and Poço Azul, around midday to catch the beam of light.
+- en, novo: At Poço Encantado the beam only appears from April to September.
+- es, antigo: (acrescentar depois de) Día 3: Poço Encantado y Poço Azul, cerca del mediodía para ver el haz de luz.
+- es, novo: En el Poço Encantado el haz solo aparece de abril a septiembre.
+- fr, antigo: (acrescentar depois de) Jour 3 : Poço Encantado et Poço Azul, vers midi pour voir le rayon de lumière.
+- fr, novo: Au Poço Encantado, le rayon n’apparaît que d’avril à septembre.
+- Fonte: https://olhardigital.com.br/curiosidades/2026/12/22/na-chapada-diamantina-na-bahia-o-poco-encantado-e-uma-caverna-calcaria-onde-raios-de-sol-atravessam-a-agua-cristalina-e-criam-efeito-azul-intenso/ (22/12/2026). Lida em 24/12/2026
+
+### Troca 8 (leve): cobra, aviso oficial, visto e vacina
+- Onde: Dicas de segurança, item novo depois de Água e calor
+- pt, antigo: (acrescentar depois de) Leve pelo menos 2 litros por pessoa nas trilhas longas, chapéu e protetor solar. A água dos rios deve ser tratada.
+- pt, novo: Cobra: se for picado, lave com água e sabão, não faça torniquete, não corte nem sugue, e vá logo ao hospital. Têm soro, segundo o Ministério da Saúde: Lençóis, (75) 3341-1996; Mucugê, (75) 3338-2100; Andaraí, (75) 3335-2083; Ibicoara, (77) 3413-2196; Seabra, (75) 3331-9400. Ligue antes para confirmar. Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). O Reino Unido não desaconselha esta região (23 de dezembro de 2026). Leia o aviso do seu governo antes de ir. Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar. Outros países: veja com o consulado do Brasil. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Febre amarela: a vacina é indicada em partes da Bahia. Pergunte a um serviço de saúde pelo menos 10 dias antes.
+- en, antigo: (acrescentar depois de) Carry at least 2 liters per person on long hikes, plus a hat and sunscreen. River water should be treated.
+- en, novo: Snakes: if you are bitten, wash with soap and water, do not use a tourniquet, do not cut or suck the wound, and go to hospital at once. Antivenom is held, according to the Health Ministry, at: Lençóis, (75) 3341-1996; Mucugê, (75) 3338-2100; Andaraí, (75) 3335-2083; Ibicoara, (77) 3413-2196; Seabra, (75) 3331-9400. Call first to confirm. Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). The United Kingdom does not advise against this region (23 December 2026). Read your government’s advice before you go. Visa: holders of United States, Canadian or Australian passports need an e-Visa before boarding. Other countries: check with the Brazilian consulate. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Yellow fever: the vaccine is advised for parts of Bahia. Ask a health service at least 10 days before.
+- es, antigo: (acrescentar depois de) Lleve al menos 2 litros por persona en los senderos largos, sombrero y protector solar. El agua de los ríos debe tratarse.
+- es, novo: Serpientes: si te muerde una, lava con agua y jabón, no hagas torniquete, no cortes ni succiones, y ve enseguida al hospital. Tienen suero, según el Ministerio de Salud: Lençóis, (75) 3341-1996; Mucugê, (75) 3338-2100; Andaraí, (75) 3335-2083; Ibicoara, (77) 3413-2196; Seabra, (75) 3331-9400. Llama antes para confirmar. Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). El Reino Unido no desaconseja esta región (23 de diciembre de 2026). Lee el aviso de tu gobierno antes de ir. Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar. Otros países: consulta con el consulado de Brasil. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Fiebre amarilla: la vacuna se aconseja en partes de Bahía. Pregunta en un servicio de salud al menos 10 días antes.
+- fr, antigo: (acrescentar depois de) Emportez au moins 2 litres par personne sur les longues randonnées, un chapeau et de la crème solaire. L’eau des rivières doit être traitée.
+- fr, novo: Serpents : en cas de morsure, lavez à l’eau et au savon, pas de garrot, n’incisez pas, n’aspirez pas, et allez aussitôt à l’hôpital. Ont du sérum, selon le ministère de la Santé : Lençóis, (75) 3341-1996 ; Mucugê, (75) 3338-2100 ; Andaraí, (75) 3335-2083 ; Ibicoara, (77) 3413-2196 ; Seabra, (75) 3331-9400. Appelez avant pour confirmer. Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Le Royaume-Uni ne déconseille pas cette région (23 décembre 2026). Lisez l’avis de votre gouvernement avant de partir. Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer. Autres pays : voyez avec le consulat du Brésil. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Fièvre jaune : le vaccin est conseillé dans certaines parties de Bahia. Demandez à un service de santé au moins 10 jours avant.
+- Fonte: primeiros socorros: https://www.agenciaminas.mg.gov.br/noticia/especialista-do-hospital-joao-xxiii-explica-o-que-fazer-em-casos-de-acidentes-com-animais-peconhentos ; soro: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia/bahia ; https://travel.state.gov/en/international-travel/travel-advisories/brazil.html (31/08/2026); https://www.gov.uk/foreign-travel-advice/brazil (válido em 23/12/2026); visto e febre amarela: ver /home/claude/l11/bloco-brasil.md. Lida em 24/12/2026
+
+**Conferido e certo:** parque sem portaria e sem taxa; Pai Inácio a R$ 20 desde abril de 2026 (A Tarde; Muita Informação); feixe do Poço Encantado de abril a setembro; Fumacinha com cerca de 18 km ida e volta; alerta de tromba d’água já bom em dois lugares.
+
+**Não confirmado:** regra oficial de guia no Pati e na Fumaça em 2026 (o texto diz "quase todos vão com guia", pode ficar); trilhas fechadas pelo fogo de 18/12: nenhuma citada na imprensa; preços de 2027 dos poços. Palmeiras (Vale do Capão) não aparece na lista de hospitais com soro.
+
+---
+
+## chapada-dos-veadeiros-national-park (Brasil)
+**Resultado:** TROCAR GRAVE. O roteiro de 1 dia põe banho à tarde no Vale da Lua sem falar de chuva; uma cabeça d’água matou um turista ali em dezembro de 2019.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido não desaconselha (válido em 23/12/2026, atualizado em 17/11/2026), salvo rios do oeste do Amazonas. Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): Vale da Lua: cabeça d’água
+- Onde: O que fazer, Vale da Lua
+- pt, antigo: (acrescentar depois de) O rio São Miguel esculpiu a rocha em crateras, buracos e piscinas cinzentas que lembram a superfície da Lua. Fica a poucos quilômetros de São Jorge.
+- pt, novo: Em dezembro de 2019 uma cabeça d’água matou um turista aqui, com a chuva caindo só na cabeceira. Não entre nos buracos nem nas piscinas se choveu na região ou se há nuvens escuras.
+- en, antigo: (acrescentar depois de) The São Miguel River has carved the rock into craters, holes and gray pools that recall the surface of the Moon. It is a few kilometers from São Jorge.
+- en, novo: In December 2019 a flash flood killed a tourist here, with rain falling only upstream. Do not go in the holes or pools if it has rained in the area or there are dark clouds.
+- es, antigo: (acrescentar depois de) El río São Miguel esculpió la roca en cráteres, agujeros y piscinas grises que recuerdan la superficie de la Luna. Está a pocos kilómetros de São Jorge.
+- es, novo: En diciembre de 2019 una crecida repentina mató a un turista aquí, con lluvia solo en la cabecera. No entres en los agujeros ni en las piscinas si ha llovido en la región o si hay nubes oscuras.
+- fr, antigo: (acrescentar depois de) Le rio São Miguel a sculpté la roche en cratères, trous et piscines grises qui rappellent la surface de la Lune. Le site se trouve à quelques kilomètres de São Jorge.
+- fr, novo: En décembre 2019, une crue subite a tué un touriste ici, alors qu’il ne pleuvait qu’en amont. N’entrez ni dans les trous ni dans les piscines s’il a plu dans la région ou s’il y a des nuages sombres.
+- Fonte: https://edicao.correiobraziliense.com.br/correiobraziliense/2026/04/25/20574d/pdf/A18-CID-2504-DIG.pdf (25/04/2026). Lida em 24/12/2026
+
+### Troca 2 (GRAVE): roteiro de 1 dia
+- Onde: Roteiros, 1 dia, Tarde (inteiro)
+- pt, antigo: Tarde: banho no Vale da Lua.
+- pt, novo: Tarde: Vale da Lua, com banho só na seca. De novembro a março chove mais à tarde: vá de manhã e deixe os Saltos para outro dia.
+- en, antigo: Afternoon: a swim in the Vale da Lua.
+- en, novo: Afternoon: Vale da Lua, swimming only in the dry season. From November to March it rains more in the afternoon: go in the morning and leave the Saltos for another day.
+- es, antigo: Tarde: baño en el Vale da Lua.
+- es, novo: Tarde: Vale da Lua, con baño solo en la estación seca. De noviembre a marzo llueve más por la tarde: ve por la mañana y deja los Saltos para otro día.
+- fr, antigo: Après-midi : baignade au Vale da Lua.
+- fr, novo: Après-midi : Vale da Lua, baignade seulement en saison sèche. De novembre à mars, il pleut davantage l’après-midi : allez-y le matin et gardez les Saltos pour un autre jour.
+- Fonte: https://edicao.correiobraziliense.com.br/correiobraziliense/2026/04/25/20574d/pdf/A18-CID-2504-DIG.pdf (25/04/2026); https://brasilturis.com.br/2026/11/26/chapada-dos-veadeiros-ganha-cachoeiras-e-novos-roteiros-durante-o-verao/ (26/11/2026). Lida em 24/12/2026
+
+### Troca 3 (GRAVE): roteiro de 3 dias
+- Onde: Roteiros, 3 dias, Dia 1
+- pt, antigo: (acrescentar depois de) Dia 1: Saltos e Corredeiras, e Vale da Lua no fim da tarde.
+- pt, novo: Com chuva na região, deixe o Vale da Lua de fora.
+- en, antigo: (acrescentar depois de) Day 1: Saltos and Corredeiras, and the Vale da Lua in the late afternoon.
+- en, novo: If there is rain in the area, leave out the Vale da Lua.
+- es, antigo: (acrescentar depois de) Día 1: Saltos y Corredeiras, y Vale da Lua al final de la tarde.
+- es, novo: Con lluvia en la región, deja fuera el Vale da Lua.
+- fr, antigo: (acrescentar depois de) Jour 1 : Saltos et Corredeiras, puis le Vale da Lua en fin d’après-midi.
+- fr, novo: S’il pleut dans la région, laissez de côté le Vale da Lua.
+- Fonte: https://edicao.correiobraziliense.com.br/correiobraziliense/2026/04/25/20574d/pdf/A18-CID-2504-DIG.pdf (25/04/2026). Lida em 24/12/2026
+
+### Troca 4 (leve): sinais de cabeça d’água
+- Onde: Dicas de segurança, Cabeça d’água
+- pt, antigo: (acrescentar depois de) Na chuva, os rios sobem de repente. Saia da água se ela ficar turva ou o barulho mudar e nunca atravesse rio cheio.
+- pt, novo: Sinais de que a água vem: ela fica turva, corre mais forte e traz folhas e galhos. Saia logo para um lugar alto, longe do rio, e não tente atravessar. Sol onde você está não garante nada: a chuva pode estar na cabeceira.
+- en, antigo: (acrescentar depois de) In the rainy season, rivers rise suddenly. Get out of the water if it turns murky or its sound changes, and never cross a swollen river.
+- en, novo: Signs that the water is coming: it turns murky, runs faster and carries leaves and branches. Get to high ground away from the river at once and do not try to cross. Sunshine where you are proves nothing: the rain may be falling upstream.
+- es, antigo: (acrescentar depois de) Con lluvia, los ríos suben de repente. Salga del agua si se enturbia o cambia el ruido, y nunca cruce un río crecido.
+- es, novo: Señales de que viene el agua: se enturbia, corre con más fuerza y trae hojas y ramas. Sal enseguida a un lugar alto, lejos del río, y no intentes cruzar. El sol donde estás no garantiza nada: la lluvia puede caer en la cabecera.
+- fr, antigo: (acrescentar depois de) À la saison des pluies, les rivières montent brusquement. Sortez de l’eau si elle se trouble ou si le bruit change, et ne traversez jamais une rivière en crue.
+- fr, novo: Signes que l’eau arrive : elle se trouble, accélère et charrie des feuilles et des branches. Gagnez aussitôt un point haut, loin de la rivière, et n’essayez pas de traverser. Le soleil là où vous êtes ne garantit rien : il peut pleuvoir en amont.
+- Fonte: https://www.agenciaminas.mg.gov.br/noticia/corpo-de-bombeiros-de-minas-gerais-alerta-para-o-risco-de-cabeca-d-agua-no-verao-120534 (Bombeiros de MG, 10/01/2024). Lida em 24/12/2026
+
+### Troca 5 (leve): raio em campo aberto
+- Onde: Dicas de segurança, Sol e água
+- pt, antigo: (acrescentar depois de) As trilhas são abertas e quentes. Leve pelo menos 2 litros de água, chapéu e protetor solar.
+- pt, novo: Raio: se ouvir trovão, saia da água, dos cumes e das bordas e desça. Abrigue-se numa casa ou num carro fechado, nunca sob uma árvore isolada.
+- en, antigo: (acrescentar depois de) The trails are exposed and hot. Carry at least 2 liters of water, a hat and sunscreen.
+- en, novo: Lightning: if you hear thunder, leave the water, the summits and the edges and go down. Shelter in a house or a closed car, never under a lone tree.
+- es, antigo: (acrescentar depois de) Los senderos son abiertos y calurosos. Lleve al menos 2 litros de agua, sombrero y protector solar.
+- es, novo: Rayos: si oyes truenos, sal del agua, de las cumbres y de los bordes y baja. Refúgiate en una casa o en un auto cerrado, nunca bajo un árbol aislado.
+- fr, antigo: (acrescentar depois de) Les sentiers sont exposés et chauds. Emportez au moins 2 litres d’eau, un chapeau et de la crème solaire.
+- fr, novo: Foudre : si vous entendez le tonnerre, quittez l’eau, les sommets et les rebords et descendez. Abritez-vous dans une maison ou une voiture fermée, jamais sous un arbre isolé.
+- Fonte: orientações do Inpe em https://catracalivre.com.br/noticias/fazer-evitar-durante-tempestade-raios-orientacoes-inpe-proteger/ e folheto da Defesa Civil do RS, https://defesacivil.rs.gov.br/upload/arquivos/202602/25125014-folder-descargas-eletricas.pdf. Lida em 24/12/2026
+
+### Troca 6 (leve): trilha noturna: rio proibido
+- Onde: O que fazer, Trilha noturna dos Saltos
+- pt, antigo: (acrescentar depois de) Lançada em 2026: o mesmo percurso dos Saltos feito à noite, com lanterna, céu estrelado e o barulho das quedas no escuro. Às quartas, aos domingos e em feriados, sempre com condutor credenciado.
+- pt, novo: À noite é proibido entrar no rio, e a lanterna do celular não basta.
+- en, antigo: (acrescentar depois de) Launched in 2026: the same Saltos route done at night, with a headlamp, a starry sky and the roar of the falls in the dark. On Wednesdays, Sundays and public holidays, always with an accredited guide.
+- en, novo: At night it is forbidden to enter the river, and a phone light is not enough.
+- es, antigo: (acrescentar depois de) Lanzado en 2026: el mismo recorrido de los Saltos hecho de noche, con linterna, cielo estrellado y el ruido de las caídas en la oscuridad. Los miércoles, domingos y feriados, siempre con conductor acreditado.
+- es, novo: De noche está prohibido entrar al río, y la linterna del celular no basta.
+- fr, antigo: (acrescentar depois de) Lancée en 2026 : le même parcours des Saltos, de nuit, à la lampe frontale, sous un ciel étoilé et avec le grondement des chutes dans l’obscurité. Le mercredi, le dimanche et les jours fériés, toujours avec un guide accrédité.
+- fr, novo: La nuit, il est interdit d’entrer dans la rivière, et la lampe du téléphone ne suffit pas.
+- Fonte: https://catracalivre.com.br/viagem-livre/chapada-dos-veadeiros-ganha-trilha-noturna-pelos-saltos/ (08/05/2026). Lida em 24/12/2026
+
+### Troca 7 (leve): cobra, aviso oficial, visto e vacina
+- Onde: Dicas de segurança, item novo depois de Fogo
+- pt, antigo: (acrescentar depois de) Não acenda fogueiras e não jogue bitucas. Se vir fumaça, avise a brigada do parque.
+- pt, novo: Cobra: se for picado, lave com água e sabão, não faça torniquete, não corte nem sugue, e vá logo ao hospital. Têm soro, segundo o Ministério da Saúde: Alto Paraíso, (62) 3446-2102; Cavalcante, (62) 3494-1013; Colinas do Sul, (62) 3486-1179. Ligue antes para confirmar. Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). O Reino Unido não desaconselha esta região (23 de dezembro de 2026). Leia o aviso do seu governo antes de ir. Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar. Outros países: veja com o consulado do Brasil. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Febre amarela: a vacina é indicada para esta região. Tome pelo menos 10 dias antes.
+- en, antigo: (acrescentar depois de) Do not light campfires and do not throw away cigarette butts. If you see smoke, alert the park's fire brigade.
+- en, novo: Snakes: if you are bitten, wash with soap and water, do not use a tourniquet, do not cut or suck the wound, and go to hospital at once. Antivenom is held, according to the Health Ministry, at: Alto Paraíso, (62) 3446-2102; Cavalcante, (62) 3494-1013; Colinas do Sul, (62) 3486-1179. Call first to confirm. Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). The United Kingdom does not advise against this region (23 December 2026). Read your government’s advice before you go. Visa: holders of United States, Canadian or Australian passports need an e-Visa before boarding. Other countries: check with the Brazilian consulate. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Yellow fever: the vaccine is advised for this region. Have it at least 10 days before.
+- es, antigo: (acrescentar depois de) No encienda fogatas ni tire colillas. Si ve humo, avise a la brigada del parque.
+- es, novo: Serpientes: si te muerde una, lava con agua y jabón, no hagas torniquete, no cortes ni succiones, y ve enseguida al hospital. Tienen suero, según el Ministerio de Salud: Alto Paraíso, (62) 3446-2102; Cavalcante, (62) 3494-1013; Colinas do Sul, (62) 3486-1179. Llama antes para confirmar. Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). El Reino Unido no desaconseja esta región (23 de diciembre de 2026). Lee el aviso de tu gobierno antes de ir. Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar. Otros países: consulta con el consulado de Brasil. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Fiebre amarilla: se aconseja la vacuna para esta región. Póntela al menos 10 días antes.
+- fr, antigo: (acrescentar depois de) N’allumez pas de feu et ne jetez pas de mégots. Si vous voyez de la fumée, prévenez la brigade du parc.
+- fr, novo: Serpents : en cas de morsure, lavez à l’eau et au savon, pas de garrot, n’incisez pas, n’aspirez pas, et allez aussitôt à l’hôpital. Ont du sérum, selon le ministère de la Santé : Alto Paraíso, (62) 3446-2102 ; Cavalcante, (62) 3494-1013 ; Colinas do Sul, (62) 3486-1179. Appelez avant pour confirmer. Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Le Royaume-Uni ne déconseille pas cette région (23 décembre 2026). Lisez l’avis de votre gouvernement avant de partir. Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer. Autres pays : voyez avec le consulat du Brésil. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Fièvre jaune : le vaccin est conseillé pour cette région. Faites-le au moins 10 jours avant.
+- Fonte: primeiros socorros: https://www.agenciaminas.mg.gov.br/noticia/especialista-do-hospital-joao-xxiii-explica-o-que-fazer-em-casos-de-acidentes-com-animais-peconhentos ; soro: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia/goias ; https://travel.state.gov/en/international-travel/travel-advisories/brazil.html (31/08/2026); https://www.gov.uk/foreign-travel-advice/brazil (válido em 23/12/2026); visto e febre amarela: ver /home/claude/l11/bloco-brasil.md. Lida em 24/12/2026
+
+**Conferido e certo:** R$ 49 e R$ 24,50; todos os dias, 8h às 18h, entrada nas trilhas até 12h (Viagens e Caminhos, 30/10/2026); travessia de 23,5 km, da seca até meados de outubro, com reserva (Catraca Livre, 15/06/2026); trilha noturna às quartas, domingos e feriados. Nenhum fechamento achado hoje.
+
+**Não confirmado:** ingresso de 2027; se há trilha fechada por chuva hoje: não achamos aviso, o texto já diz que podem fechar.
+
+---
+
+## aparados-da-serra-national-park (Brasil)
+**Resultado:** TROCAR GRAVE. O guia manda ao Cânion Fortaleza e só fala em "não ultrapassar as cercas"; em julho de 2025 uma menina de 11 anos morreu ao cair ali. Falta também o alerta de chuva forte do El Niño no Sul.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido não desaconselha (válido em 23/12/2026, atualizado em 17/11/2026), salvo rios do oeste do Amazonas. Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): queda na borda
+- Onde: Segurança, primeira linha (inteiro)
+- pt, antigo: Não ultrapasse as cercas da borda: os paredões são verticais e o chão pode ceder.
+- pt, novo: Fique longe da borda, com ou sem cerca: os paredões são verticais e o chão pode ceder. Segure as crianças pela mão o tempo todo, também na hora do lanche. Em 10 de julho de 2025 uma menina de 11 anos morreu ao cair no Cânion Fortaleza, no parque vizinho.
+- en, antigo: Do not cross the fences on the rim: the walls are sheer and the ground can give way.
+- en, novo: Stay away from the rim, fence or no fence: the walls are sheer and the ground can give way. Hold children by the hand the whole time, even at snack stops. On 10 July 2025 an 11-year-old girl died after falling at Cânion Fortaleza, in the neighbouring park.
+- es, antigo: No cruce las vallas del borde: los paredones son verticales y el suelo puede ceder.
+- es, novo: Quédate lejos del borde, con valla o sin ella: los paredones son verticales y el suelo puede ceder. Lleva a los niños de la mano todo el tiempo, también en la parada para comer. El 10 de julio de 2025 una niña de 11 años murió al caer en el Cânion Fortaleza, en el parque vecino.
+- fr, antigo: Ne franchissez pas les clôtures du rebord : les parois sont verticales et le sol peut céder.
+- fr, novo: Restez loin du rebord, clôture ou pas : les parois sont verticales et le sol peut céder. Tenez les enfants par la main tout le temps, même pendant la pause. Le 10 juillet 2025, une fillette de 11 ans est morte en tombant au Cânion Fortaleza, dans le parc voisin.
+- Fonte: https://www.folhape.com.br/noticias/familia-de-menina-que-morreu-no-canion-fortaleza-no-rs-fazia-trilha/424527/ (14/07/2025). Lida em 24/12/2026
+
+### Troca 2 (GRAVE): rio do Boi: chuva e El Niño
+- Onde: Segurança, trilha do rio do Boi
+- pt, antigo: (acrescentar depois de) A trilha do rio do Boi tem cabeças-d’água: não entre no cânion com previsão de chuva forte.
+- pt, novo: O governo britânico avisa que o El Niño pode trazer chuva forte, enchente e deslizamento ao sul do Brasil do fim de 2026 ao começo de 2027. A trilha pede reserva e condutor credenciado: se ele cancelar, não vá com outro. Sinais de que a água vem: ela fica turva, corre mais forte e traz folhas e galhos. Saia logo para um lugar alto, longe do rio, e não tente atravessar. Sol onde você está não garante nada: a chuva pode estar na cabeceira.
+- en, antigo: (acrescentar depois de) The Boi River trail is prone to flash floods: do not enter the canyon if heavy rain is forecast.
+- en, novo: The UK government warns that El Niño may bring heavy rain, flooding and landslides to southern Brazil from late 2026 to early 2027. The trail requires a booking and an accredited guide: if the guide cancels, do not go with another. Signs that the water is coming: it turns murky, runs faster and carries leaves and branches. Get to high ground away from the river at once and do not try to cross. Sunshine where you are proves nothing: the rain may be falling upstream.
+- es, antigo: (acrescentar depois de) El sendero del río do Boi tiene crecidas repentinas: no entre al cañón si se anuncia lluvia fuerte.
+- es, novo: El gobierno británico avisa de que El Niño puede traer lluvia fuerte, inundaciones y deslizamientos al sur de Brasil desde fines de 2026 hasta comienzos de 2027. El sendero exige reserva y guía acreditado: si el guía cancela, no vayas con otro. Señales de que viene el agua: se enturbia, corre con más fuerza y trae hojas y ramas. Sal enseguida a un lugar alto, lejos del río, y no intentes cruzar. El sol donde estás no garantiza nada: la lluvia puede caer en la cabecera.
+- fr, antigo: (acrescentar depois de) Le sentier de la rivière do Boi connaît des crues soudaines : n’entrez pas dans le canyon si de fortes pluies sont annoncées.
+- fr, novo: Le gouvernement britannique avertit qu’El Niño peut apporter de fortes pluies, des inondations et des glissements de terrain dans le sud du Brésil, de fin 2026 à début 2027. Le sentier exige une réservation et un guide agréé : si le guide annule, n’y allez pas avec un autre. Signes que l’eau arrive : elle se trouble, accélère et charrie des feuilles et des branches. Gagnez aussitôt un point haut, loin de la rivière, et n’essayez pas de traverser. Le soleil là où vous êtes ne garantit rien : il peut pleuvoir en amont.
+- Fonte: https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security ; https://www.viagensecaminhos.com/trilhas-do-canion-itaibezinho/ (21/10/2026); https://www.agenciaminas.mg.gov.br/noticia/corpo-de-bombeiros-de-minas-gerais-alerta-para-o-risco-de-cabeca-d-agua-no-verao-120534 (Bombeiros de MG, 10/01/2024). Lida em 24/12/2026
+
+### Troca 3 (leve): raio na borda
+- Onde: Segurança, neblina
+- pt, antigo: (acrescentar depois de) A neblina chega em minutos e tira toda a visibilidade; fique nas trilhas marcadas.
+- pt, novo: Raio: se ouvir trovão, saia da água, dos cumes e das bordas e desça. Abrigue-se numa casa ou num carro fechado, nunca sob uma árvore isolada.
+- en, antigo: (acrescentar depois de) Fog rolls in within minutes and wipes out visibility; stay on marked trails.
+- en, novo: Lightning: if you hear thunder, leave the water, the summits and the edges and go down. Shelter in a house or a closed car, never under a lone tree.
+- es, antigo: (acrescentar depois de) La niebla llega en minutos y quita toda la visibilidad; quédese en los senderos marcados.
+- es, novo: Rayos: si oyes truenos, sal del agua, de las cumbres y de los bordes y baja. Refúgiate en una casa o en un auto cerrado, nunca bajo un árbol aislado.
+- fr, antigo: (acrescentar depois de) Le brouillard arrive en quelques minutes et supprime toute visibilité ; restez sur les sentiers balisés.
+- fr, novo: Foudre : si vous entendez le tonnerre, quittez l’eau, les sommets et les rebords et descendez. Abritez-vous dans une maison ou une voiture fermée, jamais sous un arbre isolé.
+- Fonte: orientações do Inpe em https://catracalivre.com.br/noticias/fazer-evitar-durante-tempestade-raios-orientacoes-inpe-proteger/ e folheto da Defesa Civil do RS, https://defesacivil.rs.gov.br/upload/arquivos/202602/25125014-folder-descargas-eletricas.pdf. Lida em 24/12/2026
+
+### Troca 4 (leve): segunda-feira, validade e preço
+- Onde: Custos
+- pt, antigo: (acrescentar depois de) A visitação é feita por uma concessionária. Em janeiro de 2026, o ingresso custava R$ 107 (inteira) e R$ 75 para idosos, mais R$ 20 de estacionamento; a trilha do rio do Boi tinha taxa extra de R$ 97, além do condutor. O parque abre de terça a domingo, das 8h às 17h. Confira os valores atuais antes de ir.
+- pt, novo: Fecha às segundas, menos em feriado e véspera de feriado. O ingresso dá direito a 3 visitas em 7 dias, neste parque ou no Fortaleza. A trilha do rio do Boi se reserva antes.
+- en, antigo: (acrescentar depois de) Visits are run by a concession company. In January 2026 the ticket cost R$ 107 (full price) and R$ 75 for seniors, plus R$ 20 for parking; the Boi River trail carried an extra fee of R$ 97, plus the guide. The park opens Tuesday to Sunday, 8 am to 5 pm. Check current prices before you go.
+- en, novo: It closes on Mondays, except on public holidays and the day before one. The ticket covers 3 visits within 7 days, at this park or at Fortaleza. The Boi River trail must be booked ahead.
+- es, antigo: (acrescentar depois de) Las visitas las gestiona una empresa concesionaria. En enero de 2026 la entrada costaba R$ 107 (general) y R$ 75 para mayores, más R$ 20 de estacionamiento; el sendero del río do Boi tenía una tasa extra de R$ 97, además del guía. El parque abre de martes a domingo, de 8 a 17 h. Consulte los valores actuales antes de ir.
+- es, novo: Cierra los lunes, salvo festivos y vísperas de festivo. La entrada vale para 3 visitas en 7 días, en este parque o en el Fortaleza. El sendero del río do Boi se reserva antes.
+- fr, antigo: (acrescentar depois de) Les visites sont gérées par un concessionnaire. En janvier 2026, l’entrée coûtait 107 R$ (plein tarif) et 75 R$ pour les seniors, plus 20 R$ de parking ; le sentier de la rivière do Boi demandait un supplément de 97 R$, en plus du guide. Le parc ouvre du mardi au dimanche, de 8 h à 17 h. Vérifiez les tarifs actuels avant de partir.
+- fr, novo: Il ferme le lundi, sauf jour férié et veille de jour férié. Le billet donne droit à 3 visites en 7 jours, dans ce parc ou au Fortaleza. Le sentier de la rivière do Boi se réserve à l’avance.
+- Fonte: https://www.viagensecaminhos.com/trilhas-do-canion-itaibezinho/ (21/10/2026; guia de viagem, não é fonte oficial). Lida em 24/12/2026
+
+### Troca 5 (leve): cobra, aviso oficial, visto e vacina
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) No inverno a temperatura no planalto pode ficar abaixo de zero; leve agasalho.
+- pt, novo: Cobra: se for picado, lave com água e sabão, não faça torniquete, não corte nem sugue, e vá logo ao hospital. Têm soro, segundo o Ministério da Saúde: Cambará do Sul, Hospital São José, (54) 3251-1167; Praia Grande, Hospital Praia Grande, (48) 3532-0139. Ligue antes para confirmar. Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). O Reino Unido não desaconselha esta região (23 de dezembro de 2026). Leia o aviso do seu governo antes de ir. Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar. Outros países: veja com o consulado do Brasil. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Febre amarela: a vacina é indicada para esta região. Tome pelo menos 10 dias antes.
+- en, antigo: (acrescentar depois de) In winter the plateau can drop below freezing; bring warm clothes.
+- en, novo: Snakes: if you are bitten, wash with soap and water, do not use a tourniquet, do not cut or suck the wound, and go to hospital at once. Antivenom is held, according to the Health Ministry, at: Cambará do Sul, Hospital São José, (54) 3251-1167; Praia Grande, Hospital Praia Grande, (48) 3532-0139. Call first to confirm. Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). The United Kingdom does not advise against this region (23 December 2026). Read your government’s advice before you go. Visa: holders of United States, Canadian or Australian passports need an e-Visa before boarding. Other countries: check with the Brazilian consulate. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Yellow fever: the vaccine is advised for this region. Have it at least 10 days before.
+- es, antigo: (acrescentar depois de) En invierno la meseta puede bajar de cero grados; lleve abrigo.
+- es, novo: Serpientes: si te muerde una, lava con agua y jabón, no hagas torniquete, no cortes ni succiones, y ve enseguida al hospital. Tienen suero, según el Ministerio de Salud: Cambará do Sul, Hospital São José, (54) 3251-1167; Praia Grande, Hospital Praia Grande, (48) 3532-0139. Llama antes para confirmar. Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). El Reino Unido no desaconseja esta región (23 de diciembre de 2026). Lee el aviso de tu gobierno antes de ir. Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar. Otros países: consulta con el consulado de Brasil. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Fiebre amarilla: se aconseja la vacuna para esta región. Póntela al menos 10 días antes.
+- fr, antigo: (acrescentar depois de) En hiver, le plateau peut descendre sous zéro ; emportez des vêtements chauds.
+- fr, novo: Serpents : en cas de morsure, lavez à l’eau et au savon, pas de garrot, n’incisez pas, n’aspirez pas, et allez aussitôt à l’hôpital. Ont du sérum, selon le ministère de la Santé : Cambará do Sul, Hospital São José, (54) 3251-1167 ; Praia Grande, Hospital Praia Grande, (48) 3532-0139. Appelez avant pour confirmer. Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Le Royaume-Uni ne déconseille pas cette région (23 décembre 2026). Lisez l’avis de votre gouvernement avant de partir. Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer. Autres pays : voyez avec le consulat du Brésil. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Fièvre jaune : le vaccin est conseillé pour cette région. Faites-le au moins 10 jours avant.
+- Fonte: primeiros socorros: https://www.agenciaminas.mg.gov.br/noticia/especialista-do-hospital-joao-xxiii-explica-o-que-fazer-em-casos-de-acidentes-com-animais-peconhentos ; soro: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia/rio-grande-do-sul e /santa-catarina ; https://travel.state.gov/en/international-travel/travel-advisories/brazil.html (31/08/2026); https://www.gov.uk/foreign-travel-advice/brazil (válido em 23/12/2026); visto e febre amarela: ver /home/claude/l11/bloco-brasil.md. Lida em 24/12/2026
+
+**Conferido e certo:** R$ 107, R$ 75, estacionamento R$ 20 e R$ 97 do rio do Boi (preços de janeiro de 2026, os mais novos achados); terça a domingo, 8h às 17h; Vértice 1,7 km, Cotovelo 6 km e rio do Boi 14 km, ida e volta; condutor obrigatório só no rio do Boi. Nenhum fechamento achado hoje.
+
+**Não confirmado:** preço de 2027; funcionamento em 25/12 e 1º/1; site oficial de venda não lido; se toda a borda tem cerca (por isso o texto novo diz "com ou sem cerca"); se a estrada de Cambará ao parque ainda é de terra: o governo do RS anunciou a pavimentação da ERS-427, situação de hoje não conferida.
+
+---
+
+## salvador (Brasil)
+**Resultado:** TROCAR GRAVE. A Igreja de São Francisco está fechada desde 05/02/2025, quando o teto caiu e matou uma turista, e o guia a põe no roteiro do primeiro dia. O guia chama o Porto da Barra de praia mais calma, mas os Bombeiros a listam entre os trechos com mais afogamentos.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido: só desaconselha, salvo viagem essencial, rios do oeste do Amazonas (17/11/2026, válida em 23/12/2026). Região do guia: fora da área desaconselhada.
+
+### Troca 1 (GRAVE): igreja fechada
+- Onde: O que fazer, Igreja de São Francisco
+- pt, antigo: (acrescentar depois de) Uma das igrejas mais ricas do barroco brasileiro, com paredes e teto cobertos de talha dourada.
+- pt, novo: Está fechada. Em 5 de fevereiro de 2025, parte do teto caiu, matou uma turista e feriu cinco pessoas. A reabertura está prevista só para 2029.
+- en, antigo: (acrescentar depois de) One of the richest churches of the Brazilian Baroque, with walls and ceiling covered in gilded woodwork.
+- en, novo: It is closed. On 5 February 2025 part of the ceiling fell, killing one visitor and injuring five people. It is not expected to reopen until 2029.
+- es, antigo: (acrescentar depois de) Una de las iglesias más ricas del barroco brasileño, con paredes y techo cubiertos de talla dorada.
+- es, novo: Está cerrada. El 5 de febrero de 2025 se cayó parte del techo, murió una turista y cinco personas resultaron heridas. La reapertura se prevé solo para 2029.
+- fr, antigo: (acrescentar depois de) L’une des églises les plus riches du baroque brésilien, aux murs et au plafond couverts de boiseries dorées.
+- fr, novo: Elle est fermée. Le 5 février 2025, une partie du plafond s’est effondrée, tuant une touriste et blessant cinq personnes. La réouverture n’est prévue qu’en 2029.
+- Fonte: Correio, https://www.correio24horas.com.br/bahia/apos-tragedia-que-matou-turista-igreja-de-sao-francisco-deve-ficar-quatro-anos-fechada-e-reabrir-so-em-2029-0626, 03/06/2026; ainda fechada em 21/07/2026: https://www.correio24horas.com.br/salvador/confira-como-esta-a-igreja-de-sao-francisco-apos-um-ano-e-meio-fechada-convento-pode-virar-hotel-0726. Lidas em 24/12/2026
+
+### Troca 2 (GRAVE): tirar a igreja do roteiro
+- Onde: Roteiros, Salvador, 3 dias
+- pt, antigo: Pelourinho, São Francisco e
+- pt, novo: Pelourinho e
+- en, antigo: Pelourinho, São Francisco and
+- en, novo: Pelourinho and
+- es, antigo: Pelourinho, San Francisco y
+- es, novo: Pelourinho y
+- fr, antigo: Pelourinho, Saint-François et
+- fr, novo: Pelourinho et
+- Fonte: a mesma da troca 1
+
+### Troca 3 (GRAVE): Porto da Barra e correntes
+- Onde: Dicas de segurança, Mar
+- pt, antigo: Em mar aberto há correntes. O Porto da Barra é a praia mais calma da cidade.
+- pt, novo: Há correntes fortes, mesmo em praia que parece calma. Os Bombeiros listam Amaralina, Farol da Barra, Porto da Barra, Buracão, Ondina e Paciência entre os trechos com mais afogamentos (setembro de 2025). Entre só perto do salva-vidas. Se a corrente puxar, não lute contra ela: nade de lado, ao longo da praia, e peça ajuda. Emergência: 193. Veja também o boletim de balneabilidade do Inema: em 11 de dezembro de 2026, Porto da Barra e Farol da Barra estavam impróprios para banho.
+- en, antigo: The open sea has currents. Porto da Barra is the calmest beach in the city.
+- en, novo: There are strong currents, even on beaches that look calm. Firefighters list Amaralina, Farol da Barra, Porto da Barra, Buracão, Ondina and Paciência among the stretches with most drownings (September 2025). Go in only near a lifeguard. If a current pulls you, do not fight it: swim sideways, along the beach, and call for help. Emergency: 193. Check the water quality bulletin from Inema too: on 11 December 2026, Porto da Barra and Farol da Barra were unfit for bathing.
+- es, antigo: En mar abierto hay corrientes. Porto da Barra es la playa más tranquila de la ciudad.
+- es, novo: Hay corrientes fuertes, incluso en playas que parecen tranquilas. Los bomberos citan Amaralina, Farol da Barra, Porto da Barra, Buracão, Ondina y Paciência entre los tramos con más ahogamientos (septiembre de 2025). Entra solo cerca del socorrista. Si la corriente te arrastra, no luches contra ella: nada de lado, a lo largo de la playa, y pide ayuda. Emergencias: 193. Mira también el boletín de calidad del agua del Inema: el 11 de diciembre de 2026, Porto da Barra y Farol da Barra no eran aptas para el baño.
+- fr, antigo: En mer ouverte, il y a des courants. Porto da Barra est la plage la plus calme de la ville.
+- fr, novo: Il y a des courants forts, même sur des plages qui semblent calmes. Les pompiers citent Amaralina, Farol da Barra, Porto da Barra, Buracão, Ondina et Paciência parmi les secteurs où l’on se noie le plus (septembre 2025). N’entrez dans l’eau que près d’un sauveteur. Si le courant vous emporte, ne luttez pas : nagez sur le côté, le long de la plage, et appelez à l’aide. Urgences : 193. Regardez aussi le bulletin de qualité de l’eau de l’Inema : le 11 décembre 2026, Porto da Barra et Farol da Barra étaient impropres à la baignade.
+- Fonte: Correio com o Corpo de Bombeiros, https://www.correio24horas.com.br/salvador/saiba-quais-os-trechos-que-registram-mais-afogamentos-em-salvador-0925 (10/09/2025) e https://www.correio24horas.com.br/bahia/com-praias-lotadas-salvador-tem-alta-de-afogamentos-saiba-como-prevenir-e-agir-em-emergencias-0126 (14/01/2026: 81 afogamentos em 13 dias); BNews, boletim Inema 42/2026, https://www.bnews.com.br/noticias/salvador/quais-sao-as-praias-de-salvador-que-exigem-mais-atencao-dos-banhistas-neste-verao.html (18/12/2026). Lidas em 24/12/2026
+
+### Troca 4 (leve): assalto e celular
+- Onde: Dicas de segurança, Objetos
+- pt, antigo: (acrescentar depois de) Celular e câmera chamam atenção em praias e festas. Leve só o necessário.
+- pt, novo: Se for assaltado, não reaja: entregue o que pedirem. Depois do anoitecer, evite as praias da cidade e as ruas vazias.
+- en, antigo: (acrescentar depois de) Phones and cameras draw attention on beaches and at festivals. Carry only what you need.
+- en, novo: If you are robbed, do not resist: hand over what they ask for. After dark, avoid the city beaches and empty streets.
+- es, antigo: (acrescentar depois de) El celular y la cámara llaman la atención en playas y fiestas. Lleve solo lo necesario.
+- es, novo: Si te asaltan, no te resistas: entrega lo que pidan. Al caer la noche, evita las playas de la ciudad y las calles vacías.
+- fr, antigo: (acrescentar depois de) Téléphones et appareils photo attirent l’attention sur les plages et pendant les fêtes. N’emportez que le nécessaire.
+- fr, novo: En cas d’agression, ne résistez pas : donnez ce qu’on vous demande. Après la tombée de la nuit, évitez les plages de la ville et les rues vides.
+- Fonte: https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security (vale para o Brasil, não cita Salvador), lida em 24/12/2026
+
+### Troca 5 (leve): avisos oficiais, visto, vacina e telefones (bloco comum do Brasil)
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) No Carnaval e nas festas de rua, combine um ponto de encontro com o grupo.
+- pt, novo: Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). Pedem para não ir a favelas nem a menos de 160 km de boa parte das fronteiras terrestres. O Reino Unido só desaconselha viagens não essenciais a alguns rios do oeste do Amazonas (23 de dezembro de 2026). Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar, desde 10 de abril de 2025. Britânicos e espanhóis não precisam para turismo de até 90 dias. Outros países: veja com o consulado do Brasil. Febre amarela: o Brasil não exige a vacina da maioria dos visitantes, mas o Ministério da Saúde a recomenda no país inteiro. Tome pelo menos 10 dias antes. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Leia o aviso do seu governo antes de ir.
+- en, antigo: (acrescentar depois de) At Carnival and street festivals, agree on a meeting point with your group.
+- en, novo: Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). It says not to go to favelas or within 160 km of most of the land borders. The United Kingdom only advises against non-essential travel on some rivers in western Amazonas (23 December 2026). Visa: holders of United States, Canadian or Australian passports have needed an e-Visa before boarding since 10 April 2025. British and Spanish visitors do not need one for tourism of up to 90 days. Other countries: check with the Brazilian consulate. Yellow fever: Brazil does not require the vaccine from most visitors, but the Ministry of Health recommends it for the whole country. Have it at least 10 days before. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Read your government’s advice before you go.
+- es, antigo: (acrescentar depois de) En Carnaval y en las fiestas callejeras, acuerde un punto de encuentro con el grupo.
+- es, novo: Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). Pide no ir a favelas ni a menos de 160 km de buena parte de las fronteras terrestres. El Reino Unido solo desaconseja los viajes no esenciales a algunos ríos del oeste de Amazonas (23 de diciembre de 2026). Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar, desde el 10 de abril de 2025. Británicos y españoles no lo necesitan para turismo de hasta 90 días. Otros países: consulta con el consulado de Brasil. Fiebre amarilla: Brasil no exige la vacuna a la mayoría de los visitantes, pero el Ministerio de Salud la recomienda en todo el país. Póntela al menos 10 días antes. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Lee el aviso de tu gobierno antes de ir.
+- fr, antigo: (acrescentar depois de) Au Carnaval et lors des fêtes de rue, convenez d’un point de rendez-vous avec votre groupe.
+- fr, novo: Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Ils demandent de ne pas aller dans les favelas ni à moins de 160 km d’une bonne partie des frontières terrestres. Le Royaume-Uni déconseille seulement les voyages non essentiels sur certains fleuves de l’ouest de l’Amazonas (23 décembre 2026). Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer, depuis le 10 avril 2025. Britanniques et Espagnols n’en ont pas besoin pour un séjour touristique de 90 jours au plus. Autres pays : voyez avec le consulat du Brésil. Fièvre jaune : le Brésil n’exige pas le vaccin de la plupart des visiteurs, mais le ministère de la Santé le recommande dans tout le pays. Faites-le au moins 10 jours avant. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Lisez l’avis de votre gouvernement avant de partir.
+- Fonte: bloco comum /home/claude/l11/bloco-brasil.md (EUA: https://travel.state.gov/en/international-travel/travel-advisories/brazil.html, 31/08/2026; Reino Unido: https://www.gov.uk/foreign-travel-advice/brazil, atualizada em 17/11/2026, válida em 23/12/2026), lidas em 24/12/2026
+
+**Conferido e certo:** Elevador Lacerda reaberto depois da obra (títulos do Bahia Notícias e do A Tarde na busca, não abertos); baleias de julho a outubro; táxi à noite no Centro Histórico já indicado.
+
+**Não confirmado:** preços do museu e das baleias não reconferidos hoje: o guia já dá data e manda confirmar.
+
+**Parecido ou fraco:** não.
+
+**Fonte da frase sobre febre amarela:** Nota Técnica 86/2026 do Ministério da Saúde (07/12/2026), que trata o Brasil inteiro como área de recomendação da vacina.
+
+---
+
+## jalapao-state-park (Brasil)
+**Resultado:** TROCAR GRAVE. O banho na Cachoeira da Velha não é permitido pela força da água e o guia só fala da praia calma ao lado. Também não diz que dunas e Serra do Espírito Santo só abrem com condutor credenciado e agendamento.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido: só desaconselha, salvo viagem essencial, rios do oeste do Amazonas (17/11/2026, válida em 23/12/2026). Região do guia: fora da área desaconselhada.
+
+### Troca 1 (GRAVE): banho proibido na queda
+- Onde: O que fazer, Cachoeira da Velha
+- pt, antigo: Ao lado, uma praia de rio permite banho em águas mais calmas.
+- pt, novo: Não é permitido entrar na água perto das quedas, por causa da força do rio. A cerca de 1 km fica a Prainha do Rio Novo, onde o banho é permitido, mas também há correnteza: fique na beira, no raso, e pergunte ao guia onde entrar.
+- en, antigo: Beside it, a river beach allows swimming in calmer water.
+- en, novo: You may not enter the water near the falls, because of the force of the river. About 1 km away is Prainha do Rio Novo, where swimming is allowed, but there is a current there too: stay by the edge, in the shallows, and ask your guide where to go in.
+- es, antigo: Al lado, una playa de río permite bañarse en aguas más tranquilas.
+- es, novo: No se permite entrar al agua cerca de los saltos, por la fuerza del río. A cerca de 1 km está la Prainha do Rio Novo, donde se permite el baño, pero también hay corriente: quédate en la orilla, donde haces pie, y pregunta al guía por dónde entrar.
+- fr, antigo: Juste à côté, une plage de rivière permet de se baigner dans des eaux plus calmes.
+- fr, novo: Il est interdit d’entrer dans l’eau près des chutes, à cause de la force de la rivière. À environ 1 km se trouve la Prainha do Rio Novo, où la baignade est autorisée, mais il y a aussi du courant : restez au bord, là où vous avez pied, et demandez au guide où entrer.
+- Fonte: Mala de Aventuras, https://www.maladeaventuras.com/pontos-turisticos-jalapao/, 11/03/2026; Viajar Correndo, https://viajarcorrendo.com.br/2017/07/cachoeira-da-velha-e-prainha-do-rio-novo.html, 2017. São guias de viagem: a página do Naturatins não abriu. Lidas em 24/12/2026
+
+### Troca 2 (GRAVE): dunas só com condutor e agendamento
+- Onde: O que fazer, Dunas do Jalapão
+- pt, antigo: (acrescentar depois de) Dunas de areia alaranjada, formadas pela erosão da Serra do Espírito Santo, que ficam vermelhas ao pôr do sol. Há uma área de caminhada controlada para proteger a areia.
+- pt, novo: Só se entra com guia ou condutor credenciado e agendamento feito antes, mesmo para quem vai no próprio carro. Entrada das 6h às 10h e das 14h às 17h30, com até 600 pessoas por dia (regras divulgadas em abril de 2026). Confirme com o Naturatins ou no centro de atendimento ao turista de Mateiros.
+- en, antigo: (acrescentar depois de) Dunes of orange sand, formed by the erosion of the Serra do Espírito Santo, that turn red at sunset. There is a controlled walking area to protect the sand.
+- en, novo: You can only enter with an accredited guide and a booking made in advance, even if you drive your own car. Entry from 6 to 10 am and from 2 to 5:30 pm, with up to 600 people a day (rules published in April 2026). Check with Naturatins, the state park agency, or at the tourist service centre in Mateiros.
+- es, antigo: (acrescentar depois de) Dunas de arena anaranjada, formadas por la erosión de la Serra do Espírito Santo, que se vuelven rojas al atardecer. Hay una zona de caminata controlada para proteger la arena.
+- es, novo: Solo se entra con guía acreditado y reserva previa, aunque vayas en tu propio coche. Entrada de 6 a 10 h y de 14 a 17:30 h, con hasta 600 personas por día (reglas publicadas en abril de 2026). Confirma con el Naturatins, el organismo del parque, o en el centro de atención al turista de Mateiros.
+- fr, antigo: (acrescentar depois de) Des dunes de sable orangé, nées de l’érosion de la serra do Espírito Santo, qui virent au rouge au coucher du soleil. Une zone de marche contrôlée protège le sable.
+- fr, novo: On n’entre qu’avec un guide agréé et une réservation faite à l’avance, même avec sa propre voiture. Entrée de 6 h à 10 h et de 14 h à 17 h 30, 600 personnes par jour au plus (règles publiées en avril 2026). Vérifiez auprès de Naturatins, l’organisme du parc, ou au centre d’accueil des touristes de Mateiros.
+- Fonte: Sou de Palmas, https://soudepalmas.com.br/tocantins/mais-de-109-mil-visitantes-vao-as-dunas-do-jalapao-no-feriado-de-tiradentes, 23/04/2026 (cita a Instrução Normativa 02/2024 do Naturatins), lida em 24/12/2026
+
+### Troca 3 (leve): horário e limite da serra
+- Onde: O que fazer, Serra do Espírito Santo
+- pt, antigo: (acrescentar depois de) Uma trilha de subida leva ao alto da serra que domina a paisagem, com vista para as dunas e o cerrado até o horizonte. Vale fazer ao amanhecer, antes do calor.
+- pt, novo: Também exige condutor credenciado e agendamento. Entrada das 5h às 9h e das 14h às 16h, até 250 pessoas por dia.
+- en, antigo: (acrescentar depois de) A climbing trail leads to the top of the range that dominates the landscape, with views over the dunes and the cerrado to the horizon. Go at dawn, before the heat.
+- en, novo: It also requires an accredited guide and a booking. Entry from 5 to 9 am and from 2 to 4 pm, up to 250 people a day.
+- es, antigo: (acrescentar depois de) Un sendero de subida lleva a lo alto de la sierra que domina el paisaje, con vistas a las dunas y al cerrado hasta el horizonte. Conviene hacerlo al amanecer, antes del calor.
+- es, novo: También exige guía acreditado y reserva. Entrada de 5 a 9 h y de 14 a 16 h, hasta 250 personas por día.
+- fr, antigo: (acrescentar depois de) Un sentier de montée mène au sommet de la serra qui domine le paysage, avec vue sur les dunes et le cerrado jusqu’à l’horizon. Mieux vaut le faire à l’aube, avant la chaleur.
+- fr, novo: Il faut aussi un guide agréé et une réservation. Entrée de 5 h à 9 h et de 14 h à 16 h, 250 personnes par jour au plus.
+- Fonte: Sou de Palmas, https://soudepalmas.com.br/tocantins/mais-de-109-mil-visitantes-vao-as-dunas-do-jalapao-no-feriado-de-tiradentes, 23/04/2026 (cita a Instrução Normativa 02/2024 do Naturatins), lida em 24/12/2026
+
+### Troca 4 (leve): o que fazer com picada de cobra
+- Onde: Segurança
+- pt, antigo: (acrescentar depois de) Cobras e escorpiões vivem no cerrado. Use bota nas trilhas e olhe onde pisa e onde põe a mão.
+- pt, novo: Picada de cobra: mantenha a pessoa parada e tire anéis e sapato apertado antes de inchar. Não amarre, não corte e não chupe o local. Ligue 192 ou 193 e vá logo a um hospital com soro. Antes da viagem, veja no site do Ministério da Saúde qual é o hospital de referência mais perto.
+- en, antigo: (acrescentar depois de) Snakes and scorpions live in the cerrado. Wear boots on trails and watch where you step and where you put your hands.
+- en, novo: Snakebite: keep the person still and take off rings and tight shoes before the swelling starts. Do not tie, cut or suck the bite. Call 192 or 193 and get to a hospital with antivenom fast. Before the trip, look up the nearest reference hospital on the Brazilian Ministry of Health website.
+- es, antigo: (acrescentar depois de) En el cerrado viven serpientes y escorpiones. Use botas en los senderos y fíjese dónde pisa y dónde pone la mano.
+- es, novo: Mordedura de serpiente: mantén a la persona quieta y quítale anillos y calzado apretado antes de que se hinche. No ates, no cortes ni chupes la herida. Llama al 192 o al 193 y ve enseguida a un hospital con suero. Antes del viaje, busca en la web del Ministerio de Salud de Brasil el hospital de referencia más cercano.
+- fr, antigo: (acrescentar depois de) Serpents et scorpions vivent dans le cerrado. Portez des chaussures montantes sur les sentiers et regardez où vous mettez les pieds et les mains.
+- fr, novo: Morsure de serpent : gardez la personne immobile et retirez bagues et chaussures serrées avant que cela n’enfle. Ne posez pas de garrot, n’incisez pas et n’aspirez pas la plaie. Appelez le 192 ou le 193 et allez vite dans un hôpital qui a du sérum. Avant le voyage, cherchez l’hôpital de référence le plus proche sur le site du ministère de la Santé du Brésil.
+- Fonte: Secretaria da Saúde do Paraná, https://www.saude.pr.gov.br/Pagina/Acidentes-por-animais-peconhentos, sem data; lista de hospitais com soro por estado: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia/hospitais-de-referencia-para-atendimento, 24/07/2026. Lidas em 24/12/2026
+
+### Troca 5 (leve): avisos oficiais, visto, vacina e telefones (bloco comum do Brasil)
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Os hospitais mais equipados ficam em Palmas. Leve kit de primeiros socorros e seguro-viagem que cubra remoção.
+- pt, novo: Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). Pedem para não ir a favelas nem a menos de 160 km de boa parte das fronteiras terrestres. O Reino Unido só desaconselha viagens não essenciais a alguns rios do oeste do Amazonas (23 de dezembro de 2026). Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar, desde 10 de abril de 2025. Britânicos e espanhóis não precisam para turismo de até 90 dias. Outros países: veja com o consulado do Brasil. Febre amarela: o Brasil não exige a vacina da maioria dos visitantes, mas o Ministério da Saúde a recomenda no país inteiro. Tome pelo menos 10 dias antes. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Leia o aviso do seu governo antes de ir.
+- en, antigo: (acrescentar depois de) The best-equipped hospitals are in Palmas. Carry a first-aid kit and travel insurance that covers evacuation.
+- en, novo: Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). It says not to go to favelas or within 160 km of most of the land borders. The United Kingdom only advises against non-essential travel on some rivers in western Amazonas (23 December 2026). Visa: holders of United States, Canadian or Australian passports have needed an e-Visa before boarding since 10 April 2025. British and Spanish visitors do not need one for tourism of up to 90 days. Other countries: check with the Brazilian consulate. Yellow fever: Brazil does not require the vaccine from most visitors, but the Ministry of Health recommends it for the whole country. Have it at least 10 days before. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Read your government’s advice before you go.
+- es, antigo: (acrescentar depois de) Los hospitales mejor equipados están en Palmas. Lleve un botiquín de primeros auxilios y un seguro de viaje que cubra evacuación.
+- es, novo: Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). Pide no ir a favelas ni a menos de 160 km de buena parte de las fronteras terrestres. El Reino Unido solo desaconseja los viajes no esenciales a algunos ríos del oeste de Amazonas (23 de diciembre de 2026). Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar, desde el 10 de abril de 2025. Británicos y españoles no lo necesitan para turismo de hasta 90 días. Otros países: consulta con el consulado de Brasil. Fiebre amarilla: Brasil no exige la vacuna a la mayoría de los visitantes, pero el Ministerio de Salud la recomienda en todo el país. Póntela al menos 10 días antes. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Lee el aviso de tu gobierno antes de ir.
+- fr, antigo: (acrescentar depois de) Les hôpitaux les mieux équipés sont à Palmas. Emportez une trousse de premiers secours et une assurance voyage qui couvre l’évacuation.
+- fr, novo: Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Ils demandent de ne pas aller dans les favelas ni à moins de 160 km d’une bonne partie des frontières terrestres. Le Royaume-Uni déconseille seulement les voyages non essentiels sur certains fleuves de l’ouest de l’Amazonas (23 décembre 2026). Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer, depuis le 10 avril 2025. Britanniques et Espagnols n’en ont pas besoin pour un séjour touristique de 90 jours au plus. Autres pays : voyez avec le consulat du Brésil. Fièvre jaune : le Brésil n’exige pas le vaccin de la plupart des visiteurs, mais le ministère de la Santé le recommande dans tout le pays. Faites-le au moins 10 jours avant. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Lisez l’avis de votre gouvernement avant de partir.
+- Fonte: bloco comum /home/claude/l11/bloco-brasil.md (EUA: https://travel.state.gov/en/international-travel/travel-advisories/brazil.html, 31/08/2026; Reino Unido: https://www.gov.uk/foreign-travel-advice/brazil, atualizada em 17/11/2026, válida em 23/12/2026), lidas em 24/12/2026
+
+**Conferido e certo:** taxa de R$ 30 por 8 dias desde 01/05/2026, isentos até 10 e acima de 65 anos (Melhores Destinos, 10/04/2026); só 4x4; atoleiros na chuva; hospitais em Palmas; seguro com remoção.
+
+**Não confirmado:** condutor obrigatório também na Cachoeira da Velha: a regra de 2021 dizia que sim, a notícia de 2026 só cita dunas e serra. Estado das estradas em dezembro de 2026: não achei boletim. Preço dos fervedouros: só guia de viagem.
+
+**Parecido ou fraco:** não.
+
+**Fonte da frase sobre febre amarela:** Nota Técnica 86/2026 do Ministério da Saúde (07/12/2026), que trata o Brasil inteiro como área de recomendação da vacina.
+
+---
+
+## pantanal-matogrossense-national-park (Brasil)
+**Resultado:** TROCAR GRAVE. O guia oferece dormir em acampamento na beira do rio, dentro do país das onças. Um homem foi morto por onça dormindo em barraca na beira do Rio Paraguai em 2008.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro), com "não viaje" a menos de 160 km da fronteira com Bolívia e Paraguai, mas exceção escrita para os parques nacionais do Pantanal; Reino Unido: não desaconselha a região (17/11/2026, válida em 23/12/2026). Região do guia: na faixa de fronteira, dentro da exceção.
+
+### Troca 1 (GRAVE): não dormir em barraca
+- Onde: Roteiros, Para aventureiros
+- pt, antigo: dormir em barco ou acampamento, sem sinal de celular e longe de qualquer socorro.
+- pt, novo: dormir no barco, sem sinal de celular e longe de qualquer socorro. Não acampe na margem: em 2008, uma onça matou um homem que dormia numa barraca na beira do Rio Paraguai, em Mato Grosso. O ICMBio orienta contratar barco-hotel em Corumbá ou ficar em hotel em Porto Jofre.
+- en, antigo: sleep on a boat or in camp, with no cell signal and far from any help.
+- en, novo: sleep on the boat, with no cell signal and far from any help. Do not camp on the bank: in 2008 a jaguar killed a man sleeping in a tent beside the Paraguay River, in Mato Grosso. ICMBio advises hiring a boat-hotel in Corumbá or staying at a hotel in Porto Jofre.
+- es, antigo: dormir en un bote o en un campamento, sin señal de celular y lejos de cualquier auxilio.
+- es, novo: dormir en el barco, sin señal de celular y lejos de cualquier auxilio. No acampes en la orilla: en 2008, un jaguar mató a un hombre que dormía en una tienda junto al río Paraguay, en Mato Grosso. El ICMBio aconseja contratar un barco-hotel en Corumbá o alojarse en un hotel en Porto Jofre.
+- fr, antigo: dormir sur un bateau ou en camp, sans réseau mobile et loin de tout secours.
+- fr, novo: dormir sur le bateau, sans réseau mobile et loin de tout secours. Ne campez pas sur la rive : en 2008, un jaguar a tué un homme qui dormait sous une tente au bord du Paraguay, dans le Mato Grosso. L’ICMBio conseille de louer un bateau-hôtel à Corumbá ou de loger à l’hôtel à Porto Jofre.
+- Fonte: Correio do Estado, https://correiodoestado.com.br/cidades/pantanal-nao-tinha-ataque-fatal-de-onca-pintada-ha-17-anos/447094/, abril de 2025; ICMBio, https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/unidade-de-conservacao/unidades-de-biomas/pantanal/lista-de-ucs/parna-do-pantanal-mato-grossense/informacoes-sobre-visitacao-2013-parna-do-pantanal-matogrossense, sem data. Lidas em 24/12/2026
+
+### Troca 2 (leve): quantos ataques e por que não alimentar
+- Onde: Dicas de segurança, Onças
+- pt, antigo: (acrescentar depois de) Fique sempre no barco ou no carro e mantenha distância. Não aceite passeios que oferecem comida aos animais. Quando vários barcos encontram uma onça, respeite a fila e o tempo de observação.
+- pt, novo: Ataques são raros: um estudo de dezembro de 2026 confirmou dez no Pantanal entre 2002 e 2025, dois deles com morte. Em sete havia algo que aproxima onça e gente, como carcaça, cachorro, filhote ou comida oferecida. A pé, só com guia local, e nunca sozinho à noite fora da pousada.
+- en, antigo: (acrescentar depois de) Always stay in the boat or the car and keep your distance. Do not accept tours that feed the animals. When several boats find a jaguar, respect the queue and the viewing time.
+- en, novo: Attacks are rare: a December 2026 study confirmed ten in the Pantanal between 2002 and 2025, two of them fatal. In seven there was something that brings jaguars and people together, such as a carcass, a dog, cubs or food left out. On foot, go only with a local guide, and never alone outside the lodge at night.
+- es, antigo: (acrescentar depois de) Quédate siempre en el bote o en el auto y mantén la distancia. No aceptes paseos que dan de comer a los animales. Cuando varios botes encuentran un jaguar, respeta el turno y el tiempo de observación.
+- es, novo: Los ataques son raros: un estudio de diciembre de 2026 confirmó diez en el Pantanal entre 2002 y 2025, dos de ellos mortales. En siete había algo que acerca al jaguar y a la gente, como un cadáver, un perro, crías o comida ofrecida. A pie, solo con guía local, y nunca solo de noche fuera de la posada.
+- fr, antigo: (acrescentar depois de) Restez toujours dans le bateau ou dans la voiture et gardez vos distances. N’acceptez pas les sorties qui nourrissent les animaux. Quand plusieurs bateaux trouvent un jaguar, respectez la file et le temps d’observation.
+- fr, novo: Les attaques sont rares : une étude de décembre 2026 en a confirmé dix dans le Pantanal entre 2002 et 2025, dont deux mortelles. Dans sept cas, quelque chose rapprochait jaguars et humains : carcasse, chien, petits ou nourriture offerte. À pied, seulement avec un guide local, et jamais seul la nuit hors de la pousada.
+- Fonte: Midiamax sobre estudo em Conservation Science and Practice (07/12/2026), https://midiamax.com.br/cotidiano/2026/apos-morte-caseiro-ms-estudo-identifica-10-ataques-oncas-pintadas-pessoas-pantanal/, lida em 24/12/2026
+
+### Troca 3 (leve): estrada de dezembro em diante
+- Onde: Melhor época, Novembro a março
+- pt, antigo: (acrescentar depois de) Chuva, calor e cheia. Muitos trechos só se percorrem de barco e a Transpantaneira pede carro 4x4. É a época das paisagens alagadas e da reprodução de muitas aves.
+- pt, novo: O ICMBio avisa que, a partir de dezembro, a estrada fica quase intransitável e é difícil chegar a Porto Jofre. Ligue para a pousada no dia e não siga se houver água cobrindo a pista ou a ponte.
+- en, antigo: (acrescentar depois de) Rain, heat and floods. Many areas can only be reached by boat, and the Transpantaneira calls for a 4x4. It is the season of flooded landscapes and of breeding for many birds.
+- en, novo: ICMBio warns that from December the road becomes almost impassable and it is hard to reach Porto Jofre. Call your lodge on the day and do not go on if water covers the road or a bridge.
+- es, antigo: (acrescentar depois de) Lluvia, calor y crecida. Muchos tramos solo se recorren en bote y la Transpantaneira exige un 4x4. Es la época de los paisajes inundados y de la reproducción de muchas aves.
+- es, novo: El ICMBio avisa de que, desde diciembre, la carretera queda casi intransitable y es difícil llegar a Porto Jofre. Llama a la posada ese mismo día y no sigas si el agua cubre la pista o el puente.
+- fr, antigo: (acrescentar depois de) Pluie, chaleur et crue. De nombreux secteurs ne se parcourent qu’en bateau et la Transpantaneira exige un 4x4. C’est la saison des paysages inondés et de la reproduction de nombreux oiseaux.
+- fr, novo: L’ICMBio prévient qu’à partir de décembre la route devient presque impraticable et qu’il est difficile de rejoindre Porto Jofre. Appelez la pousada le jour même et ne continuez pas si l’eau couvre la piste ou un pont.
+- Fonte: ICMBio, mesma página da troca 1, sem data, lida em 24/12/2026. Não achei boletim de dezembro de 2026 da estrada
+
+### Troca 4 (leve): avisos oficiais, visto, vacina e telefones (bloco comum do Brasil)
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) De agosto a outubro o risco de incêndio é alto. Não faça fogueiras, não jogue bitucas e avise a pousada se vir fumaça.
+- pt, novo: Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). Pedem para não ir a favelas nem a menos de 160 km de boa parte das fronteiras terrestres. O Reino Unido só desaconselha viagens não essenciais a alguns rios do oeste do Amazonas (23 de dezembro de 2026). Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar, desde 10 de abril de 2025. Britânicos e espanhóis não precisam para turismo de até 90 dias. Outros países: veja com o consulado do Brasil. Febre amarela: o Brasil não exige a vacina da maioria dos visitantes, mas o Ministério da Saúde a recomenda no país inteiro. Tome pelo menos 10 dias antes. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Leia o aviso do seu governo antes de ir. Para o Pantanal, o aviso americano abre exceção: os parques nacionais da região ficam fora da regra dos 160 km.
+- en, antigo: (acrescentar depois de) From August to October the fire risk is high. Do not light campfires or throw away cigarette butts, and tell your lodge if you see smoke.
+- en, novo: Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). It says not to go to favelas or within 160 km of most of the land borders. The United Kingdom only advises against non-essential travel on some rivers in western Amazonas (23 December 2026). Visa: holders of United States, Canadian or Australian passports have needed an e-Visa before boarding since 10 April 2025. British and Spanish visitors do not need one for tourism of up to 90 days. Other countries: check with the Brazilian consulate. Yellow fever: Brazil does not require the vaccine from most visitors, but the Ministry of Health recommends it for the whole country. Have it at least 10 days before. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Read your government’s advice before you go. For the Pantanal, the US advice makes an exception: the national parks there are outside the 160 km rule.
+- es, antigo: (acrescentar depois de) De agosto a octubre el riesgo de incendio es alto. No hagas fogatas, no tires colillas y avisa a la posada si ves humo.
+- es, novo: Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). Pide no ir a favelas ni a menos de 160 km de buena parte de las fronteras terrestres. El Reino Unido solo desaconseja los viajes no esenciales a algunos ríos del oeste de Amazonas (23 de diciembre de 2026). Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar, desde el 10 de abril de 2025. Británicos y españoles no lo necesitan para turismo de hasta 90 días. Otros países: consulta con el consulado de Brasil. Fiebre amarilla: Brasil no exige la vacuna a la mayoría de los visitantes, pero el Ministerio de Salud la recomienda en todo el país. Póntela al menos 10 días antes. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Lee el aviso de tu gobierno antes de ir. Para el Pantanal, el aviso de Estados Unidos hace una excepción: los parques nacionales de la zona quedan fuera de la regla de los 160 km.
+- fr, antigo: (acrescentar depois de) D’août à octobre, le risque d’incendie est élevé. Ne faites pas de feu, ne jetez pas de mégots et prévenez la pousada si vous voyez de la fumée.
+- fr, novo: Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Ils demandent de ne pas aller dans les favelas ni à moins de 160 km d’une bonne partie des frontières terrestres. Le Royaume-Uni déconseille seulement les voyages non essentiels sur certains fleuves de l’ouest de l’Amazonas (23 décembre 2026). Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer, depuis le 10 avril 2025. Britanniques et Espagnols n’en ont pas besoin pour un séjour touristique de 90 jours au plus. Autres pays : voyez avec le consulat du Brésil. Fièvre jaune : le Brésil n’exige pas le vaccin de la plupart des visiteurs, mais le ministère de la Santé le recommande dans tout le pays. Faites-le au moins 10 jours avant. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Lisez l’avis de votre gouvernement avant de partir. Pour le Pantanal, l’avis américain fait une exception : les parcs nationaux de la région échappent à la règle des 160 km.
+- Fonte: bloco comum /home/claude/l11/bloco-brasil.md (EUA: https://travel.state.gov/en/international-travel/travel-advisories/brazil.html, 31/08/2026; Reino Unido: https://www.gov.uk/foreign-travel-advice/brazil, atualizada em 17/11/2026, válida em 23/12/2026), lidas em 24/12/2026
+
+**Conferido e certo:** sem ingresso, só com autorização prévia, só por rio, 150 km de Porto Jofre e 230 km de Corumbá, sem hospedagem (ICMBio). Arraia, jacaré e piranha já citados; fogo, combustível e mosquito já citados.
+
+**Não confirmado:** a exceção americana fala em parques nacionais do Pantanal; Porto Jofre e o Encontro das Águas (parque estadual) não são citados: quem tem seguro ou regra de empresa deve perguntar antes. Distância mínima até a onça: a página do governo de Mato Grosso não abriu; o texto manda respeitar o condutor. O ICMBio põe a melhor época de maio a setembro; o guia diz julho a outubro para onças, o que bate com os operadores. E-mail do parque na página do ICMBio: parnapantanal@gmail.com.
+
+**Parecido ou fraco:** não.
+
+**Fonte da frase sobre febre amarela:** Nota Técnica 86/2026 do Ministério da Saúde (07/12/2026), que trata o Brasil inteiro como área de recomendação da vacina.
+
+---
+
+## marajo-island (Brasil)
+**Resultado:** TROCAR GRAVE. O guia manda às praias na seca e não fala de arraia: os Bombeiros contaram mais de 120 acidentes com animais aquáticos no Marajó de junho a outubro de 2022, a maioria com arraia.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido: só desaconselha, salvo viagem essencial, rios do oeste do Amazonas (17/11/2026, válida em 23/12/2026). Região do guia: fora da área desaconselhada. Fica longe da fronteira.
+
+### Troca 1 (GRAVE): arraia: evitar e tratar
+- Onde: Segurança
+- pt, antigo: (acrescentar depois de) Não entre na água durante a pororoca sem guia experiente.
+- pt, novo: Arraia: é comum nas praias de Soure e Salvaterra. Ande arrastando os pés na água, para ela fugir antes de você pisar. De junho a outubro de 2022, os Bombeiros contaram mais de 120 acidentes com animais aquáticos no Marajó, a maioria com arraia. Se levar ferroada, saia da água, lave a ferida e use água quente, sem queimar, para aliviar a dor. Vá logo a um posto de saúde: não existe soro e pode ficar pedaço do ferrão. Com vômito, falta de ar ou ferroada no peito ou na barriga, ligue 192 ou 193.
+- en, antigo: (acrescentar depois de) Do not go into the water during the pororoca without an experienced guide.
+- en, novo: Stingrays are common on the beaches of Soure and Salvaterra. Shuffle your feet in the water so they swim off before you step on one. From June to October 2022 firefighters counted more than 120 accidents with aquatic animals on Marajó, most of them with stingrays. If you are stung, leave the water, wash the wound and use hot water, not scalding, to ease the pain. Go to a health post at once: there is no antivenom and a piece of the barb may be left inside. With vomiting, trouble breathing or a sting to the chest or belly, call 192 or 193.
+- es, antigo: (acrescentar depois de) No entre al agua durante la pororoca sin un guía experimentado.
+- es, novo: Raya: es común en las playas de Soure y Salvaterra. Camina arrastrando los pies en el agua, para que se vaya antes de que la pises. De junio a octubre de 2022, los bomberos contaron más de 120 accidentes con animales acuáticos en Marajó, la mayoría con rayas. Si te pica, sal del agua, lava la herida y usa agua caliente, sin quemarte, para aliviar el dolor. Ve enseguida a un centro de salud: no hay suero y puede quedar un trozo del aguijón. Con vómitos, falta de aire o picadura en el pecho o el vientre, llama al 192 o al 193.
+- fr, antigo: (acrescentar depois de) N’entrez pas dans l’eau pendant la pororoca sans guide expérimenté.
+- fr, novo: Raies : elles sont fréquentes sur les plages de Soure et de Salvaterra. Avancez dans l’eau en traînant les pieds, pour qu’elles partent avant que vous ne marchiez dessus. De juin à octobre 2022, les pompiers ont compté plus de 120 accidents avec des animaux aquatiques à Marajó, la plupart avec des raies. En cas de piqûre, sortez de l’eau, lavez la plaie et utilisez de l’eau chaude, sans vous brûler, pour calmer la douleur. Allez vite dans un centre de santé : il n’existe pas de sérum et un morceau de l’aiguillon peut rester dans la plaie. En cas de vomissements, de gêne respiratoire ou de piqûre à la poitrine ou au ventre, appelez le 192 ou le 193.
+- Fonte: Diário do Pará com o Corpo de Bombeiros, https://diariodopara.com.br/para/bombeiros-alertam-sobre-acidentes-com-animais-aquaticos-para-registrou-170-casos (09/06/2023) e https://diariodopara.com.br/para/olho-vivo-na-hora-de-aproveitar-a-praia/ (13/07/2023); primeiros cuidados: Secretaria da Saúde de Goiás, https://goias.gov.br/saude/peixes-peconhentos/, sem data; Portal Amazônia, https://portalamazonia.com/saude/ferroada-de-arraia-o-que-fazer/. Lidas em 24/12/2026. O manual MSD diz que a eficácia da água quente não está provada: o texto só promete aliviar a dor
+
+### Troca 2 (leve): como se chega de verdade
+- Onde: Como chegar, De balsa
+- pt, antigo: Soure tem ligação por balsa com Belém.
+- pt, novo: Sem carro, há lancha de Belém direto a Soure, em cerca de 2 horas. Com carro, a balsa sai de Icoaraci, em Belém, e chega ao porto de Camará, em Salvaterra, em cerca de 2h30; de lá, siga por estrada e tome outra balsa até Soure. Em agosto de 2026 não havia lancha direta de Belém a Soure aos domingos. Confirme dia e hora com a empresa. Só embarque em barco autorizado e com colete para todos.
+- en, antigo: Soure has a ferry link with Belém.
+- en, novo: Without a car, there is a fast boat from Belém straight to Soure, about 2 hours. With a car, the ferry leaves from Icoaraci, in Belém, and reaches Camará port, in Salvaterra, in about 2.5 hours; from there go by road and take another ferry to Soure. In August 2026 there was no direct boat from Belém to Soure on Sundays. Check day and time with the company. Only board an authorised boat with a life jacket for everyone.
+- es, antigo: Soure tiene conexión en ferry con Belém.
+- es, novo: Sin coche, hay lancha de Belém directa a Soure, en unas 2 horas. Con coche, el ferry sale de Icoaraci, en Belém, y llega al puerto de Camará, en Salvaterra, en unas 2 h 30; desde allí sigue por carretera y toma otro ferry hasta Soure. En agosto de 2026 no había lancha directa de Belém a Soure los domingos. Confirma día y hora con la empresa. Sube solo a un barco autorizado y con chaleco para todos.
+- fr, antigo: Soure est reliée à Belém par bac.
+- fr, novo: Sans voiture, une vedette relie directement Belém à Soure en 2 heures environ. Avec une voiture, le bac part d’Icoaraci, à Belém, et arrive au port de Camará, à Salvaterra, en 2 h 30 environ ; de là, continuez par la route et prenez un autre bac jusqu’à Soure. En août 2026, il n’y avait pas de vedette directe de Belém à Soure le dimanche. Vérifiez le jour et l’heure auprès de la compagnie. Ne montez que sur un bateau autorisé, avec un gilet de sauvetage pour chacun.
+- Fonte: Pousada Solar Encanto do Marajó, https://solarencantodomarajo.com.br/como-chegar-marajo/, 13/08/2026; O Liberal, https://www.oliberal.com/para/marajo-guia-de-viagem-para-curtir-soure-no-fim-de-semana-1.987345, 04/07/2025. Lidas em 24/12/2026. São guia e jornal: não achei quadro oficial de horários
+
+### Troca 3 (leve): malária no oeste da ilha
+- Onde: Segurança
+- pt, antigo: (acrescentar depois de) O sol do Equador é forte. Use protetor solar e chapéu e beba água.
+- pt, novo: Malária: em 2024 houve casos em Anajás, Chaves, Afuá, Breves e Portel, no Marajó. Soure e Salvaterra não estavam na lista de risco do Ministério da Saúde. Se for ao oeste, use repelente, manga comprida e mosquiteiro. Se tiver febre até semanas depois, procure um posto e diga onde esteve.
+- en, antigo: (acrescentar depois de) The equatorial sun is strong. Wear sunscreen and a hat and drink water.
+- en, novo: Malaria: in 2024 there were cases in Anajás, Chaves, Afuá, Breves and Portel, on Marajó. Soure and Salvaterra were not on the Ministry of Health risk list. If you go west, use repellent, long sleeves and a mosquito net. If you get a fever, even weeks later, see a doctor and say where you have been.
+- es, antigo: (acrescentar depois de) El sol ecuatorial es fuerte. Use protector solar y sombrero y beba agua.
+- es, novo: Malaria: en 2024 hubo casos en Anajás, Chaves, Afuá, Breves y Portel, en Marajó. Soure y Salvaterra no estaban en la lista de riesgo del Ministerio de Salud. Si vas al oeste, usa repelente, manga larga y mosquitero. Si tienes fiebre, incluso semanas después, ve al médico y di dónde estuviste.
+- fr, antigo: (acrescentar depois de) Le soleil équatorial est fort. Portez crème solaire et chapeau et buvez de l’eau.
+- fr, novo: Paludisme : en 2024, des cas ont été signalés à Anajás, Chaves, Afuá, Breves et Portel, sur Marajó. Soure et Salvaterra ne figuraient pas sur la liste à risque du ministère de la Santé. Si vous allez à l’ouest, utilisez répulsif, manches longues et moustiquaire. En cas de fièvre, même des semaines plus tard, consultez et dites où vous êtes allé.
+- Fonte: Ministério da Saúde, https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/malaria/situacao-epidemiologica-da-malaria/indicadores/lista-de-municipios-pertencentes-as-areas-de-risco-04-11-2024, 04/11/2024, lida em 24/12/2026
+
+### Troca 4 (leve): avisos oficiais, visto, vacina e telefones (bloco comum do Brasil)
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Não entre na água durante a pororoca sem guia experiente.
+- pt, novo: Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). Pedem para não ir a favelas nem a menos de 160 km de boa parte das fronteiras terrestres. O Reino Unido só desaconselha viagens não essenciais a alguns rios do oeste do Amazonas (23 de dezembro de 2026). Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar, desde 10 de abril de 2025. Britânicos e espanhóis não precisam para turismo de até 90 dias. Outros países: veja com o consulado do Brasil. Febre amarela: o Brasil não exige a vacina da maioria dos visitantes, mas o Ministério da Saúde a recomenda no país inteiro. Tome pelo menos 10 dias antes. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Leia o aviso do seu governo antes de ir.
+- en, antigo: (acrescentar depois de) Do not go into the water during the pororoca without an experienced guide.
+- en, novo: Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). It says not to go to favelas or within 160 km of most of the land borders. The United Kingdom only advises against non-essential travel on some rivers in western Amazonas (23 December 2026). Visa: holders of United States, Canadian or Australian passports have needed an e-Visa before boarding since 10 April 2025. British and Spanish visitors do not need one for tourism of up to 90 days. Other countries: check with the Brazilian consulate. Yellow fever: Brazil does not require the vaccine from most visitors, but the Ministry of Health recommends it for the whole country. Have it at least 10 days before. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Read your government’s advice before you go.
+- es, antigo: (acrescentar depois de) No entre al agua durante la pororoca sin un guía experimentado.
+- es, novo: Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). Pide no ir a favelas ni a menos de 160 km de buena parte de las fronteras terrestres. El Reino Unido solo desaconseja los viajes no esenciales a algunos ríos del oeste de Amazonas (23 de diciembre de 2026). Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar, desde el 10 de abril de 2025. Británicos y españoles no lo necesitan para turismo de hasta 90 días. Otros países: consulta con el consulado de Brasil. Fiebre amarilla: Brasil no exige la vacuna a la mayoría de los visitantes, pero el Ministerio de Salud la recomienda en todo el país. Póntela al menos 10 días antes. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Lee el aviso de tu gobierno antes de ir.
+- fr, antigo: (acrescentar depois de) N’entrez pas dans l’eau pendant la pororoca sans guide expérimenté.
+- fr, novo: Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Ils demandent de ne pas aller dans les favelas ni à moins de 160 km d’une bonne partie des frontières terrestres. Le Royaume-Uni déconseille seulement les voyages non essentiels sur certains fleuves de l’ouest de l’Amazonas (23 décembre 2026). Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer, depuis le 10 avril 2025. Britanniques et Espagnols n’en ont pas besoin pour un séjour touristique de 90 jours au plus. Autres pays : voyez avec le consulat du Brésil. Fièvre jaune : le Brésil n’exige pas le vaccin de la plupart des visiteurs, mais le ministère de la Santé le recommande dans tout le pays. Faites-le au moins 10 jours avant. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Lisez l’avis de votre gouvernement avant de partir.
+- Fonte: bloco comum /home/claude/l11/bloco-brasil.md (EUA: https://travel.state.gov/en/international-travel/travel-advisories/brazil.html, 31/08/2026; Reino Unido: https://www.gov.uk/foreign-travel-advice/brazil, atualizada em 17/11/2026, válida em 23/12/2026), lidas em 24/12/2026
+
+**Conferido e certo:** chuva de dezembro a maio; búfalos; pororoca só com guia; manda confirmar nos canais oficiais.
+
+**Não confirmado:** pororoca de até 4 m no Marajó: só Wikipedia, sem data nem local; diga "segundo a Wikipedia" ou tire a altura. Roubo a barcos no rio: a imprensa do Pará fala em queda de 55%, mas não abri os números; não pus no texto.
+
+**Parecido ou fraco:** FRACO. As fontes são Wikipedia e sites escolares. Não descreve nenhuma praia, passeio, hospedagem ou preço. Merece ser refeito.
+
+**Fonte da frase sobre febre amarela:** Nota Técnica 86/2026 do Ministério da Saúde (07/12/2026), que trata o Brasil inteiro como área de recomendação da vacina.
+
+---
+
+## serra-da-canastra-national-park (Brasil)
+**Resultado:** TROCAR GRAVE. O parque fechou a trilha entre as partes alta e baixa da Casca d’Anta e o Poço Profundo, por risco geológico. O guia não diz nada.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido: só desaconselha, salvo viagem essencial, rios do oeste do Amazonas (17/11/2026, válida em 23/12/2026). Região do guia: fora da área desaconselhada.
+
+### Troca 1 (GRAVE): trilha e poço fechados
+- Onde: O que fazer, Casca d’Anta, parte alta
+- pt, antigo: (acrescentar depois de) No chapadão, um mirante mostra a água saindo da borda da serra. Fica a cerca de 7 km de estrada ruim, que pede 4x4 com chuva.
+- pt, novo: Fechados em dezembro de 2026: a trilha que liga a parte alta à parte baixa, por segurança; o Poço Profundo, abaixo da primeira queda da parte alta, sem prazo, por risco geológico; e a Cachoeira Grinaldinha. Não passe das barreiras. Para ver as duas partes, vá de carro.
+- en, antigo: (acrescentar depois de) On the plateau, a viewpoint shows the water leaving the edge of the range. It is about 7 km along a rough road that needs 4x4 when wet.
+- en, novo: Closed in December 2026: the trail linking the upper and lower parts, for safety; Poço Profundo, below the first upper fall, with no reopening date, because of geological risk; and Grinaldinha waterfall. Do not cross the barriers. To see both parts, go by car.
+- es, antigo: (acrescentar depois de) En la meseta, un mirador muestra el agua saliendo del borde de la sierra. Está a unos 7 km de camino malo, que exige 4x4 con lluvia.
+- es, novo: Cerrados en diciembre de 2026: el sendero que une la parte alta con la baja, por seguridad; el Poço Profundo, debajo del primer salto de la parte alta, sin plazo, por riesgo geológico; y la cascada Grinaldinha. No cruces las barreras. Para ver las dos partes, ve en coche.
+- fr, antigo: (acrescentar depois de) Sur le plateau, un belvédère montre l’eau qui quitte le rebord de la serra. Il est à environ 7 km d’une mauvaise piste, en 4x4 s’il pleut.
+- fr, novo: Fermés en décembre 2026 : le sentier qui relie la partie haute à la partie basse, par sécurité ; le Poço Profundo, sous la première chute de la partie haute, sans date de réouverture, pour risque géologique ; et la cascade Grinaldinha. Ne franchissez pas les barrières. Pour voir les deux parties, allez-y en voiture.
+- Fonte: O Tempo, com o Protocolo de Visitação do parque, https://www.otempo.com.br/turismo/2026/11/25/vai-a-serra-da-canastra-no-verao-veja-o-que-saber-antes-de-visitar-o-parque, 25/11/2026; Diário do Comércio, https://diariodocomercio.com.br/variedades/chuva-cautela-cachoeiras-minas/, 03/12/2026. Lidas em 24/12/2026
+
+### Troca 2 (leve): última entrada e documento
+- Onde: Custos
+- pt, antigo: Ele abre todos os dias, das 8h às 18h; na portaria da Casca d’Anta, parte baixa, a entrada vai só até as 16h.
+- pt, novo: Ele abre todos os dias, das 8h às 18h, mas a entrada nas quatro portarias vai só até as 16h. Leve documento com foto e CPF, ou passaporte: é obrigatório. O Complexo Paraíso, em Delfinópolis, cobra à parte.
+- en, antigo: It opens every day, 8 am to 6 pm; at the lower Casca d’Anta gate, entry is only until 4 pm.
+- en, novo: It opens every day, 8 am to 6 pm, but entry at all four gates is only until 4 pm. Bring photo ID and CPF number, or a passport: it is compulsory. Complexo Paraíso, in Delfinópolis, charges its own fee.
+- es, antigo: Abre todos los días, de 8 a 18 h; en la portería de la Casca d’Anta, parte baja, se entra solo hasta las 16 h.
+- es, novo: Abre todos los días, de 8 a 18 h, pero en las cuatro porterías se entra solo hasta las 16 h. Lleva documento con foto y CPF, o pasaporte: es obligatorio. El Complexo Paraíso, en Delfinópolis, cobra aparte.
+- fr, antigo: Il ouvre tous les jours, de 8 h à 18 h ; à l’entrée de la Casca d’Anta, partie basse, on entre seulement jusqu’à 16 h.
+- fr, novo: Il ouvre tous les jours, de 8 h à 18 h, mais on n’entre aux quatre postes que jusqu’à 16 h. Apportez une pièce d’identité avec photo et le CPF, ou un passeport : c’est obligatoire. Le Complexo Paraíso, à Delfinópolis, a son propre tarif.
+- Fonte: O Tempo, com o Protocolo de Visitação do parque, https://www.otempo.com.br/turismo/2026/11/25/vai-a-serra-da-canastra-no-verao-veja-o-que-saber-antes-de-visitar-o-parque, 25/11/2026; Diário do Comércio, https://diariodocomercio.com.br/variedades/chuva-cautela-cachoeiras-minas/, 03/12/2026. Lidas em 24/12/2026
+
+### Troca 3 (leve): cabeça d’água e ponte coberta
+- Onde: Segurança
+- pt, antigo: (acrescentar depois de) Não fique em poços e leitos de rio com chuva na serra: as cabeças-d’água chegam sem aviso.
+- pt, novo: A água pode subir com sol onde você está, porque a chuva caiu longe, na cabeceira. Se o rio subir ou ganhar força, saia na hora para um lugar alto. Não cruze ponte com água passando por cima. Emergência: 193.
+- en, antigo: (acrescentar depois de) Do not stay in pools or riverbeds when it rains on the range: flash floods arrive without warning.
+- en, novo: The water can rise while the sun shines where you are, because the rain fell far away, upstream. If the river rises or speeds up, get out at once to high ground. Do not cross a bridge with water running over it. Emergency: 193.
+- es, antigo: (acrescentar depois de) No se quede en pozas ni cauces de río si llueve en la sierra: las crecidas llegan sin aviso.
+- es, novo: El agua puede subir con sol donde tú estás, porque la lluvia cayó lejos, río arriba. Si el río sube o gana fuerza, sal enseguida a un lugar alto. No cruces un puente con agua por encima. Emergencias: 193.
+- fr, antigo: (acrescentar depois de) Ne restez pas dans les vasques ni dans le lit des rivières quand il pleut sur la serra : les crues arrivent sans prévenir.
+- fr, novo: L’eau peut monter alors qu’il fait soleil là où vous êtes, car la pluie est tombée loin, en amont. Si la rivière monte ou accélère, sortez aussitôt et gagnez un point haut. Ne traversez pas un pont recouvert par l’eau. Urgences : 193.
+- Fonte: O Tempo, com o Protocolo de Visitação do parque, https://www.otempo.com.br/turismo/2026/11/25/vai-a-serra-da-canastra-no-verao-veja-o-que-saber-antes-de-visitar-o-parque, 25/11/2026; Diário do Comércio, https://diariodocomercio.com.br/variedades/chuva-cautela-cachoeiras-minas/, 03/12/2026. Lidas em 24/12/2026
+
+### Troca 4 (leve): obra e combustível
+- Onde: Como chegar
+- pt, antigo: (acrescentar depois de) São Roque de Minas, a principal base, fica a cerca de 320 km de Belo Horizonte e a cerca de 518 km de São Paulo. O aeroporto mais próximo com voos é o de Passos, a cerca de 160 km. Dentro do parque as estradas são de terra.
+- pt, novo: Encha o tanque antes: não há posto dentro do parque. A MG-341, de São Roque de Minas à portaria 1, está em obras até o começo de 2027, com desvios e possíveis paradas.
+- en, antigo: (acrescentar depois de) São Roque de Minas, the main base, is about 320 km from Belo Horizonte and about 518 km from São Paulo. The nearest airport with flights is Passos, about 160 km away. Roads inside the park are unpaved.
+- en, novo: Fill the tank first: there is no fuel station inside the park. The MG-341, from São Roque de Minas to gate 1, has roadworks until early 2027, with detours and possible stops.
+- es, antigo: (acrescentar depois de) São Roque de Minas, la base principal, está a unos 320 km de Belo Horizonte y a unos 518 km de São Paulo. El aeropuerto más cercano con vuelos es el de Passos, a unos 160 km. Dentro del parque los caminos son de tierra.
+- es, novo: Llena el tanque antes: no hay gasolinera dentro del parque. La MG-341, de São Roque de Minas a la portería 1, está en obras hasta comienzos de 2027, con desvíos y posibles paradas.
+- fr, antigo: (acrescentar depois de) São Roque de Minas, la base principale, est à environ 320 km de Belo Horizonte et à environ 518 km de São Paulo. L’aéroport le plus proche avec des vols est celui de Passos, à environ 160 km. Dans le parc, les routes sont en terre.
+- fr, novo: Faites le plein avant : il n’y a pas de station-service dans le parc. La MG-341, de São Roque de Minas à l’entrée 1, est en travaux jusqu’au début de 2027, avec des déviations et des arrêts possibles.
+- Fonte: O Tempo, com o Protocolo de Visitação do parque, https://www.otempo.com.br/turismo/2026/11/25/vai-a-serra-da-canastra-no-verao-veja-o-que-saber-antes-de-visitar-o-parque, 25/11/2026; Diário do Comércio, https://diariodocomercio.com.br/variedades/chuva-cautela-cachoeiras-minas/, 03/12/2026. Lidas em 24/12/2026
+
+### Troca 5 (leve): avisos oficiais, visto, vacina e telefones (bloco comum do Brasil)
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Não alimente nem se aproxime dos animais; dirija devagar, sobretudo ao amanhecer e ao entardecer.
+- pt, novo: Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). Pedem para não ir a favelas nem a menos de 160 km de boa parte das fronteiras terrestres. O Reino Unido só desaconselha viagens não essenciais a alguns rios do oeste do Amazonas (23 de dezembro de 2026). Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar, desde 10 de abril de 2025. Britânicos e espanhóis não precisam para turismo de até 90 dias. Outros países: veja com o consulado do Brasil. Febre amarela: o Brasil não exige a vacina da maioria dos visitantes, mas o Ministério da Saúde a recomenda no país inteiro. Tome pelo menos 10 dias antes. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Leia o aviso do seu governo antes de ir.
+- en, antigo: (acrescentar depois de) Do not feed or approach the animals; drive slowly, especially at dawn and dusk.
+- en, novo: Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). It says not to go to favelas or within 160 km of most of the land borders. The United Kingdom only advises against non-essential travel on some rivers in western Amazonas (23 December 2026). Visa: holders of United States, Canadian or Australian passports have needed an e-Visa before boarding since 10 April 2025. British and Spanish visitors do not need one for tourism of up to 90 days. Other countries: check with the Brazilian consulate. Yellow fever: Brazil does not require the vaccine from most visitors, but the Ministry of Health recommends it for the whole country. Have it at least 10 days before. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Read your government’s advice before you go.
+- es, antigo: (acrescentar depois de) No alimente ni se acerque a los animales; conduzca despacio, sobre todo al amanecer y al atardecer.
+- es, novo: Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). Pide no ir a favelas ni a menos de 160 km de buena parte de las fronteras terrestres. El Reino Unido solo desaconseja los viajes no esenciales a algunos ríos del oeste de Amazonas (23 de diciembre de 2026). Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar, desde el 10 de abril de 2025. Británicos y españoles no lo necesitan para turismo de hasta 90 días. Otros países: consulta con el consulado de Brasil. Fiebre amarilla: Brasil no exige la vacuna a la mayoría de los visitantes, pero el Ministerio de Salud la recomienda en todo el país. Póntela al menos 10 días antes. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Lee el aviso de tu gobierno antes de ir.
+- fr, antigo: (acrescentar depois de) Ne nourrissez pas les animaux et ne les approchez pas ; roulez lentement, surtout à l’aube et au crépuscule.
+- fr, novo: Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Ils demandent de ne pas aller dans les favelas ni à moins de 160 km d’une bonne partie des frontières terrestres. Le Royaume-Uni déconseille seulement les voyages non essentiels sur certains fleuves de l’ouest de l’Amazonas (23 décembre 2026). Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer, depuis le 10 avril 2025. Britanniques et Espagnols n’en ont pas besoin pour un séjour touristique de 90 jours au plus. Autres pays : voyez avec le consulat du Brésil. Fièvre jaune : le Brésil n’exige pas le vaccin de la plupart des visiteurs, mais le ministère de la Santé le recommande dans tout le pays. Faites-le au moins 10 jours avant. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Lisez l’avis de votre gouvernement avant de partir.
+- Fonte: bloco comum /home/claude/l11/bloco-brasil.md (EUA: https://travel.state.gov/en/international-travel/travel-advisories/brazil.html, 31/08/2026; Reino Unido: https://www.gov.uk/foreign-travel-advice/brazil, atualizada em 17/11/2026, válida em 23/12/2026), lidas em 24/12/2026
+
+**Conferido e certo:** entrada gratuita hoje, com a cobrança suspensa (O Tempo, 25/11/2026; o parque não está na tabela da Portaria 4423/2025); 8h às 18h; chuva de dezembro a março.
+
+**Não confirmado:** voos comerciais em Passos: não conferi; o guia afirma que há. Diga "confira se há voo". A página de visitação do ICMBio não foi aberta: usei jornais que citam o protocolo do parque.
+
+**Parecido ou fraco:** não.
+
+**Fonte da frase sobre febre amarela:** Nota Técnica 86/2026 do Ministério da Saúde (07/12/2026), que trata o Brasil inteiro como área de recomendação da vacina.
+
+---
+
+## chapada-dos-guimaraes-national-park (Brasil)
+**Resultado:** TROCAR GRAVE. O guia diz que abre todos os dias, das 9h às 16h. O parque está fechado HOJE, 24/12, e fecha também em 25/12, 31/12 e 01/01. As cachoeiras só recebem entrada até o meio-dia e não há serviço de resgate.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido: só desaconselha, salvo viagem essencial, rios do oeste do Amazonas (17/11/2026, válida em 23/12/2026). Região do guia: fora da área desaconselhada.
+
+### Troca 1 (GRAVE): dias fechados e horários
+- Onde: O que fazer
+- pt, antigo: O parque abre todos os dias, das 9h às 16h. Parte dos atrativos é autoguiada; outra parte, como a Cidade de Pedra e o Morro de São Jerônimo, exige condutor credenciado e agendamento prévio, gratuito, pelo site do ICMBio.
+- pt, novo: O parque abre todos os dias, menos em 24, 25 e 31 de dezembro e 1º de janeiro. No Véu de Noiva entra-se das 8h30 às 16h. Nas cachoeiras, das 8h30 ao meio-dia, com saída até as 16h e limite de 150 pessoas por dia no Circuito, por ordem de chegada. Cidade de Pedra, Vale do Rio Claro, Morro de São Jerônimo e Casa de Pedra exigem condutor credenciado, que faz o agendamento.
+- en, antigo: The park is open every day, 9 am to 4 pm. Some attractions are self-guided; others, such as Cidade de Pedra and Morro de São Jerônimo, require an accredited guide and free advance booking on the ICMBio website.
+- en, novo: The park is open every day except 24, 25 and 31 December and 1 January. Véu de Noiva takes visitors from 8:30 am to 4 pm. The waterfalls take them from 8:30 am to noon, out by 4 pm, with 150 people a day on the Circuit, first come, first served. Cidade de Pedra, Vale do Rio Claro, Morro de São Jerônimo and Casa de Pedra require an accredited guide, who makes the booking.
+- es, antigo: El parque abre todos los días, de 9 h a 16 h. Parte de los atractivos es autoguiada; otra parte, como la Cidade de Pedra y el Morro de São Jerônimo, exige guía acreditado y reserva previa, gratuita, en el sitio del ICMBio.
+- es, novo: El parque abre todos los días, menos el 24, 25 y 31 de diciembre y el 1 de enero. Al Véu de Noiva se entra de 8:30 a 16 h. A las cascadas, de 8:30 a 12 h, con salida hasta las 16 h y límite de 150 personas por día en el Circuito, por orden de llegada. Cidade de Pedra, Vale do Rio Claro, Morro de São Jerônimo y Casa de Pedra exigen guía acreditado, que hace la reserva.
+- fr, antigo: Le parc est ouvert tous les jours, de 9 h à 16 h. Certains sites se visitent seul ; d’autres, comme la Cidade de Pedra et le Morro de São Jerônimo, exigent un guide agréé et une réservation préalable, gratuite, sur le site de l’ICMBio.
+- fr, novo: Le parc est ouvert tous les jours, sauf les 24, 25 et 31 décembre et le 1er janvier. Au Véu de Noiva, on entre de 8 h 30 à 16 h. Aux cascades, de 8 h 30 à midi, avec sortie avant 16 h et 150 personnes par jour sur le Circuit, par ordre d’arrivée. Cidade de Pedra, Vale do Rio Claro, Morro de São Jerônimo et Casa de Pedra exigent un guide agréé, qui fait la réservation.
+- Fonte: ICMBio, https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-da-chapada-dos-guimaraes/informacoes-sobre-visitacao-parna-chapada-dos-guimaraes, sem data (cita protocolo de 01/2026), lida em 24/12/2026; Informe Cuiabá, https://informecuiaba.com.br/parque-nacional-da-chapada-dos-guimaraes-como-visitar/09/, 28/09/2026
+
+### Troca 2 (GRAVE): sem resgate no parque
+- Onde: Segurança
+- pt, antigo: (acrescentar depois de) Com chuva, evite poços e leitos de córrego: o volume de água sobe muito rápido.
+- pt, novo: O parque não tem serviço de resgate. Em emergência, ligue 193. Comece cedo, avise alguém da trilha que vai fazer e volte antes do horário de saída.
+- en, antigo: (acrescentar depois de) In rain, avoid pools and stream beds: the water rises very fast.
+- en, novo: The park has no rescue service. In an emergency, call 193. Start early, tell someone which trail you are doing and be back before closing time.
+- es, antigo: (acrescentar depois de) Con lluvia, evite pozas y lechos de arroyo: el agua sube muy rápido.
+- es, novo: El parque no tiene servicio de rescate. En una emergencia, llama al 193. Empieza temprano, di a alguien qué sendero vas a hacer y vuelve antes de la hora de salida.
+- fr, antigo: (acrescentar depois de) Sous la pluie, évitez vasques et lits de ruisseau : l’eau monte très vite.
+- fr, novo: Le parc n’a pas de service de secours. En cas d’urgence, appelez le 193. Partez tôt, dites à quelqu’un quel sentier vous prenez et revenez avant l’heure de sortie.
+- Fonte: ICMBio, https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-da-chapada-dos-guimaraes/informacoes-sobre-visitacao-parna-chapada-dos-guimaraes, sem data (cita protocolo de 01/2026), lida em 24/12/2026
+
+### Troca 3 (leve): distância das cachoeiras
+- Onde: O que fazer, Circuito das Cachoeiras
+- pt, antigo: Percurso de cerca de 6 km
+- pt, novo: Percurso de cerca de 4,6 km ida e volta
+- en, antigo: A route of about 6 km
+- en, novo: A round trip of about 4.6 km
+- es, antigo: Recorrido de unos 6 km
+- es, novo: Recorrido de unos 4,6 km ida y vuelta
+- fr, antigo: Un parcours d’environ 6 km
+- fr, novo: Un parcours d’environ 4,6 km aller-retour
+- Fonte: ICMBio, https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-da-chapada-dos-guimaraes/informacoes-sobre-visitacao-parna-chapada-dos-guimaraes, sem data (cita protocolo de 01/2026), lida em 24/12/2026
+
+### Troca 4 (leve): distância do São Jerônimo
+- Onde: O que fazer, Morro de São Jerônimo
+- pt, antigo: Trilha de 16 km ida e volta
+- pt, novo: Trilha de cerca de 15 km ida e volta
+- en, antigo: A 16 km round-trip trail
+- en, novo: A round-trip trail of about 15 km
+- es, antigo: Sendero de 16 km ida y vuelta
+- es, novo: Sendero de unos 15 km ida y vuelta
+- fr, antigo: Un sentier de 16 km aller-retour
+- fr, novo: Un sentier d’environ 15 km aller-retour
+- Fonte: ICMBio, https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-da-chapada-dos-guimaraes/informacoes-sobre-visitacao-parna-chapada-dos-guimaraes, sem data (cita protocolo de 01/2026), lida em 24/12/2026
+
+### Troca 5 (leve): estrada que fecha com chuva
+- Onde: Como chegar
+- pt, antigo: (acrescentar depois de) A cidade de Chapada dos Guimarães fica a cerca de 65 km de Cuiabá pela MT-251, em cerca de 1h30 de carro. Cuiabá tem aeroporto com voos de todo o Brasil.
+- pt, novo: A MT-251 pode fechar com chuva forte no Portão do Inferno, onde cai terra e pedra: aconteceu em 23 de dezembro de 2025. Veja a situação com a Sinfra-MT antes de sair e não pare embaixo do paredão.
+- en, antigo: (acrescentar depois de) The town of Chapada dos Guimarães is about 65 km from Cuiabá on the MT-251, around 1.5 hours by car. Cuiabá airport has flights from all over Brazil.
+- en, novo: The MT-251 may close in heavy rain at Portão do Inferno, where earth and rocks fall: it happened on 23 December 2025. Check with Sinfra-MT, the state roads office, before you leave and do not stop under the cliff.
+- es, antigo: (acrescentar depois de) La ciudad de Chapada dos Guimarães está a unos 65 km de Cuiabá por la MT-251, a cerca de 1 h 30 en auto. Cuiabá tiene aeropuerto con vuelos de todo Brasil.
+- es, novo: La MT-251 puede cerrar con lluvia fuerte en el Portão do Inferno, donde caen tierra y piedras: pasó el 23 de diciembre de 2025. Consulta a la Sinfra-MT, la oficina de carreteras del estado, antes de salir y no pares debajo del paredón.
+- fr, antigo: (acrescentar depois de) La ville de Chapada dos Guimarães est à environ 65 km de Cuiabá par la MT-251, soit environ 1 h 30 de voiture. L’aéroport de Cuiabá a des vols de tout le Brésil.
+- fr, novo: La MT-251 peut fermer en cas de forte pluie au Portão do Inferno, où tombent terre et rochers : c’est arrivé le 23 décembre 2025. Renseignez-vous auprès de la Sinfra-MT, le service des routes de l’État, avant de partir et ne vous arrêtez pas sous la falaise.
+- Fonte: O Matogrossense, https://omatogrossense.com/chuva-forte-provoca-deslizamento-no-portao-do-inferno-e-interdita-rodovia-em-chapada-dos-guimaraes-veja-video/, 23/12/2025; encostas instáveis e túnel sem empresa: https://ecarts.com.br/veiculos/mt-251-tunel-atrasado-no-portao-do-inferno-aumenta-riscos-e-custos-em-2026/, 09/10/2026. Lidas em 24/12/2026
+
+### Troca 6 (leve): avisos oficiais, visto, vacina e telefones (bloco comum do Brasil)
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Leve água e protetor solar; o calor no fim da manhã é forte mesmo no inverno.
+- pt, novo: Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). Pedem para não ir a favelas nem a menos de 160 km de boa parte das fronteiras terrestres. O Reino Unido só desaconselha viagens não essenciais a alguns rios do oeste do Amazonas (23 de dezembro de 2026). Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar, desde 10 de abril de 2025. Britânicos e espanhóis não precisam para turismo de até 90 dias. Outros países: veja com o consulado do Brasil. Febre amarela: o Brasil não exige a vacina da maioria dos visitantes, mas o Ministério da Saúde a recomenda no país inteiro. Tome pelo menos 10 dias antes. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Leia o aviso do seu governo antes de ir.
+- en, antigo: (acrescentar depois de) Carry water and sunscreen; late-morning heat is strong even in winter.
+- en, novo: Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). It says not to go to favelas or within 160 km of most of the land borders. The United Kingdom only advises against non-essential travel on some rivers in western Amazonas (23 December 2026). Visa: holders of United States, Canadian or Australian passports have needed an e-Visa before boarding since 10 April 2025. British and Spanish visitors do not need one for tourism of up to 90 days. Other countries: check with the Brazilian consulate. Yellow fever: Brazil does not require the vaccine from most visitors, but the Ministry of Health recommends it for the whole country. Have it at least 10 days before. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Read your government’s advice before you go.
+- es, antigo: (acrescentar depois de) Lleve agua y protector solar; el calor al final de la mañana es fuerte incluso en invierno.
+- es, novo: Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). Pide no ir a favelas ni a menos de 160 km de buena parte de las fronteras terrestres. El Reino Unido solo desaconseja los viajes no esenciales a algunos ríos del oeste de Amazonas (23 de diciembre de 2026). Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar, desde el 10 de abril de 2025. Británicos y españoles no lo necesitan para turismo de hasta 90 días. Otros países: consulta con el consulado de Brasil. Fiebre amarilla: Brasil no exige la vacuna a la mayoría de los visitantes, pero el Ministerio de Salud la recomienda en todo el país. Póntela al menos 10 días antes. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Lee el aviso de tu gobierno antes de ir.
+- fr, antigo: (acrescentar depois de) Emportez eau et crème solaire ; la chaleur de fin de matinée est forte même en hiver.
+- fr, novo: Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Ils demandent de ne pas aller dans les favelas ni à moins de 160 km d’une bonne partie des frontières terrestres. Le Royaume-Uni déconseille seulement les voyages non essentiels sur certains fleuves de l’ouest de l’Amazonas (23 décembre 2026). Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer, depuis le 10 avril 2025. Britanniques et Espagnols n’en ont pas besoin pour un séjour touristique de 90 jours au plus. Autres pays : voyez avec le consulat du Brésil. Fièvre jaune : le Brésil n’exige pas le vaccin de la plupart des visiteurs, mais le ministère de la Santé le recommande dans tout le pays. Faites-le au moins 10 jours avant. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Lisez l’avis de votre gouvernement avant de partir.
+- Fonte: bloco comum /home/claude/l11/bloco-brasil.md (EUA: https://travel.state.gov/en/international-travel/travel-advisories/brazil.html, 31/08/2026; Reino Unido: https://www.gov.uk/foreign-travel-advice/brazil, atualizada em 17/11/2026, válida em 23/12/2026), lidas em 24/12/2026
+
+**Conferido e certo:** entrada gratuita; condutor obrigatório e 4x4 na Cidade de Pedra; 36 por dia no São Jerônimo; Véu de Noiva autoguiado, cerca de 620 m cada trecho (ICMBio).
+
+**Não confirmado:** situação da MT-251 em 24/12/2026: não achei boletim de dezembro. Mirante da Geodésia: não aparece na lista de atrativos do ICMBio; diga "confirme se está aberto". Limite de seis por guia: não aparece na página do ICMBio.
+
+**Parecido ou fraco:** não.
+
+**Fonte da frase sobre febre amarela:** Nota Técnica 86/2026 do Ministério da Saúde (07/12/2026), que trata o Brasil inteiro como área de recomendação da vacina.
+
+---
+
 ## abuko-nature-reserve (Gâmbia)
 **Resultado:** TROCAR GRAVE. Falta dizer que quem chega de país com risco de febre amarela, como o Brasil, precisa do certificado: sem ele, pode ser barrado. O resto é leve. O guia está certo no essencial; faltam regra de entrada, avisos com data e telefones.
 **Aviso:** EUA nível 2 (16/01/2026: crime, distúrbios e saúde); Reino Unido: nenhuma área desaconselhada (08/12/2026, válida em 21/12/2026). Região do guia: FORA.
@@ -6132,6 +8073,52 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## moremi-game-reserve (Botsuana)
+**Resultado:** TROCAR GRAVE. Trata a febre amarela como algo a conferir, quando o certificado é exigido de quem sai do Brasil, e dá como aberta uma pista que o governo só libera sem chuva, em plena estação chuvosa.
+**Aviso:** EUA nível 2 (17/06/2026: crime); Reino Unido não cita área desaconselhada (06/11/2026, ainda atual em 22/12/2026). Região do guia: fora de área desaconselhada; o nível 2 vale para o país todo.
+
+### Troca 1 (GRAVE): pistas que só servem sem chuva
+- Onde: Roteiros, Situação em 2026
+- pt, antigo: Situação em 2026. A cheia fechou a reserva em março de 2026. Moremi reabriu em 13 de abril com acesso limitado: South Gate a Xakanaxa ficou aberto, a pista de Khwai a South Gate ficou difícil, a de Khwai a Xakanaxa ficou intransitável e Third Bridge foi fechada até segunda ordem (Getaway, 16/04/2026, e ATTA, 15/04/2026). Não encontramos confirmação da reabertura de Third Bridge até setembro. Consulte o DWNP em Maun antes de montar o roteiro.
+- pt, novo: Situação em 2026. A cheia fechou a reserva em março de 2026, e a estrada principal reabriu em 13 de abril. A última notícia oficial que encontramos é de 28 de maio: Third Bridge continuava fechada, e as pistas de Xakanaxa e de South Gate a Khwai só serviam sem chuva. De novembro a março é estação de chuva, em geral à tarde. Não siga para Xakanaxa nesses meses sem o aval do DWNP no dia. Se a água cobrir a pista, volte. Dentro da reserva o socorro demora: leve telefone por satélite ou rádio e deixe seu roteiro com alguém.
+- en, antigo: Situation in 2026. The flood closed the reserve in March 2026. Moremi reopened on April 13 with limited access: South Gate to Xakanaxa was open, the Khwai to South Gate track became difficult, the Khwai to Xakanaxa track became impassable and Third Bridge was closed until further notice (Getaway, 04/16/2026, and ATTA, 04/15/2026). We found no confirmation that Third Bridge had reopened by September. Check with the DWNP in Maun before planning your route.
+- en, novo: Situation in 2026. The flood closed the reserve in March 2026, and the main road reopened on April 13. The latest official news we found is from May 28: Third Bridge was still closed, and the Xakanaxa and South Gate to Khwai tracks were usable only without rain. November to March is the rainy season, usually with afternoon storms. Do not head for Xakanaxa in those months without the DWNP’s go-ahead that day. If water covers the track, turn back. Help is slow inside the reserve: carry a satellite phone or radio and leave your route with someone.
+- es, antigo: Situación en 2026. La crecida cerró la reserva en marzo de 2026. Moremi reabrió el 13 de abril con acceso limitado: South Gate a Xakanaxa quedó abierto, la pista de Khwai a South Gate quedó difícil, la de Khwai a Xakanaxa quedó intransitable y Third Bridge se cerró hasta nuevo aviso (Getaway, 16/04/2026, y ATTA, 15/04/2026). No encontramos confirmación de la reapertura de Third Bridge hasta septiembre. Consulta al DWNP en Maun antes de armar el itinerario.
+- es, novo: Situación en 2026. La crecida cerró la reserva en marzo de 2026, y la carretera principal reabrió el 13 de abril. La última noticia oficial que encontramos es del 28 de mayo: Third Bridge seguía cerrada, y las pistas de Xakanaxa y de South Gate a Khwai solo servían sin lluvia. De noviembre a marzo es temporada de lluvias, por lo general por la tarde. No sigas hacia Xakanaxa en esos meses sin el visto bueno del DWNP ese día. Si el agua cubre la pista, vuelve. Dentro de la reserva el socorro tarda: lleva teléfono satelital o radio y deja tu ruta con alguien.
+- fr, antigo: Situation en 2026. La crue a fermé la réserve en mars 2026. Moremi a rouvert le 13 avril avec un accès limité : le trajet de South Gate à Xakanaxa est resté ouvert, la piste de Khwai à South Gate est devenue difficile, celle de Khwai à Xakanaxa impraticable et Third Bridge a été fermé jusqu’à nouvel ordre (Getaway, 16/04/2026, et ATTA, 15/04/2026). Nous n’avons trouvé aucune confirmation de la réouverture de Third Bridge jusqu’en septembre. Renseignez-vous auprès du DWNP à Maun avant d’établir votre itinéraire.
+- fr, novo: Situation en 2026. La crue a fermé la réserve en mars 2026, et la route principale a rouvert le 13 avril. La dernière nouvelle officielle que nous avons trouvée date du 28 mai : Third Bridge restait fermé, et les pistes de Xakanaxa et de South Gate à Khwai n’étaient praticables que sans pluie. De novembre à mars, c’est la saison des pluies, en général l’après-midi. Ne partez pas vers Xakanaxa durant ces mois sans l’accord du DWNP le jour même. Si l’eau couvre la piste, faites demi-tour. Dans la réserve, les secours sont lents : emportez un téléphone satellite ou une radio et laissez votre itinéraire à quelqu’un.
+- Fonte: Daily News, jornal do governo de Botsuana, https://dailynews.gov.bw/news-detail/91632, 28/05/2026, lida em 24/12/2026. O conselho sobre socorro e telefone é redação da WAS; as chuvas de tarde já estão no guia
+
+### Troca 2 (leve): aviso com nível, motivo e data
+- Onde: Dicas de segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Leve passaporte com validade de pelo menos seis meses e confira as exigências de visto e de vacina contra febre amarela com a embaixada de Botsuana antes de viajar.
+- pt, novo: Aviso oficial. Os Estados Unidos põem Botsuana no nível 2, cautela maior, por crime (17 de junho de 2026). O Reino Unido não cita área desaconselhada (6 de novembro de 2026). Leia o aviso do seu governo antes de ir. Emergência: 997 ambulância, 999 polícia, 998 bombeiros.
+- en, antigo: (acrescentar depois de) Carry a passport valid for at least six months and check visa and yellow fever vaccination requirements with the Botswana embassy before traveling.
+- en, novo: Official advice. The United States puts Botswana at level 2, increased caution, because of crime (June 17, 2026). The United Kingdom names no area to avoid (November 6, 2026). Read your government’s advice before you go. Emergency: 997 ambulance, 999 police, 998 fire.
+- es, antigo: (acrescentar depois de) Lleva pasaporte con validez de al menos seis meses y consulta los requisitos de visado y de vacuna contra la fiebre amarilla con la embajada de Botsuana antes de viajar.
+- es, novo: Aviso oficial. Estados Unidos pone a Botsuana en el nivel 2, mayor precaución, por delincuencia (17 de junio de 2026). El Reino Unido no cita ninguna zona desaconsejada (6 de noviembre de 2026). Lee el aviso de tu gobierno antes de ir. Emergencias: 997 ambulancia, 999 policía, 998 bomberos.
+- fr, antigo: (acrescentar depois de) Munissez-vous d’un passeport valable au moins six mois et vérifiez les exigences de visa et de vaccination contre la fièvre jaune auprès de l’ambassade du Botswana avant le départ.
+- fr, novo: Avis officiel. Les États-Unis placent le Botswana au niveau 2, prudence accrue, à cause de la criminalité (17 juin 2026). Le Royaume-Uni ne cite aucune zone déconseillée (6 novembre 2026). Lisez l’avis de votre gouvernement avant de partir. Urgences : 997 ambulance, 999 police, 998 pompiers.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/botswana.html, 17/06/2026; https://www.gov.uk/foreign-travel-advice/botswana, 06/11/2026; telefones: paises-2.json. Lidas em 24/12/2026
+
+### Troca 3 (GRAVE): febre amarela e entrada
+- Onde: Dicas de segurança, Documentos
+- pt, antigo: Leve passaporte com validade de pelo menos seis meses e confira as exigências de visto e de vacina contra febre amarela com a embaixada de Botsuana antes de viajar.
+- pt, novo: Leve o certificado internacional de vacina contra a febre amarela. Botsuana o exige de quem vem de país com risco, e a África do Sul, onde fica a conexão mais comum, exige de quem chega do Brasil. Tome a vacina pelo menos 10 dias antes. O passaporte precisa valer 6 meses depois da chegada e ter 3 páginas livres. Segundo uma agência de vistos, brasileiros entram a turismo por até 90 dias sem visto (22 de julho de 2026): confirme com a embaixada de Botsuana antes de comprar a passagem.
+- en, antigo: Carry a passport valid for at least six months and check visa and yellow fever vaccination requirements with the Botswana embassy before traveling.
+- en, novo: Carry the international yellow fever certificate. Botswana requires it from travelers coming from a risk country, and South Africa, the most common connection, requires it from anyone arriving from Brazil. Get the vaccine at least 10 days ahead. Your passport must be valid for 6 months after arrival and have 3 blank pages. According to a visa agency, Brazilians can visit as tourists for up to 90 days without a visa (July 22, 2026): confirm with the Botswana embassy before buying your ticket.
+- es, antigo: Lleva pasaporte con validez de al menos seis meses y consulta los requisitos de visado y de vacuna contra la fiebre amarilla con la embajada de Botsuana antes de viajar.
+- es, novo: Lleva el certificado internacional de vacuna contra la fiebre amarilla. Botsuana lo exige a quien viene de un país con riesgo, y Sudáfrica, donde está la conexión más común, lo exige a quien llega de Brasil. Vacúnate al menos 10 días antes. El pasaporte debe valer 6 meses después de la llegada y tener 3 páginas libres. Según una agencia de visas, los brasileños entran como turistas hasta 90 días sin visa (22 de julio de 2026): confírmalo con la embajada de Botsuana antes de comprar el pasaje.
+- fr, antigo: Munissez-vous d’un passeport valable au moins six mois et vérifiez les exigences de visa et de vaccination contre la fièvre jaune auprès de l’ambassade du Botswana avant le départ.
+- fr, novo: Emportez le certificat international de vaccination contre la fièvre jaune. Le Botswana l’exige de qui vient d’un pays à risque, et l’Afrique du Sud, où se fait la correspondance la plus courante, l’exige de qui arrive du Brésil. Faites-vous vacciner au moins 10 jours avant. Le passeport doit être valable 6 mois après l’arrivée et avoir 3 pages libres. Selon une agence de visas, les Brésiliens entrent en touristes jusqu’à 90 jours sans visa (22 juillet 2026) : confirmez auprès de l’ambassade du Botswana avant d’acheter le billet.
+- Fonte: Botsuana: https://www.gov.bw/disease-prevention-control/yellow-fever-vaccination, sem data, e https://www.gov.uk/foreign-travel-advice/botswana/entry-requirements; África do Sul, com o Brasil na lista: https://dirco.gov.za/canberra/yellow-fever/; visto: agência Mundial Vistos, https://mundialvistos.com.br/guia_vistos/botsuana/, 22/07/2026 (não oficial). Lidas em 24/12/2026
+
+**Conferido e certo:** reabertura em 13/04/2026 e Third Bridge fechada (Daily News); passaporte com 6 meses (Reino Unido); reserva sem cerca, malária e regras de campo já estão no texto.
+
+**Não confirmado:** situação das pistas e de Third Bridge depois de 28/05/2026: nada encontrado; o texto diz a data. Isenção de visto para brasileiros: só fonte comercial; o texto manda confirmar. Taxas: não reconferi.
+
+---
+
 ## mount-karthala (Comores)
 **Resultado:** TROCAR GRAVE. O guia não diz que quase não há socorro médico no país nem cita o alerta de 2022, e só fala do guia local como opção.
 **Aviso:** EUA nível 2 (12/01/2026: crime, protestos, saúde); Reino Unido: sem área desaconselhada nas partes lidas, alerta sobre protestos, ciclones e o Karthala (25/11/2026). Região do guia: fora de área desaconselhada.
@@ -6175,6 +8162,134 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 **Conferido e certo:** última erupção em 2007 (Reino Unido); levar água; pedir informação ao observatório.
 **Não confirmado:** nível de alerta atual (nenhuma página oficial achada); malária, cólera e febre amarela (as páginas lidas não detalham: consultar OMS ou o médico do viajante, fora do texto); preço de US$ 275 (não conferido).
 **Parecido ou fraco:** guia curto, sem roteiro nem "por perto", e a maior parte das fontes é Wikipedia e guias de viagem.
+
+---
+
+## mount-kosciuszko (Austrália)
+**Resultado:** TROCAR GRAVE. Não diz que brasileiro precisa de visto antes de embarcar. O resto é leve: sinais de hipotermia, sinalizador que se aluga e uma trilha de descida em obras.
+**Aviso:** EUA nível 1 (18/08/2026, precauções normais); Reino Unido não desaconselha nenhuma área e alerta para incêndios de outubro a fevereiro (21/12/2026). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): visto e aviso (bloco comum da Austrália)
+- Onde: Dicas de segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Para caminhadas longas, deixe seu roteiro com alguém e registre a saída. O parque empresta sinalizadores pessoais em alguns centros de visitantes.
+- pt, novo: Aviso oficial e entrada. Os Estados Unidos põem a Austrália no nível 1, precauções normais (18 de agosto de 2026). O Reino Unido não desaconselha nenhuma região e alerta para incêndios florestais e ondas de calor, com risco maior de outubro a fevereiro (21 de dezembro de 2026). Brasileiros precisam do visto de visitante, subclasse 600, antes de embarcar: a ETA e o eVisitor não valem para passaporte brasileiro. Conexão de até 72 horas pede o visto de trânsito, subclasse 771. Quem esteve no Brasil nos 6 dias antes de chegar tem de declarar isso na entrada: leve o certificado internacional de vacina contra a febre amarela. Confira as regras no site do governo australiano (Home Affairs) e leia o aviso do seu governo antes de ir. Emergência: 000.
+- en, antigo: (acrescentar depois de) For long walks, leave your plans with someone and register your trip. The park lends personal locator beacons at some visitor centres.
+- en, novo: Official advice and entry. The United States puts Australia at level 1, normal precautions (18 August 2026). The United Kingdom does not advise against any region and warns of bushfires and heatwaves, with higher risk from October to February (21 December 2026). Brazilian passport holders need a Visitor visa, subclass 600, before boarding: the ETA and eVisitor do not cover Brazilian passports. A stopover of up to 72 hours needs a Transit visa, subclass 771. If you were in Brazil in the 6 days before you arrive, you must declare it on entry: carry the international yellow fever certificate. Check the rules on the Australian government site (Home Affairs) and read your government’s advice before you go. Emergency: 000.
+- es, antigo: (acrescentar depois de) Para caminatas largas, deja tu itinerario con alguien y registra la salida. El parque presta balizas personales en algunos centros de visitantes.
+- es, novo: Aviso oficial y entrada. Estados Unidos pone a Australia en el nivel 1, precauciones normales (18 de agosto de 2026). El Reino Unido no desaconseja ninguna región y avisa de incendios forestales y olas de calor, con más riesgo de octubre a febrero (21 de diciembre de 2026). Con pasaporte brasileño necesitas la visa de visitante, subclase 600, antes de embarcar: la ETA y el eVisitor no sirven. Una conexión de hasta 72 horas pide la visa de tránsito, subclase 771. Si estuviste en Brasil en los 6 días antes de llegar, tienes que declararlo en la entrada: lleva el certificado internacional de vacuna contra la fiebre amarilla. Consulta las reglas en el sitio del gobierno australiano (Home Affairs) y lee el aviso de tu gobierno antes de ir. Emergencias: 000.
+- fr, antigo: (acrescentar depois de) Pour les longues randonnées, laissez votre itinéraire à quelqu’un et enregistrez votre départ. Le parc prête des balises personnelles de détresse dans certains centres d’accueil des visiteurs.
+- fr, novo: Avis officiel et entrée. Les États-Unis placent l’Australie au niveau 1, précautions normales (18 août 2026). Le Royaume-Uni ne déconseille aucune région et met en garde contre les feux de forêt et les vagues de chaleur, avec un risque plus élevé d’octobre à février (21 décembre 2026). Avec un passeport brésilien, il vous faut le visa de visiteur, sous-classe 600, avant d’embarquer : l’ETA et l’eVisitor ne sont pas valables. Une escale de 72 heures au plus demande le visa de transit, sous-classe 771. Si vous étiez au Brésil dans les 6 jours avant l’arrivée, vous devez le déclarer à l’entrée : emportez le certificat international de vaccination contre la fièvre jaune. Vérifiez les règles sur le site du gouvernement australien (Home Affairs) et lisez l’avis de votre gouvernement avant de partir. Urgences : 000.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/australia.html, 18/08/2026; https://www.gov.uk/foreign-travel-advice/australia, 21/12/2026; visto: Embaixada da Austrália no Brasil, https://brazil.embassy.gov.au/bras/DIBP_visiting_options.html, sem data; febre amarela: https://www.health.gov.au/sites/default/files/2026-04/yellow-fever-fact-sheet.pdf, abril de 2026; 000: paises-2.json. Lidas em 24/12/2026
+
+### Troca 2 (leve): sinalizador é alugado e há pouco sinal de celular
+- Onde: Dicas de segurança, Avise alguém
+- pt, antigo: Para caminhadas longas, deixe seu roteiro com alguém e registre a saída. O parque empresta sinalizadores pessoais em alguns centros de visitantes.
+- pt, novo: Para caminhadas longas, deixe seu roteiro com alguém e preencha o formulário de viagem do parque. O sinal de celular é fraco. Alugue um sinalizador pessoal de emergência no centro de visitantes de Jindabyne (Snowy Region), no de Tumut ou no escritório de Perisher. Baixe antes o aplicativo Emergency Plus.
+- en, antigo: For long walks, leave your plans with someone and register your trip. The park lends personal locator beacons at some visitor centres.
+- en, novo: For long walks, leave your plans with someone and fill in the park’s trip intention form. Mobile reception is limited. Hire a personal locator beacon at the Jindabyne visitor centre (Snowy Region), the Tumut visitor centre or the Perisher office. Download the Emergency Plus app first.
+- es, antigo: Para caminatas largas, deja tu itinerario con alguien y registra la salida. El parque presta balizas personales en algunos centros de visitantes.
+- es, novo: Para caminatas largas, deja tu itinerario con alguien y rellena el formulario de viaje del parque. La señal de móvil es escasa. Alquila una baliza personal en el centro de visitantes de Jindabyne (Snowy Region), en el de Tumut o en la oficina de Perisher. Descarga antes la aplicación Emergency Plus.
+- fr, antigo: Pour les longues randonnées, laissez votre itinéraire à quelqu’un et enregistrez votre départ. Le parc prête des balises personnelles de détresse dans certains centres d’accueil des visiteurs.
+- fr, novo: Pour les longues randonnées, laissez votre itinéraire à quelqu’un et remplissez le formulaire de sortie du parc. Le réseau mobile est limité. Louez une balise personnelle de détresse au centre des visiteurs de Jindabyne (Snowy Region), à celui de Tumut ou au bureau de Perisher. Téléchargez d’abord l’application Emergency Plus.
+- Fonte: NSW National Parks, https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kosciuszko-national-park/visitor-info, lida em 24/12/2026
+
+### Troca 3 (leve): hipotermia: sinais e o que fazer
+- Onde: Dicas de segurança, Sem abrigo no planalto
+- pt, antigo: Acima da linha das árvores não há onde se proteger. Leve casaco impermeável, gorro, luvas, água e comida, mesmo para a caminhada curta.
+- pt, novo: Acima da linha das árvores não há onde se proteger. Leve casaco impermeável, gorro, luvas, água e comida, mesmo para a caminhada curta. Tremor forte, fala enrolada, tropeços e confusão são sinais de hipotermia: saia do vento, troque a roupa molhada, vista tudo o que tiver, desça e ligue 000.
+- en, antigo: Above the tree line there is nowhere to take cover. Carry a waterproof jacket, beanie, gloves, water and food, even for the short walk.
+- en, novo: Above the tree line there is nowhere to take cover. Carry a waterproof jacket, beanie, gloves, water and food, even for the short walk. Strong shivering, slurred speech, stumbling and confusion are signs of hypothermia: get out of the wind, change out of wet clothes, put on everything you have, go down and call 000.
+- es, antigo: Por encima del límite de los árboles no hay dónde protegerse. Lleva chaqueta impermeable, gorro, guantes, agua y comida, incluso para la caminata corta.
+- es, novo: Por encima del límite de los árboles no hay dónde protegerse. Lleva chaqueta impermeable, gorro, guantes, agua y comida, incluso para la caminata corta. Temblor fuerte, habla torpe, tropiezos y confusión son señales de hipotermia: sal del viento, cámbiate la ropa mojada, ponte todo lo que tengas, baja y llama al 000.
+- fr, antigo: Au-dessus de la limite des arbres, il n’y a nulle part où se protéger. Emportez une veste imperméable, un bonnet, des gants, de l’eau et de la nourriture, même pour la randonnée courte.
+- fr, novo: Au-dessus de la limite des arbres, il n’y a nulle part où se protéger. Emportez une veste imperméable, un bonnet, des gants, de l’eau et de la nourriture, même pour la randonnée courte. De forts frissons, une élocution pâteuse, des trébuchements et de la confusion sont des signes d’hypothermie : mettez-vous à l’abri du vent, changez les vêtements mouillés, enfilez tout ce que vous avez, descendez et appelez le 000.
+- Fonte: 000: paises-2.json; tempo que muda rápido: NSW National Parks, https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kosciuszko-national-park/visitor-info, lida em 24/12/2026. Sinais e primeiros socorros são redação da WAS, conhecimento geral, sem página oficial aberta hoje
+
+### Troca 4 (leve): descida a pé com obras
+- Onde: Roteiros, Um dia, Tarde
+- pt, antigo: Tarde: volta pelo mesmo caminho e descida a Thredbo, a pé ou de teleférico.
+- pt, novo: Tarde: volta pelo mesmo caminho e descida a Thredbo, a pé ou de teleférico. Pergunte de manhã a hora da última descida e se o vento pode parar o teleférico. A trilha de Dead Horse Gap está em obras até 7 de janeiro de 2027.
+- en, antigo: Afternoon: back the same way and down to Thredbo, on foot or by chairlift.
+- en, novo: Afternoon: back the same way and down to Thredbo, on foot or by chairlift. In the morning, ask what time the last ride down is and whether wind may stop the chairlift. The Dead Horse Gap track has construction work until January 7, 2027.
+- es, antigo: Tarde: regreso por el mismo camino y bajada a Thredbo, a pie o en telesilla.
+- es, novo: Tarde: regreso por el mismo camino y bajada a Thredbo, a pie o en telesilla. Pregunta por la mañana la hora de la última bajada y si el viento puede parar el telesilla. El sendero de Dead Horse Gap está en obras hasta el 7 de enero de 2027.
+- fr, antigo: Après-midi : retour par le même chemin et descente à Thredbo, à pied ou en télésiège.
+- fr, novo: Après-midi : retour par le même chemin et descente à Thredbo, à pied ou en télésiège. Demandez le matin l’heure de la dernière descente et si le vent peut arrêter le télésiège. Le sentier de Dead Horse Gap est en travaux jusqu’au 7 janvier 2027.
+- Fonte: NSW National Parks, alertas do parque, https://www.nationalparks.nsw.gov.au/visit-a-park/parks/kosciuszko-national-park/local-alerts, aviso de 23/12/2026 a 07/01/2027, lida em 24/12/2026
+
+### Troca 5 (leve): Skitube fora do inverno
+- Onde: Como chegar, No inverno
+- pt, antigo: De junho a outubro, a Kosciuszko Road fica fechada entre Perisher e Charlotte Pass, e é preciso levar correntes no carro. O trem de cremalheira Skitube sobe de Bullocks Flat até Perisher e Blue Cow o ano todo.
+- pt, novo: De junho a outubro, a Kosciuszko Road fica fechada entre Perisher e Charlotte Pass, e é preciso levar correntes no carro. O trem de cremalheira Skitube sobe de Bullocks Flat até Perisher e Blue Cow. Fora do inverno, confirme os dias com a Perisher antes de contar com ele.
+- en, antigo: From June to October, Kosciuszko Road is closed between Perisher and Charlotte Pass, and you must carry snow chains. The Skitube rack railway runs from Bullocks Flat to Perisher and Blue Cow all year round.
+- en, novo: From June to October, Kosciuszko Road is closed between Perisher and Charlotte Pass, and you must carry snow chains. The Skitube rack railway runs from Bullocks Flat to Perisher and Blue Cow. Outside winter, check the running days with Perisher before relying on it.
+- es, antigo: De junio a octubre, la Kosciuszko Road está cerrada entre Perisher y Charlotte Pass, y hay que llevar cadenas en el coche. El tren de cremallera Skitube sube desde Bullocks Flat hasta Perisher y Blue Cow todo el año.
+- es, novo: De junio a octubre, la Kosciuszko Road está cerrada entre Perisher y Charlotte Pass, y hay que llevar cadenas en el coche. El tren de cremallera Skitube sube desde Bullocks Flat hasta Perisher y Blue Cow. Fuera del invierno, confirma los días con Perisher antes de contar con él.
+- fr, antigo: De juin à octobre, la Kosciuszko Road est fermée entre Perisher et Charlotte Pass, et il faut avoir des chaînes dans la voiture. Le train à crémaillère Skitube monte de Bullocks Flat à Perisher et à Blue Cow toute l’année.
+- fr, novo: De juin à octobre, la Kosciuszko Road est fermée entre Perisher et Charlotte Pass, et il faut avoir des chaînes dans la voiture. Le train à crémaillère Skitube monte de Bullocks Flat à Perisher et à Blue Cow. Hors de l’hiver, vérifiez les jours de circulation auprès de Perisher avant de compter dessus.
+- Fonte: https://www.perisher.com.au/plan-your-trip/getting-to-perisher/skitube-timetable: não confirma circulação no verão, lida em 24/12/2026
+
+**Conferido e certo:** entrada de A$ 29 no inverno e A$ 17 no resto do ano, motos A$ 12 e 7 (NSW National Parks); nenhum dos 20 alertas de 24/12/2026 fecha as trilhas do cume nem a Main Range. Altitude de 2.228 m: abaixo da faixa em que se pede aclimatação.
+
+**Não confirmado:** o que acontece sem o certificado de febre amarela: a ficha do governo diz que a entrada não é recusada, mas o viajante passa pelo agente de biossegurança; por isso o texto diz "declarar" e "levar", não "exigido". Hora e preço do teleférico e dias do Skitube no verão: não achei; o texto manda perguntar. Km das trilhas: a página oficial aberta não traz.
+
+---
+
+## new-caledonia (Nova Caledônia, França)
+**Resultado:** TROCAR GRAVE. Não diz que a vacina de febre amarela é obrigatória para quem chega do Brasil. Também não cita a crise de 2024, as proibições de banho por tubarão em 2026 nem a espera entre mergulho e voo.
+**Aviso:** EUA nível 2 (21/05/2026: crime; o motivo "distúrbios" saiu nessa data); Reino Unido não cita área desaconselhada (10/12/2025, ainda atual em 09/12/2026); Canadá pede grande cautela por tensão política (15/10/2026). Região do guia: o arquipélago todo está no nível 2.
+
+### Troca 1 (GRAVE): febre amarela exigida de quem chega do Brasil
+- Onde: Custos e regras, Brasileiros
+- pt, antigo: confira as regras de visto e entrada antes de ir
+- pt, novo: vacina contra a febre amarela obrigatória a partir de 1 ano para quem chega do Brasil ou passou mais de 12 horas em aeroporto de país com risco: leve o certificado internacional; confirme a regra de visto no France-Visas, porque ela é própria do território
+- en, antigo: check visa and entry rules before you go
+- en, novo: yellow fever vaccination is mandatory from age 1 for anyone arriving from Brazil or who spent more than 12 hours in an airport in a risk country: carry the international certificate; check the visa rule on France-Visas, because the territory has its own
+- es, antigo: consulta las normas de visado y entrada antes de ir
+- es, novo: vacuna contra la fiebre amarilla obligatoria desde 1 año para quien llega de Brasil o pasó más de 12 horas en un aeropuerto de un país con riesgo: lleva el certificado internacional; confirma la regla de visa en France-Visas, porque el territorio tiene la suya
+- fr, antigo: vérifiez les règles de visa et d’entrée avant de partir
+- fr, novo: vaccin contre la fièvre jaune obligatoire dès 1 an pour qui arrive du Brésil ou a passé plus de 12 heures dans un aéroport d’un pays à risque : emportez le certificat international ; vérifiez la règle de visa sur France-Visas, car le territoire a la sienne
+- Fonte: Institut Pasteur, https://www.pasteur.fr/fr/centre-medical/preparer-son-voyage/nouvelle-caledonie, lida em 24/12/2026; Brasil na lista de risco: https://www.health.gov.au/sites/default/files/2026-04/yellow-fever-fact-sheet.pdf (lista australiana, abril de 2026)
+
+### Troca 2 (leve): mergulho e voo
+- Onde: O que fazer, Mergulhar na lagoa
+- pt, antigo: Recifes, tartarugas, raias e peixes de recife ficam a poucos minutos de barco de Nouméa e das ilhas.
+- pt, novo: Recifes, tartarugas, raias e peixes de recife ficam a poucos minutos de barco de Nouméa e das ilhas. Depois de mergulhar com cilindro, espere de 18 a 24 horas antes de qualquer voo, inclusive os curtos entre ilhas e o voo sobre o Coração de Voh. Mergulhe só com o nível do seu certificado e com operadora local.
+- en, antigo: Reefs, turtles, rays and reef fish are just minutes by boat from Nouméa and the islands.
+- en, novo: Reefs, turtles, rays and reef fish are just minutes by boat from Nouméa and the islands. After scuba diving, wait 18 to 24 hours before any flight, including the short ones between islands and the flight over the Heart of Voh. Dive only within your certification and with a local operator.
+- es, antigo: Arrecifes, tortugas, rayas y peces de arrecife están a pocos minutos en barco de Numea y de las islas.
+- es, novo: Arrecifes, tortugas, rayas y peces de arrecife están a pocos minutos en barco de Numea y de las islas. Después de bucear con botella, espera de 18 a 24 horas antes de cualquier vuelo, incluso los cortos entre islas y el vuelo sobre el Corazón de Voh. Bucea solo dentro de tu certificación y con un operador local.
+- fr, antigo: Récifs, tortues, raies et poissons de récif se trouvent à quelques minutes de bateau de Nouméa et des îles.
+- fr, novo: Récifs, tortues, raies et poissons de récif se trouvent à quelques minutes de bateau de Nouméa et des îles. Après une plongée avec bouteille, attendez 18 à 24 heures avant tout vol, y compris les vols courts entre les îles et le survol du Cœur de Voh. Plongez seulement selon votre niveau et avec un opérateur local.
+- Fonte: DAN, https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/, lida em 24/12/2026
+
+### Troca 3 (leve): tubarões: proibições de 2026 e onde nadar
+- Onde: Dicas de segurança, Tubarões
+- pt, antigo: Há tubarões na lagoa. Siga as orientações locais e evite nadar ao entardecer e em água turva.
+- pt, novo: Em 15 de abril de 2026, um tubarão atacou um remador em Nouméa, e a cidade proibiu o banho e os esportes no mar até 27 de abril. Em 8 de outubro, proibiu de novo na baía de Magenta. Antes de entrar na água, veja o aviso da prefeitura e a bandeira da praia. Em Nouméa, prefira as zonas de banho vigiadas, como a da Baie des Citrons. Não nade sozinho, ao entardecer nem em água turva.
+- en, antigo: There are sharks in the lagoon. Follow local advice and avoid swimming at dusk and in murky water.
+- en, novo: On April 15, 2026 a shark attacked a rower in Nouméa, and the city banned swimming and water sports until April 27. On October 8 it banned them again in Magenta bay. Before you go in the water, check the city’s notice and the beach flag. In Nouméa, choose the supervised swimming areas, such as the one at Baie des Citrons. Do not swim alone, at dusk or in murky water.
+- es, antigo: Hay tiburones en la laguna. Sigue las indicaciones locales y evita nadar al atardecer y en agua turbia.
+- es, novo: El 15 de abril de 2026, un tiburón atacó a un remero en Numea, y la ciudad prohibió el baño y los deportes en el mar hasta el 27 de abril. El 8 de octubre los prohibió de nuevo en la bahía de Magenta. Antes de entrar al agua, mira el aviso del ayuntamiento y la bandera de la playa. En Numea, elige las zonas de baño vigiladas, como la de la Baie des Citrons. No nades solo, al atardecer ni en agua turbia.
+- fr, antigo: Il y a des requins dans le lagon. Suivez les consignes locales et évitez de nager au crépuscule et en eau trouble.
+- fr, novo: Le 15 avril 2026, un requin a attaqué un rameur à Nouméa, et la ville a interdit la baignade et les activités nautiques jusqu’au 27 avril. Le 8 octobre, elle les a de nouveau interdites dans la baie de Magenta. Avant d’entrer dans l’eau, consultez l’avis de la mairie et le drapeau de la plage. À Nouméa, préférez les zones de baignade surveillées, comme celle de la baie des Citrons. Ne nagez pas seul, au crépuscule ni en eau trouble.
+- Fonte: Les Nouvelles Calédoniennes: https://www.lnc.nc/article/attaque-de-requin-la-ville-de-noumea-ferme-ses-plages-et-interdit-les-activites-nautiques, 16/04/2026; https://www.lnc.nc/article/risque-requin-les-activites-nautiques-et-la-baignade-de-nouveau-autorisees-a-noumea, 27/04/2026; https://www.lnc.nc/article/la-baignade-et-les-activites-nautiques-interdites-a-magenta-apres-le-reperage-d-un-requin-nourrice, 08/10/2026. Lidas em 24/12/2026
+
+### Troca 4 (leve): aviso com nível, motivo e data, depois de 2024
+- Onde: Dicas de segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Nos trópicos o sol queima rápido. Use chapéu e protetor solar que não agrida o coral.
+- pt, novo: Aviso oficial. Em maio de 2024 houve protestos violentos, com incêndios e saques. Os Estados Unidos põem o território no nível 2, cautela maior, por crime, e pedem mais cuidado à noite fora de Nouméa (21 de maio de 2026). O Canadá pede grande cautela por tensão política e avisa que pode haver bloqueio de estrada sem aviso (15 de outubro de 2026). O Reino Unido não cita área desaconselhada (10 de dezembro de 2025). Não tente passar por um bloqueio e evite dirigir à noite. Leia o aviso do seu governo antes de ir. Emergência: 17 polícia, 15 ambulância, 18 bombeiros, 16 no mar.
+- en, antigo: (acrescentar depois de) In the tropics the sun burns fast. Wear a hat and a reef-safe sunscreen.
+- en, novo: Official advice. In May 2024 there were violent protests, with arson and looting. The United States puts the territory at level 2, increased caution, because of crime, and asks for more care at night outside Nouméa (May 21, 2026). Canada asks for a high degree of caution because of political tension and warns that roadblocks can appear without notice (October 15, 2026). The United Kingdom names no area to avoid (December 10, 2025). Do not try to get through a roadblock and avoid driving at night. Read your government’s advice before you go. Emergency: 17 police, 15 ambulance, 18 fire, 16 at sea.
+- es, antigo: (acrescentar depois de) En los trópicos el sol quema rápido. Usa sombrero y protector solar que no dañe el coral.
+- es, novo: Aviso oficial. En mayo de 2024 hubo protestas violentas, con incendios y saqueos. Estados Unidos pone el territorio en el nivel 2, mayor precaución, por delincuencia, y pide más cuidado de noche fuera de Numea (21 de mayo de 2026). Canadá pide mucha precaución por la tensión política y avisa de que puede haber cortes de carretera sin aviso (15 de octubre de 2026). El Reino Unido no cita ninguna zona desaconsejada (10 de diciembre de 2025). No intentes pasar un corte y evita conducir de noche. Lee el aviso de tu gobierno antes de ir. Emergencias: 17 policía, 15 ambulancia, 18 bomberos, 16 en el mar.
+- fr, antigo: (acrescentar depois de) Sous les tropiques, le soleil brûle vite. Portez un chapeau et une crème solaire sans danger pour les coraux.
+- fr, novo: Avis officiel. En mai 2024, des manifestations violentes ont donné lieu à des incendies et des pillages. Les États-Unis placent le territoire au niveau 2, prudence accrue, à cause de la criminalité, et demandent plus de prudence la nuit hors de Nouméa (21 mai 2026). Le Canada demande une grande prudence à cause des tensions politiques et signale que des barrages routiers peuvent apparaître sans préavis (15 octobre 2026). Le Royaume-Uni ne cite aucune zone déconseillée (10 décembre 2025). N’essayez pas de franchir un barrage et évitez de conduire la nuit. Lisez l’avis de votre gouvernement avant de partir. Urgences : 17 police, 15 ambulance, 18 pompiers, 16 en mer.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/new-caledonia.html, 21/05/2026; https://voyage.gc.ca/destinations/nouvelle-caledonie, 15/10/2026; https://www.gov.uk/foreign-travel-advice/new-caledonia, 10/12/2025; telefones: paises-2.json. Lidas em 24/12/2026
+
+**Conferido e certo:** dengue presente (Canadá); ciclones de dezembro a março citados; números de emergência 15, 17 e 18 (Canadá e paises-2.json).
+
+**Não confirmado:** isenção de visto para brasileiros: só um site comercial (Sherpa) a afirma; o texto manda confirmar no France-Visas. Fim da proibição em Magenta: não achei; o texto não diz se ainda vale. Exigência canadense de passaporte válido por 6 meses vale para canadenses; não pus.
 
 ---
 
@@ -6520,6 +8635,64 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## san-salvador-island (Bahamas)
+**Resultado:** TROCAR GRAVE. Falta a febre amarela, que o turismo oficial exige de quem chega do Brasil. Faltam também tubarões, regras de barco e a espera para voar.
+**Aviso:** EUA nível 2 (28/07/2026, cautela reforçada por crime, sobretudo em Nassau e Freeport; a página cita também tubarões e barcos mal fiscalizados). Reino Unido: nenhuma área desaconselhada (28/05/2026, ainda atual em 19/12/2026). Região do guia: fora das áreas de mais crime, mas a conexão é em Nassau.
+
+### Troca 1 (GRAVE): febre amarela e visto
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) A Bahamasair tem voos de Nassau para o aeroporto de San Salvador (ZSA), com cerca de uma hora de duração. Em algumas épocas há voos fretados e diretos de cidades dos Estados Unidos e do Canadá ligados ao resort da ilha. Velejadores podem ancorar diante de Cockburn Town e usar a pequena marina de Riding Rock.
+- pt, novo: Quem chega do Brasil, ou passou mais de 12 horas num aeroporto de lá, precisa do certificado internacional de vacina contra a febre amarela, a partir de 1 ano de idade. Tome a vacina pelo menos 10 dias antes. O turismo oficial diz que latino-americanos não precisam de visto para menos de 3 meses, mas pede passaporte válido por 6 meses, passagem de volta e reserva de hospedagem. Se o voo faz conexão nos Estados Unidos, o brasileiro precisa também de visto americano.
+- en, antigo: (acrescentar depois de) Bahamasair flies from Nassau to San Salvador airport (ZSA) in about an hour. At some times of year there are charter and direct flights from cities in the United States and Canada linked to the island’s resort. Sailors can anchor off Cockburn Town and use the small Riding Rock marina.
+- en, novo: If you arrive from Brazil, or spent more than 12 hours in an airport there, you need the international yellow fever vaccination certificate, from 1 year of age. Get the vaccine at least 10 days before. The official tourism site says Latin Americans need no visa for under 3 months, but asks for a passport valid for 6 months, a return ticket and booked lodging. If your flight connects in the United States, Brazilians also need a US visa.
+- es, antigo: (acrescentar depois de) Bahamasair tiene vuelos de Nassau al aeropuerto de San Salvador (ZSA), de cerca de una hora. En algunas épocas hay vuelos chárter y directos desde ciudades de Estados Unidos y Canadá ligados al resort de la isla. Los navegantes pueden fondear frente a Cockburn Town y usar la pequeña marina de Riding Rock.
+- es, novo: Si llegas de Brasil, o pasaste más de 12 horas en un aeropuerto de ese país, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde 1 año de edad. Vacúnate al menos 10 días antes. El turismo oficial dice que los latinoamericanos no necesitan visado para menos de 3 meses, pero pide pasaporte válido por 6 meses, billete de vuelta y reserva de alojamiento. Si el vuelo hace escala en Estados Unidos, los brasileños necesitan también visado estadounidense.
+- fr, antigo: (acrescentar depois de) Bahamasair relie Nassau à l’aéroport de San Salvador (ZSA) en une heure environ. À certaines périodes, des vols charters et directs partent de villes des États-Unis et du Canada, liés au resort de l’île. Les plaisanciers peuvent mouiller devant Cockburn Town et utiliser la petite marina de Riding Rock.
+- fr, novo: Si vous arrivez du Brésil, ou si vous avez passé plus de 12 heures dans un aéroport de ce pays, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 1 an. Faites-vous vacciner au moins 10 jours avant. L’office de tourisme indique que les Latino-Américains n’ont pas besoin de visa pour moins de 3 mois, mais demande un passeport valable 6 mois, un billet de retour et une réservation d’hébergement. Si le vol fait escale aux États-Unis, les Brésiliens ont aussi besoin d’un visa américain.
+- Fonte: https://www.bahamas.com/entry-requirements (turismo oficial, sem data; cita o Brasil); https://travelhealthpro.org.uk/countries/the-bahamas; https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html (Brasil fora da lista de isenção) e https://entrybrief.com/br-passport/us/ (guia comercial, 29/11/2026; visto também para trânsito), lida em 24/12/2026
+
+### Troca 2 (GRAVE): espera para voar e câmara hiperbárica
+- Onde: Segurança, item das correntes
+- pt, antigo: (acrescentar depois de) As correntes mudam; siga sempre as instruções do guia de mergulho.
+- pt, novo: Só se sai da ilha de avião ou de barco. Deixe o último dia sem mergulho e espere pelo menos 18 horas depois do último mergulho antes de voar (DAN). Duas páginas comerciais dizem que o resort Club Med tem câmara hiperbárica e médico de mergulho. Não achamos confirmação oficial: pergunte à sua operadora, antes de reservar, se a câmara funciona e se atende quem não é hóspede.
+- en, antigo: (acrescentar depois de) Currents change; always follow your dive guide’s instructions.
+- en, novo: You can only leave the island by plane or boat. Keep the last day free of diving and wait at least 18 hours after your last dive before flying (DAN). Two commercial pages say the Club Med resort has a hyperbaric chamber and a dive doctor. We found no official confirmation: before you book, ask your operator whether the chamber is working and whether it treats people who are not guests.
+- es, antigo: (acrescentar depois de) Las corrientes cambian; siga siempre las instrucciones del guía de buceo.
+- es, novo: De la isla solo se sale en avión o en barco. Deja el último día sin buceo y espera al menos 18 horas después de la última inmersión antes de volar (DAN). Dos páginas comerciales dicen que el resort Club Med tiene cámara hiperbárica y médico de buceo. No encontramos confirmación oficial: antes de reservar, pregunta a tu operadora si la cámara funciona y si atiende a quien no es huésped.
+- fr, antigo: (acrescentar depois de) Les courants changent ; suivez toujours les consignes du guide de plongée.
+- fr, novo: On ne quitte l’île qu’en avion ou en bateau. Gardez le dernier jour sans plongée et attendez au moins 18 heures après la dernière plongée avant de prendre l’avion (DAN). Deux pages commerciales disent que le resort Club Med a un caisson hyperbare et un médecin de plongée. Nous n’avons pas trouvé de confirmation officielle : avant de réserver, demandez à votre club si le caisson fonctionne et s’il soigne les non-résidents de l’hôtel.
+- Fonte: https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/ (sem data); https://www.onlyblue-diving.com/san-salvador-diving-guide/ e https://all-inclusive-guide.com/resorts/club-med-columbus-isle/ (páginas comerciais, sem data), lida em 24/12/2026
+
+### Troca 3 (GRAVE): tubarões e barcos
+- Onde: Segurança, item dos corais
+- pt, antigo: (acrescentar depois de) Não toque nos corais e não alimente os peixes.
+- pt, novo: Tubarões. Os governos dos EUA e do Reino Unido avisam que houve ataques graves e mortes nas Bahamas. Não nade ao anoitecer nem de noite, nunca entre em água onde jogaram isca ou limparam peixe e pergunte na ilha antes de fazer snorkel. Barcos. A fiscalização dos passeios é fraca e já houve mortes. Escolha operadora com licença do Port Department, veja se há colete para cada pessoa e não saia com mar ruim.
+- en, antigo: (acrescentar depois de) Do not touch the corals or feed the fish.
+- en, novo: Sharks. The US and UK governments warn of serious attacks and deaths in the Bahamas. Do not swim at dusk or at night, never enter water where bait was thrown or fish were cleaned, and ask on the island before you snorkel. Boats. Tours are poorly regulated and there have been deaths. Choose an operator with a Port Department licence, check that there is a life jacket for each person and do not go out in bad seas.
+- es, antigo: (acrescentar depois de) No toque los corales ni alimente a los peces.
+- es, novo: Tiburones. Los gobiernos de Estados Unidos y del Reino Unido avisan de ataques graves y muertes en las Bahamas. No nades al anochecer ni de noche, nunca entres en agua donde echaron carnada o limpiaron pescado y pregunta en la isla antes de hacer esnórquel. Barcos. La vigilancia de los paseos es débil y ya hubo muertes. Elige una operadora con licencia del Port Department, comprueba que haya un chaleco por persona y no salgas con mala mar.
+- fr, antigo: (acrescentar depois de) Ne touchez pas les coraux et ne nourrissez pas les poissons.
+- fr, novo: Requins. Les gouvernements des États-Unis et du Royaume-Uni signalent des attaques graves et des morts aux Bahamas. Ne nagez pas au crépuscule ni la nuit, n’entrez jamais dans une eau où l’on a jeté des appâts ou vidé du poisson, et renseignez-vous sur l’île avant de faire du snorkeling. Bateaux. Les sorties sont mal contrôlées et il y a eu des morts. Choisissez un opérateur agréé par le Port Department, vérifiez qu’il y a un gilet par personne et ne sortez pas par mauvaise mer.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/the-bahamas.html (28/07/2026, revista em 17/09/2026); https://www.gov.uk/foreign-travel-advice/bahamas/safety-and-security, lida em 24/12/2026
+
+### Troca 4 (leve): avisos oficiais
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Na temporada de furacões, acompanhe os alertas oficiais.
+- pt, novo: Avisos oficiais. Os EUA pedem cautela reforçada nas Bahamas (nível 2 de 4, 28 de julho de 2026) por crime violento, quase todo em Nassau e Freeport. Quem faz conexão em Nassau deve evitar a área ao sul da Shirley Street e ruas vazias à noite. O Reino Unido não desaconselha nenhuma área e diz que as ilhas de fora têm menos crime (página atualizada em 28 de maio de 2026). A água da torneira pode não ser segura nas ilhas de fora. Emergência: 919 ou 911. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) In hurricane season, follow the official alerts.
+- en, novo: Official advice. The US advises increased caution in the Bahamas (level 2 of 4, July 28, 2026) because of violent crime, most of it in Nassau and Freeport. If you connect in Nassau, avoid the area south of Shirley Street and empty streets at night. The UK advises against no area and says the outer islands have less crime (page updated May 28, 2026). Tap water may not be safe on the outer islands. Emergency: 919 or 911. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) En temporada de huracanes, siga los avisos oficiales.
+- es, novo: Avisos oficiales. Estados Unidos pide mayor precaución en las Bahamas (nivel 2 de 4, 28 de julio de 2026) por crimen violento, casi todo en Nassau y Freeport. Si haces escala en Nassau, evita la zona al sur de Shirley Street y las calles vacías de noche. El Reino Unido no desaconseja ninguna zona y dice que las islas de fuera tienen menos crimen (página actualizada el 28 de mayo de 2026). El agua del grifo puede no ser segura en las islas de fuera. Emergencias: 919 o 911. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Pendant la saison des ouragans, suivez les alertes officielles.
+- fr, novo: Avis officiels. Les États-Unis recommandent une prudence accrue aux Bahamas (niveau 2 sur 4, 28 juillet 2026) en raison de crimes violents, surtout à Nassau et Freeport. Si vous faites escale à Nassau, évitez le secteur au sud de Shirley Street et les rues vides la nuit. Le Royaume-Uni ne déconseille aucune zone et dit que les îles extérieures ont moins de criminalité (page mise à jour le 28 mai 2026). L’eau du robinet peut ne pas être sûre dans les îles extérieures. Urgences : 919 ou 911. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/the-bahamas.html (28/07/2026); https://www.gov.uk/foreign-travel-advice/bahamas (28/05/2026) e /safety-and-security; telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+**Conferido e certo:** atendimento médico básico e remoção para Nassau; voos de Nassau; furacões de junho a novembro; certificação para os paredões.
+**Não confirmado:** se todos os hotéis voltaram depois do furacão Melissa (outubro de 2025): o Club Med chamou os funcionários de volta em dezembro de 2025 (Tribune), sem notícia posterior. Confirmar com o hotel. A câmara do Club Med só aparece em páginas comerciais; em Nassau os relatos são contraditórios.
+**Parecido ou fraco:** não.
+
+---
+
 ## santa-ana-volcano (El Salvador)
 **Resultado:** TROCAR GRAVE. Falta a exigência de febre amarela para quem vem do Brasil. Faltam também o estado de exceção e as restrições por vento na cratera.
 **Aviso:** EUA nível 1 (25/06/2026, precauções normais; estado de exceção em vigor); Reino Unido: não desaconselha nada (05/11/2026). Região do guia: fora de área desaconselhada.
@@ -6686,6 +8859,52 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## sint-maarten (Sint Maarten, Reino dos Países Baixos)
+**Resultado:** TROCAR GRAVE. Falta a febre amarela exigida de quem chega do Brasil e o formulário de entrada. Também falta dizer que não há câmara hiperbárica.
+**Aviso:** EUA nível 1 (24/08/2026, precauções normais; furtos e arrombamento de carros). Reino Unido: nenhuma área desaconselhada (10/12/2025). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): febre amarela, visto e formulário de entrada
+- Onde: Como chegar, De avião
+- pt, antigo: (acrescentar depois de) Voos diretos de várias cidades das Américas e da Europa pousam no Princesa Juliana, na parte neerlandesa.
+- pt, novo: Quem chega do Brasil precisa do certificado internacional de vacina contra a febre amarela, a partir dos 9 meses de idade. Tome a vacina pelo menos 10 dias antes. Brasileiros não precisam de visto para visita curta. O passaporte deve valer pelo menos 6 meses depois da chegada. Todos têm de preencher o formulário de entrada (ED card), grátis, em entry.sx, até 7 dias antes de chegar. Se o voo faz conexão nos Estados Unidos, o brasileiro precisa também de visto americano.
+- en, antigo: (acrescentar depois de) Direct flights from several cities in the Americas and Europe land at Princess Juliana, on the Dutch side.
+- en, novo: If you arrive from Brazil, you need the international yellow fever vaccination certificate, from 9 months of age. Get the vaccine at least 10 days before. Brazilians do not need a visa for a short visit. Your passport should be valid for at least 6 months after arrival. Everyone must fill in the entry form (ED card), free, at entry.sx, up to 7 days before arrival. If your flight connects in the United States, Brazilians also need a US visa.
+- es, antigo: (acrescentar depois de) Vuelos directos desde varias ciudades de las Américas y de Europa aterrizan en el Princesa Juliana, en la parte neerlandesa.
+- es, novo: Si llegas de Brasil, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde los 9 meses de edad. Vacúnate al menos 10 días antes. Los brasileños no necesitan visado para una visita corta. El pasaporte debe valer al menos 6 meses después de la llegada. Todos deben rellenar el formulario de entrada (ED card), gratuito, en entry.sx, hasta 7 días antes de llegar. Si el vuelo hace escala en Estados Unidos, los brasileños necesitan también visado estadounidense.
+- fr, antigo: (acrescentar depois de) Des vols directs depuis plusieurs villes des Amériques et d’Europe atterrissent à Princess Juliana, côté néerlandais.
+- fr, novo: Si vous arrivez du Brésil, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 9 mois. Faites-vous vacciner au moins 10 jours avant. Les Brésiliens n’ont pas besoin de visa pour un court séjour. Le passeport doit être valable au moins 6 mois après l’arrivée. Tout le monde doit remplir le formulaire d’entrée (ED card), gratuit, sur entry.sx, jusqu’à 7 jours avant l’arrivée. Si le vol fait escale aux États-Unis, les Brésiliens ont aussi besoin d’un visa américain.
+- Fonte: https://travelhealthpro.org.uk/country/44/bonaire-caribbean-islands-netherlands (sem data); https://gov.uk/foreign-travel-advice/st-maarten/entry-requirements; https://www.netherlandsworldwide.nl/caribbean-visa/visa-needed-caribbean (sem data; Brasil na lista sem visto); https://www.vacationstmaarten.com/plan-your-vacation/travel-entry-requirement/ e https://www.caribjournal.com/2026/11/25/travelers-to-st-maarten-must-do-this-1-thing-before-boarding-their-flight/ (25/11/2026); https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html (Brasil fora da lista de isenção) e https://entrybrief.com/br-passport/us/ (guia comercial, 29/11/2026; visto também para trânsito); 10 dias: https://www.bahamas.com/entry-requirements (regra geral do certificado), lida em 24/12/2026
+
+### Troca 2 (GRAVE): não há câmara hiperbárica; espera para voar
+- Onde: Segurança, item do parque marinho
+- pt, antigo: (acrescentar depois de) Mergulhe com centros licenciados.
+- pt, novo: Sint Maarten não tem câmara hiperbárica: um acidente de mergulho grave exige levar a pessoa para outra ilha. Mergulhe com folga nos limites, tenha seguro de mergulho com remoção aérea e pergunte ao centro qual é o plano de emergência. Espere pelo menos 18 horas depois do último mergulho antes de voar (DAN), também nos voos curtos para Saba e Statia.
+- en, antigo: (acrescentar depois de) Dive with licensed centres.
+- en, novo: Sint Maarten has no hyperbaric chamber: a serious dive accident means moving the person to another island. Dive well within the limits, have dive insurance with air evacuation and ask the centre about its emergency plan. Wait at least 18 hours after your last dive before flying (DAN), including the short flights to Saba and Statia.
+- es, antigo: (acrescentar depois de) Bucee con centros autorizados.
+- es, novo: Sint Maarten no tiene cámara hiperbárica: un accidente de buceo grave obliga a llevar a la persona a otra isla. Bucea con margen en los límites, lleva seguro de buceo con evacuación aérea y pregunta al centro cuál es su plan de emergencia. Espera al menos 18 horas después de la última inmersión antes de volar (DAN), también en los vuelos cortos a Saba y Statia.
+- fr, antigo: (acrescentar depois de) Plongez avec des centres agréés.
+- fr, novo: Sint Maarten n’a pas de caisson hyperbare : un accident de plongée grave oblige à transférer la personne sur une autre île. Plongez en gardant une marge, prenez une assurance plongée avec évacuation aérienne et demandez au centre son plan d’urgence. Attendez au moins 18 heures après la dernière plongée avant de prendre l’avion (DAN), y compris pour les vols courts vers Saba et Statia.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/sint-maarten.html (24/08/2026: "no decompression chamber"); https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/ (sem data), lida em 24/12/2026
+
+### Troca 3 (leve): avisos oficiais
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Antes de viajar, confira as regras de entrada para Sint Maarten e os avisos oficiais de viagem do seu país.
+- pt, novo: Avisos oficiais. Os EUA põem Sint Maarten no nível 1 de 4, precauções normais (24 de agosto de 2026), e citam furtos e arrombamento de carros nas áreas turísticas. Há um só hospital na parte neerlandesa, e casos graves são levados para fora: tenha seguro com remoção aérea. O Reino Unido não desaconselha nenhuma área (página atualizada em 10 de dezembro de 2025) e pede para evitar lugares isolados à noite. Na parte neerlandesa, polícia 911, ambulância 912, resgate no mar 913. Esses números não valem no lado francês. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) Before you travel, check the entry rules for Sint Maarten and your country’s official travel advice.
+- en, novo: Official advice. The US puts Sint Maarten at level 1 of 4, normal precautions (August 24, 2026), and mentions theft and car break-ins in tourist areas. There is only one hospital on the Dutch side, and serious cases are taken elsewhere: have insurance with air evacuation. The UK advises against no area (page updated December 10, 2025) and asks you to avoid isolated places after dark. On the Dutch side, police 911, ambulance 912, rescue at sea 913. These numbers do not work on the French side. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) Antes de viajar, revise las reglas de entrada a Sint Maarten y los avisos oficiales de viaje de su país.
+- es, novo: Avisos oficiales. Estados Unidos pone a Sint Maarten en el nivel 1 de 4, precauciones normales (24 de agosto de 2026), y menciona hurtos y robos en autos en las zonas turísticas. Hay un solo hospital en la parte neerlandesa, y los casos graves se trasladan fuera: lleva seguro con evacuación aérea. El Reino Unido no desaconseja ninguna zona (página actualizada el 10 de diciembre de 2025) y pide evitar lugares aislados de noche. En la parte neerlandesa, policía 911, ambulancia 912, rescate en el mar 913. Estos números no valen en el lado francés. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Avant de partir, vérifiez les règles d’entrée à Sint Maarten et les conseils officiels aux voyageurs de votre pays.
+- fr, novo: Avis officiels. Les États-Unis placent Sint Maarten au niveau 1 sur 4, précautions normales (24 août 2026), et signalent des vols, y compris dans les voitures, dans les zones touristiques. Il n’y a qu’un hôpital du côté néerlandais, et les cas graves sont transférés ailleurs : prenez une assurance avec évacuation aérienne. Le Royaume-Uni ne déconseille aucune zone (page mise à jour le 10 décembre 2025) et demande d’éviter les lieux isolés la nuit. Du côté néerlandais, police 911, ambulance 912, secours en mer 913. Ces numéros ne valent pas du côté français. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/sint-maarten.html (24/08/2026); https://www.gov.uk/foreign-travel-advice/st-maarten (10/12/2025); telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+**Conferido e certo:** aviso sobre o jato dos aviões em Maho, já claro no texto; furacões de junho a novembro (gov.uk); balsa e voo para Saba e Statia (o barco para Saba hoje é o Makana, sabaferry.com).
+**Não confirmado:** se o teleférico Soualiga Sky Explorer abre todos os dias (só achei páginas de venda): vale dizer "confirme com a operadora". Preço da etiqueta da Nature Foundation. Telefone dos bombeiros: as fontes divergem (919 ou 120), por isso não entrou.
+**Parecido ou fraco:** não.
+
+---
+
 ## tai-national-park (Costa do Marfim)
 **Resultado:** TROCAR GRAVE. A base indicada, a cidade de Taï, fica a poucos quilômetros do rio da fronteira com a Libéria. O Reino Unido só aceita viagem essencial a menos de 20 km dessa fronteira, por milícias violentas, e o guia não conta isso. Não é modelo de guerra automático (EUA nível 2; Reino Unido "só essencial"), mas o alerta tem de abrir a página.
 **Aviso:** EUA nível 2 (18/02/2026: crime, terrorismo, distúrbios, saúde, pirataria); nível 4 só na fronteira norte. Reino Unido (atualizado em 09/11/2026, válido em 21/12/2026): só viagem essencial a menos de 20 km da Libéria (violência de milícias); não viajar a menos de 40 km de Mali e Burkina Faso. Região do guia: a cidade de Taï e o oeste do parque estão DENTRO da faixa de 20 km; o leste fica fora.
@@ -6847,6 +9066,196 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## abrolhos-marine-national-park (Brasil)
+**Resultado:** TROCAR LEVE. Texto certo no essencial; faltam a espera antes de voar, o socorro em alto-mar e o aviso oficial.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido não desaconselha (válido em 23/12/2026, atualizado em 17/11/2026), salvo rios do oeste do Amazonas. Região do guia: fora de área desaconselhada.
+
+### Troca 1 (leve): credencial, batismo e espera antes de voar
+- Onde: Segurança, linha do mergulho (inteiro)
+- pt, antigo: Mergulho autônomo só com certificação; respeite os limites de profundidade e o guia.
+- pt, novo: Mergulho autônomo pede credencial; quem não tem só pode fazer batismo, com instrutor. Pela norma do parque, o primeiro mergulho é em menos de 12 m. Respeite o guia e a profundidade. Antes de voar, espere pelo menos 12 horas depois de um só mergulho simples e 18 horas depois de vários (DAN).
+- en, antigo: Scuba dive only if certified; respect depth limits and the guide.
+- en, novo: Scuba diving requires certification; without it you can only do an introductory dive with an instructor. Under park rules, the first dive is shallower than 12 m. Respect the guide and the depth. Before flying, wait at least 12 hours after a single simple dive and 18 hours after several (DAN).
+- es, antigo: Buceo autónomo solo con certificación; respete los límites de profundidad y al guía.
+- es, novo: El buceo autónomo exige certificación; quien no la tiene solo puede hacer un bautismo, con instructor. Según la norma del parque, la primera inmersión es a menos de 12 m. Respeta al guía y la profundidad. Antes de volar, espera al menos 12 horas después de una sola inmersión simple y 18 horas después de varias (DAN).
+- fr, antigo: Plongée bouteille uniquement avec un brevet ; respectez les limites de profondeur et le guide.
+- fr, novo: La plongée en bouteille exige un brevet ; sans brevet, seul un baptême avec moniteur est possible. Selon la règle du parc, la première plongée se fait à moins de 12 m. Respectez le guide et la profondeur. Avant de prendre l’avion, attendez au moins 12 heures après une seule plongée simple et 18 heures après plusieurs (DAN).
+- Fonte: Portaria ICMBio 138/2012, https://assiste.icmbio.gov.br/cepsul/images/stories/legislacao/Portaria/2012/p_icmbio_138_2012_parquenacionalmarinhoabrolhos_ba.pdf ; https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/. Lida em 24/12/2026
+
+### Troca 2 (leve): socorro longe da costa
+- Onde: Segurança, primeira linha
+- pt, antigo: (acrescentar depois de) A travessia pode ser longa e com mar agitado: tome remédio para enjoo antes de embarcar.
+- pt, novo: O arquipélago fica a cerca de 70 km da costa: o socorro demora. Vá só com operadora autorizada pelo ICMBio e confira se há oxigênio a bordo, que a norma do parque exige. Se a operadora cancelar por vento, não procure outro barco.
+- en, antigo: (acrescentar depois de) The crossing can be long and rough: take seasickness medicine before boarding.
+- en, novo: The islands are about 70 km offshore: help takes time. Only go with an operator authorised by ICMBio and check that there is oxygen on board, which park rules require. If the operator cancels because of wind, do not look for another boat.
+- es, antigo: (acrescentar depois de) La travesía puede ser larga y con mar movido: tome un remedio para el mareo antes de embarcar.
+- es, novo: El archipiélago está a unos 70 km de la costa: la ayuda tarda. Ve solo con una operadora autorizada por el ICMBio y comprueba que haya oxígeno a bordo, que la norma del parque exige. Si la operadora cancela por viento, no busques otro barco.
+- fr, antigo: (acrescentar depois de) La traversée peut être longue et agitée : prenez un médicament contre le mal de mer avant d’embarquer.
+- fr, novo: L’archipel est à environ 70 km de la côte : les secours mettent du temps. N’y allez qu’avec un opérateur autorisé par l’ICMBio et vérifiez qu’il y a de l’oxygène à bord, exigé par la règle du parc. Si l’opérateur annule à cause du vent, ne cherchez pas un autre bateau.
+- Fonte: Portaria ICMBio 138/2012, art. 14; distância: o próprio guia. Lida em 24/12/2026
+
+### Troca 3 (leve): preço pode ter mudado
+- Onde: Custos
+- pt, antigo: (acrescentar depois de) Desde 1º de novembro de 2025, o ingresso no parque custa R$ 20 por pessoa (Portaria ICMBio 4423/2025). O passeio de barco, o mergulho e o equipamento são pagos à operadora, e os preços variam por barco e por época; confirme antes de reservar.
+- pt, novo: Não achamos tabela nova até 24 de dezembro de 2026: confirme o ingresso com a operadora ou o parque.
+- en, antigo: (acrescentar depois de) Since 1 November 2025, park entry costs R$ 20 per person (ICMBio Ordinance 4423/2025). The boat trip, diving and equipment are paid to the operator, and prices vary by boat and season; confirm before booking.
+- en, novo: We found no newer price list up to 24 December 2026: confirm the ticket price with the operator or the park.
+- es, antigo: (acrescentar depois de) Desde el 1 de noviembre de 2025, la entrada al parque cuesta R$ 20 por persona (Ordenanza ICMBio 4423/2025). El paseo en barco, el buceo y el equipo se pagan al operador, y los precios varían según el barco y la época; confirme antes de reservar.
+- es, novo: No encontramos una tabla nueva hasta el 24 de diciembre de 2026: confirma la entrada con la operadora o el parque.
+- fr, antigo: (acrescentar depois de) Depuis le 1er novembre 2025, l’entrée dans le parc coûte 20 R$ par personne (arrêté ICMBio 4423/2025). La sortie en bateau, la plongée et l’équipement se paient à l’opérateur, et les prix varient selon le bateau et la saison ; vérifiez avant de réserver.
+- fr, novo: Nous n’avons pas trouvé de nouveau tarif au 24 décembre 2026 : confirmez l’entrée auprès de l’opérateur ou du parc.
+- Fonte: https://www.mercadoeeventos.com.br/?p=657151 (16/10/2025); busca sem resultado de portaria de 2026 para Abrolhos. Lida em 24/12/2026
+
+### Troca 4 (leve): aviso oficial, visto e vacina
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Leve protetor solar, chapéu e água: quase não há sombra no barco nem nas ilhas.
+- pt, novo: Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). O Reino Unido não desaconselha esta região (23 de dezembro de 2026). Leia o aviso do seu governo antes de ir. Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar. Outros países: veja com o consulado do Brasil. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Febre amarela: a vacina é indicada em partes da Bahia. Pergunte a um serviço de saúde pelo menos 10 dias antes.
+- en, antigo: (acrescentar depois de) Bring sunscreen, a hat and water: there is almost no shade on the boat or the islands.
+- en, novo: Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). The United Kingdom does not advise against this region (23 December 2026). Read your government’s advice before you go. Visa: holders of United States, Canadian or Australian passports need an e-Visa before boarding. Other countries: check with the Brazilian consulate. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Yellow fever: the vaccine is advised for parts of Bahia. Ask a health service at least 10 days before.
+- es, antigo: (acrescentar depois de) Lleve protector solar, sombrero y agua: casi no hay sombra en el barco ni en las islas.
+- es, novo: Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). El Reino Unido no desaconseja esta región (23 de diciembre de 2026). Lee el aviso de tu gobierno antes de ir. Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar. Otros países: consulta con el consulado de Brasil. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Fiebre amarilla: la vacuna se aconseja en partes de Bahía. Pregunta en un servicio de salud al menos 10 días antes.
+- fr, antigo: (acrescentar depois de) Emportez crème solaire, chapeau et eau : il n’y a presque pas d’ombre sur le bateau ni sur les îles.
+- fr, novo: Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Le Royaume-Uni ne déconseille pas cette région (23 décembre 2026). Lisez l’avis de votre gouvernement avant de partir. Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer. Autres pays : voyez avec le consulat du Brésil. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Fièvre jaune : le vaccin est conseillé dans certaines parties de Bahia. Demandez à un service de santé au moins 10 jours avant.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/brazil.html (31/08/2026); https://www.gov.uk/foreign-travel-advice/brazil (válido em 23/12/2026); visto e febre amarela: ver /home/claude/l11/bloco-brasil.md. Lida em 24/12/2026
+
+**Conferido e certo:** R$ 20 desde 1º/11/2025, com isenção para moradores (Mercado & Eventos); visita só com operadora autorizada, monitor na trilha e pernoite a bordo permitidos (Portaria 138/2012); saída de Caravelas de manhã, com passeio de um dia ou de vários; temporada das jubartes de julho ao começo de novembro. Nenhum fechamento achado hoje.
+
+**Não confirmado:** tempo exato de travessia ("algumas horas" pode ficar); ingresso de novembro de 2026 em diante; hospital com soro em Caravelas e Prado: não aparecem na lista do Ministério da Saúde (o mais perto é Alcobaça, Hospital São Bernardo).
+
+---
+
+## emas-national-park (Brasil)
+**Resultado:** TROCAR LEVE. O guia manda ver os bichos ao amanhecer e ao entardecer, mas sem condutor o parque só abre das 8h às 17h. E indica um acesso que não está na lista do ICMBio.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido: só desaconselha, salvo viagem essencial, rios do oeste do Amazonas (17/11/2026, válida em 23/12/2026). Região do guia: fora da área desaconselhada.
+
+### Troca 1 (leve): horário do amanhecer e do entardecer
+- Onde: O que fazer, Safári de cerrado
+- pt, antigo: (acrescentar depois de) Rodar devagar pelos campos ao amanhecer e ao entardecer é a melhor chance de ver ema, veado-campeiro, tamanduá-bandeira e lobo-guará.
+- pt, novo: Sem condutor, o parque abre das 8h às 17h. Para entrar das 5h às 22h, só com condutor autorizado e reserva feita antes.
+- en, antigo: (acrescentar depois de) Driving slowly through the grasslands at dawn and dusk is the best chance to see rheas, pampas deer, giant anteaters and maned wolves.
+- en, novo: Without a guide, the park opens from 8 am to 5 pm. To be inside between 5 am and 10 pm you need an authorised guide booked in advance.
+- es, antigo: (acrescentar depois de) Recorrer despacio los campos al amanecer y al atardecer es la mejor oportunidad de ver ñandú, venado de las pampas, oso hormiguero gigante y aguará guazú.
+- es, novo: Sin guía, el parque abre de 8 a 17 h. Para entrar de 5 a 22 h hace falta un guía autorizado y reserva previa.
+- fr, antigo: (acrescentar depois de) Rouler lentement dans les prairies à l’aube et au crépuscule est la meilleure chance de voir nandous, cerfs des pampas, tamanoirs et loups à crinière.
+- fr, novo: Sans guide, le parc ouvre de 8 h à 17 h. Pour y être entre 5 h et 22 h, il faut un guide autorisé, réservé à l’avance.
+- Fonte: ICMBio, https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-das-emas/informacoes-sobre-visitacao-2013-parna-das-emas, sem data, lida em 24/12/2026
+
+### Troca 2 (leve): portões oficiais
+- Onde: Como chegar, Serranópolis
+- pt, antigo: Acesso pelo lado leste.
+- pt, novo: Não é entrada oficial de visitantes. O ICMBio lista só duas: o portão do Bandeira, por Chapadão do Céu ou Costa Rica (MS), e o do Jacuba, por Mineiros. Os dois fecham das 12h às 13h.
+- en, antigo: Access from the east side.
+- en, novo: It is not an official visitor entrance. ICMBio lists only two: the Bandeira gate, via Chapadão do Céu or Costa Rica (MS), and the Jacuba gate, via Mineiros. Both close from noon to 1 pm.
+- es, antigo: Acceso por el lado este.
+- es, novo: No es una entrada oficial de visitantes. El ICMBio cita solo dos: el portón Bandeira, por Chapadão do Céu o Costa Rica (MS), y el Jacuba, por Mineiros. Los dos cierran de 12 a 13 h.
+- fr, antigo: Accès par le côté est.
+- fr, novo: Ce n’est pas une entrée officielle pour les visiteurs. L’ICMBio n’en cite que deux : le portail Bandeira, par Chapadão do Céu ou Costa Rica (MS), et le portail Jacuba, par Mineiros. Les deux ferment de midi à 13 h.
+- Fonte: ICMBio, https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-das-emas/informacoes-sobre-visitacao-2013-parna-das-emas, sem data, lida em 24/12/2026
+
+### Troca 3 (leve): entrada gratuita
+- Onde: Custos
+- pt, antigo: O parque não aparece na tabela de ingressos do ICMBio em vigor desde 1º de novembro de 2025.
+- pt, novo: A entrada é gratuita e não precisa de reserva, segundo o ICMBio.
+- en, antigo: The park does not appear on the ICMBio entrance-fee table in force since 1 November 2025.
+- en, novo: Entry is free and needs no booking, according to ICMBio.
+- es, antigo: El parque no figura en la tabla de entradas del ICMBio vigente desde el 1 de noviembre de 2025.
+- es, novo: La entrada es gratuita y no necesita reserva, según el ICMBio.
+- fr, antigo: Le parc ne figure pas dans la grille des droits d’entrée de l’ICMBio en vigueur depuis le 1er novembre 2025.
+- fr, novo: L’entrée est gratuite et sans réservation, selon l’ICMBio.
+- Fonte: ICMBio, https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-das-emas/informacoes-sobre-visitacao-2013-parna-das-emas, sem data, lida em 24/12/2026
+
+### Troca 4 (leve): o que fazer com picada de cobra
+- Onde: Segurança
+- pt, antigo: (acrescentar depois de) Leve água, comida e combustível: as distâncias são grandes e não há serviços dentro do parque.
+- pt, novo: Picada de cobra: mantenha a pessoa parada e tire anéis e sapato apertado antes de inchar. Não amarre, não corte e não chupe o local. Ligue 192 ou 193 e vá logo a um hospital com soro. Antes da viagem, veja no site do Ministério da Saúde qual é o hospital de referência mais perto.
+- en, antigo: (acrescentar depois de) Carry water, food and fuel: distances are long and there are no services inside the park.
+- en, novo: Snakebite: keep the person still and take off rings and tight shoes before the swelling starts. Do not tie, cut or suck the bite. Call 192 or 193 and get to a hospital with antivenom fast. Before the trip, look up the nearest reference hospital on the Brazilian Ministry of Health website.
+- es, antigo: (acrescentar depois de) Lleve agua, comida y combustible: las distancias son grandes y no hay servicios dentro del parque.
+- es, novo: Mordedura de serpiente: mantén a la persona quieta y quítale anillos y calzado apretado antes de que se hinche. No ates, no cortes ni chupes la herida. Llama al 192 o al 193 y ve enseguida a un hospital con suero. Antes del viaje, busca en la web del Ministerio de Salud de Brasil el hospital de referencia más cercano.
+- fr, antigo: (acrescentar depois de) Emportez eau, nourriture et carburant : les distances sont longues et il n’y a aucun service dans le parc.
+- fr, novo: Morsure de serpent : gardez la personne immobile et retirez bagues et chaussures serrées avant que cela n’enfle. Ne posez pas de garrot, n’incisez pas et n’aspirez pas la plaie. Appelez le 192 ou le 193 et allez vite dans un hôpital qui a du sérum. Avant le voyage, cherchez l’hôpital de référence le plus proche sur le site du ministère de la Santé du Brésil.
+- Fonte: Secretaria da Saúde do Paraná, https://www.saude.pr.gov.br/Pagina/Acidentes-por-animais-peconhentos, sem data; lista de hospitais com soro por estado: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia/hospitais-de-referencia-para-atendimento, 24/07/2026. Lidas em 24/12/2026
+
+### Troca 5 (leve): avisos oficiais, visto, vacina e telefones (bloco comum do Brasil)
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Leve água, comida e combustível: as distâncias são grandes e não há serviços dentro do parque.
+- pt, novo: Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). Pedem para não ir a favelas nem a menos de 160 km de boa parte das fronteiras terrestres. O Reino Unido só desaconselha viagens não essenciais a alguns rios do oeste do Amazonas (23 de dezembro de 2026). Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar, desde 10 de abril de 2025. Britânicos e espanhóis não precisam para turismo de até 90 dias. Outros países: veja com o consulado do Brasil. Febre amarela: o Brasil não exige a vacina da maioria dos visitantes, mas o Ministério da Saúde a recomenda no país inteiro. Tome pelo menos 10 dias antes. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Leia o aviso do seu governo antes de ir.
+- en, antigo: (acrescentar depois de) Carry water, food and fuel: distances are long and there are no services inside the park.
+- en, novo: Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). It says not to go to favelas or within 160 km of most of the land borders. The United Kingdom only advises against non-essential travel on some rivers in western Amazonas (23 December 2026). Visa: holders of United States, Canadian or Australian passports have needed an e-Visa before boarding since 10 April 2025. British and Spanish visitors do not need one for tourism of up to 90 days. Other countries: check with the Brazilian consulate. Yellow fever: Brazil does not require the vaccine from most visitors, but the Ministry of Health recommends it for the whole country. Have it at least 10 days before. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Read your government’s advice before you go.
+- es, antigo: (acrescentar depois de) Lleve agua, comida y combustible: las distancias son grandes y no hay servicios dentro del parque.
+- es, novo: Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). Pide no ir a favelas ni a menos de 160 km de buena parte de las fronteras terrestres. El Reino Unido solo desaconseja los viajes no esenciales a algunos ríos del oeste de Amazonas (23 de diciembre de 2026). Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar, desde el 10 de abril de 2025. Británicos y españoles no lo necesitan para turismo de hasta 90 días. Otros países: consulta con el consulado de Brasil. Fiebre amarilla: Brasil no exige la vacuna a la mayoría de los visitantes, pero el Ministerio de Salud la recomienda en todo el país. Póntela al menos 10 días antes. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Lee el aviso de tu gobierno antes de ir.
+- fr, antigo: (acrescentar depois de) Emportez eau, nourriture et carburant : les distances sont longues et il n’y a aucun service dans le parc.
+- fr, novo: Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Ils demandent de ne pas aller dans les favelas ni à moins de 160 km d’une bonne partie des frontières terrestres. Le Royaume-Uni déconseille seulement les voyages non essentiels sur certains fleuves de l’ouest de l’Amazonas (23 décembre 2026). Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer, depuis le 10 avril 2025. Britanniques et Espagnols n’en ont pas besoin pour un séjour touristique de 90 jours au plus. Autres pays : voyez avec le consulat du Brésil. Fièvre jaune : le Brésil n’exige pas le vaccin de la plupart des visiteurs, mais le ministère de la Santé le recommande dans tout le pays. Faites-le au moins 10 jours avant. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Lisez l’avis de votre gouvernement avant de partir.
+- Fonte: bloco comum /home/claude/l11/bloco-brasil.md (EUA: https://travel.state.gov/en/international-travel/travel-advisories/brazil.html, 31/08/2026; Reino Unido: https://www.gov.uk/foreign-travel-advice/brazil, atualizada em 17/11/2026, válida em 23/12/2026), lidas em 24/12/2026
+
+**Conferido e certo:** até as 21h na época dos cupinzeiros luminosos (ICMBio); fogo proibido; seca de maio a setembro; água, comida e combustível.
+
+**Não confirmado:** distância do portão Bandeira a Chapadão do Céu: a própria página do ICMBio dá 30 km e 47 km; não pus número. Contato do parque: (64) 99972-8176.
+
+**Parecido ou fraco:** curto, mas próprio. As duas trocas depois da linha 82 entram nesta ordem: cobra, depois avisos.
+
+**Fonte da frase sobre febre amarela:** Nota Técnica 86/2026 do Ministério da Saúde (07/12/2026), que trata o Brasil inteiro como área de recomendação da vacina.
+
+---
+
+## etosha-national-park (Namíbia)
+**Resultado:** TROCAR LEVE. A febre amarela já está certa. O visto ficou vago (brasileiro não precisa para turismo), e o guia não conta os incêndios de 2025 e 2026.
+**Aviso:** EUA nível 2 (15/05/2026: crime e saúde, por falta de hospitais fora das cidades grandes); Reino Unido não cita área desaconselhada (10/12/2025, ainda atual em 30/11/2026). Região do guia: fora de área desaconselhada; o nível 2 vale para o país todo.
+
+### Troca 1 (leve): visto para brasileiros
+- Onde: Como chegar, Visto
+- pt, antigo: as regras de visto da Namíbia mudaram em 2025; confirme no consulado antes de viajar
+- pt, novo: brasileiros não precisam de visto para turismo, segundo o Ministério do Interior da Namíbia; outras nacionalidades passaram a precisar em 2025; confirme no consulado antes de viajar
+- en, antigo: Namibia's visa rules changed in 2025; check with the consulate before you travel
+- en, novo: Brazilians do not need a visa for tourism, according to Namibia’s Ministry of Home Affairs; other nationalities have needed one since 2025; check with the consulate before you travel
+- es, antigo: las reglas de visado de Namibia cambiaron en 2025; confírmelas en el consulado antes de viajar
+- es, novo: los brasileños no necesitan visa para turismo, según el Ministerio del Interior de Namibia; otras nacionalidades la necesitan desde 2025; confírmalo en el consulado antes de viajar
+- fr, antigo: les règles de visa de la Namibie ont changé en 2025 ; vérifiez auprès du consulat avant de partir
+- fr, novo: les Brésiliens n’ont pas besoin de visa pour le tourisme, selon le ministère de l’Intérieur de Namibie ; d’autres nationalités en ont besoin depuis 2025 ; vérifiez auprès du consulat avant de partir
+- Fonte: Ministério do Interior da Namíbia, https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf, sem data, lida em 24/12/2026
+
+### Troca 2 (leve): febre amarela: prazo e conexão
+- Onde: Dicas de segurança, Febre amarela
+- pt, antigo: A Namíbia exige o certificado internacional de vacinação contra a febre amarela de quem chega de países com risco, como o Brasil. Confirme antes de viajar.
+- pt, novo: A Namíbia exige o certificado internacional de vacinação contra a febre amarela de quem chega de países com risco, como o Brasil. A África do Sul, onde fica a conexão mais comum, exige o mesmo. Tome a vacina pelo menos 10 dias antes. Na chegada, passe pelo controle de saúde (Port Health) antes da imigração.
+- en, antigo: Namibia requires the international certificate of vaccination against yellow fever from travelers arriving from at-risk countries, such as Brazil. Check before you travel.
+- en, novo: Namibia requires the international certificate of vaccination against yellow fever from travelers arriving from at-risk countries, such as Brazil. South Africa, the most common connection, requires the same. Get the vaccine at least 10 days ahead. On arrival, go through Port Health before immigration.
+- es, antigo: Namibia exige el certificado internacional de vacunación contra la fiebre amarilla a quienes llegan de países con riesgo, como Brasil. Confírmelo antes de viajar.
+- es, novo: Namibia exige el certificado internacional de vacunación contra la fiebre amarilla a quienes llegan de países con riesgo, como Brasil. Sudáfrica, donde está la conexión más común, exige lo mismo. Vacúnate al menos 10 días antes. Al llegar, pasa por el control de salud (Port Health) antes de migraciones.
+- fr, antigo: La Namibie exige le certificat international de vaccination contre la fièvre jaune pour les voyageurs venant de pays à risque, comme le Brésil. Vérifiez avant de partir.
+- fr, novo: La Namibie exige le certificat international de vaccination contre la fièvre jaune pour les voyageurs venant de pays à risque, comme le Brésil. L’Afrique du Sud, où se fait la correspondance la plus courante, exige la même chose. Faites-vous vacciner au moins 10 jours avant. À l’arrivée, passez par le contrôle sanitaire (Port Health) avant l’immigration.
+- Fonte: Ministério do Interior da Namíbia, https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf, sem data, lida em 24/12/2026; África do Sul: https://dirco.gov.za/canberra/yellow-fever/
+
+### Troca 3 (leve): incêndios de 2025 e 2026
+- Onde: Dicas de segurança, item novo depois de Calor, frio e água
+- pt, antigo: (acrescentar depois de) Os dias passam de 35 °C na primavera e as noites de inverno ficam perto de zero. Leve água de sobra, chapéu, protetor solar e um agasalho.
+- pt, novo: Incêndios. Em setembro de 2025, o fogo queimou cerca de 34% do parque, segundo o ministério. Em setembro e outubro de 2026, queimou mais 3.746 km², uns 16%, em áreas como a de Halali. O fogo de 2026 foi controlado. O risco é maior no fim da seca, com calor e vento. Pergunte no portão quais estradas estão abertas. Se vir fumaça, não entre: volte ao acampamento e avise.
+- en, antigo: (acrescentar depois de) Days top 35 °C in spring and winter nights drop close to freezing. Bring plenty of water, a hat, sunscreen and a warm layer.
+- en, novo: Fires. In September 2025 fire burned about 34% of the park, according to the ministry. In September and October 2026 it burned another 3,746 km², about 16%, in areas such as Halali. The 2026 fires were brought under control. The risk is higher at the end of the dry season, with heat and wind. Ask at the gate which roads are open. If you see smoke, do not drive in: go back to camp and report it.
+- es, antigo: (acrescentar depois de) Los días superan los 35 °C en primavera y las noches de invierno se acercan a cero grados. Lleve agua de sobra, sombrero, protector solar y algo de abrigo.
+- es, novo: Incendios. En septiembre de 2025, el fuego quemó cerca del 34% del parque, según el ministerio. En septiembre y octubre de 2026 quemó otros 3.746 km², un 16%, en zonas como la de Halali. El fuego de 2026 fue controlado. El riesgo es mayor al final de la seca, con calor y viento. Pregunta en la puerta qué carreteras están abiertas. Si ves humo, no entres: vuelve al campamento y avisa.
+- fr, antigo: (acrescentar depois de) Les journées dépassent 35 °C au printemps et les nuits d’hiver frôlent zéro. Emportez de l’eau en quantité, un chapeau, de la crème solaire et une veste chaude.
+- fr, novo: Incendies. En septembre 2025, le feu a brûlé environ 34 % du parc, selon le ministère. En septembre et octobre 2026, il a encore brûlé 3 746 km², soit 16 %, dans des secteurs comme Halali. Le feu de 2026 a été maîtrisé. Le risque est plus fort en fin de saison sèche, avec la chaleur et le vent. Demandez à l’entrée quelles routes sont ouvertes. Si vous voyez de la fumée, n’y allez pas : retournez au camp et donnez l’alerte.
+- Fonte: 2025: https://bdnews24.com/world/74550aad259d, 30/09/2025; 2026: The Namibian, https://www.namibian.com.na/etosha-fires-contained-as-16-of-park-burns/, sem data na leitura, e https://allafrica.com/stories/202609170117.html, 17/09/2026. Lidas em 24/12/2026
+
+### Troca 4 (leve): aviso com nível, motivo e data
+- Onde: Dicas de segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Os dias passam de 35 °C na primavera e as noites de inverno ficam perto de zero. Leve água de sobra, chapéu, protetor solar e um agasalho.
+- pt, novo: Aviso oficial. Os Estados Unidos põem a Namíbia no nível 2, cautela maior, por crime e porque há poucos hospitais longe das cidades grandes (15 de maio de 2026). O Reino Unido não cita área desaconselhada (10 de dezembro de 2025). Faça seguro que cubra resgate de avião. Leia o aviso do seu governo antes de ir. Emergência: 112 no celular, 10111 polícia.
+- en, antigo: (acrescentar depois de) Days top 35 °C in spring and winter nights drop close to freezing. Bring plenty of water, a hat, sunscreen and a warm layer.
+- en, novo: Official advice. The United States puts Namibia at level 2, increased caution, because of crime and because there are few hospitals away from the large cities (May 15, 2026). The United Kingdom names no area to avoid (December 10, 2025). Get insurance that covers air evacuation. Read your government’s advice before you go. Emergency: 112 from a mobile phone, 10111 police.
+- es, antigo: (acrescentar depois de) Los días superan los 35 °C en primavera y las noches de invierno se acercan a cero grados. Lleve agua de sobra, sombrero, protector solar y algo de abrigo.
+- es, novo: Aviso oficial. Estados Unidos pone a Namibia en el nivel 2, mayor precaución, por delincuencia y porque hay pocos hospitales lejos de las ciudades grandes (15 de mayo de 2026). El Reino Unido no cita ninguna zona desaconsejada (10 de diciembre de 2025). Contrata un seguro que cubra evacuación aérea. Lee el aviso de tu gobierno antes de ir. Emergencias: 112 desde el móvil, 10111 policía.
+- fr, antigo: (acrescentar depois de) Les journées dépassent 35 °C au printemps et les nuits d’hiver frôlent zéro. Emportez de l’eau en quantité, un chapeau, de la crème solaire et une veste chaude.
+- fr, novo: Avis officiel. Les États-Unis placent la Namibie au niveau 2, prudence accrue, à cause de la criminalité et du manque d’hôpitaux loin des grandes villes (15 mai 2026). Le Royaume-Uni ne cite aucune zone déconseillée (10 décembre 2025). Prenez une assurance qui couvre l’évacuation aérienne. Lisez l’avis de votre gouvernement avant de partir. Urgences : 112 depuis un portable, 10111 police.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/namibia.html, 15/05/2026; https://www.gov.uk/foreign-travel-advice/namibia, 10/12/2025; telefones: paises-2.json. O seguro é conselho da WAS a partir do motivo de saúde. Lidas em 24/12/2026
+
+**Conferido e certo:** febre amarela exigida de quem chega do Brasil (ministério); malária de novembro a abril, regras de ficar no carro e horário de portão já estão no texto.
+
+**Não confirmado:** prazo da estada sem visto para brasileiros: a ficha oficial não diz (um site comercial fala em 90 dias); deixei fora. Estradas fechadas hoje por fogo ou chuva: não achei aviso. Taxas: não reconferi.
+
+---
+
 ## hang-son-doong (Vietnã)
 **Resultado:** TROCAR LEVE. A segurança básica está certa. O que mudou: a expedição clássica está esgotada em 2027 e 2028, e há um roteiro de teste de 2 dias previsto para todo o ano de 2027. Faltam os limites de idade e saúde.
 **Aviso:** EUA nível 1 (24/06/2026: precauções normais; cita explosivos não detonados); Reino Unido: nenhuma área citada como desaconselhada na página lida (11/12/2026, conferida em 20/12/2026). Região do guia: fora.
@@ -6953,6 +9362,68 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## jericoacoara-national-park (Brasil)
+**Resultado:** TROCAR LEVE. Leste e oeste estão invertidos no texto; a taxa está com data velha.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido: só desaconselha, salvo viagem essencial, rios do oeste do Amazonas (17/11/2026, válida em 23/12/2026). Região do guia: fora da área desaconselhada.
+
+### Troca 1 (leve): lados trocados nos passeios
+- Onde: O que fazer
+- pt, antigo: Os passeios clássicos vão para o leste (Pedra Furada, Guriú) e para o oeste (Preá e lagoas).
+- pt, novo: Os passeios clássicos vão para o leste (Pedra Furada, Árvore da Preguiça, Preá e lagoas) e para o oeste (Guriú e Tatajuba).
+- en, antigo: The classic trips head east (Pedra Furada, Guriú) and west (Preá and the lagoons).
+- en, novo: The classic trips head east (Pedra Furada, Árvore da Preguiça, Preá and the lagoons) and west (Guriú and Tatajuba).
+- es, antigo: Los paseos clásicos van al este (Pedra Furada, Guriú) y al oeste (Preá y lagunas).
+- es, novo: Los paseos clásicos van al este (Pedra Furada, Árvore da Preguiça, Preá y lagunas) y al oeste (Guriú y Tatajuba).
+- fr, antigo: Les sorties classiques vont vers l’est (Pedra Furada, Guriú) et vers l’ouest (Preá et les lagunes).
+- fr, novo: Les sorties classiques vont vers l’est (Pedra Furada, Árvore da Preguiça, Preá et les lagunes) et vers l’ouest (Guriú et Tatajuba).
+- Fonte: Explora Brasil (guia de viagem), https://explorabrasil.com.br/guia-jericoacoara/, sem data; plano de manejo do ICMBio põe Guriú na fronteira sudoeste do parque: https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/parna-de-jericoacoara/arquivos/copy3_of_encarte_4_PN_de_Jericoacoara_revisto_final.pdf. Lidas em 24/12/2026
+
+### Troca 2 (leve): Guriú fica a oeste
+- Onde: O que fazer, Mangue do Guriú
+- pt, antigo: a leste do parque
+- pt, novo: a oeste da vila
+- en, antigo: east of the park
+- en, novo: west of the village
+- es, antigo: al este del parque
+- es, novo: al oeste del pueblo
+- fr, antigo: à l’est du parc
+- fr, novo: à l’ouest du village
+- Fonte: a mesma da troca 1
+
+### Troca 3 (leve): taxa atualizada e ingresso na Justiça
+- Onde: Custos
+- pt, antigo: O parque não cobra ingresso. A prefeitura de Jijoca cobra uma Taxa de Turismo Sustentável de quem entra na vila: em junho de 2025 eram R$ 41,50 por pessoa para até 10 dias, mais R$ 4,15 por dia extra.
+- pt, novo: Hoje ninguém paga ingresso para chegar à vila: a Justiça Federal manteve a proibição em outubro de 2026. Ainda cabe recurso, e a concessionária pode vir a cobrar pelos atrativos dentro do parque. A prefeitura de Jijoca cobra uma Taxa de Turismo Sustentável de quem entra na vila: R$ 41,50 por pessoa para até 10 dias, mais R$ 4,15 por dia extra (valor de 2026).
+- en, antigo: The park charges no entry fee. The Jijoca town council charges a Sustainable Tourism Fee to everyone entering the village: in June 2025 it was R$ 41.50 per person for up to 10 days, plus R$ 4.15 for each extra day.
+- en, novo: Today nobody pays a park ticket to reach the village: the federal court kept the ban in October 2026. An appeal is still possible, and the operator may come to charge for attractions inside the park. The Jijoca town council charges a Sustainable Tourism Fee to people entering the village: R$ 41.50 per person for up to 10 days, plus R$ 4.15 for each extra day (2026 price).
+- es, antigo: El parque no cobra entrada. El ayuntamiento de Jijoca cobra una Tasa de Turismo Sostenible a quien entra al pueblo: en junio de 2025 eran R$ 41,50 por persona para hasta 10 días, más R$ 4,15 por día extra.
+- es, novo: Hoy nadie paga entrada para llegar al pueblo: la Justicia Federal mantuvo la prohibición en octubre de 2026. Todavía cabe recurso, y la concesionaria puede llegar a cobrar por los atractivos dentro del parque. El ayuntamiento de Jijoca cobra una Tasa de Turismo Sostenible a quien entra al pueblo: R$ 41,50 por persona para hasta 10 días, más R$ 4,15 por día extra (precio de 2026).
+- fr, antigo: Le parc ne fait pas payer d’entrée. La mairie de Jijoca perçoit une taxe de tourisme durable sur toute personne qui entre dans le village : en juin 2025, 41,50 R$ par personne pour 10 jours au plus, plus 4,15 R$ par jour supplémentaire.
+- fr, novo: Aujourd’hui, personne ne paie de billet pour rejoindre le village : la justice fédérale a maintenu l’interdiction en octobre 2026. Un recours reste possible, et le concessionnaire pourrait faire payer les sites situés dans le parc. La mairie de Jijoca perçoit une taxe de tourisme durable auprès des personnes qui entrent dans le village : 41,50 R$ par personne pour 10 jours au plus, plus 4,15 R$ par jour supplémentaire (tarif 2026).
+- Fonte: O Povo, https://mais.opovo.com.br/jornal/economia/2026/10/15/tribunal-federal-mantem-proibicao-de-cobranca-de-ingresso-para-entrar-em-jericoacoara.html, 15/10/2026; https://www.transferjerico.com/taxa-de-turismo-jericoacoara.html, novembro de 2026 (empresa de transfer). Lidas em 24/12/2026
+
+### Troca 4 (leve): avisos oficiais, visto, vacina e telefones (bloco comum do Brasil)
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Kitesurfe e windsurfe só com experiência ou escola; o vento é forte e a corrente puxa para o mar aberto.
+- pt, novo: Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). Pedem para não ir a favelas nem a menos de 160 km de boa parte das fronteiras terrestres. O Reino Unido só desaconselha viagens não essenciais a alguns rios do oeste do Amazonas (23 de dezembro de 2026). Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar, desde 10 de abril de 2025. Britânicos e espanhóis não precisam para turismo de até 90 dias. Outros países: veja com o consulado do Brasil. Febre amarela: o Brasil não exige a vacina da maioria dos visitantes, mas o Ministério da Saúde a recomenda no país inteiro. Tome pelo menos 10 dias antes. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Leia o aviso do seu governo antes de ir.
+- en, antigo: (acrescentar depois de) Kitesurf and windsurf only with experience or a school; the wind is strong and the current pulls out to sea.
+- en, novo: Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). It says not to go to favelas or within 160 km of most of the land borders. The United Kingdom only advises against non-essential travel on some rivers in western Amazonas (23 December 2026). Visa: holders of United States, Canadian or Australian passports have needed an e-Visa before boarding since 10 April 2025. British and Spanish visitors do not need one for tourism of up to 90 days. Other countries: check with the Brazilian consulate. Yellow fever: Brazil does not require the vaccine from most visitors, but the Ministry of Health recommends it for the whole country. Have it at least 10 days before. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Read your government’s advice before you go.
+- es, antigo: (acrescentar depois de) Kitesurf y windsurf solo con experiencia o con escuela; el viento es fuerte y la corriente arrastra mar adentro.
+- es, novo: Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). Pide no ir a favelas ni a menos de 160 km de buena parte de las fronteras terrestres. El Reino Unido solo desaconseja los viajes no esenciales a algunos ríos del oeste de Amazonas (23 de diciembre de 2026). Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar, desde el 10 de abril de 2025. Británicos y españoles no lo necesitan para turismo de hasta 90 días. Otros países: consulta con el consulado de Brasil. Fiebre amarilla: Brasil no exige la vacuna a la mayoría de los visitantes, pero el Ministerio de Salud la recomienda en todo el país. Póntela al menos 10 días antes. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Lee el aviso de tu gobierno antes de ir.
+- fr, antigo: (acrescentar depois de) Kitesurf et planche à voile seulement avec de l’expérience ou une école ; le vent est fort et le courant porte vers le large.
+- fr, novo: Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Ils demandent de ne pas aller dans les favelas ni à moins de 160 km d’une bonne partie des frontières terrestres. Le Royaume-Uni déconseille seulement les voyages non essentiels sur certains fleuves de l’ouest de l’Amazonas (23 décembre 2026). Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer, depuis le 10 avril 2025. Britanniques et Espagnols n’en ont pas besoin pour un séjour touristique de 90 jours au plus. Autres pays : voyez avec le consulat du Brésil. Fièvre jaune : le Brésil n’exige pas le vaccin de la plupart des visiteurs, mais le ministère de la Santé le recommande dans tout le pays. Faites-le au moins 10 jours avant. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Lisez l’avis de votre gouvernement avant de partir.
+- Fonte: bloco comum /home/claude/l11/bloco-brasil.md (EUA: https://travel.state.gov/en/international-travel/travel-advisories/brazil.html, 31/08/2026; Reino Unido: https://www.gov.uk/foreign-travel-advice/brazil, atualizada em 17/11/2026, válida em 23/12/2026), lidas em 24/12/2026
+
+**Conferido e certo:** 4x4 ou transfer da Jijoca à vila; maré alta fecha o caminho da praia para a Pedra Furada; corrente e vento já avisados; chuva de fevereiro a maio.
+
+**Não confirmado:** isentos da taxa: guias dizem até 12 anos, acima de 60 e pessoas com deficiência, mas avisam que as listas divergem; não pus no texto. Valor de 2027: nada publicado que eu tenha achado. O INMET prevê pouca chuva no Ceará de janeiro a março de 2027: as lagoas podem encher menos.
+
+**Parecido ou fraco:** curto, sem roteiro, mas correto depois das trocas.
+
+**Fonte da frase sobre febre amarela:** Nota Técnica 86/2026 do Ministério da Saúde (07/12/2026), que trata o Brasil inteiro como área de recomendação da vacina.
+
+---
+
 ## laguna-san-ignacio (México)
 **Resultado:** TROCAR LEVE. O guia é prudente. A temporada citada é a passada, falta dizer que é proibido nadar com as baleias, e o voo a partir de Tijuana pede um aviso.
 **Aviso:** EUA nível 2 em Baixa Califórnia Sul (29/05/2026: terrorismo e crime, sem restrição a funcionários); Reino Unido diz que o estado não é afetado pelos avisos, mas desaconselha Tijuana, no estado vizinho, salvo conexão no aeroporto e a ponte CBX (24/11/2026). Região do guia: fora.
@@ -7053,6 +9524,52 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 **Conferido e certo:** guia oficial incluído na entrada do lago e pontos moles (guia de viagem, 22/12/2026); operadores em Caroni (Visit Trinidad); Trinidad não exige certificado de febre amarela (TravelHealthPro). Entrada: cartão de chegada e saída on-line, aberto 72 horas antes, e passaporte com 6 meses de validade (https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago/entry-requirements).
 
 **Não confirmado:** crime em La Brea e em San Fernando: nenhum dos dois governos cita. Tensão com a Venezuela: os alertas que achei são de outubro de 2025; as páginas atuais dos EUA e do Reino Unido não falam disso. Não pus no texto. Visto para brasileiros: só achei sites comerciais; o quadro automático deve tratar disso.
+
+---
+
+## piton-de-la-fournaise (França, Ilha da Reunião)
+**Resultado:** TROCAR LEVE. O acesso descrito é o último publicado, mas o guia não diz o que fazer se a crise começar com você no Enclos, nem fala dos gases, nem dá telefone de resgate.
+**Aviso:** EUA nível 2 para a França (21/10/2026: protestos violentos e terrorismo; a página não cita a Reunião); Reino Unido não desaconselha nenhuma área da Reunião e fala de manifestações (22/10/2026, ainda atual em 22/12/2026). Região do guia: fora.
+
+### Troca 1 (leve): data da situação
+- Onde: quadro do topo
+- pt, antigo: Situação em novembro de 2026: depois de uma crise sísmica em 24 de outubro, o Enclos Fouqué foi fechado e reaberto em parte em 26 de outubro, em fase de vigilância. Estão abertas as trilhas do Pas de Bellecombe ao Formica Léo, ao Rivals e ao Caubet, e o acesso norte ao mirante do Dolomieu. A trilha Kapor está proibida, assim como a nova plataforma de lava no mar. A situação muda depressa: confira a prefeitura da Reunião antes de ir.
+- pt, novo: Situação conferida em 24 de dezembro de 2026: o último aviso que encontramos é de 26 de outubro. Em 24 de outubro, uma crise sísmica fechou o Enclos Fouqué; em 26 de outubro ele reabriu em parte, em fase de vigilância. Estão abertas as trilhas do Pas de Bellecombe ao Formica Léo, ao Rivals e ao Caubet, e o acesso norte ao mirante do Dolomieu. A trilha Kapor está proibida, assim como a nova plataforma de lava no mar. Isso pode mudar em minutos: confira a prefeitura da Reunião na manhã da subida.
+- en, antigo: Status in November 2026: after a seismic crisis on October 24, the Enclos Fouqué was closed and partly reopened on October 26, in the vigilance phase. The trails from Pas de Bellecombe to Formica Léo, Rivals and Caubet are open, as is the northern access to the Dolomieu viewpoint. The Kapor trail is off-limits, as is the new lava platform in the sea. The situation changes fast: check with the Réunion prefecture before you go.
+- en, novo: Status checked on December 24, 2026: the latest notice we found is from October 26. On October 24 a seismic crisis closed the Enclos Fouqué; on October 26 it partly reopened, in the vigilance phase. The trails from Pas de Bellecombe to Formica Léo, Rivals and Caubet are open, as is the northern access to the Dolomieu viewpoint. The Kapor trail is off-limits, as is the new lava platform in the sea. This can change within minutes: check with the Réunion prefecture on the morning you go up.
+- es, antigo: Situación en noviembre de 2026: tras una crisis sísmica el 24 de octubre, el Enclos Fouqué se cerró y reabrió en parte el 26 de octubre, en fase de vigilancia. Están abiertos los senderos del Pas de Bellecombe al Formica Léo, al Rivals y al Caubet, y el acceso norte al mirador del Dolomieu. El sendero Kapor está prohibido, al igual que la nueva plataforma de lava en el mar. La situación cambia deprisa: consulte la prefectura de la Reunión antes de ir.
+- es, novo: Situación comprobada el 24 de diciembre de 2026: el último aviso que encontramos es del 26 de octubre. El 24 de octubre, una crisis sísmica cerró el Enclos Fouqué; el 26 de octubre reabrió en parte, en fase de vigilancia. Están abiertos los senderos del Pas de Bellecombe al Formica Léo, al Rivals y al Caubet, y el acceso norte al mirador del Dolomieu. El sendero Kapor está prohibido, al igual que la nueva plataforma de lava en el mar. Esto puede cambiar en minutos: consulta la prefectura de la Reunión la mañana de la subida.
+- fr, antigo: Situation en novembre 2026 : après une crise sismique le 24 octobre, l’enclos Fouqué a été fermé, puis rouvert en partie le 26 octobre, en phase de vigilance. Les sentiers du Pas de Bellecombe vers le Formica Léo, le Rivals et le Caubet sont ouverts, ainsi que l’accès nord au belvédère du Dolomieu. Le sentier Kapor est interdit, tout comme la nouvelle plateforme de lave en mer. La situation évolue vite : consultez la préfecture de La Réunion avant de partir.
+- fr, novo: Situation vérifiée le 24 décembre 2026 : le dernier avis que nous avons trouvé date du 26 octobre. Le 24 octobre, une crise sismique a fermé l’enclos Fouqué ; le 26 octobre, il a rouvert en partie, en phase de vigilance. Les sentiers du Pas de Bellecombe vers le Formica Léo, le Rivals et le Caubet sont ouverts, ainsi que l’accès nord au belvédère du Dolomieu. Le sentier Kapor est interdit, tout comme la nouvelle plateforme de lave en mer. Cela peut changer en quelques minutes : consultez la préfecture de La Réunion le matin de la montée.
+- Fonte: https://fournaise.info/actus/ (reproduz os avisos da prefeitura de 24 e 26/10/2026), lida em 24/12/2026
+
+### Troca 2 (leve): crise com gente dentro, gases e resgate
+- Onde: Dicas de segurança, Fases de alerta
+- pt, antigo: Em crise sísmica ou erupção, o Enclos fecha. Respeite as barreiras.
+- pt, novo: Em crise sísmica ou erupção, o Enclos fecha. Respeite as barreiras. Em 24 de outubro de 2026, a crise começou às 16h30 e às 17h tudo estava fechado, com erupção possível em minutos. Se sentir tremores ou receber o alerta lá dentro, volte logo pela trilha marcada. O vulcão solta dióxido de enxofre: quem tem asma, doença do coração ou do pulmão, grávidas, crianças pequenas e maiores de 65 anos devem falar com o médico antes. Com chiado, falta de ar ou palpitação, saia da área e procure socorro. Emergência: 112. Resgate em montanha (PGHM): 0262 930 930.
+- en, antigo: During a seismic crisis or eruption, the Enclos closes. Respect the barriers.
+- en, novo: During a seismic crisis or eruption, the Enclos closes. Respect the barriers. On October 24, 2026 the crisis began at 4:30 pm and by 5 pm everything was closed, with an eruption possible within minutes. If you feel tremors or get the alert while inside, head back at once on the marked trail. The volcano gives off sulfur dioxide: people with asthma, heart or lung disease, pregnant women, small children and people over 65 should talk to a doctor first. With wheezing, shortness of breath or palpitations, leave the area and get help. Emergency: 112. Mountain rescue (PGHM): 0262 930 930.
+- es, antigo: Durante una crisis sísmica o una erupción, el Enclos cierra. Respete las barreras.
+- es, novo: Durante una crisis sísmica o una erupción, el Enclos cierra. Respeta las barreras. El 24 de octubre de 2026, la crisis empezó a las 16:30 y a las 17:00 todo estaba cerrado, con erupción posible en minutos. Si sientes temblores o recibes la alerta dentro, regresa enseguida por el sendero marcado. El volcán emite dióxido de azufre: quien tiene asma, enfermedad del corazón o del pulmón, las embarazadas, los niños pequeños y los mayores de 65 años deben hablar antes con el médico. Con silbidos al respirar, falta de aire o palpitaciones, sal de la zona y pide ayuda. Emergencias: 112. Rescate de montaña (PGHM): 0262 930 930.
+- fr, antigo: En cas de crise sismique ou d’éruption, l’enclos ferme. Respectez les barrières.
+- fr, novo: En cas de crise sismique ou d’éruption, l’enclos ferme. Respectez les barrières. Le 24 octobre 2026, la crise a commencé à 16 h 30 et à 17 h tout était fermé, avec une éruption possible en quelques minutes. Si vous sentez des secousses ou recevez l’alerte à l’intérieur, revenez aussitôt par le sentier balisé. Le volcan dégage du dioxyde de soufre : les personnes asthmatiques, cardiaques ou souffrant des poumons, les femmes enceintes, les jeunes enfants et les plus de 65 ans doivent d’abord consulter un médecin. En cas de sifflement, d’essoufflement ou de palpitations, quittez la zone et demandez de l’aide. Urgences : 112. Secours en montagne (PGHM) : 0262 930 930.
+- Fonte: https://fournaise.info/actus/ (reproduz os avisos da prefeitura de 24 e 26/10/2026), lida em 24/12/2026; gases: ARS La Réunion, https://www.lareunion.ars.sante.fr/system/files/2026-02/CP%20eruption%20volcanique_pr%C3%A9vention%20sanitaire.pdf, 14/02/2026; resgate: Departamento da Reunião, https://www.departement974.fr/sites/default/files/guide_conseils_aux_randonneurs.pdf, sem data, e paises-2.json. O conselho de voltar pela trilha marcada é redação da WAS
+
+### Troca 3 (leve): aviso com nível, motivo e data; ciclones; entrada
+- Onde: Dicas de segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) A nova plataforma é instável. Não caminhe sobre ela.
+- pt, novo: Aviso oficial e entrada. Os Estados Unidos põem a França no nível 2, cautela maior, por protestos e terrorismo; a página não cita a Reunião (21 de outubro de 2026). O Reino Unido não desaconselha nenhuma área da ilha e fala de manifestações (22 de outubro de 2026). De novembro a abril há ciclones: siga a Météo-France e não caminhe com alerta em vigor. Não há exigência de vacina de febre amarela. Confirme a regra de visto para a Reunião no France-Visas, porque ela é separada da regra da França continental. Leia o aviso do seu governo antes de ir.
+- en, antigo: (acrescentar depois de) The new platform is unstable. Do not walk on it.
+- en, novo: Official advice and entry. The United States puts France at level 2, increased caution, because of unrest and terrorism; the page does not mention Réunion (October 21, 2026). The United Kingdom does not advise against any part of the island and mentions demonstrations (October 22, 2026). Cyclones occur from November to April: follow Météo-France and do not hike while an alert is in force. No yellow fever vaccination is required. Check the visa rule for Réunion on France-Visas, because it is separate from the rule for mainland France. Read your government’s advice before you go.
+- es, antigo: (acrescentar depois de) La nueva plataforma es inestable. No camine sobre ella.
+- es, novo: Aviso oficial y entrada. Estados Unidos pone a Francia en el nivel 2, mayor precaución, por protestas y terrorismo; la página no menciona la Reunión (21 de octubre de 2026). El Reino Unido no desaconseja ninguna zona de la isla y habla de manifestaciones (22 de octubre de 2026). De noviembre a abril hay ciclones: sigue a Météo-France y no camines con una alerta en vigor. No se exige vacuna contra la fiebre amarilla. Confirma la regla de visa para la Reunión en France-Visas, porque es distinta de la de la Francia continental. Lee el aviso de tu gobierno antes de ir.
+- fr, antigo: (acrescentar depois de) La nouvelle plateforme est instable. Ne marchez pas dessus.
+- fr, novo: Avis officiel et entrée. Les États-Unis placent la France au niveau 2, prudence accrue, à cause de troubles et du terrorisme ; la page ne cite pas La Réunion (21 octobre 2026). Le Royaume-Uni ne déconseille aucune zone de l’île et signale des manifestations (22 octobre 2026). Des cyclones se forment de novembre à avril : suivez Météo-France et ne randonnez pas pendant une alerte. Aucun vaccin contre la fièvre jaune n’est exigé. Vérifiez la règle de visa pour La Réunion sur France-Visas, car elle est distincte de celle de la France métropolitaine. Lisez l’avis de votre gouvernement avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/france.html, 21/10/2026; https://www.gov.uk/foreign-travel-advice/reunion, 22/10/2026; ciclones e febre amarela: Canadá, https://voyage.gc.ca/destinations/la-reunion, sem data anotada, e INSPQ, https://www.inspq.qc.ca/node/1367; visto por território: https://www.immigration.interieur.gouv.fr/limmigration-en-france/visas-en-france/visas-pour-loutre-mer. Lidas em 24/12/2026
+
+**Conferido e certo:** trilhas abertas e fechadas, túneis de 2004 e 2007, plataforma proibida (prefeitura, 26/10/2026, via fournaise.info); 2 litros de água por pessoa e risco de neblina (Departamento da Reunião).
+
+**Não confirmado:** situação em dezembro: não achei aviso da prefeitura nem boletim do observatório (OVPF) depois de outubro; o texto novo diz isso às claras. Isenção de visto para brasileiros na Reunião: a página francesa só remete aos decretos; o texto manda confirmar. Obras da RN2: não reconferi.
 
 ---
 
@@ -7159,6 +9676,244 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## sakurajima (Japão)
+**Resultado:** TROCAR LEVE. Nível 3 e raio de 2 km estão certos, mas a data do alerta é velha, a linha do tempo diz que o alerta subiu quando ele baixou, e falta o aviso dos governos.
+**Aviso:** EUA nível 1 (30/11/2026, precauções normais); Reino Unido não desaconselha nenhuma área (19/12/2026: terremoto de 7,2 em Hokkaido e alerta de novo tremor em sete províncias do norte e leste, longe de Kagoshima). Região do guia: fora.
+
+### Troca 1 (leve): data do alerta
+- Onde: quadro do topo
+- pt, antigo: Nível de alerta em 2026: o Sakurajima está no nível 3 da Agência Meteorológica do Japão (JMA), restrição de entrada na montanha, desde 27 de julho de 2022. A JMA confirmou o nível em 30 de outubro de 2026. A área de alerta fica a cerca de 2 km das crateras Minamidake e Showa. O cume é proibido, mas as estradas, os mirantes e as trilhas da base podem ser visitados.
+- pt, novo: Nível de alerta em 2026: o Sakurajima está no nível 3 da Agência Meteorológica do Japão (JMA), restrição de entrada na montanha, desde 27 de julho de 2022. A JMA manteve o nível em 21 de dezembro de 2026 e avisa que as erupções devem continuar. A área de alerta fica a cerca de 2 km das crateras Minamidake e Showa. O cume é proibido, mas as estradas, os mirantes e as trilhas da base podem ser visitados. Veja o boletim da JMA no dia: se o nível subir, não atravesse.
+- en, antigo: Alert level in 2026: Sakurajima has been at level 3 on the Japan Meteorological Agency (JMA) scale, entry restricted on the mountain, since July 27, 2022. The JMA confirmed the level on October 30, 2026. The alert area extends about 2 km from the Minamidake and Showa craters. The summit is off-limits, but the roads, viewpoints and trails around the base can be visited.
+- en, novo: Alert level in 2026: Sakurajima has been at level 3 on the Japan Meteorological Agency (JMA) scale, entry restricted on the mountain, since July 27, 2022. The JMA kept the level on December 21, 2026 and says eruptions are likely to continue. The alert area extends about 2 km from the Minamidake and Showa craters. The summit is off-limits, but the roads, viewpoints and trails around the base can be visited. Check the JMA bulletin on the day: if the level goes up, do not cross.
+- es, antigo: Nivel de alerta en 2026: el Sakurajima está en el nivel 3 de la Agencia Meteorológica de Japón (JMA), restricción de acceso a la montaña, desde el 27 de julio de 2022. La JMA confirmó el nivel el 30 de octubre de 2026. El área de alerta se extiende a unos 2 km de los cráteres Minamidake y Showa. La cima está prohibida, pero las carreteras, los miradores y los senderos de la base se pueden visitar.
+- es, novo: Nivel de alerta en 2026: el Sakurajima está en el nivel 3 de la Agencia Meteorológica de Japón (JMA), restricción de acceso a la montaña, desde el 27 de julio de 2022. La JMA mantuvo el nivel el 21 de diciembre de 2026 y avisa de que las erupciones van a continuar probablemente. El área de alerta se extiende a unos 2 km de los cráteres Minamidake y Showa. La cima está prohibida, pero las carreteras, los miradores y los senderos de la base se pueden visitar. Mira el boletín de la JMA ese mismo día: si el nivel sube, no cruces.
+- fr, antigo: Niveau d’alerte en 2026 : le Sakurajima est au niveau 3 de l’Agence météorologique du Japon (JMA), restriction d’accès à la montagne, depuis le 27 juillet 2022. La JMA a confirmé ce niveau le 30 octobre 2026. La zone d’alerte s’étend à environ 2 km des cratères Minamidake et Showa. Le sommet est interdit, mais les routes, les belvédères et les sentiers de la base peuvent être visités.
+- fr, novo: Niveau d’alerte en 2026 : le Sakurajima est au niveau 3 de l’Agence météorologique du Japon (JMA), restriction d’accès à la montagne, depuis le 27 juillet 2022. La JMA a maintenu ce niveau le 21 décembre 2026 et prévoit que les éruptions vont probablement continuer. La zone d’alerte s’étend à environ 2 km des cratères Minamidake et Showa. Le sommet est interdit, mais les routes, les belvédères et les sentiers de la base peuvent être visités. Consultez le bulletin de la JMA le jour même : si le niveau monte, ne traversez pas.
+- Fonte: JMA, boletim 112 de 21/12/2026, https://www.data.jma.go.jp/vois/data/report/volinfo/VK20261221160000_506.html, lida em 24/12/2026
+
+### Troca 2 (leve): data na tabela
+- Onde: Custos e regras, Nível de alerta
+- pt, antigo: 3, restrição de entrada (JMA, 30/10/2026)
+- pt, novo: 3, restrição de entrada (JMA, 21/12/2026)
+- en, antigo: 3, entry restricted (JMA, 10/30/2026)
+- en, novo: 3, entry restricted (JMA, 12/21/2026)
+- es, antigo: 3, restricción de acceso (JMA, 30/10/2026)
+- es, novo: 3, restricción de acceso (JMA, 21/12/2026)
+- fr, antigo: 3, restriction d’accès (JMA, 30/10/2026)
+- fr, novo: 3, restriction d’accès (JMA, 21/12/2026)
+- Fonte: JMA, boletim 112 de 21/12/2026, https://www.data.jma.go.jp/vois/data/report/volinfo/VK20261221160000_506.html, lida em 24/12/2026
+
+### Troca 3 (leve): em 2022 o alerta baixou, não subiu
+- Onde: História, 27 de julho de 2022
+- pt, antigo: A JMA eleva o alerta para o nível 3.
+- pt, novo: A JMA baixa o alerta do nível 5, retirada de moradores, para o nível 3. O nível 5 valia desde a explosão de 24 de julho.
+- en, antigo: The JMA raises the alert to level 3.
+- en, novo: The JMA lowers the alert from level 5, evacuation, to level 3. Level 5 had been in force since the explosion of July 24.
+- es, antigo: La JMA eleva la alerta al nivel 3.
+- es, novo: La JMA baja la alerta del nivel 5, evacuación, al nivel 3. El nivel 5 regía desde la explosión del 24 de julio.
+- fr, antigo: La JMA relève l’alerte au niveau 3.
+- fr, novo: La JMA abaisse l’alerte du niveau 5, évacuation, au niveau 3. Le niveau 5 était en vigueur depuis l’explosion du 24 juillet.
+- Fonte: JMA, https://www.jma.go.jp/jma/press/2207/27d/sakurajima_20220727.html, 27/07/2022, lida em 24/12/2026
+
+### Troca 4 (leve): pedras levadas pelo vento, vidros e lama
+- Onde: Dicas de segurança, Respeite a área de alerta
+- pt, antigo: As explosões lançam pedras grandes a até cerca de 2 km das crateras. Não entre na área fechada.
+- pt, novo: As explosões lançam pedras grandes a até cerca de 2 km das crateras. Não entre na área fechada. Fora dela ainda há risco: o vento leva pedras pequenas para longe junto com a cinza, e uma explosão forte pode quebrar vidros. Se começar a cair pedra, entre num prédio ou num abrigo e fique longe das janelas. Com chuva, saia dos vales e das margens de rio, porque a cinza vira enxurrada de lama.
+- en, antigo: Explosions hurl large rocks up to about 2 km from the craters. Do not enter the closed area.
+- en, novo: Explosions hurl large rocks up to about 2 km from the craters. Do not enter the closed area. There is still risk outside it: the wind carries small stones a long way with the ash, and a strong explosion can break windows. If stones start to fall, get into a building or shelter and stay away from windows. In rain, leave the valleys and river banks, because the ash turns into mudflows.
+- es, antigo: Las explosiones lanzan rocas grandes hasta unos 2 km de los cráteres. No entres en el área cerrada.
+- es, novo: Las explosiones lanzan rocas grandes hasta unos 2 km de los cráteres. No entres en el área cerrada. Fuera de ella también hay riesgo: el viento lleva piedras pequeñas lejos junto con la ceniza, y una explosión fuerte puede romper cristales. Si empiezan a caer piedras, entra en un edificio o refugio y aléjate de las ventanas. Con lluvia, sal de los valles y las orillas de los ríos, porque la ceniza se convierte en avalanchas de lodo.
+- fr, antigo: Les explosions projettent de gros blocs jusqu’à environ 2 km des cratères. N’entrez pas dans la zone fermée.
+- fr, novo: Les explosions projettent de gros blocs jusqu’à environ 2 km des cratères. N’entrez pas dans la zone fermée. Le risque existe aussi en dehors : le vent emporte loin de petites pierres avec la cendre, et une forte explosion peut briser des vitres. Si des pierres tombent, entrez dans un bâtiment ou un abri et éloignez-vous des fenêtres. Par temps de pluie, quittez les vallées et les bords de rivière, car la cendre se transforme en coulées de boue.
+- Fonte: JMA, boletim 112 de 21/12/2026, https://www.data.jma.go.jp/vois/data/report/volinfo/VK20261221160000_506.html, lida em 24/12/2026. O conselho de entrar num prédio é redação da WAS a partir desse risco
+
+### Troca 5 (leve): preço da balsa
+- Onde: Custos e regras
+- pt, antigo: A WAS não encontrou preço atual confirmado da balsa e dos passeios. Confira com a operadora antes de ir.
+- pt, novo: A balsa custa 250 ienes por adulto e 130 por criança. Um carro de 3 a 4 metros paga 1.700 ienes (Prefeitura de Kagoshima, página de 14 de outubro de 2026). Não encontramos preço confirmado dos passeios: pergunte à operadora.
+- en, antigo: WAS could not find a confirmed current price for the ferry and tours. Check with the operator before you go.
+- en, novo: The ferry costs 250 yen per adult and 130 per child. A car 3 to 4 metres long pays 1,700 yen (City of Kagoshima, page dated October 14, 2026). We found no confirmed price for the tours: ask the operator.
+- es, antigo: La WAS no encontró un precio actual confirmado del ferri y de los paseos. Consulta con el operador antes de ir.
+- es, novo: El ferri cuesta 250 yenes por adulto y 130 por niño. Un coche de 3 a 4 metros paga 1.700 yenes (Ayuntamiento de Kagoshima, página del 14 de octubre de 2026). No encontramos un precio confirmado de los paseos: pregunta al operador.
+- fr, antigo: La WAS n’a pas trouvé de tarif actuel confirmé pour le ferry et les excursions. Vérifiez auprès de l’opérateur avant de partir.
+- fr, novo: Le ferry coûte 250 yens par adulte et 130 par enfant. Une voiture de 3 à 4 mètres paie 1 700 yens (Ville de Kagoshima, page du 14 octobre 2026). Nous n’avons pas trouvé de tarif confirmé pour les excursions : demandez à l’opérateur.
+- Fonte: https://www.city.kagoshima.lg.jp/sakurajima-ferry/unchin/unchin.html, 14/10/2026, lida em 24/12/2026
+
+### Troca 6 (leve): aviso com nível, motivo e data; entrada
+- Onde: Dicas de segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Confira o boletim da JMA no dia da visita.
+- pt, novo: Aviso oficial e entrada. Os Estados Unidos põem o Japão no nível 1, precauções normais (30 de novembro de 2026). O Reino Unido não desaconselha nenhuma região e alerta para risco maior de terremoto forte no norte e no leste, longe de Kagoshima (19 de dezembro de 2026). Brasileiros com passaporte com chip ficam até 90 dias sem visto. Leia o aviso do seu governo antes de ir. Emergência: 119 para ambulância e bombeiros, 110 para polícia.
+- en, antigo: (acrescentar depois de) Check the JMA bulletin on the day of your visit.
+- en, novo: Official advice and entry. The United States puts Japan at level 1, normal precautions (November 30, 2026). The United Kingdom does not advise against any region and warns of a higher risk of a strong earthquake in the north and east, far from Kagoshima (December 19, 2026). Brazilians with a chip passport can stay up to 90 days without a visa. Read your government’s advice before you go. Emergency: 119 for ambulance and fire, 110 for police.
+- es, antigo: (acrescentar depois de) Consulta el boletín de la JMA el día de la visita.
+- es, novo: Aviso oficial y entrada. Estados Unidos pone a Japón en el nivel 1, precauciones normales (30 de noviembre de 2026). El Reino Unido no desaconseja ninguna región y avisa de un riesgo mayor de terremoto fuerte en el norte y el este, lejos de Kagoshima (19 de diciembre de 2026). Los brasileños con pasaporte con chip pueden estar hasta 90 días sin visa. Lee el aviso de tu gobierno antes de ir. Emergencias: 119 para ambulancia y bomberos, 110 para policía.
+- fr, antigo: (acrescentar depois de) Consultez le bulletin de la JMA le jour de votre visite.
+- fr, novo: Avis officiel et entrée. Les États-Unis placent le Japon au niveau 1, précautions normales (30 novembre 2026). Le Royaume-Uni ne déconseille aucune région et signale un risque accru de fort séisme dans le nord et l’est, loin de Kagoshima (19 décembre 2026). Les Brésiliens munis d’un passeport à puce peuvent rester 90 jours sans visa. Lisez l’avis de votre gouvernement avant de partir. Urgences : 119 pour l’ambulance et les pompiers, 110 pour la police.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/japan.html, 30/11/2026; https://www.gov.uk/foreign-travel-advice/japan, 19/12/2026; visto: https://www.mofa.go.jp/j_info/visit/visa/short/Novisa.html, 01/09/2025, e prorrogação até 2029 em https://www.panrotas.com.br/mercado/destinos/2026/07/brasil-e-japao-prorrogam-isencao-de-vistos-para-turistas-ate-2029_230682.html, 31/07/2026 (vista só no resultado da busca); telefones: paises-2.json. Lidas em 24/12/2026
+
+**Conferido e certo:** nível 3 mantido e raio de cerca de 2 km (JMA, 21/12/2026); nível 3 desde 27/07/2022 (JMA); cume proibido. De 18 a 21/12/2026 a JMA não viu nenhuma erupção: o "quase todos os dias" do guia não vale para toda semana, mas não é erro.
+
+**Não confirmado:** exigência de febre amarela no Japão: não achei página oficial que a cite; não pus nada no texto. As 29 erupções de outubro: não reabri o boletim citado pelo guia.
+
+---
+
+## serra-da-capivara-national-park (Brasil)
+**Resultado:** TROCAR LEVE. Regras, preço e calor certos. Falta dizer quem criou a taxa e o que fazer em picada de cobra e insolação.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido: só desaconselha, salvo viagem essencial, rios do oeste do Amazonas (17/11/2026, válida em 23/12/2026). Região do guia: fora da área desaconselhada.
+
+### Troca 1 (leve): a taxa é do município
+- Onde: Custos em 2026
+- pt, antigo: Desde janeiro de 2026, o parque cobra uma taxa de visitação por dia.
+- pt, novo: Desde 12 de janeiro de 2026, o visitante paga uma taxa por dia, criada pelo município de Coronel José Dias.
+- en, antigo: Since January 2026, the park has charged a daily visitor fee.
+- en, novo: Since 12 January 2026, visitors pay a daily fee created by the municipality of Coronel José Dias.
+- es, antigo: Desde enero de 2026, el parque cobra una tarifa de visita por día.
+- es, novo: Desde el 12 de enero de 2026, el visitante paga una tasa por día, creada por el municipio de Coronel José Dias.
+- fr, antigo: Depuis janvier 2026, le parc perçoit un droit d’entrée journalier.
+- fr, novo: Depuis le 12 janvier 2026, les visiteurs paient une taxe journalière créée par la commune de Coronel José Dias.
+- Fonte: Assembleia Legislativa do Piauí, https://www.al.pi.leg.br/comunicacao/tv-assembleia/noticias-tv/acesso-a-serra-da-capivara-passa-a-ter-cobranca-de-taxa-de-r-20-no-primeiro-dia-de-visita, 18/01/2026, lida em 24/12/2026
+
+### Troca 2 (leve): sinais de insolação
+- Onde: Dicas de segurança, Calor
+- pt, antigo: (acrescentar depois de) Na seca, a temperatura passa dos 35 °C e chega perto dos 40 °C em outubro. Caminhe cedo e no fim da tarde, use chapéu e protetor solar e descanse na sombra ao meio-dia.
+- pt, novo: Tontura, enjoo, dor de cabeça e fraqueza são sinais para parar, ir para a sombra e beber água. Confusão, desmaio ou convulsão é emergência: ligue 192, tire o excesso de roupa, molhe a pele e abane a pessoa até o socorro chegar.
+- en, antigo: (acrescentar depois de) In the dry season, temperatures exceed 35 °C and approach 40 °C in October. Walk early and in the late afternoon, wear a hat and sunscreen, and rest in the shade at midday.
+- en, novo: Dizziness, nausea, headache and weakness are signs to stop, get into the shade and drink water. Confusion, fainting or a seizure is an emergency: call 192, take off extra clothing, wet the skin and fan the person until help comes.
+- es, antigo: (acrescentar depois de) En la estación seca, la temperatura supera los 35 °C y se acerca a los 40 °C en octubre. Camina temprano y al final de la tarde, usa sombrero y protector solar y descansa a la sombra al mediodía.
+- es, novo: Mareo, náuseas, dolor de cabeza y debilidad son señales para parar, ir a la sombra y beber agua. Confusión, desmayo o convulsión es una emergencia: llama al 192, quita la ropa que sobre, moja la piel y abanica a la persona hasta que llegue la ayuda.
+- fr, antigo: (acrescentar depois de) En saison sèche, la température dépasse 35 °C et approche les 40 °C en octobre. Marchez tôt le matin et en fin d’après-midi, portez un chapeau et de la crème solaire et reposez-vous à l’ombre à midi.
+- fr, novo: Vertiges, nausées, maux de tête et faiblesse : arrêtez-vous, mettez-vous à l’ombre et buvez de l’eau. Confusion, évanouissement ou convulsions, c’est une urgence : appelez le 192, retirez les vêtements en trop, mouillez la peau et éventez la personne jusqu’à l’arrivée des secours.
+- Fonte: Ministério da Saúde, https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/calor; Manual MSD, https://www.msdmanuals.com/pt/casa/lesões-e-envenenamentos/distúrbios-causados-pelo-calor/insolação. Sem data, lidas em 24/12/2026
+
+### Troca 3 (leve): o que fazer com picada de cobra
+- Onde: Segurança
+- pt, antigo: (acrescentar depois de) Cobras e abelhas vivem nas trilhas e nas fendas das rochas. Olhe onde pisa e onde põe as mãos e siga o caminho indicado pelo guia.
+- pt, novo: Picada de cobra: mantenha a pessoa parada e tire anéis e sapato apertado antes de inchar. Não amarre, não corte e não chupe o local. Ligue 192 ou 193 e vá logo a um hospital com soro. Antes da viagem, veja no site do Ministério da Saúde qual é o hospital de referência mais perto.
+- en, antigo: (acrescentar depois de) Snakes and bees live along the trails and in rock crevices. Watch where you step and where you put your hands, and follow the path your guide shows you.
+- en, novo: Snakebite: keep the person still and take off rings and tight shoes before the swelling starts. Do not tie, cut or suck the bite. Call 192 or 193 and get to a hospital with antivenom fast. Before the trip, look up the nearest reference hospital on the Brazilian Ministry of Health website.
+- es, antigo: (acrescentar depois de) Serpientes y abejas viven en los senderos y en las grietas de las rocas. Mira dónde pisas y dónde pones las manos, y sigue el camino que indica el guía.
+- es, novo: Mordedura de serpiente: mantén a la persona quieta y quítale anillos y calzado apretado antes de que se hinche. No ates, no cortes ni chupes la herida. Llama al 192 o al 193 y ve enseguida a un hospital con suero. Antes del viaje, busca en la web del Ministerio de Salud de Brasil el hospital de referencia más cercano.
+- fr, antigo: (acrescentar depois de) Serpents et abeilles vivent sur les sentiers et dans les fissures des rochers. Regardez où vous mettez les pieds et les mains, et suivez le chemin indiqué par le guide.
+- fr, novo: Morsure de serpent : gardez la personne immobile et retirez bagues et chaussures serrées avant que cela n’enfle. Ne posez pas de garrot, n’incisez pas et n’aspirez pas la plaie. Appelez le 192 ou le 193 et allez vite dans un hôpital qui a du sérum. Avant le voyage, cherchez l’hôpital de référence le plus proche sur le site du ministère de la Santé du Brésil.
+- Fonte: Secretaria da Saúde do Paraná, https://www.saude.pr.gov.br/Pagina/Acidentes-por-animais-peconhentos, sem data; lista de hospitais com soro por estado: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia/hospitais-de-referencia-para-atendimento, 24/07/2026. Lidas em 24/12/2026
+
+### Troca 4 (leve): avisos oficiais, visto, vacina e telefones (bloco comum do Brasil)
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Na maior parte dos circuitos não há sinal de celular. Avise na pousada o roteiro do dia.
+- pt, novo: Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). Pedem para não ir a favelas nem a menos de 160 km de boa parte das fronteiras terrestres. O Reino Unido só desaconselha viagens não essenciais a alguns rios do oeste do Amazonas (23 de dezembro de 2026). Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar, desde 10 de abril de 2025. Britânicos e espanhóis não precisam para turismo de até 90 dias. Outros países: veja com o consulado do Brasil. Febre amarela: o Brasil não exige a vacina da maioria dos visitantes, mas o Ministério da Saúde a recomenda no país inteiro. Tome pelo menos 10 dias antes. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Leia o aviso do seu governo antes de ir.
+- en, antigo: (acrescentar depois de) Most circuits have no cell signal. Tell your guesthouse the day's route.
+- en, novo: Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). It says not to go to favelas or within 160 km of most of the land borders. The United Kingdom only advises against non-essential travel on some rivers in western Amazonas (23 December 2026). Visa: holders of United States, Canadian or Australian passports have needed an e-Visa before boarding since 10 April 2025. British and Spanish visitors do not need one for tourism of up to 90 days. Other countries: check with the Brazilian consulate. Yellow fever: Brazil does not require the vaccine from most visitors, but the Ministry of Health recommends it for the whole country. Have it at least 10 days before. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Read your government’s advice before you go.
+- es, antigo: (acrescentar depois de) En la mayoría de los circuitos no hay señal de celular. Avisa en la posada el itinerario del día.
+- es, novo: Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). Pide no ir a favelas ni a menos de 160 km de buena parte de las fronteras terrestres. El Reino Unido solo desaconseja los viajes no esenciales a algunos ríos del oeste de Amazonas (23 de diciembre de 2026). Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar, desde el 10 de abril de 2025. Británicos y españoles no lo necesitan para turismo de hasta 90 días. Otros países: consulta con el consulado de Brasil. Fiebre amarilla: Brasil no exige la vacuna a la mayoría de los visitantes, pero el Ministerio de Salud la recomienda en todo el país. Póntela al menos 10 días antes. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Lee el aviso de tu gobierno antes de ir.
+- fr, antigo: (acrescentar depois de) Sur la plupart des circuits, il n’y a pas de réseau mobile. Indiquez à votre pousada l’itinéraire de la journée.
+- fr, novo: Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Ils demandent de ne pas aller dans les favelas ni à moins de 160 km d’une bonne partie des frontières terrestres. Le Royaume-Uni déconseille seulement les voyages non essentiels sur certains fleuves de l’ouest de l’Amazonas (23 décembre 2026). Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer, depuis le 10 avril 2025. Britanniques et Espagnols n’en ont pas besoin pour un séjour touristique de 90 jours au plus. Autres pays : voyez avec le consulat du Brésil. Fièvre jaune : le Brésil n’exige pas le vaccin de la plupart des visiteurs, mais le ministère de la Santé le recommande dans tout le pays. Faites-le au moins 10 jours avant. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Lisez l’avis de votre gouvernement avant de partir.
+- Fonte: bloco comum /home/claude/l11/bloco-brasil.md (EUA: https://travel.state.gov/en/international-travel/travel-advisories/brazil.html, 31/08/2026; Reino Unido: https://www.gov.uk/foreign-travel-advice/brazil, atualizada em 17/11/2026, válida em 23/12/2026), lidas em 24/12/2026
+
+**Conferido e certo:** guia obrigatório, todos os dias das 6h às 18h, R$ 20 no primeiro dia e R$ 10 depois, pagos na guarita até 17h (BlaBlaCar, lido hoje; valores confirmados pela Assembleia do Piauí); 2 litros de água; chuva de dezembro a abril.
+
+**Não confirmado:** a página do ICMBio sobre visitação não abriu; horário e obrigação de guia vêm de guia de viagem. O site serradacapivara.org ainda diz que a entrada é gratuita: está desatualizado ou fala só do ingresso federal. Valor de 2027: nada achado. A distância de 30 km até o parque não foi reconferida.
+
+**Parecido ou fraco:** não.
+
+**Fonte da frase sobre febre amarela:** Nota Técnica 86/2026 do Ministério da Saúde (07/12/2026), que trata o Brasil inteiro como área de recomendação da vacina.
+
+---
+
+## serra-do-cipo-national-park (Brasil)
+**Resultado:** TROCAR LEVE. O alerta de cabeça d’água já está no texto, mas cita só 2024: em 2026 o parque fechou duas vezes por chuva, uma delas inteiro.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido não desaconselha (válido em 23/12/2026, atualizado em 17/11/2026), salvo rios do oeste do Amazonas. Região do guia: fora de área desaconselhada.
+
+### Troca 1 (leve): fechamentos de 2026
+- Onde: Quando ir (só a última frase)
+- pt, antigo: Em janeiro de 2024, atrativos do parque fecharam por esse risco.
+- pt, novo: Em janeiro de 2026 o parque fechou 11 atrativos por esse risco, entre eles a Farofa e o Cânion das Bandeirinhas. Em 20 de março de 2026 fechou todas as portarias depois de um temporal. Confirme com o parque, no dia, o que está aberto.
+- en, antigo: In January 2024, park attractions closed because of it.
+- en, novo: In January 2026 the park closed 11 sites because of it, including Farofa and the Bandeirinhas canyon. On 20 March 2026 it closed every gate after a storm. Check with the park, on the day, what is open.
+- es, antigo: En enero de 2024, atractivos del parque cerraron por ese riesgo.
+- es, novo: En enero de 2026 el parque cerró 11 atractivos por ese riesgo, entre ellos la Farofa y el Cânion das Bandeirinhas. El 20 de marzo de 2026 cerró todas las porterías tras un temporal. Confirma con el parque, ese mismo día, qué está abierto.
+- fr, antigo: En janvier 2024, des sites du parc ont fermé pour cette raison.
+- fr, novo: En janvier 2026, le parc a fermé 11 sites pour cette raison, dont la Farofa et le Cânion das Bandeirinhas. Le 20 mars 2026, il a fermé toutes ses entrées après un orage violent. Vérifiez auprès du parc, le jour même, ce qui est ouvert.
+- Fonte: https://pordentrodeminas.com.br/noticias/gerais/2026/01/chuva-fecha-nove-cachoeiras-na-serra-do-cipo (21/01/2026); https://www.em.com.br/gerais/2026/03/7380502-temporal-faz-parque-da-serra-do-cipo-fechar-acessos.html (20/03/2026). Lida em 24/12/2026
+
+### Troca 2 (leve): Bandeirinhas em dia de chuva
+- Onde: O que fazer, Cânion das Bandeirinhas
+- pt, antigo: (acrescentar depois de) A cerca de 2 km da Farofa, um corredor estreito de rocha com poços de água escura. Dá para juntar os dois no mesmo dia.
+- pt, novo: Não entre no cânion se choveu ou se há chuva prevista na serra.
+- en, antigo: (acrescentar depois de) About 2 km from Farofa, a narrow rock corridor with dark pools. Easy to combine both in one day.
+- en, novo: Do not enter the canyon if it has rained or rain is forecast in the hills.
+- es, antigo: (acrescentar depois de) A unos 2 km de la Farofa, un pasillo estrecho de roca con pozas oscuras. Se pueden unir los dos en el mismo día.
+- es, novo: No entres al cañón si ha llovido o si se anuncia lluvia en la sierra.
+- fr, antigo: (acrescentar depois de) À environ 2 km de la Farofa, un couloir de roche étroit aux vasques sombres. On peut faire les deux dans la même journée.
+- fr, novo: N’entrez pas dans le canyon s’il a plu ou si la pluie est annoncée sur la serra.
+- Fonte: https://pordentrodeminas.com.br/noticias/gerais/2026/01/chuva-fecha-nove-cachoeiras-na-serra-do-cipo (21/01/2026); https://www.em.com.br/gerais/2026/03/7380502-temporal-faz-parque-da-serra-do-cipo-fechar-acessos.html (20/03/2026). Lida em 24/12/2026
+
+### Troca 3 (leve): 7 km é só a ida
+- Onde: O que fazer, Cachoeira da Farofa
+- pt, antigo: (acrescentar depois de) Trilha de cerca de 7 km desde a portaria Areias até uma queda de 25 m. É fácil, mas longa e sem sombra; muita gente faz de bicicleta parte do caminho.
+- pt, novo: Os 7 km são só a ida: conte cerca de 14 km no total.
+- en, antigo: (acrescentar depois de) A trail of about 7 km from the Areias gate to a 25 m fall. Easy but long and shadeless; many people cycle part of the way.
+- en, novo: The 7 km is one way: count on about 14 km in all.
+- es, antigo: (acrescentar depois de) Sendero de unos 7 km desde la portería Areias hasta una caída de 25 m. Es fácil, pero largo y sin sombra; muchos hacen parte del camino en bicicleta.
+- es, novo: Los 7 km son solo de ida: cuenta unos 14 km en total.
+- fr, antigo: (acrescentar depois de) Un sentier d’environ 7 km depuis l’entrée Areias jusqu’à une chute de 25 m. Facile mais long et sans ombre ; beaucoup font une partie du trajet à vélo.
+- fr, novo: Les 7 km sont pour l’aller seul : comptez environ 14 km en tout.
+- Fonte: o próprio guia ("desde a portaria até a queda"); não achamos medida oficial aberta hoje. Lida em 24/12/2026
+
+### Troca 4 (leve): sinais de cabeça d’água
+- Onde: Segurança, chuva na serra
+- pt, antigo: (acrescentar depois de) Com chuva na serra, saia de poços e leitos de rio na hora: as cabeças-d’água chegam sem aviso.
+- pt, novo: Sinais de que a água vem: ela fica turva, corre mais forte e traz folhas e galhos. Saia logo para um lugar alto, longe do rio, e não tente atravessar. Sol onde você está não garante nada: a chuva pode estar na cabeceira.
+- en, antigo: (acrescentar depois de) If it rains on the range, leave pools and riverbeds at once: flash floods arrive without warning.
+- en, novo: Signs that the water is coming: it turns murky, runs faster and carries leaves and branches. Get to high ground away from the river at once and do not try to cross. Sunshine where you are proves nothing: the rain may be falling upstream.
+- es, antigo: (acrescentar depois de) Si llueve en la sierra, salga de pozas y lechos de río de inmediato: las crecidas llegan sin aviso.
+- es, novo: Señales de que viene el agua: se enturbia, corre con más fuerza y trae hojas y ramas. Sal enseguida a un lugar alto, lejos del río, y no intentes cruzar. El sol donde estás no garantiza nada: la lluvia puede caer en la cabecera.
+- fr, antigo: (acrescentar depois de) S’il pleut sur la serra, quittez immédiatement vasques et lits de rivière : les crues arrivent sans prévenir.
+- fr, novo: Signes que l’eau arrive : elle se trouble, accélère et charrie des feuilles et des branches. Gagnez aussitôt un point haut, loin de la rivière, et n’essayez pas de traverser. Le soleil là où vous êtes ne garantit rien : il peut pleuvoir en amont.
+- Fonte: https://www.agenciaminas.mg.gov.br/noticia/corpo-de-bombeiros-de-minas-gerais-alerta-para-o-risco-de-cabeca-d-agua-no-verao-120534 (Bombeiros de MG, 10/01/2024). Lida em 24/12/2026
+
+### Troca 5 (leve): raio em campo aberto
+- Onde: Segurança, sombra e água
+- pt, antigo: (acrescentar depois de) As trilhas longas quase não têm sombra: leve muita água, chapéu e protetor solar.
+- pt, novo: Raio: se ouvir trovão, saia da água, dos cumes e das bordas e desça. Abrigue-se numa casa ou num carro fechado, nunca sob uma árvore isolada.
+- en, antigo: (acrescentar depois de) The long trails have almost no shade: carry plenty of water, a hat and sunscreen.
+- en, novo: Lightning: if you hear thunder, leave the water, the summits and the edges and go down. Shelter in a house or a closed car, never under a lone tree.
+- es, antigo: (acrescentar depois de) Los senderos largos casi no tienen sombra: lleve mucha agua, sombrero y protector solar.
+- es, novo: Rayos: si oyes truenos, sal del agua, de las cumbres y de los bordes y baja. Refúgiate en una casa o en un auto cerrado, nunca bajo un árbol aislado.
+- fr, antigo: (acrescentar depois de) Les longs sentiers n’ont presque pas d’ombre : emportez beaucoup d’eau, un chapeau et de la crème solaire.
+- fr, novo: Foudre : si vous entendez le tonnerre, quittez l’eau, les sommets et les rebords et descendez. Abritez-vous dans une maison ou une voiture fermée, jamais sous un arbre isolé.
+- Fonte: orientações do Inpe em https://catracalivre.com.br/noticias/fazer-evitar-durante-tempestade-raios-orientacoes-inpe-proteger/ e folheto da Defesa Civil do RS, https://defesacivil.rs.gov.br/upload/arquivos/202602/25125014-folder-descargas-eletricas.pdf. Lida em 24/12/2026
+
+### Troca 6 (leve): travessias pedem autorização
+- Onde: Segurança, Travessão
+- pt, antigo: (acrescentar depois de) No Travessão e nas trilhas sem marcação não há sinal de celular nem resgate rápido: vá com guia.
+- pt, novo: Travessias só com autorização do parque: parna.serradocipo@icmbio.gov.br.
+- en, antigo: (acrescentar depois de) On the Travessão and unmarked trails there is no phone signal or quick rescue: go with a guide.
+- en, novo: Multi-day traverses need the park’s authorisation: parna.serradocipo@icmbio.gov.br.
+- es, antigo: (acrescentar depois de) En el Travessão y en los senderos sin marcar no hay señal ni rescate rápido: vaya con guía.
+- es, novo: Las travesías solo con autorización del parque: parna.serradocipo@icmbio.gov.br.
+- fr, antigo: (acrescentar depois de) Sur le Travessão et les sentiers non balisés, pas de réseau ni de secours rapide : partez avec un guide.
+- fr, novo: Les traversées exigent l’autorisation du parc : parna.serradocipo@icmbio.gov.br.
+- Fonte: https://em.com.br/gerais/2025/07/7202705-parque-nacional-da-serra-do-cipo-reabre-atrativos-apos-acoes-de-seguranca.html (julho de 2025). Lida em 24/12/2026
+
+### Troca 7 (leve): cobra, aviso oficial, visto e vacina
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Não colete plantas: muitas espécies dos campos rupestres só existem ali e estão ameaçadas.
+- pt, novo: Cobra: se for picado, lave com água e sabão, não faça torniquete, não corte nem sugue, e vá logo ao hospital. Têm soro, segundo o Ministério da Saúde: Belo Horizonte, Hospital João XXIII, (31) 3224-4000; Itabira, Hospital Nossa Senhora das Dores, (31) 3831-7000. Santana do Riacho e Jaboticatubas não estão na lista. Ligue antes para confirmar. Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). O Reino Unido não desaconselha esta região (23 de dezembro de 2026). Leia o aviso do seu governo antes de ir. Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar. Outros países: veja com o consulado do Brasil. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Febre amarela: a vacina é indicada para esta região. Tome pelo menos 10 dias antes.
+- en, antigo: (acrescentar depois de) Do not pick plants: many rocky-grassland species exist only here and are threatened.
+- en, novo: Snakes: if you are bitten, wash with soap and water, do not use a tourniquet, do not cut or suck the wound, and go to hospital at once. Antivenom is held, according to the Health Ministry, at: Belo Horizonte, Hospital João XXIII, (31) 3224-4000; Itabira, Hospital Nossa Senhora das Dores, (31) 3831-7000. Santana do Riacho and Jaboticatubas are not on the list. Call first to confirm. Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). The United Kingdom does not advise against this region (23 December 2026). Read your government’s advice before you go. Visa: holders of United States, Canadian or Australian passports need an e-Visa before boarding. Other countries: check with the Brazilian consulate. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Yellow fever: the vaccine is advised for this region. Have it at least 10 days before.
+- es, antigo: (acrescentar depois de) No recoja plantas: muchas especies de los campos rupestres solo existen allí y están amenazadas.
+- es, novo: Serpientes: si te muerde una, lava con agua y jabón, no hagas torniquete, no cortes ni succiones, y ve enseguida al hospital. Tienen suero, según el Ministerio de Salud: Belo Horizonte, Hospital João XXIII, (31) 3224-4000; Itabira, Hospital Nossa Senhora das Dores, (31) 3831-7000. Santana do Riacho y Jaboticatubas no están en la lista. Llama antes para confirmar. Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). El Reino Unido no desaconseja esta región (23 de diciembre de 2026). Lee el aviso de tu gobierno antes de ir. Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar. Otros países: consulta con el consulado de Brasil. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Fiebre amarilla: se aconseja la vacuna para esta región. Póntela al menos 10 días antes.
+- fr, antigo: (acrescentar depois de) Ne cueillez pas de plantes : beaucoup d’espèces des prairies rocheuses n’existent qu’ici et sont menacées.
+- fr, novo: Serpents : en cas de morsure, lavez à l’eau et au savon, pas de garrot, n’incisez pas, n’aspirez pas, et allez aussitôt à l’hôpital. Ont du sérum, selon le ministère de la Santé : Belo Horizonte, Hospital João XXIII, (31) 3224-4000 ; Itabira, Hospital Nossa Senhora das Dores, (31) 3831-7000. Santana do Riacho et Jaboticatubas ne figurent pas sur la liste. Appelez avant pour confirmer. Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Le Royaume-Uni ne déconseille pas cette région (23 décembre 2026). Lisez l’avis de votre gouvernement avant de partir. Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer. Autres pays : voyez avec le consulat du Brésil. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Fièvre jaune : le vaccin est conseillé pour cette région. Faites-le au moins 10 jours avant.
+- Fonte: primeiros socorros: https://www.agenciaminas.mg.gov.br/noticia/especialista-do-hospital-joao-xxiii-explica-o-que-fazer-em-casos-de-acidentes-com-animais-peconhentos ; soro: https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/animais-peconhentos/hospitais-de-referencia/minas-gerais ; https://travel.state.gov/en/international-travel/travel-advisories/brazil.html (31/08/2026); https://www.gov.uk/foreign-travel-advice/brazil (válido em 23/12/2026); visto e febre amarela: ver /home/claude/l11/bloco-brasil.md. Lida em 24/12/2026
+
+**Conferido e certo:** entrada gratuita (Gazeta SP, 13/07/2026); 25 m de queda e Farofa plana, boa para bicicleta; guia no Travessão. Nenhum fechamento achado em dezembro de 2026.
+
+**Não confirmado:** se os 11 km do Tombador são só a ida ou ida e volta: escrever "confirme na portaria" se a página for mexida; horário oficial de dezembro de 2026 (em 2025, todos os dias das 8h às 18h, com hora-limite por atrativo).
+
+---
+
 ## sotano-de-las-golondrinas (México)
 **Resultado:** TROCAR LEVE. A borda, o arnês e a corda já têm alerta certo; faltam o nível do aviso, os assaltos na estrada e a época em que a descida costuma fechar.
 **Aviso:** EUA nível 2 em San Luis Potosí (29/05/2026: terrorismo e crime), sem restrição a funcionários; Reino Unido não cita o estado (24/11/2026). Região do guia: fora das áreas desaconselhadas.
@@ -7189,6 +9944,102 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 **Conferido e certo:** queda de 333 m a 376 m e 512 m no total (Deep Arrival); licença da comunidade e taxa à parte para a corda (Ropewiki); borda sem proteção em toda a volta e arnês já alertados; 911.
 
 **Não confirmado:** fechamento oficial da descida: há uma notícia de suspensão (Líder Empresarial), mas a página não abriu. Em julho de 2026 a chuva fechou Tamul e El Jabalí, em Aquismón (ADN40, 16/07/2026); o Sótano não foi citado. Preço e horário: o texto já manda confirmar.
+
+---
+
+## stingray-city (Ilhas Cayman)
+**Resultado:** TROCAR LEVE. O texto é correto e prudente. Faltam o que fazer se a raia ferir, a espera para voar, a câmara hiperbárica e os avisos com data.
+**Aviso:** EUA nível 1 (21/05/2026, precauções normais). Reino Unido: nenhuma área desaconselhada (29/10/2025, ainda atual em 22/12/2026). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (leve): o que fazer se a raia ferir
+- Onde: Segurança, item do ferrão
+- pt, antigo: (acrescentar depois de) A raia tem um ferrão na cauda. Ande arrastando os pés na areia, sem pisar em cima dos animais, e siga as instruções do guia.
+- pt, novo: Se o ferrão atingir você: saia da água, aperte a ferida com um pano limpo e mergulhe o braço ou a perna em água quente (40 a 45 °C, teste antes com a pele sã) por 30 a 90 minutos, e procure um médico. Ferrão no peito, na barriga ou no pescoço, sangue que não para ou falta de ar: não puxe o ferrão e ligue 911.
+- en, antigo: (acrescentar depois de) Rays have a spine on the tail. Shuffle your feet along the sand, do not step on the animals, and follow your guide’s instructions.
+- en, novo: If the spine hits you: get out of the water, press the wound with a clean cloth and soak the arm or leg in hot water (40 to 45 °C, test it first on healthy skin) for 30 to 90 minutes, and see a doctor. Spine in the chest, belly or neck, bleeding that does not stop or trouble breathing: do not pull the spine out and call 911.
+- es, antigo: (acrescentar depois de) La raya tiene una espina en la cola. Camine arrastrando los pies por la arena, sin pisar a los animales, y siga las instrucciones del guía.
+- es, novo: Si el aguijón te alcanza: sal del agua, presiona la herida con un paño limpio y sumerge el brazo o la pierna en agua caliente (40 a 45 °C, pruébala antes en la piel sana) de 30 a 90 minutos, y ve al médico. Aguijón en el pecho, el vientre o el cuello, sangrado que no para o falta de aire: no saques el aguijón y llama al 911.
+- fr, antigo: (acrescentar depois de) La raie porte un aiguillon sur la queue. Avancez en traînant les pieds sur le sable, sans marcher sur les animaux, et suivez les consignes du guide.
+- fr, novo: Si l’aiguillon vous touche : sortez de l’eau, appuyez sur la plaie avec un linge propre et trempez le bras ou la jambe dans l’eau chaude (40 à 45 °C, testez-la d’abord sur la peau saine) pendant 30 à 90 minutes, puis voyez un médecin. Aiguillon dans la poitrine, le ventre ou le cou, saignement qui ne s’arrête pas ou difficulté à respirer : ne retirez pas l’aiguillon et appelez le 911.
+- Fonte: https://medlineplus.gov/ency/article/002853.htm (Biblioteca Nacional de Medicina dos EUA, sem data); não puxar o ferrão do tronco ou do pescoço é regra comum de primeiros socorros, sem frase lida hoje nessa página, lida em 24/12/2026
+
+### Troca 2 (leve): mergulho: espera para voar e câmara
+- Onde: Segurança, item do colete
+- pt, antigo: (acrescentar depois de) Em alguns trechos a água chega ao peito. Quem não nada bem deve usar colete e ficar perto do barco.
+- pt, novo: Mesmo no raso há risco: em 3 de março de 2024, um homem de 51 anos passou mal na água do Sandbar e morreu. Se sentir falta de ar ou cansaço, volte logo ao barco. Se mergulhar com cilindro, espere pelo menos 18 horas depois do último mergulho antes de voar (DAN). A câmara hiperbárica fica no hospital Anthony S. Eden, em George Town, com plantão 24 horas: ligue 911.
+- en, antigo: (acrescentar depois de) In some spots the water is chest-deep. Weak swimmers should wear a life jacket and stay near the boat.
+- en, novo: There is risk even in the shallows: on March 3, 2024, a 51-year-old man got into trouble in the water at the Sandbar and died. If you feel short of breath or tired, go back to the boat at once. If you scuba dive, wait at least 18 hours after your last dive before flying (DAN). The hyperbaric chamber is at the Anthony S. Eden hospital in George Town, on call 24 hours: dial 911.
+- es, antigo: (acrescentar depois de) En algunos tramos el agua llega al pecho. Quien no nade bien debe usar chaleco y quedarse cerca del barco.
+- es, novo: Hay riesgo incluso en lo poco profundo: el 3 de marzo de 2024, un hombre de 51 años tuvo problemas en el agua del Sandbar y murió. Si sientes falta de aire o cansancio, vuelve enseguida al barco. Si buceas con tanque, espera al menos 18 horas después de la última inmersión antes de volar (DAN). La cámara hiperbárica está en el hospital Anthony S. Eden, en George Town, de guardia las 24 horas: llama al 911.
+- fr, antigo: (acrescentar depois de) Par endroits, l’eau arrive à la poitrine. Les nageurs peu à l’aise doivent porter un gilet et rester près du bateau.
+- fr, novo: Il y a un risque même en eau peu profonde : le 3 mars 2024, un homme de 51 ans a eu un malaise dans l’eau au Sandbar et est mort. Si vous manquez d’air ou vous sentez fatigué, revenez tout de suite au bateau. Si vous plongez avec bouteille, attendez au moins 18 heures après la dernière plongée avant de prendre l’avion (DAN). Le caisson hyperbare est à l’hôpital Anthony S. Eden, à George Town, de garde 24 heures sur 24 : appelez le 911.
+- Fonte: https://www.radiocayman.gov.ky/news/water-related-death-at-stingray-city-sandbar (06/03/2024); https://www.caymancompass.com/2026/06/01/caymans-hyperbaric-chamber/ (01/06/2026); https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/ (sem data); 911: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+### Troca 3 (leve): visto, vacina e avisos oficiais
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) O sol é forte e quase não há sombra. Use protetor, chapéu e camiseta de proteção.
+- pt, novo: Entrada e avisos oficiais. Brasileiros não precisam de visto para as Cayman, e não há exigência de febre amarela na lista internacional. Se o voo faz conexão nos Estados Unidos, o brasileiro precisa de visto americano. Os EUA põem as Cayman no nível 1 de 4, precauções normais (21 de maio de 2026). O Reino Unido não desaconselha nenhuma área (página atualizada em 29 de outubro de 2025). Com vento norte forte ou aviso de furacão, não saia de barco. Emergência: 911. Confira as regras e os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) The sun is strong and there is almost no shade. Use sunscreen, a hat and a sun shirt.
+- en, novo: Entry and official advice. Brazilians do not need a visa for Cayman, and there is no yellow fever requirement on the international list. If your flight connects in the United States, Brazilians need a US visa. The US puts Cayman at level 1 of 4, normal precautions (May 21, 2026). The UK advises against no area (page updated October 29, 2025). In strong north wind or under a hurricane warning, do not go out by boat. Emergency: 911. Check the rules and your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) El sol es fuerte y casi no hay sombra. Use protector solar, sombrero y camiseta de protección.
+- es, novo: Entrada y avisos oficiales. Los brasileños no necesitan visado para las Caimán, y no hay exigencia de fiebre amarilla en la lista internacional. Si el vuelo hace escala en Estados Unidos, los brasileños necesitan visado estadounidense. Estados Unidos pone a las Caimán en el nivel 1 de 4, precauciones normales (21 de mayo de 2026). El Reino Unido no desaconseja ninguna zona (página actualizada el 29 de octubre de 2025). Con viento norte fuerte o aviso de huracán, no salgas en barco. Emergencias: 911. Consulta las reglas y los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Le soleil est fort et il n’y a presque pas d’ombre. Prenez crème solaire, chapeau et t-shirt anti-UV.
+- fr, novo: Entrée et avis officiels. Les Brésiliens n’ont pas besoin de visa pour les Caïmans, et la liste internationale n’exige pas la fièvre jaune. Si le vol fait escale aux États-Unis, les Brésiliens ont besoin d’un visa américain. Les États-Unis placent les Caïmans au niveau 1 sur 4, précautions normales (21 mai 2026). Le Royaume-Uni ne déconseille aucune zone (page mise à jour le 29 octobre 2025). Par fort vent du nord ou en cas d’alerte ouragan, ne sortez pas en bateau. Urgences : 911. Vérifiez les règles et les conseils de votre pays avant de partir.
+- Fonte: https://gov.ky/en/web/cbc/travel/visas-extensions/visitors-visas/list-of-countries-visa-required (Brasil em "Visa Not Required"); https://travelhealthpro.org.uk/countries/cayman-islands; https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html (Brasil fora da lista de isenção) e https://entrybrief.com/br-passport/us/ (guia comercial, 29/11/2026; visto também para trânsito); https://travel.state.gov/en/international-travel/travel-advisories/cayman-islands.html (21/05/2026); https://www.gov.uk/foreign-travel-advice/cayman-islands (29/10/2025), lida em 24/12/2026
+
+**Conferido e certo:** arrastar os pés, não tirar as raias da água; colete para quem não nada bem; furacões de junho a novembro (gov.uk).
+**Não confirmado:** "recorde" de 113 raias (2019): a Guy Harvey Foundation cita hoje recorde de 115, sem ano, e 92 raias no último censo. O texto diz "até então", mas o quadro do topo diz só "um recorde": trocar por "raias contadas no censo de 2019". A página atual das regras do Departamento de Meio Ambiente não abriu; a regra sobre calçado só apareceu num projeto de 2006 e não entrou.
+**Parecido ou fraco:** não.
+
+---
+
+## tijuca-national-park (Brasil)
+**Resultado:** TROCAR LEVE. Nada proibido nem perigoso no texto; faltam os horários de entrada das trilhas, a que horas começa a ficar tarde e o 193.
+**Aviso:** EUA nível 2 (31/08/2026, crime e sequestro); Reino Unido: só desaconselha, salvo viagem essencial, rios do oeste do Amazonas (17/11/2026, válida em 23/12/2026). Região do guia: fora da área desaconselhada. Os EUA pedem para não entrar em favelas, nem em passeio guiado: vale para bairros vizinhos do parque.
+
+### Troca 1 (leve): horário de entrada das trilhas
+- Onde: Segurança
+- pt, antigo: (acrescentar depois de) Saia das trilhas antes de escurecer e respeite o horário de cada setor.
+- pt, novo: Horários de 2026: Pedra da Gávea, entrada das 8h às 14h; trilha do Parque Lage ao Corcovado, até 15h; trilhas do Bom Retiro, na Floresta da Tijuca, das 7h às 15h; Pedra Bonita, até 16h. O parque pode fechar com vento forte ou temporal: veja o site oficial no dia.
+- en, antigo: (acrescentar depois de) Leave the trails before dark and respect each sector’s opening hours.
+- en, novo: 2026 hours: Pedra da Gávea, entry from 8 am to 2 pm; Parque Lage to Corcovado trail, until 3 pm; Bom Retiro trails, in Tijuca Forest, 7 am to 3 pm; Pedra Bonita, until 4 pm. The park may close in high wind or storms: check the official website on the day.
+- es, antigo: (acrescentar depois de) Salga de los senderos antes de que oscurezca y respete el horario de cada sector.
+- es, novo: Horarios de 2026: Pedra da Gávea, entrada de 8 a 14 h; sendero del Parque Lage al Corcovado, hasta las 15 h; senderos de Bom Retiro, en la Floresta da Tijuca, de 7 a 15 h; Pedra Bonita, hasta las 16 h. El parque puede cerrar con viento fuerte o tormenta: mira el sitio oficial ese mismo día.
+- fr, antigo: (acrescentar depois de) Quittez les sentiers avant la nuit et respectez les horaires de chaque secteur.
+- fr, novo: Horaires 2026 : Pedra da Gávea, entrée de 8 h à 14 h ; sentier du Parque Lage au Corcovado, jusqu’à 15 h ; sentiers de Bom Retiro, dans la forêt de la Tijuca, de 7 h à 15 h ; Pedra Bonita, jusqu’à 16 h. Le parc peut fermer en cas de vent fort ou d’orage : consultez le site officiel le jour même.
+- Fonte: Protocolo Operacional da Visitação do parque, https://parquenacionaldatijuca.rio/wp-content/uploads/2026/02/SEI_022942397_Protocolo_Operacional_da_Visitacao_atualizado-23.02.26.pdf, 23/02/2026, lida em 24/12/2026
+
+### Troca 2 (leve): assalto e resgate
+- Onde: Segurança
+- pt, antigo: (acrescentar depois de) Vá às trilhas em grupo e evite levar objetos de valor à vista; informe-se sobre a situação das trilhas antes de sair.
+- pt, novo: Se for assaltado, não reaja. Diga a alguém qual trilha vai fazer e a que horas volta. Perdido ou machucado, fique onde está e ligue 193: até 10 de dezembro de 2026, os Bombeiros fizeram 266 resgates em matas e trilhas do estado, 31% mais que em 2025.
+- en, antigo: (acrescentar depois de) Hike in a group and keep valuables out of sight; check trail conditions before you set off.
+- en, novo: If you are robbed, do not resist. Tell someone which trail you are doing and when you will be back. If lost or hurt, stay where you are and call 193: up to 10 December 2026, firefighters carried out 266 rescues in forests and on trails in the state, 31% more than in 2025.
+- es, antigo: (acrescentar depois de) Vaya a los senderos en grupo y no lleve objetos de valor a la vista; infórmese sobre el estado de los senderos antes de salir.
+- es, novo: Si te asaltan, no te resistas. Di a alguien qué sendero vas a hacer y a qué hora vuelves. Si te pierdes o te lastimas, quédate donde estás y llama al 193: hasta el 10 de diciembre de 2026, los bomberos hicieron 266 rescates en bosques y senderos del estado, un 31% más que en 2025.
+- fr, antigo: (acrescentar depois de) Randonnez en groupe et ne laissez pas d’objets de valeur en vue ; renseignez-vous sur l’état des sentiers avant de partir.
+- fr, novo: En cas d’agression, ne résistez pas. Dites à quelqu’un quel sentier vous prenez et à quelle heure vous rentrez. Perdu ou blessé, restez sur place et appelez le 193 : jusqu’au 10 décembre 2026, les pompiers ont effectué 266 secours en forêt et sur les sentiers de l’État, 31 % de plus qu’en 2025.
+- Fonte: Diário do Rio com o Corpo de Bombeiros, https://diariodorio.com/rio-de-janeiro/2026/12/17/entre-paisagens-paradisiacas-e-riscos-reais-o-aumento-dos-resgates-em-trilhas-no-rio-de-janeiro.html, 17/12/2026; "não reaja": https://www.gov.uk/foreign-travel-advice/brazil/safety-and-security. Lidas em 24/12/2026
+
+### Troca 3 (leve): avisos oficiais, visto, vacina e telefones (bloco comum do Brasil)
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Temporais de verão deixam a pedra lisa e enchem os riachos de repente.
+- pt, novo: Avisos oficiais: os Estados Unidos põem o Brasil no nível 2, cautela maior, por crime e sequestro (31 de agosto de 2026). Pedem para não ir a favelas nem a menos de 160 km de boa parte das fronteiras terrestres. O Reino Unido só desaconselha viagens não essenciais a alguns rios do oeste do Amazonas (23 de dezembro de 2026). Visto: quem tem passaporte dos Estados Unidos, do Canadá ou da Austrália precisa do visto eletrônico (e-Visa) antes de embarcar, desde 10 de abril de 2025. Britânicos e espanhóis não precisam para turismo de até 90 dias. Outros países: veja com o consulado do Brasil. Febre amarela: o Brasil não exige a vacina da maioria dos visitantes, mas o Ministério da Saúde a recomenda no país inteiro. Tome pelo menos 10 dias antes. Emergência: Samu 192, Bombeiros 193, Polícia 190; no mar, Marinha 185. Leia o aviso do seu governo antes de ir.
+- en, antigo: (acrescentar depois de) Summer storms make the rock slick and can swell streams suddenly.
+- en, novo: Official advice: the United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026). It says not to go to favelas or within 160 km of most of the land borders. The United Kingdom only advises against non-essential travel on some rivers in western Amazonas (23 December 2026). Visa: holders of United States, Canadian or Australian passports have needed an e-Visa before boarding since 10 April 2025. British and Spanish visitors do not need one for tourism of up to 90 days. Other countries: check with the Brazilian consulate. Yellow fever: Brazil does not require the vaccine from most visitors, but the Ministry of Health recommends it for the whole country. Have it at least 10 days before. Emergency: ambulance (Samu) 192, fire and rescue 193, police 190; at sea, Navy 185. Read your government’s advice before you go.
+- es, antigo: (acrescentar depois de) Las tormentas de verano dejan la roca resbaladiza y llenan los arroyos de repente.
+- es, novo: Avisos oficiales: Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por crimen y secuestro (31 de agosto de 2026). Pide no ir a favelas ni a menos de 160 km de buena parte de las fronteras terrestres. El Reino Unido solo desaconseja los viajes no esenciales a algunos ríos del oeste de Amazonas (23 de diciembre de 2026). Visado: quien tiene pasaporte de Estados Unidos, Canadá o Australia necesita el visado electrónico (e-Visa) antes de embarcar, desde el 10 de abril de 2025. Británicos y españoles no lo necesitan para turismo de hasta 90 días. Otros países: consulta con el consulado de Brasil. Fiebre amarilla: Brasil no exige la vacuna a la mayoría de los visitantes, pero el Ministerio de Salud la recomienda en todo el país. Póntela al menos 10 días antes. Emergencias: ambulancia (Samu) 192, bomberos 193, policía 190; en el mar, Marina 185. Lee el aviso de tu gobierno antes de ir.
+- fr, antigo: (acrescentar depois de) Les orages d’été rendent la roche glissante et font gonfler les ruisseaux d’un coup.
+- fr, novo: Avis officiels : les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026). Ils demandent de ne pas aller dans les favelas ni à moins de 160 km d’une bonne partie des frontières terrestres. Le Royaume-Uni déconseille seulement les voyages non essentiels sur certains fleuves de l’ouest de l’Amazonas (23 décembre 2026). Visa : les titulaires d’un passeport des États-Unis, du Canada ou d’Australie doivent avoir le visa électronique (e-Visa) avant d’embarquer, depuis le 10 avril 2025. Britanniques et Espagnols n’en ont pas besoin pour un séjour touristique de 90 jours au plus. Autres pays : voyez avec le consulat du Brésil. Fièvre jaune : le Brésil n’exige pas le vaccin de la plupart des visiteurs, mais le ministère de la Santé le recommande dans tout le pays. Faites-le au moins 10 jours avant. Urgences : ambulance (Samu) 192, pompiers 193, police 190 ; en mer, Marine 185. Lisez l’avis de votre gouvernement avant de partir.
+- Fonte: bloco comum /home/claude/l11/bloco-brasil.md (EUA: https://travel.state.gov/en/international-travel/travel-advisories/brazil.html, 31/08/2026; Reino Unido: https://www.gov.uk/foreign-travel-advice/brazil, atualizada em 17/11/2026, válida em 23/12/2026), lidas em 24/12/2026
+
+**Conferido e certo:** guia não é obrigatório (protocolo do parque, 23/02/2026); Cristo pago, trilhas e Floresta gratuitas; Pedra da Gávea com trecho exposto e sem subir na chuva; temporais e riachos já citados.
+
+**Não confirmado:** assaltos em trilha em 2026: só achei notícias antigas (fechamento da trilha do Corcovado anos atrás). Não pus número nem data. A ordem de ir em grupo e perguntar antes já está no guia.
+
+**Parecido ou fraco:** não.
+
+**Fonte da frase sobre febre amarela:** Nota Técnica 86/2026 do Ministério da Saúde (07/12/2026), que trata o Brasil inteiro como área de recomendação da vacina.
 
 ---
 
@@ -7271,6 +10122,122 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 **Conferido e certo:** Tremesana 3,5 km e 3 h guiada, litoral curta 2 km e 2h30 guiada, litoral longa 9,75 km e 5 a 6 h livre, Ruta de los Volcanes 12 km (Governo das Canárias); venda só online com hora e chegada 15 min antes (CACT).
 **Não confirmado:** duração: o CACT diz 90 minutos de visita e cerca de 35 de ônibus; o parque diz 45 de ônibus e o guia 75 de visita. Diferença pequena, fica. Verão com horário maior: só um blog. Atividade sísmica hoje em Lanzarote: não achei página oficial aberta; o guia não promete nada.
 **Parecido ou fraco:** não.
+
+---
+
+## torres-strait (Austrália)
+**Resultado:** TROCAR LEVE. Visto, crocodilo, corrente e estação chuvosa já estão certos. Falta o que fazer numa picada de água-viva, a declaração de febre amarela e o aviso dos governos.
+**Aviso:** EUA nível 1 (18/08/2026, precauções normais); Reino Unido não desaconselha nenhuma área e alerta para incêndios de outubro a fevereiro (21/12/2026). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (leve): águas-vivas: o ano todo e socorro
+- Onde: Dicas de segurança, Águas-vivas
+- pt, antigo: De outubro a maio aparecem águas-vivas perigosas. Use roupa de proteção se entrar no mar.
+- pt, novo: Há águas-vivas perigosas o ano todo, com risco maior de novembro a maio. Use roupa de lycra de corpo inteiro se entrar no mar. Se alguém for picado, tire da água, ligue 000 e jogue vinagre na picada. Não lave com água doce. A picada da irukandji quase não dói no começo: cerca de 30 minutos depois podem vir dor forte nas costas e na barriga, vômito, suor e falta de ar. Isso pode matar. Se a pessoa parar de respirar, faça massagem cardíaca. Não espere passar e não volte para o mar.
+- en, antigo: From October to May dangerous jellyfish appear. Wear a protective suit if you go in the sea.
+- en, novo: Dangerous jellyfish are present all year, with higher risk from November to May. Wear a full-body lycra suit if you go in the sea. If someone is stung, get them out of the water, call 000 and pour vinegar on the sting. Do not rinse with fresh water. An Irukandji sting hardly hurts at first: about 30 minutes later, severe back and stomach pain, vomiting, sweating and trouble breathing can set in. It can kill. If the person stops breathing, start CPR. Do not wait for it to pass and do not go back into the sea.
+- es, antigo: De octubre a mayo aparecen medusas peligrosas. Usa traje de protección si entras al mar.
+- es, novo: Hay medusas peligrosas todo el año, con más riesgo de noviembre a mayo. Usa traje de lycra de cuerpo entero si entras al mar. Si alguien recibe una picadura, sácalo del agua, llama al 000 y echa vinagre en la picadura. No la laves con agua dulce. La picadura de la irukandji casi no duele al principio: unos 30 minutos después pueden venir dolor fuerte de espalda y vientre, vómitos, sudor y falta de aire. Puede matar. Si la persona deja de respirar, haz reanimación (RCP). No esperes a que pase y no vuelvas al mar.
+- fr, antigo: D’octobre à mai apparaissent des méduses dangereuses. Portez une combinaison de protection si vous entrez dans la mer.
+- fr, novo: Il y a des méduses dangereuses toute l’année, avec un risque plus élevé de novembre à mai. Portez une combinaison intégrale en lycra si vous entrez dans la mer. Si quelqu’un est piqué, sortez-le de l’eau, appelez le 000 et versez du vinaigre sur la piqûre. Ne rincez pas à l’eau douce. La piqûre d’irukandji fait à peine mal au début : environ 30 minutes plus tard peuvent survenir de fortes douleurs au dos et au ventre, des vomissements, des sueurs et une gêne respiratoire. Elle peut tuer. Si la personne ne respire plus, commencez un massage cardiaque. N’attendez pas que cela passe et ne retournez pas dans la mer.
+- Fonte: Governo de Queensland, https://www.qld.gov.au/emergency/safety/recreation/dangerous-marine, sem data; Whitsunday Regional Council, https://www.whitsundayrc.qld.gov.au/downloads/file/204/faqs-marine-stingers; sintomas: NT Health, https://health.nt.gov.au/media/pdf/phu/cdc-factsheets/irukandji-syndrome-nt-health-factsheet.pdf. Lidas em 24/12/2026
+
+### Troca 2 (leve): registro antes de visitar as ilhas
+- Onde: Custos e regras, Comunidades
+- pt, antigo: autorização prévia para visitar as ilhas habitadas
+- pt, novo: para visitar as ilhas habitadas, envie antes o formulário de entrada ao conselho das ilhas (TSIRC) e espere a resposta; o vereador da ilha pode recusar
+- en, antigo: prior permission to visit the inhabited islands
+- en, novo: to visit the inhabited islands, send the community entry form to the islands’ council (TSIRC) first and wait for the reply; the island’s councillor can refuse
+- es, antigo: autorización previa para visitar las islas habitadas
+- es, novo: para visitar las islas habitadas, envía antes el formulario de entrada al consejo de las islas (TSIRC) y espera la respuesta; el concejal de la isla puede negarla
+- fr, antigo: autorisation préalable pour visiter les îles habitées
+- fr, novo: pour visiter les îles habitées, envoyez d’abord le formulaire d’entrée au conseil des îles (TSIRC) et attendez la réponse ; l’élu de l’île peut refuser
+- Fonte: TSIRC, https://www.tsirc.qld.gov.au/community-entry-forms, sem data, lida em 24/12/2026
+
+### Troca 3 (leve): barco de Seisia só com data confirmada
+- Onde: Roteiros, 1 semana
+- pt, antigo: Barco de Seisia para Thursday Island.
+- pt, novo: Barco de Seisia para Thursday Island: veja os dias no site da Peddells antes de ir, porque o horário muda com o tempo e a maré.
+- en, antigo: Boat from Seisia to Thursday Island.
+- en, novo: Boat from Seisia to Thursday Island: check the days on the Peddells site before you go, because the timetable changes with weather and tide.
+- es, antigo: Barco de Seisia a la isla Thursday.
+- es, novo: Barco de Seisia a la isla Thursday: mira los días en el sitio de Peddells antes de ir, porque el horario cambia con el tiempo y la marea.
+- fr, antigo: Bateau de Seisia à Thursday Island.
+- fr, novo: Bateau de Seisia à Thursday Island : vérifiez les jours sur le site de Peddells avant de partir, car l’horaire change selon la météo et la marée.
+- Fonte: https://peddellsferry.com.au/ferry-timetable, sem data, lida em 24/12/2026
+
+### Troca 4 (leve): aviso e entrada (bloco comum da Austrália)
+- Onde: Dicas de segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) O sol tropical queima rápido. Use chapéu, camisa de manga longa e protetor solar.
+- pt, novo: Aviso oficial e entrada. Os Estados Unidos põem a Austrália no nível 1, precauções normais (18 de agosto de 2026). O Reino Unido não desaconselha nenhuma região e alerta para incêndios florestais e ondas de calor, com risco maior de outubro a fevereiro (21 de dezembro de 2026). Brasileiros precisam do visto de visitante, subclasse 600, antes de embarcar: a ETA e o eVisitor não valem para passaporte brasileiro. Conexão de até 72 horas pede o visto de trânsito, subclasse 771. Quem esteve no Brasil nos 6 dias antes de chegar tem de declarar isso na entrada: leve o certificado internacional de vacina contra a febre amarela. Confira as regras no site do governo australiano (Home Affairs) e leia o aviso do seu governo antes de ir. Emergência: 000.
+- en, antigo: (acrescentar depois de) The tropical sun burns fast. Wear a hat, a long-sleeved shirt and sunscreen.
+- en, novo: Official advice and entry. The United States puts Australia at level 1, normal precautions (18 August 2026). The United Kingdom does not advise against any region and warns of bushfires and heatwaves, with higher risk from October to February (21 December 2026). Brazilian passport holders need a Visitor visa, subclass 600, before boarding: the ETA and eVisitor do not cover Brazilian passports. A stopover of up to 72 hours needs a Transit visa, subclass 771. If you were in Brazil in the 6 days before you arrive, you must declare it on entry: carry the international yellow fever certificate. Check the rules on the Australian government site (Home Affairs) and read your government’s advice before you go. Emergency: 000.
+- es, antigo: (acrescentar depois de) El sol tropical quema rápido. Usa sombrero, camisa de manga larga y protector solar.
+- es, novo: Aviso oficial y entrada. Estados Unidos pone a Australia en el nivel 1, precauciones normales (18 de agosto de 2026). El Reino Unido no desaconseja ninguna región y avisa de incendios forestales y olas de calor, con más riesgo de octubre a febrero (21 de diciembre de 2026). Con pasaporte brasileño necesitas la visa de visitante, subclase 600, antes de embarcar: la ETA y el eVisitor no sirven. Una conexión de hasta 72 horas pide la visa de tránsito, subclase 771. Si estuviste en Brasil en los 6 días antes de llegar, tienes que declararlo en la entrada: lleva el certificado internacional de vacuna contra la fiebre amarilla. Consulta las reglas en el sitio del gobierno australiano (Home Affairs) y lee el aviso de tu gobierno antes de ir. Emergencias: 000.
+- fr, antigo: (acrescentar depois de) Le soleil tropical brûle vite. Portez un chapeau, une chemise à manches longues et de la crème solaire.
+- fr, novo: Avis officiel et entrée. Les États-Unis placent l’Australie au niveau 1, précautions normales (18 août 2026). Le Royaume-Uni ne déconseille aucune région et met en garde contre les feux de forêt et les vagues de chaleur, avec un risque plus élevé d’octobre à février (21 décembre 2026). Avec un passeport brésilien, il vous faut le visa de visiteur, sous-classe 600, avant d’embarquer : l’ETA et l’eVisitor ne sont pas valables. Une escale de 72 heures au plus demande le visa de transit, sous-classe 771. Si vous étiez au Brésil dans les 6 jours avant l’arrivée, vous devez le déclarer à l’entrée : emportez le certificat international de vaccination contre la fièvre jaune. Vérifiez les règles sur le site du gouvernement australien (Home Affairs) et lisez l’avis de votre gouvernement avant de partir. Urgences : 000.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/australia.html, 18/08/2026; https://www.gov.uk/foreign-travel-advice/australia, 21/12/2026; visto: Embaixada da Austrália no Brasil, https://brazil.embassy.gov.au/bras/DIBP_visiting_options.html, sem data; febre amarela: https://www.health.gov.au/sites/default/files/2026-04/yellow-fever-fact-sheet.pdf, abril de 2026; 000: paises-2.json. Lidas em 24/12/2026
+
+**Conferido e certo:** visto pedido pela internet (embaixada); crocodilos em rios, mangues e praias; estradas fechadas na chuva: o conselho local (NPARC) diz que as do sul ficam cortadas pela água.
+
+**Não confirmado:** o que acontece sem o certificado de febre amarela: a ficha do governo diz que a entrada não é recusada, mas o viajante passa pelo agente de biossegurança; por isso o texto diz "declarar" e "levar", não "exigido". Estado das estradas e da balsa do rio Jardine hoje: as páginas dos conselhos não dizem. O serviço de meteorologia (BOM, 22/12/2026) acompanha possível formação de ciclone no Golfo de Carpentária; não pus no texto porque muda em dias.
+
+---
+
+## valdes-peninsula (Argentina)
+**Resultado:** TROCAR LEVE. Nada no texto barra ou põe o leitor em perigo direto. Faltam o seguro de saúde, a espera entre mergulho e voo, o hantavírus e o aviso dos governos com data.
+**Aviso:** EUA nível 1 (10/07/2026, precauções normais; cita crime em Rosário e hantavírus dos Andes, com risco muito baixo para a maioria); Reino Unido não cita área desaconselhada e incluiu nota sobre hantavírus (07/05/2026, ainda atual em 24/12/2026). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (leve): seguro de saúde
+- Onde: Como chegar, Até a região
+- pt, antigo: (acrescentar depois de) O aeroporto mais usado é o de Trelew, a cerca de 1 hora de Puerto Madryn, com voos de Buenos Aires. Puerto Madryn tem um aeroporto menor e recebe ônibus de várias cidades da Argentina. Brasileiros entram com RG ou passaporte.
+- pt, novo: Leve seguro de saúde para a viagem. Um decreto de maio de 2025 exige que o estrangeiro declare ter seguro ao entrar. A declaração ainda não é pedida na fronteira, segundo a embaixada argentina, mas o hospital público já cobra seguro ou pagamento adiantado de quem não mora no país, menos em emergência.
+- en, antigo: (acrescentar depois de) The most used airport is Trelew, about 1 hour from Puerto Madryn, with flights from Buenos Aires. Puerto Madryn has a smaller airport and receives buses from many cities in Argentina. Brazilian citizens can enter with their national ID card (RG) or passport.
+- en, novo: Carry health insurance for the trip. A May 2025 decree requires foreigners to declare insurance on entry. The declaration is not being requested at the border yet, according to the Argentine embassy, but public hospitals already ask non-residents for insurance or payment in advance, except in an emergency.
+- es, antigo: (acrescentar depois de) El aeropuerto más usado es el de Trelew, a una hora de Puerto Madryn, con vuelos desde Buenos Aires. Puerto Madryn tiene un aeropuerto más pequeño y recibe autobuses de varias ciudades de Argentina. Los ciudadanos brasileños entran con documento de identidad (RG) o pasaporte.
+- es, novo: Lleva seguro de salud para el viaje. Un decreto de mayo de 2025 exige que el extranjero declare tener seguro al entrar. La declaración todavía no se pide en la frontera, según la embajada argentina, pero el hospital público ya pide seguro o pago por adelantado a quien no reside en el país, salvo en emergencias.
+- fr, antigo: (acrescentar depois de) L’aéroport le plus utilisé est celui de Trelew, à environ 1 heure de Puerto Madryn, avec des vols depuis Buenos Aires. Puerto Madryn a un aéroport plus petit et reçoit des bus de plusieurs villes d’Argentine. Les Brésiliens entrent avec leur carte d’identité ou leur passeport.
+- fr, novo: Emportez une assurance santé pour le voyage. Un décret de mai 2025 impose aux étrangers de déclarer une assurance à l’entrée. La déclaration n’est pas encore demandée à la frontière, selon l’ambassade d’Argentine, mais l’hôpital public demande déjà une assurance ou un paiement d’avance aux non-résidents, sauf en cas d’urgence.
+- Fonte: Chancelaria argentina, https://esuec.cancilleria.gob.ar/en/node/80608, sem data; https://www.rionegro.com.ar/?p=4158591. Lidas em 24/12/2026
+
+### Troca 2 (leve): mergulho e voo
+- Onde: O que fazer, Caiaque e mergulho em Pirámides
+- pt, antigo: (acrescentar depois de) Na calma do Golfo Nuevo, há saídas de caiaque pela costa das falésias e mergulho ou snorkel com leões-marinhos, sempre com operadoras locais.
+- pt, novo: Depois de mergulhar com cilindro, espere de 18 a 24 horas antes de voar.
+- en, antigo: (acrescentar depois de) In the calm of Golfo Nuevo, there are kayak trips along the cliff coast and diving or snorkeling with sea lions, always with local operators.
+- en, novo: After scuba diving, wait 18 to 24 hours before flying.
+- es, antigo: (acrescentar depois de) En la calma del Golfo Nuevo hay salidas en kayak por la costa de acantilados y buceo o snorkel con lobos marinos, siempre con operadores locales.
+- es, novo: Después de bucear con botella, espera de 18 a 24 horas antes de volar.
+- fr, antigo: (acrescentar depois de) Dans le calme du golfe Nuevo, on fait des sorties en kayak le long des falaises et de la plongée ou du snorkeling avec des otaries, toujours avec des opérateurs locaux.
+- fr, novo: Après une plongée avec bouteille, attendez 18 à 24 heures avant de prendre l’avion.
+- Fonte: DAN, https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/, lida em 24/12/2026
+
+### Troca 3 (leve): animal morto ou doente
+- Onde: Dicas de segurança, Distância dos animais
+- pt, antigo: (acrescentar depois de) Não se aproxime de elefantes-marinhos e leões-marinhos na praia. Machos podem atacar, e as fêmeas abandonam filhotes perturbados. Use os mirantes e as passarelas.
+- pt, novo: Não toque em animal morto ou doente e afaste cachorros. Em 2023, a gripe aviária matou 97% dos filhotes de elefante-marinho da temporada na península.
+- en, antigo: (acrescentar depois de) Do not approach elephant seals or sea lions on the beach. Males can attack, and females abandon disturbed pups. Use the viewpoints and boardwalks.
+- en, novo: Do not touch dead or sick animals and keep dogs away. In 2023, avian flu killed 97% of that season’s elephant seal pups on the peninsula.
+- es, antigo: (acrescentar depois de) No se acerque a elefantes marinos ni a lobos marinos en la playa. Los machos pueden atacar, y las hembras abandonan a las crías perturbadas. Use los miradores y las pasarelas.
+- es, novo: No toques animales muertos o enfermos y aleja a los perros. En 2023, la gripe aviar mató al 97% de las crías de elefante marino de esa temporada en la península.
+- fr, antigo: (acrescentar depois de) Ne vous approchez pas des éléphants de mer et des otaries sur la plage. Les mâles peuvent attaquer, et les femelles abandonnent les petits dérangés. Utilisez les belvédères et les passerelles.
+- fr, novo: Ne touchez pas un animal mort ou malade et éloignez les chiens. En 2023, la grippe aviaire a tué 97 % des petits éléphants de mer de la saison sur la péninsule.
+- Fonte: WCS Argentina, https://argentina.wcs.org/es-es/Quienes-somos/Noticias/articleType/ArticleView/articleId/26389.aspx, 03/07/2026, lida em 24/12/2026. "Não toque" é redação da WAS
+
+### Troca 4 (leve): aviso com nível, motivo e data; hantavírus
+- Onde: Dicas de segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Por lei, é proibido nadar com baleias ou se aproximar delas de caiaque ou prancha. Mantenha distância e deixe que elas decidam.
+- pt, novo: Aviso oficial. Os Estados Unidos põem a Argentina no nível 1, precauções normais (10 de julho de 2026). O Reino Unido não cita área desaconselhada e incluiu uma nota sobre hantavírus (7 de maio de 2026). Em Chubut, a campanha de prevenção mira a cordilheira, longe da península. O vírus vem de roedores: areje cabanas fechadas antes de usar e molhe o chão antes de varrer. Com febre, dor no corpo e enjoo até 45 dias depois, vá ao médico e conte da viagem. Leia o aviso do seu governo antes de ir. Emergência: 911; no mar, 106.
+- en, antigo: (acrescentar depois de) By law, it is forbidden to swim with whales or approach them by kayak or paddleboard. Keep your distance and let them decide.
+- en, novo: Official advice. The United States puts Argentina at level 1, normal precautions (July 10, 2026). The United Kingdom names no area to avoid and added a note on hantavirus (May 7, 2026). In Chubut, the prevention campaign targets the Andes, far from the peninsula. The virus comes from rodents: air out closed cabins before using them and wet the floor before sweeping. If you get a fever, body aches and nausea within 45 days, see a doctor and mention the trip. Read your government’s advice before you go. Emergency: 911; at sea, 106.
+- es, antigo: (acrescentar depois de) Por ley, está prohibido nadar con ballenas o acercarse a ellas en kayak o tabla. Mantenga la distancia y deje que ellas decidan.
+- es, novo: Aviso oficial. Estados Unidos pone a Argentina en el nivel 1, precauciones normales (10 de julio de 2026). El Reino Unido no cita ninguna zona desaconsejada y añadió una nota sobre el hantavirus (7 de mayo de 2026). En Chubut, la campaña de prevención apunta a la cordillera, lejos de la península. El virus viene de roedores: ventila las cabañas cerradas antes de usarlas y moja el suelo antes de barrer. Con fiebre, dolor de cuerpo y náuseas hasta 45 días después, ve al médico y cuenta el viaje. Lee el aviso de tu gobierno antes de ir. Emergencias: 911; en el mar, 106.
+- fr, antigo: (acrescentar depois de) La loi interdit de nager avec les baleines ou de s’en approcher en kayak ou en planche. Gardez vos distances et laissez-les décider.
+- fr, novo: Avis officiel. Les États-Unis placent l’Argentine au niveau 1, précautions normales (10 juillet 2026). Le Royaume-Uni ne cite aucune zone déconseillée et a ajouté une note sur l’hantavirus (7 mai 2026). Au Chubut, la campagne de prévention vise la cordillère, loin de la péninsule. Le virus vient des rongeurs : aérez les cabanes fermées avant usage et mouillez le sol avant de balayer. En cas de fièvre, de courbatures et de nausées dans les 45 jours, consultez un médecin et parlez du voyage. Lisez l’avis de votre gouvernement avant de partir. Urgences : 911 ; en mer, 106.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/argentina.html, 10/07/2026; https://www.gov.uk/foreign-travel-advice/argentina, 07/05/2026; hantavírus: https://cholilaonline.ar/2026/11/hantavirus-chubut-cuidados-cordillera-primeros-sintomas.html, 26/11/2026; telefones: paises-2.json. Lidas em 24/12/2026
+
+**Conferido e certo:** proibição de nadar com baleias ou chegar perto de caiaque, distância dos animais e estrada de cascalho já estão no texto; no roteiro de uma semana o mergulho é no dia 4 e o voo no dia 7.
+
+**Não confirmado:** febre amarela: não achei exigência argentina para quem chega do Brasil, mas também nenhuma página oficial que diga que não há; não pus nada. Preços da entrada e dos barcos e estado das estradas: não reconferi. O texto em espanhol da página usa "usted".
 
 ---
 
