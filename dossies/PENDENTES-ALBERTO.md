@@ -265,3 +265,11 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - Ordem: círculos para tudo (v96) > camada de exploradores (v97) > mapas nas páginas de exploradores. Dados: ferramentas/mapa-exploradores/.
 - Nada muda para a Conta 2: o lugar de nascimento dos perfis novos entra em nascimentos.json ao aplicar cada lote.
 - ROSETA OU FLOR (Alberto, 13h43): muitos no mesmo lugar (Londres, Lisboa) e zoom já próximo: o clique abre os exploradores em volta do centro, como pétalas. Repassado ao assistente do mapa; vale para todos os pontos.
+
+## ANDAMENTO 24/12/2026, 16h30
+- NO AR (portal escondido): 24 exploradores novos (270), 17 guias novos (499), 506 livros; Marajó e Uyuni refeitos; Socotra sem "como ir"; fatos corrigidos em Ada Blackjack, Isabella Bird, Manjirō, Cabeza de Vaca, Pasang Lhamu, Xu Xiake, Sally Ride (Los Angeles) e Messner (Brixen).
+- Imagem de compartilhamento: modelos Exploradores e Destinos com uma linha só no head (backup em backup-webflow/exploradores-modelo-2026-12-24).
+- Mapa v98 (círculos para tudo, flor e exploradores): em teste. Alberto pediu às 15h05 e disse "sim" às 15h56.
+- Defeito achado: mini-mapa interativo e parte das legendas não carregam nas reportagens desde a mudança para /world/. Correção em preparo.
+- PERGUNTAS ABERTAS: onde nasceram Beto Pandiani e Sydney Possuelo; Heróis Invisíveis com cor própria no mapa (recomendado); Cabo Norte também em "Polos e geleiras"?; alguém ligar para os hospitais de Soure e Salvaterra (telefones da lista do Ministério da Saúde, sem data).
+- DATAS: Marajó, tirar aviso de barcos de Natal e Ano-Novo depois de 1º/1; Uyuni, preço muda em 1º/1; guias e291, e301 e e305 com preços vencendo no começo de janeiro; 30 ou 31/12 reler avisos (Bolívia, Tailândia, Rota 66).
