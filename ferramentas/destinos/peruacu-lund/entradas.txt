@@ -1,0 +1,2 @@
+- 24/12 · Destinos · Cavernas do Peruaçu · /destinations/peruacu-caves · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Rota Lund e Lagoa Santa · /destinations/lund-route-lagoa-santa · alimenta: mapa, quando ir, busca, categorias, alerta

@@ -377,7 +377,7 @@
    "h": 2000,
    "n": 30,
    "foco": [
-    0.75,
+    1,
     0.55
    ],
    "alt": {
@@ -1033,7 +1033,7 @@
    "h": 2616,
    "n": 2,
    "foco": [
-    0.5,
+    0.6,
     0.5
    ],
    "alt": {
@@ -1075,7 +1075,7 @@
    "h": 3017,
    "n": 2,
    "foco": [
-    0.5,
+    0.4,
     0.5
    ],
    "alt": {
@@ -1135,7 +1135,7 @@
    "h": 3280,
    "n": 14,
    "foco": [
-    0.62,
+    0.75,
     0.55
    ],
    "alt": {
@@ -1157,7 +1157,7 @@
    "h": 3551,
    "n": 2,
    "foco": [
-    0.35,
+    0.18,
     0.5
    ],
    "alt": {
@@ -1505,7 +1505,7 @@
    "h": 3107,
    "n": 2,
    "foco": [
-    0.45,
+    0.3,
     0.5
    ],
    "alt": {
@@ -1833,7 +1833,7 @@
    "h": 4102,
    "n": 3,
    "foco": [
-    0.65,
+    0.75,
     0.5
    ],
    "alt": {
@@ -1977,7 +1977,7 @@
    "h": 3982,
    "n": 2,
    "foco": [
-    0.5,
+    0.55,
     0.5
    ],
    "alt": {
@@ -2038,7 +2038,7 @@
    "n": 35,
    "foco": [
     0.45,
-    0.4
+    0.25
    ],
    "alt": {
     "pt": "Casinha redonda de totora sobre o chão de junco seco, no lago Titicaca",
@@ -2181,7 +2181,7 @@
    "h": 2848,
    "n": 8,
    "foco": [
-    0.3,
+    0.15,
     0.5
    ],
    "alt": {
@@ -2309,10 +2309,10 @@
     0.5
    ],
    "alt": {
-    "pt": "Estrada em curva entre pinheiros e neve, na região de Oukaïmeden, no Alto Atlas",
-    "en": "Curving road among pines and snow in the Oukaïmeden area of the High Atlas",
-    "es": "Carretera en curva entre pinos y nieve, en la zona de Oukaïmeden, en el Alto Atlas",
-    "fr": "Route en lacet entre pins et neige, dans la région d'Oukaïmeden, dans le Haut Atlas"
+    "pt": "Estrada em curva entre coníferas e neve, na região de Oukaïmeden, no Alto Atlas",
+    "en": "Curving road among conifers and snow in the Oukaïmeden area of the High Atlas",
+    "es": "Carretera en curva entre coníferas y nieve, en la zona de Oukaïmeden, en el Alto Atlas",
+    "fr": "Route en lacet entre conifères et neige, dans la région d'Oukaïmeden, dans le Haut Atlas"
    },
    "motivo": "traz o Alto Atlas, foto destacada"
   },

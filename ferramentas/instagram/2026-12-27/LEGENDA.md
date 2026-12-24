@@ -1,28 +1,28 @@
 # Instagram 27/12/2026: "Para onde ir em 2027"
-Carrossel de 10 telas (1080x1350). Gerar: `python3 faz.py <pasta>`. Lugares, épocas e frases conferidos nos guias da WAS. Avisos de viagem vistos em 23/12/2026: nenhum dos 8 em nível 3 ou 4 dos EUA.
+Carrossel de 10 telas (1080x1350). Gerar: `python3 faz.py <pasta>`. Arte em português e inglês. Lugares, épocas e frases conferidos nos guias da WAS e em fontes externas em 24/12/2026. Avisos de viagem vistos em 23/12/2026: nenhum dos 8 em nível 3 ou 4 dos EUA.
 
 ## Legenda
 
 Para onde ir em 2027? 🧭
 
-Escolhemos 8 lugares dos nossos guias, um para cada região, com a melhor época para cada um. Tem mosteiro na beira do abismo, poço de lava com água do mar e uma lagoa onde a baleia vem até o barco.
+Escolhemos 8 lugares dos nossos guias, um para cada região, com a melhor época para cada um. Tem mosteiro na beira do abismo, poço de lava com água do mar e uma lagoa onde muitas vezes é a baleia que vem até o barco.
 
 Salve este post para planejar com calma. E conte nos comentários: qual deles entra primeiro na sua lista? 👇
 
-Os guias completos abrem no dia 31 de dezembro, às 20h59 de Brasília, no novo portal da WAS. Antes de viajar, confira os avisos oficiais e as regras de entrada de cada país.
+Faltam 4 dias: os guias completos abrem em 31 de dezembro, às 20h59 de Brasília, no novo portal da WAS. Antes de viajar, confira os avisos oficiais e as regras de entrada de cada país.
 
 —
 
 Where to go in 2027? 🧭
 
-We picked 8 places from our guides, one for each region, with the best time to visit each. There is a monastery on the edge of a cliff, a lava pit filled with seawater and a lagoon where the whales come to the boats.
+We picked 8 places from our guides, one for each region, with the best time to visit each. There is a monastery on the edge of a cliff, a lava pit filled with seawater and a lagoon where the whales often come up to the boats.
 
 Save this post for later, and tell us in the comments: which one goes to the top of your list? 👇
 
-The full guides open on December 31, at 23:59 UTC, on the new WAS website. Before you travel, check the official advisories and entry rules for each country.
+4 days to go: the full guides open on December 31, at 23:59 UTC, on the new WAS website. Before you travel, check the official advisories and entry rules for each country.
 
 🔗 Link na bio · Link in bio
-📷 BagelBelt (domínio público) · kallerna (CC BY-SA 4.0) · Bgag (CC0) · Gerd Eichmann (CC BY-SA 4.0) · Gelu Purcelu (CC BY-SA 4.0) · Joe McKenna (CC BY 2.0) · P. Hughes (CC BY-SA 4.0) · kuhnmi (CC BY 2.0) · Wikimedia Commons. Fotos recortadas e escurecidas · Photos cropped and darkened
+📷 BagelBelt (domínio público · public domain) · kallerna (CC BY-SA 4.0) · Bgag (CC0) · Gerd Eichmann (CC BY-SA 4.0) · Gelu Purcelu (CC BY-SA 4.0) · Joe McKenna (CC BY 2.0) · P. Hughes (CC BY-SA 4.0) · kuhnmi (CC BY 2.0) · Wikimedia Commons. Fotos recortadas e escurecidas · Photos cropped and darkened
 
 #WorldAdventureSociety #Viagem2027 #Travel2027 #Aventura #Adventure #Lesoto #Butão #Samoa
 

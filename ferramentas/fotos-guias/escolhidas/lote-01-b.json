@@ -377,7 +377,7 @@
    "h": 4912,
    "n": 23,
    "foco": [
-    0.36,
+    0.28,
     0.55
    ],
    "alt": {
@@ -459,7 +459,7 @@
    "h": 3444,
    "n": 10,
    "foco": [
-    0.62,
+    0.87,
     0.5
    ],
    "alt": {
@@ -583,7 +583,7 @@
    "h": 2336,
    "n": 6,
    "foco": [
-    0.3,
+    0,
     0.6
    ],
    "alt": {
@@ -623,7 +623,7 @@
    "h": 4770,
    "n": 1,
    "foco": [
-    0.38,
+    0.25,
     0.45
    ],
    "alt": {
@@ -670,9 +670,9 @@
    ],
    "alt": {
     "pt": "Vista do alto do rio Niágara, com a ponte, a cidade e as quedas",
-    "en": "View from above of the Niagara River, with the falls and the city",
-    "es": "Vista desde lo alto del río Niágara, con las cataratas y la ciudad",
-    "fr": "Vue d'en haut de la rivière Niagara, avec les chutes et la ville"
+    "en": "View from above of the Niagara River, with the bridge, the city and the falls",
+    "es": "Vista desde lo alto del río Niágara, con el puente, la ciudad y las cataratas",
+    "fr": "Vue d'en haut de la rivière Niagara, avec le pont, la ville et les chutes"
    },
    "motivo": "Paisagem ampla do alto"
   },
@@ -787,7 +787,7 @@
    "h": 3553,
    "n": 1,
    "foco": [
-    0.62,
+    0.72,
     0.5
    ],
    "alt": {
@@ -1220,7 +1220,7 @@
    "n": 21,
    "foco": [
     0.5,
-    0.3
+    0
    ],
    "alt": {
     "pt": "Preikestolen visto de baixo, a partir do fiorde",
@@ -1281,7 +1281,7 @@
    "h": 3648,
    "n": 4,
    "foco": [
-    0.55,
+    0.62,
     0.5
    ],
    "alt": {
@@ -1301,7 +1301,7 @@
    "h": 4930,
    "n": 28,
    "foco": [
-    0.36,
+    0.3,
     0.5
    ],
    "alt": {
@@ -1465,7 +1465,7 @@
    "h": 3264,
    "n": 5,
    "foco": [
-    0.4,
+    0.3,
     0.5
    ],
    "alt": {
@@ -1547,7 +1547,7 @@
    "h": 2441,
    "n": 10,
    "foco": [
-    0.42,
+    0.15,
     0.45
    ],
    "alt": {
@@ -1590,7 +1590,7 @@
    "n": 25,
    "foco": [
     0.5,
-    0.5
+    0.2
    ],
    "alt": {
     "pt": "Heel Stone, grande pedra isolada em Stonehenge",
@@ -1815,7 +1815,7 @@
    "h": 3790,
    "n": 2,
    "foco": [
-    0.62,
+    0.68,
     0.5
    ],
    "alt": {
@@ -2085,9 +2085,9 @@
     0.5
    ],
    "alt": {
-    "pt": "Ponte de ferro em arco sobre o cânion do Zambeze",
-    "en": "Arched iron bridge over the Zambezi gorge",
-    "es": "Puente de hierro en arco sobre el cañón del Zambeze",
+    "pt": "Ponte metálica em arco sobre o cânion do Zambeze",
+    "en": "Steel arch bridge over the Zambezi gorge",
+    "es": "Puente metálico en arco sobre el cañón del Zambeze",
     "fr": "Pont métallique en arc au-dessus de la gorge du Zambèze"
    },
    "motivo": "A ponte entre os dois países, já em pé"
