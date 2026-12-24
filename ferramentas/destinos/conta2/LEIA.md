@@ -240,3 +240,4 @@ Partes A (`servico-plano.md`), B (`servico-listas.md`) e C (e238 a e262) entregu
 - e273 Arquipélago Juan Fernández, 24/12/2026 00h12: Sem confirmar: tarifa do parque em 2027, preço da ATA e do nado com lobos. Rever em janeiro, quando mudam as tarifas da CONAF.
 - e275 PETAR, 24/12/2026 00h22: Sem confirmar: preço do monitor (página de um só monitor, sem data), cota por caverna e regra de idade; a tarifa do parque muda todo ano com a UFESP. Rever em janeiro.
 - e276 São Luís do Maranhão, 24/12/2026 00h23: Sem confirmar: preço do barco para Alcântara (um blog, janeiro de 2026), horários de dois museus (página de 2024) e a programação do São João de 2027.
+- e277 Palenque, 24/12/2026 00h23: EUA: Chiapas no nível 3, sem citar Palenque. Reino Unido: só viagem essencial na rodovia 199, que passa por Misol-Há e Agua Azul; a cidade e as ruínas ficam fora. Usei o modelo comum. Preços de 2027 não saíram; museu do sítio fechado, segundo o INAH.
