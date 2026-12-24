@@ -21,7 +21,7 @@ for lg,loc in LOC.items():
         time.sleep(1.1)
     L=[]; sem=[]
     for it in its:
-        f=it['fieldData']; b=f.get('corpo') or ''; slug=f.get('slug')
+        f=it['fieldData']; b=re.sub(r"class='([^']*)'",r'class="\1"',f.get('corpo') or ''); slug=f.get('slug')
         ms=re.search(r'<div class="ds-months">(.*?)</div>\s*</div>',b,re.S); ms=re.findall(r'ds-m-(hi|mid|lo)',b[ms.start():ms.end()]) if ms else []
         if len(ms)!=12: sem.append((slug,len(ms),len(b))); (lg=='pt') and QD.append((slug,b)); continue
         q=b[b.index('ds-months'):]; k=re.search(r'<p class="dw-small">(.*?ds-key.*?)</p>',q,re.S); key=['','','']
