@@ -1,0 +1,85 @@
+{
+ "colecao": "64deae254b5dc28b318043cb",
+ "itens": [
+  {
+   "id": "6b2151967197c2b9cb352c01",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "fieldData": {
+    "exploradores-ligados": [
+     "6b08561a9a0d28e18dcc1f27",
+     "6b2d57efb79008d25845db0c"
+    ]
+   }
+  },
+  {
+   "id": "6b2151967197c2b9cb352c01",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "fieldData": {
+    "exploradores-ligados": [
+     "6b08561a9a0d28e18dcc1f27",
+     "6b2d57efb79008d25845db0c"
+    ]
+   }
+  },
+  {
+   "id": "6b2151967197c2b9cb352c01",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "fieldData": {
+    "exploradores-ligados": [
+     "6b08561a9a0d28e18dcc1f27",
+     "6b2d57efb79008d25845db0c"
+    ]
+   }
+  },
+  {
+   "id": "6b2151967197c2b9cb352c01",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "fieldData": {
+    "exploradores-ligados": [
+     "6b08561a9a0d28e18dcc1f27",
+     "6b2d57efb79008d25845db0c"
+    ]
+   }
+  },
+  {
+   "id": "6b2d3d7345bfe33a0ff3a1b4",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "fieldData": {
+    "exploradores-ligados": [
+     "6b1eee8a6653390a431b543d",
+     "6b2d57efb79008d25845db11"
+    ]
+   }
+  },
+  {
+   "id": "6b2d3d7345bfe33a0ff3a1b4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "fieldData": {
+    "exploradores-ligados": [
+     "6b1eee8a6653390a431b543d",
+     "6b2d57efb79008d25845db11"
+    ]
+   }
+  },
+  {
+   "id": "6b2d3d7345bfe33a0ff3a1b4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "fieldData": {
+    "exploradores-ligados": [
+     "6b1eee8a6653390a431b543d",
+     "6b2d57efb79008d25845db11"
+    ]
+   }
+  },
+  {
+   "id": "6b2d3d7345bfe33a0ff3a1b4",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "fieldData": {
+    "exploradores-ligados": [
+     "6b1eee8a6653390a431b543d",
+     "6b2d57efb79008d25845db11"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "lote": 2,
+ "data": "2026-12-25",
+ "perfis": [
+  "rogato",
+  "coutomagalhaes",
+  "piailug",
+  "crowther",
+  "pasanglhamu",
+  "angtharkay",
+  "zhangqian",
+  "xuxiake"
+ ],
+ "ligar": {},
+ "lugares": {
+  "rogato": {
+   "ushuaia": "6b097457ed0b64a00f2de85d",
+   "alaska": "6b09cb9b4f924d794a3a33ef",
+   "bariloche-nahuel-huapi": "6b2c2d71c8e43fc4945627f9"
+  },
+  "piailug": {
+   "tahiti": "6b09894e05f96e428b8de995"
+  },
+  "crowther": {
+   "nigeria": "6b272fb4a6c2e421bb97096f"
+  },
+  "pasanglhamu": {
+   "mount-everest": "6b098113de100dd4fdedcf01",
+   "sagarmatha-national-park": "6b085441e3b88aa276549b2f",
+   "kathmandu-valley": "6b2ce5128252e34827017d3a",
+   "mont-blanc-chamonix": "6b2c08911bcdac593d27a6e3"
+  },
+  "angtharkay": {
+   "mount-everest": "6b098113de100dd4fdedcf01",
+   "sagarmatha-national-park": "6b085441e3b88aa276549b2f",
+   "kathmandu-valley": "6b2ce5128252e34827017d3a",
+   "annapurna-i": "6b09d42c3f745de4cdd1bbc5",
+   "cho-oyu": "6b09b20424beb00ae49eedd5",
+   "dhaulagiri": "6b09b814194c52acdacb7f13",
+   "makalu": "6b09ad1d4b2f0a0558a8756e"
+  },
+  "zhangqian": {
+   "xian-terracotta-army": "6b2c747b9ad66f8944a3ae6c"
+  }
+ },
+ "livros": {
+  "coutomagalhaes": [
+   "voyage-au-tocantins-araguaya"
+  ],
+  "piailug": [
+   "we-the-navigators"
+  ]
+ },
+ "livros_ids": {
+  "voyage-au-tocantins-araguaya": {
+   "id": "6b2151967197c2b9cb352c01",
+   "tem": [
+    "6b08561a9a0d28e18dcc1f27"
+   ]
+  },
+  "we-the-navigators": {
+   "id": "6b2d3d7345bfe33a0ff3a1b4",
+   "tem": [
+    "6b1eee8a6653390a431b543d"
+   ]
+  }
+ },
+ "datas": [
+  [
+   "03-08",
+   1641,
+   "xuxiake",
+   "n134"
+  ],
+  [
+   "12-10",
+   1961,
+   "pasanglhamu",
+   "n693"
+  ],
+  [
+   "",
+   -138,
+   "zhangqian",
+   "lt-d06"
+  ]
+ ],
+ "nome_cms": {},
+ "variantes": {
+  "coutomagalhaes": [
+   "José Vieira Couto de Magalhães",
+   "General Couto de Magalhães"
+  ],
+  "piailug": [
+   "Pius Piailug",
+   "Pius Mau Piailug"
+  ],
+  "crowther": [
+   "Samuel Crowther",
+   "Ajayi Crowther"
+  ],
+  "angtharkay": [
+   "Angtharkay",
+   "Ang Tarkay",
+   "Ang Tharkey"
+  ],
+  "zhangqian": [
+   "Chang Ch’ien",
+   "Chang Ch'ien"
+  ],
+  "xuxiake": [
+   "Xu Hongzu"
+  ]
+ },
+ "chaves": {},
+ "notas_fotos": {
+  "rogato.main": "original em TIFF: o Commons entrega JPEG; foto de arquivo de 1936: ver se há moldura ou margem e recortar se preciso",
+  "rogato.sec": "foto de museu, sem borda esperada",
+  "coutomagalhaes.main": "pintura de corpo inteiro (vertical): ver moldura e o corte do rosto no card",
+  "coutomagalhaes.sec": "conferir com o alt: rio largo, barranco e pequena construção",
+  "piailug.main": "JÁ está em v1/leves-h (Hokule_a-cdf28120), vista e sem borda; não é retrato dele",
+  "piailug.sec": "conferir a palavra Mau na viga e as flores",
+  "crowther.main": "PNG de gravura de livro: ver margem de papel em volta",
+  "crowther.sec": "PNG de fotografia de 1873: é a segunda foto com mais chance de moldura ou borda",
+  "pasanglhamu.main": "paisagem do Everest, não é retrato; o Everest é a pirâmide escura à esquerda",
+  "pasanglhamu.sec": "conferir com o alt: aldeia no terraço da encosta",
+  "angtharkay.main": "digitalização de foto ou slide de junho de 1980: ver borda preta",
+  "angtharkay.sec": "nome do arquivo diz cascata de gelo; a legenda diz geleira ao pé da cascata: conferir o que aparece",
+  "zhangqian.main": "rolo vertical do Met: ver margem do suporte e o corte no card",
+  "zhangqian.sec": "foto de 2020, sem borda esperada",
+  "xuxiake.main": "foto de 2021, sem borda esperada",
+  "xuxiake.sec": "foto de 2015, sem borda esperada"
+ }
+}
