@@ -369,3 +369,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - MARIETTE escrito, falta segunda leitura. Lista de exploradores que faltam, por ordem: Wright, Laming-Emperaire, Duarte Pacheco, Hojeda, Ootah e companheiros, Wally Herbert, Plaisted, Goneim, Lauer, Odorico de Pordenone.
 - 20h35: SAQQARA pronto (ferramentas/destaque-saqqara/APLICAR.md), faltam fotos, coleção story-of-the-week e ids. MUDOU UM FATO depois da prévia: a AP atualizou, são três sarcófagos na câmara e OUTRO sob a rampa. Contado a ele no chat.
 - 20h30: PERGUNTADO de novo: SIM para publicar tudo e gravar Gizé (fila refeita com aviso do Reino Unido, visto e vacina)? NÃO gravar Gizé antes da resposta.
+- 20h28: TEASER: escolheu "200+ países e territórios com visto e passaporte explicados".
+- 278 exploradores gravados (8 do lote W75), aparecem na próxima publicação. Categorias, mini-mapa v138 e "Neste dia" ficam para o fechamento do lote com Mariette e W75b.
+- HOME: 6 faixas novas prontas (Tribunal, Sobreviventes, Mistérios, Para onde ir + datas, Filmoteca, Serviços) e menu 3.55. PERGUNTAR: publicar as páginas de entrada dos 29 textos de /conteudo-geral e das 13 "Uma foto, uma história"?
+- MIGRAÇÕES: dossies/ESTUDO-MIGRACOES-2026-12-24.md. PERGUNTAR: 15 humanas, tráfico atlântico com dossiê próprio, 4 pares.
