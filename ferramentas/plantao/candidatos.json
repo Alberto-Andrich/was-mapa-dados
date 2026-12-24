@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-24T21:14+00:00",
+ "gerado": "2026-12-24T23:09+00:00",
  "status": {
   "sd-sci": "ok 47 de 60",
   "sd-env": "ok 35 de 60",
@@ -20,6 +20,42 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "e2e21cfde8",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
+   "link": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
+   "data": "2026-12-24T22:55:12+00:00",
+   "desc": "COLOMBO — Across Sri Lanka, fences rarely stop a hungry elephant. Yet the people who patrol those boundaries often know what the elephant will eat next. Treating ranger logs as rigorous ecological evidence provides wildlife agencies with a cheaper way to spot flashpoints before a village loses a season’s income. For those tracking human-elephant coexistence […]",
+   "img": ""
+  },
+  {
+   "id": "fffa0990a9",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "The Year in Bouldering: 2026’s Biggest Sends",
+   "link": "https://gripped.com/news/the-year-in-bouldering-2026s-biggest-sends/",
+   "data": "2026-12-24T22:46:30+00:00",
+   "desc": "From V18 breakthroughs to a record number of V17 sends, it was a historic year in bouldering The post The Year in Bouldering: 2026’s Biggest Sends appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
+   "id": "6fe5f4d82b",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
+   "link": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+   "data": "2026-12-24T21:12:24+00:00",
+   "desc": "Botanists have discovered a new species of orchid in Tanzania, with magenta flowers and a single broad leaf, growing within the spray zone of rushing water in just two valleys in the south of the Udzungwa Mountains. No other populations of the orchids, estimated to total around 1,000 individual plants growing in a few isolated […]",
+   "img": ""
+  },
   {
    "id": "cb59972da2",
    "feed": "gripped",
@@ -969,30 +1005,6 @@
    "img": ""
   },
   {
-   "id": "13bac8a63f",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Caribbean fish conservation must look beyond reefs (commentary)",
-   "link": "https://news.mongabay.com/2026/12/caribbean-fish-conservation-must-look-beyond-reefs-commentary/",
-   "data": "2026-12-21T21:54:50+00:00",
-   "desc": "Protecting Caribbean reef fish requires more than conserving the reefs where adults are most visible. It also means paying attention to the coastal habitats young fish use, the environmental pressures affecting those places, and the connections between shorelines and reef ecosystems. Caribbean marine conservation should give these nearshore environments a more consistent place in monitoring […]",
-   "img": ""
-  },
-  {
-   "id": "abb05f6f13",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Combatting trafficking: Giant African rats demonstrate scent detection skills at California zoo",
-   "link": "https://news.mongabay.com/short-article/2026/12/combatting-trafficking-giant-african-rats-demonstrate-scent-detection-skills-at-california-zoo/",
-   "data": "2026-12-21T21:03:42+00:00",
-   "desc": "Some rats are heroes. African giant pouched rats have an extraordinary sense of smell and can be trained to detect everything from landmines and tuberculosis to illegal wildlife products to help stop trafficking. APOPO, a nonprofit rat training organization based in the Sokoine University of Agriculture (SUA) in Tanzania is in the final stage of training giant […]",
-   "img": ""
-  },
-  {
    "id": "ae7a0e5b81",
    "feed": "nasa-iotd",
    "fonte": "NASA Image of the Day",
@@ -1170,18 +1182,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261218015834.htm",
    "data": "2026-12-21T04:01:18+00:00",
    "desc": "Researchers have uncovered the molecular secrets to creating more efficient, long-lasting organic glow-in-the-dark materials without relying on rare earth elements. The breakthrough could unlock a new generation of customizable glowing materials for safety, security, and sensing technologies.",
-   "img": ""
-  },
-  {
-   "id": "b3cc69ac0c",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Joe Kinder, 46, Climbs Death of Villains 5.15a",
-   "link": "https://gripped.com/news/joe-kinder-46-climbs-death-of-villains-5-15a/",
-   "data": "2026-12-20T21:16:20+00:00",
-   "desc": "Joe Kinder has repeated Death of Villains, a route he originally bolted and for which Kai Lightner made the first ascent The post Joe Kinder, 46, Climbs Death of Villains 5.15a appeared first on Gripped Magazine .",
    "img": ""
   },
   {
