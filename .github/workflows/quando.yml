@@ -12,6 +12,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+      - run: pip install pillow
       - run: python3 -u ferramentas/servicos/quando/coleta.py
         env: { WEBFLOW_TOKEN_CMS: '${{ secrets.WEBFLOW_TOKEN_CMS }}', VER: '${{ inputs.ver }}' }
       - run: |
