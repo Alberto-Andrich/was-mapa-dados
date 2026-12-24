@@ -1,0 +1,182 @@
+# Lote 1: os 60 primeiros de prioridade.json. Formato: slug na linha, "C:" categorias do Commons, "B:" buscas por texto (separadas por |).
+# Mudar as linhas de um guia refaz só esse guia. Categoria errada não trava: o buscador procura a parecida e anota em resultados.
+machu-picchu
+C: Machu Picchu | Inca Trail to Machu Picchu | Huayna Picchu
+B: Machu Picchu llama | Machu Picchu terraces | Intipunku Machu Picchu | Wiñay Wayna | Camino Inca Machu Picchu
+petra
+C: Petra | Al Khazneh | Ad Deir (Petra) | Siq (Petra)
+B: Petra Jordan Treasury | Petra Monastery Jordan | Petra Siq | Petra royal tombs | البتراء
+pyramids-of-giza
+C: Giza pyramid complex | Great Sphinx of Giza | Pyramid of Khafre | Grand Egyptian Museum
+B: Giza pyramids camel | Great Pyramid Giza | Sphinx Giza | Grand Egyptian Museum Ramesses | أهرامات الجيزة
+taj-mahal-agra
+C: Taj Mahal | Agra Fort | Mehtab Bagh
+B: Taj Mahal Yamuna | Taj Mahal sunrise | Taj Mahal pietra dura | Taj Mahal reflection | ताज महल
+great-wall-of-china-beijing
+C: Great Wall of China at Mutianyu | Great Wall of China at Jinshanling | Great Wall of China at Badaling | Great Wall of China at Simatai
+B: Great Wall Mutianyu | Great Wall Jinshanling | Great Wall Jiankou | Great Wall China autumn | 慕田峪长城
+colosseum-ancient-rome
+C: Colosseum | Interior of the Colosseum | Forum Romanum | Palatine Hill
+B: Colosseum Rome night | Colosseum interior hypogeum | Roman Forum Temple of Saturn | Colosseo Roma | Arch of Titus Rome
+acropolis-of-athens
+C: Acropolis of Athens | Parthenon | Erechtheum | Propylaea of the Acropolis of Athens
+B: Acropolis Athens Philopappos | Caryatids Erechtheion | Parthenon Athens | Odeon Herodes Atticus | Ακρόπολη Αθηνών
+angkor
+C: Angkor Wat | Bayon | Ta Prohm | Banteay Srei
+B: Angkor Wat sunrise | Ta Prohm tree roots | Bayon faces | Banteay Srei carving | Angkor monks
+venice
+C: Grand Canal (Venice) | Gondolas in Venice | Piazza San Marco (Venice) | Burano
+B: Venice gondola canal | Venezia Canal Grande | Venice lagoon | San Giorgio Maggiore Venice | Burano colorful houses
+istanbul
+C: Hagia Sophia | Sultan Ahmed Mosque | Bosphorus | Galata Tower
+B: Istanbul Bosphorus ferry | Hagia Sophia interior | Grand Bazaar Istanbul | Basilica Cistern | Süleymaniye Camii
+mount-fuji
+C: Mount Fuji | Views of Mount Fuji | Climbing Mount Fuji | Mount Fuji from Lake Kawaguchi
+B: Mount Fuji Kawaguchiko | Chureito Pagoda Fuji | Mount Fuji climbers | Mount Fuji cherry blossom | 富士山
+niagara-falls
+C: Niagara Falls | Horseshoe Falls | American Falls | Maid of the Mist
+B: Niagara Falls boat | Horseshoe Falls Niagara | Niagara Falls winter ice | Niagara Falls rainbow | Cave of the Winds Niagara
+victoria-falls
+C: Victoria Falls | Victoria Falls Bridge | Victoria Falls National Park | Zambezi
+B: Victoria Falls Zimbabwe | Victoria Falls Zambia | Mosi-oa-Tunya | Victoria Falls rainbow | Devil's Pool Victoria Falls
+mont-saint-michel
+C: Mont-Saint-Michel | Abbaye du Mont-Saint-Michel | Baie du Mont-Saint-Michel | Cloître de l'abbaye du Mont-Saint-Michel
+B: Mont Saint-Michel marée | Mont Saint-Michel abbey | Mont Saint-Michel sheep | Mont-Saint-Michel cloître | Mont Saint-Michel sunset
+kyoto-nara
+C: Fushimi Inari-taisha | Kinkaku-ji | Kiyomizu-dera | Tōdai-ji
+B: Fushimi Inari torii | Kinkakuji Kyoto | Arashiyama bamboo | Nara deer park | 清水寺
+chichen-itza-and-yucatan-cenotes
+C: Chichen Itza | El Castillo (Chichen Itza) | Cenotes in Yucatán | Ik Kil
+B: Chichén Itzá pirámide Kukulkán | Cenote Yucatán | Cenote Ik Kil | Chichen Itza jaguar | Templo de los Guerreros Chichén
+pompeii
+C: Pompeii | Forum (Pompeii) | Streets in Pompeii | Villa dei Misteri (Pompeii)
+B: Pompeii Vesuvius forum | Pompei scavi strada | Pompeii fresco | Pompeii amphitheatre | Pompeii mosaic
+alhambra-granada
+C: Alhambra | Patio de los Leones | Generalife | Palacios Nazaríes
+B: Alhambra Granada Sierra Nevada | Patio de los Leones Alhambra | Generalife jardines | Patio de los Arrayanes | Alhambra mirador San Nicolás
+stonehenge
+C: Stonehenge | Stonehenge in the 2010s | Stonehenge Avenue
+B: Stonehenge sunrise | Stonehenge Wiltshire | Stonehenge solstice | Stonehenge trilithon | Stonehenge sheep
+ha-long-bay
+C: Hạ Long Bay | Ha Long Bay | Boats in Hạ Long Bay | Cát Bà Island
+B: Ha Long Bay junk | Halong Bay Vietnam | Vịnh Hạ Long | Lan Ha Bay | Ha Long Bay kayak
+rapa-nui-easter-island
+C: Easter Island | Ahu Tongariki | Rano Raraku | Anakena
+B: moai Easter Island | Ahu Tongariki sunrise | Rano Raraku moai | Rano Kau crater | Orongo Isla de Pascua
+salar-de-uyuni
+C: Salar de Uyuni | Isla Incahuasi | Train cemetery (Uyuni)
+B: Salar de Uyuni reflection | Salar de Uyuni hexagon salt | Isla Incahuasi cactus | Uyuni train cemetery | Salar de Uyuni Bolivia
+atacama-desert
+C: Atacama Desert | Valle de la Luna (Chile) | El Tatio | San Pedro de Atacama
+B: Valle de la Luna Atacama | El Tatio geyser | Laguna Miscanti | flamingo Salar de Atacama | Atacama night sky Milky Way
+masai-mara-national-reserve
+C: Maasai Mara National Reserve | Animals of Maasai Mara National Reserve | Wildebeest migration
+B: Masai Mara lion | Masai Mara wildebeest crossing | Maasai Mara balloon | Masai Mara cheetah | Masai Mara landscape
+cusco-sacred-valley
+C: Plaza de Armas (Cusco) | Pisac | Ollantaytambo | Moray (Peru)
+B: Cusco Plaza de Armas | Sacsayhuamán | Ollantaytambo | Salineras de Maras | Pisac terraces
+cinque-terre
+C: Cinque Terre | Vernazza | Manarola | Riomaggiore
+B: Manarola Cinque Terre | Vernazza | Monterosso al Mare | Corniglia vineyard | Sentiero Azzurro Cinque Terre
+camino-de-santiago
+C: Way of St. James | Pilgrims on the Way of St. James | Cathedral of Santiago de Compostela | Camino Francés
+B: Camino de Santiago peregrino | Camino de Santiago pilgrim path | Santiago de Compostela catedral Obradoiro | Puente la Reina bridge | O Cebreiro
+mont-blanc-chamonix
+C: Mont Blanc | Aiguille du Midi | Mer de Glace | Chamonix-Mont-Blanc
+B: Mont Blanc Lac Blanc | Aiguille du Midi | Mer de Glace Montenvers | Chamonix valley | Mont Blanc climbers
+matterhorn-zermatt
+C: Matterhorn | Zermatt | Riffelsee | Gornergrat
+B: Matterhorn Riffelsee reflection | Matterhorn Stellisee | Zermatt village | Gornergrat Bahn Matterhorn | Hörnlihütte
+antelope-canyon-horseshoe-bend
+C: Antelope Canyon | Upper Antelope Canyon | Lower Antelope Canyon | Horseshoe Bend (Arizona)
+B: Antelope Canyon light beam | Lower Antelope Canyon | Horseshoe Bend Colorado River | Antelope Canyon Page Arizona
+zion-national-park
+C: Zion National Park | The Narrows (Zion National Park) | Angels Landing | The Watchman (Utah)
+B: Zion Narrows Virgin River | Angels Landing Zion | Watchman Zion sunset | Zion Canyon | Zion bighorn sheep
+monument-valley
+C: Monument Valley | West Mitten Butte | Merrick Butte | John Ford's Point
+B: Monument Valley Mittens | Monument Valley sunset | Monument Valley Navajo | John Ford Point horse | Monument Valley road Highway 163
+death-valley
+C: Death Valley National Park | Badwater Basin | Zabriskie Point | Mesquite Flat Sand Dunes
+B: Badwater Basin salt | Zabriskie Point | Mesquite Flat dunes | Racetrack Playa stone | Artists Palette Death Valley
+lofoten-islands
+C: Lofoten | Reine | Hamnøy | Aurora borealis in Lofoten
+B: Reine Lofoten | Hamnøy rorbu | Reinebringen | Lofoten northern lights | Lofoten stockfish
+isle-of-skye
+C: Isle of Skye | Old Man of Storr | Quiraing | Neist Point Lighthouse
+B: Old Man of Storr | Quiraing Skye | Fairy Pools Skye | Neist Point | Cuillin Sligachan
+tre-cime-di-lavaredo-dolomites
+C: Tre Cime di Lavaredo | North faces of Tre Cime di Lavaredo | Dreizinnenhütte | Lago di Misurina
+B: Drei Zinnen Dolomiten | Tre Cime di Lavaredo sunset | Rifugio Locatelli Tre Cime | Drei Zinnen Paternkofel | Cadini di Misurina
+jungfrau-lauterbrunnen
+C: Lauterbrunnen | Jungfrau | Staubbachfall | Jungfraujoch
+B: Lauterbrunnen Staubbach | Jungfraujoch Aletsch | Trümmelbachfälle | Kleine Scheidegg Eiger train | Mürren Jungfrau
+luxor-valley-of-the-kings
+C: Luxor Temple | Karnak | Valley of the Kings | Temple of Hatshepsut (Deir el-Bahari)
+B: Karnak hypostyle hall | Valley of the Kings tomb | Hatshepsut temple Deir el-Bahari | Luxor hot air balloon | Luxor Nile felucca
+abu-simbel
+C: Abu Simbel | Great Temple of Ramesses II (Abu Simbel) | Small Temple of Hathor and Nefertari (Abu Simbel)
+B: Abu Simbel temple Ramesses | Abu Simbel interior | Abu Simbel Nefertari | Abu Simbel Lake Nasser | أبو سمبل
+marrakech-high-atlas
+C: Jemaa el-Fnaa | Koutoubia Mosque | Souks of Marrakech | High Atlas
+B: Marrakech Jemaa el-Fna night | Marrakech souk | Koutoubia Marrakech | Ben Youssef Madrasa | Imlil Atlas Morocco
+teotihuacan
+C: Teotihuacan | Pyramid of the Sun (Teotihuacan) | Pyramid of the Moon (Teotihuacan) | Temple of the Feathered Serpent (Teotihuacan)
+B: Teotihuacán Pirámide del Sol | Teotihuacán Calzada de los Muertos | Teotihuacan Pyramid Moon | Teotihuacan Quetzalcoatl serpent | Teotihuacan hot air balloon
+meteora
+C: Meteora | Holy Monastery of Rousanou | Holy Trinity Monastery (Meteora) | Great Meteoron Monastery
+B: Meteora monastery Greece | Meteora Kalambaka | Roussanou Meteora | Holy Trinity Meteora | Μετέωρα
+belem-lisbon-and-sagres
+C: Torre de Belém | Padrão dos Descobrimentos | Mosteiro dos Jerónimos | Cabo de São Vicente
+B: Torre de Belém Lisboa | Jerónimos cloister Lisbon | Padrão dos Descobrimentos | Fortaleza de Sagres | Ponta da Piedade Lagos
+bariloche-nahuel-huapi
+C: San Carlos de Bariloche | Nahuel Huapi National Park | Nahuel Huapi Lake | Cerro Catedral
+B: Bariloche Cerro Campanario | Lago Nahuel Huapi | Refugio Frey Cerro Catedral | Cerro Tronador | Bariloche Circuito Chico
+lake-titicaca
+C: Lake Titicaca | Uros | Taquile | Isla del Sol
+B: Uros floating islands | Taquile Titicaca | Isla del Sol Bolivia | totora boat Titicaca | Lago Titicaca Puno
+nazca-lines
+C: Nazca Lines | Nazca Lines - Hummingbird | Cantalloc Aqueducts | Cemetery of Chauchilla
+B: Nazca Lines hummingbird | Líneas de Nazca | Nazca monkey geoglyph | Nazca mirador | Acueductos de Cantalloc
+cartagena-de-indias
+C: Cartagena, Colombia | Walls of Cartagena, Colombia | Castillo San Felipe de Barajas | Getsemaní
+B: Cartagena de Indias centro histórico | Cartagena Colombia palenquera | Castillo San Felipe Cartagena | Getsemaní Cartagena street | Cartagena Colombia balconies
+ngorongoro-crater
+C: Ngorongoro Crater | Ngorongoro Conservation Area | Animals in Ngorongoro Conservation Area | Lake Magadi (Ngorongoro)
+B: Ngorongoro crater view | Ngorongoro lion | Ngorongoro rhinoceros | Ngorongoro flamingos | Ngorongoro zebra
+okavango-delta
+C: Okavango Delta | Mokoro | Animals of the Okavango Delta
+B: Okavango Delta aerial | Okavango mokoro | Okavango elephant | Okavango Delta Botswana | Okavango lechwe
+sossusvlei-deadvlei
+C: Sossusvlei | Deadvlei | Dune 45 | Sesriem Canyon
+B: Deadvlei trees | Sossusvlei dune | Dune 45 Namibia | Sossusvlei oryx | Namib dune climbers
+zanzibar
+C: Zanzibar | Stone Town | Nungwi | Jozani Chwaka Bay National Park
+B: Zanzibar beach dhow | Stone Town Zanzibar door | Zanzibar red colobus | Nungwi Zanzibar | Zanzibar seaweed
+borobudur-merapi
+C: Borobudur | Stupas of Borobudur | Reliefs of Borobudur | Mount Merapi
+B: Borobudur sunrise stupa | Borobudur Buddha | Borobudur relief ship | Gunung Merapi | Merapi volcano Yogyakarta
+paro-taktsang-tigers-nest
+C: Paro Taktsang | Paro Valley | Rinpung Dzong
+B: Taktsang monastery Bhutan | Tiger's Nest Bhutan | Paro Taktsang prayer flags | Paro Dzong | Taktsang trail Bhutan
+xian-terracotta-army
+C: Terracotta Army | City wall of Xi'an | Giant Wild Goose Pagoda | Great Mosque of Xi'an
+B: Terracotta Army Xi'an pit | Xi'an city wall | Terracotta warriors | Xi'an Bell Tower | 兵马俑
+bonito
+C: Bonito, Mato Grosso do Sul | Gruta do Lago Azul (Bonito) | Rio da Prata (Mato Grosso do Sul) | Serra da Bodoquena National Park
+B: Gruta do Lago Azul Bonito | Bonito Mato Grosso do Sul | Rio da Prata Jardim flutuação | Buraco das Araras | Serra da Bodoquena
+paraty-gold-trail
+C: Paraty | Historic centre of Paraty | Igreja de Santa Rita (Paraty) | Trindade (Paraty)
+B: Paraty centro histórico | Paraty igreja Santa Rita | Paraty baía barcos | Caminho do Ouro Paraty | Saco do Mamanguá
+ouro-preto-estrada-real
+C: Ouro Preto | Church of Saint Francis of Assisi (Ouro Preto) | Praça Tiradentes (Ouro Preto) | Estrada Real
+B: Ouro Preto Minas Gerais | Igreja São Francisco de Assis Ouro Preto | Ouro Preto ladeira casario | Pico do Itacolomi | Mina da Passagem Mariana
+ilha-grande
+C: Ilha Grande (Angra dos Reis) | Praia de Lopes Mendes | Vila do Abraão | Ilha Grande State Park
+B: Ilha Grande Angra dos Reis praia | Lopes Mendes Ilha Grande | Vila do Abraão | Pico do Papagaio Ilha Grande | Lagoa Azul Ilha Grande
+tikal
+C: Tikal | Tikal Temple I | Tikal Temple IV | Animals of Tikal National Park
+B: Tikal Gran Jaguar | Tikal temple canopy | Tikal Guatemala | Tikal ocellated turkey | Tikal Mundo Perdido
+preikestolen
+C: Preikestolen | Lysefjord | Hiking to Preikestolen
+B: Preikestolen Lysefjord | Pulpit Rock Norway | Preikestolen people | Lysefjorden | Preikestolen trail
