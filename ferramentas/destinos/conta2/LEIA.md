@@ -302,3 +302,16 @@ Partes A (`servico-plano.md`), B (`servico-listas.md`) e C (e238 a e262) entregu
 - Decisões para o Alberto ou a conta 1: (1) tassili-n-ajjer passa para o modelo de guerra; (2) old-havana, asmara e tai-national-park têm "só viagem essencial" do Reino Unido: propusemos um alerta no começo da página, sem trocar o modelo; (3) mount-elbrus já diz "não recomendamos": decidir se também muda de modelo.
 - Reabrir no dia de gravar: níveis do Bromo, Semeru, Rinjani, Krakatau (MAGMA), Yasur e Ambrym (VMGD), Popocatépetl (CENAPRED); Tsum (Manaslu); combustível de avião em Cuba (o aviso vence em 01/01/2027).
 - Não confirmado: fechamento do Rinjani de janeiro a março de 2027 (a página citada no guia não fala dele); se o limite de 1 km do Bromo caiu depois de novembro.
+- 11h03: SEGUNDA LEITURA COMPLETA da parte da conta 2: 194 guias (67 do grupo A, 47 do B, 80 do C). Resultado: 153 com erro grave, 41 com troca leve, nenhum sem troca. Texto em `segunda-leitura.md`; as mesmas trocas, prontas para programa, em `segunda-leitura.json` (cada uma com grau, onde, fonte, antigo e novo nas 4 línguas, e a ação "trocar" ou "acrescentar_depois").
+- Lote 11 (e288 a e305): segunda leitura feita por quem não escreveu, trocas já aplicadas nos arquivos. Registro em `segunda-leitura-lote11.md`. Podem ser publicados depois de reler, no dia, os avisos marcados acima. O e303 (Ilha de Moçambique) pede decisão: houve três mortes na estrada de acesso em 01/10/2026.
+
+### Dúvidas e decisões (para o Alberto e a conta 1)
+1. Febre amarela: a falta do certificado para quem chega do Brasil se repetiu em dezenas de guias. Vale uma varredura por país no quadro "Antes de ir", em vez de corrigir só no texto.
+2. Aviso oficial, visto e taxa mudam rápido. Sugestão: tirar do corpo dos guias e servir de um só arquivo por país, com data, como já faz o quadro automático.
+3. Passar para o modelo de guerra: tassili-n-ajjer. Decidir: old-havana, asmara, tai-national-park, mount-elbrus, pico-da-neblina, barranca-del-cobre, mariposa-monarca.
+4. Refazer: marajo-island e salar-de-uyuni. A lista de fracos e parecidos está no começo do `segunda-leitura.md`.
+5. Espanhol: muitos guias antigos usam "usted"; o texto novo usa "tú". Uniformizar a página inteira ao gravar.
+6. Dados fora desta pasta que parecem errados: Curaçao (ambulância 912), polícia de turismo da República Dominicana (809-222-2026 segundo os EUA) e malária em Santo Domingo. Conferir em v1/emergencia/paises-2.json e no quadro de saúde.
+7. Reler no dia de gravar: níveis de vulcão, fechamentos por tempo (Komodo, Death Valley, Yosemite, Sequoia), trem Kandy–Ella depois de 15/01/2027, combustível em Cuba depois de 01/01/2027, ebola no Quênia.
+8. As 8 histórias dos Sobreviventes (parte B do lote 11) não tiveram segunda leitura por outra pessoa. Pela REGRA-QUALIDADE, falta fazer antes de publicar.
+9. Limites: várias páginas oficiais foram lidas em cópia guardada; o que veio só do trecho da busca está marcado em cada guia.

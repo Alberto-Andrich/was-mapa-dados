@@ -720,12 +720,6 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ### Troca 5 (leve): francês manda consultar o Itamaraty
 - Onde: Abertura, última frase (nas outras línguas fica igual)
-- pt, antigo: Consulte o Itamaraty e só viaje com uma agência que tenha todas as autorizações.
-- pt, novo: (sem mudança)
-- en, antigo: Check your government’s travel advice and only travel with an operator that holds every authorisation.
-- en, novo: (sem mudança)
-- es, antigo: Consulta las recomendaciones de viaje de tu país y viaja solo con una agencia que tenga todas las autorizaciones.
-- es, novo: (sem mudança)
 - fr, antigo: Consultez l’Itamaraty (ministère brésilien des Affaires étrangères) et ne voyagez qu’avec une agence disposant de toutes les autorisations.
 - fr, novo: Consultez l’avis de votre gouvernement et ne voyagez qu’avec une agence disposant de toutes les autorisations.
 - Fonte: redação
