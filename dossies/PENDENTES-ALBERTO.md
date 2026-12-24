@@ -273,3 +273,7 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - Defeito achado: mini-mapa interativo e parte das legendas não carregam nas reportagens desde a mudança para /world/. Correção em preparo.
 - PERGUNTAS ABERTAS: onde nasceram Beto Pandiani e Sydney Possuelo; Heróis Invisíveis com cor própria no mapa (recomendado); Cabo Norte também em "Polos e geleiras"?; alguém ligar para os hospitais de Soure e Salvaterra (telefones da lista do Ministério da Saúde, sem data).
 - DATAS: Marajó, tirar aviso de barcos de Natal e Ano-Novo depois de 1º/1; Uyuni, preço muda em 1º/1; guias e291, e301 e e305 com preços vencendo no começo de janeiro; 30 ou 31/12 reler avisos (Bolívia, Tailândia, Rota 66).
+
+## IDEIA: CARDS DO MAPA (Alberto, 24/12/2026, 16h44) — "Não faça nada ainda, só me responda"
+- Foto do card está panorâmica demais. Destinos: 2 fotos lado a lado, ou carrossel com o dedo. Exploradores: foto dividindo espaço com ficha (nome, cidade e país de nascimento, anos de nascimento e morte, idade, local da morte e o grande feito).
+- Respondi a favor: foto em pé à esquerda, ficha à direita, feito embaixo; começar pelos exploradores. AGUARDA O SIM.
