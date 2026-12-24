@@ -34,6 +34,15 @@ for it in itens:
 os.makedirs('backup-webflow/cms-gravar', exist_ok=True)
 nome = os.path.basename(arq).rsplit('.', 1)[0]
 with gzip.open(f"backup-webflow/cms-gravar/{nome}-{time.strftime('%H%M')}.json.gz", 'wt', encoding='utf-8') as g: json.dump(antes, g, ensure_ascii=False)
+ruins = []  # trava (24/12, chat 75): item com "trocas" (antes/depois) so grava se cada "antes" existir UMA vez no corpo atual; a troca e feita sobre o texto atual
+for it, bk in zip(itens, antes):
+    if not it.get('trocas') or bk.get('novo'): continue
+    c = (bk.get('fieldData') or {}).get('corpo') or ''
+    for t in it['trocas']:
+        if c.count(t['antes']) != 1: ruins.append((it.get('slug'), it.get('lingua'), c.count(t['antes']), t['antes'][:70])); continue
+        c = c.replace(t['antes'], t['depois'])
+    it['fieldData']['corpo'] = c
+if ruins: raise SystemExit('NADA FOI GRAVADO, o texto atual nao bate: ' + repr(ruins))
 if modo == 'gravar':
     novos = [x for x in itens if x.get('_novo')]; velhos = [x for x in itens if not x.get('_novo')]
     if novos:  # 20/12: POST /collections/{id}/items com "id" CRIA ITEM NOVO (erro do chat 54). Crie a língua antes pelo MCP (create_collection_items com id) e rode de novo.
