@@ -1,0 +1,32 @@
+{
+ "destaque": {
+  "collection_id": "<COL_D>",
+  "request": {
+   "items": [
+    {
+     "allCmsLocales": true,
+     "isDraft": true,
+     "fieldData": {
+      "name": "Egito anuncia três sarcófagos ligados a um filho de Ramsés II",
+      "slug": "saqqara-khaemwaset"
+     }
+    }
+   ]
+  }
+ },
+ "guia": {
+  "collection_id": "6b0837c81c01a8c7356ac72e",
+  "request": {
+   "items": [
+    {
+     "allCmsLocales": true,
+     "isDraft": true,
+     "fieldData": {
+      "name": "Saqqara — a pirâmide de degraus e as galerias do Serapeum",
+      "slug": "saqqara"
+     }
+    }
+   ]
+  }
+ }
+}
