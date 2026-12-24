@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-23T20:50+00:00",
+ "gerado": "2026-12-24T00:33+00:00",
  "status": {
   "sd-sci": "ok 49 de 60",
   "sd-env": "ok 37 de 60",
@@ -7,7 +7,7 @@
   "mongabay": "ok 24 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 26 de 30",
+  "deeperblue": "ok 27 de 30",
   "divemag": "ok 9 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
@@ -16,10 +16,34 @@
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 1 de 15",
   "explorersweb": "ok 19 de 63",
-  "gripped": "ok 9 de 10",
+  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "904a9c6ad9",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+   "data": "2026-12-23T22:42:08+00:00",
+   "desc": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we plan our 14 sols of holiday activities, and what a year it has been for Curiosity and the science and engineering teams. […]",
+   "img": ""
+  },
+  {
+   "id": "faa1a98e82",
+   "feed": "deeperblue",
+   "fonte": "DeeperBlue",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "Search For Missing Novice Diver Off Thailand Enters Fourth Day",
+   "link": "https://www.deeperblue.com/search-for-missing-novice-diver-off-thailand-enters-fourth-day/",
+   "data": "2026-12-23T22:00:00+00:00",
+   "desc": "Major safety questions are being asked over the disappearance of a novice diver off the coast of Thailand this week.",
+   "img": ""
+  },
   {
    "id": "8e578979cc",
    "feed": "explorersweb",
@@ -702,18 +726,6 @@
    "link": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
    "data": "2026-12-22T00:11:12+00:00",
    "desc": "JAKARTA — A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying frogs. The frog, Rhacophorus kurniatiae, was described in a paper published in the journal Zootaxa in November — 15 years after its […]",
-   "img": ""
-  },
-  {
-   "id": "9c6d389793",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-   "data": "2026-12-21T23:43:48+00:00",
-   "desc": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater. It is winter on Mars, so we must consider the amount of power available in our planning. Nevertheless, our team […]",
    "img": ""
   },
   {
