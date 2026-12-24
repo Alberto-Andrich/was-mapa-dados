@@ -1,10 +1,10 @@
 {
- "at": "2026-12-24T15:55:24Z",
+ "at": "2026-12-24T17:27:57Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 21,
+ "hoje": 38,
  "dias": {
-  "2026-12-24": 21,
+  "2026-12-24": 38,
   "2026-12-23": 0,
   "2026-12-22": 0,
   "2026-12-21": 3,
@@ -189,6 +189,142 @@
    "publicado": false
   },
   {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Ada Blackjack",
+   "link": "https://was-mirror.webflow.io/explorers/ada-blackjack",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Sidi Mubarak Bombay",
+   "link": "https://was-mirror.webflow.io/explorers/sidi-mubarak-bombay",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Suersaq",
+   "link": "https://was-mirror.webflow.io/explorers/hans-hendrik",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Taqulittuq",
+   "link": "https://was-mirror.webflow.io/explorers/taqulittuq",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Thanadelthur",
+   "link": "https://was-mirror.webflow.io/explorers/thanadelthur",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Matonabbee",
+   "link": "https://was-mirror.webflow.io/explorers/matonabbee",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Estevanico",
+   "link": "https://was-mirror.webflow.io/explorers/estevanico",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "York",
+   "link": "https://was-mirror.webflow.io/explorers/york",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Fanny Bullock Workman",
+   "link": "https://was-mirror.webflow.io/explorers/fanny-bullock-workman",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Isabella Bird",
+   "link": "https://was-mirror.webflow.io/explorers/isabella-bird",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Bessie Coleman",
+   "link": "https://was-mirror.webflow.io/explorers/bessie-coleman",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Ynés Mexía",
+   "link": "https://was-mirror.webflow.io/explorers/ynes-mexia",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Galmahra",
+   "link": "https://was-mirror.webflow.io/explorers/jackey-jackey",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Teodoro Sampaio",
+   "link": "https://was-mirror.webflow.io/explorers/teodoro-sampaio",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Hasekura Tsunenaga",
+   "link": "https://was-mirror.webflow.io/explorers/hasekura-tsunenaga",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Nakahama Manjirō",
+   "link": "https://was-mirror.webflow.io/explorers/nakahama-manjiro",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Ilha de Marajó e Salar de Uyuni refeitos com segunda",
+   "link": "https://was-mirror.webflow.io/destinations",
+   "publicado": false
+  },
+  {
    "t": "2026-12-21T00:40-03:00",
    "hora": true,
    "secao": "Plantão WAS",
@@ -203,142 +339,6 @@
    "titulo": "Wasreportagenshome 1.1.8",
    "link": "https://was-mirror.webflow.io/",
    "publicado": false
-  },
-  {
-   "t": "2026-12-21T00:27-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores (galeria)",
-   "titulo": "\"Explore por categoria\" passa a ler o CMS",
-   "link": "https://was-mirror.webflow.io/explorers",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-20T20:29-03:00",
-   "hora": true,
-   "secao": "Plantão WAS",
-   "titulo": "Página nova /news-now",
-   "link": "https://was-mirror.webflow.io/news-now",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-20T16:18-03:00",
-   "hora": true,
-   "secao": "Serviços",
-   "titulo": "Burocracia de viagem",
-   "link": "https://was-mirror.webflow.io/travel-requirements",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T16:18-03:00",
-   "hora": true,
-   "secao": "Ferramenta interna",
-   "titulo": "Reenquadrar 1.0.6",
-   "link": "https://was-mirror.webflow.io/reenquadrar",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T15:48-03:00",
-   "hora": true,
-   "secao": "Home",
-   "titulo": "Neste dia",
-   "link": "https://was-mirror.webflow.io/",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T15:48-03:00",
-   "hora": true,
-   "secao": "Endereços",
-   "titulo": "Mais 18 páginas com endereço em inglês",
-   "link": "https://was-mirror.webflow.io/content/film-library",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T15:35-03:00",
-   "hora": true,
-   "secao": "Filmoteca",
-   "titulo": "Cada filme ganhou a capa no alto da página, com crédito",
-   "link": "https://was-mirror.webflow.io/films/nanook-of-the-north",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T15:35-03:00",
-   "hora": true,
-   "secao": "Home",
-   "titulo": "Destinos de Aventura",
-   "link": "https://was-mirror.webflow.io/",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T15:35-03:00",
-   "hora": true,
-   "secao": "Ferramenta interna",
-   "titulo": "Reenquadrar 1.0.2",
-   "link": "https://was-mirror.webflow.io/reenquadrar",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T15:30-03:00",
-   "hora": true,
-   "secao": "Grandes reportagens",
-   "titulo": "Navios da ciência",
-   "link": "https://was-mirror.webflow.io/world/navios-da-ciencia",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T15:24-03:00",
-   "hora": true,
-   "secao": "Home",
-   "titulo": "Neste dia na aventura",
-   "link": "https://was-mirror.webflow.io/",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T12:10-03:00",
-   "hora": true,
-   "secao": "Endereços",
-   "titulo": "As pastas do site passaram a ter nome em inglês",
-   "link": "https://was-mirror.webflow.io/world",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-20T12:00-03:00",
-   "hora": true,
-   "secao": "Serviços",
-   "titulo": "Burocracia de viagem",
-   "link": "https://was-mirror.webflow.io/burocracia",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-20T11:57-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino na Bélgica",
-   "link": "https://was-mirror.webflow.io/destinations/high-fens",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-20T11:50-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino em Andorra",
-   "link": "https://was-mirror.webflow.io/destinations/madriu-perafita-claror-valley",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-20T11:32-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino na Alemanha",
-   "link": "https://was-mirror.webflow.io/destinations/saxon-switzerland-national-park",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T11:20-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Primeiro destino da fila da Europa",
-   "link": "https://was-mirror.webflow.io/destinations/alps-of-albania-national-park",
-   "publicado": true
   }
  ]
 }
