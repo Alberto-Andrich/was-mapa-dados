@@ -1,16 +1,11 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 958 erros: 0
-lista: 272; faltam: 10
+novas: 0 prontas: 967 erros: 0
+lista: 276; faltam: 5
+ok Amelia_Earhart_-_GPN-2002-000211-13b156eb (1920, 1519)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok EbonAtoll-7c0fa3ca (1920, 1440)
-ok Eua_National_Park-957f3fb1 (1920, 1280)
-ok HMAS_Adelaide_Tobruk_1992-3d94e4e8 (1920, 1250)
-ok Henderson-north-f7e97276 (1920, 1139)
-ok Hilo_Bay_from_Liliu_okalani_Park-41194d0d (1920, 1280)
-ok ISS-38_Galapagos_Islands-e8eaedd6 (1920, 1278)
-ok National_Maritime_Museum_Cornwall__8831_-5e115f99 (1920, 1275)
-ok The_Niger_delta-51b86c60 (1920, 1920)
-ok Tromelin_by_franek2-50690b80 (1920, 1440)
-novas: 9 prontas: 967 erros: 1
+ok Latham_47_Roald_Amundsen_1928-e4d14735 (640, 425)
+ok Louis_XVI_et_La_P_rouse-9b792046 (1920, 1453)
+ok Phytoplankton_Bloom_in_the_Barents_Sea__MODIS_2020-08-23_-ae2245bd (1920, 1524)
+novas: 4 prontas: 971 erros: 1
