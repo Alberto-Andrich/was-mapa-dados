@@ -459,6 +459,7 @@
   "/destinations/gobi-gurvansaikhan-national-park",
   "/destinations/grand-teton-national-park",
   "/destinations/great-wall-of-china-beijing",
+  "/destinations/huascaran-cordillera-blanca",
   "/destinations/hunza-valley",
   "/destinations/ilha-grande",
   "/destinations/inle-lake",
@@ -494,6 +495,7 @@
   "/destinations/pyramids-of-giza",
   "/destinations/qadisha-valley",
   "/destinations/quebrada-de-humahuaca",
+  "/destinations/rock-islands-palau",
   "/destinations/rock-of-gibraltar",
   "/destinations/rocky-mountain-national-park",
   "/destinations/rovaniemi-finnish-lapland",
@@ -516,13 +518,16 @@
   "/guias-de-destino/cavernas-e-mundo-subterraneo",
   "/guias-de-destino/parques-nacionais-e-reservas",
   "/guias-de-destino/patrimonio-mundial",
+  "/historias/de-volta-as-origens-da-terra",
   "/historias/nos-trilhos-da-vida",
   "/historias/onca-pintada",
+  "/historias/pedalando-na-agua",
   "/historias/uma-manha-especial",
   "/indicacoes-de-literatura/uma-vida-inteira-de-amor-ao-mar",
   "/survivors/six-tongans-ata-island"
  ],
  "seo_sem_meta_description": [
+  "/historias/de-volta-as-origens-da-terra",
   "/historias/nos-trilhos-da-vida",
   "/historias/uma-manha-especial"
  ]
