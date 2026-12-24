@@ -1,0 +1,30 @@
+# 24/12/2026: junta 25 a 40 fotos livres do Commons por guia, para escolher à mão as do carrossel do Mapa da aventura (ferramentas/fotos-guias).
+# Roda quando uma consulta muda, ou à mão. Só faz os guias que faltam. Nada vai para v1/ nem para o site.
+# Desfazer: apagar este arquivo e a pasta ferramentas/fotos-guias.
+name: Fotos dos guias (buscar)
+on:
+  push:
+    branches: [main]
+    paths: ['ferramentas/fotos-guias/consultas/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: fotos-guias-buscar
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - name: Buscar
+        run: python3 -u ferramentas/fotos-guias/buscar_guias.py
+      - name: Guardar o que ficou pronto (mesmo se a busca parou no meio)
+        if: always()
+        run: |
+          git config user.name "WAS fotos guias"
+          git config user.email "actions@users.noreply.github.com"
+          git add ferramentas/fotos-guias
+          git diff --cached --quiet && exit 0
+          git commit -m "Fotos dos guias: candidatas $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done; exit 1
