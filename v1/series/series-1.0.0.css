@@ -1,0 +1,15 @@
+/* series 1.0.0 (24/12/2026, chat 74): páginas de entrada /survivors e /unsolved-mysteries. Só o que o Webflow não tem: lugar da foto antes de ela chegar, selo dos Mistérios, foco e hover. Usa as classes do site (ds-card, dw-cards, dw-btn). Nunca editar: fazer versão nova. Guia: dossies/series/APLICAR-2026-12-24.md */
+#casos a.ds-card{display:block;height:100%;text-decoration:none}
+#casos .w-dyn-item{min-width:0}
+#casos a.ds-card>.ds-card-img{background:#1c2330}
+#casos a.ds-card:not(:has(>.ds-card-img)):not(.sr-sem)::before{content:"";display:block;height:220px;background:#1c2330}
+#casos .w-dyn-empty{display:none}
+#casos a.ds-card:focus-visible{outline:3px solid #ffb4ab;outline-offset:3px}
+html[data-tema="claro"] #casos a.ds-card:focus-visible{outline-color:#7a0d0d}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #casos .sr-selo{display:inline-block;margin:0 0 10px;padding:4px 10px;border-radius:4px;background:#3d4654!important;color:#fff!important;font:700 13px/1.35 Montserrat,system-ui,sans-serif;letter-spacing:0;text-transform:none}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #casos .sr-selo.sr-aberto{background:#1f4e79!important}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #casos .sr-selo.sr-quase{background:#1f6b3a!important}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #casos .sr-selo.sr-disputa{background:#855400!important}
+.dw-btns .dw-btn{-webkit-user-select:none;user-select:none}
+html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) .dw-btns a.dw-btn:is(:hover,:focus-visible){background-color:#8f0000!important;color:#fff!important;filter:none!important}
+@media (max-width:767px){#casos a.ds-card:not(:has(>.ds-card-img)):not(.sr-sem)::before{height:200px}}
