@@ -229,3 +229,4 @@ Partes A (`servico-plano.md`), B (`servico-listas.md`) e C (e238 a e262) entregu
 - e263 Marrakech e o Alto Atlas, 23/12/2026 23h50: Sem confirmar: data da tabela do Majorelle (170 dirhams) e preço oficial dos túmulos saadianos e do El Badi (vêm do MoroccoMuseum); reabertura de Tinmel.
 - e264 Veneza, 23/12/2026 23h50: Rever depois de 31/12/2026: a prefeitura vai publicar as regras e isenções da taxa de 2027 em cda.ve.it. Sem confirmar: horário turístico da basílica e do Museu Naval; programa do Carnaval.
 - e265 Vale de Kathmandu, 24/12/2026 00h02: Sem confirmar: data da tabela de ingressos do turismo do Nepal; preço de táxi ficou de fora.
+- e266 Éfeso, 24/12/2026 00h02: Continente no arquivo: AS. Sem confirmar em página oficial: preço de 2027 (45 e 16 euros, imprensa turca, esperado para 1º de abril) e calendário da visita noturna de 2027. Rever em abril.
