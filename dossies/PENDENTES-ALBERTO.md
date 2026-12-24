@@ -373,3 +373,6 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 278 exploradores gravados (8 do lote W75), aparecem na próxima publicação. Categorias, mini-mapa v138 e "Neste dia" ficam para o fechamento do lote com Mariette e W75b.
 - HOME: 6 faixas novas prontas (Tribunal, Sobreviventes, Mistérios, Para onde ir + datas, Filmoteca, Serviços) e menu 3.55. PERGUNTAR: publicar as páginas de entrada dos 29 textos de /conteudo-geral e das 13 "Uma foto, uma história"?
 - MIGRAÇÕES: dossies/ESTUDO-MIGRACOES-2026-12-24.md. PERGUNTAR: 15 humanas, tráfico atlântico com dossiê próprio, 4 pares.
+- 20h29: SIM para publicar (espelho e oficial, 2 vezes) com destinos, avisos, Gizé, menu, busca, créditos e Petra; depois v99 e "Antes de embarcar" quando passarem. Ícone de pirâmide: SERVE. Crédito: padronizar em "Nome / WAS" (com espaços) e SOMAR onde há outro projeto ("Igor Bely / WAS / Rota Polar").
+- 20h38: concorda com a mudança do sarcófago (AP).
+- 20h40: DESTAQUE DA SEMANA fica DENTRO do Plantão WAS: fato de mais impacto, aprofundado, no lugar da simples nota. Pediu opinião ANTES de fazer. Opinião dada às 20h50 (alto do Plantão, página própria, anteriores, critério, nome). NÃO MONTAR antes da resposta.
