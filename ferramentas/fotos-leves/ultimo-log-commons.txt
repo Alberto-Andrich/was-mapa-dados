@@ -1,8 +1,26 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 971 erros: 0
-lista: 277; faltam: 2
+novas: 0 prontas: 972 erros: 0
+lista: 296; faltam: 20
+ok 1921_Mount_Everest_expedition_members-b8fc75ec (1125, 699)
+ok Ailton_Krenak__5269420566_-90c75095 (1000, 667)
+ok Anatoli_Boukreev_Memorial_at_Annapurna_Base_Camp-a6bfef6a (1600, 1200)
+ok Ben_Macdui_-_Flickr_-_Graham_Grinner_Lewis-ccf91b51 (1920, 1440)
+ok Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog-7f63cfce (1920, 2459)
+ok Dan_a_dos_Tapuias-3bf7ba08 (1920, 1098)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Pedro_Reinel_1504-a61e84c3 (1920, 1299)
-novas: 1 prontas: 972 erros: 1
+ok Essex_photo_03_b-660e3b7c (700, 539)
+ok Hokule_a-cdf28120 (1728, 1152)
+ok John_Harrison__Gem_lde_-ecf77280 (1600, 1955)
+ok Memorial_Darcy_Ribeiro__Beijodromo___28492895791_-e5f892e1 (1920, 1280)
+ok Necklace_of_ocelot_teeth__Ka_apor_people__Urubu-Kaapor__-_So-3e600bf8 (1920, 1440)
+ok Ponte_Engenheiro_Paulo_Maur_cio_Sampaio_sobre_o_Rio_Doce__Re-38fe00b7 (1920, 938)
+ok Rio_Xingu_-_Altamira-PA_06-756db517 (1920, 1440)
+ok Sacsayhuam_n__Cusco__Per___2015-07-31__DD_38-19dd19b1 (1920, 1280)
+ok Tasiusaq-upernavik-archipelago-17c85ca7 (1920, 669)
+ok The_aurora-779092ca (1627, 2760)
+ok USS_Jeannette_h52199-375f5257 (663, 434)
+ok View_on_Annapurna_I__sickle_centre_and_Tilicho_-55c930a0 (1362, 920)
+ok Wreck_of_the_Wager-20054f77 (575, 966)
+novas: 19 prontas: 991 erros: 1
