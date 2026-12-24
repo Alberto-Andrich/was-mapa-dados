@@ -10,7 +10,7 @@ Pedido do Alberto: "Foto: Alexandre Socci/WAS". Vale para Alberto Andrich, Ruver
 | `relatorio.md` | contagens, exemplos, dúvidas e arquivos de v1/ que pedem versão nova |
 
 ## A regra
-Ganha "/WAS", colado ao nome e sem espaço, só quando o texto visível diz que a pessoa é autora da foto: "Foto: Nome", "Foto de abertura e galeria: Nome", "© Nome", "Fotos: galerias, Nome; ..." ou campo próprio de crédito. Dois ou mais nomes da lista juntos ganham um só "/WAS" no fim ("Roy Rudnick e Michelle Weiss/WAS"), como no teaser.
+Desde 24/12 20h29 (Alberto): ganha " / WAS", com espaços ("Nome / WAS"), só quando o texto visível diz que a pessoa é autora da foto: "Foto: Nome", "Foto de abertura e galeria: Nome", "© Nome", "Fotos: galerias, Nome; ..." ou campo próprio de crédito. Dois ou mais nomes da lista juntos ganham um só "/WAS" no fim ("Roy Rudnick e Michelle Weiss/WAS"), como no teaser.
 Não muda: título, livro, perfil, texto corrido, alt, dados estruturados, "Foto: arquivo de Nome", "Foto de Nome" (pode ser foto DA pessoa), "Imagem:" (quadro de filme), licença livre, crédito dividido com quem não é da lista e o que já traz a WAS.
 Opções: `PADRONIZAR=sim` troca "Nome / WAS" e "Nome / World Adventure Society" por "Nome/WAS". `OUTRA=somar` troca "Nome / Rota Polar" por "Nome/WAS / Rota Polar".
 

@@ -98,6 +98,7 @@ def blocos(h):
     texto(o, len(h)); fecha()
     return sai
 
+SEP = ' / WAS'  # Alberto, 24/12/2026, 20h29: "Nome / WAS", com espaços
 def pessoas(s): return [n for n, r in PESSOAS.items() if re.search(r, s)]
 
 def aplica(h, cru=False, padronizar=False, outra=False):
@@ -110,15 +111,15 @@ def aplica(h, cru=False, padronizar=False, outra=False):
                 i = p[m.end() - 1][1]
                 f = re.match(r'(?:</a\s*>)+', h[i:], re.I)  # nome com link: o "/WAS" fica fora do link
                 if f: i += f.end()
-                r = (i, i, '/WAS')
+                r = (i, i, SEP)
             elif c == 'ja-tem' and padronizar:
                 w = R_WAS.match(t, m.end()); i, f = p[m.end() - 1][1], p[w.end() - 1][1]
-                if h[i:f] != '/WAS' and '<' not in h[i:f]: r = (i, f, '/WAS')
+                if re.sub(r'&nbsp;|[\u00a0\u202f]', ' ', h[i:f]) != SEP and '<' not in h[i:f]: r = (i, f, SEP)
             a, z = max(0, m.start() - 90), min(len(t), m.end() + 60)
             x = {'classe': c, 'pessoas': pessoas(m.group(0)), 'antes': t[a:z].strip()}
             if r:
                 ed.append(r); fw = R_WAS.match(t, m.end()) if c == 'ja-tem' else None
-                x['depois'] = (t[a:m.end()] + '/WAS' + t[fw.end() if fw else m.end():z]).strip()
+                x['depois'] = (t[a:m.end()] + SEP + t[fw.end() if fw else m.end():z]).strip()
             ach.append(x)
     for i, f, s in sorted(ed, reverse=True): h = h[:i] + s + h[f:]
     return h, ach
