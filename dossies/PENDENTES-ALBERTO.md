@@ -250,3 +250,8 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - NO AR (portal escondido): os 194 guias da segunda leitura (fila 2d, 58 guias, publicada 12h39); 20 livros novos (506 na contagem, fotos no Worker); Elbrus sem roteiro; Asmara só aviso e história; alertas reforçados em Havana, Taï, Neblina, Barranca e Mariposa.
 - MAPA v94 pronto e enviado, NÃO aplicado: telas mandadas ao Alberto, falta o sim. Aplicar: ferramentas/mapa/LEIA.md. Rotina "Mapa: guias" já rodou no GitHub com sucesso.
 - FALTA: Socotra (SOCOTRA-REPORTAGEM-FINAL-2026-12-24.md, 44 trocas por língua); 19 frases "até 48 horas antes" (SEGUNDA-LEITURA-C2-APLICAR); guias novos e288 a e305; refazer Marajó e Uyuni; 18 guias sem categoria; fichas do mapa a rever (Bale, K2, Karakoram, Israel National Trail, Masada); Havana: lei dos EUA que proíbe turismo na versão em inglês.
+
+## MAPA NO AR (Alberto, 24/12/2026, 13h00 a 13h09)
+- v94 publicado às 13h02 com o sim dele; v95 (busca com um resultado por lugar; "Neste lugar também" no card; tutorial "mais de 10 mil lugares").
+- Densidade: "a solução de agrupar em círculos com numerais é boa... ficou elegante". Quer o mesmo para TODOS os pontos. Em preparo: v96. Por enquanto, não reduzir as camadas da abertura.
+- Desempenho: roda bem no iPhone 16 Pro Max dele. Ele vai tentar testar no celular de outra pessoa, com menos poder gráfico.
