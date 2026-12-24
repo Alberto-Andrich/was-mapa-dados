@@ -1,0 +1,51 @@
+# Fotos do lote W75 de Grandes exploradores (2026-12-26). Mesmo formato de ferramentas/fotos-leves/commons-capas-2.txt:
+# 1 nome de arquivo do Commons por linha; # é ignorado. Saída: v1/leves-h/<chave>-1600.webp e -800.webp.
+# Ordem do comentário: perfil, posição | chave | crédito com autor e licença | página no Commons | nota. Ninguém viu as fotos (o Commons não abre daqui).
+
+# arnarulunnguaq, principal | Knud_Rasmussen_1924-c540955f | Arnarulunnguaq, Knud Rasmussen e Qaavigarsuaq, 3 de novembro de 1924. National Photo Company Collection, Biblioteca do Congresso dos EUA. Domínio público nos EUA. | https://commons.wikimedia.org/wiki/File:Knud_Rasmussen_1924.jpg | foto de três pessoas em pé, quase quadrada (2539 x 2915): ver o corte no card
+Knud Rasmussen 1924.jpg
+
+# arnarulunnguaq, segunda | Qaanaaq_Coastline-1c6de983 | Qaanaaq vista do mar, 4 de setembro de 2023. Foto de Christof46. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:Qaanaaq_Coastline.jpg | conferir com o alt
+Qaanaaq Coastline.jpg
+
+# dersu-uzala, principal | Dersuuzala-376d4180 | Dersu Uzala, 1906. Foto de Vladimir Arsenyev (1872–1930). Domínio público. | https://commons.wikimedia.org/wiki/File:Dersuuzala.jpg | medida não lida: ver se tem tamanho para 1600
+Dersuuzala.jpg
+
+# dersu-uzala, segunda | Memorial_stone_for_Dersu_Uzala_in_Korfovsky_2-84d05f46 | Pedra em memória de Dersu Uzala, Korfovsky, 2013. Foto de Andshel. Licença CC0. | https://commons.wikimedia.org/wiki/File:Memorial_stone_for_Dersu_Uzala_in_Korfovsky_2.jpg | 4608 x 3456, sem borda esperada
+Memorial stone for Dersu Uzala in Korfovsky 2.jpg
+
+# rabban-bar-sauma, principal | ArghunLetterToPhilippeLeBelExtract1289-8e580768 | Trecho da carta de Arghun a Filipe, o Belo, 1289. Domínio público. | https://commons.wikimedia.org/wiki/File:ArghunLetterToPhilippeLeBelExtract1289.jpg | 3172 x 2143
+ArghunLetterToPhilippeLeBelExtract1289.jpg
+
+# rabban-bar-sauma, segunda | Nestorian_stele_2-8b8fb038 | Estela de Xi’an (781), Museu Beilin. Foto de Dcastor. Domínio público. | https://commons.wikimedia.org/wiki/File:Nestorian_stele_2.jpg | vertical, 2166 x 3600
+Nestorian stele 2.jpg
+
+# hyecho, principal | Wang_wu_tian_zhu_guo_zhuan_____________by_Hui_chao_Hyecho__v-7dc51fb7 | Diário de Hyecho, trecho sobre Gandhara, século 8. Bibliothèque nationale de France. Domínio público. | https://commons.wikimedia.org/wiki/File:Wang_wu_tian_zhu_guo_zhuan_%E5%BE%80_%E4%BA%94_%E5%A4%A9_%E7%AB%BA_%E5%9C%8B_%E5%82%B3_by_Hui_chao_Hyecho%2C_visit_of_Gandhara_(%E5%BB%BA%E9%A6%B1%E7%BE%85%E5%9C%8B).jpg | 2656 x 1894; o arquivo tem caracteres chineses no nome e, talvez, transliteração sobre a imagem: olhar
+Wang wu tian zhu guo zhuan 往 五 天 竺 國 傳 by Hui chao Hyecho, visit of Gandhara (建馱羅國).jpg
+
+# hyecho, segunda | Dunhuang_Cave_16-27cc0f6a | Gruta 16 de Mogao, Dunhuang, 1907. Domínio público. | https://commons.wikimedia.org/wiki/File:Dunhuang_Cave_16.jpg | foto antiga: ver moldura; medida não lida
+Dunhuang Cave 16.jpg
+
+# pedro-joao-baptista, principal | Tetesuspensionbridge-1548b3bc | Ponte sobre o Zambeze em Tete, junho de 2006. Foto de Martha Evans (EmjayE2). Domínio público. | https://commons.wikimedia.org/wiki/File:Tetesuspensionbridge.JPG | 2272 x 1704
+Tetesuspensionbridge.JPG
+
+# pedro-joao-baptista, segunda | Jean-Baptiste_Debret_-_Vista_do_Largo_do_Pal_cio_no_dia_da_a-cf6353ef | Vista do Largo do Palácio no dia da aclamação de Dom João VI. Jean-Baptiste Debret (1768–1848). Domínio público. | https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Debret_-_Vista_do_Largo_do_Pal%C3%A1cio_no_dia_da_aclama%C3%A7%C3%A3o_de_D._Jo%C3%A3o_VI.JPG | gravura: ver margem; medida não lida
+Jean-Baptiste Debret - Vista do Largo do Palácio no dia da aclamação de D. João VI.JPG
+
+# isabel-godin-des-odonais, principal | Isabel-de-Godin-952f4f8c | Retrato de Isabel Godin, século 18, autor desconhecido. Archives départementales du Cher. Domínio público. | https://commons.wikimedia.org/wiki/File:Isabel-de-Godin.jpg | medida não lida: ver moldura e tamanho
+Isabel-de-Godin.jpg
+
+# isabel-godin-des-odonais, segunda | Pastaza_river_-810ed7b3 | Rio Pastaza, Equador, 11 de agosto de 2018. Foto de F Delventhal. Licença CC BY 2.0. | https://commons.wikimedia.org/wiki/File:Pastaza_river%2C.jpg | o nome termina em vírgula antes da extensão; conferir com o alt
+Pastaza river,.jpg
+
+# ghulam-rassul-galwan, principal | Ghulam_Rasool_Galwan-d5a2c2f6 | Ghulam Rassul Galwan, do livro Servant of Sahibs, 1923. Autor desconhecido. Domínio público nos EUA. | https://commons.wikimedia.org/wiki/File:Ghulam_Rasool_Galwan.png | PEQUENA: 488 x 533; se ficar ruim em 1600, trocar a ordem com a de Leh
+Ghulam Rasool Galwan.png
+
+# ghulam-rassul-galwan, segunda | Leh_-_Main_Bazaar_Road-f5bb90a2 | Bazar principal de Leh, 29 de maio de 2018. Foto de Ingo Mehling. Licença CC BY-SA 3.0. | https://commons.wikimedia.org/wiki/File:Leh_-_Main_Bazaar_Road.jpg | 6000 x 4000
+Leh - Main Bazaar Road.jpg
+
+# kalpana-chawla, principal | Kalpana_Chawla__NASA_photo_portrait_in_orange_suit-b7176bc7 | Kalpana Chawla, 8 de março de 2002. Foto da NASA (JSC2002-E-25323). Domínio público. | https://commons.wikimedia.org/wiki/File:Kalpana_Chawla%2C_NASA_photo_portrait_in_orange_suit.jpg | 2400 x 3000, vertical: ver o rosto no card
+Kalpana Chawla, NASA photo portrait in orange suit.jpg
+
+# kalpana-chawla, segunda | STS-87_traditional_in-flight_crew_portrait-fd0d97bd | Tripulação da STS-87 em voo, 1997. Foto da NASA (STS087-307-002). Domínio público. | https://commons.wikimedia.org/wiki/File:STS-87_traditional_in-flight_crew_portrait.jpg | 2980 x 1950
+STS-87 traditional in-flight crew portrait.jpg
