@@ -1,0 +1,790 @@
+# Crédito "/WAS" no CMS: teste
+
+Opções: PADRONIZAR=nao, OUTRA=manter. Itens-língua gravados: 0. Pulados porque mudaram no meio: 0.
+
+Um crédito com duas pessoas conta uma vez para cada uma.
+
+| classe | o que é | por pessoa |
+|---|---|---|
+| somar | ganha "/WAS" | Alberto Andrich: 22; Alexandre Socci: 34; Arthur Simões: 16; Ruver Bandeira: 4; Valter Patrial: 32 |
+| ja-tem | já traz a WAS com barra ("/WAS", "/ WAS", "/ World Adventure Society"); só muda com PADRONIZAR=sim | Alberto Andrich: 108; Alexandre Socci: 16; Arthur Simões: 8; Michelle Weiss: 12; Roy Rudnick: 12; Ruver Bandeira: 4; Valter Patrial: 12 |
+| ja-tem-outra-forma | já traz a WAS de outro jeito ("(acervo WAS)", ", da World Adventure Society"); não muda | Alberto Andrich: 12; Arthur Simões: 16 |
+| outra-entidade | traz outra entidade depois da barra (Mundo por Terra, Rota Polar, Green Pixel); só muda com OUTRA=somar | Alexandre Socci: 36; Igor Bely: 64; Michelle Weiss: 44; Roy Rudnick: 44 |
+| arquivo | "Foto: arquivo de Nome": a pessoa guarda a foto, pode não ser a autora; não muda | Alexandre Socci: 16; Arthur Simões: 4; Michelle Weiss: 4; Roy Rudnick: 4 |
+| imagem | rótulo "Imagem:" (quadro de filme ou série); não muda | Alberto Andrich: 18 |
+| foto-de | "Foto de Nome" sem dois-pontos: pode ser foto DA pessoa; não muda | Alberto Andrich: 12; Alexandre Socci: 2; Arthur Simões: 3; Igor Bely: 9; Michelle Weiss: 3; Roy Rudnick: 3 |
+| depois | o que vem depois do nome não foi reconhecido; não muda | Alberto Andrich: 28; Alexandre Socci: 16 |
+| texto | texto corrido, nome, título, link; não é crédito; não muda | Alberto Andrich: 753; Alexandre Socci: 350; Arthur Simões: 289; Igor Bely: 207; Michelle Weiss: 189; Roy Rudnick: 189; Ruver Bandeira: 76; Valter Patrial: 204 |
+
+## Trocas
+
+- historico-de-atividades · pt-BR · parceria-pelo-planeta-was-apoia-instituto-route-brasil-em-evento-de-limpeza-de-praia · texto-principal
+  - antes: Foto © Alexandre Socci. Todos os direitos reservados.
+  - depois: Foto © Alexandre Socci/WAS. Todos os direitos reservados.
+- historico-de-atividades · pt-BR · was-completa-sua-primeira-expedicao-oficial-travessias-extremas-salar-de-uyuni · texto-principal
+  - antes: Foto © Alberto Andrich. Todos os direitos reservados.
+  - depois: Foto © Alberto Andrich/WAS. Todos os direitos reservados.
+- historico-de-atividades · en · was-completa-sua-primeira-expedicao-oficial-travessias-extremas-salar-de-uyuni · texto-principal
+  - antes: Photo © Alberto Andrich. All rights reserved.
+  - depois: Photo © Alberto Andrich/WAS. All rights reserved.
+- historico-de-atividades · en · was-completa-sua-primeira-expedicao-oficial-travessias-extremas-salar-de-uyuni · texto-html
+  - antes: Photo © Alberto Andrich. All rights reserved. At the end of May, WAS adventurers An
+  - depois: Photo © Alberto Andrich/WAS. All rights reserved. At the end of May, WAS adventurers An
+- historico-de-atividades · en · parceria-pelo-planeta-was-apoia-instituto-route-brasil-em-evento-de-limpeza-de-praia · texto-principal
+  - antes: Photo © Alexandre Socci. All rights reserved.
+  - depois: Photo © Alexandre Socci/WAS. All rights reserved.
+- historico-de-atividades · en · parceria-pelo-planeta-was-apoia-instituto-route-brasil-em-evento-de-limpeza-de-praia · texto-html
+  - antes: Photo © Alexandre Socci. All rights reserved. On World Oceans Day, June 8, 2019, th
+  - depois: Photo © Alexandre Socci/WAS. All rights reserved. On World Oceans Day, June 8, 2019, th
+- historico-de-atividades · es · was-completa-sua-primeira-expedicao-oficial-travessias-extremas-salar-de-uyuni · texto-principal
+  - antes: Foto © Alberto Andrich. Todos los derechos reservados.
+  - depois: Foto © Alberto Andrich/WAS. Todos los derechos reservados.
+- historico-de-atividades · es · was-completa-sua-primeira-expedicao-oficial-travessias-extremas-salar-de-uyuni · texto-html
+  - antes: Foto © Alberto Andrich. Todos los derechos reservados. A fines de mayo, los aventu
+  - depois: Foto © Alberto Andrich/WAS. Todos los derechos reservados. A fines de mayo, los aventu
+- historico-de-atividades · es · parceria-pelo-planeta-was-apoia-instituto-route-brasil-em-evento-de-limpeza-de-praia · texto-principal
+  - antes: Foto © Alexandre Socci. Todos los derechos reservados.
+  - depois: Foto © Alexandre Socci/WAS. Todos los derechos reservados.
+- historico-de-atividades · es · parceria-pelo-planeta-was-apoia-instituto-route-brasil-em-evento-de-limpeza-de-praia · texto-html
+  - antes: Foto © Alexandre Socci. Todos los derechos reservados. En el Día Mundial de los Oc
+  - depois: Foto © Alexandre Socci/WAS. Todos los derechos reservados. En el Día Mundial de los Oc
+- historico-de-atividades · fr · was-completa-sua-primeira-expedicao-oficial-travessias-extremas-salar-de-uyuni · texto-principal
+  - antes: Photo © Alberto Andrich. Tous droits réservés.
+  - depois: Photo © Alberto Andrich/WAS. Tous droits réservés.
+- historico-de-atividades · fr · parceria-pelo-planeta-was-apoia-instituto-route-brasil-em-evento-de-limpeza-de-praia · texto-principal
+  - antes: Photo © Alexandre Socci. Tous droits réservés.
+  - depois: Photo © Alexandre Socci/WAS. Tous droits réservés.
+- aventureiros-e-exploradores · pt-BR · valter-patrial · corpo
+  - antes: Duas onças-pintadas na margem do rio, no Pantanal. Foto: © Valter Patrial.
+  - depois: Duas onças-pintadas na margem do rio, no Pantanal. Foto: © Valter Patrial/WAS.
+- aventureiros-e-exploradores · pt-BR · valter-patrial · corpo
+  - antes: Onça-pintada no fim da tarde. Foto: © Valter Patrial.
+  - depois: Onça-pintada no fim da tarde. Foto: © Valter Patrial/WAS.
+- aventureiros-e-exploradores · pt-BR · valter-patrial · corpo
+  - antes: Atenta, sobre um tronco caído. Foto: © Valter Patrial.
+  - depois: Atenta, sobre um tronco caído. Foto: © Valter Patrial/WAS.
+- aventureiros-e-exploradores · pt-BR · valter-patrial · corpo
+  - antes: Na vegetação da margem. Foto: © Valter Patrial.
+  - depois: Na vegetação da margem. Foto: © Valter Patrial/WAS.
+- aventureiros-e-exploradores · pt-BR · valter-patrial · corpo
+  - antes: Entre galhos secos, junto à água. Foto: © Valter Patrial.
+  - depois: Entre galhos secos, junto à água. Foto: © Valter Patrial/WAS.
+- aventureiros-e-exploradores · pt-BR · valter-patrial · corpo
+  - antes: Fotos: © Valter Patrial, todos os direitos reservados, das galerias do fotógrafo na
+  - depois: Fotos: © Valter Patrial/WAS, todos os direitos reservados, das galerias do fotógrafo na
+- aventureiros-e-exploradores · pt-BR · alexandre-socci · corpo
+  - antes: O salto: Pedro Oliva chega ao mar ao pé da geleira, em Svalbard, em 2012. Foto: Alexandre Socci.
+  - depois: O salto: Pedro Oliva chega ao mar ao pé da geleira, em Svalbard, em 2012. Foto: Alexandre Socci/WAS.
+- aventureiros-e-exploradores · pt-BR · alexandre-socci · corpo
+  - antes: O veleiro da expedição ao lado de um iceberg, em Svalbard. Foto: Alexandre Socci.
+  - depois: O veleiro da expedição ao lado de um iceberg, em Svalbard. Foto: Alexandre Socci/WAS.
+- aventureiros-e-exploradores · pt-BR · alexandre-socci · corpo
+  - antes: Ursos-polares se alimentam dos restos de uma baleia, em Svalbard. Foto: Alexandre Socci.
+  - depois: Ursos-polares se alimentam dos restos de uma baleia, em Svalbard. Foto: Alexandre Socci/WAS.
+- aventureiros-e-exploradores · pt-BR · alexandre-socci · corpo
+  - antes: e Alexandre Socci; foto na água com a caixa estanque, © Steve Ashworth Media; Svalbard, © Alexandre Socci (reportagem O Salto); Rota Polar, Alexandre Socci / Rota Po
+  - depois: e Alexandre Socci; foto na água com a caixa estanque, © Steve Ashworth Media; Svalbard, © Alexandre Socci/WAS (reportagem O Salto); Rota Polar, Alexandre Socci / Rota Po
+- aventureiros-e-exploradores · pt-BR · al-andrich · corpo
+  - antes: os: retrato e imagens da Rota Polar, Alberto Andrich / World Adventure Society; galerias, Alberto Andrich; Brejões, quadro do filme Brejões Connection © World Advent
+  - depois: os: retrato e imagens da Rota Polar, Alberto Andrich / World Adventure Society; galerias, Alberto Andrich/WAS; Brejões, quadro do filme Brejões Connection © World Advent
+- aventureiros-e-exploradores · en · alexandre-socci · corpo
+  - antes: The jump: Pedro Oliva reaches the sea at the foot of the glacier, Svalbard, 2012. Photo: Alexandre Socci.
+  - depois: The jump: Pedro Oliva reaches the sea at the foot of the glacier, Svalbard, 2012. Photo: Alexandre Socci/WAS.
+- aventureiros-e-exploradores · en · alexandre-socci · corpo
+  - antes: The expedition sailboat next to an iceberg in Svalbard. Photo: Alexandre Socci.
+  - depois: The expedition sailboat next to an iceberg in Svalbard. Photo: Alexandre Socci/WAS.
+- aventureiros-e-exploradores · en · alexandre-socci · corpo
+  - antes: Polar bears feeding on the remains of a whale in Svalbard. Photo: Alexandre Socci.
+  - depois: Polar bears feeding on the remains of a whale in Svalbard. Photo: Alexandre Socci/WAS.
+- aventureiros-e-exploradores · en · alexandre-socci · corpo
+  - antes: e Socci archive; photo in the water with the housing, © Steve Ashworth Media; Svalbard, © Alexandre Socci (story The Jump); Polar Route, Alexandre Socci / Rota Polar
+  - depois: e Socci archive; photo in the water with the housing, © Steve Ashworth Media; Svalbard, © Alexandre Socci/WAS (story The Jump); Polar Route, Alexandre Socci / Rota Polar
+- aventureiros-e-exploradores · en · valter-patrial · corpo
+  - antes: Two jaguars on the riverbank, in the Pantanal. Photo: © Valter Patrial.
+  - depois: Two jaguars on the riverbank, in the Pantanal. Photo: © Valter Patrial/WAS.
+- aventureiros-e-exploradores · en · valter-patrial · corpo
+  - antes: A jaguar in the late afternoon. Photo: © Valter Patrial.
+  - depois: A jaguar in the late afternoon. Photo: © Valter Patrial/WAS.
+- aventureiros-e-exploradores · en · valter-patrial · corpo
+  - antes: Alert, on a fallen log. Photo: © Valter Patrial.
+  - depois: Alert, on a fallen log. Photo: © Valter Patrial/WAS.
+- aventureiros-e-exploradores · en · valter-patrial · corpo
+  - antes: In the riverside vegetation. Photo: © Valter Patrial.
+  - depois: In the riverside vegetation. Photo: © Valter Patrial/WAS.
+- aventureiros-e-exploradores · en · valter-patrial · corpo
+  - antes: Among dry branches, by the water. Photo: © Valter Patrial.
+  - depois: Among dry branches, by the water. Photo: © Valter Patrial/WAS.
+- aventureiros-e-exploradores · en · valter-patrial · corpo
+  - antes: Photos: © Valter Patrial, all rights reserved, from the photographer’s galleries at
+  - depois: Photos: © Valter Patrial/WAS, all rights reserved, from the photographer’s galleries at
+- aventureiros-e-exploradores · en · al-andrich · corpo
+  - antes: s: portrait and Polar Route images, Alberto Andrich / World Adventure Society; galleries, Alberto Andrich; Brejões, still from Brejões Connection © World Adventure S
+  - depois: s: portrait and Polar Route images, Alberto Andrich / World Adventure Society; galleries, Alberto Andrich/WAS; Brejões, still from Brejões Connection © World Adventure S
+- aventureiros-e-exploradores · es · alexandre-socci · corpo
+  - antes: El salto: Pedro Oliva llega al mar al pie del glaciar, en Svalbard, en 2012. Foto: Alexandre Socci.
+  - depois: El salto: Pedro Oliva llega al mar al pie del glaciar, en Svalbard, en 2012. Foto: Alexandre Socci/WAS.
+- aventureiros-e-exploradores · es · alexandre-socci · corpo
+  - antes: El velero de la expedición junto a un iceberg, en Svalbard. Foto: Alexandre Socci.
+  - depois: El velero de la expedición junto a un iceberg, en Svalbard. Foto: Alexandre Socci/WAS.
+- aventureiros-e-exploradores · es · alexandre-socci · corpo
+  - antes: Osos polares se alimentan de los restos de una ballena, en Svalbard. Foto: Alexandre Socci.
+  - depois: Osos polares se alimentan de los restos de una ballena, en Svalbard. Foto: Alexandre Socci/WAS.
+- aventureiros-e-exploradores · es · alexandre-socci · corpo
+  - antes: o de Alexandre Socci; foto en el agua con la carcasa, © Steve Ashworth Media; Svalbard, © Alexandre Socci (reportaje El Salto); Ruta Polar, Alexandre Socci / Rota Po
+  - depois: o de Alexandre Socci; foto en el agua con la carcasa, © Steve Ashworth Media; Svalbard, © Alexandre Socci/WAS (reportaje El Salto); Ruta Polar, Alexandre Socci / Rota Po
+- aventureiros-e-exploradores · es · valter-patrial · corpo
+  - antes: Dos jaguares en la orilla del río, en el Pantanal. Foto: © Valter Patrial.
+  - depois: Dos jaguares en la orilla del río, en el Pantanal. Foto: © Valter Patrial/WAS.
+- aventureiros-e-exploradores · es · valter-patrial · corpo
+  - antes: Un jaguar al final de la tarde. Foto: © Valter Patrial.
+  - depois: Un jaguar al final de la tarde. Foto: © Valter Patrial/WAS.
+- aventureiros-e-exploradores · es · valter-patrial · corpo
+  - antes: Atento, sobre un tronco caído. Foto: © Valter Patrial.
+  - depois: Atento, sobre un tronco caído. Foto: © Valter Patrial/WAS.
+- aventureiros-e-exploradores · es · valter-patrial · corpo
+  - antes: En la vegetación de la orilla. Foto: © Valter Patrial.
+  - depois: En la vegetación de la orilla. Foto: © Valter Patrial/WAS.
+- aventureiros-e-exploradores · es · valter-patrial · corpo
+  - antes: Entre ramas secas, junto al agua. Foto: © Valter Patrial.
+  - depois: Entre ramas secas, junto al agua. Foto: © Valter Patrial/WAS.
+- aventureiros-e-exploradores · es · valter-patrial · corpo
+  - antes: Fotos: © Valter Patrial, todos los derechos reservados, de las galerías del fotógra
+  - depois: Fotos: © Valter Patrial/WAS, todos los derechos reservados, de las galerías del fotógra
+- aventureiros-e-exploradores · es · al-andrich · corpo
+  - antes: s: retrato e imágenes de Ruta Polar, Alberto Andrich / World Adventure Society; galerías, Alberto Andrich; Brejões, fotograma de Brejões Connection © World Adventure
+  - depois: s: retrato e imágenes de Ruta Polar, Alberto Andrich / World Adventure Society; galerías, Alberto Andrich/WAS; Brejões, fotograma de Brejões Connection © World Adventure
+- aventureiros-e-exploradores · fr · valter-patrial · corpo
+  - antes: Deux jaguars sur la berge, dans le Pantanal. Photo : © Valter Patrial.
+  - depois: Deux jaguars sur la berge, dans le Pantanal. Photo : © Valter Patrial/WAS.
+- aventureiros-e-exploradores · fr · valter-patrial · corpo
+  - antes: Jaguar en fin d’après-midi. Photo : © Valter Patrial.
+  - depois: Jaguar en fin d’après-midi. Photo : © Valter Patrial/WAS.
+- aventureiros-e-exploradores · fr · valter-patrial · corpo
+  - antes: Attentif, sur un tronc tombé. Photo : © Valter Patrial.
+  - depois: Attentif, sur un tronc tombé. Photo : © Valter Patrial/WAS.
+- aventureiros-e-exploradores · fr · valter-patrial · corpo
+  - antes: Dans la végétation de la berge. Photo : © Valter Patrial.
+  - depois: Dans la végétation de la berge. Photo : © Valter Patrial/WAS.
+- aventureiros-e-exploradores · fr · valter-patrial · corpo
+  - antes: Entre des branches sèches, au bord de l’eau. Photo : © Valter Patrial.
+  - depois: Entre des branches sèches, au bord de l’eau. Photo : © Valter Patrial/WAS.
+- aventureiros-e-exploradores · fr · valter-patrial · corpo
+  - antes: Photos : © Valter Patrial, tous droits réservés, issues des galeries du photographe à
+  - depois: Photos : © Valter Patrial/WAS, tous droits réservés, issues des galeries du photographe à
+- aventureiros-e-exploradores · fr · alexandre-socci · corpo
+  - antes: Le saut : Pedro Oliva touche la mer au pied du glacier, au Svalbard, en 2012. Photo : Alexandre Socci.
+  - depois: Le saut : Pedro Oliva touche la mer au pied du glacier, au Svalbard, en 2012. Photo : Alexandre Socci/WAS.
+- aventureiros-e-exploradores · fr · alexandre-socci · corpo
+  - antes: Le voilier de l’expédition à côté d’un iceberg, au Svalbard. Photo : Alexandre Socci.
+  - depois: Le voilier de l’expédition à côté d’un iceberg, au Svalbard. Photo : Alexandre Socci/WAS.
+- aventureiros-e-exploradores · fr · alexandre-socci · corpo
+  - antes: Des ours polaires se nourrissent des restes d’une baleine, au Svalbard. Photo : Alexandre Socci.
+  - depois: Des ours polaires se nourrissent des restes d’une baleine, au Svalbard. Photo : Alexandre Socci/WAS.
+- aventureiros-e-exploradores · fr · alexandre-socci · corpo
+  - antes: re Socci ; photo dans l’eau avec le caisson étanche, © Steve Ashworth Media ; Svalbard, © Alexandre Socci (reportage Le Saut) ; Rota Polar, Alexandre Socci / Rota Po
+  - depois: re Socci ; photo dans l’eau avec le caisson étanche, © Steve Ashworth Media ; Svalbard, © Alexandre Socci/WAS (reportage Le Saut) ; Rota Polar, Alexandre Socci / Rota Po
+- aventureiros-e-exploradores · fr · al-andrich · corpo
+  - antes: ortrait et images de la Rota Polar, Alberto Andrich / World Adventure Society ; galeries, Alberto Andrich ; Brejões, image du film Brejões Connection © World Adventu
+  - depois: ortrait et images de la Rota Polar, Alberto Andrich / World Adventure Society ; galeries, Alberto Andrich/WAS ; Brejões, image du film Brejões Connection © World Adventu
+- historias · pt-BR · o-arco-de-pedras-secas · copyright
+  - antes: Copyright © Ruver Bandeira. Todos os direitos reservados.
+  - depois: Copyright © Ruver Bandeira/WAS. Todos os direitos reservados.
+- historias · pt-BR · paepalanthus · copyright
+  - antes: Copyright © Alberto Andrich. Todos os direitos reservados.
+  - depois: Copyright © Alberto Andrich/WAS. Todos os direitos reservados.
+- historias · pt-BR · escoltado-no-iemen · copyright
+  - antes: Copyright © Arthur Simões. Todos os direitos reservados.
+  - depois: Copyright © Arthur Simões/WAS. Todos os direitos reservados.
+- historias · pt-BR · pedalando-na-agua · copyright
+  - antes: Copyright © Arthur Simões. Todos os direitos reservados.
+  - depois: Copyright © Arthur Simões/WAS. Todos os direitos reservados.
+- historias · pt-BR · de-volta-as-origens-da-terra · copyright
+  - antes: Copyright © Alberto Andrich. Todos os direitos reservados.
+  - depois: Copyright © Alberto Andrich/WAS. Todos os direitos reservados.
+- historias · pt-BR · um-amigo-na-fronteira · copyright
+  - antes: Copyright © Arthur Simões. Todos os direitos reservados.
+  - depois: Copyright © Arthur Simões/WAS. Todos os direitos reservados.
+- historias · pt-BR · porta-aberta-nas-alturas · copyright
+  - antes: Copyright © Alberto Andrich. Todos os direitos reservados.
+  - depois: Copyright © Alberto Andrich/WAS. Todos os direitos reservados.
+- historias · pt-BR · onca-pintada · copyright
+  - antes: Copyright © Valter Patrial. Todos os direitos reservados.
+  - depois: Copyright © Valter Patrial/WAS. Todos os direitos reservados.
+- historias · pt-BR · uma-manha-especial · copyright
+  - antes: Copyright © Valter Patrial. Todos os direitos reservados.
+  - depois: Copyright © Valter Patrial/WAS. Todos os direitos reservados.
+- historias · pt-BR · caiaque-vs-lava · copyright
+  - antes: Copyright © Alexandre Socci. Todos os direitos reservados.
+  - depois: Copyright © Alexandre Socci/WAS. Todos os direitos reservados.
+- historias · pt-BR · sol-sob-a-agua · copyright
+  - antes: Copyright © Alexandre Socci. Todos os direitos reservados.
+  - depois: Copyright © Alexandre Socci/WAS. Todos os direitos reservados.
+- historias · pt-BR · nos-trilhos-da-vida · copyright
+  - antes: Copyright © Arthur Simões. Todos os direitos reservados.
+  - depois: Copyright © Arthur Simões/WAS. Todos os direitos reservados.
+- historias · pt-BR · vestidos-e-tubaroes · copyright
+  - antes: Copyright © Alexandre Socci. Todos os direitos reservados.
+  - depois: Copyright © Alexandre Socci/WAS. Todos os direitos reservados.
+- historias · en · caiaque-vs-lava · copyright
+  - antes: Copyright © Alexandre Socci. Todos os direitos reservados.
+  - depois: Copyright © Alexandre Socci/WAS. Todos os direitos reservados.
+- historias · en · sol-sob-a-agua · copyright
+  - antes: Copyright © Alexandre Socci. Todos os direitos reservados.
+  - depois: Copyright © Alexandre Socci/WAS. Todos os direitos reservados.
+- historias · en · vestidos-e-tubaroes · copyright
+  - antes: Copyright © Alexandre Socci. Todos os direitos reservados.
+  - depois: Copyright © Alexandre Socci/WAS. Todos os direitos reservados.
+- historias · en · nos-trilhos-da-vida · copyright
+  - antes: Copyright © Arthur Simões. Todos os direitos reservados.
+  - depois: Copyright © Arthur Simões/WAS. Todos os direitos reservados.
+- historias · en · uma-manha-especial · copyright
+  - antes: Copyright © Valter Patrial. Todos os direitos reservados.
+  - depois: Copyright © Valter Patrial/WAS. Todos os direitos reservados.
+- historias · en · porta-aberta-nas-alturas · copyright
+  - antes: Copyright © Alberto Andrich. Todos os direitos reservados.
+  - depois: Copyright © Alberto Andrich/WAS. Todos os direitos reservados.
+- historias · en · escoltado-no-iemen · copyright
+  - antes: Copyright © Arthur Simões. Todos os direitos reservados.
+  - depois: Copyright © Arthur Simões/WAS. Todos os direitos reservados.
+- historias · en · o-arco-de-pedras-secas · copyright
+  - antes: Copyright © Ruver Bandeira. Todos os direitos reservados.
+  - depois: Copyright © Ruver Bandeira/WAS. Todos os direitos reservados.
+- historias · en · paepalanthus · copyright
+  - antes: Copyright © Alberto Andrich. Todos os direitos reservados.
+  - depois: Copyright © Alberto Andrich/WAS. Todos os direitos reservados.
+- historias · en · onca-pintada · copyright
+  - antes: Copyright © Valter Patrial. Todos os direitos reservados.
+  - depois: Copyright © Valter Patrial/WAS. Todos os direitos reservados.
+- historias · en · de-volta-as-origens-da-terra · copyright
+  - antes: Copyright © Alberto Andrich. Todos os direitos reservados.
+  - depois: Copyright © Alberto Andrich/WAS. Todos os direitos reservados.
+- historias · en · um-amigo-na-fronteira · copyright
+  - antes: Copyright © Arthur Simões. Todos os direitos reservados.
+  - depois: Copyright © Arthur Simões/WAS. Todos os direitos reservados.
+- historias · en · pedalando-na-agua · copyright
+  - antes: Copyright © Arthur Simões. Todos os direitos reservados.
+  - depois: Copyright © Arthur Simões/WAS. Todos os direitos reservados.
+- historias · es · caiaque-vs-lava · copyright
+  - antes: Copyright © Alexandre Socci. Todos os direitos reservados.
+  - depois: Copyright © Alexandre Socci/WAS. Todos os direitos reservados.
+- historias · es · sol-sob-a-agua · copyright
+  - antes: Copyright © Alexandre Socci. Todos os direitos reservados.
+  - depois: Copyright © Alexandre Socci/WAS. Todos os direitos reservados.
+- historias · es · vestidos-e-tubaroes · copyright
+  - antes: Copyright © Alexandre Socci. Todos os direitos reservados.
+  - depois: Copyright © Alexandre Socci/WAS. Todos os direitos reservados.
+- historias · es · nos-trilhos-da-vida · copyright
+  - antes: Copyright © Arthur Simões. Todos os direitos reservados.
+  - depois: Copyright © Arthur Simões/WAS. Todos os direitos reservados.
+- historias · es · uma-manha-especial · copyright
+  - antes: Copyright © Valter Patrial. Todos os direitos reservados.
+  - depois: Copyright © Valter Patrial/WAS. Todos os direitos reservados.
+- historias · es · porta-aberta-nas-alturas · copyright
+  - antes: Copyright © Alberto Andrich. Todos os direitos reservados.
+  - depois: Copyright © Alberto Andrich/WAS. Todos os direitos reservados.
+- historias · es · escoltado-no-iemen · copyright
+  - antes: Copyright © Arthur Simões. Todos os direitos reservados.
+  - depois: Copyright © Arthur Simões/WAS. Todos os direitos reservados.
+- historias · es · o-arco-de-pedras-secas · copyright
+  - antes: Copyright © Ruver Bandeira. Todos os direitos reservados.
+  - depois: Copyright © Ruver Bandeira/WAS. Todos os direitos reservados.
+- historias · es · paepalanthus · copyright
+  - antes: Copyright © Alberto Andrich. Todos os direitos reservados.
+  - depois: Copyright © Alberto Andrich/WAS. Todos os direitos reservados.
+- historias · es · onca-pintada · copyright
+  - antes: Copyright © Valter Patrial. Todos os direitos reservados.
+  - depois: Copyright © Valter Patrial/WAS. Todos os direitos reservados.
+- historias · es · de-volta-as-origens-da-terra · copyright
+  - antes: Copyright © Alberto Andrich. Todos os direitos reservados.
+  - depois: Copyright © Alberto Andrich/WAS. Todos os direitos reservados.
+- historias · es · um-amigo-na-fronteira · copyright
+  - antes: Copyright © Arthur Simões. Todos os direitos reservados.
+  - depois: Copyright © Arthur Simões/WAS. Todos os direitos reservados.
+- historias · es · pedalando-na-agua · copyright
+  - antes: Copyright © Arthur Simões. Todos os direitos reservados.
+  - depois: Copyright © Arthur Simões/WAS. Todos os direitos reservados.
+- historias · fr · paepalanthus · copyright
+  - antes: Copyright © Alberto Andrich. Todos os direitos reservados.
+  - depois: Copyright © Alberto Andrich/WAS. Todos os direitos reservados.
+- historias · fr · porta-aberta-nas-alturas · copyright
+  - antes: Copyright © Alberto Andrich. Todos os direitos reservados.
+  - depois: Copyright © Alberto Andrich/WAS. Todos os direitos reservados.
+- historias · fr · sol-sob-a-agua · copyright
+  - antes: Copyright © Alexandre Socci. Todos os direitos reservados.
+  - depois: Copyright © Alexandre Socci/WAS. Todos os direitos reservados.
+- historias · fr · vestidos-e-tubaroes · copyright
+  - antes: Copyright © Alexandre Socci. Todos os direitos reservados.
+  - depois: Copyright © Alexandre Socci/WAS. Todos os direitos reservados.
+- historias · fr · nos-trilhos-da-vida · copyright
+  - antes: Copyright © Arthur Simões. Todos os direitos reservados.
+  - depois: Copyright © Arthur Simões/WAS. Todos os direitos reservados.
+- historias · fr · o-arco-de-pedras-secas · copyright
+  - antes: Copyright © Ruver Bandeira. Todos os direitos reservados.
+  - depois: Copyright © Ruver Bandeira/WAS. Todos os direitos reservados.
+- historias · fr · onca-pintada · copyright
+  - antes: Copyright © Valter Patrial. Todos os direitos reservados.
+  - depois: Copyright © Valter Patrial/WAS. Todos os direitos reservados.
+- historias · fr · de-volta-as-origens-da-terra · copyright
+  - antes: Copyright © Alberto Andrich. Todos os direitos reservados.
+  - depois: Copyright © Alberto Andrich/WAS. Todos os direitos reservados.
+- historias · fr · caiaque-vs-lava · copyright
+  - antes: Copyright © Alexandre Socci. Todos os direitos reservados.
+  - depois: Copyright © Alexandre Socci/WAS. Todos os direitos reservados.
+- historias · fr · um-amigo-na-fronteira · copyright
+  - antes: Copyright © Arthur Simões. Todos os direitos reservados.
+  - depois: Copyright © Arthur Simões/WAS. Todos os direitos reservados.
+- historias · fr · pedalando-na-agua · copyright
+  - antes: Copyright © Arthur Simões. Todos os direitos reservados.
+  - depois: Copyright © Arthur Simões/WAS. Todos os direitos reservados.
+- historias · fr · escoltado-no-iemen · copyright
+  - antes: Copyright © Arthur Simões. Todos os direitos reservados.
+  - depois: Copyright © Arthur Simões/WAS. Todos os direitos reservados.
+- historias · fr · uma-manha-especial · copyright
+  - antes: Copyright © Valter Patrial. Todos os direitos reservados.
+  - depois: Copyright © Valter Patrial/WAS. Todos os direitos reservados.
+
+## Créditos que não mudaram (para olhar)
+
+- [ja-tem] aventureiros-e-exploradores · pt-BR · igor-bely · corpo: , no Ártico canadense, na véspera da partida da Rota Polar, em 18 de julho de 2022. Foto: Alberto Andrich / World Adventure Society.
+- [ja-tem] aventureiros-e-exploradores · pt-BR · igor-bely · corpo: o Igloo, em Tuktoyaktuk, na véspera da partida da Rota Polar (18 de julho de 2022). Foto: Alberto Andrich / World Adventure Society.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · igor-bely · corpo: O Igloo no meio de um grupo de belugas, em 31 de agosto de 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · igor-bely · corpo: A placa de gelo vista de cima, com o Igloo ao lado, em 27 de agosto de 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · igor-bely · corpo: Uma ilhota de cascalho cercada de água verde, em 29 de agosto de 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · igor-bely · corpo: O Igloo em águas calmas, em 29 de agosto de 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · igor-bely · corpo: Fotos: Igor Bely / Rota Polar; retrato e foto no mastro, Alberto Andrich / W
+- [ja-tem] aventureiros-e-exploradores · pt-BR · igor-bely · corpo: Fotos: Igor Bely / Rota Polar; retrato e foto no mastro, Alberto Andrich / World Adventure Society. Mapa: World Adventure Society, c
+- [imagem] aventureiros-e-exploradores · pt-BR · max-fercondini · corpo: manda Richter e Max Fercondini na cabine do PR-ZLF, em 2015. Imagem: Sobre as Asas, 2015 (Alberto Andrich e Max Fercondini).
+- [imagem] aventureiros-e-exploradores · pt-BR · max-fercondini · corpo: O PR-ZLF, o Zuluzinho, sobre a Amazônia. Imagem: Sobre as Asas, 2015 (Alberto Andrich e Max Fercondini).
+- [imagem] aventureiros-e-exploradores · pt-BR · max-fercondini · corpo: ercondini com pajés da aldeia São Joaquim, no Acre, em 2015. Imagem: Sobre as Asas, 2015 (Alberto Andrich e Max Fercondini).
+- [imagem] aventureiros-e-exploradores · pt-BR · max-fercondini · corpo: trato, acervo WAS; cabine, avião e Acre, quadros da série Sobre as Asas, 2015 (imagens de Alberto Andrich e Max Fercondini); Punta del Diablo, Braveheart, CC BY-SA 4
+- [ja-tem-outra-forma] aventureiros-e-exploradores · pt-BR · arthur-simoes · corpo: No calor do Laos. Foto: Arthur Simões, acervo WAS.
+- [ja-tem-outra-forma] aventureiros-e-exploradores · pt-BR · arthur-simoes · corpo: Pedal logo cedo no Paquistão. Foto: Arthur Simões, acervo WAS.
+- [ja-tem-outra-forma] aventureiros-e-exploradores · pt-BR · arthur-simoes · corpo: Na beira do desfiladeiro na Etiópia. Foto: Arthur Simões, acervo WAS.
+- [foto-de] aventureiros-e-exploradores · pt-BR · arthur-simoes · corpo: Fotos de Arthur Simões na volta ao mundo de bicicleta.
+- [ja-tem-outra-forma] aventureiros-e-exploradores · pt-BR · arthur-simoes · corpo: Fotos: retrato, Laos, Paquistão e Etiópia, Arthur Simões, acervo WAS; Monumento às Bandeiras, Fabiokhaled, CC BY-SA
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · roy-rudnick-e-michelle-weiss · corpo: chelle na entrada da República de Sakha (Iacútia), na Rússia, em fevereiro de 2016. Foto: Roy Rudnick e Michelle Weiss / Mundo por Terra, uso autorizado.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · roy-rudnick-e-michelle-weiss · corpo: Do teto do Lobo da Estrada, numa estrada de inverno da Iacútia, em março de 2016. Foto: Roy Rudnick e Michelle Weiss / Mundo por Terra, uso autorizado.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · roy-rudnick-e-michelle-weiss · corpo: Em Oymyakon, na Iacútia, o povoado conhecido como Polo do Frio. Foto: Roy Rudnick e Michelle Weiss / Mundo por Terra, uso autorizado.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · roy-rudnick-e-michelle-weiss · corpo: O Lobo da Estrada na Eighty Mile Beach, no noroeste da Austrália, em 2007. Foto: Roy Rudnick e Michelle Weiss / Mundo por Terra, uso autorizado.
+- [arquivo] aventureiros-e-exploradores · pt-BR · roy-rudnick-e-michelle-weiss · corpo: Fotos e vídeos: acervo de Roy Rudnick e Michelle Weiss / Mundo por Terra, usados com autorização. Mapas: World Adv
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · karina-oliani · corpo: Mergulho livre ao lado de um cachalote em Dominica, no Caribe, em 2016. Foto: Alexandre Socci / Green Pixel.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · karina-oliani · corpo: Tubarão-martelo nas Bahamas. Foto: Alexandre Socci / Green Pixel.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · karina-oliani · corpo: Tubarões sobre um naufrágio nas Bahamas. Foto: Alexandre Socci / Green Pixel.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · karina-oliani · corpo: Fotos: Alexandre Socci / Green Pixel (mergulhos nas Bahamas e em Dominica); acervo
+- [ja-tem-outra-forma] aventureiros-e-exploradores · pt-BR · coronel-leite · corpo: O Jalapão, um dos cenários da primeira temporada. Foto: Alberto Andrich (acervo WAS).
+- [ja-tem-outra-forma] aventureiros-e-exploradores · pt-BR · coronel-leite · corpo: Coronel Leite e Antonio Fonseca no Salar de Uyuni, em 31 de maio de 2017. Foto: Alberto Andrich (acervo WAS).
+- [foto-de] aventureiros-e-exploradores · pt-BR · coronel-leite · corpo: As fotos de Alberto Andrich da travessia de 2017.
+- [ja-tem-outra-forma] aventureiros-e-exploradores · pt-BR · coronel-leite · corpo: Fotos: retrato, acervo pessoal; Salar de Uyuni e Jalapão, Alberto Andrich (acervo WAS); Para-SAR, André Gustavo Stumpf, CC BY 2.0; Br
+- [ja-tem] aventureiros-e-exploradores · pt-BR · beto-pandiani · corpo: , no Ártico canadense, na véspera da partida da Rota Polar, em 18 de julho de 2022. Foto: Alberto Andrich / World Adventure Society.
+- [ja-tem] aventureiros-e-exploradores · pt-BR · beto-pandiani · corpo: o Igloo, em Tuktoyaktuk, na véspera da partida da Rota Polar (18 de julho de 2022). Foto: Alberto Andrich / World Adventure Society.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · beto-pandiani · corpo: O Igloo ao lado de uma placa de gelo à deriva, em 27 de agosto de 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · beto-pandiani · corpo: Placas de gelo até o horizonte, vistas pelo drone em agosto de 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · beto-pandiani · corpo: Belugas vistas pelo drone em águas rasas, em 31 de agosto de 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · beto-pandiani · corpo: O Igloo sob os paredões perto de Arctic Bay, em 3 de setembro de 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · beto-pandiani · corpo: Fotos: Igor Bely / Rota Polar; retrato e foto de Beto e Igor, Alberto Andric
+- [ja-tem] aventureiros-e-exploradores · pt-BR · beto-pandiani · corpo: Fotos: Igor Bely / Rota Polar; retrato e foto de Beto e Igor, Alberto Andrich / World Adventure Society. Mapas: World Adventure Society,
+- [arquivo] aventureiros-e-exploradores · pt-BR · alexandre-socci · corpo: dre Socci com a câmera subaquática na Mina da Passagem, em Minas Gerais. Foto: arquivo de Alexandre Socci.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · alexandre-socci · corpo: O Igloo no cais de Tuktoyaktuk, no Ártico canadense, em julho de 2022. Foto: Alexandre Socci / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · alexandre-socci · corpo: A caminho do Ártico com o Igloo no reboque, em junho de 2022. Foto: Alexandre Socci / Rota Polar.
+- [arquivo] aventureiros-e-exploradores · pt-BR · alexandre-socci · corpo: Socci mergulhando com a câmera. Foto: arquivo de Alexandre Socci.
+- [arquivo] aventureiros-e-exploradores · pt-BR · alexandre-socci · corpo: Socci numa caverna alagada. Foto: arquivo de Alexandre Socci.
+- [arquivo] aventureiros-e-exploradores · pt-BR · alexandre-socci · corpo: Fotos: retrato e fotos de mergulho, arquivo de Alexandre Socci; foto na água com a caixa estanque, © Steve Ashworth Media;
+- [outra-entidade] aventureiros-e-exploradores · pt-BR · alexandre-socci · corpo: ue, © Steve Ashworth Media; Svalbard, © Alexandre Socci (reportagem O Salto); Rota Polar, Alexandre Socci / Rota Polar; Brejões, quadros do filme Brejões Connection
+- [ja-tem] aventureiros-e-exploradores · pt-BR · al-andrich · corpo: , em 2022, durante a produção da Rota Polar. Ao fundo, o barco Our Lady of Lourdes. Foto: Alberto Andrich / World Adventure Society.
+- [foto-de] aventureiros-e-exploradores · pt-BR · al-andrich · corpo: assina a apresentação de Mundo por Terra: cada canto do mundo (2021), o livro de fotos de Roy Rudnick e Michelle Weiss.
+- [ja-tem] aventureiros-e-exploradores · pt-BR · al-andrich · corpo: Fotos: retrato e imagens da Rota Polar, Alberto Andrich / World Adventure Society; galerias, Alberto Andrich; Brejõ
+- [ja-tem] aventureiros-e-exploradores · en · igor-bely · corpo: , in the Canadian Arctic, the day before the Polar Route set off, on 18 July 2022. Photo: Alberto Andrich / World Adventure Society.
+- [ja-tem] aventureiros-e-exploradores · en · igor-bely · corpo: st of Igloo in Tuktoyaktuk, the day before the Polar Route set off (18 July 2022). Photo: Alberto Andrich / World Adventure Society.
+- [outra-entidade] aventureiros-e-exploradores · en · igor-bely · corpo: The Igloo among a group of belugas, on 31 August 2022. Photo: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · en · igor-bely · corpo: The ice floe seen from above, with the Igloo beside it, on 27 August 2022. Photo: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · en · igor-bely · corpo: A gravel islet surrounded by green water, on 29 August 2022. Photo: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · en · igor-bely · corpo: The Igloo in calm water, on 29 August 2022. Photo: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · en · igor-bely · corpo: Photos: Igor Bely / Rota Polar; portrait and photo at the mast, Alberto Andri
+- [ja-tem] aventureiros-e-exploradores · en · igor-bely · corpo: Photos: Igor Bely / Rota Polar; portrait and photo at the mast, Alberto Andrich / World Adventure Society. Map: World Adventure Society, ba
+- [arquivo] aventureiros-e-exploradores · en · alexandre-socci · corpo: re Socci with his underwater camera in the Mina da Passagem, Minas Gerais, Brazil. Photo: Alexandre Socci archive.
+- [outra-entidade] aventureiros-e-exploradores · en · alexandre-socci · corpo: The Igloo at the Tuktoyaktuk dock, Canadian Arctic, July 2022. Photo: Alexandre Socci / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · en · alexandre-socci · corpo: On the way to the Arctic with the Igloo on the trailer, June 2022. Photo: Alexandre Socci / Rota Polar.
+- [arquivo] aventureiros-e-exploradores · en · alexandre-socci · corpo: Socci diving with his camera. Photo: Alexandre Socci archive.
+- [arquivo] aventureiros-e-exploradores · en · alexandre-socci · corpo: Socci in a flooded cave. Photo: Alexandre Socci archive.
+- [arquivo] aventureiros-e-exploradores · en · alexandre-socci · corpo: Photos: portrait and diving photos, Alexandre Socci archive; photo in the water with the housing, © Steve Ashwo
+- [outra-entidade] aventureiros-e-exploradores · en · alexandre-socci · corpo: using, © Steve Ashworth Media; Svalbard, © Alexandre Socci (story The Jump); Polar Route, Alexandre Socci / Rota Polar; Brejões, stills from the film Brejões Connect
+- [ja-tem-outra-forma] aventureiros-e-exploradores · en · arthur-simoes · corpo: In the heat of Laos. Photo: Arthur Simões, WAS archive.
+- [ja-tem-outra-forma] aventureiros-e-exploradores · en · arthur-simoes · corpo: An early start in Pakistan. Photo: Arthur Simões, WAS archive.
+- [ja-tem-outra-forma] aventureiros-e-exploradores · en · arthur-simoes · corpo: At the edge of the gorge in Ethiopia. Photo: Arthur Simões, WAS archive.
+- [ja-tem-outra-forma] aventureiros-e-exploradores · en · arthur-simoes · corpo: Photos: portrait, Laos, Pakistan and Ethiopia, Arthur Simões, WAS archive; Monumento às Bandeiras, Fabiokhaled, CC BY-SA
+- [ja-tem] aventureiros-e-exploradores · en · al-andrich · corpo: 2, during the production of Polar Route. Behind him, the boat Our Lady of Lourdes. Photo: Alberto Andrich / World Adventure Society.
+- [ja-tem] aventureiros-e-exploradores · en · al-andrich · corpo: Photos: portrait and Polar Route images, Alberto Andrich / World Adventure Society; galleries, Alberto Andrich; Brej
+- [imagem] aventureiros-e-exploradores · en · max-fercondini · corpo: manda Richter and Max Fercondini in the PR-ZLF cockpit, 2015. Image: Sobre as Asas, 2015 (Alberto Andrich and Max Fercondini).
+- [imagem] aventureiros-e-exploradores · en · max-fercondini · corpo: PR-ZLF, the Zuluzinho, over the Amazon. Image: Sobre as Asas, 2015 (Alberto Andrich and Max Fercondini).
+- [imagem] aventureiros-e-exploradores · en · max-fercondini · corpo: x Fercondini with shamans of São Joaquim village, Acre, 2015. Image: Sobre as Asas, 2015 (Alberto Andrich and Max Fercondini).
+- [imagem] aventureiros-e-exploradores · en · max-fercondini · corpo: archive; cockpit, plane and Acre, frames from the Sobre as Asas series, 2015 (footage by Alberto Andrich and Max Fercondini); Punta del Diablo, Braveheart, CC BY-SA
+- [outra-entidade] aventureiros-e-exploradores · en · roy-rudnick-e-michelle-weiss · corpo: ichelle at the entrance to the Sakha Republic (Yakutia), Russia, in February 2016. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.
+- [outra-entidade] aventureiros-e-exploradores · en · roy-rudnick-e-michelle-weiss · corpo: From the roof of the Road Wolf, on a Yakutian winter road, in March 2016. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.
+- [outra-entidade] aventureiros-e-exploradores · en · roy-rudnick-e-michelle-weiss · corpo: In Oymyakon, Yakutia, the village known as the Pole of Cold. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.
+- [outra-entidade] aventureiros-e-exploradores · en · roy-rudnick-e-michelle-weiss · corpo: The Road Wolf on Eighty Mile Beach, northwestern Australia, in 2007. Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.
+- [arquivo] aventureiros-e-exploradores · en · roy-rudnick-e-michelle-weiss · corpo: Photos and videos: archive of Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission. Maps: World Advent
+- [ja-tem-outra-forma] aventureiros-e-exploradores · en · coronel-leite · corpo: Jalapão, one of the locations of the first season. Photo: Alberto Andrich (WAS archive).
+- [ja-tem-outra-forma] aventureiros-e-exploradores · en · coronel-leite · corpo: Coronel Leite and Antonio Fonseca on the Uyuni salt flat, 31 May 2017. Photo: Alberto Andrich (WAS archive).
+- [ja-tem-outra-forma] aventureiros-e-exploradores · en · coronel-leite · corpo: Photos: portrait, personal archive; Uyuni salt flat and Jalapão, Alberto Andrich (WAS archive); Para-SAR, André Gustavo Stumpf, CC BY 2.0; B
+- [outra-entidade] aventureiros-e-exploradores · en · karina-oliani · corpo: Freediving beside a sperm whale in Dominica, in the Caribbean, in 2016. Photo: Alexandre Socci / Green Pixel.
+- [outra-entidade] aventureiros-e-exploradores · en · karina-oliani · corpo: A hammerhead shark in the Bahamas. Photo: Alexandre Socci / Green Pixel.
+- [outra-entidade] aventureiros-e-exploradores · en · karina-oliani · corpo: Sharks over a wreck in the Bahamas. Photo: Alexandre Socci / Green Pixel.
+- [outra-entidade] aventureiros-e-exploradores · en · karina-oliani · corpo: Photos: Alexandre Socci / Green Pixel (dives in the Bahamas and Dominica); Karina O
+- [ja-tem] aventureiros-e-exploradores · en · beto-pandiani · corpo: , in the Canadian Arctic, the day before the Polar Route set off, on 18 July 2022. Photo: Alberto Andrich / World Adventure Society.
+- [ja-tem] aventureiros-e-exploradores · en · beto-pandiani · corpo: ck of Igloo in Tuktoyaktuk, the day before the Polar Route set off (18 July 2022). Photo: Alberto Andrich / World Adventure Society.
+- [outra-entidade] aventureiros-e-exploradores · en · beto-pandiani · corpo: The Igloo beside a drifting ice floe, on 27 August 2022. Photo: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · en · beto-pandiani · corpo: Ice floes to the horizon, seen by drone in August 2022. Photo: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · en · beto-pandiani · corpo: Belugas seen by drone in shallow water, on 31 August 2022. Photo: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · en · beto-pandiani · corpo: The Igloo below the cliffs near Arctic Bay, on 3 September 2022. Photo: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · en · beto-pandiani · corpo: Photos: Igor Bely / Rota Polar; portrait and photo of Beto and Igor, Alberto
+- [ja-tem] aventureiros-e-exploradores · en · beto-pandiani · corpo: Photos: Igor Bely / Rota Polar; portrait and photo of Beto and Igor, Alberto Andrich / World Adventure Society. Maps: World Adventure Society, b
+- [ja-tem] aventureiros-e-exploradores · es · igor-bely · corpo: rtico canadiense, la víspera de la salida de la Ruta Polar, el 18 de julio de 2022. Foto: Alberto Andrich / World Adventure Society.
+- [ja-tem] aventureiros-e-exploradores · es · igor-bely · corpo: oo, en Tuktoyaktuk, la víspera de la salida de la Ruta Polar (18 de julio de 2022). Foto: Alberto Andrich / World Adventure Society.
+- [outra-entidade] aventureiros-e-exploradores · es · igor-bely · corpo: El Igloo en medio de un grupo de belugas, el 31 de agosto de 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · es · igor-bely · corpo: a placa de hielo vista desde arriba, con el Igloo al lado, el 27 de agosto de 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · es · igor-bely · corpo: Un islote de grava rodeado de agua verde, el 29 de agosto de 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · es · igor-bely · corpo: El Igloo en aguas tranquilas, el 29 de agosto de 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · es · igor-bely · corpo: Fotos: Igor Bely / Rota Polar; retrato y foto en el mástil, Alberto Andrich
+- [ja-tem] aventureiros-e-exploradores · es · igor-bely · corpo: Fotos: Igor Bely / Rota Polar; retrato y foto en el mástil, Alberto Andrich / World Adventure Society. Mapa: World Adventure Society, c
+- [arquivo] aventureiros-e-exploradores · es · alexandre-socci · corpo: con la cámara submarina en la Mina da Passagem, en Minas Gerais, Brasil. Foto: archivo de Alexandre Socci.
+- [outra-entidade] aventureiros-e-exploradores · es · alexandre-socci · corpo: El Igloo en el muelle de Tuktoyaktuk, en el Ártico canadiense, en julio de 2022. Foto: Alexandre Socci / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · es · alexandre-socci · corpo: Rumbo al Ártico con el Igloo en el remolque, en junio de 2022. Foto: Alexandre Socci / Rota Polar.
+- [arquivo] aventureiros-e-exploradores · es · alexandre-socci · corpo: Socci buceando con la cámara. Foto: archivo de Alexandre Socci.
+- [arquivo] aventureiros-e-exploradores · es · alexandre-socci · corpo: Socci en una cueva inundada. Foto: archivo de Alexandre Socci.
+- [arquivo] aventureiros-e-exploradores · es · alexandre-socci · corpo: Fotos: retrato y fotos de buceo, archivo de Alexandre Socci; foto en el agua con la carcasa, © Steve Ashworth Media; Sv
+- [outra-entidade] aventureiros-e-exploradores · es · alexandre-socci · corpo: sa, © Steve Ashworth Media; Svalbard, © Alexandre Socci (reportaje El Salto); Ruta Polar, Alexandre Socci / Rota Polar; Brejões, fotogramas de la película Brejões Co
+- [ja-tem-outra-forma] aventureiros-e-exploradores · es · arthur-simoes · corpo: En el calor de Laos. Foto: Arthur Simões, archivo WAS.
+- [ja-tem-outra-forma] aventureiros-e-exploradores · es · arthur-simoes · corpo: Pedaleando temprano en Pakistán. Foto: Arthur Simões, archivo WAS.
+- [ja-tem-outra-forma] aventureiros-e-exploradores · es · arthur-simoes · corpo: Al borde del cañón en Etiopía. Foto: Arthur Simões, archivo WAS.
+- [foto-de] aventureiros-e-exploradores · es · arthur-simoes · corpo: Fotos de Arthur Simões en la vuelta al mundo en bicicleta.
+- [ja-tem-outra-forma] aventureiros-e-exploradores · es · arthur-simoes · corpo: Fotos: retrato, Laos, Pakistán y Etiopía, Arthur Simões, archivo WAS; Monumento a las Bandeiras, Fabiokhaled, CC BY
+- [ja-tem] aventureiros-e-exploradores · es · al-andrich · corpo: 2022, durante la producción de Ruta Polar. Al fondo, el barco Our Lady of Lourdes. Foto: Alberto Andrich / World Adventure Society.
+- [foto-de] aventureiros-e-exploradores · es · al-andrich · corpo: irma la presentación de Mundo por Terra: cada canto do mundo (2021), el libro de fotos de Roy Rudnick y Michelle Weiss.
+- [ja-tem] aventureiros-e-exploradores · es · al-andrich · corpo: Fotos: retrato e imágenes de Ruta Polar, Alberto Andrich / World Adventure Society; galerías, Alberto Andrich; Brejõ
+- [imagem] aventureiros-e-exploradores · es · max-fercondini · corpo: a Richter y Max Fercondini en la cabina del PR-ZLF, en 2015. Imagen: Sobre as Asas, 2015 (Alberto Andrich y Max Fercondini).
+- [imagem] aventureiros-e-exploradores · es · max-fercondini · corpo: El PR-ZLF, el Zuluzinho, sobre la Amazonia. Imagen: Sobre as Asas, 2015 (Alberto Andrich y Max Fercondini).
+- [imagem] aventureiros-e-exploradores · es · max-fercondini · corpo: dini con chamanes de la aldea São Joaquim, en Acre, en 2015. Imagen: Sobre as Asas, 2015 (Alberto Andrich y Max Fercondini).
+- [imagem] aventureiros-e-exploradores · es · max-fercondini · corpo: rchivo WAS; cabina, avión y Acre, fotogramas de la serie Sobre as Asas, 2015 (imágenes de Alberto Andrich y Max Fercondini); Punta del Diablo, Braveheart, CC BY-SA 4
+- [outra-entidade] aventureiros-e-exploradores · es · roy-rudnick-e-michelle-weiss · corpo: ichelle en la entrada de la República de Sajá (Yakutia), Rusia, en febrero de 2016. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.
+- [outra-entidade] aventureiros-e-exploradores · es · roy-rudnick-e-michelle-weiss · corpo: el Lobo de la Carretera, en una carretera de invierno de Yakutia, en marzo de 2016. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.
+- [outra-entidade] aventureiros-e-exploradores · es · roy-rudnick-e-michelle-weiss · corpo: En Oimiakón, Yakutia, el pueblo conocido como el Polo del Frío. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.
+- [outra-entidade] aventureiros-e-exploradores · es · roy-rudnick-e-michelle-weiss · corpo: El Lobo de la Carretera en Eighty Mile Beach, noroeste de Australia, en 2007. Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.
+- [arquivo] aventureiros-e-exploradores · es · roy-rudnick-e-michelle-weiss · corpo: Fotos y vídeos: archivo de Roy Rudnick y Michelle Weiss / Mundo por Terra, usados con autorización. Mapas: World Ad
+- [ja-tem-outra-forma] aventureiros-e-exploradores · es · coronel-leite · corpo: El Jalapão, uno de los escenarios de la primera temporada. Foto: Alberto Andrich (archivo WAS).
+- [ja-tem-outra-forma] aventureiros-e-exploradores · es · coronel-leite · corpo: Coronel Leite y Antonio Fonseca en el Salar de Uyuni, el 31 de mayo de 2017. Foto: Alberto Andrich (archivo WAS).
+- [foto-de] aventureiros-e-exploradores · es · coronel-leite · corpo: Las fotos de Alberto Andrich de la travesía de 2017.
+- [ja-tem-outra-forma] aventureiros-e-exploradores · es · coronel-leite · corpo: Fotos: retrato, archivo personal; Salar de Uyuni y Jalapão, Alberto Andrich (archivo WAS); Para-SAR, André Gustavo Stumpf, CC BY 2.0; B
+- [outra-entidade] aventureiros-e-exploradores · es · karina-oliani · corpo: Apnea junto a un cachalote en Dominica, en el Caribe, en 2016. Foto: Alexandre Socci / Green Pixel.
+- [outra-entidade] aventureiros-e-exploradores · es · karina-oliani · corpo: Tiburón martillo en las Bahamas. Foto: Alexandre Socci / Green Pixel.
+- [outra-entidade] aventureiros-e-exploradores · es · karina-oliani · corpo: Tiburones sobre un naufragio en las Bahamas. Foto: Alexandre Socci / Green Pixel.
+- [outra-entidade] aventureiros-e-exploradores · es · karina-oliani · corpo: Fotos: Alexandre Socci / Green Pixel (buceos en las Bahamas y en Dominica); archiv
+- [ja-tem] aventureiros-e-exploradores · es · beto-pandiani · corpo: rtico canadiense, la víspera de la salida de la Ruta Polar, el 18 de julio de 2022. Foto: Alberto Andrich / World Adventure Society.
+- [ja-tem] aventureiros-e-exploradores · es · beto-pandiani · corpo: oo, en Tuktoyaktuk, la víspera de la salida de la Ruta Polar (18 de julio de 2022). Foto: Alberto Andrich / World Adventure Society.
+- [outra-entidade] aventureiros-e-exploradores · es · beto-pandiani · corpo: El Igloo junto a una placa de hielo a la deriva, el 27 de agosto de 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · es · beto-pandiani · corpo: Placas de hielo hasta el horizonte, vistas por el dron en agosto de 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · es · beto-pandiani · corpo: Belugas vistas por el dron en aguas poco profundas, el 31 de agosto de 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · es · beto-pandiani · corpo: El Igloo bajo los acantilados cerca de Arctic Bay, el 3 de septiembre de 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · es · beto-pandiani · corpo: Fotos: Igor Bely / Rota Polar; retrato y foto de Beto e Igor, Alberto Andric
+- [ja-tem] aventureiros-e-exploradores · es · beto-pandiani · corpo: Fotos: Igor Bely / Rota Polar; retrato y foto de Beto e Igor, Alberto Andrich / World Adventure Society. Mapas: World Adventure Society,
+- [outra-entidade] aventureiros-e-exploradores · fr · roy-rudnick-e-michelle-weiss · corpo: elle à l’entrée de la République de Sakha (Iakoutie), en Russie, en février 2016. Photo : Roy Rudnick et Michelle Weiss / Mundo por Terra, utilisation autorisée.
+- [outra-entidade] aventureiros-e-exploradores · fr · roy-rudnick-e-michelle-weiss · corpo: uis le toit du Loup de la route, sur une route d’hiver de Iakoutie, en mars 2016. Photo : Roy Rudnick et Michelle Weiss / Mundo por Terra, utilisation autorisée.
+- [outra-entidade] aventureiros-e-exploradores · fr · roy-rudnick-e-michelle-weiss · corpo: À Oïmiakon, en Iakoutie, le village connu comme le pôle du froid. Photo : Roy Rudnick et Michelle Weiss / Mundo por Terra, utilisation autorisée.
+- [outra-entidade] aventureiros-e-exploradores · fr · roy-rudnick-e-michelle-weiss · corpo: up de la route sur Eighty Mile Beach, dans le nord-ouest de l’Australie, en 2007. Photo : Roy Rudnick et Michelle Weiss / Mundo por Terra, utilisation autorisée.
+- [arquivo] aventureiros-e-exploradores · fr · roy-rudnick-e-michelle-weiss · corpo: Photos et vidéos : archives de Roy Rudnick et Michelle Weiss / Mundo por Terra, utilisées avec autorisation. Cartes : Wo
+- [arquivo] aventureiros-e-exploradores · fr · alexandre-socci · corpo: avec sa caméra sous-marine dans la Mina da Passagem, au Minas Gerais. Photo : archives d’Alexandre Socci.
+- [outra-entidade] aventureiros-e-exploradores · fr · alexandre-socci · corpo: L’Igloo au quai de Tuktoyaktuk, dans l’Arctique canadien, en juillet 2022. Photo : Alexandre Socci / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · fr · alexandre-socci · corpo: En route vers l’Arctique avec l’Igloo sur la remorque, en juin 2022. Photo : Alexandre Socci / Rota Polar.
+- [arquivo] aventureiros-e-exploradores · fr · alexandre-socci · corpo: Socci en plongée avec sa caméra. Photo : archives d’Alexandre Socci.
+- [arquivo] aventureiros-e-exploradores · fr · alexandre-socci · corpo: Socci dans une grotte noyée. Photo : archives d’Alexandre Socci.
+- [arquivo] aventureiros-e-exploradores · fr · alexandre-socci · corpo: Photos : portrait et photos de plongée, archives d’Alexandre Socci ; photo dans l’eau avec le caisson étanche, © Steve Ashwort
+- [outra-entidade] aventureiros-e-exploradores · fr · alexandre-socci · corpo: e, © Steve Ashworth Media ; Svalbard, © Alexandre Socci (reportage Le Saut) ; Rota Polar, Alexandre Socci / Rota Polar ; Brejões, images du film Brejões Connection ©
+- [ja-tem-outra-forma] aventureiros-e-exploradores · fr · arthur-simoes · corpo: Dans la chaleur du Laos. Photo : Arthur Simões, fonds WAS.
+- [ja-tem-outra-forma] aventureiros-e-exploradores · fr · arthur-simoes · corpo: À vélo au petit matin, au Pakistan. Photo : Arthur Simões, fonds WAS.
+- [ja-tem-outra-forma] aventureiros-e-exploradores · fr · arthur-simoes · corpo: Au bord du ravin, en Éthiopie. Photo : Arthur Simões, fonds WAS.
+- [foto-de] aventureiros-e-exploradores · fr · arthur-simoes · corpo: Photos d’Arthur Simões pendant son tour du monde à vélo.
+- [ja-tem-outra-forma] aventureiros-e-exploradores · fr · arthur-simoes · corpo: Photos : portrait, Laos, Pakistan et Éthiopie, Arthur Simões, fonds WAS ; Monumento às Bandeiras, Fabiokhaled, CC BY-SA
+- [ja-tem] aventureiros-e-exploradores · fr · beto-pandiani · corpo: ns l’Arctique canadien, la veille du départ de la Rota Polar, le 18 juillet 2022. Photo : Alberto Andrich / World Adventure Society.
+- [ja-tem] aventureiros-e-exploradores · fr · beto-pandiani · corpo: e l’Igloo, à Tuktoyaktuk, la veille du départ de la Rota Polar (18 juillet 2022). Photo : Alberto Andrich / World Adventure Society.
+- [outra-entidade] aventureiros-e-exploradores · fr · beto-pandiani · corpo: L’Igloo à côté d’une plaque de glace à la dérive, le 27 août 2022. Photo : Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · fr · beto-pandiani · corpo: Des plaques de glace jusqu’à l’horizon, vues par le drone en août 2022. Photo : Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · fr · beto-pandiani · corpo: Bélugas vus par le drone en eaux peu profondes, le 31 août 2022. Photo : Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · fr · beto-pandiani · corpo: L’Igloo sous les falaises près d’Arctic Bay, le 3 septembre 2022. Photo : Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · fr · beto-pandiani · corpo: Photos : Igor Bely / Rota Polar ; portrait et photo de Beto et Igor, Alberto A
+- [ja-tem] aventureiros-e-exploradores · fr · beto-pandiani · corpo: Photos : Igor Bely / Rota Polar ; portrait et photo de Beto et Igor, Alberto Andrich / World Adventure Society. Cartes : World Adventure Society
+- [ja-tem] aventureiros-e-exploradores · fr · al-andrich · corpo: , pendant la production de la Rota Polar. Au fond, le bateau Our Lady of Lourdes. Photo : Alberto Andrich / World Adventure Society.
+- [foto-de] aventureiros-e-exploradores · fr · al-andrich · corpo: si la présentation de Mundo por Terra : cada canto do mundo (2021), le livre de photos de Roy Rudnick et Michelle Weiss.
+- [ja-tem] aventureiros-e-exploradores · fr · al-andrich · corpo: Photos : portrait et images de la Rota Polar, Alberto Andrich / World Adventure Society ; galeries, Alberto Andrich ; Bre
+- [ja-tem] aventureiros-e-exploradores · fr · igor-bely · corpo: ns l’Arctique canadien, la veille du départ de la Rota Polar, le 18 juillet 2022. Photo : Alberto Andrich / World Adventure Society.
+- [ja-tem] aventureiros-e-exploradores · fr · igor-bely · corpo: e l’Igloo, à Tuktoyaktuk, la veille du départ de la Rota Polar (18 juillet 2022). Photo : Alberto Andrich / World Adventure Society.
+- [outra-entidade] aventureiros-e-exploradores · fr · igor-bely · corpo: L’Igloo au milieu d’un groupe de bélugas, le 31 août 2022. Photo : Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · fr · igor-bely · corpo: La plaque de glace vue d’en haut, avec l’Igloo à côté, le 27 août 2022. Photo : Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · fr · igor-bely · corpo: Un îlot de galets entouré d’eau verte, le 29 août 2022. Photo : Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · fr · igor-bely · corpo: L’Igloo en eaux calmes, le 29 août 2022. Photo : Igor Bely / Rota Polar.
+- [outra-entidade] aventureiros-e-exploradores · fr · igor-bely · corpo: Photos : Igor Bely / Rota Polar ; portrait et photo au mât, Alberto Andrich /
+- [ja-tem] aventureiros-e-exploradores · fr · igor-bely · corpo: Photos : Igor Bely / Rota Polar ; portrait et photo au mât, Alberto Andrich / World Adventure Society. Carte : World Adventure Society,
+- [ja-tem-outra-forma] aventureiros-e-exploradores · fr · coronel-leite · corpo: Le Jalapão, l’un des décors de la première saison. Photo : Alberto Andrich (archives de la WAS).
+- [ja-tem-outra-forma] aventureiros-e-exploradores · fr · coronel-leite · corpo: Coronel Leite et Antonio Fonseca sur le salar d’Uyuni, le 31 mai 2017. Photo : Alberto Andrich (archives de la WAS).
+- [foto-de] aventureiros-e-exploradores · fr · coronel-leite · corpo: Les photos d’Alberto Andrich de la traversée de 2017.
+- [ja-tem-outra-forma] aventureiros-e-exploradores · fr · coronel-leite · corpo: Photos : portrait, archives personnelles ; salar d’Uyuni et Jalapão, Alberto Andrich (archives de la WAS) ; Para-SAR, André Gustavo Stumpf, CC B
+- [imagem] aventureiros-e-exploradores · fr · max-fercondini · corpo: ichter et Max Fercondini dans le cockpit du PR-ZLF, en 2015. Image : Sobre as Asas, 2015 (Alberto Andrich et Max Fercondini).
+- [imagem] aventureiros-e-exploradores · fr · max-fercondini · corpo: Le PR-ZLF, le Zuluzinho, au-dessus de l’Amazonie. Image : Sobre as Asas, 2015 (Alberto Andrich et Max Fercondini).
+- [imagem] aventureiros-e-exploradores · fr · max-fercondini · corpo: ec des chamanes du village de São Joaquim, en Acre, en 2015. Image : Sobre as Asas, 2015 (Alberto Andrich et Max Fercondini).
+- [imagem] aventureiros-e-exploradores · fr · max-fercondini · corpo: , archives WAS ; cockpit, avion et Acre, images de la série Sobre as Asas, 2015 (images d’Alberto Andrich et Max Fercondini) ; Punta del Diablo, Braveheart, CC BY-SA
+- [outra-entidade] aventureiros-e-exploradores · fr · karina-oliani · corpo: ngée en apnée aux côtés d’un cachalot à la Dominique, dans les Caraïbes, en 2016. Photo : Alexandre Socci / Green Pixel.
+- [outra-entidade] aventureiros-e-exploradores · fr · karina-oliani · corpo: Requin-marteau aux Bahamas. Photo : Alexandre Socci / Green Pixel.
+- [outra-entidade] aventureiros-e-exploradores · fr · karina-oliani · corpo: Requins au-dessus d’une épave aux Bahamas. Photo : Alexandre Socci / Green Pixel.
+- [outra-entidade] aventureiros-e-exploradores · fr · karina-oliani · corpo: Photos : Alexandre Socci / Green Pixel (plongées aux Bahamas et à la Dominique) ; ar
+- [depois] conteudo-geral · pt-BR · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · pt-BR · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alexandre Socci – Todos os direitos reservados.
+- [depois] conteudo-geral · pt-BR · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alexandre Socci – Todos os direitos reservados.
+- [depois] conteudo-geral · pt-BR · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alexandre Socci – Todos os direitos reservados.
+- [depois] conteudo-geral · pt-BR · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alexandre Socci – Todos os direitos reservados.
+- [depois] conteudo-geral · pt-BR · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · pt-BR · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · pt-BR · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · pt-BR · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · pt-BR · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · pt-BR · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · en · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · en · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alexandre Socci – Todos os direitos reservados.
+- [depois] conteudo-geral · en · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alexandre Socci – Todos os direitos reservados.
+- [depois] conteudo-geral · en · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alexandre Socci – Todos os direitos reservados.
+- [depois] conteudo-geral · en · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alexandre Socci – Todos os direitos reservados.
+- [depois] conteudo-geral · en · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · en · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · en · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · en · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · en · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · en · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · es · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · es · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alexandre Socci – Todos os direitos reservados.
+- [depois] conteudo-geral · es · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alexandre Socci – Todos os direitos reservados.
+- [depois] conteudo-geral · es · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alexandre Socci – Todos os direitos reservados.
+- [depois] conteudo-geral · es · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alexandre Socci – Todos os direitos reservados.
+- [depois] conteudo-geral · es · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · es · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · es · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · es · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · es · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · es · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · fr · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · fr · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alexandre Socci – Todos os direitos reservados.
+- [depois] conteudo-geral · fr · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alexandre Socci – Todos os direitos reservados.
+- [depois] conteudo-geral · fr · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alexandre Socci – Todos os direitos reservados.
+- [depois] conteudo-geral · fr · introducao-a-fotografia-de-natureza-tipos-de-cameras · texto-principal: Foto © Alexandre Socci – Todos os direitos reservados.
+- [depois] conteudo-geral · fr · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · fr · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · fr · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · fr · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · fr · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [depois] conteudo-geral · fr · introducao-a-fotografia-de-natureza-capturando-a-beleza-natural · texto-principal: Foto © Alberto Andrich – Todos os direitos reservados.
+- [outra-entidade] indicacoes-de-literatura · pt-BR · jupiters-travels · creditos-do-mosaico: Capa: Penguin Books. Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra (uso autorizado).
+- [outra-entidade] indicacoes-de-literatura · pt-BR · in-siberia · creditos-do-mosaico: Capa: Penguin. Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra (uso autorizado).
+- [outra-entidade] indicacoes-de-literatura · pt-BR · lusage-du-monde · creditos-do-mosaico: Capa: Droz. Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra (uso autorizado).
+- [ja-tem] indicacoes-de-literatura · pt-BR · the-ice-balloon · creditos-do-mosaico: Capa: Alfred A. Knopf. Fotos: Alexandre Socci / WAS; domínio público. Via Wikimedia Commons.
+- [ja-tem] indicacoes-de-literatura · pt-BR · a-woman-in-the-polar-night · creditos-do-mosaico: Capa: Pushkin Press. Fotos: Alexandre Socci / WAS.
+- [ja-tem] indicacoes-de-literatura · pt-BR · rota-polar · credito-da-foto-do-card: Beto Pandiani e Igor Bely na Rota Polar, em 2022. Foto: Alberto Andrich / World Adventure Society.
+- [outra-entidade] indicacoes-de-literatura · pt-BR · rota-polar · creditos-do-mosaico: Capa: Terra Virgem. Fotos: Igor Bely / Rota Polar.
+- [outra-entidade] indicacoes-de-literatura · pt-BR · travessia-do-drake · credito-da-foto-do-card: O Igloo, catamarã de Beto Pandiani, no Ártico em 2022. Foto: Igor Bely / Rota Polar.
+- [foto-de] indicacoes-de-literatura · pt-BR · atlantico-travessias · por-que-ler: As travessias do Atlântico, com fotos de Igor Bely.
+- [ja-tem] indicacoes-de-literatura · pt-BR · atlantico-travessias · credito-da-foto-do-card: O Igloo, catamarã de Beto Pandiani, em treino nos Estados Unidos em 2022. Foto: Alberto Andrich / World Adventure Society.
+- [outra-entidade] indicacoes-de-literatura · pt-BR · rota-austral · credito-da-foto-do-card: O Igloo, catamarã de Beto Pandiani, no Ártico em 2022. Foto: Igor Bely / Rota Polar.
+- [ja-tem] indicacoes-de-literatura · pt-BR · entre-tropicos · credito-da-foto-do-card: Beto Pandiani e Igor Bely em 2022. Foto: Alberto Andrich / World Adventure Society.
+- [outra-entidade] indicacoes-de-literatura · pt-BR · nas-terras-do-vento · credito-da-foto-do-card: Belugas no Ártico, vistas na Rota Polar em 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] indicacoes-de-literatura · pt-BR · nas-terras-do-vento · creditos-do-mosaico: Capa: Terra Virgem. Fotos: Alexandre Socci / Rota Polar (uso autorizado); JJ Harrison (CC BY-SA 3.0);
+- [outra-entidade] indicacoes-de-literatura · pt-BR · travessia-do-pacifico · credito-da-foto-do-card: O Igloo, catamarã de Beto Pandiani, no Ártico em 2022. Foto: Alexandre Socci / Rota Polar.
+- [outra-entidade] indicacoes-de-literatura · pt-BR · rota-boreal · credito-da-foto-do-card: O Igloo, catamarã de Beto Pandiani, no Ártico em 2022. Foto: Igor Bely / Rota Polar.
+- [ja-tem] indicacoes-de-literatura · pt-BR · o-mar-e-minha-terra · credito-da-foto-do-card: Beto Pandiani em 2022. Foto: Alberto Andrich / World Adventure Society.
+- [outra-entidade] indicacoes-de-literatura · pt-BR · o-mar-e-minha-terra · creditos-do-mosaico: Capa: Grão. Fotos: Igor Bely / Rota Polar (uso autorizado); Liam Quinn from Canada (CC B
+- [outra-entidade] indicacoes-de-literatura · pt-BR · mundo-por-terra-cada-canto-do-mundo · creditos-do-mosaico: Capa: Mundo por Terra. Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra (uso autorizado).
+- [outra-entidade] indicacoes-de-literatura · pt-BR · mundo-por-terra-onde-terminam-as-estradas · creditos-do-mosaico: Capa: Mundo por Terra. Fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra (uso autorizado).
+- [arquivo] indicacoes-de-literatura · pt-BR · o-mundo-ao-lado · credito-da-foto-do-card: Foto: arquivo de Arthur Simões (perto do Salar de Uyuni, Bolívia, 2006).
+- [outra-entidade] indicacoes-de-literatura · pt-BR · mundo-por-terra · credito-da-foto-do-card: Foto: Roy Rudnick e Michelle Weiss / Mundo por Terra, uso autorizado.
+- [outra-entidade] indicacoes-de-literatura · pt-BR · mundo-por-terra · creditos-do-mosaico: Capa e fotos: Roy Rudnick e Michelle Weiss / Mundo por Terra, uso autorizado.
+- [outra-entidade] indicacoes-de-literatura · en · jupiters-travels · creditos-do-mosaico: Cover: Penguin Books. Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra (used with permission).
+- [outra-entidade] indicacoes-de-literatura · en · in-siberia · creditos-do-mosaico: Cover: Penguin. Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra (used with permission).
+- [outra-entidade] indicacoes-de-literatura · en · lusage-du-monde · creditos-do-mosaico: Cover: Droz. Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra (used with permission).
+- [ja-tem] indicacoes-de-literatura · en · the-ice-balloon · creditos-do-mosaico: Cover: Alfred A. Knopf. Photos: Alexandre Socci / WAS; public domain. Via Wikimedia Commons.
+- [ja-tem] indicacoes-de-literatura · en · a-woman-in-the-polar-night · creditos-do-mosaico: Cover: Pushkin Press. Photos: Alexandre Socci / WAS.
+- [foto-de] indicacoes-de-literatura · en · rota-polar · por-que-ler: e, told through the 2022 Northwest Passage crossing. 270 pages, with expedition photos by Alberto Andrich, Alexandre Socci and Igor Bely.
+- [ja-tem] indicacoes-de-literatura · en · rota-polar · credito-da-foto-do-card: Beto Pandiani and Igor Bely on the Rota Polar expedition, 2022. Photo: Alberto Andrich / World Adventure Society.
+- [foto-de] indicacoes-de-literatura · en · rota-polar · analise: ngual Portuguese and English edition published by Terra Virgem, with expedition photos by Alberto Andrich, Alexandre Socci and Igor Bely. The drone images over the ice and of belugas in shallow wa
+- [outra-entidade] indicacoes-de-literatura · en · rota-polar · creditos-do-mosaico: Cover: Terra Virgem. Photos: Igor Bely / Rota Polar.
+- [outra-entidade] indicacoes-de-literatura · en · travessia-do-drake · credito-da-foto-do-card: Igloo, Beto Pandiani's catamaran, in the Arctic in 2022. Photo: Igor Bely / Rota Polar.
+- [foto-de] indicacoes-de-literatura · en · atlantico-travessias · por-que-ler: His Atlantic crossings, with photos by Igor Bely.
+- [ja-tem] indicacoes-de-literatura · en · atlantico-travessias · credito-da-foto-do-card: Igloo, Beto Pandiani's catamaran, training in the United States in 2022. Photo: Alberto Andrich / World Adventure Society.
+- [outra-entidade] indicacoes-de-literatura · en · rota-austral · credito-da-foto-do-card: Igloo, Beto Pandiani's catamaran, in the Arctic in 2022. Photo: Igor Bely / Rota Polar.
+- [ja-tem] indicacoes-de-literatura · en · entre-tropicos · credito-da-foto-do-card: Beto Pandiani and Igor Bely in 2022. Photo: Alberto Andrich / World Adventure Society.
+- [outra-entidade] indicacoes-de-literatura · en · nas-terras-do-vento · credito-da-foto-do-card: Belugas in the Arctic, seen on the Rota Polar expedition in 2022. Photo: Igor Bely / Rota Polar.
+- [outra-entidade] indicacoes-de-literatura · en · nas-terras-do-vento · creditos-do-mosaico: Cover: Terra Virgem. Photos: Alexandre Socci / Rota Polar (used with permission); JJ Harrison (CC BY-SA
+- [outra-entidade] indicacoes-de-literatura · en · travessia-do-pacifico · credito-da-foto-do-card: Igloo, Beto Pandiani's catamaran, in the Arctic in 2022. Photo: Alexandre Socci / Rota Polar.
+- [outra-entidade] indicacoes-de-literatura · en · rota-boreal · credito-da-foto-do-card: Igloo, Beto Pandiani's catamaran, in the Arctic in 2022. Photo: Igor Bely / Rota Polar.
+- [ja-tem] indicacoes-de-literatura · en · o-mar-e-minha-terra · credito-da-foto-do-card: Beto Pandiani in 2022. Photo: Alberto Andrich / World Adventure Society.
+- [outra-entidade] indicacoes-de-literatura · en · o-mar-e-minha-terra · creditos-do-mosaico: Cover: Grão. Photos: Igor Bely / Rota Polar (used with permission); Liam Quinn from Canada
+- [outra-entidade] indicacoes-de-literatura · en · mundo-por-terra-cada-canto-do-mundo · creditos-do-mosaico: Cover: Mundo por Terra. Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra (used with permission).
+- [outra-entidade] indicacoes-de-literatura · en · mundo-por-terra-onde-terminam-as-estradas · creditos-do-mosaico: Cover: Mundo por Terra. Photos: Roy Rudnick and Michelle Weiss / Mundo por Terra (used with permission).
+- [arquivo] indicacoes-de-literatura · en · o-mundo-ao-lado · credito-da-foto-do-card: Photo: Arthur Simões archive (near the Uyuni Salt Flat, Bolivia, 2006).
+- [outra-entidade] indicacoes-de-literatura · en · mundo-por-terra · credito-da-foto-do-card: Photo: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.
+- [outra-entidade] indicacoes-de-literatura · en · mundo-por-terra · creditos-do-mosaico: Cover and photos: Roy Rudnick and Michelle Weiss / Mundo por Terra, used with permission.
+- [outra-entidade] indicacoes-de-literatura · es · jupiters-travels · creditos-do-mosaico: Portada: Penguin Books. Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra (uso autorizado).
+- [outra-entidade] indicacoes-de-literatura · es · in-siberia · creditos-do-mosaico: Portada: Penguin. Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra (uso autorizado).
+- [outra-entidade] indicacoes-de-literatura · es · lusage-du-monde · creditos-do-mosaico: Portada: Droz. Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra (uso autorizado).
+- [ja-tem] indicacoes-de-literatura · es · the-ice-balloon · creditos-do-mosaico: Portada: Alfred A. Knopf. Fotos: Alexandre Socci / WAS; dominio público. Vía Wikimedia Commons.
+- [ja-tem] indicacoes-de-literatura · es · a-woman-in-the-polar-night · creditos-do-mosaico: Portada: Pushkin Press. Fotos: Alexandre Socci / WAS.
+- [ja-tem] indicacoes-de-literatura · es · rota-polar · credito-da-foto-do-card: Beto Pandiani e Igor Bely en la expedición Rota Polar, en 2022. Foto: Alberto Andrich / World Adventure Society.
+- [outra-entidade] indicacoes-de-literatura · es · rota-polar · creditos-do-mosaico: Portada: Terra Virgem. Fotos: Igor Bely / Rota Polar.
+- [outra-entidade] indicacoes-de-literatura · es · travessia-do-drake · credito-da-foto-do-card: El Igloo, catamarán de Beto Pandiani, en el Ártico en 2022. Foto: Igor Bely / Rota Polar.
+- [foto-de] indicacoes-de-literatura · es · atlantico-travessias · por-que-ler: Las travesías del Atlántico, con fotos de Igor Bely.
+- [ja-tem] indicacoes-de-literatura · es · atlantico-travessias · credito-da-foto-do-card: El Igloo, catamarán de Beto Pandiani, entrenando en Estados Unidos en 2022. Foto: Alberto Andrich / World Adventure Society.
+- [outra-entidade] indicacoes-de-literatura · es · rota-austral · credito-da-foto-do-card: El Igloo, catamarán de Beto Pandiani, en el Ártico en 2022. Foto: Igor Bely / Rota Polar.
+- [ja-tem] indicacoes-de-literatura · es · entre-tropicos · credito-da-foto-do-card: Beto Pandiani e Igor Bely en 2022. Foto: Alberto Andrich / World Adventure Society.
+- [outra-entidade] indicacoes-de-literatura · es · nas-terras-do-vento · credito-da-foto-do-card: Belugas en el Ártico, vistas en la Rota Polar en 2022. Foto: Igor Bely / Rota Polar.
+- [outra-entidade] indicacoes-de-literatura · es · nas-terras-do-vento · creditos-do-mosaico: Portada: Terra Virgem. Fotos: Alexandre Socci / Rota Polar (uso autorizado); JJ Harrison (CC BY-SA 3.0);
+- [outra-entidade] indicacoes-de-literatura · es · travessia-do-pacifico · credito-da-foto-do-card: El Igloo, catamarán de Beto Pandiani, en el Ártico en 2022. Foto: Alexandre Socci / Rota Polar.
+- [outra-entidade] indicacoes-de-literatura · es · rota-boreal · credito-da-foto-do-card: El Igloo, catamarán de Beto Pandiani, en el Ártico en 2022. Foto: Igor Bely / Rota Polar.
+- [ja-tem] indicacoes-de-literatura · es · o-mar-e-minha-terra · credito-da-foto-do-card: Beto Pandiani en 2022. Foto: Alberto Andrich / World Adventure Society.
+- [outra-entidade] indicacoes-de-literatura · es · o-mar-e-minha-terra · creditos-do-mosaico: Portada: Grão. Fotos: Igor Bely / Rota Polar (uso autorizado); Liam Quinn from Canada (CC B
+- [outra-entidade] indicacoes-de-literatura · es · mundo-por-terra-cada-canto-do-mundo · creditos-do-mosaico: Portada: Mundo por Terra. Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra (uso autorizado).
+- [outra-entidade] indicacoes-de-literatura · es · mundo-por-terra-onde-terminam-as-estradas · creditos-do-mosaico: Portada: Mundo por Terra. Fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra (uso autorizado).
+- [arquivo] indicacoes-de-literatura · es · o-mundo-ao-lado · credito-da-foto-do-card: Foto: archivo de Arthur Simões (cerca del Salar de Uyuni, Bolivia, 2006).
+- [outra-entidade] indicacoes-de-literatura · es · mundo-por-terra · credito-da-foto-do-card: Foto: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.
+- [outra-entidade] indicacoes-de-literatura · es · mundo-por-terra · creditos-do-mosaico: Portada y fotos: Roy Rudnick y Michelle Weiss / Mundo por Terra, uso autorizado.
+- [outra-entidade] indicacoes-de-literatura · fr · jupiters-travels · creditos-do-mosaico: Couverture : Penguin Books. Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra (usage autorisé).
+- [outra-entidade] indicacoes-de-literatura · fr · in-siberia · creditos-do-mosaico: Couverture : Penguin. Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra (usage autorisé).
+- [outra-entidade] indicacoes-de-literatura · fr · lusage-du-monde · creditos-do-mosaico: Couverture : Droz. Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra (usage autorisé).
+- [arquivo] indicacoes-de-literatura · fr · o-mundo-ao-lado · credito-da-foto-do-card: Photo : archives d’Arthur Simões (près du salar d’Uyuni, Bolivie, 2006).
+- [ja-tem] indicacoes-de-literatura · fr · rota-polar · credito-da-foto-do-card: Beto Pandiani et Igor Bely lors de l’expédition Rota Polar, en 2022. Photo : Alberto Andrich / World Adventure Society.
+- [outra-entidade] indicacoes-de-literatura · fr · rota-polar · creditos-do-mosaico: Couverture : Terra Virgem. Photos : Igor Bely / Rota Polar.
+- [outra-entidade] indicacoes-de-literatura · fr · mundo-por-terra · credito-da-foto-do-card: Photo : Roy Rudnick et Michelle Weiss / Mundo por Terra, utilisation autorisée.
+- [outra-entidade] indicacoes-de-literatura · fr · mundo-por-terra · creditos-do-mosaico: Couverture et photos : Roy Rudnick et Michelle Weiss / Mundo por Terra, utilisation autorisée.
+- [outra-entidade] indicacoes-de-literatura · fr · travessia-do-pacifico · credito-da-foto-do-card: L’Igloo, le catamaran de Beto Pandiani, dans l’Arctique en 2022. Photo : Alexandre Socci / Rota Polar.
+- [ja-tem] indicacoes-de-literatura · fr · entre-tropicos · credito-da-foto-do-card: Beto Pandiani et Igor Bely en 2022. Photo : Alberto Andrich / World Adventure Society.
+- [outra-entidade] indicacoes-de-literatura · fr · rota-boreal · credito-da-foto-do-card: L’Igloo, le catamaran de Beto Pandiani, dans l’Arctique en 2022. Photo : Igor Bely / Rota Polar.
+- [outra-entidade] indicacoes-de-literatura · fr · mundo-por-terra-onde-terminam-as-estradas · creditos-do-mosaico: Couverture : Mundo por Terra. Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra (utilisation autorisée).
+- [foto-de] indicacoes-de-literatura · fr · atlantico-travessias · por-que-ler: Les traversées de l’Atlantique, avec des photos d’Igor Bely.
+- [ja-tem] indicacoes-de-literatura · fr · atlantico-travessias · credito-da-foto-do-card: L’Igloo, catamaran de Beto Pandiani, à l’entraînement aux États-Unis en 2022. Photo : Alberto Andrich / World Adventure Society.
+- [ja-tem] indicacoes-de-literatura · fr · o-mar-e-minha-terra · credito-da-foto-do-card: Beto Pandiani en 2022. Photo : Alberto Andrich / World Adventure Society.
+- [outra-entidade] indicacoes-de-literatura · fr · o-mar-e-minha-terra · creditos-do-mosaico: Couverture : Grão. Photos : Igor Bely / Rota Polar (utilisation autorisée) ; Liam Quinn from Cana
+- [outra-entidade] indicacoes-de-literatura · fr · rota-austral · credito-da-foto-do-card: L’Igloo, le catamaran de Beto Pandiani, dans l’Arctique en 2022. Photo : Igor Bely / Rota Polar.
+- [ja-tem] indicacoes-de-literatura · fr · the-ice-balloon · creditos-do-mosaico: Couverture : Alfred A. Knopf. Photos : Alexandre Socci / WAS ; domaine public. Via Wikimedia Commons.
+- [ja-tem] indicacoes-de-literatura · fr · a-woman-in-the-polar-night · creditos-do-mosaico: Couverture : Pushkin Press. Photos : Alexandre Socci / WAS.
+- [outra-entidade] indicacoes-de-literatura · fr · travessia-do-drake · credito-da-foto-do-card: L’Igloo, le catamaran de Beto Pandiani, dans l’Arctique en 2022. Photo : Igor Bely / Rota Polar.
+- [outra-entidade] indicacoes-de-literatura · fr · nas-terras-do-vento · credito-da-foto-do-card: Bélugas dans l’Arctique, observés pendant la Rota Polar en 2022. Photo : Igor Bely / Rota Polar.
+- [outra-entidade] indicacoes-de-literatura · fr · nas-terras-do-vento · creditos-do-mosaico: Couverture : Terra Virgem. Photos : Alexandre Socci / Rota Polar (utilisation autorisée) ; JJ Harrison (CC BY-S
+- [outra-entidade] indicacoes-de-literatura · fr · mundo-por-terra-cada-canto-do-mundo · creditos-do-mosaico: Couverture : Mundo por Terra. Photos : Roy Rudnick et Michelle Weiss / Mundo por Terra (utilisation autorisée).
+- [imagem] galerias · pt-BR · huni-kuin-rio-jordao · copyright: Imagens: quadros do episódio do Sobre as Asas (2015), gravado por Alberto Andrich e Max Fercondini.
+- [ja-tem] galerias · pt-BR · alberto-andrich-santorini · copyright: Fotos: Alberto Andrich / WAS
+- [ja-tem] galerias · pt-BR · alberto-andrich-marrakech · copyright: Fotos: Alberto Andrich / WAS
+- [ja-tem] galerias · pt-BR · ruver-bandeira-abismo-anhumas · copyright: Fotos: Ruver Bandeira / WAS
+- [foto-de] galerias · pt-BR · alberto-andrich-a-beleza-oculta-da-natureza · descricao-rte: ecisão para criar as melodias noturnas que ecoam em florestas e campos. As fotografias de Alberto Andrich capturam a sutileza dessas criaturas, destacando seus conto
+- [foto-de] galerias · pt-BR · alberto-andrich-a-beleza-oculta-da-natureza · descricao-html: ecisão para criar as melodias noturnas que ecoam em florestas e campos. As fotografias de Alberto Andrich capturam a sutileza dessas criaturas, destacando seus conto
+- [ja-tem] galerias · pt-BR · alberto-andrich-a-beleza-oculta-da-natureza · copyright: Fotos: Alberto Andrich / WAS
+- [ja-tem] galerias · pt-BR · valter-patrial · copyright: Fotos: Valter Patrial / WAS
+- [ja-tem] galerias · pt-BR · arthur-simoes-pedal-pelo-mundo-ii · copyright: Fotos: Arthur Simões / WAS
+- [ja-tem] galerias · pt-BR · roy-rudnick-e-michelle-weiss-russia · copyright: Fotos: Roy Rudnick e Michelle Weiss / WAS
+- [ja-tem] galerias · pt-BR · roy-rudnick-e-michelle-weiss-manguistau · copyright: Fotos: Roy Rudnick e Michelle Weiss / WAS
+- [ja-tem] galerias · pt-BR · roy-rudnick-e-michelle-weiss-afeganistao · copyright: Fotos: Roy Rudnick e Michelle Weiss / WAS
+- [ja-tem] galerias · pt-BR · arthur-simoes-pedal-pelo-mundo · copyright: Fotos: Arthur Simões / WAS
+- [ja-tem] galerias · pt-BR · valter-patrial-onca-pintada · copyright: Fotos: Valter Patrial / WAS
+- [ja-tem] galerias · pt-BR · alexandre-socci-svalbard · copyright: Fotos: Alexandre Socci / WAS
+- [ja-tem] galerias · pt-BR · alexandre-socci-caiaques-no-artico · copyright: Fotos: Alexandre Socci / WAS
+- [ja-tem] galerias · pt-BR · valter-patrial-patagonia · copyright: Fotos: Valter Patrial / WAS
+- [ja-tem] galerias · pt-BR · campanha-adventure-sports-fair-2013 · copyright: Fotos: Alberto Andrich / WAS
+- [ja-tem] galerias · pt-BR · salar-de-uyuni · copyright: Fotos: Alberto Andrich / WAS
+- [ja-tem] galerias · pt-BR · jalapao · copyright: Fotos: Alberto Andrich / WAS
+- [ja-tem] galerias · pt-BR · monte-aconcagua-aereo · copyright: Fotos: Alberto Andrich / WAS
+- [ja-tem] galerias · en · valter-patrial · copyright: Photos: Valter Patrial / WAS
+- [ja-tem] galerias · en · alexandre-socci-svalbard · copyright: Photos: Alexandre Socci / WAS
+- [ja-tem] galerias · en · salar-de-uyuni · copyright: Photos: Alberto Andrich / WAS
+- [ja-tem] galerias · en · jalapao · copyright: Photos: Alberto Andrich / WAS
+- [ja-tem] galerias · en · alberto-andrich-santorini · copyright: Photos: Alberto Andrich / WAS
+- [ja-tem] galerias · en · al-andrich-marrakech · copyright: Photos: Alberto Andrich / WAS
+- [ja-tem] galerias · en · ruver-bandeira-abismo-anhumas · copyright: Photos: Ruver Bandeira / WAS
+- [ja-tem] galerias · en · valter-patrial-onca-pintada · copyright: Photos: Valter Patrial / WAS
+- [ja-tem] galerias · en · valter-patrial-patagonia · copyright: Photos: Valter Patrial / WAS
+- [ja-tem] galerias · en · roy-rudnick-e-michelle-weiss-afeganistao · copyright: Photos: Roy Rudnick and Michelle Weiss / WAS
+- [ja-tem] galerias · en · monte-aconcagua-aereo · copyright: Photos: Alberto Andrich / WAS
+- [ja-tem] galerias · en · roy-rudnick-e-michelle-weiss-manguistau · copyright: Photos: Roy Rudnick and Michelle Weiss / WAS
+- [ja-tem] galerias · en · campanha-adventure-sports-fair-2013 · copyright: Photos: Alberto Andrich / WAS
+- [ja-tem] galerias · en · roy-rudnick-e-michelle-weiss-russia · copyright: Photos: Roy Rudnick and Michelle Weiss / WAS
+- [ja-tem] galerias · en · alberto-andrich-a-beleza-oculta-da-natureza · copyright: Photos: Alberto Andrich / WAS
+- [ja-tem] galerias · en · alexandre-socci-caiaques-no-artico · copyright: Photos: Alexandre Socci / WAS
+- [ja-tem] galerias · en · arthur-simoes-pedal-pelo-mundo · copyright: Photos: Arthur Simões / WAS
+- [ja-tem] galerias · en · arthur-simoes-pedal-pelo-mundo-ii · copyright: Photos: Arthur Simões / WAS
+- [ja-tem] galerias · es · valter-patrial · copyright: Fotos: Valter Patrial / WAS
+- [ja-tem] galerias · es · alexandre-socci-svalbard · copyright: Fotos: Alexandre Socci / WAS
+- [ja-tem] galerias · es · salar-de-uyuni · copyright: Fotos: Alberto Andrich / WAS
+- [ja-tem] galerias · es · jalapao · copyright: Fotos: Alberto Andrich / WAS
+- [ja-tem] galerias · es · alberto-andrich-santorini · copyright: Fotos: Alberto Andrich / WAS
+- [ja-tem] galerias · es · al-andrich-marrakech · copyright: Fotos: Alberto Andrich / WAS
+- [ja-tem] galerias · es · ruver-bandeira-abismo-anhumas · copyright: Fotos: Ruver Bandeira / WAS
+- [ja-tem] galerias · es · valter-patrial-onca-pintada · copyright: Fotos: Valter Patrial / WAS
+- [ja-tem] galerias · es · valter-patrial-patagonia · copyright: Fotos: Valter Patrial / WAS
+- [ja-tem] galerias · es · roy-rudnick-e-michelle-weiss-afeganistao · copyright: Fotos: Roy Rudnick y Michelle Weiss / WAS
+- [ja-tem] galerias · es · monte-aconcagua-aereo · copyright: Fotos: Alberto Andrich / WAS
+- [ja-tem] galerias · es · roy-rudnick-e-michelle-weiss-manguistau · copyright: Fotos: Roy Rudnick y Michelle Weiss / WAS
+- [ja-tem] galerias · es · campanha-adventure-sports-fair-2013 · copyright: Fotos: Alberto Andrich / WAS
+- [ja-tem] galerias · es · roy-rudnick-e-michelle-weiss-russia · copyright: Fotos: Roy Rudnick y Michelle Weiss / WAS
+- [foto-de] galerias · es · alberto-andrich-a-beleza-oculta-da-natureza · descricao-rte: ón para crear las melodías nocturnas que resuenan en bosques y campos. Las fotografías de Alberto Andrich captan la sutileza de estas criaturas, destacan sus contorn
+- [foto-de] galerias · es · alberto-andrich-a-beleza-oculta-da-natureza · descricao-html: ón para crear las melodías nocturnas que resuenan en bosques y campos. Las fotografías de Alberto Andrich captan la sutileza de estas criaturas, destacan sus contorn
+- [ja-tem] galerias · es · alberto-andrich-a-beleza-oculta-da-natureza · copyright: Fotos: Alberto Andrich / WAS
+- [ja-tem] galerias · es · alexandre-socci-caiaques-no-artico · copyright: Fotos: Alexandre Socci / WAS
+- [ja-tem] galerias · es · arthur-simoes-pedal-pelo-mundo · copyright: Fotos: Arthur Simões / WAS
+- [ja-tem] galerias · es · arthur-simoes-pedal-pelo-mundo-ii · copyright: Fotos: Arthur Simões / WAS
+- [ja-tem] galerias · fr · alexandre-socci-svalbard · copyright: Photos : Alexandre Socci / WAS
+- [ja-tem] galerias · fr · salar-de-uyuni · copyright: Photos : Alberto Andrich / WAS
+- [ja-tem] galerias · fr · valter-patrial-patagonia · copyright: Photos : Valter Patrial / WAS
+- [ja-tem] galerias · fr · jalapao · copyright: Photos : Alberto Andrich / WAS
+- [imagem] galerias · fr · huni-kuin-rio-jordao · copyright: Imagens: quadros do episódio do Sobre as Asas (2015), gravado por Alberto Andrich e Max Fercondini.
+- [ja-tem] galerias · fr · ruver-bandeira-abismo-anhumas · copyright: Photos : Ruver Bandeira / WAS
+- [ja-tem] galerias · fr · roy-rudnick-e-michelle-weiss-manguistau · copyright: Photos : Roy Rudnick et Michelle Weiss / WAS
+- [ja-tem] galerias · fr · arthur-simoes-pedal-pelo-mundo-ii · copyright: Photos : Arthur Simões / WAS
+- [ja-tem] galerias · fr · alberto-andrich-santorini · copyright: Photos : Alberto Andrich / WAS
+- [ja-tem] galerias · fr · alberto-andrich-marrakech · copyright: Photos : Alberto Andrich / WAS
+- [foto-de] galerias · fr · alberto-andrich-a-beleza-oculta-da-natureza · descricao-rte: e les mélodies nocturnes qui résonnent dans les forêts et les champs. Les photographies d’Alberto Andrich saisissent la subtilité de ces créatures, en soulignant leu
+- [foto-de] galerias · fr · alberto-andrich-a-beleza-oculta-da-natureza · descricao-html: e les mélodies nocturnes qui résonnent dans les forêts et les champs. Les photographies d’Alberto Andrich saisissent la subtilité de ces créatures, en soulignant leu
+- [ja-tem] galerias · fr · alberto-andrich-a-beleza-oculta-da-natureza · copyright: Photos : Alberto Andrich / WAS
+- [ja-tem] galerias · fr · valter-patrial · copyright: Photos : Valter Patrial / WAS
+- [ja-tem] galerias · fr · valter-patrial-onca-pintada · copyright: Photos : Valter Patrial / WAS
+- [ja-tem] galerias · fr · roy-rudnick-e-michelle-weiss-afeganistao · copyright: Photos : Roy Rudnick et Michelle Weiss / WAS
+- [ja-tem] galerias · fr · monte-aconcagua-aereo · copyright: Photos : Alberto Andrich / WAS
+- [ja-tem] galerias · fr · alexandre-socci-caiaques-no-artico · copyright: Photos : Alexandre Socci / WAS
+- [ja-tem] galerias · fr · campanha-adventure-sports-fair-2013 · copyright: Photos : Alberto Andrich / WAS
+- [ja-tem] galerias · fr · roy-rudnick-e-michelle-weiss-russia · copyright: Photos : Roy Rudnick et Michelle Weiss / WAS
+- [ja-tem] galerias · fr · arthur-simoes-pedal-pelo-mundo · copyright: Photos : Arthur Simões / WAS
+- [ja-tem] explorers · pt-BR · igor-bely · corpo: , no Ártico canadense, na véspera da partida da Rota Polar, em 18 de julho de 2022. Foto: Alberto Andrich / World Adventure Society.
+- [foto-de] explorers · pt-BR · igor-bely · corpo: A foto de Igor Bely é de Alberto Andrich, da World Adventure Society. Os fatos
+- [ja-tem] explorers · pt-BR · igor-bely · corpo: Igor Bely em Tuktoyaktuk, no Ártico canadense, em 18 de julho de 2022. Foto: Alberto Andrich / World Adventure Society.
+- [ja-tem] explorers · en · igor-bely · corpo: tuk, in the Canadian Arctic, on the eve of the Rota Polar departure, 18 July 2022. Photo: Alberto Andrich / World Adventure Society.
+- [ja-tem] explorers · en · igor-bely · corpo: Igor Bely in Tuktoyaktuk, Canadian Arctic, 18 July 2022. Photo: Alberto Andrich / World Adventure Society.
+- [ja-tem] explorers · es · igor-bely · corpo: o canadiense, en la víspera de la partida de la Rota Polar, el 18 de julio de 2022. Foto: Alberto Andrich / World Adventure Society.
+- [foto-de] explorers · es · igor-bely · corpo: La foto de Igor Bely es de Alberto Andrich, de la World Adventure Society. Los h
+- [ja-tem] explorers · es · igor-bely · corpo: Igor Bely en Tuktoyaktuk, Ártico canadiense, 18 de julio de 2022. Foto: Alberto Andrich / World Adventure Society.
+- [ja-tem] explorers · fr · igor-bely · corpo: ns l’Arctique canadien, la veille du départ de la Rota Polar, le 18 juillet 2022. Photo : Alberto Andrich / World Adventure Society.
+- [foto-de] explorers · fr · igor-bely · corpo: La photo d’Igor Bely est d’Alberto Andrich, de la World Adventure Society. Les f
+- [ja-tem] explorers · fr · igor-bely · corpo: Igor Bely à Tuktoyaktuk, Arctique canadien, 18 juillet 2022. Photo : Alberto Andrich / World Adventure Society.
+- [ja-tem] destinations · pt-BR · aconcagua · corpo: O cume do Aconcágua visto de um helicóptero de resgate, a cerca de 7 mil metros. Foto: Alberto Andrich / WAS, março de 2013.
+- [ja-tem] destinations · pt-BR · aconcagua · corpo: Neve e gelo nas encostas altas do Aconcágua. Foto: Alberto Andrich / WAS, março de 2013.
+- [ja-tem] destinations · pt-BR · aconcagua · corpo: Foto: Alberto Andrich / WAS, voo de março de 2013.
+- [ja-tem] destinations · pt-BR · aconcagua · corpo: Foto: Alberto Andrich / WAS, voo de março de 2013.
+- [ja-tem] destinations · pt-BR · aconcagua · corpo: Foto: Alberto Andrich / WAS, voo de março de 2013.
+- [ja-tem] destinations · pt-BR · aconcagua · corpo: Foto de abertura, foto da natureza e três fotos da galeria: Alberto Andrich / WAS, voo de helicóptero em março de 2013. Demais fotos: W
+- [ja-tem] destinations · en · aconcagua · corpo: The summit of Aconcagua seen from a rescue helicopter at about 7,000 metres. Photo: Alberto Andrich / WAS, March 2013.
+- [ja-tem] destinations · en · aconcagua · corpo: Snow and ice on the upper slopes of Aconcagua. Photo: Alberto Andrich / WAS, March 2013.
+- [ja-tem] destinations · en · aconcagua · corpo: Photo: Alberto Andrich / WAS, flight of March 2013.
+- [ja-tem] destinations · en · aconcagua · corpo: Photo: Alberto Andrich / WAS, flight of March 2013.
+- [ja-tem] destinations · en · aconcagua · corpo: Photo: Alberto Andrich / WAS, flight of March 2013.
+- [foto-de] destinations · en · aconcagua · corpo: Aerial photos by Alberto Andrich, taken from the open door of a rescue helicopter at about 7
+- [ja-tem] destinations · en · aconcagua · corpo: Opening photo, nature photo and three gallery photos: Alberto Andrich / WAS, helicopter flight in March 2013. Other photos: Wikim
+- [ja-tem] destinations · es · aconcagua · corpo: La cumbre del Aconcagua vista desde un helicóptero de rescate, a unos 7.000 metros. Foto: Alberto Andrich / WAS, marzo de 2013.
+- [ja-tem] destinations · es · aconcagua · corpo: Nieve y hielo en las laderas altas del Aconcagua. Foto: Alberto Andrich / WAS, marzo de 2013.
+- [ja-tem] destinations · es · aconcagua · corpo: Foto: Alberto Andrich / WAS, vuelo de marzo de 2013.
+- [ja-tem] destinations · es · aconcagua · corpo: Foto: Alberto Andrich / WAS, vuelo de marzo de 2013.
+- [ja-tem] destinations · es · aconcagua · corpo: Foto: Alberto Andrich / WAS, vuelo de marzo de 2013.
+- [ja-tem] destinations · es · aconcagua · corpo: Foto de apertura, foto de naturaleza y tres fotos de la galería: Alberto Andrich / WAS, vuelo en helicóptero en marzo de 2013. Demás fotos:
+- [ja-tem] destinations · fr · aconcagua · corpo: Le sommet de l’Aconcagua vu d’un hélicoptère de secours, à environ 7 000 mètres. Photo : Alberto Andrich / WAS, mars 2013.
+- [ja-tem] destinations · fr · aconcagua · corpo: Neige et glace sur les hauts versants de l’Aconcagua. Photo : Alberto Andrich / WAS, mars 2013.
+- [ja-tem] destinations · fr · aconcagua · corpo: Photo : Alberto Andrich / WAS, vol de mars 2013.
+- [ja-tem] destinations · fr · aconcagua · corpo: Photo : Alberto Andrich / WAS, vol de mars 2013.
+- [ja-tem] destinations · fr · aconcagua · corpo: Photo : Alberto Andrich / WAS, vol de mars 2013.
+- [ja-tem] destinations · fr · aconcagua · corpo: Photo d’ouverture, photo de la section Nature et trois photos de la galerie : Alberto Andrich / WAS, vol en hélicoptère en mars 2013. Autres photos : Wik
