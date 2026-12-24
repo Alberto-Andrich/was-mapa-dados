@@ -348,3 +348,15 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 25/12 depois das 10h: rodar avisos-abertura-2-dia26.json (Japão), relendo a fonte antes. 27/12: reler El Salvador. 30/12: Semeru, Piton de la Fournaise, Saqqara. Calendário em conferencia-seguranca/RELEITURA-ABERTURA-2026-12-24.md.
 - Instagram 27, 28 e 29/12 ENTREGUES a ele no chat. Faltam 30 e 31.
 - Teto de 20.000 arquivos: o Workers Paid está assinado desde 21/12 (teto 100.000 com Wrangler 4.34+); conferir o primeiro build que passar de 20.000.
+
+## 24/12 19h45 a 19h55 (chat 75), mensagens dele
+- SAQQARA: "gostei bastante". Sai com crédito "Revisado por Alberto Andrich". Onde o texto cita agência ou jornal (Associated Press etc.), pôr LINK para a reportagem deles (vale para todo Destaque daqui em diante).
+- REGRA NOVA: todo explorador citado em conteúdo novo, com trabalho e descobertas importantes, entra em Grandes Exploradores. Primeiro: Auguste Mariette.
+- 60 RESPONDIDA: assinatura recebida (branca, fundo transparente, 827x472). Funciona no certificado. NUNCA no repositório.
+- TRIBUNAL: em Histórias > Séries e com bloco na home. Home cheia no lançamento, com as séries que faltam.
+- FAZER ASSIM QUE POSSÍVEL: conferir se há seção ou página fora de todos os menus.
+- ORDEM: 501 destinos, depois 301 exploradores, depois 2 e 2.
+- IDIOMAS: expliquei que é diferencial; proposta de frase "Conteúdo próprio em 4 idiomas".
+- PÁGINA DE REVISÃO: mapa do site até o último nível, atualiza sozinha, ele marca "revisado por mim" ou o nome de outra pessoa; crédito "Pautado por / Redigido por IA / Revisado por".
+- "BUROCRACIA DE VIAGEM": quer nome melhor. Proposta: "Documentos de viagem". AGUARDA A ESCOLHA.
+- CONTA 2 B terminou (PROMPT-RETORNO-3.md): visto de Gizé, Portal das Comunidades, REPORTAGEM no e308, febre amarela 10 dias.
