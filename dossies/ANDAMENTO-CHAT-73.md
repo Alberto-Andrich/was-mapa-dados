@@ -99,3 +99,10 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - Recebido: ChatGPT lote 3 parte 1 (7 rotas do Pacífico); Gemini etapa 3 (8 itens). Prompts seguintes dados na tela.
 - Séries: dossies/series/LEIA-sobreviventes-e-misterios.md.
 - Conta 2: até e258. FALTA: processar o lote e238 em diante e comparar servico-listas.md com as listas no ar.
+
+## 22h55: lote 9 publicado no espelho
+- 25 guias (e238 a e262) gravados nas 4 línguas (100 gravações conferidas), atlas 1.0.32, alerta em vários países no Titicaca, Missões e Niágara. Duas publicações.
+- Amostra no espelho: Kyoto (PT, escuro), Titicaca (EN, claro), Lalibela (FR claro, ES escuro). Teaser segue no domínio público.
+- A conferir antes de 31/12: preços de Kyoto (parte A do lote 10), avisos de viagem de Lalibela, Bolívia, Göbekli Tepe e Abu Simbel.
+- Próximo prompt da Conta 2: ferramentas/destinos/conta2/PROMPT-7.md (lote 10: correções, 10 Sobreviventes, 9 aniversários, e263 a e287).
+- Falta: link do guia de Cusco no calendário (versão -2 dos eventos); atualizar o total de destinos no teaser.
