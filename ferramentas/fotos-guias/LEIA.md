@@ -10,6 +10,9 @@ Meta: de 3 fotos por destino para cima. 364 dos 499 guias só têm 1 foto.
 | `.github/workflows/fotos-guias-buscar.yml` | Roda quando algo em `consultas/` muda, ou à mão |
 | `resultados/lote-NN.json` | Título, autor, licença, tamanho, descrição, categorias, coordenada e distância até o guia. **Não apagar**: é de onde saem os créditos |
 | `tmp/lote-NN/<slug>-1.jpg` | Folhas com 12 miniaturas de 400 px, numeradas como o campo `n` do resultado. **Apagar depois da escolha** |
+| `APLICAR.md` | **Passo a passo para levar as escolhidas às páginas e ao mapa, e como desfazer** |
+| `gerar_fotos.py`, `aprovar.py`, `galeria.py`, `base.py` | Baixar e reduzir; aprovar depois de olhar; pôr a galeria no corpo dos guias; partes comuns |
+| `autores.json`, `fora.txt` | Nome certo do autor quando o do Commons vem com recado; fotos reprovadas (criar quando houver) |
 
 - `selo`: FP = Featured picture, QI = Quality image, VI = Valued image. `c45` = tamanho do recorte em pé 4:5.
 - Limite: 60 MB somando tudo o que está em `tmp/`. Apagar as folhas de um lote antes de rodar o seguinte.
