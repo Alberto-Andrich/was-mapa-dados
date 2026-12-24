@@ -2,7 +2,7 @@
 # Foto: "Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg", Luca Galuzzi (www.galuzzi.it), 2006, CC BY-SA 2.5, 2000 x 1333. O autor pede o crédito "Luca Galuzzi - www.galuzzi.it" junto da imagem.
 # Página do Commons lida pelo índice da busca (a abertura direta falhou). A imagem não foi vista: olhar antes de publicar e ajustar o alt.
 D={
-'slug':'mallory-irvine-everest-1924','id':'PENDENTE','selo':'aberto',
+'slug':'mallory-irvine-everest-1924','id':'6b2cefee92fabb0f07da7bd3','selo':'aberto',
 'nome':{'pt':'Mallory e Irvine chegaram ao cume?','en':'Did Mallory and Irvine Reach the Summit?','es':'¿Llegaron Mallory e Irvine a la cima?','fr':'Mallory et Irvine ont-ils atteint le sommet ?'},
 'onde':{'pt':'Everest, face norte (Tibete)','en':'Everest, north side (Tibet)','es':'Everest, cara norte (Tíbet)','fr':'Everest, versant nord (Tibet)'},
 'quando':{'pt':'8 de junho de 1924','en':'8 June 1924','es':'8 de junio de 1924','fr':'8 juin 1924'},
@@ -16,7 +16,7 @@ D={
 'en':'The body of 1999, the boot of 2024, the ice axe of 1933 and the missing camera: what each clue proves, and does not prove, about Everest 1924.',
 'es':'El cuerpo de 1999, la bota de 2024, el piolet de 1933 y la cámara que falta: qué prueba, y qué no prueba, cada pista del Everest de 1924.',
 'fr':'Le corps de 1999, la botte de 2024, le piolet de 1933 et l’appareil photo manquant : ce que chaque indice prouve, ou ne prouve pas.'},
-'foto':{'chave':'PENDENTE','arquivo':'Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg',
+'foto':{'chave':'Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006-54139977','arquivo':'Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg',
 'alt':{'pt':'A face norte do Everest vista do caminho para o acampamento-base, no vale de Rongbuk, no Tibete','en':'The north face of Everest seen from the path to base camp in the Rongbuk Valley, Tibet','es':'La cara norte del Everest vista desde el camino al campamento base, en el valle de Rongbuk, en el Tíbet','fr':'La face nord de l’Everest vue du chemin du camp de base, dans la vallée de Rongbuk, au Tibet'},
 'leg':{'pt':'A face norte do Everest, o lado da expedição de 1924. Foto: Luca Galuzzi, www.galuzzi.it, CC BY-SA 2.5, via','en':'The north face of Everest, the side the 1924 expedition climbed. Photo: Luca Galuzzi, www.galuzzi.it, CC BY-SA 2.5, via','es':'La cara norte del Everest, el lado de la expedición de 1924. Foto: Luca Galuzzi, www.galuzzi.it, CC BY-SA 2.5, vía','fr':'La face nord de l’Everest, le versant de l’expédition de 1924. Photo : Luca Galuzzi, www.galuzzi.it, CC BY-SA 2.5, via'}},
 'lead':{

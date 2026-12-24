@@ -3,7 +3,7 @@
 # Não usamos o retrato indicado pelo ChatGPT (btv1b9050682m): a página dele não apareceu em nenhuma busca, então autor e licença não foram conferidos.
 # Página do Commons lida pelo índice da busca (a abertura direta falhou). A imagem não foi vista: olhar antes de publicar e ajustar o alt.
 D={
-'slug':'paul-redfern-flight-to-brazil','id':'PENDENTE','selo':'aberto',
+'slug':'paul-redfern-flight-to-brazil','id':'6b2cefee92fabb0f07da7be7','selo':'aberto',
 'nome':{'pt':'Paul Redfern, o voo que não chegou ao Rio','en':'Paul Redfern, the Flight That Never Reached Rio','es':'Paul Redfern, el vuelo que no llegó a Río','fr':'Paul Redfern, le vol qui n’atteignit pas Rio'},
 'onde':{'pt':'Caribe e Venezuela','en':'Caribbean and Venezuela','es':'Caribe y Venezuela','fr':'Caraïbes et Venezuela'},
 'quando':{'pt':'Agosto de 1927','en':'August 1927','es':'Agosto de 1927','fr':'Août 1927'},
@@ -17,7 +17,7 @@ D={
 'en':'A note dropped to a ship, smoke over the Orinoco, the tale of a white man in a village: what is certain about Paul Redfern’s 1927 flight.',
 'es':'Una nota lanzada a un barco, humo sobre el Orinoco, el rumor del blanco en la aldea: qué hay de cierto en la desaparición de Paul Redfern.',
 'fr':'Un mot jeté à un navire, de la fumée sur l’Orénoque, la rumeur d’un Blanc au village : ce que l’on sait vraiment de Paul Redfern, 1927.'},
-'foto':{'chave':'PENDENTE','arquivo':'Auyantepui of Venezuela.JPG',
+'foto':{'chave':'Auyantepui_of_Venezuela-f8a9e6ff','arquivo':'Auyantepui of Venezuela.JPG',
 'alt':{'pt':'O Auyán-tepui, montanha do Parque Nacional Canaima, na Venezuela','en':'Auyán-tepui, a mountain in Canaima National Park, Venezuela','es':'El Auyán-tepui, montaña del Parque Nacional Canaima, en Venezuela','fr':'L’Auyán-tepui, montagne du parc national Canaima, au Venezuela'},
 'leg':{'pt':'O Auyán-tepui, na região para onde apontam os relatos venezuelanos. Foto de 2013: Acquiroz, CC BY-SA 3.0, via','en':'Auyán-tepui, in the region the Venezuelan reports point to. Photo from 2013: Acquiroz, CC BY-SA 3.0, via','es':'El Auyán-tepui, en la región a la que apuntan los relatos venezolanos. Foto de 2013: Acquiroz, CC BY-SA 3.0, vía','fr':'L’Auyán-tepui, dans la région vers laquelle pointent les récits vénézuéliens. Photo de 2013 : Acquiroz, CC BY-SA 3.0, via'}},
 'lead':{

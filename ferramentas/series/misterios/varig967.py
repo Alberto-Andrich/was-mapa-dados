@@ -2,7 +2,7 @@
 # Foto: "PP-VLU Boeing 707-323C.jpg", Keith Sowter (Flickr "Images taken by Keith"), Heathrow, 26/3/1978, CC BY-SA 2.0 (revista pelo FlickreviewR 2 em 11/7/2024), 2118 x 1465.
 # Página do Commons lida pelo índice da busca (a abertura direta falhou). A imagem não foi vista: olhar antes de publicar e ajustar o alt.
 D={
-'slug':'varig-flight-967','id':'PENDENTE','selo':'aberto',
+'slug':'varig-flight-967','id':'6b2cefee92fabb0f07da7bce','selo':'aberto',
 'nome':{'pt':'O voo Varig 967','en':'Varig Flight 967','es':'El vuelo Varig 967','fr':'Le vol Varig 967'},
 'onde':{'pt':'Oceano Pacífico','en':'Pacific Ocean','es':'Océano Pacífico','fr':'Océan Pacifique'},
 'quando':{'pt':'30 de janeiro de 1979','en':'30 January 1979','es':'30 de enero de 1979','fr':'30 janvier 1979'},
@@ -16,7 +16,7 @@ D={
 'en':'What is known, what is guessed and what has no proof in the loss of a Varig cargo jet with six crew and paintings by Manabu Mabe.',
 'es':'Qué se sabe, qué se supone y qué no tiene pruebas en la desaparición del carguero de Varig, con seis tripulantes y cuadros de Manabu Mabe.',
 'fr':'Ce que l’on sait, ce que l’on suppose et ce qui reste sans preuve : la disparition du cargo de la Varig et des tableaux de Manabu Mabe.'},
-'foto':{'chave':'PENDENTE','arquivo':'PP-VLU Boeing 707-323C.jpg',
+'foto':{'chave':'PP-VLU_Boeing_707-323C-6d14ae90','arquivo':'PP-VLU Boeing 707-323C.jpg',
 'alt':{'pt':'O Boeing 707 cargueiro da Varig de matrícula PP-VLU no aeroporto de Heathrow, em Londres, em março de 1978','en':'The Varig Boeing 707 freighter registered PP-VLU at Heathrow airport, London, in March 1978','es':'El Boeing 707 carguero de Varig con matrícula PP-VLU en el aeropuerto de Heathrow, en Londres, en marzo de 1978','fr':'Le Boeing 707 cargo de la Varig immatriculé PP-VLU à l’aéroport d’Heathrow, à Londres, en mars 1978'},
 'leg':{'pt':'O próprio PP-VLU em Londres, dez meses antes de sumir. Foto: Keith Sowter, CC BY-SA 2.0, via','en':'PP-VLU itself in London, ten months before it vanished. Photo: Keith Sowter, CC BY-SA 2.0, via','es':'El propio PP-VLU en Londres, diez meses antes de desaparecer. Foto: Keith Sowter, CC BY-SA 2.0, vía','fr':'Le PP-VLU lui-même à Londres, dix mois avant sa disparition. Photo : Keith Sowter, CC BY-SA 2.0, via'}},
 'lead':{

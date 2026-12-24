@@ -2,7 +2,7 @@
 # Foto: "Manuscrito 512 01.jpg", página 1 do manuscrito, autor desconhecido, Fundação Biblioteca Nacional, domínio público, 1358 x 2012 (vertical).
 # Página do Commons lida pelo índice da busca (a abertura direta falhou). A imagem não foi vista: olhar antes de publicar e ajustar o alt.
 D={
-'slug':'manuscript-512-lost-city','id':'PENDENTE','selo':'quase',
+'slug':'manuscript-512-lost-city','id':'6b2cefee92fabb0f07da7bd8','selo':'quase',
 'nome':{'pt':'O Manuscrito 512 e a cidade perdida da Bahia','en':'Manuscript 512 and the Lost City of Bahia','es':'El Manuscrito 512 y la ciudad perdida de Bahía','fr':'Le Manuscrit 512 et la cité perdue de Bahia'},
 'onde':{'pt':'Bahia, Brasil','en':'Bahia, Brazil','es':'Bahía, Brasil','fr':'Bahia, Brésil'},
 'quando':{'pt':'1753','en':'1753','es':'1753','fr':'1753'},
@@ -16,7 +16,7 @@ D={
 'en':'What Manuscript 512 says, who went looking for Bahia’s lost city, why historians call it a myth and what is still left to find out.',
 'es':'Qué dice el Manuscrito 512, quién buscó la ciudad perdida de Bahía, por qué los historiadores la llaman mito y qué falta por descubrir.',
 'fr':'Ce que dit le Manuscrit 512, qui chercha la cité perdue de Bahia, pourquoi les historiens parlent de mythe et ce qu’il reste à découvrir.'},
-'foto':{'chave':'PENDENTE','arquivo':'Manuscrito 512 01.jpg','w':1358,
+'foto':{'chave':'Manuscrito_512_01-c8c1ec66','arquivo':'Manuscrito 512 01.jpg','w':1358,
 'alt':{'pt':'A primeira página manuscrita do documento conhecido como Manuscrito 512','en':'The first handwritten page of the document known as Manuscript 512','es':'La primera página manuscrita del documento conocido como Manuscrito 512','fr':'La première page manuscrite du document connu comme le Manuscrit 512'},
 'leg':{'pt':'A primeira página do Manuscrito 512, da Biblioteca Nacional, no Rio de Janeiro. Autor desconhecido, domínio público, via','en':'The first page of Manuscript 512, held by the National Library in Rio de Janeiro. Author unknown, public domain, via','es':'La primera página del Manuscrito 512, de la Biblioteca Nacional, en Río de Janeiro. Autor desconocido, dominio público, vía','fr':'La première page du Manuscrit 512, conservé à la Bibliothèque nationale de Rio de Janeiro. Auteur inconnu, domaine public, via'}},
 'lead':{

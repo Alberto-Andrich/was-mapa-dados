@@ -2,7 +2,7 @@
 # Foto: "Carte postale-Oiseau blanc-1927.jpg", cartão-postal de 1927, autor desconhecido, domínio público (obra anônima, mais de 70 anos), 1200 x 761.
 # Página do Commons lida pelo índice da busca (a abertura direta falhou). A imagem não foi vista: olhar antes de publicar e ajustar o alt.
 D={
-'slug':'nungesser-coli-white-bird','id':'PENDENTE','selo':'disputa',
+'slug':'nungesser-coli-white-bird','id':'6b2cefee92fabb0f07da7be2','selo':'disputa',
 'nome':{'pt':'Nungesser, Coli e o Pássaro Branco','en':'Nungesser, Coli and the White Bird','es':'Nungesser, Coli y el Pájaro Blanco','fr':'Nungesser, Coli et l’Oiseau Blanc'},
 'onde':{'pt':'Atlântico Norte','en':'North Atlantic','es':'Atlántico Norte','fr':'Atlantique Nord'},
 'quando':{'pt':'8 de maio de 1927','en':'8 May 1927','es':'8 de mayo de 1927','fr':'8 mai 1927'},
@@ -16,7 +16,7 @@ D={
 'en':'Did they cross the Atlantic in 1927? The witnesses in Ireland and Newfoundland, the unclaimed wreckage and the searches that found nothing.',
 'es':'¿Cruzaron el Atlántico en 1927? Los testigos de Irlanda y Terranova, los restos sin identificar y las búsquedas que no hallaron nada.',
 'fr':'Ont-ils traversé l’Atlantique en 1927 ? Les témoins d’Irlande et de Terre-Neuve, les débris non identifiés et les recherches sans résultat.'},
-'foto':{'chave':'PENDENTE','arquivo':'Carte postale-Oiseau blanc-1927.jpg','w':1200,
+'foto':{'chave':'Carte_postale-Oiseau_blanc-1927-ac55634c','arquivo':'Carte postale-Oiseau blanc-1927.jpg','w':1200,
 'alt':{'pt':'Cartão-postal de 1927 com o biplano L’Oiseau Blanc e os retratos de Charles Nungesser, à esquerda, e François Coli, à direita','en':'A 1927 postcard of the biplane L’Oiseau Blanc with portraits of Charles Nungesser, left, and François Coli, right','es':'Tarjeta postal de 1927 con el biplano L’Oiseau Blanc y los retratos de Charles Nungesser, a la izquierda, y François Coli, a la derecha','fr':'Carte postale de 1927 montrant le biplan L’Oiseau Blanc et les portraits de Charles Nungesser, à gauche, et de François Coli, à droite'},
 'leg':{'pt':'L’Oiseau Blanc num cartão-postal de 1927. Autor desconhecido, domínio público, via','en':'L’Oiseau Blanc on a 1927 postcard. Author unknown, public domain, via','es':'L’Oiseau Blanc en una tarjeta postal de 1927. Autor desconocido, dominio público, vía','fr':'L’Oiseau Blanc sur une carte postale de 1927. Auteur inconnu, domaine public, via'}},
 'lead':{

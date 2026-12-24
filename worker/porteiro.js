@@ -59,6 +59,7 @@ export function teaser(req, lg, indexar, agora = Date.now()) {
 }
 
 // Páginas do portal: acrescenta o canonical (se faltar) e a medição com aviso de cookies. Se algo falhar, a página segue como veio.
+const VAZIO = { element(e) { if (!(e.getAttribute('content') || '').trim()) e.remove(); } };
 export function completa(r, url, ensaio) {
   if (typeof HTMLRewriter === 'undefined' || r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return r;
   try {
@@ -66,6 +67,7 @@ export function completa(r, url, ensaio) {
     const canon = 'https://' + OFICIAL + (url.pathname.replace(/\/+$/, '') || '/').replace(/[<>"]/g, encodeURIComponent);
     return new HTMLRewriter()
       .on('link[rel="canonical"]', { element() { tem = true; } })
+      .on('meta[property="og:image"]', VAZIO).on('meta[property="twitter:image"]', VAZIO) // 24/12/2026: o Webflow escreve uma etiqueta vazia antes da nossa, e a prévia podia sair sem foto
       .on('head', { element(e) { e.onEndTag(f => { if (!tem) f.before('<link rel="canonical" href="' + canon.replace(/&/g, '&amp;') + '">', { html: true }); f.before('<script defer src="' + MEDICAO + '"' + (ensaio ? ' data-ensaio' : '') + '></script>', { html: true }); }); } })
       .transform(r);
   } catch (e) { return r; }
