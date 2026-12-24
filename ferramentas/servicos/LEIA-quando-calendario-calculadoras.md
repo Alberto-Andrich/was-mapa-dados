@@ -7,3 +7,4 @@
 - CALCULADORAS: trilha = DNT (3,5 km/h; 15 min/100 m de subida; 30 min/400 m de descida; 1 h de parada a cada 5 h; crianças 1,5x e 2x) e Naismith como ritmo forte. Água = 0,5 a 1 L por hora (NOLS, NPS). Altitude = CDC/WMS (2.750 m, 500 m por noite, noite extra a cada 1.000 m). Sem remédio nem dose, de propósito.
 - Fotos: Dreamy Pixel (CC BY 4.0), Giles Laurent (CC BY-SA 4.0), Rokaso (CC BY-SA 4.0), Wikimedia Commons.
 - Desfazer: menu-3.50, outros-servicos-1.0.9 (backup-webflow/servicos-novos-2-2026-12-23) e as três páginas para rascunho.
+- 24/12/2026: calculadoras 1.0.1 preparada (leitura de números, 2 noites entre 2.450 e 2.750 m, água pela NIOSH, avisos). Ver dossies/conferencia-seguranca/APLICAR-SERVICOS.md.

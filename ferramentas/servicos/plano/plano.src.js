@@ -1,6 +1,6 @@
-/* Plano "Se eu não voltar" WAS 1.0.1 (23/12/2026, chat 73, pedido do Alberto 20h50). Página /trip-plan (e /en, /es, /fr).
+/* Plano "Se eu não voltar" WAS 1.0.2 (24/12/2026: = 1.0.1 + telefones-2.json, com a região de cada número do mar no Canadá; desfazer: 1.0.1). Página /trip-plan (e /en, /es, /fr).
    Tudo acontece no navegador: nada do que a pessoa escreve vai para a WAS nem para outro servidor. Só guarda no aparelho se ela marcar a caixa.
-   Dados: <base>/v1/plano/telefones-1.json (tirado de v1/emergencia/paises-2.json). Montar: ferramentas/servicos/monta.py. Desfazer: tirar a linha deste script do rodapé. */
+   Dados: <base>/v1/plano/telefones-2.json (tirado de v1/emergencia/paises-3.json). Montar: ferramentas/servicos/monta.py. Desfazer: tirar a linha deste script do rodapé. */
 (function () {
   'use strict';
   if (window.__wasPlano) return; window.__wasPlano = 1;
@@ -107,7 +107,7 @@
   function diz(a) { q('.sv-ok').textContent = T(a); }
   function telefones(k) {
     var p = PAIS && PAIS[k]; if (!p) return ''; var o = [], v = {};
-    [4, 5, 6, 7, 9, 8].forEach(function (i) { var n = p[i]; if (!n) return; n = [].concat(n).join(' / '); if (v[n] != null) { o[v[n]][0].push(T(TL[i]).toLowerCase()); return; } v[n] = o.length; o.push([[T(TL[i])], n]); });
+    [4, 5, 6, 7, 9, 8].forEach(function (i) { var n = p[i], ro = p[10] && p[10][i]; if (!n) return; n = [].concat(n).map(function (x, j) { return x + (ro && ro[j] ? ' (' + ro[j][L] + ')' : ''); }).join(' / '); if (v[n] != null) { o[v[n]][0].push(T(TL[i]).toLowerCase()); return; } v[n] = o.length; o.push([[T(TL[i])], n]); });
     return o.map(function (l) { return l[0].join(', ') + ': ' + l[1]; }).join('\n');
   }
   function iniciar() {
@@ -129,7 +129,7 @@
     if (navigator.share) q('[data-a="env"]').hidden = false;
     window.addEventListener('beforeprint', function () { folha(q('.pl-folha')); });
     mostra(); ld(T(TIT), T(DES), FO, DATA);
-    fetch((window.WAS_SERV_BASE || RAIZ) + 'v1/plano/telefones-1.json').then(function (r) { return r.json(); }).then(function (j) { PAIS = j.p; var s = q('#pl-pais'); Object.keys(PAIS).sort(function (a, b) { return PAIS[a][L].localeCompare(PAIS[b][L], LOC); }).forEach(function (k) { var o = document.createElement('option'); o.value = k; o.textContent = PAIS[k][L]; s.appendChild(o); }); if (V.pais) s.value = V.pais; mostra(); }).catch(function () { q('#pl-pais').closest('.pl-f').hidden = true; });
+    fetch((window.WAS_SERV_BASE || RAIZ) + 'v1/plano/telefones-2.json').then(function (r) { return r.json(); }).then(function (j) { PAIS = j.p; var s = q('#pl-pais'); Object.keys(PAIS).sort(function (a, b) { return PAIS[a][L].localeCompare(PAIS[b][L], LOC); }).forEach(function (k) { var o = document.createElement('option'); o.value = k; o.textContent = PAIS[k][L]; s.appendChild(o); }); if (V.pais) s.value = V.pais; mostra(); }).catch(function () { q('#pl-pais').closest('.pl-f').hidden = true; });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', iniciar); else iniciar();
 })();
