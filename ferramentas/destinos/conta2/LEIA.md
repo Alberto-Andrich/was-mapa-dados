@@ -193,3 +193,4 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e259 Samarcanda, Bukhara e Khiva, 23/12/2026 22h05: Conferido: trem rápido até Khiva desde 05/05/2026. As fontes divergem se ele já é diário. Sem confirmar: ingresso da Bibi Khanum.
 - e258 corrigido às 23/12/2026 22h07: saíram duas frases sem fonte (Pero da Covilhã e o fim da história). Se a Conta 1 já pegou o arquivo, pegar de novo.
 - e260 Taj Mahal, Agra, 23/12/2026 22h07: Sem confirmar: regra das 3 horas (a página oficial já não cita), limite diário em estudo, datas de lua cheia de abril de 2027 em diante. A casa de hóspedes está com andaimes.
+- e261 Xi'an e o Exército de Terracota, 23/12/2026 22h11: Conferido: isenção de visto até 31/12/2028. Sem confirmar no site oficial: venda 7 dias antes e teto de 65 mil por dia; trânsito de 240 horas em Xi'an vem de guia.
