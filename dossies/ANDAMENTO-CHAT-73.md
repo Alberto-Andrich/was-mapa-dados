@@ -107,7 +107,7 @@ Dica 307: bloco Code Embed do Webflow pode ser lido e gravado pela API: data_ele
 - Próximo prompt da Conta 2: ferramentas/destinos/conta2/PROMPT-7.md (lote 10: correções, 10 Sobreviventes, 9 aniversários, e263 a e287).
 - Falta: link do guia de Cusco no calendário (versão -2 dos eventos); atualizar o total de destinos no teaser.
 
-## 23h35: séries aprovadas (23h12) e ChatGPT lote 3 completo
+## 23h17: séries aprovadas (23h12) e ChatGPT lote 3 completo
 - Parte 3 conferida por amostra. Prompt do lote 4 (10 Mistérios) dado na tela: dossies/PROMPT-CHATGPT-LOTE4.md.
 - 13 dos 50 Sobreviventes já tinham página em /mishaps: ver dossies/series/LEIA-sobreviventes-e-misterios.md. PROMPT-7 da Conta 2 corrigido (Tromelin e Antônio Sena no lugar de Poon Lim e Callahan).
 - Coleções e modelos das duas séries criados no Webflow, vazios.
