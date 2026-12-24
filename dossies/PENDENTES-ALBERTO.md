@@ -367,3 +367,5 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 20h20: ROTAS entram no rodízio "2 e 2" (destinos, exploradores, rotas): grandes rotas migratórias de animais (andorinhas, falcões, baleias, raias-manta, mamíferos) = SIM; grandes migrações humanas = estudar e PROPOR a ele (já existe a saída da África?; Bering).
 - 20h21: assinatura no certificado (A4): 20% maior e um pouco para a direita. FEITO em faz.py.
 - MARIETTE escrito, falta segunda leitura. Lista de exploradores que faltam, por ordem: Wright, Laming-Emperaire, Duarte Pacheco, Hojeda, Ootah e companheiros, Wally Herbert, Plaisted, Goneim, Lauer, Odorico de Pordenone.
+- 20h35: SAQQARA pronto (ferramentas/destaque-saqqara/APLICAR.md), faltam fotos, coleção story-of-the-week e ids. MUDOU UM FATO depois da prévia: a AP atualizou, são três sarcófagos na câmara e OUTRO sob a rampa. Contado a ele no chat.
+- 20h30: PERGUNTADO de novo: SIM para publicar tudo e gravar Gizé (fila refeita com aviso do Reino Unido, visto e vacina)? NÃO gravar Gizé antes da resposta.
