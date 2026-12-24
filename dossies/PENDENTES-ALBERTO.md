@@ -240,3 +240,8 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - "Autorizo expressamente a você abrir todos os links que você precisa para fazer o seu trabalho e cumprir com as suas tarefas." Não perguntar na conversa antes de abrir página para pesquisa ou conferência.
 - Vale para abrir e ler. Não vale para enviar mensagem, pagar, apagar, mudar conta ou contornar site que recusa.
 - As janelas de permissão são do aplicativo e não obedecem a este texto: só ele responde a elas.
+
+## REGRA DOS ÍCONES (Alberto, 24/12/2026, 11h39)
+- Ícones dos grupos A e B aprovados. "Depois, se eu achar que tem que trocar algum, a gente troca."
+- TODA página ou conteúdo novo: conferir se o quadrado vermelho tem ícone. Se não tiver, criar. "Sempre tem que ter um ícone." Vale para as duas contas e entra em todo prompt.
+- Como: SVG em v1/icones-cabecalho/ e versão nova de icones-cabecalho-1.0.0.css com o data-wf-page da página.

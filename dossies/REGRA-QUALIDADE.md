@@ -10,3 +10,6 @@ Vale para as duas contas, para todo chat e entra em TODO prompt.
 
 ## Aviso no fim das páginas (Alberto, 24/12/2026, 10h24)
 Todo destino, lugar aonde a pessoa pode querer ir e atividade termina com o aviso "Antes de ir" (`ferramentas/aviso-aventura/TEXTO.md`, 4 línguas): toda aventura tem risco; a WAS é a porta de entrada; quem decide confirma com autoridades locais, guias e agências experientes. O aviso NÃO dispensa a página de estar certa: as regras acima continuam valendo.
+
+## Ícone sempre (Alberto, 24/12/2026, 11h39)
+Todo conteúdo novo tem ícone no quadrado vermelho do cabeçalho. Antes de dar por pronto, conferir; se não existir, criar (v1/icones-cabecalho/, ver dossies/ICONES-CABECALHO-2026-12-24.md).
