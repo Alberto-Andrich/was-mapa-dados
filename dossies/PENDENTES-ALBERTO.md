@@ -255,3 +255,7 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - v94 publicado às 13h02 com o sim dele; v95 (busca com um resultado por lugar; "Neste lugar também" no card; tutorial "mais de 10 mil lugares").
 - Densidade: "a solução de agrupar em círculos com numerais é boa... ficou elegante". Quer o mesmo para TODOS os pontos. Em preparo: v96. Por enquanto, não reduzir as camadas da abertura.
 - Desempenho: roda bem no iPhone 16 Pro Max dele. Ele vai tentar testar no celular de outra pessoa, com menos poder gráfico.
+
+## IDEIA: EXPLORADORES NO MAPA (Alberto, 24/12/2026, 13h39)
+- Ícone de pessoa na cidade natal de cada explorador, no Mapa da aventura; clique abre o card dele. Perguntou o que acho: resposta a favor, com cuidados (nascimento incerto dito no card; camada que liga e desliga; entra nos círculos). Aguarda o sim.
+- Ele autorizou? AINDA NÃO: esperar a resposta.
