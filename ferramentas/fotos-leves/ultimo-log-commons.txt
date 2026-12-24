@@ -1,39 +1,7 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 991 erros: 0
-lista: 328; faltam: 33
-ok Ada_Blackjack_and_Vic_on_Donaldson-98f65a81 (1090, 1857)
-ok Ada_Blackjack_with_her_son_Bennett__1923-45e1417e (1800, 2229)
-ok Arctic_Researches__And_Life_Amongst_the_Esquimaux__1865__fro-7647a45e (1920, 3100)
-ok Azemmour_muraille_medina-photo_Bertrand_SOUBEYRAND-c7586ada (1920, 1275)
-ok Bessie_Coleman_and_her_plane__1922_-e21ae4ce (1920, 1132)
-ok Bessie_Coleman__c1922-c4f998fd (1920, 2848)
-ok Cameron_-_A_travers_l_Afrique_1881_p8-26c55a68 (1439, 1398)
-ok Captain_William_Whitfield-9373f40d (1717, 2378)
-ok Churchill_Fort_Prince_of_Wales_1996-08-12-6b331d82 (1920, 1102)
+novas: 0 prontas: 1023 erros: 0
+lista: 328; faltam: 1
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Fort_Clatsop_replica_2007-37f7bdf5 (1600, 1200)
-ok Hans_Hendrik__the_Esquimaux__with_his_daughter-wife____and_s-44639d3b (1920, 1498)
-ok Hans_Hendrik_1883-2a0cb1d7 (1385, 1323)
-ok Hasekura_in_Rome-835933f6 (1280, 1851)
-ok HasekuraPrayer-5f350049 (1047, 1323)
-ok Isabella_L__Bird-d1293ab0 (1036, 1484)
-ok John_K__Hillers__Zuni_Pueblo__1879__NGA_136400-88132540 (1920, 1458)
-ok Kennedy___Jackey_memorials__1848_-7d6209d2 (1764, 2508)
-ok Kugluk-Bloody_Falls_Terriorial_Park-30a22a1 (1920, 1440)
-ok Le_Tour_du_monde-09-p348-ac7d32a6 (1851, 1182)
-ok Lewis_and_Clark_at_Three_Forks_by_Edgar_S__Paxson__1912-2927c719 (1115, 500)
-ok Manjiro_Nakahama_circa_1880__Millicent_Library_collection-8133d365 (1651, 2252)
-ok Manseriche_P1010440mod-da10b70e (1920, 1204)
-ok Mapa_do_rec_ncavo_baiano_elaborado_por_Theodoro_Fernandes_Sa-7add066c (1920, 1837)
-ok Maull___Fox_-_Fanny_Bullock_Workman-fa2a7f78 (1920, 2815)
-ok Native_Map_Seventeen_Rivers_beyond_Churchill_1719__1969_-adc54371 (1920, 2564)
-ok On_Silver_Throne_plateau_at_nearly_21_000_feet_LCCN93508278-760e39ef (1920, 2412)
-ok Pajinka_including_Utingu_photographed_by_Ian_Cochrane-8f8e48e (1920, 1440)
-ok Teodoro_Sampaio_visita_os_campo_petrol_feros_de_Lobato__BA_-e01d8fa4 (1920, 1145)
-ok The_Author_s_first_ride_in_Perak_LCCN93509597-a6a7572b (1920, 1524)
-ok Tintype_of_Ebierbing__Joe__and_Tookoolito__Hannah_-95626c81 (1235, 1030)
-ok Yn_s_Mex_a_2-eabe8dd5 (1032, 1343)
-ok York_Factory__Manitoba__2017_-e21a1368 (1920, 1078)
-novas: 32 prontas: 1023 erros: 1
+novas: 0 prontas: 1023 erros: 1
