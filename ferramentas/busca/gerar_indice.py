@@ -57,15 +57,17 @@ def ler(path, lg):
     t = re.search(r'<title>(.*?)</title>', s, re.S)
     t = txt(t.group(1)) if t else ''
     t = re.sub(r'\s*\|\s*WAS\s*$', '', t)
-    h1 = re.search(r'<h1[^>]*>(.*?)</h1>', s, re.S)
-    k = re.search(r'class=["\']dw-kicker["\'][^>]*>(.*?)</div>', s, re.S)
+    # 24/12/2026: sem os scripts, para não ler moldes de código ("'+esc(n)+'") como se fossem o título da página
+    limpo = re.sub(r'<script\b.*?</script>', ' ', s, flags=re.S | re.I)
+    h1 = re.search(r'<h1[^>]*>(.*?)</h1>', limpo, re.S)
+    k = re.search(r'class=["\']dw-kicker["\'][^>]*>(.*?)</div>', limpo, re.S)
     d = meta(s, 'description'); i = meta(s, 'og:image', True); fb = []
     body = s[s.find('<body'):]
     # página toda, na ordem; logo, ícones e bandeiras do menu são pulados pelo filtro abaixo
     # (não começar depois do h1: nas páginas de autor a foto da pessoa vem antes e depois vêm fotos de OUTROS autores)
     partes = [body]
     if not d:  # reserva: 1º parágrafo de texto do corpo
-        for corpo in partes:
+        for corpo in [limpo[limpo.find('<body'):]]:
             for m in re.finditer(r'<p[^>]*>(.*?)</p>', corpo, re.S):
                 x = txt(m.group(1))
                 if len(x) >= 60 and 'cookie' not in x.lower():
@@ -92,6 +94,11 @@ def main():
     fora = set()
     if ANT:
         a = json.load(open(ANT))
+        for e in a.get('itens', []):  # limpa restos de código já guardados, sem reler as páginas
+            for r in e.get('l', {}).values():
+                if r:
+                    for n in range(1, len(r)):
+                        if "'+" in str(r[n]): r[n] = ''
         fora = set(a.get('fora', []))
         ANTI.update({e['p']: e.get('i') or '' for e in a.get('itens', [])})
         ANTIGO.update({e['p']: e for e in a.get('itens', [])})
