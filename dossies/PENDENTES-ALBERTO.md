@@ -336,3 +336,5 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - LIVRO "O povo de Luzia": já existia desde 7/12; texto novo e ligação com o caso Brasil gravados no CMS, sem publicar.
 - SAQQARA: a Conta 2 B devolveu às 18h56 com tudo o que foi pedido. Licenças das 3 fotos conferidas no Commons (CC0, CC BY-SA 4.0, CC BY-SA 4.0). AGUARDA o sim dele para montar e publicar. Reler em 28 e 30/12.
 - Contagem do domínio oficial lida às 19h13: 07 dias 01 h 45 min, certa (inglês).
+- 19h30: BUROCRACIA 213 pronta e enviada ao GitHub (1.0.23), segunda leitura feita; falta trocar o rodapé (ferramentas/burocracia/APLICAR-213.md) e publicar. FOTOS lote 1: ferramentas prontas (ferramentas/fotos-guias/APLICAR.md), geração rodando no GitHub; depois olhar as folhas, aprovar e gravar primeiro só petra.
+- ATENÇÃO, Cloudflare: cerca de 19.390 arquivos publicáveis; o teto de 20.000 vale no plano grátis (pago: 100.000, com Wrangler 4.34 ou mais novo). Conferir antes do lote 2.
