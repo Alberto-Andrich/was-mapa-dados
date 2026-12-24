@@ -37,3 +37,7 @@ Amostra: Parque Nacional Suíço, Grand Canyon, Hekla, Victoria Falls e os 9 nov
 | 24/12 06h26 | 24/12 parcial: 44,89 MB | 264,69 GB (529%) | 23/12 fechou em 2,2 GB (Alberto). Na mesma hora de 22/12 o parcial era 374,68 MB: cerca de 8 vezes menos. Primeira manhã depois da correção do robô da busca (23/12 20h35). Falta ver um dia com publicações: print à noite |
 
 Conta de 23/12: uma leitura completa da busca pesa cerca de 230 a 250 MB (medido em 26 páginas de 13 tipos). Foram 6 rodadas completas no dia: cerca de 1,4 a 1,5 GB, ou perto de 85% dos 1,67 GB do painel. Estimativa.
+
+### 24/12/2026, 8h20 (chat 74)
+- Busca: 158 fichas de /staff tinham pedaço de código (`'+esc(n)+'`) no lugar do nome, em 636 registros. O gerador do índice (`ferramentas/busca/gerar_indice.py`) agora ignora os scripts e limpa os restos sem reler as páginas (sem gasto no Webflow).
+- Descrições com número velho corrigidas (vão ao ar na próxima publicação): /world/routes-and-trails (pt, "mais de 130" para "cerca de 300"; são 301) e /world/historic-expeditions (4 línguas, sem número). Desfazer: textos antigos em v1/busca/indice.json do commit bb387270.
