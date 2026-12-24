@@ -294,3 +294,4 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 ## REGRA: FOTOS DOS DESTINOS (Alberto, 24/12/2026, 16h55)
 - Mínimo de 3 fotos por destino no carrossel (duas inteiras e meia). "Não podemos nos esquecer da qualidade dessas fotografias. Isso é muito importante."
 - Medido: 135 guias com 7 ou mais fotos; 364 só com 1 (faltam 728). Lotes de 60, começando pelos mais procurados; foto fraca não entra; carrossel só no guia que tiver 3.
+- 17h04: ele AUTORIZOU começar as pesquisas da série. Nome em estudo: "Quem tem razão?" sozinho ele acha fraco; sugeriu "Fato ou mito, quem tem razão?"; respondi com sinceridade que não (batido, binário). Nova sugestão: "O Tribunal da História" (subtítulo "Quem tem razão?"); outras: "Duelos da História", "Versões da História". AGUARDA A ESCOLHA DO NOME.
