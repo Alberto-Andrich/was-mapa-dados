@@ -5,6 +5,7 @@ const W = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/', O = 'https://
 let head = fs.readFileSync(`ferramentas/teaser/head-${V}.html`, 'utf8').replace(/<meta name="robots"[^>]*>\s*/, '');
 const corpo = fs.readFileSync(`ferramentas/teaser/footer-${V}.html`, 'utf8');
 const js = fs.readFileSync(`v1/teaser/teaser-${V}.js`, 'utf8');
+if ((js.match(/\bALVO\s*=[^=]/g) || []).length !== 1) throw new Error('ALVO (data da abertura) definido mais de uma vez: a contagem viraria NaN');
 const i = js.indexOf('var T={') + 6; let n = 0, k = i, q = '';
 for (; k < js.length; k++) { const c = js[k]; if (q) { if (c === '\\') k++; else if (c === q) q = ''; continue; } if (c === '"' || c === "'") q = c; else if (c === '{') n++; else if (c === '}' && !--n) break; }
 const T = new Function('return ' + js.slice(i, k + 1))();
