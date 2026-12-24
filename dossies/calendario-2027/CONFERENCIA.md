@@ -21,3 +21,11 @@ Só publicar o que estiver "conferido" aqui.
 - CORRIGIR: Voyager 2 passou por 2 gigantes gasosos e 2 gelados (Urano e Netuno), não "quatro gasosos". Fossett: volta completa em 2/7/2002, pouso depois (conferir dia e hora local). Pasaban: não escrever "primeira mulher nos 14" sem citar a disputa com Oh Eun-sun; data do Cho Oyu em dúvida.
 - Saavedra 31/10/1527: só Wikipédia; procurar fonte de arquivo.
 - Pedido "continue" com pistas enviado ao Alberto às 22h1x (Stanley em Boma, Naomi James, Ruth Elder, Zhoukoudian, Langsdorff, celacanto, Kiritimati, Scott).
+
+## Etapa 3, continuação (22h15): o Gemini não pesquisou; conferi as datas
+- CONFERIDO: Naomi James sai de Dartmouth em 9/9/1977 (NZ Herald, BFI, jornal Press de 9/6/1978). Não escrever "primeira mulher a dar a volta sozinha": Krystyna Chojnowska-Liskiewicz terminou em 21/4/1978, pelo Panamá. Naomi foi a primeira pelo Cabo Horn.
+- Uma fonte só (Wikipédia), falta a segunda: Stanley em Boma 9/8/1877 (saíram 228, chegaram 114); dente de Zhoukoudian 16/10/1927; Kiritimati 24/12/1777; Discovery 30/12/1902, 82°17'S; Saavedra 31/10/1527; Pasaban no Cho Oyu 5/10/2002.
+- ERRO do Gemini: Sidi Mubarak Bombay não estava nessa viagem de Stanley; cruzou a África com Cameron a partir de 1873. Procurar os nomes certos (Uledi, Safeni).
+- Fossett: volta em 2/7 ou 3/7/2002 conforme o fuso; pouso depois, em Queensland. Falta a hora oficial (FAI).
+- Pasaban x Oh Eun-sun: a federação coreana não reconheceu o Kangchenjunga de Oh (8/2010). Escrever "reconhecida como a primeira, depois da disputa com Oh Eun-sun".
+- Sem dia confirmado: Langsdorff (saída de Cuiabá, dez/1827), Ruth Elder (out/1927), celacanto das Comores (dez/1952; pescador Ahmed Houssein).
