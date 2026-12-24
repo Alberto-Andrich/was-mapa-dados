@@ -182,3 +182,4 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e248 Pompeia, 23/12/2026 21h23: Conferido: bilhete único de 26 euros a partir de 01/01/2027. Sem confirmar: quantos dias antes abre a venda.
 - e249 Coliseu e Roma antiga, 23/12/2026 21h24: Conferido: estudo de Warwick de 30/11/2026. Sem confirmar: aumento do ingresso em março de 2027 (só imprensa) e data do piso novo da arena.
 - e250 Alhambra de Granada, 23/12/2026 21h25: Rever antes de publicar: Torre de la Vela fechada desde os terremotos de agosto de 2026. Sem confirmar: tarifa de 2027 e antecedência exata da venda.
+- e251 Mont-Saint-Michel, 23/12/2026 21h25: Conferido: decreto de 13/12/2026 passa a abadia ao estabelecimento público do Monte. Sem confirmar: preço da abadia em 2027 e livreto oficial das marés de 2027.
