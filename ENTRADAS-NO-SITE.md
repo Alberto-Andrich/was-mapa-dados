@@ -7,6 +7,26 @@ Registro permanente de tudo o que entra no portal: páginas novas e itens novos 
 **Widget de atualizações (19/12/2026):** cada linha daqui vira um item de `atualizacoes/atualizacoes.json`, lido pelo widget "Atualizações WAS" no iPhone do Alberto (workflow "Registro de atualizações", sozinho a cada push deste arquivo). Para sair bem no widget: comece a linha com `- DD/MM HHhMM · Seção · `, ponha logo depois uma frase curta e clara sobre o que mudou, diga "espelho publicado" quando publicar e inclua o endereço da página (/explorers/slug).
 
 **Fontes deste primeiro levantamento (13/12/2026):**
+- 24/12 · Livros · Longitude · /indicacoes-de-literatura/longitude · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · In the Heart of the Sea · /indicacoes-de-literatura/in-the-heart-of-the-sea · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · 438 Days · /indicacoes-de-literatura/438-days · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · The Wager · /indicacoes-de-literatura/the-wager · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · We, the Navigators · /indicacoes-de-literatura/we-the-navigators · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · In the Kingdom of Ice · /indicacoes-de-literatura/in-the-kingdom-of-ice · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · The Lost Men · /indicacoes-de-literatura/the-lost-men · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · L’Africain du Groenland · /indicacoes-de-literatura/lafricain-du-groenland · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · Into the Silence · /indicacoes-de-literatura/into-the-silence · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · The Climb · /indicacoes-de-literatura/the-climb · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · Mountains of the Mind · /indicacoes-de-literatura/mountains-of-the-mind · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · The Living Mountain · /indicacoes-de-literatura/the-living-mountain · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · Annapurna: A Woman’s Place · /indicacoes-de-literatura/annapurna-a-womans-place · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · Diários índios · /indicacoes-de-literatura/diarios-indios · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · O povo brasileiro · /indicacoes-de-literatura/o-povo-brasileiro · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · História dos índios no Brasil · /indicacoes-de-literatura/historia-dos-indios-no-brasil · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · A vida não é útil · /indicacoes-de-literatura/a-vida-nao-e-util · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · Futuro ancestral · /indicacoes-de-literatura/futuro-ancestral · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · Banzeiro òkòtó · /indicacoes-de-literatura/banzeiro-okoto · alimenta: livros, assuntos, exploradores citados
+- 24/12 · Livros · The Last Days of the Incas · /indicacoes-de-literatura/the-last-days-of-the-incas · alimenta: livros, assuntos, exploradores citados
 - 13/12/2026 · Grandes exploradores (Heróis Invisíveis) · Matteo Ricci · /explorers/matteo-ricci (item 6b1eecb5c386f50ff5411609) · alimenta: linha do tempo (mapa de 1602, Euclides 1607), Neste dia (6/10 e 11/5), reportagem continentes
 - 13/12/2026 · Heróis Invisíveis · Lady Jane Franklin · /explorers/jane-franklin · alimenta: linha do tempo (1859 bilhete de Victory Point; 1860 medalha RGS), Neste dia (4/12 nascimento, 18/7 morte), ligação com John Franklin e a Descoberta hms-terror-mast; John Rae e McClintock sem perfil
 - 13/12 · Grandes exploradores (Heróis Invisíveis) · Colin Archer · /explorers/colin-archer · alimenta: linha do tempo (Fram lançado 26/10/1892; RS 1 1893), neste dia (22/7 nasc., 8/2 morte, 26/10 Fram), links Nansen/Amundsen/Johansen
