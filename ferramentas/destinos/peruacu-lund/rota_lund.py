@@ -1,4 +1,4 @@
-# Rota Lund e Lagoa Santa (Minas Gerais), 24/12/2026. Fontes, dúvidas e o que não foi visto: FONTES.md. A FOTO NÃO FOI VISTA: conferir alt e cap antes de gravar.
+# Rota Lund e Lagoa Santa (Minas Gerais), 24/12/2026. Fontes, dúvidas e o que não foi visto: FONTES.md. Fotos vistas em miniatura de 500 px em 24/12/2026.
 from comum import *
 LU, BK = 'Peter Wilhelm Lund', 'O povo de Luzia'
 def _x(peru): return [(LU, '/explorers/peter-wilhelm-lund'), (BK, '/indicacoes-de-literatura/o-povo-de-luzia'), (peru, '/destinations/peruacu-caves')]
@@ -51,6 +51,19 @@ SRC = [
 ] + COMUNS
 def _src(lg): return [(u, t[lg]) for u, t in SRC]
 
+# Galeria: arquivo do Commons, autor, licença, medidas do original, foco (x%, y%), alt e legenda nas 4 línguas. O gerar.py põe antes de Fontes e créditos.
+D['galeria'] = [
+ dict(arquivo='Galeria das Estalactites de Pontas Quebradas.jpg', autor='Gruta Rei do Mato', lic='CC BY-SA 4.0', w=3264, h=2448, foco=(50, 45),
+  alt=s4('Estalactites claras refletidas na água, entre duas passarelas com corrimão', 'Pale stalactites reflected in water, between two walkways with handrails', 'Estalactitas claras reflejadas en el agua, entre dos pasarelas con barandilla', 'Stalactites claires reflétées dans l’eau, entre deux passerelles à rambarde'),
+  cap=s4('Galeria das Estalactites de Pontas Quebradas, na Gruta Rei do Mato. A água da chuva se junta ali e forma um pequeno lago.', 'The Galeria das Estalactites de Pontas Quebradas (gallery of broken-tipped stalactites), in Gruta Rei do Mato. Rainwater gathers there and forms a small pool.', 'La Galeria das Estalactites de Pontas Quebradas (galería de las estalactitas de puntas rotas), en la Gruta Rei do Mato. El agua de lluvia se junta allí y forma un pequeño lago.', 'La Galeria das Estalactites de Pontas Quebradas (galerie des stalactites aux pointes brisées), dans la Gruta Rei do Mato. L’eau de pluie s’y accumule et forme un petit lac.')),
+ dict(arquivo='Parque Estadual do Sumidouro Mayra Carvalho Marques (02).jpg', autor='Mayra L. Carvalho Marques', lic='CC BY-SA 4.0', w=5184, h=3456, foco=(50, 50),
+  alt=s4('Boca de uma gruta vista de dentro, com cipós e árvores verdes do lado de fora', 'Mouth of a cave seen from inside, with vines and green trees outside', 'Boca de una cueva vista desde dentro, con lianas y árboles verdes afuera', 'Entrée d’une grotte vue de l’intérieur, avec des lianes et des arbres verts au dehors'),
+  cap=s4('A mata vista de dentro de uma gruta, no Parque Estadual do Sumidouro.', 'The forest seen from inside a cave, in Sumidouro State Park.', 'El bosque visto desde dentro de una cueva, en el Parque Estatal del Sumidouro.', 'La forêt vue de l’intérieur d’une grotte, au parc d’État du Sumidouro.')),
+ dict(arquivo='2007 11 nov Gruta de Maquiné Cordisburgo 001.jpg', autor='Thiago Tiganá', lic='CC BY-SA 3.0', w=3072, h=2048, foco=(45, 45),
+  alt=s4('Salão escuro com estalactites iluminadas de verde e um bloco de pedra na frente', 'Dark chamber with stalactites lit in green and a block of rock in front', 'Sala oscura con estalactitas iluminadas de verde y un bloque de piedra delante', 'Salle sombre aux stalactites éclairées en vert, avec un bloc de pierre au premier plan'),
+  cap=s4('Salão da Gruta de Maquiné, em Cordisburgo, em 2007. O verde vem da iluminação.', 'A chamber of Gruta de Maquiné, in Cordisburgo, in 2007. The green comes from the lighting.', 'Una sala de la Gruta de Maquiné, en Cordisburgo, en 2007. El verde viene de la iluminación.', 'Une salle de la Gruta de Maquiné, à Cordisburgo, en 2007. Le vert vient de l’éclairage.')),
+]
+
 D['pt'] = dict(
  name='Rota Lund e Lagoa Santa — as grutas de Minas e a terra de Luzia',
  headline='Rota Lund: três grutas perto de Belo Horizonte, os ossos de Lagoa Santa e o lugar de Luzia',
@@ -60,8 +73,8 @@ D['pt'] = dict(
  seo_d='Guia da Rota Lund: ingressos, idade mínima e horários da Lapinha, Rei do Mato e Maquiné, Parque do Sumidouro, Lagoa Santa e o abrigo de Luzia.',
  cats='Cavernas, Arqueologia, História, Rotas históricas',
  lead='O guia pede para olhar para cima. A luz sobe pela parede e a pedra parece pano dobrado. Alguém pergunta quanto tempo leva para crescer um centímetro, e o grupo fica quieto. Há quase duzentos anos, um dinamarquês entrou em grutas como esta atrás de ossos.',
- alt='Formações de pedra dentro da Gruta da Lapinha, no Parque Estadual do Sumidouro, em Minas Gerais',
- cap='Paredes da Gruta da Lapinha, no Parque Estadual do Sumidouro.',
+ alt='Coluna de pedra clara entre paredes de rocha em camadas, em tons de creme e marrom-avermelhado, na Gruta da Lapinha',
+ cap='A rocha em camadas da Gruta da Lapinha, no Parque Estadual do Sumidouro.',
  intro=['Você visita as três grutas por conta própria, mas dentro delas vai sempre com guia do lugar, em grupo de até 20 pessoas. No primeiro dia, faça Lagoa Santa: Gruta da Lapinha, Museu Peter Lund e uma trilha do Parque do Sumidouro. No segundo, siga pela BR-040 até a Rei do Mato, em Sete Lagoas, e a Maquiné, em Cordisburgo. Compre pela internet com 48 horas de antecedência.',
         'E Luzia? O crânio saiu da Lapa Vermelha IV, em Pedro Leopoldo. Não vá até lá: o sítio é frágil, fica em terra particular e só recebe pesquisadores, sempre com o Instituto Estadual de Florestas, o IEF. Para conhecer essa história, há o Museu Peter Lund, na Lapinha, e o museu da PUC Minas, em Belo Horizonte, que mostra uma reconstituição do rosto dela.'],
  facts=[('Onde', 'Lagoa Santa, Sete Lagoas e Cordisburgo, ao norte de Belo Horizonte'), ('Ingresso', 'R$ 30 ou R$ 25 por gruta, conforme a fonte; confirme'), ('Idade mínima', '4 anos na Lapinha e na Maquiné, 6 na Rei do Mato; o IEF não recomenda a Lapinha antes dos 5'),
@@ -103,8 +116,8 @@ D['en'] = dict(
  seo_d='Lund Route guide: tickets, minimum age and hours for Lapinha, Rei do Mato and Maquiné caves, Sumidouro park, Lagoa Santa and the shelter of Luzia.',
  cats='Caves, Archaeology, History, Historic routes',
  lead='The guide asks you to look up. Light climbs the wall and the stone looks like folded cloth. Someone asks how long it takes to grow a centimetre, and the group goes quiet. Almost two hundred years ago, a Dane entered caves like this one looking for bones.',
- alt='Rock formations inside Gruta da Lapinha, in Sumidouro State Park, Minas Gerais',
- cap='Walls of Gruta da Lapinha, in Sumidouro State Park.',
+ alt='Pale stone column between layered rock walls in cream and reddish brown, in Gruta da Lapinha',
+ cap='The layered rock of Gruta da Lapinha, in Sumidouro State Park.',
  intro=['You visit the three caves on your own, but inside them you always go with a site guide, in groups of up to 20 people. On the first day, do Lagoa Santa: Gruta da Lapinha, the Peter Lund Museum and a trail in Sumidouro park. On the second, take the BR-040 to Rei do Mato, in Sete Lagoas, and Maquiné, in Cordisburgo. Buy online 48 hours ahead.',
         'And Luzia? The skull came from Lapa Vermelha IV, in Pedro Leopoldo. Do not go there: the site is fragile, lies on private land and only receives researchers, always with the state forest institute, IEF. To learn the story, there is the Peter Lund Museum, at Lapinha, and the PUC Minas museum, in Belo Horizonte, which shows a reconstruction of her face.'],
  facts=[('Where', 'Lagoa Santa, Sete Lagoas and Cordisburgo, north of Belo Horizonte'), ('Ticket', 'R$30 or R$25 per cave, depending on the source; check'), ('Minimum age', '4 at Lapinha and Maquiné, 6 at Rei do Mato; IEF does not recommend Lapinha under 5'),
@@ -146,8 +159,8 @@ D['es'] = dict(
  seo_d='Guía de la Ruta Lund: entradas, edad mínima y horarios de Lapinha, Rei do Mato y Maquiné, Parque del Sumidouro, Lagoa Santa y el abrigo de Luzia.',
  cats='Cuevas, Arqueología, Historia, Rutas históricas',
  lead='El guía pide mirar hacia arriba. La luz sube por la pared y la piedra parece tela doblada. Alguien pregunta cuánto tarda en crecer un centímetro, y el grupo se queda callado. Hace casi doscientos años, un danés entró en grutas como esta en busca de huesos.',
- alt='Formaciones de piedra dentro de la Gruta da Lapinha, en el Parque Estatal del Sumidouro, en Minas Gerais',
- cap='Paredes de la Gruta da Lapinha, en el Parque Estatal del Sumidouro.',
+ alt='Columna de piedra clara entre paredes de roca en capas, en tonos crema y marrón rojizo, en la Gruta da Lapinha',
+ cap='La roca en capas de la Gruta da Lapinha, en el Parque Estatal del Sumidouro.',
  intro=['Visitas las tres grutas por tu cuenta, pero dentro vas siempre con guía del lugar, en grupos de hasta 20 personas. El primer día, haz Lagoa Santa: Gruta da Lapinha, Museo Peter Lund y un sendero del Parque del Sumidouro. El segundo, sigue por la BR-040 hasta la Rei do Mato, en Sete Lagoas, y la Maquiné, en Cordisburgo. Compra por internet con 48 horas de antelación.',
         '¿Y Luzia? El cráneo salió de la Lapa Vermelha IV, en Pedro Leopoldo. No vayas hasta allí: el sitio es frágil, está en terreno privado y solo recibe investigadores, siempre con el instituto estatal de bosques, el IEF. Para conocer esa historia están el Museo Peter Lund, en la Lapinha, y el museo de la PUC Minas, en Belo Horizonte, que muestra una reconstrucción de su rostro.'],
  facts=[('Dónde', 'Lagoa Santa, Sete Lagoas y Cordisburgo, al norte de Belo Horizonte'), ('Entrada', 'R$ 30 o R$ 25 por gruta, según la fuente; confirma'), ('Edad mínima', '4 años en Lapinha y Maquiné, 6 en Rei do Mato; el IEF no recomienda la Lapinha antes de los 5'),
@@ -189,8 +202,8 @@ D['fr'] = dict(
  seo_d='Guide de la Route Lund : billets, âge minimum et horaires de Lapinha, Rei do Mato et Maquiné, parc du Sumidouro, Lagoa Santa et l’abri de Luzia.',
  cats='Grottes, Archéologie, Histoire, Routes historiques',
  lead='Le guide demande de lever les yeux. La lumière monte le long de la paroi et la pierre ressemble à un tissu plié. Quelqu’un demande combien de temps il faut pour gagner un centimètre, et le groupe se tait. Il y a presque deux cents ans, un Danois est entré dans des grottes comme celle-ci à la recherche d’ossements.',
- alt='Concrétions dans la Gruta da Lapinha, au parc d’État du Sumidouro, dans le Minas Gerais',
- cap='Parois de la Gruta da Lapinha, au parc d’État du Sumidouro.',
+ alt='Colonne de pierre claire entre des parois rocheuses en couches, crème et brun-rouge, dans la Gruta da Lapinha',
+ cap='La roche en couches de la Gruta da Lapinha, au parc d’État du Sumidouro.',
  intro=['Vous visitez les trois grottes par vos propres moyens, mais à l’intérieur vous êtes toujours avec un guide du site, en groupe de 20 personnes au plus. Le premier jour, faites Lagoa Santa : Gruta da Lapinha, musée Peter Lund et un sentier du parc du Sumidouro. Le deuxième, prenez la BR-040 jusqu’à Rei do Mato, à Sete Lagoas, et Maquiné, à Cordisburgo. Achetez en ligne 48 heures à l’avance.',
         'Et Luzia ? Le crâne vient de Lapa Vermelha IV, à Pedro Leopoldo. N’y allez pas : le site est fragile, se trouve sur un terrain privé et ne reçoit que des chercheurs, toujours avec l’institut des forêts de l’État, l’IEF. Pour connaître cette histoire, il y a le musée Peter Lund, à Lapinha, et le musée de la PUC Minas, à Belo Horizonte, qui montre une reconstitution de son visage.'],
  facts=[('Où', 'Lagoa Santa, Sete Lagoas et Cordisburgo, au nord de Belo Horizonte'), ('Billet', '30 ou 25 R$ par grotte, selon la source ; vérifiez'), ('Âge minimum', '4 ans à Lapinha et Maquiné, 6 à Rei do Mato ; l’IEF déconseille Lapinha avant 5 ans'),

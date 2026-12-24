@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Revisão do portal WAS</title>
+<meta name="claude:search" content="Mapa completo do portal da World Adventure Society, menu por menu, até a última página. Cada página pode ser marcada como revisada, com o nome de quem revisou e de quem deu a pauta. Tem busca, filtros e contagem do que falta. Lista de controle, checklist editorial, sitemap de revisão.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Lato:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0f16);--ink:light-dark(#14181f,#eef1f5);--mut:light-dark(#59616c,#a3adba);--lin:light-dark(#d9dce1,#2a323e);--sup:light-dark(#f3f1ec,#141a24);--red:#b80000;--ok:light-dark(#0b6b3a,#5fd39a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Lato,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.n,button,summary{font-family:Montserrat,system-ui,sans-serif}
+a{color:inherit}button,input,select{font-size:16px;color:inherit}
+:focus-visible{outline:3px solid #e0483f;outline-offset:2px}
+.w{max-width:1100px;margin:auto;padding-inline:16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{background:var(--red);color:#fff;padding-block:28px 24px}
+.top h1{margin:0;font-size:clamp(28px,6vw,44px);line-height:1.05;font-weight:800}
+.top p{margin:8px 0 0;max-width:62ch}
+.num{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-top:20px}
+.num .n{font-size:clamp(44px,12vw,84px);line-height:1;font-weight:800}
+.bar{height:12px;background:#0004;margin-top:12px}.bar i{display:block;height:100%;width:0;background:#fff}
+#av{margin:14px 0 0;font-weight:700}
+</style>
+<header class="top"><div class="w">
+<h1>Revisão do portal</h1>
+<p>Todas as páginas do site, menu por menu. Marque as que você leu e aprovou. A marcação fica salva e vira o crédito de revisão da página.</p>
+<div class="num"><span class="n" id="feitas">0</span><span id="de">carregando a lista</span></div>
+<div class="bar"><i id="barra"></i></div>
+<p id="av" role="status"></p>
+</div></header>
+<style>
+.ctl{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--lin);padding-block:12px}
+.ctl .g{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:10px}
+.ctl label{font-size:14px;color:var(--mut)}
+.ctl input,.ctl select,.ed input{width:100%;height:46px;padding:0 12px;border:1px solid var(--mut);border-radius:4px;background:var(--bg)}
+@media(max-width:640px){.ctl .g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ctl .g>:first-child{grid-column:1/-1}.ctl{position:static}}
+</style>
+<div class="ctl"><div class="w g">
+<label>Procurar<input id="busca" type="search" placeholder="Nome da página" autocomplete="off"></label>
+<label>Mostrar<select id="filtro"><option value="todas">Todas</option><option value="falta">Falta revisar</option><option value="feita">Já revisadas</option></select></label>
+<label>Quem revisa<input id="quem" value="Alberto Andrich" list="nomes" autocomplete="off"></label>
+</div></div>
+<datalist id="nomes"></datalist>
+<style>
+main{padding-block:8px 60px}
+h2{font-size:26px;line-height:1.1;font-weight:800;margin:36px 0 6px;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+h2 small,summary small{font:400 15px Lato,sans-serif;color:var(--mut);white-space:nowrap}
+details.s{border-top:1px solid var(--lin)}details.s:last-of-type{border-bottom:1px solid var(--lin)}
+summary{cursor:pointer;min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-weight:700;list-style:none}
+summary::-webkit-details-marker{display:none}summary>span::before{content:"+";display:inline-block;width:22px;color:var(--red);font-weight:800}
+:root[data-theme=dark] summary>span::before{color:#ff6b61}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) summary>span::before{color:#ff6b61}}
+details[open]>summary>span::before{content:"–"}
+ul{list-style:none;margin:0;padding:0 0 12px}
+li{display:grid;grid-template-columns:48px minmax(0,1fr) auto;align-items:center;border-top:1px solid var(--lin);padding-block:4px}
+.mk{width:44px;height:44px;border:0;background:none;padding:9px;cursor:pointer}
+.mk i{display:grid;place-items:center;width:26px;height:26px;border:2px solid var(--mut);border-radius:4px;font:800 17px/1 Montserrat}
+.ok .mk i{background:#0b6b3a;border-color:#0b6b3a;color:#fff}.ok .mk i::before{content:"✓"}
+.t a{display:block;padding-block:8px 0;text-decoration:none;font-weight:700;overflow-wrap:anywhere}.t a:hover{text-decoration:underline}
+.t span{display:block;font-size:14px;color:var(--mut);padding-bottom:8px;overflow-wrap:anywhere}.ok .t span{color:var(--ok)}
+.b{height:44px;padding:0 12px;border:1px solid var(--lin);border-radius:4px;background:var(--sup);font-size:14px;font-weight:600;cursor:pointer}
+.p{background:var(--red);color:#fff;border-color:var(--red)}
+.ed{grid-column:1/-1;background:var(--sup);padding:14px;margin-block:6px;display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.ed label{font-size:14px;color:var(--mut)}.ed .f{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:560px){.ed{grid-template-columns:minmax(0,1fr)}}
+#vazio{padding:40px 0;color:var(--mut)}
+</style>
+<main class="w"><div id="lista"></div><p id="vazio" hidden>Nenhuma página com esse nome e esse filtro.</p></main>
+<script type="module">
+{
+const $=i=>document.getElementById(i),SITE='https://www.worldadventuresociety.org';
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const id=p=>p==='/'?'inicio':p.slice(1).replace(/[^A-Za-z0-9_-]/g,'~');
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const hoje=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
+const dia=s=>s?s.split('-').reverse().join('/'):'';
+let P=[],R=new Map(),db=null,pronto=false,abertas=new Set(),linhas=new Map(),conta=[];
+const LS={g(k){try{return localStorage.getItem(k)}catch{return null}},s(k,v){try{localStorage.setItem(k,v)}catch{}}};
+$('quem').value=LS.g('quem')||'Alberto Andrich';
+$('quem').onchange=()=>LS.s('quem',$('quem').value.trim());
+const aviso=t=>$('av').textContent=t||'';
+const feita=p=>!!R.get(id(p))?.revisado_por;
+function numeros(){
+  const n=P.filter(x=>feita(x[0])).length;$('feitas').textContent=n.toLocaleString('pt-BR');
+  $('de').textContent=`de ${P.length.toLocaleString('pt-BR')} páginas revisadas`;$('barra').style.width=(P.length?100*n/P.length:0)+'%';
+  for(const [e,l] of conta)e.textContent=`${l.filter(x=>feita(x[0])).length} de ${l.length}`;
+  $('nomes').replaceChildren(...[...new Set(['Alberto Andrich',...[...R.values()].flatMap(r=>[r.revisado_por,r.pautado_por])].filter(Boolean))].map(n=>{const o=el('option');o.value=n;return o}));
+}
+function pinta(p){
+  const l=linhas.get(p);if(!l)return;const r=R.get(id(p))||{},f=!!r.revisado_por;
+  l.classList.toggle('ok',f);const b=l.querySelector('.mk');b.setAttribute('aria-pressed',f);
+  l.querySelector('.t span').textContent=[f?`Revisado por ${r.revisado_por}${r.data?', '+dia(r.data):''}`:'Falta revisar',r.pautado_por?`Pauta de ${r.pautado_por}`:'',r.nota||''].filter(Boolean).join(' · ');
+}
+const fila=new Map();
+async function grava(p,m){
+  if(!db||!pronto){aviso('Ainda não consegui ligar ao lugar onde as marcações ficam salvas. Espere um instante e toque de novo.');return false}
+  const k=id(p),antes=R.get(k),novo={revisado_por:'',pautado_por:'',data:'',nota:'',...antes,...m,pagina:p};
+  R.set(k,novo);pinta(p);numeros();
+  const t=(fila.get(k)||Promise.resolve()).then(()=>db.doc('revisoes/'+k).set(novo));fila.set(k,t.catch(()=>{}));
+  try{await t;aviso('');return true}catch(e){antes?R.set(k,antes):R.delete(k);pinta(p);numeros();aviso('Não foi salvo. Confira a internet e tente de novo.');return false}
+}
+function edita(li,p){
+  const a=li.querySelector('.ed');if(a){a.remove();return}
+  const r=R.get(id(p))||{},f=el('form','ed'),c=(n,v,t='text')=>{const l=el('label','',n),i=el('input');i.type=t;i.value=v||'';if(t==='text')i.setAttribute('list',n==='Observação'?'':'nomes');l.append(i);f.append(l);return i};
+  const rv=c('Revisado por',r.revisado_por||$('quem').value),dt=c('Data da revisão',r.data||hoje(),'date'),pt=c('Pautado por',r.pautado_por),nt=c('Observação',r.nota);
+  const b=el('div','f'),s=el('button','b p','Salvar'),x=el('button','b','Só a pauta e a observação'),z=el('button','b','Fechar');x.type=z.type='button';b.append(s,x,z);f.append(b);
+  f.onsubmit=async e=>{e.preventDefault();if(await grava(p,{revisado_por:rv.value.trim(),data:rv.value.trim()?dt.value:'',pautado_por:pt.value.trim(),nota:nt.value.trim()}))f.remove()};
+  x.onclick=async()=>{if(await grava(p,{pautado_por:pt.value.trim(),nota:nt.value.trim()}))f.remove()};z.onclick=()=>f.remove();li.append(f);
+}
+function linha(x){
+  const [p,t]=x,li=el('li'),m=el('button','mk');m.type='button';m.append(el('i'));m.setAttribute('aria-label','Revisada: '+t);
+  m.onclick=()=>feita(p)?grava(p,{revisado_por:'',data:''}):grava(p,{revisado_por:$('quem').value.trim()||'Alberto Andrich',data:hoje()});
+  const d=el('div','t'),a=el('a','',t);a.href=SITE+p;a.target='_blank';a.rel='noopener';d.append(a,el('span'));
+  const b=el('button','b','Detalhes');b.type='button';b.setAttribute('aria-label','Detalhes: '+t);b.onclick=()=>edita(li,p);
+  li.append(m,d,b);linhas.set(p,li);pinta(p);return li;
+}
+function desenha(){
+  const q=norm($('busca').value.trim()),f=$('filtro').value,v=P.filter(x=>(!q||norm(x[1]+' '+x[3]+' '+x[0]).includes(q))&&(f==='todas'||(f==='feita')===feita(x[0])));
+  linhas.clear();conta=[];const L=$('lista'),G=new Map();for(const x of v){if(!G.has(x[2]))G.set(x[2],new Map());const s=G.get(x[2]);if(!s.has(x[3]))s.set(x[3],[]);s.get(x[3]).push(x)}
+  const out=[];for(const [g,ss] of G){const h=el('h2','',g),k=el('small');h.append(k);out.push(h);conta.push([k,P.filter(x=>x[2]===g)]);
+    for(const [s,l] of ss){const d=el('details','s'),m=el('summary'),c=el('small'),key=g+'/'+s;m.append(el('span','',s),c);d.append(m);conta.push([c,P.filter(x=>x[2]===g&&x[3]===s)]);
+      const enche=()=>{if(!d.querySelector('ul')){const u=el('ul');u.append(...l.map(linha));d.append(u)}};
+      d.ontoggle=()=>{if(d.open){enche();if(!q)abertas.add(key)}else if(!q)abertas.delete(key)};if(q&&v.length<120||!q&&abertas.has(key)){enche();d.open=true}out.push(d)}}
+  L.replaceChildren(...out);$('vazio').hidden=v.length>0||!P.length;numeros();
+}
+let tm;$('busca').oninput=()=>{clearTimeout(tm);tm=setTimeout(desenha,180)};$('filtro').onchange=desenha;
+try{P=await (await fetch('paginas.json')).json();desenha()}catch{$('de').textContent='';aviso('A lista de páginas não abriu. Recarregue a página.')}
+const esp=setTimeout(()=>{if(!pronto)aviso('As marcações salvas estão demorando para chegar.')},10000);
+db=await claude.use('db').catch(()=>null);
+if(!db){clearTimeout(esp);aviso('Abra esta página com a sua conta do Claude para ver e salvar as marcações.')}
+else db.collection('revisoes').onSnapshot(s=>{
+  const n=new Map(s.docs.map(d=>[d.id,d.data()])),mud=[...new Set([...n.keys(),...R.keys()])];R=n;
+  if(!pronto&&s.metadata?.fromCache&&!s.docs.length)return;
+  if(!pronto){pronto=true;clearTimeout(esp);aviso('')}
+  const ids=new Set(mud);for(const [p] of linhas)if(ids.has(id(p)))pinta(p);numeros();
+},()=>{clearTimeout(esp);aviso('Não consegui ler as marcações salvas. Recarregue a página.')});
+}
+</script>
+</body>
+</html>

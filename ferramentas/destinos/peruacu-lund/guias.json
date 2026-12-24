@@ -7,12 +7,12 @@
    -15.1167,
    -44.2414
   ],
-  "key": "Travessia_do_rio_Perua_u_na_Gruta_do_Janel_o-eb1b2ada",
+  "key": "Caverna_do_Janel_o-6-380bc5ea",
   "continente": "f4da0caf1f775c104b6fbc06bc609dd1",
-  "photo_author": "Rafael Rodrigues Camargo",
+  "photo_author": "Manu Alves",
   "photo_lic": "CC BY-SA 4.0",
-  "photo_page": "https://commons.wikimedia.org/wiki/File:Travessia_do_rio_Perua%C3%A7u_na_Gruta_do_Janel%C3%A3o.jpg",
-  "photo_file": "Travessia do rio Peruaçu na Gruta do Janelão.jpg",
+  "photo_page": "https://commons.wikimedia.org/wiki/File:Caverna_do_Janel%C3%A3o-6.jpg",
+  "photo_file": "Caverna do Janelão-6.jpg",
   "icon": "caverna",
   "explorers": [],
   "sameAs": [
@@ -162,6 +162,54 @@
     ]
    ]
   },
+  "galeria": [
+   {
+    "arquivo": "Estalactites do Janelão-9.jpg",
+    "autor": "Manu Alves",
+    "lic": "CC BY-SA 4.0",
+    "w": 5100,
+    "h": 3400,
+    "foco": [
+     55,
+     40
+    ],
+    "alt": {
+     "pt": "Estalactites grossas e esverdeadas descem quase até o chão de terra da Gruta do Janelão",
+     "en": "Thick greenish stalactites hang almost to the earth floor of Gruta do Janelão",
+     "es": "Estalactitas gruesas y verdosas bajan casi hasta el suelo de tierra de la Gruta do Janelão",
+     "fr": "De grosses stalactites verdâtres descendent presque jusqu’au sol de terre de la Gruta do Janelão"
+    },
+    "cap": {
+     "pt": "Estalactites da Gruta do Janelão, perto de uma área aberta com plantas.",
+     "en": "Stalactites in Gruta do Janelão, near an open area with plants.",
+     "es": "Estalactitas de la Gruta do Janelão, cerca de una zona abierta con plantas.",
+     "fr": "Stalactites de la Gruta do Janelão, près d’un espace ouvert où poussent des plantes."
+    }
+   },
+   {
+    "arquivo": "Inscrições rupestres.jpg",
+    "autor": "Mari Franca",
+    "lic": "CC BY-SA 4.0",
+    "w": 4272,
+    "h": 2848,
+    "foco": [
+     50,
+     40
+    ],
+    "alt": {
+     "pt": "Pinturas vermelhas, alaranjadas e pretas em uma parede de pedra cinza, com figuras, grades e traços",
+     "en": "Red, orange and black paintings on a grey rock wall, with figures, grids and lines",
+     "es": "Pinturas rojas, anaranjadas y negras en una pared de piedra gris, con figuras, rejillas y trazos",
+     "fr": "Peintures rouges, orangées et noires sur une paroi de pierre grise, avec des figures, des grilles et des traits"
+    },
+    "cap": {
+     "pt": "Pinturas rupestres no Parque Nacional Cavernas do Peruaçu. Não toque na parede e não use flash.",
+     "en": "Rock paintings in Cavernas do Peruaçu National Park. Do not touch the wall and do not use flash.",
+     "es": "Pinturas rupestres en el Parque Nacional Cavernas do Peruaçu. No toques la pared ni uses flash.",
+     "fr": "Peintures rupestres au parc national Cavernas do Peruaçu. Ne touchez pas la paroi et n’utilisez pas de flash."
+    }
+   }
+  ],
   "pt": {
    "name": "Cavernas do Peruaçu — o cânion, as grutas e as pinturas do norte de Minas",
    "headline": "Cavernas do Peruaçu: como agendar, qual trilha escolher e o que mudou depois da Unesco",
@@ -171,8 +219,8 @@
    "seo_d": "Guia do Peruaçu: agendamento no ICMBio, condutor obrigatório, Janelão, Arco do André, arte rupestre, calor, estrada de terra, custos e segurança.",
    "cats": "Cavernas, Parques nacionais, Arqueologia, Patrimônio Mundial",
    "lead": "A trilha desce por uma escadaria e a gruta aparece inteira. O teto está tão alto que as árvores crescem lá dentro. O sol entra por um buraco na rocha e bate no rio. Você procura as pessoas na outra margem para medir o tamanho do lugar. Elas parecem grãos.",
-   "alt": "Rio Peruaçu dentro da Gruta do Janelão, no Parque Nacional Cavernas do Peruaçu",
-   "cap": "O rio Peruaçu dentro da Gruta do Janelão, em 2011. Hoje o contato direto com o rio é proibido.",
+   "alt": "Parede alta de pedra com estalactites na Gruta do Janelão, com luz do dia e plantas em uma abertura à direita",
+   "cap": "Dentro da Gruta do Janelão. A luz do dia entra pela abertura ao fundo.",
    "intro": [
     "Você não entra sozinho. O condutor credenciado é obrigatório em todas as trilhas, e a visita só vale depois da confirmação do ICMBio. Peça a data pelo e-mail cavernas.peruacu@icmbio.gov.br ou pelo serviço de agendamento do gov.br. Depois combine preço e roteiro direto com o condutor. A lista deles está na página do parque.",
     "O que mudou com a Unesco? Em 13 de julho de 2025 o Cânion do Rio Peruaçu virou Patrimônio Mundial natural, pela paisagem e pela geologia (critérios vii e viii). As visitas foram de 14.600 em 2024 para 23.082 em 2025, e a gestão esperava mais de 30 mil em 2026. Em feriado e férias escolares o parque chega ao limite do dia, e há épocas em que é preciso reservar até dois meses antes. O condutor continua obrigatório, e a segunda-feira continua fechada."
@@ -435,8 +483,8 @@
    "seo_d": "Peruaçu Caves guide: booking with ICMBio, compulsory guide, Janelão, Arco do André, rock art, heat, dirt road, costs and safety in northern Minas.",
    "cats": "Caves, National parks, Archaeology, World Heritage",
    "lead": "The trail goes down a long staircase and the whole cave opens up. The roof is so high that trees grow inside. The sun comes through a hole in the rock and falls on the river. You look for the people on the far bank to judge the size of the place. They look like grains of sand.",
-   "alt": "The Peruaçu River inside Gruta do Janelão, in Cavernas do Peruaçu National Park",
-   "cap": "The Peruaçu River inside Gruta do Janelão, in 2011. Direct contact with the river is now forbidden.",
+   "alt": "Tall rock wall with stalactites in Gruta do Janelão, with daylight and plants at an opening on the right",
+   "cap": "Inside Gruta do Janelão. Daylight comes in through the opening at the back.",
    "intro": [
     "You do not go in alone. An accredited guide is compulsory on every trail, and the visit only counts once ICMBio, the park agency, has confirmed it. Ask for your date by email at cavernas.peruacu@icmbio.gov.br or through the gov.br booking service. Then agree the price and route directly with the guide. The list of guides is on the park’s page.",
     "What changed with UNESCO? On 13 July 2025 the Peruaçu River Canyon became a natural World Heritage site, for its landscape and geology (criteria vii and viii). Visits went from 14,600 in 2024 to 23,082 in 2025, and managers expected more than 30,000 in 2026. On public holidays and in school holidays the park reaches its daily limit, and at some times you need to book up to two months ahead. The guide is still compulsory, and Mondays are still closed."
@@ -699,8 +747,8 @@
    "seo_d": "Guía de Peruaçu: reserva con el ICMBio, guía obligatorio, Janelão, Arco do André, arte rupestre, calor, carretera de tierra, costos y seguridad.",
    "cats": "Cuevas, Parques nacionales, Arqueología, Patrimonio Mundial",
    "lead": "El sendero baja por una escalinata y la gruta aparece entera. El techo está tan alto que los árboles crecen dentro. El sol entra por un agujero en la roca y cae sobre el río. Buscas a la gente de la otra orilla para medir el tamaño del lugar. Parecen granos.",
-   "alt": "El río Peruaçu dentro de la Gruta do Janelão, en el Parque Nacional Cavernas do Peruaçu",
-   "cap": "El río Peruaçu dentro de la Gruta do Janelão, en 2011. Hoy el contacto directo con el río está prohibido.",
+   "alt": "Pared alta de piedra con estalactitas en la Gruta do Janelão, con luz del día y plantas en una abertura a la derecha",
+   "cap": "Dentro de la Gruta do Janelão. La luz del día entra por la abertura del fondo.",
    "intro": [
     "No entras solo. El guía acreditado es obligatorio en todos los senderos, y la visita solo vale después de la confirmación del ICMBio, el organismo que gestiona el parque. Pide la fecha por correo a cavernas.peruacu@icmbio.gov.br o en el servicio de reservas de gov.br. Después acuerda precio y ruta directamente con el guía. La lista está en la página del parque.",
     "¿Qué cambió con la Unesco? El 13 de julio de 2025 el Cañón del río Peruaçu pasó a ser Patrimonio Mundial natural, por el paisaje y la geología (criterios vii y viii). Las visitas subieron de 14 600 en 2024 a 23 082 en 2025, y la gestión esperaba más de 30 000 en 2026. En festivos y vacaciones escolares el parque llega al límite del día, y hay épocas en que debes reservar hasta dos meses antes. El guía sigue siendo obligatorio, y los lunes sigue cerrado."
@@ -963,8 +1011,8 @@
    "seo_d": "Guide du Peruaçu : réservation auprès de l’ICMBio, guide obligatoire, Janelão, Arco do André, art rupestre, chaleur, piste, coûts et sécurité.",
    "cats": "Grottes, Parcs nationaux, Archéologie, Patrimoine mondial",
    "lead": "Le sentier descend un long escalier et la grotte apparaît tout entière. Le plafond est si haut que des arbres poussent à l’intérieur. Le soleil passe par un trou dans la roche et tombe sur la rivière. Vous cherchez les gens sur l’autre rive pour mesurer la taille du lieu. On dirait des grains de sable.",
-   "alt": "La rivière Peruaçu dans la Gruta do Janelão, au parc national Cavernas do Peruaçu",
-   "cap": "La rivière Peruaçu dans la Gruta do Janelão, en 2011. Le contact direct avec la rivière est aujourd’hui interdit.",
+   "alt": "Haute paroi rocheuse à stalactites dans la Gruta do Janelão, avec la lumière du jour et des plantes dans une ouverture à droite",
+   "cap": "Dans la Gruta do Janelão. La lumière du jour entre par l’ouverture du fond.",
    "intro": [
     "Vous n’entrez pas seul. Le guide agréé est obligatoire sur tous les sentiers, et la visite ne vaut qu’après la confirmation de l’ICMBio, l’organisme qui gère le parc. Demandez votre date par courriel à cavernas.peruacu@icmbio.gov.br ou sur le service de réservation gov.br. Fixez ensuite le prix et le parcours directement avec le guide. La liste est sur la page du parc.",
     "Qu’est-ce qui a changé avec l’Unesco ? Le 13 juillet 2025, le canyon de la rivière Peruaçu est entré au patrimoine mondial naturel, pour son paysage et sa géologie (critères vii et viii). Les visites sont passées de 14 600 en 2024 à 23 082 en 2025, et la direction en attendait plus de 30 000 en 2026. Les jours fériés et pendant les vacances scolaires, le parc atteint sa limite du jour, et il faut parfois réserver jusqu’à deux mois à l’avance. Le guide reste obligatoire, et le parc reste fermé le lundi."
@@ -1397,6 +1445,77 @@
     ]
    ]
   },
+  "galeria": [
+   {
+    "arquivo": "Galeria das Estalactites de Pontas Quebradas.jpg",
+    "autor": "Gruta Rei do Mato",
+    "lic": "CC BY-SA 4.0",
+    "w": 3264,
+    "h": 2448,
+    "foco": [
+     50,
+     45
+    ],
+    "alt": {
+     "pt": "Estalactites claras refletidas na água, entre duas passarelas com corrimão",
+     "en": "Pale stalactites reflected in water, between two walkways with handrails",
+     "es": "Estalactitas claras reflejadas en el agua, entre dos pasarelas con barandilla",
+     "fr": "Stalactites claires reflétées dans l’eau, entre deux passerelles à rambarde"
+    },
+    "cap": {
+     "pt": "Galeria das Estalactites de Pontas Quebradas, na Gruta Rei do Mato. A água da chuva se junta ali e forma um pequeno lago.",
+     "en": "The Galeria das Estalactites de Pontas Quebradas (gallery of broken-tipped stalactites), in Gruta Rei do Mato. Rainwater gathers there and forms a small pool.",
+     "es": "La Galeria das Estalactites de Pontas Quebradas (galería de las estalactitas de puntas rotas), en la Gruta Rei do Mato. El agua de lluvia se junta allí y forma un pequeño lago.",
+     "fr": "La Galeria das Estalactites de Pontas Quebradas (galerie des stalactites aux pointes brisées), dans la Gruta Rei do Mato. L’eau de pluie s’y accumule et forme un petit lac."
+    }
+   },
+   {
+    "arquivo": "Parque Estadual do Sumidouro Mayra Carvalho Marques (02).jpg",
+    "autor": "Mayra L. Carvalho Marques",
+    "lic": "CC BY-SA 4.0",
+    "w": 5184,
+    "h": 3456,
+    "foco": [
+     50,
+     50
+    ],
+    "alt": {
+     "pt": "Boca de uma gruta vista de dentro, com cipós e árvores verdes do lado de fora",
+     "en": "Mouth of a cave seen from inside, with vines and green trees outside",
+     "es": "Boca de una cueva vista desde dentro, con lianas y árboles verdes afuera",
+     "fr": "Entrée d’une grotte vue de l’intérieur, avec des lianes et des arbres verts au dehors"
+    },
+    "cap": {
+     "pt": "A mata vista de dentro de uma gruta, no Parque Estadual do Sumidouro.",
+     "en": "The forest seen from inside a cave, in Sumidouro State Park.",
+     "es": "El bosque visto desde dentro de una cueva, en el Parque Estatal del Sumidouro.",
+     "fr": "La forêt vue de l’intérieur d’une grotte, au parc d’État du Sumidouro."
+    }
+   },
+   {
+    "arquivo": "2007 11 nov Gruta de Maquiné Cordisburgo 001.jpg",
+    "autor": "Thiago Tiganá",
+    "lic": "CC BY-SA 3.0",
+    "w": 3072,
+    "h": 2048,
+    "foco": [
+     45,
+     45
+    ],
+    "alt": {
+     "pt": "Salão escuro com estalactites iluminadas de verde e um bloco de pedra na frente",
+     "en": "Dark chamber with stalactites lit in green and a block of rock in front",
+     "es": "Sala oscura con estalactitas iluminadas de verde y un bloque de piedra delante",
+     "fr": "Salle sombre aux stalactites éclairées en vert, avec un bloc de pierre au premier plan"
+    },
+    "cap": {
+     "pt": "Salão da Gruta de Maquiné, em Cordisburgo, em 2007. O verde vem da iluminação.",
+     "en": "A chamber of Gruta de Maquiné, in Cordisburgo, in 2007. The green comes from the lighting.",
+     "es": "Una sala de la Gruta de Maquiné, en Cordisburgo, en 2007. El verde viene de la iluminación.",
+     "fr": "Une salle de la Gruta de Maquiné, à Cordisburgo, en 2007. Le vert vient de l’éclairage."
+    }
+   }
+  ],
   "pt": {
    "name": "Rota Lund e Lagoa Santa — as grutas de Minas e a terra de Luzia",
    "headline": "Rota Lund: três grutas perto de Belo Horizonte, os ossos de Lagoa Santa e o lugar de Luzia",
@@ -1406,8 +1525,8 @@
    "seo_d": "Guia da Rota Lund: ingressos, idade mínima e horários da Lapinha, Rei do Mato e Maquiné, Parque do Sumidouro, Lagoa Santa e o abrigo de Luzia.",
    "cats": "Cavernas, Arqueologia, História, Rotas históricas",
    "lead": "O guia pede para olhar para cima. A luz sobe pela parede e a pedra parece pano dobrado. Alguém pergunta quanto tempo leva para crescer um centímetro, e o grupo fica quieto. Há quase duzentos anos, um dinamarquês entrou em grutas como esta atrás de ossos.",
-   "alt": "Formações de pedra dentro da Gruta da Lapinha, no Parque Estadual do Sumidouro, em Minas Gerais",
-   "cap": "Paredes da Gruta da Lapinha, no Parque Estadual do Sumidouro.",
+   "alt": "Coluna de pedra clara entre paredes de rocha em camadas, em tons de creme e marrom-avermelhado, na Gruta da Lapinha",
+   "cap": "A rocha em camadas da Gruta da Lapinha, no Parque Estadual do Sumidouro.",
    "intro": [
     "Você visita as três grutas por conta própria, mas dentro delas vai sempre com guia do lugar, em grupo de até 20 pessoas. No primeiro dia, faça Lagoa Santa: Gruta da Lapinha, Museu Peter Lund e uma trilha do Parque do Sumidouro. No segundo, siga pela BR-040 até a Rei do Mato, em Sete Lagoas, e a Maquiné, em Cordisburgo. Compre pela internet com 48 horas de antecedência.",
     "E Luzia? O crânio saiu da Lapa Vermelha IV, em Pedro Leopoldo. Não vá até lá: o sítio é frágil, fica em terra particular e só recebe pesquisadores, sempre com o Instituto Estadual de Florestas, o IEF. Para conhecer essa história, há o Museu Peter Lund, na Lapinha, e o museu da PUC Minas, em Belo Horizonte, que mostra uma reconstituição do rosto dela."
@@ -1698,8 +1817,8 @@
    "seo_d": "Lund Route guide: tickets, minimum age and hours for Lapinha, Rei do Mato and Maquiné caves, Sumidouro park, Lagoa Santa and the shelter of Luzia.",
    "cats": "Caves, Archaeology, History, Historic routes",
    "lead": "The guide asks you to look up. Light climbs the wall and the stone looks like folded cloth. Someone asks how long it takes to grow a centimetre, and the group goes quiet. Almost two hundred years ago, a Dane entered caves like this one looking for bones.",
-   "alt": "Rock formations inside Gruta da Lapinha, in Sumidouro State Park, Minas Gerais",
-   "cap": "Walls of Gruta da Lapinha, in Sumidouro State Park.",
+   "alt": "Pale stone column between layered rock walls in cream and reddish brown, in Gruta da Lapinha",
+   "cap": "The layered rock of Gruta da Lapinha, in Sumidouro State Park.",
    "intro": [
     "You visit the three caves on your own, but inside them you always go with a site guide, in groups of up to 20 people. On the first day, do Lagoa Santa: Gruta da Lapinha, the Peter Lund Museum and a trail in Sumidouro park. On the second, take the BR-040 to Rei do Mato, in Sete Lagoas, and Maquiné, in Cordisburgo. Buy online 48 hours ahead.",
     "And Luzia? The skull came from Lapa Vermelha IV, in Pedro Leopoldo. Do not go there: the site is fragile, lies on private land and only receives researchers, always with the state forest institute, IEF. To learn the story, there is the Peter Lund Museum, at Lapinha, and the PUC Minas museum, in Belo Horizonte, which shows a reconstruction of her face."
@@ -1990,8 +2109,8 @@
    "seo_d": "Guía de la Ruta Lund: entradas, edad mínima y horarios de Lapinha, Rei do Mato y Maquiné, Parque del Sumidouro, Lagoa Santa y el abrigo de Luzia.",
    "cats": "Cuevas, Arqueología, Historia, Rutas históricas",
    "lead": "El guía pide mirar hacia arriba. La luz sube por la pared y la piedra parece tela doblada. Alguien pregunta cuánto tarda en crecer un centímetro, y el grupo se queda callado. Hace casi doscientos años, un danés entró en grutas como esta en busca de huesos.",
-   "alt": "Formaciones de piedra dentro de la Gruta da Lapinha, en el Parque Estatal del Sumidouro, en Minas Gerais",
-   "cap": "Paredes de la Gruta da Lapinha, en el Parque Estatal del Sumidouro.",
+   "alt": "Columna de piedra clara entre paredes de roca en capas, en tonos crema y marrón rojizo, en la Gruta da Lapinha",
+   "cap": "La roca en capas de la Gruta da Lapinha, en el Parque Estatal del Sumidouro.",
    "intro": [
     "Visitas las tres grutas por tu cuenta, pero dentro vas siempre con guía del lugar, en grupos de hasta 20 personas. El primer día, haz Lagoa Santa: Gruta da Lapinha, Museo Peter Lund y un sendero del Parque del Sumidouro. El segundo, sigue por la BR-040 hasta la Rei do Mato, en Sete Lagoas, y la Maquiné, en Cordisburgo. Compra por internet con 48 horas de antelación.",
     "¿Y Luzia? El cráneo salió de la Lapa Vermelha IV, en Pedro Leopoldo. No vayas hasta allí: el sitio es frágil, está en terreno privado y solo recibe investigadores, siempre con el instituto estatal de bosques, el IEF. Para conocer esa historia están el Museo Peter Lund, en la Lapinha, y el museo de la PUC Minas, en Belo Horizonte, que muestra una reconstrucción de su rostro."
@@ -2282,8 +2401,8 @@
    "seo_d": "Guide de la Route Lund : billets, âge minimum et horaires de Lapinha, Rei do Mato et Maquiné, parc du Sumidouro, Lagoa Santa et l’abri de Luzia.",
    "cats": "Grottes, Archéologie, Histoire, Routes historiques",
    "lead": "Le guide demande de lever les yeux. La lumière monte le long de la paroi et la pierre ressemble à un tissu plié. Quelqu’un demande combien de temps il faut pour gagner un centimètre, et le groupe se tait. Il y a presque deux cents ans, un Danois est entré dans des grottes comme celle-ci à la recherche d’ossements.",
-   "alt": "Concrétions dans la Gruta da Lapinha, au parc d’État du Sumidouro, dans le Minas Gerais",
-   "cap": "Parois de la Gruta da Lapinha, au parc d’État du Sumidouro.",
+   "alt": "Colonne de pierre claire entre des parois rocheuses en couches, crème et brun-rouge, dans la Gruta da Lapinha",
+   "cap": "La roche en couches de la Gruta da Lapinha, au parc d’État du Sumidouro.",
    "intro": [
     "Vous visitez les trois grottes par vos propres moyens, mais à l’intérieur vous êtes toujours avec un guide du site, en groupe de 20 personnes au plus. Le premier jour, faites Lagoa Santa : Gruta da Lapinha, musée Peter Lund et un sentier du parc du Sumidouro. Le deuxième, prenez la BR-040 jusqu’à Rei do Mato, à Sete Lagoas, et Maquiné, à Cordisburgo. Achetez en ligne 48 heures à l’avance.",
     "Et Luzia ? Le crâne vient de Lapa Vermelha IV, à Pedro Leopoldo. N’y allez pas : le site est fragile, se trouve sur un terrain privé et ne reçoit que des chercheurs, toujours avec l’institut des forêts de l’État, l’IEF. Pour connaître cette histoire, il y a le musée Peter Lund, à Lapinha, et le musée de la PUC Minas, à Belo Horizonte, qui montre une reconstitution de son visage."
