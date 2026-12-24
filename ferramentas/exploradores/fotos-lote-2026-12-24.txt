@@ -53,13 +53,13 @@ Fort Clatsop replica 2007.jpg
 # fanny-bullock-workman, principal | Maull___Fox_-_Fanny_Bullock_Workman-fa2a7f78 | Fanny Bullock Workman, retrato do estúdio Maull & Fox, Londres, entre 1890 e 1910; restauração de Adam Cuerden. Biblioteca do Congresso dos EUA. Domínio público. | sem nota
 Maull & Fox - Fanny Bullock Workman.jpg
 
-# fanny-bullock-workman, segunda | On_Silver_Throne_plateau_at_nearly_21_000_feet_LCCN93508278-760e39ef | Workman no platô Silver Throne, em 1912, imagem do livro dos Workman, de 1917. Biblioteca do Congresso dos EUA. Domínio público. | tem borda preta: ver e, se preciso, recortar (APLICAR-LOTES.md, passo 2)
+# fanny-bullock-workman, segunda | workman-silver-throne-1912 | Workman no platô Silver Throne, em 1912, imagem do livro dos Workman, de 1917. Biblioteca do Congresso dos EUA. Domínio público. | tem borda preta: ver e, se preciso, recortar (APLICAR-LOTES.md, passo 2)
 On Silver Throne plateau at nearly 21,000 feet LCCN93508278.jpg
 
 # isabella-bird, principal | Isabella_L__Bird-d1293ab0 | Isabella Bird, retrato de abertura de Journeys in Persia and Kurdistan, volume 1, 1891. Domínio público. | sem nota
 Isabella L. Bird.png
 
-# isabella-bird, segunda | The_Author_s_first_ride_in_Perak_LCCN93509597-a6a7572b | Bird num elefante em Perak, gravura de The Golden Chersonese and the Way Thither, 1883. Biblioteca do Congresso dos EUA. Domínio público. | tem borda preta: ver e, se preciso, recortar
+# isabella-bird, segunda | bird-perak-elefante-1883 | Bird num elefante em Perak, gravura de The Golden Chersonese and the Way Thither, 1883. Biblioteca do Congresso dos EUA. Domínio público. | tem borda preta: ver e, se preciso, recortar
 The Author's first ride in Perak LCCN93509597.jpg
 
 # bessie-coleman, principal | Bessie_Coleman__c1922-c4f998fd | Bessie Coleman, por volta de 1922. Foto de Dove & Porter. Miriam Matthews Photograph Collection, UCLA. Domínio público. | sem nota

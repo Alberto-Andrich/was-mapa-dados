@@ -1,0 +1,37 @@
+"""Correções ao TEXTO NOVO da segunda leitura, depois da conferência em fonte aberta (24/12/2026).
+{slug|n:{lg:(antigo,novo)}}; antigo vazio não vale. Motivo e fonte de cada uma: relatorio.py."""
+def d(pt,en,es,fr): return dict(pt=pt,en=en,es=es,fr=fr)
+_FA=d(('a vacina é indicada em partes da Bahia. Pergunte a um serviço de saúde pelo menos 10 dias antes.','o Ministério da Saúde recomenda a vacina no país inteiro. Tome pelo menos 10 dias antes.'),
+ ('the vaccine is advised for parts of Bahia. Ask a health service at least 10 days before.','the Ministry of Health recommends the vaccine for the whole country. Get it at least 10 days before.'),
+ ('la vacuna se aconseja en partes de Bahía. Pregunta en un servicio de salud al menos 10 días antes.','el Ministerio de Salud recomienda la vacuna en todo el país. Póntela al menos 10 días antes.'),
+ ('le vaccin est conseillé dans certaines parties de Bahia. Demandez à un service de santé au moins 10 jours avant.','le ministère de la Santé recommande le vaccin dans tout le pays. Faites-vous vacciner au moins 10 jours avant.'))
+REV={
+'chapada-diamantina-national-park|8':_FA,'abrolhos-marine-national-park|4':_FA,
+'caparao-national-park|2':d(('de seis meses a 20 dias antes, com nome','e ela abre seis meses antes, com nome'),('from six months to 20 days ahead, with','and it opens six months ahead, with'),('de seis meses a 20 días antes, con nombre','que se abre seis meses antes, con nombre'),('de six mois à 20 jours avant, avec','qui ouvre six mois avant, avec')),
+'marajo-island|1':d(('é comum nas praias de Soure e Salvaterra.','é comum nas praias do Marajó.'),('are common on the beaches of Soure and Salvaterra.','are common on Marajó’s beaches.'),('es común en las playas de Soure y Salvaterra.','es común en las playas de Marajó.'),('sont fréquentes sur les plages de Soure et de Salvaterra.','sont fréquentes sur les plages de Marajó.')),
+'tijuca-national-park|1':d(('com vento forte ou temporal','em caso de tempo extremo'),('in high wind or storms','in extreme weather'),('con viento fuerte o tormenta','con tiempo extremo'),('en cas de vent fort ou d’orage','en cas de météo extrême')),
+'emas-national-park|1':d(('só com condutor autorizado e reserva feita antes.','só em atividade marcada antes com condutor autorizado. O ICMBio também pede condutor para safári, passeio de bote e pernoite: confirme com o parque.'),
+ ('you need an authorised guide booked in advance.','you need an activity booked in advance with an authorised guide. ICMBio also requires a guide for safaris, boat trips and overnight stays: check with the park.'),
+ ('hace falta un guía autorizado y reserva previa.','hace falta una actividad reservada antes con un guía autorizado. El ICMBio también pide guía para el safari, el paseo en bote y la pernocta: confirma con el parque.'),
+ ('il faut un guide autorisé, réservé à l’avance.','il faut une activité réservée à l’avance avec un guide autorisé. L’ICMBio demande aussi un guide pour le safari, la sortie en canot et la nuit sur place : vérifiez auprès du parc.')),
+'mount-kosciuszko|4':d(('está em obras até 7 de janeiro de 2027.','pode fechar por obras, neve ou manejo: veja os alertas do parque no dia.'),('has construction work until January 7, 2027.','may close for works, snow or park management: check the park’s alerts on the day.'),('está en obras hasta el 7 de enero de 2027.','puede cerrar por obras, nieve o manejo del parque: mira las alertas del parque ese mismo día.'),('est en travaux jusqu’au 7 janvier 2027.','peut fermer pour travaux, neige ou gestion du parc : consultez les alertes du parc le jour même.')),
+'new-caledonia|3':d(('proibiu de novo na baía de Magenta.','proibiu de novo na baía de Magenta, por precaução, depois que um tubarão foi visto perto da praia.'),('it banned them again in Magenta bay.','it banned them again in Magenta bay, as a precaution, after a shark was seen near the beach.'),('los prohibió de nuevo en la bahía de Magenta.','los prohibió de nuevo en la bahía de Magenta, por precaución, después de que se viera un tiburón cerca de la playa.'),('interdites dans la baie de Magenta.','interdites dans la baie de Magenta, par précaution, après l’observation d’un requin près de la plage.')),
+'montagne-pelee|2':d(('vegetação queimada','vegetação danificada'),('damaged vegetation','damaged vegetation'),('vegetación dañada','vegetación dañada'),('végétation dégradée','végétation dégradée')),
+'san-salvador-island|4':d((' A água da torneira pode não ser segura nas ilhas de fora.',''),(' Tap water may not be safe on the outer islands.',''),(' El agua del grifo puede no ser segura en las islas de fuera.',''),(' L’eau du robinet peut ne pas être sûre dans les îles extérieures.','')),
+'santorini-volcano|1':d(('A decisão pode mudar na hora se houver sismo forte ou temporal.','Um trecho do porto está interditado: respeite as barreiras.'),('The decision can change at once after a strong earthquake or a storm.','Part of the port is closed off: respect the barriers.'),('La decisión puede cambiar en el momento si hay un sismo fuerte o un temporal.','Una parte del puerto está cerrada: respeta las barreras.'),('La décision peut changer aussitôt en cas de fort séisme ou de tempête.','Une partie du port est interdite : respectez les barrières.')),
+'sint-maarten|1':d(('em entry.sx, até 7 dias antes de chegar.','em entry.sx. Ele abre 7 dias antes da chegada: preencha antes do check-in.'),('at entry.sx, up to 7 days before arrival.','at entry.sx. It opens 7 days before arrival: fill it in before check-in.'),('en entry.sx, hasta 7 días antes de llegar.','en entry.sx. Se abre 7 días antes de la llegada: rellénalo antes del check-in.'),('sur entry.sx, jusqu’à 7 jours avant l’arrivée.','sur entry.sx. Il s’ouvre 7 jours avant l’arrivée : remplissez-le avant l’enregistrement.')),
+'sakurajima|1':d((' e avisa que as erupções devem continuar',''),(' and says eruptions are likely to continue',''),(' y avisa de que las erupciones van a continuar probablemente',''),(' et prévoit que les éruptions vont probablement continuer','')),
+'yellowstone-national-park|3':d(('No seu carro ou em carro alugado, continua valendo. Os dias grátis são só para quem mora nos Estados Unidos.','Em visita particular, continua valendo. Antes de contar com um dia grátis, confirme com o parque se ele vale para estrangeiros.'),('In your own car or a rental, it still does. Free days are only for people who live in the United States.','On a private visit, it still does. Before you count on a free day, check with the park whether it applies to foreigners.'),('En tu coche o en uno alquilado, sigue valiendo. Los días gratis son solo para quien vive en Estados Unidos.','En una visita particular, sigue valiendo. Antes de contar con un día gratis, confirma con el parque si vale para extranjeros.'),('Dans votre voiture ou une voiture louée, il reste valable. Les jours gratuits sont réservés à ceux qui vivent aux États-Unis.','Pour une visite privée, il reste valable. Avant de compter sur un jour gratuit, vérifiez auprès du parc s’il s’applique aux étrangers.')),
+}
+def aplica(S):
+    from motor import nz
+    for ch,T in REV.items():
+        s,n=ch.split('|'); t=[x for x in S[s] if x['n']==int(n)]; assert len(t)==1,ch
+        for lg,(a,b) in T.items():
+            ok=0
+            for p in t[0]['pares']:
+                v=p[2][lg]
+                if nz(v).count(nz(a))==1:
+                    i=nz(v).index(nz(a)); p[2][lg]=v[:i]+b+v[i+len(a):]; ok+=1
+            assert ok==1,(ch,lg,ok)
+    return S
