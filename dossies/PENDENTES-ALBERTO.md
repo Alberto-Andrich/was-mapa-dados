@@ -184,3 +184,7 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - 80. Havana, Asmara e Taï (só viagem essencial, Reino Unido): alerta forte no começo e manter o guia?
 - 81. Elbrus: tirar o roteiro e deixar história e aviso?
 - Conta 2: ele deixa terminar o que está fazendo; depois cola o PROMPT-10.
+
+## 24/12/2026, 9h54 e 9h55 (chat 74)
+- 79 RESPONDIDA: "Perfeito. Pode fazer essas mudanças e publicar nas 4 línguas." Teaser 3.1.6. COMPROMISSO dele: novas galerias toda semana (pede 10 a 20 fotos por semana).
+- PEDIDO, ANTES DO LANÇAMENTO: visitar todos os modelos de página e pôr ícones dentro do quadrado vermelho do cabeçalho. Fazer por amostra (1 página por modelo), nos dois temas, com SVG nosso no Worker, nada novo no CDN do Webflow.
