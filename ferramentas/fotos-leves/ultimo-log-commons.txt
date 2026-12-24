@@ -1,9 +1,29 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 1298 erros: 0
-lista: 368; faltam: 3
+novas: 0 prontas: 1300 erros: 0
+lista: 389; faltam: 23
+ok 2007_11_nov_Gruta_de_Maquin__Cordisburgo_001-60da6995 (1920, 1280)
+ok ArghunLetterToPhilippeLeBelExtract1289-8e580768 (1920, 1297)
+ok Caverna_do_Janel_o-6-380bc5ea (1920, 1280)
+ok Dersuuzala-376d4180 (607, 800)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Texturas_da_Gruta_da_Lapinha-e3321038 (1920, 1275)
-ok Travessia_do_rio_Perua_u_na_Gruta_do_Janel_o-eb1b2ada (1920, 1275)
-novas: 2 prontas: 1300 erros: 1
+ok Dunhuang_Cave_16-27cc0f6a (550, 386)
+ok Estalactites_do_Janel_o-9-745e93fb (1920, 1280)
+ok Galeria_das_Estalactites_de_Pontas_Quebradas-c318b828 (1920, 1440)
+ok Ghulam_Rasool_Galwan-d5a2c2f6 (488, 533)
+ok Inscri__es_rupestres-5f61be90 (1920, 1280)
+ok Isabel-de-Godin-952f4f8c (176, 270)
+ok Jean-Baptiste_Debret_-_Vista_do_Largo_do_Pal_cio_no_dia_da_a-cf6353ef (540, 323)
+ok Kalpana_Chawla__NASA_photo_portrait_in_orange_suit-b7176bc7 (1920, 2400)
+ok Knud_Rasmussen_1924-c540955f (1920, 2204)
+ok Leh_-_Main_Bazaar_Road-f5bb90a2 (1920, 1280)
+ok Memorial_stone_for_Dersu_Uzala_in_Korfovsky_2-84d05f46 (1920, 1440)
+ok Nestorian_stele_2-8b8fb038 (1920, 3191)
+ok Parque_Estadual_do_Sumidouro_Mayra_Carvalho_Marques__02_-7fa6575b (1920, 1280)
+ok Pastaza_river_-810ed7b3 (1920, 1683)
+ok Qaanaaq_Coastline-1c6de983 (1920, 1280)
+ok STS-87_traditional_in-flight_crew_portrait-fd0d97bd (1920, 1256)
+ok Tetesuspensionbridge-1548b3bc (1920, 1440)
+ok Wang_wu_tian_zhu_guo_zhuan_____________by_Hui_chao_Hyecho__v-7dc51fb7 (1920, 1369)
+novas: 22 prontas: 1322 erros: 1
