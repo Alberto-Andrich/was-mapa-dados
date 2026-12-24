@@ -8,7 +8,7 @@ Gerado de `destaque_saqqara_khaemwaset.py`. Não editar aqui.
 
 Plantão WAS · Destaque da Semana · Arqueologia e história
 
-# Egito anuncia três sarcófagos ligados ao príncipe que restaurou pirâmides
+# Egito anuncia três sarcófagos ligados a um filho de Ramsés II
 
 *Um poço de 11 metros em Saqqara guardava os nomes de Khaemwaset, filho de Ramsés II, e da rainha Isetnofret. Especialistas já discutem de quem era cada peça, e se aquele era o túmulo original.*
 
@@ -20,7 +20,7 @@ A missão é do Conselho Supremo de Antiguidades com a Universidade Misr de Ciê
 
 Na primeira câmara, cheia de entulho, estavam dois sarcófagos de granito rosa: o da rainha e, a oeste dele, um atribuído a Khaemwaset. A segunda câmara estava lacrada. Dentro havia outro sarcófago de granito rosa, com o nome e os títulos do príncipe, vasos canópicos de alabastro, feitos para guardar os órgãos dos mortos, e amuletos de cornalina, turquesa e faiança.
 
-A Associated Press cita ainda um sarcófago e “restos” em outro setor, sob a rampa. Não fica claro se é uma quarta peça ou uma das três, nem se os restos são humanos.
+A Associated Press cita ainda um sarcófago e “restos” em outro setor, sob a rampa. HeritageDaily e Egyptian Streets dizem que são humanos, sem indicar quem os identificou. Também não fica claro se é uma quarta peça ou uma das três.
 
 ### O príncipe que pôs nomes nas pirâmides
 
@@ -32,7 +32,7 @@ Onde ele foi enterrado é uma dúvida antiga. No século 19, o francês Auguste 
 
 ### Túmulo ou esconderijo?
 
-O próprio chefe interino do Conselho de Antiguidades, Hisham El-Leithy, disse na televisão que o poço foi reusado como esconderijo de caixões, como outro famoso, em [[Luxor|/destinations/luxor-valley-of-the-kings]]. Segundo ele, mãe e filho podem ter sido enterrados antes em outro lugar. Peter Brand, da Universidade de Memphis, nos Estados Unidos, acha o túmulo pequeno e tosco. Para ele, é possível que o original tenha sido saqueado e os sarcófagos, levados para lá depois.
+O próprio chefe interino do Conselho de Antiguidades, Hisham El-Leithy, disse na televisão que o poço foi reusado como esconderijo de caixões, como outro famoso, em [[Luxor|/destinations/luxor-valley-of-the-kings]]. Segundo ele, o túmulo original do príncipe ainda não foi encontrado. Peter Brand, da Universidade de Memphis, nos Estados Unidos, acha o túmulo pequeno e tosco. Para ele, é possível que o original tenha sido saqueado e os sarcófagos, levados para lá depois.
 
 Os nomes também geram dúvida. Susanna Thomas, do Grande Museu Egípcio, lê em alguns vasos o nome de outro filho de Ramsés II, o príncipe Ramsés. Segundo ela, um dos sarcófagos parece ter sido doado a ele por Khaemwaset. O egiptólogo Mansour Boraik acha provável que seja desse irmão o sarcófago ao lado do da rainha. Para ele, o anúncio saiu antes de uma leitura cuidadosa das inscrições.
 
@@ -40,19 +40,33 @@ Os nomes também geram dúvida. Susanna Thomas, do Grande Museu Egípcio, lê em
 
 - **Corpos.** O governo não disse se há restos mortais dentro dos três sarcófagos. Boraik afirma que os dois da primeira câmara estavam vazios. Ibrahem Badr, conservador da equipe, disse à Scientific American que os sarcófagos seriam abertos na semana seguinte e que nenhuma câmara foi saqueada.
 - **Donos.** Para a missão, um dos dois sarcófagos do príncipe pode ter sido feito ainda no começo da vida dele. Falta publicar a leitura completa das inscrições dos sarcófagos e dos vasos.
-- **Lugar.** Não se sabe se o poço foi o túmulo original ou um esconderijo posterior.
+- **Lugar.** Falta um estudo que comprove que o poço foi esconderijo, e não o túmulo original.
 - **Estudo.** Ainda não há artigo revisado por outros cientistas. Para a egiptóloga Monica Hanna, é essa publicação, e não a entrevista coletiva, que dirá quanto vale a descoberta.
 - **Visita.** O poço está fechado ao público, sem data de abertura. Também não se decidiu se as peças vão para um museu.
 
 Números: 11 m de profundidade tem o poço · 3 sarcófagos de granito rosa, em duas câmaras · 3200 anos, mais ou menos, é a idade do conjunto
 
-Fontes consultadas em 24 de dezembro de 2026: Ahram Online; Associated Press; CBS News; Youm7; Scientific American; Live Science; Smithsonian Magazine; Egyptian Streets; Bab Misr; Archaeology Wiki; Museu Britânico; e Campbell Price, na revista Heritage (2022). Imagens: Wikimedia Commons.
+Fontes consultadas em 24 de dezembro de 2026: Ahram Online; Associated Press; CBS News; Youm7; Scientific American; Live Science; Smithsonian Magazine; Egyptian Streets; HeritageDaily; The Past; Bab Misr; Archaeology Wiki; Museu Britânico; e Campbell Price, na revista Heritage (2022). Imagens: Wikimedia Commons.
+
+Linha do tempo:
+
+- **c. 1280 a.C.** Nasce Khaemwaset, quarto filho de Ramsés II. (Live Science; Ahram Online)
+- **c. 1225 a.C.** Ele morre antes do pai. O irmão Merneptah será o faraó seguinte. (Live Science; Scientific American)
+- **1851** Auguste Mariette acha o Serapeum. (The Past)
+- **2020** A equipe egípcia começa a escavar em Tabbet al-Geish. (Smithsonian Magazine; Youm7)
+- **21/12/2026** O governo anuncia o poço e os três sarcófagos. (Ahram Online)
+
+Aviso: O poço está fechado ao público. Se você for a Saqqara, confirme antes os horários, as áreas abertas e a segurança com as autoridades locais, guias e agências.
+
+og_alt: Face de uma pirâmide em ruínas, com grandes blocos lisos de pedra clara no centro e pedras soltas dos lados, sob céu azul com nuvens
+
+Leia também: Pirâmides de Gizé (/destinations/pyramids-of-giza) · Luxor e Vale dos Reis (/destinations/luxor-valley-of-the-kings) · Tutancâmon e o menino aguadeiro (/accidental-discoveries/tutankhamun-water-boy)
 
 Legendas:
 
-- `Pyramid of Unas at Saqqara.jpg`: A pirâmide de Unas, em Saqqara, em março de 2023. Khaemwaset mandou gravar nela uma inscrição com o nome do faraó. O poço anunciado agora fica mais ao sul. (Foto: Darer101, CC BY-SA 4.0, via Wikimedia Commons)
+- `Khaemwaset Restoration Text on Pyramid of Unas 1.jpg`: A face sul da pirâmide de Unas, em Saqqara, em fevereiro de 2025. É nela que está a inscrição de Khaemwaset. O poço anunciado agora fica mais ao sul. (Foto: DominicPerryEgyptPodcast, CC0, via Wikimedia Commons)
 - `Standing statue of Khaemweset in the British Museum.jpg`: Estátua de Khaemwaset, de cerca de 1260 a.C., no Museu Britânico, em Londres. (Foto: Szilas, CC BY-SA 4.0, via Wikimedia Commons)
-- `By ovedc - Serapeum of Saqqara - 04.jpg`: O Serapeum de Saqqara, em outubro de 2017. No século 19, chegou-se a pensar que Khaemwaset estivesse enterrado ali. (Foto: Ovedc, CC BY-SA 4.0, via Wikimedia Commons)
+- `By ovedc - Serapeum of Saqqara - 04.jpg`: Sarcófago de um touro Ápis no Serapeum de Saqqara, em outubro de 2017. No século 19, chegou-se a pensar que Khaemwaset estivesse enterrado ali. (Foto: Ovedc, CC BY-SA 4.0, via Wikimedia Commons)
 
 SEO: **Saqqara: três sarcófagos e o filho de Ramsés II | WAS** (53) · Poço de 11 metros em Saqqara tem sarcófagos com os nomes de Khaemwaset e da rainha Isetnofret. O que foi achado e o que falta confirmar. (136)
 
@@ -64,7 +78,7 @@ Nota curta: **Saqqara: três sarcófagos ligados à família de Ramsés II** O E
 
 WAS Newswire · Story of the Week · Archaeology and history
 
-# Egypt unveils three sarcophagi linked to the prince who restored pyramids
+# Egypt unveils three sarcophagi linked to a son of Ramses II
 
 *An 11-metre shaft at Saqqara held the names of Khaemwaset, son of Ramses II, and Queen Isetnofret. Experts are already debating who owned each piece, and whether this was the original tomb.*
 
@@ -76,7 +90,7 @@ The dig is run by the Supreme Council of Antiquities with Misr University for Sc
 
 The first chamber, full of rubble, held two pink granite sarcophagi: the queen’s and, to its west, one attributed to Khaemwaset. The second chamber was sealed. Inside were another pink granite sarcophagus, with the prince’s name and titles, alabaster canopic jars, made to hold the organs of the dead, and amulets of carnelian, turquoise and faience.
 
-The Associated Press also mentions a sarcophagus and “remains” in another section, under the ramp. It is not clear whether this is a fourth piece or one of the three, or whether the remains are human.
+The Associated Press also mentions a sarcophagus and “remains” in another section, under the ramp. HeritageDaily and Egyptian Streets say they are human, without saying who identified them. Nor is it clear whether this is a fourth piece or one of the three.
 
 ### The prince who labelled the pyramids
 
@@ -88,7 +102,7 @@ Where he was buried is an old question. In the 19th century, the Frenchman Augus
 
 ### Tomb or hiding place?
 
-The acting head of the Council of Antiquities himself, Hisham El-Leithy, said on television that the shaft was reused as a hiding place for coffins, like a famous one in [[Luxor|/destinations/luxor-valley-of-the-kings]]. In his view, mother and son may first have been buried elsewhere. Peter Brand, of the University of Memphis in the United States, finds the tomb small and crude. He thinks it possible that the original one was robbed and the sarcophagi were moved here later.
+The acting head of the Council of Antiquities himself, Hisham El-Leithy, said on television that the shaft was reused as a hiding place for coffins, like a famous one in [[Luxor|/destinations/luxor-valley-of-the-kings]]. He says the prince’s original tomb has yet to be found. Peter Brand, of the University of Memphis in the United States, finds the tomb small and crude. He thinks it possible that the original one was robbed and the sarcophagi were moved here later.
 
 The names raise questions too. Susanna Thomas, of the Grand Egyptian Museum, reads on some of the jars the name of another son of Ramses II, Prince Ramses. One of the sarcophagi, she says, seems to have been donated to him by Khaemwaset. The Egyptologist Mansour Boraik thinks the sarcophagus beside the queen’s probably belongs to that brother. In his view, the announcement came before the inscriptions had been read carefully.
 
@@ -96,19 +110,33 @@ The names raise questions too. Susanna Thomas, of the Grand Egyptian Museum, rea
 
 - **Bodies.** The government has not said whether there are remains inside the three sarcophagi. Boraik says the two in the first chamber were empty. Ibrahem Badr, a conservator on the team, told Scientific American that the sarcophagi would be opened the following week and that neither chamber had been looted.
 - **Owners.** The mission says one of the prince’s two sarcophagi may have been made early in his life. A full reading of the inscriptions on the sarcophagi and jars has yet to be published.
-- **Place.** It is not known whether the shaft was the original tomb or a later hiding place.
+- **Place.** No study has yet shown that the shaft was a hiding place rather than the original tomb.
 - **Study.** There is no peer-reviewed paper yet. For the Egyptologist Monica Hanna, it is that publication, not the press conference, that will show how much the find matters.
 - **Visits.** The shaft is closed to the public, with no opening date. Nor has it been decided whether the pieces will go to a museum.
 
 Números: 11 m the depth of the shaft · 3 pink granite sarcophagi, in two chambers · 3200 years, roughly, is the age of the group
 
-Sources consulted on 24 December 2026: Ahram Online; Associated Press; CBS News; Youm7; Scientific American; Live Science; Smithsonian Magazine; Egyptian Streets; Bab Misr; Archaeology Wiki; British Museum; and Campbell Price in the journal Heritage (2022). Images: Wikimedia Commons.
+Sources consulted on 24 December 2026: Ahram Online; Associated Press; CBS News; Youm7; Scientific American; Live Science; Smithsonian Magazine; Egyptian Streets; HeritageDaily; The Past; Bab Misr; Archaeology Wiki; British Museum; and Campbell Price in the journal Heritage (2022). Images: Wikimedia Commons.
+
+Linha do tempo:
+
+- **c. 1280 BC** Khaemwaset, fourth son of Ramses II, is born. (Live Science; Ahram Online)
+- **c. 1225 BC** He dies before his father. His brother Merneptah will be the next pharaoh. (Live Science; Scientific American)
+- **1851** Auguste Mariette finds the Serapeum. (The Past)
+- **2020** The Egyptian team starts digging at Tabbet al-Geish. (Smithsonian Magazine; Youm7)
+- **21 December 2026** The government announces the shaft and the three sarcophagi. (Ahram Online)
+
+Aviso: The shaft is closed to the public. If you go to Saqqara, first check opening hours, open areas and safety with local authorities, guides and agencies.
+
+og_alt: Face of a ruined pyramid, with large smooth blocks of pale stone in the centre and loose rubble on both sides, under a blue sky with clouds
+
+Leia também: Pyramids of Giza (/destinations/pyramids-of-giza) · Luxor and the Valley of the Kings (/destinations/luxor-valley-of-the-kings) · Tutankhamun and the water boy (/accidental-discoveries/tutankhamun-water-boy)
 
 Legendas:
 
-- `Pyramid of Unas at Saqqara.jpg`: The pyramid of Unas at Saqqara in March 2023. Khaemwaset had an inscription with the pharaoh’s name carved on it. The newly announced shaft lies further south. (Foto: Darer101, CC BY-SA 4.0, via Wikimedia Commons)
+- `Khaemwaset Restoration Text on Pyramid of Unas 1.jpg`: The south face of the pyramid of Unas at Saqqara in February 2025. This is where Khaemwaset’s inscription stands. The newly announced shaft lies further south. (Foto: DominicPerryEgyptPodcast, CC0, via Wikimedia Commons)
 - `Standing statue of Khaemweset in the British Museum.jpg`: Statue of Khaemwaset, about 1260 BC, in the British Museum, London. (Foto: Szilas, CC BY-SA 4.0, via Wikimedia Commons)
-- `By ovedc - Serapeum of Saqqara - 04.jpg`: The Serapeum of Saqqara in October 2017. In the 19th century, Khaemwaset was thought to be buried there. (Foto: Ovedc, CC BY-SA 4.0, via Wikimedia Commons)
+- `By ovedc - Serapeum of Saqqara - 04.jpg`: Sarcophagus of an Apis bull in the Serapeum of Saqqara, October 2017. In the 19th century, Khaemwaset was thought to be buried there. (Foto: Ovedc, CC BY-SA 4.0, via Wikimedia Commons)
 
 SEO: **Saqqara: three sarcophagi and a son of Ramses II | WAS** (54) · An 11-metre shaft at Saqqara holds sarcophagi naming Prince Khaemwaset and Queen Isetnofret. What was found, and what is still unconfirmed. (139)
 
@@ -120,7 +148,7 @@ Nota curta: **Saqqara: three sarcophagi linked to the family of Ramses II** On 2
 
 Plantão WAS · Destacado de la semana · Arqueología e historia
 
-# Egipto anuncia tres sarcófagos ligados al príncipe que restauró pirámides
+# Egipto anuncia tres sarcófagos ligados a un hijo de Ramsés II
 
 *Un pozo de 11 metros en Saqqara guardaba los nombres de Khaemwaset, hijo de Ramsés II, y de la reina Isetnofret. Los especialistas ya discuten de quién era cada pieza y si aquella era la tumba original.*
 
@@ -132,7 +160,7 @@ La misión es del Consejo Supremo de Antigüedades con la Universidad Misr de Ci
 
 En la primera cámara, llena de escombros, había dos sarcófagos de granito rosa: el de la reina y, al oeste, uno atribuido a Khaemwaset. La segunda cámara estaba sellada. Dentro había otro sarcófago de granito rosa, con el nombre y los títulos del príncipe, vasos canopos de alabastro, hechos para guardar los órganos de los muertos, y amuletos de cornalina, turquesa y fayenza.
 
-Associated Press menciona además un sarcófago y “restos” en otro sector, bajo la rampa. No queda claro si es una cuarta pieza o una de las tres, ni si los restos son humanos.
+Associated Press menciona además un sarcófago y “restos” en otro sector, bajo la rampa. HeritageDaily y Egyptian Streets dicen que son humanos, sin indicar quién los identificó. Tampoco queda claro si es una cuarta pieza o una de las tres.
 
 ### El príncipe que puso nombres a las pirámides
 
@@ -144,7 +172,7 @@ Dónde fue enterrado es una vieja incógnita. En el siglo XIX, el francés Augus
 
 ### ¿Tumba o escondite?
 
-El propio jefe interino del Consejo de Antigüedades, Hisham El-Leithy, dijo en televisión que el pozo se reutilizó como escondite de ataúdes, como otro famoso en [[Lúxor|/destinations/luxor-valley-of-the-kings]]. Según él, madre e hijo pudieron ser enterrados antes en otro lugar. A Peter Brand, de la Universidad de Memphis, en Estados Unidos, la tumba le parece pequeña y tosca. Cree posible que la original fuera saqueada y que los sarcófagos se llevaran allí después.
+El propio jefe interino del Consejo de Antigüedades, Hisham El-Leithy, dijo en televisión que el pozo se reutilizó como escondite de ataúdes, como otro famoso en [[Lúxor|/destinations/luxor-valley-of-the-kings]]. Según él, la tumba original del príncipe aún no se ha encontrado. A Peter Brand, de la Universidad de Memphis, en Estados Unidos, la tumba le parece pequeña y tosca. Cree posible que la original fuera saqueada y que los sarcófagos se llevaran allí después.
 
 Los nombres también generan dudas. Susanna Thomas, del Gran Museo Egipcio, lee en algunos vasos el nombre de otro hijo de Ramsés II, el príncipe Ramsés. Según ella, uno de los sarcófagos parece haber sido donado a este por Khaemwaset. El egiptólogo Mansour Boraik cree probable que sea de ese hermano el sarcófago que está junto al de la reina. Para él, el anuncio llegó antes de una lectura cuidadosa de las inscripciones.
 
@@ -152,19 +180,33 @@ Los nombres también generan dudas. Susanna Thomas, del Gran Museo Egipcio, lee 
 
 - **Cuerpos.** El Gobierno no ha dicho si hay restos mortales dentro de los tres sarcófagos. Boraik afirma que los dos de la primera cámara estaban vacíos. Ibrahem Badr, conservador del equipo, dijo a Scientific American que los sarcófagos se abrirían la semana siguiente y que ninguna cámara fue saqueada.
 - **Dueños.** Según la misión, uno de los dos sarcófagos del príncipe pudo hacerse al comienzo de su vida. Falta publicar la lectura completa de las inscripciones de los sarcófagos y de los vasos.
-- **Lugar.** No se sabe si el pozo fue la tumba original o un escondite posterior.
+- **Lugar.** Falta un estudio que demuestre que el pozo fue un escondite y no la tumba original.
 - **Estudio.** Aún no hay un artículo revisado por otros científicos. Para la egiptóloga Monica Hanna, es esa publicación, y no la rueda de prensa, la que dirá cuánto vale el hallazgo.
 - **Visita.** El pozo está cerrado al público, sin fecha de apertura. Tampoco se ha decidido si las piezas irán a un museo.
 
 Números: 11 m de profundidad tiene el pozo · 3 sarcófagos de granito rosa, en dos cámaras · 3200 años, más o menos, tiene el conjunto
 
-Fuentes consultadas el 24 de diciembre de 2026: Ahram Online; Associated Press; CBS News; Youm7; Scientific American; Live Science; Smithsonian Magazine; Egyptian Streets; Bab Misr; Archaeology Wiki; Museo Británico; y Campbell Price, en la revista Heritage (2022). Imágenes: Wikimedia Commons.
+Fuentes consultadas el 24 de diciembre de 2026: Ahram Online; Associated Press; CBS News; Youm7; Scientific American; Live Science; Smithsonian Magazine; Egyptian Streets; HeritageDaily; The Past; Bab Misr; Archaeology Wiki; Museo Británico; y Campbell Price, en la revista Heritage (2022). Imágenes: Wikimedia Commons.
+
+Linha do tempo:
+
+- **c. 1280 a. C.** Nace Khaemwaset, cuarto hijo de Ramsés II. (Live Science; Ahram Online)
+- **c. 1225 a. C.** Muere antes que su padre. Su hermano Merneptah será el siguiente faraón. (Live Science; Scientific American)
+- **1851** Auguste Mariette halla el Serapeo. (The Past)
+- **2020** El equipo egipcio empieza a excavar en Tabbet al-Geish. (Smithsonian Magazine; Youm7)
+- **21/12/2026** El Gobierno anuncia el pozo y los tres sarcófagos. (Ahram Online)
+
+Aviso: El pozo está cerrado al público. Si vas a Saqqara, confirma antes los horarios, las zonas abiertas y la seguridad con las autoridades locales, guías y agencias.
+
+og_alt: Cara de una pirámide en ruinas, con grandes bloques lisos de piedra clara en el centro y piedras sueltas a los lados, bajo un cielo azul con nubes
+
+Leia também: Pirámides de Guiza (/destinations/pyramids-of-giza) · Lúxor y el Valle de los Reyes (/destinations/luxor-valley-of-the-kings) · Tutankamón y el niño aguador (/accidental-discoveries/tutankhamun-water-boy)
 
 Legendas:
 
-- `Pyramid of Unas at Saqqara.jpg`: La pirámide de Unas, en Saqqara, en marzo de 2023. Khaemwaset hizo grabar en ella una inscripción con el nombre del faraón. El pozo anunciado ahora está más al sur. (Foto: Darer101, CC BY-SA 4.0, via Wikimedia Commons)
+- `Khaemwaset Restoration Text on Pyramid of Unas 1.jpg`: La cara sur de la pirámide de Unas, en Saqqara, en febrero de 2025. En ella está la inscripción de Khaemwaset. El pozo anunciado ahora está más al sur. (Foto: DominicPerryEgyptPodcast, CC0, via Wikimedia Commons)
 - `Standing statue of Khaemweset in the British Museum.jpg`: Estatua de Khaemwaset, de hacia 1260 a. C., en el Museo Británico, en Londres. (Foto: Szilas, CC BY-SA 4.0, via Wikimedia Commons)
-- `By ovedc - Serapeum of Saqqara - 04.jpg`: El Serapeo de Saqqara, en octubre de 2017. En el siglo XIX se llegó a pensar que Khaemwaset estaba enterrado allí. (Foto: Ovedc, CC BY-SA 4.0, via Wikimedia Commons)
+- `By ovedc - Serapeum of Saqqara - 04.jpg`: Sarcófago de un toro Apis en el Serapeo de Saqqara, en octubre de 2017. En el siglo XIX se llegó a pensar que Khaemwaset estaba enterrado allí. (Foto: Ovedc, CC BY-SA 4.0, via Wikimedia Commons)
 
 SEO: **Saqqara: tres sarcófagos y el hijo de Ramsés II | WAS** (53) · Un pozo de 11 metros en Saqqara guarda sarcófagos con los nombres de Khaemwaset y la reina Isetnofret. Qué se halló y qué falta confirmar. (138)
 
@@ -176,7 +218,7 @@ Nota curta: **Saqqara: tres sarcófagos ligados a la familia de Ramsés II** Egi
 
 Fil WAS · Le sujet de la semaine · Archéologie et histoire
 
-# L’Égypte dévoile trois sarcophages liés au prince qui restaura des pyramides
+# L’Égypte dévoile trois sarcophages liés à un fils de Ramsès II
 
 *Un puits de 11 mètres à Saqqarah gardait les noms de Khâemouaset, fils de Ramsès II, et de la reine Isetnofret. Les spécialistes se demandent déjà à qui était chaque pièce, et si c’était bien la tombe d’origine.*
 
@@ -188,7 +230,7 @@ La mission réunit le Conseil suprême des antiquités et l’université Misr p
 
 La première chambre, pleine de gravats, abritait deux sarcophages de granit rose : celui de la reine et, à l’ouest, un autre attribué à Khâemouaset. La seconde chambre était scellée. Elle contenait un autre sarcophage de granit rose, au nom et aux titres du prince, des vases canopes en albâtre, faits pour garder les organes des morts, et des amulettes de cornaline, de turquoise et de faïence.
 
-L’Associated Press signale aussi un sarcophage et des « restes » dans un autre secteur, sous la rampe. On ne sait pas s’il s’agit d’une quatrième pièce ou de l’une des trois, ni si ces restes sont humains.
+L’Associated Press signale aussi un sarcophage et des « restes » dans un autre secteur, sous la rampe. HeritageDaily et Egyptian Streets les disent humains, sans préciser qui les a identifiés. On ne sait pas non plus s’il s’agit d’une quatrième pièce ou de l’une des trois.
 
 ### Le prince qui mit des noms sur les pyramides
 
@@ -200,7 +242,7 @@ Le lieu de sa sépulture est une vieille énigme. Au XIXe siècle, le Français 
 
 ### Tombe ou cachette ?
 
-Le chef par intérim du Conseil des antiquités lui-même, Hisham El-Leithy, a dit à la télévision que le puits avait été réutilisé comme cachette de cercueils, à l’image d’une autre, célèbre, à [[Louxor|/destinations/luxor-valley-of-the-kings]]. Selon lui, la mère et le fils ont pu être enterrés ailleurs auparavant. Peter Brand, de l’université de Memphis, aux États-Unis, juge la tombe petite et grossière. Il estime possible que l’originale ait été pillée et que les sarcophages aient été déplacés ici plus tard.
+Le chef par intérim du Conseil des antiquités lui-même, Hisham El-Leithy, a dit à la télévision que le puits avait été réutilisé comme cachette de cercueils, à l’image d’une autre, célèbre, à [[Louxor|/destinations/luxor-valley-of-the-kings]]. Selon lui, la tombe d’origine du prince n’a pas encore été trouvée. Peter Brand, de l’université de Memphis, aux États-Unis, juge la tombe petite et grossière. Il estime possible que l’originale ait été pillée et que les sarcophages aient été déplacés ici plus tard.
 
 Les noms posent aussi question. Susanna Thomas, du Grand Musée égyptien, lit sur certains vases le nom d’un autre fils de Ramsès II, le prince Ramsès. Selon elle, l’un des sarcophages semble lui avoir été offert par Khâemouaset. Pour l’égyptologue Mansour Boraik, le sarcophage voisin de celui de la reine est probablement celui de ce frère. À ses yeux, l’annonce est venue avant une lecture attentive des inscriptions.
 
@@ -208,25 +250,43 @@ Les noms posent aussi question. Susanna Thomas, du Grand Musée égyptien, lit s
 
 - **Corps.** Le gouvernement n’a pas dit s’il y a des restes humains dans les trois sarcophages. Boraik affirme que les deux de la première chambre étaient vides. Ibrahem Badr, restaurateur de l’équipe, a dit à Scientific American que les sarcophages seraient ouverts la semaine suivante et qu’aucune chambre n’avait été pillée.
 - **Propriétaires.** Selon la mission, l’un des deux sarcophages du prince a pu être fabriqué au début de sa vie. La lecture complète des inscriptions des sarcophages et des vases reste à publier.
-- **Lieu.** On ignore si le puits était la tombe d’origine ou une cachette plus tardive.
+- **Lieu.** Aucune étude n’a encore montré que le puits était une cachette, et non la tombe d’origine.
 - **Étude.** Aucun article relu par des pairs n’existe encore. Pour l’égyptologue Monica Hanna, c’est cette publication, et non la conférence de presse, qui dira ce que vaut la découverte.
 - **Visite.** Le puits est fermé au public, sans date d’ouverture. On n’a pas non plus décidé si les pièces iront dans un musée.
 
 Números: 11 m la profondeur du puits · 3 sarcophages de granit rose, dans deux chambres · 3200 ans environ, l’âge de l’ensemble
 
-Sources consultées le 24 décembre 2026 : Ahram Online ; Associated Press ; CBS News ; Youm7 ; Scientific American ; Live Science ; Smithsonian Magazine ; Egyptian Streets ; Bab Misr ; Archaeology Wiki ; British Museum ; et Campbell Price, dans la revue Heritage (2022). Images : Wikimedia Commons.
+Sources consultées le 24 décembre 2026 : Ahram Online ; Associated Press ; CBS News ; Youm7 ; Scientific American ; Live Science ; Smithsonian Magazine ; Egyptian Streets ; HeritageDaily ; The Past ; Bab Misr ; Archaeology Wiki ; British Museum ; et Campbell Price, dans la revue Heritage (2022). Images : Wikimedia Commons.
+
+Linha do tempo:
+
+- **v. 1280 av. J.-C.** Naissance de Khâemouaset, quatrième fils de Ramsès II. (Live Science; Ahram Online)
+- **v. 1225 av. J.-C.** Il meurt avant son père. Son frère Mérenptah sera le pharaon suivant. (Live Science; Scientific American)
+- **1851** Auguste Mariette retrouve le Sérapéum. (The Past)
+- **2020** L’équipe égyptienne commence à fouiller à Tabbet al-Geish. (Smithsonian Magazine; Youm7)
+- **21/12/2026** Le gouvernement annonce le puits et les trois sarcophages. (Ahram Online)
+
+Aviso: Le puits est fermé au public. Si vous allez à Saqqarah, vérifiez d’abord les horaires, les zones ouvertes et la sécurité auprès des autorités locales, des guides et des agences.
+
+og_alt: Face d’une pyramide en ruine, avec de grands blocs lisses de pierre claire au centre et des pierres éboulées de chaque côté, sous un ciel bleu nuageux
+
+Leia também: Pyramides de Gizeh (/destinations/pyramids-of-giza) · Louxor et la Vallée des Rois (/destinations/luxor-valley-of-the-kings) · Toutânkhamon et le petit porteur d’eau (/accidental-discoveries/tutankhamun-water-boy)
 
 Legendas:
 
-- `Pyramid of Unas at Saqqara.jpg`: La pyramide d’Ounas, à Saqqarah, en mars 2023. Khâemouaset y fit graver une inscription au nom du pharaon. Le puits annoncé aujourd’hui se trouve plus au sud. (Foto: Darer101, CC BY-SA 4.0, via Wikimedia Commons)
+- `Khaemwaset Restoration Text on Pyramid of Unas 1.jpg`: La face sud de la pyramide d’Ounas, à Saqqarah, en février 2025. C’est là que se trouve l’inscription de Khâemouaset. Le puits annoncé aujourd’hui est plus au sud. (Foto: DominicPerryEgyptPodcast, CC0, via Wikimedia Commons)
 - `Standing statue of Khaemweset in the British Museum.jpg`: Statue de Khâemouaset, vers 1260 av. J.-C., au British Museum, à Londres. (Foto: Szilas, CC BY-SA 4.0, via Wikimedia Commons)
-- `By ovedc - Serapeum of Saqqara - 04.jpg`: Le Sérapéum de Saqqarah, en octobre 2017. Au XIXe siècle, on a cru que Khâemouaset y était enterré. (Foto: Ovedc, CC BY-SA 4.0, via Wikimedia Commons)
+- `By ovedc - Serapeum of Saqqara - 04.jpg`: Sarcophage d’un taureau Apis au Sérapéum de Saqqarah, en octobre 2017. Au XIXe siècle, on a cru que Khâemouaset y était enterré. (Foto: Ovedc, CC BY-SA 4.0, via Wikimedia Commons)
 
 SEO: **Saqqarah : trois sarcophages, un fils de Ramsès II | WAS** (56) · À Saqqarah, un puits de 11 mètres abrite des sarcophages aux noms de Khâemouaset et d’Isetnofret. Ce qui est trouvé, ce qui reste à confirmer. (142)
 
 Nota curta: **Saqqarah : trois sarcophages liés à la famille de Ramsès II** L’Égypte a annoncé le 21 décembre un puits de 11 mètres dans le sud de Saqqarah, avec trois sarcophages vieux d’environ 3 200 ans. Selon le gouvernement, l’un est celui de la reine Isetnofret Ire et deux portent le nom de son fils, le prince Khâemouaset. On l’appelle le « premier égyptologue » pour avoir fait graver des inscriptions sur des pyramides déjà anciennes. D’autres spécialistes se demandent si toutes les pièces lui appartenaient, et si le puits était une tombe ou une cachette.
 
 ---
+
+Última checagem: 2026-12-24T18:48:00-03:00. 24/12/2026, 18h48: sem notícia da abertura dos sarcófagos. Próximas buscas: 28 e 30/12.
+
+Coordenadas: 29.8713, 31.2164. Ponto da necrópole, na Pirâmide de Degraus de Djoser. NÃO é o do poço, que está fechado.
 
 ## Fontes verificadas (não vão para a página)
 
@@ -240,8 +300,13 @@ Nota curta: **Saqqarah : trois sarcophages liés à la famille de Ramsès II** L
 - Scientific American, no Yahoo, 22/12/2026: https://www.yahoo.com/news/science/articles/newly-discovered-burial-shaft-egypt-142700176.html — Duas câmaras; conservador Ibrahem Badr; outros especialistas
 - Live Science, no Yahoo, 23/12/2026: https://www.yahoo.com/news/science/articles/3-200-old-tomb-egyptian-191732046.html — Peter Brand, Susanna Thomas, Nico Staring, Campbell Price
 - Smithsonian Magazine: https://www.smithsonianmag.com/smart-news/archaeologists-in-egypt-unearthed-a-3200-year-old-burial-shaft-and-three-sarcophagi-linked-to-the-royal-family-of-ramses-ii-180990106/ — Escavação desde 2020; visita sem data
-- Egyptian Streets, 24/12/2026: https://egyptianstreets.com/2026/12/24/three-sarcophagi-ramses-ii-wife-son-khaemwaset-saqqara/ — Hipótese do esconderijo, por El-Leithy; entulho; Boraik
+- Egyptian Streets, 24/12/2026: https://egyptianstreets.com/2026/12/24/three-sarcophagi-ramses-ii-wife-son-khaemwaset-saqqara/ — Hipótese do esconderijo, por El-Leithy; entulho; Boraik; diz “human remains” e credita à AP, que só escreveu “remains”
 - Bab Misr, em árabe: https://babmsr.com/the-temptation-of-prince-khaemwaset — Mansour Boraik: príncipe Ramsés, sarcófagos vazios
 - Archaeology Wiki, 22/12/2026: https://www.archaeology.wiki/blog/2026/12/22/burial-crypt-of-the-egyptologist-prince-found-in-saqqara/ — Descrição das duas câmaras; Mariette e o touro Ápis
 - Campbell Price, Heritage 5(3), 2022 (revisado por pares): https://mdpi.com/2571-9408/5/3/115 — Inscrições nas pirâmides; crítica ao rótulo de primeiro egiptólogo
+- HeritageDaily, 22/12/2026: https://www.heritagedaily.com/2026/12/burial-chamber-linked-to-son-of-ramses-ii-uncovered-at-saqqara/160456 — Fala em restos humanos sob a rampa, sem dizer quem os identificou
+- Youm7, 21/12/2026, em árabe: https://www.youm7.com/story/2026/12/21/%D9%87%D8%B4%D8%A7%D9%85-%D8%A7%D9%84%D9%84%D9%8A%D8%AB%D9%8A-%D9%8A%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D8%B4%D9%81-%D8%A7%D9%84%D8%A3%D8%AB%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A6%D9%8A-%D9%81%D9%8A-%D8%B3%D9%82%D8%A7%D8%B1%D8%A9/7664005 — El-Leithy: o túmulo original do príncipe ainda não foi achado
+- Al-Shorouk, em árabe, 21/12/2026: https://www.shorouknews.com/news/view.aspx?cdate=21122026&id=f6750784-9ac6-4544-82c6-daa9eb75d14d — El-Leithy, de novo: o túmulo do príncipe ainda não foi achado; o poço é um esconderijo
+- El Balad, em árabe, 23/12/2026: https://www.elbalad.news/7228610 — Fala em restos humanos sob a passagem, a partir da AP; sem resultado sobre múmias nos três sarcófagos
+- The Past, Mariette e o Serapeum: https://the-past.com/ancient-egypt/137/the-picture-desk/the-discovery-of-the-serapeum-of-saqqara/ — Serapeum em 1851
 - Museu Britânico, EA947: https://www.britishmuseum.org/collection/object/Y_EA947 — Descrição e data da estátua
