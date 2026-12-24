@@ -1,15 +1,16 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 949 erros: 0
-lista: 263; faltam: 9
-ok Anguille_d_Europe__Anguilla_anguilla___Ifremer_00673-78548_-e821ea8 (1920, 1083)
-ok Auyantepui_of_Venezuela-f8a9e6ff (1920, 1301)
-ok Carte_postale-Oiseau_blanc-1927-ac55634c (1200, 761)
+novas: 0 prontas: 958 erros: 0
+lista: 272; faltam: 10
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006-54139977 (1920, 1280)
-ok Manuscrito_512_01-c8c1ec66 (1358, 2012)
-ok PP-VLU_Boeing_707-323C-6d14ae90 (1920, 1328)
-ok Pedra_do_Ing__-_inscri__es_rupestres_entalhadas-333e5007 (1920, 1277)
-ok USS_Cyclops__1910-1918__-_19-N-13451-51d5eae7 (1920, 1334)
-novas: 8 prontas: 957 erros: 1
+ok EbonAtoll-7c0fa3ca (1920, 1440)
+ok Eua_National_Park-957f3fb1 (1920, 1280)
+ok HMAS_Adelaide_Tobruk_1992-3d94e4e8 (1920, 1250)
+ok Henderson-north-f7e97276 (1920, 1139)
+ok Hilo_Bay_from_Liliu_okalani_Park-41194d0d (1920, 1280)
+ok ISS-38_Galapagos_Islands-e8eaedd6 (1920, 1278)
+ok National_Maritime_Museum_Cornwall__8831_-5e115f99 (1920, 1275)
+ok The_Niger_delta-51b86c60 (1920, 1920)
+ok Tromelin_by_franek2-50690b80 (1920, 1440)
+novas: 9 prontas: 967 erros: 1
