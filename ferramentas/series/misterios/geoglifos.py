@@ -2,7 +2,7 @@
 # Foto: figura 2 de Pärssinen et al., Nature, 29/7/2026, CC BY 4.0, 1023 x 457 no Commons. A foto "Fazenda Colorada.jpg" (Saunaluoma, CC BY-SA 3.0) só tem 344 x 512: pequena demais.
 # Página do Commons lida pelo índice da busca (a abertura direta falhou). A imagem não foi vista: olhar antes de publicar e ajustar o alt.
 D={
-'slug':'acre-geoglyphs-open-questions','id':'PENDENTE','selo':'aberto',
+'slug':'acre-geoglyphs-open-questions','id':'6b2cefee92fabb0f07da7bec','selo':'aberto',
 'nome':{'pt':'Geoglifos do Acre: o que falta saber','en':'The Acre Geoglyphs: What We Still Don’t Know','es':'Geoglifos de Acre: lo que falta saber','fr':'Géoglyphes de l’Acre : ce qu’on ignore encore'},
 'onde':{'pt':'Acre, Brasil','en':'Acre, Brazil','es':'Acre, Brasil','fr':'Acre, Brésil'},
 'quando':{'pt':'De 600 a.C. a 1300 d.C., conforme a fonte','en':'600 BC to AD 1300, depending on the source','es':'De 600 a. C. a 1300 d. C., según la fuente','fr':'De 600 av. J.-C. à 1300 apr. J.-C., selon la source'},
@@ -16,8 +16,8 @@ D={
 'en':'Indigenous work, with 432 structures found by laser in a single survey. What has been mapped, what is projection and what remains unanswered.',
 'es':'Obra indígena, con 432 estructuras halladas por láser en un solo estudio. Qué está mapeado, qué es proyección y qué sigue sin respuesta.',
 'fr':'Une œuvre autochtone : 432 structures repérées au laser en un seul relevé. Ce qui est cartographié, ce qui est projeté, ce qu’on ignore.'},
-'foto':{'chave':'PENDENTE','arquivo':'Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png','w':1023,
-'alt':{'pt':'Imagens do relevo feitas a laser, coloridas pela altitude, com seis exemplos de estruturas de terra do sudoeste da Amazônia','en':'Laser images of the ground, coloured by height, showing six examples of earthworks in southwestern Amazonia','es':'Imágenes del relieve hechas con láser, coloreadas según la altura, con seis ejemplos de estructuras de tierra del suroeste de la Amazonia','fr':'Images du relief obtenues au laser, colorées selon l’altitude, montrant six exemples de structures de terre du sud-ouest de l’Amazonie'},
+'foto':{'chave':'Diverse_Aquiry_earthwork_types_with_their_topographical_cont-71c751cf','arquivo':'Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png','w':1023,
+'alt':{'pt':'Imagens do relevo feitas a laser, coloridas pela altitude, com exemplos de estruturas de terra do sudoeste da Amazônia','en':'Laser images of the ground, coloured by height, showing examples of earthworks in southwestern Amazonia','es':'Imágenes del relieve hechas con láser, coloreadas según la altura, con ejemplos de estructuras de tierra del suroeste de la Amazonia','fr':'Images du relief obtenues au laser, colorées selon l’altitude, montrant des exemples de structures de terre du sud-ouest de l’Amazonie'},
 'leg':{'pt':'Estruturas de terra vistas a laser, sem a floresta. Imagem: Pärssinen et al., <em>Nature</em>, 2026, CC BY 4.0, via','en':'Earthworks seen by laser, with the forest removed. Image: Pärssinen et al., <em>Nature</em>, 2026, CC BY 4.0, via','es':'Estructuras de tierra vistas con láser, sin la selva. Imagen: Pärssinen et al., <em>Nature</em>, 2026, CC BY 4.0, vía','fr':'Structures de terre vues au laser, sans la forêt. Image : Pärssinen et al., <em>Nature</em>, 2026, CC BY 4.0, via'}},
 'lead':{
 'pt':'Comecemos pelo que não é mistério: os geoglifos do Acre são obra de povos indígenas. Foram eles que cavaram, sem ferramenta de metal, valetas largas em forma de círculo e de quadrado, ligadas por caminhos. Isso está provado. As perguntas são outras. Para que serviam? Quem eram, exatamente, aquelas pessoas? E por que pararam?',

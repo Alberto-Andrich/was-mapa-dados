@@ -2,7 +2,7 @@
 # Foto: "USS Cyclops (1910-1918) - 19-N-13451.jpg", fotógrafo desconhecido, Marinha dos EUA, rio Hudson, 3/10/1911, domínio público, 5780 x 4017.
 # Página do Commons lida pelo índice da busca (a abertura direta falhou). A imagem não foi vista: olhar antes de publicar e ajustar o alt.
 D={
-'slug':'uss-cyclops-1918','id':'PENDENTE','selo':'aberto',
+'slug':'uss-cyclops-1918','id':'6b2cefee92fabb0f07da7bf6','selo':'aberto',
 'nome':{'pt':'USS Cyclops, o navio que saiu do Brasil e sumiu','en':'USS Cyclops, the Ship That Left Brazil and Vanished','es':'USS Cyclops, el barco que salió de Brasil y desapareció','fr':'USS Cyclops, le navire parti du Brésil et disparu'},
 'onde':{'pt':'Atlântico, depois de Barbados','en':'Atlantic, after Barbados','es':'Atlántico, después de Barbados','fr':'Atlantique, après la Barbade'},
 'quando':{'pt':'Março de 1918','en':'March 1918','es':'Marzo de 1918','fr':'Mars 1918'},
@@ -16,7 +16,7 @@ D={
 'en':'A dead engine, very heavy ore and rough seas: what is known about USS Cyclops, lost in March 1918, without the Bermuda Triangle.',
 'es':'Un motor averiado, mineral muy pesado y mala mar: qué se sabe del USS Cyclops, perdido en marzo de 1918, sin Triángulo de las Bermudas.',
 'fr':'Un moteur en panne, un minerai très lourd, une mer forte : ce que l’on sait du USS Cyclops, perdu en mars 1918, sans triangle des Bermudes.'},
-'foto':{'chave':'PENDENTE','arquivo':'USS Cyclops (1910-1918) - 19-N-13451.jpg',
+'foto':{'chave':'USS_Cyclops__1910-1918__-_19-N-13451-51d5eae7','arquivo':'USS Cyclops (1910-1918) - 19-N-13451.jpg',
 'alt':{'pt':'O navio USS Cyclops ancorado no rio Hudson, em Nova York, em 3 de outubro de 1911','en':'The ship USS Cyclops at anchor in the Hudson River, New York, on 3 October 1911','es':'El barco USS Cyclops fondeado en el río Hudson, en Nueva York, el 3 de octubre de 1911','fr':'Le navire USS Cyclops à l’ancre dans l’Hudson, à New York, le 3 octobre 1911'},
 'leg':{'pt':'O USS Cyclops em Nova York, em 1911. Foto: Marinha dos Estados Unidos, domínio público, via','en':'USS Cyclops in New York, 1911. Photo: United States Navy, public domain, via','es':'El USS Cyclops en Nueva York, en 1911. Foto: Marina de Estados Unidos, dominio público, vía','fr':'Le USS Cyclops à New York, en 1911. Photo : marine des États-Unis, domaine public, via'}},
 'lead':{

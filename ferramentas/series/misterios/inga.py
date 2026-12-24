@@ -2,7 +2,7 @@
 # Foto: "Pedra do Ingá - inscrições rupestres entalhadas.jpg", Claudio JJ (obra própria), 1/7/2013, CC BY-SA 4.0, 3008 x 2000.
 # Página do Commons lida pelo índice da busca (a abertura direta falhou). A imagem não foi vista: olhar antes de publicar e ajustar o alt.
 D={
-'slug':'inga-stone-brazil','id':'PENDENTE','selo':'aberto',
+'slug':'inga-stone-brazil','id':'6b2cefee92fabb0f07da7bf1','selo':'aberto',
 'nome':{'pt':'Pedra do Ingá: o que ela diz?','en':'The Ingá Stone: What Does It Say?','es':'La Piedra de Ingá: ¿qué dice?','fr':'La pierre d’Ingá : que dit-elle ?'},
 'onde':{'pt':'Paraíba, Brasil','en':'Paraíba, Brazil','es':'Paraíba, Brasil','fr':'Paraíba, Brésil'},
 'quando':{'pt':'Data desconhecida','en':'Date unknown','es':'Fecha desconocida','fr':'Date inconnue'},
@@ -16,7 +16,7 @@ D={
 'en':'The Indigenous engravings of Paraíba are not Phoenician writing, nor a proven star map. What archaeologists have measured, and what is missing.',
 'es':'Los grabados indígenas de Paraíba no son escritura fenicia ni un mapa de estrellas probado. Qué midieron los arqueólogos y qué falta saber.',
 'fr':'Les gravures autochtones du Paraíba ne sont ni une écriture phénicienne, ni une carte du ciel prouvée. Ce qui a été mesuré, ce qui manque.'},
-'foto':{'chave':'PENDENTE','arquivo':'Pedra do Ingá - inscrições rupestres entalhadas.jpg',
+'foto':{'chave':'Pedra_do_Ing__-_inscri__es_rupestres_entalhadas-333e5007','arquivo':'Pedra do Ingá - inscrições rupestres entalhadas.jpg',
 'alt':{'pt':'Gravuras rupestres entalhadas na rocha da Pedra do Ingá, na Paraíba','en':'Engravings cut into the rock of the Ingá Stone, in Paraíba, Brazil','es':'Grabados tallados en la roca de la Piedra de Ingá, en Paraíba, Brasil','fr':'Gravures creusées dans la roche de la pierre d’Ingá, au Paraíba, au Brésil'},
 'leg':{'pt':'As gravuras da Pedra do Ingá. Foto: Claudio JJ, CC BY-SA 4.0, via','en':'The engravings of the Ingá Stone. Photo: Claudio JJ, CC BY-SA 4.0, via','es':'Los grabados de la Piedra de Ingá. Foto: Claudio JJ, CC BY-SA 4.0, vía','fr':'Les gravures de la pierre d’Ingá. Photo : Claudio JJ, CC BY-SA 4.0, via'}},
 'lead':{

@@ -2,7 +2,7 @@
 # Foto: "Anguille d'Europe (Anguilla anguilla) (Ifremer 00673-78548).jpg", Damien Delaunay / Ifremer, 2019, CC BY 4.0, 5984 x 3376.
 # Página do Commons lida pelo índice da busca (a abertura direta falhou). A imagem não foi vista: olhar antes de publicar e ajustar o alt.
 D={
-'slug':'eels-sargasso-sea-spawning','id':'PENDENTE','selo':'quase',
+'slug':'eels-sargasso-sea-spawning','id':'6b2cefee92fabb0f07da7bdd','selo':'quase',
 'nome':{'pt':'Onde nascem as enguias','en':'Where Eels Are Born','es':'Dónde nacen las anguilas','fr':'Où naissent les anguilles'},
 'onde':{'pt':'Mar dos Sargaços, Atlântico','en':'Sargasso Sea, Atlantic','es':'Mar de los Sargazos, Atlántico','fr':'Mer des Sargasses, Atlantique'},
 'quando':{'pt':'Desde 1904','en':'Since 1904','es':'Desde 1904','fr':'Depuis 1904'},
@@ -16,7 +16,7 @@ D={
 'en':'A hundred years of searching, 26 tagged eels and not one egg: what science knows, and has yet to see, about how eels reproduce.',
 'es':'Cien años de búsqueda, 26 anguilas con transmisor y ningún huevo: qué sabe la ciencia, y qué falta ver, sobre cómo se reproducen.',
 'fr':'Cent ans de recherche, 26 anguilles équipées de balises et aucun œuf : ce que la science sait, et n’a pas encore vu, de leur reproduction.'},
-'foto':{'chave':'PENDENTE','arquivo':"Anguille d'Europe (Anguilla anguilla) (Ifremer 00673-78548).jpg",
+'foto':{'chave':'Anguille_d_Europe__Anguilla_anguilla___Ifremer_00673-78548_-e821ea8','arquivo':"Anguille d'Europe (Anguilla anguilla) (Ifremer 00673-78548).jpg",
 'alt':{'pt':'Uma enguia-europeia, peixe de corpo comprido como o de uma cobra, capturada numa campanha científica em 2019','en':'A European eel, a fish with a long, snake-like body, caught during a scientific survey in 2019','es':'Una anguila europea, pez de cuerpo alargado como el de una serpiente, capturada en una campaña científica en 2019','fr':'Une anguille d’Europe, poisson au corps de serpent, capturée lors d’une campagne scientifique en 2019'},
 'leg':{'pt':'Enguia-europeia (<em>Anguilla anguilla</em>), da campanha NURSE 2019. Foto: Damien Delaunay, Ifremer, CC BY 4.0, via','en':'European eel (<em>Anguilla anguilla</em>), from the NURSE 2019 survey. Photo: Damien Delaunay, Ifremer, CC BY 4.0, via','es':'Anguila europea (<em>Anguilla anguilla</em>), de la campaña NURSE 2019. Foto: Damien Delaunay, Ifremer, CC BY 4.0, vía','fr':'Anguille d’Europe (<em>Anguilla anguilla</em>), campagne NURSE 2019. Photo : Damien Delaunay, Ifremer, CC BY 4.0, via'}},
 'lead':{
