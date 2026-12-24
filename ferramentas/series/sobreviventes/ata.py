@@ -14,7 +14,7 @@ D={
 'es':'La historia verificada de los seis adolescentes de Tonga que vivieron 15 meses en la isla de ʻAta, contada desde sus propias palabras.',
 'fr':'L’histoire vérifiée des six adolescents des Tonga qui ont vécu 15 mois sur l’île de ʻAta, racontée d’après leurs propres mots.'},
 'foto':{'chave':'_Ata_150211247_3204891b17_o-e3690fb3','arquivo':"'Ata 150211247 3204891b17 o.jpg",'w':1276,
-'alt':{'pt':'A ilha de ʻAta vista do espaço, sozinha no mar azul','en':'ʻAta island seen from space, alone in the blue sea','es':'La isla de ʻAta vista desde el espacio, sola en el mar azul','fr':'L’île de ʻAta vue de l’espace, seule dans la mer bleue'},
+'alt':{'pt':'Imagem de satélite de uma ilha pequena, verde e cinza, com espuma branca na costa e nuvens em volta','en':'Satellite image of a small green and grey island with white surf along the coast and clouds around it','es':'Imagen de satélite de una isla pequeña, verde y gris, con espuma blanca en la costa y nubes alrededor','fr':'Image satellite d’une petite île verte et grise, bordée d’écume blanche et entourée de nuages'},
 'leg':{'pt':'ʻAta, a ilha mais ao sul de Tonga, vista por satélite. Imagem: NASA, domínio público, via','en':'ʻAta, the southernmost island of Tonga, seen by satellite. Image: NASA, public domain, via','es':'ʻAta, la isla más austral de Tonga, vista por satélite. Imagen: NASA, dominio público, vía','fr':'ʻAta, l’île la plus au sud des Tonga, vue par satellite. Image : NASA, domaine public, via'}},
 'lead':{
 'pt':'Eram seis alunos de um internato de Nukuʻalofa, a capital de Tonga, e estavam fartos da escola. Numa noite de junho de 1965, pegaram o barco de um pescador, sem pedir, e saíram para o mar. Não levavam bússola. Não contaram a ninguém.',

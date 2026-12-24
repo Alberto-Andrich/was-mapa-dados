@@ -14,3 +14,6 @@
 - Fim das buscas de Benigno: 1846 (apoio retirado) e 1849 (encerradas, outro artigo na Redalyc). Dizer as duas coisas.
 - FALTOU: Richard Burton (Explorations of the Highlands of the Brazil, 1869), com a primeira tradução para o inglês, atribuída a Isabel Burton (Colavito); e Euclides da Cunha, que em Os sertões chama o caso de lenda (Redalyc). Acrescentar.
 - Ligar a Fawcett. Fotos: 10 páginas do manuscrito no Commons, domínio público. Conferir a licença ao processar.
+## Caso 5, enguias, recebido 23/12/2026 23h57: APROVADO como pesquisa (não conferido na web por nós; abrir S1, S2 e S4 antes de escrever)
+- Acrescentar: Anguilla anguilla está criticamente ameaçada (IUCN), com fonte; e quem achou a ligação larva-enguia (Grassi e Calandruccio, 1896), a conferir.
+- S3, S5 e S9 só vistos no índice: abrir antes de citar.
