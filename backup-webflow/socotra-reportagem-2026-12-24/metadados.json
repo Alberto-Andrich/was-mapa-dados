@@ -1,0 +1,196 @@
+{
+ "pagina": "6b0758ef3ca17c7561d8f6c0",
+ "openGraph_imageAssetId_todas": "6b07573a9a1a121330fb7b24",
+ "lastUpdated": "2026-12-08T21:56:15.202Z",
+ "draft": false,
+ "linguas": {
+  "pt": {
+   "seo": {
+    "title": "Socotra: a ilha do sangue de dragão | Grande reportagem | WAS",
+    "description": "Socotra, no Iêmen: dragoeiros, plantas que só existem ali, a caverna de Hoq, o povo soqotri, mapa da WAS e como ir com segurança em 2026 e 2027."
+   },
+   "openGraph": {
+    "title": "Socotra: a ilha do sangue de dragão",
+    "description": "A ilha mais estranha do planeta: dragoeiros, árvores-garrafa, 2 mil anos de navegantes e o que um aventureiro precisa saber para ir hoje.",
+    "titleCopied/descriptionCopied (como lido)": null
+   }
+  },
+  "en": {
+   "seo": {
+    "title": "Socotra: the dragon's blood island | WAS",
+    "description": "Dragon trees, endemic plants and wildlife, Hoq Cave and the Soqotri people, plus a practical 2026–2027 guide to reaching Socotra, Yemen. A WAS feature story."
+   },
+   "openGraph": {
+    "title": "Socotra: the dragon's blood island",
+    "description": "The strangest island on the planet: dragon trees, bottle trees, 2,000 years of seafarers and what an adventurer needs to know to go today.",
+    "titleCopied/descriptionCopied (como lido)": true
+   }
+  },
+  "es": {
+   "seo": {
+    "title": "Socotra: la isla de la sangre de dragón | WAS",
+    "description": "Dragos, plantas y fauna endémicas, la cueva de Hoq y el pueblo soqotri, con una guía práctica 2026–2027 para llegar a Socotra, Yemen. Gran reportaje de la WAS."
+   },
+   "openGraph": {
+    "title": "Socotra: la isla de la sangre de dragón",
+    "description": "La isla más extraña del planeta: dragos, árboles botella, 2.000 años de navegantes y lo que un aventurero necesita saber para ir hoy.",
+    "titleCopied/descriptionCopied (como lido)": true
+   }
+  },
+  "fr": {
+   "seo": {
+    "title": "Socotra : l’île du sang-dragon | Grand reportage | WAS",
+    "description": "Socotra, au Yémen : dragonniers, plantes uniques au monde, la grotte de Hoq, le peuple soqotri, carte de la WAS et comment s’y rendre en sécurité en 2026-27."
+   },
+   "openGraph": {
+    "title": "Socotra : l’île du sang-dragon",
+    "description": "L’île la plus étrange de la planète : dragonniers, arbres-bouteilles, 2 000 ans de navigateurs et ce qu’un aventurier doit savoir pour y aller aujourd’hui.",
+    "titleCopied/descriptionCopied (como lido)": null
+   }
+  }
+ },
+ "jsonLd_pt": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "Article",
+    "about": {
+     "@type": "Place",
+     "containedInPlace": {
+      "@type": "Country",
+      "name": "Iêmen"
+     },
+     "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 12.46,
+      "longitude": 53.82
+     },
+     "name": "Socotra"
+    },
+    "author": {
+     "@type": "Organization",
+     "name": "World Adventure Society"
+    },
+    "dateModified": "2026-11-25",
+    "datePublished": "2026-11-25",
+    "description": "Grande reportagem da World Adventure Society sobre Socotra, no Iêmen: o dragoeiro e as plantas únicas, os bichos, a caverna de Hoq, o povo soqotri e um guia prático para viajar em 2026 e 2027.",
+    "headline": "Socotra: a ilha do sangue de dragão",
+    "image": "https://s3.amazonaws.com/webflow-prod-assets/5c8fb586e1e6032286bcf1ef/6b07573a9a1a121330fb7b24_socotra-hero.jpg",
+    "inLanguage": "pt-BR",
+    "mainEntityOfPage": "https://www.worldadventuresociety.org/mundo-was/socotra",
+    "publisher": {
+     "@type": "Organization",
+     "name": "World Adventure Society",
+     "url": "https://www.worldadventuresociety.org"
+    }
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "item": "https://www.worldadventuresociety.org/",
+      "name": "Início",
+      "position": 1
+     },
+     {
+      "@type": "ListItem",
+      "item": "https://www.worldadventuresociety.org/mundo-was",
+      "name": "Mundo WAS",
+      "position": 2
+     },
+     {
+      "@type": "ListItem",
+      "item": "https://www.worldadventuresociety.org/mundo-was/socotra",
+      "name": "Socotra: a ilha do sangue de dragão",
+      "position": 3
+     }
+    ]
+   }
+  ]
+ },
+ "jsonLd_en": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "Article",
+    "headline": "Socotra: the dragon's blood island",
+    "url": "https://www.worldadventuresociety.org/en/mundo-was/socotra",
+    "inLanguage": "en"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.worldadventuresociety.org/en"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Socotra: the dragon's blood island",
+      "item": "https://www.worldadventuresociety.org/en/mundo-was/socotra"
+     }
+    ]
+   }
+  ]
+ },
+ "jsonLd_es": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "Article",
+    "headline": "Socotra: la isla de la sangre de dragón",
+    "url": "https://www.worldadventuresociety.org/es/mundo-was/socotra",
+    "inLanguage": "es"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Inicio",
+      "item": "https://www.worldadventuresociety.org/es"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Socotra: la isla de la sangre de dragón",
+      "item": "https://www.worldadventuresociety.org/es/mundo-was/socotra"
+     }
+    ]
+   }
+  ]
+ },
+ "jsonLd_fr": {
+  "@context": "https://schema.org",
+  "@graph": [
+   {
+    "@type": "Article",
+    "headline": "Socotra : l’île du sang-dragon",
+    "url": "https://www.worldadventuresociety.org/fr/mundo-was/socotra",
+    "inLanguage": "fr"
+   },
+   {
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Accueil",
+      "item": "https://www.worldadventuresociety.org/fr"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Socotra : l’île du sang-dragon",
+      "item": "https://www.worldadventuresociety.org/fr/mundo-was/socotra"
+     }
+    ]
+   }
+  ]
+ }
+}

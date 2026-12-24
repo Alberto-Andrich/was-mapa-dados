@@ -1,0 +1,81 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "itens": [
+  {
+   "id": "6b2c747b9ad66f8944a3ae6c",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "fieldData": {
+    "exploradores-que-passaram-por-aqui": [
+     "6b2d57efb79008d25845db25"
+    ]
+   }
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae6c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "fieldData": {
+    "exploradores-que-passaram-por-aqui": [
+     "6b2d57efb79008d25845db25"
+    ]
+   }
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae6c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "fieldData": {
+    "exploradores-que-passaram-por-aqui": [
+     "6b2d57efb79008d25845db25"
+    ]
+   }
+  },
+  {
+   "id": "6b2c747b9ad66f8944a3ae6c",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "fieldData": {
+    "exploradores-que-passaram-por-aqui": [
+     "6b2d57efb79008d25845db25"
+    ]
+   }
+  },
+  {
+   "id": "6b2ce5128252e34827017d3a",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "fieldData": {
+    "exploradores-que-passaram-por-aqui": [
+     "6b2d57efb79008d25845db1b",
+     "6b2d57efb79008d25845db20"
+    ]
+   }
+  },
+  {
+   "id": "6b2ce5128252e34827017d3a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "fieldData": {
+    "exploradores-que-passaram-por-aqui": [
+     "6b2d57efb79008d25845db1b",
+     "6b2d57efb79008d25845db20"
+    ]
+   }
+  },
+  {
+   "id": "6b2ce5128252e34827017d3a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "fieldData": {
+    "exploradores-que-passaram-por-aqui": [
+     "6b2d57efb79008d25845db1b",
+     "6b2d57efb79008d25845db20"
+    ]
+   }
+  },
+  {
+   "id": "6b2ce5128252e34827017d3a",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "fieldData": {
+    "exploradores-que-passaram-por-aqui": [
+     "6b2d57efb79008d25845db1b",
+     "6b2d57efb79008d25845db20"
+    ]
+   }
+  }
+ ]
+}
