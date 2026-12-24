@@ -97,6 +97,7 @@ def main():
                 o['sem'].append(q); conta['sem ponto'] += l == 'pt'; continue
             q.update(x=round(r['lon'], 3), y=round(r['lat'], 3), t=G.corta(G.tx(f.get('resumo') or ''), 220))
             if r['precisao'] != 'cidade': q['p'] = r['precisao'][0]  # r = região, d = disputado
+            elif r.get('ponto') == 'aproximado': q['p'] = 'a'  # a = lugar certo, ponto posto à mão: o card diz que é aproximado
             ft = foto(f)
             if ft: q['f'], q['fc'] = ft
             elif l == 'pt': conta['sem retrato leve com crédito'] += 1; log.append(f'  {s}: sem retrato leve com crédito')

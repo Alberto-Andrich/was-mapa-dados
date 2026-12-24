@@ -1,6 +1,6 @@
 # Mapa da aventura: base dos Grandes exploradores (24/12/2026)
 
-Pedido do Alberto: exploradores no mapa, na cidade natal; o card diz onde a pessoa nasceu; gente nova entra sozinha. Aqui estão os dados e a rotina. A camada visual vem depois. **Nada foi enviado ao GitHub nem publicado.**
+Pedido do Alberto: exploradores no mapa, na cidade natal; o card diz onde a pessoa nasceu; gente nova entra sozinha. Aqui estão os dados e a rotina. A camada está em `mapa-aventura-v98.js` (ver `ferramentas/mapa/LEIA.md`).
 
 ## Arquivos
 | Arquivo | O que é |
@@ -22,7 +22,7 @@ Pedido do Alberto: exploradores no mapa, na cidade natal; o card diz onde a pess
 | pais | 11 | 10 | não |
 | desconhecido | 2 | 1 | não |
 
-No teste: 233 pessoas no mapa e 13 sem ponto. Essas 13 vão numa lista à parte (`sem`), para a página de Exploradores poder mostrar o nome e a frase.
+Nos arquivos de produção (24/12): 255 pessoas no mapa e 15 sem ponto. Essas 15 vão numa lista à parte (`sem`), para a página de Exploradores poder mostrar o nome e a frase.
 
 ## Quanto está confirmado
 | `confirmacao` | Quantos | O que quer dizer |
@@ -42,7 +42,7 @@ O ponto é sempre o centro da cidade ou da vila, nunca a casa. Pessoa viva: só 
 
 ## Formato do arquivo do mapa (`exploradores-1-{língua}.json`, cerca de 37 KB comprimido)
 - `cats`: `[código, nome, cor]`. São 12: as 11 do CMS e Heróis Invisíveis, que no CMS estão sem categoria principal.
-- `e` (no mapa): `s` endereço, `n` nome, `c` categoria (posição em `cats`), `k` anos, **`fr` frase “Nasceu em…”**, `l` lugar, `x`, `y`, `t` resumo, `f` foto leve (em `v1/`), `fc` crédito, `p` (`r` região, `d` disputado), `nt` nota.
+- `e` (no mapa): `s` endereço, `n` nome, `c` categoria (posição em `cats`), `k` anos, **`fr` frase “Nasceu em…”**, `l` lugar, `x`, `y`, `t` resumo, `f` foto leve (em `v1/`), `fc` crédito, `p` (`r` região, `d` disputado, `a` ponto aproximado de lugar certo), `nt` nota.
 - `sem`: os mesmos campos, sem ponto, resumo e foto.
 
 A foto é a primeira da ficha. Nem sempre é um retrato (a de Susi, por exemplo, é uma cabana).
@@ -57,14 +57,14 @@ A foto é a primeira da ficha. Nem sempre é um retrato (a de Susi, por exemplo,
 
 ## Como ligar
 1. Enviar ao GitHub esta pasta e o `mapa-exploradores.yml`.
-2. Rodar “Mapa: exploradores” uma vez. Ela cria `v1/mapa-aventura/exploradores/`.
+2. Os arquivos já estão em `v1/mapa-aventura/exploradores/`, feitos com cópia do CMS de 24/12 e as filas dos lotes 1 e 2. Rodar “Mapa: exploradores” troca pelos textos do CMS no ar.
 3. A camada visual lê esses arquivos.
 
 **Desfazer:** apagar o workflow.
 
 ## Dúvidas
 1. Heróis Invisíveis ganha cor e filtro próprios, como fiz, ou cada pessoa vai para uma das 11 categorias?
-2. Muita gente no mesmo ponto: 7 em Londres e 3 em Oslo. O mapa precisa abrir o grupo.
+2. Muita gente no mesmo ponto (7 em Londres): resolvido, o círculo abre a flor.
 3. Duplas: Villas-Bôas está em Botucatu (Orlando nasceu em Santa Cruz do Rio Pardo). Oleg e Sophie está em Toulon, cidade de Sophie.
 4. O lugar exato da antiga Osogun, de Samuel Ajayi Crowther, não foi achado. O ponto está perto de Iseyin.
 5. Os textos em inglês, espanhol e francês foram escritos por mim e não passaram por segunda leitura.
