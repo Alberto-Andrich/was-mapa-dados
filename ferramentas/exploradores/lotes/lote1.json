@@ -1,0 +1,65 @@
+{
+ "lote": 1,
+ "data": "2026-12-24",
+ "perfis": ["blackjack","bombay","suersaq","taqulittuq","thanadelthur","matonabbee","estevanico","york","workman","bird","coleman","mexia","galmahra","sampaio","hasekura","manjiro"],
+ "ligar": {
+  "suersaq": [["Taqulittuq","/explorers/taqulittuq"]],
+  "taqulittuq": [["Suersaq","/explorers/hans-hendrik"]],
+  "matonabbee": [["Thanadelthur","/explorers/thanadelthur"]],
+  "workman": [["Isabella Bird","/explorers/isabella-bird"]]
+ },
+ "lugares": {
+  "blackjack": {"wrangel-island":"6b13ee38f60a8893715ea827"},
+  "bird": {"kilauea":"6b08662b776e3accbcc45cce","rocky-mountain-national-park":"6b2c2d72bf882065ea5ff982","ladakh":"6b2c117db61fe18b9a608ace"},
+  "workman": {"ladakh":"6b2c117db61fe18b9a608ace","matterhorn-zermatt":"6b2c08911bcdac593d27a6fc"},
+  "mexia": {"caparao-national-park":"6b16bb707baf46bd6de543aa","denali-national-park-and-preserve":"6b08543ef3f3bb23434f37cc","manaus-meeting-of-waters":"6b2ce5128252e34827017d67","ushuaia":"6b097457ed0b64a00f2de85d"},
+  "sampaio": {"chapada-diamantina-national-park":"6b0854375f93b80c34cdb13c"},
+  "hasekura": {"old-havana":"6b1ed4ab36ec8d43939410e4","st-peters-dome-vatican":"6b29cd5b89807bc72bff3ae3"},
+  "matonabbee": {"churchill-manitoba":"6b08575b2df0756aead97b10"},
+  "galmahra": {"torres-strait":"6b09930dd8c15c33f03e728e"}
+ },
+ "livros": {
+  "blackjack": ["ada-blackjack","the-adventure-of-wrangel-island"],
+  "bombay": ["how-i-found-livingstone"],
+  "taqulittuq": ["arctic-researches-and-life-among-the-esquimaux"],
+  "workman": ["women-explorers-of-the-mountains"],
+  "bird": ["celebrated-women-travellers-of-the-nineteenth-century"],
+  "sampaio": ["os-sertoes"],
+  "hasekura": ["the-christian-century-in-japan"]
+ },
+ "livros_ids": {
+  "ada-blackjack": {"id":"6b140ee2099da8382c5b7ba4","tem":[]},
+  "the-adventure-of-wrangel-island": {"id":"6b140ee2099da8382c5b7bae","tem":[]},
+  "how-i-found-livingstone": {"id":"6b0a47e8e377098aa980bc94","tem":["6b0855da07fa9bf44836f830","6b0855d11fb69a41a2f04a76"]},
+  "arctic-researches-and-life-among-the-esquimaux": {"id":"6b1640fdf3679a0a2126bff1","tem":["6b0891f325f395eb562c235d","6b088c7e62955729fdf9d1f7"]},
+  "women-explorers-of-the-mountains": {"id":"6b15d50b92dc793d132d665a","tem":["6b08561e559899bd7b70d363"]},
+  "celebrated-women-travellers-of-the-nineteenth-century": {"id":"6b15a9c3dbe4e1135bba9fd1","tem":["6b15a3a1c4ee95e05104bdf1"]},
+  "os-sertoes": {"id":"6b08f1dc82d1b844b062d1d7","tem":[]},
+  "the-christian-century-in-japan": {"id":"6b164e9b8cd71ff686b2df3f","tem":["6b0855e1ea38119f246dc21a"]}
+ },
+ "datas": [
+  ["01-22",1925,"workman","n43"],
+  ["01-26",1892,"coleman",null],
+  ["05-10",1898,"blackjack",null],
+  ["08-20",1923,"blackjack",null],
+  ["10-08",1904,"bird","n566"]
+ ],
+ "nome_cms": {
+  "york": {"pt":"York (Lewis e Clark)","en":"York (Lewis and Clark)","es":"York (Lewis y Clark)","fr":"York (Lewis et Clark)"}
+ },
+ "variantes": {
+  "suersaq": ["Hans Hendrik","Suersaq"],
+  "taqulittuq": ["Tookoolito"],
+  "galmahra": ["Galmahra","Jackey Jackey"],
+  "estevanico": ["Estebanico"],
+  "manjiro": ["Nakahama Manjiro","John Manjiro","Manjirō"]
+ },
+ "chaves": {},
+ "notas_fotos": {
+  "workman.sec": "tem borda preta: ver e, se preciso, recortar (APLICAR-LOTES.md, passo 2)",
+  "bird.sec": "tem borda preta: ver e, se preciso, recortar",
+  "york.main": "larga e baixa (1115x500): ver o corte quadrado do card",
+  "sampaio.main": "original em TIFF: o Commons entrega JPEG; ele é o segundo da esquerda",
+  "hasekura.main": "não trocar por Hasekura in Rome.jpg (416 px)"
+ }
+}
