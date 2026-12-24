@@ -205,3 +205,10 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - 3. Página própria para cada tipo de conteúdo, com mapa só daquela categoria (ex.: Guias de destino com mapa só dos destinos), além dos filtros do mapa geral.
 - Base pronta para isso: pontos dos guias saem do corpo (data-mm), já lidos por ferramentas/servicos/quando/coleta.py; mini-mapa em v1/mini.
 - ANTES DO LANÇAMENTO, segurança: cerca de 17 fichas do mapa dão "o que fazer" e meses bons em lugares desaconselhados (CONVITES-2026-12-24.md, seção 3).
+
+## MAPA E PÁGINAS POR TEMA, desdobramentos (Alberto, 24/12/2026, 11h01)
+- Os itens 1, 2 e 3 do Mapa da aventura (10h39 e 10h41) estão CORRETOS, confirmados por ele.
+- Migrações não são só aves e baleias: também raias-manta oceânicas, tartarugas, mamíferos terrestres e outros animais que migram.
+- Regra: cada tema ganha página própria, com mapa só dele. Tema novo (ex.: migrações, mamíferos aquáticos) = página nova.
+- O mesmo animal ou lugar pode estar em vários temas: a baleia entra em mamíferos aquáticos E em migrações. Cadastro único, com várias etiquetas; nunca repetir a ficha.
+- SÓ EXEMPLO, não é decisão: animais gigantes (baleia, elefante, rinoceronte, hipopótamo, girafa). Criar temas assim só quando ele decidir.
