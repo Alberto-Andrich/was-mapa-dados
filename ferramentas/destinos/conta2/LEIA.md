@@ -228,3 +228,4 @@ Partes A (`servico-plano.md`), B (`servico-listas.md`) e C (e238 a e262) entregu
 - - Lote 10, parte B, 23/12/2026 23h35: serie-sobreviventes-1.md, dez casos com fontes, divergências e fotos. Sem confirmar: nomes dos onze mortos do Jascon-4, fim da ação da família de Ezequiel Córdoba, dia da partida e do resgate em ʻAta, datas de quatro mortes no Essex. Callahan já está nos Perrengues.
 - e263 Marrakech e o Alto Atlas, 23/12/2026 23h50: Sem confirmar: data da tabela do Majorelle (170 dirhams) e preço oficial dos túmulos saadianos e do El Badi (vêm do MoroccoMuseum); reabertura de Tinmel.
 - e264 Veneza, 23/12/2026 23h50: Rever depois de 31/12/2026: a prefeitura vai publicar as regras e isenções da taxa de 2027 em cda.ve.it. Sem confirmar: horário turístico da basílica e do Museu Naval; programa do Carnaval.
+- e265 Vale de Kathmandu, 24/12/2026 00h02: Sem confirmar: data da tabela de ingressos do turismo do Nepal; preço de táxi ficou de fora.
