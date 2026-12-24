@@ -22,7 +22,7 @@ COMO TRABALHAR (permanente)
 - Trabalhe sem parar. Me responder não é motivo para parar a fila. Dúvidas vão para o fim da fila. Me avise em poucas linhas quando algo ficar pronto.
 - REGRA (24/12, 17h18): quando eu colocar uma mensagem na frente do que você está fazendo, me responda e depois continue sozinho o trabalho que estava sendo feito, sem esperar eu mandar.
 
-SITUAÇÃO: o domínio oficial mostra a contagem regressiva (teaser 3.1.12). O portal novo está publicado por baixo, escondido pelo porteiro, que abre sozinho em 31/12/2026 às 23h59 UTC (20h59 em Brasília). Nunca desligue as rotas do porteiro antes disso.
+SITUAÇÃO: o domínio oficial mostra a contagem regressiva (teaser 3.1.13). O portal novo está publicado por baixo, escondido pelo porteiro, que abre sozinho em 31/12/2026 às 23h59 UTC (20h59 em Brasília). Nunca desligue as rotas do porteiro antes disso.
 
 PRIORIDADES
 1. Mapa v99 (aprovado): cards com foto e ficha, lugares da vida, teses, foto ampliada. Está quase pronto em dossies/w74-parado. Falta corrigir 2 teses que o mapa não alcança, conferir e publicar.
