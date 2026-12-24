@@ -1,0 +1,9 @@
+# Fotos reprovadas na conferência (24/12/2026). Formato: slug número   # motivo
+atacama-desert 35   # pessoa andando na crista da duna, sem trilha marcada à vista; no Valle de la Luna só se anda em lugar habilitado
+ha-long-bay 15   # escura e cinza demais, sem detalhe na ilha; a foto atual do guia já é cinza
+mont-blanc-chamonix 25   # alpinista sem capacete fotografando na crista exposta, sem corda à vista; rosto visível
+preikestolen 7   # pessoa em pé bem na beira do penhasco, sem proteção (mau exemplo de segurança)
+preikestolen 15   # mole e sem contraste em tamanho real, e com gente perto da beira
+taj-mahal-agra 25   # mulher de frente, sozinha, com rosto identificável
+teotihuacan 34   # gente subindo a Pirâmide da Lua, fechada pelo INAH até novo aviso (boletim 166, 21/04/2026); rostos visíveis
+venice 30   # moradora idosa de frente, no centro da foto, com rosto identificável

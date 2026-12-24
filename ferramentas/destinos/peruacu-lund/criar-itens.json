@@ -1,0 +1,23 @@
+{
+ "collection_id": "6b0837c81c01a8c7356ac72e",
+ "request": {
+  "items": [
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Cavernas do Peruaçu — o cânion, as grutas e as pinturas do norte de Minas",
+     "slug": "peruacu-caves"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "Rota Lund e Lagoa Santa — as grutas de Minas e a terra de Luzia",
+     "slug": "lund-route-lagoa-santa"
+    }
+   }
+  ]
+ }
+}

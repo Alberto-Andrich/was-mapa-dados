@@ -7,10 +7,10 @@ if not os.path.exists('/tmp/globo.so'): subprocess.run(['gcc','-O3','-march=nati
 C=ctypes.CDLL('/tmp/globo.so'); MAPA=np.array(Image.open(R0+'v1/mapa-visao-mundial-4096.jpg').convert('RGB')); MH,MW=MAPA.shape[:2]
 f32=ctypes.c_float; C.globo.argtypes=[ctypes.c_void_p,ctypes.c_int,ctypes.c_int,ctypes.c_void_p,ctypes.c_int,ctypes.c_int]+[f32]*6
 # (id, ano mostrado, título, quem, lon, lat do centro, raio)
-DEST=[('marcopolo','1271','Rota da Seda','Marco Polo',72,34,520),('colombo','1492','Travessia do Atlântico','Cristóvão Colombo',-42,24,520),
-('magalhaes','1519','Primeira volta ao mundo','Magalhães e Elcano',-118,-14,500),('cook','1768','Mares do Sul','James Cook',-190,-24,500),
-('darwin','1831','A volta do Beagle','Charles Darwin',-68+0,-28,520),('amundsen','1911','Polo Sul','Roald Amundsen',-160,-72,620),
-('kontiki','1947','Kon-Tiki, de jangada','Thor Heyerdahl',-112,-12,560),('rotapolar','2022','Passagem Noroeste à vela','Beto Pandiani e Igor Bely',-105,68,620)]
+DEST=[('marcopolo','1271','Rota da Seda','Marco Polo',72,34,520,'The Silk Road'),('colombo','1492','Travessia do Atlântico','Cristóvão Colombo',-42,24,520,'Columbus crosses the Atlantic'),
+('magalhaes','1519','Primeira volta ao mundo','Magalhães e Elcano',-118,-14,500,'First voyage around the world'),('cook','1768','Mares do Sul','James Cook',-190,-24,500,'The South Seas'),
+('darwin','1831','A volta do Beagle','Charles Darwin',-68+0,-28,520,'The voyage of the Beagle'),('amundsen','1911','Polo Sul','Roald Amundsen',-160,-72,620,'The South Pole'),
+('kontiki','1947','Kon-Tiki, de jangada','Thor Heyerdahl',-112,-12,560,'Kon-Tiki, by raft'),('rotapolar','2022','Rota Polar, à vela no Ártico','Beto Pandiani e Igor Bely',-105,68,620,'Under sail in the Arctic')]
 T0,DW=1.7,1.62; TF=T0+DW*len(DEST); FIM=TF+3.4; TOT=FIM+4.3
 rot=json.load(open(R0+'v1/mapa-rotas.json'))['rotas']; NR=len(rot)
 def ano(r):
@@ -88,15 +88,15 @@ def quadro(t):
     for m,cor in ((frente,OURO),(quente,(255,120,84))):
         aa=(m.astype(np.float32)*k/255)[...,None]; q=(q*(1-aa*.92)+np.float32(cor)*aa*.92).astype(np.uint8)
     for x,y in cab: cv2.circle(q,(int(x),int(y)),13,(255,255,255),-1,cv2.LINE_AA)
-    a=io(t,.12,T0+.1); cen(q,'As grandes viagens da história',58,800,262,a,dy=18*(1-a)); a=io(t,.42,T0+.1); cen(q,'num só mapa',104,800,338,a,dy=18*(1-a))
+    a=io(t,.12,T0+.1); cen(q,'As grandes viagens da história',58,800,262,a,dy=18*(1-a)); a=io(t,.42,T0+.1); cen(q,'num só mapa',104,800,330,a,dy=18*(1-a)); cen(q,'History’s great journeys on a single map',38,600,470,a,(225,229,234),dy=18*(1-a))
     for i,d in enumerate(DEST):
         s=T0+DW*i; e=s+DW; a=io(t,s+.06,e+.04,.2,.16)
-        if a>0: cen(q,d[1],176,800,196,a); cen(q,d[2],56,700,404,a,dy=14*(1-a)); cen(q,d[3],40,500,478,a*.92,(255,205,120))
-    s=TF+.1; a=io(t,s,FIM+.1); cen(q,f'{NR} rotas',150,800,206,a,dy=20*(1-a)); a=io(t,s+.35,FIM+.1); cen(q,'mais de 2.300 anos de exploração',50,700,392,a); 
+        if a>0: cen(q,d[1],176,800,196,a); cen(q,d[2],56,700,404,a,dy=14*(1-a)); cen(q,d[7],38,600,470,a,(225,229,234),dy=14*(1-a)); cen(q,d[3],36,600,522,a,(255,205,120))
+    s=TF+.1; a=io(t,s,FIM+.1); cen(q,f'{NR//100*100}+ rotas',150,800,196,a,dy=20*(1-a)); a=io(t,s+.35,FIM+.1); cen(q,'mais de 2.300 anos de viagens',50,700,382,a); cen(q,'300+ routes · over 2,300 years of journeys',38,600,456,a,(225,229,234)); 
     if fin>0:
         a=fin; al=(LA[...,3:]/255.*a).astype(np.float32); x,y=(W-330)//2,420; q[y:y+330,x:x+330]=(q[y:y+330,x:x+330]*(1-al)+LA[...,:3]*al).astype(np.uint8)
-        a=io(t,FIM+.35,99); cen(q,'Mapa da Aventura',88,800,812,a,dy=16*(1-a)); a=io(t,FIM+.6,99); cen(q,'no novo portal da WAS',50,600,928,a)
-        a=io(t,FIM+.95,99); w=int(180*a); q[1040:1050,(W-w)//2:(W+w)//2]=(185,0,0); cen(q,'31.12.2026',132,800,1086,a); cen(q,'20h59 em Brasília · 23h59 UTC',44,600,1254,a); a=io(t,FIM+1.3,99); cen(q,'worldadventuresociety.org',54,700,1362,a); cen(q,'Mapa: WAS, com dados da NASA e do Natural Earth',26,500,1470,a*.8,(200,208,218))
+        a=io(t,FIM+.35,99); cen(q,'Mapa da Aventura',88,800,812,a,dy=16*(1-a)); a=io(t,FIM+.6,99); cen(q,'no novo portal da WAS',50,600,918,a); cen(q,'The Adventure Map, on the new WAS website',36,500,984,a,(225,229,234))
+        a=io(t,FIM+.95,99); w=int(180*a); q[1052:1062,(W-w)//2:(W+w)//2]=(185,0,0); cen(q,'31.12.2026',132,800,1086,a); cen(q,'20h59 em Brasília · 23:59 UTC',44,600,1254,a); a=io(t,FIM+1.3,99); cen(q,'worldadventuresociety.org',54,700,1362,a); cen(q,'Mapa · Map: WAS, NASA, Natural Earth',30,500,1466,a,(215,221,229))
     return q
 def parte(a):
     k,i0,i1,o=a; n=f'{o}/p{k}'; p=subprocess.Popen(['ffmpeg','-y','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(F),'-i','-','-c:v','libx264','-crf','18','-preset','veryfast','-pix_fmt','yuv420p','-color_primaries','bt709','-color_trc','bt709','-colorspace','bt709',n+'.tmp.mp4'],stdin=subprocess.PIPE)
