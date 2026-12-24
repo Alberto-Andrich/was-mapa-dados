@@ -360,3 +360,10 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - PÁGINA DE REVISÃO: mapa do site até o último nível, atualiza sozinha, ele marca "revisado por mim" ou o nome de outra pessoa; crédito "Pautado por / Redigido por IA / Revisado por".
 - "BUROCRACIA DE VIAGEM": quer nome melhor. Proposta: "Documentos de viagem". AGUARDA A ESCOLHA.
 - CONTA 2 B terminou (PROMPT-RETORNO-3.md): visto de Gizé, Portal das Comunidades, REPORTAGEM no e308, febre amarela 10 dias.
+- 20h16: IDIOMAS: "Concordo com sua decisão. Pode implementar." Frase: "Conteúdo próprio em 4 idiomas: português, inglês, espanhol e francês" (nunca "traduzido por pessoas").
+- 20h17: pediu para vincular a sessão ao computador dele.
+- 20h18: "Burocracia de viagem" vira "ANTES DE EMBARCAR" no site, com subtítulo "Visto, passaporte e regras de entrada em cada país e território". No teaser quer outra frase para o "200+": mandar opções. AGUARDA A ESCOLHA.
+- DESTINOS: 501 guias (Peruaçu e Rota Lund gravados às 20h20, fora do rascunho; aparecem na próxima publicação).
+- 20h20: ROTAS entram no rodízio "2 e 2" (destinos, exploradores, rotas): grandes rotas migratórias de animais (andorinhas, falcões, baleias, raias-manta, mamíferos) = SIM; grandes migrações humanas = estudar e PROPOR a ele (já existe a saída da África?; Bering).
+- 20h21: assinatura no certificado (A4): 20% maior e um pouco para a direita. FEITO em faz.py.
+- MARIETTE escrito, falta segunda leitura. Lista de exploradores que faltam, por ordem: Wright, Laming-Emperaire, Duarte Pacheco, Hojeda, Ootah e companheiros, Wally Herbert, Plaisted, Goneim, Lauer, Odorico de Pordenone.

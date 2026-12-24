@@ -1,0 +1,9 @@
+# Fotos do lote Mariette de Grandes exploradores (2026-12-26). Mesmo formato de ferramentas/fotos-leves/commons-capas-2.txt:
+# 1 nome de arquivo do Commons por linha; # é ignorado. Saída: v1/leves-h/<chave>-1600.webp e -800.webp.
+# Ordem do comentário: perfil, posição | chave | crédito com autor e licença | página no Commons | nota. O Commons não abre daqui: ver a nota de cada foto.
+
+# auguste-mariette, principal | Auguste_Mariette_photography-129226bc | Auguste Mariette, por volta de 1861. Foto de Nadar (1820–1910). Domínio público. | https://commons.wikimedia.org/wiki/File:Auguste_Mariette_photography.jpg | vertical, 1288 x 1855, menos de 1600 de largura: ver o rosto no card. Alternativa: Auguste Mariette standing.jpg, 2376 x 3052, autor desconhecido, c. 1880, domínio público
+Auguste Mariette photography.jpg
+
+# auguste-mariette, segunda | By_ovedc_-_Serapeum_of_Saqqara_-_04-68a4a6ec | Sarcófago no Serapeum de Saqqara, 5 de outubro de 2017. Foto de Ovedc. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:By_ovedc_-_Serapeum_of_Saqqara_-_04.jpg | 5312 x 2988; é a mesma foto do Destaque de Saqqara; vista em cópia pequena, combina com o alt
+By ovedc - Serapeum of Saqqara - 04.jpg

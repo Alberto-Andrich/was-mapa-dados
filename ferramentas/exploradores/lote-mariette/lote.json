@@ -1,0 +1,17 @@
+{
+ "lote": "mariette-1",
+ "data": "2026-12-26",
+ "perfis": ["mariette"],
+ "ligar": {},
+ "lugares": {"mariette": {"pyramids-of-giza": "6b2c4dae8539b8d1e1763fdd", "luxor-valley-of-the-kings": "6b2c4dae8539b8d1e1763fd8"}},
+ "livros": {},
+ "livros_ids": {},
+ "datas": [],
+ "nome_cms": {},
+ "variantes": {"mariette": ["Mariette Pasha", "Mariette Paxá", "Mariette Pacha"]},
+ "chaves": {},
+ "notas_fotos": {
+  "mariette.main": "vertical, 1288 x 1855, menos de 1600 de largura: ver o rosto no card. Alternativa: Auguste Mariette standing.jpg, 2376 x 3052, autor desconhecido, c. 1880, domínio público",
+  "mariette.sec": "5312 x 2988; é a mesma foto do Destaque de Saqqara; vista em cópia pequena, combina com o alt"
+ }
+}

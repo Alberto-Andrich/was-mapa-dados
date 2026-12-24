@@ -48,8 +48,8 @@ yb=2030
 # assinatura do Alberto: PNG transparente, caminho em WAS_ASSINATURA. NUNCA guardar no repositório, que é público.
 ass=os.environ.get('WAS_ASSINATURA')
 if ass:
-    a=Image.open(ass).convert('RGBA'); a=a.crop(a.getbbox()); e=min(620/a.width,190/a.height); a=a.resize((round(a.width*e),round(a.height*e)),Image.LANCZOS)
-    branca=Image.new('RGBA',a.size,(238,242,248,255)); branca.putalpha(a.getchannel('A')); q.paste(branca,(X0+60,yb+18-a.height),branca)
+    a=Image.open(ass).convert('RGBA'); a=a.crop(a.getbbox()); e=min(744/a.width,228/a.height); a=a.resize((round(a.width*e),round(a.height*e)),Image.LANCZOS)
+    branca=Image.new('RGBA',a.size,(238,242,248,255)); branca.putalpha(a.getchannel('A')); q.paste(branca,(X0+110,yb+20-a.height),branca)
 d.line((X0,yb,X0+760,yb),fill=(190,197,205),width=4); d.text((X0,yb+22),'Alberto Andrich',font=ft(40,700),fill=BR); d.text((X0,yb+80),'Founder, World Adventure Society',font=lt('Regular',36),fill=CL)
 def dr(y,s,f,c): d.text((W-X0-f.getlength(s),y),s,font=f,fill=c)
 dr(yb-36,data,ft(40,700),BR); dr(yb+22,'No. '+num,lt('Regular',36),CL); dr(yb+68,'worldadventuresociety.org',lt('Regular',36),CL)
