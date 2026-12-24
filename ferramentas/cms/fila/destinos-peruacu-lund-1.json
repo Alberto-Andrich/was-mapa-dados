@@ -2,7 +2,7 @@
  "colecao": "6b0837c81c01a8c7356ac72e",
  "itens": [
   {
-   "id": "__ID_peruacu-caves__",
+   "id": "6b2da67657c3bca800e05f8a",
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "fieldData": {
     "name": "Cavernas do Peruaçu — o cânion, as grutas e as pinturas do norte de Minas",
@@ -22,7 +22,7 @@
    }
   },
   {
-   "id": "__ID_peruacu-caves__",
+   "id": "6b2da67657c3bca800e05f8a",
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "fieldData": {
     "name": "Peruaçu Caves — the canyon, caves and rock art of northern Minas",
@@ -42,7 +42,7 @@
    }
   },
   {
-   "id": "__ID_peruacu-caves__",
+   "id": "6b2da67657c3bca800e05f8a",
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "fieldData": {
     "name": "Cuevas de Peruaçu — el cañón, las grutas y las pinturas del norte de Minas",
@@ -62,7 +62,7 @@
    }
   },
   {
-   "id": "__ID_peruacu-caves__",
+   "id": "6b2da67657c3bca800e05f8a",
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "fieldData": {
     "name": "Grottes du Peruaçu — le canyon, les grottes et les peintures du nord du Minas",
@@ -82,7 +82,7 @@
    }
   },
   {
-   "id": "__ID_lund-route-lagoa-santa__",
+   "id": "6b2da67657c3bca800e05f8f",
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "fieldData": {
     "name": "Rota Lund e Lagoa Santa — as grutas de Minas e a terra de Luzia",
@@ -105,7 +105,7 @@
    }
   },
   {
-   "id": "__ID_lund-route-lagoa-santa__",
+   "id": "6b2da67657c3bca800e05f8f",
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "fieldData": {
     "name": "Lund Route and Lagoa Santa — the caves of Minas and the land of Luzia",
@@ -128,7 +128,7 @@
    }
   },
   {
-   "id": "__ID_lund-route-lagoa-santa__",
+   "id": "6b2da67657c3bca800e05f8f",
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "fieldData": {
     "name": "Ruta Lund y Lagoa Santa — las grutas de Minas y la tierra de Luzia",
@@ -151,7 +151,7 @@
    }
   },
   {
-   "id": "__ID_lund-route-lagoa-santa__",
+   "id": "6b2da67657c3bca800e05f8f",
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "fieldData": {
     "name": "Route Lund et Lagoa Santa — les grottes du Minas et la terre de Luzia",
