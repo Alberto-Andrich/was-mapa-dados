@@ -245,3 +245,8 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - Ícones dos grupos A e B aprovados. "Depois, se eu achar que tem que trocar algum, a gente troca."
 - TODA página ou conteúdo novo: conferir se o quadrado vermelho tem ícone. Se não tiver, criar. "Sempre tem que ter um ícone." Vale para as duas contas e entra em todo prompt.
 - Como: SVG em v1/icones-cabecalho/ e versão nova de icones-cabecalho-1.0.0.css com o data-wf-page da página.
+
+## ANDAMENTO 24/12/2026, 12h57
+- NO AR (portal escondido): os 194 guias da segunda leitura (fila 2d, 58 guias, publicada 12h39); 20 livros novos (506 na contagem, fotos no Worker); Elbrus sem roteiro; Asmara só aviso e história; alertas reforçados em Havana, Taï, Neblina, Barranca e Mariposa.
+- MAPA v94 pronto e enviado, NÃO aplicado: telas mandadas ao Alberto, falta o sim. Aplicar: ferramentas/mapa/LEIA.md. Rotina "Mapa: guias" já rodou no GitHub com sucesso.
+- FALTA: Socotra (SOCOTRA-REPORTAGEM-FINAL-2026-12-24.md, 44 trocas por língua); 19 frases "até 48 horas antes" (SEGUNDA-LEITURA-C2-APLICAR); guias novos e288 a e305; refazer Marajó e Uyuni; 18 guias sem categoria; fichas do mapa a rever (Bale, K2, Karakoram, Israel National Trail, Masada); Havana: lei dos EUA que proíbe turismo na versão em inglês.
