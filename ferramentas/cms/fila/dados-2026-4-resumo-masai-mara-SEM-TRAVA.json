@@ -1,0 +1,45 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "itens": [
+  {
+   "id": "6b26be827eff6cfd38474924",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "masai-mara-national-reserve",
+   "lingua": "pt",
+   "resumo_antes": "No sudoeste do Quênia, colada ao Serengeti da Tanzânia, a Masai Mara é uma das savanas mais famosas do mundo: leões, leopardos, elefantes, girafas e, de julho a outubro, mais de um milhão de gnus e zebras que atravessam o rio Mara. A reserva é cercada por áreas de conservação das comunidades maasai.",
+   "fieldData": {
+    "resumo": "No sudoeste do Quênia, colada ao Serengeti da Tanzânia, a Masai Mara é uma das savanas mais famosas do mundo: leões, leopardos, elefantes, girafas e, de julho a outubro, centenas de milhares de gnus e zebras que atravessam o rio Mara. A reserva é cercada por áreas de conservação das comunidades maasai."
+   }
+  },
+  {
+   "id": "6b26be827eff6cfd38474924",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "masai-mara-national-reserve",
+   "lingua": "en",
+   "resumo_antes": "In south-western Kenya, joined to Tanzania’s Serengeti, the Maasai Mara is one of the most famous savannahs in the world: lions, leopards, elephants, giraffes and, from July to October, more than a million wildebeest and zebras crossing the Mara River. The reserve is ringed by Maasai community conservancies.",
+   "fieldData": {
+    "resumo": "In south-western Kenya, joined to Tanzania’s Serengeti, the Maasai Mara is one of the most famous savannahs in the world: lions, leopards, elephants, giraffes and, from July to October, hundreds of thousands of wildebeest and zebras crossing the Mara River. The reserve is ringed by Maasai community conservancies."
+   }
+  },
+  {
+   "id": "6b26be827eff6cfd38474924",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "masai-mara-national-reserve",
+   "lingua": "es",
+   "resumo_antes": "En el suroeste de Kenia, pegada al Serengeti de Tanzania, la Maasai Mara es una de las sabanas más famosas del mundo: leones, leopardos, elefantes, jirafas y, de julio a octubre, más de un millón de ñus y cebras que cruzan el río Mara. La reserva está rodeada de áreas de conservación de las comunidades maasai.",
+   "fieldData": {
+    "resumo": "En el suroeste de Kenia, pegada al Serengeti de Tanzania, la Maasai Mara es una de las sabanas más famosas del mundo: leones, leopardos, elefantes, jirafas y, de julio a octubre, cientos de miles de ñus y cebras que cruzan el río Mara. La reserva está rodeada de áreas de conservación de las comunidades maasai."
+   }
+  },
+  {
+   "id": "6b26be827eff6cfd38474924",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "masai-mara-national-reserve",
+   "lingua": "fr",
+   "resumo_antes": "Dans le sud-ouest du Kenya, accolée au Serengeti tanzanien, le Masai Mara est l’une des savanes les plus célèbres du monde : lions, léopards, éléphants, girafes et, de juillet à octobre, plus d’un million de gnous et de zèbres qui traversent la rivière Mara. La réserve est entourée de conservatoires des communautés maasaï.",
+   "fieldData": {
+    "resumo": "Dans le sud-ouest du Kenya, accolée au Serengeti tanzanien, le Masai Mara est l’une des savanes les plus célèbres du monde : lions, léopards, éléphants, girafes et, de juillet à octobre, des centaines de milliers de gnous et de zèbres qui traversent la rivière Mara. La réserve est entourée de conservatoires des communautés maasaï."
+   }
+  }
+ ]
+}
