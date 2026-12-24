@@ -1,0 +1,32 @@
+{
+ "nome": {
+  "pt": "O Tribunal da História",
+  "en": "The Court of History",
+  "es": "El Tribunal de la Historia",
+  "fr": "Le Tribunal de l’Histoire"
+ },
+ "subtitulo": {
+  "pt": "Quem tem razão?",
+  "en": "Who’s Right?",
+  "es": "¿Quién tiene razón?",
+  "fr": "Qui a raison ?"
+ },
+ "abertura": {
+  "pt": "Pinzón chegou ao Brasil antes de Cabral? Colombo era mesmo de Gênova? Quem voou primeiro? As grandes brigas da história da exploração vêm a este tribunal com nome, documento e data. Você ouve cada versão, vê as provas e descobre para onde a balança pende hoje. A WAS não dá sentença. O julgamento continua.",
+  "en": "Did Pinzón reach Brazil before Cabral? Was Columbus really from Genoa? Who flew first? The great quarrels in the history of exploration come to this court with names, documents and dates. You hear each version, look at the evidence and see which way the scales tip today. The WAS hands down no verdict. The trial goes on.",
+  "es": "¿Pinzón llegó a Brasil antes que Cabral? ¿Colón era de verdad de Génova? ¿Quién voló primero? Las grandes disputas de la historia de la exploración llegan a este tribunal con nombre, documento y fecha. Tú oyes cada versión, ves las pruebas y descubres hacia dónde se inclina hoy la balanza. La WAS no dicta sentencia. El juicio continúa.",
+  "fr": "Pinzón a-t-il atteint le Brésil avant Cabral ? Colomb venait-il vraiment de Gênes ? Qui a volé le premier ? Les grandes querelles de l’exploration arrivent devant ce tribunal avec des noms, des documents et des dates. Vous entendez chaque version, voyez les preuves et découvrez où penche la balance. La WAS ne rend pas de verdict. Le procès continue."
+ },
+ "titulo_seo": {
+  "pt": "O Tribunal da História: quem tem razão? | WAS",
+  "en": "The Court of History: who’s right? | WAS",
+  "es": "El Tribunal de la Historia: ¿quién tiene razón? | WAS",
+  "fr": "Le Tribunal de l’Histoire : qui a raison ? | WAS"
+ },
+ "descricao_seo": {
+  "pt": "As grandes disputas da exploração: Brasil, Colombo, Polo Norte, Everest, Marco Polo e o primeiro voo. As versões, as provas e a balança de hoje.",
+  "en": "The great disputes of exploration: Brazil, Columbus, the North Pole, Everest, Marco Polo and the first flight. Versions, evidence and today’s balance.",
+  "es": "Las grandes disputas de la exploración: Brasil, Colón, el Polo Norte, el Everest, Marco Polo y el primer vuelo. Versiones, pruebas y la balanza de hoy.",
+  "fr": "Les grandes disputes de l’exploration : Brésil, Colomb, pôle Nord, Everest, Marco Polo et le premier vol. Versions, preuves et balance du jour."
+ }
+}
