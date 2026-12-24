@@ -57,7 +57,7 @@ Nada a criar no modelo. O ícone já é ligado ao campo `icone-do-cabecalho`, e 
 7. **Categorias:** `python3 ferramentas/exploradores/categorias/gerar_cat.py ferramentas/exploradores/categorias/base-2026-12-24-lote1.json`.
 8. **Datas e nomes:** `lote.py <N> datas`. Põe o link no Neste dia (5 datas) e na Linha do tempo (2) e os outros nomes em `v1/links/grupos.json`.
 9. **Mini mapa interativo:** `v1/mini/mini-mapa-v134.js` já está gerado (v133 + 16 perfis). No footer do modelo, reler e trocar só `mini-mapa-v133.js` por `mini-mapa-v134.js`. Sem isso, a página mostra o mapa SVG. Próximo lote:
-   `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=ferramentas/destinos/conta2/exploradores python3 -B ferramentas/mini/gerar_perfis.py 134 135 nome1 nome2`
+   `PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=ferramentas/destinos/conta2/exploradores python3 -B ferramentas/mini/gerar_perfis.py 134 135 (v136 = v135 com o ponto de Sally Ride; o próximo lote parte da 136) nome1 nome2`
 10. Commit, push, publicar **só o espelho** e conferir por amostra 2 perfis (um em francês), o índice, uma categoria e `/destinations/wrangel-island`, nos 2 temas. No código-fonte, o `og:image` termina em `-1600.webp`.
 11. Linha em `ENTRADAS-NO-SITE.md`: dispara a busca e o registro de atualizações.
 
