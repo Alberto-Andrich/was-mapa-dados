@@ -946,3 +946,20 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 24/12/2026 · Grandes exploradores · Hasekura Tsunenaga · /explorers/hasekura-tsunenaga · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
 - 24/12/2026 · Grandes exploradores · Nakahama Manjirō · /explorers/nakahama-manjiro · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
 - 24/12/2026 · Destinos · Ilha de Marajó e Salar de Uyuni refeitos com segunda leitura
+- 24/12 · Destinos · Kuélap e Chachapoyas · /destinations/kuelap-chachapoyas · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Potosí · /destinations/potosi-cerro-rico · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Colônia do Sacramento · /destinations/colonia-del-sacramento · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Monte Albán e Oaxaca · /destinations/monte-alban-oaxaca · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Sequoia e Kings Canyon · /destinations/sequoia-kings-canyon · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Great Smoky Mountains · /destinations/great-smoky-mountains-appalachian-trail · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Rota 66 · /destinations/route-66 · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Sognefjord · /destinations/sognefjord · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Cabo Norte · /destinations/nordkapp-north-cape · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Muralha de Adriano · /destinations/hadrians-wall · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Glencoe e as Highlands · /destinations/glencoe-scottish-highlands · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Falésias de Moher · /destinations/cliffs-of-moher · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Dubrovnik · /destinations/dubrovnik · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Transilvânia · /destinations/transylvania · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Grande Zimbábue · /destinations/great-zimbabwe · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Luang Prabang · /destinations/luang-prabang · alimenta: mapa, quando ir, busca, categorias, alerta
+- 24/12 · Destinos · Ayutthaya e Sukhothai · /destinations/ayutthaya-and-sukhothai · alimenta: mapa, quando ir, busca, categorias, alerta
