@@ -1,0 +1,86 @@
+{
+ "lote": "w75-1",
+ "data": "2026-12-26",
+ "perfis": [
+  "arnarulunnguaq",
+  "dersu",
+  "barsauma",
+  "hyecho",
+  "baptista",
+  "isabelgodin",
+  "galwan",
+  "chawla"
+ ],
+ "ligar": {},
+ "lugares": {
+  "galwan": {
+   "ladakh": "6b2c117db61fe18b9a608ace"
+  },
+  "arnarulunnguaq": {
+   "alaska": "6b09cb9b4f924d794a3a33ef"
+  },
+  "isabelgodin": {
+   "manaus-meeting-of-waters": "6b2ce5128252e34827017d67"
+  },
+  "hyecho": {
+   "xian-terracotta-army": "6b2c747b9ad66f8944a3ae6c"
+  }
+ },
+ "livros": {},
+ "livros_ids": {},
+ "datas": [
+  [
+   "02-01",
+   2003,
+   "chawla",
+   "n63"
+  ]
+ ],
+ "nome_cms": {},
+ "variantes": {
+  "arnarulunnguaq": [
+   "Arnarulunguaq"
+  ],
+  "dersu": [
+   "Dersou Ouzala"
+  ],
+  "barsauma": [
+   "Bar Sauma",
+   "Rabban Sauma"
+  ],
+  "hyecho": [
+   "Hye-ch'o",
+   "Huichao"
+  ],
+  "baptista": [
+   "Pedro João Batista"
+  ],
+  "isabelgodin": [
+   "Isabel Godin",
+   "Isabel Gramesón"
+  ],
+  "galwan": [
+   "Rassul Galwan",
+   "Ghulam Rasool Galwan"
+  ]
+ },
+ "chaves": {},
+ "notas_fotos": {
+  "arnarulunnguaq.main": "foto de três pessoas em pé, quase quadrada (2539 x 2915): ver o corte no card",
+  "arnarulunnguaq.sec": "conferir com o alt",
+  "dersu.main": "medida não lida: ver se tem tamanho para 1600",
+  "dersu.sec": "4608 x 3456, sem borda esperada",
+  "barsauma.main": "3172 x 2143",
+  "barsauma.sec": "vertical, 2166 x 3600",
+  "hyecho.main": "2656 x 1894; o arquivo tem caracteres chineses no nome e, talvez, transliteração sobre a imagem: olhar",
+  "hyecho.sec": "foto antiga: ver moldura; medida não lida",
+  "baptista.main": "2272 x 1704",
+  "baptista.sec": "gravura: ver margem; medida não lida",
+  "isabelgodin.main": "medida não lida: ver moldura e tamanho",
+  "isabelgodin.sec": "o nome termina em vírgula antes da extensão; conferir com o alt",
+  "galwan.main": "PEQUENA: 488 x 533; se ficar ruim em 1600, trocar a ordem com a de Leh",
+  "galwan.sec": "6000 x 4000",
+  "chawla.main": "2400 x 3000, vertical: ver o rosto no card",
+  "chawla.sec": "2980 x 1950"
+ }
+}
