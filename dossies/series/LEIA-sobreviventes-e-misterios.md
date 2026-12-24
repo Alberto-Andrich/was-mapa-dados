@@ -1,0 +1,15 @@
+# Séries Sobreviventes e Mistérios sem Resposta (pedido do Alberto, 23/12/2026 21h33)
+Documento completo (texto das séries, 50 + 50 casos, cuidados, estreia): https://claude.ai/artifact/TpGcbZFZexUENU797u27ej
+Decisão pendente do Alberto: aprovar as listas e a ordem de estreia (sugestão: Sobreviventes primeiro, em janeiro).
+
+## Regras
+- Sobreviventes: o que deu errado; o que a pessoa fez; o que fica (ligar a um serviço). Mortos têm nome. Crianças sem rosto nem dado pessoal. Canibalismo com sobriedade. Já nos Perrengues, não repetir: Selkirk, Isabel Godin, Bligh, Manjiro, Mungo Park.
+- Mistérios: o que se sabe; o que se supõe; o que já caiu; o que resolveria. Selo em aberto, quase resolvido ou em disputa. Sem sobrenatural. Obra de um povo é daquele povo.
+- Antes de publicar: 2 fontes fortes por caso. 94 casos só têm uma página aberta (quase todas, Wikipédia).
+
+## Sobreviventes (50)
+Poon Lim; Alvarenga; Callahan; família Robertson; casal Bailey; Tami Ashcraft; jovens de ʻAta (Tonga); Velasco; 3 pescadores mexicanos; Harrison Okene*; Rose-Noëlle; Bullimore; Essex; Wager; Tromelin; Grafton; Violet Jessop; Endurance*; Ada Blackjack; Juana Maria; Marguerite de La Rocque; Polaris; Karluk; Mawson; Nansen e Johansen*; Daikokuya Kōdayū; Andes 1972; Joe Simpson; Doug Scott no Ogro*; Beck Weathers; Lincoln Hall; Élisabeth Revol; Juliane Koepcke; Yossi Ghinsberg; 4 crianças da Colômbia; Antônio Sena; irmãos mura de Manicoré; Varig 254; Annette Herfkens; Cabeza de Vaca e Estevanico; John King; James Riley; Saint-Exupéry e Prévot*; Mauro Prosperi; Hugh Glass; Aron Ralston; Jan Baalsrud; mineiros do Chile; Tham Luang; Apollo 13.
+
+## Mistérios (50)
+Vivaldi; frota do Mali; Cabot; Corte-Real; La Pérouse; Leichhardt; Andrée; Mallory e Irvine; Fawcett; Nungesser e Coli (100 anos em 8/5/2027); Paul Redfern (100 anos em 8/2027); Hyde; Amundsen; Ruess; Earhart; Rockefeller; Peng Jiamu; Flor de la Mar; Franklin; Mary Celeste; Waratah; Cyclops; Baychimo; Voo 19; Varig 967; MH370; Roanoke; nórdicos da Groenlândia; Punt; Gengis Khan; Alexandre; Paititi; Manuscrito 512; escrita do Indo; rongorongo; Linear A; disco de Festo; Voynich; Göbekli Tepe; Stonehenge; Nazca; moais; Planície dos Jarros; esferas da Costa Rica; geoglifos do Acre; Pedra do Ingá; Dyatlov; Sinal Wow! (50 anos em 15/8/2027); enguias; Hessdalen*.
+(*) ainda não conferido em nenhuma página.

@@ -15,3 +15,9 @@ Só publicar o que estiver "conferido" aqui.
 - CORRIGIR: Peggy Whitson tem 695 dias no espaço (Axiom), e não 665.
 - Sem conferência: Cook 26/1/1777, Fitz Roy 2/2/1952, balão de Scott 4/2/1902, fontes hidrotermais 17/2/1977, Mars Odyssey 19/2/2002 (interesse menor), anéis de Urano 10/3/1977, balão de Drygalski 29/3/1902, Watanabe 16/5/2002, Ann Davison 18/5/1952, Lindbergh 20 e 21/5/1927, Sancti Spíritus 9/6/1527.
 - Melhores para reportagem: Jahu (100), Lindbergh (100), fontes hidrotermais (50), Fitz Roy (75), Sancti Spíritus (500), Ann Davison (75).
+
+## Etapa 3 (aniversários de julho a dezembro), 23/12/2026 22h07
+8 itens; contas certas; só resumos de busca. Boa fonte: Voyager 2 (20/8/1977), Voyager 1 (5/9/1977), Vergina (8/11/1977), Sempre-Vivas (13/12/2002), Tumucumaque (22/8/2002, decreto).
+- CORRIGIR: Voyager 2 passou por 2 gigantes gasosos e 2 gelados (Urano e Netuno), não "quatro gasosos". Fossett: volta completa em 2/7/2002, pouso depois (conferir dia e hora local). Pasaban: não escrever "primeira mulher nos 14" sem citar a disputa com Oh Eun-sun; data do Cho Oyu em dúvida.
+- Saavedra 31/10/1527: só Wikipédia; procurar fonte de arquivo.
+- Pedido "continue" com pistas enviado ao Alberto às 22h1x (Stanley em Boma, Naomi James, Ruth Elder, Zhoukoudian, Langsdorff, celacanto, Kiritimati, Scott).
