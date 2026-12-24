@@ -248,3 +248,4 @@ Partes A (`servico-plano.md`), B (`servico-listas.md`) e C (e238 a e262) entregu
 - e281 Klondike e a Chilkoot Trail, 24/12/2026 00h44: Países para o alerta: us e ca (o arquivo só aceita um código, pus CA). A travessia da fronteira no passo está proibida. Hora da reserva canadense: a página geral diz 8h do Pacífico; a da trilha, 10h do leste (usei a geral). Sem confirmar: reserva de 2027 do lado dos EUA, trem e cota diária.
 - e282 Vale do Vézère e Lascaux, 24/12/2026 00h50: Sem confirmar: preços e horários de Lascaux IV em 2027. Lascaux IV fecha de 04/01 a 05/02/2027. A abertura da venda de Font-de-Gaume vem de um guia.
 - e283 Skellig Michael, 24/12/2026 00h50: O OPW ainda não anunciou as datas de 2027; um barqueiro já vende de 10/05 a 30/09. Preços lidos nas páginas dos barqueiros.
+- e284 Costa dos Esqueletos, 24/12/2026 00h50: Sem confirmar em página oficial: preço de Cape Cross (as fontes divergem) e horário da permissão de trânsito (15h ou 13h).
