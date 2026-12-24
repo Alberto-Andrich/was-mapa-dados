@@ -1,0 +1,38 @@
+# 24/12/2026: põe a Galeria no corpo dos guias, nas 4 línguas, com as fotos aprovadas (ferramentas/fotos-guias/APLICAR.md).
+# Só à mão. "teste" lê e guarda backup, sem mudar nada. Depois de "gravar", publicar SÓ o espelho (publish_site, customDomains []).
+# Usa a mesma fila do "CMS gravar" para os dois nunca mexerem no CMS ao mesmo tempo. Desfazer: modo "desfazer".
+name: Fotos dos guias (gravar)
+on:
+  workflow_dispatch:
+    inputs:
+      modo: { description: 'teste, gravar ou desfazer', default: 'teste', required: true, type: choice, options: [teste, gravar, desfazer] }
+      lote: { description: 'número do lote', default: '01', required: true }
+      guias: { description: 'só estes guias, separados por espaço (vazio = todos do lote)', default: '', required: false }
+      limite: { description: 'máximo de guias nesta rodada (vazio = todos)', default: '', required: false }
+permissions:
+  contents: write
+concurrency: cms-gravar
+jobs:
+  gravar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - name: Galeria nos guias
+        env:
+          WEBFLOW_TOKEN_CMS: ${{ secrets.WEBFLOW_TOKEN_CMS }}
+          MODO: ${{ inputs.modo }}
+          LOTE: ${{ inputs.lote }}
+          GUIAS: ${{ inputs.guias }}
+          LIMITE: ${{ inputs.limite }}
+        run: python3 -u ferramentas/fotos-guias/galeria.py "$MODO" "$LOTE"
+      - name: Guardar backup
+        if: always()
+        run: |
+          git config user.name "WAS cms"
+          git config user.email "actions@users.noreply.github.com"
+          mkdir -p backup-webflow/fotos-guias; git add backup-webflow/fotos-guias
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Fotos dos guias: backup dos corpos $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1

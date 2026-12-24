@@ -1,0 +1,31 @@
+# 24/12/2026: baixa do Commons só as fotos escolhidas dos guias e grava as cópias leves em v1/leves-h (ferramentas/fotos-guias/APLICAR.md).
+# Só à mão. Rodar de novo faz só o que falta. Não mexe no Webflow. Desfazer: apagar este arquivo.
+name: Fotos dos guias (gerar)
+on:
+  workflow_dispatch:
+    inputs:
+      lote: { description: 'número do lote', default: '01', required: true }
+permissions:
+  contents: write
+concurrency: fotos-leves
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install pillow
+      - name: Baixar e reduzir
+        env:
+          LOTE: ${{ inputs.lote }}
+        run: python3 -u ferramentas/fotos-guias/gerar_fotos.py "$LOTE"
+      - name: Guardar o que ficou pronto (mesmo se parou no meio)
+        if: always()
+        run: |
+          git config user.name "WAS fotos guias"
+          git config user.email "actions@users.noreply.github.com"
+          rm -f v1/leves-h/*.novo
+          git add v1/leves-h ferramentas/fotos-guias/prontas ferramentas/fotos-guias/conferencia
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Fotos dos guias: cópias leves $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep 5; done; exit 1
