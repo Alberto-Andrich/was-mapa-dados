@@ -1,11 +1,8 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 892 erros: 0
-lista: 201; faltam: 5
-ok Arenal_Volcano_02-fdfa7b97 (1920, 1280)
-ok Carretera_Austral_-_Leones-25b1d8d3 (1920, 1281)
-ok Lower_Kitandara_Lake-10c3f399 (1920, 1440)
-ok Parque_Nacional_de_Anavilhanas_GuilhonAmaz_nia__15_-dcb25cf5 (1920, 1440)
-ok Purmamarca_-_Cerro_de_los_Siete_Colores__Hill_of_Seven_Color-8f3e378d (1920, 1226)
-novas: 5 prontas: 897 erros: 0
+novas: 0 prontas: 897 erros: 0
+lista: 203; faltam: 2
+ok Mt__Washburn_Dunraven_Pass_Trailhead__9321bafd-7544-4e97-9e0-34733b91 (1920, 1280)
+ok Woman_packing_backpack_before_a_hike__50730228403_-6318304f (1920, 1280)
+novas: 2 prontas: 899 erros: 0
