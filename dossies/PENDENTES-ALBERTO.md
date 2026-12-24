@@ -235,3 +235,8 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - Alerta forte no começo basta em Havana, Taï, Pico da Neblina, Barranca del Cobre e Mariposa Monarca. Elbrus: sem roteiro. Asmara: só aviso e história. ("Faça como achar melhor, sempre com as nossas regras".)
 - Socotra: pode tirar da reportagem a parte de como ir (ele perguntou se isso iria para o guia).
 - Ícones do quadrado vermelho: folha reenviada às 11h38; aguarda o sim.
+
+## AUTORIZAÇÃO PARA ABRIR LINKS (Alberto, 24/12/2026, 11h38; repetir em todo prompt)
+- "Autorizo expressamente a você abrir todos os links que você precisa para fazer o seu trabalho e cumprir com as suas tarefas." Não perguntar na conversa antes de abrir página para pesquisa ou conferência.
+- Vale para abrir e ler. Não vale para enviar mensagem, pagar, apagar, mudar conta ou contornar site que recusa.
+- As janelas de permissão são do aplicativo e não obedecem a este texto: só ele responde a elas.
