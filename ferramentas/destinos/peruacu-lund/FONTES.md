@@ -48,7 +48,7 @@ Não. Busca em `v1/busca/indice.json`, `v1/mapa-aventura/guias/guias-1-pt.json`,
 - **Belo Horizonte a Maquiné.** 120 km até Cordisburgo aqui; 143 km no nosso mapa das cavernas.
 
 ## Não conferido
-- As fotos: nenhuma foi vista, e o Commons não abriu. Autor e licença das duas principais vieram do buscador. Alt e legenda foram escritos pelo título e pela descrição do arquivo.
+- As fotos: vistas em miniatura de 500 px, com autor, licença e medidas do "Buscar Commons" (24/12/2026). Falta vê-las em 1600 px.
 - Preço oficial do condutor do Peruaçu: não achei tabela. R$ 200 a R$ 400 vem de um site de viagens de 02/2026.
 - Taxa de entrada do Peruaçu: o ICMBio não fala em ingresso; "grátis" vem de sites de viagem.
 - Número do limite diário e idade mínima no Peruaçu: não achei.

@@ -1,6 +1,6 @@
 """Dois guias novos (24/12/2026): Cavernas do Peruaçu e Rota Lund. Passo a passo: LEIA.md, nesta pasta. Mesma receita do lote11.py.
   python3 -B ferramentas/destinos/peruacu-lund/gerar.py gerar             -> guias.json e ferramentas/cms/fila/destinos-peruacu-lund-*.json (com marcador no lugar do id), criar-itens.json, fotos.txt, consultas-commons.txt, entradas.txt, ids-vazio.json
-  python3 -B ferramentas/destinos/peruacu-lund/gerar.py fotos RESULTADOS  -> confere autor, licença e tamanho das duas fotos principais com o resultado do "Buscar Commons"
+  python3 -B ferramentas/destinos/peruacu-lund/gerar.py fotos RESULTADOS  -> confere autor, licença e tamanho das fotos (principal e galeria) com o resultado do "Buscar Commons"
   python3 -B ferramentas/destinos/peruacu-lund/gerar.py ids ids.json      -> troca os marcadores pelos ids nas filas e faz os registros (alerta, atlas, cópia no gerador)
   python3 -B ferramentas/destinos/peruacu-lund/gerar.py categorias COPIA  -> confere a fila das categorias com a cópia que o "CMS gravar" (teste) guardou
 Não grava no Webflow e não faz commit."""
@@ -28,6 +28,20 @@ def dados():
         D['xl'] = dict(D['xl'], fr=[(frances(t), u) for t, u in D['xl']['fr']]); out[m] = D
     return build, out
 
+def galeria(D, l, corpo):
+    """Põe a Galeria antes de Fontes e créditos, com o mesmo código dos outros guias (ferramentas/fotos-guias/galeria.py). A legenda é própria, diferente do alt."""
+    sys.path.insert(0, R + '/ferramentas/fotos-guias'); import galeria as GA, base as B; sys.path.pop(0); fs = []
+    GA.NOTA['es'] = GA.NOTA['es'].replace('Abra la foto', 'Abre la foto')   # estes guias tratam por "tú"
+    for z in D['galeria']:
+        fs.append(dict(chave=B.chave(z['arquivo']), fp=B.pagina(z['arquivo']), autor=z['autor'], lic={x: z['lic'] for x in L}, lic_url='https://creativecommons.org/licenses/by-sa/%s/' % z['lic'].split()[-1],
+                       w=1600, h=round(z['h'] * 1600 / z['w']), w800=800, fx=z['foco'][0], fy=z['foco'][1], alt={x: frances(z['alt'][x]) if x == 'fr' else z['alt'][x] for x in L}))
+        assert re.fullmatch(r'CC BY-SA [34]\.0', z['lic']), z['arquivo']
+    novo, erro = GA.poe(corpo, fs, l, '00'); assert not erro, (D['slug'], l, erro)
+    for z, f in zip(D['galeria'], fs):
+        a = f'<figcaption class="dw-cap">{GA.e(f["alt"][l])}. '; c = frances(z['cap'][l]) if l == 'fr' else z['cap'][l]; assert novo.count(a) == 1, a
+        novo = novo.replace(a, f'<figcaption class="dw-cap">{GA.e(c)} ')
+    return novo
+
 def catbase():
     """Lista de guias por categoria: a fila de 24/12 às 13h51 com a do lote 11 por cima (28 linhas mais novas)."""
     b = {(i['id'], i['cmsLocaleId']): i for i in J(F + '/categorias-guias-1.json')['itens']}
@@ -42,7 +56,7 @@ def gerar():
             c = D[l]; assert set(c) == set(D['pt']); assert len(c['seo_t']) <= 65 and 110 <= len(c['seo_d']) <= 185, (m, l)
             for k, v in D['pt'].items(): assert not isinstance(v, (list, tuple)) or len(v) == len(c[k]), (m, l, k)
             fd = build.fielddata(D, l, None, ic); fd.pop('slug'); fd.pop('foto-principal')   # foto nova nunca em campo de imagem do CMS
-            fd['corpo'] = build.corpo(D, l, img).replace(' Photo : ', ' Photo\u00a0: '); fd['foto-de-compartilhamento-worker'] = img
+            fd['corpo'] = galeria(D, l, build.corpo(D, l, img).replace(' Photo : ', ' Photo\u00a0: ')); fd['foto-de-compartilhamento-worker'] = img
             if D['explorers']: fd['exploradores-que-passaram-por-aqui'] = D['explorers']
             t = re.sub(r'<script.*', '', fd['corpo']); t = re.sub(r'<[^>]+>', ' ', t); assert '—' not in t, (m, l, 'travessão no texto')
             assert 'PENDENTE' not in fd['corpo'] and D['photo_author'] in fd['corpo'] and 'website-files' not in fd['corpo'], (m, l)
@@ -58,15 +72,17 @@ def gerar():
     grava(A + '/criar-itens.json', {'collection_id': COL, 'request': {'items': [{'allCmsLocales': True, 'isDraft': True, 'fieldData': {'name': D['pt']['name'], 'slug': D['slug']}} for D in DD.values()]}})
     grava(A + '/ids-vazio.json', {D['slug']: '' for D in DD.values()})
     w = lambda f, ls: open(f'{A}/{f}', 'w', encoding='utf8').write('\n'.join(ls) + '\n')
-    w('fotos.txt', [D['photo_file'] for D in DD.values()])
+    w('fotos.txt', [a for D in DD.values() for a in [D['photo_file']] + [z['arquivo'] for z in D['galeria']]])
     w('consultas-commons.txt', ['intitle:"' + re.sub(r'\.[A-Za-z]+$', '', x['arquivo']) + '"' for g in J(A + '/fotos-propostas.json').values() for x in g])
     w('entradas.txt', [f"- 24/12 · Destinos · {D['pt']['name'].split(' — ')[0]} · /destinations/{D['slug']} · alimenta: mapa, quando ir, busca, categorias, alerta" for D in DD.values()])
     print('guias', len(DD), '| gravações', len(itens), '| categorias', len(cats))
 
 def registros(ids, DD):
     p = R + '/v1/alerta/destinos-paises.json'; s = open(p, encoding='utf8').read(); at = R + '/ferramentas/destinos/atlas-rascunho.js'; a = open(at, encoding='utf8').read()
+    from commons import chave
     for D in DD.values():
-        for t in ('800', '1600'): assert os.path.exists(f"{R}/v1/leves-h/{D['key']}-{t}.webp"), ('falta a foto: rode antes o passo das fotos', D['key'], t)
+        for k in [D['key']] + [chave(z['arquivo']) for z in D['galeria']]:
+            for t in ('800', '1600'): assert os.path.exists(f"{R}/v1/leves-h/{k}-{t}.webp"), ('falta a foto: rode antes o passo das fotos', k, t)
     com = open(A + '/comum.py', encoding='utf8').read()
     for m, D in DD.items():
         src = open(f'{A}/{m}.py', encoding='utf8').read(); assert src.count("key='PENDENTE'") == 1
@@ -99,10 +115,12 @@ def categorias(copia):
 def fotos(arq):
     _, DD = dados(); n_ = lambda s: re.sub(r'\W+', '', s).lower(); res = {r['t'][5:].replace('_', ' '): r for r in J(arq)}; ruim = 0
     for m, D in DD.items():
-        r = res.get(D['photo_file'])
-        if not r: ruim += 1; print(m, 'não veio no resultado: conferir à mão', D['photo_page']); continue
-        ok = n_(D['photo_lic']) == n_(r['lic']) and n_(D['photo_author'])[:12] in n_(r['autor']) and r['w'] > r['h'] and r['w'] >= 1600
-        ruim += not ok; print(m, 'ok' if ok else 'OLHAR', '|', D['photo_lic'], '=', r['lic'], '|', D['photo_author'], '=', r['autor'], '|', r['w'], 'x', r['h'])
+        for a, au, li in [(D['photo_file'], D['photo_author'], D['photo_lic'])] + [(z['arquivo'], z['autor'], z['lic']) for z in D['galeria']]:
+            r = res.get(a)
+            if not r: ruim += 1; print(m, 'não veio no resultado: conferir à mão', a); continue
+            z = next((z for z in D['galeria'] if z['arquivo'] == a), None)
+            ok = n_(li) == n_(r['lic']) and n_(au) == n_(r['autor']) and r['w'] > r['h'] and r['w'] >= 1600 and (not z or (z['w'], z['h']) == (r['w'], r['h']))
+            ruim += not ok; print(m, 'ok' if ok else 'OLHAR', '|', a, '|', li, '=', r['lic'], '|', au, '=', r['autor'], '|', r['w'], 'x', r['h'])
     print('tudo certo' if not ruim else f'{ruim} para olhar')
 
 if __name__ == '__main__':

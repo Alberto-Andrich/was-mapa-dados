@@ -1,4 +1,4 @@
-# Cavernas do Peruaçu (Minas Gerais), 24/12/2026. Fontes, dúvidas e o que não foi visto: FONTES.md. A FOTO NÃO FOI VISTA: conferir alt e cap antes de gravar.
+# Cavernas do Peruaçu (Minas Gerais), 24/12/2026. Fontes, dúvidas e o que não foi visto: FONTES.md. Fotos vistas em miniatura de 500 px em 24/12/2026.
 from comum import *
 IC = 'ICMBio'
 V = 'https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/cerrado/lista-de-ucs/parna-cavernas-do-peruacu/'
@@ -7,8 +7,8 @@ CR, CD, CS, CF = 'Serra da Capivara', 'Rota Lund', 'Ruta Lund', 'Route Lund'
 D = dict(
  data='2026-12-24', slug='peruacu-caves', cc='BR', geo=(-15.1167, -44.2414), key='PENDENTE',
  continente='f4da0caf1f775c104b6fbc06bc609dd1',
- photo_author='Rafael Rodrigues Camargo', photo_lic='CC BY-SA 4.0', photo_page='https://commons.wikimedia.org/wiki/File:Travessia_do_rio_Perua%C3%A7u_na_Gruta_do_Janel%C3%A3o.jpg',
- photo_file='Travessia do rio Peruaçu na Gruta do Janelão.jpg', icon='caverna', explorers=[],
+ photo_author='Manu Alves', photo_lic='CC BY-SA 4.0', photo_page='https://commons.wikimedia.org/wiki/File:Caverna_do_Janel%C3%A3o-6.jpg',
+ photo_file='Caverna do Janelão-6.jpg', icon='caverna', explorers=[],
  sameAs=['https://whc.unesco.org/en/list/1747', 'https://en.wikipedia.org/wiki/Cavernas_do_Perua%C3%A7u_National_Park', 'https://www.wikidata.org/wiki/Q1051873'],
  alt_names=['Parque Nacional Cavernas do Peruaçu', 'Cavernas do Peruaçu National Park', 'Parque Nacional Cavernas do Peruacu', 'Peruaçu', 'Peruacu', 'Peruaçu River Canyon', 'Cânion do Rio Peruaçu', 'Cañón del río Peruaçu', 'Canyon de la rivière Peruaçu', 'Gruta do Janelão', 'Janelão', 'Perna da Bailarina', 'Arco do André', 'Lapa Bonita', 'Lapa do Índio', 'Lapa do Boquete', 'Lapa dos Desenhos', 'Lapa do Rezar', 'Lapa do Caboclo', 'Lapa do Carlúcio', 'Fabião I', 'Januária', 'Itacarambi', 'Xakriabá', 'Minas Gerais', 'Brazil', 'Brasil', 'Brésil'],
  mm={'k': 'D', 'c': [-44.2414, -15.1167, 'Janelão'], 'bb': [-44.75, -43.80, -15.65, -14.90],
@@ -48,6 +48,16 @@ SRC = [
 ] + COMUNS
 def _src(lg): return [(u, t[lg]) for u, t in SRC]
 
+# Galeria: arquivo do Commons, autor, licença, medidas do original, foco (x%, y%), alt e legenda nas 4 línguas. O gerar.py põe antes de Fontes e créditos.
+D['galeria'] = [
+ dict(arquivo='Estalactites do Janelão-9.jpg', autor='Manu Alves', lic='CC BY-SA 4.0', w=5100, h=3400, foco=(55, 40),
+  alt=s4('Estalactites grossas e esverdeadas descem quase até o chão de terra da Gruta do Janelão', 'Thick greenish stalactites hang almost to the earth floor of Gruta do Janelão', 'Estalactitas gruesas y verdosas bajan casi hasta el suelo de tierra de la Gruta do Janelão', 'De grosses stalactites verdâtres descendent presque jusqu’au sol de terre de la Gruta do Janelão'),
+  cap=s4('Estalactites da Gruta do Janelão, perto de uma área aberta com plantas.', 'Stalactites in Gruta do Janelão, near an open area with plants.', 'Estalactitas de la Gruta do Janelão, cerca de una zona abierta con plantas.', 'Stalactites de la Gruta do Janelão, près d’un espace ouvert où poussent des plantes.')),
+ dict(arquivo='Inscrições rupestres.jpg', autor='Mari Franca', lic='CC BY-SA 4.0', w=4272, h=2848, foco=(50, 40),
+  alt=s4('Pinturas vermelhas, alaranjadas e pretas em uma parede de pedra cinza, com figuras, grades e traços', 'Red, orange and black paintings on a grey rock wall, with figures, grids and lines', 'Pinturas rojas, anaranjadas y negras en una pared de piedra gris, con figuras, rejillas y trazos', 'Peintures rouges, orangées et noires sur une paroi de pierre grise, avec des figures, des grilles et des traits'),
+  cap=s4('Pinturas rupestres no Parque Nacional Cavernas do Peruaçu. Não toque na parede e não use flash.', 'Rock paintings in Cavernas do Peruaçu National Park. Do not touch the wall and do not use flash.', 'Pinturas rupestres en el Parque Nacional Cavernas do Peruaçu. No toques la pared ni uses flash.', 'Peintures rupestres au parc national Cavernas do Peruaçu. Ne touchez pas la paroi et n’utilisez pas de flash.')),
+]
+
 D['pt'] = dict(
  name='Cavernas do Peruaçu — o cânion, as grutas e as pinturas do norte de Minas',
  headline='Cavernas do Peruaçu: como agendar, qual trilha escolher e o que mudou depois da Unesco',
@@ -57,8 +67,8 @@ D['pt'] = dict(
  seo_d='Guia do Peruaçu: agendamento no ICMBio, condutor obrigatório, Janelão, Arco do André, arte rupestre, calor, estrada de terra, custos e segurança.',
  cats='Cavernas, Parques nacionais, Arqueologia, Patrimônio Mundial',
  lead='A trilha desce por uma escadaria e a gruta aparece inteira. O teto está tão alto que as árvores crescem lá dentro. O sol entra por um buraco na rocha e bate no rio. Você procura as pessoas na outra margem para medir o tamanho do lugar. Elas parecem grãos.',
- alt='Rio Peruaçu dentro da Gruta do Janelão, no Parque Nacional Cavernas do Peruaçu',
- cap='O rio Peruaçu dentro da Gruta do Janelão, em 2011. Hoje o contato direto com o rio é proibido.',
+ alt='Parede alta de pedra com estalactites na Gruta do Janelão, com luz do dia e plantas em uma abertura à direita',
+ cap='Dentro da Gruta do Janelão. A luz do dia entra pela abertura ao fundo.',
  intro=['Você não entra sozinho. O condutor credenciado é obrigatório em todas as trilhas, e a visita só vale depois da confirmação do ICMBio. Peça a data pelo e-mail cavernas.peruacu@icmbio.gov.br ou pelo serviço de agendamento do gov.br. Depois combine preço e roteiro direto com o condutor. A lista deles está na página do parque.',
         'O que mudou com a Unesco? Em 13 de julho de 2025 o Cânion do Rio Peruaçu virou Patrimônio Mundial natural, pela paisagem e pela geologia (critérios vii e viii). As visitas foram de 14.600 em 2024 para 23.082 em 2025, e a gestão esperava mais de 30 mil em 2026. Em feriado e férias escolares o parque chega ao limite do dia, e há épocas em que é preciso reservar até dois meses antes. O condutor continua obrigatório, e a segunda-feira continua fechada.'],
  facts=[('Onde', 'Januária, Itacarambi e São João das Missões, norte de Minas'), ('Abre', 'terça a domingo, das 8h às 18h; entrada nas trilhas até 14h'), ('Condutor', 'obrigatório, um para até 8 pessoas'),
@@ -100,8 +110,8 @@ D['en'] = dict(
  seo_d='Peruaçu Caves guide: booking with ICMBio, compulsory guide, Janelão, Arco do André, rock art, heat, dirt road, costs and safety in northern Minas.',
  cats='Caves, National parks, Archaeology, World Heritage',
  lead='The trail goes down a long staircase and the whole cave opens up. The roof is so high that trees grow inside. The sun comes through a hole in the rock and falls on the river. You look for the people on the far bank to judge the size of the place. They look like grains of sand.',
- alt='The Peruaçu River inside Gruta do Janelão, in Cavernas do Peruaçu National Park',
- cap='The Peruaçu River inside Gruta do Janelão, in 2011. Direct contact with the river is now forbidden.',
+ alt='Tall rock wall with stalactites in Gruta do Janelão, with daylight and plants at an opening on the right',
+ cap='Inside Gruta do Janelão. Daylight comes in through the opening at the back.',
  intro=['You do not go in alone. An accredited guide is compulsory on every trail, and the visit only counts once ICMBio, the park agency, has confirmed it. Ask for your date by email at cavernas.peruacu@icmbio.gov.br or through the gov.br booking service. Then agree the price and route directly with the guide. The list of guides is on the park’s page.',
         'What changed with UNESCO? On 13 July 2025 the Peruaçu River Canyon became a natural World Heritage site, for its landscape and geology (criteria vii and viii). Visits went from 14,600 in 2024 to 23,082 in 2025, and managers expected more than 30,000 in 2026. On public holidays and in school holidays the park reaches its daily limit, and at some times you need to book up to two months ahead. The guide is still compulsory, and Mondays are still closed.'],
  facts=[('Where', 'Januária, Itacarambi and São João das Missões, northern Minas'), ('Open', 'Tuesday to Sunday, 8:00 to 18:00; start trails by 14:00'), ('Guide', 'compulsory, one for up to 8 people'),
@@ -143,8 +153,8 @@ D['es'] = dict(
  seo_d='Guía de Peruaçu: reserva con el ICMBio, guía obligatorio, Janelão, Arco do André, arte rupestre, calor, carretera de tierra, costos y seguridad.',
  cats='Cuevas, Parques nacionales, Arqueología, Patrimonio Mundial',
  lead='El sendero baja por una escalinata y la gruta aparece entera. El techo está tan alto que los árboles crecen dentro. El sol entra por un agujero en la roca y cae sobre el río. Buscas a la gente de la otra orilla para medir el tamaño del lugar. Parecen granos.',
- alt='El río Peruaçu dentro de la Gruta do Janelão, en el Parque Nacional Cavernas do Peruaçu',
- cap='El río Peruaçu dentro de la Gruta do Janelão, en 2011. Hoy el contacto directo con el río está prohibido.',
+ alt='Pared alta de piedra con estalactitas en la Gruta do Janelão, con luz del día y plantas en una abertura a la derecha',
+ cap='Dentro de la Gruta do Janelão. La luz del día entra por la abertura del fondo.',
  intro=['No entras solo. El guía acreditado es obligatorio en todos los senderos, y la visita solo vale después de la confirmación del ICMBio, el organismo que gestiona el parque. Pide la fecha por correo a cavernas.peruacu@icmbio.gov.br o en el servicio de reservas de gov.br. Después acuerda precio y ruta directamente con el guía. La lista está en la página del parque.',
         '¿Qué cambió con la Unesco? El 13 de julio de 2025 el Cañón del río Peruaçu pasó a ser Patrimonio Mundial natural, por el paisaje y la geología (criterios vii y viii). Las visitas subieron de 14 600 en 2024 a 23 082 en 2025, y la gestión esperaba más de 30 000 en 2026. En festivos y vacaciones escolares el parque llega al límite del día, y hay épocas en que debes reservar hasta dos meses antes. El guía sigue siendo obligatorio, y los lunes sigue cerrado.'],
  facts=[('Dónde', 'Januária, Itacarambi y São João das Missões, norte de Minas'), ('Abre', 'martes a domingo, de 8 a 18 h; entrada a los senderos hasta las 14 h'), ('Guía', 'obligatorio, uno para hasta 8 personas'),
@@ -186,8 +196,8 @@ D['fr'] = dict(
  seo_d='Guide du Peruaçu : réservation auprès de l’ICMBio, guide obligatoire, Janelão, Arco do André, art rupestre, chaleur, piste, coûts et sécurité.',
  cats='Grottes, Parcs nationaux, Archéologie, Patrimoine mondial',
  lead='Le sentier descend un long escalier et la grotte apparaît tout entière. Le plafond est si haut que des arbres poussent à l’intérieur. Le soleil passe par un trou dans la roche et tombe sur la rivière. Vous cherchez les gens sur l’autre rive pour mesurer la taille du lieu. On dirait des grains de sable.',
- alt='La rivière Peruaçu dans la Gruta do Janelão, au parc national Cavernas do Peruaçu',
- cap='La rivière Peruaçu dans la Gruta do Janelão, en 2011. Le contact direct avec la rivière est aujourd’hui interdit.',
+ alt='Haute paroi rocheuse à stalactites dans la Gruta do Janelão, avec la lumière du jour et des plantes dans une ouverture à droite',
+ cap='Dans la Gruta do Janelão. La lumière du jour entre par l’ouverture du fond.',
  intro=['Vous n’entrez pas seul. Le guide agréé est obligatoire sur tous les sentiers, et la visite ne vaut qu’après la confirmation de l’ICMBio, l’organisme qui gère le parc. Demandez votre date par courriel à cavernas.peruacu@icmbio.gov.br ou sur le service de réservation gov.br. Fixez ensuite le prix et le parcours directement avec le guide. La liste est sur la page du parc.',
         'Qu’est-ce qui a changé avec l’Unesco ? Le 13 juillet 2025, le canyon de la rivière Peruaçu est entré au patrimoine mondial naturel, pour son paysage et sa géologie (critères vii et viii). Les visites sont passées de 14 600 en 2024 à 23 082 en 2025, et la direction en attendait plus de 30 000 en 2026. Les jours fériés et pendant les vacances scolaires, le parc atteint sa limite du jour, et il faut parfois réserver jusqu’à deux mois à l’avance. Le guide reste obligatoire, et le parc reste fermé le lundi.'],
  facts=[('Où', 'Januária, Itacarambi et São João das Missões, nord du Minas'), ('Ouvert', 'du mardi au dimanche, de 8 h à 18 h ; départ sur les sentiers jusqu’à 14 h'), ('Guide', 'obligatoire, un pour 8 personnes au plus'),
