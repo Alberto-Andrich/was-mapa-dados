@@ -1,6 +1,9 @@
 """Nomes de fontes e de lados em português -> EN, ES, FR (a página de cada língua mostra o nome na sua língua). O que não está aqui sai igual."""
 T={
-'FAPESP, população indígena em 1500':('FAPESP, Indigenous population in 1500','FAPESP, población indígena en 1500','FAPESP, population autochtone en 1500'),
+'Pesquisa FAPESP, a conta da Funai':('Pesquisa FAPESP, Funai’s estimate','Pesquisa FAPESP, la estimación de la Funai','Pesquisa FAPESP, l’estimation de la Funai'),
+'Pesquisa FAPESP, os Tupiniquim e a conta do IBGE (2020)':('Pesquisa FAPESP, the Tupiniquim and the IBGE estimate (2020)','Pesquisa FAPESP, los tupiniquim y la estimación del IBGE (2020)','Pesquisa FAPESP, les Tupiniquim et l’estimation de l’IBGE (2020)'),
+'OUP, as dúvidas sobre Pinzón (2012)':('OUP, the doubts about Pinzón (2012)','OUP, las dudas sobre Pinzón (2012)','OUP, les doutes sur Pinzón (2012)'),
+'Bahia.ws, os contatos espanhóis de 1499 e 1500':('Bahia.ws, the Spanish contacts of 1499 and 1500','Bahia.ws, los contactos españoles de 1499 y 1500','Bahia.ws, les contacts espagnols de 1499 et 1500'),
 'Revista de História, USP: as cartas de 1500 e 1501':('Revista de História, USP: the letters of 1500 and 1501','Revista de História, USP: las cartas de 1500 y 1501','Revista de História, USP : les lettres de 1500 et 1501'),
 'István Rákóczi, sobre o livro de Contente Domingues':('István Rákóczi, on Contente Domingues’s book','István Rákóczi, sobre el libro de Contente Domingues','István Rákóczi, sur le livre de Contente Domingues'),
 'João Marinho dos Santos, Revista Portuguesa de História (contra)':('João Marinho dos Santos, Revista Portuguesa de História (against)','João Marinho dos Santos, Revista Portuguesa de História (en contra)','João Marinho dos Santos, Revista Portuguesa de História (contre)'),
@@ -26,7 +29,16 @@ T={
 'Strange Route, sem laudo de DNA (out. 2026)':('Strange Route, no DNA result yet (Oct 2026)','Strange Route, sin resultado de ADN (oct. 2026)','Strange Route, pas de résultat ADN (oct. 2026)'),
 'Na Chang, Reviews in History, com os argumentos de Frances Wood (2014)':('Na Chang, Reviews in History, with Frances Wood’s arguments (2014)','Na Chang, Reviews in History, con los argumentos de Frances Wood (2014)','Na Chang, Reviews in History, avec les arguments de Frances Wood (2014)'),
 'Universidade de Tübingen, o estudo de Hans Ulrich Vogel (2012)':('University of Tübingen, Hans Ulrich Vogel’s study (2012)','Universidad de Tubinga, el estudio de Hans Ulrich Vogel (2012)','Université de Tübingen, l’étude de Hans Ulrich Vogel (2012)'),
-'European Journal of Archaeology, o jarro atribuído a Marco Polo':('European Journal of Archaeology, the jar associated with Marco Polo','European Journal of Archaeology, el jarro atribuido a Marco Polo','European Journal of Archaeology, la jarre attribuée à Marco Polo'),
+'Lin Meicun e Ran Zhang, European Journal of Archaeology, o jarro (2017)':('Lin Meicun and Ran Zhang, European Journal of Archaeology, the jar (2017)','Lin Meicun y Ran Zhang, European Journal of Archaeology, el jarro (2017)','Lin Meicun et Ran Zhang, European Journal of Archaeology, la jarre (2017)'),
+'Abelardo Merino Álvarez, o documento de 1498 (1922)':('Abelardo Merino Álvarez, the 1498 document (1922)','Abelardo Merino Álvarez, el documento de 1498 (1922)','Abelardo Merino Álvarez, le document de 1498 (1922)'),
+'Taipei Times, 25 lugares possíveis (2024)':('Taipei Times, 25 possible places (2024)','Taipei Times, 25 lugares posibles (2024)','Taipei Times, 25 lieux possibles (2024)'),
+'Kenn Harper, Nunatsiaq News, a palavra dos inuits (2010)':('Kenn Harper, Nunatsiaq News, the Inuit testimony (2010)','Kenn Harper, Nunatsiaq News, la palabra de los inuit (2010)','Kenn Harper, Nunatsiaq News, la parole des Inuits (2010)'),
+'Musée J.-Armand Bombardier, a expedição Plaisted':('Musée J.-Armand Bombardier, the Plaisted expedition','Musée J.-Armand Bombardier, la expedición Plaisted','Musée J.-Armand Bombardier, l’expédition Plaisted'),
+'National Geographic, Conrad Anker no Segundo Degrau (2007)':('National Geographic, Conrad Anker on the Second Step (2007)','National Geographic, Conrad Anker en el Segundo Escalón (2007)','National Geographic, Conrad Anker au Deuxième Ressaut (2007)'),
+'Eric Simonson, American Alpine Journal, a expedição de 1999':('Eric Simonson, American Alpine Journal, the 1999 expedition','Eric Simonson, American Alpine Journal, la expedición de 1999','Eric Simonson, American Alpine Journal, l’expédition de 1999'),
+'This Day in Aviation, 23 de outubro de 1906':('This Day in Aviation, 23 October 1906','This Day in Aviation, 23 de octubre de 1906','This Day in Aviation, 23 octobre 1906'),
+'Federação Aeronáutica Internacional, a fundação em 1905':('Fédération Aéronautique Internationale, its founding in 1905','Federación Aeronáutica Internacional, la fundación en 1905','Fédération aéronautique internationale, sa fondation en 1905'),
+'The Henry Ford, Wilbur Wright em Le Mans (1908)':('The Henry Ford, Wilbur Wright at Le Mans (1908)','The Henry Ford, Wilbur Wright en Le Mans (1908)','The Henry Ford, Wilbur Wright au Mans (1908)'),
 'Henrique Lins de Barros, CBPF e MAST':('Henrique Lins de Barros, CBPF and MAST, Brazil','Henrique Lins de Barros, CBPF y MAST, Brasil','Henrique Lins de Barros, CBPF et MAST, Brésil'),
 'Federação Aeronáutica Internacional, 12 nov. 1906':('Fédération Aéronautique Internationale, 12 Nov 1906','Federación Aeronáutica Internacional, 12 nov. 1906','Fédération aéronautique internationale, 12 nov. 1906'),
 'Federação Aeronáutica Internacional, cem anos do registro (2006)':('Fédération Aéronautique Internationale, the record’s centenary (2006)','Federación Aeronáutica Internacional, cien años del récord (2006)','Fédération aéronautique internationale, les cent ans du record (2006)'),
@@ -35,7 +47,9 @@ T={
 'National Park Service, os voos de 1904 e 1905':('National Park Service, the 1904 and 1905 flights','National Park Service, los vuelos de 1904 y 1905','National Park Service, les vols de 1904 et 1905'),
 'Wright Brothers Aeroplane Company, a catapulta':('Wright Brothers Aeroplane Company, the catapult','Wright Brothers Aeroplane Company, la catapulta','Wright Brothers Aeroplane Company, la catapulte'),
 'Tom Crouch, Smithsonian, sobre Whitehead (2013)':('Tom Crouch, Smithsonian, on Whitehead (2013)','Tom Crouch, Smithsonian, sobre Whitehead (2013)','Tom Crouch, Smithsonian, sur Whitehead (2013)'),
+'Capistrano de Abreu, O Descobrimento do Brasil':('Capistrano de Abreu, O Descobrimento do Brasil',)*3,
 # lados
+'povos indígenas':('Indigenous peoples','pueblos indígenas','peuples autochtones'),'Vespúcio':('Vespucci','Vespucio','Vespucci'),
 'geral':('general','general','générales'),'Gênova':('Genoa','Génova','Gênes'),'contra Gênova':('against Genoa','contra Génova','contre Gênes'),'Catalunha':('Catalonia','Cataluña','Catalogne'),
 'Valência e o DNA':('Valencia and the DNA','Valencia y el ADN','Valence et l’ADN'),'Galícia':('Galicia','Galicia','Galice'),'nenhum dos dois':('neither','ninguno de los dos','ni l’un ni l’autre'),
 'foi':('he went','fue','il y est allé'),'não foi':('he never went','no fue','il n’y est pas allé'),'irmãos Wright':('Wright brothers','hermanos Wright','frères Wright')}
