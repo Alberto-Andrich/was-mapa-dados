@@ -1,6 +1,92 @@
 {
- "atualizado": "2026-12-24T14:00+00:00",
+ "atualizado": "2026-12-24T20:55+00:00",
  "notas": [
+  {
+   "id": "1950776338",
+   "cat": "oceanos",
+   "fonte": "DeeperBlue",
+   "link": "https://www.deeperblue.com/sea-turtle-death-toll-in-philippine-waters-reaches-263/",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-24T15:36:15+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Já são 263 tartarugas marinhas mortas em Romblon, nas Filipinas",
+     "resumo": [
+      "O governo da região informou nesta quinta, 24 de dezembro, que o total de tartarugas marinhas achadas mortas na província de Romblon chegou a 263. A maioria é de tartarugas-verdes; também há tartarugas-de-pente e tartarugas-oliva.",
+      "A causa ainda é investigada: redes de pesca, pesca destrutiva, toxinas e doenças estão entre as hipóteses, e amostras foram enviadas para exames. Por precaução, redes de emalhar à deriva foram proibidas temporariamente em águas de Romblon e Masbate."
+     ],
+     "alt": "Tartaruga-verde nadando"
+    },
+    "en": {
+     "titulo": "Dead sea turtles in Romblon, Philippines, now number 263",
+     "resumo": [
+      "The regional government said on Thursday 24 December that the number of sea turtles found dead in Romblon province had reached 263. Most are green turtles; hawksbill and olive ridley turtles are also among them.",
+      "The cause is still under investigation: fishing gear, destructive fishing, toxins and disease are among the hypotheses, and samples have been sent for testing. As a precaution, drift gill nets have been temporarily banned in parts of Romblon and Masbate waters."
+     ],
+     "alt": "A green sea turtle swimming"
+    },
+    "es": {
+     "titulo": "Ya son 263 las tortugas marinas muertas en Romblon, Filipinas",
+     "resumo": [
+      "El gobierno regional informó este jueves 24 de diciembre que el número de tortugas marinas halladas muertas en la provincia de Romblon llegó a 263. La mayoría son tortugas verdes; también hay tortugas carey y golfinas.",
+      "La causa sigue en investigación: redes de pesca, pesca destructiva, toxinas y enfermedades están entre las hipótesis, y se enviaron muestras a análisis. Por precaución, se prohibieron temporalmente las redes de enmalle a la deriva en aguas de Romblon y Masbate."
+     ],
+     "alt": "Una tortuga verde nadando"
+    },
+    "fr": {
+     "titulo": "263 tortues marines retrouvées mortes à Romblon, aux Philippines",
+     "resumo": [
+      "Le gouvernement régional a annoncé ce jeudi 24 décembre que le nombre de tortues marines retrouvées mortes dans la province de Romblon atteignait 263. Ce sont surtout des tortues vertes, mais aussi des tortues imbriquées et olivâtres.",
+      "La cause reste à l’étude : engins de pêche, pêche destructrice, toxines et maladies font partie des hypothèses, et des échantillons ont été envoyés pour analyse. Par précaution, les filets maillants dérivants sont temporairement interdits dans des eaux de Romblon et de Masbate."
+     ],
+     "alt": "Une tortue verte en train de nager"
+    }
+   }
+  },
+  {
+   "id": "d71c540e49",
+   "cat": "terra",
+   "fonte": "Mongabay",
+   "link": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/",
+   "lic": "cc-by-nd",
+   "lang_fonte": "en",
+   "data": "2026-12-24T14:59:44+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Aranha nova da Tailândia se disfarça com uma capa de lama",
+     "resumo": [
+      "Pesquisadores descreveram a Cryptothele dorotabo, uma “aranha-de-lama-andante” encontrada em florestas de Phuket. É o primeiro registro formal desse gênero na Tailândia. As fêmeas medem cerca de 8 mm, e os machos, 5 mm.",
+      "Adultos e filhotes andam cobertos por uma camada grossa de terra, e ainda não se sabe como a prendem ao corpo. O nome vem do Dorotabō, um fantasma de lama de um olho só do folclore japonês. O estudo saiu na revista ZooKeys."
+     ],
+     "alt": "Aranha do gênero Cryptothele"
+    },
+    "en": {
+     "titulo": "New Thai spider disguises itself in a coat of mud",
+     "resumo": [
+      "Researchers have described Cryptothele dorotabo, a “walking mud spider” found in forests on Phuket. It is the first formal record of the genus in Thailand. Females measure about 8 mm and males about 5 mm.",
+      "Adults and young alike go about covered in a thick layer of soil, and how they stick it to their bodies is still unknown. The name comes from the Dorotabō, a one-eyed mud ghost of Japanese folklore. The study appeared in ZooKeys."
+     ],
+     "alt": "A spider of the genus Cryptothele"
+    },
+    "es": {
+     "titulo": "Nueva araña de Tailandia se disfraza con una capa de barro",
+     "resumo": [
+      "Investigadores describieron Cryptothele dorotabo, una “araña de barro andante” hallada en bosques de Phuket. Es el primer registro formal del género en Tailandia. Las hembras miden unos 8 mm, y los machos, unos 5 mm.",
+      "Adultos y crías andan cubiertos de una gruesa capa de tierra, y aún no se sabe cómo la fijan al cuerpo. El nombre viene del Dorotabō, un fantasma de barro con un solo ojo del folclore japonés. El estudio salió en la revista ZooKeys."
+     ],
+     "alt": "Araña del género Cryptothele"
+    },
+    "fr": {
+     "titulo": "Une nouvelle araignée thaïlandaise se camoufle sous une couche de boue",
+     "resumo": [
+      "Des chercheurs ont décrit Cryptothele dorotabo, une « araignée de boue marcheuse » trouvée dans des forêts de Phuket. C’est la première mention formelle du genre en Thaïlande. Les femelles mesurent environ 8 mm, les mâles environ 5 mm.",
+      "Adultes et jeunes se déplacent couverts d’une épaisse couche de terre, et l’on ignore encore comment ils la fixent sur leur corps. Le nom vient du Dorotabō, un fantôme de boue à un seul œil du folklore japonais. L’étude est parue dans ZooKeys."
+     ],
+     "alt": "Araignée du genre Cryptothele"
+    }
+   }
+  },
   {
    "id": "h-muir-1914",
    "cat": "historia",
@@ -90,6 +176,135 @@
       "Inhumé à Cochin, il fut ramené au Portugal en 1539 et repose depuis 1880 au monastère des Hiéronymites, à Lisbonne. Camões a chanté son voyage dans Les Lusiades."
      ],
      "alt": "Portrait portugais du XVIe siècle d’un chevalier de l’ordre du Christ, associé à Vasco de Gama"
+    }
+   }
+  },
+  {
+   "id": "2d556a593b",
+   "cat": "ciencia",
+   "fonte": "Mongabay",
+   "link": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
+   "lic": "cc-by-nd",
+   "lang_fonte": "en",
+   "data": "2026-12-24T11:41:40+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Barulho humano altera 80% das espécies estudadas",
+     "resumo": [
+      "Uma análise publicada na revista Science reuniu mais de 200 experimentos com 177 espécies aquáticas e terrestres, em seis continentes. O ruído de trânsito, aviões, hélices de navios e obras mudou características de cerca de 80% delas.",
+      "Nos estudos, a mortalidade subiu até 138%. Predadores como as orcas têm mais dificuldade para achar presas debaixo d’água, e presas passam mais tempo escondidas. Os autores pedem zonas de silêncio e que o ruído seja tratado como ameaça à conservação."
+     ],
+     "alt": "Orca nadando na superfície"
+    },
+    "en": {
+     "titulo": "Human noise alters 80% of the species studied",
+     "resumo": [
+      "An analysis published in Science brought together more than 200 experiments on 177 aquatic and land species on six continents. Noise from traffic, jets, ship propellers and construction changed traits in about 80% of them.",
+      "Across the studies, mortality rose by up to 138%. Predators such as orcas struggle to find prey underwater, and prey spend more time hiding. The authors call for quiet zones and for noise to be treated as a conservation threat."
+     ],
+     "alt": "An orca swimming at the surface"
+    },
+    "es": {
+     "titulo": "El ruido humano altera al 80% de las especies estudiadas",
+     "resumo": [
+      "Un análisis publicado en Science reunió más de 200 experimentos con 177 especies acuáticas y terrestres de seis continentes. El ruido del tráfico, los aviones, las hélices de los barcos y las obras cambió rasgos de cerca del 80% de ellas.",
+      "En los estudios, la mortalidad subió hasta un 138%. Depredadores como las orcas tienen más dificultad para encontrar presas bajo el agua, y las presas pasan más tiempo escondidas. Los autores piden zonas de silencio y tratar el ruido como amenaza para la conservación."
+     ],
+     "alt": "Una orca nadando en la superficie"
+    },
+    "fr": {
+     "titulo": "Le bruit humain modifie 80 % des espèces étudiées",
+     "resumo": [
+      "Une analyse publiée dans Science a réuni plus de 200 expériences sur 177 espèces aquatiques et terrestres, sur six continents. Le bruit de la circulation, des avions, des hélices de navires et des chantiers a modifié des caractères chez environ 80 % d’entre elles.",
+      "Dans ces études, la mortalité a augmenté jusqu’à 138 %. Des prédateurs comme les orques peinent à trouver leurs proies sous l’eau, et les proies passent plus de temps cachées. Les auteurs réclament des zones de calme et que le bruit soit traité comme une menace pour la conservation."
+     ],
+     "alt": "Une orque nageant en surface"
+    }
+   }
+  },
+  {
+   "id": "678f81bc44",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-24T10:00:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Hubble flagra estrela “sugando” a atmosfera de um planeta",
+     "resumo": [
+      "O planeta DS Tucanae A b, do tamanho de Netuno, dá uma volta em sua estrela jovem a cada 8 dias, a cerca de 140 anos-luz da Terra. Com luz ultravioleta, o Hubble viu hidrogênio escapando dele em direção à estrela, a 100 a 400 km/s.",
+      "Segundo o estudo, publicado na Nature Astronomy, o gás é capturado pelo campo magnético da estrela e levado até os polos dela, um fenômeno nunca visto antes. O planeta pode perder mais de quatro massas terrestres a cada bilhão de anos."
+     ],
+     "alt": "Ilustração do planeta DS Tucanae A b perdendo atmosfera para a estrela"
+    },
+    "en": {
+     "titulo": "Hubble catches a star “siphoning” a planet’s atmosphere",
+     "resumo": [
+      "The Neptune-sized planet DS Tucanae A b circles its young star every 8 days, about 140 light-years from Earth. In ultraviolet light, Hubble saw hydrogen escaping it towards the star at 100 to 400 km/s.",
+      "According to the study, published in Nature Astronomy, the gas is caught by the star’s magnetic field and channelled to its poles, something never seen before. The planet may lose more than four Earth masses every billion years."
+     ],
+     "alt": "Illustration of planet DS Tucanae A b losing its atmosphere to its star"
+    },
+    "es": {
+     "titulo": "El Hubble capta una estrella que “sorbe” la atmósfera de un planeta",
+     "resumo": [
+      "El planeta DS Tucanae A b, del tamaño de Neptuno, da una vuelta a su estrella joven cada 8 días, a unos 140 años luz de la Tierra. En luz ultravioleta, el Hubble vio hidrógeno que escapa de él hacia la estrella a entre 100 y 400 km/s.",
+      "Según el estudio, publicado en Nature Astronomy, el campo magnético de la estrella atrapa el gas y lo lleva hasta sus polos, algo nunca visto. El planeta podría perder más de cuatro masas terrestres cada mil millones de años."
+     ],
+     "alt": "Ilustración del planeta DS Tucanae A b perdiendo su atmósfera hacia la estrella"
+    },
+    "fr": {
+     "titulo": "Hubble surprend une étoile qui « aspire » l’atmosphère d’une planète",
+     "resumo": [
+      "La planète DS Tucanae A b, de la taille de Neptune, fait le tour de sa jeune étoile en 8 jours, à environ 140 années-lumière de la Terre. En ultraviolet, Hubble a vu de l’hydrogène s’en échapper vers l’étoile à 100 à 400 km/s.",
+      "Selon l’étude, parue dans Nature Astronomy, le gaz est capté par le champ magnétique de l’étoile et conduit jusqu’à ses pôles, un phénomène jamais observé. La planète pourrait perdre plus de quatre masses terrestres par milliard d’années."
+     ],
+     "alt": "Illustration de la planète DS Tucanae A b perdant son atmosphère au profit de l’étoile"
+    }
+   }
+  },
+  {
+   "id": "908b32f2bf",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/top-10-expeditions-of-2026-7-ragazzo-rope-solos-patagonias-riders-on-the-storm/",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-24T08:00:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Stefano Ragazzo escala sozinho a “Riders on the Storm”, na Patagônia",
+     "resumo": [
+      "O italiano Stefano Ragazzo fez a primeira escalada solitária com corda da via Riders on the Storm, na face leste da Torre Central do Paine, no Chile: 38 enfiadas e cerca de 1.300 metros. Passou uns 15 dias sozinho na parede, de 21 de fevereiro a 7 de março.",
+      "Aberta em 1991 por cinco alemães, a via teve só três repetições desde então. Uma rajada virou a plataforma onde ele dormia, e ele chegou ao cume com dedos dos pés congelados. A ExplorersWeb pôs a escalada em 7º lugar entre as expedições de 2026."
+     ],
+     "alt": "Torres del Paine, na Patagônia chilena"
+    },
+    "en": {
+     "titulo": "Stefano Ragazzo rope-solos “Riders on the Storm” in Patagonia",
+     "resumo": [
+      "Italian Stefano Ragazzo made the first rope-solo of Riders on the Storm, on the east face of the Central Tower of Paine in Chile: 38 pitches and about 1,300 metres. He spent some 15 days alone on the wall, from 21 February to 7 March.",
+      "Opened in 1991 by five Germans, the route had seen only three repeats since. A gust flipped the portaledge he was sleeping in, and he reached the summit with frostbitten toes. ExplorersWeb ranked the climb 7th among the expeditions of 2026."
+     ],
+     "alt": "Torres del Paine in Chilean Patagonia"
+    },
+    "es": {
+     "titulo": "Stefano Ragazzo escala en solitario “Riders on the Storm”, en la Patagonia",
+     "resumo": [
+      "El italiano Stefano Ragazzo hizo la primera escalada en solitario con cuerda de la vía Riders on the Storm, en la cara este de la Torre Central del Paine, en Chile: 38 largos y unos 1.300 metros. Pasó unos 15 días solo en la pared, del 21 de febrero al 7 de marzo.",
+      "Abierta en 1991 por cinco alemanes, la vía solo tuvo tres repeticiones desde entonces. Una ráfaga volteó la plataforma donde dormía, y llegó a la cumbre con los dedos de los pies congelados. ExplorersWeb la puso en el 7.º lugar entre las expediciones de 2026."
+     ],
+     "alt": "Torres del Paine, en la Patagonia chilena"
+    },
+    "fr": {
+     "titulo": "Stefano Ragazzo grimpe seul « Riders on the Storm », en Patagonie",
+     "resumo": [
+      "L’Italien Stefano Ragazzo a réussi la première ascension en solo encordé de Riders on the Storm, sur la face est de la Tour centrale du Paine, au Chili : 38 longueurs et environ 1 300 mètres. Il a passé une quinzaine de jours seul dans la paroi, du 21 février au 7 mars.",
+      "Ouverte en 1991 par cinq Allemands, la voie n’avait été répétée que trois fois depuis. Une rafale a retourné le portaledge où il dormait, et il a atteint le sommet avec des orteils gelés. ExplorersWeb l’a classée 7e parmi les expéditions de 2026."
+     ],
+     "alt": "Les Torres del Paine, en Patagonie chilienne"
     }
    }
   },
