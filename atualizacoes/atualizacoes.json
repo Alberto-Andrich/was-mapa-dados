@@ -1,10 +1,10 @@
 {
- "at": "2026-12-24T19:16:53Z",
+ "at": "2026-12-24T23:15:45Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
  "hoje": 40,
  "dias": {
-  "2026-12-24": 63,
+  "2026-12-24": 65,
   "2026-12-23": 0,
   "2026-12-22": 0,
   "2026-12-21": 3,
@@ -20,6 +20,22 @@
   "2026-12-11": 15
  },
  "itens": [
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Cavernas do Peruaçu",
+   "link": "https://was-mirror.webflow.io/destinations/peruacu-caves",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Destinos",
+   "titulo": "Rota Lund e Lagoa Santa",
+   "link": "https://was-mirror.webflow.io/destinations/lund-route-lagoa-santa",
+   "publicado": false
+  },
   {
    "t": "2026-12-24T12:00-03:00",
    "hora": false,
@@ -322,22 +338,6 @@
    "secao": "Destinos",
    "titulo": "Ilha de Marajó e Salar de Uyuni refeitos com segunda",
    "link": "https://was-mirror.webflow.io/destinations",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Kuélap e Chachapoyas",
-   "link": "https://was-mirror.webflow.io/destinations/kuelap-chachapoyas",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Potosí",
-   "link": "https://was-mirror.webflow.io/destinations/potosi-cerro-rico",
    "publicado": false
   }
  ]
