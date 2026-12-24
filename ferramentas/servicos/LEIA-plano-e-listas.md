@@ -6,4 +6,4 @@
 - Privacidade: nada do que a pessoa escreve sai do aparelho. Só guarda no navegador se marcar a caixa. A WAS não acompanha a viagem. Se isso mudar um dia, o aviso da página tem de mudar antes.
 - Pesquisa: `ferramentas/destinos/conta2/servico-plano.md` (conta 2) e as fontes citadas no fim de cada página.
 - Fotos: Diane Renkin (NPS) e Emily Hassell (NPS), Wikimedia Commons.
-- Desfazer: rodapé geral volta para menu-3.48, páginas de serviço para outros-servicos-1.0.8, e as duas páginas para rascunho.
+- Desfazer: rodapé geral volta para menu-3.48 (o atual é 3.50: 2 colunas), páginas de serviço para outros-servicos-1.0.8, e as duas páginas para rascunho.
