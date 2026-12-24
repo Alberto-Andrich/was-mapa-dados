@@ -1,6 +1,6 @@
 # Segunda leitura dos guias publicados
 
-Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada guia não o escreveu. 177 guias relidos até agora.
+Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada guia não o escreveu. 194 guias relidos até agora.
 
 **Como usar**
 - "antigo" é o texto da cópia do site guardada no repositório (22/12, mais as filas gravadas depois), conferido por programa. Se o guia mudou desde então, procure a frase pelo sentido.
@@ -11,7 +11,7 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ## Resumo
 
-### Grave: pode matar ou ferir (92)
+### Grave: pode matar ou ferir (97)
 
 | Guia | Por quê |
 |---|---|
@@ -107,8 +107,13 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 | churchill-manitoba | O guia sugere Cape Merry e Sloop Cove sem dizer que nunca se vai lá sem guia licenciado: a Parks Canada avisa de alto risco de urso-polar. Falta o telefone de alerta. |
 | utqiagvik | O guia não diz que brasileiro precisa de visto e sugere andar pela praia à meia-noite sem falar dos ursos-polares. |
 | svalbard | A regra para quem viaja por conta própria mudou em 1º de janeiro de 2026: agora é preciso pedir licença quatro semanas antes e esperar a resposta. As distâncias dos ursos conferem. |
+| christoffelpark | O texto manda ligar 911 em risco de vida, mas em Curaçao a ambulância é 912. Faltam a febre amarela exigida de quem chega do Brasil e o cartão de imigração. A regra de horário da subida ficou mais rígida. |
+| arikok | Faltam a febre amarela exigida do brasileiro e o cadastro novo de entrada, que muda em 1º de janeiro de 2027. Quadriciclo é proibido no parque, e Dos Playa é perigosa para banho. |
+| pitons-saint-lucia | Falta a febre amarela exigida de quem chega do Brasil. O guia junta mergulho e subida a 770 m sem dizer para separar os dois. |
+| el-yunque | Não diz que o brasileiro precisa de visto americano. Manda à Torre Britton, com o acesso fechado até 8 de janeiro de 2027. A reserva de carro não existe mais. |
+| shoal-bay-anguilla | Anguilla não pede febre amarela, mas quase todos passam por São Martinho, que exige o certificado de quem chega do Brasil. O guia também não tem nenhum alerta sobre o mar. |
 
-### Grave: fronteira, prisão, lugar fechado ou sem socorro (45)
+### Grave: fronteira, prisão, lugar fechado ou sem socorro (56)
 
 | Guia | Por quê |
 |---|---|
@@ -119,13 +124,19 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 | banc-d-arguin-national-park | O guia não diz que os EUA pedem para reconsiderar a viagem ao país inteiro (nível 3) nem que o visto na chegada acabou: sem e-visa o leitor é barrado. O parque está fora das zonas proibidas, então não é caso de modelo de guerra. |
 | bazaruto-archipelago-national-park | Estamos na temporada de ciclones, houve incêndio num resort da ilha no começo de dezembro, e o guia não fala da espera entre mergulho e voo (os hotéis fazem traslado de avião) nem da autorização de entrada. O lugar está fora das áreas de conflito. |
 | bering-strait | O guia não diz que brasileiro precisa de visto dos EUA. O aviso contra a Rússia estava vago, sem governo nem data. |
+| brimstone-hill-fortress | Faltam a autorização eletrônica (eTA), sem a qual não se embarca, e a febre amarela exigida de quem chega do Brasil. Um turista morreu sozinho na trilha do Liamuiga em 2026. |
 | carlsbad-caverns | Falta o visto exigido de brasileiros. O roteiro também manda à Slaughter Canyon Cave, que está sem passeio. |
+| central-suriname-nature-reserve | Faltam o certificado de febre amarela exigido de quem chega do Brasil, a taxa de entrada paga antes da viagem e o formulário online. |
 | cherrapunji | : falta o visto exigido antes de embarcar, o guia registrado obrigatório nas trilhas e o nível 3 dos EUA para o nordeste. O resto é leve. |
+| corcovado-national-park | Falta dizer que quem chega do Brasil precisa do certificado de febre amarela. O resto está bom: guia obrigatório, marés, crocodilos e vagas estão certos. |
 | cumberland-gap-national-historical-park | Falta o visto exigido de brasileiros. O passeio da Gap Cave só sai de maio a agosto, e o guia não diz. |
+| defensores-del-chaco-national-park | Falta dizer que o Paraguai exige certificado de febre amarela de quem chega do Brasil. O texto também promete um posto de gasolina que não consegui confirmar. |
 | djoudj-national-bird-sanctuary | Falta dizer que quem chega de país com risco de febre amarela, como o Brasil, precisa do certificado: sem ele, pode ser barrado. O resto é leve. O guia manda confirmar se o parque está aberto; faltam avisos com data, febre do Vale do Rift e cuidado com a fronteira. |
 | ganvie | O guia não cita o visto nem a vacina de febre amarela, exigidos para entrar no Benim. O lugar em si está fora das áreas de risco. |
 | gunung-mulu-national-park | por um ponto: quem chega do Brasil sem certificado de febre amarela pode ficar até seis dias em quarentena, e o guia não avisa. O resto é leve, mas importante: enchente nas cavernas e leptospirose. |
+| harrisons-cave | Faltam a febre amarela exigida de quem chega do Brasil e o formulário online obrigatório. Os EUA subiram Barbados para o nível 2 em 11 de dezembro. O preço do bonde está velho. |
 | ichkeul-national-park | : a visita sem autorização prévia é proibida desde outubro de 2025, e em março de 2026 mais gente era barrada do que admitida. O guia manda ir direto de carro. |
+| kaieteur-national-park | Faltam o nível 3 dos EUA (repense a viagem), a regra clara da febre amarela e a disputa com a Venezuela, que reivindica a região da cachoeira. |
 | kakum-national-park | só pelo visto, que o guia não cita. O resto é leve. A passarela funcionava em agosto de 2025; não achei aviso oficial de fechamento. |
 | kawah-ijen | A máscara aparece como recomendada, mas a página oficial a lista como equipamento exigido. As datas de fechamento já passaram. |
 | kaziranga-national-park | só pelo visto exigido antes de embarcar e pelo nível 3 dos EUA para o nordeste, que o guia não cita. O parque está aberto e não achei outro erro sério. |
@@ -140,25 +151,30 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 | moremi-game-reserve | Trata a febre amarela como algo a conferir, quando o certificado é exigido de quem sai do Brasil, e dá como aberta uma pista que o governo só libera sem chuva, em plena estação chuvosa. |
 | mount-karthala | O guia não diz que quase não há socorro médico no país nem cita o alerta de 2022, e só fala do guia local como opção. |
 | mount-kosciuszko | Não diz que brasileiro precisa de visto antes de embarcar. O resto é leve: sinais de hipotermia, sinalizador que se aluga e uma trilha de descida em obras. |
+| nelsons-dockyard | Falta dizer que quem chega do Brasil precisa do certificado de febre amarela. |
 | new-caledonia | Não diz que a vacina de febre amarela é obrigatória para quem chega do Brasil. Também não cita a crise de 2024, as proibições de banho por tubarão em 2026 nem a espera entre mergulho e voo. |
 | northwest-passage | O guia não fala de visto. Brasileiro que entra no Canadá de navio, vindo da Groenlândia, precisa de visto de visitante: a eTA só vale para avião. |
 | old-havana | O Reino Unido só aceita viagem essencial a Cuba, os aeroportos estão sem combustível de avião, e o guia diz que Havana é "tranquila" e que dezembro é o período mais cheio. Não é caso automático de modelo de guerra (EUA nível 2; Reino Unido não proíbe toda viagem), mas o alerta tem de abrir a página. |
 | outamba-kilimi-national-park | só pela entrada no país: o guia trata a vacina de febre amarela como conversa com o médico, mas ela é obrigatória, e não cita visto nem formulário de saúde. O resto é leve. |
+| panama-canal | Falta falar do certificado de febre amarela para quem chega do Brasil e das áreas que os EUA desaconselham. |
 | pico-do-fogo | Não diz que quem chega do Brasil precisa do certificado de febre amarela: sem ele, o leitor pode ser barrado na entrada. |
 | raja-ampat | O guia manda ir a Wayag, fechada ao turismo desde junho de 2025, com bloqueio, ameaças e um caso de barco detido. |
+| saint-barthelemy | Falta a febre amarela exigida de quem chega do Brasil, na ilha e em Sint Maarten, por onde quase todos passam. |
 | saint-helena-island | Todo voo passa pela África do Sul, que exige certificado de febre amarela de quem chega do Brasil, e o guia não diz isso. O resto confere, e a Jacob’s Ladder reabriu. |
 | san-salvador-island | Falta a febre amarela, que o turismo oficial exige de quem chega do Brasil. Faltam também tubarões, regras de barco e a espera para voar. |
 | santa-ana-volcano | Falta a exigência de febre amarela para quem vem do Brasil. Faltam também o estado de exceção e as restrições por vento na cratera. |
 | santorini-volcano | O guia diz que o teleférico funciona, mas a empresa o fechou de 1/12/2026 a 15/04/2027. Quem descer ao Porto Velho só volta pela escadaria. |
 | sint-maarten | Falta a febre amarela exigida de quem chega do Brasil e o formulário de entrada. Também falta dizer que não há câmara hiperbárica. |
 | tai-national-park | A base indicada, a cidade de Taï, fica a poucos quilômetros do rio da fronteira com a Libéria. O Reino Unido só aceita viagem essencial a menos de 20 km dessa fronteira, por milícias violentas, e o guia não conta isso. Não é modelo de guerra automático (EUA nível 2; Reino Unido "só essencial"), mas o alerta tem de abrir a página. |
+| tintamarre | Falta a febre amarela exigida de quem chega do Brasil nos dois lados da ilha. A ilhota não tem moradores, e o guia não fala de socorro nem de mar. |
+| tortuguero-national-park | Falta dizer que quem chega do Brasil precisa do certificado de febre amarela. Os alertas de mar, crocodilo e praia à noite estão certos. |
 | vallee-de-mai-nature-reserve | Faltam duas exigências de entrada: a autorização de viagem paga, pedida antes do embarque, e o certificado de febre amarela para quem vem do Brasil. A reserva também fecha em 25 de dezembro e 1º de janeiro. |
 | volcanoes-national-park | O guia não fala do ebola nem da regra que barra quem passou pela RD do Congo nos últimos 30 dias, e não cita o nível 3 dos EUA. |
 | waitomo-caves | O guia não diz que é preciso pedir a NZeTA antes de embarcar: sem ela, brasileiro não entra no avião. Também faltam os impedimentos de saúde do rafting na caverna. |
 | zhangjiajie-national-forest-park | O guia não diz nada sobre entrada na China: quem chega do Brasil precisa do certificado de febre amarela. O teleférico longo de Tianmen, que ele recomenda, está parado desde 13 de outubro de 2026. |
 | zona-colonial-santo-domingo | Quem vem de MG, ES, SP ou RJ sem o certificado de febre amarela pode ser barrado, e o guia não diz. O resto é leve. Nada perigoso; faltam o aviso com data, o e-ticket obrigatório e a regra de vacina para quem sai de quatro estados do Brasil. |
 
-### Leve (40)
+### Leve (41)
 
 | Guia | Por quê |
 |---|---|
@@ -166,6 +182,7 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 | alaska | Visto, ursos e seguro de tempo já estão no texto. Faltam a onda causada por deslizamento nos fiordes, o que fazer na água gelada e no frio, e o aviso oficial. |
 | antarctic-peninsula | Regras de desembarque, guias e navios conferem. Faltam o aviso oficial, a distância dos lobos-marinhos, a regra de 2026-27 da gripe aviária e o que fazer na água gelada. |
 | blue-grotto-capri | A segurança está certa (não nadar, não insistir com mar ruim). O horário mudou em 2026, e no inverno a gruta fica fechada na maior parte do tempo. |
+| cabo-polonio | Não falta nada que barre na fronteira. Melhora o aviso do mar e o da travessia de Valizas, e entram os preços e os avisos oficiais. |
 | cape-horn | Acesso, 12 horas de barco e falta de socorro conferem. Preço e taxa do cruzeiro são da temporada passada, e faltam aviso oficial e telefone de resgate. |
 | caves-of-drach | A visita está certa. O roteiro manda estacionar para a Cala Varques, onde o acesso foi fechado em 2026; faltam a regra de entrada e o aviso oficial. |
 | denali-national-park-and-preserve | A ponte de Pretty Rocks e a volta dos ônibus em 2027 conferem. Faltam o fechamento do centro Eielson, os sinais de mal de altitude para quem escala e o aviso oficial. |
@@ -202,6 +219,14 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 | vernadsky-station | Aviso prévio, grupos, tempo de visita e Wordie House conferem com a base. Faltam a distância dos animais, a regra da gripe aviária e o aviso oficial. |
 | vinson-massif | Custo, operador, frio e resgate conferem. Falta dizer os sinais de mal de altitude, e a frase sobre a licença só vale para quem vai com operador. |
 | yellowstone-national-park | Nada grave: as regras de água quente, bisões e ursos batem com o NPS. Uncle Tom’s Trail está fechada de vez e falta o frio do inverno. |
+
+## Guias fracos ou parecidos demais
+- **marajo-island: refazer.** As fontes são Wikipedia e sites escolares. Não descreve praia, passeio, hospedagem nem preço.
+- **salar-de-uyuni: refazer ou reforçar.** Só cita a Wikipedia, sem preço nem duração dos passeios.
+- **atacama-desert, pico-do-fogo, mount-karthala: reforçar.** Quase tudo vem da Wikipedia; faltam roteiro, distâncias ou preços.
+- **broad-peak e gasherbrum-i: quase iguais.** Diferenciar, ou fazer um apontar para o outro.
+- **lhotse: muito perto de sagarmatha-national-park e mount-everest.** Manter o que é próprio dele: Chhukung e a face sul.
+- **port-lockroy e vernadsky-station:** a parte de roteiros se repete.
 
 ---
 
@@ -4819,13 +4844,13 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 ### Troca 1 (GRAVE): visto, KAZA e febre amarela
 - Onde: Como chegar
 - pt, antigo: A fronteira fica na ponte. Confirme antes as regras de visto de cada país e se há visto conjunto disponível.
-- pt, novo: A fronteira fica na ponte. Para o Zimbábue, brasileiros, portugueses, americanos, britânicos, espanhóis e franceses precisam de visto, na chegada ou pela internet: 30 dólares por uma entrada, 55 para britânicos. Quem cruza e volta precisa de visto de mais de uma entrada ou do visto conjunto KAZA, de 50 dólares, que vale 30 dias nos dois países. Não confirmamos se brasileiros podem usar o KAZA. Para a Zâmbia, britânicos não precisam de visto, e uma fonte de imprensa diz que brasileiros precisam: confirme com a imigração. Leve dólares em notas pequenas e passaporte com 6 meses de validade e 3 páginas livres. Quem vem de país com risco de febre amarela, como o Brasil, precisa do certificado de vacina.
+- pt, novo: A fronteira fica na ponte. Para o Zimbábue, brasileiros, portugueses, americanos, britânicos, espanhóis e franceses precisam de visto, na chegada ou pela internet: 30 dólares por uma entrada, 55 para britânicos. Quem cruza e volta precisa de visto de mais de uma entrada ou do visto conjunto KAZA, de 50 dólares, que vale 30 dias nos dois países. O Brasil está na lista de países aceitos no site da KAZA, que não tem data: confirme antes de contar com ele. Para a Zâmbia, britânicos não precisam de visto, e uma fonte de imprensa diz que brasileiros precisam: confirme com a imigração. Leve dólares em notas pequenas e passaporte com 6 meses de validade e 3 páginas livres. Quem vem de país com risco de febre amarela, como o Brasil, precisa do certificado de vacina.
 - en, antigo: The border is on the bridge. Check each country’s visa rules beforehand, and whether a joint visa is available.
-- en, novo: The border is on the bridge. For Zimbabwe, Brazilian, Portuguese, American, British, Spanish and French citizens need a visa, on arrival or online: 30 dollars for a single entry, 55 for British citizens. If you cross and come back, you need a visa for more than one entry or the joint KAZA visa, 50 dollars, valid for 30 days in both countries. We could not confirm whether Brazilians can use the KAZA visa. For Zambia, British citizens need no visa, and one press source says Brazilians do: check with immigration. Bring dollars in small notes and a passport with 6 months’ validity and 3 blank pages. Travellers from countries with yellow fever risk, such as Brazil, need a vaccination certificate.
+- en, novo: The border is on the bridge. For Zimbabwe, Brazilian, Portuguese, American, British, Spanish and French citizens need a visa, on arrival or online: 30 dollars for a single entry, 55 for British citizens. If you cross and come back, you need a visa for more than one entry or the joint KAZA visa, 50 dollars, valid for 30 days in both countries. Brazil is on the list of accepted countries on the KAZA website, which has no date: check before you count on it. For Zambia, British citizens need no visa, and one press source says Brazilians do: check with immigration. Bring dollars in small notes and a passport with 6 months’ validity and 3 blank pages. Travellers from countries with yellow fever risk, such as Brazil, need a vaccination certificate.
 - es, antigo: La frontera está en el puente. Confirme antes las reglas de visado de cada país y si hay un visado conjunto disponible.
-- es, novo: La frontera está en el puente. Para Zimbabue, brasileños, portugueses, estadounidenses, británicos, españoles y franceses necesitan visado, al llegar o por internet: 30 dólares por una entrada, 55 para británicos. Quien cruza y vuelve necesita un visado de más de una entrada o el visado conjunto KAZA, de 50 dólares, que vale 30 días en los dos países. No confirmamos si los brasileños pueden usar el KAZA. Para Zambia, los británicos no necesitan visado, y una fuente de prensa dice que los brasileños sí: confirma con inmigración. Lleva dólares en billetes pequeños y pasaporte con 6 meses de validez y 3 páginas libres. Quien viene de un país con riesgo de fiebre amarilla, como Brasil, necesita el certificado de vacuna.
+- es, novo: La frontera está en el puente. Para Zimbabue, brasileños, portugueses, estadounidenses, británicos, españoles y franceses necesitan visado, al llegar o por internet: 30 dólares por una entrada, 55 para británicos. Quien cruza y vuelve necesita un visado de más de una entrada o el visado conjunto KAZA, de 50 dólares, que vale 30 días en los dos países. Brasil está en la lista de países aceptados de la web de KAZA, que no tiene fecha: confírmalo antes de contar con él. Para Zambia, los británicos no necesitan visado, y una fuente de prensa dice que los brasileños sí: confirma con inmigración. Lleva dólares en billetes pequeños y pasaporte con 6 meses de validez y 3 páginas libres. Quien viene de un país con riesgo de fiebre amarilla, como Brasil, necesita el certificado de vacuna.
 - fr, antigo: La frontière est sur le pont. Vérifiez à l’avance les règles de visa de chaque pays et s’il existe un visa commun.
-- fr, novo: La frontière est sur le pont. Pour le Zimbabwe, Brésiliens, Portugais, Américains, Britanniques, Espagnols et Français ont besoin d’un visa, à l’arrivée ou en ligne : 30 dollars pour une entrée, 55 pour les Britanniques. Si vous traversez et revenez, il faut un visa à plusieurs entrées ou le visa commun KAZA, à 50 dollars, valable 30 jours dans les deux pays. Nous n’avons pas pu confirmer si les Brésiliens peuvent utiliser le KAZA. Pour la Zambie, les Britanniques n’ont pas besoin de visa, et une source de presse dit que les Brésiliens en ont besoin : vérifiez auprès de l’immigration. Ayez des dollars en petites coupures et un passeport valable 6 mois avec 3 pages libres. Les voyageurs venant d’un pays à risque de fièvre jaune, comme le Brésil, doivent avoir le certificat de vaccination.
+- fr, novo: La frontière est sur le pont. Pour le Zimbabwe, Brésiliens, Portugais, Américains, Britanniques, Espagnols et Français ont besoin d’un visa, à l’arrivée ou en ligne : 30 dollars pour une entrée, 55 pour les Britanniques. Si vous traversez et revenez, il faut un visa à plusieurs entrées ou le visa commun KAZA, à 50 dollars, valable 30 jours dans les deux pays. Le Brésil figure sur la liste des pays acceptés du site de la KAZA, qui n’est pas datée : vérifiez avant de compter dessus. Pour la Zambie, les Britanniques n’ont pas besoin de visa, et une source de presse dit que les Brésiliens en ont besoin : vérifiez auprès de l’immigration. Ayez des dollars en petites coupures et un passeport valable 6 mois avec 3 pages libres. Les voyageurs venant d’un pays à risque de fièvre jaune, comme le Brésil, doivent avoir le certificat de vaccination.
 - Fonte: e302.py (visto do Zimbábue, já conferido); https://www.gov.uk/foreign-travel-advice/zimbabwe/entry-requirements; https://www.gov.uk/foreign-travel-advice/zambia/entry-requirements; https://www.riotimesonline.com/zambia-visa-residency/ (imprensa, 08/11/2026), lida em 24/12/2026
 
 ### Troca 2 (GRAVE): beira das quedas, Devil’s Pool, rafting
@@ -4901,6 +4926,8 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 - Barra de meses: outubro a dezembro é a única época da Devil’s Pool, e fevereiro a maio a pior vista. Está coerente.
 
 **Parecido ou fraco:** curto, mas próprio.
+
+**Fonte da frase sobre o KAZA e o Brasil:** https://kavangozambezi.org/tourist-visa/ (sem data), lida em 24/12/2026 na segunda leitura do e302.
 
 ---
 
@@ -7672,6 +7699,344 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## christoffelpark (Curaçao, Reino dos Países Baixos)
+**Resultado:** TROCAR GRAVE. O texto manda ligar 911 em risco de vida, mas em Curaçao a ambulância é 912. Faltam a febre amarela exigida de quem chega do Brasil e o cartão de imigração. A regra de horário da subida ficou mais rígida.
+**Aviso:** EUA nível 1 (09/09/2026, precauções normais; furtos); Reino Unido: nenhuma área desaconselhada na página principal (10/12/2025). Região do guia: fora de área desaconselhada; ilha perto da Venezuela.
+
+### Troca 1 (GRAVE): telefone da ambulância
+- Onde: Segurança, item de emergência
+- pt, antigo: Emergência no parque: +5999 520-1685, segundo o site do parque. Em risco de vida, ligue 911.
+- pt, novo: Emergência no parque: +5999 520-1685, segundo o site do parque. Ambulância: 912. Polícia e bombeiros: 911. Resgate no mar: 913.
+- en, antigo: Park emergency number: +5999 520-1685, according to the park’s website. In a life-threatening emergency, call 911.
+- en, novo: Park emergency number: +5999 520-1685, according to the park’s website. Ambulance: 912. Police and fire: 911. Rescue at sea: 913.
+- es, antigo: Emergencias en el parque: +5999 520-1685, según el sitio del parque. Si hay riesgo de vida, llame al 911.
+- es, novo: Emergencias en el parque: +5999 520-1685, según el sitio del parque. Ambulancia: 912. Policía y bomberos: 911. Rescate en el mar: 913.
+- fr, antigo: Urgences dans le parc : +5999 520-1685, selon le site du parc. En cas de danger de mort, appelez le 911.
+- fr, novo: Urgences dans le parc : +5999 520-1685, selon le site du parc. Ambulance : 912. Police et pompiers : 911. Secours en mer : 913.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/curacao.html (10/09/2026); telefones: v1/emergencia/paises-2.json; https://www.christoffelpark.org/ (telefone do parque; o site diz 911 para risco de vida), lida em 24/12/2026
+
+### Troca 2 (GRAVE): febre amarela e cartão de imigração
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) O aeroporto é o Internacional de Curaçao (Hato), perto de Willemstad. O parque fica no noroeste da ilha. A entrada é no Landhuis Savonet, onde fica o museu.
+- pt, novo: Quem chega do Brasil, ou passou mais de 12 horas num aeroporto de lá, precisa do certificado internacional de vacina contra a febre amarela, a partir dos 9 meses de idade. Tome a vacina pelo menos 10 dias antes. Brasileiros não precisam de visto para visita curta. Todos precisam preencher o cartão digital de imigração, em dicardcuracao.com, pelo menos 48 horas antes de chegar. Confirme as regras com a companhia aérea antes de embarcar.
+- en, antigo: (acrescentar depois de) The airport is Curaçao International (Hato), near Willemstad. The park is in the island’s northwest. The entrance is at Landhuis Savonet, home of the museum.
+- en, novo: If you arrive from Brazil, or spent more than 12 hours in an airport there, you need the international yellow fever vaccination certificate, from 9 months of age. Get the vaccine at least 10 days before. Brazilians do not need a visa for a short visit. Everyone must fill in the digital immigration card, at dicardcuracao.com, at least 48 hours before arrival. Check the rules with your airline before you board.
+- es, antigo: (acrescentar depois de) El aeropuerto es el Internacional de Curazao (Hato), cerca de Willemstad. El parque está en el noroeste de la isla. La entrada es en el Landhuis Savonet, donde está el museo.
+- es, novo: Si llegas de Brasil, o pasaste más de 12 horas en un aeropuerto de ese país, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde los 9 meses de edad. Vacúnate al menos 10 días antes. Los brasileños no necesitan visado para una visita corta. Todos deben rellenar la tarjeta digital de inmigración, en dicardcuracao.com, al menos 48 horas antes de llegar. Confirma las reglas con la aerolínea antes de embarcar.
+- fr, antigo: (acrescentar depois de) L’aéroport est l’aéroport international de Curaçao (Hato), près de Willemstad. Le parc est au nord-ouest de l’île. L’entrée est au Landhuis Savonet, où se trouve le musée.
+- fr, novo: Si vous arrivez du Brésil, ou si vous avez passé plus de 12 heures dans un aéroport de ce pays, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 9 mois. Faites-vous vacciner au moins 10 jours avant. Les Brésiliens n’ont pas besoin de visa pour un court séjour. Tout le monde doit remplir la carte d’immigration numérique, sur dicardcuracao.com, au moins 48 heures avant l’arrivée. Vérifiez les règles auprès de la compagnie aérienne avant d’embarquer.
+- Fonte: https://travelhealthpro.org.uk/country/44/curaao-caribbean-islands-netherlands (sem data); https://gov.uk/foreign-travel-advice/curacao/entry-requirements; https://www.netherlandsworldwide.nl/caribbean-visa/visa-needed-caribbean (Brasil sem visto, conferida na releitura de bonaire-marine-park); 10 dias: https://www.bahamas.com/entry-requirements (regra geral do certificado), lida em 24/12/2026
+
+### Troca 3 (GRAVE): hora limite da subida e insolação
+- Onde: O que fazer, Subida ao Monte Christoffel
+- pt, antigo: A trilha mais difícil do parque leva ao ponto mais alto de Curaçao, a 372 m. Segundo a Wikipedia, não se pode começar a subida depois das 10h. Confirme antes de ir.
+- pt, novo: A trilha mais difícil do parque leva ao ponto mais alto de Curaçao, a 372 m. Em setembro de 2023, por causa do calor, a CARMABI proibiu subir depois das 9h. O parque abre às 6h: comece a essa hora e pergunte na bilheteria qual é o limite do dia. Leve bastante água. Pele quente e seca, dor de cabeça forte, confusão ou desmaio são sinais de insolação grave. Leve a pessoa para a sombra, molhe a pele, abane e peça socorro na hora.
+- en, antigo: The park’s hardest trail leads to Curaçao’s highest point, at 372 m. According to Wikipedia, you cannot start the climb after 10am. Check before you go.
+- en, novo: The park’s hardest trail leads to Curaçao’s highest point, at 372 m. In September 2023, because of the heat, CARMABI banned climbing after 9am. The park opens at 6am: start then, and ask at the ticket office what the limit is that day. Take plenty of water. Hot, dry skin, a bad headache, confusion or fainting are signs of heat stroke. Move the person into the shade, wet their skin, fan them and call for help at once.
+- es, antigo: El sendero más difícil del parque lleva al punto más alto de Curazao, a 372 m. Según Wikipedia, no se puede empezar la subida después de las 10 h. Confírmelo antes de ir.
+- es, novo: El sendero más difícil del parque lleva al punto más alto de Curazao, a 372 m. En septiembre de 2023, por el calor, la CARMABI prohibió subir después de las 9 h. El parque abre a las 6 h: empieza a esa hora y pregunta en la taquilla cuál es el límite del día. Lleva bastante agua. La piel caliente y seca, un dolor de cabeza fuerte, la confusión o el desmayo son señales de golpe de calor. Lleva a la persona a la sombra, mójale la piel, abanícala y pide ayuda enseguida.
+- fr, antigo: Le sentier le plus difficile du parc mène au point culminant de Curaçao, à 372 m. Selon Wikipédia, on ne peut pas commencer l’ascension après 10 h. Vérifiez avant de partir.
+- fr, novo: Le sentier le plus difficile du parc mène au point culminant de Curaçao, à 372 m. En septembre 2023, à cause de la chaleur, la CARMABI a interdit de monter après 9 h. Le parc ouvre à 6 h : partez à cette heure-là et demandez à la billetterie la limite du jour. Emportez beaucoup d’eau. Une peau chaude et sèche, un fort mal de tête, une confusion ou un évanouissement sont des signes de coup de chaleur. Mettez la personne à l’ombre, mouillez sa peau, éventez-la et appelez les secours tout de suite.
+- Fonte: https://www.curacaochronicle.com/post/local/christoffelberg-no-longer-climbable-after-9-am-due-to-extreme-heat (20/09/2023); https://www.christoffelpark.org/ (abre às 6h); https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/climate-and-health/heat-related-illness/recognize-heat-illness (órgão de saúde do Maine, EUA, sem data), lida em 24/12/2026
+
+### Troca 4 (leve): avisos oficiais e Venezuela
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Emergência no parque: +5999 520-1685, segundo o site do parque. Em risco de vida, ligue 911.
+- pt, novo: Avisos oficiais. Os EUA põem Curaçao no nível 1 de 4, precauções normais (9 de setembro de 2026). Há furtos em áreas turísticas. O Reino Unido não cita área desaconselhada na página principal (atualizada em 10 de dezembro de 2025). A ilha fica perto da Venezuela. Em 3 de janeiro de 2026, os EUA atacaram a Venezuela e os voos foram cancelados em boa parte do Caribe. A restrição já acabou, mas em julho de 2026 a Defesa dos Países Baixos avisou que o espaço aéreo pode fechar de novo se a tensão subir. Tenha seguro e dias de folga, e confira o voo. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) Park emergency number: +5999 520-1685, according to the park’s website. In a life-threatening emergency, call 911.
+- en, novo: Official advice. The US puts Curaçao at level 1 of 4, normal precautions (September 9, 2026). Theft happens in tourist areas. The UK names no area to avoid on its main page (updated December 10, 2025). The island is close to Venezuela. On January 3, 2026, the US struck Venezuela and flights were cancelled across much of the Caribbean. The restriction is over, but in July 2026 the Dutch Ministry of Defence warned that the airspace could close again if tension rises. Have insurance and spare days, and check your flight. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) Emergencias en el parque: +5999 520-1685, según el sitio del parque. Si hay riesgo de vida, llame al 911.
+- es, novo: Avisos oficiales. Estados Unidos pone a Curazao en el nivel 1 de 4, precauciones normales (9 de septiembre de 2026). Hay hurtos en zonas turísticas. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 10 de diciembre de 2025). La isla está cerca de Venezuela. El 3 de enero de 2026, Estados Unidos atacó Venezuela y se cancelaron vuelos en buena parte del Caribe. La restricción ya terminó, pero en julio de 2026 el Ministerio de Defensa neerlandés avisó de que el espacio aéreo puede cerrarse otra vez si sube la tensión. Lleva seguro y días de margen, y consulta tu vuelo. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Urgences dans le parc : +5999 520-1685, selon le site du parc. En cas de danger de mort, appelez le 911.
+- fr, novo: Avis officiels. Les États-Unis placent Curaçao au niveau 1 sur 4, précautions normales (9 septembre 2026). Il y a des vols dans les zones touristiques. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 10 décembre 2025). L’île est proche du Venezuela. Le 3 janvier 2026, les États-Unis ont frappé le Venezuela et des vols ont été annulés dans une grande partie des Caraïbes. La restriction est levée, mais en juillet 2026 le ministère néerlandais de la Défense a averti que l’espace aérien pourrait fermer de nouveau si la tension monte. Prenez une assurance et des jours de marge, et vérifiez votre vol. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/curacao.html (09/09/2026); https://www.gov.uk/foreign-travel-advice/curacao (10/12/2025); https://www.wmur.com/article/airspace-and-travel-restrictions-on-much-of-caribbean-airspace-following-us-strikes-on-venezuela/69907883 (03/01/2026) e https://safeairspace.net/summary/ (restrições retiradas), conferidas na releitura de bonaire-marine-park; https://www.curacaochronicle.com/post/unknown/dutch-defense-warns-venezuela-instability-poses-security-risk-to-curacao-and-abc-islands (01/07/2026), lida em 24/12/2026
+
+**Conferido e certo:** 6h às 14h e bilheteria até 13h30 (christoffelpark.org); telefone do parque +5999 520-1685 (mesma fonte).
+**Não confirmado:** se o limite de 9h de 2023 ainda vale: um guia local fala em subir antes das 10h, e o site do parque não diz na página que abri. O texto novo usa a regra mais segura e manda perguntar. Horário de 24 a 26 de dezembro e preço.
+**Parecido ou fraco:** mesma estrutura de arikok, conteúdo diferente. Não é problema.
+
+---
+
+## arikok (Aruba, Reino dos Países Baixos)
+**Resultado:** TROCAR GRAVE. Faltam a febre amarela exigida do brasileiro e o cadastro novo de entrada, que muda em 1º de janeiro de 2027. Quadriciclo é proibido no parque, e Dos Playa é perigosa para banho.
+**Aviso:** EUA nível 1 (20/08/2026, precauções normais; furtos); Reino Unido: nenhuma área desaconselhada na página principal (07/07/2026). Região do guia: fora de área desaconselhada; ilha perto da Venezuela.
+
+### Troca 1 (GRAVE): febre amarela e cadastro TRIP Aruba
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) O aeroporto de Aruba é o Rainha Beatriz, perto de Oranjestad. A entrada mais fácil é a de San Fuego, perto de Santa Cruz, onde fica o centro de visitantes. Há também as entradas de Shete e Vader Piet.
+- pt, novo: O brasileiro só entra em Aruba com o certificado internacional de vacina contra a febre amarela, tomada pelo menos 10 dias antes. Estão livres da regra os menores de 9 meses e os maiores de 60 anos. A companhia aérea confere no embarque. Brasileiros não precisam de visto para visita curta. Todos precisam do cadastro TRIP Aruba, em trip.aw, que substitui o ED Card em 1º de janeiro de 2027. A taxa é de US$ 20 para quem chega de avião, grátis para menores de 8 anos.
+- en, antigo: (acrescentar depois de) Aruba’s airport is Queen Beatrix, near Oranjestad. The easiest entrance is San Fuego, near Santa Cruz, home of the visitor centre. There are also entrances at Shete and Vader Piet.
+- en, novo: Brazilians can only enter Aruba with the international yellow fever vaccination certificate, with the dose given at least 10 days before. Children under 9 months and people over 60 are exempt. The airline checks it at boarding. Brazilians do not need a visa for a short visit. Everyone needs the TRIP Aruba registration, at trip.aw, which replaces the ED Card on January 1, 2027. The fee is US$20 for people arriving by air, free for children under 8.
+- es, antigo: (acrescentar depois de) El aeropuerto de Aruba es el Reina Beatriz, cerca de Oranjestad. La entrada más fácil es la de San Fuego, cerca de Santa Cruz, donde está el centro de visitantes. También hay entradas en Shete y Vader Piet.
+- es, novo: Los brasileños solo entran en Aruba con el certificado internacional de vacunación contra la fiebre amarilla, con la dosis puesta al menos 10 días antes. Están exentos los menores de 9 meses y los mayores de 60 años. La aerolínea lo revisa al embarcar. Los brasileños no necesitan visado para una visita corta. Todos necesitan el registro TRIP Aruba, en trip.aw, que sustituye a la ED Card el 1 de enero de 2027. La tasa es de US$ 20 para quien llega en avión, gratis para menores de 8 años.
+- fr, antigo: (acrescentar depois de) L’aéroport d’Aruba est Reine Beatrix, près d’Oranjestad. L’entrée la plus simple est San Fuego, près de Santa Cruz, où se trouve le centre d’accueil. Il existe aussi les entrées de Shete et Vader Piet.
+- fr, novo: Les Brésiliens n’entrent à Aruba qu’avec le certificat international de vaccination contre la fièvre jaune, avec une dose reçue au moins 10 jours avant. Les enfants de moins de 9 mois et les plus de 60 ans en sont dispensés. La compagnie aérienne le contrôle à l’embarquement. Les Brésiliens n’ont pas besoin de visa pour un court séjour. Tout le monde doit faire l’enregistrement TRIP Aruba, sur trip.aw, qui remplace l’ED Card le 1er janvier 2027. La taxe est de 20 US$ pour les arrivées en avion, gratuite pour les moins de 8 ans.
+- Fonte: https://www.aruba.com/br/planeje-sua-visita/vacina-contra-a-febre-amarela (turismo oficial, sem data); https://www.aruba.com/br/noticias/trip-aruba-substitui-o-ed-card-tudo-o-que-voce-precisa-saber (dezembro de 2026); https://www.netherlandsworldwide.nl/caribbean-visa/visa-needed-caribbean (Brasil sem visto, conferida na releitura de bonaire-marine-park), lida em 24/12/2026
+
+### Troca 2 (GRAVE): mar perigoso em Dos Playa
+- Onde: O que fazer, Boca Prins e Dos Playa
+- pt, antigo: Praias de areia na costa de mar aberto. Tartarugas desovam em Boca Prins. Dos Playa é usada para surfe e bodyboard.
+- pt, novo: Praias de areia na costa de mar aberto. Tartarugas desovam em Boca Prins. Dos Playa atrai surfistas, mas o mar é muito forte e não serve para nadar nem para bodyboard. Fique na areia, longe das ondas.
+- en, antigo: Sandy beaches on the open-sea coast. Turtles nest at Boca Prins. Dos Playa is used for surfing and bodyboarding.
+- en, novo: Sandy beaches on the open-sea coast. Turtles nest at Boca Prins. Dos Playa draws surfers, but the sea is very rough and not suitable for swimming or bodyboarding. Stay on the sand, away from the waves.
+- es, antigo: Playas de arena en la costa de mar abierto. Las tortugas desovan en Boca Prins. Dos Playa se usa para surf y bodyboard.
+- es, novo: Playas de arena en la costa de mar abierto. Las tortugas desovan en Boca Prins. Dos Playa atrae a surfistas, pero el mar es muy fuerte y no sirve para nadar ni para bodyboard. Quédate en la arena, lejos de las olas.
+- fr, antigo: Plages de sable sur la côte au large. Les tortues pondent à Boca Prins. Dos Playa sert au surf et au bodyboard.
+- fr, novo: Plages de sable sur la côte exposée au large. Les tortues pondent à Boca Prins. Dos Playa attire des surfeurs, mais la mer y est très forte et ne convient ni à la baignade ni au bodyboard. Restez sur le sable, loin des vagues.
+- Fonte: https://www.lonelyplanet.com/articles/guide-to-arikok-national-park (guia de viagem, sem data); https://travel.state.gov/en/international-travel/travel-advisories/aruba.html (13/08/2026: correntes e ondas fortes em algumas praias, mais de janeiro a agosto), lida em 24/12/2026
+
+### Troca 3 (leve): quadriciclo proibido no parque (Conchi)
+- Onde: O que fazer, Conchi, a piscina natural
+- pt, antigo: Uma piscina de água salgada cercada de rochas, na costa norte. Só se chega a pé, a cavalo, de quadriciclo ou de 4x4.
+- pt, novo: Uma piscina de água salgada cercada de rochas, na costa norte. Só se chega a pé, a cavalo ou de 4x4: quadriciclos, UTVs e motos são proibidos no parque. Não entre na água se as ondas estiverem passando por cima das pedras.
+- en, antigo: A saltwater pool enclosed by rocks on the north coast. You can only reach it on foot, on horseback, by ATV or by 4x4.
+- en, novo: A saltwater pool enclosed by rocks on the north coast. You can only reach it on foot, on horseback or by 4x4: ATVs, UTVs and motorbikes are banned in the park. Do not go into the water if waves are breaking over the rocks.
+- es, antigo: Una piscina de agua salada rodeada de rocas, en la costa norte. Solo se llega a pie, a caballo, en cuatrimoto o en 4x4.
+- es, novo: Una piscina de agua salada rodeada de rocas, en la costa norte. Solo se llega a pie, a caballo o en 4x4: las cuatrimotos, los UTV y las motos están prohibidos en el parque. No entres al agua si las olas pasan por encima de las rocas.
+- fr, antigo: Un bassin d’eau salée entouré de rochers, sur la côte nord. On n’y accède qu’à pied, à cheval, en quad ou en 4x4.
+- fr, novo: Un bassin d’eau salée entouré de rochers, sur la côte nord. On n’y accède qu’à pied, à cheval ou en 4x4 : les quads, UTV et motos sont interdits dans le parc. N’entrez pas dans l’eau si les vagues passent par-dessus les rochers.
+- Fonte: https://www.visitaruba.com/arikok-national-park-aruba/ (guia, 2026); https://www.lonelyplanet.com/articles/guide-to-arikok-national-park (sem data), lida em 24/12/2026
+
+### Troca 4 (leve): quadriciclo proibido no parque (passeios)
+- Onde: Como chegar, Passeio
+- pt, antigo: Agências levam ao parque de jipe ou quadriciclo.
+- pt, novo: Agências levam ao parque de jipe.
+- en, antigo: Agencies run jeep and ATV tours to the park.
+- en, novo: Agencies run jeep tours to the park.
+- es, antigo: Agencias llevan al parque en jeep o cuatrimoto.
+- es, novo: Agencias llevan al parque en jeep.
+- fr, antigo: Des agences proposent des sorties en jeep ou en quad.
+- fr, novo: Des agences proposent des sorties en jeep.
+- Fonte: https://www.visitaruba.com/arikok-national-park-aruba/ (guia, 2026), lida em 24/12/2026
+
+### Troca 5 (leve): horário do centro de visitantes
+- Onde: Custos, Horário
+- pt, antigo: (acrescentar depois de) Horário: das 8h às 16h, todos os dias, segundo o parque. Confirme antes de ir.
+- pt, novo: O centro de visitantes de San Fuego fecha às 15h30, e o posto de Vader Piet abre das 9h às 15h.
+- en, antigo: (acrescentar depois de) Hours: 8am to 4pm daily, according to the park. Check before you go.
+- en, novo: The San Fuego visitor centre closes at 3:30pm, and the Vader Piet booth opens from 9am to 3pm.
+- es, antigo: (acrescentar depois de) Horario: de 8 a 16 h, todos los días, según el parque. Confírmelo antes de ir.
+- es, novo: El centro de visitantes de San Fuego cierra a las 15:30, y la caseta de Vader Piet abre de 9 a 15 h.
+- fr, antigo: (acrescentar depois de) Horaires : de 8 h à 16 h tous les jours, selon le parc. Vérifiez avant de partir.
+- fr, novo: Le centre des visiteurs de San Fuego ferme à 15 h 30, et le poste de Vader Piet ouvre de 9 h à 15 h.
+- Fonte: https://www.acf.aw/ (Aruba Conservation Foundation, cópia de 24/12/2026), lida em 24/12/2026
+
+### Troca 6 (leve): insolação, telefones, avisos oficiais e Venezuela
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Fontein só pode ser visitada com guarda-parque.
+- pt, novo: Pele quente e seca, dor de cabeça forte, confusão ou desmaio são sinais de insolação grave. Leve a pessoa para a sombra, molhe a pele, abane e peça socorro na hora. Avisos oficiais. Os EUA põem Aruba no nível 1 de 4, precauções normais (20 de agosto de 2026). Há furtos em áreas turísticas. O Reino Unido não cita área desaconselhada na página principal (atualizada em 7 de julho de 2026). A ilha fica perto da Venezuela. Em 3 de janeiro de 2026, os EUA atacaram a Venezuela e os voos foram cancelados em boa parte do Caribe. A restrição já acabou, mas em julho de 2026 a Defesa dos Países Baixos avisou que o espaço aéreo pode fechar de novo se a tensão subir. Tenha seguro e dias de folga, e confira o voo. Ambulância e bombeiros: 911. Polícia: 100. Resgate no mar: 913. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) Fontein can only be visited with a ranger.
+- en, novo: Hot, dry skin, a bad headache, confusion or fainting are signs of heat stroke. Move the person into the shade, wet their skin, fan them and call for help at once. Official advice. The US puts Aruba at level 1 of 4, normal precautions (August 20, 2026). Theft happens in tourist areas. The UK names no area to avoid on its main page (updated July 7, 2026). The island is close to Venezuela. On January 3, 2026, the US struck Venezuela and flights were cancelled across much of the Caribbean. The restriction is over, but in July 2026 the Dutch Ministry of Defence warned that the airspace could close again if tension rises. Have insurance and spare days, and check your flight. Ambulance and fire: 911. Police: 100. Rescue at sea: 913. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) Fontein solo se visita con un guardaparques.
+- es, novo: La piel caliente y seca, un dolor de cabeza fuerte, la confusión o el desmayo son señales de golpe de calor. Lleva a la persona a la sombra, mójale la piel, abanícala y pide ayuda enseguida. Avisos oficiales. Estados Unidos pone a Aruba en el nivel 1 de 4, precauciones normales (20 de agosto de 2026). Hay hurtos en zonas turísticas. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 7 de julio de 2026). La isla está cerca de Venezuela. El 3 de enero de 2026, Estados Unidos atacó Venezuela y se cancelaron vuelos en buena parte del Caribe. La restricción ya terminó, pero en julio de 2026 el Ministerio de Defensa neerlandés avisó de que el espacio aéreo puede cerrarse otra vez si sube la tensión. Lleva seguro y días de margen, y consulta tu vuelo. Ambulancia y bomberos: 911. Policía: 100. Rescate en el mar: 913. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Fontein se visite uniquement avec un garde.
+- fr, novo: Une peau chaude et sèche, un fort mal de tête, une confusion ou un évanouissement sont des signes de coup de chaleur. Mettez la personne à l’ombre, mouillez sa peau, éventez-la et appelez les secours tout de suite. Avis officiels. Les États-Unis placent Aruba au niveau 1 sur 4, précautions normales (20 août 2026). Il y a des vols dans les zones touristiques. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 7 juillet 2026). L’île est proche du Venezuela. Le 3 janvier 2026, les États-Unis ont frappé le Venezuela et des vols ont été annulés dans une grande partie des Caraïbes. La restriction est levée, mais en juillet 2026 le ministère néerlandais de la Défense a averti que l’espace aérien pourrait fermer de nouveau si la tension monte. Prenez une assurance et des jours de marge, et vérifiez votre vol. Ambulance et pompiers : 911. Police : 100. Secours en mer : 913. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/climate-and-health/heat-related-illness/recognize-heat-illness (órgão de saúde do Maine, EUA, sem data); https://travel.state.gov/en/international-travel/travel-advisories/aruba.html (20/08/2026); https://www.gov.uk/foreign-travel-advice/aruba (07/07/2026); https://www.wmur.com/article/airspace-and-travel-restrictions-on-much-of-caribbean-airspace-following-us-strikes-on-venezuela/69907883 (03/01/2026) e https://safeairspace.net/summary/ (restrições retiradas), conferidas na releitura de bonaire-marine-park; https://www.curacaochronicle.com/post/unknown/dutch-defense-warns-venezuela-instability-poses-security-risk-to-curacao-and-abc-islands (01/07/2026); telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+**Conferido e certo:** parque aberto das 8h às 16h (visitaruba.com e Lonely Planet); US$ 11 por adulto e grátis até 17 anos (Lonely Planet); cascavel e Fontein só com guarda-parque: já no texto.
+**Não confirmado:** estado do acesso a Conchi hoje e regra de banho: a fundação não publica na página que abri. A frase das ondas é precaução geral, sem fonte própria. Preço em fonte oficial.
+**Parecido ou fraco:** os dois guias, arikok e christoffelpark, têm a mesma estrutura, mas falam de lugares diferentes. Não é problema.
+
+---
+
+## pitons-saint-lucia (Santa Lúcia)
+**Resultado:** TROCAR GRAVE. Falta a febre amarela exigida de quem chega do Brasil. O guia junta mergulho e subida a 770 m sem dizer para separar os dois.
+**Aviso:** EUA nível 2 (10/07/2026, crimes); Reino Unido: nenhuma área desaconselhada na página principal (10/12/2025). Região do guia: o nível vale para o país inteiro.
+
+### Troca 1 (GRAVE): febre amarela e formulário de entrada
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) A maioria dos voos internacionais chega a Hewanorra (UVF), em Vieux Fort, no sul da ilha, a cerca de uma hora de Soufrière pela estrada da costa. O aeroporto George F. L. Charles, em Castries, recebe voos regionais e fica a cerca de uma hora e meia por uma estrada de montanha cheia de curvas.
+- pt, novo: Quem chega do Brasil precisa do certificado internacional de vacina contra a febre amarela, a partir dos 9 meses de idade. Tome a vacina pelo menos 10 dias antes. Brasileiros não precisam de visto para visita curta. Preencha o formulário eletrônico de entrada até 3 dias antes de chegar. Confirme as regras com a companhia aérea antes de embarcar.
+- en, antigo: (acrescentar depois de) Most international flights land at Hewanorra (UVF), in Vieux Fort in the south, about an hour from Soufrière along the coast road. George F. L. Charles Airport, in Castries, takes regional flights and is about an hour and a half away on a winding mountain road.
+- en, novo: If you arrive from Brazil, you need the international yellow fever vaccination certificate, from 9 months of age. Get the vaccine at least 10 days before. Brazilians do not need a visa for a short visit. Fill in the electronic entry form up to 3 days before you arrive. Check the rules with your airline before you board.
+- es, antigo: (acrescentar depois de) La mayoría de los vuelos internacionales llega a Hewanorra (UVF), en Vieux Fort, en el sur, a una hora de Soufrière por la carretera de la costa. El aeropuerto George F. L. Charles, en Castries, recibe vuelos regionales y está a una hora y media por una carretera de montaña con muchas curvas.
+- es, novo: Si llegas de Brasil, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde los 9 meses de edad. Vacúnate al menos 10 días antes. Los brasileños no necesitan visado para una visita corta. Rellena el formulario electrónico de entrada hasta 3 días antes de llegar. Confirma las reglas con la aerolínea antes de embarcar.
+- fr, antigo: (acrescentar depois de) La plupart des vols internationaux arrivent à Hewanorra (UVF), à Vieux Fort, dans le sud, à environ une heure de Soufrière par la route côtière. L’aéroport George F. L. Charles, à Castries, reçoit des vols régionaux et se trouve à environ une heure et demie par une route de montagne sinueuse.
+- fr, novo: Si vous arrivez du Brésil, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 9 mois. Faites-vous vacciner au moins 10 jours avant. Les Brésiliens n’ont pas besoin de visa pour un court séjour. Remplissez le formulaire électronique d’entrée jusqu’à 3 jours avant l’arrivée. Vérifiez les règles auprès de la compagnie aérienne avant d’embarquer.
+- Fonte: https://travelhealthpro.org.uk/countries/st-lucia (sem data); https://gov.uk/foreign-travel-advice/st-lucia/entry-requirements; https://stlucia.org/en_uk/plan-your-saint-lucia-trip/visa-electronic-entry-form/ (turismo oficial); https://entrybrief.com/br-passport/lc/ (guia comercial, 2026) (sem visto até 42 dias); 10 dias: https://www.bahamas.com/entry-requirements (regra geral do certificado), lida em 24/12/2026
+
+### Troca 2 (GRAVE): subir antes de mergulhar
+- Onde: O que fazer, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) Os Pitons pedem pelo menos dois dias: um para a montanha e o vulcão, outro para o mar. Comece cedo: a partir do meio da manhã o calor e a umidade pesam na subida.
+- pt, novo: Se for mergulhar com cilindro, suba o Gros Piton antes. Os 770 m, com esforço, logo depois de um mergulho podem causar doença descompressiva: espere pelo menos 18 horas depois do último mergulho para subir ou para voar (DAN).
+- en, antigo: (acrescentar depois de) The Pitons deserve at least two days: one for the mountain and the volcano, one for the sea. Start early: from mid-morning the heat and humidity weigh on the climb.
+- en, novo: If you plan to scuba dive, climb Gros Piton first. Going up to 770 m, with effort, soon after a dive can cause decompression sickness: wait at least 18 hours after your last dive before you climb or fly (DAN).
+- es, antigo: (acrescentar depois de) Los Pitons piden al menos dos días: uno para la montaña y el volcán, otro para el mar. Empiece temprano: desde media mañana el calor y la humedad pesan en la subida.
+- es, novo: Si vas a bucear con tanque, sube antes el Gros Piton. Los 770 m, con esfuerzo, poco después de bucear pueden causar enfermedad descompresiva: espera al menos 18 horas después de la última inmersión para subir o volar (DAN).
+- fr, antigo: (acrescentar depois de) Les Pitons méritent au moins deux jours : un pour la montagne et le volcan, un pour la mer. Partez tôt : dès le milieu de la matinée, la chaleur et l’humidité pèsent sur la montée.
+- fr, novo: Si vous comptez plonger avec bouteille, montez d’abord au Gros Piton. Monter à 770 m, avec un effort, peu après une plongée peut provoquer un accident de décompression : attendez au moins 18 heures après la dernière plongée avant de monter ou de prendre l’avion (DAN).
+- Fonte: https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/ (sem data); https://www.scubadiving.com/altitude-after-diving (regra da DAN para subir, cerca de 600 a 2.400 m; conferida na releitura de sint-eustatius), lida em 24/12/2026
+
+### Troca 3 (leve): insolação
+- Onde: Segurança, item da água
+- pt, antigo: (acrescentar depois de) Leve pelo menos 2 litros de água por pessoa, calçado com boa aderência e protetor solar: a umidade é alta e o trecho final é muito íngreme.
+- pt, novo: Pele quente e seca, dor de cabeça forte, confusão ou desmaio são sinais de insolação grave. Leve a pessoa para a sombra, molhe a pele, abane e peça socorro na hora.
+- en, antigo: (acrescentar depois de) Take at least 2 litres of water per person, shoes with good grip and sunscreen: humidity is high and the final stretch is very steep.
+- en, novo: Hot, dry skin, a bad headache, confusion or fainting are signs of heat stroke. Move the person into the shade, wet their skin, fan them and call for help at once.
+- es, antigo: (acrescentar depois de) Lleve al menos 2 litros de agua por persona, calzado con buen agarre y protector solar: la humedad es alta y el tramo final es muy empinado.
+- es, novo: La piel caliente y seca, un dolor de cabeza fuerte, la confusión o el desmayo son señales de golpe de calor. Lleva a la persona a la sombra, mójale la piel, abanícala y pide ayuda enseguida.
+- fr, antigo: (acrescentar depois de) Emportez au moins 2 litres d’eau par personne, des chaussures qui accrochent bien et de la crème solaire : l’humidité est forte et la dernière partie très raide.
+- fr, novo: Une peau chaude et sèche, un fort mal de tête, une confusion ou un évanouissement sont des signes de coup de chaleur. Mettez la personne à l’ombre, mouillez sa peau, éventez-la et appelez les secours tout de suite.
+- Fonte: https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/climate-and-health/heat-related-illness/recognize-heat-illness (órgão de saúde do Maine, EUA, sem data), lida em 24/12/2026
+
+### Troca 4 (leve): snorkel e barcos
+- Onde: Segurança, item do mar
+- pt, antigo: (acrescentar depois de) No mar, respeite as boias e as zonas da reserva; não pise nem toque nos corais.
+- pt, novo: Não faça snorkel sozinho: em fevereiro de 2025, um turista de 83 anos se afogou em Anse Chastanet. No barco, peça colete. Em 19 de julho de 2026, uma colisão no mar em Anse Cochon matou duas pessoas.
+- en, antigo: (acrescentar depois de) At sea, respect the buoys and reserve zones; do not stand on or touch the coral.
+- en, novo: Do not snorkel alone: in February 2025, an 83-year-old tourist drowned at Anse Chastanet. On a boat, ask for a life jacket. On July 19, 2026, a collision at sea at Anse Cochon killed two people.
+- es, antigo: (acrescentar depois de) En el mar, respete las boyas y las zonas de la reserva; no pise ni toque los corales.
+- es, novo: No hagas esnórquel solo: en febrero de 2025, un turista de 83 años se ahogó en Anse Chastanet. En el barco, pide chaleco. El 19 de julio de 2026, un choque en el mar en Anse Cochon mató a dos personas.
+- fr, antigo: (acrescentar depois de) En mer, respectez les bouées et les zones de la réserve ; ne marchez pas sur les coraux et ne les touchez pas.
+- fr, novo: Ne faites pas de snorkeling seul : en février 2025, un touriste de 83 ans s’est noyé à Anse Chastanet. En bateau, demandez un gilet. Le 19 juillet 2026, une collision en mer à Anse Cochon a tué deux personnes.
+- Fonte: https://wicnews.com/saint-lucia/saint-lucia-elderly-american-tourist-drowns-while-snorkelling-in-soufriere (06/02/2025; afogamento suspeito, em investigação); https://www.govt.lc/news/statement-by-prime-minister-hon-philip-j-pierre-on-the-marine-collision-at-anse-cochon (julho de 2026), lida em 24/12/2026
+
+### Troca 5 (leve): avisos oficiais
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) No mar, respeite as boias e as zonas da reserva; não pise nem toque nos corais.
+- pt, novo: Avisos oficiais. Os EUA põem Santa Lúcia no nível 2 de 4, mais cautela (10 de julho de 2026), por causa de crimes, também contra hóspedes de resorts. O Reino Unido não cita área desaconselhada na página principal (atualizada em 10 de dezembro de 2025). Há poucas ambulâncias: tenha seguro com remoção aérea. Emergência: 911. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) At sea, respect the buoys and reserve zones; do not stand on or touch the coral.
+- en, novo: Official advice. The US puts Saint Lucia at level 2 of 4, increased caution (July 10, 2026), because of crime, including against resort guests. The UK names no area to avoid on its main page (updated December 10, 2025). Ambulances are few: have insurance with air evacuation. Emergency: 911. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) En el mar, respete las boyas y las zonas de la reserva; no pise ni toque los corales.
+- es, novo: Avisos oficiales. Estados Unidos pone a Santa Lucía en el nivel 2 de 4, más precaución (10 de julio de 2026), por delitos, también contra huéspedes de resorts. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 10 de diciembre de 2025). Hay pocas ambulancias: lleva seguro con evacuación aérea. Emergencias: 911. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) En mer, respectez les bouées et les zones de la réserve ; ne marchez pas sur les coraux et ne les touchez pas.
+- fr, novo: Avis officiels. Les États-Unis placent Sainte-Lucie au niveau 2 sur 4, prudence accrue (10 juillet 2026), à cause de la criminalité, y compris contre des clients d’hôtels. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 10 décembre 2025). Les ambulances sont rares : prenez une assurance avec évacuation aérienne. Urgences : 911. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/saint-lucia.html (10/07/2026); https://www.gov.uk/foreign-travel-advice/st-lucia (10/12/2025); telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+**Conferido e certo:** guia obrigatório no Gros Piton, saída cedo e Petit Piton perigoso: já no texto; ficar nas passarelas em Sulphur Springs: já no texto; furacões de junho a novembro.
+**Não confirmado:** preço de US$ 50 e hora limite da subida em fonte oficial; se a ilha tem câmara hiperbárica em funcionamento; nível do vulcão hoje (não abri o boletim da UWI).
+**Parecido ou fraco:** não.
+
+---
+
+## el-yunque (Porto Rico, Estados Unidos)
+**Resultado:** TROCAR GRAVE. Não diz que o brasileiro precisa de visto americano. Manda à Torre Britton, com o acesso fechado até 8 de janeiro de 2027. A reserva de carro não existe mais.
+**Aviso:** EUA: não dão nível para o próprio território. Reino Unido (página dos EUA): nenhuma área desaconselhada na página principal (20/11/2026). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): visto dos EUA
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) O Aeroporto Internacional Luis Muñoz Marín, em San Juan, recebe voos diretos dos Estados Unidos, da Europa e da América Latina. Porto Rico é território dos EUA.
+- pt, novo: Valem as regras de entrada dos Estados Unidos. O brasileiro precisa de visto de visitante (B1/B2) no passaporte antes de viajar. O ESTA não serve para passaporte brasileiro, e não há visto na chegada. Peça o visto com meses de antecedência. Confira em travel.state.gov.
+- en, antigo: (acrescentar depois de) Luis Muñoz Marín International Airport in San Juan has direct flights from the United States, Europe and Latin America. Puerto Rico is a US territory.
+- en, novo: United States entry rules apply. Brazilians need a visitor visa (B1/B2) in their passport before they travel. ESTA does not work with a Brazilian passport, and there is no visa on arrival. Apply months ahead. Check travel.state.gov.
+- es, antigo: (acrescentar depois de) El Aeropuerto Internacional Luis Muñoz Marín, en San Juan, recibe vuelos directos de Estados Unidos, Europa y América Latina. Puerto Rico es territorio de EE. UU.
+- es, novo: Se aplican las reglas de entrada de Estados Unidos. Los brasileños necesitan un visado de visitante (B1/B2) en el pasaporte antes de viajar. El ESTA no sirve para el pasaporte brasileño, y no hay visado a la llegada. Pide el visado con meses de antelación. Consulta travel.state.gov.
+- fr, antigo: (acrescentar depois de) L’aéroport international Luis Muñoz Marín, à San Juan, reçoit des vols directs des États-Unis, d’Europe et d’Amérique latine. Porto Rico est un territoire des États-Unis.
+- fr, novo: Les règles d’entrée des États-Unis s’appliquent. Les Brésiliens ont besoin d’un visa de visiteur (B1/B2) dans leur passeport avant le voyage. L’ESTA ne vaut pas pour un passeport brésilien, et il n’y a pas de visa à l’arrivée. Demandez le visa des mois à l’avance. Consultez travel.state.gov.
+- Fonte: https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html (Brasil fora da lista de isenção) e https://entrybrief.com/br-passport/us/ (guia comercial, 29/11/2026), conferidas na releitura de trunk-bay, lida em 24/12/2026
+
+### Troca 2 (GRAVE): trilhas e torre fechadas
+- Onde: O que fazer, Picos e mirantes
+- pt, antigo: Trilhas levam à Torre Britton e ao pico de El Yunque, muitas vezes dentro das nuvens. Algumas podem estar fechadas para reparos.
+- pt, novo: Trilhas levam à Torre Britton e ao pico de El Yunque, muitas vezes dentro das nuvens, mas há trechos fechados. O acesso à Torre Britton está fechado de 9 de novembro de 2026 a 8 de janeiro de 2027. No aviso atualizado em 10 de novembro de 2026, seguiam fechadas as trilhas La Mina e Big Tree e a parte alta das trilhas El Yunque e Mt. Britton. Não passe das barreiras. Veja o que está aberto em fs.usda.gov/elyunque no dia.
+- en, antigo: Trails lead to Britton Tower and El Yunque peak, often inside the clouds. Some may be closed for repairs.
+- en, novo: Trails lead to Britton Tower and El Yunque peak, often inside the clouds, but some sections are closed. Access to Britton Tower is closed from November 9, 2026 to January 8, 2027. In the notice updated on November 10, 2026, La Mina and Big Tree trails and the upper parts of the El Yunque and Mt. Britton trails were still closed. Do not go past the barriers. Check what is open at fs.usda.gov/elyunque on the day.
+- es, antigo: Los senderos llevan a la Torre Britton y al pico de El Yunque, a menudo dentro de las nubes. Algunos pueden estar cerrados por reparaciones.
+- es, novo: Los senderos llevan a la Torre Britton y al pico de El Yunque, a menudo dentro de las nubes, pero hay tramos cerrados. El acceso a la Torre Britton está cerrado del 9 de noviembre de 2026 al 8 de enero de 2027. En el aviso actualizado el 10 de noviembre de 2026, seguían cerrados los senderos La Mina y Big Tree y la parte alta de los senderos El Yunque y Mt. Britton. No cruces las barreras. Mira qué está abierto en fs.usda.gov/elyunque ese mismo día.
+- fr, antigo: Des sentiers mènent à la tour Britton et au pic d’El Yunque, souvent dans les nuages. Certains peuvent être fermés pour travaux.
+- fr, novo: Des sentiers mènent à la tour Britton et au pic d’El Yunque, souvent dans les nuages, mais des tronçons sont fermés. L’accès à la tour Britton est fermé du 9 novembre 2026 au 8 janvier 2027. Dans l’avis mis à jour le 10 novembre 2026, les sentiers La Mina et Big Tree et le haut des sentiers El Yunque et Mt. Britton étaient encore fermés. Ne franchissez pas les barrières. Vérifiez ce qui est ouvert sur fs.usda.gov/elyunque le jour même.
+- Fonte: https://www.fs.usda.gov/r08/elyunque/alerts/mt-britton-tower-closure (09/11/2026 a 08/01/2027); https://www.fs.usda.gov/r08/elyunque/alerts/forest-trails-status (atualizada em 10/11/2026), lida em 24/12/2026
+
+### Troca 3 (GRAVE): enxurrada e quedas em poços
+- Onde: Segurança, item dos rios
+- pt, antigo: (acrescentar depois de) Não entre em rios e poços quando chove ou o nível da água sobe. Enchentes repentinas acontecem nas montanhas.
+- pt, novo: A água pode subir mesmo sem chuva onde você está. Se ela ficar turva ou subir, saia e vá para um lugar alto. O Serviço Florestal pode fechar o portão da PR-191 quando há risco de enxurrada. Não vá à chamada Infinity Pool, em Naguabo: ali um homem de 26 anos caiu e morreu em 8 de setembro de 2025, e já houve outras mortes. Emergência: 911.
+- en, antigo: (acrescentar depois de) Do not enter rivers or pools when it rains or the water is rising. Flash floods happen in the mountains.
+- en, novo: The water can rise even if it is not raining where you are. If it turns cloudy or rises, get out and go to high ground. The Forest Service may close the PR-191 gate when flash floods are possible. Do not go to the so-called Infinity Pool, in Naguabo: a 26-year-old man fell and died there on September 8, 2025, and there have been other deaths. Emergency: 911.
+- es, antigo: (acrescentar depois de) No entre en ríos ni pozas cuando llueve o el agua sube. En la montaña hay crecidas repentinas.
+- es, novo: El agua puede subir aunque no llueva donde estás. Si se pone turbia o sube, sal y ve a un lugar alto. El Servicio Forestal puede cerrar el portón de la PR-191 cuando hay riesgo de crecida. No vayas a la llamada Infinity Pool, en Naguabo: allí un hombre de 26 años cayó y murió el 8 de septiembre de 2025, y ya hubo otras muertes. Emergencias: 911.
+- fr, antigo: (acrescentar depois de) N’entrez pas dans les rivières ni les bassins quand il pleut ou que l’eau monte. Les crues soudaines sont fréquentes en montagne.
+- fr, novo: L’eau peut monter même s’il ne pleut pas là où vous êtes. Si elle devient trouble ou monte, sortez et gagnez un point haut. Le Service des forêts peut fermer l’entrée de la PR-191 en cas de risque de crue. N’allez pas à la « Infinity Pool », à Naguabo : un homme de 26 ans y est tombé et est mort le 8 septembre 2025, et il y a eu d’autres morts. Urgences : 911.
+- Fonte: https://www.recreation.gov/ticket/facility/300017 (portão); https://www.primerahora.com/noticias/policia-tribunales/notas/recuperan-cuerpo-de-joven-que-sufrio-caida-en-el-infinity-pool-de-el-yunque/ (09/09/2025), lida em 24/12/2026
+
+### Troca 4 (leve): a reserva acabou
+- Onde: Como chegar, Reserva da estrada
+- pt, antigo: Nos últimos anos, a entrada de carro pela PR-191 passou a exigir reserva prévia, feita no site recreation.gov. Confirme a regra antes de ir.
+- pt, novo: Não é mais preciso reservar: o sistema foi suspenso, e entra quem chega primeiro. A PR-191 abre das 8h às 17h. O portão pode fechar quando lota, então chegue cedo. Confirme a regra e o horário nos feriados antes de ir.
+- en, antigo: In recent years, driving in on PR-191 has required an advance reservation on recreation.gov. Check the rule before you go.
+- en, novo: You no longer need a reservation: the system has been suspended, and entry is first come, first served. PR-191 is open from 8am to 5pm. The gate may close when the area is full, so arrive early. Check the rule and holiday hours before you go.
+- es, antigo: En los últimos años, entrar en auto por la PR-191 exigió reserva previa en recreation.gov. Confirme la regla antes de ir.
+- es, novo: Ya no hace falta reservar: el sistema está suspendido, y entra quien llega primero. La PR-191 abre de 8 a 17 h. El portón puede cerrar cuando se llena, así que llega temprano. Confirma la regla y el horario de los feriados antes de ir.
+- fr, antigo: Ces dernières années, l’accès en voiture par la PR-191 a exigé une réservation préalable sur recreation.gov. Vérifiez la règle avant de partir.
+- fr, novo: Il n’est plus nécessaire de réserver : le système est suspendu, et les premiers arrivés entrent. La PR-191 est ouverte de 8 h à 17 h. L’entrée peut fermer quand c’est complet, alors arrivez tôt. Vérifiez la règle et les horaires des jours fériés avant de partir.
+- Fonte: https://fs.usda.gov/r08/elyunque/conditions (02/12/2026); https://www.recreation.gov/ticket/facility/300017 (sem data), lida em 24/12/2026
+
+### Troca 5 (leve): entrada grátis
+- Onde: Custos, primeiro parágrafo
+- pt, antigo: A entrada na floresta é gratuita ou de baixo custo; a reserva de veículo pela PR-191, quando exigida, cobra uma pequena taxa. O centro de visitantes El Portal pode cobrar ingresso à parte.
+- pt, novo: A entrada na floresta pela PR-191 é gratuita. O centro de visitantes El Portal pode cobrar ingresso à parte.
+- en, antigo: Entry to the forest is free or low-cost; the vehicle reservation for PR-191, when required, has a small fee. El Portal visitor centre may charge separately.
+- en, novo: Entry to the forest on PR-191 is free. El Portal visitor centre may charge separately.
+- es, antigo: La entrada al bosque es gratuita o de bajo costo; la reserva de vehículo para la PR-191, cuando se exige, cobra una pequeña tarifa. El centro de visitantes El Portal puede cobrar aparte.
+- es, novo: La entrada al bosque por la PR-191 es gratuita. El centro de visitantes El Portal puede cobrar aparte.
+- fr, antigo: L’entrée dans la forêt est gratuite ou peu chère ; la réservation de véhicule pour la PR-191, quand elle est exigée, coûte une petite somme. Le centre d’accueil El Portal peut être payant à part.
+- fr, novo: L’entrée dans la forêt par la PR-191 est gratuite. Le centre d’accueil El Portal peut être payant à part.
+- Fonte: https://fs.usda.gov/r08/elyunque/conditions (02/12/2026), lida em 24/12/2026
+
+### Troca 6 (leve): avisos oficiais
+- Onde: Segurança, último item
+- pt, antigo: (acrescentar depois de) Saia da floresta antes de escurecer. A estrada é estreita e cheia de curvas.
+- pt, novo: Avisos oficiais. Os EUA não dão nível de alerta para o próprio território. O Reino Unido não cita área desaconselhada na página principal dos Estados Unidos (atualizada em 20 de novembro de 2026). Confira os alertas da floresta e a previsão do tempo no dia.
+- en, antigo: (acrescentar depois de) Leave the forest before dark. The road is narrow and winding.
+- en, novo: Official advice. The US gives no advisory level for its own territory. The UK names no area to avoid on its main United States page (updated November 20, 2026). Check the forest alerts and the weather forecast on the day.
+- es, antigo: (acrescentar depois de) Salga del bosque antes de que oscurezca. La carretera es estrecha y con muchas curvas.
+- es, novo: Avisos oficiales. Estados Unidos no da nivel de alerta para su propio territorio. El Reino Unido no cita ninguna zona desaconsejada en su página principal de Estados Unidos (actualizada el 20 de noviembre de 2026). Consulta las alertas del bosque y el pronóstico ese mismo día.
+- fr, antigo: (acrescentar depois de) Quittez la forêt avant la nuit. La route est étroite et sinueuse.
+- fr, novo: Avis officiels. Les États-Unis ne donnent pas de niveau d’alerte pour leur propre territoire. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale des États-Unis (mise à jour le 20 novembre 2026). Consultez les alertes de la forêt et la météo le jour même.
+- Fonte: https://www.gov.uk/foreign-travel-advice/usa (20/11/2026), lida em 24/12/2026
+
+**Conferido e certo:** Torre Yokahú aberta de novo: a manutenção foi de 6 a 17/11/2026 (fs.usda.gov); não entrar em rio com chuva: já no texto; sair antes de escurecer: já no texto.
+**Não confirmado:** se a floresta abre em 24 e 25 de dezembro (em 2025 houve aviso de fechamento em feriados; o texto manda confirmar); se dá para chegar ao pico de El Yunque por outra trilha: os avisos não deixam claro. Preço do El Portal.
+**Parecido ou fraco:** não.
+
+---
+
+## shoal-bay-anguilla (Anguilla, Reino Unido)
+**Resultado:** TROCAR GRAVE. Anguilla não pede febre amarela, mas quase todos passam por São Martinho, que exige o certificado de quem chega do Brasil. O guia também não tem nenhum alerta sobre o mar.
+**Aviso:** EUA nível 1 (22/05/2026, precauções normais; furacões, furtos); Reino Unido: nenhuma área desaconselhada na página principal (15/05/2025). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): febre amarela na conexão por São Martinho
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) O aeroporto é o Clayton J. Lloyd International, perto de The Valley. Muita gente chega por São Martinho.
+- pt, novo: Anguilla não exige vacina para entrar, mas São Martinho exige. Quem chega do Brasil precisa do certificado internacional de vacina contra a febre amarela, a partir dos 9 meses de idade. Tome a vacina pelo menos 10 dias antes. Se o voo chega por Sint Maarten, preencha antes o formulário de entrada grátis em entry.sx. Confirme também a regra de visto do seu passaporte. Confirme as regras com a companhia aérea antes de embarcar.
+- en, antigo: (acrescentar depois de) The airport is Clayton J. Lloyd International, near The Valley. Many people arrive via Saint Martin.
+- en, novo: Anguilla requires no vaccine for entry, but Saint Martin does. If you arrive from Brazil, you need the international yellow fever vaccination certificate, from 9 months of age. Get the vaccine at least 10 days before. If you fly in through Sint Maarten, first fill in the free entry form at entry.sx. Also check the visa rule for your passport. Check the rules with your airline before you board.
+- es, antigo: (acrescentar depois de) El aeropuerto es el Clayton J. Lloyd International, cerca de The Valley. Mucha gente llega por San Martín.
+- es, novo: Anguila no exige vacunas para entrar, pero San Martín sí. Si llegas de Brasil, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde los 9 meses de edad. Vacúnate al menos 10 días antes. Si vuelas por Sint Maarten, rellena antes el formulario de entrada gratuito en entry.sx. Confirma también la regla de visado de tu pasaporte. Confirma las reglas con la aerolínea antes de embarcar.
+- fr, antigo: (acrescentar depois de) L’aéroport est le Clayton J. Lloyd International, près de The Valley. Beaucoup arrivent par Saint-Martin.
+- fr, novo: Anguilla n’exige aucun vaccin à l’entrée, mais Saint-Martin oui. Si vous arrivez du Brésil, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 9 mois. Faites-vous vacciner au moins 10 jours avant. Si vous passez par Sint Maarten, remplissez avant le formulaire d’entrée gratuit sur entry.sx. Vérifiez aussi la règle de visa pour votre passeport. Vérifiez les règles auprès de la compagnie aérienne avant d’embarquer.
+- Fonte: https://travelhealthpro.org.uk/country/8/anguilla (sem data); https://travelhealthpro.org.uk/country/44/bonaire-caribbean-islands-netherlands (Sint Maarten, sem data); entry.sx: conferido na releitura de sint-maarten; https://travelhealthpro.org.uk/country/209/st-martin (sem data) (lado francês, a partir de 1 ano); 10 dias: https://www.bahamas.com/entry-requirements (regra geral do certificado), lida em 24/12/2026
+
+### Troca 2 (GRAVE): mar: snorkel sozinho e barcos
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Mergulho com cilindro só com operadora local. A multa pode chegar a 5.000 dólares do Caribe Oriental e/ou 6 meses de prisão.
+- pt, novo: No mar, não faça snorkel sozinho e pergunte a um morador ou à operadora sobre a corrente do dia. Em 14 de julho de 2026, um turista de 34 anos que voltou sozinho para a água, com scooter subaquática, morreu em Sandy Island. No barco, use colete e recuse sair com mar agitado: em 11 de março de 2023, um barco de passeio foi coberto pelas ondas perto de West End e duas pessoas morreram. Se mergulhar com cilindro, pergunte à operadora onde fica a câmara hiperbárica. Espere pelo menos 18 horas depois do último mergulho antes de voar (DAN).
+- en, antigo: (acrescentar depois de) Scuba diving only with a local operator. Fines can reach EC$5,000 and/or 6 months in prison.
+- en, novo: In the sea, do not snorkel alone, and ask a local or your operator about the current that day. On July 14, 2026, a 34-year-old tourist who went back into the water alone, with an underwater scooter, died at Sandy Island. On a boat, wear a life jacket and refuse to go out in rough seas: on March 11, 2023, a tour boat was swamped by waves near West End and two people died. If you scuba dive, ask your operator where the hyperbaric chamber is. Wait at least 18 hours after your last dive before flying (DAN).
+- es, antigo: (acrescentar depois de) Buceo con botella solo con operador local. La multa puede llegar a 5.000 dólares del Caribe Oriental y/o 6 meses de prisión.
+- es, novo: En el mar, no hagas esnórquel solo y pregunta a un vecino o a la operadora por la corriente del día. El 14 de julio de 2026, un turista de 34 años que volvió solo al agua, con un scooter submarino, murió en Sandy Island. En el barco, usa chaleco y niégate a salir con mar agitado: el 11 de marzo de 2023, las olas inundaron un barco de paseo cerca de West End y murieron dos personas. Si buceas con tanque, pregunta a la operadora dónde está la cámara hiperbárica. Espera al menos 18 horas después de la última inmersión antes de volar (DAN).
+- fr, antigo: (acrescentar depois de) Plongée en bouteille seulement avec un opérateur local. L’amende peut atteindre 5 000 dollars des Caraïbes orientales et/ou 6 mois de prison.
+- fr, novo: En mer, ne faites pas de snorkeling seul et demandez à un habitant ou à votre club l’état du courant du jour. Le 14 juillet 2026, un touriste de 34 ans retourné seul dans l’eau avec un scooter sous-marin est mort à Sandy Island. En bateau, portez un gilet et refusez de sortir par mer agitée : le 11 mars 2023, un bateau d’excursion a été submergé par les vagues près de West End et deux personnes sont mortes. Si vous plongez avec bouteille, demandez à votre club où se trouve le caisson hyperbare. Attendez au moins 18 heures après la dernière plongée avant de prendre l’avion (DAN).
+- Fonte: https://anguillafocus.com/visitor-from-india-dies-after-snorkelling-with-underwater-scooter-off-sandy-island/ (morte em 14/07/2026); https://www.gov.uk/maib-reports/swamping-of-small-commercial-vessel-calypso-2-with-loss-of-2-lives (acidente de 11/03/2023); https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/ (sem data), lida em 24/12/2026
+
+### Troca 3 (leve): avisos oficiais
+- Onde: Segurança, depois do item anterior
+- pt, antigo: (acrescentar depois de) Mergulho com cilindro só com operadora local. A multa pode chegar a 5.000 dólares do Caribe Oriental e/ou 6 meses de prisão.
+- pt, novo: Avisos oficiais. Os EUA põem Anguilla no nível 1 de 4, precauções normais (22 de maio de 2026), e lembram a temporada de furacões. O Reino Unido não cita área desaconselhada na página principal (atualizada em 15 de maio de 2025). O atendimento médico é limitado: tenha seguro com remoção aérea. Emergência: 911. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) Scuba diving only with a local operator. Fines can reach EC$5,000 and/or 6 months in prison.
+- en, novo: Official advice. The US puts Anguilla at level 1 of 4, normal precautions (May 22, 2026), and points to the hurricane season. The UK names no area to avoid on its main page (updated May 15, 2025). Medical care is limited: have insurance with air evacuation. Emergency: 911. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) Buceo con botella solo con operador local. La multa puede llegar a 5.000 dólares del Caribe Oriental y/o 6 meses de prisión.
+- es, novo: Avisos oficiales. Estados Unidos pone a Anguila en el nivel 1 de 4, precauciones normales (22 de mayo de 2026), y recuerda la temporada de huracanes. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 15 de mayo de 2025). La atención médica es limitada: lleva seguro con evacuación aérea. Emergencias: 911. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Plongée en bouteille seulement avec un opérateur local. L’amende peut atteindre 5 000 dollars des Caraïbes orientales et/ou 6 mois de prison.
+- fr, novo: Avis officiels. Les États-Unis placent Anguilla au niveau 1 sur 4, précautions normales (22 mai 2026), et rappellent la saison des ouragans. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 15 mai 2025). Les soins sont limités : prenez une assurance avec évacuation aérienne. Urgences : 911. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/anguilla.html (22/05/2026); https://www.gov.uk/foreign-travel-advice/anguilla (15/05/2025); telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+**Conferido e certo:** sem exigência de vacina em Anguilla (travelhealthpro.org.uk e travel.state.gov); 5 parques criados em 1993 e regras de boias: não reabri, já citados com fonte do governo.
+**Não confirmado:** visto de brasileiro: gov.ai manda ver a lista de países e pedir em evisa.gov.ai; um site comercial diz que é isento. O texto manda confirmar. Correnteza em Shoal Bay: não achei registro oficial. Onde fica a câmara hiperbárica mais próxima.
+**Parecido ou fraco:** não.
+
+---
+
 ## abuko-nature-reserve (Gâmbia)
 **Resultado:** TROCAR GRAVE. Falta dizer que quem chega de país com risco de febre amarela, como o Brasil, precisa do certificado: sem ele, pode ser barrado. O resto é leve. O guia está certo no essencial; faltam regra de entrada, avisos com data e telefones.
 **Aviso:** EUA nível 2 (16/01/2026: crime, distúrbios e saúde); Reino Unido: nenhuma área desaconselhada (08/12/2026, válida em 21/12/2026). Região do guia: FORA.
@@ -8143,6 +8508,52 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## brimstone-hill-fortress (São Cristóvão e Névis)
+**Resultado:** TROCAR GRAVE. Faltam a autorização eletrônica (eTA), sem a qual não se embarca, e a febre amarela exigida de quem chega do Brasil. Um turista morreu sozinho na trilha do Liamuiga em 2026.
+**Aviso:** EUA nível 1 (07/07/2026, precauções normais; furacões, crimes); Reino Unido: nenhuma área desaconselhada na página principal (05/01/2026). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): eTA e febre amarela
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) O Aeroporto Internacional Robert L. Bradshaw, perto de Basseterre, recebe voos dos Estados Unidos, do Canadá, do Reino Unido e de ilhas vizinhas. Névis tem um aeroporto pequeno.
+- pt, novo: Todo visitante precisa da autorização eletrônica de viagem (eTA) antes de embarcar, em knatravelform.kn. Custa US$ 17 e vale 90 dias. Sem ela, você pode não embarcar. Quem chega do Brasil precisa do certificado internacional de vacina contra a febre amarela, a partir de 1 ano de idade. Tome a vacina pelo menos 10 dias antes. O passaporte deve valer pelo menos 6 meses depois da chegada. Confirme também a regra de visto do seu passaporte.
+- en, antigo: (acrescentar depois de) Robert L. Bradshaw International Airport, near Basseterre, has flights from the United States, Canada, the United Kingdom and neighbouring islands. Nevis has a small airport.
+- en, novo: Every visitor needs the electronic travel authorisation (eTA) before boarding, at knatravelform.kn. It costs US$17 and is valid for 90 days. Without it you may not be allowed to board. If you arrive from Brazil, you need the international yellow fever vaccination certificate, from 1 year of age. Get the vaccine at least 10 days before. Your passport should be valid for at least 6 months after arrival. Also check the visa rule for your passport.
+- es, antigo: (acrescentar depois de) El Aeropuerto Internacional Robert L. Bradshaw, cerca de Basseterre, recibe vuelos de Estados Unidos, Canadá, el Reino Unido e islas vecinas. Nieves tiene un aeropuerto pequeño.
+- es, novo: Todo visitante necesita la autorización electrónica de viaje (eTA) antes de embarcar, en knatravelform.kn. Cuesta US$ 17 y vale 90 días. Sin ella, puede que no te dejen embarcar. Si llegas de Brasil, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde 1 año de edad. Vacúnate al menos 10 días antes. El pasaporte debe valer al menos 6 meses después de la llegada. Confirma también la regla de visado de tu pasaporte.
+- fr, antigo: (acrescentar depois de) L’aéroport international Robert L. Bradshaw, près de Basseterre, reçoit des vols des États-Unis, du Canada, du Royaume-Uni et des îles voisines. Niévès possède un petit aéroport.
+- fr, novo: Tout visiteur doit avoir l’autorisation électronique de voyage (eTA) avant d’embarquer, sur knatravelform.kn. Elle coûte 17 US$ et vaut 90 jours. Sans elle, l’embarquement peut vous être refusé. Si vous arrivez du Brésil, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 1 an. Faites-vous vacciner au moins 10 jours avant. Le passeport doit être valable au moins 6 mois après l’arrivée. Vérifiez aussi la règle de visa pour votre passeport.
+- Fonte: https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis (05/01/2026); https://gov.uk/foreign-travel-advice/st-kitts-and-nevis/entry-requirements; https://visasnews.com/en/saint-kitts-and-nevis-launches-eta-system/ (preço); https://travelhealthpro.org.uk/countries/st-kitts-and-nevis (sem data); 10 dias: https://www.bahamas.com/entry-requirements (regra geral do certificado), lida em 24/12/2026
+
+### Troca 2 (leve): morte na trilha do Liamuiga
+- Onde: Segurança, item das trilhas
+- pt, antigo: (acrescentar depois de) As trilhas do Liamuiga e do Nevis Peak são íngremes, lamacentas e fáceis de perder na neblina. Vá com guia, leve água, lanterna e capa de chuva.
+- pt, novo: Em 27 de maio de 2026, um turista de 33 anos que subia o Liamuiga sozinho ligou para dizer que estava perdido. Foi achado morto dias depois. Se você se perder, pare, ligue 911 e espere no lugar.
+- en, antigo: (acrescentar depois de) The Liamuiga and Nevis Peak trails are steep, muddy and easy to lose in fog. Go with a guide and take water, a torch and a rain jacket.
+- en, novo: On May 27, 2026, a 33-year-old tourist hiking Liamuiga alone called to say he was lost. He was found dead days later. If you get lost, stop, call 911 and wait where you are.
+- es, antigo: (acrescentar depois de) Los senderos del Liamuiga y del Nevis Peak son empinados, embarrados y fáciles de perder en la niebla. Vaya con guía y lleve agua, linterna e impermeable.
+- es, novo: El 27 de mayo de 2026, un turista de 33 años que subía solo al Liamuiga llamó para decir que estaba perdido. Lo encontraron muerto días después. Si te pierdes, detente, llama al 911 y espera en el lugar.
+- fr, antigo: (acrescentar depois de) Les sentiers du Liamuiga et du Nevis Peak sont raides, boueux et faciles à perdre dans le brouillard. Partez avec un guide et emportez eau, lampe et imperméable.
+- fr, novo: Le 27 mai 2026, un touriste de 33 ans qui montait seul au Liamuiga a appelé pour dire qu’il était perdu. Il a été retrouvé mort quelques jours plus tard. Si vous vous perdez, arrêtez-vous, appelez le 911 et attendez sur place.
+- Fonte: https://www.cbsnews.com/news/cruise-ship-passenger-found-dead-caribbean-island-vanishing-hike/ (03/06/2026), lida em 24/12/2026
+
+### Troca 3 (leve): avisos oficiais
+- Onde: Segurança, último item
+- pt, antigo: (acrescentar depois de) O sol é forte no alto do morro, onde há pouca sombra. Use chapéu e protetor solar.
+- pt, novo: Avisos oficiais. Os EUA põem São Cristóvão e Névis no nível 1 de 4, precauções normais (7 de julho de 2026), e lembram a temporada de furacões. O Reino Unido não cita área desaconselhada na página principal (atualizada em 5 de janeiro de 2026). Chuva forte pode causar enxurradas e deslizamentos nas montanhas, e o socorro pode não chegar a lugares remotos. Polícia e ambulância: 911. Bombeiros: 333. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) The sun is strong on the hilltop, where there is little shade. Wear a hat and sunscreen.
+- en, novo: Official advice. The US puts Saint Kitts and Nevis at level 1 of 4, normal precautions (July 7, 2026), and points to the hurricane season. The UK names no area to avoid on its main page (updated January 5, 2026). Heavy rain can cause flash floods and landslides in the mountains, and rescuers may not reach remote places. Police and ambulance: 911. Fire: 333. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) El sol es fuerte en la cima del cerro, donde hay poca sombra. Use sombrero y protector solar.
+- es, novo: Avisos oficiales. Estados Unidos pone a San Cristóbal y Nieves en el nivel 1 de 4, precauciones normales (7 de julio de 2026), y recuerda la temporada de huracanes. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 5 de enero de 2026). La lluvia fuerte puede causar crecidas y deslizamientos en las montañas, y el rescate puede no llegar a lugares remotos. Policía y ambulancia: 911. Bomberos: 333. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Le soleil tape fort au sommet de la colline, où il y a peu d’ombre. Portez un chapeau et de la crème solaire.
+- fr, novo: Avis officiels. Les États-Unis placent Saint-Christophe-et-Niévès au niveau 1 sur 4, précautions normales (7 juillet 2026), et rappellent la saison des ouragans. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 5 janvier 2026). De fortes pluies peuvent causer des crues et des glissements de terrain en montagne, et les secours peuvent ne pas atteindre les lieux isolés. Police et ambulance : 911. Pompiers : 333. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/saint-kitts-and-nevis.html (07/07/2026); https://www.gov.uk/foreign-travel-advice/st-kitts-and-nevis (05/01/2026); telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+**Conferido e certo:** fortaleza aberta todos os dias, das 9h30 às 17h30, também nos feriados (brimstonehillfortress.org); Liamuiga e Nevis Peak só com guia: já no texto.
+**Não confirmado:** se o brasileiro precisa de visto além da eTA: uma fonte comercial se contradiz e outra diz que basta a eTA; o texto manda confirmar. Preço de US$ 15 da fortaleza: a página inicial não mostra. Nível do vulcão hoje: não abri o boletim da UWI.
+**Parecido ou fraco:** não.
+
+---
+
 ## carlsbad-caverns (Estados Unidos)
 **Resultado:** TROCAR GRAVE. Falta o visto exigido de brasileiros. O roteiro também manda à Slaughter Canyon Cave, que está sem passeio.
 **Aviso:** EUA não dão nível ao próprio país; Reino Unido sem área desaconselhada (20/11/2026). Região do guia: fora.
@@ -8237,6 +8648,64 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## central-suriname-nature-reserve (Suriname)
+**Resultado:** TROCAR GRAVE. Faltam o certificado de febre amarela exigido de quem chega do Brasil, a taxa de entrada paga antes da viagem e o formulário online.
+**Aviso:** EUA nível 1 (08/09/2026, precauções normais; furtos e assaltos); Reino Unido: nenhuma área desaconselhada na página principal (10/12/2025). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): febre amarela, taxa de entrada e formulário
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) Não há estrada até a reserva. A rota usual é estrada até Witagron e barco até Foengoe.
+- pt, novo: Quem chega do Brasil, ou passou mais de 12 horas num aeroporto de lá, precisa do certificado internacional de vacina contra a febre amarela, a partir de 1 ano de idade. Tome a vacina pelo menos 10 dias antes. Brasileiros não precisam de visto para visita curta. Mas o turista paga uma taxa de entrada pela internet antes de viajar: 54 dólares, segundo o governo britânico. Preencha também o formulário de imigração em icf.sr, até 3 dias antes de chegar e outra vez antes de sair. O passaporte deve valer pelo menos 6 meses depois da chegada. Confirme as regras com a companhia aérea antes de embarcar.
+- en, antigo: (acrescentar depois de) No road reaches the reserve. The usual route is by road to Witagron and by boat to Foengoe.
+- en, novo: If you arrive from Brazil, or spent more than 12 hours in an airport there, you need the international yellow fever vaccination certificate, from 1 year of age. Get the vaccine at least 10 days before. Brazilians do not need a visa for a short visit. But tourists pay an entry fee online before they travel: 54 US dollars, according to the UK government. Also fill in the immigration form at icf.sr, up to 3 days before you arrive and again before you leave. Your passport should be valid for at least 6 months after arrival. Check the rules with your airline before you board.
+- es, antigo: (acrescentar depois de) No hay camino hasta la reserva. La ruta habitual es por carretera hasta Witagron y en lancha hasta Foengoe.
+- es, novo: Si llegas de Brasil, o pasaste más de 12 horas en un aeropuerto de ese país, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde 1 año de edad. Vacúnate al menos 10 días antes. Los brasileños no necesitan visado para una visita corta. Pero el turista paga una tasa de entrada por internet antes de viajar: 54 dólares, según el gobierno británico. Rellena también el formulario de inmigración en icf.sr, hasta 3 días antes de llegar y otra vez antes de salir. El pasaporte debe valer al menos 6 meses después de la llegada. Confirma las reglas con la aerolínea antes de embarcar.
+- fr, antigo: (acrescentar depois de) Aucune route ne mène à la réserve. L’itinéraire habituel est la route jusqu’à Witagron, puis le bateau jusqu’à Foengoe.
+- fr, novo: Si vous arrivez du Brésil, ou si vous avez passé plus de 12 heures dans un aéroport de ce pays, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 1 an. Faites-vous vacciner au moins 10 jours avant. Les Brésiliens n’ont pas besoin de visa pour un court séjour. Mais les touristes paient une taxe d’entrée en ligne avant le voyage : 54 dollars, selon le gouvernement britannique. Remplissez aussi le formulaire d’immigration sur icf.sr, jusqu’à 3 jours avant l’arrivée, puis de nouveau avant le départ. Le passeport doit être valable au moins 6 mois après l’arrivée. Vérifiez les règles auprès de la compagnie aérienne avant d’embarquer.
+- Fonte: https://travelhealthpro.org.uk/country/213/suriname (sem data); https://www.gov.uk/foreign-travel-advice/suriname/entry-requirements; https://entrybrief.com/br-passport/sr/ e https://en.wikipedia.org/wiki/Visa_policy_of_Suriname (Brasil sem visto; secundárias), lida em 24/12/2026
+
+### Troca 2 (leve): malária: a informação mudou
+- Onde: Segurança, item do repelente
+- pt, antigo: Use repelente, roupa de manga longa e rede com mosquiteiro. Pergunte ao seu médico sobre a vacina contra a febre amarela e a malária no interior do Suriname.
+- pt, novo: Use repelente, roupa de manga longa e rede com mosquiteiro. Há risco de febre amarela em todo o Suriname, e a vacina é recomendada a partir dos 9 meses de idade. A OMS declarou o país livre de malária em 30 de junho de 2025. Consulte o seu médico antes de ir.
+- en, antigo: Use insect repellent, long sleeves and a hammock with a mosquito net. Ask your doctor about yellow fever vaccination and malaria in Suriname’s interior.
+- en, novo: Use insect repellent, long sleeves and a hammock with a mosquito net. There is a yellow fever risk throughout Suriname, and the vaccine is recommended from 9 months of age. The WHO certified the country malaria-free on June 30, 2025. See your doctor before you go.
+- es, antigo: Use repelente, ropa de manga larga y hamaca con mosquitero. Consulte a su médico sobre la vacuna contra la fiebre amarilla y la malaria en el interior de Surinam.
+- es, novo: Usa repelente, ropa de manga larga y hamaca con mosquitero. Hay riesgo de fiebre amarilla en todo Surinam, y la vacuna se recomienda desde los 9 meses de edad. La OMS declaró el país libre de malaria el 30 de junio de 2025. Consulta a tu médico antes de ir.
+- fr, antigo: Utilisez un répulsif, des manches longues et un hamac avec moustiquaire. Demandez à votre médecin pour le vaccin contre la fièvre jaune et le paludisme dans l’intérieur du Suriname.
+- fr, novo: Utilisez un répulsif, des manches longues et un hamac avec moustiquaire. Il y a un risque de fièvre jaune dans tout le Suriname, et le vaccin est recommandé dès l’âge de 9 mois. L’OMS a déclaré le pays exempt de paludisme le 30 juin 2025. Consultez votre médecin avant de partir.
+- Fonte: https://travelhealthpro.org.uk/country/213/suriname (sem data), lida em 24/12/2026
+
+### Troca 3 (leve): confirmar que o passeio acontece
+- Onde: Custos, segundo parágrafo
+- pt, antigo: (acrescentar depois de) A estrutura da ilha de Foengoe foi mantida por anos pela fundação STINASU, mas relatos recentes falam de alojamentos em mau estado. Confirme preços e condições antes de ir.
+- pt, novo: Em 24 de dezembro de 2026, uma agência marcava o pacote de 4 dias como indisponível no momento. Só compre a passagem aérea depois que a agência confirmar a data.
+- en, antigo: (acrescentar depois de) The facilities on Foengoe Island were run for years by the STINASU foundation, but recent reports describe lodges in poor condition. Check prices and conditions before you go.
+- en, novo: On December 24, 2026, one agency listed its 4-day tour as temporarily unavailable. Buy your flight only after the agency confirms the date.
+- es, antigo: (acrescentar depois de) La infraestructura de la isla de Foengoe la mantuvo durante años la fundación STINASU, pero relatos recientes hablan de alojamientos en mal estado. Confirme precios y condiciones antes de ir.
+- es, novo: El 24 de diciembre de 2026, una agencia marcaba el paquete de 4 días como no disponible por ahora. Compra el vuelo solo después de que la agencia confirme la fecha.
+- fr, antigo: (acrescentar depois de) Les installations de l’île de Foengoe ont longtemps été gérées par la fondation STINASU, mais des témoignages récents décrivent des logements en mauvais état. Vérifiez prix et conditions avant de partir.
+- fr, novo: Le 24 décembre 2026, une agence indiquait son circuit de 4 jours comme indisponible pour le moment. N’achetez votre vol qu’après confirmation de la date par l’agence.
+- Fonte: https://allsurinametours.com/en/tour/raleigh-falls-and-voltzberg-4-days/ (agência, cópia de 24/12/2026), lida em 24/12/2026
+
+### Troca 4 (leve): avisos oficiais e socorro
+- Onde: Segurança, último item
+- pt, antigo: (acrescentar depois de) Antes de viajar, confira as regras de entrada no Suriname e os avisos oficiais de viagem do seu país.
+- pt, novo: Avisos oficiais. Os EUA põem o Suriname no nível 1 de 4, precauções normais (8 de setembro de 2026). Há furtos e assaltos, sobretudo em Paramaribo. O Reino Unido não cita área desaconselhada na página principal (atualizada em 10 de dezembro de 2025). Polícia: 115. Ambulância: 113. Bombeiros: 110. A ambulância não é confiável longe da capital: tenha seguro com remoção aérea e pergunte à agência se ela leva telefone por satélite. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) Before you travel, check the entry rules for Suriname and your country’s official travel advice.
+- en, novo: Official advice. The US puts Suriname at level 1 of 4, normal precautions (September 8, 2026). Theft and robbery happen, mainly in Paramaribo. The UK names no area to avoid on its main page (updated December 10, 2025). Police: 115. Ambulance: 113. Fire: 110. Ambulances are unreliable away from the capital: have insurance with air evacuation and ask the agency whether it carries a satellite phone. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) Antes de viajar, revise las reglas de entrada a Surinam y los avisos oficiales de viaje de su país.
+- es, novo: Avisos oficiales. Estados Unidos pone a Surinam en el nivel 1 de 4, precauciones normales (8 de septiembre de 2026). Hay hurtos y robos, sobre todo en Paramaribo. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 10 de diciembre de 2025). Policía: 115. Ambulancia: 113. Bomberos: 110. La ambulancia no es fiable lejos de la capital: lleva seguro con evacuación aérea y pregunta a la agencia si lleva teléfono satelital. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Avant de partir, vérifiez les règles d’entrée au Suriname et les conseils officiels aux voyageurs de votre pays.
+- fr, novo: Avis officiels. Les États-Unis placent le Suriname au niveau 1 sur 4, précautions normales (8 septembre 2026). Il y a des vols et des agressions, surtout à Paramaribo. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 10 décembre 2025). Police : 115. Ambulance : 113. Pompiers : 110. L’ambulance n’est pas fiable loin de la capitale : prenez une assurance avec évacuation aérienne et demandez à l’agence si elle emporte un téléphone satellite. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/suriname.html (08/09/2026); https://www.gov.uk/foreign-travel-advice/suriname (10/12/2025); telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+**Conferido e certo:** Voltzberg com 240 m, Anjoemara e Mother Falls no roteiro de 4 dias (allsurinametours.com); rota por Witagron e barco (mesma fonte); estradas do interior ruins e sem luz (travel.state.gov).
+**Não confirmado:** se a taxa oficial é 50 ou 54 dólares (as fontes divergem; o texto diz quem informa o valor); estado do alojamento em Foengoe hoje; duração do barco.
+**Parecido ou fraco:** não.
+
+---
+
 ## cherrapunji (Índia)
 **Resultado:** TROCAR GRAVE: falta o visto exigido antes de embarcar, o guia registrado obrigatório nas trilhas e o nível 3 dos EUA para o nordeste. O resto é leve.
 **Aviso:** EUA nível 2 na Índia e nível 3 (reconsidere) nos estados do nordeste (16/06/2025: terrorismo e violência); Meghalaya não está na lista de estados sem violência recente; Reino Unido (07/10/2026, válida em 24/12/2026): desaconselha Manipur, Jammu e Caxemira e a fronteira com o Paquistão; sem veto a Assam e Meghalaya, com alerta de choques na divisa dos dois e de bloqueios. Região do guia: DENTRO do nível 3 dos EUA, fora das áreas desaconselhadas pelo Reino Unido.
@@ -8292,6 +8761,40 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 **Conferido e certo:** cerca de 3.000 a 3.500 degraus, Tyrna a 30 ou 45 minutos, melhor época de outubro a março (Meghalaya Tourism); monção com deslizamentos e enchentes repentinas (Reino Unido).
 **Não confirmado:** se a regra do guia é cobrada em todas as trilhas hoje: só achei imprensa, sem a ordem oficial, e um blog de 2026 que a repete. Permissão especial de área: não achei exigência para Meghalaya. Situação da estrada em dezembro de 2026: sem notícia nova; o texto manda perguntar. Malária: a TravelHealthPro põe esta parte da Índia em risco baixo.
 **Parecido ou fraco:** não achei cópia de outro guia. As frases antigas em espanhol usam «usted»; só as trocas acima estão em «tú». Vale acertar a página inteira.
+
+---
+
+## corcovado-national-park (Costa Rica)
+**Resultado:** TROCAR GRAVE. Falta dizer que quem chega do Brasil precisa do certificado de febre amarela. O resto está bom: guia obrigatório, marés, crocodilos e vagas estão certos.
+**Aviso:** EUA nível 2 (02/04/2026, crimes); Reino Unido: nenhuma área desaconselhada na página principal (19/05/2026). Região do guia: fora de área com nível maior.
+
+### Troca 1 (GRAVE): febre amarela para quem chega do Brasil
+- Onde: Como chegar, Até a Costa Rica
+- pt, antigo: (acrescentar depois de) Do Brasil, os voos para San José fazem conexão, em geral, no Panamá, em Bogotá ou em Lima. De San José até a Península de Osa vai-se de avião pequeno ou por estrada.
+- pt, novo: Quem chega do Brasil precisa do certificado internacional de vacina contra a febre amarela, a partir dos 9 meses de idade. Tome a vacina pelo menos 10 dias antes. Brasileiros não precisam de visto para visita curta. O passaporte deve valer por toda a viagem, e podem pedir a passagem de volta. Confirme as regras com a companhia aérea antes de embarcar.
+- en, antigo: (acrescentar depois de) From Brazil, flights to San José usually connect in Panama, Bogotá or Lima. From San José to the Osa Peninsula you go by small plane or by road.
+- en, novo: If you arrive from Brazil, you need the international yellow fever vaccination certificate, from 9 months of age. Get the vaccine at least 10 days before. Brazilians do not need a visa for a short visit. Your passport must be valid for the whole trip, and you may be asked for a return ticket. Check the rules with your airline before you board.
+- es, antigo: (acrescentar depois de) Desde Brasil, los vuelos a San José suelen hacer conexión en Panamá, Bogotá o Lima. De San José a la Península de Osa se va en avioneta o por carretera.
+- es, novo: Si llegas de Brasil, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde los 9 meses de edad. Vacúnate al menos 10 días antes. Los brasileños no necesitan visado para una visita corta. El pasaporte debe valer durante todo el viaje, y pueden pedirte el billete de vuelta. Confirma las reglas con la aerolínea antes de embarcar.
+- fr, antigo: (acrescentar depois de) Depuis le Brésil, les vols vers San José font en général escale à Panama, Bogotá ou Lima. De San José à la péninsule d’Osa, on y va en petit avion ou par la route.
+- fr, novo: Si vous arrivez du Brésil, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 9 mois. Faites-vous vacciner au moins 10 jours avant. Les Brésiliens n’ont pas besoin de visa pour un court séjour. Le passeport doit être valable pendant tout le voyage, et on peut vous demander le billet de retour. Vérifiez les règles auprès de la compagnie aérienne avant d’embarquer.
+- Fonte: https://travelhealthpro.org.uk/country/58/costa-rica (sem data); https://www.gov.uk/foreign-travel-advice/costa-rica/entry-requirements; https://www4.mundodosvistos.com.br/visto/costa-rica/turismo/ (agência de vistos, sem data; brasileiro sem visto até 90 dias, vacina 10 dias antes); 10 dias: https://www.bahamas.com/entry-requirements (regra geral do certificado), lida em 24/12/2026
+
+### Troca 2 (leve): avisos oficiais, mar e mergulho
+- Onde: Dicas de segurança, Fechamentos (ou item novo no fim)
+- pt, antigo: (acrescentar depois de) Setores podem fechar por chuva, manutenção ou decisão do SINAC, como em outubro de 2026. Confirme as datas antes de viajar.
+- pt, novo: Avisos oficiais. Os EUA põem a Costa Rica no nível 2 de 4, mais cautela (2 de abril de 2026), por causa de crimes, também contra turistas. O Reino Unido não cita área desaconselhada na página principal (atualizada em 19 de maio de 2026). A maioria das praias não tem salva-vidas, e as correntes de retorno matam todos os anos: não nade sozinho. Se mergulhar na Isla del Caño, pense no voo de volta. Espere pelo menos 18 horas depois do último mergulho antes de voar (DAN). Emergência: 911. Tenha seguro com remoção médica: longe de San José o atendimento é limitado. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) Sectors may close because of rain, maintenance or a SINAC decision, as in October 2026. Confirm dates before you travel.
+- en, novo: Official advice. The US puts Costa Rica at level 2 of 4, increased caution (April 2, 2026), because of crime, including against tourists. The UK names no area to avoid on its main page (updated May 19, 2026). Most beaches have no lifeguards, and rip currents kill people every year: do not swim alone. If you dive at Isla del Caño, think about your flight back. Wait at least 18 hours after your last dive before flying (DAN). Emergency: 911. Have insurance with medical evacuation: care is limited away from San José. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) Los sectores pueden cerrar por lluvia, mantenimiento o decisión del SINAC, como en octubre de 2026. Confirma las fechas antes de viajar.
+- es, novo: Avisos oficiales. Estados Unidos pone a Costa Rica en el nivel 2 de 4, más precaución (2 de abril de 2026), por delitos, también contra turistas. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 19 de mayo de 2026). La mayoría de las playas no tiene socorristas, y las corrientes de resaca matan cada año: no nades solo. Si buceas en la Isla del Caño, piensa en el vuelo de vuelta. Espera al menos 18 horas después de la última inmersión antes de volar (DAN). Emergencias: 911. Lleva seguro con evacuación médica: lejos de San José la atención es limitada. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Des secteurs peuvent fermer en raison de la pluie, de travaux de maintenance ou sur décision du SINAC, comme en octobre 2026. Vérifiez les dates avant de partir.
+- fr, novo: Avis officiels. Les États-Unis placent le Costa Rica au niveau 2 sur 4, prudence accrue (2 avril 2026), à cause de la criminalité, y compris contre des touristes. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 19 mai 2026). La plupart des plages n’ont pas de sauveteurs, et les courants d’arrachement tuent chaque année : ne nagez pas seul. Si vous plongez à l’Isla del Caño, pensez au vol du retour. Attendez au moins 18 heures après la dernière plongée avant de prendre l’avion (DAN). Urgences : 911. Prenez une assurance avec évacuation médicale : loin de San José, les soins sont limités. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/costa-rica.html (02/04/2026); https://www.gov.uk/foreign-travel-advice/costa-rica (19/05/2026); telefones: v1/emergencia/paises-2.json; https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/ (sem data), lida em 24/12/2026
+
+**Conferido e certo:** guia autorizado obrigatório e ingresso só antecipado (visitcostarica.com); 366 vagas em Sirena, 230 de dia e 105 de pernoite, 120 em San Pedrillo e 80 nos outros (semanariouniversidad.com, 24/09/2026; ticotimes.net, 12/11/2026); fechamento de outubro (mesmas fontes); 17 km pela praia e 23 km por Los Patos, com cerca de 8 horas (vamosrentacar.com); crocodilos e tubarões-touro na foz do Sirena (mesma fonte); US$ 15 por dia e US$ 5 para crianças (visitcostarica.com).
+**Não confirmado:** se Sirena, El Tigre e Los Patos reabriram em novembro: a imprensa não confirma, e o texto já manda confirmar as datas. A lotação ainda depende da Sala Constitucional (ticotimes.net, 04/11/2026): pode mudar. Exigência de seguro para entrar: não encontrei em fonte oficial; não pôr.
+**Parecido ou fraco:** não.
 
 ---
 
@@ -8361,6 +8864,52 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 **Conferido e certo:** Gap Cave: 2 h, 183 degraus, 5 anos ou mais, 8 e 4 dólares; Wilderness Road com 1,1 milha; estrada do Pinnacle fecha com gelo, neve, vento ou raio; nenhum fechamento na página do parque (23/04/2026).
 **Não confirmado:** distância até White Rocks e Sand Cave pela Ewing Trail: não achei número oficial; o guia não dá número, pode ficar. Preço de Hensley Settlement e do camping: não reabertos.
+**Parecido ou fraco:** não.
+
+---
+
+## defensores-del-chaco-national-park (Paraguai)
+**Resultado:** TROCAR GRAVE. Falta dizer que o Paraguai exige certificado de febre amarela de quem chega do Brasil. O texto também promete um posto de gasolina que não consegui confirmar.
+**Aviso:** EUA nível 1 no país (19/08/2026, crimes), nível 2 em Alto Paraná, Amambay, Canindeyú, Concepción e San Pedro; Reino Unido: nenhuma área desaconselhada, alerta de tempo severo (17/12/2026). Região do guia: Alto Paraguay, fora dos departamentos de nível 2.
+
+### Troca 1 (GRAVE): febre amarela para quem chega do Brasil
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) É um dos parques mais difíceis de alcançar da América do Sul. Só se chega por terra, com carro alto e de preferência 4×4.
+- pt, novo: Quem chega do Brasil, ou passou mais de 24 horas num aeroporto de lá, precisa do certificado internacional de vacina contra a febre amarela, a partir de 1 ano de idade. Tome a vacina pelo menos 10 dias antes. Em janeiro de 2026, o Paraguai limitou a exigência a quem tem de 1 a 59 anos e vem do Amazonas, Minas Gerais, São Paulo, Rio Grande do Sul ou Roraima, mas a lista muda. Leve o certificado de qualquer jeito. Na entrada, confira se carimbaram o passaporte ou registraram a sua chegada.
+- en, antigo: (acrescentar depois de) It is one of the hardest parks to reach in South America. Access is by land only, with a high-clearance vehicle, preferably 4×4.
+- en, novo: If you arrive from Brazil, or spent more than 24 hours in an airport there, you need the international yellow fever vaccination certificate, from 1 year of age. Get the vaccine at least 10 days before. In January 2026, Paraguay limited the rule to people aged 1 to 59 coming from Amazonas, Minas Gerais, São Paulo, Rio Grande do Sul or Roraima, but the list changes. Carry the certificate in any case. At the border, make sure your passport is stamped or your arrival is registered.
+- es, antigo: (acrescentar depois de) Es uno de los parques más difíciles de alcanzar de Sudamérica. Solo se llega por tierra, con vehículo alto y de preferencia 4×4.
+- es, novo: Si llegas de Brasil, o pasaste más de 24 horas en un aeropuerto de ese país, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde 1 año de edad. Vacúnate al menos 10 días antes. En enero de 2026, Paraguay limitó la exigencia a quienes tienen de 1 a 59 años y vienen de Amazonas, Minas Gerais, São Paulo, Rio Grande do Sul o Roraima, pero la lista cambia. Lleva el certificado de todos modos. Al entrar, comprueba que sellaron el pasaporte o registraron tu llegada.
+- fr, antigo: (acrescentar depois de) C’est l’un des parcs les plus difficiles d’accès d’Amérique du Sud. On n’y va que par la route, avec un véhicule haut, de préférence un 4×4.
+- fr, novo: Si vous arrivez du Brésil, ou si vous avez passé plus de 24 heures dans un aéroport de ce pays, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 1 an. Faites-vous vacciner au moins 10 jours avant. En janvier 2026, le Paraguay a limité l’exigence aux personnes de 1 à 59 ans venant d’Amazonas, du Minas Gerais, de São Paulo, du Rio Grande do Sul ou du Roraima, mais la liste change. Emportez le certificat dans tous les cas. À l’entrée, vérifiez que votre passeport est tamponné ou votre arrivée enregistrée.
+- Fonte: https://travelhealthpro.org.uk/countries/paraguay (sem data); https://www.hoy.com.py/nacionales/2026/01/07/recuerdan-validez-de-carnet-de-vacunacion-fisico-y-digital-para-viajar-a-zonas-de-riesgo (07/01/2026); https://gov.uk/foreign-travel-advice/paraguay/entry-requirements (carimbo), lida em 24/12/2026
+
+### Troca 2 (leve): não contar com o posto de gasolina; água e regras do parque
+- Onde: Custos, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) Não há hotel nem restaurante dentro do parque. O custo maior é o carro, o combustível e, se for o caso, o guia. A cerca de 40 minutos de Madrejón, na direção de Filadelfia, há posto de gasolina e restaurante.
+- pt, novo: A WAS não conseguiu confirmar se o posto está aberto: saia com combustível para a ida e a volta. Leve toda a água de beber, porque a do posto de Madrejón serve só para banho. Registre-se no posto ao chegar. Grupos com mais de 15 pessoas precisam avisar antes o MADES.
+- en, antigo: (acrescentar depois de) There are no hotels or restaurants in the park. The main costs are the vehicle, fuel and, if you use one, the guide. About 40 minutes from Madrejón, towards Filadelfia, there is a filling station and a restaurant.
+- en, novo: WAS could not confirm that the filling station is open: set out with enough fuel to get there and back. Bring all your drinking water, because the water at the Madrejón post is only for washing. Register at the post when you arrive. Groups of more than 15 must notify MADES beforehand.
+- es, antigo: (acrescentar depois de) No hay hotel ni restaurante dentro del parque. El gasto mayor es el vehículo, el combustible y, si corresponde, el guía. A unos 40 minutos de Madrejón, en dirección a Filadelfia, hay una estación de servicio y un restaurante.
+- es, novo: La WAS no pudo confirmar si la estación de servicio está abierta: sal con combustible para la ida y la vuelta. Lleva toda el agua para beber, porque la del puesto de Madrejón sirve solo para bañarse. Regístrate en el puesto al llegar. Los grupos de más de 15 personas deben avisar antes al MADES.
+- fr, antigo: (acrescentar depois de) Il n’y a ni hôtel ni restaurant dans le parc. Les principaux coûts sont le véhicule, le carburant et, le cas échéant, le guide. À environ 40 minutes de Madrejón, en direction de Filadelfia, il y a une station-service et un restaurant.
+- fr, novo: La WAS n’a pas pu confirmer que la station-service est ouverte : partez avec assez de carburant pour l’aller et le retour. Emportez toute votre eau potable, car celle du poste de Madrejón ne sert qu’à se laver. Inscrivez-vous au poste en arrivant. Les groupes de plus de 15 personnes doivent prévenir le MADES avant.
+- Fonte: https://www.ultimahora.com/un-atardecer-en-la-cima-del-cerro-leon (20/08/2023; água); https://www.hoy.com.py/nacionales/2025/12/26/aclaran-que-los-parques-nacionales-no-son-balnearios (26/12/2025; Resolução 613/25), lida em 24/12/2026
+
+### Troca 3 (leve): avisos oficiais, tempo severo e insolação
+- Onde: Segurança, último item
+- pt, antigo: (acrescentar depois de) Antes de viajar, confira as regras de entrada no Paraguai e os avisos oficiais de viagem do seu país.
+- pt, novo: Avisos oficiais. Os EUA põem o Paraguai no nível 1 de 4, precauções normais (19 de agosto de 2026). Cinco departamentos do leste e do norte estão no nível 2 por causa de crimes, mas Alto Paraguay não. O Reino Unido não cita área desaconselhada na página principal (atualizada em 17 de dezembro de 2026). Ele avisa que o El Niño pode trazer tempo severo até abril de 2027, e uma tempestade em 8 de dezembro deixou estradas intransitáveis. Polícia: 911. Ambulância: 141, mas fora de Assunção ela pode não vir. Bombeiros: 132. Confira os avisos do seu país antes de ir. Pele quente e seca, dor de cabeça forte, confusão ou desmaio são sinais de insolação grave. Leve a pessoa para a sombra, molhe a pele, abane e peça socorro na hora.
+- en, antigo: (acrescentar depois de) Before you travel, check the entry rules for Paraguay and your country’s official travel advice.
+- en, novo: Official advice. The US puts Paraguay at level 1 of 4, normal precautions (August 19, 2026). Five departments in the east and north are at level 2 because of crime, but Alto Paraguay is not. The UK names no area to avoid on its main page (updated December 17, 2026). It warns that El Niño may bring severe weather until April 2027, and a storm on December 8 left roads impassable. Police: 911. Ambulance: 141, but outside Asunción it may not come. Fire: 132. Check your own country’s advice before you go. Hot, dry skin, a bad headache, confusion or fainting are signs of heat stroke. Move the person into the shade, wet their skin, fan them and call for help at once.
+- es, antigo: (acrescentar depois de) Antes de viajar, revise las reglas de entrada a Paraguay y los avisos oficiales de viaje de su país.
+- es, novo: Avisos oficiales. Estados Unidos pone a Paraguay en el nivel 1 de 4, precauciones normales (19 de agosto de 2026). Cinco departamentos del este y del norte están en el nivel 2 por delitos, pero Alto Paraguay no. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 17 de diciembre de 2026). Avisa de que El Niño puede traer tiempo severo hasta abril de 2027, y una tormenta el 8 de diciembre dejó caminos intransitables. Policía: 911. Ambulancia: 141, pero fuera de Asunción puede no llegar. Bomberos: 132. Consulta los avisos de tu país antes de ir. La piel caliente y seca, un dolor de cabeza fuerte, la confusión o el desmayo son señales de golpe de calor. Lleva a la persona a la sombra, mójale la piel, abanícala y pide ayuda enseguida.
+- fr, antigo: (acrescentar depois de) Avant de partir, vérifiez les règles d’entrée au Paraguay et les conseils officiels aux voyageurs de votre pays.
+- fr, novo: Avis officiels. Les États-Unis placent le Paraguay au niveau 1 sur 4, précautions normales (19 août 2026). Cinq départements de l’est et du nord sont au niveau 2 à cause de la criminalité, mais pas l’Alto Paraguay. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 17 décembre 2026). Il avertit qu’El Niño peut apporter du mauvais temps jusqu’en avril 2027, et une tempête le 8 décembre a rendu des routes impraticables. Police : 911. Ambulance : 141, mais hors d’Asunción elle peut ne pas venir. Pompiers : 132. Vérifiez les conseils de votre pays avant de partir. Une peau chaude et sèche, un fort mal de tête, une confusion ou un évanouissement sont des signes de coup de chaleur. Mettez la personne à l’ombre, mouillez sa peau, éventez-la et appelez les secours tout de suite.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/paraguay.html (19/08/2026); https://www.gov.uk/foreign-travel-advice/paraguay (17/12/2026); telefones: v1/emergencia/paises-2.json; https://www.maine.gov/dhhs/mecdc/healthy-living/health-and-safety/climate-and-health/heat-related-illness/recognize-heat-illness (órgão de saúde do Maine, EUA, sem data), lida em 24/12/2026
+
+**Conferido e certo:** quase 700 km de Assunção e cerca de 200 km de terra (Última Hora); posto de Madrejón com estrutura mínima e camping (mesma fonte); chuva deixa a estrada intransitável (Última Hora e travel.state.gov); sem ambulância fora de Assunção (travel.state.gov).
+**Não confirmado:** se o parque está aberto hoje (o texto já manda perguntar ao MADES); o posto de gasolina e o restaurante; de onde contam os 200 km de terra: a Última Hora diz Filadelfia, o texto diz Mariscal Estigarribia. A matéria da Última Hora citada como "julho de 2026" é de 20/08/2023: corrija a data nas fontes.
 **Parecido ou fraco:** não.
 
 ---
@@ -8544,6 +9093,52 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## harrisons-cave (Barbados)
+**Resultado:** TROCAR GRAVE. Faltam a febre amarela exigida de quem chega do Brasil e o formulário online obrigatório. Os EUA subiram Barbados para o nível 2 em 11 de dezembro. O preço do bonde está velho.
+**Aviso:** EUA nível 2 (11/12/2026, crimes; antes era 1); Reino Unido: nenhuma área desaconselhada na página principal (23/01/2026). Região do guia: o nível vale para o país; a caverna não é citada.
+
+### Troca 1 (GRAVE): febre amarela e formulário de entrada
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) O Aeroporto Internacional Grantley Adams, na costa sul, é um dos mais movimentados do Caribe oriental, com voos diretos da América do Norte, do Reino Unido e de outras ilhas.
+- pt, novo: Quem chega do Brasil precisa do certificado internacional de vacina contra a febre amarela, a partir de 1 ano de idade. Tome a vacina pelo menos 10 dias antes. Brasileiros não precisam de visto para visita curta. Todos precisam preencher pela internet, antes de chegar, o formulário de imigração e alfândega de Barbados. Leve a passagem de volta. Confirme as regras com a companhia aérea antes de embarcar.
+- en, antigo: (acrescentar depois de) Grantley Adams International Airport, on the south coast, is one of the busiest in the eastern Caribbean, with direct flights from North America, the United Kingdom and other islands.
+- en, novo: If you arrive from Brazil, you need the international yellow fever vaccination certificate, from 1 year of age. Get the vaccine at least 10 days before. Brazilians do not need a visa for a short visit. Everyone must fill in the Barbados immigration and customs form online before arrival. Carry a return ticket. Check the rules with your airline before you board.
+- es, antigo: (acrescentar depois de) El Aeropuerto Internacional Grantley Adams, en la costa sur, es uno de los más activos del Caribe oriental, con vuelos directos desde Norteamérica, el Reino Unido y otras islas.
+- es, novo: Si llegas de Brasil, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde 1 año de edad. Vacúnate al menos 10 días antes. Los brasileños no necesitan visado para una visita corta. Todos deben rellenar por internet, antes de llegar, el formulario de inmigración y aduana de Barbados. Lleva el billete de vuelta. Confirma las reglas con la aerolínea antes de embarcar.
+- fr, antigo: (acrescentar depois de) L’aéroport international Grantley Adams, sur la côte sud, est l’un des plus fréquentés des Caraïbes orientales, avec des vols directs d’Amérique du Nord, du Royaume-Uni et d’autres îles.
+- fr, novo: Si vous arrivez du Brésil, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 1 an. Faites-vous vacciner au moins 10 jours avant. Les Brésiliens n’ont pas besoin de visa pour un court séjour. Tout le monde doit remplir en ligne, avant l’arrivée, le formulaire d’immigration et de douane de la Barbade. Ayez un billet de retour. Vérifiez les règles auprès de la compagnie aérienne avant d’embarquer.
+- Fonte: https://travelhealthpro.org.uk/country/23/barbados (sem data); https://www.gov.uk/foreign-travel-advice/barbados/entry-requirements; https://entrybrief.com/br-passport/bb/ (guia comercial, 2026) (sem visto); https://travel.state.gov/en/international-travel/travel-advisories/barbados.html (passagem de volta); 10 dias: https://www.bahamas.com/entry-requirements (regra geral do certificado), lida em 24/12/2026
+
+### Troca 2 (leve): preço do bonde
+- Onde: Custos, primeiro parágrafo
+- pt, antigo: Em 2026, o passeio básico de bonde custa por volta de US$ 35 a 40 por adulto, comprado direto na caverna ou no site oficial; combinações com outras atrações e transporte saem por US$ 90 a 145. O passeio de aventura é vendido à parte e tem vagas limitadas.
+- pt, novo: Em dezembro de 2026, a operadora da caverna, a Chukka, anuncia o passeio de bonde a partir de US$ 69 por pessoa. Combinações com outras atrações custam mais, e o passeio de aventura, a pé e rastejando, sai a partir de US$ 124 e tem vagas limitadas.
+- en, antigo: In 2026 the basic tram tour costs around US$35 to 40 per adult, bought at the cave or on the official website; combinations with other attractions and transport cost US$90 to 145. The adventure tour is sold separately and has limited places.
+- en, novo: In December 2026, the cave’s operator, Chukka, lists the tram tour from US$69 per person. Combinations with other attractions cost more, and the adventure tour, on foot and crawling, starts at US$124 and has limited places.
+- es, antigo: En 2026, el recorrido básico en tranvía cuesta alrededor de US$ 35 a 40 por adulto, comprado en la cueva o en el sitio oficial; las combinaciones con otras atracciones y transporte cuestan de US$ 90 a 145. El recorrido de aventura se vende aparte y tiene plazas limitadas.
+- es, novo: En diciembre de 2026, la operadora de la cueva, Chukka, anuncia el recorrido en tranvía desde US$ 69 por persona. Las combinaciones con otras atracciones cuestan más, y el recorrido de aventura, a pie y arrastrándose, cuesta desde US$ 124 y tiene plazas limitadas.
+- fr, antigo: En 2026, la visite de base en petit train coûte environ 35 à 40 US$ par adulte, achetée à la grotte ou sur le site officiel ; les combinaisons avec d’autres attractions et le transport coûtent de 90 à 145 US$. La visite aventure est vendue à part et les places sont limitées.
+- fr, novo: En décembre 2026, l’exploitant de la grotte, Chukka, affiche la visite en petit train à partir de 69 US$ par personne. Les combinaisons avec d’autres attractions coûtent plus cher, et la visite aventure, à pied et en rampant, commence à 124 US$, avec des places limitées.
+- Fonte: https://chukka.com/barbados/harrisons-cave-eco-adventure-park (site da operadora; harrisonscave.com leva para lá; sem data), lida em 24/12/2026
+
+### Troca 3 (leve): avisos oficiais e telefones
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Na costa leste e na Animal Flower Cave, o Atlântico é forte. Só entre na água onde for permitido e na maré certa.
+- pt, novo: Avisos oficiais. Os EUA põem Barbados no nível 2 de 4, mais cautela (11 de dezembro de 2026), por causa de crimes. Antes era nível 1. O Reino Unido não cita área desaconselhada na página principal (atualizada em 23 de janeiro de 2026). Evite praias isoladas e ruas mal iluminadas à noite, e nunca nade sozinho. Polícia: 211. Bombeiros: 311. Ambulância: 511. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) On the east coast and at Animal Flower Cave, the Atlantic is strong. Only go in the water where allowed and at the right tide.
+- en, novo: Official advice. The US puts Barbados at level 2 of 4, increased caution (December 11, 2026), because of crime. It was level 1 before. The UK names no area to avoid on its main page (updated January 23, 2026). Avoid isolated beaches and poorly lit streets at night, and never swim alone. Police: 211. Fire: 311. Ambulance: 511. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) En la costa este y en la Animal Flower Cave, el Atlántico es fuerte. Entre al agua solo donde esté permitido y con la marea adecuada.
+- es, novo: Avisos oficiales. Estados Unidos pone a Barbados en el nivel 2 de 4, más precaución (11 de diciembre de 2026), por delitos. Antes era nivel 1. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 23 de enero de 2026). Evita playas aisladas y calles mal iluminadas de noche, y nunca nades solo. Policía: 211. Bomberos: 311. Ambulancia: 511. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Sur la côte est et à Animal Flower Cave, l’Atlantique est puissant. N’allez dans l’eau qu’aux endroits autorisés et à la bonne marée.
+- fr, novo: Avis officiels. Les États-Unis placent la Barbade au niveau 2 sur 4, prudence accrue (11 décembre 2026), à cause de la criminalité. C’était le niveau 1 avant. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 23 janvier 2026). Évitez les plages isolées et les rues mal éclairées la nuit, et ne nagez jamais seul. Police : 211. Pompiers : 311. Ambulance : 511. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/barbados.html (11/12/2026); https://www.gov.uk/foreign-travel-advice/barbados (23/01/2026); telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+**Conferido e certo:** passeio de bonde e passeio de aventura separados (chukka.com); Atlântico forte na costa leste: já no texto; capacete e chão molhado: já no texto.
+**Não confirmado:** horário das 8h45 às 15h45: a página da operadora não mostra; o texto manda confirmar os valores, vale somar "e o horário". Se a caverna abre em 25 de dezembro. O "antes era nível 1" vem da nota "o nível subiu para 2".
+**Parecido ou fraco:** não.
+
+---
+
 ## ichkeul-national-park (Tunísia)
 **Resultado:** TROCAR GRAVE: a visita sem autorização prévia é proibida desde outubro de 2025, e em março de 2026 mais gente era barrada do que admitida. O guia manda ir direto de carro.
 **Aviso:** EUA nível 2 (21/05/2026: terrorismo, crime e distúrbios), nível "não viajar" a menos de 16 km da Argélia e da Líbia e em montes do centro-oeste; Reino Unido (24/07/2026, válida em 24/12/2026): desaconselha partes de Jendouba, El Kef e Kasserine e o sul junto à Líbia. Região do guia: FORA, a mais de 80 km da Argélia (medida pelas coordenadas).
@@ -8575,6 +9170,52 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 **Conferido e certo:** fora das áreas desaconselhadas; sem visto até 90 dias para americanos e britânicos.
 **Não confirmado:** se a regra vale do mesmo jeito para estrangeiros e os e-mails da DGF e do CRDA: as notícias não dizem. Não achei nota que cancele a regra. Não reabri as fontes de área, aves e datas históricas. No verão, há parque vizinho fechado por risco de fogo (Zaghouan, maio a outubro de 2026); para Ichkeul, um visitante relatou o mesmo em 2023: vale perguntar.
 **Parecido ou fraco:** não achei cópia de outro guia. As frases antigas em espanhol usam «usted»; só as trocas acima estão em «tú». Vale acertar a página inteira.
+
+---
+
+## kaieteur-national-park (Guiana)
+**Resultado:** TROCAR GRAVE. Faltam o nível 3 dos EUA (repense a viagem), a regra clara da febre amarela e a disputa com a Venezuela, que reivindica a região da cachoeira.
+**Aviso:** EUA nível 3, repense a viagem (26/08/2026, crimes); Reino Unido: nenhuma área desaconselhada, mas avisa de tensão na fronteira com a Venezuela (30/12/2025). Região do guia: o nível 3 vale para o país inteiro.
+
+### Troca 1 (GRAVE): nível 3 dos EUA, Venezuela e socorro
+- Onde: Segurança, último item
+- pt, antigo: (acrescentar depois de) Antes de viajar, confira as regras de entrada na Guiana e os avisos oficiais de viagem do seu país.
+- pt, novo: Avisos oficiais. Os EUA põem a Guiana no nível 3 de 4, repense a viagem (26 de agosto de 2026), porque assassinatos e assaltos à mão armada são comuns, sobretudo à noite. O Reino Unido não cita área desaconselhada na página principal (atualizada em 30 de dezembro de 2025). Em Georgetown, não ande a pé à noite e combine o transporte com a agência. A Venezuela reivindica a parte da Guiana a oeste do rio Essequibo, onde fica Kaieteur. A Corte Internacional de Justiça deve decidir o caso, talvez no começo de 2027. O Reino Unido diz que a fronteira segue tensa: não vá para lá, e veja as notícias antes de comprar o voo. Polícia: 911. Bombeiros: 912. Ambulância: 913. Esses números podem não funcionar: anote o telefone da agência e tenha seguro com remoção aérea. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) Before you travel, check the entry rules for Guyana and your country’s official travel advice.
+- en, novo: Official advice. The US puts Guyana at level 3 of 4, reconsider travel (August 26, 2026), because murder and armed robbery are common, especially at night. The UK names no area to avoid on its main page (updated December 30, 2025). In Georgetown, do not walk around at night, and arrange transport with your agency. Venezuela claims the part of Guyana west of the Essequibo river, where Kaieteur is. The International Court of Justice is due to rule on the case, perhaps in early 2027. The UK says the border remains tense: do not go there, and check the news before you buy the flight. Police: 911. Fire: 912. Ambulance: 913. These numbers may not work: write down your agency’s phone number and have insurance with air evacuation. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) Antes de viajar, revise las reglas de entrada a Guyana y los avisos oficiales de viaje de su país.
+- es, novo: Avisos oficiales. Estados Unidos pone a Guyana en el nivel 3 de 4, reconsidera el viaje (26 de agosto de 2026), porque los asesinatos y los robos a mano armada son comunes, sobre todo de noche. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 30 de diciembre de 2025). En Georgetown, no camines de noche y acuerda el transporte con la agencia. Venezuela reclama la parte de Guyana al oeste del río Esequibo, donde está Kaieteur. La Corte Internacional de Justicia debe decidir el caso, quizá a comienzos de 2027. El Reino Unido dice que la frontera sigue tensa: no vayas allí, y mira las noticias antes de comprar el vuelo. Policía: 911. Bomberos: 912. Ambulancia: 913. Estos números pueden no funcionar: anota el teléfono de la agencia y lleva seguro con evacuación aérea. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Avant de partir, vérifiez les règles d’entrée au Guyana et les conseils officiels aux voyageurs de votre pays.
+- fr, novo: Avis officiels. Les États-Unis placent le Guyana au niveau 3 sur 4, reconsidérez le voyage (26 août 2026), car les meurtres et les vols à main armée sont fréquents, surtout la nuit. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 30 décembre 2025). À Georgetown, ne marchez pas la nuit et organisez le transport avec l’agence. Le Venezuela revendique la partie du Guyana à l’ouest du fleuve Essequibo, où se trouve Kaieteur. La Cour internationale de Justice doit trancher, peut-être début 2027. Le Royaume-Uni dit que la frontière reste tendue : n’y allez pas, et suivez l’actualité avant d’acheter le vol. Police : 911. Pompiers : 912. Ambulance : 913. Ces numéros peuvent ne pas marcher : notez le téléphone de l’agence et prenez une assurance avec évacuation aérienne. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/guyana.html (26/08/2026); https://www.gov.uk/foreign-travel-advice/guyana (30/12/2025); https://gov.uk/foreign-travel-advice/guyana/safety-and-security; https://jamaicaobserver.com/2026/12/11/guyana-restates-position-regarding-border-dispute-venezuela (11/12/2026); https://en.wikipedia.org/wiki/Potaro-Siparuni (região reivindicada; secundária); telefones: v1/emergencia/paises-2.json (os EUA indicam 912 também para ambulância), lida em 24/12/2026
+
+### Troca 2 (GRAVE): febre amarela e malária
+- Onde: Segurança, item da vacina
+- pt, antigo: A Guiana pede vacina contra a febre amarela em vários casos; pergunte ao seu médico e confira as regras de entrada.
+- pt, novo: Quem chega do Brasil, ou passou mais de 4 horas num aeroporto de lá, precisa do certificado internacional de vacina contra a febre amarela, a partir de 1 ano de idade. Tome a vacina pelo menos 10 dias antes. O passaporte deve valer pelo menos 6 meses depois da chegada. O interior tem malária: pergunte ao seu médico sobre o remédio preventivo. Confirme as regras com a companhia aérea antes de embarcar.
+- en, antigo: Guyana requires a yellow fever vaccination in several cases; ask your doctor and check the entry rules.
+- en, novo: If you arrive from Brazil, or spent more than 4 hours in an airport there, you need the international yellow fever vaccination certificate, from 1 year of age. Get the vaccine at least 10 days before. Your passport should be valid for at least 6 months after arrival. The interior has malaria: ask your doctor about preventive medicine. Check the rules with your airline before you board.
+- es, antigo: Guyana exige la vacuna contra la fiebre amarilla en varios casos; consulte a su médico y revise las reglas de entrada.
+- es, novo: Si llegas de Brasil, o pasaste más de 4 horas en un aeropuerto de ese país, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde 1 año de edad. Vacúnate al menos 10 días antes. El pasaporte debe valer al menos 6 meses después de la llegada. En el interior hay malaria: pregunta a tu médico por la medicina preventiva. Confirma las reglas con la aerolínea antes de embarcar.
+- fr, antigo: Le Guyana exige le vaccin contre la fièvre jaune dans plusieurs cas ; demandez à votre médecin et vérifiez les règles d’entrée.
+- fr, novo: Si vous arrivez du Brésil, ou si vous avez passé plus de 4 heures dans un aéroport de ce pays, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 1 an. Faites-vous vacciner au moins 10 jours avant. Le passeport doit être valable au moins 6 mois après l’arrivée. Il y a du paludisme dans l’intérieur : demandez à votre médecin un traitement préventif. Vérifiez les règles auprès de la compagnie aérienne avant d’embarquer.
+- Fonte: https://travelhealthpro.org.uk/country/99/guyana (sem data); https://gov.uk/foreign-travel-advice/guyana/entry-requirements; 10 dias: https://www.bahamas.com/entry-requirements (regra geral do certificado), lida em 24/12/2026
+
+### Troca 3 (leve): voo em avião pequeno
+- Onde: Segurança, item dos aviões
+- pt, antigo: (acrescentar depois de) Nos aviões pequenos há limite rígido de peso por passageiro e de bagagem.
+- pt, novo: Em abril de 2026, um avião de carga caiu depois de decolar de Mahdia, na mesma região, com chuva forte e pouca visibilidade, e o piloto morreu. Se o voo for adiado pelo tempo, aceite: não insista em voar.
+- en, antigo: (acrescentar depois de) Small planes have strict weight limits per passenger and for baggage.
+- en, novo: In April 2026, a cargo plane crashed after taking off from Mahdia, in the same region, in heavy rain and poor visibility, and the pilot died. If your flight is delayed by weather, accept it: do not push to fly.
+- es, antigo: (acrescentar depois de) En las avionetas hay un límite estricto de peso por pasajero y de equipaje.
+- es, novo: En abril de 2026, un avión de carga cayó después de despegar de Mahdia, en la misma región, con lluvia fuerte y poca visibilidad, y el piloto murió. Si el vuelo se retrasa por el tiempo, acéptalo: no insistas en volar.
+- fr, antigo: (acrescentar depois de) Les petits avions imposent une limite stricte de poids par passager et de bagages.
+- fr, novo: En avril 2026, un avion-cargo s’est écrasé après son décollage de Mahdia, dans la même région, sous une forte pluie et avec peu de visibilité, et le pilote est mort. Si le vol est retardé par la météo, acceptez-le : n’insistez pas pour voler.
+- Fonte: https://kaieteurnewsonline.com/2026/04/14/asl-pilot-found-dead-after-rescue-team-finally-reaches-crash-site/ (14/04/2026), lida em 24/12/2026
+
+**Conferido e certo:** borda sem grade: o texto já avisa duas vezes e manda ficar longe da beira e seguir o guia; pista a cerca de 15 minutos da queda (Wikipedia, Potaro-Siparuni); passaporte com 6 meses (gov.uk e travel.state.gov).
+**Não confirmado:** distância mínima da borda: em 2015 o governo proibiu chegar à beira da queda (stabroeknews.com, 23/11/2015), mas não achei a regra atual; o texto manda seguir o guia. Visto de brasileiro em fonte oficial: não confirmado, por isso não entrou. Preço e voos de hoje.
+**Parecido ou fraco:** não.
 
 ---
 
@@ -9438,6 +10079,40 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## nelsons-dockyard (Antígua e Barbuda)
+**Resultado:** TROCAR GRAVE. Falta dizer que quem chega do Brasil precisa do certificado de febre amarela.
+**Aviso:** EUA nível 1 (02/12/2026, precauções normais; furacões e crimes); Reino Unido: nenhuma área desaconselhada na página principal (13/03/2026). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): febre amarela, visto e passagem de volta
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) O Aeroporto Internacional V. C. Bird, perto de St. John’s, recebe voos diretos da América do Norte e do Reino Unido e é um centro de conexões para as ilhas vizinhas.
+- pt, novo: Quem chega do Brasil, ou passou mais de 12 horas num aeroporto de lá, precisa do certificado internacional de vacina contra a febre amarela, a partir de 1 ano de idade. Tome a vacina pelo menos 10 dias antes. Brasileiros não precisam de visto para visita curta. O passaporte deve valer pelo menos 6 meses depois da chegada. Leve a passagem de volta: ela é exigida. Confirme as regras com a companhia aérea antes de embarcar.
+- en, antigo: (acrescentar depois de) V. C. Bird International Airport, near St. John’s, has direct flights from North America and the United Kingdom and is a hub for neighbouring islands.
+- en, novo: If you arrive from Brazil, or spent more than 12 hours in an airport there, you need the international yellow fever vaccination certificate, from 1 year of age. Get the vaccine at least 10 days before. Brazilians do not need a visa for a short visit. Your passport should be valid for at least 6 months after arrival. Carry a return ticket: it is required. Check the rules with your airline before you board.
+- es, antigo: (acrescentar depois de) El Aeropuerto Internacional V. C. Bird, cerca de St. John’s, recibe vuelos directos desde Norteamérica y el Reino Unido y es un centro de conexiones para las islas vecinas.
+- es, novo: Si llegas de Brasil, o pasaste más de 12 horas en un aeropuerto de ese país, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde 1 año de edad. Vacúnate al menos 10 días antes. Los brasileños no necesitan visado para una visita corta. El pasaporte debe valer al menos 6 meses después de la llegada. Lleva el billete de vuelta: es obligatorio. Confirma las reglas con la aerolínea antes de embarcar.
+- fr, antigo: (acrescentar depois de) L’aéroport international V. C. Bird, près de St. John’s, reçoit des vols directs d’Amérique du Nord et du Royaume-Uni et sert de plaque tournante pour les îles voisines.
+- fr, novo: Si vous arrivez du Brésil, ou si vous avez passé plus de 12 heures dans un aéroport de ce pays, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 1 an. Faites-vous vacciner au moins 10 jours avant. Les Brésiliens n’ont pas besoin de visa pour un court séjour. Le passeport doit être valable au moins 6 mois après l’arrivée. Ayez un billet de retour : il est exigé. Vérifiez les règles auprès de la compagnie aérienne avant d’embarquer.
+- Fonte: https://travelhealthpro.org.uk/countries/antigua-and-barbuda (sem data); https://gov.uk/foreign-travel-advice/antigua-and-barbuda/entry-requirements; https://entrybrief.com/br-passport/ag/ (guia comercial, 2026) (sem visto); 10 dias: https://www.bahamas.com/entry-requirements (regra geral do certificado), lida em 24/12/2026
+
+### Troca 2 (leve): avisos oficiais
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) A travessia até Barbuda pode ser agitada com vento forte. Quem enjoa deve tomar precauções ou ir de avião.
+- pt, novo: Avisos oficiais. Os EUA põem Antígua e Barbuda no nível 1 de 4, precauções normais (2 de dezembro de 2026), e lembram a temporada de furacões. O Reino Unido não cita área desaconselhada na página principal (atualizada em 13 de março de 2026). O atendimento médico é limitado: tenha seguro com remoção aérea. Emergência: 911 ou 999. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) The crossing to Barbuda can be rough in strong wind. Anyone prone to seasickness should take precautions or fly.
+- en, novo: Official advice. The US puts Antigua and Barbuda at level 1 of 4, normal precautions (December 2, 2026), and points to the hurricane season. The UK names no area to avoid on its main page (updated March 13, 2026). Medical care is limited: have insurance with air evacuation. Emergency: 911 or 999. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) La travesía a Barbuda puede ser movida con viento fuerte. Quien se marea debe tomar precauciones o ir en avión.
+- es, novo: Avisos oficiales. Estados Unidos pone a Antigua y Barbuda en el nivel 1 de 4, precauciones normales (2 de diciembre de 2026), y recuerda la temporada de huracanes. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 13 de marzo de 2026). La atención médica es limitada: lleva seguro con evacuación aérea. Emergencias: 911 o 999. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) La traversée vers Barbuda peut être agitée par vent fort. Les personnes sujettes au mal de mer doivent prendre leurs précautions ou prendre l’avion.
+- fr, novo: Avis officiels. Les États-Unis placent Antigua-et-Barbuda au niveau 1 sur 4, précautions normales (2 décembre 2026), et rappellent la saison des ouragans. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 13 mars 2026). Les soins sont limités : prenez une assurance avec évacuation aérienne. Urgences : 911 ou 999. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/antigua-and-barbuda.html (02/12/2026); https://www.gov.uk/foreign-travel-advice/antigua-and-barbuda (13/03/2026); telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+**Conferido e certo:** temporada de furacões de junho a novembro (travel.state.gov); ferry entre as ilhas em operação, com saída nova de manhã cedo (antiguanewsroom.com, só o título); ficar atrás das muretas em Shirley Heights: já no texto.
+**Não confirmado:** preço de US$ 15 do passe em 2026 e horários: não achei página oficial aberta; o texto já manda confirmar.
+**Parecido ou fraco:** não.
+
+---
+
 ## new-caledonia (Nova Caledônia, França)
 **Resultado:** TROCAR GRAVE. Não diz que a vacina de febre amarela é obrigatória para quem chega do Brasil. Também não cita a crise de 2024, as proibições de banho por tubarão em 2026 nem a espera entre mergulho e voo.
 **Aviso:** EUA nível 2 (21/05/2026: crime; o motivo "distúrbios" saiu nessa data); Reino Unido não cita área desaconselhada (10/12/2025, ainda atual em 09/12/2026); Canadá pede grande cautela por tensão política (15/10/2026). Região do guia: o arquipélago todo está no nível 2.
@@ -9732,6 +10407,52 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 ---
 
+## panama-canal (Panamá)
+**Resultado:** TROCAR GRAVE. Falta falar do certificado de febre amarela para quem chega do Brasil e das áreas que os EUA desaconselham.
+**Aviso:** EUA nível 2 (19/08/2026, crimes), com "não viaje" para o Golfo dos Mosquitos e parte do Darién; Reino Unido: nenhuma área citada na página principal (16/12/2026). Região do guia: o canal fica fora das áreas desaconselhadas.
+
+### Troca 1 (GRAVE): febre amarela, visto e entrada
+- Onde: Como chegar, De avião
+- pt, antigo: (acrescentar depois de) O Aeroporto Internacional de Tocumen, na Cidade do Panamá, é um dos maiores centros de conexão da América Latina, com voos diretos do Brasil e de muitas capitais.
+- pt, novo: Leve o certificado internacional de vacina contra a febre amarela, com a dose tomada pelo menos 10 dias antes. As fontes não concordam: o governo britânico e a lista sanitária internacional dizem que ele é exigido de quem chega de país com risco, como o Brasil, a partir de 1 ano de idade; o site oficial de turismo do Panamá diz que a vacina deixou de ser obrigatória, mas pede que quem vem do Brasil leve o cartão. Sem ele, você pode ser barrado. Brasileiros não precisam de visto para visita curta. Tenha passaporte válido por mais 6 meses, passagem de saída e como provar que tem dinheiro para a viagem. Confirme as regras com a companhia aérea antes de embarcar.
+- en, antigo: (acrescentar depois de) Tocumen International Airport, in Panama City, is one of the biggest connection hubs in Latin America, with direct flights from Brazil and many capitals.
+- en, novo: Carry the international yellow fever vaccination certificate, with the dose given at least 10 days before. Sources disagree: the UK government and the international health list say it is required from 1 year of age if you arrive from a country with risk, such as Brazil; Panama’s official tourism site says the vaccine is no longer mandatory, but asks people coming from Brazil to carry the card. Without it you may be refused entry. Brazilians do not need a visa for a short visit. Have a passport valid for 6 more months, an onward ticket and proof of funds for the trip. Check the rules with your airline before you board.
+- es, antigo: (acrescentar depois de) El Aeropuerto Internacional de Tocumen, en la Ciudad de Panamá, es uno de los mayores centros de conexión de América Latina, con vuelos directos desde Brasil y muchas capitales.
+- es, novo: Lleva el certificado internacional de vacunación contra la fiebre amarilla, con la dosis puesta al menos 10 días antes. Las fuentes no coinciden: el gobierno británico y la lista sanitaria internacional dicen que se exige desde 1 año de edad a quien llega de un país con riesgo, como Brasil; el sitio oficial de turismo de Panamá dice que la vacuna ya no es obligatoria, pero pide que quien viene de Brasil lleve el carné. Sin él, pueden negarte la entrada. Los brasileños no necesitan visado para una visita corta. Lleva pasaporte válido por 6 meses más, billete de salida y cómo demostrar que tienes dinero para el viaje. Confirma las reglas con la aerolínea antes de embarcar.
+- fr, antigo: (acrescentar depois de) L’aéroport international de Tocumen, à Panama, est l’un des plus grands hubs de correspondance d’Amérique latine, avec des vols directs depuis le Brésil et de nombreuses capitales.
+- fr, novo: Emportez le certificat international de vaccination contre la fièvre jaune, avec une dose reçue au moins 10 jours avant. Les sources divergent : le gouvernement britannique et la liste sanitaire internationale disent qu’il est exigé dès l’âge de 1 an si vous arrivez d’un pays à risque, comme le Brésil ; le site officiel du tourisme du Panama dit que le vaccin n’est plus obligatoire, mais demande aux personnes venant du Brésil d’avoir le carnet. Sans lui, l’entrée peut vous être refusée. Les Brésiliens n’ont pas besoin de visa pour un court séjour. Ayez un passeport valable encore 6 mois, un billet de sortie et une preuve de ressources pour le voyage. Vérifiez les règles auprès de la compagnie aérienne avant d’embarquer.
+- Fonte: https://travelhealthpro.org.uk/country/174/panama (sem data); https://gov.uk/foreign-travel-advice/panama/entry-requirements; https://www.tourismpanama.com/plan-your-vacation/travel-requirements (sem data); https://travel.state.gov/en/international-travel/travel-advisories/panama.html (19/08/2026); https://entrybrief.com/br-passport/pa/ (guia comercial, 2026; sem visto até 90 dias), lida em 24/12/2026
+
+### Troca 2 (leve): avisos oficiais e malária
+- Onde: Dicas de segurança, Seguro (ou item novo no fim)
+- pt, antigo: (acrescentar depois de) Viaje com seguro saúde. Os hospitais bons ficam na Cidade do Panamá.
+- pt, novo: Avisos oficiais. Os EUA põem o Panamá no nível 2 de 4, mais cautela (19 de agosto de 2026), por causa de crimes. O Reino Unido não cita área desaconselhada na página principal (atualizada em 16 de dezembro de 2026). Os EUA dizem para não ir ao Golfo dos Mosquitos, na costa norte, e a partes do Darién, perto da Colômbia. O canal fica fora dessas áreas. Protestos podem fechar estradas. Há um alerta nacional de malária desde 16 de novembro, com casos no distrito de Ancón, junto ao canal: use repelente e procure um médico se tiver febre. Emergência: 911. Polícia: 104. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) Travel with health insurance. The good hospitals are in Panama City.
+- en, novo: Official advice. The US puts Panama at level 2 of 4, increased caution (August 19, 2026), because of crime. The UK names no area to avoid on its main page (updated December 16, 2026). The US says not to go to the Mosquito Gulf, on the north coast, or to parts of Darién, near Colombia. The canal is outside those areas. Protests can close roads. A national malaria alert has been in place since November 16, with cases in Ancón district, next to the canal: use repellent and see a doctor if you get a fever. Emergency: 911. Police: 104. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) Viaja con seguro de salud. Los buenos hospitales están en la Ciudad de Panamá.
+- es, novo: Avisos oficiales. Estados Unidos pone a Panamá en el nivel 2 de 4, más precaución (19 de agosto de 2026), por delitos. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 16 de diciembre de 2026). Estados Unidos dice que no vayas al Golfo de los Mosquitos, en la costa norte, ni a partes del Darién, cerca de Colombia. El canal queda fuera de esas zonas. Las protestas pueden cerrar carreteras. Hay una alerta nacional de malaria desde el 16 de noviembre, con casos en el distrito de Ancón, junto al canal: usa repelente y ve al médico si tienes fiebre. Emergencias: 911. Policía: 104. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Voyagez avec une assurance santé. Les bons hôpitaux se trouvent à Panama.
+- fr, novo: Avis officiels. Les États-Unis placent le Panama au niveau 2 sur 4, prudence accrue (19 août 2026), à cause de la criminalité. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 16 décembre 2026). Les États-Unis demandent de ne pas aller dans le golfe des Moustiques, sur la côte nord, ni dans certaines parties du Darién, près de la Colombie. Le canal est hors de ces zones. Des manifestations peuvent bloquer les routes. Une alerte nationale au paludisme est en cours depuis le 16 novembre, avec des cas dans le district d’Ancón, à côté du canal : mettez du répulsif et consultez un médecin en cas de fièvre. Urgences : 911. Police : 104. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/panama.html (19/08/2026); https://www.gov.uk/foreign-travel-advice/panama (16/12/2026); https://travelhealthpro.org.uk/country/174/panama (sem data) (malária); telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+### Troca 3 (leve): preço, horário e obras em Miraflores
+- Onde: Custos e regras, Miraflores
+- pt, antigo: centro de visitantes com entrada paga
+- pt, novo: centro de visitantes das 8h às 18h; US$ 17,22 por adulto e US$ 7,22 de 6 a 12 anos; em obras até o fim de 2026, com fila maior perto das 8h e das 14h; confirme antes de ir
+- en, antigo: visitor centre with paid entry
+- en, novo: visitor centre open 8am to 6pm; US$17.22 per adult and US$7.22 for ages 6 to 12; building works until the end of 2026, with longer queues around 8am and 2pm; check before you go
+- es, antigo: centro de visitantes con entrada paga
+- es, novo: centro de visitantes de 8 a 18 h; US$ 17,22 por adulto y US$ 7,22 de 6 a 12 años; en obras hasta fines de 2026, con más fila hacia las 8 y las 14 h; confírmalo antes de ir
+- fr, antigo: centre des visiteurs à entrée payante
+- fr, novo: centre des visiteurs ouvert de 8 h à 18 h ; 17,22 US$ par adulte et 7,22 US$ de 6 à 12 ans ; travaux jusqu’à fin 2026, avec plus d’attente vers 8 h et 14 h ; vérifiez avant de partir
+- Fonte: https://visitcanaldepanama.com/en/miraflores-visitor-center (sem data); https://pancanal.com/canal-de-panama-avanza-con-modernizacion-del-centro-de-visitantes-de-miraflores-para-mejorar-experiencia-turistica/ (31/12/2025), lida em 24/12/2026
+
+**Conferido e certo:** Colón de táxi ou com guia, sem andar a pé à noite (já no texto; os EUA também avisam do risco de dirigir à noite na estrada velha); hospitais bons na capital e poucas ambulâncias fora dela (travel.state.gov); vacina de febre amarela não recomendada só para a capital e o canal (travelhealthpro.org.uk).
+**Não confirmado:** se o trem de passageiros Panamá–Colón circula hoje: só achei a Wikipedia, com horário de 2018. O roteiro de 2 dias depende dele; vale somar "confirme com a ferrovia". Toque de recolher: em maio de 2026 havia em San Miguelito e David, segundo a Prensa Latina; não achei nada atual sobre Colón, por isso não entrou.
+**Parecido ou fraco:** não.
+
+---
+
 ## pico-do-fogo (Cabo Verde)
 **Resultado:** TROCAR GRAVE. Não diz que quem chega do Brasil precisa do certificado de febre amarela: sem ele, o leitor pode ser barrado na entrada.
 **Aviso:** EUA nível 1 (18/12/2025; crime na Praia; vulcão ativo no Fogo); Reino Unido não lista área desaconselhada (28/07/2026, válida em 20/12/2026). Região do guia: fora.
@@ -9894,6 +10615,40 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 **Conferido e certo:** taxa de turismo de IDR 1.000.000 (rajaampatbiodiversity.com, revista em 17/09/2026); cartão do parque de IDR 700.000 na tabela oficial, com aumento não confirmado, como o guia já diz (kkprajaampat.com); 24 h sem mergulhar antes do voo (acima das 18 h da DAN).
 **Não confirmado:** fechamento de Wayag hoje, por fonte oficial: o aviso do governo local de junho de 2025 (infopublik.id) não abriu, e a checagem mais nova é de julho de 2026, de operadoras; por isso o texto manda confirmar no escritório de turismo. As operadoras divergem no início do bloqueio (junho ou fim de julho de 2025). Neptune inclui Aljui no bloqueio. Câmara hiperbárica em Waisai ou Sorong: não achei prova de que funcione; o texto atual, prudente, pode ficar.
+**Parecido ou fraco:** não.
+
+---
+
+## saint-barthelemy (Saint-Barthélemy, França)
+**Resultado:** TROCAR GRAVE. Falta a febre amarela exigida de quem chega do Brasil, na ilha e em Sint Maarten, por onde quase todos passam.
+**Aviso:** EUA nível 1 (20/08/2026, precauções normais; furacões); Reino Unido: nenhuma área desaconselhada na página principal (10/12/2025). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): febre amarela, passaporte e conexão
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) Não há voos de longa distância para a ilha. Chega-se por Saint-Martin/Sint Maarten ou pela Guadalupe.
+- pt, novo: Quem chega do Brasil, ou passou mais de 12 horas num aeroporto de lá, precisa do certificado internacional de vacina contra a febre amarela, a partir de 1 ano de idade. Tome a vacina pelo menos 10 dias antes. Sint Maarten pede o mesmo a partir dos 9 meses de idade. Se o voo chega por Sint Maarten, preencha antes o formulário de entrada grátis em entry.sx. O passaporte deve valer pelo menos 3 meses depois da saída da ilha; Sint Maarten pede 6 meses. Confirme também a regra de visto do seu passaporte. Confirme as regras com a companhia aérea antes de embarcar.
+- en, antigo: (acrescentar depois de) There are no long-haul flights to the island. You arrive through Saint-Martin/Sint Maarten or Guadeloupe.
+- en, novo: If you arrive from Brazil, or spent more than 12 hours in an airport there, you need the international yellow fever vaccination certificate, from 1 year of age. Get the vaccine at least 10 days before. Sint Maarten asks for the same from 9 months of age. If you fly in through Sint Maarten, first fill in the free entry form at entry.sx. Your passport should be valid for at least 3 months after you leave the island; Sint Maarten asks for 6 months. Also check the visa rule for your passport. Check the rules with your airline before you board.
+- es, antigo: (acrescentar depois de) No hay vuelos de larga distancia a la isla. Se llega por Saint-Martin/Sint Maarten o por Guadalupe.
+- es, novo: Si llegas de Brasil, o pasaste más de 12 horas en un aeropuerto de ese país, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde 1 año de edad. Vacúnate al menos 10 días antes. Sint Maarten pide lo mismo desde los 9 meses de edad. Si vuelas por Sint Maarten, rellena antes el formulario de entrada gratuito en entry.sx. El pasaporte debe valer al menos 3 meses después de salir de la isla; Sint Maarten pide 6 meses. Confirma también la regla de visado de tu pasaporte. Confirma las reglas con la aerolínea antes de embarcar.
+- fr, antigo: (acrescentar depois de) Il n’y a pas de vol long-courrier vers l’île. On arrive par Saint-Martin/Sint Maarten ou par la Guadeloupe.
+- fr, novo: Si vous arrivez du Brésil, ou si vous avez passé plus de 12 heures dans un aéroport de ce pays, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 1 an. Faites-vous vacciner au moins 10 jours avant. Sint Maarten demande la même chose dès l’âge de 9 mois. Si vous passez par Sint Maarten, remplissez avant le formulaire d’entrée gratuit sur entry.sx. Le passeport doit être valable au moins 3 mois après le départ de l’île ; Sint Maarten demande 6 mois. Vérifiez aussi la règle de visa pour votre passeport. Vérifiez les règles auprès de la compagnie aérienne avant d’embarquer.
+- Fonte: https://travelhealthpro.org.uk/country/205/st-barthlemy (sem data); https://www.gov.uk/foreign-travel-advice/st-martin-and-st-barthelemy/entry-requirements; https://travelhealthpro.org.uk/country/44/bonaire-caribbean-islands-netherlands (Sint Maarten, sem data); entry.sx: conferido na releitura de sint-maarten; 10 dias: https://www.bahamas.com/entry-requirements (regra geral do certificado), lida em 24/12/2026
+
+### Troca 2 (leve): avisos oficiais, hospital e mergulho
+- Onde: Segurança, último item
+- pt, antigo: (acrescentar depois de) Antes de viajar, confira as regras de entrada para Saint-Barthélemy e os avisos oficiais de viagem do seu país.
+- pt, novo: Avisos oficiais. Os EUA põem Saint-Barthélemy no nível 1 de 4, precauções normais (20 de agosto de 2026), e lembram a temporada de furacões. O Reino Unido não cita área desaconselhada na página principal (atualizada em 10 de dezembro de 2025). A ilha tem um só hospital, com 20 leitos e atendimento básico: tenha seguro com remoção aérea. Se mergulhar, pergunte à operadora onde fica a câmara hiperbárica. Espere pelo menos 18 horas depois do último mergulho antes de voar (DAN). Emergência: 112. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) Before you travel, check the entry rules for Saint-Barthélemy and your country’s official travel advice.
+- en, novo: Official advice. The US puts Saint Barthélemy at level 1 of 4, normal precautions (August 20, 2026), and points to the hurricane season. The UK names no area to avoid on its main page (updated December 10, 2025). The island has only one hospital, with 20 beds and basic care: have insurance with air evacuation. If you dive, ask your operator where the hyperbaric chamber is. Wait at least 18 hours after your last dive before flying (DAN). Emergency: 112. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) Antes de viajar, revise las reglas de entrada a Saint-Barthélemy y los avisos oficiales de viaje de su país.
+- es, novo: Avisos oficiales. Estados Unidos pone a San Bartolomé en el nivel 1 de 4, precauciones normales (20 de agosto de 2026), y recuerda la temporada de huracanes. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 10 de diciembre de 2025). La isla tiene un solo hospital, con 20 camas y atención básica: lleva seguro con evacuación aérea. Si buceas, pregunta a la operadora dónde está la cámara hiperbárica. Espera al menos 18 horas después de la última inmersión antes de volar (DAN). Emergencias: 112. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Avant de partir, vérifiez les règles d’entrée à Saint-Barthélemy et les conseils officiels aux voyageurs de votre pays.
+- fr, novo: Avis officiels. Les États-Unis placent Saint-Barthélemy au niveau 1 sur 4, précautions normales (20 août 2026), et rappellent la saison des ouragans. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 10 décembre 2025). L’île n’a qu’un hôpital, de 20 lits, avec des soins de base : prenez une assurance avec évacuation aérienne. Si vous plongez, demandez à votre club où se trouve le caisson hyperbare. Attendez au moins 18 heures après la dernière plongée avant de prendre l’avion (DAN). Urgences : 112. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/saint-barthelemy.html (20/08/2026); https://www.gov.uk/foreign-travel-advice/st-martin-and-st-barthelemy (10/12/2025); https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/ (sem data); telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+**Conferido e certo:** furacões de junho a novembro (travel.state.gov); acesso por Sint Maarten, Saint-Martin e Guadalupe; proibição de pesca e âncora fora das boias: já no texto.
+**Não confirmado:** visto de brasileiro para os territórios franceses do Caribe: não achei a lista oficial aberta; o texto manda confirmar. Câmara hiperbárica mais próxima.
 **Parecido ou fraco:** não.
 
 ---
@@ -10293,6 +11048,86 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 - Se as visitas aos chimpanzés estão abertas hoje: não confirmei com o OIPR. O texto já manda confirmar.
 - Voo para Man e San-Pédro: não conferido.
 - Se há entrada do parque pelo leste, fora dos 20 km: não confirmado.
+
+---
+
+## tintamarre (Saint-Martin, França)
+**Resultado:** TROCAR GRAVE. Falta a febre amarela exigida de quem chega do Brasil nos dois lados da ilha. A ilhota não tem moradores, e o guia não fala de socorro nem de mar.
+**Aviso:** EUA nível 1 (14/08/2026, precauções normais; furacões); Reino Unido: nenhuma área desaconselhada na página principal (10/12/2025). Região do guia: fora de área desaconselhada.
+
+### Troca 1 (GRAVE): febre amarela e formulário de Sint Maarten
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) O aeroporto principal é o Princess Juliana (SXM), no lado neerlandês. No lado francês, o aeroporto de Grand Case recebe aviões pequenos.
+- pt, novo: Quem chega do Brasil precisa do certificado internacional de vacina contra a febre amarela, a partir dos 9 meses de idade. Tome a vacina pelo menos 10 dias antes. O lado francês pede a partir de 1 ano. Se o voo chega por Sint Maarten, preencha antes o formulário de entrada grátis em entry.sx. O passaporte deve valer pelo menos 6 meses depois da chegada. Confirme também a regra de visto do seu passaporte. Confirme as regras com a companhia aérea antes de embarcar.
+- en, antigo: (acrescentar depois de) The main airport is Princess Juliana (SXM), on the Dutch side. On the French side, Grand Case airport serves small aircraft.
+- en, novo: If you arrive from Brazil, you need the international yellow fever vaccination certificate, from 9 months of age. Get the vaccine at least 10 days before. The French side asks for it from 1 year of age. If you fly in through Sint Maarten, first fill in the free entry form at entry.sx. Your passport should be valid for at least 6 months after arrival. Also check the visa rule for your passport. Check the rules with your airline before you board.
+- es, antigo: (acrescentar depois de) El aeropuerto principal es Princess Juliana (SXM), del lado neerlandés. Del lado francés, el aeropuerto de Grand Case recibe aviones pequeños.
+- es, novo: Si llegas de Brasil, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde los 9 meses de edad. Vacúnate al menos 10 días antes. El lado francés lo pide desde 1 año. Si vuelas por Sint Maarten, rellena antes el formulario de entrada gratuito en entry.sx. El pasaporte debe valer al menos 6 meses después de la llegada. Confirma también la regla de visado de tu pasaporte. Confirma las reglas con la aerolínea antes de embarcar.
+- fr, antigo: (acrescentar depois de) L’aéroport principal est Princess Juliana (SXM), côté néerlandais. Côté français, l’aéroport de Grand Case accueille de petits avions.
+- fr, novo: Si vous arrivez du Brésil, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 9 mois. Faites-vous vacciner au moins 10 jours avant. Le côté français le demande dès 1 an. Si vous passez par Sint Maarten, remplissez avant le formulaire d’entrée gratuit sur entry.sx. Le passeport doit être valable au moins 6 mois après l’arrivée. Vérifiez aussi la règle de visa pour votre passeport. Vérifiez les règles auprès de la compagnie aérienne avant d’embarquer.
+- Fonte: https://travelhealthpro.org.uk/country/44/bonaire-caribbean-islands-netherlands (Sint Maarten, sem data); entry.sx: conferido na releitura de sint-maarten; https://travelhealthpro.org.uk/country/209/st-martin (sem data); https://www.gov.uk/foreign-travel-advice/st-martin-and-st-barthelemy/entry-requirements (lado francês: 3 meses de passaporte); 10 dias: https://www.bahamas.com/entry-requirements (regra geral do certificado), lida em 24/12/2026
+
+### Troca 2 (leve): mar e socorro
+- Onde: Como chegar, De barco
+- pt, antigo: (acrescentar depois de) Só se chega de barco: próprio, alugado ou em passeio com empresa autorizada pela reserva.
+- pt, novo: Não há moradores na ilha, então o socorro vem de São Martinho. Use colete na travessia, não saia com mar agitado e combine com o barco a hora da volta. No snorkel, vá acompanhado e pergunte sobre a corrente. O oceano aberto bate nas falésias: fique longe da beira.
+- en, antigo: (acrescentar depois de) You can only get there by boat: your own, a rental, or a trip with a company authorised by the reserve.
+- en, novo: Nobody lives on the island, so help has to come from Saint Martin. Wear a life jacket on the crossing, do not go out in rough seas and agree on the return time with the boat. Snorkel with someone else and ask about the current. The open ocean hits the cliffs: stay away from the edge.
+- es, antigo: (acrescentar depois de) Solo se llega en barco: propio, alquilado o en excursión con una empresa autorizada por la reserva.
+- es, novo: En la isla no vive nadie, así que la ayuda viene de San Martín. Usa chaleco en la travesía, no salgas con mar agitado y acuerda con el barco la hora de vuelta. Haz esnórquel acompañado y pregunta por la corriente. El océano abierto golpea los acantilados: quédate lejos del borde.
+- fr, antigo: (acrescentar depois de) On n’y va qu’en bateau : le sien, une location ou une sortie avec une société autorisée par la réserve.
+- fr, novo: Personne n’habite sur l’île, donc les secours viennent de Saint-Martin. Portez un gilet pendant la traversée, ne sortez pas par mer agitée et fixez l’heure du retour avec le bateau. Faites du snorkeling à plusieurs et renseignez-vous sur le courant. L’océan bat les falaises : restez loin du bord.
+- Fonte: https://reservenaturelle-saint-martin.com/sites/default/files/fiches-pdf/site-tintamare.pdf (ilha sem moradores, falésias; sem data). O resto é precaução geral de mar, sem fonte própria, lida em 24/12/2026
+
+### Troca 3 (leve): avisos oficiais
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Não perturbe aves e ninhos: a viuvinha-parda abandona o ninho se for incomodada. Não deixe lixo.
+- pt, novo: Avisos oficiais. Os EUA põem Saint-Martin, o lado francês, no nível 1 de 4, precauções normais (14 de agosto de 2026), e lembram a temporada de furacões. O Reino Unido não cita área desaconselhada na página principal (atualizada em 10 de dezembro de 2025). O atendimento médico é limitado: tenha seguro com remoção aérea. Emergência no lado francês: 112. No lado neerlandês os números são outros: polícia 911, ambulância 912, resgate no mar 913. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) Do not disturb birds or nests: brown noddies abandon their nests if disturbed. Leave no litter.
+- en, novo: Official advice. The US puts French Saint Martin at level 1 of 4, normal precautions (August 14, 2026), and points to the hurricane season. The UK names no area to avoid on its main page (updated December 10, 2025). Medical care is limited: have insurance with air evacuation. Emergency on the French side: 112. On the Dutch side the numbers are different: police 911, ambulance 912, rescue at sea 913. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) No moleste a las aves ni sus nidos: la tiñosa abandona el nido si la molestan. No deje basura.
+- es, novo: Avisos oficiales. Estados Unidos pone a Saint-Martin, el lado francés, en el nivel 1 de 4, precauciones normales (14 de agosto de 2026), y recuerda la temporada de huracanes. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 10 de diciembre de 2025). La atención médica es limitada: lleva seguro con evacuación aérea. Emergencias en el lado francés: 112. En el lado neerlandés los números son otros: policía 911, ambulancia 912, rescate en el mar 913. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Ne dérangez pas les oiseaux ni les nids : le noddi brun abandonne son nid s’il est dérangé. Ne laissez aucun déchet.
+- fr, novo: Avis officiels. Les États-Unis placent Saint-Martin, côté français, au niveau 1 sur 4, précautions normales (14 août 2026), et rappellent la saison des ouragans. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 10 décembre 2025). Les soins sont limités : prenez une assurance avec évacuation aérienne. Urgences côté français : 112. Côté néerlandais, les numéros sont différents : police 911, ambulance 912, secours en mer 913. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/french-saint-martin.html (14/08/2026); https://www.gov.uk/foreign-travel-advice/st-martin-and-st-barthelemy (10/12/2025); telefones: v1/emergencia/paises-2.json e releitura de sint-maarten, lida em 24/12/2026
+
+**Conferido e certo:** 17 boias amarelas, até 15 m ou 15 t; barcos com menos de 10 m podem ancorar só na areia; baía North Curve proibida; andar ao menos de chinelo por causa das carcaças de avião; snorkel perto da ponta norte (ficha da reserva).
+**Não confirmado:** corrente e ondas em Tintamarre: a ficha da reserva não fala; visto de brasileiro no lado francês; valor atual da taxa por passageiro.
+**Parecido ou fraco:** não. É do mesmo país que saint-barthelemy e da mesma ilha que sint-maarten, mas o conteúdo é outro.
+
+---
+
+## tortuguero-national-park (Costa Rica)
+**Resultado:** TROCAR GRAVE. Falta dizer que quem chega do Brasil precisa do certificado de febre amarela. Os alertas de mar, crocodilo e praia à noite estão certos.
+**Aviso:** EUA nível 2 (02/04/2026, crimes); Reino Unido: nenhuma área desaconselhada na página principal (19/05/2026). Região do guia: fora de área com nível maior.
+
+### Troca 1 (GRAVE): febre amarela para quem chega do Brasil
+- Onde: Como chegar, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) O caminho clássico sai de San José de ônibus ou carro até Cariari, passando por Guápiles, e segue até o embarcadouro de La Pavona, no rio La Suerte. Dali, barcos públicos levam até a vila em cerca de 1h15 a 1h30, algumas vezes por dia; quem vai de carro deixa o veículo num estacionamento em La Pavona. Do sul, lanchas saem de Moín, perto de Limón, numa viagem de 3 a 4 horas pelos canais. Pequenos aviões ligam San José à pista de Tortuguero em cerca de meia hora.
+- pt, novo: Quem chega do Brasil precisa do certificado internacional de vacina contra a febre amarela, a partir dos 9 meses de idade. Tome a vacina pelo menos 10 dias antes. Brasileiros não precisam de visto para visita curta. O passaporte deve valer por toda a viagem, e podem pedir a passagem de volta. Confirme as regras com a companhia aérea antes de embarcar.
+- en, antigo: (acrescentar depois de) The classic route leaves San José by bus or car for Cariari, via Guápiles, and continues to the La Pavona dock on the La Suerte river. From there, public boats reach the village in about 1 hour 15 minutes to 1 hour 30 minutes, a few times a day; drivers leave their car in a car park at La Pavona. From the south, boats leave from Moín, near Limón, on a 3- to 4-hour trip through the canals. Small planes link San José with the Tortuguero airstrip in about half an hour.
+- en, novo: If you arrive from Brazil, you need the international yellow fever vaccination certificate, from 9 months of age. Get the vaccine at least 10 days before. Brazilians do not need a visa for a short visit. Your passport must be valid for the whole trip, and you may be asked for a return ticket. Check the rules with your airline before you board.
+- es, antigo: (acrescentar depois de) La ruta clásica sale de San José en bus o carro hasta Cariari, pasando por Guápiles, y sigue hasta el embarcadero de La Pavona, en el río La Suerte. De allí, botes públicos llegan al pueblo en 1 h 15 a 1 h 30, varias veces al día; quien va en carro lo deja en un parqueo de La Pavona. Desde el sur, lanchas salen de Moín, cerca de Limón, en un viaje de 3 a 4 horas por los canales. Avionetas unen San José con la pista de Tortuguero en una media hora.
+- es, novo: Si llegas de Brasil, necesitas el certificado internacional de vacunación contra la fiebre amarilla, desde los 9 meses de edad. Vacúnate al menos 10 días antes. Los brasileños no necesitan visado para una visita corta. El pasaporte debe valer durante todo el viaje, y pueden pedirte el billete de vuelta. Confirma las reglas con la aerolínea antes de embarcar.
+- fr, antigo: (acrescentar depois de) L’itinéraire classique part de San José en bus ou en voiture vers Cariari, par Guápiles, puis jusqu’à l’embarcadère de La Pavona, sur le río La Suerte. De là, des bateaux publics rejoignent le village en 1 h 15 à 1 h 30, plusieurs fois par jour ; on laisse la voiture dans un parking à La Pavona. Au sud, des bateaux partent de Moín, près de Limón, pour 3 à 4 heures de navigation dans les canaux. De petits avions relient San José à la piste de Tortuguero en une demi-heure environ.
+- fr, novo: Si vous arrivez du Brésil, il vous faut le certificat international de vaccination contre la fièvre jaune, dès l’âge de 9 mois. Faites-vous vacciner au moins 10 jours avant. Les Brésiliens n’ont pas besoin de visa pour un court séjour. Le passeport doit être valable pendant tout le voyage, et on peut vous demander le billet de retour. Vérifiez les règles auprès de la compagnie aérienne avant d’embarquer.
+- Fonte: https://travelhealthpro.org.uk/country/58/costa-rica (sem data); https://www.gov.uk/foreign-travel-advice/costa-rica/entry-requirements; https://www4.mundodosvistos.com.br/visto/costa-rica/turismo/ (agência de vistos, sem data; brasileiro sem visto até 90 dias, vacina 10 dias antes); 10 dias: https://www.bahamas.com/entry-requirements (regra geral do certificado), lida em 24/12/2026
+
+### Troca 2 (leve): avisos oficiais e malária
+- Onde: Segurança, item novo no fim
+- pt, antigo: (acrescentar depois de) Respeite os horários dos barcos: não há outro jeito de sair da vila.
+- pt, novo: Avisos oficiais. Os EUA põem a Costa Rica no nível 2 de 4, mais cautela (2 de abril de 2026), por causa de crimes, também contra turistas. O Reino Unido não cita área desaconselhada na página principal (atualizada em 19 de maio de 2026). A província de Limón tem risco baixo de malária fora da cidade de Limón: use repelente e procure um médico se tiver febre. Cheias são comuns na província: veja a previsão antes de sair. Emergência: 911. Tenha seguro com remoção médica: longe de San José o atendimento é limitado. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) Respect the boat schedules: there is no other way out of the village.
+- en, novo: Official advice. The US puts Costa Rica at level 2 of 4, increased caution (April 2, 2026), because of crime, including against tourists. The UK names no area to avoid on its main page (updated May 19, 2026). Limón province has a low malaria risk outside the city of Limón: use repellent and see a doctor if you get a fever. Flooding is common in the province: check the forecast before you leave. Emergency: 911. Have insurance with medical evacuation: care is limited away from San José. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) Respete los horarios de los botes: no hay otra forma de salir del pueblo.
+- es, novo: Avisos oficiales. Estados Unidos pone a Costa Rica en el nivel 2 de 4, más precaución (2 de abril de 2026), por delitos, también contra turistas. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 19 de mayo de 2026). La provincia de Limón tiene riesgo bajo de malaria fuera de la ciudad de Limón: usa repelente y ve al médico si tienes fiebre. Las inundaciones son comunes en la provincia: mira el pronóstico antes de salir. Emergencias: 911. Lleva seguro con evacuación médica: lejos de San José la atención es limitada. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Respectez les horaires des bateaux : il n’y a pas d’autre moyen de quitter le village.
+- fr, novo: Avis officiels. Les États-Unis placent le Costa Rica au niveau 2 sur 4, prudence accrue (2 avril 2026), à cause de la criminalité, y compris contre des touristes. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 19 mai 2026). La province de Limón présente un risque faible de paludisme hors de la ville de Limón : mettez du répulsif et consultez un médecin en cas de fièvre. Les inondations y sont fréquentes : regardez la météo avant de partir. Urgences : 911. Prenez une assurance avec évacuation médicale : loin de San José, les soins sont limités. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/costa-rica.html (02/04/2026); https://www.gov.uk/foreign-travel-advice/costa-rica (19/05/2026); telefones: v1/emergencia/paises-2.json; https://travelhealthpro.org.uk/country/58/costa-rica (sem data) (malária), lida em 24/12/2026
+
+**Conferido e certo:** horário das 6h às 16h todos os dias (visitcostarica.com); correntes de retorno e falta de salva-vidas (travel.state.gov); não nadar no mar nem nos canais: já está no texto.
+**Não confirmado:** preço de US$ 15 e o da observação da desova: a página oficial não mostra valores; o texto já manda confirmar. Horários dos barcos de La Pavona hoje.
+**Parecido ou fraco:** não. O próprio texto se separa bem do Corcovado.
 
 ---
 
@@ -10733,6 +11568,64 @@ Começada em 24/12/2026, pela conta 2 (chat "WAS Conta 2 B"). Quem conferiu cada
 
 **Conferido e certo:** nadar é proibido (portaria citada por greenme.it, 19/07/2022, que fala em multa de até 2.000 euros; capri.com repete a proibição); ingresso de 6 euros e 2 reduzido (Ministério, 14/12/2026); fecha com mar agitado; barquinho pago à parte.
 **Não confirmado:** preço do barquinho: o regulamento de agosto diz 12 euros e o capri.com diz 13; a diferença é pequena e o guia já manda confirmar. Horário oficial: duas páginas do mesmo Ministério não batem; vale perguntar pelo telefone +39 081 236 1558. Ferimento de 2011 no pescoço: não procurei fonte.
+**Parecido ou fraco:** não.
+
+---
+
+## cabo-polonio (Uruguai)
+**Resultado:** TROCAR LEVE. Não falta nada que barre na fronteira. Melhora o aviso do mar e o da travessia de Valizas, e entram os preços e os avisos oficiais.
+**Aviso:** EUA nível 2 (28/07/2026, crimes); Reino Unido: nenhuma área desaconselhada na página principal (10/12/2025). Região do guia: Rocha não está entre os departamentos citados com mais crimes.
+
+### Troca 1 (leve): mar: só com salva-vidas
+- Onde: Segurança, item do mar
+- pt, antigo: O mar tem correntes fortes e pedras; nade só onde os moradores indicam e nos dias calmos.
+- pt, novo: O mar tem correntes fortes e pedras. Nade só em praia com salva-vidas de serviço e olhe a bandeira: vermelha proíbe o banho, amarela pede cuidado e verde libera. Sem salva-vidas, fique fora da água.
+- en, antigo: The sea has strong currents and rocks; swim only where locals advise and on calm days.
+- en, novo: The sea has strong currents and rocks. Swim only at a beach with a lifeguard on duty and check the flag: red means no swimming, yellow means caution and green means you can swim. With no lifeguard, stay out of the water.
+- es, antigo: El mar tiene corrientes fuertes y piedras; nade solo donde indican los vecinos y en días calmos.
+- es, novo: El mar tiene corrientes fuertes y piedras. Nada solo en playas con guardavidas de servicio y mira la bandera: roja prohíbe el baño, amarilla pide cuidado y verde lo permite. Sin guardavidas, quédate fuera del agua.
+- fr, antigo: La mer a de forts courants et des rochers ; ne vous baignez que là où les habitants le conseillent et par temps calme.
+- fr, novo: La mer a de forts courants et des rochers. Ne vous baignez que sur une plage avec un sauveteur en service et regardez le drapeau : rouge, baignade interdite ; jaune, prudence ; vert, baignade possible. Sans sauveteur, restez hors de l’eau.
+- Fonte: https://www.montevideo.com.uy/Tiempo-libre/-Que-significa-la-bandera-amarilla-roja-que-se-ve-esta-temporada-en-playas-de-Rocha--uc877012 (17/01/2024), lida em 24/12/2026
+
+### Troca 2 (leve): travessia desde Valizas: arroio e orientação
+- Onde: O que fazer, Caminhada desde Valizas
+- pt, antigo: (acrescentar depois de) A travessia de Barra de Valizas até Cabo Polonio, pelas dunas ou pela praia, tem de 7 a 12 km e leva de 2 a 3 horas. Vá com água e de preferência com alguém que conheça o caminho.
+- pt, novo: Logo na saída de Valizas é preciso cruzar o arroio Valizas: pergunte na vila como atravessar naquele dia. Nas dunas é fácil perder o rumo, então leve GPS. Saia cedo, para não caminhar no escuro.
+- en, antigo: (acrescentar depois de) The crossing from Barra de Valizas to Cabo Polonio, over the dunes or along the beach, is 7 to 12 km and takes 2 to 3 hours. Take water and, ideally, someone who knows the way.
+- en, novo: Right after Valizas you have to cross the Valizas stream: ask in the village how to cross that day. It is easy to lose your way in the dunes, so take a GPS. Start early, so you do not walk in the dark.
+- es, antigo: (acrescentar depois de) La travesía de Barra de Valizas a Cabo Polonio, por los médanos o por la playa, tiene de 7 a 12 km y lleva de 2 a 3 horas. Vaya con agua y, mejor, con alguien que conozca el camino.
+- es, novo: Nada más salir de Valizas hay que cruzar el arroyo Valizas: pregunta en el pueblo cómo cruzarlo ese día. En las dunas es fácil perder el rumbo, así que lleva GPS. Sal temprano, para no caminar de noche.
+- fr, antigo: (acrescentar depois de) La traversée de Barra de Valizas à Cabo Polonio, par les dunes ou par la plage, fait de 7 à 12 km et prend de 2 à 3 heures. Emportez de l’eau et, idéalement, quelqu’un qui connaît le chemin.
+- fr, novo: Dès la sortie de Valizas, il faut traverser le ruisseau Valizas : demandez au village comment passer ce jour-là. Dans les dunes, on se perd facilement, alors prenez un GPS. Partez tôt, pour ne pas marcher de nuit.
+- Fonte: https://www.infocasas.com.uy/blog/?p=1330 (guia local, 08/08/2017), lida em 24/12/2026
+
+### Troca 3 (leve): preços e regras do transporte
+- Onde: Custos, primeiro parágrafo
+- pt, antigo: (acrescentar depois de) Paga-se o caminhão de ida e volta e o estacionamento na Puerta del Polonio, que tem preço diferente na alta e na baixa temporada. Na vila há pousadas, hostels e casas para alugar, mais caros de dezembro a março.
+- pt, novo: Na tabela de 2026 da prefeitura de Rocha, a ida e volta custava 470 pesos uruguaios por pessoa, grátis para menores de 5 anos, e o estacionamento, 350 pesos por dia para carros. Não se pode levar barraca nem animal de estimação.
+- en, antigo: (acrescentar depois de) You pay for the return truck and for parking at Puerta del Polonio, with different rates in high and low season. The village has guesthouses, hostels and houses to rent, dearer from December to March.
+- en, novo: In the Rocha local government’s 2026 price list, the return trip cost 470 Uruguayan pesos per person, free for children under 5, and parking cost 350 pesos a day for cars. Tents and pets are not allowed.
+- es, antigo: (acrescentar depois de) Se paga el camión de ida y vuelta y el estacionamiento en la Puerta del Polonio, con precios distintos en temporada alta y baja. En el pueblo hay posadas, hostels y casas de alquiler, más caras de diciembre a marzo.
+- es, novo: En la tabla de 2026 de la intendencia de Rocha, la ida y vuelta costaba 470 pesos uruguayos por persona, gratis para menores de 5 años, y el estacionamiento, 350 pesos por día para autos. No se pueden llevar carpas ni mascotas.
+- fr, antigo: (acrescentar depois de) On paie le camion aller-retour et le parking de la Puerta del Polonio, avec des tarifs différents en haute et en basse saison. Le village a des pensions, des auberges et des maisons à louer, plus chères de décembre à mars.
+- fr, novo: Dans la grille tarifaire 2026 du gouvernement local de Rocha, l’aller-retour coûtait 470 pesos uruguayens par personne, gratuit pour les moins de 5 ans, et le parking 350 pesos par jour pour une voiture. Les tentes et les animaux de compagnie sont interdits.
+- Fonte: https://turismorocha.gub.uy/en/schedules-cabo-polonio-uruguay (página diz "07/04/2026": pode ser 7 de abril ou 4 de julho), lida em 24/12/2026
+
+### Troca 4 (leve): avisos oficiais
+- Onde: Segurança, último item
+- pt, antigo: (acrescentar depois de) Antes de viajar, confira as regras de entrada no Uruguai e os avisos oficiais de viagem do seu país.
+- pt, novo: Avisos oficiais. Os EUA põem o Uruguai no nível 2 de 4, mais cautela (28 de julho de 2026), por causa de crimes, e avisam que os furtos e assaltos aumentam nas cidades de praia de dezembro a março. O Reino Unido não cita área desaconselhada na página principal (atualizada em 10 de dezembro de 2025). O Uruguai não pede certificado de febre amarela. Emergência: 911. Se não completar, tente 02911. Confira os avisos do seu país antes de ir.
+- en, antigo: (acrescentar depois de) Before you travel, check the entry rules for Uruguay and your country’s official travel advice.
+- en, novo: Official advice. The US puts Uruguay at level 2 of 4, increased caution (July 28, 2026), because of crime, and warns that theft and robbery increase in beach towns from December to March. The UK names no area to avoid on its main page (updated December 10, 2025). Uruguay does not ask for a yellow fever certificate. Emergency: 911. If it does not connect, try 02911. Check your own country’s advice before you go.
+- es, antigo: (acrescentar depois de) Antes de viajar, revise las reglas de entrada a Uruguay y los avisos oficiales de viaje de su país.
+- es, novo: Avisos oficiales. Estados Unidos pone a Uruguay en el nivel 2 de 4, más precaución (28 de julio de 2026), por delitos, y avisa de que los hurtos y robos aumentan en los balnearios de diciembre a marzo. El Reino Unido no cita ninguna zona desaconsejada en su página principal (actualizada el 10 de diciembre de 2025). Uruguay no pide certificado de fiebre amarilla. Emergencias: 911. Si no conecta, prueba con 02911. Consulta los avisos de tu país antes de ir.
+- fr, antigo: (acrescentar depois de) Avant de partir, vérifiez les règles d’entrée en Uruguay et les conseils officiels aux voyageurs de votre pays.
+- fr, novo: Avis officiels. Les États-Unis placent l’Uruguay au niveau 2 sur 4, prudence accrue (28 juillet 2026), à cause de la criminalité, et signalent plus de vols dans les stations balnéaires de décembre à mars. Le Royaume-Uni ne cite aucune zone à éviter sur sa page principale (mise à jour le 10 décembre 2025). L’Uruguay ne demande pas de certificat de fièvre jaune. Urgences : 911. Si l’appel ne passe pas, essayez le 02911. Vérifiez les conseils de votre pays avant de partir.
+- Fonte: https://travel.state.gov/en/international-travel/travel-advisories/uruguay.html (28/07/2026); https://www.gov.uk/foreign-travel-advice/uruguay (10/12/2025); https://travelhealthpro.org.uk/countries/uruguay (sem data); telefones: v1/emergencia/paises-2.json, lida em 24/12/2026
+
+**Conferido e certo:** 7 km de areia, km 264,5 da Ruta 10, caminhões com horário fixo (turismorocha.gub.uy e infocasas.com.uy); travessia de 7 a 10 km em cerca de 3 horas (infocasas.com.uy); distância dos lobos-marinhos já no texto.
+**Não confirmado:** se há salva-vidas em Cabo Polonio nesta temporada e em que praia (o texto novo manda ficar fora da água sem eles); se há barqueiro no arroio Valizas hoje; posto de saúde na vila.
 **Parecido ou fraco:** não.
 
 ---
