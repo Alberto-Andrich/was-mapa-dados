@@ -315,3 +315,6 @@ Partes A (`servico-plano.md`), B (`servico-listas.md`) e C (e238 a e262) entregu
 7. Reler no dia de gravar: níveis de vulcão, fechamentos por tempo (Komodo, Death Valley, Yosemite, Sequoia), trem Kandy–Ella depois de 15/01/2027, combustível em Cuba depois de 01/01/2027, ebola no Quênia.
 8. As 8 histórias dos Sobreviventes (parte B do lote 11) não tiveram segunda leitura por outra pessoa. Pela REGRA-QUALIDADE, falta fazer antes de publicar.
 9. Limites: várias páginas oficiais foram lidas em cópia guardada; o que veio só do trecho da busca está marcado em cada guia.
+
+- e308 Saqqara, 24/12/2026 19h20: Egito nível 2 dos EUA (24/11/2026), nível 3 no Deserto Ocidental; Reino Unido (04/12/2026) deixa Saqqara fora do alerta; Canadá e EUA não deixam claro o limite. Segunda leitura feita. Sem confirmar: hora de fechar, preço do bilhete conjunto, e-visa para brasileiros e portugueses, interior de Unas. Rever o poço de Tabbet al-Geish em 28 e 30/12 e reler os avisos no dia de publicar.
+- e214 Gizé: ERRO no aviso do Reino Unido, texto novo em `correcoes-gize-e214.md`.
