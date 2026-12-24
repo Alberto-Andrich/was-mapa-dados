@@ -1,0 +1,38 @@
+# Crédito "/WAS" nas fotos dos autores da casa, nos corpos do CMS (24/12/2026). Programa e regra: ferramentas/creditos-was/LEIA.md
+# Só roda à mão (Actions → Creditos WAS → Run workflow). Precisa do segredo WEBFLOW_TOKEN_CMS (CMS leitura e escrita).
+# "teste" não muda nada no site (só relatório e backup). Depois de "gravar", publicar SÓ o espelho (publish_site, customDomains []).
+name: Creditos WAS
+on:
+  workflow_dispatch:
+    inputs:
+      modo: { description: 'teste ou gravar', type: choice, options: [teste, gravar], default: teste, required: true }
+      padronizar: { description: '"Nome / WAS" e "Nome / World Adventure Society" viram "Nome/WAS"', type: choice, options: ['nao', 'sim'], default: 'nao', required: true }
+      outra: { description: '"Nome / Rota Polar": manter, ou somar ("Nome/WAS / Rota Polar")', type: choice, options: [manter, somar], default: manter, required: true }
+      colecoes: { description: 'ids das coleções, separados por vírgula (vazio = todas)', default: '', required: false }
+      limite: { description: 'máximo de itens-língua a gravar', default: '100000', required: false }
+permissions:
+  contents: write
+concurrency: cms-gravar
+jobs:
+  creditos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 ferramentas/creditos-was/testes.py
+      - run: python3 -u ferramentas/creditos-was/creditos_was.py "$MODO"
+        env:
+          MODO: ${{ inputs.modo }}
+          WEBFLOW_TOKEN_CMS: ${{ secrets.WEBFLOW_TOKEN_CMS }}
+          PADRONIZAR: ${{ inputs.padronizar }}
+          OUTRA: ${{ inputs.outra }}
+          COLECOES: ${{ inputs.colecoes }}
+          LIMITE: ${{ inputs.limite }}
+      - name: Guardar backup e relatório
+        if: always()
+        run: |
+          ls -d backup-webflow/creditos-was-* >/dev/null 2>&1 || exit 0
+          git config user.name "WAS cms"; git config user.email "actions@users.noreply.github.com"
+          git add backup-webflow/creditos-was-*; git diff --cached --quiet && exit 0
+          git commit -m "Creditos WAS: backup e relatorio $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && exit 0; sleep 5; done; exit 1
