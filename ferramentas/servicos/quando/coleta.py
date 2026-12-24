@@ -43,6 +43,7 @@ if os.environ.get('VER'):
             t=re.sub(r'\s+',' ',tx(re.sub(r'(<(?:h\d|p|div|li|section|tr|td)[ >])',r' | \1',re.sub(r'<(style|script)[^>]*>.*?</\1>','',b,flags=re.S))))
             ac=[m.start() for m in re.finditer(r'(?i)quando ir|melhor época|quando visitar|melhores meses',t)]
             i=ac[1] if len(ac)>1 else (ac[0] if ac else -1)
+            z=re.search(r'>\s*Fev\s*<',b); g.write((b[max(0,z.start()-260):z.start()+160].replace('\n','')+'\n') if z else '')
             g.write(f'### {sl} [{len(ac)}]\n{t[i:i+1300] if i>=0 else t[:150]}\n')
 for lg,L in sai.items(): json.dump({'v':1,'d':L},open(f'v1/quando/meses-{N}-{lg}.json','w'),ensure_ascii=False,separators=(',',':'))
 open('ferramentas/servicos/quando/log.txt','w').write('\n'.join(log)+'\n'); print('\n'.join(log)[:4000])
