@@ -172,3 +172,4 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e238 Cusco e Vale Sagrado, 23/12/2026 21h06: Sem confirmar: tarifa 2027 do Boleto Turístico e venda do Inti Raymi 2027; data do aeroporto de Chinchero. Rever antes de publicar: acesso à Vinicunca.
 - e239 Lago Titicaca, 23/12/2026 21h06: O alerta tem de valer para pe e bo. Sem confirmar: horário da fronteira de Kasani, taxas da Isla del Sol, preço de Amantaní, norte da Isla del Sol. Rever a situação da Bolívia antes de publicar.
 - e240 Linhas de Nazca, 23/12/2026 21h14: Conferido: queda do avião da Aerodiana em 01/08/2026, 13 mortos. Sem confirmar: laudo do acidente, tarifas de 2027, valor do mirante hoje.
+- e241 Teotihuacán, 23/12/2026 21h14: Conferido: ataque de 20/04/2026 e Pirâmide da Lua fechada (última notícia de 07/12/2026). Um site ainda diz que se sobe na Lua, mas repete a regra de 2025. Sem confirmar: preço de 2027. Rever antes de publicar se a Lua reabriu.
