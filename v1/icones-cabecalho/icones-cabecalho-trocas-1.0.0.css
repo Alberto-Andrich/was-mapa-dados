@@ -1,0 +1,23 @@
+/* B. OPCIONAL (só com o sim do Alberto): páginas que usam o ícone de outra seção. Esconde o emprestado e põe o próprio. */
+@media (min-width:768px){
+html[data-wf-page="6b1b192103e58b4daa73b3a2"] .pg-avex-head-div .ds-head-icon{display:none}
+html[data-wf-page="6b1b192103e58b4daa73b3a2"] .pg-avex-head-div::before{background:#b90000 url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/audios-1.svg") 50% 50%/62.5% 62.5% no-repeat}
+html[data-wf-page="6b13879a104624a9d9a63e50"] .pg-avex-head-div .ds-head-icon{display:none}
+html[data-wf-page="6b13879a104624a9d9a63e50"] .pg-avex-head-div::before{background:#b90000 url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/mapas-1.svg") 50% 50%/62.5% 62.5% no-repeat}
+html[data-wf-page="6b24966343e5a0682f03e1c2"] .pg-avex-head-div .ds-head-icon{display:none}
+html[data-wf-page="6b24966343e5a0682f03e1c2"] .pg-avex-head-div::before{background:#b90000 url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/jornais-e-revistas-1.svg") 50% 50%/62.5% 62.5% no-repeat}
+html[data-wf-page="6b1f4bb5ffba7115ce3e5660"] .pg-avex-head-div .ds-head-icon{display:none}
+html[data-wf-page="6b1f4bb5ffba7115ce3e5660"] .pg-avex-head-div::before{background:#b90000 url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/destaque-do-dia-1.svg") 50% 50%/62.5% 62.5% no-repeat}
+html[data-wf-page="6b190f44c92bf912355b2ebb"] .pg-avex-head-div .ds-head-icon{display:none}
+html[data-wf-page="6b190f44c92bf912355b2ebb"] .pg-avex-head-div::before{background:#b90000 url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/expedicoes-historicas-1.svg") 50% 50%/62.5% 62.5% no-repeat}
+html[data-wf-page="6b1ed8bdc9fcd0593566d25b"] .pg-avex-head-div .ds-head-icon{display:none}
+html[data-wf-page="6b1ed8bdc9fcd0593566d25b"] .pg-avex-head-div::before{background:#b90000 url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/herois-invisiveis-1.svg") 50% 50%/62.5% 62.5% no-repeat}
+html[data-wf-page="6b2650aa507dee01bda269d8"] .pg-avex-head-div .ds-head-icon{display:none}
+html[data-wf-page="6b2650aa507dee01bda269d8"] .pg-avex-head-div::before{background:#b90000 url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/navios-da-ciencia-1.svg") 50% 50%/62.5% 62.5% no-repeat}
+html[data-wf-page="6b217d8fbfa5a36009395d01"] .pg-avex-head-div .ds-head-icon{display:none}
+html[data-wf-page="6b217d8fbfa5a36009395d01"] .pg-avex-head-div::before{background:#b90000 url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/astrofotografia-1.svg") 50% 50%/62.5% 62.5% no-repeat}
+html[data-wf-page="6b2740e198044dd0f43c036a"] .pg-avex-head-div .ds-head-icon{display:none}
+html[data-wf-page="6b2740e198044dd0f43c036a"] .pg-avex-head-div::before{background:#b90000 url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/burocracia-1.svg") 50% 50%/62.5% 62.5% no-repeat}
+html[data-wf-page="6b247dc9699b26eac907a3bb"] .pg-avex-head-div .ds-head-icon{display:none}
+html[data-wf-page="6b247dc9699b26eac907a3bb"] .pg-avex-head-div::before{background:#b90000 url("https://was-mapa-dados.albertoandrich.workers.dev/v1/icones-cabecalho/alerta-1.svg") 50% 50%/62.5% 62.5% no-repeat}
+}
