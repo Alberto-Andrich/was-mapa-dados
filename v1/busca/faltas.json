@@ -425,15 +425,21 @@
   "/staff/wuilder-copa"
  ],
  "seo_sem_og_image": [
+  "/conteudo-geral/a-aventura-de-viver",
   "/conteudo-geral/para-que-serve-a-tempestade",
   "/destinations/alter-do-chao",
+  "/destinations/anavilhanas",
   "/destinations/antelope-canyon-horseshoe-bend",
+  "/destinations/arenal-monteverde",
+  "/destinations/bouma-national-heritage-park",
   "/destinations/bryce-canyon-national-park",
   "/destinations/caminito-del-rey",
+  "/destinations/carretera-austral",
   "/destinations/chichen-itza-and-yucatan-cenotes",
   "/destinations/garden-route-otter-trail",
   "/destinations/geirangerfjord",
   "/destinations/giants-causeway",
+  "/destinations/gobi-gurvansaikhan-national-park",
   "/destinations/grand-teton-national-park",
   "/destinations/great-wall-of-china-beijing",
   "/destinations/hunza-valley",
@@ -446,12 +452,15 @@
   "/destinations/pamukkale",
   "/destinations/pyramids-of-giza",
   "/destinations/qadisha-valley",
+  "/destinations/quebrada-de-humahuaca",
   "/destinations/rock-of-gibraltar",
   "/destinations/rocky-mountain-national-park",
   "/destinations/rovaniemi-finnish-lapland",
+  "/destinations/rwenzori-mountains",
   "/destinations/zanzibar",
   "/guias-de-destino/patrimonio-mundial",
-  "/historias/onca-pintada"
+  "/historias/onca-pintada",
+  "/indicacoes-de-literatura/uma-vida-inteira-de-amor-ao-mar"
  ],
  "seo_sem_meta_description": []
 }
