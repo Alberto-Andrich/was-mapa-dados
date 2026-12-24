@@ -174,3 +174,4 @@ A conta 2 marca aqui: número, país, data e o que ficou sem confirmar.
 - e240 Linhas de Nazca, 23/12/2026 21h14: Conferido: queda do avião da Aerodiana em 01/08/2026, 13 mortos. Sem confirmar: laudo do acidente, tarifas de 2027, valor do mirante hoje.
 - e241 Teotihuacán, 23/12/2026 21h14: Conferido: ataque de 20/04/2026 e Pirâmide da Lua fechada (última notícia de 07/12/2026). Um site ainda diz que se sobe na Lua, mas repete a regra de 2025. Sem confirmar: preço de 2027. Rever antes de publicar se a Lua reabriu.
 - e242 Ouro Preto e a Estrada Real, 23/12/2026 21h14: Rever antes de publicar: igreja de São Francisco de Assis fechada por cerca de 6 meses (anúncio de 22/12/2026) e trem para Mariana. Sem confirmar: tabela oficial dos ingressos das igrejas.
+- e243 Paraty e o Caminho do Ouro, 23/12/2026 21h15: Sem confirmar: data da Flip 2027, hora exata do fechamento noturno da estrada para Cunha, situação da obra do km 10,5, preço atual no quilombo do Campinho.
