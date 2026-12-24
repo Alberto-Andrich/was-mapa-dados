@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-24T14:02+00:00",
+ "gerado": "2026-12-24T17:23+00:00",
  "status": {
   "sd-sci": "ok 46 de 60",
   "sd-env": "ok 33 de 60",
   "conv": "ok 7 de 25",
-  "mongabay": "ok 25 de 32",
+  "mongabay": "ok 26 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 26 de 30",
+  "deeperblue": "ok 27 de 30",
   "divemag": "ok 10 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
@@ -20,6 +20,66 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "1950776338",
+   "feed": "deeperblue",
+   "fonte": "DeeperBlue",
+   "cat": "oceanos",
+   "lic": "com",
+   "titulo": "Sea Turtle Death Toll In Philippine Waters Reaches 263",
+   "link": "https://www.deeperblue.com/sea-turtle-death-toll-in-philippine-waters-reaches-263/",
+   "data": "2026-12-24T15:36:15+00:00",
+   "desc": "The number of dead sea turtles recorded in the Philippines province of Romblon has reached 263 as of 5:00 p.m. local time today (December 24), according to a regional government announcement.",
+   "img": ""
+  },
+  {
+   "id": "604800cb3f",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates",
+   "link": "https://news.mongabay.com/short-article/2026/12/sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-invertebrates/",
+   "data": "2026-12-24T15:10:09+00:00",
+   "desc": "A recent attempt at trafficking hundreds of animals and plants from Sri Lanka’s Sinharaja Forest Reserve highlights a global surge in the unregulated trade in exotic insects and invertebrates, according to wildlife trade expert Chris Shepherd with the U.S.-based Center for Biological Diversity. wildlife officers from the Panahaduwa range office of Udawalawe National Park in […]",
+   "img": ""
+  },
+  {
+   "id": "d71c540e49",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "New spider species in Thailand camouflages itself with a thick coat of soil",
+   "link": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/",
+   "data": "2026-12-24T14:59:44+00:00",
+   "desc": "Researchers have described a new species of walking mud spider in Thailand for the first time, notable for covering itself in a thick layer of soil camouflage, according to a recent study. “Presumably, they do this throughout their lives, since we found adults and juveniles at different instars [life stage between molts] that are wearing […]",
+   "img": ""
+  },
+  {
+   "id": "860c1820a7",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Botanists discover a new tree species and reclassify another in China",
+   "link": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
+   "data": "2026-12-24T14:47:29+00:00",
+   "desc": "Botanists in southwestern China have identified a new-to-science species of small tree in the ravine rainforests of Yunnan province, according to a recent study. Named Orophea wuana, the plant reaches heights of 3-5 meters (10-16 feet) and has leathery leaves alongside distinct flowers, according to the study authors. The species name wuana pays tribute to […]",
+   "img": ""
+  },
+  {
+   "id": "76bff684f7",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
+   "link": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
+   "data": "2026-12-24T14:13:48+00:00",
+   "desc": "On a crisp May morning, the tranquil waters of the Columbia Wetlands near Brisco, British Columbia, pulse with the fervor of spring fever. Bank and barn swallows skim the water’s surface while sora, Virginia rails and yellow-headed blackbirds busy themselves in the dense cattails. Columbia spotted frogs call from the marshes and an American beaver […]",
+   "img": ""
+  },
   {
    "id": "4d0750278c",
    "feed": "deeperblue",
@@ -885,30 +945,6 @@
    "img": ""
   },
   {
-   "id": "187348d20a",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Tiny Colorado shrew is the first new US land mammal named in 88 years",
-   "link": "https://news.mongabay.com/2026/12/tiny-colorado-shrew-is-the-first-new-us-land-mammal-named-in-88-years/",
-   "data": "2026-12-21T18:59:31+00:00",
-   "desc": "For the first time in 88 years, scientists have named a new-to-science mammal from the United States. It’s a tiny shrew from the mountains of southwestern Colorado state, about as long as an index finger and lighter than a ping-pong ball. “It’s incredibly exciting to find a new species, especially a mammal, right here in […]",
-   "img": ""
-  },
-  {
-   "id": "42169fb50a",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "How a Galápagos flycatcher is winning the battle against habitat loss",
-   "link": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
-   "data": "2026-12-21T18:53:54+00:00",
-   "desc": "A few years ago, the brujo flycatcher (Pyrocephalus nanus), a small bird endemic to the Galápagos Archipelago, in Ecuador, was close to extinction on Santa Cruz Island. Now, the species’ population is starting to recover with the help of scientists and conservationists. Although the results are encouraging, the bird’s survival still depends on protecting the […]",
-   "img": ""
-  },
-  {
    "id": "6518d6135c",
    "feed": "deeperblue",
    "fonte": "DeeperBlue",
@@ -918,18 +954,6 @@
    "link": "https://www.deeperblue.com/documentary-reveals-waste-in-utilas-mangroves/",
    "data": "2026-12-21T18:00:00+00:00",
    "desc": "\"A Dot in the Ocean,\" a new documentary filmed on Utila, Honduras, reveals the waste hidden in the island's mangroves, a side of Utila few divers ever see.",
-   "img": ""
-  },
-  {
-   "id": "8bb6055ff5",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "We now know what the Jurassic era sounded like",
-   "link": "https://news.mongabay.com/short-article/2026/12/we-now-know-what-the-jurassic-era-sounded-like/",
-   "data": "2026-12-21T17:28:06+00:00",
-   "desc": "Scientists used fossilized insects found in China’s Inner Mongolia to recreate the sounds of a Jurassic-era forest.",
    "img": ""
   },
   {
