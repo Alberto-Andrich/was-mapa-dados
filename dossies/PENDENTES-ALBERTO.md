@@ -303,3 +303,4 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 ## APROVADO: SÉRIE "O TRIBUNAL DA HISTÓRIA" (Alberto, 24/12/2026, 17h08: "é genial... É por aí que a gente vai")
 - Subtítulo "Quem tem razão?". EN The Court of History / Who's Right?; ES El Tribunal de la Historia / ¿Quién tiene razón?; FR Le Tribunal de l’Histoire / Qui a raison ?
 - 6 casos em preparo em ferramentas/tribunal/; lista de 40 para ele escolher. Mostrar UM caso inteiro a ele antes de publicar a série. Leitura final por quem não escreveu.
+- REGRA DA SÉRIE (Alberto, 17h09): "O julgamento continua. A WAS não está aqui para julgar ninguém, está aqui para reportar os fatos e a verdade, e apresentar as versões com base no direito de cada lado em tentar provar a verdade na qual acredita." Texto de abertura proposto a ele às 17h20.
