@@ -1,6 +1,53 @@
 {
- "atualizado": "2026-12-23T20:48+00:00",
+ "atualizado": "2026-12-24T09:05+00:00",
  "notas": [
+  {
+   "id": "ha-2026-12-24-1777",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n721",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-24T03:05:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 249 anos: James Cook encontra a ilha Kiritimati, no Pacífico, e a batiza de ilha Christmas",
+     "resumo": [
+      "24 de dezembro de 1777. James Cook encontra a ilha Kiritimati, no Pacífico, e a batiza de ilha Christmas.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
+     ],
+     "alt": "Há 249 anos: James Cook encontra a ilha Kiritimati, no Pacífico, e a batiza de ilha Christmas"
+    },
+    "en": {
+     "titulo": "249 years ago: James Cook finds Kiritimati in the Pacific and names it Christmas Island",
+     "resumo": [
+      "24 December 1777. James Cook finds Kiritimati in the Pacific and names it Christmas Island.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
+     ],
+     "alt": "249 years ago: James Cook finds Kiritimati in the Pacific and names it Christmas Island"
+    },
+    "es": {
+     "titulo": "Hace 249 años: James Cook encuentra la isla Kiritimati, en el Pacífico, y la bautiza isla de Navidad",
+     "resumo": [
+      "24 de diciembre de 1777. James Cook encuentra la isla Kiritimati, en el Pacífico, y la bautiza isla de Navidad.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
+     ],
+     "alt": "Hace 249 años: James Cook encuentra la isla Kiritimati, en el Pacífico, y la bautiza isla de Navidad"
+    },
+    "fr": {
+     "titulo": "Il y a 249 ans : James Cook découvre l’île Kiritimati, dans le Pacifique, et la baptise île Christmas",
+     "resumo": [
+      "24 décembre 1777. James Cook découvre l’île Kiritimati, dans le Pacifique, et la baptise île Christmas.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
+     ],
+     "alt": "Il y a 249 ans : James Cook découvre l’île Kiritimati, dans le Pacifique, et la baptise île Christmas"
+    }
+   },
+   "img": "ha-2026-12-24-1777",
+   "img_credito": "Nathaniel Dance-Holland · Public domain · Wikimedia Commons"
+  },
   {
    "id": "8599d39819",
    "cat": "espaco",
