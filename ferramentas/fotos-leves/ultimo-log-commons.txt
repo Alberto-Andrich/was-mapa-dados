@@ -1,13 +1,9 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 1057 erros: 0
-lista: 366; faltam: 7
-ok 14-bis_de_Alberto_Santos_Dumont-2082cf19 (1920, 1323)
-ok 1500_map_by_Juan_de_la_Cosa-North_up-d110b78f (1920, 1059)
+novas: 0 prontas: 1298 erros: 0
+lista: 368; faltam: 3
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok First_flight2-a02846d9 (1920, 1245)
-ok Photograph_of_the_Robert_Peary_Sledge_Party_Posing_with_Flag-609b51d2 (1920, 2504)
-ok Portrait_of_a_Man__Said_to_be_Christopher_Columbus-da14f1ef (1920, 2323)
-ok Yuan_dynasty_banknote_with_its_printing_plate_1287-a658198d (1920, 1400)
-novas: 6 prontas: 1063 erros: 1
+ok Texturas_da_Gruta_da_Lapinha-e3321038 (1920, 1275)
+ok Travessia_do_rio_Perua_u_na_Gruta_do_Janel_o-eb1b2ada (1920, 1275)
+novas: 2 prontas: 1300 erros: 1
