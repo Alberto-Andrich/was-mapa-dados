@@ -1,22 +1,24 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 1025 erros: 0
-lista: 343; faltam: 16
-ok Ada_Rogato__1936_-3a642358 (960, 1414)
-ok Bishop_Samuel_Ajayi_Crowther_and_missionaries-4a91aa12 (1604, 973)
-ok Bishop_Samuel_Ajayi_Crowther-b743a559 (1335, 1704)
-ok Cessna_140__de_Ada_Rogato__Museu_da_TAM__8593622972_-49d07f05 (1920, 1280)
+novas: 0 prontas: 1040 erros: 0
+lista: 360; faltam: 18
+ok Amboy__California__USA___Hist__Route_66_--_2012_--_1-8eb038c (1920, 974)
+ok Blue_Ridge__Great_Smoky_Mountains__Tennessee__USA__4-6447af72 (1920, 1126)
+ok Bran_Castle_TB1-e968b462 (1920, 1440)
+ok Cerro_Rico_over_Potos___Bolivia-c6ff7086 (1920, 1440)
+ok Cliffs_of_Moher__County_Clare__Ireland-2bdff672 (1920, 1440)
+ok Colonia_del_Sacramento3_-_Uruguay-97a6798b (1920, 1280)
+ok Complejo_Arqueol_gico_de_Ku_lap-1b808bf (1920, 1280)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Dudh_Kosi_and_Surke_near_Lukla-ec2d415c (1920, 2560)
-ok Everest_nubtse-97eb3f14 (1920, 1280)
-ok Jiangyin_Xu_Xiake_Guju_2015_04_24_10-05-11-ea1fab22 (1920, 1280)
-ok J_nior__Jos__Ferraz_de_Almeida_-_Retrato_do_General_Jos__Cou-fd0452e3 (1920, 3087)
-ok Khumbu_Icefall_from_Kala_Patther-4965ac8d (1920, 1440)
-ok MauHokulea-6eaa683e (1920, 1081)
-ok Nanda_Devi_peak_view_from_outer_Sanctuary_near_Bujgara_Jun_1-1441cd04 (1920, 1453)
-ok Rio_Araguaia__Aruan___fronteira_entre_Goi_s_e_Mato_Grosso__a-a6b99c4f (1920, 1440)
-ok Xu_Xiake_statue__Huangshan__2021-10-18_01-d0df1951 (1920, 1282)
-ok ___-The_Chinese_Explorer_Zhang_Qian_on_a_Raft_MET_DT5362-fd18e8a6 (1920, 3203)
-ok ____Zhang_Qian_Tomb_-_51133640205-f4b2bb40 (1920, 1080)
-novas: 15 prontas: 1040 erros: 1
+ok Dubrovnik_as_seen_from_Sr__-_September_2017-ec92f9b2 (1920, 1128)
+ok Gran_Plaza__8263560357_-f7f7c8e6 (1920, 1440)
+ok Great-zim-aerial-looking-West-85f260cd (1920, 1276)
+ok Hadrian_s_Wall_on_Housesteads_Crags_-_06-3ec30ad3 (1920, 1281)
+ok North_Cape_seen_from_Knivskjelvika-7b25eb71 (1920, 1280)
+ok N_r_yfjord_-_The_world_s_most_beautiful_fjord__32060543965_-b376221a (1920, 1280)
+ok Sequoia_National_Park_Giant_Forest-472a3c39 (1920, 1080)
+ok The_Three_Sisters_Valley__Glencoe__Scotland_-_53744377929-31dedff4 (1920, 1270)
+ok View_of_Mount_Phou_Si_and_Mekong_bank_at_sunset_seen_from_Wa-80b374e8 (1920, 1200)
+ok Wat_Mahathat_Sukhothai_at_sunset-5c6f4d99 (1920, 1280)
+novas: 17 prontas: 1057 erros: 1
