@@ -1,212 +1,292 @@
 [
  {
-  "q": "intitle:\"Green turtle swimming over coral reefs in Kona\"",
-  "k": "051e3865dd",
-  "t": "File:Green turtle swimming over coral reefs in Kona.jpg",
+  "q": "intitle:\"1500 map by Juan de la Cosa-North up\"",
+  "k": "4eacc25d0b",
+  "t": "File:1500 map by Juan de la Cosa-North up.jpg",
+  "lic": "Public domain",
+  "w": 2105,
+  "h": 1161,
+  "autor": "Kimon Berlin, user:Gribeco",
+  "desc": "Map made by Juan de la Cosa in 1500, first representation of the New World"
+ },
+ {
+  "q": "intitle:\"Portrait of a Man, Said to be Christopher Columbus\"",
+  "k": "2211275ac8",
+  "t": "File:Portrait of a Man, Said to be Christopher Columbus.jpg",
+  "lic": "Public domain",
+  "w": 4266,
+  "h": 5161,
+  "autor": "Sebastiano del Piombo",
+  "desc": ""
+ },
+ {
+  "q": "intitle:\"Portrait of a Man, Said to be Christopher Columbus\"",
+  "k": "e2ff8883c6",
+  "t": "File:Portrait of a Man, Said to be Christopher Columbus (born about 1446, died 1506) MET DT369.jpg",
+  "lic": "Public domain",
+  "w": 3064,
+  "h": 3714,
+  "autor": "Sebastiano del Piombo",
+  "desc": ""
+ },
+ {
+  "q": "intitle:\"Portrait of a Man, Said to be Christopher Columbus\"",
+  "k": "f83fd7722b",
+  "t": "File:Portrait of a Man, Said to be Christopher Columbus 2.jpg",
+  "lic": "Public domain",
+  "w": 4390,
+  "h": 5325,
+  "autor": "Sebastiano del Piombo",
+  "desc": "Faithful photographic reproduction, slightly enhanced"
+ },
+ {
+  "q": "intitle:\"Portrait of a Man, Said to be Christopher Columbus\"",
+  "k": "06e5c47920",
+  "t": "File:Portrait of a Man, Said to be Christopher Columbus 2FXD.jpg",
+  "lic": "Public domain",
+  "w": 4390,
+  "h": 5325,
+  "autor": "Sebastiano del Piombo",
+  "desc": "Faithful photographic reproduction, slightly enhanced"
+ },
+ {
+  "q": "intitle:\"Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole - NARA - 542472\"",
+  "k": "bc4db24ff5",
+  "t": "File:Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole - NARA - 542472.jpg",
+  "lic": "Public domain",
+  "w": 2185,
+  "h": 2850,
+  "autor": "\nUnknown authorUnknown author or not provided",
+  "desc": "\nScope and content:  Original caption:  Ooqueh, holding the Navy League flag; Ootah, holding the D.K.E. fraternity flag; Matthew Henson, holding the polar flag; Egingwah, holding the D.A.R. peace flag"
+ },
+ {
+  "q": "intitle:\"Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole - NARA - 542472\"",
+  "k": "963f5ccd50",
+  "t": "File:Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole - NARA - 542472.tif",
+  "lic": "Public domain",
+  "w": 2185,
+  "h": 2850,
+  "autor": "\nUnknown authorUnknown author or not provided",
+  "desc": "\nScope and content:  Original caption:  Ooqueh, holding the Navy League flag; Ootah, holding the D.K.E. fraternity flag; Matthew Henson, holding the polar flag; Egingwah, holding the D.A.R. peace flag"
+ },
+ {
+  "q": "intitle:\"Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole - NARA - 542472\"",
+  "k": "e3208be936",
+  "t": "File:Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole - NARA - 542472 (cropped).jpg",
+  "lic": "Public domain",
+  "w": 2031,
+  "h": 1686,
+  "autor": "\nUnknown authorUnknown author or not provided",
+  "desc": "\nScope and content:  Original caption:  Ooqueh, holding the Navy League flag; Ootah, holding the D.K.E. fraternity flag; Matthew Henson, holding the polar flag; Egingwah, holding the D.A.R. peace flag"
+ },
+ {
+  "q": "intitle:\"Yuan dynasty banknote with its printing plate 1287\"",
+  "k": "eacfcc3406",
+  "t": "File:Yuan dynasty banknote with its printing plate 1287.jpg",
+  "lic": "CC BY-SA 3.0",
+  "w": 2631,
+  "h": 1918,
+  "autor": "PHGCOM",
+  "desc": "Yuan dynasty banknote with its printing wood plate 1287. An upper line reads: 「至元通行寳鈔」 zhì yuán tōng háng bǎo chā (Pinyin  left line: 'Phags-pa script) reads: zhì yuán bǎo chāo : to say 「至元寳鈔」. The sm"
+ },
+ {
+  "q": "intitle:\"First flight2\"",
+  "k": "415dfbf69d",
+  "t": "File:First flight2.jpg",
+  "lic": "Public domain",
+  "w": 6603,
+  "h": 4280,
+  "autor": "John T. Daniels",
+  "desc": "First successful flight of the Wright Flyer, by the Wright brothers. The machine traveled 120 ft (36.6 m) in 12 seconds at 10:35 a.m. at Kill Devil Hills, North Carolina. Orville Wright was at the con"
+ },
+ {
+  "q": "intitle:\"14-bis de Alberto Santos Dumont\"",
+  "k": "a72825ed32",
+  "t": "File:14-bis de Alberto Santos Dumont.jpg",
+  "lic": "Public domain",
+  "w": 2632,
+  "h": 1814,
+  "autor": "Jules Beau",
+  "desc": "(Français) Le 14-bis de Alberto Santos Dumont avec, en arrière-plan, le Blériot IV.\n\n[Collection Jules Beau. Photographie sportive] : T. 33. Années 1906 et 1907 / Jules Beau : F. 15. [Les étapes de l\\"
+ },
+ {
+  "q": "intitle:\"Cantino planisphere (1502)\"",
+  "k": "825db1f582",
+  "t": "File:Cantino planisphere (1502).jpg",
+  "lic": "Public domain",
+  "w": 10643,
+  "h": 4998,
+  "autor": "\nanonymous Portuguese (1502)",
+  "desc": "The Cantino planisphere, completed by an unknown Portuguese cartographer in 1502, is one of the most precious cartographic documents of all time. It depicts the world, as it became known to the Europe"
+ },
+ {
+  "q": "intitle:\"Cantino planisphere (1502)\"",
+  "k": "898b8f7b17",
+  "t": "File:Cantino planisphere 1502.jpg",
+  "lic": "Public domain",
+  "w": 1280,
+  "h": 601,
+  "autor": "Biblioteca Estense, Modena, Italy. Wikimedia.",
+  "desc": "Cantino planisphere 1502"
+ },
+ {
+  "q": "intitle:\"Cantino planisphere (1502)\"",
+  "k": "dc99ffed85",
+  "t": "File:Compass grid Cantino planisphere (1502).jpg",
+  "lic": "Public domain",
+  "w": 3528,
+  "h": 1656,
+  "autor": "AnonymousUnknown author",
+  "desc": "Illustration of the construction of the compass rhumb lines in the Cantino Planisphere (1502).  The construction is based on two focal circles, the western circle centered on Cape Verde, the eastern c"
+ },
+ {
+  "q": "intitle:\"Desembarque de Pedro Álvares Cabral em Porto Seguro em 1500\"",
+  "k": "a250d11901",
+  "t": "File:Desembarque de Pedro Álvares Cabral em Porto Seguro em 1500 by Oscar Pereira da Silva (1865–1939).jpg",
+  "lic": "Public domain",
+  "w": 4288,
+  "h": 2775,
+  "autor": "Oscar Pereira da Silva",
+  "desc": "Desembarque de Pedro Álvares Cabral em Porto Seguro em 1500, painted by Oscar Pereira da Silva in 1922. Brazil."
+ },
+ {
+  "q": "intitle:\"Desembarque de Pedro Álvares Cabral em Porto Seguro em 1500\"",
+  "k": "5bf642bcaf",
+  "t": "File:Desembarque de Pedro Álvares Cabral em Porto Seguro em 1500 by Oscar Pereira da Silva (1865–1939) (cropped).jpg",
+  "lic": "Public domain",
+  "w": 4165,
+  "h": 2775,
+  "autor": "Oscar Pereira da Silva",
+  "desc": "Desembarque de Pedro Álvares Cabral em Porto Seguro em 1500, painted by Oscar Pereira da Silva in 1922. Brazil."
+ },
+ {
+  "q": "intitle:\"COOK, FREDERICK ALBERT. EXPLORER LCCN2016866988\"",
+  "k": "30109144c6",
+  "t": "File:COOK, FREDERICK ALBERT. EXPLORER LCCN2016866988.jpg",
+  "lic": "Public domain",
+  "w": 7660,
+  "h": 10326,
+  "autor": "Harris &amp; Ewing, photographer",
+  "desc": "Title: COOK, FREDERICK ALBERT. EXPLORER\nAbstract/medium: 1 negative : glass ; 5 x 7 in. or smaller"
+ },
+ {
+  "q": "intitle:\"COOK, FREDERICK ALBERT. EXPLORER LCCN2016866988\"",
+  "k": "4c7b37f5fb",
+  "t": "File:COOK, FREDERICK ALBERT. EXPLORER LCCN2016866988.tif",
+  "lic": "Public domain",
+  "w": 7660,
+  "h": 10326,
+  "autor": "Harris &amp; Ewing, photographer",
+  "desc": "Title: COOK, FREDERICK ALBERT. EXPLORER\nAbstract/medium: 1 negative : glass ; 5 x 7 in. or smaller"
+ },
+ {
+  "q": "intitle:\"Norge airship in flight 1926\"",
+  "k": "fe8f62bc84",
+  "t": "File:Norge airship in flight 1926.jpg",
+  "lic": "Public domain",
+  "w": 5239,
+  "h": 3508,
+  "autor": "Bain News Service",
+  "desc": "The airship Norge in flight after leaving its hangar in 1926."
+ },
+ {
+  "q": "intitle:\"Everest North Face toward Base Camp Tibet Luca Galuzzi 2006\"",
+  "k": "86ba7a8318",
+  "t": "File:Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg",
+  "lic": "CC BY-SA 2.5",
+  "w": 2000,
+  "h": 1333,
+  "autor": "Luca Galuzzi (Lucag)",
+  "desc": "Mount Everest North Face as seen from the path to the base camp, Rongbuk Valley, Tibet  (5,160 m)."
+ },
+ {
+  "q": "intitle:\"Everest North Face toward Base Camp Tibet Luca Galuzzi 2006\"",
+  "k": "db31573b31",
+  "t": "File:Everest North Face toward Base Camp Tibet Luca Galuzzi 2006 (3to4).jpg",
+  "lic": "CC BY-SA 2.5",
+  "w": 1777,
+  "h": 1333,
+  "autor": "Luca Galuzzi (Lucag)",
+  "desc": "Mount Everest North Face as seen from the path to the base camp, Tibet  (5,160 m)."
+ },
+ {
+  "q": "intitle:\"Everest North Face toward Base Camp Tibet Luca Galuzzi 2006\"",
+  "k": "94900c6c79",
+  "t": "File:Everest North Face toward Base Camp Tibet Luca Galuzzi 2006 (square).jpg",
+  "lic": "CC BY-SA 2.5",
+  "w": 1333,
+  "h": 1333,
+  "autor": "Luca Galuzzi (Lucag)",
+  "desc": "Mount Everest North Face as seen from the path to the base camp, Tibet."
+ },
+ {
+  "q": "intitle:\"Everest North Face toward Base Camp Tibet Luca Galuzzi 2006\"",
+  "k": "ef2a373950",
+  "t": "File:Everest North Face toward Base Camp Tibet Luca Galuzzi 2006 edit 1.jpg",
   "lic": "CC BY-SA 3.0",
   "w": 2000,
-  "h": 1500,
-  "autor": "Brocken Inaglory",
-  "desc": "Green turtle swimming over coral reefs in Kona"
+  "h": 1333,
+  "autor": "Luca Galuzzi (Lucag)",
+  "desc": "Mount Everest North Face as seen from the path to the base camp, Tibet."
  },
  {
-  "q": "intitle:\"Killerwhales jumping\"",
-  "k": "2113b7c43a",
-  "t": "File:Killerwhales jumping.jpg",
+  "q": "intitle:\"PoloBrotherAndKubilai\"",
+  "k": "4e302bc581",
+  "t": "File:PoloBrotherAndKubilai.JPG",
   "lic": "Public domain",
-  "w": 2186,
-  "h": 1453,
-  "autor": "Robert Pittman",
-  "desc": "Two killer whales photographed off the south side of Unimak Island, eastern Aleutian Islands, Alaska"
+  "w": 2244,
+  "h": 1318,
+  "autor": "\nUnknown authorUnknown author",
+  "desc": "\nThe Polo brothers returning to Kubilai with presents from Pope Gregory X. \"Le Livre des Merveilles\", 15th century."
  },
  {
-  "q": "intitle:\"Killerwhales jumping\"",
-  "k": "9a47be6bf8",
-  "t": "File:Killerwhales jumping (cropped).jpg",
-  "lic": "Public domain",
-  "w": 1588,
-  "h": 1119,
-  "autor": "Robert Pittman",
-  "desc": "Kardszárnyú delfin"
+  "q": "intitle:\"Khaemwaset Restoration Text on Pyramid of Unas 1\"",
+  "k": "dd380ed179",
+  "t": "File:Khaemwaset Restoration Text on Pyramid of Unas 1.jpg",
+  "lic": "CC0",
+  "w": 4000,
+  "h": 3000,
+  "autor": "DominicPerryEgyptPodcast",
+  "desc": "19th Dynasty hieroglyph text on south face of Unas' pyramid. Made by the prince Khaemwaset, son of Ramesses II, recording his inspection and restoration of the monument."
  },
  {
-  "q": "intitle:\"Torres del Paine\"",
-  "k": "b086d32610",
-  "t": "File:A view towards Torres Del Paine.jpg",
+  "q": "intitle:\"Pyramid of Unas at Saqqara\"",
+  "k": "ba9a854bc6",
+  "t": "File:Pyramid of Unas at Saqqara.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 4608,
+  "h": 3072,
+  "autor": "Darer101",
+  "desc": "Pyramid of Unas at Saqqara in March 2023. Saqqara necropolis, near the New Kingdom Tombs. Nikon D5100"
+ },
+ {
+  "q": "intitle:\"Pyramid of Unas at Saqqara\"",
+  "k": "bad8103c55",
+  "t": "File:The pyramid of Unas at Saqqara (35084429744).jpg",
   "lic": "CC BY 2.0",
-  "w": 3072,
-  "h": 2048,
-  "autor": "Winky from Oxford, UK",
-  "desc": "Looking Towards Torres Del Paine, Chile - Photographers Comment: \"The blue colour-cast is real. It's just the colour of the light down there.\""
+  "w": 1920,
+  "h": 1440,
+  "autor": "Vincent Brown",
+  "desc": "Though it appears completely ruined, inside it houses the most complete form of the Pyramid Texts of all the pyramids.  View the inscribed walls and translations at &lt;a href=\"http://pyramidtextsonli"
  },
  {
-  "q": "intitle:\"Torres del Paine\"",
-  "k": "4db2b9ff7c",
-  "t": "File:Andean condors (Vultur gryphus) on carcass Torres del Paine.jpg",
+  "q": "intitle:\"Standing statue of Khaemweset in the British Museum\"",
+  "k": "2d92e1872d",
+  "t": "File:Standing statue of Khaemweset in the British Museum.jpg",
   "lic": "CC BY-SA 4.0",
-  "w": 5999,
-  "h": 4000,
-  "autor": "Charles J. Sharp",
-  "desc": "Andean condors (Vultur gryphus) males feeding on a sheep carcass, near Cerro Castillo, Torres del Paine, Chile. Two southern caracaras in the background on either side of an immature male condor. The "
+  "w": 1322,
+  "h": 3524,
+  "autor": "\nUnknown artistUnknown artist",
+  "desc": "\nFrom Asyut. In the role of High-Priest in Memphis he holds staffs topped with sacred emblems. This statue waas originally set up in a temple, perhaps in Abidos."
  },
  {
-  "q": "intitle:\"Torres del Paine\"",
-  "k": "31eaabec7a",
-  "t": "File:Crested caracaras (Caracara plancus plancus) on carcass Torres del Paine.jpg",
+  "q": "intitle:\"By ovedc - Serapeum of Saqqara - 04\"",
+  "k": "892263f4f3",
+  "t": "File:By ovedc - Serapeum of Saqqara - 04.jpg",
   "lic": "CC BY-SA 4.0",
-  "w": 5673,
-  "h": 3782,
-  "autor": "Charles J. Sharp",
-  "desc": "Crested caracara (Caracara plancus plancus), near Cerro Castillo, Torres del Paine, Chile"
- },
- {
-  "q": "intitle:\"Torres del Paine\"",
-  "k": "496945aac9",
-  "t": "File:Cuernos del Paine in Torres del Paine National Park.jpg",
-  "lic": "CC BY-SA 2.0",
-  "w": 5184,
-  "h": 3888,
-  "autor": "Pedro Szekely from Los Angeles, USA",
-  "desc": "View Cuernos del Paine from lake Pehoé"
- },
- {
-  "q": "intitle:\"Torres del Paine\"",
-  "k": "3a3fa4d43b",
-  "t": "File:Cuernos y Torres del Paine, Parque Nacional Torres del Paine, Chile2.jpg",
-  "lic": "CC BY-SA 3.0",
-  "w": 3888,
-  "h": 2592,
-  "autor": "Diego Delso",
-  "desc": "Cuernos and Torres del Paine, Torres del Paine National Park, Chile"
- },
- {
-  "q": "intitle:\"Torres del Paine\"",
-  "k": "1e698cd8e5",
-  "t": "File:Lesser rhea (Rhea pennata pennata) Torres del Paine.jpg",
-  "lic": "CC BY-SA 4.0",
-  "w": 5900,
-  "h": 3935,
-  "autor": "Charles J. Sharp",
-  "desc": "Lesser rhea (Rhea pennata pennata), Torres del Paine, Chile"
- },
- {
-  "q": "intitle:\"Torres del Paine\"",
-  "k": "1d82e2d12f",
-  "t": "File:Parque nacional Torres del Paine, 2019 0398.jpg",
-  "lic": "CC BY-SA 4.0",
-  "w": 4272,
-  "h": 2848,
-  "autor": "Draceane",
-  "desc": "Torres del Paine National Park"
- },
- {
-  "q": "intitle:\"Torres del Paine\"",
-  "k": "75ea62ee15",
-  "t": "File:Torres del Paine - Janvier 2010.jpg",
-  "lic": "CC BY-SA 3.0",
-  "w": 15356,
-  "h": 5455,
-  "autor": "Martin St-Amant (S23678)",
-  "desc": "The Almirante Nieto Mountain, part of the Cordillera del Paine, in Parc national Torres del Paine, Chile"
- },
- {
-  "q": "intitle:\"Chelonia mydas\"",
-  "k": "12add928a7",
-  "t": "File:Chelonia mydas albino p1440273.jpg",
-  "lic": "CC BY-SA 3.0",
-  "w": 2560,
-  "h": 1920,
-  "autor": "David Monniaux",
-  "desc": "Green turtle (Chelonia mydas), albino; one of the turtles of Kelonia, Reunion Island"
- },
- {
-  "q": "intitle:\"Chelonia mydas\"",
-  "k": "2accc417df",
-  "t": "File:Chelonia mydas is going for the air edit.jpg",
-  "lic": "CC BY-SA 3.0",
-  "w": 2200,
-  "h": 1650,
-  "autor": "Brocken Inaglory",
-  "desc": "Green turtle, Chelonia mydas is going for the air."
- },
- {
-  "q": "intitle:\"Chelonia mydas\"",
-  "k": "922fe14491",
-  "t": "File:Green sea turtle (Chelonia mydas) Moorea.jpg",
-  "lic": "CC BY-SA 4.0",
-  "w": 6671,
-  "h": 4448,
-  "autor": "Charles J. Sharp",
-  "desc": "Green sea turtle (Chelonia mydas), Moorea, French Polynesia"
- },
- {
-  "q": "intitle:\"Chelonia mydas\"",
-  "k": "cfad145b04",
-  "t": "File:Green turtle Chelonia mydas is basking on Punaluu Beach Big Island of Hawaii.jpg",
-  "lic": "CC BY-SA 3.0",
-  "w": 2000,
-  "h": 1554,
-  "autor": "Brocken Inaglory",
-  "desc": "Green Sea Turtle (Chelonia mydas) is basking on Punaluu Beach."
- },
- {
-  "q": "intitle:\"Chelonia mydas\"",
-  "k": "640bf124e3",
-  "t": "File:Tortuga verde (Chelonia mydas), Anilao, Filipinas, 2023-08-24, DD 131.jpg",
-  "lic": "CC BY-SA 4.0",
-  "w": 6351,
-  "h": 4234,
-  "autor": "Diego Delso",
-  "desc": "Green sea turtle (Chelonia mydas), Anilao, Philippines"
- },
- {
-  "q": "intitle:\"Chelonia mydas\"",
-  "k": "d7fce39f5e",
-  "t": "File:Tortuga verde (Chelonia mydas), San Pedro, Belice, 2025-12-17, DD 195.jpg",
-  "lic": "CC BY-SA 4.0",
-  "w": 5813,
-  "h": 3875,
-  "autor": "Diego Delso",
-  "desc": "Green sea turtle (Chelonia mydas), San Pedro, Belize"
- },
- {
-  "q": "intitle:\"Chelonia mydas\"",
-  "k": "20ba21331c",
-  "t": "File:Tortuga verde (Chelonia mydas), San Pedro, Belice, 2025-12-17, DD 198.jpg",
-  "lic": "CC BY-SA 4.0",
-  "w": 4520,
-  "h": 4520,
-  "autor": "Diego Delso",
-  "desc": "Green sea turtle (Chelonia mydas), San Pedro, Belize"
- },
- {
-  "q": "intitle:\"Chelonia mydas\"",
-  "k": "e8c2e9ee7c",
-  "t": "File:Total internal reflection of Chelonia mydas.jpg",
-  "lic": "CC BY-SA 4.0",
-  "w": 2000,
-  "h": 1500,
-  "autor": "\nBrocken Inaglory",
-  "desc": "Green sea turtle, Chelonia mydas and his total internal reflection."
- },
- {
-  "q": "intitle:\"Cryptothele\"",
-  "k": "e1b1e8ee8b",
-  "t": "File:Cryptothele sp.jpg",
-  "lic": "CC BY-SA 4.0",
-  "w": 2299,
-  "h": 2325,
-  "autor": "Sarefo",
-  "desc": "Cryptothele sp. from Sumatra"
- },
- {
-  "q": "intitle:\"Cryptothele\"",
-  "k": "a173506483",
-  "t": "File:Cryptothele sundaica amplior 259319176.jpg",
-  "lic": "CC BY-SA 4.0",
-  "w": 2025,
-  "h": 2048,
-  "autor": "portioid",
-  "desc": "Cryptothele sundaica amplior"
+  "w": 5312,
+  "h": 2988,
+  "autor": "Ovedc",
+  "desc": "Serapeum of Saqqara"
  }
 ]
