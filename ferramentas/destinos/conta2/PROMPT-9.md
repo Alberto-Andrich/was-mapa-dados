@@ -10,6 +10,7 @@ Rode git pull --rebase e leia dossies/REGRA-QUALIDADE.md. As metas de quantidade
 4. Em cada guia, abra de novo a fonte oficial e confira: aviso de viagem, visto, vacina, telefone de emergência, exigência de guia ou licença, época perigosa, altitude, distância e tempo de trilha, água, preço e reserva.
 5. Leia como quem vai viajar amanhã: alguma frase pode levar alguém a se arriscar? Falta algum alerta? O texto promete o que não foi confirmado?
 6. Aponte também guias parecidos demais entre si, ou que não ajudem quem lê.
+6b. A fila, guia a guia, está em dossies/plano-acervo/releitura.md. A Conta 1 faz os URGENTES (lut-desert, nyiragongo, erta-ale, suez-canal, wadi-rum, thistlegorm, copan, tikal, great-blue-hole) e os 10 da febre amarela: pule esses. Você faz o resto do grupo A, depois o B, depois o C.
 7. Escreva em ferramentas/destinos/conta2/segunda-leitura.md, um bloco por guia: certo ou trocar; texto antigo e novo nas 4 línguas; fonte e data; grave ou leve. Os graves vão no topo do arquivo.
 8. O que não se confirmar, diga que não confirmou. Não invente nada.
 
