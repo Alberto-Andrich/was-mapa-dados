@@ -322,3 +322,11 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - MAPA (17h34): estudar os vazios: Rússia, norte do Canadá, Alasca, Mongólia, China, Coreia, centro dos EUA, Amazônia, interior do Nordeste, Minas, Paraguai, Uruguai, Argentina, Peru, Colômbia, Madagascar.
 - CONTA 2 B: primeiro Destaque da Semana (Saqqara). Resposta em ferramentas/destinos/conta2/plantao-destaques/RESPOSTA-CONTA1.md. NÃO publicar sem o sim dele.
 - TEASER 3.1.13 (17h59): idiomas na ordem English, Español, Français, Português.
+
+## WAS INICIAL 75: respostas do Alberto (24/12/2026, 18h53)
+- Tribunal, caso Brasil: PODE abrir com os povos indígenas.
+- Fotos dele e dos colaboradores por destino: vai fazer um levantamento.
+- Beto Pandiani: nasceu em Santos, SP (ele). Imprensa antiga o chama de "velejador santista" (motonline). FALTA o ano: ele vai verificar.
+- Sydney Possuelo: ele mandou "São Paulo, 19 de abril de 1940". A Wikipédia em inglês diz Santos Dumont. CONFERIR a cidade em fonte melhor antes de pôr no mapa.
+- Teste do mapa com ?leve=0: pediu explicação; passo a passo dado às 18h55. Aguarda o resultado.
+- ABERTAS: Valter ou Walter Patrial? Arthur Simões e Igor Bely também são da WAS?
