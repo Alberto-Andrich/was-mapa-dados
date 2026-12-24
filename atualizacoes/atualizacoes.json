@@ -1,10 +1,10 @@
 {
- "at": "2026-12-24T03:11:16Z",
+ "at": "2026-12-24T15:55:24Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 1,
+ "hoje": 21,
  "dias": {
-  "2026-12-24": 1,
+  "2026-12-24": 21,
   "2026-12-23": 0,
   "2026-12-22": 0,
   "2026-12-21": 3,
@@ -20,6 +20,166 @@
   "2026-12-11": 15
  },
  "itens": [
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "Longitude",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/longitude",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "In the Heart of the Sea",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/in-the-heart-of-the-sea",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "Livros 438 Days",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/438-days",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "The Wager",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/the-wager",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "We, the Navigators",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/we-the-navigators",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "In the Kingdom of Ice",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/in-the-kingdom-of-ice",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "The Lost Men",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/the-lost-men",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "L’Africain du Groenland",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/lafricain-du-groenland",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "Into the Silence",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/into-the-silence",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "The Climb",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/the-climb",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "Mountains of the Mind",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/mountains-of-the-mind",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "The Living Mountain",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/the-living-mountain",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "Annapurna",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/annapurna-a-womans-place",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "Diários índios",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/diarios-indios",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "O povo brasileiro",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/o-povo-brasileiro",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "História dos índios no Brasil",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/historia-dos-indios-no-brasil",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "A vida não é útil",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/a-vida-nao-e-util",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "Futuro ancestral",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/futuro-ancestral",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "Banzeiro òkòtó",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/banzeiro-okoto",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-24T12:00-03:00",
+   "hora": false,
+   "secao": "Livros",
+   "titulo": "The Last Days of the Incas",
+   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/the-last-days-of-the-incas",
+   "publicado": false
+  },
   {
    "t": "2026-12-24T12:00-03:00",
    "hora": false,
@@ -178,166 +338,6 @@
    "secao": "Destinos",
    "titulo": "Primeiro destino da fila da Europa",
    "link": "https://was-mirror.webflow.io/destinations/alps-of-albania-national-park",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T11:05-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino na África",
-   "link": "https://was-mirror.webflow.io/destinations/western-sahara",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T10:44-03:00",
-   "hora": true,
-   "secao": "Técnica",
-   "titulo": "Tráfego do Webflow",
-   "link": "https://was-mirror.webflow.io/conteudo/literatura-recomendada",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T10:28-03:00",
-   "hora": true,
-   "secao": "Técnica",
-   "titulo": "Tráfego do Webflow",
-   "link": "https://was-mirror.webflow.io/",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T10:14-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino na África",
-   "link": "https://was-mirror.webflow.io/destinations/mayotte",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T10:05-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino na África",
-   "link": "https://was-mirror.webflow.io/destinations/saint-helena-island",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T09:50-03:00",
-   "hora": true,
-   "secao": "Técnica",
-   "titulo": "Tráfego do Webflow",
-   "link": "https://was-mirror.webflow.io/fr/explorers",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T09:13-03:00",
-   "hora": true,
-   "secao": "Técnica",
-   "titulo": "Tráfego do Webflow",
-   "link": "https://was-mirror.webflow.io/burocracia",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T08:26-03:00",
-   "hora": true,
-   "secao": "Técnica",
-   "titulo": "Tráfego do Webflow",
-   "link": "https://was-mirror.webflow.io/destinations/salvador",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-20T07:55-03:00",
-   "hora": true,
-   "secao": "Técnica",
-   "titulo": "Tráfego do Webflow",
-   "link": "https://was-mirror.webflow.io/mundo-was/mapa-da-aventura",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T23:55-03:00",
-   "hora": true,
-   "secao": "Serviços",
-   "titulo": "Nova Burocracia de viagem",
-   "link": "https://was-mirror.webflow.io/burocracia",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T23:21-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Futa Jalom",
-   "link": "https://was-mirror.webflow.io/destinations/fouta-djallon",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T23:01-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Camarões, no modelo de país em alerta",
-   "link": "https://was-mirror.webflow.io/destinations/cameroon",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T22:40-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Novo destino Nigéria, no modelo de país em alerta alto",
-   "link": "https://was-mirror.webflow.io/destinations/nigeria",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T22:09-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "Grandes exploradores 35 perfis recentes ganharam o ícone do cabeçalho",
-   "link": "https://was-mirror.webflow.io/explorers/william-clark",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T22:03-03:00",
-   "hora": true,
-   "secao": "Ligador (links automáticos)",
-   "titulo": "\"Svalbard\" e \"Spitsbergen\" agora levam ao destino",
-   "link": "https://was-mirror.webflow.io/explorers/andrew-irvine",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T21:53-03:00",
-   "hora": true,
-   "secao": "Grandes exploradores",
-   "titulo": "No perfil de Colombo, \"San Salvador\" agora leva à ilha",
-   "link": "https://was-mirror.webflow.io/explorers/christopher-columbus",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T21:44-03:00",
-   "hora": true,
-   "secao": "Tema (fundo no claro)",
-   "titulo": "A página de busca deixou de ficar com fundo preto",
-   "link": "https://was-mirror.webflow.io/search",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T21:37-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Mini mapa de The Baths voltou a aparecer",
-   "link": "https://was-mirror.webflow.io/destinations/the-baths",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T21:25-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Mini mapa do Karthala voltou a aparecer",
-   "link": "https://was-mirror.webflow.io/destinations/mount-karthala",
-   "publicado": true
-  },
-  {
-   "t": "2026-12-19T21:12-03:00",
-   "hora": true,
-   "secao": "Destinos",
-   "titulo": "Mini mapa de Banc d’Arguin voltou a aparecer",
-   "link": "https://was-mirror.webflow.io/destinations/banc-d-arguin-national-park",
    "publicado": true
   }
  ]
