@@ -188,3 +188,5 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 ## 24/12/2026, 9h54 e 9h55 (chat 74)
 - 79 RESPONDIDA: "Perfeito. Pode fazer essas mudanças e publicar nas 4 línguas." Teaser 3.1.6. COMPROMISSO dele: novas galerias toda semana (pede 10 a 20 fotos por semana).
 - PEDIDO, ANTES DO LANÇAMENTO: visitar todos os modelos de página e pôr ícones dentro do quadrado vermelho do cabeçalho. Fazer por amostra (1 página por modelo), nos dois temas, com SVG nosso no Worker, nada novo no CDN do Webflow.
+- PEDIDO (24/12, 9h57): na página principal de Guias de destino, logo abaixo da abertura, "Guias disponíveis hoje" com o total de guias (contagem automática).
+- PARA O FUTURO (24/12, 10h00), trilhas e trekking: Cordilheira Huayhuash (Peru); trilhas de longo curso dos EUA (Appalachian Trail, Pacific Crest Trail, John Muir Trail, Continental Divide Trail...). Monte Roraima e Caminho de Santiago JÁ EXISTEM (/destinations/mount-roraima, /destinations/camino-de-santiago), mas não aparecem para ele em Trilhas e trekking: ver categorias.
