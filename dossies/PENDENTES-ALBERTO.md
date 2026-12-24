@@ -330,3 +330,9 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - Sydney Possuelo: ele mandou "São Paulo, 19 de abril de 1940". A Wikipédia em inglês diz Santos Dumont. CONFERIR a cidade em fonte melhor antes de pôr no mapa.
 - Teste do mapa com ?leve=0: pediu explicação; passo a passo dado às 18h55. Aguarda o resultado.
 - ABERTAS: Valter ou Walter Patrial? Arthur Simões e Igor Bely também são da WAS?
+
+## WAS INICIAL 75, andamento 24/12/2026, 19h20
+- TRIBUNAL: montado no Webflow (backup-webflow/tribunal-2026-12-24/LEIA.md), 6 casos gravados nas 4 línguas. NADA publicado: o modo automático recusou a publicação (espelho + oficial) às 19h13. AGUARDA o sim dele. Depois de publicar e conferir: menu 3.54, busca 1.1.4, linha do teaser.
+- LIVRO "O povo de Luzia": já existia desde 7/12; texto novo e ligação com o caso Brasil gravados no CMS, sem publicar.
+- SAQQARA: a Conta 2 B devolveu às 18h56 com tudo o que foi pedido. Licenças das 3 fotos conferidas no Commons (CC0, CC BY-SA 4.0, CC BY-SA 4.0). AGUARDA o sim dele para montar e publicar. Reler em 28 e 30/12.
+- Contagem do domínio oficial lida às 19h13: 07 dias 01 h 45 min, certa (inglês).
