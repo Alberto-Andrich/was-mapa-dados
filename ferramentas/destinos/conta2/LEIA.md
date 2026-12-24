@@ -238,3 +238,4 @@ Partes A (`servico-plano.md`), B (`servico-listas.md`) e C (e238 a e262) entregu
 - e272 Cueva de las Manos, 24/12/2026 00h10: Sem confirmar: tarifa de 2027 e abertura em feriados. O endereço cuevadelasmanos.org hoje é um blog alheio com apostas: não apontar para lá.
 - Série Sobreviventes 2 (Tromelin e Antônio Sena), 24/12/2026 00h12: pesquisa pronta. Sem confirmar: quantos ficaram em Tromelin (60 a 80); resultado do processo do MPF contra Antônio Sena; coordenadas da queda. As páginas do Inrap sobre o abandono só foram lidas pela busca.
 - e273 Arquipélago Juan Fernández, 24/12/2026 00h12: Sem confirmar: tarifa do parque em 2027, preço da ATA e do nado com lobos. Rever em janeiro, quando mudam as tarifas da CONAF.
+- e275 PETAR, 24/12/2026 00h22: Sem confirmar: preço do monitor (página de um só monitor, sem data), cota por caverna e regra de idade; a tarifa do parque muda todo ano com a UFESP. Rever em janeiro.
