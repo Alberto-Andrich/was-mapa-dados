@@ -1,24 +1,13 @@
 lista: 624; faltam: 0
 novas: 0 prontas: 624 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 1040 erros: 0
-lista: 360; faltam: 18
-ok Amboy__California__USA___Hist__Route_66_--_2012_--_1-8eb038c (1920, 974)
-ok Blue_Ridge__Great_Smoky_Mountains__Tennessee__USA__4-6447af72 (1920, 1126)
-ok Bran_Castle_TB1-e968b462 (1920, 1440)
-ok Cerro_Rico_over_Potos___Bolivia-c6ff7086 (1920, 1440)
-ok Cliffs_of_Moher__County_Clare__Ireland-2bdff672 (1920, 1440)
-ok Colonia_del_Sacramento3_-_Uruguay-97a6798b (1920, 1280)
-ok Complejo_Arqueol_gico_de_Ku_lap-1b808bf (1920, 1280)
+novas: 0 prontas: 1057 erros: 0
+lista: 366; faltam: 7
+ok 14-bis_de_Alberto_Santos_Dumont-2082cf19 (1920, 1323)
+ok 1500_map_by_Juan_de_la_Cosa-North_up-d110b78f (1920, 1059)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Dubrovnik_as_seen_from_Sr__-_September_2017-ec92f9b2 (1920, 1128)
-ok Gran_Plaza__8263560357_-f7f7c8e6 (1920, 1440)
-ok Great-zim-aerial-looking-West-85f260cd (1920, 1276)
-ok Hadrian_s_Wall_on_Housesteads_Crags_-_06-3ec30ad3 (1920, 1281)
-ok North_Cape_seen_from_Knivskjelvika-7b25eb71 (1920, 1280)
-ok N_r_yfjord_-_The_world_s_most_beautiful_fjord__32060543965_-b376221a (1920, 1280)
-ok Sequoia_National_Park_Giant_Forest-472a3c39 (1920, 1080)
-ok The_Three_Sisters_Valley__Glencoe__Scotland_-_53744377929-31dedff4 (1920, 1270)
-ok View_of_Mount_Phou_Si_and_Mekong_bank_at_sunset_seen_from_Wa-80b374e8 (1920, 1200)
-ok Wat_Mahathat_Sukhothai_at_sunset-5c6f4d99 (1920, 1280)
-novas: 17 prontas: 1057 erros: 1
+ok First_flight2-a02846d9 (1920, 1245)
+ok Photograph_of_the_Robert_Peary_Sledge_Party_Posing_with_Flag-609b51d2 (1920, 2504)
+ok Portrait_of_a_Man__Said_to_be_Christopher_Columbus-da14f1ef (1920, 2323)
+ok Yuan_dynasty_banknote_with_its_printing_plate_1287-a658198d (1920, 1400)
+novas: 6 prontas: 1063 erros: 1
