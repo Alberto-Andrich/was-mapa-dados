@@ -1,4 +1,5 @@
 #!/bin/bash
+# REGRA (25/12/2026): teaser em DOIS envios. 1º o teaser-X.js/.css; só depois de abrir o .js no navegador, o worker/teaser-html.js. Juntos, a página chega antes do código e a contagem fica zerada (aconteceu às 10h10, 2 minutos).
 # Espera o Worker publicar o commit atual OU um mais novo que o contenha. Sai com erro se não terminar bem. SÓ publicar no Webflow depois de "PRONTO".
 # 25/12/2026: pushes seguidos (robôs do CMS e do Plantão) fazem a Cloudflare pular commits; o conteúdo entra no build seguinte.
 cd /home/claude/was-mapa-dados; h=$(git rev-parse ${1:-HEAD})
