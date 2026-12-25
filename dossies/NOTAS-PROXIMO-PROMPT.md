@@ -8,3 +8,9 @@ Repetir estas duas linhas no início de todos os prompts gerados daqui em diante
 
 # Missão permanente (pedido do Alberto, 21/12/2026 21h43)
 Todo prompt gerado leva, logo depois das prioridades, o bloco "MISSÃO: TRÁFEGO, SEO E GENTE FELIZ NO SITE" (texto em dossies/PROMPT-WAS-INICIAL-73.md), que aponta para dossies/MISSAO-TRAFEGO-SEO.md. Nunca tirar.
+
+## 25/12/2026, 19h49: RASTRO DAS DECISÕES (ordem do Alberto, entra em TODO prompt)
+"Lembrar das minhas decisões, todas elas. Nem sempre a decisão é permanente: muitas vezes faz parte do processo, define prioridades, e eu ponho coisas em reserva para mexer depois. Eu peço para tirar, mas depois volta. Manter um tracking de tudo que eu decido e de tudo que a gente faz, e passar adiante."
+- Registro único: dossies/DECISOES-ALBERTO.md. Cada decisão tem data, o que foi decidido, estado (vale sempre, vale por enquanto, em reserva, substituída), quando rever, onde está guardado e como voltar.
+- Toda decisão nova entra ali na hora. Nada é apagado: decisão que muda vira "substituída", com a data da nova.
+- Todo prompt manda ler esse arquivo primeiro e traz a lista do que está em reserva e do que é para rever.
