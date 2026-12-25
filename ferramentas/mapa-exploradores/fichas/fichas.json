@@ -4324,6 +4324,33 @@
    "fr": "Première femme d’origine indienne dans l’espace, en 1997"
   }
  },
+ "keish-skookum-jim": {
+  "nasc_ano": 1855,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1916,
+   "aprox": false,
+   "lugar": {
+    "pt": "Carcross, Yukon",
+    "en": "Carcross, Yukon",
+    "es": "Carcross, Yukón",
+    "fr": "Carcross, Yukon"
+   },
+   "pais": {
+    "pt": "Canadá",
+    "en": "Canada",
+    "es": "Canadá",
+    "fr": "Canada"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Guiou a travessia do White Pass em 1887 e participou do achado de ouro no Klondike em 1896",
+   "en": "Guided the crossing of the White Pass in 1887 and took part in the Klondike gold find of 1896",
+   "es": "Guio la travesía del White Pass en 1887 y participó en el hallazgo de oro del Klondike en 1896",
+   "fr": "Guida la traversée du White Pass en 1887 et participa à la découverte de l’or du Klondike en 1896"
+  }
+ },
  "khaemwaset": {
   "nasc_ano": -1280,
   "nasc_aprox": true,
@@ -5245,6 +5272,33 @@
    "en": "Went around the world in 72 days, in 1889 and 1890",
    "es": "Dio la vuelta al mundo en 72 días, entre 1889 y 1890",
    "fr": "Fit le tour du monde en 72 jours, en 1889 et 1890"
+  }
+ },
+ "niede-guidon": {
+  "nasc_ano": 1933,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2025,
+   "aprox": false,
+   "lugar": {
+    "pt": "São Raimundo Nonato, Piauí",
+    "en": "São Raimundo Nonato, Piauí",
+    "es": "São Raimundo Nonato, Piauí",
+    "fr": "São Raimundo Nonato, Piauí"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Revelou e protegeu a arte rupestre da Serra da Capivara",
+   "en": "Brought to light and protected the rock art of the Serra da Capivara",
+   "es": "Dio a conocer y protegió el arte rupestre de la Serra da Capivara",
+   "fr": "Fit connaître et protégea l’art rupestre de la Serra da Capivara"
   }
  },
  "nikolai-przhevalsky": {
