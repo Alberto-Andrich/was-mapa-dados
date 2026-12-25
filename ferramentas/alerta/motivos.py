@@ -74,7 +74,7 @@ P = {
  'tn': (['terror', 'militar'], ['O alerta vale para as áreas das fronteiras com a Argélia e a Líbia e para as montanhas da região de Kasserine.', 'The warning covers the areas along the Algerian and Libyan borders and the mountains of the Kasserine region.', 'La alerta vale para las zonas de las fronteras con Argelia y Libia y para las montañas de la región de Kasserine.', 'L’alerte concerne les zones frontalières de l’Algérie et de la Libye et les montagnes de la région de Kasserine.']),
  'tr': (['conflito', 'terror'], ['O alerta vale só para a faixa de 10 km da fronteira com a Síria.', 'The warning covers only the 10 km strip along the Syrian border.', 'La alerta vale solo para la franja de 10 km de la frontera con Siria.', 'L’alerte ne concerne que la bande de 10 km le long de la frontière avec la Syrie.']),
 }
-LIDO = {'iq': '2026-12-23'}  # fonte relida depois do rascunho de 18/12
+LIDO = {'iq': '2026-12-23', 'ug': '2026-12-25'}  # fonte relida depois do rascunho de 18/12
 R = json.load(open('ferramentas/alerta/conflitos-rascunho.json'))['paises']
 out = {}
 for c, v in P.items():
