@@ -1,12 +1,22 @@
 {
  "7f1a53a75d": {
-  "termo": "Guangxi karst limestone hills",
+  "termo": "Yangshuo karst",
   "candidatas": [],
   "recusadas": []
  },
  "eef6f19add": {
-  "termo": "Dendrohyrax",
-  "candidatas": [],
+  "termo": "File:Tree-hyrax.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Tree-hyrax.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Tree-hyrax.jpg/1920px-Tree-hyrax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Tree-hyrax.jpg",
+    "lic": "CC BY 2.5",
+    "autor": "Charles J. Sharp",
+    "w": 3072,
+    "h": 2048
+   }
+  ],
   "recusadas": []
  },
  "1950776338": {
@@ -326,8 +336,62 @@
  },
  "187348d20a": {
   "termo": "Sorex shrew",
-  "candidatas": [],
-  "recusadas": []
+  "candidatas": [
+   {
+    "titulo": "File:Sorex cinereus, Harwich, Chatham, Ontario, Canada 1 (crop).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sorex_cinereus%2C_Harwich%2C_Chatham%2C_Ontario%2C_Canada_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sorex_cinereus,_Harwich,_Chatham,_Ontario,_Canada_1_(crop).jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Original: rpoort; this edit: MPF",
+    "w": 1500,
+    "h": 1000
+   },
+   {
+    "titulo": "File:Sorex cinereus, Billings National Historical Park, Woodstock, Vermont, USA 1 (crop).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Sorex_cinereus%2C_Billings_National_Historical_Park%2C_Woodstock%2C_Vermont%2C_USA_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sorex_cinereus,_Billings_National_Historical_Park,_Woodstock,_Vermont,_USA_1_(crop).jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Original: er-birds; this edit: MPF",
+    "w": 1500,
+    "h": 1000
+   },
+   {
+    "titulo": "File:Common Shrew - Sorex araneus - geograph.org.uk - 6913050.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg/1920px-Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg",
+    "lic": "CC BY-SA 2.0",
+    "autor": "M J Richardson",
+    "w": 4635,
+    "h": 3478
+   },
+   {
+    "titulo": "File:Common Shrew - Sorex araneus - geograph.org.uk - 6914485.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg/1920px-Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg",
+    "lic": "CC BY-SA 2.0",
+    "autor": "M J Richardson",
+    "w": 3321,
+    "h": 2490
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Common Shrew or Eurasian Shrew (Sorex araneus) - geograph.org.uk - 1368508.jpg",
+    "largura 640"
+   ],
+   [
+    "File:Found dead, common shrew (Sorex aranaeus) - geograph.org.uk - 1368889.jpg",
+    "largura 640"
+   ],
+   [
+    "File:Sorex vagrans.jpg",
+    "largura 814"
+   ],
+   [
+    "File:Sorex minutus.jpg",
+    "largura 800"
+   ]
+  ]
  },
  "42169fb50a": {
   "termo": "File:LosGemelos.jpg",
@@ -346,8 +410,66 @@
  },
  "98fc9243c5": {
   "termo": "Mount Everest west ridge",
-  "candidatas": [],
-  "recusadas": []
+  "candidatas": [
+   {
+    "titulo": "File:Everest West Ridge, Mount Everest, Himalayas.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Everest_West_Ridge,_Mount_Everest,_Himalayas.jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Vyacheslav Argenberg",
+    "w": 3409,
+    "h": 2688
+   },
+   {
+    "titulo": "File:Hillary Step near Everest top (retouched).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Hillary_Step_near_Everest_top_%28retouched%29.jpg/1920px-Hillary_Step_near_Everest_top_%28retouched%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Hillary_Step_near_Everest_top_(retouched).jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Debasish biswas kolkata Derivative work MagentaGreen",
+    "w": 2816,
+    "h": 2112
+   },
+   {
+    "titulo": "File:Mount Everest, the reconnaissance, 1921 (1922) (14745980196).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Mount_Everest%2C_the_reconnaissance%2C_1921_%281922%29_%2814745980196%29.jpg/1920px-Mount_Everest%2C_the_reconnaissance%2C_1921_%281922%29_%2814745980196%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Mount_Everest,_the_reconnaissance,_1921_(1922)_(14745980196).jpg",
+    "lic": "No restrictions",
+    "autor": "Internet Archive Book Images",
+    "w": 2128,
+    "h": 1530
+   },
+   {
+    "titulo": "File:ISS056-E-201412 - View of Himalayas - Mount Everest (East side) - Changtse Peak - Pumori - West Lingtren - West Rongbuk Glacier (cropped).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg/1920px-ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_(East_side)_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_(cropped).jpg",
+    "lic": "Public domain",
+    "autor": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
+    "w": 2644,
+    "h": 1772
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Mount Everest, West Ridge.jpg",
+    "largura 513"
+   ],
+   [
+    "File:Everest with West Ridge (cropped).jpg",
+    "largura 581"
+   ],
+   [
+    "File:Mt Everest north face marked01.png",
+    "largura 720"
+   ],
+   [
+    "File:North face marked.png",
+    "largura 720"
+   ],
+   [
+    "File:Lage des Mount Everest.PNG",
+    "largura 500"
+   ]
+  ]
  },
  "53219799b9": {
   "termo": "File:Adult Caenorhabditis elegans.jpg",
