@@ -17,3 +17,14 @@ jobs:
           set -f
           for p in $(echo "$PAGINAS" | cut -d' ' -f1-5); do case "$p" in /*) ;; *) continue;; esac
             echo "== $p"; curl -sL --compressed "https://was-mirror.webflow.io$p" | grep -oE '<img[^>]*>' | sed -E 's/(alt="[^"]{60})[^"]*/\1…/; s/ srcset="[^"]*"//' | cut -c1-500 | head -60; sleep 1; done
+      - name: Lista de destinos da home (alt em português fora do português)
+        run: |
+          for l in pt en es fr; do curl -s --max-time 60 "https://was-mapa-dados.albertoandrich.workers.dev/v1/cms/destinos-home-1.json?l=$l" -o $l.json; done
+          python3 - <<'PY'
+          import json
+          D = {l: {x['s']: x['alt'] for x in json.load(open(l + '.json'))['itens']} for l in ('pt', 'en', 'es', 'fr')}
+          for l in ('en', 'es', 'fr'):
+              ig = [s for s in D[l] if D[l][s] == D['pt'].get(s) and len(D[l][s]) > 45]
+              print('LISTA', l, len(D[l]), 'iguais ao português:', len(ig), ig[:6])
+          print('LISTA alaska fr:', D['fr'].get('alaska'))
+          PY
