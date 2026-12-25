@@ -1131,6 +1131,68 @@
     "es": "Foto: Satirdan kahraman, CC BY-SA 4.0",
     "fr": "Photo : Satirdan kahraman, CC BY-SA 4.0"
    }
+  },
+  {
+   "chave": "Turkey-2805__2216380259_-ca605c8c",
+   "t": "Turkey-2805 (2216380259).jpg",
+   "n": 17,
+   "fp": "File:Turkey-2805_(2216380259).jpg",
+   "fx": 50,
+   "fy": 60,
+   "w": 1600,
+   "h": 1200,
+   "w800": 800,
+   "autor": "Dennis G. Jarvis",
+   "lic": {
+    "pt": "CC BY-SA 2.0",
+    "en": "CC BY-SA 2.0",
+    "es": "CC BY-SA 2.0",
+    "fr": "CC BY-SA 2.0"
+   },
+   "lic_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+   "alt": {
+    "pt": "Grande teatro de Éfeso, com arquibancadas de pedra em volta da orquestra e visitantes ao longe",
+    "en": "Great Theatre of Ephesus, with stone seating around the orchestra and visitors in the distance",
+    "es": "Gran Teatro de Éfeso, con gradas de piedra alrededor de la orquesta y visitantes a lo lejos",
+    "fr": "Grand théâtre d'Éphèse, avec ses gradins de pierre autour de l'orchestra et des visiteurs au loin"
+   },
+   "cred": {
+    "pt": "Foto: Dennis G. Jarvis, CC BY-SA 2.0",
+    "en": "Photo: Dennis G. Jarvis, CC BY-SA 2.0",
+    "es": "Foto: Dennis G. Jarvis, CC BY-SA 2.0",
+    "fr": "Photo : Dennis G. Jarvis, CC BY-SA 2.0"
+   }
+  },
+  {
+   "chave": "Ephesus_-_Arcadiane_Street_01-1b9408e0",
+   "t": "Ephesus - Arcadiane Street 01.jpg",
+   "n": 2,
+   "fp": "File:Ephesus_-_Arcadiane_Street_01.jpg",
+   "fx": 45,
+   "fy": 50,
+   "w": 1600,
+   "h": 1067,
+   "w800": 800,
+   "autor": "Bernard Gagnon",
+   "lic": {
+    "pt": "CC BY-SA 3.0",
+    "en": "CC BY-SA 3.0",
+    "es": "CC BY-SA 3.0",
+    "fr": "CC BY-SA 3.0"
+   },
+   "lic_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "alt": {
+    "pt": "Rua Arcadiana de Éfeso, larga e pavimentada de pedra, vista do grande teatro",
+    "en": "Arcadian Way in Ephesus, wide and paved with stone, seen from the Great Theatre",
+    "es": "Vía Arcadiana de Éfeso, ancha y pavimentada de piedra, vista desde el Gran Teatro",
+    "fr": "Voie arcadienne d'Éphèse, large et pavée de pierre, vue depuis le grand théâtre"
+   },
+   "cred": {
+    "pt": "Foto: Bernard Gagnon, CC BY-SA 3.0",
+    "en": "Photo: Bernard Gagnon, CC BY-SA 3.0",
+    "es": "Foto: Bernard Gagnon, CC BY-SA 3.0",
+    "fr": "Photo : Bernard Gagnon, CC BY-SA 3.0"
+   }
   }
  ],
  "delphi-and-olympia": [
@@ -2516,6 +2578,68 @@
     "en": "Photo: Ввласенко, CC BY-SA 3.0",
     "es": "Foto: Ввласенко, CC BY-SA 3.0",
     "fr": "Photo : Ввласенко, CC BY-SA 3.0"
+   }
+  },
+  {
+   "chave": "Ribeiro_Frio__Madeira__Portugal___Levada_zur_Forellenzucht_--7a93679f",
+   "t": "Ribeiro Frio (Madeira, Portugal), Levada zur Forellenzucht -- 2025 -- 1510.jpg",
+   "n": 7,
+   "fp": "File:Ribeiro_Frio_(Madeira,_Portugal),_Levada_zur_Forellenzucht_--_2025_--_1510.jpg",
+   "fx": 50,
+   "fy": 50,
+   "w": 1600,
+   "h": 2400,
+   "w800": 800,
+   "autor": "Dietmar Rabich",
+   "lic": {
+    "pt": "CC BY-SA 4.0",
+    "en": "CC BY-SA 4.0",
+    "es": "CC BY-SA 4.0",
+    "fr": "CC BY-SA 4.0"
+   },
+   "lic_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+   "alt": {
+    "pt": "Água de uma levada descendo em degraus, ao lado de uma escada de pedra, na mata de Ribeiro Frio, na Madeira",
+    "en": "Levada water running down steps beside a stone stairway in the woods at Ribeiro Frio, Madeira",
+    "es": "Agua de una levada bajando en escalones, junto a una escalera de piedra, en el bosque de Ribeiro Frio, en Madeira",
+    "fr": "L'eau d'une levada descendant en gradins, le long d'un escalier de pierre, dans les bois de Ribeiro Frio, à Madère"
+   },
+   "cred": {
+    "pt": "Foto: Dietmar Rabich, CC BY-SA 4.0",
+    "en": "Photo: Dietmar Rabich, CC BY-SA 4.0",
+    "es": "Foto: Dietmar Rabich, CC BY-SA 4.0",
+    "fr": "Photo : Dietmar Rabich, CC BY-SA 4.0"
+   }
+  },
+  {
+   "chave": "Madeira_-_Levada_das_25_Fontes__24598119166_-7d5e8758",
+   "t": "Madeira - Levada das 25 Fontes (24598119166).jpg",
+   "n": 19,
+   "fp": "File:Madeira_-_Levada_das_25_Fontes_(24598119166).jpg",
+   "fx": 50,
+   "fy": 60,
+   "w": 1600,
+   "h": 2400,
+   "w800": 800,
+   "autor": "Mike Finn (muffinn)",
+   "lic": {
+    "pt": "CC BY 2.0",
+    "en": "CC BY 2.0",
+    "es": "CC BY 2.0",
+    "fr": "CC BY 2.0"
+   },
+   "lic_url": "https://creativecommons.org/licenses/by/2.0/",
+   "alt": {
+    "pt": "Caminho de pedra ao lado do canal da Levada das 25 Fontes, na Madeira",
+    "en": "Stone path beside the channel of the Levada das 25 Fontes, Madeira",
+    "es": "Camino de piedra junto al canal de la Levada das 25 Fontes, en Madeira",
+    "fr": "Chemin de pierre le long du canal de la Levada das 25 Fontes, à Madère"
+   },
+   "cred": {
+    "pt": "Foto: Mike Finn (muffinn), CC BY 2.0",
+    "en": "Photo: Mike Finn (muffinn), CC BY 2.0",
+    "es": "Foto: Mike Finn (muffinn), CC BY 2.0",
+    "fr": "Photo : Mike Finn (muffinn), CC BY 2.0"
    }
   }
  ]
