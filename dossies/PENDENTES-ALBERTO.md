@@ -501,3 +501,4 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 20h02 e 20h04: PUBLICADO 2 vezes: decisões de 19h37 (3 histórias fora, 3 de volta corrigidas, Facebook fora do rodapé, itineraries leva a Rotas e caminhos, menu 3.59). Visto: Uma foto, uma história (pt, escuro, tablet). NÃO visto: páginas de autor e o domínio oficial pelo link secreto.
 - PERGUNTA NOVA (até 30/12): Google na abertura, modo brando (recomendado) ou firme? Nenhum guia relido por pessoa consta no repositório; no firme, os 2.012 endereços de guias ficam fora do Google.
 - PERGUNTAS para confirmar (sem pressa): DECISOES-ALBERTO.md, seção 8.
+- 20h17: DECISÃO dele, PRIORIDADES DE 26/12: (1) ligar o Google Search Console (ele, no computador, com passo a passo; guia em dossies/SEO-ABERTURA-2026-12-25.md); (2) os consertos menores de SEO, como a imagem de compartilhamento.
