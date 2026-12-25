@@ -1,0 +1,184 @@
+# Lote 2: guias 61 a 120 de prioridade.json. Formato: slug na linha, "C:" categorias do Commons, "B:" buscas por texto (separadas por |).
+# Mudar as linhas de um guia refaz só esse guia. Categoria errada não trava: o buscador procura a parecida e anota em resultados.
+# Aprendido no lote 1: a categoria tem de ter o nome exato do Commons (muitas vezes na língua do lugar); a 1ª e a 2ª são as que mais rendem; cada consulta aponta para uma vista diferente da foto atual.
+# Conferidos no Commons (24/12/2026): Geirangerfjorden, De syv søstrene, Sognefjorden, Aurlandsfjorden, Flåmsbana, Hardangerfjorden, Meda'in Saleh, Elephant rock Al-'Ula, Chouara Tannery, Bab Bou Jeloud, Lascaux 4, Llanganuco, Serranía de Hornocal. Os outros nomes de categoria não foram conferidos.
+dubrovnik
+C: Old Town (Dubrovnik) | Walls of Dubrovnik | Stradun (Dubrovnik) | Lokrum
+B: Dubrovnik city walls walk | Dubrovnik Stradun evening | Dubrovnik old harbour | Lokrum island Dubrovnik | Lovrijenac fortress
+cliffs-of-moher
+C: Cliffs of Moher | O'Brien's Tower | The Burren
+B: Cliffs of Moher sunset | O'Brien's Tower Moher | Cliffs of Moher puffin | Cliffs of Moher from sea | Burren limestone Clare
+bryce-canyon-national-park
+C: Bryce Canyon National Park | Thor's Hammer (Bryce Canyon) | Navajo Loop Trail | Hoodoos in Bryce Canyon National Park
+B: Bryce Canyon Thor's Hammer | Bryce Canyon snow | Bryce Canyon Navajo Loop Wall Street | Bryce Canyon Queens Garden trail | Bryce Canyon night sky
+arches-canyonlands-moab
+C: Arches National Park | Mesa Arch | Landscape Arch | Canyonlands National Park
+B: Mesa Arch sunrise | Landscape Arch Utah | Double Arch Arches National Park | Island in the Sky Canyonlands Green River Overlook | Dead Horse Point
+grand-teton-national-park
+C: Grand Teton National Park | Jenny Lake | Mormon Row Historic District | Animals of Grand Teton National Park
+B: Mormon Row barn Teton | Schwabacher Landing | Jenny Lake Teton | Snake River Overlook Teton | Grand Teton moose
+geirangerfjord
+C: Geirangerfjorden | De syv søstrene | Geiranger | Ørnesvingen
+B: Geirangerfjorden De syv søstre | Geiranger village | Geirangerfjord ferry | Skageflå | Dalsnibba Geiranger
+sognefjord
+C: Sognefjorden | Urnes stave church | Flåmsbana | Aurlandsfjorden
+B: Stegastein Aurland | Urnes stavkirke | Flåmsbana | Nigardsbreen | Borgund stave church
+trolltunga
+C: Trolltunga | Ringedalsvatnet | Odda | Hardangerfjorden
+B: Trolltunga hike | Ringedalsvatnet Skjeggedal | Trolltunga trail snow | Låtefossen Odda | Hardangerfjord orchard
+giants-causeway
+C: Giant's Causeway | Causeway Coast | Carrick-a-Rede Rope Bridge | Dunluce Castle
+B: Giant's Causeway basalt columns | Giant's Causeway sunset | Carrick-a-Rede rope bridge | Dunluce Castle Antrim | Giant's Causeway organ
+pamukkale
+C: Pamukkale | Hierapolis | Theatre of Hierapolis | Cleopatra Pools (Hierapolis)
+B: Pamukkale travertine terraces | Hierapolis theatre | Hierapolis necropolis | Pamukkale visitors barefoot | Hierapolis Frontinus gate
+ephesus
+C: Ephesus | Library of Celsus | Great Theatre (Ephesus) | Terrace houses in Ephesus
+B: Ephesus Curetes Street | Ephesus great theatre | Ephesus terrace houses mosaic | Temple of Hadrian Ephesus | Ephesus cat
+delphi-and-olympia
+C: Tholos of Delphi | Ancient theatre of Delphi | Temple of Apollo (Delphi) | Archaeological site of Olympia
+B: Delphi Tholos Athena Pronaia | Delphi theatre view | Charioteer of Delphi | Olympia Philippeion | Ancient Olympia stadium
+hegra-alula
+C: Meda'in Saleh | Qasr al-Farid | Al-'Ula | Elephant rock, Al-'Ula
+B: Qasr al-Farid tomb | Hegra AlUla tombs | AlUla old town | Elephant Rock AlUla | العلا مدائن صالح
+kathmandu-valley
+C: Swayambhunath | Patan Durbar Square | Bhaktapur Durbar Square | Pashupatinath Temple
+B: Swayambhunath stupa monkey | Patan Durbar Square temple | Bhaktapur Nyatapola | Pashupatinath Bagmati | Kathmandu Durbar Square
+varanasi
+C: Ghats in Varanasi | Dashashwamedh Ghat | Boats in Varanasi | Sarnath
+B: Varanasi Ganga aarti | Varanasi Ganges boat sunrise | Dashashwamedh Ghat | Dhamek Stupa Sarnath | Varanasi narrow lane
+samarkand-bukhara-khiva
+C: Shah-i-Zinda | Po-i-Kalyan | Itchan Kala | Gur-e-Amir
+B: Shah-i-Zinda Samarkand | Kalyan minaret Bukhara | Khiva Kalta Minor | Itchan Kala walls Khiva | Gur Emir dome interior
+lhasa-potala-palace
+C: Potala Palace | Jokhang | Barkhor | Sera Monastery
+B: Jokhang temple Lhasa roof | Barkhor pilgrims | Potala Palace pilgrims | Sera monastery debate | 布达拉宫
+luang-prabang
+C: Wat Xieng Thong | Kuang Si Falls | Haw Pha Bang | Pak Ou Caves
+B: Wat Xieng Thong Luang Prabang | Kuang Si waterfall | Luang Prabang Mekong boat | Luang Prabang Royal Palace | Pak Ou Buddha cave
+ayutthaya-and-sukhothai
+C: Wat Phra Si Sanphet | Wat Mahathat (Ayutthaya) | Wat Chaiwatthanaram | Wat Si Chum
+B: Ayutthaya Buddha head tree roots | Wat Chaiwatthanaram sunset | Wat Phra Si Sanphet chedi | Wat Si Chum Buddha Sukhothai | วัดไชยวัฒนาราม
+fez-medina
+C: Chouara Tannery | Bou Inania Madrasa (Fes) | Bab Bou Jeloud | Al-Attarine Madrasa
+B: Fes tannery Chouara | Bab Boujloud Fes | Bou Inania madrasa Fez courtyard | Fes el Bali street | Al-Attarine Madrasa zellige
+merzouga-erg-chebbi
+C: Erg Chebbi | Merzouga | Camels in Morocco | Dayet Srji
+B: Erg Chebbi dunes camel | Merzouga desert camp | Merzouga caravan Sahara | Erg Chebbi night stars | Dayet Srij flamingos
+old-havana
+C: Catedral de La Habana | Plaza de la Catedral, Havana | Malecón, Havana | Automobiles in Havana
+B: Havana Cathedral square | Havana Malecón | La Habana Vieja street | Havana classic car Capitolio | Castillo del Morro Habana
+dead-sea
+C: Dead Sea | Salt formations in the Dead Sea | Masada | Wadi Mujib
+B: Dead Sea salt crystals | Dead Sea floating person | Dead Sea Jordan shore | Masada Dead Sea view | Ein Gedi
+svalbard
+C: Longyearbyen | Pyramiden | Ursus maritimus in Svalbard | Glaciers of Svalbard
+B: Longyearbyen houses | Svalbard polar bear | Pyramiden Svalbard | Svalbard glacier Kongsfjorden | Svalbard reindeer
+tongariro-alpine-crossing
+C: Tongariro Alpine Crossing | Mount Ngauruhoe | Red Crater | Blue Lake (Tongariro)
+B: Mount Ngauruhoe | Red Crater Tongariro | Tongariro Crossing hikers | Tongariro South Crater | Tama Lakes Tongariro
+aoraki-mount-cook
+C: Aoraki / Mount Cook | Hooker Valley Track | Tasman Glacier | Lake Pukaki
+B: Hooker Valley track swing bridge | Lake Pukaki Mount Cook | Tasman Lake icebergs | Mueller Hut | Mount Cook lily
+na-pali-coast
+C: Nā Pali Coast State Park | Kalalau Valley | Kalalau Trail | Hanakāpīʻai Beach
+B: Kalalau Lookout Kauai | Kalalau Trail | Hanakapiai Falls | Na Pali Coast sea cave | Na Pali Coast aerial
+rocky-mountain-national-park
+C: Rocky Mountain National Park | Longs Peak | Trail Ridge Road | Bear Lake (Colorado)
+B: Longs Peak Colorado | Dream Lake Rocky Mountain | Trail Ridge Road tundra | Rocky Mountain National Park elk | Sprague Lake reflection
+glacier-national-park-montana
+C: Glacier National Park (U.S.) | Going-to-the-Sun Road | Saint Mary Lake (Montana) | Lake McDonald
+B: Going-to-the-Sun Road | Saint Mary Lake Wild Goose Island | Lake McDonald Montana stones | Logan Pass mountain goat | Iceberg Lake Glacier National Park
+olympic-national-park
+C: Hoh Rain Forest | Ruby Beach | Rialto Beach | Sol Duc Falls
+B: Hoh Rainforest moss | Ruby Beach Washington | Rialto Beach sea stacks | Sol Duc Falls | Lake Crescent Washington
+sequoia-kings-canyon
+C: General Sherman (tree) | Moro Rock | Kings Canyon National Park | Giant Forest
+B: General Sherman tree | Moro Rock Sequoia | Kings Canyon Zumwalt Meadow | Sequoia National Park snow | Tunnel Log Sequoia
+great-smoky-mountains-appalachian-trail
+C: Great Smoky Mountains National Park | Cades Cove | Clingmans Dome | Appalachian Trail in Tennessee
+B: Cades Cove cabin | Newfound Gap Smoky Mountains | Laurel Falls Smoky Mountains | Smoky Mountains black bear | Great Smoky Mountains autumn
+route-66
+C: U.S. Route 66 in Arizona | U.S. Route 66 in New Mexico | U.S. Route 66 in Oklahoma | Cadillac Ranch
+B: Route 66 Seligman Arizona | Cadillac Ranch Amarillo | Route 66 neon motel Tucumcari | Hackberry General Store | Route 66 road sign desert
+everglades-national-park
+C: Everglades National Park | Alligator mississippiensis in Everglades National Park | Anhinga Trail | Shark Valley
+B: Everglades alligator | Anhinga Trail bird | Everglades mangrove Flamingo | Shark Valley Everglades | Everglades airboat sawgrass
+jasper-national-park
+C: Athabasca Falls | Columbia Icefield | Maligne Canyon | Icefields Parkway
+B: Athabasca Falls | Athabasca Glacier | Medicine Lake Jasper | Pyramid Lake Jasper | Jasper National Park elk
+mesa-verde-national-park
+C: Mesa Verde National Park | Spruce Tree House | Balcony House | Square Tower House
+B: Balcony House Mesa Verde | Spruce Tree House | Square Tower House | Mesa Verde Long House | Mesa Verde kiva
+bay-of-kotor
+C: Old Town of Kotor | Perast | Our Lady of the Rocks | Bay of Kotor
+B: Perast Montenegro | Our Lady of the Rocks Gospa od Škrpjela | Kotor old town square | Kotor cathedral Tryphon | Kotor cat
+hadrians-wall
+C: Sycamore Gap | Housesteads Roman Fort | Vindolanda | Chesters Roman Fort
+B: Hadrian's Wall Steel Rigg | Housesteads Roman Fort | Vindolanda excavation | Chesters bath house | Milecastle 39 Hadrian's Wall
+glencoe-scottish-highlands
+C: Glen Coe | Buachaille Etive Mòr | Glenfinnan Viaduct | Rannoch Moor
+B: Buachaille Etive Mòr | Glenfinnan Viaduct steam train | Rannoch Moor Lochan na h-Achlaise | Glen Etive | Highland cow Scotland
+transylvania
+C: Sighișoara Citadel | Brașov | Peleș Castle | Corvin Castle
+B: Sighișoara clock tower | Brașov Piața Sfatului | Viscri fortified church | Transfăgărășan road | Corvin Castle Hunedoara
+triglav-national-park
+C: Lake Bohinj | Triglav | Soča | Savica Falls
+B: Triglav summit | Soča river turquoise | Vršič pass | Triglav Lakes Valley | Vintgar gorge
+killarney-national-park
+C: Muckross House | Ross Castle | Torc Waterfall | Gap of Dunloe
+B: Muckross Abbey Killarney | Ross Castle Lough Leane | Torc Waterfall | Gap of Dunloe | Killarney red deer
+lake-district-national-park
+C: Derwentwater | Buttermere | Castlerigg Stone Circle | Windermere
+B: Castlerigg stone circle | Buttermere reflection | Derwentwater Friar's Crag | Ullswater Lake District | Striding Edge Helvellyn
+madeira-levadas-and-peaks
+C: Levadas of Madeira | Pico Ruivo | Ponta de São Lourenço | Fanal, Madeira
+B: Levada das 25 Fontes | Levada do Caldeirão Verde | Fanal Madeira laurissilva | Ponta de São Lourenço | Pico Ruivo Madeira trail
+caminito-del-rey
+C: Caminito del Rey | Desfiladero de los Gaitanes | El Chorro
+B: Caminito del Rey pasarela | Caminito del Rey puente colgante | Desfiladero de los Gaitanes | El Chorro Málaga embalse | Caminito del Rey visitors helmet
+picos-de-europa-national-park
+C: Naranjo de Bulnes | Lagos de Covadonga | Ruta del Cares | Fuente Dé
+B: Naranjo de Bulnes Picu Urriellu | Ruta del Cares | Fuente Dé teleférico | Picos de Europa rebeco | Bulnes Asturias pueblo
+samaria-gorge
+C: Samaria Gorge | Agia Roumeli | Omalos | White Mountains (Crete)
+B: Samaria gorge Iron Gates | Samaria gorge hikers | Agia Roumeli beach | kri-kri Crete goat | Φαράγγι της Σαμαριάς
+knossos-minoan-crete
+C: Knossos | Palace of Knossos | Phaistos | Heraklion Archaeological Museum
+B: Knossos palace north entrance bull | Knossos throne room | Knossos dolphin fresco | Phaistos palace Crete | Minoan pithoi Knossos
+st-peters-dome-vatican
+C: Interior of Saint Peter's Basilica in Vatican City | Dome of Saint Peter's Basilica | Saint Peter's Square | Via Francigena
+B: St Peter's Basilica dome interior | St Peter's Basilica Ponte Sant'Angelo night | view from St Peter's dome | Via Francigena Toscana | Bernini baldachin
+vezere-valley-lascaux
+C: Lascaux 4 | La Roque-Gageac | Les Eyzies-de-Tayac-Sireuil | Saint-Léon-sur-Vézère
+B: Lascaux IV Montignac | Les Eyzies falaise | Saint-Léon-sur-Vézère | La Madeleine troglodyte Tursac | Vézère rivière canoë
+landmannalaugar-laugavegur
+C: Landmannalaugar | Laugavegur (hiking trail) | Þórsmörk | Hrafntinnusker
+B: Laugavegur trail Iceland | Landmannalaugar hot spring | Brennisteinsalda | Álftavatn Iceland | Þórsmörk Iceland
+mulafossur-gasadalur
+C: Gásadalur | Vágar | Sørvágsvatn | Tindhólmur
+B: Múlafossur waterfall | Gásadalur village | Sørvágsvatn Trælanípa | Drangarnir Tindhólmur | Faroe Islands puffin Mykines
+rovaniemi-finnish-lapland
+C: Rovaniemi | Santa Claus Village | Auroras in Finland | Rangifer tarandus in Finland
+B: Rovaniemi Santa Claus Village Arctic Circle | Finnish Lapland reindeer | Lapland aurora Finland | Rovaniemi winter Ounasvaara | Arktikum Rovaniemi
+nordkapp-north-cape
+C: Nordkapp | Knivskjellodden | Honningsvåg | Magerøya
+B: Nordkapp globe midnight sun | North Cape Norway cliff | Honningsvåg harbour | Magerøya reindeer | Gjesværstappan puffin
+saxon-switzerland-national-park
+C: Bastei | Königstein Fortress | Schrammsteine | Lilienstein
+B: Basteibrücke Sächsische Schweiz | Festung Königstein Elbe | Schrammsteine | Lilienstein | Kuhstall Sächsische Schweiz
+colca-canyon
+C: Colca Canyon | Vultur gryphus in Peru | Chivay | Yanque
+B: Colca Canyon condor | Cruz del Cóndor | Colca terraces | Yanque iglesia Colca | Sangalle oasis Colca
+tayrona-ciudad-perdida
+C: Tayrona National Natural Park | Ciudad Perdida | Cabo San Juan del Guía | Sierra Nevada de Santa Marta
+B: Tayrona Cabo San Juan | Parque Tayrona playa | Ciudad Perdida Colombia terraces | Kogi Sierra Nevada Santa Marta | Tayrona Arrecifes
+huascaran-cordillera-blanca
+C: Laguna 69 | Huascarán | Alpamayo | Llanganuco
+B: Laguna 69 Huaraz | Huascarán Yungay | Llanganuco laguna | Santa Cruz trek Cordillera Blanca | Puya raimondii Áncash
+cotopaxi-volcano
+C: Cotopaxi | Cotopaxi National Park | Limpiopungo | Refugio José Rivas
+B: Cotopaxi volcano Ecuador | Cotopaxi crater climbers | Cotopaxi wild horses | Refugio José Rivas Cotopaxi | Cotopaxi Quito view
+quebrada-de-humahuaca
+C: Quebrada de Humahuaca | Serranía de Hornocal | Pucará de Tilcara | Purmamarca
+B: Hornocal Humahuaca | Pucará de Tilcara | Purmamarca pueblo | Salinas Grandes Jujuy | Garganta del Diablo Tilcara
