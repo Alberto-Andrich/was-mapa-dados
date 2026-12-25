@@ -37,7 +37,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 79 | **COBRAR** (hoje à tarde ou 26/12) | 25/12 09h57 | Fotos de Marrakech para a galeria vazia. Ele: "mando sim, mas não posso agora; pode me cobrar hoje mais à tarde ou amanhã" | Mandar as fotos |
 | 80 | Média | 25/12 09h57 | **A FAZER: texto dos 13 programas da WAS**, escondidos em "O que fazemos" por ordem dele até terem descrição: Ambassadors Program, Mais Verde Que Nunca, WASbases, WAScamp, WAScampus, WASconservation, WASculture, WASchampions, WASbrothers, WASlives, WAS Official Expeditions, WASrescue, WASscience | Uma ou duas frases de cada um, quando puder |
 | 81 | Média | 25/12 09h57 | **Reportagem Huni Kuin fora do ar por ordem dele**: precisa ser mais bem trabalhada. A galeria (26 quadros) também espera. Sobre o direito das imagens: "acho que temos" (confirmar antes de voltar) | Dizer o que quer melhorar; confirmar o direito das imagens |
-| 82 | **Alta** | 25/12 09h57 | 29 textos antigos de "Conteúdo Geral": ele perguntou o que são; explicado em 25/12 | Publicar a entrada com todos, só com os escolhidos, ou deixar como está |
+| 82 | Depois do lançamento (**COBRAR** em janeiro) | 25/12 11h41 | **29 textos do blog antigo FORA DO SITE por ordem dele**: "todos vão ficar fora por enquanto; anote para me cobrar depois, ver quais vão entrar e onde; textos antigos não nos interessam agora". Inclui a matéria antiga de Marrakech. Nada apagado: backup-webflow/textos-gerais-fora-2026-12-25/LEIA.md | Em janeiro: escolher quais entram e onde |
 | 83 | **Alta** | 25/12 09h57 | Migrações humanas: proposta mostrada na tela em 25/12 (15 temas; dossiês em ESTUDO-MIGRACOES) | Dizer quais aprova |
 | 84 | Média | 25/12 09h57 | Ano de nascimento de Beto Pandiani: ele já perguntou, sem resposta (época de festas) | Avisar quando souber |
 | 85 | **Alta** (até 30/12) | 25/12 11h | "Uma foto, uma história", 5 histórias retidas. De Volta às Origens da Terra (texto dele): três trocas de geologia. Onça-pintada: tirar "20 mil", sem fonte. Nos Trilhos da Vida: aviso de não deitar nem andar em trilhos. Caiaque vs Lava e As Aparências Enganam: dúvidas de data com os autores | Dizer "pode aplicar"; perguntar as datas ao Alexandre Socci (2012 ou 2013?) e ao Arthur Simões (ataque aos espanhóis no Iêmen) |
@@ -45,6 +45,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 87 | Média | 25/12 11h | Arthur Simões: texto certo de "Um Amigo na Fronteira" (o que está lá é o de "Nos Trilhos da Vida") | Pedir ao Arthur |
 | 88 | Média | 25/12 11h | West Coast Trail: guia pronto, falta ler um boletim do parque que recusa o nosso leitor: https://parks.canada.ca/pn-np/bc/pacificrim/bulletins/6F9E8E5E-90C4-46AA-8AED-64C5FADCBD45 | Abrir e mandar a captura |
 | 89 | Média | 25/12 11h | As 2 fotos da matéria Huni Kuin na página do livro Una Isi Kayawa | Ficam ou saem? |
+| 90 | **Alta** (até 30/12) | 25/12 11h55 | "Um Amigo na Fronteira" e as 5 histórias retidas ainda abrem com o texto antigo, em português, pelas páginas de autor, pelo endereço direto e pela busca. Tirar do site, como os 29, até ficarem certas? | Sim ou não |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 
@@ -445,3 +446,5 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - A FAZER: item "Uma foto, uma história" no menu (3.57).
 - 11h29 e 11h33: PUBLICADO: menu 3.57 (item "Uma foto, uma história"), historia-1.0.2 (título legível no tema claro). Conferido em inglês e espanhol, claro e escuro, computador; menu conferido em inglês.
 - FIM DO WAS INICIAL 76. Próximo: WAS Inicial 77.
+- 11h48: 29 textos do blog antigo fora do site (despublicados, 0 na busca, endereços levam à página inicial, 4 línguas). Porteiro testado: 25.580 pedidos iguais, 232 mudaram, 0 erro. Publicado 2 vezes.
+- ACHADO 11h47, home em francês: os links do Radar ("Voir tout le Radar" e "Mémoire du Radar") apontam para /fr/fr/radar. Consertar e ver en e es.
