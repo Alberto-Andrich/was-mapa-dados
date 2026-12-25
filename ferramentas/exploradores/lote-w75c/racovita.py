@@ -3,7 +3,7 @@ from comum import *
 P = dict(
  nome='Emil Racoviță', slug='emil-racovita', genero='m', nome_curto=I('Racoviță'),
  **cat('Cavernas e mundo subterrâneo, Polos, Ciência', '1868–1947', '1868–1947', '1868–1947', '1868–1947'),
- ordem=I('Racoviță, Emil'), paises='ro fr es be aq', pais_principal='ro', nasc='1868-11-15', morte='1947-11-19', sameAs=['https://en.wikipedia.org/wiki/Emil_Racovi%C8%9B%C4%83'],
+ ordem=I('Racoviță, Emil'), paises='ro fr es be aq', pais_principal='ro', nasc='1868-11-15', morte='1947-11', sameAs=['https://en.wikipedia.org/wiki/Emil_Racovi%C8%9B%C4%83'],
  nacionalidade=L('Romeno', 'Romanian', 'Rumano', 'Roumain'), publicado_em='2026-12-24T12:42:00',
  resumo=L('Biólogo romeno que passou um inverno preso no gelo da Antártida e, depois, um bichinho branco achado numa caverna de Maiorca mudou sua vida. Criou a ciência da vida subterrânea e o primeiro instituto de espeleologia do mundo.',
           'Romanian biologist who spent a winter trapped in Antarctic ice; then a small white creature found in a cave in Mallorca changed his life. He founded the science of underground life and the world’s first institute of speleology.',
@@ -25,7 +25,7 @@ P = dict(
           L('A água transparente das Cuevas del Drach, em Maiorca, onde ele achou o crustáceo cego.', 'The clear water of the Drach caves, in Mallorca, where he found the blind crustacean.', 'El agua transparente de las Cuevas del Drach, en Mallorca, donde halló el crustáceo ciego.', 'L’eau transparente des grottes du Drach, à Majorque, où il trouva le crustacé aveugle.'))),
  fatos=[L('Emil Gheorghe Racoviță, também escrito Racovitza', 'Emil Gheorghe Racoviță, also spelled Racovitza', 'Emil Gheorghe Racoviță, también escrito Racovitza', 'Emil Gheorghe Racoviță, aussi écrit Racovitza'),
         L('15 de novembro de 1868, em Iași, Romênia', '15 November 1868, in Iași, Romania', '15 de noviembre de 1868, en Iași, Rumanía', '15 novembre 1868, à Iași, Roumanie'),
-        L('19 de novembro de 1947, em Cluj, Romênia', '19 November 1947, in Cluj, Romania', '19 de noviembre de 1947, en Cluj, Rumanía', '19 novembre 1947, à Cluj, Roumanie'),
+        L('17 ou 19 de novembro de 1947 (as fontes divergem), em Cluj, Romênia', '17 or 19 November 1947 (sources differ), in Cluj, Romania', '17 o 19 de noviembre de 1947 (las fuentes no coinciden), en Cluj, Rumanía', '17 ou 19 novembre 1947 (les sources divergent), à Cluj, Roumanie'),
         L('Zoólogo, explorador polar e espeleólogo', 'Zoologist, polar explorer and speleologist', 'Zoólogo, explorador polar y espeleólogo', 'Zoologiste, explorateur polaire et spéléologue'),
         L('Fundou a biologia das cavernas', 'Founded the biology of caves', 'Fundó la biología de las cuevas', 'Fonda la biologie des grottes')],
  secoes=[
