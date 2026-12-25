@@ -46,7 +46,8 @@
    "img": "8bd18a8d71",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/025_Humpback_whale_at_Disko_Bay_%28Greenland%29_Photo_by_Giles_Laurent.jpg/1920px-025_Humpback_whale_at_Disko_Bay_%28Greenland%29_Photo_by_Giles_Laurent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Giles Laurent, Wikimedia Commons, CC BY-SA 4.0"
+   "img_credito": "Giles Laurent, Wikimedia Commons, CC BY-SA 4.0",
+   "foco": 50
   },
   {
    "id": "63fd8ac6d2",
@@ -140,7 +141,8 @@
    "img": "57cbe2cf6d",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Eastern_Lowland_Gorilla_Infant_in_Kahuzi_Biega_National_Park.jpg/1920px-Eastern_Lowland_Gorilla_Infant_in_Kahuzi_Biega_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Joe McKenna from San Diego, California, Wikimedia Commons, CC BY 2.0"
+   "img_credito": "Joe McKenna from San Diego, California, Wikimedia Commons, CC BY 2.0",
+   "foco": 50
   },
   {
    "id": "65b5bea336",
@@ -187,7 +189,8 @@
    "img": "65b5bea336",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Batura_Muztagh_Iss.jpg/1920px-Batura_Muztagh_Iss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "NASA, Wikimedia Commons, Public domain"
+   "img_credito": "NASA, Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "978de1371f",
@@ -234,7 +237,8 @@
    "img": "978de1371f",
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Little_Red_Dots_%28NIRCam_Image%29_%282025-101%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "img_ilustr": true,
-   "img_credito": "Image: NASA, ESA, CSA, STScI, Dale Kocevski (Colby College), Wikimedia Commons, Public domain"
+   "img_credito": "Image: NASA, ESA, CSA, STScI, Dale Kocevski (Colby College), Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "h-champlain-1635",
