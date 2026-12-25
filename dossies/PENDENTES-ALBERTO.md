@@ -384,3 +384,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - Menu: grupo "Antes de viajar" vira "Viajar com segurança" (para não repetir com "Antes de embarcar"). AVISAR.
 - 24/12 21h08: NUMERAÇÃO DOS FOTÓGRAFOS decidida: cinco dígitos, 00.001 a 99.999, padrão que não muda mais. No certificado: WAS-FT-00.001 (faz.py já formata e recusa o 13).
 - 24/12 21h09: CERTIFICADO DE GRATIDÃO: título e texto APROVADOS por ele. Falta a lista de nomes para emitir.
+- 24/12 21h37: LISTA PARA AGRADECER entregue em planilha privada (link só na conversa; dados fora do repositório). Perguntas abertas: cargo de Socci e Balestieri; 17 "ainda não nomeados" no conselho honorário; Priscilla Swellen = Suelen?; nomes completos de 3 pessoas; 8 parceiros não publicados e 36 apoios de evento.
+- 24/12 21h27: galerias: 30 publicadas = todas na página. Rascunhos: Huni Kuin (26 quadros do Sobre as Asas, pede aval dele) e Marrakech (sem fotos; ele precisa mandar). PERGUNTA ABERTA: publicar Huni Kuin?
+- 24/12 21h27: Mike O'Shea também recebe "/ WAS" (teaser e galeria).
+- 24/12 21h36: NO AR: teaser 3.1.15, Antes de embarcar (11 páginas), menu 3.55, home com séries.
