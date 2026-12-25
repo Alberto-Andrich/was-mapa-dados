@@ -1,10 +1,10 @@
 {
- "at": "2026-12-25T16:52:15Z",
+ "at": "2026-12-25T20:29:37Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 0,
+ "hoje": 2,
  "dias": {
-  "2026-12-25": 0,
+  "2026-12-25": 2,
   "2026-12-24": 92,
   "2026-12-23": 0,
   "2026-12-22": 0,
@@ -20,6 +20,22 @@
   "2026-12-12": 0
  },
  "itens": [
+  {
+   "t": "2026-12-25T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Niède Guidon",
+   "link": "https://was-mirror.webflow.io/explorers/niede-guidon",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-25T12:00-03:00",
+   "hora": false,
+   "secao": "Grandes exploradores",
+   "titulo": "Keish",
+   "link": "https://was-mirror.webflow.io/explorers/keish-skookum-jim",
+   "publicado": false
+  },
   {
    "t": "2026-12-24T12:00-03:00",
    "hora": false,
@@ -322,22 +338,6 @@
    "secao": "Grandes exploradores",
    "titulo": "Hasekura Tsunenaga",
    "link": "https://was-mirror.webflow.io/explorers/hasekura-tsunenaga",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Grandes exploradores",
-   "titulo": "Nakahama Manjirō",
-   "link": "https://was-mirror.webflow.io/explorers/nakahama-manjiro",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Destinos",
-   "titulo": "Ilha de Marajó e Salar de Uyuni refeitos com segunda",
-   "link": "https://was-mirror.webflow.io/destinations",
    "publicado": false
   }
  ]
