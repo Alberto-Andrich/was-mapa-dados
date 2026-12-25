@@ -484,3 +484,10 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - FOTOS LOTE 3: busca pronta, escolha em andamento.
 - 16h27 e 16h29: PUBLICADO 2 vezes: mapa v101 (28 fichas), 9 territórios (222), fotos do lote 3 (36 guias) e reforço (Madeira, Éfeso). PERGUNTA NOVA 15: card do guia no mapa mostrar também fechamentos (Huascarán, Fuji, Manaslu, Tubbataha). Todas as perguntas abertas: RELATORIO-PENDENCIAS-2026-12-25-1640.md.
 - FIM DO WAS INICIAL 78. Próximo: WAS Inicial 79.
+
+## 25/12/2026, fim da tarde (chat 79)
+- 17h24 e 17h26: PUBLICADO 2 vezes (espelho e oficial, atrás do porteiro; contagem regressiva conferida depois): perfis de Niède Guidon e Keish; mapa v102, mini-mapas (exploradores v141, destinos v85, reportagens v4 em 14 páginas) com avisos do Paquistão em 6 fichas; 5 guias (K2, Nanga Parbat, Broad Peak, Gasherbrum I, Hunza); Antes de embarcar 1.0.28 (visto de visitante do Reino Unido suspenso para eritreus); Radar "volta dos animais" corrigido (Laos saiu da lista dos tigres; entraram baleia-sei e órix) e preço da licença em Bwindi; texto alternativo da foto principal de 273 destinos, 4 línguas (worker/alts-destinos.js, home atlas 1.0.40).
+- 17h30: no ar pelo Worker: 5 fatos na Linha do tempo e no Neste dia, cartão do Radar.
+- VISTO na tela: Guidon (pt, claro, computador), Keish (fr, claro e escuro, celular), Reino Unido com passaporte da Eritreia (pt, escuro, celular). NÃO visto: mapa v102 (só num navegador de verdade), guias do Paquistão, Radar, home.
+- FALTA: Guidon e Keish no mapa dos exploradores (nascimentos.json e ficha). Bwindi: os 1.063 gorilas são dos censos de 2015 e 2018.
+- PERGUNTA NOVA: foto de Ulu Temburong (Brunei): o crédito só diz "Bornéu", sem prova de que é o parque. Trocar? (lista de outras em ferramentas/alts/principais/SEGUNDA-LEITURA.md)
