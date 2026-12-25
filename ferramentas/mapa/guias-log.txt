@@ -1,5 +1,5 @@
-fotos por guia: {'1 ou 2': 304, '3 ou mais': 198}
-publicados 502 | no mapa 502 | fora do mapa 0
+fotos por guia: {'1 ou 2': 304, '3 ou mais': 199}
+publicados 503 | no mapa 503 | fora do mapa 0
 alerta 2 (não viaje): 49 | alerta 1 (cautela): 7
 {'sem foto com crédito': 0, 'no mar, perto da costa': 75, 'a menos de 25 km da fronteira': 14}
 sem categoria: burkina-faso, cameroon, central-african-republic, chad, ganvie, inle-lake, kola-superdeep-borehole, la-corbiere-jersey, lake-titicaca, libya, mali, niger, nigeria, rovaniemi-finnish-lapland, somalia, south-sudan, sudan, western-sahara
