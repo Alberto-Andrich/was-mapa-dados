@@ -16,4 +16,4 @@ jobs:
         run: |
           set -f
           for p in $(echo "$PAGINAS" | cut -d' ' -f1-5); do case "$p" in /*) ;; *) continue;; esac
-            echo "== $p"; curl -sL --compressed "https://was-mirror.webflow.io$p" | grep -oE '<img[^>]*>' | cut -c1-700 | head -40; sleep 1; done
+            echo "== $p"; curl -sL --compressed "https://was-mirror.webflow.io$p" | grep -oE '<img[^>]*>' | sed -E 's/(alt="[^"]{60})[^"]*/\1…/; s/ srcset="[^"]*"//' | cut -c1-500 | head -60; sleep 1; done
