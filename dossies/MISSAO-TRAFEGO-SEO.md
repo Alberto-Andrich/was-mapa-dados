@@ -41,3 +41,8 @@ Conta de 23/12: uma leitura completa da busca pesa cerca de 230 a 250 MB (medido
 ### 24/12/2026, 8h20 (chat 74)
 - Busca: 158 fichas de /staff tinham pedaço de código (`'+esc(n)+'`) no lugar do nome, em 636 registros. O gerador do índice (`ferramentas/busca/gerar_indice.py`) agora ignora os scripts e limpa os restos sem reler as páginas (sem gasto no Webflow).
 - Descrições com número velho corrigidas (vão ao ar na próxima publicação): /world/routes-and-trails (pt, "mais de 130" para "cerca de 300"; são 301) e /world/historic-expeditions (4 línguas, sem número). Desfazer: textos antigos em v1/busca/indice.json do commit bb387270.
+
+### 25/12/2026, 01h16 (chat 76): línguas
+- O H1 da home e do mapa saía em português nas 4 línguas. O porteiro agora entrega na língua da página (`H1` e `titulo` em worker/porteiro.js), sem mexer no Webflow.
+- Título de busca dos Aventureiros traduzido em en, es e fr. Francês completo em /about/what-we-do e em 4 itens do Histórico.
+- Falta: H1 em /downloads/was-logo, /world/explorers-and-adventurers, /world/itineraries e /about/activity-history.
