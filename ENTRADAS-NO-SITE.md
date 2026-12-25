@@ -973,3 +973,30 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 24/12/2026 · Grandes exploradores · Ang Tharkay · /explorers/ang-tharkay · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
 - 24/12/2026 · Grandes exploradores · Zhang Qian · /explorers/zhang-qian · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
 - 24/12/2026 · Grandes exploradores · Xu Xiake · /explorers/xu-xiake · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Auguste Mariette · /explorers/auguste-mariette · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Irmãos Wright · /explorers/wright-brothers · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Annette Laming-Emperaire · /explorers/annette-laming-emperaire · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Duarte Pacheco Pereira · /explorers/duarte-pacheco-pereira · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Alonso de Hojeda · /explorers/alonso-de-hojeda · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Ootah, Egingwah, Seegloo e Ooqueah · /explorers/ootah-egingwah-seegloo-ooqueah · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Wally Herbert · /explorers/wally-herbert · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Zakaria Goneim · /explorers/zakaria-goneim · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Odorico de Pordenone · /explorers/odoric-of-pordenone · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Ralph Plaisted · /explorers/ralph-plaisted · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Jean-Philippe Lauer · /explorers/jean-philippe-lauer · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Khaemwaset · /explorers/khaemwaset · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Ahmed Hassanein · /explorers/ahmed-hassanein · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Leão, o Africano · /explorers/leo-africanus · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Al-Biruni · /explorers/al-biruni · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Shoqan Walikhanov · /explorers/shoqan-walikhanov · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Radhanath Sikdar · /explorers/radhanath-sikdar · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Ali, assistente de Wallace · /explorers/ali-wallace · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Te Rangi Hīroa (Peter Buck) · /explorers/te-rangi-hiroa · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Julio C. Tello · /explorers/julio-c-tello · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Ida Pfeiffer · /explorers/ida-pfeiffer · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Emil Racoviță · /explorers/emil-racovita · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Grandes exploradores · Dorothy Garrod · /explorers/dorothy-garrod · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 24/12/2026 · Destinos · Saqqara · /destinations/saqqara · guia novo, 4 línguas
+- 24/12/2026 · Destaque do Plantão · Saqqara e Khaemwaset · /news-features/saqqara-khaemwaset (coleção 6b2dbfd092479ff5b0b93380, modelo 6b2dbfd092479ff5b0b933ba) · bloco no alto de /news-now, plantao-1.0.24
+- 24/12/2026 · Mapa da aventura · v99 (desfazer: v98 no rodapé da página)
+- 24/12/2026 · Destinos · galerias de fotos em 60 guias (lote 01)

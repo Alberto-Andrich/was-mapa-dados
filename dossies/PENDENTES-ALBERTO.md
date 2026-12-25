@@ -388,3 +388,8 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 24/12 21h27: galerias: 30 publicadas = todas na página. Rascunhos: Huni Kuin (26 quadros do Sobre as Asas, pede aval dele) e Marrakech (sem fotos; ele precisa mandar). PERGUNTA ABERTA: publicar Huni Kuin?
 - 24/12 21h27: Mike O'Shea também recebe "/ WAS" (teaser e galeria).
 - 24/12 21h36: NO AR: teaser 3.1.15, Antes de embarcar (11 páginas), menu 3.55, home com séries.
+- 24/12 22h14: a lista de pessoas fica com ele; ele devolve atualizada. NENHUM certificado antes disso.
+- 24/12 22h15: mensagem de WhatsApp (Natal, certificado, pedido de e-mail, link do teaser) entregue em pt e en; ele envia uma a uma.
+- 24/12 22h36: NO AR: Destaque do Plantão, guia de Saqqara, 9 exploradores (Mariette e W75b), 60 galerias. 23h09: 14 exploradores (W75c), total 301, e mapa v99. PEDIDO A ELE: abrir o mapa no celular e no computador (o navegador daqui não desenha o mapa).
+- Cloudflare: build com 20.106 arquivos passou; o teto agora é 100 mil.
+- Khaemwaset e o Destaque: reler a notícia em 28 e 30/12.
