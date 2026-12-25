@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-25T06:37+00:00",
+ "gerado": "2026-12-25T10:50+00:00",
  "status": {
   "sd-sci": "ok 46 de 60",
   "sd-env": "ok 35 de 60",
@@ -15,11 +15,47 @@
   "nasa-iotd": "ok 7 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 1 de 15",
-  "explorersweb": "ok 21 de 63",
+  "explorersweb": "ok 22 de 63",
   "gripped": "ok 9 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "65b5bea336",
+   "feed": "explorersweb",
+   "fonte": "ExplorersWeb",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Top 10 Expeditions of 2026: #6 -- New Japanese Route on Koz Sar",
+   "link": "https://explorersweb.com/top-10-expeditions-of-2026-6-new-japanese-route-on-koz-sar/",
+   "data": "2026-12-25T08:00:26+00:00",
+   "desc": "In two weeks on the mountain, over 39 exposed pitches, the three-man team dealt with falls, injuries, loose rocks, and a deluge of running water.",
+   "img": ""
+  },
+  {
+   "id": "eef6f19add",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "‘Strange laughter’: Zanzibar’s small, furry elephant cousin could fall silent",
+   "link": "https://news.mongabay.com/2026/12/strange-laughter-zanzibars-small-furry-elephant-cousin-could-fall-silent/",
+   "data": "2026-12-25T07:04:29+00:00",
+   "desc": "Zoologist Hanna Rosti spends a lot of evenings listening to eastern tree hyrax calls. What she’s heard recently on Unguja, the main island in the Zanzibar archipelago, Tanzania, is worrying. Rosti is one of a number of scientists convinced that Zanzibar’s tree hyraxes, furry marmot-sized mammals related to elephants, are a distinct species from similar […]",
+   "img": ""
+  },
+  {
+   "id": "17028cbe25",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
+   "link": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+   "data": "2026-12-25T07:00:39+00:00",
+   "desc": "SAN JUAN and BAYAMÓN, Puerto Rico — On July 3, 2025, a manatee surfaced in the fishing harbor of Le Moule, on the eastern coast of France’s Caribbean department of Guadeloupe. She was the first free-ranging manatee confirmed in Guadeloupe’s waters in about 100 years. She came with a history. She still wore a tracking […]",
+   "img": ""
+  },
   {
    "id": "c10c022357",
    "feed": "nasa-news",
@@ -942,30 +978,6 @@
    "link": "https://explorersweb.com/top-10-expeditions-of-2026-9-cross-canada-canoeists/",
    "data": "2026-12-22T08:05:06+00:00",
    "desc": "Will Vyse, Nolan Aziz, and Georges Kirijian weren't the first to paddle across Canada in one year, but their 8,100km route might be the most interesting.",
-   "img": ""
-  },
-  {
-   "id": "669ac8434b",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Cashew boom puts sacred forests under pressure",
-   "link": "https://news.mongabay.com/short-article/2026/12/cashew-boom-puts-sacred-forests-under-pressure/",
-   "data": "2026-12-22T07:24:19+00:00",
-   "desc": "As Cambodia’s cashew industry expands rapidly to satisfy a rising global demand, Indigenous Kuy communities say that new plantations are encroaching on forests that contain sacred sites and places of cultural importance. They allege that one of Cambodia’s leading cashew companies is responsible for clearing the forest. The company denies the allegations.",
-   "img": ""
-  },
-  {
-   "id": "1b13cff698",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Hong Kong’s urban sparrow population plunges to historic low, census finds",
-   "link": "https://news.mongabay.com/short-article/2026/12/hong-kongs-urban-sparrow-population-plunges-to-historic-low-census-finds/",
-   "data": "2026-12-22T06:42:36+00:00",
-   "desc": "The urban population of Eurasian tree sparrows in Hong Kong has fallen to a record low, according to data from the Hong Kong Bird Watching Society (HKBWS). The HKBWS census shows that the sparrows (Passer montanus) have declined to approximately 208,000 individuals, representing an 8% single-year drop and a 30% decline over the past decade. […]",
    "img": ""
   },
   {
