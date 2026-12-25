@@ -1,4 +1,4 @@
-fotos por guia: {'1 ou 2': 284, '3 ou mais': 219}
+fotos por guia: {'1 ou 2': 248, '3 ou mais': 255}
 publicados 503 | no mapa 503 | fora do mapa 0
 alerta 2 (não viaje): 49 | alerta 1 (cautela): 7
 {'sem foto com crédito': 0, 'no mar, perto da costa': 75, 'a menos de 25 km da fronteira': 14}
