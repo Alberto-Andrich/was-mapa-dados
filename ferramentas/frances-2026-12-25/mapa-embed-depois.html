@@ -1,0 +1,51 @@
+<style>.was-h1-leitor{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}.wasmapa{--topo:70px;padding-top:0!important}.wasmapa .palco{height:clamp(560px,calc(100vh - var(--topo)),1600px);height:clamp(560px,calc(100svh - var(--topo)),1600px)}@media (max-width:1023px){.wasmapa .palco{height:auto}}.wasmapa .so-leitor{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}</style>
+<div class="wasmapa"><section class="palco" id="palco" aria-label="Mapa da aventura no mundo">
+  <aside class="col col-esq fora" id="painel" role="tabpanel" aria-labelledby="aba-camadas">
+    <p class="chapeu">World Adventure Society</p>
+    <p class="titulo-mapa">Mapa da aventura no mundo</p>
+    <p class="lead">Parques nacionais, estaduais e provinciais, grandes áreas protegidas, os grandes cumes do planeta e os melhores lugares para ver baleias. Os quadrados vermelhos são os destaques da WAS.</p>
+    <div class="busca">
+      <label for="busca" class="grupo"><h2>Buscar</h2></label>
+      <input id="busca" type="search" placeholder="Ex.: Iguaçu, Abrolhos, orca" autocomplete="off">
+      <ul class="resultados" id="resultados" hidden></ul>
+    </div>
+    <div class="grupo"><h2>Aventuras</h2><div class="camadas" id="camadasAv"></div></div>
+    <div class="grupo"><h2>Áreas protegidas</h2><div class="camadas" id="camadas"></div></div>
+    <div class="grupo"><h2>Próximas camadas</h2>
+      <div class="embreve"><span>Mergulho</span><span>Polos</span><span>Trekkings</span><span>Grandes trilhas</span><span>Travessias</span><span>Bike</span><span>Off-road</span><span>Expedições</span></div>
+    </div>
+    <p class="fonte">Dados: Wikidata (CC0), Natural Earth (domínio público) e pesquisa da WAS. Fotos: Wikimedia Commons, com autor e licença em cada ficha.</p>
+  </aside>
+
+  <div class="mapa-area">
+    <div id="mapa" role="region" aria-label="Mapa interativo. Use Ctrl ou ⌘ com a roda do mouse para aproximar."></div>
+    <div class="carregando" id="carregando">Carregando o mapa…</div>
+    <div class="ctrl">
+      <button class="btn sec icone" id="zoomMais" aria-label="Aproximar">+</button>
+      <button class="btn sec icone" id="zoomMenos" aria-label="Afastar">−</button>
+      <button class="btn sec" id="projecao" aria-pressed="true">Mapa plano</button>
+    </div>
+  </div>
+
+  <div class="abas" role="tablist" aria-label="Painéis do mapa">
+    <button role="tab" id="aba-info" aria-controls="info" aria-selected="true">Informações</button>
+    <button role="tab" id="aba-camadas" aria-controls="painel" aria-selected="false">Camadas e busca</button>
+  </div>
+
+  <aside class="col col-dir" id="info" role="tabpanel" aria-labelledby="aba-info">
+    <div class="geral" id="geral"></div>
+    <article class="ficha" id="ficha" aria-live="polite" hidden>
+      <button class="fechar" id="fechar" aria-label="Fechar e voltar às informações gerais"><span aria-hidden="true">×</span> Fechar</button>
+      <div id="fichaConteudo"></div>
+    </article>
+  </aside>
+</section>
+
+<section class="faixa" aria-labelledby="t-dest">
+  <div class="topo">
+    <p class="chapeu">Destaques WAS</p>
+    <h2 id="t-dest">Grandes parques para começar a viagem</h2>
+    <p>Uma primeira seleção de 39 parques e áreas protegidas, dos Lençóis Maranhenses ao Nordeste da Groenlândia. Toque em um cartão para ir até ele no mapa.</p>
+  </div>
+  <div class="cards" id="cards"></div>
+</section></div>

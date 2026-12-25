@@ -1,0 +1,19 @@
+{
+ "aviso": "Ids do H1 novo só existem depois de criar o elemento; ver APLICAR.md",
+ "home": {
+  "pageId": "64deae254b5dc28b31804160",
+  "embedId": "0030eb9b-e6f3-38aa-f345-7cb8d1c3558f",
+  "pt": "World Adventure Society: mapa da aventura, com parques, grandes cumes, mergulho, trekkings, grandes trilhas, polos, travessias, bike, off-road, expedições e baleias",
+  "en": "World Adventure Society: the Adventure Map, with parks, great summits, diving, treks, long trails, the poles, crossings, bike, off-road, expeditions and whales",
+  "es": "World Adventure Society: el Mapa de la aventura, con parques, grandes cumbres, buceo, trekkings, grandes senderos, polos, travesías, bici, off-road, expediciones y ballenas",
+  "fr": "World Adventure Society : la Carte de l’aventure, avec parcs, grands sommets, plongée, treks, grands sentiers, pôles, traversées, vélo, tout-terrain, expéditions et baleines"
+ },
+ "mapa": {
+  "pageId": "6b072e4ec1da4130bfc80325",
+  "embedId": "0338ff0d-b9bf-cef1-7b5f-3aad7935d092",
+  "pt": "Mapa da aventura no mundo: parques nacionais, áreas protegidas, grandes cumes e baleias",
+  "en": "World Adventure Map: national parks, protected areas, great summits and whales",
+  "es": "Mapa de la aventura en el mundo: parques nacionales, áreas protegidas, grandes cumbres y ballenas",
+  "fr": "Carte de l’aventure dans le monde : parcs nationaux, aires protégées, grands sommets et baleines"
+ }
+}
