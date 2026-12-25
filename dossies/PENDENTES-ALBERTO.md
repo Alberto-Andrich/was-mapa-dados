@@ -454,8 +454,11 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - Porteiro: H1 de verdade em was-logo, explorers-and-adventurers, activity-history e páginas de autor. /world/itineraries fica de fora: é desenhada inteira por script. Teaser conferido depois (en e fr, contagem certa).
 - TESTE NO TEMA CLARO: vistos e certos Expedições (celular, en), Heróis (celular, es), K'gari (tablet, fr), página 404 (fr), busca (tablet, es), home (celular, 4 línguas menos es). Falta: computador e mais amostras no escuro.
 - Cloudflare: das 12h27 às 12h58 uma publicação ficou presa; soltou com um envio novo.
-- FALTA LIGAR (arquivos no ar, prontos): outros-servicos-1.0.12 nas outras páginas de serviço, burocracia-1.0.26 em /travel-requirements e 8 fichas, bib-complemento-1.0.2 na Biblioteca. Guia: ferramentas/consertos-2026-12-25/LINGUAS.md. Também: dois alts dos cartões do CMS em português na home em francês (Puncak Jaya, Ojos del Salado).
-- FOTOS DOS DESTINOS, LOTE 2: busca disparada às 12h55. Próximo: passo 2 de ferramentas/fotos-guias/lote2-2026-12-25/LEIA.md. As folhas do lote 1 foram para ferramentas/fotos-guias/folhas-antigas (nada apagado).
+- 13h55 a 14h25: PUBLICADO. Biblioteca (código fora do Webflow, selos em francês); serviços e 8 fichas com créditos na língua certa; Histórico de atividades (2 links do site antigo consertados, 27 resumos em francês); fotos do lote 2 em 20 destinos.
+- TESTE, computador, tema claro: autor (es), was-logo (es), Histórico (fr, en), Biblioteca (fr), Saúde (fr), Exploradores e aventureiros (es), certos. Tema escuro: Exploradores e aventureiros, Histórico, 404, ficha do Nepal, Dubrovnik, certos. Celular: Varanasi nos dois temas, certo.
+- FALTA: dois alts dos cartões do CMS em português na home em francês (Puncak Jaya, Ojos del Salado).
+- PERGUNTA NOVA: ícone das cidades e lugares históricos (Dubrovnik, Éfeso, Fez, Varanasi...). Hoje usam o de expedição. Fazer ícones próprios, como muralha e templo?
+- FOTOS DOS DESTINOS, LOTE 2: pronto, no ar. Conferência: ferramentas/fotos-guias/CONFERENCIA-LOTE-02.md.
 - SEO, depois do lançamento: links da home ainda usam /mundo-was/ e /conteudo/, que passam por um desvio 301.
 - PERGUNTA NOVA: o rodapé tem o ícone do Facebook apontando para a página antiga (facebook.com/worldadventuresociety), que a WAS não tem mais. Tirar o ícone até a página nova existir?
 - PERGUNTA NOVA: /world/itineraries é uma ferramenta marcada como "teste" e em francês abre em português. Deixar no ar no dia 31 ou esconder?
