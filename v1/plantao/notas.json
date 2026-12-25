@@ -87,7 +87,8 @@
     }
    },
    "img": "ha-2026-12-25-1492",
-   "img_credito": "Sebastiano del Piombo · Public domain · Wikimedia Commons"
+   "img_credito": "Sebastiano del Piombo · Public domain · Wikimedia Commons",
+   "foco": 0
   },
   {
    "id": "1950776338",
@@ -134,7 +135,8 @@
    "img": "1950776338",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Tortuga_verde_%28Chelonia_mydas%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_131.jpg/1920px-Tortuga_verde_%28Chelonia_mydas%29%2C_Anilao%2C_Filipinas%2C_2023-08-24%2C_DD_131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Diego Delso, Wikimedia Commons, CC BY-SA 4.0"
+   "img_credito": "Diego Delso, Wikimedia Commons, CC BY-SA 4.0",
+   "foco": 50
   },
   {
    "id": "d71c540e49",
@@ -181,7 +183,8 @@
    "img": "d71c540e49",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cryptothele_sp.jpg/1920px-Cryptothele_sp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Sarefo, Wikimedia Commons, CC BY-SA 4.0"
+   "img_credito": "Sarefo, Wikimedia Commons, CC BY-SA 4.0",
+   "foco": 50
   },
   {
    "id": "h-muir-1914",
@@ -227,7 +230,8 @@
      ],
      "alt": "Portrait de John Muir par Carleton E. Watkins, vers 1875"
     }
-   }
+   },
+   "foco": 31
   },
   {
    "id": "h-gama-1524",
@@ -273,7 +277,8 @@
      ],
      "alt": "Portrait portugais du XVIe siècle d’un chevalier de l’ordre du Christ, associé à Vasco de Gama"
     }
-   }
+   },
+   "foco": 22
   },
   {
    "id": "2d556a593b",
@@ -320,7 +325,8 @@
    "img": "2d556a593b",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Killerwhales_jumping.jpg/1920px-Killerwhales_jumping.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Robert Pittman, Wikimedia Commons, Public domain"
+   "img_credito": "Robert Pittman, Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "678f81bc44",
@@ -367,7 +373,8 @@
    "img": "678f81bc44",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/HST-SM4.jpeg/1920px-HST-SM4.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Ruffnax (Crew of STS-125), Wikimedia Commons, Public domain"
+   "img_credito": "Ruffnax (Crew of STS-125), Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "908b32f2bf",
@@ -414,7 +421,8 @@
    "img": "908b32f2bf",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Cuernos_y_Torres_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile2.jpg/1920px-Cuernos_y_Torres_del_Paine%2C_Parque_Nacional_Torres_del_Paine%2C_Chile2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Diego Delso, Wikimedia Commons, CC BY-SA 3.0"
+   "img_credito": "Diego Delso, Wikimedia Commons, CC BY-SA 3.0",
+   "foco": 50
   },
   {
    "id": "6d938dfcbf",
@@ -461,7 +469,8 @@
    "img": "6d938dfcbf",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/NGC_2264_and_the_Christmas_Tree_cluster%2A_%28eso0848a%29.jpg/1920px-NGC_2264_and_the_Christmas_Tree_cluster%2A_%28eso0848a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "ESO, Wikimedia Commons, CC BY 4.0"
+   "img_credito": "ESO, Wikimedia Commons, CC BY 4.0",
+   "foco": 50
   },
   {
    "id": "ha-2026-12-24-1777",
@@ -508,7 +517,8 @@
     }
    },
    "img": "ha-2026-12-24-1777",
-   "img_credito": "Nathaniel Dance-Holland · Public domain · Wikimedia Commons"
+   "img_credito": "Nathaniel Dance-Holland · Public domain · Wikimedia Commons",
+   "foco": 13
   },
   {
    "id": "8599d39819",
@@ -554,7 +564,8 @@
      ],
      "alt": "Selfie du rover Curiosity sur Mars"
     }
-   }
+   },
+   "foco": 50
   },
   {
    "id": "bb5585a6d3",
@@ -648,7 +659,8 @@
    "img": "9e6ce64c7d",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Everest%2C_Himalayas.jpg/1920px-Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
+   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0",
+   "foco": 50
   },
   {
    "id": "dabda378e3",
@@ -695,7 +707,8 @@
    "img": "dabda378e3",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Lowbush_Blueberry_%28Vaccinium_angustifolium%29_-_St._John%27s%2C_Newfoundland_2019-08-22_%2803%29.jpg/1920px-Lowbush_Blueberry_%28Vaccinium_angustifolium%29_-_St._John%27s%2C_Newfoundland_2019-08-22_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Ryan Hodnett, Wikimedia Commons, CC BY-SA 4.0"
+   "img_credito": "Ryan Hodnett, Wikimedia Commons, CC BY-SA 4.0",
+   "foco": 50
   },
   {
    "id": "ac7380454c",
@@ -742,7 +755,8 @@
    "img": "ac7380454c",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Giant_Manta_AdF.jpg/1920px-Giant_Manta_AdF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Arturo de Frias Marques, Wikimedia Commons, CC BY-SA 4.0"
+   "img_credito": "Arturo de Frias Marques, Wikimedia Commons, CC BY-SA 4.0",
+   "foco": 50
   },
   {
    "id": "h-voyager-1986",
@@ -788,7 +802,8 @@
      ],
      "alt": "L’avion Voyager au retour de son tour du monde, en 1986"
     }
-   }
+   },
+   "foco": 50
   },
   {
    "id": "ha-2026-12-23-1880",
@@ -835,7 +850,8 @@
     }
    },
    "img": "ha-2026-12-23-1880",
-   "img_credito": "Ernest de Koven Leffingwell · Public domain · Wikimedia Commons"
+   "img_credito": "Ernest de Koven Leffingwell · Public domain · Wikimedia Commons",
+   "foco": 29
   },
   {
    "id": "b116be9160",
@@ -882,7 +898,8 @@
    "img": "b116be9160",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kilimanjaro_from_Amboseli.jpg/1920px-Kilimanjaro_from_Amboseli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Sergey Pesterev, Wikimedia Commons, CC BY-SA 4.0"
+   "img_credito": "Sergey Pesterev, Wikimedia Commons, CC BY-SA 4.0",
+   "foco": 50
   },
   {
    "id": "8cb060c64d",
@@ -1022,7 +1039,8 @@
    "img": "b88b9ccb04",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg/1920px-Half_Dome_with_Eastern_Yosemite_Valley_%2850MP%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Thomas Wolf, www.foto-tw.de, Wikimedia Commons, CC BY-SA 3.0"
+   "img_credito": "Thomas Wolf, www.foto-tw.de, Wikimedia Commons, CC BY-SA 3.0",
+   "foco": 50
   },
   {
    "id": "518b52d197",
@@ -1069,7 +1087,8 @@
    "img": "518b52d197",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/NASA_Apollo_17_Lunar_Roving_Vehicle.jpg/1920px-NASA_Apollo_17_Lunar_Roving_Vehicle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "NASA / Harrison H. Schmitt, Wikimedia Commons, Public domain"
+   "img_credito": "NASA / Harrison H. Schmitt, Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "h-hayden-1887",
@@ -1115,7 +1134,8 @@
      ],
      "alt": "Portrait de Ferdinand Hayden vers 1870"
     }
-   }
+   },
+   "foco": 18
   },
   {
    "id": "a9d5510134",
@@ -1209,7 +1229,8 @@
    "img": "6934546f44",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Canoeing_in_Algonquin_Park%2C_Canada.jpg/1920px-Canoeing_in_Algonquin_Park%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Acqumen Enterprises, Wikimedia Commons, CC BY-SA 3.0"
+   "img_credito": "Acqumen Enterprises, Wikimedia Commons, CC BY-SA 3.0",
+   "foco": 50
   },
   {
    "id": "1b13cff698",
@@ -1303,7 +1324,8 @@
    "img": "6c2d31b95e",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Maquette_de_Gaia_salon_du_Bourget_2013_DSC_0191.JPG/1920px-Maquette_de_Gaia_salon_du_Bourget_2013_DSC_0191.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Pline, Wikimedia Commons, CC BY-SA 3.0"
+   "img_credito": "Pline, Wikimedia Commons, CC BY-SA 3.0",
+   "foco": 50
   },
   {
    "id": "ha-2026-12-22-2018",
@@ -1441,7 +1463,8 @@
    "img": "14b5009013",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Rhacophorus_nigropalmatus.jpg/1920px-Rhacophorus_nigropalmatus.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Rushenb, Wikimedia Commons, CC BY-SA 4.0"
+   "img_credito": "Rushenb, Wikimedia Commons, CC BY-SA 4.0",
+   "foco": 50
   },
   {
    "id": "9c6d389793",
@@ -1487,7 +1510,8 @@
      ],
      "alt": "Vue de la caméra avant de Curiosity sur Mars, sol 5109"
     }
-   }
+   },
+   "foco": 50
   },
   {
    "id": "bd01c2ae58",
@@ -1534,7 +1558,8 @@
    "img": "bd01c2ae58",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/The_Lunar_South_Pole_%28LROC237%29.tiff/lossy-page1-1920px-The_Lunar_South_Pole_%28LROC237%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "NASA/GSFC/Arizona State University, Wikimedia Commons, Public domain"
+   "img_credito": "NASA/GSFC/Arizona State University, Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "717fa5069c",
@@ -1581,7 +1606,8 @@
    "img": "717fa5069c",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg/1920px-Eugene_F._Kranz_at_his_console_at_the_NASA_Mission_Control_Center.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Adam Cuerden, Wikimedia Commons, Public domain"
+   "img_credito": "Adam Cuerden, Wikimedia Commons, Public domain",
+   "foco": 0
   },
   {
    "id": "3139b81164",
@@ -1673,7 +1699,8 @@
      ],
      "alt": "Propulseur Super Heavy de SpaceX transporté au Centre spatial Kennedy"
     }
-   }
+   },
+   "foco": 50
   },
   {
    "id": "187348d20a",
@@ -1720,7 +1747,8 @@
    "img": "187348d20a",
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sorex_cinereus%2C_Harwich%2C_Chatham%2C_Ontario%2C_Canada_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "img_ilustr": true,
-   "img_credito": "Original: rpoort; this edit: MPF, Wikimedia Commons, CC BY 4.0"
+   "img_credito": "Original: rpoort; this edit: MPF, Wikimedia Commons, CC BY 4.0",
+   "foco": 50
   },
   {
    "id": "42169fb50a",
@@ -1767,7 +1795,8 @@
    "img": "42169fb50a",
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/4/43/LosGemelos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "img_ilustr": true,
-   "img_credito": "Dallas Krentzel, Wikimedia Commons, CC BY 2.0"
+   "img_credito": "Dallas Krentzel, Wikimedia Commons, CC BY 2.0",
+   "foco": 50
   },
   {
    "id": "98fc9243c5",
@@ -1814,7 +1843,8 @@
    "img": "98fc9243c5",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
+   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0",
+   "foco": 50
   },
   {
    "id": "c2511438a5",
@@ -2000,7 +2030,8 @@
    "img": "eb4bb863cf",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Humpback_whale_surfacing_off_Arraial_do_Cabo%2C_Brazil.jpg/1920px-Humpback_whale_surfacing_off_Arraial_do_Cabo%2C_Brazil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Wilfredo Rodríguez (Wilfredor), Wikimedia Commons, CC0"
+   "img_credito": "Wilfredo Rodríguez (Wilfredor), Wikimedia Commons, CC0",
+   "foco": 50
   },
   {
    "id": "018a55fb9f",
@@ -2047,7 +2078,8 @@
    "img": "018a55fb9f",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Maximum_Ozone_Hole_Area_for_1985.jpg/1920px-Maximum_Ozone_Hole_Area_for_1985.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "NASA/Goddard Space Flight Center Scientific Visualization Studio, Wikimedia Commons, Public domain"
+   "img_credito": "NASA/Goddard Space Flight Center Scientific Visualization Studio, Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "92a15eaca0",
@@ -2094,7 +2126,8 @@
    "img_ilustr": true,
    "img": "92a15eaca0",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/CSIRO_ScienceImage_7077_European_honeybees_Apis_mellifera_in_a_hive.jpg/1920px-CSIRO_ScienceImage_7077_European_honeybees_Apis_mellifera_in_a_hive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_credito": "Nick Pitsas, CSIRO, Wikimedia Commons, CC BY 3.0"
+   "img_credito": "Nick Pitsas, CSIRO, Wikimedia Commons, CC BY 3.0",
+   "foco": 50
   },
   {
    "id": "ff2ba6cd0a",
@@ -2141,7 +2174,8 @@
    "img": "ff2ba6cd0a",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Mount_Huascaran_viewed_from_Yungay%2C_Peru.jpg/1920px-Mount_Huascaran_viewed_from_Yungay%2C_Peru.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Inti Runa Viajero, Wikimedia Commons, CC BY 2.0"
+   "img_credito": "Inti Runa Viajero, Wikimedia Commons, CC BY 2.0",
+   "foco": 50
   },
   {
    "id": "ha-2026-12-21-1933",
@@ -2188,7 +2222,8 @@
     }
    },
    "img": "ha-2026-12-21-1933",
-   "img_credito": "Public domain · Wikimedia Commons"
+   "img_credito": "Public domain · Wikimedia Commons",
+   "foco": 47
   },
   {
    "id": "h-apollo8-1968",
@@ -2231,7 +2266,8 @@
    "img": "h-apollo8-1968",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/NASA-Apollo8-Dec24-Earthrise.jpg/1920px-NASA-Apollo8-Dec24-Earthrise.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "NASA/Bill Anders, Wikimedia Commons, Public domain"
+   "img_credito": "NASA/Bill Anders, Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "h-challenger-1872",
@@ -2317,7 +2353,8 @@
    "img": "h-wright-1903",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/First_flight2.jpg/1920px-First_flight2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "John T. Daniels, Wikimedia Commons, Public domain"
+   "img_credito": "John T. Daniels, Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "h-amundsen-1911",
@@ -2360,7 +2397,8 @@
    "img": "h-amundsen-1911",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Scotts_Gruppe_am_Polheim-Zelt_Amundsens.jpg/1920px-Scotts_Gruppe_am_Polheim-Zelt_Amundsens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Henry Bowers, Wikimedia Commons, Public domain"
+   "img_credito": "Henry Bowers, Wikimedia Commons, Public domain",
+   "foco": 1
   },
   {
    "id": "60a6087441",
@@ -2407,7 +2445,8 @@
    },
    "img": "60a6087441",
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/9/96/Camp_Century_trench_construction.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "img_credito": "U.S. Army Corps of Engineers, Cold Regions Research and Engineering Laboratory, Wikimedia Commons, Public domain"
+   "img_credito": "U.S. Army Corps of Engineers, Cold Regions Research and Engineering Laboratory, Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "40fe21ecc3",
@@ -2450,7 +2489,8 @@
    "img": "40fe21ecc3",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/North_Shore_Trip_-_Oct_2017_-_Waves_Crashing_Over_the_Two_Harbors_Breakwater_%2826301993359%29.jpg/1920px-North_Shore_Trip_-_Oct_2017_-_Waves_Crashing_Over_the_Two_Harbors_Breakwater_%2826301993359%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Pete Markham from Loretto, USA, Wikimedia Commons, CC BY-SA 2.0"
+   "img_credito": "Pete Markham from Loretto, USA, Wikimedia Commons, CC BY-SA 2.0",
+   "foco": 50
   },
   {
    "id": "01b5c1c2d9",
@@ -2493,7 +2533,8 @@
    "img": "01b5c1c2d9",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Sargassum_and_Kelp.jpg/1920px-Sargassum_and_Kelp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "California Sea Grant, Wikimedia Commons, CC BY 2.0"
+   "img_credito": "California Sea Grant, Wikimedia Commons, CC BY 2.0",
+   "foco": 50
   },
   {
    "id": "11c72ec59b",
@@ -2536,7 +2577,8 @@
    "img": "11c72ec59b",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Fitz_Roy_framed_trees_%28colour_balans%29.jpg/1920px-Fitz_Roy_framed_trees_%28colour_balans%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Jenny Mealing (colour balans adjusted by Lycaon), Wikimedia Commons, CC BY 2.0"
+   "img_credito": "Jenny Mealing (colour balans adjusted by Lycaon), Wikimedia Commons, CC BY 2.0",
+   "foco": 50
   },
   {
    "id": "5f1627b64b",
@@ -2618,7 +2660,8 @@
    "img": "f6aa6395ef",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/The_Gulf_of_California_separates_mainland_Mexico_from_the_Baja_California_Peninsula_%28iss073e0865795%29.jpg/1920px-The_Gulf_of_California_separates_mainland_Mexico_from_the_Baja_California_Peninsula_%28iss073e0865795%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "NASA Johnson Space Center, Wikimedia Commons, Public domain"
+   "img_credito": "NASA Johnson Space Center, Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "51ed0d5ecf",
@@ -2664,7 +2707,8 @@
    },
    "img": "51ed0d5ecf",
    "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/grc-2026-c-06766.jpg",
-   "img_credito": "NASA / Jef Janis"
+   "img_credito": "NASA / Jef Janis",
+   "foco": 50
   },
   {
    "id": "721a690e87",
@@ -2710,7 +2754,8 @@
    },
    "img": "721a690e87",
    "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
-   "img_credito": "NASA"
+   "img_credito": "NASA",
+   "foco": 20
   },
   {
    "id": "efb79c180f",
@@ -2756,7 +2801,8 @@
    },
    "img": "efb79c180f",
    "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/iss075e0311075orig.jpg",
-   "img_credito": "NASA"
+   "img_credito": "NASA",
+   "foco": 20
   },
   {
    "id": "ed5c717333",
@@ -2842,7 +2888,8 @@
    "img": "0fbd8fcf87",
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/5/5b/7_15_BroadPeak.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "img_ilustr": true,
-   "img_credito": "Kogo, Wikimedia Commons, CC BY-SA 3.0"
+   "img_credito": "Kogo, Wikimedia Commons, CC BY-SA 3.0",
+   "foco": 50
   },
   {
    "id": "07ee247a4e",
@@ -2928,7 +2975,8 @@
    "img": "4d4323725d",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Belize_Barrier_Reef_-_55444838772.jpg/1920px-Belize_Barrier_Reef_-_55444838772.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "xiquinhosilva, Wikimedia Commons, CC BY 4.0"
+   "img_credito": "xiquinhosilva, Wikimedia Commons, CC BY 4.0",
+   "foco": 50
   },
   {
    "id": "a998f36bd4",
@@ -3017,7 +3065,8 @@
    },
    "img": "80795a4d96",
    "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/55708937897-df7c818d76-o.jpg",
-   "img_credito": "ESA/Hubble & NASA (CC BY 4.0)"
+   "img_credito": "ESA/Hubble & NASA (CC BY 4.0)",
+   "foco": 50
   },
   {
    "id": "4436ce95d6",
@@ -3060,7 +3109,8 @@
    "img": "4436ce95d6",
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/5/57/Kangchenjunga%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "img_ilustr": true,
-   "img_credito": "My Discovery, Wikimedia Commons, CC BY 2.0"
+   "img_credito": "My Discovery, Wikimedia Commons, CC BY 2.0",
+   "foco": 50
   },
   {
    "id": "de39b53619",
@@ -3103,7 +3153,8 @@
    "img": "de39b53619",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Rainerova_chata_in_winter%2C_High_Tatras%2C_Slovakia.jpg/1920px-Rainerova_chata_in_winter%2C_High_Tatras%2C_Slovakia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Michal Klajban, Wikimedia Commons, CC BY-SA 4.0"
+   "img_credito": "Michal Klajban, Wikimedia Commons, CC BY-SA 4.0",
+   "foco": 50
   },
   {
    "id": "eb32caf762",
@@ -3146,7 +3197,8 @@
    "img": "eb32caf762",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Tatra_mountains_western_side_2.jpg/1920px-Tatra_mountains_western_side_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Piotr J, Wikimedia Commons, CC BY 2.5"
+   "img_credito": "Piotr J, Wikimedia Commons, CC BY 2.5",
+   "foco": 50
   },
   {
    "id": "92179a827a",
@@ -3189,7 +3241,8 @@
    "img": "92179a827a",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Roman_Space_Telescope_primary_mirror.jpg/1920px-Roman_Space_Telescope_primary_mirror.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "NASA/Chris Gunn, Wikimedia Commons, Public domain"
+   "img_credito": "NASA/Chris Gunn, Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "3cc2202b04",
@@ -3232,7 +3285,8 @@
    "img": "3cc2202b04",
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/f/f4/SantaCruz-CuevaManos-P2210651b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "img_ilustr": true,
-   "img_credito": "Mariano, Wikimedia Commons, Public domain"
+   "img_credito": "Mariano, Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "c06be56795",
@@ -3279,7 +3333,8 @@
    "img": "c06be56795",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Heruclaneum_Papyrus_1521_f001r%2C_British_Library_01.jpg/1920px-Heruclaneum_Papyrus_1521_f001r%2C_British_Library_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "unknown, held at British Library, Wikimedia Commons, Public domain"
+   "img_credito": "unknown, held at British Library, Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "ddf7d46007",
@@ -3373,7 +3428,8 @@
    "img": "78760fa9c9",
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Brontoscorpio_anglicus_material_%28Praearcturus_gigas%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "img_ilustr": true,
-   "img_credito": "Richard J. Howard, Russell J. Garwood, Gregory D. Edgecombe, David A. Legg, Wikimedia Commons, CC BY 4.0"
+   "img_credito": "Richard J. Howard, Russell J. Garwood, Gregory D. Edgecombe, David A. Legg, Wikimedia Commons, CC BY 4.0",
+   "foco": 50
   },
   {
    "id": "0eb515f8a4",
@@ -3420,7 +3476,8 @@
    "img_ilustr": true,
    "img": "0eb515f8a4",
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Whale_Shark_Ningaloo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "img_credito": "NeilsPhotography, Wikimedia Commons, CC BY 2.0"
+   "img_credito": "NeilsPhotography, Wikimedia Commons, CC BY 2.0",
+   "foco": 50
   }
  ]
 }

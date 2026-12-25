@@ -30,7 +30,7 @@ jobs:
         run: python3 ferramentas/plantao/coletar.py
       - name: Imagens livres das notas
         run: |
-          pip install -q pillow
+          pip install -q pillow opencv-python-headless
           python3 ferramentas/plantao/imagens.py
       - name: História automática
         run: python3 ferramentas/plantao/historia_auto.py
@@ -43,6 +43,7 @@ jobs:
             git fetch -q origin main && git reset -q --hard origin/main
             mkdir -p v1/plantao/img && cp /tmp/pl/candidatos.json ferramentas/plantao/ && cp -r /tmp/pl/img/. v1/plantao/img/ 2>/dev/null || true
             python3 ferramentas/plantao/historia_auto.py
+            python3 ferramentas/plantao/foco.py || true
             git add -A ferramentas/plantao/candidatos.json v1/plantao/img v1/plantao/notas.json
             if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
             git commit -q -m "Plantão WAS: coleta automática e História do dia"
