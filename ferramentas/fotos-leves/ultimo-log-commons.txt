@@ -1,15 +1,10 @@
 lista: 648; faltam: 0
 novas: 0 prontas: 648 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 1338 erros: 0
-lista: 414; faltam: 9
-ok Australia__Queensland__Fraser_Island__Lake_McKenzie-49868c08 (1920, 1280)
-ok Dingo_paw_prints_Fraser_Island-a5d4fef5 (1920, 1280)
+novas: 0 prontas: 1426 erros: 0
+lista: 417; faltam: 4
+ok ChilkootPass_steps-d4142a8 (621, 577)
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Evening_Waves_Crashing_on_the_Shoreline_at_the_West_Coast_Tr-a6b511e5 (1920, 1080)
-ok Indian_Head_view_on_Fraser_Island__May_2016_-8766ef35 (1920, 1277)
-ok Owen_Point-2f055296 (1920, 1280)
-ok SS_Maheno_shipwreck_at_Fraser_Island_Australia-35e83141 (1920, 1280)
-ok Tsusiat_Falls-_Pacific_Rim_National_Park_British_Columbia__C-f0d9b72c (1920, 960)
-ok West_Coast_Trail_-_Logan_Creek_Suspension_Bridge-1a0ba9c2 (1920, 1280)
-novas: 8 prontas: 1346 erros: 1
+ok Parque_Nacional_da_Serra_da_Capivara__31729564913_-e5caaa6 (1920, 1280)
+ok Parque_nacional_serra_da_capivara-THIAGO_CAMPI-03-de536006 (1920, 1280)
+novas: 3 prontas: 1429 erros: 1
