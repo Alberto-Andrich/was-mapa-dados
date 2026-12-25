@@ -17,7 +17,7 @@ const site = {
 const mf = new Miniflare({ modules: [
   { type: 'ESModule', path: 'index.js', contents: `import { porteiro, ABERTURA } from './porteiro.js'; export default { fetch(q, e, c) { const t = q.headers.get('x-t'); return porteiro(q, new URL(q.url), ABERTURA + (t === 'depois' ? 1 : -864e5), c); } }` },
   { type: 'ESModule', path: 'porteiro.js', contents: fs.readFileSync(F, 'utf8').replace(/const HASH = '[0-9a-f]{64}'/, `const HASH = '${H}'`) },
-  ...['teaser-html.js', 'robots.js', 'alts.js'].map(x => ({ type: 'ESModule', path: x, contents: fs.readFileSync('worker/' + x, 'utf8') }))],
+  ...['teaser-html.js', 'robots.js', 'alts.js', 'alts-destinos.js'].map(x => ({ type: 'ESModule', path: x, contents: fs.readFileSync('worker/' + x, 'utf8') }))],
   compatibilityDate: '2026-08-01', outboundService: q => { const h = site[new URL(q.url).pathname]; return h ? new R(h, { headers: { 'content-type': 'text/html; charset=utf-8' } }) : new R('404', { status: 404 }); } });
 let bom = 0, ruim = 0; const ok = (n, c, x = '') => { c ? bom++ : (ruim++, console.log('FALHOU', n, x)); };
 const pede = async (p, modo) => { const r = await mf.dispatchFetch(W + p, { redirect: 'manual', headers: modo === 'depois' ? { 'x-t': 'depois' } : modo === 'link' ? { cookie: 'was_porta=' + K } : {} }); return { s: r.status, l: r.headers.get('location'), t: await r.text(), c: r.headers.get('cache-control') }; };
