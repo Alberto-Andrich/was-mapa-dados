@@ -1,0 +1,433 @@
+{
+ "v": 1,
+ "feito": "2026-12-25",
+ "eventos": [
+  {
+   "id": "lt-w36",
+   "d": "1933-03-12",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce Niède Guidon, em Jaú, São Paulo. A arqueóloga revelou ao mundo a arte rupestre da Serra da Capivara, no Piauí.",
+    "Niède Guidon is born in Jaú, São Paulo state. The archaeologist showed the world the rock art of the Serra da Capivara, in Piauí.",
+    "Nace Niède Guidon, en Jaú, São Paulo. La arqueóloga dio a conocer al mundo el arte rupestre de la Serra da Capivara, en Piauí.",
+    "Naissance de Niède Guidon, à Jaú, dans l’État de São Paulo. L’archéologue fit connaître au monde l’art rupestre de la Serra da Capivara, dans le Piauí."
+   ],
+   "h": [
+    "Nasce Niède Guidon",
+    "Niède Guidon is born",
+    "Nace Niède Guidon",
+    "Naissance de Niède Guidon"
+   ],
+   "lx": [
+    "Nasce Niède Guidon, em Jaú, São Paulo. A arqueóloga revelou ao mundo a arte rupestre da Serra da Capivara, no Piauí.\n\nNiède nasceu em Jaú, no interior paulista, filha de mãe brasileira e pai francês. Formou-se em História Natural na Universidade de São Paulo em 1959, estudou pré-história em Paris e foi trabalhar no Museu Paulista. Em 1963, numa exposição de arte rupestre, um visitante mostrou a ela fotos de pinturas do Piauí. Era o prefeito de uma cidade do Nordeste. Ela não conhecia nada parecido.\n\nA viagem de Fusca não deu certo. Meses depois veio o golpe militar de 1964. Denunciada por um militar como subversiva, embora não militasse em grupo nenhum, saiu do país às pressas e deixou o apartamento mobiliado para trás. Em Paris, estudou com André Leroi-Gourhan, mestre da arte das cavernas. As fotos do Piauí continuaram na cabeça dela.",
+    "Niède Guidon is born in Jaú, São Paulo state. The archaeologist showed the world the rock art of the Serra da Capivara, in Piauí.\n\nNiède was born in Jaú, in the interior of São Paulo state, to a Brazilian mother and a French father. She took a degree in natural history at the University of São Paulo in 1959, studied prehistory in Paris and went to work at the Museu Paulista. In 1963, at an exhibition of rock art, a visitor showed her photographs of paintings in Piauí. He was the mayor of a town in the Northeast. She knew of nothing like them.\n\nThe Beetle trip failed. A few months later came the military coup of 1964. Reported as a subversive by an officer, although she belonged to no political group, she left the country in a hurry and abandoned a furnished flat. In Paris she studied with André Leroi-Gourhan, a master of cave art. The photographs from Piauí stayed in her mind.",
+    "Nace Niède Guidon, en Jaú, São Paulo. La arqueóloga dio a conocer al mundo el arte rupestre de la Serra da Capivara, en Piauí.\n\nNiède nació en Jaú, en el interior paulista, de madre brasileña y padre francés. Se graduó en Historia Natural en la Universidad de São Paulo en 1959, estudió prehistoria en París y entró a trabajar en el Museu Paulista. En 1963, en una exposición de arte rupestre, un visitante le mostró fotos de pinturas de Piauí. Era el alcalde de una ciudad del Nordeste. Ella no conocía nada parecido.\n\nEl viaje en el Escarabajo no salió bien. Meses después llegó el golpe militar de 1964. Denunciada por un militar como subversiva, aunque no militaba en ningún grupo, salió del país a toda prisa y dejó atrás el piso amueblado. En París estudió con André Leroi-Gourhan, maestro del arte de las cuevas. Las fotos de Piauí se le quedaron en la cabeza.",
+    "Naissance de Niède Guidon, à Jaú, dans l’État de São Paulo. L’archéologue fit connaître au monde l’art rupestre de la Serra da Capivara, dans le Piauí.\n\nNiède naquit à Jaú, dans l’intérieur de l’État de São Paulo, d’une mère brésilienne et d’un père français. Diplômée d’histoire naturelle à l’université de São Paulo en 1959, elle étudia la préhistoire à Paris, puis travailla au Museu Paulista. En 1963, lors d’une exposition d’art rupestre, un visiteur lui montra des photos de peintures du Piauí. C’était le maire d’une ville du Nordeste. Elle ne connaissait rien de semblable.\n\nLe voyage en Coccinelle échoua. Quelques mois plus tard survint le coup d’État militaire de 1964. Dénoncée comme subversive par un militaire, bien qu’elle ne militât dans aucun groupe, elle quitta le pays en hâte et laissa derrière elle un appartement meublé. À Paris, elle étudia auprès d’André Leroi-Gourhan, maître de l’art des cavernes. Les photos du Piauí lui restèrent en tête."
+   ],
+   "l": [
+    {
+     "u": "/explorers/niede-guidon",
+     "n": [
+      "Niède Guidon",
+      "Niède Guidon",
+      "Niède Guidon",
+      "Niède Guidon"
+     ]
+    },
+    {
+     "u": "/explorers/annette-laming-emperaire",
+     "n": [
+      "Annette Laming-Emperaire",
+      "Annette Laming-Emperaire",
+      "Annette Laming-Emperaire",
+      "Annette Laming-Emperaire"
+     ]
+    }
+   ],
+   "img": "Parque Nacional da Serra da Capivara (31729564913).jpg",
+   "a": "Ministério da Cultura",
+   "c": "CC BY 2.0",
+   "alt": [
+    "Pinturas rupestres vermelhas numa parede de pedra clara: animais grandes e pequenas figuras humanas em movimento",
+    "Red rock paintings on a pale stone wall: large animals and small human figures in motion",
+    "Pinturas rupestres rojas en una pared de piedra clara: animales grandes y pequeñas figuras humanas en movimiento",
+    "Peintures rupestres rouges sur une paroi de pierre claire : de grands animaux et de petites figures humaines en mouvement"
+   ],
+   "lug": null,
+   "lugar": {
+    "n": [
+     "Jaú, São Paulo, Brasil",
+     "Jaú, São Paulo state, Brazil",
+     "Jaú, São Paulo, Brasil",
+     "Jaú, État de São Paulo, Brésil"
+    ],
+    "lon": -48.56,
+    "lat": -22.3
+   },
+   "seo_t": [
+    "12 de março de 1933: nasce Niède Guidon | WAS",
+    "12 March 1933: Niède Guidon is born | WAS",
+    "12 de marzo de 1933: nace Niède Guidon | WAS",
+    "12 mars 1933 : naissance de Niède Guidon | WAS"
+   ],
+   "seo_d": [
+    "Nasce em Jaú a arqueóloga que trocaria Paris pelo sertão do Piauí por causa de umas fotos de pinturas.",
+    "Birth in Jaú of the archaeologist who would leave Paris for the backlands of Piauí because of a few photographs of paintings.",
+    "Nace en Jaú la arqueóloga que cambiaría París por el sertón de Piauí por unas fotos de pinturas.",
+    "Naissance à Jaú de l’archéologue qui quitterait Paris pour le sertão du Piauí à cause de quelques photos de peintures."
+   ]
+  },
+  {
+   "id": "lt-w37",
+   "d": "1979-06-05",
+   "k": "parque",
+   "th": "natureza",
+   "imp": 2,
+   "x": [
+    "O Brasil cria o Parque Nacional da Serra da Capivara, no Piauí, pedido no ano anterior pela equipe da arqueóloga Niède Guidon.",
+    "Brazil creates Serra da Capivara National Park, in Piauí, requested the year before by the team of the archaeologist Niède Guidon.",
+    "Brasil crea el Parque Nacional Serra da Capivara, en Piauí, pedido el año anterior por el equipo de la arqueóloga Niède Guidon.",
+    "Le Brésil crée le parc national de la Serra da Capivara, dans le Piauí, demandé l’année précédente par l’équipe de l’archéologue Niède Guidon."
+   ],
+   "h": [
+    "Nasce o parque da Serra da Capivara",
+    "The Serra da Capivara park is born",
+    "Nace el parque de la Serra da Capivara",
+    "Naissance du parc de la Serra da Capivara"
+   ],
+   "lx": [
+    "O Brasil cria o Parque Nacional da Serra da Capivara, no Piauí, pedido no ano anterior pela equipe da arqueóloga Niède Guidon.\n\nVieram outras missões, e a conta não parou de subir. Hoje são mais de 1.200 sítios. Em 1978 ela pediu ao governo que protegesse a serra, e em 5 de junho de 1979 nasceu o parque nacional. No papel. Anos depois ainda faltava quase tudo. Em 1986 ela e colegas criaram a Fundação Museu do Homem Americano, a Fumdham, para cuidar dele. A Unesco o pôs na lista do Patrimônio Mundial em 1991.\n\nHá também uma ferida. Dentro do parque ficava o povoado do Zabelê, com 52 famílias. A lei da época não permitia moradores em parque nacional, e eles tiveram de sair. Receberam pelas casas e roças, mas não pela terra, entre 1987 e 1989. O pesquisador Clódson dos Santos Silva conta que Guidon chegou a propor um parque em que os camponeses pudessem ficar, mas que muitos moradores guardaram mágoa dela. Só nos anos 1990 surgiu, em outra terra, o Novo Zabelê.",
+    "Brazil creates Serra da Capivara National Park, in Piauí, requested the year before by the team of the archaeologist Niède Guidon.\n\nMore missions followed, and the count kept rising. Today there are more than 1,200 sites. In 1978 she asked the government to protect the range, and on 5 June 1979 the national park was born. On paper. Years later nearly everything was still missing. In 1986 she and her colleagues set up the Museum of the American Man Foundation, Fumdham, to look after it. Unesco put it on the World Heritage List in 1991.\n\nThere is also a wound. Inside the park stood the village of Zabelê, with 52 families. The law of the time allowed no residents in a national park, and they had to leave. They were paid for their houses and fields, but not for the land, between 1987 and 1989. The researcher Clódson dos Santos Silva writes that Guidon had proposed a park in which the farmers could stay, but that many residents kept a grievance against her. Only in the 1990s did Novo Zabelê appear, on other land.",
+    "Brasil crea el Parque Nacional Serra da Capivara, en Piauí, pedido el año anterior por el equipo de la arqueóloga Niède Guidon.\n\nVinieron otras misiones, y la cuenta no dejó de subir. Hoy son más de 1.200 sitios. En 1978 pidió al gobierno que protegiera la sierra, y el 5 de junio de 1979 nació el parque nacional. En el papel. Años después todavía faltaba casi todo. En 1986, ella y sus colegas crearon la Fundación Museo del Hombre Americano, la Fumdham, para cuidarlo. La Unesco lo inscribió en la lista del Patrimonio Mundial en 1991.\n\nHay también una herida. Dentro del parque estaba el pueblo de Zabelê, con 52 familias. La ley de la época no permitía habitantes en un parque nacional, y tuvieron que irse. Cobraron por las casas y los cultivos, pero no por la tierra, entre 1987 y 1989. El investigador Clódson dos Santos Silva cuenta que Guidon llegó a proponer un parque en el que los campesinos pudieran quedarse, pero que muchos vecinos le guardaron rencor. Solo en los años noventa surgió, en otra tierra, el Novo Zabelê.",
+    "Le Brésil crée le parc national de la Serra da Capivara, dans le Piauí, demandé l’année précédente par l’équipe de l’archéologue Niède Guidon.\n\nD’autres missions suivirent, et le compte ne cessa de monter. On connaît aujourd’hui plus de 1 200 sites. En 1978, elle demanda au gouvernement de protéger le massif, et le 5 juin 1979 naquit le parc national. Sur le papier. Des années plus tard, presque tout manquait encore. En 1986, elle créa avec des collègues la Fondation musée de l’Homme américain, la Fumdham, pour s’en occuper. L’Unesco l’inscrivit au patrimoine mondial en 1991.\n\nIl y a aussi une blessure. À l’intérieur du parc se trouvait le village de Zabelê, avec 52 familles. La loi de l’époque n’admettait pas d’habitants dans un parc national, et ils durent partir. On les indemnisa pour les maisons et les cultures, mais pas pour la terre, entre 1987 et 1989. Le chercheur Clódson dos Santos Silva raconte que Guidon avait proposé un parc où les paysans auraient pu rester, mais que beaucoup d’habitants lui en gardèrent rancune. Ce n’est que dans les années 1990 que naquit, sur d’autres terres, le Novo Zabelê."
+   ],
+   "l": [
+    {
+     "u": "/destinations/serra-da-capivara-national-park",
+     "n": [
+      "Parque Nacional da Serra da Capivara",
+      "Serra da Capivara National Park",
+      "Parque Nacional de la Serra da Capivara",
+      "Parc national de la Serra da Capivara"
+     ]
+    },
+    {
+     "u": "/explorers/niede-guidon",
+     "n": [
+      "Niède Guidon",
+      "Niède Guidon",
+      "Niède Guidon",
+      "Niède Guidon"
+     ]
+    }
+   ],
+   "img": "Parque nacional serra da capivara-THIAGO CAMPI-03.jpg",
+   "a": "Thiago Campi",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "A Via Láctea no céu noturno sobre a Pedra Furada, um arco de rocha cercado de mata na Serra da Capivara",
+    "The Milky Way in the night sky above Pedra Furada, a rock arch among trees in the Serra da Capivara",
+    "La Vía Láctea en el cielo nocturno sobre la Pedra Furada, un arco de roca entre árboles en la Serra da Capivara",
+    "La Voie lactée dans le ciel nocturne au-dessus de la Pedra Furada, une arche de roche parmi les arbres dans la Serra da Capivara"
+   ],
+   "lug": [
+    -42.55,
+    -8.83,
+    "c"
+   ],
+   "lugar": {
+    "n": [
+     "Serra da Capivara, Piauí, Brasil",
+     "Serra da Capivara, Piauí, Brazil",
+     "Serra da Capivara, Piauí, Brasil",
+     "Serra da Capivara, Piauí, Brésil"
+    ],
+    "lon": -42.55,
+    "lat": -8.83
+   },
+   "seo_t": [
+    "1979: a criação do parque da Serra da Capivara | WAS",
+    "1979: Serra da Capivara National Park is created | WAS",
+    "1979: la creación del parque Serra da Capivara | WAS",
+    "1979 : création du parc de la Serra da Capivara | WAS"
+   ],
+   "seo_d": [
+    "Como nasceu, em 5 de junho de 1979, o parque das pinturas do Piauí, e o que ele custou a quem morava ali.",
+    "How the park of the Piauí paintings was born on 5 June 1979, and what it cost the people who lived there.",
+    "Cómo nació, el 5 de junio de 1979, el parque de las pinturas de Piauí, y lo que costó a quienes vivían allí.",
+    "Comment naquit, le 5 juin 1979, le parc des peintures du Piauí, et ce qu’il coûta à ceux qui y vivaient."
+   ]
+  },
+  {
+   "id": "lt-w38",
+   "d": "1986-06-19",
+   "k": "marco",
+   "th": "origens",
+   "imp": 2,
+   "x": [
+    "Niède Guidon e Georgette Delibrias publicam na revista Nature datas de 32 mil anos para a presença humana na Pedra Furada, no Piauí. A maioria dos arqueólogos contesta.",
+    "Niède Guidon and Georgette Delibrias publish in the journal Nature dates of 32,000 years for a human presence at Pedra Furada, in Piauí. Most archaeologists dispute them.",
+    "Niède Guidon y Georgette Delibrias publican en la revista Nature fechas de 32.000 años para la presencia humana en la Pedra Furada, en Piauí. La mayoría de los arqueólogos las discute.",
+    "Niède Guidon et Georgette Delibrias publient dans la revue Nature des dates de 32 000 ans pour une présence humaine à la Pedra Furada, dans le Piauí. La plupart des archéologues les contestent."
+   ],
+   "h": [
+    "A Pedra Furada entra no debate dos primeiros americanos",
+    "Pedra Furada enters the debate on the first Americans",
+    "La Pedra Furada entra en el debate de los primeros americanos",
+    "La Pedra Furada entre dans le débat sur les premiers Américains"
+   ],
+   "lx": [
+    "Niède Guidon e Georgette Delibrias publicam na revista Nature datas de 32 mil anos para a presença humana na Pedra Furada, no Piauí. A maioria dos arqueólogos contesta.\n\nAviso: a parte mais famosa da obra dela é também a mais discutida. No Boqueirão da Pedra Furada, a equipe achou carvão e pedras lascadas em camadas muito antigas. Em 1986, na revista Nature, Guidon e Georgette Delibrias anunciaram gente ali há pelo menos 32 mil anos. Mais tarde ela passou a falar em até 100 mil anos e numa chegada pelo mar, vinda da África. A maioria dos arqueólogos não aceita essas datas.\n\nEm 1994, David Meltzer, James Adovasio e Tom Dillehay, que visitaram o sítio, escreveram na revista Antiquity que as pedras podiam ter se quebrado ao cair de uns 100 metros, e que o carvão podia vir de queimadas naturais. A equipe dela respondeu em 1996, em tom duro, que eles usavam dados parciais e errados. Em 2022, um estudo na revista The Holocene levantou outra possibilidade: os macacos-prego do parque também lascam pedra.\n\nDo outro lado, Eric Boëda e colegas, com Guidon entre os autores, publicaram em 2014 e 2021 novos indícios em outro sítio próximo, entre eles um artefato de cerca de 24 mil anos. O arqueólogo Eduardo Góes Neves, da USP, considera confirmados sítios com mais de 20 mil anos na região e diz que, antes disso, a questão está aberta. Os ossos humanos mais antigos achados ali têm cerca de 10 mil anos.",
+    "Niède Guidon and Georgette Delibrias publish in the journal Nature dates of 32,000 years for a human presence at Pedra Furada, in Piauí. Most archaeologists dispute them.\n\nA warning: the most famous part of her work is also the most disputed. At Boqueirão da Pedra Furada the team found charcoal and chipped stones in very old layers. In 1986, in the journal Nature, Guidon and Georgette Delibrias announced people there at least 32,000 years ago. Later she spoke of up to 100,000 years and of an arrival by sea from Africa. Most archaeologists do not accept those dates.\n\nIn 1994 David Meltzer, James Adovasio and Tom Dillehay, who had visited the site, wrote in the journal Antiquity that the stones could have broken in a fall of some 100 metres, and that the charcoal could come from natural fires. Her team replied in 1996, in harsh terms, that they were using partial and wrong data. In 2022 a study in the journal The Holocene raised another possibility: the capuchin monkeys of the park flake stone too.\n\nOn the other side, Eric Boëda and colleagues, with Guidon among the authors, published new evidence in 2014 and 2021 from another site nearby, including an artefact about 24,000 years old. The archaeologist Eduardo Góes Neves, of the University of São Paulo, regards sites more than 20,000 years old in the region as confirmed and says that anything earlier is an open question. The oldest human bones found there are about 10,000 years old.",
+    "Niède Guidon y Georgette Delibrias publican en la revista Nature fechas de 32.000 años para la presencia humana en la Pedra Furada, en Piauí. La mayoría de los arqueólogos las discute.\n\nUn aviso: la parte más famosa de su obra es también la más discutida. En el Boqueirão da Pedra Furada, el equipo halló carbón y piedras talladas en capas muy antiguas. En 1986, en la revista Nature, Guidon y Georgette Delibrias anunciaron gente allí hace al menos 32.000 años. Más tarde ella habló de hasta 100.000 años y de una llegada por mar desde África. La mayoría de los arqueólogos no acepta esas fechas.\n\nEn 1994, David Meltzer, James Adovasio y Tom Dillehay, que visitaron el sitio, escribieron en la revista Antiquity que las piedras podían haberse roto al caer desde unos 100 metros, y que el carbón podía venir de incendios naturales. Su equipo respondió en 1996, en tono duro, que usaban datos parciales y equivocados. En 2022, un estudio en la revista The Holocene planteó otra posibilidad: los monos capuchinos del parque también tallan piedra.\n\nDel otro lado, Eric Boëda y sus colegas, con Guidon entre los autores, publicaron en 2014 y 2021 nuevos indicios en otro sitio cercano, entre ellos un artefacto de unos 24.000 años. El arqueólogo Eduardo Góes Neves, de la Universidad de São Paulo, considera confirmados sitios de más de 20.000 años en la región y dice que, antes de eso, la cuestión sigue abierta. Los huesos humanos más antiguos hallados allí tienen unos 10.000 años.",
+    "Niède Guidon et Georgette Delibrias publient dans la revue Nature des dates de 32 000 ans pour une présence humaine à la Pedra Furada, dans le Piauí. La plupart des archéologues les contestent.\n\nUn avertissement : la partie la plus célèbre de son œuvre est aussi la plus discutée. Au Boqueirão da Pedra Furada, l’équipe trouva du charbon et des pierres taillées dans des couches très anciennes. En 1986, dans la revue Nature, Guidon et Georgette Delibrias annoncèrent une présence humaine il y a au moins 32 000 ans. Plus tard, elle parla de 100 000 ans et d’une arrivée par mer depuis l’Afrique. La plupart des archéologues n’acceptent pas ces dates.\n\nEn 1994, David Meltzer, James Adovasio et Tom Dillehay, qui avaient visité le site, écrivirent dans la revue Antiquity que les pierres pouvaient s’être brisées en tombant d’une centaine de mètres, et que le charbon pouvait venir de feux naturels. Son équipe répondit en 1996, sur un ton dur, qu’ils s’appuyaient sur des données partielles et fausses. En 2022, une étude parue dans la revue The Holocene évoqua une autre possibilité : les singes capucins du parc taillent eux aussi la pierre.\n\nDe l’autre côté, Eric Boëda et ses collègues, avec Guidon parmi les auteurs, publièrent en 2014 et 2021 de nouveaux indices venus d’un autre site proche, dont un artefact d’environ 24 000 ans. L’archéologue Eduardo Góes Neves, de l’université de São Paulo, tient pour confirmés des sites de plus de 20 000 ans dans la région et dit qu’au-delà la question reste ouverte. Les plus anciens ossements humains trouvés là ont environ 10 000 ans."
+   ],
+   "l": [
+    {
+     "u": "/explorers/niede-guidon",
+     "n": [
+      "Niède Guidon",
+      "Niède Guidon",
+      "Niède Guidon",
+      "Niède Guidon"
+     ]
+    },
+    {
+     "u": "/destinations/serra-da-capivara-national-park",
+     "n": [
+      "Parque Nacional da Serra da Capivara",
+      "Serra da Capivara National Park",
+      "Parque Nacional de la Serra da Capivara",
+      "Parc national de la Serra da Capivara"
+     ]
+    },
+    {
+     "u": "/indicacoes-de-literatura/first-peoples-in-a-new-world",
+     "n": [
+      "First Peoples in a New World",
+      "First Peoples in a New World",
+      "First Peoples in a New World",
+      "First Peoples in a New World"
+     ]
+    }
+   ],
+   "img": "Parque nacional serra da capivara-THIAGO CAMPI-03.jpg",
+   "a": "Thiago Campi",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "A Via Láctea no céu noturno sobre a Pedra Furada, um arco de rocha cercado de mata na Serra da Capivara",
+    "The Milky Way in the night sky above Pedra Furada, a rock arch among trees in the Serra da Capivara",
+    "La Vía Láctea en el cielo nocturno sobre la Pedra Furada, un arco de roca entre árboles en la Serra da Capivara",
+    "La Voie lactée dans le ciel nocturne au-dessus de la Pedra Furada, une arche de roche parmi les arbres dans la Serra da Capivara"
+   ],
+   "lug": [
+    -42.55,
+    -8.83,
+    "c"
+   ],
+   "lugar": {
+    "n": [
+     "Boqueirão da Pedra Furada, Piauí, Brasil",
+     "Boqueirão da Pedra Furada, Piauí, Brazil",
+     "Boqueirão da Pedra Furada, Piauí, Brasil",
+     "Boqueirão da Pedra Furada, Piauí, Brésil"
+    ],
+    "lon": -42.55,
+    "lat": -8.83
+   },
+   "seo_t": [
+    "1986: a Pedra Furada e os primeiros americanos | WAS",
+    "1986: Pedra Furada and the first Americans | WAS",
+    "1986: la Pedra Furada y los primeros americanos | WAS",
+    "1986 : la Pedra Furada et les premiers Américains | WAS"
+   ],
+   "seo_d": [
+    "O artigo que propôs gente no Piauí há 32 mil anos, o que dizem os críticos e o que veio depois.",
+    "The paper that proposed people in Piauí 32,000 years ago, what the critics say and what came later.",
+    "El artículo que propuso gente en Piauí hace 32.000 años, lo que dicen los críticos y lo que vino después.",
+    "L’article qui proposa des humains dans le Piauí il y a 32 000 ans, ce que disent les critiques et ce qui suivit."
+   ]
+  },
+  {
+   "id": "lt-w39",
+   "d": "2025-06-04",
+   "k": "morte",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Morre Niède Guidon, aos 92 anos, em São Raimundo Nonato, no Piauí, a cidade ao lado do parque que ajudou a criar.",
+    "Niède Guidon dies aged 92 in São Raimundo Nonato, Piauí, the town beside the park she helped create.",
+    "Muere Niède Guidon, a los 92 años, en São Raimundo Nonato, Piauí, la ciudad junto al parque que ayudó a crear.",
+    "Mort de Niède Guidon, à 92 ans, à São Raimundo Nonato, dans le Piauí, la ville voisine du parc qu’elle contribua à créer."
+   ],
+   "h": [
+    "Morre Niède Guidon",
+    "Niède Guidon dies",
+    "Muere Niède Guidon",
+    "Mort de Niède Guidon"
+   ],
+   "lx": [
+    "Morre Niède Guidon, aos 92 anos, em São Raimundo Nonato, no Piauí, a cidade ao lado do parque que ajudou a criar.\n\nGuidon dizia que, com tanta pobreza em volta, seria impossível proteger as pinturas. A Fumdham abriu escolas e postos de saúde, uma oficina de cerâmica e um projeto de criação de abelhas. Nas guaritas do parque, ela deu preferência a mães de família, as guariteiras, para que o salário ficasse na mão das mulheres. Em 1993 mudou-se de vez para São Raimundo Nonato.\n\nEla morreu em casa, do coração, e foi enterrada no próprio quintal, ao lado da sede da fundação. Em 2024 tinha recebido o Prêmio Almirante Álvaro Alberto, um dos mais importantes da ciência brasileira. Outro prêmio, de 2013, ela gastou em parte nas obras do aeroporto da cidade.",
+    "Niède Guidon dies aged 92 in São Raimundo Nonato, Piauí, the town beside the park she helped create.\n\nGuidon said that with so much poverty all around it would be impossible to protect the paintings. Fumdham opened schools and health posts, a pottery workshop and a beekeeping project. For the park’s guard posts she gave preference to mothers, known as guariteiras, so that the wages stayed in women’s hands. In 1993 she moved to São Raimundo Nonato for good.\n\nShe died at home, of a heart attack, and was buried in her own back garden, beside the foundation’s headquarters. In 2024 she had received the Almirante Álvaro Alberto Prize, one of the most important in Brazilian science. Part of another prize, from 2013, she spent on the works at the town’s airport.",
+    "Muere Niède Guidon, a los 92 años, en São Raimundo Nonato, Piauí, la ciudad junto al parque que ayudó a crear.\n\nGuidon decía que, con tanta pobreza alrededor, sería imposible proteger las pinturas. La Fumdham abrió escuelas y puestos de salud, un taller de cerámica y un proyecto de cría de abejas. En las garitas del parque dio preferencia a madres de familia, las guariteiras, para que el sueldo quedara en manos de las mujeres. En 1993 se mudó definitivamente a São Raimundo Nonato.\n\nMurió en su casa, del corazón, y fue enterrada en su propio patio, junto a la sede de la fundación. En 2024 había recibido el Premio Almirante Álvaro Alberto, uno de los más importantes de la ciencia brasileña. Parte de otro premio, de 2013, la gastó en las obras del aeropuerto de la ciudad.",
+    "Mort de Niède Guidon, à 92 ans, à São Raimundo Nonato, dans le Piauí, la ville voisine du parc qu’elle contribua à créer.\n\nGuidon disait qu’avec tant de pauvreté alentour, il serait impossible de protéger les peintures. La Fumdham ouvrit des écoles et des postes de santé, un atelier de céramique et un projet d’apiculture. Pour les postes de garde du parc, elle donna la préférence à des mères de famille, les guariteiras, afin que le salaire reste entre les mains des femmes. En 1993, elle s’installa pour de bon à São Raimundo Nonato.\n\nElle mourut chez elle, d’une crise cardiaque, et fut enterrée dans son propre jardin, à côté du siège de la fondation. En 2024, elle avait reçu le prix Almirante Álvaro Alberto, l’un des plus importants de la science brésilienne. Une partie d’un autre prix, de 2013, passa dans les travaux de l’aéroport de la ville."
+   ],
+   "l": [
+    {
+     "u": "/explorers/niede-guidon",
+     "n": [
+      "Niède Guidon",
+      "Niède Guidon",
+      "Niède Guidon",
+      "Niède Guidon"
+     ]
+    },
+    {
+     "u": "/destinations/serra-da-capivara-national-park",
+     "n": [
+      "Parque Nacional da Serra da Capivara",
+      "Serra da Capivara National Park",
+      "Parque Nacional de la Serra da Capivara",
+      "Parc national de la Serra da Capivara"
+     ]
+    },
+    {
+     "u": "/indicacoes-de-literatura/niede-guidon-uma-arqueologa-no-sertao",
+     "n": [
+      "Niéde Guidon: uma arqueóloga no sertão",
+      "Niéde Guidon: uma arqueóloga no sertão",
+      "Niéde Guidon: uma arqueóloga no sertão",
+      "Niéde Guidon: uma arqueóloga no sertão"
+     ]
+    }
+   ],
+   "img": "Parque Nacional da Serra da Capivara (31729564913).jpg",
+   "a": "Ministério da Cultura",
+   "c": "CC BY 2.0",
+   "alt": [
+    "Pinturas rupestres vermelhas numa parede de pedra clara: animais grandes e pequenas figuras humanas em movimento",
+    "Red rock paintings on a pale stone wall: large animals and small human figures in motion",
+    "Pinturas rupestres rojas en una pared de piedra clara: animales grandes y pequeñas figuras humanas en movimiento",
+    "Peintures rupestres rouges sur une paroi de pierre claire : de grands animaux et de petites figures humaines en mouvement"
+   ],
+   "lug": null,
+   "lugar": {
+    "n": [
+     "São Raimundo Nonato, Piauí, Brasil",
+     "São Raimundo Nonato, Piauí, Brazil",
+     "São Raimundo Nonato, Piauí, Brasil",
+     "São Raimundo Nonato, Piauí, Brésil"
+    ],
+    "lon": -42.7,
+    "lat": -9.01
+   },
+   "seo_t": [
+    "4 de junho de 2025: morre Niède Guidon | WAS",
+    "4 June 2025: Niède Guidon dies | WAS",
+    "4 de junio de 2025: muere Niède Guidon | WAS",
+    "4 juin 2025 : mort de Niède Guidon | WAS"
+   ],
+   "seo_d": [
+    "A arqueóloga da Serra da Capivara morre em casa e é enterrada no próprio quintal, no sertão do Piauí.",
+    "The archaeologist of Serra da Capivara dies at home and is buried in her own garden, in the backlands of Piauí.",
+    "La arqueóloga de la Serra da Capivara muere en su casa y es enterrada en su propio patio, en el sertón de Piauí.",
+    "L’archéologue de la Serra da Capivara meurt chez elle et est enterrée dans son jardin, dans le sertão du Piauí."
+   ]
+  },
+  {
+   "id": "lt-w40",
+   "d": "1916-07-11",
+   "k": "morte",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Morre Keish, o Skookum Jim, em Carcross, no Yukon. O guia tagish mostrou o caminho do White Pass e estava no grupo que achou o ouro do Klondike.",
+    "Keish, or Skookum Jim, dies in Carcross, Yukon. The Tagish guide showed the way over the White Pass and was in the group that found the Klondike gold.",
+    "Muere Keish, Skookum Jim, en Carcross, en el Yukón. El guía tagish mostró el camino del White Pass y estaba en el grupo que halló el oro del Klondike.",
+    "Mort de Keish, dit Skookum Jim, à Carcross, au Yukon. Le guide tagish montra le chemin du White Pass et faisait partie du groupe qui trouva l’or du Klondike."
+   ],
+   "h": [
+    "Morre Keish, o Skookum Jim",
+    "Keish, or Skookum Jim, dies",
+    "Muere Keish, Skookum Jim",
+    "Mort de Keish, dit Skookum Jim"
+   ],
+   "lx": [
+    "Morre Keish, o Skookum Jim, em Carcross, no Yukon. O guia tagish mostrou o caminho do White Pass e estava no grupo que achou o ouro do Klondike.\n\nEle aceitou levar o capitão William Moore, sob a condição de segredo. Os dois foram de canoa até a foz do Skagway, subiram o rio e passaram o alto no terceiro dia. Levaram mais uma semana para chegar ao lago Lindeman, onde a turma de Ogilvie esperava. O agrimensor batizou o lugar com o nome de um ministro, Thomas White. O nome de Keish ficou fora do mapa. Em 1900 terminaram ali uma ferrovia.\n\nO testamento dele não saiu como queria: parte dos parentes nunca recebeu o que ele deixou. O fundo, porém, durou. Com ele se ergueu em Whitehorse o salão que virou o Centro de Amizade Skookum Jim, até hoje um ponto de encontro e de apoio para indígenas da cidade.",
+    "Keish, or Skookum Jim, dies in Carcross, Yukon. The Tagish guide showed the way over the White Pass and was in the group that found the Klondike gold.\n\nHe agreed to take Captain William Moore, on condition of secrecy. The two went by canoe to the mouth of the Skagway, climbed the river and crossed the top on the third day. It took them another week to reach Lake Lindeman, where Ogilvie’s party was. The surveyor named the place after a minister, Thomas White. Keish’s name stayed off the map. In 1900 a railway was completed there.\n\nHis will did not turn out as he wished: some relatives never received what he left them. The trust, though, lasted. It paid for the hall in Whitehorse that became the Skookum Jim Friendship Centre, still a place of meeting and support for Indigenous people in the city.",
+    "Muere Keish, Skookum Jim, en Carcross, en el Yukón. El guía tagish mostró el camino del White Pass y estaba en el grupo que halló el oro del Klondike.\n\nAceptó llevar al capitán William Moore con la condición de guardar el secreto. Los dos fueron en canoa hasta la boca del Skagway, subieron el río y pasaron el alto al tercer día. Tardaron otra semana en llegar al lago Lindeman, donde estaba el grupo de Ogilvie. El agrimensor bautizó el lugar con el nombre de un ministro, Thomas White. El nombre de Keish quedó fuera del mapa. En 1900 se terminó allí un ferrocarril.\n\nSu testamento no salió como quería: parte de los parientes nunca recibió lo que les dejó. El fondo, en cambio, duró. Con él se levantó en Whitehorse el salón que se convirtió en el Centro de Amistad Skookum Jim, todavía hoy un punto de encuentro y apoyo para indígenas de la ciudad.",
+    "Mort de Keish, dit Skookum Jim, à Carcross, au Yukon. Le guide tagish montra le chemin du White Pass et faisait partie du groupe qui trouva l’or du Klondike.\n\nIl accepta d’y mener le capitaine William Moore, à condition de garder le secret. Les deux hommes allèrent en canot jusqu’à l’embouchure de la Skagway, remontèrent la rivière et passèrent le col le troisième jour. Il leur fallut encore une semaine pour atteindre le lac Lindeman, où se trouvait l’équipe d’Ogilvie. L’arpenteur donna au lieu le nom d’un ministre, Thomas White. Le nom de Keish resta hors de la carte. En 1900, un chemin de fer y fut achevé.\n\nSon testament ne s’accomplit pas comme il le voulait : une partie de ses proches ne reçut jamais ce qu’il leur laissait. Le fonds, lui, dura. Il paya à Whitehorse la salle devenue le Centre d’amitié Skookum Jim, aujourd’hui encore un lieu de rencontre et de soutien pour les Autochtones de la ville."
+   ],
+   "l": [
+    {
+     "u": "/explorers/keish-skookum-jim",
+     "n": [
+      "Keish (Skookum Jim)",
+      "Keish (Skookum Jim)",
+      "Keish (Skookum Jim)",
+      "Keish (Skookum Jim)"
+     ]
+    },
+    {
+     "u": "/destinations/klondike-chilkoot-trail",
+     "n": [
+      "Klondike e Chilkoot Trail",
+      "Klondike and the Chilkoot Trail",
+      "Klondike y la Chilkoot Trail",
+      "Le Klondike et la Chilkoot Trail"
+     ]
+    }
+   ],
+   "img": "Chilkoot Trail Summit.jpg",
+   "a": "Alec Knowles",
+   "c": "CC BY-SA 3.0",
+   "alt": [
+    "O alto do passo Chilkoot com neve, pedras escuras, montanhas e uma placa vermelha de sinalização, sob céu fechado",
+    "The top of the Chilkoot Pass with snow, dark rocks, mountains and a red trail marker, under an overcast sky",
+    "Lo alto del paso Chilkoot con nieve, piedras oscuras, montañas y una señal roja del sendero, bajo un cielo cubierto",
+    "Le haut du col Chilkoot avec de la neige, des roches sombres, des montagnes et un repère rouge du sentier, sous un ciel couvert"
+   ],
+   "lug": null,
+   "lugar": {
+    "n": [
+     "Carcross, Yukon, Canadá",
+     "Carcross, Yukon, Canada",
+     "Carcross, Yukón, Canadá",
+     "Carcross, Yukon, Canada"
+    ],
+    "lon": -134.71,
+    "lat": 60.17
+   },
+   "seo_t": [
+    "11 de julho de 1916: morre Keish, o Skookum Jim | WAS",
+    "11 July 1916: Keish, or Skookum Jim, dies | WAS",
+    "11 de julio de 1916: muere Keish, Skookum Jim | WAS",
+    "11 juillet 1916 : mort de Keish, dit Skookum Jim | WAS"
+   ],
+   "seo_d": [
+    "O guia tagish do White Pass e do Klondike deixou um fundo que anos depois passou a ajudar os indígenas do Yukon.",
+    "The Tagish guide of the White Pass and the Klondike left a trust that later came to help Indigenous people in the Yukon.",
+    "El guía tagish del White Pass y del Klondike dejó un fondo que años después pasó a ayudar a los indígenas del Yukón.",
+    "Le guide tagish du White Pass et du Klondike laissa un fonds qui, plus tard, aida les Autochtones du Yukon."
+   ]
+  }
+ ],
+ "ligar": [
+  {
+   "lt": "n460",
+   "nd": "08-16 1896",
+   "tem": "Skookum Jim",
+   "l": {
+    "u": "/explorers/keish-skookum-jim",
+    "n": [
+     "Keish (Skookum Jim)",
+     "Keish (Skookum Jim)",
+     "Keish (Skookum Jim)",
+     "Keish (Skookum Jim)"
+    ]
+   }
+  }
+ ]
+}
