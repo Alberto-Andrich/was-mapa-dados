@@ -21,10 +21,10 @@
     0.5
    ],
    "alt": {
-    "pt": "Stradun, a rua principal da cidade velha de Dubrovnik, vazia e iluminada à noite",
-    "en": "Stradun, the main street of Dubrovnik's old town, empty and lit up at night",
-    "es": "Stradun, la calle principal del casco antiguo de Dubrovnik, vacía e iluminada de noche",
-    "fr": "Stradun, la rue principale de la vieille ville de Dubrovnik, déserte et illuminée la nuit"
+    "pt": "Stradun, a rua principal da cidade velha de Dubrovnik, quase vazia e iluminada à noite",
+    "en": "Stradun, the main street of Dubrovnik's old town, almost empty and lit up at night",
+    "es": "Stradun, la calle principal del casco antiguo de Dubrovnik, casi vacía e iluminada de noche",
+    "fr": "Stradun, la rue principale de la vieille ville de Dubrovnik, presque déserte et illuminée la nuit"
    },
    "motivo": "rua principal, com selo, sem gente"
   },
@@ -79,10 +79,10 @@
     0.5
    ],
    "alt": {
-    "pt": "Torre O'Brien vista de longe, sobre um gramado que termina no oceano",
-    "en": "O'Brien's Tower seen from a distance, on grassland that ends at the ocean",
-    "es": "Torre O'Brien vista de lejos, sobre un prado que termina en el océano",
-    "fr": "Tour O'Brien vue de loin, sur une prairie qui s'arrête à l'océan"
+    "pt": "Torre O'Brien vista de longe, no topo gramado das falésias de Moher, com o oceano ao lado",
+    "en": "O'Brien's Tower seen from a distance on the grassy top of the Cliffs of Moher, beside the ocean",
+    "es": "Torre O'Brien vista de lejos, en lo alto cubierto de hierba de los acantilados de Moher, junto al océano",
+    "fr": "Tour O'Brien vue de loin, sur le sommet herbeux des falaises de Moher, au bord de l'océan"
    },
    "motivo": "foto destacada; a capa olha para outro lado"
   },
@@ -147,7 +147,7 @@
   {
    "n": 8,
    "foco": [
-    0.34,
+    0.2,
     0.5
    ],
    "alt": {
@@ -223,10 +223,10 @@
     0.5
    ],
    "alt": {
-    "pt": "Curva do rio Colorado entre paredões vermelhos, vista de Dead Horse Point",
-    "en": "Bend of the Colorado River between red cliffs, seen from Dead Horse Point",
-    "es": "Curva del río Colorado entre paredes rojas, vista desde Dead Horse Point",
-    "fr": "Méandre du Colorado entre des parois rouges, vu de Dead Horse Point"
+    "pt": "Curva do rio Colorado vista do parque estadual Dead Horse Point, vizinho de Canyonlands",
+    "en": "Bend of the Colorado River seen from Dead Horse Point State Park, next to Canyonlands",
+    "es": "Curva del río Colorado vista desde el parque estatal Dead Horse Point, vecino de Canyonlands",
+    "fr": "Méandre du Colorado vu du parc d'État de Dead Horse Point, voisin de Canyonlands"
    },
    "motivo": "o rio; com selo. É parque estadual vizinho, e o alt diz onde é"
   }
@@ -397,10 +397,10 @@
     0.5
    ],
    "alt": {
-    "pt": "Ponte de corda de Carrick-a-Rede, com duas pessoas, entre a costa e uma ilha rochosa",
-    "en": "Carrick-a-Rede rope bridge, with two people on it, between the coast and a rocky island",
-    "es": "Puente de cuerda de Carrick-a-Rede, con dos personas, entre la costa y un islote rocoso",
-    "fr": "Pont de corde de Carrick-a-Rede, avec deux personnes, entre la côte et un îlot rocheux"
+    "pt": "Ponte de corda de Carrick-a-Rede, com três pessoas, entre a costa e uma ilha rochosa",
+    "en": "Carrick-a-Rede rope bridge, with three people on it, between the coast and a rocky island",
+    "es": "Puente de cuerda de Carrick-a-Rede, con tres personas, entre la costa y un islote rocoso",
+    "fr": "Pont de corde de Carrick-a-Rede, avec trois personnes, entre la côte et un îlot rocheux"
    },
    "motivo": "a ponte aparece (na n 3, do Diliff, ela não se vê); com selo, a uns 11 km"
   }
@@ -485,8 +485,8 @@
     0.5
    ],
    "alt": {
-    "pt": "Mosaico das casas em terraço de Éfeso, com uma nereida sobre um cavalo-marinho e um tritão",
-    "en": "Mosaic in the Terrace Houses of Ephesus showing a Nereid on a sea horse and a Triton",
+    "pt": "Mosaico das casas em terraço de Éfeso, com uma nereida sobre um hipocampo e um tritão",
+    "en": "Mosaic in the Terrace Houses of Ephesus showing a Nereid on a hippocamp and a Triton",
     "es": "Mosaico de las casas en terrazas de Éfeso, con una nereida sobre un hipocampo y un tritón",
     "fr": "Mosaïque des maisons en terrasses d'Éphèse, avec une néréide sur un hippocampe et un triton"
    },
@@ -653,18 +653,18 @@
    "motivo": "barcos"
   },
   {
-   "n": 6,
+   "n": 7,
    "foco": [
-    0.75,
+    0.15,
     0.5
    ],
    "alt": {
-    "pt": "Templos e escadaria do Ahilyabai Ghat vistos do rio Ganges, em Varanasi",
-    "en": "Temples and steps of Ahilyabai Ghat seen from the Ganges in Varanasi",
-    "es": "Templos y escalinata del Ahilyabai Ghat vistos desde el Ganges, en Varanasi",
-    "fr": "Temples et escaliers de l'Ahilyabai Ghat vus depuis le Gange, à Varanasi"
+    "pt": "Escadaria do Munshi Ghat com templos e prédios altos, vista do rio Ganges, em Varanasi",
+    "en": "Steps of Munshi Ghat with temples and tall buildings, seen from the Ganges in Varanasi",
+    "es": "Escalinata del Munshi Ghat con templos y edificios altos, vista desde el Ganges, en Varanasi",
+    "fr": "Escaliers du Munshi Ghat, avec des temples et de hauts bâtiments, vus depuis le Gange, à Varanasi"
    },
-   "motivo": "ghat, com selo; ninguém se banhando de perto"
+   "motivo": "reserva da n 6 (propaganda); Munshi Ghat"
   },
   {
    "n": 2,
@@ -717,10 +717,10 @@
     0.5
    ],
    "alt": {
-    "pt": "Torre azul do minarete Kalta Minor ao lado da muralha de tijolo, em Khiva",
-    "en": "Blue tower of the Kalta Minor minaret beside a brick wall in Khiva",
-    "es": "Torre azul del minarete Kalta Minor junto a una muralla de ladrillo, en Jiva",
-    "fr": "Tour bleue du minaret Kalta Minor à côté d'une muraille de brique, à Khiva"
+    "pt": "Torre azul do minarete Kalta Minor ao lado de uma muralha cor de areia, em Khiva",
+    "en": "Blue tower of the Kalta Minor minaret beside a sand-coloured wall in Khiva",
+    "es": "Torre azul del minarete Kalta Minor junto a una muralla de color arena, en Jiva",
+    "fr": "Tour bleue du minaret Kalta Minor à côté d'une muraille couleur sable, à Khiva"
    },
    "motivo": "Khiva, com selo"
   },
@@ -877,10 +877,10 @@
     0.5
    ],
    "alt": {
-    "pt": "Portão azul Bab Bou Jeloud, em Fez, com um minarete visto pelo arco",
-    "en": "Blue gate of Bab Bou Jeloud in Fez, with a minaret seen through the arch",
-    "es": "Puerta azul Bab Bou Jeloud, en Fez, con un minarete visto a través del arco",
-    "fr": "Porte bleue Bab Bou Jeloud, à Fès, avec un minaret vu à travers l'arche"
+    "pt": "Portão azul Bab Bou Jeloud, em Fez, com dois minaretes vistos pelo arco",
+    "en": "Blue gate of Bab Bou Jeloud in Fez, with two minarets seen through the arch",
+    "es": "Puerta azul Bab Bou Jeloud, en Fez, con dos minaretes vistos a través del arco",
+    "fr": "Porte bleue Bab Bou Jeloud, à Fès, avec deux minarets vus à travers l'arche"
    },
    "motivo": "porta azul, foto destacada"
   },
@@ -1147,7 +1147,7 @@
   {
    "n": 14,
    "foco": [
-    0.4,
+    0.5,
     0.5
    ],
    "alt": {
