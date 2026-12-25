@@ -1,0 +1,773 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "itens": [
+  {
+   "id": "6b2c08911bcdac593d27a6f2",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "petra",
+   "lingua": "pt",
+   "base": "backup-webflow/fotos-guias/gravar-lote-01-2026-12-25-005315.json.gz",
+   "antes_sha256": "378b6553c63374765afeecdb211e7e3c70c5fd9ac5bdd1024c25e460396f0879",
+   "trocas": [
+    {
+     "antes": "Os Estados Unidos põem a Jordânia no nível 3, reconsidere a viagem, por terrorismo e conflito armado (23 de outubro de 2026). O aviso também fala em risco maior na cidade de Ma’an e ao longo da rodovia 15, a Desert Highway, até 2 km a oeste dela. Petra fica mais longe, a oeste, mas a estrada de Amã passa por ali. O Reino Unido desaconselha qualquer viagem à faixa de 3 km da fronteira com a Síria. Petra fica fora dela. A página, de 18 de novembro de 2026, diz que a região é imprevisível desde o conflito do começo de 2026, com risco de ataques, voos cancelados e espaço aéreo fechado. Ela cita ataques em Karak, em outubro, e em Amã, em novembro. Veja se o seu seguro vale com esses avisos.",
+     "depois": "Os Estados Unidos põem a Jordânia no nível 3, reconsidere a viagem, por terrorismo e conflito armado (23 de outubro de 2026). Eles mandam não ir às fronteiras com a Síria e o Iraque nem a alguns lugares perto de Amã, como Rusayfah e Baqa’a. Também falam em risco maior de terrorismo e crime na cidade de Ma’an e, na província de Ma’an, a leste da rodovia 15, a Desert Highway, e até 2 km a oeste dela. Petra fica mais longe, a oeste, mas a estrada de Amã passa por ali.</li><li class=\"ds-li\">O Reino Unido desaconselha qualquer viagem à faixa de 3 km da fronteira com a Síria. O Canadá pede muita cautela no país inteiro. Manda evitar os 5 km junto da Síria e do Iraque e tudo o que fica a leste de Ruwaished, e pede para evitar viagens não essenciais a Zarqa, perto de Amã, e a parte de Mafraq, por risco de mísseis e drones (16 de dezembro de 2026). Petra fica fora dessas áreas.</li><li class=\"ds-li\">A página britânica, de 18 de novembro de 2026, diz que a região é imprevisível desde o conflito do começo de 2026, com risco de ataques, voos cancelados e espaço aéreo fechado. Ela cita ataques em Karak, em outubro, e em Amã, em novembro. Confirme com o seu governo, o seguro e a agência antes de pagar, e de novo na véspera. Avisos conferidos pela WAS em 25 de dezembro de 2026."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: conselhos para a Jordânia (18/11/2026), consultado em 23/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: conselhos para a Jordânia (18/11/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: aviso da Jordânia (16/12/2026), consultado em 25/12/2026</a></p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: aviso da Jordânia, nível 3 (23/10/2026), consultado em 23/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: aviso da Jordânia, nível 3 (23/10/2026), consultado em 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6f2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "petra",
+   "lingua": "en",
+   "base": "backup-webflow/fotos-guias/gravar-lote-01-2026-12-25-005315.json.gz",
+   "antes_sha256": "7b14282a0b054aa50a53b885c8d5d51d4c548ac32271f05a69ea8c4e82443e6f",
+   "trocas": [
+    {
+     "antes": "The United States puts Jordan at level 3, reconsider travel, because of terrorism and armed conflict (23 October 2026). The advisory also describes a higher risk in the city of Ma’an and along Highway 15, the Desert Highway, up to 2 km west of it. Petra is further west, but the road from Amman runs through that area. The United Kingdom advises against all travel to within 3 km of the Syrian border. Petra lies outside that strip. Its page, dated 18 November 2026, says the region has been unpredictable since conflict began in early 2026, with a risk of attacks, cancelled flights and closed airspace. It mentions attacks in Karak in October and in Amman in November. Check that your insurance is valid under these warnings.",
+     "depois": "The United States puts Jordan at level 3, reconsider travel, because of terrorism and armed conflict (23 October 2026). It says not to go to the borders with Syria and Iraq, or to some places near Amman, such as Rusayfah and Baqa’a. It also describes a higher risk of terrorism and crime in the city of Ma’an and, in Ma’an Governorate, east of Highway 15, the Desert Highway, and up to 2 km west of it. Petra is further west, but the road from Amman runs through that area.</li><li class=\"ds-li\">The United Kingdom advises against all travel to within 3 km of the Syrian border. Canada asks for a high degree of caution across the country. It says to avoid the 5 km next to Syria and Iraq and everything east of Ruwaished, and to avoid non-essential travel to Zarqa, near Amman, and to part of Mafraq, because of the risk of missiles and drones (16 December 2026). Petra lies outside these areas.</li><li class=\"ds-li\">The British page, dated 18 November 2026, says the region has been unpredictable since conflict began in early 2026, with a risk of attacks, cancelled flights and closed airspace. It mentions attacks in Karak in October and in Amman in November. Check with your government, your insurer and your agency before you pay, and again the day before you leave. Advisories checked by WAS on 25 December 2026."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: Jordan travel advice (18/11/2026), checked on 23/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: Jordan travel advice (18/11/2026), checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: Jordan travel advice (16/12/2026), checked on 25/12/2026</a></p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: Jordan advisory, level 3 (23/10/2026), checked on 23/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: Jordan advisory, level 3 (23/10/2026), checked on 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6f2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "petra",
+   "lingua": "es",
+   "base": "backup-webflow/fotos-guias/gravar-lote-01-2026-12-25-005315.json.gz",
+   "antes_sha256": "35c78e7161d05e5aa4cde3459c641044cd8b54afd26c2d7495e7e1b80f3d7a2f",
+   "trocas": [
+    {
+     "antes": "Estados Unidos pone a Jordania en el nivel 3, reconsidera el viaje, por terrorismo y conflicto armado (23 de octubre de 2026). El aviso también habla de más riesgo en la ciudad de Ma’an y a lo largo de la carretera 15, la Desert Highway, hasta 2 km al oeste. Petra está más al oeste, pero la carretera desde Amán pasa por allí. El Reino Unido desaconseja cualquier viaje a la franja de 3 km de la frontera con Siria. Petra queda fuera de ella. Su página, del 18 de noviembre de 2026, dice que la región es imprevisible desde el conflicto de principios de 2026, con riesgo de ataques, vuelos cancelados y espacio aéreo cerrado. Cita ataques en Karak, en octubre, y en Amán, en noviembre. Comprueba que tu seguro valga con estos avisos.",
+     "depois": "Estados Unidos pone a Jordania en el nivel 3, reconsidera el viaje, por terrorismo y conflicto armado (23 de octubre de 2026). Pide no ir a las fronteras con Siria e Irak ni a algunos lugares cerca de Amán, como Rusayfah y Baqa’a. También habla de más riesgo de terrorismo y delincuencia en la ciudad de Ma’an y, en la provincia de Ma’an, al este de la carretera 15, la Desert Highway, y hasta 2 km al oeste. Petra está más al oeste, pero la carretera desde Amán pasa por allí.</li><li class=\"ds-li\">El Reino Unido desaconseja cualquier viaje a la franja de 3 km de la frontera con Siria. Canadá pide mucha cautela en todo el país. Pide evitar los 5 km junto a Siria e Irak y todo lo que queda al este de Ruwaished, y evitar los viajes no esenciales a Zarqa, cerca de Amán, y a parte de Mafraq, por riesgo de misiles y drones (16 de diciembre de 2026). Petra queda fuera de esas zonas.</li><li class=\"ds-li\">La página británica, del 18 de noviembre de 2026, dice que la región es imprevisible desde el conflicto de principios de 2026, con riesgo de ataques, vuelos cancelados y espacio aéreo cerrado. Cita ataques en Karak, en octubre, y en Amán, en noviembre. Confírmalo con tu gobierno, tu seguro y la agencia antes de pagar, y otra vez la víspera. Avisos verificados por la WAS el 25 de diciembre de 2026."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: consejos para Jordania (18/11/2026), consultado el 23/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: consejos para Jordania (18/11/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: aviso de Jordania (16/12/2026), consultado el 25/12/2026</a></p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: aviso de Jordania, nivel 3 (23/10/2026), consultado el 23/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: aviso de Jordania, nivel 3 (23/10/2026), consultado el 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6f2",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "petra",
+   "lingua": "fr",
+   "base": "backup-webflow/fotos-guias/gravar-lote-01-2026-12-25-005315.json.gz",
+   "antes_sha256": "91c782202b43f881f7a43f28c0799e003d8a826f8db336d8461bb24c02b2bbf7",
+   "trocas": [
+    {
+     "antes": "Les États-Unis placent la Jordanie au niveau 3, reconsidérez le voyage, à cause du terrorisme et du conflit armé (23 octobre 2026). L’avis évoque aussi un risque plus élevé dans la ville de Ma’an et le long de la route 15, la Desert Highway, jusqu’à 2 km à l’ouest. Pétra est plus à l’ouest, mais la route d’Amman traverse cette zone. Le Royaume-Uni déconseille tout voyage à moins de 3 km de la frontière syrienne. Pétra est en dehors de cette bande. Sa page, du 18 novembre 2026, dit que la région est imprévisible depuis le conflit du début de 2026, avec un risque d’attaques, de vols annulés et d’espace aérien fermé. Elle cite des attaques à Karak en octobre et à Amman en novembre. Vérifiez que votre assurance reste valable avec ces avis.",
+     "depois": "Les États-Unis placent la Jordanie au niveau 3, reconsidérez le voyage, à cause du terrorisme et du conflit armé (23 octobre 2026). Ils demandent de ne pas aller aux frontières avec la Syrie et l’Irak, ni dans certains lieux proches d’Amman, comme Rusayfah et Baqa’a. Ils évoquent aussi un risque plus élevé de terrorisme et de criminalité dans la ville de Ma’an et, dans le gouvernorat de Ma’an, à l’est de la route 15, la Desert Highway, et jusqu’à 2 km à l’ouest. Pétra est plus à l’ouest, mais la route d’Amman traverse cette zone.</li><li class=\"ds-li\">Le Royaume-Uni déconseille tout voyage à moins de 3 km de la frontière syrienne. Le Canada demande une grande prudence dans tout le pays. Il demande d’éviter les 5 km le long de la Syrie et de l’Irak et tout ce qui se trouve à l’est de Ruwaished, et d’éviter les voyages non essentiels à Zarqa, près d’Amman, et dans une partie de Mafraq, à cause du risque de missiles et de drones (16 décembre 2026). Pétra est en dehors de ces zones.</li><li class=\"ds-li\">La page britannique, du 18 novembre 2026, dit que la région est imprévisible depuis le conflit du début de 2026, avec un risque d’attaques, de vols annulés et d’espace aérien fermé. Elle cite des attaques à Karak en octobre et à Amman en novembre. Vérifiez auprès de votre gouvernement, de votre assurance et de l’agence avant de payer, puis de nouveau la veille. Avis vérifiés par la WAS le 25 décembre 2026."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : conseils pour la Jordanie (18/11/2026), consulté le 23/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : conseils pour la Jordanie (18/11/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : avis pour la Jordanie (16/12/2026), consulté le 25/12/2026</a></p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : avis pour la Jordanie, niveau 3 (23/10/2026), consulté le 23/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : avis pour la Jordanie, niveau 3 (23/10/2026), consulté le 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b097a5205f96e428b8a2476",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "wadi-rum-protected-area",
+   "lingua": "pt",
+   "base": "ferramentas/cms/fila/seg-convites-5.json",
+   "antes_sha256": "bcfcfa91f8f65b82d7850a20aacb3193b9654cc9c259065ee0af2810e012064a",
+   "trocas": [
+    {
+     "antes": "Os Estados Unidos põem a Jordânia no nível 3, “reconsidere a viagem”, por terrorismo e conflito armado (23/10/2026). O Reino Unido desaconselha só a faixa de 3 km junto da Síria, bem longe daqui, mas diz que a região é imprevisível e que voos podem ser cancelados (18/11/2026). Nenhum dos dois cita o Wadi Rum. Veja se o seu seguro vale com esses avisos.",
+     "depois": "Os Estados Unidos põem a Jordânia no nível 3, “reconsidere a viagem”, por terrorismo e conflito armado (23/10/2026). O Reino Unido desaconselha só a faixa de 3 km junto da Síria, bem longe daqui, mas diz que a região é imprevisível, que há risco de ataques e que voos podem ser cancelados (18/11/2026). O Canadá pede muita cautela no país inteiro. Em Aqaba, a cidade grande mais perto daqui, ele pede atenção no porto e no aeroporto, por possível atividade de mísseis e drones (16/12/2026). As áreas que os três mandam evitar ficam longe, e nenhum deles cita o Wadi Rum. Confirme com o seu governo, o seguro e a agência antes de pagar, e de novo na véspera."
+    },
+    {
+     "antes": "O aviso americano pede mais atenção em Ma’an, por onde ela passa.",
+     "depois": "O aviso americano fala em risco maior de terrorismo e crime na cidade de Ma’an e, na província de Ma’an, a leste da rodovia e até 2 km a oeste dela. Quem vem de Amã ou de Petra passa por ali."
+    },
+    {
+     "antes": "Avisos e regras de segurança conferidos em 24 de dezembro de 2026.",
+     "depois": "Avisos dos governos conferidos em 25 de dezembro de 2026."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: Jordânia, conselhos de viagem, consultado em 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: Jordânia, conselhos de viagem, consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: aviso da Jordânia (16/12/2026), consultado em 25/12/2026</a></p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: aviso, Jordânia, nível 3 (23/10/2026), consultado em 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: aviso, Jordânia, nível 3 (23/10/2026), consultado em 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b097a5205f96e428b8a2476",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "wadi-rum-protected-area",
+   "lingua": "en",
+   "base": "ferramentas/cms/fila/seg-convites-5.json",
+   "antes_sha256": "2059e1657d08fed75f747c5114d1b9833533d22cecf6a659aabb418da8e1ce87",
+   "trocas": [
+    {
+     "antes": "The United States puts Jordan at level 3, “reconsider travel”, because of terrorism and armed conflict (23 October 2026). The UK advises against only the 3 km strip along the Syrian border, far from here, but says the region is unpredictable and flights may be cancelled (18 November 2026). Neither mentions Wadi Rum. Check that your insurance is valid under this advice.",
+     "depois": "The United States puts Jordan at level 3, “reconsider travel”, because of terrorism and armed conflict (23 October 2026). The UK advises against only the 3 km strip along the Syrian border, far from here, but says the region is unpredictable, that there is a risk of attacks and that flights may be cancelled (18 November 2026). Canada asks for a high degree of caution across the country. In Aqaba, the nearest large city, it says to stay alert around the port and the airport because of possible missile and drone activity (16 December 2026). The areas all three say to avoid are far away, and none of them mentions Wadi Rum. Check with your government, your insurer and your agency before you pay, and again the day before you leave."
+    },
+    {
+     "antes": "The US advisory asks for extra care in Ma’an, which it passes through.",
+     "depois": "The US advisory describes a higher risk of terrorism and crime in the city of Ma’an and, in Ma’an Governorate, east of the highway and up to 2 km west of it. If you come from Amman or Petra, you pass through there."
+    },
+    {
+     "antes": "Safety advice and rules checked on 24 December 2026.",
+     "depois": "Government advice checked on 25 December 2026."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: Jordan, travel advice, checked on 24 December 2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: Jordan, travel advice, checked on 25 December 2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: Jordan travel advice (16/12/2026), checked on 25/12/2026</a></p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: advisory, Jordan, level 3 (23 October 2026), checked on 24 December 2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: advisory, Jordan, level 3 (23 October 2026), checked on 25 December 2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b097a5205f96e428b8a2476",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "wadi-rum-protected-area",
+   "lingua": "es",
+   "base": "ferramentas/cms/fila/seg-convites-5.json",
+   "antes_sha256": "8c54fdaf3baf5d9243b2a48c6c5176983c3b4b363a9c7d2c8f92cc9f86c33160",
+   "trocas": [
+    {
+     "antes": "Estados Unidos pone a Jordania en el nivel 3, “reconsidere el viaje”, por terrorismo y conflicto armado (23/10/2026). El Reino Unido desaconseja solo la franja de 3 km junto a Siria, muy lejos de aquí, pero dice que la región es imprevisible y que pueden cancelarse vuelos (18/11/2026). Ninguno de los dos cita Wadi Rum. Compruebe que su seguro valga con estos avisos.",
+     "depois": "Estados Unidos pone a Jordania en el nivel 3, “reconsidere el viaje”, por terrorismo y conflicto armado (23/10/2026). El Reino Unido desaconseja solo la franja de 3 km junto a Siria, muy lejos de aquí, pero dice que la región es imprevisible, que hay riesgo de ataques y que pueden cancelarse vuelos (18/11/2026). Canadá pide mucha cautela en todo el país. En Áqaba, la ciudad grande más cercana, pide atención en el puerto y el aeropuerto, por posible actividad de misiles y drones (16/12/2026). Las zonas que los tres piden evitar quedan lejos, y ninguno cita Wadi Rum. Confírmelo con su gobierno, su seguro y la agencia antes de pagar, y otra vez la víspera."
+    },
+    {
+     "antes": "El aviso estadounidense pide más atención en Ma’an, por donde pasa.",
+     "depois": "El aviso estadounidense habla de más riesgo de terrorismo y delincuencia en la ciudad de Ma’an y, en la provincia de Ma’an, al este de la autopista y hasta 2 km al oeste. Quien viene de Amán o de Petra pasa por allí."
+    },
+    {
+     "antes": "Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.",
+     "depois": "Avisos de los gobiernos verificados el 25 de diciembre de 2026."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: Jordania, consejos de viaje, consultado el 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: Jordania, consejos de viaje, consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: aviso de Jordania (16/12/2026), consultado el 25/12/2026</a></p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: aviso, Jordania, nivel 3 (23/10/2026), consultado el 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: aviso, Jordania, nivel 3 (23/10/2026), consultado el 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b097a5205f96e428b8a2476",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "wadi-rum-protected-area",
+   "lingua": "fr",
+   "base": "ferramentas/cms/fila/seg-convites-5.json",
+   "antes_sha256": "e8da79e546703dd54850a672634ff16b97485e51589333634541fae83e5eb278",
+   "trocas": [
+    {
+     "antes": "Les États-Unis placent la Jordanie au niveau 3, « reconsidérer le voyage », en raison du terrorisme et du conflit armé (23/10/2026). Le Royaume-Uni ne déconseille que la bande de 3 km le long de la Syrie, loin d’ici, mais juge la région imprévisible et prévient que des vols peuvent être annulés (18/11/2026). Aucun des deux ne cite le Wadi Rum. Vérifiez que votre assurance reste valable avec ces avis.",
+     "depois": "Les États-Unis placent la Jordanie au niveau 3, « reconsidérer le voyage », en raison du terrorisme et du conflit armé (23/10/2026). Le Royaume-Uni ne déconseille que la bande de 3 km le long de la Syrie, loin d’ici, mais juge la région imprévisible, signale un risque d’attaques et prévient que des vols peuvent être annulés (18/11/2026). Le Canada demande une grande prudence dans tout le pays. À Aqaba, la grande ville la plus proche, il demande d’être vigilant près du port et de l’aéroport, à cause d’une possible activité de missiles et de drones (16/12/2026). Les zones que les trois demandent d’éviter sont loin, et aucun ne cite le Wadi Rum. Vérifiez auprès de votre gouvernement, de votre assurance et de l’agence avant de payer, puis de nouveau la veille."
+    },
+    {
+     "antes": "L’avis américain demande plus de vigilance à Ma’an, qu’elle traverse.",
+     "depois": "L’avis américain évoque un risque plus élevé de terrorisme et de criminalité dans la ville de Ma’an et, dans le gouvernorat de Ma’an, à l’est de la route et jusqu’à 2 km à l’ouest. En venant d’Amman ou de Pétra, on passe par là."
+    },
+    {
+     "antes": "Avis et règles de sécurité vérifiés le 24 décembre 2026.",
+     "depois": "Avis des gouvernements vérifiés le 25 décembre 2026."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : Jordanie, conseils aux voyageurs, consulté le 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : Jordanie, conseils aux voyageurs, consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : avis pour la Jordanie (16/12/2026), consulté le 25/12/2026</a></p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : avis, Jordanie, niveau 3 (23/10/2026), consulté le 24/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : avis, Jordanie, niveau 3 (23/10/2026), consulté le 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b24504e75a6aa1ed74a1627",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "dead-sea",
+   "lingua": "pt",
+   "base": "backup-webflow/recordes-paginas-2026-12-17/gerador/r10_mar_morto_upd.json",
+   "antes_sha256": "1d660dc5e4a4580b9eca97d1533b451928b32e26f6147e44df5ffbc3de906da7",
+   "trocas": [
+    {
+     "antes": "O Mar Morto fica numa região de conflito. Em agosto de 2026, o governo dos EUA classificou Israel, a Cisjordânia e a Jordânia no nível 3 (reconsiderar a viagem), por terrorismo, conflito armado e agitação, e Gaza no nível 4 (não viajar). A situação muda depressa: confira o aviso do seu governo antes de planejar e acompanhe as notícias durante a viagem.",
+     "depois": "O Mar Morto fica numa região de conflito. Os Estados Unidos põem a Jordânia e Israel (23 de outubro de 2026) e a Cisjordânia (26 de agosto de 2026) no nível 3, reconsidere a viagem, por terrorismo, conflito armado ou distúrbios. Gaza está no nível 4, não viaje. O Canadá vai além: pede para evitar viagens não essenciais a Israel e qualquer viagem à Cisjordânia, onde ficam Qumran e o noroeste do lago. A exceção é a estrada 1 e um trecho da 90 perto de Jericó, onde pede para evitar só as viagens não essenciais (1º de dezembro de 2026).</p><p class=\"dw-p\">Na Jordânia, o Canadá pede muita cautela (16 de dezembro de 2026). O Reino Unido não inclui as margens do lago nas áreas que desaconselha, pela nossa leitura do mapa. Mas diz que a região é imprevisível, com risco de ataques, voos cancelados e espaço aéreo fechado.</p><p class=\"dw-p\">A situação muda depressa: confirme com o seu governo, o seguro e a agência antes de pagar, e de novo na véspera. Avisos conferidos pela WAS em 25 de dezembro de 2026."
+    },
+    {
+     "antes": "Siga o alerta do início desta página e o aviso do seu governo.</li>",
+     "depois": "Siga o alerta do início desta página e o aviso do seu governo.</li><li class=\"ds-li\">Enxurrada: o governo americano avisa de chuva forte e enchente repentina na área do Mar Morto, de outubro a março. Se houver previsão de chuva, não entre em cânions nem em vales secos.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/jordan-travel-advisory.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: aviso para a Jordânia</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: Jordânia, nível 3 (23/10/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/israel.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: Israel, nível 3 (23/10/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/the-west-bank.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: Cisjordânia, nível 3 (26/08/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: Jordânia (18/11/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/israel\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: Israel e Cisjordânia (01/12/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: aviso da Jordânia (16/12/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/israel-the-west-bank-and-the-gaza-strip\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: Israel e Cisjordânia (01/12/2026), consultado em 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b24504e75a6aa1ed74a1627",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "dead-sea",
+   "lingua": "en",
+   "base": "backup-webflow/recordes-paginas-2026-12-17/gerador/r10_mar_morto_new.json",
+   "antes_sha256": "75c73b4fce744df814bbdc56c29ed850a825fe6a0fb961534c5b612f4a7d4069",
+   "trocas": [
+    {
+     "antes": "The Dead Sea lies in a region of conflict. In August 2026 the US government placed Israel, the West Bank and Jordan at level 3 (reconsider travel), because of terrorism, armed conflict and unrest, and Gaza at level 4 (do not travel). The situation changes quickly: check your own government’s advice before planning and follow the news while travelling.",
+     "depois": "The Dead Sea lies in a region of conflict. The United States puts Jordan and Israel (23 October 2026) and the West Bank (26 August 2026) at level 3, reconsider travel, because of terrorism, armed conflict or unrest. Gaza is at level 4, do not travel. Canada goes further: it says to avoid non-essential travel to Israel and all travel to the West Bank, where Qumran and the north-western shore lie. The exception is Highway 1 and a stretch of Route 90 near Jericho, where it says to avoid only non-essential travel (1 December 2026).</p><p class=\"dw-p\">In Jordan, Canada asks for a high degree of caution (16 December 2026). The United Kingdom does not include the shores of the lake in the areas it advises against, from our reading of the map. But it says the region is unpredictable, with a risk of attacks, cancelled flights and closed airspace.</p><p class=\"dw-p\">The situation changes quickly: check with your government, your insurer and your agency before you pay, and again the day before you leave. Advisories checked by WAS on 25 December 2026."
+    },
+    {
+     "antes": "Follow the alert at the top of this page and your government’s advice.</li>",
+     "depois": "Follow the alert at the top of this page and your government’s advice.</li><li class=\"ds-li\">Flash floods: the US government warns of heavy rain and sudden flooding in the Dead Sea area from October to March. If rain is forecast, stay out of canyons and dry valleys.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/jordan-travel-advisory.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">US Department of State: Jordan advisory</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">US Department of State: Jordan, level 3 (23/10/2026), checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/israel.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">US Department of State: Israel, level 3 (23/10/2026), checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/the-west-bank.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">US Department of State: the West Bank, level 3 (26/08/2026), checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: Jordan (18/11/2026), checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/israel\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: Israel and the West Bank (01/12/2026), checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: Jordan travel advice (16/12/2026), checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/israel-the-west-bank-and-the-gaza-strip\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: Israel and the West Bank (01/12/2026), checked on 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b24504e75a6aa1ed74a1627",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "dead-sea",
+   "lingua": "es",
+   "base": "backup-webflow/recordes-paginas-2026-12-17/gerador/r10_mar_morto_new.json",
+   "antes_sha256": "6aca8333c1e60adda456fb14d7a68e1b4b50160ea00d41c8ddef552ce6aa6c2d",
+   "trocas": [
+    {
+     "antes": "El Mar Muerto está en una región en conflicto. En agosto de 2026, el gobierno de EE. UU. clasificó a Israel, Cisjordania y Jordania en el nivel 3 (reconsiderar el viaje), por terrorismo, conflicto armado y disturbios, y a Gaza en el nivel 4 (no viajar). La situación cambia rápido: consulte el aviso de su gobierno antes de planificar y siga las noticias durante el viaje.",
+     "depois": "El Mar Muerto está en una región en conflicto. Estados Unidos pone a Jordania e Israel (23 de octubre de 2026) y a Cisjordania (26 de agosto de 2026) en el nivel 3, reconsidere el viaje, por terrorismo, conflicto armado o disturbios. Gaza está en el nivel 4, no viaje. Canadá va más lejos: pide evitar los viajes no esenciales a Israel y cualquier viaje a Cisjordania, donde están Qumrán y el noroeste del lago. La excepción es la carretera 1 y un tramo de la 90 cerca de Jericó, donde pide evitar solo los viajes no esenciales (1 de diciembre de 2026).</p><p class=\"dw-p\">En Jordania, Canadá pide mucha cautela (16 de diciembre de 2026). El Reino Unido no incluye las orillas del lago en las zonas que desaconseja, según nuestra lectura del mapa. Pero dice que la región es imprevisible, con riesgo de ataques, vuelos cancelados y espacio aéreo cerrado.</p><p class=\"dw-p\">La situación cambia rápido: confírmelo con su gobierno, su seguro y la agencia antes de pagar, y otra vez la víspera. Avisos verificados por la WAS el 25 de diciembre de 2026."
+    },
+    {
+     "antes": "Siga el alerta del inicio de esta página y el aviso de su gobierno.</li>",
+     "depois": "Siga el alerta del inicio de esta página y el aviso de su gobierno.</li><li class=\"ds-li\">Crecidas repentinas: el gobierno estadounidense avisa de lluvia fuerte e inundaciones súbitas en la zona del Mar Muerto, de octubre a marzo. Si se anuncia lluvia, no entre en cañones ni en valles secos.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/jordan-travel-advisory.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: aviso para Jordania</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: Jordania, nivel 3 (23/10/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/israel.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: Israel, nivel 3 (23/10/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/the-west-bank.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: Cisjordania, nivel 3 (26/08/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: Jordania (18/11/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/israel\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: Israel y Cisjordania (01/12/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: aviso de Jordania (16/12/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/israel-the-west-bank-and-the-gaza-strip\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: Israel y Cisjordania (01/12/2026), consultado el 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b24504e75a6aa1ed74a1627",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "dead-sea",
+   "lingua": "fr",
+   "base": "backup-webflow/recordes-paginas-2026-12-17/gerador/r10_mar_morto_new.json",
+   "antes_sha256": "4063661968d481ada7b536fbe1e222fb6ba9f5ffebc4c91d50b75aa6e47d70a8",
+   "trocas": [
+    {
+     "antes": "La mer Morte se trouve dans une région en conflit. En août 2026, le gouvernement américain a classé Israël, la Cisjordanie et la Jordanie au niveau 3 (reconsidérer le voyage), en raison du terrorisme, des conflits armés et des troubles, et Gaza au niveau 4 (ne pas voyager). La situation évolue vite : consultez l’avis de votre gouvernement avant de planifier et suivez l’actualité pendant le voyage.",
+     "depois": "La mer Morte se trouve dans une région en conflit. Les États-Unis placent la Jordanie et Israël (23 octobre 2026) et la Cisjordanie (26 août 2026) au niveau 3, reconsidérer le voyage, en raison du terrorisme, du conflit armé ou des troubles. Gaza est au niveau 4, ne pas voyager. Le Canada va plus loin : il demande d’éviter les voyages non essentiels en Israël et tout voyage en Cisjordanie, où se trouvent Qumrân et le nord-ouest du lac. L’exception est la route 1 et un tronçon de la route 90 près de Jéricho, où il demande d’éviter seulement les voyages non essentiels (1er décembre 2026).</p><p class=\"dw-p\">En Jordanie, le Canada demande une grande prudence (16 décembre 2026). Le Royaume-Uni n’inclut pas les rives du lac dans les zones qu’il déconseille, d’après notre lecture de la carte. Mais il juge la région imprévisible, avec un risque d’attaques, de vols annulés et d’espace aérien fermé.</p><p class=\"dw-p\">La situation évolue vite : vérifiez auprès de votre gouvernement, de votre assurance et de l’agence avant de payer, puis de nouveau la veille. Avis vérifiés par la WAS le 25 décembre 2026."
+    },
+    {
+     "antes": "Suivez l’alerte en haut de cette page et l’avis de votre gouvernement.</li>",
+     "depois": "Suivez l’alerte en haut de cette page et l’avis de votre gouvernement.</li><li class=\"ds-li\">Crues soudaines : le gouvernement américain signale de fortes pluies et des inondations subites dans la région de la mer Morte, d’octobre à mars. Si la pluie est annoncée, n’entrez pas dans les canyons ni dans les vallées sèches.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/jordan-travel-advisory.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : avis pour la Jordanie</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/jordan.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : Jordanie, niveau 3 (23/10/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/israel.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : Israël, niveau 3 (23/10/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/the-west-bank.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : Cisjordanie, niveau 3 (26/08/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : Jordanie (18/11/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/israel\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : Israël et Cisjordanie (01/12/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/jordan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : avis pour la Jordanie (16/12/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/israel-the-west-bank-and-the-gaza-strip\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : Israël et Cisjordanie (01/12/2026), consulté le 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b2a32cf9d7dc35ca8a27f1d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "jebel-jais",
+   "lingua": "pt",
+   "base": "ferramentas/cms/fila/e93-jebel-jais.json",
+   "antes_sha256": "035731fc48fb1ce193167efd13e2a9fe59ffff2ce75a24b49d56d9dd88f4c514",
+   "trocas": [
+    {
+     "antes": "Os Estados Unidos mantinham os Emirados no nível 3, “reconsidere a viagem”, em aviso renovado em dezembro de 2026, por risco de terrorismo e conflito armado na região. O Reino Unido não desaconselhava a viagem, mas alertava para voos cancelados e fechamento do espaço aéreo.",
+     "depois": "Os Estados Unidos põem os Emirados no nível 3, “reconsidere a viagem”, por terrorismo e conflito armado (21 de dezembro de 2026). O aviso conta que o Irã lançou mais de 2.000 mísseis e drones contra o país em março e abril de 2026. O Canadá pede muita cautela no país inteiro e diz que drones continuam chegando ao território ou sendo derrubados sobre ele, com risco de queda de destroços (14 de outubro de 2026).</li><li class=\"ds-li\">O Reino Unido não desaconselha a viagem, mas diz que a situação pode piorar de repente, com ataques, voos cancelados e espaço aéreo fechado (18 de novembro de 2026). Não vimos o Jebel Jais citado em nenhum dos três. Se as autoridades mandarem se abrigar, entre no prédio seguro mais próximo, e nunca toque em destroços. Confirme com o seu governo, o seguro e a agência antes de pagar, e de novo na véspera. Avisos conferidos pela WAS em 25 de dezembro de 2026."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/united-arab-emirates-travel-advisory.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: aviso de viagem para os Emirados Árabes Unidos, nível 3 (renovado em dezembro de 2026), consultado em 22/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: Emirados, nível 3 (21/12/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/united-arab-emirates\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: conselhos para os Emirados (18/11/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/united-arab-emirates\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: aviso dos Emirados (14/10/2026), consultado em 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b2a32cf9d7dc35ca8a27f1d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "jebel-jais",
+   "lingua": "en",
+   "base": "ferramentas/cms/fila/e93-jebel-jais.json",
+   "antes_sha256": "39c876f9d2d03ec57d7c843a5934435d41894397b5b0c6b68faa347c6a36b080",
+   "trocas": [
+    {
+     "antes": "The United States kept the UAE at level 3, “reconsider travel”, in an advisory renewed in December 2026, citing terrorism and armed conflict in the region. The United Kingdom did not advise against travel but warned of cancelled flights and airspace closures.",
+     "depois": "The United States puts the UAE at level 3, “reconsider travel”, because of terrorism and armed conflict (21 December 2026). The advisory says Iran launched more than 2,000 missiles and drones against the country in March and April 2026. Canada asks for a high degree of caution across the country and says drones still reach its territory or are shot down over it, with a risk of falling debris (14 October 2026).</li><li class=\"ds-li\">The United Kingdom does not advise against travel, but says the situation could get worse suddenly, with attacks, cancelled flights and closed airspace (18 November 2026). We did not see Jebel Jais mentioned in any of the three. If the authorities tell you to take shelter, go into the nearest safe building, and never touch debris. Check with your government, your insurer and your agency before you pay, and again the day before you leave. Advisories checked by WAS on 25 December 2026."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/united-arab-emirates-travel-advisory.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: travel advisory for the United Arab Emirates, level 3 (renewed December 2026), checked on 22/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: United Arab Emirates, level 3 (21/12/2026), checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/united-arab-emirates\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: UAE travel advice (18/11/2026), checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/united-arab-emirates\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: UAE travel advice (14/10/2026), checked on 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b2a32cf9d7dc35ca8a27f1d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "jebel-jais",
+   "lingua": "es",
+   "base": "ferramentas/cms/fila/e93-jebel-jais.json",
+   "antes_sha256": "67c9dba3a76777d37bbe500d82ce7d493108395acf33d01bab42b144caf95eb9",
+   "trocas": [
+    {
+     "antes": "Estados Unidos mantenía a los Emiratos en el nivel 3, “reconsidere el viaje”, en un aviso renovado en diciembre de 2026, por riesgo de terrorismo y conflicto armado en la región. El Reino Unido no desaconsejaba el viaje, pero advertía de vuelos cancelados y cierres del espacio aéreo.",
+     "depois": "Estados Unidos pone a los Emiratos en el nivel 3, “reconsidere el viaje”, por terrorismo y conflicto armado (21 de diciembre de 2026). El aviso cuenta que Irán lanzó más de 2.000 misiles y drones contra el país en marzo y abril de 2026. Canadá pide mucha cautela en todo el país y dice que siguen llegando drones al territorio o que son derribados sobre él, con riesgo de caída de restos (14 de octubre de 2026).</li><li class=\"ds-li\">El Reino Unido no desaconseja el viaje, pero dice que la situación puede empeorar de repente, con ataques, vuelos cancelados y espacio aéreo cerrado (18 de noviembre de 2026). No vimos citado el Jebel Jais en ninguno de los tres. Si las autoridades piden refugiarse, entre en el edificio seguro más cercano y nunca toque los restos. Confírmelo con su gobierno, su seguro y la agencia antes de pagar, y otra vez la víspera. Avisos verificados por la WAS el 25 de diciembre de 2026."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/united-arab-emirates-travel-advisory.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: aviso de viaje para Emiratos Árabes Unidos, nivel 3 (renovado en diciembre de 2026), consultado el 22/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: Emiratos, nivel 3 (21/12/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/united-arab-emirates\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: consejos para los Emiratos (18/11/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/united-arab-emirates\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: aviso de los Emiratos (14/10/2026), consultado el 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b2a32cf9d7dc35ca8a27f1d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "jebel-jais",
+   "lingua": "fr",
+   "base": "ferramentas/cms/fila/e93-jebel-jais.json",
+   "antes_sha256": "60a6e51aa34587683678be4c91682e2b406dcc548de115e943fede819c0ad631",
+   "trocas": [
+    {
+     "antes": "Les États-Unis maintenaient les Émirats au niveau 3, « reconsidérer le voyage », dans un avis renouvelé en décembre 2026, en raison du terrorisme et des conflits armés dans la région. Le Royaume-Uni ne déconseillait pas le voyage, mais signalait des vols annulés et des fermetures de l’espace aérien.",
+     "depois": "Les États-Unis placent les Émirats au niveau 3, « reconsidérer le voyage », en raison du terrorisme et du conflit armé (21 décembre 2026). L’avis indique que l’Iran a lancé plus de 2 000 missiles et drones contre le pays en mars et avril 2026. Le Canada demande une grande prudence dans tout le pays et dit que des drones atteignent encore le territoire ou sont abattus au-dessus, avec un risque de chute de débris (14 octobre 2026).</li><li class=\"ds-li\">Le Royaume-Uni ne déconseille pas le voyage, mais dit que la situation peut s’aggraver soudainement, avec des attaques, des vols annulés et un espace aérien fermé (18 novembre 2026). Nous n’avons vu le Jebel Jais cité dans aucun des trois. Si les autorités demandent de se mettre à l’abri, entrez dans le bâtiment sûr le plus proche et ne touchez jamais aux débris. Vérifiez auprès de votre gouvernement, de votre assurance et de l’agence avant de payer, puis de nouveau la veille. Avis vérifiés par la WAS le 25 décembre 2026."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/united-arab-emirates-travel-advisory.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : avis aux voyageurs pour les Émirats arabes unis, niveau 3 (renouvelé en décembre 2026), consulté le 22/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : Émirats, niveau 3 (21/12/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/united-arab-emirates\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : conseils pour les Émirats (18/11/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/united-arab-emirates\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : avis pour les Émirats (14/10/2026), consulté le 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b26c080e58a0ad1b2a593dc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "volcanoes-national-park",
+   "lingua": "pt",
+   "base": "ferramentas/cms/fila/seg-leitura2-3.json",
+   "antes_sha256": "c4e536ef46f6495105cc8415a36dbcae2bc4cc8781a04d09885492ff24a703c3",
+   "trocas": [
+    {
+     "antes": "Avisos oficiais. Os EUA pedem para reconsiderar a viagem a Ruanda (nível 3 de 4, 4 de junho de 2026) por saúde, crime e conflito. A faixa de 10 km da fronteira com a República Democrática do Congo está no nível 4, não viajar, mas os EUA dizem que o parque, Kinigi e Musanze ficam fora dela. O Reino Unido desaconselha viagens não essenciais só a partes do distrito de Rusizi, a até 10 km da fronteira, longe do parque (página atualizada em 4 de setembro de 2026). Não ande perto da divisa sem o guia do parque. Emergência: 112. Ambulância: 912. Confira os avisos do seu país antes de ir.",
+     "depois": "Avisos oficiais. Os EUA pedem para reconsiderar a viagem a Ruanda (nível 3 de 4, 4 de junho de 2026) por crime, distúrbios e saúde. A faixa de 10 km da fronteira com a República Democrática do Congo está no nível 4, não viajar, mas os EUA dizem que o parque, Kinigi e Musanze ficam fora dela. O Canadá pede muita cautela no trecho do parque junto a essa fronteira, porque a divisa nem sempre é clara e há grupos rebeldes no Congo (19 de novembro de 2026). O Reino Unido desaconselha viagens não essenciais só a partes do distrito de Rusizi, a até 10 km da fronteira, longe do parque (4 de setembro de 2026). Mas avisa do risco de ataques perto da fronteira com o Congo e lembra que, em 2022, tiros de artilharia vindos de lá caíram perto da fronteira, no setor de Kinigi, o mesmo de onde saem as visitas. Não ande perto da divisa sem o guia do parque e não aceite passeio que entre no Congo. Emergência: 112. Ambulância: 912. Confirme com o seu governo, o seguro e a agência antes de pagar, e de novo na véspera."
+    },
+    {
+     "antes": "A regra é de 16 de junho de 2026 e pode mudar sem aviso",
+     "depois": "O surto continua no Congo. A regra vale desde maio de 2026 e pode mudar sem aviso"
+    },
+    {
+     "antes": "Avisos e regras de segurança conferidos em 24 de dezembro de 2026.</p>",
+     "depois": "Avisos dos governos conferidos em 25 de dezembro de 2026.</p><p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/rwanda.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: aviso de Ruanda, nível 3 (04/06/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/rwanda/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: riscos por região em Ruanda, consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/rwanda\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: aviso de Ruanda (19/11/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://rbc.gov.rw/info-note-for-travelers\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Rwanda Biomedical Centre: regra de entrada por causa do ebola (22/05/2026), consultado em 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b26c080e58a0ad1b2a593dc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "volcanoes-national-park",
+   "lingua": "en",
+   "base": "ferramentas/cms/fila/seg-leitura2-3.json",
+   "antes_sha256": "e2ac29a93f756226a73f9c0633af63b1dd6d5643e35ce7f587a2f321f0533a04",
+   "trocas": [
+    {
+     "antes": "Official advice. The US advises travellers to reconsider travel to Rwanda (level 3 of 4, 4 June 2026) because of health, crime and unrest. The strip within 10 km of the border with the Democratic Republic of the Congo is at level 4, do not travel, but the US says the park, Kinigi and Musanze are outside it. The UK advises against all but essential travel only to parts of Rusizi District within 10 km of the border, far from the park (page updated 4 September 2026). Do not walk near the border without a park guide. Emergency: 112. Ambulance: 912. Check your own country’s advice before you go.",
+     "depois": "Official advice. The US advises travellers to reconsider travel to Rwanda (level 3 of 4, 4 June 2026) because of crime, unrest and health. The strip within 10 km of the border with the Democratic Republic of the Congo is at level 4, do not travel, but the US says the park, Kinigi and Musanze are outside it. Canada asks for a high degree of caution in the section of the park along that border, because the line is not always clear and there are rebel groups in the Congo (19 November 2026). The UK advises against all but essential travel only to parts of Rusizi District within 10 km of the border, far from the park (4 September 2026). But it warns of the risk of attacks near the border with the Congo and recalls that in 2022 artillery fire from there landed near the border in Kinigi sector, the same one the visits start from. Do not walk near the border without a park guide, and do not accept a tour that crosses into the Congo. Emergency: 112. Ambulance: 912. Check with your government, your insurer and your agency before you pay, and again the day before you leave."
+    },
+    {
+     "antes": "The rule dates from 16 June 2026 and can change at short notice",
+     "depois": "The outbreak continues in the Congo. The rule has applied since May 2026 and can change at short notice"
+    },
+    {
+     "antes": "Safety advice and rules checked on 24 December 2026.</p>",
+     "depois": "Government advice checked on 25 December 2026.</p><p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/rwanda.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">U.S. Department of State: Rwanda advisory, level 3 (04/06/2026), checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/rwanda/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: regional risks in Rwanda, checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/rwanda\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: Rwanda travel advice (19/11/2026), checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://rbc.gov.rw/info-note-for-travelers\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Rwanda Biomedical Centre: Ebola entry rule (22/05/2026), checked on 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b26c080e58a0ad1b2a593dc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "volcanoes-national-park",
+   "lingua": "es",
+   "base": "ferramentas/cms/fila/seg-leitura2-3.json",
+   "antes_sha256": "99f8903f35a663074104caa607de624925c68eedd7e05ddb2306a1c2b550c729",
+   "trocas": [
+    {
+     "antes": "Avisos oficiales. Estados Unidos pide reconsiderar el viaje a Ruanda (nivel 3 de 4, 4 de junio de 2026) por salud, delincuencia y conflicto. La franja de 10 km de la frontera con la República Democrática del Congo está en el nivel 4, no viajar, pero Estados Unidos dice que el parque, Kinigi y Musanze quedan fuera de ella. El Reino Unido desaconseja los viajes no esenciales solo a partes del distrito de Rusizi, a menos de 10 km de la frontera, lejos del parque (página actualizada el 4 de septiembre de 2026). No camines cerca de la frontera sin el guía del parque. Emergencias: 112. Ambulancia: 912. Consulta los avisos de tu país antes de ir.",
+     "depois": "Avisos oficiales. Estados Unidos pide reconsiderar el viaje a Ruanda (nivel 3 de 4, 4 de junio de 2026) por delincuencia, disturbios y salud. La franja de 10 km de la frontera con la República Democrática del Congo está en el nivel 4, no viajar, pero Estados Unidos dice que el parque, Kinigi y Musanze quedan fuera de ella. Canadá pide mucha cautela en el tramo del parque junto a esa frontera, porque el límite no siempre está claro y hay grupos rebeldes en el Congo (19 de noviembre de 2026). El Reino Unido desaconseja los viajes no esenciales solo a partes del distrito de Rusizi, a menos de 10 km de la frontera, lejos del parque (4 de septiembre de 2026). Pero avisa del riesgo de ataques cerca de la frontera con el Congo y recuerda que, en 2022, disparos de artillería desde allí cayeron cerca de la frontera, en el sector de Kinigi, el mismo de donde salen las visitas. No camines cerca de la frontera sin el guía del parque y no aceptes excursiones que entren en el Congo. Emergencias: 112. Ambulancia: 912. Confírmalo con tu gobierno, tu seguro y la agencia antes de pagar, y otra vez la víspera."
+    },
+    {
+     "antes": "La norma es del 16 de junio de 2026 y puede cambiar sin aviso",
+     "depois": "El brote continúa en el Congo. La norma rige desde mayo de 2026 y puede cambiar sin aviso"
+    },
+    {
+     "antes": "Avisos y reglas de seguridad verificados el 24 de diciembre de 2026.</p>",
+     "depois": "Avisos de los gobiernos verificados el 25 de diciembre de 2026.</p><p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/rwanda.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: aviso de Ruanda, nivel 3 (04/06/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/rwanda/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: riesgos por región en Ruanda, consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/rwanda\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: aviso de Ruanda (19/11/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://rbc.gov.rw/info-note-for-travelers\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Rwanda Biomedical Centre: norma de entrada por el ébola (22/05/2026), consultado el 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b26c080e58a0ad1b2a593dc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "volcanoes-national-park",
+   "lingua": "fr",
+   "base": "ferramentas/cms/fila/seg-leitura2-3.json",
+   "antes_sha256": "8dcb1c5db5010b7721625e88495fff9077b5da0cdd5ea6b8f6cbc63db92829e2",
+   "trocas": [
+    {
+     "antes": "Avis officiels. Les États-Unis recommandent de reconsidérer tout voyage au Rwanda (niveau 3 sur 4, 4 juin 2026) en raison de la santé, de la criminalité et des troubles. La bande de 10 km le long de la frontière avec la République démocratique du Congo est au niveau 4, ne pas voyager, mais les États-Unis précisent que le parc, Kinigi et Musanze se trouvent en dehors. Le Royaume-Uni ne déconseille les voyages non essentiels que dans certaines parties du district de Rusizi, à moins de 10 km de la frontière, loin du parc (page mise à jour le 4 septembre 2026). Ne marchez pas près de la frontière sans le guide du parc. Urgences : 112. Ambulance : 912. Vérifiez les conseils de votre pays avant de partir.",
+     "depois": "Avis officiels. Les États-Unis recommandent de reconsidérer tout voyage au Rwanda (niveau 3 sur 4, 4 juin 2026) en raison de la criminalité, des troubles et de la santé. La bande de 10 km le long de la frontière avec la République démocratique du Congo est au niveau 4, ne pas voyager, mais les États-Unis précisent que le parc, Kinigi et Musanze se trouvent en dehors. Le Canada demande une grande prudence dans la partie du parc qui longe cette frontière, car la limite n’est pas toujours claire et des groupes rebelles sont présents au Congo (19 novembre 2026). Le Royaume-Uni ne déconseille les voyages non essentiels que dans certaines parties du district de Rusizi, à moins de 10 km de la frontière, loin du parc (4 septembre 2026). Mais il signale un risque d’attaques près de la frontière du Congo et rappelle qu’en 2022 des tirs d’artillerie venus de là sont tombés près de la frontière, dans le secteur de Kinigi, celui d’où partent les visites. Ne marchez pas près de la frontière sans le guide du parc et n’acceptez pas d’excursion qui entre au Congo. Urgences : 112. Ambulance : 912. Vérifiez auprès de votre gouvernement, de votre assurance et de l’agence avant de payer, puis de nouveau la veille."
+    },
+    {
+     "antes": "La règle date du 16 juin 2026 et peut changer sans préavis",
+     "depois": "L’épidémie continue au Congo. La règle s’applique depuis mai 2026 et peut changer sans préavis"
+    },
+    {
+     "antes": "Avis et règles de sécurité vérifiés le 24 décembre 2026.</p>",
+     "depois": "Avis des gouvernements vérifiés le 25 décembre 2026.</p><p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/rwanda.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : avis pour le Rwanda, niveau 3 (04/06/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/rwanda/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : risques par région au Rwanda, consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/rwanda\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : avis pour le Rwanda (19/11/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://rbc.gov.rw/info-note-for-travelers\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Rwanda Biomedical Centre : règle d’entrée liée à Ebola (22/05/2026), consulté le 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b0855176a23d1a0bcf7e118",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "bwindi-mountain-gorillas",
+   "lingua": "pt",
+   "base": "backup-webflow/cms-gravar/bwindi-censos-2026-12-25-2053.json.gz (com bwindi-licenca) + troca de ferramentas/cms/fila/bwindi-censos-2026-12-25.json",
+   "antes_sha256": "67d9db68219fad9b6580d25df145a25d9ba00bc6b6cd04740d503d38889a34c7",
+   "trocas": [
+    {
+     "antes": "O Reino Unido não desaconselha Bwindi, mas pede atenção perto da fronteira com o Congo (6 de novembro de 2026).",
+     "depois": "Os funcionários da embaixada americana só viajam entre o lago Alberto e a fronteira de Ruanda, faixa que pelo mapa inclui Bwindi, com autorização especial e escolta de segurança. O Canadá pede para evitar viagens não essenciais a Uganda (1º de dezembro de 2026). O Reino Unido não desaconselha Bwindi, mas diz que o grupo armado ADF pode mirar turistas perto da fronteira com o Congo (6 de novembro de 2026). Ele conta que é rotina agentes de segurança acompanharem as visitas aos gorilas e pede para não aceitar passeio que entre no Congo."
+    },
+    {
+     "antes": "confira em cdc.gov antes de comprar a passagem. Conferência da WAS em 24 de dezembro de 2026.",
+     "depois": "confira em cdc.gov antes de comprar a passagem. O Canadá exige 21 dias de quarentena de quem esteve em Uganda nos 21 dias antes da chegada, até 25 de fevereiro de 2027. Ele avisa que alguns países não deixam entrar quem esteve em Uganda nos últimos 21 a 30 dias. Os Emirados são um deles, segundo a companhia Emirates (6 de junho de 2026): só entra quem saiu de Uganda há mais de 21 dias. Não achamos essa regra numa página do governo de lá: confirme com a companhia aérea antes de comprar, mesmo para conexão. Viajar contra o aviso do seu governo pode anular o seguro. Confirme com o seu governo, o seguro e a agência antes de pagar, e de novo na véspera. Este guia não é um convite: ele mostra os avisos e como a visita funciona. Conferência da WAS em 25 de dezembro de 2026."
+    },
+    {
+     "antes": "de estrada até os setores do sul, cruzando a fronteira.",
+     "depois": "de estrada até os setores do sul, cruzando a fronteira. O Reino Unido e o Canadá avisam que as passagens entre Ruanda e Uganda podem fechar de uma hora para outra: tenha outro plano. Os Estados Unidos também pedem para reconsiderar a viagem a Ruanda (nível 3)."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/uganda/health\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: saúde e ebola em Uganda</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/uganda/health\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: saúde e ebola em Uganda</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uganda\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: aviso de Uganda (01/12/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.canada.ca/en/public-health/services/diseases/ebola/border-measures.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: quarentena de 21 dias (27/11/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.emirates.com/ae/english/help/travel-updates/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Emirates: entrada nos Emirados de quem esteve em Uganda (06/06/2026), consultado em 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b0855176a23d1a0bcf7e118",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "bwindi-mountain-gorillas",
+   "lingua": "en",
+   "base": "backup-webflow/cms-gravar/bwindi-censos-2026-12-25-2053.json.gz (com bwindi-licenca) + troca de ferramentas/cms/fila/bwindi-censos-2026-12-25.json",
+   "antes_sha256": "eebc117355e92d514dea242ceb74da8229d491b67e31978d16bbffdfe70f6d9f",
+   "trocas": [
+    {
+     "antes": "The United Kingdom does not advise against Bwindi, but asks for care near the border with the Congo (6 November 2026).",
+     "depois": "US embassy staff travel between Lake Albert and the Rwandan border, a strip that on the map includes Bwindi, only with special approval and a security escort. Canada says to avoid non-essential travel to Uganda (1 December 2026). The United Kingdom does not advise against Bwindi, but says the armed group ADF may target tourists near the border with the Congo (6 November 2026). It says security personnel routinely go with visitors to the gorillas, and asks people not to take tours that cross into the Congo."
+    },
+    {
+     "antes": "check cdc.gov before you buy your ticket. WAS check on 24 December 2026.",
+     "depois": "check cdc.gov before you buy your ticket. Canada requires 21 days of quarantine for anyone who was in Uganda in the 21 days before arrival, until 25 February 2027. It warns that some countries refuse entry to people who were in Uganda in the past 21 to 30 days. The UAE is one of them, according to the airline Emirates (6 June 2026): you may enter only if you left Uganda more than 21 days ago. We did not find this rule on a UAE government page: check with your airline before you buy, even for a connection. Travelling against your government’s advice can cancel your insurance. Check with your government, your insurer and your agency before you pay, and again the day before you leave. This guide is not an invitation: it sets out the advisories and how the visit works. WAS check on 25 December 2026."
+    },
+    {
+     "antes": "by road to the southern sectors, crossing the border.",
+     "depois": "by road to the southern sectors, crossing the border. The United Kingdom and Canada warn that crossings between Rwanda and Uganda can close at short notice: have another plan. The United States also says to reconsider travel to Rwanda (level 3)."
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://www.gov.uk/foreign-travel-advice/uganda/health' class='dw-link' target='_blank' rel='noopener'>UK Government: health and Ebola in Uganda</a></p>",
+     "depois": "<p class='dw-small'><a href='https://www.gov.uk/foreign-travel-advice/uganda/health' class='dw-link' target='_blank' rel='noopener'>UK Government: health and Ebola in Uganda</a></p><p class='dw-small'><a href='https://travel.gc.ca/destinations/uganda' class='dw-link' target='_blank' rel='noopener'>Government of Canada: Uganda travel advice (01/12/2026), checked on 25/12/2026</a></p><p class='dw-small'><a href='https://www.canada.ca/en/public-health/services/diseases/ebola/border-measures.html' class='dw-link' target='_blank' rel='noopener'>Government of Canada: 21-day quarantine (27/11/2026)</a></p><p class='dw-small'><a href='https://www.emirates.com/ae/english/help/travel-updates/' class='dw-link' target='_blank' rel='noopener'>Emirates: UAE entry rule for people who were in Uganda (06/06/2026), checked on 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b0855176a23d1a0bcf7e118",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "bwindi-mountain-gorillas",
+   "lingua": "es",
+   "base": "backup-webflow/cms-gravar/bwindi-censos-2026-12-25-2053.json.gz (com bwindi-licenca) + troca de ferramentas/cms/fila/bwindi-censos-2026-12-25.json",
+   "antes_sha256": "b9d0b2cc69fb24fa74cbf0abce2031185ede573acda4d7440118865d5e9a98a6",
+   "trocas": [
+    {
+     "antes": "El Reino Unido no desaconseja Bwindi, pero pide cuidado cerca de la frontera con el Congo (6 de noviembre de 2026).",
+     "depois": "El personal de la embajada estadounidense solo viaja entre el lago Alberto y la frontera de Ruanda, franja que en el mapa incluye Bwindi, con autorización especial y escolta de seguridad. Canadá pide evitar los viajes no esenciales a Uganda (1 de diciembre de 2026). El Reino Unido no desaconseja Bwindi, pero dice que el grupo armado ADF puede tener como blanco a turistas cerca de la frontera con el Congo (6 de noviembre de 2026). Cuenta que es rutina que agentes de seguridad acompañen las visitas a los gorilas y pide no aceptar excursiones que entren en el Congo."
+    },
+    {
+     "antes": "consulta cdc.gov antes de comprar el pasaje. Verificación de la WAS, 24 de diciembre de 2026.",
+     "depois": "consulta cdc.gov antes de comprar el pasaje. Canadá exige 21 días de cuarentena a quien ha estado en Uganda en los 21 días antes de llegar, hasta el 25 de febrero de 2027. Avisa de que algunos países no dejan entrar a quien ha estado en Uganda en los últimos 21 a 30 días. Los Emiratos son uno de ellos, según la aerolínea Emirates (6 de junio de 2026): solo entra quien salió de Uganda hace más de 21 días. No encontramos esta norma en una página del gobierno de allí: confírmalo con la aerolínea antes de comprar, incluso para una conexión. Viajar contra el aviso de tu gobierno puede anular el seguro. Confírmalo con tu gobierno, tu seguro y la agencia antes de pagar, y otra vez la víspera. Esta guía no es una invitación: muestra los avisos y cómo funciona la visita. Verificación de la WAS, 25 de diciembre de 2026."
+    },
+    {
+     "antes": "por carretera hasta los sectores del sur, cruzando la frontera.",
+     "depois": "por carretera hasta los sectores del sur, cruzando la frontera. El Reino Unido y Canadá avisan de que los pasos entre Ruanda y Uganda pueden cerrar de un momento a otro: ten otro plan. Estados Unidos también pide reconsiderar el viaje a Ruanda (nivel 3)."
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://www.gov.uk/foreign-travel-advice/uganda/health' class='dw-link' target='_blank' rel='noopener'>Gobierno del Reino Unido: salud y ébola en Uganda</a></p>",
+     "depois": "<p class='dw-small'><a href='https://www.gov.uk/foreign-travel-advice/uganda/health' class='dw-link' target='_blank' rel='noopener'>Gobierno del Reino Unido: salud y ébola en Uganda</a></p><p class='dw-small'><a href='https://travel.gc.ca/destinations/uganda' class='dw-link' target='_blank' rel='noopener'>Gobierno de Canadá: aviso de Uganda (01/12/2026), consultado el 25/12/2026</a></p><p class='dw-small'><a href='https://www.canada.ca/en/public-health/services/diseases/ebola/border-measures.html' class='dw-link' target='_blank' rel='noopener'>Gobierno de Canadá: cuarentena de 21 días (27/11/2026)</a></p><p class='dw-small'><a href='https://www.emirates.com/ae/english/help/travel-updates/' class='dw-link' target='_blank' rel='noopener'>Emirates: entrada en los Emiratos de quien estuvo en Uganda (06/06/2026), consultado el 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b0855176a23d1a0bcf7e118",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "bwindi-mountain-gorillas",
+   "lingua": "fr",
+   "base": "backup-webflow/cms-gravar/bwindi-censos-2026-12-25-2053.json.gz (com bwindi-licenca) + troca de ferramentas/cms/fila/bwindi-censos-2026-12-25.json",
+   "antes_sha256": "dafc25e58503b095e1050574336f24817410a9a060a2c1ac19548c60b8032252",
+   "trocas": [
+    {
+     "antes": "Le Royaume-Uni ne déconseille pas Bwindi, mais appelle à la prudence près de la frontière du Congo (6 novembre 2026).",
+     "depois": "Le personnel de l’ambassade américaine ne voyage entre le lac Albert et la frontière du Rwanda, une bande qui sur la carte comprend Bwindi, qu’avec une autorisation spéciale et une escorte de sécurité. Le Canada demande d’éviter les voyages non essentiels en Ouganda (1er décembre 2026). Le Royaume-Uni ne déconseille pas Bwindi, mais dit que le groupe armé ADF peut viser des touristes près de la frontière du Congo (6 novembre 2026). Il indique que des agents de sécurité accompagnent d’habitude les visites aux gorilles et demande de ne pas accepter d’excursion qui entre au Congo."
+    },
+    {
+     "antes": "consultez cdc.gov avant d’acheter votre billet. Vérification de la WAS, 24 décembre 2026.",
+     "depois": "consultez cdc.gov avant d’acheter votre billet. Le Canada impose 21 jours de quarantaine à toute personne passée par l’Ouganda dans les 21 jours avant l’arrivée, jusqu’au 25 février 2027. Il avertit que certains pays refusent l’entrée aux personnes passées par l’Ouganda dans les 21 à 30 derniers jours. Les Émirats en font partie, selon la compagnie Emirates (6 juin 2026) : seules entrent les personnes qui ont quitté l’Ouganda depuis plus de 21 jours. Nous n’avons pas trouvé cette règle sur une page du gouvernement émirati : vérifiez auprès de la compagnie aérienne avant d’acheter, même pour une correspondance. Voyager contre l’avis de votre gouvernement peut annuler votre assurance. Vérifiez auprès de votre gouvernement, de votre assurance et de l’agence avant de payer, puis de nouveau la veille. Ce guide n’est pas une invitation : il présente les avis et le fonctionnement de la visite. Vérification de la WAS, 25 décembre 2026."
+    },
+    {
+     "antes": "de route jusqu’aux secteurs du sud, en passant la frontière.",
+     "depois": "de route jusqu’aux secteurs du sud, en passant la frontière. Le Royaume-Uni et le Canada préviennent que les passages entre le Rwanda et l’Ouganda peuvent fermer du jour au lendemain : prévoyez un autre plan. Les États-Unis demandent aussi de reconsidérer tout voyage au Rwanda (niveau 3)."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/uganda/health\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : santé et Ebola en Ouganda</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/uganda/health\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : santé et Ebola en Ouganda</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uganda\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : avis pour l’Ouganda (01/12/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.canada.ca/en/public-health/services/diseases/ebola/border-measures.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : quarantaine de 21 jours (27/11/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.emirates.com/ae/english/help/travel-updates/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Emirates : entrée aux Émirats après un séjour en Ouganda (06/06/2026), consulté le 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c5ba2f3cceebe456f23e4",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "rwenzori-mountains",
+   "lingua": "pt",
+   "base": "ferramentas/cms/fila/avisos-abertura-1.json",
+   "antes_sha256": "45a342983e4fd59370297c595fa18b08e943da37e087797a4794456e6d9e80dd",
+   "trocas": [
+    {
+     "antes": "O Canadá pede para evitar viagens não essenciais a Uganda.",
+     "depois": "O Canadá pede para evitar viagens não essenciais a Uganda. O aviso americano cita Kasese pelo nome, por ataques terroristas em 2023 e por violência entre comunidades. Os funcionários da embaixada americana só viajam entre o lago Alberto e a fronteira de Ruanda, faixa que pelo mapa inclui o parque, com autorização especial e escolta de segurança."
+    },
+    {
+     "antes": "</strong> Conferência da WAS em 23 de dezembro de 2026.",
+     "depois": "</strong> Conferência da WAS em 25 de dezembro de 2026."
+    },
+    {
+     "antes": "Bahamas, Jordânia e Bahrein também têm restrições.",
+     "depois": "O Canadá avisa que outros países não deixam entrar quem esteve em Uganda nos últimos 21 a 30 dias. A lista de um escritório de imigração, de 1º de dezembro de 2026, cita, entre outros, Arábia Saudita, Bahamas, Bahrein, Catar, Emirados Árabes Unidos, Israel e Kuwait. Nela, a Jordânia barra só quem vem do Congo. A companhia Emirates diz o mesmo dos Emirados (6 de junho de 2026): só entra quem saiu de Uganda há mais de 21 dias. Não achamos essa regra numa página do governo de lá. Confirme com a companhia aérea antes de comprar, mesmo para conexão."
+    },
+    {
+     "antes": "Avisos conferidos pela WAS em 23 de dezembro de 2026.",
+     "depois": "Confirme também com o seguro e a agência. Avisos dos governos conferidos pela WAS em 25 de dezembro de 2026."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uganda\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: aviso de Uganda (01/12/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uganda\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: aviso de Uganda (01/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.fragomen.com/insights/middle-eastafrica-temporary-ebola-related-entry-restrictions-introduced.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Fragomen: países com restrição de entrada por causa do ebola (01/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.emirates.com/ae/english/help/travel-updates/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Emirates: entrada nos Emirados de quem esteve em Uganda (06/06/2026), consultado em 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c5ba2f3cceebe456f23e4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "rwenzori-mountains",
+   "lingua": "en",
+   "base": "ferramentas/cms/fila/avisos-abertura-1.json",
+   "antes_sha256": "c04212c664c3a7cae23619bd404c303d74bf9843cbda1ad8ef5270d9673ccac8",
+   "trocas": [
+    {
+     "antes": "Canada says to avoid non-essential travel to Uganda.",
+     "depois": "Canada says to avoid non-essential travel to Uganda. The US advisory names Kasese, for terrorist attacks in 2023 and for violence between communities. US embassy staff travel between Lake Albert and the Rwandan border, a strip that on the map includes the park, only with special approval and a security escort."
+    },
+    {
+     "antes": "</strong> WAS check on 23 December 2026.",
+     "depois": "</strong> WAS check on 25 December 2026."
+    },
+    {
+     "antes": "The Bahamas, Jordan and Bahrain also have restrictions.",
+     "depois": "Canada warns that other countries refuse entry to people who were in Uganda in the past 21 to 30 days. An immigration law firm’s list of 1 December 2026 names, among others, Saudi Arabia, the Bahamas, Bahrain, Qatar, the United Arab Emirates, Israel and Kuwait. On that list, Jordan bars only people coming from the Congo. The airline Emirates says the same about the UAE (6 June 2026): you may enter only if you left Uganda more than 21 days ago. We did not find this rule on a UAE government page. Check with your airline before you buy, even for a connection."
+    },
+    {
+     "antes": "Advisories checked by WAS on 23 December 2026.",
+     "depois": "Check with your insurer and your agency too. Government advisories checked by WAS on 25 December 2026."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uganda\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: Uganda travel advice (01/12/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uganda\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: Uganda travel advice (01/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.fragomen.com/insights/middle-eastafrica-temporary-ebola-related-entry-restrictions-introduced.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Fragomen: countries with Ebola-related entry restrictions (01/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.emirates.com/ae/english/help/travel-updates/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Emirates: UAE entry rule for people who were in Uganda (06/06/2026), checked on 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c5ba2f3cceebe456f23e4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "rwenzori-mountains",
+   "lingua": "es",
+   "base": "ferramentas/cms/fila/avisos-abertura-1.json",
+   "antes_sha256": "36f5fa93235d9591292630ba786367580c25b8632d7ee55da888100954f2499b",
+   "trocas": [
+    {
+     "antes": "Canadá pide evitar los viajes no esenciales a Uganda.",
+     "depois": "Canadá pide evitar los viajes no esenciales a Uganda. El aviso estadounidense cita Kasese por su nombre, por ataques terroristas en 2023 y por violencia entre comunidades. El personal de la embajada estadounidense solo viaja entre el lago Alberto y la frontera de Ruanda, franja que en el mapa incluye el parque, con autorización especial y escolta de seguridad."
+    },
+    {
+     "antes": "</strong> Verificación de la WAS, 23 de diciembre de 2026.",
+     "depois": "</strong> Verificación de la WAS, 25 de diciembre de 2026."
+    },
+    {
+     "antes": "Bahamas, Jordania y Baréin también tienen restricciones.",
+     "depois": "Canadá avisa de que otros países no dejan entrar a quien ha estado en Uganda en los últimos 21 a 30 días. La lista de un bufete de inmigración, del 1 de diciembre de 2026, cita, entre otros, Arabia Saudí, Bahamas, Baréin, Catar, Emiratos Árabes Unidos, Israel y Kuwait. En ella, Jordania solo impide la entrada a quien viene del Congo. La aerolínea Emirates dice lo mismo de los Emiratos (6 de junio de 2026): solo entra quien salió de Uganda hace más de 21 días. No encontramos esta norma en una página del gobierno de allí. Confírmalo con la aerolínea antes de comprar, incluso para una conexión."
+    },
+    {
+     "antes": "Avisos verificados por la WAS el 23 de diciembre de 2026.",
+     "depois": "Confírmelo también con su seguro y la agencia. Avisos de los gobiernos verificados por la WAS el 25 de diciembre de 2026."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uganda\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: aviso de Uganda (01/12/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uganda\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: aviso de Uganda (01/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.fragomen.com/insights/middle-eastafrica-temporary-ebola-related-entry-restrictions-introduced.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Fragomen: países con restricciones de entrada por el ébola (01/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.emirates.com/ae/english/help/travel-updates/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Emirates: entrada en los Emiratos de quien estuvo en Uganda (06/06/2026), consultado el 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c5ba2f3cceebe456f23e4",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "rwenzori-mountains",
+   "lingua": "fr",
+   "base": "ferramentas/cms/fila/avisos-abertura-1.json",
+   "antes_sha256": "32ef7772ebb9137030e0d427146a3cf99b468233f88c2eafeba1800e056755cd",
+   "trocas": [
+    {
+     "antes": "Le Canada demande d’éviter les voyages non essentiels en Ouganda.",
+     "depois": "Le Canada demande d’éviter les voyages non essentiels en Ouganda. L’avis américain nomme Kasese, pour des attaques terroristes en 2023 et des violences entre communautés. Le personnel de l’ambassade américaine ne voyage entre le lac Albert et la frontière du Rwanda, une bande qui sur la carte comprend le parc, qu’avec une autorisation spéciale et une escorte de sécurité."
+    },
+    {
+     "antes": "</strong> Vérification de la WAS, 23 décembre 2026.",
+     "depois": "</strong> Vérification de la WAS, 25 décembre 2026."
+    },
+    {
+     "antes": "Les Bahamas, la Jordanie et Bahreïn ont aussi des restrictions.",
+     "depois": "Le Canada avertit que d’autres pays refusent l’entrée aux personnes passées par l’Ouganda dans les 21 à 30 derniers jours. La liste d’un cabinet d’immigration, du 1er décembre 2026, cite entre autres l’Arabie saoudite, les Bahamas, Bahreïn, le Qatar, les Émirats arabes unis, Israël et le Koweït. Sur cette liste, la Jordanie ne refuse que les personnes venant du Congo. La compagnie Emirates dit la même chose des Émirats (6 juin 2026) : seules entrent les personnes qui ont quitté l’Ouganda depuis plus de 21 jours. Nous n’avons pas trouvé cette règle sur une page du gouvernement émirati. Vérifiez auprès de la compagnie aérienne avant d’acheter, même pour une correspondance."
+    },
+    {
+     "antes": "Avis vérifiés par la WAS le 23 décembre 2026.",
+     "depois": "Vérifiez aussi auprès de votre assurance et de l’agence. Avis des gouvernements vérifiés par la WAS le 25 décembre 2026."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uganda\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : avis pour l’Ouganda (01/12/2026)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/uganda\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : avis pour l’Ouganda (01/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.fragomen.com/insights/middle-eastafrica-temporary-ebola-related-entry-restrictions-introduced.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Fragomen : pays avec restrictions d’entrée liées à Ebola (01/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.emirates.com/ae/english/help/travel-updates/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Emirates : entrée aux Émirats après un séjour en Ouganda (06/06/2026), consulté le 25/12/2026</a></p>"
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b097ce328cb3fb647945506",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "virunga-national-park",
+   "lingua": "pt",
+   "base": "ferramentas/cms/fila/seg-convites-1.json",
+   "antes_sha256": "ecc673566da471bdcebe170edf539dfeb1445a38c0b52e02e17344bf53e3b934",
+   "trocas": [
+    {
+     "antes": "Pediam também para não viajar a Uganda (nível 4), que tem o resto do maciço.",
+     "depois": "Pediam também para não viajar a Uganda (nível 4), que tem o resto do maciço. Em 25 de dezembro, o Canadá pedia muita cautela no trecho do parque de Ruanda junto à fronteira com o Congo e desaconselhava viagens não essenciais a Uganda. Confirme com o seu governo, o seguro e a agência antes de pagar."
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b097ce328cb3fb647945506",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "virunga-national-park",
+   "lingua": "en",
+   "base": "ferramentas/cms/fila/seg-convites-1.json",
+   "antes_sha256": "9bbe33e720b0693bbc51d74bea10803b8b492112e290c9230128821bd842034d",
+   "trocas": [
+    {
+     "antes": "It also said not to travel to Uganda (level 4), which holds the rest of the massif.",
+     "depois": "It also said not to travel to Uganda (level 4), which holds the rest of the massif. On 25 December, Canada asked for a high degree of caution in the section of the Rwandan park along the border with Congo and said to avoid non-essential travel to Uganda. Check with your government, your insurer and your agency before you pay."
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b097ce328cb3fb647945506",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "virunga-national-park",
+   "lingua": "es",
+   "base": "ferramentas/cms/fila/seg-convites-1.json",
+   "antes_sha256": "34a5afb554b97d111d4796f6bae2a92fe086f4b199747831dfa916fd07a1914e",
+   "trocas": [
+    {
+     "antes": "También pedía no viajar a Uganda (nivel 4), que tiene el resto del macizo.",
+     "depois": "También pedía no viajar a Uganda (nivel 4), que tiene el resto del macizo. El 25 de diciembre, Canadá pedía mucha cautela en el tramo del parque de Ruanda junto a la frontera con el Congo y evitar los viajes no esenciales a Uganda. Confírmelo con su gobierno, su seguro y la agencia antes de pagar."
+    }
+   ],
+   "fieldData": {}
+  },
+  {
+   "id": "6b097ce328cb3fb647945506",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "virunga-national-park",
+   "lingua": "fr",
+   "base": "ferramentas/cms/fila/seg-convites-1.json",
+   "antes_sha256": "316e0881d7d3b1d43cf9c1a1d2c2d0247fbd1d829b48c8596b85778f59167703",
+   "trocas": [
+    {
+     "antes": "Ils demandaient aussi de ne pas se rendre en Ouganda (niveau 4), qui abrite le reste du massif.",
+     "depois": "Ils demandaient aussi de ne pas se rendre en Ouganda (niveau 4), qui abrite le reste du massif. Le 25 décembre, le Canada demandait une grande prudence dans la partie du parc rwandais qui longe la frontière du Congo et d’éviter les voyages non essentiels en Ouganda. Vérifiez auprès de votre gouvernement, de votre assurance et de l’agence avant de payer."
+    }
+   ],
+   "fieldData": {}
+  }
+ ]
+}
