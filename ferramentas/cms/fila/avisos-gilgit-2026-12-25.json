@@ -1,0 +1,513 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "itens": [
+  {
+   "id": "6b099c097bed007efa592351",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "k2",
+   "lingua": "pt",
+   "base": "ferramentas/cms/fila/seg-leitura2-2.json",
+   "antes_sha256": "aa6aadfd295b2dd04d39d8b3a44dc50a2f2f291cf746524c146da6e2796112c4",
+   "trocas": [
+    {
+     "antes": "Mansehra e Chilas (23 de dezembro de 2026).",
+     "depois": "Mansehra e Chilas (23 de dezembro de 2026). O Canadá também desaconselha qualquer viagem nesse trecho e pede para não viajar por estrada ao Gilgit-Baltistão (10 de dezembro de 2026). A página não abre exceção para os trechos internos. A estrada de Skardu a Askole é um deles. O Canadá desaconselha ainda qualquer viagem a menos de 10 km da fronteira com a China, e o Reino Unido diz que estrangeiros não podem ir a menos de 16 km dela, fora das passagens oficiais. O K2 fica nessa fronteira, e o campo-base e Concordia estão a menos de 10 km dela. Nessa regra da fronteira, nenhum dos dois cita exceção para trekking ou escalada. Antes de pagar, confirme com o seu governo, o seguro e a agência."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://explorersweb.com/despite-last-years-price-hikes-pakistan-remains-a-bargain-for-high-altitude-mountaineering/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb, taxas de escalada no Paquistão, fevereiro de 2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: avisos para o Paquistão (10/12/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: riscos por região no Paquistão, consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/despite-last-years-price-hikes-pakistan-remains-a-bargain-for-high-altitude-mountaineering/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb, taxas de escalada no Paquistão, fevereiro de 2026</a></p>"
+    }
+   ],
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b099c097bed007efa592351",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "k2",
+   "lingua": "en",
+   "base": "ferramentas/cms/fila/seg-leitura2-2.json",
+   "antes_sha256": "270b3e95679a4e4323a2aec699203ffdf26d3bb59d204e606219a3754663d42c",
+   "trocas": [
+    {
+     "antes": "Mansehra and Chilas (23 December 2026).",
+     "depois": "Mansehra and Chilas (23 December 2026). Canada also advises against all travel on that stretch and says not to travel by road to Gilgit-Baltistan (10 December 2026). The page makes no exception for roads inside the region. The road from Skardu to Askole is one of them. Canada also advises against all travel within 10 km of the border with China, and the United Kingdom says foreigners may not go within 16 km of it, except at official crossings. K2 stands on that border, and base camp and Concordia are less than 10 km from it. In that border rule, neither mentions an exception for trekking or climbing. Before you pay, check with your government, your insurer and the agency."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://explorersweb.com/despite-last-years-price-hikes-pakistan-remains-a-bargain-for-high-altitude-mountaineering/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb, climbing fees in Pakistan, February 2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: advice for Pakistan (10/12/2026), checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: regional risks in Pakistan, checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/despite-last-years-price-hikes-pakistan-remains-a-bargain-for-high-altitude-mountaineering/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb, climbing fees in Pakistan, February 2026</a></p>"
+    }
+   ],
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b099c097bed007efa592351",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "k2",
+   "lingua": "es",
+   "base": "ferramentas/cms/fila/seg-leitura2-2.json",
+   "antes_sha256": "219a9abcd37a4941ea3e365c540d9ba50db91795562c0c443fb0d3cae3d01c8c",
+   "trocas": [
+    {
+     "antes": "Mansehra y Chilas (23 de diciembre de 2026).",
+     "depois": "Mansehra y Chilas (23 de diciembre de 2026). Canadá también desaconseja todo viaje por ese tramo y pide no viajar por carretera a Gilgit-Baltistán (10 de diciembre de 2026). La página no hace excepción para los tramos internos. La carretera de Skardu a Askole es uno de ellos. Canadá desaconseja además todo viaje a menos de 10 km de la frontera con China, y el Reino Unido dice que los extranjeros no pueden acercarse a menos de 16 km de ella, salvo en los pasos oficiales. El K2 está en esa frontera, y el campo base y Concordia quedan a menos de 10 km de ella. En esa regla de la frontera, ninguno de los dos cita una excepción para el trekking o la escalada. Antes de pagar, confirma con tu gobierno, tu seguro y la agencia."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://explorersweb.com/despite-last-years-price-hikes-pakistan-remains-a-bargain-for-high-altitude-mountaineering/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb, tasas de escalada en Pakistán, febrero de 2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: avisos para Pakistán (10/12/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: riesgos por región en Pakistán, consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/despite-last-years-price-hikes-pakistan-remains-a-bargain-for-high-altitude-mountaineering/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb, tasas de escalada en Pakistán, febrero de 2026</a></p>"
+    }
+   ],
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b099c097bed007efa592351",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "k2",
+   "lingua": "fr",
+   "base": "ferramentas/cms/fila/seg-leitura2-2.json",
+   "antes_sha256": "234ae61c3841acf2d75f571d97a1911bb95b34f36e40dd8073c49ebafc613cf6",
+   "trocas": [
+    {
+     "antes": "Mansehra et Chilas (23 décembre 2026).",
+     "depois": "Mansehra et Chilas (23 décembre 2026). Le Canada déconseille aussi tout voyage sur ce tronçon et demande de ne pas se rendre par la route au Gilgit-Baltistan (10 décembre 2026). La page ne prévoit pas d’exception pour les routes à l’intérieur de la région. Celle de Skardu à Askole en fait partie. Le Canada déconseille aussi tout voyage à moins de 10 km de la frontière avec la Chine, et le Royaume-Uni dit que les étrangers ne peuvent pas s’en approcher à moins de 16 km, sauf aux points de passage officiels. Le K2 se trouve sur cette frontière, et le camp de base et Concordia sont à moins de 10 km de celle-ci. Dans cette règle de frontière, aucun des deux ne cite d’exception pour le trekking ou l’ascension. Avant de payer, vérifiez auprès de votre gouvernement, de votre assurance et de l’agence."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://explorersweb.com/despite-last-years-price-hikes-pakistan-remains-a-bargain-for-high-altitude-mountaineering/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb, redevances d’ascension au Pakistan, février 2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : avis pour le Pakistan (10/12/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : risques par région au Pakistan, consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/despite-last-years-price-hikes-pakistan-remains-a-bargain-for-high-altitude-mountaineering/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb, redevances d’ascension au Pakistan, février 2026</a></p>"
+    }
+   ],
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b09ce93565d53af104406b6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "nanga-parbat",
+   "lingua": "pt",
+   "base": "ferramentas/cms/fila/seg-leitura2-2.json",
+   "antes_sha256": "07226f53e2ac3feed5a1cf49eba7e29411d1a718bfe9677728fd3cdd20446313",
+   "trocas": [
+    {
+     "antes": "Mansehra e Chilas (23 de dezembro de 2026).",
+     "depois": "Mansehra e Chilas (23 de dezembro de 2026). O Canadá também desaconselha qualquer viagem nesse trecho e pede para não viajar por estrada ao Gilgit-Baltistão (10 de dezembro de 2026). A página não abre exceção para os trechos internos. A estrada de Gilgit ou Skardu até a ponte Raikot é um deles. Antes de pagar, confirme com o seu governo, o seguro e a agência."
+    },
+    {
+     "antes": "Voe para Gilgit ou Skardu e desça de carro até a ponte Raikot, sem passar por Chilas.",
+     "depois": "O caminho que não passa por Chilas é voar para Gilgit ou Skardu e descer de carro até a ponte Raikot. Mas o Canadá pede para não viajar por estrada ao Gilgit-Baltistão (10 de dezembro de 2026), e a página não abre exceção para trechos internos como este. Antes de pagar, confirme com o seu governo, o seguro e a agência."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Nanga_Parbat\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Nanga Parbat</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: avisos para o Paquistão (10/12/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Nanga_Parbat\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Nanga Parbat</a></p>"
+    }
+   ],
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b09ce93565d53af104406b6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "nanga-parbat",
+   "lingua": "en",
+   "base": "ferramentas/cms/fila/seg-leitura2-2.json",
+   "antes_sha256": "224092447bb8aca8c80fba09bdc3c118f90ed5e7029aaf760ee241ae4b448298",
+   "trocas": [
+    {
+     "antes": "Mansehra and Chilas (23 December 2026).",
+     "depois": "Mansehra and Chilas (23 December 2026). Canada also advises against all travel on that stretch and says not to travel by road to Gilgit-Baltistan (10 December 2026). The page makes no exception for roads inside the region. The road from Gilgit or Skardu to Raikot Bridge is one of them. Before you pay, check with your government, your insurer and the agency."
+    },
+    {
+     "antes": "Fly to Gilgit or Skardu and drive down to Raikot Bridge, without going through Chilas.",
+     "depois": "The way that avoids Chilas is to fly to Gilgit or Skardu and drive down to Raikot Bridge. But Canada says not to travel by road to Gilgit-Baltistan (10 December 2026), and the page makes no exception for roads inside the region such as this one. Before you pay, check with your government, your insurer and the agency."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Nanga_Parbat\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Nanga Parbat</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: advice for Pakistan (10/12/2026), checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Nanga_Parbat\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Nanga Parbat</a></p>"
+    }
+   ],
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b09ce93565d53af104406b6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "nanga-parbat",
+   "lingua": "es",
+   "base": "ferramentas/cms/fila/seg-leitura2-2.json",
+   "antes_sha256": "dc8b598acd03b205ca192846f588c403870edc553a3d4d49faf7419b3183fcaa",
+   "trocas": [
+    {
+     "antes": "Mansehra y Chilas (23 de diciembre de 2026).",
+     "depois": "Mansehra y Chilas (23 de diciembre de 2026). Canadá también desaconseja todo viaje por ese tramo y pide no viajar por carretera a Gilgit-Baltistán (10 de diciembre de 2026). La página no hace excepción para los tramos internos. La carretera de Gilgit o Skardu al puente Raikot es uno de ellos. Antes de pagar, confirma con tu gobierno, tu seguro y la agencia."
+    },
+    {
+     "antes": "Vuela a Gilgit o Skardu y baja en coche hasta el puente Raikot, sin pasar por Chilas.",
+     "depois": "El camino que no pasa por Chilas es volar a Gilgit o Skardu y bajar en coche hasta el puente Raikot. Pero Canadá pide no viajar por carretera a Gilgit-Baltistán (10 de diciembre de 2026), y la página no hace excepción para tramos internos como este. Antes de pagar, confirma con tu gobierno, tu seguro y la agencia."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Nanga_Parbat\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Nanga Parbat</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: avisos para Pakistán (10/12/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Nanga_Parbat\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Nanga Parbat</a></p>"
+    }
+   ],
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b09ce93565d53af104406b6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "nanga-parbat",
+   "lingua": "fr",
+   "base": "ferramentas/cms/fila/seg-leitura2-2.json",
+   "antes_sha256": "3ae3ddaa715d9158ae6d612f27fc138ffb7830d72f508240a179a8276c131d2b",
+   "trocas": [
+    {
+     "antes": "Mansehra et Chilas (23 décembre 2026).",
+     "depois": "Mansehra et Chilas (23 décembre 2026). Le Canada déconseille aussi tout voyage sur ce tronçon et demande de ne pas se rendre par la route au Gilgit-Baltistan (10 décembre 2026). La page ne prévoit pas d’exception pour les routes à l’intérieur de la région. Celle de Gilgit ou de Skardu au pont de Raikot en fait partie. Avant de payer, vérifiez auprès de votre gouvernement, de votre assurance et de l’agence."
+    },
+    {
+     "antes": "Prenez un vol pour Gilgit ou Skardu puis descendez en voiture jusqu’au pont de Raikot, sans passer par Chilas.",
+     "depois": "L’itinéraire qui évite Chilas consiste à prendre un vol pour Gilgit ou Skardu, puis à descendre en voiture jusqu’au pont de Raikot. Mais le Canada demande de ne pas se rendre par la route au Gilgit-Baltistan (10 décembre 2026), et la page ne prévoit pas d’exception pour les routes à l’intérieur de la région, comme celle-ci. Avant de payer, vérifiez auprès de votre gouvernement, de votre assurance et de l’agence."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Nanga_Parbat\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Nanga Parbat</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : avis pour le Pakistan (10/12/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Nanga_Parbat\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Nanga Parbat</a></p>"
+    }
+   ],
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b09db9cf62b799f8091cbc4",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "broad-peak",
+   "lingua": "pt",
+   "base": "ferramentas/cms/fila/seg-leitura2-2.json",
+   "antes_sha256": "1853086fe9c200e6a0a4f9064e9aa9b35754b8ede3b59a7b6283ea573d6fd96f",
+   "trocas": [
+    {
+     "antes": "Mansehra e Chilas (23 de dezembro de 2026).",
+     "depois": "Mansehra e Chilas (23 de dezembro de 2026). O Canadá também desaconselha qualquer viagem nesse trecho e pede para não viajar por estrada ao Gilgit-Baltistão (10 de dezembro de 2026). A página não abre exceção para os trechos internos. A estrada de Skardu a Askole é um deles. O Canadá desaconselha ainda qualquer viagem a menos de 10 km da fronteira com a China, e o Reino Unido diz que estrangeiros não podem ir a menos de 16 km dela, fora das passagens oficiais. O Broad Peak fica nessa fronteira, e Concordia está a menos de 10 km dela. Nessa regra da fronteira, nenhum dos dois cita exceção para trekking ou escalada. Antes de pagar, confirme com o seu governo, o seguro e a agência."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Broad_Peak\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Broad Peak</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: avisos para o Paquistão (10/12/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: riscos por região no Paquistão, consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Broad_Peak\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Broad Peak</a></p>"
+    }
+   ],
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b09db9cf62b799f8091cbc4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "broad-peak",
+   "lingua": "en",
+   "base": "ferramentas/cms/fila/seg-leitura2-2.json",
+   "antes_sha256": "6ac8f4fb8af4c85de147ab9baa509f97df99615f54034e1735745a43eb8d28bd",
+   "trocas": [
+    {
+     "antes": "Mansehra and Chilas (23 December 2026).",
+     "depois": "Mansehra and Chilas (23 December 2026). Canada also advises against all travel on that stretch and says not to travel by road to Gilgit-Baltistan (10 December 2026). The page makes no exception for roads inside the region. The road from Skardu to Askole is one of them. Canada also advises against all travel within 10 km of the border with China, and the United Kingdom says foreigners may not go within 16 km of it, except at official crossings. Broad Peak stands on that border, and Concordia is less than 10 km from it. In that border rule, neither mentions an exception for trekking or climbing. Before you pay, check with your government, your insurer and the agency."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Broad_Peak\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Broad Peak</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: advice for Pakistan (10/12/2026), checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: regional risks in Pakistan, checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Broad_Peak\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Broad Peak</a></p>"
+    }
+   ],
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b09db9cf62b799f8091cbc4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "broad-peak",
+   "lingua": "es",
+   "base": "ferramentas/cms/fila/seg-leitura2-2.json",
+   "antes_sha256": "aa23d941e5c124dd3224058dce47c0d08b0bf318b9467310020fd6f2c18fd49d",
+   "trocas": [
+    {
+     "antes": "Mansehra y Chilas (23 de diciembre de 2026).",
+     "depois": "Mansehra y Chilas (23 de diciembre de 2026). Canadá también desaconseja todo viaje por ese tramo y pide no viajar por carretera a Gilgit-Baltistán (10 de diciembre de 2026). La página no hace excepción para los tramos internos. La carretera de Skardu a Askole es uno de ellos. Canadá desaconseja además todo viaje a menos de 10 km de la frontera con China, y el Reino Unido dice que los extranjeros no pueden acercarse a menos de 16 km de ella, salvo en los pasos oficiales. El Broad Peak está en esa frontera, y Concordia queda a menos de 10 km de ella. En esa regla de la frontera, ninguno de los dos cita una excepción para el trekking o la escalada. Antes de pagar, confirma con tu gobierno, tu seguro y la agencia."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Broad_Peak\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Broad Peak</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: avisos para Pakistán (10/12/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: riesgos por región en Pakistán, consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Broad_Peak\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Broad Peak</a></p>"
+    }
+   ],
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b09db9cf62b799f8091cbc4",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "broad-peak",
+   "lingua": "fr",
+   "base": "ferramentas/cms/fila/seg-leitura2-2.json",
+   "antes_sha256": "297f8f745f8c0646264cdf427e11869caa4165b80ce610f84fcf3e745c96ad67",
+   "trocas": [
+    {
+     "antes": "Mansehra et Chilas (23 décembre 2026).",
+     "depois": "Mansehra et Chilas (23 décembre 2026). Le Canada déconseille aussi tout voyage sur ce tronçon et demande de ne pas se rendre par la route au Gilgit-Baltistan (10 décembre 2026). La page ne prévoit pas d’exception pour les routes à l’intérieur de la région. Celle de Skardu à Askole en fait partie. Le Canada déconseille aussi tout voyage à moins de 10 km de la frontière avec la Chine, et le Royaume-Uni dit que les étrangers ne peuvent pas s’en approcher à moins de 16 km, sauf aux points de passage officiels. Le Broad Peak se trouve sur cette frontière, et Concordia est à moins de 10 km de celle-ci. Dans cette règle de frontière, aucun des deux ne cite d’exception pour le trekking ou l’ascension. Avant de payer, vérifiez auprès de votre gouvernement, de votre assurance et de l’agence."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Broad_Peak\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Broad Peak</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : avis pour le Pakistan (10/12/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : risques par région au Pakistan, consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Broad_Peak\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Broad Peak</a></p>"
+    }
+   ],
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b09d920111c6a49eae32b66",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "gasherbrum-i",
+   "lingua": "pt",
+   "base": "ferramentas/cms/fila/seg-leitura2-2.json",
+   "antes_sha256": "d71f682c7aaba4544bc3d98b1b0b8ac30c44351bc66fba63dbc0169a6808847c",
+   "trocas": [
+    {
+     "antes": "Mansehra e Chilas (23 de dezembro de 2026).",
+     "depois": "Mansehra e Chilas (23 de dezembro de 2026). O Canadá também desaconselha qualquer viagem nesse trecho e pede para não viajar por estrada ao Gilgit-Baltistão (10 de dezembro de 2026). A página não abre exceção para os trechos internos. A estrada de Skardu a Askole é um deles. O Canadá desaconselha ainda qualquer viagem a menos de 10 km da fronteira com a China, e o Reino Unido diz que estrangeiros não podem ir a menos de 16 km dela, fora das passagens oficiais. O Gasherbrum I fica nessa fronteira, e Concordia está a menos de 10 km dela. Nessa regra da fronteira, nenhum dos dois cita exceção para trekking ou escalada. Antes de pagar, confirme com o seu governo, o seguro e a agência."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Gasherbrum_I\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Gasherbrum I</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: avisos para o Paquistão (10/12/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: riscos por região no Paquistão, consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Gasherbrum_I\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Gasherbrum I</a></p>"
+    }
+   ],
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b09d920111c6a49eae32b66",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "gasherbrum-i",
+   "lingua": "en",
+   "base": "ferramentas/cms/fila/seg-leitura2-2.json",
+   "antes_sha256": "0861ecf52cfd0bc0bdd4ca109bd57b1d7097b93704b649543cac7e1b05f09c0e",
+   "trocas": [
+    {
+     "antes": "Mansehra and Chilas (23 December 2026).",
+     "depois": "Mansehra and Chilas (23 December 2026). Canada also advises against all travel on that stretch and says not to travel by road to Gilgit-Baltistan (10 December 2026). The page makes no exception for roads inside the region. The road from Skardu to Askole is one of them. Canada also advises against all travel within 10 km of the border with China, and the United Kingdom says foreigners may not go within 16 km of it, except at official crossings. Gasherbrum I stands on that border, and Concordia is less than 10 km from it. In that border rule, neither mentions an exception for trekking or climbing. Before you pay, check with your government, your insurer and the agency."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Gasherbrum_I\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Gasherbrum I</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: advice for Pakistan (10/12/2026), checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: regional risks in Pakistan, checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Gasherbrum_I\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Gasherbrum I</a></p>"
+    }
+   ],
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b09d920111c6a49eae32b66",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "gasherbrum-i",
+   "lingua": "es",
+   "base": "ferramentas/cms/fila/seg-leitura2-2.json",
+   "antes_sha256": "b9da105be3a7cfc8620bbd3ac336665b7983eaaff16b8f6c9b14d2d159388aa3",
+   "trocas": [
+    {
+     "antes": "Mansehra y Chilas (23 de diciembre de 2026).",
+     "depois": "Mansehra y Chilas (23 de diciembre de 2026). Canadá también desaconseja todo viaje por ese tramo y pide no viajar por carretera a Gilgit-Baltistán (10 de diciembre de 2026). La página no hace excepción para los tramos internos. La carretera de Skardu a Askole es uno de ellos. Canadá desaconseja además todo viaje a menos de 10 km de la frontera con China, y el Reino Unido dice que los extranjeros no pueden acercarse a menos de 16 km de ella, salvo en los pasos oficiales. El Gasherbrum I está en esa frontera, y Concordia queda a menos de 10 km de ella. En esa regla de la frontera, ninguno de los dos cita una excepción para el trekking o la escalada. Antes de pagar, confirma con tu gobierno, tu seguro y la agencia."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Gasherbrum_I\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Gasherbrum I</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: avisos para Pakistán (10/12/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: riesgos por región en Pakistán, consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Gasherbrum_I\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Gasherbrum I</a></p>"
+    }
+   ],
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b09d920111c6a49eae32b66",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "gasherbrum-i",
+   "lingua": "fr",
+   "base": "ferramentas/cms/fila/seg-leitura2-2.json",
+   "antes_sha256": "09c6ddf15150604274ef86fff22f7527b5c4687c233ea976626bb433dd780c92",
+   "trocas": [
+    {
+     "antes": "Mansehra et Chilas (23 décembre 2026).",
+     "depois": "Mansehra et Chilas (23 décembre 2026). Le Canada déconseille aussi tout voyage sur ce tronçon et demande de ne pas se rendre par la route au Gilgit-Baltistan (10 décembre 2026). La page ne prévoit pas d’exception pour les routes à l’intérieur de la région. Celle de Skardu à Askole en fait partie. Le Canada déconseille aussi tout voyage à moins de 10 km de la frontière avec la Chine, et le Royaume-Uni dit que les étrangers ne peuvent pas s’en approcher à moins de 16 km, sauf aux points de passage officiels. Le Gasherbrum I se trouve sur cette frontière, et Concordia est à moins de 10 km de celle-ci. Dans cette règle de frontière, aucun des deux ne cite d’exception pour le trekking ou l’ascension. Avant de payer, vérifiez auprès de votre gouvernement, de votre assurance et de l’agence."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Gasherbrum_I\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Gasherbrum I</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : avis pour le Pakistan (10/12/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/pakistan/regional-risks\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : risques par région au Pakistan, consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://en.wikipedia.org/wiki/Gasherbrum_I\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Wikipedia, Gasherbrum I</a></p>"
+    }
+   ],
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "hunza-valley",
+   "lingua": "pt",
+   "base": "ferramentas/cms/fila/e234-hunza-valley.json",
+   "antes_sha256": "2e9267f5b25f85d6917d8d21160802526bf2675a7c320a9ecae0a6675f34837a",
+   "trocas": [
+    {
+     "antes": "Em 23 de dezembro a região não aparecia mais na lista.",
+     "depois": "Em 23 de dezembro a região não aparecia mais na lista. Mas o Canadá pede para não viajar por estrada até lá (10 de dezembro de 2026)."
+    },
+    {
+     "antes": "EUA nível 3; Reino Unido contra a estrada Mansehra a Chilas",
+     "depois": "EUA nível 3; Reino Unido e Canadá contra a estrada Mansehra a Chilas; Canadá pede para não ir por estrada à região"
+    },
+    {
+     "antes": "O avião evita a estrada desaconselhada, mas cancela muito.",
+     "depois": "O avião evita o trecho entre Mansehra e Chilas, mas cancela muito, e de Gilgit em diante ainda há estrada."
+    },
+    {
+     "antes": "De Gilgit a Hunza são cerca de 100 km, em 2 a 3 horas.",
+     "depois": "De Gilgit a Hunza são cerca de 100 km de estrada, em 2 a 3 horas. Leia em Segurança o que o Canadá diz."
+    },
+    {
+     "antes": "Viajar contra o aviso pode anular o seguro.",
+     "depois": "O Canadá também é contra toda viagem entre Mansehra e Chilas e pede para não viajar por estrada a Gilgit-Baltistan, a região de Hunza (10 de dezembro de 2026). A página não abre exceção para os trechos internos, como o de Gilgit a Hunza. Viajar contra o aviso pode anular o seguro. Antes de pagar, confirme com o seu governo, o seguro e a agência."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://gov.uk/foreign-travel-advice/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: avisos para o Paquistão (23/12/2026), consultado em 23/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://gov.uk/foreign-travel-advice/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: avisos para o Paquistão (23/12/2026), consultado em 23/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: avisos para o Paquistão (10/12/2026), consultado em 25/12/2026</a></p>"
+    }
+   ],
+   "resumo_antes": "Os EUA pedem para reconsiderar viagens ao Paquistão (nível 3). O Reino Unido não lista Hunza, mas é contra toda viagem na estrada entre Mansehra e Chilas. O caminho que evita esse trecho é voar de Islamabad a Gilgit, com dias de folga. Vá em abril, maio ou outubro.",
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "resumo": "Os EUA pedem para reconsiderar viagens ao Paquistão (nível 3). O Reino Unido e o Canadá são contra toda viagem na estrada entre Mansehra e Chilas. O Canadá também pede para não ir por estrada a Gilgit-Baltistan, a região de Hunza. Leia os avisos antes de planejar."
+   }
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "hunza-valley",
+   "lingua": "en",
+   "base": "ferramentas/cms/fila/e234-hunza-valley.json",
+   "antes_sha256": "9e1b6bac23da9a815f2c203bfe7433730afbf001a90d5befb6e679f0d414724f",
+   "trocas": [
+    {
+     "antes": "By 23 December the region was no longer on the list.",
+     "depois": "By 23 December the region was no longer on the list. But Canada says not to travel there by road (10 December 2026)."
+    },
+    {
+     "antes": "US level 3; UK against the Mansehra to Chilas road",
+     "depois": "US level 3; UK and Canada against the Mansehra to Chilas road; Canada says not to go to the region by road"
+    },
+    {
+     "antes": "The plane avoids the road you are advised against, but it is often cancelled.",
+     "depois": "The plane avoids the stretch between Mansehra and Chilas, but it is often cancelled, and from Gilgit onwards you still go by road."
+    },
+    {
+     "antes": "Gilgit to Hunza is about 100 km, in 2 to 3 hours.",
+     "depois": "Gilgit to Hunza is about 100 km by road, in 2 to 3 hours. Read what Canada says under Safety."
+    },
+    {
+     "antes": "Travelling against the advice may void your insurance.",
+     "depois": "Canada also advises against all travel between Mansehra and Chilas and says not to travel by road to Gilgit-Baltistan, the region where Hunza lies (10 December 2026). The page makes no exception for roads inside the region, such as Gilgit to Hunza. Travelling against the advice may void your insurance. Before you pay, check with your government, your insurer and the agency."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://gov.uk/foreign-travel-advice/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: warnings for Pakistan (23/12/2026), checked on 23/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://gov.uk/foreign-travel-advice/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK Government: warnings for Pakistan (23/12/2026), checked on 23/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: advice for Pakistan (10/12/2026), checked on 25/12/2026</a></p>"
+    }
+   ],
+   "resumo_antes": "The US says to reconsider travel to Pakistan (level 3). The UK does not list Hunza, but advises against all travel on the road between Mansehra and Chilas. The way to avoid that stretch is to fly from Islamabad to Gilgit, with days to spare. Go in April, May or October.",
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "resumo": "The US says to reconsider travel to Pakistan (level 3). The UK and Canada advise against all travel on the road between Mansehra and Chilas. Canada also says not to go by road to Gilgit-Baltistan, the region where Hunza lies. Read the advisories before you plan."
+   }
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "hunza-valley",
+   "lingua": "es",
+   "base": "ferramentas/cms/fila/e234-hunza-valley.json",
+   "antes_sha256": "d7afe941e3bef7b328ba93cc528917c80d4a799c96ecd6017529d7a950e64437",
+   "trocas": [
+    {
+     "antes": "El 23 de diciembre la región ya no figuraba en la lista.",
+     "depois": "El 23 de diciembre la región ya no figuraba en la lista. Pero Canadá pide no viajar allí por carretera (10 de diciembre de 2026)."
+    },
+    {
+     "antes": "EE. UU. nivel 3; Reino Unido contra la carretera Mansehra a Chilas",
+     "depois": "EE. UU. nivel 3; Reino Unido y Canadá contra la carretera Mansehra a Chilas; Canadá pide no ir por carretera a la región"
+    },
+    {
+     "antes": "El avión evita la carretera desaconsejada, pero se cancela mucho.",
+     "depois": "El avión evita el tramo entre Mansehra y Chilas, pero se cancela mucho, y desde Gilgit todavía hay carretera."
+    },
+    {
+     "antes": "De Gilgit a Hunza son unos 100 km, en 2 a 3 horas.",
+     "depois": "De Gilgit a Hunza son unos 100 km de carretera, en 2 a 3 horas. Lee en Seguridad lo que dice Canadá."
+    },
+    {
+     "antes": "Viajar contra el aviso puede anular tu seguro.",
+     "depois": "Canadá también desaconseja todo viaje entre Mansehra y Chilas y pide no viajar por carretera a Gilgit-Baltistan, la región de Hunza (10 de diciembre de 2026). La página no hace excepción para los tramos internos, como el de Gilgit a Hunza. Viajar contra el aviso puede anular tu seguro. Antes de pagar, confirma con tu gobierno, tu seguro y la agencia."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://gov.uk/foreign-travel-advice/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: avisos para Pakistán (23/12/2026), consultado el 23/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://gov.uk/foreign-travel-advice/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: avisos para Pakistán (23/12/2026), consultado el 23/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: avisos para Pakistán (10/12/2026), consultado el 25/12/2026</a></p>"
+    }
+   ],
+   "resumo_antes": "EE. UU. pide reconsiderar los viajes a Pakistán (nivel 3). El Reino Unido no cita Hunza, pero desaconseja todo viaje por la carretera entre Mansehra y Chilas. Para evitar ese tramo hay que volar de Islamabad a Gilgit, con días de margen. Ve en abril, mayo u octubre.",
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "resumo": "EE. UU. pide reconsiderar los viajes a Pakistán (nivel 3). El Reino Unido y Canadá desaconsejan todo viaje por la carretera entre Mansehra y Chilas. Canadá también pide no ir por carretera a Gilgit-Baltistan, la región de Hunza. Lee los avisos antes de planear."
+   }
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "hunza-valley",
+   "lingua": "fr",
+   "base": "ferramentas/cms/fila/e234-hunza-valley.json",
+   "antes_sha256": "7e115831aa3464fb141a50c6738fb9806fcc8ccfc106836d207ef7999a4a72be",
+   "trocas": [
+    {
+     "antes": "Le 23 décembre, la région ne figurait plus sur la liste.",
+     "depois": "Le 23 décembre, la région ne figurait plus sur la liste. Mais le Canada demande de ne pas s’y rendre par la route (10 décembre 2026)."
+    },
+    {
+     "antes": "États-Unis niveau 3 ; Royaume-Uni contre la route Mansehra à Chilas",
+     "depois": "États-Unis niveau 3 ; Royaume-Uni et Canada contre la route Mansehra à Chilas ; le Canada demande de ne pas aller dans la région par la route"
+    },
+    {
+     "antes": "L’avion évite la route déconseillée, mais il est souvent annulé.",
+     "depois": "L’avion évite le tronçon entre Mansehra et Chilas, mais il est souvent annulé, et à partir de Gilgit il reste de la route."
+    },
+    {
+     "antes": "De Gilgit à Hunza, comptez environ 100 km, en 2 à 3 heures.",
+     "depois": "De Gilgit à Hunza, comptez environ 100 km de route, en 2 à 3 heures. Lisez dans Sécurité ce que dit le Canada."
+    },
+    {
+     "antes": "Voyager contre l’avis peut annuler votre assurance.",
+     "depois": "Le Canada déconseille aussi tout voyage entre Mansehra et Chilas et demande de ne pas se rendre par la route au Gilgit-Baltistan, la région de Hunza (10 décembre 2026). La page ne prévoit pas d’exception pour les routes à l’intérieur de la région, comme celle de Gilgit à Hunza. Voyager contre l’avis peut annuler votre assurance. Avant de payer, vérifiez auprès de votre gouvernement, de votre assurance et de l’agence."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://gov.uk/foreign-travel-advice/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : avertissements pour le Pakistan (23/12/2026), consulté le 23/12/2026</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://gov.uk/foreign-travel-advice/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : avertissements pour le Pakistan (23/12/2026), consulté le 23/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/pakistan\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : avis pour le Pakistan (10/12/2026), consulté le 25/12/2026</a></p>"
+    }
+   ],
+   "resumo_antes": "Les États-Unis conseillent de reconsidérer tout voyage au Pakistan (niveau 3). Le Royaume-Uni ne cite pas Hunza, mais déconseille toute la route entre Mansehra et Chilas. Pour l’éviter, prenez l’avion d’Islamabad à Gilgit, avec des jours de marge. Allez-y en avril, mai ou octobre.",
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "resumo": "Les États-Unis conseillent de reconsidérer tout voyage au Pakistan (niveau 3). Le Royaume-Uni et le Canada déconseillent toute la route entre Mansehra et Chilas. Le Canada demande aussi de ne pas aller par la route au Gilgit-Baltistan, la région de Hunza. Lisez les avis avant de planifier."
+   }
+  }
+ ]
+}
