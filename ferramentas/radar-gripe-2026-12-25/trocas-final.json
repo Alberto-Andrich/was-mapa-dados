@@ -1,0 +1,504 @@
+{
+ "radar": [
+  {
+   "slug": "bird-flu-subantarctic-wildlife",
+   "id": "6b09896d46bc592a9d3549d2",
+   "lingua": "pt",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "revisar-ate": "2027-01-24T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "onde": "abertura: data",
+     "antes": "Atualizado em 6 de dezembro de 2026",
+     "depois": "Atualizado em 25 de dezembro de 2026"
+    },
+    {
+     "onde": "abertura: até onde chegou",
+     "antes": "Agora atinge também as ilhas do sul do Oceano Índico.",
+     "depois": "Atinge também as ilhas do sul do Oceano Índico. Em outubro de 2026 o H5 foi confirmado na ilha Macquarie, da Austrália, e em dezembro o H5N1 na ilha Campbell, da Nova Zelândia."
+    },
+    {
+     "onde": "abertura: risco para pessoas",
+     "antes": "O risco para pessoas continua baixo, segundo as autoridades de saúde.",
+     "depois": "O risco para o público em geral é baixo, segundo a Organização Mundial da Saúde (24 de novembro de 2026). Mesmo assim, não toque em animais doentes ou mortos. Se tiver sintomas respiratórios ou conjuntivite depois de contato com animais, procure um médico logo e conte onde esteve."
+    },
+    {
+     "onde": "quadro de fatos: linha nova Malvinas, antes de \"Em terra\"",
+     "antes": "<div class=\"dw-fact-l\">Em terra</div>",
+     "depois": "<div class=\"dw-fact-l\">Malvinas</div><div class=\"dw-fact-v\">na lista de 4 de dezembro, duas áreas infectadas, com limpeza reforçada: Beaver Island e Fox Point, em Fitzroy</div><div class=\"dw-fact-l\">Em terra</div>"
+    },
+    {
+     "onde": "\"Onde o vírus já está\": três parágrafos novos antes do último",
+     "antes": "<p class=\"dw-p\">Os pesquisadores temem principalmente",
+     "depois": "<p class=\"dw-p\"><strong>Malvinas (Falkland).</strong> Na lista do governo local atualizada em 4 de dezembro de 2026, duas áreas continuavam declaradas infectadas, no nível 1, por causa de pinguins-gentoo: Beaver Island e Fox Point, em Fitzroy. O nível 1 pede limpeza reforçada, e a lista não fala em fechamento. A revisão estava marcada para 30 de dezembro. As restrições já tinham sido levantadas em <a href=\"/destinations/volunteer-point\" class=\"dw-link\">Volunteer Point</a> (2 de novembro), Sea Lion Island (1º de dezembro) e Bertha’s Beach (2 de dezembro). Também foram levantadas, em 1º de dezembro, as das colônias de Cape Dolphin, que estavam fechadas ao público. Um lugar pode fechar em cima da hora: confira a lista antes de sair.</p><p class=\"dw-p\"><strong>Geórgia do Sul.</strong> O governo trata o vírus como presente de forma permanente na ilha. Não achamos lista pública dos pontos fechados nesta temporada: pergunte ao operador do navio.</p><p class=\"dw-p\"><strong>Macquarie e Campbell.</strong> Em Macquarie, o H5 foi confirmado num elefante-marinho e numa gaivota (15 de outubro). Não conseguimos confirmar se os navios podem desembarcar lá neste verão: pergunte ao operador. Em Campbell, apareceu num único petrel-gigante, sem sintomas e sem mortes anormais na ilha (18 de dezembro).</p><p class=\"dw-p\">Os pesquisadores temem principalmente"
+    },
+    {
+     "onde": "\"As regras\": frase de abertura",
+     "antes": "<p class=\"dw-p\">A IAATO, associação dos operadores de turismo antártico, adotou protocolos obrigatórios para os navios de seus membros na temporada 2025-26, mantidos agora. Os principais pontos:</p>",
+     "depois": "<p class=\"dw-p\">As regras de 2026-27 vêm da IAATO, a associação dos operadores de turismo antártico, e dos governos das ilhas. Os principais pontos:</p>"
+    },
+    {
+     "onde": "\"As regras\": item das distâncias, com metros",
+     "antes": "<li class=\"ds-li\">Respeitar as distâncias mínimas dos animais e não se aproximar de animais doentes ou mortos.</li>",
+     "depois": "<li class=\"ds-li\">Distância: na Geórgia do Sul, pelo menos 5 metros de qualquer animal, vivo ou morto; o governo recomenda até 10 metros dos que parecem doentes. Nas Malvinas, o governo pede de 5 a 6 metros, e 10 metros onde há animais vulneráveis, suspeita ou caso confirmado. Na dúvida, fique a 10.</li>"
+    },
+    {
+     "onde": "\"As regras\": item do desembarque cancelado",
+     "antes": "<li class=\"ds-li\">Se houver sinais de gripe aviária num ponto, o desembarque é cancelado ou transferido.</li>",
+     "depois": "<li class=\"ds-li\">Na Geórgia do Sul, o desembarque é cancelado se não der para manter os 5 metros. Nas Malvinas, lugares podem fechar em cima da hora.</li>"
+    },
+    {
+     "onde": "fontes: data da conferência",
+     "antes": "Fatos conferidos em 6 de dezembro de 2026",
+     "depois": "Fatos conferidos em 25 de dezembro de 2026"
+    },
+    {
+     "onde": "fontes: IAATO 2025-26 sai, entram as novas",
+     "antes": "<p class=\"dw-small\"><a href=\"https://iaato.org/sites/default/files/2025-08/IAATO%202025-26%20Avian%20Influenza%20Protocols_Letterhead.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IAATO, protocolos de gripe aviária 2025-26</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://media.gadventures.com/media-server/dynamic/admin/flatpages/iaato_202627_avian_influenza_protocols_letterhead.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IAATO, protocolos de gripe aviária 2026-27 (cópia no site da G Adventures)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.fk/agriculture/avian-influenza/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo das Malvinas (Falkland): lista de casos e restrições, atualizada em 4/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.fk/agriculture/wp-content/uploads/sites/28/2026/11/2026-27-FIG-Avian-Influenza-Biosecurity-Guidance.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo das Malvinas (Falkland): guia de biossegurança 2026-27</a></p><p class=\"dw-small\"><a href=\"https://gov.gs/wp-content/uploads/2026/06/01_SOP_Visitors.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo da Geórgia do Sul: regras de biossegurança para visitantes, 2026-27</a></p><p class=\"dw-small\"><a href=\"https://gov.gs/wp-content/uploads/2026/06/07_SOP_unusual-amimal-mortality.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo da Geórgia do Sul: mortalidade anormal de animais e situação do H5N1</a></p><p class=\"dw-small\"><a href=\"https://www.premier.tas.gov.au/latest-news/2026/october/h5-bird-flu-detected-on-macquarie-island\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo da Tasmânia, 15/10/2026: o vírus na ilha Macquarie</a></p><p class=\"dw-small\"><a href=\"https://www.mpi.govt.nz/news/media-releases/bird-flu-detected-in-a-single-bird-on-new-zealand-subantarctic-island\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo da Nova Zelândia, 18/12/2026: o caso da ilha Campbell</a></p><p class=\"dw-small\"><a href=\"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OMS, 24/11/2026: risco do H5N1 para as pessoas</a></p>"
+    }
+   ]
+  },
+  {
+   "slug": "bird-flu-subantarctic-wildlife",
+   "id": "6b09896d46bc592a9d3549d2",
+   "lingua": "en",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "revisar-ate": "2027-01-24T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "onde": "abertura: data",
+     "antes": "Updated 6 December 2026",
+     "depois": "Updated 25 December 2026"
+    },
+    {
+     "onde": "abertura: até onde chegou",
+     "antes": "It now also affects the southern Indian Ocean islands.",
+     "depois": "It also affects the southern Indian Ocean islands. In October 2026 H5 was confirmed on Australia’s Macquarie Island, and in December H5N1 on New Zealand’s Campbell Island."
+    },
+    {
+     "onde": "abertura: risco para pessoas",
+     "antes": "The risk to people remains low, according to health authorities.",
+     "depois": "The risk to the general public is low, according to the World Health Organization (24 November 2026). Even so, do not touch sick or dead animals. If you get respiratory symptoms or conjunctivitis after contact with animals, see a doctor right away and say where you have been."
+    },
+    {
+     "onde": "quadro de fatos: linha nova Malvinas, antes de \"Em terra\"",
+     "antes": "<div class=\"dw-fact-l\">Ashore</div>",
+     "depois": "<div class=\"dw-fact-l\">Falklands</div><div class=\"dw-fact-v\">on the 4 December list, two infected areas with stricter cleaning rules: Beaver Island and Fox Point, Fitzroy</div><div class=\"dw-fact-l\">Ashore</div>"
+    },
+    {
+     "onde": "\"Onde o vírus já está\": três parágrafos novos antes do último",
+     "antes": "<p class=\"dw-p\">Researchers are most worried",
+     "depois": "<p class=\"dw-p\"><strong>Falkland Islands (Malvinas).</strong> On the local government’s list, updated on 4 December 2026, two areas were still declared infected, at level 1, because of gentoo penguins: Beaver Island and Fox Point, Fitzroy. Level 1 calls for stricter cleaning, and the list does not mention closure. The review was set for 30 December. Restrictions had already been lifted at <a href=\"/destinations/volunteer-point\" class=\"dw-link\">Volunteer Point</a> (2 November), Sea Lion Island (1 December) and Bertha’s Beach (2 December). They were also lifted, on 1 December, at the Cape Dolphin colonies, which had been closed to the public. A site can close at short notice: check the list before you set out.</p><p class=\"dw-p\"><strong>South Georgia.</strong> The government treats the virus as permanently present on the island. We found no public list of sites closed this season: ask your ship’s operator.</p><p class=\"dw-p\"><strong>Macquarie and Campbell.</strong> On Macquarie, H5 was confirmed in an elephant seal and a gull (15 October). We could not confirm whether ships may land there this summer: ask your operator. On Campbell, it was found in a single giant petrel, with no symptoms and no unusual deaths on the island (18 December).</p><p class=\"dw-p\">Researchers are most worried"
+    },
+    {
+     "onde": "\"As regras\": frase de abertura",
+     "antes": "<p class=\"dw-p\">IAATO, the association of Antarctic tour operators, adopted mandatory protocols for its members’ ships in the 2025–26 season, which remain in place. The main points:</p>",
+     "depois": "<p class=\"dw-p\">The 2026-27 rules come from IAATO, the association of Antarctic tour operators, and from the island governments. The main points:</p>"
+    },
+    {
+     "onde": "\"As regras\": item das distâncias, com metros",
+     "antes": "<li class=\"ds-li\">Keep minimum distances from animals and do not approach sick or dead ones.</li>",
+     "depois": "<li class=\"ds-li\">Distance: in South Georgia, at least 5 metres from any animal, alive or dead; the government recommends up to 10 metres from any that look sick. In the Falklands, the government asks for 5 to 6 metres, and 10 metres where there are vulnerable animals or suspected or confirmed cases. If in doubt, stay 10 metres away.</li>"
+    },
+    {
+     "onde": "\"As regras\": item do desembarque cancelado",
+     "antes": "<li class=\"ds-li\">If there are signs of bird flu at a site, the landing is cancelled or moved.</li>",
+     "depois": "<li class=\"ds-li\">In South Georgia, a landing is called off if the 5 metres cannot be kept. In the Falklands, sites may close at short notice.</li>"
+    },
+    {
+     "onde": "fontes: data da conferência",
+     "antes": "Facts checked on 6 December 2026",
+     "depois": "Facts checked on 25 December 2026"
+    },
+    {
+     "onde": "fontes: IAATO 2025-26 sai, entram as novas",
+     "antes": "<p class=\"dw-small\"><a href=\"https://iaato.org/sites/default/files/2025-08/IAATO%202025-26%20Avian%20Influenza%20Protocols_Letterhead.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IAATO, avian influenza protocols 2025–26</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://media.gadventures.com/media-server/dynamic/admin/flatpages/iaato_202627_avian_influenza_protocols_letterhead.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IAATO, avian influenza protocols 2026-27 (copy on the G Adventures website)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.fk/agriculture/avian-influenza/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Falkland Islands Government: list of cases and restrictions, updated 4 Dec 2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.fk/agriculture/wp-content/uploads/sites/28/2026/11/2026-27-FIG-Avian-Influenza-Biosecurity-Guidance.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Falkland Islands Government: 2026-27 biosecurity guidance</a></p><p class=\"dw-small\"><a href=\"https://gov.gs/wp-content/uploads/2026/06/01_SOP_Visitors.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of South Georgia: biosecurity rules for visitors, 2026-27</a></p><p class=\"dw-small\"><a href=\"https://gov.gs/wp-content/uploads/2026/06/07_SOP_unusual-amimal-mortality.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of South Georgia: unusual animal mortality and H5N1 status</a></p><p class=\"dw-small\"><a href=\"https://www.premier.tas.gov.au/latest-news/2026/october/h5-bird-flu-detected-on-macquarie-island\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Tasmanian Government, 15 Oct 2026: the virus on Macquarie Island</a></p><p class=\"dw-small\"><a href=\"https://www.mpi.govt.nz/news/media-releases/bird-flu-detected-in-a-single-bird-on-new-zealand-subantarctic-island\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">New Zealand Government, 18 Dec 2026: the Campbell Island case</a></p><p class=\"dw-small\"><a href=\"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">WHO, 24 Nov 2026: H5N1 risk to people</a></p>"
+    }
+   ]
+  },
+  {
+   "slug": "bird-flu-subantarctic-wildlife",
+   "id": "6b09896d46bc592a9d3549d2",
+   "lingua": "es",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "revisar-ate": "2027-01-24T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "onde": "abertura: data",
+     "antes": "Actualizado el 6 de diciembre de 2026",
+     "depois": "Actualizado el 25 de diciembre de 2026"
+    },
+    {
+     "onde": "abertura: até onde chegou",
+     "antes": "Ahora afecta también a las islas del sur del océano Índico.",
+     "depois": "Afecta también a las islas del sur del océano Índico. En octubre de 2026 se confirmó el H5 en la isla Macquarie, de Australia, y en diciembre el H5N1 en la isla Campbell, de Nueva Zelanda."
+    },
+    {
+     "onde": "abertura: risco para pessoas",
+     "antes": "El riesgo para las personas sigue siendo bajo, según las autoridades sanitarias.",
+     "depois": "El riesgo para la población general es bajo, según la Organización Mundial de la Salud (24 de noviembre de 2026). Aun así, no toques animales enfermos o muertos. Si tienes síntomas respiratorios o conjuntivitis después del contacto con animales, consulta a un médico de inmediato y di dónde estuviste."
+    },
+    {
+     "onde": "quadro de fatos: linha nova Malvinas, antes de \"Em terra\"",
+     "antes": "<div class=\"dw-fact-l\">En tierra</div>",
+     "depois": "<div class=\"dw-fact-l\">Malvinas</div><div class=\"dw-fact-v\">en la lista del 4 de diciembre, dos zonas infectadas, con limpieza reforzada: Beaver Island y Fox Point, en Fitzroy</div><div class=\"dw-fact-l\">En tierra</div>"
+    },
+    {
+     "onde": "\"Onde o vírus já está\": três parágrafos novos antes do último",
+     "antes": "<p class=\"dw-p\">Los investigadores temen sobre todo",
+     "depois": "<p class=\"dw-p\"><strong>Malvinas (Falkland).</strong> En la lista del gobierno local actualizada el 4 de diciembre de 2026, dos zonas seguían declaradas infectadas, en el nivel 1, a causa de pingüinos papúa: Beaver Island y Fox Point, en Fitzroy. El nivel 1 pide una limpieza reforzada, y la lista no habla de cierre. La revisión estaba prevista para el 30 de diciembre. Las restricciones ya se habían levantado en <a href=\"/destinations/volunteer-point\" class=\"dw-link\">Volunteer Point</a> (2 de noviembre), Sea Lion Island (1 de diciembre) y Bertha’s Beach (2 de diciembre). También se levantaron, el 1 de diciembre, las de las colonias de Cape Dolphin, que estaban cerradas al público. Un sitio puede cerrar a última hora: consulta la lista antes de salir.</p><p class=\"dw-p\"><strong>Georgia del Sur.</strong> El gobierno considera que el virus está presente de forma permanente en la isla. No encontramos una lista pública de los sitios cerrados esta temporada: pregunta al operador del barco.</p><p class=\"dw-p\"><strong>Macquarie y Campbell.</strong> En Macquarie, el H5 se confirmó en un elefante marino y una gaviota (15 de octubre). No pudimos confirmar si los barcos pueden desembarcar allí este verano: pregunta al operador. En Campbell apareció en un solo petrel gigante, sin síntomas y sin muertes anormales en la isla (18 de diciembre).</p><p class=\"dw-p\">Los investigadores temen sobre todo"
+    },
+    {
+     "onde": "\"As regras\": frase de abertura",
+     "antes": "<p class=\"dw-p\">La IAATO, asociación de operadores de turismo antártico, adoptó protocolos obligatorios para los barcos de sus miembros en la temporada 2025-26, que siguen vigentes. Los puntos principales:</p>",
+     "depois": "<p class=\"dw-p\">Las reglas de 2026-27 vienen de la IAATO, la asociación de operadores de turismo antártico, y de los gobiernos de las islas. Los puntos principales:</p>"
+    },
+    {
+     "onde": "\"As regras\": item das distâncias, com metros",
+     "antes": "<li class=\"ds-li\">Respetar las distancias mínimas de los animales y no acercarse a animales enfermos o muertos.</li>",
+     "depois": "<li class=\"ds-li\">Distancia: en Georgia del Sur, al menos 5 metros de cualquier animal, vivo o muerto; el gobierno recomienda hasta 10 metros de los que parezcan enfermos. En las Malvinas, el gobierno pide de 5 a 6 metros, y 10 metros donde hay animales vulnerables, sospecha o casos confirmados. En caso de duda, quédate a 10.</li>"
+    },
+    {
+     "onde": "\"As regras\": item do desembarque cancelado",
+     "antes": "<li class=\"ds-li\">Si hay señales de gripe aviar en un sitio, el desembarco se cancela o se traslada.</li>",
+     "depois": "<li class=\"ds-li\">En Georgia del Sur, el desembarco se cancela si no se pueden mantener los 5 metros. En las Malvinas, algunos sitios pueden cerrar a última hora.</li>"
+    },
+    {
+     "onde": "fontes: data da conferência",
+     "antes": "Datos revisados el 6 de diciembre de 2026",
+     "depois": "Datos revisados el 25 de diciembre de 2026"
+    },
+    {
+     "onde": "fontes: IAATO 2025-26 sai, entram as novas",
+     "antes": "<p class=\"dw-small\"><a href=\"https://iaato.org/sites/default/files/2025-08/IAATO%202025-26%20Avian%20Influenza%20Protocols_Letterhead.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IAATO, protocolos de gripe aviar 2025-26</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://media.gadventures.com/media-server/dynamic/admin/flatpages/iaato_202627_avian_influenza_protocols_letterhead.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IAATO, protocolos de gripe aviar 2026-27 (copia en el sitio de G Adventures)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.fk/agriculture/avian-influenza/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de las Malvinas (Falkland): lista de casos y restricciones, actualizada el 4/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.fk/agriculture/wp-content/uploads/sites/28/2026/11/2026-27-FIG-Avian-Influenza-Biosecurity-Guidance.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de las Malvinas (Falkland): guía de bioseguridad 2026-27</a></p><p class=\"dw-small\"><a href=\"https://gov.gs/wp-content/uploads/2026/06/01_SOP_Visitors.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Georgia del Sur: reglas de bioseguridad para visitantes, 2026-27</a></p><p class=\"dw-small\"><a href=\"https://gov.gs/wp-content/uploads/2026/06/07_SOP_unusual-amimal-mortality.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Georgia del Sur: mortalidad anormal de animales y situación del H5N1</a></p><p class=\"dw-small\"><a href=\"https://www.premier.tas.gov.au/latest-news/2026/october/h5-bird-flu-detected-on-macquarie-island\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Tasmania, 15/10/2026: el virus en la isla Macquarie</a></p><p class=\"dw-small\"><a href=\"https://www.mpi.govt.nz/news/media-releases/bird-flu-detected-in-a-single-bird-on-new-zealand-subantarctic-island\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Nueva Zelanda, 18/12/2026: el caso de la isla Campbell</a></p><p class=\"dw-small\"><a href=\"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OMS, 24/11/2026: riesgo del H5N1 para las personas</a></p>"
+    }
+   ]
+  },
+  {
+   "slug": "bird-flu-subantarctic-wildlife",
+   "id": "6b09896d46bc592a9d3549d2",
+   "lingua": "fr",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "revisar-ate": "2027-01-24T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "onde": "abertura: data",
+     "antes": "Mis à jour le 6 décembre 2026",
+     "depois": "Mis à jour le 25 décembre 2026"
+    },
+    {
+     "onde": "abertura: até onde chegou",
+     "antes": "Il touche désormais aussi les îles du sud de l’océan Indien.",
+     "depois": "Il touche aussi les îles du sud de l’océan Indien. En octobre 2026, le H5 a été confirmé sur l’île Macquarie, en Australie, et en décembre le H5N1 sur l’île Campbell, en Nouvelle-Zélande."
+    },
+    {
+     "onde": "abertura: risco para pessoas",
+     "antes": "Le risque pour l’homme reste faible, selon les autorités sanitaires.",
+     "depois": "Le risque pour le grand public est faible, selon l’Organisation mondiale de la Santé (24 novembre 2026). Ne touchez pas pour autant les animaux malades ou morts. En cas de symptômes respiratoires ou de conjonctivite après un contact avec des animaux, consultez vite un médecin et dites-lui où vous étiez."
+    },
+    {
+     "onde": "quadro de fatos: linha nova Malvinas, antes de \"Em terra\"",
+     "antes": "<div class=\"dw-fact-l\">À terre</div>",
+     "depois": "<div class=\"dw-fact-l\">Malouines</div><div class=\"dw-fact-v\">sur la liste du 4 décembre, deux zones infectées, avec un nettoyage renforcé : Beaver Island et Fox Point, à Fitzroy</div><div class=\"dw-fact-l\">À terre</div>"
+    },
+    {
+     "onde": "\"Onde o vírus já está\": três parágrafos novos antes do último",
+     "antes": "<p class=\"dw-p\">Les chercheurs s’inquiètent surtout",
+     "depois": "<p class=\"dw-p\"><strong>Malouines (Falkland).</strong> Sur la liste du gouvernement local mise à jour le 4 décembre 2026, deux zones restaient déclarées infectées, au niveau 1, à cause de manchots papous : Beaver Island et Fox Point, à Fitzroy. Le niveau 1 demande un nettoyage renforcé, et la liste ne parle pas de fermeture. Le réexamen était fixé au 30 décembre. Les restrictions avaient déjà été levées à <a href=\"/fr/destinations/volunteer-point\" class=\"dw-link\">Volunteer Point</a> (2 novembre), à Sea Lion Island (1er décembre) et à Bertha’s Beach (2 décembre). Elles ont aussi été levées, le 1er décembre, pour les colonies de Cape Dolphin, qui étaient fermées au public. Un site peut fermer au dernier moment : consultez la liste avant de partir.</p><p class=\"dw-p\"><strong>Géorgie du Sud.</strong> Le gouvernement considère que le virus est présent en permanence sur l’île. Nous n’avons pas trouvé de liste publique des sites fermés cette saison : demandez à l’opérateur du navire.</p><p class=\"dw-p\"><strong>Macquarie et Campbell.</strong> À Macquarie, le H5 a été confirmé chez un éléphant de mer et un goéland (15 octobre). Nous n’avons pas pu confirmer si les navires peuvent y débarquer cet été : demandez à l’opérateur. À Campbell, il a été trouvé chez un seul pétrel géant, sans symptômes et sans mortalité anormale sur l’île (18 décembre).</p><p class=\"dw-p\">Les chercheurs s’inquiètent surtout"
+    },
+    {
+     "onde": "\"As regras\": frase de abertura",
+     "antes": "<p class=\"dw-p\">L’IAATO, l’association des voyagistes de l’Antarctique, a adopté des protocoles obligatoires pour les navires de ses membres lors de la saison 2025-26, reconduits aujourd’hui. Les points principaux :</p>",
+     "depois": "<p class=\"dw-p\">Les règles de 2026-27 viennent de l’IAATO, l’association des voyagistes de l’Antarctique, et des gouvernements des îles. Les points principaux :</p>"
+    },
+    {
+     "onde": "\"As regras\": item das distâncias, com metros",
+     "antes": "<li class=\"ds-li\">Respecter les distances minimales avec les animaux et ne pas s’approcher des animaux malades ou morts.</li>",
+     "depois": "<li class=\"ds-li\">Distance : en Géorgie du Sud, au moins 5 mètres de tout animal, vivant ou mort ; le gouvernement recommande jusqu’à 10 mètres de ceux qui semblent malades. Aux Malouines, le gouvernement demande 5 à 6 mètres, et 10 mètres là où il y a des animaux vulnérables, une suspicion ou un cas confirmé. En cas de doute, restez à 10 mètres.</li>"
+    },
+    {
+     "onde": "\"As regras\": item do desembarque cancelado",
+     "antes": "<li class=\"ds-li\">En cas de signes de grippe aviaire sur un site, le débarquement est annulé ou déplacé.</li>",
+     "depois": "<li class=\"ds-li\">En Géorgie du Sud, le débarquement est annulé si les 5 mètres ne peuvent pas être respectés. Aux Malouines, des sites peuvent fermer au dernier moment.</li>"
+    },
+    {
+     "onde": "fontes: data da conferência",
+     "antes": "Faits vérifiés le 6 décembre 2026",
+     "depois": "Faits vérifiés le 25 décembre 2026"
+    },
+    {
+     "onde": "fontes: IAATO 2025-26 sai, entram as novas",
+     "antes": "<p class=\"dw-small\"><a href=\"https://iaato.org/sites/default/files/2025-08/IAATO%202025-26%20Avian%20Influenza%20Protocols_Letterhead.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IAATO, protocoles grippe aviaire 2025-26</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://media.gadventures.com/media-server/dynamic/admin/flatpages/iaato_202627_avian_influenza_protocols_letterhead.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">IAATO, protocoles grippe aviaire 2026-27 (copie sur le site de G Adventures)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.fk/agriculture/avian-influenza/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement des Malouines (Falkland) : liste des cas et restrictions, mise à jour le 4/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.fk/agriculture/wp-content/uploads/sites/28/2026/11/2026-27-FIG-Avian-Influenza-Biosecurity-Guidance.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement des Malouines (Falkland) : guide de biosécurité 2026-27</a></p><p class=\"dw-small\"><a href=\"https://gov.gs/wp-content/uploads/2026/06/01_SOP_Visitors.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement de Géorgie du Sud : règles de biosécurité pour les visiteurs, 2026-27</a></p><p class=\"dw-small\"><a href=\"https://gov.gs/wp-content/uploads/2026/06/07_SOP_unusual-amimal-mortality.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement de Géorgie du Sud : mortalité animale anormale et situation du H5N1</a></p><p class=\"dw-small\"><a href=\"https://www.premier.tas.gov.au/latest-news/2026/october/h5-bird-flu-detected-on-macquarie-island\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement de Tasmanie, 15/10/2026 : le virus sur l’île Macquarie</a></p><p class=\"dw-small\"><a href=\"https://www.mpi.govt.nz/news/media-releases/bird-flu-detected-in-a-single-bird-on-new-zealand-subantarctic-island\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement de Nouvelle-Zélande, 18/12/2026 : le cas de l’île Campbell</a></p><p class=\"dw-small\"><a href=\"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OMS, 24/11/2026 : risque du H5N1 pour l’homme</a></p>"
+    }
+   ]
+  }
+ ],
+ "volunteer-point": [
+  {
+   "slug": "volunteer-point",
+   "id": "6b26b05f133446bab7c3ffa5",
+   "lingua": "pt",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "onde": "Segurança, item 1 (permissão): acrescenta os dias de visita",
+     "antes": "<li class=\"ds-li\">Peça permissão antes de ir: o acesso a Volunteer Point depende sempre da autorização do dono da terra. Não siga viagem sem ela.</li>",
+     "depois": "<li class=\"ds-li\">Peça permissão antes de ir: o acesso a Volunteer Point depende sempre da autorização do dono da terra. Não siga viagem sem ela. O telefone, segundo o turismo oficial, é +500 32000. Atenção: fecha às terças e quartas, menos para navios de cruzeiro.</li>"
+    },
+    {
+     "onde": "Segurança, item 3 (distância): refeito, e três itens novos logo depois",
+     "antes": "<li class=\"ds-li\">Mantenha distância dos pinguins e nunca fique entre eles e o mar. Ande devagar e não toque nas aves.</li>",
+     "depois": "<li class=\"ds-li\">Fique a pelo menos 6 metros dos pinguins e de qualquer outro animal, e a 10 metros se algum parecer doente ou estiver morto. Nunca fique entre eles e o mar. Ande devagar e não toque nas aves.</li><li class=\"ds-li\">Gripe aviária: em outubro de 2026 o vírus foi confirmado aqui, num gavião morto. A restrição foi levantada em 2 de novembro, e a lista do governo de 4 de dezembro não traz outra em vigor em Volunteer Point. Até 25 de dezembro não achamos lista mais nova. Um lugar pode fechar em cima da hora: a colônia vizinha de Volunteer Lagoon teve o acesso restrito em novembro de 2025. A situação das outras áreas está no <a href=\"/radar/bird-flu-subantarctic-wildlife\" class=\"dw-link\">Radar WAS</a>. Na véspera, confira em gov.fk/agriculture/avian-influenza e com o seu guia.</li><li class=\"ds-li\">Limpe as botas antes de ir, ao chegar e ao sair: escove até tirar terra e fezes, passe o desinfetante que o guia indicar e deixe secar. Não ponha a mochila no chão e não se sente nem se deite perto dos animais.</li><li class=\"ds-li\">Não toque em animal doente ou morto, nem para ajudar. Anote o lugar e avise o serviço veterinário: 27366, ou 55366 fora do horário (de telefone estrangeiro, com +500 na frente). O risco para as pessoas é baixo, segundo a OMS (24 de novembro de 2026). Se tiver sintomas respiratórios ou conjuntivite depois de contato com animais, procure um médico logo e conte onde esteve.</li>"
+    },
+    {
+     "onde": "Fontes e créditos: data",
+     "antes": "Informações práticas conferidas em 19 de dezembro de 2026.",
+     "depois": "Informações práticas conferidas em 19 de dezembro de 2026. Gripe aviária e dias de visita: 25 de dezembro de 2026."
+    },
+    {
+     "onde": "Fontes e créditos: três fontes, antes da linha das minas",
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/government/news/falklands-finally-landmine-free",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.falklandislands.com/stay/volunteer-point-p675221\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo oficial: Volunteer Point, dias de visita e temporada (consulta em 25/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.fk/agriculture/avian-influenza/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo das Malvinas (Falkland): lista de casos e restrições, atualizada em 4/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.fk/agriculture/wp-content/uploads/sites/28/2026/11/2026-27-FIG-Avian-Influenza-Biosecurity-Guidance.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo das Malvinas (Falkland): guia de biossegurança 2026-27</a></p><p class=\"dw-small\"><a href=\"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OMS, 24/11/2026: risco do H5N1 para as pessoas</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/government/news/falklands-finally-landmine-free"
+    },
+    {
+     "onde": "Quando ir: começo da temporada",
+     "antes": "mas a temporada de visitas vai de outubro a março, no verão austral.",
+     "depois": "mas a temporada oficial de visitas começa em 1º de novembro e vai até março ou abril."
+    },
+    {
+     "onde": "Quando ir: dias, horas e fim da temporada",
+     "antes": "<p class=\"dw-p\">No inverno, de maio a agosto,",
+     "depois": "<p class=\"dw-p\"><strong>Fecha às terças e quartas.</strong> Na temporada 2026-27, segundo o turismo oficial, as visitas são às segundas e de quinta a domingo, das 10h às 15h. O fechamento não vale para navios de cruzeiro. As páginas oficiais dão duas datas para o fim da temporada, 31 de março e 30 de abril de 2027: confirme ao pedir a permissão.</p><p class=\"dw-p\">No inverno, de maio a agosto,"
+    }
+   ]
+  },
+  {
+   "slug": "volunteer-point",
+   "id": "6b26b05f133446bab7c3ffa5",
+   "lingua": "en",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "onde": "Segurança, item 1 (permissão): acrescenta os dias de visita",
+     "antes": "<li class=\"ds-li\">Ask permission before going: access to Volunteer Point always depends on the landowner’s authorisation. Do not continue without it.</li>",
+     "depois": "<li class=\"ds-li\">Ask permission before going: access to Volunteer Point always depends on the landowner’s authorisation. Do not continue without it. The phone number, according to the official tourism site, is +500 32000. Note: it is closed on Tuesdays and Wednesdays, except for cruise ships.</li>"
+    },
+    {
+     "onde": "Segurança, item 3 (distância): refeito, e três itens novos logo depois",
+     "antes": "<li class=\"ds-li\">Keep your distance from the penguins and never stand between them and the sea. Walk slowly and do not touch the birds.</li>",
+     "depois": "<li class=\"ds-li\">Stay at least 6 metres from the penguins and any other animal, and 10 metres if one looks sick or is dead. Never stand between them and the sea. Walk slowly and do not touch the birds.</li><li class=\"ds-li\">Bird flu: in October 2026 the virus was confirmed here, in a dead hawk. The restriction was lifted on 2 November, and the government’s 4 December list shows no other in force at Volunteer Point. As of 25 December we had found no newer list. A site can close at short notice: access to the nearby Volunteer Lagoon colony was restricted in November 2025. For the other areas, see the <a href=\"/en/radar/bird-flu-subantarctic-wildlife\" class=\"dw-link\">WAS Radar</a>. The day before, check gov.fk/agriculture/avian-influenza and ask your guide.</li><li class=\"ds-li\">Clean your boots before you go, on arrival and when you leave: scrub off all soil and droppings, apply the disinfectant your guide recommends and let them dry. Do not put your bag on the ground, and do not sit or lie down near the animals.</li><li class=\"ds-li\">Do not touch a sick or dead animal, even to help. Note the spot and tell the Veterinary Service: 27366, or 55366 out of hours (from a foreign phone, add +500 first). The risk to people is low, according to the WHO (24 November 2026). If you get respiratory symptoms or conjunctivitis after contact with animals, see a doctor right away and say where you have been.</li>"
+    },
+    {
+     "onde": "Fontes e créditos: data",
+     "antes": "Practical information checked on 19 December 2026.",
+     "depois": "Practical information checked on 19 December 2026. Bird flu and visiting days: 25 December 2026."
+    },
+    {
+     "onde": "Fontes e créditos: três fontes, antes da linha das minas",
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/government/news/falklands-finally-landmine-free",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.falklandislands.com/stay/volunteer-point-p675221\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Official tourism site: Volunteer Point, visiting days and season (checked 25 Dec 2026)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.fk/agriculture/avian-influenza/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Falkland Islands Government: list of cases and restrictions, updated 4 Dec 2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.fk/agriculture/wp-content/uploads/sites/28/2026/11/2026-27-FIG-Avian-Influenza-Biosecurity-Guidance.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Falkland Islands Government: 2026-27 biosecurity guidance</a></p><p class=\"dw-small\"><a href=\"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">WHO, 24 Nov 2026: H5N1 risk to people</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/government/news/falklands-finally-landmine-free"
+    },
+    {
+     "onde": "Quando ir: começo da temporada",
+     "antes": "but the visiting season runs from October to March, in the austral summer.",
+     "depois": "but the official visiting season starts on 1 November and runs until March or April."
+    },
+    {
+     "onde": "Quando ir: dias, horas e fim da temporada",
+     "antes": "<p class=\"dw-p\">In winter, from May to August,",
+     "depois": "<p class=\"dw-p\"><strong>Closed on Tuesdays and Wednesdays.</strong> In the 2026-27 season, according to the official tourism site, visits are on Mondays and from Thursday to Sunday, 10 am to 3 pm. The closure does not apply to cruise ships. The official pages give two dates for the end of the season, 31 March and 30 April 2027: confirm when you ask for permission.</p><p class=\"dw-p\">In winter, from May to August,"
+    }
+   ]
+  },
+  {
+   "slug": "volunteer-point",
+   "id": "6b26b05f133446bab7c3ffa5",
+   "lingua": "es",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "onde": "Segurança, item 1 (permissão): acrescenta os dias de visita",
+     "antes": "<li class=\"ds-li\">Pida permiso antes de ir: el acceso a Volunteer Point depende siempre de la autorización del dueño de la tierra. No siga sin ella.</li>",
+     "depois": "<li class=\"ds-li\">Pida permiso antes de ir: el acceso a Volunteer Point depende siempre de la autorización del dueño de la tierra. No siga sin ella. El teléfono, según el turismo oficial, es +500 32000. Atención: cierra martes y miércoles, salvo para los cruceros.</li>"
+    },
+    {
+     "onde": "Segurança, item 3 (distância): refeito, e três itens novos logo depois",
+     "antes": "<li class=\"ds-li\">Mantenga distancia de los pingüinos y nunca se ponga entre ellos y el mar. Camine despacio y no toque las aves.</li>",
+     "depois": "<li class=\"ds-li\">Quédese a 6 metros como mínimo de los pingüinos y de cualquier otro animal, y a 10 metros si alguno parece enfermo o está muerto. Nunca se ponga entre ellos y el mar. Camine despacio y no toque las aves.</li><li class=\"ds-li\">Gripe aviar: en octubre de 2026 el virus se confirmó aquí, en un aguilucho muerto. La restricción se levantó el 2 de noviembre, y la lista del gobierno del 4 de diciembre no muestra otra vigente en Volunteer Point. Hasta el 25 de diciembre no encontramos una lista más nueva. Un sitio puede cerrar a última hora: la colonia vecina de Volunteer Lagoon tuvo el acceso restringido en noviembre de 2025. La situación de las otras zonas está en el <a href=\"/es/radar/bird-flu-subantarctic-wildlife\" class=\"dw-link\">Radar WAS</a>. La víspera, consulte gov.fk/agriculture/avian-influenza y pregunte a su guía.</li><li class=\"ds-li\">Limpie las botas antes de ir, al llegar y al salir: cepíllelas hasta quitar la tierra y las heces, aplique el desinfectante que indique el guía y déjelas secar. No ponga la mochila en el suelo y no se siente ni se acueste cerca de los animales.</li><li class=\"ds-li\">No toque ningún animal enfermo o muerto, ni siquiera para ayudarlo. Anote el lugar y avise al servicio veterinario: 27366, o 55366 fuera de horario (desde un teléfono extranjero, con +500 delante). El riesgo para las personas es bajo, según la OMS (24 de noviembre de 2026). Si tiene síntomas respiratorios o conjuntivitis después del contacto con animales, consulte a un médico de inmediato y diga dónde estuvo.</li>"
+    },
+    {
+     "onde": "Fontes e créditos: data",
+     "antes": "Información práctica verificada el 19 de diciembre de 2026.",
+     "depois": "Información práctica verificada el 19 de diciembre de 2026. Gripe aviar y días de visita: 25 de diciembre de 2026."
+    },
+    {
+     "onde": "Fontes e créditos: três fontes, antes da linha das minas",
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/government/news/falklands-finally-landmine-free",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.falklandislands.com/stay/volunteer-point-p675221\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo oficial: Volunteer Point, días de visita y temporada (consulta del 25/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.fk/agriculture/avian-influenza/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de las Malvinas (Falkland): lista de casos y restricciones, actualizada el 4/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.fk/agriculture/wp-content/uploads/sites/28/2026/11/2026-27-FIG-Avian-Influenza-Biosecurity-Guidance.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de las Malvinas (Falkland): guía de bioseguridad 2026-27</a></p><p class=\"dw-small\"><a href=\"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OMS, 24/11/2026: riesgo del H5N1 para las personas</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/government/news/falklands-finally-landmine-free"
+    },
+    {
+     "onde": "Quando ir: começo da temporada",
+     "antes": "pero la temporada de visitas va de octubre a marzo, en el verano austral.",
+     "depois": "pero la temporada oficial de visitas empieza el 1 de noviembre y va hasta marzo o abril."
+    },
+    {
+     "onde": "Quando ir: dias, horas e fim da temporada",
+     "antes": "<p class=\"dw-p\">En invierno, de mayo a agosto,",
+     "depois": "<p class=\"dw-p\"><strong>Cierra martes y miércoles.</strong> En la temporada 2026-27, según el turismo oficial, las visitas son los lunes y de jueves a domingo, de 10 a 15 h. El cierre no se aplica a los cruceros. Las páginas oficiales dan dos fechas para el fin de la temporada, 31 de marzo y 30 de abril de 2027: confírmela al pedir el permiso.</p><p class=\"dw-p\">En invierno, de mayo a agosto,"
+    }
+   ]
+  },
+  {
+   "slug": "volunteer-point",
+   "id": "6b26b05f133446bab7c3ffa5",
+   "lingua": "fr",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "onde": "Segurança, item 1 (permissão): acrescenta os dias de visita",
+     "antes": "<li class=\"ds-li\">Demandez l’autorisation avant d’y aller : l’accès à Volunteer Point dépend toujours de l’accord du propriétaire. Ne continuez pas sans elle.</li>",
+     "depois": "<li class=\"ds-li\">Demandez l’autorisation avant d’y aller : l’accès à Volunteer Point dépend toujours de l’accord du propriétaire. Ne continuez pas sans elle. Le téléphone, selon l’office du tourisme, est le +500 32000. Attention : le site est fermé le mardi et le mercredi, sauf pour les navires de croisière.</li>"
+    },
+    {
+     "onde": "Segurança, item 3 (distância): refeito, e três itens novos logo depois",
+     "antes": "<li class=\"ds-li\">Gardez vos distances avec les manchots et ne vous placez jamais entre eux et la mer. Marchez lentement et ne touchez pas les oiseaux.</li>",
+     "depois": "<li class=\"ds-li\">Restez à 6 mètres au moins des manchots et de tout autre animal, et à 10 mètres si l’un d’eux semble malade ou est mort. Ne vous placez jamais entre eux et la mer. Marchez lentement et ne touchez pas les oiseaux.</li><li class=\"ds-li\">Grippe aviaire : en octobre 2026, le virus a été confirmé ici, chez une buse morte. La restriction a été levée le 2 novembre, et la liste du gouvernement du 4 décembre n’en indique aucune autre en vigueur à Volunteer Point. Au 25 décembre, nous n’avions pas trouvé de liste plus récente. Un site peut fermer au dernier moment : l’accès à la colonie voisine de Volunteer Lagoon a été restreint en novembre 2025. Pour les autres zones, voyez le <a href=\"/fr/radar/bird-flu-subantarctic-wildlife\" class=\"dw-link\">Radar WAS</a>. La veille, consultez gov.fk/agriculture/avian-influenza et interrogez votre guide.</li><li class=\"ds-li\">Nettoyez vos bottes avant de partir, à l’arrivée et au départ : brossez-les jusqu’à enlever toute terre et toute fiente, appliquez le désinfectant indiqué par le guide et laissez sécher. Ne posez pas votre sac au sol, et ne vous asseyez pas et ne vous allongez pas près des animaux.</li><li class=\"ds-li\">Ne touchez aucun animal malade ou mort, même pour l’aider. Notez l’endroit et prévenez le service vétérinaire : 27366, ou 55366 en dehors des heures d’ouverture (depuis un téléphone étranger, avec +500 devant). Le risque pour l’homme est faible, selon l’OMS (24 novembre 2026). En cas de symptômes respiratoires ou de conjonctivite après un contact avec des animaux, consultez vite un médecin et dites-lui où vous étiez.</li>"
+    },
+    {
+     "onde": "Fontes e créditos: data",
+     "antes": "Informations pratiques vérifiées le 19 décembre 2026.",
+     "depois": "Informations pratiques vérifiées le 19 décembre 2026. Grippe aviaire et jours de visite : 25 décembre 2026."
+    },
+    {
+     "onde": "Fontes e créditos: três fontes, antes da linha das minas",
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.gov.uk/government/news/falklands-finally-landmine-free",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.falklandislands.com/stay/volunteer-point-p675221\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Office du tourisme : Volunteer Point, jours de visite et saison (consulté le 25/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.fk/agriculture/avian-influenza/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement des Malouines (Falkland) : liste des cas et restrictions, mise à jour le 4/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.fk/agriculture/wp-content/uploads/sites/28/2026/11/2026-27-FIG-Avian-Influenza-Biosecurity-Guidance.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement des Malouines (Falkland) : guide de biosécurité 2026-27</a></p><p class=\"dw-small\"><a href=\"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OMS, 24/11/2026 : risque du H5N1 pour l’homme</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/government/news/falklands-finally-landmine-free"
+    },
+    {
+     "onde": "Quando ir: começo da temporada",
+     "antes": "mais la saison des visites va d’octobre à mars, pendant l’été austral.",
+     "depois": "mais la saison officielle des visites commence le 1er novembre et dure jusqu’en mars ou avril."
+    },
+    {
+     "onde": "Quando ir: dias, horas e fim da temporada",
+     "antes": "<p class=\"dw-p\">En hiver, de mai à août,",
+     "depois": "<p class=\"dw-p\"><strong>Fermé le mardi et le mercredi.</strong> Pour la saison 2026-27, selon l’office du tourisme, les visites ont lieu le lundi et du jeudi au dimanche, de 10 h à 15 h. La fermeture ne concerne pas les navires de croisière. Les pages officielles donnent deux dates de fin de saison, le 31 mars et le 30 avril 2027 : vérifiez en demandant l’autorisation.</p><p class=\"dw-p\">En hiver, de mai à août,"
+    }
+   ]
+  }
+ ],
+ "grytviken": [
+  {
+   "slug": "grytviken",
+   "id": "6b26b2a26db181f2333433e2",
+   "lingua": "pt",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "onde": "Segurança: item novo depois da biossegurança (item 2)",
+     "antes": "<li class=\"ds-li\">Passe pela checagem de biossegurança antes de descer: limpe botas, roupas e mochilas para não levar sementes nem bichos para a ilha.</li>",
+     "depois": "<li class=\"ds-li\">Passe pela checagem de biossegurança antes de descer: limpe botas, roupas e mochilas para não levar sementes nem bichos para a ilha.</li><li class=\"ds-li\">Gripe aviária: o governo considera o vírus H5N1 presente de forma permanente na ilha. Fique a pelo menos 5 metros de qualquer animal, vivo ou morto, e a 10 metros se parecer doente. Se não der para manter os 5 metros, o desembarque é cancelado. Não toque em animal morto, não se sente, não se ajoelhe e não se deite no chão. As botas são escovadas e desinfetadas antes de descer e na volta ao navio. Não achamos lista pública de pontos fechados nesta temporada (25 de dezembro de 2026): pergunte ao operador. Se tiver sintomas respiratórios ou conjuntivite depois de contato com animais, procure logo o médico do navio.</li>"
+    },
+    {
+     "onde": "Fontes e créditos: duas fontes",
+     "antes": "<p class=\"dw-small\"><a href=\"https://gov.gs/documents_visitors/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do território: documentos para visitantes (licenças)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://gov.gs/documents_visitors/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do território: documentos para visitantes (licenças)</a></p><p class=\"dw-small\"><a href=\"https://gov.gs/wp-content/uploads/2026/06/01_SOP_Visitors.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo da Geórgia do Sul: regras de biossegurança para visitantes, 2026-27</a></p><p class=\"dw-small\"><a href=\"https://gov.gs/wp-content/uploads/2026/06/07_SOP_unusual-amimal-mortality.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo da Geórgia do Sul: mortalidade anormal de animais e situação do H5N1</a></p><p class=\"dw-small\"><a href=\"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OMS, 24/11/2026: risco do H5N1 para as pessoas</a></p>"
+    }
+   ]
+  },
+  {
+   "slug": "grytviken",
+   "id": "6b26b2a26db181f2333433e2",
+   "lingua": "en",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "onde": "Segurança: item novo depois da biossegurança (item 2)",
+     "antes": "<li class=\"ds-li\">Go through the biosecurity check before landing: clean boots, clothes and bags so as not to bring seeds or creatures to the island.</li>",
+     "depois": "<li class=\"ds-li\">Go through the biosecurity check before landing: clean boots, clothes and bags so as not to bring seeds or creatures to the island.</li><li class=\"ds-li\">Bird flu: the government considers the H5N1 virus permanently present on the island. Stay at least 5 metres from any animal, alive or dead, and 10 metres if it looks sick. If the 5 metres cannot be kept, the landing is called off. Do not touch dead animals, and do not sit, kneel or lie on the ground. Boots are scrubbed and disinfected before going ashore and on return to the ship. We found no public list of sites closed this season (25 December 2026): ask your operator. If you get respiratory symptoms or conjunctivitis after contact with animals, see the ship’s doctor right away.</li>"
+    },
+    {
+     "onde": "Fontes e créditos: duas fontes",
+     "antes": "<p class=\"dw-small\"><a href=\"https://gov.gs/documents_visitors/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Territory government: visitor documents (permits)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://gov.gs/documents_visitors/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Territory government: visitor documents (permits)</a></p><p class=\"dw-small\"><a href=\"https://gov.gs/wp-content/uploads/2026/06/01_SOP_Visitors.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of South Georgia: biosecurity rules for visitors, 2026-27</a></p><p class=\"dw-small\"><a href=\"https://gov.gs/wp-content/uploads/2026/06/07_SOP_unusual-amimal-mortality.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of South Georgia: unusual animal mortality and H5N1 status</a></p><p class=\"dw-small\"><a href=\"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">WHO, 24 Nov 2026: H5N1 risk to people</a></p>"
+    }
+   ]
+  },
+  {
+   "slug": "grytviken",
+   "id": "6b26b2a26db181f2333433e2",
+   "lingua": "es",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "onde": "Segurança: item novo depois da biossegurança (item 2)",
+     "antes": "<li class=\"ds-li\">Pase por el control de bioseguridad antes de bajar: limpie botas, ropa y mochilas para no llevar semillas ni bichos a la isla.</li>",
+     "depois": "<li class=\"ds-li\">Pase por el control de bioseguridad antes de bajar: limpie botas, ropa y mochilas para no llevar semillas ni bichos a la isla.</li><li class=\"ds-li\">Gripe aviar: el gobierno considera que el virus H5N1 está presente de forma permanente en la isla. Quédese a 5 metros como mínimo de cualquier animal, vivo o muerto, y a 10 metros si parece enfermo. Si no se pueden mantener los 5 metros, el desembarco se cancela. No toque animales muertos y no se siente, no se arrodille ni se acueste en el suelo. Las botas se cepillan y desinfectan antes de bajar y al volver al barco. No encontramos una lista pública de sitios cerrados esta temporada (25 de diciembre de 2026): pregunte al operador. Si tiene síntomas respiratorios o conjuntivitis después del contacto con animales, consulte de inmediato al médico del barco.</li>"
+    },
+    {
+     "onde": "Fontes e créditos: duas fontes",
+     "antes": "<p class=\"dw-small\"><a href=\"https://gov.gs/documents_visitors/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del territorio: documentos para visitantes (permisos)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://gov.gs/documents_visitors/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del territorio: documentos para visitantes (permisos)</a></p><p class=\"dw-small\"><a href=\"https://gov.gs/wp-content/uploads/2026/06/01_SOP_Visitors.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Georgia del Sur: reglas de bioseguridad para visitantes, 2026-27</a></p><p class=\"dw-small\"><a href=\"https://gov.gs/wp-content/uploads/2026/06/07_SOP_unusual-amimal-mortality.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Georgia del Sur: mortalidad anormal de animales y situación del H5N1</a></p><p class=\"dw-small\"><a href=\"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OMS, 24/11/2026: riesgo del H5N1 para las personas</a></p>"
+    }
+   ]
+  },
+  {
+   "slug": "grytviken",
+   "id": "6b26b2a26db181f2333433e2",
+   "lingua": "fr",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "onde": "Segurança: item novo depois da biossegurança (item 2)",
+     "antes": "<li class=\"ds-li\">Passez le contrôle de biosécurité avant de débarquer : nettoyez bottes, vêtements et sacs pour n’apporter ni graines ni bestioles sur l’île.</li>",
+     "depois": "<li class=\"ds-li\">Passez le contrôle de biosécurité avant de débarquer : nettoyez bottes, vêtements et sacs pour n’apporter ni graines ni bestioles sur l’île.</li><li class=\"ds-li\">Grippe aviaire : le gouvernement considère que le virus H5N1 est présent en permanence sur l’île. Restez à 5 mètres au moins de tout animal, vivant ou mort, et à 10 mètres s’il semble malade. Si les 5 mètres ne peuvent pas être respectés, le débarquement est annulé. Ne touchez pas les animaux morts, et ne vous asseyez pas, ne vous agenouillez pas et ne vous allongez pas au sol. Les bottes sont brossées et désinfectées avant de débarquer et au retour à bord. Nous n’avons pas trouvé de liste publique des sites fermés cette saison (25 décembre 2026) : demandez à l’opérateur. En cas de symptômes respiratoires ou de conjonctivite après un contact avec des animaux, consultez vite le médecin du navire.</li>"
+    },
+    {
+     "onde": "Fontes e créditos: duas fontes",
+     "antes": "<p class=\"dw-small\"><a href=\"https://gov.gs/documents_visitors/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du territoire : documents pour les visiteurs (permis)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://gov.gs/documents_visitors/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du territoire : documents pour les visiteurs (permis)</a></p><p class=\"dw-small\"><a href=\"https://gov.gs/wp-content/uploads/2026/06/01_SOP_Visitors.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement de Géorgie du Sud : règles de biosécurité pour les visiteurs, 2026-27</a></p><p class=\"dw-small\"><a href=\"https://gov.gs/wp-content/uploads/2026/06/07_SOP_unusual-amimal-mortality.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement de Géorgie du Sud : mortalité animale anormale et situation du H5N1</a></p><p class=\"dw-small\"><a href=\"https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON629\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OMS, 24/11/2026 : risque du H5N1 pour l’homme</a></p>"
+    }
+   ]
+  }
+ ]
+}
