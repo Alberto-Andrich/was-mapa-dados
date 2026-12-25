@@ -58,3 +58,5 @@ Conta de 23/12: uma leitura completa da busca pesa cerca de 230 a 250 MB (medido
 - **Links internos:** a home aponta para /mundo-was/ e /conteudo/ (desvio 301). Trocar depois do lançamento: scripts antigos reconhecem a página por esse endereço.
 
 - 25/12, 14h30 (chat 77): Biblioteca com 19 mil letras de código a menos na página do Webflow. Histórico de atividades: 2 links para o site antigo was-2019 consertados e 27 resumos em francês. Fotos novas em 20 destinos, todas no Worker, com alt em 4 línguas.
+
+- 25/12, 14h52 (chat 78): **texto alternativo** certo nas 4 línguas em 62 destinos (lista da home) e 12 histórias, pelo Worker (worker/alts.js). Cada página de história repetia textos inteiros no alt de até 15 fotos: menos HTML para robôs e leitura melhor para quem usa leitor de tela. Conferir com a rotina "Ver fotos no HTML". 273 destinos não têm alt na foto principal do CMS: a lista da home usa o nome do lugar no lugar.

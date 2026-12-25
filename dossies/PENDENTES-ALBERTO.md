@@ -465,3 +465,12 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - SEO, depois do lançamento: links da home ainda usam /mundo-was/ e /conteudo/, que passam por um desvio 301.
 - PERGUNTA NOVA: o rodapé tem o ícone do Facebook apontando para a página antiga (facebook.com/worldadventuresociety), que a WAS não tem mais. Tirar o ícone até a página nova existir?
 - PERGUNTA NOVA: /world/itineraries é uma ferramenta marcada como "teste" e em francês abre em português. Deixar no ar no dia 31 ou esconder?
+
+## 25/12/2026, tarde (chat 78)
+- 14h52: NO AR pelo Worker, sem publicar no Webflow: texto alternativo das fotos na língua da página. Eram 62 destinos com texto em português na versão francesa (não 2). Guia: ferramentas/alts/.
+- ACHADO: nas páginas de "Uma foto, uma história", o modelo do Webflow usava a história inteira como texto alternativo de cada foto (inclusive os textos antigos das retidas). O porteiro agora troca por uma descrição curta, 4 línguas. No espelho continua como antes. Conserto de fundo (Designer): tirar a ligação do campo Alt nas 5 fotos do modelo 64deae254b5dc28b3180422a.
+- LIÇÃO: gravar "alt" de foto do CMS pela API recria a foto no Webflow. Aconteceu em 1 item (Paepalanthus, pt: 5 cópias; as fotos aparecem certas). Não repetir: usar ferramentas/alts.
+- LIÇÃO: envia.sh devolve sucesso mesmo sem enviar. Antes de disparar, conferir `git cat-file -e origin/main:<arquivo>`. Às 14h32 e 14h34 duas gravações falharam (nada mudou no Webflow; podem ter gerado 2 e-mails de erro).
+- RADAR: 9 dos 13 assuntos são de 27/11 e passam de 30 dias em 27/12. Releitura em ferramentas/radar-2026-12-25 (em andamento).
+- TESTE: Radar em inglês (claro, tablet), certo; página 404 em francês e histórias em pt, en e fr (claro, celular), certas. Falta Radar em espanhol e amostras no escuro.
+- EM ANDAMENTO: avisos das outras camadas do mapa contra os guias; 10 territórios (bloco 3); fotos do lote 3 (44 guias, busca rodando); 2 exploradores (lote-w78, esperando ele liberar a leitura de páginas na tela).
