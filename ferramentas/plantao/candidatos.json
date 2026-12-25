@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-25T15:21+00:00",
+ "gerado": "2026-12-25T15:53+00:00",
  "status": {
   "sd-sci": "ok 44 de 60",
-  "sd-env": "ok 34 de 60",
+  "sd-env": "ok 35 de 60",
   "conv": "ok 7 de 25",
   "mongabay": "ok 26 de 32",
   "mongabay-br": "ok 6 de 20",
@@ -15,11 +15,23 @@
   "nasa-iotd": "ok 7 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 1 de 15",
-  "explorersweb": "ok 22 de 63",
+  "explorersweb": "ok 21 de 63",
   "gripped": "ok 9 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "8bd18a8d71",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+   "data": "2026-12-25T15:33:18+00:00",
+   "desc": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web.",
+   "img": ""
+  },
   {
    "id": "ff13da812d",
    "feed": "mongabay",
@@ -42,6 +54,18 @@
    "link": "https://gripped.com/climbing-podcast/solo-climber-on-everest-and-a-new-5-15c-climbing-news-on-christmas-day/",
    "data": "2026-12-25T14:11:36+00:00",
    "desc": "Some climbing news on Christmas Day 2026 The post Solo Climber on Everest and a New 5.15c | Climbing News on Christmas Day appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
+   "id": "63fd8ac6d2",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+   "data": "2026-12-25T13:46:57+00:00",
+   "desc": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy. Scientists suspect that an ancient galactic merger may be responsible for this bizarre cosmic arrangement.",
    "img": ""
   },
   {
@@ -1665,18 +1689,6 @@
    "img": ""
   },
   {
-   "id": "92179a827a",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "NASA’s Roman Space Telescope just captured 300 million stars in a single image",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212012820.htm",
-   "data": "2026-12-17T02:57:16+00:00",
-   "desc": "NASA’s Roman Space Telescope captured an astonishing 300 million stars in a single 10-billion-pixel panorama of the Milky Way, and its vision has since become even sharper. The telescope will create unprecedented cosmic movies that could uncover more than 100,000 planets, wandering worlds, and a hidden population of black holes.",
-   "img": ""
-  },
-  {
    "id": "3cc2202b04",
    "feed": "sd-sci",
    "fonte": "ScienceDaily",
@@ -1941,18 +1953,6 @@
    "img": ""
   },
   {
-   "id": "da996a3d37",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
-   "data": "2026-12-15T11:21:03+00:00",
-   "desc": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama. Captured in just 10 hours, the image offers an extraordinary window into the birth of stars and planetary systems.",
-   "img": ""
-  },
-  {
    "id": "1532c3452f",
    "feed": "sd-sci",
    "fonte": "ScienceDaily",
@@ -2106,18 +2106,6 @@
    "link": "https://explorersweb.com/italian-duo-attempting-new-route-on-patagonias-remote-cerro-garcia/",
    "data": "2026-12-14T17:05:27+00:00",
    "desc": "Silvia Loreggian and Stefano Ragazzo will attempt a new 1,300m route on the north face of Cerro García, a remote peak in the Northern Patagonian Ice Field.",
-   "img": ""
-  },
-  {
-   "id": "582b483bf0",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "New Mixed Line in the Swiss Alps",
-   "link": "https://explorersweb.com/new-mixed-line-in-the-swiss-alps/",
-   "data": "2026-12-14T15:31:41+00:00",
-   "desc": "Swiss mountaineers Nicolas Hojac and Lukas Pfaffli have opened a new route on Türmlihorn, a rarely climbed peak in the Bernese Alps.",
    "img": ""
   },
   {
