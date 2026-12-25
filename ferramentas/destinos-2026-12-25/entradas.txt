@@ -1,2 +1,1 @@
 - 25/12 · Destinos · K’gari (Ilha Fraser) · /destinations/kgari · alimenta: mapa, quando ir, busca, categorias, alerta
-- 25/12 · Destinos · West Coast Trail · /destinations/west-coast-trail · alimenta: mapa, quando ir, busca, categorias, alerta
