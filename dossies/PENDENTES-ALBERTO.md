@@ -409,7 +409,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - ACHADO: 4 páginas sem H1 no índice (logo, exploradores e aventureiros, itineraries, activity-history). Fila de SEO.
 - 07h46: REGRA NOVA E PERMANENTE (entra em todos os próximos prompts): foto cortada errado (rosto sem aparecer) se confere em TODOS os dispositivos: celular, tablet, computador e tela grande, claro e escuro; e procurar o mesmo erro nas outras seções.
 - 08h22 e 08h25: PUBLICADO 2 vezes: corte pelo rosto no Plantão (home 1.0.7, página 1.0.25, foco.py no robô), frase dos 4 idiomas, francês de 4 páginas, dados velhos (gnus, baleia-cinzenta, Volunteer Point, Godin, Masai Mara).
-- 08h38 e 08h40: PUBLICADO 2 vezes: mapa v100 (ícones nítidos, visão mundial mais leve, gnus), Neste dia 1.1.7 e calendário 1.2.2 (278 de 562 fotos cortavam rosto), Plantão 1.0.26. Desfazer: backup-webflow/consertos-2026-12-25/rodapes-antes-08h50.md.
+- 08h38 e 08h40: PUBLICADO 2 vezes: mapa v100 (ícones nítidos, visão mundial mais leve, gnus), Neste dia 1.1.7 e calendário 1.2.2 (273 de 562 fotos cortavam rosto), Plantão 1.0.26. Desfazer: backup-webflow/consertos-2026-12-25/rodapes-antes-08h50.md.
 - Linha do tempo: Monte Verde corrigido no arquivo de sempre (é arquivo vivo, atualizado todo dia); antes em backup-webflow/consertos-2026-12-25/linha-do-tempo-r67-antes.json. Robô do Plantão: título em francês não sai mais em inglês (chave errada em frases com acento).
 - PERGUNTA (nova forma): o mapa v100 está nítido e mais rápido no celular e no computador? O navegador daqui não desenha o mapa.
 - Em andamento: varredura do corte de rosto no resto do site (ferramentas/consertos-2026-12-25/CORTES.md, quando pronto).
