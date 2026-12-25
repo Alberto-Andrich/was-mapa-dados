@@ -3,6 +3,8 @@
 # Espera o Worker publicar o commit atual OU um mais novo que o contenha. Sai com erro se não terminar bem. SÓ publicar no Webflow depois de "PRONTO".
 # 25/12/2026: pushes seguidos (robôs do CMS e do Plantão) fazem a Cloudflare pular commits; o conteúdo entra no build seguinte.
 cd /home/claude/was-mapa-dados; h=$(git rev-parse ${1:-HEAD})
+# commit que só mexe em ferramentas/, dossies/ ou backup não gera build: volta até o último que toca o que é servido (25/12)
+while git diff --quiet $h~1 $h -- . ':!ferramentas' ':!dossies' ':!backup-webflow' 2>/dev/null; do h=$(git rev-parse $h~1); done
 for i in $(seq 55); do git fetch -q origin main
   for c in $h $(git rev-list --ancestry-path $h..origin/main | head -20); do
     s=$(gh api repos/Alberto-Andrich/was-mapa-dados/commits/$c/check-runs --jq '.check_runs[]|select(.name|startswith("Workers"))|.status+" "+(.conclusion//"")')
