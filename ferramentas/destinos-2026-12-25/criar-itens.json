@@ -1,0 +1,23 @@
+{
+ "collection_id": "6b0837c81c01a8c7356ac72e",
+ "request": {
+  "items": [
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "K’gari (Ilha Fraser) — a maior ilha de areia do mundo",
+     "slug": "kgari"
+    }
+   },
+   {
+    "allCmsLocales": true,
+    "isDraft": true,
+    "fieldData": {
+     "name": "West Coast Trail — 75 km na costa selvagem da ilha de Vancouver",
+     "slug": "west-coast-trail"
+    }
+   }
+  ]
+ }
+}
