@@ -1,0 +1,3 @@
+# Antes de embarcar: 213 para 222 (25/12/2026, chat 78)
+Rodapé (footer) de 9 páginas: /travel-requirements 6b2740e198044dd0f43c036a; Nepal 6b27414475958e90525e474c; Tanzânia 6b274145b6e60066769dd91e; Argentina 6b274147abddd31f1a4a1e27; Islândia 6b2741498cc26aabb1b89a15; Quênia 6b274149b6e60066769ddaa8; Austrália 6b27414ac46ad96859eac735; Indonésia 6b27414b80ed56f6dc3c9d05; Canadá 6b27414c225a58cb2d82071e.
+ANTES, em todas: mini-mapa-v133.js, burocracia-1.0.26.js, outros-servicos-1.0.12.js, com defer e um comentário. DEPOIS: só muda para burocracia-1.0.27.js (e o comentário). Desfazer: voltar o número.
