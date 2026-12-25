@@ -40,6 +40,11 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 82 | **Alta** | 25/12 09h57 | 29 textos antigos de "Conteúdo Geral": ele perguntou o que são; explicado em 25/12 | Publicar a entrada com todos, só com os escolhidos, ou deixar como está |
 | 83 | **Alta** | 25/12 09h57 | Migrações humanas: proposta mostrada na tela em 25/12 (15 temas; dossiês em ESTUDO-MIGRACOES) | Dizer quais aprova |
 | 84 | Média | 25/12 09h57 | Ano de nascimento de Beto Pandiani: ele já perguntou, sem resposta (época de festas) | Avisar quando souber |
+| 85 | **Alta** (até 30/12) | 25/12 11h | "Uma foto, uma história", 5 histórias retidas. De Volta às Origens da Terra (texto dele): três trocas de geologia. Onça-pintada: tirar "20 mil", sem fonte. Nos Trilhos da Vida: aviso de não deitar nem andar em trilhos. Caiaque vs Lava e As Aparências Enganam: dúvidas de data com os autores | Dizer "pode aplicar"; perguntar as datas ao Alexandre Socci (2012 ou 2013?) e ao Arthur Simões (ataque aos espanhóis no Iêmen) |
+| 86 | Média | 25/12 11h | O Arco de Pedras Secas: trocar "final da pandemia, em 2021" por "Era 2021, em plena pandemia"? Lud Ivo é "o modelo" ou "a modelo"? | Responder |
+| 87 | Média | 25/12 11h | Arthur Simões: texto certo de "Um Amigo na Fronteira" (o que está lá é o de "Nos Trilhos da Vida") | Pedir ao Arthur |
+| 88 | Média | 25/12 11h | West Coast Trail: guia pronto, falta ler um boletim do parque que recusa o nosso leitor: https://parks.canada.ca/pn-np/bc/pacificrim/bulletins/6F9E8E5E-90C4-46AA-8AED-64C5FADCBD45 | Abrir e mandar a captura |
+| 89 | Média | 25/12 11h | As 2 fotos da matéria Huni Kuin na página do livro Una Isi Kayawa | Ficam ou saem? |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 
@@ -438,3 +443,5 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - K'gari: tirar a frase das marés de Natal depois de 29/12; reler alertas em 30/12.
 - CAIXA "redigido com inteligência artificial": trocada nas histórias pessoais. Conferir se aparece também em textos de autores no Conteúdo Geral (29 textos) antes de publicá-los.
 - A FAZER: item "Uma foto, uma história" no menu (3.57).
+- 11h29 e 11h33: PUBLICADO: menu 3.57 (item "Uma foto, uma história"), historia-1.0.2 (título legível no tema claro). Conferido em inglês e espanhol, claro e escuro, computador; menu conferido em inglês.
+- FIM DO WAS INICIAL 76. Próximo: WAS Inicial 77.
