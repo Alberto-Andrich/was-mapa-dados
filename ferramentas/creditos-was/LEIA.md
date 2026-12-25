@@ -1,5 +1,5 @@
 # Crédito "/WAS" nas fotos dos autores da casa (24/12/2026)
-Pedido do Alberto: "Foto: Alexandre Socci/WAS". Vale para Alberto Andrich, Ruver Bandeira, Alexandre Socci, Valter Patrial, Roy Rudnick, Michelle Weiss e, desde 24/12 às 19h31, Arthur Simões e Igor Bely.
+Pedido do Alberto: "Foto: Alexandre Socci/WAS". Vale para Alberto Andrich, Ruver Bandeira, Alexandre Socci, Valter Patrial, Roy Rudnick, Michelle Weiss e, desde 24/12 às 19h31, Arthur Simões e Igor Bely; às 21h27, Mike O'Shea.
 
 | arquivo | para quê |
 |---|---|

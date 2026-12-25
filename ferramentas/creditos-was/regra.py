@@ -21,7 +21,7 @@ CLASSES = {
 E = r'[ \t\r\n\u00a0\u202f]'
 PESSOAS = {'Alberto Andrich': rf'Alberto{E}+Andrich', 'Ruver Bandeira': rf'Ruver{E}+Bandeira', 'Alexandre Socci': rf'Alexandre{E}+Socci',
            'Valter Patrial': rf'Valter{E}+Patrial', 'Roy Rudnick': rf'Roy{E}+Rudnick', 'Michelle Weiss': rf'Michelle{E}+(?:(?:Francine|F\.){E}+)?Weiss',
-           'Arthur Simões': rf'Arthur{E}+Sim[õo]es', 'Igor Bely': rf'Igor{E}+Bell?y'}  # os dois entraram em 24/12/2026, 19h31 (Alberto); "Belly" é grafia errada que aparece no teaser: acha, não corrige
+           'Arthur Simões': rf'Arthur{E}+Sim[õo]es', 'Igor Bely': rf'Igor{E}+Bell?y', 'Mike O\'Shea': rf'Mike{E}+O(?:[\'’´]|&#39;|&#x27;|&apos;|&rsquo;){E}?Shea'}  # os dois entraram em 24/12/2026, 19h31 (Alberto); "Belly" é grafia errada que aparece no teaser: acha, não corrige
 UM = '(?:' + '|'.join(PESSOAS.values()) + ')'
 JUNTA = rf'(?:{E}+(?:e|and|y|et|&){E}+(?:d[’\'])?|{E}*,{E}*)'
 GRUPO = re.compile(rf'(?<![\w@/-]){UM}(?:{JUNTA}{UM})*(?![\w-])')
