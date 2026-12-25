@@ -1,0 +1,63 @@
+# Lote 2 (25/12/2026): 20 guias, tirados dos que ainda têm 1 foto só em prioridade.json. Formato: slug na linha, "C:" categorias do Commons, "B:" buscas por texto (separadas por |).
+# Copiar para ferramentas/fotos-guias/consultas/lote-02.txt SÓ junto com a retirada de tmp/lote-01 (ver LEIA.md). Mudar as linhas de um guia refaz só esse guia.
+# As 3 primeiras B: são as únicas que buscam também fotos sem selo. Por isso levam o nome exato de arquivos da pré-seleção (candidatas.json); as outras só trazem foto com selo do Commons.
+dubrovnik
+C: Walls of Dubrovnik | Stradun | Old harbour, Dubrovnik | Lokrum
+B: intitle:"Dubrovnik City Walls From Fort Lovrijenac" | intitle:"Tvrđava Lovrjenac" | Dubrovnik old town roofs | intitle:"City walls of Dubrovnik 01" | intitle:"Stradun, Dubrovnik - September 2017" | intitle:"Lokrum Island, Croatia" | Dubrovnik cloister | Lokrum Dubrovnik
+cliffs-of-moher
+C: Cliffs of Moher | O'Brien's Tower | The Burren
+B: Cliffs of Moher sunset | Cliffs of Moher Atlantic puffin | Burren limestone Clare | intitle:"Ireland Cliffs of Moher BW 2025-09-11 14-27-51" | intitle:"Ireland Cliffs of Moher BW 2025-09-11 14-27-07" | Poulnabrone dolmen
+bryce-canyon-national-park
+C: Bryce Canyon National Park | Thor's Hammer (Bryce Canyon) | Navajo Loop Trail
+B: intitle:"Two Bridges, Navajo Loop Trail, Bryce Canyon National Park (3447060658)" | Bryce Canyon snow | Bryce Canyon Wall Street | intitle:"USA 10654 Bryce Canyon Luca Galuzzi 2007" | intitle:"Hoodoos in the Bryce Canyon National Park" | intitle:"Bryce Canyon Hoodoos" | Bryce Canyon Queens Garden | Bryce Canyon night sky
+arches-canyonlands-moab
+C: Canyonlands National Park | Arches National Park | Mesa Arch | Landscape Arch
+B: intitle:"Mesa Arch Canyonlands sunrise" | intitle:"USA 10439 Arches National Park Luca Galuzzi 2007" | Mesa Arch sunrise | intitle:"Double-O-Arch Arches National Park 2" | intitle:"Landscape Arch Utah" | Green River Overlook Canyonlands | Dead Horse Point | Arches National Park night
+grand-teton-national-park
+C: Teton Range | T. A. Moulton Barn | Jenny Lake | Animals of Grand Teton National Park
+B: intitle:"Sunrise, Mormon Row barns, Grand Teton National Park" | intitle:"Barns grand tetons" | intitle:"Schwabacher Landing Sunrise - Grand Teton National Park - Flickr - aparlette" | Schwabacher Landing | Jenny Lake Teton | Snake River Overlook Teton | Grand Teton moose
+geirangerfjord
+C: Geirangerfjorden | De syv søstrene | Geiranger | Ørnesvingen
+B: intitle:"0626 The seven sisters - De syv søstrene - Geiranger Fjord water falls V-P" | intitle:"De syv søstrene (Seven Sisters) fall Geiranjer fjord 10 2018 3387" | intitle:"Dalsnibba, Geiranger, Norway 20170527 181455" | intitle:"Geirangerfjord from Ørnesvingen, 2013 June" | Geirangerfjord ferry | Geiranger village | Skageflå | Dalsnibba
+giants-causeway
+C: Giant's Causeway | Dunluce Castle | Carrick-a-Rede Rope Bridge | Causeway Coast
+B: intitle:"Carrick-a-Rede Rope Bridge, Northern Ireland - Diliff" | intitle:"Dunluce Castle, Northern Ireland" | intitle:"Giant's Causeway (36834542085)" | Giant's Causeway sunset | Giant's Causeway organ | Dunluce Castle Antrim
+pamukkale
+C: Hierapolis | Pamukkale | Theatre of Hierapolis
+B: intitle:"Theatre of Hierapolis 1" | intitle:"The Roman theatre, built in the 2nd century AD under Hadrian on the ruins of an earlier theatre, later" | intitle:"Pamukkale-7112" | Hierapolis necropolis | Pamukkale travertine | Hierapolis Frontinus gate | Hierapolis theatre
+ephesus
+C: Great Theatre (Ephesus) | Terrace houses in Ephesus | Curetes Street | Ephesus
+B: intitle:"The Temple of Hadrian on Curetes Street, built before 138 AD by a wealthy Ephesian, P. Vedius Antoninus" | intitle:"Ephesus - Terrace Houses" | intitle:"Mosaic floor in the Terrace Houses depicting a Nereid riding a Hippocamp (half-horse, half-fish) and a" | Ephesus Curetes Street | Ephesus great theatre | Temple of Hadrian Ephesus | Ephesus cat
+delphi-and-olympia
+C: Tholos of Delphi | Archaeological site of Olympia | Ancient theatre of Delphi | Archaeological Museum of Delphi
+B: intitle:"The Tholos in the Sanctuary of Athena Pronaia at Delphi on October 4, 2020" | intitle:"Ancient Greek theatre of Delphi - 12" | intitle:"The Philippeion in Ancient Olympia on October 14, 2020" | Charioteer of Delphi | Olympia palaestra | Ancient Olympia stadium | Delphi theatre
+kathmandu-valley
+C: Swayambhunath | Bhaktapur Durbar Square | Patan Durbar Square | Pashupatinath Temple
+B: intitle:"Patan Durbar Square at Night" | intitle:"Patan Durbar Squre" | Swayambhunath stupa | intitle:"Nepal Patan Durbar Square 10 (full res)" | Bhaktapur Nyatapola | Pashupatinath temple Bagmati | Bhaktapur pottery
+varanasi
+C: Ghats in Varanasi | Sarnath | Boats in Varanasi | Dashashwamedh Ghat
+B: intitle:"Boats at sunrise Ganges River Varanasi Uttar Pradesh Schwiki" | intitle:"Dhamekh Stupa, Sarnath Varanasi" | intitle:"Varanasi ghats at the sunrise" | Varanasi Ganga aarti | Varanasi boat Ganges | Varanasi lane | Sarnath stupa
+samarkand-bukhara-khiva
+C: Shah-i-Zinda | Itchan Kala | Po-i-Kalyan | Gur-e-Amir
+B: intitle:"Kalyan Minaret, Bukhara (Минарет Калян в Бухаре, Minorai Kalon)" | intitle:"Bukhara Kalyan Minaret Mosque and Amir Alimkhaon Madrasa 1" | Shah-i-Zinda Samarkand | Khiva Kalta Minor | Itchan Kala walls | Gur-e-Amir dome interior
+luang-prabang
+C: Wat Xieng Thong | Haw Pha Bang | Kuang Si Falls | Pak Ou Caves
+B: intitle:"Kuang Si Falls and a turquoise water pool in Luang Prabang province Laos" | intitle:"Kuang Si Waterfall - 53893219118" | Wat Xieng Thong Luang Prabang | intitle:"Rocks of Kuang Si Falls near Luang Prabang Laos" | Haw Pha Bang | Luang Prabang Mekong boat | Pak Ou cave Buddha
+ayutthaya-and-sukhothai
+C: Wat Phra Si Sanphet | Wat Si Chum | Wat Chaiwatthanaram | Wat Mahathat (Ayutthaya)
+B: intitle:"Wat Chai Watthanaram - Ayutthaya" | intitle:"Ayutthaya - Wat Chai Watthanaram - 0075" | Wat Si Chum Sukhothai Buddha | intitle:"Three Chedi(s) of Wat Phra Si Sanphet" | Buddha head tree roots Ayutthaya | Wat Chaiwatthanaram | Wat Phra Si Sanphet
+fez-medina
+C: Bou Inania Madrasa (Fes) | Bab Bou Jeloud | Al-Attarine Madrasa | Chouara Tannery
+B: intitle:"Bab Bou Jeloud (Fes, Marocco)" | intitle:"Fez Al-Attarine Madrasa (54250005206)" | intitle:"Al-Attarine Madrasa DSCF3541 (R Prazeres)" | Bou Inania madrasa Fez | Fes el Bali street | Fez medina view | Al-Attarine Madrasa
+merzouga-erg-chebbi
+C: Erg Chebbi | Merzouga | Dayet Srji
+B: intitle:"Merzouga desert Erg Chebbi" | intitle:"The Merzouga dunes of Morocco" | intitle:"Merzouga Large Dune 2011" | Erg Chebbi camel | Merzouga desert camp | Erg Chebbi night | Dayet Srij flamingos
+bay-of-kotor
+C: Perast | Old Town of Kotor | Our Lady of the Rocks | Kotor Cathedral
+B: intitle:"Nuestra Señora de las Rocas, Perast, Bahía de Kotor, Montenegro, 2014-04-19, DD 19" | intitle:"Nuestra Señora de las Rocas y Monasterio de San Jorge, Perast, Bahía de Kotor, Montenegro, 2014-04-19, DD 06" | intitle:"Kotor Cathedral of Saint Tryphon 01" | Perast Montenegro | Kotor old town square | Kotor fortress San Giovanni | Kotor cat
+st-peters-dome-vatican
+C: Interior of Saint Peter's Basilica in Vatican City | Dome of Saint Peter's Basilica | Via Francigena | Ponte Sant'Angelo
+B: intitle:"Saint Peter's Baldachin" | St Peter's Basilica night Tiber | St Peter's Basilica dome | intitle:"Dome of Saint Peter's Basilica (Interior)" | intitle:"PonteSantAngeloRom" | Via Francigena Toscana | St Peter's Basilica nave
+madeira-levadas-and-peaks
+C: Levadas of Madeira | Fanal, Madeira | Pico Ruivo | Ponta de São Lourenço
+B: intitle:"Ponta de São Lourenço, Madeira, Portugal, 2019-05-28, DD 10" | intitle:"Ponta de São Lourenço, Madeira, Portugal, 2019-05-28, DD 31" | intitle:"Madeira Laurel Forest" | Levada das 25 Fontes | Levada do Caldeirão Verde | Fanal Madeira | Pico Ruivo Madeira
