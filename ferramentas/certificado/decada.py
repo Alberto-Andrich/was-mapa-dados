@@ -53,8 +53,11 @@ def par(y, txt, f, lh, cor, L):
     return y
 logo('5d1fe4f5946d402d7b64eafc_logo_WAS_WEBCLIP_WEBFLOW-1600.webp', 330, M, 205)
 cen(M, 575, T['tit'], ft(118, 600), BR); esp(M, 733, T['sub'], ft(42, 700), VM, 16); d.rectangle((M - 230, 815, M + 230, 818), fill=(110, 119, 130))
-cen(M, 860, T['ab'], lt('Regular', 54), CL); f = cabe(nome, 138, 700, 2700); cen(M, 940, nome, f, BR); d.rectangle((M - 150, 1130, M + 150, 1143), fill=RED)
-y = par(1190, T['p1'], lt('Regular', 56), 80, TX, 2350)
+cen(M, 860, T['ab'], lt('Regular', 54), CL); f = cabe(nome, 138, 700, 2700); MEM = os.environ.get('WAS_IN_MEMORIAM')  # 24/12: linha 'In Memoriam' sob o nome
+cen(M, 912 if MEM else 940, nome, f, BR)
+if MEM: cen(M, 1074, 'In Memoriam', lt('Italic', 54), CL)
+yb0 = 1158 if MEM else 1130; d.rectangle((M - 150, yb0, M + 150, yb0 + 13), fill=RED)
+y = par(1206 if MEM else 1190, T['p1'], lt('Regular', 56), 80, TX, 2350)
 assert y < 1460, ('texto longo', y)
 for a, tx in ((0, '2016'), (10, '2026')):
     x, yy = rota(a / 10); cen(x, yy + 38, tx, ft(38, 700), BR)
