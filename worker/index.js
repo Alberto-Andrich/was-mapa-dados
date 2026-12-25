@@ -1,4 +1,5 @@
 import { porteiro, ehOficial, linguaDoTeaser, teaser, desvioDeIdioma } from './porteiro.js';
+import { altDestino } from './alts-destinos.js';
 import { POR_TEXTO } from './alts.js'; // 25/12/2026: alt em português no CMS -> língua da lista
 /* WAS · Worker was-mapa-dados com a rota de contagens do CMS (ligado em 13/12/2026, 14h55, por pedido do Alberto).
    AINDA NÃO ESTÁ NO AR. Só entra quando o Alberto tiver criado o segredo WEBFLOW_TOKEN
@@ -160,7 +161,7 @@ async function destinosHome(token, lg) {
   const itens = await todosPublicados(COLECOES.destinos, token, LOCALES[lg] || LOCALES.pt);
   return { v: 1, l: lg, gerado: new Date().toISOString(), itens: itens.map(it => {
     const f = it.fieldData || {}, fo = f['foto-principal'] || {};
-    return { s: f.slug, n: f.name, c: CONT_ORIG[f.continente] || CONTINENTES[f.continente] || '', cat: f.categorias || '', r: f.resumo || '', f: fo.url || '', alt: (POR_TEXTO[fo.alt] && POR_TEXTO[fo.alt][lg]) || fo.alt || f.name || '' };
+    return { s: f.slug, n: f.name, c: CONT_ORIG[f.continente] || CONTINENTES[f.continente] || '', cat: f.categorias || '', r: f.resumo || '', f: fo.url || '', alt: (POR_TEXTO[fo.alt] && POR_TEXTO[fo.alt][lg]) || fo.alt || altDestino(f.slug, fo.url, lg) || f.name || '' };
   }).filter(x => x.s && x.n) };
 }
 
@@ -258,7 +259,7 @@ export default {
     if (!env.WEBFLOW_TOKEN) return json({ erro: 'sem token' }, 503, { 'cache-control': 'no-store' });
     const lg = LOCALES[url.searchParams.get('l')] ? url.searchParams.get('l') : 'pt';
     const cache = caches.default;
-    const chave = new Request(url.origin + (dest ? ROTA_DEST + '?c=2&l=' + lg : expl ? ROTA_EXPL + '?c=4&l=' + lg : serie ? ROTA_SERIE + '?c=' + sc + '&l=' + lg : livros ? ROTA_LIVROS + '?l=' + lg : bib ? ROTA_BIB + '?l=' + lg : ROTA));
+    const chave = new Request(url.origin + (dest ? ROTA_DEST + '?c=3&l=' + lg : expl ? ROTA_EXPL + '?c=4&l=' + lg : serie ? ROTA_SERIE + '?c=' + sc + '&l=' + lg : livros ? ROTA_LIVROS + '?l=' + lg : bib ? ROTA_BIB + '?l=' + lg : ROTA));
     // 23/12/2026: entrega a cópia guardada na hora e refaz a lista por trás (antes, quem chegava com a cópia vencida esperava mais de 8 s)
     const refaz = async () => {
       const corpo = bib ? await livrosBib(env.WEBFLOW_TOKEN, lg) : livros ? await livrosHome(env.WEBFLOW_TOKEN, lg) : serie ? await serieHome(env.WEBFLOW_TOKEN, lg, sc) : dest ? await destinosHome(env.WEBFLOW_TOKEN, lg) : expl ? await exploradoresHome(env.WEBFLOW_TOKEN, lg) : await montar(env.WEBFLOW_TOKEN);

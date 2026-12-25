@@ -3,6 +3,7 @@
 import TEASER from './teaser-html.js';
 import ROBOTS from './robots.js';
 import { POR_TEXTO, POR_FOTO } from './alts.js';
+import { POR_DESTINO, FOTO_DESTINO } from './alts-destinos.js';
 export const ABERTURA = Date.UTC(2026, 11, 31, 23, 59, 0); // 20h59 em Brasília
 const OFICIAL = 'www.worldadventuresociety.org', RAIZ = 'worldadventuresociety.org';
 const HASH = 'a50fde3d3c1ba2458b20425f12cba1f96f4a00ba3a36f1ef910417ae60bb1c10'; // SHA-256 da chave; a chave não fica no repositório
@@ -72,7 +73,7 @@ const titulo = (k, url) => ({ element(e) { const m = url.pathname.match(/^\/(en|
 const altDaFoto = url => { const g = (url.pathname.match(/^\/(en|es|fr)(?:\/|$)/) || [])[1] || 'pt'; return { element(e) {
   const a = (e.getAttribute('alt') || '').trim();
   if (a && a.length < 250) { const n = Object.hasOwn(POR_TEXTO, a) && POR_TEXTO[a][g]; if (n) e.setAttribute('alt', n); return; } // 250 ou mais: o modelo das histórias põe o texto inteiro no alt
-  for (const id of (e.getAttribute('src') || '').match(/[0-9a-f]{24}/g) || []) if (Object.hasOwn(POR_FOTO, id)) { e.setAttribute('alt', POR_FOTO[id][g]); return; }
+  for (const id of (e.getAttribute('src') || '').match(/[0-9a-f]{24}/g) || []) if (Object.hasOwn(POR_FOTO, id)) { e.setAttribute('alt', POR_FOTO[id][g]); return; } else if (!a && Object.hasOwn(FOTO_DESTINO, id)) { e.setAttribute('alt', POR_DESTINO[FOTO_DESTINO[id]][g]); return; }
   if (a && (e.getAttribute('class') || '').includes('cpg-umafoto')) e.setAttribute('alt', ''); // foto de história sem descrição pronta: o título ao lado já diz o que é
 } }; };
 export function completa(r, url, ensaio) {
