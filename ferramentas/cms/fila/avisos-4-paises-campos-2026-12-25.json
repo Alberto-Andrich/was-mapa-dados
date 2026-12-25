@@ -1,0 +1,398 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "LER O CMS ANTES: antes_esperado vem das cópias do repositório, não do CMS de hoje. Se o valor atual for outro, parar e olhar. Rodar só depois da fila avisos-4-paises-2026-12-25.",
+ "itens": [
+  {
+   "id": "6b2c08911bcdac593d27a6f2",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "petra",
+   "lingua": "pt",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6f2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "petra",
+   "lingua": "en",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6f2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "petra",
+   "lingua": "es",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6f2",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "petra",
+   "lingua": "fr",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b097a5205f96e428b8a2476",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "wadi-rum-protected-area",
+   "lingua": "pt",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b097a5205f96e428b8a2476",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "wadi-rum-protected-area",
+   "lingua": "en",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b097a5205f96e428b8a2476",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "wadi-rum-protected-area",
+   "lingua": "es",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b097a5205f96e428b8a2476",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "wadi-rum-protected-area",
+   "lingua": "fr",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b24504e75a6aa1ed74a1627",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "dead-sea",
+   "lingua": "pt",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-17T21:50:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b24504e75a6aa1ed74a1627",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "dead-sea",
+   "lingua": "en",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-17T21:50:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b24504e75a6aa1ed74a1627",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "dead-sea",
+   "lingua": "es",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-17T21:50:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b24504e75a6aa1ed74a1627",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "dead-sea",
+   "lingua": "fr",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-17T21:50:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b2a32cf9d7dc35ca8a27f1d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "jebel-jais",
+   "lingua": "pt",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-22T17:30:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b2a32cf9d7dc35ca8a27f1d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "jebel-jais",
+   "lingua": "en",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-22T17:30:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b2a32cf9d7dc35ca8a27f1d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "jebel-jais",
+   "lingua": "es",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-22T17:30:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b2a32cf9d7dc35ca8a27f1d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "jebel-jais",
+   "lingua": "fr",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-22T17:30:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b26c080e58a0ad1b2a593dc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "volcanoes-national-park",
+   "lingua": "pt",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b26c080e58a0ad1b2a593dc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "volcanoes-national-park",
+   "lingua": "en",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b26c080e58a0ad1b2a593dc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "volcanoes-national-park",
+   "lingua": "es",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b26c080e58a0ad1b2a593dc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "volcanoes-national-park",
+   "lingua": "fr",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b0855176a23d1a0bcf7e118",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "bwindi-mountain-gorillas",
+   "lingua": "pt",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z",
+    "resumo": "Uma hora com uma família de gorilas-das-montanhas na Floresta Impenetrável de Bwindi, em Uganda: permissões, setores, roteiros e melhor época."
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "resumo": "Os EUA pedem para não ir a Uganda (nível 4), e o Canadá, para evitar viagens não essenciais. O Reino Unido não desaconselha Bwindi. Leia os avisos primeiro. O guia explica como funciona a hora com os gorilas-das-montanhas: permissões, setores e regras."
+   }
+  },
+  {
+   "id": "6b0855176a23d1a0bcf7e118",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "bwindi-mountain-gorillas",
+   "lingua": "en",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z",
+    "resumo": "An hour with a mountain gorilla family in Uganda's Bwindi Impenetrable Forest: permits, sectors, itineraries and best time to go."
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "resumo": "The US says not to travel to Uganda (level 4), and Canada says to avoid non-essential travel. The UK does not advise against Bwindi. Read the advisories first. The guide explains how the hour with the mountain gorillas works: permits, sectors and rules."
+   }
+  },
+  {
+   "id": "6b0855176a23d1a0bcf7e118",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "bwindi-mountain-gorillas",
+   "lingua": "es",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z",
+    "resumo": "Una hora con una familia de gorilas de montaña en el Bosque Impenetrable de Bwindi, en Uganda: permisos, sectores, itinerarios y mejor época."
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "resumo": "EE. UU. pide no viajar a Uganda (nivel 4), y Canadá, evitar los viajes no esenciales. El Reino Unido no desaconseja Bwindi. Lee los avisos primero. La guía explica cómo funciona la hora con los gorilas de montaña: permisos, sectores y normas."
+   }
+  },
+  {
+   "id": "6b0855176a23d1a0bcf7e118",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "bwindi-mountain-gorillas",
+   "lingua": "fr",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z",
+    "resumo": "Une heure avec des gorilles des montagnes dans la forêt impénétrable de Bwindi, en Ouganda : permis, secteurs, saisons."
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "resumo": "Les États-Unis demandent de ne pas aller en Ouganda (niveau 4), et le Canada d’éviter les voyages non essentiels. Le Royaume-Uni ne déconseille pas Bwindi. Lisez d’abord les avis. Le guide explique l’heure passée avec les gorilles des montagnes : permis, secteurs, règles."
+   }
+  },
+  {
+   "id": "6b2c5ba2f3cceebe456f23e4",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "rwenzori-mountains",
+   "lingua": "pt",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b2c5ba2f3cceebe456f23e4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "rwenzori-mountains",
+   "lingua": "en",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b2c5ba2f3cceebe456f23e4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "rwenzori-mountains",
+   "lingua": "es",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b2c5ba2f3cceebe456f23e4",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "rwenzori-mountains",
+   "lingua": "fr",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b097ce328cb3fb647945506",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "virunga-national-park",
+   "lingua": "pt",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b097ce328cb3fb647945506",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "virunga-national-park",
+   "lingua": "en",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b097ce328cb3fb647945506",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "virunga-national-park",
+   "lingua": "es",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b097ce328cb3fb647945506",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "virunga-national-park",
+   "lingua": "fr",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-24T12:00:00.000Z"
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z"
+   }
+  }
+ ]
+}
