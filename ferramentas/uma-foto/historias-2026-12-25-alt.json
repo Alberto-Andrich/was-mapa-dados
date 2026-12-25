@@ -1,0 +1,1925 @@
+{
+ "colecao": "64deae254b5dc28b318043ce",
+ "itens": [
+  {
+   "id": "64fa24d0851bdd878a77b51d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "paepalanthus",
+   "lingua": "pt",
+   "antes_sha256": {
+    "foto-principal": "af1040575839339298b805dff1d04b82d6a080258f5b49a47aa3f68706a073e2",
+    "foto-do-destaque-na-home": "223cb3db5945e26bf57f0b12ce9fc23cde2b3b3200896f6b7954f43af446cbb4",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "53b8416196d3118eaf75aa04492074e6b537516c9eb052937162c12cc7b48bf8",
+    "foto-para-tela-cheia": "2117d057f5d59efa9ff23ac986201b78f33549c8a267307041b0548af7fd6d7c",
+    "thumb-principal": "3bff06f5e72b3a518eec57b0bee7f5fe59e9d30adef3762631dc5f4d70b8447b"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64fa230dea0a8bbd1f082a5a",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa230dea0a8bbd1f082a5a_aa_20050421_103243-Enhanced-NR%20(16x9).jpg",
+     "alt": "Agrupamento de sempre-vivas (Paepalanthus) entre as pedras da Serra da Calçada, em Minas Gerais"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64fa2354851bdd878a75ecd7",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa2354851bdd878a75ecd7_aa_20050421_103243-Enhanced-NR%20(2560x1000px).jpg",
+     "alt": "Agrupamento de sempre-vivas (Paepalanthus) entre as pedras da Serra da Calçada, em Minas Gerais"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64fa2381aa6c083e3ef55642",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa2381aa6c083e3ef55642_aa_20050421_103243-Enhanced-NR%20(1200x360px).jpg",
+     "alt": "Agrupamento de sempre-vivas (Paepalanthus) entre as pedras da Serra da Calçada, em Minas Gerais"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64fa2421bd598808adcc004e",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa2421bd598808adcc004e_aa_20050421_103243-Enhanced-NR%20(17x9).jpg",
+     "alt": "Agrupamento de sempre-vivas (Paepalanthus) entre as pedras da Serra da Calçada, em Minas Gerais"
+    },
+    "thumb-principal": {
+     "fileId": "64fa23db140eb5798a5b5cd1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa23db140eb5798a5b5cd1_aa_20050421_103243-Enhanced-NR%20(720x480px).jpg",
+     "alt": "Agrupamento de sempre-vivas (Paepalanthus) entre as pedras da Serra da Calçada, em Minas Gerais"
+    }
+   }
+  },
+  {
+   "id": "64fa24d0851bdd878a77b51d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "paepalanthus",
+   "lingua": "en",
+   "antes_sha256": {
+    "foto-principal": "af1040575839339298b805dff1d04b82d6a080258f5b49a47aa3f68706a073e2",
+    "foto-do-destaque-na-home": "223cb3db5945e26bf57f0b12ce9fc23cde2b3b3200896f6b7954f43af446cbb4",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "53b8416196d3118eaf75aa04492074e6b537516c9eb052937162c12cc7b48bf8",
+    "foto-para-tela-cheia": "2117d057f5d59efa9ff23ac986201b78f33549c8a267307041b0548af7fd6d7c",
+    "thumb-principal": "3bff06f5e72b3a518eec57b0bee7f5fe59e9d30adef3762631dc5f4d70b8447b"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64fa230dea0a8bbd1f082a5a",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa230dea0a8bbd1f082a5a_aa_20050421_103243-Enhanced-NR%20(16x9).jpg",
+     "alt": "Cluster of everlasting flowers (Paepalanthus) among the rocks of the Serra da Calçada, Minas Gerais, Brazil"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64fa2354851bdd878a75ecd7",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa2354851bdd878a75ecd7_aa_20050421_103243-Enhanced-NR%20(2560x1000px).jpg",
+     "alt": "Cluster of everlasting flowers (Paepalanthus) among the rocks of the Serra da Calçada, Minas Gerais, Brazil"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64fa2381aa6c083e3ef55642",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa2381aa6c083e3ef55642_aa_20050421_103243-Enhanced-NR%20(1200x360px).jpg",
+     "alt": "Cluster of everlasting flowers (Paepalanthus) among the rocks of the Serra da Calçada, Minas Gerais, Brazil"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64fa2421bd598808adcc004e",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa2421bd598808adcc004e_aa_20050421_103243-Enhanced-NR%20(17x9).jpg",
+     "alt": "Cluster of everlasting flowers (Paepalanthus) among the rocks of the Serra da Calçada, Minas Gerais, Brazil"
+    },
+    "thumb-principal": {
+     "fileId": "64fa23db140eb5798a5b5cd1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa23db140eb5798a5b5cd1_aa_20050421_103243-Enhanced-NR%20(720x480px).jpg",
+     "alt": "Cluster of everlasting flowers (Paepalanthus) among the rocks of the Serra da Calçada, Minas Gerais, Brazil"
+    }
+   }
+  },
+  {
+   "id": "64fa24d0851bdd878a77b51d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "paepalanthus",
+   "lingua": "es",
+   "antes_sha256": {
+    "foto-principal": "af1040575839339298b805dff1d04b82d6a080258f5b49a47aa3f68706a073e2",
+    "foto-do-destaque-na-home": "223cb3db5945e26bf57f0b12ce9fc23cde2b3b3200896f6b7954f43af446cbb4",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "53b8416196d3118eaf75aa04492074e6b537516c9eb052937162c12cc7b48bf8",
+    "foto-para-tela-cheia": "2117d057f5d59efa9ff23ac986201b78f33549c8a267307041b0548af7fd6d7c",
+    "thumb-principal": "3bff06f5e72b3a518eec57b0bee7f5fe59e9d30adef3762631dc5f4d70b8447b"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64fa230dea0a8bbd1f082a5a",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa230dea0a8bbd1f082a5a_aa_20050421_103243-Enhanced-NR%20(16x9).jpg",
+     "alt": "Grupo de siemprevivas (Paepalanthus) entre las rocas de la Serra da Calçada, Minas Gerais, Brasil"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64fa2354851bdd878a75ecd7",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa2354851bdd878a75ecd7_aa_20050421_103243-Enhanced-NR%20(2560x1000px).jpg",
+     "alt": "Grupo de siemprevivas (Paepalanthus) entre las rocas de la Serra da Calçada, Minas Gerais, Brasil"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64fa2381aa6c083e3ef55642",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa2381aa6c083e3ef55642_aa_20050421_103243-Enhanced-NR%20(1200x360px).jpg",
+     "alt": "Grupo de siemprevivas (Paepalanthus) entre las rocas de la Serra da Calçada, Minas Gerais, Brasil"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64fa2421bd598808adcc004e",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa2421bd598808adcc004e_aa_20050421_103243-Enhanced-NR%20(17x9).jpg",
+     "alt": "Grupo de siemprevivas (Paepalanthus) entre las rocas de la Serra da Calçada, Minas Gerais, Brasil"
+    },
+    "thumb-principal": {
+     "fileId": "64fa23db140eb5798a5b5cd1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa23db140eb5798a5b5cd1_aa_20050421_103243-Enhanced-NR%20(720x480px).jpg",
+     "alt": "Grupo de siemprevivas (Paepalanthus) entre las rocas de la Serra da Calçada, Minas Gerais, Brasil"
+    }
+   }
+  },
+  {
+   "id": "64fa24d0851bdd878a77b51d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "paepalanthus",
+   "lingua": "fr",
+   "antes_sha256": {
+    "foto-principal": "af1040575839339298b805dff1d04b82d6a080258f5b49a47aa3f68706a073e2",
+    "foto-do-destaque-na-home": "223cb3db5945e26bf57f0b12ce9fc23cde2b3b3200896f6b7954f43af446cbb4",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "53b8416196d3118eaf75aa04492074e6b537516c9eb052937162c12cc7b48bf8",
+    "foto-para-tela-cheia": "2117d057f5d59efa9ff23ac986201b78f33549c8a267307041b0548af7fd6d7c",
+    "thumb-principal": "3bff06f5e72b3a518eec57b0bee7f5fe59e9d30adef3762631dc5f4d70b8447b"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64fa230dea0a8bbd1f082a5a",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa230dea0a8bbd1f082a5a_aa_20050421_103243-Enhanced-NR%20(16x9).jpg",
+     "alt": "Groupe d’immortelles (Paepalanthus) parmi les rochers de la Serra da Calçada, Minas Gerais, Brésil"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64fa2354851bdd878a75ecd7",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa2354851bdd878a75ecd7_aa_20050421_103243-Enhanced-NR%20(2560x1000px).jpg",
+     "alt": "Groupe d’immortelles (Paepalanthus) parmi les rochers de la Serra da Calçada, Minas Gerais, Brésil"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64fa2381aa6c083e3ef55642",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa2381aa6c083e3ef55642_aa_20050421_103243-Enhanced-NR%20(1200x360px).jpg",
+     "alt": "Groupe d’immortelles (Paepalanthus) parmi les rochers de la Serra da Calçada, Minas Gerais, Brésil"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64fa2421bd598808adcc004e",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa2421bd598808adcc004e_aa_20050421_103243-Enhanced-NR%20(17x9).jpg",
+     "alt": "Groupe d’immortelles (Paepalanthus) parmi les rochers de la Serra da Calçada, Minas Gerais, Brésil"
+    },
+    "thumb-principal": {
+     "fileId": "64fa23db140eb5798a5b5cd1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64fa23db140eb5798a5b5cd1_aa_20050421_103243-Enhanced-NR%20(720x480px).jpg",
+     "alt": "Groupe d’immortelles (Paepalanthus) parmi les rochers de la Serra da Calçada, Minas Gerais, Brésil"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473a",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "porta-aberta-nas-alturas",
+   "lingua": "pt",
+   "antes_sha256": {
+    "foto-principal": "af44571e796951fbe7f7362be3cecb07df4d2c476cd2793c9cccf7282ea21ced",
+    "foto-do-destaque-na-home": "ce8599703125b53dcaa16438700f1c8cda312b2160f2dc257e56fde7c5433f0f",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "a909a8145b234f28870fdd0cac6ba8a3f28edd21fcea467c630f27af582e1478",
+    "foto-para-tela-cheia": "f8c6498cce785a8aab0eb75b399dd0ac5efc4be8280f1b333bbcf99fbd237a38",
+    "thumb-principal": "6a034596632d58746d451f508ca44daab5c010b62a7fb28b6a076307c2aca20d"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804983",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd6066c3d256b757beb5ce5_aa_20130325_093716__G0A7105.jpg",
+     "alt": "Vista aérea do Monte Aconcágua, em Mendoza, Argentina, fotografado de um helicóptero"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804ccd",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd483e06f4c3e04a03fcd_aa_20130325_093716__G0A7105%20-%202560x1000.jpg",
+     "alt": "Vista aérea do Monte Aconcágua, em Mendoza, Argentina, fotografado de um helicóptero"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804a9d",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf87c320b64afae895839fe_aa_20130325_093716__G0A7105%20-%201200x360.jpg",
+     "alt": "Vista aérea do Monte Aconcágua, em Mendoza, Argentina, fotografado de um helicóptero"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b3180499c",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd7d74d1cfc8a9cd9ac874e_aa_20130325_093716__G0A7105%20-%2019x9.jpg",
+     "alt": "Vista aérea do Monte Aconcágua, em Mendoza, Argentina, fotografado de um helicóptero"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804935",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd606753d256b573feb5cea_aa_20130325_093716__G0A7105_THUMB%202.jpg",
+     "alt": "Vista aérea do Monte Aconcágua, em Mendoza, Argentina, fotografado de um helicóptero"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "porta-aberta-nas-alturas",
+   "lingua": "en",
+   "antes_sha256": {
+    "foto-principal": "af44571e796951fbe7f7362be3cecb07df4d2c476cd2793c9cccf7282ea21ced",
+    "foto-do-destaque-na-home": "ce8599703125b53dcaa16438700f1c8cda312b2160f2dc257e56fde7c5433f0f",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "a909a8145b234f28870fdd0cac6ba8a3f28edd21fcea467c630f27af582e1478",
+    "foto-para-tela-cheia": "f8c6498cce785a8aab0eb75b399dd0ac5efc4be8280f1b333bbcf99fbd237a38",
+    "thumb-principal": "6a034596632d58746d451f508ca44daab5c010b62a7fb28b6a076307c2aca20d"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804983",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd6066c3d256b757beb5ce5_aa_20130325_093716__G0A7105.jpg",
+     "alt": "Aerial view of Mount Aconcagua, in Mendoza, Argentina, photographed from a helicopter"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804ccd",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd483e06f4c3e04a03fcd_aa_20130325_093716__G0A7105%20-%202560x1000.jpg",
+     "alt": "Aerial view of Mount Aconcagua, in Mendoza, Argentina, photographed from a helicopter"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804a9d",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf87c320b64afae895839fe_aa_20130325_093716__G0A7105%20-%201200x360.jpg",
+     "alt": "Aerial view of Mount Aconcagua, in Mendoza, Argentina, photographed from a helicopter"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b3180499c",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd7d74d1cfc8a9cd9ac874e_aa_20130325_093716__G0A7105%20-%2019x9.jpg",
+     "alt": "Aerial view of Mount Aconcagua, in Mendoza, Argentina, photographed from a helicopter"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804935",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd606753d256b573feb5cea_aa_20130325_093716__G0A7105_THUMB%202.jpg",
+     "alt": "Aerial view of Mount Aconcagua, in Mendoza, Argentina, photographed from a helicopter"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "porta-aberta-nas-alturas",
+   "lingua": "es",
+   "antes_sha256": {
+    "foto-principal": "af44571e796951fbe7f7362be3cecb07df4d2c476cd2793c9cccf7282ea21ced",
+    "foto-do-destaque-na-home": "ce8599703125b53dcaa16438700f1c8cda312b2160f2dc257e56fde7c5433f0f",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "a909a8145b234f28870fdd0cac6ba8a3f28edd21fcea467c630f27af582e1478",
+    "foto-para-tela-cheia": "f8c6498cce785a8aab0eb75b399dd0ac5efc4be8280f1b333bbcf99fbd237a38",
+    "thumb-principal": "6a034596632d58746d451f508ca44daab5c010b62a7fb28b6a076307c2aca20d"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804983",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd6066c3d256b757beb5ce5_aa_20130325_093716__G0A7105.jpg",
+     "alt": "Vista aérea del monte Aconcagua, en Mendoza, Argentina, fotografiado desde un helicóptero"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804ccd",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd483e06f4c3e04a03fcd_aa_20130325_093716__G0A7105%20-%202560x1000.jpg",
+     "alt": "Vista aérea del monte Aconcagua, en Mendoza, Argentina, fotografiado desde un helicóptero"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804a9d",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf87c320b64afae895839fe_aa_20130325_093716__G0A7105%20-%201200x360.jpg",
+     "alt": "Vista aérea del monte Aconcagua, en Mendoza, Argentina, fotografiado desde un helicóptero"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b3180499c",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd7d74d1cfc8a9cd9ac874e_aa_20130325_093716__G0A7105%20-%2019x9.jpg",
+     "alt": "Vista aérea del monte Aconcagua, en Mendoza, Argentina, fotografiado desde un helicóptero"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804935",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd606753d256b573feb5cea_aa_20130325_093716__G0A7105_THUMB%202.jpg",
+     "alt": "Vista aérea del monte Aconcagua, en Mendoza, Argentina, fotografiado desde un helicóptero"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473a",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "porta-aberta-nas-alturas",
+   "lingua": "fr",
+   "antes_sha256": {
+    "foto-principal": "af44571e796951fbe7f7362be3cecb07df4d2c476cd2793c9cccf7282ea21ced",
+    "foto-do-destaque-na-home": "ce8599703125b53dcaa16438700f1c8cda312b2160f2dc257e56fde7c5433f0f",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "a909a8145b234f28870fdd0cac6ba8a3f28edd21fcea467c630f27af582e1478",
+    "foto-para-tela-cheia": "f8c6498cce785a8aab0eb75b399dd0ac5efc4be8280f1b333bbcf99fbd237a38",
+    "thumb-principal": "6a034596632d58746d451f508ca44daab5c010b62a7fb28b6a076307c2aca20d"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804983",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd6066c3d256b757beb5ce5_aa_20130325_093716__G0A7105.jpg",
+     "alt": "Vue aérienne du mont Aconcagua, à Mendoza, en Argentine, photographié depuis un hélicoptère"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804ccd",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd483e06f4c3e04a03fcd_aa_20130325_093716__G0A7105%20-%202560x1000.jpg",
+     "alt": "Vue aérienne du mont Aconcagua, à Mendoza, en Argentine, photographié depuis un hélicoptère"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804a9d",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf87c320b64afae895839fe_aa_20130325_093716__G0A7105%20-%201200x360.jpg",
+     "alt": "Vue aérienne du mont Aconcagua, à Mendoza, en Argentine, photographié depuis un hélicoptère"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b3180499c",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd7d74d1cfc8a9cd9ac874e_aa_20130325_093716__G0A7105%20-%2019x9.jpg",
+     "alt": "Vue aérienne du mont Aconcagua, à Mendoza, en Argentine, photographié depuis un hélicoptère"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804935",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd606753d256b573feb5cea_aa_20130325_093716__G0A7105_THUMB%202.jpg",
+     "alt": "Vue aérienne du mont Aconcagua, à Mendoza, en Argentine, photographié depuis un hélicoptère"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046f9",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "sol-sob-a-agua",
+   "lingua": "pt",
+   "antes_sha256": {
+    "foto-principal": "a70c9524da4894fad3f1fbd8118d91c956b3e63e1c620c41703be3c40cf0e475",
+    "foto-do-destaque-na-home": "6d2baf7bf19681e2d94bf4f466b6c25f69f2031b09bc9c097d305dc6700afdb8",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "a5cf175a3b6fae798c37e1d444bca25f8f26928904fe3e3bb037fa246fa5cee0",
+    "foto-para-tela-cheia": "539777c6cbee8ce672b1ed045cfa6184cb5418c39361a9d74f694d5b4b959c61",
+    "thumb-principal": "a953686cf8cf6ea04dd88e3a8622226f044b6044d82b3a951e886cd02aee1758"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804955",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb764ec61ced2039b4994fb_AleSocci-GreenPixel_Kaiak_HAWAII2013-0445.jpg",
+     "alt": "Ben Stookesberry durante um rolamento de caiaque no mar do Havaí, em imagem invertida"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804c9d",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd770187e93f488c43bc4__MG_0445%20-%202560x1000.jpg",
+     "alt": "Ben Stookesberry durante um rolamento de caiaque no mar do Havaí, em imagem invertida"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804aa6",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf87e00bb5b617b1c9cf5f3__MG_0445.jpg",
+     "alt": "Ben Stookesberry durante um rolamento de caiaque no mar do Havaí, em imagem invertida"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804ac1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf87e4e4a09be735fdc38e8__MG_0445%20-%2017x9.jpg",
+     "alt": "Ben Stookesberry durante um rolamento de caiaque no mar do Havaí, em imagem invertida"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b318048f1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb764f89e80450c02bda8b1_AleSocci-GreenPixel_Kaiak_HAWAII2013-0445_THUMB.jpg",
+     "alt": "Ben Stookesberry durante um rolamento de caiaque no mar do Havaí, em imagem invertida"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046f9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "sol-sob-a-agua",
+   "lingua": "en",
+   "antes_sha256": {
+    "foto-principal": "a70c9524da4894fad3f1fbd8118d91c956b3e63e1c620c41703be3c40cf0e475",
+    "foto-do-destaque-na-home": "6d2baf7bf19681e2d94bf4f466b6c25f69f2031b09bc9c097d305dc6700afdb8",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "a5cf175a3b6fae798c37e1d444bca25f8f26928904fe3e3bb037fa246fa5cee0",
+    "foto-para-tela-cheia": "539777c6cbee8ce672b1ed045cfa6184cb5418c39361a9d74f694d5b4b959c61",
+    "thumb-principal": "a953686cf8cf6ea04dd88e3a8622226f044b6044d82b3a951e886cd02aee1758"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804955",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb764ec61ced2039b4994fb_AleSocci-GreenPixel_Kaiak_HAWAII2013-0445.jpg",
+     "alt": "Ben Stookesberry during a kayak roll in the sea off Hawaii, in an inverted image"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804c9d",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd770187e93f488c43bc4__MG_0445%20-%202560x1000.jpg",
+     "alt": "Ben Stookesberry during a kayak roll in the sea off Hawaii, in an inverted image"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804aa6",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf87e00bb5b617b1c9cf5f3__MG_0445.jpg",
+     "alt": "Ben Stookesberry during a kayak roll in the sea off Hawaii, in an inverted image"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804ac1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf87e4e4a09be735fdc38e8__MG_0445%20-%2017x9.jpg",
+     "alt": "Ben Stookesberry during a kayak roll in the sea off Hawaii, in an inverted image"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b318048f1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb764f89e80450c02bda8b1_AleSocci-GreenPixel_Kaiak_HAWAII2013-0445_THUMB.jpg",
+     "alt": "Ben Stookesberry during a kayak roll in the sea off Hawaii, in an inverted image"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046f9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "sol-sob-a-agua",
+   "lingua": "es",
+   "antes_sha256": {
+    "foto-principal": "a70c9524da4894fad3f1fbd8118d91c956b3e63e1c620c41703be3c40cf0e475",
+    "foto-do-destaque-na-home": "6d2baf7bf19681e2d94bf4f466b6c25f69f2031b09bc9c097d305dc6700afdb8",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "a5cf175a3b6fae798c37e1d444bca25f8f26928904fe3e3bb037fa246fa5cee0",
+    "foto-para-tela-cheia": "539777c6cbee8ce672b1ed045cfa6184cb5418c39361a9d74f694d5b4b959c61",
+    "thumb-principal": "a953686cf8cf6ea04dd88e3a8622226f044b6044d82b3a951e886cd02aee1758"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804955",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb764ec61ced2039b4994fb_AleSocci-GreenPixel_Kaiak_HAWAII2013-0445.jpg",
+     "alt": "Ben Stookesberry durante un esquimotaje en kayak en el mar de Hawái, en una imagen invertida"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804c9d",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd770187e93f488c43bc4__MG_0445%20-%202560x1000.jpg",
+     "alt": "Ben Stookesberry durante un esquimotaje en kayak en el mar de Hawái, en una imagen invertida"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804aa6",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf87e00bb5b617b1c9cf5f3__MG_0445.jpg",
+     "alt": "Ben Stookesberry durante un esquimotaje en kayak en el mar de Hawái, en una imagen invertida"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804ac1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf87e4e4a09be735fdc38e8__MG_0445%20-%2017x9.jpg",
+     "alt": "Ben Stookesberry durante un esquimotaje en kayak en el mar de Hawái, en una imagen invertida"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b318048f1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb764f89e80450c02bda8b1_AleSocci-GreenPixel_Kaiak_HAWAII2013-0445_THUMB.jpg",
+     "alt": "Ben Stookesberry durante un esquimotaje en kayak en el mar de Hawái, en una imagen invertida"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046f9",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "sol-sob-a-agua",
+   "lingua": "fr",
+   "antes_sha256": {
+    "foto-principal": "a70c9524da4894fad3f1fbd8118d91c956b3e63e1c620c41703be3c40cf0e475",
+    "foto-do-destaque-na-home": "6d2baf7bf19681e2d94bf4f466b6c25f69f2031b09bc9c097d305dc6700afdb8",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "a5cf175a3b6fae798c37e1d444bca25f8f26928904fe3e3bb037fa246fa5cee0",
+    "foto-para-tela-cheia": "539777c6cbee8ce672b1ed045cfa6184cb5418c39361a9d74f694d5b4b959c61",
+    "thumb-principal": "a953686cf8cf6ea04dd88e3a8622226f044b6044d82b3a951e886cd02aee1758"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804955",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb764ec61ced2039b4994fb_AleSocci-GreenPixel_Kaiak_HAWAII2013-0445.jpg",
+     "alt": "Ben Stookesberry pendant un esquimautage en kayak dans la mer à Hawaï, sur une image inversée"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804c9d",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd770187e93f488c43bc4__MG_0445%20-%202560x1000.jpg",
+     "alt": "Ben Stookesberry pendant un esquimautage en kayak dans la mer à Hawaï, sur une image inversée"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804aa6",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf87e00bb5b617b1c9cf5f3__MG_0445.jpg",
+     "alt": "Ben Stookesberry pendant un esquimautage en kayak dans la mer à Hawaï, sur une image inversée"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804ac1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf87e4e4a09be735fdc38e8__MG_0445%20-%2017x9.jpg",
+     "alt": "Ben Stookesberry pendant un esquimautage en kayak dans la mer à Hawaï, sur une image inversée"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b318048f1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb764f89e80450c02bda8b1_AleSocci-GreenPixel_Kaiak_HAWAII2013-0445_THUMB.jpg",
+     "alt": "Ben Stookesberry pendant un esquimautage en kayak dans la mer à Hawaï, sur une image inversée"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c7",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "vestidos-e-tubaroes",
+   "lingua": "pt",
+   "antes_sha256": {
+    "foto-principal": "e0a3e74e16ce06f4bc498c89d711be72514ca1746d2ce14f08eb4cd5e4649160",
+    "foto-do-destaque-na-home": "2a9be1c8431d99d09a53f4a6778f8037c94197dc51ce491d5568003e1b9f82f5",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "8d8899ef228c5913f34e89be66844d86f9adf4a3c235318725d3f9a5606c510b",
+    "foto-para-tela-cheia": "ec7288f731c42b0b0a3c0df516cf0e376a756d9e11a8aadef02a349b3d23de86",
+    "thumb-principal": "019b3fd780ca0adaef427e0b1bec423c58449d930bc8b76c63a55d988a0cfbac"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b3180497b",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7649027e778a59aae9629_AleSocci-GreenPixel_Bahamas-8090.jpg",
+     "alt": "Karina Oliani, de vestido, debaixo d’água com tubarões nas Bahamas"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804c9c",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd8e9187e935e1cc442ba_alesocci-greenpixel_bahamas-8090%20-%202560x1000.jpg",
+     "alt": "Karina Oliani, de vestido, debaixo d’água com tubarões nas Bahamas"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804afa",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf87f9f0b64afc652583eaf_AleSocci-GreenPixel_Bahamas-8090%20-%201200x360.jpg",
+     "alt": "Karina Oliani, de vestido, debaixo d’água com tubarões nas Bahamas"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804a8c",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf6b038b803c0346b154b66_AleSocci-GreenPixel_Bahamas-8090%20-%2017x9.jpg",
+     "alt": "Karina Oliani, de vestido, debaixo d’água com tubarões nas Bahamas"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804901",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7649c61ced2e40e49920b_AleSocci-GreenPixel_Bahamas-8090_THUMB.jpg",
+     "alt": "Karina Oliani, de vestido, debaixo d’água com tubarões nas Bahamas"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "vestidos-e-tubaroes",
+   "lingua": "en",
+   "antes_sha256": {
+    "foto-principal": "e0a3e74e16ce06f4bc498c89d711be72514ca1746d2ce14f08eb4cd5e4649160",
+    "foto-do-destaque-na-home": "2a9be1c8431d99d09a53f4a6778f8037c94197dc51ce491d5568003e1b9f82f5",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "8d8899ef228c5913f34e89be66844d86f9adf4a3c235318725d3f9a5606c510b",
+    "foto-para-tela-cheia": "ec7288f731c42b0b0a3c0df516cf0e376a756d9e11a8aadef02a349b3d23de86",
+    "thumb-principal": "019b3fd780ca0adaef427e0b1bec423c58449d930bc8b76c63a55d988a0cfbac"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b3180497b",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7649027e778a59aae9629_AleSocci-GreenPixel_Bahamas-8090.jpg",
+     "alt": "Karina Oliani, wearing a dress, underwater with sharks in the Bahamas"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804c9c",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd8e9187e935e1cc442ba_alesocci-greenpixel_bahamas-8090%20-%202560x1000.jpg",
+     "alt": "Karina Oliani, wearing a dress, underwater with sharks in the Bahamas"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804afa",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf87f9f0b64afc652583eaf_AleSocci-GreenPixel_Bahamas-8090%20-%201200x360.jpg",
+     "alt": "Karina Oliani, wearing a dress, underwater with sharks in the Bahamas"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804a8c",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf6b038b803c0346b154b66_AleSocci-GreenPixel_Bahamas-8090%20-%2017x9.jpg",
+     "alt": "Karina Oliani, wearing a dress, underwater with sharks in the Bahamas"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804901",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7649c61ced2e40e49920b_AleSocci-GreenPixel_Bahamas-8090_THUMB.jpg",
+     "alt": "Karina Oliani, wearing a dress, underwater with sharks in the Bahamas"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "vestidos-e-tubaroes",
+   "lingua": "es",
+   "antes_sha256": {
+    "foto-principal": "e0a3e74e16ce06f4bc498c89d711be72514ca1746d2ce14f08eb4cd5e4649160",
+    "foto-do-destaque-na-home": "2a9be1c8431d99d09a53f4a6778f8037c94197dc51ce491d5568003e1b9f82f5",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "8d8899ef228c5913f34e89be66844d86f9adf4a3c235318725d3f9a5606c510b",
+    "foto-para-tela-cheia": "ec7288f731c42b0b0a3c0df516cf0e376a756d9e11a8aadef02a349b3d23de86",
+    "thumb-principal": "019b3fd780ca0adaef427e0b1bec423c58449d930bc8b76c63a55d988a0cfbac"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b3180497b",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7649027e778a59aae9629_AleSocci-GreenPixel_Bahamas-8090.jpg",
+     "alt": "Karina Oliani, con vestido, bajo el agua con tiburones en las Bahamas"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804c9c",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd8e9187e935e1cc442ba_alesocci-greenpixel_bahamas-8090%20-%202560x1000.jpg",
+     "alt": "Karina Oliani, con vestido, bajo el agua con tiburones en las Bahamas"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804afa",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf87f9f0b64afc652583eaf_AleSocci-GreenPixel_Bahamas-8090%20-%201200x360.jpg",
+     "alt": "Karina Oliani, con vestido, bajo el agua con tiburones en las Bahamas"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804a8c",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf6b038b803c0346b154b66_AleSocci-GreenPixel_Bahamas-8090%20-%2017x9.jpg",
+     "alt": "Karina Oliani, con vestido, bajo el agua con tiburones en las Bahamas"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804901",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7649c61ced2e40e49920b_AleSocci-GreenPixel_Bahamas-8090_THUMB.jpg",
+     "alt": "Karina Oliani, con vestido, bajo el agua con tiburones en las Bahamas"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c7",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "vestidos-e-tubaroes",
+   "lingua": "fr",
+   "antes_sha256": {
+    "foto-principal": "e0a3e74e16ce06f4bc498c89d711be72514ca1746d2ce14f08eb4cd5e4649160",
+    "foto-do-destaque-na-home": "2a9be1c8431d99d09a53f4a6778f8037c94197dc51ce491d5568003e1b9f82f5",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "8d8899ef228c5913f34e89be66844d86f9adf4a3c235318725d3f9a5606c510b",
+    "foto-para-tela-cheia": "ec7288f731c42b0b0a3c0df516cf0e376a756d9e11a8aadef02a349b3d23de86",
+    "thumb-principal": "019b3fd780ca0adaef427e0b1bec423c58449d930bc8b76c63a55d988a0cfbac"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b3180497b",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7649027e778a59aae9629_AleSocci-GreenPixel_Bahamas-8090.jpg",
+     "alt": "Karina Oliani, en robe, sous l’eau avec des requins aux Bahamas"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804c9c",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd8e9187e935e1cc442ba_alesocci-greenpixel_bahamas-8090%20-%202560x1000.jpg",
+     "alt": "Karina Oliani, en robe, sous l’eau avec des requins aux Bahamas"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804afa",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf87f9f0b64afc652583eaf_AleSocci-GreenPixel_Bahamas-8090%20-%201200x360.jpg",
+     "alt": "Karina Oliani, en robe, sous l’eau avec des requins aux Bahamas"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804a8c",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf6b038b803c0346b154b66_AleSocci-GreenPixel_Bahamas-8090%20-%2017x9.jpg",
+     "alt": "Karina Oliani, en robe, sous l’eau avec des requins aux Bahamas"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804901",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7649c61ced2e40e49920b_AleSocci-GreenPixel_Bahamas-8090_THUMB.jpg",
+     "alt": "Karina Oliani, en robe, sous l’eau avec des requins aux Bahamas"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "nos-trilhos-da-vida",
+   "lingua": "pt",
+   "antes_sha256": {
+    "foto-principal": "3ef9507e03f67cf43add00b08765840229a0bf6aaa9220843129aea7ecf7393c",
+    "foto-do-destaque-na-home": "5acc5a9e8cc4b6294136d7c04941b209345e2f67587c10533ddc4f2239ab30d2",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "057fc39ca390d02f1fe38b5b22408e85f21a4bc56e06a262d20a359ac527b3f2",
+    "foto-para-tela-cheia": "87c491f7cd4ef3c4731589c2fbd3ae26c9c700b4e132711fa1cbed437f4944de",
+    "thumb-principal": "9d7dbda95a20c4509b3fafc24202f832e0cf1e47822f2c8974ef4dccba04de46"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804956",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb745476a197654ecddafd1_Boli%CC%81via%20-%20Salar%20de%20Uyuni.jpg",
+     "alt": "Arthur Simões deitado sobre trilhos de trem no Salar de Uyuni, na Bolívia"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cc9",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd7e386b66b13f7c0715c_12_Salar%20de%20Uyuni%2C%20Boli%CC%81via%2C%202006%20-%202560x1000.jpg",
+     "alt": "Arthur Simões deitado sobre trilhos de trem no Salar de Uyuni, na Bolívia"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804a9e",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf859173ffa4c7d7d7ca7c6_Salar%20de%20Uyuni%2C%20Boli%CC%81via%2C%202006%20-%201200x360.jpg",
+     "alt": "Arthur Simões deitado sobre trilhos de trem no Salar de Uyuni, na Bolívia"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804a7a",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cefcceaab1c280fcb9eed5d_Salar%20de%20Uyuni%2C%20Bol%C3%ADvia%2C%202006%20-%20FULLSCREEN.jpg",
+     "alt": "Arthur Simões deitado sobre trilhos de trem no Salar de Uyuni, na Bolívia"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804930",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7454f18183335a98bed04_Boli%CC%81via%20-%20Salar%20de%20Uyuni_THUMB.jpg",
+     "alt": "Arthur Simões deitado sobre trilhos de trem no Salar de Uyuni, na Bolívia"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "nos-trilhos-da-vida",
+   "lingua": "en",
+   "antes_sha256": {
+    "foto-principal": "3ef9507e03f67cf43add00b08765840229a0bf6aaa9220843129aea7ecf7393c",
+    "foto-do-destaque-na-home": "5acc5a9e8cc4b6294136d7c04941b209345e2f67587c10533ddc4f2239ab30d2",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "057fc39ca390d02f1fe38b5b22408e85f21a4bc56e06a262d20a359ac527b3f2",
+    "foto-para-tela-cheia": "87c491f7cd4ef3c4731589c2fbd3ae26c9c700b4e132711fa1cbed437f4944de",
+    "thumb-principal": "9d7dbda95a20c4509b3fafc24202f832e0cf1e47822f2c8974ef4dccba04de46"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804956",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb745476a197654ecddafd1_Boli%CC%81via%20-%20Salar%20de%20Uyuni.jpg",
+     "alt": "Arthur Simões lying on train tracks at the Salar de Uyuni, Bolivia"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cc9",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd7e386b66b13f7c0715c_12_Salar%20de%20Uyuni%2C%20Boli%CC%81via%2C%202006%20-%202560x1000.jpg",
+     "alt": "Arthur Simões lying on train tracks at the Salar de Uyuni, Bolivia"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804a9e",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf859173ffa4c7d7d7ca7c6_Salar%20de%20Uyuni%2C%20Boli%CC%81via%2C%202006%20-%201200x360.jpg",
+     "alt": "Arthur Simões lying on train tracks at the Salar de Uyuni, Bolivia"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804a7a",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cefcceaab1c280fcb9eed5d_Salar%20de%20Uyuni%2C%20Bol%C3%ADvia%2C%202006%20-%20FULLSCREEN.jpg",
+     "alt": "Arthur Simões lying on train tracks at the Salar de Uyuni, Bolivia"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804930",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7454f18183335a98bed04_Boli%CC%81via%20-%20Salar%20de%20Uyuni_THUMB.jpg",
+     "alt": "Arthur Simões lying on train tracks at the Salar de Uyuni, Bolivia"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "nos-trilhos-da-vida",
+   "lingua": "es",
+   "antes_sha256": {
+    "foto-principal": "3ef9507e03f67cf43add00b08765840229a0bf6aaa9220843129aea7ecf7393c",
+    "foto-do-destaque-na-home": "5acc5a9e8cc4b6294136d7c04941b209345e2f67587c10533ddc4f2239ab30d2",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "057fc39ca390d02f1fe38b5b22408e85f21a4bc56e06a262d20a359ac527b3f2",
+    "foto-para-tela-cheia": "87c491f7cd4ef3c4731589c2fbd3ae26c9c700b4e132711fa1cbed437f4944de",
+    "thumb-principal": "9d7dbda95a20c4509b3fafc24202f832e0cf1e47822f2c8974ef4dccba04de46"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804956",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb745476a197654ecddafd1_Boli%CC%81via%20-%20Salar%20de%20Uyuni.jpg",
+     "alt": "Arthur Simões acostado sobre los rieles del tren en el Salar de Uyuni, Bolivia"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cc9",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd7e386b66b13f7c0715c_12_Salar%20de%20Uyuni%2C%20Boli%CC%81via%2C%202006%20-%202560x1000.jpg",
+     "alt": "Arthur Simões acostado sobre los rieles del tren en el Salar de Uyuni, Bolivia"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804a9e",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf859173ffa4c7d7d7ca7c6_Salar%20de%20Uyuni%2C%20Boli%CC%81via%2C%202006%20-%201200x360.jpg",
+     "alt": "Arthur Simões acostado sobre los rieles del tren en el Salar de Uyuni, Bolivia"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804a7a",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cefcceaab1c280fcb9eed5d_Salar%20de%20Uyuni%2C%20Bol%C3%ADvia%2C%202006%20-%20FULLSCREEN.jpg",
+     "alt": "Arthur Simões acostado sobre los rieles del tren en el Salar de Uyuni, Bolivia"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804930",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7454f18183335a98bed04_Boli%CC%81via%20-%20Salar%20de%20Uyuni_THUMB.jpg",
+     "alt": "Arthur Simões acostado sobre los rieles del tren en el Salar de Uyuni, Bolivia"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "nos-trilhos-da-vida",
+   "lingua": "fr",
+   "antes_sha256": {
+    "foto-principal": "3ef9507e03f67cf43add00b08765840229a0bf6aaa9220843129aea7ecf7393c",
+    "foto-do-destaque-na-home": "5acc5a9e8cc4b6294136d7c04941b209345e2f67587c10533ddc4f2239ab30d2",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "057fc39ca390d02f1fe38b5b22408e85f21a4bc56e06a262d20a359ac527b3f2",
+    "foto-para-tela-cheia": "87c491f7cd4ef3c4731589c2fbd3ae26c9c700b4e132711fa1cbed437f4944de",
+    "thumb-principal": "9d7dbda95a20c4509b3fafc24202f832e0cf1e47822f2c8974ef4dccba04de46"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804956",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb745476a197654ecddafd1_Boli%CC%81via%20-%20Salar%20de%20Uyuni.jpg",
+     "alt": "Arthur Simões allongé sur des rails de chemin de fer au salar d’Uyuni, en Bolivie"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cc9",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd7e386b66b13f7c0715c_12_Salar%20de%20Uyuni%2C%20Boli%CC%81via%2C%202006%20-%202560x1000.jpg",
+     "alt": "Arthur Simões allongé sur des rails de chemin de fer au salar d’Uyuni, en Bolivie"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804a9e",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf859173ffa4c7d7d7ca7c6_Salar%20de%20Uyuni%2C%20Boli%CC%81via%2C%202006%20-%201200x360.jpg",
+     "alt": "Arthur Simões allongé sur des rails de chemin de fer au salar d’Uyuni, en Bolivie"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804a7a",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cefcceaab1c280fcb9eed5d_Salar%20de%20Uyuni%2C%20Bol%C3%ADvia%2C%202006%20-%20FULLSCREEN.jpg",
+     "alt": "Arthur Simões allongé sur des rails de chemin de fer au salar d’Uyuni, en Bolivie"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804930",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7454f18183335a98bed04_Boli%CC%81via%20-%20Salar%20de%20Uyuni_THUMB.jpg",
+     "alt": "Arthur Simões allongé sur des rails de chemin de fer au salar d’Uyuni, en Bolivie"
+    }
+   }
+  },
+  {
+   "id": "64ffae54bf1516259b8ff97f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "o-arco-de-pedras-secas",
+   "lingua": "pt",
+   "antes_sha256": {
+    "foto-principal": "6142270da026fd890b9808864e2fa8ef92924cbe2af3a6096be702b69a0a26e5",
+    "foto-do-destaque-na-home": "4caf333d770792b745cfbe79d35f3f6b614e4f47570d594a2d4861f77d83bf8e",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "9b76559780f674981a4158cdc54240f771a77a95450d0a1e22562e8c292f9f59",
+    "foto-para-tela-cheia": "ae6fcd00c2660ae2df9ac1f720a873cb5b1b9abbcc18744f78975613d59bdaca",
+    "thumb-principal": "24f4704cd5170b10d41f090a59c271b04a752280474a90575ae8d8ae82a280c5"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64ffac1fbf1516259b8d62cb",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffac1fbf1516259b8d62cb_Ruver%20Bandeira%20DSC_2003%20(2400px).jpg",
+     "alt": "Mergulho entre as formações rochosas de Pedras Secas, em Fernando de Noronha, com luz natural"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64ffafa2fb25a4888094f61f",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffafa2fb25a4888094f61f_Ruver%20Bandeira%20DSC_2003%20(2560x1000px).jpg",
+     "alt": "Mergulho entre as formações rochosas de Pedras Secas, em Fernando de Noronha, com luz natural"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64ffb022ff014b35efb7563b",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffb022ff014b35efb7563b_Ruver%20Bandeira%20DSC_2003%20(1200x360px).jpg",
+     "alt": "Mergulho entre as formações rochosas de Pedras Secas, em Fernando de Noronha, com luz natural"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64ffb08c0289912dbd98f809",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffb08c0289912dbd98f809_Ruver%20Bandeira%20DSC_2003%20(17x9).jpg",
+     "alt": "Mergulho entre as formações rochosas de Pedras Secas, em Fernando de Noronha, com luz natural"
+    },
+    "thumb-principal": {
+     "fileId": "64ffb0dfff014b35efb81dc0",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffb0dfff014b35efb81dc0_Ruver%20Bandeira%20DSC_2003%20(720x480px).jpg",
+     "alt": "Mergulho entre as formações rochosas de Pedras Secas, em Fernando de Noronha, com luz natural"
+    }
+   }
+  },
+  {
+   "id": "64ffae54bf1516259b8ff97f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "o-arco-de-pedras-secas",
+   "lingua": "en",
+   "antes_sha256": {
+    "foto-principal": "6142270da026fd890b9808864e2fa8ef92924cbe2af3a6096be702b69a0a26e5",
+    "foto-do-destaque-na-home": "4caf333d770792b745cfbe79d35f3f6b614e4f47570d594a2d4861f77d83bf8e",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "9b76559780f674981a4158cdc54240f771a77a95450d0a1e22562e8c292f9f59",
+    "foto-para-tela-cheia": "ae6fcd00c2660ae2df9ac1f720a873cb5b1b9abbcc18744f78975613d59bdaca",
+    "thumb-principal": "24f4704cd5170b10d41f090a59c271b04a752280474a90575ae8d8ae82a280c5"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64ffac1fbf1516259b8d62cb",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffac1fbf1516259b8d62cb_Ruver%20Bandeira%20DSC_2003%20(2400px).jpg",
+     "alt": "Diving among the rock formations of Pedras Secas, Fernando de Noronha, in natural light"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64ffafa2fb25a4888094f61f",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffafa2fb25a4888094f61f_Ruver%20Bandeira%20DSC_2003%20(2560x1000px).jpg",
+     "alt": "Diving among the rock formations of Pedras Secas, Fernando de Noronha, in natural light"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64ffb022ff014b35efb7563b",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffb022ff014b35efb7563b_Ruver%20Bandeira%20DSC_2003%20(1200x360px).jpg",
+     "alt": "Diving among the rock formations of Pedras Secas, Fernando de Noronha, in natural light"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64ffb08c0289912dbd98f809",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffb08c0289912dbd98f809_Ruver%20Bandeira%20DSC_2003%20(17x9).jpg",
+     "alt": "Diving among the rock formations of Pedras Secas, Fernando de Noronha, in natural light"
+    },
+    "thumb-principal": {
+     "fileId": "64ffb0dfff014b35efb81dc0",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffb0dfff014b35efb81dc0_Ruver%20Bandeira%20DSC_2003%20(720x480px).jpg",
+     "alt": "Diving among the rock formations of Pedras Secas, Fernando de Noronha, in natural light"
+    }
+   }
+  },
+  {
+   "id": "64ffae54bf1516259b8ff97f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "o-arco-de-pedras-secas",
+   "lingua": "es",
+   "antes_sha256": {
+    "foto-principal": "6142270da026fd890b9808864e2fa8ef92924cbe2af3a6096be702b69a0a26e5",
+    "foto-do-destaque-na-home": "4caf333d770792b745cfbe79d35f3f6b614e4f47570d594a2d4861f77d83bf8e",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "9b76559780f674981a4158cdc54240f771a77a95450d0a1e22562e8c292f9f59",
+    "foto-para-tela-cheia": "ae6fcd00c2660ae2df9ac1f720a873cb5b1b9abbcc18744f78975613d59bdaca",
+    "thumb-principal": "24f4704cd5170b10d41f090a59c271b04a752280474a90575ae8d8ae82a280c5"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64ffac1fbf1516259b8d62cb",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffac1fbf1516259b8d62cb_Ruver%20Bandeira%20DSC_2003%20(2400px).jpg",
+     "alt": "Buceo entre las formaciones rocosas de Pedras Secas, en Fernando de Noronha, con luz natural"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64ffafa2fb25a4888094f61f",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffafa2fb25a4888094f61f_Ruver%20Bandeira%20DSC_2003%20(2560x1000px).jpg",
+     "alt": "Buceo entre las formaciones rocosas de Pedras Secas, en Fernando de Noronha, con luz natural"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64ffb022ff014b35efb7563b",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffb022ff014b35efb7563b_Ruver%20Bandeira%20DSC_2003%20(1200x360px).jpg",
+     "alt": "Buceo entre las formaciones rocosas de Pedras Secas, en Fernando de Noronha, con luz natural"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64ffb08c0289912dbd98f809",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffb08c0289912dbd98f809_Ruver%20Bandeira%20DSC_2003%20(17x9).jpg",
+     "alt": "Buceo entre las formaciones rocosas de Pedras Secas, en Fernando de Noronha, con luz natural"
+    },
+    "thumb-principal": {
+     "fileId": "64ffb0dfff014b35efb81dc0",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffb0dfff014b35efb81dc0_Ruver%20Bandeira%20DSC_2003%20(720x480px).jpg",
+     "alt": "Buceo entre las formaciones rocosas de Pedras Secas, en Fernando de Noronha, con luz natural"
+    }
+   }
+  },
+  {
+   "id": "64ffae54bf1516259b8ff97f",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "o-arco-de-pedras-secas",
+   "lingua": "fr",
+   "antes_sha256": {
+    "foto-principal": "6142270da026fd890b9808864e2fa8ef92924cbe2af3a6096be702b69a0a26e5",
+    "foto-do-destaque-na-home": "4caf333d770792b745cfbe79d35f3f6b614e4f47570d594a2d4861f77d83bf8e",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "9b76559780f674981a4158cdc54240f771a77a95450d0a1e22562e8c292f9f59",
+    "foto-para-tela-cheia": "ae6fcd00c2660ae2df9ac1f720a873cb5b1b9abbcc18744f78975613d59bdaca",
+    "thumb-principal": "24f4704cd5170b10d41f090a59c271b04a752280474a90575ae8d8ae82a280c5"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64ffac1fbf1516259b8d62cb",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffac1fbf1516259b8d62cb_Ruver%20Bandeira%20DSC_2003%20(2400px).jpg",
+     "alt": "Plongée parmi les formations rocheuses de Pedras Secas, à Fernando de Noronha, en lumière naturelle"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64ffafa2fb25a4888094f61f",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffafa2fb25a4888094f61f_Ruver%20Bandeira%20DSC_2003%20(2560x1000px).jpg",
+     "alt": "Plongée parmi les formations rocheuses de Pedras Secas, à Fernando de Noronha, en lumière naturelle"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64ffb022ff014b35efb7563b",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffb022ff014b35efb7563b_Ruver%20Bandeira%20DSC_2003%20(1200x360px).jpg",
+     "alt": "Plongée parmi les formations rocheuses de Pedras Secas, à Fernando de Noronha, en lumière naturelle"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64ffb08c0289912dbd98f809",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffb08c0289912dbd98f809_Ruver%20Bandeira%20DSC_2003%20(17x9).jpg",
+     "alt": "Plongée parmi les formations rocheuses de Pedras Secas, à Fernando de Noronha, en lumière naturelle"
+    },
+    "thumb-principal": {
+     "fileId": "64ffb0dfff014b35efb81dc0",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64ffb0dfff014b35efb81dc0_Ruver%20Bandeira%20DSC_2003%20(720x480px).jpg",
+     "alt": "Plongée parmi les formations rocheuses de Pedras Secas, à Fernando de Noronha, en lumière naturelle"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180474f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "onca-pintada",
+   "lingua": "pt",
+   "antes_sha256": {
+    "foto-principal": "19b523c1a6bf708749da6ca99f2387d36410f2d314f60b80bc391f50d54c2286",
+    "foto-do-destaque-na-home": "3f8924eef3ba16fa2a25ac5531f08269b3f9865878e1c29b40a89ff728c622c2",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "2833db4c5cff8139dd60ad6b74eea38b1e3cc3f72a4179abdce98d07921dcf6f",
+    "foto-para-tela-cheia": "19b523c1a6bf708749da6ca99f2387d36410f2d314f60b80bc391f50d54c2286",
+    "thumb-principal": "5eac58c23e5e752b6682449c969589817717b4cc5b5e606e1381063d80eeeda1"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b3180489a",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb4e9a23d6e713c7edb4130_4V0A5627-Editar_4000px.jpg",
+     "alt": "Onça-pintada (Panthera onca) fotografada no Pantanal, em Mato Grosso"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cb1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd0b0187e938405c4218d_4V0A5627-Editar%20-%202560x1000.jpg",
+     "alt": "Onça-pintada (Panthera onca) fotografada no Pantanal, em Mato Grosso"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804a96",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf83af7c3058e2a38aa560d_4V0A5627-Editar_%201200x360.jpg",
+     "alt": "Onça-pintada (Panthera onca) fotografada no Pantanal, em Mato Grosso"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b3180489a",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb4e9a23d6e713c7edb4130_4V0A5627-Editar_4000px.jpg",
+     "alt": "Onça-pintada (Panthera onca) fotografada no Pantanal, em Mato Grosso"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804941",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd5f966f33c7e27f5f40333_4V0A5627-Editar_4000px%20-%20THUMB.jpg",
+     "alt": "Onça-pintada (Panthera onca) fotografada no Pantanal, em Mato Grosso"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180474f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "onca-pintada",
+   "lingua": "en",
+   "antes_sha256": {
+    "foto-principal": "19b523c1a6bf708749da6ca99f2387d36410f2d314f60b80bc391f50d54c2286",
+    "foto-do-destaque-na-home": "3f8924eef3ba16fa2a25ac5531f08269b3f9865878e1c29b40a89ff728c622c2",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "2833db4c5cff8139dd60ad6b74eea38b1e3cc3f72a4179abdce98d07921dcf6f",
+    "foto-para-tela-cheia": "19b523c1a6bf708749da6ca99f2387d36410f2d314f60b80bc391f50d54c2286",
+    "thumb-principal": "5eac58c23e5e752b6682449c969589817717b4cc5b5e606e1381063d80eeeda1"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b3180489a",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb4e9a23d6e713c7edb4130_4V0A5627-Editar_4000px.jpg",
+     "alt": "Jaguar (Panthera onca) photographed in the Pantanal, Mato Grosso, Brazil"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cb1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd0b0187e938405c4218d_4V0A5627-Editar%20-%202560x1000.jpg",
+     "alt": "Jaguar (Panthera onca) photographed in the Pantanal, Mato Grosso, Brazil"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804a96",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf83af7c3058e2a38aa560d_4V0A5627-Editar_%201200x360.jpg",
+     "alt": "Jaguar (Panthera onca) photographed in the Pantanal, Mato Grosso, Brazil"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b3180489a",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb4e9a23d6e713c7edb4130_4V0A5627-Editar_4000px.jpg",
+     "alt": "Jaguar (Panthera onca) photographed in the Pantanal, Mato Grosso, Brazil"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804941",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd5f966f33c7e27f5f40333_4V0A5627-Editar_4000px%20-%20THUMB.jpg",
+     "alt": "Jaguar (Panthera onca) photographed in the Pantanal, Mato Grosso, Brazil"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180474f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "onca-pintada",
+   "lingua": "es",
+   "antes_sha256": {
+    "foto-principal": "19b523c1a6bf708749da6ca99f2387d36410f2d314f60b80bc391f50d54c2286",
+    "foto-do-destaque-na-home": "3f8924eef3ba16fa2a25ac5531f08269b3f9865878e1c29b40a89ff728c622c2",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "2833db4c5cff8139dd60ad6b74eea38b1e3cc3f72a4179abdce98d07921dcf6f",
+    "foto-para-tela-cheia": "19b523c1a6bf708749da6ca99f2387d36410f2d314f60b80bc391f50d54c2286",
+    "thumb-principal": "5eac58c23e5e752b6682449c969589817717b4cc5b5e606e1381063d80eeeda1"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b3180489a",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb4e9a23d6e713c7edb4130_4V0A5627-Editar_4000px.jpg",
+     "alt": "Jaguar (Panthera onca) fotografiado en el Pantanal, Mato Grosso, Brasil"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cb1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd0b0187e938405c4218d_4V0A5627-Editar%20-%202560x1000.jpg",
+     "alt": "Jaguar (Panthera onca) fotografiado en el Pantanal, Mato Grosso, Brasil"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804a96",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf83af7c3058e2a38aa560d_4V0A5627-Editar_%201200x360.jpg",
+     "alt": "Jaguar (Panthera onca) fotografiado en el Pantanal, Mato Grosso, Brasil"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b3180489a",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb4e9a23d6e713c7edb4130_4V0A5627-Editar_4000px.jpg",
+     "alt": "Jaguar (Panthera onca) fotografiado en el Pantanal, Mato Grosso, Brasil"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804941",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd5f966f33c7e27f5f40333_4V0A5627-Editar_4000px%20-%20THUMB.jpg",
+     "alt": "Jaguar (Panthera onca) fotografiado en el Pantanal, Mato Grosso, Brasil"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180474f",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "onca-pintada",
+   "lingua": "fr",
+   "antes_sha256": {
+    "foto-principal": "19b523c1a6bf708749da6ca99f2387d36410f2d314f60b80bc391f50d54c2286",
+    "foto-do-destaque-na-home": "3f8924eef3ba16fa2a25ac5531f08269b3f9865878e1c29b40a89ff728c622c2",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "2833db4c5cff8139dd60ad6b74eea38b1e3cc3f72a4179abdce98d07921dcf6f",
+    "foto-para-tela-cheia": "19b523c1a6bf708749da6ca99f2387d36410f2d314f60b80bc391f50d54c2286",
+    "thumb-principal": "5eac58c23e5e752b6682449c969589817717b4cc5b5e606e1381063d80eeeda1"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b3180489a",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb4e9a23d6e713c7edb4130_4V0A5627-Editar_4000px.jpg",
+     "alt": "Jaguar (Panthera onca) photographié dans le Pantanal, Mato Grosso, Brésil"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cb1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd0b0187e938405c4218d_4V0A5627-Editar%20-%202560x1000.jpg",
+     "alt": "Jaguar (Panthera onca) photographié dans le Pantanal, Mato Grosso, Brésil"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804a96",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf83af7c3058e2a38aa560d_4V0A5627-Editar_%201200x360.jpg",
+     "alt": "Jaguar (Panthera onca) photographié dans le Pantanal, Mato Grosso, Brésil"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b3180489a",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb4e9a23d6e713c7edb4130_4V0A5627-Editar_4000px.jpg",
+     "alt": "Jaguar (Panthera onca) photographié dans le Pantanal, Mato Grosso, Brésil"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804941",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd5f966f33c7e27f5f40333_4V0A5627-Editar_4000px%20-%20THUMB.jpg",
+     "alt": "Jaguar (Panthera onca) photographié dans le Pantanal, Mato Grosso, Brésil"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "de-volta-as-origens-da-terra",
+   "lingua": "pt",
+   "antes_sha256": {
+    "foto-principal": "2bbb79f6a1d7bb13f5223bd069bf1a698746eba032cef03901a5baa80ac2ae67",
+    "foto-do-destaque-na-home": "60d406f4b58456029d69d235c402e434e4cc4cebcb196d0eaa8133b75ae35081",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "60d406f4b58456029d69d235c402e434e4cc4cebcb196d0eaa8133b75ae35081",
+    "foto-para-tela-cheia": "00c96ce2e466578ff4c81618791d572e25b7caaa24a551d139f7ecdb4e5a7004",
+    "thumb-principal": "41a596b6c0e053102be75b2e315ecf5961b7d0d67bef31e48b27be21ef497ab8"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804ad7",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfc766471000ae19450a75f_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001.jpg",
+     "alt": "Paisagem vulcânica de La Payunia, em Mendoza, Argentina"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cd8",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd1534a870656f02c7928_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001%20-%202560x1000.jpg",
+     "alt": "Paisagem vulcânica de La Payunia, em Mendoza, Argentina"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804cd8",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd1534a870656f02c7928_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001%20-%202560x1000.jpg",
+     "alt": "Paisagem vulcânica de La Payunia, em Mendoza, Argentina"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804acd",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfc777871000a131850a82a_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001%20-%2017x9.jpg",
+     "alt": "Paisagem vulcânica de La Payunia, em Mendoza, Argentina"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804a6b",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfc77a471000a46b050a83f_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001%20-%20THUMB.jpg",
+     "alt": "Paisagem vulcânica de La Payunia, em Mendoza, Argentina"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "de-volta-as-origens-da-terra",
+   "lingua": "en",
+   "antes_sha256": {
+    "foto-principal": "2bbb79f6a1d7bb13f5223bd069bf1a698746eba032cef03901a5baa80ac2ae67",
+    "foto-do-destaque-na-home": "60d406f4b58456029d69d235c402e434e4cc4cebcb196d0eaa8133b75ae35081",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "60d406f4b58456029d69d235c402e434e4cc4cebcb196d0eaa8133b75ae35081",
+    "foto-para-tela-cheia": "00c96ce2e466578ff4c81618791d572e25b7caaa24a551d139f7ecdb4e5a7004",
+    "thumb-principal": "41a596b6c0e053102be75b2e315ecf5961b7d0d67bef31e48b27be21ef497ab8"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804ad7",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfc766471000ae19450a75f_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001.jpg",
+     "alt": "Volcanic landscape of La Payunia, in Mendoza, Argentina"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cd8",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd1534a870656f02c7928_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001%20-%202560x1000.jpg",
+     "alt": "Volcanic landscape of La Payunia, in Mendoza, Argentina"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804cd8",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd1534a870656f02c7928_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001%20-%202560x1000.jpg",
+     "alt": "Volcanic landscape of La Payunia, in Mendoza, Argentina"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804acd",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfc777871000a131850a82a_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001%20-%2017x9.jpg",
+     "alt": "Volcanic landscape of La Payunia, in Mendoza, Argentina"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804a6b",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfc77a471000a46b050a83f_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001%20-%20THUMB.jpg",
+     "alt": "Volcanic landscape of La Payunia, in Mendoza, Argentina"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "de-volta-as-origens-da-terra",
+   "lingua": "es",
+   "antes_sha256": {
+    "foto-principal": "2bbb79f6a1d7bb13f5223bd069bf1a698746eba032cef03901a5baa80ac2ae67",
+    "foto-do-destaque-na-home": "60d406f4b58456029d69d235c402e434e4cc4cebcb196d0eaa8133b75ae35081",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "60d406f4b58456029d69d235c402e434e4cc4cebcb196d0eaa8133b75ae35081",
+    "foto-para-tela-cheia": "00c96ce2e466578ff4c81618791d572e25b7caaa24a551d139f7ecdb4e5a7004",
+    "thumb-principal": "41a596b6c0e053102be75b2e315ecf5961b7d0d67bef31e48b27be21ef497ab8"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804ad7",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfc766471000ae19450a75f_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001.jpg",
+     "alt": "Paisaje volcánico de La Payunia, en Mendoza, Argentina"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cd8",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd1534a870656f02c7928_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001%20-%202560x1000.jpg",
+     "alt": "Paisaje volcánico de La Payunia, en Mendoza, Argentina"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804cd8",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd1534a870656f02c7928_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001%20-%202560x1000.jpg",
+     "alt": "Paisaje volcánico de La Payunia, en Mendoza, Argentina"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804acd",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfc777871000a131850a82a_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001%20-%2017x9.jpg",
+     "alt": "Paisaje volcánico de La Payunia, en Mendoza, Argentina"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804a6b",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfc77a471000a46b050a83f_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001%20-%20THUMB.jpg",
+     "alt": "Paisaje volcánico de La Payunia, en Mendoza, Argentina"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473f",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "de-volta-as-origens-da-terra",
+   "lingua": "fr",
+   "antes_sha256": {
+    "foto-principal": "2bbb79f6a1d7bb13f5223bd069bf1a698746eba032cef03901a5baa80ac2ae67",
+    "foto-do-destaque-na-home": "60d406f4b58456029d69d235c402e434e4cc4cebcb196d0eaa8133b75ae35081",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "60d406f4b58456029d69d235c402e434e4cc4cebcb196d0eaa8133b75ae35081",
+    "foto-para-tela-cheia": "00c96ce2e466578ff4c81618791d572e25b7caaa24a551d139f7ecdb4e5a7004",
+    "thumb-principal": "41a596b6c0e053102be75b2e315ecf5961b7d0d67bef31e48b27be21ef497ab8"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804ad7",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfc766471000ae19450a75f_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001.jpg",
+     "alt": "Paysage volcanique de La Payunia, à Mendoza, en Argentine"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cd8",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd1534a870656f02c7928_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001%20-%202560x1000.jpg",
+     "alt": "Paysage volcanique de La Payunia, à Mendoza, en Argentine"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804cd8",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd1534a870656f02c7928_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001%20-%202560x1000.jpg",
+     "alt": "Paysage volcanique de La Payunia, à Mendoza, en Argentine"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804acd",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfc777871000a131850a82a_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001%20-%2017x9.jpg",
+     "alt": "Paysage volcanique de La Payunia, à Mendoza, en Argentine"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804a6b",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfc77a471000a46b050a83f_WAS_EXPOMETRO_AL%20ANDRICH%20-%2001%20-%20THUMB.jpg",
+     "alt": "Paysage volcanique de La Payunia, à Mendoza, en Argentine"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804739",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "caiaque-vs-lava",
+   "lingua": "pt",
+   "antes_sha256": {
+    "foto-principal": "f34d3bc2031fdbc1d4425980922966b8aa25e758d1fcdc24e3055afe7b2bc9a7",
+    "foto-do-destaque-na-home": "5b84cf6012744756ab6d2a5ac1fe3f8cb0c4b6d26171953c43b7c87a6f8161b4",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "4ca2bd810be8b93344fb4e3420e3b2a690885a94e2434441eb2cebb9706c888f",
+    "foto-para-tela-cheia": "d68e0558bdd8653f50ddeceb59bc318647276649595aca2d63ce52fb992cd64c",
+    "thumb-principal": "e2b14c7203d7da591d128c548df2aa1ad38e53ce65713129b62cdc974f4953e3"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b318049a0",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7c02779853b2120808d07_AleSocci-GreenPixel_Kayak_13-3939.jpg",
+     "alt": "Pedro Oliva de caiaque no mar, perto da lava do Kilauea, no Havaí"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804ca3",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd6be4a8706dfbf2c862b_AleSocci-GreenPixel_Kayak_13-3939AleSocci-GreenPixel_Kayak_13-3939%20-%202560x1000.jpg",
+     "alt": "Pedro Oliva de caiaque no mar, perto da lava do Kilauea, no Havaí"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804cb7",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd6d486b66b749ec06649_alesocci-greenpixel_kayak_13-3939%20-%201200x360.jpg",
+     "alt": "Pedro Oliva de caiaque no mar, perto da lava do Kilauea, no Havaí"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804996",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd7d94d3d256b2fd9ef926c_AleSocci-GreenPixel_Kayak_13-3939%20-%2019x9.jpg",
+     "alt": "Pedro Oliva de caiaque no mar, perto da lava do Kilauea, no Havaí"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804934",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7c02e79853b05bf808d0b_AleSocci-GreenPixel_Kayak_13-3939_THUMB.jpg",
+     "alt": "Pedro Oliva de caiaque no mar, perto da lava do Kilauea, no Havaí"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804739",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "caiaque-vs-lava",
+   "lingua": "en",
+   "antes_sha256": {
+    "foto-principal": "f34d3bc2031fdbc1d4425980922966b8aa25e758d1fcdc24e3055afe7b2bc9a7",
+    "foto-do-destaque-na-home": "5b84cf6012744756ab6d2a5ac1fe3f8cb0c4b6d26171953c43b7c87a6f8161b4",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "4ca2bd810be8b93344fb4e3420e3b2a690885a94e2434441eb2cebb9706c888f",
+    "foto-para-tela-cheia": "d68e0558bdd8653f50ddeceb59bc318647276649595aca2d63ce52fb992cd64c",
+    "thumb-principal": "e2b14c7203d7da591d128c548df2aa1ad38e53ce65713129b62cdc974f4953e3"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b318049a0",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7c02779853b2120808d07_AleSocci-GreenPixel_Kayak_13-3939.jpg",
+     "alt": "Pedro Oliva kayaking in the sea near lava from Kilauea, Hawaii"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804ca3",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd6be4a8706dfbf2c862b_AleSocci-GreenPixel_Kayak_13-3939AleSocci-GreenPixel_Kayak_13-3939%20-%202560x1000.jpg",
+     "alt": "Pedro Oliva kayaking in the sea near lava from Kilauea, Hawaii"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804cb7",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd6d486b66b749ec06649_alesocci-greenpixel_kayak_13-3939%20-%201200x360.jpg",
+     "alt": "Pedro Oliva kayaking in the sea near lava from Kilauea, Hawaii"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804996",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd7d94d3d256b2fd9ef926c_AleSocci-GreenPixel_Kayak_13-3939%20-%2019x9.jpg",
+     "alt": "Pedro Oliva kayaking in the sea near lava from Kilauea, Hawaii"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804934",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7c02e79853b05bf808d0b_AleSocci-GreenPixel_Kayak_13-3939_THUMB.jpg",
+     "alt": "Pedro Oliva kayaking in the sea near lava from Kilauea, Hawaii"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804739",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "caiaque-vs-lava",
+   "lingua": "es",
+   "antes_sha256": {
+    "foto-principal": "f34d3bc2031fdbc1d4425980922966b8aa25e758d1fcdc24e3055afe7b2bc9a7",
+    "foto-do-destaque-na-home": "5b84cf6012744756ab6d2a5ac1fe3f8cb0c4b6d26171953c43b7c87a6f8161b4",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "4ca2bd810be8b93344fb4e3420e3b2a690885a94e2434441eb2cebb9706c888f",
+    "foto-para-tela-cheia": "d68e0558bdd8653f50ddeceb59bc318647276649595aca2d63ce52fb992cd64c",
+    "thumb-principal": "e2b14c7203d7da591d128c548df2aa1ad38e53ce65713129b62cdc974f4953e3"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b318049a0",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7c02779853b2120808d07_AleSocci-GreenPixel_Kayak_13-3939.jpg",
+     "alt": "Pedro Oliva en kayak en el mar, cerca de la lava del Kilauea, en Hawái"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804ca3",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd6be4a8706dfbf2c862b_AleSocci-GreenPixel_Kayak_13-3939AleSocci-GreenPixel_Kayak_13-3939%20-%202560x1000.jpg",
+     "alt": "Pedro Oliva en kayak en el mar, cerca de la lava del Kilauea, en Hawái"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804cb7",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd6d486b66b749ec06649_alesocci-greenpixel_kayak_13-3939%20-%201200x360.jpg",
+     "alt": "Pedro Oliva en kayak en el mar, cerca de la lava del Kilauea, en Hawái"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804996",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd7d94d3d256b2fd9ef926c_AleSocci-GreenPixel_Kayak_13-3939%20-%2019x9.jpg",
+     "alt": "Pedro Oliva en kayak en el mar, cerca de la lava del Kilauea, en Hawái"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804934",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7c02e79853b05bf808d0b_AleSocci-GreenPixel_Kayak_13-3939_THUMB.jpg",
+     "alt": "Pedro Oliva en kayak en el mar, cerca de la lava del Kilauea, en Hawái"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804739",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "caiaque-vs-lava",
+   "lingua": "fr",
+   "antes_sha256": {
+    "foto-principal": "f34d3bc2031fdbc1d4425980922966b8aa25e758d1fcdc24e3055afe7b2bc9a7",
+    "foto-do-destaque-na-home": "5b84cf6012744756ab6d2a5ac1fe3f8cb0c4b6d26171953c43b7c87a6f8161b4",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "4ca2bd810be8b93344fb4e3420e3b2a690885a94e2434441eb2cebb9706c888f",
+    "foto-para-tela-cheia": "d68e0558bdd8653f50ddeceb59bc318647276649595aca2d63ce52fb992cd64c",
+    "thumb-principal": "e2b14c7203d7da591d128c548df2aa1ad38e53ce65713129b62cdc974f4953e3"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b318049a0",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7c02779853b2120808d07_AleSocci-GreenPixel_Kayak_13-3939.jpg",
+     "alt": "Pedro Oliva en kayak sur la mer, près de la lave du Kilauea, à Hawaï"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804ca3",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd6be4a8706dfbf2c862b_AleSocci-GreenPixel_Kayak_13-3939AleSocci-GreenPixel_Kayak_13-3939%20-%202560x1000.jpg",
+     "alt": "Pedro Oliva en kayak sur la mer, près de la lave du Kilauea, à Hawaï"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804cb7",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd6d486b66b749ec06649_alesocci-greenpixel_kayak_13-3939%20-%201200x360.jpg",
+     "alt": "Pedro Oliva en kayak sur la mer, près de la lave du Kilauea, à Hawaï"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804996",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd7d94d3d256b2fd9ef926c_AleSocci-GreenPixel_Kayak_13-3939%20-%2019x9.jpg",
+     "alt": "Pedro Oliva en kayak sur la mer, près de la lave du Kilauea, à Hawaï"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804934",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb7c02e79853b05bf808d0b_AleSocci-GreenPixel_Kayak_13-3939_THUMB.jpg",
+     "alt": "Pedro Oliva en kayak sur la mer, près de la lave du Kilauea, à Hawaï"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804709",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "pedalando-na-agua",
+   "lingua": "pt",
+   "antes_sha256": {
+    "foto-principal": "023c91418079acda7c82e4a1fcc71334f283742241c22757de9454bc2e0408d5",
+    "foto-do-destaque-na-home": "fb3c46a2f8d6eaef62e4b7bb57f9358d3335c5c2f49832df0cc0f2a46b865c1e",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "e1966e9bc9b86ccf91bb2446953818153746e52f3f661b721a5bc319e5054d5b",
+    "foto-para-tela-cheia": "b00a4c04eb061a60e930ea457698c0236c02f58e4c9f40b850a9513f4c208a22",
+    "thumb-principal": "1c5f0d83fad1fb2d2419bd11b466dd79b52b21925d6e7d15dc9f7bfcea99e08f"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804b03",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfda91aba6e265287e857d9_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%20MASTER.jpg",
+     "alt": "Arthur Simões com a bicicleta em uma estrada alagada na Índia, durante as monções"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cce",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd3b79ea87f582e0ca9db_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%202560x1000.jpg",
+     "alt": "Arthur Simões com a bicicleta em uma estrada alagada na Índia, durante as monções"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804b37",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfda83e6908070e6c26e345_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%201200x360.jpg",
+     "alt": "Arthur Simões com a bicicleta em uma estrada alagada na Índia, durante as monções"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804b15",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfda87171000a12f4537b8c_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%2017x9.jpg",
+     "alt": "Arthur Simões com a bicicleta em uma estrada alagada na Índia, durante as monções"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804aae",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfda99343526310a9b02fee_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%20THUMB.jpg",
+     "alt": "Arthur Simões com a bicicleta em uma estrada alagada na Índia, durante as monções"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804709",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "pedalando-na-agua",
+   "lingua": "en",
+   "antes_sha256": {
+    "foto-principal": "023c91418079acda7c82e4a1fcc71334f283742241c22757de9454bc2e0408d5",
+    "foto-do-destaque-na-home": "fb3c46a2f8d6eaef62e4b7bb57f9358d3335c5c2f49832df0cc0f2a46b865c1e",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "e1966e9bc9b86ccf91bb2446953818153746e52f3f661b721a5bc319e5054d5b",
+    "foto-para-tela-cheia": "b00a4c04eb061a60e930ea457698c0236c02f58e4c9f40b850a9513f4c208a22",
+    "thumb-principal": "1c5f0d83fad1fb2d2419bd11b466dd79b52b21925d6e7d15dc9f7bfcea99e08f"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804b03",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfda91aba6e265287e857d9_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%20MASTER.jpg",
+     "alt": "Arthur Simões with his bicycle on a flooded road in India, during the monsoon"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cce",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd3b79ea87f582e0ca9db_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%202560x1000.jpg",
+     "alt": "Arthur Simões with his bicycle on a flooded road in India, during the monsoon"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804b37",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfda83e6908070e6c26e345_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%201200x360.jpg",
+     "alt": "Arthur Simões with his bicycle on a flooded road in India, during the monsoon"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804b15",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfda87171000a12f4537b8c_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%2017x9.jpg",
+     "alt": "Arthur Simões with his bicycle on a flooded road in India, during the monsoon"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804aae",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfda99343526310a9b02fee_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%20THUMB.jpg",
+     "alt": "Arthur Simões with his bicycle on a flooded road in India, during the monsoon"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804709",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "pedalando-na-agua",
+   "lingua": "es",
+   "antes_sha256": {
+    "foto-principal": "023c91418079acda7c82e4a1fcc71334f283742241c22757de9454bc2e0408d5",
+    "foto-do-destaque-na-home": "fb3c46a2f8d6eaef62e4b7bb57f9358d3335c5c2f49832df0cc0f2a46b865c1e",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "e1966e9bc9b86ccf91bb2446953818153746e52f3f661b721a5bc319e5054d5b",
+    "foto-para-tela-cheia": "b00a4c04eb061a60e930ea457698c0236c02f58e4c9f40b850a9513f4c208a22",
+    "thumb-principal": "1c5f0d83fad1fb2d2419bd11b466dd79b52b21925d6e7d15dc9f7bfcea99e08f"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804b03",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfda91aba6e265287e857d9_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%20MASTER.jpg",
+     "alt": "Arthur Simões con su bicicleta en una carretera inundada de la India, durante los monzones"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cce",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd3b79ea87f582e0ca9db_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%202560x1000.jpg",
+     "alt": "Arthur Simões con su bicicleta en una carretera inundada de la India, durante los monzones"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804b37",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfda83e6908070e6c26e345_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%201200x360.jpg",
+     "alt": "Arthur Simões con su bicicleta en una carretera inundada de la India, durante los monzones"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804b15",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfda87171000a12f4537b8c_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%2017x9.jpg",
+     "alt": "Arthur Simões con su bicicleta en una carretera inundada de la India, durante los monzones"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804aae",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfda99343526310a9b02fee_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%20THUMB.jpg",
+     "alt": "Arthur Simões con su bicicleta en una carretera inundada de la India, durante los monzones"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804709",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "pedalando-na-agua",
+   "lingua": "fr",
+   "antes_sha256": {
+    "foto-principal": "023c91418079acda7c82e4a1fcc71334f283742241c22757de9454bc2e0408d5",
+    "foto-do-destaque-na-home": "fb3c46a2f8d6eaef62e4b7bb57f9358d3335c5c2f49832df0cc0f2a46b865c1e",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "e1966e9bc9b86ccf91bb2446953818153746e52f3f661b721a5bc319e5054d5b",
+    "foto-para-tela-cheia": "b00a4c04eb061a60e930ea457698c0236c02f58e4c9f40b850a9513f4c208a22",
+    "thumb-principal": "1c5f0d83fad1fb2d2419bd11b466dd79b52b21925d6e7d15dc9f7bfcea99e08f"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804b03",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfda91aba6e265287e857d9_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%20MASTER.jpg",
+     "alt": "Arthur Simões avec son vélo sur une route inondée en Inde, pendant la mousson"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cce",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd3b79ea87f582e0ca9db_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%202560x1000.jpg",
+     "alt": "Arthur Simões avec son vélo sur une route inondée en Inde, pendant la mousson"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804b37",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfda83e6908070e6c26e345_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%201200x360.jpg",
+     "alt": "Arthur Simões avec son vélo sur une route inondée en Inde, pendant la mousson"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804b15",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfda87171000a12f4537b8c_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%2017x9.jpg",
+     "alt": "Arthur Simões avec son vélo sur une route inondée en Inde, pendant la mousson"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804aae",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfda99343526310a9b02fee_Estrada%20alagada%2C%20I%CC%81ndia%2C%202007%20-%20THUMB.jpg",
+     "alt": "Arthur Simões avec son vélo sur une route inondée en Inde, pendant la mousson"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046ea",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "escoltado-no-iemen",
+   "lingua": "pt",
+   "antes_sha256": {
+    "foto-principal": "8d68cc218f06ad0e954fa4caf5505a9a90f02e572c98b4bfccfc5e1d93452bce",
+    "foto-do-destaque-na-home": "2429c7c4cd4505929dc3a0cb3088be3676bba64fc2336a566e3a87ab644c27c1",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "acb6174b754790a86132ecc9e93d04f1b332d9164d82f5dac5e491c4e2addd26",
+    "foto-para-tela-cheia": "3bb07a0a4390528c4b44b3938310c06f2621bb7479c4dc06da71659adb8d88b0",
+    "thumb-principal": "32c240d7da1aefa38f7c19b5036023aeb058c0929fe8de1dc8eb511154d6c95a"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804aff",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfdaacb71000af4155382cf_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%2016x9.jpg",
+     "alt": "Soldados do exército do Iêmen posam ao redor da bicicleta e no carro que escoltaram Arthur Simões"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cd1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd37fb9b05d01cf423f38_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%202560x1000.jpg",
+     "alt": "Soldados do exército do Iêmen posam ao redor da bicicleta e no carro que escoltaram Arthur Simões"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804b0d",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfdab21ba6e266074e86124_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%201200x360.jpg",
+     "alt": "Soldados do exército do Iêmen posam ao redor da bicicleta e no carro que escoltaram Arthur Simões"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804b0f",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfdab641c26ab2e2206ad70_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%2017x9.jpg",
+     "alt": "Soldados do exército do Iêmen posam ao redor da bicicleta e no carro que escoltaram Arthur Simões"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804aac",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfdab8071000a8f3c538453_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%20THUMB.jpg",
+     "alt": "Soldados do exército do Iêmen posam ao redor da bicicleta e no carro que escoltaram Arthur Simões"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046ea",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "escoltado-no-iemen",
+   "lingua": "en",
+   "antes_sha256": {
+    "foto-principal": "8d68cc218f06ad0e954fa4caf5505a9a90f02e572c98b4bfccfc5e1d93452bce",
+    "foto-do-destaque-na-home": "2429c7c4cd4505929dc3a0cb3088be3676bba64fc2336a566e3a87ab644c27c1",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "acb6174b754790a86132ecc9e93d04f1b332d9164d82f5dac5e491c4e2addd26",
+    "foto-para-tela-cheia": "3bb07a0a4390528c4b44b3938310c06f2621bb7479c4dc06da71659adb8d88b0",
+    "thumb-principal": "32c240d7da1aefa38f7c19b5036023aeb058c0929fe8de1dc8eb511154d6c95a"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804aff",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfdaacb71000af4155382cf_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%2016x9.jpg",
+     "alt": "Yemeni army soldiers pose beside a bicycle and on the car that escorted Arthur Simões"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cd1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd37fb9b05d01cf423f38_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%202560x1000.jpg",
+     "alt": "Yemeni army soldiers pose beside a bicycle and on the car that escorted Arthur Simões"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804b0d",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfdab21ba6e266074e86124_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%201200x360.jpg",
+     "alt": "Yemeni army soldiers pose beside a bicycle and on the car that escorted Arthur Simões"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804b0f",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfdab641c26ab2e2206ad70_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%2017x9.jpg",
+     "alt": "Yemeni army soldiers pose beside a bicycle and on the car that escorted Arthur Simões"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804aac",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfdab8071000a8f3c538453_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%20THUMB.jpg",
+     "alt": "Yemeni army soldiers pose beside a bicycle and on the car that escorted Arthur Simões"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046ea",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "escoltado-no-iemen",
+   "lingua": "es",
+   "antes_sha256": {
+    "foto-principal": "8d68cc218f06ad0e954fa4caf5505a9a90f02e572c98b4bfccfc5e1d93452bce",
+    "foto-do-destaque-na-home": "2429c7c4cd4505929dc3a0cb3088be3676bba64fc2336a566e3a87ab644c27c1",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "acb6174b754790a86132ecc9e93d04f1b332d9164d82f5dac5e491c4e2addd26",
+    "foto-para-tela-cheia": "3bb07a0a4390528c4b44b3938310c06f2621bb7479c4dc06da71659adb8d88b0",
+    "thumb-principal": "32c240d7da1aefa38f7c19b5036023aeb058c0929fe8de1dc8eb511154d6c95a"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804aff",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfdaacb71000af4155382cf_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%2016x9.jpg",
+     "alt": "Soldados del ejército de Yemen posan junto a la bicicleta y en el vehículo que escoltó a Arthur Simões"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cd1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd37fb9b05d01cf423f38_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%202560x1000.jpg",
+     "alt": "Soldados del ejército de Yemen posan junto a la bicicleta y en el vehículo que escoltó a Arthur Simões"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804b0d",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfdab21ba6e266074e86124_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%201200x360.jpg",
+     "alt": "Soldados del ejército de Yemen posan junto a la bicicleta y en el vehículo que escoltó a Arthur Simões"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804b0f",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfdab641c26ab2e2206ad70_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%2017x9.jpg",
+     "alt": "Soldados del ejército de Yemen posan junto a la bicicleta y en el vehículo que escoltó a Arthur Simões"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804aac",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfdab8071000a8f3c538453_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%20THUMB.jpg",
+     "alt": "Soldados del ejército de Yemen posan junto a la bicicleta y en el vehículo que escoltó a Arthur Simões"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046ea",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "escoltado-no-iemen",
+   "lingua": "fr",
+   "antes_sha256": {
+    "foto-principal": "8d68cc218f06ad0e954fa4caf5505a9a90f02e572c98b4bfccfc5e1d93452bce",
+    "foto-do-destaque-na-home": "2429c7c4cd4505929dc3a0cb3088be3676bba64fc2336a566e3a87ab644c27c1",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "acb6174b754790a86132ecc9e93d04f1b332d9164d82f5dac5e491c4e2addd26",
+    "foto-para-tela-cheia": "3bb07a0a4390528c4b44b3938310c06f2621bb7479c4dc06da71659adb8d88b0",
+    "thumb-principal": "32c240d7da1aefa38f7c19b5036023aeb058c0929fe8de1dc8eb511154d6c95a"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804aff",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfdaacb71000af4155382cf_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%2016x9.jpg",
+     "alt": "Des soldats de l’armée yéménite posent près du vélo et sur la voiture qui a escorté Arthur Simões"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804cd1",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd37fb9b05d01cf423f38_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%202560x1000.jpg",
+     "alt": "Des soldats de l’armée yéménite posent près du vélo et sur la voiture qui a escorté Arthur Simões"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804b0d",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfdab21ba6e266074e86124_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%201200x360.jpg",
+     "alt": "Des soldats de l’armée yéménite posent près du vélo et sur la voiture qui a escorté Arthur Simões"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804b0f",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfdab641c26ab2e2206ad70_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%2017x9.jpg",
+     "alt": "Des soldats de l’armée yéménite posent près du vélo et sur la voiture qui a escorté Arthur Simões"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b31804aac",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cfdab8071000a8f3c538453_Escoltado%20pelo%20exe%CC%81rcito%2C%20Ie%CC%82men%2C%202008%20-%20THUMB.jpg",
+     "alt": "Des soldats de l’armée yéménite posent près du vélo et sur la voiture qui a escorté Arthur Simões"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c0",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "uma-manha-especial",
+   "lingua": "pt",
+   "antes_sha256": {
+    "foto-principal": "e631facdfee0d991b4ca55b034aeb1b6fff7fc6f0f0211ab07adab83f0394563",
+    "foto-do-destaque-na-home": "4d6ec45da23764d4f1677f84d3742498808b4a1667210dd7c7acdcdc924ba7bf",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "6077ddbe9f8a06fc71cf8965d5a451ea49a7095c05595a9c775ca6c850deb278",
+    "foto-para-tela-cheia": "e0a708730e27b9819b6c366c2e29810aa9dbd128d15a8cb4b4df64fd3aee9eea",
+    "thumb-principal": "2cdd2c744278e9dbab68985be401d335f1aa2b05526a5c3af8c0fe8d806eb500"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804917",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb4f6884a39d42b62870190_4V0A9903_4000px.jpg",
+     "alt": "Torres de granito do Fitz Roy ao amanhecer, no Parque Nacional Los Glaciares, Argentina"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804c89",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd4ee86b66b70adc063d0_4V0A9903_4000px%20-%202560x1000.jpg",
+     "alt": "Torres de granito do Fitz Roy ao amanhecer, no Parque Nacional Los Glaciares, Argentina"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804ab9",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf84520c3058ebe74aab11d_4V0A9903_1200x360.jpg",
+     "alt": "Torres de granito do Fitz Roy ao amanhecer, no Parque Nacional Los Glaciares, Argentina"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804994",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd7dc843d256b4f9fef93ea_4V0A9903_4000px%20-%2019x9.jpg",
+     "alt": "Torres de granito do Fitz Roy ao amanhecer, no Parque Nacional Los Glaciares, Argentina"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b3180493f",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd57eeffdf7e5ac8c00f1e9_4V0A9903_4000px%20-%20THUMB.jpg",
+     "alt": "Torres de granito do Fitz Roy ao amanhecer, no Parque Nacional Los Glaciares, Argentina"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "uma-manha-especial",
+   "lingua": "en",
+   "antes_sha256": {
+    "foto-principal": "e631facdfee0d991b4ca55b034aeb1b6fff7fc6f0f0211ab07adab83f0394563",
+    "foto-do-destaque-na-home": "4d6ec45da23764d4f1677f84d3742498808b4a1667210dd7c7acdcdc924ba7bf",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "6077ddbe9f8a06fc71cf8965d5a451ea49a7095c05595a9c775ca6c850deb278",
+    "foto-para-tela-cheia": "e0a708730e27b9819b6c366c2e29810aa9dbd128d15a8cb4b4df64fd3aee9eea",
+    "thumb-principal": "2cdd2c744278e9dbab68985be401d335f1aa2b05526a5c3af8c0fe8d806eb500"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804917",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb4f6884a39d42b62870190_4V0A9903_4000px.jpg",
+     "alt": "Granite towers of Fitz Roy at dawn, Los Glaciares National Park, Argentina"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804c89",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd4ee86b66b70adc063d0_4V0A9903_4000px%20-%202560x1000.jpg",
+     "alt": "Granite towers of Fitz Roy at dawn, Los Glaciares National Park, Argentina"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804ab9",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf84520c3058ebe74aab11d_4V0A9903_1200x360.jpg",
+     "alt": "Granite towers of Fitz Roy at dawn, Los Glaciares National Park, Argentina"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804994",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd7dc843d256b4f9fef93ea_4V0A9903_4000px%20-%2019x9.jpg",
+     "alt": "Granite towers of Fitz Roy at dawn, Los Glaciares National Park, Argentina"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b3180493f",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd57eeffdf7e5ac8c00f1e9_4V0A9903_4000px%20-%20THUMB.jpg",
+     "alt": "Granite towers of Fitz Roy at dawn, Los Glaciares National Park, Argentina"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "uma-manha-especial",
+   "lingua": "es",
+   "antes_sha256": {
+    "foto-principal": "e631facdfee0d991b4ca55b034aeb1b6fff7fc6f0f0211ab07adab83f0394563",
+    "foto-do-destaque-na-home": "4d6ec45da23764d4f1677f84d3742498808b4a1667210dd7c7acdcdc924ba7bf",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "6077ddbe9f8a06fc71cf8965d5a451ea49a7095c05595a9c775ca6c850deb278",
+    "foto-para-tela-cheia": "e0a708730e27b9819b6c366c2e29810aa9dbd128d15a8cb4b4df64fd3aee9eea",
+    "thumb-principal": "2cdd2c744278e9dbab68985be401d335f1aa2b05526a5c3af8c0fe8d806eb500"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804917",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb4f6884a39d42b62870190_4V0A9903_4000px.jpg",
+     "alt": "Torres de granito del Fitz Roy al amanecer, Parque Nacional Los Glaciares, Argentina"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804c89",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd4ee86b66b70adc063d0_4V0A9903_4000px%20-%202560x1000.jpg",
+     "alt": "Torres de granito del Fitz Roy al amanecer, Parque Nacional Los Glaciares, Argentina"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804ab9",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf84520c3058ebe74aab11d_4V0A9903_1200x360.jpg",
+     "alt": "Torres de granito del Fitz Roy al amanecer, Parque Nacional Los Glaciares, Argentina"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804994",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd7dc843d256b4f9fef93ea_4V0A9903_4000px%20-%2019x9.jpg",
+     "alt": "Torres de granito del Fitz Roy al amanecer, Parque Nacional Los Glaciares, Argentina"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b3180493f",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd57eeffdf7e5ac8c00f1e9_4V0A9903_4000px%20-%20THUMB.jpg",
+     "alt": "Torres de granito del Fitz Roy al amanecer, Parque Nacional Los Glaciares, Argentina"
+    }
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c0",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "uma-manha-especial",
+   "lingua": "fr",
+   "antes_sha256": {
+    "foto-principal": "e631facdfee0d991b4ca55b034aeb1b6fff7fc6f0f0211ab07adab83f0394563",
+    "foto-do-destaque-na-home": "4d6ec45da23764d4f1677f84d3742498808b4a1667210dd7c7acdcdc924ba7bf",
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": "6077ddbe9f8a06fc71cf8965d5a451ea49a7095c05595a9c775ca6c850deb278",
+    "foto-para-tela-cheia": "e0a708730e27b9819b6c366c2e29810aa9dbd128d15a8cb4b4df64fd3aee9eea",
+    "thumb-principal": "2cdd2c744278e9dbab68985be401d335f1aa2b05526a5c3af8c0fe8d806eb500"
+   },
+   "fieldData": {
+    "foto-principal": {
+     "fileId": "64deae264b5dc28b31804917",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cb4f6884a39d42b62870190_4V0A9903_4000px.jpg",
+     "alt": "Tours de granit du Fitz Roy à l’aube, parc national Los Glaciares, Argentine"
+    },
+    "foto-do-destaque-na-home": {
+     "fileId": "64deae264b5dc28b31804c89",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5d2bd4ee86b66b70adc063d0_4V0A9903_4000px%20-%202560x1000.jpg",
+     "alt": "Tours de granit du Fitz Roy à l’aube, parc national Los Glaciares, Argentine"
+    },
+    "foto-1200x360-1000x300-para-destaque-na-pagina-de-conteudo": {
+     "fileId": "64deae264b5dc28b31804ab9",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cf84520c3058ebe74aab11d_4V0A9903_1200x360.jpg",
+     "alt": "Tours de granit du Fitz Roy à l’aube, parc national Los Glaciares, Argentine"
+    },
+    "foto-para-tela-cheia": {
+     "fileId": "64deae264b5dc28b31804994",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd7dc843d256b4f9fef93ea_4V0A9903_4000px%20-%2019x9.jpg",
+     "alt": "Tours de granit du Fitz Roy à l’aube, parc national Los Glaciares, Argentine"
+    },
+    "thumb-principal": {
+     "fileId": "64deae264b5dc28b3180493f",
+     "url": "https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5cd57eeffdf7e5ac8c00f1e9_4V0A9903_4000px%20-%20THUMB.jpg",
+     "alt": "Tours de granit du Fitz Roy à l’aube, parc national Los Glaciares, Argentine"
+    }
+   }
+  }
+ ]
+}
