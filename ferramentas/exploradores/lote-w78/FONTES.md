@@ -58,6 +58,7 @@ O Commons não abriu por WebFetch (categorias, arquivo e busca). Nenhum retrato 
 Ano: não está no repositório.
 
 ## Para a segunda leitura
+Respondido em 25/12/2026: ver `SEGUNDA-LEITURA.md`, que também traz as fontes novas. Onde este arquivo e aquele divergem, vale aquele.
 1. **Guidon, debate:** é a parte mais delicada. Conferir se os dois lados estão justos. A resposta de 1996, o artigo dos macacos e o de 2021 só foram vistos em resumo ou trecho. A frase "a maioria não aceita" apoia-se em Pesquisa FAPESP.
 2. **Guidon, Zabelê:** apoiado sobretudo em um artigo, que cita Pompa (1987). Conferir o tom.
 3. **Guidon, ano da mudança:** o texto usa 1993; não diz que há quem escreva 1990.
