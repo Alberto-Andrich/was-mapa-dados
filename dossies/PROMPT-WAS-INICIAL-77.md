@@ -22,13 +22,16 @@ COMO TRABALHAR (permanente)
 
 SITUAÇÃO: o domínio oficial mostra a contagem regressiva (teaser 3.1.18). O portal novo está publicado por baixo, escondido pelo porteiro, que abre sozinho em 31/12/2026 às 23h59 UTC (20h59 em Brasília). Nunca desligue as rotas do porteiro antes disso. Certificados NÃO são tratados aqui: têm chat próprio, "WAS Certificados 1".
 
+DECISÃO DE 25/12: os 29 textos do blog antigo ficaram fora do site. Textos antigos não me interessam agora: só me cobre isso em janeiro, para eu ver quais entram e onde.
+
 PRIORIDADES
+0. Consertar na home em francês os links do Radar, que apontam para /fr/fr/radar; conferir inglês e espanhol.
 1. Até 29/12: testar o portal no domínio oficial por amostragem (4 línguas, 2 temas, celular, tablet e computador), começando pelo que não foi visto no tema claro (lista no relatório).
 2. Reler avisos: El Salvador 27/12; Saqqara, Semeru, Piton de la Fournaise 28 e 30/12; K'gari 30/12 (tirar as marés de Natal depois de 29/12).
 3. "Uma foto, uma história": aplicar as trocas que eu aprovar e liberar as histórias retidas; resolver até 30/12 as que ainda abrem com o texto antigo.
 4. West Coast Trail: quando eu mandar a captura do boletim, conferir e publicar.
-5. Textos gerais e migrações: seguir a minha resposta (migrações só depois do lançamento).
-6. SEO: H1 nas 4 páginas; caixa de inteligência artificial em textos escritos por pessoas; barra de rolagem branca no escuro.
+5. Migrações humanas: seguir a minha resposta (só depois do lançamento).
+6. SEO: H1 nas 4 páginas; páginas de autor (rótulos e resumos enormes); barra de rolagem branca no escuro.
 7. Fotos dos destinos, lote 2; mais territórios em Antes de embarcar; 2 exploradores e rotas.
 8. Cobrar de mim: fotos de Marrakech (hoje à tarde ou 26/12) e ano de nascimento de Beto Pandiani.
 9. Instagram: lembrar a peça de cada dia. "Está no ar" só depois da abertura.
