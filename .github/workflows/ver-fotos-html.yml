@@ -1,0 +1,19 @@
+# 25/12/2026: mostra no log as etiquetas <img> de até 5 páginas do espelho, como o Webflow as entrega. Só lê; nada é gravado.
+# Desfazer: apagar este arquivo.
+name: Ver fotos no HTML
+on:
+  workflow_dispatch:
+    inputs:
+      paginas: { description: 'endereços separados por espaço, ex.: /historias/paepalanthus /fr', required: true }
+permissions: {}
+jobs:
+  ver:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env:
+          PAGINAS: ${{ inputs.paginas }}
+        run: |
+          set -f
+          for p in $(echo "$PAGINAS" | cut -d' ' -f1-5); do case "$p" in /*) ;; *) continue;; esac
+            echo "== $p"; curl -sL --compressed "https://was-mirror.webflow.io$p" | grep -oE '<img[^>]*>' | cut -c1-700 | head -40; sleep 1; done
