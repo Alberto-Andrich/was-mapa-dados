@@ -448,3 +448,14 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - FIM DO WAS INICIAL 76. Próximo: WAS Inicial 77.
 - 11h48: 29 textos do blog antigo fora do site (despublicados, 0 na busca, endereços levam à página inicial, 4 línguas). Porteiro testado: 25.580 pedidos iguais, 232 mudaram, 0 erro. Publicado 2 vezes.
 - ACHADO 11h47, home em francês: os links do Radar ("Voir tout le Radar" e "Mémoire du Radar") apontam para /fr/fr/radar. Consertar e ver en e es.
+
+## 25/12/2026, tarde (chat 77)
+- 13h05, 13h06 e 13h09: PUBLICADO (espelho e oficial, atrás do porteiro). Radar 1.0.14: em /en, /es e /fr os botões saíam com a língua dobrada, não só em francês. Destinos da home (atlas 1.0.39): em en, es e fr os cartões iam para a página em português. Livros da home 1.0.3: estante e selos nas 4 línguas. Menu 3.58, Plantão da home 1.0.8 e calendário 1.2.3: barra de rolagem discreta. Plantão 1.0.27. Galerias: siteregistrados 1.0.1. Páginas de autor: rótulos nas 4 línguas (gravados no Webflow), seção vazia some, título fora da logo. "O que fazemos": subtítulos legíveis no claro, frases coladas separadas, 3 erros de português. Thistlegorm: crédito certo (Wikicomman) em en, es e fr, e descrição nova da foto. Antes e depois: backup-webflow/radar-prefixo-2026-12-25, rodapes-2026-12-25-1245, autores-rotulos-2026-12-25, o-que-fazemos-2026-12-25.
+- Porteiro: H1 de verdade em was-logo, explorers-and-adventurers, activity-history e páginas de autor. /world/itineraries fica de fora: é desenhada inteira por script. Teaser conferido depois (en e fr, contagem certa).
+- TESTE NO TEMA CLARO: vistos e certos Expedições (celular, en), Heróis (celular, es), K'gari (tablet, fr), página 404 (fr), busca (tablet, es), home (celular, 4 línguas menos es). Falta: computador e mais amostras no escuro.
+- Cloudflare: das 12h27 às 12h58 uma publicação ficou presa; soltou com um envio novo.
+- FALTA LIGAR (arquivos no ar, prontos): outros-servicos-1.0.12 nas outras páginas de serviço, burocracia-1.0.26 em /travel-requirements e 8 fichas, bib-complemento-1.0.2 na Biblioteca. Guia: ferramentas/consertos-2026-12-25/LINGUAS.md. Também: dois alts dos cartões do CMS em português na home em francês (Puncak Jaya, Ojos del Salado).
+- FOTOS DOS DESTINOS, LOTE 2: busca disparada às 12h55. Próximo: passo 2 de ferramentas/fotos-guias/lote2-2026-12-25/LEIA.md. As folhas do lote 1 foram para ferramentas/fotos-guias/folhas-antigas (nada apagado).
+- SEO, depois do lançamento: links da home ainda usam /mundo-was/ e /conteudo/, que passam por um desvio 301.
+- PERGUNTA NOVA: o rodapé tem o ícone do Facebook apontando para a página antiga (facebook.com/worldadventuresociety), que a WAS não tem mais. Tirar o ícone até a página nova existir?
+- PERGUNTA NOVA: /world/itineraries é uma ferramenta marcada como "teste" e em francês abre em português. Deixar no ar no dia 31 ou esconder?
