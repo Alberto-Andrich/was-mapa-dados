@@ -1,0 +1,87 @@
+# Fotos do lote W75c de Grandes exploradores (2026-12-24). Mesmo formato de ferramentas/fotos-leves/commons-capas-2.txt:
+# 1 nome de arquivo do Commons por linha; # é ignorado. Saída: v1/leves-h/<chave>-1600.webp e -800.webp.
+# Ordem do comentário: perfil, posição | chave | crédito com autor e licença | página no Commons | nota.
+
+# ralph-plaisted, principal | North_Pole__Arctic_Ocean__sea_ice_04-7c3ab8db | Gelo no Polo Norte, 17 de abril de 1990. Foto de Lorenz King (Matti&Keti). Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:North_Pole%2C_Arctic_Ocean%2C_sea_ice_04.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+North Pole, Arctic Ocean, sea ice 04.jpg
+
+# ralph-plaisted, segunda | Sea_ice_terrain-f2a5a0b9 | Gelo do mar de Beaufort, primavera de 1949. Foto de Harley D. Nygren (NOAA). Domínio público. | https://commons.wikimedia.org/wiki/File:Sea_ice_terrain.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Sea ice terrain.jpg
+
+# jean-philippe-lauer, principal | 62_Meter_hoch_ist_die_Stufenpyramide_in_Sakkara__05-97ae4d1f | Pirâmide de degraus de Saqqara. Foto de Holger Uwe Schmitt. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:62_Meter_hoch_ist_die_Stufenpyramide_in_Sakkara._05.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+62 Meter hoch ist die Stufenpyramide in Sakkara. 05.jpg
+
+# jean-philippe-lauer, segunda | Khaemwaset_Restoration_Text_on_Pyramid_of_Unas_1-d0ed59b0 | Face sul da pirâmide de Unas, fevereiro de 2025. Foto de DominicPerryEgyptPodcast. Licença CC0. | https://commons.wikimedia.org/wiki/File:Khaemwaset_Restoration_Text_on_Pyramid_of_Unas_1.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Khaemwaset Restoration Text on Pyramid of Unas 1.jpg
+
+# khaemwaset, principal | Khaemwaset_Restoration_Text_on_Pyramid_of_Unas_1-d0ed59b0 | Face sul da pirâmide de Unas, fevereiro de 2025. Foto de DominicPerryEgyptPodcast. Licença CC0. | https://commons.wikimedia.org/wiki/File:Khaemwaset_Restoration_Text_on_Pyramid_of_Unas_1.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Khaemwaset Restoration Text on Pyramid of Unas 1.jpg
+
+# khaemwaset, segunda | By_ovedc_-_Serapeum_of_Saqqara_-_04-68a4a6ec | Sarcófago de um touro Ápis no Serapeum de Saqqara, outubro de 2017. Foto de Ovedc. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:By_ovedc_-_Serapeum_of_Saqqara_-_04.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+By ovedc - Serapeum of Saqqara - 04.jpg
+
+# ahmed-hassanein, principal | Ourini_Arch_at_sunset__Ennedi__Chad__40598172781_-25a29ecf | Arco de Ourini, no Ennedi, Chade. Foto de Valerian Guillot. Licença CC BY 2.0. | https://commons.wikimedia.org/wiki/File:Ourini_Arch_at_sunset%2C_Ennedi%2C_Chad_(40598172781).jpg | há só a de 1600; FALTA a de 800
+Ourini Arch at sunset, Ennedi, Chad (40598172781).jpg
+
+# ahmed-hassanein, segunda | Pyramids_of_Giza_and_boat_pit-71639b62 | Pirâmides de Gizé. Foto de kallerna. Licença CC BY-SA 3.0. | https://commons.wikimedia.org/wiki/File:Pyramids_of_Giza_and_boat_pit.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Pyramids of Giza and boat pit.jpg
+
+# leo-africanus, principal | Fez_Medina__Morocco__6343784162_-4f05fd2b | Curtume de Fez, Marrocos. Foto de yeowatzup. Licença CC BY 2.0. | https://commons.wikimedia.org/wiki/File:Fez_Medina%2C_Morocco_(6343784162).jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Fez Medina, Morocco (6343784162).jpg
+
+# leo-africanus, segunda | Alhambra_Granada_Mirador_san_Nicolas-5eb481f7 | Alhambra de Granada, Espanha. Foto de Jebulon. Domínio público. | https://commons.wikimedia.org/wiki/File:Alhambra_Granada_Mirador_san_Nicolas.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Alhambra Granada Mirador san Nicolas.jpg
+
+# al-biruni, principal | Varanasi_2010_ghats1-5f00881c | Ghats de Varanasi, Índia, 2010. Foto de Marcin Białek. Licença CC BY-SA 3.0. | https://commons.wikimedia.org/wiki/File:Varanasi_2010_ghats1.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Varanasi 2010 ghats1.jpg
+
+# al-biruni, segunda | Registan_01-73379c59 | Praça Registan, Samarcanda. Foto de Bernard Gagnon. Licença CC0. | https://commons.wikimedia.org/wiki/File:Registan_01.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Registan 01.jpg
+
+# shoqan-walikhanov, principal | Charyn_Canyon__Kazakhstan_02-aaa16d66 | Cânion Charyn, Cazaquistão. Foto de Bgag. Licença CC0. | https://commons.wikimedia.org/wiki/File:Charyn_Canyon%2C_Kazakhstan_02.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Charyn Canyon, Kazakhstan 02.jpg
+
+# shoqan-walikhanov, segunda | Riding_at_Song_Kol_lake-894ee302 | Cavaleiros no lago Song-Kul, Quirguistão. Foto de Kondephy. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:Riding_at_Song_Kol_lake.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Riding at Song Kol lake.jpg
+
+# radhanath-sikdar, principal | Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006-54139977 | Face norte do Everest, Tibete, 2006. Foto de Luca Galuzzi - www.galuzzi.it. Licença CC BY-SA 2.5. | https://commons.wikimedia.org/wiki/File:Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg
+
+# radhanath-sikdar, segunda | Kangchenjunga-from-Gangtok-af6a442b | Kangchenjunga visto de Gangtok, Sikkim. Foto de Johannes Bahrdt. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:Kangchenjunga-from-Gangtok.jpg | FALTA BAIXAR em leves-h; já usada no guia do Kangchenjunga
+Kangchenjunga-from-Gangtok.jpg
+
+# ali-wallace, principal | Piaynemo_Raja_Ampat-84eaa98f | Ilhas de Piaynemo, Raja Ampat, Indonésia. Foto de Rolandandika. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:Piaynemo_Raja_Ampat.jpg | FALTA BAIXAR em leves-h; já usada no guia de Raja Ampat
+Piaynemo Raja Ampat.jpg
+
+# ali-wallace, segunda | Over_borneo-4f8bf0fc | Floresta de Ulu Temburong, Bornéu. Foto de Brendan. Licença CC BY-SA 2.0. | https://commons.wikimedia.org/wiki/File:Over_borneo.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Over borneo.jpg
+
+# te-rangi-hiroa, principal | Maina_Island__Aitutaki_Lagoon__Cook_Islands-d23c3ea2 | Ilhota Maina, lagoa de Aitutaki, Ilhas Cook. Foto de Patrick Nunn. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:Maina_Island%2C_Aitutaki_Lagoon%2C_Cook_Islands.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Maina Island, Aitutaki Lagoon, Cook Islands.jpg
+
+# te-rangi-hiroa, segunda | Canoes_near_Tahiti__Drawing_by_Tupaia__c__1769-5b2d5888 | Canoas perto de Taiti, c. 1769. Desenho de Tupaia, British Library. Domínio público. | https://commons.wikimedia.org/wiki/File:Canoes_near_Tahiti._Drawing_by_Tupaia%2C_c._1769.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Canoes near Tahiti. Drawing by Tupaia, c. 1769.jpg
+
+# julio-c-tello, principal | Nevado_Piramide_de_Garcilaso_desde_la_laguna_Par_n-162e7c0f | Pirámide de Garcilaso, Cordilheira Branca, Peru. Foto de PercyDextre. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:Nevado_Piramide_de_Garcilaso_desde_la_laguna_Par%C3%B3n.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Nevado Piramide de Garcilaso desde la laguna Parón.jpg
+
+# julio-c-tello, segunda | L_neas_de_Nazca__Nazca__Per___2015-07-29__DD_52-c5bda120 | Beija-flor de Nazca, Peru, 2015. Foto de Diego Delso. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca%2C_Nazca%2C_Per%C3%BA%2C_2015-07-29%2C_DD_52.JPG | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 52.JPG
+
+# ida-pfeiffer, principal | Over_borneo-4f8bf0fc | Floresta de Ulu Temburong, Bornéu. Foto de Brendan. Licença CC BY-SA 2.0. | https://commons.wikimedia.org/wiki/File:Over_borneo.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Over borneo.jpg
+
+# ida-pfeiffer, segunda | Tsingy_de_Bemaraha_Strict_Nature_Reserve-47450095 | Tsingy de Bemaraha, Madagascar. Foto de ASMaloney. Domínio público. | https://commons.wikimedia.org/wiki/File:Tsingy_de_Bemaraha_Strict_Nature_Reserve.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Tsingy de Bemaraha Strict Nature Reserve.jpg
+
+# emil-racovita, principal | La_Belgica_1898-d1503074 | O navio Belgica no gelo, 1898. Fotógrafo não identificado. Domínio público. | https://commons.wikimedia.org/wiki/File:La_Belgica_1898.jpg | há só a de 1600; FALTA a de 800
+La Belgica 1898.jpg
+
+# emil-racovita, segunda | Cuevas_del_Drach__35534457390_-a23da136 | Lago nas Cuevas del Drach, Maiorca. Foto de Sergiy Galyonkin. Licença CC BY-SA 2.0. | https://commons.wikimedia.org/wiki/File:Cuevas_del_Drach_(35534457390).jpg | FALTA BAIXAR em leves-h; já usada no guia das Cuevas del Drach
+Cuevas del Drach (35534457390).jpg
+
+# dorothy-garrod, principal | Rock_of_Gibraltar_South_View-2b54e66 | Rochedo de Gibraltar visto do sul. Foto de Joe Vinent. Licença CC BY 3.0. | https://commons.wikimedia.org/wiki/File:Rock_of_Gibraltar_South_View.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Rock of Gibraltar South View.jpg
+
+# dorothy-garrod, segunda | Roque_Saint-Christophe-378821fc | La Roque Saint-Christophe, vale do Vézère, França. Foto de Wester. Licença CC BY 2.5. | https://commons.wikimedia.org/wiki/File:Roque_Saint-Christophe.jpg | já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote
+Roque Saint-Christophe.jpg

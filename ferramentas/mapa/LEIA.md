@@ -1,3 +1,46 @@
+# Mapa da aventura: v99, cards novos, lugares da vida, teses, fotos e avisos (24/12/2026)
+
+Aprovado pelo Alberto (16h52, 16h55 e 17h06). **Ainda não aplicado.** Contém a v98: aplicar só a v99.
+
+| Peça | O que faz |
+|---|---|
+| `ferramentas/mapa/versao_99.py` | Gera `mapa-aventura-v99.js` a partir da v98. Nunca editar o .js |
+| `v1/mapa-aventura/exploradores/exploradores-2-*.json` | Exploradores com a ficha (nascimento, morte, idade, grande feito, quem passou por aqui). O `-1-` continua, para a v98 |
+| `v1/mapa-aventura/exploradores/exploradores-vida-2-*.json` | Lugares da vida e teses. Só é pedido quando alguém abre um explorador |
+| `v1/mapa-aventura/guias/fotos/{língua}-{0..15}.json` | Até 8 fotos por guia. O mapa pede só o pedaço do guia aberto |
+| `mapa-vulcoes-v4`, `mapa-cumes-v3`, `i18n/dados-v2-*` | Fichas conferidas (`VULCOES-V4.md`). As três trocas vão sempre juntas |
+
+- **Explorador:** foto em pé, inteira, com a ficha ao lado. Lugares da vida numerados e ligados por linha; “Ver todos no mapa”.
+- **Teses:** ponto tracejado com “?”, sempre com o que diz a maioria dos historiadores e as fontes dos dois lados.
+- **Lugares:** “Quem passou por aqui”. Fotos lado a lado com três ou mais; tocar amplia.
+- **Aviso no card do guia:** guia sem aviso próprio herda o `al` da ficha ligada (K2, Yasur, Orizaba e mais 6): mesma caixa, sem o resumo que convida, com ⚠ na busca e no botão. As outras fichas do mesmo guia também perdem meses e “o que fazer”. É feito no JS, com os dados do dia: ficha que ganhar `al` já passa o aviso ao guia.
+- **Fotos no foco:** `gerar_guias.py` guarda o foco também quando a foto já está no corpo do guia.
+
+**Câmera (defeitos achados e consertados)**
+1. `evCam` prendia a latitude em 76°: Thank God Harbor (81,6° N) ficava fora da tela.
+2. `restrPlano` contava a altura inteira do mapa, mesmo com o card cobrindo a metade de baixo. Agora conta a parte livre.
+3. Um toque no meio de um voo encerrava o voo antigo ainda de longe; esse fim abria a visão mundial por cima do voo novo (Pinzón). O começo de um voo novo não troca mais de mapa (vale só para voos; os botões de zoom seguem como na v98). O defeito já existia na v98, com menos ocasiões de aparecer.
+4. Quem deu a volta ao mundo ficava com o ponto aberto em outra cópia do mundo.
+5. No polo, o zoom do mapa plano fica limitado; muito de perto, o ponto saía da tela.
+
+**Aplicar**
+1. Enviar ao GitHub os arquivos da tabela, `ferramentas/mapa/`, `ferramentas/mapa-exploradores/` e os workflows `mapa-guias.yml` e `mapa-exploradores.yml`.
+2. Rodar “Mapa: guias” e depois “Mapa: exploradores”. A primeira põe as fotos do lote 1 nos cards.
+3. Esperar o Worker responder 200 em `mapa-aventura-v99.js`, `mapa-vulcoes-v4.json`, `mapa-cumes-v3.json`, `i18n/dados-v2-en.json`, `exploradores/exploradores-2-pt.json`, `exploradores/exploradores-vida-2-pt.json` e `guias/fotos/pt-0.json`.
+4. No rodapé da página do Mapa da aventura (id `6b072e4ec1da4130bfc80325`), trocar só `mapa-aventura-v98.js` por `mapa-aventura-v99.js`. Publicar e olhar uma vez em cada tema.
+
+**Desfazer:** voltar a linha para `v98`. Nenhum arquivo que a v98 lê mudou de nome ou de formato. Atenção: a v98 volta a mostrar as fichas antigas de vulcões e cumes, sem os avisos novos.
+
+**Testes (24 e 25/12/2026):** Playwright, Chromium simulado, página de teste com os mesmos ids da de verdade, satélite trocado por cor lisa. Scripts e capturas em `/home/claude/w75/mapa99/` (não vão ao repo).
+- Exploradores, lugares, teses, fotos (`t2.py`): 6 combinações nas 4 línguas, claro e escuro, 360, 390 e 1440, sem falha na última rodada de cada uma.
+- Cards dos 255 exploradores (`t1.py`): francês 360 claro e inglês 1440 escuro, 518 de 518. Português e espanhol em 360 não foram rodados até o fim.
+- Avisos nos 9 guias (`av9.py`): 558 de 558. Vulcões e cumes (`v4.py`): 740 de 741; a falha é do teste, que abriu outro lugar ao buscar “Aso”.
+- Lugares e teses perto dos polos: 273 de 273. Toque no meio de um voo: 10 de 10 (antes, 6 de 10).
+- O que já existia na v98 (`reg.py`): círculos, busca, flor, card, links, globo e falha de arquivo.
+- **Não visto:** celular de verdade, satélite de verdade e o menu do site por cima.
+
+---
+
 # Mapa da aventura: v98, camada Exploradores (24/12/2026)
 
 Pedido do Alberto: cada explorador na cidade em que nasceu. **Nada foi aplicado nem publicado.** A v98 contém a v96 e a v97: aplicar só a v98.

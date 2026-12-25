@@ -1,4 +1,4 @@
-# 24/12/2026 (Alberto: exploradores no Mapa da aventura, "e o mapa atualiza automaticamente"). Refaz v1/mapa-aventura/exploradores/exploradores-1-{pt,en,es,fr}.json.
+# 24/12/2026 (Alberto: exploradores no Mapa da aventura, "e o mapa atualiza automaticamente"). Refaz v1/mapa-aventura/exploradores/: exploradores-1-* (mapa v98), exploradores-2-* e exploradores-vida-2-* (mapa v99), nas 4 línguas.
 # Roda todo dia às 6h20 de Brasília (depois da "Mapa: guias") e à mão (Actions > "Mapa: exploradores" > Run workflow).
 # Lê o CMS pela API (segredo WEBFLOW_TOKEN_CMS, só leitura), sem abrir páginas do site. LEIA: ferramentas/mapa-exploradores/LEIA.md
 # Perfil publicado sem registro em nascimentos.json: aviso amarelo na rodada e no topo de exploradores-log.txt; os outros saem normalmente.
@@ -23,11 +23,11 @@ jobs:
         run: |
           git config user.name "WAS mapa"; git config user.email "actions@users.noreply.github.com"
           python3 -u ferramentas/mapa-exploradores/gerar_exploradores.py
-          mkdir -p /tmp/e && cp v1/mapa-aventura/exploradores/exploradores-1-*.json ferramentas/mapa-exploradores/exploradores-log.txt /tmp/e/
+          mkdir -p /tmp/e && cp v1/mapa-aventura/exploradores/exploradores-*.json ferramentas/mapa-exploradores/exploradores-log.txt /tmp/e/
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
             mkdir -p v1/mapa-aventura/exploradores
-            cp /tmp/e/exploradores-1-*.json v1/mapa-aventura/exploradores/; cp /tmp/e/exploradores-log.txt ferramentas/mapa-exploradores/
+            cp /tmp/e/exploradores-*.json v1/mapa-aventura/exploradores/; cp /tmp/e/exploradores-log.txt ferramentas/mapa-exploradores/
             git add v1/mapa-aventura/exploradores ferramentas/mapa-exploradores/exploradores-log.txt
             if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
             git commit -q -m "Mapa: exploradores atualizados $(date -u +%F)"

@@ -1,0 +1,152 @@
+{
+ "lote": "w75c-1",
+ "data": "2026-12-24",
+ "perfis": [
+  "plaisted",
+  "lauer",
+  "khaemwaset",
+  "hassanein",
+  "leao",
+  "biruni",
+  "walikhanov",
+  "sikdar",
+  "ali",
+  "buck",
+  "tello",
+  "pfeiffer",
+  "racovita",
+  "garrod"
+ ],
+ "ligar": {},
+ "lugares": {
+  "hassanein": {
+   "libya": "6b26f930e15296d13f1e67a6",
+   "chad": "6b271214200f879abfe9c353"
+  },
+  "leao": {
+   "fez-medina": "6b2c747b9ad66f8944a3ae58",
+   "mali": "6b2703cbbcbcb516b9427b94"
+  },
+  "khaemwaset": {
+   "pyramids-of-giza": "6b2c4dae8539b8d1e1763fdd"
+  },
+  "buck": {
+   "aitutaki-lagoon": "6b2bf74316cc9e490addb2a8"
+  },
+  "racovita": {
+   "caves-of-drach": "6b14c85831344b331028d8a6"
+  },
+  "garrod": {
+   "rock-of-gibraltar": "6b2bfa4d16ab16bfe1b052ad"
+  }
+ },
+ "livros": {},
+ "livros_ids": {},
+ "datas": [],
+ "nome_cms": {
+  "leao": {
+   "pt": "Leão, o Africano",
+   "en": "Leo Africanus",
+   "es": "León el Africano",
+   "fr": "Léon l’Africain"
+  },
+  "khaemwaset": {
+   "pt": "Khaemwaset",
+   "en": "Khaemwaset",
+   "es": "Khaemwaset",
+   "fr": "Khâemouaset"
+  },
+  "ali": {
+   "pt": "Ali, assistente de Wallace",
+   "en": "Ali, Wallace’s assistant",
+   "es": "Ali, asistente de Wallace",
+   "fr": "Ali, assistant de Wallace"
+  }
+ },
+ "variantes": {
+  "plaisted": [
+   "Ralph Summers Plaisted"
+  ],
+  "lauer": [
+   "Jean Philippe Lauer"
+  ],
+  "khaemwaset": [
+   "Khaemweset",
+   "Khâemouaset"
+  ],
+  "hassanein": [
+   "Hassanein Bey"
+  ],
+  "leao": [
+   "Leo Africanus",
+   "Al-Hasan al-Wazzan",
+   "al-Hasan al-Wazzan",
+   "León el Africano",
+   "Léon l’Africain"
+  ],
+  "biruni": [
+   "al-Biruni",
+   "Alberuni"
+  ],
+  "walikhanov": [
+   "Chokan Valikhanov",
+   "Shokan Valikhanov"
+  ],
+  "sikdar": [
+   "Radhanath Sikdhar"
+  ],
+  "ali": [
+   "Ali Wallace"
+  ],
+  "buck": [
+   "Te Rangi Hiroa",
+   "Te Rangi Hīroa",
+   "Sir Peter Buck"
+  ],
+  "tello": [
+   "Julio César Tello"
+  ],
+  "pfeiffer": [
+   "Ida Laura Pfeiffer"
+  ],
+  "racovita": [
+   "Emil Racovitza",
+   "Emil Racovita"
+  ],
+  "garrod": [
+   "Dorothy A. E. Garrod"
+  ]
+ },
+ "chaves": {},
+ "largura_original": {},
+ "notas_fotos": {
+  "plaisted.main": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "plaisted.sec": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "lauer.main": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "lauer.sec": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "khaemwaset.main": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "khaemwaset.sec": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "hassanein.main": "há só a de 1600; FALTA a de 800",
+  "hassanein.sec": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "leao.main": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "leao.sec": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "biruni.main": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "biruni.sec": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "walikhanov.main": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "walikhanov.sec": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "sikdar.main": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "sikdar.sec": "FALTA BAIXAR em leves-h; já usada no guia do Kangchenjunga",
+  "ali.main": "FALTA BAIXAR em leves-h; já usada no guia de Raja Ampat",
+  "ali.sec": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "buck.main": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "buck.sec": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "tello.main": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "tello.sec": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "pfeiffer.main": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "pfeiffer.sec": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "racovita.main": "há só a de 1600; FALTA a de 800",
+  "racovita.sec": "FALTA BAIXAR em leves-h; já usada no guia das Cuevas del Drach",
+  "garrod.main": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote",
+  "garrod.sec": "já em v1/leves-h; crédito e alt vindos de página já publicada; não revista neste lote"
+ }
+}
