@@ -1,0 +1,49 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "itens": [
+  {
+   "id": "6b2ec79b98b011f50f52adb3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "fieldData": {
+    "livros-para-ler": [
+     "6b1416e3c152aab8c8723f92",
+     "6b1416e3c152aab8c8723f97",
+     "6b1416e3c152aab8c8723fa1"
+    ]
+   }
+  },
+  {
+   "id": "6b2ec79b98b011f50f52adb3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "fieldData": {
+    "livros-para-ler": [
+     "6b1416e3c152aab8c8723f92",
+     "6b1416e3c152aab8c8723f97",
+     "6b1416e3c152aab8c8723fa1"
+    ]
+   }
+  },
+  {
+   "id": "6b2ec79b98b011f50f52adb3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "fieldData": {
+    "livros-para-ler": [
+     "6b1416e3c152aab8c8723f92",
+     "6b1416e3c152aab8c8723f97",
+     "6b1416e3c152aab8c8723fa1"
+    ]
+   }
+  },
+  {
+   "id": "6b2ec79b98b011f50f52adb3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "fieldData": {
+    "livros-para-ler": [
+     "6b1416e3c152aab8c8723f92",
+     "6b1416e3c152aab8c8723f97",
+     "6b1416e3c152aab8c8723fa1"
+    ]
+   }
+  }
+ ]
+}
