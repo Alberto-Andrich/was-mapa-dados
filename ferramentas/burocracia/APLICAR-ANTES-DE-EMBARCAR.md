@@ -93,10 +93,14 @@ Abertura, embaixo do H1 (o texto no Webflow não está em nenhum backup: **ler e
 - Para a frase ser exata: 42 textos antigos só existem em português na busca (29 em /conteudo-geral, 13 em /historias). O portal é em 4 idiomas; esses artigos, não.
 - Na busca, o H1 de /fr/about/what-we-do aparece em português ("O que fazemos"). Conferir; o certo é "Ce que nous faisons".
 
-## 4. Teaser 3.1.14
+## 4. Teaser: usar a 3.1.15 (a 3.1.14 foi enviada, nunca ativada)
+A 3.1.15 inclui tudo o que está abaixo da 3.1.14 e mais: rótulos "grandes exploradores de todos os tempos" e "livros de aventura, exploração, ciência e natureza", números dos cartões ("Mais de 200", "Mais de 500"), O Tribunal da História em "E tem mais" e créditos "Nome / WAS". Gerador: `ferramentas/teaser/versao_3_1_15.py`.
+`worker/teaser-html.js` já está gerado com a 3.1.15: enviar **depois** que o Worker servir `teaser-3.1.15.js` e `.css`.
+
+### O que veio da 3.1.14
 Muda: "200+ países e territórios com visto e passaporte explicados" (escolha do Alberto); "em quatro idiomas" vira a frase dos 4 idiomas; o cartão chama-se "Antes de embarcar"; no cartão do Alerta, "Confira antes de embarcar" vira "Confira antes de viajar" (pt e es), para não confundir com o nome novo.
 - Frase num só lugar: `var FRASE_200=` em `teaser-3.1.14.js` (e `FRASE_200` no gerador).
-- O Worker não tem uma linha a trocar: a página vai inteira em `worker/teaser-html.js`. Depois de o Worker servir o .js e o .css novos, rodar da raiz `node ferramentas/teaser/porteiro_html.mjs 3.1.14` e enviar **só** `worker/teaser-html.js`.
+- O Worker não tem uma linha a trocar: a página vai inteira em `worker/teaser-html.js`. Depois de o Worker servir o .js e o .css novos, rodar da raiz `node ferramentas/teaser/porteiro_html.mjs 3.1.15` (já rodado) e enviar **só** `worker/teaser-html.js`.
 - As telas do cartão (`v1/teaser/telas-5/burocracia-*.webp`) não mostram o nome, mas mostram "199 países" (foto de antes dos territórios). Refazer se quiser.
 
 ## 5. Desfazer

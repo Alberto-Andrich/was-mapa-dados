@@ -1,0 +1,218 @@
+[
+ {
+  "label": "home-scripts",
+  "action": "get_page_scripts",
+  "result": {
+   "scripts": [
+    {
+     "id": "homeregistrados",
+     "displayName": "homeregistrados",
+     "version": "1.0.0",
+     "location": "footer",
+     "attributes": {}
+    },
+    {
+     "id": "gehomerodizio5",
+     "displayName": "GEHomeRodizio5",
+     "version": "2.2.0",
+     "location": "footer",
+     "attributes": {}
+    },
+    {
+     "id": "seriehome",
+     "displayName": "seriehome",
+     "version": "1.0.0",
+     "location": "footer",
+     "attributes": {}
+    },
+    {
+     "id": "alertawas117",
+     "displayName": "AlertaWAS117",
+     "version": "1.1.7",
+     "location": "footer",
+     "attributes": {}
+    },
+    {
+     "id": "wasradarhome9",
+     "displayName": "wasradarhome9",
+     "version": "1.0.13",
+     "location": "footer",
+     "attributes": {}
+    },
+    {
+     "id": "wasplantaohome",
+     "displayName": "wasplantaohome",
+     "version": "1.0.6",
+     "location": "footer",
+     "attributes": {}
+    }
+   ],
+   "lastUpdated": "2026-12-21T23:30:39.230Z",
+   "createdOn": "2026-11-26T16:29:32.260Z"
+  }
+ },
+ {
+  "label": "req",
+  "action": "get_page_freeform_code",
+  "result": [
+   {
+    "location": "head",
+    "content": "<meta property=\"og:image\" content=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/teaser/og/burocracia.jpg\">"
+   },
+   {
+    "location": "footer",
+    "content": "<!-- 24/12 Burocracia 1.0.23 (territórios: 213). Desfazer: burocracia-1.0.22.js. Backup: backup-webflow/burocracia-213-2026-12-24. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-v133.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/burocracia/burocracia-1.0.23.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+   }
+  ]
+ },
+ {
+  "label": "np",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 24/12 Burocracia 1.0.23 (territórios: 213). Desfazer: burocracia-1.0.22.js. Backup: backup-webflow/burocracia-213-2026-12-24. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-v133.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/burocracia/burocracia-1.0.23.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ },
+ {
+  "label": "tz",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 24/12 Burocracia 1.0.23 (territórios: 213). Desfazer: burocracia-1.0.22.js. Backup: backup-webflow/burocracia-213-2026-12-24. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-v133.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/burocracia/burocracia-1.0.23.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ },
+ {
+  "label": "ar",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 24/12 Burocracia 1.0.23 (territórios: 213). Desfazer: burocracia-1.0.22.js. Backup: backup-webflow/burocracia-213-2026-12-24. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-v133.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/burocracia/burocracia-1.0.23.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ },
+ {
+  "label": "is",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 24/12 Burocracia 1.0.23 (territórios: 213). Desfazer: burocracia-1.0.22.js. Backup: backup-webflow/burocracia-213-2026-12-24. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-v133.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/burocracia/burocracia-1.0.23.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ },
+ {
+  "label": "ke",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 24/12 Burocracia 1.0.23 (territórios: 213). Desfazer: burocracia-1.0.22.js. Backup: backup-webflow/burocracia-213-2026-12-24. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-v133.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/burocracia/burocracia-1.0.23.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ },
+ {
+  "label": "au",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 24/12 Burocracia 1.0.23 (territórios: 213). Desfazer: burocracia-1.0.22.js. Backup: backup-webflow/burocracia-213-2026-12-24. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-v133.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/burocracia/burocracia-1.0.23.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ },
+ {
+  "label": "id",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 24/12 Burocracia 1.0.23 (territórios: 213). Desfazer: burocracia-1.0.22.js. Backup: backup-webflow/burocracia-213-2026-12-24. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-v133.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/burocracia/burocracia-1.0.23.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ },
+ {
+  "label": "ca",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 24/12 Burocracia 1.0.23 (territórios: 213). Desfazer: burocracia-1.0.22.js. Backup: backup-webflow/burocracia-213-2026-12-24. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/mini-mapa-v133.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/burocracia/burocracia-1.0.23.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ },
+ {
+  "label": "saude",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 24/12/2026 Saúde do viajante 1.0.6 (chat 74). Guia: dossies/conferencia-seguranca/APLICAR-SERVICOS.md. Desfazer: saude-1.0.5.js. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/saude/saude-1.0.6.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ },
+ {
+  "label": "emerg",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 24/12/2026 Resgate e emergência 1.0.3 (chat 74). Guia: dossies/conferencia-seguranca/APLICAR-SERVICOS.md. Desfazer: 1.0.2. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/emergencia/emergencia-1.0.3.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ },
+ {
+  "label": "news",
+  "action": "get_page_freeform_code",
+  "result": [
+   {
+    "location": "head",
+    "content": "<meta property=\"og:image\" content=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/teaser/og/plantao.jpg\">"
+   },
+   {
+    "location": "footer",
+    "content": "<!-- 23/12 Outros serviços 1.0.10 (+ Para onde ir, Calendário e Calculadoras). Desfazer: outros-servicos-1.0.9.js. -->\n<!-- 22/12 10h Plantão WAS 1.0.23 (chat 72): o botão Compartilhar usa o endereço próprio da nota (/v1/c/ no Worker), com foto e título. Desfazer: plantao-1.0.22.js. Histórico: backup-webflow/compartilhar-2026-12-22, plantao-1.0.22-2026-12-22/LEIA.md, plantao-historia-2026-12-21/LEIA.md e plantao-was-2026-12-20/LEIA.md. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/plantao/plantao-1.0.23.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+   }
+  ]
+ },
+ {
+  "label": "radar",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 23/12 Outros serviços 1.0.10 (+ Para onde ir, Calendário e Calculadoras). Desfazer: outros-servicos-1.0.9.js. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ },
+ {
+  "label": "alerts",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 23/12 Outros serviços 1.0.10 (+ Para onde ir, Calendário e Calculadoras). Desfazer: outros-servicos-1.0.9.js. -->\n<!-- 20/12 12h45 Alerta WAS 1.1.8 (aceita o endereço novo /alerts). Desfazer: alerta-was-1.1.7.js. Histórico das versões 1.1.0-1.1.7 (18/12) nos cabeçalhos dos arquivos v1/alerta. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/alerta/alerta-was-1.1.8.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ },
+ {
+  "label": "trip",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 24/12/2026 Se eu não voltar 1.0.2 (chat 74). Guia: dossies/conferencia-seguranca/APLICAR-SERVICOS.md. Desfazer: 1.0.1. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/plano/plano-1.0.2.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ },
+ {
+  "label": "pack",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 23/12/2026 Listas de equipamento 1.0.0 (chat 73, pedido do Alberto 20h50). Guia: ferramentas/servicos/LEIA-plano-e-listas.md. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/listas/listas-1.0.0.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ },
+ {
+  "label": "when",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 24/12/2026 Para onde ir em cada mês 1.0.1 (chat 74: sem lugares desaconselhados). Guia: dossies/conferencia-seguranca/CONVITES-2026-12-24.md. Desfazer: 1.0.0. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/quando/quando-1.0.1.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ },
+ {
+  "label": "cal",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 23/12/2026 Calendário da aventura 1.0.0 (chat 73, pedido do Alberto 21h21). Guia: ferramentas/servicos/LEIA-quando-calendario-calculadoras.md. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/calendario/calendario-1.0.0.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ },
+ {
+  "label": "calc",
+  "action": "get_page_freeform_code",
+  "result": {
+   "location": "footer",
+   "content": "<!-- 24/12/2026 Calculadoras de aventura 1.0.1 (chat 74, correções de segurança). Guia: dossies/conferencia-seguranca/APLICAR-SERVICOS.md. Não voltar à 1.0.0. -->\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/calculadoras/calculadoras-1.0.1.js\" defer></script>\n<script src=\"https://was-mapa-dados.albertoandrich.workers.dev/v1/servicos/outros-servicos-1.0.10.js\" defer></script>"
+  }
+ }
+]

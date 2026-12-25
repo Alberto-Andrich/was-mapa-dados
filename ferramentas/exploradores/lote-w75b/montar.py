@@ -3,7 +3,8 @@ Na raiz do repositório:
   python3 -B ferramentas/exploradores/lote-w75b/montar.py --rascunho      confere tudo, menos a segunda leitura, e grava
   python3 -B ferramentas/exploradores/lote-w75b/montar.py                 o mesmo, mas exige a segunda leitura no ANDAMENTO.md
   python3 -B ferramentas/exploradores/lote-w75b/montar.py ids ferramentas/exploradores/lote-w75b/ids.json
-       põe os ids reais: fila dos perfis, fila de leitura dos destinos, base e páginas de categoria (v1/exploradores/cat-3, pasta nova)
+       põe os ids reais: fila dos perfis, fila de leitura dos destinos, base e páginas de categoria (v1/exploradores/cat-3, pasta nova).
+       Antes, criar lote-mariette/ids.json: a base nova junta W75 + Mariette + W75b
   python3 -B ferramentas/exploradores/lote-w75b/montar.py lugares         depois do "teste" da fila de leitura: soma os exploradores a cada destino
 Sem "ids", grava: mapas/*.svg (e cópia em v1/exploradores/mapas), fotos-lote-w75b.txt, fotos-falta-baixar.txt, criar-lote-w75b.json e a fila com marcadores. Rodar "ids" em seguida.
 Diferenças do lote W75: mapa do Ártico (mapa_norte.py), perfis de mais de uma pessoa (genero='p' e 'pessoas') e foto que ainda não foi baixada só dá aviso no rascunho."""
@@ -62,7 +63,8 @@ def campos(n, P, l):
         c = c.replace(m.group(1), json.dumps(ld, ensure_ascii=False))
     nm = cfg['nome_cms'].get(n, {}).get(l)
     if nm and not P.get('pessoas'): c = c.replace(f'"@type": "Person", "name": "{P["nome"]}"', f'"@type": "Person", "name": "{nm}"')
-    fd['corpo'] = c; return fd
+    fd['corpo'] = c; fd['publicado-em'] = P['publicado_em']  # hora do perfil: depois do lote Mariette (12:16), sem empate
+    return fd
 
 def fila(ids=None):
     itens = [{'id': ids[P['slug']]['id'] if ids else 'ID:' + P['slug'], 'cmsLocaleId': gerar.LOC[l], 'fieldData': campos(n, P, l)} for n, P in Ps.items() for l in lote.LG]
@@ -88,12 +90,24 @@ def lugares(ids):
     lote.grava(SOMA, {'colecao': lote.DEST, 'itens': it})
 
 BASE0 = os.path.join(lote.A, 'categorias/base-2026-12-24-w75.json'); BASE1 = os.path.join(lote.A, f"categorias/base-{cfg['data']}-w75b.json")
-def categorias(ids):
-    "pasta nova v1/exploradores/cat-3 (cat e cat-2 não mudam), com o mesmo gerar_cat.py. ANTES: ver se BASE0 é a base mais nova (outros lotes podem ter entrado)"
-    X = lote.le(BASE0)
-    for n, P in Ps.items():
-        X[ids[P['slug']]['id']] = {'s': P['slug'], 'f': lote.W + f'leves-h/{lote.chaves(cfg, n, P)[0]}-800.webp', 'c': [c.strip() for c in P['categorias'].split(',')],
-            'L': {l: {'n': lote.nome(cfg, n, P, l), 'k': P['kicker'][l], 'r': P['resumo'][l], 'a': P['foto']['alt'][l], 'o': P['ordem'][l], 'cr': P['foto']['cap'][l]} for l in lote.LG}}
+MAR = os.path.join(lote.A, 'lote-mariette')
+def itens_cat(c, Q, ids):
+    return {ids[P['slug']]['id']: {'s': P['slug'], 'f': lote.W + f'leves-h/{lote.chaves(c, n, P)[0]}-800.webp', 'c': [x.strip() for x in P['categorias'].split(',')],
+            'L': {l: {'n': lote.nome(c, n, P, l), 'k': P['kicker'][l], 'r': P['resumo'][l], 'a': P['foto']['alt'][l], 'o': P['ordem'][l], 'cr': P['foto']['cap'][l]} for l in lote.LG}} for n, P in Q.items()}
+
+def mariette():
+    "o lote Mariette entra antes e não mexe nas categorias: este passo põe o perfil dele na mesma base. Precisa de lote-mariette/ids.json"
+    f = os.path.join(MAR, 'ids.json')
+    if not os.path.exists(f): raise SystemExit('falta ferramentas/exploradores/lote-mariette/ids.json ({"auguste-mariette": {"id": "..."}}): o lote Mariette vem antes. Nada foi gravado')
+    c = lote.le(os.path.join(MAR, 'lote.json')); lote.C2 = MAR; Q = lote.carrega(c); lote.C2 = B; ids = lote.le(f)
+    if not all(re.fullmatch('[0-9a-f]{24}', (ids.get(P['slug']) or {}).get('id', '')) for P in Q.values()): raise SystemExit('lote-mariette/ids.json incompleto ou inválido. Nada foi gravado')
+    return itens_cat(c, Q, ids)
+
+def categorias(ids, mar):
+    "BASE0 (lote W75) + Mariette + este lote = BASE1; pasta nova v1/exploradores/cat-3 (cat e cat-2 não mudam), com o mesmo gerar_cat.py"
+    X = lote.le(BASE0); novos = {**mar, **itens_cat(cfg, Ps, ids)}; rep = {v['s'] for v in X.values()} & {v['s'] for v in novos.values()}
+    if rep or set(X) & set(novos) or len(novos) != len(mar) + len(Ps): raise SystemExit('id ou endereço repetido na base: ' + str(rep))
+    X.update(novos)
     lote.grava(BASE1, X); os.makedirs(lote.R + '/v1/exploradores/cat-3', exist_ok=True)
     src = open(lote.A + '/categorias/gerar_cat.py', encoding='utf-8').read(); assert src.count("out='v1/exploradores/cat'") == 1
     os.chdir(lote.R); sys.argv = ['gerar_cat.py', BASE1]; exec(src.replace("out='v1/exploradores/cat'", "out='v1/exploradores/cat-3'"), {'__name__': 'gerar_cat'})
@@ -108,7 +122,7 @@ if __name__ == '__main__':
     if 'ids' in sys.argv:
         ids = lote.le(sys.argv[sys.argv.index('ids') + 1]); v = [(ids.get(P['slug']) or {}).get('id', '') for P in Ps.values()]
         if len(set(v)) != len(v) or not all(re.fullmatch('[0-9a-f]{24}', x) for x in v): raise SystemExit('ids.json incompleto, repetido ou inválido')
-        fila(ids); lugares_ler(); categorias(ids); raise SystemExit
+        mar = mariette(); fila(ids); lugares_ler(); categorias(ids, mar); raise SystemExit
     if 'lugares' in sys.argv: lugares(lote.le(B + '/ids.json')); raise SystemExit
     os.makedirs(B + '/mapas', exist_ok=True)
     for P in Ps.values():
