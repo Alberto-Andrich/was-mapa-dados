@@ -675,6 +675,96 @@
    }
   }
  ],
+ "ahmed-hassanein": [
+  {
+   "lon": 23.3,
+   "lat": 24.2,
+   "nome": {
+    "pt": "Kufra",
+    "en": "Kufra",
+    "es": "Kufra",
+    "fr": "Kufra"
+   },
+   "data": {
+    "pt": "1921 e 1923",
+    "en": "1921 and 1923",
+    "es": "1921 y 1923",
+    "fr": "1921 et 1923"
+   },
+   "texto": {
+    "pt": "Vai primeiro com Rosita Forbes. Em 1923, mede a posição do oásis pelas estrelas.",
+    "en": "Goes first with Rosita Forbes. In 1923 he fixes the oasis’s position by the stars.",
+    "es": "Va primero con Rosita Forbes. En 1923, mide la posición del oasis por las estrellas.",
+    "fr": "Y va d’abord avec Rosita Forbes. En 1923, il mesure la position de l’oasis d’après les étoiles."
+   }
+  },
+  {
+   "lon": 25.15,
+   "lat": 31.55,
+   "nome": {
+    "pt": "Sollum",
+    "en": "Sollum",
+    "es": "Sollum",
+    "fr": "Sollum"
+   },
+   "data": {
+    "pt": "jan. 1923",
+    "en": "Jan. 1923",
+    "es": "ene. 1923",
+    "fr": "janv. 1923"
+   },
+   "texto": {
+    "pt": "Parte da costa do Mediterrâneo para atravessar o deserto da Líbia.",
+    "en": "Leaves the Mediterranean coast to cross the Libyan Desert.",
+    "es": "Parte de la costa del Mediterráneo para atravesar el desierto de Libia.",
+    "fr": "Part de la côte méditerranéenne pour traverser le désert de Libye."
+   }
+  },
+  {
+   "lon": 24.9,
+   "lat": 21.87,
+   "nome": {
+    "pt": "Uweinat",
+    "en": "Uweinat",
+    "es": "Uweinat",
+    "fr": "Uweinat"
+   },
+   "data": {
+    "pt": "abr. 1923",
+    "en": "Apr. 1923",
+    "es": "abr. 1923",
+    "fr": "avr. 1923"
+   },
+   "texto": {
+    "pt": "O xeque Herri, do povo goran, recebe a caravana. Malkenni o leva às gravuras na rocha.",
+    "en": "Sheikh Herri, of the Goran people, receives the caravan. Malkenni takes him to the rock engravings.",
+    "es": "El jeque Herri, del pueblo goran, recibe a la caravana. Malkenni lo lleva a los grabados en la roca.",
+    "fr": "Le cheikh Herri, du peuple goran, reçoit la caravane. Malkenni le conduit aux gravures rupestres."
+   }
+  },
+  {
+   "lon": 25.35,
+   "lat": 13.63,
+   "nome": {
+    "pt": "El Fasher",
+    "en": "El Fasher",
+    "es": "El Fasher",
+    "fr": "El Fasher"
+   },
+   "data": {
+    "pt": "19 jun. 1923",
+    "en": "19 Jun. 1923",
+    "es": "19 jun. 1923",
+    "fr": "19 juin 1923"
+   },
+   "texto": {
+    "pt": "Chega ao Sudão, depois do trecho mais duro da travessia.",
+    "en": "Reaches Sudan after the hardest stretch of the crossing.",
+    "es": "Llega a Sudán, tras el tramo más duro de la travesía.",
+    "fr": "Atteint le Soudan, après le tronçon le plus dur de la traversée."
+   }
+  }
+ ],
  "aime-bonpland": [
   {
    "lon": -64.17,
@@ -784,6 +874,52 @@
     "en": "Dies in Santa Ana, Corrientes, on 11 May.",
     "es": "Muere en Santa Ana, Corrientes, el 11 de mayo.",
     "fr": "Meurt à Santa Ana, Corrientes, le 11 mai."
+   }
+  }
+ ],
+ "al-biruni": [
+  {
+   "lon": 73.23,
+   "lat": 32.73,
+   "nome": {
+    "pt": "Nandana",
+    "en": "Nandana",
+    "es": "Nandana",
+    "fr": "Nandana"
+   },
+   "data": {
+    "pt": "século 11",
+    "en": "11th century",
+    "es": "siglo XI",
+    "fr": "XIe siècle"
+   },
+   "texto": {
+    "pt": "Mede a altura de uma colina e o ângulo do horizonte para calcular o raio da Terra.",
+    "en": "Measures the height of a hill and the angle of the horizon to work out the Earth’s radius.",
+    "es": "Mide la altura de una colina y el ángulo del horizonte para calcular el radio de la Tierra.",
+    "fr": "Mesure la hauteur d’une colline et l’angle de l’horizon pour calculer le rayon de la Terre."
+   }
+  },
+  {
+   "lon": 68.42,
+   "lat": 33.55,
+   "nome": {
+    "pt": "Gazni",
+    "en": "Ghazni",
+    "es": "Gazni",
+    "fr": "Ghazni"
+   },
+   "data": {
+    "pt": "1017",
+    "en": "1017",
+    "es": "1017",
+    "fr": "1017"
+   },
+   "texto": {
+    "pt": "É levado para a capital do sultão Mahmud, talvez como prisioneiro. Vive ligado à corte até morrer.",
+    "en": "Is taken to Sultan Mahmud’s capital, perhaps as a prisoner. He stays tied to the court until his death.",
+    "es": "Es llevado a la capital del sultán Mahmud, quizá como prisionero. Vive ligado a la corte hasta su muerte.",
+    "fr": "Est emmené dans la capitale du sultan Mahmoud, peut-être comme prisonnier. Il reste lié à la cour jusqu’à sa mort."
    }
   }
  ],
@@ -2223,6 +2359,186 @@
    }
   }
  ],
+ "ali-wallace": [
+  {
+   "lon": 134.2,
+   "lat": -5.76,
+   "nome": {
+    "pt": "Ilhas Aru",
+    "en": "Aru Islands",
+    "es": "Islas Aru",
+    "fr": "Îles Aru"
+   },
+   "data": {
+    "pt": "1857",
+    "en": "1857",
+    "es": "1857",
+    "fr": "1857"
+   },
+   "texto": {
+    "pt": "Caça com Wallace, entre aves-do-paraíso.",
+    "en": "Hunts with Wallace, among birds of paradise.",
+    "es": "Caza con Wallace, entre aves del paraíso.",
+    "fr": "Chasse avec Wallace, parmi les oiseaux de paradis."
+   }
+  },
+  {
+   "lon": 127.5,
+   "lat": -0.65,
+   "nome": {
+    "pt": "Bacan",
+    "en": "Bacan",
+    "es": "Bacan",
+    "fr": "Bacan"
+   },
+   "data": {
+    "pt": "1858",
+    "en": "1858",
+    "es": "1858",
+    "fr": "1858"
+   },
+   "texto": {
+    "pt": "Traz a Wallace uma ave desconhecida, batizada de Semioptera wallacii.",
+    "en": "Brings Wallace an unknown bird, later named Semioptera wallacii.",
+    "es": "Le lleva a Wallace un ave desconocida, bautizada Semioptera wallacii.",
+    "fr": "Apporte à Wallace un oiseau inconnu, baptisé Semioptera wallacii."
+   }
+  },
+  {
+   "lon": 127.38,
+   "lat": 0.79,
+   "nome": {
+    "pt": "Ternate",
+    "en": "Ternate",
+    "es": "Ternate",
+    "fr": "Ternate"
+   },
+   "data": {
+    "pt": "1859",
+    "en": "1859",
+    "es": "1859",
+    "fr": "1859"
+   },
+   "texto": {
+    "pt": "Casa-se na ilha. Em 1907, um velho se apresenta ali como Ali Wallace.",
+    "en": "Marries on the island. In 1907 an old man there introduces himself as Ali Wallace.",
+    "es": "Se casa en la isla. En 1907, un anciano se presenta allí como Ali Wallace.",
+    "fr": "Se marie sur l’île. En 1907, un vieil homme s’y présente comme Ali Wallace."
+   }
+  },
+  {
+   "lon": 103.85,
+   "lat": 1.29,
+   "nome": {
+    "pt": "Singapura",
+    "en": "Singapore",
+    "es": "Singapur",
+    "fr": "Singapour"
+   },
+   "data": {
+    "pt": "fev. 1862",
+    "en": "Feb. 1862",
+    "es": "feb. 1862",
+    "fr": "févr. 1862"
+   },
+   "texto": {
+    "pt": "Despede-se de Wallace, que o leva a um fotógrafo. É sua única foto conhecida.",
+    "en": "Parts from Wallace, who takes him to a photographer. It is the only known photo of him.",
+    "es": "Se despide de Wallace, que lo lleva a un fotógrafo. Es su única foto conocida.",
+    "fr": "Fait ses adieux à Wallace, qui l’emmène chez un photographe. C’est sa seule photo connue."
+   }
+  }
+ ],
+ "alonso-de-hojeda": [
+  {
+   "lon": -68.95,
+   "lat": 12.2,
+   "nome": {
+    "pt": "Curaçao",
+    "en": "Curaçao",
+    "es": "Curazao",
+    "fr": "Curaçao"
+   },
+   "data": {
+    "pt": "1499",
+    "en": "1499",
+    "es": "1499",
+    "fr": "1499"
+   },
+   "texto": {
+    "pt": "Passa pela ilha, que a expedição chama de ilha dos Gigantes.",
+    "en": "Passes the island, which the expedition calls the Island of Giants.",
+    "es": "Pasa por la isla, que la expedición llama isla de los Gigantes.",
+    "fr": "Passe par l’île, que l’expédition appelle l’île des Géants."
+   }
+  },
+  {
+   "lon": -71.6,
+   "lat": 10.95,
+   "nome": {
+    "pt": "Entrada do lago de Maracaibo",
+    "en": "Entrance to Lake Maracaibo",
+    "es": "Entrada del lago de Maracaibo",
+    "fr": "Entrée du lac de Maracaibo"
+   },
+   "data": {
+    "pt": "24 ago. 1499",
+    "en": "24 Aug. 1499",
+    "es": "24 ago. 1499",
+    "fr": "24 août 1499"
+   },
+   "texto": {
+    "pt": "Vê as casas sobre estacas que, segundo uma versão, deram nome à Venezuela.",
+    "en": "Sees the houses on stilts that, by one account, gave Venezuela its name.",
+    "es": "Ve las casas sobre pilotes que, según una versión, dieron nombre a Venezuela.",
+    "fr": "Voit les maisons sur pilotis qui, selon une version, donnèrent son nom au Venezuela."
+   }
+  },
+  {
+   "lon": -75.4,
+   "lat": 10.33,
+   "nome": {
+    "pt": "Turbaco",
+    "en": "Turbaco",
+    "es": "Turbaco",
+    "fr": "Turbaco"
+   },
+   "data": {
+    "pt": "1509–1510",
+    "en": "1509–1510",
+    "es": "1509–1510",
+    "fr": "1509–1510"
+   },
+   "texto": {
+    "pt": "Ataca o povo yurbaco, que reage e vence. Depois, os espanhóis queimam a aldeia.",
+    "en": "Attacks the Yurbaco people, who fight back and win. Later the Spaniards burn the village.",
+    "es": "Ataca al pueblo yurbaco, que reacciona y vence. Después, los españoles queman la aldea.",
+    "fr": "Attaque le peuple yurbaco, qui riposte et l’emporte. Plus tard, les Espagnols brûlent le village."
+   }
+  },
+  {
+   "lon": -76.75,
+   "lat": 8.45,
+   "nome": {
+    "pt": "San Sebastián de Urabá",
+    "en": "San Sebastián de Urabá",
+    "es": "San Sebastián de Urabá",
+    "fr": "San Sebastián de Urabá"
+   },
+   "data": {
+    "pt": "1510",
+    "en": "1510",
+    "es": "1510",
+    "fr": "1510"
+   },
+   "texto": {
+    "pt": "Funda o forte, onde a fome, as doenças e as flechas envenenadas matam a maioria dos homens.",
+    "en": "Founds the fort, where hunger, disease and poisoned arrows kill most of the men.",
+    "es": "Funda el fuerte, donde el hambre, las enfermedades y las flechas envenenadas matan a la mayoría de los hombres.",
+    "fr": "Fonde le fort, où la faim, les maladies et les flèches empoisonnées tuent la plupart des hommes."
+   }
+  }
+ ],
  "alvar-nunez-cabeza-de-vaca": [
   {
    "lon": -94.8,
@@ -2873,6 +3189,74 @@
    }
   }
  ],
+ "annette-laming-emperaire": [
+  {
+   "lon": -72.0,
+   "lat": -52.6,
+   "nome": {
+    "pt": "Mar de Skyring, Patagônia",
+    "en": "Skyring Sound, Patagonia",
+    "es": "Mar de Skyring, Patagonia",
+    "fr": "Mer de Skyring, Patagonie"
+   },
+   "data": {
+    "pt": "1951",
+    "en": "1951",
+    "es": "1951",
+    "fr": "1951"
+   },
+   "texto": {
+    "pt": "Escava com o marido, José Emperaire, em ilhas e margens do sul do Chile.",
+    "en": "Digs with her husband, José Emperaire, on islands and shores of southern Chile.",
+    "es": "Excava con su marido, José Emperaire, en islas y orillas del sur de Chile.",
+    "fr": "Fouille avec son mari, José Emperaire, sur des îles et des rivages du sud du Chili."
+   }
+  },
+  {
+   "lon": 2.35,
+   "lat": 48.85,
+   "nome": {
+    "pt": "Paris",
+    "en": "Paris",
+    "es": "París",
+    "fr": "Paris"
+   },
+   "data": {
+    "pt": "1957",
+    "en": "1957",
+    "es": "1957",
+    "fr": "1957"
+   },
+   "texto": {
+    "pt": "Defende a tese que lê as pinturas das cavernas como composições pensadas.",
+    "en": "Defends the thesis that reads cave paintings as planned compositions.",
+    "es": "Defiende la tesis que lee las pinturas de las cuevas como composiciones pensadas.",
+    "fr": "Soutient la thèse qui lit les peintures des grottes comme des compositions pensées."
+   }
+  },
+  {
+   "lon": -43.95,
+   "lat": -19.6,
+   "nome": {
+    "pt": "Lapa Vermelha IV",
+    "en": "Lapa Vermelha IV",
+    "es": "Lapa Vermelha IV",
+    "fr": "Lapa Vermelha IV"
+   },
+   "data": {
+    "pt": "1975",
+    "en": "1975",
+    "es": "1975",
+    "fr": "1975"
+   },
+   "texto": {
+    "pt": "A escavação que ela dirige encontra o crânio de Luzia.",
+    "en": "The excavation she directs finds the skull of Luzia.",
+    "es": "La excavación que ella dirige encuentra el cráneo de Luzia.",
+    "fr": "La fouille qu’elle dirige trouve le crâne de Luzia."
+   }
+  }
+ ],
  "annie-smith-peck": [
   {
    "lon": 7.66,
@@ -3318,6 +3702,96 @@
     "en": "In 1921 Auda was among the first chiefs to pledge allegiance to Emir Abdullah, founder of Transjordan.",
     "es": "En 1921 Auda estuvo entre los primeros jefes en jurar lealtad al emir Abdalá, fundador de Transjordania.",
     "fr": "En 1921, Auda fut parmi les premiers chefs à prêter allégeance à l’émir Abdallah, fondateur de la Transjordanie."
+   }
+  }
+ ],
+ "auguste-mariette": [
+  {
+   "lon": 2.338,
+   "lat": 48.861,
+   "nome": {
+    "pt": "Louvre, Paris",
+    "en": "Louvre, Paris",
+    "es": "Louvre, París",
+    "fr": "Louvre, Paris"
+   },
+   "data": {
+    "pt": "1849",
+    "en": "1849",
+    "es": "1849",
+    "fr": "1849"
+   },
+   "texto": {
+    "pt": "Consegue um posto pequeno no museu, que o manda ao Egito no ano seguinte.",
+    "en": "Gets a minor post at the museum, which sends him to Egypt the following year.",
+    "es": "Consigue un puesto menor en el museo, que lo envía a Egipto al año siguiente.",
+    "fr": "Obtient un petit poste au musée, qui l’envoie en Égypte l’année suivante."
+   }
+  },
+  {
+   "lon": 31.21,
+   "lat": 29.87,
+   "nome": {
+    "pt": "Saqqara",
+    "en": "Saqqara",
+    "es": "Saqqara",
+    "fr": "Saqqarah"
+   },
+   "data": {
+    "pt": "1850 e 1851",
+    "en": "1850 and 1851",
+    "es": "1850 y 1851",
+    "fr": "1850 et 1851"
+   },
+   "texto": {
+    "pt": "Segue uma avenida de esfinges na areia e chega às galerias do Serapeum.",
+    "en": "Follows an avenue of sphinxes in the sand and reaches the galleries of the Serapeum.",
+    "es": "Sigue una avenida de esfinges en la arena y llega a las galerías del Serapeo.",
+    "fr": "Suit une allée de sphinx dans le sable et atteint les galeries du Sérapéum."
+   }
+  },
+  {
+   "lon": 32.6,
+   "lat": 25.72,
+   "nome": {
+    "pt": "Tebas (Luxor)",
+    "en": "Thebes (Luxor)",
+    "es": "Tebas (Lúxor)",
+    "fr": "Thèbes (Louxor)"
+   },
+   "data": {
+    "pt": "fev. 1859",
+    "en": "Feb. 1859",
+    "es": "feb. 1859",
+    "fr": "févr. 1859"
+   },
+   "texto": {
+    "pt": "Trabalhadores egípcios acham o caixão da rainha Ahhotep. Ele recupera as joias, tomadas pelo governador.",
+    "en": "Egyptian workers find the coffin of Queen Ahhotep. He recovers the jewels, taken by the governor.",
+    "es": "Trabajadores egipcios hallan el ataúd de la reina Ahhotep. Él recupera las joyas, tomadas por el gobernador.",
+    "fr": "Des ouvriers égyptiens trouvent le cercueil de la reine Ahhotep. Il récupère les bijoux, pris par le gouverneur."
+   }
+  },
+  {
+   "lon": 31.23,
+   "lat": 30.06,
+   "nome": {
+    "pt": "Bulaq, Cairo",
+    "en": "Bulaq, Cairo",
+    "es": "Bulaq, El Cairo",
+    "fr": "Boulaq, Le Caire"
+   },
+   "data": {
+    "pt": "out. 1863",
+    "en": "Oct. 1863",
+    "es": "oct. 1863",
+    "fr": "oct. 1863"
+   },
+   "texto": {
+    "pt": "Abre o museu que é a origem do atual Museu Egípcio.",
+    "en": "Opens the museum that is the origin of today’s Egyptian Museum.",
+    "es": "Abre el museo que es el origen del actual Museo Egipcio.",
+    "fr": "Ouvre le musée qui est à l’origine de l’actuel Musée égyptien."
    }
   }
  ],
@@ -6530,6 +7004,96 @@
    }
   }
  ],
+ "dorothy-garrod": [
+  {
+   "lon": -5.34,
+   "lat": 36.14,
+   "nome": {
+    "pt": "Gibraltar",
+    "en": "Gibraltar",
+    "es": "Gibraltar",
+    "fr": "Gibraltar"
+   },
+   "data": {
+    "pt": "1925",
+    "en": "1925",
+    "es": "1925",
+    "fr": "1925"
+   },
+   "texto": {
+    "pt": "Acha em pedaços, no abrigo de Devil’s Tower, o crânio de uma criança neandertal.",
+    "en": "Finds the skull of a Neanderthal child, in pieces, at the Devil’s Tower shelter.",
+    "es": "Halla en pedazos, en el abrigo de Devil’s Tower, el cráneo de un niño neandertal.",
+    "fr": "Trouve en morceaux, dans l’abri de Devil’s Tower, le crâne d’un enfant néandertalien."
+   }
+  },
+  {
+   "lon": 35.04,
+   "lat": 31.98,
+   "nome": {
+    "pt": "Shuqba",
+    "en": "Shuqba",
+    "es": "Shuqba",
+    "fr": "Shuqba"
+   },
+   "data": {
+    "pt": "1928",
+    "en": "1928",
+    "es": "1928",
+    "fr": "1928"
+   },
+   "texto": {
+    "pt": "Reconhece ali um povo até então sem nome na ciência, a que chama de natufiano.",
+    "en": "Recognises there a people until then without a name in science, whom she calls Natufian.",
+    "es": "Reconoce allí un pueblo hasta entonces sin nombre en la ciencia, al que llama natufiense.",
+    "fr": "Y reconnaît un peuple jusque-là sans nom dans la science, qu’elle appelle natoufien."
+   }
+  },
+  {
+   "lon": 34.97,
+   "lat": 32.67,
+   "nome": {
+    "pt": "Monte Carmelo",
+    "en": "Mount Carmel",
+    "es": "Monte Carmelo",
+    "fr": "Mont Carmel"
+   },
+   "data": {
+    "pt": "1929 a 1934",
+    "en": "1929 to 1934",
+    "es": "1929 a 1934",
+    "fr": "1929 à 1934"
+   },
+   "texto": {
+    "pt": "Dirige a escavação das cavernas. Em 1932, a palestina Yusra acha a mulher de Tabun.",
+    "en": "Directs the excavation of the caves. In 1932 the Palestinian Yusra finds the Tabun woman.",
+    "es": "Dirige la excavación de las cuevas. En 1932, la palestina Yusra halla a la mujer de Tabun.",
+    "fr": "Dirige la fouille des grottes. En 1932, la Palestinienne Yusra trouve la femme de Tabun."
+   }
+  },
+  {
+   "lon": 0.12,
+   "lat": 52.2,
+   "nome": {
+    "pt": "Cambridge",
+    "en": "Cambridge",
+    "es": "Cambridge",
+    "fr": "Cambridge"
+   },
+   "data": {
+    "pt": "maio 1939",
+    "en": "May 1939",
+    "es": "mayo 1939",
+    "fr": "mai 1939"
+   },
+   "texto": {
+    "pt": "É eleita professora titular de arqueologia, a primeira mulher numa cadeira assim ali ou em Oxford.",
+    "en": "Is elected professor of archaeology, the first woman to hold such a chair there or at Oxford.",
+    "es": "Es elegida catedrática de arqueología, la primera mujer en una cátedra así allí o en Oxford.",
+    "fr": "Est élue professeure titulaire d’archéologie, première femme à occuper une telle chaire, là ou à Oxford."
+   }
+  }
+ ],
  "douglas-mawson": [
   {
    "lon": 167.17,
@@ -6661,6 +7225,96 @@
     "en": "Dies in Adelaide on October 14.",
     "es": "Muere en Adelaida, el 14 de octubre.",
     "fr": "Meurt à Adélaïde, le 14 octobre."
+   }
+  }
+ ],
+ "duarte-pacheco-pereira": [
+  {
+   "lon": 7.4,
+   "lat": 1.6,
+   "nome": {
+    "pt": "Ilha do Príncipe",
+    "en": "Príncipe Island",
+    "es": "Isla del Príncipe",
+    "fr": "Île de Principe"
+   },
+   "data": {
+    "pt": "1488",
+    "en": "1488",
+    "es": "1488",
+    "fr": "1488"
+   },
+   "texto": {
+    "pt": "Está doente na ilha. Bartolomeu Dias o leva de volta a Portugal.",
+    "en": "Lies ill on the island. Bartolomeu Dias takes him back to Portugal.",
+    "es": "Está enfermo en la isla. Bartolomeu Dias lo lleva de vuelta a Portugal.",
+    "fr": "Il est malade sur l’île. Bartolomeu Dias le ramène au Portugal."
+   }
+  },
+  {
+   "lon": -5.0,
+   "lat": 41.5,
+   "nome": {
+    "pt": "Tordesilhas",
+    "en": "Tordesillas",
+    "es": "Tordesillas",
+    "fr": "Tordesillas"
+   },
+   "data": {
+    "pt": "1494",
+    "en": "1494",
+    "es": "1494",
+    "fr": "1494"
+   },
+   "texto": {
+    "pt": "É um dos escolhidos por Portugal para negociar o tratado com Castela.",
+    "en": "Is one of those chosen by Portugal to negotiate the treaty with Castile.",
+    "es": "Es uno de los elegidos por Portugal para negociar el tratado con Castilla.",
+    "fr": "Est l’un de ceux que le Portugal choisit pour négocier le traité avec la Castille."
+   }
+  },
+  {
+   "lon": 76.24,
+   "lat": 9.97,
+   "nome": {
+    "pt": "Cochim",
+    "en": "Cochin",
+    "es": "Cochín",
+    "fr": "Cochin"
+   },
+   "data": {
+    "pt": "1504",
+    "en": "1504",
+    "es": "1504",
+    "fr": "1504"
+   },
+   "texto": {
+    "pt": "Com uns 150 portugueses e gente do lugar, defende a cidade contra o samorim de Calicute.",
+    "en": "With some 150 Portuguese and local people, he defends the city against the Zamorin of Calicut.",
+    "es": "Con unos 150 portugueses y gente del lugar, defiende la ciudad contra el samorín de Calicut.",
+    "fr": "Avec quelque 150 Portugais et des gens du pays, il défend la ville contre le samorin de Calicut."
+   }
+  },
+  {
+   "lon": -1.35,
+   "lat": 5.08,
+   "nome": {
+    "pt": "São Jorge da Mina",
+    "en": "São Jorge da Mina",
+    "es": "São Jorge da Mina",
+    "fr": "São Jorge da Mina"
+   },
+   "data": {
+    "pt": "1519",
+    "en": "1519",
+    "es": "1519",
+    "fr": "1519"
+   },
+   "texto": {
+    "pt": "Vira capitão do castelo, onde se trocavam ouro e pessoas escravizadas.",
+    "en": "Becomes captain of the castle, where gold and enslaved people were traded.",
+    "es": "Pasa a ser capitán del castillo, donde se intercambiaban oro y personas esclavizadas.",
+    "fr": "Devient capitaine du château, où l’on échangeait de l’or et des personnes réduites en esclavage."
    }
   }
  ],
@@ -7357,6 +8011,96 @@
     "en": "From here Maillart went on alone to India, where she spent the war years.",
     "es": "Desde aquí Maillart siguió sola a la India, donde pasó los años de la guerra.",
     "fr": "De là, Maillart continua seule vers l’Inde, où elle passa les années de guerre."
+   }
+  }
+ ],
+ "emil-racovita": [
+  {
+   "lon": -62.5,
+   "lat": -64.5,
+   "nome": {
+    "pt": "Península Antártica",
+    "en": "Antarctic Peninsula",
+    "es": "Península Antártica",
+    "fr": "Péninsule Antarctique"
+   },
+   "data": {
+    "pt": "1898",
+    "en": "1898",
+    "es": "1898",
+    "fr": "1898"
+   },
+   "texto": {
+    "pt": "Desembarca umas vinte vezes na costa e junta plantas e um mosquitinho sem asas.",
+    "en": "Lands about twenty times on the coast and gathers plants and a tiny wingless midge.",
+    "es": "Desembarca unas veinte veces en la costa y reúne plantas y un mosquito diminuto sin alas.",
+    "fr": "Débarque une vingtaine de fois sur la côte et récolte des plantes et un minuscule moucheron sans ailes."
+   }
+  },
+  {
+   "lon": 3.33,
+   "lat": 39.54,
+   "nome": {
+    "pt": "Cuevas del Drach",
+    "en": "Cuevas del Drach",
+    "es": "Cuevas del Drach",
+    "fr": "Cuevas del Drach"
+   },
+   "data": {
+    "pt": "1904",
+    "en": "1904",
+    "es": "1904",
+    "fr": "1904"
+   },
+   "texto": {
+    "pt": "Recolhe no lago escuro o crustáceo cego que muda sua vida.",
+    "en": "Collects from the dark lake the blind crustacean that changes his life.",
+    "es": "Recoge en el lago oscuro el crustáceo ciego que cambia su vida.",
+    "fr": "Recueille dans le lac obscur le crustacé aveugle qui change sa vie."
+   }
+  },
+  {
+   "lon": 23.6,
+   "lat": 46.77,
+   "nome": {
+    "pt": "Cluj",
+    "en": "Cluj",
+    "es": "Cluj",
+    "fr": "Cluj"
+   },
+   "data": {
+    "pt": "1920",
+    "en": "1920",
+    "es": "1920",
+    "fr": "1920"
+   },
+   "texto": {
+    "pt": "Funda o primeiro instituto de espeleologia do mundo.",
+    "en": "Founds the world’s first institute of speleology.",
+    "es": "Funda el primer instituto de espeleología del mundo.",
+    "fr": "Fonde le premier institut de spéléologie du monde."
+   }
+  },
+  {
+   "lon": 21.23,
+   "lat": 45.75,
+   "nome": {
+    "pt": "Timișoara",
+    "en": "Timișoara",
+    "es": "Timișoara",
+    "fr": "Timișoara"
+   },
+   "data": {
+    "pt": "1940",
+    "en": "1940",
+    "es": "1940",
+    "fr": "1940"
+   },
+   "texto": {
+    "pt": "Leva a faculdade para lá, quando Cluj é entregue à Hungria.",
+    "en": "Moves the faculty there when Cluj is handed over to Hungary.",
+    "es": "Traslada allí la facultad, cuando Cluj es entregada a Hungría.",
+    "fr": "Y transfère la faculté, quand Cluj est cédée à la Hongrie."
    }
   }
  ],
@@ -12922,6 +13666,96 @@
    }
   }
  ],
+ "ida-pfeiffer": [
+  {
+   "lon": 35.22,
+   "lat": 31.78,
+   "nome": {
+    "pt": "Jerusalém",
+    "en": "Jerusalem",
+    "es": "Jerusalén",
+    "fr": "Jérusalem"
+   },
+   "data": {
+    "pt": "1842",
+    "en": "1842",
+    "es": "1842",
+    "fr": "1842"
+   },
+   "texto": {
+    "pt": "É o destino da primeira viagem, com os filhos já adultos.",
+    "en": "It is the goal of her first journey, once her sons are grown up.",
+    "es": "Es el destino del primer viaje, con los hijos ya adultos.",
+    "fr": "C’est le but de son premier voyage, une fois ses fils adultes."
+   }
+  },
+  {
+   "lon": -43.2,
+   "lat": -22.9,
+   "nome": {
+    "pt": "Rio de Janeiro",
+    "en": "Rio de Janeiro",
+    "es": "Rio de Janeiro",
+    "fr": "Rio de Janeiro"
+   },
+   "data": {
+    "pt": "1846",
+    "en": "1846",
+    "es": "1846",
+    "fr": "1846"
+   },
+   "texto": {
+    "pt": "Começa pelo Brasil a primeira volta ao mundo.",
+    "en": "Begins her first journey round the world in Brazil.",
+    "es": "Empieza por Brasil la primera vuelta al mundo.",
+    "fr": "Commence par le Brésil son premier tour du monde."
+   }
+  },
+  {
+   "lon": 110.35,
+   "lat": 1.56,
+   "nome": {
+    "pt": "Sarawak",
+    "en": "Sarawak",
+    "es": "Sarawak",
+    "fr": "Sarawak"
+   },
+   "data": {
+    "pt": "dez. 1851",
+    "en": "Dec. 1851",
+    "es": "dic. 1851",
+    "fr": "déc. 1851"
+   },
+   "texto": {
+    "pt": "Chega a Bornéu, que atravessa de canoa e a pé até Pontianak, guiada pelo povo dayak.",
+    "en": "Reaches Borneo, which she crosses by canoe and on foot to Pontianak, guided by the Dayak people.",
+    "es": "Llega a Borneo, que atraviesa en canoa y a pie hasta Pontianak, guiada por el pueblo dayak.",
+    "fr": "Arrive à Bornéo, qu’elle traverse en pirogue et à pied jusqu’à Pontianak, guidée par le peuple dayak."
+   }
+  },
+  {
+   "lon": 47.52,
+   "lat": -18.88,
+   "nome": {
+    "pt": "Antananarivo",
+    "en": "Antananarivo",
+    "es": "Antananarivo",
+    "fr": "Antananarivo"
+   },
+   "data": {
+    "pt": "1857",
+    "en": "1857",
+    "es": "1857",
+    "fr": "1857"
+   },
+   "texto": {
+    "pt": "A rainha Ranavalona I descobre uma conspiração e expulsa Ida e os outros estrangeiros.",
+    "en": "Queen Ranavalona I uncovers a conspiracy and expels Ida and the other foreigners.",
+    "es": "La reina Ranavalona I descubre una conspiración y expulsa a Ida y a los demás extranjeros.",
+    "fr": "La reine Ranavalona Ire découvre une conspiration et expulse Ida et les autres étrangers."
+   }
+  }
+ ],
  "igor-bely": [
   {
    "lon": -134.97,
@@ -14694,6 +15528,52 @@
    }
   }
  ],
+ "jean-philippe-lauer": [
+  {
+   "lon": 31.216,
+   "lat": 29.871,
+   "nome": {
+    "pt": "Pirâmide de Djoser, Saqqara",
+    "en": "Djoser’s pyramid, Saqqara",
+    "es": "Pirámide de Zoser, Saqqara",
+    "fr": "Pyramide de Djéser, Saqqarah"
+   },
+   "data": {
+    "pt": "1926",
+    "en": "1926",
+    "es": "1926",
+    "fr": "1926"
+   },
+   "texto": {
+    "pt": "Chega com contrato de oito meses e fica ligado ao lugar por 75 anos.",
+    "en": "Arrives on an eight-month contract and stays tied to the place for 75 years.",
+    "es": "Llega con un contrato de ocho meses y queda ligado al lugar durante 75 años.",
+    "fr": "Arrive avec un contrat de huit mois et reste lié au lieu pendant 75 ans."
+   }
+  },
+  {
+   "lon": 31.213,
+   "lat": 29.866,
+   "nome": {
+    "pt": "Pirâmide de Sekhemkhet, Saqqara",
+    "en": "Pyramid of Sekhemkhet, Saqqara",
+    "es": "Pirámide de Sejemjet, Saqqara",
+    "fr": "Pyramide de Sekhemkhet, Saqqarah"
+   },
+   "data": {
+    "pt": "1963",
+    "en": "1963",
+    "es": "1963",
+    "fr": "1963"
+   },
+   "texto": {
+    "pt": "Procura a múmia do faraó e encontra, no lado sul, o túmulo de uma criança pequena.",
+    "en": "Looks for the pharaoh’s mummy and finds, on the south side, the tomb of a small child.",
+    "es": "Busca la momia del faraón y encuentra, en el lado sur, la tumba de un niño pequeño.",
+    "fr": "Cherche la momie du pharaon et trouve, côté sud, la tombe d’un jeune enfant."
+   }
+  }
+ ],
  "jeanne-baret": [
   {
    "lon": -43.182,
@@ -16330,6 +17210,74 @@
    }
   }
  ],
+ "julio-c-tello": [
+  {
+   "lon": -77.18,
+   "lat": -9.59,
+   "nome": {
+    "pt": "Chavín de Huántar",
+    "en": "Chavín de Huántar",
+    "es": "Chavín de Huántar",
+    "fr": "Chavín de Huántar"
+   },
+   "data": {
+    "pt": "1919",
+    "en": "1919",
+    "es": "1919",
+    "fr": "1919"
+   },
+   "texto": {
+    "pt": "Dirige a expedição ao templo de pedra e conclui que ali estava a raiz das civilizações andinas.",
+    "en": "Leads the expedition to the stone temple and concludes that it was the root of Andean civilisations.",
+    "es": "Dirige la expedición al templo de piedra y concluye que allí estaba la raíz de las civilizaciones andinas.",
+    "fr": "Dirige l’expédition au temple de pierre et conclut qu’il s’agit de la racine des civilisations andines."
+   }
+  },
+  {
+   "lon": -77.04,
+   "lat": -12.05,
+   "nome": {
+    "pt": "Lima",
+    "en": "Lima",
+    "es": "Lima",
+    "fr": "Lima"
+   },
+   "data": {
+    "pt": "1924",
+    "en": "1924",
+    "es": "1924",
+    "fr": "1924"
+   },
+   "texto": {
+    "pt": "Funda o Museu de Arqueologia Peruana, onde forma uma geração de pesquisadores.",
+    "en": "Founds the Museum of Peruvian Archaeology, where he trains a generation of researchers.",
+    "es": "Funda el Museo de Arqueología Peruana, donde forma a una generación de investigadores.",
+    "fr": "Fonde le Musée d’archéologie péruvienne, où il forme une génération de chercheurs."
+   }
+  },
+  {
+   "lon": -76.27,
+   "lat": -13.85,
+   "nome": {
+    "pt": "Paracas",
+    "en": "Paracas",
+    "es": "Paracas",
+    "fr": "Paracas"
+   },
+   "data": {
+    "pt": "1925 a 1928",
+    "en": "1925 to 1928",
+    "es": "1925 a 1928",
+    "fr": "1925 à 1928"
+   },
+   "texto": {
+    "pt": "Encontra os cemitérios antigos. Com Toribio Mejía Xesspe, retira 429 fardos funerários.",
+    "en": "Finds the ancient cemeteries. With Toribio Mejía Xesspe he recovers 429 funerary bundles.",
+    "es": "Encuentra los cementerios antiguos. Con Toribio Mejía Xesspe, saca 429 fardos funerarios.",
+    "fr": "Trouve les cimetières anciens. Avec Toribio Mejía Xesspe, il en sort 429 ballots funéraires."
+   }
+  }
+ ],
  "julius-payer": [
   {
    "lon": 18.96,
@@ -17045,6 +17993,74 @@
     "en": "The only confirmed Viking site in the Americas, found in 1960.",
     "es": "El único sitio vikingo confirmado en América, descubierto en 1960.",
     "fr": "Le seul site viking confirmé en Amérique, découvert en 1960."
+   }
+  }
+ ],
+ "leo-africanus": [
+  {
+   "lon": -5.0,
+   "lat": 34.03,
+   "nome": {
+    "pt": "Fez",
+    "en": "Fez",
+    "es": "Fez",
+    "fr": "Fès"
+   },
+   "data": {
+    "pt": "depois de 1492",
+    "en": "after 1492",
+    "es": "después de 1492",
+    "fr": "après 1492"
+   },
+   "texto": {
+    "pt": "Cresce na cidade, onde estuda leis, religião e poesia.",
+    "en": "Grows up in the city, where he studies law, religion and poetry.",
+    "es": "Crece en la ciudad, donde estudia leyes, religión y poesía.",
+    "fr": "Grandit dans la ville, où il étudie le droit, la religion et la poésie."
+   }
+  },
+  {
+   "lon": -3.0,
+   "lat": 16.77,
+   "nome": {
+    "pt": "Tombuctu",
+    "en": "Timbuktu",
+    "es": "Tombuctú",
+    "fr": "Tombouctou"
+   },
+   "data": {
+    "pt": "c. 1510",
+    "en": "c. 1510",
+    "es": "c. 1510",
+    "fr": "v. 1510"
+   },
+   "texto": {
+    "pt": "Atravessa o Saara com o tio e conhece uma cidade onde manuscritos valem fortunas.",
+    "en": "Crosses the Sahara with his uncle and finds a city where manuscripts are worth fortunes.",
+    "es": "Atraviesa el Sahara con su tío y conoce una ciudad donde los manuscritos valen fortunas.",
+    "fr": "Traverse le Sahara avec son oncle et découvre une ville où les manuscrits valent des fortunes."
+   }
+  },
+  {
+   "lon": 12.48,
+   "lat": 41.9,
+   "nome": {
+    "pt": "Roma",
+    "en": "Rome",
+    "es": "Roma",
+    "fr": "Rome"
+   },
+   "data": {
+    "pt": "1518 a 1526",
+    "en": "1518 to 1526",
+    "es": "1518 a 1526",
+    "fr": "1518 à 1526"
+   },
+   "texto": {
+    "pt": "Capturado no mar, é levado ao papa e batizado. Em 1526, termina o livro sobre a África.",
+    "en": "Captured at sea, he is taken to the pope and baptised. In 1526 he finishes his book on Africa.",
+    "es": "Capturado en el mar, es llevado ante el papa y bautizado. En 1526 termina el libro sobre África.",
+    "fr": "Capturé en mer, il est conduit au pape et baptisé. En 1526, il achève son livre sur l’Afrique."
    }
   }
  ],
@@ -20398,6 +21414,96 @@
    }
   }
  ],
+ "odoric-of-pordenone": [
+  {
+   "lon": 72.97,
+   "lat": 19.2,
+   "nome": {
+    "pt": "Thane",
+    "en": "Thane",
+    "es": "Thane",
+    "fr": "Thane"
+   },
+   "data": {
+    "pt": "c. 1322",
+    "en": "c. 1322",
+    "es": "c. 1322",
+    "fr": "v. 1322"
+   },
+   "texto": {
+    "pt": "Recolhe os ossos de quatro frades mortos ali e os leva até a China.",
+    "en": "Gathers the bones of four friars killed there and carries them to China.",
+    "es": "Recoge los huesos de cuatro frailes muertos allí y los lleva hasta China.",
+    "fr": "Recueille les ossements de quatre frères tués là et les emporte jusqu’en Chine."
+   }
+  },
+  {
+   "lon": 116.4,
+   "lat": 39.9,
+   "nome": {
+    "pt": "Khanbaliq (Pequim)",
+    "en": "Khanbaliq (Beijing)",
+    "es": "Khanbaliq (Pekín)",
+    "fr": "Khanbaliq (Pékin)"
+   },
+   "data": {
+    "pt": "c. 1324 a 1327",
+    "en": "c. 1324 to 1327",
+    "es": "c. 1324 a 1327",
+    "fr": "v. 1324 à 1327"
+   },
+   "texto": {
+    "pt": "Vive três anos na capital dos mongóis e descreve as festas do Grande Cã.",
+    "en": "Lives for three years in the Mongol capital and describes the Great Khan’s feasts.",
+    "es": "Vive tres años en la capital de los mongoles y describe las fiestas del Gran Kan.",
+    "fr": "Vit trois ans dans la capitale mongole et décrit les fêtes du Grand Khan."
+   }
+  },
+  {
+   "lon": 11.88,
+   "lat": 45.41,
+   "nome": {
+    "pt": "Pádua",
+    "en": "Padua",
+    "es": "Padua",
+    "fr": "Padoue"
+   },
+   "data": {
+    "pt": "maio 1330",
+    "en": "May 1330",
+    "es": "mayo 1330",
+    "fr": "mai 1330"
+   },
+   "texto": {
+    "pt": "Dita o relato da viagem ao frade Guilherme de Solagna.",
+    "en": "Dictates the account of his journey to Friar William of Solagna.",
+    "es": "Dicta el relato del viaje al fraile Guillermo de Solagna.",
+    "fr": "Dicte le récit de son voyage au frère Guillaume de Solagna."
+   }
+  },
+  {
+   "lon": 13.237,
+   "lat": 46.069,
+   "nome": {
+    "pt": "Udine",
+    "en": "Udine",
+    "es": "Údine",
+    "fr": "Udine"
+   },
+   "data": {
+    "pt": "14 jan. 1331",
+    "en": "14 Jan. 1331",
+    "es": "14 ene. 1331",
+    "fr": "14 janv. 1331"
+   },
+   "texto": {
+    "pt": "Morre no caminho para ver o papa. Está sepultado na cidade.",
+    "en": "Dies on his way to see the pope. He is buried in the city.",
+    "es": "Muere camino de ver al papa. Está sepultado en la ciudad.",
+    "fr": "Meurt en route pour voir le pape. Il est enterré dans la ville."
+   }
+  }
+ ],
  "oleg-and-sophie-belly": [
   {
    "lon": -63.49,
@@ -20531,6 +21637,74 @@
     "en": "Passes a thousand days and returns to Earth on 23 September with 1,111.",
     "es": "Supera los mil días y vuelve a la Tierra el 23 de septiembre, con 1.111.",
     "fr": "Dépasse les mille jours et revient sur Terre le 23 septembre, avec 1 111."
+   }
+  }
+ ],
+ "ootah-egingwah-seegloo-ooqueah": [
+  {
+   "lon": -70.0,
+   "lat": 83.1,
+   "nome": {
+    "pt": "Cabo Columbia",
+    "en": "Cape Columbia",
+    "es": "Cabo Columbia",
+    "fr": "Cap Columbia"
+   },
+   "data": {
+    "pt": "1 mar. 1909",
+    "en": "1 Mar. 1909",
+    "es": "1 mar. 1909",
+    "fr": "1 mars 1909"
+   },
+   "texto": {
+    "pt": "A marcha rumo ao Polo Norte sai daqui. Os quatro ficam no grupo final.",
+    "en": "The march towards the North Pole leaves from here. The four stay in the final party.",
+    "es": "La marcha hacia el Polo Norte sale de aquí. Los cuatro quedan en el grupo final.",
+    "fr": "La marche vers le pôle Nord part d’ici. Les quatre restent dans le groupe final."
+   }
+  },
+  {
+   "lon": -70.0,
+   "lat": 89.6,
+   "nome": {
+    "pt": "Acampamento final",
+    "en": "Final camp",
+    "es": "Campamento final",
+    "fr": "Camp final"
+   },
+   "data": {
+    "pt": "6 abr. 1909",
+    "en": "6 Apr. 1909",
+    "es": "6 abr. 1909",
+    "fr": "6 avr. 1909"
+   },
+   "texto": {
+    "pt": "Chegam com Peary e Henson ao ponto que Peary disse ser o polo. A chegada não está provada.",
+    "en": "They reach with Peary and Henson the spot Peary said was the pole. The arrival is not proven.",
+    "es": "Llegan con Peary y Henson al punto que Peary dijo que era el polo. La llegada no está probada.",
+    "fr": "Ils atteignent avec Peary et Henson le point que Peary disait être le pôle. L’arrivée n’est pas prouvée."
+   }
+  },
+  {
+   "lon": -69.232,
+   "lat": 77.467,
+   "nome": {
+    "pt": "Qaanaaq",
+    "en": "Qaanaaq",
+    "es": "Qaanaaq",
+    "fr": "Qaanaaq"
+   },
+   "data": {
+    "pt": "1953",
+    "en": "1953",
+    "es": "1953",
+    "fr": "1953"
+   },
+   "texto": {
+    "pt": "Ootah é levado para lá quando a base de Thule obriga as famílias a partir. Morre ali em 1955.",
+    "en": "Ootah is taken there when the Thule base forces the families out. He dies there in 1955.",
+    "es": "Ootah es llevado allí cuando la base de Thule obliga a las familias a irse. Muere allí en 1955.",
+    "fr": "Ootah y est emmené quand la base de Thulé oblige les familles à partir. Il y meurt en 1955."
    }
   }
  ],
@@ -21793,6 +22967,142 @@
     "en": "Pope Nicholas IV receives him and gives him communion on Palm Sunday.",
     "es": "El papa Nicolás IV lo recibe y le da la comunión el Domingo de Ramos.",
     "fr": "Le pape Nicolas IV le reçoit et lui donne la communion le dimanche des Rameaux."
+   }
+  }
+ ],
+ "radhanath-sikdar": [
+  {
+   "lon": 78.03,
+   "lat": 30.32,
+   "nome": {
+    "pt": "Dehradun",
+    "en": "Dehradun",
+    "es": "Dehradun",
+    "fr": "Dehradun"
+   },
+   "data": {
+    "pt": "1843",
+    "en": "1843",
+    "es": "1843",
+    "fr": "1843"
+   },
+   "texto": {
+    "pt": "Retém a bagagem de um magistrado que forçou carregadores a trabalhar. É multado em 200 rupias.",
+    "en": "Holds back the baggage of a magistrate who had forced porters to work. He is fined 200 rupees.",
+    "es": "Retiene el equipaje de un magistrado que obligó a cargadores a trabajar. Le ponen una multa de 200 rupias.",
+    "fr": "Retient les bagages d’un magistrat qui avait forcé des porteurs à travailler. Il est condamné à 200 roupies d’amende."
+   }
+  },
+  {
+   "lon": 88.368,
+   "lat": 22.862,
+   "nome": {
+    "pt": "Chandernagor",
+    "en": "Chandernagore",
+    "es": "Chandernagor",
+    "fr": "Chandernagor"
+   },
+   "data": {
+    "pt": "1870",
+    "en": "1870",
+    "es": "1870",
+    "fr": "1870"
+   },
+   "texto": {
+    "pt": "Morre na cidade, perto de Calcutá.",
+    "en": "Dies in the town, near Calcutta.",
+    "es": "Muere en la ciudad, cerca de Calcuta.",
+    "fr": "Meurt dans la ville, près de Calcutta."
+   }
+  }
+ ],
+ "ralph-plaisted": [
+  {
+   "lon": -92.1,
+   "lat": 46.78,
+   "nome": {
+    "pt": "Duluth",
+    "en": "Duluth",
+    "es": "Duluth",
+    "fr": "Duluth"
+   },
+   "data": {
+    "pt": "1966",
+    "en": "1966",
+    "es": "1966",
+    "fr": "1966"
+   },
+   "texto": {
+    "pt": "Num bar da cidade, um amigo o provoca a ir ao Polo Norte de moto de neve.",
+    "en": "In a bar in the city, a friend dares him to go to the North Pole by snowmobile.",
+    "es": "En un bar de la ciudad, un amigo lo reta a ir al Polo Norte en moto de nieve.",
+    "fr": "Dans un bar de la ville, un ami le met au défi d’aller au pôle Nord en motoneige."
+   }
+  },
+  {
+   "lon": -85.9,
+   "lat": 80.0,
+   "nome": {
+    "pt": "Eureka",
+    "en": "Eureka",
+    "es": "Eureka",
+    "fr": "Eureka"
+   },
+   "data": {
+    "pt": "1967",
+    "en": "1967",
+    "es": "1967",
+    "fr": "1967"
+   },
+   "texto": {
+    "pt": "Sai para a primeira tentativa, que tempestades e mar aberto param perto dos 83 graus.",
+    "en": "Sets out on the first attempt, stopped by storms and open sea near 83 degrees.",
+    "es": "Sale en el primer intento, que las tormentas y el mar abierto detienen cerca de los 83 grados.",
+    "fr": "Part pour la première tentative, arrêtée par les tempêtes et la mer libre près de 83 degrés."
+   }
+  },
+  {
+   "lon": -74.2,
+   "lat": 83.1,
+   "nome": {
+    "pt": "Ilha Ward Hunt",
+    "en": "Ward Hunt Island",
+    "es": "Isla Ward Hunt",
+    "fr": "Île Ward Hunt"
+   },
+   "data": {
+    "pt": "mar. 1968",
+    "en": "Mar. 1968",
+    "es": "mar. 1968",
+    "fr": "mars 1968"
+   },
+   "texto": {
+    "pt": "Parte com o grupo, com frio de cerca de 60 graus negativos.",
+    "en": "Leaves with the group, in cold of about minus 60 degrees.",
+    "es": "Parte con el grupo, con un frío de unos 60 grados bajo cero.",
+    "fr": "Part avec le groupe, par un froid d’environ moins 60 degrés."
+   }
+  },
+  {
+   "lon": 0,
+   "lat": 90,
+   "nome": {
+    "pt": "Polo Norte",
+    "en": "North Pole",
+    "es": "Polo Norte",
+    "fr": "Pôle Nord"
+   },
+   "data": {
+    "pt": "19 abr. 1968",
+    "en": "19 Apr. 1968",
+    "es": "19 abr. 1968",
+    "fr": "19 avr. 1968"
+   },
+   "texto": {
+    "pt": "Chega com três companheiros. No dia 20, um avião militar confirma a posição.",
+    "en": "Arrives with three companions. On the 20th a military plane confirms the position.",
+    "es": "Llega con tres compañeros. El día 20, un avión militar confirma la posición.",
+    "fr": "Arrive avec trois compagnons. Le 20, un avion militaire confirme la position."
    }
   }
  ],
@@ -23502,6 +24812,74 @@
    }
   }
  ],
+ "shoqan-walikhanov": [
+  {
+   "lon": 73.37,
+   "lat": 54.99,
+   "nome": {
+    "pt": "Omsk",
+    "en": "Omsk",
+    "es": "Omsk",
+    "fr": "Omsk"
+   },
+   "data": {
+    "pt": "1847",
+    "en": "1847",
+    "es": "1847",
+    "fr": "1847"
+   },
+   "texto": {
+    "pt": "Aos onze anos, entra no colégio militar.",
+    "en": "Enters the military college at the age of eleven.",
+    "es": "A los once años entra en el colegio militar.",
+    "fr": "À onze ans, il entre au collège militaire."
+   }
+  },
+  {
+   "lon": 77.4,
+   "lat": 42.4,
+   "nome": {
+    "pt": "Issyk-Kul",
+    "en": "Issyk-Kul",
+    "es": "Issyk-Kul",
+    "fr": "Issyk-Koul"
+   },
+   "data": {
+    "pt": "maio 1856",
+    "en": "May 1856",
+    "es": "mayo 1856",
+    "fr": "mai 1856"
+   },
+   "texto": {
+    "pt": "Perto do lago, ouve um cantor recitar o Manas e registra um episódio do poema.",
+    "en": "Near the lake he hears a singer recite the Manas and writes down an episode of the poem.",
+    "es": "Cerca del lago oye a un cantor recitar el Manas y registra un episodio del poema.",
+    "fr": "Près du lac, il entend un chanteur réciter le Manas et note un épisode du poème."
+   }
+  },
+  {
+   "lon": 75.99,
+   "lat": 39.47,
+   "nome": {
+    "pt": "Kashgar",
+    "en": "Kashgar",
+    "es": "Kasgar",
+    "fr": "Kachgar"
+   },
+   "data": {
+    "pt": "out. 1858",
+    "en": "Oct. 1858",
+    "es": "oct. 1858",
+    "fr": "oct. 1858"
+   },
+   "texto": {
+    "pt": "Entra disfarçado de mercador e estuda a cidade até a primavera de 1859.",
+    "en": "Enters disguised as a merchant and studies the city until the spring of 1859.",
+    "es": "Entra disfrazado de mercader y estudia la ciudad hasta la primavera de 1859.",
+    "fr": "Entre déguisé en marchand et étudie la ville jusqu’au printemps 1859."
+   }
+  }
+ ],
  "sidi-mubarak-bombay": [
   {
    "lon": 32.9,
@@ -24351,6 +25729,52 @@
     "en": "Taqulittuq dies on 31 December.",
     "es": "Taqulittuq muere el 31 de diciembre.",
     "fr": "Taqulittuq meurt le 31 décembre."
+   }
+  }
+ ],
+ "te-rangi-hiroa": [
+  {
+   "lon": 26.28,
+   "lat": 40.24,
+   "nome": {
+    "pt": "Galípoli",
+    "en": "Gallipoli",
+    "es": "Galípoli",
+    "fr": "Gallipoli"
+   },
+   "data": {
+    "pt": "1915",
+    "en": "1915",
+    "es": "1915",
+    "fr": "1915"
+   },
+   "texto": {
+    "pt": "Serve com o contingente maori e é condecorado por coragem.",
+    "en": "Serves with the Maori contingent and is decorated for bravery.",
+    "es": "Sirve con el contingente maorí y es condecorado por su valor.",
+    "fr": "Sert dans le contingent maori et est décoré pour sa bravoure."
+   }
+  },
+  {
+   "lon": -157.86,
+   "lat": 21.31,
+   "nome": {
+    "pt": "Honolulu",
+    "en": "Honolulu",
+    "es": "Honolulu",
+    "fr": "Honolulu"
+   },
+   "data": {
+    "pt": "1927",
+    "en": "1927",
+    "es": "1927",
+    "fr": "1927"
+   },
+   "texto": {
+    "pt": "Vai para o Museu Bishop, que dirige de 1936 até morrer.",
+    "en": "Joins the Bishop Museum, which he directs from 1936 until his death.",
+    "es": "Va al Museo Bishop, que dirige desde 1936 hasta su muerte.",
+    "fr": "Rejoint le Bishop Museum, qu’il dirige de 1936 à sa mort."
    }
   }
  ],
@@ -25970,6 +27394,96 @@
    }
   }
  ],
+ "wally-herbert": [
+  {
+   "lon": -57.0,
+   "lat": -63.4,
+   "nome": {
+    "pt": "Hope Bay",
+    "en": "Hope Bay",
+    "es": "Hope Bay",
+    "fr": "Hope Bay"
+   },
+   "data": {
+    "pt": "1955",
+    "en": "1955",
+    "es": "1955",
+    "fr": "1955"
+   },
+   "texto": {
+    "pt": "Passa dois anos e meio na Antártica, mapeando a península com cães.",
+    "en": "Spends two and a half years in Antarctica, mapping the peninsula with dogs.",
+    "es": "Pasa dos años y medio en la Antártida, cartografiando la península con perros.",
+    "fr": "Passe deux ans et demi en Antarctique, à cartographier la péninsule avec des chiens."
+   }
+  },
+  {
+   "lon": -156.5,
+   "lat": 71.35,
+   "nome": {
+    "pt": "Point Barrow, Alasca",
+    "en": "Point Barrow, Alaska",
+    "es": "Point Barrow, Alaska",
+    "fr": "Point Barrow, Alaska"
+   },
+   "data": {
+    "pt": "21 fev. 1968",
+    "en": "21 Feb. 1968",
+    "es": "21 feb. 1968",
+    "fr": "21 févr. 1968"
+   },
+   "texto": {
+    "pt": "Parte com três companheiros para atravessar o oceano Ártico.",
+    "en": "Sets out with three companions to cross the Arctic Ocean.",
+    "es": "Parte con tres compañeros para atravesar el océano Ártico.",
+    "fr": "Part avec trois compagnons pour traverser l’océan Arctique."
+   }
+  },
+  {
+   "lon": 0,
+   "lat": 90,
+   "nome": {
+    "pt": "Polo Norte",
+    "en": "North Pole",
+    "es": "Polo Norte",
+    "fr": "Pôle Nord"
+   },
+   "data": {
+    "pt": "abr. 1969",
+    "en": "Apr. 1969",
+    "es": "abr. 1969",
+    "fr": "avr. 1969"
+   },
+   "texto": {
+    "pt": "Passa pelo polo, depois de um inverno inteiro no escuro sobre o gelo.",
+    "en": "Passes the pole, after a whole winter in the dark on the ice.",
+    "es": "Pasa por el polo, tras un invierno entero a oscuras sobre el hielo.",
+    "fr": "Passe par le pôle, après un hiver entier dans l’obscurité sur la glace."
+   }
+  },
+  {
+   "lon": 20.6,
+   "lat": 80.8,
+   "nome": {
+    "pt": "Vesle Tavleøya, Svalbard",
+    "en": "Vesle Tavleøya, Svalbard",
+    "es": "Vesle Tavleøya, Svalbard",
+    "fr": "Vesle Tavleøya, Svalbard"
+   },
+   "data": {
+    "pt": "maio 1969",
+    "en": "May 1969",
+    "es": "mayo 1969",
+    "fr": "mai 1969"
+   },
+   "texto": {
+    "pt": "Dois companheiros pisam na ilhota: está feita a travessia.",
+    "en": "Two of his companions step onto the islet: the crossing is done.",
+    "es": "Dos compañeros pisan el islote: la travesía está hecha.",
+    "fr": "Deux de ses compagnons posent le pied sur l’îlot : la traversée est faite."
+   }
+  }
+ ],
  "walter-bonatti": [
   {
    "lon": 76.51,
@@ -26887,6 +28401,74 @@
     "en": "The range and valleys of the Bribri and Cabécar, which Gabb explored for three years, on foot and by canoe, for the Costa Rican government and the Smithsonian.",
     "es": "La cordillera y los valles de los bribris y cabécares, que Gabb exploró durante tres años, a pie y en canoa, para el gobierno de Costa Rica y el Smithsonian.",
     "fr": "La cordillère et les vallées des Bribris et des Cabécares, que Gabb explora pendant trois ans, à pied et en pirogue, pour le gouvernement du Costa Rica et le Smithsonian."
+   }
+  }
+ ],
+ "wright-brothers": [
+  {
+   "lon": -75.67,
+   "lat": 36.02,
+   "nome": {
+    "pt": "Kitty Hawk",
+    "en": "Kitty Hawk",
+    "es": "Kitty Hawk",
+    "fr": "Kitty Hawk"
+   },
+   "data": {
+    "pt": "17 dez. 1903",
+    "en": "17 Dec. 1903",
+    "es": "17 dic. 1903",
+    "fr": "17 déc. 1903"
+   },
+   "texto": {
+    "pt": "Fazem quatro voos com motor. O mais longo dura 59 segundos.",
+    "en": "Make four powered flights. The longest lasts 59 seconds.",
+    "es": "Hacen cuatro vuelos con motor. El más largo dura 59 segundos.",
+    "fr": "Font quatre vols à moteur. Le plus long dure 59 secondes."
+   }
+  },
+  {
+   "lon": 0.2,
+   "lat": 48.0,
+   "nome": {
+    "pt": "Le Mans",
+    "en": "Le Mans",
+    "es": "Le Mans",
+    "fr": "Le Mans"
+   },
+   "data": {
+    "pt": "8 ago. 1908",
+    "en": "8 Aug. 1908",
+    "es": "8 ago. 1908",
+    "fr": "8 août 1908"
+   },
+   "texto": {
+    "pt": "Wilbur voa diante do público e acaba com a dúvida dos europeus.",
+    "en": "Wilbur flies before the public and ends the Europeans’ doubts.",
+    "es": "Wilbur vuela ante el público y acaba con la duda de los europeos.",
+    "fr": "Wilbur vole devant le public et met fin aux doutes des Européens."
+   }
+  },
+  {
+   "lon": -77.08,
+   "lat": 38.88,
+   "nome": {
+    "pt": "Fort Myer",
+    "en": "Fort Myer",
+    "es": "Fort Myer",
+    "fr": "Fort Myer"
+   },
+   "data": {
+    "pt": "17 set. 1908",
+    "en": "17 Sept. 1908",
+    "es": "17 sept. 1908",
+    "fr": "17 sept. 1908"
+   },
+   "texto": {
+    "pt": "O avião cai. O tenente Thomas Selfridge morre e Orville fica gravemente ferido.",
+    "en": "The aircraft crashes. Lieutenant Thomas Selfridge dies and Orville is badly injured.",
+    "es": "El avión cae. El teniente Thomas Selfridge muere y Orville queda gravemente herido.",
+    "fr": "L’avion s’écrase. Le lieutenant Thomas Selfridge meurt et Orville est grièvement blessé."
    }
   }
  ],

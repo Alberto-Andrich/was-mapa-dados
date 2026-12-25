@@ -217,6 +217,33 @@
    "fr": "Descendit à 332,35 m avec bouteilles, en 2014, un record que le Guinness a maintenu après examen en 2021"
   }
  },
+ "ahmed-hassanein": {
+  "nasc_ano": 1889,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1946,
+   "aprox": false,
+   "lugar": {
+    "pt": "Cairo",
+    "en": "Cairo",
+    "es": "El Cairo",
+    "fr": "Le Caire"
+   },
+   "pais": {
+    "pt": "Egito",
+    "en": "Egypt",
+    "es": "Egipto",
+    "fr": "Égypte"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Cruzou o deserto da Líbia em 1923 e pôs no mapa as montanhas de Arkenu e Uweinat",
+   "en": "Crossed the Libyan Desert in 1923 and put the mountains of Arkenu and Uweinat on the map",
+   "es": "Cruzó el desierto de Libia en 1923 y puso en el mapa las montañas de Arkenu y Uweinat",
+   "fr": "Traversa le désert de Libye en 1923 et porta sur la carte les monts Arkenou et Ouweinat"
+  }
+ },
  "aime-bonpland": {
   "nasc_ano": 1773,
   "nasc_aprox": false,
@@ -242,6 +269,33 @@
    "en": "Collecting with Humboldt some 6,000 plant species in the Americas, between 1799 and 1804",
    "es": "Recolectar con Humboldt unas 6.000 especies de plantas en las Américas, entre 1799 y 1804",
    "fr": "Récolter avec Humboldt quelque 6 000 espèces de plantes aux Amériques, entre 1799 et 1804"
+  }
+ },
+ "al-biruni": {
+  "nasc_ano": 973,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1050,
+   "aprox": true,
+   "lugar": {
+    "pt": "Gazni",
+    "en": "Ghazni",
+    "es": "Gazni",
+    "fr": "Ghazni"
+   },
+   "pais": {
+    "pt": "Afeganistão",
+    "en": "Afghanistan",
+    "es": "Afganistán",
+    "fr": "Afghanistan"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mediu o raio da Terra e descreveu a Índia a partir dos textos em sânscrito",
+   "en": "Measured the Earth’s radius and described India from Sanskrit texts",
+   "es": "Midió el radio de la Tierra y describió la India a partir de textos en sánscrito",
+   "fr": "Mesura le rayon de la Terre et décrivit l’Inde à partir de textes sanskrits"
   }
  },
  "al-idrisi": {
@@ -567,6 +621,55 @@
    "fr": "Présenta la dérive des continents en 1912 et traversa la glace du Groenland avec J. P. Koch en 1913"
   }
  },
+ "ali-wallace": {
+  "nasc_ano": 1840,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": {
+    "pt": "desconhecida",
+    "en": "unknown",
+    "es": "desconocida",
+    "fr": "inconnue"
+   },
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Reuniu a maior parte das aves da coleção de Alfred Russel Wallace",
+   "en": "Gathered most of the birds in Alfred Russel Wallace’s collection",
+   "es": "Reunió la mayor parte de las aves de la colección de Alfred Russel Wallace",
+   "fr": "Réunit la plus grande part des oiseaux de la collection d’Alfred Russel Wallace"
+  }
+ },
+ "alonso-de-hojeda": {
+  "nasc_ano": 1470,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1515,
+   "aprox": true,
+   "lugar": {
+    "pt": "Santo Domingo",
+    "en": "Santo Domingo",
+    "es": "Santo Domingo",
+    "fr": "Saint-Domingue"
+   },
+   "pais": {
+    "pt": "República Dominicana",
+    "en": "Dominican Republic",
+    "es": "República Dominicana",
+    "fr": "République dominicaine"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Comandou a viagem de 1499 pela costa da atual Venezuela",
+   "en": "Led the voyage of 1499 along the coast of present-day Venezuela",
+   "es": "Comandó el viaje de 1499 por la costa de la actual Venezuela",
+   "fr": "Commanda le voyage de 1499 le long de la côte du Venezuela actuel"
+  }
+ },
  "alvar-nunez-cabeza-de-vaca": {
   "nasc_ano": 1490,
   "nasc_aprox": true,
@@ -704,6 +807,33 @@
    "fr": "La Nanda Devi en 1934, l’Annapurna en 1950 et la voie sud de l’Everest en 1951"
   }
  },
+ "annette-laming-emperaire": {
+  "nasc_ano": 1917,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1977,
+   "aprox": false,
+   "lugar": {
+    "pt": "Curitiba",
+    "en": "Curitiba",
+    "es": "Curitiba",
+    "fr": "Curitiba"
+   },
+   "pais": {
+    "pt": "Brasil",
+    "en": "Brazil",
+    "es": "Brasil",
+    "fr": "Brésil"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mudou a leitura da arte das cavernas e dirigiu a missão que achou Luzia",
+   "en": "Changed how cave art is read and led the mission that found Luzia",
+   "es": "Cambió la lectura del arte de las cuevas y dirigió la misión que halló a Luzia",
+   "fr": "Changea la lecture de l’art des grottes et dirigea la mission qui trouva Luzia"
+  }
+ },
  "annie-smith-peck": {
   "nasc_ano": 1850,
   "nasc_aprox": false,
@@ -805,6 +935,33 @@
    "en": "Guiding the desert crossing to Aqaba in 1917 and leading the charge at Aba el Lissan",
    "es": "Guiar la travesía del desierto hasta Áqaba, en 1917, y encabezar la carga de Aba el Lissan",
    "fr": "Guider la traversée du désert jusqu’à Aqaba, en 1917, et mener la charge d’Aba el Lissan"
+  }
+ },
+ "auguste-mariette": {
+  "nasc_ano": 1821,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1881,
+   "aprox": false,
+   "lugar": {
+    "pt": "Cairo",
+    "en": "Cairo",
+    "es": "El Cairo",
+    "fr": "Le Caire"
+   },
+   "pais": {
+    "pt": "Egito",
+    "en": "Egypt",
+    "es": "Egipto",
+    "fr": "Égypte"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Achou o Serapeum de Saqqara e dirigiu o primeiro Serviço de Antiguidades do Egito",
+   "en": "Found the Serapeum of Saqqara and headed Egypt’s first Antiquities Service",
+   "es": "Halló el Serapeo de Saqqara y dirigió el primer Servicio de Antigüedades de Egipto",
+   "fr": "Trouva le Sérapéum de Saqqarah et dirigea le premier Service des antiquités d’Égypte"
   }
  },
  "auguste-piccard": {
@@ -1541,6 +1698,33 @@
    "fr": "Descendit au Challenger Deep, le point le plus profond des océans, avec Jacques Piccard, en 1960"
   }
  },
+ "dorothy-garrod": {
+  "nasc_ano": 1892,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1968,
+   "aprox": false,
+   "lugar": {
+    "pt": "Cambridge",
+    "en": "Cambridge",
+    "es": "Cambridge",
+    "fr": "Cambridge"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Escavou as cavernas do monte Carmelo e foi a primeira professora titular de Cambridge",
+   "en": "Excavated the caves of Mount Carmel and was the first woman to hold a chair at Cambridge",
+   "es": "Excavó las cuevas del monte Carmelo y fue la primera catedrática de Cambridge",
+   "fr": "Fouilla les grottes du mont Carmel et fut la première femme titulaire d’une chaire à Cambridge"
+  }
+ },
  "douglas-mawson": {
   "nasc_ano": 1882,
   "nasc_aprox": false,
@@ -1566,6 +1750,28 @@
    "en": "The South Magnetic Pole, on January 16, 1909",
    "es": "Polo Sur Magnético, el 16 de enero de 1909",
    "fr": "Pôle Sud magnétique, le 16 janvier 1909"
+  }
+ },
+ "duarte-pacheco-pereira": {
+  "nasc_ano": 1460,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1533,
+   "aprox": true,
+   "lugar": null,
+   "pais": {
+    "pt": "Portugal",
+    "en": "Portugal",
+    "es": "Portugal",
+    "fr": "Portugal"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Escreveu o Esmeraldo de Situ Orbis, roteiro da costa da África",
+   "en": "Wrote the Esmeraldo de Situ Orbis, a guide to the coast of Africa",
+   "es": "Escribió el Esmeraldo de Situ Orbis, derrotero de la costa de África",
+   "fr": "Écrivit l’Esmeraldo de Situ Orbis, routier de la côte d’Afrique"
   }
  },
  "edmund-hillary": {
@@ -1755,6 +1961,33 @@
    "en": "Crossed 5,600 kilometres from Beijing to Kashmir with Peter Fleming, in 1935",
    "es": "Atravesó 5.600 kilómetros de Pekín a Cachemira con Peter Fleming, en 1935",
    "fr": "Parcourut 5 600 kilomètres de Pékin au Cachemire avec Peter Fleming, en 1935"
+  }
+ },
+ "emil-racovita": {
+  "nasc_ano": 1868,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1947,
+   "aprox": false,
+   "lugar": {
+    "pt": "Cluj",
+    "en": "Cluj",
+    "es": "Cluj",
+    "fr": "Cluj"
+   },
+   "pais": {
+    "pt": "Romênia",
+    "en": "Romania",
+    "es": "Rumanía",
+    "fr": "Roumanie"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Fundou a biologia das cavernas e o primeiro instituto de espeleologia do mundo",
+   "en": "Founded the biology of caves and the world’s first institute of speleology",
+   "es": "Fundó la biología de las cuevas y el primer instituto de espeleología del mundo",
+   "fr": "Fonda la biologie des grottes et le premier institut de spéléologie du monde"
   }
  },
  "emilie-snethlage": {
@@ -3115,6 +3348,33 @@
    "fr": "Environ 120 000 kilomètres de voyages entre 1325 et 1354, de l’Afrique de l’Ouest à la Chine"
   }
  },
+ "ida-pfeiffer": {
+  "nasc_ano": 1797,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1858,
+   "aprox": false,
+   "lugar": {
+    "pt": "Viena",
+    "en": "Vienna",
+    "es": "Viena",
+    "fr": "Vienne"
+   },
+   "pais": {
+    "pt": "Áustria",
+    "en": "Austria",
+    "es": "Austria",
+    "fr": "Autriche"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Deu duas voltas ao mundo e atravessou Bornéu, com pouco dinheiro e sem companhia",
+   "en": "Travelled twice round the world and crossed Borneo, with little money and no companion",
+   "es": "Dio dos vueltas al mundo y atravesó Borneo, con poco dinero y sin compañía",
+   "fr": "Fit deux fois le tour du monde et traversa Bornéo, avec peu d’argent et sans compagnie"
+  }
+ },
  "igor-bely": {
   "nasc_ano": 1983,
   "nasc_aprox": false,
@@ -3539,6 +3799,33 @@
    "fr": "Traversa l’Atlantique Sud avec le courrier, avec Jean Dabry et Léopold Gimié, du Sénégal à Natal, en mai 1930"
   }
  },
+ "jean-philippe-lauer": {
+  "nasc_ano": 1902,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2001,
+   "aprox": false,
+   "lugar": {
+    "pt": "Paris",
+    "en": "Paris",
+    "es": "París",
+    "fr": "Paris"
+   },
+   "pais": {
+    "pt": "França",
+    "en": "France",
+    "es": "Francia",
+    "fr": "France"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Estudou e remontou o conjunto da pirâmide de degraus de Djoser, em Saqqara",
+   "en": "Studied and reassembled the complex of Djoser’s step pyramid, at Saqqara",
+   "es": "Estudió y recompuso el conjunto de la pirámide escalonada de Zoser, en Saqqara",
+   "fr": "Étudia et remonta l’ensemble de la pyramide à degrés de Djéser, à Saqqarah"
+  }
+ },
  "jeanne-baret": {
   "nasc_ano": 1740,
   "nasc_aprox": false,
@@ -3929,6 +4216,33 @@
    "fr": "La découverte de la Terre Adélie, en Antarctique, en 1840"
   }
  },
+ "julio-c-tello": {
+  "nasc_ano": 1880,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1947,
+   "aprox": false,
+   "lugar": {
+    "pt": "Lima",
+    "en": "Lima",
+    "es": "Lima",
+    "fr": "Lima"
+   },
+   "pais": {
+    "pt": "Peru",
+    "en": "Peru",
+    "es": "Perú",
+    "fr": "Pérou"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Revelou as culturas Paracas e Chavín, dos Andes",
+   "en": "Brought the Paracas and Chavín cultures of the Andes to light",
+   "es": "Reveló las culturas Paracas y Chavín, de los Andes",
+   "fr": "Révéla les cultures Paracas et Chavín, des Andes"
+  }
+ },
  "julius-payer": {
   "nasc_ano": 1841,
   "nasc_aprox": false,
@@ -4010,6 +4324,23 @@
    "fr": "Première femme d’origine indienne dans l’espace, en 1997"
   }
  },
+ "khaemwaset": {
+  "nasc_ano": -1280,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": -1225,
+   "aprox": true,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Mandou gravar nas pirâmides antigas o nome de seus donos",
+   "en": "Had the names of their owners carved on ancient pyramids",
+   "es": "Mandó grabar en las pirámides antiguas el nombre de sus dueños",
+   "fr": "Fit graver sur les pyramides anciennes le nom de leurs propriétaires"
+  }
+ },
  "kintup": {
   "nasc_ano": null,
   "nasc_aprox": false,
@@ -4081,6 +4412,18 @@
    "en": "Reached North America from Greenland, around the year 1000",
    "es": "Llegó a América del Norte desde Groenlandia, hacia el año 1000",
    "fr": "Atteignit l’Amérique du Nord depuis le Groenland, vers l’an 1000"
+  }
+ },
+ "leo-africanus": {
+  "nasc_ano": 1490,
+  "nasc_aprox": true,
+  "morte": null,
+  "vivo": false,
+  "feito": {
+   "pt": "Escreveu a primeira grande descrição da África impressa na Europa",
+   "en": "Wrote the first great description of Africa printed in Europe",
+   "es": "Escribió la primera gran descripción de África impresa en Europa",
+   "fr": "Écrivit la première grande description de l’Afrique imprimée en Europe"
   }
  },
  "lincoln-ellsworth": {
@@ -4985,6 +5328,33 @@
    "fr": "Il découvrit les sculptures préhistoriques de Montespan et explora les grands gouffres des Pyrénées"
   }
  },
+ "odoric-of-pordenone": {
+  "nasc_ano": 1280,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1331,
+   "aprox": false,
+   "lugar": {
+    "pt": "Udine",
+    "en": "Udine",
+    "es": "Údine",
+    "fr": "Udine"
+   },
+   "pais": {
+    "pt": "Itália",
+    "en": "Italy",
+    "es": "Italia",
+    "fr": "Italie"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Foi à China por mar e voltou por terra, com três anos na capital dos mongóis",
+   "en": "Went to China by sea and returned overland, with three years in the Mongol capital",
+   "es": "Fue a China por mar y volvió por tierra, con tres años en la capital de los mongoles",
+   "fr": "Alla en Chine par mer et revint par terre, avec trois ans dans la capitale mongole"
+  }
+ },
  "oleg-and-sophie-belly": {
   "nasc_ano": null,
   "nasc_aprox": false,
@@ -5007,6 +5377,18 @@
    "en": "Logged 1,111 days in space, on five flights, from 2008 to 2024",
    "es": "Sumó 1.111 días en el espacio, en cinco vuelos, de 2008 a 2024",
    "fr": "Cumula 1 111 jours dans l’espace, en cinq vols, de 2008 à 2024"
+  }
+ },
+ "ootah-egingwah-seegloo-ooqueah": {
+  "nasc_ano": null,
+  "nasc_aprox": false,
+  "morte": null,
+  "vivo": false,
+  "feito": {
+   "pt": "Fizeram com Peary e Henson o trecho final da viagem de 1909 rumo ao Polo Norte",
+   "en": "Made the last stretch of the 1909 journey towards the North Pole with Peary and Henson",
+   "es": "Hicieron con Peary y Henson el tramo final del viaje de 1909 hacia el Polo Norte",
+   "fr": "Firent avec Peary et Henson le dernier tronçon du voyage de 1909 vers le pôle Nord"
   }
  },
  "otto-nordenskjold": {
@@ -5419,6 +5801,60 @@
    "en": "Travelled from China to France and left an account of Europe seen by an Asian",
    "es": "Viajó de China a Francia y dejó un relato de Europa vista por un asiático",
    "fr": "Voyagea de la Chine à la France et laissa un récit de l’Europe vue par un Asiatique"
+  }
+ },
+ "radhanath-sikdar": {
+  "nasc_ano": 1813,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1870,
+   "aprox": false,
+   "lugar": {
+    "pt": "Chandernagor",
+    "en": "Chandernagore",
+    "es": "Chandernagor",
+    "fr": "Chandernagor"
+   },
+   "pais": {
+    "pt": "Índia",
+    "en": "India",
+    "es": "India",
+    "fr": "Inde"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Dirigiu as contas do Grande Levantamento Trigonométrico da Índia",
+   "en": "Led the computations of the Great Trigonometrical Survey of India",
+   "es": "Dirigió los cálculos del Gran Levantamiento Trigonométrico de la India",
+   "fr": "Dirigea les calculs du Grand relevé trigonométrique de l’Inde"
+  }
+ },
+ "ralph-plaisted": {
+  "nasc_ano": 1927,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2008,
+   "aprox": false,
+   "lugar": {
+    "pt": "Wyoming, Minnesota",
+    "en": "Wyoming, Minnesota",
+    "es": "Wyoming, Minnesota",
+    "fr": "Wyoming, Minnesota"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Liderou a primeira chegada confirmada ao Polo Norte por cima do gelo, em 1968",
+   "en": "Led the first confirmed arrival at the North Pole over the ice, in 1968",
+   "es": "Encabezó la primera llegada confirmada al Polo Norte sobre el hielo, en 1968",
+   "fr": "Mena la première arrivée confirmée au pôle Nord par la glace, en 1968"
   }
  },
  "reinhold-messner": {
@@ -5855,6 +6291,33 @@
    "fr": "Contourner par mer l’extrémité orientale de l’Asie, en 1648"
   }
  },
+ "shoqan-walikhanov": {
+  "nasc_ano": 1835,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1865,
+   "aprox": false,
+   "lugar": {
+    "pt": "Região de Altyn-Emel",
+    "en": "Altyn-Emel area",
+    "es": "Zona de Altyn-Emel",
+    "fr": "Région d’Altyn-Emel"
+   },
+   "pais": {
+    "pt": "Cazaquistão",
+    "en": "Kazakhstan",
+    "es": "Kazajistán",
+    "fr": "Kazakhstan"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Entrou disfarçado em Kashgar, em 1858, e fez a mais antiga anotação conhecida do Manas",
+   "en": "Entered Kashgar in disguise in 1858 and made the oldest known written record of the Manas",
+   "es": "Entró disfrazado en Kasgar en 1858 e hizo la anotación más antigua conocida del Manas",
+   "fr": "Entra déguisé à Kachgar en 1858 et fit la plus ancienne notation connue du Manas"
+  }
+ },
  "sidi-mubarak-bombay": {
   "nasc_ano": 1820,
   "nasc_aprox": true,
@@ -6039,6 +6502,33 @@
    "en": "Translated Inuit testimony about the Franklin expedition, in 1869",
    "es": "Tradujo los testimonios inuit sobre la expedición de Franklin, en 1869",
    "fr": "Traduisit les témoignages inuits sur l’expédition de Franklin, en 1869"
+  }
+ },
+ "te-rangi-hiroa": {
+  "nasc_ano": 1877,
+  "nasc_aprox": true,
+  "morte": {
+   "ano": 1951,
+   "aprox": false,
+   "lugar": {
+    "pt": "Honolulu, Havaí",
+    "en": "Honolulu, Hawaii",
+    "es": "Honolulu, Hawái",
+    "fr": "Honolulu, Hawaï"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Estudou, ilha a ilha, os povos e as viagens da Polinésia",
+   "en": "Studied, island by island, the peoples and voyages of Polynesia",
+   "es": "Estudió, isla a isla, los pueblos y los viajes de la Polinesia",
+   "fr": "Étudia, île par île, les peuples et les voyages de la Polynésie"
   }
  },
  "tenjen-lama-sherpa": {
@@ -6428,6 +6918,33 @@
    "fr": "Diriger la première traversée terrestre de l’Antarctique, en 1957 et 1958"
   }
  },
+ "wally-herbert": {
+  "nasc_ano": 1934,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 2007,
+   "aprox": false,
+   "lugar": {
+    "pt": "Escócia",
+    "en": "Scotland",
+    "es": "Escocia",
+    "fr": "Écosse"
+   },
+   "pais": {
+    "pt": "Reino Unido",
+    "en": "United Kingdom",
+    "es": "Reino Unido",
+    "fr": "Royaume-Uni"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Chefiou a primeira travessia do oceano Ártico pela superfície, de 1968 a 1969",
+   "en": "Led the first surface crossing of the Arctic Ocean, in 1968 and 1969",
+   "es": "Dirigió la primera travesía del océano Ártico por la superficie, de 1968 a 1969",
+   "fr": "Dirigea la première traversée de l’océan Arctique en surface, en 1968 et 1969"
+  }
+ },
  "walter-bonatti": {
   "nasc_ano": 1930,
   "nasc_aprox": false,
@@ -6671,6 +7188,43 @@
    "fr": "La première exploration scientifique de la Talamanca, de 1873 à 1876"
   }
  },
+ "wright-brothers": {
+  "nasc_ano": {
+   "pt": "1871 (Orville) e 1867 (Wilbur)",
+   "en": "1871 (Orville) and 1867 (Wilbur)",
+   "es": "1871 (Orville) y 1867 (Wilbur)",
+   "fr": "1871 (Orville) et 1867 (Wilbur)"
+  },
+  "nasc_aprox": false,
+  "morte": {
+   "ano": {
+    "pt": "1948 (Orville) e 1912 (Wilbur)",
+    "en": "1948 (Orville) and 1912 (Wilbur)",
+    "es": "1948 (Orville) y 1912 (Wilbur)",
+    "fr": "1948 (Orville) et 1912 (Wilbur)"
+   },
+   "aprox": false,
+   "lugar": {
+    "pt": "Dayton, Ohio",
+    "en": "Dayton, Ohio",
+    "es": "Dayton, Ohio",
+    "fr": "Dayton, Ohio"
+   },
+   "pais": {
+    "pt": "Estados Unidos",
+    "en": "United States",
+    "es": "Estados Unidos",
+    "fr": "États-Unis"
+   }
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Voaram com motor e controle em 17 de dezembro de 1903 e fizeram curvas no ar a partir de 1904",
+   "en": "Flew with an engine and under control on 17 December 1903 and turned in the air from 1904",
+   "es": "Volaron con motor y control el 17 de diciembre de 1903 e hicieron giros en el aire desde 1904",
+   "fr": "Volèrent avec moteur et sous contrôle le 17 décembre 1903 et virèrent en l’air dès 1904"
+  }
+ },
  "xu-xiake": {
   "nasc_ano": 1587,
   "nasc_aprox": false,
@@ -6794,6 +7348,23 @@
    "en": "The first human being to go into space and orbit the Earth, in 1961",
    "es": "Primer ser humano en ir al espacio y dar la vuelta a la Tierra, en 1961",
    "fr": "Premier être humain à aller dans l’espace et à faire le tour de la Terre, en 1961"
+  }
+ },
+ "zakaria-goneim": {
+  "nasc_ano": null,
+  "nasc_aprox": false,
+  "morte": {
+   "ano": 1959,
+   "aprox": false,
+   "lugar": null,
+   "pais": null
+  },
+  "vivo": false,
+  "feito": {
+   "pt": "Achou a pirâmide inacabada de Sekhemkhet, em Saqqara",
+   "en": "Found the unfinished pyramid of Sekhemkhet, at Saqqara",
+   "es": "Halló la pirámide inacabada de Sejemjet, en Saqqara",
+   "fr": "Trouva la pyramide inachevée de Sekhemkhet, à Saqqarah"
   }
  },
  "zhang-qian": {

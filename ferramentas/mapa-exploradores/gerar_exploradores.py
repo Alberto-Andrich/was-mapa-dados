@@ -51,6 +51,7 @@ def le_api():
 
 def anos(f):
     """'1880–1930', 'nascido em 1955'...: última parte do kicker do card; na falta, os dados para o Google"""
+    if f.get('slug') in ('kintup', 'abdullah-susi'): return ''  # 24/12: anos de vida desconhecidos; o kicker traz os anos da viagem. A morte de Susi vem da ficha
     k = [z.strip() for z in (f.get('kicker-do-card') or '').split('·')]
     if len(k) > 1 and re.search(r'\d', k[-1]): return k[-1]
     b = html.unescape(f.get('corpo') or ''); a, m = (re.search(rf'"{c}"\s*:\s*"(-?\d{{3,4}})', b) for c in ('birthDate', 'deathDate'))
