@@ -71,7 +71,7 @@ const titulo = (k, url) => ({ element(e) { const m = url.pathname.match(/^\/(en|
 // 25/12/2026: texto alternativo na língua da página (worker/alts.js, gerado por ferramentas/alts/gerar.py). Gravar "alt" no CMS recria a foto no Webflow; aqui nada muda lá.
 const altDaFoto = url => { const g = (url.pathname.match(/^\/(en|es|fr)(?:\/|$)/) || [])[1] || 'pt'; return { element(e) {
   const a = (e.getAttribute('alt') || '').trim();
-  if (a) { const n = Object.hasOwn(POR_TEXTO, a) && POR_TEXTO[a][g]; if (n) e.setAttribute('alt', n); return; }
+  if (a && a.length < 250) { const n = Object.hasOwn(POR_TEXTO, a) && POR_TEXTO[a][g]; if (n) e.setAttribute('alt', n); return; } // 250 ou mais: o modelo das histórias põe o texto inteiro no alt
   for (const id of (e.getAttribute('src') || '').match(/[0-9a-f]{24}/g) || []) if (Object.hasOwn(POR_FOTO, id)) { e.setAttribute('alt', POR_FOTO[id][g]); return; }
 } }; };
 export function completa(r, url, ensaio) {
