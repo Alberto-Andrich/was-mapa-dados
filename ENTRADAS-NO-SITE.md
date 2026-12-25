@@ -1000,3 +1000,5 @@ Formato: `data · coleção · nome · endereço · alimenta: …`
 - 24/12/2026 · Destaque do Plantão · Saqqara e Khaemwaset · /news-features/saqqara-khaemwaset (coleção 6b2dbfd092479ff5b0b93380, modelo 6b2dbfd092479ff5b0b933ba) · bloco no alto de /news-now, plantao-1.0.24
 - 24/12/2026 · Mapa da aventura · v99 (desfazer: v98 no rodapé da página)
 - 24/12/2026 · Destinos · galerias de fotos em 60 guias (lote 01)
+- 25/12/2026 · Grandes exploradores · Niède Guidon · /explorers/niede-guidon · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
+- 25/12/2026 · Grandes exploradores · Keish (Skookum Jim) · /explorers/keish-skookum-jim · perfil novo, 4 línguas, lido por segunda pessoa antes de publicar
