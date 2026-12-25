@@ -12,6 +12,7 @@ Até 30/12:
 2. Aplicar as trocas prontas em De Volta às Origens da Terra, Onça-pintada e Nos Trilhos da Vida?
 3. Tirar o ícone do Facebook do rodapé, que leva à página antiga?
 4. Esconder /world/itineraries no dia 31? Está marcada como teste e em francês abre em português.
+4b. Item 74: na abertura, mostrar ao Google primeiro só os guias relidos por uma pessoa? Item 75: quem do Conselho pode reler?
 Quando puder:
 5. NOVA: ícone das cidades e dos lugares históricos (Dubrovnik, Éfeso, Fez, Varanasi e outros). Hoje usam o ícone de expedição. Fazer ícones próprios, como muralha e templo?
 6. Fotos de Marrakech.

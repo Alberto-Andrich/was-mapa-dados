@@ -46,6 +46,9 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 88 | Média | 25/12 11h | West Coast Trail: guia pronto, falta ler um boletim do parque que recusa o nosso leitor: https://parks.canada.ca/pn-np/bc/pacificrim/bulletins/6F9E8E5E-90C4-46AA-8AED-64C5FADCBD45 | Abrir e mandar a captura |
 | 89 | Média | 25/12 11h | As 2 fotos da matéria Huni Kuin na página do livro Una Isi Kayawa | Ficam ou saem? |
 | 90 | **Alta** (até 30/12) | 25/12 11h55 | "Um Amigo na Fronteira" e as 5 histórias retidas ainda abrem com o texto antigo, em português, pelas páginas de autor, pelo endereço direto e pela busca. Tirar do site, como os 29, até ficarem certas? | Sim ou não |
+| 91 | **Alta** (até 30/12) | 25/12 13h | Ícone do Facebook no rodapé leva à página antiga, que a WAS não tem mais | Tirar até a página nova existir? Sim ou não |
+| 92 | **Alta** (até 30/12) | 25/12 13h | /world/itineraries é ferramenta marcada como "teste" e em francês abre em português | Esconder no dia 31? Sim ou não |
+| 93 | Média | 25/12 14h30 | Ícone das cidades e lugares históricos (Dubrovnik, Éfeso, Fez, Varanasi e outros): hoje usam o de expedição | Fazer ícones próprios, como muralha e templo? |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 
