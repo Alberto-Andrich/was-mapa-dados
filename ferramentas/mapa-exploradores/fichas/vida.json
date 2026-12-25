@@ -17592,6 +17592,118 @@
    }
   }
  ],
+ "keish-skookum-jim": [
+  {
+   "lon": -135.24,
+   "lat": 59.7,
+   "nome": {
+    "pt": "Passo Chilkoot",
+    "en": "Chilkoot Pass",
+    "es": "Paso Chilkoot",
+    "fr": "Col Chilkoot"
+   },
+   "data": {
+    "pt": "1887",
+    "en": "1887",
+    "es": "1887",
+    "fr": "1887"
+   },
+   "texto": {
+    "pt": "Carrega nas costas uns 71 quilos de toucinho numa só viagem, a serviço do agrimensor William Ogilvie.",
+    "en": "Carries about 71 kilos of bacon on his back in a single trip, working for the surveyor William Ogilvie.",
+    "es": "Lleva a la espalda unos 71 kilos de tocino en un solo viaje, al servicio del agrimensor William Ogilvie.",
+    "fr": "Porte sur son dos environ 71 kilos de lard en un seul voyage, au service de l’arpenteur William Ogilvie."
+   }
+  },
+  {
+   "lon": -135.14,
+   "lat": 59.62,
+   "nome": {
+    "pt": "White Pass",
+    "en": "White Pass",
+    "es": "White Pass",
+    "fr": "White Pass"
+   },
+   "data": {
+    "pt": "1887",
+    "en": "1887",
+    "es": "1887",
+    "fr": "1887"
+   },
+   "texto": {
+    "pt": "Guia o capitão William Moore por essa passagem mais baixa, sob a condição de segredo.",
+    "en": "Guides Captain William Moore over this lower pass, on condition of secrecy.",
+    "es": "Guía al capitán William Moore por este paso más bajo, con la condición de guardar el secreto.",
+    "fr": "Guide le capitaine William Moore par ce col plus bas, à condition de garder le secret."
+   }
+  },
+  {
+   "lon": -139.43,
+   "lat": 64.05,
+   "nome": {
+    "pt": "Foz do Klondike",
+    "en": "Mouth of the Klondike",
+    "es": "Boca del Klondike",
+    "fr": "Embouchure du Klondike"
+   },
+   "data": {
+    "pt": "1896",
+    "en": "1896",
+    "es": "1896",
+    "fr": "1896"
+   },
+   "texto": {
+    "pt": "Reencontra a irmã, Shaaw Tláa. Em agosto, o grupo acha ouro num riacho próximo. As fontes divergem sobre quem o viu primeiro.",
+    "en": "Finds his sister, Shaaw Tláa. In August the group finds gold in a nearby creek. Sources differ on who saw it first.",
+    "es": "Se reencuentra con su hermana, Shaaw Tláa. En agosto, el grupo halla oro en un arroyo cercano. Las fuentes difieren sobre quién lo vio primero.",
+    "fr": "Retrouve sa sœur, Shaaw Tláa. En août, le groupe découvre de l’or dans un ruisseau proche. Les sources divergent sur qui le vit le premier."
+   }
+  },
+  {
+   "lon": -138.0,
+   "lat": 61.07,
+   "nome": {
+    "pt": "Perto do lago Kluane",
+    "en": "Near Kluane Lake",
+    "es": "Cerca del lago Kluane",
+    "fr": "Près du lac Kluane"
+   },
+   "data": {
+    "pt": "1903",
+    "en": "1903",
+    "es": "1903",
+    "fr": "1903"
+   },
+   "texto": {
+    "pt": "Participa de outro achado de ouro. O ponto é aproximado.",
+    "en": "Takes part in another gold find. The point is approximate.",
+    "es": "Participa en otro hallazgo de oro. El punto es aproximado.",
+    "fr": "Participe à une autre découverte d’or. Le point est approximatif."
+   }
+  },
+  {
+   "lon": -134.71,
+   "lat": 60.17,
+   "nome": {
+    "pt": "Carcross",
+    "en": "Carcross",
+    "es": "Carcross",
+    "fr": "Carcross"
+   },
+   "data": {
+    "pt": "1916",
+    "en": "1916",
+    "es": "1916",
+    "fr": "1916"
+   },
+   "texto": {
+    "pt": "Morre em 11 de julho, na vila onde tinha construído sua casa. Há fontes que dizem Whitehorse.",
+    "en": "Dies on 11 July, in the village where he had built his house. Some sources say Whitehorse.",
+    "es": "Muere el 11 de julio, en el pueblo donde había construido su casa. Hay fuentes que dicen Whitehorse.",
+    "fr": "Meurt le 11 juillet, dans le village où il avait bâti sa maison. Certaines sources disent Whitehorse."
+   }
+  }
+ ],
  "kintup": [
   {
    "lon": 94.95,
@@ -21097,6 +21209,96 @@
     "en": "Dies in New York, on 27 January.",
     "es": "Muere en Nueva York, el 27 de enero.",
     "fr": "Meurt à New York, le 27 janvier."
+   }
+  }
+ ],
+ "niede-guidon": [
+  {
+   "lon": -46.636,
+   "lat": -23.548,
+   "nome": {
+    "pt": "São Paulo",
+    "en": "São Paulo",
+    "es": "São Paulo",
+    "fr": "São Paulo"
+   },
+   "data": {
+    "pt": "1963",
+    "en": "1963",
+    "es": "1963",
+    "fr": "1963"
+   },
+   "texto": {
+    "pt": "Numa exposição de arte rupestre, um visitante mostra a ela fotos de pinturas do Piauí.",
+    "en": "At an exhibition of rock art, a visitor shows her photographs of paintings in Piauí.",
+    "es": "En una exposición de arte rupestre, un visitante le muestra fotos de pinturas de Piauí.",
+    "fr": "Lors d’une exposition d’art rupestre, un visiteur lui montre des photos de peintures du Piauí."
+   }
+  },
+  {
+   "lon": -42.55,
+   "lat": -8.68,
+   "nome": {
+    "pt": "Serra da Capivara",
+    "en": "Serra da Capivara",
+    "es": "Serra da Capivara",
+    "fr": "Serra da Capivara"
+   },
+   "data": {
+    "pt": "1970–1973",
+    "en": "1970–1973",
+    "es": "1970–1973",
+    "fr": "1970–1973"
+   },
+   "texto": {
+    "pt": "Vê as pinturas em 1970. Em 1973 volta com uma equipe e registra mais de 50 abrigos em três meses.",
+    "en": "Sees the paintings in 1970. In 1973 she returns with a team and records more than 50 shelters in three months.",
+    "es": "Ve las pinturas en 1970. En 1973 vuelve con un equipo y registra más de 50 abrigos en tres meses.",
+    "fr": "Voit les peintures en 1970. En 1973, elle revient avec une équipe et relève plus de 50 abris en trois mois."
+   }
+  },
+  {
+   "lon": 2.35,
+   "lat": 48.85,
+   "nome": {
+    "pt": "Paris",
+    "en": "Paris",
+    "es": "París",
+    "fr": "Paris"
+   },
+   "data": {
+    "pt": "1975",
+    "en": "1975",
+    "es": "1975",
+    "fr": "1975"
+   },
+   "texto": {
+    "pt": "Conclui o doutorado sobre as pinturas de Várzea Grande, no Piauí.",
+    "en": "Completes her doctorate on the paintings of Várzea Grande, in Piauí.",
+    "es": "Termina el doctorado sobre las pinturas de Várzea Grande, en Piauí.",
+    "fr": "Achève son doctorat sur les peintures de Várzea Grande, dans le Piauí."
+   }
+  },
+  {
+   "lon": -42.7,
+   "lat": -9.01,
+   "nome": {
+    "pt": "São Raimundo Nonato",
+    "en": "São Raimundo Nonato",
+    "es": "São Raimundo Nonato",
+    "fr": "São Raimundo Nonato"
+   },
+   "data": {
+    "pt": "anos 1990–2025",
+    "en": "1990s–2025",
+    "es": "años 1990–2025",
+    "fr": "années 1990–2025"
+   },
+   "texto": {
+    "pt": "Muda-se de vez no começo dos anos 1990. Morre em casa, em 4 de junho de 2025.",
+    "en": "Moves there for good in the early 1990s. Dies at home on 4 June 2025.",
+    "es": "Se muda definitivamente a comienzos de los años noventa. Muere en su casa, el 4 de junio de 2025.",
+    "fr": "S’y installe pour de bon au début des années 1990. Meurt chez elle, le 4 juin 2025."
    }
   }
  ],
