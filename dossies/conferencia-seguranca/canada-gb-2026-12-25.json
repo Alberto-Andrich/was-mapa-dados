@@ -1,0 +1,300 @@
+{
+ "gerado": "2026-12-25",
+ "estado": "proposta, nada aplicado",
+ "mapa": [
+  {
+   "arq": "v1/mapa-aventura/mapa-cumes-v4.json",
+   "ch": "pontos",
+   "i": 8,
+   "n": "K2",
+   "antes": {
+    "pt": "Não vá por terra pela estrada do Caracórum entre Mansehra e Chilas: o Reino Unido e o Canadá desaconselham qualquer viagem nesse trecho. Os Estados Unidos pedem para reconsiderar a ida ao Paquistão. Há voos até Skardu, mas os horários mudam sem aviso. Escalar, e também caminhar pela geleira do Baltoro, exige licença, e alpinistas experientes já morreram nestas montanhas. Confira o aviso do seu governo e a licença com uma agência registrada antes de pagar.",
+    "en": "Do not travel overland on the Karakoram Highway between Mansehra and Chilas: the United Kingdom and Canada advise against all travel on that stretch. The United States says to reconsider travel to Pakistan. There are flights to Skardu, but schedules change at short notice. Climbing, and also trekking on the Baltoro Glacier, requires a permit, and skilled climbers have died in these mountains. Check your government’s advice, and the permit with a registered agency, before you pay.",
+    "es": "No vayas por tierra por la carretera del Karakórum entre Mansehra y Chilas: el Reino Unido y Canadá desaconsejan todo viaje por ese tramo. Estados Unidos pide reconsiderar el viaje a Pakistán. Hay vuelos a Skardu, pero los horarios cambian sin aviso. Escalar, y también caminar por el glaciar Baltoro, exige permiso, y alpinistas expertos han muerto en estas montañas. Consulta el aviso de tu gobierno y el permiso con una agencia registrada antes de pagar.",
+    "fr": "N’empruntez pas la route du Karakoram entre Mansehra et Chilas : le Royaume-Uni et le Canada déconseillent tout voyage sur ce tronçon. Les États-Unis demandent de reconsidérer tout voyage au Pakistan. Il y a des vols pour Skardu, mais les horaires changent sans prévenir. L’ascension, et aussi la marche sur le glacier du Baltoro, exige un permis, et des alpinistes expérimentés sont morts dans ces montagnes. Consultez l’avis de votre gouvernement, et vérifiez le permis auprès d’une agence enregistrée, avant de payer."
+   },
+   "depois": {
+    "pt": "Não vá por terra pela estrada do Caracórum entre Mansehra e Chilas: o Reino Unido e o Canadá desaconselham qualquer viagem nesse trecho. O Canadá também diz para não ir por estrada a Gilgit-Baltistan, a região do K2. Os Estados Unidos pedem para reconsiderar a ida ao Paquistão e para não viajar à província de Khyber Pakhtunkhwa, por onde a estrada do Caracórum passa. Há voos até Skardu, mas os horários mudam sem aviso. Escalar, e também caminhar pela geleira do Baltoro, exige licença, e alpinistas experientes já morreram nestas montanhas. Confira o aviso do seu governo e a licença com uma agência registrada antes de pagar.",
+    "en": "Do not travel overland on the Karakoram Highway between Mansehra and Chilas: the United Kingdom and Canada advise against all travel on that stretch. Canada also says not to travel by road to Gilgit-Baltistan, the region where K2 lies. The United States says to reconsider travel to Pakistan and not to travel to Khyber Pakhtunkhwa, a province the Karakoram Highway runs through. There are flights to Skardu, but schedules change at short notice. Climbing, and also trekking on the Baltoro Glacier, requires a permit, and skilled climbers have died in these mountains. Check your government’s advice, and the permit with a registered agency, before you pay.",
+    "es": "No vayas por tierra por la carretera del Karakórum entre Mansehra y Chilas: el Reino Unido y Canadá desaconsejan todo viaje por ese tramo. Canadá también pide no ir por carretera a Gilgit-Baltistán, la región del K2. Estados Unidos pide reconsiderar el viaje a Pakistán y no viajar a la provincia de Khyber Pakhtunkhwa, por donde pasa la carretera del Karakórum. Hay vuelos a Skardu, pero los horarios cambian sin aviso. Escalar, y también caminar por el glaciar Baltoro, exige permiso, y alpinistas expertos han muerto en estas montañas. Consulta el aviso de tu gobierno y el permiso con una agencia registrada antes de pagar.",
+    "fr": "N’empruntez pas la route du Karakoram entre Mansehra et Chilas : le Royaume-Uni et le Canada déconseillent tout voyage sur ce tronçon. Le Canada demande aussi de ne pas se rendre par la route au Gilgit-Baltistan, la région du K2. Les États-Unis demandent de reconsidérer tout voyage au Pakistan et de ne pas se rendre dans la province de Khyber Pakhtunkhwa, que la route du Karakoram traverse. Il y a des vols pour Skardu, mais les horaires changent sans prévenir. L’ascension, et aussi la marche sur le glacier du Baltoro, exige un permis, et des alpinistes expérimentés sont morts dans ces montagnes. Consultez l’avis de votre gouvernement, et vérifiez le permis auprès d’une agence enregistrée, avant de payer."
+   },
+   "al": {
+    "cc": "",
+    "d": "2026-12-25",
+    "t": {
+     "pt": "Não vá por terra pela estrada do Caracórum entre Mansehra e Chilas: o Reino Unido e o Canadá desaconselham qualquer viagem nesse trecho. O Canadá também diz para não ir por estrada a Gilgit-Baltistan, a região do K2. Os Estados Unidos pedem para reconsiderar a ida ao Paquistão e para não viajar à província de Khyber Pakhtunkhwa, por onde a estrada do Caracórum passa. Há voos até Skardu, mas os horários mudam sem aviso. Escalar, e também caminhar pela geleira do Baltoro, exige licença, e alpinistas experientes já morreram nestas montanhas. Confira o aviso do seu governo e a licença com uma agência registrada antes de pagar.",
+     "en": "Do not travel overland on the Karakoram Highway between Mansehra and Chilas: the United Kingdom and Canada advise against all travel on that stretch. Canada also says not to travel by road to Gilgit-Baltistan, the region where K2 lies. The United States says to reconsider travel to Pakistan and not to travel to Khyber Pakhtunkhwa, a province the Karakoram Highway runs through. There are flights to Skardu, but schedules change at short notice. Climbing, and also trekking on the Baltoro Glacier, requires a permit, and skilled climbers have died in these mountains. Check your government’s advice, and the permit with a registered agency, before you pay.",
+     "es": "No vayas por tierra por la carretera del Karakórum entre Mansehra y Chilas: el Reino Unido y Canadá desaconsejan todo viaje por ese tramo. Canadá también pide no ir por carretera a Gilgit-Baltistán, la región del K2. Estados Unidos pide reconsiderar el viaje a Pakistán y no viajar a la provincia de Khyber Pakhtunkhwa, por donde pasa la carretera del Karakórum. Hay vuelos a Skardu, pero los horarios cambian sin aviso. Escalar, y también caminar por el glaciar Baltoro, exige permiso, y alpinistas expertos han muerto en estas montañas. Consulta el aviso de tu gobierno y el permiso con una agencia registrada antes de pagar.",
+     "fr": "N’empruntez pas la route du Karakoram entre Mansehra et Chilas : le Royaume-Uni et le Canada déconseillent tout voyage sur ce tronçon. Le Canada demande aussi de ne pas se rendre par la route au Gilgit-Baltistan, la région du K2. Les États-Unis demandent de reconsidérer tout voyage au Pakistan et de ne pas se rendre dans la province de Khyber Pakhtunkhwa, que la route du Karakoram traverse. Il y a des vols pour Skardu, mais les horaires changent sans prévenir. L’ascension, et aussi la marche sur le glacier du Baltoro, exige un permis, et des alpinistes expérimentés sont morts dans ces montagnes. Consultez l’avis de votre gouvernement, et vérifiez le permis auprès d’une agence enregistrée, avant de payer."
+    },
+    "f": [
+     [
+      "UK FCDO",
+      "https://www.gov.uk/foreign-travel-advice/pakistan"
+     ],
+     [
+      "Government of Canada",
+      "https://travel.gc.ca/destinations/pakistan"
+     ],
+     [
+      "U.S. Department of State",
+      "https://travel.state.gov/en/international-travel/travel-advisories/pakistan.html"
+     ]
+    ]
+   }
+  },
+  {
+   "arq": "v1/mapa-aventura/mapa-cumes-v4.json",
+   "ch": "pontos",
+   "i": 15,
+   "n": "Nanga Parbat",
+   "antes": {
+    "pt": "Não vá por terra pela estrada do Caracórum entre Mansehra e Chilas, a cidade perto da montanha: o Reino Unido e o Canadá desaconselham qualquer viagem nesse trecho. Os Estados Unidos pedem para reconsiderar a ida ao Paquistão. Há voos até Gilgit e Skardu, mas os horários mudam sem aviso. A escalada exige licença e muita experiência em grandes altitudes. Confira o aviso do seu governo e a licença com uma agência registrada antes de pagar.",
+    "en": "Do not travel overland on the Karakoram Highway between Mansehra and Chilas, the town near the mountain: the United Kingdom and Canada advise against all travel on that stretch. The United States says to reconsider travel to Pakistan. There are flights to Gilgit and Skardu, but schedules change at short notice. The climb requires a permit and a lot of high-altitude experience. Check your government’s advice, and the permit with a registered agency, before you pay.",
+    "es": "No vayas por tierra por la carretera del Karakórum entre Mansehra y Chilas, la ciudad cercana a la montaña: el Reino Unido y Canadá desaconsejan todo viaje por ese tramo. Estados Unidos pide reconsiderar el viaje a Pakistán. Hay vuelos a Gilgit y Skardu, pero los horarios cambian sin aviso. La escalada exige permiso y mucha experiencia en grandes alturas. Consulta el aviso de tu gobierno y el permiso con una agencia registrada antes de pagar.",
+    "fr": "N’empruntez pas la route du Karakoram entre Mansehra et Chilas, la ville proche de la montagne : le Royaume-Uni et le Canada déconseillent tout voyage sur ce tronçon. Les États-Unis demandent de reconsidérer tout voyage au Pakistan. Il y a des vols pour Gilgit et Skardu, mais les horaires changent sans prévenir. L’ascension exige un permis et une grande expérience de la haute altitude. Consultez l’avis de votre gouvernement, et vérifiez le permis auprès d’une agence enregistrée, avant de payer."
+   },
+   "depois": {
+    "pt": "Não vá por terra pela estrada do Caracórum entre Mansehra e Chilas, a cidade perto da montanha: o Reino Unido e o Canadá desaconselham qualquer viagem nesse trecho. O Canadá também diz para não ir por estrada a Gilgit-Baltistan, a região desta montanha no Paquistão. Os Estados Unidos pedem para reconsiderar a ida ao Paquistão e para não viajar à província de Khyber Pakhtunkhwa, por onde a estrada do Caracórum passa. Há voos até Gilgit e Skardu, mas os horários mudam sem aviso. A escalada exige licença e muita experiência em grandes altitudes. Confira o aviso do seu governo e a licença com uma agência registrada antes de pagar.",
+    "en": "Do not travel overland on the Karakoram Highway between Mansehra and Chilas, the town near the mountain: the United Kingdom and Canada advise against all travel on that stretch. Canada also says not to travel by road to Gilgit-Baltistan, the region of Pakistan where this mountain lies. The United States says to reconsider travel to Pakistan and not to travel to Khyber Pakhtunkhwa, a province the Karakoram Highway runs through. There are flights to Gilgit and Skardu, but schedules change at short notice. The climb requires a permit and a lot of high-altitude experience. Check your government’s advice, and the permit with a registered agency, before you pay.",
+    "es": "No vayas por tierra por la carretera del Karakórum entre Mansehra y Chilas, la ciudad cercana a la montaña: el Reino Unido y Canadá desaconsejan todo viaje por ese tramo. Canadá también pide no ir por carretera a Gilgit-Baltistán, la región de Pakistán donde está esta montaña. Estados Unidos pide reconsiderar el viaje a Pakistán y no viajar a la provincia de Khyber Pakhtunkhwa, por donde pasa la carretera del Karakórum. Hay vuelos a Gilgit y Skardu, pero los horarios cambian sin aviso. La escalada exige permiso y mucha experiencia en grandes alturas. Consulta el aviso de tu gobierno y el permiso con una agencia registrada antes de pagar.",
+    "fr": "N’empruntez pas la route du Karakoram entre Mansehra et Chilas, la ville proche de la montagne : le Royaume-Uni et le Canada déconseillent tout voyage sur ce tronçon. Le Canada demande aussi de ne pas se rendre par la route au Gilgit-Baltistan, la région du Pakistan où se trouve cette montagne. Les États-Unis demandent de reconsidérer tout voyage au Pakistan et de ne pas se rendre dans la province de Khyber Pakhtunkhwa, que la route du Karakoram traverse. Il y a des vols pour Gilgit et Skardu, mais les horaires changent sans prévenir. L’ascension exige un permis et une grande expérience de la haute altitude. Consultez l’avis de votre gouvernement, et vérifiez le permis auprès d’une agence enregistrée, avant de payer."
+   },
+   "al": {
+    "cc": "",
+    "d": "2026-12-25",
+    "t": {
+     "pt": "Não vá por terra pela estrada do Caracórum entre Mansehra e Chilas, a cidade perto da montanha: o Reino Unido e o Canadá desaconselham qualquer viagem nesse trecho. O Canadá também diz para não ir por estrada a Gilgit-Baltistan, a região desta montanha no Paquistão. Os Estados Unidos pedem para reconsiderar a ida ao Paquistão e para não viajar à província de Khyber Pakhtunkhwa, por onde a estrada do Caracórum passa. Há voos até Gilgit e Skardu, mas os horários mudam sem aviso. A escalada exige licença e muita experiência em grandes altitudes. Confira o aviso do seu governo e a licença com uma agência registrada antes de pagar.",
+     "en": "Do not travel overland on the Karakoram Highway between Mansehra and Chilas, the town near the mountain: the United Kingdom and Canada advise against all travel on that stretch. Canada also says not to travel by road to Gilgit-Baltistan, the region of Pakistan where this mountain lies. The United States says to reconsider travel to Pakistan and not to travel to Khyber Pakhtunkhwa, a province the Karakoram Highway runs through. There are flights to Gilgit and Skardu, but schedules change at short notice. The climb requires a permit and a lot of high-altitude experience. Check your government’s advice, and the permit with a registered agency, before you pay.",
+     "es": "No vayas por tierra por la carretera del Karakórum entre Mansehra y Chilas, la ciudad cercana a la montaña: el Reino Unido y Canadá desaconsejan todo viaje por ese tramo. Canadá también pide no ir por carretera a Gilgit-Baltistán, la región de Pakistán donde está esta montaña. Estados Unidos pide reconsiderar el viaje a Pakistán y no viajar a la provincia de Khyber Pakhtunkhwa, por donde pasa la carretera del Karakórum. Hay vuelos a Gilgit y Skardu, pero los horarios cambian sin aviso. La escalada exige permiso y mucha experiencia en grandes alturas. Consulta el aviso de tu gobierno y el permiso con una agencia registrada antes de pagar.",
+     "fr": "N’empruntez pas la route du Karakoram entre Mansehra et Chilas, la ville proche de la montagne : le Royaume-Uni et le Canada déconseillent tout voyage sur ce tronçon. Le Canada demande aussi de ne pas se rendre par la route au Gilgit-Baltistan, la région du Pakistan où se trouve cette montagne. Les États-Unis demandent de reconsidérer tout voyage au Pakistan et de ne pas se rendre dans la province de Khyber Pakhtunkhwa, que la route du Karakoram traverse. Il y a des vols pour Gilgit et Skardu, mais les horaires changent sans prévenir. L’ascension exige un permis et une grande expérience de la haute altitude. Consultez l’avis de votre gouvernement, et vérifiez le permis auprès d’une agence enregistrée, avant de payer."
+    },
+    "f": [
+     [
+      "UK FCDO",
+      "https://www.gov.uk/foreign-travel-advice/pakistan"
+     ],
+     [
+      "Government of Canada",
+      "https://travel.gc.ca/destinations/pakistan"
+     ],
+     [
+      "U.S. Department of State",
+      "https://travel.state.gov/en/international-travel/travel-advisories/pakistan.html"
+     ]
+    ]
+   }
+  },
+  {
+   "arq": "v1/mapa-aventura/mapa-cumes-v4.json",
+   "ch": "pontos",
+   "i": 17,
+   "n": "Gasherbrum I",
+   "antes": {
+    "pt": "Não vá por terra pela estrada do Caracórum entre Mansehra e Chilas: o Reino Unido e o Canadá desaconselham qualquer viagem nesse trecho. Os Estados Unidos pedem para reconsiderar a ida ao Paquistão. Há voos até Skardu, mas os horários mudam sem aviso. Escalar, e também caminhar pela geleira do Baltoro, exige licença, e alpinistas experientes já morreram nestas montanhas. Confira o aviso do seu governo e a licença com uma agência registrada antes de pagar.",
+    "en": "Do not travel overland on the Karakoram Highway between Mansehra and Chilas: the United Kingdom and Canada advise against all travel on that stretch. The United States says to reconsider travel to Pakistan. There are flights to Skardu, but schedules change at short notice. Climbing, and also trekking on the Baltoro Glacier, requires a permit, and skilled climbers have died in these mountains. Check your government’s advice, and the permit with a registered agency, before you pay.",
+    "es": "No vayas por tierra por la carretera del Karakórum entre Mansehra y Chilas: el Reino Unido y Canadá desaconsejan todo viaje por ese tramo. Estados Unidos pide reconsiderar el viaje a Pakistán. Hay vuelos a Skardu, pero los horarios cambian sin aviso. Escalar, y también caminar por el glaciar Baltoro, exige permiso, y alpinistas expertos han muerto en estas montañas. Consulta el aviso de tu gobierno y el permiso con una agencia registrada antes de pagar.",
+    "fr": "N’empruntez pas la route du Karakoram entre Mansehra et Chilas : le Royaume-Uni et le Canada déconseillent tout voyage sur ce tronçon. Les États-Unis demandent de reconsidérer tout voyage au Pakistan. Il y a des vols pour Skardu, mais les horaires changent sans prévenir. L’ascension, et aussi la marche sur le glacier du Baltoro, exige un permis, et des alpinistes expérimentés sont morts dans ces montagnes. Consultez l’avis de votre gouvernement, et vérifiez le permis auprès d’une agence enregistrée, avant de payer."
+   },
+   "depois": {
+    "pt": "Não vá por terra pela estrada do Caracórum entre Mansehra e Chilas: o Reino Unido e o Canadá desaconselham qualquer viagem nesse trecho. O Canadá também diz para não ir por estrada a Gilgit-Baltistan, a região desta montanha no Paquistão. Os Estados Unidos pedem para reconsiderar a ida ao Paquistão e para não viajar à província de Khyber Pakhtunkhwa, por onde a estrada do Caracórum passa. Há voos até Skardu, mas os horários mudam sem aviso. Escalar, e também caminhar pela geleira do Baltoro, exige licença, e alpinistas experientes já morreram nestas montanhas. Confira o aviso do seu governo e a licença com uma agência registrada antes de pagar.",
+    "en": "Do not travel overland on the Karakoram Highway between Mansehra and Chilas: the United Kingdom and Canada advise against all travel on that stretch. Canada also says not to travel by road to Gilgit-Baltistan, the region of Pakistan where this mountain lies. The United States says to reconsider travel to Pakistan and not to travel to Khyber Pakhtunkhwa, a province the Karakoram Highway runs through. There are flights to Skardu, but schedules change at short notice. Climbing, and also trekking on the Baltoro Glacier, requires a permit, and skilled climbers have died in these mountains. Check your government’s advice, and the permit with a registered agency, before you pay.",
+    "es": "No vayas por tierra por la carretera del Karakórum entre Mansehra y Chilas: el Reino Unido y Canadá desaconsejan todo viaje por ese tramo. Canadá también pide no ir por carretera a Gilgit-Baltistán, la región de Pakistán donde está esta montaña. Estados Unidos pide reconsiderar el viaje a Pakistán y no viajar a la provincia de Khyber Pakhtunkhwa, por donde pasa la carretera del Karakórum. Hay vuelos a Skardu, pero los horarios cambian sin aviso. Escalar, y también caminar por el glaciar Baltoro, exige permiso, y alpinistas expertos han muerto en estas montañas. Consulta el aviso de tu gobierno y el permiso con una agencia registrada antes de pagar.",
+    "fr": "N’empruntez pas la route du Karakoram entre Mansehra et Chilas : le Royaume-Uni et le Canada déconseillent tout voyage sur ce tronçon. Le Canada demande aussi de ne pas se rendre par la route au Gilgit-Baltistan, la région du Pakistan où se trouve cette montagne. Les États-Unis demandent de reconsidérer tout voyage au Pakistan et de ne pas se rendre dans la province de Khyber Pakhtunkhwa, que la route du Karakoram traverse. Il y a des vols pour Skardu, mais les horaires changent sans prévenir. L’ascension, et aussi la marche sur le glacier du Baltoro, exige un permis, et des alpinistes expérimentés sont morts dans ces montagnes. Consultez l’avis de votre gouvernement, et vérifiez le permis auprès d’une agence enregistrée, avant de payer."
+   },
+   "al": {
+    "cc": "",
+    "d": "2026-12-25",
+    "t": {
+     "pt": "Não vá por terra pela estrada do Caracórum entre Mansehra e Chilas: o Reino Unido e o Canadá desaconselham qualquer viagem nesse trecho. O Canadá também diz para não ir por estrada a Gilgit-Baltistan, a região desta montanha no Paquistão. Os Estados Unidos pedem para reconsiderar a ida ao Paquistão e para não viajar à província de Khyber Pakhtunkhwa, por onde a estrada do Caracórum passa. Há voos até Skardu, mas os horários mudam sem aviso. Escalar, e também caminhar pela geleira do Baltoro, exige licença, e alpinistas experientes já morreram nestas montanhas. Confira o aviso do seu governo e a licença com uma agência registrada antes de pagar.",
+     "en": "Do not travel overland on the Karakoram Highway between Mansehra and Chilas: the United Kingdom and Canada advise against all travel on that stretch. Canada also says not to travel by road to Gilgit-Baltistan, the region of Pakistan where this mountain lies. The United States says to reconsider travel to Pakistan and not to travel to Khyber Pakhtunkhwa, a province the Karakoram Highway runs through. There are flights to Skardu, but schedules change at short notice. Climbing, and also trekking on the Baltoro Glacier, requires a permit, and skilled climbers have died in these mountains. Check your government’s advice, and the permit with a registered agency, before you pay.",
+     "es": "No vayas por tierra por la carretera del Karakórum entre Mansehra y Chilas: el Reino Unido y Canadá desaconsejan todo viaje por ese tramo. Canadá también pide no ir por carretera a Gilgit-Baltistán, la región de Pakistán donde está esta montaña. Estados Unidos pide reconsiderar el viaje a Pakistán y no viajar a la provincia de Khyber Pakhtunkhwa, por donde pasa la carretera del Karakórum. Hay vuelos a Skardu, pero los horarios cambian sin aviso. Escalar, y también caminar por el glaciar Baltoro, exige permiso, y alpinistas expertos han muerto en estas montañas. Consulta el aviso de tu gobierno y el permiso con una agencia registrada antes de pagar.",
+     "fr": "N’empruntez pas la route du Karakoram entre Mansehra et Chilas : le Royaume-Uni et le Canada déconseillent tout voyage sur ce tronçon. Le Canada demande aussi de ne pas se rendre par la route au Gilgit-Baltistan, la région du Pakistan où se trouve cette montagne. Les États-Unis demandent de reconsidérer tout voyage au Pakistan et de ne pas se rendre dans la province de Khyber Pakhtunkhwa, que la route du Karakoram traverse. Il y a des vols pour Skardu, mais les horaires changent sans prévenir. L’ascension, et aussi la marche sur le glacier du Baltoro, exige un permis, et des alpinistes expérimentés sont morts dans ces montagnes. Consultez l’avis de votre gouvernement, et vérifiez le permis auprès d’une agence enregistrée, avant de payer."
+    },
+    "f": [
+     [
+      "UK FCDO",
+      "https://www.gov.uk/foreign-travel-advice/pakistan"
+     ],
+     [
+      "Government of Canada",
+      "https://travel.gc.ca/destinations/pakistan"
+     ],
+     [
+      "U.S. Department of State",
+      "https://travel.state.gov/en/international-travel/travel-advisories/pakistan.html"
+     ]
+    ]
+   }
+  },
+  {
+   "arq": "v1/mapa-aventura/mapa-cumes-v4.json",
+   "ch": "pontos",
+   "i": 18,
+   "n": "Broad Peak",
+   "antes": {
+    "pt": "Não vá por terra pela estrada do Caracórum entre Mansehra e Chilas: o Reino Unido e o Canadá desaconselham qualquer viagem nesse trecho. Os Estados Unidos pedem para reconsiderar a ida ao Paquistão. Há voos até Skardu, mas os horários mudam sem aviso. Escalar, e também caminhar pela geleira do Baltoro, exige licença, e alpinistas experientes já morreram nestas montanhas. Confira o aviso do seu governo e a licença com uma agência registrada antes de pagar.",
+    "en": "Do not travel overland on the Karakoram Highway between Mansehra and Chilas: the United Kingdom and Canada advise against all travel on that stretch. The United States says to reconsider travel to Pakistan. There are flights to Skardu, but schedules change at short notice. Climbing, and also trekking on the Baltoro Glacier, requires a permit, and skilled climbers have died in these mountains. Check your government’s advice, and the permit with a registered agency, before you pay.",
+    "es": "No vayas por tierra por la carretera del Karakórum entre Mansehra y Chilas: el Reino Unido y Canadá desaconsejan todo viaje por ese tramo. Estados Unidos pide reconsiderar el viaje a Pakistán. Hay vuelos a Skardu, pero los horarios cambian sin aviso. Escalar, y también caminar por el glaciar Baltoro, exige permiso, y alpinistas expertos han muerto en estas montañas. Consulta el aviso de tu gobierno y el permiso con una agencia registrada antes de pagar.",
+    "fr": "N’empruntez pas la route du Karakoram entre Mansehra et Chilas : le Royaume-Uni et le Canada déconseillent tout voyage sur ce tronçon. Les États-Unis demandent de reconsidérer tout voyage au Pakistan. Il y a des vols pour Skardu, mais les horaires changent sans prévenir. L’ascension, et aussi la marche sur le glacier du Baltoro, exige un permis, et des alpinistes expérimentés sont morts dans ces montagnes. Consultez l’avis de votre gouvernement, et vérifiez le permis auprès d’une agence enregistrée, avant de payer."
+   },
+   "depois": {
+    "pt": "Não vá por terra pela estrada do Caracórum entre Mansehra e Chilas: o Reino Unido e o Canadá desaconselham qualquer viagem nesse trecho. O Canadá também diz para não ir por estrada a Gilgit-Baltistan, a região desta montanha no Paquistão. Os Estados Unidos pedem para reconsiderar a ida ao Paquistão e para não viajar à província de Khyber Pakhtunkhwa, por onde a estrada do Caracórum passa. Há voos até Skardu, mas os horários mudam sem aviso. Escalar, e também caminhar pela geleira do Baltoro, exige licença, e alpinistas experientes já morreram nestas montanhas. Confira o aviso do seu governo e a licença com uma agência registrada antes de pagar.",
+    "en": "Do not travel overland on the Karakoram Highway between Mansehra and Chilas: the United Kingdom and Canada advise against all travel on that stretch. Canada also says not to travel by road to Gilgit-Baltistan, the region of Pakistan where this mountain lies. The United States says to reconsider travel to Pakistan and not to travel to Khyber Pakhtunkhwa, a province the Karakoram Highway runs through. There are flights to Skardu, but schedules change at short notice. Climbing, and also trekking on the Baltoro Glacier, requires a permit, and skilled climbers have died in these mountains. Check your government’s advice, and the permit with a registered agency, before you pay.",
+    "es": "No vayas por tierra por la carretera del Karakórum entre Mansehra y Chilas: el Reino Unido y Canadá desaconsejan todo viaje por ese tramo. Canadá también pide no ir por carretera a Gilgit-Baltistán, la región de Pakistán donde está esta montaña. Estados Unidos pide reconsiderar el viaje a Pakistán y no viajar a la provincia de Khyber Pakhtunkhwa, por donde pasa la carretera del Karakórum. Hay vuelos a Skardu, pero los horarios cambian sin aviso. Escalar, y también caminar por el glaciar Baltoro, exige permiso, y alpinistas expertos han muerto en estas montañas. Consulta el aviso de tu gobierno y el permiso con una agencia registrada antes de pagar.",
+    "fr": "N’empruntez pas la route du Karakoram entre Mansehra et Chilas : le Royaume-Uni et le Canada déconseillent tout voyage sur ce tronçon. Le Canada demande aussi de ne pas se rendre par la route au Gilgit-Baltistan, la région du Pakistan où se trouve cette montagne. Les États-Unis demandent de reconsidérer tout voyage au Pakistan et de ne pas se rendre dans la province de Khyber Pakhtunkhwa, que la route du Karakoram traverse. Il y a des vols pour Skardu, mais les horaires changent sans prévenir. L’ascension, et aussi la marche sur le glacier du Baltoro, exige un permis, et des alpinistes expérimentés sont morts dans ces montagnes. Consultez l’avis de votre gouvernement, et vérifiez le permis auprès d’une agence enregistrée, avant de payer."
+   },
+   "al": {
+    "cc": "",
+    "d": "2026-12-25",
+    "t": {
+     "pt": "Não vá por terra pela estrada do Caracórum entre Mansehra e Chilas: o Reino Unido e o Canadá desaconselham qualquer viagem nesse trecho. O Canadá também diz para não ir por estrada a Gilgit-Baltistan, a região desta montanha no Paquistão. Os Estados Unidos pedem para reconsiderar a ida ao Paquistão e para não viajar à província de Khyber Pakhtunkhwa, por onde a estrada do Caracórum passa. Há voos até Skardu, mas os horários mudam sem aviso. Escalar, e também caminhar pela geleira do Baltoro, exige licença, e alpinistas experientes já morreram nestas montanhas. Confira o aviso do seu governo e a licença com uma agência registrada antes de pagar.",
+     "en": "Do not travel overland on the Karakoram Highway between Mansehra and Chilas: the United Kingdom and Canada advise against all travel on that stretch. Canada also says not to travel by road to Gilgit-Baltistan, the region of Pakistan where this mountain lies. The United States says to reconsider travel to Pakistan and not to travel to Khyber Pakhtunkhwa, a province the Karakoram Highway runs through. There are flights to Skardu, but schedules change at short notice. Climbing, and also trekking on the Baltoro Glacier, requires a permit, and skilled climbers have died in these mountains. Check your government’s advice, and the permit with a registered agency, before you pay.",
+     "es": "No vayas por tierra por la carretera del Karakórum entre Mansehra y Chilas: el Reino Unido y Canadá desaconsejan todo viaje por ese tramo. Canadá también pide no ir por carretera a Gilgit-Baltistán, la región de Pakistán donde está esta montaña. Estados Unidos pide reconsiderar el viaje a Pakistán y no viajar a la provincia de Khyber Pakhtunkhwa, por donde pasa la carretera del Karakórum. Hay vuelos a Skardu, pero los horarios cambian sin aviso. Escalar, y también caminar por el glaciar Baltoro, exige permiso, y alpinistas expertos han muerto en estas montañas. Consulta el aviso de tu gobierno y el permiso con una agencia registrada antes de pagar.",
+     "fr": "N’empruntez pas la route du Karakoram entre Mansehra et Chilas : le Royaume-Uni et le Canada déconseillent tout voyage sur ce tronçon. Le Canada demande aussi de ne pas se rendre par la route au Gilgit-Baltistan, la région du Pakistan où se trouve cette montagne. Les États-Unis demandent de reconsidérer tout voyage au Pakistan et de ne pas se rendre dans la province de Khyber Pakhtunkhwa, que la route du Karakoram traverse. Il y a des vols pour Skardu, mais les horaires changent sans prévenir. L’ascension, et aussi la marche sur le glacier du Baltoro, exige un permis, et des alpinistes expérimentés sont morts dans ces montagnes. Consultez l’avis de votre gouvernement, et vérifiez le permis auprès d’une agence enregistrée, avant de payer."
+    },
+    "f": [
+     [
+      "UK FCDO",
+      "https://www.gov.uk/foreign-travel-advice/pakistan"
+     ],
+     [
+      "Government of Canada",
+      "https://travel.gc.ca/destinations/pakistan"
+     ],
+     [
+      "U.S. Department of State",
+      "https://travel.state.gov/en/international-travel/travel-advisories/pakistan.html"
+     ]
+    ]
+   }
+  },
+  {
+   "arq": "v1/mapa-aventura/mapa-cumes-v4.json",
+   "ch": "pontos",
+   "i": 19,
+   "n": "Gasherbrum II",
+   "antes": {
+    "pt": "Não vá por terra pela estrada do Caracórum entre Mansehra e Chilas: o Reino Unido e o Canadá desaconselham qualquer viagem nesse trecho. Os Estados Unidos pedem para reconsiderar a ida ao Paquistão. Há voos até Skardu, mas os horários mudam sem aviso. Escalar, e também caminhar pela geleira do Baltoro, exige licença, e alpinistas experientes já morreram nestas montanhas. Confira o aviso do seu governo e a licença com uma agência registrada antes de pagar.",
+    "en": "Do not travel overland on the Karakoram Highway between Mansehra and Chilas: the United Kingdom and Canada advise against all travel on that stretch. The United States says to reconsider travel to Pakistan. There are flights to Skardu, but schedules change at short notice. Climbing, and also trekking on the Baltoro Glacier, requires a permit, and skilled climbers have died in these mountains. Check your government’s advice, and the permit with a registered agency, before you pay.",
+    "es": "No vayas por tierra por la carretera del Karakórum entre Mansehra y Chilas: el Reino Unido y Canadá desaconsejan todo viaje por ese tramo. Estados Unidos pide reconsiderar el viaje a Pakistán. Hay vuelos a Skardu, pero los horarios cambian sin aviso. Escalar, y también caminar por el glaciar Baltoro, exige permiso, y alpinistas expertos han muerto en estas montañas. Consulta el aviso de tu gobierno y el permiso con una agencia registrada antes de pagar.",
+    "fr": "N’empruntez pas la route du Karakoram entre Mansehra et Chilas : le Royaume-Uni et le Canada déconseillent tout voyage sur ce tronçon. Les États-Unis demandent de reconsidérer tout voyage au Pakistan. Il y a des vols pour Skardu, mais les horaires changent sans prévenir. L’ascension, et aussi la marche sur le glacier du Baltoro, exige un permis, et des alpinistes expérimentés sont morts dans ces montagnes. Consultez l’avis de votre gouvernement, et vérifiez le permis auprès d’une agence enregistrée, avant de payer."
+   },
+   "depois": {
+    "pt": "Não vá por terra pela estrada do Caracórum entre Mansehra e Chilas: o Reino Unido e o Canadá desaconselham qualquer viagem nesse trecho. O Canadá também diz para não ir por estrada a Gilgit-Baltistan, a região desta montanha no Paquistão. Os Estados Unidos pedem para reconsiderar a ida ao Paquistão e para não viajar à província de Khyber Pakhtunkhwa, por onde a estrada do Caracórum passa. Há voos até Skardu, mas os horários mudam sem aviso. Escalar, e também caminhar pela geleira do Baltoro, exige licença, e alpinistas experientes já morreram nestas montanhas. Confira o aviso do seu governo e a licença com uma agência registrada antes de pagar.",
+    "en": "Do not travel overland on the Karakoram Highway between Mansehra and Chilas: the United Kingdom and Canada advise against all travel on that stretch. Canada also says not to travel by road to Gilgit-Baltistan, the region of Pakistan where this mountain lies. The United States says to reconsider travel to Pakistan and not to travel to Khyber Pakhtunkhwa, a province the Karakoram Highway runs through. There are flights to Skardu, but schedules change at short notice. Climbing, and also trekking on the Baltoro Glacier, requires a permit, and skilled climbers have died in these mountains. Check your government’s advice, and the permit with a registered agency, before you pay.",
+    "es": "No vayas por tierra por la carretera del Karakórum entre Mansehra y Chilas: el Reino Unido y Canadá desaconsejan todo viaje por ese tramo. Canadá también pide no ir por carretera a Gilgit-Baltistán, la región de Pakistán donde está esta montaña. Estados Unidos pide reconsiderar el viaje a Pakistán y no viajar a la provincia de Khyber Pakhtunkhwa, por donde pasa la carretera del Karakórum. Hay vuelos a Skardu, pero los horarios cambian sin aviso. Escalar, y también caminar por el glaciar Baltoro, exige permiso, y alpinistas expertos han muerto en estas montañas. Consulta el aviso de tu gobierno y el permiso con una agencia registrada antes de pagar.",
+    "fr": "N’empruntez pas la route du Karakoram entre Mansehra et Chilas : le Royaume-Uni et le Canada déconseillent tout voyage sur ce tronçon. Le Canada demande aussi de ne pas se rendre par la route au Gilgit-Baltistan, la région du Pakistan où se trouve cette montagne. Les États-Unis demandent de reconsidérer tout voyage au Pakistan et de ne pas se rendre dans la province de Khyber Pakhtunkhwa, que la route du Karakoram traverse. Il y a des vols pour Skardu, mais les horaires changent sans prévenir. L’ascension, et aussi la marche sur le glacier du Baltoro, exige un permis, et des alpinistes expérimentés sont morts dans ces montagnes. Consultez l’avis de votre gouvernement, et vérifiez le permis auprès d’une agence enregistrée, avant de payer."
+   },
+   "al": {
+    "cc": "",
+    "d": "2026-12-25",
+    "t": {
+     "pt": "Não vá por terra pela estrada do Caracórum entre Mansehra e Chilas: o Reino Unido e o Canadá desaconselham qualquer viagem nesse trecho. O Canadá também diz para não ir por estrada a Gilgit-Baltistan, a região desta montanha no Paquistão. Os Estados Unidos pedem para reconsiderar a ida ao Paquistão e para não viajar à província de Khyber Pakhtunkhwa, por onde a estrada do Caracórum passa. Há voos até Skardu, mas os horários mudam sem aviso. Escalar, e também caminhar pela geleira do Baltoro, exige licença, e alpinistas experientes já morreram nestas montanhas. Confira o aviso do seu governo e a licença com uma agência registrada antes de pagar.",
+     "en": "Do not travel overland on the Karakoram Highway between Mansehra and Chilas: the United Kingdom and Canada advise against all travel on that stretch. Canada also says not to travel by road to Gilgit-Baltistan, the region of Pakistan where this mountain lies. The United States says to reconsider travel to Pakistan and not to travel to Khyber Pakhtunkhwa, a province the Karakoram Highway runs through. There are flights to Skardu, but schedules change at short notice. Climbing, and also trekking on the Baltoro Glacier, requires a permit, and skilled climbers have died in these mountains. Check your government’s advice, and the permit with a registered agency, before you pay.",
+     "es": "No vayas por tierra por la carretera del Karakórum entre Mansehra y Chilas: el Reino Unido y Canadá desaconsejan todo viaje por ese tramo. Canadá también pide no ir por carretera a Gilgit-Baltistán, la región de Pakistán donde está esta montaña. Estados Unidos pide reconsiderar el viaje a Pakistán y no viajar a la provincia de Khyber Pakhtunkhwa, por donde pasa la carretera del Karakórum. Hay vuelos a Skardu, pero los horarios cambian sin aviso. Escalar, y también caminar por el glaciar Baltoro, exige permiso, y alpinistas expertos han muerto en estas montañas. Consulta el aviso de tu gobierno y el permiso con una agencia registrada antes de pagar.",
+     "fr": "N’empruntez pas la route du Karakoram entre Mansehra et Chilas : le Royaume-Uni et le Canada déconseillent tout voyage sur ce tronçon. Le Canada demande aussi de ne pas se rendre par la route au Gilgit-Baltistan, la région du Pakistan où se trouve cette montagne. Les États-Unis demandent de reconsidérer tout voyage au Pakistan et de ne pas se rendre dans la province de Khyber Pakhtunkhwa, que la route du Karakoram traverse. Il y a des vols pour Skardu, mais les horaires changent sans prévenir. L’ascension, et aussi la marche sur le glacier du Baltoro, exige un permis, et des alpinistes expérimentés sont morts dans ces montagnes. Consultez l’avis de votre gouvernement, et vérifiez le permis auprès d’une agence enregistrée, avant de payer."
+    },
+    "f": [
+     [
+      "UK FCDO",
+      "https://www.gov.uk/foreign-travel-advice/pakistan"
+     ],
+     [
+      "Government of Canada",
+      "https://travel.gc.ca/destinations/pakistan"
+     ],
+     [
+      "U.S. Department of State",
+      "https://travel.state.gov/en/international-travel/travel-advisories/pakistan.html"
+     ]
+    ]
+   }
+  }
+ ],
+ "mapa_opcional_baltoro": {
+  "arq": "v1/mapa-aventura/mapa-mergulho-trekking-v3.json",
+  "ch": "trek",
+  "i": 16,
+  "depois": {
+   "pt": "Não vá por terra pela estrada do Caracórum entre Mansehra e Chilas: o Reino Unido e o Canadá desaconselham qualquer viagem nesse trecho. O Canadá também diz para não ir por estrada a Gilgit-Baltistan, a região do K2. Os Estados Unidos pedem para reconsiderar a ida ao Paquistão e para não viajar à província de Khyber Pakhtunkhwa, por onde a estrada do Caracórum passa. Há voos até Skardu, mas os horários mudam sem aviso. Escalar, e também caminhar pela geleira do Baltoro, exige licença, e alpinistas experientes já morreram nestas montanhas. Confira o aviso do seu governo e a licença com uma agência registrada antes de pagar.",
+   "en": "Do not travel overland on the Karakoram Highway between Mansehra and Chilas: the United Kingdom and Canada advise against all travel on that stretch. Canada also says not to travel by road to Gilgit-Baltistan, the region where K2 lies. The United States says to reconsider travel to Pakistan and not to travel to Khyber Pakhtunkhwa, a province the Karakoram Highway runs through. There are flights to Skardu, but schedules change at short notice. Climbing, and also trekking on the Baltoro Glacier, requires a permit, and skilled climbers have died in these mountains. Check your government’s advice, and the permit with a registered agency, before you pay.",
+   "es": "No vayas por tierra por la carretera del Karakórum entre Mansehra y Chilas: el Reino Unido y Canadá desaconsejan todo viaje por ese tramo. Canadá también pide no ir por carretera a Gilgit-Baltistán, la región del K2. Estados Unidos pide reconsiderar el viaje a Pakistán y no viajar a la provincia de Khyber Pakhtunkhwa, por donde pasa la carretera del Karakórum. Hay vuelos a Skardu, pero los horarios cambian sin aviso. Escalar, y también caminar por el glaciar Baltoro, exige permiso, y alpinistas expertos han muerto en estas montañas. Consulta el aviso de tu gobierno y el permiso con una agencia registrada antes de pagar.",
+   "fr": "N’empruntez pas la route du Karakoram entre Mansehra et Chilas : le Royaume-Uni et le Canada déconseillent tout voyage sur ce tronçon. Le Canada demande aussi de ne pas se rendre par la route au Gilgit-Baltistan, la région du K2. Les États-Unis demandent de reconsidérer tout voyage au Pakistan et de ne pas se rendre dans la province de Khyber Pakhtunkhwa, que la route du Karakoram traverse. Il y a des vols pour Skardu, mais les horaires changent sans prévenir. L’ascension, et aussi la marche sur le glacier du Baltoro, exige un permis, et des alpinistes expérimentés sont morts dans ces montagnes. Consultez l’avis de votre gouvernement, et vérifiez le permis auprès d’une agence enregistrée, avant de payer."
+  }
+ },
+ "guias": {
+  "colecao_campo": "corpo",
+  "itens": {
+   "k2": "6b099c097bed007efa592351",
+   "nanga-parbat": "6b09ce93565d53af104406b6",
+   "broad-peak": "6b09db9cf62b799f8091cbc4",
+   "gasherbrum-i": "6b09d920111c6a49eae32b66"
+  },
+  "idiomas": {
+   "pt": "64deae2f4b5dc28b318084c2",
+   "en": "6b084c5316d65d07bf2c66dc",
+   "es": "6b084c5316d65d07bf2c66dd",
+   "fr": "6b0db0cbbd280a2da6c9d11f"
+  },
+  "ancora_antes": {
+   "pt": "Mansehra e Chilas (23 de dezembro de 2026).",
+   "en": "Mansehra and Chilas (23 December 2026).",
+   "es": "Mansehra y Chilas (23 de diciembre de 2026).",
+   "fr": "Mansehra et Chilas (23 décembre 2026)."
+  },
+  "frase": {
+   "pt": "O Canadá também desaconselha qualquer viagem nesse trecho e diz para não ir por estrada ao Gilgit-Baltistão (10 de dezembro de 2026).",
+   "en": "Canada also advises against all travel on that stretch and says not to travel by road to Gilgit-Baltistan (10 December 2026).",
+   "es": "Canadá también desaconseja todo viaje por ese tramo y pide no ir por carretera a Gilgit-Baltistán (10 de diciembre de 2026).",
+   "fr": "Le Canada déconseille aussi tout voyage sur ce tronçon et demande de ne pas se rendre par la route au Gilgit-Baltistan (10 décembre 2026)."
+  },
+  "como": "depois da âncora (1 vez em cada corpo), pôr um espaço e a frase",
+  "sem_guia": [
+   "gasherbrum-ii"
+  ]
+ },
+ "burocracia": {
+  "base": "v1/burocracia/burocracia-1.0.27.js",
+  "novo": "v1/burocracia/burocracia-1.0.28.js",
+  "AVV": {
+   "gb": {
+    "ER": {
+     "rot": "suspenso",
+     "nota": [
+      "Desde as 15h (hora de Londres) de 10 de dezembro de 2026, o Reino Unido não concede visto de visitante a cidadãos da Eritreia que pedem de fora do país, salvo poucas exceções. A regra atinge férias, visita à família, negócios, casamento e trânsito. O visto de visitante concedido antes dessa data continua valendo até vencer, com os controles normais na fronteira. O pedido que cumpre as regras fica parado, sem prazo; o que não cumpre é recusado. Entre as exceções estão ordem judicial para comparecer em pessoa no Reino Unido, doação de órgão e razões sérias e imperiosas. Quem tem outra nacionalidade e pede com esse outro passaporte segue as regras dele. A medida só trata do visto de visitante e não tem data para acabar. Veja a página oficial antes de pagar taxa ou passagem.",
+      "Since 3 pm (UK time) on 10 December 2026, the United Kingdom has not granted visitor visas to Eritrean nationals applying from outside the country, with a few exceptions. The rule covers holidays, family visits, business, marriage and transit. A visitor visa granted before that date stays valid until it expires, with the usual border checks. An application that meets the rules is put on hold, with no time limit; one that does not is refused. The exceptions include a court order to appear in person in the UK, organ donation, and serious and compelling reasons. If you have another nationality and apply with that other passport, its rules apply. The measure only concerns the visitor visa and has no end date. Check the official page before you pay a fee or a fare.",
+      "Desde las 15 h (hora de Londres) del 10 de diciembre de 2026, el Reino Unido no concede visado de visitante a ciudadanos de Eritrea que lo piden desde fuera del país, salvo pocas excepciones. La norma alcanza vacaciones, visitas a la familia, negocios, matrimonio y tránsito. El visado de visitante concedido antes de esa fecha sigue siendo válido hasta que caduque, con los controles normales en la frontera. La solicitud que cumple las normas queda en espera, sin plazo; la que no las cumple se rechaza. Entre las excepciones están una orden judicial para comparecer en persona en el Reino Unido, la donación de un órgano y razones serias e imperiosas. Quien tiene otra nacionalidad y lo pide con ese otro pasaporte sigue las reglas de ese pasaporte. La medida solo trata del visado de visitante y no tiene fecha de fin. Consulta la página oficial antes de pagar la tasa o el billete.",
+      "Depuis 15 h (heure de Londres) le 10 décembre 2026, le Royaume-Uni n’accorde plus de visa de visiteur aux ressortissants érythréens qui le demandent depuis l’étranger, sauf rares exceptions. La règle couvre les vacances, les visites à la famille, les affaires, le mariage et le transit. Un visa de visiteur accordé avant cette date reste valable jusqu’à son expiration, avec les contrôles habituels à la frontière. Une demande conforme aux règles est mise en attente, sans délai fixé ; une demande non conforme est refusée. Parmi les exceptions figurent une décision de justice imposant de comparaître en personne au Royaume-Uni, le don d’organe et des raisons sérieuses et impérieuses. Si vous avez une autre nationalité et faites la demande avec cet autre passeport, ses règles s’appliquent. La mesure ne concerne que le visa de visiteur et n’a pas de date de fin. Consultez la page officielle avant de payer les frais ou le billet."
+     ],
+     "fonte": {
+      "url": "https://www.gov.uk/guidance/visa-penalties-changes-to-the-uk-visa-system",
+      "name": "GOV.UK — Visa penalties: changes to the UK visa system",
+      "lastVerified": "2026-12-25"
+     }
+    }
+   }
+  },
+  "rotulo_suspenso": [
+   "Visto de visitante suspenso, com exceções",
+   "Visitor visa suspended, with exceptions",
+   "Visado de visitante suspendido, con excepciones",
+   "Visa de visiteur suspendu, sauf exceptions"
+  ],
+  "trocas": [
+   [
+    "nordico:['Livre circulação (países nórdicos)','Freedom of movement (Nordic countries)','Libre circulación (países nórdicos)','Libre circulation (pays nordiques)']};",
+    "nordico:['Livre circulação (países nórdicos)','Freedom of movement (Nordic countries)','Libre circulación (países nórdicos)','Libre circulation (pays nordiques)'],suspenso:[\"Visto de visitante suspenso, com exceções\", \"Visitor visa suspended, with exceptions\", \"Visado de visitante suspendido, con excepciones\", \"Visa de visiteur suspendu, sauf exceptions\"]};\nvar AVV={\"gb\":{\"ER\":{\"rot\":\"suspenso\",\"nota\":[\"Desde as 15h (hora de Londres) de 10 de dezembro de 2026, o Reino Unido não concede visto de visitante a cidadãos da Eritreia que pedem de fora do país, salvo poucas exceções. A regra atinge férias, visita à família, negócios, casamento e trânsito. O visto de visitante concedido antes dessa data continua valendo até vencer, com os controles normais na fronteira. O pedido que cumpre as regras fica parado, sem prazo; o que não cumpre é recusado. Entre as exceções estão ordem judicial para comparecer em pessoa no Reino Unido, doação de órgão e razões sérias e imperiosas. Quem tem outra nacionalidade e pede com esse outro passaporte segue as regras dele. A medida só trata do visto de visitante e não tem data para acabar. Veja a página oficial antes de pagar taxa ou passagem.\",\"Since 3 pm (UK time) on 10 December 2026, the United Kingdom has not granted visitor visas to Eritrean nationals applying from outside the country, with a few exceptions. The rule covers holidays, family visits, business, marriage and transit. A visitor visa granted before that date stays valid until it expires, with the usual border checks. An application that meets the rules is put on hold, with no time limit; one that does not is refused. The exceptions include a court order to appear in person in the UK, organ donation, and serious and compelling reasons. If you have another nationality and apply with that other passport, its rules apply. The measure only concerns the visitor visa and has no end date. Check the official page before you pay a fee or a fare.\",\"Desde las 15 h (hora de Londres) del 10 de diciembre de 2026, el Reino Unido no concede visado de visitante a ciudadanos de Eritrea que lo piden desde fuera del país, salvo pocas excepciones. La norma alcanza vacaciones, visitas a la familia, negocios, matrimonio y tránsito. El visado de visitante concedido antes de esa fecha sigue siendo válido hasta que caduque, con los controles normales en la frontera. La solicitud que cumple las normas queda en espera, sin plazo; la que no las cumple se rechaza. Entre las excepciones están una orden judicial para comparecer en persona en el Reino Unido, la donación de un órgano y razones serias e imperiosas. Quien tiene otra nacionalidad y lo pide con ese otro pasaporte sigue las reglas de ese pasaporte. La medida solo trata del visado de visitante y no tiene fecha de fin. Consulta la página oficial antes de pagar la tasa o el billete.\",\"Depuis 15 h (heure de Londres) le 10 décembre 2026, le Royaume-Uni n’accorde plus de visa de visiteur aux ressortissants érythréens qui le demandent depuis l’étranger, sauf rares exceptions. La règle couvre les vacances, les visites à la famille, les affaires, le mariage et le transit. Un visa de visiteur accordé avant cette date reste valable jusqu’à son expiration, avec les contrôles habituels à la frontière. Une demande conforme aux règles est mise en attente, sans délai fixé ; une demande non conforme est refusée. Parmi les exceptions figurent une décision de justice imposant de comparaître en personne au Royaume-Uni, le don d’organe et des raisons sérieuses et impérieuses. Si vous avez une autre nationalité et faites la demande avec cet autre passeport, ses règles s’appliquent. La mesure ne concerne que le visa de visiteur et n’a pas de date de fin. Consultez la page officielle avant de payer les frais ou le billet.\"],\"fonte\":{\"url\":\"https://www.gov.uk/guidance/visa-penalties-changes-to-the-uk-visa-system\",\"name\":\"GOV.UK — Visa penalties: changes to the UK visa system\",\"lastVerified\":\"2026-12-25\"}}}};function avv(pp,k){var a=AVV[k];if(a)Object.keys(a).forEach(function(q){pp[q]=Object.assign({},pp[q],a[q]);});}"
+   ],
+   [
+    ".then(function(c){Object.keys(c.pp).forEach(",
+    ".then(function(c){avv(c.pp,k);Object.keys(c.pp).forEach("
+   ],
+   [
+    "I.p[k].pp[P.pass]={r:r[0],dias:r[1],ext:r[2]};",
+    "I.p[k].pp[P.pass]={r:r[0],dias:r[1],ext:r[2]};if(AVV[k]&&AVV[k][P.pass])I.p[k].pp[P.pass].rot=AVV[k][P.pass].rot;"
+   ]
+  ]
+ }
+}
