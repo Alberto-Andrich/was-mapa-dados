@@ -28,3 +28,8 @@ jobs:
               print('LISTA', l, len(D[l]), 'iguais ao português:', len(ig), ig[:6])
           print('LISTA alaska fr:', D['fr'].get('alaska'))
           PY
+      - name: Domínio oficial visto pelo público
+        run: |
+          O=https://www.worldadventuresociety.org
+          for p in / /en /es /fr; do curl -s -A 'Mozilla/5.0 Googlebot/2.1' "$O$p" | grep -oE '<title>[^<]*|teaser-3\.[0-9.]+\.js' | sort -u | tr '\n' ' ' | sed "s|^|OFICIAL $p |"; echo; done
+          for p in /radar /historias/paepalanthus; do echo "OFICIAL $p $(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' "$O$p")"; done
