@@ -53,4 +53,4 @@ for i,(p,en,dica,clue,ret,nome,dt,dten,l1,l2,ren,cred) in enumerate(Q,1):
 q=mapa(.42,.36); d=ImageDraw.Draw(q); L=Image.open(R+'v1/teaser/img/5d1fe4f5946d402d7b64eafc_logo_WAS_WEBCLIP_WEBFLOW-480.webp').convert('RGBA'); L=L.resize((280,round(L.height*280/L.width)),Image.LANCZOS); q.paste(L,((W-280)//2,120),L)
 def ce(y,s,t,p,cor='white'): f=cabe(s,t,p); d.text(((W-f.getlength(s))/2,y),s,font=f,fill=cor)
 ce(460,'QUANTAS VOCÊ',92,900); ce(562,'ACERTOU?',92,900); ce(684,'How many did you get right?',42,500); d.rectangle((465,775,615,785),fill=RED)
-ce(830,'Mais de 200 exploradores no novo portal',42,700); ce(888,'Over 200 explorers on the new website',34,500,CZ); ce(985,'31.12.2026',120,900); ce(1130,'worldadventuresociety.org',50,800); ce(1205,'Link na bio · Link in bio',36,500); salva(q,12)
+ce(830,'Mais de 300 exploradores no novo portal',42,700); ce(888,'Over 300 explorers on the new website',34,500,CZ); ce(985,'31.12.2026',120,900); ce(1130,'worldadventuresociety.org',50,800); ce(1205,'Link na bio · Link in bio',36,500); salva(q,12)
