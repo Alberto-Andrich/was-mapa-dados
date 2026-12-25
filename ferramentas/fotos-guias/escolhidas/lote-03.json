@@ -275,7 +275,7 @@
    "h": 3092,
    "n": 7,
    "foco": [
-    0.55,
+    0.75,
     0.4
    ],
    "alt": {
@@ -479,14 +479,14 @@
    "h": 2718,
    "n": 10,
    "foco": [
-    0.6,
+    0.72,
     0.55
    ],
    "alt": {
-    "pt": "Casas vermelhas de madeira de Ny-Ålesund, com montanhas nevadas ao fundo",
-    "en": "Red wooden houses in Ny-Ålesund, with snowy mountains behind",
-    "es": "Casas rojas de madera de Ny-Ålesund, con montañas nevadas al fondo",
-    "fr": "Maisons rouges en bois de Ny-Ålesund, avec des montagnes enneigées au fond"
+    "pt": "Casas de madeira vermelhas e ocre de Ny-Ålesund, com o antigo hotel Nordpol e montanhas nevadas ao fundo",
+    "en": "Red and ochre wooden houses in Ny-Ålesund, with the old Nordpol Hotel and snowy mountains behind",
+    "es": "Casas de madera rojas y ocres de Ny-Ålesund, con el antiguo hotel Nordpol y montañas nevadas al fondo",
+    "fr": "Maisons en bois rouges et ocre de Ny-Ålesund, avec l'ancien hôtel Nordpol et des montagnes enneigées au fond"
    },
    "motivo": "vila polar, com selo"
   }
@@ -647,10 +647,10 @@
     0.5
    ],
    "alt": {
-    "pt": "Mueller Hut, abrigo vermelho de montanha entre pedras e neve",
-    "en": "Mueller Hut, a red mountain hut among rocks and snow",
-    "es": "Mueller Hut, refugio rojo de montaña entre piedras y nieve",
-    "fr": "Mueller Hut, refuge de montagne rouge entre rochers et neige"
+    "pt": "Mueller Hut, abrigo vermelho de montanha entre pedras e neve, no Parque Nacional Aoraki / Monte Cook",
+    "en": "Mueller Hut, a red mountain hut among rocks and snow, in Aoraki / Mount Cook National Park",
+    "es": "Mueller Hut, refugio rojo de montaña entre piedras y nieve, en el Parque Nacional Aoraki / Monte Cook",
+    "fr": "Mueller Hut, refuge de montagne rouge entre rochers et neige, dans le parc national Aoraki / Mont Cook"
    },
    "motivo": "abrigo de montanha, com selo"
   }
@@ -685,7 +685,7 @@
    "h": 4644,
    "n": 12,
    "foco": [
-    0.45,
+    0.2,
     0.4
    ],
    "alt": {
@@ -732,7 +732,7 @@
     "pt": "Pessoa de mochila subindo um trecho de pedras na mata, na trilha Kalalau",
     "en": "Backpacker climbing a rocky stretch through the forest on the Kalalau Trail",
     "es": "Persona con mochila subiendo un tramo de piedras en el bosque, en el sendero Kalalau",
-    "fr": "Randonneur avec un sac à dos montant un passage rocheux en forêt, sur le sentier Kalalau"
+    "fr": "Personne avec un sac à dos montant un passage rocheux en forêt, sur le sentier Kalalau"
    },
    "motivo": "gente na trilha, de costas"
   }
@@ -811,10 +811,10 @@
     0.6
    ],
    "alt": {
-    "pt": "Tundra de altitude com pedras e capim baixo, e montanhas com neve ao fundo",
-    "en": "High alpine tundra with rocks and low grass, and snowy mountains behind",
-    "es": "Tundra de altura con piedras y hierba baja, y montañas con nieve al fondo",
-    "fr": "Toundra d'altitude avec des pierres et une herbe rase, devant des montagnes enneigées"
+    "pt": "Tundra de altitude com pedras e capim baixo, e montanhas com neve ao fundo, no Parque Nacional das Montanhas Rochosas",
+    "en": "High alpine tundra with rocks and low grass, and snowy mountains behind, in Rocky Mountain National Park",
+    "es": "Tundra de altura con piedras y hierba baja, y montañas con nieve al fondo, en el Parque Nacional de las Montañas Rocosas",
+    "fr": "Toundra d'altitude avec des pierres et une herbe rase, devant des montagnes enneigées, dans le parc national de Rocky Mountain"
    },
    "motivo": "tundra de altitude, com selo"
   }
@@ -835,7 +835,7 @@
    "alt": {
     "pt": "Ilha Wild Goose no lago Saint Mary, com montanhas ao redor, no Parque Nacional Glacier",
     "en": "Wild Goose Island in Saint Mary Lake, ringed by mountains, in Glacier National Park",
-    "es": "Isla Wild Goose en el lago Saint Mary, rodeada de montañas, en el Parque Nacional de los Glaciares de Montana",
+    "es": "Isla Wild Goose en el lago Saint Mary, rodeada de montañas, en el Parque Nacional Glacier, en Montana",
     "fr": "L'île Wild Goose sur le lac Saint Mary, entourée de montagnes, dans le parc national de Glacier"
    },
    "motivo": "lago e ilha"
@@ -955,7 +955,7 @@
     0.6
    ],
    "alt": {
-    "pt": "Praia de pedras Ruby Beach, com rochedos no mar e mata até a areia",
+    "pt": "Praia de pedras Ruby Beach, com rochedos no mar e mata até a beira da praia",
     "en": "Pebbly Ruby Beach, with sea stacks offshore and forest down to the shore",
     "es": "Playa de piedras Ruby Beach, con peñascos en el mar y bosque hasta la orilla",
     "fr": "La plage de galets de Ruby Beach, avec ses rochers en mer et la forêt jusqu'au rivage"
@@ -1115,7 +1115,7 @@
    "h": 3245,
    "n": 4,
    "foco": [
-    0.75,
+    0.9,
     0.55
    ],
    "alt": {
@@ -1263,10 +1263,10 @@
     0.55
    ],
    "alt": {
-    "pt": "Duas pessoas de caiaque, de costas, em água calma sob céu claro, nos Everglades",
-    "en": "Two kayakers seen from behind on calm water under a pale sky in the Everglades",
-    "es": "Dos personas en kayak, de espaldas, en aguas tranquilas bajo un cielo claro, en los Everglades",
-    "fr": "Deux kayakistes vus de dos sur une eau calme, sous un ciel clair, dans les Everglades"
+    "pt": "Duas pessoas de caiaque, de costas, em água calma, sob nuvens douradas pelo sol baixo, nos Everglades",
+    "en": "Two kayakers seen from behind on calm water, under clouds turned golden by the low sun, in the Everglades",
+    "es": "Dos personas en kayak, de espaldas, en aguas tranquilas, bajo nubes doradas por el sol bajo, en los Everglades",
+    "fr": "Deux kayakistes vus de dos sur une eau calme, sous des nuages dorés par le soleil bas, dans les Everglades"
    },
    "motivo": "caiaque; pessoas de costas"
   },
@@ -1403,7 +1403,7 @@
    "h": 4016,
    "n": 5,
    "foco": [
-    0.75,
+    0.9,
     0.45
    ],
    "alt": {
@@ -1447,10 +1447,10 @@
     0.45
    ],
    "alt": {
-    "pt": "Cômodos e paredes de pedra da Balcony House, abrigados sob o penhasco",
-    "en": "Stone rooms and walls of Balcony House, sheltered beneath the cliff",
-    "es": "Estancias y muros de piedra de Balcony House, al abrigo del acantilado",
-    "fr": "Pièces et murs de pierre de Balcony House, à l'abri sous la falaise"
+    "pt": "Cômodos e paredes de pedra da Balcony House, abrigados sob o penhasco, em Mesa Verde",
+    "en": "Stone rooms and walls of Balcony House, sheltered beneath the cliff, in Mesa Verde",
+    "es": "Estancias y muros de piedra de Balcony House, al abrigo del acantilado, en Mesa Verde",
+    "fr": "Pièces et murs de pierre de Balcony House, à l'abri sous la falaise, à Mesa Verde"
    },
    "motivo": "interior de uma moradia, sem gente"
   },
@@ -1486,7 +1486,7 @@
    "n": 29,
    "foco": [
     0.45,
-    0.45
+    0.2
    ],
    "alt": {
     "pt": "Topo largo da muralha no forte romano de Housesteads, com a Muralha de Adriano seguindo pelo campo",
@@ -1611,10 +1611,10 @@
     0.5
    ],
    "alt": {
-    "pt": "Loch Bà e o capim dourado da charneca de Rannoch Moor, no outono",
-    "en": "Loch Bà and the golden grass of Rannoch Moor in autumn",
-    "es": "Loch Bà y la hierba dorada del páramo de Rannoch Moor, en otoño",
-    "fr": "Le Loch Bà et les herbes dorées de la lande de Rannoch Moor, en automne"
+    "pt": "Loch Bà atrás de um arbusto com frutos vermelhos e capim dourado, em Rannoch Moor, no outono",
+    "en": "Loch Bà behind a shrub with red berries and golden grass, on Rannoch Moor in autumn",
+    "es": "Loch Bà detrás de un arbusto con frutos rojos y hierba dorada, en Rannoch Moor, en otoño",
+    "fr": "Le Loch Bà derrière un arbuste à baies rouges et des herbes dorées, à Rannoch Moor, en automne"
    },
    "motivo": "charneca, com selo"
   },
@@ -1713,10 +1713,10 @@
     0.5
    ],
    "alt": {
-    "pt": "Escadaria coberta de madeira, com degraus de pedra, em Sighișoara",
-    "en": "Covered wooden stairway with stone steps in Sighișoara",
-    "es": "Escalera cubierta de madera, con peldaños de piedra, en Sighișoara",
-    "fr": "Escalier couvert en bois, aux marches de pierre, à Sighișoara"
+    "pt": "Escadaria coberta de madeira, com muretas de pedra dos lados, em Sighișoara",
+    "en": "Covered wooden stairway with low stone walls on both sides, in Sighișoara",
+    "es": "Escalera cubierta de madera, con muretes de piedra a los lados, en Sighișoara",
+    "fr": "Escalier couvert en bois, bordé de murets de pierre, à Sighișoara"
    },
    "motivo": "escada de madeira, com selo"
   }
@@ -1813,7 +1813,7 @@
    "h": 2988,
    "n": 1,
    "foco": [
-    0.65,
+    0.8,
     0.45
    ],
    "alt": {
@@ -2283,7 +2283,7 @@
    "h": 3540,
    "n": 23,
    "foco": [
-    0.5,
+    0.9,
     0.45
    ],
    "alt": {
@@ -3025,10 +3025,10 @@
     0.95
    ],
    "alt": {
-    "pt": "Barcos a remo verdes na margem da lagoa de Llanganuco, com uma montanha ao fundo",
-    "en": "Green rowing boats on the shore of Lake Llanganuco, with a mountain behind",
-    "es": "Botes de remos verdes en la orilla de la laguna de Llanganuco, con una montaña al fondo",
-    "fr": "Barques vertes sur la rive du lac de Llanganuco, devant une montagne"
+    "pt": "Pessoa remando um barco verde na lagoa de Llanganuco, com outros barcos na margem e uma montanha ao fundo",
+    "en": "Person rowing a green boat on Lake Llanganuco, with other boats on the shore and a mountain behind",
+    "es": "Persona remando en un bote verde en la laguna de Llanganuco, con otros botes en la orilla y una montaña al fondo",
+    "fr": "Personne ramant dans une barque verte sur le lac de Llanganuco, avec d'autres barques sur la rive et une montagne au fond"
    },
    "motivo": "barcos na lagoa"
   }

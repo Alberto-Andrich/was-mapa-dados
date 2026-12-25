@@ -9,3 +9,15 @@ teotihuacan 34   # gente subindo a Pirâmide da Lua, fechada pelo INAH até novo
 venice 30   # moradora idosa de frente, no centro da foto, com rosto identificável
 varanasi 6   # propaganda em destaque: faixas repetidas da RUPA e da Reliance Mobile por toda a escadaria, também no corte do mapa
 rovaniemi-finnish-lapland 28   # o Commons não trouxe o nome do autor ("Own work"); sem crédito certo não entra
+lhasa-potala-palace 6   # monge sentado à esquerda, sorrindo, com rosto identificável em tamanho real; aparece na galeria e na foto ampliada
+old-havana 18   # passageiro do carro rosa de frente, com rosto identificável em tamanho real
+route-66 7   # luz estourada no chão e no céu, mole em tamanho real e pequena (1836 px)
+mesa-verde-national-park 8   # escura, com o céu quase branco; o cânion não se destaca
+great-smoky-mountains-appalachian-trail 19   # azul artificial em toda a água e nas pedras, sombras sem detalhe
+old-havana 4   # aviso de viagem, segurar
+old-havana 7   # aviso de viagem, segurar
+old-havana 17   # aviso de viagem, segurar
+dead-sea 29   # aviso de viagem, segurar
+dead-sea 14   # aviso de viagem, segurar
+dead-sea 23   # aviso de viagem, segurar
+dead-sea 4   # aviso de viagem, segurar
