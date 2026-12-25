@@ -2,7 +2,7 @@
 # 1 nome de arquivo do Commons por linha; # é ignorado. Saída: v1/leves-h/<chave>-1600.webp e -800.webp.
 # Ordem do comentário: perfil, posição | chave | crédito com autor e licença | página no Commons | nota.
 
-# niede-guidon, principal | Parque_Nacional_da_Serra_da_Capivara__31729564913_-e5caaa6 | Pinturas rupestres na Serra da Capivara, Piauí. Foto de Ministério da Cultura. Licença CC BY 2.0. | https://commons.wikimedia.org/wiki/File:Parque_Nacional_da_Serra_da_Capivara_(31729564913).jpg | já em v1/leves-h (1600 e 800), vista em 25/12; já usada na galeria do guia da Serra da Capivara
+# niede-guidon, principal | Parque_Nacional_da_Serra_da_Capivara__31729564913_-e5caaa6 | Pinturas rupestres na Serra da Capivara, Piauí. Foto de Janine Moraes / Ministério da Cultura. Licença CC BY 2.0. | https://commons.wikimedia.org/wiki/File:Parque_Nacional_da_Serra_da_Capivara_(31729564913).jpg | já em v1/leves-h (1600 e 800), vista em 25/12; já usada na galeria do guia da Serra da Capivara
 Parque Nacional da Serra da Capivara (31729564913).jpg
 
 # niede-guidon, segunda | Parque_nacional_serra_da_capivara-THIAGO_CAMPI-03-de536006 | A Pedra Furada à noite, Serra da Capivara. Foto de Thiago Campi. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:Parque_nacional_serra_da_capivara-THIAGO_CAMPI-03.jpg | já em v1/leves-h (1600 e 800), vista em 25/12; capa da galeria do guia da Serra da Capivara
