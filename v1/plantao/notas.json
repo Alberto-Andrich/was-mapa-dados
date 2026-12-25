@@ -63,7 +63,7 @@
       "O francês Seb Bouin, de 33 anos, fez a primeira ascensão de Kairos, na caverna de Shegeng, no condado de Fengshan, em Guangxi, no sul da China. Ele propôs o grau 9b+ (5.15c), o mais alto já escalado na Ásia.",
       "Na viagem, quebrou um dedo do pé logo no primeiro dia, teve duas intoxicações alimentares e enfrentou paredes molhadas pela condensação. Em 2025, na mesma região, ele já havia aberto El Gran Cabrón, o primeiro 9b da China."
      ],
-     "alt": "Paisagem de morros de calcário em Guangxi, no sul da China"
+     "alt": "Morros de calcário de Guangxi, no sul da China, vistos por satélite"
     },
     "en": {
      "titulo": "Seb Bouin sends “Kairos”, Asia’s first 9b+, in China",
@@ -71,7 +71,7 @@
       "France’s Seb Bouin, 33, made the first ascent of Kairos in the Shegeng cave, Fengshan County, Guangxi, southern China. He proposed 9b+ (5.15c), the hardest grade yet climbed in Asia.",
       "On the trip he broke a toe on the first day, suffered two bouts of food poisoning and faced walls soaked by condensation. In 2025, in the same area, he had already opened El Gran Cabrón, China’s first 9b."
      ],
-     "alt": "Limestone karst hills in Guangxi, southern China"
+     "alt": "Limestone karst hills of Guangxi, southern China, seen by satellite"
     },
     "es": {
      "titulo": "Seb Bouin encadena “Kairos”, el primer 9b+ de Asia, en China",
@@ -79,7 +79,7 @@
       "El francés Seb Bouin, de 33 años, hizo la primera ascensión de Kairos, en la cueva de Shegeng, en el condado de Fengshan, en Guangxi, sur de China. Propuso el grado 9b+ (5.15c), el más alto escalado en Asia.",
       "En el viaje se rompió un dedo del pie el primer día, sufrió dos intoxicaciones alimentarias y lidió con paredes mojadas por la condensación. En 2025, en la misma zona, ya había abierto El Gran Cabrón, el primer 9b de China."
      ],
-     "alt": "Colinas kársticas de caliza en Guangxi, sur de China"
+     "alt": "Colinas de caliza de Guangxi, sur de China, vistas por satélite"
     },
     "fr": {
      "titulo": "Seb Bouin enchaîne « Kairos », premier 9b+ d’Asie, en Chine",
@@ -87,9 +87,13 @@
       "Le Français Seb Bouin, 33 ans, a réussi la première ascension de Kairos, dans la grotte de Shegeng, district de Fengshan, au Guangxi, dans le sud de la Chine. Il a proposé 9b+ (5.15c), le plus haut niveau jamais grimpé en Asie.",
       "Pendant le voyage, il s’est cassé un orteil dès le premier jour, a subi deux intoxications alimentaires et a dû composer avec des parois mouillées par la condensation. En 2025, dans la même région, il avait déjà ouvert El Gran Cabrón, premier 9b de Chine."
      ],
-     "alt": "Collines karstiques calcaires au Guangxi, dans le sud de la Chine"
+     "alt": "Collines calcaires du Guangxi, dans le sud de la Chine, vues par satellite"
     }
-   }
+   },
+   "img": "7f1a53a75d",
+   "img_src": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/83000/83608/karst_oli_2013281_lrg.jpg",
+   "img_credito": "NASA Earth Observatory (Landsat 8) · Domínio público",
+   "img_ilustr": true
   },
   {
    "id": "eef6f19add",
@@ -132,7 +136,12 @@
      ],
      "alt": "Daman des arbres, petit mammifère d’Afrique de l’Est"
     }
-   }
+   },
+   "img": "eef6f19add",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Tree-hyrax.jpg/1920px-Tree-hyrax.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Charles J. Sharp, Wikimedia Commons, CC BY 2.5",
+   "foco": 50
   },
   {
    "id": "ha-2026-12-25-2021",
@@ -1970,7 +1979,11 @@
      "alt": "Image d’illustration : une musaraigne du genre Sorex"
     }
    },
-   "foco": 50
+   "foco": 50,
+   "img": "187348d20a",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sorex_cinereus%2C_Harwich%2C_Chatham%2C_Ontario%2C_Canada_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_ilustr": true,
+   "img_credito": "Original: rpoort; this edit: MPF, Wikimedia Commons, CC BY 4.0"
   },
   {
    "id": "42169fb50a",
@@ -2062,7 +2075,11 @@
      "alt": "Image d’illustration : l’Everest"
     }
    },
-   "foco": 50
+   "foco": 50,
+   "img": "98fc9243c5",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
   },
   {
    "id": "c2511438a5",
