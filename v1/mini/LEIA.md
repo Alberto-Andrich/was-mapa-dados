@@ -113,3 +113,12 @@
 ## mini-mapa-v107.js (17/12/2026, 11h40)
 - Base v106 + perfis `marie-tharp` e `bruce-heezen`: só pontos, sem rotas (Tharp: Ypsilanti, Athens, Tulsa, Lamont e Nyack, rifte da Dorsal Mesoatlântica, USNS Kane; Heezen: Vinton, Woods Hole, Lamont, Grand Banks, rifte, USNS Kane, perto da Islândia). Gerador: ferramentas/mini/gerar_perfis.py 106 107 tharp heezen.
 - Em uso desde 17/12 11h53 no rodapé do modelo de exploradores (antes v106; backup: backup-webflow/tharp-heezen-v107-2026-12-17/rodape-exploradores-antes.html). Desfazer: voltar para v106.
+
+## mini-mapa-destinos-v83.js (24/12/2026, noite)
+- Base destinos-v82. Gerador: `python3 -B ferramentas/mini/gerar_destinos_v83.py`. Só o modelo Destinos usa esta família.
+- Causa: em 370 guias (369 já no site, mais o de Saqqara, ainda na fila) a imagem reserva de `<figure class="ds-fig-map">` é a foto da capa, com alt de mapa. Em 119 a reserva é um mapa de verdade (svg). Contado na última cópia de 489 guias, nas filas e nos backups.
+- Agora: a foto não aparece nem durante a carga. Se o mapa não abrir (sem WebGL, sem MapLibre ou dados fora do ar), entra uma caixa com "O mapa interativo não abriu neste aparelho" e o botão do Mapa da aventura, nas 4 línguas, claro e escuro. O botão da seção vem para dentro da caixa, para não repetir. Sem WebGL, o MapLibre nem é baixado.
+- Reserva que é mapa (`.svg`, ou "mapa"/"map" no nome) continua aparecendo como antes.
+- `reserva-1.0.0.svg`: desenho neutro para os guias futuros, posto por `reserva()` em `ferramentas/destinos/peruacu-lund/comum.py`. O alt diz o que o desenho é; a descrição do mapa vai em `data-mapa-alt`, que só a v83 em diante lê.
+- Limite: sem JavaScript, os 370 guias ainda mostram a foto com o alt de mapa. O Mapa da aventura também usa WebGL, então o botão pode não resolver num aparelho sem ele.
+- Em uso: ainda não. Trocar no rodapé do modelo Destinos (`6b0837c91c01a8c7356ac753`) v82 por v83. Desfazer: voltar para v82.

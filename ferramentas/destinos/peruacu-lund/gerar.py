@@ -48,7 +48,7 @@ def catbase():
     b.update({(i['id'], i['cmsLocaleId']): i for i in J(F + '/lote11-categorias.json')['itens']}); return list(b.values())
 
 def gerar():
-    build, DD = dados(); IC = icones(); ids = set(J(R + '/ferramentas/guias/ids.json').values()); itens = []
+    import comum; build, DD = dados(); IC = icones(); ids = set(J(R + '/ferramentas/guias/ids.json').values()); itens = []
     for m, D in DD.items():
         assert D['slug'] not in ids and D['icon'] in IC and MOD[m], m
         img = W % D['key']; ic = {'fileId': IC[D['icon']][0], 'url': IC[D['icon']][1]}
@@ -56,7 +56,7 @@ def gerar():
             c = D[l]; assert set(c) == set(D['pt']); assert len(c['seo_t']) <= 65 and 110 <= len(c['seo_d']) <= 185, (m, l)
             for k, v in D['pt'].items(): assert not isinstance(v, (list, tuple)) or len(v) == len(c[k]), (m, l, k)
             fd = build.fielddata(D, l, None, ic); fd.pop('slug'); fd.pop('foto-principal')   # foto nova nunca em campo de imagem do CMS
-            fd['corpo'] = galeria(D, l, build.corpo(D, l, img).replace(' Photo : ', ' Photo\u00a0: ')); fd['foto-de-compartilhamento-worker'] = img
+            fd['corpo'] = galeria(D, l, comum.reserva(build.corpo(D, l, img), l).replace(' Photo : ', ' Photo\u00a0: ')); fd['foto-de-compartilhamento-worker'] = img
             if D['explorers']: fd['exploradores-que-passaram-por-aqui'] = D['explorers']
             t = re.sub(r'<script.*', '', fd['corpo']); t = re.sub(r'<[^>]+>', ' ', t); assert '—' not in t, (m, l, 'travessão no texto')
             assert 'PENDENTE' not in fd['corpo'] and D['photo_author'] in fd['corpo'] and 'website-files' not in fd['corpo'], (m, l)

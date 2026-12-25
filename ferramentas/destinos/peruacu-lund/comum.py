@@ -1,4 +1,5 @@
 """Partes iguais nos dois guias: fontes de aviso, entrada no país e saúde, e as frases sobre elas (mesmas do e275 e do e276)."""
+import html, re
 LG = ('pt', 'en', 'es', 'fr')
 def s4(pt, en, es, fr): return dict(zip(LG, (pt, en, es, fr)))
 def f(u, org, pt, en, es, fr, dt=''):
@@ -30,3 +31,13 @@ AVISOS = s4(
  'The United States puts Brazil at level 2, increased caution, because of crime and kidnapping (31 August 2026), and says not to enter favelas. The United Kingdom, on a page dated 17 November 2026, advises against travel only to some rivers in Amazonas. Neither tells you to avoid Minas Gerais. In big cities, keep your phone out of sight in the street.',
  'Estados Unidos pone a Brasil en el nivel 2, mayor precaución, por delincuencia y secuestro (31 de agosto de 2026), y pide no entrar en favelas. El Reino Unido, en una página del 17 de noviembre de 2026, solo desaconseja viajar a algunos ríos de Amazonas. Ninguno de los dos manda evitar Minas Gerais. En las ciudades grandes, guarda el móvil en la calle.',
  'Les États-Unis placent le Brésil au niveau 2, prudence accrue, à cause de la criminalité et des enlèvements (31 août 2026), et demandent de ne pas entrer dans les favelas. Le Royaume-Uni, sur une page du 17 novembre 2026, ne déconseille que certaines rivières de l’Amazonas. Aucun des deux ne dit d’éviter le Minas Gerais. Dans les grandes villes, gardez votre téléphone rangé dans la rue.')
+RESERVA = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/mini/reserva-1.0.0.svg'
+RESERVA_ALT = s4('Desenho de um globo, no lugar do mapa interativo', 'Drawing of a globe, in place of the interactive map', 'Dibujo de un globo, en lugar del mapa interactivo', 'Dessin d’un globe, à la place de la carte interactive')
+def reserva(corpo, l):
+    """Troca a foto da capa, que build.corpo põe como imagem reserva do mapa, por um desenho neutro com alt verdadeiro (24/12/2026).
+    A descrição do mapa vai em data-mapa-alt: o mini-mapa destinos-v83 a dá aos leitores de tela quando o mapa abre."""
+    def um(m):
+        alt = re.search(r'\balt="([^"]*)"', m[2]); assert alt, m[2]
+        return f'{m[1]}<img src="{RESERVA}" width="1200" height="800" alt="{html.escape(RESERVA_ALT[l], quote=True)}" data-mapa-alt="{alt[1]}" class="dw-img" loading="lazy">'
+    novo, n = re.subn(r'(<figure class="ds-fig-map"[^>]*>)(<img\b[^>]*>)', um, corpo); assert n == 1, n
+    return novo

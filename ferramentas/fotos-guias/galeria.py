@@ -2,7 +2,9 @@
 Uso: python3 galeria.py teste|gravar|desfazer 01        (GUIAS="petra venice" faz só esses; LIMITE=5 faz os 5 primeiros que faltam)
      python3 galeria.py teste 01 --local corpos.json saida.json   (sem rede: corpos.json = {slug: {pt, en, es, fr}})
 Mesmo formato dos guias que já têm galeria: <section id="galeria"> logo antes de "Fontes e créditos", com ds-gal, ds-gal-fig, ds-gal-img e dw-cap.
-Lê o corpo atual na hora, muda um guia por vez, confere e segue. O resto do corpo fica igual, letra por letra. Guia com galeria é pulado. As 4 línguas entram juntas, ou nenhuma.
+Lê o corpo atual na hora, muda um guia por vez, confere e segue. O resto do corpo fica igual, letra por letra. As 4 línguas entram juntas, ou nenhuma.
+Guia com galeria: a que este script pôs no mesmo lote (marca data-fg) é TROCADA pela nova, no mesmo lugar, sem precisar desfazer; se já for igual, é pulada. Galeria feita à mão, ou de outro lote, nunca é tocada.
+Mosaico sempre completo (regra do Alberto): estilo(n) escolhe as colunas pelo número de fotos. 2 = 2; 3 = 3; 4 = 2 x 2; 5 = 3 + 2; celular = 1 coluna.
 desfazer: tira só a seção que este script pôs (marca data-fg), sem voltar o resto do corpo a uma versão velha.
 Backup: backup-webflow/fotos-guias/<modo>-lote-NN-<data-hora>.json.gz, no formato que ferramentas/cms/gravar.py grava de volta. Depois, publicar só o espelho."""
 import sys; sys.dont_write_bytecode = True
@@ -24,19 +26,38 @@ def figura(z, l):
     return (f'<figure class="ds-gal-fig"><img src="{u}-1600.webp" {ss}width="{z["w"]}" height="{z["h"]}" alt="{a(z["alt"][l])}" class="ds-gal-img" loading="lazy" decoding="async" style="object-position:{z["fx"]}% {z["fy"]}%">'
             f'<figcaption class="dw-cap">{e(z["alt"][l])}. {B.FOTO[l]}{e(z["autor"])}, {lic}, {B.VIA[l]} <a href="https://commons.wikimedia.org/wiki/{a(z["fp"])}" class="dw-link" target="_blank" rel="noopener">Wikimedia Commons</a>.</figcaption></figure>')
 
+def estilo(q):
+    """CSS da seção para q fotos: grade de 6 colunas, com toda linha cheia. O CSS do site (classes do Designer) põe 3 colunas; os três ids e o !important passam na frente dele.
+    Fotos em 3:2, cortadas pelo object-position de cada uma. Numa linha de 2 depois de uma de 3, a proporção mais larga deixa as duas linhas com quase a mesma altura.
+    A última regra escurece a legenda no tema claro: a cor padrão dá 4,46 de contraste neste fundo, e o mínimo é 4,5"""
+    g = '#galeria#galeria#galeria '; f = f'{g}.ds-gal-fig'; larga = ''
+    if q == 1: vao, larga = 6, f'{g}.ds-gal-img{{aspect-ratio:2/1}}'
+    elif q in (2, 4): vao = 3
+    else:
+        vao = 2; r = {0: 0, 2: 2, 1: 4}[q % 3]   # quantas do fim vão de 2 em 2
+        if r: larga = f'{f}:nth-last-child(-n+{r}){{grid-column:span 3!important}}{f}:nth-last-child(-n+{r}) .ds-gal-img{{aspect-ratio:9/4}}'
+    return (f'<style>{g}.ds-gal{{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:24px 16px!important;align-items:start}}'
+            f'{f}{{margin:0!important;width:auto!important;max-width:none!important;min-width:0}}'
+            f'{g}.ds-gal-img{{display:block;width:100%!important;height:auto!important;max-height:none!important;aspect-ratio:3/2;object-fit:cover!important}}'
+            f'@media(min-width:768px){{{g}.ds-gal{{grid-template-columns:repeat(6,minmax(0,1fr))!important}}{f}{{grid-column:span {vao}!important}}{larga}}}'
+            f'html[data-tema=claro] {g}.dw-cap{{color:#545d68!important}}</style>')
+
 def secao(fotos, l, cred, n):
-    """cor de fundo contrária à de Fontes e créditos, como nos outros guias. O <style> tem peso zero: só vale se o CSS do site não der altura à foto (evita esticar por causa do height). A segunda regra escurece a legenda no tema claro: a cor padrão dá 4,46 de contraste neste fundo, e o mínimo é 4,5"""
+    """cor de fundo contrária à de Fontes e créditos, como nos outros guias"""
     c = 'dw-section' if 'ds-sec-alt' in cred else 'ds-sec-alt'
-    return (f'<section id="galeria" class="{c}" data-fg="{n}"><style>:where(.ds-gal-img){{height:auto}}html[data-tema=claro] #galeria#galeria#galeria .dw-cap{{color:#545d68!important}}</style><div class="dw-wrap"><h2 class="dw-h2">{H[l]}</h2><div class="ds-gal">'
+    return (f'<section id="galeria" class="{c}" data-fg="{n}">{estilo(len(fotos))}<div class="dw-wrap"><h2 class="dw-h2">{H[l]}</h2><div class="ds-gal">'
             + ''.join(figura(z, l) for z in fotos) + f'</div><p class="dw-small">{NOTA[l]}</p></div></section>')
 
 def poe(b, fotos, l, n):
-    """(corpo novo, None) ou (None, motivo)"""
-    if TEM.search(b): return None, 'já tem galeria'
+    """(corpo novo, None) ou (None, motivo). A galeria deste script e deste lote sai, e a nova entra no mesmo lugar"""
+    velho = b; v = NOSSA.findall(b)
+    if len(v) == 1 and f' data-fg="{n}">' in v[0]: b = b.replace(v[0], '', 1)
+    if TEM.search(b): return None, 'já tem galeria que não é deste lote'
     m = CRED.findall(b)
     if len(m) != 1: return None, f'{len(m)} seções de créditos'
     m = CRED.search(b); s = secao(fotos, l, m[0], n); novo = b[:m.start()] + s + b[m.start():]
     if novo.replace(s, '', 1) != b: return None, 'conferência do corpo falhou'
+    if novo == velho: return None, 'já tem esta mesma galeria'
     if len(novo) > MAXIMO: return None, f'corpo ficaria com {len(novo)} letras'
     return novo, None
 
@@ -96,7 +117,7 @@ def main():
                     api('PATCH', f'/collections/{COL}/items', {'items': [{'id': ids[s], 'cmsLocaleId': LOC[l], 'isDraft': False, 'fieldData': {'corpo': novo[l]}} for l in B.LG]})
                     dif = [l for l, x in le(ids[s]).items() if ((x or {}).get('fieldData') or {}).get('corpo') != novo[l]]
                     if dif: raise RuntimeError(f'{s}: gravado, mas o corpo voltou diferente em {dif}. PAREI para alguém olhar')
-            feitos += 1; print('ok', s, len(fotos), 'fotos', {l: len(novo[l]) for l in B.LG}, flush=True)
+            feitos += 1; print('ok', s, len(fotos), 'fotos', 'TROCADA' if modo != 'desfazer' and any(TEM.search(it[l]['fieldData']['corpo']) for l in B.LG) else '', {l: len(novo[l]) for l in B.LG}, flush=True)
         except RuntimeError as x: print('PAREI:', x, flush=True); ruins += 1; break
     if local: json.dump(saida, open(local[1], 'w', encoding='utf-8'), ensure_ascii=False)
     print(f'fim {modo}: {feitos} guias, {ruins} com problema', flush=True); return 1 if ruins else 0
