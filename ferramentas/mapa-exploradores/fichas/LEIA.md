@@ -40,3 +40,5 @@ Coordenadas: mini-mapa, mapas do repositório ou GeoNames local. São aproximada
 
 ## Mudar uma ficha
 Edite o JSON direto, nas 4 línguas. Gente nova: acrescente nos dois arquivos com o mesmo `slug` de `nascimentos.json`.
+
+**Atualização (24/12/2026):** com os lotes W75, Mariette, W75b e W75c são 301 fichas e 297 pessoas com lugares. Em perfis de mais de uma pessoa, ou com morte desconhecida, `nasc_ano` e `morte.ano` podem ser texto nas 4 línguas em vez de número (ver `faltas.md`).

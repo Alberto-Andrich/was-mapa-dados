@@ -111,3 +111,27 @@ A regra pede uma fonte forte. Falta abrir uma para cada.
 - `semyon-dezhnev`: Nasceu provavelmente no norte da Rússia.
 - `sydney-possuelo`: Nasceu no Brasil.
 - `thanadelthur`: Lugar de nascimento desconhecido.
+
+## Lotes Mariette, W75b e W75c (23 perfis, 24/12/2026)
+Fontes, com endereço, no campo `fonte` de cada registro; data em `consulta`.
+
+**Sem cidade, sem ponto**
+- `khaemwaset`: nasceu no reinado de Seti I; nenhuma fonte aberta diz onde.
+- `zakaria-goneim`: só se sabe Egito. O ano também diverge (1905 ou 1911) e ficou vazio.
+
+**Só a região**
+- `ali-wallace`: Sarawak. Um estudo pergunta se ele era de Ternate; só li o resumo, que não conclui.
+- `ootah-egingwah-seegloo-ooqueah`: não há registro. O Bowdoin College diz que Ootah era de Etah; dos outros três, nada. O ponto é Etah.
+
+**Fontes que divergem** (`disputado`)
+- `ahmed-hassanein`: Olympedia diz Cairo e a Archinos diz Bulaq, no Cairo. A Wikipédia e **o nosso perfil dizem Gizé**. O mapa segue Cairo.
+- `shoqan-walikhanov`: Qalam e o museu regional de Kostanai dizem Kuntimes. A Wikipédia e **o nosso perfil dizem forte de Kushmurun**. O mapa segue Kuntimes. O historiador Zharas Yermekbay diz que o lugar é desconhecido (Tengrinews, só no trecho da busca). O GeoNames tem dois pontos com esse nome, a uns 14 km um do outro.
+- `duarte-pacheco-pereira`: ele se diz natural de Lisboa no Esmeraldo (Barradas de Carvalho). O Dictionary of Scientific Biography põe Santarém com interrogação.
+- `alonso-de-hojeda`: Torrejoncillo del Rey na Wikipédia e na Real Academia de la Historia (esta lida só no trecho da busca; a página não abriu). Um estudo da Universidade de Barcelona defende Ojeda, em Burgos.
+
+**Só fonte fraca**
+- `ralph-plaisted`: Wikipédia e um blog da família. Dia do nascimento: 27 ou 30 de setembro.
+
+**Datas que divergem do perfil, sem mudar o ano**
+- `emil-racovita`: morte em 17 de novembro (CRIFST, Romania Insider) ou 19 (perfil, Larousse). A Larousse diz Bucareste; o CRIFST diz Cluj, como o perfil.
+- `al-biruni`: a Springer e a MacTutor dão a morte em 1048. O perfil diz "entre 1048 e 1050" e o card segue o perfil, c. 1050.
