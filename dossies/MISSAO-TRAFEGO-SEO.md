@@ -51,3 +51,8 @@ Conta de 23/12: uma leitura completa da busca pesa cerca de 230 a 250 MB (medido
 ### 25/12/2026, 08h45 (chat 76)
 - Plantão em francês: 2 títulos saíam em inglês; corrigidos, e o robô também. Rótulo da fonte traduzido.
 - Amostra vista no site: home (claro e escuro, 500, 768, 1440), /fr/news-now (escuro, 1440), /on-this-day (escuro, 500).
+
+### 25/12/2026, 13h (chat 77)
+- **H1:** resolvido em /downloads/was-logo, /world/explorers-and-adventurers, /about/activity-history e nas páginas de autor (/autores/*), pelo porteiro (`SEM_H1` e `AUTOR_H1`). Teste: ferramentas/robos/h1_teste.mjs.
+- **Páginas de autor:** o HTML ainda traz o texto inteiro de cada história e galeria (na tela aparecem 3 linhas). Conserto de verdade: campo de resumo curto no CMS, ver ferramentas/autores/LEIA.md.
+- **Links internos:** a home aponta para /mundo-was/ e /conteudo/ (desvio 301). Trocar depois do lançamento: scripts antigos reconhecem a página por esse endereço.
