@@ -502,3 +502,6 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - PERGUNTA NOVA (até 30/12): Google na abertura, modo brando (recomendado) ou firme? Nenhum guia relido por pessoa consta no repositório; no firme, os 2.012 endereços de guias ficam fora do Google.
 - PERGUNTAS para confirmar (sem pressa): DECISOES-ALBERTO.md, seção 8.
 - 20h17: DECISÃO dele, PRIORIDADES DE 26/12: (1) ligar o Google Search Console (ele, no computador, com passo a passo; guia em dossies/SEO-ABERTURA-2026-12-25.md); (2) os consertos menores de SEO, como a imagem de compartilhamento.
+- 20h34 e 20h36: PUBLICADO 2 vezes: Himalaia no Radar (dados de dezembro, trilhas, avisos; reler 2/1) e Hunza (neve, deslizamento, avalanche; reler 30/12). K'gari pronto para 30/12 (filas kgari-*-2026-12-30).
+- REVISÃO DE SEO: dossies/SEO-ABERTURA-2026-12-25.md. Nada impede a abertura. DECISÃO DELE A PEDIR: na abertura, a entrada (/) abre em português para todos os países; quer que abra na língua de quem chega, como no teaser?
+- A CONSERTAR: guia do Manaslu dá a reabertura do vale de Tsum como fato; no Sagarmatha falta o novo início de Langtang.
