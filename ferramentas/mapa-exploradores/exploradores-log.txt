@@ -1,34 +1,13 @@
-publicados 301 | no mapa 261 | sem ponto 17 | SEM REGISTRO 23
-por precisão: {'cidade': 217, 'pais': 13, 'regiao': 31, 'desconhecido': 2, 'disputado': 15}
-por confirmação: {'forte': 70, 'segunda': 122, 'sem_confirmacao': 86}
-por categoria: Oceanos e navegação 54, Polos 45, Desertos e grandes travessias 39, Montanhas 31, Heróis Invisíveis 25, Ciência 22, Aviação 16, Sertão e povos indígenas 13, Espaço e estratosfera 11, Rios e grandes descidas 11, Cavernas e mundo subterrâneo 6, Selvas e florestas tropicais 5
-{'sem ponto': 17}
+publicados 301 | no mapa 282 | sem ponto 19 | SEM REGISTRO 0
+por precisão: {'cidade': 232, 'regiao': 33, 'disputado': 19, 'pais': 15, 'desconhecido': 2}
+por confirmação: {'forte': 88, 'sem_confirmacao': 89, 'segunda': 124}
+por categoria: Oceanos e navegação 57, Polos 48, Desertos e grandes travessias 43, Montanhas 31, Ciência 29, Heróis Invisíveis 25, Aviação 17, Sertão e povos indígenas 13, Espaço e estratosfera 11, Rios e grandes descidas 11, Cavernas e mundo subterrâneo 9, Selvas e florestas tropicais 7
+{'sem ponto': 19}
 SEM REGISTRO em nascimentos.json (incluir, ver LEIA.md):
-  ahmed-hassanein
-  al-biruni
-  ali-wallace
-  alonso-de-hojeda
-  annette-laming-emperaire
-  auguste-mariette
-  dorothy-garrod
-  duarte-pacheco-pereira
-  emil-racovita
-  ida-pfeiffer
-  jean-philippe-lauer
-  julio-c-tello
-  khaemwaset
-  leo-africanus
-  odoric-of-pordenone
-  ootah-egingwah-seegloo-ooqueah
-  radhanath-sikdar
-  ralph-plaisted
-  shoqan-walikhanov
-  te-rangi-hiroa
-  wally-herbert
-  wright-brothers
-  zakaria-goneim
 ERROS de conferência (fora do mapa):
 registro pronto, perfil ainda não publicado:
 atenção:
+  abdullah-susi: sem anos no kicker nem nos dados para o Google
+  kintup: sem anos no kicker nem nos dados para o Google
 fichas, lugares da vida e teses:
-  com ficha 278 | com lugares 276 | com teses 24
+  com ficha 301 | com lugares 297 | com teses 24
