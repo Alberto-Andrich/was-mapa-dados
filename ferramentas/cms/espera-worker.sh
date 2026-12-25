@@ -1,4 +1,9 @@
 #!/bin/bash
-# Espera o Worker publicar o commit atual. Sai com erro se não terminar bem. SÓ publicar no Webflow depois de "PRONTO".
+# Espera o Worker publicar o commit atual OU um mais novo que o contenha. Sai com erro se não terminar bem. SÓ publicar no Webflow depois de "PRONTO".
+# 25/12/2026: pushes seguidos (robôs do CMS e do Plantão) fazem a Cloudflare pular commits; o conteúdo entra no build seguinte.
 cd /home/claude/was-mapa-dados; h=$(git rev-parse ${1:-HEAD})
-for i in $(seq 55); do s=$(gh api repos/Alberto-Andrich/was-mapa-dados/commits/$h/check-runs --jq '.check_runs[]|select(.name|startswith("Workers"))|.status+" "+(.conclusion//"")'); [ "$s" = "completed success" ] && { echo PRONTO; exit 0; }; sleep 10; done; echo "NAO PRONTO: $s"; exit 1
+for i in $(seq 55); do git fetch -q origin main
+  for c in $h $(git rev-list --ancestry-path $h..origin/main | head -20); do
+    s=$(gh api repos/Alberto-Andrich/was-mapa-dados/commits/$c/check-runs --jq '.check_runs[]|select(.name|startswith("Workers"))|.status+" "+(.conclusion//"")')
+    [ "$s" = "completed success" ] && { echo "PRONTO (${c:0:8})"; exit 0; }
+  done; sleep 10; done; echo "NAO PRONTO: $s"; exit 1
