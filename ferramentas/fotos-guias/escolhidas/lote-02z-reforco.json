@@ -1,0 +1,86 @@
+{
+ "madeira-levadas-and-peaks": [
+  {
+   "t": "Ribeiro Frio (Madeira, Portugal), Levada zur Forellenzucht -- 2025 -- 1510.jpg",
+   "autor": "Dietmar Rabich",
+   "lic": "CC BY-SA 4.0",
+   "lic_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "w": 4480,
+   "h": 6720,
+   "n": 7,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Água de uma levada descendo em degraus, ao lado de uma escada de pedra, na mata de Ribeiro Frio, na Madeira",
+    "en": "Levada water running down steps beside a stone stairway in the woods at Ribeiro Frio, Madeira",
+    "es": "Agua de una levada bajando en escalones, junto a una escalera de piedra, en el bosque de Ribeiro Frio, en Madeira",
+    "fr": "L'eau d'une levada descendant en gradins, le long d'un escalier de pierre, dans les bois de Ribeiro Frio, à Madère"
+   },
+   "motivo": "levada em degraus, foto destacada"
+  },
+  {
+   "t": "Madeira - Levada das 25 Fontes (24598119166).jpg",
+   "autor": "Mike Finn (muffinn) from Worcester, UK",
+   "lic": "CC BY 2.0",
+   "lic_url": "https://creativecommons.org/licenses/by/2.0",
+   "w": 3168,
+   "h": 4752,
+   "n": 19,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "alt": {
+    "pt": "Caminho de pedra ao lado do canal da Levada das 25 Fontes, na Madeira",
+    "en": "Stone path beside the channel of the Levada das 25 Fontes, Madeira",
+    "es": "Camino de piedra junto al canal de la Levada das 25 Fontes, en Madeira",
+    "fr": "Chemin de pierre le long du canal de la Levada das 25 Fontes, à Madère"
+   },
+   "motivo": "levada com caminho ao lado"
+  }
+ ],
+ "ephesus": [
+  {
+   "t": "Turkey-2805 (2216380259).jpg",
+   "autor": "Dennis G. Jarvis",
+   "lic": "CC BY-SA 2.0",
+   "lic_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "w": 3264,
+   "h": 2448,
+   "n": 17,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "alt": {
+    "pt": "Grande teatro de Éfeso, com arquibancadas de pedra em volta da orquestra e visitantes ao longe",
+    "en": "Great Theatre of Ephesus, with stone seating around the orchestra and visitors in the distance",
+    "es": "Gran Teatro de Éfeso, con gradas de piedra alrededor de la orquesta y visitantes a lo lejos",
+    "fr": "Grand théâtre d'Éphèse, avec ses gradins de pierre autour de l'orchestra et des visiteurs au loin"
+   },
+   "motivo": "grande teatro, gente de longe"
+  },
+  {
+   "t": "Ephesus - Arcadiane Street 01.jpg",
+   "autor": "Bernard Gagnon",
+   "lic": "CC BY-SA 3.0",
+   "lic_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "w": 5004,
+   "h": 3336,
+   "n": 2,
+   "foco": [
+    0.45,
+    0.5
+   ],
+   "alt": {
+    "pt": "Rua Arcadiana de Éfeso, larga e pavimentada de pedra, vista do grande teatro",
+    "en": "Arcadian Way in Ephesus, wide and paved with stone, seen from the Great Theatre",
+    "es": "Vía Arcadiana de Éfeso, ancha y pavimentada de piedra, vista desde el Gran Teatro",
+    "fr": "Voie arcadienne d'Éphèse, large et pavée de pierre, vue depuis le grand théâtre"
+   },
+   "motivo": "rua Arcadiana vista do teatro, com selo"
+  }
+ ]
+}
