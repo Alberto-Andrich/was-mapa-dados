@@ -16,7 +16,7 @@ for a,bs in(('Mais de',('parques','livros')),('More than',('parks','books')),('M
     for b in bs: t(f'{a} 450 {b}',f'{a} 500 {b}')
 # créditos
 s=re.sub(r'(Alexandre Socci|Alberto Andrich|Ruver Bandeira|Valter Patrial|Roy Rudnick e Michelle Weiss)/WAS',r'\1 / WAS',s)
-t('"Igor Bely"]','"Igor Bely / WAS"]'); t('"Arthur Simões"]','"Arthur Simões / WAS"]')
+t('"Igor Bely"]','"Igor Bely / WAS"]'); t('"Arthur Simões"]','"Arthur Simões / WAS"]'); t('"Mike O\\'Shea"]','"Mike O\\'Shea / WAS"]',3)
 t('Igor Belly / Rota Polar','Igor Bely / WAS / Rota Polar',4); t('Michelle Weiss / Mundo por Terra','Michelle Weiss / WAS / Mundo por Terra',4)
 # Tribunal, depois de Mistérios; desenho = balança de v1/icones-cabecalho/tribunal-1.svg
 i=s.index('["lupa", ['); j=s.index('\n',i)+1
