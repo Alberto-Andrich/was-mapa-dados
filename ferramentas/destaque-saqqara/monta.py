@@ -1,5 +1,5 @@
-"""Destaque da Semana (Saqqara), guia de Saqqara e correção de Gizé (24/12/2026, chat 75). Passo a passo: APLICAR.md, nesta pasta.
-  python3 -B ferramentas/destaque-saqqara/monta.py gerar          -> filas com marcadores __ID_...__, criar-itens.json, fotos.txt, consultas-fotos.txt
+"""Destaque do Plantão (Saqqara), guia de Saqqara e correção de Gizé (24/12/2026, chat 75). Passo a passo: APLICAR.md, nesta pasta.
+  python3 -B ferramentas/destaque-saqqara/monta.py gerar          -> filas com marcadores __ID_...__, o item em v1/plantao/destaques-1.json, criar-itens.json, fotos.txt, consultas-fotos.txt
   python3 -B ferramentas/destaque-saqqara/monta.py ids ids.json   -> troca os marcadores pelos ids (para se faltar foto ou id)
   python3 -B ferramentas/destaque-saqqara/monta.py registros ids.json -> alerta, atlas e cópia do guia no gerador (igual ao lote 11)
 Não grava no Webflow, não publica, não usa git. O texto-base do Destaque é o de conta2/plantao-destaques; aqui entram os links, o crédito e as correções."""
@@ -12,7 +12,7 @@ from destaque_saqqara_khaemwaset import D as BASE
 LG = ('pt', 'en', 'es', 'fr'); LOC = lote11.LOC; COL = lote11.COL
 DATA_PUB = '2026-12-24'            # trocar pelo dia em que for ao ar e rodar "gerar" de novo
 HORA_PUB = DATA_PUB + 'T12:00:00-03:00'
-SLUG, PASTA = 'saqqara-khaemwaset', '/story-of-the-week'
+SLUG, PASTA = 'saqqara-khaemwaset', '/news-features'
 W = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/'; SITE = 'https://www.worldadventuresociety.org'
 REVISOR = 'Alberto Andrich'
 REVISOR_LD = ('pt',)               # línguas em que os dados estruturados dizem reviewedBy: só as que ele leu de fato. Ele viu a prévia em português.
@@ -43,11 +43,16 @@ TROCA = {'pt': [('A Associated Press cita ainda um sarcófago e “restos” em 
    f'{k("Associated Press", AP)} menciona además otro sarcófago y “restos” en otro sector, bajo la rampa. {k("HeritageDaily", HD)} y {k("Egyptian Streets", ES_)} dicen que son humanos, sin indicar quién los identificó. El Gobierno anunció tres sarcófagos, y no queda claro si este es un cuarto.')],
  'fr': [('L’Associated Press signale aussi un sarcophage et des « restes » dans un autre secteur, sous la rampe. HeritageDaily et Egyptian Streets les disent humains, sans préciser qui les a identifiés. On ne sait pas non plus s’il s’agit d’une quatrième pièce ou de l’une des trois.',
    f'L’{k("Associated Press", AP)} signale aussi un autre sarcophage et des « restes » dans un autre secteur, sous la rampe. {k("HeritageDaily", HD)} et {k("Egyptian Streets", ES_)} les disent humains, sans préciser qui les a identifiés. Le gouvernement a annoncé trois sarcophages, et on ne sait pas si celui-ci est un quatrième.')]}
+# nome aprovado pelo Alberto em 24/12/2026, 20h53. Em cada língua, o nome que o site já dá ao Plantão (WAS Newswire, Fil WAS). O mesmo texto está em v1/plantao/plantao-1.0.24.js (T.dp)
+NOME = L('Destaque do Plantão', 'Newswire Feature', 'Destacado del Plantão', 'À la une du Fil WAS')
+VOLTA = L('Voltar ao Plantão WAS', 'Back to the WAS Newswire', 'Volver al Plantão WAS', 'Retour au Fil WAS')
+CATS = ['terra', 'historia']       # filtros do Plantão em que o destaque continua no alto; o 1º dá a cor e o ícone
+FOCO = '50% 45%'
 GUIA = L('Saqqara: guia de viagem', 'Saqqara: travel guide', 'Saqqara: guía de viaje', 'Saqqarah : guide de voyage')
 T = dict(revisado=L('Revisado por', 'Reviewed by', 'Revisado por', 'Relu par'), ia=L('Escrito com IA, com fontes citadas', 'Written with AI, with sources cited', 'Escrito con IA, con fuentes citadas', 'Écrit avec l’IA, sources citées'),
  tl=L('Linha do tempo', 'Timeline', 'Cronología', 'Chronologie'), antes=L('Antes de ir', 'Before you go', 'Antes de ir', 'Avant de partir'), leia=L('Leia também', 'Read also', 'Lee también', 'À lire aussi'),
  fontes=L('Fontes e créditos', 'Sources and credits', 'Fuentes y créditos', 'Sources et crédits'), cons=L('Fontes consultadas em 24 de dezembro de 2026.', 'Sources consulted on 24 December 2026.', 'Fuentes consultadas el 24 de diciembre de 2026.', 'Sources consultées le 24 décembre 2026.'),
- foto=L('Foto: ', 'Photo: ', 'Foto: ', 'Photo : '), via=L('via', 'via', 'vía', 'via'), plantao=L('Plantão WAS', 'WAS Newswire', 'Plantão WAS', 'Fil WAS'))
+ foto=L('Foto: ', 'Photo: ', 'Foto: ', 'Photo : '), via=L('via', 'via', 'vía', 'via'), plantao=L('Plantão WAS', 'WAS Newswire', 'Plantão WAS', 'Fil WAS'), trilha=L('Você está em', 'You are here', 'Está en', 'Vous êtes ici'))
 MES = L('dezembro', 'December', 'diciembre', 'décembre')
 def data(l): a, m, d = DATA_PUB.split('-'); assert m == '12', 'traduzir o mês'; return {'pt': f'{int(d)} de {MES[l]} de {a}', 'es': f'{int(d)} de {MES[l]} de {a}'}.get(l, f'{int(d)} {MES[l]} {a}')
 
@@ -63,7 +68,7 @@ foto = lambda i, t=1600: f'{W}leves-h/{commons.chave(i["arquivo"])}-{t}.webp'
 def figura(i, l, capa=False, alta=False):
     a = html.escape(fr(l, i['alt'][l]), quote=True); g, m = foto(i), foto(i, 800)
     im = (f'<img src="{m}" width="800" height="2133" alt="{a}" class="dw-img" loading="lazy" decoding="async">' if alta else
-          f'<img src="{g}" srcset="{m} 800w, {g} 1600w" sizes="(max-width:820px) 100vw, 820px" alt="{a}" class="dw-img" ' + ('fetchpriority="high" style="object-position:50% 45%">' if capa else 'loading="lazy" decoding="async">'))
+          f'<img src="{g}" srcset="{m} 800w, {g} 1600w" sizes="(max-width:820px) 100vw, 820px" alt="{a}" class="dw-img" ' + ('fetchpriority="high" style="object-position:' + FOCO + '">' if capa else 'loading="lazy" decoding="async">'))
     cred = f'{T["foto"][l]}{i["autor"]}, {"CC0" if "CC0" in i["licenca"] else i["licenca"]}, {T["via"][l]} <a href="{i["pagina"]}" class="dw-link" target="_blank" rel="noopener">Wikimedia Commons</a>.'
     return f'<figure class="dw-fig{" rd-abertura" if capa else ""}" style="max-width:{300 if alta else 820}px;margin-left:auto;margin-right:auto">{im}<figcaption class="dw-cap">{texto(i["legenda"][l], l)} {fr(l, cred)}</figcaption></figure>'
 
@@ -80,11 +85,11 @@ def base():
         D['box']['itens'][l][c[0]] = D['box']['itens'][l][c[0]].replace('Scientific American', k('Scientific American', SA), 1)
         nome = 'Saqqarah' if l == 'fr' else 'Saqqara'; assert D['aviso'][l].count(nome) == 1
         D['aviso'][l] = D['aviso'][l].replace(nome, k(nome, '/destinations/saqqara'))
-    D['leia_tambem'].insert(0, ('/destinations/saqqara', GUIA)); return D
+    D['leia_tambem'].insert(0, ('/destinations/saqqara', GUIA)); D['etiqueta'] = NOME; return D
 
 def corpo_destaque(D, l):
     im = D['imagens']; h2 = lambda t: f'<h2 class="dw-h2">{texto(t, l)}</h2>'; n3 = L('3.200', '3,200', '3.200', '3\u00a0200')[l]
-    o = ['<div data-rt-embed-type="true"><section id="inicio" class="dw-section"><div class="dw-wrap">', figura(im[0], l, capa=True),
+    o = ['<div data-rt-embed-type="true"><section id="inicio" class="dw-section"><div class="dw-wrap">', f'<nav aria-label="{T["trilha"][l]}"><p class="dw-small"><a href="{pre(l)}/news-now" class="dw-link">{T["plantao"][l]}</a> <span aria-hidden="true">›</span> {NOME[l]}</p></nav>', figura(im[0], l, capa=True),
          f'<div class="dw-kicker">{texto(D["etiqueta"][l] + " · " + D["assunto"][l], l)}</div>', P(D['linha_fina'][l], l, 'dw-lead'),
          f'<p class="dw-small">{data(l)} · {T["ia"][l]} · {T["revisado"][l]} {REVISOR}</p>'] + [P(p, l) for p in D['abertura'][l]]
     o.append('<div class="dw-stats" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr));max-width:820px;margin-left:auto;margin-right:auto">' + ''.join(f'<div class="dw-stat"><div class="dw-stat-n">{n3 if a == "3200" else fr(l, a)}</div><div class="dw-stat-t">{texto(b[l], l)}</div></div>' for a, b in D['numeros']) + '</div>')
@@ -95,13 +100,13 @@ def corpo_destaque(D, l):
         o += [P(p, l) for p in s['ps'][l]]
     o.append(f'</div></section><section id="falta-confirmar" class="ds-sec-alt"><style>html[data-tema=claro] #falta-confirmar#falta-confirmar#falta-confirmar .ds-li{{color:#3f4752!important}}</style><div class="dw-wrap">{h2(D["box"]["h2"][l])}<ul class="ds-list">' + ''.join(f'<li class="ds-li">{texto(x, l)}</li>' for x in D['box']['itens'][l]) + '</ul></div></section>')
     o.append(f'<section id="linha-do-tempo" class="dw-section"><div class="dw-wrap">{h2(T["tl"][l])}<div class="dw-tl">' + ''.join(f'<div class="dw-tl-item"><div class="dw-tl-dot"></div><div class="dw-tl-y">{texto(a[l], l)}</div><div class="dw-tl-t">{texto(b[l], l)}</div></div>' for a, b, _ in D['linha_do_tempo']) + '</div></div></section>')
-    o.append(f'<section id="creditos" class="ds-sec-alt"><div class="dw-wrap"><div class="ds-note" style="max-width:820px;margin-left:auto;margin-right:auto;box-sizing:border-box"><strong>{T["antes"][l]}.</strong> {texto(D["aviso"][l], l)}</div>{h2(T["leia"][l])}<ul class="ds-list">' + ''.join(f'<li class="ds-li"><a href="{pre(l)}{u_}" class="dw-link">{texto(n[l], l)}</a></li>' for u_, n in D['leia_tambem']) + '</ul>')
+    o.append(f'<section id="creditos" class="ds-sec-alt"><div class="dw-wrap"><div class="ds-note" style="max-width:820px;margin-left:auto;margin-right:auto;box-sizing:border-box"><strong>{T["antes"][l]}.</strong> {texto(D["aviso"][l], l)}</div>{h2(T["leia"][l])}<ul class="ds-list">' + ''.join(f'<li class="ds-li"><a href="{pre(l)}{u_}" class="dw-link">{texto(n[l], l)}</a></li>' for u_, n in D['leia_tambem']) + f'</ul><div class="dw-btns" style="margin-bottom:44px"><a href="{pre(l)}/news-now" class="dw-btn">{VOLTA[l]}</a></div>')
     o.append(h2(T['fontes'][l]) + '<p class="dw-small">' + ' · '.join(f'<a href="{html.escape(e)}" class="dw-link" target="_blank" rel="noopener">{n[l] if isinstance(n, dict) else n}</a>{fr(l, x[l])}' for n, x, e in FONTES) + f'</p><p class="dw-small">{T["cons"][l]}</p></div></section>')
     url = f'{SITE}{pre(l)}{PASTA}/{SLUG}'; org = {'@type': 'Organization', 'name': 'World Adventure Society', 'url': SITE}; lang = 'pt-BR' if l == 'pt' else l
     pag = {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': D['seo_t'][l], 'inLanguage': lang}
     if l in REVISOR_LD: pag.update(reviewedBy={'@type': 'Person', 'name': REVISOR}, lastReviewed='2026-12-24')
     ld = {'@context': 'https://schema.org', '@graph': [
-        {'@type': 'NewsArticle', '@id': url + '#article', 'headline': D['titulo'][l], 'description': D['seo_d'][l], 'image': [foto(im[0])], 'datePublished': HORA_PUB, 'dateModified': HORA_PUB, 'inLanguage': lang, 'articleSection': T['plantao'][l],
+        {'@type': 'NewsArticle', '@id': url + '#article', 'headline': D['titulo'][l], 'description': D['seo_d'][l], 'image': [foto(im[0])], 'datePublished': HORA_PUB, 'dateModified': HORA_PUB, 'inLanguage': lang, 'articleSection': NOME[l],
          'author': org, 'publisher': org, 'mainEntityOfPage': {'@id': url + '#webpage'}, 'citation': [e for _, _, e in FONTES],
          'about': [{'@type': 'Person', 'name': 'Khâemouaset' if l == 'fr' else 'Khaemwaset', 'sameAs': 'https://en.wikipedia.org/wiki/Khaemweset'}],
          'contentLocation': {'@type': 'Place', 'name': D['coord']['rotulo'][l], 'geo': {'@type': 'GeoCoordinates', 'latitude': D['coord']['lat'], 'longitude': D['coord']['lon']}}},
@@ -134,6 +139,16 @@ def guia():
         fd['corpo'] = b; fd['foto-de-compartilhamento-worker'] = img; assert 'PENDENTE' not in b and all(fd.values()); out[l] = fd
     return D, out
 
+def plantao(D):
+    """Põe (ou atualiza, no mesmo lugar) este destaque no arquivo que o alto do Plantão lê. Item novo entra em primeiro."""
+    p = R + '/v1/plantao/destaques-1.json'; d = J(p) if os.path.exists(p) else {'destaques': []}; i = D['imagens'][0]
+    novo = {'slug': SLUG, 'data': HORA_PUB, 'cats': CATS, 'foto': foto(i)[:-len('-1600.webp')], 'foco': FOCO, 'revisor': REVISOR,
+        't': {l: {'assunto': D['assunto'][l], 'titulo': fr(l, D['titulo'][l]), 'resumo': fr(l, D['linha_fina'][l]), 'alt': fr(l, i['alt'][l]), 'credito': fr(l, f'{T["foto"][l]}{i["autor"]}, CC0, {T["via"][l]} Wikimedia Commons')} for l in LG}}
+    x = [a for a, b in enumerate(d['destaques']) if b['slug'] == SLUG]
+    if x: d['destaques'][x[0]] = {**{k_: v_ for k_, v_ in d['destaques'][x[0]].items() if k_ in ('topo', 'noAr')}, **novo}
+    else: d['destaques'].insert(0, novo)
+    grava(p, d)
+
 def gerar():
     D = base(); itens = []; cd = {}
     for l in LG:
@@ -141,7 +156,7 @@ def gerar():
         itens.append({'id': ID_D, 'cmsLocaleId': LOC[l], 'fieldData': {'name': D['titulo'][l], 'chapeu': fr(l, D['etiqueta'][l] + ' · ' + D['assunto'][l]), 'resumo': fr(l, D['linha_fina'][l]), 'titulo-seo': fr(l, D['seo_t'][l]), 'descricao-seo': fr(l, D['seo_d'][l]), 'corpo': cd[l],
             'revisado-por': f'{T["revisado"][l]} {REVISOR}', 'icone-do-worker': W + 'icones-cabecalho/piramide-1.svg', 'foto-do-worker': im, 'foto-de-compartilhamento-worker': im, 'publicado-em': HORA_PUB[:10] + 'T15:00:00.000Z', 'atualizado-em': HORA_PUB[:10] + 'T15:00:00.000Z'}})
     grava(F + 'destaque-saqqara-1.json', {'colecao': '__ID_colecao__', 'itens': itens})
-    G, gd = guia(); grava(F + 'guia-saqqara-1.json', {'colecao': COL, 'itens': [{'id': ID_G, 'cmsLocaleId': LOC[l], 'fieldData': gd[l]} for l in LG]})
+    plantao(D); G, gd = guia(); grava(F + 'guia-saqqara-1.json', {'colecao': COL, 'itens': [{'id': ID_G, 'cmsLocaleId': LOC[l], 'fieldData': gd[l]} for l in LG]})
     # Gizé: parte do texto que está no Webflow (e214-pyramids-of-giza.json); junta o aviso do Reino Unido, que nunca foi gravado, o visto, a febre amarela e as fontes
     velho = J(F + 'e214-pyramids-of-giza.json')['itens']; UK = J(A + '/gize-reino-unido-trocas.json'); import importlib; src = dict; S = {x: t for x, t in importlib.import_module('e214').SRC}; gz = {}; its = []
     for it in velho:
