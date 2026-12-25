@@ -1,30 +1,42 @@
 # Instagram 30/12 e 31/12/2026
-Arte: `python3 -B faz.py <pasta>` (feed 1080x1350 e story 1080x1920; usa o globo da pasta 2026-12-28).
+Gerar: `python3 -B faz.py <pasta>` (cria `30/` e `31/`; feed 1080x1350 e story 1080x1920; usa o globo da pasta 2026-12-28). Números: `ferramentas/teaser/REGRA-NUMEROS.md`. Textos em português e inglês.
 
-## 30/12, "Falta 1 dia"
+## 30/12, "Falta 1 dia" (carrossel de 2 telas e story)
 Falta 1 dia. 🧭
 
-Amanhã, às 20h59 de Brasília, abre o novo portal da World Adventure Society. Exploradores, destinos, mapas, reportagens, livros e filmes, em 4 idiomas.
+Amanhã, 31 de dezembro, às 20h59 de Brasília, abre o novo portal da World Adventure Society.
 
-Marque aqui a pessoa que vai explorar com você.
+São mais de 300 grandes exploradores, mais de 500 destinos de aventura, mais de 500 livros, mais de 10.500 áreas protegidas e mais de 300 rotas e caminhos. E, para viajar com mais segurança, telefones de emergência de mais de 200 países e territórios e a seção "Antes de embarcar", com visto, passaporte e regras de entrada.
+
+Conteúdo próprio em 4 idiomas: português, inglês, espanhol e francês.
+
+Marque aqui a pessoa que vai explorar com você. 👇
 
 —
 
 One day to go. 🧭
 
-Tomorrow, at 23:59 UTC, the new World Adventure Society website opens. Explorers, destinations, maps, stories, books and films, in 4 languages.
+Tomorrow, December 31, at 23:59 UTC, the new World Adventure Society website opens.
 
-Tag the person who will explore it with you.
+Over 300 great explorers, over 500 adventure destinations, over 500 books, over 10,500 protected areas and over 300 routes and trails. And, to help you travel more safely, emergency numbers for over 200 countries and territories and the "Before you board" section, with visa, passport and entry rules.
 
-🗺️ Mapa: WAS, com dados da NASA e do Natural Earth
+Original content in 4 languages: Portuguese, English, Spanish and French.
+
+Tag the person who will explore it with you. 👇
+
+🔗 www.worldadventuresociety.org · Link na bio · Link in bio
+🗺️ Mapa · Map: WAS, NASA, Natural Earth
+
 #WorldAdventureSociety #Aventura #Adventure #Exploradores #Explorers #Viagem #Travel
 
-## 31/12, de manhã, "É hoje"
+## 31/12, de manhã, "É hoje" (1 tela e story)
 É hoje. 🌍
 
 Às 20h59 de Brasília, no último minuto do ano em UTC, abrimos as portas do novo portal da WAS. São dez anos de história e o começo da próxima década.
 
-A gente se vê lá: worldadventuresociety.org
+Que lugar ou que explorador você vai procurar primeiro? Conte nos comentários. 👇
+
+A gente se vê lá!
 
 —
 
@@ -32,17 +44,21 @@ It is today. 🌍
 
 At 23:59 UTC, in the last minute of the year, we open the doors of the new WAS website. Ten years of history, and the start of the next decade.
 
-See you there: worldadventuresociety.org
+Which place or explorer will you look for first? Tell us in the comments. 👇
 
-🗺️ Mapa: WAS, com dados da NASA e do Natural Earth
+See you there!
+
+🔗 www.worldadventuresociety.org · Link na bio · Link in bio
+🗺️ Mapa · Map: WAS, NASA, Natural Earth
+
 #WorldAdventureSociety #Aventura #Adventure #Exploradores #Explorers #AnoNovo #NewYear
 
-## 31/12, depois da abertura, "Está no ar" (só publicar quando o portal abrir de verdade)
+## 31/12, depois da abertura, "Está no ar" (carrossel de 2 telas e story; só publicar quando o portal abrir de verdade)
 Está no ar! 🎉
 
-Mais de 200 exploradores, mais de 300 destinos e 301 rotas num só mapa, em 4 idiomas. Entre, explore e conte para nós o que achou. Se encontrar algum erro, avise: cada página tem um botão para isso.
+O novo portal da WAS abriu para o mundo: mais de 300 grandes exploradores, mais de 500 destinos de aventura, mais de 500 livros, mais de 10.500 áreas protegidas, mais de 300 rotas e caminhos e telefones de emergência de mais de 200 países e territórios. Conteúdo próprio em 4 idiomas.
 
-worldadventuresociety.org (link na bio)
+Entre, explore e conte para nós o que achou. Se encontrar algum erro, avise pelo "Reporte um erro", no menu.
 
 Obrigado a todos que fizeram esta década com a gente. Feliz 2027!
 
@@ -50,11 +66,22 @@ Obrigado a todos que fizeram esta década com a gente. Feliz 2027!
 
 It is live! 🎉
 
-Over 200 explorers, over 300 destinations and 301 routes on one map, in 4 languages. Come in, explore and tell us what you think. If you find a mistake, let us know: every page has a button for that.
+The new WAS website is open to the world: over 300 great explorers, over 500 adventure destinations, over 500 books, over 10,500 protected areas, over 300 routes and trails, and emergency numbers for over 200 countries and territories. Original content in 4 languages.
 
-worldadventuresociety.org (link in bio)
+Come in, explore and tell us what you think. If you find a mistake, let us know through "Report an error", in the menu.
 
 Thank you to everyone who made this decade with us. Happy 2027!
 
-🗺️ Mapa: WAS, com dados da NASA e do Natural Earth
+🔗 www.worldadventuresociety.org · Link na bio · Link in bio
+🗺️ Mapa · Map: WAS, NASA, Natural Earth
+
 #WorldAdventureSociety #Aventura #Adventure #Exploradores #Explorers #AnoNovo #NewYear #Travel
+
+## Texto alternativo, 30/12
+1. "Falta 1 dia": a Terra vista do espaço, com rotas de viagem em dourado. O novo portal da WAS abre amanhã, 31.12.2026, às 20h59 em Brasília (23h59 UTC).
+2. O que abre amanhã: 300+ grandes exploradores, 500+ destinos de aventura, 500+ livros, 10.500+ áreas protegidas, 300+ rotas e caminhos, 200+ países e territórios com telefones de emergência e 4 idiomas, com conteúdo próprio.
+
+## Texto alternativo, 31/12
+- "É hoje": globo escurecido com rotas em dourado. O novo portal da WAS abre para o mundo às 20h59 em Brasília (23h59 UTC).
+- "Está no ar", 1: globo com rotas em dourado. O novo portal da WAS abriu para o mundo, em www.worldadventuresociety.org.
+- "Está no ar", 2: o que há no portal: 300+ grandes exploradores, 500+ destinos de aventura, 500+ livros, 10.500+ áreas protegidas, 300+ rotas e caminhos, 200+ países e territórios com telefones de emergência e 4 idiomas, com conteúdo próprio.
