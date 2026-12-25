@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-24T23:09+00:00",
+ "gerado": "2026-12-25T06:37+00:00",
  "status": {
-  "sd-sci": "ok 47 de 60",
+  "sd-sci": "ok 46 de 60",
   "sd-env": "ok 35 de 60",
   "conv": "ok 7 de 25",
   "mongabay": "ok 27 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 27 de 30",
+  "deeperblue": "ok 26 de 30",
   "divemag": "ok 10 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
@@ -20,6 +20,30 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "c10c022357",
+   "feed": "nasa-news",
+   "fonte": "NASA",
+   "cat": "espaco",
+   "lic": "pd",
+   "titulo": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+   "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
+   "data": "2026-12-25T05:05:00+00:00",
+   "desc": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region […]",
+   "img": ""
+  },
+  {
+   "id": "7908311827",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
+   "link": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
+   "data": "2026-12-25T04:37:44+00:00",
+   "desc": "On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic. Their primary food source, the barren-ground caribou, seemed to be in danger. In the two weeks prior, they had hunted nine caribou […]",
+   "img": ""
+  },
   {
    "id": "e2e21cfde8",
    "feed": "mongabay",
@@ -681,18 +705,6 @@
    "img": ""
   },
   {
-   "id": "672bfcba4e",
-   "feed": "nasa-news",
-   "fonte": "NASA",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
-   "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
-   "data": "2026-12-22T20:29:55+00:00",
-   "desc": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning. This year NASA also announced plans for building humanity’s first Moon Base and launched its next-generation Nancy Grace Roman Space […]",
-   "img": ""
-  },
-  {
    "id": "fce454b5ac",
    "feed": "sd-sci",
    "fonte": "ScienceDaily",
@@ -990,18 +1002,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
    "data": "2026-12-22T03:47:23+00:00",
    "desc": "Scientists have created a living computer that uses rapidly multiplying bacteria to explore countless mathematical possibilities simultaneously, requiring far fewer resources than conventional computers. The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
-   "img": ""
-  },
-  {
-   "id": "14b5009013",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
-   "link": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
-   "data": "2026-12-22T00:11:12+00:00",
-   "desc": "JAKARTA — A team of scientists has described a new frog species on Indonesia’s Sulawesi island that lays its eggs in a jelly-like mass, a method not previously documented among the island’s flying frogs. The frog, Rhacophorus kurniatiae, was described in a paper published in the journal Zootaxa in November — 15 years after its […]",
    "img": ""
   },
   {
@@ -2142,42 +2142,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261213004658.htm",
    "data": "2026-12-14T10:57:00+00:00",
    "desc": "Ancient Australians deliberately hunted a wide variety of animals nearly 50,000 years ago, using sophisticated ecological knowledge to thrive in an unpredictable climate. The discovery overturns a traditional assumption that early humans only diversified their diets when preferred foods became scarce.",
-   "img": ""
-  },
-  {
-   "id": "9dd9c30cf5",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Mexican Governor Confirms Removal of Up to 20 Customs Agents at Los Cabos Airport After Corruption Complaints",
-   "link": "https://www.deeperblue.com/mexican-governor-confirms-removal-of-up-to-20-customs-agents-at-los-cabos-airport-after-corruption-complaints/",
-   "data": "2026-12-14T06:00:00+00:00",
-   "desc": "If you've had diving Mexico's Baja California coast on your bucket list, it looks like the local government has addressed concerns about overtaxing of underwater camera gear.",
-   "img": ""
-  },
-  {
-   "id": "dbca27633f",
-   "feed": "nasa-apod",
-   "fonte": "NASA APOD",
-   "cat": "espaco",
-   "lic": "pd",
-   "titulo": "Wings of the Seagull Nebula",
-   "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-   "data": "2026-12-14T05:05:00+00:00",
-   "desc": "Explanation: This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula . Dubbed Sh2-296 , these wings are thought to be part of a star-forming collision between a wall of existing gas and an expanding shockwave driven by supernovas that occurred only millions of years ago. But the featur",
-   "img": ""
-  },
-  {
-   "id": "b3c539a989",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Diamonds aren’t forever at eight times the speed of sound",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261213035434.htm",
-   "data": "2026-12-14T04:16:38+00:00",
-   "desc": "Scientists blasted a diamond composite with aluminum projectiles traveling roughly 6,500 miles per hour and discovered an astonishing transformation. Within microseconds, portions of the diamond converted into graphite, which helped absorb and dissipate the energy of the impact. This unexpected behavior could inspire a new generation of protective materials capable of withstanding extreme conditions.",
    "img": ""
   },
   {
