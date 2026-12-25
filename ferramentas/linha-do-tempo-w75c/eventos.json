@@ -1,0 +1,1684 @@
+{
+ "v": 1,
+ "feito": "2026-12-24",
+ "eventos": [
+  {
+   "id": "lt-w01",
+   "d": "1821-02-11",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce Auguste Mariette, em Boulogne-sur-Mer, na França. Achou o Serapeum de Saqqara em 1851 e depois criou, no Egito, o Serviço de Antiguidades e o museu de Bulaq.",
+    "Auguste Mariette is born in Boulogne-sur-Mer, France. He found the Serapeum of Saqqara in 1851 and later set up Egypt’s Antiquities Service and the Bulaq museum.",
+    "Nace Auguste Mariette, en Boulogne-sur-Mer, Francia. Halló el Serapeo de Saqqara en 1851 y después creó, en Egipto, el Servicio de Antigüedades y el museo de Bulaq.",
+    "Naissance d’Auguste Mariette, à Boulogne-sur-Mer, en France. Il trouva le Sérapéum de Saqqarah en 1851, puis créa en Égypte le Service des antiquités et le musée de Boulaq."
+   ],
+   "h": [
+    "Nasce Auguste Mariette",
+    "Auguste Mariette is born",
+    "Nace Auguste Mariette",
+    "Naissance d’Auguste Mariette"
+   ],
+   "lx": [
+    "Nasce Auguste Mariette, em Boulogne-sur-Mer, na França. Achou o Serapeum de Saqqara em 1851 e depois criou, no Egito, o Serviço de Antiguidades e o museu de Bulaq.\n\nMariette nasceu numa cidade de porto do norte da França, filho de um funcionário da prefeitura. Perdeu a mãe aos nove anos. No museu local havia um sarcófago egípcio, e foi por ele que o menino se apaixonou.\n\nEra professor quando recebeu para organizar os papéis de um parente, Nestor L’Hôte, desenhista que tinha ido ao Egito com Champollion, o homem que decifrou os hieróglifos. Estudou sozinho a escrita antiga e o copta. Em 1849, conseguiu um posto pequeno no Louvre.",
+    "Auguste Mariette is born in Boulogne-sur-Mer, France. He found the Serapeum of Saqqara in 1851 and later set up Egypt’s Antiquities Service and the Bulaq museum.\n\nMariette was born in a port town in northern France, the son of a town hall clerk. He lost his mother when he was nine. The local museum had an Egyptian sarcophagus, and the boy fell in love with it.\n\nHe was a teacher when he was given the papers of a relative to sort: Nestor L’Hôte, a draughtsman who had been to Egypt with Champollion, the man who deciphered hieroglyphs. He taught himself the ancient script and Coptic. In 1849 he got a minor post at the Louvre.",
+    "Nace Auguste Mariette, en Boulogne-sur-Mer, Francia. Halló el Serapeo de Saqqara en 1851 y después creó, en Egipto, el Servicio de Antigüedades y el museo de Bulaq.\n\nMariette nació en una ciudad portuaria del norte de Francia, hijo de un empleado del ayuntamiento. Perdió a su madre a los nueve años. En el museo local había un sarcófago egipcio, y de él se enamoró el niño.\n\nEra profesor cuando recibió para ordenar los papeles de un pariente, Nestor L’Hôte, dibujante que había ido a Egipto con Champollion, el hombre que descifró los jeroglíficos. Estudió solo la escritura antigua y el copto. En 1849 logró un puesto pequeño en el Louvre.",
+    "Naissance d’Auguste Mariette, à Boulogne-sur-Mer, en France. Il trouva le Sérapéum de Saqqarah en 1851, puis créa en Égypte le Service des antiquités et le musée de Boulaq.\n\nMariette naquit dans une ville portuaire du nord de la France, fils d’un employé de mairie. Il perdit sa mère à neuf ans. Le musée local avait un sarcophage égyptien, et l’enfant s’en éprit.\n\nIl était professeur quand on lui confia le classement des papiers d’un parent, Nestor L’Hôte, dessinateur parti en Égypte avec Champollion, l’homme qui déchiffra les hiéroglyphes. Il apprit seul l’écriture ancienne et le copte. En 1849, il obtint un petit poste au Louvre."
+   ],
+   "l": [
+    {
+     "u": "/explorers/auguste-mariette",
+     "n": [
+      "Auguste Mariette",
+      "Auguste Mariette",
+      "Auguste Mariette",
+      "Auguste Mariette"
+     ]
+    }
+   ],
+   "img": "Auguste Mariette photography.jpg",
+   "a": "Nadar",
+   "c": "Public domain",
+   "alt": [
+    "Retrato antigo de Auguste Mariette, fotografado por Nadar",
+    "Old portrait of Auguste Mariette, photographed by Nadar",
+    "Retrato antiguo de Auguste Mariette, fotografiado por Nadar",
+    "Portrait ancien d’Auguste Mariette, photographié par Nadar"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w02",
+   "d": "1858-06-01",
+   "k": "marco",
+   "th": "terras",
+   "imp": 3,
+   "x": [
+    "O francês Auguste Mariette assume o novo Serviço de Antiguidades do Egito, nomeado pelo governante Said Paxá.",
+    "Frenchman Auguste Mariette takes charge of Egypt’s new Antiquities Service, appointed by the ruler Said Pasha.",
+    "El francés Auguste Mariette asume el nuevo Servicio de Antigüedades de Egipto, nombrado por el gobernante Said Pachá.",
+    "Le Français Auguste Mariette prend la tête du nouveau Service des antiquités de l’Égypte, nommé par le souverain Saïd Pacha."
+   ],
+   "h": [
+    "O Egito ganha um Serviço de Antiguidades",
+    "Egypt gets an Antiquities Service",
+    "Egipto crea un Servicio de Antigüedades",
+    "L’Égypte se dote d’un Service des antiquités"
+   ],
+   "lx": [
+    "O francês Auguste Mariette assume o novo Serviço de Antiguidades do Egito, nomeado pelo governante Said Paxá.\n\nEm 1º de junho de 1858, com o apoio de Ferdinand de Lesseps, o homem do canal de Suez, o governante Said Paxá pôs Mariette à frente do novo Serviço de Antiguidades. A ideia de proteger os monumentos já era egípcia: em 1835, um decreto de Mohamed Ali previa um museu no Cairo e proibia a saída de antiguidades do país.\n\nEle abriu frentes em Gizé, Saqqara, Abidos, Edfu e Tebas, atual Luxor. Em fevereiro de 1859, trabalhadores egípcios acharam em Tebas o caixão da rainha Ahhotep, cheio de joias. O governador da província ficou com o tesouro, e Mariette foi atrás do barco para recuperá-lo.\n\nAs descobertas de Mariette saíram das mãos de milhares de egípcios. A partir de 1858, ele podia convocar gente pela corveia, o trabalho forçado cobrado dos camponeses, até cerca de 7 mil homens. Só em Saqqara foram 330. Wilkinson conta que os capatazes não tinham piedade. Nas fontes que abrimos, os nomes desses homens não aparecem.",
+    "Frenchman Auguste Mariette takes charge of Egypt’s new Antiquities Service, appointed by the ruler Said Pasha.\n\nOn 1 June 1858, with the backing of Ferdinand de Lesseps, the man of the Suez Canal, the ruler Said Pasha put Mariette in charge of the new Antiquities Service. The idea of protecting the monuments was already Egyptian: in 1835 a decree by Mohamed Ali called for a museum in Cairo and banned antiquities from leaving the country.\n\nHe opened digs at Giza, Saqqara, Abydos, Edfu and Thebes, today’s Luxor. In February 1859 Egyptian workmen at Thebes found the coffin of Queen Ahhotep, full of jewels. The provincial governor kept the treasure, and Mariette went after the boat to get it back.\n\nMariette’s discoveries came out of the hands of thousands of Egyptians. From 1858 he could call up people through the corvée, forced labour levied on peasants, up to about 7,000 men. At Saqqara alone there were 330. Wilkinson says the foremen showed no pity. In the sources we opened, the names of these men do not appear.",
+    "El francés Auguste Mariette asume el nuevo Servicio de Antigüedades de Egipto, nombrado por el gobernante Said Pachá.\n\nEl 1 de junio de 1858, con el apoyo de Ferdinand de Lesseps, el hombre del canal de Suez, el gobernante Said Pachá puso a Mariette al frente del nuevo Servicio de Antigüedades. La idea de proteger los monumentos ya era egipcia: en 1835, un decreto de Mohamed Alí preveía un museo en El Cairo y prohibía la salida de antigüedades del país.\n\nAbrió frentes en Guiza, Saqqara, Abidos, Edfu y Tebas, la actual Lúxor. En febrero de 1859, trabajadores egipcios hallaron en Tebas el ataúd de la reina Ahhotep, lleno de joyas. El gobernador de la provincia se quedó con el tesoro, y Mariette fue tras el barco para recuperarlo.\n\nLos descubrimientos de Mariette salieron de las manos de miles de egipcios. Desde 1858 podía convocar gente por la corvea, el trabajo forzado exigido a los campesinos, hasta unos 7.000 hombres. Solo en Saqqara fueron 330. Wilkinson cuenta que los capataces no tenían piedad. En las fuentes que abrimos, los nombres de esos hombres no aparecen.",
+    "Le Français Auguste Mariette prend la tête du nouveau Service des antiquités de l’Égypte, nommé par le souverain Saïd Pacha.\n\nLe 1er juin 1858, avec l’appui de Ferdinand de Lesseps, l’homme du canal de Suez, le souverain Saïd Pacha mit Mariette à la tête du nouveau Service des antiquités. L’idée de protéger les monuments était déjà égyptienne : en 1835, un décret de Mohamed Ali prévoyait un musée au Caire et interdisait la sortie des antiquités du pays.\n\nIl ouvrit des chantiers à Gizeh, Saqqarah, Abydos, Edfou et Thèbes, l’actuelle Louxor. En février 1859, des ouvriers égyptiens trouvèrent à Thèbes le cercueil de la reine Ahhotep, plein de bijoux. Le gouverneur de la province garda le trésor, et Mariette partit à la poursuite du bateau pour le reprendre.\n\nLes découvertes de Mariette sont sorties des mains de milliers d’Égyptiens. À partir de 1858, il pouvait lever des hommes par la corvée, le travail forcé imposé aux paysans, jusqu’à 7 000 environ. Rien qu’à Saqqarah, ils étaient 330. Wilkinson raconte que les contremaîtres étaient sans pitié. Dans les sources que nous avons ouvertes, les noms de ces hommes n’apparaissent pas."
+   ],
+   "l": [
+    {
+     "u": "/explorers/auguste-mariette",
+     "n": [
+      "Auguste Mariette",
+      "Auguste Mariette",
+      "Auguste Mariette",
+      "Auguste Mariette"
+     ]
+    }
+   ],
+   "img": "By ovedc - Serapeum of Saqqara - 04.jpg",
+   "a": "Ovedc",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Sarcófago de pedra de um touro Ápis no Serapeum de Saqqara",
+    "Stone sarcophagus of an Apis bull in the Serapeum of Saqqara",
+    "Sarcófago de piedra de un toro Apis en el Serapeo de Saqqara",
+    "Sarcophage de pierre d’un taureau Apis au Sérapéum de Saqqarah"
+   ],
+   "lug": [
+    31.23,
+    30.06,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-w03",
+   "d": "1881-01-18",
+   "k": "morte",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Morre Auguste Mariette, no Cairo. O arqueólogo francês criou o museu que deu origem ao atual Museu Egípcio, mas usou trabalho forçado e fechou portas a egiptólogos egípcios.",
+    "Auguste Mariette dies in Cairo. The French archaeologist founded the museum that grew into today’s Egyptian Museum, but he used forced labour and shut doors to Egyptian Egyptologists.",
+    "Muere Auguste Mariette, en El Cairo. El arqueólogo francés creó el museo que dio origen al actual Museo Egipcio, pero usó trabajo forzado y cerró puertas a egiptólogos egipcios.",
+    "Mort d’Auguste Mariette, au Caire. L’archéologue français créa le musée d’où vient l’actuel Musée égyptien, mais il usa du travail forcé et ferma des portes aux égyptologues égyptiens."
+   ],
+   "h": [
+    "Morre Auguste Mariette",
+    "Auguste Mariette dies",
+    "Muere Auguste Mariette",
+    "Mort d’Auguste Mariette"
+   ],
+   "lx": [
+    "Morre Auguste Mariette, no Cairo. O arqueólogo francês criou o museu que deu origem ao atual Museu Egípcio, mas usou trabalho forçado e fechou portas a egiptólogos egípcios.\n\nO museu de Bulaq, bairro do Cairo à beira do Nilo, abriu em outubro de 1863. É a origem do atual Museu Egípcio. Em 1867, as joias de Ahhotep foram expostas em Paris, e a imperatriz francesa Eugênia pediu para ficar com elas. Há relatos de que ela queria a coleção inteira. O governante Ismail deixou a resposta com Mariette, e ele disse não ao próprio país.\n\nEm 1878, uma cheia do Nilo entrou no museu e estragou peças, notas e desenhos. Um mês antes de morrer, ele ainda escreveu que nenhuma antiguidade egípcia devia ser dada a potência estrangeira.\n\nEm 1869, o egípcio Ali Mubarak e o alemão Heinrich Brugsch abriram no Cairo uma escola para formar egiptólogos egípcios. Brugsch escreveu que Mariette temia perder o lugar e proibiu os alunos de copiar inscrições no museu. A escola fechou por volta de 1874. Um dos alunos, Ahmed Kamal, só entrou no museu em 1881, ano da morte de Mariette. Virou um dos primeiros egiptólogos do Egito moderno.",
+    "Auguste Mariette dies in Cairo. The French archaeologist founded the museum that grew into today’s Egyptian Museum, but he used forced labour and shut doors to Egyptian Egyptologists.\n\nThe museum at Bulaq, a Cairo district on the Nile, opened in October 1863. It is the origin of today’s Egyptian Museum. In 1867 Ahhotep’s jewels went on show in Paris, and the French empress Eugénie asked to keep them. Some accounts say she wanted the whole collection. The ruler Ismail left the answer to Mariette, and he said no to his own country.\n\nIn 1878 a Nile flood entered the museum and ruined pieces, notes and drawings. A month before he died, he was still writing that no Egyptian antiquity should be given to a foreign power.\n\nIn 1869 the Egyptian Ali Mubarak and the German Heinrich Brugsch opened a school in Cairo to train Egyptian Egyptologists. Brugsch wrote that Mariette feared losing his post and banned the students from copying inscriptions in the museum. The school closed around 1874. One of the students, Ahmed Kamal, only joined the museum in 1881, the year Mariette died. He became one of the first Egyptologists of modern Egypt.",
+    "Muere Auguste Mariette, en El Cairo. El arqueólogo francés creó el museo que dio origen al actual Museo Egipcio, pero usó trabajo forzado y cerró puertas a egiptólogos egipcios.\n\nEl museo de Bulaq, barrio de El Cairo a orillas del Nilo, abrió en octubre de 1863. Es el origen del actual Museo Egipcio. En 1867, las joyas de Ahhotep se expusieron en París, y la emperatriz francesa Eugenia pidió quedarse con ellas. Hay relatos según los cuales quería la colección entera. El gobernante Ismail dejó la respuesta a Mariette, y él le dijo que no a su propio país.\n\nEn 1878, una crecida del Nilo entró en el museo y dañó piezas, notas y dibujos. Un mes antes de morir, aún escribió que ninguna antigüedad egipcia debía darse a una potencia extranjera.\n\nEn 1869, el egipcio Ali Mubarak y el alemán Heinrich Brugsch abrieron en El Cairo una escuela para formar egiptólogos egipcios. Brugsch escribió que Mariette temía perder su puesto y prohibió a los alumnos copiar inscripciones en el museo. La escuela cerró hacia 1874. Uno de los alumnos, Ahmed Kamal, no entró en el museo hasta 1881, año de la muerte de Mariette. Fue uno de los primeros egiptólogos del Egipto moderno.",
+    "Mort d’Auguste Mariette, au Caire. L’archéologue français créa le musée d’où vient l’actuel Musée égyptien, mais il usa du travail forcé et ferma des portes aux égyptologues égyptiens.\n\nLe musée de Boulaq, quartier du Caire au bord du Nil, ouvrit en octobre 1863. C’est l’origine de l’actuel Musée égyptien. En 1867, les bijoux d’Ahhotep furent exposés à Paris, et l’impératrice française Eugénie demanda à les garder. Selon certains récits, elle voulait toute la collection. Le souverain Ismaïl laissa la réponse à Mariette, qui dit non à son propre pays.\n\nEn 1878, une crue du Nil entra dans le musée et abîma pièces, notes et dessins. Un mois avant sa mort, il écrivait encore qu’aucune antiquité égyptienne ne devait être donnée à une puissance étrangère.\n\nEn 1869, l’Égyptien Ali Moubarak et l’Allemand Heinrich Brugsch ouvrirent au Caire une école pour former des égyptologues égyptiens. Brugsch écrivit que Mariette craignait de perdre sa place et interdit aux élèves de copier des inscriptions au musée. L’école ferma vers 1874. L’un des élèves, Ahmed Kamal, n’entra au musée qu’en 1881, l’année de la mort de Mariette. Il devint l’un des premiers égyptologues de l’Égypte moderne."
+   ],
+   "l": [
+    {
+     "u": "/explorers/auguste-mariette",
+     "n": [
+      "Auguste Mariette",
+      "Auguste Mariette",
+      "Auguste Mariette",
+      "Auguste Mariette"
+     ]
+    }
+   ],
+   "img": "Auguste Mariette photography.jpg",
+   "a": "Nadar",
+   "c": "Public domain",
+   "alt": [
+    "Retrato antigo de Auguste Mariette, fotografado por Nadar",
+    "Old portrait of Auguste Mariette, photographed by Nadar",
+    "Retrato antiguo de Auguste Mariette, fotografiado por Nadar",
+    "Portrait ancien d’Auguste Mariette, photographié par Nadar"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w04",
+   "d": "1954-06-26",
+   "k": "descob",
+   "th": "terras",
+   "imp": 3,
+   "x": [
+    "O egípcio Zakaria Goneim abre em Saqqara o sarcófago lacrado da pirâmide do faraó Sekhemkhet. Não havia ninguém lá dentro.",
+    "Egyptian archaeologist Zakaria Goneim opens the sealed sarcophagus in the pyramid of the pharaoh Sekhemkhet, at Saqqara. There was no one inside.",
+    "El egipcio Zakaria Goneim abre en Saqqara el sarcófago sellado de la pirámide del faraón Sejemjet. No había nadie dentro.",
+    "L’Égyptien Zakaria Goneim ouvre à Saqqarah le sarcophage scellé de la pyramide du pharaon Sekhemkhet. Il n’y avait personne à l’intérieur."
+   ],
+   "h": [
+    "O sarcófago vazio de Sekhemkhet",
+    "The empty sarcophagus of Sekhemkhet",
+    "El sarcófago vacío de Sejemjet",
+    "Le sarcophage vide de Sekhemkhet"
+   ],
+   "lx": [
+    "O egípcio Zakaria Goneim abre em Saqqara o sarcófago lacrado da pirâmide do faraó Sekhemkhet. Não havia ninguém lá dentro.\n\nPerto da pirâmide de Djoser havia no deserto um retângulo estranho. Goneim cavou ali. Achou um muro enorme e, atrás dele, a base de uma pirâmide de degraus que nunca passou de uns 8 metros. O plano, calcula-se, era chegar a 70.\n\nNo corredor subterrâneo apareceram centenas de vasos de pedra, 21 pulseiras de ouro, uma caixinha de ouro em forma de concha e selos com o nome de um faraó quase esquecido: Sekhemkhet, sucessor de Djoser. No muro lia-se o nome de Imhotep, talvez o mesmo arquiteto da pirâmide de Djoser.\n\nQuando se abriu e não havia nada, um jornal escreveu que tinham cavado três anos para isso. Para a ciência, porém, o achado era enorme: um faraó, uma pirâmide e um jeito de construir que ninguém conhecia. Gamal Abdel Nasser, então primeiro-ministro, visitou o local e elogiou o trabalho.\n\nOnde estava o rei? Alguns pensam em roubo antigo, outros num enterro simbólico, outros numa tumba em outro lugar. Em 1963, o francês Jean-Philippe Lauer achou no lado sul o túmulo de uma criança de uns dois anos. Não era Sekhemkhet. A múmia dele nunca apareceu.",
+    "Egyptian archaeologist Zakaria Goneim opens the sealed sarcophagus in the pyramid of the pharaoh Sekhemkhet, at Saqqara. There was no one inside.\n\nNear the pyramid of Djoser there was an odd rectangle in the desert. Goneim dug there. He found a huge wall and, behind it, the base of a step pyramid that never rose above some 8 metres. The plan, it is estimated, was to reach 70.\n\nIn the underground passage came hundreds of stone vessels, 21 gold bracelets, a small gold box shaped like a shell and seals with the name of an almost forgotten pharaoh: Sekhemkhet, Djoser’s successor. On the wall could be read the name of Imhotep, perhaps the same man who designed Djoser’s pyramid.\n\nWhen it was opened and held nothing, a newspaper wrote that they had dug three years for that. For science, though, the find was huge: a pharaoh, a pyramid and a way of building no one knew. Gamal Abdel Nasser, then prime minister, visited the site and praised the work.\n\nWhere was the king? Some think of ancient robbery, others of a symbolic burial, others of a tomb elsewhere. In 1963 the Frenchman Jean-Philippe Lauer found on the south side the grave of a child of about two. It was not Sekhemkhet. His mummy has never appeared.",
+    "El egipcio Zakaria Goneim abre en Saqqara el sarcófago sellado de la pirámide del faraón Sejemjet. No había nadie dentro.\n\nCerca de la pirámide de Zoser había en el desierto un rectángulo extraño. Goneim cavó allí. Halló un muro enorme y, detrás, la base de una pirámide escalonada que nunca pasó de unos 8 metros. El plan, se calcula, era llegar a 70.\n\nEn el corredor subterráneo aparecieron cientos de vasos de piedra, 21 pulseras de oro, una cajita de oro en forma de concha y sellos con el nombre de un faraón casi olvidado: Sejemjet, sucesor de Zoser. En el muro se leía el nombre de Imhotep, quizá el mismo arquitecto de la pirámide de Zoser.\n\nCuando se abrió y no había nada, un diario escribió que habían cavado tres años para eso. Para la ciencia, sin embargo, el hallazgo era enorme: un faraón, una pirámide y una forma de construir que nadie conocía. Gamal Abdel Nasser, entonces primer ministro, visitó el lugar y elogió el trabajo.\n\n¿Dónde estaba el rey? Unos piensan en un robo antiguo, otros en un entierro simbólico, otros en una tumba en otro lugar. En 1963, el francés Jean-Philippe Lauer halló en el lado sur la tumba de un niño de unos dos años. No era Sejemjet. Su momia nunca apareció.",
+    "L’Égyptien Zakaria Goneim ouvre à Saqqarah le sarcophage scellé de la pyramide du pharaon Sekhemkhet. Il n’y avait personne à l’intérieur.\n\nPrès de la pyramide de Djéser, il y avait dans le désert un étrange rectangle. Goneim y creusa. Il trouva un mur énorme et, derrière, la base d’une pyramide à degrés qui ne dépassa jamais 8 mètres environ. Le projet, estime-t-on, visait 70 mètres.\n\nDans le couloir souterrain apparurent des centaines de vases de pierre, 21 bracelets en or, une petite boîte en or en forme de coquillage et des sceaux au nom d’un pharaon presque oublié : Sekhemkhet, successeur de Djéser. Sur le mur se lisait le nom d’Imhotep, peut-être l’architecte de la pyramide de Djéser.\n\nQuand on l’ouvrit et qu’il n’y avait rien, un journal écrivit qu’ils avaient creusé trois ans pour cela. Pour la science, pourtant, la découverte était immense : un pharaon, une pyramide et une façon de bâtir que personne ne connaissait. Gamal Abdel Nasser, alors Premier ministre, visita le site et salua le travail.\n\nOù était le roi ? Certains pensent à un vol ancien, d’autres à un enterrement symbolique, d’autres à une tombe ailleurs. En 1963, le Français Jean-Philippe Lauer trouva du côté sud la tombe d’un enfant d’environ deux ans. Ce n’était pas Sekhemkhet. Sa momie n’est jamais apparue."
+   ],
+   "l": [
+    {
+     "u": "/explorers/zakaria-goneim",
+     "n": [
+      "Zakaria Goneim",
+      "Zakaria Goneim",
+      "Zakaria Goneim",
+      "Zakaria Goneim"
+     ]
+    }
+   ],
+   "img": "62 Meter hoch ist die Stufenpyramide in Sakkara. 05.jpg",
+   "a": "Holger Uwe Schmitt",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Pirâmide de degraus sob céu azul, com colunas e blocos de pedra clara em primeiro plano, em Saqqara",
+    "Step pyramid under a blue sky, with columns and pale stone blocks in the foreground, at Saqqara",
+    "Pirámide escalonada bajo un cielo azul, con columnas y bloques de piedra clara en primer plano, en Saqqara",
+    "Pyramide à degrés sous un ciel bleu, avec des colonnes et des blocs de pierre claire au premier plan, à Saqqara"
+   ],
+   "lug": [
+    31.213,
+    29.866,
+    "e"
+   ]
+  },
+  {
+   "id": "lt-w05",
+   "d": "1934-10-24",
+   "k": "nasc",
+   "th": "polos",
+   "imp": 1,
+   "x": [
+    "Nasce Wally Herbert, em York, na Inglaterra. Atravessou o oceano Ártico a pé e com cães, do Alasca a Svalbard, em 1968 e 1969.",
+    "Wally Herbert is born in York, England. He crossed the Arctic Ocean on foot and with dogs, from Alaska to Svalbard, in 1968 and 1969.",
+    "Nace Wally Herbert, en York, Inglaterra. Cruzó el océano Ártico a pie y con perros, de Alaska a Svalbard, en 1968 y 1969.",
+    "Naissance de Wally Herbert, à York, en Angleterre. Il traversa l’océan Arctique à pied et avec des chiens, de l’Alaska au Svalbard, en 1968 et 1969."
+   ],
+   "h": [
+    "Nasce Wally Herbert",
+    "Wally Herbert is born",
+    "Nace Wally Herbert",
+    "Naissance de Wally Herbert"
+   ],
+   "lx": [
+    "Nasce Wally Herbert, em York, na Inglaterra. Atravessou o oceano Ártico a pé e com cães, do Alasca a Svalbard, em 1968 e 1969.\n\nFilho de militar, passou a infância entre o Egito e a África do Sul. Aos 17 anos entrou para os engenheiros do Exército britânico e aprendeu a fazer mapas.\n\nEm 1955 foi para a Antártica como topógrafo. Ficou dois anos e meio em Hope Bay, mapeando a península com cães. Na volta, saiu de Montevidéu e atravessou as Américas de carona. No começo dos anos 1960 mapeou, com uma equipe da Nova Zelândia, grandes trechos das montanhas perto do planalto polar. A serra Herbert leva o nome dele.",
+    "Wally Herbert is born in York, England. He crossed the Arctic Ocean on foot and with dogs, from Alaska to Svalbard, in 1968 and 1969.\n\nA soldier’s son, he spent his childhood between Egypt and South Africa. At 17 he joined the British Army’s engineers and learned to make maps.\n\nIn 1955 he went to Antarctica as a surveyor. He spent two and a half years at Hope Bay, mapping the peninsula with dogs. On the way home he hitch-hiked north through the Americas from Montevideo. In the early 1960s, with a New Zealand team, he mapped large stretches of the mountains near the polar plateau. The Herbert Range is named after him.",
+    "Nace Wally Herbert, en York, Inglaterra. Cruzó el océano Ártico a pie y con perros, de Alaska a Svalbard, en 1968 y 1969.\n\nHijo de militar, pasó la infancia entre Egipto y Sudáfrica. A los 17 años entró en los ingenieros del Ejército británico y aprendió a hacer mapas.\n\nEn 1955 fue a la Antártida como topógrafo. Estuvo dos años y medio en Bahía Esperanza, cartografiando la península con perros. Al volver, salió de Montevideo y cruzó las Américas en autostop. A comienzos de los años sesenta cartografió, con un equipo de Nueva Zelanda, grandes tramos de las montañas cercanas a la meseta polar. La sierra Herbert lleva su nombre.",
+    "Naissance de Wally Herbert, à York, en Angleterre. Il traversa l’océan Arctique à pied et avec des chiens, de l’Alaska au Svalbard, en 1968 et 1969.\n\nFils de militaire, il passa son enfance entre l’Égypte et l’Afrique du Sud. À 17 ans, il entra dans le génie de l’armée britannique et apprit à dresser des cartes.\n\nEn 1955, il partit en Antarctique comme topographe. Il passa deux ans et demi à Hope Bay, à cartographier la péninsule avec des chiens. Au retour, il traversa les Amériques en auto-stop depuis Montevideo. Au début des années 1960, avec une équipe néo-zélandaise, il cartographia de vastes portions des montagnes proches du plateau polaire. La chaîne Herbert porte son nom."
+   ],
+   "l": [
+    {
+     "u": "/explorers/wally-herbert",
+     "n": [
+      "Wally Herbert",
+      "Wally Herbert",
+      "Wally Herbert",
+      "Wally Herbert"
+     ]
+    }
+   ],
+   "img": "Sea ice terrain.jpg",
+   "a": "Harley D. Nygren (NOAA)",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga do gelo do mar de Beaufort no inverno, visto do norte do Alasca",
+    "Old photograph of the Beaufort Sea ice in winter, off northern Alaska",
+    "Foto antigua del hielo del mar de Beaufort en invierno, al norte de Alaska",
+    "Photo ancienne de la glace de la mer de Beaufort en hiver, au nord de l’Alaska"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w06",
+   "d": "1968-02-21",
+   "k": "exped",
+   "th": "polos",
+   "imp": 3,
+   "x": [
+    "Wally Herbert e três companheiros partem de Point Barrow, no Alasca, com trenós puxados por cães, para atravessar o oceano Ártico inteiro.",
+    "Wally Herbert and three companions leave Point Barrow, Alaska, with dog sledges, to cross the whole Arctic Ocean.",
+    "Wally Herbert y tres compañeros salen de Point Barrow, en Alaska, con trineos tirados por perros, para cruzar todo el océano Ártico.",
+    "Wally Herbert et trois compagnons quittent Point Barrow, en Alaska, avec des traîneaux à chiens, pour traverser tout l’océan Arctique."
+   ],
+   "h": [
+    "A travessia do oceano Ártico começa",
+    "The crossing of the Arctic Ocean begins",
+    "Empieza la travesía del océano Ártico",
+    "Début de la traversée de l’océan Arctique"
+   ],
+   "lx": [
+    "Wally Herbert e três companheiros partem de Point Barrow, no Alasca, com trenós puxados por cães, para atravessar o oceano Ártico inteiro.\n\nEm 21 de fevereiro de 1968 saiu de Point Barrow com Allan Gill, o glaciologista Fritz Koerner e o médico Ken Hedges. Os cães eram groenlandeses, comprados de caçadores do distrito de Thule. Aviões do Canadá soltavam comida de tempos em tempos.\n\nO gelo deriva. Às vezes andavam um dia inteiro e o mar os levava para trás. Pararam no verão e de novo no inverno, com meses sem sol. Chegaram ao Polo Norte no começo de abril de 1969.",
+    "Wally Herbert and three companions leave Point Barrow, Alaska, with dog sledges, to cross the whole Arctic Ocean.\n\nOn 21 February 1968 he left Point Barrow with Allan Gill, the glaciologist Fritz Koerner and the doctor Ken Hedges. The dogs were Greenlandic, bought from hunters in the Thule district. Canadian aircraft dropped food from time to time.\n\nThe ice drifts. Sometimes they walked all day and the sea carried them back. They stopped in summer and again in winter, with months without sun. They reached the North Pole in early April 1969.",
+    "Wally Herbert y tres compañeros salen de Point Barrow, en Alaska, con trineos tirados por perros, para cruzar todo el océano Ártico.\n\nEl 21 de febrero de 1968 salió de Point Barrow con Allan Gill, el glaciólogo Fritz Koerner y el médico Ken Hedges. Los perros eran groenlandeses, comprados a cazadores del distrito de Thule. Aviones de Canadá lanzaban comida de tanto en tanto.\n\nEl hielo deriva. A veces caminaban un día entero y el mar los llevaba hacia atrás. Pararon en verano y otra vez en invierno, con meses sin sol. Llegaron al Polo Norte a comienzos de abril de 1969.",
+    "Wally Herbert et trois compagnons quittent Point Barrow, en Alaska, avec des traîneaux à chiens, pour traverser tout l’océan Arctique.\n\nLe 21 février 1968, il quitta Point Barrow avec Allan Gill, le glaciologue Fritz Koerner et le médecin Ken Hedges. Les chiens étaient groenlandais, achetés à des chasseurs du district de Thulé. Des avions canadiens larguaient des vivres de temps à autre.\n\nLa glace dérive. Parfois, ils marchaient un jour entier et la mer les ramenait en arrière. Ils s’arrêtèrent l’été, puis l’hiver, avec des mois sans soleil. Ils atteignirent le pôle Nord début avril 1969."
+   ],
+   "l": [
+    {
+     "u": "/explorers/wally-herbert",
+     "n": [
+      "Wally Herbert",
+      "Wally Herbert",
+      "Wally Herbert",
+      "Wally Herbert"
+     ]
+    }
+   ],
+   "img": "Sea ice terrain.jpg",
+   "a": "Harley D. Nygren (NOAA)",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga do gelo do mar de Beaufort no inverno, visto do norte do Alasca",
+    "Old photograph of the Beaufort Sea ice in winter, off northern Alaska",
+    "Foto antigua del hielo del mar de Beaufort en invierno, al norte de Alaska",
+    "Photo ancienne de la glace de la mer de Beaufort en hiver, au nord de l’Alaska"
+   ],
+   "lug": [
+    -156.5,
+    71.35,
+    "e"
+   ]
+  },
+  {
+   "id": "lt-w07",
+   "d": "2007-06-12",
+   "k": "morte",
+   "th": "polos",
+   "imp": 1,
+   "x": [
+    "Morre Wally Herbert, na Escócia. O britânico passou 16 meses sobre o gelo em movimento para cruzar o oceano Ártico, com um inverno inteiro no escuro.",
+    "Wally Herbert dies in Scotland. The Briton spent 16 months on moving ice to cross the Arctic Ocean, with a whole winter in the dark.",
+    "Muere Wally Herbert, en Escocia. El británico pasó 16 meses sobre el hielo en movimiento para cruzar el océano Ártico, con un invierno entero a oscuras.",
+    "Mort de Wally Herbert, en Écosse. Le Britannique passa 16 mois sur la glace en mouvement pour traverser l’océan Arctique, avec un hiver entier dans le noir."
+   ],
+   "h": [
+    "Morre Wally Herbert",
+    "Wally Herbert dies",
+    "Muere Wally Herbert",
+    "Mort de Wally Herbert"
+   ],
+   "lx": [
+    "Morre Wally Herbert, na Escócia. O britânico passou 16 meses sobre o gelo em movimento para cruzar o oceano Ártico, com um inverno inteiro no escuro.\n\nEm 21 de fevereiro de 1968 saiu de Point Barrow com Allan Gill, o glaciologista Fritz Koerner e o médico Ken Hedges. Os cães eram groenlandeses, comprados de caçadores do distrito de Thule. Aviões do Canadá soltavam comida de tempos em tempos.\n\nO gelo deriva. Às vezes andavam um dia inteiro e o mar os levava para trás. Pararam no verão e de novo no inverno, com meses sem sol. Chegaram ao Polo Norte no começo de abril de 1969.",
+    "Wally Herbert dies in Scotland. The Briton spent 16 months on moving ice to cross the Arctic Ocean, with a whole winter in the dark.\n\nOn 21 February 1968 he left Point Barrow with Allan Gill, the glaciologist Fritz Koerner and the doctor Ken Hedges. The dogs were Greenlandic, bought from hunters in the Thule district. Canadian aircraft dropped food from time to time.\n\nThe ice drifts. Sometimes they walked all day and the sea carried them back. They stopped in summer and again in winter, with months without sun. They reached the North Pole in early April 1969.",
+    "Muere Wally Herbert, en Escocia. El británico pasó 16 meses sobre el hielo en movimiento para cruzar el océano Ártico, con un invierno entero a oscuras.\n\nEl 21 de febrero de 1968 salió de Point Barrow con Allan Gill, el glaciólogo Fritz Koerner y el médico Ken Hedges. Los perros eran groenlandeses, comprados a cazadores del distrito de Thule. Aviones de Canadá lanzaban comida de tanto en tanto.\n\nEl hielo deriva. A veces caminaban un día entero y el mar los llevaba hacia atrás. Pararon en verano y otra vez en invierno, con meses sin sol. Llegaron al Polo Norte a comienzos de abril de 1969.",
+    "Mort de Wally Herbert, en Écosse. Le Britannique passa 16 mois sur la glace en mouvement pour traverser l’océan Arctique, avec un hiver entier dans le noir.\n\nLe 21 février 1968, il quitta Point Barrow avec Allan Gill, le glaciologue Fritz Koerner et le médecin Ken Hedges. Les chiens étaient groenlandais, achetés à des chasseurs du district de Thulé. Des avions canadiens larguaient des vivres de temps à autre.\n\nLa glace dérive. Parfois, ils marchaient un jour entier et la mer les ramenait en arrière. Ils s’arrêtèrent l’été, puis l’hiver, avec des mois sans soleil. Ils atteignirent le pôle Nord début avril 1969."
+   ],
+   "l": [
+    {
+     "u": "/explorers/wally-herbert",
+     "n": [
+      "Wally Herbert",
+      "Wally Herbert",
+      "Wally Herbert",
+      "Wally Herbert"
+     ]
+    }
+   ],
+   "img": "North Pole, Arctic Ocean, sea ice 04.jpg",
+   "a": "Lorenz King (Matti&Keti)",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Campo de gelo do mar com cristas de blocos levantados pela pressão, perto do Polo Norte",
+    "Field of sea ice with ridges of blocks raised by pressure, near the North Pole",
+    "Campo de hielo marino con crestas de bloques levantados por la presión, cerca del Polo Norte",
+    "Champ de glace de mer avec des crêtes de blocs soulevés par la pression, près du pôle Nord"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w08",
+   "d": "1499-08-24",
+   "k": "exped",
+   "th": "oceanos",
+   "imp": 3,
+   "x": [
+    "O capitão espanhol Alonso de Hojeda chega à entrada do lago de Maracaibo, na atual Venezuela, com Américo Vespúcio na viagem. Na volta, a expedição levou à força mais de 200 pessoas.",
+    "Spanish captain Alonso de Hojeda reaches the mouth of Lake Maracaibo, in today’s Venezuela, on a voyage with Amerigo Vespucci. On the way back the expedition took more than 200 people by force.",
+    "El capitán español Alonso de Hojeda llega a la entrada del lago de Maracaibo, en la actual Venezuela, en un viaje con Américo Vespucio. A la vuelta, la expedición se llevó por la fuerza a más de 200 personas.",
+    "Le capitaine espagnol Alonso de Hojeda atteint l’entrée du lac de Maracaibo, dans l’actuel Venezuela, lors d’un voyage avec Amerigo Vespucci. Au retour, l’expédition emmena de force plus de 200 personnes."
+   ],
+   "h": [
+    "Hojeda chega ao lago de Maracaibo",
+    "Hojeda reaches Lake Maracaibo",
+    "Hojeda llega al lago de Maracaibo",
+    "Hojeda atteint le lac de Maracaibo"
+   ],
+   "lx": [
+    "O capitão espanhol Alonso de Hojeda chega à entrada do lago de Maracaibo, na atual Venezuela, com Américo Vespúcio na viagem. Na volta, a expedição levou à força mais de 200 pessoas.\n\nEm maio de 1499 partiu da região de Cádis com Américo Vespúcio e o cartógrafo Juan de la Cosa. Seguiu a costa para oeste, do golfo de Paria ao cabo de la Vela. Passou por Curaçao, que chamaram de ilha dos Gigantes, e em 24 de agosto chegou à entrada do lago de Maracaibo.\n\nAs casas sobre estacas teriam lembrado Veneza, e daí viria “Venezuela”. Outra versão, do geógrafo Enciso, diz que já existia ali um povo com nome parecido.\n\nNa volta, tomaram à força mais de 200 pessoas em ilhas do Atlântico, provavelmente nas Bahamas. Vespúcio escreveu que eram 232, que umas 30 morreram na travessia e que as outras foram vendidas como escravas na Espanha. Em Curaçao, a violência maior veio depois, e não foi obra de Hojeda: por volta de 1515, a maior parte dos caquetíos foi levada à força para a Hispaniola.",
+    "Spanish captain Alonso de Hojeda reaches the mouth of Lake Maracaibo, in today’s Venezuela, on a voyage with Amerigo Vespucci. On the way back the expedition took more than 200 people by force.\n\nIn May 1499 he left the Cádiz area with Amerigo Vespucci and the mapmaker Juan de la Cosa. He followed the coast westward, from the Gulf of Paria to Cabo de la Vela. He passed Curaçao, which they called the Island of Giants, and on 24 August reached the mouth of Lake Maracaibo.\n\nHouses on stilts are said to have recalled Venice, hence “Venezuela”. Another version, from the geographer Enciso, says a people with a similar name already lived there.\n\nOn the way back they seized more than 200 people on Atlantic islands, probably in the Bahamas. Vespucci wrote that there were 232, that some 30 died on the crossing and that the rest were sold as slaves in Spain. In Curaçao the worst violence came later, and was not Hojeda’s doing: around 1515 most of the Caquetío were taken by force to Hispaniola.",
+    "El capitán español Alonso de Hojeda llega a la entrada del lago de Maracaibo, en la actual Venezuela, en un viaje con Américo Vespucio. A la vuelta, la expedición se llevó por la fuerza a más de 200 personas.\n\nEn mayo de 1499 partió de la zona de Cádiz con Américo Vespucio y el cartógrafo Juan de la Cosa. Siguió la costa hacia el oeste, del golfo de Paria al cabo de la Vela. Pasó por Curazao, que llamaron isla de los Gigantes, y el 24 de agosto llegó a la entrada del lago de Maracaibo.\n\nLas casas sobre pilotes habrían recordado a Venecia, y de ahí vendría “Venezuela”. Otra versión, del geógrafo Enciso, dice que ya existía allí un pueblo de nombre parecido.\n\nAl regreso tomaron por la fuerza a más de 200 personas en islas del Atlántico, probablemente en las Bahamas. Vespucio escribió que eran 232, que unas 30 murieron en la travesía y que las demás fueron vendidas como esclavas en España. En Curazao la mayor violencia llegó después, y no fue obra de Hojeda: hacia 1515, la mayor parte de los caquetíos fue llevada por la fuerza a La Española.",
+    "Le capitaine espagnol Alonso de Hojeda atteint l’entrée du lac de Maracaibo, dans l’actuel Venezuela, lors d’un voyage avec Amerigo Vespucci. Au retour, l’expédition emmena de force plus de 200 personnes.\n\nEn mai 1499, il quitta la région de Cadix avec Amerigo Vespucci et le cartographe Juan de la Cosa. Il suivit la côte vers l’ouest, du golfe de Paria au cap de la Vela. Il passa par Curaçao, qu’ils appelèrent l’île des Géants, et atteignit le 24 août l’entrée du lac de Maracaibo.\n\nLes maisons sur pilotis auraient rappelé Venise, d’où « Venezuela ». Une autre version, du géographe Enciso, dit qu’un peuple au nom semblable y vivait déjà.\n\nAu retour, ils enlevèrent plus de 200 personnes dans des îles de l’Atlantique, probablement aux Bahamas. Vespucci écrivit qu’elles étaient 232, qu’une trentaine moururent pendant la traversée et que les autres furent vendues comme esclaves en Espagne. À Curaçao, la pire violence vint plus tard, et ne fut pas l’œuvre de Hojeda : vers 1515, la plupart des Caquetíos furent emmenés de force à Hispaniola."
+   ],
+   "l": [
+    {
+     "u": "/explorers/alonso-de-hojeda",
+     "n": [
+      "Alonso de Hojeda",
+      "Alonso de Hojeda",
+      "Alonso de Hojeda",
+      "Alonso de Hojeda"
+     ]
+    }
+   ],
+   "img": "1500 map by Juan de la Cosa-North up.jpg",
+   "a": "Juan de la Cosa",
+   "c": "Public domain",
+   "alt": [
+    "Mapa-múndi de 1500, desenhado à mão em pergaminho, com as terras do Novo Mundo em verde à esquerda",
+    "World map of 1500, hand-drawn on parchment, with the lands of the New World in green on the left",
+    "Mapamundi de 1500, dibujado a mano en pergamino, con las tierras del Nuevo Mundo en verde a la izquierda",
+    "Mappemonde de 1500, dessinée à la main sur parchemin, avec les terres du Nouveau Monde en vert à gauche"
+   ],
+   "lug": [
+    -71.6,
+    10.95,
+    "a"
+   ]
+  },
+  {
+   "id": "lt-w09",
+   "d": "1917-10-22",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce Annette Laming-Emperaire, em Petrogrado, na Rússia. A arqueóloga francesa mudou a leitura da arte de Lascaux e dirigiu a missão que achou Luzia, em Minas Gerais.",
+    "Annette Laming-Emperaire is born in Petrograd, Russia. The French archaeologist changed how the art of Lascaux is read and led the mission that found Luzia, in Minas Gerais, Brazil.",
+    "Nace Annette Laming-Emperaire, en Petrogrado, Rusia. La arqueóloga francesa cambió la lectura del arte de Lascaux y dirigió la misión que halló a Luzia, en Minas Gerais, Brasil.",
+    "Naissance d’Annette Laming-Emperaire, à Petrograd, en Russie. L’archéologue française changea la lecture de l’art de Lascaux et dirigea la mission qui trouva Luzia, dans le Minas Gerais, au Brésil."
+   ],
+   "h": [
+    "Nasce Annette Laming-Emperaire",
+    "Annette Laming-Emperaire is born",
+    "Nace Annette Laming-Emperaire",
+    "Naissance d’Annette Laming-Emperaire"
+   ],
+   "lx": [
+    "Nasce Annette Laming-Emperaire, em Petrogrado, na Rússia. A arqueóloga francesa mudou a leitura da arte de Lascaux e dirigiu a missão que achou Luzia, em Minas Gerais.\n\nNasceu na Rússia, filha de diplomatas franceses, cerca de duas semanas antes da revolução bolchevique. Estudava filosofia em Paris quando a guerra começou. Foi dar aulas e ajudou a Resistência contra a ocupação nazista.\n\nEm 1946 entrou para o CNRS, o centro francês de pesquisa. Dois anos depois saía o livro do fotógrafo Fernand Windels sobre Lascaux, com a colaboração dela.\n\nAté ali, muitos explicavam as pinturas como magia para a caça, comparando os antigos com povos vivos de outros continentes. Na tese de 1957, orientada por André Leroi-Gourhan, ela fez outra coisa. Anotou onde cada bicho estava, para que lado olhava e com quem fazia par. Concluiu que as paredes eram composições pensadas.",
+    "Annette Laming-Emperaire is born in Petrograd, Russia. The French archaeologist changed how the art of Lascaux is read and led the mission that found Luzia, in Minas Gerais, Brazil.\n\nShe was born in Russia, the daughter of French diplomats, about two weeks before the Bolshevik revolution. She was studying philosophy in Paris when the war began. She went into teaching and helped the Resistance against the Nazi occupation.\n\nIn 1946 she joined the CNRS, the French research centre. Two years later came the photographer Fernand Windels’s book on Lascaux, to which she contributed.\n\nUntil then many explained the paintings as hunting magic, comparing ancient people with living peoples on other continents. In her thesis of 1957, supervised by André Leroi-Gourhan, she did something else. She noted where each animal stood, which way it faced and what it was paired with. She concluded that the walls were planned compositions.",
+    "Nace Annette Laming-Emperaire, en Petrogrado, Rusia. La arqueóloga francesa cambió la lectura del arte de Lascaux y dirigió la misión que halló a Luzia, en Minas Gerais, Brasil.\n\nNació en Rusia, hija de diplomáticos franceses, unas dos semanas antes de la revolución bolchevique. Estudiaba filosofía en París cuando empezó la guerra. Se dedicó a dar clases y ayudó a la Resistencia contra la ocupación nazi.\n\nEn 1946 entró en el CNRS, el centro francés de investigación. Dos años después salía el libro del fotógrafo Fernand Windels sobre Lascaux, con su colaboración.\n\nHasta entonces, muchos explicaban las pinturas como magia para la caza, comparando a los antiguos con pueblos vivos de otros continentes. En la tesis de 1957, dirigida por André Leroi-Gourhan, ella hizo otra cosa. Anotó dónde estaba cada animal, hacia dónde miraba y con quién formaba pareja. Concluyó que las paredes eran composiciones pensadas.",
+    "Naissance d’Annette Laming-Emperaire, à Petrograd, en Russie. L’archéologue française changea la lecture de l’art de Lascaux et dirigea la mission qui trouva Luzia, dans le Minas Gerais, au Brésil.\n\nElle naquit en Russie, fille de diplomates français, environ deux semaines avant la révolution bolchevique. Elle étudiait la philosophie à Paris quand la guerre éclata. Elle se mit à enseigner et aida la Résistance contre l’occupation nazie.\n\nEn 1946, elle entra au CNRS. Deux ans plus tard paraissait le livre du photographe Fernand Windels sur Lascaux, auquel elle collabora.\n\nJusque-là, beaucoup expliquaient les peintures par la magie de la chasse, en comparant les anciens à des peuples vivants d’autres continents. Dans sa thèse de 1957, dirigée par André Leroi-Gourhan, elle fit autre chose. Elle nota où se tenait chaque animal, de quel côté il regardait et avec qui il formait une paire. Elle conclut que les parois étaient des compositions pensées."
+   ],
+   "l": [
+    {
+     "u": "/explorers/annette-laming-emperaire",
+     "n": [
+      "Annette Laming-Emperaire",
+      "Annette Laming-Emperaire",
+      "Annette Laming-Emperaire",
+      "Annette Laming-Emperaire"
+     ]
+    }
+   ],
+   "img": "Lascaux painting.jpg",
+   "a": "Prof saxx",
+   "c": "CC BY-SA 3.0",
+   "alt": [
+    "Pintura de animais na parede da caverna de Lascaux, na França",
+    "Painting of animals on the wall of the Lascaux cave, in France",
+    "Pintura de animales en la pared de la cueva de Lascaux, en Francia",
+    "Peinture d’animaux sur la paroi de la grotte de Lascaux, en France"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w10",
+   "d": "1331-01-14",
+   "k": "morte",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Morre Odorico de Pordenone, em Udine, na Itália. O frade franciscano foi à China por mar, voltou por terra e ditou um relato copiado em toda a Europa.",
+    "Odoric of Pordenone dies in Udine, Italy. The Franciscan friar went to China by sea, came back overland and dictated an account that was copied all over Europe.",
+    "Muere Odorico de Pordenone, en Údine, Italia. El fraile franciscano fue a China por mar, volvió por tierra y dictó un relato copiado en toda Europa.",
+    "Mort d’Odoric de Pordenone, à Udine, en Italie. Le frère franciscain alla en Chine par mer, revint par terre et dicta un récit copié dans toute l’Europe."
+   ],
+   "h": [
+    "Morre Odorico de Pordenone",
+    "Odoric of Pordenone dies",
+    "Muere Odorico de Pordenone",
+    "Mort d’Odoric de Pordenone"
+   ],
+   "lx": [
+    "Morre Odorico de Pordenone, em Udine, na Itália. O frade franciscano foi à China por mar, voltou por terra e ditou um relato copiado em toda a Europa.\n\nEntrou jovem para os franciscanos de Udine. Por volta de 1318 partiu para o Oriente. Passou por Constantinopla e Trebizonda, cruzou a Pérsia e desceu até Ormuz, o porto quente de onde saíam navios costurados com fibra, sem pregos.\n\nEm maio de 1330, em Pádua, os superiores pediram que contasse tudo. O frade Guilherme de Solagna escreveu enquanto ele falava. Queria ir ao papa, em Avignon, pedir mais missionários. Adoeceu no caminho e morreu em Udine, em janeiro de 1331.\n\nO relato foi copiado à mão mais de cem vezes. Pouco depois, um livro de sucesso, as viagens de Sir John Mandeville, copiou dele boa parte da Índia e da China, com invenções por cima. Durante séculos o impostor foi mais famoso que o viajante.",
+    "Odoric of Pordenone dies in Udine, Italy. The Franciscan friar went to China by sea, came back overland and dictated an account that was copied all over Europe.\n\nHe joined the Franciscans of Udine when young. Around 1318 he left for the East. He passed through Constantinople and Trebizond, crossed Persia and went down to Hormuz, the hot port from which ships stitched with fibre, without nails, set sail.\n\nIn May 1330, in Padua, his superiors asked him to tell everything. Friar William of Solagna wrote while he spoke. He wanted to go to the pope, in Avignon, to ask for more missionaries. He fell ill on the way and died in Udine, in January 1331.\n\nThe account was copied by hand more than a hundred times. Soon after, a bestseller, the travels of Sir John Mandeville, lifted from it much of its India and China, with inventions on top. For centuries the impostor was more famous than the traveller.",
+    "Muere Odorico de Pordenone, en Údine, Italia. El fraile franciscano fue a China por mar, volvió por tierra y dictó un relato copiado en toda Europa.\n\nEntró joven en los franciscanos de Údine. Hacia 1318 partió a Oriente. Pasó por Constantinopla y Trebisonda, cruzó Persia y bajó hasta Ormuz, el puerto caluroso de donde salían barcos cosidos con fibra, sin clavos.\n\nEn mayo de 1330, en Padua, sus superiores le pidieron que lo contara todo. El fraile Guillermo de Solagna escribió mientras él hablaba. Quería ir al papa, en Aviñón, a pedir más misioneros. Enfermó en el camino y murió en Údine, en enero de 1331.\n\nEl relato se copió a mano más de cien veces. Poco después, un libro de éxito, los viajes de Sir John Mandeville, tomó de él buena parte de la India y de China, con invenciones encima. Durante siglos el impostor fue más famoso que el viajero.",
+    "Mort d’Odoric de Pordenone, à Udine, en Italie. Le frère franciscain alla en Chine par mer, revint par terre et dicta un récit copié dans toute l’Europe.\n\nIl entra jeune chez les franciscains d’Udine. Vers 1318, il partit pour l’Orient. Il passa par Constantinople et Trébizonde, traversa la Perse et descendit jusqu’à Ormuz, le port brûlant d’où partaient des navires cousus de fibres, sans clous.\n\nEn mai 1330, à Padoue, ses supérieurs lui demandèrent de tout raconter. Le frère Guillaume de Solagna écrivit pendant qu’il parlait. Il voulait aller voir le pape, à Avignon, pour demander d’autres missionnaires. Il tomba malade en route et mourut à Udine, en janvier 1331.\n\nLe récit fut copié à la main plus de cent fois. Peu après, un livre à succès, les voyages de Sir John Mandeville, lui prit une bonne partie de l’Inde et de la Chine, avec des inventions par-dessus. Pendant des siècles, l’imposteur fut plus célèbre que le voyageur."
+   ],
+   "l": [
+    {
+     "u": "/explorers/odoric-of-pordenone",
+     "n": [
+      "Odorico de Pordenone",
+      "Odoric of Pordenone",
+      "Odorico de Pordenone",
+      "Odoric de Pordenone"
+     ]
+    }
+   ],
+   "img": "Relatio, Odorico da Pordenone.png",
+   "a": "TheLonelyPatherr",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Manuscrito medieval aberto com o relato de viagem de Odorico, em exposição",
+    "Open medieval manuscript with Odoric’s travel account, on display",
+    "Manuscrito medieval abierto con el relato de viaje de Odorico, en exposición",
+    "Manuscrit médiéval ouvert du récit de voyage d’Odoric, exposé"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w11",
+   "d": "1867-04-16",
+   "k": "nasc",
+   "th": "ceu",
+   "imp": 1,
+   "x": [
+    "Nasce Wilbur Wright, perto de Millville, em Indiana, nos Estados Unidos. Com o irmão Orville, fez os voos com motor de 1903 em Kitty Hawk.",
+    "Wilbur Wright is born near Millville, Indiana, in the United States. With his brother Orville he made the powered flights of 1903 at Kitty Hawk.",
+    "Nace Wilbur Wright, cerca de Millville, Indiana, en Estados Unidos. Con su hermano Orville hizo los vuelos con motor de 1903 en Kitty Hawk.",
+    "Naissance de Wilbur Wright, près de Millville, dans l’Indiana, aux États-Unis. Avec son frère Orville, il fit les vols à moteur de 1903 à Kitty Hawk."
+   ],
+   "h": [
+    "Nasce Wilbur Wright",
+    "Wilbur Wright is born",
+    "Nace Wilbur Wright",
+    "Naissance de Wilbur Wright"
+   ],
+   "lx": [
+    "Nasce Wilbur Wright, perto de Millville, em Indiana, nos Estados Unidos. Com o irmão Orville, fez os voos com motor de 1903 em Kitty Hawk.\n\nEram filhos de um bispo protestante e de Susan Koerner. Nenhum dos dois recebeu diploma do ensino médio. Tiveram uma gráfica, depois uma loja que vendia e consertava bicicletas. Dela saiu o dinheiro das experiências.\n\nA morte do alemão Otto Lilienthal num planador, em 1896, reacendeu o interesse deles. Em 1899, Wilbur escreveu ao Smithsonian e pediu uma lista de livros sobre voo. Leu, desconfiou dos números e resolveu medir por conta própria.",
+    "Wilbur Wright is born near Millville, Indiana, in the United States. With his brother Orville he made the powered flights of 1903 at Kitty Hawk.\n\nThey were the sons of a Protestant bishop and Susan Koerner. Neither received a high school diploma. They ran a printing shop, then a store that sold and repaired bicycles. That store paid for the experiments.\n\nThe death of the German Otto Lilienthal in a glider in 1896 stirred their interest again. In 1899 Wilbur wrote to the Smithsonian asking for a list of books on flight. He read them, doubted the figures and decided to do his own measuring.",
+    "Nace Wilbur Wright, cerca de Millville, Indiana, en Estados Unidos. Con su hermano Orville hizo los vuelos con motor de 1903 en Kitty Hawk.\n\nEran hijos de un obispo protestante y de Susan Koerner. Ninguno de los dos recibió el diploma de secundaria. Tuvieron una imprenta y después una tienda que vendía y reparaba bicicletas. De ella salió el dinero de los experimentos.\n\nLa muerte del alemán Otto Lilienthal en un planeador, en 1896, reavivó su interés. En 1899 Wilbur escribió al Smithsonian y pidió una lista de libros sobre el vuelo. Los leyó, desconfió de las cifras y decidió medir por su cuenta.",
+    "Naissance de Wilbur Wright, près de Millville, dans l’Indiana, aux États-Unis. Avec son frère Orville, il fit les vols à moteur de 1903 à Kitty Hawk.\n\nIls étaient fils d’un évêque protestant et de Susan Koerner. Aucun des deux ne reçut de diplôme de fin d’études secondaires. Ils eurent une imprimerie, puis un magasin qui vendait et réparait des vélos. C’est lui qui paya les expériences.\n\nLa mort de l’Allemand Otto Lilienthal en planeur, en 1896, raviva leur intérêt. En 1899, Wilbur écrivit au Smithsonian pour demander une liste de livres sur le vol. Il les lut, douta des chiffres et décida de mesurer lui-même."
+   ],
+   "l": [
+    {
+     "u": "/explorers/wright-brothers",
+     "n": [
+      "Irmãos Wright",
+      "Wright brothers",
+      "Hermanos Wright",
+      "Frères Wright"
+     ]
+    }
+   ],
+   "img": "Wright Brothers in 1910.jpg",
+   "a": "Library of Congress",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga dos irmãos Wilbur e Orville Wright em 1910",
+    "Old photograph of the brothers Wilbur and Orville Wright in 1910",
+    "Foto antigua de los hermanos Wilbur y Orville Wright en 1910",
+    "Photo ancienne des frères Wilbur et Orville Wright en 1910"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w12",
+   "d": "1871-08-19",
+   "k": "nasc",
+   "th": "ceu",
+   "imp": 1,
+   "x": [
+    "Nasce Orville Wright, em Dayton, Ohio, nos Estados Unidos. Era ele quem estava no comando do Flyer no primeiro voo de 17 de dezembro de 1903.",
+    "Orville Wright is born in Dayton, Ohio, in the United States. He was at the controls of the Flyer on the first flight of 17 December 1903.",
+    "Nace Orville Wright, en Dayton, Ohio, en Estados Unidos. Era él quien estaba a los mandos del Flyer en el primer vuelo del 17 de diciembre de 1903.",
+    "Naissance d’Orville Wright, à Dayton, dans l’Ohio, aux États-Unis. C’est lui qui était aux commandes du Flyer lors du premier vol du 17 décembre 1903."
+   ],
+   "h": [
+    "Nasce Orville Wright",
+    "Orville Wright is born",
+    "Nace Orville Wright",
+    "Naissance d’Orville Wright"
+   ],
+   "lx": [
+    "Nasce Orville Wright, em Dayton, Ohio, nos Estados Unidos. Era ele quem estava no comando do Flyer no primeiro voo de 17 de dezembro de 1903.\n\nEram filhos de um bispo protestante e de Susan Koerner. Nenhum dos dois recebeu diploma do ensino médio. Tiveram uma gráfica, depois uma loja que vendia e consertava bicicletas. Dela saiu o dinheiro das experiências.\n\nFizeram um pequeno túnel de vento na oficina e testaram formatos de asa. Com o mecânico Charles Taylor construíram o motor, porque nenhum à venda era leve o bastante.\n\nTrês dias depois, com vento de cerca de 43 km/h, fizeram quatro voos. O Flyer corria num trilho de madeira, com o próprio motor. No primeiro, Orville ficou 12 segundos no ar e cobriu 37 metros. No último, Wilbur ficou 59 segundos e cobriu 260. Depois, uma rajada virou o avião e o quebrou.",
+    "Orville Wright is born in Dayton, Ohio, in the United States. He was at the controls of the Flyer on the first flight of 17 December 1903.\n\nThey were the sons of a Protestant bishop and Susan Koerner. Neither received a high school diploma. They ran a printing shop, then a store that sold and repaired bicycles. That store paid for the experiments.\n\nThey made a small wind tunnel in the workshop and tested wing shapes. With the mechanic Charles Taylor they built the engine, because none on sale was light enough.\n\nThree days later, in a wind of about 43 km/h, they made four flights. The Flyer ran along a wooden rail under its own power. In the first, Orville was in the air for 12 seconds and covered 37 metres. In the last, Wilbur stayed up 59 seconds and covered 260. Then a gust flipped the machine and broke it.",
+    "Nace Orville Wright, en Dayton, Ohio, en Estados Unidos. Era él quien estaba a los mandos del Flyer en el primer vuelo del 17 de diciembre de 1903.\n\nEran hijos de un obispo protestante y de Susan Koerner. Ninguno de los dos recibió el diploma de secundaria. Tuvieron una imprenta y después una tienda que vendía y reparaba bicicletas. De ella salió el dinero de los experimentos.\n\nHicieron un pequeño túnel de viento en el taller y probaron formas de ala. Con el mecánico Charles Taylor construyeron el motor, porque ninguno en venta era lo bastante ligero.\n\nTres días después, con viento de unos 43 km/h, hicieron cuatro vuelos. El Flyer corría sobre un riel de madera, con su propio motor. En el primero, Orville estuvo 12 segundos en el aire y recorrió 37 metros. En el último, Wilbur estuvo 59 segundos y recorrió 260. Después, una ráfaga volcó el avión y lo rompió.",
+    "Naissance d’Orville Wright, à Dayton, dans l’Ohio, aux États-Unis. C’est lui qui était aux commandes du Flyer lors du premier vol du 17 décembre 1903.\n\nIls étaient fils d’un évêque protestant et de Susan Koerner. Aucun des deux ne reçut de diplôme de fin d’études secondaires. Ils eurent une imprimerie, puis un magasin qui vendait et réparait des vélos. C’est lui qui paya les expériences.\n\nIls firent une petite soufflerie dans l’atelier et testèrent des formes d’ailes. Avec le mécanicien Charles Taylor, ils construisirent le moteur, car aucun de ceux du commerce n’était assez léger.\n\nTrois jours plus tard, par un vent d’environ 43 km/h, ils firent quatre vols. Le Flyer courait sur un rail en bois, par son seul moteur. Au premier, Orville resta 12 secondes en l’air et couvrit 37 mètres. Au dernier, Wilbur tint 59 secondes et couvrit 260 mètres. Puis une rafale retourna l’avion et le cassa."
+   ],
+   "l": [
+    {
+     "u": "/explorers/wright-brothers",
+     "n": [
+      "Irmãos Wright",
+      "Wright brothers",
+      "Hermanos Wright",
+      "Frères Wright"
+     ]
+    }
+   ],
+   "img": "Wright Brothers in 1910.jpg",
+   "a": "Library of Congress",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga dos irmãos Wilbur e Orville Wright em 1910",
+    "Old photograph of the brothers Wilbur and Orville Wright in 1910",
+    "Foto antigua de los hermanos Wilbur y Orville Wright en 1910",
+    "Photo ancienne des frères Wilbur et Orville Wright en 1910"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w13",
+   "d": "1912-05-30",
+   "k": "morte",
+   "th": "ceu",
+   "imp": 1,
+   "x": [
+    "Morre Wilbur Wright, em Dayton, de febre tifoide, aos 45 anos. Quatro anos antes, em Le Mans, na França, tinha mostrado ao público que o avião dos irmãos voava.",
+    "Wilbur Wright dies in Dayton of typhoid fever, aged 45. Four years earlier, at Le Mans, France, he had shown the public that the brothers’ aeroplane could fly.",
+    "Muere Wilbur Wright, en Dayton, de fiebre tifoidea, a los 45 años. Cuatro años antes, en Le Mans, Francia, había mostrado al público que el avión de los hermanos volaba.",
+    "Mort de Wilbur Wright, à Dayton, de la fièvre typhoïde, à 45 ans. Quatre ans plus tôt, au Mans, il avait montré au public que l’avion des deux frères volait."
+   ],
+   "h": [
+    "Morre Wilbur Wright",
+    "Wilbur Wright dies",
+    "Muere Wilbur Wright",
+    "Mort de Wilbur Wright"
+   ],
+   "lx": [
+    "Morre Wilbur Wright, em Dayton, de febre tifoide, aos 45 anos. Quatro anos antes, em Le Mans, na França, tinha mostrado ao público que o avião dos irmãos voava.\n\nDo fim de 1905 à primavera de 1908 eles não voaram. Tinham medo de cópias. Esperaram a patente, que saiu em maio de 1906, e depois os contratos. O silêncio alimentou a dúvida, sobretudo na França.\n\nA dúvida acabou em 8 de agosto de 1908, em Le Mans, quando Wilbur voou diante do público. Nos Estados Unidos, Orville mostrava o avião ao Exército. Em 17 de setembro, em Fort Myer, a máquina caiu. O tenente Thomas Selfridge morreu e Orville ficou gravemente ferido. Foi a primeira morte num avião a motor.\n\nEm 1909 os irmãos abriram uma fábrica. Wilbur morreu de febre tifoide três anos depois, aos 45. Orville vendeu a empresa em 1915.",
+    "Wilbur Wright dies in Dayton of typhoid fever, aged 45. Four years earlier, at Le Mans, France, he had shown the public that the brothers’ aeroplane could fly.\n\nFrom late 1905 to the spring of 1908 they did not fly. They feared copies. They waited for the patent, granted in May 1906, and then for contracts. The silence fed the doubt, above all in France.\n\nThe doubt ended on 8 August 1908, at Le Mans, when Wilbur flew before the public. In the United States Orville was showing the aircraft to the Army. On 17 September, at Fort Myer, it crashed. Lieutenant Thomas Selfridge died and Orville was badly hurt. It was the first death in a powered aeroplane.\n\nIn 1909 the brothers opened a factory. Wilbur died of typhoid fever three years later, aged 45. Orville sold the company in 1915.",
+    "Muere Wilbur Wright, en Dayton, de fiebre tifoidea, a los 45 años. Cuatro años antes, en Le Mans, Francia, había mostrado al público que el avión de los hermanos volaba.\n\nDesde fines de 1905 hasta la primavera de 1908 no volaron. Temían las copias. Esperaron la patente, concedida en mayo de 1906, y después los contratos. El silencio alimentó la duda, sobre todo en Francia.\n\nLa duda acabó el 8 de agosto de 1908, en Le Mans, cuando Wilbur voló ante el público. En Estados Unidos, Orville mostraba el avión al Ejército. El 17 de septiembre, en Fort Myer, la máquina cayó. El teniente Thomas Selfridge murió y Orville quedó gravemente herido. Fue la primera muerte en un avión con motor.\n\nEn 1909 los hermanos abrieron una fábrica. Wilbur murió de fiebre tifoidea tres años después, a los 45. Orville vendió la empresa en 1915.",
+    "Mort de Wilbur Wright, à Dayton, de la fièvre typhoïde, à 45 ans. Quatre ans plus tôt, au Mans, il avait montré au public que l’avion des deux frères volait.\n\nDe la fin de 1905 au printemps 1908, ils ne volèrent pas. Ils craignaient les copies. Ils attendirent le brevet, accordé en mai 1906, puis les contrats. Le silence nourrit le doute, surtout en France.\n\nLe doute prit fin le 8 août 1908, au Mans, quand Wilbur vola devant le public. Aux États-Unis, Orville présentait l’avion à l’armée. Le 17 septembre, à Fort Myer, la machine s’écrasa. Le lieutenant Thomas Selfridge mourut et Orville fut gravement blessé. Ce fut la première mort dans un avion à moteur.\n\nEn 1909, les frères ouvrirent une usine. Wilbur mourut de la fièvre typhoïde trois ans plus tard, à 45 ans. Orville vendit l’entreprise en 1915."
+   ],
+   "l": [
+    {
+     "u": "/explorers/wright-brothers",
+     "n": [
+      "Irmãos Wright",
+      "Wright brothers",
+      "Hermanos Wright",
+      "Frères Wright"
+     ]
+    }
+   ],
+   "img": "Wright Brothers in 1910.jpg",
+   "a": "Library of Congress",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga dos irmãos Wilbur e Orville Wright em 1910",
+    "Old photograph of the brothers Wilbur and Orville Wright in 1910",
+    "Foto antigua de los hermanos Wilbur y Orville Wright en 1910",
+    "Photo ancienne des frères Wilbur et Orville Wright en 1910"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w14",
+   "d": "0997-05-24",
+   "k": "descob",
+   "th": "ciencia",
+   "imp": 3,
+   "x": [
+    "Al-Biruni, em Kath, e Abu al-Wafa, em Bagdá, observam o mesmo eclipse da lua. A diferença de hora mostrou quanto uma cidade ficava a leste da outra.",
+    "Al-Biruni, in Kath, and Abu al-Wafa, in Baghdad, observe the same eclipse of the moon. The difference in time showed how far east one city lay from the other.",
+    "Al-Biruni, en Kath, y Abu al-Wafa, en Bagdad, observan el mismo eclipse de luna. La diferencia de hora mostró cuánto quedaba una ciudad al este de la otra.",
+    "Al-Biruni, à Kath, et Abu al-Wafa, à Bagdad, observent la même éclipse de lune. La différence d’heure montra de combien une ville se trouvait à l’est de l’autre."
+   ],
+   "h": [
+    "Um eclipse mede a distância entre duas cidades",
+    "An eclipse measures the gap between two cities",
+    "Un eclipse mide la distancia entre dos ciudades",
+    "Une éclipse mesure l’écart entre deux villes"
+   ],
+   "lx": [
+    "Al-Biruni, em Kath, e Abu al-Wafa, em Bagdá, observam o mesmo eclipse da lua. A diferença de hora mostrou quanto uma cidade ficava a leste da outra.\n\nEm 24 de maio de 997 houve um eclipse da lua. Biruni o observou em Kath, e o astrônomo Abu al-Wafa, em Bagdá. A diferença de hora entre as duas observações mostrou quanto uma cidade ficava a leste da outra. Era ciência feita em parceria, a uns 1.700 quilômetros de distância.\n\nBiruni nasceu numa terra irrigada ao sul do mar de Aral, num cruzamento de rotas. Pouco se sabe da família. Do mestre, sim: era um príncipe matemático, Abu Nasr Mansur. Aos dezessete anos o aluno já calculava a latitude da sua cidade pela altura do sol.",
+    "Al-Biruni, in Kath, and Abu al-Wafa, in Baghdad, observe the same eclipse of the moon. The difference in time showed how far east one city lay from the other.\n\nOn 24 May 997 there was an eclipse of the moon. Biruni watched it at Kath, and the astronomer Abu al-Wafa in Baghdad. The difference in time between the two observations showed how far east one city lay from the other. It was science done in partnership, some 1,700 kilometres apart.\n\nBiruni was born in irrigated country south of the Aral Sea, where routes crossed. Little is known of his family. Of his teacher we know more: a prince and mathematician, Abu Nasr Mansur. At seventeen the pupil was already working out his city’s latitude from the height of the sun.",
+    "Al-Biruni, en Kath, y Abu al-Wafa, en Bagdad, observan el mismo eclipse de luna. La diferencia de hora mostró cuánto quedaba una ciudad al este de la otra.\n\nEl 24 de mayo de 997 hubo un eclipse de luna. Biruni lo observó en Kath, y el astrónomo Abu al-Wafa, en Bagdad. La diferencia de hora entre las dos observaciones mostró cuánto más al este estaba una ciudad que la otra. Era ciencia hecha en pareja, a unos 1.700 kilómetros de distancia.\n\nBiruni nació en una tierra irrigada al sur del mar de Aral, en un cruce de rutas. Poco se sabe de su familia. De su maestro, sí: era un príncipe matemático, Abu Nasr Mansur. A los diecisiete años el alumno ya calculaba la latitud de su ciudad por la altura del sol.",
+    "Al-Biruni, à Kath, et Abu al-Wafa, à Bagdad, observent la même éclipse de lune. La différence d’heure montra de combien une ville se trouvait à l’est de l’autre.\n\nLe 24 mai 997, il y eut une éclipse de lune. Biruni l’observa à Kath, et l’astronome Abu al-Wafa à Bagdad. La différence d’heure entre les deux observations montra de combien une ville était à l’est de l’autre. C’était une science à deux, à quelque 1 700 kilomètres de distance.\n\nBiruni naquit dans une terre irriguée au sud de la mer d’Aral, à un croisement de routes. On sait peu de choses de sa famille. De son maître, davantage : un prince mathématicien, Abu Nasr Mansur. À dix-sept ans, l’élève calculait déjà la latitude de sa ville d’après la hauteur du soleil."
+   ],
+   "l": [
+    {
+     "u": "/explorers/al-biruni",
+     "n": [
+      "Al-Biruni",
+      "Al-Biruni",
+      "Al-Biruni",
+      "Al-Biruni"
+     ]
+    }
+   ],
+   "img": "Registan 01.jpg",
+   "a": "Bernard Gagnon",
+   "c": "CC0",
+   "alt": [
+    "A praça Registan, em Samarcanda, com as três madraças de fachada decorada sob céu azul",
+    "Registan square in Samarkand, with its three madrasas and their decorated façades under a blue sky",
+    "La plaza del Registán, en Samarcanda, con las tres madrasas de fachada decorada bajo un cielo azul",
+    "La place du Registan, à Samarcande, avec ses trois médersas aux façades décorées sous un ciel bleu"
+   ],
+   "lug": [
+    60.75,
+    41.69,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-w15",
+   "d": "1951-12-01",
+   "k": "morte",
+   "th": "oceanos",
+   "imp": 1,
+   "x": [
+    "Morre Te Rangi Hīroa (Peter Buck), em Honolulu, no Havaí. O médico maori percorreu a Polinésia ilha por ilha para contar como seus antepassados povoaram o Pacífico.",
+    "Te Rangi Hīroa (Peter Buck) dies in Honolulu, Hawaii. The Māori doctor went through Polynesia island by island to tell how his ancestors peopled the Pacific.",
+    "Muere Te Rangi Hīroa (Peter Buck), en Honolulu, Hawái. El médico maorí recorrió la Polinesia isla por isla para contar cómo sus antepasados poblaron el Pacífico.",
+    "Mort de Te Rangi Hīroa (Peter Buck), à Honolulu, à Hawaï. Le médecin maori parcourut la Polynésie île par île pour raconter comment ses ancêtres peuplèrent le Pacifique."
+   ],
+   "h": [
+    "Morre Te Rangi Hīroa",
+    "Te Rangi Hīroa dies",
+    "Muere Te Rangi Hīroa",
+    "Mort de Te Rangi Hīroa"
+   ],
+   "lx": [
+    "Morre Te Rangi Hīroa (Peter Buck), em Honolulu, no Havaí. O médico maori percorreu a Polinésia ilha por ilha para contar como seus antepassados povoaram o Pacífico.\n\nO pai vinha de família da Irlanda. A mãe que o criou, Ngārongo, e a mulher que o deu à luz, Rina, eram do povo Ngāti Mutunga, de Taranaki. Rina morreu logo depois do parto. Só bem mais tarde ele soube que Ngārongo não era sua mãe de sangue. Foi ela, com a tia-avó Kapuakore, quem lhe ensinou a língua e as histórias maori.\n\nOs mais velhos lhe deram o nome de um antepassado: Te Rangi Hīroa. Estudou no colégio Te Aute, formou-se médico em 1904 e foi campeão nacional de salto em distância.\n\nEm 1927, com uns cinquenta anos, largou tudo e foi para o Museu Bishop, em Honolulu. Percorreu Samoa, as Ilhas Cook, Tongareva, Manihiki, Mangaia, Mangareva e muitas outras. Sentava-se com os artesãos e aprendia fazendo: um nó, uma esteira, um anzol. Os livros dele ensinam a refazer cada peça.\n\nOs moradores o recebiam como parente, e ele respondia nos termos deles, com discursos e genealogias. Isso abria portas que não se abriam a outros cientistas. Em 1936 virou diretor do museu.",
+    "Te Rangi Hīroa (Peter Buck) dies in Honolulu, Hawaii. The Māori doctor went through Polynesia island by island to tell how his ancestors peopled the Pacific.\n\nHis father’s family came from Ireland. The mother who raised him, Ngārongo, and the woman who gave birth to him, Rina, were of Ngāti Mutunga, from Taranaki. Rina died soon after the birth. Only much later did he learn that Ngārongo was not his mother by blood. It was she, with his great-aunt Kapuakore, who taught him the Māori language and stories.\n\nThe elders gave him an ancestor’s name: Te Rangi Hīroa. He went to Te Aute College, qualified as a doctor in 1904 and was national long jump champion.\n\nIn 1927, aged about fifty, he dropped everything and went to the Bishop Museum in Honolulu. He travelled through Samoa, the Cook Islands, Tongareva, Manihiki, Mangaia, Mangareva and many more. He sat with the craftspeople and learned by doing: a knot, a mat, a fish hook. His books teach how to remake each piece.\n\nIslanders received him as a relative, and he answered in their own terms, with speeches and genealogies. That opened doors that stayed shut to other scientists. In 1936 he became director of the museum.",
+    "Muere Te Rangi Hīroa (Peter Buck), en Honolulu, Hawái. El médico maorí recorrió la Polinesia isla por isla para contar cómo sus antepasados poblaron el Pacífico.\n\nEl padre venía de familia de Irlanda. La madre que lo crio, Ngārongo, y la mujer que lo dio a luz, Rina, eran del pueblo Ngāti Mutunga, de Taranaki. Rina murió poco después del parto. Solo mucho más tarde supo que Ngārongo no era su madre de sangre. Fue ella, con la tía abuela Kapuakore, quien le enseñó la lengua y las historias maoríes.\n\nLos mayores le dieron el nombre de un antepasado: Te Rangi Hīroa. Estudió en el colegio Te Aute, se graduó de médico en 1904 y fue campeón nacional de salto de longitud.\n\nEn 1927, con unos cincuenta años, lo dejó todo y se fue al Museo Bishop, en Honolulu. Recorrió Samoa, las Islas Cook, Tongareva, Manihiki, Mangaia, Mangareva y muchas otras. Se sentaba con los artesanos y aprendía haciendo: un nudo, una estera, un anzuelo. Sus libros enseñan a rehacer cada pieza.\n\nLos isleños lo recibían como a un pariente, y él respondía a su manera, con discursos y genealogías. Eso abría puertas que no se abrían a otros científicos. En 1936 fue director del museo.",
+    "Mort de Te Rangi Hīroa (Peter Buck), à Honolulu, à Hawaï. Le médecin maori parcourut la Polynésie île par île pour raconter comment ses ancêtres peuplèrent le Pacifique.\n\nLa famille de son père venait d’Irlande. La mère qui l’éleva, Ngārongo, et la femme qui le mit au monde, Rina, étaient du peuple Ngāti Mutunga, du Taranaki. Rina mourut peu après l’accouchement. Il n’apprit que bien plus tard que Ngārongo n’était pas sa mère par le sang. C’est elle, avec sa grand-tante Kapuakore, qui lui transmit la langue et les récits maoris.\n\nIl reçut des anciens le nom d’un ancêtre : Te Rangi Hīroa. Il étudia au collège Te Aute, devint médecin en 1904 et fut champion national de saut en longueur.\n\nEn 1927, à cinquante ans environ, il quitta tout pour le musée Bishop, à Honolulu. Il parcourut les Samoa, les îles Cook, Tongareva, Manihiki, Mangaia, Mangareva et bien d’autres. Il s’asseyait avec les artisans et apprenait en faisant : un nœud, une natte, un hameçon. Ses livres apprennent à refaire chaque pièce.\n\nLes insulaires le recevaient comme un parent, et il répondait à leur manière, par des discours et des généalogies. Cela ouvrait des portes fermées à d’autres savants. En 1936, il devint directeur du musée."
+   ],
+   "l": [
+    {
+     "u": "/explorers/te-rangi-hiroa",
+     "n": [
+      "Te Rangi Hīroa (Peter Buck)",
+      "Te Rangi Hīroa (Peter Buck)",
+      "Te Rangi Hīroa (Peter Buck)",
+      "Te Rangi Hīroa (Peter Buck)"
+     ]
+    }
+   ],
+   "img": "Maina Island, Aitutaki Lagoon, Cook Islands.jpg",
+   "a": "Patrick Nunn",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Vista aérea de uma lagoa rasa em tons de turquesa e azul, com uma ilhota verde, longos bancos de areia branca, ondas no recife e o oceano azul-escuro ao fundo",
+    "Aerial view of a shallow lagoon in shades of turquoise and blue, with a green islet, long white sandbanks, waves on the reef and the dark blue ocean behind",
+    "Vista aérea de una laguna poco profunda en tonos turquesa y azul, con un islote verde, largos bancos de arena blanca, olas en el arrecife y el océano azul oscuro al fondo",
+    "Vue aérienne d’un lagon peu profond aux tons turquoise et bleus, avec un îlot vert, de longs bancs de sable blanc, des vagues sur le récif et l’océan bleu foncé au fond"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w16",
+   "d": "1892-05-05",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce Dorothy Garrod, em Londres. A arqueóloga inglesa escavou cavernas em Gibraltar, no Curdistão e no monte Carmelo, quase sempre com equipes de mulheres.",
+    "Dorothy Garrod is born in London. The English archaeologist dug caves in Gibraltar, Kurdistan and Mount Carmel, almost always with teams of women.",
+    "Nace Dorothy Garrod, en Londres. La arqueóloga inglesa excavó cuevas en Gibraltar, el Kurdistán y el monte Carmelo, casi siempre con equipos de mujeres.",
+    "Naissance de Dorothy Garrod, à Londres. L’archéologue anglaise fouilla des grottes à Gibraltar, au Kurdistan et au mont Carmel, presque toujours avec des équipes de femmes."
+   ],
+   "h": [
+    "Nasce Dorothy Garrod",
+    "Dorothy Garrod is born",
+    "Nace Dorothy Garrod",
+    "Naissance de Dorothy Garrod"
+   ],
+   "lx": [
+    "Nasce Dorothy Garrod, em Londres. A arqueóloga inglesa escavou cavernas em Gibraltar, no Curdistão e no monte Carmelo, quase sempre com equipes de mulheres.\n\nDorothy era filha de um médico famoso. Tinha três irmãos. Dois morreram na Primeira Guerra Mundial e o mais novo morreu de gripe logo depois, ainda de farda.\n\nEstudou em Cambridge, onde as mulheres ainda não eram membros plenos da universidade. Em Oxford descobriu a pré-história. Depois passou dois anos na França com o abade Henri Breuil, o maior conhecedor de cavernas pintadas da época.",
+    "Dorothy Garrod is born in London. The English archaeologist dug caves in Gibraltar, Kurdistan and Mount Carmel, almost always with teams of women.\n\nDorothy was the daughter of a noted physician. She had three brothers. Two died in the First World War, and the youngest died of influenza soon after, still in uniform.\n\nShe studied at Cambridge, where women were not then full members of the university. At Oxford she discovered prehistory. She then spent two years in France with the Abbé Henri Breuil, the leading expert on painted caves at the time.",
+    "Nace Dorothy Garrod, en Londres. La arqueóloga inglesa excavó cuevas en Gibraltar, el Kurdistán y el monte Carmelo, casi siempre con equipos de mujeres.\n\nDorothy era hija de un médico famoso. Tenía tres hermanos. Dos murieron en la Primera Guerra Mundial y el menor murió de gripe poco después, todavía de uniforme.\n\nEstudió en Cambridge, donde las mujeres no eran entonces miembros plenos de la universidad. En Oxford descubrió la prehistoria. Después pasó dos años en Francia con el abate Henri Breuil, el mayor conocedor de cuevas pintadas de la época.",
+    "Naissance de Dorothy Garrod, à Londres. L’archéologue anglaise fouilla des grottes à Gibraltar, au Kurdistan et au mont Carmel, presque toujours avec des équipes de femmes.\n\nDorothy était la fille d’un médecin réputé. Elle avait trois frères. Deux moururent pendant la Première Guerre mondiale et le plus jeune mourut de la grippe peu après, encore sous l’uniforme.\n\nElle étudia à Cambridge, où les femmes n’étaient pas alors membres à part entière de l’université. À Oxford, elle découvrit la préhistoire. Elle passa ensuite deux ans en France avec l’abbé Henri Breuil, le grand connaisseur des grottes ornées de l’époque."
+   ],
+   "l": [
+    {
+     "u": "/explorers/dorothy-garrod",
+     "n": [
+      "Dorothy Garrod",
+      "Dorothy Garrod",
+      "Dorothy Garrod",
+      "Dorothy Garrod"
+     ]
+    }
+   ],
+   "img": "Rock of Gibraltar South View.jpg",
+   "a": "Joe Vinent",
+   "c": "CC BY 3.0",
+   "alt": [
+    "Rochedo pontudo de calcário com mata na encosta e um paredão claro à direita, visto do mar, com prédios, uma mesquita branca com minarete e um farol na ponta sul",
+    "Pointed limestone rock with woodland on its slope and a pale cliff on the right, seen from the sea, with buildings, a white mosque with a minaret and a lighthouse at the southern tip",
+    "Peñón puntiagudo de caliza con vegetación en la ladera y una pared clara a la derecha, visto desde el mar, con edificios, una mezquita blanca con minarete y un faro en la punta sur",
+    "Rocher pointu de calcaire avec de la végétation sur la pente et une paroi claire à droite, vu de la mer, avec des immeubles, une mosquée blanche à minaret et un phare à la pointe sud"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w17",
+   "d": "1968-12-18",
+   "k": "morte",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Morre Dorothy Garrod, em Cambridge. Em 1939, a arqueóloga tinha se tornado a primeira mulher professora titular daquela universidade.",
+    "Dorothy Garrod dies in Cambridge. In 1939 the archaeologist had become the first woman to hold a chair at that university.",
+    "Muere Dorothy Garrod, en Cambridge. En 1939, la arqueóloga se había convertido en la primera catedrática de esa universidad.",
+    "Mort de Dorothy Garrod, à Cambridge. En 1939, l’archéologue était devenue la première femme professeure titulaire de cette université."
+   ],
+   "h": [
+    "Morre Dorothy Garrod",
+    "Dorothy Garrod dies",
+    "Muere Dorothy Garrod",
+    "Mort de Dorothy Garrod"
+   ],
+   "lx": [
+    "Morre Dorothy Garrod, em Cambridge. Em 1939, a arqueóloga tinha se tornado a primeira mulher professora titular daquela universidade.\n\nDe 1929 a 1934 Garrod dirigiu a escavação de um grupo de cavernas no monte Carmelo, na Palestina sob mandato britânico, hoje Israel. Contratou sobretudo mulheres das aldeias vizinhas de Ijzim e Jaba. Elas cavavam e separavam os achados; os homens carregavam peso.\n\nEm maio de 1939 Cambridge elegeu Garrod professora titular de arqueologia. Nenhuma mulher tinha ocupado uma cadeira assim ali ou em Oxford. Havia um detalhe absurdo: ela podia dirigir um departamento, mas as mulheres só se tornariam membros plenos da universidade em 1948.\n\nNa Segunda Guerra, trocou as pedras pelas fotos aéreas e trabalhou na interpretação de imagens para a força aérea. Aposentada, ainda voltou às cavernas, agora no Líbano, já com mais de 65 anos. Morreu em 1968.",
+    "Dorothy Garrod dies in Cambridge. In 1939 the archaeologist had become the first woman to hold a chair at that university.\n\nFrom 1929 to 1934 Garrod directed the excavation of a group of caves on Mount Carmel, in Palestine under British mandate, now Israel. She hired mostly women from the nearby villages of Ijzim and Jaba. They dug and sorted the finds; the men carried the loads.\n\nIn May 1939 Cambridge elected Garrod professor of archaeology. No woman had held such a chair there or at Oxford. There was an absurd detail: she could head a department, but women would not become full members of the university until 1948.\n\nIn the Second World War she swapped stones for aerial photographs and worked on interpreting images for the air force. In retirement she still went back to caves, now in Lebanon, past the age of 65. She died in 1968.",
+    "Muere Dorothy Garrod, en Cambridge. En 1939, la arqueóloga se había convertido en la primera catedrática de esa universidad.\n\nDe 1929 a 1934 Garrod dirigió la excavación de un grupo de cuevas en el monte Carmelo, en la Palestina bajo mandato británico, hoy Israel. Contrató sobre todo a mujeres de las aldeas vecinas de Ijzim y Jaba. Ellas excavaban y separaban los hallazgos; los hombres cargaban peso.\n\nEn mayo de 1939 Cambridge eligió a Garrod catedrática de arqueología. Ninguna mujer había ocupado una cátedra así allí ni en Oxford. Había un detalle absurdo: podía dirigir un departamento, pero las mujeres no serían miembros plenos de la universidad hasta 1948.\n\nEn la Segunda Guerra cambió las piedras por las fotos aéreas y trabajó en la interpretación de imágenes para la fuerza aérea. Jubilada, aún volvió a las cuevas, ahora en el Líbano, con más de 65 años. Murió en 1968.",
+    "Mort de Dorothy Garrod, à Cambridge. En 1939, l’archéologue était devenue la première femme professeure titulaire de cette université.\n\nDe 1929 à 1934, Garrod dirigea la fouille d’un groupe de grottes au mont Carmel, dans la Palestine sous mandat britannique, aujourd’hui Israël. Elle engagea surtout des femmes des villages voisins d’Ijzim et de Jaba. Elles fouillaient et triaient les trouvailles ; les hommes portaient les charges.\n\nEn mai 1939, Cambridge élut Garrod professeure d’archéologie. Aucune femme n’avait occupé une telle chaire, ni là ni à Oxford. Détail absurde : elle pouvait diriger un département, mais les femmes ne deviendraient membres à part entière de l’université qu’en 1948.\n\nPendant la Seconde Guerre mondiale, elle troqua les pierres contre les photos aériennes et travailla à l’interprétation d’images pour l’armée de l’air. Retraitée, elle retourna encore aux grottes, au Liban cette fois, à plus de 65 ans. Elle mourut en 1968."
+   ],
+   "l": [
+    {
+     "u": "/explorers/dorothy-garrod",
+     "n": [
+      "Dorothy Garrod",
+      "Dorothy Garrod",
+      "Dorothy Garrod",
+      "Dorothy Garrod"
+     ]
+    }
+   ],
+   "img": "Roque Saint-Christophe.jpg",
+   "a": "Wester",
+   "c": "CC BY 2.5",
+   "alt": [
+    "Paredão comprido de calcário de La Roque Saint-Christophe, com abrigos escavados na rocha, campo verde embaixo e céu nublado",
+    "Long limestone cliff of La Roque Saint-Christophe, with shelters cut into the rock, a green field below and a cloudy sky",
+    "Largo paredón de caliza de La Roque Saint-Christophe, con abrigos excavados en la roca, un campo verde abajo y cielo nublado",
+    "Longue falaise calcaire de La Roque Saint-Christophe, avec des abris creusés dans la roche, un champ vert en bas et un ciel nuageux"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w18",
+   "d": "1889-10-31",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce Ahmed Hassanein, em Gizé, no Egito. Diplomata e esgrimista, atravessou o deserto da Líbia em 1923, por cerca de 3.500 quilômetros.",
+    "Ahmed Hassanein is born in Giza, Egypt. A diplomat and fencer, he crossed the Libyan Desert in 1923, some 3,500 kilometres.",
+    "Nace Ahmed Hassanein, en Guiza, Egipto. Diplomático y esgrimista, cruzó el desierto de Libia en 1923, unos 3.500 kilómetros.",
+    "Naissance d’Ahmed Hassanein, à Gizeh, en Égypte. Diplomate et escrimeur, il traversa le désert de Libye en 1923, sur environ 3 500 kilomètres."
+   ],
+   "h": [
+    "Nasce Ahmed Hassanein",
+    "Ahmed Hassanein is born",
+    "Nace Ahmed Hassanein",
+    "Naissance d’Ahmed Hassanein"
+   ],
+   "lx": [
+    "Nasce Ahmed Hassanein, em Gizé, no Egito. Diplomata e esgrimista, atravessou o deserto da Líbia em 1923, por cerca de 3.500 quilômetros.\n\nHassanein estudou em Oxford, onde lutou esgrima pela universidade. Também competiu nas Olimpíadas de 1920 e 1924. Em 1917, ajudou numa missão de paz com os senussi, a ordem religiosa que governava boa parte do deserto da Líbia. Essa confiança abriria a porta seguinte.\n\nNo inverno de 1920 para 1921 ele foi ao oásis de Kufra, quase proibido a gente de fora, com a escritora inglesa Rosita Forbes, que viajou como uma mulher muçulmana chamada Khadija. O livro dela fez sucesso e deu a Hassanein um papel pequeno e cômico. O escritor Barnaby Rogerson, que estudou o caso, afirma que era ele quem dirigia a viagem. Hassanein nunca reclamou em público.",
+    "Ahmed Hassanein is born in Giza, Egypt. A diplomat and fencer, he crossed the Libyan Desert in 1923, some 3,500 kilometres.\n\nHassanein studied at Oxford and fenced for the university. He also competed at the Olympic Games of 1920 and 1924. In 1917 he helped in a peace mission to the Senussi, the religious order that governed much of the Libyan Desert. That trust would open the next door.\n\nIn the winter of 1920 to 1921 he went to the oasis of Kufra, almost forbidden to outsiders, with the English writer Rosita Forbes, who travelled as a Muslim woman named Khadija. Her book was a success and gave Hassanein a small, comic part. The writer Barnaby Rogerson, who studied the matter, holds that he was the one running the journey. Hassanein never complained in public.",
+    "Nace Ahmed Hassanein, en Guiza, Egipto. Diplomático y esgrimista, cruzó el desierto de Libia en 1923, unos 3.500 kilómetros.\n\nHassanein estudió en Oxford, donde practicó esgrima por la universidad. También compitió en los Juegos Olímpicos de 1920 y 1924. En 1917 ayudó en una misión de paz con los senusi, la orden religiosa que gobernaba buena parte del desierto de Libia. Esa confianza abriría la puerta siguiente.\n\nEn el invierno de 1920 a 1921 fue al oasis de Kufra, casi prohibido a los forasteros, con la escritora inglesa Rosita Forbes, que viajó como una mujer musulmana llamada Khadija. El libro de ella tuvo éxito y dio a Hassanein un papel pequeño y cómico. El escritor Barnaby Rogerson, que estudió el caso, sostiene que quien dirigía el viaje era él. Hassanein nunca se quejó en público.",
+    "Naissance d’Ahmed Hassanein, à Gizeh, en Égypte. Diplomate et escrimeur, il traversa le désert de Libye en 1923, sur environ 3 500 kilomètres.\n\nHassanein étudia à Oxford, où il fit de l’escrime pour l’université. Il participa aussi aux Jeux olympiques de 1920 et de 1924. En 1917, il aida à une mission de paix auprès des Senoussi, l’ordre religieux qui gouvernait une bonne partie du désert de Libye. Cette confiance allait ouvrir la porte suivante.\n\nDurant l’hiver 1920-1921, il se rendit à l’oasis de Koufra, presque interdite aux étrangers, avec l’écrivaine anglaise Rosita Forbes, qui voyageait comme une musulmane nommée Khadija. Son livre à elle eut du succès et donna à Hassanein un petit rôle comique. L’écrivain Barnaby Rogerson, qui étudia l’affaire, soutient que c’était lui qui dirigeait le voyage. Hassanein ne se plaignit jamais en public."
+   ],
+   "l": [
+    {
+     "u": "/explorers/ahmed-hassanein",
+     "n": [
+      "Ahmed Hassanein",
+      "Ahmed Hassanein",
+      "Ahmed Hassanein",
+      "Ahmed Hassanein"
+     ]
+    }
+   ],
+   "img": "Pyramids of Giza and boat pit.jpg",
+   "a": "kallerna",
+   "c": "CC BY-SA 3.0",
+   "alt": [
+    "Canto da Grande Pirâmide à direita, com blocos de pedra em degraus, a pirâmide de Quéfren atrás com o topo ainda revestido, uma pirâmide menor ao longe, três pessoas de casaco junto a uma grade e céu azul",
+    "Corner of the Great Pyramid on the right, with stone blocks in steps, the pyramid of Khafre behind with its top still cased, a smaller pyramid in the distance, three people in coats by a railing and blue sky",
+    "Esquina de la Gran Pirámide a la derecha, con bloques de piedra en escalones, la pirámide de Kefrén detrás con la cima aún revestida, una pirámide menor a lo lejos, tres personas con abrigo junto a una valla y cielo azul",
+    "Angle de la Grande Pyramide à droite, avec ses blocs de pierre en gradins, la pyramide de Khéphren derrière au sommet encore revêtu, une pyramide plus petite au loin, trois personnes en manteau près d’une barrière et un ciel bleu"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w19",
+   "d": "1923-04-23",
+   "k": "exped",
+   "th": "terras",
+   "imp": 3,
+   "x": [
+    "A caravana do egípcio Ahmed Hassanein avista Arkenu, montanha que faltava nos mapas do deserto da Líbia, onde o povo goran já vivia.",
+    "The caravan of the Egyptian Ahmed Hassanein sights Arkenu, a mountain missing from the maps of the Libyan Desert, where the Goran people already lived.",
+    "La caravana del egipcio Ahmed Hassanein avista Arkenu, montaña que faltaba en los mapas del desierto de Libia, donde ya vivía el pueblo goran.",
+    "La caravane de l’Égyptien Ahmed Hassanein aperçoit Arkenou, montagne absente des cartes du désert de Libye, où vivait déjà le peuple goran."
+   ],
+   "h": [
+    "Arkenu entra no mapa",
+    "Arkenu enters the map",
+    "Arkenu entra en el mapa",
+    "Arkenou entre sur la carte"
+   ],
+   "lx": [
+    "A caravana do egípcio Ahmed Hassanein avista Arkenu, montanha que faltava nos mapas do deserto da Líbia, onde o povo goran já vivia.\n\nArkenu apareceu em 23 de abril, e Uweinat, maior, dias depois. Os livros chamam esses lugares de oásis perdidos. Perdidos para os mapas, porque ali moravam cerca de 150 pessoas do povo goran. O chefe delas, o xeque Herri, recebeu a caravana e aceitou guiá-la adiante.\n\nFoi Malkenni, um homem tebu, quem levou Hassanein até as gravuras na rocha. Havia leões, girafas, avestruzes e gazelas, e nenhum camelo. Hassanein entendeu o que isso queria dizer: os desenhos eram anteriores à chegada do camelo, de um tempo em que o Saara era verde. Naquela região, muita arte rupestre ainda seria encontrada.\n\nEm janeiro de 1923 ele partiu de Sollum, na costa do Mediterrâneo. Levava teodolito, câmeras e vários relógios, para calcular a posição pelas estrelas. Com ele iam Abdullahi e Ahmed, núbios de Assuã, e depois Zerwali, que comandava os homens da caravana. Em Jaghbub, a espera por camelos durou mais de um mês.",
+    "The caravan of the Egyptian Ahmed Hassanein sights Arkenu, a mountain missing from the maps of the Libyan Desert, where the Goran people already lived.\n\nArkenu appeared on 23 April, and the larger Uweinat days later. Books call these places lost oases. Lost to the maps, because some 150 people of the Goran lived there. Their chief, Sheikh Herri, received the caravan and agreed to guide it onwards.\n\nIt was Malkenni, a Tebu man, who took Hassanein to the carvings on the rock. There were lions, giraffes, ostriches and gazelles, and not one camel. Hassanein saw what that meant: the drawings were older than the arrival of the camel, from a time when the Sahara was green. Much more rock art would later be found in the region.\n\nIn January 1923 he set out from Sollum, on the Mediterranean coast. He carried a theodolite, cameras and several watches to work out his position from the stars. With him went Abdullahi and Ahmed, Nubians from Aswan, and later Zerwali, who led the men of the caravan. At Jaghbub the wait for camels lasted more than a month.",
+    "La caravana del egipcio Ahmed Hassanein avista Arkenu, montaña que faltaba en los mapas del desierto de Libia, donde ya vivía el pueblo goran.\n\nArkenu apareció el 23 de abril, y Uweinat, mayor, días después. Los libros llaman a esos lugares oasis perdidos. Perdidos para los mapas, porque allí vivían unas 150 personas del pueblo goran. Su jefe, el jeque Herri, recibió a la caravana y aceptó guiarla más adelante.\n\nFue Malkenni, un hombre tebu, quien llevó a Hassanein hasta los grabados en la roca. Había leones, jirafas, avestruces y gacelas, y ningún camello. Hassanein entendió lo que eso quería decir: los dibujos eran anteriores a la llegada del camello, de un tiempo en que el Sahara era verde. En aquella región aún se hallaría mucho arte rupestre.\n\nEn enero de 1923 partió de Sollum, en la costa del Mediterráneo. Llevaba teodolito, cámaras y varios relojes, para calcular la posición por las estrellas. Con él iban Abdullahi y Ahmed, nubios de Asuán, y después Zerwali, que mandaba a los hombres de la caravana. En Jaghbub, la espera de camellos duró más de un mes.",
+    "La caravane de l’Égyptien Ahmed Hassanein aperçoit Arkenou, montagne absente des cartes du désert de Libye, où vivait déjà le peuple goran.\n\nArkenou apparut le 23 avril, et Ouweinat, plus grande, quelques jours après. Les livres appellent ces lieux des oasis perdues. Perdues pour les cartes, car environ 150 personnes du peuple goran y vivaient. Leur chef, le cheikh Herri, reçut la caravane et accepta de la guider plus loin.\n\nC’est Malkenni, un homme toubou, qui conduisit Hassanein aux gravures sur la roche. Il y avait des lions, des girafes, des autruches et des gazelles, et pas un seul chameau. Hassanein comprit ce que cela signifiait : les dessins dataient d’avant l’arrivée du chameau, d’un temps où le Sahara était vert. On trouverait encore beaucoup d’art rupestre dans cette région.\n\nEn janvier 1923, il partit de Sollum, sur la côte méditerranéenne. Il emportait un théodolite, des appareils photo et plusieurs montres pour calculer sa position d’après les étoiles. Avec lui allaient Abdullahi et Ahmed, Nubiens d’Assouan, puis Zerwali, qui commandait les hommes de la caravane. À Jaghboub, l’attente des chameaux dura plus d’un mois."
+   ],
+   "l": [
+    {
+     "u": "/explorers/ahmed-hassanein",
+     "n": [
+      "Ahmed Hassanein",
+      "Ahmed Hassanein",
+      "Ahmed Hassanein",
+      "Ahmed Hassanein"
+     ]
+    }
+   ],
+   "img": "Ourini Arch at sunset, Ennedi, Chad (40598172781).jpg",
+   "a": "Valerian Guillot",
+   "c": "CC BY 2.0",
+   "alt": [
+    "O arco de Ourini, no maciço do Ennedi, com o sol baixo brilhando pela abertura, entre paredões de arenito avermelhado, areia clara e acácias",
+    "Ourini Arch in the Ennedi Massif, with the low sun shining through the opening, between reddish sandstone walls, pale sand and acacias",
+    "El arco de Ourini, en el macizo del Ennedi, con el sol bajo brillando a través de la abertura, entre paredes de arenisca rojiza, arena clara y acacias",
+    "L’arche d’Ourini, dans le massif de l’Ennedi, avec le soleil bas qui brille à travers l’ouverture, entre des parois de grès rougeâtre, du sable clair et des acacias"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w20",
+   "d": "1946-02-19",
+   "k": "morte",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Morre Ahmed Hassanein, no Cairo. O explorador egípcio corrigiu a posição do oásis de Kufra e mostrou ao mundo gravuras de girafas em pleno Saara.",
+    "Ahmed Hassanein dies in Cairo. The Egyptian explorer corrected the position of the Kufra oasis and showed the world carvings of giraffes in the middle of the Sahara.",
+    "Muere Ahmed Hassanein, en El Cairo. El explorador egipcio corrigió la posición del oasis de Kufra y mostró al mundo grabados de jirafas en pleno Sahara.",
+    "Mort d’Ahmed Hassanein, au Caire. L’explorateur égyptien corrigea la position de l’oasis de Koufra et montra au monde des girafes gravées en plein Sahara."
+   ],
+   "h": [
+    "Morre Ahmed Hassanein",
+    "Ahmed Hassanein dies",
+    "Muere Ahmed Hassanein",
+    "Mort d’Ahmed Hassanein"
+   ],
+   "lx": [
+    "Morre Ahmed Hassanein, no Cairo. O explorador egípcio corrigiu a posição do oásis de Kufra e mostrou ao mundo gravuras de girafas em pleno Saara.\n\nEm janeiro de 1923 ele partiu de Sollum, na costa do Mediterrâneo. Levava teodolito, câmeras e vários relógios, para calcular a posição pelas estrelas. Com ele iam Abdullahi e Ahmed, núbios de Assuã, e depois Zerwali, que comandava os homens da caravana. Em Jaghbub, a espera por camelos durou mais de um mês.\n\nEm Kufra, observou a estrela polar por seis noites e descobriu que o oásis estava uns 40 quilômetros fora do lugar nos mapas. De lá, em vez da rota conhecida, tomou a do sul. Bukara, um dos homens de Kufra que seguiram com ele, conhecia as terras do Wadai ao Bornu.\n\nEm 2 de junho chegaram a Furawia, com chuva e quase sem comida. Em 19 de junho entraram em El Fasher, no Sudão. Dali seguiram até El Obeid. Hassanein voltou ao Cairo em 1º de agosto, quase oito meses depois de sair.",
+    "Ahmed Hassanein dies in Cairo. The Egyptian explorer corrected the position of the Kufra oasis and showed the world carvings of giraffes in the middle of the Sahara.\n\nIn January 1923 he set out from Sollum, on the Mediterranean coast. He carried a theodolite, cameras and several watches to work out his position from the stars. With him went Abdullahi and Ahmed, Nubians from Aswan, and later Zerwali, who led the men of the caravan. At Jaghbub the wait for camels lasted more than a month.\n\nAt Kufra he observed the pole star on six nights and found that the oasis was some 40 kilometres out of place on the maps. From there, instead of the known route, he took the southern one. Bukara, one of the men who went on with him from Kufra, knew the lands from Wadai to Bornu.\n\nOn 2 June they reached Furawia, in the rain and almost out of food. On 19 June they entered El Fasher, in Sudan. From there they went on to El Obeid. Hassanein was back in Cairo on 1 August, nearly eight months after he had left.",
+    "Muere Ahmed Hassanein, en El Cairo. El explorador egipcio corrigió la posición del oasis de Kufra y mostró al mundo grabados de jirafas en pleno Sahara.\n\nEn enero de 1923 partió de Sollum, en la costa del Mediterráneo. Llevaba teodolito, cámaras y varios relojes, para calcular la posición por las estrellas. Con él iban Abdullahi y Ahmed, nubios de Asuán, y después Zerwali, que mandaba a los hombres de la caravana. En Jaghbub, la espera de camellos duró más de un mes.\n\nEn Kufra observó la estrella polar seis noches y descubrió que el oasis estaba unos 40 kilómetros fuera de sitio en los mapas. De allí, en vez de la ruta conocida, tomó la del sur. Bukara, uno de los hombres que siguieron con él desde Kufra, conocía las tierras del Wadai al Bornu.\n\nEl 2 de junio llegaron a Furawia, con lluvia y casi sin comida. El 19 de junio entraron en El Fasher, en Sudán. De allí siguieron hasta El Obeid. Hassanein volvió a El Cairo el 1 de agosto, casi ocho meses después de salir.",
+    "Mort d’Ahmed Hassanein, au Caire. L’explorateur égyptien corrigea la position de l’oasis de Koufra et montra au monde des girafes gravées en plein Sahara.\n\nEn janvier 1923, il partit de Sollum, sur la côte méditerranéenne. Il emportait un théodolite, des appareils photo et plusieurs montres pour calculer sa position d’après les étoiles. Avec lui allaient Abdullahi et Ahmed, Nubiens d’Assouan, puis Zerwali, qui commandait les hommes de la caravane. À Jaghboub, l’attente des chameaux dura plus d’un mois.\n\nÀ Koufra, il observa l’étoile Polaire pendant six nuits et découvrit que l’oasis était placée à une quarantaine de kilomètres de sa vraie position sur les cartes. De là, au lieu de la route connue, il prit celle du sud. Bukara, l’un des hommes qui l’accompagnèrent depuis Koufra, connaissait les terres du Ouaddaï au Bornou.\n\nLe 2 juin, ils atteignirent Furawia, sous la pluie et presque sans vivres. Le 19 juin, ils entrèrent à El Fasher, au Soudan. De là, ils gagnèrent El Obeid. Hassanein fut de retour au Caire le 1er août, près de huit mois après son départ."
+   ],
+   "l": [
+    {
+     "u": "/explorers/ahmed-hassanein",
+     "n": [
+      "Ahmed Hassanein",
+      "Ahmed Hassanein",
+      "Ahmed Hassanein",
+      "Ahmed Hassanein"
+     ]
+    }
+   ],
+   "img": "Ourini Arch at sunset, Ennedi, Chad (40598172781).jpg",
+   "a": "Valerian Guillot",
+   "c": "CC BY 2.0",
+   "alt": [
+    "O arco de Ourini, no maciço do Ennedi, com o sol baixo brilhando pela abertura, entre paredões de arenito avermelhado, areia clara e acácias",
+    "Ourini Arch in the Ennedi Massif, with the low sun shining through the opening, between reddish sandstone walls, pale sand and acacias",
+    "El arco de Ourini, en el macizo del Ennedi, con el sol bajo brillando a través de la abertura, entre paredes de arenisca rojiza, arena clara y acacias",
+    "L’arche d’Ourini, dans le massif de l’Ennedi, avec le soleil bas qui brille à travers l’ouverture, entre des parois de grès rougeâtre, du sable clair et des acacias"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w21",
+   "d": "1902-05-07",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce Jean-Philippe Lauer, em Paris. O arquiteto foi ao Egito por oito meses, em 1926, e ficou ligado a Saqqara por 75 anos.",
+    "Jean-Philippe Lauer is born in Paris. The architect went to Egypt for eight months in 1926 and stayed tied to Saqqara for 75 years.",
+    "Nace Jean-Philippe Lauer, en París. El arquitecto fue a Egipto por ocho meses, en 1926, y siguió ligado a Saqqara durante 75 años.",
+    "Naissance de Jean-Philippe Lauer, à Paris. L’architecte partit en Égypte pour huit mois en 1926 et resta lié à Saqqarah pendant 75 ans."
+   ],
+   "h": [
+    "Nasce Jean-Philippe Lauer",
+    "Jean-Philippe Lauer is born",
+    "Nace Jean-Philippe Lauer",
+    "Naissance de Jean-Philippe Lauer"
+   ],
+   "lx": [
+    "Nasce Jean-Philippe Lauer, em Paris. O arquiteto foi ao Egito por oito meses, em 1926, e ficou ligado a Saqqara por 75 anos.\n\nLauer vinha de uma família alsaciana com vários arquitetos. Formou-se na Escola de Belas-Artes de Paris em 1926, num momento ruim para a profissão. Um primo que trabalhava no Egito avisou que lá havia vaga.\n\nComeçou medindo ruínas com o suíço Gustave Jéquier. Logo passou para a equipe do britânico Cecil Firth, que abria o conjunto do faraó Djoser. A obra tem cerca de 4.700 anos. Lauer viu que faltava ali alguém que pensasse como construtor, e esse alguém seria ele. Em 1929 casou-se com Marguerite Jouguet, que conheceu no Egito.",
+    "Jean-Philippe Lauer is born in Paris. The architect went to Egypt for eight months in 1926 and stayed tied to Saqqara for 75 years.\n\nLauer came from an Alsatian family with several architects in it. He graduated from the School of Fine Arts in Paris in 1926, a poor moment for the profession. A cousin working in Egypt let him know there was a post there.\n\nHe began by measuring ruins with the Swiss Gustave Jéquier. Soon he moved to the team of the Briton Cecil Firth, who was clearing the complex of the pharaoh Djoser. It is some 4,700 years old. Lauer saw that the place needed someone who thought like a builder, and that person would be him. In 1929 he married Marguerite Jouguet, whom he had met in Egypt.",
+    "Nace Jean-Philippe Lauer, en París. El arquitecto fue a Egipto por ocho meses, en 1926, y siguió ligado a Saqqara durante 75 años.\n\nLauer venía de una familia alsaciana con varios arquitectos. Se graduó en la Escuela de Bellas Artes de París en 1926, un mal momento para la profesión. Un primo que trabajaba en Egipto le avisó de que allí había un puesto.\n\nEmpezó midiendo ruinas con el suizo Gustave Jéquier. Pronto pasó al equipo del británico Cecil Firth, que despejaba el conjunto del faraón Zoser. La obra tiene unos 4.700 años. Lauer vio que allí faltaba alguien que pensara como constructor, y ese alguien sería él. En 1929 se casó con Marguerite Jouguet, a quien conoció en Egipto.",
+    "Naissance de Jean-Philippe Lauer, à Paris. L’architecte partit en Égypte pour huit mois en 1926 et resta lié à Saqqarah pendant 75 ans.\n\nLauer venait d’une famille alsacienne qui comptait plusieurs architectes. Il sortit de l’École des beaux-arts de Paris en 1926, un mauvais moment pour la profession. Un cousin installé en Égypte lui signala qu’un poste y était libre.\n\nIl commença par mesurer des ruines avec le Suisse Gustave Jéquier. Il rejoignit vite l’équipe du Britannique Cecil Firth, qui dégageait l’ensemble du pharaon Djéser. L’ouvrage a environ 4 700 ans. Lauer comprit qu’il manquait là quelqu’un qui pense en bâtisseur, et ce serait lui. En 1929, il épousa Marguerite Jouguet, rencontrée en Égypte."
+   ],
+   "l": [
+    {
+     "u": "/explorers/jean-philippe-lauer",
+     "n": [
+      "Jean-Philippe Lauer",
+      "Jean-Philippe Lauer",
+      "Jean-Philippe Lauer",
+      "Jean-Philippe Lauer"
+     ]
+    }
+   ],
+   "img": "62 Meter hoch ist die Stufenpyramide in Sakkara. 05.jpg",
+   "a": "Holger Uwe Schmitt",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Pirâmide de degraus sob céu azul, com colunas e blocos de pedra clara em primeiro plano, em Saqqara",
+    "Step pyramid under a blue sky, with columns and pale stone blocks in the foreground, at Saqqara",
+    "Pirámide escalonada bajo un cielo azul, con columnas y bloques de piedra clara en primer plano, en Saqqara",
+    "Pyramide à degrés sous un ciel bleu, avec des colonnes et des blocs de pierre claire au premier plan, à Saqqara"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w22",
+   "d": "2001-05-15",
+   "k": "morte",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Morre Jean-Philippe Lauer, em Paris, aos 99 anos. Pedra por pedra, ajudou a remontar o conjunto da pirâmide de degraus de Djoser, em Saqqara.",
+    "Jean-Philippe Lauer dies in Paris, aged 99. Stone by stone, he helped to put back together the Step Pyramid complex of Djoser, at Saqqara.",
+    "Muere Jean-Philippe Lauer, en París, a los 99 años. Piedra a piedra, ayudó a recomponer el conjunto de la pirámide escalonada de Zoser, en Saqqara.",
+    "Mort de Jean-Philippe Lauer, à Paris, à 99 ans. Pierre par pierre, il aida à remonter l’ensemble de la pyramide à degrés de Djéser, à Saqqarah."
+   ],
+   "h": [
+    "Morre Jean-Philippe Lauer",
+    "Jean-Philippe Lauer dies",
+    "Muere Jean-Philippe Lauer",
+    "Mort de Jean-Philippe Lauer"
+   ],
+   "lx": [
+    "Morre Jean-Philippe Lauer, em Paris, aos 99 anos. Pedra por pedra, ajudou a remontar o conjunto da pirâmide de degraus de Djoser, em Saqqara.\n\nO muro branco em volta da pirâmide, a entrada, as capelas da festa do rei: quase tudo estava no chão, em pedaços. Lauer desenhava bloco por bloco, procurava a marca do encaixe e devolvia cada peça ao lugar. O nome técnico disso é anastilose. Onde faltava pedra, entrou material novo para sustentar a antiga.\n\nO trabalho não foi dele sozinho. No livro de 1939, o próprio Lauer credita ao mestre de obras egípcio Sadik Mahmoud e a seus operários a tarefa delicada de tirar os vasos das galerias. Muitos outros trabalhadores ficaram sem nome nos livros.",
+    "Jean-Philippe Lauer dies in Paris, aged 99. Stone by stone, he helped to put back together the Step Pyramid complex of Djoser, at Saqqara.\n\nThe white wall around the pyramid, the entrance, the chapels of the king’s festival: almost everything lay on the ground in pieces. Lauer drew block after block, looked for the mark of the joint and put each piece back. The technical name is anastylosis. Where stone was missing, new material went in to hold up the old.\n\nHe did not do it alone. In his 1939 book Lauer himself credits the Egyptian foreman Sadik Mahmoud and his workmen with the delicate task of getting the vessels out of the galleries. Many other workers were left unnamed in the books.",
+    "Muere Jean-Philippe Lauer, en París, a los 99 años. Piedra a piedra, ayudó a recomponer el conjunto de la pirámide escalonada de Zoser, en Saqqara.\n\nEl muro blanco alrededor de la pirámide, la entrada, las capillas de la fiesta del rey: casi todo estaba en el suelo, en pedazos. Lauer dibujaba bloque por bloque, buscaba la marca del encaje y devolvía cada pieza a su sitio. El nombre técnico es anastilosis. Donde faltaba piedra, entró material nuevo para sostener la antigua.\n\nNo lo hizo solo. En su libro de 1939, el propio Lauer atribuye al capataz egipcio Sadik Mahmoud y a sus obreros la tarea delicada de sacar los vasos de las galerías. Muchos otros trabajadores quedaron sin nombre en los libros.",
+    "Mort de Jean-Philippe Lauer, à Paris, à 99 ans. Pierre par pierre, il aida à remonter l’ensemble de la pyramide à degrés de Djéser, à Saqqarah.\n\nLe mur blanc autour de la pyramide, l’entrée, les chapelles de la fête du roi : presque tout gisait au sol, en morceaux. Lauer dessinait bloc après bloc, cherchait la trace de l’assemblage et remettait chaque pièce à sa place. Le mot technique est anastylose. Là où la pierre manquait, un matériau neuf vint soutenir l’ancien.\n\nIl ne le fit pas seul. Dans son livre de 1939, Lauer lui-même attribue au contremaître égyptien Sadik Mahmoud et à ses ouvriers la tâche délicate de sortir les vases des galeries. Beaucoup d’autres travailleurs sont restés sans nom dans les livres."
+   ],
+   "l": [
+    {
+     "u": "/explorers/jean-philippe-lauer",
+     "n": [
+      "Jean-Philippe Lauer",
+      "Jean-Philippe Lauer",
+      "Jean-Philippe Lauer",
+      "Jean-Philippe Lauer"
+     ]
+    }
+   ],
+   "img": "62 Meter hoch ist die Stufenpyramide in Sakkara. 05.jpg",
+   "a": "Holger Uwe Schmitt",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Pirâmide de degraus sob céu azul, com colunas e blocos de pedra clara em primeiro plano, em Saqqara",
+    "Step pyramid under a blue sky, with columns and pale stone blocks in the foreground, at Saqqara",
+    "Pirámide escalonada bajo un cielo azul, con columnas y bloques de piedra clara en primer plano, en Saqqara",
+    "Pyramide à degrés sous un ciel bleu, avec des colonnes et des blocs de pierre claire au premier plan, à Saqqara"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w23",
+   "d": "1526-03-10",
+   "k": "marco",
+   "th": "terras",
+   "imp": 3,
+   "x": [
+    "Em Roma, Leão, o Africano termina a Cosmografia e geografia da África, que por séculos foi a principal janela da Europa para o continente.",
+    "In Rome, Leo Africanus finishes his Cosmography and geography of Africa, for centuries Europe’s main window on the continent.",
+    "En Roma, León el Africano termina la Cosmografía y geografía de África, que durante siglos fue la principal ventana de Europa al continente.",
+    "À Rome, Léon l’Africain achève sa Cosmographie et géographie de l’Afrique, pendant des siècles la grande fenêtre de l’Europe sur le continent."
+   ],
+   "h": [
+    "O livro de Leão, o Africano",
+    "The book of Leo Africanus",
+    "El libro de León el Africano",
+    "Le livre de Léon l’Africain"
+   ],
+   "lx": [
+    "Em Roma, Leão, o Africano termina a Cosmografia e geografia da África, que por séculos foi a principal janela da Europa para o continente.\n\nEm 10 de março de 1526 terminou, em italiano, a Cosmografia e geografia da África. O veneziano Ramusio só a publicou em 1550, e mexeu no texto. O livro correu a Europa em latim, francês e inglês. O manuscrito, reencontrado por volta de 1930, mostrou que o editor tinha dado cor a trechos neutros.\n\nEle viu tudo o que descreve? Não. Os estudiosos duvidam das visitas à terra dos hauçás e ao Bornu, e o historiador Pekka Masonen pensa que muita coisa é de ouvir dizer. O norte da África, esse ele conhecia bem.\n\nNa volta de uma missão a Constantinopla e ao Egito, em 1518, foi capturado no mar. Em Roma ficou preso no castelo de Sant’Angelo. Quinze meses depois foi batizado na basílica de São Pedro e recebeu o nome do próprio papa: João Leão.",
+    "In Rome, Leo Africanus finishes his Cosmography and geography of Africa, for centuries Europe’s main window on the continent.\n\nOn 10 March 1526 he finished, in Italian, the Cosmography and Geography of Africa. The Venetian Ramusio published it only in 1550, and altered the text. The book ran through Europe in Latin, French and English. The manuscript, found again around 1930, showed that the editor had coloured passages that were neutral.\n\nDid he see everything he describes? No. Scholars doubt the visits to Hausaland and Bornu, and the historian Pekka Masonen thinks much of it is hearsay. North Africa, though, he knew well.\n\nOn his way back from a mission to Constantinople and Egypt, in 1518, he was captured at sea. In Rome he was held in the castle of Sant’Angelo. Fifteen months later he was baptised in St Peter’s and given the pope’s own name: Johannes Leo.",
+    "En Roma, León el Africano termina la Cosmografía y geografía de África, que durante siglos fue la principal ventana de Europa al continente.\n\nEl 10 de marzo de 1526 terminó, en italiano, la Cosmografía y geografía de África. El veneciano Ramusio no la publicó hasta 1550, y tocó el texto. El libro recorrió Europa en latín, francés e inglés. El manuscrito, reencontrado hacia 1930, mostró que el editor había dado color a pasajes neutros.\n\n¿Vio todo lo que describe? No. Los estudiosos dudan de las visitas a la tierra de los hausas y a Bornu, y el historiador Pekka Masonen cree que mucho es de oídas. El norte de África, en cambio, lo conocía bien.\n\nDe regreso de una misión a Constantinopla y Egipto, en 1518, fue capturado en el mar. En Roma estuvo preso en el castillo de Sant’Angelo. Quince meses después lo bautizaron en la basílica de San Pedro y recibió el nombre del propio papa: Juan León.",
+    "À Rome, Léon l’Africain achève sa Cosmographie et géographie de l’Afrique, pendant des siècles la grande fenêtre de l’Europe sur le continent.\n\nLe 10 mars 1526, il acheva, en italien, la Cosmographie et géographie de l’Afrique. Le Vénitien Ramusio ne la publia qu’en 1550, et retoucha le texte. Le livre parcourut l’Europe en latin, en français et en anglais. Le manuscrit, retrouvé vers 1930, montra que l’éditeur avait coloré des passages neutres.\n\nA-t-il vu tout ce qu’il décrit ? Non. Les spécialistes doutent de ses visites au pays haoussa et au Bornou, et l’historien Pekka Masonen pense que beaucoup relève du ouï-dire. L’Afrique du Nord, en revanche, il la connaissait bien.\n\nAu retour d’une mission à Constantinople et en Égypte, en 1518, il fut capturé en mer. À Rome, on l’enferma au château Saint-Ange. Quinze mois plus tard, il fut baptisé à Saint-Pierre et reçut le nom du pape lui-même : Jean Léon."
+   ],
+   "l": [
+    {
+     "u": "/explorers/leo-africanus",
+     "n": [
+      "Leão, o Africano",
+      "Leo Africanus",
+      "León el Africano",
+      "Léon l’Africain"
+     ]
+    }
+   ],
+   "img": "Fez Medina, Morocco (6343784162).jpg",
+   "a": "yeowatzup",
+   "c": "CC BY 2.0",
+   "alt": [
+    "Tanques de pedra redondos do curtume de Fez vistos do alto, cheios de líquidos de várias cores, com trabalhadores entre eles",
+    "Round stone vats of the Fez tannery seen from above, filled with liquids of several colours, with workers among them",
+    "Tinas redondas de piedra de la curtiduría de Fez vistas desde arriba, llenas de líquidos de varios colores, con trabajadores entre ellas",
+    "Cuves rondes en pierre de la tannerie de Fès vues d’en haut, remplies de liquides de plusieurs couleurs, avec des ouvriers au milieu"
+   ],
+   "lug": [
+    12.5,
+    41.9,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-w24",
+   "d": "1797-10-14",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce Ida Pfeiffer, em Viena. Começou a viajar aos 44 anos, com pouco dinheiro e sem companhia, e deu duas voltas ao mundo.",
+    "Ida Pfeiffer is born in Vienna. She began to travel at 44, with little money and no companion, and went round the world twice.",
+    "Nace Ida Pfeiffer, en Viena. Empezó a viajar a los 44 años, con poco dinero y sin compañía, y dio dos vueltas al mundo.",
+    "Naissance d’Ida Pfeiffer, à Vienne. Elle commença à voyager à 44 ans, avec peu d’argent et sans compagnon, et fit deux fois le tour du monde."
+   ],
+   "h": [
+    "Nasce Ida Pfeiffer",
+    "Ida Pfeiffer is born",
+    "Nace Ida Pfeiffer",
+    "Naissance d’Ida Pfeiffer"
+   ],
+   "lx": [
+    "Nasce Ida Pfeiffer, em Viena. Começou a viajar aos 44 anos, com pouco dinheiro e sem companhia, e deu duas voltas ao mundo.\n\nQuando menina, Ida brincava com os irmãos e sonhava em viajar. Casou-se em 1820 com um advogado bem mais velho. O dinheiro faltou, e ela criou dois filhos com aperto. Os dois se separaram nos anos 1830: as fontes falam em 1833 ou 1835.\n\nEm 1842, com os filhos já adultos, ela embarcou no Danúbio rumo a Jerusalém. Foi e voltou, e o diário virou um livro muito vendido. Com esse dinheiro foi à Islândia. Estava descoberto o método: viajar barato, anotar tudo, recolher plantas e insetos, vender e partir de novo.",
+    "Ida Pfeiffer is born in Vienna. She began to travel at 44, with little money and no companion, and went round the world twice.\n\nAs a girl Ida played with her brothers and dreamed of travel. In 1820 she married a lawyer much older than she was. Money ran short, and she brought up two sons in hard conditions. The couple separated in the 1830s: sources say 1833 or 1835.\n\nIn 1842, with her sons grown, she set off down the Danube for Jerusalem. She went and came back, and her diary became a best-selling book. With the money she went to Iceland. The method had been found: travel cheaply, write everything down, gather plants and insects, sell them and leave again.",
+    "Nace Ida Pfeiffer, en Viena. Empezó a viajar a los 44 años, con poco dinero y sin compañía, y dio dos vueltas al mundo.\n\nDe niña, Ida jugaba con sus hermanos y soñaba con viajar. En 1820 se casó con un abogado mucho mayor. Faltó el dinero, y crio a dos hijos con estrecheces. Los dos se separaron en los años 1830: las fuentes hablan de 1833 o 1835.\n\nEn 1842, con los hijos ya adultos, bajó por el Danubio rumbo a Jerusalén. Fue y volvió, y el diario se convirtió en un libro muy vendido. Con ese dinero fue a Islandia. Había descubierto el método: viajar barato, anotarlo todo, recoger plantas e insectos, venderlos y volver a partir.",
+    "Naissance d’Ida Pfeiffer, à Vienne. Elle commença à voyager à 44 ans, avec peu d’argent et sans compagnon, et fit deux fois le tour du monde.\n\nPetite, Ida jouait avec ses frères et rêvait de voyages. En 1820, elle épousa un avocat bien plus âgé. L’argent manqua, et elle éleva deux fils dans la gêne. Le couple se sépara dans les années 1830 : les sources disent 1833 ou 1835.\n\nEn 1842, ses fils devenus adultes, elle descendit le Danube vers Jérusalem. Elle alla et revint, et son journal devint un livre très vendu. Avec cet argent, elle partit en Islande. La méthode était trouvée : voyager à bon marché, tout noter, ramasser plantes et insectes, vendre et repartir."
+   ],
+   "l": [
+    {
+     "u": "/explorers/ida-pfeiffer",
+     "n": [
+      "Ida Pfeiffer",
+      "Ida Pfeiffer",
+      "Ida Pfeiffer",
+      "Ida Pfeiffer"
+     ]
+    }
+   ],
+   "img": "Over borneo.jpg",
+   "a": "Brendan",
+   "c": "CC BY-SA 2.0",
+   "alt": [
+    "Vista do alto de uma floresta tropical densa, com a passarela de metal saindo entre as copas e serras azuladas com nuvens baixas ao fundo",
+    "View over dense tropical rainforest, with a metal walkway rising between the treetops and bluish hills with low cloud in the distance",
+    "Vista desde lo alto de una selva tropical densa, con la pasarela metálica asomando entre las copas y sierras azuladas con nubes bajas al fondo",
+    "Vue d’en haut sur une forêt tropicale dense, avec la passerelle métallique qui sort entre les cimes et des montagnes bleutées sous des nuages bas au loin"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w25",
+   "d": "1968-04-19",
+   "k": "exped",
+   "th": "polos",
+   "imp": 3,
+   "x": [
+    "Ralph Plaisted e três companheiros chegam ao Polo Norte de moto de neve. É a primeira chegada por cima do gelo confirmada por gente de fora.",
+    "Ralph Plaisted and three companions reach the North Pole by snowmobile. It is the first arrival over the ice confirmed by outsiders.",
+    "Ralph Plaisted y tres compañeros llegan al Polo Norte en moto de nieve. Es la primera llegada sobre el hielo confirmada por gente de fuera.",
+    "Ralph Plaisted et trois compagnons atteignent le pôle Nord en motoneige. C’est la première arrivée par la glace confirmée par des tiers."
+   ],
+   "h": [
+    "De moto de neve ao Polo Norte",
+    "By snowmobile to the North Pole",
+    "En moto de nieve al Polo Norte",
+    "En motoneige jusqu’au pôle Nord"
+   ],
+   "lx": [
+    "Ralph Plaisted e três companheiros chegam ao Polo Norte de moto de neve. É a primeira chegada por cima do gelo confirmada por gente de fora.\n\nEm março de 1968 o grupo deixou a ilha Ward Hunt com frio de cerca de 60 graus negativos. Seis dias depois tinha avançado só 56 quilômetros. Uma tempestade o prendeu por uma semana, isolado da base e dos aviões. Havia barreiras de gelo de uns 12 metros e canais de água escura escondidos sob a geada. A moto de Walt Pederson começou a afundar no gelo fino, e Plaisted ajudou a tirar o amigo e a máquina.\n\nQuatro homens fizeram o trecho final: Plaisted, o mecânico Pederson, o navegador Gerry Pitzl e o canadense Jean-Luc Bombardier, que abria o caminho. Um avião Twin Otter trazia combustível, e uma dúzia de pessoas cuidava da base.\n\nEm 19 de abril, Pitzl mediu a altura do sol com o sextante e disse que tinham chegado. O gelo anda, e por isso ele repetiu as medidas de hora em hora. No dia 20, um avião militar de meteorologia voou até eles e deu a mesma posição.",
+    "Ralph Plaisted and three companions reach the North Pole by snowmobile. It is the first arrival over the ice confirmed by outsiders.\n\nIn March 1968 the group left Ward Hunt Island in cold of about minus 60 degrees. Six days later it had moved only 56 kilometres. A storm pinned it down for a week, cut off from the base and the planes. There were ice barriers some 12 metres high and channels of dark water hidden under frost. Walt Pederson’s machine began to sink in thin ice, and Plaisted helped to pull out both friend and machine.\n\nFour men made the final stretch: Plaisted, the mechanic Pederson, the navigator Gerry Pitzl and the Canadian Jean-Luc Bombardier, who scouted ahead. A Twin Otter plane brought fuel, and a dozen people ran the base.\n\nOn 19 April Pitzl measured the height of the sun with his sextant and said they had arrived. The ice moves, so he repeated the sightings hour after hour. On the 20th a military weather plane flew to them and gave the same position.",
+    "Ralph Plaisted y tres compañeros llegan al Polo Norte en moto de nieve. Es la primera llegada sobre el hielo confirmada por gente de fuera.\n\nEn marzo de 1968 el grupo dejó la isla Ward Hunt con un frío de unos 60 grados bajo cero. Seis días después había avanzado solo 56 kilómetros. Una tormenta lo retuvo una semana, aislado de la base y de los aviones. Había barreras de hielo de unos 12 metros y canales de agua oscura escondidos bajo la escarcha. La moto de Walt Pederson empezó a hundirse en el hielo fino, y Plaisted ayudó a sacar al amigo y a la máquina.\n\nCuatro hombres hicieron el tramo final: Plaisted, el mecánico Pederson, el navegante Gerry Pitzl y el canadiense Jean-Luc Bombardier, que abría camino. Un avión Twin Otter llevaba combustible, y una docena de personas atendía la base.\n\nEl 19 de abril, Pitzl midió la altura del sol con el sextante y dijo que habían llegado. El hielo se mueve, y por eso repitió las medidas hora tras hora. El día 20, un avión militar de meteorología voló hasta ellos y dio la misma posición.",
+    "Ralph Plaisted et trois compagnons atteignent le pôle Nord en motoneige. C’est la première arrivée par la glace confirmée par des tiers.\n\nEn mars 1968, le groupe quitta l’île Ward Hunt par un froid d’environ moins 60 degrés. Six jours plus tard, il n’avait avancé que de 56 kilomètres. Une tempête le cloua sur place une semaine, coupé de la base et des avions. Il y avait des barrières de glace d’une douzaine de mètres et des chenaux d’eau sombre cachés sous le givre. La machine de Walt Pederson commença à s’enfoncer dans la glace mince, et Plaisted aida à sortir l’ami et la machine.\n\nQuatre hommes firent le dernier tronçon : Plaisted, le mécanicien Pederson, le navigateur Gerry Pitzl et le Canadien Jean-Luc Bombardier, qui ouvrait la voie. Un avion Twin Otter apportait le carburant, et une douzaine de personnes tenait la base.\n\nLe 19 avril, Pitzl mesura la hauteur du soleil au sextant et annonça l’arrivée. La glace dérive ; il répéta donc les mesures d’heure en heure. Le 20, un avion militaire de météorologie vola jusqu’à eux et donna la même position."
+   ],
+   "l": [
+    {
+     "u": "/explorers/ralph-plaisted",
+     "n": [
+      "Ralph Plaisted",
+      "Ralph Plaisted",
+      "Ralph Plaisted",
+      "Ralph Plaisted"
+     ]
+    }
+   ],
+   "img": "North Pole, Arctic Ocean, sea ice 04.jpg",
+   "a": "Lorenz King (Matti&Keti)",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Campo de gelo do mar com cristas de blocos levantados pela pressão, perto do Polo Norte",
+    "Field of sea ice with ridges of blocks raised by pressure, near the North Pole",
+    "Campo de hielo marino con crestas de bloques levantados por la presión, cerca del Polo Norte",
+    "Champ de glace de mer avec des crêtes de blocs soulevés par la pression, près du pôle Nord"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w26",
+   "d": "2008-09-08",
+   "k": "morte",
+   "th": "polos",
+   "imp": 1,
+   "x": [
+    "Morre Ralph Plaisted, em Wyoming, Minnesota. O vendedor de seguros liderou, em 1968, a primeira chegada confirmada ao Polo Norte por cima do gelo.",
+    "Ralph Plaisted dies in Wyoming, Minnesota. In 1968 the insurance salesman led the first confirmed arrival at the North Pole over the ice.",
+    "Muere Ralph Plaisted, en Wyoming, Minnesota. El vendedor de seguros encabezó, en 1968, la primera llegada confirmada al Polo Norte sobre el hielo.",
+    "Mort de Ralph Plaisted, à Wyoming, dans le Minnesota. Cet assureur mena, en 1968, la première arrivée confirmée au pôle Nord par la glace."
+   ],
+   "h": [
+    "Morre Ralph Plaisted",
+    "Ralph Plaisted dies",
+    "Muere Ralph Plaisted",
+    "Mort de Ralph Plaisted"
+   ],
+   "lx": [
+    "Morre Ralph Plaisted, em Wyoming, Minnesota. O vendedor de seguros liderou, em 1968, a primeira chegada confirmada ao Polo Norte por cima do gelo.\n\nPlaisted abandonou os estudos antes de terminar o ensino médio, foi padeiro na Marinha e depois montou um negócio de seguros em St. Paul. Gostava de motos de neve quando quase ninguém tinha uma. Em 1965 andou 400 quilômetros em um só dia, de Ely a White Bear Lake.\n\nEm 1966, num bar de Duluth chamado Pickwick, ele falava sem parar das máquinas. O médico Art Aufderheide, seu amigo, provocou: se são tão boas, vá com elas ao Polo Norte. Plaisted levou a sério.",
+    "Ralph Plaisted dies in Wyoming, Minnesota. In 1968 the insurance salesman led the first confirmed arrival at the North Pole over the ice.\n\nPlaisted dropped out before finishing high school, worked as a baker in the Navy and then built an insurance business in St. Paul. He liked snowmobiles when almost nobody owned one. In 1965 he rode 400 kilometres in a single day, from Ely to White Bear Lake.\n\nIn 1966, in a Duluth bar called the Pickwick, he would not stop talking about the machines. His friend the physician Art Aufderheide teased him: if they are so good, take them to the North Pole. Plaisted took him at his word.",
+    "Muere Ralph Plaisted, en Wyoming, Minnesota. El vendedor de seguros encabezó, en 1968, la primera llegada confirmada al Polo Norte sobre el hielo.\n\nPlaisted dejó los estudios antes de terminar la secundaria, fue panadero en la Marina y luego montó un negocio de seguros en St. Paul. Le gustaban las motos de nieve cuando casi nadie tenía una. En 1965 recorrió 400 kilómetros en un solo día, de Ely a White Bear Lake.\n\nEn 1966, en un bar de Duluth llamado Pickwick, no paraba de hablar de las máquinas. El médico Art Aufderheide, su amigo, lo provocó: si son tan buenas, ve con ellas al Polo Norte. Plaisted se lo tomó en serio.",
+    "Mort de Ralph Plaisted, à Wyoming, dans le Minnesota. Cet assureur mena, en 1968, la première arrivée confirmée au pôle Nord par la glace.\n\nPlaisted abandonna ses études avant la fin du lycée, fut boulanger dans la Marine, puis monta une affaire d’assurances à St. Paul. Il aimait les motoneiges quand presque personne n’en possédait. En 1965, il parcourut 400 kilomètres en une seule journée, d’Ely à White Bear Lake.\n\nEn 1966, dans un bar de Duluth appelé le Pickwick, il ne cessait de parler de ces machines. Son ami le médecin Art Aufderheide le taquina : si elles sont si bonnes, va donc au pôle Nord avec. Plaisted le prit au mot."
+   ],
+   "l": [
+    {
+     "u": "/explorers/ralph-plaisted",
+     "n": [
+      "Ralph Plaisted",
+      "Ralph Plaisted",
+      "Ralph Plaisted",
+      "Ralph Plaisted"
+     ]
+    }
+   ],
+   "img": "Sea ice terrain.jpg",
+   "a": "Harley D. Nygren (NOAA)",
+   "c": "Public domain",
+   "alt": [
+    "Foto antiga do gelo do mar de Beaufort no inverno, visto do norte do Alasca",
+    "Old photograph of the Beaufort Sea ice in winter, off northern Alaska",
+    "Foto antigua del hielo del mar de Beaufort en invierno, al norte de Alaska",
+    "Photo ancienne de la glace de la mer de Beaufort en hiver, au nord de l’Alaska"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w27",
+   "d": "1920-04-26",
+   "k": "marco",
+   "th": "ciencia",
+   "imp": 3,
+   "x": [
+    "O rei da Romênia assina a lei que cria, em Cluj, o primeiro instituto de espeleologia do mundo, dirigido por Emil Racoviță.",
+    "The king of Romania signs the law creating, in Cluj, the world’s first institute of speleology, headed by Emil Racoviță.",
+    "El rey de Rumanía firma la ley que crea, en Cluj, el primer instituto de espeleología del mundo, dirigido por Emil Racoviță.",
+    "Le roi de Roumanie signe la loi qui crée, à Cluj, le premier institut de spéléologie du monde, dirigé par Emil Racoviță."
+   ],
+   "h": [
+    "O primeiro instituto só para cavernas",
+    "The first institute just for caves",
+    "El primer instituto solo para cuevas",
+    "Le premier institut consacré aux grottes"
+   ],
+   "lx": [
+    "O rei da Romênia assina a lei que cria, em Cluj, o primeiro instituto de espeleologia do mundo, dirigido por Emil Racoviță.\n\nEm 1919 a universidade de Cluj, cidade recém-incorporada à Romênia, o convidou para dar aulas. Primeiro ele recusou. Aceitou quando lhe ofereceram um instituto só para cavernas. Em 26 de abril de 1920 o rei assinou a lei. Foi o primeiro do mundo.\n\nRacoviță saiu a campo com a esposa e depois com um jovem médico francês, René Jeannel, que largou a medicina pelas cavernas. Percorreram grutas da França, da Espanha, da Argélia, da Itália e da Eslovênia. Cada uma era anotada, descrita e revistada em busca de insetos e tatuzinhos.\n\nOs dois criaram uma série de livros, a Biospeologica, que juntou especialistas de vários países. Até 1926 tinham reunido mais de 20 mil exemplares.",
+    "The king of Romania signs the law creating, in Cluj, the world’s first institute of speleology, headed by Emil Racoviță.\n\nIn 1919 the university of Cluj, a city newly joined to Romania, invited him to teach. At first he declined. He accepted when he was offered an institute for caves alone. On 26 April 1920 the king signed the law. It was the first in the world.\n\nRacoviță went into the field with his wife and then with a young French doctor, René Jeannel, who gave up medicine for caves. They worked through caverns in France, Spain, Algeria, Italy and Slovenia. Each was listed, described and searched for insects and woodlice.\n\nThe two created a series of volumes, Biospeologica, which brought together specialists from several countries. By 1926 they had gathered more than 20,000 specimens.",
+    "El rey de Rumanía firma la ley que crea, en Cluj, el primer instituto de espeleología del mundo, dirigido por Emil Racoviță.\n\nEn 1919 la universidad de Cluj, ciudad recién incorporada a Rumanía, lo invitó a dar clases. Primero rechazó. Aceptó cuando le ofrecieron un instituto solo para cuevas. El 26 de abril de 1920 el rey firmó la ley. Fue el primero del mundo.\n\nRacoviță salió al campo con su esposa y luego con un joven médico francés, René Jeannel, que dejó la medicina por las cuevas. Recorrieron grutas de Francia, España, Argelia, Italia y Eslovenia. Cada una se anotaba, se describía y se registraba en busca de insectos y cochinillas.\n\nLos dos crearon una serie de volúmenes, Biospeologica, que reunió a especialistas de varios países. Hasta 1926 habían juntado más de 20.000 ejemplares.",
+    "Le roi de Roumanie signe la loi qui crée, à Cluj, le premier institut de spéléologie du monde, dirigé par Emil Racoviță.\n\nEn 1919, l’université de Cluj, ville tout juste rattachée à la Roumanie, l’invita à enseigner. Il refusa d’abord. Il accepta quand on lui offrit un institut consacré aux seules grottes. Le 26 avril 1920, le roi signa la loi. Ce fut le premier au monde.\n\nRacoviță partit sur le terrain avec sa femme, puis avec un jeune médecin français, René Jeannel, qui quitta la médecine pour les grottes. Ils parcoururent des cavernes de France, d’Espagne, d’Algérie, d’Italie et de Slovénie. Chacune était notée, décrite et fouillée à la recherche d’insectes et de cloportes.\n\nTous deux créèrent une série de volumes, Biospeologica, qui réunit des spécialistes de plusieurs pays. En 1926, ils avaient rassemblé plus de 20 000 spécimens."
+   ],
+   "l": [
+    {
+     "u": "/explorers/emil-racovita",
+     "n": [
+      "Emil Racoviță",
+      "Emil Racoviță",
+      "Emil Racoviță",
+      "Emil Racoviță"
+     ]
+    }
+   ],
+   "img": "Cuevas del Drach (35534457390).jpg",
+   "a": "Sergiy Galyonkin",
+   "c": "CC BY-SA 2.0",
+   "alt": [
+    "Um lago de água muito clara dentro de uma caverna, com estalactites finas refletidas na superfície",
+    "A lake of very clear water inside a cave, with thin stalactites reflected on the surface",
+    "Un lago de agua muy clara dentro de una cueva, con estalactitas finas reflejadas en la superficie",
+    "Un lac d’eau très claire dans une grotte, avec de fines stalactites qui se reflètent à la surface"
+   ],
+   "lug": [
+    23.6,
+    46.77,
+    "c"
+   ]
+  },
+  {
+   "id": "lt-w29",
+   "d": "1813-10-05",
+   "k": "nasc",
+   "th": "montanhas",
+   "imp": 1,
+   "x": [
+    "Nasce Radhanath Sikdar, em Calcutá. O matemático bengali chefiou os calculistas do grande levantamento da Índia, que mediu o Everest.",
+    "Radhanath Sikdar is born in Calcutta. The Bengali mathematician headed the human computers of the great survey of India, which measured Everest.",
+    "Nace Radhanath Sikdar, en Calcuta. El matemático bengalí dirigió a los calculistas del gran levantamiento de la India, que midió el Everest.",
+    "Naissance de Radhanath Sikdar, à Calcutta. Le mathématicien bengali dirigea les calculateurs du grand relevé de l’Inde, qui mesura l’Everest."
+   ],
+   "h": [
+    "Nasce Radhanath Sikdar",
+    "Radhanath Sikdar is born",
+    "Nace Radhanath Sikdar",
+    "Naissance de Radhanath Sikdar"
+   ],
+   "lx": [
+    "Nasce Radhanath Sikdar, em Calcutá. O matemático bengali chefiou os calculistas do grande levantamento da Índia, que mediu o Everest.\n\nRadhanath nasceu em Calcutá e estudou sete anos no Hindu College, uma escola que ensinava ciência europeia a jovens bengalis. Ali andou com um grupo de alunos que discutia tudo: religião, castas, liberdade de imprensa. Chamavam-se Jovem Bengala.\n\nEm dezembro de 1831, aos 18 anos, foi contratado por George Everest, o chefe do levantamento que media a Índia inteira com triângulos. O cargo se chamava “computador”. Era gente que fazia contas o dia todo. O salário inicial era de 30 rupias por mês.",
+    "Radhanath Sikdar is born in Calcutta. The Bengali mathematician headed the human computers of the great survey of India, which measured Everest.\n\nRadhanath was born in Calcutta and spent seven years at Hindu College, a school that taught European science to young Bengalis. There he moved in a circle of students who argued about everything: religion, caste, freedom of the press. They were called Young Bengal.\n\nIn December 1831, aged 18, he was hired by George Everest, head of the survey that was measuring all of India with triangles. The post was called “computer”. It meant people who did sums all day. The starting pay was 30 rupees a month.",
+    "Nace Radhanath Sikdar, en Calcuta. El matemático bengalí dirigió a los calculistas del gran levantamiento de la India, que midió el Everest.\n\nRadhanath nació en Calcuta y estudió siete años en el Hindu College, una escuela que enseñaba ciencia europea a jóvenes bengalíes. Allí se movía en un grupo de alumnos que lo discutía todo: religión, castas, libertad de prensa. Los llamaban la Joven Bengala.\n\nEn diciembre de 1831, a los 18 años, lo contrató George Everest, jefe del levantamiento que medía toda la India con triángulos. El puesto se llamaba “computador”. Era gente que hacía cuentas todo el día. El sueldo inicial era de 30 rupias al mes.",
+    "Naissance de Radhanath Sikdar, à Calcutta. Le mathématicien bengali dirigea les calculateurs du grand relevé de l’Inde, qui mesura l’Everest.\n\nRadhanath naquit à Calcutta et étudia sept ans au Hindu College, une école qui enseignait la science européenne à de jeunes Bengalis. Il y fréquentait un groupe d’élèves qui discutait de tout : religion, castes, liberté de la presse. On les appelait la Jeune-Bengale.\n\nEn décembre 1831, à 18 ans, il fut engagé par George Everest, chef du relevé qui mesurait toute l’Inde avec des triangles. Le poste s’appelait « computer », calculateur. C’étaient des gens qui faisaient des calculs toute la journée. Le salaire de départ était de 30 roupies par mois."
+   ],
+   "l": [
+    {
+     "u": "/explorers/radhanath-sikdar",
+     "n": [
+      "Radhanath Sikdar",
+      "Radhanath Sikdar",
+      "Radhanath Sikdar",
+      "Radhanath Sikdar"
+     ]
+    }
+   ],
+   "img": "Kangchenjunga-from-Gangtok.jpg",
+   "a": "Johannes Bahrdt",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "A face do Kangchenjunga iluminada de laranja pelo sol do fim da tarde, com o céu escurecendo",
+    "The face of Kangchenjunga lit orange by the late afternoon sun, with the sky growing dark",
+    "La cara del Kangchenjunga iluminada de naranja por el sol de la tarde, con el cielo oscureciéndose",
+    "La face du Kangchenjunga éclairée d’orange par le soleil de fin d’après-midi, sous un ciel qui s’assombrit"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w30",
+   "d": "1870-05-17",
+   "k": "morte",
+   "th": "montanhas",
+   "imp": 1,
+   "x": [
+    "Morre Radhanath Sikdar, em Chandernagor, perto de Calcutá. A tradição diz que foi ele quem descobriu que o Everest é a maior montanha do mundo; historiadores discutem essa parte.",
+    "Radhanath Sikdar dies in Chandernagore, near Calcutta. Tradition says it was he who found that Everest is the highest mountain in the world; historians argue over that part.",
+    "Muere Radhanath Sikdar, en Chandernagor, cerca de Calcuta. La tradición dice que fue él quien descubrió que el Everest es la montaña más alta del mundo; los historiadores discuten esa parte.",
+    "Mort de Radhanath Sikdar, à Chandernagor, près de Calcutta. La tradition dit que c’est lui qui découvrit que l’Everest est la plus haute montagne du monde ; les historiens en débattent."
+   ],
+   "h": [
+    "Morre Radhanath Sikdar",
+    "Radhanath Sikdar dies",
+    "Muere Radhanath Sikdar",
+    "Mort de Radhanath Sikdar"
+   ],
+   "lx": [
+    "Morre Radhanath Sikdar, em Chandernagor, perto de Calcutá. A tradição diz que foi ele quem descobriu que o Everest é a maior montanha do mundo; historiadores discutem essa parte.\n\nEntre novembro de 1849 e janeiro de 1850, o topógrafo James Nicolson mirou de seis estações na planície uma ponta branca muito distante. Cada medida precisava ser corrigida, porque o ar dobra a luz e a montanha parece mais alta. O trabalho de tirar a altura certa de tantos ângulos era de matemático.\n\nAs seis contas deram de 28.990 a 29.026 pés, com média de 29.002, ou 8.840 metros. O chefe do levantamento, Andrew Waugh, esperou até março de 1856 para anunciar. Batizou o pico com o nome de Everest, embora os tibetanos já o chamassem de Chomolungma. A medida oficial de hoje é 8.849 metros.\n\nDe um lado: Sikdar era o calculista-chefe, e em 1904 um superior do levantamento, S. G. Burrard, escreveu na revista Nature que foi o calculista-chefe de Calcutá quem avisou Waugh, por volta de 1852.\n\nDo outro: o historiador da ciência Rajesh Kochhar afirma, com base em documentos, que o escritório de Sikdar foi mandado para Calcutá em 1849, e que as contas dos picos foram feitas em Dehradun, na equipe de John Hennessey, por calculistas indianos cujos nomes ninguém anotou. Para ele, a cena da sala é invenção de 1928. Kochhar suspeita que a mudança para Calcutá tenha sido justamente para tirar um indiano do caminho da glória. É uma opinião, mas a pergunta é boa.",
+    "Radhanath Sikdar dies in Chandernagore, near Calcutta. Tradition says it was he who found that Everest is the highest mountain in the world; historians argue over that part.\n\nBetween November 1849 and January 1850 the surveyor James Nicolson sighted a very distant white point from six stations on the plain. Each measurement had to be corrected, because air bends light and makes the mountain seem higher. Getting the right height out of so many angles was work for a mathematician.\n\nThe six sums ran from 28,990 to 29,026 feet, with a mean of 29,002, or 8,840 metres. The head of the survey, Andrew Waugh, waited until March 1856 to announce it. He named the peak after Everest, although Tibetans already called it Chomolungma. Today’s official figure is 8,849 metres.\n\nOn one side: Sikdar was the chief computer, and in 1904 a senior man of the survey, S. G. Burrard, wrote in the journal Nature that it was the chief computer at Calcutta who told Waugh, about 1852.\n\nOn the other: the historian of science Rajesh Kochhar argues from the records that Sikdar’s office was sent to Calcutta in 1849 and that the peaks were computed at Dehradun, in John Hennessey’s team, by Indian computers whose names nobody noted. For him the scene in the office is an invention of 1928. Kochhar suspects that the move to Calcutta was meant precisely to take an Indian out of glory’s way. It is an opinion, but a good question.",
+    "Muere Radhanath Sikdar, en Chandernagor, cerca de Calcuta. La tradición dice que fue él quien descubrió que el Everest es la montaña más alta del mundo; los historiadores discuten esa parte.\n\nEntre noviembre de 1849 y enero de 1850, el topógrafo James Nicolson apuntó desde seis estaciones de la llanura a una punta blanca muy lejana. Cada medida debía corregirse, porque el aire curva la luz y la montaña parece más alta. Sacar la altura correcta de tantos ángulos era trabajo de matemático.\n\nLas seis cuentas dieron de 28.990 a 29.026 pies, con una media de 29.002, u 8.840 metros. El jefe del levantamiento, Andrew Waugh, esperó hasta marzo de 1856 para anunciarlo. Bautizó el pico con el nombre de Everest, aunque los tibetanos ya lo llamaban Chomolungma. La medida oficial de hoy es de 8.849 metros.\n\nDe un lado: Sikdar era el calculista jefe, y en 1904 un superior del levantamiento, S. G. Burrard, escribió en la revista Nature que fue el calculista jefe de Calcuta quien avisó a Waugh, hacia 1852.\n\nDel otro: el historiador de la ciencia Rajesh Kochhar afirma, a partir de documentos, que la oficina de Sikdar fue enviada a Calcuta en 1849, y que las cuentas de los picos se hicieron en Dehradun, en el equipo de John Hennessey, por calculistas indios cuyos nombres nadie anotó. Para él, la escena de la oficina es una invención de 1928. Kochhar sospecha que el traslado a Calcuta fue justamente para apartar a un indio del camino de la gloria. Es una opinión, pero la pregunta es buena.",
+    "Mort de Radhanath Sikdar, à Chandernagor, près de Calcutta. La tradition dit que c’est lui qui découvrit que l’Everest est la plus haute montagne du monde ; les historiens en débattent.\n\nEntre novembre 1849 et janvier 1850, le géomètre James Nicolson visa depuis six stations de la plaine une pointe blanche très lointaine. Chaque mesure devait être corrigée, car l’air courbe la lumière et la montagne paraît plus haute. Tirer la bonne hauteur de tant d’angles était un travail de mathématicien.\n\nLes six calculs donnèrent de 28 990 à 29 026 pieds, avec une moyenne de 29 002, soit 8 840 mètres. Le chef du relevé, Andrew Waugh, attendit mars 1856 pour l’annoncer. Il donna au pic le nom d’Everest, alors que les Tibétains l’appelaient déjà Chomolungma. La mesure officielle est aujourd’hui de 8 849 mètres.\n\nD’un côté : Sikdar était le calculateur en chef, et en 1904 un responsable du relevé, S. G. Burrard, écrivit dans la revue Nature que c’était le calculateur en chef de Calcutta qui avait prévenu Waugh, vers 1852.\n\nDe l’autre : l’historien des sciences Rajesh Kochhar affirme, documents à l’appui, que le bureau de Sikdar fut envoyé à Calcutta en 1849 et que les sommets furent calculés à Dehradun, dans l’équipe de John Hennessey, par des calculateurs indiens dont personne ne nota les noms. Pour lui, la scène du bureau est une invention de 1928. Kochhar soupçonne que le départ pour Calcutta visait justement à écarter un Indien de la gloire. C’est une opinion, mais la question est bonne."
+   ],
+   "l": [
+    {
+     "u": "/explorers/radhanath-sikdar",
+     "n": [
+      "Radhanath Sikdar",
+      "Radhanath Sikdar",
+      "Radhanath Sikdar",
+      "Radhanath Sikdar"
+     ]
+    }
+   ],
+   "img": "Everest North Face toward Base Camp Tibet Luca Galuzzi 2006.jpg",
+   "a": "Luca Galuzzi, www.galuzzi.it",
+   "c": "CC BY-SA 2.5",
+   "alt": [
+    "Face norte do Everest, coberta de neve e rocha, vista do lado do Tibete",
+    "The north face of Everest, covered in snow and rock, seen from the Tibetan side",
+    "Cara norte del Everest, cubierta de nieve y roca, vista desde el lado del Tíbet",
+    "La face nord de l’Everest, couverte de neige et de roche, vue du côté du Tibet"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w31",
+   "d": "1880-04-11",
+   "k": "nasc",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Nasce Julio C. Tello, em Huarochirí, no Peru. Filho de camponeses falantes de quéchua, chegou a Harvard e voltou para estudar as antigas culturas dos Andes.",
+    "Julio C. Tello is born in Huarochirí, Peru. The son of Quechua-speaking farmers, he reached Harvard and returned to study the ancient cultures of the Andes.",
+    "Nace Julio C. Tello, en Huarochirí, Perú. Hijo de campesinos hablantes de quechua, llegó a Harvard y volvió para estudiar las antiguas culturas de los Andes.",
+    "Naissance de Julio C. Tello, à Huarochirí, au Pérou. Fils de paysans parlant quechua, il arriva à Harvard et revint étudier les anciennes cultures des Andes."
+   ],
+   "h": [
+    "Nasce Julio C. Tello",
+    "Julio C. Tello is born",
+    "Nace Julio C. Tello",
+    "Naissance de Julio C. Tello"
+   ],
+   "lx": [
+    "Nasce Julio C. Tello, em Huarochirí, no Peru. Filho de camponeses falantes de quéchua, chegou a Harvard e voltou para estudar as antigas culturas dos Andes.\n\nTello nasceu numa aldeia das montanhas a leste de Lima, em família de lavradores que falava quéchua. Em casa o chamavam de Sharuko, o valente. Em 1893, ainda menino, viajou quatro dias a cavalo com o pai para estudar na capital. O pai morreu pouco depois, e ele teve de se virar.\n\nFez medicina. Um interesse o acompanhava desde a infância: os crânios antigos de Huarochirí com furos feitos por cirurgiões andinos. Muitos mostravam osso novo, sinal de que o paciente tinha sobrevivido. O estudo desses crânios abriu a ele a porta de Harvard, onde se formou em antropologia em 1911.",
+    "Julio C. Tello is born in Huarochirí, Peru. The son of Quechua-speaking farmers, he reached Harvard and returned to study the ancient cultures of the Andes.\n\nTello was born in a mountain village east of Lima, to a family of farmers who spoke Quechua. At home they called him Sharuko, the brave one. In 1893, still a boy, he rode four days with his father to study in the capital. The father died soon after, and he had to fend for himself.\n\nHe studied medicine. One interest had been with him since childhood: the ancient skulls of Huarochirí with holes made by Andean surgeons. Many showed new bone, a sign that the patient had survived. The study of those skulls opened the door of Harvard to him, where he took a degree in anthropology in 1911.",
+    "Nace Julio C. Tello, en Huarochirí, Perú. Hijo de campesinos hablantes de quechua, llegó a Harvard y volvió para estudiar las antiguas culturas de los Andes.\n\nTello nació en un pueblo de las montañas al este de Lima, en una familia de labradores que hablaba quechua. En casa lo llamaban Sharuko, el valiente. En 1893, todavía niño, viajó cuatro días a caballo con su padre para estudiar en la capital. El padre murió poco después, y tuvo que arreglárselas.\n\nEstudió medicina. Un interés lo acompañaba desde la infancia: los cráneos antiguos de Huarochirí con agujeros hechos por cirujanos andinos. Muchos mostraban hueso nuevo, señal de que el paciente había sobrevivido. El estudio de esos cráneos le abrió la puerta de Harvard, donde se graduó en antropología en 1911.",
+    "Naissance de Julio C. Tello, à Huarochirí, au Pérou. Fils de paysans parlant quechua, il arriva à Harvard et revint étudier les anciennes cultures des Andes.\n\nTello naquit dans un village de montagne à l’est de Lima, dans une famille de cultivateurs parlant quechua. À la maison, on l’appelait Sharuko, le vaillant. En 1893, encore enfant, il fit quatre jours à cheval avec son père pour étudier dans la capitale. Le père mourut peu après, et il dut se débrouiller.\n\nIl fit sa médecine. Un sujet l’accompagnait depuis l’enfance : les crânes anciens de Huarochirí percés par des chirurgiens andins. Beaucoup montraient de l’os nouveau, signe que le patient avait survécu. L’étude de ces crânes lui ouvrit la porte de Harvard, où il obtint un diplôme d’anthropologie en 1911."
+   ],
+   "l": [
+    {
+     "u": "/explorers/julio-c-tello",
+     "n": [
+      "Julio C. Tello",
+      "Julio C. Tello",
+      "Julio C. Tello",
+      "Julio C. Tello"
+     ]
+    }
+   ],
+   "img": "Nevado Piramide de Garcilaso desde la laguna Parón.jpg",
+   "a": "PercyDextre",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Pico em forma de pirâmide coberto de neve, com um morro escuro na frente, uma geleira à direita e céu azul-escuro",
+    "Pyramid-shaped peak covered in snow, with a dark hill in front, a glacier on the right and a deep blue sky",
+    "Pico en forma de pirámide cubierto de nieve, con un cerro oscuro delante, un glaciar a la derecha y cielo azul oscuro",
+    "Pic en forme de pyramide couvert de neige, avec une colline sombre devant, un glacier à droite et un ciel bleu foncé"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w32",
+   "d": "1927-10-25",
+   "k": "descob",
+   "th": "terras",
+   "imp": 3,
+   "x": [
+    "A equipe de Julio C. Tello acha em Paracas, no Peru, o primeiro dos 429 fardos funerários de Wari Kayán, com mantos de cerca de dois mil anos.",
+    "Julio C. Tello’s team finds at Paracas, Peru, the first of the 429 funerary bundles of Wari Kayán, with mantles about two thousand years old.",
+    "El equipo de Julio C. Tello halla en Paracas, Perú, el primero de los 429 fardos funerarios de Wari Kayán, con mantos de unos dos mil años.",
+    "L’équipe de Julio C. Tello trouve à Paracas, au Pérou, le premier des 429 ballots funéraires de Wari Kayán, avec des manteaux d’environ deux mille ans."
+   ],
+   "h": [
+    "Os mantos de Paracas saem da areia",
+    "The Paracas mantles come out of the sand",
+    "Los mantos de Paracas salen de la arena",
+    "Les manteaux de Paracas sortent du sable"
+   ],
+   "lx": [
+    "A equipe de Julio C. Tello acha em Paracas, no Peru, o primeiro dos 429 fardos funerários de Wari Kayán, com mantos de cerca de dois mil anos.\n\nTecidos antigos muito finos apareciam à venda em Pisco, e ninguém dizia de onde vinham. Tello seguiu a pista. Em julho de 1925 chegou à península de Paracas e encontrou cemitérios já mexidos por saqueadores. Seu braço direito, Toribio Mejía Xesspe, também falante de quéchua, dirigiu grande parte da escavação.\n\nEm 1927 e 1928 saíram 429 fardos da necrópole de Wari Kayán. Dentro, um corpo sentado num cesto, envolto em camadas de panos bordados com seres voadores, em cores ainda vivas. Eram pessoas enterradas com respeito. Tello as via como avós do Peru, e não como curiosidade.",
+    "Julio C. Tello’s team finds at Paracas, Peru, the first of the 429 funerary bundles of Wari Kayán, with mantles about two thousand years old.\n\nVery fine ancient cloth kept turning up for sale in Pisco, and nobody would say where it came from. Tello followed the trail. In July 1925 he reached the Paracas peninsula and found cemeteries already disturbed by looters. His right hand, Toribio Mejía Xesspe, also a Quechua speaker, ran much of the excavation.\n\nIn 1927 and 1928, 429 bundles came out of the necropolis of Wari Kayán. Inside each was a body seated in a basket, wrapped in layers of cloth embroidered with flying beings, in colours still bright. They were people buried with respect. Tello saw them as grandparents of Peru, not as curiosities.",
+    "El equipo de Julio C. Tello halla en Paracas, Perú, el primero de los 429 fardos funerarios de Wari Kayán, con mantos de unos dos mil años.\n\nTejidos antiguos muy finos aparecían a la venta en Pisco, y nadie decía de dónde venían. Tello siguió la pista. En julio de 1925 llegó a la península de Paracas y encontró cementerios ya removidos por saqueadores. Su mano derecha, Toribio Mejía Xesspe, también hablante de quechua, dirigió gran parte de la excavación.\n\nEn 1927 y 1928 salieron 429 fardos de la necrópolis de Wari Kayán. Dentro, un cuerpo sentado en una cesta, envuelto en capas de telas bordadas con seres voladores, de colores aún vivos. Eran personas enterradas con respeto. Tello las veía como abuelos del Perú, y no como curiosidad.",
+    "L’équipe de Julio C. Tello trouve à Paracas, au Pérou, le premier des 429 ballots funéraires de Wari Kayán, avec des manteaux d’environ deux mille ans.\n\nDes tissus anciens très fins apparaissaient en vente à Pisco, et personne ne disait d’où ils venaient. Tello suivit la piste. En juillet 1925, il atteignit la péninsule de Paracas et trouva des cimetières déjà fouillés par des pilleurs. Son bras droit, Toribio Mejía Xesspe, lui aussi quechuophone, dirigea une grande partie de la fouille.\n\nEn 1927 et 1928, 429 ballots sortirent de la nécropole de Wari Kayán. Dans chacun, un corps assis dans un panier, enveloppé de couches d’étoffes brodées d’êtres volants, aux couleurs encore vives. C’étaient des gens enterrés avec respect. Tello voyait en eux des aïeux du Pérou, et non une curiosité."
+   ],
+   "l": [
+    {
+     "u": "/explorers/julio-c-tello",
+     "n": [
+      "Julio C. Tello",
+      "Julio C. Tello",
+      "Julio C. Tello",
+      "Julio C. Tello"
+     ]
+    }
+   ],
+   "img": "Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 52.JPG",
+   "a": "Diego Delso",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "O beija-flor de Nazca visto do avião: linhas claras desenhando o pássaro no chão de deserto",
+    "The Nazca hummingbird seen from a plane: pale lines tracing the bird on the desert ground",
+    "El colibrí de Nazca visto desde la avioneta: líneas claras que dibujan el pájaro en el suelo del desierto",
+    "Le colibri de Nazca vu d’avion : des lignes claires dessinent l’oiseau sur le sol du désert"
+   ],
+   "lug": [
+    -76.27,
+    -13.85,
+    "a"
+   ]
+  },
+  {
+   "id": "lt-w33",
+   "d": "1947-06-03",
+   "k": "morte",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Morre Julio C. Tello, em Lima. O arqueólogo indígena defendeu que as grandes culturas do Peru nasceram nos próprios Andes.",
+    "Julio C. Tello dies in Lima. The Indigenous archaeologist argued that Peru’s great cultures were born in the Andes themselves.",
+    "Muere Julio C. Tello, en Lima. El arqueólogo indígena defendió que las grandes culturas del Perú nacieron en los propios Andes.",
+    "Mort de Julio C. Tello, à Lima. L’archéologue autochtone défendit l’idée que les grandes cultures du Pérou étaient nées dans les Andes mêmes."
+   ],
+   "h": [
+    "Morre Julio C. Tello",
+    "Julio C. Tello dies",
+    "Muere Julio C. Tello",
+    "Mort de Julio C. Tello"
+   ],
+   "lx": [
+    "Morre Julio C. Tello, em Lima. O arqueólogo indígena defendeu que as grandes culturas do Peru nasceram nos próprios Andes.\n\nDe 1917 até o fim dos anos 1920 Tello foi deputado por Huarochirí. No Congresso, dedicou-se à defesa dos indígenas e à proteção do patrimônio antigo. Em 1924 fundou o Museu de Arqueologia Peruana, onde formou uma geração de pesquisadores.\n\nO presidente que o apoiava, Augusto Leguía, foi derrubado em 1930. Semanas depois, Tello perdeu a direção do museu. Nos anos seguintes Paracas foi saqueada, e muitos tecidos foram parar em coleções no exterior. Ele continuou nas montanhas e nos vales do norte. Em janeiro de 1939 assumiu a direção de um museu novo, onde está enterrado.",
+    "Julio C. Tello dies in Lima. The Indigenous archaeologist argued that Peru’s great cultures were born in the Andes themselves.\n\nFrom 1917 until the end of the 1920s Tello sat in Congress for Huarochirí. There he devoted himself to defending Indigenous people and protecting the ancient heritage. In 1924 he founded the Museum of Peruvian Archaeology, where he trained a generation of researchers.\n\nThe president who backed him, Augusto Leguía, was overthrown in 1930. Weeks later Tello lost the direction of the museum. In the years that followed Paracas was looted, and many textiles ended up in collections abroad. He went on working in the mountains and the northern valleys. In January 1939 he became director of a new museum, where he is buried.",
+    "Muere Julio C. Tello, en Lima. El arqueólogo indígena defendió que las grandes culturas del Perú nacieron en los propios Andes.\n\nDesde 1917 hasta fines de los años veinte, Tello fue diputado por Huarochirí. En el Congreso se dedicó a la defensa de los indígenas y a la protección del patrimonio antiguo. En 1924 fundó el Museo de Arqueología Peruana, donde formó a una generación de investigadores.\n\nEl presidente que lo apoyaba, Augusto Leguía, fue derrocado en 1930. Semanas después, Tello perdió la dirección del museo. En los años siguientes Paracas fue saqueada, y muchos tejidos acabaron en colecciones en el extranjero. Él siguió en las montañas y los valles del norte. En enero de 1939 asumió la dirección de un museo nuevo, donde está enterrado.",
+    "Mort de Julio C. Tello, à Lima. L’archéologue autochtone défendit l’idée que les grandes cultures du Pérou étaient nées dans les Andes mêmes.\n\nDe 1917 à la fin des années 1920, Tello fut député de Huarochirí. Au Congrès, il se consacra à la défense des Autochtones et à la protection du patrimoine ancien. En 1924, il fonda le Musée d’archéologie péruvienne, où il forma une génération de chercheurs.\n\nLe président qui le soutenait, Augusto Leguía, fut renversé en 1930. Quelques semaines plus tard, Tello perdit la direction du musée. Dans les années suivantes, Paracas fut pillée, et beaucoup de tissus finirent dans des collections à l’étranger. Il continua dans les montagnes et les vallées du nord. En janvier 1939, il prit la direction d’un nouveau musée, où il est enterré."
+   ],
+   "l": [
+    {
+     "u": "/explorers/julio-c-tello",
+     "n": [
+      "Julio C. Tello",
+      "Julio C. Tello",
+      "Julio C. Tello",
+      "Julio C. Tello"
+     ]
+    }
+   ],
+   "img": "Nevado Piramide de Garcilaso desde la laguna Parón.jpg",
+   "a": "PercyDextre",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Pico em forma de pirâmide coberto de neve, com um morro escuro na frente, uma geleira à direita e céu azul-escuro",
+    "Pyramid-shaped peak covered in snow, with a dark hill in front, a glacier on the right and a deep blue sky",
+    "Pico en forma de pirámide cubierto de nieve, con un cerro oscuro delante, un glaciar a la derecha y cielo azul oscuro",
+    "Pic en forme de pyramide couvert de neige, avec une colline sombre devant, un glacier à droite et un ciel bleu foncé"
+   ],
+   "lug": null
+  },
+  {
+   "id": "lt-w35",
+   "d": "1865-04-10",
+   "k": "morte",
+   "th": "terras",
+   "imp": 1,
+   "x": [
+    "Morre Shoqan Walikhanov, aos 29 anos, na região de Altyn-Emel, no atual Cazaquistão. Foi o primeiro a pôr no papel trechos do Manas, o grande poema dos quirguizes.",
+    "Shoqan Walikhanov dies aged 29 in the Altyn-Emel area, in today’s Kazakhstan. He was the first to put on paper parts of Manas, the great poem of the Kyrgyz.",
+    "Muere Shoqan Walikhanov, a los 29 años, en la zona de Altyn-Emel, en el actual Kazajistán. Fue el primero en poner por escrito partes del Manas, el gran poema de los kirguises.",
+    "Mort de Shoqan Walikhanov, à 29 ans, dans la région d’Altyn-Emel, dans l’actuel Kazakhstan. Il fut le premier à mettre par écrit des passages du Manas, le grand poème des Kirghizes."
+   ],
+   "h": [
+    "Morre Shoqan Walikhanov",
+    "Shoqan Walikhanov dies",
+    "Muere Shoqan Walikhanov",
+    "Mort de Shoqan Walikhanov"
+   ],
+   "lx": [
+    "Morre Shoqan Walikhanov, aos 29 anos, na região de Altyn-Emel, no atual Cazaquistão. Foi o primeiro a pôr no papel trechos do Manas, o grande poema dos quirguizes.\n\nEm São Petersburgo ele foi recebido pelo czar e virou celebridade. Mas os relatórios de Walikhanov serviam também aos generais que avançavam sobre a Ásia Central, e ele sabia disso.\n\nEm 1864 acompanhou o general Mikhail Cherniaev na conquista do sul do atual Cazaquistão. Segundo o relato mais aceito, a brutalidade contra a população o fez romper com o general e ir embora. Doente dos pulmões, passou os últimos meses no acampamento do sultão Tezek, com cuja irmã se casou. Morreu ali, aos 29 anos.",
+    "Shoqan Walikhanov dies aged 29 in the Altyn-Emel area, in today’s Kazakhstan. He was the first to put on paper parts of Manas, the great poem of the Kyrgyz.\n\nIn St Petersburg he was received by the tsar and became a celebrity. But Walikhanov’s reports also served the generals who were advancing into Central Asia, and he knew it.\n\nIn 1864 he went with General Mikhail Chernyaev on the conquest of the south of today’s Kazakhstan. By the most accepted account, brutality towards the population made him break with the general and leave. Ill in the lungs, he spent his last months in the camp of Sultan Tezek, whose sister he married. He died there, aged 29.",
+    "Muere Shoqan Walikhanov, a los 29 años, en la zona de Altyn-Emel, en el actual Kazajistán. Fue el primero en poner por escrito partes del Manas, el gran poema de los kirguises.\n\nEn San Petersburgo lo recibió el zar y se volvió una celebridad. Pero los informes de Walikhanov servían también a los generales que avanzaban sobre Asia Central, y él lo sabía.\n\nEn 1864 acompañó al general Mijaíl Cherniáyev en la conquista del sur del actual Kazajistán. Según el relato más aceptado, la brutalidad contra la población lo hizo romper con el general y marcharse. Enfermo de los pulmones, pasó sus últimos meses en el campamento del sultán Tezek, con cuya hermana se casó. Murió allí, a los 29 años.",
+    "Mort de Shoqan Walikhanov, à 29 ans, dans la région d’Altyn-Emel, dans l’actuel Kazakhstan. Il fut le premier à mettre par écrit des passages du Manas, le grand poème des Kirghizes.\n\nÀ Saint-Pétersbourg, il fut reçu par le tsar et devint une célébrité. Mais les rapports de Walikhanov servaient aussi les généraux qui avançaient en Asie centrale, et il le savait.\n\nEn 1864, il accompagna le général Mikhaïl Tcherniaïev dans la conquête du sud du Kazakhstan actuel. Selon le récit le plus admis, la brutalité envers la population le fit rompre avec le général et partir. Malade des poumons, il passa ses derniers mois au campement du sultan Tezek, dont il épousa la sœur. Il y mourut, à 29 ans."
+   ],
+   "l": [
+    {
+     "u": "/explorers/shoqan-walikhanov",
+     "n": [
+      "Shoqan Walikhanov",
+      "Shoqan Walikhanov",
+      "Shoqan Walikhanov",
+      "Shoqan Walikhanov"
+     ]
+    }
+   ],
+   "img": "Riding at Song Kol lake.jpg",
+   "a": "Kondephy",
+   "c": "CC BY-SA 4.0",
+   "alt": [
+    "Dois cavaleiros numa estrada de terra à beira do lago Song-Kul, com pasto seco, água azul, montanhas ao longe e nuvens brancas",
+    "Two riders on a dirt track beside Song-Kul Lake, with dry pasture, blue water, distant mountains and white clouds",
+    "Dos jinetes en un camino de tierra junto al lago Song-Kul, con pasto seco, agua azul, montañas a lo lejos y nubes blancas",
+    "Deux cavaliers sur une piste de terre au bord du lac Song-Kul, avec des pâturages secs, l’eau bleue, des montagnes au loin et des nuages blancs"
+   ],
+   "lug": null
+  }
+ ],
+ "ligar": [
+  {
+   "lt": "n59",
+   "nd": "01-30 1948",
+   "tem": "Orville Wright",
+   "l": {
+    "u": "/explorers/wright-brothers",
+    "n": [
+     "Irmãos Wright",
+     "Wright brothers",
+     "Hermanos Wright",
+     "Frères Wright"
+    ]
+   }
+  },
+  {
+   "lt": "n707",
+   "nd": "12-17 1903",
+   "tem": "Orville e Wilbur",
+   "l": {
+    "u": "/explorers/wright-brothers",
+    "n": [
+     "Irmãos Wright",
+     "Wright brothers",
+     "Hermanos Wright",
+     "Frères Wright"
+    ]
+   }
+  },
+  {
+   "lt": "n193",
+   "nd": "04-06 1969",
+   "tem": "Wally Herbert",
+   "l": {
+    "u": "/explorers/wally-herbert",
+    "n": [
+     "Wally Herbert",
+     "Wally Herbert",
+     "Wally Herbert",
+     "Wally Herbert"
+    ]
+   }
+  },
+  {
+   "lt": "n192",
+   "nd": "04-06 1909",
+   "tem": "Peary",
+   "l": {
+    "u": "/explorers/ootah-egingwah-seegloo-ooqueah",
+    "n": [
+     "Ootah, Egingwah, Seegloo e Ooqueah",
+     "Ootah, Egingwah, Seegloo and Ooqueah",
+     "Ootah, Egingwah, Seegloo y Ooqueah",
+     "Ootah, Egingwah, Seegloo et Ooqueah"
+    ]
+   }
+  },
+  {
+   "lt": "n642",
+   "nd": "11-15 1868",
+   "tem": "Racoviță",
+   "l": {
+    "u": "/explorers/emil-racovita",
+    "n": [
+     "Emil Racoviță",
+     "Emil Racoviță",
+     "Emil Racoviță",
+     "Emil Racoviță"
+    ]
+   }
+  },
+  {
+   "lt": "n605",
+   "nd": "10-27 1858",
+   "tem": "Ida Pfeiffer",
+   "l": {
+    "u": "/explorers/ida-pfeiffer",
+    "n": [
+     "Ida Pfeiffer",
+     "Ida Pfeiffer",
+     "Ida Pfeiffer",
+     "Ida Pfeiffer"
+    ]
+   }
+  },
+  {
+   "lt": "n358",
+   "nd": null,
+   "tem": "Ojeda",
+   "l": {
+    "u": "/explorers/alonso-de-hojeda",
+    "n": [
+     "Alonso de Hojeda",
+     "Alonso de Hojeda",
+     "Alonso de Hojeda",
+     "Alonso de Hojeda"
+    ]
+   }
+  },
+  {
+   "lt": "n116",
+   "nd": null,
+   "tem": "Ojeda",
+   "l": {
+    "u": "/explorers/alonso-de-hojeda",
+    "n": [
+     "Alonso de Hojeda",
+     "Alonso de Hojeda",
+     "Alonso de Hojeda",
+     "Alonso de Hojeda"
+    ]
+   }
+  },
+  {
+   "lt": "n372",
+   "nd": null,
+   "tem": "Sikdar",
+   "l": {
+    "u": "/explorers/radhanath-sikdar",
+    "n": [
+     "Radhanath Sikdar",
+     "Radhanath Sikdar",
+     "Radhanath Sikdar",
+     "Radhanath Sikdar"
+    ]
+   }
+  }
+ ]
+}
