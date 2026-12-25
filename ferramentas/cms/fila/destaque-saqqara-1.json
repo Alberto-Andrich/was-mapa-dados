@@ -1,8 +1,8 @@
 {
- "colecao": "__ID_colecao__",
+ "colecao": "6b2dbfd092479ff5b0b93380",
  "itens": [
   {
-   "id": "__ID_destaque__",
+   "id": "6b2dbfe2ed8b52f3a9e8a4bb",
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "fieldData": {
     "name": "Egito anuncia três sarcófagos ligados a um filho de Ramsés II",
@@ -20,7 +20,7 @@
    }
   },
   {
-   "id": "__ID_destaque__",
+   "id": "6b2dbfe2ed8b52f3a9e8a4bb",
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "fieldData": {
     "name": "Egypt unveils three sarcophagi linked to a son of Ramses II",
@@ -38,7 +38,7 @@
    }
   },
   {
-   "id": "__ID_destaque__",
+   "id": "6b2dbfe2ed8b52f3a9e8a4bb",
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "fieldData": {
     "name": "Egipto anuncia tres sarcófagos ligados a un hijo de Ramsés II",
@@ -56,7 +56,7 @@
    }
   },
   {
-   "id": "__ID_destaque__",
+   "id": "6b2dbfe2ed8b52f3a9e8a4bb",
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "fieldData": {
     "name": "L’Égypte dévoile trois sarcophages liés à un fils de Ramsès II",

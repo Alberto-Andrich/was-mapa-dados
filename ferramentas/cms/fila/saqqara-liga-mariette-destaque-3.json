@@ -1,8 +1,8 @@
 {
- "colecao": "__ID_colecao__",
+ "colecao": "6b2dbfd092479ff5b0b93380",
  "itens": [
   {
-   "id": "__ID_destaque__",
+   "id": "6b2dbfe2ed8b52f3a9e8a4bb",
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "saqqara-khaemwaset",
    "lingua": "pt",
@@ -19,7 +19,7 @@
    }
   },
   {
-   "id": "__ID_destaque__",
+   "id": "6b2dbfe2ed8b52f3a9e8a4bb",
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "saqqara-khaemwaset",
    "lingua": "en",
@@ -36,7 +36,7 @@
    }
   },
   {
-   "id": "__ID_destaque__",
+   "id": "6b2dbfe2ed8b52f3a9e8a4bb",
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "saqqara-khaemwaset",
    "lingua": "es",
@@ -53,7 +53,7 @@
    }
   },
   {
-   "id": "__ID_destaque__",
+   "id": "6b2dbfe2ed8b52f3a9e8a4bb",
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "saqqara-khaemwaset",
    "lingua": "fr",
