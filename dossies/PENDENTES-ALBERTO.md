@@ -482,3 +482,5 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - BLOCO 3 dos territórios: 9 prontos (Anguila fora: a lista oficial de vistos só abre no navegador), em segunda leitura.
 - MAPA v101: 15 fichas a mudar por segurança, em segunda leitura (dossies/conferencia-seguranca/MAPA-CAMADAS-2026-12-25.md).
 - FOTOS LOTE 3: busca pronta, escolha em andamento.
+- 16h27 e 16h29: PUBLICADO 2 vezes: mapa v101 (28 fichas), 9 territórios (222), fotos do lote 3 (36 guias) e reforço (Madeira, Éfeso). PERGUNTA NOVA 15: card do guia no mapa mostrar também fechamentos (Huascarán, Fuji, Manaslu, Tubbataha). Todas as perguntas abertas: RELATORIO-PENDENCIAS-2026-12-25-1640.md.
+- FIM DO WAS INICIAL 78. Próximo: WAS Inicial 79.
