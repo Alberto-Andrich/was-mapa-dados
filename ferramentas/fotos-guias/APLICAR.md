@@ -38,7 +38,24 @@ Só gravar depois que o build da Cloudflare do passo 1 terminar. Publicar o espe
 1. a galeria tem o mesmo desenho da de `frasassi-caves` (colunas, altura das fotos, espaços);
 2. foto sem esticar, no claro e no escuro, no celular e no computador; tocar na foto abre a ampliada.
 
-Deu certo: `modo=gravar` sem `guias` faz o resto (uns 10 minutos, estimativa; pula os que já têm galeria). Publicar só o espelho.
+Deu certo: `modo=gravar` sem `guias` faz o resto (uns 10 minutos, estimativa; pula os que já têm esta mesma galeria). Publicar só o espelho.
+
+## Mosaico completo, foto ampliada e mapa reserva (24/12/2026, noite)
+**Galeria.** `galeria.py` agora escolhe as colunas pelo número de fotos, sem espaço vazio: 2 = 2 colunas; 3 = 3; 4 = 2 x 2; 5 = 3 + 2; celular (até 767 px) = 1. O CSS vai no `<style>` da própria seção.
+`modo=gravar` **troca** a galeria antiga deste script pela nova, no mesmo lugar, sem desfazer antes (o log diz TROCADA). Galeria igual é pulada; galeria feita à mão ou de outro lote não é tocada.
+
+Ordem:
+1. Subir os arquivos e esperar o build da Cloudflare (`v1/site/emb-galeria-1.0.1.js`, `v1/mini/mini-mapa-destinos-v83.js`, `v1/mini/reserva-1.0.0.svg`).
+2. Corrigir a petra: `gh api -X POST $R -f ref=main -f 'inputs[modo]=gravar' -f 'inputs[lote]=01' -f 'inputs[guias]=petra'` (`$R` é o do passo 4). Publicar o espelho e olhar.
+3. Bom? O mesmo comando sem `guias` faz os outros 59.
+4. Foto ampliada: no Designer, Destinos Template, no Code Embed que carrega `emb-galeria-1.0.0.js`, trocar por `emb-galeria-1.0.1.js` (é a única troca). Vale para todos os guias com galeria.
+5. Mini-mapa: no rodapé do modelo Destinos (página `6b0837c91c01a8c7356ac753`), trocar `mini-mapa-destinos-v82.js` por `mini-mapa-destinos-v83.js`. Detalhes em `v1/mini/LEIA.md`.
+6. Publicar só o espelho e olhar um guia no claro e no escuro.
+
+Desfazer: voltar o número no embed (1.0.0) e no rodapé (v82); galeria: `modo=desfazer`.
+
+Falta decidir: em petra, o corte da foto do camelo (`Camel_in_front_of_the_Treasury`, foco 50 50) mostra só a cabeça dele, e a legenda fala do camelo. O foco 50 100 resolve; muda também o corte no mapa.
+Fora do lote 1: `peruacu` (2 fotos) foi gravado com a grade antiga e continua com um vazio. O gerador dele já faz a nova; falta gerar e gravar de novo, se ninguém tiver corrigido o texto no CMS depois.
 
 ## Desfazer
 - **Páginas:** `modo=desfazer` (com ou sem `guias`). Tira só a galeria que o script pôs e deixa qualquer correção feita depois. Publicar o espelho.
@@ -54,8 +71,8 @@ Quando a foto entra no corpo do guia, o mapa esquece o foco e corta pelo meio. N
 ```
 
 ## Achado no site, já existia
-- Foto ampliada repete a legenda, porque `emb-galeria-1.0.0.js` soma alt e legenda, e em todas as galerias os dois são quase iguais. Corrigir numa versão 1.0.1 (o embed do modelo Destinos teria de apontar para ela).
-- No tema claro, no teste local, as setas ‹ › da ampliada ficam escuras sobre fundo escuro. Conferir no espelho.
+- (Corrigido na 1.0.1, falta trocar o embed.) Foto ampliada repete a legenda, porque `emb-galeria-1.0.0.js` soma alt e legenda, e em todas as galerias os dois são quase iguais. Corrigir numa versão 1.0.1 (o embed do modelo Destinos teria de apontar para ela).
+- (Corrigido na 1.0.1.) No tema claro, no teste local, as setas ‹ › da ampliada ficam escuras sobre fundo escuro. Conferir no espelho.
 - A legenda no tema claro dá 4,46 de contraste nas seções mais escuras (o mínimo é 4,5). A nossa galeria já corrige para 5,27; as outras dependem do tema.
 
 ## Próximos lotes
