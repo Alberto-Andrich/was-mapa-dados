@@ -476,3 +476,9 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - EM ANDAMENTO: avisos das outras camadas do mapa contra os guias; 10 territórios (bloco 3); fotos do lote 3 (44 guias, busca rodando); 2 exploradores (lote-w78, esperando ele liberar a leitura de páginas na tela).
 - 15h10: LOTE W78 (Niède Guidon e Keish) em segunda leitura. Retratos no Commons: de Guidon, nenhum com identificação segura (as 2 fotos do Senado que citam o nome dela mostram uma entrega de diploma sem dizer quem é a mulher: NÃO usar); de Keish, a placa oficial do Canadá ("Jim Mason plaque.jpg", CC BY 2.0, Bess Sadler) serve.
 - PERGUNTAS NOVAS: (a) ícone de Niède Guidon: usar o de exploração e ciência, que já temos (explorar-ciencia-1.svg)? (b) ele tem ou consegue, com autorização, um retrato de Niède Guidon (Fumdham)?
+- 15h31 e 15h33: PUBLICADO 2 vezes (espelho e oficial, atrás do porteiro): RADAR, 9 assuntos relidos em 25/12, 4 línguas, conferidos por segundo leitor (36 itens "igual"). Próxima revisão: 24/1. "Viajar em tempos de tensão" pede releitura do alerta e dos voos em 28 a 30/12. Falta: wildlife-comebacks-2026 (o corpo é de novembro e não fala da baleia-sei nem do órix); Himalaia e gripe aviária vencem em 4 e 5/1.
+- FERRAMENTA: `bash ferramentas/cms/ver-oficial.sh` mostra o que o público vê no domínio oficial (teaser e desvios). Usar antes e depois de publicar.
+- LOTE W78: segunda leitura aprovou os dois textos. As 3 fotos já estão em v1/leves-h. Faltam: reler licenças, criar itens, categorias cat-5, ver na tela. PERGUNTA: somar Keish também a "Heróis Invisíveis", como Sacagawea?
+- BLOCO 3 dos territórios: 9 prontos (Anguila fora: a lista oficial de vistos só abre no navegador), em segunda leitura.
+- MAPA v101: 15 fichas a mudar por segurança, em segunda leitura (dossies/conferencia-seguranca/MAPA-CAMADAS-2026-12-25.md).
+- FOTOS LOTE 3: busca pronta, escolha em andamento.
