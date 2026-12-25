@@ -382,3 +382,5 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 20h57: CERTIFICADO DE GRATIDÃO da primeira década: piloto ENTREGUE (ferramentas/certificado/decada.py, numeração WAS-10-NNN, sem 13). PERGUNTAS: texto e título aprovados? numeração dos fotógrafos: proposta WAS-FT-001.
 - "Destaque do Plantão" montado em arquivo; o destaque automático antigo do Plantão passa a se chamar "Em foco".
 - Menu: grupo "Antes de viajar" vira "Viajar com segurança" (para não repetir com "Antes de embarcar"). AVISAR.
+- 24/12 21h08: NUMERAÇÃO DOS FOTÓGRAFOS decidida: cinco dígitos, 00.001 a 99.999, padrão que não muda mais. No certificado: WAS-FT-00.001 (faz.py já formata e recusa o 13).
+- 24/12 21h09: CERTIFICADO DE GRATIDÃO: título e texto APROVADOS por ele. Falta a lista de nomes para emitir.

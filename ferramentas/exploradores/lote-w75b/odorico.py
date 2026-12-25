@@ -9,7 +9,7 @@ P = dict(
  kicker=L('Grandes travessias · c. 1280–1331', 'Great crossings · c. 1280–1331', 'Grandes travesías · c. 1280–1331', 'Grandes traversées · v. 1280–1331'),
  ordem=L('Pordenone, Odorico de', 'Pordenone, Odoric of', 'Pordenone, Odorico de', 'Pordenone, Odoric de'),
  paises='it', pais_principal='it', nasc='', morte='1331-01-14', sameAs=['https://en.wikipedia.org/wiki/Odoric_of_Pordenone'],
- nacionalidade=L('Friulano (atual Itália)', 'Friulian (now Italy)', 'Friulano (actual Italia)', 'Frioulan (Italie actuelle)'), publicado_em='2026-12-27T12:07:00', imgs=dict(main='relatio', sec='potala'),
+ nacionalidade=L('Friulano (atual Itália)', 'Friulian (now Italy)', 'Friulano (actual Italia)', 'Frioulan (Italie actuelle)'), publicado_em='2026-12-24T12:24:00', imgs=dict(main='relatio', sec='potala'),
  resumo=L('Frade franciscano que foi da Itália à China por mar, viveu três anos na capital dos mongóis e voltou por terra. Ditou um relato curto e vivo, copiado em toda a Europa. Talvez tenha passado pelo Tibete, talvez só tenha ouvido falar.',
           'Franciscan friar who went from Italy to China by sea, lived three years in the Mongol capital and came back overland. He dictated a short, vivid account that was copied all over Europe. He may have passed through Tibet, or only heard of it.',
           'Fraile franciscano que fue de Italia a China por mar, vivió tres años en la capital de los mongoles y volvió por tierra. Dictó un relato corto y vivo, copiado en toda Europa. Quizá pasó por el Tíbet, quizá solo oyó hablar de él.',

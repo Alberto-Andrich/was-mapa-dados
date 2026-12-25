@@ -1,4 +1,4 @@
-# Fotos do lote W75b de Grandes exploradores (2026-12-27). Mesmo formato de ferramentas/fotos-leves/commons-capas-2.txt:
+# Fotos do lote W75b de Grandes exploradores (2026-12-24). Mesmo formato de ferramentas/fotos-leves/commons-capas-2.txt:
 # 1 nome de arquivo do Commons por linha; # é ignorado. Saída: v1/leves-h/<chave>-1600.webp e -800.webp.
 # Ordem do comentário: perfil, posição | chave | crédito com autor e licença | página no Commons | nota.
 

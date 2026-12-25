@@ -1,9 +1,12 @@
 # Certificado de agradecimento a fotógrafos (WAS), formato 3: a foto aparece INTEIRA, sem corte, num espaço reservado. 23/12/2026, pedido do Alberto 12h15.
 # uso: python3 -B faz.py <foto> <autor> <título da foto> <onde aparece no site> <licença> <número> <data> <saída sem extensão>
-# A4 deitado, 300 dpi. Serve para foto horizontal, vertical, quadrada e panorâmica. Números nunca usam o 13.
+# A4 deitado, 300 dpi. Serve para foto horizontal, vertical, quadrada e panorâmica. Número: WAS-FT-00.001 a WAS-FT-99.999 (Alberto, 24/12/2026 21h08; o padrão não muda mais). Passe só o número (1 ou 00.001). O 13 nunca é usado.
 import sys,os,math
 from PIL import Image,ImageDraw,ImageFont
 R=os.path.abspath(os.path.join(os.path.dirname(__file__),'../..'))+'/'; foto,nome,tit,onde,lic,num,data,sai=sys.argv[1:9]
+nn=int(num.upper().replace('WAS-FT-','').replace('.',''))
+if not 1<=nn<=99999 or nn==13: sys.exit('número fora do padrão (1 a 99.999, sem o 13)')
+num=f'WAS-FT-{nn//1000:02d}.{nn%1000:03d}'
 W,H=3508,2480; FUNDO=(10,17,34); RED=(170,12,12); VM=(224,48,48); BR=(255,255,255); TX=(226,230,235); CL=(168,176,186)
 MONT='/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf'
 def ft(t,w): f=ImageFont.truetype(MONT,t); f.set_variation_by_axes([w]); return f
