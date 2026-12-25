@@ -1,4 +1,6 @@
 #!/bin/bash
+set -- "$(basename "$1")" "${@:2}"  # aceita nome ou caminho (25/12: caminho inteiro falhava e mandava e-mail de erro)
+[ -f "$(dirname "$0")/fila/$1" ] || { echo "nao existe na fila: $1"; exit 1; }
 # 25/12/2026: o GitHub pode demorar minutos para criar a execução e só guarda UMA na espera (a do meio é cancelada). Agora espera a execução DESTA fila nascer e terminar.
 # uso: disp.sh fila.json  (espera não haver pendente e dispara; depois espera terminar se $2=fim)
 R=Alberto-Andrich/was-mapa-dados
