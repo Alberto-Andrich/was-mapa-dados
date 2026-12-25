@@ -474,3 +474,5 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - RADAR: 9 dos 13 assuntos são de 27/11 e passam de 30 dias em 27/12. Releitura em ferramentas/radar-2026-12-25 (em andamento).
 - TESTE: Radar em inglês (claro, tablet), certo; página 404 em francês e histórias em pt, en e fr (claro, celular), certas. Falta Radar em espanhol e amostras no escuro.
 - EM ANDAMENTO: avisos das outras camadas do mapa contra os guias; 10 territórios (bloco 3); fotos do lote 3 (44 guias, busca rodando); 2 exploradores (lote-w78, esperando ele liberar a leitura de páginas na tela).
+- 15h10: LOTE W78 (Niède Guidon e Keish) em segunda leitura. Retratos no Commons: de Guidon, nenhum com identificação segura (as 2 fotos do Senado que citam o nome dela mostram uma entrega de diploma sem dizer quem é a mulher: NÃO usar); de Keish, a placa oficial do Canadá ("Jim Mason plaque.jpg", CC BY 2.0, Bess Sadler) serve.
+- PERGUNTAS NOVAS: (a) ícone de Niède Guidon: usar o de exploração e ciência, que já temos (explorar-ciencia-1.svg)? (b) ele tem ou consegue, com autorização, um retrato de Niède Guidon (Fumdham)?
