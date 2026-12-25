@@ -63,6 +63,10 @@ const VAZIO = { element(e) { if (!(e.getAttribute('content') || '').trim()) e.re
 // 24/12/2026: nas listas (Sobreviventes, Mistérios, Perrengues...), o Webflow escreve o link do cartão sem o fim do endereço; o script corrige na tela, e aqui corrigimos no código, para o buscador.
 const LISTAS = /^(?:\/(?:en|es|fr))?\/(?:survivors|unsolved-mysteries|mishaps|accidental-discoveries)$/;
 const CARTAO = { element(e) { const h = (e.getAttribute('href') || '').replace(/\/$/, ''), s = e.getAttribute('data-slug') || ''; if (LISTAS.test(h) && /^[a-z0-9-]+$/.test(s)) { e.setAttribute('href', h + '/' + s); e.removeAttribute('aria-current'); } } };
+// 25/12/2026: o H1 da home e do mapa sai do Webflow em português nas 4 línguas (está num código embutido; o script traduz só na tela). Aqui o buscador já recebe na língua da página.
+const H1 = { capa: { en: "World Adventure Society: the Adventure Map, with parks, great summits, diving, treks, long trails, the poles, crossings, bike, off-road, expeditions and whales", es: "World Adventure Society: el Mapa de la aventura, con parques, grandes cumbres, buceo, trekkings, grandes senderos, polos, travesías, bici, off-road, expediciones y ballenas", fr: "World Adventure Society : la Carte de l’aventure, avec parcs, grands sommets, plongée, treks, grands sentiers, pôles, traversées, vélo, tout-terrain, expéditions et baleines" },
+  mapa: { en: "World Adventure Map: national parks, protected areas, great summits and whales", es: "Mapa de la aventura en el mundo: parques nacionales, áreas protegidas, grandes cumbres y ballenas", fr: "Carte de l’aventure dans le monde : parcs nationaux, aires protégées, grands sommets et baleines" } };
+const titulo = (k, url) => ({ element(e) { const m = url.pathname.match(/^\/(en|es|fr)(?:\/|$)/); if (m) e.setInnerContent(H1[k][m[1]]); } });
 export function completa(r, url, ensaio) {
   if (typeof HTMLRewriter === 'undefined' || r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return r;
   try {
@@ -71,6 +75,7 @@ export function completa(r, url, ensaio) {
     return new HTMLRewriter()
       .on('link[rel="canonical"]', { element() { tem = true; } })
       .on('meta[property="og:image"]', VAZIO).on('meta[property="twitter:image"]', VAZIO).on('a[data-slug]', CARTAO) // 24/12/2026: o Webflow escreve uma etiqueta vazia antes da nossa, e a prévia podia sair sem foto
+      .on('.wascapa h1.so-leitor', titulo('capa', url)).on('.wasmapa h1.so-leitor', titulo('mapa', url))
       .on('head', { element(e) { e.onEndTag(f => { if (!tem) f.before('<link rel="canonical" href="' + canon.replace(/&/g, '&amp;') + '">', { html: true }); f.before('<script defer src="' + MEDICAO + '"' + (ensaio ? ' data-ensaio' : '') + '></script>', { html: true }); }); } })
       .transform(r);
   } catch (e) { return r; }
