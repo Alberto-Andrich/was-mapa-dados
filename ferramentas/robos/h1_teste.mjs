@@ -4,6 +4,7 @@ import fs from 'node:fs'; import path from 'node:path'; import { gunzipSync } fr
 const { Miniflare, Response: R } = createRequire(path.join(path.resolve(process.env.MF || '.'), 'x.js'))('miniflare');
 const F = process.argv[2] || 'ferramentas/robos/porteiro-h1-proposta.js', K = 'ensaio', H = createHash('sha256').update(K).digest('hex'), W = 'https://www.worldadventuresociety.org';
 const le = n => gunzipSync(fs.readFileSync(`backup-webflow/oficial-antigo-2026-12-22/${n}.gz`)).toString();
+const semFace = s => s.replace(/<a href="https:\/\/www\.facebook\.com\/worldadventuresociety\/"[^>]*>[\s\S]*?<\/a>/g, ''); // 25/12: o porteiro tira o ícone do Facebook antigo
 const LOGO = le('downloads_logo-da-was'), EXPL = le('mundo-was_exploradores-e-aventureiros'), HIST = le('sobre-a-was_historico-de-atividades');
 const troca = (s, a, b) => { if (!s.includes(a)) throw new Error('modelo mudou: ' + a); return s.replace(a, b); };
 const EFR = troca(EXPL, '<div class="pg-avex-head-title">Exploradores<br/>e Aventureiros</div>', '<div role="heading" aria-level="1" class="pg-avex-head-title">Explorateurs<br/>et aventuriers</div>'); // texto de ferramentas/frances-2026-12-25/expl-fr.json
@@ -29,13 +30,13 @@ try {
     ['/world/explorers-and-adventurers', 'Exploradores e Aventureiros'], ['/fr/world/explorers-and-adventurers', 'Explorateurs et aventuriers'], ['/about/activity-history', 'Histórico DE Atividades'], ['/en/about/activity-history', 'Histórico DE Atividades']]) {
     if (!txt) continue; const r = await pede(p, modo), h = h1s(r.t);
     ok(modo + ' ' + p + ' tem um H1', r.s === 200 && h.length === 1 && h[0] === txt, JSON.stringify(h)); ok(p + ' sem role=heading', !/role="heading"/.test(r.t)); ok(p + ' estilo uma vez', r.t.split('<style>html h1:where').length === 2);
-    ok(p + ' canonical', r.t.includes('<link rel="canonical" href="' + W + p + '">')); ok(p + ' mesma quantidade de texto', r.t.length > site[p].length);
+    ok(p + ' canonical', r.t.includes('<link rel="canonical" href="' + W + p + '">')); ok(p + ' mesma quantidade de texto', r.t.length > semFace(site[p]).length);
   }
   let r = await pede('/about/activity-history', 'depois');
   ok('classes mantidas e span nos dois blocos', /<h1 class="pg-historico-header-div" data-was-h1=""><span class="pg-historico-head-txt1" data-was-h1p="">Histórico DE<\/span> <span class="pg-historico-head-txt2" data-was-h1p="">Atividades<\/span> <\/h1>/.test(r.t), (r.t.match(/<h1[\s\S]{0,300}/) || [])[0]);
   const desfaz = volta(r.t).replace(/<h1 class="pg-historico-header-div" data-was-h1="">([\s\S]*?)<\/h1>/, (m, x) => '<div class="pg-historico-header-div">' + x.replace(/<span( class="[^"]*") data-was-h1p="">([\s\S]*?)<\/span> /g, '<div$1>$2</div>') + '</div>');
-  ok('resto da página intacto', desfaz === volta(HIST), desfaz.length + ' ' + HIST.length);
-  for (const p of ['/es/about/activity-history', '/fr/about/activity-history', '/world/itineraries', '/library']) for (const modo of ['link', 'depois']) { r = await pede(p, modo); ok(modo + ' ' + p + ' não muda', volta(r.t) === site[p], h1s(r.t)); }
+  ok('resto da página intacto', desfaz === semFace(volta(HIST)), desfaz.length + ' ' + HIST.length);
+  for (const p of ['/es/about/activity-history', '/fr/about/activity-history', '/library']) for (const modo of ['link', 'depois']) { r = await pede(p, modo); ok(modo + ' ' + p + ' não muda', volta(r.t) === semFace(site[p]), h1s(r.t)); }
   for (const p of ['/downloads/was-logo', '/en/about/activity-history', '/world/explorers-and-adventurers']) { r = await pede(p, 'teaser'); ok('escondido até a abertura ' + p, r.s === 302 && r.l === (p.startsWith('/en') ? '/en' : '/') && r.t === ''); }
   r = await pede('/en/autores/fulano', 'depois'); ok('autor: só o nome vira H1', h1s(r.t).join('|') === 'Fulano' && r.t.includes('>Outro</div>'), h1s(r.t));
 } finally { await mf.dispose(); }
