@@ -393,3 +393,4 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 24/12 22h36: NO AR: Destaque do Plantão, guia de Saqqara, 9 exploradores (Mariette e W75b), 60 galerias. 23h09: 14 exploradores (W75c), total 301, e mapa v99. PEDIDO A ELE: abrir o mapa no celular e no computador (o navegador daqui não desenha o mapa).
 - Cloudflare: build com 20.106 arquivos passou; o teto agora é 100 mil.
 - Khaemwaset e o Destaque: reler a notícia em 28 e 30/12.
+- 24/12 23h35: REGRA PERMANENTE dos números dos teasers: até 1.000 de 100 em 100; de 1.000 a 20.000 de 500 em 500; acima de 20.000 de 1.000 em 1.000 (ferramentas/teaser/REGRA-NUMEROS.md). Áreas protegidas = 10.500+. Teaser 3.1.17.
