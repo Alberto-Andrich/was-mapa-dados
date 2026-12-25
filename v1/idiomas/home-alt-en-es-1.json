@@ -1,0 +1,94 @@
+{
+"v": 1,
+"nota": "EN e ES da HOME (25/12/2026): textos alternativos que faltavam em i18n/legendas/home.json. Chave = texto exato em PT; valor = [en, es]. Lido por v1/site/home-fr-1.1.0.js. Desfazer: voltar a home-fr-1.0.0.js no rodapé da Home. Não editar: fazer versão nova.",
+"alt": {
+"O convés do Thistlegorm coberto de corais, com uma escada de ferro e peixes na água azul": [
+"The coral-covered deck of the Thistlegorm, with an iron ladder and fish in the blue water",
+"La cubierta del Thistlegorm, llena de corales, con una escalera de hierro y peces en el agua azul"
+],
+"Fotógrafo com uma lente Canon 200-400mm registrando pessoas em caiaques em um lago no Canadá.": [
+"Photographer with a Canon 200-400mm lens capturing people in kayaks on a lake in Canada.",
+"Fotógrafo con un objetivo Canon 200-400mm retratando a personas en kayak en un lago de Canadá."
+],
+"Fotógrafo com uma lente Canon 200-400mm registrando pessoas em cqiaques em lago no Canadá.": [
+"Photographer with a Canon 200-400mm lens capturing people in kayaks on a lake in Canada.",
+"Fotógrafo con un objetivo Canon 200-400mm retratando a personas en kayak en un lago de Canadá."
+],
+"O Castelo de Chillon na beira do lago de Genebra, com os picos dos Dents du Midi ao fundo": [
+"Chillon Castle on the shore of Lake Geneva, with the peaks of the Dents du Midi in the background",
+"El castillo de Chillon a orillas del lago de Ginebra, con los picos de los Dents du Midi al fondo"
+],
+"O cume nevado do Aconcágua, com paredes de rocha escura, fotografado de frente a partir de um helicóptero, sob céu azul": [
+"The snowy summit of Aconcagua, with walls of dark rock, photographed head-on from a helicopter under a blue sky",
+"La cumbre nevada del Aconcagua, con paredes de roca oscura, fotografiada de frente desde un helicóptero, bajo un cielo azul"
+],
+"Jardim de corais em Raja Ampat: coral mole roxo, coral em forma de orelha e um crinoide amarelo": [
+"Coral garden in Raja Ampat: purple soft coral, ear-shaped coral and a yellow crinoid",
+"Jardín de corales en Raja Ampat: coral blando morado, coral con forma de oreja y un crinoideo amarillo"
+],
+"Perereca-de-olhos-vermelhos verde, de flancos azuis e patas laranja, agarrada a um galho": [
+"Green red-eyed tree frog with blue flanks and orange feet, clinging to a branch",
+"Rana verde de ojos rojos, con flancos azules y patas naranjas, aferrada a una rama"
+],
+"Raposa-voadora de asas abertas rasando a superfície da água para beber": [
+"Flying fox with outstretched wings skimming the surface of the water to drink",
+"Zorro volador con las alas abiertas rozando la superficie del agua para beber"
+],
+"Retrato de Frank Wild de quepe e casaco de marinheiro, em 1922": [
+"Portrait of Frank Wild in a peaked cap and sailor’s jacket, in 1922",
+"Retrato de Frank Wild con gorra de plato y chaqueta de marinero, en 1922"
+],
+"Pintura a óleo de Joseph Banks jovem, de casaco de veludo vermelho, sentado a uma mesa com papéis e um globo terrestre, com o rosto inteiro à mostra": [
+"Oil painting of a young Joseph Banks in a red velvet coat, seated at a table with papers and a globe, his whole face visible",
+"Pintura al óleo de Joseph Banks joven, con casaca de terciopelo rojo, sentado a una mesa con papeles y un globo terráqueo, con el rostro entero a la vista"
+],
+"Fotografia em preto e branco de T. E. Lawrence jovem, de rosto inteiro, com turbante e manto árabes": [
+"Black-and-white photograph of a young T. E. Lawrence, his whole face visible, in an Arab turban and robe",
+"Fotografía en blanco y negro de T. E. Lawrence joven, con el rostro entero a la vista, con turbante y manto árabes"
+],
+"Fotografia em preto e branco de Auda abu Tayi já idoso, de rosto inteiro, com barba, turbante e manto beduíno": [
+"Black-and-white photograph of Auda abu Tayi in old age, his whole face visible, with a beard, turban and Bedouin robe",
+"Fotografía en blanco y negro de Auda abu Tayi ya anciano, con el rostro entero a la vista, con barba, turbante y manto beduino"
+],
+"Fotografia em preto e branco do emir Faisal, de rosto inteiro, com barba curta e o lenço árabe branco na cabeça": [
+"Black-and-white photograph of Emir Faisal, his whole face visible, with a short beard and a white Arab headscarf",
+"Fotografía en blanco y negro del emir Faisal, con el rostro entero a la vista, con barba corta y el pañuelo árabe blanco en la cabeza"
+],
+"Fotografia antiga de Nasib al-Bakri, de rosto inteiro, com bigode e o fez na cabeça": [
+"Old photograph of Nasib al-Bakri, his whole face visible, with a mustache and wearing a fez",
+"Fotografía antigua de Nasib al-Bakri, con el rostro entero a la vista, con bigote y un fez en la cabeza"
+],
+"Retrato de George Vancouver": [
+"Portrait of George Vancouver",
+"Retrato de George Vancouver"
+],
+"Retrato de Gil González Dávila": [
+"Portrait of Gil González Dávila",
+"Retrato de Gil González Dávila"
+],
+"Retrato de Juan Vázquez de Coronado": [
+"Portrait of Juan Vázquez de Coronado",
+"Retrato de Juan Vázquez de Coronado"
+],
+"Retrato de Alexander von Frantzius": [
+"Portrait of Alexander von Frantzius",
+"Retrato de Alexander von Frantzius"
+],
+"Retrato de William More Gabb": [
+"Portrait of William More Gabb",
+"Retrato de William More Gabb"
+],
+"Retrato de Henri Pittier": [
+"Portrait of Henri Pittier",
+"Retrato de Henri Pittier"
+],
+"Retrato de William Beebe": [
+"Portrait of William Beebe",
+"Retrato de William Beebe"
+],
+"Retrato de Daniel Janzen": [
+"Portrait of Daniel Janzen",
+"Retrato de Daniel Janzen"
+]
+}
+}

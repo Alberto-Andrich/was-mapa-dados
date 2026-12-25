@@ -35,6 +35,7 @@ Amostra: Parque Nacional Suíço, Grand Canyon, Hekla, Victoria Falls e os 9 nov
 | 23/12 17h54 | 23/12 parcial: 1,15 GB (com várias publicações) | 263,59 GB (527%) | 22/12 fechou perto de 1,6 GB. Mês anterior (3/11 a 3/12): cerca de 38 GB, abaixo do limite; dezembro é o 1º mês acima. O ciclo que decide é 4/1 a 3/2: precisa fechar abaixo de 50 GB |
 | 23/12 20h25 | 23/12 parcial: 1,67 GB | 264,11 GB (528%) | Subiu 0,52 GB desde 17h54, com 2 rodadas do robô da busca no meio. **Achado:** ele relia as 7.108 páginas (1.777 em 4 línguas) sem compressão, ~0,3 GB por rodada, 5 a 6 vezes neste dia. **Corrigido 20h35:** lê comprimido e só páginas novas + rodízio de 1/56 (tudo em 7 dias). Esperado: poucos MB por rodada. Conferir no print de 24/12 à noite |
 | 24/12 06h26 | 24/12 parcial: 44,89 MB | 264,69 GB (529%) | 23/12 fechou em 2,2 GB (Alberto). Na mesma hora de 22/12 o parcial era 374,68 MB: cerca de 8 vezes menos. Primeira manhã depois da correção do robô da busca (23/12 20h35). Falta ver um dia com publicações: print à noite |
+| 25/12 12h21 | 25/12 parcial: 71,09 MB | 264,94 GB | **24/12 fechou em 224,05 MB (Alberto), num dia com várias publicações: cerca de 90% abaixo de 23/12.** No ritmo, perto de 7 GB por mês com o portal ainda escondido. Próximo print: dia 30 |
 
 Conta de 23/12: uma leitura completa da busca pesa cerca de 230 a 250 MB (medido em 26 páginas de 13 tipos). Foram 6 rodadas completas no dia: cerca de 1,4 a 1,5 GB, ou perto de 85% dos 1,67 GB do painel. Estimativa.
 
