@@ -397,3 +397,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 24/12 23h50: Instagram 26 (nova tela 12 e legenda, 300), 30 e 31 ENTREGUES. "Está no ar" só depois de o portal abrir.
 - 24/12 23h50: certificados de gratidão WAS-10-001 a 014 (sem o 13) emitidos, 13 pessoas, data 31/12/2026. Registro nominal fora do repositório (privado). PRÓXIMO NÚMERO: 015.
 - 25/12 00h11: CERTIFICADOS saem deste chat e vão para um chat próprio, "WAS Certificados 1". Aqui não se emite mais nenhum. Próximo número entregue a ele: WAS-10-015.
+
+## 25/12/2026 (chat 76)
+- 00h57 e 00h59: PUBLICADO 2 vezes (espelho e oficial, atrás do porteiro): busca 1.1.5, galeria dos destinos 1.0.2 (linha sempre cheia), caixa "Alerta WAS" 1.1.9 na coluna do texto, Antes de embarcar 1.0.25 ("Passaporte: Brasil"), mini-mapa das 13 reportagens 202.0.0. Backup: backup-webflow/consertos-2026-12-25/. Falta: reler o índice da busca com `forcar` = `/travel-requirements`; frase dos 4 idiomas nas duas páginas de A WAS; republicar a página de revisão.
+- PERGUNTAS REPETIDAS às 00h35: mapa v99 no celular e no computador; Huni Kuin; fotos de Marrakech; páginas de entrada (29 textos e 13 fotos); migrações humanas; ano de nascimento de Beto Pandiani.
