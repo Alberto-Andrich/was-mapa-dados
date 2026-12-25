@@ -414,3 +414,6 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - PERGUNTA (nova forma): o mapa v100 está nítido e mais rápido no celular e no computador? O navegador daqui não desenha o mapa.
 - Em andamento: varredura do corte de rosto no resto do site (ferramentas/consertos-2026-12-25/CORTES.md, quando pronto).
 - Barra de rolagem branca nas fileiras do Plantão e nos meses do calendário, no tema escuro (só em navegador com barra fixa): consertar na próxima versão.
+- 09h20 e 09h22: PUBLICADO 2 vezes: rostos 1.0.0 no site todo (1 linha no rodapé do site). Conferido no site, tema escuro, tablet largo: Colombo nas miniaturas do Neste dia; Kintup, Chuma e Zacuto nos Heróis. Correção: eram 273 fotos no Neste dia, não 278.
+- PRÓXIMA PUBLICAÇÃO: herois-1.0.4.js (três heróis com anos de atividade no lugar de nascimento e morte). Conferir a busca no tema claro (texto digitado branco no bege, visto só no teste local).
+- O assistente dos 2 destinos novos espera o Alberto aprovar um pedido de abrir página (WebFetch).
