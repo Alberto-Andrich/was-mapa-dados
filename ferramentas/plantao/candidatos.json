@@ -1,7 +1,7 @@
 {
- "gerado": "2026-12-25T11:30+00:00",
+ "gerado": "2026-12-25T15:21+00:00",
  "status": {
-  "sd-sci": "ok 45 de 60",
+  "sd-sci": "ok 44 de 60",
   "sd-env": "ok 34 de 60",
   "conv": "ok 7 de 25",
   "mongabay": "ok 26 de 32",
@@ -20,6 +20,42 @@
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "ff13da812d",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
+   "link": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
+   "data": "2026-12-25T14:50:45+00:00",
+   "desc": "The state government of New South Wales in Australia has announced it will end logging in its public native hardwood forests by July 2030, and shift its timber production to softwood plantations. This transition is aimed at capping years of financial losses and mounting international scrutiny of Australia’s supply chains. In a statement released Dec. […]",
+   "img": ""
+  },
+  {
+   "id": "61e809c51f",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "Solo Climber on Everest and a New 5.15c | Climbing News on Christmas Day",
+   "link": "https://gripped.com/climbing-podcast/solo-climber-on-everest-and-a-new-5-15c-climbing-news-on-christmas-day/",
+   "data": "2026-12-25T14:11:36+00:00",
+   "desc": "Some climbing news on Christmas Day 2026 The post Solo Climber on Everest and a New 5.15c | Climbing News on Christmas Day appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
+   "id": "57cbe2cf6d",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Congo’s endangered gorillas get a ray of hope",
+   "link": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
+   "data": "2026-12-25T09:22:07+00:00",
+   "desc": "Lulingu was just 18 months old when she was taken from her family and sold into the illegal wildlife trade. After being rescued and rehabilitated, she was finally released into a small population of Grauer’s gorillas in Virunga National Park in Democratic Republic of Congo. Now successfully integrated into the group, Lulingu has given birth […]",
+   "img": ""
+  },
   {
    "id": "65b5bea336",
    "feed": "explorersweb",
@@ -78,6 +114,18 @@
    "link": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
    "data": "2026-12-25T04:37:44+00:00",
    "desc": "On Sept. 11, 2023, five Inuit hunters from Kugluktuk, a community in Nunavut in Canada’s north where some 1,300 people live, knocked on the doors of the local wildlife conservation office in panic. Their primary food source, the barren-ground caribou, seemed to be in danger. In the two weeks prior, they had hunted nine caribou […]",
+   "img": ""
+  },
+  {
+   "id": "fb2e054d8f",
+   "feed": "mongabay",
+   "fonte": "Mongabay",
+   "cat": "terra",
+   "lic": "cc-by-nd",
+   "titulo": "Giant dung beetles help chimpanzees regenerate rainforests",
+   "link": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
+   "data": "2026-12-25T04:26:48+00:00",
+   "desc": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor. However, to germinate, those seeds need a helping hand from tiny crawlers: tunnelling dung beetles known as paracoprids, a recent study reveals. Paracoprids, including the giant dung beetle (Heliocopris dianae), carry dung, […]",
    "img": ""
   },
   {
@@ -777,18 +825,6 @@
    "img": ""
   },
   {
-   "id": "b116be9160",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Young Maasai warriors swap lion-killing for Olympic sports to test prowess",
-   "link": "https://news.mongabay.com/short-article/2026/12/young-maasai-warriors-swap-lion-killing-for-olympic-sports-to-test-prowess/",
-   "data": "2026-12-22T18:34:59+00:00",
-   "desc": "At least 140 youthful warriors-in-waiting turned up for the seventh edition of the Maasai Olympics, with a resolve to eschew the tradition of killing lions to mark their ascent to manhood — and to instead protect the threatened cats. The conservation tournament was held in Kimana, in the Greater Amboseli Ecosystem, a dramatic savannah-scape dotted […]",
-   "img": ""
-  },
-  {
    "id": "0d12ebf7eb",
    "feed": "gripped",
    "fonte": "Gripped",
@@ -837,18 +873,6 @@
    "img": ""
   },
   {
-   "id": "9282095f6f",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Papua’s ‘noken mothers’ fear loss of customary forests could threaten cultural heritage",
-   "link": "https://news.mongabay.com/2026/12/papuas-noken-mothers-fear-loss-of-customary-forests-could-threaten-cultural-heritage/",
-   "data": "2026-12-22T16:01:53+00:00",
-   "desc": "SOUTH SORONG, Indonesia — Devianti Sesa has long moved freely through the forests of her Nafswa community’s customary territory in the Teminabuan area of Southwest Papua province, in eastern Indonesia. But the 37-year-old worries that could change amid tension between state conservation policies and customary forest use in one of Asia’s largest intact rainforests. “For […]",
-   "img": ""
-  },
-  {
    "id": "4e0405e7b4",
    "feed": "nasa-iotd",
    "fonte": "NASA Image of the Day",
@@ -882,18 +906,6 @@
    "link": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
    "data": "2026-12-22T15:37:12+00:00",
    "desc": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
-   "img": ""
-  },
-  {
-   "id": "2994defe80",
-   "feed": "mongabay",
-   "fonte": "Mongabay",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "For an Australian parrot facing extinction, new forestry rules may bring change — or more of the same",
-   "link": "https://news.mongabay.com/2026/12/for-an-australian-parrot-facing-extinction-new-forestry-rules-may-bring-change-or-more-of-the-same/",
-   "data": "2026-12-22T15:08:59+00:00",
-   "desc": "HOBART, Australia — October marks the transition from winter to summer across southern Australia. In Tasmania, Australia’s island state, another seasonal marker is observed each year: the return of the migratory swift parrot, the world’s fastest parrot and one of its most threatened birds. After wintering on the Australian mainland, the parrots (Lathamus discolor) fly […]",
    "img": ""
   },
   {
@@ -1158,18 +1170,6 @@
    "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
    "data": "2026-12-21T05:05:00+00:00",
    "desc": "Explanation: Have you heard of island universes ? They are called galaxies now. The featured image shows foreground stars in the Milky Way, and galaxy NGC 1365 , called the Great Barred Spiral Galaxy, like an island surrounded by emptier space where the stars are scattered thinly . However, it is not completely isolated, as it is part of the Fornax Cluster of Galaxies . The central bar is easily visible (compare it w",
-   "img": ""
-  },
-  {
-   "id": "c1b69970d9",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Apply Now to Get Funding for Your Next Climbing Trip | John Lauchlan Award",
-   "link": "https://gripped.com/news/apply-now-to-get-funding-for-your-next-climbing-trip-john-lauchlan-award/",
-   "data": "2026-12-21T04:01:57+00:00",
-   "desc": "Canadians can apply now to receive funding from the John Lauchlan Award for climbs taking place in 2027 The post Apply Now to Get Funding for Your Next Climbing Trip | John Lauchlan Award appeared first on Gripped Magazine .",
    "img": ""
   },
   {
@@ -2118,18 +2118,6 @@
    "link": "https://explorersweb.com/new-mixed-line-in-the-swiss-alps/",
    "data": "2026-12-14T15:31:41+00:00",
    "desc": "Swiss mountaineers Nicolas Hojac and Lukas Pfaffli have opened a new route on Türmlihorn, a rarely climbed peak in the Bernese Alps.",
-   "img": ""
-  },
-  {
-   "id": "de9356a0eb",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214013817.htm",
-   "data": "2026-12-14T13:02:35+00:00",
-   "desc": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune. The proposed planet is distinct from the larger and better-known Planet Nine hypothesis.",
    "img": ""
   },
   {
