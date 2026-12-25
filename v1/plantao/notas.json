@@ -1,6 +1,138 @@
 {
- "atualizado": "2026-12-25T06:38+00:00",
+ "atualizado": "2026-12-25T12:20+00:00",
  "notas": [
+  {
+   "id": "h-champlain-1635",
+   "cat": "historia",
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n724",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-25T11:50:00+00:00",
+   "int": "lt",
+   "img": "h-champlain-1635",
+   "img_credito": "Samuel de Champlain · Domínio público · Wikimedia Commons",
+   "t": {
+    "pt": {
+     "titulo": "Há 391 anos morria Samuel de Champlain, o fundador de Quebec",
+     "resumo": [
+      "O navegador e cartógrafo francês Samuel de Champlain morreu em Quebec no dia de Natal de 1635. É lembrado como “o pai da Nova França”.",
+      "Em 1608 fundou Quebec, às margens do rio São Lourenço, e no ano seguinte chegou ao grande lago que hoje leva seu nome, entre os atuais Estados Unidos e Canadá."
+     ],
+     "alt": "Gravura do livro de Champlain que o mostra no lago Champlain, em 1609"
+    },
+    "en": {
+     "titulo": "391 years ago, Samuel de Champlain, founder of Quebec, died",
+     "resumo": [
+      "The French navigator and cartographer Samuel de Champlain died in Quebec on Christmas Day 1635. He is remembered as “the father of New France”.",
+      "In 1608 he founded Quebec on the St. Lawrence River, and the following year he reached the large lake that now bears his name, between today’s United States and Canada."
+     ],
+     "alt": "Engraving from Champlain’s book showing him at Lake Champlain in 1609"
+    },
+    "es": {
+     "titulo": "Hace 391 años moría Samuel de Champlain, el fundador de Quebec",
+     "resumo": [
+      "El navegante y cartógrafo francés Samuel de Champlain murió en Quebec el día de Navidad de 1635. Se le recuerda como «el padre de la Nueva Francia».",
+      "En 1608 fundó Quebec, a orillas del río San Lorenzo, y al año siguiente llegó al gran lago que hoy lleva su nombre, entre los actuales Estados Unidos y Canadá."
+     ],
+     "alt": "Grabado del libro de Champlain que lo muestra en el lago Champlain, en 1609"
+    },
+    "fr": {
+     "titulo": "Il y a 391 ans mourait Samuel de Champlain, fondateur de Québec",
+     "resumo": [
+      "Le navigateur et cartographe français Samuel de Champlain est mort à Québec le jour de Noël 1635. On se souvient de lui comme du « père de la Nouvelle-France ».",
+      "En 1608, il a fondé Québec sur le fleuve Saint-Laurent et, l’année suivante, il a atteint le grand lac qui porte aujourd’hui son nom, entre les actuels États-Unis et Canada."
+     ],
+     "alt": "Gravure du livre de Champlain le montrant au lac Champlain en 1609"
+    }
+   }
+  },
+  {
+   "id": "7f1a53a75d",
+   "cat": "aventura",
+   "fonte": "Desnivel",
+   "link": "https://www.desnivel.com/escalada-roca/escaladores/seb-bouin-encadena-kairos-el-primer-9b-de-asia/",
+   "lic": "com",
+   "lang_fonte": "es",
+   "data": "2026-12-25T08:47:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Seb Bouin encadena “Kairos”, a primeira via 9b+ da Ásia, na China",
+     "resumo": [
+      "O francês Seb Bouin, de 33 anos, fez a primeira ascensão de Kairos, na caverna de Shegeng, no condado de Fengshan, em Guangxi, no sul da China. Ele propôs o grau 9b+ (5.15c), o mais alto já escalado na Ásia.",
+      "Na viagem, quebrou um dedo do pé logo no primeiro dia, teve duas intoxicações alimentares e enfrentou paredes molhadas pela condensação. Em 2025, na mesma região, ele já havia aberto El Gran Cabrón, o primeiro 9b da China."
+     ],
+     "alt": "Paisagem de morros de calcário em Guangxi, no sul da China"
+    },
+    "en": {
+     "titulo": "Seb Bouin sends “Kairos”, Asia’s first 9b+, in China",
+     "resumo": [
+      "France’s Seb Bouin, 33, made the first ascent of Kairos in the Shegeng cave, Fengshan County, Guangxi, southern China. He proposed 9b+ (5.15c), the hardest grade yet climbed in Asia.",
+      "On the trip he broke a toe on the first day, suffered two bouts of food poisoning and faced walls soaked by condensation. In 2025, in the same area, he had already opened El Gran Cabrón, China’s first 9b."
+     ],
+     "alt": "Limestone karst hills in Guangxi, southern China"
+    },
+    "es": {
+     "titulo": "Seb Bouin encadena “Kairos”, el primer 9b+ de Asia, en China",
+     "resumo": [
+      "El francés Seb Bouin, de 33 años, hizo la primera ascensión de Kairos, en la cueva de Shegeng, en el condado de Fengshan, en Guangxi, sur de China. Propuso el grado 9b+ (5.15c), el más alto escalado en Asia.",
+      "En el viaje se rompió un dedo del pie el primer día, sufrió dos intoxicaciones alimentarias y lidió con paredes mojadas por la condensación. En 2025, en la misma zona, ya había abierto El Gran Cabrón, el primer 9b de China."
+     ],
+     "alt": "Colinas kársticas de caliza en Guangxi, sur de China"
+    },
+    "fr": {
+     "titulo": "Seb Bouin enchaîne « Kairos », premier 9b+ d’Asie, en Chine",
+     "resumo": [
+      "Le Français Seb Bouin, 33 ans, a réussi la première ascension de Kairos, dans la grotte de Shegeng, district de Fengshan, au Guangxi, dans le sud de la Chine. Il a proposé 9b+ (5.15c), le plus haut niveau jamais grimpé en Asie.",
+      "Pendant le voyage, il s’est cassé un orteil dès le premier jour, a subi deux intoxications alimentaires et a dû composer avec des parois mouillées par la condensation. En 2025, dans la même région, il avait déjà ouvert El Gran Cabrón, premier 9b de Chine."
+     ],
+     "alt": "Collines karstiques calcaires au Guangxi, dans le sud de la Chine"
+    }
+   }
+  },
+  {
+   "id": "eef6f19add",
+   "cat": "terra",
+   "fonte": "EurekAlert! (Universidade de Helsinque)",
+   "link": "https://www.eurekalert.org/news-releases/1155592",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-25T07:04:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Hírax-arborícola de Zanzibar vira espécie própria e já corre risco",
+     "resumo": [
+      "Um estudo liderado por Hanna Rosti, da Universidade de Helsinque, propõe que o hírax-arborícola de Zanzibar, parente distante dos elefantes do tamanho de uma marmota, seja uma espécie própria, Dendrohyrax neumanni, e não uma subespécie do continente.",
+      "O crânio, a pelagem e um grito alto e característico o diferenciam. Restariam menos de 200 animais em Unguja, a ilha principal, dependentes de poucas cavernas de calcário coralino, ameaçados por desmatamento, caça e alta do mar."
+     ],
+     "alt": "Hírax-arborícola, pequeno mamífero da África Oriental"
+    },
+    "en": {
+     "titulo": "Zanzibar tree hyrax becomes its own species and is already at risk",
+     "resumo": [
+      "A study led by Hanna Rosti of the University of Helsinki proposes that the Zanzibar tree hyrax, a marmot-sized distant relative of elephants, is a species of its own, Dendrohyrax neumanni, rather than a subspecies of the mainland animal.",
+      "Its skull, fur and a loud, distinctive call set it apart. Fewer than 200 may remain on Unguja, the main island, relying on a few coral limestone caves and threatened by deforestation, hunting and rising seas."
+     ],
+     "alt": "Tree hyrax, a small East African mammal"
+    },
+    "es": {
+     "titulo": "El damán arborícola de Zanzíbar pasa a ser especie propia y ya está en riesgo",
+     "resumo": [
+      "Un estudio dirigido por Hanna Rosti, de la Universidad de Helsinki, propone que el damán arborícola de Zanzíbar, pariente lejano de los elefantes del tamaño de una marmota, sea una especie propia, Dendrohyrax neumanni, y no una subespecie del continente.",
+      "El cráneo, el pelaje y un grito fuerte y característico lo distinguen. Quedarían menos de 200 ejemplares en Unguja, la isla principal, dependientes de unas pocas cuevas de caliza coralina y amenazados por la deforestación, la caza y la subida del mar."
+     ],
+     "alt": "Damán arborícola, pequeño mamífero de África oriental"
+    },
+    "fr": {
+     "titulo": "Le daman des arbres de Zanzibar devient une espèce à part entière, déjà menacée",
+     "resumo": [
+      "Une étude dirigée par Hanna Rosti, de l’Université d’Helsinki, propose que le daman des arbres de Zanzibar, lointain cousin des éléphants de la taille d’une marmotte, soit une espèce à part entière, Dendrohyrax neumanni, et non une sous-espèce du continent.",
+      "Son crâne, son pelage et un cri puissant et caractéristique le distinguent. Il en resterait moins de 200 sur Unguja, l’île principale, dépendant de quelques grottes de calcaire corallien et menacés par la déforestation, la chasse et la montée de la mer."
+     ],
+     "alt": "Daman des arbres, petit mammifère d’Afrique de l’Est"
+    }
+   }
+  },
   {
    "id": "ha-2026-12-25-2021",
    "cat": "historia",
@@ -89,6 +221,53 @@
    "img": "ha-2026-12-25-1492",
    "img_credito": "Sebastiano del Piombo · Public domain · Wikimedia Commons",
    "foco": 0
+  },
+  {
+   "id": "7f39814c48",
+   "cat": "espaco",
+   "fonte": "Interesting Engineering",
+   "link": "https://interestingengineering.com/space/nasa-astronauts-iss-pump-replacement-spacewalk",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-25T01:06:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Caminhada espacial de Natal começa a troca de bomba na Estação Espacial, mas peça presa adia o conserto",
+     "resumo": [
+      "Na véspera de Natal, Anil Menon, da NASA, e Joshua Kutryk, da agência espacial canadense, passaram 6 horas e 20 minutos fora da Estação Espacial Internacional para trocar a bomba do circuito de refrigeração B, que parou em 21 de dezembro. O circuito A segue funcionando.",
+      "Eles soltaram duas das quatro linhas de amônia e três dos cinco conectores elétricos, mas uma peça de fixação emperrou. A próxima saída está marcada para 27 de dezembro."
+     ],
+     "alt": "Anil Menon numa caminhada espacial anterior, em agosto de 2026"
+    },
+    "en": {
+     "titulo": "Christmas Eve spacewalk starts the space station pump swap, but a stuck part delays the fix",
+     "resumo": [
+      "On Christmas Eve, NASA’s Anil Menon and the Canadian Space Agency’s Joshua Kutryk spent 6 hours and 20 minutes outside the International Space Station to replace the pump of cooling Loop B, which shut down on 21 December. Loop A is still working.",
+      "They released two of the four ammonia lines and three of the five electrical connectors, but a securing device got stuck. The next spacewalk is set for 27 December."
+     ],
+     "alt": "Anil Menon on an earlier spacewalk, in August 2026"
+    },
+    "es": {
+     "titulo": "Caminata espacial de Nochebuena inicia el cambio de bomba en la Estación Espacial, pero una pieza trabada retrasa el arreglo",
+     "resumo": [
+      "En Nochebuena, Anil Menon, de la NASA, y Joshua Kutryk, de la agencia espacial canadiense, pasaron 6 horas y 20 minutos fuera de la Estación Espacial Internacional para cambiar la bomba del circuito de refrigeración B, que se detuvo el 21 de diciembre. El circuito A sigue funcionando.",
+      "Soltaron dos de las cuatro líneas de amoníaco y tres de los cinco conectores eléctricos, pero una pieza de sujeción se trabó. La próxima salida está prevista para el 27 de diciembre."
+     ],
+     "alt": "Anil Menon en una caminata espacial anterior, en agosto de 2026"
+    },
+    "fr": {
+     "titulo": "La sortie de Noël lance le remplacement d’une pompe de la Station spatiale, mais une pièce bloquée retarde la réparation",
+     "resumo": [
+      "La veille de Noël, Anil Menon, de la NASA, et Joshua Kutryk, de l’Agence spatiale canadienne, ont passé 6 heures et 20 minutes hors de la Station spatiale internationale pour remplacer la pompe de la boucle de refroidissement B, arrêtée le 21 décembre. La boucle A fonctionne toujours.",
+      "Ils ont détaché deux des quatre conduites d’ammoniac et trois des cinq connecteurs électriques, mais un dispositif de fixation est resté bloqué. La prochaine sortie est prévue le 27 décembre."
+     ],
+     "alt": "Anil Menon lors d’une sortie précédente, en août 2026"
+    }
+   },
+   "img": "7f39814c48",
+   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/08/55474999794-5b0f1a2c92-o.jpg",
+   "img_credito": "NASA · Domínio público",
+   "img_ilustr": true
   },
   {
    "id": "1950776338",
@@ -519,6 +698,52 @@
    "img": "ha-2026-12-24-1777",
    "img_credito": "Nathaniel Dance-Holland · Public domain · Wikimedia Commons",
    "foco": 13
+  },
+  {
+   "id": "3697408abb",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-23T17:00:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "MoonFall: os drones lunares da NASA tomam forma no JPL",
+     "resumo": [
+      "A NASA prepara três drones movidos a pequenos foguetes para explorar a região do polo sul da Lua; um quarto fica na Terra, de reserva. Cada um tem 2 metros de diâmetro e 250 kg abastecido. O lançamento está previsto para o fim de 2028, num foguete New Glenn.",
+      "Inspirados no helicóptero Ingenuity, de Marte, eles darão até quatro saltos durante um dia lunar, somando cerca de 5 km cada, com câmeras e instrumentos para procurar gelo e medir radiação."
+     ],
+     "alt": "Concepção artística de drones MoonFall sobre a superfície da Lua"
+    },
+    "en": {
+     "titulo": "MoonFall: NASA’s lunar drones take shape at JPL",
+     "resumo": [
+      "NASA is building three rocket-powered drones to explore the Moon’s South Pole region; a fourth stays on Earth as a spare. Each is 2 metres across and weighs 250 kg when fuelled. Launch is planned for the end of 2028 on a New Glenn rocket.",
+      "Inspired by Mars’s Ingenuity helicopter, they will make up to four hops during one lunar day, covering about 5 km each, with cameras and instruments to look for ice and measure radiation."
+     ],
+     "alt": "Artist’s concept of MoonFall drones over the lunar surface"
+    },
+    "es": {
+     "titulo": "MoonFall: los drones lunares de la NASA toman forma en el JPL",
+     "resumo": [
+      "La NASA prepara tres drones impulsados por pequeños cohetes para explorar la región del polo sur de la Luna; un cuarto queda en la Tierra como reserva. Cada uno mide 2 metros de diámetro y pesa 250 kg cargado de combustible. El lanzamiento está previsto para finales de 2028, en un cohete New Glenn.",
+      "Inspirados en el helicóptero Ingenuity de Marte, darán hasta cuatro saltos durante un día lunar, unos 5 km cada uno en total, con cámaras e instrumentos para buscar hielo y medir la radiación."
+     ],
+     "alt": "Concepto artístico de drones MoonFall sobre la superficie lunar"
+    },
+    "fr": {
+     "titulo": "MoonFall : les drones lunaires de la NASA prennent forme au JPL",
+     "resumo": [
+      "La NASA construit trois drones propulsés par de petites fusées pour explorer la région du pôle Sud de la Lune ; un quatrième reste sur Terre en réserve. Chacun mesure 2 mètres de diamètre et pèse 250 kg avec le plein. Le lancement est prévu fin 2028 sur une fusée New Glenn.",
+      "Inspirés de l’hélicoptère martien Ingenuity, ils feront jusqu’à quatre bonds pendant une journée lunaire, environ 5 km chacun au total, avec des caméras et des instruments pour chercher de la glace et mesurer les radiations."
+     ],
+     "alt": "Vue d’artiste de drones MoonFall au-dessus de la surface lunaire"
+    }
+   },
+   "img": "3697408abb",
+   "img_src": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
+   "img_credito": "NASA/JPL-Caltech · Domínio público"
   },
   {
    "id": "8599d39819",
