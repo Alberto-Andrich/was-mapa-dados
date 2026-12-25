@@ -1,0 +1,595 @@
+# Decisões do Alberto: registro único
+
+Pedido dele (25/12/2026, 19h49): "Manter um tracking de tudo que eu decido e de tudo que a gente faz, e passar adiante." Ler primeiro em todo chat. Atualizado em 25/12/2026, 20h.
+
+## QUADRO DA RESERVA (copiar em todo prompt)
+| Em reserva: pode voltar | Rever |
+|---|---|
+| 5 histórias retidas e "Um Amigo na Fronteira" | até 30/12 |
+| /world/itineraries (escondida) | sem data |
+| Ícone do Facebook no rodapé | quando a página nova existir |
+| 29 textos do blog antigo | janeiro (cobrar) |
+| Reportagem e galeria Huni Kuin | sem data: refazer e confirmar direitos |
+| 13 programas da WAS | quando ele mandar as frases |
+| Doações, apoio, associação, campanhas | janeiro (não lembrar antes) |
+| Aplicativo da WAS | janeiro (não lembrar antes do lançamento) |
+| Exploradores da WAS: divisões | janeiro |
+| Migrações humanas (não aprovadas ainda) | depois do lançamento |
+| Guia da Ilha de Moçambique | sem data |
+| Menu de pesquisa | quando houver termo assinado e material |
+| Página de agradecimento aos fotógrafos | janeiro |
+| Aventuras Culturais e "11 países em 31 dias" | Marrakech 26/12; o resto, janeiro |
+| Comida dos aventureiros; O Olhar do Explorador | cobrar dele |
+| Heinz Stücke; Carnê ATA; widget do Plantão | fim da fila, sem data |
+| Trilhas (Huayhuash, EUA); mapas do espaço; Voyager | sem data |
+| 38 exploradores sugeridos (ver quais já entraram); 6 aventureiros fora do ar | sem data |
+| Aventura e deficiência; imagens da Gallica; ideias sem prazo | sem data |
+
+## Como usar
+- Decisão nova entra aqui na hora, com data. Nada se apaga: a que mudou vai para SUBSTITUÍDAS, com a data da nova.
+- **EM RESERVA**: saiu ou foi adiado, pode voltar. **POR ENQUANTO**: provisório ou ainda em andamento ("A FAZER" = ordem dada, sem registro de que terminou). **VALE SEMPRE**: regra em uso. **FEITA**: cumprida. **SUBSTITUÍDA**: outra tomou o lugar.
+- "Não disse" quer dizer que a fonte não diz se é permanente ou quando rever. O estado, nesses casos, é a melhor leitura da fonte, não palavra dele.
+- Total: 193 registros: 27 em reserva, 23 por enquanto, 56 valem sempre, 72 feitas, 15 substituídas.
+- Aspas repetem o que está anotado nas fontes; as mensagens originais dele não foram relidas.
+- Hora de Brasília. Pedidos pequenos de conserto visual não estão um a um: ver ENTRADAS-NO-SITE.md e os LEIA de backup-webflow e v1.
+- Fontes: PEND = PENDENTES-ALBERTO.md. PERG = PERGUNTAS-PENDENTES.md. FILA = FILA-TRABALHO.md. D + hora = DOSSIE de 18/12 daquela hora; D1620 = DOSSIE-2026-12-20-1620.md. SAIDA16, SAIDA18 e RETORNO = dossiês da raiz.
+
+## 1. EM RESERVA
+
+**R1. "Um Amigo na Fronteira" e as 5 histórias retidas de "Uma foto, uma história"** (25/12 19h37)
+- Decidiu: Tirar do ar até ficarem certas ("Sim para tudo"). As 5: Caiaque vs Lava, De Volta às Origens da Terra, Onça-pintada, As Aparências Enganam, Nos Trilhos da Vida.
+- Rever: até 30/12, a cada história pronta. Permanente? por enquanto.
+- Guardado e como voltar: A execução ainda não está registrada na fonte. Voltar: texto certo do autor ou trocas aplicadas, slug em PRONTAS (gerar_entrada.py) e versão nova da entrada. Ver ferramentas/uma-foto/DUVIDAS.md e SEGUNDA-LEITURA.md.
+- Fonte: PEND (chat 79; itens 85, 87, 90).
+
+**R2. Página /world/itineraries** (25/12 19h37)
+- Decidiu: Esconder (ferramenta marcada como "teste", que em francês abre em português).
+- Rever: sem data: não disse quando volta. Permanente? não disse.
+- Guardado e como voltar: Execução ainda não registrada. Fica no Webflow; voltar é reabrir a página, depois do francês pronto.
+- Fonte: PEND (chat 79; item 92).
+
+**R3. Ícone do Facebook no rodapé** (25/12 19h37)
+- Decidiu: Tirar o ícone que leva à página antiga, que a WAS não tem mais.
+- Rever: quando a página nova existir. Permanente? até existir a página nova.
+- Guardado e como voltar: Execução ainda não registrada. A página nova, do zero, é o item 46: "quando ele quiser começar".
+- Fonte: PEND (chat 79; itens 46 e 91).
+
+**R4. 29 textos do blog antigo (Conteúdo Geral), com a matéria antiga de Marrakech** (25/12 11h41)
+- Decidiu: "Todos vão ficar fora por enquanto; anote para me cobrar depois, ver quais vão entrar e onde; textos antigos não nos interessam agora."
+- Rever: janeiro de 2027 (cobrar). Permanente? por enquanto.
+- Guardado e como voltar: Nada apagado: rascunho no Webflow, lista em backup-webflow/textos-gerais-fora-2026-12-25/itens.json. Voltar: tirar do rascunho, publicar e tirar o endereço da regra GERAIS do porteiro.
+- Fonte: PEND item 82; LEIA da pasta.
+
+**R5. Reportagem Huni Kuin e a galeria de 26 quadros** (25/12 09h57)
+- Decidiu: Tirar do ar: precisa ser mais bem trabalhada. Sobre o direito das imagens: "acho que temos" (confirmar antes de voltar).
+- Rever: sem data: não disse. Permanente? volta depois de refeita.
+- Guardado e como voltar: Rascunho no Webflow, nada apagado. Voltar: ferramentas/huni-kuin-fora/CORTAR.md, coluna "Desfazer".
+- Fonte: PEND item 81.
+
+**R6. 13 programas da WAS em "O que fazemos"** (25/12 09h57)
+- Decidiu: Esconder até terem descrição. Os nomes estão no item 80 de PENDENTES.
+- Rever: quando ele mandar uma ou duas frases de cada. Permanente? até ter texto.
+- Guardado e como voltar: Caixas com a visibilidade desligada na página 64deae254b5dc28b318042a2. Voltar: ligar a visibilidade das 13.
+- Fonte: PEND item 80.
+
+**R7. Doações, apoio e associação (inclui doação avulsa e campanhas, pedidas em 18/12 09h35)** (23/12 09h56)
+- Decidiu: SUSPENSO no lançamento: primeiro a regularização da WAS, em janeiro. "Não lembrar disso antes de janeiro."
+- Rever: janeiro de 2027 (não lembrar antes). Permanente? suspenso.
+- Guardado e como voltar: backup-webflow/sem-apoio-2026-12-23/LEIA.md: republicar os planos, tirar 3 páginas do rascunho, apagar APOIO no porteiro, voltar o menu. Plano em PLANO-APOIO-E-PESQUISA-2027.md.
+- Fonte: PEND 55; LEIA da pasta.
+
+**R8. Aplicativo da WAS** (23/12 12h22)
+- Decidiu: Com todos os serviços, para computador, tablet e telefone. Esperar o público usar o site antes de discutir. NÃO lembrar antes do lançamento.
+- Rever: janeiro de 2027, com os números de uso. Permanente? adiado.
+- Guardado e como voltar: Nada construído.
+- Fonte: PEND item 66.
+
+**R9. Exploradores da WAS: divisões e "grandes exploradores da WAS"** (23/12 13h13)
+- Decidiu: Lembrar depois do lançamento.
+- Rever: janeiro de 2027. Permanente? adiado.
+- Guardado e como voltar: Só a ideia.
+- Fonte: PEND item 68.
+
+**R10. Rotas das grandes migrações humanas** (24/12 20h20)
+- Decidiu: Estudar e propor a ele. Proposta de 15 temas mostrada em 25/12; ele ainda não escolheu.
+- Rever: depois do lançamento (prazo dos relatórios). Permanente? não aprovado ainda.
+- Guardado e como voltar: dossies/ESTUDO-MIGRACOES-2026-12-24.md.
+- Fonte: PEND itens 83 e chat 75; prompts 77 e 78.
+
+**R11. Guia da Ilha de Moçambique (e303)** (24/12 11h37)
+- Decidiu: Esperar, não publicar.
+- Rever: sem data: não disse. Permanente? não disse.
+- Guardado e como voltar: Texto pronto em ferramentas/destinos/conta2.
+- Fonte: PEND 86 e decisões de 24/12.
+
+**R12. Menu novo de pesquisa, antes de Acervo** (23/12 12h11)
+- Decidiu: Só entra com o termo com o Instituto Museu das Cachoeiras assinado e o material em mãos. "Ciência" é sugestão de nome, não decisão.
+- Rever: quando houver termo e material. Permanente? condicionado.
+- Guardado e como voltar: Pauta em PLANO-APOIO-E-PESQUISA-2027.md.
+- Fonte: PEND item 62.
+
+**R13. Página pública de agradecimento aos fotógrafos** (23/12 12h20)
+- Decidiu: Caminho aprovado; fica para janeiro.
+- Rever: janeiro de 2027. Permanente? adiado.
+- Guardado e como voltar: Junto com as dúvidas do item 63.
+- Fonte: PEND 59 e 63.
+
+**R14. Coluna "Aventuras Culturais" e série "11 países em 31 dias"** (23/12 18h34 a 19h42)
+- Decidiu: Aprovadas ("vamos fazer essa série"). Ordem: Marrakech (reescrever), Louvre, tambor de crioula. Faltam lembranças, ordem dos lugares e fotos dele.
+- Rever: janeiro (relatório de 24/12); fotos de Marrakech: 26/12. Permanente? não disse.
+- Guardado e como voltar: Anotações em PENDENTES, seção da coluna. A matéria antiga de Marrakech está entre os 29 textos fora do ar.
+- Fonte: PEND; RELATORIO 24/12 0610.
+
+**R15. Grande reportagem "a comida dos aventureiros" (e outras que ele vai listar)** (23/12 15h34)
+- Decidiu: Quer fazer; acha que tem histórias e fotos.
+- Rever: cobrar já; janeiro, pelo relatório de 24/12. Permanente? não disse.
+- Guardado e como voltar: Só a pauta.
+- Fonte: PEND item 69.
+
+**R16. Coluna "O Olhar do Explorador"** (23/12 15h42)
+- Decidiu: Terá a seção no blog dele. Não é crônica nem foto comentada; falta ele dizer o que é.
+- Rever: quando ele explicar. Permanente? não disse.
+- Guardado e como voltar: Só o nome.
+- Fonte: PEND item 70.
+
+**R17. Grande reportagem do Heinz Stücke** (21/12 00h22)
+- Decidiu: Fica para DEPOIS das outras tarefas da fila.
+- Rever: sem data: fim da fila. Permanente? adiado.
+- Guardado e como voltar: ferramentas/reportagens/heinz-stucke-PROMPT.md.
+- Fonte: PEND 16; prompts 65 a 73.
+
+**R18. Trilhas para o futuro** (24/12 10h00)
+- Decidiu: Cordilheira Huayhuash e trilhas longas dos EUA (Appalachian, Pacific Crest, John Muir, Continental Divide).
+- Rever: sem data: "para o futuro". Permanente? adiado.
+- Guardado e como voltar: Só a lista.
+- Fonte: PEND (24/12 9h54).
+
+**R19. Guia completo do Carnê ATA** (20/12 23h19)
+- Decidiu: Pedido "sem prioridade".
+- Rever: sem data. Permanente? sem prioridade.
+- Guardado e como voltar: FILA-TRABALHO.md, fim.
+- Fonte: FILA; prompts 63 a 73.
+
+**R20. Widget no celular para aprovar o Plantão** (20/12 22h48)
+- Decidiu: Fazer depois que a rotina rodar a primeira vez.
+- Rever: sem data (já rodou em 21/12). Permanente? adiado.
+- Guardado e como voltar: FILA-TRABALHO.md.
+- Fonte: FILA.
+
+**R21. Mapas do espaço e viagem das Voyager** (18/12 07h41)
+- Decidiu: Cada viagem espacial com mapa próprio; Voyager com o sistema solar animado. "Para depois": lembrar junto com as outras pendências.
+- Rever: sem data. Permanente? adiado.
+- Guardado e como voltar: FILA-TRABALHO.md.
+- Fonte: FILA; D0840.
+
+**R22. Os outros 38 nomes da lista de 42 exploradores sugeridos** (18/12 21h56)
+- Decidiu: "Por enquanto, os 4 mais conhecidos" (Whymper, Ride, Blériot e Champlain, feitos). O resto só se ele pedir. Alguns podem ter entrado depois, na meta de 300: conferir.
+- Rever: sem data. Permanente? por enquanto.
+- Guardado e como voltar: backup-webflow/exploradores-novos-2026-12-16/lista-sugestoes-2026-12-18.md.
+- Fonte: D2210, D1620.
+
+**R23. Grande reportagem sobre aventura, deficiência e neurodivergência** (17/12 12h20)
+- Decidiu: Entra na fila, sem data. Confirmar o que pode ser publicado sobre a pessoa homenageada.
+- Rever: sem data. Permanente? sem data.
+- Guardado e como voltar: DOSSIE-RETORNO-2026-12-18.md, 17/12 12h20.
+- Fonte: PERG; RETORNO.
+
+**R24. Imagens da BnF / Gallica na hemeroteca** (17/12 22h28)
+- Decidiu: Em espera ("achando bem complicado"). Entram só com ficha e link, sem imagem, até haver autorização escrita.
+- Rever: sem data. Permanente? em espera.
+- Guardado e como voltar: hemeroteca/LEIA.md.
+- Fonte: SAIDA18.
+
+**R25. 6 perfis de aventureiros** (14/12 19h09)
+- Decidiu: "Tirar do ar"; às 19h25, "Pode" (despublicar também no oficial).
+- Rever: sem data: não disse. Permanente? não disse.
+- Guardado e como voltar: Rascunho, nada apagado. backup-webflow/aventureiros-rascunho-2026-12-14/LEIA.md: tirar do rascunho, ligar "publicar" e publicar.
+- Fonte: LEIA da pasta.
+
+**R26. Fatos do "Neste dia" sem foto ou sem contexto** (13/12 18h25)
+- Decidiu: 129 saíram do ar; voltam quando tiverem as duas coisas (14/12 14h40: sim aos lotes). Muitos já voltaram.
+- Rever: sem data: a cada fato pronto. Permanente? volta com foto e contexto.
+- Guardado e como voltar: backup-webflow/neste-dia-113-2026-12-13/PENDENTES-SEM-FOTO.md.
+- Fonte: PERG 39; LEIA dos lotes.
+
+**R27. Ideias sem prazo: modelos 3D interativos, vídeos tutoriais, pauta "quantos continentes?", vídeos nos perfis** (12/12 a 14/12)
+- Decidiu: Registradas como ideias e planos, sem prazo (a pesquisa de vídeos foi pedida em 14/12 14h30).
+- Rever: sem data. Permanente? sem prazo.
+- Guardado e como voltar: PERGUNTAS-PENDENTES.md 27 e 35; FILA-TRABALHO.md.
+- Fonte: D1620 Anexo A; FILA.
+
+## 2. POR ENQUANTO
+
+| Nº | Data | Decisão | Rever | Permanente? | Onde está | Fonte |
+|---|---|---|---|---|---|---|
+| E1 | 25/12 19h37 | **A FAZER: trocas em 3 histórias.** Aplicar as trocas prontas em De Volta às Origens da Terra, Onça-pintada e Nos Trilhos da Vida. | até 30/12 | não disse | ferramentas/uma-foto/ANTES-DEPOIS.md | PEND (chat 79; item 85) |
+| E2 | 25/12 19h37 | **Abertura no Google.** Na abertura, mostrar ao Google primeiro só os guias relidos por uma pessoa. Liberar os outros aos poucos fazia parte da pergunta (item 74). | 31/12 e depois, a cada guia relido | começo da abertura | FALTAM os nomes do Conselho (item 75) | PEND (chat 79) |
+| E3 | 25/12 19h37 | **Mapa: ele confere depois, no computador.** Vai abrir depois; pediu para lembrar. | 26/12, 9h | provisório | lembrete já agendado | PEND (chat 79) |
+| E4 | 25/12 09h57 | **Mapa v100 aprovado por enquanto.** "Melhorou bem; mais tarde a gente retrabalha." | sem data | por enquanto | hoje já está na v103 | PEND |
+| E5 | 24/12 13h00 | **Camadas da abertura do mapa.** Por enquanto, não reduzir as camadas que aparecem na abertura. | sem data | por enquanto | círculos com números: aprovados | PEND |
+| E6 | 24/12 11h39 | **Ícones do quadrado vermelho, grupos A e B.** Aprovados. "Depois, se eu achar que tem que trocar algum, a gente troca." | quando ele quiser | pode mudar | ICONES-CABECALHO-2026-12-24.md | PEND |
+| E7 | 24/12 07h47 | **Lote 11 da Conta 2.** Interrompido por ordem dele: os guias de Mogao (e306) e Hiroshima (e307) não foram escritos naquele momento. | não disse; conferir se já foram feitos | não disse | ferramentas/destinos/conta2/LEIA.md | LEIA da conta 2 |
+| E8 | 24/12 11h29 | **Metas do lançamento.** Passar de 500 livros e de 300 exploradores (24/12 19h45: 501 destinos, depois 301 exploradores, depois "2 e 2"). | alcançadas em 24/12; segue o rodízio | até o lançamento | 501+ destinos, 301+ exploradores, 506 livros | PEND |
+| E9 | 24/12 20h20 | **Rodízio de conteúdo novo: 2 destinos, 2 exploradores e rotas.** Rotas entram no "2 e 2". Migrações de animais: SIM. | depois do lançamento para as migrações (relatório de 25/12) | não disse | ESTUDO-MIGRACOES-2026-12-24.md | PEND |
+| E10 | 24/12 9h54 | **Novas galerias toda semana.** Compromisso dele, com 10 a 20 fotos por semana. | semanal | não disse | frase no teaser | PEND 79 do chat 74 |
+| E11 | 24/12 18h53 | **Levantamento das fotos dele e de colaboradores.** Vai fazer, por destino. Essas fotos têm prioridade sobre o Commons (17h06). | sem data | não disse | falta a lista e a autorização por escrito | PEND |
+| E12 | 24/12 17h42 | **Caso Brasil do Tribunal.** Pode abrir com os povos indígenas (18h53). Ele ainda vai ler o resto do caso. | sem data | não disse | ferramentas/tribunal/ | PEND |
+| E13 | 24/12 10h39 a 11h01 | **Páginas por tema com mapa próprio.** Cada tema ganha página com mapa só dele; o mapa se atualiza com o cadastro. "Animais gigantes" é só exemplo: não criar sem ele decidir. | sem data | etapa 1 feita | ferramentas/mapa/LEIA.md, etapas | PEND |
+| E14 | 23/12 13h15 | **Saúde do viajante lida por conselheiros da saúde.** Vai convidar. "Me cobre isso depois." | cobrar: sem data | não disse | 7 guias prontos para leitura | PEND item 65 |
+| E15 | 23/12 15h42 | **Algo que ele precisava lembrar de escrever.** "Me lembre que eu preciso lembrar." Em 18h34 lembrou das Aventuras Culturais; a fonte liga as duas coisas. | perguntar se era só isso | não disse | - | PEND item 71 |
+| E16 | 22/12 22h44 | **Calendário do Instagram de 23 a 31/12.** Aprovado: uma peça por dia. Depois do lançamento, 3 por semana (plano no relatório). | 31/12 | até 31/12 | ferramentas/instagram; "Está no ar" só com o portal aberto | RELATORIO 22/12 2310 |
+| E17 | 22/12 05h25 | **Lançamento em 31/12, 20h59 de Brasília.** Proteger o domínio antes; portal escondido atrás do porteiro até a abertura. | 31/12 | até 31/12 | ferramentas/robos/PORTEIRO.md | PEND |
+| E18 | 21/12 16h55 | **Senha do espelho.** Vai estudar. NÃO mexer antes de consultá-lo. | quando ele disser | em estudo | - | PEND item 31 |
+| E19 | 24/12 19h31 | **Ano de nascimento de Beto Pandiani.** Vai perguntar a ele; esperar. | sem data | não disse | item 84 | PEND |
+| E20 | 20/12 23h57 | **Foto de Oleg e Sophie Bely.** Pediu ao Igor; esperar a foto chegar. | sem data | em espera | - | PEND item 10 |
+| E21 | 17/12 13h50 | **Destinos por país e território.** Pelo menos 1 por país e por território, "exceto onde não houver destino bom de verdade". Territórios que não são países: todos aprovados. | falta Tokelau | não disse | FALTAM-DESTINOS-2026-12-21.md | PERG; ANDAMENTO 73 |
+| E22 | 13/12 a 14/12 | **Filas de perfis: companheiros de Amundsen e de Scott, Heróis Invisíveis (cerca de 10 por grupo).** Pedidos de 14/12 00h55 e 00h58 e de 13/12 22h14. | sem data; conferir o que falta | não disse | FILA-TRABALHO.md | FILA |
+| E23 | 23/12 20h25 | **A FAZER: e-mails da WAS.** Ajustar a autenticação dos e-mails. Ficou parado: faltam respostas dele sobre as contas. | antes de 31/12, se ele responder | não disse | seção "E-mails da WAS" em PENDENTES | PEND |
+
+## 3. VALE SEMPRE, por assunto
+A última coluna mostra o que a fonte diz sobre a duração.
+
+### Conteúdo
+| Nº | Data | Regra | Fonte | Duração |
+|---|---|---|---|---|
+| V19 | 24/12 07h37 | **Qualidade e segurança antes de quantidade.** "Nosso foco é a satisfação, bem-estar e segurança dos nossos usuários. Diante disso, as metas são secundárias." Página nova só com segunda leitura; reler vale mais que escrever. | REGRA-QUALIDADE.md | vale para todo chat |
+| V18 | 24/12 10h24 | **Aviso "Antes de ir".** No fim de todo destino, lugar e atividade: a WAS é a porta de entrada; confirmar com autoridades, guias e agências. | PEND; REGRA-QUALIDADE.md | regra dita |
+| V47 | 13/12 19h57 | **Fontes que divergem.** O texto mostra as opções, explicadas, sem escolher em silêncio. "Isso é regra." | FILA; D1620 | regra dita |
+| V14 | 24/12 16h52 | **Teses sobre exploradores.** Onde houver dúvida séria, contar a tese com aviso, defensores, posição da maioria e fontes dos dois lados. | PEND | regra dita |
+| V12 | 24/12 17h09 | **Regra do Tribunal da História.** "O julgamento continua. A WAS não está aqui para julgar ninguém [...]." Subtítulo: "Quem tem razão?". | PEND | regra dita |
+| V9 | 24/12 19h45 a 19h55 | **Explorador citado ganha perfil.** Todo explorador citado em conteúdo novo, com obra importante, entra em Grandes Exploradores. | PEND; DOSSIE 25/12 0030 | regra dita |
+| V10 | 24/12 19h45 a 19h55 | **Link para agência e jornal.** Onde o texto cita uma agência ou jornal, link para a reportagem deles. | PEND | vale para todo Destaque |
+| V4 | 24/12 23h35 | **Números redondos com "+".** Até 1.000, de 100 em 100; até 20.000, de 500 em 500; acima, de 1.000 em 1.000. O real tem de passar do redondo. | ferramentas/teaser/REGRA-NUMEROS.md | regra permanente |
+| V8 | 24/12 20h16 | **Frase dos idiomas.** "Conteúdo próprio em 4 idiomas: português, inglês, espanhol e francês." Nunca "traduzido por pessoas". | PEND | não disse |
+| V51 | 11 a 13/12 | **Tudo em 4 línguas, com fonte.** PT, EN, ES e FR. Cada data e fato conferido em fonte confiável (13/12 18h45); nada "de memória". | D1620 Anexo A; FILA | regra dita |
+| V56 | 11/12 | **Assuntos sensíveis.** Manter a informação com tom suave; em morte por suicídio, omitir a causa; debates históricos ficam. | revisao/linha_do_tempo/LEIA.md | regra geral |
+| V50 | 13/12 14h28 | **Heróis Invisíveis e perfis.** Separar confirmado, não confirmado e especulação (marcada). | PERG | não disse |
+| V48 | 13/12 18h16 | **Fato só com foto e contexto.** No Neste dia, Linha do tempo, Recordes e Descobertas, fato sem imagem ou sem contexto não entra. | PERG 39; FILA | regra dita |
+| V40 | 16/12 07h31 | **Duplas e casais.** Dupla vira 2 perfis ligados; casais exploradores da WAS ficam juntos. | D1620 | regra dita |
+| V44 | 14/12 18h23 | **"Laços de aventura".** Só entra quem tem laço real e conferível, até 6. | FILA | regra dita |
+| V39 | 17/12 12h34 | **Destinos em conflito.** Sempre com alerta e símbolo. Disputados: nota neutra com todas as posições. Transcontinentais aparecem nos dois continentes, com nota. | PERG; RETORNO | "sempre" |
+| V55 | 12/12 | **Tragédias.** Toda tragédia vai para a camada Tragédias, seja qual for a origem. | camadas-2026-12-12/LEIA.md | regra dita |
+| V27 | 20/12 21h14 | **Notas do Plantão.** Preferir nota com foto; nota muito importante entra mesmo sem foto. Ele aprova as rodadas pelo celular (22h41 e 22h48). | PEND | regra dita |
+| V6 | 24/12 20h53 | **"Destaque do Plantão".** Fica dentro do Plantão, com página própria. Sai "Revisado por Alberto Andrich" no de Saqqara. | PEND | não disse |
+| V42 | 15/12 21h45 | **"Matéria de capa" não existe mais.** Tudo é "Grande reportagem"; em Bwindi, "Guia de destino". | D1620 | não disse |
+
+### Fotos
+| Nº | Data | Regra | Fonte | Duração |
+|---|---|---|---|---|
+| V2 | 25/12 07h46 | **Foto cortada errado.** Conferir em TODOS os aparelhos, claro e escuro, e procurar o mesmo erro nas outras seções. | PEND | regra permanente |
+| V13 | 24/12 16h55 | **Mínimo de 3 fotos por destino.** "Não podemos nos esquecer da qualidade dessas fotografias." Foto fraca não entra. | PEND | regra dita |
+| V7 | 24/12 20h29 | **Crédito "Nome / WAS".** Com espaços, somando o projeto ("Igor Bely / WAS / Rota Polar"). Lista de nomes no DOSSIE 25/12 0030; Mike O'Shea entrou às 21h27. | PEND; ferramentas/creditos-was | não disse |
+| V29 | 20/12 18h57 | **Foto nova no Worker.** "WORKER": nunca no CDN do Webflow nem no campo de imagem do CMS. | PEND; DOSSIE 20/12 1935 | regra dita |
+| V52 | 13/12 e 15/12 | **Padrão das fotos e galerias.** Alta resolução, nítida, bem enquadrada; nada de satélite na abertura se houver foto melhor. Galeria sempre completa, sem erro. | D1620 Anexo A | regra dita |
+| V24 | 22/12 (dossiê) | **Fotos em redes sociais.** Só dele, em domínio público ou com crédito. Nada de disparo em massa no WhatsApp. | DOSSIE 22/12 2310; prompts 73 a 78 | repetida nos prompts |
+
+### Mapa
+| Nº | Data | Regra | Fonte | Duração |
+|---|---|---|---|---|
+| V28 | 20/12 18h58 e 22h52 | **Mapa plano achatado nos polos.** Regra de ouro. "É esse aí que é o nosso modelo para todo o site" (Patterson, corte em 83°). | mini-mapa v132 e v133, LEIA | regra de ouro |
+| V43 | 15/12 07h05 | **Um mapa só por página.** Sempre o mapa interativo da WAS, salvo instrução dele. Mapas históricos podem entrar como imagem. | FILA; D1620 | regra dita |
+| V15 | 24/12 13h41 | **Exploradores no mapa.** O card diz o local de nascimento; explorador novo entra sozinho; mapas por categoria. Muitos no mesmo lugar abrem em flor (13h43). | PEND | não disse |
+| V32 | 20/12 12h02 | **Fundo do mapa sempre preto.** Em qualquer lugar, igual aos outros; o card pode ser branco. | D1620 | "sempre" |
+| V53 | 12 e 13/12 | **Mudou o mapa, muda o tutorial.** O tutorial acompanha toda mudança do mapa. | v1/tutorial/LEIA.md | não disse |
+
+### Cores e tema
+| Nº | Data | Regra | Fonte | Duração |
+|---|---|---|---|---|
+| V16 | 24/12 11h39 e 17h35 | **Ícone sempre.** Tudo sai com ícone no quadrado vermelho. A cada coisa nova, perguntar a ele qual. | PEND | regra dita |
+| V54 | 13/12 | **Conferir claro e escuro.** Todo conteúdo novo ou alterado, com o padrão fixo de cores, antes de relatar. | D1620 Anexo A | regra dita |
+| V41 | 15/12 23h00 | **Painéis vizinhos com cores diferentes.** Ciclo de 3 cores; seções fixas nunca coladas (16/12 09h13). | rodizio-capas-2026-12-15/LEIA.md | regra de ouro |
+| V49 | 13/12 14h29 | **No tema claro, tudo claro.** Menos a barra do menu e o rodapé. | v1/tema/LEIA.md 1.1.9 | não disse |
+| V37 | 19/12 17h30 a 17h46 | **Semáforo no "Quando ir".** Verde, amarelo e laranja, com sinal além da cor; vermelho só para impedimento real. | D1620 | não disse |
+| V45 | 14/12 | **Fim de toda página.** "Continue a aventura", depois "Outros exploradores"; "Ajude a melhorar" sempre por último. | D1620 Anexo A | não disse |
+
+### Publicação, tráfego e SEO
+| Nº | Data | Regra | Fonte | Duração |
+|---|---|---|---|---|
+| V25 | 21/12 21h43 | **Missão tráfego e SEO.** Combater robôs em excesso, nunca o orgânico. Todo conteúdo com SEO e fora do Webflow. Paga o GitHub, se precisar. Amostra por tipo de página. | MISSAO-TRAFEGO-SEO.md | missão permanente |
+| V46 | 13/12 21h14 | **Não abrir muitas páginas do Webflow.** Amostra e API; avisar antes se for preciso abrir muitas. | FILA | regra dita |
+| V31 | 20/12 15h39 | **Avisar quando publicar.** Sempre dizer quando estiver no ar. | D1620 | "sempre" |
+| V33 | 20/12 11h35 | **Endereços em inglês.** Todas as páginas com nome em inglês. | slugs-ingles-2026-12-20/LEIA.md | não disse |
+| V35 | 20/12 (dossiês) | **Botão azul Publish.** Nunca deixá-lo clicar. Publicar por publish_site, 2 vezes; nunca publish_collection_items. | D1620; prompts | repetida nos prompts |
+
+### Trabalho com assistentes e chats
+| Nº | Data | Regra | Fonte | Duração |
+|---|---|---|---|---|
+| V1 | 25/12 19h49 | **Rastro de todas as decisões.** "Lembrar das minhas decisões, todas elas. Nem sempre a decisão é permanente [...]. Eu peço para tirar, mas depois volta." Registro único aqui; nada se apaga; todo prompt manda ler e traz a reserva. | NOTAS-PROXIMO-PROMPT.md | regra dita |
+| V20 | 24/12 05h58 | **Trabalhar sempre com assistentes.** A conversa principal fica livre para ele. Tarefa fechada, arquivos próprios; só a principal faz push e publica. | DOSSIE 24/12 0610; prompts 74 a 78 | regra dita |
+| V11 | 24/12 17h18 | **Mensagem no meio do trabalho.** Responder e CONTINUAR sozinho o que estava sendo feito, sem esperar ordem. | PEND | regra dita |
+| V17 | 24/12 11h38 | **Autorização para abrir links.** "Autorizo expressamente a você abrir todos os links que você precisa." Não vale para enviar, pagar, apagar, mudar conta ou contornar site que recusa. | PEND | repetir em todo prompt |
+| V36 | 19/12 22h47 | **Fim de cada chat.** Gerar sozinho relatório do que falta, dossiê e prompt, com relatório e prompt na tela. Nunca parar tarefa pela metade. | D1620 | regra dita |
+| V26 | 21/12 08h00 | **Começo de todo prompt.** (1) renomear o chat em sequência; (2) a frase que autoriza anexar o repo com push. | NOTAS-PROXIMO-PROMPT.md | regra dita |
+| V30 | 20/12 18h15 | **Nada fica sem resposta.** Pergunta sem resposta vai para PENDENTES. Lembretes às 9h, 14h e 19h (18h27). | PEND | regra dita |
+| V34 | 20/12 | **Passo a passo nos painéis.** Quando ele tiver de fazer algo: passo a passo detalhado, um item de cada vez. Itens técnicos, sempre pelo computador (23/12 08h30). | D1620; CHECKLIST | regra dita |
+| V21 | 24/12 (prompt 75) | **Entregas de fora.** Quando a outra conta ou o ChatGPT entregar algo: dizer o quê, tratar e dar o próximo prompt inteiro. Pedido de relatório: 23/12 11h35. | PROMPT 74 e 75; ANDAMENTO 73 | não disse |
+| V38 | 19/12 00h46 | **Registro no ENTRADAS para o widget.** Cada linha é um item do widget "Atualizações WAS": data, hora, seção, frase curta e endereço. | D1620, dica 56 | regra dita |
+
+### Segurança
+| Nº | Data | Regra | Fonte | Duração |
+|---|---|---|---|---|
+| V22 | 24/12 (prompts) | **Perguntar antes.** De apagar, enviar mensagem, pagar ou mexer em senha ou conta. | prompts 75 a 78 | repetida nos prompts |
+| V23 | 22 a 24/12 | **Repositório público.** Nunca escrever o link secreto, a assinatura, contatos, documentos ou senhas. | prompts 73 a 78; REGRAS-ASSISTENTE.md | repetida nos prompts |
+
+### Certificados
+| Nº | Data | Regra | Fonte | Duração |
+|---|---|---|---|---|
+| V5 | 24/12 21h08 | **Numeração dos certificados dos fotógrafos.** Cinco dígitos, 00.001 a 99.999, padrão que não muda mais. Nenhum certificado usa o 13. | PEND; D1620 | "não muda mais" |
+| V3 | 25/12 00h11 | **Certificados em chat próprio.** Só em "WAS Certificados". No chat do site não se emite nenhum. | PEND | não disse |
+
+## 4. LINHA DO TEMPO, da mais nova para a mais antiga
+As feitas aparecem inteiras aqui. As outras apontam para o número da seção delas. Sem hora na fonte: no fim do dia.
+
+### 25/12/2026
+- 19h49: Rastro de todas as decisões. VALE SEMPRE, V1.
+- 19h37: "Um Amigo na Fronteira" e as 5 histórias retidas de "Uma foto, uma história". EM RESERVA, R1.
+- 19h37: Página /world/itineraries. EM RESERVA, R2.
+- 19h37: Ícone do Facebook no rodapé. EM RESERVA, R3.
+- 19h37: A FAZER: trocas em 3 histórias. POR ENQUANTO, E1.
+- 19h37: Abertura no Google. POR ENQUANTO, E2.
+- 19h37: Mapa: ele confere depois, no computador. POR ENQUANTO, E3.
+- 11h41: 29 textos do blog antigo (Conteúdo Geral), com a matéria antiga de Marrakech. EM RESERVA, R4.
+- 09h57: Reportagem Huni Kuin e a galeria de 26 quadros. EM RESERVA, R5.
+- 09h57: 13 programas da WAS em "O que fazemos". EM RESERVA, R6.
+- 09h57: Mapa v100 aprovado por enquanto. POR ENQUANTO, E4.
+- 09h57: **"Uma foto, uma história".** Publicar depois de revisar o português e as traduções. No ar com 7 histórias; as outras 6 foram para a reserva às 19h37. FEITA. (PEND)
+- 07h46: Foto cortada errado. VALE SEMPRE, V2.
+- 00h11: Certificados em chat próprio. VALE SEMPRE, V3.
+
+### 24/12/2026
+- 23h35: Números redondos com "+". VALE SEMPRE, V4.
+- 21h09: **Certificado de gratidão da 1ª década.** Título e texto aprovados. FEITA. (PEND)
+- 21h08: Numeração dos certificados dos fotógrafos. VALE SEMPRE, V5.
+- 20h53: "Destaque do Plantão". VALE SEMPRE, V6.
+- 20h46: **Mapa v99.** Publicar depois do conserto. No ar às 23h09. FEITA. (PEND)
+- 20h29: Crédito "Nome / WAS". VALE SEMPRE, V7.
+- 20h29: **Publicação de 24/12 à noite.** SIM para publicar destinos, avisos, Gizé, menu, busca, créditos e Petra. Ícone de pirâmide: "serve". FEITA. (PEND)
+- 20h28: **Frase do teaser.** "200+ países e territórios com visto e passaporte explicados." FEITA. (PEND)
+- 20h20: Rotas das grandes migrações humanas. EM RESERVA, R10.
+- 20h20: Rodízio de conteúdo novo: 2 destinos, 2 exploradores e rotas. POR ENQUANTO, E9.
+- 20h18: **"Antes de embarcar".** Novo nome de "Burocracia de viagem", com subtítulo próprio. FEITA. Voltar ou ver: nome antigo nas pastas e nos dossiês. (PEND)
+- 20h16: Frase dos idiomas. VALE SEMPRE, V8.
+- 19h48: **Páginas fora dos menus.** Conferir "assim que possível". Relatório feito; menu 3.55. FEITA. Voltar ou ver: PAGINAS-FORA-DO-MENU-2026-12-24.md. (PEND)
+- 19h45 a 19h55: Explorador citado ganha perfil. VALE SEMPRE, V9.
+- 19h45 a 19h55: Link para agência e jornal. VALE SEMPRE, V10.
+- 19h45 a 19h55: **Tribunal na home e em Histórias, Séries.** Home cheia no lançamento, com as séries que faltam. No ar às 21h36. FEITA. (PEND)
+- 19h45 a 19h55: **Página de revisão do site.** Mapa do site até o último nível, com "revisado por mim". Crédito "Pautado / Redigido por IA / Revisado por". FEITA. Voltar ou ver: ferramentas/revisao-pagina. (PEND)
+- 19h32: **Territórios em "Antes de embarcar".** Autorizou a leva de 213 e a publicação do site inteiro. Pedido de 17h17: chegar a 201 com territórios. FEITA. Voltar ou ver: backup-webflow/burocracia-213-2026-12-24. (PEND)
+- 19h31: Ano de nascimento de Beto Pandiani. POR ENQUANTO, E19.
+- 18h53: Levantamento das fotos dele e de colaboradores. POR ENQUANTO, E11.
+- 18h53: **Local de nascimento de Beto Pandiani.** Santos, SP. FEITA. (PEND)
+- 17h56: **Tribunal: Santos-Dumont e Wright; Ibn Majid e Vasco da Gama.** OK aos dois casos. FEITA. (PEND)
+- 17h42: Caso Brasil do Tribunal. POR ENQUANTO, E12.
+- 17h42: **Frase citada no caso Brasil.** Retirada a pedido dele; Luzia corrigida. FEITA. (PEND)
+- 17h23 a 17h56: **Livro "O povo de Luzia" no acervo.** Obrigatório, ligado ao caso Brasil. FEITA. Voltar ou ver: ferramentas/livros/povo-de-luzia. (PEND)
+- 17h18: Mensagem no meio do trabalho. VALE SEMPRE, V11.
+- 17h17: Números do teaser 100+, 200+, 300+, 500+, 1000+. SUBSTITUÍDA, S1.
+- 17h09: Regra do Tribunal da História. VALE SEMPRE, V12.
+- 17h08: **Série "O Tribunal da História".** "É genial... É por aí que a gente vai." Ícone da balança aprovado (17h35). FEITA. (PEND)
+- 16h55: Mínimo de 3 fotos por destino. VALE SEMPRE, V13.
+- 16h52: Teses sobre exploradores. VALE SEMPRE, V14.
+- 16h52: **Cards do mapa, lugares da vida e carrossel.** "Eu aprovo que você faça desse jeito." Foto amplia ao toque (17h06). FEITA. (PEND)
+- 13h41: Exploradores no mapa. VALE SEMPRE, V15.
+- 13h00: Camadas da abertura do mapa. POR ENQUANTO, E5.
+- 11h39: Ícones do quadrado vermelho, grupos A e B. POR ENQUANTO, E6.
+- 11h39 e 17h35: Ícone sempre. VALE SEMPRE, V16.
+- 11h38: Autorização para abrir links. VALE SEMPRE, V17.
+- 11h37: Guia da Ilha de Moçambique (e303). EM RESERVA, R11.
+- 11h37: **Alertas e guias.** Alerta forte em Havana, Taï, Neblina, Barranca e Mariposa; Elbrus sem roteiro; Asmara só aviso e história; Marajó e Uyuni refeitos; Socotra sem "como ir". FEITA. (PEND)
+- 11h29: Metas do lançamento. POR ENQUANTO, E8.
+- 10h39 a 11h01: Páginas por tema com mapa próprio. POR ENQUANTO, E13.
+- 10h24: Aviso "Antes de ir". VALE SEMPRE, V18.
+- 10h00: Trilhas para o futuro. EM RESERVA, R18.
+- 9h54: Novas galerias toda semana. POR ENQUANTO, E10.
+- 09h54: **Teaser 3.1.6.** "Perfeito. Pode fazer essas mudanças." Saem as "589 fotos em galerias". Em Guias, total de guias do dia (09h57). FEITA. (PEND)
+- 09h54: Teaser com "243 países com telefone de emergência". SUBSTITUÍDA, S2.
+- 07h47: Lote 11 da Conta 2. POR ENQUANTO, E7.
+- 07h37: Qualidade e segurança antes de quantidade. VALE SEMPRE, V19.
+- 05h58: Trabalhar sempre com assistentes. VALE SEMPRE, V20.
+- (prompt 75): Entregas de fora. VALE SEMPRE, V21.
+- (prompts): Perguntar antes. VALE SEMPRE, V22.
+- 22 a 24/12: Repositório público. VALE SEMPRE, V23.
+
+### 23/12/2026
+- 23h12: **Séries Sobreviventes e Mistérios sem Resposta.** As duas listas aprovadas, "para serem feitas imediatamente". FEITA. Voltar ou ver: dossies/series/. (LEIA das séries)
+- 20h50 e 21h21: **Serviços novos.** Se eu não voltar, Listas, Para onde ir, Calendário e Calculadoras. FEITA. (LEIA dos serviços)
+- 20h25: A FAZER: e-mails da WAS. POR ENQUANTO, E23.
+- 18h34 a 19h42: Coluna "Aventuras Culturais" e série "11 países em 31 dias". EM RESERVA, R14.
+- 18h34: **Nome "Aventuras Culturais".** No lugar de "Expedições culturais" (expedição pede logística e lugar remoto). FEITA. (PEND)
+- 18h16: **Post dos livros.** As 4 capas estão aprovadas. FEITA. (PEND)
+- 15h42: Coluna "O Olhar do Explorador". EM RESERVA, R16.
+- 15h42: Algo que ele precisava lembrar de escrever. POR ENQUANTO, E15.
+- 15h34: Grande reportagem "a comida dos aventureiros" (e outras que ele vai listar). EM RESERVA, R15.
+- 13h15: Saúde do viajante lida por conselheiros da saúde. POR ENQUANTO, E14.
+- 13h13: Exploradores da WAS: divisões e "grandes exploradores da WAS". EM RESERVA, R9.
+- 13h13: **Menu: "Gente" vira "Exploradores".** Embaixadores, Conselho e Staff vão para A WAS. FEITA. (PEND 61)
+- 13h12: **Assinatura da revisão.** Claude decide a frase; conselheiros leem por amostragem; o nome de quem revisou entra quando houver equilíbrio. FEITA. (PEND 56)
+- 12h22: Aplicativo da WAS. EM RESERVA, R8.
+- 12h20: Página pública de agradecimento aos fotógrafos. EM RESERVA, R13.
+- 12h15: **Certificado dos fotógrafos.** Formato 4 aprovado. Saúde do viajante primeiro, depois Resgate. FEITA. (PEND 58 e 59)
+- 12h11: Menu novo de pesquisa, antes de Acervo. EM RESERVA, R12.
+- 11h35: Menu com "Gente". SUBSTITUÍDA, S3.
+- 09h56: Doações, apoio e associação (inclui doação avulsa e campanhas, pedidas em 18/12 09h35). EM RESERVA, R7.
+- 08h30: **Descrição pública dele.** SIM: descrição nova nos cartões e na 1ª frase do perfil. FEITA. Voltar ou ver: backup-webflow/lancamento-2026-12-23. (PEND 44)
+
+### 22/12/2026
+- 22h44: Calendário do Instagram de 23 a 31/12. POR ENQUANTO, E16.
+- 19h49: **Teaser no domínio oficial e portal novo por baixo.** Ordem dada; no ar às 20h02. FEITA. Voltar ou ver: backup-webflow/oficial-antigo-2026-12-22. (PEND)
+- 05h39: **Linha do tempo 1.10.0.** Proposta aprovada, só no celular. FEITA. (LEIA da pasta)
+- 05h25: Lançamento em 31/12, 20h59 de Brasília. POR ENQUANTO, E17.
+- (dossiê): Fotos em redes sociais. VALE SEMPRE, V24.
+- (até): Mudar só no espelho. SUBSTITUÍDA, S4.
+
+### 21/12/2026
+- 21h43: Missão tráfego e SEO. VALE SEMPRE, V25.
+- 21h40: **Ordem dos destinos.** Europa, Ásia, Oceania e o resto. FEITA. (FALTAM-DESTINOS)
+- 21h07: **Mosaico da home no Worker.** Ele trocou no Designer. FEITA. (PEND 32)
+- 17h02: **Rússia, Espanha e Suécia.** A Rússia ENTRA, com mais destinos; Espanha e Suécia ganham guia novo. FEITA. (PEND 26)
+- 16h55: Senha do espelho. POR ENQUANTO, E18.
+- 16h55: **Script wasreportagenshome fora da home.** Autorizou tirar. FEITA. Voltar ou ver: add_page_script wasreportagenshome 1.1.8. (PEND 18)
+- 16h08: **Workers Paid.** Assinado por ele. FEITA. (PEND 25)
+- 13h44: Seguir a fila SEM PUBLICAR. SUBSTITUÍDA, S5.
+- 13h12: **reCAPTCHA.** Manter. Queria só nas páginas com formulário; o Webflow não permite. FEITA. (PEND 24)
+- 09h56: **5 assuntos do Radar.** Aprovados na noite de 20/12. FEITA. (PEND 3)
+- 09h41: **Mapinhas de "Antes de embarcar".** "Agora os mapinhas ficaram corretos." FEITA. (PEND)
+- 08h00: Começo de todo prompt. VALE SEMPRE, V26.
+- 01h55: **Capa v2 da home.** "Capa aprovada." FEITA. Voltar ou ver: backup-webflow/capa-v2-2026-12-21. (PEND 19)
+- 00h22: Grande reportagem do Heinz Stücke. EM RESERVA, R17.
+
+### 20/12/2026
+- 23h57: Foto de Oleg e Sophie Bely. POR ENQUANTO, E20.
+- 23h19: Guia completo do Carnê ATA. EM RESERVA, R19.
+- 22h48: Widget no celular para aprovar o Plantão. EM RESERVA, R20.
+- 21h42: **Plantão no menu Serviços.** Dados no arquivo do Worker, não em coleção do CMS (22h41). FEITA. (PEND)
+- 21h14: Notas do Plantão. VALE SEMPRE, V27.
+- 21h14: **Painel do Plantão na home.** Logo abaixo do mapa: 2 destaques e cards por tema. FEITA. Voltar ou ver: remove_page_script wasplantaohome. (PEND; FILA)
+- 21h00: Heinz Stücke como 1ª prioridade. SUBSTITUÍDA, S6.
+- 19h27: **Perfil de Flávio Leão.** Currículo aprovado, sem ressalvas; vive entre Ouro Branco e Paraty. FEITA. Voltar ou ver: flavio-leao-2026-12-20. (PEND)
+- 18h58 e 22h52: Mapa plano achatado nos polos. VALE SEMPRE, V28.
+- 18h57: Foto nova no Worker. VALE SEMPRE, V29.
+- 18h15: Nada fica sem resposta. VALE SEMPRE, V30.
+- 18h15: Lembrete de hora em hora ou por dia. SUBSTITUÍDA, S7.
+- 15h39: Avisar quando publicar. VALE SEMPRE, V31.
+- 13h45: **Capas dos filmes.** 1ª prioridade; capa no alto da página do filme (15h15). FEITA. (D1620)
+- 12h11: Não gerar o prompt enquanto resolvem o Webflow juntos. SUBSTITUÍDA, S8.
+- 12h02: Fundo do mapa sempre preto. VALE SEMPRE, V32.
+- 11h35: Endereços em inglês. VALE SEMPRE, V33.
+- sem hora: Passo a passo nos painéis. VALE SEMPRE, V34.
+- (dossiês): Botão azul Publish. VALE SEMPRE, V35.
+
+### 19/12/2026
+- 23h30: **Serviço 2, Burocracia.** Começar pelo piloto; passaportes Brasil, EUA, França e Espanha. FEITA. (D1620)
+- 22h47: Fim de cada chat. VALE SEMPRE, V36.
+- 21h14: Prompt do próximo chat só quando ele pedir. SUBSTITUÍDA, S9.
+- 18h46: **Irmãos Pinzón.** 2 perfis ligados a Colombo, "imediatamente". FEITA. (D1620)
+- 17h30 a 17h46: Semáforo no "Quando ir". VALE SEMPRE, V37.
+- 08h51: **Rodízio da home.** Última e penúltima reportagem e guia fixos; o resto, sorteado. FEITA. (D1620)
+- 06h23: **Reportagem dos navios HMS.** Quebrar a sequência e priorizar. FEITA. (D1620)
+- 00h46: Registro no ENTRADAS para o widget. VALE SEMPRE, V38.
+
+### 18/12/2026
+- 21h56: Os outros 38 nomes da lista de 42 exploradores sugeridos. EM RESERVA, R22.
+- 21h56: **Migrar 2 duplas e criar Svalbard.** "Pode migrar"; sim a Svalbard. FEITA. (D2210)
+- 21h15: **Galerias da Antártica e de Yellowstone.** "Está ok": só Hillary e só Clark. FEITA. (PERG)
+- 15h16 a 15h40: **Hemeroteca.** Resumo em cada card, tempo e tema, busca, jornais do mundo todo. FEITA. (hemeroteca/LEIA.md)
+- 15h00: **Alerta na home com 3 cards.** Um de cada nível; botão abaixo, à direita (15h02). FEITA. (D1512)
+- 13h31: **Seção "Outros serviços".** No fim de cada página de serviço. FEITA. (D1340)
+- 08h44: **Menu grande, opção A.** Sublinhado fino. Celular, solução A (06h40). FEITA. (D0840, D0900)
+- 07h41: Mapas do espaço e viagem das Voyager. EM RESERVA, R21.
+- 05h34 (regra 25): Dossiê só com autorização. SUBSTITUÍDA, S10.
+
+### 17/12/2026
+- 22h28: Imagens da BnF / Gallica na hemeroteca. EM RESERVA, R24.
+- 22h05: **"Jornais e revistas".** Nome no menu, em Acervo. FEITA. (SAIDA18)
+- 22h01: **Menu "Serviços".** Novo, depois de "Gente"; o Radar fica só ali (18/12 05h40). FEITA. (RETORNO; PERG)
+- 22h00: Quem publica é a outra conta. SUBSTITUÍDA, S11.
+- 17h45: Faixa do Alerta na home. SUBSTITUÍDA, S12.
+- 17h39: "As 43 sugestões" na fila. SUBSTITUÍDA, S13.
+- 14h27: **Conferência diária da busca.** CANCELADA: a rodada a cada 3 horas basta. FEITA. (PERG)
+- 13h50: Destinos por país e território. POR ENQUANTO, E21.
+- 12h34: Destinos em conflito. VALE SEMPRE, V39.
+- 12h34 e 17h45: **Alerta WAS.** Prioridade; página própria, fontes oficiais, sinal nos cards. Cobre epidemias (13h44). FEITA. (PERG)
+- 12h20: Grande reportagem sobre aventura, deficiência e neurodivergência. EM RESERVA, R23.
+- 12h03: **Recordes com página própria.** Cada recorde ganha página e links. FEITA. (RETORNO)
+
+### 16/12/2026
+- 23h17: **Ferramenta de reenquadrar fotos.** Página escondida. FEITA. (v1/reenquadrar/LEIA.md)
+- 11h19: **Ordem da home em 23 posições.** Depois mudou com o Plantão e as séries. FEITA. Voltar ou ver: home-ordem-23-2026-12-16. (SAIDA16)
+- 07h31: Duplas e casais. VALE SEMPRE, V40.
+- sem hora: Uma coisa de cada vez, para economizar. SUBSTITUÍDA, S14.
+
+### 15/12/2026
+- 23h10: **Montagem do cume do Carstensz.** Tirar do mosaico (montagem, baixa qualidade). FEITA. Voltar ou ver: rodizio-capas-2026-12-15. (LEIA da pasta)
+- 23h00: Painéis vizinhos com cores diferentes. VALE SEMPRE, V41.
+- 21h45: "Matéria de capa" não existe mais. VALE SEMPRE, V42.
+- 07h05: Um mapa só por página. VALE SEMPRE, V43.
+- sem hora: **Páginas antigas de parques (29).** "Mude o que tiver de mudar. Agora é a hora." Trocadas pelos guias novos. FEITA. Voltar ou ver: paginas-parques-antigas-2026-12-15. (LEIA da pasta)
+- sem hora: **Dossiês de 2 aventureiros.** Ignorar. FEITA. Voltar ou ver: nomes no D1620, seção 1A. (D1620)
+
+### 14/12/2026
+- 19h09: 6 perfis de aventureiros. EM RESERVA, R25.
+- 18h32: **Dossiê PDF de perfis.** CANCELADO; nada publicado. FEITA. (ENTRADAS (SAIDA16))
+- 18h23: "Laços de aventura". VALE SEMPRE, V44.
+- 14h40: **Recordes, Linha do tempo e Neste dia.** Sim a 30 recordes com a categoria "Mergulho e profundezas", aos grupos A a D e aos lotes. Grupo E, quando for possível. FEITA. (PERG 39 a 41)
+- 14h40: **Perfis de Bely e Pandiani.** Bely é cidadão francês; Pandiani navegou "até Arctic Bay". FEITA. (PERG 42 e 43)
+- sem hora: Fim de toda página. VALE SEMPRE, V45.
+
+### 13/12/2026
+- 21h14: Não abrir muitas páginas do Webflow. VALE SEMPRE, V46.
+- 20h47: **Coleções pela Cloudflare.** Sorteios e listas usam o acervo inteiro, no site todo. FEITA. (FILA)
+- 19h57: Fontes que divergem. VALE SEMPRE, V47.
+- 18h25: Fatos do "Neste dia" sem foto ou sem contexto. EM RESERVA, R26.
+- 18h16: Fato só com foto e contexto. VALE SEMPRE, V48.
+- 16h20: Igor Bely como Brasil e França. SUBSTITUÍDA, S15.
+- 15h14: **30 Perrengues e 20 Descobertas novas.** Criar, e aos poucos os perfis dos protagonistas. FEITA. (PERG)
+- 14h29: No tema claro, tudo claro. VALE SEMPRE, V49.
+- 14h28: Heróis Invisíveis e perfis. VALE SEMPRE, V50.
+- 14h02: **"América Central e Caribe".** Uma região só; o México fica na América do Norte. FEITA. (PERG; D1620)
+- 13h21: **Reportagem dos continentes.** "A guerra silenciosa que desenhou o mapa do mundo." FEITA. (PERG)
+- 11h51: **Canal do Panamá.** Passa para a América Central. FEITA. (PERG)
+- a 14/12: Filas de perfis: companheiros de Amundsen e de Scott, Heróis Invisíveis (cerca de 10 por grupo). POR ENQUANTO, E22.
+- 11 a 13/12: Tudo em 4 línguas, com fonte. VALE SEMPRE, V51.
+- e 15/12: Padrão das fotos e galerias. VALE SEMPRE, V52.
+- 12 e 13/12: Mudou o mapa, muda o tutorial. VALE SEMPRE, V53.
+- sem hora: Conferir claro e escuro. VALE SEMPRE, V54.
+
+### 12/12/2026
+- a 14/12: Ideias sem prazo: modelos 3D interativos, vídeos tutoriais, pauta "quantos continentes?", vídeos nos perfis. EM RESERVA, R27.
+- sem hora: Tragédias. VALE SEMPRE, V55.
+- sem hora: **Mapa em dois modos.** Geográfico e Cronológico (Globo do Tempo), com muitos ajustes no mesmo dia. FEITA. Voltar ou ver: v1/globo-tempo/LEIA.md. (D1620 Anexo A)
+
+### 11/12/2026
+- 00h05 e 00h40: **Áreas extintas ou repetidas no mapa.** "Tire" e "Pode": 36 áreas a menos, 1 a mais, na limpeza. FEITA. Voltar ou ver: revisao/areas_removidas. (LEIA da pasta)
+- sem hora: Assuntos sensíveis. VALE SEMPRE, V56.
+
+### 10/12/2026
+- 18h23 e 23h18: **Vozes da aventura e fichas completas.** Página de áudios; fichas em lotes, com ele conferindo o 1º. FEITA. (revisao/*/LEIA.md)
+
+## 5. SUBSTITUÍDAS
+
+| Nº | Data | O que valia | Substituída ou encerrada | Fonte |
+|---|---|---|---|---|
+| S1 | 24/12 17h17 | **Números do teaser 100+, 200+, 300+, 500+, 1000+.** Só ordens de grandeza com "+". | pela regra de 24/12 23h35 (faixas de 100, 500 e 1.000) | PEND |
+| S2 | 24/12 09h54 | **Teaser com "243 países com telefone de emergência".** Frase aprovada naquele dia. | pela frase de 24/12 20h28; a conta já tinha virado 239 | PEND |
+| S3 | 23/12 11h35 | **Menu com "Gente".** Nome do grupo no menu. | por "Exploradores", 23/12 13h13 | ANDAMENTO 73; PEND 61 |
+| S4 | 22/12 (até) | **Mudar só no espelho.** "Site oficial é só no dia do lançamento e só mediante minha ordem." | pela ordem de 22/12 19h49: teaser no oficial e portal por baixo, escondido até 31/12 | D1620; PEND |
+| S5 | 21/12 13h44 | **Seguir a fila SEM PUBLICAR.** Até o Workers Paid voltar. | encerrada em 21/12 16h08 | DOSSIE 21/12 1450 |
+| S6 | 20/12 21h00 | **Heinz Stücke como 1ª prioridade.** Começar quando ele fosse dormir. | por 21/12 00h22: depois das outras tarefas | FILA; PEND 16 |
+| S7 | 20/12 18h15 | **Lembrete de hora em hora ou por dia.** Para o que fosse muito importante. | por 20/12 18h22 e 18h27: 3 por dia, às 9h, 14h e 19h | PEND |
+| S8 | 20/12 12h11 | **Não gerar o prompt enquanto resolvem o Webflow juntos.** Valia para aquele momento. | por 20/12 15h15: pediu o prompt | D1620 |
+| S9 | 19/12 21h14 | **Prompt do próximo chat só quando ele pedir.**  | por 19/12 22h47: gerar sozinho | D1620 |
+| S10 | 18/12 05h34 (regra 25) | **Dossiê só com autorização.** A de 17/12 12h13. | por 18/12 08h44: gerar sem pedir quando o chat ficar grande | RETORNO; D0900 |
+| S11 | 17/12 22h00 | **Quem publica é a outra conta.**  | por 18/12 06h22: este chat publica | SAIDA18; D0840 |
+| S12 | 17/12 17h45 | **Faixa do Alerta na home.**  | por 17/12 21h45 (6 cards) e depois 18/12 15h00 (3 cards) | RETORNO; D1512 |
+| S13 | 17/12 17h39 | **"As 43 sugestões" na fila.** A lista nunca foi gravada. | por 18/12 21h11: saiu da fila; 21h56, só 4 nomes | PERG |
+| S14 | 16/12 | **Uma coisa de cada vez, para economizar.**  | por 24/12 05h58: sempre com assistentes | D1620; DOSSIE 24/12 0610 |
+| S15 | 13/12 16h20 | **Igor Bely como Brasil e França.** Entrou na lista de brasileiros a pedido dele. | por 14/12 14h40: cidadão francês (ver divergência 2) | LEIA Pandiani e Bely; PERG 42 |
+
+## 6. DIVERGÊNCIAS ENTRE AS FONTES (nenhuma foi resolvida aqui)
+1. **Tema na primeira visita.** PERGUNTAS (13/12 14h28): decisão dele, o site abre no claro. v1/tema/LEIA.md (15/12, tema 1.1.28): primeira visita em automático. Não achei a ordem que mudou isso.
+2. **Igor Bely.** 13/12 16h20: entra na lista de exploradores brasileiros, a pedido dele. 14/12 14h40: cidadão francês, só França no perfil. Não está escrito se ele sai da lista brasileira.
+3. **Heinz Stücke.** FILA-TRABALHO ainda diz "1ª PRIORIDADE". PENDENTES (21/12 00h22) diz depois das outras tarefas, e é a mais nova.
+4. **Itens 74, 85, 90, 91 e 92** seguem na tabela "Abertas" de PENDENTES, mas foram respondidos em 25/12, 19h37. Do 75, faltam só os nomes.
+5. **CHECKLIST-ATE-31-12.md atrasado.** Mostra abertos os itens 43 e 54, respondidos em 23/12 (08h47 e 13h10), e o 48, feito em 23/12.
+6. **Lembretes.** O alto de PENDENTES ainda fala "de hora em hora ou a cada dia"; a decisão posterior é 9h, 14h e 19h.
+7. **Coluna "Aventuras Culturais".** Em 25/12 ele tirou os textos antigos, inclusive Marrakech. O DOSSIE 25/12 1145 diz que a coluna continua de pé "porque é texto novo": é leitura do Claude, não frase dele.
+8. **Migrações de animais.** Ele disse SIM (24/12 20h20). "Nada antes de 31/12" está no relatório, sem frase dele.
+
+## 7. GUARDADO SEM DECISÃO DELE REGISTRADA
+Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
+- Guia de Tokelau (e148), "guardado" em 23/12: visitas talvez suspensas (ferramentas/destinos/conta2/LEIA.md).
+- Guia da West Coast Trail: espera a captura do boletim do parque (item 88).
+- Anguila em "Antes de embarcar": a lista oficial de vistos só abre no navegador.
+- Fotos de Havana e do Mar Morto, seguradas pelo aviso de viagem (fora.txt do lote 3).
+- Canal do WhatsApp (40 e 50) e painel com os números do Analytics (51): sem resposta.
+- Página "Como fazemos" (76) e 158 fichas de /staff fora do Google (77): sem resposta.
+
+## 8. PARA ELE CONFIRMAR
+1. /world/itineraries: esconder só na abertura ou até ficar pronta em francês?
+2. Abertura no Google: quais conselheiros vão reler? E os outros guias entram aos poucos?
+3. "Aventuras Culturais" segue mesmo com os textos antigos fora?
+4. O site abre no tema claro ou no automático?
+5. Igor Bely continua na lista de exploradores brasileiros?
+6. Os 6 aventureiros tirados do ar em 14/12: voltam um dia ou saíram de vez?
+7. Guia da Ilha de Moçambique: esperar até quando?
+8. Heinz Stücke e a reportagem sobre deficiência: ficam para quando?
