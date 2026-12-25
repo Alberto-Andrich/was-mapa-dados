@@ -7,3 +7,4 @@ preikestolen 15   # mole e sem contraste em tamanho real, e com gente perto da b
 taj-mahal-agra 25   # mulher de frente, sozinha, com rosto identificável
 teotihuacan 34   # gente subindo a Pirâmide da Lua, fechada pelo INAH até novo aviso (boletim 166, 21/04/2026); rostos visíveis
 venice 30   # moradora idosa de frente, no centro da foto, com rosto identificável
+varanasi 6   # propaganda em destaque: faixas repetidas da RUPA e da Reliance Mobile por toda a escadaria, também no corte do mapa
