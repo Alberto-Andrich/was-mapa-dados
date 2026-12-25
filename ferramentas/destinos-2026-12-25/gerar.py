@@ -13,6 +13,7 @@ from lote11 import COL, COLCAT, L, LOC, W, ORDEM, PAL, M, J, grava, frances, ico
 import comum                                   # peruacu-lund: reserva(), o desenho neutro no lugar do mapa
 sys.path.insert(0, A)
 MOD = {'kgari': [1, 5, 7, 8, 9, 12], 'west_coast_trail': [1, 9, 10]}   # categoria = campo "ordem" (ferramentas/guias/categorias.py)
+if os.environ.get('SO'): MOD = {os.environ['SO']: MOD[os.environ['SO']]}; NOME += '-' + os.environ['SO']   # SO=kgari: um guia por vez (a West Coast Trail espera o boletim do parque)
 CAMPOS = {'name', 'resumo', 'titulo-seo', 'descricao-seo', 'icone-do-cabecalho', 'categorias', 'continente', 'publicado-em', 'atualizado-em', 'corpo', 'foto-de-compartilhamento-worker'}
 
 def dados():
