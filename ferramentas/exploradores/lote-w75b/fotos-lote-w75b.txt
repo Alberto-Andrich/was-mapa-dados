@@ -1,0 +1,51 @@
+# Fotos do lote W75b de Grandes exploradores (2026-12-27). Mesmo formato de ferramentas/fotos-leves/commons-capas-2.txt:
+# 1 nome de arquivo do Commons por linha; # é ignorado. Saída: v1/leves-h/<chave>-1600.webp e -800.webp.
+# Ordem do comentário: perfil, posição | chave | crédito com autor e licença | página no Commons | nota.
+
+# wright-brothers, principal | First_flight2-a02846d9 | Primeiro voo do Flyer, 17 de dezembro de 1903. Foto de John T. Daniels (Library of Congress). Domínio público. | https://commons.wikimedia.org/wiki/File:First_flight2.jpg | já em v1/leves-h; vista
+First flight2.jpg
+
+# wright-brothers, segunda | Wright_Brothers_in_1910-efcf5717 | Os irmãos Wright em Belmont Park, outubro de 1910. Library of Congress, fotógrafo não identificado. Domínio público nos EUA. | https://commons.wikimedia.org/wiki/File:Wright_Brothers_in_1910.jpg | FALTA BAIXAR; só 565 x 699, não ampliar; não vista
+Wright Brothers in 1910.jpg
+
+# annette-laming-emperaire, principal | Parque_Estadual_do_Sumidouro_Mayra_Carvalho_Marques__02_-7fa6575b | Gruta no Parque Estadual do Sumidouro, Minas Gerais. Foto de Mayra L. Carvalho Marques. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:Parque_Estadual_do_Sumidouro_Mayra_Carvalho_Marques_(02).jpg | já em v1/leves-h; vista
+Parque Estadual do Sumidouro Mayra Carvalho Marques (02).jpg
+
+# annette-laming-emperaire, segunda | Lascaux_painting-332baffa | Pintura de Lascaux, fevereiro de 2006. Foto de Prof saxx. Licença CC BY-SA 3.0. | https://commons.wikimedia.org/wiki/File:Lascaux_painting.jpg | FALTA BAIXAR em leves-h (há em leves-c, 720 x 472, vista); não ampliar
+Lascaux painting.jpg
+
+# duarte-pacheco-pereira, principal | Cantino_planisphere__1502_-33bc3622 | Planisfério de Cantino, 1502. Cartógrafo português anônimo. Biblioteca Estense, Módena. Domínio público. | https://commons.wikimedia.org/wiki/File:Cantino_planisphere_(1502).jpg | FALTA BAIXAR em leves-h (há em leves-c, 960); original 10643 x 4998; vista na miniatura
+Cantino planisphere (1502).jpg
+
+# duarte-pacheco-pereira, segunda | ElMina_AtlasBlaeuvanderHem-c3b16d55 | Castelo de Elmina, por Johannes Vingboons, Atlas Blaeu-Van der Hem, século 17. Biblioteca Nacional da Áustria. Domínio público. | https://commons.wikimedia.org/wiki/File:ElMina_AtlasBlaeuvanderHem.jpg | FALTA BAIXAR; original 2347 x 1772; não vista
+ElMina AtlasBlaeuvanderHem.jpg
+
+# alonso-de-hojeda, principal | 1500_map_by_Juan_de_la_Cosa-North_up-d110b78f | Mapa de Juan de la Cosa, 1500. Museo Naval, Madri. Domínio público. | https://commons.wikimedia.org/wiki/File:1500_map_by_Juan_de_la_Cosa-North_up.jpg | já em v1/leves-h; vista
+1500 map by Juan de la Cosa-North up.jpg
+
+# alonso-de-hojeda, segunda | MT__CHRISTOFFEL_IN_CHRISTOFFEL_PARK-9f099b2e | Monte Christoffel, Curaçao. Foto de Jerrye e Roy Klotz MD. Licença CC BY-SA 3.0. | https://commons.wikimedia.org/wiki/File:MT._CHRISTOFFEL_IN_CHRISTOFFEL_PARK.jpg | já em v1/leves-h (só a de 1600, basta para a segunda foto); vista
+MT. CHRISTOFFEL IN CHRISTOFFEL PARK.jpg
+
+# ootah-egingwah-seegloo-ooqueah, principal | Photograph_of_the_Robert_Peary_Sledge_Party_Posing_with_Flag-609b51d2 | O grupo de Peary com bandeiras, 7 de abril de 1909. Foto de Robert Peary (National Archives, EUA). Domínio público. | https://commons.wikimedia.org/wiki/File:Photograph_of_the_Robert_Peary_Sledge_Party_Posing_with_Flags_at_the_North_Pole_-_NARA_-_542472.jpg | já em v1/leves-h; vista
+Photograph of the Robert Peary Sledge Party Posing with Flags at the North Pole - NARA - 542472.jpg
+
+# ootah-egingwah-seegloo-ooqueah, segunda | Qaanaaq_Coastline-1c6de983 | Qaanaaq vista do mar, 4 de setembro de 2023. Foto de Christof46. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:Qaanaaq_Coastline.jpg | já em v1/leves-h; vista; também usada em arnarulunnguaq
+Qaanaaq Coastline.jpg
+
+# wally-herbert, principal | North_Pole__Arctic_Ocean__sea_ice_04-7c3ab8db | Gelo no Polo Norte, 17 de abril de 1990. Foto de Lorenz King, enviada por Matti&Keti. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:North_Pole%2C_Arctic_Ocean%2C_sea_ice_04.jpg | FALTA BAIXAR; original 3270 x 2161; não vista
+North Pole, Arctic Ocean, sea ice 04.jpg
+
+# wally-herbert, segunda | Sea_ice_terrain-f2a5a0b9 | Gelo do mar de Beaufort, primavera de 1949. Foto de Harley D. Nygren (NOAA). Domínio público. | https://commons.wikimedia.org/wiki/File:Sea_ice_terrain.jpg | FALTA BAIXAR; original 1716 x 1160; não vista
+Sea ice terrain.jpg
+
+# zakaria-goneim, principal | 62_Meter_hoch_ist_die_Stufenpyramide_in_Sakkara__05-97ae4d1f | Pirâmide de degraus de Saqqara. Foto de Holger Uwe Schmitt. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:62_Meter_hoch_ist_die_Stufenpyramide_in_Sakkara._05.jpg | já em v1/leves-h; vista; é a capa do guia de Saqqara
+62 Meter hoch ist die Stufenpyramide in Sakkara. 05.jpg
+
+# zakaria-goneim, segunda | Khaemwaset_Restoration_Text_on_Pyramid_of_Unas_1-d0ed59b0 | Face sul da pirâmide de Unas, fevereiro de 2025. Foto de DominicPerryEgyptPodcast. CC0. | https://commons.wikimedia.org/wiki/File:Khaemwaset_Restoration_Text_on_Pyramid_of_Unas_1.jpg | já em v1/leves-h; vista
+Khaemwaset Restoration Text on Pyramid of Unas 1.jpg
+
+# odoric-of-pordenone, principal | Relatio__Odorico_da_Pordenone-5fc7c4b9 | Relato de Odorico, manuscrito de 1441 a 1480, Biblioteca Apostólica Vaticana. Foto de TheLonelyPatherr. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:Relatio%2C_Odorico_da_Pordenone.png | FALTA BAIXAR; original 4032 x 3024, PNG; não vista
+Relatio, Odorico da Pordenone.png
+
+# odoric-of-pordenone, segunda | Lhasa-Potala-04-Suedseite-2014-gje-b46dea29 | Palácio de Potala, Lhasa, 2014. Foto de Gerd Eichmann. Licença CC BY-SA 4.0. | https://commons.wikimedia.org/wiki/File:Lhasa-Potala-04-Suedseite-2014-gje.jpg | já em v1/leves-h; vista
+Lhasa-Potala-04-Suedseite-2014-gje.jpg

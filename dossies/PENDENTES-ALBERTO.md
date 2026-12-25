@@ -378,3 +378,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 20h40: DESTAQUE DA SEMANA fica DENTRO do Plantão WAS: fato de mais impacto, aprofundado, no lugar da simples nota. Pediu opinião ANTES de fazer. Opinião dada às 20h50 (alto do Plantão, página própria, anteriores, critério, nome). NÃO MONTAR antes da resposta.
 - 20h46: mapa v99: SIM para publicar depois do conserto.
 - 20h53: nome aprovado: "DESTAQUE DO PLANTÃO", dentro do Plantão, no desenho proposto às 20h50.
+- 21h01 e 21h04: PUBLICADO 2 vezes (espelho e oficial): 501 destinos, 278 exploradores, avisos, Gizé, menu 3.54, busca 1.1.4, créditos "Nome / WAS", Petra, mini-mapas novos.
+- 20h57: CERTIFICADO DE GRATIDÃO da primeira década: piloto ENTREGUE (ferramentas/certificado/decada.py, numeração WAS-10-NNN, sem 13). PERGUNTAS: texto e título aprovados? numeração dos fotógrafos: proposta WAS-FT-001.
+- "Destaque do Plantão" montado em arquivo; o destaque automático antigo do Plantão passa a se chamar "Em foco".
+- Menu: grupo "Antes de viajar" vira "Viajar com segurança" (para não repetir com "Antes de embarcar"). AVISAR.

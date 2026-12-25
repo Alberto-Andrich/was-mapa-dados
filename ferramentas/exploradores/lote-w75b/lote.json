@@ -1,0 +1,53 @@
+{
+ "lote": "w75b-1",
+ "data": "2026-12-27",
+ "perfis": ["wright", "laming", "pacheco", "hojeda", "ootah", "herbert", "goneim", "odorico"],
+ "ligar": {},
+ "lugares": {
+  "laming": {"vezere-valley-lascaux": "6b2ce5128252e34827017d8f"},
+  "hojeda": {"christoffelpark": "6b22a81a1952c5078fce6695", "cartagena-de-indias": "6b2ce5128252e34827017d4e"},
+  "herbert": {"svalbard": "6b264ad50211c08b0c71878a"},
+  "odorico": {"great-wall-of-china-beijing": "6b2c4dae8539b8d1e1763fec"}
+ },
+ "livros": {},
+ "livros_ids": {},
+ "datas": [],
+ "nome_cms": {
+  "wright": {"pt": "Irmãos Wright", "en": "Wright brothers", "es": "Hermanos Wright", "fr": "Frères Wright"},
+  "ootah": {"pt": "Ootah, Egingwah, Seegloo e Ooqueah", "en": "Ootah, Egingwah, Seegloo and Ooqueah", "es": "Ootah, Egingwah, Seegloo y Ooqueah", "fr": "Ootah, Egingwah, Seegloo et Ooqueah"},
+  "odorico": {"pt": "Odorico de Pordenone", "en": "Odoric of Pordenone", "es": "Odorico de Pordenone", "fr": "Odoric de Pordenone"}
+ },
+ "variantes": {
+  "wright": ["Wilbur Wright", "Orville Wright", "Wright brothers"],
+  "laming": ["Annette Laming"],
+  "pacheco": ["Duarte Pacheco"],
+  "hojeda": ["Alonso de Ojeda", "Alonzo de Ojeda"],
+  "ootah": ["Ootah", "Odaq", "Uutaaq", "Egingwah", "Ooqueah"],
+  "herbert": ["Walter William Herbert"],
+  "goneim": ["Zakaria Ghoneim", "Muhammad Zakaria Goneim"],
+  "odorico": ["Odoric of Pordenone", "Odoric de Pordenone", "Odorico da Pordenone"]
+ },
+ "chaves": {},
+ "largura_original": {
+  "wright.sec": 565,
+  "laming.sec": 720
+ },
+ "notas_fotos": {
+  "wright.main": "já em v1/leves-h; vista",
+  "wright.sec": "FALTA BAIXAR; só 565 x 699, não ampliar; não vista",
+  "laming.main": "já em v1/leves-h; vista",
+  "laming.sec": "FALTA BAIXAR em leves-h (há em leves-c, 720 x 472, vista); não ampliar",
+  "pacheco.main": "FALTA BAIXAR em leves-h (há em leves-c, 960); original 10643 x 4998; vista na miniatura",
+  "pacheco.sec": "FALTA BAIXAR; original 2347 x 1772; não vista",
+  "hojeda.main": "já em v1/leves-h; vista",
+  "hojeda.sec": "já em v1/leves-h (só a de 1600, basta para a segunda foto); vista",
+  "ootah.main": "já em v1/leves-h; vista",
+  "ootah.sec": "já em v1/leves-h; vista; também usada em arnarulunnguaq",
+  "herbert.main": "FALTA BAIXAR; original 3270 x 2161; não vista",
+  "herbert.sec": "FALTA BAIXAR; original 1716 x 1160; não vista",
+  "goneim.main": "já em v1/leves-h; vista; é a capa do guia de Saqqara",
+  "goneim.sec": "já em v1/leves-h; vista",
+  "odorico.main": "FALTA BAIXAR; original 4032 x 3024, PNG; não vista",
+  "odorico.sec": "já em v1/leves-h; vista"
+ }
+}
