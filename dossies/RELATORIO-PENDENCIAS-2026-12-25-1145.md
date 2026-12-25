@@ -17,3 +17,4 @@ Itens 79 a 89 de PENDENTES-ALBERTO.md: fotos de Marrakech; textos dos 13 program
 5. Conferir: busca relida (/historias/, one-photo-one-story, kgari), 503 no total de guias, ponto de K'gari no mapa.
 6. Fotos dos destinos, lote 2. Mais territórios em Antes de embarcar. 2 exploradores e rotas. Volunteer Point: avaliar frase sobre gripe aviária.
 7. Instagram: lembrar a peça de cada dia.
+8. Texto alternativo das fotos de "Uma foto, uma história": fila pronta em ferramentas/uma-foto/historias-2026-12-25-alt.json, ainda não gravada (testar com 1 item; trocar antes o alt de escoltado-no-iemen, ver SEGUNDA-LEITURA.md).
