@@ -20,6 +20,10 @@ def fnv(s):  # FNV-1a 32 sobre unidades UTF-16 (igual ao JS das páginas)
     for i in range(0, len(b), 2):
         h = ((h ^ struct.unpack('<H', b[i:i+2])[0]) * 0x01000193) & 0xffffffff
     return '%08x' % h
+def fnv8(s):  # FNV-1a 32 sobre bytes UTF-8: chave do linha-do-tempo-fr.json (o Neste dia usa UTF-16, acima). 25/12/2026: antes o robô usava UTF-16 nos dois e o título saía em inglês na página francesa
+    h = 0x811c9dc5
+    for b in s.encode('utf-8'): h = ((h ^ b) * 0x01000193) & 0xffffffff
+    return '%08x' % h
 def lvck(f):  # chave das fotos leves (mesma regra de neste-dia-1.1.6.js / ferramentas/fotos-leves/commons.py)
     import re, urllib.parse
     try: f = urllib.parse.unquote(f)
@@ -74,8 +78,8 @@ MAIS = {'pt': ['Mais fatos deste dia em Neste dia na aventura, da WAS.', 'Este f
         'fr': ['D’autres faits de ce jour dans « Ce jour-là dans l’aventure », de la WAS.', 'Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS.']}
 SEP = {'pt': ': ', 'en': ': ', 'es': ': ', 'fr': ' : '}
 IDX = {'pt': 0, 'en': 1, 'es': 2}
-def tr(arr, lg, frmap):
-    if lg == 'fr': return frmap.get(fnv(arr[0])) or arr[1]
+def tr(arr, lg, frmap, chave=fnv):
+    if lg == 'fr': return frmap.get(chave(arr[0])) or ''  # sem francês: vazio (nunca inglês na página francesa)
     return arr[IDX[lg]]
 def frase1(s):
     import re
@@ -108,13 +112,13 @@ for s, f, lt, X in cands:
     nid = f'ha-{hoje.isoformat()}-{f["y"]}'
     t = {}
     for lg in ('pt', 'en', 'es', 'fr'):
-        txt = tr(f['t'], lg, NDFR)
-        tit = tr(lt['t'], lg, LTFR) if lt else ''
+        txt = tr(f['t'], lg, NDFR) or f['t'][1]
+        tit = tr(lt['t'], lg, LTFR, fnv8) if lt else ''
         if not tit or tit.endswith('…'): tit = frase1(txt)
         ps = [data_ext(lg, f['y']) + '. ' + txt]
         det = LTD.get(lt['id'], {}).get('x') if lt else None
         if det and det[0][:40] not in f['t'][0]:
-            dx = LTFR.get(fnv(det[0])) if lg == 'fr' else det[IDX[lg]]
+            dx = LTFR.get(fnv8(det[0])) if lg == 'fr' else det[IDX[lg]]
             if dx: ps.append(dx)
         ps.append(MAIS[lg][1 if lt else 0])
         t[lg] = {'titulo': ha(lg, X) + SEP[lg] + tit.rstrip('.'), 'resumo': corta(ps)}
