@@ -1,0 +1,354 @@
+{
+ "gerado": "2026-12-25",
+ "aviso": "NAO e fila. Falta segunda leitura. Colecoes: himalaya = Radar 6b0980a99af63138cccd2430; hunza e kgari = destinos 6b0837c81c01a8c7356ac72e",
+ "vereditos": [
+  {
+   "item": "himalaya-trekking-disasters-2026",
+   "veredito": "mudar ja",
+   "reler": "2027-01-02"
+  },
+  {
+   "item": "hunza-valley",
+   "veredito": "mudar ja",
+   "reler": "2026-12-30"
+  },
+  {
+   "item": "kgari",
+   "veredito": "certo ate 29/12; trocar em 30/12",
+   "reler": "2026-12-30"
+  },
+  {
+   "item": "mount-fuji, kyoto-nara, kumano-kodo",
+   "veredito": "certo (ja aplicado)",
+   "reler": null
+  },
+  {
+   "item": "kilauea",
+   "veredito": "certo",
+   "reler": "2026-12-31"
+  },
+  {
+   "item": "santa-ana-volcano",
+   "veredito": "certo (ja aplicado)",
+   "reler": "2027-01-25"
+  },
+  {
+   "item": "sequoia-kings-canyon",
+   "veredito": "certo (ja aplicado)",
+   "reler": null
+  },
+  {
+   "item": "saqqara, saqqara-khaemwaset",
+   "veredito": "certo",
+   "reler": "2026-12-30"
+  },
+  {
+   "item": "mount-bromo (Semeru)",
+   "veredito": "certo",
+   "reler": "2026-12-30"
+  },
+  {
+   "item": "piton-de-la-fournaise",
+   "veredito": "certo, sem boletim de dezembro",
+   "reler": "2026-12-30"
+  }
+ ],
+ "itens": [
+  {
+   "id": "6b0996b41c4f03c3af7d3215",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "himalaya-trekking-disasters-2026",
+   "lingua": "pt",
+   "quando": "ja",
+   "trocas": [
+    {
+     "antes": "ao menos 1.455, com mais de 5 mil desaparecidos (5/10)",
+     "depois": "mais de 5.300, contando os desaparecidos que o governo declarou mortos em dezembro"
+    },
+    {
+     "antes": "Langtang, Kyanjin e Gosaikunda reabertos (TAAN, 21/10)",
+     "depois": "Langtang, Kyanjin e Gosaikunda reabertos, com início por Dhunche ou Thulo Syabru"
+    },
+    {
+     "antes": "houve ao menos 1.455 mortos e 5.285 desaparecidos.",
+     "depois": "houve ao menos 1.455 mortos e 5.285 desaparecidos. No começo de dezembro, o governo declarou mortas as 3.915 pessoas que continuavam desaparecidas, 623 delas estrangeiras. O total passou de 5.300."
+    },
+    {
+     "antes": "O Reino Unido e os Estados Unidos publicaram alertas com áreas a evitar.",
+     "depois": "O Reino Unido e os Estados Unidos publicaram alertas com áreas a evitar. Em 24 de dezembro, os Estados Unidos ainda diziam para não viajar à área de Rasuwagadhi, Timure e Syabrubesi, no distrito de Rasuwa, nem à passagem de fronteira com o Tibete. O Canadá retirou o alerta para o corredor do rio Trishuli em 7 de dezembro."
+    },
+    {
+     "antes": "com acesso por uma ponte Bailey em Betrabati,",
+     "depois": "com acesso por uma ponte Bailey em Betrawati,"
+    },
+    {
+     "antes": "Na época, o vale de Tsum continuava fechado pela queda de uma ponte.",
+     "depois": "O vale de Tsum reabriu em 25 de outubro, segundo agências locais, com quatro pontes provisórias de madeira. Para Langtang, o começo mudou: agora se sai de Dhunche ou de Thulo Syabru, e não de Syabrubesi, onde a ponte para carros ainda estava em obras em 24 de dezembro."
+    },
+    {
+     "antes": "Deixe dias livres no fim da viagem:",
+     "depois": "Contrate um guia local licenciado: o Canadá e o Reino Unido informam que o estrangeiro não pode caminhar sozinho nos parques nacionais, como o de Langtang.</li><li class=\"ds-li\">Deixe dias livres no fim da viagem:"
+    },
+    {
+     "antes": "Fatos conferidos em 5 de dezembro de 2026.",
+     "depois": "Fatos conferidos em 5 de dezembro de 2026; mortos, trilhas e avisos de viagem, em 25 de dezembro."
+    },
+    {
+     "antes": "Atualizado em 5 de dezembro de 2026",
+     "depois": "Atualizado em 25 de dezembro de 2026"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://english.onlinekhabar.com/langtang-and-manaslu-trekking-routes-reopen-taan-issues-safety-advisory.html\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://theannapurnaexpress.com/story/69266/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Annapurna Express, 2/12/2026: 3.915 desaparecidos declarados mortos</a></p><p class=\"dw-small\"><a href=\"https://english.ratopati.com/story/92024/preparations-to-open-remaining-tracks-of-syafrubesi-rasuwagadhi-road-section-within-seven-days\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Ratopati, 24/12/2026: a ponte de Syabrubesi em obras</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/nepal.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA: aviso do Nepal (4/9/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/nepal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá: avisos para o Nepal (7/12/2026), consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: segurança no Nepal, consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://accessnepaltour.com/langtang-trek-after-flood\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Access Nepal Tour, 15/12/2026: o novo começo da trilha de Langtang</a></p><p class=\"dw-small\"><a href=\"https://manaslucircuittreks.com/tsum-valley-trekking-route-reopens/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Manaslu Circuit Treks: a reabertura do vale de Tsum</a></p><p class=\"dw-small\"><a href=\"https://english.onlinekhabar.com/langtang-and-manaslu-trekking-routes-reopen-taan-issues-safety-advisory.html\""
+    }
+   ]
+  },
+  {
+   "id": "6b0996b41c4f03c3af7d3215",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "himalaya-trekking-disasters-2026",
+   "lingua": "en",
+   "quando": "ja",
+   "trocas": [
+    {
+     "antes": "at least 1,455, with more than 5,000 missing (5 Oct)",
+     "depois": "more than 5,300, counting the missing people the government declared dead in December"
+    },
+    {
+     "antes": "Langtang, Kyanjin and Gosaikunda reopened (TAAN, 21 Oct)",
+     "depois": "Langtang, Kyanjin and Gosaikunda reopened, starting from Dhunche or Thulo Syabru"
+    },
+    {
+     "antes": "at least 1,455 people died and 5,285 were missing.",
+     "depois": "at least 1,455 people died and 5,285 were missing. In early December, the government declared dead the 3,915 people who were still missing, 623 of them foreigners. The total rose above 5,300."
+    },
+    {
+     "antes": "The UK and the US issued advisories with areas to avoid.",
+     "depois": "The UK and the US issued advisories with areas to avoid. On 24 December, the US still said not to travel to the Rasuwagadhi, Timure and Syabrubesi area of Rasuwa district, or to the border crossing with Tibet. Canada lifted its advisory for the Trishuli River corridor on 7 December."
+    },
+    {
+     "antes": "with access over a Bailey bridge at Betrabati,",
+     "depois": "with access over a Bailey bridge at Betrawati,"
+    },
+    {
+     "antes": "At the time, the Tsum valley remained closed after a bridge collapsed.",
+     "depois": "The Tsum valley reopened on 25 October, according to local agencies, with four temporary wooden bridges. For Langtang, the starting point has changed: you now set out from Dhunche or Thulo Syabru, not from Syabrubesi, where the road bridge was still under construction on 24 December."
+    },
+    {
+     "antes": "Leave spare days at the end of the trip:",
+     "depois": "Hire a licensed local guide: Canada and the UK say foreigners may not trek alone in national parks such as Langtang.</li><li class=\"ds-li\">Leave spare days at the end of the trip:"
+    },
+    {
+     "antes": "Facts checked on 5 December 2026.",
+     "depois": "Facts checked on 5 December 2026; deaths, trails and travel advice checked on 25 December."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://english.onlinekhabar.com/langtang-and-manaslu-trekking-routes-reopen-taan-issues-safety-advisory.html\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://theannapurnaexpress.com/story/69266/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Annapurna Express, 2 Dec 2026: 3,915 missing people declared dead</a></p><p class=\"dw-small\"><a href=\"https://english.ratopati.com/story/92024/preparations-to-open-remaining-tracks-of-syafrubesi-rasuwagadhi-road-section-within-seven-days\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Ratopati, 24 Dec 2026: Syabrubesi bridge under construction</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/nepal.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">US Department of State: Nepal advisory (4 Sep 2026), checked on 25 Dec 2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/nepal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada: Nepal travel advice (7 Dec 2026), checked on 25 Dec 2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK government: safety in Nepal, checked on 25 Dec 2026</a></p><p class=\"dw-small\"><a href=\"https://accessnepaltour.com/langtang-trek-after-flood\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Access Nepal Tour, 15 Dec 2026: the new start of the Langtang trail</a></p><p class=\"dw-small\"><a href=\"https://manaslucircuittreks.com/tsum-valley-trekking-route-reopens/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Manaslu Circuit Treks: the Tsum valley reopens</a></p><p class=\"dw-small\"><a href=\"https://english.onlinekhabar.com/langtang-and-manaslu-trekking-routes-reopen-taan-issues-safety-advisory.html\""
+    }
+   ]
+  },
+  {
+   "id": "6b0996b41c4f03c3af7d3215",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "himalaya-trekking-disasters-2026",
+   "lingua": "es",
+   "quando": "ja",
+   "trocas": [
+    {
+     "antes": "al menos 1.455, con más de 5.000 desaparecidos (5/10)",
+     "depois": "más de 5.300, contando a los desaparecidos que el gobierno declaró muertos en diciembre"
+    },
+    {
+     "antes": "Langtang, Kyanjin y Gosaikunda reabiertos (TAAN, 21/10)",
+     "depois": "Langtang, Kyanjin y Gosaikunda reabiertos, con inicio en Dhunche o Thulo Syabru"
+    },
+    {
+     "antes": "hubo al menos 1.455 muertos y 5.285 desaparecidos.",
+     "depois": "hubo al menos 1.455 muertos y 5.285 desaparecidos. A principios de diciembre, el gobierno declaró muertas a las 3.915 personas que seguían desaparecidas, 623 de ellas extranjeras. El total superó los 5.300."
+    },
+    {
+     "antes": "El Reino Unido y Estados Unidos emitieron alertas con zonas a evitar.",
+     "depois": "El Reino Unido y Estados Unidos emitieron alertas con zonas a evitar. El 24 de diciembre, Estados Unidos aún pedía no viajar a la zona de Rasuwagadhi, Timure y Syabrubesi, en el distrito de Rasuwa, ni al paso fronterizo con el Tíbet. Canadá retiró la alerta para el corredor del río Trishuli el 7 de diciembre."
+    },
+    {
+     "antes": "con acceso por un puente Bailey en Betrabati,",
+     "depois": "con acceso por un puente Bailey en Betrawati,"
+    },
+    {
+     "antes": "En ese momento, el valle de Tsum seguía cerrado por la caída de un puente.",
+     "depois": "El valle de Tsum reabrió el 25 de octubre, según agencias locales, con cuatro puentes provisionales de madera. Para Langtang, el punto de partida cambió: ahora se sale de Dhunche o de Thulo Syabru, y no de Syabrubesi, donde el puente para vehículos seguía en obras el 24 de diciembre."
+    },
+    {
+     "antes": "Deja días libres al final del viaje:",
+     "depois": "Contrata un guía local con licencia: Canadá y el Reino Unido informan de que los extranjeros no pueden caminar solos en los parques nacionales, como el de Langtang.</li><li class=\"ds-li\">Deja días libres al final del viaje:"
+    },
+    {
+     "antes": "Datos revisados el 5 de diciembre de 2026.",
+     "depois": "Datos revisados el 5 de diciembre de 2026; muertos, senderos y avisos de viaje, el 25 de diciembre."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://english.onlinekhabar.com/langtang-and-manaslu-trekking-routes-reopen-taan-issues-safety-advisory.html\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://theannapurnaexpress.com/story/69266/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Annapurna Express, 2/12/2026: 3.915 desaparecidos declarados muertos</a></p><p class=\"dw-small\"><a href=\"https://english.ratopati.com/story/92024/preparations-to-open-remaining-tracks-of-syafrubesi-rasuwagadhi-road-section-within-seven-days\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Ratopati, 24/12/2026: el puente de Syabrubesi en obras</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/nepal.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU.: aviso de Nepal (4/9/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/nepal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá: avisos para Nepal (7/12/2026), consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: seguridad en Nepal, consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://accessnepaltour.com/langtang-trek-after-flood\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Access Nepal Tour, 15/12/2026: el nuevo inicio del sendero de Langtang</a></p><p class=\"dw-small\"><a href=\"https://manaslucircuittreks.com/tsum-valley-trekking-route-reopens/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Manaslu Circuit Treks: la reapertura del valle de Tsum</a></p><p class=\"dw-small\"><a href=\"https://english.onlinekhabar.com/langtang-and-manaslu-trekking-routes-reopen-taan-issues-safety-advisory.html\""
+    }
+   ]
+  },
+  {
+   "id": "6b0996b41c4f03c3af7d3215",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "himalaya-trekking-disasters-2026",
+   "lingua": "fr",
+   "quando": "ja",
+   "trocas": [
+    {
+     "antes": "au moins 1 455, et plus de 5 000 disparus (5/10)",
+     "depois": "plus de 5 300, en comptant les disparus que le gouvernement a déclarés morts en décembre"
+    },
+    {
+     "antes": "Langtang, Kyanjin et Gosaikunda rouverts (TAAN, 21/10)",
+     "depois": "Langtang, Kyanjin et Gosaikunda rouverts, avec un départ de Dhunche ou de Thulo Syabru"
+    },
+    {
+     "antes": "le bilan était d’au moins 1 455 morts et 5 285 disparus.",
+     "depois": "le bilan était d’au moins 1 455 morts et 5 285 disparus. Début décembre, le gouvernement a déclaré mortes les 3 915 personnes toujours disparues, dont 623 étrangers. Le total a dépassé 5 300."
+    },
+    {
+     "antes": "Le Royaume-Uni et les États-Unis ont publié des alertes listant les zones à éviter.",
+     "depois": "Le Royaume-Uni et les États-Unis ont publié des alertes listant les zones à éviter. Le 24 décembre, les États-Unis demandaient encore de ne pas se rendre dans la zone de Rasuwagadhi, Timure et Syabrubesi, dans le district de Rasuwa, ni au poste-frontière avec le Tibet. Le Canada a levé son alerte pour le corridor de la rivière Trishuli le 7 décembre."
+    },
+    {
+     "antes": "accessibles par un pont Bailey à Betrabati,",
+     "depois": "accessibles par un pont Bailey à Betrawati,"
+    },
+    {
+     "antes": "À ce moment-là, la vallée de Tsum restait fermée après l’effondrement d’un pont.",
+     "depois": "La vallée de Tsum a rouvert le 25 octobre, selon des agences locales, avec quatre ponts provisoires en bois. Pour le Langtang, le point de départ a changé : on part désormais de Dhunche ou de Thulo Syabru, et non de Syabrubesi, où le pont routier était encore en travaux le 24 décembre."
+    },
+    {
+     "antes": "Consultez les alertes de l’Itamaraty et du gouvernement népalais",
+     "depois": "Consultez les conseils aux voyageurs de votre gouvernement et les annonces du gouvernement népalais"
+    },
+    {
+     "antes": "Gardez des jours libres en fin de voyage",
+     "depois": "Engagez un guide local agréé : le Canada et le Royaume-Uni indiquent que les étrangers ne peuvent pas marcher seuls dans les parcs nationaux, comme celui du Langtang.</li><li class=\"ds-li\">Gardez des jours libres en fin de voyage"
+    },
+    {
+     "antes": "Faits vérifiés le 5 décembre 2026.",
+     "depois": "Faits vérifiés le 5 décembre 2026 ; bilan, sentiers et avis aux voyageurs, le 25 décembre."
+    },
+    {
+     "antes": "Mis à jour le 5 décembre 2026",
+     "depois": "Mis à jour le 25 décembre 2026"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://english.onlinekhabar.com/langtang-and-manaslu-trekking-routes-reopen-taan-issues-safety-advisory.html\"",
+     "depois": "<p class=\"dw-small\"><a href=\"https://theannapurnaexpress.com/story/69266/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Annapurna Express, 2/12/2026 : 3 915 disparus déclarés morts</a></p><p class=\"dw-small\"><a href=\"https://english.ratopati.com/story/92024/preparations-to-open-remaining-tracks-of-syafrubesi-rasuwagadhi-road-section-within-seven-days\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Ratopati, 24/12/2026 : le pont de Syabrubesi en travaux</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/nepal.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis : avis sur le Népal (4/9/2026), consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/nepal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada : conseils pour le Népal (7/12/2026), consultés le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : sécurité au Népal, consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://accessnepaltour.com/langtang-trek-after-flood\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Access Nepal Tour, 15/12/2026 : le nouveau départ du sentier du Langtang</a></p><p class=\"dw-small\"><a href=\"https://manaslucircuittreks.com/tsum-valley-trekking-route-reopens/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Manaslu Circuit Treks : la réouverture de la vallée de Tsum</a></p><p class=\"dw-small\"><a href=\"https://english.onlinekhabar.com/langtang-and-manaslu-trekking-routes-reopen-taan-issues-safety-advisory.html\""
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "hunza-valley",
+   "lingua": "pt",
+   "quando": "ja",
+   "trocas": [
+    {
+     "antes": "Muitas pousadas fecham de novembro a março.",
+     "depois": "A neve e os deslizamentos também fecham a estrada dentro de Hunza, como em dezembro de 2026, e há risco de avalanche. Veja a previsão do serviço de meteorologia do Paquistão (PMD) e não pegue a estrada com aviso de neve. Muitas pousadas fecham de novembro a março."
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "hunza-valley",
+   "lingua": "en",
+   "quando": "ja",
+   "trocas": [
+    {
+     "antes": "Many guesthouses close from November to March.",
+     "depois": "Snow and landslides also close the road inside Hunza, as in December 2026, and there is a risk of avalanches. Check the forecast from Pakistan’s weather service (PMD) and stay off the road when there is a snow warning. Many guesthouses close from November to March."
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "hunza-valley",
+   "lingua": "es",
+   "quando": "ja",
+   "trocas": [
+    {
+     "antes": "Muchas posadas cierran de noviembre a marzo.",
+     "depois": "La nieve y los desprendimientos también cierran la carretera dentro de Hunza, como en diciembre de 2026, y hay riesgo de aludes. Mira el pronóstico del servicio meteorológico de Pakistán (PMD) y no salgas a la carretera con aviso de nieve. Muchas posadas cierran de noviembre a marzo."
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "hunza-valley",
+   "lingua": "fr",
+   "quando": "ja",
+   "trocas": [
+    {
+     "antes": "Beaucoup d’auberges ferment de novembre à mars.",
+     "depois": "La neige et les glissements coupent aussi la route à l’intérieur du Hunza, comme en décembre 2026, et il y a un risque d’avalanche. Consultez les prévisions du service météo du Pakistan (PMD) et ne prenez pas la route en cas d’alerte à la neige. Beaucoup d’auberges ferment de novembre à mars."
+    }
+   ]
+  },
+  {
+   "id": "6b2e799a785f15d7cd555d56",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "kgari",
+   "lingua": "pt",
+   "quando": "2026-12-30",
+   "trocas": [
+    {
+     "antes": "O Natal traz lotação e, em 2026, marés muito altas entre 23 e 29 de dezembro.",
+     "depois": "O Natal traz lotação. Também pode haver marés muito altas, que tomam a praia: confira a tábua de marés e os alertas do parque antes de dirigir."
+    }
+   ]
+  },
+  {
+   "id": "6b2e799a785f15d7cd555d56",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "kgari",
+   "lingua": "en",
+   "quando": "2026-12-30",
+   "trocas": [
+    {
+     "antes": "Christmas means crowds and, in 2026, very high tides from 23 to 29 December.",
+     "depois": "Christmas means crowds. Very high tides can also cover the beach: check the tide times and the park alerts before you drive."
+    }
+   ]
+  },
+  {
+   "id": "6b2e799a785f15d7cd555d56",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "kgari",
+   "lingua": "es",
+   "quando": "2026-12-30",
+   "trocas": [
+    {
+     "antes": "La Navidad trae multitudes y, en 2026, mareas muy altas del 23 al 29 de diciembre.",
+     "depois": "La Navidad trae multitudes. También puede haber mareas muy altas que cubren la playa: consulta la tabla de mareas y las alertas del parque antes de conducir."
+    }
+   ]
+  },
+  {
+   "id": "6b2e799a785f15d7cd555d56",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "kgari",
+   "lingua": "fr",
+   "quando": "2026-12-30",
+   "trocas": [
+    {
+     "antes": "Noël attire la foule et, en 2026, de très grandes marées du 23 au 29 décembre.",
+     "depois": "Noël attire la foule. De très grandes marées peuvent aussi recouvrir la plage : consultez les horaires des marées et les alertes du parc avant de rouler."
+    }
+   ]
+  }
+ ]
+}
