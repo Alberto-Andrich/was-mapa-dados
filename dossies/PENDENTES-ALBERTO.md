@@ -395,3 +395,4 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - Khaemwaset e o Destaque: reler a notícia em 28 e 30/12.
 - 24/12 23h35: REGRA PERMANENTE dos números dos teasers: até 1.000 de 100 em 100; de 1.000 a 20.000 de 500 em 500; acima de 20.000 de 1.000 em 1.000 (ferramentas/teaser/REGRA-NUMEROS.md). Áreas protegidas = 10.500+. Teaser 3.1.17.
 - 24/12 23h50: Instagram 26 (nova tela 12 e legenda, 300), 30 e 31 ENTREGUES. "Está no ar" só depois de o portal abrir.
+- 24/12 23h50: certificados de gratidão WAS-10-001 a 014 (sem o 13) emitidos, 13 pessoas, data 31/12/2026. Registro nominal fora do repositório (privado). PRÓXIMO NÚMERO: 015.
