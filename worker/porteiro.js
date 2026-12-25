@@ -89,11 +89,15 @@ const semApoio = p => { const m = p.match(APOIO); return m ? vai((m[1] || '') + 
 const FORA = /^(\/(?:en|es|fr))?\/(?:world|mundo-was)\/huni-kuin\/?$/;
 const semFora = p => { const m = p.match(FORA); return m ? vai((m[1] || '') + '/world/expeditions', 302, { 'cache-control': 'no-store' }) : null; };
 
+// 25/12/2026, pedido do Alberto: os 29 textos do blog antigo ficam fora do site por enquanto; quem chega vai para a página inicial. Desfazer: backup-webflow/textos-gerais-fora-2026-12-25/LEIA.md
+const GERAIS = /^(\/(?:en|es|fr))?\/conteudo-geral\/[^\/]+\/?$/;
+const semGerais = p => { const m = p.match(GERAIS); return m ? vai(m[1] || '/', 302, { 'cache-control': 'no-store' }) : null; };
+
 // 23/12/2026: as 90 páginas /temas/... do site antigo estão vazias. Quem chega nelas vai para a busca do mesmo tema, e elas saem do mapa do site.
 const VAZIA = /^(\/(?:en|es|fr))?\/temas\/([a-z0-9-]+)\/?$/;
 const semVazia = p => { const m = p.match(VAZIA); return m ? vai((m[1] || '') + '/search?query=' + encodeURIComponent(m[2].replace(/-/g, ' ')), 301, { 'cache-control': 'public, max-age=3600' }) : null; };
 const caminho = u => { try { return new URL(u).pathname; } catch (e) { return ''; } };
-export const limpaSitemap = x => x.replace(/<url>[\s\S]*?<\/url>\s*/g, b => { const p = caminho((b.match(/<loc>\s*([^<\s]+)/) || [])[1]); return VAZIA.test(p) || APOIO.test(p) || FORA.test(p) ? '' : b; });
+export const limpaSitemap = x => x.replace(/<url>[\s\S]*?<\/url>\s*/g, b => { const p = caminho((b.match(/<loc>\s*([^<\s]+)/) || [])[1]); return VAZIA.test(p) || APOIO.test(p) || FORA.test(p) || GERAIS.test(p) ? '' : b; });
 async function sitemap(req) {
   const r = await fetch(req); if (r.status !== 200) return r;
   return new Response(limpaSitemap(await r.text()), { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
@@ -133,7 +137,7 @@ export async function porteiro(req, url, agora = Date.now(), ctx) {
     if (p === '/robots.txt') return texto(ROBOTS, 200, { 'cache-control': 'public, max-age=3600' });
     if (COPIA.test(req.headers.get('user-agent') || '')) return texto('403', 403, { 'cache-control': 'no-store' });
     if (p === '/sitemap.xml' && req.method === 'GET') return sitemap(req);
-    return semApoio(p) || semFora(p) || semVazia(p) || completa(await pagina(req, url, ctx), url, false);
+    return semApoio(p) || semFora(p) || semGerais(p) || semVazia(p) || completa(await pagina(req, url, ctx), url, false);
   }
 
   if (p === '/porta/sair') return vai('/', 302, { 'set-cookie': 'was_porta=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax' });
@@ -144,7 +148,7 @@ export async function porteiro(req, url, agora = Date.now(), ctx) {
   }
   const c = (req.headers.get('cookie') || '').match(/(?:^|;\s*)was_porta=([^;]+)/);
   if (c && await confere(c[1])) {
-    const d = semApoio(p) || semFora(p) || semVazia(p); if (d) return d;
+    const d = semApoio(p) || semFora(p) || semGerais(p) || semVazia(p); if (d) return d;
     const r = completa(url.searchParams.has('ensaio-cache') ? await pagina(req, url, ctx) : await fetch(req), url, true), s = new Response(r.body, r);
     s.headers.set('x-robots-tag', 'noindex, nofollow');
     s.headers.set('cache-control', 'private, no-store');
