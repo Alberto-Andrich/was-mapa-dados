@@ -1,0 +1,990 @@
+{
+ "nota": "Pré-seleção de 25/12/2026, feita só pelo texto das páginas do Commons que a busca na web devolveu. NENHUMA foto foi vista. null = o campo não apareceu no texto lido. Autor e licença que valem são os de resultados/lote-02.json. O alt é rascunho, tirado do título e da descrição do arquivo: confirmar olhando a foto.",
+ "guias": {
+  "dubrovnik": [
+   {
+    "t": "City walls of Dubrovnik 01.jpg",
+    "autor_lido": "Bernard Gagnon",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": "QI",
+    "medidas": "5091x3394",
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "As muralhas de Dubrovnik",
+     "en": "The city walls of Dubrovnik",
+     "es": "Las murallas de Dubrovnik",
+     "fr": "Les remparts de Dubrovnik"
+    }
+   },
+   {
+    "t": "Dubrovnik City Walls From Fort Lovrijenac.jpg",
+    "autor_lido": "Sumitsurai",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": "5000x3160",
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "As muralhas de Dubrovnik vistas do forte Lovrijenac",
+     "en": "The Dubrovnik city walls seen from Fort Lovrijenac",
+     "es": "Las murallas de Dubrovnik vistas desde el fuerte Lovrijenac",
+     "fr": "Les remparts de Dubrovnik vus du fort Lovrijenac"
+    }
+   },
+   {
+    "t": "Stradun, Dubrovnik - September 2017.jpg",
+    "autor_lido": null,
+    "lic_lida": null,
+    "selo_lido": "QI",
+    "medidas": "3778x4827",
+    "aviso": "Enviada por Martin Falbisoner; o campo autor não apareceu",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "Stradun, a rua principal da cidade velha de Dubrovnik",
+     "en": "Stradun, the main street of Dubrovnik's old town",
+     "es": "Stradun, la calle principal del casco antiguo de Dubrovnik",
+     "fr": "Stradun, la rue principale de la vieille ville de Dubrovnik"
+    }
+   },
+   {
+    "t": "Lokrum Island, Croatia.jpg",
+    "autor_lido": "Bernard Gagnon",
+    "lic_lida": null,
+    "selo_lido": "QI",
+    "medidas": "4800x3200",
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A ilha de Lokrum, perto de Dubrovnik",
+     "en": "Lokrum Island, near Dubrovnik",
+     "es": "La isla de Lokrum, cerca de Dubrovnik",
+     "fr": "L'île de Lokrum, près de Dubrovnik"
+    }
+   },
+   {
+    "t": "Tvrđava Lovrjenac.jpg",
+    "autor_lido": "RajashreeTalukdar",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "Vencedora do Wiki Loves Monuments 2020, segundo a página",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O forte Lovrijenac, em Dubrovnik",
+     "en": "Fort Lovrijenac in Dubrovnik",
+     "es": "El fuerte Lovrijenac, en Dubrovnik",
+     "fr": "Le fort Lovrijenac, à Dubrovnik"
+    }
+   }
+  ],
+  "cliffs-of-moher": [
+   {
+    "t": "Ireland Cliffs of Moher BW 2025-09-11 14-27-51.jpg",
+    "autor_lido": null,
+    "lic_lida": null,
+    "selo_lido": "FP",
+    "medidas": null,
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A torre O'Brien, nas Falésias de Moher",
+     "en": "O'Brien's Tower at the Cliffs of Moher",
+     "es": "La torre O'Brien, en los acantilados de Moher",
+     "fr": "La tour O'Brien, aux falaises de Moher"
+    }
+   },
+   {
+    "t": "Ireland Cliffs of Moher BW 2025-09-11 14-27-07.jpg",
+    "autor_lido": null,
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": "QI",
+    "medidas": null,
+    "aviso": "Mesma série da anterior: usar só uma das duas",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A torre O'Brien, nas Falésias de Moher",
+     "en": "O'Brien's Tower at the Cliffs of Moher",
+     "es": "La torre O'Brien, en los acantilados de Moher",
+     "fr": "La tour O'Brien, aux falaises de Moher"
+    }
+   }
+  ],
+  "bryce-canyon-national-park": [
+   {
+    "t": "USA 10654 Bryce Canyon Luca Galuzzi 2007.jpg",
+    "autor_lido": "Luca Galuzzi",
+    "lic_lida": "CC BY-SA 2.5",
+    "selo_lido": "FP",
+    "medidas": null,
+    "aviso": "Ver em autores.json o nome que o autor pede (www.galuzzi.it)",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O Martelo de Thor, torre de rocha do Bryce Canyon",
+     "en": "Thor's Hammer, a rock spire in Bryce Canyon",
+     "es": "El Martillo de Thor, torre de roca de Bryce Canyon",
+     "fr": "Le Marteau de Thor, colonne rocheuse de Bryce Canyon"
+    }
+   },
+   {
+    "t": "Hoodoos in the Bryce Canyon National Park.jpg",
+    "autor_lido": null,
+    "lic_lida": "CC BY 3.0",
+    "selo_lido": "FP",
+    "medidas": "2126x1394",
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "Torres de rocha iluminadas pela luz refletida, no Bryce Canyon",
+     "en": "Rock spires lit by reflected light in Bryce Canyon",
+     "es": "Torres de roca iluminadas por la luz reflejada, en Bryce Canyon",
+     "fr": "Colonnes rocheuses éclairées par la lumière réfléchie, à Bryce Canyon"
+    }
+   },
+   {
+    "t": "Bryce Canyon Hoodoos.jpg",
+    "autor_lido": "Jon Zander (Digon3)",
+    "lic_lida": "CC BY-SA 3.0",
+    "selo_lido": "FP",
+    "medidas": null,
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "Torres de rocha ao pôr do sol, no Bryce Canyon",
+     "en": "Rock spires at sunset in Bryce Canyon",
+     "es": "Torres de roca al atardecer, en Bryce Canyon",
+     "fr": "Colonnes rocheuses au coucher du soleil, à Bryce Canyon"
+    }
+   },
+   {
+    "t": "Two Bridges, Navajo Loop Trail, Bryce Canyon National Park (3447060658).jpg",
+    "autor_lido": "Alex Proimos",
+    "lic_lida": "CC BY 2.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "As Duas Pontes de pedra, na trilha Navajo Loop, no Bryce Canyon",
+     "en": "The Two Bridges on the Navajo Loop Trail, Bryce Canyon",
+     "es": "Los Dos Puentes de piedra, en el sendero Navajo Loop, en Bryce Canyon",
+     "fr": "Les Deux Ponts de pierre, sur le sentier Navajo Loop, à Bryce Canyon"
+    }
+   }
+  ],
+  "arches-canyonlands-moab": [
+   {
+    "t": "Mesa Arch Canyonlands sunrise.jpg",
+    "autor_lido": "Thomas Wolf, www.foto-tw.de",
+    "lic_lida": "CC BY-SA 3.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "O autor pede o nome exatamente assim",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "Nascer do sol no Mesa Arch, em Canyonlands",
+     "en": "Sunrise at Mesa Arch in Canyonlands",
+     "es": "Amanecer en Mesa Arch, en Canyonlands",
+     "fr": "Lever de soleil à Mesa Arch, dans Canyonlands"
+    }
+   },
+   {
+    "t": "Double-O-Arch Arches National Park 2.jpg",
+    "autor_lido": null,
+    "lic_lida": "CC BY-SA 3.0",
+    "selo_lido": "FP+QI",
+    "medidas": null,
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O Double O Arch, no Parque Nacional Arches",
+     "en": "Double O Arch in Arches National Park",
+     "es": "El Double O Arch, en el Parque Nacional Arches",
+     "fr": "Double O Arch, dans le parc national des Arches"
+    }
+   },
+   {
+    "t": "USA 10439 Arches National Park Luca Galuzzi 2007.jpg",
+    "autor_lido": "Luca Galuzzi",
+    "lic_lida": null,
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O Double Arch, par de arcos vizinhos no Parque Nacional Arches",
+     "en": "Double Arch, a close-set pair of arches in Arches National Park",
+     "es": "El Double Arch, par de arcos vecinos en el Parque Nacional Arches",
+     "fr": "Double Arch, deux arches voisines dans le parc national des Arches"
+    }
+   },
+   {
+    "t": "Landscape Arch Utah.jpg",
+    "autor_lido": null,
+    "lic_lida": "CC BY-SA 3.0",
+    "selo_lido": "FP+QI+VI",
+    "medidas": null,
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O Landscape Arch, no Parque Nacional Arches",
+     "en": "Landscape Arch in Arches National Park",
+     "es": "El Landscape Arch, en el Parque Nacional Arches",
+     "fr": "Landscape Arch, dans le parc national des Arches"
+    }
+   }
+  ],
+  "grand-teton-national-park": [
+   {
+    "t": "Sunrise, Mormon Row barns, Grand Teton National Park.jpg",
+    "autor_lido": null,
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": "6424x4513",
+    "aviso": "Escolher só um celeiro",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "Nascer do sol num celeiro de Mormon Row, com a cordilheira Teton ao fundo",
+     "en": "Sunrise on a Mormon Row barn, with the Teton Range behind",
+     "es": "Amanecer en un granero de Mormon Row, con la cordillera Teton al fondo",
+     "fr": "Lever de soleil sur une grange de Mormon Row, devant la chaîne Teton"
+    }
+   },
+   {
+    "t": "Barns grand tetons.jpg",
+    "autor_lido": "Jon Sullivan",
+    "lic_lida": "Public domain",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "Destaque na Wikipédia em inglês. Escolher só um celeiro",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O celeiro John Moulton, em Mormon Row, ao pé da cordilheira Teton",
+     "en": "The John Moulton Barn on Mormon Row, at the foot of the Tetons",
+     "es": "El granero John Moulton, en Mormon Row, al pie de la cordillera Teton",
+     "fr": "La grange John Moulton, à Mormon Row, au pied de la chaîne Teton"
+    }
+   },
+   {
+    "t": "Schwabacher Landing Sunrise - Grand Teton National Park - Flickr - aparlette.jpg",
+    "autor_lido": "Andrew Parlette",
+    "lic_lida": "CC BY 2.0",
+    "selo_lido": null,
+    "medidas": "5472x3648",
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "Nascer do sol na cordilheira Teton, visto de Schwabacher Landing",
+     "en": "Sunrise on the Teton Range, seen from Schwabacher Landing",
+     "es": "Amanecer en la cordillera Teton, visto desde Schwabacher Landing",
+     "fr": "Lever de soleil sur la chaîne Teton, vu de Schwabacher Landing"
+    }
+   }
+  ],
+  "geirangerfjord": [
+   {
+    "t": "Geirangerfjord from Ørnesvingen, 2013 June.jpg",
+    "autor_lido": "Ximonic (Simo Räsänen)",
+    "lic_lida": "CC BY-SA 3.0",
+    "selo_lido": "FP+QI",
+    "medidas": null,
+    "aviso": "Pode ser panorâmica; larga demais, a busca descarta",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O Geirangerfjord visto do mirante Ørnesvingen",
+     "en": "Geirangerfjord seen from the Ørnesvingen viewpoint",
+     "es": "El Geirangerfjord visto desde el mirador Ørnesvingen",
+     "fr": "Le Geirangerfjord vu du belvédère d'Ørnesvingen"
+    }
+   },
+   {
+    "t": "0626 The seven sisters - De syv søstrene - Geiranger Fjord water falls V-P.jpg",
+    "autor_lido": "Virtual-Pano",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": "7510x11265",
+    "aviso": "Escolher só uma das Sete Irmãs",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A cachoeira das Sete Irmãs, no Geirangerfjord",
+     "en": "The Seven Sisters waterfall in Geirangerfjord",
+     "es": "La cascada de las Siete Hermanas, en el Geirangerfjord",
+     "fr": "La cascade des Sept Sœurs, dans le Geirangerfjord"
+    }
+   },
+   {
+    "t": "De syv søstrene (Seven Sisters) fall Geiranjer fjord 10 2018 3387.jpg",
+    "autor_lido": "Mariordo (Mario Roberto Durán Ortiz)",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "Escolher só uma das Sete Irmãs",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A cachoeira das Sete Irmãs, no Geirangerfjord",
+     "en": "The Seven Sisters waterfall in Geirangerfjord",
+     "es": "La cascada de las Siete Hermanas, en el Geirangerfjord",
+     "fr": "La cascade des Sept Sœurs, dans le Geirangerfjord"
+    }
+   },
+   {
+    "t": "Dalsnibba, Geiranger, Norway 20170527 181455.jpg",
+    "autor_lido": "dconvertini",
+    "lic_lida": "CC BY-SA 2.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O monte Dalsnibba, em Geiranger",
+     "en": "Mount Dalsnibba in Geiranger",
+     "es": "El monte Dalsnibba, en Geiranger",
+     "fr": "Le mont Dalsnibba, à Geiranger"
+    }
+   }
+  ],
+  "giants-causeway": [
+   {
+    "t": "Carrick-a-Rede Rope Bridge, Northern Ireland - Diliff.jpg",
+    "autor_lido": "Diliff",
+    "lic_lida": "CC BY-SA 3.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "O autor pede crédito a DAVID ILIFF: pôr em autores.json",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A ilha e a ponte de corda de Carrick-a-Rede",
+     "en": "Carrick-a-Rede island and its rope bridge",
+     "es": "La isla y el puente de cuerda de Carrick-a-Rede",
+     "fr": "L'île et le pont de corde de Carrick-a-Rede"
+    }
+   },
+   {
+    "t": "Dunluce Castle, Northern Ireland.jpg",
+    "autor_lido": "Udit Kapoor",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": "3417x2679",
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O castelo de Dunluce, sobre a costa íngreme",
+     "en": "Dunluce Castle above the steep coast",
+     "es": "El castillo de Dunluce, sobre la costa escarpada",
+     "fr": "Le château de Dunluce, au-dessus de la côte escarpée"
+    }
+   },
+   {
+    "t": "Giant's Causeway (36834542085).jpg",
+    "autor_lido": "Lindy Buckley",
+    "lic_lida": "CC BY 2.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "Ver se não repete a capa atual",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A Calçada dos Gigantes, na Irlanda do Norte",
+     "en": "The Giant's Causeway in Northern Ireland",
+     "es": "La Calzada del Gigante, en Irlanda del Norte",
+     "fr": "La Chaussée des Géants, en Irlande du Nord"
+    }
+   }
+  ],
+  "pamukkale": [
+   {
+    "t": "Theatre of Hierapolis 1.jpg",
+    "autor_lido": "Iurieph",
+    "lic_lida": "CC0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "Escolher só um teatro",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O teatro de Hierápolis",
+     "en": "The theatre of Hierapolis",
+     "es": "El teatro de Hierápolis",
+     "fr": "Le théâtre de Hiérapolis"
+    }
+   },
+   {
+    "t": "The Roman theatre, built in the 2nd century AD under Hadrian on the ruins of an earlier theatre, later renovated under Septimius Severus, Hierapolis, Turkey - 17033895960.jpg",
+    "autor_lido": "Carole Raddato",
+    "lic_lida": "CC BY-SA 2.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "Escolher só um teatro",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O teatro romano de Hierápolis, do século 2",
+     "en": "The 2nd-century Roman theatre of Hierapolis",
+     "es": "El teatro romano de Hierápolis, del siglo II",
+     "fr": "Le théâtre romain de Hiérapolis, du IIe siècle"
+    }
+   },
+   {
+    "t": "Pamukkale-7112.jpg",
+    "autor_lido": "Herbert Weber, Hildesheim",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": "5333x3313",
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "Terraços de travertino e águas termais em Pamukkale",
+     "en": "Travertine terraces and hot springs at Pamukkale",
+     "es": "Terrazas de travertino y aguas termales en Pamukkale",
+     "fr": "Terrasses de travertin et sources chaudes à Pamukkale"
+    }
+   }
+  ],
+  "ephesus": [
+   {
+    "t": "The Temple of Hadrian on Curetes Street, built before 138 AD by a wealthy Ephesian, P. Vedius Antoninus Sabinus, and was dedicated to Hadrian, who came to visit the city in 124 and 129 AD, Ephesus, Turkey.jpg",
+    "autor_lido": "Carole Raddato",
+    "lic_lida": "CC BY-SA 2.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O templo de Adriano, na rua dos Curetes, em Éfeso",
+     "en": "The Temple of Hadrian on Curetes Street, Ephesus",
+     "es": "El templo de Adriano, en la calle de los Curetes, en Éfeso",
+     "fr": "Le temple d'Hadrien, rue des Courètes, à Éphèse"
+    }
+   },
+   {
+    "t": "Ephesus - Terrace Houses.jpg",
+    "autor_lido": "Bernard Gagnon",
+    "lic_lida": "CC BY-SA 3.0",
+    "selo_lido": null,
+    "medidas": "4742x3289",
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "As casas em terraço de Éfeso",
+     "en": "The Terrace Houses of Ephesus",
+     "es": "Las casas en terraza de Éfeso",
+     "fr": "Les maisons en terrasse d'Éphèse"
+    }
+   },
+   {
+    "t": "Mosaic floor in the Terrace Houses depicting a Nereid riding a Hippocamp (half-horse, half-fish) and a Triton, late 1st or 2nd century AD, Ephesus, Turkey.jpg",
+    "autor_lido": "Carole Raddato",
+    "lic_lida": "CC BY-SA 2.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "Mosaico de uma nereida montada num hipocampo, ao lado de um tritão, em Éfeso",
+     "en": "Mosaic of a Nereid riding a hippocamp, with a Triton, in Ephesus",
+     "es": "Mosaico de una nereida montada en un hipocampo, junto a un tritón, en Éfeso",
+     "fr": "Mosaïque d'une néréide sur un hippocampe, avec un triton, à Éphèse"
+    }
+   }
+  ],
+  "delphi-and-olympia": [
+   {
+    "t": "The Tholos in the Sanctuary of Athena Pronaia at Delphi on October 4, 2020.jpg",
+    "autor_lido": "George E. Koronaios",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": "5600x4000",
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O tolo do santuário de Atena Pronaia, em Delfos",
+     "en": "The Tholos in the Sanctuary of Athena Pronaia, Delphi",
+     "es": "El tolo del santuario de Atenea Pronaia, en Delfos",
+     "fr": "La tholos du sanctuaire d'Athéna Pronaia, à Delphes"
+    }
+   },
+   {
+    "t": "Ancient Greek theatre of Delphi - 12.jpg",
+    "autor_lido": "Annatsach",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": "4496x3000",
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O teatro antigo de Delfos",
+     "en": "The ancient theatre of Delphi",
+     "es": "El teatro antiguo de Delfos",
+     "fr": "Le théâtre antique de Delphes"
+    }
+   },
+   {
+    "t": "The Philippeion in Ancient Olympia on October 14, 2020.jpg",
+    "autor_lido": "George E. Koronaios",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": "6000x4000",
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O Filipeu, na antiga Olímpia",
+     "en": "The Philippeion in Ancient Olympia",
+     "es": "El Filipeo, en la antigua Olimpia",
+     "fr": "Le Philippéion, dans l'ancienne Olympie"
+    }
+   }
+  ],
+  "kathmandu-valley": [
+   {
+    "t": "Nepal Patan Durbar Square 10 (full res).jpg",
+    "autor_lido": "Alexander Shafir",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": "QI",
+    "medidas": null,
+    "aviso": "Foto de 2010, ANTES do terremoto de 2015: só usar se o prédio ainda estiver assim",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A praça Durbar de Patan, no Vale de Kathmandu",
+     "en": "Patan Durbar Square in the Kathmandu Valley",
+     "es": "La plaza Durbar de Patan, en el valle de Katmandú",
+     "fr": "La place Durbar de Patan, dans la vallée de Katmandou"
+    }
+   },
+   {
+    "t": "Patan Durbar Square at Night.jpg",
+    "autor_lido": "Bikram Pratap Singh",
+    "lic_lida": "CC BY-SA 3.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "Foto de 2014, ANTES do terremoto de 2015: só usar se o prédio ainda estiver assim",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A praça Durbar de Patan à noite",
+     "en": "Patan Durbar Square at night",
+     "es": "La plaza Durbar de Patan de noche",
+     "fr": "La place Durbar de Patan la nuit"
+    }
+   },
+   {
+    "t": "Patan Durbar Squre.jpg",
+    "autor_lido": "Mithunkunwar9",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "O autor pede crédito a Mithun Kunwar: pôr em autores.json. Foto de 2019",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A praça Durbar de Patan na luz do fim da tarde",
+     "en": "Patan Durbar Square in golden-hour light",
+     "es": "La plaza Durbar de Patan con la luz del atardecer",
+     "fr": "La place Durbar de Patan dans la lumière du soir"
+    }
+   }
+  ],
+  "varanasi": [
+   {
+    "t": "Boats at sunrise Ganges River Varanasi Uttar Pradesh Schwiki.jpg",
+    "autor_lido": null,
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": "5989x3370",
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "Barcos de madeira junto aos ghats de Varanasi, ao nascer do sol",
+     "en": "Wooden boats by the ghats of Varanasi at sunrise",
+     "es": "Barcas de madera junto a los ghats de Varanasi, al amanecer",
+     "fr": "Barques en bois près des ghats de Varanasi, au lever du soleil"
+    }
+   },
+   {
+    "t": "Dhamekh Stupa, Sarnath Varanasi.jpg",
+    "autor_lido": "Ravik2611",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": "5736x3824",
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A estupa Dhamek, em Sarnath, perto de Varanasi",
+     "en": "The Dhamek Stupa in Sarnath, near Varanasi",
+     "es": "La estupa Dhamek, en Sarnath, cerca de Varanasi",
+     "fr": "Le stupa de Dhamek, à Sarnath, près de Varanasi"
+    }
+   },
+   {
+    "t": "Varanasi ghats at the sunrise.JPG",
+    "autor_lido": "Ilya Mauter",
+    "lic_lida": "CC BY 3.0",
+    "selo_lido": null,
+    "medidas": "2228x1671",
+    "aviso": "Ver se não repete a capa atual",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "Os ghats de Varanasi ao nascer do sol",
+     "en": "The ghats of Varanasi at sunrise",
+     "es": "Los ghats de Varanasi al amanecer",
+     "fr": "Les ghats de Varanasi au lever du soleil"
+    }
+   }
+  ],
+  "samarkand-bukhara-khiva": [
+   {
+    "t": "Kalyan Minaret, Bukhara (Минарет Калян в Бухаре, Minorai Kalon).jpg",
+    "autor_lido": "Petar Milošević",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "Escolher só um minarete Kalyan",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O minarete Kalyan, em Bukhara",
+     "en": "The Kalyan Minaret in Bukhara",
+     "es": "El minarete Kalyan, en Bujará",
+     "fr": "Le minaret Kalyan, à Boukhara"
+    }
+   },
+   {
+    "t": "Bukhara Kalyan Minaret Mosque and Amir Alimkhaon Madrasa 1.jpg",
+    "autor_lido": "Ymblanter",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "Escolher só um minarete Kalyan",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O minarete e a mesquita Kalyan e a madraça Amir Alimkhan, em Bukhara",
+     "en": "The Kalyan Minaret and Mosque and the Amir Alimkhan Madrasa in Bukhara",
+     "es": "El minarete y la mezquita Kalyan y la madrasa Amir Alimkhan, en Bujará",
+     "fr": "Le minaret et la mosquée Kalyan et la madrasa Amir Alimkhan, à Boukhara"
+    }
+   }
+  ],
+  "luang-prabang": [
+   {
+    "t": "Kuang Si Falls and a turquoise water pool in Luang Prabang province Laos.jpg",
+    "autor_lido": "Basile Morin",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": "6039x4026",
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A cachoeira Kuang Si e um poço de água turquesa, na província de Luang Prabang",
+     "en": "Kuang Si Falls and a turquoise pool in Luang Prabang province",
+     "es": "Las cascadas Kuang Si y una poza turquesa, en la provincia de Luang Prabang",
+     "fr": "Les chutes de Kuang Si et un bassin turquoise, dans la province de Luang Prabang"
+    }
+   },
+   {
+    "t": "Rocks of Kuang Si Falls near Luang Prabang Laos.jpg",
+    "autor_lido": "Basile Morin",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": "QI",
+    "medidas": "6595x4397",
+    "aviso": "No máximo duas de Kuang Si",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "As rochas da cachoeira Kuang Si, na província de Luang Prabang",
+     "en": "The rocks of Kuang Si Falls in Luang Prabang province",
+     "es": "Las rocas de las cascadas Kuang Si, en la provincia de Luang Prabang",
+     "fr": "Les rochers des chutes de Kuang Si, dans la province de Luang Prabang"
+    }
+   },
+   {
+    "t": "Kuang Si Waterfall - 53893219118.jpg",
+    "autor_lido": "xiquinhosilva",
+    "lic_lida": "CC BY 2.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "No máximo duas de Kuang Si",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A cachoeira Kuang Si, em Luang Prabang",
+     "en": "Kuang Si Waterfall in Luang Prabang",
+     "es": "La cascada Kuang Si, en Luang Prabang",
+     "fr": "La cascade de Kuang Si, à Luang Prabang"
+    }
+   }
+  ],
+  "ayutthaya-and-sukhothai": [
+   {
+    "t": "Three Chedi(s) of Wat Phra Si Sanphet.jpg",
+    "autor_lido": "Supanut Arunoprayote",
+    "lic_lida": "CC BY 4.0",
+    "selo_lido": "QI",
+    "medidas": null,
+    "aviso": "O campo autor traz uma frase: pôr só o nome em autores.json",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "Os três chedis do Wat Phra Si Sanphet, em Ayutthaya",
+     "en": "The three chedis of Wat Phra Si Sanphet in Ayutthaya",
+     "es": "Los tres chedis del Wat Phra Si Sanphet, en Ayutthaya",
+     "fr": "Les trois chedis du Wat Phra Si Sanphet, à Ayutthaya"
+    }
+   },
+   {
+    "t": "Wat Chai Watthanaram - Ayutthaya.jpg",
+    "autor_lido": "JJ Harrison",
+    "lic_lida": "CC BY-SA 3.0",
+    "selo_lido": null,
+    "medidas": "2560x1706",
+    "aviso": "Escolher só um Wat Chaiwatthanaram",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O Wat Chaiwatthanaram, em Ayutthaya",
+     "en": "Wat Chaiwatthanaram in Ayutthaya",
+     "es": "El Wat Chaiwatthanaram, en Ayutthaya",
+     "fr": "Le Wat Chaiwatthanaram, à Ayutthaya"
+    }
+   },
+   {
+    "t": "Ayutthaya - Wat Chai Watthanaram - 0075.jpg",
+    "autor_lido": "Stefan Fussan",
+    "lic_lida": "CC BY-SA 3.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "Escolher só um Wat Chaiwatthanaram",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "Pôr do sol no Wat Chaiwatthanaram, em Ayutthaya",
+     "en": "Sunset at Wat Chaiwatthanaram in Ayutthaya",
+     "es": "Atardecer en el Wat Chaiwatthanaram, en Ayutthaya",
+     "fr": "Coucher de soleil au Wat Chaiwatthanaram, à Ayutthaya"
+    }
+   }
+  ],
+  "fez-medina": [
+   {
+    "t": "Bab Bou Jeloud (Fes, Marocco).jpg",
+    "autor_lido": "Petar Milošević",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "Bab Bou Jeloud, a porta azul da medina de Fez",
+     "en": "Bab Bou Jeloud, the Blue Gate of the Fez medina",
+     "es": "Bab Bou Jeloud, la puerta azul de la medina de Fez",
+     "fr": "Bab Bou Jeloud, la porte bleue de la médina de Fès"
+    }
+   },
+   {
+    "t": "Fez Al-Attarine Madrasa (54250005206).jpg",
+    "autor_lido": "Jorge Franganillo",
+    "lic_lida": "CC BY 2.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "Escolher só uma Al-Attarine",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A madraça Al-Attarine, em Fez",
+     "en": "The Al-Attarine Madrasa in Fez",
+     "es": "La madrasa Al-Attarine, en Fez",
+     "fr": "La médersa Al-Attarine, à Fès"
+    }
+   },
+   {
+    "t": "Al-Attarine Madrasa DSCF3541 (R Prazeres).jpg",
+    "autor_lido": "Robert Prazeres",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": "4000x3000",
+    "aviso": "Escolher só uma Al-Attarine",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A madraça Al-Attarine, em Fez",
+     "en": "The Al-Attarine Madrasa in Fez",
+     "es": "La madrasa Al-Attarine, en Fez",
+     "fr": "La médersa Al-Attarine, à Fès"
+    }
+   }
+  ],
+  "merzouga-erg-chebbi": [
+   {
+    "t": "Merzouga desert Erg Chebbi.jpg",
+    "autor_lido": "Elena Tatiana Chis",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": "3216x2136",
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O Erg Chebbi ao nascer do sol, em Merzouga",
+     "en": "Erg Chebbi at sunrise, in Merzouga",
+     "es": "El Erg Chebbi al amanecer, en Merzouga",
+     "fr": "L'Erg Chebbi au lever du soleil, à Merzouga"
+    }
+   },
+   {
+    "t": "The Merzouga dunes of Morocco.jpg",
+    "autor_lido": "Mustang Joe",
+    "lic_lida": "CC0",
+    "selo_lido": null,
+    "medidas": "6016x4016",
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "As dunas de Merzouga, no Marrocos",
+     "en": "The Merzouga dunes in Morocco",
+     "es": "Las dunas de Merzouga, en Marruecos",
+     "fr": "Les dunes de Merzouga, au Maroc"
+    }
+   },
+   {
+    "t": "Merzouga Large Dune 2011.jpg",
+    "autor_lido": "Bjørn Christian Tørrissen",
+    "lic_lida": "CC BY-SA 3.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O topo da duna mais alta sobre Merzouga, com vento e areia no ar",
+     "en": "The top of the tallest dune above Merzouga, with wind-blown sand",
+     "es": "La cima de la duna más alta sobre Merzouga, con viento y arena en el aire",
+     "fr": "Le sommet de la plus haute dune au-dessus de Merzouga, avec du sable porté par le vent"
+    }
+   }
+  ],
+  "bay-of-kotor": [
+   {
+    "t": "Nuestra Señora de las Rocas, Perast, Bahía de Kotor, Montenegro, 2014-04-19, DD 19.JPG",
+    "autor_lido": "Diego Delso",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "Nossa Senhora das Rochas, em Perast, na baía de Kotor",
+     "en": "Our Lady of the Rocks in Perast, Bay of Kotor",
+     "es": "Nuestra Señora de las Rocas, en Perast, en la bahía de Kotor",
+     "fr": "Notre-Dame-du-Rocher, à Perast, dans les bouches de Kotor"
+    }
+   },
+   {
+    "t": "Nuestra Señora de las Rocas y Monasterio de San Jorge, Perast, Bahía de Kotor, Montenegro, 2014-04-19, DD 06.JPG",
+    "autor_lido": "Diego Delso",
+    "lic_lida": "CC BY-SA 3.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "Nossa Senhora das Rochas e o mosteiro de São Jorge, diante de Perast",
+     "en": "Our Lady of the Rocks and the Monastery of Saint George, off Perast",
+     "es": "Nuestra Señora de las Rocas y el monasterio de San Jorge, frente a Perast",
+     "fr": "Notre-Dame-du-Rocher et le monastère Saint-Georges, face à Perast"
+    }
+   },
+   {
+    "t": "Kotor Cathedral of Saint Tryphon 01.jpg",
+    "autor_lido": "Ad Meskens",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": "3888x5184",
+    "aviso": "O campo autor traz um recado: pôr só o nome em autores.json",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A catedral de São Trifão, em Kotor",
+     "en": "Saint Tryphon's Cathedral in Kotor",
+     "es": "La catedral de San Trifón, en Kotor",
+     "fr": "La cathédrale Saint-Tryphon, à Kotor"
+    }
+   }
+  ],
+  "st-peters-dome-vatican": [
+   {
+    "t": "Dome of Saint Peter's Basilica (Interior).jpg",
+    "autor_lido": null,
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": "QI",
+    "medidas": "3590x3313",
+    "aviso": "O campo artista cita Michelangelo; o fotógrafo não apareceu. Pôr o fotógrafo em autores.json",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A cúpula da Basílica de São Pedro vista por dentro",
+     "en": "The dome of St Peter's Basilica from inside",
+     "es": "La cúpula de la basílica de San Pedro vista desde dentro",
+     "fr": "La coupole de la basilique Saint-Pierre vue de l'intérieur"
+    }
+   },
+   {
+    "t": "Saint Peter's Baldachin.jpg",
+    "autor_lido": "Wilfredor",
+    "lic_lida": "CC0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "Autor lido nos dados da câmera, não no campo autor",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "O baldaquino de Bernini, na Basílica de São Pedro",
+     "en": "Bernini's baldachin in St Peter's Basilica",
+     "es": "El baldaquino de Bernini, en la basílica de San Pedro",
+     "fr": "Le baldaquin du Bernin, dans la basilique Saint-Pierre"
+    }
+   },
+   {
+    "t": "PonteSantAngeloRom.jpg",
+    "autor_lido": "Rabax63",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": "QI",
+    "medidas": null,
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A Ponte Sant'Angelo, com a Basílica de São Pedro ao fundo",
+     "en": "The Ponte Sant'Angelo with St Peter's Basilica beyond",
+     "es": "El puente Sant'Angelo, con la basílica de San Pedro al fondo",
+     "fr": "Le pont Saint-Ange, avec la basilique Saint-Pierre au fond"
+    }
+   }
+  ],
+  "madeira-levadas-and-peaks": [
+   {
+    "t": "Ponta de São Lourenço, Madeira, Portugal, 2019-05-28, DD 10.jpg",
+    "autor_lido": "Diego Delso",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "Escolher só uma ou duas da Ponta de São Lourenço",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A Ponta de São Lourenço, na Madeira",
+     "en": "Ponta de São Lourenço, Madeira",
+     "es": "La Ponta de São Lourenço, en Madeira",
+     "fr": "La Ponta de São Lourenço, à Madère"
+    }
+   },
+   {
+    "t": "Ponta de São Lourenço, Madeira, Portugal, 2019-05-28, DD 31.jpg",
+    "autor_lido": "Diego Delso",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": "Escolher só uma ou duas da Ponta de São Lourenço",
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A Ponta de São Lourenço, na Madeira",
+     "en": "Ponta de São Lourenço, Madeira",
+     "es": "La Ponta de São Lourenço, en Madeira",
+     "fr": "La Ponta de São Lourenço, à Madère"
+    }
+   },
+   {
+    "t": "Madeira Laurel Forest.JPG",
+    "autor_lido": "Gtbarradas",
+    "lic_lida": "CC BY-SA 4.0",
+    "selo_lido": null,
+    "medidas": null,
+    "aviso": null,
+    "foto": "NÃO CONFERIDA (ninguém olhou)",
+    "alt": {
+     "pt": "A floresta de louros da Madeira, na Levada do Alecrim",
+     "en": "Madeira's laurel forest along the Levada do Alecrim",
+     "es": "El bosque de laureles de Madeira, en la Levada do Alecrim",
+     "fr": "La forêt de lauriers de Madère, le long de la Levada do Alecrim"
+    }
+   }
+  ]
+ }
+}
