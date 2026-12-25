@@ -868,3 +868,6 @@ Sérvia, Eslovênia, Espanha, Suécia, Suíça, Ucrânia (nível 4: modo alerta)
 
 ## e305 · Ayutthaya e Sukhothai (TH), 2026-12-24
 - Item `6b2d5d5a6c83cbee27e502ed`, slug `ayutthaya-and-sukhothai`, fila `lote11`, alerta `th`, atlas-rascunho. Foto `Wat Mahathat Sukhothai at sunset.jpg`, Supanut Arunoprayote, CC BY 4.0; chave `Wat_Mahathat_Sukhothai_at_sunset-5c6f4d99`.
+
+## e308 · Saqqara (EG), 2026-12-24
+- Item `6b2dbfe1237d20ab25c9e852`, slug `saqqara`, fila `lote11`, alerta `eg`, atlas-rascunho. Foto `62 Meter hoch ist die Stufenpyramide in Sakkara. 05.jpg`, Holger Uwe Schmitt, CC BY-SA 4.0; chave `62_Meter_hoch_ist_die_Stufenpyramide_in_Sakkara__05-97ae4d1f`.
