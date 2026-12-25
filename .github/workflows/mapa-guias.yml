@@ -1,4 +1,4 @@
-# 24/12/2026 (Alberto: "o mapa tem de refletir o portal todo e se atualizar sozinho"). Refaz v1/mapa-aventura/guias/guias-1-{pt,en,es,fr}.json, a camada "Guias de destino" do Mapa da aventura.
+# 24/12/2026 (Alberto: "o mapa tem de refletir o portal todo e se atualizar sozinho"). Refaz v1/mapa-aventura/guias/guias-1-{pt,en,es,fr}.json, a camada "Guias de destino" do Mapa da aventura, e guias/fotos/ (fotos dos cards, mapa v99).
 # Roda todo dia às 5h50 de Brasília (depois da "Quando ir"), depois de cada "Guias: totais" e à mão (Actions > "Mapa: guias" > Run workflow).
 # Lê o CMS pela API (segredo WEBFLOW_TOKEN_CMS, só leitura), sem abrir páginas do site. LEIA: ferramentas/mapa/LEIA.md
 # Desfazer: apagar este arquivo (o mapa fica com o último arquivo publicado).
@@ -25,10 +25,10 @@ jobs:
         run: |
           git config user.name "WAS mapa"; git config user.email "actions@users.noreply.github.com"
           python3 -u ferramentas/mapa/gerar_guias.py
-          mkdir -p /tmp/g && cp v1/mapa-aventura/guias/guias-1-*.json ferramentas/mapa/guias-log.txt /tmp/g/
+          mkdir -p /tmp/g && cp -r v1/mapa-aventura/guias/guias-1-*.json v1/mapa-aventura/guias/fotos ferramentas/mapa/guias-log.txt /tmp/g/
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
-            cp /tmp/g/guias-1-*.json v1/mapa-aventura/guias/; cp /tmp/g/guias-log.txt ferramentas/mapa/
+            mkdir -p v1/mapa-aventura/guias/fotos; cp /tmp/g/guias-1-*.json v1/mapa-aventura/guias/; cp /tmp/g/fotos/*.json v1/mapa-aventura/guias/fotos/; cp /tmp/g/guias-log.txt ferramentas/mapa/
             git add v1/mapa-aventura/guias ferramentas/mapa/guias-log.txt
             if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
             git commit -q -m "Mapa: guias de destino atualizados $(date -u +%F)"

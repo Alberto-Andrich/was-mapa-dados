@@ -3,7 +3,8 @@ Uso: python3 ferramentas/mapa/gerar_guias.py                  (rotina mapa-guias
      python3 ferramentas/mapa/gerar_guias.py --local x.json   (à mão, sem API: x.json = {"pt":[{id,fieldData}],...} e as categorias da fila do CMS)
 Coordenada: só a que o próprio guia já traz (dados para o Google, "geo"; na falta, data-mm). Ponto fora do país não entra: vai para o log.
 Alerta: a=2 "não viaje" (lista FORA de coleta.py, ou o guia abre com "Não vá", "Não é hora de visitar"...); a=1 cautela (lista ESCONDE ou alerta máximo no país). Com alerta, o resumo NÃO sai no arquivo.
-Formato e plano: ferramentas/mapa/LEIA.md. Log: ferramentas/mapa/guias-log.txt."""
+Formato e plano: ferramentas/mapa/LEIA.md. Log: ferramentas/mapa/guias-log.txt.
+Grava também v1/mapa-aventura/guias/fotos/{língua}-{0..15}.json (mapa v99): até 8 fotos por guia, as do corpo e as de ferramentas/fotos-guias/escolhidas/*.json; o mapa pede só o pedaço do guia aberto."""
 import collections, glob, gzip, html, json, math, os, re, sys, time, unicodedata
 RAIZ = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')); os.chdir(RAIZ)
 sys.dont_write_bytecode = True; sys.path.insert(0, 'ferramentas/guias')
@@ -79,6 +80,67 @@ def foto(b):
             if os.path.exists(q): f = q; break
         if os.path.exists(f): return {'f': f[3:], 'fa': cr[1], 'fl': cr[2], 'fp': html.unescape(fp[1]).split('/wiki/')[1]}
     return None
+def medida(p):
+    """largura e altura de um .webp, só pelo cabeçalho"""
+    b = open(p, 'rb').read(40)
+    if b[12:16] == b'VP8X': return 1 + int.from_bytes(b[24:27], 'little'), 1 + int.from_bytes(b[27:30], 'little')
+    if b[12:16] == b'VP8 ': return int.from_bytes(b[26:28], 'little') & 0x3fff, int.from_bytes(b[28:30], 'little') & 0x3fff
+    if b[12:16] == b'VP8L': v = int.from_bytes(b[21:25], 'little'); return 1 + (v & 0x3fff), 1 + (v >> 14 & 0x3fff)
+    return 0, 0
+def tamanhos(base):
+    """(foto pequena, largura da grande) entre as cópias que existem no repositório"""
+    t = [x for x in (480, 800, 960, 1600, 2400) if os.path.exists(f'v1/{base}-{x}.webp')]
+    if not t: return None, 0
+    g = [x for x in t if x in (1600, 960, 800)]; return f'{base}-{t[0]}.webp', max(g) if g else t[-1]
+CREDL = r'\s*(?:Foto|Fotos|Photo|Photos|Imagem|Image|Imagen|Montagem|Pintura|Desenho|Gravura|Painting|Drawing|Engraving|Grabado|Peinture|Dessin|Gravure)\s*:\s*'
+def album(por, s, escolha, fora):
+    """{língua: [[foto, largura da grande, legenda, crédito, página, texto para leitor de tela, foco x, foco y]]}: a capa primeiro, depois as que ficam melhor em pé"""
+    achei = []; dados = {l: {} for l in LG}
+    for l in LG:
+        for fg in re.findall(r'<figure.*?</figure>', (por[l].get(s) or {}).get('corpo') or '', re.S):
+            m = re.search(r'src=["\']' + re.escape(W) + r'v1/(leves(?:-h)?/[^"\']+?)-\d+\.webp', fg); c = re.search(r'<figcaption.*?</figcaption>', fg, re.S)
+            if not m or not c or 'data-mm' in fg or 'ds-fig-map' in fg: continue
+            t = tx(c[0]); z = list(re.finditer(CREDL, t))
+            if not z: continue
+            z = z[-1]; b = m[1]; h = re.search(r'href=["\'](https://commons\.wikimedia\.org/wiki/File:[^"\']+)', c[0]); a = re.search(r'alt=(["\'])(.*?)\1', fg, re.S)
+            dados[l].setdefault(b, [t[:z.start()].strip(), re.sub(r'\s*,?\s*(?:via|vía)\s+(?:Wikimedia )?Commons\.?$', '', t[z.end():]).strip(' .'), html.unescape(h[1]).split('/wiki/')[1] if h else '', html.unescape(a[2]) if a else ''])
+            if b not in achei: achei.append(b)
+    o = []; foco = {z.get('chave'): (z.get('fx', 50), z.get('fy', 50)) for z in escolha}
+    for i, b in enumerate(achei):
+        f, g = tamanhos(b)
+        if not f or os.path.basename(b) in fora: continue
+        w, h = medida('v1/' + f); r = w / h if h else 9
+        if i and r > 2.3: continue
+        o.append((0 if not i else 1 if r < 1.25 else 2, i, f, g, {l: dados[l].get(b) or dados['pt'].get(b) or next(d[b] for d in dados.values() if b in d) for l in LG}, *foco.get(os.path.basename(b), (50, 50))))
+    o.sort(key=lambda z: z[:2]); ja = {os.path.basename(b) for b in achei}
+    for z in escolha:
+        k = z.get('chave') or ''; f, g = tamanhos('leves-h/' + k)
+        if not f or k in ja or not all((z.get('cred') or {}).get(l) for l in LG): continue
+        n = lambda v: 50 if v is None else round(v * 100 if 0 <= v <= 1 else v)
+        o.append((3, 0, f, g, {l: [(z.get('leg') or z.get('alt') or {}).get(l, ''), re.sub('^' + CREDL, '', z['cred'][l]), z.get('fp') or '', (z.get('alt') or {}).get(l, '')] for l in LG}, n(z.get('fx')), n(z.get('fy'))))
+    return {l: [[f, g, *d[l], x, y] if (x, y) != (50, 50) else [f, g, *d[l]] for _, _, f, g, d, x, y in o[:8]] for l in LG}
+def pedaco(s): return sum(map(ord, s)) % 16
+def grava_fotos(por, slugs, log):
+    esc = collections.defaultdict(list); fora = set()
+    for p in sorted(glob.glob('ferramentas/fotos-guias/escolhidas/*.json')):
+        try:
+            for s, l in J(p).items(): esc[s] += l if isinstance(l, list) else []
+        except Exception as e: log.append(f'  atenção fotos: {p} com erro, ignorado: {e}')
+    try: fora = set(J('ferramentas/mapa/fotos-fora.json')['fora'])
+    except FileNotFoundError: pass
+    P = {l: [{} for _ in range(16)] for l in LG}; n = collections.Counter()
+    for s in slugs:
+        try: a = album(por, s, esc.get(s, []), fora)
+        except Exception as e: log.append(f'  atenção fotos de {s}: {e}'); continue
+        n['3 ou mais' if len(a['pt']) > 2 else '1 ou 2' if a['pt'] else 'nenhuma'] += 1
+        for l in LG:
+            if a[l]: P[l][pedaco(s)][s] = a[l]
+    os.makedirs('v1/mapa-aventura/guias/fotos', exist_ok=True)
+    for l in LG:
+        for i, d in enumerate(P[l]):
+            c = f'v1/mapa-aventura/guias/fotos/{l}-{i}.json'; t = json.dumps(d, ensure_ascii=False, separators=(',', ':'))
+            if not os.path.exists(c) or open(c, encoding='utf-8').read() != t: open(c, 'w', encoding='utf-8').write(t)
+    return 'fotos por guia: ' + str(dict(n))
 def corta(t, n):
     if len(t) <= n: return t
     fr = re.split(r'(?<=[.!?])\s+(?=[A-ZÀ-ÝÉ¿¡])', t); o = ''
@@ -226,7 +288,9 @@ def main():
             o['g'].append(q)
         c = f'v1/mapa-aventura/guias/guias-{N}-{l}.json'; t = json.dumps(o, ensure_ascii=False, separators=(',', ':'))
         if not os.path.exists(c) or open(c, encoding='utf-8').read() != t: open(c, 'w', encoding='utf-8').write(t); mudou.append(l)
-    cab = [f'publicados {len(por["pt"])} | no mapa {len(G)} | fora do mapa {len(fora)}', 'alerta 2 (não viaje): %d | alerta 1 (cautela): %d' % tuple(sum(g['a'] == z for g in G) for z in (2, 1)), str(dict(conta)), 'sem categoria: ' + ', '.join(g['s'] for g in G if not g['c']),
+    try: fts = grava_fotos(por, [g['s'] for g in G], log)
+    except Exception as e: fts = f'fotos: erro, ficou o álbum anterior: {e}'
+    cab = [fts, f'publicados {len(por["pt"])} | no mapa {len(G)} | fora do mapa {len(fora)}', 'alerta 2 (não viaje): %d | alerta 1 (cautela): %d' % tuple(sum(g['a'] == z for g in G) for z in (2, 1)), str(dict(conta)), 'sem categoria: ' + ', '.join(g['s'] for g in G if not g['c']),
            'fichas do mapa: %d | com guia: %d | áreas protegidas com guia: %d' % (len(FI), sum(len(v) for k, v in lig.items() if k != 'N'), len(lig['N']))]
     log = cab + ['fora do mapa:'] + [f'  {a}: {b}' for a, b in fora] + ['atenção:'] + log + ['ligações das fichas:'] + [f'  {k} {n} -> {s}' for k in sorted(lig) if k != 'N' for n, s in sorted(lig[k].items())]
     open('ferramentas/mapa/guias-log.txt', 'w', encoding='utf-8').write('\n'.join(log) + '\n'); print('\n'.join(cab)); print('fora:', fora, '| mudou:', mudou or 'nada')
