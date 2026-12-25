@@ -1,0 +1,40 @@
+{
+ "lote": "w78-1",
+ "data": "2026-12-25",
+ "perfis": [
+  "guidon",
+  "keish"
+ ],
+ "ligar": {},
+ "lugares": {
+  "guidon": {
+   "serra-da-capivara-national-park": "6b085436c15932b69982f4e9"
+  },
+  "keish": {
+   "klondike-chilkoot-trail": "6b2ce5128252e34827017d8a"
+  }
+ },
+ "livros": {},
+ "livros_ids": {},
+ "datas": [],
+ "nome_cms": {},
+ "variantes": {
+  "guidon": [
+   "Niéde Guidon",
+   "Niede Guidon"
+  ],
+  "keish": [
+   "Keish",
+   "Skookum Jim Mason",
+   "Skookum Jim"
+  ]
+ },
+ "chaves": {},
+ "largura_original": {},
+ "notas_fotos": {
+  "guidon.main": "FALTA BAIXAR em leves-h (há cópia de 960 em v1/leves); já usada na galeria do guia da Serra da Capivara; vista na cópia pequena",
+  "guidon.sec": "FALTA BAIXAR em leves-h (há cópia de 1600 em v1/leves); capa da galeria do guia da Serra da Capivara; vista na cópia pequena",
+  "keish.main": "já em v1/leves-h (1600 e 800); capa do guia do Klondike; vista",
+  "keish.sec": "FALTA BAIXAR em leves-h (há cópia de 621 px em v1/leves-c); já usada em Neste dia, 16/8/1896; vista na cópia pequena"
+ }
+}
