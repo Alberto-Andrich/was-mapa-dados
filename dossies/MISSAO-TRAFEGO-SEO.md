@@ -46,3 +46,7 @@ Conta de 23/12: uma leitura completa da busca pesa cerca de 230 a 250 MB (medido
 - O H1 da home e do mapa saía em português nas 4 línguas. O porteiro agora entrega na língua da página (`H1` e `titulo` em worker/porteiro.js), sem mexer no Webflow.
 - Título de busca dos Aventureiros traduzido em en, es e fr. Francês completo em /about/what-we-do e em 4 itens do Histórico.
 - Falta: H1 em /downloads/was-logo, /world/explorers-and-adventurers, /world/itineraries e /about/activity-history.
+
+### 25/12/2026, 08h45 (chat 76)
+- Plantão em francês: 2 títulos saíam em inglês; corrigidos, e o robô também. Rótulo da fonte traduzido.
+- Amostra vista no site: home (claro e escuro, 500, 768, 1440), /fr/news-now (escuro, 1440), /on-this-day (escuro, 500).
