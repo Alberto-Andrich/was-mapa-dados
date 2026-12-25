@@ -1,6 +1,94 @@
 {
- "atualizado": "2026-12-24T20:55+00:00",
+ "atualizado": "2026-12-25T06:38+00:00",
  "notas": [
+  {
+   "id": "ha-2026-12-25-2021",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Neste dia",
+   "link": "/on-this-day#12-25-2021",
+   "int": "nd",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-25T03:06:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 5 anos: Um foguete Ariane 5 decola da Guiana Francesa levando o telescópio espacial James Webb, o maior já lançado, com um espelho de 6,5 metros feito de 18 hexágonos dourados",
+     "resumo": [
+      "25 de dezembro de 2021. Um foguete Ariane 5 decola da Guiana Francesa levando o telescópio espacial James Webb, o maior já lançado, com um espelho de 6,5 metros feito de 18 hexágonos dourados. A 1,5 milhão de quilômetros da Terra, ele observa no infravermelho as primeiras galáxias do Universo e a atmosfera de planetas de outras estrelas.",
+      "Mais fatos deste dia em Neste dia na aventura, da WAS."
+     ]
+    },
+    "en": {
+     "titulo": "5 years ago: An Ariane 5 rocket lifts off from French Guiana carrying the James Webb Space Telescope, the largest ever launched, with a 6.5-metre mirror made of 18 golden hexagons",
+     "resumo": [
+      "25 December 2021. An Ariane 5 rocket lifts off from French Guiana carrying the James Webb Space Telescope, the largest ever launched, with a 6.5-metre mirror made of 18 golden hexagons. From 1.5 million kilometres away from Earth, it observes in infrared the first galaxies of the Universe and the atmospheres of planets around other stars.",
+      "More events from this day in On this day in adventure, by WAS."
+     ]
+    },
+    "es": {
+     "titulo": "Hace 5 años: Un cohete Ariane 5 despega de la Guayana Francesa con el telescopio espacial James Webb, el mayor jamás lanzado, con un espejo de 6,5 metros hecho de 18 hexágonos dorados",
+     "resumo": [
+      "25 de diciembre de 2021. Un cohete Ariane 5 despega de la Guayana Francesa con el telescopio espacial James Webb, el mayor jamás lanzado, con un espejo de 6,5 metros hecho de 18 hexágonos dorados. A 1,5 millones de kilómetros de la Tierra, observa en el infrarrojo las primeras galaxias del Universo y la atmósfera de planetas de otras estrellas.",
+      "Más hechos de este día en Este día en la aventura, de la WAS."
+     ]
+    },
+    "fr": {
+     "titulo": "Il y a 5 ans : Une fusée Ariane 5 décolle de Guyane avec le télescope spatial James Webb, le plus grand jamais lancé, doté d’un miroir de 6,5 mètres formé de 18 hexagones dorés",
+     "resumo": [
+      "25 décembre 2021. Une fusée Ariane 5 décolle de Guyane avec le télescope spatial James Webb, le plus grand jamais lancé, doté d’un miroir de 6,5 mètres formé de 18 hexagones dorés. À 1,5 million de kilomètres de la Terre, il observe en infrarouge les premières galaxies de l’Univers et l’atmosphère de planètes d’autres étoiles.",
+      "D’autres faits de ce jour dans « Ce jour-là dans l’aventure », de la WAS."
+     ]
+    }
+   }
+  },
+  {
+   "id": "ha-2026-12-25-1492",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n723",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-25T03:05:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 534 anos: A nau Santa María, de Colombo, encalha num recife no Haiti por falha na vigia",
+     "resumo": [
+      "25 de dezembro de 1492. A nau Santa María, de Colombo, encalha num recife no Haiti por falha na vigia.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
+     ],
+     "alt": "Há 534 anos: A nau Santa María, de Colombo, encalha num recife no Haiti por falha na vigia"
+    },
+    "en": {
+     "titulo": "534 years ago: Columbus's carrack Santa María runs onto a reef off Haiti because of a poor watch",
+     "resumo": [
+      "25 December 1492. Columbus's carrack Santa María runs onto a reef off Haiti because of a poor watch.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
+     ],
+     "alt": "534 years ago: Columbus's carrack Santa María runs onto a reef off Haiti because of a poor watch"
+    },
+    "es": {
+     "titulo": "Hace 534 años: La nao Santa María, de Colón, encalla en un arrecife frente a Haití por un fallo en la guardia",
+     "resumo": [
+      "25 de diciembre de 1492. La nao Santa María, de Colón, encalla en un arrecife frente a Haití por un fallo en la guardia.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
+     ],
+     "alt": "Hace 534 años: La nao Santa María, de Colón, encalla en un arrecife frente a Haití por un fallo en la guardia"
+    },
+    "fr": {
+     "titulo": "Il y a 534 ans : La Santa María de Colomb s’échoue sur un récif en Haïti, faute de vigilance de l’homme de quart",
+     "resumo": [
+      "25 décembre 1492. La Santa María de Colomb s’échoue sur un récif en Haïti, faute de vigilance de l’homme de quart.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
+     ],
+     "alt": "Il y a 534 ans : La Santa María de Colomb s’échoue sur un récif en Haïti, faute de vigilance de l’homme de quart"
+    }
+   },
+   "img": "ha-2026-12-25-1492",
+   "img_credito": "Sebastiano del Piombo · Public domain · Wikimedia Commons"
+  },
   {
    "id": "1950776338",
    "cat": "oceanos",
