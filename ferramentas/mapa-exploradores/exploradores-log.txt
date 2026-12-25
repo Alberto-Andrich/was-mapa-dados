@@ -1,15 +1,29 @@
-publicados 287 | no mapa 261 | sem ponto 17 | SEM REGISTRO 9
+publicados 301 | no mapa 261 | sem ponto 17 | SEM REGISTRO 23
 por precisão: {'cidade': 217, 'pais': 13, 'regiao': 31, 'desconhecido': 2, 'disputado': 15}
 por confirmação: {'forte': 70, 'segunda': 122, 'sem_confirmacao': 86}
 por categoria: Oceanos e navegação 54, Polos 45, Desertos e grandes travessias 39, Montanhas 31, Heróis Invisíveis 25, Ciência 22, Aviação 16, Sertão e povos indígenas 13, Espaço e estratosfera 11, Rios e grandes descidas 11, Cavernas e mundo subterrâneo 6, Selvas e florestas tropicais 5
 {'sem ponto': 17}
 SEM REGISTRO em nascimentos.json (incluir, ver LEIA.md):
+  ahmed-hassanein
+  al-biruni
+  ali-wallace
   alonso-de-hojeda
   annette-laming-emperaire
   auguste-mariette
+  dorothy-garrod
   duarte-pacheco-pereira
+  emil-racovita
+  ida-pfeiffer
+  jean-philippe-lauer
+  julio-c-tello
+  khaemwaset
+  leo-africanus
   odoric-of-pordenone
   ootah-egingwah-seegloo-ooqueah
+  radhanath-sikdar
+  ralph-plaisted
+  shoqan-walikhanov
+  te-rangi-hiroa
   wally-herbert
   wright-brothers
   zakaria-goneim
