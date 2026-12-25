@@ -1,6 +1,224 @@
 {
- "atualizado": "2026-12-25T12:20+00:00",
+ "atualizado": "2026-12-25T21:00+00:00",
  "notas": [
+  {
+   "id": "8bd18a8d71",
+   "cat": "oceanos",
+   "fonte": "EurekAlert! (Greenland Institute of Natural Resources)",
+   "link": "https://www.eurekalert.org/news-releases/1139492",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-25T15:33:18+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Cerca de 16 mil baleias passam o verão no leste da Groenlândia",
+     "resumo": [
+      "Um estudo do Instituto de Recursos Naturais da Groenlândia estima que cerca de 16 mil baleias se alimentam no verão na costa leste da ilha: perto de 4 mil jubartes, 6 mil baleias-comuns e 6 mil baleias-minke. Nos levantamentos de navio, as jubartes não apareciam até 2006 e passaram de 150 avistamentos em 2024.",
+      "A explicação é a água mais quente (cerca de 2 °C a mais na superfície desde os anos 1990), o recuo do gelo marinho e a chegada do capelim, peixe de água fria que se deslocou para o norte. O trabalho saiu na Frontiers in Marine Science."
+     ],
+     "alt": "Imagem ilustrativa de baleia no Ártico"
+    },
+    "en": {
+     "titulo": "Some 16,000 whales spend the summer off East Greenland",
+     "resumo": [
+      "A Greenland Institute of Natural Resources study estimates that about 16,000 whales feed off the island’s east coast each summer: roughly 4,000 humpbacks, 6,000 fin whales and 6,000 minke whales. Ship surveys logged no humpbacks until 2006 and more than 150 sightings in 2024.",
+      "The drivers are warmer water (surface temperatures up about 2 °C since the 1990s), retreating sea ice and the northward shift of capelin, a cold-water fish the whales eat. The work appeared in Frontiers in Marine Science."
+     ],
+     "alt": "Illustrative image of a whale in the Arctic"
+    },
+    "es": {
+     "titulo": "Unas 16.000 ballenas pasan el verano en el este de Groenlandia",
+     "resumo": [
+      "Un estudio del Instituto de Recursos Naturales de Groenlandia estima que unas 16.000 ballenas se alimentan en verano frente a la costa este de la isla: cerca de 4.000 jorobadas, 6.000 rorcuales comunes y 6.000 ballenas minke. En los censos desde barcos no aparecían jorobadas hasta 2006, y en 2024 hubo más de 150 avistamientos.",
+      "La causa es el agua más cálida (unos 2 °C más en superficie desde los años noventa), el retroceso del hielo marino y la llegada del capelán, un pez de agua fría que se desplazó al norte. El trabajo salió en Frontiers in Marine Science."
+     ],
+     "alt": "Imagen ilustrativa de una ballena en el Ártico"
+    },
+    "fr": {
+     "titulo": "Quelque 16 000 baleines passent l’été au large de l’est du Groenland",
+     "resumo": [
+      "Une étude de l’Institut des ressources naturelles du Groenland estime qu’environ 16 000 baleines se nourrissent l’été au large de la côte est de l’île : près de 4 000 baleines à bosse, 6 000 rorquals communs et 6 000 petits rorquals. Les relevés en bateau ne signalaient aucune baleine à bosse avant 2006, contre plus de 150 observations en 2024.",
+      "En cause : une eau plus chaude (environ 2 °C de plus en surface depuis les années 1990), le recul de la banquise et l’arrivée du capelan, poisson d’eau froide qui s’est déplacé vers le nord. L’étude est parue dans Frontiers in Marine Science."
+     ],
+     "alt": "Image d’illustration d’une baleine dans l’Arctique"
+    }
+   }
+  },
+  {
+   "id": "63fd8ac6d2",
+   "cat": "espaco",
+   "fonte": "NASA",
+   "link": "https://science.nasa.gov/uncategorized/NASAs-hubble-spots-an-out-of-sync-galaxy/",
+   "lic": "pd",
+   "lang_fonte": "en",
+   "data": "2026-12-25T13:46:57+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Hubble mostra galáxia cujo centro gira de lado",
+     "resumo": [
+      "A galáxia espiral NGC 4698, a cerca de 55 milhões de anos-luz, na constelação de Virgem, tem um segredo: as estrelas e o gás mais perto do centro giram em ângulo reto com o resto do disco. O bojo central também se projeta de lado, um dos poucos casos conhecidos.",
+      "Os astrônomos suspeitam de uma causa externa, como gás vindo de fora ou uma pequena fusão com outra galáxia; uma curta “cauda” de hidrogênio de um lado reforça a ideia."
+     ],
+     "alt": "Galáxia espiral NGC 4698 fotografada pelo Hubble"
+    },
+    "en": {
+     "titulo": "Hubble shows a galaxy whose centre spins sideways",
+     "resumo": [
+      "The spiral galaxy NGC 4698, about 55 million light-years away in Virgo, hides a secret: the stars and gas nearest its centre rotate at right angles to the rest of the disc. Its central bulge also sticks out sideways, one of only a few known cases.",
+      "Astronomers suspect an outside cause, such as gas from elsewhere or a minor merger with another galaxy; a short hydrogen “tail” on one side supports the idea."
+     ],
+     "alt": "Spiral galaxy NGC 4698 imaged by Hubble"
+    },
+    "es": {
+     "titulo": "El Hubble muestra una galaxia cuyo centro gira de lado",
+     "resumo": [
+      "La galaxia espiral NGC 4698, a unos 55 millones de años luz, en la constelación de Virgo, esconde un secreto: las estrellas y el gas más cercanos al centro giran en ángulo recto con el resto del disco. Su bulbo central también sobresale de lado, uno de los pocos casos conocidos.",
+      "Los astrónomos sospechan una causa externa, como gas llegado de fuera o una pequeña fusión con otra galaxia; una corta “cola” de hidrógeno en un lado refuerza la idea."
+     ],
+     "alt": "Galaxia espiral NGC 4698 fotografiada por el Hubble"
+    },
+    "fr": {
+     "titulo": "Hubble montre une galaxie dont le centre tourne de côté",
+     "resumo": [
+      "La galaxie spirale NGC 4698, à environ 55 millions d’années-lumière dans la Vierge, cache un secret : les étoiles et le gaz proches du centre tournent à angle droit par rapport au reste du disque. Son bulbe central dépasse lui aussi de côté, l’un des rares cas connus.",
+      "Les astronomes soupçonnent une cause extérieure, comme du gaz venu d’ailleurs ou une petite fusion avec une autre galaxie ; une courte « queue » d’hydrogène d’un côté appuie cette idée."
+     ],
+     "alt": "Galaxie spirale NGC 4698 photographiée par Hubble"
+    }
+   },
+   "img": "63fd8ac6d2",
+   "img_src": "https://science.nasa.gov/wp-content/uploads/2026/09/potm2609a.jpg",
+   "img_credito": "ESA/Hubble & NASA, D. Thilker, equipe MAUVE-HST · CC BY 4.0"
+  },
+  {
+   "id": "57cbe2cf6d",
+   "cat": "terra",
+   "fonte": "Re:wild",
+   "link": "https://www.rewild.org/press/eastern-lowland-gorilla-gives-birth-virunga",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-25T09:22:07+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Gorila resgatada do tráfico vira mãe na natureza, no Congo",
+     "resumo": [
+      "Lulingu, uma gorila-de-grauer (espécie criticamente ameaçada), foi tirada da família aos 18 meses e vendida ao tráfico. Resgatada e criada no santuário GRACE, foi solta no fim de 2024 no Monte Tshiaberimu, no Parque Nacional de Virunga, com outras três fêmeas.",
+      "Elas se juntaram ao grupo do macho selvagem Mwasa, e Lulingu deu à luz em 21 de maio. Sem novas fêmeas reprodutoras, aquela pequena população tinha alta chance de sumir em 50 anos."
+     ],
+     "alt": "Imagem ilustrativa de gorila-de-grauer"
+    },
+    "en": {
+     "titulo": "Gorilla rescued from traffickers becomes a mother in the wild in Congo",
+     "resumo": [
+      "Lulingu, a critically endangered Grauer’s gorilla, was taken from her family at 18 months and sold into the wildlife trade. Rescued and raised at the GRACE sanctuary, she was released at the end of 2024 on Mount Tshiaberimu, in Virunga National Park, with three other females.",
+      "They joined the group of a wild silverback, Mwasa, and Lulingu gave birth on 21 May. Without new breeding females, that small population faced a high risk of dying out within 50 years."
+     ],
+     "alt": "Illustrative image of a Grauer’s gorilla"
+    },
+    "es": {
+     "titulo": "Una gorila rescatada del tráfico es madre en libertad en el Congo",
+     "resumo": [
+      "Lulingu, una gorila de Grauer (especie en peligro crítico), fue separada de su familia a los 18 meses y vendida al tráfico. Rescatada y criada en el santuario GRACE, fue liberada a fines de 2024 en el monte Tshiaberimu, en el Parque Nacional Virunga, con otras tres hembras.",
+      "Se unieron al grupo del macho salvaje Mwasa, y Lulingu dio a luz el 21 de mayo. Sin nuevas hembras reproductoras, esa pequeña población tenía alto riesgo de desaparecer en 50 años."
+     ],
+     "alt": "Imagen ilustrativa de un gorila de Grauer"
+    },
+    "fr": {
+     "titulo": "Une gorille sauvée du trafic devient mère en liberté au Congo",
+     "resumo": [
+      "Lulingu, une gorille de Grauer (espèce en danger critique), a été arrachée à sa famille à 18 mois et vendue au trafic. Secourue et élevée au sanctuaire GRACE, elle a été relâchée fin 2024 sur le mont Tshiaberimu, dans le parc national des Virunga, avec trois autres femelles.",
+      "Elles ont rejoint le groupe du mâle sauvage Mwasa, et Lulingu a mis bas le 21 mai. Sans nouvelles femelles reproductrices, cette petite population risquait fort de disparaître en 50 ans."
+     ],
+     "alt": "Image d’illustration d’un gorille de Grauer"
+    }
+   }
+  },
+  {
+   "id": "65b5bea336",
+   "cat": "aventura",
+   "fonte": "ExplorersWeb",
+   "link": "https://explorersweb.com/japanese-open-new-route-in-the-karakoram/",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-25T08:00:26+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Japoneses abrem via de 1.400 m na face sul do Koz Sar, no Caracórum",
+     "resumo": [
+      "Takaaki Nagato, Ryo Masumoto e Hiroki Yamamoto abriram uma via nova na face sul do Koz Sar (6.677 m), na cordilheira Batura Muztagh, no Paquistão. Subiram em estilo cápsula durante 14 dias, com seis acampamentos em portaledge, e chegaram ao cume em 29 de agosto.",
+      "A descida levou mais dois dias. Na parede, o trio enfrentou quedas, ferimentos, pedras soltas e muita água escorrendo. A ExplorersWeb pôs a escalada entre as 10 maiores expedições de 2026."
+     ],
+     "alt": "Imagem ilustrativa de montanhas do Caracórum"
+    },
+    "en": {
+     "titulo": "Japanese team opens a 1,400 m route on Koz Sar’s south face",
+     "resumo": [
+      "Takaaki Nagato, Ryo Masumoto and Hiroki Yamamoto opened a new line on the south face of Koz Sar (6,677 m), in Pakistan’s Batura Muztagh range. Climbing capsule style for 14 days with six portaledge camps, they reached the summit on 29 August.",
+      "The descent took two more days. On the wall the trio dealt with falls, injuries, loose rock and plenty of running water. ExplorersWeb ranked the climb among the top 10 expeditions of 2026."
+     ],
+     "alt": "Illustrative image of Karakoram peaks"
+    },
+    "es": {
+     "titulo": "Japoneses abren una vía de 1.400 m en la cara sur del Koz Sar",
+     "resumo": [
+      "Takaaki Nagato, Ryo Masumoto y Hiroki Yamamoto abrieron una vía nueva en la cara sur del Koz Sar (6.677 m), en la cordillera Batura Muztagh, en Pakistán. Subieron en estilo cápsula durante 14 días, con seis campamentos en portaledge, y llegaron a la cima el 29 de agosto.",
+      "El descenso les llevó dos días más. En la pared sufrieron caídas, heridas, piedras sueltas y mucha agua corriendo. ExplorersWeb incluyó la escalada entre las 10 mejores expediciones de 2026."
+     ],
+     "alt": "Imagen ilustrativa de montañas del Karakórum"
+    },
+    "fr": {
+     "titulo": "Des Japonais ouvrent une voie de 1 400 m sur la face sud du Koz Sar",
+     "resumo": [
+      "Takaaki Nagato, Ryo Masumoto et Hiroki Yamamoto ont ouvert une voie nouvelle sur la face sud du Koz Sar (6 677 m), dans le massif du Batura Muztagh, au Pakistan. En style capsule pendant 14 jours, avec six camps en portaledge, ils ont atteint le sommet le 29 août.",
+      "La descente a pris deux jours de plus. Dans la paroi, le trio a affronté chutes, blessures, pierres instables et beaucoup d’eau ruisselante. ExplorersWeb a classé l’ascension parmi les 10 grandes expéditions de 2026."
+     ],
+     "alt": "Image d’illustration de sommets du Karakoram"
+    }
+   }
+  },
+  {
+   "id": "978de1371f",
+   "cat": "espaco",
+   "fonte": "Universe Today",
+   "link": "https://universetoday.com/articles/faraway-object-beckons-from-the-very-infant-universe",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-23T12:41:56+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Webb acha o “pontinho vermelho” mais distante já visto",
+     "resumo": [
+      "Uma equipe liderada por Takumi Tanaka, do Instituto Kavli (IPMU) da Universidade de Tóquio, confirmou com o telescópio James Webb o mais distante dos chamados “pequenos pontos vermelhos”: o objeto CW-LRD0-z10, com desvio para o vermelho de 10,36.",
+      "Sua luz saiu quando o Universo tinha no máximo 500 milhões de anos. Esses pontos podem ser buracos negros supermassivos em galáxias recém-nascidas e ajudar a explicar como eles cresceram tão depressa."
+     ],
+     "alt": "Imagem ilustrativa de pequenos pontos vermelhos vistos pelo Webb"
+    },
+    "en": {
+     "titulo": "Webb finds the most distant “little red dot” yet",
+     "resumo": [
+      "A team led by Takumi Tanaka of the University of Tokyo’s Kavli Institute (IPMU) used the James Webb telescope to confirm the most distant of the so-called little red dots: the object CW-LRD0-z10, at a redshift of 10.36.",
+      "Its light left when the Universe was at most 500 million years old. These dots may be supermassive black holes in newborn galaxies and could help explain how such black holes grew so fast."
+     ],
+     "alt": "Illustrative image of little red dots seen by Webb"
+    },
+    "es": {
+     "titulo": "El Webb halla el “puntito rojo” más lejano visto hasta ahora",
+     "resumo": [
+      "Un equipo dirigido por Takumi Tanaka, del Instituto Kavli (IPMU) de la Universidad de Tokio, confirmó con el telescopio James Webb el más lejano de los llamados “pequeños puntos rojos”: el objeto CW-LRD0-z10, con un corrimiento al rojo de 10,36.",
+      "Su luz partió cuando el Universo tenía como mucho 500 millones de años. Estos puntos podrían ser agujeros negros supermasivos en galaxias recién nacidas y ayudar a explicar cómo crecieron tan rápido."
+     ],
+     "alt": "Imagen ilustrativa de pequeños puntos rojos vistos por el Webb"
+    },
+    "fr": {
+     "titulo": "Webb trouve le « petit point rouge » le plus lointain jamais vu",
+     "resumo": [
+      "Une équipe dirigée par Takumi Tanaka, de l’Institut Kavli (IPMU) de l’université de Tokyo, a confirmé avec le télescope James Webb le plus lointain des « petits points rouges » : l’objet CW-LRD0-z10, au décalage vers le rouge de 10,36.",
+      "Sa lumière est partie quand l’Univers avait au plus 500 millions d’années. Ces points pourraient être des trous noirs supermassifs dans des galaxies naissantes et aider à comprendre leur croissance si rapide."
+     ],
+     "alt": "Image d’illustration de petits points rouges vus par Webb"
+    }
+   }
+  },
   {
    "id": "h-champlain-1635",
    "cat": "historia",
