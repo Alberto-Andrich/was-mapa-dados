@@ -73,6 +73,7 @@ const altDaFoto = url => { const g = (url.pathname.match(/^\/(en|es|fr)(?:\/|$)/
   const a = (e.getAttribute('alt') || '').trim();
   if (a && a.length < 250) { const n = Object.hasOwn(POR_TEXTO, a) && POR_TEXTO[a][g]; if (n) e.setAttribute('alt', n); return; } // 250 ou mais: o modelo das histórias põe o texto inteiro no alt
   for (const id of (e.getAttribute('src') || '').match(/[0-9a-f]{24}/g) || []) if (Object.hasOwn(POR_FOTO, id)) { e.setAttribute('alt', POR_FOTO[id][g]); return; }
+  if (a && (e.getAttribute('class') || '').includes('cpg-umafoto')) e.setAttribute('alt', ''); // foto de história sem descrição pronta: o título ao lado já diz o que é
 } }; };
 export function completa(r, url, ensaio) {
   if (typeof HTMLRewriter === 'undefined' || r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return r;
