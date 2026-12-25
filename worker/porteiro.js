@@ -2,6 +2,7 @@
 // Só age em worldadventuresociety.org, e só depois que a rota for ligada no painel do Cloudflare. Guia: ferramentas/robos/PORTEIRO.md
 import TEASER from './teaser-html.js';
 import ROBOTS from './robots.js';
+import { POR_TEXTO, POR_FOTO } from './alts.js';
 export const ABERTURA = Date.UTC(2026, 11, 31, 23, 59, 0); // 20h59 em Brasília
 const OFICIAL = 'www.worldadventuresociety.org', RAIZ = 'worldadventuresociety.org';
 const HASH = 'a50fde3d3c1ba2458b20425f12cba1f96f4a00ba3a36f1ef910417ae60bb1c10'; // SHA-256 da chave; a chave não fica no repositório
@@ -67,6 +68,12 @@ const CARTAO = { element(e) { const h = (e.getAttribute('href') || '').replace(/
 const H1 = { capa: { en: "World Adventure Society: the Adventure Map, with parks, great summits, diving, treks, long trails, the poles, crossings, bike, off-road, expeditions and whales", es: "World Adventure Society: el Mapa de la aventura, con parques, grandes cumbres, buceo, trekkings, grandes senderos, polos, travesías, bici, off-road, expediciones y ballenas", fr: "World Adventure Society : la Carte de l’aventure, avec parcs, grands sommets, plongée, treks, grands sentiers, pôles, traversées, vélo, tout-terrain, expéditions et baleines" },
   mapa: { en: "World Adventure Map: national parks, protected areas, great summits and whales", es: "Mapa de la aventura en el mundo: parques nacionales, áreas protegidas, grandes cumbres y ballenas", fr: "Carte de l’aventure dans le monde : parcs nationaux, aires protégées, grands sommets et baleines" } };
 const titulo = (k, url) => ({ element(e) { const m = url.pathname.match(/^\/(en|es|fr)(?:\/|$)/); if (m) e.setInnerContent(H1[k][m[1]]); } });
+// 25/12/2026: texto alternativo na língua da página (worker/alts.js, gerado por ferramentas/alts/gerar.py). Gravar "alt" no CMS recria a foto no Webflow; aqui nada muda lá.
+const altDaFoto = url => { const g = (url.pathname.match(/^\/(en|es|fr)(?:\/|$)/) || [])[1] || 'pt'; return { element(e) {
+  const a = (e.getAttribute('alt') || '').trim();
+  if (a) { const n = Object.hasOwn(POR_TEXTO, a) && POR_TEXTO[a][g]; if (n) e.setAttribute('alt', n); return; }
+  for (const id of (e.getAttribute('src') || '').match(/[0-9a-f]{24}/g) || []) if (Object.hasOwn(POR_FOTO, id)) { e.setAttribute('alt', POR_FOTO[id][g]); return; }
+} }; };
 export function completa(r, url, ensaio) {
   if (typeof HTMLRewriter === 'undefined' || r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return r;
   try {
@@ -75,7 +82,7 @@ export function completa(r, url, ensaio) {
     return new HTMLRewriter()
       .on('link[rel="canonical"]', { element() { tem = true; } })
       .on('meta[property="og:image"]', VAZIO).on('meta[property="twitter:image"]', VAZIO).on('a[data-slug]', CARTAO) // 24/12/2026: o Webflow escreve uma etiqueta vazia antes da nossa, e a prévia podia sair sem foto
-      .on('.wascapa h1.so-leitor', titulo('capa', url)).on('.wasmapa h1.so-leitor', titulo('mapa', url))
+      .on('img', altDaFoto(url)).on('.wascapa h1.so-leitor', titulo('capa', url)).on('.wasmapa h1.so-leitor', titulo('mapa', url))
       .on('head', { element(e) { e.onEndTag(f => { if (!tem) f.before('<link rel="canonical" href="' + canon.replace(/&/g, '&amp;') + '">', { html: true }); f.before('<script defer src="' + MEDICAO + '"' + (ensaio ? ' data-ensaio' : '') + '></script>', { html: true }); }); } })
       .transform(r);
   } catch (e) { return r; }

@@ -2,7 +2,7 @@
 import fs from 'node:fs'; import os from 'node:os'; import path from 'node:path'; import { pathToFileURL } from 'node:url'; import { createHash } from 'node:crypto';
 const [antes, re] = [process.argv[2], new RegExp(process.argv[3])], K = 'ensaio', H = createHash('sha256').update(K).digest('hex'), T = fs.mkdtempSync(path.join(os.tmpdir(), 'pt-'));
 const monta = async (n, f) => { const d = path.join(T, n, 'worker'); fs.mkdirSync(d, { recursive: true }); fs.writeFileSync(path.join(T, n, 'package.json'), '{"type":"module"}');
-  fs.writeFileSync(d + '/porteiro.js', fs.readFileSync(f, 'utf8').replace(/const HASH = '[0-9a-f]{64}'/, `const HASH = '${H}'`)); for (const x of ['teaser-html.js', 'robots.js']) fs.copyFileSync('worker/' + x, d + '/' + x);
+  fs.writeFileSync(d + '/porteiro.js', fs.readFileSync(f, 'utf8').replace(/const HASH = '[0-9a-f]{64}'/, `const HASH = '${H}'`)); for (const x of ['teaser-html.js', 'robots.js', 'alts.js']) fs.copyFileSync('worker/' + x, d + '/' + x);
   return import(pathToFileURL(d + '/porteiro.js').href); };
 const A = await monta('a', antes), B = await monta('b', 'worker/porteiro.js'), W = 'https://www.worldadventuresociety.org';
 globalThis.fetch = async r => new Response('SITE ' + (r.url || r), { headers: { 'cache-control': 'public, max-age=99' } });
