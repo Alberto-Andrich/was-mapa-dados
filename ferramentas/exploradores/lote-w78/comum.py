@@ -24,7 +24,7 @@ FOT = {
 }
 def _uma(k, nome, legenda):
     f, autor, lic, alt = FOT[k]; li = lic if isinstance(lic, dict) else I(lic)
-    por = L(f'Foto de {autor}', f'Photo by {autor}', f'Foto de {autor}', f'Photo de {autor}') if autor else None
+    por = L(f'Foto de {autor}', f'Photo by {autor}', f'Foto de {autor}', f'Photo d’{autor}' if autor[0] in 'AEIOUYÉ' else f'Photo de {autor}') if autor else None
     via = L('via', 'via', 'vía', 'via')
     cap = {l: f'{legenda[l]} {por[l]}, {li[l]}, {via[l]} Wikimedia Commons.' for l in legenda}
     pre = L('Licença', 'Licence', 'Licencia', 'Licence')

@@ -1,6 +1,6 @@
 # Lote W78: Niède Guidon e Keish (Skookum Jim)
 
-Rascunho de 25/12/2026. **Não publicar antes da segunda leitura.** Com os dois, a coleção vai de 301 a 303 perfis.
+Rascunho de 25/12/2026. **Segunda leitura feita em 25/12/2026: ver SEGUNDA-LEITURA.md.** Ainda não publicado. Com os dois, a coleção vai de 301 a 303 perfis.
 
 ## Quem e por quê
 - **Niède Guidon** (`niede-guidon`): já tem dois livros sobre ela na biblioteca do site e é citada no mapa das cavernas e no perfil de Annette Laming-Emperaire. Mulher, brasileira, caatinga, séculos 20 e 21; ligada ao guia da Serra da Capivara.
@@ -15,7 +15,7 @@ Rascunho de 25/12/2026. **Não publicar antes da segunda leitura.** Com os dois,
 - `FONTES.md`: fato, fonte, link, data. `ANDAMENTO.md`: tabela que o programa lê.
 
 ## Como aplicar
-1. Segunda leitura por outra pessoa. Escrever `SEGUNDA-LEITURA.md` e trocar PENDENTE na tabela do `ANDAMENTO.md`.
+1. Segunda leitura: feita (`SEGUNDA-LEITURA.md`; tabela do `ANDAMENTO.md` já trocada).
 2. Fotos: baixar em `v1/leves-h` (1600 e 800) os 3 arquivos de `fotos-falta-baixar.txt`, somando-os a `ferramentas/fotos-leves/commons-capas-2.txt` (ver antes se termina em quebra de linha). Reler a licença no Commons. `ChilkootPass steps.jpg` só tem 621 pontos na cópia do site: serve apenas para a segunda foto.
 3. `python3 -B ferramentas/exploradores/lote-w78/montar.py` (sem `--rascunho`): grava mapas em `v1/exploradores/mapas` e a fila com marcadores.
 4. Criar os 2 itens de `criar-lote-w78.json` em rascunho, nas 4 línguas; montar `ids.json`; `montar.py ids ferramentas/exploradores/lote-w78/ids.json`. Cria também `v1/exploradores/cat-5`: os scripts `categorias-exploradores` e `catgaleria` precisam de versão nova que leia `cat-5`.
@@ -31,4 +31,4 @@ Rascunho de 25/12/2026. **Não publicar antes da segunda leitura.** Com os dois,
 - **Guidon:** o programa põe `perereca-expedicao`, porque Ciência não tem ícone próprio no CMS. O desenho certo existe: `v1/icones-cabecalho/explorar-ciencia-1.svg`. Usar esse pede guardar o arquivo no CMS; é decisão da conversa principal. O quadrado não fica vazio em nenhum caso.
 
 ## O que falta
-Segunda leitura; 3 fotos; retratos (o Commons não abriu daqui); ids; versão nova dos scripts de categoria; ver as páginas no navegador (nada foi visto montado em tela, só os mapas).
+3 fotos; retratos (o Commons não abriu daqui); ids; versão nova dos scripts de categoria; ver as páginas no navegador (nada foi visto montado em tela, só os mapas).
