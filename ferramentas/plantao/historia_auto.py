@@ -139,6 +139,7 @@ mudou = False
 for n in novas:
     if n['id'] in ja:
         velho = next(x for x in notas if x['id'] == n['id'])
+        if 'foco' in velho: n['foco'] = velho['foco']  # 25/12: o foco da foto vem de foco.py
         if velho != n: notas = [n if x['id'] == n['id'] else x for x in notas]; mudou = True
     else: notas.append(n); mudou = True
 if len(notas) != len(d['notas']): mudou = True
