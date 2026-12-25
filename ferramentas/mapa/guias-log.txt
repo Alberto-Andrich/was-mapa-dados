@@ -1,8 +1,8 @@
-publicados 499 | no mapa 499 | fora do mapa 0
+publicados 501 | no mapa 501 | fora do mapa 0
 alerta 2 (não viaje): 49 | alerta 1 (cautela): 7
 {'sem foto com crédito': 0, 'no mar, perto da costa': 75, 'a menos de 25 km da fronteira': 14}
 sem categoria: burkina-faso, cameroon, central-african-republic, chad, ganvie, inle-lake, kola-superdeep-borehole, la-corbiere-jersey, lake-titicaca, libya, mali, niger, nigeria, rovaniemi-finnish-lapland, somalia, south-sudan, sudan, western-sahara
-fichas do mapa: 539 | com guia: 206 | áreas protegidas com guia: 137
+fichas do mapa: 539 | com guia: 207 | áreas protegidas com guia: 139
 fora do mapa:
 atenção:
   atenção cameroon: ponto do Google e centro do mini mapa a 526 km
@@ -186,6 +186,7 @@ ligações das fichas:
   Y carlsbad-caverns -> carlsbad-caverns
   Y cavernas-de-gelo-do-vatnajokull -> vatnajokull-national-park
   Y cavernas-de-waitomo -> waitomo-caves
+  Y cavernas-do-peruacu -> peruacu-caves
   Y cueva-de-las-manos -> cueva-de-las-manos
   Y cuevas-del-drach -> caves-of-drach
   Y deer-cave-e-sarawak-chamber -> gunung-mulu-national-park
