@@ -1,1 +1,78 @@
-{"colecao": "6b0980a99af63138cccd2430", "aviso": "LER O CMS ANTES: antes_esperado foi deduzido de v1/busca/indice.json e radar-dados.json, não do CMS", "itens": [{"id": "6b09997209fedcf35e42de87", "cmsLocaleId": "64deae2f4b5dc28b318084c2", "slug": "wildlife-comebacks-2026", "lingua": "pt", "antes_esperado": {"titulo-seo": "Animais que voltam em 2026: tigres, tartarugas, gorilas | Radar WAS", "descricao-seo": "Os números da volta dos tigres, da tartaruga-verde, dos gorilas-das-montanhas e do atum-azul, e onde observar esses animais com responsabilidade.", "atualizado-em": "2026-12-12T12:00:00.000Z"}, "fieldData": {"titulo-seo": "Animais que voltam: baleia-sei, órix, tigres, gorilas | Radar WAS", "descricao-seo": "A baleia-sei e o órix-da-arábia melhoraram na Lista Vermelha de dezembro de 2026. Os números, também de tigres e gorilas, e onde ver com cuidado.", "atualizado-em": "2026-12-25T12:00:00.000Z", "revisar-ate": "2027-01-24T12:00:00.000Z"}}, {"id": "6b09997209fedcf35e42de87", "cmsLocaleId": "6b084c5316d65d07bf2c66dc", "slug": "wildlife-comebacks-2026", "lingua": "en", "antes_esperado": {"titulo-seo": "Wildlife comebacks in 2026: tigers, turtles, gorillas | WAS Radar", "descricao-seo": "The numbers behind the return of tigers, green turtles, mountain gorillas and bluefin tuna, and where to watch them responsibly.", "atualizado-em": "2026-12-12T12:00:00.000Z"}, "fieldData": {"titulo-seo": "Wildlife comebacks: sei whale, Arabian oryx, tigers | WAS Radar", "descricao-seo": "The sei whale and Arabian oryx improved on the December 2026 Red List. The numbers, also for tigers and gorillas, and where to see them responsibly.", "atualizado-em": "2026-12-25T12:00:00.000Z", "revisar-ate": "2027-01-24T12:00:00.000Z"}}, {"id": "6b09997209fedcf35e42de87", "cmsLocaleId": "6b084c5316d65d07bf2c66dd", "slug": "wildlife-comebacks-2026", "lingua": "es", "antes_esperado": {"titulo-seo": "Animales que vuelven en 2026: tigres, tortugas | Radar WAS", "descricao-seo": "Las cifras de la vuelta de los tigres, la tortuga verde, los gorilas de montaña y el atún rojo, y dónde observarlos con responsabilidad.", "atualizado-em": "2026-12-12T12:00:00.000Z"}, "fieldData": {"titulo-seo": "Animales que vuelven: ballena sei, órix y tigres | Radar WAS", "descricao-seo": "La ballena sei y el órix de Arabia mejoraron en la Lista Roja de diciembre de 2026. Las cifras, también de tigres y gorilas, y dónde verlos con cuidado.", "atualizado-em": "2026-12-25T12:00:00.000Z", "revisar-ate": "2027-01-24T12:00:00.000Z"}}, {"id": "6b09997209fedcf35e42de87", "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f", "slug": "wildlife-comebacks-2026", "lingua": "fr", "antes_esperado": {"titulo-seo": "Animaux qui reviennent en 2026 : tigres, tortues | Radar WAS", "descricao-seo": "Les chiffres du retour des tigres, de la tortue verte, des gorilles des montagnes et du thon rouge, et où observer ces animaux de manière responsable.", "atualizado-em": "2026-12-12T12:00:00.000Z"}, "fieldData": {"titulo-seo": "Animaux qui reviennent : rorqual, oryx, tigres | Radar WAS", "descricao-seo": "Le rorqual boréal et l’oryx d’Arabie sont moins menacés, selon la Liste rouge de décembre 2026. Les chiffres, aussi pour tigres et gorilles, et où les voir.", "atualizado-em": "2026-12-25T12:00:00.000Z", "revisar-ate": "2027-01-24T12:00:00.000Z"}}]}
+{
+ "colecao": "6b0980a99af63138cccd2430",
+ "aviso": "LER O CMS ANTES: antes_esperado foi deduzido de v1/busca/indice.json e radar-dados.json, não do CMS",
+ "itens": [
+  {
+   "id": "6b09997209fedcf35e42de87",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "wildlife-comebacks-2026",
+   "lingua": "pt",
+   "antes_esperado": {
+    "titulo-seo": "Animais que voltam em 2026: tigres, tartarugas, gorilas | Radar WAS",
+    "descricao-seo": "Os números da volta dos tigres, da tartaruga-verde, dos gorilas-das-montanhas e do atum-azul, e onde observar esses animais com responsabilidade.",
+    "atualizado-em": "2026-12-12T12:00:00.000Z"
+   },
+   "fieldData": {
+    "titulo-seo": "Animais que voltam: baleia-sei, órix, tigres, gorilas | Radar WAS",
+    "descricao-seo": "A baleia-sei e o órix-da-arábia melhoraram na Lista Vermelha de dezembro de 2026. Os números, também de tigres e gorilas, e onde ver com cuidado.",
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "revisar-ate": "2027-01-24T12:00:00.000Z",
+    "resumo": "Em 2026, várias espécies ameaçadas mostraram que a conservação funciona quando dura décadas. Para quem viaja para ver bichos, é mais um motivo para viajar com responsabilidade."
+   }
+  },
+  {
+   "id": "6b09997209fedcf35e42de87",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "wildlife-comebacks-2026",
+   "lingua": "en",
+   "antes_esperado": {
+    "titulo-seo": "Wildlife comebacks in 2026: tigers, turtles, gorillas | WAS Radar",
+    "descricao-seo": "The numbers behind the return of tigers, green turtles, mountain gorillas and bluefin tuna, and where to watch them responsibly.",
+    "atualizado-em": "2026-12-12T12:00:00.000Z"
+   },
+   "fieldData": {
+    "titulo-seo": "Wildlife comebacks: sei whale, Arabian oryx, tigers | WAS Radar",
+    "descricao-seo": "The sei whale and Arabian oryx improved on the December 2026 Red List. The numbers, also for tigers and gorillas, and where to see them responsibly.",
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "revisar-ate": "2027-01-24T12:00:00.000Z",
+    "resumo": "In 2026, several threatened species showed that conservation works when it lasts for decades. For wildlife travellers, it is one more reason to travel responsibly."
+   }
+  },
+  {
+   "id": "6b09997209fedcf35e42de87",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "wildlife-comebacks-2026",
+   "lingua": "es",
+   "antes_esperado": {
+    "titulo-seo": "Animales que vuelven en 2026: tigres, tortugas | Radar WAS",
+    "descricao-seo": "Las cifras de la vuelta de los tigres, la tortuga verde, los gorilas de montaña y el atún rojo, y dónde observarlos con responsabilidad.",
+    "atualizado-em": "2026-12-12T12:00:00.000Z"
+   },
+   "fieldData": {
+    "titulo-seo": "Animales que vuelven: ballena sei, órix y tigres | Radar WAS",
+    "descricao-seo": "La ballena sei y el órix de Arabia mejoraron en la Lista Roja de diciembre de 2026. Las cifras, también de tigres y gorilas, y dónde verlos con cuidado.",
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "revisar-ate": "2027-01-24T12:00:00.000Z",
+    "resumo": "En 2026, varias especies amenazadas mostraron que la conservación funciona cuando dura décadas. Para quien viaja a ver fauna, es un motivo más para viajar con responsabilidad."
+   }
+  },
+  {
+   "id": "6b09997209fedcf35e42de87",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "wildlife-comebacks-2026",
+   "lingua": "fr",
+   "antes_esperado": {
+    "titulo-seo": "Animaux qui reviennent en 2026 : tigres, tortues | Radar WAS",
+    "descricao-seo": "Les chiffres du retour des tigres, de la tortue verte, des gorilles des montagnes et du thon rouge, et où observer ces animaux de manière responsable.",
+    "atualizado-em": "2026-12-12T12:00:00.000Z"
+   },
+   "fieldData": {
+    "titulo-seo": "Animaux qui reviennent : rorqual, oryx, tigres | Radar WAS",
+    "descricao-seo": "Le rorqual boréal et l’oryx d’Arabie sont moins menacés, selon la Liste rouge de décembre 2026. Les chiffres, aussi pour tigres et gorilles, et où les voir.",
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "revisar-ate": "2027-01-24T12:00:00.000Z",
+    "resumo": "En 2026, plusieurs espèces menacées ont montré que la conservation fonctionne quand elle dure des décennies. Pour ceux qui voyagent pour voir des animaux, c’est une raison de plus de voyager de façon responsable."
+   }
+  }
+ ]
+}
