@@ -5,7 +5,7 @@ Pedido dele (25/12/2026, 19h49): "Manter um tracking de tudo que eu decido e de 
 ## QUADRO DA RESERVA (copiar em todo prompt)
 | Em reserva: pode voltar | Rever |
 |---|---|
-| 5 histórias retidas e "Um Amigo na Fronteira" | até 30/12 |
+| 3 histórias: Um Amigo na Fronteira, Caiaque vs Lava, As Aparências Enganam | até 30/12 |
 | /world/itineraries (escondida) | sem data |
 | Ícone do Facebook no rodapé | quando a página nova existir |
 | 29 textos do blog antigo | janeiro (cobrar) |
@@ -36,22 +36,25 @@ Pedido dele (25/12/2026, 19h49): "Manter um tracking de tudo que eu decido e de 
 
 ## 1. EM RESERVA
 
-**R1. "Um Amigo na Fronteira" e as 5 histórias retidas de "Uma foto, uma história"** (25/12 19h37)
-- Decidiu: Tirar do ar até ficarem certas ("Sim para tudo"). As 5: Caiaque vs Lava, De Volta às Origens da Terra, Onça-pintada, As Aparências Enganam, Nos Trilhos da Vida.
+**R1. "Um Amigo na Fronteira", "Caiaque vs Lava" e "As Aparências Enganam", de "Uma foto, uma história"** (25/12 19h37)
+- Decidiu: Tirar do ar as histórias retidas até ficarem certas ("Sim para tudo"). FEITO em 25/12, 20h04, para as três que dependem dos autores.
+- As outras três (De Volta às Origens da Terra, Onça-pintada, Nos Trilhos da Vida) VOLTARAM ao ar no mesmo dia, com as trocas que ele aprovou.
 - Rever: até 30/12, a cada história pronta. Permanente? por enquanto.
-- Guardado e como voltar: A execução ainda não está registrada na fonte. Voltar: texto certo do autor ou trocas aplicadas, slug em PRONTAS (gerar_entrada.py) e versão nova da entrada. Ver ferramentas/uma-foto/DUVIDAS.md e SEGUNDA-LEITURA.md.
+- Falta: texto certo e data do ataque aos espanhóis (Arthur Simões); datas e versão do relato (Alexandre Socci).
+- Guardado e como voltar: itens no Webflow em rascunho, nada apagado. No domínio oficial o porteiro desvia (RETIDAS). Voltar: tirar o nome de RETIDAS e do EXCL da busca, gravar o texto certo, versão nova da entrada. Ver ferramentas/decisoes-2026-12-25/LEIA.md.
+- No espelho as três ainda abrem pelo endereço direto (o Webflow não deixa despublicar item citado pela página do autor).
 - Fonte: PEND (chat 79; itens 85, 87, 90).
 
 **R2. Página /world/itineraries** (25/12 19h37)
-- Decidiu: Esconder (ferramenta marcada como "teste", que em francês abre em português).
+- Decidiu: Esconder. FEITO em 25/12, 20h04: leva a Rotas e caminhos e saiu do menu.
 - Rever: sem data: não disse quando volta. Permanente? não disse.
-- Guardado e como voltar: Execução ainda não registrada. Fica no Webflow; voltar é reabrir a página, depois do francês pronto.
-- Fonte: PEND (chat 79; item 92).
+- Guardado e como voltar: a página continua no Webflow. ROTEIROS = null no porteiro, tirar do EXCL da busca e voltar o item no menu, depois do francês pronto.
+- Fonte: PEND (chat 79; item 92); ferramentas/decisoes-2026-12-25/LEIA.md.
 
 **R3. Ícone do Facebook no rodapé** (25/12 19h37)
-- Decidiu: Tirar o ícone que leva à página antiga, que a WAS não tem mais.
+- Decidiu: Tirar o ícone que leva à página antiga. FEITO em 25/12, 20h04.
 - Rever: quando a página nova existir. Permanente? até existir a página nova.
-- Guardado e como voltar: Execução ainda não registrada. A página nova, do zero, é o item 46: "quando ele quiser começar".
+- Guardado e como voltar: escrever o endereço novo em FACEBOOK, no porteiro, e tirar a última linha do menu 3.59 (versão nova). A página nova é o item 46.
 - Fonte: PEND (chat 79; itens 46 e 91).
 
 **R4. 29 textos do blog antigo (Conteúdo Geral), com a matéria antiga de Marrakech** (25/12 11h41)
@@ -203,7 +206,7 @@ Pedido dele (25/12/2026, 19h49): "Manter um tracking de tudo que eu decido e de 
 | Nº | Data | Decisão | Rever | Permanente? | Onde está | Fonte |
 |---|---|---|---|---|---|---|
 | E1 | 25/12 19h37 | **A FAZER: trocas em 3 histórias.** Aplicar as trocas prontas em De Volta às Origens da Terra, Onça-pintada e Nos Trilhos da Vida. | até 30/12 | não disse | ferramentas/uma-foto/ANTES-DEPOIS.md | PEND (chat 79; item 85) |
-| E2 | 25/12 19h37 | **Abertura no Google.** Na abertura, mostrar ao Google primeiro só os guias relidos por uma pessoa. Liberar os outros aos poucos fazia parte da pergunta (item 74). | 31/12 e depois, a cada guia relido | começo da abertura | FALTAM os nomes do Conselho (item 75) | PEND (chat 79) |
+| E2 | 25/12 19h37 | **Abertura no Google.** Na abertura, mostrar ao Google primeiro só os guias relidos por uma pessoa. Liberar os outros aos poucos fazia parte da pergunta (item 74). | 31/12 e depois, a cada guia relido | começo da abertura | Mecanismo pronto e DESLIGADO (GUIAS no porteiro: desligado, brando ou firme). Nenhum dos 503 guias consta no repositório como relido por uma pessoa: esperar os nomes do Conselho (item 75), a primeira lista e a escolha dele entre brando e firme | PEND (chat 79) |
 | E3 | 25/12 19h37 | **Mapa: ele confere depois, no computador.** Vai abrir depois; pediu para lembrar. | 26/12, 9h | provisório | lembrete já agendado | PEND (chat 79) |
 | E4 | 25/12 09h57 | **Mapa v100 aprovado por enquanto.** "Melhorou bem; mais tarde a gente retrabalha." | sem data | por enquanto | hoje já está na v103 | PEND |
 | E5 | 24/12 13h00 | **Camadas da abertura do mapa.** Por enquanto, não reduzir as camadas que aparecem na abertura. | sem data | por enquanto | círculos com números: aprovados | PEND |

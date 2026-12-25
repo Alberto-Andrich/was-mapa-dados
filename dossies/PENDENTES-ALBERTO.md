@@ -497,3 +497,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 19h15: gravados avisos de Uganda, Ruanda, Jordânia, Emirados e Mar Morto (8 guias) e mapa v103, esperando publicação. Passo a passo: dossies/conferencia-seguranca/AVISOS-4-PAISES-APLICAR.md.
 - 19h39 e 19h42: PUBLICADO 2 vezes: avisos de Uganda, Ruanda, Jordânia, Emirados e Mar Morto; mapa v103, mini-mapas v142, v86 e v5 (14 reportagens). Visto: Mar Morto (en, escuro, tablet). Reler: Uganda 30/12; Jordânia e Emirados 31/12.
 - Cloudflare: construção presa desde 19h21; envio novo às 19h42 para soltar. Só o alerta geral de Uganda (motivos.json) dependia dela.
+- 19h49: ORDEM dele: manter o rastro de todas as decisões e passar adiante. Registro único: dossies/DECISOES-ALBERTO.md (193). Ler primeiro em todo chat; decisão nova entra na hora.
+- 20h02 e 20h04: PUBLICADO 2 vezes: decisões de 19h37 (3 histórias fora, 3 de volta corrigidas, Facebook fora do rodapé, itineraries leva a Rotas e caminhos, menu 3.59). Visto: Uma foto, uma história (pt, escuro, tablet). NÃO visto: páginas de autor e o domínio oficial pelo link secreto.
+- PERGUNTA NOVA (até 30/12): Google na abertura, modo brando (recomendado) ou firme? Nenhum guia relido por pessoa consta no repositório; no firme, os 2.012 endereços de guias ficam fora do Google.
+- PERGUNTAS para confirmar (sem pressa): DECISOES-ALBERTO.md, seção 8.
