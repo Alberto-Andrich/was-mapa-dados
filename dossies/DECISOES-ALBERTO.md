@@ -324,11 +324,12 @@ A última coluna mostra o que a fonte diz sobre a duração.
 As feitas aparecem inteiras aqui. As outras apontam para o número da seção delas. Sem hora na fonte: no fim do dia.
 
 ### 25/12/2026
+- 20h17: Prioridades de 26/12: ligar o Google Search Console e fazer os consertos menores de SEO (imagem de compartilhamento e outros). POR ENQUANTO: vale para 26/12.
 - 19h49: Rastro de todas as decisões. VALE SEMPRE, V1.
 - 19h37: "Um Amigo na Fronteira" e as 5 histórias retidas de "Uma foto, uma história". EM RESERVA, R1.
 - 19h37: Página /world/itineraries. EM RESERVA, R2.
 - 19h37: Ícone do Facebook no rodapé. EM RESERVA, R3.
-- 19h37: A FAZER: trocas em 3 histórias. POR ENQUANTO, E1.
+- 19h37: Trocas em 3 histórias. FEITA em 25/12, 20h04 (E1).
 - 19h37: Abertura no Google. POR ENQUANTO, E2.
 - 19h37: Mapa: ele confere depois, no computador. POR ENQUANTO, E3.
 - 11h41: 29 textos do blog antigo (Conteúdo Geral), com a matéria antiga de Marrakech. EM RESERVA, R4.
