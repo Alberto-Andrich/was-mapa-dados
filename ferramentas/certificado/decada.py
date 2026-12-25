@@ -1,5 +1,5 @@
 # Certificado de Gratidão da Primeira Década (2016-2026), sem foto. 24/12/2026, pedido do Alberto 20h57.
-# uso: WAS_ASSINATURA=/caminho/assinatura.png python3 -B decada.py "Nome da pessoa" NNN "31 de dezembro de 2026" saida [pt|en]
+# uso: WAS_ASSINATURA=/caminho/assinatura.png python3 -B decada.py "Nome da pessoa" NNN "31 de dezembro de 2026" saida [pt|en|es]
 # A4 deitado, 300 dpi. Número WAS-10-NNN. O 13 nunca é usado. A assinatura NUNCA entra no repositório, que é público.
 import sys, os, math
 from PIL import Image, ImageDraw, ImageFont
@@ -15,7 +15,11 @@ T = {'pt': dict(tit='Certificado de Gratidão', sub='PRIMEIRA DÉCADA', ab='A Wo
      'en': dict(tit='Certificate of Gratitude', sub='OUR FIRST DECADE', ab='The World Adventure Society offers its heartfelt thanks to',
         p1='who helped build our story. At some point in these first ten years, you gave us your time, your talent, your help or your trust. Gestures like yours turned a dream into a path.',
         p2='No expedition is ever made alone. Thank you for walking with us: this decade is yours too.',
-        cargo='Founder, World Adventure Society', n='No.', pe='WORLD ADVENTURE SOCIETY · FOUNDED IN 2016')}[lg]
+        cargo='Founder, World Adventure Society', n='No.', pe='WORLD ADVENTURE SOCIETY · FOUNDED IN 2016'),
+     'es': dict(tit='Certificado de Gratitud', sub='PRIMERA DÉCADA', ab='La World Adventure Society agradece, de corazón, a',
+        p1='quien formó parte de la construcción de nuestra historia. En algún momento de estos diez primeros años, nos ofreciste tu tiempo, tu talento, tu ayuda o tu confianza. Con gestos así, un sueño se hizo camino.',
+        p2='Ninguna expedición se hace a solas. Gracias por caminar con nosotros: esta década también es tuya.',
+        cargo='Fundador, World Adventure Society', n='N.º', pe='WORLD ADVENTURE SOCIETY · FUNDADA EN 2016')}[lg]
 W, H = 3508, 2480; FUNDO = (10, 17, 34); RED = (170, 12, 12); VM = (224, 48, 48); BR = (255, 255, 255); TX = (226, 230, 235); CL = (168, 176, 186)
 MONT = '/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf'
 def ft(t, w): f = ImageFont.truetype(MONT, t); f.set_variation_by_axes([w]); return f
