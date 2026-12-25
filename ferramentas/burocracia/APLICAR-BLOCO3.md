@@ -1,6 +1,6 @@
 # "Antes de embarcar": passar de 213 para 222 (bloco 3)
 
-Preparado em 25/12/2026. Nada foi publicado, gravado no Webflow nem enviado ao GitHub. **Falta a segunda leitura, por quem não escreveu.**
+Preparado em 25/12/2026. Nada foi publicado, gravado no Webflow nem enviado ao GitHub. **Segunda leitura feita em 25/12/2026: os 9 aprovados, 8 com correção (ver `SEGUNDA-LEITURA-BLOCO3.md`, que vale onde diferir deste texto).**
 
 **Entram 9:** Santa Helena (com Ascensão e Tristão da Cunha), Geórgia do Sul e Sandwich do Sul, Svalbard e Jan Mayen, Pitcairn, Montserrat, Åland, Jersey, Guernsey, Ilha de Man.
 **Fica de fora: Anguila.** O site do governo não deixa robô ler o PDF com a lista de vistos (e uma decisão de 2024 mandou mudar essa lista). Sem ela, quase todo passaporte, o brasileiro também, ficaria "não confirmado". Para incluir: alguém abre a lista em gov.ai no navegador e manda o arquivo.
@@ -17,7 +17,7 @@ Primeiro envio:
 Segundo envio: `ferramentas/burocracia/bloco3.py`, a segunda leitura e este arquivo. Mexer nessa pasta dispara a rotina `burocracia.yml`, que só reescreve `dados.json` e `paises.geojson`.
 
 ## 2. Ordem
-1. Segunda leitura. Correção antes de publicar: ver item 6.
+1. Segunda leitura: feita. Correção antes de publicar: ver item 6.
 2. Primeiro envio; abrir os 4 endereços no Worker.
 3. Reler o rodapé de cada página e trocar só o número da versão para `burocracia-1.0.27.js`: `/travel-requirements` (6b2740e198044dd0f43c036a) e as 8 fichas (Nepal, Tanzânia, Argentina, Islândia, Quênia, Austrália, Indonésia, Canadá). Peru e Chile: não mexer. A página principal já basta para os territórios (`?pais=sh`, gs, sj, pn, ms, ax, je, gg, im). Guardar antes e depois em `backup-webflow/`.
 4. Publicar só o espelho e conferir: "222 países e territórios"; `?pais=gs` (munição), `?pais=sj` (mapa abre no Ártico), `?pais=sh` ("Permissão na chegada"); claro e escuro.
@@ -67,7 +67,7 @@ Abertas em 25/12/2026 por WebFetch, que resume a página e às vezes entrega có
 | As três ilhas | [ETA](https://www.gov.uk/eta) (25/12), [lista de vistos do Reino Unido](https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list) (24/12) | | 20 libras; 115 nomes, iguais à nossa ficha (Taiwan tem exceção) |
 | Carnê ATA | [Reino Unido](https://www.gov.uk/guidance/countries-that-accept-ata-carnets) | 24/12 | nenhum dos 9 aparece com nome próprio |
 
-## 8. Dúvidas (começar a segunda leitura por aqui)
+## 8. Dúvidas de antes da segunda leitura (as que sobraram estão em `SEGUNDA-LEITURA-BLOCO3.md`)
 1. **Santa Helena, febre amarela.** O governo britânico tirou a exigência em 30/01/2026 (visto só no histórico da busca) e o TravelHealthPro não pede certificado; a Noruega ainda pede, em página de 30/01/2024. O campo ficou "confirme" e a abertura manda levar na dúvida.
 2. **Geórgia do Sul.** O Reino Unido ainda diz 30 dias; o governo das ilhas diz 40: usei este. O preço deve subir em 01/07/2027 (275 libras, segundo a MercoPress): reler antes.
 3. **Montserrat.** A lista é a da lei em 01/01/2025; não achei mudança depois, mas não abri todos os decretos, e a página de países do site do e-visa não abriu. Prazo de estadia: só o britânico (180 dias) tem fonte. Croácia fica fora da lista de dispensados.
@@ -81,13 +81,15 @@ Abertas em 25/12/2026 por WebFetch, que resume a página e às vezes entrega có
 ## 9. Campos "confirme no consulado"
 | Território | Campos |
 |---|---|
-| Santa Helena | vacina, formulários, multa; 2 passaportes |
+| Santa Helena | vacina, formulários, multa |
 | Geórgia do Sul | vacina, volta, dinheiro, formulários, multa |
 | Svalbard | vacina, volta, formulários, multa |
 | Pitcairn | multa |
 | Montserrat | seguro, multa |
 | Åland | nenhum |
-| Jersey, Guernsey, Man | vacina, seguro, volta, dinheiro, formulários, multa |
+| Guernsey | vacina, seguro, volta, dinheiro, formulários, multa |
+| Jersey | os mesmos, menos dinheiro |
+| Ilha de Man | os mesmos, menos dinheiro e volta |
 
 ## 10. Testes
 Playwright local: 9 fichas, 4 línguas, 390 e 1440, claro e escuro (144 aberturas), mais listas e passaportes de amostra (França, Croácia, Sérvia, Taiwan, Índia). Contraste mínimo 4,5 e nenhuma rolagem para o lado em todas. 222 cards e 222 mini mapas; mini mapas novos olhados nos dois temas. Svalbard foi refeito depois das correções (16 aberturas). Sem o arquivo de territórios, a página abre com 199. As 14 fichas de antes são idênticas às de `territorios-2.json`.
