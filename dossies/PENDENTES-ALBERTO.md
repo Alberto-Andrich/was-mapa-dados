@@ -34,6 +34,12 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 76 | Média | 24/12 07h45 | Página "Como fazemos": como a WAS pesquisa, usa IA, confere e corrige. Ajuda o leitor e o Google a confiar | Sim ou não |
 | 77 | Média | 24/12 07h45 | 158 fichas de /staff sem descrição: tirar da busca do Google (continuam no site) | Sim ou não |
 | 78 | Média | 24/12 07h45 | Perguntar ao suporte do Webflow se as línguas contam no limite de 20.000 itens do CMS (o texto da pergunta, em inglês, o Claude prepara) | Mandar a pergunta |
+| 79 | **COBRAR** (hoje à tarde ou 26/12) | 25/12 09h57 | Fotos de Marrakech para a galeria vazia. Ele: "mando sim, mas não posso agora; pode me cobrar hoje mais à tarde ou amanhã" | Mandar as fotos |
+| 80 | Média | 25/12 09h57 | **A FAZER: texto dos 13 programas da WAS**, escondidos em "O que fazemos" por ordem dele até terem descrição: Ambassadors Program, Mais Verde Que Nunca, WASbases, WAScamp, WAScampus, WASconservation, WASculture, WASchampions, WASbrothers, WASlives, WAS Official Expeditions, WASrescue, WASscience | Uma ou duas frases de cada um, quando puder |
+| 81 | Média | 25/12 09h57 | **Reportagem Huni Kuin fora do ar por ordem dele**: precisa ser mais bem trabalhada. A galeria (26 quadros) também espera. Sobre o direito das imagens: "acho que temos" (confirmar antes de voltar) | Dizer o que quer melhorar; confirmar o direito das imagens |
+| 82 | **Alta** | 25/12 09h57 | 29 textos antigos de "Conteúdo Geral": ele perguntou o que são; explicado em 25/12 | Publicar a entrada com todos, só com os escolhidos, ou deixar como está |
+| 83 | **Alta** | 25/12 09h57 | Migrações humanas: proposta mostrada na tela em 25/12 (15 temas; dossiês em ESTUDO-MIGRACOES) | Dizer quais aprova |
+| 84 | Média | 25/12 09h57 | Ano de nascimento de Beto Pandiani: ele já perguntou, sem resposta (época de festas) | Avisar quando souber |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 
@@ -417,3 +423,4 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 09h20 e 09h22: PUBLICADO 2 vezes: rostos 1.0.0 no site todo (1 linha no rodapé do site). Conferido no site, tema escuro, tablet largo: Colombo nas miniaturas do Neste dia; Kintup, Chuma e Zacuto nos Heróis. Correção: eram 273 fotos no Neste dia, não 278.
 - PRÓXIMA PUBLICAÇÃO: herois-1.0.4.js (três heróis com anos de atividade no lugar de nascimento e morte). Conferir a busca no tema claro (texto digitado branco no bege, visto só no teste local).
 - O assistente dos 2 destinos novos espera o Alberto aprovar um pedido de abrir página (WebFetch).
+- 09h57 (respostas dele): mapa v100 aprovado por enquanto ("melhorou bem; mais tarde a gente retrabalha"). 13 programas: ESCONDER (feito no Webflow às 10h, visibilidade desligada, nada apagado; espera publicação; desfazer: ligar a visibilidade das 13 caixas em 64deae254b5dc28b318042a2). Huni Kuin: tirar do ar. "Uma foto, uma história": PUBLICAR depois de revisar o português e as traduções.
