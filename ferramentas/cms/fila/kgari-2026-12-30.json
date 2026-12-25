@@ -1,0 +1,74 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "SO A PARTIR DE 30/12/2026: ate 29/12 o alerta de mares ainda vale",
+ "itens": [
+  {
+   "id": "6b2e799a785f15d7cd555d56",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "kgari",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "O Natal traz lotação e, em 2026, marés muito altas entre 23 e 29 de dezembro.",
+     "depois": "O Natal traz lotação. No verão há marés muito altas, que tomam a praia: a mais alta prevista para o verão de 2027 em Waddy Point é a de 23 de janeiro. Confira a tábua de marés e os alertas do parque antes de dirigir."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://parks.qld.gov.au/park-alerts\" ",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.msq.qld.gov.au/Tides/King-tides\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Segurança Marítima de Queensland: marés mais altas de 2027, consultado em 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://parks.qld.gov.au/park-alerts\" "
+    }
+   ]
+  },
+  {
+   "id": "6b2e799a785f15d7cd555d56",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "kgari",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Christmas means crowds and, in 2026, very high tides from 23 to 29 December.",
+     "depois": "Christmas means crowds. Summer also brings very high tides that cover the beach: the highest forecast for summer 2027 at Waddy Point is on 23 January. Check the tide times and the park alerts before you drive."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://parks.qld.gov.au/park-alerts\" ",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.msq.qld.gov.au/Tides/King-tides\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Maritime Safety Queensland: highest tides of 2027, checked on 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://parks.qld.gov.au/park-alerts\" "
+    }
+   ]
+  },
+  {
+   "id": "6b2e799a785f15d7cd555d56",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "kgari",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "La Navidad trae multitudes y, en 2026, mareas muy altas del 23 al 29 de diciembre.",
+     "depois": "La Navidad trae multitudes. En verano hay mareas muy altas que cubren la playa: la más alta prevista para el verano de 2027 en Waddy Point es la del 23 de enero. Consulta la tabla de mareas y las alertas del parque antes de conducir."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://parks.qld.gov.au/park-alerts\" ",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.msq.qld.gov.au/Tides/King-tides\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Seguridad Marítima de Queensland: mareas más altas de 2027, consultado el 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://parks.qld.gov.au/park-alerts\" "
+    }
+   ]
+  },
+  {
+   "id": "6b2e799a785f15d7cd555d56",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "kgari",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Noël attire la foule et, en 2026, de très grandes marées du 23 au 29 décembre.",
+     "depois": "Noël attire la foule. L’été apporte aussi de très grandes marées qui recouvrent la plage : la plus haute prévue pour l’été 2027 à Waddy Point est celle du 23 janvier. Consultez les horaires des marées et les alertes du parc avant de rouler."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://parks.qld.gov.au/park-alerts\" ",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.msq.qld.gov.au/Tides/King-tides\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Sécurité maritime du Queensland : plus hautes marées de 2027, consulté le 25/12/2026</a></p><p class=\"dw-small\"><a href=\"https://parks.qld.gov.au/park-alerts\" "
+    }
+   ]
+  }
+ ]
+}

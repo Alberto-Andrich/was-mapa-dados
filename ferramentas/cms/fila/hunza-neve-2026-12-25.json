@@ -1,0 +1,89 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "itens": [
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "hunza-valley",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Muitas pousadas fecham de novembro a março.",
+     "depois": "A neve e os deslizamentos também fecham a estrada dentro de Hunza. Em dezembro de 2026, segundo a imprensa do Paquistão, um deslizamento bloqueou a Karakoram Highway em Hassanabad, e a neve prejudicou a passagem por estrada no alto Hunza. O serviço de meteorologia do Paquistão (PMD) avisou de neve até 27 de dezembro, com risco de deslizamento e avalanche na região, e pediu para evitar viagens desnecessárias. Veja a previsão, não pegue a estrada com aviso de neve e confirme com as autoridades locais e a agência antes de sair. Muitas pousadas fecham de novembro a março."
+    },
+    {
+     "antes": "conferidas em 23 de dezembro de 2026.",
+     "depois": "conferidas em 23 de dezembro de 2026; neve e estradas em Hunza, em 25 de dezembro."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.dawn.com/news/2052697/",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.dawn.com/news/2053228/rain-snowfall-predicted-in-countrys-upper-parts-from-dec-25-to-27\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Dawn: aviso de neve, deslizamento e avalanche do PMD (23/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.dawn.com/news/2050484/landslides-block-karakoram-highway-amid-rain-snow\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Dawn: Karakoram Highway fechada em Hassanabad (11/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.nation.com.pk/22-Dec-2026/heavy-snowfall-disrupts-life-gb-severe-cold-grips-upper-parts\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Nation: neve no alto Hunza e em Gojal (22/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.dawn.com/news/2052697/"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "hunza-valley",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Many guesthouses close from November to March.",
+     "depois": "Snow and landslides also close the road inside Hunza. In December 2026, according to the Pakistani press, a landslide blocked the Karakoram Highway at Hassanabad, and snow disrupted road access in upper Hunza. Pakistan’s weather service (PMD) warned of snow until 27 December, with a risk of landslides and avalanches in the region, and asked people to avoid unnecessary travel. Check the forecast, stay off the road when there is a snow warning, and check with local authorities and your agency before you set out. Many guesthouses close from November to March."
+    },
+    {
+     "antes": "Practical information checked on 23 December 2026.",
+     "depois": "Practical information checked on 23 December 2026; snow and roads in Hunza, on 25 December."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.dawn.com/news/2052697/",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.dawn.com/news/2053228/rain-snowfall-predicted-in-countrys-upper-parts-from-dec-25-to-27\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Dawn: PMD warning of snow, landslides and avalanches (23/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.dawn.com/news/2050484/landslides-block-karakoram-highway-amid-rain-snow\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Dawn: Karakoram Highway closed at Hassanabad (11/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.nation.com.pk/22-Dec-2026/heavy-snowfall-disrupts-life-gb-severe-cold-grips-upper-parts\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Nation: snow in upper Hunza and Gojal (22/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.dawn.com/news/2052697/"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "hunza-valley",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Muchas posadas cierran de noviembre a marzo.",
+     "depois": "La nieve y los desprendimientos también cierran la carretera dentro de Hunza. En diciembre de 2026, según la prensa de Pakistán, un desprendimiento bloqueó la Karakoram Highway en Hassanabad, y la nieve dificultó el paso por carretera en el alto Hunza. El servicio meteorológico de Pakistán (PMD) avisó de nieve hasta el 27 de diciembre, con riesgo de desprendimientos y aludes en la región, y pidió evitar viajes innecesarios. Mira el pronóstico, no salgas a la carretera con aviso de nieve y confirma con las autoridades locales y la agencia antes de salir. Muchas posadas cierran de noviembre a marzo."
+    },
+    {
+     "antes": "verificada el 23 de diciembre de 2026.",
+     "depois": "verificada el 23 de diciembre de 2026; nieve y carreteras en Hunza, el 25 de diciembre."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.dawn.com/news/2052697/",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.dawn.com/news/2053228/rain-snowfall-predicted-in-countrys-upper-parts-from-dec-25-to-27\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Dawn: aviso de nieve, desprendimientos y aludes del PMD (23/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.dawn.com/news/2050484/landslides-block-karakoram-highway-amid-rain-snow\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Dawn: Karakoram Highway cerrada en Hassanabad (11/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.nation.com.pk/22-Dec-2026/heavy-snowfall-disrupts-life-gb-severe-cold-grips-upper-parts\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Nation: nieve en el alto Hunza y en Gojal (22/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.dawn.com/news/2052697/"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe923",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "hunza-valley",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Beaucoup d’auberges ferment de novembre à mars.",
+     "depois": "La neige et les glissements de terrain coupent aussi la route à l’intérieur du Hunza. En décembre 2026, selon la presse pakistanaise, un glissement a bloqué la Karakoram Highway à Hassanabad, et la neige a perturbé la circulation routière dans le haut Hunza. Le service météo du Pakistan (PMD) a annoncé de la neige jusqu’au 27 décembre, avec un risque de glissement et d’avalanche dans la région, et a demandé d’éviter les déplacements inutiles. Consultez les prévisions, ne prenez pas la route en cas d’alerte à la neige et vérifiez auprès des autorités locales et de l’agence avant de partir. Beaucoup d’auberges ferment de novembre à mars."
+    },
+    {
+     "antes": "vérifiées le 23 décembre 2026.",
+     "depois": "vérifiées le 23 décembre 2026 ; neige et routes dans le Hunza, le 25 décembre."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.dawn.com/news/2052697/",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.dawn.com/news/2053228/rain-snowfall-predicted-in-countrys-upper-parts-from-dec-25-to-27\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Dawn : alerte du PMD à la neige, aux glissements et aux avalanches (23/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.dawn.com/news/2050484/landslides-block-karakoram-highway-amid-rain-snow\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Dawn : Karakoram Highway coupée à Hassanabad (11/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.nation.com.pk/22-Dec-2026/heavy-snowfall-disrupts-life-gb-severe-cold-grips-upper-parts\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Nation : neige dans le haut Hunza et le Gojal (22/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.dawn.com/news/2052697/"
+    }
+   ]
+  }
+ ]
+}

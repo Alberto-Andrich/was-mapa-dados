@@ -1,0 +1,62 @@
+{
+ "colecao": "6b0980a99af63138cccd2430",
+ "aviso": "LER O CMS ANTES: antes_esperado vem das copias do repositorio, nao do CMS de hoje. Se o valor atual for outro, parar e olhar. Rodar so depois da fila do corpo. atualizado-em foi deduzido de v1/radar/radar-dados.json; o valor atual de revisar-ate nao existe no repositorio (null = nao sei).",
+ "itens": [
+  {
+   "id": "6b0996b41c4f03c3af7d3215",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "himalaya-trekking-disasters-2026",
+   "lingua": "pt",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-05T12:00:00.000Z",
+    "revisar-ate": null
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "revisar-ate": "2027-01-02T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b0996b41c4f03c3af7d3215",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "himalaya-trekking-disasters-2026",
+   "lingua": "en",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-05T12:00:00.000Z",
+    "revisar-ate": null
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "revisar-ate": "2027-01-02T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b0996b41c4f03c3af7d3215",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "himalaya-trekking-disasters-2026",
+   "lingua": "es",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-05T12:00:00.000Z",
+    "revisar-ate": null
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "revisar-ate": "2027-01-02T12:00:00.000Z"
+   }
+  },
+  {
+   "id": "6b0996b41c4f03c3af7d3215",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "himalaya-trekking-disasters-2026",
+   "lingua": "fr",
+   "antes_esperado": {
+    "atualizado-em": "2026-12-05T12:00:00.000Z",
+    "revisar-ate": null
+   },
+   "fieldData": {
+    "atualizado-em": "2026-12-25T12:00:00.000Z",
+    "revisar-ate": "2027-01-02T12:00:00.000Z"
+   }
+  }
+ ]
+}
