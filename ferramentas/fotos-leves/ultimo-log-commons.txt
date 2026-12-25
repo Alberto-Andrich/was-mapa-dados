@@ -1,12 +1,31 @@
-lista: 624; faltam: 0
-novas: 0 prontas: 624 erros: 0
+lista: 648; faltam: 24
+ok 1500_map_by_Juan_de_la_Cosa-North_up-d110b78f (960, 529)
+ok 62_Meter_hoch_ist_die_Stufenpyramide_in_Sakkara__05-97ae4d1f (960, 582)
+ok Auguste_Mariette_photography-129226bc (960, 1383)
+ok By_ovedc_-_Serapeum_of_Saqqara_-_04-68a4a6ec (960, 540)
+ok Charyn_Canyon__Kazakhstan_02-aaa16d66 (960, 576)
+ok Cuevas_del_Drach__35534457390_-a23da136 (960, 790)
+ok Everest_North_Face_toward_Base_Camp_Tibet_Luca_Galuzzi_2006-54139977 (960, 640)
+ok Fez_Medina__Morocco__6343784162_-4f05fd2b (960, 640)
+ok Kangchenjunga-from-Gangtok-af6a442b (960, 720)
+ok La_Belgica_1898-d1503074 (960, 843)
+ok L_neas_de_Nazca__Nazca__Per___2015-07-29__DD_52-c5bda120 (960, 583)
+ok Maina_Island__Aitutaki_Lagoon__Cook_Islands-d23c3ea2 (960, 720)
+ok Nevado_Piramide_de_Garcilaso_desde_la_laguna_Par_n-162e7c0f (960, 720)
+ok North_Pole__Arctic_Ocean__sea_ice_04-7c3ab8db (960, 634)
+ok Ourini_Arch_at_sunset__Ennedi__Chad__40598172781_-25a29ecf (960, 640)
+ok Over_borneo-4f8bf0fc (960, 640)
+ok Pyramids_of_Giza_and_boat_pit-71639b62 (960, 640)
+ok Registan_01-73379c59 (960, 428)
+ok Relatio__Odorico_da_Pordenone-5fc7c4b9 (960, 720)
+ok Riding_at_Song_Kol_lake-894ee302 (960, 320)
+ok Rock_of_Gibraltar_South_View-2b54e66 (960, 638)
+ok Roque_Saint-Christophe-378821fc (960, 718)
+ok Sea_ice_terrain-f2a5a0b9 (960, 649)
+ok Wright_Brothers_in_1910-efcf5717 (565, 699)
+novas: 24 prontas: 648 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 1335 erros: 0
-lista: 406; faltam: 6
-ok Cuevas_del_Drach__35534457390_-a23da136 (1920, 1580)
+novas: 0 prontas: 1338 erros: 0
+lista: 406; faltam: 1
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-ok Kangchenjunga-from-Gangtok-af6a442b (1920, 1440)
-ok La_Belgica_1898-d1503074 (1920, 1687)
-ok Ourini_Arch_at_sunset__Ennedi__Chad__40598172781_-25a29ecf (1920, 1280)
-ok Piaynemo_Raja_Ampat-84eaa98f (1920, 1282)
-novas: 5 prontas: 1338 erros: 1
+novas: 0 prontas: 1338 erros: 1
