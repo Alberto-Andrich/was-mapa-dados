@@ -23,7 +23,7 @@ def reler(p):
     import zlib
     return zlib.crc32(p.encode()) % 56 == int(time.time() // 10800) % 56
 OUT = args[0] if args else 'indice.json'
-EXCL = re.compile(r'^/(checkout|order-confirmation|paypal-checkout|search|folha-de-fotos-uso-interno|membros|membership|planos-de-associacao|dados-lugares|product)(/|$)')
+EXCL = re.compile(r'^/(checkout|order-confirmation|paypal-checkout|search|folha-de-fotos-uso-interno|membros|membership|planos-de-associacao|dados-lugares|product|world/itineraries|historias/(um-amigo-na-fronteira|caiaque-vs-lava|escoltado-no-iemen))(/|$)')  # 25/12/2026: escondidas por decisão do Alberto (ferramentas/decisoes-2026-12-25/LEIA.md)
 
 ERRO = 'ERRO'  # falha de rede/limite (≠ página que não existe)
 def get(url, tries=6):
