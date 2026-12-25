@@ -81,6 +81,31 @@ export function completa(r, url, ensaio) {
   } catch (e) { return r; }
 }
 
+// 25/12/2026: páginas cujo título na tela não era H1. O próprio título visível vira H1 (mesmo texto, mesma língua, mesmas classes). Se a página já tiver um H1, nada muda. Guia: ferramentas/robos/H1-4-PAGINAS.md
+// /world/itineraries fica de fora: a página é desenhada inteira por script no navegador, não há título no código.
+const SEM_H1 = {
+  '/downloads/was-logo': { h1: 'h2.dlds-item-txt' },
+  '/world/explorers-and-adventurers': { h1: '.pg-avex-head-div .pg-avex-head-title' },
+  '/about/activity-history': { h1: '.pg-historico-header-div', partes: '.pg-historico-header-div .pg-historico-head-txt1, .pg-historico-header-div .pg-historico-head-txt2' }, // título em dois blocos; dentro de H1 eles viram span
+};
+const AUTOR_H1 = { h1: '.cpg-autores-autordiv .cpg-autores-galerias-title' }; // página de autor: o nome da pessoa
+// O H1 padrão do site é vermelho, 96 px e com margem. Esta regra o zera, ganha de "h1" e perde para qualquer classe, então valem as classes do título.
+const ESTILO_H1 = '<style>html h1:where([data-was-h1]){margin:0;font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit}html span:where([data-was-h1p]){display:block}</style>';
+export async function umH1(r, url) {
+  const p = url.pathname.replace(/^\/(?:en|es|fr)(?=\/)/, '').replace(/\/+$/, ''), alvo = SEM_H1[p] || (/^\/autores\/[^/]+$/.test(p) ? AUTOR_H1 : null);
+  if (!alvo || typeof HTMLRewriter === 'undefined' || r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return r;
+  try {
+    const t = (await r.clone().text()).replace(/<!--[\s\S]*?-->|<(script|style|template|noscript)\b[\s\S]*?<\/\1\s*>/gi, '');
+    if (/<h1[\s>]/i.test(t)) return r;
+    let feito = false;
+    const w = new HTMLRewriter()
+      .on('head', { element(e) { e.append(ESTILO_H1, { html: true }); } })
+      .on(alvo.h1, { element(e) { if (feito) return; feito = true; e.tagName = 'h1'; e.setAttribute('data-was-h1', ''); e.removeAttribute('role'); e.removeAttribute('aria-level'); } });
+    if (alvo.partes) w.on(alvo.partes, { element(e) { e.tagName = 'span'; e.setAttribute('data-was-h1p', ''); e.removeAttribute('role'); e.removeAttribute('aria-level'); e.after(' '); } });
+    return w.transform(r);
+  } catch (e) { return r; }
+}
+
 // 23/12/2026, pedido do Alberto: páginas de apoio, doação e associação fora do ar até a WAS regularizar os papéis. Desfazer: apagar APOIO e as 2 linhas que o usam.
 const APOIO = /^(\/(?:en|es|fr))?\/(?:membership|membros|members|miembros|membres|planos-de-associacao|contact\/members-area\/register-(?:member|benefit-company))(?:\/|$)/;
 const semApoio = p => { const m = p.match(APOIO); return m ? vai((m[1] || '') + '/about/meet-the-was', 302, { 'cache-control': 'no-store' }) : null; };
@@ -137,7 +162,7 @@ export async function porteiro(req, url, agora = Date.now(), ctx) {
     if (p === '/robots.txt') return texto(ROBOTS, 200, { 'cache-control': 'public, max-age=3600' });
     if (COPIA.test(req.headers.get('user-agent') || '')) return texto('403', 403, { 'cache-control': 'no-store' });
     if (p === '/sitemap.xml' && req.method === 'GET') return sitemap(req);
-    return semApoio(p) || semFora(p) || semGerais(p) || semVazia(p) || completa(await pagina(req, url, ctx), url, false);
+    return semApoio(p) || semFora(p) || semGerais(p) || semVazia(p) || completa(await umH1(await pagina(req, url, ctx), url), url, false);
   }
 
   if (p === '/porta/sair') return vai('/', 302, { 'set-cookie': 'was_porta=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax' });
@@ -149,7 +174,7 @@ export async function porteiro(req, url, agora = Date.now(), ctx) {
   const c = (req.headers.get('cookie') || '').match(/(?:^|;\s*)was_porta=([^;]+)/);
   if (c && await confere(c[1])) {
     const d = semApoio(p) || semFora(p) || semGerais(p) || semVazia(p); if (d) return d;
-    const r = completa(url.searchParams.has('ensaio-cache') ? await pagina(req, url, ctx) : await fetch(req), url, true), s = new Response(r.body, r);
+    const r = completa(await umH1(url.searchParams.has('ensaio-cache') ? await pagina(req, url, ctx) : await fetch(req), url), url, true), s = new Response(r.body, r);
     s.headers.set('x-robots-tag', 'noindex, nofollow');
     s.headers.set('cache-control', 'private, no-store');
     return s;
