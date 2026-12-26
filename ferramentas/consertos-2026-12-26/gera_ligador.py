@@ -18,7 +18,7 @@ var HM={
 'The Baths':function(b,a){return /^\s+of\s/.test(a)},
 'Killarney':function(b,a){return /^\s+fern/.test(a)},
 'Ilha Grande':function(b,a,p,e){return e=='/destinations/sao-luis-maranhao'||/Upaon/.test(p)},
-'Saba':function(b){return /(kingdom of|reino de|royaume de|queen of|rainha de|reina de|reine de)\s+$/i.test(b)}
+'Saba':function(b,a,p,e){return e=='/destinations/yemen'||/Marib/.test(p)||/(kingdom of|reino de|royaume de|queen of|rainha de|reina de|reine de)\s+$/i.test(b)}
 },VU=function(b,a,p){return /Haw[aá]|Hava|Santa Ana|El Salvador/.test(p)},L=(location.pathname.match(/^\/(en|es|fr)(?=\/|$)/)||[])[1]||'pt';
 ['Volcanoes National Park','Parque Nacional dos Vulcões','Parque Nacional de los Volcanes','Parque Nacional Volcanes','Parc national des Volcans'].forEach(function(n){HM[n]=VU});
 function hom(n,t,i,el,me){var h=Object.prototype.hasOwnProperty.call(HM,n)&&HM[n];if(!h)return false;var r=document.createRange();r.setStart(el,0);r.setEnd(t,i);var b=r.toString(),p=el.textContent;return h(b,p.slice(b.length+n.length),p,me)}
