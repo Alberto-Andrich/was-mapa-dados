@@ -637,3 +637,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 26/12, 13h54: 85 (prazos) e 86 (live e parceiro em janeiro): pediu explicação antes de decidir. PEND.
 - 26/12, 13h54: 87: acha que o jurídico lê a autorização até 30/12; pediu o texto na tela e ele mesmo manda. PEND.
 - 26/12, 14h04: **Autorização de uso de fotos e textos é por PRAZO INDETERMINADO**, não 5 anos: o conteúdo importante fica no site como registro histórico. Aplicado nos textos dos formulários, 4 línguas; falta o jurídico.
+- 26/12, 14h05: **REGRA PERMANENTE do crédito "/ WAS": PERGUNTAR SEMPRE ao Alberto antes de pôr "/ WAS" no nome de alguém.** Ele diz quem é da organização e quem é só convidado. Sem a resposta dele, o crédito sai só com o nome.
