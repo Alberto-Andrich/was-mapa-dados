@@ -1,5 +1,5 @@
 # Lote 11, aventureiros B: antes e depois (26/12/2026)
-Gerado por `monta.py`. **Nada foi gravado. Falta a segunda leitura.**
+Gerado por `monta.py`. **Nada foi gravado.** Segunda leitura feita: ver `SEGUNDA-LEITURA.md`.
 Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que não aparece aqui foi lido nas 4 línguas e ficou igual.
 
 ## al-andrich
@@ -43,7 +43,7 @@ Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que n
 |---|---|---|
 | pt | a lava do Kilauea encontrava o mar. A imagem | a lava do Kilauea encontrava o mar. Não repita: a lava que entra no mar solta vapor ácido e pode causar explosões. A imagem |
 | en | Kilauea’s lava met the sea. The image | Kilauea’s lava met the sea. Do not try this: lava entering the ocean gives off acidic steam and can cause explosions. The image |
-| es | la lava del Kilauea llegaba al mar. La imagen | la lava del Kilauea llegaba al mar. No lo repita: la lava que entra en el mar desprende vapor ácido y puede causar explosiones. La imagen |
+| es | la lava del Kilauea llegaba al mar. La imagen | la lava del Kilauea llegaba al mar. No lo repitas: la lava que entra en el mar desprende vapor ácido y puede causar explosiones. La imagen |
 | fr | la lave du Kīlauea rejoignait la mer. L’image | la lave du Kīlauea rejoignait la mer. À ne pas imiter : la lave qui entre dans la mer dégage une vapeur acide et peut provoquer des explosions. L’image |
 
 **4. O português diz "tubarões-martelo"; inglês e francês davam uma espécie que ele não citou**
@@ -138,12 +138,12 @@ Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que n
 | | Antes | Depois |
 |---|---|---|
 | pt | o Pacífico, o Atlântico e a Passagem Noroeste em catamarãs sem cabine. Rotas, mapas e linha do tempo. | o Pacífico e o Atlântico e navegou pela Passagem Noroeste em catamarãs sem cabine. Rotas e mapas. |
-| en | the Pacific, the Atlantic and the Northwest Passage in cabinless catamarans. Routes, maps and timeline. | the Pacific and the Atlantic and sailed through the Northwest Passage in cabinless catamarans. Routes and maps. |
+| en | the Pacific, the Atlantic and the Northwest Passage in cabinless catamarans. Routes, maps and timeline. | the Pacific and the Atlantic and sailed the Northwest Passage to Arctic Bay in cabinless catamarans. With maps. |
 | es | el Pacífico, el Atlántico y el Paso del Noroeste en catamaranes sin cabina. Rutas, mapas y cronología. | el Pacífico y el Atlántico y navegó por el Paso del Noroeste en catamaranes sin cabina. Rutas y mapas. |
 | fr | le Pacifique, l’Atlantique et le passage du Nord-Ouest en catamarans sans cabine. Routes, cartes et chronologie. | le Pacifique et l’Atlantique, et navigué dans le passage du Nord-Ouest en catamarans sans cabine. |
 
 - **pt, `descricao-seo`** (143 letras). Antes: Beto Pandiani cruzou o Drake até a Antártica, o Pacífico, o Atlântico e a Passagem Noroeste em catamarãs sem cabine. Rotas, mapas e linha do tempo. Depois: Beto Pandiani cruzou o Drake até a Antártica, o Pacífico e o Atlântico e navegou pela Passagem Noroeste em catamarãs sem cabine. Rotas e mapas.
-- **en, `descricao-seo`** (158 letras). Antes: Beto Pandiani crossed the Drake to Antarctica, the Pacific, the Atlantic and the Northwest Passage in cabinless catamarans. Routes, maps and timeline. Depois: Beto Pandiani crossed the Drake to Antarctica, the Pacific and the Atlantic and sailed through the Northwest Passage in cabinless catamarans. Routes and maps.
+- **en, `descricao-seo`** (158 letras). Antes: Beto Pandiani crossed the Drake to Antarctica, the Pacific, the Atlantic and the Northwest Passage in cabinless catamarans. Routes, maps and timeline. Depois: Beto Pandiani crossed the Drake to Antarctica, the Pacific and the Atlantic and sailed the Northwest Passage to Arctic Bay in cabinless catamarans. With maps.
 - **es, `descricao-seo`** (151 letras). Antes: Beto Pandiani cruzó el Drake hasta la Antártida, el Pacífico, el Atlántico y el Paso del Noroeste en catamaranes sin cabina. Rutas, mapas y cronología. Depois: Beto Pandiani cruzó el Drake hasta la Antártida, el Pacífico y el Atlántico y navegó por el Paso del Noroeste en catamaranes sin cabina. Rutas y mapas.
 - **fr, `descricao-seo`** (153 letras). Antes: Beto Pandiani a franchi le Drake jusqu’à l’Antarctique, le Pacifique, l’Atlantique et le passage du Nord-Ouest en catamarans sans cabine. Routes et cartes. Depois: Beto Pandiani a franchi le Drake jusqu’à l’Antarctique, le Pacifique et l’Atlantique, et navigué dans le passage du Nord-Ouest en catamarans sans cabine.
 
@@ -209,11 +209,14 @@ Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que n
 | es | tras unos 3.100 kilómetros por el Paso del Noroeste, sin barco de apoyo. | tras unos 3.100 kilómetros por el Paso del Noroeste, según la expedición, sin barco de apoyo. |
 | fr | après environ 3 100 kilomètres dans le passage du Nord-Ouest, sans bateau d’assistance. | après environ 3 100 kilomètres dans le passage du Nord-Ouest, selon l’expédition, sans bateau d’assistance. |
 
-**8. Inglês: "crossing of" dá a passagem por completa**
+**8. A viagem parou em Arctic Bay: "viagem", como no perfil do Beto (segunda leitura: antes só o inglês mudava)**
 
 | | Antes | Depois |
 |---|---|---|
+| pt | completo sobre a travessia de Igor e Beto pela Passagem Noroeste | completo sobre a viagem de Igor e Beto pela Passagem Noroeste |
 | en | about Igor and Beto’s crossing of the Northwest Passage | about Igor and Beto’s voyage through the Northwest Passage |
+| es | completo sobre la travesía de Igor y Beto por el Paso del Noroeste | completo sobre el viaje de Igor y Beto por el Paso del Noroeste |
+| fr | complet sur la traversée d’Igor et Beto par le passage du Nord-Ouest | complet sur le voyage d’Igor et Beto dans le passage du Nord-Ouest |
 
 **9. O endereço nos dados estruturados era o antigo, com "belly"; o certo desde 15/12 é igor-bely**
 
@@ -361,4 +364,8 @@ Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que n
 | es | Outsider.ie (2018). | Outsider.ie (2018); Joe.ie (junio de 2014); The Southern Star (julio de 2015); Pat Falvey (sobre el Ama Dablam en 1991). |
 | fr | Outsider.ie (2018). | Outsider.ie (2018) ; Joe.ie (juin 2014) ; The Southern Star (juillet 2015) ; Pat Falvey (sur l’Ama Dablam en 1991). |
 
+- **pt, `resumo`** (157 letras). Antes: Irlandês de Dingle, cruzou a pé a Patagônia e o Baikal congelado, atravessou a Groenlândia de trenó e voou a Irlanda inteira de paramotor. Depois: Irlandês de Dingle, cruzou a pé a Patagônia e o Baikal congelado, atravessou a Groenlândia com esquis e trenós de cães e voou a Irlanda inteira de paramotor.
+- **en, `resumo`** (150 letras). Antes: An Irishman from Dingle, he crossed Patagonia and frozen Baikal on foot, Greenland by dog sled and flew the length of Ireland by paramotor. Depois: An Irishman from Dingle, he crossed Patagonia and frozen Baikal on foot, Greenland on skis with dog sleds and flew the length of Ireland by paramotor.
+- **es, `resumo`** (155 letras). Antes: Irlandés de Dingle, cruzó a pie la Patagonia y el Baikal congelado, atravesó Groenlandia en trineo y voló Irlanda entera en paramotor. Depois: Irlandés de Dingle, cruzó a pie la Patagonia y el Baikal congelado, atravesó Groenlandia con esquís y trineos de perros y voló Irlanda entera en paramotor.
+- **fr, `resumo`** (170 letras). Antes: Irlandais de Dingle, il a traversé à pied la Patagonie et le Baïkal gelé, franchi le Groenland en traîneau et survolé toute l’Irlande en paramoteur. Depois: Irlandais de Dingle, il a traversé à pied la Patagonie et le Baïkal gelé, franchi le Groenland à ski avec des chiens de traîneau et survolé toute l’Irlande en paramoteur.
 
