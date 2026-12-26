@@ -565,3 +565,5 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - A VER: Ometepe (Nicarágua): os EUA citam risco sério de detenção indevida de americanos; a Segurança do guia não diz.
 - 26/12, ~11h10: SEXTA RODADA PUBLICADA (oficial 2x): avisos em 35 guias e Conhecendo a WAS. A barra horizontal das galerias sumiu a 1280, 1000 e 500.
 - A VER (defeitos leves): mapa do guia de Komodo em espanhol com legenda em português ("Ilha de Komodo", "Cidades e vilas"): ver se acontece em outros guias e línguas; alt das 3 fotos da Educação só diz "Leave No Trace"; avisos de console em alguns guias.
+- 26/12, ~11h43: GRAVADO, esperando publicação: apóstrofo que impedia o mapa de abrir em Santa Helena, Mayotte e Calçada dos Gigantes (12 itens-língua; só 1 letra em cada). Os primeiros testes falharam por formato da fila (nada foi gravado); pode ter ido 1 e-mail de erro ao Alberto.
+- 26/12, ~11h45: EM ANDAMENTO: nomes dos mapas dos guias nas 4 línguas (mini-mapa v87, segunda leitura; ver ferramentas/mapas-linguas-2026-12-26/), avisos lotes 3 e 4, autores (lote 7 do conteúdo antigo), passo a passo da Brevo, páginas escondidas pelo link secreto.
