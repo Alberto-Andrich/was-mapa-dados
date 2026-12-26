@@ -554,3 +554,6 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 26/12, ~09h37: QUARTA RODADA PUBLICADA (oficial 2x): "Uma foto, uma história" com ordem sorteada (entrada 1.1.0; a 1.1.1 tem Caiaque vs Lava, para depois do aceite, no lugar da 1.0.3) e 16 galerias corrigidas.
 - ACHADO: o quadro "Este conteúdo é redigido com inteligência artificial" aparece em páginas de relato humano (Uma foto, uma história; galerias). Falso ali. Conserto em preparo: ferramentas/consertos-2026-12-26-tarde2/.
 - PERGUNTAS 75 a 77 (histórico antigo): (75) Sete Cumes: tirar o pedido de contribuição de 2017 e contar no passado? (76) tirar o recorde "mais jovem indiano pela face norte" (há fonte de imprensa com alguém mais jovem em 2014)? (77) o filme das baleias-jubarte, prometido "até 2025", saiu?
+- 26/12, 09h40: PERGUNTA 78 (ALTA, até 30/12): esconder os pedidos de apoio ainda à vista em Conhecendo a WAS (abas Participe!, Com você e Empresas)? Só a aba Apoie! está escondida, e só pelo menu. Lista: ferramentas/conteudo-antigo-2026-12-26/institucional/APOIO-VISIVEL.md.
+- PERGUNTA 79 (ALTA, antes da Brevo): o aceite da newsletter autoriza "a WAS e seus parceiros" a mandar ofertas e promoções, nas 4 línguas. Deixar só a WAS?
+- Outras perguntas do conteúdo antigo, sem pressa: institucional/PERGUNTAS.md, 5 a 8 e 10 a 12.
