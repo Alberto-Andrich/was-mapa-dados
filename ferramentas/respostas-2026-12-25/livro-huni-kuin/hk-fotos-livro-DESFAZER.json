@@ -1,0 +1,102 @@
+{
+ "colecao": "64deae254b5dc28b318043cb",
+ "aviso": "Rodar gravar.py em modo teste, depois ferramentas/uma-foto/confere_trava.py <fila> <backup>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b0ac5f232114668dd43aee5",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "una-isi-kayawa",
+   "lingua": "fr",
+   "antes_sha256": {
+    "foto-1": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "foto-2": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "creditos-do-mosaico": "56258afbf862aa8c40d9c8353b2d1dea979e56cb22e5f460811b01aa3a1325dd"
+   },
+   "fieldData": {
+    "foto-1": {
+     "fileId": "6b08a28dec3036a9fca66e84",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b08a28dec3036a9fca66e84_6b089cbf05d74ddd05cb8f73_hk-t492.jpeg",
+     "alt": null
+    },
+    "foto-2": {
+     "fileId": "6b08a28aec3036a9fca66e5c",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b08a28aec3036a9fca66e5c_6b089cbfa324dea7099fd596_hk-t556.jpeg",
+     "alt": null
+    },
+    "creditos-do-mosaico": "Couverture : Dantes. Photos : Sobre as Asas, 2015 (Alberto Andrich et Max Fercondini)."
+   }
+  },
+  {
+   "id": "6b0ac5f232114668dd43aee5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "una-isi-kayawa",
+   "lingua": "es",
+   "antes_sha256": {
+    "foto-1": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "foto-2": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "creditos-do-mosaico": "6139c27f8c746fc9e918f079522f4f8b6a2ccb0903c8250f1393fc350164f106"
+   },
+   "fieldData": {
+    "foto-1": {
+     "fileId": "6b08a28dec3036a9fca66e84",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b08a28dec3036a9fca66e84_6b089cbf05d74ddd05cb8f73_hk-t492.jpeg",
+     "alt": null
+    },
+    "foto-2": {
+     "fileId": "6b08a28aec3036a9fca66e5c",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b08a28aec3036a9fca66e5c_6b089cbfa324dea7099fd596_hk-t556.jpeg",
+     "alt": null
+    },
+    "creditos-do-mosaico": "Portada: Dantes. Fotos: Sobre as Asas, 2015 (Alberto Andrich y Max Fercondini)."
+   }
+  },
+  {
+   "id": "6b0ac5f232114668dd43aee5",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "una-isi-kayawa",
+   "lingua": "pt",
+   "antes_sha256": {
+    "foto-1": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "foto-2": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "creditos-do-mosaico": "9e81bb21bdfb7a964e88b491a432833819cfeae637baeb26df7b85c891b7ca87"
+   },
+   "fieldData": {
+    "foto-1": {
+     "fileId": "6b08a28dec3036a9fca66e84",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b08a28dec3036a9fca66e84_6b089cbf05d74ddd05cb8f73_hk-t492.jpeg",
+     "alt": null
+    },
+    "foto-2": {
+     "fileId": "6b08a28aec3036a9fca66e5c",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b08a28aec3036a9fca66e5c_6b089cbfa324dea7099fd596_hk-t556.jpeg",
+     "alt": null
+    },
+    "creditos-do-mosaico": "Capa: Dantes. Fotos: Sobre as Asas, 2015 (Alberto Andrich e Max Fercondini)."
+   }
+  },
+  {
+   "id": "6b0ac5f232114668dd43aee5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "una-isi-kayawa",
+   "lingua": "en",
+   "antes_sha256": {
+    "foto-1": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "foto-2": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "creditos-do-mosaico": "358673781ea6f7740ea0ab29abc49436999e3cc3a1b7c4dfc1d4892680478d9f"
+   },
+   "fieldData": {
+    "foto-1": {
+     "fileId": "6b08a28dec3036a9fca66e84",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b08a28dec3036a9fca66e84_6b089cbf05d74ddd05cb8f73_hk-t492.jpeg",
+     "alt": null
+    },
+    "foto-2": {
+     "fileId": "6b08a28aec3036a9fca66e5c",
+     "url": "https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b08a28aec3036a9fca66e5c_6b089cbfa324dea7099fd596_hk-t556.jpeg",
+     "alt": null
+    },
+    "creditos-do-mosaico": "Cover: Dantes. Photos: Sobre as Asas, 2015 (Alberto Andrich and Max Fercondini)."
+   }
+  }
+ ]
+}

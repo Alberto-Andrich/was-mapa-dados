@@ -1,0 +1,70 @@
+{
+ "colecao": "64deae254b5dc28b318043cb",
+ "aviso": "Rodar gravar.py em modo teste, depois ferramentas/uma-foto/confere_trava.py <fila> <backup>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b0ac5f232114668dd43aee5",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "una-isi-kayawa",
+   "lingua": "fr",
+   "antes_sha256": {
+    "foto-1": "171589a8dd335755e1287a6e28d2ae050c60629b653398019eddb77dcefde753",
+    "foto-2": "85b300d95b3cfa5623308e8a7c0657350f1b04288c179e2086611a6061e633cb",
+    "creditos-do-mosaico": "d85c50d3aa3d20f4fe51da8aa4d546ac9c14dac57b14734fe6c4c1e41b2503e5"
+   },
+   "fieldData": {
+    "foto-1": null,
+    "foto-2": null,
+    "creditos-do-mosaico": "Couverture : Dantes."
+   }
+  },
+  {
+   "id": "6b0ac5f232114668dd43aee5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "una-isi-kayawa",
+   "lingua": "es",
+   "antes_sha256": {
+    "foto-1": "171589a8dd335755e1287a6e28d2ae050c60629b653398019eddb77dcefde753",
+    "foto-2": "85b300d95b3cfa5623308e8a7c0657350f1b04288c179e2086611a6061e633cb",
+    "creditos-do-mosaico": "ac5018d6af1828a03d92998853648bbd2e07ea34d6d2e002bd07d982e983a194"
+   },
+   "fieldData": {
+    "foto-1": null,
+    "foto-2": null,
+    "creditos-do-mosaico": "Portada: Dantes."
+   }
+  },
+  {
+   "id": "6b0ac5f232114668dd43aee5",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "una-isi-kayawa",
+   "lingua": "pt",
+   "antes_sha256": {
+    "foto-1": "171589a8dd335755e1287a6e28d2ae050c60629b653398019eddb77dcefde753",
+    "foto-2": "85b300d95b3cfa5623308e8a7c0657350f1b04288c179e2086611a6061e633cb",
+    "creditos-do-mosaico": "719f934f6cedd3fe9eff24b7bdb2bfa9c45103a5cd72da64794c10c098115a18"
+   },
+   "fieldData": {
+    "foto-1": null,
+    "foto-2": null,
+    "creditos-do-mosaico": "Capa: Dantes."
+   }
+  },
+  {
+   "id": "6b0ac5f232114668dd43aee5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "una-isi-kayawa",
+   "lingua": "en",
+   "antes_sha256": {
+    "foto-1": "171589a8dd335755e1287a6e28d2ae050c60629b653398019eddb77dcefde753",
+    "foto-2": "85b300d95b3cfa5623308e8a7c0657350f1b04288c179e2086611a6061e633cb",
+    "creditos-do-mosaico": "c720f46deecc04acd7861876321ba43e7789a0d54750efb9cceda0d2423dd67c"
+   },
+   "fieldData": {
+    "foto-1": null,
+    "foto-2": null,
+    "creditos-do-mosaico": "Cover: Dantes."
+   }
+  }
+ ]
+}

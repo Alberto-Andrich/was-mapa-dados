@@ -1,0 +1,785 @@
+{
+ "fonte": {
+  "huascaran-cordillera-blanca": [
+   "backup-webflow/fotos-guias/gravar-lote-03-2026-12-25-191041.json.gz"
+  ],
+  "mount-fuji": [
+   "backup-webflow/fotos-guias/gravar-lote-01-2026-12-25-005315.json.gz",
+   "ferramentas/cms/fila/avisos-abertura-2-dia26.json (1 trocas)"
+  ],
+  "manaslu": [
+   "backup-webflow/cms-gravar/nepal-guias-2026-12-26-0004.json.gz",
+   "ferramentas/cms/fila/nepal-guias-2026-12-26.json (5 trocas)"
+  ],
+  "tubbataha-reefs-natural-park": [
+   "ferramentas/cms/fila/e121-filipinas.json"
+  ],
+  "grand-canyon-national-park": [
+   "ferramentas/cms/fila/seg-leitura2c-2.json"
+  ],
+  "toubkal-national-park": [
+   "ferramentas/cms/fila/seg-leitura2c-1.json"
+  ],
+  "sac-actun": [
+   "ferramentas/cms/fila/seg-leitura2b-3.json"
+  ],
+  "yosemite-national-park": [
+   "ferramentas/cms/fila/seg-leitura2c-2.json"
+  ],
+  "moremi-game-reserve": [
+   "ferramentas/cms/fila/seg-leitura2c-5.json"
+  ],
+  "mount-everest": [
+   "backup-webflow/cms-gravar/exploradores-lote2-lugares-1751.json.gz"
+  ],
+  "annapurna-i": [
+   "backup-webflow/cms-gravar/exploradores-lote2-lugares-1751.json.gz"
+  ],
+  "sagarmatha-national-park": [
+   "backup-webflow/cms-gravar/exploradores-lote2-lugares-1751.json.gz",
+   "ferramentas/cms/fila/nepal-guias-2026-12-26.json (3 trocas)"
+  ],
+  "vatnajokull-national-park": [
+   "ferramentas/cms/fila/seg-leitura2c-1.json"
+  ],
+  "akamas-peninsula": [
+   "ferramentas/cms/fila/e113-chipre.json"
+  ],
+  "carlsbad-caverns": [
+   "ferramentas/cms/fila/seg-leitura2d-3.json"
+  ],
+  "cinque-terre": [
+   "backup-webflow/fotos-guias/gravar-lote-01-2026-12-25-005315.json.gz"
+  ],
+  "cliffs-of-moher": [
+   "backup-webflow/fotos-guias/gravar-lote-02-2026-12-25-171744.json.gz"
+  ],
+  "el-yunque": [
+   "ferramentas/cms/fila/seg-leitura2d-2.json"
+  ],
+  "jasper-national-park": [
+   "backup-webflow/fotos-guias/gravar-lote-03-2026-12-25-191041.json.gz"
+  ],
+  "kgari": [
+   "ferramentas/cms/fila/destinos-2026-12-25-kgari-1.json"
+  ],
+  "krakatoa": [
+   "ferramentas/cms/fila/seg-ajustes-3.json"
+  ],
+  "kumano-kodo": [
+   "backup-webflow/cms-gravar/avisos-abertura-2-dia26-1330.json.gz",
+   "ferramentas/cms/fila/avisos-abertura-2-dia26.json (1 trocas)"
+  ],
+  "le-morne-brabant": [
+   "ferramentas/cms/fila/seg-leitura2d-1.json"
+  ],
+  "mesa-verde-national-park": [
+   "backup-webflow/fotos-guias/gravar-lote-03-2026-12-25-191041.json.gz"
+  ],
+  "mount-bromo": [
+   "backup-webflow/cms-gravar/avisos-abertura-1-2303.json.gz",
+   "ferramentas/cms/fila/avisos-abertura-1.json (1 trocas)"
+  ],
+  "mount-rinjani": [
+   "ferramentas/cms/fila/seg-ajustes-3.json"
+  ],
+  "olympic-national-park": [
+   "backup-webflow/fotos-guias/gravar-lote-03-2026-12-25-191041.json.gz"
+  ],
+  "raja-ampat": [
+   "backup-webflow/cms-gravar/seg-ajustes-3-1346.json.gz"
+  ],
+  "santorini-volcano": [
+   "ferramentas/cms/fila/seg-leitura2c-5.json"
+  ],
+  "kilimanjaro-national-park": [
+   "ferramentas/cms/fila/seg-convites-3.json"
+  ],
+  "kangchenjunga": [
+   "ferramentas/cms/fila/seg-leitura2-2.json"
+  ],
+  "stromboli": [
+   "ferramentas/cms/fila/seg-leitura2c-1.json"
+  ],
+  "trolltunga": [
+   "backup-webflow/fotos-guias/gravar-lote-03-2026-12-25-191041.json.gz"
+  ]
+ },
+ "guias": {
+  "huascaran-cordillera-blanca": {
+   "d": "2026-12-23",
+   "i": [
+    {
+     "ate": "2027-03-31",
+     "r": null,
+     "t": {
+      "pt": "De 14 de dezembro de 2026 a 31 de março de 2027 todos os nevados do parque estão fechados, por chuva, El Niño e gelo instável. Ficam fora da regra os circuitos convencionais autorizados. As notícias não dizem se Santa Cruz, Parón e Pastoruri entram nesse grupo.",
+      "en": "From 14 December 2026 to 31 March 2027 all the snow peaks in the park are closed, because of rain, El Niño and unstable ice. Authorised conventional circuits are left out of the rule. The news reports do not say whether Santa Cruz, Parón and Pastoruri belong to that group.",
+      "es": "Del 14 de diciembre de 2026 al 31 de marzo de 2027 todos los nevados del parque están cerrados, por lluvia, El Niño y hielo inestable. Quedan fuera de la regla los circuitos convencionales autorizados. Las noticias no dicen si Santa Cruz, Parón y Pastoruri entran en ese grupo.",
+      "fr": "Du 14 décembre 2026 au 31 mars 2027, tous les sommets enneigés du parc sont fermés, à cause de la pluie, d’El Niño et de la glace instable. Les circuits classiques autorisés échappent à la règle. Les articles ne disent pas si Santa Cruz, Parón et Pastoruri en font partie."
+     }
+    },
+    {
+     "ate": "",
+     "r": {
+      "pt": "Laguna 69",
+      "en": "Laguna 69",
+      "es": "Laguna 69",
+      "fr": "Laguna 69"
+     },
+     "t": {
+      "pt": "Desde 9 de fevereiro de 2026 só se entra com agência que tem contrato com o parque.",
+      "en": "Since 9 February 2026 you may only enter with an agency under contract to the park.",
+      "es": "Desde el 9 de febrero de 2026 solo se entra con una agencia que tenga contrato con el parque.",
+      "fr": "Depuis le 9 février 2026, on n’y entre qu’avec une agence sous contrat avec le parc."
+     }
+    }
+   ]
+  },
+  "mount-fuji": {
+   "d": "2026-12-25",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Fora da temporada, não suba. Há gelo, vento forte e nenhuma cabana aberta. Usar as trilhas fechadas é proibido: até seis meses de prisão ou multa de 300.000 ienes.",
+      "en": "Out of season, do not climb. There is ice, strong wind and no open hut. Using the closed trails is banned: up to six months in prison or a fine of 300,000 yen.",
+      "es": "Fuera de temporada, no subas. Hay hielo, viento fuerte y ningún refugio abierto. Usar los senderos cerrados está prohibido: hasta seis meses de cárcel o una multa de 300.000 yenes.",
+      "fr": "Hors saison, ne montez pas. Il y a de la glace, un vent fort et aucun refuge ouvert. Utiliser les sentiers fermés est interdit : jusqu’à six mois de prison ou 300 000 yens d’amende."
+     }
+    },
+    {
+     "ate": "2027-06-30",
+     "r": null,
+     "t": {
+      "pt": "Para 2027 o site oficial só fala em começo de julho a começo de setembro. Datas exatas, taxa e reserva ainda não saíram.",
+      "en": "For 2027 the official site says only early July to early September. Exact dates, fee and booking are not out yet.",
+      "es": "Para 2027 el sitio oficial solo habla de principios de julio a principios de septiembre. Las fechas exactas, la tasa y la reserva aún no han salido.",
+      "fr": "Pour 2027, le site officiel parle seulement de début juillet à début septembre. Les dates exactes, le tarif et la réservation ne sont pas encore publiés."
+     }
+    },
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Entre 14h e 3h só passa quem tem cabana reservada. Não suba direto à noite, sem dormir.",
+      "en": "Between 2pm and 3am only people with a hut booking may pass. Do not climb straight through the night without sleep.",
+      "es": "Entre las 14 y las 3 h solo pasa quien tiene refugio reservado. No subas de un tirón por la noche, sin dormir.",
+      "fr": "Entre 14 h et 3 h, seuls passent ceux qui ont réservé un refuge. Ne montez pas d’une traite la nuit, sans dormir."
+     }
+    }
+   ]
+  },
+  "manaslu": {
+   "d": "2026-12-25",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "O Manaslu e o vale de Tsum são áreas restritas e exigem licença especial; guia licenciado e agência registrada são obrigatórios. Depois da enchente de 11/10/2026, o caminho de Tsum depende de pontes provisórias, e não achamos confirmação oficial de que esteja aberto: pergunte à agência antes de pagar.",
+      "en": "Manaslu and the Tsum valley are restricted areas and require a special permit; a licensed guide and a registered agency are mandatory. Since the flood of 11 October 2026, the way to Tsum depends on temporary bridges, and we found no official confirmation that it is open: ask the agency before you pay.",
+      "es": "El Manaslu y el valle de Tsum son áreas restringidas y exigen permiso especial; el guía con licencia y la agencia registrada son obligatorios. Desde la inundación del 11/10/2026, el camino a Tsum depende de puentes provisionales, y no encontramos confirmación oficial de que esté abierto: pregunta a la agencia antes de pagar.",
+      "fr": "Le Manaslu et la vallée de Tsum sont des zones réglementées qui exigent un permis spécial ; un guide agréé et une agence enregistrée sont obligatoires. Depuis la crue du 11/10/2026, le chemin de Tsum dépend de ponts provisoires, et nous n’avons pas trouvé de confirmation officielle de son ouverture : demandez à l’agence avant de payer."
+     }
+    }
+   ]
+  },
+  "tubbataha-reefs-natural-park": {
+   "d": "2026-12-23",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "O aviso não é claro sobre o limite dessa área. O resumo fala da parte sul do mar de Sulu, e o texto detalhado cita o mar de Sulu sem separar partes. Tubbataha fica nesse mar. Trate o recife como incluído no aviso até confirmar com a sua embaixada.",
+      "en": "The advisory is not clear about where that area ends. Its summary speaks of the southern part of the Sulu Sea, while the detailed text names the Sulu Sea without dividing it. Tubbataha lies in that sea. Treat the reef as covered by the warning until you have checked with your embassy.",
+      "es": "El aviso no deja claro dónde termina esa zona. El resumen habla de la parte sur del mar de Sulu, y el texto detallado cita el mar de Sulu sin separar partes. Tubbataha está en ese mar. Considera el arrecife incluido en el aviso hasta confirmarlo con tu embajada.",
+      "fr": "L’avis ne dit pas clairement où s’arrête cette zone. Le résumé parle du sud de la mer de Sulu, et le texte détaillé cite la mer de Sulu sans distinguer de parties. Tubbataha se trouve dans cette mer. Considérez que l’avis couvre le récif tant que votre ambassade ne vous a pas répondu."
+     }
+    },
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "A temporada vai de meados de março a meados de junho. É quando o mar costuma deixar os barcos atravessarem.",
+      "en": "The season runs from mid-March to mid-June, when the sea usually lets boats make the crossing.",
+      "es": "La temporada va de mediados de marzo a mediados de junio, cuando el mar suele dejar cruzar a los barcos.",
+      "fr": "La saison va de mi-mars à mi-juin, quand la mer laisse en général passer les bateaux."
+     }
+    }
+   ]
+  },
+  "grand-canyon-national-park": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Em dezembro de 2026, as pontes sobre o rio seguiam fechadas: não dá para atravessar.",
+      "en": "In December 2026, the bridges over the river were still closed, so you cannot cross.",
+      "es": "En diciembre de 2026, los puentes sobre el río seguían cerrados: no se puede cruzar.",
+      "fr": "En décembre 2026, les ponts sur le fleuve étaient toujours fermés : on ne peut pas traverser."
+     }
+    },
+    {
+     "ate": "2027-05-15",
+     "r": {
+      "pt": "Borda Norte",
+      "en": "North Rim",
+      "es": "Borde Norte",
+      "fr": "Rive Nord"
+     },
+     "t": {
+      "pt": "Agora está fechada para o inverno, desde 30 de novembro de 2026. O parque espera reabrir em 15 de maio de 2027.",
+      "en": "It is now closed for the winter, since November 30, 2026. The park expects to reopen it on May 15, 2027.",
+      "es": "Ahora está cerrado por el invierno, desde el 30 de noviembre de 2026. El parque espera reabrirlo el 15 de mayo de 2027.",
+      "fr": "Cette partie est fermée pour l’hiver depuis le 30 novembre 2026. Le parc prévoit de la rouvrir le 15 mai 2027."
+     }
+    }
+   ]
+  },
+  "toubkal-national-park": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Para subir o Toubkal é obrigatório ir com guia local; a regra vale desde o fim de 2018, depois da morte de duas turistas perto de Imlil, e há postos de controle de passaporte na trilha.",
+      "en": "A local guide is compulsory to climb Toubkal; the rule has applied since late 2018, after the deaths of two hikers near Imlil, and there are passport checkpoints on the trail.",
+      "es": "Para subir el Toubkal es obligatorio ir con guía local; la regla rige desde fines de 2018, tras la muerte de dos excursionistas cerca de Imlil, y hay controles de pasaporte en el sendero.",
+      "fr": "Un guide local est obligatoire pour gravir le Toubkal ; la règle s’applique depuis fin 2018, après la mort de deux randonneuses près d’Imlil, et il y a des contrôles de passeport sur le sentier."
+     }
+    }
+   ]
+  },
+  "sac-actun": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Mergulho em caverna só com certificação de mergulho em caverna e guia. Mergulhadores experientes já morreram no Sac Actun depois de se perderem nas galerias.",
+      "en": "Cave diving only with a cave diving certification and a guide. Experienced divers have died in Sac Actun after getting lost in the passages.",
+      "es": "Buceo en cueva solo con certificación de buceo en cueva y guía. Buzos experimentados han muerto en Sac Actun tras perderse en las galerías.",
+      "fr": "Plongée souterraine uniquement avec une certification de plongée souterraine et un guide. Des plongeurs expérimentés sont morts dans le Sac Actun après s’être perdus dans les galeries."
+     }
+    },
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Na zona de luz, mergulhe só com guia certificado e com a sua certificação de mergulho em dia.",
+      "en": "In the daylight zone, dive only with a certified guide and your diving certification up to date.",
+      "es": "En la zona de luz, bucea solo con guía certificado y con tu certificación de buceo al día.",
+      "fr": "En zone éclairée, plongez seulement avec un guide certifié et une certification de plongée à jour."
+     }
+    }
+   ]
+  },
+  "yosemite-national-park": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "No inverno, o trecho da Mist Trail acima da ponte da Vernal Fall fecha por gelo e queda de pedras. Em 13 de dezembro de 2026 estava fechado, e parte da John Muir Trail também. É proibido entrar.",
+      "en": "In winter, the Mist Trail above the Vernal Fall footbridge closes because of ice and falling rock. On December 13, 2026 it was closed, and so was part of the John Muir Trail. Entering is prohibited.",
+      "es": "En invierno, el tramo de la Mist Trail por encima del puente de la Vernal Fall cierra por hielo y caída de piedras. El 13 de diciembre de 2026 estaba cerrado, y también parte de la John Muir Trail. Está prohibido entrar.",
+      "fr": "En hiver, la Mist Trail au-dessus de la passerelle de la Vernal Fall ferme à cause du gel et des chutes de pierres. Le 13 décembre 2026, elle était fermée, ainsi qu’une partie de la John Muir Trail. L’accès est interdit."
+     }
+    },
+    {
+     "ate": "",
+     "r": {
+      "pt": "Half Dome",
+      "en": "Half Dome",
+      "es": "Half Dome",
+      "fr": "Half Dome"
+     },
+     "t": {
+      "pt": "Com os cabos instalados, do fim de maio ao começo de outubro, é preciso ganhar a permissão num sorteio. Fora dessa época não tente subir.",
+      "en": "While the cables are up, from late May to early October, you need to win a permit in a lottery. Outside those months, do not try to climb it.",
+      "es": "Con los cables instalados, de finales de mayo a principios de octubre, hay que ganar el permiso en un sorteo. Fuera de esa época, no intentes subir.",
+      "fr": "Quand les câbles sont installés, de fin mai à début octobre, il faut obtenir le permis par tirage au sort. En dehors de cette période, n’essayez pas de monter."
+     }
+    }
+   ]
+  },
+  "moremi-game-reserve": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Na divisa norte da reserva, a área comunitária de Khwai tem lodges e acampamentos com tendas grandes, à beira do rio, onde se pode fazer safári noturno e caminhadas, proibidos dentro de Moremi.",
+      "en": "On the reserve's northern boundary, the Khwai community area has lodges and large-tent camps on the riverbank, where night drives and walks are allowed, both forbidden inside Moremi.",
+      "es": "En el límite norte de la reserva, el área comunitaria de Khwai tiene lodges y campamentos con tiendas grandes a orillas del río, donde se pueden hacer safaris nocturnos y caminatas, prohibidos dentro de Moremi.",
+      "fr": "À la limite nord de la réserve, la zone communautaire de Khwai compte des lodges et des camps de grandes tentes au bord de la rivière, où l’on peut faire des safaris de nuit et des marches, interdits à l’intérieur de Moremi."
+     }
+    }
+   ]
+  },
+  "mount-everest": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Estrangeiros só entram no Tibete com grupo organizado e licenças especiais, que a China pode suspender sem aviso. Em 2026 a China fechou as montanhas do Tibete às expedições estrangeiras.",
+      "en": "Foreigners can only enter Tibet with an organised group and special permits, which China can suspend without notice. In 2026 China closed the mountains of Tibet to foreign expeditions.",
+      "es": "Los extranjeros solo entran al Tíbet en grupo organizado y con permisos especiales, que China puede suspender sin aviso. En 2026 China cerró las montañas del Tíbet a las expediciones extranjeras.",
+      "fr": "Les étrangers n’entrent au Tibet qu’en groupe organisé et avec des permis spéciaux, que la Chine peut suspendre sans préavis. En 2026, la Chine a fermé les montagnes du Tibet aux expéditions étrangères."
+     }
+    }
+   ]
+  },
+  "annapurna-i": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Para caminhar na região é preciso a licença da Área de Conservação do Annapurna, emitida em Katmandu ou em Pokhara.",
+      "en": "To trek in the region you need the Annapurna Conservation Area permit, issued in Kathmandu or Pokhara.",
+      "es": "Para caminar en la región se necesita el permiso del Área de Conservación del Annapurna, que se emite en Katmandú o en Pokhara.",
+      "fr": "Pour randonner dans la région, il faut le permis de l’Aire de conservation de l’Annapurna, délivré à Katmandou ou à Pokhara."
+     }
+    },
+    {
+     "ate": "",
+     "r": {
+      "pt": "Thorong La",
+      "en": "Thorong La",
+      "es": "Thorong La",
+      "fr": "Thorong La"
+     },
+     "t": {
+      "pt": "De dezembro a março, o passo pode ficar fechado pela neve por vários dias. Em outubro de 2014, uma nevasca matou mais de 43 pessoas na região. Não atravesse com tempo ruim.",
+      "en": "From December to March, the pass can be closed by snow for days. In October 2014, a blizzard killed more than 43 people in the region. Do not cross in bad weather.",
+      "es": "De diciembre a marzo, el paso puede quedar cerrado por la nieve varios días. En octubre de 2014, una nevada mató a más de 43 personas en la región. No cruces con mal tiempo.",
+      "fr": "De décembre à mars, le col peut rester fermé par la neige pendant plusieurs jours. En octobre 2014, une tempête de neige a tué plus de 43 personnes dans la région. Ne traversez pas par mauvais temps."
+     }
+    }
+   ]
+  },
+  "sagarmatha-national-park": {
+   "d": "2026-12-25",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Ande com guia licenciado, que os governos dos EUA e do Reino Unido dizem ser obrigatório, e avise a pousada para onde vai.",
+      "en": "Walk with a licensed guide, which the US and UK governments say is mandatory, and tell your lodge where you are going.",
+      "es": "Camina con un guía con licencia, que los gobiernos de EE. UU. y del Reino Unido dan por obligatorio, y avisa en el albergue adónde vas.",
+      "fr": "Marchez avec un guide agréé, que les gouvernements américain et britannique disent obligatoire, et prévenez votre auberge de votre destination."
+     }
+    }
+   ]
+  },
+  "vatnajokull-national-park": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Nunca suba na geleira sem guia e sem equipamento, nem para tirar uma foto rápida. A Svínafellsjökull está interditada na prática desde 16 de dezembro de 2026, por risco de um grande deslizamento. Se a queda chegar ao lago na frente da geleira, pode causar uma onda de cheia: não pare na beira do lago nem do rio que sai dele.",
+      "en": "Never go onto the glacier without a guide and equipment, not even for a quick photo. Svínafellsjökull has been off limits in practice since December 16, 2026, because of the risk of a large landslide. If it reaches the lake in front of the glacier, it could cause a flood wave: do not stop by the lake or by the river that leaves it.",
+      "es": "Nunca subas al glaciar sin guía ni equipo, ni siquiera para una foto rápida. El Svínafellsjökull está cerrado en la práctica desde el 16 de diciembre de 2026, por riesgo de un gran deslizamiento. Si la caída llega al lago delante del glaciar, puede causar una ola de crecida: no te detengas a la orilla del lago ni del río que sale de él.",
+      "fr": "Ne montez jamais sur le glacier sans guide ni équipement, même pour une photo rapide. Le Svínafellsjökull est de fait interdit depuis le 16 décembre 2026, en raison du risque d’un grand glissement de terrain. S’il atteint le lac devant le glacier, il peut provoquer une onde de crue : ne vous arrêtez pas au bord du lac ni de la rivière qui en sort."
+     }
+    },
+    {
+     "ate": "",
+     "r": {
+      "pt": "Cavernas de gelo",
+      "en": "Ice caves",
+      "es": "Cuevas de hielo",
+      "fr": "Grottes de glace"
+     },
+     "t": {
+      "pt": "Entre só com empresas autorizadas e na temporada de inverno.",
+      "en": "Go in only with authorized companies and during the winter season.",
+      "es": "Entre solo con empresas autorizadas y en la temporada de invierno.",
+      "fr": "N’y entrez qu’avec des entreprises agréées et pendant la saison d’hiver."
+     }
+    }
+   ]
+  },
+  "akamas-peninsula": {
+   "d": "2026-12-23",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "O desfiladeiro de Avakas está fechado desde 6 de dezembro de 2025, por risco de queda de pedras, chão escorregadio e água que sobe. O último comunicado que encontramos, de 6 de maio de 2026, mantinha o fechamento. Não passe pela corrente da entrada e pergunte ao Departamento de Florestas antes de ir.",
+      "en": "Avakas Gorge has been closed since 6 December 2025 because of falling rocks, slippery ground and rising water. The latest notice we found, from 6 May 2026, kept it closed. Do not go past the chain at the entrance, and ask the Department of Forests before you set out.",
+      "es": "La garganta de Avakas está cerrada desde el 6 de diciembre de 2025, por riesgo de caída de piedras, suelo resbaladizo y crecidas de agua. El último comunicado que encontramos, del 6 de mayo de 2026, mantenía el cierre. No pases la cadena de la entrada y pregunta al Departamento de Bosques antes de ir.",
+      "fr": "Les gorges d’Avakas sont fermées depuis le 6 décembre 2025, à cause des chutes de pierres, du sol glissant et de la montée des eaux. Le dernier communiqué que nous avons trouvé, du 6 mai 2026, maintenait la fermeture. Ne franchissez pas la chaîne à l’entrée et renseignez-vous auprès du Département des forêts avant d’y aller."
+     }
+    }
+   ]
+  },
+  "carlsbad-caverns": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": {
+      "pt": "Slaughter Canyon Cave",
+      "en": "Slaughter Canyon Cave",
+      "es": "Slaughter Canyon Cave",
+      "fr": "Slaughter Canyon Cave"
+     },
+     "t": {
+      "pt": "Em dezembro de 2026 não havia passeio: a trilha fechou depois de uma enchente, sem data para reabrir. Sem guia não se entra.",
+      "en": "In December 2026 there were no tours: the trail closed after a flood, with no reopening date. You cannot go in without a guide.",
+      "es": "En diciembre de 2026 no había visitas: el sendero se cerró tras una inundación, sin fecha de reapertura. Sin guía no se entra.",
+      "fr": "En décembre 2026, il n’y avait pas de visite : le sentier a fermé après une crue, sans date de réouverture. On n’entre pas sans guide."
+     }
+    }
+   ]
+  },
+  "cinque-terre": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "O trecho a pé entre Manarola e Corniglia está fechado por deslizamentos, sem data para reabrir (dezembro de 2026).",
+      "en": "The footpath between Manarola and Corniglia is closed by landslides, with no reopening date (December 2026).",
+      "es": "El tramo a pie entre Manarola y Corniglia está cerrado por desprendimientos, sin fecha de reapertura (diciembre de 2026).",
+      "fr": "Le tronçon à pied entre Manarola et Corniglia est fermé par des glissements de terrain, sans date de réouverture (décembre 2026)."
+     }
+    }
+   ]
+  },
+  "cliffs-of-moher": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Desde agosto de 2024 há trechos fechados na trilha costeira. Pelo aviso oficial de 1º de agosto de 2026, os 6 km entre Liscannor, Hag’s Head e o centro estão fechados, sem entrada por nenhum lado. Não há data de reabertura. Não pule cerca, mesmo que um aplicativo mostre o caminho.",
+      "en": "Since August 2024 there have been closed sections on the coastal trail. Under the official notice of 1 August 2026, the 6 km between Liscannor, Hag’s Head and the centre are closed, with no way in from either end. There is no reopening date. Do not climb a fence, even if an app shows the path.",
+      "es": "Desde agosto de 2024 hay tramos cerrados en el sendero costero. Según el aviso oficial del 1 de agosto de 2026, los 6 km entre Liscannor, Hag’s Head y el centro están cerrados, sin entrada por ningún lado. No hay fecha de reapertura. No saltes vallas, aunque una aplicación muestre el camino.",
+      "fr": "Depuis août 2024, des tronçons du sentier côtier sont fermés. Selon l’avis officiel du 1er août 2026, les 6 km entre Liscannor, Hag’s Head et le centre sont fermés, sans accès d’aucun côté. Aucune date de réouverture n’est donnée. N’enjambez pas de clôture, même si une application montre le chemin."
+     }
+    }
+   ]
+  },
+  "el-yunque": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "2027-01-08",
+     "r": null,
+     "t": {
+      "pt": "O acesso à Torre Britton está fechado de 9 de novembro de 2026 a 8 de janeiro de 2027.",
+      "en": "Access to Britton Tower is closed from 9 November 2026 to 8 January 2027.",
+      "es": "El acceso a la Torre Britton está cerrado del 9 de noviembre de 2026 al 8 de enero de 2027.",
+      "fr": "L’accès à la tour Britton est fermé du 9 novembre 2026 au 8 janvier 2027."
+     }
+    },
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "No aviso atualizado em 10 de novembro de 2026, seguiam fechadas as trilhas La Mina e Big Tree e a parte alta das trilhas El Yunque e Mt. Britton. Não passe das barreiras.",
+      "en": "In the notice updated on 10 November 2026, La Mina and Big Tree trails and the upper parts of the El Yunque and Mt. Britton trails were still closed. Do not go past the barriers.",
+      "es": "En el aviso actualizado el 10 de noviembre de 2026, seguían cerrados los senderos La Mina y Big Tree y la parte alta de los senderos El Yunque y Mt. Britton. No cruces las barreras.",
+      "fr": "Dans l’avis mis à jour le 10 novembre 2026, les sentiers La Mina et Big Tree et le haut des sentiers El Yunque et Mt. Britton étaient encore fermés. Ne franchissez pas les barrières."
+     }
+    }
+   ]
+  },
+  "jasper-national-park": {
+   "d": "2026-12-23",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Seguem fechados, sem data para abrir, o Maligne Canyon e a estrada do monte Edith Cavell. Consulte a página \"What’s open\" do parque antes de sair.",
+      "en": "Maligne Canyon and the road to Mount Edith Cavell are still closed, with no opening date. Check the park’s “What’s open” page before you set out.",
+      "es": "Siguen cerrados, sin fecha de apertura, Maligne Canyon y la carretera del monte Edith Cavell. Consulta la página «What’s open» del parque antes de salir.",
+      "fr": "Restent fermés, sans date d’ouverture, le canyon Maligne et la route du mont Edith Cavell. Consultez la page « What’s open » du parc avant de partir."
+     }
+    }
+   ]
+  },
+  "kgari": {
+   "d": "2026-12-25",
+   "i": [
+    {
+     "ate": "2027-11-17",
+     "r": null,
+     "t": {
+      "pt": "Em 25 de dezembro de 2026, a trilha de Tukkee Wurro (Indian Head) seguia fechada por erosão, com prazo até 17 de novembro de 2027.",
+      "en": "On 25 December 2026 the track up Tukkee Wurro (Indian Head) was still shut because of erosion, with an end date of 17 November 2027.",
+      "es": "El 25 de diciembre de 2026, el sendero de Tukkee Wurro (Indian Head) seguía cerrado por erosión, con plazo hasta el 17 de noviembre de 2027.",
+      "fr": "Le 25 décembre 2026, le sentier de Tukkee Wurro (Indian Head) restait fermé à cause de l’érosion, avec une échéance au 17 novembre 2027."
+     }
+    },
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Leia o relatório de condições na véspera: ele muda toda quinzena.",
+      "en": "Read the conditions report the day before you travel: it is updated every fortnight.",
+      "es": "Lee el informe de condiciones la víspera: cambia cada quince días.",
+      "fr": "Lisez le bulletin de conditions la veille : il change tous les quinze jours."
+     }
+    }
+   ]
+  },
+  "krakatoa": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": {
+      "pt": "A cratera",
+      "en": "The crater",
+      "es": "El cráter",
+      "fr": "Le cratère"
+     },
+     "t": {
+      "pt": "Antes das fases de 2018 e 2026, era possível subir até perto da cratera em períodos de calma. Hoje está proibido.",
+      "en": "Before the 2018 and 2026 phases, it was possible to climb close to the crater in quiet periods. Today it is forbidden.",
+      "es": "Antes de las fases de 2018 y 2026, era posible subir hasta cerca del cráter en periodos de calma. Hoy está prohibido.",
+      "fr": "Avant les phases de 2018 et de 2026, il était possible de monter jusqu’à proximité du cratère pendant les périodes de calme. C’est aujourd’hui interdit."
+     }
+    }
+   ]
+  },
+  "kumano-kodo": {
+   "d": "2026-12-25",
+   "i": [
+    {
+     "ate": "2027-04-30",
+     "r": null,
+     "t": {
+      "pt": "Na Ohechi, a rota da costa, a parte entre Wabuka e Tako está fechada até 30 de abril de 2027, por obra: use trem ou ônibus.",
+      "en": "On the Ohechi, the coastal route, the part between Wabuka and Tako is closed until 30 April 2027 for construction: use the train or bus.",
+      "es": "En la Ohechi, la ruta de la costa, la parte entre Wabuka y Tako está cerrada hasta el 30 de abril de 2027 por obras: usa el tren o el autobús.",
+      "fr": "Sur l’Ohechi, la route de la côte, la partie entre Wabuka et Tako est fermée jusqu’au 30 avril 2027 pour travaux : prenez le train ou le bus."
+     }
+    }
+   ]
+  },
+  "le-morne-brabant": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "O cume está fechado. Desde o começo de outubro de 2026, a parte alta da trilha, que vai até a cruz, está interditada por risco de queda de pedra, mesmo com guia. Em 20 de dezembro de 2026 ainda não havia data para reabrir. Pare na placa e não siga quem passar dela.",
+      "en": "The summit is closed. Since early October 2026, the upper part of the trail, up to the cross, has been off limits because of rockfall danger, even with a guide. On 20 December 2026 there was still no reopening date. Stop at the sign and do not follow anyone who goes past it.",
+      "es": "La cumbre está cerrada. Desde principios de octubre de 2026, la parte alta del sendero, que llega a la cruz, está prohibida por riesgo de caída de piedras, incluso con guía. El 20 de diciembre de 2026 aún no había fecha de reapertura. Para en el cartel y no sigas a quien lo pase.",
+      "fr": "Le sommet est fermé. Depuis début octobre 2026, la partie haute du sentier, jusqu’à la croix, est interdite en raison du risque de chutes de pierres, même avec un guide. Le 20 décembre 2026, il n’y avait toujours pas de date de réouverture. Arrêtez-vous au panneau et ne suivez pas ceux qui le dépassent."
+     }
+    }
+   ]
+  },
+  "mesa-verde-national-park": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "O museu está fechado para reforma desde 25 de outubro de 2026 e deve voltar no fim da primavera de 2027.",
+      "en": "The museum has been closed for renovation since 25 October 2026 and should return in late spring 2027.",
+      "es": "El museo está cerrado por reforma desde el 25 de octubre de 2026 y debe volver a finales de la primavera de 2027.",
+      "fr": "Le musée est fermé pour rénovation depuis le 25 octobre 2026 et doit rouvrir à la fin du printemps 2027."
+     }
+    },
+    {
+     "ate": "",
+     "r": {
+      "pt": "Long House e Step House",
+      "en": "Long House and Step House",
+      "es": "Long House y Step House",
+      "fr": "Long House et Step House"
+     },
+     "t": {
+      "pt": "A estrada está fechada e deve reabrir no fim da primavera de 2027.",
+      "en": "The road is closed and should reopen in late spring 2027.",
+      "es": "La carretera está cerrada y debe reabrir a finales de la primavera de 2027.",
+      "fr": "La route est fermée et doit rouvrir à la fin du printemps 2027."
+     }
+    }
+   ]
+  },
+  "mount-bromo": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": {
+      "pt": "Borda da cratera",
+      "en": "Crater rim",
+      "es": "Borde del cráter",
+      "fr": "Bord du cratère"
+     },
+     "t": {
+      "pt": "Suspensa enquanto valer o limite de 1 km da cratera, que acompanha o nível II de alerta. Veja a cratera dos mirantes.",
+      "en": "Off limits while the 1 km limit around the crater is in force. It goes with alert level II. See the crater from the viewpoints.",
+      "es": "Suspendida mientras siga el límite de 1 km del cráter, que acompaña al nivel II de alerta. Mira el cráter desde los miradores.",
+      "fr": "Suspendue tant que la limite de 1 km autour du cratère est en vigueur. Elle accompagne le niveau II d’alerte. Regardez le cratère depuis les belvédères."
+     }
+    }
+   ]
+  },
+  "mount-rinjani": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "2027-03-31",
+     "r": null,
+     "t": {
+      "pt": "Todas as rotas do Rinjani fecham de 1º de janeiro a 31 de março de 2027.",
+      "en": "All Rinjani routes are closed from January 1 to March 31, 2027.",
+      "es": "Todas las rutas del Rinjani cierran del 1 de enero al 31 de marzo de 2027.",
+      "fr": "Tous les itinéraires du Rinjani ferment du 1er janvier au 31 mars 2027."
+     }
+    },
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "As cachoeiras do parque estão fechadas desde 15 de dezembro de 2026: confira a reabertura.",
+      "en": "The park’s waterfalls have been closed since December 15, 2026: check whether they have reopened.",
+      "es": "Las cascadas del parque están cerradas desde el 15 de diciembre de 2026: consulta la reapertura.",
+      "fr": "Les cascades du parc sont fermées depuis le 15 décembre 2026 : vérifiez la réouverture."
+     }
+    }
+   ]
+  },
+  "olympic-national-park": {
+   "d": "2026-12-23",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Rialto leva ao arco Hole-in-the-Wall, a 2,4 km pela areia, mas a estrada estava fechada em 19 de dezembro de 2026, sem data para reabrir.",
+      "en": "Rialto leads to the Hole-in-the-Wall arch, 2.4 km along the sand, but its road was closed on 19 December 2026, with no reopening date.",
+      "es": "Rialto lleva al arco Hole-in-the-Wall, a 2,4 km por la arena, pero su carretera estaba cerrada el 19 de diciembre de 2026, sin fecha de reapertura.",
+      "fr": "Rialto mène à l’arche Hole-in-the-Wall, à 2,4 km par le sable, mais sa route était fermée le 19 décembre 2026, sans date de réouverture."
+     }
+    }
+   ]
+  },
+  "raja-ampat": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": {
+      "pt": "Wayag",
+      "en": "Wayag",
+      "es": "Wayag",
+      "fr": "Wayag"
+     },
+     "t": {
+      "pt": "Está fechada ao turismo desde junho de 2025, por um conflito ligado à mineração. Em julho de 2026, operadoras locais ainda informavam o bloqueio, sem data para reabrir, e um barco foi detido em novembro de 2025. Não vá sem a confirmação do escritório de turismo de Raja Ampat.",
+      "en": "It has been closed to tourism since June 2025 because of a conflict linked to mining. In July 2026 local operators still reported the blockade, with no reopening date, and a boat was detained in November 2025. Do not go without confirmation from the Raja Ampat tourism office.",
+      "es": "Está cerrada al turismo desde junio de 2025, por un conflicto ligado a la minería. En julio de 2026, operadores locales aún informaban del bloqueo, sin fecha de reapertura, y un barco fue retenido en noviembre de 2025. No vayas sin la confirmación de la oficina de turismo de Raja Ampat.",
+      "fr": "Elle est fermée au tourisme depuis juin 2025, à cause d’un conflit lié aux mines. En juillet 2026, des opérateurs locaux signalaient encore le blocage, sans date de réouverture, et un bateau a été retenu en novembre 2025. N’y allez pas sans la confirmation de l’office du tourisme de Raja Ampat."
+     }
+    }
+   ]
+  },
+  "santorini-volcano": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "2027-04-15",
+     "r": null,
+     "t": {
+      "pt": "O teleférico está fechado até 15 de abril de 2027: até lá, só a escadaria.",
+      "en": "The cable car is closed until April 15, 2027: until then, only the stairway.",
+      "es": "El teleférico está cerrado hasta el 15 de abril de 2027: hasta entonces, solo la escalinata.",
+      "fr": "Le téléphérique est fermé jusqu’au 15 avril 2027 : d’ici là, seulement l’escalier."
+     }
+    }
+   ]
+  },
+  "kilimanjaro-national-park": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Desde 1991, ninguém sobe o Kilimanjaro sozinho: é obrigatório ir com guia registrado, contratado por uma operadora licenciada.",
+      "en": "Since 1991, no one may climb Kilimanjaro alone: you must go with a registered guide hired through a licensed operator.",
+      "es": "Desde 1991, nadie sube el Kilimanjaro solo: es obligatorio ir con un guía registrado, contratado a través de un operador con licencia.",
+      "fr": "Depuis 1991, personne ne gravit le Kilimandjaro seul : il est obligatoire d’être accompagné d’un guide enregistré, engagé par une agence agréée."
+     }
+    }
+   ]
+  },
+  "kangchenjunga": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "No Nepal, a região é área restrita: o trekking só pode ser feito com agência registrada e guia licenciado.",
+      "en": "In Nepal, the region is a restricted area: trekking is only allowed with a registered agency and a licensed guide.",
+      "es": "En Nepal, la región es zona restringida: el trekking solo puede hacerse con una agencia registrada y un guía con licencia.",
+      "fr": "Au Népal, la région est une zone restreinte : le trek n’est permis qu’avec une agence agréée et un guide agréé."
+     }
+    }
+   ]
+  },
+  "stromboli": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Acima de 290 metros (130 do lado de Ginostra) só com guia, e ninguém passa dos 400. O Stromboli tem explosões maiores sem aviso, e a cratera lança bombas de lava a centenas de metros.",
+      "en": "Above 290 meters (130 on the Ginostra side) only with a guide, and no one goes beyond 400. Stromboli has larger explosions without warning, and the crater hurls lava bombs hundreds of meters.",
+      "es": "Por encima de 290 metros (130 en el lado de Ginostra) solo con guía, y nadie pasa de los 400. El Stromboli tiene explosiones mayores sin aviso, y el cráter lanza bombas de lava a cientos de metros.",
+      "fr": "Au-dessus de 290 mètres (130 côté Ginostra), uniquement avec un guide, et personne ne dépasse les 400. Le Stromboli connaît des explosions plus fortes sans prévenir, et le cratère projette des bombes de lave à des centaines de mètres."
+     }
+    }
+   ]
+  },
+  "trolltunga": {
+   "d": "2026-12-24",
+   "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "De 1º de outubro a 31 de maio, só com guia.",
+      "en": "From 1 October to 31 May, go only with a guide.",
+      "es": "Del 1 de octubre al 31 de mayo, solo con guía.",
+      "fr": "Du 1er octobre au 31 mai, seulement avec un guide."
+     }
+    }
+   ]
+  }
+ }
+}
