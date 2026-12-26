@@ -1,0 +1,784 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "Lote 11, aventureiros B. SÓ COM SEGUNDA LEITURA. gravar.py em teste; python3 -B monta.py <backup do teste>; confere_trava.py; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "al-andrich",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Do Ártico canadense à Patagônia, passando",
+     "depois": "Do Ártico canadense ao Aconcágua, passando"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "al-andrich",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "From the Canadian Arctic to Patagonia, by way",
+     "depois": "From the Canadian Arctic to Aconcagua, by way"
+    },
+    {
+     "antes": "from the The hidden beauty of nature gallery",
+     "depois": "from the gallery The hidden beauty of nature"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "al-andrich",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Del Ártico canadiense a la Patagonia, pasando",
+     "depois": "Del Ártico canadiense al Aconcagua, pasando"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "al-andrich",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "De l’Arctique canadien à la Patagonie, en passant",
+     "depois": "De l’Arctique canadien à l’Aconcagua, en passant"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alexandre-socci",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Rota Polar</em> (2022)",
+     "depois": "Rota Polar</em> (2023)"
+    },
+    {
+     "antes": "a lava do Kilauea encontrava o mar. A imagem",
+     "depois": "a lava do Kilauea encontrava o mar. Não repita: a lava que entra no mar solta vapor ácido e pode causar explosões. A imagem"
+    },
+    {
+     "antes": "Turismo Bonito MS (2026);",
+     "depois": "Turismo Bonito MS (2026); USGS (28/07/2016, sobre lava no mar);"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alexandre-socci",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Rota Polar</em> (2022)",
+     "depois": "Rota Polar</em> (2023)"
+    },
+    {
+     "antes": "Kilauea’s lava met the sea. The image",
+     "depois": "Kilauea’s lava met the sea. Do not try this: lava entering the ocean gives off acidic steam and can cause explosions. The image"
+    },
+    {
+     "antes": "as well as great hammerheads and wild dolphins",
+     "depois": "as well as hammerhead sharks and wild dolphins"
+    },
+    {
+     "antes": "Turismo Bonito MS (2026);",
+     "depois": "Turismo Bonito MS (2026); USGS (28 Jul 2016, on lava entering the ocean);"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alexandre-socci",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Rota Polar</em> (2022)",
+     "depois": "Rota Polar</em> (2023)"
+    },
+    {
+     "antes": "la lava del Kilauea llegaba al mar. La imagen",
+     "depois": "la lava del Kilauea llegaba al mar. No lo repita: la lava que entra en el mar desprende vapor ácido y puede causar explosiones. La imagen"
+    },
+    {
+     "antes": "los espeleobuzos de la conexión submarina entre",
+     "depois": "los espeleobuzos de la conexión sumergida entre"
+    },
+    {
+     "antes": "Acompaña la conexión submarina de",
+     "depois": "Acompaña la conexión sumergida de"
+    },
+    {
+     "antes": "Turismo Bonito MS (2026);",
+     "depois": "Turismo Bonito MS (2026); USGS (28/07/2016, sobre la lava en el mar);"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alexandre-socci",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "L’appareil photo n’a jamais été qu’un outil de travail.",
+     "depois": "L’appareil photo n’a jamais été seulement un outil de travail."
+    },
+    {
+     "antes": "Rota Polar</em> (2022)",
+     "depois": "Rota Polar</em> (2023)"
+    },
+    {
+     "antes": "la lave du Kīlauea rejoignait la mer. L’image",
+     "depois": "la lave du Kīlauea rejoignait la mer. À ne pas imiter : la lave qui entre dans la mer dégage une vapeur acide et peut provoquer des explosions. L’image"
+    },
+    {
+     "antes": "ainsi que des grands requins-marteaux et des dauphins",
+     "depois": "ainsi que des requins-marteaux et des dauphins"
+    },
+    {
+     "antes": "les plongeurs spéléo de la jonction sous-marine entre",
+     "depois": "les plongeurs spéléo de la jonction immergée entre"
+    },
+    {
+     "antes": "Le film de la jonction sous-marine, réalisé",
+     "depois": "Le film de la jonction immergée, réalisé"
+    },
+    {
+     "antes": "Suit la jonction sous-marine de",
+     "depois": "Suit la jonction immergée de"
+    },
+    {
+     "antes": "Turismo Bonito MS (2026) ;",
+     "depois": "Turismo Bonito MS (2026) ; USGS (28 juillet 2016, sur la lave dans la mer) ;"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804787",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "beto-pandiani",
+   "lingua": "pt",
+   "antes_sha256": {
+    "descricao-seo": "98136014ca2dae61cc7e406a1a3806de6d5a44bf2de3f8ac4db5907d5fce3000"
+   },
+   "fieldData": {
+    "descricao-seo": "Beto Pandiani cruzou o Drake até a Antártica, o Pacífico e o Atlântico e navegou pela Passagem Noroeste em catamarãs sem cabine. Rotas e mapas."
+   },
+   "trocas": [
+    {
+     "antes": "em 2022, cruzou com Igor Bely a Passagem Noroeste, no Ártico canadense.",
+     "depois": "em 2022, navegou com Igor Bely pela Passagem Noroeste até Arctic Bay, no Ártico canadense."
+    },
+    {
+     "antes": "depois de cerca de 3.100 quilômetros pela Passagem Noroeste, sem barco de apoio.",
+     "depois": "depois de cerca de 3.100 quilômetros pela Passagem Noroeste, segundo a expedição, sem barco de apoio."
+    },
+    {
+     "antes": "mostra a travessia da Passagem Noroeste e as mudanças",
+     "depois": "mostra a viagem pela Passagem Noroeste e as mudanças"
+    },
+    {
+     "antes": "Lançamento do documentário <em>Rota Polar</em>.",
+     "depois": "O documentário <em>Rota Polar</em>, de 2023, é divulgado no YouTube."
+    },
+    {
+     "antes": "o Pacífico, o Atlântico e a Passagem Noroeste em catamarãs sem cabine. Rotas, mapas e linha do tempo.",
+     "depois": "o Pacífico e o Atlântico e navegou pela Passagem Noroeste em catamarãs sem cabine. Rotas e mapas."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804787",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "beto-pandiani",
+   "lingua": "en",
+   "antes_sha256": {
+    "descricao-seo": "556301c3e52c7b39b581ea523dd05f9c40e7c074bda8002f1720701f9fd64eec"
+   },
+   "fieldData": {
+    "descricao-seo": "Beto Pandiani crossed the Drake to Antarctica, the Pacific and the Atlantic and sailed through the Northwest Passage in cabinless catamarans. Routes and maps."
+   },
+   "trocas": [
+    {
+     "antes": "in 2022, sailed the Northwest Passage in the Canadian Arctic with Igor Bely.",
+     "depois": "in 2022, sailed through the Northwest Passage as far as Arctic Bay, in the Canadian Arctic, with Igor Bely."
+    },
+    {
+     "antes": "after about 3,100 kilometres through the Northwest Passage, with no support boat.",
+     "depois": "after about 3,100 kilometres through the Northwest Passage, by the expedition’s own count, with no support boat."
+    },
+    {
+     "antes": "shows the Northwest Passage crossing and the changing",
+     "depois": "shows the voyage through the Northwest Passage and the changing"
+    },
+    {
+     "antes": "Release of the documentary <em>Rota Polar</em>.",
+     "depois": "The documentary <em>Rota Polar</em>, from 2023, is shared on YouTube."
+    },
+    {
+     "antes": "the Pacific, the Atlantic and the Northwest Passage in cabinless catamarans. Routes, maps and timeline.",
+     "depois": "the Pacific and the Atlantic and sailed through the Northwest Passage in cabinless catamarans. Routes and maps."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804787",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "beto-pandiani",
+   "lingua": "es",
+   "antes_sha256": {
+    "descricao-seo": "57decf3c85de721459fdde390e74eb8d1737a108718fff1a29b59fef30fde58a"
+   },
+   "fieldData": {
+    "descricao-seo": "Beto Pandiani cruzó el Drake hasta la Antártida, el Pacífico y el Atlántico y navegó por el Paso del Noroeste en catamaranes sin cabina. Rutas y mapas."
+   },
+   "trocas": [
+    {
+     "antes": "en 2022, cruzó con Igor Bely el Paso del Noroeste, en el Ártico canadiense.",
+     "depois": "en 2022, navegó con Igor Bely por el Paso del Noroeste hasta Arctic Bay, en el Ártico canadiense."
+    },
+    {
+     "antes": "tras unos 3.100 kilómetros por el Paso del Noroeste, sin barco de apoyo.",
+     "depois": "tras unos 3.100 kilómetros por el Paso del Noroeste, según la expedición, sin barco de apoyo."
+    },
+    {
+     "antes": "muestra la travesía del Paso del Noroeste y los cambios",
+     "depois": "muestra el viaje por el Paso del Noroeste y los cambios"
+    },
+    {
+     "antes": "Estreno del documental <em>Rota Polar</em>.",
+     "depois": "El documental <em>Rota Polar</em>, de 2023, se difunde en YouTube."
+    },
+    {
+     "antes": "el Pacífico, el Atlántico y el Paso del Noroeste en catamaranes sin cabina. Rutas, mapas y cronología.",
+     "depois": "el Pacífico y el Atlántico y navegó por el Paso del Noroeste en catamaranes sin cabina. Rutas y mapas."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804787",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "beto-pandiani",
+   "lingua": "fr",
+   "antes_sha256": {
+    "descricao-seo": "91a5388b31618381d4e3c2014b3084e342d69c8e15e67fa61f2d45d8f16b5962"
+   },
+   "fieldData": {
+    "descricao-seo": "Beto Pandiani a franchi le Drake jusqu’à l’Antarctique, le Pacifique et l’Atlantique, et navigué dans le passage du Nord-Ouest en catamarans sans cabine."
+   },
+   "trocas": [
+    {
+     "antes": "en 2022, franchi avec Igor Bely le passage du Nord-Ouest, dans l’Arctique canadien.",
+     "depois": "en 2022, navigué avec Igor Bely dans le passage du Nord-Ouest jusqu’à Arctic Bay, dans l’Arctique canadien."
+    },
+    {
+     "antes": "après environ 3 100 kilomètres dans le passage du Nord-Ouest, sans bateau d’assistance.",
+     "depois": "après environ 3 100 kilomètres dans le passage du Nord-Ouest, selon l’expédition, sans bateau d’assistance."
+    },
+    {
+     "antes": "montre la traversée du passage du Nord-Ouest et les changements",
+     "depois": "montre le voyage dans le passage du Nord-Ouest et les changements"
+    },
+    {
+     "antes": "Sortie du documentaire <em>Rota Polar</em>.",
+     "depois": "Le documentaire <em>Rota Polar</em>, de 2023, est diffusé sur YouTube."
+    },
+    {
+     "antes": "au magazine ISTOÉ, en 2022",
+     "depois": "au magazine ISTOÉ, en 2022 (traduction de la WAS)"
+    },
+    {
+     "antes": "dans le magazine UNQUIET, en 2022",
+     "depois": "dans le magazine UNQUIET, en 2022 (traduction de la WAS)"
+    },
+    {
+     "antes": "le Pacifique, l’Atlantique et le passage du Nord-Ouest en catamarans sans cabine. Routes, cartes et chronologie.",
+     "depois": "le Pacifique et l’Atlantique, et navigué dans le passage du Nord-Ouest en catamarans sans cabine."
+    }
+   ]
+  },
+  {
+   "id": "6b08ae0a41549fb59a9d42f3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "igor-bely",
+   "lingua": "pt",
+   "antes_sha256": {
+    "descricao-seo": "3165f2f9090d588a98fd32b895e70f3fe2ece50b6604ddcb8ea2b68e2ac9a5c4"
+   },
+   "fieldData": {
+    "descricao-seo": "Nascido num veleiro, Igor Bely fez mais de 20 expedições polares. Com Beto Pandiani, cruzou o Pacífico e o Atlântico e navegou pela Passagem Noroeste."
+   },
+   "trocas": [
+    {
+     "antes": "Antes dos 25 anos já tinha mais",
+     "depois": "Até 2008, ano em que fez 25 anos, já tinha mais"
+    },
+    {
+     "antes": "em 2022, a Passagem Noroeste, no Ártico canadense.",
+     "depois": "em 2022, a Passagem Noroeste até Arctic Bay, no Ártico canadense."
+    },
+    {
+     "antes": "Cerca de 300 mil milhas navegadas",
+     "depois": "Mais de 300 mil milhas navegadas até 2023"
+    },
+    {
+     "antes": "Em 2008 somava mais",
+     "depois": "Em 2008, segundo o material de imprensa da Travessia do Pacífico, somava mais"
+    },
+    {
+     "antes": "Em 2023 a conta passava",
+     "depois": "Em 2023, segundo o ABC Repórter, a conta passava"
+    },
+    {
+     "antes": "depois de cerca de 3.100 quilômetros pela Passagem Noroeste, sem barco de apoio.",
+     "depois": "depois de cerca de 3.100 quilômetros pela Passagem Noroeste, segundo a expedição, sem barco de apoio."
+    },
+    {
+     "antes": "exploradores/igor-belly",
+     "depois": "exploradores/igor-bely"
+    },
+    {
+     "antes": "e cruzou com Beto Pandiani o Pacífico, o Atlântico e a Passagem Noroeste.",
+     "depois": "e, com Beto Pandiani, cruzou o Pacífico e o Atlântico e navegou pela Passagem Noroeste."
+    }
+   ]
+  },
+  {
+   "id": "6b08ae0a41549fb59a9d42f3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "igor-bely",
+   "lingua": "en",
+   "antes_sha256": {
+    "descricao-seo": "7dcbe33f7f39bce584cd1680abd1bee6f5d3985701fc8bef004e16fd5006d9dc"
+   },
+   "fieldData": {
+    "descricao-seo": "Born on a sailboat, Igor Bely made more than 20 polar expeditions. With Beto Pandiani he crossed two oceans and sailed the Northwest Passage to Arctic Bay."
+   },
+   "trocas": [
+    {
+     "antes": "Before he was 25 he already had more",
+     "depois": "By 2008, the year he turned 25, he already had more"
+    },
+    {
+     "antes": "in 2022, the Northwest Passage in the Canadian Arctic.",
+     "depois": "in 2022, the Northwest Passage as far as Arctic Bay, in the Canadian Arctic."
+    },
+    {
+     "antes": "About 300,000 miles sailed",
+     "depois": "More than 300,000 miles sailed by 2023"
+    },
+    {
+     "antes": "By 2008 he had sailed more than 200,000 miles, almost 400,000 kilometres, and made",
+     "depois": "By 2008, according to the Pacific Crossing press material, he had sailed more than 200,000 miles, almost 400,000 kilometres, and made"
+    },
+    {
+     "antes": "By 2023 the count was over",
+     "depois": "By 2023, according to ABC Repórter, the count was over"
+    },
+    {
+     "antes": "after about 3,100 kilometres through the Northwest Passage, with no support boat.",
+     "depois": "after about 3,100 kilometres through the Northwest Passage, by the expedition’s own count, with no support boat."
+    },
+    {
+     "antes": "about Igor and Beto’s crossing of the Northwest Passage",
+     "depois": "about Igor and Beto’s voyage through the Northwest Passage"
+    },
+    {
+     "antes": "exploradores/igor-belly",
+     "depois": "exploradores/igor-bely"
+    },
+    {
+     "antes": "and crossed the Pacific, the Atlantic and the Northwest Passage with Beto Pandiani.",
+     "depois": "and, with Beto Pandiani, crossed the Pacific and the Atlantic and sailed the Northwest Passage to Arctic Bay."
+    }
+   ]
+  },
+  {
+   "id": "6b08ae0a41549fb59a9d42f3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "igor-bely",
+   "lingua": "es",
+   "antes_sha256": {
+    "descricao-seo": "620573356521ec327c39aa432e7d052cc307eea6ef08e61efa6a4f32144a1e82"
+   },
+   "fieldData": {
+    "descricao-seo": "Nacido en un velero, Igor Bely hizo más de 20 expediciones polares. Con Beto Pandiani cruzó el Pacífico y el Atlántico y navegó por el Paso del Noroeste."
+   },
+   "trocas": [
+    {
+     "antes": "Antes de los 25 años ya sumaba más",
+     "depois": "Hasta 2008, año en que cumplió 25, ya sumaba más"
+    },
+    {
+     "antes": "en 2022, el Paso del Noroeste, en el Ártico canadiense.",
+     "depois": "en 2022, el Paso del Noroeste hasta Arctic Bay, en el Ártico canadiense."
+    },
+    {
+     "antes": "Unas 300.000 millas navegadas",
+     "depois": "Más de 300.000 millas navegadas hasta 2023"
+    },
+    {
+     "antes": "En 2008 sumaba más",
+     "depois": "En 2008, según el material de prensa de la Travesía del Pacífico, sumaba más"
+    },
+    {
+     "antes": "En 2023 la cuenta pasaba",
+     "depois": "En 2023, según el ABC Repórter, la cuenta pasaba"
+    },
+    {
+     "antes": "el primer viaje de la pareja sin ninguna tierra",
+     "depois": "el primer viaje del dúo sin ninguna tierra"
+    },
+    {
+     "antes": "tras unos 3.100 kilómetros por el Paso del Noroeste, sin barco de apoyo.",
+     "depois": "tras unos 3.100 kilómetros por el Paso del Noroeste, según la expedición, sin barco de apoyo."
+    },
+    {
+     "antes": "exploradores/igor-belly",
+     "depois": "exploradores/igor-bely"
+    },
+    {
+     "antes": "y cruzó con Beto Pandiani el Pacífico, el Atlántico y el Paso del Noroeste.",
+     "depois": "y, con Beto Pandiani, cruzó el Pacífico y el Atlántico y navegó por el Paso del Noroeste."
+    }
+   ]
+  },
+  {
+   "id": "6b08ae0a41549fb59a9d42f3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "igor-bely",
+   "lingua": "fr",
+   "antes_sha256": {
+    "descricao-seo": "87b2b5e2c21b67343def38bbfa4b30c85dd823b46ec7dc7fa2aaea6e182199b2"
+   },
+   "fieldData": {
+    "descricao-seo": "Né sur un voilier, Igor Bely a mené plus de 20 expéditions polaires. Avec Beto Pandiani, il a traversé deux océans et navigué dans le passage du Nord-Ouest."
+   },
+   "trocas": [
+    {
+     "antes": "Avant 25 ans, il comptait déjà plus",
+     "depois": "En 2008, l’année de ses 25 ans, il comptait déjà plus"
+    },
+    {
+     "antes": "en 2022, le passage du Nord-Ouest, dans l’Arctique canadien.",
+     "depois": "en 2022, le passage du Nord-Ouest jusqu’à Arctic Bay, dans l’Arctique canadien."
+    },
+    {
+     "antes": "Environ 300 000 milles parcourus",
+     "depois": "Plus de 300 000 milles parcourus jusqu’en 2023"
+    },
+    {
+     "antes": "En 2008, il totalisait plus",
+     "depois": "En 2008, selon le dossier de presse de la Travessia do Pacífico, il totalisait plus"
+    },
+    {
+     "antes": "En 2023, le compteur dépassait",
+     "depois": "En 2023, selon ABC Repórter, le compteur dépassait"
+    },
+    {
+     "antes": "après environ 3 100 kilomètres dans le passage du Nord-Ouest, sans bateau d’assistance.",
+     "depois": "après environ 3 100 kilomètres dans le passage du Nord-Ouest, selon l’expédition, sans bateau d’assistance."
+    },
+    {
+     "antes": "exploradores/igor-belly",
+     "depois": "exploradores/igor-bely"
+    },
+    {
+     "antes": "et traversé avec Beto Pandiani le Pacifique, l’Atlantique et le passage du Nord-Ouest.",
+     "depois": "et, avec Beto Pandiani, traversé le Pacifique et l’Atlantique et navigué dans le passage du Nord-Ouest."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046d0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "gustavo-ziller",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Belo Horizonte, Minas Gerais, Brasil",
+     "depois": "Belo Horizonte, Minas Gerais, Brazil"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046d0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "gustavo-ziller",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "el primer minero en la cima del mundo, según la prensa de Minas Gerais",
+     "depois": "el primer montañista de Minas Gerais en la cima del mundo, según la prensa de ese estado"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046d0",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "gustavo-ziller",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Belo Horizonte, Minas Gerais, Brasil",
+     "depois": "Belo Horizonte, Minas Gerais, Brésil"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804744",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mike-oshea",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "cruzou a Groenlândia de trenó e foi",
+     "depois": "cruzou a Groenlândia com esquis e trenós de cães e foi"
+    },
+    {
+     "antes": "uma das montanhas mais bonitas do Himalaia. Em 1993",
+     "depois": "uma das montanhas mais bonitas do Himalaia. Quem chegou ao cume foi um colega de equipe, Mick Murphy. Em 1993"
+    },
+    {
+     "antes": "Ama Dablam, no Nepal, escalado por Mike O’Shea numa expedição irlandesa em 1991.",
+     "depois": "Ama Dablam, no Nepal, destino da expedição irlandesa de 1991 com Mike O’Shea na equipe."
+    },
+    {
+     "antes": "Em junho de 2014 fez o primeiro voo de paramotor de Mizen Head, o ponto mais ao sul da Irlanda, a Malin Head, o mais ao norte:",
+     "depois": "Em maio de 2014 fez o primeiro voo de paramotor de Mizen Head, no extremo sudoeste da Irlanda, a Malin Head, no extremo norte:"
+    },
+    {
+     "antes": "da Groenlândia de trenó puxado por cães, cerca de 575 km, numa equipe de seis.",
+     "depois": "da Groenlândia com esquis e trenós de cães, cerca de 570 km em 24 dias."
+    },
+    {
+     "antes": "Entre novembro de 2015 e janeiro de 2016, Mike navegou",
+     "depois": "No fim de 2015, Mike navegou"
+    },
+    {
+     "antes": "fim da travessia de 2015–2016.",
+     "depois": "fim da travessia de 2015."
+    },
+    {
+     "antes": ">2015–2016<",
+     "depois": ">Fim de 2015<"
+    },
+    {
+     "antes": "na ilha que Mike cruzou de trenó.",
+     "depois": "na ilha que Mike cruzou com esquis e trenós de cães."
+    },
+    {
+     "antes": "Cruza a Groenlândia de trenó de cães;",
+     "depois": "Cruza a Groenlândia com esquis e trenós de cães;"
+    },
+    {
+     "antes": "Outsider.ie (2018).",
+     "depois": "Outsider.ie (2018); Joe.ie (junho de 2014); The Southern Star (julho de 2015); Pat Falvey (sobre o Ama Dablam em 1991)."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804744",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mike-oshea",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "crossed Greenland by dog sled and was",
+     "depois": "crossed Greenland on skis with dog sleds and was"
+    },
+    {
+     "antes": "one of the most beautiful mountains in the Himalaya. In 1993",
+     "depois": "one of the most beautiful mountains in the Himalaya. It was a teammate, Mick Murphy, who reached the summit. In 1993"
+    },
+    {
+     "antes": "Ama Dablam, Nepal, climbed by Mike O’Shea on an Irish expedition in 1991.",
+     "depois": "Ama Dablam, Nepal, the goal of the 1991 Irish expedition with Mike O’Shea on the team."
+    },
+    {
+     "antes": "Mount Kenya and Kilimanjaro, as well as seasons in the Alps.",
+     "depois": "Mount Kenya and Kilimanjaro, and spent several seasons in the Alps."
+    },
+    {
+     "antes": "In June 2014 he made the first paramotor flight from Mizen Head, Ireland’s most southerly point, to Malin Head, its most northerly:",
+     "depois": "In May 2014 he made the first paramotor flight from Mizen Head, in the far southwest of Ireland, to Malin Head, in the far north:"
+    },
+    {
+     "antes": "the Greenland ice cap by dog sled, about 575 km, in a team of six.",
+     "depois": "the Greenland ice cap on skis with dog sleds, about 570 km in 24 days."
+    },
+    {
+     "antes": "Between November 2015 and January 2016 Mike sailed",
+     "depois": "In late 2015 Mike sailed"
+    },
+    {
+     "antes": "the end of the 2015–2016 crossing.",
+     "depois": "the end of the 2015 crossing."
+    },
+    {
+     "antes": ">2015–2016<",
+     "depois": ">Late 2015<"
+    },
+    {
+     "antes": "on the island Mike crossed by dog sled.",
+     "depois": "on the island Mike crossed on skis with dog sleds."
+    },
+    {
+     "antes": "Crosses Greenland by dog sled;",
+     "depois": "Crosses Greenland on skis with dog sleds;"
+    },
+    {
+     "antes": "Outsider.ie (2018).",
+     "depois": "Outsider.ie (2018); Joe.ie (June 2014); The Southern Star (July 2015); Pat Falvey (on Ama Dablam in 1991)."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804744",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mike-oshea",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "atravesó Groenlandia en trineo de perros y fue",
+     "depois": "atravesó Groenlandia con esquís y trineos de perros y fue"
+    },
+    {
+     "antes": "una de las montañas más bellas del Himalaya. En 1993",
+     "depois": "una de las montañas más bellas del Himalaya. Quien llegó a la cumbre fue un compañero de equipo, Mick Murphy. En 1993"
+    },
+    {
+     "antes": "Ama Dablam, en Nepal, escalado por Mike O’Shea en una expedición irlandesa en 1991.",
+     "depois": "Ama Dablam, en Nepal, destino de la expedición irlandesa de 1991 con Mike O’Shea en el equipo."
+    },
+    {
+     "antes": "En junio de 2014 hizo el primer vuelo en paramotor de Mizen Head, el punto más al sur de Irlanda, a Malin Head, el más al norte:",
+     "depois": "En mayo de 2014 hizo el primer vuelo en paramotor de Mizen Head, en el extremo suroeste de Irlanda, a Malin Head, en el extremo norte:"
+    },
+    {
+     "antes": "de Groenlandia en trineo de perros, unos 575 km, en un equipo de seis.",
+     "depois": "de Groenlandia con esquís y trineos de perros, unos 570 km en 24 días."
+    },
+    {
+     "antes": "Entre noviembre de 2015 y enero de 2016, Mike navegó",
+     "depois": "A fines de 2015, Mike navegó"
+    },
+    {
+     "antes": "final de la travesía de 2015–2016.",
+     "depois": "final de la travesía de 2015."
+    },
+    {
+     "antes": ">2015–2016<",
+     "depois": ">Fines de 2015<"
+    },
+    {
+     "antes": "en la isla que Mike cruzó en trineo.",
+     "depois": "en la isla que Mike cruzó con esquís y trineos de perros."
+    },
+    {
+     "antes": "Cruza Groenlandia en trineo de perros;",
+     "depois": "Cruza Groenlandia con esquís y trineos de perros;"
+    },
+    {
+     "antes": "Outsider.ie (2018).",
+     "depois": "Outsider.ie (2018); Joe.ie (junio de 2014); The Southern Star (julio de 2015); Pat Falvey (sobre el Ama Dablam en 1991)."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804744",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mike-oshea",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "franchi le Groenland en traîneau et a été",
+     "depois": "franchi le Groenland à ski, avec des traîneaux à chiens, et a été"
+    },
+    {
+     "antes": "l’une des plus belles montagnes de l’Himalaya. En 1993",
+     "depois": "l’une des plus belles montagnes de l’Himalaya. C’est un coéquipier, Mick Murphy, qui atteint le sommet. En 1993"
+    },
+    {
+     "antes": "L’Ama Dablam, au Népal, gravi par Mike O’Shea lors d’une expédition irlandaise en 1991.",
+     "depois": "L’Ama Dablam, au Népal, but de l’expédition irlandaise de 1991 avec Mike O’Shea dans l’équipe."
+    },
+    {
+     "antes": "En juin 2014, il réalise le premier vol en paramoteur de Mizen Head, le point le plus au sud de l’Irlande, à Malin Head, le plus au nord :",
+     "depois": "En mai 2014, il réalise le premier vol en paramoteur de Mizen Head, à l’extrême sud-ouest de l’Irlande, à Malin Head, à l’extrême nord :"
+    },
+    {
+     "antes": "du Groenland en traîneau à chiens, environ 575 km, au sein d’une équipe de six.",
+     "depois": "du Groenland à ski, avec des traîneaux à chiens, environ 570 km en 24 jours."
+    },
+    {
+     "antes": "Entre novembre 2015 et janvier 2016, Mike navigue",
+     "depois": "Fin 2015, Mike navigue"
+    },
+    {
+     "antes": "fin de la traversée de 2015-2016.",
+     "depois": "fin de la traversée de 2015."
+    },
+    {
+     "antes": ">2015–2016<",
+     "depois": ">Fin 2015<"
+    },
+    {
+     "antes": "sur l’île que Mike a traversée en traîneau.",
+     "depois": "sur l’île que Mike a traversée à ski, avec des traîneaux à chiens."
+    },
+    {
+     "antes": "Traverse le Groenland en traîneau à chiens ;",
+     "depois": "Traverse le Groenland à ski, avec des traîneaux à chiens ;"
+    },
+    {
+     "antes": "Outsider.ie (2018).",
+     "depois": "Outsider.ie (2018) ; Joe.ie (juin 2014) ; The Southern Star (juillet 2015) ; Pat Falvey (sur l’Ama Dablam en 1991)."
+    }
+   ]
+  }
+ ]
+}

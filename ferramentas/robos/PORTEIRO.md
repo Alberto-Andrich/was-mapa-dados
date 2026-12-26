@@ -25,7 +25,7 @@ Desligar: apagar as duas rotas (segundos). Plano gratuito do Workers: 100 mil pe
 Pendente: teste da passagem Cloudflare > Webflow com nuvem laranja; pt. e en. (Weglot antigo) seguem fora do porteiro.
 
 ## Medição (LIGADA em 22/12/2026, 20h35: G-XGVYVG8CFB, já fixo no gerador; não precisa mais de WAS_GA)
-Conta GA "WAS Site", propriedade e fluxo "Site WAS", login worldadventuresociety@gmail.com. Só mede no domínio oficial, não no ensaio.
+Conta GA "WAS Site", propriedade e fluxo "Site WAS", login (conta Gmail da WAS). Só mede no domínio oficial, não no ensaio.
 `WAS_GA=G-XXXX node ferramentas/teaser/porteiro_html.mjs 3.1.1` inclui GA4 + aviso de cookies nas 4 línguas. O Google só é chamado depois do "Aceitar"; "Cookies" no fim da página reabre a escolha. Eventos: `generate_lead` (inscrição enviada com sucesso; marcar como evento principal no GA4, servirá ao Ad Grants) e `share`. Testado em 22/12 com código falso. Sem WAS_GA nada entra: **a cada teaser novo, repetir o comando com o código.** Conta só quem aceita; o total de pessoas fica no Cloudflare.
 
 ## 23/12/2026 (chat 73): o que o porteiro passou a fazer
