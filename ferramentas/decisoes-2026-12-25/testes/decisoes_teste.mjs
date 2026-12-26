@@ -1,9 +1,10 @@
+// 26/12/2026: Caiaque vs Lava voltou; entra no lugar de ferramentas/decisoes-2026-12-25/testes/decisoes_teste.mjs.
 // Testa as decisões de 25/12/2026 num Worker de verdade (workerd, via miniflare), sem rede. Rodar por roda.sh.
 import fs from 'node:fs'; import path from 'node:path'; import { gunzipSync } from 'node:zlib'; import { createHash } from 'node:crypto'; import { createRequire } from 'node:module';
 const { Miniflare, Response: R } = createRequire(path.join(path.resolve(process.env.MF || '.'), 'x.js'))('miniflare');
 const F = process.argv[2], K = 'ensaio', H = createHash('sha256').update(K).digest('hex'), W = 'https://www.worldadventuresociety.org', SRC = fs.readFileSync(F, 'utf8');
 const le = n => gunzipSync(fs.readFileSync(`backup-webflow/oficial-antigo-2026-12-22/${n}.gz`)).toString();
-const SERIE = le('mundo-was_uma-foto-uma-historia'), AUTORES = le('conteudo_autores'), FORA = ['um-amigo-na-fronteira', 'caiaque-vs-lava', 'escoltado-no-iemen'];
+const SERIE = le('mundo-was_uma-foto-uma-historia'), AUTORES = le('conteudo_autores'), FORA = ['um-amigo-na-fronteira', 'escoltado-no-iemen'];
 const pag = b => '<html><head><title>x</title></head><body>' + b + '</body></html>', FB = 'https://www.facebook.com/worldadventuresociety/';
 const cart = (s, t) => `<div role="listitem" class="w-dyn-item"><div class="nome">${t}</div><a href="/historias/${s}" class="w-inline-block">ver</a><p>texto antigo ${t}</p></div>`;
 const AUTOR = pag('<h1>Arthur</h1><div class="w-dyn-list"><div class="w-dyn-items">' + cart('nos-trilhos-da-vida', 'TRILHOS') + cart('escoltado-no-iemen', 'IEMEN') + `<div class="w-dyn-item">FORA-DO-NINHO<div class="w-dyn-list">${cart('um-amigo-na-fronteira', 'AMIGO')}${cart('pedalando-na-agua', 'AGUA')}</div></div></div></div>`);
@@ -13,7 +14,7 @@ const GERAL = pag('<nav><ul><li><a href="/en/world/itineraries">Plan your journe
   + `<div class="footer-section"><a href="/world/roteiros">Roteiros</a><a class="footer-iconlink-link w-inline-block" href="https://instagram.com/was"><img alt="i"></a><a class="footer-iconlink-link w-inline-block" href="${FB}"><img alt="f"></a></div>`
   + `<script type="application/ld+json">${LD}</script><script type="application/ld+json">{"sameAs":"https:\\/\\/facebook.com\\/worldadventuresociety"}</script><script type="application/ld+json">{"sameAs":["${FB}","https://x.com/was"]}</script><script>var u="${FB}"</script>`);
 const SM = '<?xml version="1.0"?><urlset>' + ['/', '/world/itineraries', '/es/world/itineraries', '/world/routes-and-trails', ...FORA.flatMap(s => ['/historias/' + s, '/fr/historias/' + s]), '/historias/onca-pintada', '/destinations/petra', '/fr/destinations/petra', '/destinations/dead-sea', '/en/destinations/dead-sea', '/paises/nepal'].map(p => `<url><loc>${W}${p}</loc></url>`).join('') + '</urlset>';
-const site = { '/world/one-photo-one-story': SERIE, '/en/autores/arthur-simoes': AUTOR, '/content/authors': AUTORES, '/library': GERAL, '/destinations/petra': GERAL, '/fr/destinations/petra/': GERAL, '/destinations/dead-sea': GERAL, '/en/destinations/dead-sea': GERAL, '/paises/nepal': GERAL, '/guias-de-destino/vulcoes': GERAL };
+const LAVA = pag('<h1>Caiaque vs Lava</h1>'), site = { ...Object.fromEntries(['', '/en', '/es', '/fr'].flatMap(g => ['', '/'].map(b => [g + '/historias/caiaque-vs-lava' + b, LAVA]))), '/world/one-photo-one-story': SERIE, '/en/autores/arthur-simoes': AUTOR, '/content/authors': AUTORES, '/library': GERAL, '/destinations/petra': GERAL, '/fr/destinations/petra/': GERAL, '/destinations/dead-sea': GERAL, '/en/destinations/dead-sea': GERAL, '/paises/nepal': GERAL, '/guias-de-destino/vulcoes': GERAL };
 const modulos = s => new Miniflare({ modules: [
   { type: 'ESModule', path: 'index.js', contents: `import { porteiro, ABERTURA } from './porteiro.js'; export default { fetch(q, e, c) { return porteiro(q, new URL(q.url), ABERTURA + (q.headers.get('x-t') === 'depois' ? 1 : -864e5), c); } }` },
   { type: 'ESModule', path: 'porteiro.js', contents: s.replace(/const HASH = '[0-9a-f]{64}'/, `const HASH = '${H}'`) },
@@ -30,6 +31,7 @@ try {
     for (const s of FORA) for (const f of ['', '/', '?utm_source=a']) { r = await pede(g + '/historias/' + s + f, modo); ok(`${modo} ${g} ${s}${f}`, r.s === 302 && r.l === g + '/world/one-photo-one-story', r.s + ' ' + r.l); }
     for (const p of ['/world/itineraries', '/world/itineraries/', '/mundo-was/roteiros', '/world/roteiros', '/mundo-was/itineraries']) { r = await pede(g + p, modo); ok(`${modo} ${g}${p}`, r.s === 302 && r.l === g + '/world/routes-and-trails', r.s + ' ' + r.l); }
   }
+  for (const modo of ['link', 'depois']) for (const g of ['', '/en', '/es', '/fr']) for (const f of ['', '/', '?utm_source=a']) { r = await pede(g + '/historias/caiaque-vs-lava' + f, modo); ok(`${modo} ${g} Caiaque vs Lava abre${f}`, r.s === 200 && r.t.includes('Caiaque vs Lava') && r.x === (modo === 'link' ? 'noindex, nofollow' : null), r.s + ' ' + r.l + ' ' + r.x); }
   for (const p of ['/historias/onca-pintada', '/historias/caiaque-vs-lava-2', '/world/itineraries-2', '/world/routes-and-trails']) { r = await pede(p, 'depois'); ok('não desvia ' + p, r.s === 404); }
   for (const p of ['/fr/historias/caiaque-vs-lava', '/fr/world/itineraries']) { r = await pede(p); ok('público antes da abertura: teaser ' + p, r.s === 302 && r.l === '/fr'); }
   r = await pede('/sitemap.xml', 'depois'); const locs = [...r.t.matchAll(/<loc>https:\/\/[^/]+([^<]*)/g)].map(m => m[1]);
@@ -37,7 +39,7 @@ try {
   for (const modo of ['link', 'depois']) {
     r = await pede('/world/one-photo-one-story', modo); const links = s => [...s.matchAll(/href="\/historias\/([a-z0-9-]+)"/g)].map(m => m[1]), antes = links(SERIE), agora = links(r.t);
     ok(modo + ' série: saíram só as retidas', FORA.every(s => antes.includes(s) && !agora.includes(s)) && agora.join() === antes.filter(s => !FORA.includes(s)).join(), agora);
-    ok(modo + ' série: o texto antigo delas também sai', SERIE.includes('imitada por outras pessoas') && !r.t.includes('Um Amigo na Fronteira') && !r.t.includes('Aparências Enganam') && !r.t.includes('Caiaque vs Lava</div>') && r.t.includes('Onça Pintada'));
+    ok(modo + ' série: o texto antigo delas também sai', SERIE.includes('imitada por outras pessoas') && !r.t.includes('Um Amigo na Fronteira') && !r.t.includes('Aparências Enganam') && r.t.includes('Caiaque vs Lava</div>') && r.t.includes('Onça Pintada'));
     ok(modo + ' série: um cartão por história', (SERIE.match(/w-dyn-item"/g) || []).length - (r.t.match(/w-dyn-item"/g) || []).length === antes.filter(s => FORA.includes(s)).length);
     ok(modo + ' série real: ícone do Facebook sai, Instagram fica', SERIE.includes('facebook.com/worldadventuresociety') && !r.t.includes('facebook.com/worldadventuresociety') && /href="https:\/\/www\.instagram\.com/.test(r.t));
     r = await pede('/en/autores/arthur-simoes', modo); ok(modo + ' autor: saem Iêmen e Amigo, ficam Trilhos e Água', !/IEMEN|AMIGO/.test(r.t) && /TRILHOS/.test(r.t) && /AGUA/.test(r.t) && /FORA-DO-NINHO/.test(r.t), r.t);
@@ -45,7 +47,7 @@ try {
   r = await pede('/library', 'depois');
   ok('menu e rodapé sem Roteiros', !/Plan your journey|>Roteiros</.test(r.t) && r.t.includes('>Library<'), r.t);
   ok('no texto, o link vai para Rotas', r.t.includes('<a href="/world/routes-and-trails?x=1#a">roteiros</a>') && r.t.includes('<a href="https://www.worldadventuresociety.org/es/world/routes-and-trails">ruta</a>') && !/itineraries/.test(r.t), r.t);
-  ok('link de história retida sai, nome parecido fica', !r.t.includes('>lava<') && r.t.includes('/historias/caiaque-vs-lava-2'));
+  ok('link de Caiaque vs Lava voltou, nome parecido fica', r.t.includes('<a href="/historias/caiaque-vs-lava">lava</a>') && r.t.includes('/historias/caiaque-vs-lava-2'));
   ok('Facebook: ícone sai, texto fica sem link, outros perfis ficam', !r.t.includes('<img alt="f">') && r.t.includes('<img alt="i">') && / nossa página |<p>nossa página /.test(r.t) && r.t.includes('worldadventuresocietybrasil') && r.t.includes('facebook.com/worldbyland/'), r.t);
   const lds = s => [...s.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map(m => JSON.parse(m[1]));
   ok('dados estruturados válidos e sem Facebook', JSON.stringify(lds(r.t)) === JSON.stringify([{ '@type': 'Organization', sameAs: ['https://www.instagram.com/was/', 'https://x.com/was'], n: 'não </b> & é' }, { sameAs: [] }, { sameAs: ['https://x.com/was'] }]), JSON.stringify(lds(r.t)));

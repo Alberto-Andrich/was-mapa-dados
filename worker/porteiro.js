@@ -135,7 +135,7 @@ const altDaFoto = url => { const g = (url.pathname.match(/^\/(en|es|fr)(?:\/|$)/
 } }; };
 // ===== Decisões do Alberto, 25/12/2026, 19h37. Guia e como desfazer: ferramentas/decisoes-2026-12-25/LEIA.md =====
 // 1) Histórias de "Uma foto, uma história" fora do ar até ficarem certas: vão para a página da série. Voltar uma: tirar o nome daqui.
-const RETIDAS = 'um-amigo-na-fronteira|caiaque-vs-lava|escoltado-no-iemen';
+const RETIDAS = 'um-amigo-na-fronteira|escoltado-no-iemen';
 // 2) Ferramenta de roteiros escondida (endereço novo e os antigos em português): vai para Rotas e caminhos. Voltar: ROTEIROS = null.
 const ROTEIROS = 'itineraries|roteiros';
 // 3) Facebook antigo: com FACEBOOK vazio, o ícone sai do rodapé e dos dados estruturados. Página nova: escrever o endereço dela aqui, e o ícone volta.

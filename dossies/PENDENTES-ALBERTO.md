@@ -585,3 +585,6 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 26/12, 13h42: GRAVADO e no espelho (OITAVA RODADA, em conferência): avisos lotes 3 e 4 (34 guias), etiquetas (80 guias), Sete Cumes (4), Caiaque vs Lava (4; entrada 1.1.5, historia 1.0.6). DEPOIS de publicar no oficial: subir worker/porteiro.js (tira caiaque-vs-lava de RETIDAS; mudado só nesta máquina) e rodar a busca.
 - PERGUNTAS 83 a 87 (até 30/12), formulários de colaboradores (ferramentas/formularios-colaboradores-2026-12-26/): 83 colaboração voluntária, sem pagamento; 84 crédito "Nome / WAS" para quem não é da equipe; 85 prazos (15 dias, 6 meses, 12 meses); 86 live e parceiro em janeiro; 87 jurídico lê a autorização até 30/12.
 - FALTA: guia de Mayotte dizer que a vacina de febre amarela é obrigatória para quem vem de país com risco.
+- 26/12, ~13h44: OITAVA RODADA PUBLICADA (oficial 2x) e porteiro com Caiaque vs Lava aberto (atrás da contagem). Os 84 guias com avisos graves ou importantes em falta estão feitos, menos Puncak Jaya (sem fonte oficial).
+- FALTA: modelo do Histórico em en, es e fr ainda diz "Histórico de atividades" e "Voltar ao Histórico"; quadrado do título sem ícone.
+- LEMBRAR O ALBERTO: contar ao Socci que "Caiaque vs Lava" sai com o aviso de risco.

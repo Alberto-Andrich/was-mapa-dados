@@ -34,6 +34,7 @@ for (const d of [-864e5, -1000, -1, 0, 1000]) for (const p of PS) for (const [u,
   const foto = p.includes('sem-foto') && v.s === 200 && o.s === 200 && o.t.replace(/<meta property="og:image" content="[^"]*mapa-capa-v2-og-1200.jpg">/, '') === v.t && JSON.stringify(v.h) === JSON.stringify(o.h), ens = p === '/?ensaio-lingua=FR' && d < 0 && !semChave;
   // a entrada: desvio 302 para uma das línguas, ou só o cabeçalho que impede o navegador de guardar a página /
   const semCc = h => JSON.stringify(h.filter(x => x[0] !== 'cache-control')), ent = /^\/(\?|$)/.test(p) && m !== 'POST' && (d >= 0 || !semChave) && v.s === 200 && (o.s === 302 ? /^\/(en|es|fr)(\?|$)/.test(Object.fromEntries(o.h).location) && /no-store/.test(Object.fromEntries(o.h)['cache-control']) : o.s === 200 && o.t === v.t && semCc(o.h) === semCc(v.h));
-  const q = velho ? 'endereço antigo' : robo ? 'robô novo na entrada do teaser' : foto ? 'foto padrão' : ens ? 'ensaio de língua com o link secreto' : ent ? 'língua na entrada' : null; certo(q, 'mudança não prevista'); mudou[q] = (mudou[q] || 0) + 1;
+  const lava = /^(\/(en|es|fr))?\/historias\/caiaque-vs-lava(\/|\?|$)/.test(p); // 26/12, 13h13: a história voltou, por decisão do Alberto
+  const q = lava ? 'Caiaque vs Lava voltou' : velho ? 'endereço antigo' : robo ? 'robô novo na entrada do teaser' : foto ? 'foto padrão' : ens ? 'ensaio de língua com o link secreto' : ent ? 'língua na entrada' : null; certo(q, 'mudança não prevista'); mudou[q] = (mudou[q] || 0) + 1;
 }
 await mf.dispose(); console.log('pedidos', n, '| mudaram, todas previstas:', JSON.stringify(mudou), '| falhas', ruim); process.exit(ruim ? 1 : 0);
