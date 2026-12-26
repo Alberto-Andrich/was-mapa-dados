@@ -1,0 +1,35 @@
+{
+ "pagina": "quem-somos",
+ "page_id": "64deae254b5dc28b318042c3",
+ "lingua": "pt",
+ "itens": [
+  {
+   "nodeId": "fc5a52d9-74fa-a741-1b74-50910895573a",
+   "texto_antigo": "Indicados em 2017",
+   "texto_novo": "Indicado em 2017",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "Indicados em 2017",
+     "Indicado em 2017"
+    ]
+   ],
+   "html_antigo": "<h4 class=\"eq-place\">Indicados em 2017</h4>",
+   "html_novo": "<h4 class=\"eq-place\">Indicado em 2017</h4>"
+  },
+  {
+   "nodeId": "4cc606f1-8ad1-372c-a752-d98274590f8b",
+   "texto_antigo": "Indicados em 2017",
+   "texto_novo": "Indicado em 2017",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "Indicados em 2017",
+     "Indicado em 2017"
+    ]
+   ],
+   "html_antigo": "<div class=\"eq-item-t\">Indicados em 2017</div>",
+   "html_novo": "<div class=\"eq-item-t\">Indicado em 2017</div>"
+  }
+ ]
+}

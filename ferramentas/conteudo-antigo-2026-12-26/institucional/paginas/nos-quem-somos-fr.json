@@ -1,0 +1,20 @@
+{
+ "pagina": "quem-somos",
+ "page_id": "64deae254b5dc28b318042c3",
+ "lingua": "fr",
+ "localeId": "6b0db0cbbd280a2da6c9d11a",
+ "nodes": [
+  {
+   "nodeId": "fc5a52d9-74fa-a741-1b74-50910895573a",
+   "text": "<h4 class=\"eq-place\">Proposé en 2017</h4>"
+  },
+  {
+   "nodeId": "4cc606f1-8ad1-372c-a752-d98274590f8b",
+   "text": "<div class=\"eq-item-t\">Proposé en 2017</div>"
+  }
+ ],
+ "antes": {
+  "fc5a52d9-74fa-a741-1b74-50910895573a": "<h4 class=\"eq-place\">Proposés en 2017</h4>",
+  "4cc606f1-8ad1-372c-a752-d98274590f8b": "<div class=\"eq-item-t\">Proposés en 2017</div>"
+ }
+}

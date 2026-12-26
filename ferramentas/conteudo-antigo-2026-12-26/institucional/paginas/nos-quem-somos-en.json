@@ -1,0 +1,25 @@
+{
+ "pagina": "quem-somos",
+ "page_id": "64deae254b5dc28b318042c3",
+ "lingua": "en",
+ "localeId": "6b084c5316d65d07bf2c66d0",
+ "nodes": [
+  {
+   "nodeId": "9b6956cc-2ebd-1b54-2d34-69ac1ce6b166",
+   "text": "<div class=\"dw-kicker\">About the WAS · Who we are</div>"
+  },
+  {
+   "nodeId": "9b6956cc-2ebd-1b54-2d34-69ac1ce6b168",
+   "text": "<p class=\"dw-lead\">The World Adventure Society (WAS) is made up of people who live adventure. Here are the board, the honorary council and the ambassadors who represent the WAS in Brazil and around the world.</p>"
+  },
+  {
+   "nodeId": "1b9bd3a4-bf2f-0674-5d97-5efb329604be",
+   "text": "<p class=\"dw-p eq-cta\">Would you like to represent the WAS in your city, state or country?</p>"
+  }
+ ],
+ "antes": {
+  "9b6956cc-2ebd-1b54-2d34-69ac1ce6b166": "<div class=\"dw-kicker\">About WAS · Who we are</div>",
+  "9b6956cc-2ebd-1b54-2d34-69ac1ce6b168": "<p class=\"dw-lead\">The World Adventure Society (WAS) is made up of people who live adventure. Here are the board, the honorary council and the ambassadors who represent WAS in Brazil and around the world.</p>",
+  "1b9bd3a4-bf2f-0674-5d97-5efb329604be": "<p class=\"dw-p eq-cta\">Would you like to represent WAS in your city, state or country?</p>"
+ }
+}

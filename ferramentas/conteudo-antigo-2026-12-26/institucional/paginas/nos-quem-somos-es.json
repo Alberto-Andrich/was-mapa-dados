@@ -1,0 +1,55 @@
+{
+ "pagina": "quem-somos",
+ "page_id": "64deae254b5dc28b318042c3",
+ "lingua": "es",
+ "localeId": "6b084c5316d65d07bf2c66d1",
+ "nodes": [
+  {
+   "nodeId": "58f682f9-444c-693b-1504-4151365a84eb",
+   "text": "<a class=\"dw-btn\" href=\"/sobre-a-was/onde-estamos\">Mira dónde estamos</a>"
+  },
+  {
+   "nodeId": "fc5a52d9-74fa-a741-1b74-50910895573a",
+   "text": "<h4 class=\"eq-place\">Nominado en 2017</h4>"
+  },
+  {
+   "nodeId": "4cc606f1-8ad1-372c-a752-d98274590f8b",
+   "text": "<div class=\"eq-item-t\">Nominado en 2017</div>"
+  },
+  {
+   "nodeId": "1b9bd3a4-bf2f-0674-5d97-5efb329604be",
+   "text": "<p class=\"dw-p eq-cta\">¿Quieres representar a la WAS en tu ciudad, tu estado o tu país?</p>"
+  },
+  {
+   "nodeId": "1b9bd3a4-bf2f-0674-5d97-5efb329604c2",
+   "text": "<a class=\"dw-btn\" href=\"/sobre-a-was/onde-estamos\">Mira dónde estamos</a>"
+  },
+  {
+   "nodeId": "970ec7fa-75b9-8a20-9424-8ea36d671788",
+   "text": "<h4 class=\"eq-place\">Bangladés</h4>"
+  },
+  {
+   "nodeId": "cc7146d4-81b9-4865-ec78-ba1e4371c78e",
+   "text": "<div class=\"eq-item-t\">Bangladés</div>"
+  },
+  {
+   "nodeId": "970ec7fa-75b9-8a20-9424-8ea36d6717c5",
+   "text": "<h3 class=\"eq-h3\">Oceanía</h3>"
+  },
+  {
+   "nodeId": "cc7146d4-81b9-4865-ec78-ba1e4371c7cc",
+   "text": "<h3 class=\"eq-box-t\">Oceanía</h3>"
+  }
+ ],
+ "antes": {
+  "58f682f9-444c-693b-1504-4151365a84eb": "<a class=\"dw-btn\" href=\"/sobre-a-was/onde-estamos\">Vea dónde estamos</a>",
+  "fc5a52d9-74fa-a741-1b74-50910895573a": "<h4 class=\"eq-place\">Nominados en 2017</h4>",
+  "4cc606f1-8ad1-372c-a752-d98274590f8b": "<div class=\"eq-item-t\">Nominados en 2017</div>",
+  "1b9bd3a4-bf2f-0674-5d97-5efb329604be": "<p class=\"dw-p eq-cta\">¿Quiere representar a la WAS en su ciudad, su estado o su país?</p>",
+  "1b9bd3a4-bf2f-0674-5d97-5efb329604c2": "<a class=\"dw-btn\" href=\"/sobre-a-was/onde-estamos\">Vea dónde estamos</a>",
+  "970ec7fa-75b9-8a20-9424-8ea36d671788": "<h4 class=\"eq-place\">Bangladesh</h4>",
+  "cc7146d4-81b9-4865-ec78-ba1e4371c78e": "<div class=\"eq-item-t\">Bangladesh</div>",
+  "970ec7fa-75b9-8a20-9424-8ea36d6717c5": "<h3 class=\"eq-h3\">Oceania</h3>",
+  "cc7146d4-81b9-4865-ec78-ba1e4371c7cc": "<h3 class=\"eq-box-t\">Oceania</h3>"
+ }
+}

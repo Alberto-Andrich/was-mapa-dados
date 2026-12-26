@@ -1,0 +1,75 @@
+{
+ "aviso": "NÃO TESTADO: na leitura, o formulário em en, es e fr herda o português. Ver antes se um script da página já troca estes textos.",
+ "page_id": "64deae254b5dc28b318041c1",
+ "linguas": {
+  "en": [
+   {
+    "nodeId": "65afc5bd-9c62-29b8-c693-f0b97c151e94",
+    "antes_pt": "informe seu nome completo",
+    "placeholder": "enter your full name"
+   },
+   {
+    "nodeId": "4138d0e6-7ec5-d730-2935-c4ec847fc138",
+    "antes_pt": "informe seu e-mail principal",
+    "placeholder": "enter your main e-mail address"
+   },
+   {
+    "nodeId": "74b420a8-8acc-93f1-3331-461d7a574ce8",
+    "antes_pt": "informe seu telefone celular com DDD",
+    "placeholder": "enter your mobile number with country code"
+   },
+   {
+    "nodeId": "f7560eab-ece7-534c-0b56-9a03279f470b",
+    "antes": "Enviar / Aguarde...",
+    "value": "Get the newsletter",
+    "waitingText": "Sending..."
+   }
+  ],
+  "es": [
+   {
+    "nodeId": "65afc5bd-9c62-29b8-c693-f0b97c151e94",
+    "antes_pt": "informe seu nome completo",
+    "placeholder": "escribe tu nombre completo"
+   },
+   {
+    "nodeId": "4138d0e6-7ec5-d730-2935-c4ec847fc138",
+    "antes_pt": "informe seu e-mail principal",
+    "placeholder": "escribe tu correo principal"
+   },
+   {
+    "nodeId": "74b420a8-8acc-93f1-3331-461d7a574ce8",
+    "antes_pt": "informe seu telefone celular com DDD",
+    "placeholder": "escribe tu móvil con código de país"
+   },
+   {
+    "nodeId": "f7560eab-ece7-534c-0b56-9a03279f470b",
+    "antes": "Enviar / Aguarde...",
+    "value": "Quiero recibir el boletín",
+    "waitingText": "Enviando..."
+   }
+  ],
+  "fr": [
+   {
+    "nodeId": "65afc5bd-9c62-29b8-c693-f0b97c151e94",
+    "antes_pt": "informe seu nome completo",
+    "placeholder": "indiquez votre nom complet"
+   },
+   {
+    "nodeId": "4138d0e6-7ec5-d730-2935-c4ec847fc138",
+    "antes_pt": "informe seu e-mail principal",
+    "placeholder": "indiquez votre adresse e-mail principale"
+   },
+   {
+    "nodeId": "74b420a8-8acc-93f1-3331-461d7a574ce8",
+    "antes_pt": "informe seu telefone celular com DDD",
+    "placeholder": "indiquez votre numéro de portable avec l’indicatif du pays"
+   },
+   {
+    "nodeId": "f7560eab-ece7-534c-0b56-9a03279f470b",
+    "antes": "(herda) Quero receber a newsletter / Enviando...",
+    "value": "Recevoir la newsletter",
+    "waitingText": "Envoi en cours..."
+   }
+  ]
+ }
+}

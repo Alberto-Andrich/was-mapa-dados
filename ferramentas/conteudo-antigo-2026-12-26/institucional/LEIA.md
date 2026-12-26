@@ -1,51 +1,43 @@
 # Lotes 1 a 4: autores, países, institucionais e Histórico A (26/12/2026)
-Estado: trocas prontas e testadas. **Nada gravado.** As filas finais nascem da leitura do CMS de hoje.
+Estado: tudo lido nas 4 línguas e **filas finais prontas**. Nada gravado. Falta a segunda leitura.
 
 | Arquivo | Para quê |
 |---|---|
-| `ANTES-DEPOIS.md` | cada mudança, por página e língua |
-| `PERGUNTAS.md` | dúvidas para o Alberto |
-| `trocas_cms.py`, `monta_cms.py`, `testes_cms.py` | Histórico A e autores |
-| `trocas_paginas.py`, `monta_paginas.py`, `testes_paginas.py` | páginas fixas |
-| `../../cms/fila/historico-a-leitura-2026-12-26.json` | fila só para LER, 9 itens nas 4 línguas (36) |
-| `../../cms/fila/autores-leitura-2026-12-26.json` | fila só para LER, **incompleta** (só Valter Patrial) |
+| `../../cms/fila/historico-a-revisao-2026-12-26.json` | fila final, 8 textos, 12 itens-língua |
+| `../../cms/fila/autores-a-revisao-2026-12-26.json` | fila final, 5 autores, 6 itens-língua |
+| `PROPOSTA-sete-cumes.json` | 4 itens-língua; **só depois do sim do Alberto** |
+| `paginas/pt-*.json` | português das páginas fixas, para a ferramenta de elementos |
+| `paginas/nos-*-<língua>.json` | en, es, fr: `localeId` e `nodes` para `update_static_content` |
+| `paginas/pt-blocos-antigos.json`, `paginas/formulario-newsletter.json` | dois casos a conferir antes (abaixo) |
+| `LER-historico.md`, `LER-autores.md` | textos como ficam, para a segunda leitura |
+| `ANTES-DEPOIS.md`, `PERGUNTAS.md`, `APOIO-VISIVEL.md` | mudanças, dúvidas, pedidos de apoio à vista |
 
-## Histórico A
-1. `gravar.py` com a fila de leitura em modo **teste**. Nunca gravar com ela.
-2. `python3 -B monta_cms.py historico backup-webflow/cms-gravar/historico-a-leitura-2026-12-26-HHMM.json.gz`. Escreve `ferramentas/cms/fila/historico-a-revisao-2026-12-26.json`, `PROPOSTA-sete-cumes.json` (nesta pasta) e `LER-historico.md`. Se um trecho não bater, ou houver rascunho, mostra o motivo e não escreve nada.
-3. **Segunda leitura** em `LER-historico.md`. O inglês e o espanhol destes 6 nunca foram lidos: edital, lançamento, Mike O'Shea, prevenção, Nepal e Uyuni. Erro novo entra em `trocas_cms.py` e volta ao passo 2.
-4. `gravar.py` com a fila de revisão em teste, `python3 ferramentas/uma-foto/confere_trava.py <fila> <backup novo>`, e gravar só com PODE GRAVAR.
-5. A proposta do Sete Cumes só segue depois do sim do Alberto, pelo mesmo caminho.
+## Gravar o CMS
+1. `gravar.py` com a fila em modo **teste**.
+2. `python3 ferramentas/uma-foto/confere_trava.py <fila> <backup novo>`. Só gravar com PODE GRAVAR.
+Com os backups das 12h27 e 12h30, as duas filas deram PODE GRAVAR.
 
-## Autores
-1. Na coleção `64deae254b5dc28b318043d1`, pegar o id de `alvanir-jornada-oliveira`, `pedro-hauck`, `tatiana-zanardi` e `varios-fotografos` e somar 4 línguas de cada à fila de leitura (mesmos `cmsLocaleId`). O id de Valter Patrial veio da ligação das fotos dele; o montador confere o slug.
-2. Seguir os passos 1 a 4 acima com `autores` no lugar de `historico`.
+## Páginas fixas em português
+Cada item de `pt-*.json` traz `nodeId`, `texto_antigo`, `texto_novo` e `formatacao_interna`.
+- `formatacao_interna` vazia: pode trocar o texto inteiro.
+- Com negrito, link ou quebra de linha: **não trocar o nó inteiro**. Usar `por_partes`: o id de cada pedaço de texto, com o antigo e o novo. Os ids dos pedaços vêm da árvore de 25/12: conferir se o texto do pedaço é o mesmo antes de trocar. Se a ferramenta não aceitar esse id, trocar à mão no Designer.
+- Fazer o português antes das outras línguas e reler as 4 depois. Não testei se a troca do português mexe nas traduções.
+
+## Conferir antes
+- **Blocos antigos.** Quem somos e Onde estamos ainda têm dentro a versão velha (classes `pg-equipe-*` e `sobre-*`), sem tradução em inglês e espanhol. Parecem escondidos; não dá para confirmar pela leitura. Escondidos: ignorar `pt-blocos-antigos.json`, e vale apagá-los um dia (peso e dois H1 na página). Visíveis: aplicar.
+- **Quem somos tem ainda dois blocos novos** com a mesma lista (`90998d09...` e `c88e3897...`). Ver se um deles está escondido. As trocas valem para os dois.
+- **Conselho Técnico** só existe no bloco antigo de Quem somos: se ele estiver escondido, o conselho não aparece no site.
+- **Newsletter:** na leitura, os campos do formulário em en, es e fr estão em português ("informe seu nome completo", "Aguarde..."). Pode haver script que troca. Se não houver, usar `formulario-newsletter.json`.
+- **Texto das fotos (alt):** as 8 fotos de Conhecendo a WAS têm o mesmo alt, "Expedição... Salar de Uyuni", nas 4 línguas em português. O alt do mapa de Onde estamos também só existe em português.
 
 ## Países
 Trocar a descrição de SEO do modelo `64deae254b5dc28b3180422e` em pt, en e es (tabela em `ANTES-DEPOIS.md`).
 
-## Páginas fixas
-1. Ler com `get_page_content` (só dados, sem abrir o site), nas 4 línguas, e salvar no formato de `backup-webflow/o-que-fazemos-2026-12-25/textos-antes.json`. Pedir todos os nós (`offset`, se passar de 100).
-
-| Página | page_id | Nome no montador |
-|---|---|---|
-| Conhecendo a WAS | `64deae254b5dc28b318041ec` | conhecendo |
-| O que fazemos | `64deae254b5dc28b318042a2` | o-que-fazemos |
-| Quem somos | `64deae254b5dc28b318042c3` | quem-somos |
-| Onde estamos | `64deae254b5dc28b318042a3` | onde-estamos |
-| Newsletter | `64deae254b5dc28b318041c1` | newsletter |
-| Contato | `64deae254b5dc28b3180425a` | (só ler; sem troca pronta) |
-
-`localeId` das páginas: en `6b084c5316d65d07bf2c66d0`, es `6b084c5316d65d07bf2c66d1`, fr `6b0db0cbbd280a2da6c9d11a`.
-2. `python3 -B monta_paginas.py <nome> <leitura.json>`. Escreve `nos-<página>-<língua>.json` e `LER-<página>.md`. Nas três últimas da lista com troca, "AVISO" quer dizer que o texto já mudou desde 22/12.
-3. Segunda leitura das 4 línguas, com as tabelas de tradução de `ANTES-DEPOIS.md`.
-4. en, es, fr: `update_static_content` com o conteúdo de `nos-*`. Português é a língua principal: trocar o texto do elemento pela ferramenta de elementos ou no Designer. Não testei essa gravação.
-
-## O que foi testado
-`testes_cms.py` e `testes_paginas.py`, sem rede, com os textos reais que o repositório tem: aplica, não muda nada na segunda vez, recusa texto diferente, rascunho e item que falta, e a trava da casa responde PODE GRAVAR. Todo teste usa cópias; o CMS de hoje não foi lido.
+## Refazer e testar
+`python3 -B testes_cms.py`, `python3 -B testes_paginas.py`: usam a leitura real, sem rede. Montar de novo: `monta_cms.py historico|autores <backup>` e `monta_paginas.py`. A proposta do Sete Cumes não trava mais a fila principal.
 
 ## Vistos fora destes lotes (não mexi)
 - Lote 7: Fernando Barros ("somado ao olhar", "dão destaques para"); vírgulas em Rapha Raine, Fred Furtado, Marlon Macarini, Ruver Bandeira e Entre Trilhas.
 - Lote 16: o país "Bangladeche" tem o nome no CMS; trocar lá também para "Bangladesh".
-- Os resumos do Histórico que viram descrição do Google são curtos demais em lançamento, Mike O'Shea, prevenção, Nepal, Uyuni e edital. Vale uma frase própria, como nas 10 já feitas.
-- As abas "Apoie!" e "Participe!" de Conhecendo a WAS estão escondidas pelo menu, mas o texto segue na página. Só corrigi a língua.
+- Resumos curtos demais para o Google em lançamento, Mike O'Shea, prevenção, Nepal, Uyuni e edital.
+- A página Contato não foi lida hoje (sem cópia nova).

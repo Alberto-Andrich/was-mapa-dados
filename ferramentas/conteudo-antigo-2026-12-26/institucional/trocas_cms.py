@@ -71,6 +71,9 @@ TROCAS = {
   ('trabalhar com baleias, e hoje realiza', 'trabalhar com baleias e hoje realiza'),
   ('do ciclone bomba que dificultou nossos trabalhos em Ilhabela e o fechamento', 'do ciclone bomba, que dificultou nossos trabalhos em Ilhabela, e o fechamento'),
   ('golfinhos pintados do Atlântico', 'golfinhos-pintados-do-atlântico')]},
+ (MIK, 'es'): {PH: [('Guió muchas expediciones', 'Guio muchas expediciones')]},
+ (PRE, 'en'): {PH: [('The unanimous consensus, stressed', 'The consensus, stressed')]},
+ (PRE, 'es'): {PH: [('El consenso unánime, subrayado', 'El consenso, subrayado')]},
  (BAL, 'es'): {PH: [('se estrene antes de 2025', 'se estrene a más tardar en 2025')]},
  ('alvanir-jornada-oliveira', 'pt'): {'sobre-o-autor': [('Jornada Submarina tendo, formado mais de 3500 novos', 'Jornada Submarina, tendo formado mais de 3.500 novos')]},
  ('pedro-hauck', 'pt'): {'sobre-o-autor': [('Em 2002 , fundou', 'Em 2002, fundou'), ('em geografia física, montanhista desde 1998', 'em geografia física e montanhista desde 1998')]},
@@ -80,10 +83,10 @@ TROCAS = {
  ('varios-fotografos', 'es'): {'name': [('Vários fotógrafos', 'Varios fotógrafos')]},
 }
 
-# PROPOSTA PARA O DONO: Sete Cumes sem o pedido de contribuição. Nunca entra na fila principal.
+# PROPOSTA PARA O DONO: Sete Cumes sem o pedido de contribuição. Nunca entra na fila principal, nem a trava.
+# O subtítulo ficou de fora: o de 26/12 já conta a história no passado.
 PROPOSTA = {
  'pt': {
-  'subtitulo': [('É com grande orgulho que apresentamos a você o projeto audacioso', 'Em 2017, apresentamos com grande orgulho o projeto audacioso')],
   'name': [('Embaixador da WAS na Índia busca apoio para projeto', 'o projeto do embaixador da WAS na Índia')],
   'tags': [('#ApoieAExploração ', ''), ('#SuporteMadhusudan ', '')],
   P: [('Agora pretende fazer os outros cumes mais altos de cada continente.', 'Na época, pretendia escalar também os pontos mais altos dos outros continentes.')],
@@ -93,7 +96,6 @@ PROPOSTA = {
   ('Este ano, Madhusudan já alcançou o cume', 'Naquele ano, Madhusudan já havia alcançado o cume'),
   ('Ao apoiar Madhusudan, você não apenas contribui para um feito histórico na exploração de montanhas, mas também ajuda a reforçar a missão da WAS de encorajar a exploração e celebração de nosso mundo. Convidamos você a se juntar a nós e Madhusudan nesta jornada emocionante e única. Faça uma contribuição e seja parte desta aventura extraordinária!', 'Com o projeto, Madhusudan buscava um feito histórico na exploração de montanhas e reforçava a missão da WAS de encorajar a exploração e a celebração do nosso mundo.')]},
  'en': {
-  'subtitulo': [('We are very proud to present the bold project', 'In 2017 we were very proud to present the bold project')],
   'name': [('WAS ambassador in India seeks support for his project', 'the project of the WAS ambassador in India')],
   'tags': [('#SupportExploration ', ''), ('#SupportMadhusudan ', '')],
   P: [('He now plans to climb the highest peaks on every other continent.', 'At the time, he also planned to climb the highest peaks on every other continent.')],
@@ -104,7 +106,6 @@ PROPOSTA = {
   ('This year Madhusudan has already reached the summit', 'That year Madhusudan had already reached the summit'),
   ('By supporting Madhusudan, you not only contribute to a historic feat of mountain exploration but also help strengthen the WAS mission of encouraging the exploration and celebration of our world. We invite you to join us and Madhusudan on this exciting, one-of-a-kind journey. Make a contribution and be part of this extraordinary adventure!', 'With the project, Madhusudan was pursuing a historic feat of mountain exploration and strengthening the WAS mission of encouraging the exploration and celebration of our world.')]},
  'es': {
-  'subtitulo': [('Con gran orgullo le presentamos el audaz proyecto', 'En 2017 presentamos con gran orgullo el audaz proyecto')],
   'name': [('el embajador de la WAS en la India busca apoyo para su proyecto', 'el proyecto del embajador de la WAS en la India')],
   'tags': [('#ApoyaLaExploración ', ''), ('#ApoyoAMadhusudan ', '')],
   P: [('Ahora quiere subir las cumbres más altas de los demás continentes.', 'En aquel momento, quería subir también las cumbres más altas de los demás continentes.')],
@@ -114,7 +115,6 @@ PROPOSTA = {
   ('Este año Madhusudan ya alcanzó la cumbre del Everest, lo que consolida', 'Ese año Madhusudan ya había alcanzado la cumbre del Everest, lo que consolidó'),
   ('Al apoyar a Madhusudan, usted no solo contribuye a una hazaña histórica de la exploración de montaña, sino que también ayuda a reforzar la misión de la WAS de fomentar la exploración y la celebración de nuestro mundo. Lo invitamos a acompañarnos a nosotros y a Madhusudan en este viaje emocionante y único. ¡Haga su aporte y sea parte de esta aventura extraordinaria!', 'Con el proyecto, Madhusudan buscaba una hazaña histórica de la exploración de montaña y reforzaba la misión de la WAS de fomentar la exploración y la celebración de nuestro mundo.')]},
  'fr': {
-  'subtitulo': [('C’est avec une grande fierté que nous vous présentons le projet audacieux', 'En 2017, c’est avec une grande fierté que nous avons présenté le projet audacieux')],
   'name': [('l’ambassadeur de la WAS en Inde cherche des soutiens pour son projet', 'le projet de l’ambassadeur de la WAS en Inde')],
   'tags': [('#SoutenezLExploration ', ''), ('#SoutienMadhusudan ', '')],
   P: [('Il veut maintenant atteindre les autres plus hauts sommets de chaque continent.', 'À l’époque, il voulait aussi atteindre les plus hauts sommets des autres continents.')],

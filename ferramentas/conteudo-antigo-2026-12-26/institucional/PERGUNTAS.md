@@ -8,11 +8,12 @@ Nada abaixo foi mudado no texto.
 4. **Documentário das baleias:** a página espera o filme "até 2025". Saiu? Qual a previsão, ou tiro a frase?
 
 ## Depois
-5. **Quem somos e Onde estamos:** quem continua na diretoria, nos conselhos e como embaixador? As duas listas não batem entre si (Canadá, Nova Zelândia, Peru e outras). Há conselheiros "ainda não nomeados" desde 2016.
+5. **Quem somos e Onde estamos:** quem continua na diretoria, nos conselhos e como embaixador? As duas listas não batem (Canadá, Nova Zelândia, Peru, Portugal e outras). Há conselheiros "ainda não nomeados" desde 2016.
 6. **Edital de 2022:** a eleição para 2022/2026 aconteceu? O edital continua público?
-7. **Nomes com duas grafias:** qual é a certa? Amanda ou Amanha Andrich; Fred ou Fredo Furtado; Sabrina ou Sabrinha Paschoal; Menato ou Menatto; Venditto ou Vendito; Alves ou Alvez; Zamariolli ou Zamarioli; Jia Jian ou Jiajian Koh; Rapha ou Raphael Raine; Will Gittens ou Guittens.
+7. **Nomes com duas grafias:** qual é a certa? Menato ou Menatto; Alves ou Alvez (Ronaldo); Jia Jian ou Jiajian Koh; Rapha ou Raphael Raine; Will Gittens ou Guittens. No bloco antigo de Quem somos há mais: Fredo Furtado, Sabrinha Paschoal, Tani Brotto, Vendito, Zamarioli e Zamariolli.
 8. **Prevenção de acidentes:** o texto da lista indica cursos e sites de dois palestrantes, de 2019. Mantém? Os sites não foram abertos.
-9. **Newsletter:** na cópia de 22/12, a pessoa autoriza a WAS "e seus parceiros" a mandar e-mails. Antes de ligar a Brevo, vale decidir se fica só a WAS.
-10. **Treinamento no Nepal:** "ensino médio e secundário" é a mesma coisa no Brasil. O francês diz os dois níveis (collège e lycée). Posso pôr "ensino fundamental e médio"?
-11. **Conhecendo, Segurança:** "ajudar na busca e também fornecer recursos": busca de quê? Busca e resgate, ou busca por segurança?
+9. **Newsletter:** nas 4 línguas, a pessoa autoriza a WAS "e seus parceiros" a mandar e-mails com "ofertas e promoções". Logo abaixo está escrito "Sem spam". Antes de ligar a Brevo, fica só a WAS?
+10. **Treinamento no Nepal:** "ensino médio e secundário" é a mesma coisa no Brasil. O inglês e o francês dizem os dois níveis. Posso pôr "ensino fundamental e médio"?
+11. **Conhecendo, Segurança:** "ajudar na busca e também fornecer recursos": busca de quê? O francês entendeu "operações de busca"; o inglês e o espanhol dizem só "ajudar".
 12. **O que fazemos:** a Adventure Sports Fair de 2018 teve quase vinte temas em cada um dos três dias, ou no total? O português deixa dúvida.
+13. **Pedidos de apoio ainda à vista** em Conhecendo a WAS (abas Participe!, Com você e Empresas): esconder também? Lista em `APOIO-VISIVEL.md`.
