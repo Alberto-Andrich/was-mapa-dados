@@ -62,3 +62,11 @@ O portal abre sozinho em 31/12, 20h59 de Brasília. Nada aqui impede a abertura.
 13. Quem assina com "/ WAS" é da organização? Nomes do Conselho para reler guias. O que a WAS oferece (70); parceiros (71); tom de "Os seis de Ata" (73); recorde do indiano (76b); Webflow, 20 mil itens (78); item 81.
 14. Mensagens ao Socci e à Coworka: já mandou?
 15. Posso apagar um lembrete vazio, criado por engano, com data de 2099?
+
+**Conferir também** a tabela "Abertas" de PENDENTES-ALBERTO.md e, em REVISAO-DECISOES.md, os números que ele deixou para ver no computador (1, 2, 3, 5, 11b, 12, 13, 17, 18, 35, 46 a 51, 55, 57 e 59), se ainda estiverem sem resposta.
+
+## L. Decisões dele que vencem na abertura
+- Google: se nenhum guia estiver relido por uma pessoa até 30/12, abrir com TODOS visíveis (25/12, 23h22). O mecanismo do porteiro fica desligado.
+- Espelho: ganha senha em 31/12, depois da abertura. Antes, conferir o que lê o espelho e perguntar a ele.
+- Texto "Um Amigo na Fronteira": falta o Arthur Simões mandar o certo.
+

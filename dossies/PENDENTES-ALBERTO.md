@@ -28,26 +28,22 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 71 | **COBRAR** | 23/12 15h42 | "Me lembre que eu preciso lembrar de algo que eu tenho que escrever para o site": esqueceu o quê | Perguntar se já lembrou  23/12 18h09: ainda não lembrou; acha que lembra quando relaxar |
 | 72 | Média | 24/12 07h39 | ChatGPT: lote 4 completo (Fawcett foi escrito por assistente nosso). Lote 5: casos 1 a 4 recebidos; faltam 5 a 10 | Mandar "continue" lá e colar as respostas aqui |
 | 73 | Média | 24/12 00h10 | Tom e tamanho da primeira história dos Sobreviventes, "Os seis de ʻAta" (/survivors/six-tongans-ata-island) | Dizer se está bom |
-| 74 | **Alta** | 24/12 07h39 | Abertura em 31/12: mostrar ao Google primeiro só os guias já relidos por uma pessoa e liberar os outros aos poucos (recomendado) | Sim ou não |
 | 75 | **Alta** | 24/12 07h39 | Quem do Conselho Editorial pode reler guias (5 por semana cada um já ajuda). O Claude prepara a ficha de leitura | Nomes |
-| 76 | Média | 24/12 07h45 | Página "Como fazemos": como a WAS pesquisa, usa IA, confere e corrige. Ajuda o leitor e o Google a confiar | Sim ou não |
-| 77 | Média | 24/12 07h45 | 158 fichas de /staff sem descrição: tirar da busca do Google (continuam no site) | Sim ou não |
 | 78 | Média | 24/12 07h45 | Perguntar ao suporte do Webflow se as línguas contam no limite de 20.000 itens do CMS (o texto da pergunta, em inglês, o Claude prepara) | Mandar a pergunta |
 | 79 | **COBRAR** (hoje à tarde ou 26/12) | 25/12 09h57 | Fotos de Marrakech para a galeria vazia. Ele: "mando sim, mas não posso agora; pode me cobrar hoje mais à tarde ou amanhã" | Mandar as fotos |
 | 80 | Média | 25/12 09h57 | **A FAZER: texto dos 13 programas da WAS**, escondidos em "O que fazemos" por ordem dele até terem descrição: Ambassadors Program, Mais Verde Que Nunca, WASbases, WAScamp, WAScampus, WASconservation, WASculture, WASchampions, WASbrothers, WASlives, WAS Official Expeditions, WASrescue, WASscience | Uma ou duas frases de cada um, quando puder |
 | 81 | Média | 25/12 09h57 | **Reportagem Huni Kuin fora do ar por ordem dele**: precisa ser mais bem trabalhada. A galeria (26 quadros) também espera. Sobre o direito das imagens: "acho que temos" (confirmar antes de voltar) | Dizer o que quer melhorar; confirmar o direito das imagens |
 | 82 | Depois do lançamento (**COBRAR** em janeiro) | 25/12 11h41 | **29 textos do blog antigo FORA DO SITE por ordem dele**: "todos vão ficar fora por enquanto; anote para me cobrar depois, ver quais vão entrar e onde; textos antigos não nos interessam agora". Inclui a matéria antiga de Marrakech. Nada apagado: backup-webflow/textos-gerais-fora-2026-12-25/LEIA.md | Em janeiro: escolher quais entram e onde |
 | 83 | **Alta** | 25/12 09h57 | Migrações humanas: proposta mostrada na tela em 25/12 (15 temas; dossiês em ESTUDO-MIGRACOES) | Dizer quais aprova |
-| 84 | Média | 25/12 09h57 | Ano de nascimento de Beto Pandiani: ele já perguntou, sem resposta (época de festas) | Avisar quando souber |
-| 85 | **Alta** (até 30/12) | 25/12 11h | "Uma foto, uma história", 5 histórias retidas. De Volta às Origens da Terra (texto dele): três trocas de geologia. Onça-pintada: tirar "20 mil", sem fonte. Nos Trilhos da Vida: aviso de não deitar nem andar em trilhos. Caiaque vs Lava e As Aparências Enganam: dúvidas de data com os autores | Dizer "pode aplicar"; perguntar as datas ao Alexandre Socci (2012 ou 2013?) e ao Arthur Simões (ataque aos espanhóis no Iêmen) |
-| 86 | Média | 25/12 11h | O Arco de Pedras Secas: trocar "final da pandemia, em 2021" por "Era 2021, em plena pandemia"? Lud Ivo é "o modelo" ou "a modelo"? | Responder |
 | 87 | Média | 25/12 11h | Arthur Simões: texto certo de "Um Amigo na Fronteira" (o que está lá é o de "Nos Trilhos da Vida") | Pedir ao Arthur |
 | 88 | Média | 25/12 11h | West Coast Trail: guia pronto, falta ler um boletim do parque que recusa o nosso leitor: https://parks.canada.ca/pn-np/bc/pacificrim/bulletins/6F9E8E5E-90C4-46AA-8AED-64C5FADCBD45 | Abrir e mandar a captura |
-| 89 | Média | 25/12 11h | As 2 fotos da matéria Huni Kuin na página do livro Una Isi Kayawa | Ficam ou saem? |
-| 90 | **Alta** (até 30/12) | 25/12 11h55 | "Um Amigo na Fronteira" e as 5 histórias retidas ainda abrem com o texto antigo, em português, pelas páginas de autor, pelo endereço direto e pela busca. Tirar do site, como os 29, até ficarem certas? | Sim ou não |
-| 91 | **Alta** (até 30/12) | 25/12 13h | Ícone do Facebook no rodapé leva à página antiga, que a WAS não tem mais | Tirar até a página nova existir? Sim ou não |
-| 92 | **Alta** (até 30/12) | 25/12 13h | /world/itineraries é ferramenta marcada como "teste" e em francês abre em português | Esconder no dia 31? Sim ou não |
-| 93 | Média | 25/12 14h30 | Ícone das cidades e lugares históricos (Dubrovnik, Éfeso, Fez, Varanasi e outros): hoje usam o de expedição | Fazer ícones próprios, como muralha e templo? |
+| 94 | **Alta** (até 30/12) | 26/12 19h20 | O quadro no fim das páginas diz que "o Conselho Editorial revisa por amostragem" | Já acontece hoje? Se não, trocar por "Conferimos por amostragem"? |
+| 95 | **Alta** (até 30/12) | 26/12 17h59 | Explorador WAS ou aventureiro, um a um (dossies/LISTA-EXPLORADORES-AVENTUREIROS.md) | Decidir os nomes que faltam |
+| 96 | **Alta** | 26/12 18h31 | Léo Papini: prévia com as fotos e legendas | Mandar o link a ele e trazer as respostas |
+| 97 | **Alta** (28/12) | 26/12 16h28 | Endereço da WAS na newsletter (Coworka) | Ligar, contratar e mandar o endereço |
+| 98 | **Alta** (até 30/12) | 26/12 13h54 | Formulários de colaboradores: prazos, live e parceiro, leitura do jurídico | Responder; sem o jurídico, abre só "Quero colaborar" |
+| 99 | Média | 26/12 19h44 | Valter Patrial e o Instituto Passo da Panthera | Trazer a resposta dele |
+| 100 | Baixa | 26/12 20h20 | Todas as outras perguntas: RELATORIO-PENDENCIAS-2026-12-26-2020.md, parte K | Responder quando puder |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
 
@@ -127,6 +123,22 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 - Resolvida 21/12 09h41: B21 — Alberto aprovou os mapinhas da Burocracia 1.0.21 ("Agora os mapinhas ficaram corretos").
 - Resolvidas 21/12 09h57: B22 (propostas do Plantão) e B3 (Radar) — Alberto: "Plantão e radar estão resolvidos".
 - 21/12 09h57: B20 (capa no Designer) e C18 (wasreportagenshome na home) ficam para quando Alberto estiver no computador; ele avisa e decidimos juntos. Não cobrar nos lembretes.
+
+
+### Tiradas da tabela em 26/12, 20h20 (já respondidas entre 25/12 19h37 e 26/12; ver DECISOES-ALBERTO.md)
+| # | Prior. | Desde | O quê | Ação |
+|---|---|---|---|---|
+| 74 | **Alta** | 24/12 07h39 | Abertura em 31/12: mostrar ao Google primeiro só os guias já relidos por uma pessoa e liberar os outros aos poucos (recomendado) | Sim ou não |
+| 76 | Média | 24/12 07h45 | Página "Como fazemos": como a WAS pesquisa, usa IA, confere e corrige. Ajuda o leitor e o Google a confiar | Sim ou não |
+| 77 | Média | 24/12 07h45 | 158 fichas de /staff sem descrição: tirar da busca do Google (continuam no site) | Sim ou não |
+| 84 | Média | 25/12 09h57 | Ano de nascimento de Beto Pandiani: ele já perguntou, sem resposta (época de festas) | Avisar quando souber |
+| 85 | **Alta** (até 30/12) | 25/12 11h | "Uma foto, uma história", 5 histórias retidas. De Volta às Origens da Terra (texto dele): três trocas de geologia. Onça-pintada: tirar "20 mil", sem fonte. Nos Trilhos da Vida: aviso de não deitar nem andar em trilhos. Caiaque vs Lava e As Aparências Enganam: dúvidas de data com os autores | Dizer "pode aplicar"; perguntar as datas ao Alexandre Socci (2012 ou 2013?) e ao Arthur Simões (ataque aos espanhóis no Iêmen) |
+| 86 | Média | 25/12 11h | O Arco de Pedras Secas: trocar "final da pandemia, em 2021" por "Era 2021, em plena pandemia"? Lud Ivo é "o modelo" ou "a modelo"? | Responder |
+| 89 | Média | 25/12 11h | As 2 fotos da matéria Huni Kuin na página do livro Una Isi Kayawa | Ficam ou saem? |
+| 90 | **Alta** (até 30/12) | 25/12 11h55 | "Um Amigo na Fronteira" e as 5 histórias retidas ainda abrem com o texto antigo, em português, pelas páginas de autor, pelo endereço direto e pela busca. Tirar do site, como os 29, até ficarem certas? | Sim ou não |
+| 91 | **Alta** (até 30/12) | 25/12 13h | Ícone do Facebook no rodapé leva à página antiga, que a WAS não tem mais | Tirar até a página nova existir? Sim ou não |
+| 92 | **Alta** (até 30/12) | 25/12 13h | /world/itineraries é ferramenta marcada como "teste" e em francês abre em português | Esconder no dia 31? Sim ou não |
+| 93 | Média | 25/12 14h30 | Ícone das cidades e lugares históricos (Dubrovnik, Éfeso, Fez, Varanasi e outros): hoje usam o de expedição | Fazer ícones próprios, como muralha e templo? |
 
 ## 22/12, 12h: domínio no Cloudflare
 - Nameservers trocados na Locaweb às 11h44 (drew e savanna.ns.cloudflare.com). 29 registros importados, todos em cinza. Aguardando "Active".
