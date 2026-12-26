@@ -526,3 +526,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 26/12, madrugada: ferramentas/respostas-2026-12-25/ PRONTO, não aplicado: fila 9 (Huni Kuin), fila 11 (Pedras Secas), mapa v104 (fechamentos e regras em 33 guias), 2 mensagens entregues a ele na conversa. Aplicar junto com a rodada de 26/12, depois de segundo leitor.
 - A CONFERIR (segurança): Everest, Annapurna e a ficha do Kilimanjaro no mapa não dizem que guia é obrigatório; o do Sagarmatha diz. Abrir fonte oficial.
 - 26/12, 07h16: rodada grande de respostas dele, ver DECISOES-ALBERTO.md. Explicar 25, 26, 38, 39 e 56.
+## 26/12/2026, manhã (chat 79)
+- até 07h36: PUBLICADO 2 vezes (espelho e oficial, atrás do porteiro): guia obrigatório (Everest, Annapurna, Sagarmatha, Kilimanjaro no mapa), mapa v104 (33 guias com fechamentos e regras), menu 3.60 (grava was_lg), capa de Petra, altitude do Larkya La, links homônimos (siteregistrados 1.0.2), mosaico da Home 1.0.6, link das galerias em en e es, livro Una Isi Kayawa sem as 2 fotos, Arco de Pedras Secas, 64 descrições para o Google. Desfazer: backup-webflow/rodada-2026-12-26/LEIA.md. Visto no espelho por um assistente (12 páginas).
+- FALTA desta rodada: porteiro novo (língua por país, noindex das 158 fichas, 52 endereços antigos).
+- INVESTIGAR: título do Histórico branco sobre fundo claro na primeira abertura (tema claro); Esc fecha o menu mas deixa o X no botão; capa do livro Una Isi Kayawa pequena e borrada; "via" sem acento em créditos em espanhol; "Upside Down" cita história retida.
