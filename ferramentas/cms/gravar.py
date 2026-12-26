@@ -29,20 +29,21 @@ import re as _re
 def pessoal(k):  # 26/12/2026: pega tambem telefone-para-informacoes, email-do-autor etc.
     k = k.lower().replace('_', '-')
     return k in PESSOAIS or any(p in ('email', 'telefone', 'celular', 'whatsapp', 'cpf', 'rg') for p in k.split('-')) or 'e-mail' in k
+def limpa(k, v): return '(fora da copia: dado pessoal, o repositorio e publico)' if v and pessoal(k) else sem_email(v)  # 26/12/2026: so para o arquivo da copia
 def sem_email(v):  # e-mail de terceiros no meio do texto nao entra na copia; o item fica fora da trava (NAO GRAVE) e se grava por outro caminho
     if not isinstance(v, str): return v
-    return _re.sub(r'[\w.+-]+@(?!worldadventuresociety\.org)[\w-]+(?:\.[\w-]+)+', '(e-mail fora da copia)', v)
+    return _re.sub(r'[\w.+-]+@(?!worldadventuresociety\.org)(?!\d+x\.)[\w-]+(?:\.[\w-]+)+', '(e-mail fora da copia)', v)
 antes = []
 for it in itens:
     r = api('GET', f"/collections/{col}/items/{it['id']}?cmsLocaleId={it['cmsLocaleId']}", falta_ok=True)
     if r is None: it['_novo'] = True; antes.append({'id': it['id'], 'cmsLocaleId': it['cmsLocaleId'], 'novo': True}); print('falta a língua (será criada)', it['cmsLocaleId'], flush=True); time.sleep(1.1); continue
-    fd = {k: ('(fora da copia: dado pessoal, o repositorio e publico)' if v and pessoal(k) else sem_email(v)) for k, v in (r.get('fieldData') or {}).items()}  # 26/12/2026
+    fd = r.get('fieldData') or {}  # o texto verdadeiro fica so na memoria: as trocas sao feitas sobre ele
     antes.append({'id': it['id'], 'cmsLocaleId': it['cmsLocaleId'], 'fieldData': fd, 'isDraft': r.get('isDraft')})
     print('lido', it['id'], it['cmsLocaleId'], 'corpo atual:', len((r.get('fieldData') or {}).get('corpo') or ''), flush=True)
     time.sleep(1.1)
 os.makedirs('backup-webflow/cms-gravar', exist_ok=True)
 nome = os.path.basename(arq).rsplit('.', 1)[0]
-with gzip.open(f"backup-webflow/cms-gravar/{nome}-{time.strftime('%H%M')}.json.gz", 'wt', encoding='utf-8') as g: json.dump(antes, g, ensure_ascii=False)
+with gzip.open(f"backup-webflow/cms-gravar/{nome}-{time.strftime('%H%M')}.json.gz", 'wt', encoding='utf-8') as g: json.dump([dict(a, fieldData={k: limpa(k, v) for k, v in a['fieldData'].items()}) if 'fieldData' in a else a for a in antes], g, ensure_ascii=False)
 ruins = []  # trava (24/12, chat 75): item com "trocas" (antes/depois) so grava se cada "antes" existir UMA vez no corpo atual; a troca e feita sobre o texto atual
 for it, bk in zip(itens, antes):
     if not it.get('trocas') or bk.get('novo'): continue
