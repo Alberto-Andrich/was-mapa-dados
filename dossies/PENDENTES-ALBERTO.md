@@ -537,3 +537,4 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 26/12: avisos dos 14 guias graves ESCRITOS (fila avisos-14-2026-12-26), em segunda leitura; não gravados. PERGUNTA 63: Filmoteca, 3 filmes "em teste" com direitos em avaliação: tirar o botão de assistir até confirmar?
 - PERGUNTA 64 (26/12, 08h20): ele perguntou de uma "conexão" da planilha dos 503; confirmar se é ligar a planilha à página de revisão do portal.
 - 26/12, 08h15: 52 e 53 RESPONDIDAS na conversa. No site e no repositório entra só o ano: Beto Pandiani 1957, Flávio Leão 1947.
+- 26/12, 08h22: Socci respondeu sobre Caiaque vs Lava (ferramentas/uma-foto/caiaque-vs-lava/). Texto novo em preparo; MOSTRAR ao Alberto antes de publicar. Falta a resposta do aviso (item 4) e a resposta do Arthur.
