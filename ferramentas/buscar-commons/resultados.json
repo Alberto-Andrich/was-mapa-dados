@@ -1,32 +1,72 @@
 [
  {
-  "q": "Gorilla beringei graueri",
-  "k": "0b84e17846",
-  "t": "File:Eastern Lowland Gorilla Infant in Kahuzi Biega National Park.jpg",
-  "lic": "CC BY 2.0",
-  "w": 4312,
-  "h": 2988,
-  "autor": "Joe McKenna from San Diego, California",
-  "desc": "Photo of  Cimanuka Group, Eastern Lowland Gorilla taken on another day of trekking in Kahuzi-Biega National Park.  The Cimankua group currently has 37 members and is dominated by a sole Silverback.  B"
+  "q": "Pan troglodytes verus",
+  "k": "f86fa7e90c",
+  "t": "File:6x8IMG 7169.jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 1640,
+  "h": 2186,
+  "autor": "Aram Kazandjian",
+  "desc": "Sierra Leone National Animal"
  },
  {
-  "q": "Gorilla beringei graueri",
-  "k": "b5f159e8f1",
-  "t": "File:Kahuzi gorilla.jpg",
-  "lic": "Public domain",
-  "w": 1582,
-  "h": 1800,
-  "autor": "J. Flynn",
-  "desc": "A mountain gorilla in the Kahuzi-Biega Reserve, Democratic Republic of the Congo"
+  "q": "Pan troglodytes verus",
+  "k": "2a95992366",
+  "t": "File:Magdeburg, Zoo, Schimpanse.jpg",
+  "lic": "CC BY 4.0",
+  "w": 3456,
+  "h": 5184,
+  "autor": "Dguendel",
+  "desc": "Magdeburg, Zoo, chimpanzee"
  },
  {
-  "q": "Gorilla beringei graueri",
-  "k": "ce9fb17fe8",
-  "t": "File:Range of the 4 gorilla subspecies and the Congo River.jpg",
+  "q": "Pan troglodytes verus",
+  "k": "2d13090330",
+  "t": "File:Pan troglodytes verus 111187.jpg",
+  "lic": "CC0",
+  "w": 1875,
+  "h": 2048,
+  "autor": "Scott Loarie",
+  "desc": "West African Chimpanzee (Pan troglodytes verus) in Côte d'Ivoire"
+ },
+ {
+  "q": "Pan troglodytes verus",
+  "k": "ca94cd66e9",
+  "t": "File:Pan troglodytes verus 351293856.jpg",
+  "lic": "CC BY 4.0",
+  "w": 2048,
+  "h": 1365,
+  "autor": "Ben Costamagna",
+  "desc": "West African Chimpanzee (Pan troglodytes verus) in the Gambia"
+ },
+ {
+  "q": "Pan troglodytes verus",
+  "k": "d9105ec390",
+  "t": "File:Pan troglodytes verus 358759110.jpg",
+  "lic": "CC BY 4.0",
+  "w": 2048,
+  "h": 1365,
+  "autor": "Ben Costamagna",
+  "desc": "West African Chimpanzee (Pan troglodytes verus) in the Gambia"
+ },
+ {
+  "q": "Pan troglodytes verus",
+  "k": "9cf7927474",
+  "t": "File:Range of the 4 chimp subspecies and bonobo.jpg",
   "lic": "CC BY-SA 4.0",
   "w": 1920,
   "h": 1080,
-  "autor": "Derivative work by Textbook Travel Original work by Fobos92",
-  "desc": "Range of the 4 gorilla subspecies and the Congo River"
+  "autor": "Derivative work by Textbook Travel Original work by:\n\n\nLuis Fernández García\nAlphathon and Eric Gaba\n",
+  "desc": "Range of the 4 chimp subspecies and bonobo"
+ },
+ {
+  "q": "Pan troglodytes verus",
+  "k": "5bac9f5906",
+  "t": "File:Westafrikanischer Schimpanse (Zoo Magdeburg).jpg",
+  "lic": "CC BY-SA 4.0",
+  "w": 5152,
+  "h": 3864,
+  "autor": "Fiver, der Hellseher",
+  "desc": "Westafrikanischer Schimpanse  (Pan troglodytes verus)  im  Zoo Magdeburg"
  }
 ]
