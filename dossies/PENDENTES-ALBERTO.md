@@ -538,3 +538,5 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - PERGUNTA 64 (26/12, 08h20): ele perguntou de uma "conexão" da planilha dos 503; confirmar se é ligar a planilha à página de revisão do portal.
 - 26/12, 08h15: 52 e 53 RESPONDIDAS na conversa. No site e no repositório entra só o ano: Beto Pandiani 1957, Flávio Leão 1947.
 - 26/12, 08h22: Socci respondeu sobre Caiaque vs Lava (ferramentas/uma-foto/caiaque-vs-lava/). Texto novo em preparo; MOSTRAR ao Alberto antes de publicar. Falta a resposta do aviso (item 4) e a resposta do Arthur.
+- 26/12, 08h40: PERGUNTA 65 (alta, até 30/12): Caiaque vs Lava PRONTO e NÃO aplicado (4 línguas, 11 cartões, porteiro por último; ordem em ferramentas/uma-foto/caiaque-vs-lava/LEIA.md). Falta o aceite do Alberto no texto, mostrado na conversa.
+- 26/12, 08h50: segunda rodada no espelho, em conferência na tela; ficha do fundador gravada (4/4 iguais). Achado: "Upside Down" ainda diz "Kilauea National Park" (é Hawaiʻi Volcanoes National Park); corrigir.
