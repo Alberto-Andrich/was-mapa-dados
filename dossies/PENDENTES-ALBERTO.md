@@ -615,3 +615,6 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - Regra geral: tirar do site nomes de filhos crianças dos aventureiros (Carolina; a filha de Roy e Michelle no mapa)? Recomendado: sim.
 - 301 ou 302 mil km de Roy e Michelle também no livro e na reportagem? (as voltas do site deles somam 302.484)
 - Manter as lesões da Karina e o dedo perdido do Madhusudan? "Exploradores WAS" em Guilherme, Roy/Michelle e Valter é de propósito? Aviso no cartão do Afeganistão?
+## 26/12, 16h15 — LOTE E DOS AVENTUREIROS: perguntas ao Alberto
+- Waldemar Niclevicz "primeiro brasileiro no Everest": Michel Vincent chegou ao cume em 7/10/1992 (Himalayan Database, como francês; há relato de dupla nacionalidade). Como dizer? Sugestão: "primeiro brasileiro" com a nota da outra versão (regra: fontes divergentes, mostrar as duas).
+- Tirar o nome da noiva do Marco Brotto e a casa e rotina do Waldemar? Marcos Palhares ainda é do Conselho? Marco Brotto ainda é embaixador?
