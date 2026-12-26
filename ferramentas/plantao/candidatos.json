@@ -1,13 +1,13 @@
 {
- "gerado": "2026-12-26T17:47+00:00",
+ "gerado": "2026-12-26T22:12+00:00",
  "status": {
-  "sd-sci": "ok 40 de 60",
-  "sd-env": "ok 31 de 60",
-  "conv": "ok 4 de 25",
+  "sd-sci": "ok 42 de 60",
+  "sd-env": "ok 33 de 60",
+  "conv": "ok 3 de 25",
   "mongabay": "ok 26 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
-  "deeperblue": "ok 24 de 30",
+  "deeperblue": "ok 23 de 30",
   "divemag": "ok 9 de 10",
   "scubadiving": "ok 0 de 10",
   "nasa-news": "ok 10 de 10",
@@ -21,6 +21,18 @@
  },
  "itens": [
   {
+   "id": "06bf229c43",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "The Year in Sport Climbing: 2026’s Biggest Sends",
+   "link": "https://gripped.com/profiles/the-year-in-sport-climbing-2026s-biggest-sends/",
+   "data": "2026-12-26T22:01:54+00:00",
+   "desc": "Here are the top ascents of the year, including 5.15c and 5.15d repeats and first ascents The post The Year in Sport Climbing: 2026’s Biggest Sends appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
    "id": "0e5293cb17",
    "feed": "gripped",
    "fonte": "Gripped",
@@ -30,6 +42,42 @@
    "link": "https://gripped.com/news/new-740-metre-ice-climb-adventure-in-greece/",
    "data": "2026-12-26T14:52:10+00:00",
    "desc": "The multi-pitch WI5 M3+ is the first of its kind in the area. The climbers waited years for conditions to line up just right The post New 740-metre Ice Climb Adventure in Greece appeared first on Gripped Magazine .",
+   "img": ""
+  },
+  {
+   "id": "c17a49148f",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "data": "2026-12-26T13:54:53+00:00",
+   "desc": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+   "img": ""
+  },
+  {
+   "id": "9061e6ea95",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Scientists discover a surprising reason why your heart can’t heal itself",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+   "data": "2026-12-26T12:50:01+00:00",
+   "desc": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating. Unlocking this suppressed ability could eventually lead to new ways of repairing damaged hearts.",
+   "img": ""
+  },
+  {
+   "id": "023c9c00d3",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "James Webb spots a monster black hole from the dawn of time",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261214215237.htm",
+   "data": "2026-12-26T10:08:27+00:00",
+   "desc": "Astronomers have discovered the most distant quasar ever seen, shining just 630 million years after the Big Bang. Confirmed by the James Webb Space Telescope, it contains a supermassive black hole hundreds of millions of times heavier than the Sun. Its enormous size suggests that early black holes may have grown at astonishing speeds or started life much larger than expected.",
    "img": ""
   },
   {
@@ -45,6 +93,18 @@
    "img": ""
   },
   {
+   "id": "6a5bbe46ed",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Arctic sea ice is hiding far more life than scientists expected",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+   "data": "2026-12-26T06:29:17+00:00",
+   "desc": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding ground, and nursery, revealing its previously underestimated importance to ocean life.",
+   "img": ""
+  },
+  {
    "id": "acfaf643d0",
    "feed": "nasa-news",
    "fonte": "NASA",
@@ -54,6 +114,18 @@
    "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
    "data": "2026-12-26T05:05:00+00:00",
    "desc": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by […]",
+   "img": ""
+  },
+  {
+   "id": "4252d73cfe",
+   "feed": "sd-sci",
+   "fonte": "ScienceDaily",
+   "cat": "terra",
+   "lic": "com",
+   "titulo": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+   "link": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+   "data": "2026-12-26T04:28:36+00:00",
+   "desc": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved 100-million-year-old fossil, officially named Tomlinsoniella pedicellata.",
    "img": ""
   },
   {
@@ -658,7 +730,7 @@
   },
   {
    "id": "d0ede57ded",
-   "feed": "sd-sci",
+   "feed": "sd-env",
    "fonte": "ScienceDaily",
    "cat": "terra",
    "lic": "com",
@@ -1006,7 +1078,7 @@
   },
   {
    "id": "a9d5510134",
-   "feed": "sd-sci",
+   "feed": "sd-env",
    "fonte": "ScienceDaily",
    "cat": "terra",
    "lic": "com",
@@ -1075,18 +1147,6 @@
    "data": "2026-12-21T19:57:00+00:00",
    "desc": "SpaceX’s Super Heavy Booster 24 is seen during transport to Launch Complex 39A, Thursday, Dec. 17, 2026, at NASA’s Kennedy Space Center in Florida.",
    "img": "https://www.nasa.gov/wp-content/uploads/2026/12/nhq20261217-admin-0004orig.jpg"
-  },
-  {
-   "id": "ffeea16e37",
-   "feed": "gripped",
-   "fonte": "Gripped",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Michaela Kiersch Sending Juneru V15",
-   "link": "https://gripped.com/news/michaela-kiersch-sending-juneru-v15/",
-   "data": "2026-12-21T19:54:06+00:00",
-   "desc": "The American climber sent the Spanish problem in a single session on her 32nd birthday The post Michaela Kiersch Sending Juneru V15 appeared first on Gripped Magazine .",
-   "img": ""
   },
   {
    "id": "6518d6135c",
@@ -1378,7 +1438,7 @@
   },
   {
    "id": "54444c6ff5",
-   "feed": "sd-sci",
+   "feed": "sd-env",
    "fonte": "ScienceDaily",
    "cat": "terra",
    "lic": "com",
@@ -1890,30 +1950,6 @@
    "link": "https://theconversation.com/those-three-arrows-dont-always-mean-your-christmas-packaging-can-be-recycled-298723",
    "data": "2026-12-15T22:33:26+00:00",
    "desc": "One of the world’s most familiar packaging symbols can mislead consumers about recyclability, even when businesses have no intention of doing so.",
-   "img": ""
-  },
-  {
-   "id": "6824125325",
-   "feed": "conv",
-   "fonte": "The Conversation",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Blind cave shrimp and other strange creatures are hiding underground in WA. How did they get there?",
-   "link": "https://theconversation.com/blind-cave-shrimp-and-other-strange-creatures-are-hiding-underground-in-wa-how-did-they-get-there-290052",
-   "data": "2026-12-15T19:05:38+00:00",
-   "desc": "Only four decades ago we didn’t know these curious cave-dwellers – known as subterranean fauna – even existed in Australia.",
-   "img": ""
-  },
-  {
-   "id": "7e15e9648e",
-   "feed": "deeperblue",
-   "fonte": "DeeperBlue",
-   "cat": "oceanos",
-   "lic": "com",
-   "titulo": "Sei Whale Moves From Endangered To Vulnerable",
-   "link": "https://www.deeperblue.com/sei-whale-moves-from-endangered-to-vulnerable/",
-   "data": "2026-12-15T18:00:00+00:00",
-   "desc": "The sei whale is showing signs of recovery after decades of international protection, according to the latest IUCN Red List update.",
    "img": ""
   },
   {
