@@ -550,3 +550,4 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - PERGUNTAS DO CONTEÚDO ANTIGO (26/12): (67) quem ainda é diretor, conselheiro e embaixador; houve eleição depois do mandato 2022/2026? (68) o edital de 2022 fica público? (69) qual foi o décimo Adventure Crossroads: AMAN (março de 2017) ou Vitória (junho de 2017)? (70) o que a WAS oferece hoje a empresas e escolas? (71) quais dos 13 parceiros continuam? (72) o livro "Fotografia Extrema - Ártico" ainda sai pela WAS? Quadro: ferramentas/conteudo-antigo-2026-12-26/.
 - 26/12, 09h13: TERCEIRA RODADA PUBLICADA (oficial 2x); contagem certa antes e depois, 4 línguas. Leve, a ver: /films/grass, alto do chapéu na borda no computador.
 - PERGUNTAS das galerias antigas (10): ferramentas/conteudo-antigo-2026-12-26/galerias/PERGUNTAS.md.
+- 26/12, 09h25: 16 galerias antigas CORRIGIDAS no CMS (24 itens-língua, 140 correções, segunda leitura feita); esperam a próxima publicação.
