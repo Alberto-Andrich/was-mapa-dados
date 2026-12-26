@@ -1,31 +1,19 @@
-"""Testes sem rede. O que fazemos: leitura real das 4 línguas. Conhecendo: árvore real de 25/12 em português. As VELHAS: cópia de 22/12."""
-import copy, gzip, html, json, re
+"""Testes sem rede, com a leitura REAL das 5 páginas em 4 línguas (26/12). Uso: python3 -B testes_paginas.py"""
+import copy, json, re
 import monta_paginas as M
-R = M.AQUI + '/../../../backup-webflow/'
-def arvore():
-    ns = []
-    def txt(n): return n['textContent'] if n.get('type') == 'String' else '<br>' if n.get('type') == 'LineBreak' else (lambda c: f'<strong>{c}</strong>' if n.get('type') == 'Strong' else c)(''.join(txt(c) for c in n.get('children', []) if isinstance(c, dict)))
-    def anda(n):
-        if isinstance(n, dict):
-            f = n.get('children') or []
-            if any(isinstance(c, dict) and c.get('type') == 'String' for c in f): ns.append({'type': 'text', 'id': n['id']['element'], 'text': {'html': '<p>' + ''.join(txt(c) for c in f if isinstance(c, dict)) + '</p>'}}); return
-            for v in n.values(): anda(v)
-        elif isinstance(n, list): [anda(v) for v in n]
-    anda(json.load(open(R + 'consertos-2026-12-25/meet-the-was-elementos.json'))); return ns
-def copia(f):
-    t = re.sub(r'(?s)<(script|style).*?</\1>', '', gzip.open(R + f'oficial-antigo-2026-12-22/{f}.gz', 'rt').read())
-    return [{'type': 'text', 'id': str(i), 'text': {'html': x}} for i, x in enumerate(re.split(r'<(?!br|/?strong|/?a\b)[^>]+>', t[t.index('<body'):])) if x.strip()]
-L = {'o-que-fazemos': json.load(open(R + 'o-que-fazemos-2026-12-25/textos-antes.json')), 'conhecendo': [{'label': 'pt', 'result': {'nodes': arvore()}}],
-     'quem-somos': [{'label': 'pt', 'result': {'nodes': copia('sobre-a-was_quem-somos')}}], 'onde-estamos': [{'label': 'pt', 'result': {'nodes': copia('sobre-a-was_onde-estamos')}}],
-     'newsletter': [{'label': 'pt', 'result': {'nodes': copia('contato_cadastrar-mailing')}}]}
-for pg, l in L.items():
-    s, e, a, ler = M.monta(pg, l); assert not e, e; a = [x for x in a if 'faltam línguas' not in x]; print(pg, {k: len(v) for k, v in s.items()}, 'avisos:', a); assert not a
-    l2 = copy.deepcopy(l)
+for pg in M.PAGINAS:
+    if pg == 'contato': continue
+    l = json.load(open(f'{M.LEIT}/{pg}.json')); s, ant, e, _ = M.monta(pg, l); assert not e, e
+    l2 = copy.deepcopy(l); tot = 0
     for b in l2:
-        nv = {x['nodeId']: x['text'] for x in s[b['label']]}
+        nv = {x['nodeId']: x.get('html_novo') or x['text'] for x in s.get(b['label'], []) + (ant if b['label'] == 'pt' else [])}; tot += len(nv)
         for n in b['result']['nodes']:
-            if n['id'] in nv: n['text']['html'] = nv[n['id']]
-    s2, e2, _, _ = M.monta(pg, l2); assert not e2 and not any(s2.values()), (e2, s2)
-    if pg not in M.VELHAS:
-        l3 = copy.deepcopy(l); [n['text'].update(html='<p>outro</p>') for n in l3[0]['result']['nodes'] if n['type'] == 'text']; assert M.monta(pg, l3)[1]
-print('rodar de novo não muda nada; texto diferente é recusado: ok')
+            if n['id'] in nv: n['text']['html'] = nv.pop(n['id'])
+        for i, v in nv.items(): b['result']['nodes'].append({'type': 'text', 'id': i, 'text': {'html': v}}); b['result']['pagination']['total'] += 1
+    s2, a2, e2, _ = M.monta(pg, l2); assert not s2 and not a2 and all('nó novo' in x for x in e2), (pg, s2, e2)
+    for x in s.get('pt', []):
+        assert x['texto_antigo'] != x['texto_novo'] and x['texto_antigo'] in M.limpo(next(n['text']['html'] for n in l[0]['result']['nodes'] if n['id'] == x['nodeId']))
+        assert not x['formatacao_interna'] or x.get('por_partes'), ('formatado sem partes', pg, x['nodeId'])
+    l3 = copy.deepcopy(l); [n['text'].update(html='<p>outro</p>') for n in l3[0]['result']['nodes'] if n['type'] == 'text']; assert M.monta(pg, l3)[2]
+    l4 = copy.deepcopy(l); l4[1]['result']['nodes'].pop(); assert M.monta(pg, l4)[2]
+    print(pg, 'ok', tot, 'nós: segunda vez não muda nada; recusa texto diferente e leitura incompleta; todo nó com formatação tem troca por partes')

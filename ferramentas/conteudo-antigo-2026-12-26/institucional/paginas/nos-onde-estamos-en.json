@@ -1,0 +1,15 @@
+{
+ "pagina": "onde-estamos",
+ "page_id": "64deae254b5dc28b318042a3",
+ "lingua": "en",
+ "localeId": "6b084c5316d65d07bf2c66d0",
+ "nodes": [
+  {
+   "nodeId": "7b4fa9f5-ff0e-7d97-c4e4-d58adddc78bd",
+   "text": "<p class=\"dw-p\">These ambassadors are volunteers who love adventure and nature and help the WAS in its mission to promote outdoor life and to help people go on adventures with more safety, good information, enjoyment and fulfillment.</p>"
+  }
+ ],
+ "antes": {
+  "7b4fa9f5-ff0e-7d97-c4e4-d58adddc78bd": "<p class=\"dw-p\">These ambassadors are volunteers who love adventure and nature and help the WAS in its mission to promote outdoor life and to help people go on adventures with more safety, good information, enjoyment and fulfilment.</p>"
+ }
+}

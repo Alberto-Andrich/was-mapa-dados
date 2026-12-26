@@ -1,0 +1,21 @@
+{
+ "pagina": "newsletter",
+ "page_id": "64deae254b5dc28b318041c1",
+ "lingua": "pt",
+ "itens": [
+  {
+   "nodeId": "531d664e-964e-e31f-8162-b8bf5ddb4e0c",
+   "texto_antigo": "Autorizo a WAS – World Adventure Society e seus parceiros a me enviarem emails com informações sobre a organização, seus parceiros comerciais, institucionais e operacionais, bem como seus projetos, programas e ações, ofertas e promoções; outras informações sobre o universo das atividades de exploração e aventura, conservação e sustentabilidade, inclusão social, mercado da aventura e das expedições em geral, além de todos os assuntos correlatos que a WAS vier a incluir em suas futuras pautas.",
+   "texto_novo": "Autorizo a WAS – World Adventure Society e seus parceiros a me enviarem e-mails com informações sobre a organização, seus parceiros comerciais, institucionais e operacionais, bem como seus projetos, programas e ações, ofertas e promoções; outras informações sobre o universo das atividades de exploração e aventura, conservação e sustentabilidade, inclusão social, mercado da aventura e das expedições em geral, além de todos os assuntos correlatos que a WAS vier a incluir em suas futuras pautas.",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "a me enviarem emails",
+     "a me enviarem e-mails"
+    ]
+   ],
+   "html_antigo": "<label for=\"Autorização\" class=\"form-checkboxbox-txt\">Autorizo a WAS – World Adventure Society e seus parceiros a me enviarem emails com informações sobre a organização, seus parceiros comerciais, institucionais e operacionais, bem como seus projetos, programas e ações, ofertas e promoções; outras informações sobre o universo das atividades de exploração e aventura, conservação e sustentabilidade, inclusão social, mercado da aventura e das expedições em geral, além de todos os assuntos correlatos que a WAS&nbsp;vier a incluir em suas futuras pautas.</label>",
+   "html_novo": "<label for=\"Autorização\" class=\"form-checkboxbox-txt\">Autorizo a WAS – World Adventure Society e seus parceiros a me enviarem e-mails com informações sobre a organização, seus parceiros comerciais, institucionais e operacionais, bem como seus projetos, programas e ações, ofertas e promoções; outras informações sobre o universo das atividades de exploração e aventura, conservação e sustentabilidade, inclusão social, mercado da aventura e das expedições em geral, além de todos os assuntos correlatos que a WAS&nbsp;vier a incluir em suas futuras pautas.</label>"
+  }
+ ]
+}

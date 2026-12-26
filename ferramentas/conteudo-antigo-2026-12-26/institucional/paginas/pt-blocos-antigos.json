@@ -1,0 +1,322 @@
+{
+ "aviso": "Só se estes blocos antigos estiverem visíveis. Parecem escondidos: ver LEIA.md.",
+ "itens": [
+  {
+   "pagina": "quem-somos",
+   "page_id": "64deae254b5dc28b318042c3",
+   "nodeId": "e30847a7-91c4-e6bb-7b75-3aca23b85492",
+   "texto_antigo": "Ainda não noMeados",
+   "texto_novo": "Ainda não nomeados",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "noMeados",
+     "nomeados"
+    ]
+   ],
+   "html_antigo": "<div class=\"pg-equipe-nomefuncao-nome\">Ainda não noMeados</div>",
+   "html_novo": "<div class=\"pg-equipe-nomefuncao-nome\">Ainda não nomeados</div>"
+  },
+  {
+   "pagina": "quem-somos",
+   "page_id": "64deae254b5dc28b318042c3",
+   "nodeId": "230ceb31-f021-06f4-b4f0-ac71723fe4cf",
+   "texto_antigo": "Ainda não noMeados",
+   "texto_novo": "Ainda não nomeados",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "noMeados",
+     "nomeados"
+    ]
+   ],
+   "html_antigo": "<div class=\"pg-equipe-nomefuncao-nome\">Ainda não noMeados</div>",
+   "html_novo": "<div class=\"pg-equipe-nomefuncao-nome\">Ainda não nomeados</div>"
+  },
+  {
+   "pagina": "quem-somos",
+   "page_id": "64deae254b5dc28b318042c3",
+   "nodeId": "e0a8a7b0-4fc0-3a1d-90c9-dc408d100e96",
+   "texto_antigo": "Ainda não noMeados",
+   "texto_novo": "Ainda não nomeados",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "noMeados",
+     "nomeados"
+    ]
+   ],
+   "html_antigo": "<div class=\"pg-equipe-nomefuncao-nome\">Ainda não noMeados</div>",
+   "html_novo": "<div class=\"pg-equipe-nomefuncao-nome\">Ainda não nomeados</div>"
+  },
+  {
+   "pagina": "quem-somos",
+   "page_id": "64deae254b5dc28b318042c3",
+   "nodeId": "309d6cef-0be9-01c0-ef3f-99334f57a2b3",
+   "texto_antigo": "Ainda não noMeados",
+   "texto_novo": "Ainda não nomeados",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "noMeados",
+     "nomeados"
+    ]
+   ],
+   "html_antigo": "<div class=\"pg-equipe-nomefuncao-nome\">Ainda não noMeados</div>",
+   "html_novo": "<div class=\"pg-equipe-nomefuncao-nome\">Ainda não nomeados</div>"
+  },
+  {
+   "pagina": "quem-somos",
+   "page_id": "64deae254b5dc28b318042c3",
+   "nodeId": "39f04828-f3a7-e6c2-f949-72476fb9e9de",
+   "texto_antigo": "Ainda não noMeados",
+   "texto_novo": "Ainda não nomeados",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "noMeados",
+     "nomeados"
+    ]
+   ],
+   "html_antigo": "<div class=\"pg-equipe-nomefuncao-nome\">Ainda não noMeados</div>",
+   "html_novo": "<div class=\"pg-equipe-nomefuncao-nome\">Ainda não nomeados</div>"
+  },
+  {
+   "pagina": "quem-somos",
+   "page_id": "64deae254b5dc28b318042c3",
+   "nodeId": "a78b432a-331f-4e4d-0e73-fbd1180afcd7",
+   "texto_antigo": "Alaska",
+   "texto_novo": "Alasca",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "Alaska",
+     "Alasca"
+    ]
+   ],
+   "html_antigo": "<div class=\"pg-equipe-nomefuncao-nome\">Alaska</div>",
+   "html_novo": "<div class=\"pg-equipe-nomefuncao-nome\">Alasca</div>"
+  },
+  {
+   "pagina": "quem-somos",
+   "page_id": "64deae254b5dc28b318042c3",
+   "nodeId": "7f450b34-a4e2-9971-b198-8b8759f65147",
+   "texto_antigo": "AMérica do Sul",
+   "texto_novo": "América do Sul",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "AMérica",
+     "América"
+    ]
+   ],
+   "html_antigo": "<div class=\"pg-equipe-subgrupos\">AMérica do Sul</div>",
+   "html_novo": "<div class=\"pg-equipe-subgrupos\">América do Sul</div>"
+  },
+  {
+   "pagina": "quem-somos",
+   "page_id": "64deae254b5dc28b318042c3",
+   "nodeId": "81a4fde8-f9e3-70b7-f116-edf523d76e40",
+   "texto_antigo": "AMérica do Norte",
+   "texto_novo": "América do Norte",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "AMérica",
+     "América"
+    ]
+   ],
+   "html_antigo": "<div class=\"pg-equipe-subgrupos\">AMérica do Norte</div>",
+   "html_novo": "<div class=\"pg-equipe-subgrupos\">América do Norte</div>"
+  },
+  {
+   "pagina": "quem-somos",
+   "page_id": "64deae254b5dc28b318042c3",
+   "nodeId": "f813cb34-0f0c-f018-0c0d-4679920ad1e6",
+   "texto_antigo": "suiça",
+   "texto_novo": "Suíça",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "suiça",
+     "Suíça"
+    ]
+   ],
+   "html_antigo": "<div class=\"pg-equipe-nomefuncao-nome\">suiça</div>",
+   "html_novo": "<div class=\"pg-equipe-nomefuncao-nome\">Suíça</div>"
+  },
+  {
+   "pagina": "quem-somos",
+   "page_id": "64deae254b5dc28b318042c3",
+   "nodeId": "9573646d-1083-d0ab-17df-51cadbf2710a",
+   "texto_antigo": "Bangladeche",
+   "texto_novo": "Bangladesh",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "Bangladeche",
+     "Bangladesh"
+    ]
+   ],
+   "html_antigo": "<div class=\"pg-equipe-nomefuncao-nome\">Bangladeche</div>",
+   "html_novo": "<div class=\"pg-equipe-nomefuncao-nome\">Bangladesh</div>"
+  },
+  {
+   "pagina": "quem-somos",
+   "page_id": "64deae254b5dc28b318042c3",
+   "nodeId": "021b1183-314e-1323-a90b-812228142de3",
+   "texto_antigo": "SobrevivÊncia",
+   "texto_novo": "Sobrevivência",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "SobrevivÊncia",
+     "Sobrevivência"
+    ]
+   ],
+   "html_antigo": "<div class=\"pg-equipe-nomefuncao-nome\">SobrevivÊncia</div>",
+   "html_novo": "<div class=\"pg-equipe-nomefuncao-nome\">Sobrevivência</div>"
+  },
+  {
+   "pagina": "onde-estamos",
+   "page_id": "64deae254b5dc28b318042a3",
+   "nodeId": "6bea7eb7-5dad-fb2d-bcb4-fd5009898c17",
+   "texto_antigo": "A World Adventure Society tem embaixadores em dezenas de países e algumas regiões de todos os continentes e também na maioria dos estados do Brasil.\n‍\nEstes embaixadores são colaboradores voluntários que amam a aventura e a natureza e ajudam a WAS na missão de divulgar a vida outdoor e as pessoas a se aventurarem com mais segurança, informação de qualidade, prazer e realização.\n\nSe você pode colaborar com a missão da World Adventure Society na sua região, cadastre-se aqui...",
+   "texto_novo": "A World Adventure Society tem embaixadores em dezenas de países, em algumas regiões de todos os continentes e também na maioria dos estados do Brasil.\n‍\nEstes embaixadores são colaboradores voluntários que amam a aventura e a natureza e ajudam a WAS na missão de divulgar a vida outdoor e de ajudar as pessoas a se aventurarem com mais segurança, informação de qualidade, prazer e realização.\n\nSe você pode colaborar com a missão da World Adventure Society na sua região, cadastre-se aqui...",
+   "formatacao_interna": [
+    "link",
+    "quebra de linha no meio"
+   ],
+   "trocas": [
+    [
+     "em dezenas de países e algumas regiões de todos os continentes",
+     "em dezenas de países, em algumas regiões de todos os continentes"
+    ],
+    [
+     "na missão de divulgar a vida outdoor e as pessoas a se aventurarem com mais segurança",
+     "na missão de divulgar a vida outdoor e de ajudar as pessoas a se aventurarem com mais segurança"
+    ]
+   ],
+   "html_antigo": "<p class=\"sobre-text-default\">A World Adventure Society tem embaixadores em dezenas de países e algumas regiões de todos os continentes e também na maioria dos estados do Brasil.<br data-w-id=\"1cb2141a-bd17-0d84-3ae4-4428c9eee4cf\">‍<br data-w-id=\"fb20d32c-9942-6726-67ed-55bf1a72e262\">Estes embaixadores são colaboradores voluntários que amam a aventura e a natureza e ajudam a WAS&nbsp;na missão de divulgar a vida outdoor e as pessoas a se aventurarem com mais segurança, informação de qualidade, prazer e realização.<br data-w-id=\"6bea7eb7-5dad-fb2d-bcb4-fd5009898c19\"><br data-w-id=\"6bea7eb7-5dad-fb2d-bcb4-fd5009898c1a\">Se você pode colaborar com a missão da World Adventure Society na sua região, <a class=\"link-text-default\" href=\"#\" data-w-id=\"6bea7eb7-5dad-fb2d-bcb4-fd5009898c1c\">cadastre-se aqui...</a></p>",
+   "html_novo": "<p class=\"sobre-text-default\">A World Adventure Society tem embaixadores em dezenas de países, em algumas regiões de todos os continentes e também na maioria dos estados do Brasil.<br data-w-id=\"1cb2141a-bd17-0d84-3ae4-4428c9eee4cf\">‍<br data-w-id=\"fb20d32c-9942-6726-67ed-55bf1a72e262\">Estes embaixadores são colaboradores voluntários que amam a aventura e a natureza e ajudam a WAS&nbsp;na missão de divulgar a vida outdoor e de ajudar as pessoas a se aventurarem com mais segurança, informação de qualidade, prazer e realização.<br data-w-id=\"6bea7eb7-5dad-fb2d-bcb4-fd5009898c19\"><br data-w-id=\"6bea7eb7-5dad-fb2d-bcb4-fd5009898c1a\">Se você pode colaborar com a missão da World Adventure Society na sua região, <a class=\"link-text-default\" href=\"#\" data-w-id=\"6bea7eb7-5dad-fb2d-bcb4-fd5009898c1c\">cadastre-se aqui...</a></p>"
+  },
+  {
+   "pagina": "onde-estamos",
+   "page_id": "64deae254b5dc28b318042a3",
+   "nodeId": "b96ead7a-2961-10fb-be97-7a7b8f36f65f",
+   "texto_antigo": "Alaska, Argentina, Bahamas, Bolívia, Brasil, Canadá, Caribe, Chile , Colômbia, Estados Unidos, Peru, Uruguai, Venezuela",
+   "texto_novo": "Alasca, Argentina, Bahamas, Bolívia, Brasil, Canadá, Caribe, Chile, Colômbia, Estados Unidos, Peru, Uruguai, Venezuela",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "Alaska",
+     "Alasca"
+    ],
+    [
+     "Chile , Colômbia",
+     "Chile, Colômbia"
+    ]
+   ],
+   "html_antigo": "<div class=\"sobre-pais-text\">Alaska, Argentina, Bahamas, Bolívia, Brasil, Canadá, Caribe, Chile , Colômbia, Estados Unidos, Peru, Uruguai, Venezuela</div>",
+   "html_novo": "<div class=\"sobre-pais-text\">Alasca, Argentina, Bahamas, Bolívia, Brasil, Canadá, Caribe, Chile, Colômbia, Estados Unidos, Peru, Uruguai, Venezuela</div>"
+  },
+  {
+   "pagina": "onde-estamos",
+   "page_id": "64deae254b5dc28b318042a3",
+   "nodeId": "b96ead7a-2961-10fb-be97-7a7b8f36f66d",
+   "texto_antigo": "Bangladeche, Butão, Emirados Árabes Unidos, Índia, Japão, Jordânia, Malásia, Maldivas, Nepal, Rússia, Singapura, Turquia",
+   "texto_novo": "Bangladesh, Butão, Emirados Árabes Unidos, Índia, Japão, Jordânia, Malásia, Maldivas, Nepal, Rússia, Singapura, Turquia",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "Bangladeche",
+     "Bangladesh"
+    ]
+   ],
+   "html_antigo": "<div class=\"sobre-pais-text\">Bangladeche, Butão, Emirados Árabes Unidos, Índia, Japão, Jordânia, Malásia, Maldivas, Nepal, Rússia, Singapura, Turquia</div>",
+   "html_novo": "<div class=\"sobre-pais-text\">Bangladesh, Butão, Emirados Árabes Unidos, Índia, Japão, Jordânia, Malásia, Maldivas, Nepal, Rússia, Singapura, Turquia</div>"
+  },
+  {
+   "pagina": "onde-estamos",
+   "page_id": "64deae254b5dc28b318042a3",
+   "nodeId": "52a1b812-a7d4-19c7-da38-84a8b11beb77",
+   "texto_antigo": "Bangladeche",
+   "texto_novo": "Bangladesh",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "Bangladeche",
+     "Bangladesh"
+    ]
+   ],
+   "html_antigo": "<div class=\"sobre-embaixadores-pais\">Bangladeche</div>",
+   "html_novo": "<div class=\"sobre-embaixadores-pais\">Bangladesh</div>"
+  },
+  {
+   "pagina": "onde-estamos",
+   "page_id": "64deae254b5dc28b318042a3",
+   "nodeId": "ca1c25d3-8658-a944-3a91-fcbc8426b1c7",
+   "texto_antigo": "Helton Laufer, Nora Audrá ,Tiago Santa Ritta",
+   "texto_novo": "Helton Laufer, Nora Audrá, Tiago Santa Ritta",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "Audrá ,Tiago",
+     "Audrá, Tiago"
+    ]
+   ],
+   "html_antigo": "<div class=\"sobre-embaixadores-nomes\">Helton Laufer, Nora Audrá ,Tiago Santa Ritta</div>",
+   "html_novo": "<div class=\"sobre-embaixadores-nomes\">Helton Laufer, Nora Audrá, Tiago Santa Ritta</div>"
+  },
+  {
+   "pagina": "onde-estamos",
+   "page_id": "64deae254b5dc28b318042a3",
+   "nodeId": "b5cac06b-c279-cb83-8f71-cb9aade36a04",
+   "texto_antigo": "suiça",
+   "texto_novo": "Suíça",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "suiça",
+     "Suíça"
+    ]
+   ],
+   "html_antigo": "<div class=\"sobre-embaixadores-pais\">suiça</div>",
+   "html_novo": "<div class=\"sobre-embaixadores-pais\">Suíça</div>"
+  },
+  {
+   "pagina": "onde-estamos",
+   "page_id": "64deae254b5dc28b318042a3",
+   "nodeId": "bb990f31-42ae-17eb-8d05-1dea2bf0f0f6",
+   "texto_antigo": "Alaska",
+   "texto_novo": "Alasca",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "Alaska",
+     "Alasca"
+    ]
+   ],
+   "html_antigo": "<div class=\"sobre-embaixadores-pais\">Alaska</div>",
+   "html_novo": "<div class=\"sobre-embaixadores-pais\">Alasca</div>"
+  },
+  {
+   "pagina": "newsletter",
+   "page_id": "64deae254b5dc28b318041c1",
+   "nodeId": "f7560eab-ece7-534c-0b56-9a03279f470d",
+   "texto_antigo": "Obrigado!\nSeu email foi cadastrado.\n",
+   "texto_novo": "Obrigado!\nSeu e-mail foi cadastrado.\n",
+   "formatacao_interna": [
+    "quebra de linha no meio"
+   ],
+   "trocas": [
+    [
+     "Seu email foi cadastrado",
+     "Seu e-mail foi cadastrado"
+    ]
+   ],
+   "html_antigo": "<div id=\"fx-old-8\" class=\"pgs-form-success-txt\">Obrigado!<br data-w-id=\"34fbb8b4-02aa-2f2a-0d27-16855ca758e3\">Seu email foi cadastrado.<br data-w-id=\"a6213d8b-d544-ae60-f3c6-1661c6088ec3\"></div>",
+   "html_novo": "<div id=\"fx-old-8\" class=\"pgs-form-success-txt\">Obrigado!<br data-w-id=\"34fbb8b4-02aa-2f2a-0d27-16855ca758e3\">Seu e-mail foi cadastrado.<br data-w-id=\"a6213d8b-d544-ae60-f3c6-1661c6088ec3\"></div>"
+  }
+ ]
+}

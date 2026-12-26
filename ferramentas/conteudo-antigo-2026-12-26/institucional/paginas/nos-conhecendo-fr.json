@@ -1,0 +1,20 @@
+{
+ "pagina": "conhecendo",
+ "page_id": "64deae254b5dc28b318041ec",
+ "lingua": "fr",
+ "localeId": "6b0db0cbbd280a2da6c9d11a",
+ "nodes": [
+  {
+   "nodeId": "8a9a953d-1d9f-0283-f599-d83f30986a8f",
+   "text": "<p class=\"about-paragtxt\">Inspirer, éduquer et dynamiser la communauté mondiale par nos activités d’aventure et d’exploration. Nous cherchons à favoriser la compréhension et l’appréciation des diverses cultures, des paysages et des écosystèmes du monde par l’aventure responsable, l’exploration en quête de nouvelles découvertes et l’activité scientifique au service de la diffusion du savoir. Nous nous engageons à contribuer à la préservation de l’environnement et au développement durable des communautés que nous visitons.</p>"
+  },
+  {
+   "nodeId": "07e63aad-0783-63c2-0bb9-19dbb6a2d5fb",
+   "text": "<div class=\"about-imgsubs-txt\">Des ambassadeurs de la WAS&nbsp;du Népal et de Singapour proposent une formation au programme <strong data-w-id=\"a7779d87-9669-9462-1faa-f2d91f795f40\">Leave No Trace</strong> à des élèves de Katmandou. Sunil C. Sharma (WAS&nbsp;Népal) explique les concepts de durabilité de la WAS lors de l’une des conférences, tandis que Jiajian Koh (WAS Singapour) assure la formation au programme Leave No Trace auprès des élèves.</div>"
+  }
+ ],
+ "antes": {
+  "8a9a953d-1d9f-0283-f599-d83f30986a8f": "<p class=\"about-paragtxt\">Inspirer, éduquer et dynamiser la communauté mondiale par nos activités d’aventure et d’exploration. Nous cherchons à favoriser la compréhension et l’appréciation des diverses cultures, paysages et écosystèmes du monde par l’aventure responsable, l’exploration en quête de nouvelles découvertes et l’activité scientifique au service de la diffusion du savoir. Nous nous engageons à contribuer à la préservation de l’environnement et au développement durable des communautés que nous visitons.</p>",
+  "07e63aad-0783-63c2-0bb9-19dbb6a2d5fb": "<div class=\"about-imgsubs-txt\">Des ambassadeurs de la WAS&nbsp;du Népal et de Singapour proposent une formation au programme <strong data-w-id=\"a7779d87-9669-9462-1faa-f2d91f795f40\">Leave no Trace</strong> à des élèves de Katmandou. Sunil C. Sharma (WAS&nbsp;Népal) explique les concepts de durabilité de la WAS lors de l’une des conférences, tandis que Jiajian Koh (WAS Singapour) assure la formation au programme Leave no Trace auprès des élèves.</div>"
+ }
+}

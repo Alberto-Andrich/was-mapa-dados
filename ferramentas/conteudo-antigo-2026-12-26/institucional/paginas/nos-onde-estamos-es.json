@@ -1,0 +1,15 @@
+{
+ "pagina": "onde-estamos",
+ "page_id": "64deae254b5dc28b318042a3",
+ "lingua": "es",
+ "localeId": "6b084c5316d65d07bf2c66d1",
+ "nodes": [
+  {
+   "nodeId": "105f5cd2-1573-e758-71b6-0cf1f8ebd583",
+   "text": "<p class=\"eq-names\">Mira la lista de embajadores por estado más abajo</p>"
+  }
+ ],
+ "antes": {
+  "105f5cd2-1573-e758-71b6-0cf1f8ebd583": "<p class=\"eq-names\">Mira los embajadores por estado más abajo</p>"
+ }
+}

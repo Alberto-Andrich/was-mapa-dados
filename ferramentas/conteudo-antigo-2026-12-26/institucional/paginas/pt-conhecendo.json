@@ -1,0 +1,346 @@
+{
+ "pagina": "conhecendo",
+ "page_id": "64deae254b5dc28b318041ec",
+ "lingua": "pt",
+ "itens": [
+  {
+   "nodeId": "569ed5d3-c587-ebc0-acb6-986ce76cbc0f",
+   "texto_antigo": "Na WAS, o nosso propósito é aproximar as pessoas e natureza, trazendo a aventura para suas vidas através do conhecimento gerado e do alto grau de inspiração gerado por nossas atividades.\n",
+   "texto_novo": "Na WAS, o nosso propósito é aproximar as pessoas da natureza, trazendo a aventura para suas vidas através do conhecimento e do alto grau de inspiração gerados por nossas atividades.\n",
+   "formatacao_interna": [
+    "quebra de linha no fim"
+   ],
+   "trocas": [
+    [
+     "aproximar as pessoas e natureza, trazendo a aventura para suas vidas através do conhecimento gerado e do alto grau de inspiração gerado por nossas atividades",
+     "aproximar as pessoas da natureza, trazendo a aventura para suas vidas através do conhecimento e do alto grau de inspiração gerados por nossas atividades"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt\">Na WAS, o nosso propósito é aproximar as pessoas e natureza, trazendo a aventura para suas vidas através do conhecimento gerado e do alto grau de inspiração gerado por nossas atividades.<br data-w-id=\"569ed5d3-c587-ebc0-acb6-986ce76cbc11\"></p>",
+   "html_novo": "<p class=\"about-paragtxt\">Na WAS, o nosso propósito é aproximar as pessoas da natureza, trazendo a aventura para suas vidas através do conhecimento e do alto grau de inspiração gerados por nossas atividades.<br data-w-id=\"569ed5d3-c587-ebc0-acb6-986ce76cbc11\"></p>",
+   "por_partes": [
+    {
+     "textoId": "569ed5d3-c587-ebc0-acb6-986ce76cbc10",
+     "antigo": "Na WAS, o nosso propósito é aproximar as pessoas e natureza, trazendo a aventura para suas vidas através do conhecimento gerado e do alto grau de inspiração gerado por nossas atividades.",
+     "novo": "Na WAS, o nosso propósito é aproximar as pessoas da natureza, trazendo a aventura para suas vidas através do conhecimento e do alto grau de inspiração gerados por nossas atividades."
+    }
+   ]
+  },
+  {
+   "nodeId": "569ed5d3-c587-ebc0-acb6-986ce76cbc14",
+   "texto_antigo": "A World Adventure Society é uma organização internacional sem fins lucrativos, com sede no Brasil, dedicada a promover o estilo de vida saudável, responsável, inclusivo e sustentável, além da disseminação do conhecimento e motivação das pessoas através da aventura, da exploração e da atividade científica.",
+   "texto_novo": "A World Adventure Society é uma organização internacional sem fins lucrativos, com sede no Brasil, dedicada a promover o estilo de vida saudável, responsável, inclusivo e sustentável, além da disseminação do conhecimento e da motivação das pessoas através da aventura, da exploração e da atividade científica.",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "além da disseminação do conhecimento e motivação das pessoas",
+     "além da disseminação do conhecimento e da motivação das pessoas"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt\">A World Adventure Society é uma organização internacional sem fins lucrativos, com sede no Brasil, dedicada a promover o estilo de vida saudável, responsável, inclusivo e sustentável, além da disseminação do conhecimento e motivação das pessoas através da aventura, da exploração e da atividade científica.</p>",
+   "html_novo": "<p class=\"about-paragtxt\">A World Adventure Society é uma organização internacional sem fins lucrativos, com sede no Brasil, dedicada a promover o estilo de vida saudável, responsável, inclusivo e sustentável, além da disseminação do conhecimento e da motivação das pessoas através da aventura, da exploração e da atividade científica.</p>"
+  },
+  {
+   "nodeId": "569ed5d3-c587-ebc0-acb6-986ce76cbc18",
+   "texto_antigo": "A WAS é uma comunidade internacional de apaixonados pela natureza e atividades ao ar livre. Somos incansáveis exploradores sempre em busca do novo e do desconhecido.\nDe regiões remotas e isoladas, habitadas por comunidades ancestrais e pouco conhecidas, trazemos conhecimento secular de conexão com a natureza. Em nossas expedições, acabamos aprendendo e registrando o valor de se respeitar a mãe Terra. E é essa lição que desejamos dividir com você. Se você também tem essa paixão, venha compartilhar experiências com a gente!",
+   "texto_novo": "A WAS é uma comunidade internacional de apaixonados pela natureza e atividades ao ar livre. Somos incansáveis exploradores sempre em busca do novo e do desconhecido.\nDe regiões remotas e isoladas, habitadas por comunidades ancestrais e pouco conhecidas, trazemos conhecimento secular de conexão com a natureza. Em nossas expedições, acabamos aprendendo e registrando o valor de se respeitar a Mãe Terra. E é essa lição que desejamos dividir com você. Se você também tem essa paixão, venha compartilhar experiências com a gente!",
+   "formatacao_interna": [
+    "quebra de linha no meio"
+   ],
+   "trocas": [
+    [
+     "respeitar a mãe Terra",
+     "respeitar a Mãe Terra"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt\">A WAS é uma comunidade internacional de apaixonados pela natureza e atividades ao ar livre. Somos incansáveis exploradores sempre em busca do novo e do desconhecido.<br data-w-id=\"a1d74bf4-b645-aee2-7955-7a92b21d8c6b\">De regiões remotas e isoladas, habitadas por comunidades ancestrais e pouco conhecidas, trazemos conhecimento secular de conexão com a natureza. Em nossas expedições, acabamos aprendendo e registrando o valor de se respeitar a mãe Terra. E é essa lição que desejamos dividir com você. Se você também tem essa paixão, venha compartilhar experiências com a gente!</p>",
+   "html_novo": "<p class=\"about-paragtxt\">A WAS é uma comunidade internacional de apaixonados pela natureza e atividades ao ar livre. Somos incansáveis exploradores sempre em busca do novo e do desconhecido.<br data-w-id=\"a1d74bf4-b645-aee2-7955-7a92b21d8c6b\">De regiões remotas e isoladas, habitadas por comunidades ancestrais e pouco conhecidas, trazemos conhecimento secular de conexão com a natureza. Em nossas expedições, acabamos aprendendo e registrando o valor de se respeitar a Mãe Terra. E é essa lição que desejamos dividir com você. Se você também tem essa paixão, venha compartilhar experiências com a gente!</p>",
+   "por_partes": [
+    {
+     "textoId": "50dc47e4-2820-d1a8-11d3-a4f6fc3f6b7e",
+     "antigo": "De regiões remotas e isoladas, habitadas por comunidades ancestrais e pouco conhecidas, trazemos conhecimento secular de conexão com a natureza. Em nossas expedições, acabamos aprendendo e registrando o valor de se respeitar a mãe Terra. E é essa lição que desejamos dividir com você. Se você também tem essa paixão, venha compartilhar experiências com a gente!",
+     "novo": "De regiões remotas e isoladas, habitadas por comunidades ancestrais e pouco conhecidas, trazemos conhecimento secular de conexão com a natureza. Em nossas expedições, acabamos aprendendo e registrando o valor de se respeitar a Mãe Terra. E é essa lição que desejamos dividir com você. Se você também tem essa paixão, venha compartilhar experiências com a gente!"
+    }
+   ]
+  },
+  {
+   "nodeId": "8a9a953d-1d9f-0283-f599-d83f30986a8f",
+   "texto_antigo": "Inspirar, educar e fomentar a comunidade global através das das nossas atividades de aventura e exploração. Buscamos promover a compreensão e a apreciação das diversas culturas, paisagens e ecossistemas do mundo através da aventura responsável, da exploração em busca de novas descobertas e da atividade científica para a disseminação do conhecimento. Estamos comprometidos em contribuir para a conservação do meio ambiente e para o desenvolvimento sustentável das comunidades que visitamos.",
+   "texto_novo": "Inspirar, educar e fomentar a comunidade global através das nossas atividades de aventura e exploração. Buscamos promover a compreensão e a apreciação das diversas culturas, paisagens e ecossistemas do mundo através da aventura responsável, da exploração em busca de novas descobertas e da atividade científica para a disseminação do conhecimento. Estamos comprometidos em contribuir para a conservação do meio ambiente e para o desenvolvimento sustentável das comunidades que visitamos.",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "através das das nossas atividades",
+     "através das nossas atividades"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt\">Inspirar, educar e fomentar a comunidade global através das das nossas atividades de aventura e exploração. Buscamos promover a compreensão e a apreciação das diversas culturas, paisagens e ecossistemas do mundo através da aventura responsável, da exploração em busca de novas descobertas e da atividade científica para a disseminação do conhecimento. Estamos comprometidos em contribuir para a conservação do meio ambiente e para o desenvolvimento sustentável das comunidades que visitamos.</p>",
+   "html_novo": "<p class=\"about-paragtxt\">Inspirar, educar e fomentar a comunidade global através das nossas atividades de aventura e exploração. Buscamos promover a compreensão e a apreciação das diversas culturas, paisagens e ecossistemas do mundo através da aventura responsável, da exploração em busca de novas descobertas e da atividade científica para a disseminação do conhecimento. Estamos comprometidos em contribuir para a conservação do meio ambiente e para o desenvolvimento sustentável das comunidades que visitamos.</p>"
+  },
+  {
+   "nodeId": "8a9a953d-1d9f-0283-f599-d83f30986a93",
+   "texto_antigo": "Construir um cenário onde as pessoas possam explorar o desconhecido, desafiar-se e, no processo, aprender a respeitar e valorizar a incrível diversidade que nosso planeta tem a oferecer enquanto trabalha internamente seu próprio desenvolvimento pessoal, físico, profissional e espiritual. Acreditamos que a aventura é uma ferramenta poderosa para a educação, o crescimento pessoal e a mudança positiva. Através das nossas iniciativas e programas, nos esforçamos para tornar a as atividades de aventura acessíveis a todos, independentemente de sua experiência, origem ou recursos.",
+   "texto_novo": "Construir um cenário onde as pessoas possam explorar o desconhecido, desafiar-se e, no processo, aprender a respeitar e valorizar a incrível diversidade que nosso planeta tem a oferecer enquanto trabalham internamente seu próprio desenvolvimento pessoal, físico, profissional e espiritual. Acreditamos que a aventura é uma ferramenta poderosa para a educação, o crescimento pessoal e a mudança positiva. Através das nossas iniciativas e programas, nos esforçamos para tornar as atividades de aventura acessíveis a todos, independentemente de sua experiência, origem ou recursos.",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "enquanto trabalha internamente seu próprio desenvolvimento",
+     "enquanto trabalham internamente seu próprio desenvolvimento"
+    ],
+    [
+     "tornar a as atividades",
+     "tornar as atividades"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt\">Construir um cenário onde as pessoas possam explorar o desconhecido, desafiar-se e, no processo, aprender a respeitar e valorizar a incrível diversidade que nosso planeta tem a oferecer enquanto trabalha internamente seu próprio desenvolvimento pessoal, físico, profissional e espiritual. Acreditamos que a aventura é uma ferramenta poderosa para a educação, o crescimento pessoal e a mudança positiva. Através das nossas iniciativas e programas, nos esforçamos para tornar a as atividades de aventura acessíveis a todos, independentemente de sua experiência, origem ou recursos.</p>",
+   "html_novo": "<p class=\"about-paragtxt\">Construir um cenário onde as pessoas possam explorar o desconhecido, desafiar-se e, no processo, aprender a respeitar e valorizar a incrível diversidade que nosso planeta tem a oferecer enquanto trabalham internamente seu próprio desenvolvimento pessoal, físico, profissional e espiritual. Acreditamos que a aventura é uma ferramenta poderosa para a educação, o crescimento pessoal e a mudança positiva. Através das nossas iniciativas e programas, nos esforçamos para tornar as atividades de aventura acessíveis a todos, independentemente de sua experiência, origem ou recursos.</p>"
+  },
+  {
+   "nodeId": "8a9a953d-1d9f-0283-f599-d83f30986aad",
+   "texto_antigo": "Acreditamos que atividades junto à natureza, como aventura e exploração são ferramentas poderosas para a educação e conscientização sobre a diversidade e fragilidade do nosso planeta. Nesse sentido buscamos integrar todo o conhecimento adquirido em nossas atividades aos nossos processos de interação co comunidades, escolas e empresas, além do nosso público especializado. Este último em constante processo de treinamento, qualificação e certificação nas mais variadas atividades relacionadas às incursões no ambiente natural.",
+   "texto_novo": "Acreditamos que atividades junto à natureza, como aventura e exploração, são ferramentas poderosas para a educação e a conscientização sobre a diversidade e a fragilidade do nosso planeta. Nesse sentido, buscamos integrar todo o conhecimento adquirido em nossas atividades aos nossos processos de interação com comunidades, escolas e empresas, além do nosso público especializado, este último em constante processo de treinamento, qualificação e certificação nas mais variadas atividades relacionadas às incursões no ambiente natural.",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "como aventura e exploração são ferramentas poderosas para a educação e conscientização sobre a diversidade e fragilidade",
+     "como aventura e exploração, são ferramentas poderosas para a educação e a conscientização sobre a diversidade e a fragilidade"
+    ],
+    [
+     "Nesse sentido buscamos",
+     "Nesse sentido, buscamos"
+    ],
+    [
+     "interação co comunidades",
+     "interação com comunidades"
+    ],
+    [
+     "público especializado. Este último em constante",
+     "público especializado, este último em constante"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt about-paragtxt-subitem\">Acreditamos que atividades junto à natureza, como aventura e exploração são ferramentas poderosas para a educação e conscientização sobre a diversidade e fragilidade do nosso planeta. Nesse sentido buscamos integrar todo o conhecimento adquirido em nossas atividades aos nossos processos de interação co comunidades, escolas e empresas, além do nosso público especializado. Este último em constante processo de treinamento, qualificação e certificação nas mais variadas atividades relacionadas às incursões no ambiente natural.</p>",
+   "html_novo": "<p class=\"about-paragtxt about-paragtxt-subitem\">Acreditamos que atividades junto à natureza, como aventura e exploração, são ferramentas poderosas para a educação e a conscientização sobre a diversidade e a fragilidade do nosso planeta. Nesse sentido, buscamos integrar todo o conhecimento adquirido em nossas atividades aos nossos processos de interação com comunidades, escolas e empresas, além do nosso público especializado, este último em constante processo de treinamento, qualificação e certificação nas mais variadas atividades relacionadas às incursões no ambiente natural.</p>"
+  },
+  {
+   "nodeId": "8a9a953d-1d9f-0283-f599-d83f30986ab1",
+   "texto_antigo": "Contribuímos para o bem-estar das comunidades locais e incentivamos o voluntariado e projetos comunitários em nossas atividades. Para tanto, realizamos ações e desenvolvemos projetos e programas próprios ou através de parcerias em treinamento e capacitação, sustentabilidade, cultura, etc.",
+   "texto_novo": "Contribuímos para o bem-estar das comunidades locais e incentivamos o voluntariado e projetos comunitários em nossas atividades. Para tanto, realizamos ações e desenvolvemos projetos e programas, próprios ou através de parcerias, em treinamento e capacitação, sustentabilidade, cultura etc.",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "programas próprios ou através de parcerias em treinamento e capacitação, sustentabilidade, cultura, etc.",
+     "programas, próprios ou através de parcerias, em treinamento e capacitação, sustentabilidade, cultura etc."
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt about-paragtxt-subitem\">Contribuímos para o bem-estar das comunidades locais e incentivamos o voluntariado e projetos comunitários em nossas atividades. Para tanto, realizamos ações e desenvolvemos projetos e programas próprios ou através de parcerias em treinamento e capacitação, sustentabilidade, cultura, etc.</p>",
+   "html_novo": "<p class=\"about-paragtxt about-paragtxt-subitem\">Contribuímos para o bem-estar das comunidades locais e incentivamos o voluntariado e projetos comunitários em nossas atividades. Para tanto, realizamos ações e desenvolvemos projetos e programas, próprios ou através de parcerias, em treinamento e capacitação, sustentabilidade, cultura etc.</p>"
+  },
+  {
+   "nodeId": "8a9a953d-1d9f-0283-f599-d83f30986ab9",
+   "texto_antigo": "Pautamos nossas ações na ética, transparência e no respeito mútuo entre membros da comunidade e com o meio ambiente.",
+   "texto_novo": "Pautamos nossas ações na ética, na transparência e no respeito mútuo entre membros da comunidade e com o meio ambiente.",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "na ética, transparência e no respeito mútuo",
+     "na ética, na transparência e no respeito mútuo"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt about-paragtxt-subitem\">Pautamos nossas ações na ética, transparência e no respeito mútuo entre membros da comunidade e com o meio ambiente.</p>",
+   "html_novo": "<p class=\"about-paragtxt about-paragtxt-subitem\">Pautamos nossas ações na ética, na transparência e no respeito mútuo entre membros da comunidade e com o meio ambiente.</p>"
+  },
+  {
+   "nodeId": "8a9a953d-1d9f-0283-f599-d83f30986abd",
+   "texto_antigo": "Valorizamos parcerias com organizações ambientais, sociais, esportivas e entidades afins, buscando fortalecer nossas ações em prol da preservação da natureza e inserção do ser humano na mesma da forma menos impactante possível, sem esquecer que nós pertencemos à natureza e dela precisamos para o nosso pleno desenvolvimento.",
+   "texto_novo": "Valorizamos parcerias com organizações ambientais, sociais, esportivas e entidades afins, buscando fortalecer nossas ações em prol da preservação da natureza e da inserção do ser humano nela da forma menos impactante possível, sem esquecer que nós pertencemos à natureza e dela precisamos para o nosso pleno desenvolvimento.",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "em prol da preservação da natureza e inserção do ser humano na mesma da forma",
+     "em prol da preservação da natureza e da inserção do ser humano nela da forma"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt\">Valorizamos parcerias com organizações ambientais, sociais, esportivas e entidades afins, buscando fortalecer nossas ações em prol da preservação da natureza e inserção do ser humano na mesma da forma menos impactante possível, sem esquecer que nós pertencemos à natureza e dela precisamos para o nosso pleno desenvolvimento.</p>",
+   "html_novo": "<p class=\"about-paragtxt\">Valorizamos parcerias com organizações ambientais, sociais, esportivas e entidades afins, buscando fortalecer nossas ações em prol da preservação da natureza e da inserção do ser humano nela da forma menos impactante possível, sem esquecer que nós pertencemos à natureza e dela precisamos para o nosso pleno desenvolvimento.</p>"
+  },
+  {
+   "nodeId": "ac5f0d69-fade-1f70-0d16-0a9d9bc988d0",
+   "texto_antigo": "Advocacia Ambiental",
+   "texto_novo": "Defesa Ambiental",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "Advocacia Ambiental",
+     "Defesa Ambiental"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtitle\">Advocacia Ambiental</p>",
+   "html_novo": "<p class=\"about-paragtitle\">Defesa Ambiental</p>"
+  },
+  {
+   "nodeId": "7d291d13-abae-812e-5624-938b2bd08a4b",
+   "texto_antigo": "A WAS defende políticas públicas e iniciativas que visam a proteção da natureza e a promoção do turismo sustentável. Buscamos ser uma voz ativa em questões ambientais, trabalhando para que a conservação seja uma prioridade em todas as esferas da sociedade.Ao unir nossa paixão pela aventura à consciência ambiental, a WAS busca inspirar e capacitar os aventureiros a se tornarem verdadeiros defensores da natureza. Junte-se a nós nessa missão de proteger os tesouros naturais do nosso planeta, garantindo que as gerações futuras também possam desfrutar das maravilhas que a natureza tem a oferecer. Vamos juntos construir um futuro mais sustentável e preservar a beleza da Terra para sempre.\n",
+   "texto_novo": "A WAS defende políticas públicas e iniciativas que visam à proteção da natureza e à promoção do turismo sustentável. Buscamos ser uma voz ativa em questões ambientais, trabalhando para que a conservação seja uma prioridade em todas as esferas da sociedade. Ao unir nossa paixão pela aventura à consciência ambiental, a WAS busca inspirar e capacitar os aventureiros a se tornarem verdadeiros defensores da natureza. Junte-se a nós nessa missão de proteger os tesouros naturais do nosso planeta, garantindo que as gerações futuras também possam desfrutar das maravilhas que a natureza tem a oferecer. Vamos juntos construir um futuro mais sustentável e preservar a beleza da Terra para sempre.\n",
+   "formatacao_interna": [
+    "quebra de linha no fim"
+   ],
+   "trocas": [
+    [
+     "que visam a proteção da natureza e a promoção",
+     "que visam à proteção da natureza e à promoção"
+    ],
+    [
+     "esferas da sociedade.Ao unir",
+     "esferas da sociedade. Ao unir"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt about-paragtxt-lastofpg\">A WAS defende políticas públicas e iniciativas que visam a proteção da natureza e a promoção do turismo sustentável. Buscamos ser uma voz ativa em questões ambientais, trabalhando para que a conservação seja uma prioridade em todas as esferas da sociedade.Ao unir nossa paixão pela aventura à consciência ambiental, a WAS busca inspirar e capacitar os aventureiros a se tornarem verdadeiros defensores da natureza. Junte-se a nós nessa missão de proteger os tesouros naturais do nosso planeta, garantindo que as gerações futuras também possam desfrutar das maravilhas que a natureza tem a oferecer. Vamos juntos construir um futuro mais sustentável e preservar a beleza da Terra para sempre.<br data-w-id=\"7d291d13-abae-812e-5624-938b2bd08a4d\"></p>",
+   "html_novo": "<p class=\"about-paragtxt about-paragtxt-lastofpg\">A WAS defende políticas públicas e iniciativas que visam à proteção da natureza e à promoção do turismo sustentável. Buscamos ser uma voz ativa em questões ambientais, trabalhando para que a conservação seja uma prioridade em todas as esferas da sociedade. Ao unir nossa paixão pela aventura à consciência ambiental, a WAS busca inspirar e capacitar os aventureiros a se tornarem verdadeiros defensores da natureza. Junte-se a nós nessa missão de proteger os tesouros naturais do nosso planeta, garantindo que as gerações futuras também possam desfrutar das maravilhas que a natureza tem a oferecer. Vamos juntos construir um futuro mais sustentável e preservar a beleza da Terra para sempre.<br data-w-id=\"7d291d13-abae-812e-5624-938b2bd08a4d\"></p>",
+   "por_partes": [
+    {
+     "textoId": "7d291d13-abae-812e-5624-938b2bd08a4c",
+     "antigo": "A WAS defende políticas públicas e iniciativas que visam a proteção da natureza e a promoção do turismo sustentável. Buscamos ser uma voz ativa em questões ambientais, trabalhando para que a conservação seja uma prioridade em todas as esferas da sociedade.Ao unir nossa paixão pela aventura à consciência ambiental, a WAS busca inspirar e capacitar os aventureiros a se tornarem verdadeiros defensores da natureza. Junte-se a nós nessa missão de proteger os tesouros naturais do nosso planeta, garantindo que as gerações futuras também possam desfrutar das maravilhas que a natureza tem a oferecer. Vamos juntos construir um futuro mais sustentável e preservar a beleza da Terra para sempre.",
+     "novo": "A WAS defende políticas públicas e iniciativas que visam à proteção da natureza e à promoção do turismo sustentável. Buscamos ser uma voz ativa em questões ambientais, trabalhando para que a conservação seja uma prioridade em todas as esferas da sociedade. Ao unir nossa paixão pela aventura à consciência ambiental, a WAS busca inspirar e capacitar os aventureiros a se tornarem verdadeiros defensores da natureza. Junte-se a nós nessa missão de proteger os tesouros naturais do nosso planeta, garantindo que as gerações futuras também possam desfrutar das maravilhas que a natureza tem a oferecer. Vamos juntos construir um futuro mais sustentável e preservar a beleza da Terra para sempre."
+    }
+   ]
+  },
+  {
+   "nodeId": "07e63aad-0783-63c2-0bb9-19dbb6a2d5fb",
+   "texto_antigo": "Embaixadores da WAS de Nepal e Singapura oferecem treinamento no programa Leave no Trace para estudantes de Kathmandu. Sunil C. Sharma (WAS Nepal) explica os conceitos de sustentabilidade da WAS durante uma das palestras enquanto Jiajian Koh (WAS Singapura) ministra o treinamento no programa Leave no Trace para os estudantes.",
+   "texto_novo": "Embaixadores da WAS do Nepal e de Singapura oferecem treinamento no programa Leave No Trace para estudantes de Katmandu. Sunil C. Sharma (WAS Nepal) explica os conceitos de sustentabilidade da WAS durante uma das palestras, enquanto Jiajian Koh (WAS Singapura) ministra o treinamento no programa Leave No Trace para os estudantes.",
+   "formatacao_interna": [
+    "negrito"
+   ],
+   "trocas": [
+    [
+     "Embaixadores da WAS de Nepal e Singapura",
+     "Embaixadores da WAS do Nepal e de Singapura"
+    ],
+    [
+     "Leave no Trace",
+     "Leave No Trace"
+    ],
+    [
+     "estudantes de Kathmandu",
+     "estudantes de Katmandu"
+    ],
+    [
+     "durante uma das palestras enquanto",
+     "durante uma das palestras, enquanto"
+    ]
+   ],
+   "html_antigo": "<div class=\"about-imgsubs-txt\">Embaixadores da WAS&nbsp;de Nepal e Singapura oferecem treinamento no programa <strong data-w-id=\"a7779d87-9669-9462-1faa-f2d91f795f40\">Leave no Trace</strong> para estudantes de Kathmandu. Sunil C. Sharma (WAS&nbsp;Nepal) explica os conceitos de sustentabilidade da WAS durante uma das palestras enquanto Jiajian Koh (WAS Singapura) ministra o treinamento no programa Leave no Trace para os estudantes.</div>",
+   "html_novo": "<div class=\"about-imgsubs-txt\">Embaixadores da WAS do Nepal e de Singapura oferecem treinamento no programa <strong data-w-id=\"a7779d87-9669-9462-1faa-f2d91f795f40\">Leave No Trace</strong> para estudantes de Katmandu. Sunil C. Sharma (WAS&nbsp;Nepal) explica os conceitos de sustentabilidade da WAS durante uma das palestras, enquanto Jiajian Koh (WAS Singapura) ministra o treinamento no programa Leave No Trace para os estudantes.</div>",
+   "por_partes": [
+    {
+     "textoId": "07e63aad-0783-63c2-0bb9-19dbb6a2d5fc",
+     "antigo": "Embaixadores da WAS de Nepal e Singapura oferecem treinamento no programa ",
+     "novo": "Embaixadores da WAS do Nepal e de Singapura oferecem treinamento no programa "
+    },
+    {
+     "textoId": "1508d6c9-d1fd-1061-bbbd-19e78d039ad4",
+     "antigo": "Leave no Trace",
+     "novo": "Leave No Trace"
+    },
+    {
+     "textoId": "c7beac87-d048-fbf7-a47a-1febb923ed8a",
+     "antigo": " para estudantes de Kathmandu. Sunil C. Sharma (WAS Nepal) explica os conceitos de sustentabilidade da WAS durante uma das palestras enquanto Jiajian Koh (WAS Singapura) ministra o treinamento no programa Leave no Trace para os estudantes.",
+     "novo": " para estudantes de Katmandu. Sunil C. Sharma (WAS Nepal) explica os conceitos de sustentabilidade da WAS durante uma das palestras, enquanto Jiajian Koh (WAS Singapura) ministra o treinamento no programa Leave No Trace para os estudantes."
+    }
+   ]
+  },
+  {
+   "nodeId": "e3b1981b-d250-11f7-5352-e46926e78a1f",
+   "texto_antigo": "A WAS oferece consultoria especializada em sustentabilidade para empresas que buscam integrar políticas ESG em suas estratégias corporativas. Nossos especialistas podem auxiliar na identificação de áreas de melhoria, definir metas e indicadores de desempenho ambiental e social, e auxiliar na criação de programas alinhados com os ODS.\n",
+   "texto_novo": "A WAS oferece consultoria especializada em sustentabilidade para empresas que buscam integrar políticas ESG em suas estratégias corporativas. Nossos especialistas podem auxiliar na identificação de áreas de melhoria, na definição de metas e indicadores de desempenho ambiental e social e na criação de programas alinhados com os ODS.\n",
+   "formatacao_interna": [
+    "quebra de linha no fim"
+   ],
+   "trocas": [
+    [
+     "auxiliar na identificação de áreas de melhoria, definir metas e indicadores de desempenho ambiental e social, e auxiliar na criação de programas",
+     "auxiliar na identificação de áreas de melhoria, na definição de metas e indicadores de desempenho ambiental e social e na criação de programas"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt\">A WAS oferece consultoria especializada em sustentabilidade para empresas que buscam integrar políticas ESG em suas estratégias corporativas. Nossos especialistas podem auxiliar na identificação de áreas de melhoria, definir metas e indicadores de desempenho ambiental e social, e auxiliar na criação de programas alinhados com os ODS.<br data-w-id=\"e3b1981b-d250-11f7-5352-e46926e78a21\"></p>",
+   "html_novo": "<p class=\"about-paragtxt\">A WAS oferece consultoria especializada em sustentabilidade para empresas que buscam integrar políticas ESG em suas estratégias corporativas. Nossos especialistas podem auxiliar na identificação de áreas de melhoria, na definição de metas e indicadores de desempenho ambiental e social e na criação de programas alinhados com os ODS.<br data-w-id=\"e3b1981b-d250-11f7-5352-e46926e78a21\"></p>",
+   "por_partes": [
+    {
+     "textoId": "e3b1981b-d250-11f7-5352-e46926e78a20",
+     "antigo": "A WAS oferece consultoria especializada em sustentabilidade para empresas que buscam integrar políticas ESG em suas estratégias corporativas. Nossos especialistas podem auxiliar na identificação de áreas de melhoria, definir metas e indicadores de desempenho ambiental e social, e auxiliar na criação de programas alinhados com os ODS.",
+     "novo": "A WAS oferece consultoria especializada em sustentabilidade para empresas que buscam integrar políticas ESG em suas estratégias corporativas. Nossos especialistas podem auxiliar na identificação de áreas de melhoria, na definição de metas e indicadores de desempenho ambiental e social e na criação de programas alinhados com os ODS."
+    }
+   ]
+  },
+  {
+   "nodeId": "bb1df45a-102c-ecd7-640e-072b2fb6bf3e",
+   "texto_antigo": "WAS organiza eventos emocionantes, encontros e expedições que proporcionam a oportunidade de explorar novos lugares e conhecer aventureiros de todas as partes do mundo. Desafie-se em trilhas épicas, viagens inesquecíveis e atividades emocionantes.",
+   "texto_novo": "A WAS organiza eventos emocionantes, encontros e expedições que proporcionam a oportunidade de explorar novos lugares e conhecer aventureiros de todas as partes do mundo. Desafie-se em trilhas épicas, viagens inesquecíveis e atividades emocionantes.",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "WAS organiza eventos emocionantes",
+     "A WAS organiza eventos emocionantes"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt\">WAS organiza eventos emocionantes, encontros e expedições que proporcionam a oportunidade de explorar novos lugares e conhecer aventureiros de todas as partes do mundo. Desafie-se em trilhas épicas, viagens inesquecíveis e atividades emocionantes.</p>",
+   "html_novo": "<p class=\"about-paragtxt\">A WAS organiza eventos emocionantes, encontros e expedições que proporcionam a oportunidade de explorar novos lugares e conhecer aventureiros de todas as partes do mundo. Desafie-se em trilhas épicas, viagens inesquecíveis e atividades emocionantes.</p>"
+  },
+  {
+   "nodeId": "bb1df45a-102c-ecd7-640e-072b2fb6bf46",
+   "texto_antigo": "Acreditamos em uma abordagem responsável e sustentável para a aventura. A WAS é dedicada a promover práticas ecologicamente corretas e incentivar o respeito e preservação da natureza em todas as atividades.",
+   "texto_novo": "Acreditamos em uma abordagem responsável e sustentável para a aventura. A WAS é dedicada a promover práticas ecologicamente corretas e incentivar o respeito à natureza e a sua preservação em todas as atividades.",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "incentivar o respeito e preservação da natureza",
+     "incentivar o respeito à natureza e a sua preservação"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt\">Acreditamos em uma abordagem responsável e sustentável para a aventura. A WAS é dedicada a promover práticas ecologicamente corretas e incentivar o respeito e preservação da natureza em todas as atividades.</p>",
+   "html_novo": "<p class=\"about-paragtxt\">Acreditamos em uma abordagem responsável e sustentável para a aventura. A WAS é dedicada a promover práticas ecologicamente corretas e incentivar o respeito à natureza e a sua preservação em todas as atividades.</p>"
+  },
+  {
+   "nodeId": "bb1df45a-102c-ecd7-640e-072b2fb6bf4e",
+   "texto_antigo": "Estabeleça contatos com empresas, guias e aventureiros do setor que compartilham nossos valores e interesses. Desfrute de descontos exclusivos em serviços e produtos parceiros.",
+   "texto_novo": "Estabeleça contatos com empresas, guias e aventureiros do setor que compartilham nossos valores e interesses. Desfrute de descontos exclusivos em serviços e produtos de parceiros.",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "serviços e produtos parceiros",
+     "serviços e produtos de parceiros"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt\">Estabeleça contatos com empresas, guias e aventureiros do setor que compartilham nossos valores e interesses. Desfrute de descontos exclusivos em serviços e produtos parceiros.</p>",
+   "html_novo": "<p class=\"about-paragtxt\">Estabeleça contatos com empresas, guias e aventureiros do setor que compartilham nossos valores e interesses. Desfrute de descontos exclusivos em serviços e produtos de parceiros.</p>"
+  },
+  {
+   "nodeId": "bb1df45a-102c-ecd7-640e-072b2fb6bf56",
+   "texto_antigo": "Ao apoiar a WAS, você contribui com nossa missão de promover a aventura como um estilo de vida saudável e sustentável. Juntos, podemos trabalhar para criar um impacto positivo na vida das pessoas e na preservação do meio ambiente. A World Adventure Society é muito mais do que uma organização; é uma comunidade vibrante e engajada de pessoas que compartilham a paixão pela aventura. Seja bem-vindo à WAS, onde sua busca por desafios, autoconhecimento e conexão com a natureza será levada a novos patamares. Junte-se a nós e vamos explorar o mundo juntos!",
+   "texto_novo": "Ao apoiar a WAS, você contribui para nossa missão de promover a aventura como um estilo de vida saudável e sustentável. Juntos, podemos trabalhar para criar um impacto positivo na vida das pessoas e na preservação do meio ambiente. A World Adventure Society é muito mais do que uma organização; é uma comunidade vibrante e engajada de pessoas que compartilham a paixão pela aventura. Seja bem-vindo à WAS, onde sua busca por desafios, autoconhecimento e conexão com a natureza será levada a novos patamares. Junte-se a nós e vamos explorar o mundo juntos!",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "você contribui com nossa missão",
+     "você contribui para nossa missão"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt about-paragtxt-lastofpg\">Ao apoiar a WAS, você contribui com nossa missão de promover a aventura como um estilo de vida saudável e sustentável. Juntos, podemos trabalhar para criar um impacto positivo na vida das pessoas e na preservação do meio ambiente. A World Adventure Society é muito mais do que uma organização; é uma comunidade vibrante e engajada de pessoas que compartilham a paixão pela aventura. Seja bem-vindo à WAS, onde sua busca por desafios, autoconhecimento e conexão com a natureza será levada a novos patamares. Junte-se a nós e vamos explorar o mundo juntos!</p>",
+   "html_novo": "<p class=\"about-paragtxt about-paragtxt-lastofpg\">Ao apoiar a WAS, você contribui para nossa missão de promover a aventura como um estilo de vida saudável e sustentável. Juntos, podemos trabalhar para criar um impacto positivo na vida das pessoas e na preservação do meio ambiente. A World Adventure Society é muito mais do que uma organização; é uma comunidade vibrante e engajada de pessoas que compartilham a paixão pela aventura. Seja bem-vindo à WAS, onde sua busca por desafios, autoconhecimento e conexão com a natureza será levada a novos patamares. Junte-se a nós e vamos explorar o mundo juntos!</p>"
+  },
+  {
+   "nodeId": "d3e0d449-a379-4cc6-fa66-0b1a6bae56e0",
+   "texto_antigo": "Os apoiadores da WAS poderão fazer parte de um programa de benefícios, que está em definição, com eventos especiais, descontos em serviços e produtos parceiros e conteúdo exclusivo. Seu apoio permite que mais pessoas desfrutem dessas vantagens.",
+   "texto_novo": "Os apoiadores da WAS poderão fazer parte de um programa de benefícios, que está em definição, com eventos especiais, descontos em serviços e produtos de parceiros e conteúdo exclusivo. Seu apoio permite que mais pessoas desfrutem dessas vantagens.",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "serviços e produtos parceiros",
+     "serviços e produtos de parceiros"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt\">Os apoiadores da WAS poderão fazer parte de um programa de benefícios, que está em definição, com eventos especiais, descontos em serviços e produtos parceiros e conteúdo exclusivo. Seu apoio permite que mais pessoas desfrutem dessas vantagens.</p>",
+   "html_novo": "<p class=\"about-paragtxt\">Os apoiadores da WAS poderão fazer parte de um programa de benefícios, que está em definição, com eventos especiais, descontos em serviços e produtos de parceiros e conteúdo exclusivo. Seu apoio permite que mais pessoas desfrutem dessas vantagens.</p>"
+  }
+ ]
+}

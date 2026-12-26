@@ -1,0 +1,15 @@
+{
+ "pagina": "conhecendo",
+ "page_id": "64deae254b5dc28b318041ec",
+ "lingua": "es",
+ "localeId": "6b084c5316d65d07bf2c66d1",
+ "nodes": [
+  {
+   "nodeId": "bcbb2c87-046a-d493-cbf0-fd2b2f544fdc",
+   "text": "<p class=\"about-paragtxt\">La WAS cuenta con una comunidad global de aventureros, entusiastas de la naturaleza y amantes de las actividades al aire libre. Al patrocinar expediciones, las empresas pueden conectar con un público afín a los valores de sostenibilidad y responsabilidad social.<br data-w-id=\"bcbb2c87-046a-d493-cbf0-fd2b2f544fde\"></p>"
+  }
+ ],
+ "antes": {
+  "bcbb2c87-046a-d493-cbf0-fd2b2f544fdc": "<p class=\"about-paragtxt\">La WAS cuenta con una comunidad global de aventureros, entusiastas de la naturaleza y amantes de las actividades al aire libre. Al patrocinar expediciones, las empresas pueden conectar con un público afin a los valores de sostenibilidad y responsabilidad social.<br data-w-id=\"bcbb2c87-046a-d493-cbf0-fd2b2f544fde\"></p>"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "pagina": "onde-estamos",
+ "page_id": "64deae254b5dc28b318042a3",
+ "lingua": "fr",
+ "localeId": "6b0db0cbbd280a2da6c9d11a",
+ "nodes": [
+  {
+   "nodeId": "105f5cd2-1573-e758-71b6-0cf1f8ebd540",
+   "text": "<h3 class=\"eq-box-t\">Ambassadeurs mondiaux</h3>"
+  }
+ ],
+ "antes": {
+  "105f5cd2-1573-e758-71b6-0cf1f8ebd540": "<h3 class=\"eq-box-t\">Ambassadeurs internationaux</h3>"
+ }
+}
