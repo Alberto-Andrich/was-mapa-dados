@@ -551,3 +551,6 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 26/12, 09h13: TERCEIRA RODADA PUBLICADA (oficial 2x); contagem certa antes e depois, 4 línguas. Leve, a ver: /films/grass, alto do chapéu na borda no computador.
 - PERGUNTAS das galerias antigas (10): ferramentas/conteudo-antigo-2026-12-26/galerias/PERGUNTAS.md.
 - 26/12, 09h25: 16 galerias antigas CORRIGIDAS no CMS (24 itens-língua, 140 correções, segunda leitura feita); esperam a próxima publicação.
+- 26/12, ~09h37: QUARTA RODADA PUBLICADA (oficial 2x): "Uma foto, uma história" com ordem sorteada (entrada 1.1.0; a 1.1.1 tem Caiaque vs Lava, para depois do aceite, no lugar da 1.0.3) e 16 galerias corrigidas.
+- ACHADO: o quadro "Este conteúdo é redigido com inteligência artificial" aparece em páginas de relato humano (Uma foto, uma história; galerias). Falso ali. Conserto em preparo: ferramentas/consertos-2026-12-26-tarde2/.
+- PERGUNTAS 75 a 77 (histórico antigo): (75) Sete Cumes: tirar o pedido de contribuição de 2017 e contar no passado? (76) tirar o recorde "mais jovem indiano pela face norte" (há fonte de imprensa com alguém mais jovem em 2014)? (77) o filme das baleias-jubarte, prometido "até 2025", saiu?
