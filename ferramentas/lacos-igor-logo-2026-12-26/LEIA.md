@@ -53,3 +53,7 @@ Espelho: 4 aberturas (Quem somos 2 vezes, mike-oshea, Filmoteca).
 
 ## Não testado
 Arquivos novos no espelho; linha do tempo, globo e wasdestav na tela; celular de verdade; CSS real do Webflow (a página de teste imita as medidas); versões registradas hoje no Webflow (li cópias de 26/12 de manhã e os LEIA).
+
+## Aplicado no Webflow em 26/12, 15h57 (espelho; oficial depois da conferência)
+- Head: tema 1.1.39 → 1.1.40. `wascontinue` 1.1.4 → 1.1.5 (Aventureiros `64deae254b5dc28b31804208`, Grandes exploradores `6b0837c0a87db1ef502abea0`). `wasdestav` 1.0.2 → 1.0.3 (Destinos `6b0837c91c01a8c7356ac753`).
+- FALTA: linha do tempo 1.10.1 (embed `5dc554ad-87d5-9c37-ce6e-cb8e1a700152` da home, nas 4 línguas) e globo 1.8.6 (rodapé do Mapa da aventura, junto com o mapa v105). A reserva jsDelivr da home já aponta para a 1.9.4: não precisa mudar.
