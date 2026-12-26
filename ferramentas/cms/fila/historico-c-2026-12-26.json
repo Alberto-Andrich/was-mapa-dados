@@ -1,0 +1,354 @@
+{
+ "colecao": "64deae254b5dc28b31804211",
+ "aviso": "TRAVADA DE PROPÓSITO: serve só para o teste, que lê 31 textos. Lote 10, Histórico C. SÓ COM SEGUNDA LEITURA. gravar.py em teste; python3 -B monta.py <backup do teste>; ferramentas/uma-foto/confere_trava.py; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318047c3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "aventuras-pelo-mundo-was-realiza-exposicao-fotografica-no-metro-sp",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047c3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "aventuras-pelo-mundo-was-realiza-exposicao-fotografica-no-metro-sp",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047c3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "aventuras-pelo-mundo-was-realiza-exposicao-fotografica-no-metro-sp",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047c3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "aventuras-pelo-mundo-was-realiza-exposicao-fotografica-no-metro-sp",
+   "lingua": "fr",
+   "antes_sha256": {
+    "texto-principal": "903782b0efdf6236ae17cbe0b4261d0413dc1264c97bd050e500896086cae030"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">En partenariat avec le métro de São Paulo, la World Adventure Society a présenté une exposition de photographies d’aventure intitulée « Aventuras Pelo Mundo » (Aventures autour du monde). Sous le commissariat du directeur culturel de la WAS, Fred Furtado, l’exposition réunissait 36 photographies remarquables prises par dix membres de la WAS.</p><p id=\"\">Fred Furtado a déclaré : « Chaque image choisie pour Aventuras Pelo Mundo témoigne de l’esprit humain face à la grandeur de la nature. Ce sont des instants saisis qui traduisent la passion de l’aventure et l’admiration pour notre planète, des sentiments que nous espérons éveiller chez chaque visiteur. »</p><p id=\"\">L’objectif expérimenté d’Alberto Andrich a saisi l’esprit audacieux de l’aventure dans des images fortes, tandis qu’Alexandre Socci a montré l’interaction de l’homme avec la nature à travers les sports d’aventure. André Dib a apporté des images de la majesté de la nature et Cristian Dimitrius des images d’expéditions emblématiques et d’activités sous-marines. Daniel Rosa, connu pour sa passion de la nature, a partagé des scènes d’une beauté sereine.</p><p id=\"\">‍</p><figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1233px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1233px\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64c3c3045b44b2585226478e_image004.jpg\" width=\"auto\" height=\"auto\" loading=\"lazy\"></div><figcaption id=\"\">Aventuras Pelo Mundo, une immersion visuelle dans la beauté fascinante de l’aventure, exposée dans le métro de São Paulo. Une exposition unique qui a célébré l’incroyable parcours d’aventuriers de la WAS, vu par l’objectif de dix photographes talentueux. Présentée par la World Adventure Society, avec le mécénat de Canon et de Canson et le soutien de l’Instituto 77 et de Go Produções.</figcaption></figure><p id=\"\">‍</p><p id=\"\">Le couple Grace Downey et Robert Ager, célèbre pour ses expéditions autour du monde, a contribué avec des images de ses incroyables voyages. Le photojournaliste et environnementaliste réputé Haroldo Castro a offert un regard unique sur la faune africaine, et Marcio Lisa a apporté ses photos déjà saluées d’animaux terrestres et marins.</p><p id=\"\">Marco Brotto, le chasseur d’aurores boréales, a quant à lui offert un aperçu fascinant des lumières du Nord, qui a captivé l’imagination des visiteurs.</p><p id=\"\">L’exposition a voyagé dans trois stations du métro de São Paulo et est restée visible pendant quatre mois, offrant aux voyageurs une vision unique de l’aventure et de la beauté naturelle saisies par ces photographes talentueux. Avec le mécénat de Canon, qui a assuré des tirages de haute qualité, et de Canson, qui a fourni des papiers spéciaux de la gamme Infinity, l’exposition a aussi bénéficié du partenariat de l’Instituto 77 et de Go Produções.</p>"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804552",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "cacada-as-luzes-do-norte-a-jornada-de-marco-brotto-e-al-andrich-pelo-artico-inexplorado",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804552",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "cacada-as-luzes-do-norte-a-jornada-de-marco-brotto-e-al-andrich-pelo-artico-inexplorado",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804552",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "cacada-as-luzes-do-norte-a-jornada-de-marco-brotto-e-al-andrich-pelo-artico-inexplorado",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804552",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "cacada-as-luzes-do-norte-a-jornada-de-marco-brotto-e-al-andrich-pelo-artico-inexplorado",
+   "lingua": "fr",
+   "antes_sha256": {
+    "texto-principal": "db7e7301a2d9416fcbc5619bc2e2f478c14a3ae584b25b544387a74f30a20696",
+    "texto-html": "e0e3c29efcc54688d2f924c5f2367a779f654321f850d224ecf670eac5f73f17"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">Marco Brotto, photographe renommé des aurores boréales et ambassadeur mondial de la World Adventure Society, et Alberto Andrich, notre président, ont travaillé ensemble, en 2017, à un nouveau documentaire passionnant. Né d’une passion commune pour l’exploration et la nature à l’état brut, ce projet devait emmener les spectateurs dans un voyage inoubliable aux confins glacés de l’Arctique.</p><p id=\"\">Au cours de cette incroyable expédition, les deux explorateurs ont parcouru plus de 2 000 milles (environ 3 200 km) dans les rigueurs de l’Arctique, à la recherche obstinée du spectacle des lumières du Nord, l’aurore boréale. Le voyage les a menés à travers la mystérieuse Laponie, une région qui s’étend sur la Norvège, la Finlande et la Suède, où ils ont affronté les éléments les plus rudes de la nature.</p><p>‍</p><figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:4200px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"4200px\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ca1517bb9de9c9890b540fc_aa_20170315_023014.jpg\" width=\"auto\" height=\"auto\" loading=\"auto\"></div><figcaption id=\"\">Dans l’obscurité du ciel nocturne de l’Arctique, l’aurore boréale danse au-dessus d’un fjord en Norvège. Un véritable chef-d’œuvre de la nature, saisi pendant notre expédition acharnée de 2 000 milles dans le froid. Ce phénomène éthéré est le trophée de notre « chasse », un rappel constant de notre petitesse face à la splendeur du monde.</figcaption></figure><p id=\"\">‍</p><p id=\"\">Par des températures tombant à −22 °C et sous de fréquentes tempêtes de neige, ils ont persévéré dans leurs observations nocturnes, passant souvent des nuits blanches pour saisir la majesté de la « chasse », comme Brotto aime appeler sa quête de l’aurore boréale.</p><p id=\"\">Brotto, qui compte plus de trente expéditions dans tous les pays arctiques où se produisent les lumières du Nord, a apporté à cette mission une grande expérience et un vaste savoir. Le film promettait un regard intime sur leurs aventures, révélant la beauté austère de l’Arctique et la magie hypnotique des lumières du Nord comme on ne les a jamais vues.</p><p id=\"\">Marco Brotto a commenté : « … dans cette expédition, chaque mille parcouru, chaque tempête de neige affrontée et chaque nuit sans sommeil ne font qu’accentuer la splendeur de la “chasse”. L’immensité de l’Arctique et la danse des lumières du Nord nous rappellent sans cesse notre petitesse face à la nature. » Notre président, Alberto Andrich, a déclaré : « À la World Adventure Society, nous croyons au pouvoir des histoires pour inspirer et transformer. Ce documentaire avec Marco est un voyage passionnant qui saisit la ténacité de l’esprit humain et l’émerveillement face aux mystères de notre monde. »</p>",
+    "texto-html": "Marco Brotto, photographe renommé des aurores boréales et ambassadeur mondial de la World Adventure Society, et Alberto Andrich, notre président, ont travaillé ensemble, en 2017, à un nouveau documentaire passionnant. Né d’une passion commune pour l’exploration et la nature à l’état brut, ce projet devait emmener les spectateurs dans un voyage inoubliable aux confins glacés de l’Arctique. Au cours de cette incroyable expédition, les deux explorateurs ont parcouru plus de 2 000 milles (environ 3 200 km) dans les rigueurs de l’Arctique, à la recherche obstinée du spectacle des lumières du Nord, l’aurore boréale. Le voyage les a menés à travers la mystérieuse Laponie, une région qui s’étend sur la Norvège, la Finlande et la Suède, où ils ont affronté les éléments les plus rudes de la nature. Par des températures tombant à −22 °C et sous de fréquentes tempêtes de neige, ils ont persévéré dans leurs observations nocturnes, passant souvent des nuits blanches pour saisir la majesté de la « chasse », comme Brotto aime appeler sa quête de l’aurore boréale. Brotto, qui compte plus de trente expéditions dans tous les pays arctiques où se produisent les lumières du Nord, a apporté à cette mission une grande expérience et un vaste savoir. Le film promettait un regard intime sur leurs aventures, révélant la beauté austère de l’Arctique et la magie hypnotique des lumières du Nord comme on ne les a jamais vues. Marco Brotto a commenté : « … dans cette expédition, chaque mille parcouru, chaque tempête de neige affrontée et chaque nuit sans sommeil ne font qu’accentuer la splendeur de la “chasse”. L’immensité de l’Arctique et la danse des lumières du Nord nous rappellent sans cesse notre petitesse face à la nature. » Notre président, Alberto Andrich, a déclaré : « À la World Adventure Society, nous croyons au pouvoir des histoires pour inspirer et transformer. Ce documentaire avec Marco est un voyage passionnant qui saisit la ténacité de l’esprit humain et l’émerveillement face aux mystères de notre monde. »"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180454e",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "crescimento-e-expansao-a-participacao-da-was-no-sport-expo-show-em-curitiba",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180454e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "crescimento-e-expansao-a-participacao-da-was-no-sport-expo-show-em-curitiba",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180454e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "crescimento-e-expansao-a-participacao-da-was-no-sport-expo-show-em-curitiba",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180454e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "crescimento-e-expansao-a-participacao-da-was-no-sport-expo-show-em-curitiba",
+   "lingua": "fr",
+   "antes_sha256": {
+    "texto-principal": "679c66d3ab6a6dd355f7062131ce99ca4c903acfcfa12597bcc2fe8a21a9b248",
+    "texto-html": "432c645574613b9b6fd30357ccd47bee988e1b5e77445cc9f2b98055d4e40a03"
+   },
+   "fieldData": {
+    "texto-principal": "<figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1626px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1626px\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ca15a0134e3251b8c5975f2_008%20NEWS%20-%20SPORT%20SPO%20SHOW%20001.jpg\" width=\"auto\" height=\"auto\" loading=\"auto\"></div><figcaption id=\"\">Curitiba, ville de sports et d’aventures, a accueilli le célèbre Sport Expo Show. Ce fut une occasion exceptionnelle pour les visiteurs de mieux connaître la mission et la vision de la World Adventure Society et de découvrir comment, ensemble, nous pouvons promouvoir une exploration et une aventure responsables.</figcaption></figure><p id=\"\">‍</p><p id=\"\">La World Adventure Society a l’honneur de rappeler sa participation au Sport Expo Show, qui s’est tenu du 25 au 27 novembre 2016 dans la ville animée de Curitiba, dans le Paraná.</p><p id=\"\">Le Sport Expo Show, grand événement organisé par le respecté Groupe Nogas, nous a offert une excellente vitrine pour faire connaître notre travail, notre mission et notre vision. Il a été décisif pour renforcer notre présence dans le sud du Brésil, une région connue pour la richesse de sa nature et sa forte culture de l’aventure et de l’exploration.</p><p id=\"\">Cette participation a marqué un moment de croissance important pour la WAS. Après le Sport Expo Show, nous avons eu l’honneur d’élargir notre équipe avec de nouveaux ambassadeurs régionaux dévoués et un ambassadeur mondial. Ils ont apporté des compétences, des connaissances et des passions variées qui ont enrichi notre capacité à promouvoir une exploration et une aventure responsables dans le monde entier.</p><p id=\"\">La WAS est fière de célébrer ce moment de son histoire et attend avec impatience les prochains chapitres de notre parcours collectif au service d’une aventure et d’une exploration responsables.</p>",
+    "texto-html": "La World Adventure Society a l’honneur de rappeler sa participation au Sport Expo Show, qui s’est tenu du 25 au 27 novembre 2016 dans la ville animée de Curitiba, dans le Paraná. Le Sport Expo Show, grand événement organisé par le respecté Groupe Nogas, nous a offert une excellente vitrine pour faire connaître notre travail, notre mission et notre vision. Il a été décisif pour renforcer notre présence dans le sud du Brésil, une région connue pour la richesse de sa nature et sa forte culture de l’aventure et de l’exploration. Cette participation a marqué un moment de croissance important pour la WAS. Après le Sport Expo Show, nous avons eu l’honneur d’élargir notre équipe avec de nouveaux ambassadeurs régionaux dévoués et un ambassadeur mondial. Ils ont apporté des compétences, des connaissances et des passions variées qui ont enrichi notre capacité à promouvoir une exploration et une aventure responsables dans le monde entier. La WAS est fière de célébrer ce moment de son histoire et attend avec impatience les prochains chapitres de notre parcours collectif au service d’une aventure et d’une exploration responsables."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318047ea",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "parceria-pelo-planeta-was-apoia-instituto-route-brasil-em-evento-de-limpeza-de-praia",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047ea",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "parceria-pelo-planeta-was-apoia-instituto-route-brasil-em-evento-de-limpeza-de-praia",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047ea",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "parceria-pelo-planeta-was-apoia-instituto-route-brasil-em-evento-de-limpeza-de-praia",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804551",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "was-apoia-campeonato-nacional-de-boulde-na-india",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804551",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "was-apoia-campeonato-nacional-de-boulde-na-india",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804551",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "was-apoia-campeonato-nacional-de-boulde-na-india",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804551",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "was-apoia-campeonato-nacional-de-boulde-na-india",
+   "lingua": "fr",
+   "antes_sha256": {
+    "texto-principal": "b21ff6a7c148b89379c1ee3942975348376f2fcfcd45c4a9c4d22cda14b55468",
+    "texto-html": "388178c856e94af05c7c1698031b04eec7f4c1d6793d22844b179f7fa5a8b8d6"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">Le Championnat national de bloc de l’Inde s’est déroulé du 23 au 25 décembre 2016 sur l’île de Hanuwantiya, dans le district de Khandwa, un lieu connu pour sa diversité géographique et son terrain exigeant, idéal pour le bloc. L’événement a été soutenu par la World Adventure Society (WAS), une organisation internationale consacrée à la promotion des sports et des activités d’aventure. Il a coïncidé avec le Jal Mahotsav, une fête animée de trente jours en l’honneur de l’eau, qui attire de nombreux touristes et amoureux de la nature dans la région.</p><p id=\"\">Le championnat a réuni environ 140 athlètes venus de plusieurs régions du pays, signe de la popularité croissante du bloc en Inde. Le soutien et l’organisation de l’événement ont été menés par Madhusudan Deepak Patidar, ambassadeur de la WAS en Inde, dont les efforts ont été décisifs pour la réussite du championnat. Au-delà d’une compétition de haut niveau, l’événement a aussi montré l’importance du sport comme outil d’engagement communautaire et de préservation de l’environnement.</p><p id=\"\">« À la World Adventure Society, nous sommes fiers de voir la force, la détermination et l’esprit de communauté célébrés lors du Championnat national de bloc de l’Inde. Cet événement témoigne du pouvoir du sport pour rassembler les gens, honorer la culture locale et promouvoir la préservation de l’environnement… », a déclaré le président de la WAS, Alberto Andrich.<br></p>",
+    "texto-html": "Le Championnat national de bloc de l’Inde s’est déroulé du 23 au 25 décembre 2016 sur l’île de Hanuwantiya, dans le district de Khandwa, un lieu connu pour sa diversité géographique et son terrain exigeant, idéal pour le bloc. L’événement a été soutenu par la World Adventure Society (WAS), une organisation internationale consacrée à la promotion des sports et des activités d’aventure. Il a coïncidé avec le Jal Mahotsav, une fête animée de trente jours en l’honneur de l’eau, qui attire de nombreux touristes et amoureux de la nature dans la région. Le championnat a réuni environ 140 athlètes venus de plusieurs régions du pays, signe de la popularité croissante du bloc en Inde. Le soutien et l’organisation de l’événement ont été menés par Madhusudan Deepak Patidar, ambassadeur de la WAS en Inde, dont les efforts ont été décisifs pour la réussite du championnat. Au-delà d’une compétition de haut niveau, l’événement a aussi montré l’importance du sport comme outil d’engagement communautaire et de préservation de l’environnement. « À la World Adventure Society, nous sommes fiers de voir la force, la détermination et l’esprit de communauté célébrés lors du Championnat national de bloc de l’Inde. Cet événement témoigne du pouvoir du sport pour rassembler les gens, honorer la culture locale et promouvoir la préservation de l’environnement… », a déclaré le président de la WAS, Alberto Andrich."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318047ec",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "was-inova-com-lives-inspiradoras-conectando-e-promovendo-a-aventura-responsavel",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047ec",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "was-inova-com-lives-inspiradoras-conectando-e-promovendo-a-aventura-responsavel",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047ec",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "was-inova-com-lives-inspiradoras-conectando-e-promovendo-a-aventura-responsavel",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047ec",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "was-inova-com-lives-inspiradoras-conectando-e-promovendo-a-aventura-responsavel",
+   "lingua": "fr",
+   "antes_sha256": {
+    "texto-principal": "3ac95eafb29cfc0bfc00aa8c5360215f2e95976d812d18ddf9a707db109e6164",
+    "texto-html": "a244b2cdf1307586dfb865f54dfa0d9939d0e543640c1756f7529dc11ea1a652"
+   },
+   "fieldData": {
+    "texto-principal": "<figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:2400px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"2400px\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/64c426756ec0f35e375826d5_WAS_Lives-Feed.jpg\" width=\"auto\" height=\"auto\" loading=\"lazy\"></div><figcaption id=\"\">Naviguer ensemble dans la tempête. Les lives de la WAS sont nés dans les premiers mois de la pandémie de Covid-19 et ont offert un phare de connaissance et d’inspiration en des temps incertains. Même à distance, nous avons continué d’explorer, d’apprendre et de grandir ensemble.</figcaption></figure><p id=\"\">Le 13 mai 2020, la World Adventure Society (WAS) a ouvert un chapitre passionnant de son engagement pour une relation harmonieuse entre l’homme et la nature. Elle a lancé une série de lives, une initiative qui a représenté un pas novateur dans sa mission de diffuser des contenus utiles et éducatifs auprès de la communauté mondiale des aventuriers et des explorateurs.</p><p id=\"\">Ce premier live, animé par le président de la WAS, Alberto Andrich, et par le remarquable aventurier Celso Cavallini, a été un exemple vivant de l’engagement de la WAS envers sa mission. En partageant leur expérience d’une expédition aérienne jusqu’au sommet de l’Aconcagua, les deux hommes ont mis en lumière l’essence de l’exploration responsable et de l’aventure que la WAS s’attache à encourager.</p><p id=\"\">Le président de la WAS, Alberto Andrich, a déclaré : « En ce moment difficile, alors que beaucoup d’aventuriers sont isolés, nos lives ne sont pas seulement une source d’apprentissage et d’inspiration, mais aussi un rappel que, même séparés, nous restons unis par notre amour de l’aventure et de l’exploration. Nous poursuivons le voyage, même depuis chez nous. »</p><p id=\"\">La WAS se distingue en encourageant l’exploration des milieux naturels, des lieux reculés et des communautés isolées d’une manière qui respecte et valorise ces territoires et leurs cultures. Les contenus partagés dans les lives sont devenus un outil essentiel pour sensibiliser les spectateurs à l’importance du respect de la nature et des cultures qui l’entourent.</p><p id=\"\">Tout au long de 2020, cette série de lives a permis à la WAS de toucher un public mondial et de donner à de futurs explorateurs la possibilité d’apprendre et de s’inspirer depuis chez eux. Elle a renforcé l’engagement de la WAS en faveur d’une découverte responsable et consciente, toujours dans le but de favoriser une interaction harmonieuse entre l’homme et la nature.</p><p id=\"\">Grâce à ces événements, la WAS a gardé vivante la flamme de l’exploration, en soulignant son rôle essentiel dans la diffusion des connaissances sur la préservation de l’environnement, la compréhension interculturelle et l’exploration sûre et responsable.</p>",
+    "texto-html": "Le 13 mai 2020, la World Adventure Society (WAS) a ouvert un chapitre passionnant de son engagement pour une relation harmonieuse entre l’homme et la nature. Elle a lancé une série de lives, une initiative qui a représenté un pas novateur dans sa mission de diffuser des contenus utiles et éducatifs auprès de la communauté mondiale des aventuriers et des explorateurs. Ce premier live, animé par le président de la WAS, Alberto Andrich, et par le remarquable aventurier Celso Cavallini, a été un exemple vivant de l’engagement de la WAS envers sa mission. En partageant leur expérience d’une expédition aérienne jusqu’au sommet de l’Aconcagua, les deux hommes ont mis en lumière l’essence de l’exploration responsable et de l’aventure que la WAS s’attache à encourager. Le président de la WAS, Alberto Andrich, a déclaré : « En ce moment difficile, alors que beaucoup d’aventuriers sont isolés, nos lives ne sont pas seulement une source d’apprentissage et d’inspiration, mais aussi un rappel que, même séparés, nous restons unis par notre amour de l’aventure et de l’exploration. Nous poursuivons le voyage, même depuis chez nous. » La WAS se distingue en encourageant l’exploration des milieux naturels, des lieux reculés et des communautés isolées d’une manière qui respecte et valorise ces territoires et leurs cultures. Les contenus partagés dans les lives sont devenus un outil essentiel pour sensibiliser les spectateurs à l’importance du respect de la nature et des cultures qui l’entourent. Tout au long de 2020, cette série de lives a permis à la WAS de toucher un public mondial et de donner à de futurs explorateurs la possibilité d’apprendre et de s’inspirer depuis chez eux. Elle a renforcé l’engagement de la WAS en faveur d’une découverte responsable et consciente, toujours dans le but de favoriser une interaction harmonieuse entre l’homme et la nature. Grâce à ces événements, la WAS a gardé vivante la flamme de l’exploration, en soulignant son rôle essentiel dans la diffusion des connaissances sur la préservation de l’environnement, la compréhension interculturelle et l’exploration sûre et responsable."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804704",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "was-marca-presenca-no-padi-dive-festival-2016",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "5770a78208a1bb93fc115fbec3abafb925e2caa22044395c15353f94473c3a8d",
+    "texto-html": "619ab629938bae2f4ff820a14df0d14c9c89694d3f7f5631af6c2f0bc7e627d9"
+   },
+   "fieldData": {
+    "texto-principal": "<figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1100px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1100px\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ca3ce0a442a43fd6dd6ebc4_2016-10-09%20-%20Palestra%20WAS%20no%20PADI%20Festival.jpg\" width=\"auto\" height=\"auto\" loading=\"auto\"></div><figcaption id=\"\">Allan Piccinin e Alberto Andrich apresentam a WAS ao público do mergulho.</figcaption></figure><p id=\"\">‍</p><p id=\"\">No dia 9 de outubro de 2016, no PADI Dive Festival, em São Paulo, Alberto Andrich, nosso estimado presidente, e Allan Piccinin, nosso distinto coordenador de mergulho, uniram forças para ministrar uma palestra conjunta.</p><p id=\"\">O PADI Dive Festival era anunciado como o maior e mais completo evento de mergulho da América Latina e atraía entusiastas, profissionais e organizações líderes da indústria do mergulho. O festival, que abrigava uma ampla gama de atividades, desde oficinas técnicas até exibições de novas tecnologias de mergulho, serviu como o cenário perfeito para a nossa participação.</p><p id=\"\">Alberto Andrich, um premiado fotógrafo e filmmaker, com um extenso currículo na área de aventura e viagem, tem sido uma figura influente no mundo das explorações ao ar livre. Sua liderança na WAS é marcada por um compromisso inabalável com a promoção de aventuras e explorações responsáveis e sustentáveis.</p><p id=\"\">Junto a ele, estava Allan Piccinin, nosso coordenador de mergulho e instrutor certificado pela PADI, com experiência diversificada em vários ambientes de mergulho ao redor do mundo. O compromisso de Allan com a segurança, o respeito pelo oceano e a promoção do mergulho como uma atividade acessível a todos tem sido inestimável para a WAS.</p><p>A palestra aconteceu três dias antes do lançamento público oficial da WAS, no dia 12, dentro da Adventure Sports Fair.</p><p id=\"\">Neste evento significativo, Alberto e Allan foram capazes de destacar a missão e a visão da World Adventure Society para um público diversificado e entusiasmado. Este encontro representou um importante passo para a WAS em nosso esforço contínuo para expandir a consciência sobre nosso trabalho e promover a exploração e a aventura de forma responsável. Convidamos você a continuar a acompanhar as nossas atividades e eventos futuros enquanto continuamos a celebrar a aventura e a descoberta.<br></p>",
+    "texto-html": "No dia 9 de outubro de 2016, no PADI Dive Festival, em São Paulo, Alberto Andrich, nosso estimado presidente, e Allan Piccinin, nosso distinto coordenador de mergulho, uniram forças para ministrar uma palestra conjunta. O PADI Dive Festival era anunciado como o maior e mais completo evento de mergulho da América Latina e atraía entusiastas, profissionais e organizações líderes da indústria do mergulho. O festival, que abrigava uma ampla gama de atividades, desde oficinas técnicas até exibições de novas tecnologias de mergulho, serviu como o cenário perfeito para a nossa participação. Alberto Andrich, um premiado fotógrafo e filmmaker, com um extenso currículo na área de aventura e viagem, tem sido uma figura influente no mundo das explorações ao ar livre. Sua liderança na WAS é marcada por um compromisso inabalável com a promoção de aventuras e explorações responsáveis e sustentáveis. Junto a ele, estava Allan Piccinin, nosso coordenador de mergulho e instrutor certificado pela PADI, com experiência diversificada em vários ambientes de mergulho ao redor do mundo. O compromisso de Allan com a segurança, o respeito pelo oceano e a promoção do mergulho como uma atividade acessível a todos tem sido inestimável para a WAS. A palestra aconteceu três dias antes do lançamento público oficial da WAS, no dia 12, dentro da Adventure Sports Fair. Neste evento significativo, Alberto e Allan foram capazes de destacar a missão e a visão da World Adventure Society para um público diversificado e entusiasmado. Este encontro representou um importante passo para a WAS em nosso esforço contínuo para expandir a consciência sobre nosso trabalho e promover a exploração e a aventura de forma responsável. Convidamos você a continuar a acompanhar as nossas atividades e eventos futuros enquanto continuamos a celebrar a aventura e a descoberta."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804704",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "was-marca-presenca-no-padi-dive-festival-2016",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "be54393882f3e33e3d2afe02774e985299a11740e60673430dcd9170c5b90cca",
+    "texto-html": "3a94b0afe5b0dfe7822623de6a4d470f06403ae41626780a1e66e9f72991fea4"
+   },
+   "fieldData": {
+    "texto-principal": "<figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1100px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1100px\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ca3ce0a442a43fd6dd6ebc4_2016-10-09%20-%20Palestra%20WAS%20no%20PADI%20Festival.jpg\" width=\"auto\" height=\"auto\" loading=\"auto\"></div><figcaption id=\"\">Allan Piccinin and Alberto Andrich present WAS&nbsp;to the diving community.</figcaption></figure><p id=\"\">‍</p><p id=\"\">On October 9, 2016, at the PADI Dive Festival in São Paulo, Alberto Andrich, our esteemed president, and Allan Piccinin, our distinguished diving coordinator, joined forces to give a joint talk.</p><p id=\"\">The PADI Dive Festival was billed as the largest and most complete diving event in Latin America, attracting enthusiasts, professionals and leading organizations in the diving industry. The festival, which hosted a wide range of activities from technical workshops to showcases of new diving technology, was the perfect setting for our participation.</p><p id=\"\">Alberto Andrich, an award-winning photographer and filmmaker with an extensive record in adventure and travel, has been an influential figure in the world of outdoor exploration. His leadership at WAS is marked by an unwavering commitment to promoting responsible and sustainable adventure and exploration.</p><p id=\"\">With him was Allan Piccinin, our diving coordinator and a PADI-certified instructor, with varied experience in many diving environments around the world. Allan's commitment to safety, to respect for the ocean and to promoting diving as an activity open to everyone has been invaluable to WAS.</p><p>The talk took place three days before the official public launch of WAS on the 12th, at the Adventure Sports Fair.</p><p id=\"\">At this significant event, Alberto and Allan were able to present the mission and vision of the World Adventure Society to a diverse and enthusiastic audience. It was an important step in our ongoing effort to raise awareness of our work and to promote responsible exploration and adventure. We invite you to keep following our activities and future events as we continue to celebrate adventure and discovery.<br></p>",
+    "texto-html": "On October 9, 2016, at the PADI Dive Festival in São Paulo, Alberto Andrich, our esteemed president, and Allan Piccinin, our distinguished diving coordinator, joined forces to give a joint talk. The PADI Dive Festival was billed as the largest and most complete diving event in Latin America, attracting enthusiasts, professionals and leading organizations in the diving industry. The festival, which hosted a wide range of activities from technical workshops to showcases of new diving technology, was the perfect setting for our participation. Alberto Andrich, an award-winning photographer and filmmaker with an extensive record in adventure and travel, has been an influential figure in the world of outdoor exploration. His leadership at WAS is marked by an unwavering commitment to promoting responsible and sustainable adventure and exploration. With him was Allan Piccinin, our diving coordinator and a PADI-certified instructor, with varied experience in many diving environments around the world. Allan's commitment to safety, to respect for the ocean and to promoting diving as an activity open to everyone has been invaluable to WAS. The talk took place three days before the official public launch of WAS on the 12th, at the Adventure Sports Fair. At this significant event, Alberto and Allan were able to present the mission and vision of the World Adventure Society to a diverse and enthusiastic audience. It was an important step in our ongoing effort to raise awareness of our work and to promote responsible exploration and adventure. We invite you to keep following our activities and future events as we continue to celebrate adventure and discovery."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804704",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "was-marca-presenca-no-padi-dive-festival-2016",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "bff82de8ac2959991034fd22baf39e39ec0889cd70f8efc2c8509236c08141b1",
+    "texto-html": "5708a4a5585fea1931f8c8cb5e578ca192ed3ab8aa0954a751978a1916e6dab4"
+   },
+   "fieldData": {
+    "texto-principal": "<figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1100px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1100px\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ca3ce0a442a43fd6dd6ebc4_2016-10-09%20-%20Palestra%20WAS%20no%20PADI%20Festival.jpg\" width=\"auto\" height=\"auto\" loading=\"auto\"></div><figcaption id=\"\">Allan Piccinin y Alberto Andrich presentan la WAS&nbsp;al público del buceo.</figcaption></figure><p id=\"\">‍</p><p id=\"\">El 9 de octubre de 2016, en el PADI Dive Festival, en São Paulo, Alberto Andrich, nuestro estimado presidente, y Allan Piccinin, nuestro distinguido coordinador de buceo, unieron fuerzas para dar una charla conjunta.</p><p id=\"\">El PADI Dive Festival se anunciaba como el mayor y más completo evento de buceo de América Latina y atraía a aficionados, profesionales y organizaciones líderes de la industria. El festival, que ofrecía una amplia gama de actividades, desde talleres técnicos hasta muestras de nuevas tecnologías de buceo, fue el escenario perfecto para nuestra participación.</p><p id=\"\">Alberto Andrich, fotógrafo y cineasta premiado con una extensa trayectoria en aventura y viajes, ha sido una figura influyente en el mundo de la exploración al aire libre. Su liderazgo en la WAS se caracteriza por un compromiso firme con la promoción de aventuras y exploraciones responsables y sostenibles.</p><p id=\"\">Junto a él estuvo Allan Piccinin, nuestro coordinador de buceo e instructor certificado por PADI, con experiencia variada en muchos entornos de buceo de todo el mundo. El compromiso de Allan con la seguridad, con el respeto por el océano y con la promoción del buceo como una actividad accesible para todos ha sido invaluable para la WAS.</p><p>La charla tuvo lugar tres días antes del lanzamiento público oficial de la WAS, el día 12, en la Adventure Sports Fair.</p><p id=\"\">En este evento significativo, Alberto y Allan pudieron presentar la misión y la visión de la World Adventure Society a un público diverso y entusiasta. Fue un paso importante en nuestro esfuerzo continuo por dar a conocer nuestro trabajo y promover la exploración y la aventura responsables. Te invitamos a seguir nuestras actividades y próximos eventos mientras continuamos celebrando la aventura y el descubrimiento.<br></p>",
+    "texto-html": "El 9 de octubre de 2016, en el PADI Dive Festival, en São Paulo, Alberto Andrich, nuestro estimado presidente, y Allan Piccinin, nuestro distinguido coordinador de buceo, unieron fuerzas para dar una charla conjunta. El PADI Dive Festival se anunciaba como el mayor y más completo evento de buceo de América Latina y atraía a aficionados, profesionales y organizaciones líderes de la industria. El festival, que ofrecía una amplia gama de actividades, desde talleres técnicos hasta muestras de nuevas tecnologías de buceo, fue el escenario perfecto para nuestra participación. Alberto Andrich, fotógrafo y cineasta premiado con una extensa trayectoria en aventura y viajes, ha sido una figura influyente en el mundo de la exploración al aire libre. Su liderazgo en la WAS se caracteriza por un compromiso firme con la promoción de aventuras y exploraciones responsables y sostenibles. Junto a él estuvo Allan Piccinin, nuestro coordinador de buceo e instructor certificado por PADI, con experiencia variada en muchos entornos de buceo de todo el mundo. El compromiso de Allan con la seguridad, con el respeto por el océano y con la promoción del buceo como una actividad accesible para todos ha sido invaluable para la WAS. La charla tuvo lugar tres días antes del lanzamiento público oficial de la WAS, el día 12, en la Adventure Sports Fair. En este evento significativo, Alberto y Allan pudieron presentar la misión y la visión de la World Adventure Society a un público diverso y entusiasta. Fue un paso importante en nuestro esfuerzo continuo por dar a conocer nuestro trabajo y promover la exploración y la aventura responsables. Te invitamos a seguir nuestras actividades y próximos eventos mientras continuamos celebrando la aventura y el descubrimiento."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804704",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "was-marca-presenca-no-padi-dive-festival-2016",
+   "lingua": "fr",
+   "antes_sha256": {
+    "texto-principal": "03077548b6248970c403569946a1f1be404f1bc530d9ea62be22cf64d60927a5",
+    "texto-html": "86ec0e58b9b5ae0ec7ae67c5443aa7cab7185c08eb934f5420f43fca161d9fe3"
+   },
+   "fieldData": {
+    "texto-principal": "<figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1100px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1100px\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ca3ce0a442a43fd6dd6ebc4_2016-10-09%20-%20Palestra%20WAS%20no%20PADI%20Festival.jpg\" width=\"auto\" height=\"auto\" loading=\"auto\"></div><figcaption id=\"\">Allan Piccinin et Alberto Andrich présentent la WAS&nbsp;au public de la plongée.</figcaption></figure><p id=\"\">‍</p><p id=\"\">Le 9 octobre 2016, au PADI Dive Festival, à São Paulo, Alberto Andrich, notre estimé président, et Allan Piccinin, notre éminent coordinateur de plongée, ont donné ensemble une conférence.</p><p id=\"\">Le PADI Dive Festival était annoncé comme le plus grand et le plus complet événement de plongée d’Amérique latine : il attirait passionnés, professionnels et grandes organisations du secteur. Le festival, qui proposait une large gamme d’activités, des ateliers techniques aux démonstrations de nouvelles technologies de plongée, a été le cadre idéal de notre participation.</p><p id=\"\">Alberto Andrich, photographe et réalisateur primé, au long parcours dans l’aventure et le voyage, est une figure influente du monde de l’exploration en plein air. Sa direction de la WAS est marquée par un engagement sans faille en faveur d’aventures et d’explorations responsables et durables.</p><p id=\"\">À ses côtés, Allan Piccinin, notre coordinateur de plongée et moniteur certifié PADI, à l’expérience variée dans de nombreux milieux de plongée à travers le monde. Son engagement pour la sécurité, le respect de l’océan et une plongée accessible à tous est inestimable pour la WAS.</p><p>La conférence a eu lieu trois jours avant le lancement public officiel de la WAS, le 12, dans le cadre de l’Adventure Sports Fair.</p><p id=\"\">Lors de cet événement important, Alberto et Allan ont pu présenter la mission et la vision de la World Adventure Society à un public varié et enthousiaste. Cette rencontre a été une étape importante dans l’effort constant de la WAS pour faire connaître son travail et promouvoir une exploration et une aventure responsables. Nous vous invitons à continuer de suivre nos activités et nos prochains événements, pour célébrer ensemble l’aventure et la découverte.<br></p>",
+    "texto-html": "Le 9 octobre 2016, au PADI Dive Festival, à São Paulo, Alberto Andrich, notre estimé président, et Allan Piccinin, notre éminent coordinateur de plongée, ont donné ensemble une conférence. Le PADI Dive Festival était annoncé comme le plus grand et le plus complet événement de plongée d’Amérique latine : il attirait passionnés, professionnels et grandes organisations du secteur. Le festival, qui proposait une large gamme d’activités, des ateliers techniques aux démonstrations de nouvelles technologies de plongée, a été le cadre idéal de notre participation. Alberto Andrich, photographe et réalisateur primé, au long parcours dans l’aventure et le voyage, est une figure influente du monde de l’exploration en plein air. Sa direction de la WAS est marquée par un engagement sans faille en faveur d’aventures et d’explorations responsables et durables. À ses côtés, Allan Piccinin, notre coordinateur de plongée et moniteur certifié PADI, à l’expérience variée dans de nombreux milieux de plongée à travers le monde. Son engagement pour la sécurité, le respect de l’océan et une plongée accessible à tous est inestimable pour la WAS. La conférence a eu lieu trois jours avant le lancement public officiel de la WAS, le 12, dans le cadre de l’Adventure Sports Fair. Lors de cet événement important, Alberto et Allan ont pu présenter la mission et la vision de la World Adventure Society à un public varié et enthousiaste. Cette rencontre a été une étape importante dans l’effort constant de la WAS pour faire connaître son travail et promouvoir une exploration et une aventure responsables. Nous vous invitons à continuer de suivre nos activités et nos prochains événements, pour célébrer ensemble l’aventure et la découverte."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318047ba",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "world-adventure-society-apoia-acao-de-remocao-de-lixo-do-monte-roraima",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047ba",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "world-adventure-society-apoia-acao-de-remocao-de-lixo-do-monte-roraima",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047ba",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "world-adventure-society-apoia-acao-de-remocao-de-lixo-do-monte-roraima",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047ba",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "world-adventure-society-apoia-acao-de-remocao-de-lixo-do-monte-roraima",
+   "lingua": "fr",
+   "antes_sha256": {
+    "texto-principal": "775d014d5bff45818e4d43f0c88a3c26356952b70457bdbe7d571bc8b77a4f67",
+    "texto-html": "e7e5facebee2cf52198134719747bc433c0124939e09ea5c504c3a5c85bae44e"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">La World Adventure Society a eu le privilège d’aider à préserver et à protéger le mont Roraima, un trésor naturel d’une valeur inestimable. Notre organisation s’engage sans réserve à prendre soin du patrimoine naturel, et c’est avec une grande satisfaction que nous soulignons l’importance du travail inlassable de nos ambassadeurs.</p><p id=\"\">En 2018, avec la Chambre binationale de tourisme Venezuela-Brésil, la WAS a mené un projet remarquable de retrait des déchets accumulés sur le mont Roraima. Du 18 au 28 juin, une équipe de 100 bénévoles s’est consacrée à ce travail essentiel de nettoyage et de conservation.</p><p id=\"\">Dans le cadre de notre programme de durabilité, nous avons organisé une collecte de matériel indispensable pour soutenir les bénévoles dans leur mission. La campagne s’est déroulée dans le sud-est du Brésil, du 27 mai au 7 juin. Au prix d’un effort logistique impressionnant, les dons ont été transportés de Belo Horizonte et de Vitória jusqu’à la base aérienne du Galeão, où ils ont rejoint les dons de Rio de Janeiro, avant de partir vers Brasília, Manaus et enfin Boa Vista.</p><p id=\"\">Sous la coordination de notre dévoué ambassadeur dans l’État de Roraima, Magno Souza, le matériel collecté a été envoyé au Venezuela, où notre ambassadrice Odimar Lopez, directrice à la Chambre binationale de tourisme Venezuela-Brésil, a reçu les dons.</p><p>Autre figure marquante de la mission, l’ambassadeur Coronel Leite a organisé avec la FAB (Force aérienne brésilienne) le transport de tout l’équipement, des vivres et des médicaments de la base aérienne du Galeão (RJ) jusqu’à Boa Vista (RR). Ce partenariat avec la Force aérienne brésilienne a permis à la WAS d’aider des lieux et des communautés isolés qu’il aurait été impossible d’atteindre autrement.</p><p>Tania Brotto, ambassadrice de la WAS&nbsp;à São Paulo, a mené un grand effort de collecte de dons, d’une importance capitale pour l’action. Elle a elle-même transporté tout le matériel jusqu’à la base aérienne de Guarulhos, d’où la FAB&nbsp;l’a acheminé vers la base du Galeão, à destination finale de Boa Vista.</p><p id=\"\">Mais la générosité ne s’est pas arrêtée là. En plus du matériel de nettoyage, la communauté autochtone de Paraitepui, point de départ des expéditions à pied au mont Roraima, a aussi reçu des dons de vêtements, de médicaments et de nourriture. Notre partenaire Decathlon a fourni 40 tentes et 100 <em>gourdes</em>, de quoi abriter toutes les personnes engagées dans cette noble mission.</p><p id=\"\">Les dons en argent ont aussi joué un rôle essentiel : ils ont couvert une partie des frais logistiques et permis d’acheter les médicaments et la nourriture nécessaires que les dons n’avaient pas fournis. Ce projet témoigne clairement de l’engagement sans faille de la WAS en faveur de la durabilité et de la préservation du patrimoine naturel, comme le mont Roraima.</p><p>‍</p><p>Nous remercions nos ambassadeurs pour leur dévouement et leurs efforts exemplaires : ils sont de véritables piliers de cette mission de soin et de protection de la nature que nous aimons. Avec leur soutien infatigable et celui de tous les participants, nous continuerons à avancer dans notre mission de préservation et de conservation, en invitant d’autres à nous rejoindre dans ce projet important. Ensemble, nous ferons la différence pour les générations futures et pour la préservation des trésors naturels de notre planète.</p><p id=\"\">‍</p><figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-center\" data-rt-type=\"image\" data-rt-align=\"center\" data-rt-max-width=\"\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ca34fe6af774a20b9282d92_2018-06-23%20-%20Monte%20Roraima%20Limpo%201.jpg\" width=\"auto\" height=\"auto\" loading=\"auto\"></div><figcaption id=\"\">La World Adventure Society a soutenu une action de retrait des déchets solides sur le mont Roraima. Decathlon a fourni 40 tentes pour abriter 100 bénévoles.</figcaption></figure><p id=\"\">‍</p><p id=\"\">L’action a bénéficié du soutien de l’Adventure Sports Fair pour sa diffusion.</p><p id=\"\">Points de collecte à São Paulo : <a id=\"\" href=\"https://t.umblr.com/redirect?z=https%3A%2F%2Fwww.curtlo.com.br&t=MDA3ZWQ2MWZlZjUzNmQ1Y2VmYmMzZjE5YTVhMzAyOGQ2Y2UzNTg5ZSw5ckpsOWhmSQ%3D%3D&b=t%3AsYZqJuJaFHiN06s-8UXgyA&p=https%3A%2F%2Fwas-albertoandrich.tumblr.com%2Fpost%2F175181692469%2Fworld-adventure-society-apoia-a%C3%A7%C3%A3o-de-remo%C3%A7%C3%A3o-de\">Curtlo</a>, <a id=\"\" href=\"https://t.umblr.com/redirect?z=https%3A%2F%2Fwww.dreampass.com.br&t=MzdjNDgxMGI2YTExMmYyOWU4Njg3Y2VmMTY2ZDgxNmVmNTk0OWE2OCw5ckpsOWhmSQ%3D%3D&b=t%3AsYZqJuJaFHiN06s-8UXgyA&p=https%3A%2F%2Fwas-albertoandrich.tumblr.com%2Fpost%2F175181692469%2Fworld-adventure-society-apoia-a%C3%A7%C3%A3o-de-remo%C3%A7%C3%A3o-de\">DreamPass</a>, <a id=\"\" href=\"https://t.umblr.com/redirect?z=http%3A%2F%2Fwww.velodrome.com.br&t=MjYxMGRkYmNlYmE2N2ZmMGU2MWRiMzRiODExYWNkNTZjOGI2ZGM5ZSw5ckpsOWhmSQ%3D%3D&b=t%3AsYZqJuJaFHiN06s-8UXgyA&p=https%3A%2F%2Fwas-albertoandrich.tumblr.com%2Fpost%2F175181692469%2Fworld-adventure-society-apoia-a%C3%A7%C3%A3o-de-remo%C3%A7%C3%A3o-de\">Velodrome</a>, <a id=\"\" href=\"https://t.umblr.com/redirect?z=https%3A%2F%2Fwww.tocadomergulhador.com.br&t=MTgxNmVkNDE5MDYyYjM1MmVhNDQ3YzcxZjJhZTQ4NTdlNTM3NmVlOSw5ckpsOWhmSQ%3D%3D&b=t%3AsYZqJuJaFHiN06s-8UXgyA&p=https%3A%2F%2Fwas-albertoandrich.tumblr.com%2Fpost%2F175181692469%2Fworld-adventure-society-apoia-a%C3%A7%C3%A3o-de-remo%C3%A7%C3%A3o-de\">Toca do Mergulhador</a> et <a id=\"\" href=\"https://t.umblr.com/redirect?z=http%3A%2F%2Fwww.jornadasub.com.br%2F&t=NDUwOWEzYTM3YjBjYmI3NDMxNGVkYzg1NTA2M2ZmMGFhOTYzZjBkMyw5ckpsOWhmSQ%3D%3D&b=t%3AsYZqJuJaFHiN06s-8UXgyA&p=https%3A%2F%2Fwas-albertoandrich.tumblr.com%2Fpost%2F175181692469%2Fworld-adventure-society-apoia-a%C3%A7%C3%A3o-de-remo%C3%A7%C3%A3o-de\">Jornada Sub</a>.</p><p id=\"\">Au Minas Gerais : <a id=\"\" href=\"https://t.umblr.com/redirect?z=http%3A%2F%2Fwww.decathlon.com.br&t=YWVkNjUzNmJjNDhjYjA3YTE0Nzc3Y2ZiYTk2YTMzZGVhMjU2MjdhYiw5ckpsOWhmSQ%3D%3D&b=t%3AsYZqJuJaFHiN06s-8UXgyA&p=https%3A%2F%2Fwas-albertoandrich.tumblr.com%2Fpost%2F175181692469%2Fworld-adventure-society-apoia-a%C3%A7%C3%A3o-de-remo%C3%A7%C3%A3o-de\">Decathlon</a>, <a id=\"\" href=\"https://t.umblr.com/redirect?z=https%3A%2F%2Fserraadventure.com.br&t=Mjg0N2NkNjBlMjQzZDA5MzBmN2VjOWRjOWE2OTVhMmJiMWZmYjhmZCw5ckpsOWhmSQ%3D%3D&b=t%3AsYZqJuJaFHiN06s-8UXgyA&p=https%3A%2F%2Fwas-albertoandrich.tumblr.com%2Fpost%2F175181692469%2Fworld-adventure-society-apoia-a%C3%A7%C3%A3o-de-remo%C3%A7%C3%A3o-de\">Serra Adventure</a>, <a id=\"\" href=\"https://t.umblr.com/redirect?z=https%3A%2F%2Fwww.jaspermnt.com.br&t=MzRlYTBlYmM3Yzc2YTUyZDIwYWQzZmYwMjU5MzExODBjMGVjYmY1OCw5ckpsOWhmSQ%3D%3D&b=t%3AsYZqJuJaFHiN06s-8UXgyA&p=https%3A%2F%2Fwas-albertoandrich.tumblr.com%2Fpost%2F175181692469%2Fworld-adventure-society-apoia-a%C3%A7%C3%A3o-de-remo%C3%A7%C3%A3o-de\">Jasper Mountain Hardware</a>, <a id=\"\" href=\"https://t.umblr.com/redirect?z=http%3A%2F%2Fwww.emilitar.com.br&t=ZjQ5ZjQ4NzM4N2M4Mzg0ZGI4N2I0NmY0MGM1ZWVmMzQwMTg4MGRmMyw5ckpsOWhmSQ%3D%3D&b=t%3AsYZqJuJaFHiN06s-8UXgyA&p=https%3A%2F%2Fwas-albertoandrich.tumblr.com%2Fpost%2F175181692469%2Fworld-adventure-society-apoia-a%C3%A7%C3%A3o-de-remo%C3%A7%C3%A3o-de\">E-Militar</a>, <a id=\"\" href=\"https://t.umblr.com/redirect?z=https%3A%2F%2Fwww.facebook.com%2Fsbrcafe%2F&t=YTdjZGJkODU1ZTA1YmQ0ZjkwNTU1ZmRiZTMwODc3NjE3OGNjMmE2OCw5ckpsOWhmSQ%3D%3D&b=t%3AsYZqJuJaFHiN06s-8UXgyA&p=https%3A%2F%2Fwas-albertoandrich.tumblr.com%2Fpost%2F175181692469%2Fworld-adventure-society-apoia-a%C3%A7%C3%A3o-de-remo%C3%A7%C3%A3o-de\">SBR Café</a></p><p id=\"\">Dans l’État de Roraima : <a id=\"\" href=\"https://t.umblr.com/redirect?z=http%3A%2F%2Fwww.roraima-brasil.com.br&t=Y2NmNzFkYTc0ODAyMGI2Zjk4N2E5MjFlOTljZjhhYTA4MDI4ODE2NCw5ckpsOWhmSQ%3D%3D&b=t%3AsYZqJuJaFHiN06s-8UXgyA&p=https%3A%2F%2Fwas-albertoandrich.tumblr.com%2Fpost%2F175181692469%2Fworld-adventure-society-apoia-a%C3%A7%C3%A3o-de-remo%C3%A7%C3%A3o-de\">Roraima Adventures</a></p><p id=\"\">À Rio de Janeiro : <a id=\"\" href=\"https://t.umblr.com/redirect?z=https%3A%2F%2Fwww.ontherocksaventuras.com.br&t=MzkxNzYxZWZjZGMxNTg2ZTBjMzlmYTY4YWYzNzc0Mjg1NzA1ZjEwZSw5ckpsOWhmSQ%3D%3D&b=t%3AsYZqJuJaFHiN06s-8UXgyA&p=https%3A%2F%2Fwas-albertoandrich.tumblr.com%2Fpost%2F175181692469%2Fworld-adventure-society-apoia-a%C3%A7%C3%A3o-de-remo%C3%A7%C3%A3o-de\">On The Rocks Aventuras</a>, <a id=\"\" href=\"https://www.facebook.com/marcelalinsexpedicoes/\" target=\"_blank\">Marcela Lins Expedições</a></p><p id=\"\">En Espírito Santo : <a id=\"\" href=\"http://www.casamarlin.com.br\" target=\"_blank\">Casa Marlin</a></p>",
+    "texto-html": "La World Adventure Society a eu le privilège d’aider à préserver et à protéger le mont Roraima, un trésor naturel d’une valeur inestimable. Notre organisation s’engage sans réserve à prendre soin du patrimoine naturel, et c’est avec une grande satisfaction que nous soulignons l’importance du travail inlassable de nos ambassadeurs. En 2018, avec la Chambre binationale de tourisme Venezuela-Brésil, la WAS a mené un projet remarquable de retrait des déchets accumulés sur le mont Roraima. Du 18 au 28 juin, une équipe de 100 bénévoles s’est consacrée à ce travail essentiel de nettoyage et de conservation. Dans le cadre de notre programme de durabilité, nous avons organisé une collecte de matériel indispensable pour soutenir les bénévoles dans leur mission. La campagne s’est déroulée dans le sud-est du Brésil, du 27 mai au 7 juin. Au prix d’un effort logistique impressionnant, les dons ont été transportés de Belo Horizonte et de Vitória jusqu’à la base aérienne du Galeão, où ils ont rejoint les dons de Rio de Janeiro, avant de partir vers Brasília, Manaus et enfin Boa Vista. Sous la coordination de notre dévoué ambassadeur dans l’État de Roraima, Magno Souza, le matériel collecté a été envoyé au Venezuela, où notre ambassadrice Odimar Lopez, directrice à la Chambre binationale de tourisme Venezuela-Brésil, a reçu les dons. Autre figure marquante de la mission, l’ambassadeur Coronel Leite a organisé avec la FAB (Force aérienne brésilienne) le transport de tout l’équipement, des vivres et des médicaments de la base aérienne du Galeão (RJ) jusqu’à Boa Vista (RR). Ce partenariat avec la Force aérienne brésilienne a permis à la WAS d’aider des lieux et des communautés isolés qu’il aurait été impossible d’atteindre autrement. Tania Brotto, ambassadrice de la WAS à São Paulo, a mené un grand effort de collecte de dons, d’une importance capitale pour l’action. Elle a elle-même transporté tout le matériel jusqu’à la base aérienne de Guarulhos, d’où la FAB l’a acheminé vers la base du Galeão, à destination finale de Boa Vista. Mais la générosité ne s’est pas arrêtée là. En plus du matériel de nettoyage, la communauté autochtone de Paraitepui, point de départ des expéditions à pied au mont Roraima, a aussi reçu des dons de vêtements, de médicaments et de nourriture. Notre partenaire Decathlon a fourni 40 tentes et 100 gourdes, de quoi abriter toutes les personnes engagées dans cette noble mission. Les dons en argent ont aussi joué un rôle essentiel : ils ont couvert une partie des frais logistiques et permis d’acheter les médicaments et la nourriture nécessaires que les dons n’avaient pas fournis. Ce projet témoigne clairement de l’engagement sans faille de la WAS en faveur de la durabilité et de la préservation du patrimoine naturel, comme le mont Roraima. Nous remercions nos ambassadeurs pour leur dévouement et leurs efforts exemplaires : ils sont de véritables piliers de cette mission de soin et de protection de la nature que nous aimons. Avec leur soutien infatigable et celui de tous les participants, nous continuerons à avancer dans notre mission de préservation et de conservation, en invitant d’autres à nous rejoindre dans ce projet important. Ensemble, nous ferons la différence pour les générations futures et pour la préservation des trésors naturels de notre planète. L’action a bénéficié du soutien de l’Adventure Sports Fair pour sa diffusion. Points de collecte à São Paulo : Curtlo, DreamPass, Velodrome, Toca do Mergulhador et Jornada Sub. Au Minas Gerais : Decathlon, Serra Adventure, Jasper Mountain Hardware, E-Militar, SBR Café Dans l’État de Roraima : Roraima Adventures À Rio de Janeiro : On The Rocks Aventuras, Marcela Lins Expedições En Espírito Santo : Casa Marlin"
+   }
+  }
+ ]
+}
