@@ -622,5 +622,8 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 26/12, 08h53: **Pôr mais histórias em "Uma foto, uma história".** Ele pediu para ser lembrado. PEND.
 - 26/12, 08h54: **"Fora da sala" vira "Fora da sala de aula"** no menu e no título da reportagem /world/adventure-in-education (pt). Inglês, espanhol e francês já diziam certo. Menu 3.62, teaser 3.1.19.
 - 26/12, 08h58: **BREVO: ele quer ativar a conta HOJE, no computador, e começar a organizar os e-mails da newsletter.** Passo a passo, uma coisa por vez. A lista de e-mails nunca entra no repositório. PEND.
-- 26/12, 08h58: **RSS da WAS:** ele gostou da ideia e pediu explicação. PERGUNTA 66: fazer nas 4 línguas para o dia 31? PEND.
+- 26/12, 08h58: **RSS da WAS:** ele gostou da ideia e pediu explicação. PERGUNTA 66: fazer nas 4 línguas para o dia 31? RESPONDIDA às 12h12: sim.
 - 26/12, 09h37: ordem sorteada em "Uma foto, uma história": FEITA, no ar.
+- 26/12, 12h12: **79 SIM: a autorização da newsletter fica só para a WAS**, sem "e seus parceiros", nas 4 línguas, antes de ligar a Brevo. A FAZER.
+- 26/12, 12h12: **78 SIM: esconder até janeiro os pedidos de apoio à vista em "Conhecendo a WAS"** (Participe!, Com você, Empresas). RESERVA: nada se apaga; voltam em janeiro, quando ele retomar apoio e doações. A FAZER.
+- 26/12, 12h12: **66 SIM: RSS nas 4 línguas para o dia 31.** Em andamento (ferramentas/rss-2026-12-26/).
