@@ -599,3 +599,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 8. Heinz Stücke e a reportagem sobre deficiência: ficam para quando?
 - 25/12, 22h54: Google Search Console LIGADO por ele (propriedade de domínio, verificada pelo DNS na Cloudflare). FEITA. Nunca apagar o registro TXT google-site-verification.
 - 25/12, 23h04: Bing Webmaster LIGADO por ele (importado do Google Search Console). FEITA. Falta só enviar o sitemap em 31/12, depois da abertura.
+- 25/12, 23h10: LÍNGUA NA ENTRADA. O site abre no idioma falado no país de quem chega; país que não fala português, inglês, espanhol nem francês abre em INGLÊS. Sem faixa "Ver em inglês" (recusada). VALE SEMPRE. Substitui a recomendação de abrir só em português.
