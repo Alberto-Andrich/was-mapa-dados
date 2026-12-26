@@ -1,6 +1,102 @@
 {
- "atualizado": "2026-12-25T21:00+00:00",
+ "atualizado": "2026-12-26T11:11+00:00",
  "notas": [
+  {
+   "id": "ha-2026-12-26-2004",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-r58",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-26T03:06:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 22 anos: Tsunami no oceano Índico",
+     "resumo": [
+      "26 de dezembro de 2004. Um terremoto de magnitude 9,1 em Sumatra gera o tsunami do oceano Índico, que devasta costas da Indonésia ao Sri Lanka.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
+     ],
+     "alt": "Há 22 anos: Tsunami no oceano Índico"
+    },
+    "en": {
+     "titulo": "22 years ago: The Indian Ocean tsunami",
+     "resumo": [
+      "26 December 2004. A magnitude 9.1 earthquake off Sumatra triggers the Indian Ocean tsunami, devastating coasts from Indonesia to Sri Lanka.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
+     ],
+     "alt": "22 years ago: The Indian Ocean tsunami"
+    },
+    "es": {
+     "titulo": "Hace 22 años: El tsunami del océano Índico",
+     "resumo": [
+      "26 de diciembre de 2004. Un terremoto de magnitud 9,1 en Sumatra genera el tsunami del océano Índico, que devasta costas de Indonesia a Sri Lanka.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
+     ],
+     "alt": "Hace 22 años: El tsunami del océano Índico"
+    },
+    "fr": {
+     "titulo": "Il y a 22 ans : Tsunami dans l’océan Indien",
+     "resumo": [
+      "26 décembre 2004. Un séisme de magnitude 9,1 à Sumatra déclenche le tsunami de l’océan Indien, qui dévaste les côtes de l’Indonésie au Sri Lanka.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
+     ],
+     "alt": "Il y a 22 ans : Tsunami dans l’océan Indien"
+    }
+   },
+   "img": "ha-2026-12-26-2004",
+   "img_credito": "Wrobell · CC BY-SA 3.0 · Wikimedia Commons",
+   "foco": 50
+  },
+  {
+   "id": "ha-2026-12-26-1982",
+   "cat": "historia",
+   "auto": 1,
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n725",
+   "int": "lt",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-26T03:05:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Há 44 anos: Partem do Rio de Janeiro os navios da primeira expedição oficial do Brasil à Antártida",
+     "resumo": [
+      "26 de dezembro de 1982. Partem do Rio de Janeiro os navios da primeira expedição oficial do Brasil à Antártida.",
+      "Este fato está na Linha do tempo da aventura e das descobertas, da WAS."
+     ],
+     "alt": "Há 44 anos: Partem do Rio de Janeiro os navios da primeira expedição oficial do Brasil à Antártida"
+    },
+    "en": {
+     "titulo": "44 years ago: The ships of Brazil's first official expedition to Antarctica set sail from Rio de Janeiro",
+     "resumo": [
+      "26 December 1982. The ships of Brazil's first official expedition to Antarctica set sail from Rio de Janeiro.",
+      "This event is on the Timeline of adventure and discovery, by WAS."
+     ],
+     "alt": "44 years ago: The ships of Brazil's first official expedition to Antarctica set sail from Rio de Janeiro"
+    },
+    "es": {
+     "titulo": "Hace 44 años: Parten de Río de Janeiro los barcos de la primera expedición oficial de Brasil a la Antártida",
+     "resumo": [
+      "26 de diciembre de 1982. Parten de Río de Janeiro los barcos de la primera expedición oficial de Brasil a la Antártida.",
+      "Este hecho está en la Línea del tiempo de la aventura y los descubrimientos, de la WAS."
+     ],
+     "alt": "Hace 44 años: Parten de Río de Janeiro los barcos de la primera expedición oficial de Brasil a la Antártida"
+    },
+    "fr": {
+     "titulo": "Il y a 44 ans : Les navires de la première expédition officielle du Brésil en Antarctique quittent Rio de Janeiro",
+     "resumo": [
+      "26 décembre 1982. Les navires de la première expédition officielle du Brésil en Antarctique quittent Rio de Janeiro.",
+      "Ce fait figure dans la « Chronologie de l’aventure et des découvertes » de la WAS."
+     ],
+     "alt": "Il y a 44 ans : Les navires de la première expédition officielle du Brésil en Antarctique quittent Rio de Janeiro"
+    }
+   },
+   "img": "ha-2026-12-26-1982",
+   "img_credito": "Marinha do Brasil · CC BY-SA 2.0 · Wikimedia Commons",
+   "foco": 50
+  },
   {
    "id": "8bd18a8d71",
    "cat": "oceanos",
@@ -97,6 +193,53 @@
    "foco": 50
   },
   {
+   "id": "h-champlain-1635",
+   "cat": "historia",
+   "fonte": "WAS · Linha do tempo",
+   "link": "/#lt-n724",
+   "lic": "com",
+   "lang_fonte": "pt",
+   "data": "2026-12-25T11:50:00+00:00",
+   "int": "lt",
+   "img": "h-champlain-1635",
+   "img_credito": "Samuel de Champlain · Domínio público · Wikimedia Commons",
+   "t": {
+    "pt": {
+     "titulo": "Há 391 anos morria Samuel de Champlain, o fundador de Quebec",
+     "resumo": [
+      "O navegador e cartógrafo francês Samuel de Champlain morreu em Quebec no dia de Natal de 1635. É lembrado como “o pai da Nova França”.",
+      "Em 1608 fundou Quebec, às margens do rio São Lourenço, e no ano seguinte chegou ao grande lago que hoje leva seu nome, entre os atuais Estados Unidos e Canadá."
+     ],
+     "alt": "Gravura do livro de Champlain que o mostra no lago Champlain, em 1609"
+    },
+    "en": {
+     "titulo": "391 years ago, Samuel de Champlain, founder of Quebec, died",
+     "resumo": [
+      "The French navigator and cartographer Samuel de Champlain died in Quebec on Christmas Day 1635. He is remembered as “the father of New France”.",
+      "In 1608 he founded Quebec on the St. Lawrence River, and the following year he reached the large lake that now bears his name, between today’s United States and Canada."
+     ],
+     "alt": "Engraving from Champlain’s book showing him at Lake Champlain in 1609"
+    },
+    "es": {
+     "titulo": "Hace 391 años moría Samuel de Champlain, el fundador de Quebec",
+     "resumo": [
+      "El navegante y cartógrafo francés Samuel de Champlain murió en Quebec el día de Navidad de 1635. Se le recuerda como «el padre de la Nueva Francia».",
+      "En 1608 fundó Quebec, a orillas del río San Lorenzo, y al año siguiente llegó al gran lago que hoy lleva su nombre, entre los actuales Estados Unidos y Canadá."
+     ],
+     "alt": "Grabado del libro de Champlain que lo muestra en el lago Champlain, en 1609"
+    },
+    "fr": {
+     "titulo": "Il y a 391 ans mourait Samuel de Champlain, fondateur de Québec",
+     "resumo": [
+      "Le navigateur et cartographe français Samuel de Champlain est mort à Québec le jour de Noël 1635. On se souvient de lui comme du « père de la Nouvelle-France ».",
+      "En 1608, il a fondé Québec sur le fleuve Saint-Laurent et, l’année suivante, il a atteint le grand lac qui porte aujourd’hui son nom, entre les actuels États-Unis et Canada."
+     ],
+     "alt": "Gravure du livre de Champlain le montrant au lac Champlain en 1609"
+    }
+   },
+   "foco": 12
+  },
+  {
    "id": "57cbe2cf6d",
    "cat": "terra",
    "fonte": "Re:wild",
@@ -145,6 +288,53 @@
    "foco": 50
   },
   {
+   "id": "7f1a53a75d",
+   "cat": "aventura",
+   "fonte": "Desnivel",
+   "link": "https://www.desnivel.com/escalada-roca/escaladores/seb-bouin-encadena-kairos-el-primer-9b-de-asia/",
+   "lic": "com",
+   "lang_fonte": "es",
+   "data": "2026-12-25T08:47:00+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Seb Bouin encadena “Kairos”, a primeira via 9b+ da Ásia, na China",
+     "resumo": [
+      "O francês Seb Bouin, de 33 anos, fez a primeira ascensão de Kairos, na caverna de Shegeng, no condado de Fengshan, em Guangxi, no sul da China. Ele propôs o grau 9b+ (5.15c), o mais alto já escalado na Ásia.",
+      "Na viagem, quebrou um dedo do pé logo no primeiro dia, teve duas intoxicações alimentares e enfrentou paredes molhadas pela condensação. Em 2025, na mesma região, ele já havia aberto El Gran Cabrón, o primeiro 9b da China."
+     ],
+     "alt": "Morros de calcário de Guangxi, no sul da China, vistos por satélite"
+    },
+    "en": {
+     "titulo": "Seb Bouin sends “Kairos”, Asia’s first 9b+, in China",
+     "resumo": [
+      "France’s Seb Bouin, 33, made the first ascent of Kairos in the Shegeng cave, Fengshan County, Guangxi, southern China. He proposed 9b+ (5.15c), the hardest grade yet climbed in Asia.",
+      "On the trip he broke a toe on the first day, suffered two bouts of food poisoning and faced walls soaked by condensation. In 2025, in the same area, he had already opened El Gran Cabrón, China’s first 9b."
+     ],
+     "alt": "Limestone karst hills of Guangxi, southern China, seen by satellite"
+    },
+    "es": {
+     "titulo": "Seb Bouin encadena “Kairos”, el primer 9b+ de Asia, en China",
+     "resumo": [
+      "El francés Seb Bouin, de 33 años, hizo la primera ascensión de Kairos, en la cueva de Shegeng, en el condado de Fengshan, en Guangxi, sur de China. Propuso el grado 9b+ (5.15c), el más alto escalado en Asia.",
+      "En el viaje se rompió un dedo del pie el primer día, sufrió dos intoxicaciones alimentarias y lidió con paredes mojadas por la condensación. En 2025, en la misma zona, ya había abierto El Gran Cabrón, el primer 9b de China."
+     ],
+     "alt": "Colinas de caliza de Guangxi, sur de China, vistas por satélite"
+    },
+    "fr": {
+     "titulo": "Seb Bouin enchaîne « Kairos », premier 9b+ d’Asie, en Chine",
+     "resumo": [
+      "Le Français Seb Bouin, 33 ans, a réussi la première ascension de Kairos, dans la grotte de Shegeng, district de Fengshan, au Guangxi, dans le sud de la Chine. Il a proposé 9b+ (5.15c), le plus haut niveau jamais grimpé en Asie.",
+      "Pendant le voyage, il s’est cassé un orteil dès le premier jour, a subi deux intoxications alimentaires et a dû composer avec des parois mouillées par la condensation. En 2025, dans la même région, il avait déjà ouvert El Gran Cabrón, premier 9b de Chine."
+     ],
+     "alt": "Collines calcaires du Guangxi, dans le sud de la Chine, vues par satellite"
+    }
+   },
+   "img": "7f1a53a75d",
+   "img_src": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/83000/83608/karst_oli_2013281_lrg.jpg",
+   "img_credito": "NASA Earth Observatory (Landsat 8) · Domínio público",
+   "img_ilustr": true
+  },
+  {
    "id": "65b5bea336",
    "cat": "aventura",
    "fonte": "ExplorersWeb",
@@ -191,148 +381,6 @@
    "img_ilustr": true,
    "img_credito": "NASA, Wikimedia Commons, Public domain",
    "foco": 50
-  },
-  {
-   "id": "978de1371f",
-   "cat": "espaco",
-   "fonte": "Universe Today",
-   "link": "https://universetoday.com/articles/faraway-object-beckons-from-the-very-infant-universe",
-   "lic": "com",
-   "lang_fonte": "en",
-   "data": "2026-12-23T12:41:56+00:00",
-   "t": {
-    "pt": {
-     "titulo": "Webb acha o “pontinho vermelho” mais distante já visto",
-     "resumo": [
-      "Uma equipe liderada por Takumi Tanaka, do Instituto Kavli (IPMU) da Universidade de Tóquio, confirmou com o telescópio James Webb o mais distante dos chamados “pequenos pontos vermelhos”: o objeto CW-LRD0-z10, com desvio para o vermelho de 10,36.",
-      "Sua luz saiu quando o Universo tinha no máximo 500 milhões de anos. Esses pontos podem ser buracos negros supermassivos em galáxias recém-nascidas e ajudar a explicar como eles cresceram tão depressa."
-     ],
-     "alt": "Imagem ilustrativa de pequenos pontos vermelhos vistos pelo Webb"
-    },
-    "en": {
-     "titulo": "Webb finds the most distant “little red dot” yet",
-     "resumo": [
-      "A team led by Takumi Tanaka of the University of Tokyo’s Kavli Institute (IPMU) used the James Webb telescope to confirm the most distant of the so-called little red dots: the object CW-LRD0-z10, at a redshift of 10.36.",
-      "Its light left when the Universe was at most 500 million years old. These dots may be supermassive black holes in newborn galaxies and could help explain how such black holes grew so fast."
-     ],
-     "alt": "Illustrative image of little red dots seen by Webb"
-    },
-    "es": {
-     "titulo": "El Webb halla el “puntito rojo” más lejano visto hasta ahora",
-     "resumo": [
-      "Un equipo dirigido por Takumi Tanaka, del Instituto Kavli (IPMU) de la Universidad de Tokio, confirmó con el telescopio James Webb el más lejano de los llamados “pequeños puntos rojos”: el objeto CW-LRD0-z10, con un corrimiento al rojo de 10,36.",
-      "Su luz partió cuando el Universo tenía como mucho 500 millones de años. Estos puntos podrían ser agujeros negros supermasivos en galaxias recién nacidas y ayudar a explicar cómo crecieron tan rápido."
-     ],
-     "alt": "Imagen ilustrativa de pequeños puntos rojos vistos por el Webb"
-    },
-    "fr": {
-     "titulo": "Webb trouve le « petit point rouge » le plus lointain jamais vu",
-     "resumo": [
-      "Une équipe dirigée par Takumi Tanaka, de l’Institut Kavli (IPMU) de l’université de Tokyo, a confirmé avec le télescope James Webb le plus lointain des « petits points rouges » : l’objet CW-LRD0-z10, au décalage vers le rouge de 10,36.",
-      "Sa lumière est partie quand l’Univers avait au plus 500 millions d’années. Ces points pourraient être des trous noirs supermassifs dans des galaxies naissantes et aider à comprendre leur croissance si rapide."
-     ],
-     "alt": "Image d’illustration de petits points rouges vus par Webb"
-    }
-   },
-   "img": "978de1371f",
-   "img_src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Little_Red_Dots_%28NIRCam_Image%29_%282025-101%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "img_ilustr": true,
-   "img_credito": "Image: NASA, ESA, CSA, STScI, Dale Kocevski (Colby College), Wikimedia Commons, Public domain",
-   "foco": 50
-  },
-  {
-   "id": "h-champlain-1635",
-   "cat": "historia",
-   "fonte": "WAS · Linha do tempo",
-   "link": "/#lt-n724",
-   "lic": "com",
-   "lang_fonte": "pt",
-   "data": "2026-12-25T11:50:00+00:00",
-   "int": "lt",
-   "img": "h-champlain-1635",
-   "img_credito": "Samuel de Champlain · Domínio público · Wikimedia Commons",
-   "t": {
-    "pt": {
-     "titulo": "Há 391 anos morria Samuel de Champlain, o fundador de Quebec",
-     "resumo": [
-      "O navegador e cartógrafo francês Samuel de Champlain morreu em Quebec no dia de Natal de 1635. É lembrado como “o pai da Nova França”.",
-      "Em 1608 fundou Quebec, às margens do rio São Lourenço, e no ano seguinte chegou ao grande lago que hoje leva seu nome, entre os atuais Estados Unidos e Canadá."
-     ],
-     "alt": "Gravura do livro de Champlain que o mostra no lago Champlain, em 1609"
-    },
-    "en": {
-     "titulo": "391 years ago, Samuel de Champlain, founder of Quebec, died",
-     "resumo": [
-      "The French navigator and cartographer Samuel de Champlain died in Quebec on Christmas Day 1635. He is remembered as “the father of New France”.",
-      "In 1608 he founded Quebec on the St. Lawrence River, and the following year he reached the large lake that now bears his name, between today’s United States and Canada."
-     ],
-     "alt": "Engraving from Champlain’s book showing him at Lake Champlain in 1609"
-    },
-    "es": {
-     "titulo": "Hace 391 años moría Samuel de Champlain, el fundador de Quebec",
-     "resumo": [
-      "El navegante y cartógrafo francés Samuel de Champlain murió en Quebec el día de Navidad de 1635. Se le recuerda como «el padre de la Nueva Francia».",
-      "En 1608 fundó Quebec, a orillas del río San Lorenzo, y al año siguiente llegó al gran lago que hoy lleva su nombre, entre los actuales Estados Unidos y Canadá."
-     ],
-     "alt": "Grabado del libro de Champlain que lo muestra en el lago Champlain, en 1609"
-    },
-    "fr": {
-     "titulo": "Il y a 391 ans mourait Samuel de Champlain, fondateur de Québec",
-     "resumo": [
-      "Le navigateur et cartographe français Samuel de Champlain est mort à Québec le jour de Noël 1635. On se souvient de lui comme du « père de la Nouvelle-France ».",
-      "En 1608, il a fondé Québec sur le fleuve Saint-Laurent et, l’année suivante, il a atteint le grand lac qui porte aujourd’hui son nom, entre les actuels États-Unis et Canada."
-     ],
-     "alt": "Gravure du livre de Champlain le montrant au lac Champlain en 1609"
-    }
-   },
-   "foco": 12
-  },
-  {
-   "id": "7f1a53a75d",
-   "cat": "aventura",
-   "fonte": "Desnivel",
-   "link": "https://www.desnivel.com/escalada-roca/escaladores/seb-bouin-encadena-kairos-el-primer-9b-de-asia/",
-   "lic": "com",
-   "lang_fonte": "es",
-   "data": "2026-12-25T08:47:00+00:00",
-   "t": {
-    "pt": {
-     "titulo": "Seb Bouin encadena “Kairos”, a primeira via 9b+ da Ásia, na China",
-     "resumo": [
-      "O francês Seb Bouin, de 33 anos, fez a primeira ascensão de Kairos, na caverna de Shegeng, no condado de Fengshan, em Guangxi, no sul da China. Ele propôs o grau 9b+ (5.15c), o mais alto já escalado na Ásia.",
-      "Na viagem, quebrou um dedo do pé logo no primeiro dia, teve duas intoxicações alimentares e enfrentou paredes molhadas pela condensação. Em 2025, na mesma região, ele já havia aberto El Gran Cabrón, o primeiro 9b da China."
-     ],
-     "alt": "Morros de calcário de Guangxi, no sul da China, vistos por satélite"
-    },
-    "en": {
-     "titulo": "Seb Bouin sends “Kairos”, Asia’s first 9b+, in China",
-     "resumo": [
-      "France’s Seb Bouin, 33, made the first ascent of Kairos in the Shegeng cave, Fengshan County, Guangxi, southern China. He proposed 9b+ (5.15c), the hardest grade yet climbed in Asia.",
-      "On the trip he broke a toe on the first day, suffered two bouts of food poisoning and faced walls soaked by condensation. In 2025, in the same area, he had already opened El Gran Cabrón, China’s first 9b."
-     ],
-     "alt": "Limestone karst hills of Guangxi, southern China, seen by satellite"
-    },
-    "es": {
-     "titulo": "Seb Bouin encadena “Kairos”, el primer 9b+ de Asia, en China",
-     "resumo": [
-      "El francés Seb Bouin, de 33 años, hizo la primera ascensión de Kairos, en la cueva de Shegeng, en el condado de Fengshan, en Guangxi, sur de China. Propuso el grado 9b+ (5.15c), el más alto escalado en Asia.",
-      "En el viaje se rompió un dedo del pie el primer día, sufrió dos intoxicaciones alimentarias y lidió con paredes mojadas por la condensación. En 2025, en la misma zona, ya había abierto El Gran Cabrón, el primer 9b de China."
-     ],
-     "alt": "Colinas de caliza de Guangxi, sur de China, vistas por satélite"
-    },
-    "fr": {
-     "titulo": "Seb Bouin enchaîne « Kairos », premier 9b+ d’Asie, en Chine",
-     "resumo": [
-      "Le Français Seb Bouin, 33 ans, a réussi la première ascension de Kairos, dans la grotte de Shegeng, district de Fengshan, au Guangxi, dans le sud de la Chine. Il a proposé 9b+ (5.15c), le plus haut niveau jamais grimpé en Asie.",
-      "Pendant le voyage, il s’est cassé un orteil dès le premier jour, a subi deux intoxications alimentaires et a dû composer avec des parois mouillées par la condensation. En 2025, dans la même région, il avait déjà ouvert El Gran Cabrón, premier 9b de Chine."
-     ],
-     "alt": "Collines calcaires du Guangxi, dans le sud de la Chine, vues par satellite"
-    }
-   },
-   "img": "7f1a53a75d",
-   "img_src": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/83000/83608/karst_oli_2013281_lrg.jpg",
-   "img_credito": "NASA Earth Observatory (Landsat 8) · Domínio público",
-   "img_ilustr": true
   },
   {
    "id": "eef6f19add",
@@ -1182,6 +1230,54 @@
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Lowbush_Blueberry_%28Vaccinium_angustifolium%29_-_St._John%27s%2C_Newfoundland_2019-08-22_%2803%29.jpg/1920px-Lowbush_Blueberry_%28Vaccinium_angustifolium%29_-_St._John%27s%2C_Newfoundland_2019-08-22_%2803%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
    "img_credito": "Ryan Hodnett, Wikimedia Commons, CC BY-SA 4.0",
+   "foco": 50
+  },
+  {
+   "id": "978de1371f",
+   "cat": "espaco",
+   "fonte": "Universe Today",
+   "link": "https://universetoday.com/articles/faraway-object-beckons-from-the-very-infant-universe",
+   "lic": "com",
+   "lang_fonte": "en",
+   "data": "2026-12-23T12:41:56+00:00",
+   "t": {
+    "pt": {
+     "titulo": "Webb acha o “pontinho vermelho” mais distante já visto",
+     "resumo": [
+      "Uma equipe liderada por Takumi Tanaka, do Instituto Kavli (IPMU) da Universidade de Tóquio, confirmou com o telescópio James Webb o mais distante dos chamados “pequenos pontos vermelhos”: o objeto CW-LRD0-z10, com desvio para o vermelho de 10,36.",
+      "Sua luz saiu quando o Universo tinha no máximo 500 milhões de anos. Esses pontos podem ser buracos negros supermassivos em galáxias recém-nascidas e ajudar a explicar como eles cresceram tão depressa."
+     ],
+     "alt": "Imagem ilustrativa de pequenos pontos vermelhos vistos pelo Webb"
+    },
+    "en": {
+     "titulo": "Webb finds the most distant “little red dot” yet",
+     "resumo": [
+      "A team led by Takumi Tanaka of the University of Tokyo’s Kavli Institute (IPMU) used the James Webb telescope to confirm the most distant of the so-called little red dots: the object CW-LRD0-z10, at a redshift of 10.36.",
+      "Its light left when the Universe was at most 500 million years old. These dots may be supermassive black holes in newborn galaxies and could help explain how such black holes grew so fast."
+     ],
+     "alt": "Illustrative image of little red dots seen by Webb"
+    },
+    "es": {
+     "titulo": "El Webb halla el “puntito rojo” más lejano visto hasta ahora",
+     "resumo": [
+      "Un equipo dirigido por Takumi Tanaka, del Instituto Kavli (IPMU) de la Universidad de Tokio, confirmó con el telescopio James Webb el más lejano de los llamados “pequeños puntos rojos”: el objeto CW-LRD0-z10, con un corrimiento al rojo de 10,36.",
+      "Su luz partió cuando el Universo tenía como mucho 500 millones de años. Estos puntos podrían ser agujeros negros supermasivos en galaxias recién nacidas y ayudar a explicar cómo crecieron tan rápido."
+     ],
+     "alt": "Imagen ilustrativa de pequeños puntos rojos vistos por el Webb"
+    },
+    "fr": {
+     "titulo": "Webb trouve le « petit point rouge » le plus lointain jamais vu",
+     "resumo": [
+      "Une équipe dirigée par Takumi Tanaka, de l’Institut Kavli (IPMU) de l’université de Tokyo, a confirmé avec le télescope James Webb le plus lointain des « petits points rouges » : l’objet CW-LRD0-z10, au décalage vers le rouge de 10,36.",
+      "Sa lumière est partie quand l’Univers avait au plus 500 millions d’années. Ces points pourraient être des trous noirs supermassifs dans des galaxies naissantes et aider à comprendre leur croissance si rapide."
+     ],
+     "alt": "Image d’illustration de petits points rouges vus par Webb"
+    }
+   },
+   "img": "978de1371f",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Little_Red_Dots_%28NIRCam_Image%29_%282025-101%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_ilustr": true,
+   "img_credito": "Image: NASA, ESA, CSA, STScI, Dale Kocevski (Colby College), Wikimedia Commons, Public domain",
    "foco": 50
   },
   {
