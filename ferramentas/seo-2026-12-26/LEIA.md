@@ -1,5 +1,5 @@
 # SEO da abertura: segunda leitura e peças prontas (26/12/2026)
-**Já teve segunda leitura, em 25/12/2026: ver `SEGUNDA-LEITURA.md`. Onde os dois diferem, vale ele, e a ordem de aplicação é a dele.**
+**Já teve segunda leitura, em 25/12/2026: ver `SEGUNDA-LEITURA.md`. Onde os dois diferem, vale ele, e a ordem de aplicação é a dele. Terceira leitura, só do porteiro, em 26/12: `TERCEIRA-LEITURA.md`.**
 
 Nada foi aplicado: `worker/` e `v1/` estão como estavam. Parte de `dossies/SEO-ABERTURA-2026-12-25.md`.
 
@@ -8,7 +8,7 @@ Nada foi aplicado: `worker/` e `v1/` estão como estavam. Parte de `dossies/SEO-
 | Porteiro novo, com as 4 trocas do item A1 | `porteiro/porteiro.js` | pronto para subir |
 | hreflang | constante `HREFLANG` no mesmo arquivo | pronto, **desligado** |
 | Língua na entrada, pelo país | constante `ENTRADA` no mesmo arquivo | pronto, **ligado** (decisão de 25/12, 23h10): `LINGUA-POR-PAIS.md` |
-| 158 fichas da equipe fora do Google | lista `SO_NOME` no mesmo arquivo | pronto, **ligado** (decisão de 26/12, 07h16): parte 7 |
+| 157 fichas da equipe fora do Google | lista `SO_NOME` no mesmo arquivo | pronto, **ligado** (decisão de 26/12, 07h16): parte 7 |
 | Menu que grava a língua | `menu/menu-3.60.js` | pronto; trocar o número no rodapé do Webflow **antes** de subir o porteiro |
 | Descrições | `descricoes/DESCRICOES.md` e `.json` | aprovadas, com 11 trechos corrigidos; filas em `ferramentas/cms/fila/seo-descricoes-*` |
 
@@ -76,21 +76,22 @@ O site abre na língua do país de quem chega; país que não fala nenhuma das 4
 | H1 ajustado (desconta só essa etiqueta) | 102 de 102 |
 | decisões de 25/12 | 173 de 173 |
 | teaser, link secreto e abertura, com chave de ensaio | 44 de 44 |
-| 158 fichas da equipe (`testes/fichas_teste.mjs`) | 9.147 de 9.147 |
+| 157 fichas da equipe (`testes/fichas_teste.mjs`) | 9.144 de 9.144 |
 | SEO de 26/12 (`testes/seo_teste.mjs`) | 2.550 de 2.550 (a conta varia com o índice do dia) |
 | língua por país, 249 países (`testes/lingua_teste.mjs`) | 48.815 de 48.815 |
+| terceira leitura: pedidos estranhos, peças quebradas de propósito e tempo (`testes/terceira_leitura.mjs`) | 96.662 de 96.662 |
 | menu 3.60 no navegador, 4 línguas, computador e celular (`testes/menu_teste.py`) | 144 de 144; o menu sai idêntico ao 3.59 |
 
 `ABERTURA`, `HASH`, o teaser e a escolha de língua do teaser são os mesmos: `monta.mjs` para se mudarem. Única diferença no teaser: os leitores do item "Robô do Google" passam a ver / em português.
 
 **Não conferido:** o site, o espelho, o Webflow e o CMS de hoje; se há hreflang; o que são os vídeos sem cópia; o mapa do site real; navegadores além do Chromium.
 
-## 7. As 158 fichas da equipe que só têm o nome (decisão do Alberto, 26/12, 07h16)
+## 7. As 157 fichas da equipe que só têm o nome (decisão do Alberto, 26/12, 07h16)
 Continuam abertas às pessoas, com todos os links. Para os buscadores, a partir da abertura:
 - a página diz `noindex, follow`, na etiqueta do código e no cabeçalho `x-robots-tag`;
-- saem do mapa do site, nas 4 línguas (632 endereços).
+- saem do mapa do site, nas 4 línguas (628 endereços).
 
-**Quais são:** `porteiro/fichas-so-nome.txt`, um endereço por linha. São as fichas de `/staff/` sem descrição nem parágrafo de 60 letras ou mais em nenhuma língua, pelo índice da busca de 26/12. Das 159, só `alvanir-jornada-oliveira` tem texto e segue no Google. **Não abri as páginas:** uma ficha com uma frase bem curta contaria como "só o nome". A ficha do próprio Alberto (`al-andrich`) está na lista, como as outras; os perfis dele em outras seções não mudam.
+**Quais são:** `porteiro/fichas-so-nome.txt`, um endereço por linha. São as fichas de `/staff/` sem descrição nem parágrafo de 60 letras ou mais em nenhuma língua, pelo índice da busca de 26/12. Das 159, só `alvanir-jornada-oliveira` tem texto e segue no Google. **Não abri as páginas:** uma ficha com uma frase bem curta contaria como "só o nome". A ficha do próprio Alberto (`al-andrich`) também só tem o nome hoje, mas saiu da lista em 26/12, porque vai ganhar texto: segue no Google e no mapa do site.
 
 **A ficha ganhou texto? Para ela voltar:**
 1. `node ferramentas/seo-2026-12-26/porteiro/fichas.mjs worker/porteiro.js` diz quais já têm texto (o índice relê cada página em até 7 dias).
@@ -99,8 +100,8 @@ Continuam abertas às pessoas, com todos os links. Para os buscadores, a partir 
 
 **Desfazer tudo:** deixar a lista vazia: `new Set(''.split(' '))`.
 **Não fechar `/staff` no robots.txt:** o Google precisa ler a página para ver o aviso.
-**Teste:** em todas as páginas do índice, nas 4 línguas, só essas 632 respostas mudam; todas as outras saem idênticas, cabeçalhos e texto. Na abertura, antes dela e no link secreto.
-Se uma ficha ganhar texto no índice (ou entrar ficha nova só com nome), o teste falha de propósito em "158 na lista" ou "a lista é igual": acertar `fichas-so-nome.txt` e o número no teste.
+**Teste:** em todas as páginas do índice, nas 4 línguas, só essas 628 respostas mudam; todas as outras saem idênticas, cabeçalhos e texto. Na abertura, antes dela e no link secreto.
+Se uma ficha ganhar texto no índice (ou entrar ficha nova só com nome), o teste falha de propósito em "157 na lista" ou "a lista é igual": acertar `fichas-so-nome.txt` e o número no teste.
 **Ver no ar:** pelo link secreto, o código de `/staff/adson-lins` traz `noindex, follow`. O cabeçalho ali é o do próprio link secreto (`noindex, nofollow`); o certo só aparece depois da abertura.
 
-**Segunda leitura:** estas duas mudanças (Líbano e fichas) são posteriores a `SEGUNDA-LEITURA.md`. Outra pessoa deve ler a diferença antes de subir.
+**Segunda leitura:** estas duas mudanças (Líbano e fichas) são posteriores a `SEGUNDA-LEITURA.md`. Lidas na terceira leitura, 26/12: `TERCEIRA-LEITURA.md`.

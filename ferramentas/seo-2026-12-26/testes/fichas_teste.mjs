@@ -20,17 +20,18 @@ let bom = 0, ruim = 0; const ok = (n, c, x = '') => { c ? bom++ : (ruim++, ruim 
 const tag = r => new Map(r.h).get('x-robots-tag') || '', metas = r => (r.t.match(/<meta name="robots"[^>]*>/g) || []), META = '<meta name="robots" content="noindex, follow">', aberta = (r, p) => r.s === 200 && r.t.includes('<h1>' + p + '</h1>');
 const marcada = (r, p) => aberta(r, p) && tag(r) === 'noindex, follow' && metas(r).length === 1 && metas(r)[0] === META && r.t.indexOf(META) < r.t.indexOf('</head>');
 try {
-  ok('158 na lista', lista.size === 158, lista.size);
-  const eq = itens.filter(x => x.p.startsWith('/staff/')); ok('a lista é igual às fichas sem texto do índice', eq.filter(x => !Object.values(x.l).some(v => v && v[1])).map(x => x.p.slice(7)).sort().join() === [...lista].sort().join());
-  // 1. todas as páginas do índice (e as de fora dele), nas 4 línguas: só as 158 mudam; todas as outras saem idênticas, byte a byte e cabeçalho a cabeçalho
+  ok('157 na lista', lista.size === 157, lista.size);
+  const eq = itens.filter(x => x.p.startsWith('/staff/')); ok('a lista é igual às fichas sem texto do índice', eq.filter(x => !Object.values(x.l).some(v => v && v[1])).map(x => x.p.slice(7)).filter(x => x !== 'al-andrich').sort().join() === [...lista].sort().join());
+  ok('a ficha do fundador (al-andrich) fica no Google: vai ganhar texto', !lista.has('al-andrich'));
+  // 1. todas as páginas do índice (e as de fora dele), nas 4 línguas: só as 157 mudam; todas as outras saem idênticas, byte a byte e cabeçalho a cabeçalho
   const ps = [...new Set([...itens.map(x => x.p), ...fora])].flatMap(p => lgs.map(l => l + (p === '/' && l ? '' : p)));
   await pede(ps.map(p => ({ v: 'sem', p }))); // enche a cópia da borda, a mesma para os dois
   const [a, b] = [await pede(ps.map(p => ({ v: 'novo', p }))), await pede(ps.map(p => ({ v: 'sem', p })))]; let mudou = 0;
   ps.forEach((p, i) => { const m = p.match(/^(?:\/(?:en|es|fr))?\/staff\/([^/]+)$/); if (m && lista.has(m[1])) { mudou++; ok('marcada ' + p, marcada(a[i], p)); ok('fora a marca, igual ' + p, a[i].t.replace(META, '') === b[i].t && JSON.stringify(a[i].h.filter(x => x[0] !== 'x-robots-tag')) === JSON.stringify(b[i].h)); } else ok('intacta ' + p, JSON.stringify(a[i]) === JSON.stringify(b[i])); });
-  ok('632 respostas marcadas (158 x 4)', mudou === 632, mudou);
-  // 2. mapa do site: saem exatamente as 632
+  ok('628 respostas marcadas (157 x 4)', mudou === 628, mudou);
+  // 2. mapa do site: saem exatamente as 628
   const xml = '<urlset>' + ps.map(p => '<url><loc>' + W + p + '</loc></url>').join('') + '</urlset>', locs = t => new Set([...t.matchAll(/<loc>([^<]+)/g)].map(m => m[1].slice(W.length)));
-  const [n, s] = (await pede([{ v: 'novo', xml }, { v: 'sem', xml }])).map(locs), saiu = [...s].filter(p => !n.has(p)); ok('saem 632 do mapa', saiu.length === 632 && saiu.every(p => /\/staff\//.test(p) && lista.has(p.split('/').pop())) && [...n].every(p => s.has(p)), saiu.length); ok('a ficha com texto fica no mapa', n.has('/staff/alvanir-jornada-oliveira') && n.has('/fr/staff/alvanir-jornada-oliveira'));
+  const [n, s] = (await pede([{ v: 'novo', xml }, { v: 'sem', xml }])).map(locs), saiu = [...s].filter(p => !n.has(p)); ok('saem 628 do mapa', saiu.length === 628 && saiu.every(p => /\/staff\//.test(p) && lista.has(p.split('/').pop())) && [...n].every(p => s.has(p)), saiu.length); ok('a ficha com texto fica no mapa', n.has('/staff/alvanir-jornada-oliveira') && n.has('/fr/staff/alvanir-jornada-oliveira'));
   // 3. vizinhos parecidos e formas do endereço
   const X = 'adson-lins', viz = ['/staff', '/staff/' + X + '-2', '/staff/x-' + X, '/staff/' + X + '/fotos', '/autores/' + X, '/aventureiros-e-exploradores/alexandre-socci', '/' + X, '/de/staff/' + X, '/world/staff/' + X];
   (await pede(viz.map(p => ({ v: 'novo', p })))).forEach((r, i) => ok('vizinho intacto ' + viz[i], !tag(r) && !metas(r).length, tag(r)));
