@@ -29,6 +29,118 @@
    "slug": "valter-patrial",
    "lingua": "fr",
    "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180468e",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "varios-fotografos",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180468e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "varios-fotografos",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180468e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "varios-fotografos",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180468e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "varios-fotografos",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180473e",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "pedro-hauck",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180473e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "pedro-hauck",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180473e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "pedro-hauck",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180473e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "pedro-hauck",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804738",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804738",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804738",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804738",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047b0",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "tatiana-zanardi",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047b0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "tatiana-zanardi",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047b0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "tatiana-zanardi",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047b0",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "tatiana-zanardi",
+   "lingua": "fr",
+   "fieldData": {}
   }
  ]
 }
