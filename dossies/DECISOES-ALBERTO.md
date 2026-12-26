@@ -632,3 +632,7 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 26/12, 13h13: **65 SIM: publicar "Caiaque vs Lava"** com o texto e o aviso de risco da WAS. Contar ao Socci que saiu com o aviso. A FAZER.
 - 26/12, 13h13: **75 SIM: Sete Cumes (2017) sem o pedido de contribuição e com o texto no passado**, nas 4 línguas. A FAZER.
 - 26/12, ~13h44: 65 e 75 APLICADAS e publicadas (Caiaque vs Lava; Sete Cumes).
+- 26/12, 13h54: **83 SIM: a colaboração é voluntária, sem pagamento, e o texto diz isso.**
+- 26/12, 13h54: **84 NÃO: "Nome / WAS" é só para quem é da equipe, Explorador WAS ou tem ligação forte com a WAS.** Colaborador de fora assina só com o nome, sem "/ WAS". Vale para os formulários novos e, daqui em diante, para todo crédito.
+- 26/12, 13h54: 85 (prazos) e 86 (live e parceiro em janeiro): pediu explicação antes de decidir. PEND.
+- 26/12, 13h54: 87: acha que o jurídico lê a autorização até 30/12; pediu o texto na tela e ele mesmo manda. PEND.
