@@ -624,3 +624,4 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 ## 26/12, 17h — ADVENTURE CROSSROADS: numeração
 - Pergunta que decide: houve um Crossroads entre 11/11/2017 e 24/3/2018? Se não houve, proposta: AMAN = X, Vitória = XI, Lagoa dos Ingleses = XII, Curitiba = XIII (contando Socorro). Se houve, vale a contagem do blog antigo (AMAN IX, Vitória X). Ver historico-b/NUMERACAO.md.
 - No IX: Antonio Fonseca apresentou "Travessias Extremas" com o Alberto? (só o blog da WAS sustenta)
+- 26/12, 16h53: LIMPEZA DO HISTÓRICO: incluir também o commit 68358b02 (lote-15/antes.json.gz, 2 ou 3 e-mails de contato de autores de livros, os mesmos que as páginas dos livros mostram). Já tirados do arquivo atual.
