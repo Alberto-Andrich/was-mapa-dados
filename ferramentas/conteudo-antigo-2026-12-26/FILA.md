@@ -101,3 +101,8 @@ marco-brotto, marcos-palhares, max-fercondini, maximo-kausch, ruver-bandeira, wa
 - Lotes 8 (A), 11 (B) e 10 (Histórico C): no OFICIAL. Lotes 13 (D) e 14 (E), tema 1.1.41, wascontinue 1.1.5, wasdestav 1.0.3 e mapa v107: gravados e no ESPELHO, conferidos (PODE PUBLICAR); o oficial espera só o Alberto abrir o Mapa da aventura no espelho.
 - Lote 12 (C): PODE GRAVAR, espera respostas (nomes de filhos crianças; ano de nascimento). Backup /tmp some: rodar o teste de novo.
 - Lote 9 (Histórico B): em revisão. Faltam 15 e 16.
+
+## 26/12, fim da tarde — situação
+- Lote 9 (Histórico B, 40 itens) e lote 15 (O Salto 1 e 2, dois livros, 20 gravações): gravados, "igual". Lote 9 e tema 1.1.42 conferidos no espelho (PODE PUBLICAR); lote 15 em conferência.
+- Falta: lote 12 (respostas dele), lote 16 (parceiros e países, respostas dele), #WaldemarNiclewicz com "w" na página da AMAN, "Para ler" sem relação em alguns perfis.
+- gravar.py: contatos de terceiros nunca vão à cópia; {{EMAIL_ATUAL}} na fila vira o e-mail que já está no campo.
