@@ -576,3 +576,6 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - PERGUNTA 82: Valter Patrial ainda trabalha para o Instituto Passo da Panthera? (não achado fora da WAS)
 - PERGUNTAS ao próprio Alvanir: ferramentas/conteudo-antigo-2026-12-26/alvanir-longa/PERGUNTAS.md; aos autores: autores/PERGUNTAS.md.
 - FALTA: camada Cavernas em francês no Mapa da aventura (mapa-cavernas-v5.json pronto; 215 textos, segunda leitura parcial; precisa de mapa-aventura v105) e dados-v5 dos mini-mapas das reportagens.
+- 26/12, ~12h27: SÉTIMA RODADA PUBLICADA (oficial 2x): mapas dos guias nas 4 línguas (v87), 3 mapas do apóstrofo, 17 autores, ficha do Alvanir, aceite da newsletter só da WAS, apoio em reserva em Conhecendo a WAS, descrições das 3 fotos (conhecendo-alts 1.2.0).
+- ACHADO: a página Conhecendo a WAS que o visitante vê é REMONTADA por um script (6 partes: Sobre, Sustentabilidade, Conteúdo, Educação, Empresas, Com você), que NÃO está no repositório (fora de v1/). As abas antigas, com os pedidos de apoio, só existiam no código. A FAZER: achar onde está, trazer para o Worker e revisar (diz 18 reportagens, 14 filmes, 13 Adventure Crossroads).
+- FALTA: etiquetas internas à vista nos cartões de Santa Helena (jacob, napoleao, diana, mar) e Mayotte (ngouja, dziani, moya); subtítulos da ficha do Alvanir sem destaque.
