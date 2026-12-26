@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<!-- Tudo acontece neste computador. A regra abaixo proíbe esta página de buscar ou mandar qualquer coisa pela rede. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contatos do Mail</title>
+<style>
+:root{color-scheme:light dark;--fundo:#f7f5f1;--papel:#fff;--texto:#1d1b18;--suave:#5a554d;--linha:#8a8378;--acao:#a3201d;--sobre:#fff;--ok:#1c6b3a}
+@media (prefers-color-scheme:dark){:root{--fundo:#171614;--papel:#22201d;--texto:#f2eee7;--suave:#c0b9ad;--linha:#8d867a;--acao:#f0938c;--sobre:#1d1b18;--ok:#8fd6a6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--fundo);color:var(--texto);font:17px/1.5 -apple-system,system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 20px 80px}
+h1{font-size:30px;line-height:1.2;margin:0 0 8px}
+h2{font-size:21px;margin:0 0 8px}
+p{margin:0 0 12px}
+.suave{color:var(--suave);font-size:15px}
+section{background:var(--papel);border-radius:10px;padding:22px;margin-top:20px}
+#alvo{border:2px dashed var(--linha);border-radius:10px;padding:34px 18px;text-align:center}
+#alvo.sobre{border-color:var(--acao)}
+button,.botao{font:inherit;font-weight:600;min-height:44px;padding:9px 18px;border-radius:8px;border:1px solid var(--linha);background:transparent;color:var(--texto);cursor:pointer}
+button.forte{background:var(--acao);border-color:var(--acao);color:var(--sobre)}
+button:disabled{opacity:.55;cursor:default}
+:focus-visible{outline:3px solid var(--acao);outline-offset:2px}
+input[type=text]{font:inherit;width:100%;min-height:44px;padding:8px 11px;border:1px solid var(--linha);border-radius:8px;background:var(--papel);color:var(--texto)}
+input[type=checkbox]{width:20px;height:20px;margin:3px 8px 0 0;flex:none}
+label{display:block}
+label.marca{display:flex;margin-top:10px}
+.arquivo{border-top:1px solid var(--linha);padding:16px 0}
+.arquivo strong{overflow-wrap:anywhere}
+.linha{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+progress{width:100%;height:14px;accent-color:var(--acao)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 ui-monospace,Menlo,monospace;border:1px solid var(--linha);border-radius:8px;padding:14px;margin:12px 0;user-select:all;-webkit-user-select:all}
+#aviso{color:var(--acao);font-weight:600}
+#aviso:empty{display:none}
+.ok{color:var(--ok);font-weight:600}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<h1>Contatos do Mail</h1>
+<p>Tira os contatos dos avisos de inscrição exportados do aplicativo Mail. Tudo acontece neste computador: esta página não envia nada e não altera os seus arquivos.</p>
+
+<section>
+<h2>1. Escolha os arquivos</h2>
+<div id="alvo">
+<p>Arraste para cá os arquivos .mbox ou .eml</p>
+<div class="linha" style="justify-content:center">
+<button type="button" id="bpasta">Escolher uma pasta</button>
+<button type="button" id="barq">Escolher arquivos</button>
+</div>
+<input type="file" id="pasta" webkitdirectory hidden>
+<input type="file" id="arq" multiple hidden>
+</div>
+<p id="aviso" role="alert" style="margin-top:12px"></p>
+</section>
+
+<section id="s2" hidden>
+<h2>2. Diga de onde vêm</h2>
+<div id="lista"></div>
+<div class="arquivo">
+<label for="meus">Outros e-mails seus, separados por vírgula</label>
+<p class="suave">Os da WAS já ficam de fora sozinhos.</p>
+<input type="text" id="meus" autocomplete="off" spellcheck="false">
+</div>
+<div class="linha">
+<button type="button" class="forte" id="ler">Ler as mensagens</button>
+<button type="button" id="limpar">Começar de novo</button>
+</div>
+<div id="andamento" hidden style="margin-top:16px">
+<progress id="barra" max="1" value="0" aria-label="Andamento da leitura"></progress>
+<p id="conta" class="suave"></p>
+</div>
+</section>
+
+<section id="s3" hidden>
+<h2 id="t3" tabindex="-1">3. Baixe o resultado</h2>
+<p class="ok" id="resumo"></p>
+<div class="linha" id="baixar"></div>
+<p class="suave" style="margin-top:12px">TRABALHO, SAIRAM e NAO-LIDOS têm dados de pessoas: guarde só no seu computador ou no Drive fechado da WAS. Nunca cole no chat.</p>
+<p>O relatório abaixo só tem contagens. Passe os olhos e, se não houver nenhum nome, pode colar no chat.</p>
+<pre id="rel" tabindex="0"></pre>
+<button type="button" id="copiar">Copiar o relatório</button>
+</section>
+<datalist id="origens"><option value="Newsletter antiga"><option value="Associados"><option value="Avise-me"><option value="Newsletter do site"><option value="Formulário de contato"></datalist>
+</main>
+
+<script id="nucleo">
+/* Mesmas regras de extrai_contatos.py. Mudou aqui, mude lá e rode os testes. */
+'use strict';
+const NUCLEO = (() => {
+const LIMITE_MENSAGEM = 3 * 1024 * 1024, LIMITE_TEXTO = 200000;
+
+// ---- texto
+const fold = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const chave = s => fold(s).replace(/[^a-z]/g, '');
+const binario = new TextDecoder('x-user-defined');          // um caractere por byte, sem perda
+const paraBytes = s => { const b = new Uint8Array(s.length); for (let i = 0; i < s.length; i++) b[i] = s.charCodeAt(i) & 255; return b; };
+const COMUNS = new Set(['', 'us-ascii', 'ascii', 'iso-8859-1', 'latin1', 'latin-1', 'utf-8', 'utf8', 'windows-1252', 'cp1252', 'unknown-8bit', '8bit']);
+function decodifica(b, charset) {
+  const cs = (charset || '').trim().replace(/^["']+|["']+$/g, '').toLowerCase();
+  if (!COMUNS.has(cs)) { try { return new TextDecoder(cs).decode(b); } catch (e) { /* desconhecida */ } }
+  try { return new TextDecoder('utf-8', { fatal: true }).decode(b); } catch (e) { return new TextDecoder('windows-1252').decode(b); }
+}
+function soltaB64(s) {
+  s = s.replace(/[^A-Za-z0-9+/]/g, '');
+  if (s.length % 4 === 1) s = s.slice(0, -1);
+  try { return paraBytes(atob(s)); } catch (e) { return new Uint8Array(0); }
+}
+const hex = s => s.replace(/=([0-9A-Fa-f]{2})/g, (m, h) => String.fromCharCode(parseInt(h, 16)));
+const soltaQP = s => paraBytes(hex(s.replace(/[ \t]*=[ \t]*\r?\n/g, '')));
+function junta2(a, b) { const r = new Uint8Array(a.length + b.length); r.set(a); r.set(b, a.length); return r; }
+
+function resolve(bruto) {
+  bruto = decodifica(paraBytes(bruto), '').replace(/\r?\n[ \t]*/g, ' ').replace(/(\?=)\s+(=\?)/g, '$1$2');
+  const re = /=\?([^?\s]+)\?([bBqQ])\?([^?]*)\?=/g;
+  let saida = '', pos = 0, juntos = new Uint8Array(0), ant = null, m;
+  while ((m = re.exec(bruto))) {
+    const cs = m[1].split('*')[0].toLowerCase();
+    const dado = /b/i.test(m[2]) ? soltaB64(m[3]) : paraBytes(hex(m[3].replace(/_/g, ' ')));
+    if (ant !== null && (m.index !== pos || cs !== ant)) { saida += decodifica(juntos, ant); juntos = new Uint8Array(0); }
+    saida += bruto.slice(pos, m.index);
+    juntos = junta2(juntos, dado); ant = cs; pos = re.lastIndex;
+  }
+  if (ant !== null) saida += decodifica(juntos, ant);
+  return (saida + bruto.slice(pos)).replace(/\s+/g, ' ').trim();
+}
+
+const LATIN = 'nbsp iexcl cent pound curren yen brvbar sect uml copy ordf laquo not shy reg macr deg plusmn sup2 sup3 acute micro para middot cedil sup1 ordm raquo frac14 frac12 frac34 iquest Agrave Aacute Acirc Atilde Auml Aring AElig Ccedil Egrave Eacute Ecirc Euml Igrave Iacute Icirc Iuml ETH Ntilde Ograve Oacute Ocirc Otilde Ouml times Oslash Ugrave Uacute Ucirc Uuml Yacute THORN szlig agrave aacute acirc atilde auml aring aelig ccedil egrave eacute ecirc euml igrave iacute icirc iuml eth ntilde ograve oacute ocirc otilde ouml divide oslash ugrave uacute ucirc uuml yacute thorn yuml'.split(' ');
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", ndash: '\u2013', mdash: '\u2014', lsquo: '\u2018', rsquo: '\u2019', ldquo: '\u201c', rdquo: '\u201d', bull: '\u2022', hellip: '\u2026', euro: '\u20ac', zwnj: '\u200c', zwj: '\u200d', commat: '@', period: '.', colon: ':' };
+LATIN.forEach((n, i) => { ENT[n] = String.fromCharCode(160 + i); });
+function deHtml(h) {
+  h = h.replace(/<!--[\s\S]*?-->/g, ' ')
+    .replace(/<(style|script|head|title)\b[\s\S]*?<\/\1\s*>/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .replace(/<br\b[^>]*>|<\/?(p|div|tr|li|ul|ol|h[1-6]|table|dt|dd|dl|blockquote|section)\b[^>]*>/gi, '\n')
+    .replace(/<\/t[dh]\s*>/gi, '\t').replace(/<[^>]*>/g, '');
+  return h.replace(/&(?:#x([0-9a-f]{1,6})|#([0-9]{1,7})|([a-z][a-z0-9]*));?/gi, (m, x, d, n) => {
+    if (n) return Object.prototype.hasOwnProperty.call(ENT, n) ? ENT[n] : m;
+    const c = x ? parseInt(x, 16) : parseInt(d, 10);
+    return c > 0 && c <= 0x10ffff ? (c >= 128 && c < 160 ? decodifica(new Uint8Array([c]), 'windows-1252') : String.fromCodePoint(c)) : '';
+  });
+}
+const limpa = t => t.slice(0, LIMITE_TEXTO).replace(/\r\n?/g, '\n').replace(/\u00a0/g, ' ').replace(/[\u200b-\u200d\ufeff\u00ad*]/g, '');
+
+// ---- endereços
+const EMAIL = /(?:^|[\s<>"'(\[,;:=/|])([A-Za-z0-9_][A-Za-z0-9._%+-]*@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,24})(?![A-Za-z0-9@-])/g;
+const MAQUINA = /^(no[._-]?reply|nao[._-]?responda|do[._-]?not[._-]?reply|mailer-daemon|postmaster|wordpress|webmaster|bounces?|notifications?|notificac(ao|oes)|root|www-data)([._+-]|@)/;
+const SERVICO = /@([a-z0-9-]+\.)*(webflow|webflowmail|formspree|jotform|typeform|wufoo|mailchimp|mcsv|mailchimpapp|wixforms|wix|squarespace|formsubmit|getform|locaweb|hostinger|hostgator|brevo|sendinblue|wordpress)\.(com|io|co|net|org)(\.br)?$/;
+const GERAL = /^(info|contato|contact|contacto|atendimento|comercial|vendas|sales|admin|suporte|support|hello|office|secretaria|imprensa)@/;
+const DA_WAS = /@([a-z0-9-]+\.)*(worldadventuresociety|wasbooks)\./;
+const enderecos = t => Array.from(t.matchAll(EMAIL), m => m[1].toLowerCase());
+const cria = meus => { const s = new Set(meus); return { serve: (e, dest) => !(DA_WAS.test(e) || s.has(e) || MAQUINA.test(e) || SERVICO.test(e) || (dest && dest.has(e))) }; };
+
+// ---- formulário
+const conj = s => new Set(s.split(' '));
+const R_NOME = conj('nome nomecompleto seunome name yourname fullname nombre nombrecompleto sunombre nomeesobrenome nomdusage votrenom nomcomplet inputname');
+const R_PRIMEIRO = conj('primeironome firstname prenom votreprenom fname');
+const R_SOBRENOME = conj('sobrenome lastname surname apellido apellidos familyname ultimonome lname');
+const R_NOM = conj('nom');
+const R_MSG = conj('mensagem suamensagem message yourmessage mensaje messagebody corpodamensagem comentario comentarios comments comment observacao observacoes votremessage');
+const R_ASSUNTO = conj('assunto subject asunto objet sujet');
+const R_LINGUA = conj('lingua idioma language langue idiomapreferido');
+const R_ACEITE = conj('autorizacao aceite aceito consent consentimento acceptance optin gdpr lgpd');
+const R_DE = conj('de from remetente expediteur');
+const R_OUTROS = conj('telefone phone celular whatsapp fone tel telephone telefono mobile cidade city ville ciudad estado state pais country pays endereco address cpf rg cep zip empresa company profissao data date enviadoem enviado sent para to cc origem source formulario form formname site page pagina url ip nascimento datadenascimento idade age sexo gender interesse interesses submittedat');
+const R_TODOS = new Set([].concat(...[R_NOME, R_PRIMEIRO, R_SOBRENOME, R_NOM, R_MSG, R_ASSUNTO, R_LINGUA, R_ACEITE, R_DE, R_OUTROS].map(s => [...s])));
+const SINAL = /message body:|corpo da mensagem:|enviad[oa] (de|por|pelo|atraves de) (um |o )?formulario|sent from a contact form|form submission|novo envio de formulario|nova inscricao|new subscri/;
+const ROTULO = /^([^:\t=]{1,40}?)\s*(?:[:\t=]|\s[-\u2013]\s)[\s:]*(.*)$/;
+const EM_LINHA = /(?:e-?mail|correo(?: electr[o\u00f3]nico)?|courriel)\s*[:=]\s*(\S+)/gi;
+const NOME_EM_LINHA = /(?:^|\s)(?:nome|name|nombre)(?: completo)?\s*[:=]\s*([^:=]{2,80}?)\s+(?:e-?mail|correo|telefone|phone|celular|mensagem|message|cidade)\s*[:=]/i;
+const rotuloEmail = k => k.length <= 30 && (k.includes('email') || k.startsWith('correo') || k === 'courriel');
+const conhecido = k => R_TODOS.has(k) || rotuloEmail(k);
+function limpaNome(n) {
+  n = n.replace(/\s+/g, ' ').replace(/^[ "'.,;<>()\-_=+@]+|[ "'.,;<>()\-_=+@]+$/g, '');
+  const t = Array.from(n).length;
+  return t < 2 || t > 80 || /[0-9@<>/\\{}\[\]|]|www\./.test(n) || conhecido(chave(n)) ? '' : n;
+}
+function leLinha(l) {
+  const m = ROTULO.exec(l);
+  if (m && conhecido(chave(m[1]))) return [chave(m[1]), m[2].replace(/\t/g, ' ').trim()];
+  const k = chave(l);
+  return l.length <= 40 && k !== 'de' && k !== 'para' && k !== 'to' && conhecido(k) && !l.includes('@') ? [k, ''] : null;
+}
+const LINGUAS = [['pt', 'PT'], ['port', 'PT'], ['en', 'EN'], ['ing', 'EN'], ['es', 'ES'], ['fr', 'FR']];
+function campos(texto, filtro, dest) {
+  const r = { email: '', nome: '', primeiro: '', sobrenome: '', nom: '', lingua: '', msg: '', assunto: '', de: '', deNome: '', forma: false, rotulos: false, invalido: false };
+  const linhas = texto.split('\n').map(l => l.trim()).filter(Boolean), msg = [];
+  const bons = t => enderecos(t).filter(e => filtro.serve(e, dest));
+  let naMsg = false;
+  linhas.forEach((l, i) => {
+    const par = leLinha(l);
+    if (!par) { if (naMsg) msg.push(l); return; }
+    const [k, v] = par;
+    naMsg = false;
+    const val = v || (i + 1 < linhas.length && !leLinha(linhas[i + 1]) ? linhas[i + 1] : '');
+    if (rotuloEmail(k)) {
+      const b = bons(val);
+      if (b.length && !r.email) r.email = b[0];
+      else if (!enderecos(val).length && val.includes('@')) r.invalido = true;
+      r.rotulos = true;
+    } else if (R_NOME.has(k)) { r.nome = r.nome || limpaNome(val); r.forma = r.rotulos = true; }
+    else if (R_PRIMEIRO.has(k)) { r.primeiro = r.primeiro || limpaNome(val); r.forma = r.rotulos = true; }
+    else if (R_SOBRENOME.has(k)) r.sobrenome = r.sobrenome || limpaNome(val);
+    else if (R_NOM.has(k)) { r.nom = r.nom || limpaNome(val); r.forma = r.rotulos = true; }
+    else if (R_MSG.has(k)) { r.forma = r.rotulos = naMsg = true; if (v) msg.push(v); }
+    else if (R_ACEITE.has(k)) r.forma = r.rotulos = true;
+    else if (R_ASSUNTO.has(k)) r.assunto = r.assunto || v;
+    else if (R_LINGUA.has(k)) { const c = chave(val); for (const [ini, s] of LINGUAS) if (c.startsWith(ini) && !r.lingua) r.lingua = s; }
+    else if (R_DE.has(k) && !r.de) { const b = bons(val); if (b.length) { r.de = b[0]; r.deNome = limpaNome(val.split(/[<\[]/)[0]); } }
+  });
+  r.msg = msg.join(' ');
+  const plano = texto.replace(/\s+/g, ' ');
+  if (!r.email) for (const m of plano.matchAll(EM_LINHA)) { const b = bons(m[1]); if (b.length) { r.email = b[0]; break; } }
+  if (r.email && (!r.nome || !r.forma)) { const m = NOME_EM_LINHA.exec(plano); if (m) { r.nome = limpaNome(m[1]) || r.nome; r.forma = true; } }
+  if (r.nom) { if (r.primeiro) r.sobrenome = r.sobrenome || r.nom; else r.nome = r.nome || r.nom; }
+  return r;
+}
+function separaNome(c, reserva) {
+  if (c.primeiro) return [c.primeiro, c.sobrenome];
+  const n = c.nome || reserva;
+  if (c.sobrenome && c.nome) { const f = ' ' + c.sobrenome; return [n.endsWith(f) ? n.slice(0, -f.length) : n, c.sobrenome]; }
+  const i = n.indexOf(' ');
+  return i < 0 ? [n, ''] : [n.slice(0, i), n.slice(i + 1)];
+}
+
+// ---- saídas
+const OBJ = '(?:listas?|list|inscric(?:ao|oes)|cadastros?|newsletters?|mailing|e-?mails?|assinatura|subscription|receber|receiving|sending|recibir|recevoir|boletim|dados)';
+const VERBO = '(?:cancel\\w*|remov\\w*|retir(?:ar|em|e|ada)|exclu(?:ir|am|a|sao|indo)|delet\\w*|sair|apag(?:ar|uem|ue)|stop|par(?:ar|em|e)|leave|dejar|darme de baja|baja)';
+const TERMO = 'descadastr\\w*|unsubscrib\\w*|opt[ -]?out|desinscr\\w*|desuscri\\w*|desabonn\\w*';
+const S_TERMO = new RegExp('\\b(?:' + TERMO + ')\\b'), S_PEDIDO = new RegExp('\\b' + VERBO + '\\b[^.,;!?]{0,50}\\b' + OBJ + '\\b');
+const S_NAO = /\bnao (?:quero|desejo|gostaria de|queremos)(?: mais)? (?:mais )?receber\b|\bnao me (?:mande|envie)m?\b|\b(?:no longer|do not|don.?t) (?:wish|want) to receive\b|\bno (?:quiero|deseo) (?:mas )?recibir\b|\bne (?:veux|souhaite) plus recevoir\b|\bremove me\b|\btake me off\b|\bme (?:remov|retir|descadastr|tir)(?:a|am|e|em)\b/;
+const S_CURTO = /^(?:por favor,? |favor |please,? )?(?:cancelar?|cancelamento|cancel|remover?|remova|sair|stop|remove|baja)(?: me)?(?:,? (?:por favor|please|obrigad[oa]))?[.!]*$/;
+const S_TALVEZ = new RegExp('\\b(?:cancel\\w*|remov\\w*|' + TERMO + '|nao quero|sair d[ao] (?:lista|grupo))\\b');
+const CORTE = /\n[^\n]{0,200}(?:escreveu|wrote|escribio|a ecrit)\s*:|\n-{2,} ?(?:mensagem original|original message|mensaje original)|\n_{10,}/;
+const ENCAMINHADA = /forwarded message|mensagem encaminhada|mensagem reencaminhada|mensaje reenviado|message transfere/;
+const PREFIXO = /^\s*(?:(?:re|res|fwd?|enc|tr|rv)\s*:\s*)+/i;
+function pedeSaida(assunto, corpo) {
+  const a = fold(assunto.replace(PREFIXO, '')).replace(/\s+/g, ' ').trim(), c = fold(corpo).replace(/\s+/g, ' ').trim().slice(0, 1000);
+  if (S_TERMO.test(a) || S_PEDIDO.test(a) || S_NAO.test(a) || S_CURTO.test(a)) return 2;
+  if (S_PEDIDO.test(c) || S_NAO.test(c) || S_CURTO.test(c) || (S_TERMO.test(c) && c.length < 400)) return 2;
+  return S_TALVEZ.test(a) || S_TALVEZ.test(c) ? 1 : 0;
+}
+
+// ---- datas (AAAAMMDD)
+const MESES = {}; 'jan feb mar apr may jun jul aug sep oct nov dec'.split(' ').forEach((m, i) => { MESES[m] = i + 1; });
+function valida(a, m, d, hoje) {
+  if (a < 100) a += a < 70 ? 2000 : 1900;
+  const n = a * 10000 + m * 100 + d;
+  return a >= 1990 && m >= 1 && m <= 12 && d >= 1 && d <= 31 && n <= hoje ? n : 0;
+}
+function dataDa(valor, linhaFrom, hoje) {
+  let m = /(\d{1,2})[ -]+([A-Za-z]{3})[a-z]*[ -]+(\d{4}|\d{2})\b/.exec(valor);
+  if (m && MESES[m[2].toLowerCase()]) { const n = valida(+m[3], MESES[m[2].toLowerCase()], +m[1], hoje); if (n) return n; }
+  m = /([A-Z][a-z]{2}) +(\d{1,2}) +\d{1,2}:\d{2}.*?\b((?:19|20)\d{2})\b/.exec(linhaFrom);
+  return m && MESES[m[1].toLowerCase()] ? valida(+m[3], MESES[m[1].toLowerCase()], +m[2], hoje) : 0;
+}
+const dois = n => String(n).padStart(2, '0');
+const br = n => n ? dois(n % 100) + '-' + dois(Math.floor(n / 100) % 100) + '-' + String(Math.floor(n / 10000)).padStart(4, '0') : 'sem data';
+
+// ---- mensagem
+function cabecas(s) {                       // s: texto binário; devolve cabeçalhos e onde começa o corpo
+  const h = []; let p = 0;
+  while (p < s.length) {
+    let f = s.indexOf('\n', p); if (f < 0) f = s.length;
+    const l = s.slice(p, f).replace(/\r$/, '');
+    if (l === '') { p = f + 1; break; }
+    if (/^[ \t]/.test(l) && h.length) h[h.length - 1][1] += '\n' + l;
+    else { const i = l.indexOf(':'); if (i > 0 && /^[!-9;-~]+$/.test(l.slice(0, i))) h.push([l.slice(0, i).toLowerCase(), l.slice(i + 1)]); else if (!/^>?From /.test(l)) break; }
+    p = f + 1;
+  }
+  return { h, p: Math.min(p, s.length) };
+}
+const pega = (h, n) => { const x = h.find(e => e[0] === n); return x ? x[1] : ''; };
+const param = (v, n) => { const m = new RegExp(';\\s*' + n + '\\s*=\\s*(?:"([^"]*)"|([^;\\s]+))', 'i').exec(v); return m ? (m[1] !== undefined ? m[1] : m[2]) : ''; };
+function partes(s, acc, fundo) {
+  if (fundo > 12 || ++acc.n > 200) return null;
+  const { h, p } = cabecas(s), ct = pega(h, 'content-type');
+  let tipo = ct.split(';')[0].trim().toLowerCase();
+  if (!/^[^/\s]+\/[^/\s]+$/.test(tipo)) tipo = 'text/plain';
+  const cte = pega(h, 'content-transfer-encoding').trim().toLowerCase();
+  if (tipo.startsWith('multipart/')) {
+    const marca = '--' + param(ct.replace(/\r?\n/g, ' '), 'boundary');
+    if (marca.length > 2) {
+      let i = s.startsWith(marca, p) ? p : s.indexOf('\n' + marca, Math.max(0, p - 1));
+      if (i >= 0 && s[i] === '\n') i++;
+      while (i >= 0 && !s.startsWith(marca + '--', i)) {
+        const ini = s.indexOf('\n', i); if (ini < 0) break;
+        const prox = s.indexOf('\n' + marca, ini);
+        partes(s.slice(ini + 1, prox < 0 ? s.length : prox), acc, fundo + 1);
+        i = prox < 0 ? -1 : prox + 1;
+      }
+    }
+    return h;
+  }
+  if (tipo === 'message/rfc822') {
+    acc.anexada = true;
+    let d = s.slice(p); if (cte === 'base64') d = binario.decode(soltaB64(d)); else if (cte === 'quoted-printable') d = binario.decode(soltaQP(d));
+    partes(d, acc, fundo + 1);
+    return h;
+  }
+  if ((tipo !== 'text/plain' && tipo !== 'text/html') || /^\s*attachment/i.test(pega(h, 'content-disposition'))) return h;
+  const corpo = s.slice(p, p + LIMITE_TEXTO * 8);
+  const b = (cte === 'base64' ? soltaB64(corpo) : cte === 'quoted-printable' ? soltaQP(corpo) : paraBytes(corpo)).subarray(0, LIMITE_TEXTO * 6);
+  const t = decodifica(b, param(ct.replace(/\r?\n/g, ' '), 'charset'));
+  if (tipo === 'text/plain') acc.puro.push(t); else acc.rico.push(deHtml(t));
+  return h;
+}
+const nomeDoCabecalho = v => v.includes('<') ? limpaNome(v.split('<')[0]) : '';
+const DICA = /inscri|newsletter|cadastr|contato|contact|formul|\bform\b|subscri|sign.?up|mailing/;
+
+function analisa(bytes, linhaFrom, filtro, hoje) {
+  const acc = { n: 0, puro: [], rico: [], anexada: false };
+  const h = partes(binario.decode(bytes), acc, 0) || [];
+  const cab = n => resolve(pega(h, n));
+  const assunto = cab('subject'), data = dataDa(cab('date'), linhaFrom, hoje);
+  const r = { data, assunto, id: cab('message-id'), email: '', primeiro: '', ultimo: '', lingua: '', form: false, saida: 0, motivo: '', notas: [] };
+  const remet = cab('from'), responder = cab('reply-to'), de = enderecos(remet)[0] || '';
+  const dest = new Set([].concat(...['to', 'delivered-to', 'x-original-to'].map(n => enderecos(cab(n)))));
+  const daCasa = !!de && !filtro.serve(de);
+  const lista = !!(cab('list-unsubscribe') || cab('list-id'));
+  const resposta = /^\s*(re|res)\s*:/i.test(assunto);
+  const puro = limpa(acc.puro.join('\n')), rico = limpa(acc.rico.join('\n'));
+  const encaminhada = acc.anexada || /^\s*(fwd?|enc|tr|rv)\s*:/i.test(assunto) || ENCAMINHADA.test(fold(puro)) || ENCAMINHADA.test(fold(rico));
+  let c = null, usado = '';
+  for (let t of [puro, rico]) {
+    t = encaminhada ? t.replace(/^[ \t]*(?:>[ \t]*)+/gm, '') : t.replace(/^[ \t]*>.*$/gm, '');
+    if (!t.trim()) continue;
+    const novo = campos(t, filtro, dest);
+    if (!c || (novo.email && !c.email) || (novo.de && !c.de && !c.email)) { c = novo; usado = t; }
+    if (c.email) break;
+  }
+  if (!c) c = campos('', filtro, dest);
+  const sinal = SINAL.test(fold(usado.slice(0, 20000)));
+
+  let saida;                                // no formulário só vale a mensagem da pessoa
+  if (c.forma && (c.email || c.de || daCasa)) {
+    saida = pedeSaida(assunto, c.msg);
+    if (c.assunto && saida < 2) saida = Math.max(saida, pedeSaida(c.assunto, ''));
+  } else {
+    let corpo = '\n' + usado;
+    if (!encaminhada) { const m = CORTE.exec(fold(corpo)); if (m) corpo = corpo.normalize('NFC').slice(0, m.index); }
+    saida = pedeSaida(assunto, corpo);
+    if (lista && saida && !c.email) saida = 0;
+  }
+  const resp = enderecos(responder).filter(e => filtro.serve(e, dest));
+  let nome = '';
+  if (c.email) {
+    r.email = c.email; r.form = (c.forma || sinal) && !resposta;
+    if (resp[0] === r.email) nome = nomeDoCabecalho(responder); else if (de === r.email) nome = nomeDoCabecalho(remet);
+  } else if (resp.length && !lista && (daCasa || c.forma || saida === 2 || DICA.test(fold(assunto)))) {
+    r.email = resp[0]; nome = nomeDoCabecalho(responder); r.form = c.forma && daCasa && !resposta;
+    r.notas.push('e-mail veio do campo Responder para');
+  } else if (c.de && (sinal || encaminhada)) {
+    r.email = c.de; nome = c.deNome; r.form = sinal && c.forma && !resposta;
+    r.notas.push('e-mail veio da linha De');
+  } else if (saida === 2 && de && filtro.serve(de, dest)) { r.email = de; nome = nomeDoCabecalho(remet); }
+  r.saida = r.email || saida === 2 ? saida : 0;
+  if (r.email) {
+    [r.primeiro, r.ultimo] = separaNome(c, nome); r.lingua = c.lingua;
+    if (encaminhada) { r.form = false; r.notas.push('encaminhada: a data é a do encaminhamento'); }
+    if (saida === 1) r.notas.push('talvez peça para sair: leia a mensagem');
+    if (GERAL.test(r.email)) r.notas.push('endereço geral, não de uma pessoa');
+    if (!data) r.notas.push('mensagem sem data');
+  } else r.motivo = saida === 2 ? 'pede para sair, mas sem e-mail legível' : c.invalido ? 'e-mail escrito com erro'
+    : c.rotulos ? 'formulário sem e-mail legível' : !usado.trim() ? 'mensagem sem texto' : lista ? 'boletim ou lista de terceiros'
+    : daCasa ? 'mensagem da WAS ou aviso automático' : 'mensagem comum, não é formulário';
+  return r;
+}
+
+// ---- arquivo, lido em pedaços: a memória não cresce com o tamanho dele
+const SEPARADOR = /^From .*\b[A-Z][a-z]{2} +\d{1,2} +\d{1,2}:\d{2}.*\b(?:19|20)\d{2}\b/, CABECALHO = /^>?[A-Za-z][A-Za-z0-9-]*:|^>From /;
+const PEDACO = 4 * 1024 * 1024, FOLGA = 4096;
+async function mensagens(arquivo, aoAchar, aoAndar) {
+  let atual = [], tam = 0, linhaFrom = '', resto = new Uint8Array(0), inicio = true, lido = 0, inicioLinha = true;
+  const guarda = b => { if (tam < LIMITE_MENSAGEM && b.length) { const x = b.slice(0, LIMITE_MENSAGEM - tam); atual.push(x); tam += x.length; } };
+  const fecha = async () => {
+    let t = new Uint8Array(tam), p = 0; for (const b of atual) { t.set(b, p); p += b.length; }
+    atual = []; tam = 0;
+    if (t.some(x => x > 32)) await aoAchar(linhaFrom, t);
+  };
+  for (;;) {
+    const novo = new Uint8Array(await arquivo.slice(lido, lido + PEDACO).arrayBuffer());
+    lido += novo.length;
+    const fim = lido >= arquivo.size || !novo.length, buf = resto.length ? junta2(resto, novo) : novo;
+    const limite = fim ? buf.length : Math.max(0, buf.length - FOLGA);
+    let ini = 0, p = inicioLinha ? 0 : buf.indexOf(10) + 1 || limite;
+    while (p < limite) {                    // p está sempre no começo de uma linha
+      if (buf[p] === 70 && buf[p + 1] === 114 && buf[p + 2] === 111 && buf[p + 3] === 109 && buf[p + 4] === 32) {
+        const f = buf.indexOf(10, p);
+        if (f > 0 && f - p < 1000) {
+          const l = binario.decode(buf.subarray(p, f)).trim();
+          if (CABECALHO.test(binario.decode(buf.subarray(f + 1, f + 201))) && ((inicio && p === 0) || SEPARADOR.test(l))) {
+            guarda(buf.subarray(ini, p)); await fecha();
+            linhaFrom = l; ini = f + 1;
+          }
+        }
+      }
+      const f = buf.indexOf(10, p);
+      p = f < 0 ? buf.length + 1 : f + 1;
+    }
+    // ini pode passar do limite quando a linha From cai na folga
+    const corte = Math.min(buf.length, Math.max(limite, ini));
+    guarda(buf.subarray(ini, corte));
+    inicioLinha = corte > 0 ? buf[corte - 1] === 10 : inicioLinha;
+    resto = buf.slice(corte); if (buf.length) inicio = inicio && corte === 0;
+    if (aoAndar) await aoAndar(lido);
+    if (fim) break;
+  }
+  await fecha();
+}
+
+// ---- resultado
+const mascara = s => Array.from(s.replace(EMAIL, ' [e-mail]').replace(/\+?\(?\d[\d .()/-]{6,}\d/g, '[número]').replace(/\s+/g, ' ').trim()).slice(0, 120).join('');
+const cmp = (a, b) => a < b ? -1 : a > b ? 1 : 0;
+function junta(registros, hoje) {
+  const pessoas = new Map(), vistos = new Set(); let copias = 0;
+  registros.forEach((r, n) => {
+    if (!r.email) return;
+    if (r.id) { const k = r.id + '\n' + r.data + '\n' + r.email; if (vistos.has(k)) { copias++; return; } vistos.add(k); }
+    r.ordem = n;
+    if (!pessoas.has(r.email)) pessoas.set(r.email, []);
+    pessoas.get(r.email).push(r);
+  });
+  const limite = hoje - 20000, contatos = [], sairam = [];
+  for (const e of [...pessoas.keys()].sort(cmp)) {
+    const rs = pessoas.get(e).sort((a, b) => a.data - b.data || a.ordem - b.ordem), inv = [...rs].reverse();
+    const nome = inv.find(r => r.primeiro) || { primeiro: '', ultimo: '' };
+    const s = inv.find(r => r.saida === 2);
+    if (s) {
+      const depois = rs.some(r => r.form && r.saida < 2 && r.data > s.data);
+      sairam.push([e, nome.primeiro, nome.ultimo, s.data ? br(s.data) : '', mascara(s.assunto) + ' | ' + br(s.data), depois ? 'SIM' : 'NAO']);
+      continue;
+    }
+    const base = inv.find(r => r.form) || inv[0];        // vale o pedido mais recente feito em formulário
+    const datas = rs.filter(r => r.data).map(r => r.data);
+    const origens = [...new Set(rs.map(r => r.origem).filter(Boolean))], notas = [...new Set(rs.flatMap(r => r.notas))];
+    const talvez = rs.some(r => r.saida === 1);
+    const verde = base.form && base.newsletter && base.data > limite && !talvez && !GERAL.test(e);
+    contatos.push({ EMAIL: e, FIRSTNAME: nome.primeiro, LASTNAME: nome.ultimo, LINGUA: (inv.find(r => r.lingua) || { lingua: '' }).lingua, PAIS: '',
+      ORIGEM: origens.join(' + '), DATA_AUTORIZACAO: base.data ? br(base.data) : '', TEXTO_AUTORIZACAO: '',
+      PROVA: (mascara(base.assunto) || '(sem assunto)') + ' | ' + br(base.data), GRUPO: verde ? 'VERDE' : 'AMARELO',
+      REPETIDO: rs.length > 1 ? 'SIM (' + rs.length + ' vezes)' : 'NAO', DATA_MAIS_ANTIGA: datas.length ? br(datas[0]) : '',
+      DATA_MAIS_RECENTE: datas.length ? br(datas[datas.length - 1]) : '', CONFERIR: notas.join('; '),
+      _ano: Math.floor(base.data / 10000), _assunto: base.assunto, _origens: origens });
+  }
+  return { contatos, sairam, copias };
+}
+const COLUNAS = ['EMAIL', 'FIRSTNAME', 'LASTNAME', 'LINGUA', 'PAIS', 'ORIGEM', 'DATA_AUTORIZACAO', 'TEXTO_AUTORIZACAO', 'PROVA', 'GRUPO', 'REPETIDO', 'DATA_MAIS_ANTIGA', 'DATA_MAIS_RECENTE', 'CONFERIR'];
+const COL_SAIRAM = ['EMAIL', 'FIRSTNAME', 'LASTNAME', 'DATA_SAIDA', 'PROVA', 'REINSCRITO_DEPOIS'];
+const COL_NAO = ['ARQUIVO', 'NUMERO_DA_MENSAGEM', 'DATA', 'ASSUNTO', 'MOTIVO'];
+const celula = v => { v = String(v); if (/^[=+\-@\t]/.test(v)) v = "'" + v; return /[",\r\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
+const textoCsv = (col, linhas) => '\ufeff' + [col, ...linhas].map(l => l.map(celula).join(',') + '\r\n').join('');
+
+function relatorio(registros, { contatos, sairam, copias }, arquivos) {
+  const nomes = new Set();
+  for (const r of registros) for (const p of (r.primeiro + ' ' + r.ultimo).split(/\s+/)) if (chave(p).length >= 3) nomes.add(chave(p));
+  const semNome = s => Array.from(mascara(s.replace(PREFIXO, '')).replace(/\d+/g, '#').split(' ').map(p => nomes.has(chave(p)) ? '[nome]' : p).join(' ')
+    .replace(/\[nome\](?: (?:d[aeo]s? )?\[nome\])+/g, '[nome]')).slice(0, 80).join('') || '(sem assunto)';
+  const L = [], soma = it => { const m = new Map(); for (const i of it) m.set(String(i), (m.get(String(i)) || 0) + 1); return m; };
+  const bloco = (t, m, ordem) => { L.push('', t); for (const k of [...m.keys()].sort(ordem || cmp)) L.push('  ' + k + ': ' + m.get(k)); if (!m.size) L.push('  (nada)'); };
+  const n = f => contatos.filter(f).length, com = registros.filter(r => r.email), sem = registros.filter(r => !r.email);
+  L.push('RELATORIO DOS CONTATOS (só contagens, sem nomes nem e-mails)', '', 'Arquivos lidos: ' + arquivos, 'Mensagens lidas: ' + registros.length,
+    'Mensagens com contato: ' + com.length, 'Cópias da mesma mensagem, ignoradas: ' + copias, 'Pessoas diferentes em TRABALHO: ' + contatos.length,
+    '  VERDE: ' + n(c => c.GRUPO === 'VERDE'), '  AMARELO: ' + n(c => c.GRUPO === 'AMARELO'), '  apareceram mais de uma vez: ' + n(c => c.REPETIDO !== 'NAO'),
+    '  sem nome: ' + n(c => !c.FIRSTNAME), '  com algo a conferir: ' + n(c => c.CONFERIR), 'Pediram para sair (SAIRAM): ' + sairam.length,
+    'Mensagens sem contato (NAO-LIDOS): ' + sem.length);
+  bloco('Pessoas por ano da autorização', soma(contatos.map(c => c._ano || 'sem data')));
+  bloco('Mensagens com contato, por ano', soma(com.map(r => Math.floor(r.data / 10000) || 'sem data')));
+  bloco('Pessoas por origem (quem tem duas conta nas duas)', soma(contatos.flatMap(c => c._origens.length ? c._origens.map(semNome) : [semNome('(sem origem)')])));
+  const por = soma(contatos.map(c => semNome(c._assunto))), grandes = new Map([...por].filter(x => x[1] >= 3));
+  bloco('Pessoas por assunto (só os que se repetem em 3 ou mais pessoas)', grandes, (a, b) => grandes.get(b) - grandes.get(a) || cmp(a, b));
+  L.push('  outros assuntos: ' + [...por.values()].filter(v => v < 3).reduce((a, b) => a + b, 0));
+  bloco('Mensagens sem contato, por motivo', soma(sem.map(r => r.motivo)));
+  return L.join('\n') + '\n';
+}
+
+/* alvos: [{rot, file, origem, newsletter}] */
+const canal = new MessageChannel(); let acorda = null; canal.port1.onmessage = () => acorda && acorda();
+const respira = () => new Promise(f => { acorda = f; canal.port2.postMessage(0); });
+async function processa(alvos, meus, hoje, aoAndar) {
+  const filtro = cria(enderecos(meus)), registros = [], nao = [], total = alvos.reduce((a, b) => a + b.file.size, 0) || 1;
+  let antes = 0, relogio = performance.now();
+  for (const a of alvos) {
+    let n = 0;
+    await mensagens(a.file, async (lf, b) => {
+      n++;
+      let r;
+      try { r = analisa(b, lf, filtro, hoje); }
+      catch (e) { r = { data: 0, assunto: '', id: '', email: '', primeiro: '', ultimo: '', lingua: '', form: false, saida: 0, motivo: 'mensagem estragada', notas: [] }; }
+      r.origem = mascara(a.origem || ''); r.newsletter = !!a.newsletter;
+      registros.push(r);
+      if (!r.email) nao.push([a.rot, n, br(r.data), mascara(r.assunto), r.motivo]);
+      if (performance.now() - relogio > 60) { await respira(); relogio = performance.now(); }
+    }, async lido => { if (aoAndar) aoAndar((antes + lido) / total, registros.length); await respira(); relogio = performance.now(); });
+    antes += a.file.size;
+  }
+  if (aoAndar) aoAndar(1, registros.length);
+  const j = junta(registros, hoje);
+  return { 'TRABALHO.csv': textoCsv(COLUNAS, j.contatos.map(c => COLUNAS.map(k => c[k]))), 'SAIRAM.csv': textoCsv(COL_SAIRAM, j.sairam),
+    'NAO-LIDOS.csv': textoCsv(COL_NAO, nao), 'RELATORIO.txt': relatorio(registros, j, alvos.length), pessoas: j.contatos.length, sairam: j.sairam.length, nao: nao.length };
+}
+return { processa };
+})();
+</script>
+
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+let alvos = [], ocupado = false;
+const serve = n => n === 'mbox' || /\.(mbox|mbx|eml)$/i.test(n);
+const avisa = t => { $('aviso').textContent = t; };
+
+function junta(novos) {                     // novos: [{rot, file}]
+  if (ocupado) return;
+  for (const n of novos) if (n.file.size && !alvos.some(a => a.rot === n.rot && a.file.size === n.file.size && a.file.lastModified === n.file.lastModified)) alvos.push(Object.assign({ origem: '', newsletter: false }, n));
+  alvos.sort((a, b) => a.rot < b.rot ? -1 : a.rot > b.rot ? 1 : 0);
+  avisa(novos.length ? '' : 'Não achei nenhum .mbox ou .eml aí. Se arrastou um .mbox, clique nele com o botão direito, escolha Mostrar Conteúdo do Pacote e arraste o arquivo chamado mbox.');
+  mostra();
+}
+function mostra() {
+  $('s2').hidden = !alvos.length; $('s3').hidden = true;
+  const L = $('lista'); L.textContent = '';
+  // mensagens soltas .eml entram como um grupo só
+  const grupos = []; for (const a of alvos) { const eml = /\.eml$/i.test(a.rot), g = eml && grupos.find(x => x.eml); if (g) g.itens.push(a); else grupos.push({ eml, itens: [a] }); }
+  grupos.forEach((g, i) => {
+    const d = document.createElement('div'); d.className = 'arquivo';
+    const t = document.createElement('strong'); t.textContent = g.itens.length > 1 ? g.itens.length + ' mensagens .eml' : g.itens[0].rot;
+    const mb = g.itens.reduce((a, b) => a + b.file.size, 0) / 1048576, m = document.createElement('span'); m.className = 'suave'; m.textContent = '  ' + (mb < 1 ? 'menos de 1 MB' : Math.round(mb) + ' MB');
+    const l = document.createElement('label'); l.htmlFor = 'o' + i; l.textContent = 'De onde vêm estas pessoas?'; l.style.margin = '8px 0 4px';
+    const o = document.createElement('input'); o.type = 'text'; o.id = 'o' + i; o.setAttribute('list', 'origens'); o.placeholder = 'Ex.: Newsletter antiga'; o.value = g.itens[0].origem; o.oninput = () => g.itens.forEach(a => { a.origem = o.value; });
+    const c = document.createElement('label'); c.className = 'marca'; const k = document.createElement('input'); k.type = 'checkbox'; k.checked = g.itens[0].newsletter; k.onchange = () => g.itens.forEach(a => { a.newsletter = k.checked; });
+    const s = document.createElement('span'); s.textContent = 'São só inscrições de quem pediu para receber notícias da WAS. Na dúvida, deixe sem marcar.';
+    c.append(k, s); d.append(t, m, l, o, c); L.append(d);
+  });
+}
+async function dePasta(h, nome, saida) {    // pasta vinda do arrastar (Chrome e Edge)
+  for await (const f of h.values()) {
+    if (f.kind === 'directory') await dePasta(f, f.name, saida);
+    else if (serve(f.name)) saida.push({ rot: f.name === 'mbox' ? nome : f.name, file: await f.getFile() });
+  }
+}
+const lePasta = e => new Promise((ok, erro) => { const r = e.createReader(), t = []; const m = () => r.readEntries(x => { if (x.length) { t.push(...x); m(); } else ok(t); }, erro); m(); });
+async function deEntrada(e, nome, saida) {  // idem, Safari e Firefox
+  if (e.isDirectory) { for (const f of await lePasta(e)) await deEntrada(f, e.name, saida); }
+  else if (serve(e.name)) saida.push({ rot: e.name === 'mbox' && nome ? nome : e.name, file: await new Promise((a, b) => e.file(a, b)) });
+}
+const deLista = (fs, solto) => Array.from(fs).filter(f => serve(f.name) || (solto && f.name !== 'table_of_contents')).map(f => { const c = (f.webkitRelativePath || '').split('/'); return { rot: f.name === 'mbox' && c.length > 1 ? c[c.length - 2] : f.name, file: f }; });
+
+const alvo = $('alvo');
+addEventListener('dragover', e => { e.preventDefault(); alvo.classList.add('sobre'); });
+addEventListener('dragleave', e => { if (!e.relatedTarget) alvo.classList.remove('sobre'); });
+addEventListener('drop', async e => {
+  e.preventDefault(); alvo.classList.remove('sobre');
+  // tudo isto precisa ser pedido antes de qualquer espera
+  const itens = Array.from(e.dataTransfer.items || []).filter(i => i.kind === 'file').map(i => ({ e: i.webkitGetAsEntry && i.webkitGetAsEntry(), f: i.getAsFile(), h: i.getAsFileSystemHandle ? i.getAsFileSystemHandle().catch(() => null) : null }));
+  const saida = [];
+  try {
+    for (const i of itens) {
+      if (!i.e || !i.e.isDirectory) { if (i.f) saida.push(...deLista([i.f], true)); continue; }
+      const h = await i.h;
+      if (h && h.kind === 'directory') await dePasta(h, h.name, saida); else await deEntrada(i.e, '', saida);
+    }
+    junta(saida);
+  } catch (x) { avisa('Este navegador não deixou abrir o que foi arrastado. Use o botão Escolher uma pasta e escolha a pasta onde o .mbox está.'); }
+});
+$('bpasta').onclick = () => $('pasta').click();
+$('barq').onclick = () => $('arq').click();
+$('pasta').onchange = e => { junta(deLista(e.target.files, false)); e.target.value = ''; };
+$('arq').onchange = e => { junta(deLista(e.target.files, true)); e.target.value = ''; };
+$('limpar').onclick = () => { if (!ocupado) { alvos = []; avisa(''); mostra(); } };
+
+$('ler').onclick = async () => {
+  if (ocupado) return;
+  if (alvos.some(a => !a.origem.trim())) { avisa(''); $('andamento').hidden = false; $('barra').hidden = true; $('conta').textContent = 'Falta dizer de onde vêm as pessoas de cada arquivo.'; [...document.querySelectorAll('#lista input[type=text]')].find(x => !x.value.trim()).focus(); return; }
+  ocupado = true; $('ler').disabled = $('limpar').disabled = true; $('s3').hidden = true; $('andamento').hidden = $('barra').hidden = false; $('barra').value = 0;
+  const d = new Date(), hoje = d.getFullYear() * 10000 + (d.getMonth() + 1) * 100 + d.getDate();
+  try {
+    const r = await NUCLEO.processa(alvos, $('meus').value, hoje, (p, n) => { $('barra').value = p; $('conta').textContent = n.toLocaleString('pt-BR') + ' mensagens lidas'; });
+    window.ultimo = r;
+    $('resumo').textContent = r.pessoas + ' pessoas em TRABALHO, ' + r.sairam + ' em SAIRAM, ' + r.nao + ' mensagens em NAO-LIDOS.';
+    const B = $('baixar'); B.textContent = '';
+    for (const n of ['TRABALHO.csv', 'SAIRAM.csv', 'NAO-LIDOS.csv', 'RELATORIO.txt']) {
+      const b = document.createElement('button'); b.type = 'button'; b.textContent = 'Baixar ' + n; if (n === 'TRABALHO.csv') b.className = 'forte';
+      b.onclick = () => { const a = document.createElement('a'), u = URL.createObjectURL(new Blob([r[n]], { type: n.endsWith('csv') ? 'text/csv;charset=utf-8' : 'text/plain;charset=utf-8' })); a.href = u; a.download = n; document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(u), 60000); };
+      B.append(b);
+    }
+    $('rel').textContent = r['RELATORIO.txt']; $('s3').hidden = false; $('t3').focus();
+  } catch (x) { $('conta').textContent = 'A leitura parou: ' + x.message + '. Os seus arquivos não foram alterados.'; }
+  ocupado = false; $('ler').disabled = $('limpar').disabled = false;
+};
+$('copiar').onclick = async () => {
+  try { await navigator.clipboard.writeText($('rel').textContent); }
+  catch (x) { const s = getSelection(); s.selectAllChildren($('rel')); document.execCommand('copy'); }
+  $('copiar').textContent = 'Copiado'; setTimeout(() => { $('copiar').textContent = 'Copiar o relatório'; }, 2000);
+};
+</script>
+</body>
+</html>
