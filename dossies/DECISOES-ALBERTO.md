@@ -631,3 +631,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 26/12, 13h13: **80: os formulários antigos de colaboradores (/contact/members-area) NÃO fecham: revisar todos para voltar a usar.** A FAZER.
 - 26/12, 13h13: **65 SIM: publicar "Caiaque vs Lava"** com o texto e o aviso de risco da WAS. Contar ao Socci que saiu com o aviso. A FAZER.
 - 26/12, 13h13: **75 SIM: Sete Cumes (2017) sem o pedido de contribuição e com o texto no passado**, nas 4 línguas. A FAZER.
+- 26/12, ~13h44: 65 e 75 APLICADAS e publicadas (Caiaque vs Lava; Sete Cumes).
