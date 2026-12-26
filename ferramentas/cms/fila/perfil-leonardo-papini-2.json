@@ -1,0 +1,353 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "itens": [
+  {
+   "id": "6b30335b3453bf532c4c3e2b",
+   "lingua": "pt",
+   "slug": "leonardo-papini",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "antes_sha256": {
+    "corpo": "a3d89fe6b08fe95f6328100dfd741f51c0fe04cd42f8a96c6e1e39079e576b5d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Leonardo Papini, o Léo, fotografa desde os tempos do filme. Passou por redações de São Paulo e, segundo ele, fotografou o Brasil e dezenas de outros países. Desde 2013, conta, participa de viagens do navegador Aleixo Belov. Em 2022, foi o fotógrafo da viagem em que o Fraternidade, o veleiro-escola de Belov, atravessou a Passagem Noroeste, no Ártico.",
+     "depois": "Leonardo Papini, o Léo, fotografa desde os tempos do filme. Trabalhou na <em>Folha de S.Paulo</em> e na Editora Abril, até trocar as redações pelas viagens do navegador Aleixo Belov, que acompanhou da Antártica ao Alasca. Segundo ele, já fotografou o Brasil e dezenas de outros países. Em 2022, foi o fotógrafo da viagem em que o Fraternidade, o veleiro-escola de Belov, atravessou a Passagem Noroeste, no Ártico."
+    },
+    {
+     "antes": "O mar do Ártico canadense em agosto de 2022, o verão em que o Fraternidade passou por lá. Foto: Igor Bely / WAS / Rota Polar. As fotos de Leonardo Papini entram depois.",
+     "depois": "O mar do Ártico canadense em agosto de 2022, o verão em que o Fraternidade passou por lá. Foto: Igor Bely / WAS / Rota Polar. Mais fotos de Leonardo Papini entram depois."
+    },
+    {
+     "antes": "<div class='dw-fact-l'>Exposição",
+     "depois": "<div class='dw-fact-l'>No museu</div><div class='dw-fact-v'>Imagens no Museu do Mar Aleixo Belov, em Salvador (desde 2021)</div><div class='dw-fact-l'>Exposição"
+    },
+    {
+     "antes": "Fotos da Passagem Noroeste, Salvador (2023)",
+     "depois": "<em>Aleixo Belov na Passagem Noroeste</em>, 44 fotos, Museu do Mar (2023)"
+    },
+    {
+     "antes": ". Conta que foi fotógrafo do jornal de 2002 a 2005 e depois trabalhou por conta própria para revistas como ",
+     "depois": ". Trabalhou depois no jornal, de 2002 a 2005 pelas contas dele, e na Editora Abril. Por conta própria, diz, fotografou ainda para revistas como "
+    },
+    {
+     "antes": "Náutica</em>, <em>Horizonte Geográfico</em>, <em>Elle</em> e <em>Quatro Rodas",
+     "depois": "Náutica</em> e <em>Horizonte Geográfico"
+    },
+    {
+     "antes": ", feita no verão de 2013 para 2014. Foi o começo, conta, de 13 anos de parceria. A bordo, Léo faz de tudo um pouco com a imagem: fotografa, filma, opera o drone, edita e divulga. Diz ter passado 22 meses embarcado, fotografando e gravando para Belov.</p></div></div>",
+     "depois": ", feita no verão de 2013 para 2014. Foi o começo, conta, de 13 anos de parceria. A bordo, Léo faz de tudo um pouco com a imagem: fotografa, filma, opera o drone, edita e divulga. Diz ter passado 22 meses embarcado, fotografando e gravando para Belov.</p><p class='dw-p'>Em 2021, a imprensa noticiou os anos dele no mar com Belov, da Antártica ao Alasca, reunindo imagens para um museu. Em 2024, o cineasta Tiago Abubakir atribuiu a ele os registros das três expedições mais recentes do Fraternidade até então.</p></div></div>"
+    },
+    {
+     "antes": ", o primeiro a vencer a passagem de barco.</p><p class='dw-p'>O Fraternidade completou a ",
+     "depois": ", o primeiro a vencer a passagem de barco.</p><figure class='dw-fig'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08e211113d87102446e37a_aleixo-belov-retrato-1600.webp' data-orig='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08e211113d87102446e37a_aleixo-belov-retrato.jpg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='Aleixo Belov de gorro azul e casaco verde no convés do Fraternidade, com o mar e uma ilha ao fundo' class='dw-img'><figcaption class='dw-cap'>Aleixo Belov em 14 de julho de 2022, a bordo do Fraternidade. Foto: Leonardo Papini, <a class='dw-link' href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, via <a class='dw-link' href='https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg' target='_blank' rel='noopener'>Wikimedia Commons</a>.</figcaption></figure><p class='dw-p'>O Fraternidade completou a "
+    },
+    {
+     "antes": "Livro, exposição e filme",
+     "depois": "Museu, livro e filme"
+    },
+    {
+     "antes": "A viagem virou o livro ",
+     "depois": "O Museu do Mar Aleixo Belov abriu em 1º de dezembro de 2021, no bairro de Santo Antônio Além do Carmo, em Salvador, com imagens que Léo fez nas viagens. Ele estava na inauguração.</p><p class='dw-p' data-xc='0'>A travessia do Ártico virou o livro "
+    },
+    {
+     "antes": ", de Aleixo Belov. O lançamento foi marcado para 1º de junho de 2023, no Yacht Clube da Bahia, com uma exposição das fotos da travessia assinada por Leonardo Papini.",
+     "depois": ", de Aleixo Belov, lançado em 1º de junho de 2023 no Yacht Clube da Bahia, com uma exposição de fotos de Léo. Em 4 de julho, o Museu do Mar abriu a mostra dele, <em>Aleixo Belov na Passagem Noroeste</em>, com 44 imagens."
+    },
+    {
+     "antes": "Fotógrafo da ",
+     "depois": "Trabalha na "
+    },
+    {
+     "antes": "</em>, segundo ele.</div>",
+     "depois": "</em>. As datas são dele.</div>"
+    },
+    {
+     "antes": "<div class='dw-tl-y'>2022",
+     "depois": "<div class='dw-tl-y'>2021</div><div class='dw-tl-t'>O Museu do Mar Aleixo Belov abre em Salvador, em 1º de dezembro, com imagens dele.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2022"
+    },
+    {
+     "antes": "<div class='dw-tl-t'>Assina a exposição de fotos no lançamento do livro <em>Passagem Noroeste 2022</em>, na Bahia.",
+     "depois": "<div class='dw-tl-t' data-xc='0'>Expõe 44 fotos em <em>Aleixo Belov na Passagem Noroeste</em>, no Museu do Mar, em Salvador, a partir de 4 de julho."
+    },
+    {
+     "antes": "Nenhuma foto desta página é de Leonardo Papini, por enquanto. Mar de gelo, Igloo, placa de gelo e Arctic Bay: Igor Bely / WAS / Rota Polar; retrato de Aleixo Belov: Juliana Pessoa Gonçalves, CC BY-SA 4.0, Wikimedia Commons. Mapa: World Adventure Society, com base do Natural Earth.",
+     "depois": "Retrato de Aleixo Belov: Leonardo Papini, <a class='dw-link' href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, via <a class='dw-link' href='https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg' target='_blank' rel='noopener'>Wikimedia Commons</a>. Mar de gelo, Igloo, placa de gelo e Arctic Bay: Igor Bely / WAS / Rota Polar. Mapa: World Adventure Society, com base do Natural Earth."
+    },
+    {
+     "antes": "Bahia Notícias (25/5/2023)</a>",
+     "depois": "Bahia Notícias (25/5/2023)</a>; <a href='https://www.correio24horas.com.br/salvador/aleixo-belov-lanca-livro-sobre-a-viagem-inedita-a-passagem-noroeste-0623' class='dw-link' target='_blank' rel='noopener'>Correio (1/6/2023)</a>; <a href='https://portalumbu.com.br/museu-do-mar-inaugura-exposicao-passagem-noroeste-nesta-terca-feira-04/' class='dw-link' target='_blank' rel='noopener'>Portal Umbu (3/7/2023)</a>; <a href='https://www.jornalestanciadeatibaia.com.br/post/museu-ser%C3%A1-inaugurado-em-salvador-com-imagens-do-fot%C3%B3grafo-de-atibaia-leonardo-papini' class='dw-link' target='_blank' rel='noopener'>Jornal Estância de Atibaia (24/11/2021)</a>; <a href='http://www.bahiamarina.com.br/site/mundo-nautico/2021/12/08/vigiado-pela-baia-de-todos-os-santos-museu-do-mar-e-inaugurado-em-salvador/' class='dw-link' target='_blank' rel='noopener'>Bahia Marina (8/12/2021)</a>; <a href='https://www.bahianoticias.com.br/bnhall/noticia/5902-documentario-biografico-belov-uma-vida-no-mar-e-finalista-no-wild-oceans-filmfest' class='dw-link' target='_blank' rel='noopener'>Bahia Notícias (25/5/2024)</a>"
+    },
+    {
+     "antes": "O que aparece como “segundo ele”, “pelas contas dele”, “conta” ou “diz”, além da formação e da carreira na imprensa, vem do texto que Leonardo Papini enviou à WAS em 2026.",
+     "depois": "O que aparece como “segundo ele”, “pelas contas dele”, “conta” ou “diz”, além da formação e das datas da carreira na imprensa, vem do texto que Leonardo Papini enviou à WAS em 2026."
+    }
+   ],
+   "depois_sha256": {
+    "corpo": "6bbd52f444fa1cce53aabeaf7767147fe386c0870458136038f07b6919ea4978"
+   }
+  },
+  {
+   "id": "6b30335b3453bf532c4c3e2b",
+   "lingua": "en",
+   "slug": "leonardo-papini",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "antes_sha256": {
+    "corpo": "047a4aaef7b2ee44dab0c3f78735f689a1450fb58998bceaa7f5b54a51b602d9"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Leonardo Papini, known as Léo, has been taking photographs since the days of film. He worked in São Paulo newsrooms and, by his account, has photographed Brazil and dozens of other countries. Since 2013, he says, he has taken part in voyages by the sailor Aleixo Belov. In 2022 he was the photographer on the voyage that took the Fraternidade, Belov’s training yacht, through the Northwest Passage, in the Arctic.",
+     "depois": "Leonardo Papini, known as Léo, has been taking photographs since the days of film. He worked at the newspaper <em>Folha de S.Paulo</em> and the magazine publisher Editora Abril, until he traded newsrooms for the voyages of the sailor Aleixo Belov, whom he followed from Antarctica to Alaska. By his account, he has photographed Brazil and dozens of other countries. In 2022 he was the photographer on the voyage that took the Fraternidade, Belov’s training yacht, through the Northwest Passage, in the Arctic."
+    },
+    {
+     "antes": "The sea in the Canadian Arctic in August 2022, the summer the Fraternidade sailed through. Photo: Igor Bely / WAS / Rota Polar. Leonardo Papini’s own photos will come later.",
+     "depois": "The sea in the Canadian Arctic in August 2022, the summer the Fraternidade sailed through. Photo: Igor Bely / WAS / Rota Polar. More photos by Leonardo Papini will come later."
+    },
+    {
+     "antes": "<div class='dw-fact-l'>Exhibition",
+     "depois": "<div class='dw-fact-l'>In the museum</div><div class='dw-fact-v'>Images at the Museu do Mar Aleixo Belov, a sea museum in Salvador (since 2021)</div><div class='dw-fact-l'>Exhibition"
+    },
+    {
+     "antes": "Photographs of the Northwest Passage, Salvador (2023)",
+     "depois": "<em>Aleixo Belov na Passagem Noroeste</em>, 44 photographs, Museu do Mar (2023)"
+    },
+    {
+     "antes": ". He says he was a staff photographer at the paper from 2002 to 2005 and then worked freelance for magazines such as ",
+     "depois": ". He went on to work at the paper, from 2002 to 2005 by his account, and at Editora Abril. As a freelancer, he says, he also shot for magazines such as "
+    },
+    {
+     "antes": "Náutica</em>, <em>Horizonte Geográfico</em>, <em>Elle</em> and <em>Quatro Rodas",
+     "depois": "Náutica</em> and <em>Horizonte Geográfico"
+    },
+    {
+     "antes": ", made in the southern summer of 2013–2014. It was, in his telling, the start of a 13-year partnership. On board, Léo does a bit of everything with images: he takes photographs, films, flies the drone, edits and gets the story out. He says he has spent 22 months aboard, photographing and filming for Belov.</p></div></div>",
+     "depois": ", made in the southern summer of 2013–2014. It was, in his telling, the start of a 13-year partnership. On board, Léo does a bit of everything with images: he takes photographs, films, flies the drone, edits and gets the story out. He says he has spent 22 months aboard, photographing and filming for Belov.</p><p class='dw-p'>In 2021 the press reported on his years at sea with Belov, from Antarctica to Alaska, gathering images for a museum. In 2024 the filmmaker Tiago Abubakir credited him with recording what were then the Fraternidade’s three most recent expeditions.</p></div></div>"
+    },
+    {
+     "antes": ", the first to get through the passage by boat.</p><p class='dw-p'>The Fraternidade completed the ",
+     "depois": ", the first to get through the passage by boat.</p><figure class='dw-fig'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08e211113d87102446e37a_aleixo-belov-retrato-1600.webp' data-orig='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08e211113d87102446e37a_aleixo-belov-retrato.jpg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='Aleixo Belov in a blue woolly hat and green jacket on the deck of the Fraternidade, with the sea and an island behind him' class='dw-img'><figcaption class='dw-cap'>Aleixo Belov on 14 July 2022, aboard the Fraternidade. Photo: Leonardo Papini, <a class='dw-link' href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, via <a class='dw-link' href='https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg' target='_blank' rel='noopener'>Wikimedia Commons</a>.</figcaption></figure><p class='dw-p'>The Fraternidade completed the "
+    },
+    {
+     "antes": "Book, exhibition and film",
+     "depois": "Museum, book and film"
+    },
+    {
+     "antes": "The voyage became the book ",
+     "depois": "The Museu do Mar Aleixo Belov, a sea museum, opened on 1 December 2021 in the Santo Antônio Além do Carmo district of Salvador, with images Léo made on the voyages. He was at the opening.</p><p class='dw-p' data-xc='0'>The Arctic crossing became the book "
+    },
+    {
+     "antes": " (Northwest Passage 2022), by Aleixo Belov. The launch was set for 1 June 2023 at the Yacht Clube da Bahia, with an exhibition of photographs of the crossing by Leonardo Papini.",
+     "depois": " (Northwest Passage 2022), by Aleixo Belov, launched on 1 June 2023 at the Yacht Clube da Bahia with an exhibition of Léo’s photographs. On 4 July the Museu do Mar opened his show, <em>Aleixo Belov na Passagem Noroeste</em>, with 44 images."
+    },
+    {
+     "antes": "Staff photographer at ",
+     "depois": "Works at "
+    },
+    {
+     "antes": "</em>, by his account.</div>",
+     "depois": "</em>. The dates are his own.</div>"
+    },
+    {
+     "antes": "<div class='dw-tl-y'>2022",
+     "depois": "<div class='dw-tl-y'>2021</div><div class='dw-tl-t'>The Museu do Mar Aleixo Belov opens in Salvador, on 1 December, with images by him.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2022"
+    },
+    {
+     "antes": "<div class='dw-tl-t'>His photographs are on show at the launch of the book <em>Passagem Noroeste 2022</em>, in Bahia.",
+     "depois": "<div class='dw-tl-t' data-xc='0'>Shows 44 photographs in <em>Aleixo Belov na Passagem Noroeste</em>, at the Museu do Mar, in Salvador, from 4 July."
+    },
+    {
+     "antes": "None of the photos on this page are by Leonardo Papini, for now. Sea ice, Igloo, ice floe and Arctic Bay: Igor Bely / WAS / Rota Polar; portrait of Aleixo Belov: Juliana Pessoa Gonçalves, CC BY-SA 4.0, Wikimedia Commons. Map: World Adventure Society, based on Natural Earth.",
+     "depois": "Portrait of Aleixo Belov: Leonardo Papini, <a class='dw-link' href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, via <a class='dw-link' href='https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg' target='_blank' rel='noopener'>Wikimedia Commons</a>. Sea ice, Igloo, ice floe and Arctic Bay: Igor Bely / WAS / Rota Polar. Map: World Adventure Society, based on Natural Earth."
+    },
+    {
+     "antes": "Bahia Notícias (25/5/2023)</a>",
+     "depois": "Bahia Notícias (25/5/2023)</a>; <a href='https://www.correio24horas.com.br/salvador/aleixo-belov-lanca-livro-sobre-a-viagem-inedita-a-passagem-noroeste-0623' class='dw-link' target='_blank' rel='noopener'>Correio (1/6/2023)</a>; <a href='https://portalumbu.com.br/museu-do-mar-inaugura-exposicao-passagem-noroeste-nesta-terca-feira-04/' class='dw-link' target='_blank' rel='noopener'>Portal Umbu (3/7/2023)</a>; <a href='https://www.jornalestanciadeatibaia.com.br/post/museu-ser%C3%A1-inaugurado-em-salvador-com-imagens-do-fot%C3%B3grafo-de-atibaia-leonardo-papini' class='dw-link' target='_blank' rel='noopener'>Jornal Estância de Atibaia (24/11/2021)</a>; <a href='http://www.bahiamarina.com.br/site/mundo-nautico/2021/12/08/vigiado-pela-baia-de-todos-os-santos-museu-do-mar-e-inaugurado-em-salvador/' class='dw-link' target='_blank' rel='noopener'>Bahia Marina (8/12/2021)</a>; <a href='https://www.bahianoticias.com.br/bnhall/noticia/5902-documentario-biografico-belov-uma-vida-no-mar-e-finalista-no-wild-oceans-filmfest' class='dw-link' target='_blank' rel='noopener'>Bahia Notícias (25/5/2024)</a>"
+    },
+    {
+     "antes": "Whatever is given as “he says”, “by his account”, “by his count” or “in his telling”, along with his training and press career, comes from the text Leonardo Papini sent to WAS in 2026.",
+     "depois": "Whatever is given as “he says”, “by his account”, “by his count” or “in his telling”, along with his training and the dates of his press career, comes from the text Leonardo Papini sent to WAS in 2026."
+    }
+   ],
+   "depois_sha256": {
+    "corpo": "714b18b0f73b01b973f9361c6365ca4da3ea3d81aab5834be7c56d9a6657b561"
+   }
+  },
+  {
+   "id": "6b30335b3453bf532c4c3e2b",
+   "lingua": "es",
+   "slug": "leonardo-papini",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "antes_sha256": {
+    "corpo": "78143ef2f8d5d21f5f4e9d77e29a528a2f9ea05ee2e3c323ceff6ed4f382e186"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Leonardo Papini, conocido como Léo, hace fotos desde los tiempos del carrete. Pasó por redacciones de São Paulo y, según él, fotografió Brasil y decenas de otros países. Desde 2013, cuenta, participa en viajes del navegante Aleixo Belov. En 2022 fue el fotógrafo del viaje en que el Fraternidade, el velero escuela de Belov, cruzó el Paso del Noroeste, en el Ártico.",
+     "depois": "Leonardo Papini, conocido como Léo, hace fotos desde los tiempos del carrete. Trabajó en el diario <em>Folha de S.Paulo</em> y en la Editora Abril, hasta que cambió las redacciones por los viajes del navegante Aleixo Belov, a quien acompañó de la Antártida a Alaska. Según él, ya fotografió Brasil y decenas de otros países. En 2022 fue el fotógrafo del viaje en que el Fraternidade, el velero escuela de Belov, cruzó el Paso del Noroeste, en el Ártico."
+    },
+    {
+     "antes": "El mar del Ártico canadiense en agosto de 2022, el verano en que el Fraternidade pasó por allí. Foto: Igor Bely / WAS / Rota Polar. Las fotos de Leonardo Papini llegarán después.",
+     "depois": "El mar del Ártico canadiense en agosto de 2022, el verano en que el Fraternidade pasó por allí. Foto: Igor Bely / WAS / Rota Polar. Más fotos de Leonardo Papini llegarán después."
+    },
+    {
+     "antes": "<div class='dw-fact-l'>Exposición",
+     "depois": "<div class='dw-fact-l'>En el museo</div><div class='dw-fact-v'>Imágenes en el Museu do Mar Aleixo Belov, el museo del mar de Salvador (desde 2021)</div><div class='dw-fact-l'>Exposición"
+    },
+    {
+     "antes": "Fotos del Paso del Noroeste, Salvador (2023)",
+     "depois": "<em>Aleixo Belov na Passagem Noroeste</em>, 44 fotos, Museu do Mar (2023)"
+    },
+    {
+     "antes": ". Cuenta que fue fotógrafo del diario de 2002 a 2005 y que después trabajó por su cuenta para revistas como ",
+     "depois": ". Después trabajó en el diario, de 2002 a 2005 según sus cuentas, y en la Editora Abril. Por su cuenta, dice, fotografió también para revistas como "
+    },
+    {
+     "antes": "Náutica</em>, <em>Horizonte Geográfico</em>, <em>Elle</em> y <em>Quatro Rodas",
+     "depois": "Náutica</em> y <em>Horizonte Geográfico"
+    },
+    {
+     "antes": ", hecho en el verano austral de 2013 a 2014. Fue el comienzo, cuenta, de 13 años de colaboración. A bordo, Léo hace de todo un poco con la imagen: fotografía, filma, maneja el dron, edita y difunde. Dice haber pasado 22 meses embarcado, fotografiando y grabando para Belov.</p></div></div>",
+     "depois": ", hecho en el verano austral de 2013 a 2014. Fue el comienzo, cuenta, de 13 años de colaboración. A bordo, Léo hace de todo un poco con la imagen: fotografía, filma, maneja el dron, edita y difunde. Dice haber pasado 22 meses embarcado, fotografiando y grabando para Belov.</p><p class='dw-p'>En 2021, la prensa habló de sus años en el mar con Belov, de la Antártida a Alaska, reuniendo imágenes para un museo. En 2024, el cineasta Tiago Abubakir le atribuyó los registros de las que eran entonces las tres expediciones más recientes del Fraternidade.</p></div></div>"
+    },
+    {
+     "antes": ", el primero en superar el paso en barco.</p><p class='dw-p'>El Fraternidade completó el ",
+     "depois": ", el primero en superar el paso en barco.</p><figure class='dw-fig'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08e211113d87102446e37a_aleixo-belov-retrato-1600.webp' data-orig='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08e211113d87102446e37a_aleixo-belov-retrato.jpg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='Aleixo Belov con gorro azul y chaqueta verde en la cubierta del Fraternidade, con el mar y una isla al fondo' class='dw-img'><figcaption class='dw-cap'>Aleixo Belov el 14 de julio de 2022, a bordo del Fraternidade. Foto: Leonardo Papini, <a class='dw-link' href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, vía <a class='dw-link' href='https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg' target='_blank' rel='noopener'>Wikimedia Commons</a>.</figcaption></figure><p class='dw-p'>El Fraternidade completó el "
+    },
+    {
+     "antes": "Libro, exposición y película",
+     "depois": "Museo, libro y película"
+    },
+    {
+     "antes": "El viaje se convirtió en el libro ",
+     "depois": "El Museu do Mar Aleixo Belov, un museo del mar, abrió el 1 de diciembre de 2021 en el barrio de Santo Antônio Além do Carmo, en Salvador, con imágenes que Léo hizo en los viajes. Él estuvo en la inauguración.</p><p class='dw-p' data-xc='0'>La travesía del Ártico se convirtió en el libro "
+    },
+    {
+     "antes": ", de Aleixo Belov. La presentación se fijó para el 1 de junio de 2023, en el Yacht Clube da Bahia, con una exposición de las fotos de la travesía firmada por Leonardo Papini.",
+     "depois": ", de Aleixo Belov, presentado el 1 de junio de 2023 en el Yacht Clube da Bahia con una exposición de fotos de Léo. El 4 de julio, el Museu do Mar abrió su muestra, <em>Aleixo Belov na Passagem Noroeste</em>, con 44 imágenes."
+    },
+    {
+     "antes": "<div class='dw-tl-t'>Fotógrafo de <em>",
+     "depois": "<div class='dw-tl-t'>Trabaja en <em>"
+    },
+    {
+     "antes": "</em>, según él.</div>",
+     "depois": "</em>. Las fechas las da él.</div>"
+    },
+    {
+     "antes": "<div class='dw-tl-y'>2022",
+     "depois": "<div class='dw-tl-y'>2021</div><div class='dw-tl-t'>El Museu do Mar Aleixo Belov abre en Salvador, el 1 de diciembre, con imágenes suyas.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2022"
+    },
+    {
+     "antes": "<div class='dw-tl-t'>Firma la exposición de fotos en la presentación del libro <em>Passagem Noroeste 2022</em>, en Bahía.",
+     "depois": "<div class='dw-tl-t' data-xc='0'>Expone 44 fotos en <em>Aleixo Belov na Passagem Noroeste</em>, en el Museu do Mar, en Salvador, a partir del 4 de julio."
+    },
+    {
+     "antes": "Ninguna foto de esta página es de Leonardo Papini, por ahora. Mar de hielo, Igloo, placa de hielo y Arctic Bay: Igor Bely / WAS / Rota Polar; retrato de Aleixo Belov: Juliana Pessoa Gonçalves, CC BY-SA 4.0, Wikimedia Commons. Mapa: World Adventure Society, con base de Natural Earth.",
+     "depois": "Retrato de Aleixo Belov: Leonardo Papini, <a class='dw-link' href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, vía <a class='dw-link' href='https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg' target='_blank' rel='noopener'>Wikimedia Commons</a>. Mar de hielo, Igloo, placa de hielo y Arctic Bay: Igor Bely / WAS / Rota Polar. Mapa: World Adventure Society, con base de Natural Earth."
+    },
+    {
+     "antes": "Bahia Notícias (25/5/2023)</a>",
+     "depois": "Bahia Notícias (25/5/2023)</a>; <a href='https://www.correio24horas.com.br/salvador/aleixo-belov-lanca-livro-sobre-a-viagem-inedita-a-passagem-noroeste-0623' class='dw-link' target='_blank' rel='noopener'>Correio (1/6/2023)</a>; <a href='https://portalumbu.com.br/museu-do-mar-inaugura-exposicao-passagem-noroeste-nesta-terca-feira-04/' class='dw-link' target='_blank' rel='noopener'>Portal Umbu (3/7/2023)</a>; <a href='https://www.jornalestanciadeatibaia.com.br/post/museu-ser%C3%A1-inaugurado-em-salvador-com-imagens-do-fot%C3%B3grafo-de-atibaia-leonardo-papini' class='dw-link' target='_blank' rel='noopener'>Jornal Estância de Atibaia (24/11/2021)</a>; <a href='http://www.bahiamarina.com.br/site/mundo-nautico/2021/12/08/vigiado-pela-baia-de-todos-os-santos-museu-do-mar-e-inaugurado-em-salvador/' class='dw-link' target='_blank' rel='noopener'>Bahia Marina (8/12/2021)</a>; <a href='https://www.bahianoticias.com.br/bnhall/noticia/5902-documentario-biografico-belov-uma-vida-no-mar-e-finalista-no-wild-oceans-filmfest' class='dw-link' target='_blank' rel='noopener'>Bahia Notícias (25/5/2024)</a>"
+    },
+    {
+     "antes": "Lo que aparece como “según él”, “según sus cuentas”, “cuenta” o “dice”, además de la formación y de la carrera en la prensa, viene del texto que Leonardo Papini envió a la WAS en 2026.",
+     "depois": "Lo que aparece como “según él”, “según sus cuentas”, “cuenta” o “dice”, además de la formación y de las fechas de su carrera en la prensa, viene del texto que Leonardo Papini envió a la WAS en 2026."
+    }
+   ],
+   "depois_sha256": {
+    "corpo": "d8837e1c3d514be94cb30ae160f643abd65d474198338c1bf59e2f0807546d94"
+   }
+  },
+  {
+   "id": "6b30335b3453bf532c4c3e2b",
+   "lingua": "fr",
+   "slug": "leonardo-papini",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "antes_sha256": {
+    "corpo": "ca5924e9a9f23cf76a2eca5c9a3364504110bd5ea665a48dea3b730c1e7b6826"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Leonardo Papini, dit Léo, photographie depuis l’époque de la pellicule. Il est passé par des rédactions de São Paulo et, selon lui, a photographié le Brésil et des dizaines d’autres pays. Depuis 2013, raconte-t-il, il participe à des voyages du navigateur Aleixo Belov. En 2022, il était le photographe du voyage qui a mené le Fraternidade, le voilier-école de Belov, à travers le passage du Nord-Ouest, dans l’Arctique.",
+     "depois": "Leonardo Papini, dit Léo, photographie depuis l’époque de la pellicule. Il a travaillé au quotidien <em>Folha de S.Paulo</em> et chez l’éditeur de magazines Editora Abril, avant de quitter les rédactions pour les voyages du navigateur Aleixo Belov, qu’il a accompagné de l’Antarctique à l’Alaska. Selon lui, il a photographié le Brésil et des dizaines d’autres pays. En 2022, il était le photographe du voyage qui a mené le Fraternidade, le voilier-école de Belov, à travers le passage du Nord-Ouest, dans l’Arctique."
+    },
+    {
+     "antes": "La mer de l’Arctique canadien en août 2022, l’été où le Fraternidade y est passé. Photo : Igor Bely / WAS / Rota Polar. Les photos de Leonardo Papini viendront plus tard.",
+     "depois": "La mer de l’Arctique canadien en août 2022, l’été où le Fraternidade y est passé. Photo : Igor Bely / WAS / Rota Polar. D’autres photos de Leonardo Papini viendront plus tard."
+    },
+    {
+     "antes": "<div class='dw-fact-l'>Exposition",
+     "depois": "<div class='dw-fact-l'>Au musée</div><div class='dw-fact-v'>Images au Museu do Mar Aleixo Belov, le musée de la mer de Salvador (depuis 2021)</div><div class='dw-fact-l'>Exposition"
+    },
+    {
+     "antes": "Photos du passage du Nord-Ouest, Salvador (2023)",
+     "depois": "<em>Aleixo Belov na Passagem Noroeste</em>, 44 photos, Museu do Mar (2023)"
+    },
+    {
+     "antes": ". Il raconte avoir été photographe du journal de 2002 à 2005, puis avoir travaillé à son compte pour des magazines comme ",
+     "depois": ". Il travaille ensuite au journal, de 2002 à 2005 d’après ses comptes, et chez Editora Abril. À son compte, dit-il, il photographie aussi pour des magazines comme "
+    },
+    {
+     "antes": "Náutica</em>, <em>Horizonte Geográfico</em>, <em>Elle</em> et <em>Quatro Rodas",
+     "depois": "Náutica</em> et <em>Horizonte Geográfico"
+    },
+    {
+     "antes": ", mené pendant l’été austral 2013-2014. Ce fut le début, raconte-t-il, de 13 ans de collaboration. À bord, Léo fait un peu de tout avec l’image : il photographie, filme, pilote le drone, monte et diffuse. Il dit avoir passé 22 mois embarqué, à photographier et à filmer pour Belov.</p></div></div>",
+     "depois": ", mené pendant l’été austral 2013-2014. Ce fut le début, raconte-t-il, de 13 ans de collaboration. À bord, Léo fait un peu de tout avec l’image : il photographie, filme, pilote le drone, monte et diffuse. Il dit avoir passé 22 mois embarqué, à photographier et à filmer pour Belov.</p><p class='dw-p'>En 2021, la presse a évoqué ses années en mer avec Belov, de l’Antarctique à l’Alaska, à réunir des images pour un musée. En 2024, le cinéaste Tiago Abubakir lui a attribué les images de ce qui était alors les trois dernières expéditions du Fraternidade.</p></div></div>"
+    },
+    {
+     "antes": ", le premier à avoir franchi le passage en bateau.</p><p class='dw-p'>Le Fraternidade achève le ",
+     "depois": ", le premier à avoir franchi le passage en bateau.</p><figure class='dw-fig'><img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08e211113d87102446e37a_aleixo-belov-retrato-1600.webp' data-orig='https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08e211113d87102446e37a_aleixo-belov-retrato.jpg' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='Aleixo Belov en bonnet bleu et veste verte sur le pont du Fraternidade, avec la mer et une île au fond' class='dw-img'><figcaption class='dw-cap'>Aleixo Belov le 14 juillet 2022, à bord du Fraternidade. Photo : Leonardo Papini, <a class='dw-link' href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, via <a class='dw-link' href='https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg' target='_blank' rel='noopener'>Wikimedia Commons</a>.</figcaption></figure><p class='dw-p'>Le Fraternidade achève le "
+    },
+    {
+     "antes": "Un livre, une exposition, un film",
+     "depois": "Un musée, un livre, un film"
+    },
+    {
+     "antes": "Du voyage est né le livre ",
+     "depois": "Le Museu do Mar Aleixo Belov, un musée de la mer, a ouvert le 1er décembre 2021 dans le quartier de Santo Antônio Além do Carmo, à Salvador, avec des images prises par Léo pendant les voyages. Il était à l’inauguration.</p><p class='dw-p' data-xc='0'>De la traversée de l’Arctique est né le livre "
+    },
+    {
+     "antes": ", d’Aleixo Belov. Le lancement a été fixé au 1er juin 2023, au Yacht Clube da Bahia, avec une exposition des photos de la traversée signée Leonardo Papini.",
+     "depois": ", d’Aleixo Belov, lancé le 1er juin 2023 au Yacht Clube da Bahia avec une exposition de photos de Léo. Le 4 juillet, le Museu do Mar a ouvert son exposition, <em>Aleixo Belov na Passagem Noroeste</em>, avec 44 images."
+    },
+    {
+     "antes": "Photographe de la ",
+     "depois": "Travaille à la "
+    },
+    {
+     "antes": "</em>, selon lui.</div>",
+     "depois": "</em>. Les dates viennent de lui.</div>"
+    },
+    {
+     "antes": "<div class='dw-tl-y'>2022",
+     "depois": "<div class='dw-tl-y'>2021</div><div class='dw-tl-t'>Le Museu do Mar Aleixo Belov ouvre à Salvador, le 1er décembre, avec des images de lui.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>2022"
+    },
+    {
+     "antes": "<div class='dw-tl-t'>Signe l’exposition de photos au lancement du livre <em>Passagem Noroeste 2022</em>, à Bahia.",
+     "depois": "<div class='dw-tl-t' data-xc='0'>Expose 44 photos dans <em>Aleixo Belov na Passagem Noroeste</em>, au Museu do Mar, à Salvador, à partir du 4 juillet."
+    },
+    {
+     "antes": "Aucune photo de cette page n’est de Leonardo Papini, pour l’instant. Mer couverte de glaces, Igloo, plaque de glace et Arctic Bay : Igor Bely / WAS / Rota Polar ; portrait d’Aleixo Belov : Juliana Pessoa Gonçalves, CC BY-SA 4.0, Wikimedia Commons. Carte : World Adventure Society, sur fond Natural Earth.",
+     "depois": "Portrait d’Aleixo Belov : Leonardo Papini, <a class='dw-link' href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, via <a class='dw-link' href='https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg' target='_blank' rel='noopener'>Wikimedia Commons</a>. Mer couverte de glaces, Igloo, plaque de glace et Arctic Bay : Igor Bely / WAS / Rota Polar. Carte : World Adventure Society, sur fond Natural Earth."
+    },
+    {
+     "antes": "Bahia Notícias (25/5/2023)</a>",
+     "depois": "Bahia Notícias (25/5/2023)</a>; <a href='https://www.correio24horas.com.br/salvador/aleixo-belov-lanca-livro-sobre-a-viagem-inedita-a-passagem-noroeste-0623' class='dw-link' target='_blank' rel='noopener'>Correio (1/6/2023)</a>; <a href='https://portalumbu.com.br/museu-do-mar-inaugura-exposicao-passagem-noroeste-nesta-terca-feira-04/' class='dw-link' target='_blank' rel='noopener'>Portal Umbu (3/7/2023)</a>; <a href='https://www.jornalestanciadeatibaia.com.br/post/museu-ser%C3%A1-inaugurado-em-salvador-com-imagens-do-fot%C3%B3grafo-de-atibaia-leonardo-papini' class='dw-link' target='_blank' rel='noopener'>Jornal Estância de Atibaia (24/11/2021)</a>; <a href='http://www.bahiamarina.com.br/site/mundo-nautico/2021/12/08/vigiado-pela-baia-de-todos-os-santos-museu-do-mar-e-inaugurado-em-salvador/' class='dw-link' target='_blank' rel='noopener'>Bahia Marina (8/12/2021)</a>; <a href='https://www.bahianoticias.com.br/bnhall/noticia/5902-documentario-biografico-belov-uma-vida-no-mar-e-finalista-no-wild-oceans-filmfest' class='dw-link' target='_blank' rel='noopener'>Bahia Notícias (25/5/2024)</a>"
+    },
+    {
+     "antes": "Ce qui est donné comme « selon lui », « d’après ses comptes », « raconte » ou « dit », ainsi que la formation et la carrière dans la presse, vient du texte que Leonardo Papini a envoyé à la WAS en 2026.",
+     "depois": "Ce qui est donné comme « selon lui », « d’après ses comptes », « raconte » ou « dit », ainsi que la formation et les dates de sa carrière dans la presse, vient du texte que Leonardo Papini a envoyé à la WAS en 2026."
+    }
+   ],
+   "depois_sha256": {
+    "corpo": "18d0e66110bb9f1cee4621570a323a73942f08443f3ff3a72e91257392aa91d7"
+   }
+  }
+ ]
+}

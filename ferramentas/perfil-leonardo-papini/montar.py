@@ -6,13 +6,16 @@ W = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/'
 CDN = 'https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/'
 LOC = {'pt': '64deae2f4b5dc28b318084c2', 'en': '6b084c5316d65d07bf2c66dc', 'es': '6b084c5316d65d07bf2c66dd', 'fr': '6b0db0cbbd280a2da6c9d11f'}
 PRE = {'pt': '', 'en': '/en', 'es': '/es', 'fr': '/fr'}; HL = {'pt': 'pt-BR', 'en': 'en', 'es': 'es', 'fr': 'fr'}
-SITE = 'https://www.worldadventuresociety.org'; SLUG = 'leonardo-papini'
+SITE = 'https://www.worldadventuresociety.org'; SLUG = 'leonardo-papini'; ITEM = '6b30335b3453bf532c4c3e2b'  # criado em 26/12/2026
 GELO = '6b086b18632266b42ef2de38_rp-gelo'
 FRASE = False  # a frase dele em destaque só entra depois do sim do Léo; CAMPOS-COM-FRASE.json já sai com ela
 def inl(s, pre):
     s = s.replace('&', '&amp;').replace("'", '&#39;')
     s = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', s); s = re.sub(r'\*(.+?)\*', r'<em>\1</em>', s)
-    return re.sub(r'\[(.+?)\]\((/.+?)\)', lambda m: f"<a class='dw-link' href='{pre}{m[2]}'>{m[1]}</a>", s)
+    s = re.sub(r'\[([^\]]+)\]\((https?://.+?)\)', lambda m: f"<a class='dw-link' href='{m[2]}' target='_blank' rel='noopener'>{m[1]}</a>", s)
+    return re.sub(r'\[([^\]]+)\]\((/.+?)\)', lambda m: f"<a class='dw-link' href='{pre}{m[2]}'>{m[1]}</a>", s)
+# O criador de links (xclinks2) pula o parágrafo inteiro que tem data-xc; marcar só o <em> não adianta. Evita link para o lugar dentro do título do livro ou da mostra.
+def sem_auto(s): return " data-xc='0'" if re.search(r'\*[^*]*Passagem Noroeste[^*]*\*', s) else ''
 def at(s): return s.replace('&', '&amp;').replace("'", '&#39;').replace('"', '&quot;')
 def img(b, w, alt, cls, ext='jpg'): return f"<img src='{W}leves/{b}-{w}.webp' data-orig='{CDN}{b}.{ext}' onerror='this.onerror=null;this.src=this.dataset.orig' loading='lazy' alt='{at(alt)}' class='{cls}'>"
 def corpo(T):
@@ -20,7 +23,8 @@ def corpo(T):
     def sec(id, h, miolo):
         n[0] += 1; c = 'dw-alt' if n[0] % 2 else 'dw-section'
         return f"<div class='{c}' id='{id}'><div class='dw-wrap'><h2 class='dw-h2'>{i(h)}</h2>{miolo}</div></div>"
-    P = lambda ps: ''.join(f"<p class='dw-p'>{i(p)}</p>" for p in ps)
+    fig = lambda d: f"<figure class='dw-fig'>{img(d['img'], 1600, d['alt'], 'dw-img')}<figcaption class='dw-cap'>{i(d['cap'])}</figcaption></figure>"
+    P = lambda ps: ''.join(fig(p) if isinstance(p, dict) else f"<p class='dw-p'{sem_auto(p)}>{i(p)}</p>" for p in ps)
     o = [f"<div data-rt-embed-type='true'><p class='av2-sub' data-subtitulo='1'>{i(T['sub'])}</p><style>.lp-abre img{{aspect-ratio:4/5;object-fit:cover;object-position:80% 50%;max-width:460px;width:100%}}#av2 .w-richtext #mundo .dw-fig-map,#av2 .w-richtext #mundo .dw-fig-map img{{max-width:1360px;width:100%}}</style>"]
     o.append(f"<div class='dw-section' id='inicio'><div class='dw-wrap'><div class='dw-kicker'>{i(T['kicker'])}</div><p class='dw-lead'>{i(T['lead'])}</p><div class='dw-grid2'><figure class='dw-fig lp-abre'>{img(GELO, 1600, T['abre_alt'], 'dw-img', 'webp')}<figcaption class='dw-cap'>{i(T['abre_cap'])}</figcaption></figure><div class='dw-facts'>" + ''.join(f"<div class='dw-fact-l'>{i(a)}</div><div class='dw-fact-v'>{i(b)}</div>" for a, b in T['fatos']) + "</div></div><div class='dw-nav'>" + ''.join(f"<a href='#{a}' class='dw-nav-a'>{i(b)}</a>" for a, b in T['nav']) + "</div></div></div>")
     for s in T['secoes']:
@@ -31,7 +35,7 @@ def corpo(T):
     cards = ''.join(f"<a href='{pre}{u}' class='ds-card ds-card-link'>{img(b, 960, alt, 'ds-card-img')}<div class='ds-card-body'><div class='ds-meta'>{i(me)}</div><h3 class='dw-card-h'>{i(h)}</h3><p class='dw-card-p'>{i(p)}</p><div class='ds-more'>{i(mo)}</div></div></a>" for u, b, alt, me, h, p, mo in T['cards'])
     o.append(sec('na-was', T['was']['h'], P(T['was']['p']) + f"<div class='dw-cards'>{cards}</div>"))
     M = T['mapa']; o.append(sec('mundo', M['h'], P([M['p']]) + f"<figure class='dw-fig-map'><img src='{W}exploradores/mapas/{SLUG}-mapa-{L}.svg' loading='lazy' alt='{at(M['alt'])}' class='dw-img'><figcaption class='dw-cap'>{i(M['cap'])}</figcaption></figure>"))
-    o.append(sec('linha-do-tempo', T['tl']['h'], "<div class='dw-tl'>" + ''.join(f"<div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>{y}</div><div class='dw-tl-t'>{i(t)}</div></div>" for y, t in T['tl']['i']) + '</div>'))
+    o.append(sec('linha-do-tempo', T['tl']['h'], "<div class='dw-tl'>" + ''.join(f"<div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>{y}</div><div class='dw-tl-t'{sem_auto(t)}>{i(t)}</div></div>" for y, t in T['tl']['i']) + '</div>'))
     C = T['cred']; fl = '; '.join(f"<a href='{u}' class='dw-link' target='_blank' rel='noopener'>{at(r)}</a>" for u, r in T.get('fontes', F))
     o.append(sec('creditos', C['h'], f"<p class='dw-small'>{i(C['fotos'])}</p><p class='dw-small'><strong>{C['fontes_l']}</strong> {fl}; {i(C['acervo'])}.</p><p class='dw-small'>{i(C['nota'])}</p>"))
     o.append("<script type='application/ld+json'>" + json.dumps(ld(T), ensure_ascii=False) + '</script></div>')
@@ -46,7 +50,7 @@ def ld(T):
 def md(T):
     o = [f"# {T['nome']}", f"*{T['sub']}*", f"**{T['kicker']}**", T['lead'], f"> Imagem de abertura (não é foto dele; sai quando ele mandar o retrato): {T['abre_cap']}", '\n'.join(f'- **{a}:** {b}' for a, b in T['fatos'])]
     for s in T['secoes']:
-        o += [f"## {s['h']}"] + s['p']
+        o += [f"## {s['h']}"] + [f"> Foto: {p['cap']}" if isinstance(p, dict) else p for p in s['p']]
         if s.get('q') and FRASE: o.append(f"> “{s['q'][0]}”\n>\n> {s['q'][1]}")
         if s.get('aviso'): o.append(s['aviso'])
     o += [f"## {T['was']['h']}"] + T['was']['p'] + ['\n'.join(f"- **{c[4]}** ({c[3]}): {c[5]} [{c[6]}]({PRE[T['lang']]}{c[0]})" for c in T['cards'])]
@@ -74,12 +78,13 @@ if __name__ == '__main__':
     for L in ls:
         T = importlib.import_module('texto_' + L).T
         open(os.path.join(AQ, f'PERFIL-{L.upper()}.md'), 'w').write(md(T)); mapa(T); f = campos(T)
-        FRASE = True; com.append({'id': 'ID_DO_ITEM', 'lingua': L, 'slug': SLUG, 'cmsLocaleId': LOC[L], 'fieldData': campos(T)}); FRASE = False
-        itens.append({'id': 'ID_DO_ITEM', 'lingua': L, 'slug': SLUG, 'cmsLocaleId': LOC[L], 'fieldData': f})
+        FRASE = True; com.append({'id': ITEM, 'lingua': L, 'slug': SLUG, 'cmsLocaleId': LOC[L], 'fieldData': campos(T)}); FRASE = False
+        itens.append({'id': ITEM, 'lingua': L, 'slug': SLUG, 'cmsLocaleId': LOC[L], 'fieldData': f})
         print(L, 'corpo', len(f['corpo']), 'título', len(f['titulo-seo']), 'descrição', len(f['descricao-seo']), 'resumo', len(f['resumo']))
     if len(ls) == 4: saida = {'_como_criar': ['1. Copiar mapas/*.svg para v1/exploradores/mapas/ e esperar o Worker.',
       '2. MCP create_collection_items na coleção, isDraft true, cmsLocaleIds com as 4 línguas de uma vez, fieldData só com name e slug (chave criar). NUNCA criar língua por POST com id.',
-      '3. Trocar ID_DO_ITEM pelo id devolvido, nos 4 itens, e copiar este arquivo para ferramentas/cms/fila/perfil-leonardo-papini.json.',
+      '0. O ITEM JÁ EXISTE (6b30335b3453bf532c4c3e2b, 26/12/2026): não criar de novo. Correções vão por fila com trocas (fila_correcao.py).',
+      '3. Copiar este arquivo para ferramentas/cms/fila/perfil-leonardo-papini.json.',
       '4. gravar.py modo teste e depois gravar. A gravação TIRA do rascunho: a próxima publicação do site leva a página.',
       '5. Conferir os ids de especialidades pelo nome antes de gravar (deduzidos dos outros perfis: 28e fotografia, 664 regiões polares, 55a vela; o repositório só tem os ids). Se algum nome não bater, tirar.',
       '6. Este arquivo vai SEM a frase em destaque. Depois do sim do Léo: CAMPOS-COM-FRASE.json, igual em todo o resto.'],
