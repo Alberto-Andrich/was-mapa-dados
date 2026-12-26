@@ -618,3 +618,6 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 ## 26/12, 16h15 — LOTE E DOS AVENTUREIROS: perguntas ao Alberto
 - Waldemar Niclevicz "primeiro brasileiro no Everest": Michel Vincent chegou ao cume em 7/10/1992 (Himalayan Database, como francês; há relato de dupla nacionalidade). Como dizer? Sugestão: "primeiro brasileiro" com a nota da outra versão (regra: fontes divergentes, mostrar as duas).
 - Tirar o nome da noiva do Marco Brotto e a casa e rotina do Waldemar? Marcos Palhares ainda é do Conselho? Marco Brotto ainda é embaixador?
+## 26/12, 16h28 — ENDEREÇO PÚBLICO DA WAS (rodapé da newsletter)
+- Ele está de mudança para outra cidade e pediu coworking com serviço de correspondência na Savassi, BH. NUNCA usar o endereço da casa dele. Opções mandadas em 26/12: endereço comercial de coworking ou caixa postal dos Correios. Ele escolhe e contrata. Depois: trocar [ENDEREÇO DA WAS] em ferramentas/brevo-2026-12-26/modelo/gerar.py e conferir o endereço posto no perfil da Brevo e no Google.
+- Também sem resposta: aprovação do e-mail da abertura; envio 31/12 21h05 ou 1º/1 10h; mapa v107 no espelho.
