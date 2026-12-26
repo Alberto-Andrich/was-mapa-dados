@@ -90,3 +90,9 @@ marco-brotto, marcos-palhares, max-fercondini, maximo-kausch, ruver-bandeira, wa
 ## 26/12, 14h51 — Aventureiros A no ar
 - 24 itens gravados e conferidos "igual"; oficial 2 vezes, contagem certa. O cartão antigo do Alvanir visto às 14h40 era página em cache: o `resumo` novo está gravado (conferir na próxima amostra).
 - A VER: /fr/ Fernando a 500 px mais larga que a tela; Alcides e Allan a 1400 px com barra lateral (suspeita: grade "Outros aventureiros"). Cartões de Fernando, Alcides, Alvanir e Ruver sem frase em "Continue a aventura".
+
+## 26/12, 15h30 — 12ª rodada (no espelho, em conferência)
+- GRAVADOS e "igual": lote 11 Aventureiros B (23 itens) e lote 10 Histórico C (29 itens).
+- Webflow: head do site `tema-1.1.38` → `tema-1.1.39` (traz ajustes 1.0.52); rodapé do modelo Aventureiros `mini-mapa-v74.js` → `mini-mapa-aventureiros-v1.js`. Desfazer: voltar aos nomes antigos.
+- Seis perfis vazios (Bruno Vargas, Marlon Macarini, Sabrina, Thiago Salles, Tiago Santa Ritta, Vicente Albanez): rascunho nas 4 línguas; en/es/fr ainda abrem no espelho, mas o porteiro desvia no oficial.
+- A FAZER: no modelo Aventureiros o mapa usa camadas antigas, sem "Regras e riscos"; testar a mini-mapa-v143 nele.
