@@ -1,0 +1,246 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "SÓ COM SEGUNDA LEITURA e DEPOIS da fila privada (a soma do corpo do Waldemar conta com ela). gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <backup do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "al-andrich",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "1064b7b684e15aa8b7b7a1bb9f2c7ee03fa4eab55776ed9d0bfd690e0bb48dc5"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "registrar a travessia da Passagem Noroeste num catamarã",
+     "depois": "registrar a viagem pela Passagem Noroeste num catamarã"
+    },
+    {
+     "antes": "acompanhou por terra a travessia de Beto Pandiani",
+     "depois": "acompanhou por terra a viagem de Beto Pandiani"
+    },
+    {
+     "antes": "a travessia da Passagem Noroeste de Beto Pandiani e Igor Bely",
+     "depois": "a viagem de Beto Pandiani e Igor Bely pela Passagem Noroeste"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "al-andrich",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "196d0538c02c0d7efa9d95876575f797d469238c8a5bd84d346090bb689de3ed"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "record a crossing of the Northwest Passage in",
+     "depois": "record a journey through the Northwest Passage in"
+    },
+    {
+     "antes": "followed overland Beto Pandiani and Igor Bely’s crossing of the Northwest Passage",
+     "depois": "followed overland Beto Pandiani and Igor Bely’s journey through the Northwest Passage"
+    },
+    {
+     "antes": "Polar Route, Beto Pandiani and Igor Bely’s crossing of the Northwest Passage",
+     "depois": "Polar Route, Beto Pandiani and Igor Bely’s journey through the Northwest Passage"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "al-andrich",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "7e7ceeb8f2a09947cd15ce5130f087ec603c31338e961e514d2e7a425a6e1a77"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "registrar la travesía del Paso del Noroeste en un catamarán",
+     "depois": "registrar el viaje por el Paso del Noroeste en un catamarán"
+    },
+    {
+     "antes": "siguió por tierra la travesía de Beto Pandiani",
+     "depois": "siguió por tierra el viaje de Beto Pandiani"
+    },
+    {
+     "antes": "la travesía del Paso del Noroeste de Beto Pandiani e Igor Bely",
+     "depois": "el viaje de Beto Pandiani e Igor Bely por el Paso del Noroeste"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "al-andrich",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "7ad208b99feb1fb812eab1111befbad8fc0440878fc248e76ca6d67f7e2329d6"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "filmer la traversée du passage du Nord-Ouest à bord",
+     "depois": "filmer le voyage dans le passage du Nord-Ouest à bord"
+    },
+    {
+     "antes": "par voie terrestre la traversée de Beto Pandiani",
+     "depois": "par voie terrestre le voyage de Beto Pandiani"
+    },
+    {
+     "antes": "la traversée du passage du Nord-Ouest de Beto Pandiani et Igor Bely",
+     "depois": "le voyage de Beto Pandiani et Igor Bely par le passage du Nord-Ouest"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alexandre-socci",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "cfab71e72f095a2678bf7d4ce949dbb74e5f6528c307bf5ad47a6ccb850b2025"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "a travessia da Passagem Noroeste de Beto Pandiani e Igor Bely",
+     "depois": "a viagem de Beto Pandiani e Igor Bely pela Passagem Noroeste"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alexandre-socci",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "eaeb4183261a56508ec56602c9ecc34490aa6518adaf3942bfd49317ebc82bd5"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Igor Bely’s crossing of the Northwest Passage",
+     "depois": "Igor Bely’s journey through the Northwest Passage"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alexandre-socci",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "f14a41d95a6fe104aacc404b815a1e488df6132471efd1627f9910ab3f9ffad3"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "la travesía del Paso del Noroeste de Beto Pandiani e Igor Bely",
+     "depois": "el viaje de Beto Pandiani e Igor Bely por el Paso del Noroeste"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alexandre-socci",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "5f2639b4e56febb3cb92e96089f22d3ac2d80711d000d0c44546d8f4d51488e4"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "la traversée du passage du Nord-Ouest par Beto Pandiani et Igor Bely",
+     "depois": "le voyage de Beto Pandiani et Igor Bely par le passage du Nord-Ouest"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180474b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "waldemar-niclevicz",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "f9be66ced1267d9ff10897ee16a768fe6b2716c9163af71903c79a99b9b127ac"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Ele voltou ao topo em 2005.",
+     "depois": "Ele voltou ao topo em 2005. Antes de Waldemar e Mozart, em 7 de outubro de 1992, Michel Vincent chegou ao cume; ele consta no Himalayan Database como francês."
+    },
+    {
+     "antes": "ONU News (janeiro de 2022);",
+     "depois": "ONU News (janeiro de 2022); Himalayan Database (Everest, outono de 1992);"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180474b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "waldemar-niclevicz",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "517609128447b9370a1e6ce09f0fbc72d425d2b9b6b76c2691dc2c042cbd6293"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "He returned to the top in 2005.",
+     "depois": "He returned to the top in 2005. Before Waldemar and Mozart, on 7 October 1992, Michel Vincent reached the summit; the Himalayan Database lists him as French."
+    },
+    {
+     "antes": "UN News (January 2022);",
+     "depois": "UN News (January 2022); Himalayan Database (Everest, autumn 1992);"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180474b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "waldemar-niclevicz",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "cefa125bed45b1d22a47c3de3044acd00d8059881074d6d4b18df03c3ade6efb"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Volvió a la cumbre en 2005.",
+     "depois": "Volvió a la cumbre en 2005. Antes que Waldemar y Mozart, el 7 de octubre de 1992, Michel Vincent llegó a la cima; figura en la Himalayan Database como francés."
+    },
+    {
+     "antes": "Noticias ONU (enero de 2022);",
+     "depois": "Noticias ONU (enero de 2022); Himalayan Database (Everest, otoño de 1992);"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180474b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "waldemar-niclevicz",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "49e68f5dc354993d719a832160e338c96af2bede5abc5eca9da0e40105ca12f0"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Il y est retourné en 2005.",
+     "depois": "Il y est retourné en 2005. Avant Waldemar et Mozart, le 7 octobre 1992, Michel Vincent a atteint le sommet ; il figure dans la Himalayan Database comme français."
+    },
+    {
+     "antes": "ONU News (janvier 2022) ;",
+     "depois": "ONU News (janvier 2022) ; Himalayan Database (Everest, automne 1992) ;"
+    }
+   ]
+  }
+ ]
+}
