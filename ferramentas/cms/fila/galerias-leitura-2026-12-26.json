@@ -1,0 +1,482 @@
+{
+ "colecao": "64deae254b5dc28b318043cd",
+ "aviso": "SÓ LEITURA: rodar gravar.py em modo TESTE, nunca gravar. Serve para guardar o HTML atual das galerias; depois ferramentas/conteudo-antigo-2026-12-26/galerias/monta.py. Falta Santorini (id fora do repositório): ver LEIA.md.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046f7",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "salar-de-uyuni",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046f7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "salar-de-uyuni",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046f7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "salar-de-uyuni",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046f7",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "salar-de-uyuni",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046c6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "campanha-adventure-sports-fair-2013",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046c6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "campanha-adventure-sports-fair-2013",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046c6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "campanha-adventure-sports-fair-2013",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046c6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "campanha-adventure-sports-fair-2013",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046b9",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "roy-rudnick-e-michelle-weiss-russia",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046b9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "roy-rudnick-e-michelle-weiss-russia",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046b9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "roy-rudnick-e-michelle-weiss-russia",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046b9",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "roy-rudnick-e-michelle-weiss-russia",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046dc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "roy-rudnick-e-michelle-weiss-afeganistao",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046dc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "roy-rudnick-e-michelle-weiss-afeganistao",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046dc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "roy-rudnick-e-michelle-weiss-afeganistao",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046dc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "roy-rudnick-e-michelle-weiss-afeganistao",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046e0",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mike-oshea-explorador-polar",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046e0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mike-oshea-explorador-polar",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046e0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mike-oshea-explorador-polar",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046e0",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mike-oshea-explorador-polar",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046ce",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "monte-aconcagua-aereo",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046ce",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "monte-aconcagua-aereo",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046ce",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "monte-aconcagua-aereo",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046ce",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "monte-aconcagua-aereo",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047e2",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alberto-andrich-a-beleza-oculta-da-natureza",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047e2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alberto-andrich-a-beleza-oculta-da-natureza",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047e2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alberto-andrich-a-beleza-oculta-da-natureza",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047e2",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alberto-andrich-a-beleza-oculta-da-natureza",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046ca",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alexandre-socci-caiaques-no-artico",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046ca",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alexandre-socci-caiaques-no-artico",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046ca",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alexandre-socci-caiaques-no-artico",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046ca",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alexandre-socci-caiaques-no-artico",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64f3a28e3a3dc9a344d9e389",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ruver-bandeira-abismo-anhumas",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64f3a28e3a3dc9a344d9e389",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ruver-bandeira-abismo-anhumas",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64f3a28e3a3dc9a344d9e389",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ruver-bandeira-abismo-anhumas",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64f3a28e3a3dc9a344d9e389",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ruver-bandeira-abismo-anhumas",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180470f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alexandre-socci-svalbard",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180470f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alexandre-socci-svalbard",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180470f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alexandre-socci-svalbard",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180470f",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alexandre-socci-svalbard",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046c8",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "arthur-simoes-pedal-pelo-mundo",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046c8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "arthur-simoes-pedal-pelo-mundo",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046c8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "arthur-simoes-pedal-pelo-mundo",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046c8",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "arthur-simoes-pedal-pelo-mundo",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046ba",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "arthur-simoes-pedal-pelo-mundo-ii",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046ba",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "arthur-simoes-pedal-pelo-mundo-ii",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046ba",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "arthur-simoes-pedal-pelo-mundo-ii",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046ba",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "arthur-simoes-pedal-pelo-mundo-ii",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046bf",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "jalapao",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046bf",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "jalapao",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046bf",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "jalapao",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046bf",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "jalapao",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046cb",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "roy-rudnick-e-michelle-weiss-manguistau",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046cb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "roy-rudnick-e-michelle-weiss-manguistau",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046cb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "roy-rudnick-e-michelle-weiss-manguistau",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046cb",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "roy-rudnick-e-michelle-weiss-manguistau",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047d6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "valter-patrial",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047d6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "valter-patrial",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047d6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "valter-patrial",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047d6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "valter-patrial",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046f8",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "valter-patrial-onca-pintada",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046f8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "valter-patrial-onca-pintada",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046f8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "valter-patrial-onca-pintada",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046f8",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "valter-patrial-onca-pintada",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046e6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "valter-patrial-patagonia",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046e6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "valter-patrial-patagonia",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046e6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "valter-patrial-patagonia",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046e6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "valter-patrial-patagonia",
+   "lingua": "fr",
+   "fieldData": {}
+  }
+ ]
+}
