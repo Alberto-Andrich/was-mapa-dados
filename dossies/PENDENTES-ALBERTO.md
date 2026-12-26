@@ -522,3 +522,4 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 25/12, 23h30: língua pelo país PRONTA e testada, não aplicada (ferramentas/seo-2026-12-26/LINGUA-POR-PAIS.md). Menu 3.60 tem de ir ao ar ANTES do porteiro. Conferir antes: desvio automático do Localize desligado.
 - 25/12, 23h20: lista completa de perguntas mostrada a ele, com a numeração de REVISAO-DECISOES.md mais: 11b (Lud Ivo), 58 (15 guias com risco de foto cortada), 59 (segundo dono do Search Console).
 - PERGUNTA 60: países em dúvida na língua de entrada. Proposta: Macau em inglês; Marrocos, Argélia, Tunísia e Mauritânia em francês; Líbano em inglês; Bélgica e Suíça pela língua do aparelho. Sem resposta, vale a proposta.
+- 25/12, 23h22: respondidas 6, 8, 9, 10, 11 e 15 (ver DECISOES). 7: ele perguntou quantos e quais guias; 16 em branco: repetir.
