@@ -215,10 +215,10 @@
     0.5
    ],
    "alt": {
-    "pt": "Cotopaxi soltando cinza e vapor em agosto de 2015, visto de Quito",
-    "en": "Cotopaxi releasing ash and steam in August 2015, seen from Quito",
-    "es": "El Cotopaxi emitiendo ceniza y vapor en agosto de 2015, visto desde Quito",
-    "fr": "Le Cotopaxi rejetant cendres et vapeur en août 2015, vu de Quito"
+    "pt": "Cotopaxi soltando cinza e vapor durante a erupção de agosto de 2015",
+    "en": "Cotopaxi releasing ash and steam during the August 2015 eruption",
+    "es": "El Cotopaxi emitiendo ceniza y vapor durante la erupción de agosto de 2015",
+    "fr": "Le Cotopaxi rejetant cendres et vapeur pendant l'éruption d'août 2015"
    },
    "motivo": "erupção de 2015 vista de Quito; mostra que o vulcão é ativo"
   }
@@ -234,7 +234,7 @@
    "n": 33,
    "foco": [
     0.5,
-    0.4
+    0.33
    ],
    "alt": {
     "pt": "Ventisquero Colgante, geleira azul com cachoeiras, no Parque Nacional Queulat",
@@ -277,10 +277,10 @@
     0.5
    ],
    "alt": {
-    "pt": "Montanhas coloridas acima da mata e da estrada, na Reserva Nacional Cerro Castillo",
-    "en": "Colourful mountains above the forest and the road, in Cerro Castillo National Reserve",
-    "es": "Montañas de colores sobre el bosque y la carretera, en la Reserva Nacional Cerro Castillo",
-    "fr": "Montagnes colorées au-dessus de la forêt et de la route, dans la réserve nationale Cerro Castillo"
+    "pt": "Montanhas coloridas acima da mata e da estrada, no Parque Nacional Cerro Castillo",
+    "en": "Colourful mountains above the forest and the road, in Cerro Castillo National Park",
+    "es": "Montañas de colores sobre el bosque y la carretera, en el Parque Nacional Cerro Castillo",
+    "fr": "Montagnes colorées au-dessus de la forêt et de la route, dans le parc national Cerro Castillo"
    },
    "motivo": "a estrada e a serra"
   },
@@ -906,7 +906,7 @@
    "n": 34,
    "foco": [
     0.5,
-    0.5
+    0.7
    ],
    "alt": {
     "pt": "Cachoeira caindo num poço entre paredões de pedra e mata, no PETAR",
@@ -1047,7 +1047,7 @@
    "h": 3024,
    "n": 10,
    "foco": [
-    0.16,
+    0.4,
     0.5
    ],
    "alt": {
@@ -1130,7 +1130,7 @@
    "n": 24,
    "foco": [
     0.5,
-    0.26
+    0.1
    ],
    "alt": {
     "pt": "Rua de Potosí com balcões de madeira e uma torre de igreja de pedra",
@@ -1215,10 +1215,10 @@
     0.23
    ],
    "alt": {
-    "pt": "Casa redonda com telhado de palha em cone entre ruínas de pedra, em Kuélap",
-    "en": "Round house with a conical thatched roof among stone ruins, in Kuélap",
-    "es": "Casa redonda con techo cónico de paja entre ruinas de piedra, en Kuélap",
-    "fr": "Maison ronde au toit de chaume conique parmi des ruines de pierre, à Kuélap"
+    "pt": "Casa redonda reconstruída, com telhado de palha em cone, entre ruínas de pedra, em Kuélap",
+    "en": "Reconstructed round house with a conical thatched roof among stone ruins, in Kuélap",
+    "es": "Casa redonda reconstruida, con techo cónico de paja, entre ruinas de piedra, en Kuélap",
+    "fr": "Maison ronde reconstruite, au toit de chaume conique, parmi des ruines de pierre, à Kuélap"
    },
    "motivo": "casa redonda; foto de 2008"
   },
@@ -1252,7 +1252,7 @@
    "n": 16,
    "foco": [
     0.5,
-    0.36
+    0.2
    ],
    "alt": {
     "pt": "Cachoeira de Gocta, com duas quedas entre paredões e mata, na região de Chachapoyas",
@@ -1377,10 +1377,10 @@
     0.7
    ],
    "alt": {
-    "pt": "Lhama desenhada com pedras brancas num muro de Choquequirao, vista de perto",
-    "en": "Close view of a llama figure made of white stones in a wall at Choquequirao",
-    "es": "Llama dibujada con piedras blancas en un muro de Choquequirao, vista de cerca",
-    "fr": "Lama dessiné avec des pierres blanches dans un mur de Choquequirao, vu de près"
+    "pt": "Duas lhamas desenhadas com pedras brancas num muro de Choquequirao, vistas de perto",
+    "en": "Close view of two llama figures made of white stones in a wall at Choquequirao",
+    "es": "Dos llamas dibujadas con piedras blancas en un muro de Choquequirao, vistas de cerca",
+    "fr": "Deux lamas dessinés avec des pierres blanches dans un mur de Choquequirao, vus de près"
    },
    "motivo": "detalhe de uma lhama"
   },
@@ -1598,13 +1598,13 @@
    "n": 30,
    "foco": [
     0.5,
-    0.32
+    0.29
    ],
    "alt": {
-    "pt": "Ponte pênsil estreita de metal sobre o rio Pinturas, entre árvores",
-    "en": "Narrow metal suspension bridge over the Pinturas River, among trees",
-    "es": "Puente colgante estrecho de metal sobre el río Pinturas, entre árboles",
-    "fr": "Étroit pont suspendu en métal sur le río Pinturas, entre les arbres"
+    "pt": "Ponte pênsil estreita de metal sobre o rio Pinturas, entre árvores, com uma pessoa na outra ponta",
+    "en": "Narrow metal suspension bridge over the Pinturas River, among trees, with a person at the far end",
+    "es": "Puente colgante estrecho de metal sobre el río Pinturas, entre árboles, con una persona en el otro extremo",
+    "fr": "Étroit pont suspendu en métal sur le río Pinturas, entre les arbres, avec une personne à l'autre bout"
    },
    "motivo": "ponte pênsil"
   }
@@ -1985,7 +1985,7 @@
    "h": 4678,
    "n": 4,
    "foco": [
-    0.48,
+    0.35,
     0.5
    ],
    "alt": {
@@ -2031,10 +2031,10 @@
     0.5
    ],
    "alt": {
-    "pt": "Recife Lighthouse visto do espaço, mancha azul-clara no mar escuro, em Belize",
-    "en": "Lighthouse Reef seen from space, a light blue shape in the dark sea, in Belize",
-    "es": "Arrecife Lighthouse visto desde el espacio, mancha azul claro en el mar oscuro, en Belice",
-    "fr": "Récif Lighthouse vu de l'espace, tache bleu clair dans la mer sombre, au Belize"
+    "pt": "Recife Lighthouse visto do espaço, com o Grande Buraco Azul como um ponto escuro perto do centro, em Belize",
+    "en": "Lighthouse Reef seen from space, with the Great Blue Hole as a dark dot near its centre, in Belize",
+    "es": "Arrecife Lighthouse visto desde el espacio, con el Gran Agujero Azul como un punto oscuro cerca del centro, en Belice",
+    "fr": "Récif Lighthouse vu de l'espace, avec le Grand Trou bleu, point sombre près du centre, au Belize"
    },
    "motivo": "foto de satélite da NASA: o recife inteiro"
   },
@@ -2170,7 +2170,7 @@
    "n": 36,
    "foco": [
     0.5,
-    0.3
+    0.65
    ],
    "alt": {
     "pt": "Cachoeira La Fortuna caindo entre a mata e as pedras do rio, perto do Arenal",
@@ -2196,7 +2196,7 @@
     "pt": "Rã venenosa vermelha de patas azuis sobre uma folha, na região do Arenal",
     "en": "Red poison dart frog with blue legs on a leaf, in the Arenal area",
     "es": "Rana venenosa roja de patas azules sobre una hoja, en la zona del Arenal",
-    "fr": "Grenouille venimeuse rouge aux pattes bleues sur une feuille, dans la région de l'Arenal"
+    "fr": "Petite grenouille toxique rouge aux pattes bleues sur une feuille, dans la région de l'Arenal"
    },
    "motivo": "rãzinha, com selo"
   },
@@ -2904,7 +2904,7 @@
    "n": 30,
    "foco": [
     0.5,
-    0.35
+    0.15
    ],
    "alt": {
     "pt": "Riacho e campos verdes no vale de Imlil, com montanhas nevadas ao fundo",
@@ -3048,7 +3048,7 @@
    "n": 24,
    "foco": [
     0.5,
-    0.41
+    0.3
    ],
    "alt": {
     "pt": "Roda-d'água de bambu e madeira na vila de Cat Cat, em Sa Pa",
@@ -3189,7 +3189,7 @@
    "h": 2017,
    "n": 5,
    "foco": [
-    0.24,
+    0.8,
     0.5
    ],
    "alt": {
@@ -3374,7 +3374,7 @@
    "n": 29,
    "foco": [
     0.5,
-    0.44
+    0.22
    ],
    "alt": {
     "pt": "Pequena estátua de pedra montada num boi e num cavalo, no caminho Nakahechi",
@@ -3475,7 +3475,7 @@
    "h": 2086,
    "n": 7,
    "foco": [
-    0.37,
+    0.28,
     0.5
    ],
    "alt": {
@@ -3578,7 +3578,7 @@
    "n": 29,
    "foco": [
     0.5,
-    0.23
+    0.12
    ],
    "alt": {
     "pt": "Riacho entre pedras e grama verde, com os picos do maciço Chaukhi ao fundo",
@@ -3638,7 +3638,7 @@
    "n": 23,
    "foco": [
     0.5,
-    0.4
+    0.12
    ],
    "alt": {
     "pt": "Torre de pedra com cruz e telhado vermelho, na igreja de São Gabriel, em Stepantsminda",
@@ -3700,7 +3700,7 @@
    "n": 25,
    "foco": [
     0.5,
-    0.23
+    0.12
    ],
    "alt": {
     "pt": "Homem de Urfa, estátua antiga de pedra com olhos escuros, no museu de Şanlıurfa",
@@ -3843,7 +3843,7 @@
    "h": 2676,
    "n": 6,
    "foco": [
-    0.5,
+    0.8,
     0.5
    ],
    "alt": {
