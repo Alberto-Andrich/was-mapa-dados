@@ -218,3 +218,6 @@ A reportagem Muralhas (`/mundo-was/castles`) é a origem destas fichas e pode te
 | 1838–1854 · Patrimônio Mundial (Sintra) | 1838–1854 · Patrimoine mondial (Sintra) |
 | Segundo ponto mais alto da serra de Sintra. | Deuxième point le plus haut de la serra de Sintra. |
 | No segundo ponto mais alto da serra de Sintra havia um mosteiro que o terremoto de 1755 deixou em ruínas. Em 1838, D. Fernando II o comprou e fez ali um palácio colorido, de torres amarelas e vermelhas, uma das obras-primas do Romantismo europeu. | Au deuxième point le plus haut de la serra de Sintra se trouvait un monastère que le tremblement de terre de 1755 laissa en ruine. En 1838, le roi Ferdinand II l’acheta et y fit construire un palais coloré, aux tours jaunes et rouges, l’un des chefs-d’œuvre du romantisme européen. |
+
+## 26/12, 16h18: no espelho, falta ver na tela
+Rodapé da página do Mapa da aventura (`6b072e4ec1da4130bfc80325`): mapa-aventura v104 → v107; globo-tempo 1.8.5 → 1.8.6. O oficial espera a olhada do Alberto (o navegador da nuvem não tem WebGL). Desfazer: v104 e 1.8.5.
