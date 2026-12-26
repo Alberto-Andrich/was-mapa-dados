@@ -514,3 +514,5 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 22h02: /videos/7k, /waslives/observando-baleias-parte-1 e /galerias-de-videos/mundo-por-terra-videos NÃO existem no portal: o porteiro novo do pacote de SEO está liberado para 26/12.
 - Em preparo: ferramentas/consertos-2026-12-26/ (Larkya La, foto de Petra, link de Perito Moreno, "ver todas as galerias", créditos em espanhol).
 - Notado: "Upside Down" cita a foto "Caiaque vs Lava", que está retida. Se a história não voltar até a abertura, a frase fica sem par (não é erro).
+- 25/12, noite: ferramentas/consertos-2026-12-26/ PRONTO, não aplicado (LEIA.md = passo a passo). Em segunda leitura. Aplicar em 26/12 junto com o SEO, numa publicação só.
+- PERGUNTA (depois da abertura): 15 guias com risco de foto principal cortada no computador, listados no LEIA. Sugestão: ver um por um e ajustar.
