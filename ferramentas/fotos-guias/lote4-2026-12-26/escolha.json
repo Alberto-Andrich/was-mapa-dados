@@ -1,0 +1,2924 @@
+{
+ "garden-route-otter-trail": [
+  {
+   "n": 16,
+   "foco": [
+    0.31,
+    0.5
+   ],
+   "alt": {
+    "pt": "Penhascos, praia e mar azul na Reserva Natural Robberg, perto de Plettenberg Bay",
+    "en": "Cliffs, beach and blue sea at Robberg Nature Reserve, near Plettenberg Bay",
+    "es": "Acantilados, playa y mar azul en la Reserva Natural Robberg, cerca de Plettenberg Bay",
+    "fr": "Falaises, plage et mer bleue dans la réserve naturelle de Robberg, près de Plettenberg Bay"
+   },
+   "motivo": "Robberg: penhasco e praia"
+  },
+  {
+   "n": 21,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Foz do rio Bloukrans na maré alta, com ondas entre encostas de mata, na Otter Trail",
+    "en": "Mouth of the Bloukrans River at high tide, with waves between forested slopes, on the Otter Trail",
+    "es": "Desembocadura del río Bloukrans con marea alta, con olas entre laderas de bosque, en la Otter Trail",
+    "fr": "Embouchure de la rivière Bloukrans à marée haute, avec des vagues entre des versants boisés, sur l'Otter Trail"
+   },
+   "motivo": "foz do Bloukrans, travessia da Otter Trail"
+  },
+  {
+   "n": 26,
+   "foco": [
+    0.5,
+    0.59
+   ],
+   "alt": {
+    "pt": "Caminhantes ao longe subindo os degraus de uma encosta verde na Otter Trail",
+    "en": "Hikers in the distance climbing the steps of a green slope on the Otter Trail",
+    "es": "Senderistas a lo lejos subiendo los escalones de una ladera verde en la Otter Trail",
+    "fr": "Randonneurs au loin montant les marches d'un versant verdoyant sur l'Otter Trail"
+   },
+   "motivo": "caminhantes de longe na trilha"
+  },
+  {
+   "n": 6,
+   "foco": [
+    0.15,
+    0.5
+   ],
+   "alt": {
+    "pt": "Os Knysna Heads, dois morros rochosos dos lados da entrada do mar, em Knysna",
+    "en": "The Knysna Heads, two rocky headlands on either side of the sea entrance, in Knysna",
+    "es": "Los Knysna Heads, dos promontorios rocosos a ambos lados de la entrada del mar, en Knysna",
+    "fr": "Les Knysna Heads, deux promontoires rocheux de part et d'autre de l'entrée de la mer, à Knysna"
+   },
+   "motivo": "Knysna Heads"
+  },
+  {
+   "n": 5,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Rocha em camadas com manchas alaranjadas, cercada de espuma do mar, em Tsitsikamma",
+    "en": "Layered rock with orange patches, surrounded by sea foam, in Tsitsikamma",
+    "es": "Roca en capas con manchas anaranjadas, rodeada de espuma del mar, en Tsitsikamma",
+    "fr": "Rocher en strates taché d'orange, entouré d'écume, à Tsitsikamma"
+   },
+   "motivo": "rocha com líquen, detalhe"
+  },
+  {
+   "n": 1,
+   "foco": [
+    0.3,
+    0.5
+   ],
+   "alt": {
+    "pt": "Caiaques vermelhos empilhados sobre as rochas, diante do mar agitado, em Tsitsikamma",
+    "en": "Red kayaks stacked on the rocks in front of a rough sea in Tsitsikamma",
+    "es": "Kayaks rojos apilados sobre las rocas, frente al mar agitado, en Tsitsikamma",
+    "fr": "Kayaks rouges empilés sur les rochers, face à une mer agitée, à Tsitsikamma"
+   },
+   "motivo": "caiaques, com selo"
+  }
+ ],
+ "cotopaxi-volcano": [
+  {
+   "n": 6,
+   "foco": [
+    0.2,
+    0.5
+   ],
+   "alt": {
+    "pt": "Laguna Limpiopungo, com o vulcão Rumiñahui ao fundo, no Parque Nacional Cotopaxi",
+    "en": "Limpiopungo Lagoon with the Rumiñahui volcano behind, in Cotopaxi National Park",
+    "es": "Laguna Limpiopungo, con el volcán Rumiñahui al fondo, en el Parque Nacional Cotopaxi",
+    "fr": "Lagune de Limpiopungo, avec le volcan Rumiñahui au fond, dans le parc national Cotopaxi"
+   },
+   "motivo": "Rumiñahui e a laguna"
+  },
+  {
+   "n": 29,
+   "foco": [
+    0.5,
+    0.32
+   ],
+   "alt": {
+    "pt": "Cume nevado do Cotopaxi, com rocha escura e avermelhada logo abaixo da geleira",
+    "en": "Snowy summit of Cotopaxi, with dark and reddish rock just below the glacier",
+    "es": "Cumbre nevada del Cotopaxi, con roca oscura y rojiza justo debajo del glaciar",
+    "fr": "Sommet enneigé du Cotopaxi, avec de la roche sombre et rougeâtre juste sous le glacier"
+   },
+   "motivo": "o cume de perto"
+  },
+  {
+   "n": 31,
+   "foco": [
+    0.5,
+    0.14
+   ],
+   "alt": {
+    "pt": "Flores alaranjadas da chuquiraga, arbusto do páramo, no Cotopaxi",
+    "en": "Orange flowers of the chuquiraga, a shrub of the páramo highlands, at Cotopaxi",
+    "es": "Flores anaranjadas de la chuquiraga, arbusto del páramo, en el Cotopaxi",
+    "fr": "Fleurs orangées de la chuquiraga, arbuste du páramo, au Cotopaxi"
+   },
+   "motivo": "flor do páramo"
+  },
+  {
+   "n": 17,
+   "foco": [
+    0.43,
+    0.5
+   ],
+   "alt": {
+    "pt": "Refúgio José Rivas, abrigo de montanha cercado de neve, na encosta do Cotopaxi",
+    "en": "José Rivas Refuge, a mountain hut surrounded by snow, on the slope of Cotopaxi",
+    "es": "Refugio José Rivas, albergue de montaña rodeado de nieve, en la ladera del Cotopaxi",
+    "fr": "Refuge José Rivas, abri de montagne entouré de neige, sur le flanc du Cotopaxi"
+   },
+   "motivo": "refúgio de montanha"
+  },
+  {
+   "n": 20,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "alt": {
+    "pt": "Cotopaxi soltando cinza e vapor em agosto de 2015, visto de Quito",
+    "en": "Cotopaxi releasing ash and steam in August 2015, seen from Quito",
+    "es": "El Cotopaxi emitiendo ceniza y vapor en agosto de 2015, visto desde Quito",
+    "fr": "Le Cotopaxi rejetant cendres et vapeur en août 2015, vu de Quito"
+   },
+   "motivo": "erupção de 2015 vista de Quito; mostra que o vulcão é ativo"
+  }
+ ],
+ "carretera-austral": [
+  {
+   "n": 33,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "alt": {
+    "pt": "Ventisquero Colgante, geleira azul com cachoeiras, no Parque Nacional Queulat",
+    "en": "Ventisquero Colgante, a blue hanging glacier with waterfalls, in Queulat National Park",
+    "es": "Ventisquero Colgante, glaciar azul con cascadas, en el Parque Nacional Queulat",
+    "fr": "Ventisquero Colgante, glacier bleu avec des cascades, dans le parc national Queulat"
+   },
+   "motivo": "ventisquero de Queulat"
+  },
+  {
+   "n": 27,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "alt": {
+    "pt": "Capilla de Mármol, rochedo de mármore na água azul do lago General Carrera",
+    "en": "Capilla de Mármol, a marble rock in the blue water of General Carrera Lake",
+    "es": "Capilla de Mármol, peñasco de mármol en el agua azul del lago General Carrera",
+    "fr": "Capilla de Mármol, rocher de marbre dans les eaux bleues du lac General Carrera"
+   },
+   "motivo": "Capilla de Mármol"
+  },
+  {
+   "n": 10,
+   "foco": [
+    0.19,
+    0.5
+   ],
+   "alt": {
+    "pt": "Montanhas coloridas acima da mata e da estrada, na Reserva Nacional Cerro Castillo",
+    "en": "Colourful mountains above the forest and the road, in Cerro Castillo National Reserve",
+    "es": "Montañas de colores sobre el bosque y la carretera, en la Reserva Nacional Cerro Castillo",
+    "fr": "Montagnes colorées au-dessus de la forêt et de la route, dans la réserve nationale Cerro Castillo"
+   },
+   "motivo": "a estrada e a serra"
+  },
+  {
+   "n": 25,
+   "foco": [
+    0.5,
+    0.59
+   ],
+   "alt": {
+    "pt": "Trilha Bosque Encantado entre troncos e musgo, no Parque Nacional Queulat",
+    "en": "Bosque Encantado trail among mossy trunks, in Queulat National Park",
+    "es": "Sendero Bosque Encantado entre troncos y musgo, en el Parque Nacional Queulat",
+    "fr": "Sentier Bosque Encantado entre les troncs moussus, dans le parc national Queulat"
+   },
+   "motivo": "trilha na mata úmida"
+  },
+  {
+   "n": 15,
+   "foco": [
+    0.76,
+    0.5
+   ],
+   "alt": {
+    "pt": "Teto de mármore ondulado e azulado sobre a água, nas cavernas do lago General Carrera",
+    "en": "Wavy bluish marble ceiling above the water, in the caves of General Carrera Lake",
+    "es": "Techo de mármol ondulado y azulado sobre el agua, en las cuevas del lago General Carrera",
+    "fr": "Plafond de marbre ondulé et bleuté au-dessus de l'eau, dans les grottes du lac General Carrera"
+   },
+   "motivo": "mármore por dentro"
+  }
+ ],
+ "manaus-meeting-of-waters": [
+  {
+   "n": 6,
+   "foco": [
+    0.84,
+    0.23
+   ],
+   "alt": {
+    "pt": "Teatro Amazonas iluminado à noite, com a cúpula colorida, em Manaus",
+    "en": "Amazon Theatre lit up at night, with its colourful dome, in Manaus",
+    "es": "Teatro Amazonas iluminado de noche, con su cúpula de colores, en Manaos",
+    "fr": "Théâtre Amazonas illuminé la nuit, avec sa coupole colorée, à Manaus"
+   },
+   "motivo": "teatro à noite, com selo"
+  },
+  {
+   "n": 21,
+   "foco": [
+    0.5,
+    0.23
+   ],
+   "alt": {
+    "pt": "Sauim-de-coleira, macaquinho de cara preta e peito branco, no Parque do Mindu, em Manaus",
+    "en": "Pied tamarin, a small monkey with a black face and white chest, in Mindu Park, Manaus",
+    "es": "Tití bicolor, monito de cara negra y pecho blanco, en el Parque do Mindu, en Manaos",
+    "fr": "Tamarin bicolore, petit singe à face noire et poitrine blanche, au parc du Mindu, à Manaus"
+   },
+   "motivo": "sauim-de-coleira, bicho da cidade"
+  },
+  {
+   "n": 8,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Preguiça-de-três-dedos pendurada num galho, na área protegida Tarumã-Ponta Negra, em Manaus",
+    "en": "Three-toed sloth hanging from a branch in the Tarumã-Ponta Negra protected area, Manaus",
+    "es": "Perezoso de tres dedos colgado de una rama, en el área protegida Tarumã-Ponta Negra, en Manaos",
+    "fr": "Paresseux à trois doigts suspendu à une branche, dans l'aire protégée Tarumã-Ponta Negra, à Manaus"
+   },
+   "motivo": "preguiça em área protegida de Manaus"
+  },
+  {
+   "n": 10,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "alt": {
+    "pt": "Praia da Ponta Negra vista do alto, entre os prédios de Manaus e as águas escuras do rio Negro",
+    "en": "Ponta Negra beach from above, between the buildings of Manaus and the dark waters of the Negro River",
+    "es": "Playa de Ponta Negra vista desde lo alto, entre los edificios de Manaos y las aguas oscuras del río Negro",
+    "fr": "Plage de Ponta Negra vue de haut, entre les immeubles de Manaus et les eaux sombres du rio Negro"
+   },
+   "motivo": "praia do rio Negro, do alto"
+  },
+  {
+   "n": 16,
+   "foco": [
+    0.4,
+    0.5
+   ],
+   "alt": {
+    "pt": "Placa de madeira com as direções das trilhas na mata do Museu da Amazônia (MUSA), em Manaus",
+    "en": "Wooden sign showing trail directions in the forest of the Museum of the Amazon (MUSA), Manaus",
+    "es": "Cartel de madera con las direcciones de los senderos en el bosque del Museo de la Amazonia (MUSA), en Manaos",
+    "fr": "Panneau en bois indiquant les sentiers dans la forêt du musée de l'Amazonie (MUSA), à Manaus"
+   },
+   "motivo": "trilha do museu na floresta"
+  },
+  {
+   "n": 35,
+   "foco": [
+    0.5,
+    0.02
+   ],
+   "alt": {
+    "pt": "Lustre, teto pintado e camarotes dentro do Teatro Amazonas, em Manaus",
+    "en": "Chandelier, painted ceiling and boxes inside the Amazon Theatre in Manaus",
+    "es": "Lámpara, techo pintado y palcos dentro del Teatro Amazonas, en Manaos",
+    "fr": "Lustre, plafond peint et loges à l'intérieur du théâtre Amazonas, à Manaus"
+   },
+   "motivo": "interior do teatro"
+  }
+ ],
+ "alter-do-chao": [
+  {
+   "n": 19,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "alt": {
+    "pt": "Ponta de areia da Ilha do Amor entre as águas claras do rio Tapajós, em Alter do Chão",
+    "en": "Sandbank of Ilha do Amor among the clear waters of the Tapajós River, in Alter do Chão",
+    "es": "Punta de arena de la Ilha do Amor entre las aguas claras del río Tapajós, en Alter do Chão",
+    "fr": "Pointe de sable de l'Ilha do Amor au milieu des eaux claires du Tapajós, à Alter do Chão"
+   },
+   "motivo": "ponta de areia da Ilha do Amor"
+  },
+  {
+   "n": 20,
+   "foco": [
+    0.16,
+    1
+   ],
+   "alt": {
+    "pt": "Canoas de madeira amarradas na margem do rio, em Alter do Chão, no Pará",
+    "en": "Wooden canoes tied up on the riverbank in Alter do Chão, in the state of Pará",
+    "es": "Canoas de madera amarradas en la orilla del río, en Alter do Chão, en Pará",
+    "fr": "Pirogues en bois amarrées au bord de la rivière, à Alter do Chão, dans le Pará"
+   },
+   "motivo": "canoas na beira da vila"
+  },
+  {
+   "n": 33,
+   "foco": [
+    0.5,
+    0.42
+   ],
+   "alt": {
+    "pt": "Mata alagada refletida na água parada, na Floresta Nacional do Tapajós",
+    "en": "Flooded forest reflected in still water, in the Tapajós National Forest",
+    "es": "Bosque inundado reflejado en el agua quieta, en el Bosque Nacional de Tapajós",
+    "fr": "Forêt inondée reflétée dans l'eau calme, dans la forêt nationale du Tapajós"
+   },
+   "motivo": "mata alagada"
+  },
+  {
+   "n": 34,
+   "foco": [
+    0.5,
+    0.58
+   ],
+   "alt": {
+    "pt": "Raízes altas de uma árvore gigante na mata, na região de Alter do Chão",
+    "en": "Tall buttress roots of a giant tree in the forest, in the Alter do Chão area",
+    "es": "Altas raíces de un árbol gigante en el bosque, en la zona de Alter do Chão",
+    "fr": "Hautes racines d'un arbre géant dans la forêt, dans la région d'Alter do Chão"
+   },
+   "motivo": "sumaúma"
+  },
+  {
+   "n": 11,
+   "foco": [
+    0.67,
+    0.5
+   ],
+   "alt": {
+    "pt": "Duas árvores baixas dentro da água, ao lado da praia de areia, em Alter do Chão",
+    "en": "Two low trees standing in the water beside a sandy beach in Alter do Chão",
+    "es": "Dos árboles bajos dentro del agua, junto a la playa de arena, en Alter do Chão",
+    "fr": "Deux arbres bas dans l'eau, près de la plage de sable, à Alter do Chão"
+   },
+   "motivo": "árvores dentro da água"
+  }
+ ],
+ "anavilhanas": [
+  {
+   "n": 29,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Nuvens refletidas nas águas escuras do rio Negro, no Parque Nacional de Anavilhanas",
+    "en": "Clouds reflected in the dark waters of the Negro River, in Anavilhanas National Park",
+    "es": "Nubes reflejadas en las aguas oscuras del río Negro, en el Parque Nacional de Anavilhanas",
+    "fr": "Nuages reflétés dans les eaux sombres du rio Negro, dans le parc national d'Anavilhanas"
+   },
+   "motivo": "o rio espelhado"
+  },
+  {
+   "n": 22,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Ilhas compridas de Anavilhanas no rio Negro, vistas do avião, entre nuvens",
+    "en": "Long islands of Anavilhanas in the Negro River, seen from a plane through clouds",
+    "es": "Islas alargadas de Anavilhanas en el río Negro, vistas desde el avión, entre nubes",
+    "fr": "Longues îles d'Anavilhanas dans le rio Negro, vues d'avion entre les nuages"
+   },
+   "motivo": "ilhas do alto"
+  },
+  {
+   "n": 10,
+   "foco": [
+    0.44,
+    0.5
+   ],
+   "alt": {
+    "pt": "Três botos-cor-de-rosa nadando soltos nas águas escuras do rio Negro",
+    "en": "Three pink river dolphins swimming free in the dark waters of the Negro River",
+    "es": "Tres delfines rosados nadando libres en las aguas oscuras del río Negro",
+    "fr": "Trois dauphins roses nageant librement dans les eaux sombres du rio Negro"
+   },
+   "motivo": "botos nadando soltos, sem gente"
+  },
+  {
+   "n": 14,
+   "foco": [
+    0.16,
+    0.95
+   ],
+   "alt": {
+    "pt": "Flores cor-de-rosa caídas na água da mata alagada, em Anavilhanas",
+    "en": "Fallen pink flowers on the water of the flooded forest in Anavilhanas",
+    "es": "Flores rosadas caídas en el agua del bosque inundado, en Anavilhanas",
+    "fr": "Fleurs roses tombées sur l'eau de la forêt inondée, à Anavilhanas"
+   },
+   "motivo": "mata alagada com flores"
+  },
+  {
+   "n": 25,
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "alt": {
+    "pt": "Orquídea lilás em flor na mata de Anavilhanas",
+    "en": "Lilac orchid in bloom in the forest of Anavilhanas",
+    "es": "Orquídea lila en flor en el bosque de Anavilhanas",
+    "fr": "Orchidée lilas en fleur dans la forêt d'Anavilhanas"
+   },
+   "motivo": "orquídea"
+  },
+  {
+   "n": 7,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Mata vista de dentro da Gruta do Madadá, em Novo Airão",
+    "en": "Forest seen from inside the Madadá Cave, in Novo Airão",
+    "es": "Bosque visto desde el interior de la gruta de Madadá, en Novo Airão",
+    "fr": "Forêt vue depuis l'intérieur de la grotte de Madadá, à Novo Airão"
+   },
+   "motivo": "gruta perto de Novo Airão"
+  }
+ ],
+ "sao-luis-maranhao": [
+  {
+   "n": 5,
+   "foco": [
+    0.3,
+    0.35
+   ],
+   "alt": {
+    "pt": "Boi bordado do bumba meu boi diante de bandeirinhas coloridas, em São Luís",
+    "en": "Embroidered ox of the bumba meu boi festival in front of colourful bunting, in São Luís",
+    "es": "Buey bordado del bumba meu boi delante de banderines de colores, en São Luís",
+    "fr": "Bœuf brodé du bumba meu boi devant des fanions colorés, à São Luís"
+   },
+   "motivo": "bumba meu boi, sem rosto"
+  },
+  {
+   "n": 1,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Azulejos azuis e brancos numa fachada do centro histórico de São Luís",
+    "en": "Blue and white tiles on a façade in the historic centre of São Luís",
+    "es": "Azulejos azules y blancos en una fachada del centro histórico de São Luís",
+    "fr": "Carreaux bleus et blancs sur une façade du centre historique de São Luís"
+   },
+   "motivo": "azulejos, com selo"
+  },
+  {
+   "n": 12,
+   "foco": [
+    0.42,
+    0.5
+   ],
+   "alt": {
+    "pt": "Palácio dos Leões, branco, atrás da muralha, visto da água sob nuvens escuras, em São Luís",
+    "en": "The white Palácio dos Leões behind its wall, seen from the water under dark clouds, in São Luís",
+    "es": "El Palácio dos Leões, blanco, tras la muralla, visto desde el agua bajo nubes oscuras, en São Luís",
+    "fr": "Le Palácio dos Leões, blanc, derrière sa muraille, vu de l'eau sous des nuages sombres, à São Luís"
+   },
+   "motivo": "palácio visto da água"
+  },
+  {
+   "n": 20,
+   "foco": [
+    0.5,
+    0.14
+   ],
+   "alt": {
+    "pt": "Escultura de leão com escudo diante do Palácio dos Leões, em São Luís",
+    "en": "Sculpture of a lion with a shield in front of the Palácio dos Leões in São Luís",
+    "es": "Escultura de un león con escudo frente al Palácio dos Leões, en São Luís",
+    "fr": "Sculpture de lion avec un bouclier devant le Palácio dos Leões, à São Luís"
+   },
+   "motivo": "escultura do palácio"
+  },
+  {
+   "n": 22,
+   "foco": [
+    0.5,
+    0.34
+   ],
+   "alt": {
+    "pt": "Rua de pedras em Alcântara, com casas antigas e uma pessoa de guarda-chuva ao longe",
+    "en": "Cobbled street in Alcântara, with old houses and a person with an umbrella in the distance",
+    "es": "Calle empedrada en Alcântara, con casas antiguas y una persona con paraguas a lo lejos",
+    "fr": "Rue pavée à Alcântara, avec de vieilles maisons et une personne au parapluie au loin"
+   },
+   "motivo": "Alcântara, passeio de barco; pessoa de costas"
+  }
+ ],
+ "jesuit-missions-of-the-guarani": [
+  {
+   "n": 2,
+   "foco": [
+    0.28,
+    0.5
+   ],
+   "alt": {
+    "pt": "Paredes de pedra vermelha da igreja de San Ignacio Miní, na Argentina",
+    "en": "Red stone walls of the San Ignacio Miní church in Argentina",
+    "es": "Muros de piedra roja de la iglesia de San Ignacio Miní, en Argentina",
+    "fr": "Murs de pierre rouge de l'église de San Ignacio Miní, en Argentine"
+   },
+   "motivo": "Argentina, com selo"
+  },
+  {
+   "n": 36,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Porta em arco da igreja de Jesús de Tavarangüé, no Paraguai",
+    "en": "Arched doorway of the church of Jesús de Tavarangüé in Paraguay",
+    "es": "Puerta en arco de la iglesia de Jesús de Tavarangüé, en Paraguay",
+    "fr": "Porte en arc de l'église de Jesús de Tavarangüé, au Paraguay"
+   },
+   "motivo": "Paraguai, arco em trevo de Jesús"
+  },
+  {
+   "n": 14,
+   "foco": [
+    0.5,
+    0.28
+   ],
+   "alt": {
+    "pt": "Figura esculpida na pedra da igreja de San Ignacio Miní, na Argentina",
+    "en": "Figure carved into the stone of the San Ignacio Miní church in Argentina",
+    "es": "Figura esculpida en la piedra de la iglesia de San Ignacio Miní, en Argentina",
+    "fr": "Figure sculptée dans la pierre de l'église de San Ignacio Miní, en Argentine"
+   },
+   "motivo": "escultura guarani"
+  },
+  {
+   "n": 1,
+   "foco": [
+    0.56,
+    0.5
+   ],
+   "alt": {
+    "pt": "Sino antigo no sítio arqueológico de São Miguel Arcanjo, em São Miguel das Missões",
+    "en": "Old bell at the São Miguel Arcanjo archaeological site in São Miguel das Missões",
+    "es": "Campana antigua en el sitio arqueológico de São Miguel Arcanjo, en São Miguel das Missões",
+    "fr": "Cloche ancienne sur le site archéologique de São Miguel Arcanjo, à São Miguel das Missões"
+   },
+   "motivo": "sino, com selo"
+  },
+  {
+   "n": 27,
+   "foco": [
+    0.5,
+    0.41
+   ],
+   "alt": {
+    "pt": "Muro da igreja de Jesús de Tavarangüé visto por uma abertura de pedra, no Paraguai",
+    "en": "Wall of the church of Jesús de Tavarangüé seen through a stone opening, in Paraguay",
+    "es": "Muro de la iglesia de Jesús de Tavarangüé visto por una abertura de piedra, en Paraguay",
+    "fr": "Mur de l'église de Jesús de Tavarangüé vu par une ouverture de pierre, au Paraguay"
+   },
+   "motivo": "pátio visto pela porta"
+  }
+ ],
+ "petar-caves": [
+  {
+   "n": 4,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "alt": {
+    "pt": "Luz entrando por uma abertura na Caverna Temimina, com plantas no chão, no PETAR",
+    "en": "Light coming through an opening in the Temimina Cave, with plants on the floor, in PETAR park",
+    "es": "Luz que entra por una abertura en la cueva Temimina, con plantas en el suelo, en el parque PETAR",
+    "fr": "Lumière entrant par une ouverture dans la grotte de Temimina, avec des plantes au sol, au parc PETAR"
+   },
+   "motivo": "caverna com luz natural"
+  },
+  {
+   "n": 34,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Cachoeira caindo num poço entre paredões de pedra e mata, no PETAR",
+    "en": "Waterfall dropping into a pool between rock walls and forest, in PETAR park",
+    "es": "Cascada que cae en una poza entre paredes de roca y bosque, en el parque PETAR",
+    "fr": "Cascade tombant dans un bassin entre des parois rocheuses et la forêt, au parc PETAR"
+   },
+   "motivo": "cachoeira"
+  },
+  {
+   "n": 15,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Visitante de capacete ao lado do Chuveirão, fio de água que cai do teto da Caverna Temimina",
+    "en": "Visitor in a helmet beside the Chuveirão, a stream of water falling from the ceiling of the Temimina Cave",
+    "es": "Visitante con casco junto al Chuveirão, hilo de agua que cae del techo de la cueva Temimina",
+    "fr": "Visiteur casqué près du Chuveirão, filet d'eau qui tombe du plafond de la grotte de Temimina"
+   },
+   "motivo": "visitante pequeno, de capacete, com selo"
+  },
+  {
+   "n": 19,
+   "foco": [
+    0.5,
+    0.83
+   ],
+   "alt": {
+    "pt": "Igreja Matriz de Sant'Ana, branca e azul, sob céu lilás ao entardecer, em Iporanga",
+    "en": "Sant'Ana parish church, white and blue, under a lilac evening sky, in Iporanga",
+    "es": "Iglesia Matriz de Sant'Ana, blanca y azul, bajo un cielo lila al atardecer, en Iporanga",
+    "fr": "Église Sant'Ana, blanche et bleue, sous un ciel lilas au crépuscule, à Iporanga"
+   },
+   "motivo": "cultura: Iporanga"
+  },
+  {
+   "n": 1,
+   "foco": [
+    0.84,
+    0.5
+   ],
+   "alt": {
+    "pt": "Dois beija-flores em voo, na área protegida Quilombos do Médio Ribeira, vizinha do PETAR",
+    "en": "Two hummingbirds in flight in the Quilombos do Médio Ribeira protected area, near PETAR park",
+    "es": "Dos colibríes en vuelo, en el área protegida Quilombos do Médio Ribeira, cerca del parque PETAR",
+    "fr": "Deux colibris en vol, dans l'aire protégée Quilombos do Médio Ribeira, près du parc PETAR"
+   },
+   "motivo": "bicho da região, com selo; área protegida vizinha"
+  },
+  {
+   "n": 3,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Riacho raso sobre pedras dentro da Caverna Água Suja, no PETAR",
+    "en": "Shallow stream over stones inside the Água Suja Cave, in PETAR park",
+    "es": "Arroyo poco profundo sobre piedras dentro de la cueva Água Suja, en el parque PETAR",
+    "fr": "Ruisseau peu profond sur des pierres dans la grotte Água Suja, au parc PETAR"
+   },
+   "motivo": "rio dentro da caverna, com selo"
+  }
+ ],
+ "colonia-del-sacramento": [
+  {
+   "n": 13,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Portón de Campo, porta de pedra na muralha, com ponte de madeira, em Colonia del Sacramento",
+    "en": "Portón de Campo, a stone gate in the city wall with a wooden bridge, in Colonia del Sacramento",
+    "es": "Portón de Campo, puerta de piedra en la muralla, con puente de madera, en Colonia del Sacramento",
+    "fr": "Portón de Campo, porte de pierre dans la muraille, avec un pont de bois, à Colonia del Sacramento"
+   },
+   "motivo": "porta da muralha"
+  },
+  {
+   "n": 24,
+   "foco": [
+    0.5,
+    0.19
+   ],
+   "alt": {
+    "pt": "Farol branco atrás das ruínas de pedra do Convento de São Francisco, em Colonia del Sacramento",
+    "en": "White lighthouse behind the stone ruins of the San Francisco Convent, in Colonia del Sacramento",
+    "es": "Faro blanco detrás de las ruinas de piedra del Convento de San Francisco, en Colonia del Sacramento",
+    "fr": "Phare blanc derrière les ruines de pierre du couvent San Francisco, à Colonia del Sacramento"
+   },
+   "motivo": "farol e ruínas"
+  },
+  {
+   "n": 10,
+   "foco": [
+    0.16,
+    0.5
+   ],
+   "alt": {
+    "pt": "Casas antigas de parede rosada na Calle de los Suspiros, rua de pedras em Colonia del Sacramento",
+    "en": "Old pink-walled houses on Calle de los Suspiros, a cobbled street in Colonia del Sacramento",
+    "es": "Casas antiguas de paredes rosadas en la Calle de los Suspiros, calle empedrada de Colonia del Sacramento",
+    "fr": "Vieilles maisons aux murs roses dans la Calle de los Suspiros, rue pavée de Colonia del Sacramento"
+   },
+   "motivo": "rua histórica"
+  },
+  {
+   "n": 14,
+   "foco": [
+    0.5,
+    0.32
+   ],
+   "alt": {
+    "pt": "Lampião e placa de azulejo da Calle de los Suspiros, em Colonia del Sacramento",
+    "en": "Lantern and tiled street sign on Calle de los Suspiros, in Colonia del Sacramento",
+    "es": "Farol y placa de azulejo de la Calle de los Suspiros, en Colonia del Sacramento",
+    "fr": "Lanterne et plaque en carreaux de la Calle de los Suspiros, à Colonia del Sacramento"
+   },
+   "motivo": "detalhe: lampião e placa"
+  },
+  {
+   "n": 2,
+   "foco": [
+    0.44,
+    0.5
+   ],
+   "alt": {
+    "pt": "Bando de caturritas verdes voando perto de Colonia del Sacramento",
+    "en": "Flock of green monk parakeets flying near Colonia del Sacramento",
+    "es": "Bandada de cotorras verdes volando cerca de Colonia del Sacramento",
+    "fr": "Vol de conures veuves vertes près de Colonia del Sacramento"
+   },
+   "motivo": "ave do lugar, com selo"
+  }
+ ],
+ "potosi-cerro-rico": [
+  {
+   "n": 15,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Cúpulas e telhado de telhas vermelhas do Convento de São Francisco, com Potosí ao fundo",
+    "en": "Domes and red-tiled roof of the San Francisco Convent, with Potosí behind",
+    "es": "Cúpulas y tejado de tejas rojas del Convento de San Francisco, con Potosí al fondo",
+    "fr": "Coupoles et toit de tuiles rouges du couvent San Francisco, avec Potosí au fond"
+   },
+   "motivo": "telhado do convento e a cidade"
+  },
+  {
+   "n": 24,
+   "foco": [
+    0.5,
+    0.26
+   ],
+   "alt": {
+    "pt": "Rua de Potosí com balcões de madeira e uma torre de igreja de pedra",
+    "en": "Street in Potosí with wooden balconies and a stone church tower",
+    "es": "Calle de Potosí con balcones de madera y una torre de iglesia de piedra",
+    "fr": "Rue de Potosí avec des balcons en bois et un clocher de pierre"
+   },
+   "motivo": "rua com balcões e torre"
+  },
+  {
+   "n": 33,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Arcos entre paredes cor-de-rosa e de pedra na Casa Nacional da Moeda, em Potosí",
+    "en": "Arches between pink and stone walls at the National Mint of Bolivia, in Potosí",
+    "es": "Arcos entre paredes rosadas y de piedra en la Casa Nacional de Moneda, en Potosí",
+    "fr": "Arcs entre des murs roses et de pierre à la Casa Nacional de Moneda, l'ancien hôtel de la Monnaie de Potosí"
+   },
+   "motivo": "Casa da Moeda"
+  },
+  {
+   "n": 19,
+   "foco": [
+    0.5,
+    0.56
+   ],
+   "alt": {
+    "pt": "Mascarão sorridente sobre um arco do pátio da Casa Nacional da Moeda, em Potosí",
+    "en": "Smiling mask above an arch in the courtyard of the National Mint, in Potosí",
+    "es": "Mascarón sonriente sobre un arco del patio de la Casa Nacional de Moneda, en Potosí",
+    "fr": "Grand masque souriant au-dessus d'un arc, dans la cour de la Casa Nacional de Moneda, à Potosí"
+   },
+   "motivo": "mascarão, símbolo da casa"
+  },
+  {
+   "n": 26,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "alt": {
+    "pt": "Porta vermelha entre colunas de pedra esculpida, na igreja de São Francisco, em Potosí",
+    "en": "Red door between carved stone columns at the San Francisco church in Potosí",
+    "es": "Puerta roja entre columnas de piedra tallada, en la iglesia de San Francisco, en Potosí",
+    "fr": "Porte rouge entre des colonnes de pierre sculptée, à l'église San Francisco de Potosí"
+   },
+   "motivo": "portal esculpido"
+  }
+ ],
+ "kuelap-chachapoyas": [
+  {
+   "n": 32,
+   "foco": [
+    0.5,
+    0.23
+   ],
+   "alt": {
+    "pt": "Casa redonda com telhado de palha em cone entre ruínas de pedra, em Kuélap",
+    "en": "Round house with a conical thatched roof among stone ruins, in Kuélap",
+    "es": "Casa redonda con techo cónico de paja entre ruinas de piedra, en Kuélap",
+    "fr": "Maison ronde au toit de chaume conique parmi des ruines de pierre, à Kuélap"
+   },
+   "motivo": "casa redonda; foto de 2008"
+  },
+  {
+   "n": 7,
+   "foco": [
+    0.3,
+    0.5
+   ],
+   "alt": {
+    "pt": "Sarcófagos de Karajía, figuras brancas de barro num penhasco, na região de Chachapoyas",
+    "en": "Sarcophagi of Karajía, white clay figures on a cliff, in the Chachapoyas region",
+    "es": "Sarcófagos de Karajía, figuras blancas de barro en un acantilado, en la región de Chachapoyas",
+    "fr": "Sarcophages de Karajía, figures blanches en argile sur une falaise, dans la région de Chachapoyas"
+   },
+   "motivo": "sarcófagos de Karajía"
+  },
+  {
+   "n": 16,
+   "foco": [
+    0.5,
+    0.36
+   ],
+   "alt": {
+    "pt": "Cachoeira de Gocta, com duas quedas entre paredões e mata, na região de Chachapoyas",
+    "en": "Gocta waterfall, with two drops between cliffs and forest, in the Chachapoyas region",
+    "es": "Catarata de Gocta, con dos caídas entre paredes de roca y bosque, en la región de Chachapoyas",
+    "fr": "Cascade de Gocta, en deux chutes entre falaises et forêt, dans la région de Chachapoyas"
+   },
+   "motivo": "cachoeira de Gocta"
+  },
+  {
+   "n": 34,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "alt": {
+    "pt": "Muros de pedra com desenho em ziguezague e árvores atrás, em Kuélap",
+    "en": "Stone walls with a zigzag pattern and trees behind, in Kuélap",
+    "es": "Muros de piedra con dibujo en zigzag y árboles detrás, en Kuélap",
+    "fr": "Murs de pierre à motif en zigzag, avec des arbres derrière, à Kuélap"
+   },
+   "motivo": "frisos em losango; foto de 2024"
+  },
+  {
+   "n": 28,
+   "foco": [
+    0.5,
+    0.41
+   ],
+   "alt": {
+    "pt": "Passagem estreita entre muros altos de pedra, dentro de Kuélap",
+    "en": "Narrow passage between high stone walls, inside Kuélap",
+    "es": "Pasaje estrecho entre altos muros de piedra, dentro de Kuélap",
+    "fr": "Passage étroit entre de hauts murs de pierre, dans Kuélap"
+   },
+   "motivo": "corredor por dentro; foto de 2008"
+  }
+ ],
+ "choquequirao": [
+  {
+   "n": 34,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "alt": {
+    "pt": "Terraços de pedra com desenhos de lhamas feitos em pedra branca, em Choquequirao",
+    "en": "Stone terraces with llama figures made of white stone, in Choquequirao",
+    "es": "Terrazas de piedra con figuras de llamas hechas en piedra blanca, en Choquequirao",
+    "fr": "Terrasses de pierre ornées de lamas en pierre blanche, à Choquequirao"
+   },
+   "motivo": "terraços das lhamas"
+  },
+  {
+   "n": 1,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Paredes incas de pedra dos dois lados de um pátio de grama, em Choquequirao",
+    "en": "Inca stone walls on both sides of a grassy courtyard, in Choquequirao",
+    "es": "Muros incas de piedra a ambos lados de un patio de hierba, en Choquequirao",
+    "fr": "Murs incas en pierre de part et d'autre d'une cour herbeuse, à Choquequirao"
+   },
+   "motivo": "construções incas, com selo"
+  },
+  {
+   "n": 8,
+   "foco": [
+    0.39,
+    0.05
+   ],
+   "alt": {
+    "pt": "Montanhas e nuvens sobre o vale, vistas de Choquequirao",
+    "en": "Mountains and clouds over the valley, seen from Choquequirao",
+    "es": "Montañas y nubes sobre el valle, vistas desde Choquequirao",
+    "fr": "Montagnes et nuages au-dessus de la vallée, vus de Choquequirao"
+   },
+   "motivo": "vale do Apurímac visto do sítio"
+  },
+  {
+   "n": 35,
+   "foco": [
+    0.5,
+    0.7
+   ],
+   "alt": {
+    "pt": "Lhama desenhada com pedras brancas num muro de Choquequirao, vista de perto",
+    "en": "Close view of a llama figure made of white stones in a wall at Choquequirao",
+    "es": "Llama dibujada con piedras blancas en un muro de Choquequirao, vista de cerca",
+    "fr": "Lama dessiné avec des pierres blanches dans un mur de Choquequirao, vu de près"
+   },
+   "motivo": "detalhe de uma lhama"
+  },
+  {
+   "n": 26,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Terraços de cultivo no meio da mata, vistos da trilha perto de Choquequirao",
+    "en": "Farming terraces in the middle of the forest, seen from the trail near Choquequirao",
+    "es": "Terrazas de cultivo en medio del bosque, vistas desde el sendero cerca de Choquequirao",
+    "fr": "Terrasses de culture au milieu de la forêt, vues du sentier près de Choquequirao"
+   },
+   "motivo": "terraços na mata"
+  }
+ ],
+ "tiwanaku": [
+  {
+   "n": 13,
+   "foco": [
+    0.39,
+    0.05
+   ],
+   "alt": {
+    "pt": "Pilares de pedra no Templo Semissubterrâneo, com a entrada do Kalasasaya ao fundo, em Tiwanaku",
+    "en": "Stone pillars in the Semi-Subterranean Temple, with the entrance to Kalasasaya behind, in Tiwanaku",
+    "es": "Pilares de piedra en el Templete Semisubterráneo, con la entrada del Kalasasaya al fondo, en Tiwanaku",
+    "fr": "Piliers de pierre dans le temple semi-souterrain, avec l'entrée du Kalasasaya au fond, à Tiwanaku"
+   },
+   "motivo": "templete e porta do Kalasasaya"
+  },
+  {
+   "n": 25,
+   "foco": [
+    0.5,
+    0.14
+   ],
+   "alt": {
+    "pt": "Monólito Ponce, estátua de pedra em forma de pessoa, em Tiwanaku",
+    "en": "Ponce Monolith, a stone statue in human form, in Tiwanaku",
+    "es": "Monolito Ponce, estatua de piedra con forma humana, en Tiwanaku",
+    "fr": "Monolithe Ponce, statue de pierre à forme humaine, à Tiwanaku"
+   },
+   "motivo": "Monólito Ponce"
+  },
+  {
+   "n": 32,
+   "foco": [
+    0.5,
+    0.43
+   ],
+   "alt": {
+    "pt": "Cabeça de pedra que sai da parede de um templo de Tiwanaku",
+    "en": "Stone head projecting from a temple wall in Tiwanaku",
+    "es": "Cabeza de piedra que sobresale del muro de un templo de Tiwanaku",
+    "fr": "Tête de pierre qui dépasse du mur d'un temple de Tiwanaku"
+   },
+   "motivo": "cabeça de pedra"
+  },
+  {
+   "n": 12,
+   "foco": [
+    0.61,
+    0.5
+   ],
+   "alt": {
+    "pt": "Blocos de pedra cortados com precisão em Pumapunku, no sítio de Tiwanaku",
+    "en": "Precisely cut stone blocks at Pumapunku, on the Tiwanaku site",
+    "es": "Bloques de piedra cortados con precisión en Pumapunku, en el sitio de Tiwanaku",
+    "fr": "Blocs de pierre taillés avec précision à Pumapunku, sur le site de Tiwanaku"
+   },
+   "motivo": "Pumapunku"
+  },
+  {
+   "n": 5,
+   "foco": [
+    0.91,
+    0.5
+   ],
+   "alt": {
+    "pt": "Fila de blocos de pedra em forma de H, em Pumapunku, Tiwanaku",
+    "en": "Row of H-shaped stone blocks at Pumapunku, Tiwanaku",
+    "es": "Fila de bloques de piedra en forma de H, en Pumapunku, Tiwanaku",
+    "fr": "Rangée de blocs de pierre en forme de H, à Pumapunku, Tiwanaku"
+   },
+   "motivo": "blocos em H"
+  }
+ ],
+ "cueva-de-las-manos": [
+  {
+   "n": 20,
+   "foco": [
+    0.84,
+    0.5
+   ],
+   "alt": {
+    "pt": "Caminho com corrimão de madeira ao pé do paredão, sobre o cânion do rio Pinturas",
+    "en": "Path with a wooden handrail at the foot of the cliff, above the Pinturas River canyon",
+    "es": "Sendero con baranda de madera al pie del paredón, sobre el cañadón del río Pinturas",
+    "fr": "Sentier avec une rampe en bois au pied de la paroi, au-dessus du canyon du río Pinturas"
+   },
+   "motivo": "caminho com corrimão e o cânion"
+  },
+  {
+   "n": 19,
+   "foco": [
+    0.8,
+    0.5
+   ],
+   "alt": {
+    "pt": "Mãos pintadas em vermelho, preto e branco na rocha da Cueva de las Manos",
+    "en": "Hands painted in red, black and white on the rock at Cueva de las Manos",
+    "es": "Manos pintadas en rojo, negro y blanco sobre la roca de la Cueva de las Manos",
+    "fr": "Mains peintes en rouge, noir et blanc sur la roche de la Cueva de las Manos"
+   },
+   "motivo": "as mãos, outra parte da parede"
+  },
+  {
+   "n": 11,
+   "foco": [
+    0.73,
+    0.5
+   ],
+   "alt": {
+    "pt": "Cânion do rio Pinturas, com arbustos amarelos no fundo do vale, em Santa Cruz",
+    "en": "Pinturas River canyon, with yellow bushes on the valley floor, in Santa Cruz, Argentina",
+    "es": "Cañadón del río Pinturas, con arbustos amarillos en el fondo del valle, en Santa Cruz",
+    "fr": "Canyon du río Pinturas, avec des buissons jaunes au fond de la vallée, à Santa Cruz, en Argentine"
+   },
+   "motivo": "cânion do rio Pinturas"
+  },
+  {
+   "n": 33,
+   "foco": [
+    0.5,
+    0.59
+   ],
+   "alt": {
+    "pt": "Pessoa de costas numa trilha do cânion do rio Pinturas",
+    "en": "Person seen from behind on a trail in the Pinturas River canyon",
+    "es": "Persona de espaldas en un sendero del cañadón del río Pinturas",
+    "fr": "Personne vue de dos sur un sentier du canyon du río Pinturas"
+   },
+   "motivo": "caminhada, pessoa de costas"
+  },
+  {
+   "n": 30,
+   "foco": [
+    0.5,
+    0.32
+   ],
+   "alt": {
+    "pt": "Ponte pênsil estreita de metal sobre o rio Pinturas, entre árvores",
+    "en": "Narrow metal suspension bridge over the Pinturas River, among trees",
+    "es": "Puente colgante estrecho de metal sobre el río Pinturas, entre árboles",
+    "fr": "Étroit pont suspendu en métal sur le río Pinturas, entre les arbres"
+   },
+   "motivo": "ponte pênsil"
+  }
+ ],
+ "juan-fernandez-islands": [
+  {
+   "n": 6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Encosta verde, costa seca e mar azul na ilha Robinson Crusoé, no arquipélago Juan Fernández",
+    "en": "Green slope, dry coast and blue sea on Robinson Crusoe Island, in the Juan Fernández archipelago",
+    "es": "Ladera verde, costa seca y mar azul en la isla Robinson Crusoe, en el archipiélago Juan Fernández",
+    "fr": "Versant vert, côte aride et mer bleue sur l'île Robinson Crusoé, dans l'archipel Juan Fernández"
+   },
+   "motivo": "vista da ilha"
+  },
+  {
+   "n": 11,
+   "foco": [
+    0.57,
+    1
+   ],
+   "alt": {
+    "pt": "Lobo-marinho sobre as pedras da praia, no arquipélago Juan Fernández",
+    "en": "Fur seal on the rocks of a beach in the Juan Fernández archipelago",
+    "es": "Lobo marino sobre las piedras de la playa, en el archipiélago Juan Fernández",
+    "fr": "Otarie sur les rochers d'une plage, dans l'archipel Juan Fernández"
+   },
+   "motivo": "lobo-marinho"
+  },
+  {
+   "n": 9,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Barcos no cais e casas coloridas na encosta, na vila da ilha Robinson Crusoé",
+    "en": "Boats at the pier and colourful houses on the slope, in the village of Robinson Crusoe Island",
+    "es": "Botes en el muelle y casas de colores en la ladera, en el pueblo de la isla Robinson Crusoe",
+    "fr": "Bateaux au quai et maisons colorées sur la pente, au village de l'île Robinson Crusoé"
+   },
+   "motivo": "a vila e o cais"
+  },
+  {
+   "n": 34,
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "alt": {
+    "pt": "Flores amarelas pendentes de Dendroseris litoralis, planta nativa do arquipélago Juan Fernández",
+    "en": "Hanging yellow flowers of Dendroseris litoralis, a plant native to the Juan Fernández archipelago",
+    "es": "Flores amarillas colgantes de Dendroseris litoralis, planta nativa del archipiélago Juan Fernández",
+    "fr": "Fleurs jaunes pendantes de Dendroseris litoralis, plante indigène de l'archipel Juan Fernández"
+   },
+   "motivo": "planta só das ilhas"
+  },
+  {
+   "n": 29,
+   "foco": [
+    0.8,
+    0.5
+   ],
+   "alt": {
+    "pt": "Ave marinha voando sobre os picos do arquipélago Juan Fernández",
+    "en": "Seabird flying above the peaks of the Juan Fernández archipelago",
+    "es": "Ave marina volando sobre los picos del archipiélago Juan Fernández",
+    "fr": "Oiseau de mer volant au-dessus des sommets de l'archipel Juan Fernández"
+   },
+   "motivo": "ave e picos"
+  }
+ ],
+ "chimborazo": [
+  {
+   "n": 1,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "alt": {
+    "pt": "Vicunha na planície seca, com o vulcão Chimborazo nevado ao fundo",
+    "en": "Vicuña on the dry plain, with the snowy Chimborazo volcano behind",
+    "es": "Vicuña en la llanura seca, con el volcán Chimborazo nevado al fondo",
+    "fr": "Vigogne sur la plaine sèche, avec le volcan Chimborazo enneigé au fond"
+   },
+   "motivo": "vicunha e vulcão, com selo"
+  },
+  {
+   "n": 3,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Chimborazo com neve no alto, nuvens na encosta e campos verdes embaixo",
+    "en": "Chimborazo with snow on top, clouds on its slope and green fields below",
+    "es": "El Chimborazo con nieve en la cima, nubes en la ladera y campos verdes abajo",
+    "fr": "Le Chimborazo, neige au sommet, nuages sur le flanc et champs verts en contrebas"
+   },
+   "motivo": "lado verde, plantações"
+  },
+  {
+   "n": 14,
+   "foco": [
+    0.16,
+    0.05
+   ],
+   "alt": {
+    "pt": "Beija-flor de cabeça roxa e peito branco sobre flores de chuquiraga, nos Andes do Equador",
+    "en": "Hummingbird with a purple head and white chest on chuquiraga flowers, in the Andes of Ecuador",
+    "es": "Colibrí de cabeza morada y pecho blanco sobre flores de chuquiraga, en los Andes de Ecuador",
+    "fr": "Colibri à tête violette et poitrine blanche sur des fleurs de chuquiraga, dans les Andes de l'Équateur"
+   },
+   "motivo": "ave dos Andes; foto feita a uns 100 km, o alt diz Equador"
+  },
+  {
+   "n": 19,
+   "foco": [
+    0.39,
+    0
+   ],
+   "alt": {
+    "pt": "Monumento de pedra em forma de pirâmide diante da encosta nevada do Chimborazo",
+    "en": "Pyramid-shaped stone monument in front of the snowy slope of Chimborazo",
+    "es": "Monumento de piedra en forma de pirámide frente a la ladera nevada del Chimborazo",
+    "fr": "Monument de pierre en forme de pyramide devant le versant enneigé du Chimborazo"
+   },
+   "motivo": "monumento de pedra"
+  },
+  {
+   "n": 23,
+   "foco": [
+    0.7,
+    0.5
+   ],
+   "alt": {
+    "pt": "Terreno arenoso com tufos de plantas isolados pela erosão, no páramo do Chimborazo",
+    "en": "Sandy ground with clumps of plants left standing by erosion, in the Chimborazo highlands",
+    "es": "Terreno arenoso con matas aisladas por la erosión, en el páramo del Chimborazo",
+    "fr": "Terrain sableux avec des touffes de plantes isolées par l'érosion, sur les hautes terres du Chimborazo"
+   },
+   "motivo": "arenal do páramo"
+  }
+ ],
+ "monte-alban-oaxaca": [
+  {
+   "n": 23,
+   "foco": [
+    0.5,
+    0.21
+   ],
+   "alt": {
+    "pt": "Pedra gravada com uma figura humana, uma das chamadas Danzantes, em Monte Albán",
+    "en": "Stone carved with a human figure, one of the so-called Danzantes, in Monte Albán",
+    "es": "Piedra grabada con una figura humana, una de los llamados Danzantes, en Monte Albán",
+    "fr": "Pierre gravée d'une figure humaine, l'un des Danzantes, à Monte Albán"
+   },
+   "motivo": "danzante no lugar"
+  },
+  {
+   "n": 22,
+   "foco": [
+    0.5,
+    0.12
+   ],
+   "alt": {
+    "pt": "Igreja de Santo Domingo, com duas torres e um jardim de agaves, em Oaxaca",
+    "en": "Church of Santo Domingo, with two towers and an agave garden, in Oaxaca",
+    "es": "Iglesia de Santo Domingo, con dos torres y un jardín de agaves, en Oaxaca",
+    "fr": "Église de Santo Domingo, avec deux tours et un jardin d'agaves, à Oaxaca"
+   },
+   "motivo": "cidade de Oaxaca"
+  },
+  {
+   "n": 25,
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "alt": {
+    "pt": "Paredes com mosaicos de pedra em desenhos geométricos, no sítio de Mitla, em Oaxaca",
+    "en": "Walls with geometric stone mosaics at the Mitla site, in Oaxaca",
+    "es": "Muros con mosaicos de piedra de dibujos geométricos, en el sitio de Mitla, en Oaxaca",
+    "fr": "Murs ornés de mosaïques de pierre géométriques, sur le site de Mitla, à Oaxaca"
+   },
+   "motivo": "Mitla"
+  },
+  {
+   "n": 16,
+   "foco": [
+    0.5,
+    0.41
+   ],
+   "alt": {
+    "pt": "Formação de rocha clara parecida com uma cachoeira, em Hierve el Agua, Oaxaca",
+    "en": "Pale rock formation that looks like a waterfall, at Hierve el Agua, Oaxaca",
+    "es": "Formación de roca clara parecida a una cascada, en Hierve el Agua, Oaxaca",
+    "fr": "Formation de roche claire qui ressemble à une cascade, à Hierve el Agua, Oaxaca"
+   },
+   "motivo": "cachoeira de pedra"
+  },
+  {
+   "n": 34,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Altar dourado dentro da igreja de Santo Domingo, em Oaxaca",
+    "en": "Golden altar inside the church of Santo Domingo in Oaxaca",
+    "es": "Altar dorado dentro de la iglesia de Santo Domingo, en Oaxaca",
+    "fr": "Autel doré dans l'église de Santo Domingo, à Oaxaca"
+   },
+   "motivo": "interior dourado"
+  }
+ ],
+ "sac-actun": [
+  {
+   "n": 12,
+   "foco": [
+    0.4,
+    0.5
+   ],
+   "alt": {
+    "pt": "Água azul e transparente sob um teto de rocha, no cenote Dos Ojos, perto de Tulum",
+    "en": "Clear blue water under a rock ceiling in the Dos Ojos cenote, near Tulum",
+    "es": "Agua azul y transparente bajo un techo de roca, en el cenote Dos Ojos, cerca de Tulum",
+    "fr": "Eau bleue et transparente sous un plafond de roche, au cenote Dos Ojos, près de Tulum"
+   },
+   "motivo": "cenote Dos Ojos"
+  },
+  {
+   "n": 20,
+   "foco": [
+    0.5,
+    0.23
+   ],
+   "alt": {
+    "pt": "Coluna de rocha clara debaixo da água, dentro do cenote Dos Ojos",
+    "en": "Pale rock column underwater, inside the Dos Ojos cenote",
+    "es": "Columna de roca clara bajo el agua, dentro del cenote Dos Ojos",
+    "fr": "Colonne de roche claire sous l'eau, dans le cenote Dos Ojos"
+   },
+   "motivo": "formações debaixo da água"
+  },
+  {
+   "n": 1,
+   "foco": [
+    0.24,
+    0.5
+   ],
+   "alt": {
+    "pt": "Templo maia sobre as rochas, à beira do mar azul, em Tulum",
+    "en": "Maya temple on the rocks beside the blue sea in Tulum",
+    "es": "Templo maya sobre las rocas, a la orilla del mar azul, en Tulum",
+    "fr": "Temple maya sur les rochers, au bord de la mer bleue, à Tulum"
+   },
+   "motivo": "Tulum, com selo"
+  },
+  {
+   "n": 4,
+   "foco": [
+    0.48,
+    0.5
+   ],
+   "alt": {
+    "pt": "Cutia comendo no chão coberto de folhas, em Tulum",
+    "en": "Agouti eating on ground covered with leaves in Tulum",
+    "es": "Agutí comiendo en el suelo cubierto de hojas, en Tulum",
+    "fr": "Agouti mangeant sur un sol couvert de feuilles, à Tulum"
+   },
+   "motivo": "bicho da mata, com selo"
+  },
+  {
+   "n": 11,
+   "foco": [
+    0.2,
+    0.5
+   ],
+   "alt": {
+    "pt": "Passarela de madeira ao lado da água, sob o teto de rocha do cenote Dos Ojos",
+    "en": "Wooden walkway beside the water, under the rock ceiling of the Dos Ojos cenote",
+    "es": "Pasarela de madera junto al agua, bajo el techo de roca del cenote Dos Ojos",
+    "fr": "Passerelle en bois au bord de l'eau, sous le plafond de roche du cenote Dos Ojos"
+   },
+   "motivo": "passarela de entrada na água"
+  }
+ ],
+ "great-blue-hole": [
+  {
+   "n": 31,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Recife Lighthouse visto do espaço, mancha azul-clara no mar escuro, em Belize",
+    "en": "Lighthouse Reef seen from space, a light blue shape in the dark sea, in Belize",
+    "es": "Arrecife Lighthouse visto desde el espacio, mancha azul claro en el mar oscuro, en Belice",
+    "fr": "Récif Lighthouse vu de l'espace, tache bleu clair dans la mer sombre, au Belize"
+   },
+   "motivo": "foto de satélite da NASA: o recife inteiro"
+  },
+  {
+   "n": 30,
+   "foco": [
+    1,
+    1
+   ],
+   "alt": {
+    "pt": "Píer de madeira, mar azul e mastro com a bandeira de Belize, na ilha Half Moon Caye",
+    "en": "Wooden pier, blue sea and a flagpole with the flag of Belize on Half Moon Caye",
+    "es": "Muelle de madera, mar azul y mástil con la bandera de Belice, en la isla Half Moon Caye",
+    "fr": "Ponton en bois, mer bleue et mât avec le drapeau du Belize, sur l'île Half Moon Caye"
+   },
+   "motivo": "ilha do recife"
+  },
+  {
+   "n": 36,
+   "foco": [
+    1,
+    0.08
+   ],
+   "alt": {
+    "pt": "Atobá-de-pés-vermelhos pousado num galho, na ilha Half Moon Caye",
+    "en": "Red-footed booby perched on a branch on Half Moon Caye",
+    "es": "Piquero de patas rojas posado en una rama, en la isla Half Moon Caye",
+    "fr": "Fou à pieds rouges perché sur une branche, sur l'île Half Moon Caye"
+   },
+   "motivo": "atobá, ave da ilha"
+  },
+  {
+   "n": 1,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Ilha de Caye Caulker vista do alto, com canal de água azul-clara, em Belize",
+    "en": "Caye Caulker island from above, with a channel of light blue water, in Belize",
+    "es": "Isla de Caye Caulker vista desde lo alto, con un canal de agua azul claro, en Belice",
+    "fr": "Île de Caye Caulker vue du ciel, avec un chenal d'eau bleu clair, au Belize"
+   },
+   "motivo": "Caye Caulker do alto, com selo"
+  },
+  {
+   "n": 2,
+   "foco": [
+    0.7,
+    0.05
+   ],
+   "alt": {
+    "pt": "Pelicano-pardo sobre um poste de madeira, em Caye Caulker",
+    "en": "Brown pelican on a wooden post in Caye Caulker",
+    "es": "Pelícano pardo sobre un poste de madera, en Caye Caulker",
+    "fr": "Pélican brun sur un poteau en bois, à Caye Caulker"
+   },
+   "motivo": "pelicano, com selo"
+  }
+ ],
+ "arenal-monteverde": [
+  {
+   "n": 14,
+   "foco": [
+    0.4,
+    0.5
+   ],
+   "alt": {
+    "pt": "Quetzal verde e vermelho pousado num galho com musgo, em Monteverde",
+    "en": "Green and red resplendent quetzal perched on a mossy branch in Monteverde",
+    "es": "Quetzal verde y rojo posado en una rama con musgo, en Monteverde",
+    "fr": "Quetzal vert et rouge perché sur une branche moussue, à Monteverde"
+   },
+   "motivo": "quetzal"
+  },
+  {
+   "n": 22,
+   "foco": [
+    0.5,
+    0.59
+   ],
+   "alt": {
+    "pt": "Ponte pênsil de metal entre as árvores da mata, em Monteverde",
+    "en": "Metal suspension bridge among the trees of the forest in Monteverde",
+    "es": "Puente colgante de metal entre los árboles del bosque, en Monteverde",
+    "fr": "Pont suspendu en métal entre les arbres de la forêt, à Monteverde"
+   },
+   "motivo": "ponte pênsil, com selo"
+  },
+  {
+   "n": 36,
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "alt": {
+    "pt": "Cachoeira La Fortuna caindo entre a mata e as pedras do rio, perto do Arenal",
+    "en": "La Fortuna waterfall dropping between forest and river rocks, near Arenal",
+    "es": "Catarata La Fortuna cayendo entre el bosque y las piedras del río, cerca del Arenal",
+    "fr": "Cascade de La Fortuna tombant entre la forêt et les rochers de la rivière, près de l'Arenal"
+   },
+   "motivo": "cachoeira La Fortuna"
+  },
+  {
+   "n": 7,
+   "foco": [
+    0.63,
+    0.5
+   ],
+   "alt": {
+    "pt": "Rã venenosa vermelha de patas azuis sobre uma folha, na região do Arenal",
+    "en": "Red poison dart frog with blue legs on a leaf, in the Arenal area",
+    "es": "Rana venenosa roja de patas azules sobre una hoja, en la zona del Arenal",
+    "fr": "Grenouille venimeuse rouge aux pattes bleues sur une feuille, dans la région de l'Arenal"
+   },
+   "motivo": "rãzinha, com selo"
+  },
+  {
+   "n": 31,
+   "foco": [
+    0.5,
+    0.32
+   ],
+   "alt": {
+    "pt": "Copas da floresta nublada de Monteverde, com cipós e plantas nos galhos",
+    "en": "Canopy of the Monteverde cloud forest, with vines and plants on the branches",
+    "es": "Copas del bosque nuboso de Monteverde, con lianas y plantas en las ramas",
+    "fr": "Cimes de la forêt de nuages de Monteverde, avec des lianes et des plantes sur les branches"
+   },
+   "motivo": "floresta nublada"
+  }
+ ],
+ "tortuguero-national-park": [
+  {
+   "n": 8,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Filhote de tartaruga-verde andando sozinho na areia, perto de Tortuguero",
+    "en": "Baby green turtle crossing the sand on its own, near Tortuguero",
+    "es": "Cría de tortuga verde caminando sola por la arena, cerca de Tortuguero",
+    "fr": "Bébé tortue verte avançant seul sur le sable, près de Tortuguero"
+   },
+   "motivo": "filhote de tartaruga; sem gente, sem mão, luz do dia"
+  },
+  {
+   "n": 31,
+   "foco": [
+    0.5,
+    0.21
+   ],
+   "alt": {
+    "pt": "Garça-azul-grande sobre um tronco na água, no Parque Nacional Tortuguero",
+    "en": "Great blue heron on a log in the water, in Tortuguero National Park",
+    "es": "Garza azulada sobre un tronco en el agua, en el Parque Nacional Tortuguero",
+    "fr": "Grand héron sur un tronc dans l'eau, dans le parc national Tortuguero"
+   },
+   "motivo": "garça, com selo"
+  },
+  {
+   "n": 9,
+   "foco": [
+    0.1,
+    0.5
+   ],
+   "alt": {
+    "pt": "Martim-pescador verde e laranja num galho, no Parque Nacional Tortuguero",
+    "en": "Green and orange kingfisher on a branch, in Tortuguero National Park",
+    "es": "Martín pescador verde y naranja en una rama, en el Parque Nacional Tortuguero",
+    "fr": "Martin-pêcheur vert et orange sur une branche, dans le parc national Tortuguero"
+   },
+   "motivo": "martim-pescador"
+  },
+  {
+   "n": 36,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "alt": {
+    "pt": "Praia de areia escura e mar com ondas, vistos sob um coqueiro, em Tortuguero",
+    "en": "Dark sand beach and waves seen from under a coconut palm in Tortuguero",
+    "es": "Playa de arena oscura y mar con olas, vistos bajo un cocotero, en Tortuguero",
+    "fr": "Plage de sable sombre et vagues, vues sous un cocotier, à Tortuguero"
+   },
+   "motivo": "praia de areia escura"
+  },
+  {
+   "n": 12,
+   "foco": [
+    0.43,
+    0.95
+   ],
+   "alt": {
+    "pt": "Barco de carga passando diante da mata, num canal de Tortuguero",
+    "en": "Cargo boat passing in front of the forest on a canal in Tortuguero",
+    "es": "Barco de carga pasando frente al bosque, en un canal de Tortuguero",
+    "fr": "Bateau de marchandises passant devant la forêt, sur un canal de Tortuguero"
+   },
+   "motivo": "vida nos canais"
+  }
+ ],
+ "bonaire-marine-park": [
+  {
+   "n": 33,
+   "foco": [
+    0.15,
+    0.14
+   ],
+   "alt": {
+    "pt": "Flamingos na beira da água, na baía de Lac, em Bonaire",
+    "en": "Flamingos at the water's edge in Lac Bay, Bonaire",
+    "es": "Flamencos en la orilla del agua, en la bahía de Lac, en Bonaire",
+    "fr": "Flamants roses au bord de l'eau, dans la baie de Lac, à Bonaire"
+   },
+   "motivo": "flamingos"
+  },
+  {
+   "n": 8,
+   "foco": [
+    0.5,
+    0.69
+   ],
+   "alt": {
+    "pt": "Peixes prateados com listra amarela entre corais, em Klein Bonaire",
+    "en": "Silver fish with a yellow stripe among corals at Klein Bonaire",
+    "es": "Peces plateados con una franja amarilla entre corales, en Klein Bonaire",
+    "fr": "Poissons argentés à bande jaune parmi les coraux, à Klein Bonaire"
+   },
+   "motivo": "peixes no recife; arquivo menor, 1755 px"
+  },
+  {
+   "n": 16,
+   "foco": [
+    0.73,
+    0.5
+   ],
+   "alt": {
+    "pt": "Praia clara e recife raso de Klein Bonaire, vistos do alto",
+    "en": "Pale beach and shallow reef of Klein Bonaire, seen from above",
+    "es": "Playa clara y arrecife poco profundo de Klein Bonaire, vistos desde lo alto",
+    "fr": "Plage claire et récif peu profond de Klein Bonaire, vus du ciel"
+   },
+   "motivo": "ilha do alto"
+  },
+  {
+   "n": 5,
+   "foco": [
+    0.4,
+    0
+   ],
+   "alt": {
+    "pt": "Corrupião laranja e preto sobre um cacto, em Bonaire",
+    "en": "Orange and black troupial on a cactus in Bonaire",
+    "es": "Turpial naranja y negro sobre un cactus, en Bonaire",
+    "fr": "Troupiale orange et noir sur un cactus, à Bonaire"
+   },
+   "motivo": "ave da ilha, com selo"
+  },
+  {
+   "n": 26,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Esponja em forma de tubos sobre o fundo claro do mar, em Bonaire",
+    "en": "Tube-shaped sponge on the pale seabed in Bonaire",
+    "es": "Esponja en forma de tubos sobre el fondo claro del mar, en Bonaire",
+    "fr": "Éponge en forme de tubes sur le fond clair de la mer, à Bonaire"
+   },
+   "motivo": "esponja no recife"
+  }
+ ],
+ "drakensberg": [
+  {
+   "n": 36,
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "alt": {
+    "pt": "Cataratas Tugela descendo em vários degraus o paredão do Drakensberg",
+    "en": "Tugela Falls dropping in several steps down the cliff of the Drakensberg",
+    "es": "Cataratas Tugela bajando en varios escalones por el paredón del Drakensberg",
+    "fr": "Chutes de Tugela descendant en plusieurs paliers la paroi du Drakensberg"
+   },
+   "motivo": "cataratas Tugela"
+  },
+  {
+   "n": 2,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "alt": {
+    "pt": "Nuvens passando entre picos e capim dourado, no norte do Drakensberg",
+    "en": "Clouds moving between peaks and golden grass in the northern Drakensberg",
+    "es": "Nubes pasando entre picos y pasto dorado, en el norte del Drakensberg",
+    "fr": "Nuages passant entre les sommets et les herbes dorées, dans le nord du Drakensberg"
+   },
+   "motivo": "nuvens entre os picos, com selo"
+  },
+  {
+   "n": 24,
+   "foco": [
+    0.3,
+    0.5
+   ],
+   "alt": {
+    "pt": "Poço de água entre paredão vermelho e pedras, na garganta do rio Tugela",
+    "en": "Pool between a red rock wall and boulders in the Tugela Gorge",
+    "es": "Poza entre un paredón rojo y piedras, en la garganta del río Tugela",
+    "fr": "Bassin entre une paroi rouge et des rochers, dans la gorge de la Tugela"
+   },
+   "motivo": "garganta do Tugela"
+  },
+  {
+   "n": 5,
+   "foco": [
+    0.62,
+    0.5
+   ],
+   "alt": {
+    "pt": "Lagarto verde, amarelo e preto sobre uma pedra, no Drakensberg",
+    "en": "Green, yellow and black lizard on a rock in the Drakensberg",
+    "es": "Lagarto verde, amarillo y negro sobre una roca, en el Drakensberg",
+    "fr": "Lézard vert, jaune et noir sur un rocher, dans le Drakensberg"
+   },
+   "motivo": "lagarto da serra, com selo"
+  },
+  {
+   "n": 11,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Trilha ao lado de um arbusto de flores vermelhas, num vale verde do Drakensberg",
+    "en": "Trail beside a bush with red flowers in a green valley of the Drakensberg",
+    "es": "Sendero junto a un arbusto de flores rojas, en un valle verde del Drakensberg",
+    "fr": "Sentier près d'un arbuste à fleurs rouges, dans une vallée verte du Drakensberg"
+   },
+   "motivo": "trilha no vale; título e posição não batem, o alt diz só Drakensberg"
+  }
+ ],
+ "fish-river-canyon": [
+  {
+   "n": 31,
+   "foco": [
+    0.11,
+    0
+   ],
+   "alt": {
+    "pt": "Aloe de tronco grosso, a árvore-aljava, na beira do Fish River Canyon ao pôr do sol",
+    "en": "Thick-trunked quiver tree at the edge of Fish River Canyon at sunset",
+    "es": "Aloe de tronco grueso, el árbol carcaj, al borde del Fish River Canyon al atardecer",
+    "fr": "Aloès au tronc épais, l'arbre à carquois, au bord du Fish River Canyon au coucher du soleil"
+   },
+   "motivo": "árvore típica e o cânion"
+  },
+  {
+   "n": 27,
+   "foco": [
+    0.27,
+    0.5
+   ],
+   "alt": {
+    "pt": "Paredão iluminado pelo sol, refletido na água parada do rio Fish, no fundo do cânion",
+    "en": "Sunlit cliff reflected in the still water of the Fish River, on the canyon floor",
+    "es": "Paredón iluminado por el sol, reflejado en el agua quieta del río Fish, en el fondo del cañón",
+    "fr": "Paroi éclairée par le soleil, reflétée dans l'eau calme de la Fish River, au fond du canyon"
+   },
+   "motivo": "o rio no fundo"
+  },
+  {
+   "n": 8,
+   "foco": [
+    0.8,
+    0.5
+   ],
+   "alt": {
+    "pt": "Curvas do rio Fish e do cânion vistas do avião",
+    "en": "Bends of the Fish River and its canyon seen from a plane",
+    "es": "Curvas del río Fish y del cañón vistas desde el avión",
+    "fr": "Méandres de la Fish River et de son canyon vus d'avion"
+   },
+   "motivo": "curvas do alto; posição a 3 km do guia"
+  },
+  {
+   "n": 19,
+   "foco": [
+    0.7,
+    0.5
+   ],
+   "alt": {
+    "pt": "Camadas de rocha marrom e alaranjada nas paredes do Fish River Canyon",
+    "en": "Layers of brown and orange rock in the walls of Fish River Canyon",
+    "es": "Capas de roca marrón y anaranjada en las paredes del Fish River Canyon",
+    "fr": "Couches de roche brune et orangée dans les parois du Fish River Canyon"
+   },
+   "motivo": "paredes do cânion"
+  },
+  {
+   "n": 36,
+   "foco": [
+    0.5,
+    0.9
+   ],
+   "alt": {
+    "pt": "Gravuras antigas em forma de círculos numa rocha escura, no Fish River Canyon",
+    "en": "Ancient circle-shaped engravings on dark rock in Fish River Canyon",
+    "es": "Grabados antiguos en forma de círculos sobre roca oscura, en el Fish River Canyon",
+    "fr": "Gravures anciennes en forme de cercles sur une roche sombre, dans le Fish River Canyon"
+   },
+   "motivo": "gravuras na rocha; arquivo menor, 1536 px"
+  }
+ ],
+ "skeleton-coast": [
+  {
+   "n": 12,
+   "foco": [
+    0.5,
+    0
+   ],
+   "alt": {
+    "pt": "Dunas de areia chegando até as ondas do mar, vistas do alto, na costa da Namíbia",
+    "en": "Sand dunes reaching the ocean waves, seen from above, on the coast of Namibia",
+    "es": "Dunas de arena que llegan hasta las olas del mar, vistas desde lo alto, en la costa de Namibia",
+    "fr": "Dunes de sable touchant les vagues de l'océan, vues du ciel, sur la côte de Namibie"
+   },
+   "motivo": "o deserto encontra o mar"
+  },
+  {
+   "n": 1,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "alt": {
+    "pt": "Dois filhotes de lobo-marinho brincando de brigar, em Cape Cross",
+    "en": "Two young fur seals play-fighting at Cape Cross",
+    "es": "Dos crías de lobo marino jugando a pelear, en Cape Cross",
+    "fr": "Deux jeunes otaries jouant à se battre, à Cape Cross"
+   },
+   "motivo": "filhotes, com selo"
+  },
+  {
+   "n": 11,
+   "foco": [
+    0.84,
+    0.5
+   ],
+   "alt": {
+    "pt": "Restos do navio Eduard Bohlen encalhados na areia, na costa da Namíbia",
+    "en": "Remains of the ship Eduard Bohlen stranded in the sand on the coast of Namibia",
+    "es": "Restos del barco Eduard Bohlen varados en la arena, en la costa de Namibia",
+    "fr": "Restes du navire Eduard Bohlen échoués dans le sable, sur la côte de Namibie"
+   },
+   "motivo": "naufrágio na areia"
+  },
+  {
+   "n": 3,
+   "foco": [
+    0.32,
+    0.5
+   ],
+   "alt": {
+    "pt": "Dunas claras com arbustos verdes sob céu nublado, no Parque Nacional da Costa dos Esqueletos",
+    "en": "Pale dunes with green bushes under a cloudy sky, in Skeleton Coast National Park",
+    "es": "Dunas claras con arbustos verdes bajo un cielo nublado, en el Parque Nacional Costa de los Esqueletos",
+    "fr": "Dunes claires et buissons verts sous un ciel nuageux, dans le parc national de la Côte des Squelettes"
+   },
+   "motivo": "dunas com arbustos, com selo"
+  },
+  {
+   "n": 10,
+   "foco": [
+    0.61,
+    1
+   ],
+   "alt": {
+    "pt": "Colônia de lobos-marinhos na praia, diante das ondas, em Cape Cross",
+    "en": "Colony of fur seals on the beach in front of the waves at Cape Cross",
+    "es": "Colonia de lobos marinos en la playa, frente a las olas, en Cape Cross",
+    "fr": "Colonie d'otaries sur la plage, face aux vagues, à Cape Cross"
+   },
+   "motivo": "a colônia"
+  }
+ ],
+ "great-zimbabwe": [
+  {
+   "n": 12,
+   "foco": [
+    0.3,
+    0.5
+   ],
+   "alt": {
+    "pt": "Torre cônica de pedra entre muros e árvores, no Grande Zimbábue",
+    "en": "Conical stone tower among walls and trees in Great Zimbabwe",
+    "es": "Torre cónica de piedra entre muros y árboles, en Gran Zimbabue",
+    "fr": "Tour conique en pierre entre des murs et des arbres, au Grand Zimbabwe"
+   },
+   "motivo": "torre cônica"
+  },
+  {
+   "n": 14,
+   "foco": [
+    0.18,
+    0.5
+   ],
+   "alt": {
+    "pt": "Entrada oeste no muro alto do Grande Recinto, no Grande Zimbábue",
+    "en": "West entrance in the high wall of the Great Enclosure, in Great Zimbabwe",
+    "es": "Entrada oeste en el muro alto del Gran Recinto, en Gran Zimbabue",
+    "fr": "Entrée ouest dans le haut mur du Grand Enclos, au Grand Zimbabwe"
+   },
+   "motivo": "entrada oeste"
+  },
+  {
+   "n": 21,
+   "foco": [
+    0.5,
+    0.1
+   ],
+   "alt": {
+    "pt": "Colina com mata e grandes rochas, onde ficam as ruínas mais altas do Grande Zimbábue",
+    "en": "Hill with forest and large rocks, home to the highest ruins of Great Zimbabwe",
+    "es": "Colina con bosque y grandes rocas, donde están las ruinas más altas de Gran Zimbabue",
+    "fr": "Colline boisée aux grands rochers, où se trouvent les ruines les plus hautes du Grand Zimbabwe"
+   },
+   "motivo": "a colina"
+  },
+  {
+   "n": 23,
+   "foco": [
+    0.5,
+    0.41
+   ],
+   "alt": {
+    "pt": "Passagem estreita entre muros de pedra sem argamassa, no alto do Grande Zimbábue",
+    "en": "Narrow passage between dry stone walls, on the hill of Great Zimbabwe",
+    "es": "Pasaje estrecho entre muros de piedra sin mortero, en la colina de Gran Zimbabue",
+    "fr": "Passage étroit entre des murs de pierre sans mortier, sur la colline du Grand Zimbabwe"
+   },
+   "motivo": "passagem na colina"
+  },
+  {
+   "n": 9,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Muro de pedra em curva em volta de um pátio de terra vermelha, no Grande Zimbábue",
+    "en": "Curved stone wall around a courtyard of red earth in Great Zimbabwe",
+    "es": "Muro de piedra curvo alrededor de un patio de tierra roja, en Gran Zimbabue",
+    "fr": "Mur de pierre incurvé autour d'une cour de terre rouge, au Grand Zimbabwe"
+   },
+   "motivo": "recinto no alto"
+  }
+ ],
+ "toubkal-national-park": [
+  {
+   "n": 14,
+   "foco": [
+    0.73,
+    0
+   ],
+   "alt": {
+    "pt": "Monte Toubkal, de rocha marrom, visto do pico Afella",
+    "en": "Brown, rocky Mount Toubkal seen from Afella peak",
+    "es": "Monte Toubkal, de roca marrón, visto desde el pico Afella",
+    "fr": "Mont Toubkal, à la roche brune, vu du pic Afella"
+   },
+   "motivo": "o Toubkal visto de outro pico"
+  },
+  {
+   "n": 20,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Minarete da mesquita de Aroumd entre árvores e montanhas do Alto Atlas",
+    "en": "Minaret of the Aroumd mosque among trees and mountains of the High Atlas",
+    "es": "Minarete de la mezquita de Aroumd entre árboles y montañas del Alto Atlas",
+    "fr": "Minaret de la mosquée d'Aroumd entre les arbres et les montagnes du Haut Atlas"
+   },
+   "motivo": "vila de Aroumd; foto de 2025, depois do terremoto"
+  },
+  {
+   "n": 7,
+   "foco": [
+    0.59,
+    0.5
+   ],
+   "alt": {
+    "pt": "Refúgio de pedra no fundo de um vale, cercado de grama e montanhas, ao pé do Toubkal",
+    "en": "Stone mountain hut in a valley, surrounded by grass and mountains, below Toubkal",
+    "es": "Refugio de piedra en el fondo de un valle, rodeado de hierba y montañas, al pie del Toubkal",
+    "fr": "Refuge en pierre au fond d'une vallée, entouré d'herbe et de montagnes, au pied du Toubkal"
+   },
+   "motivo": "refúgio de montanha"
+  },
+  {
+   "n": 30,
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "alt": {
+    "pt": "Riacho e campos verdes no vale de Imlil, com montanhas nevadas ao fundo",
+    "en": "Stream and green fields in the Imlil valley, with snowy mountains behind",
+    "es": "Arroyo y campos verdes en el valle de Imlil, con montañas nevadas al fondo",
+    "fr": "Ruisseau et champs verts dans la vallée d'Imlil, avec des montagnes enneigées au fond"
+   },
+   "motivo": "vale com neve no alto"
+  },
+  {
+   "n": 1,
+   "foco": [
+    0.5,
+    0.05
+   ],
+   "alt": {
+    "pt": "Casas de uma vila na encosta e terraços plantados, no vale de Imlil, em 2019",
+    "en": "Village houses on a slope and planted terraces in the Imlil valley, in 2019",
+    "es": "Casas de un pueblo en la ladera y terrazas de cultivo, en el valle de Imlil, en 2019",
+    "fr": "Maisons d'un village à flanc de montagne et terrasses cultivées, dans la vallée d'Imlil, en 2019"
+   },
+   "motivo": "vila na encosta, com selo; foto de 2019, antes do terremoto"
+  }
+ ],
+ "el-nido-palawan": [
+  {
+   "n": 2,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Água verde e rasa entre rochedos de calcário cobertos de mata, na baía de Bacuit",
+    "en": "Shallow green water between forested limestone cliffs in Bacuit Bay",
+    "es": "Agua verde y poco profunda entre peñascos de caliza cubiertos de bosque, en la bahía de Bacuit",
+    "fr": "Eau verte peu profonde entre des rochers calcaires couverts de forêt, dans la baie de Bacuit"
+   },
+   "motivo": "lagoa entre rochedos, com selo"
+  },
+  {
+   "n": 26,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Casas coloridas e barcos na orla de El Nido, ao pé de um paredão de calcário",
+    "en": "Colourful houses and boats on the El Nido waterfront, below a limestone cliff",
+    "es": "Casas de colores y botes en la orilla de El Nido, al pie de un paredón de caliza",
+    "fr": "Maisons colorées et bateaux sur le front de mer d'El Nido, au pied d'une falaise calcaire"
+   },
+   "motivo": "a cidade"
+  },
+  {
+   "n": 35,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Praia de Nacpan vista do alto, faixa comprida de areia entre a mata e o mar",
+    "en": "Nacpan Beach from above, a long strip of sand between forest and sea",
+    "es": "Playa de Nacpan vista desde lo alto, larga franja de arena entre el bosque y el mar",
+    "fr": "Plage de Nacpan vue du ciel, longue bande de sable entre la forêt et la mer"
+   },
+   "motivo": "praia comprida do alto"
+  },
+  {
+   "n": 18,
+   "foco": [
+    0.42,
+    0.5
+   ],
+   "alt": {
+    "pt": "Silhueta de duas pessoas num barco ao pôr do sol, na praia de Corong Corong",
+    "en": "Silhouette of two people in a boat at sunset, at Corong Corong Beach",
+    "es": "Silueta de dos personas en un bote al atardecer, en la playa de Corong Corong",
+    "fr": "Silhouette de deux personnes dans une barque au coucher du soleil, à la plage de Corong Corong"
+   },
+   "motivo": "pescadores em silhueta"
+  },
+  {
+   "n": 32,
+   "foco": [
+    0.5,
+    0.6
+   ],
+   "alt": {
+    "pt": "Lagoa de Cadlao vista do alto, com barcos na entrada e paredões em volta",
+    "en": "Cadlao Lagoon from above, with boats at the entrance and cliffs around it",
+    "es": "Laguna de Cadlao vista desde lo alto, con botes en la entrada y paredones alrededor",
+    "fr": "Lagon de Cadlao vu du ciel, avec des bateaux à l'entrée et des falaises tout autour"
+   },
+   "motivo": "lagoa de Cadlao do alto, com selo"
+  }
+ ],
+ "sapa-and-fansipan": [
+  {
+   "n": 24,
+   "foco": [
+    0.5,
+    0.41
+   ],
+   "alt": {
+    "pt": "Roda-d'água de bambu e madeira na vila de Cat Cat, em Sa Pa",
+    "en": "Bamboo and wood water wheel in Cat Cat village, Sa Pa",
+    "es": "Rueda hidráulica de bambú y madera en la aldea de Cat Cat, en Sa Pa",
+    "fr": "Roue à eau en bambou et en bois dans le village de Cat Cat, à Sa Pa"
+   },
+   "motivo": "roda-d’água, com selo"
+  },
+  {
+   "n": 7,
+   "foco": [
+    0.4,
+    0.5
+   ],
+   "alt": {
+    "pt": "Terraços de arroz bem verdes e casas espalhadas na encosta, em Tả Van",
+    "en": "Bright green rice terraces and houses scattered on the slope in Tả Van",
+    "es": "Terrazas de arroz muy verdes y casas dispersas en la ladera, en Tả Van",
+    "fr": "Rizières en terrasses bien vertes et maisons éparses sur la pente, à Tả Van"
+   },
+   "motivo": "arrozais verdes"
+  },
+  {
+   "n": 17,
+   "foco": [
+    0.68,
+    0.5
+   ],
+   "alt": {
+    "pt": "Cabine do teleférico do Fansipan passando sobre a neblina, diante da montanha",
+    "en": "Fansipan cable car cabin passing above the mist in front of the mountain",
+    "es": "Cabina del teleférico del Fansipan pasando sobre la niebla, frente a la montaña",
+    "fr": "Cabine du téléphérique du Fansipan passant au-dessus de la brume, devant la montagne"
+   },
+   "motivo": "teleférico"
+  },
+  {
+   "n": 32,
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "alt": {
+    "pt": "Encosta rochosa da serra Hoàng Liên Sơn entre nuvens, vista da trilha do Fansipan",
+    "en": "Rocky slope of the Hoàng Liên Sơn mountains among clouds, seen from the Fansipan trail",
+    "es": "Ladera rocosa de la sierra Hoàng Liên Sơn entre nubes, vista desde el sendero del Fansipan",
+    "fr": "Versant rocheux des monts Hoàng Liên Sơn dans les nuages, vu du sentier du Fansipan"
+   },
+   "motivo": "a serra vista da trilha"
+  },
+  {
+   "n": 12,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Riacho de pedras entre casas e terraços plantados, num vale perto de Sa Pa",
+    "en": "Rocky stream among houses and planted terraces in a valley near Sa Pa",
+    "es": "Arroyo de piedras entre casas y terrazas de cultivo, en un valle cerca de Sa Pa",
+    "fr": "Ruisseau de pierres entre des maisons et des terrasses cultivées, dans une vallée près de Sa Pa"
+   },
+   "motivo": "riacho e vila"
+  }
+ ],
+ "jeju-hallasan": [
+  {
+   "n": 2,
+   "foco": [
+    0.3,
+    0.5
+   ],
+   "alt": {
+    "pt": "Degraus de madeira subindo pela mata com neblina, na trilha Eorimok, no Hallasan",
+    "en": "Wooden steps climbing through misty forest on the Eorimok Trail, Hallasan",
+    "es": "Escalones de madera que suben por el bosque con niebla, en el sendero Eorimok, en el Hallasan",
+    "fr": "Marches en bois montant dans la forêt brumeuse, sur le sentier Eorimok, au Hallasan"
+   },
+   "motivo": "trilha na mata, com selo"
+  },
+  {
+   "n": 8,
+   "foco": [
+    0.27,
+    1
+   ],
+   "alt": {
+    "pt": "Pequena lagoa dentro da cratera no topo do Hallasan",
+    "en": "Small lake inside the crater at the top of Hallasan",
+    "es": "Pequeña laguna dentro del cráter en la cima del Hallasan",
+    "fr": "Petit lac dans le cratère au sommet du Hallasan"
+   },
+   "motivo": "cratera no topo"
+  },
+  {
+   "n": 5,
+   "foco": [
+    0.24,
+    0.5
+   ],
+   "alt": {
+    "pt": "Três dol hareubang, estátuas de pedra vulcânica com chapéu, na ilha de Jeju",
+    "en": "Three dol hareubang, volcanic stone statues with hats, on Jeju Island",
+    "es": "Tres dol hareubang, estatuas de piedra volcánica con sombrero, en la isla de Jeju",
+    "fr": "Trois dol hareubang, statues en pierre volcanique coiffées d'un chapeau, sur l'île de Jeju"
+   },
+   "motivo": "estátuas de pedra, com selo"
+  },
+  {
+   "n": 12,
+   "foco": [
+    0.44,
+    0.5
+   ],
+   "alt": {
+    "pt": "Pico do Hallasan atrás de árvores cobertas de neve, sob céu azul",
+    "en": "Hallasan peak behind snow-covered trees under a blue sky",
+    "es": "Pico del Hallasan detrás de árboles cubiertos de nieve, bajo un cielo azul",
+    "fr": "Pic du Hallasan derrière des arbres couverts de neige, sous un ciel bleu"
+   },
+   "motivo": "inverno"
+  },
+  {
+   "n": 1,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Hortênsias azuis diante do monte Seongsan Ilchulbong, ao anoitecer",
+    "en": "Blue hydrangeas in front of Seongsan Ilchulbong at dusk",
+    "es": "Hortensias azules frente al monte Seongsan Ilchulbong, al anochecer",
+    "fr": "Hortensias bleus devant le mont Seongsan Ilchulbong, à la tombée de la nuit"
+   },
+   "motivo": "hortênsias, com selo"
+  }
+ ],
+ "ladakh": [
+  {
+   "n": 7,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "alt": {
+    "pt": "Mosteiro de Phuktal, casas brancas presas a um penhasco, em Zanskar",
+    "en": "Phuktal Monastery, white buildings clinging to a cliff in Zanskar",
+    "es": "Monasterio de Phuktal, casas blancas pegadas a un acantilado, en Zanskar",
+    "fr": "Monastère de Phuktal, maisons blanches accrochées à une falaise, au Zanskar"
+   },
+   "motivo": "mosteiro no penhasco, com selo"
+  },
+  {
+   "n": 5,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Estrada reta em direção a montanhas nevadas, perto de Padum, em Zanskar",
+    "en": "Straight road leading to snowy mountains near Padum, Zanskar",
+    "es": "Carretera recta hacia montañas nevadas, cerca de Padum, en Zanskar",
+    "fr": "Route droite vers des montagnes enneigées, près de Padum, au Zanskar"
+   },
+   "motivo": "estrada e montanhas, com selo"
+  },
+  {
+   "n": 26,
+   "foco": [
+    0.5,
+    0.41
+   ],
+   "alt": {
+    "pt": "Roda de oração vermelha e dourada no mosteiro de Thiksey",
+    "en": "Red and gold prayer wheel at Thiksey Monastery",
+    "es": "Rueda de oración roja y dorada en el monasterio de Thiksey",
+    "fr": "Moulin à prières rouge et doré au monastère de Thiksey"
+   },
+   "motivo": "roda de oração, com selo"
+  },
+  {
+   "n": 1,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Campos verdes da vila de Zangla ao lado do rio Zanskar, entre montanhas secas",
+    "en": "Green fields of Zangla village beside the Zanskar River, among dry mountains",
+    "es": "Campos verdes de la aldea de Zangla junto al río Zanskar, entre montañas secas",
+    "fr": "Champs verts du village de Zangla au bord de la rivière Zanskar, entre des montagnes arides"
+   },
+   "motivo": "vale cultivado, com selo"
+  },
+  {
+   "n": 15,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Fila de estupas brancas sobre um muro de pedra, no palácio de Shey",
+    "en": "Row of white stupas on a stone wall at Shey Palace",
+    "es": "Fila de estupas blancas sobre un muro de piedra, en el palacio de Shey",
+    "fr": "Rangée de stupas blancs sur un mur de pierre, au palais de Shey"
+   },
+   "motivo": "estupas, com selo"
+  }
+ ],
+ "kumano-kodo": [
+  {
+   "n": 22,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "alt": {
+    "pt": "Trilha entre troncos altos de coníferas, no caminho Nakahechi do Kumano Kodo",
+    "en": "Trail among tall conifer trunks on the Nakahechi route of the Kumano Kodo",
+    "es": "Sendero entre troncos altos de coníferas, en la ruta Nakahechi del Kumano Kodo",
+    "fr": "Sentier entre de hauts troncs de conifères, sur la route Nakahechi du Kumano Kodo"
+   },
+   "motivo": "a trilha"
+  },
+  {
+   "n": 29,
+   "foco": [
+    0.5,
+    0.44
+   ],
+   "alt": {
+    "pt": "Pequena estátua de pedra montada num boi e num cavalo, no caminho Nakahechi",
+    "en": "Small stone statue riding an ox and a horse, on the Nakahechi route",
+    "es": "Pequeña estatua de piedra montada en un buey y un caballo, en la ruta Nakahechi",
+    "fr": "Petite statue de pierre chevauchant un bœuf et un cheval, sur la route Nakahechi"
+   },
+   "motivo": "estátua do caminho"
+  },
+  {
+   "n": 24,
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "alt": {
+    "pt": "Portal torii de madeira e escada de pedra diante de árvores enormes, no caminho Nakahechi",
+    "en": "Wooden torii gate and stone steps in front of huge trees, on the Nakahechi route",
+    "es": "Portal torii de madera y escalera de piedra frente a árboles enormes, en la ruta Nakahechi",
+    "fr": "Portique torii en bois et escalier de pierre devant des arbres immenses, sur la route Nakahechi"
+   },
+   "motivo": "torii e árvores antigas"
+  },
+  {
+   "n": 10,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Caminho ladeado de bandeiras brancas até a escada do santuário Kumano Hongu Taisha",
+    "en": "Path lined with white banners leading to the steps of the Kumano Hongu Taisha shrine",
+    "es": "Camino bordeado de banderas blancas hasta la escalera del santuario Kumano Hongu Taisha",
+    "fr": "Allée bordée de bannières blanches menant à l'escalier du sanctuaire Kumano Hongu Taisha"
+   },
+   "motivo": "entrada do santuário; uma pessoa ao longe"
+  },
+  {
+   "n": 6,
+   "foco": [
+    0.69,
+    0.5
+   ],
+   "alt": {
+    "pt": "Fileiras de lanternas brancas de papel no santuário Kumano Hongu Taisha",
+    "en": "Rows of white paper lanterns at the Kumano Hongu Taisha shrine",
+    "es": "Hileras de faroles blancos de papel en el santuario Kumano Hongu Taisha",
+    "fr": "Rangées de lanternes blanches en papier au sanctuaire Kumano Hongu Taisha"
+   },
+   "motivo": "lanternas"
+  }
+ ],
+ "baa-atoll-hanifaru-bay": [
+  {
+   "n": 2,
+   "foco": [
+    0.61,
+    0.5
+   ],
+   "alt": {
+    "pt": "Estrela-do-mar vermelha sobre corais, no atol de Baa",
+    "en": "Red starfish on corals in Baa Atoll",
+    "es": "Estrella de mar roja sobre corales, en el atolón de Baa",
+    "fr": "Étoile de mer rouge sur des coraux, dans l'atoll de Baa"
+   },
+   "motivo": "estrela-do-mar, com selo"
+  },
+  {
+   "n": 7,
+   "foco": [
+    0.37,
+    0.5
+   ],
+   "alt": {
+    "pt": "Peixe-papagaio escuro de cauda vermelha acima dos corais, no atol de Baa",
+    "en": "Dark parrotfish with a red tail above the corals in Baa Atoll",
+    "es": "Pez loro oscuro de cola roja sobre los corales, en el atolón de Baa",
+    "fr": "Poisson-perroquet sombre à queue rouge au-dessus des coraux, dans l'atoll de Baa"
+   },
+   "motivo": "peixe do recife, com selo"
+  },
+  {
+   "n": 25,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Pequeno tubarão-de-pontas-negras nadando em água rasa e clara, no atol de Baa",
+    "en": "Small blacktip reef shark swimming in clear shallow water in Baa Atoll",
+    "es": "Pequeño tiburón de puntas negras nadando en agua clara y poco profunda, en el atolón de Baa",
+    "fr": "Petit requin à pointes noires nageant en eau claire peu profonde, dans l'atoll de Baa"
+   },
+   "motivo": "tubarãozinho em água rasa"
+  },
+  {
+   "n": 9,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Vasos de madeira laqueada em vermelho, preto e amarelo, artesanato da ilha de Thulhaadhoo",
+    "en": "Red, black and yellow lacquered wooden vases, a craft from Thulhaadhoo island",
+    "es": "Jarrones de madera lacada en rojo, negro y amarillo, artesanía de la isla de Thulhaadhoo",
+    "fr": "Vases en bois laqué rouge, noir et jaune, artisanat de l'île de Thulhaadhoo"
+   },
+   "motivo": "artesanato da ilha de Thulhaadhoo"
+  },
+  {
+   "n": 1,
+   "foco": [
+    0.44,
+    0.5
+   ],
+   "alt": {
+    "pt": "Passarela de madeira e casas com telhado de palha sobre a água, no atol de Baa",
+    "en": "Wooden walkway and thatched houses over the water in Baa Atoll",
+    "es": "Pasarela de madera y casas con techo de paja sobre el agua, en el atolón de Baa",
+    "fr": "Passerelle en bois et maisons au toit de chaume sur l'eau, dans l'atoll de Baa"
+   },
+   "motivo": "casas sobre a água, com selo"
+  }
+ ],
+ "kazbegi-gergeti": [
+  {
+   "n": 2,
+   "foco": [
+    0.7,
+    0.5
+   ],
+   "alt": {
+    "pt": "Igreja da Trindade de Gergeti no alto de um morro verde, com vacas no pasto",
+    "en": "Gergeti Trinity Church on top of a green hill, with cows in the pasture",
+    "es": "Iglesia de la Trinidad de Gergeti en lo alto de una colina verde, con vacas en el pasto",
+    "fr": "Église de la Trinité de Guergueti au sommet d'une colline verte, avec des vaches au pré"
+   },
+   "motivo": "igreja e pasto, com selo"
+  },
+  {
+   "n": 29,
+   "foco": [
+    0.5,
+    0.23
+   ],
+   "alt": {
+    "pt": "Riacho entre pedras e grama verde, com os picos do maciço Chaukhi ao fundo",
+    "en": "Stream among rocks and green grass, with the peaks of the Chaukhi massif behind",
+    "es": "Arroyo entre piedras y hierba verde, con los picos del macizo Chaukhi al fondo",
+    "fr": "Ruisseau entre les rochers et l'herbe verte, avec les sommets du massif de Tchaoukhi au fond"
+   },
+   "motivo": "riacho e picos"
+  },
+  {
+   "n": 8,
+   "foco": [
+    0.39,
+    1
+   ],
+   "alt": {
+    "pt": "Água mineral que deixa um rastro alaranjado ao lado do rio, no vale Truso",
+    "en": "Mineral water leaving an orange trail beside the river in the Truso Valley",
+    "es": "Agua mineral que deja un rastro anaranjado junto al río, en el valle de Truso",
+    "fr": "Eau minérale laissant une traînée orangée près de la rivière, dans la vallée de Trousso"
+   },
+   "motivo": "água mineral no vale Truso"
+  },
+  {
+   "n": 36,
+   "foco": [
+    0.5,
+    0.18
+   ],
+   "alt": {
+    "pt": "Rododendros brancos em flor, com o pico Chaukhi iluminado pelo sol ao fundo",
+    "en": "White rhododendrons in bloom, with sunlit Chaukhi peak behind",
+    "es": "Rododendros blancos en flor, con el pico Chaukhi iluminado por el sol al fondo",
+    "fr": "Rhododendrons blancs en fleurs, avec le pic Tchaoukhi éclairé par le soleil au fond"
+   },
+   "motivo": "flores"
+  },
+  {
+   "n": 23,
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "alt": {
+    "pt": "Torre de pedra com cruz e telhado vermelho, na igreja de São Gabriel, em Stepantsminda",
+    "en": "Stone tower with a cross and red roof at St. Gabriel Church in Stepantsminda",
+    "es": "Torre de piedra con cruz y tejado rojo, en la iglesia de San Gabriel, en Stepantsminda",
+    "fr": "Tour de pierre avec une croix et toit rouge, à l'église Saint-Gabriel de Stepantsminda"
+   },
+   "motivo": "a cidade, com selo"
+  }
+ ],
+ "gobekli-tepe": [
+  {
+   "n": 2,
+   "foco": [
+    0.67,
+    0
+   ],
+   "alt": {
+    "pt": "Mesquita Rizvaniye ao lado do lago Balıklıgöl, em Şanlıurfa",
+    "en": "Rizvaniye Mosque beside the Balıklıgöl pool in Şanlıurfa",
+    "es": "Mezquita Rizvaniye junto al estanque Balıklıgöl, en Şanlıurfa",
+    "fr": "Mosquée Rizvaniye au bord du bassin Balıklıgöl, à Şanlıurfa"
+   },
+   "motivo": "Şanlıurfa, com selo"
+  },
+  {
+   "n": 6,
+   "foco": [
+    0.1,
+    0
+   ],
+   "alt": {
+    "pt": "Casas de barro em forma de cone e mesas de pedra num pátio, em Harran",
+    "en": "Cone-shaped mud houses and stone tables in a courtyard in Harran",
+    "es": "Casas de barro en forma de cono y mesas de piedra en un patio, en Harran",
+    "fr": "Maisons de terre en forme de cône et tables de pierre dans une cour, à Harran"
+   },
+   "motivo": "casas de Harran"
+  },
+  {
+   "n": 25,
+   "foco": [
+    0.5,
+    0.23
+   ],
+   "alt": {
+    "pt": "Homem de Urfa, estátua antiga de pedra com olhos escuros, no museu de Şanlıurfa",
+    "en": "Urfa Man, an ancient stone statue with dark eyes, in the Şanlıurfa museum",
+    "es": "Hombre de Urfa, estatua antigua de piedra con ojos oscuros, en el museo de Şanlıurfa",
+    "fr": "Homme d'Urfa, statue ancienne en pierre aux yeux sombres, au musée de Şanlıurfa"
+   },
+   "motivo": "Homem de Urfa"
+  },
+  {
+   "n": 1,
+   "foco": [
+    0.4,
+    0.5
+   ],
+   "alt": {
+    "pt": "Cidade de Halfeti ao lado das águas azuis do rio Eufrates",
+    "en": "Town of Halfeti beside the blue waters of the Euphrates River",
+    "es": "Ciudad de Halfeti junto a las aguas azules del río Éufrates",
+    "fr": "Ville de Halfeti au bord des eaux bleues de l'Euphrate"
+   },
+   "motivo": "Halfeti e o Eufrates, com selo"
+  }
+ ],
+ "khao-sok-national-park": [
+  {
+   "n": 1,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "alt": {
+    "pt": "Rã-voadora-de-wallace, verde com membranas amarelas nos pés, no Parque Nacional Khao Sok",
+    "en": "Wallace's flying frog, green with yellow webbed feet, in Khao Sok National Park",
+    "es": "Rana voladora de Wallace, verde y con membranas amarillas en las patas, en el Parque Nacional Khao Sok",
+    "fr": "Grenouille volante de Wallace, verte aux pattes palmées jaunes, dans le parc national Khao Sok"
+   },
+   "motivo": "rã-voadora, com selo"
+  },
+  {
+   "n": 26,
+   "foco": [
+    0.55,
+    0.5
+   ],
+   "alt": {
+    "pt": "Flor vermelha de rafflésia aberta no chão da mata, em Khao Sok",
+    "en": "Red rafflesia flower open on the forest floor in Khao Sok",
+    "es": "Flor roja de rafflesia abierta en el suelo del bosque, en Khao Sok",
+    "fr": "Fleur rouge de rafflésie ouverte sur le sol de la forêt, à Khao Sok"
+   },
+   "motivo": "a flor rafflésia"
+  },
+  {
+   "n": 34,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Ponte pênsil de tábuas sobre um rio, cercada de mata, no Parque Nacional Khao Sok",
+    "en": "Wooden suspension bridge over a river, surrounded by forest, in Khao Sok National Park",
+    "es": "Puente colgante de tablas sobre un río, rodeado de bosque, en el Parque Nacional Khao Sok",
+    "fr": "Pont suspendu en planches au-dessus d'une rivière, entouré de forêt, dans le parc national Khao Sok"
+   },
+   "motivo": "ponte pênsil"
+  },
+  {
+   "n": 2,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Troncos secos dentro da água azul do lago Cheow Lan, com montanhas ao fundo",
+    "en": "Bare tree trunks standing in the blue water of Cheow Lan Lake, with mountains behind",
+    "es": "Troncos secos dentro del agua azul del lago Cheow Lan, con montañas al fondo",
+    "fr": "Troncs morts dans l'eau bleue du lac Cheow Lan, avec des montagnes au fond"
+   },
+   "motivo": "árvores no lago, com selo"
+  },
+  {
+   "n": 17,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Riacho correndo entre pedras na mata fechada de Khao Sok",
+    "en": "Stream running over rocks in the dense forest of Khao Sok",
+    "es": "Arroyo que corre entre piedras en el bosque espeso de Khao Sok",
+    "fr": "Ruisseau coulant entre les rochers dans la forêt dense de Khao Sok"
+   },
+   "motivo": "riacho na mata"
+  }
+ ],
+ "gobi-gurvansaikhan-national-park": [
+  {
+   "n": 6,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Três camelos de duas corcovas no deserto de Gobi, com dunas ao fundo",
+    "en": "Three two-humped camels in the Gobi Desert, with dunes behind",
+    "es": "Tres camellos de dos jorobas en el desierto de Gobi, con dunas al fondo",
+    "fr": "Trois chameaux à deux bosses dans le désert de Gobi, avec des dunes au fond"
+   },
+   "motivo": "camelos, com selo"
+  },
+  {
+   "n": 3,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Paredes de rocha cinza e faixa de grama verde no cânion Yolyn Am",
+    "en": "Grey rock walls and a strip of green grass in Yolyn Am canyon",
+    "es": "Paredes de roca gris y una franja de hierba verde en el cañón Yolyn Am",
+    "fr": "Parois de roche grise et bande d'herbe verte dans le canyon de Yolyn Am"
+   },
+   "motivo": "cânion Yolyn Am, com selo"
+  },
+  {
+   "n": 27,
+   "foco": [
+    0.2,
+    0.5
+   ],
+   "alt": {
+    "pt": "Penhascos alaranjados de Bayanzag, os Penhascos Flamejantes, no deserto de Gobi",
+    "en": "Orange cliffs of Bayanzag, the Flaming Cliffs, in the Gobi Desert",
+    "es": "Acantilados anaranjados de Bayanzag, los Acantilados Llameantes, en el desierto de Gobi",
+    "fr": "Falaises orangées de Bayanzag, les Falaises flamboyantes, dans le désert de Gobi"
+   },
+   "motivo": "penhascos de Bayanzag, a uns 170 km do ponto do guia"
+  },
+  {
+   "n": 5,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Ger, tenda redonda da Mongólia, branca com porta vermelha, num acampamento do Gobi",
+    "en": "Ger, a round Mongolian tent, white with a red door, at a camp in the Gobi",
+    "es": "Ger, tienda redonda de Mongolia, blanca con puerta roja, en un campamento del Gobi",
+    "fr": "Ger, tente ronde de Mongolie, blanche à porte rouge, dans un campement du Gobi"
+   },
+   "motivo": "tenda tradicional, com selo"
+  },
+  {
+   "n": 36,
+   "foco": [
+    0.5,
+    0.68
+   ],
+   "alt": {
+    "pt": "Gelo cobrindo o fundo estreito do cânion Yolyn Am, entre paredes escuras",
+    "en": "Ice covering the narrow floor of Yolyn Am canyon, between dark walls",
+    "es": "Hielo que cubre el fondo estrecho del cañón Yolyn Am, entre paredes oscuras",
+    "fr": "Glace couvrant le fond étroit du canyon de Yolyn Am, entre des parois sombres"
+   },
+   "motivo": "gelo no fundo do cânion"
+  }
+ ],
+ "song-kul": [
+  {
+   "n": 22,
+   "foco": [
+    0.27,
+    0.5
+   ],
+   "alt": {
+    "pt": "Cavalos pastando na grama ao pé de um morro, perto do lago Song-Kul",
+    "en": "Horses grazing at the foot of a hill near Song-Kul lake",
+    "es": "Caballos pastando al pie de una colina, cerca del lago Song-Kul",
+    "fr": "Chevaux broutant au pied d'une colline, près du lac Song-Kul"
+   },
+   "motivo": "cavalos no pasto"
+  },
+  {
+   "n": 25,
+   "foco": [
+    0.45,
+    0.95
+   ],
+   "alt": {
+    "pt": "Iurta branca, tenda dos pastores, na beira do lago Song-Kul",
+    "en": "White yurt, a herders' tent, by Song-Kul lake",
+    "es": "Yurta blanca, tienda de los pastores, a orillas del lago Song-Kul",
+    "fr": "Yourte blanche, tente des bergers, au bord du lac Song-Kul"
+   },
+   "motivo": "iurta"
+  },
+  {
+   "n": 29,
+   "foco": [
+    0.3,
+    0.5
+   ],
+   "alt": {
+    "pt": "Lago Song-Kul entre pastos e montanhas nevadas, com uma pessoa a cavalo ao longe",
+    "en": "Song-Kul lake between pastures and snowy mountains, with a rider in the distance",
+    "es": "Lago Song-Kul entre pastos y montañas nevadas, con una persona a caballo a lo lejos",
+    "fr": "Lac Song-Kul entre pâturages et montagnes enneigées, avec une personne à cheval au loin"
+   },
+   "motivo": "lago e montanhas nevadas; pessoa a cavalo bem longe"
+  },
+  {
+   "n": 28,
+   "foco": [
+    0.39,
+    1
+   ],
+   "alt": {
+    "pt": "Rebanho espalhado na planície, com o lago Song-Kul e montanhas ao fundo",
+    "en": "Flock spread across the plain, with Song-Kul lake and mountains behind",
+    "es": "Rebaño disperso en la llanura, con el lago Song-Kul y montañas al fondo",
+    "fr": "Troupeau dispersé dans la plaine, avec le lac Song-Kul et des montagnes au fond"
+   },
+   "motivo": "rebanho"
+  },
+  {
+   "n": 33,
+   "foco": [
+    0.5,
+    0.41
+   ],
+   "alt": {
+    "pt": "Cavalo cinza selado, de perto, com iurtas ao fundo, em Song-Kul",
+    "en": "Close view of a saddled grey horse, with yurts behind, at Song-Kul",
+    "es": "Caballo gris ensillado, de cerca, con yurtas al fondo, en Song-Kul",
+    "fr": "Cheval gris sellé, vu de près, avec des yourtes au fond, à Song-Kul"
+   },
+   "motivo": "cavalo e acampamento"
+  }
+ ],
+ "charyn-canyon": [
+  {
+   "n": 2,
+   "foco": [
+    0.3,
+    0.5
+   ],
+   "alt": {
+    "pt": "Neve no fundo do cânion Charyn, entre paredes de rocha avermelhada",
+    "en": "Snow on the floor of Charyn Canyon, between walls of reddish rock",
+    "es": "Nieve en el fondo del cañón de Charyn, entre paredes de roca rojiza",
+    "fr": "Neige au fond du canyon de Charyn, entre des parois de roche rougeâtre"
+   },
+   "motivo": "inverno no Vale dos Castelos, com selo"
+  },
+  {
+   "n": 9,
+   "foco": [
+    0.6,
+    0.5
+   ],
+   "alt": {
+    "pt": "Gerbilo-grande, roedor do deserto, segurando um ramo, no cânion Charyn",
+    "en": "Great gerbil, a desert rodent, holding a twig in Charyn Canyon",
+    "es": "Gran jerbillo, roedor del desierto, con una ramita, en el cañón de Charyn",
+    "fr": "Grande gerbille, rongeur du désert, tenant une brindille, dans le canyon de Charyn"
+   },
+   "motivo": "bicho do cânion, com selo"
+  },
+  {
+   "n": 11,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Rio Charyn correndo entre pedras, com árvores e rochas vermelhas ao fundo",
+    "en": "Charyn River flowing over stones, with trees and red rocks behind",
+    "es": "Río Charyn corriendo entre piedras, con árboles y rocas rojas al fondo",
+    "fr": "Rivière Charyn coulant entre les pierres, avec des arbres et des roches rouges au fond"
+   },
+   "motivo": "o rio, com selo"
+  },
+  {
+   "n": 25,
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "alt": {
+    "pt": "Estrada sinuosa no fundo do cânion Charyn, vista do alto",
+    "en": "Winding road on the floor of Charyn Canyon, seen from above",
+    "es": "Camino sinuoso en el fondo del cañón de Charyn, visto desde lo alto",
+    "fr": "Route sinueuse au fond du canyon de Charyn, vue d'en haut"
+   },
+   "motivo": "a estrada vista do alto, com selo"
+  },
+  {
+   "n": 3,
+   "foco": [
+    0.73,
+    0.95
+   ],
+   "alt": {
+    "pt": "Grande rocha inclinada ao lado do caminho, no cânion Charyn",
+    "en": "Large tilted rock beside the path in Charyn Canyon",
+    "es": "Gran roca inclinada junto al camino, en el cañón de Charyn",
+    "fr": "Grand rocher incliné au bord du chemin, dans le canyon de Charyn"
+   },
+   "motivo": "rochedo inclinado, com selo"
+  }
+ ]
+}
