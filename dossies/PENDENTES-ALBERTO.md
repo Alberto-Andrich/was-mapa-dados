@@ -16,7 +16,6 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 49 | Média | 22/12 20h42 | Google Analytics: marcar `generate_lead` como evento principal e confirmar se albertoandrich@gmail.com é Administrador | Administrador > Eventos, com passo a passo |
 | 50 | Baixa | 22/12 21h58 | Canal do WhatsApp da WAS (= item 40) e filtro do Gmail para as inscrições | Dizer se quer |
 | 51 | Baixa | 22/12 20h47 | Painel escuro da WAS com os números do Analytics, depois do lançamento | Sim ou não |
-| 60 | **Alta** | 23/12 12h20 | **Assinatura pessoal dele em PNG com fundo transparente**, para os certificados dos fotógrafos (ele pediu: "você me cobra isso") | Mandar o PNG no chat. NUNCA pôr no repositório, que é público  23/12 18h09: vai mandar depois, pelo computador, e avisa quando estiver lá |
 | 62 | Média | 23/12 12h11 | Menu novo de pesquisa, antes de Acervo; sugestão de nome: "Ciência". Só entra com o termo com o Instituto Museu das Cachoeiras assinado e o material em mãos | Nome; mandar datas, medidas, participantes e fotos |
 | 63 | Baixa | 23/12 12h22 | Fotógrafos, em janeiro: Gorana Gomirac hoje assina Cerovac (qual nome no certificado?); três autores passaram a foto para "todos os direitos reservados" no Flickr (Darvaza, Tavurvur e baleia de Tonga): manter ou trocar? | Decidir em janeiro |
 | 64 | Média | 23/12 13h14 | Post de 29/12 (livros): ele não lembra quais são os outros 4 livros. São da nossa Biblioteca, de outras editoras: Rota Polar (Pandiani e Bely), Mundo por Terra (Rudnick e Weiss), De Volta à Estrada Real e Caminho do Ouro, Caminho do Mar (Flávio Leão). Pode mostrar as capas? Resposta já dada: Diamante é o único livro da wasBOOKS | Sim ou não, até 28/12  **RESPONDIDO 23/12 18h16: as 4 capas estão aprovadas** |
@@ -54,6 +53,7 @@ Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Priorida
 
 ## Resolvidas
 
+- 60: 26/12 (Alberto): assinatura em PNG transparente já enviada na conversa "WAS CERTIFICADOS 01", onde os certificados foram gerados com ela; reenviada em 26/12. Nunca no repositório.
 - 44: 23/12 08h30: SIM. Descrição nova nos cartões e na 1ª frase do perfil.
 - 47: 23/12 08h30: não há outra planilha além do que já temos; "Pamela" é sem acento; o 029 pode ser refeito se precisar.
 - 52: 23/12 08h30: onça, Pantanal Mato-Grossense; buritis, Lagoa das Araras, Mato Grosso (corrigido 08h43).
