@@ -1,10 +1,7 @@
-lista: 651; faltam: 3
-ok Chilkoot_Trail_Summit-a31b16de (960, 478)
-ok Parque_Nacional_da_Serra_da_Capivara__31729564913_-e5caaa6 (960, 640)
-ok Parque_nacional_serra_da_capivara-THIAGO_CAMPI-03-de536006 (960, 640)
-novas: 3 prontas: 651 erros: 0
+lista: 651; faltam: 0
+novas: 0 prontas: 651 erros: 0
 lista: 548; faltam: 0
-novas: 0 prontas: 1585 erros: 0
+novas: 0 prontas: 1586 erros: 0
 lista: 417; faltam: 1
 ERRO Diverse Aquiry earthwork types with their topographical contexts (Fig.2 in Pärssinen et al.(2026). Over 20,000 precolonial earthworks in the Southwest Amazonia), Nature.png 'imageinfo'
-novas: 0 prontas: 1585 erros: 1
+novas: 0 prontas: 1586 erros: 1
