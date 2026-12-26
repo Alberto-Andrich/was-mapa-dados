@@ -29,16 +29,16 @@ css.textContent=
  S+'.was-lacos-g .dw-card-cred{color:#fff!important}'+
  S+'.dw-h2{max-width:none!important;margin-left:0!important;margin-right:0!important}';
 (document.head||document.documentElement).appendChild(css);
-function nome(x,d){return x.n[lg]||(d&&d.n)||x.n.pt}
+function nome(x,d){return x.n[lg]||(d&&d.n)||x.n.pt||x.s}
 function sorteia(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a.slice(0,6)}
 function monta(dados){
- var sec=document.getElementById('continue-a-aventura');if(!sec||sec.classList.contains('was-lacos'))return true;
+ var sec=document.getElementById('continue-a-aventura');if(!sec)return false;if(sec.classList.contains('was-lacos'))return true;
  var tpl=sec.querySelector('.dw-card');if(!tpl)return false;
  var grid=tpl.parentElement,mais=(tpl.querySelector('.dw-card-more')||{}).textContent||'';
  var lista=sorteia(cfg.lacos);
  var h=sec.querySelector('.dw-h2');if(h)h.textContent=T[lg].h;
  var sub=sec.querySelector('.was-ca-sub');if(sub)sub.textContent=T[lg].sub+cfg.nomes.join(T[lg].e);
- sec.querySelectorAll('.dw-cards').forEach(function(g){if(g!==grid)g.remove()});
+ sec.querySelectorAll('.dw-cards').forEach(function(g){if(g!==grid){var u=g.previousElementSibling;if(u&&u!==sub&&u.classList.contains('was-ca-sub'))u.remove();g.remove()}});
  [].slice.call(grid.children).forEach(function(c){c.remove()});
  grid.classList.add('was-lacos-g');
  lista.forEach(function(x){
@@ -57,7 +57,13 @@ function monta(dados){
  sec.classList.add('was-lacos');
  return true;
 }
-var dados={},pronto=false,n=0;
-fetch('https://was-mapa-dados.albertoandrich.workers.dev/v1/cms/exploradores-home-1.json?c=3&l='+lg).then(function(r){return r.json()}).then(function(j){(j.itens||[]).forEach(function(i){dados[i.s]={f:i.f,cr:i.cr,n:i.n}})}).catch(function(){}).then(function(){pronto=true});
-var iv=setInterval(function(){n++;if(pronto&&monta(dados)||n>60)clearInterval(iv)},250);
+/* 1.0.7: espera a faixa "Continue a aventura" nascer, demore o que demorar, olhando so a propria pagina (nenhum pedido a mais).
+   Os dados sao pedidos uma vez; so se esse pedido falhar ha uma segunda e ultima tentativa, 10 s depois. Se falhar de novo, fica a faixa simples, completa. */
+var dados={},pronto=false,feito=false,ob=null;
+function tenta(){if(feito||!pronto)return;try{feito=monta(dados)}catch(e){feito=true}if(feito&&ob)ob.disconnect()}
+function pede(resta){fetch('https://was-mapa-dados.albertoandrich.workers.dev/v1/cms/exploradores-home-1.json?c=3&l='+lg).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+ (j.itens||[]).forEach(function(i){dados[i.s]={f:i.f,cr:i.cr,n:i.n}});pronto=true;
+ tenta();if(!feito){ob=new MutationObserver(tenta);ob.observe(document.documentElement,{childList:true,subtree:true})}
+}).catch(function(){if(resta&&!pronto)setTimeout(function(){pede(0)},10000)})}
+pede(1);
 })();
