@@ -7,7 +7,9 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "al-andrich",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "aab789d76d92e73c517655d38ecc70dbc8be73f7bea7290eb64557ad62a25628"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -21,7 +23,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "al-andrich",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "5c070ad3651965d79621322e54159d84d85f5162be699812db5a74ee9461c12c"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -39,7 +43,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "al-andrich",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "cd0a51405ceaac694b46b462d97b6662acb8b9c1c57208574f978f0a21191258"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -53,7 +59,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "al-andrich",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "1154915cff27fa1b101ef64e69efeebb23b0fa4fa40ebd3ac2b42dc46e7b4a77"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -67,7 +75,9 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "alexandre-socci",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "010c66ccfc98064e5648d788ecede08f3b77fd6830f5b844b13a8db5d7531a02"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -89,7 +99,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "alexandre-socci",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "a86877b1fcb2db9b04186e5381e0b9e8fd229175d34cbcef52aa96efdede271f"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -115,7 +127,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "alexandre-socci",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "ddf6c391e14e5d005fd1c0178f5d038f6adc3481e350ca5a1204528ccfd5ff8d"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -124,7 +138,7 @@
     },
     {
      "antes": "la lava del Kilauea llegaba al mar. La imagen",
-     "depois": "la lava del Kilauea llegaba al mar. No lo repita: la lava que entra en el mar desprende vapor ácido y puede causar explosiones. La imagen"
+     "depois": "la lava del Kilauea llegaba al mar. No lo repitas: la lava que entra en el mar desprende vapor ácido y puede causar explosiones. La imagen"
     },
     {
      "antes": "los espeleobuzos de la conexión submarina entre",
@@ -145,7 +159,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "alexandre-socci",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "3ecd9a5509a9fea61200dde8d836f93ad1990fe394d267a49ba93eb534226039"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -188,7 +204,8 @@
    "slug": "beto-pandiani",
    "lingua": "pt",
    "antes_sha256": {
-    "descricao-seo": "98136014ca2dae61cc7e406a1a3806de6d5a44bf2de3f8ac4db5907d5fce3000"
+    "descricao-seo": "98136014ca2dae61cc7e406a1a3806de6d5a44bf2de3f8ac4db5907d5fce3000",
+    "corpo": "3a6b49cd127aad66cf9c1aa0b48f52a819fa5c8c5b92f3a40930d7eb0ef5498c"
    },
    "fieldData": {
     "descricao-seo": "Beto Pandiani cruzou o Drake até a Antártica, o Pacífico e o Atlântico e navegou pela Passagem Noroeste em catamarãs sem cabine. Rotas e mapas."
@@ -222,10 +239,11 @@
    "slug": "beto-pandiani",
    "lingua": "en",
    "antes_sha256": {
-    "descricao-seo": "556301c3e52c7b39b581ea523dd05f9c40e7c074bda8002f1720701f9fd64eec"
+    "descricao-seo": "556301c3e52c7b39b581ea523dd05f9c40e7c074bda8002f1720701f9fd64eec",
+    "corpo": "77bfb20351746b9ff26d5208f7ef5bd2e91bd347096b7a4054d7983d7ba335cd"
    },
    "fieldData": {
-    "descricao-seo": "Beto Pandiani crossed the Drake to Antarctica, the Pacific and the Atlantic and sailed through the Northwest Passage in cabinless catamarans. Routes and maps."
+    "descricao-seo": "Beto Pandiani crossed the Drake to Antarctica, the Pacific and the Atlantic and sailed the Northwest Passage to Arctic Bay in cabinless catamarans. With maps."
    },
    "trocas": [
     {
@@ -246,7 +264,7 @@
     },
     {
      "antes": "the Pacific, the Atlantic and the Northwest Passage in cabinless catamarans. Routes, maps and timeline.",
-     "depois": "the Pacific and the Atlantic and sailed through the Northwest Passage in cabinless catamarans. Routes and maps."
+     "depois": "the Pacific and the Atlantic and sailed the Northwest Passage to Arctic Bay in cabinless catamarans. With maps."
     }
    ]
   },
@@ -256,7 +274,8 @@
    "slug": "beto-pandiani",
    "lingua": "es",
    "antes_sha256": {
-    "descricao-seo": "57decf3c85de721459fdde390e74eb8d1737a108718fff1a29b59fef30fde58a"
+    "descricao-seo": "57decf3c85de721459fdde390e74eb8d1737a108718fff1a29b59fef30fde58a",
+    "corpo": "4b974811ad99210fa580c8d73f1b83317cbfe2fea3bf2239c1f3f2f470ffc2b3"
    },
    "fieldData": {
     "descricao-seo": "Beto Pandiani cruzó el Drake hasta la Antártida, el Pacífico y el Atlántico y navegó por el Paso del Noroeste en catamaranes sin cabina. Rutas y mapas."
@@ -290,7 +309,8 @@
    "slug": "beto-pandiani",
    "lingua": "fr",
    "antes_sha256": {
-    "descricao-seo": "91a5388b31618381d4e3c2014b3084e342d69c8e15e67fa61f2d45d8f16b5962"
+    "descricao-seo": "91a5388b31618381d4e3c2014b3084e342d69c8e15e67fa61f2d45d8f16b5962",
+    "corpo": "e3939abd3230cc1357d3f08cf5b28c86c1d49798e327ef38ce782fc6af152591"
    },
    "fieldData": {
     "descricao-seo": "Beto Pandiani a franchi le Drake jusqu’à l’Antarctique, le Pacifique et l’Atlantique, et navigué dans le passage du Nord-Ouest en catamarans sans cabine."
@@ -332,7 +352,8 @@
    "slug": "igor-bely",
    "lingua": "pt",
    "antes_sha256": {
-    "descricao-seo": "3165f2f9090d588a98fd32b895e70f3fe2ece50b6604ddcb8ea2b68e2ac9a5c4"
+    "descricao-seo": "3165f2f9090d588a98fd32b895e70f3fe2ece50b6604ddcb8ea2b68e2ac9a5c4",
+    "corpo": "50f687b1422539d432575138c1736b2bad2772f5458a77be1f2ce832a5dc3023"
    },
    "fieldData": {
     "descricao-seo": "Nascido num veleiro, Igor Bely fez mais de 20 expedições polares. Com Beto Pandiani, cruzou o Pacífico e o Atlântico e navegou pela Passagem Noroeste."
@@ -363,6 +384,10 @@
      "depois": "depois de cerca de 3.100 quilômetros pela Passagem Noroeste, segundo a expedição, sem barco de apoio."
     },
     {
+     "antes": "completo sobre a travessia de Igor e Beto pela Passagem Noroeste",
+     "depois": "completo sobre a viagem de Igor e Beto pela Passagem Noroeste"
+    },
+    {
      "antes": "exploradores/igor-belly",
      "depois": "exploradores/igor-bely"
     },
@@ -378,7 +403,8 @@
    "slug": "igor-bely",
    "lingua": "en",
    "antes_sha256": {
-    "descricao-seo": "7dcbe33f7f39bce584cd1680abd1bee6f5d3985701fc8bef004e16fd5006d9dc"
+    "descricao-seo": "7dcbe33f7f39bce584cd1680abd1bee6f5d3985701fc8bef004e16fd5006d9dc",
+    "corpo": "13bebf96a3a9ed15cef246d9e54c6f7a741c87aec0de9a1f54a4ef48f5350c3d"
    },
    "fieldData": {
     "descricao-seo": "Born on a sailboat, Igor Bely made more than 20 polar expeditions. With Beto Pandiani he crossed two oceans and sailed the Northwest Passage to Arctic Bay."
@@ -428,7 +454,8 @@
    "slug": "igor-bely",
    "lingua": "es",
    "antes_sha256": {
-    "descricao-seo": "620573356521ec327c39aa432e7d052cc307eea6ef08e61efa6a4f32144a1e82"
+    "descricao-seo": "620573356521ec327c39aa432e7d052cc307eea6ef08e61efa6a4f32144a1e82",
+    "corpo": "2206d960354672a78b4820781faf02643600eb592029acafe08bca9a195a56e3"
    },
    "fieldData": {
     "descricao-seo": "Nacido en un velero, Igor Bely hizo más de 20 expediciones polares. Con Beto Pandiani cruzó el Pacífico y el Atlántico y navegó por el Paso del Noroeste."
@@ -463,6 +490,10 @@
      "depois": "tras unos 3.100 kilómetros por el Paso del Noroeste, según la expedición, sin barco de apoyo."
     },
     {
+     "antes": "completo sobre la travesía de Igor y Beto por el Paso del Noroeste",
+     "depois": "completo sobre el viaje de Igor y Beto por el Paso del Noroeste"
+    },
+    {
      "antes": "exploradores/igor-belly",
      "depois": "exploradores/igor-bely"
     },
@@ -478,7 +509,8 @@
    "slug": "igor-bely",
    "lingua": "fr",
    "antes_sha256": {
-    "descricao-seo": "87b2b5e2c21b67343def38bbfa4b30c85dd823b46ec7dc7fa2aaea6e182199b2"
+    "descricao-seo": "87b2b5e2c21b67343def38bbfa4b30c85dd823b46ec7dc7fa2aaea6e182199b2",
+    "corpo": "2a1ac5db8a1834a1a8037248b07dfeec0418aad5188a1a4757232b51e9f72b96"
    },
    "fieldData": {
     "descricao-seo": "Né sur un voilier, Igor Bely a mené plus de 20 expéditions polaires. Avec Beto Pandiani, il a traversé deux océans et navigué dans le passage du Nord-Ouest."
@@ -509,6 +541,10 @@
      "depois": "après environ 3 100 kilomètres dans le passage du Nord-Ouest, selon l’expédition, sans bateau d’assistance."
     },
     {
+     "antes": "complet sur la traversée d’Igor et Beto par le passage du Nord-Ouest",
+     "depois": "complet sur le voyage d’Igor et Beto dans le passage du Nord-Ouest"
+    },
+    {
      "antes": "exploradores/igor-belly",
      "depois": "exploradores/igor-bely"
     },
@@ -523,7 +559,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "gustavo-ziller",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "eccf118b6d055c8e4a235ba2171faf1deba9d0e5c29f596c5e40d3eb98e6352b"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -537,7 +575,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "gustavo-ziller",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "759d1637e5850c072130577691c5557cd6b0e2b4a5046c2528d6e4cee8487fd5"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -551,7 +591,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "gustavo-ziller",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "6188db8142883f900aacff2037ff17801ce7436c84100f49a37448e9f1bf076d"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -565,8 +607,13 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "mike-oshea",
    "lingua": "pt",
-   "antes_sha256": {},
-   "fieldData": {},
+   "antes_sha256": {
+    "resumo": "60058370d714f17e4dcea1fb8cd614e2b1442a26deb294aba61abd4d4f8e08c1",
+    "corpo": "e4a313d21f67a4839522d84addfcbb2e615e53569389e76c841c7bd2a0beabf0"
+   },
+   "fieldData": {
+    "resumo": "Irlandês de Dingle, cruzou a pé a Patagônia e o Baikal congelado, atravessou a Groenlândia com esquis e trenós de cães e voou a Irlanda inteira de paramotor."
+   },
    "trocas": [
     {
      "antes": "cruzou a Groenlândia de trenó e foi",
@@ -619,8 +666,13 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "mike-oshea",
    "lingua": "en",
-   "antes_sha256": {},
-   "fieldData": {},
+   "antes_sha256": {
+    "resumo": "f3a867f2180b6380eb5fdd36873e0aa32e374044f514e78f515f74f2b7adbb2b",
+    "corpo": "a1bb3056ba53be99a6ae1a3384a925fd550814fbeca57b0c800cfdce41d7ca93"
+   },
+   "fieldData": {
+    "resumo": "An Irishman from Dingle, he crossed Patagonia and frozen Baikal on foot, Greenland on skis with dog sleds and flew the length of Ireland by paramotor."
+   },
    "trocas": [
     {
      "antes": "crossed Greenland by dog sled and was",
@@ -677,8 +729,13 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "mike-oshea",
    "lingua": "es",
-   "antes_sha256": {},
-   "fieldData": {},
+   "antes_sha256": {
+    "resumo": "9d0903e713f71af4d5d9d30b9c9338b37a8f5164eab1e476a14f23bd5d15418e",
+    "corpo": "e42ad05c97840f40f9621b3f2a35c66f086921ff5f4ee6a96cdf3d8c6fcaca39"
+   },
+   "fieldData": {
+    "resumo": "Irlandés de Dingle, cruzó a pie la Patagonia y el Baikal congelado, atravesó Groenlandia con esquís y trineos de perros y voló Irlanda entera en paramotor."
+   },
    "trocas": [
     {
      "antes": "atravesó Groenlandia en trineo de perros y fue",
@@ -731,8 +788,13 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "mike-oshea",
    "lingua": "fr",
-   "antes_sha256": {},
-   "fieldData": {},
+   "antes_sha256": {
+    "resumo": "09e98eb2dbd9cbfc81a135d534ca1d18e0f34456a06912cd9ab4a6e3b5452115",
+    "corpo": "8fb29c6cdc16f07c2ddabbcfb529c8c07cd5f29e8f8b7a8039774da512faeb0d"
+   },
+   "fieldData": {
+    "resumo": "Irlandais de Dingle, il a traversé à pied la Patagonie et le Baïkal gelé, franchi le Groenland à ski avec des chiens de traîneau et survolé toute l’Irlande en paramoteur."
+   },
    "trocas": [
     {
      "antes": "franchi le Groenland en traîneau et a été",

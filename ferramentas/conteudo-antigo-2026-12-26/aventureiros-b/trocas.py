@@ -22,7 +22,7 @@ T['alexandre-socci'] = [
 ('Segurança: frase curta, tirada do aviso da WAS já aprovado para "Caiaque vs Lava" (26/12, 13h13). Fonte aberta: [USGS, 28/7/2016](https://www.usgs.gov/news/volcano-watch-beware-perilous-beauty-lava-entering-ocean)', {
  'pt': ("a lava do Kilauea encontrava o mar. A imagem", "a lava do Kilauea encontrava o mar. Não repita: a lava que entra no mar solta vapor ácido e pode causar explosões. A imagem"),
  'en': ("Kilauea’s lava met the sea. The image", "Kilauea’s lava met the sea. Do not try this: lava entering the ocean gives off acidic steam and can cause explosions. The image"),
- 'es': ("la lava del Kilauea llegaba al mar. La imagen", "la lava del Kilauea llegaba al mar. No lo repita: la lava que entra en el mar desprende vapor ácido y puede causar explosiones. La imagen"),
+ 'es': ("la lava del Kilauea llegaba al mar. La imagen", "la lava del Kilauea llegaba al mar. No lo repitas: la lava que entra en el mar desprende vapor ácido y puede causar explosiones. La imagen"),
  'fr': ("la lave du Kīlauea rejoignait la mer. L’image", "la lave du Kīlauea rejoignait la mer. À ne pas imiter : la lave qui entre dans la mer dégage une vapeur acide et peut provoquer des explosions. L’image")}),
 ('O português diz "tubarões-martelo"; inglês e francês davam uma espécie que ele não citou', {
  'en': ("as well as great hammerheads and wild dolphins", "as well as hammerhead sharks and wild dolphins"),
@@ -68,7 +68,7 @@ T['beto-pandiani'] = [
  'fr': ("dans le magazine UNQUIET, en 2022", "dans le magazine UNQUIET, en 2022 (traduction de la WAS)")}),
 ('Descrição nos dados estruturados, igual à nova descrição de busca', {
  'pt': ("o Pacífico, o Atlântico e a Passagem Noroeste em catamarãs sem cabine. Rotas, mapas e linha do tempo.", "o Pacífico e o Atlântico e navegou pela Passagem Noroeste em catamarãs sem cabine. Rotas e mapas."),
- 'en': ("the Pacific, the Atlantic and the Northwest Passage in cabinless catamarans. Routes, maps and timeline.", "the Pacific and the Atlantic and sailed through the Northwest Passage in cabinless catamarans. Routes and maps."),
+ 'en': ("the Pacific, the Atlantic and the Northwest Passage in cabinless catamarans. Routes, maps and timeline.", "the Pacific and the Atlantic and sailed the Northwest Passage to Arctic Bay in cabinless catamarans. With maps."),
  'es': ("el Pacífico, el Atlántico y el Paso del Noroeste en catamaranes sin cabina. Rutas, mapas y cronología.", "el Pacífico y el Atlántico y navegó por el Paso del Noroeste en catamaranes sin cabina. Rutas y mapas."),
  'fr': ("le Pacifique, l’Atlantique et le passage du Nord-Ouest en catamarans sans cabine. Routes, cartes et chronologie.", "le Pacifique et l’Atlantique, et navigué dans le passage du Nord-Ouest en catamarans sans cabine.")}),
 ]
@@ -105,8 +105,11 @@ T['igor-bely'] = [
  'en': ("after about 3,100 kilometres through the Northwest Passage, with no support boat.", "after about 3,100 kilometres through the Northwest Passage, by the expedition’s own count, with no support boat."),
  'es': ("tras unos 3.100 kilómetros por el Paso del Noroeste, sin barco de apoyo.", "tras unos 3.100 kilómetros por el Paso del Noroeste, según la expedición, sin barco de apoyo."),
  'fr': ("après environ 3 100 kilomètres dans le passage du Nord-Ouest, sans bateau d’assistance.", "après environ 3 100 kilomètres dans le passage du Nord-Ouest, selon l’expédition, sans bateau d’assistance.")}),
-('Inglês: "crossing of" dá a passagem por completa', {
- 'en': ("about Igor and Beto’s crossing of the Northwest Passage", "about Igor and Beto’s voyage through the Northwest Passage")}),
+('A viagem parou em Arctic Bay: "viagem", como no perfil do Beto (segunda leitura: antes só o inglês mudava)', {
+ 'pt': ("completo sobre a travessia de Igor e Beto pela Passagem Noroeste", "completo sobre a viagem de Igor e Beto pela Passagem Noroeste"),
+ 'en': ("about Igor and Beto’s crossing of the Northwest Passage", "about Igor and Beto’s voyage through the Northwest Passage"),
+ 'es': ("completo sobre la travesía de Igor y Beto por el Paso del Noroeste", "completo sobre el viaje de Igor y Beto por el Paso del Noroeste"),
+ 'fr': ("complet sur la traversée d’Igor et Beto par le passage du Nord-Ouest", "complet sur le voyage d’Igor et Beto dans le passage du Nord-Ouest")}),
 ('O endereço nos dados estruturados era o antigo, com "belly"; o certo desde 15/12 é igor-bely', {
  'pt': ("exploradores/igor-belly", "exploradores/igor-bely"), 'en': ("exploradores/igor-belly", "exploradores/igor-bely"),
  'es': ("exploradores/igor-belly", "exploradores/igor-bely"), 'fr': ("exploradores/igor-belly", "exploradores/igor-bely")}),
@@ -189,3 +192,9 @@ SEO = {
  'es': ("Nacido en un velero en la Reunión, Igor Bely hizo más de 20 expediciones polares y cruzó con Beto Pandiani el Pacífico, el Atlántico y el Paso del Noroeste.", "Nacido en un velero, Igor Bely hizo más de 20 expediciones polares. Con Beto Pandiani cruzó el Pacífico y el Atlántico y navegó por el Paso del Noroeste."),
  'fr': ("Né sur un voilier à La Réunion, Igor Bely a mené plus de 20 expéditions polaires et traversé avec Beto Pandiani le Pacifique, l’Atlantique et le Nord-Ouest.", "Né sur un voilier, Igor Bely a mené plus de 20 expéditions polaires. Avec Beto Pandiani, il a traversé deux océans et navigué dans le passage du Nord-Ouest.")},
 }
+# Segunda leitura (26/12/2026): resumo do cartão, lido no backup do teste
+RESUMO = {'mike-oshea': {
+ 'pt': ("atravessou a Groenlândia de trenó e voou", "atravessou a Groenlândia com esquis e trenós de cães e voou"),
+ 'en': ("Greenland by dog sled and flew", "Greenland on skis with dog sleds and flew"),
+ 'es': ("atravesó Groenlandia en trineo y voló", "atravesó Groenlandia con esquís y trineos de perros y voló"),
+ 'fr': ("franchi le Groenland en traîneau et survolé", "franchi le Groenland à ski avec des chiens de traîneau et survolé")}}
