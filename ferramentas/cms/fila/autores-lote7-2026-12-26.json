@@ -224,10 +224,10 @@
    "slug": "rapha-raine",
    "lingua": "pt",
    "antes_sha256": {
-    "sobre-o-autor": "fe9ed76c1c806edbe60c64c1d5190c2938c4fa3f318ab7430d1fe4175d2544e4"
+    "sobre-o-autor": "566273ba02aff338d657679d0fd1e35f78fa1974f10d7fdb03ffd39a6282419a"
    },
    "fieldData": {
-    "sobre-o-autor": "Rapha Raine é montanhista, escalador e instrutor de escalada em rocha certificado pela AGUIPERJ desde 2009. Mestre em Ciências Ambientais e turismólogo especialista em turismo de aventura, também é palestrante e treinador corporativo em habilidades comportamentais (soft skills). Foi docente de turismo por 12 anos e conta com apoio da Deuter, Innova Safety e SubSub Equipamentos de Aventura."
+    "sobre-o-autor": "Rapha Raine é montanhista, escalador e instrutor de escalada em rocha certificado pela AGUIPERJ desde 2009. Mestre em Ciências Ambientais e turismólogo especialista em turismo de aventura, também é palestrante e treinador corporativo em habilidades comportamentais (soft skills). Foi docente de turismo por 12 anos e conta com apoio da Deuter, Innova Safety e SubSub Equipamentos de Aventura.\n"
    }
   },
   {
@@ -332,10 +332,10 @@
    "slug": "sanner-moraes",
    "lingua": "pt",
    "antes_sha256": {
-    "sobre-o-autor": "371692023a79f6ec7c1323ece5637f4041b334226bf6f0dd64dd7651a30a0ace"
+    "sobre-o-autor": "873a0e7b75d3199bce704d3d2f3a08eb2d91da86c6627f53fffb0f127a150122"
    },
    "fieldData": {
-    "sobre-o-autor": "Com mais de 20 anos de aventuras, em especial no canionismo, Sanner Moraes começou a registrá-las em fotos e vídeos. Produziu por 7 anos seguidos seu programa de TV sobre aventuras. O base jump é outra vertente que produz há algum tempo, e sua nova paixão, o paraquedismo, permitiu-lhe gravar o então recorde sul-americano de maior número de saltos de paraquedas em um dia (107 saltos)."
+    "sobre-o-autor": "Com mais de 20 anos de aventuras, em especial no canionismo, Sanner Moraes começou a registrá-las em fotos e vídeos.\nProduziu por 7 anos seguidos seu programa de TV sobre aventuras. O base jump é outra vertente que produz há algum tempo, e sua nova paixão, o paraquedismo, permitiu-lhe gravar o então recorde sul-americano de maior número de saltos de paraquedas em um dia (107 saltos)."
    }
   },
   {
@@ -344,10 +344,10 @@
    "slug": "sanner-moraes",
    "lingua": "en",
    "antes_sha256": {
-    "sobre-o-autor": "53fd9c1897a0cd90edbbee094ea565b87d90cc5fdbb70a6078999843b2bb15da"
+    "sobre-o-autor": "61351ed495f5efc6d19356df91307b890cec5a0f67deb528ddc57ca2dc0d281f"
    },
    "fieldData": {
-    "sobre-o-autor": "With more than 20 years of adventures, especially canyoning, Sanner Moraes began recording them in photos and video. He produced his own adventure TV programme for 7 years in a row. BASE jumping is another field he has been filming for some time, and his new passion, skydiving, allowed him to film the then South American record for the most parachute jumps in a single day (107 jumps)."
+    "sobre-o-autor": "With more than 20 years of adventures, especially canyoning, Sanner Moraes began recording them in photos and video.\nHe produced his own adventure TV programme for 7 years in a row. BASE jumping is another field he has been filming for some time, and his new passion, skydiving, allowed him to film the then South American record for the most parachute jumps in a single day (107 jumps)."
    }
   },
   {
@@ -356,10 +356,10 @@
    "slug": "sanner-moraes",
    "lingua": "es",
    "antes_sha256": {
-    "sobre-o-autor": "1e22d137cac48b25ad92895bf17c7138dee3b9b10a926d3ddc7c85befbaa06cd"
+    "sobre-o-autor": "c88021ea7b9236c491c6fb1390dc263ef30cba3969dae7a7b8631699ecd4508c"
    },
    "fieldData": {
-    "sobre-o-autor": "Con más de 20 años de aventuras, en especial en el barranquismo, Sanner Moraes empezó a registrarlas en fotos y vídeos. Produjo su programa de televisión de aventuras durante 7 años seguidos. El salto BASE es otra vertiente que filma desde hace tiempo, y su nueva pasión, el paracaidismo, le permitió grabar el entonces récord sudamericano de saltos en paracaídas en un día (107 saltos)."
+    "sobre-o-autor": "Con más de 20 años de aventuras, en especial en el barranquismo, Sanner Moraes empezó a registrarlas en fotos y vídeos.\nProdujo su programa de televisión de aventuras durante 7 años seguidos. El salto BASE es otra vertiente que filma desde hace tiempo, y su nueva pasión, el paracaidismo, le permitió grabar el entonces récord sudamericano de saltos en paracaídas en un día (107 saltos)."
    }
   },
   {
@@ -368,10 +368,10 @@
    "slug": "sanner-moraes",
    "lingua": "fr",
    "antes_sha256": {
-    "sobre-o-autor": "3eaf3d2fd414723701aff15091466aa73b89097d8cfa549e78930d1d345b2adc"
+    "sobre-o-autor": "d59b43609ef366c92821645bebb09bf282549edc5a18f9e925ff076f1054e722"
    },
    "fieldData": {
-    "sobre-o-autor": "Après plus de 20 ans d’aventures, surtout en canyonisme, Sanner Moraes a commencé à les filmer et à les photographier. Il a produit pendant 7 ans de suite son émission de télévision sur l’aventure. Il filme aussi le base jump depuis quelque temps, et sa nouvelle passion, le parachutisme, lui a permis de filmer le record sud-américain d’alors de sauts en parachute en un jour (107 sauts)."
+    "sobre-o-autor": "Après plus de 20 ans d’aventures, surtout en canyonisme, Sanner Moraes a commencé à les filmer et à les photographier.\nIl a produit pendant 7 ans de suite son émission de télévision sur l’aventure. Il filme aussi le base jump depuis quelque temps, et sa nouvelle passion, le parachutisme, lui a permis de filmer le record sud-américain d’alors de sauts en parachute en un jour (107 sauts)."
    }
   },
   {

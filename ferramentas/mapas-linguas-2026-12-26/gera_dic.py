@@ -17,7 +17,7 @@ for l in open('cavernas-fr.txt',encoding='utf8'): # camada Cavernas: nunca teve 
     else: MAN[a]=['=','=',b]
 def num(t,l):
     if l=='en': return re.sub(r'(?<![\d.,])(\d{1,3})\.(\d{3})(?![\d])',r'\1,\2',re.sub(r'(\d),(\d)(?!\d\d)',r'\1.\2',t))
-    if l=='fr': return re.sub(r'(?<![\d.,])(\d{1,3})\.(\d{3})(?![\d])','\\1\u202f\\2',t)
+    if l=='fr': return re.sub(r'(?<![\d.,])(\d{1,3})\.(\d{3})(?![\d])','\\1\u00a0\\2',t)
     return t
 R=[(r'^(Rio|rio|RIO) (?!DE JANEIRO)([^≈–(].*)$',lambda a,x:{'en':x+' '+{'Rio':'River','rio':'River','RIO':'RIVER'}[a],'es':{'Rio':'Río','rio':'río','RIO':'RÍO'}[a]+' '+x,'fr':{'Rio':'Rivière','rio':'rivière','RIO':'RIVIÈRE'}[a]+' '+x}),
    (r'^(Lago|LAGO) (?!de |del |do )(.+)$',lambda a,x:{'en':('Lake ' if a=='Lago' else 'LAKE ')+x,'es':a+' '+x,'fr':('Lac ' if a=='Lago' else 'LAC ')+x}),
@@ -44,7 +44,7 @@ if __name__=='__main__':
             if hit(t): prop.append(t)
         r={l:num(v,l) if v==t or o=='regra' else (v.replace('\u00a0','\u00a0')) for l,v in r.items()}
         # francês: espaço fino nos milhares escritos à mão
-        r['fr']=re.sub(r'(?<!\d)(\d{1,3})[ \u00a0](\d{3})(?!\d)','\\1\u202f\\2',r['fr'])
+        r['fr']=re.sub(r'(?<!\d)(\d{1,3})[ \u00a0](\d{3})(?!\d)','\\1\u00a0\\2',r['fr'])
         r['fr']=re.sub(r' ([:;»])','\u00a0\\1',r['fr']).replace('« ','«\u00a0')
         if any(r[l]!=t for l in LG): D[t]=[r[l] if r[l]!=t else 0 for l in LG]; orig[o]+=1
         if o=='site': sofr.append((t,r))

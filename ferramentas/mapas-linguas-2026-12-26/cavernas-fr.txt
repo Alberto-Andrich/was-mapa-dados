@@ -21,7 +21,7 @@ Gruta de Ubajara|Grotte d’Ubajara
 Caverna Aroe Jari|Grotte Aroe Jari
 Gruta de Botuverá|Grotte de Botuverá
 Novo México|Nouveau-Mexique
-Waikato, Ilha Norte|Waikato, Île du Nord
+Waikato, Ilha Norte|Waikato, île du Nord
 Carso|Karst
 Werfen, Salzburgo|Werfen, Salzbourg
 Genga, Marcas|Genga, Marches
@@ -78,7 +78,7 @@ No Carso de Trieste, perto da fronteira com a Eslovênia.|Dans le Karst de Tries
 No Parque Nacional Gunung Mulu, em Bornéu.|Dans le parc national du Gunung Mulu, à Bornéo.
 No Vale do Ribeira, entre Iporanga e Apiaí, a cerca de 320 km de São Paulo.|Dans la vallée du Ribeira, entre Iporanga et Apiaí, à environ 320 km de São Paulo.
 No Parque Estadual Caverna do Diabo, em Eldorado, no Vale do Ribeira.|Dans le parc d’État Caverna do Diabo, à Eldorado, dans la vallée du Ribeira.
-No Parque Estadual de Terra Ronca, no nordeste de Goiás, na divisa com a Bahia.|Dans le parc d’État de Terra Ronca, au nord-est du Goiás, à la limite de la Bahia.
+No Parque Estadual de Terra Ronca, no nordeste de Goiás, na divisa com a Bahia.|Dans le parc d’État de Terra Ronca, dans le nord-est du Goiás, à la limite de l’État de Bahia.
 Em Bonito, na Serra da Bodoquena.|À Bonito, dans la Serra da Bodoquena.
 A 23 km do centro de Bonito.|À 23 km du centre de Bonito.
 No Parque Nacional Cavernas do Peruaçu, no norte de Minas Gerais.|Dans le parc national Cavernas do Peruaçu, dans le nord du Minas Gerais.
@@ -86,8 +86,8 @@ A cerca de 5 km de Cordisburgo e 143 km de Belo Horizonte.|À environ 5 km de Co
 No Parque Estadual do Sumidouro, a cerca de 50 km de Belo Horizonte.|Dans le parc d’État du Sumidouro, à environ 50 km de Belo Horizonte.
 Em Iraquara, no norte da Chapada Diamantina.|À Iraquara, dans le nord de la Chapada Diamantina.
 Em Itaetê, perto do povoado de Rosely Nunes.|À Itaetê, près du village de Rosely Nunes.
-Em Campo Formoso, no sertão da Bahia, perto do povoado de Lage dos Negros.|À Campo Formoso, dans le sertão de la Bahia, près du village de Lage dos Negros.
-Na beira do rio São Francisco, no oeste da Bahia.|Au bord du São Francisco, dans l’ouest de la Bahia.
+Em Campo Formoso, no sertão da Bahia, perto do povoado de Lage dos Negros.|À Campo Formoso, dans le sertão de Bahia, près du village de Lage dos Negros.
+Na beira do rio São Francisco, no oeste da Bahia.|Au bord du São Francisco, dans l’ouest de l’État de Bahia.
 Na encosta da serra da Ibiapaba, a cerca de 320 km de Fortaleza.|Sur le versant de la Serra da Ibiapaba, à environ 320 km de Fortaleza.
 No sudeste do Piauí, perto de São Raimundo Nonato.|Dans le sud-est du Piauí, près de São Raimundo Nonato.
 A 46 km da cidade de Chapada dos Guimarães.|À 46 km de la ville de Chapada dos Guimarães.

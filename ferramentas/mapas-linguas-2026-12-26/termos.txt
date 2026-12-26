@@ -76,11 +76,11 @@ Cataratas da Lobé|Lobé Falls|Cataratas de la Lobé|Chutes de la Lobé
 Cataratas do Iguaçu|Iguaçu Falls|Cataratas del Iguazú|Chutes d’Iguaçu
 Cataratas dos Couros|Couros Falls|Cataratas dos Couros|Chutes dos Couros
 Caverna Denisova|Denisova Cave|Cueva de Denísova|Grotte de Denisova
-Caverna do Diabo|Devil’s Cave|Cueva del Diablo|Grotte du Diable
+Caverna do Diabo|Caverna do Diabo (Devil’s Cave)|Caverna do Diabo (Cueva del Diablo)|Caverna do Diabo (grotte du Diable)
 Centro Cultural|Cultural Centre|=|Centre culturel
 Centro Histórico|Historic Centre|=|Centre historique
-Centro de Visitantes|Visitor Center|=|Centre des visiteurs
-Centro de Visitantes argentino|Argentine Visitor Center|=|Centre des visiteurs argentin
+Centro de Visitantes|Visitor Centre|=|Centre des visiteurs
+Centro de Visitantes argentino|Argentine Visitor Centre|=|Centre des visiteurs argentin
 Centro de esqui|Ski centre|Centro de esquí|Station de ski
 Centro de visitantes|Visitor centre|=|Centre des visiteurs
 Centro do Rio|Downtown Rio|Centro de Río|Centre de Rio
@@ -133,7 +133,7 @@ Estação de Mônaco|Monaco station|Estación de Mónaco|Gare de Monaco
 Estação que mede o ar do Ártico para acompanhar as mudanças do clima.|||Station qui mesure l’air de l’Arctique pour suivre les changements du climat.
 Estrada (traçado esquemático)|Road (schematic)|Carretera (trazado esquemático)|Route (tracé schématique)
 Estrada D429 (esquema)|D429 road (schematic)|Carretera D429 (esquema)|Route D429 (schéma)
-Estrada aberta o ano todo, com tempo bom|Road open all year, weather permitting|Carretera abierta todo el año, con buen tiempo|Route ouverte toute l’année, par beau temps
+Estrada aberta o ano todo, com tempo bom|Road open all year, weather permitting|Carretera abierta todo el año, si el tiempo lo permite|Route ouverte toute l’année, si la météo le permet
 Estrada da Borda Norte, fechada no inverno|North Rim road, closed in winter|Carretera del Borde Norte, cerrada en invierno|Route de la rive nord, fermée en hiver
 Estrada de Cusco a Atalaya (traçado esquemático)|Road from Cusco to Atalaya (schematic)|Carretera de Cusco a Atalaya (trazado esquemático)|Route de Cusco à Atalaya (tracé schématique)
 Estrada do Lago Moraine, sem carros particulares|Moraine Lake road, no private cars|Carretera del lago Moraine, sin autos particulares|Route du lac Moraine, sans voitures particulières
@@ -179,7 +179,7 @@ Ilha Padar|Padar Island|Isla Padar|Île de Padar
 Ilha Rinca (Loh Buaya)|Rinca Island (Loh Buaya)|Isla Rinca (Loh Buaya)|Île de Rinca (Loh Buaya)
 Ilha San Martín|San Martín Island|Isla San Martín|Île San Martín
 Ilha do Bazaruto|Bazaruto Island|Isla de Bazaruto|Île de Bazaruto
-Ilhas (OSM); 97% da terra é parque nacional|Islands (OSM); 97% of the land is national park|Islas (OSM); el 97 % de la tierra es parque nacional|Îles (OSM) ; 97 % des terres sont en parc national
+Ilhas (OSM); 97% da terra é parque nacional|Islands (OSM); 97% of the land is national park|Islas (OSM); el 97 % de la superficie terrestre es parque nacional|Îles (OSM) ; 97 % des terres sont en parc national
 Isla de los Estados|Isla de los Estados (Staten Island)|=|Île des États
 Italian Base Camp|=|Campo base italiano|Camp de base italien
 JAN–MAR parição nas planícies do sul|JAN–MAR calving on the southern plains|ENE–MAR partos en las llanuras del sur|JANV.–MARS mises bas dans les plaines du sud
@@ -228,7 +228,7 @@ Loh Liang (Ilha de Komodo)|Loh Liang (Komodo Island)|Loh Liang (isla de Komodo)|
 MAI–JUN Corredor Oeste e rio Grumeti|MAY–JUN Western Corridor and Grumeti River|MAY–JUN Corredor Oeste y río Grumeti|MAI–JUIN Corridor ouest et rivière Grumeti
 MASAI MARA (QUÊNIA)|MASAI MARA (KENYA)|MASAI MARA (KENIA)|MASAI MARA (KENYA)
 MOÇAMBIQUE|MOZAMBIQUE|MOZAMBIQUE|MOZAMBIQUE
-Maciço do Chimantá|Chimantá Massif|Macizo de Chimantá|Massif du Chimantá
+Maciço do Chimantá|Chimantá Massif|Macizo del Chimantá|Massif du Chimantá
 Mancha Blanca (centro de visitantes)|Mancha Blanca (visitor centre)|=|Mancha Blanca (centre des visiteurs)
 Mandacaru (farol)|Mandacaru (lighthouse)|Mandacaru (faro)|Mandacaru (phare)
 Mar Egeu|Aegean Sea|Mar Egeo|Mer Égée
@@ -244,7 +244,7 @@ Mina de Grasberg|Grasberg mine|=|Mine de Grasberg
 Mirante das dunas de Kata Tjuta|Kata Tjuta dune viewing area|Mirador de las dunas de Kata Tjuta|Belvédère des dunes de Kata Tjuta
 Mirante de Tres Cruces|Tres Cruces viewpoint|Mirador de Tres Cruces|Belvédère de Tres Cruces
 Mirante da Janela|Janela viewpoint|Mirador da Janela|Belvédère da Janela
-Mirante do pan|Pan viewpoint|Mirador del pan|Belvédère du pan
+Mirante do pan|Pan viewpoint|Mirador del salar|Belvédère de la cuvette salée
 Mirante do pôr do sol|Sunset viewing area|Mirador del atardecer|Belvédère du coucher du soleil
 Montale (3ª torre)|Montale (3rd tower)|=|Montale (3e tour)
 Montanha Tianmen|Tianmen Mountain|Montaña Tianmen|Mont Tianmen
@@ -287,7 +287,7 @@ PARQUE NACIONAL DO IGUAÇU|IGUAÇU NATIONAL PARK|PARQUE NACIONAL DO IGUAÇU|PARC
 PARQUE NACIONAL DO ITATIAIA o primeiro do Brasil, criado em 1937|ITATIAIA NATIONAL PARK the first in Brazil, created in 1937|PARQUE NACIONAL DE ITATIAIA el primero de Brasil, creado en 1937|PARC NATIONAL D’ITATIAIA le premier du Brésil, créé en 1937
 PARQUE NACIONAL DO KILIMANJARO 1.688 km² · desde 1973|KILIMANJARO NATIONAL PARK 1,688 km² · since 1973|PARQUE NACIONAL DEL KILIMANJARO 1.688 km² · desde 1973|PARC NATIONAL DU KILIMANDJARO 1 688 km² · depuis 1973
 PARQUE NACIONAL DO LIMPOPO Moçambique|LIMPOPO NATIONAL PARK Mozambique|PARQUE NACIONAL DEL LIMPOPO Mozambique|PARC NATIONAL DU LIMPOPO Mozambique
-PARQUE NACIONAL DO MANU zona núcleo: fechada a visitantes|MANU NATIONAL PARK core zone: closed to visitors|PARQUE NACIONAL DEL MANU zona núcleo: cerrada a visitantes|PARC NATIONAL DU MANÚ zone centrale : fermée aux visiteurs
+PARQUE NACIONAL DO MANU zona núcleo: fechada a visitantes|MANU NATIONAL PARK core zone: closed to visitors|PARQUE NACIONAL DEL MANU zona núcleo: cerrada a visitantes|PARC NATIONAL DU MANU zone centrale : fermée aux visiteurs
 PARQUE NACIONAL DO PANTANAL MATOGROSSENSE|PANTANAL MATOGROSSENSE NATIONAL PARK|PARQUE NACIONAL DEL PANTANAL MATOGROSSENSE|PARC NATIONAL DU PANTANAL MATOGROSSENSE
 PARQUE NACIONAL ETOSHA 22.270 km² · protegido desde 1907|ETOSHA NATIONAL PARK 22,270 km² · protected since 1907|PARQUE NACIONAL ETOSHA 22.270 km² · protegido desde 1907|PARC NATIONAL D’ETOSHA 22 270 km² · protégé depuis 1907
 PARQUE NACIONAL IGUAZÚ|IGUAZÚ NATIONAL PARK|=|PARC NATIONAL IGUAZÚ
@@ -322,7 +322,7 @@ Parque Nacional de Yellowstone (OSM)|Yellowstone National Park (OSM)|=|Parc nati
 Parque Nacional de Yosemite (OSM)|Yosemite National Park (OSM)|=|Parc national de Yosemite (OSM)
 Parque Nacional do Grand Canyon (OSM)|Grand Canyon National Park (OSM)|Parque Nacional del Gran Cañón (OSM)|Parc national du Grand Canyon (OSM)
 Parque Nacional do Kilimanjaro (OSM)|Kilimanjaro National Park (OSM)|Parque Nacional del Kilimanjaro (OSM)|Parc national du Kilimandjaro (OSM)
-Parque Nacional do Manu (OSM)|Manu National Park (OSM)|Parque Nacional del Manu (OSM)|Parc national du Manú (OSM)
+Parque Nacional do Manu (OSM)|Manu National Park (OSM)|Parque Nacional del Manu (OSM)|Parc national du Manu (OSM)
 Parque Nacional do Serengeti (OSM)|Serengeti National Park (OSM)|Parque Nacional del Serengeti (OSM)|Parc national du Serengeti (OSM)
 Parque Nacional dos Lagos de Plitvice (OSM)|Plitvice Lakes National Park (OSM)|Parque Nacional de los Lagos de Plitvice (OSM)|Parc national des lacs de Plitvice (OSM)
 Parque das Aves|Parque das Aves (Bird Park)|Parque das Aves (Parque de las Aves)|Parque das Aves (parc aux oiseaux)
@@ -339,7 +339,7 @@ Península Antártica|Antarctic Peninsula|=|Péninsule Antarctique
 Península de Kenai|Kenai Peninsula|=|Péninsule de Kenai
 Península de Kola|Kola Peninsula|=|Péninsule de Kola
 Pequena Diomedes|Little Diomede|Diómedes Menor|Petite Diomède
-Pererov (passagem fechada)|Pererov (crossing closed)|Pererov (paso cerrado)|Pererov (passage fermé)
+Pererov (passagem fechada)|Pererov (border crossing closed)|Pererov (paso fronterizo cerrado)|Pererov (poste-frontière fermé)
 Pico Margherita (5.109 m)|Margherita Peak (5,109 m)|=|Pic Marguerite (5 109 m)
 Pico Peleaga|Peleaga Peak|=|Pic Peleaga
 Pico Retezat|Retezat Peak|=|Pic Retezat
@@ -368,7 +368,7 @@ Poço de Kola|Kola Borehole|Pozo de Kola|Forage de Kola
 Praia do Larvotto|Larvotto Beach|Playa de Larvotto|Plage du Larvotto
 QUÊNIA Amboseli fica a 40 km ao norte|KENYA Amboseli is 40 km to the north|KENIA Amboseli está a 40 km al norte|KENYA Amboseli est à 40 km au nord
 Quedas Sutherland|Sutherland Falls|Cataratas Sutherland|Chutes Sutherland
-RESERVA|RESERVE|=|RÉSERVE
+RESERVA|PRESERVE|=|RÉSERVE
 RESERVA DE CAÇA DE MOREMI ~4.900 km² · criada pelos BaTawana em 1963|MOREMI GAME RESERVE ~4,900 km² · created by the BaTawana in 1963|RESERVA DE CAZA DE MOREMI ~4.900 km² · creada por los batawana en 1963|RÉSERVE DE GIBIER DE MOREMI ~4 900 km² · créée par les BaTawana en 1963
 RIO COLORADO|COLORADO RIVER|RÍO COLORADO|FLEUVE COLORADO
 Rakhiot Base Camp|=|Campo base de Rakhiot|Camp de base de Rakhiot
@@ -417,9 +417,9 @@ Salto de 80 m|80 m waterfall|=|Chute de 80 m
 Salto Ángel|Angel Falls|=|Salto Ángel
 Sarektjåhkkå 2.089 m, 2º pico da Suécia|Sarektjåhkkå 2,089 m, Sweden’s 2nd highest peak|Sarektjåhkkå 2.089 m, 2.º pico de Suecia|Sarektjåhkkå 2 089 m, 2e sommet de Suède
 Sede do parque e aeroporto|Park HQ and airport|Sede del parque y aeropuerto|Siège du parc et aéroport
-Senhor do Bonfim|Bonfim Church|Iglesia del Bonfim|Église de Bonfim
+Senhor do Bonfim|Bonfim Church|Iglesia del Bonfim|Église du Bonfim
 Sete Lagos de Rila|Seven Rila Lakes|Siete Lagos de Rila|Sept lacs de Rila
-Sete Quedas (fim da travessia)|Sete Quedas (end of the crossing)|Sete Quedas (fin de la travesía)|Sete Quedas (fin de la traversée)
+Sete Quedas (fim da travessia)|Sete Quedas (end of the trek)|Sete Quedas (fin de la travesía)|Sete Quedas (fin de la traversée)
 Setor Las Torres|Las Torres sector|Sector Las Torres|Secteur Las Torres
 Skierffe 1.179 m, mirante|Skierffe 1,179 m, viewpoint|Skierffe 1.179 m, mirador|Skierffe 1 179 m, belvédère
 Smiltynė (balsa de Klaipėda)|Smiltynė (ferry from Klaipėda)|Smiltynė (ferri de Klaipėda)|Smiltynė (ferry de Klaipėda)
@@ -436,7 +436,7 @@ Tjentište (entrada e memorial)|Tjentište (entrance and memorial)|Tjentište (e
 Torla-Ordesa (ônibus)|Torla-Ordesa (bus)|Torla-Ordesa (autobús)|Torla-Ordesa (bus)
 Torre de refúgio (kulla)|Tower of refuge (kulla)|Torre de refugio (kulla)|Tour de refuge (kulla)
 Transpantaneira (terra)|Transpantaneira (dirt road)|Transpantaneira (tierra)|Transpantaneira (piste)
-Travessia a pé (traçado aproximado)|Crossing on foot (approximate route)|Travesía a pie (trazado aproximado)|Traversée à pied (tracé approximatif)
+Travessia a pé (traçado aproximado)|Trek on foot (approximate route)|Travesía a pie (trazado aproximado)|Traversée à pied (tracé approximatif)
 Trem Winnipeg–Churchill (~45 h)|Winnipeg–Churchill train (~45 h)|Tren Winnipeg–Churchill (~45 h)|Train Winnipeg–Churchill (~45 h)
 Trilha W (traçado esquemático)|W Trek (schematic)|Sendero W (trazado esquemático)|Trek W (tracé schématique)
 Trilha ao Monte Roraima|Trail to Mount Roraima|Sendero al monte Roraima|Sentier du mont Roraima
@@ -447,7 +447,7 @@ Trilha dos Carvalhos Reais|Royal Oaks Trail|Sendero de los Robles Reales|Sentier
 Trilhas (traçado esquemático)|Trails (schematic)|Senderos (trazado esquemático)|Sentiers (tracé schématique)
 Trilhas Bright Angel, Kaibab e North Kaibab (esquema)|Bright Angel, Kaibab and North Kaibab trails (schematic)|Senderos Bright Angel, Kaibab y North Kaibab (esquema)|Sentiers Bright Angel, Kaibab et North Kaibab (schéma)
 Trilhas do campo-base e de Gokyo|Base camp and Gokyo trails|Senderos del campo base y de Gokyo|Sentiers du camp de base et de Gokyo
-Trilhas dos Saltos e dos Cânions|Saltos and Cânions trails|Senderos dos Saltos y dos Cânions|Sentiers dos Saltos et dos Cânions
+Trilhas dos Saltos e dos Cânions|Saltos and Canyons trails|Senderos de los Saltos y de los Cañones|Sentiers des Saltos et des Canyons
 Trilhas principais (esquemáticas)|Main trails (schematic)|Senderos principales (esquemáticos)|Sentiers principaux (schématiques)
 Troncal 10, a estrada da Gran Sabana (traçado esquemático)|Troncal 10, the Gran Sabana road (schematic)|Troncal 10, la carretera de la Gran Sabana (trazado esquemático)|Troncal 10, la route de la Gran Sabana (tracé schématique)
 Usina de Itaipu|Itaipu Dam|Central de Itaipú|Barrage d’Itaipu
@@ -510,7 +510,7 @@ entrada nordeste|northeast entrance|entrada noreste|entrée nord-est
 entrada norte, aberta o ano todo|north entrance, open all year|entrada norte, abierta todo el año|entrée nord, ouverte toute l’année
 entrada oeste|west entrance|=|entrée ouest
 entrada principal do parque|main park entrance|entrada principal del parque|entrée principale du parc
-fechada desde a cheia de 2026|closed since the 2026 flood|cerrada desde la inundación de 2026|fermée depuis la crue de 2026
+fechada desde a cheia de 2026|closed since the 2026 flood|cerrado desde la inundación de 2026|fermé depuis la crue de 2026
 fechado em 2027|closed in 2027|cerrado en 2027|fermé en 2027
 fim da estrada, início dos barcos|end of the road, start of the boats|fin de la carretera, inicio de los barcos|fin de la route, départ des bateaux
 fim da estrada, milha 92|end of the road, mile 92|fin de la carretera, milla 92|fin de la route, mille 92
@@ -520,7 +520,7 @@ geleira Kahiltna, 2.200 m|Kahiltna Glacier, 2,200 m|glaciar Kahiltna, 2.200 m|gl
 início da Transpantaneira|start of the Transpantaneira|inicio de la Transpantaneira|début de la Transpantaneira
 início do W e do O|start of the W and the O|inicio de la W y la O|départ du W et du O
 kopjes e lodge|kopjes and lodge|kopjes y lodge|kopjes et lodge
-lagoa glacial e Praia dos Diamantes|glacier lagoon and Diamond Beach|laguna glaciar y Playa de los Diamantes|lagune glaciaire et plage de Diamants
+lagoa glacial e Praia dos Diamantes|glacier lagoon and Diamond Beach|laguna glaciar y Playa de los Diamantes|lagune glaciaire et plage des Diamants
 lagoas e garçais de barco|lagoons and heronries by boat|lagunas y garceros en barco|lagunes et héronnières en bateau
 lagos Ndutu e Masek|lakes Ndutu and Masek|lagos Ndutu y Masek|lacs Ndutu et Masek
 lagos · 4.790 m|lakes · 4,790 m|=|lacs · 4 790 m
@@ -552,7 +552,7 @@ três países no rio Limpopo|three countries on the Limpopo River|tres países e
 vale de Rapadalen rio Rapaätno|Rapadalen valley Rapaätno river|valle de Rapadalen río Rapaätno|vallée de Rapadalen rivière Rapaätno
 vila e pista de pouso|village and airstrip|pueblo y pista de aterrizaje|village et piste d’atterrissage
 vila, lagoa e pista de pouso|village, lagoon and airstrip|pueblo, laguna y pista de aterrizaje|village, lagune et piste d’atterrissage
-voltado para o Atlântico; agitado quase o ano todo|facing the Atlantic; rough almost all year|de cara al Atlántico; agitado casi todo el año|face à l’Atlantique ; agité presque toute l’année
+voltado para o Atlântico; agitado quase o ano todo|facing the Atlantic; rough almost all year|de cara al Atlántico; agitado casi todo el año|face à l’Atlantique ; agitée presque toute l’année
 voltado para o continente; calmo de abril a novembro|facing the mainland; calm from April to November|de cara al continente; en calma de abril a noviembre|face au continent ; calme d’avril à novembre
 voos panorâmicos e expedições|scenic flights and expeditions|vuelos panorámicos y expediciones|vols panoramiques et expéditions
 ← Serra das Confusões: ≈ 100 km a oeste|← Serra das Confusões: ≈ 100 km to the west|← Serra das Confusões: ≈ 100 km al oeste|← Serra das Confusões : ≈ 100 km à l’ouest
@@ -627,14 +627,14 @@ Oceania|Oceania|Oceanía|Océanie
 Oriente Médio|Middle East|Oriente Medio|Moyen-Orient
 Polo Sul geográfico|Geographic South Pole|Polo Sur geográfico|Pôle Sud géographique
 Polo Norte geográfico|Geographic North Pole|=|Pôle Nord géographique
-Rio Iguaçu|Iguaçu River|Río Iguazú|Fleuve Iguaçu
-RIO IGUAÇU|IGUAÇU RIVER|RÍO IGUAZÚ|FLEUVE IGUAÇU
+Rio Iguaçu|Iguaçu River|Río Iguazú|Rivière Iguaçu
+RIO IGUAÇU|IGUAÇU RIVER|RÍO IGUAZÚ|RIVIÈRE IGUAÇU
 Monte Perdido|=|=|Mont Perdu
 Monte Titano|Mount Titano|=|Mont Titan
 Monte Pissis|=|=|Mont Pissis
 Monte Solaro|=|=|Mont Solaro
 Monte Albán|=|=|=
-Monte Loura|=|=|=
+Monte Loura|Mount Loura|=|Mont Loura
 Monte Camarões|Mount Cameroon|Monte Camerún|Mont Cameroun
 LAGO DEL TORO|=|=|=
 Sete Quedas|=|=|=
@@ -642,7 +642,7 @@ São Jorge|=|=|=
 Duna Branca|White Dune|Duna Blanca|Dune blanche
 Nigéria|Nigeria|Nigeria|Nigeria
 Em 2022, o Fraternidade cruzou o Estreito de Bering, contornou a Ponta Barrow e seguiu para leste rumo à Passagem Noroeste. Rota aproximada.|||En 2022, le Fraternidade a franchi le détroit de Béring, contourné la pointe Barrow et poursuivi vers l’est en direction du passage du Nord-Ouest. Tracé approximatif.
-O Kotik, veleiro construído por Oleg Bely no Brasil, fez sua primeira temporada antártica em 1990 e 1991. Desde então a rotina se repete verão após verão: saída de Ushuaia, o canal Beagle, o Cabo Horn, a Passagem de Drake e a ilha Deception. Em 1991 Aleixo Belov foi à Antártica a bordo, com Oleg no comando. Em 2003 o Kotik apoiou Beto Pandiani na travessia da Passagem de Drake. Desde 2015 o barco é comandado por Igor Bely. Rota aproximada.|||Le Kotik, voilier construit par Oleg Bely au Brésil, a fait sa première saison antarctique en 1990 et 1991. Depuis, la routine se répète été après été : départ d’Ushuaia, le canal Beagle, le cap Horn, le passage de Drake et l’île de la Déception. En 1991, Aleixo Belov est allé en Antarctique à bord, avec Oleg aux commandes. En 2003, le Kotik a accompagné Beto Pandiani dans la traversée du passage de Drake. Depuis 2015, le bateau est commandé par Igor Bely. Tracé approximatif.
+O Kotik, veleiro construído por Oleg Bely no Brasil, fez sua primeira temporada antártica em 1990 e 1991. Desde então a rotina se repete verão após verão: saída de Ushuaia, o canal Beagle, o Cabo Horn, a Passagem de Drake e a ilha Deception. Em 1991 Aleixo Belov foi à Antártica a bordo, com Oleg no comando. Em 2003 o Kotik apoiou Beto Pandiani na travessia da Passagem de Drake. Desde 2015 o barco é comandado por Igor Bely. Rota aproximada.|||Le Kotik, voilier construit par Oleg Bely au Brésil, a fait sa première saison antarctique en 1990 et 1991. Depuis, la routine se répète été après été : départ d’Ushuaia, le canal Beagle, le cap Horn, le passage de Drake et l’île de la Déception. En 1991, Aleixo Belov est allé en Antarctique à bord, avec Oleg aux commandes. En 2003, le Kotik a servi de bateau d’appui à Beto Pandiani pour la traversée du passage de Drake. Depuis 2015, le bateau est commandé par Igor Bely. Tracé approximatif.
 Em janeiro de 2014, Aleixo Belov saiu de Ushuaia no Fraternidade, junto com o Kotik dos Bely, pelo canal Beagle rumo ao Cabo Horn e à Passagem de Drake. Chegou à Península Antártica, onde visitou Port Lockroy e a estação Vernadsky. Rota aproximada.|||En janvier 2014, Aleixo Belov a quitté Ushuaia sur le Fraternidade, avec le Kotik des Bely, par le canal Beagle en direction du cap Horn et du passage de Drake. Il a atteint la péninsule Antarctique, où il a visité Port Lockroy et la station Vernadsky. Tracé approximatif.
 Parque Nacional da Chapada dos Guimarães||Parque Nacional de la Chapada dos Guimarães|
 Parque Nacional da Serra da Canastra||Parque Nacional de la Serra da Canastra|
@@ -653,3 +653,16 @@ Parque Nacional das Emas||Parque Nacional de las Emas|
 Parque Nacional do Caparaó||Parque Nacional de Caparaó|
 Parque Nacional do Pico da Neblina||Parque Nacional del Pico da Neblina|
 Lago Vitória|Lake Victoria|Lago Victoria|Lac Victoria
+Cascada de Basaseachi|Basaseachi Falls|=|Cascade de Basaseachi
+Chute de Ditinn|Ditinn Falls|Cascada de Ditinn|=
+Parc national de Taï|Taï National Park|Parque Nacional de Taï|=
+Reserva de la Biosfera Mariposa Monarca|Monarch Butterfly Biosphere Reserve|=|Réserve de biosphère du papillon monarque
+RIO DE JANEIRO|=|RÍO DE JANEIRO|=
+Laguna Ojo de Liebre|Ojo de Liebre Lagoon|=|Lagune Ojo de Liebre
+rio Limpopo|Limpopo River|río Limpopo|fleuve Limpopo
+Rio Preguiças|Preguiças River|Río Preguiças|Fleuve Preguiças
+Kona: mantas à noite|Kona: night manta dive|Kona: mantas de noche|Kona : raies manta de nuit
+Clima|Climate|=|Climat
+Aleixo Belov, 1980: Três Marias|=|=|Aleixo Belov, 1980 : Três Marias
+Aleixo Belov, 2022: Fraternidade|=|=|Aleixo Belov, 2022 : Fraternidade
+Fraternidade, 2014: Aleixo Belov|=|=|Fraternidade, 2014 : Aleixo Belov
