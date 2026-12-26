@@ -25,11 +25,18 @@ def api(metodo, caminho, corpo=None, falta_ok=False):
 if not TOK: raise SystemExit('falta o segredo WEBFLOW_TOKEN_CMS')
 d = json.load(open(arq)); col = d['colecao']; itens = d['itens']
 PESSOAIS = {'e-mail', 'email', 'e-mail-2', 'telefone', 'celular', 'whatsapp', 'endereco', 'data-de-nascimento', 'cpf', 'rg'}  # campos de pessoas: nunca entram na copia de seguranca
+import re as _re
+def pessoal(k):  # 26/12/2026: pega tambem telefone-para-informacoes, email-do-autor etc.
+    k = k.lower().replace('_', '-')
+    return k in PESSOAIS or any(p in ('email', 'telefone', 'celular', 'whatsapp', 'cpf', 'rg') for p in k.split('-')) or 'e-mail' in k
+def sem_email(v):  # e-mail de terceiros no meio do texto nao entra na copia; o item fica fora da trava (NAO GRAVE) e se grava por outro caminho
+    if not isinstance(v, str): return v
+    return _re.sub(r'[\w.+-]+@(?!worldadventuresociety\.org)[\w-]+(?:\.[\w-]+)+', '(e-mail fora da copia)', v)
 antes = []
 for it in itens:
     r = api('GET', f"/collections/{col}/items/{it['id']}?cmsLocaleId={it['cmsLocaleId']}", falta_ok=True)
     if r is None: it['_novo'] = True; antes.append({'id': it['id'], 'cmsLocaleId': it['cmsLocaleId'], 'novo': True}); print('falta a língua (será criada)', it['cmsLocaleId'], flush=True); time.sleep(1.1); continue
-    fd = {k: ('(fora da copia: dado pessoal, o repositorio e publico)' if v and k.lower().replace('_', '-') in PESSOAIS else v) for k, v in (r.get('fieldData') or {}).items()}  # 26/12/2026
+    fd = {k: ('(fora da copia: dado pessoal, o repositorio e publico)' if v and pessoal(k) else sem_email(v)) for k, v in (r.get('fieldData') or {}).items()}  # 26/12/2026
     antes.append({'id': it['id'], 'cmsLocaleId': it['cmsLocaleId'], 'fieldData': fd, 'isDraft': r.get('isDraft')})
     print('lido', it['id'], it['cmsLocaleId'], 'corpo atual:', len((r.get('fieldData') or {}).get('corpo') or ''), flush=True)
     time.sleep(1.1)
