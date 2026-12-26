@@ -1,0 +1,61 @@
+{
+ "colecao": "6b11bc15e113e6af2fe53f4d",
+ "itens": [
+  {
+   "id": "6b11bce80ccd28bf5f7c8bd3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "preparativos-kon-tiki",
+   "lingua": "pt",
+   "antes_sha256": {
+    "link-do-arquivo-de-video": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "forma-de-exibicao": "6245a7ffc77695315e4b7f1ec193ab7f04ab58582ba891c91253c4c81396db8d"
+   },
+   "fieldData": {
+    "link-do-arquivo-de-video": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/Preparativos_de_la_expedici%C3%B3n_Kon_Tiki.webm/Preparativos_de_la_expedici%C3%B3n_Kon_Tiki.webm.480p.vp9.webm",
+    "forma-de-exibicao": "2357bba238d36382ea0af31e7398e50b"
+   }
+  },
+  {
+   "id": "6b11bce80ccd28bf5f7c8bd3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "preparativos-kon-tiki",
+   "lingua": "en",
+   "antes_sha256": {
+    "link-do-arquivo-de-video": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "forma-de-exibicao": "6245a7ffc77695315e4b7f1ec193ab7f04ab58582ba891c91253c4c81396db8d"
+   },
+   "fieldData": {
+    "link-do-arquivo-de-video": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/Preparativos_de_la_expedici%C3%B3n_Kon_Tiki.webm/Preparativos_de_la_expedici%C3%B3n_Kon_Tiki.webm.480p.vp9.webm",
+    "forma-de-exibicao": "2357bba238d36382ea0af31e7398e50b"
+   }
+  },
+  {
+   "id": "6b11bce80ccd28bf5f7c8bd3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "preparativos-kon-tiki",
+   "lingua": "es",
+   "antes_sha256": {
+    "link-do-arquivo-de-video": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "forma-de-exibicao": "6245a7ffc77695315e4b7f1ec193ab7f04ab58582ba891c91253c4c81396db8d"
+   },
+   "fieldData": {
+    "link-do-arquivo-de-video": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/Preparativos_de_la_expedici%C3%B3n_Kon_Tiki.webm/Preparativos_de_la_expedici%C3%B3n_Kon_Tiki.webm.480p.vp9.webm",
+    "forma-de-exibicao": "2357bba238d36382ea0af31e7398e50b"
+   }
+  },
+  {
+   "id": "6b11bce80ccd28bf5f7c8bd3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "preparativos-kon-tiki",
+   "lingua": "fr",
+   "antes_sha256": {
+    "link-do-arquivo-de-video": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b",
+    "forma-de-exibicao": "6245a7ffc77695315e4b7f1ec193ab7f04ab58582ba891c91253c4c81396db8d"
+   },
+   "fieldData": {
+    "link-do-arquivo-de-video": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/4f/Preparativos_de_la_expedici%C3%B3n_Kon_Tiki.webm/Preparativos_de_la_expedici%C3%B3n_Kon_Tiki.webm.480p.vp9.webm",
+    "forma-de-exibicao": "2357bba238d36382ea0af31e7398e50b"
+   }
+  }
+ ]
+}

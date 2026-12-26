@@ -1,0 +1,8 @@
+/* WAS tpl-historico 1.0.0 (26/12/2026): item do Histórico de atividades no tema claro. O título nascia branco sobre o fundo claro e só escurecia quando o passo automático do tema rodava, depois de a página inteira carregar. Aqui a cor certa já vale na primeira pintura. O tema escuro não muda.
+ * Vai no head do modelo, sem defer. Guia: ferramentas/filmoteca-e-defeitos-2026-12-26/LEIA.md. Desfazer: tirar a linha. Nunca editar: fazer versão nova. */
+html[data-tema="claro"]:not(#th1):not(#th2):not(#th3) :is(.cpg-historico-head-txt1,.cpg-historico-head-txt2,.cpg-historico-title-txt,.cpg-historico-title-div h1){color:#1a1d21!important}
+html[data-tema="claro"]:not(#th1):not(#th2):not(#th3) .cpg-historico-cred-txt{color:#4a5361!important}
+/* corpo: sem !important, para botões, links e o próprio tema continuarem mandando */
+html[data-tema="claro"] body.cpg-historico-body :is(.cpg-historico-tags,.cpg-historico-finalizador){color:#1a1d21}
+html[data-tema="claro"] body.cpg-historico-body .rtb-conteudogeral :is(h1,h2,h3,h4,p,li,blockquote,figcaption){color:#1a1d21}
+html[data-tema="claro"] body.cpg-historico-body .rtb-conteudogeral :is(h5,h6){color:#4a5361}
