@@ -1,5 +1,6 @@
 import { porteiro, ehOficial, linguaDoTeaser, teaser, desvioDeIdioma } from './porteiro.js';
 import { altDestino } from './alts-destinos.js';
+import * as rss from './rss.js'; // 26/12/2026: RSS nas 4 línguas, ferramentas/rss-2026-12-26/LEIA.md
 import { POR_TEXTO } from './alts.js'; // 25/12/2026: alt em português no CMS -> língua da lista
 /* WAS · Worker was-mapa-dados com a rota de contagens do CMS (ligado em 13/12/2026, 14h55, por pedido do Alberto).
    AINDA NÃO ESTÁ NO AR. Só entra quando o Alberto tiver criado o segredo WEBFLOW_TOKEN
@@ -245,7 +246,7 @@ async function notaCompartilhada(url, env) {
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url);
-    if (ehOficial(url.hostname) && !url.pathname.startsWith('/v1/')) return porteiro(req, url, Date.now(), ctx);
+    if (ehOficial(url.hostname) && !url.pathname.startsWith('/v1/')) return porteiro(req, url, Date.now(), ctx, rss);
     const previa = linguaDoTeaser(url.pathname); if (previa && !ehOficial(url.hostname)) return desvioDeIdioma(req, url, url.searchParams.get('pais') || (req.cf && req.cf.country)) || teaser(req, previa, false); // ensaio do teaser em workers.dev, fora do Google
     if (url.pathname.startsWith('/v1/c/')) return notaCompartilhada(url, env);
     const dest = url.pathname === ROTA_DEST, expl = url.pathname === ROTA_EXPL, serie = url.pathname === ROTA_SERIE, livros = url.pathname === ROTA_LIVROS, bib = url.pathname === ROTA_BIB;

@@ -63,7 +63,9 @@ jobs:
           for i in 1 2 3 4 5; do
             git fetch -q origin main && git reset -q --hard origin/main
             cp /tmp/busca/indice.json /tmp/busca/faltas.json v1/busca/
-            git add v1/busca
+            # 26/12/2026: RSS nas 4 línguas (ferramentas/rss-2026-12-26/LEIA.md). Se falhar, a busca sai do mesmo jeito e o RSS fica como estava.
+            node ferramentas/rss/gerar.mjs || { echo '::warning::RSS não gerado'; git checkout -q -- worker/rss-dados.js ferramentas/rss/datas.json; }
+            git add v1/busca worker/rss-dados.js ferramentas/rss/datas.json
             if git diff --cached --quiet; then echo "sem mudança"; exit 0; fi
             git commit -q -m "Busca: índice atualizado $(date -u +%F)"
             git push origin HEAD:main && exit 0

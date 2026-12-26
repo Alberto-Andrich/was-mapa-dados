@@ -176,19 +176,19 @@ export async function semCartoes(r, url) {
   } catch (e) { return r; }
 }
 
-export function completa(r, url, ensaio) {
+export function completa(r, url, ensaio, rss) {
   if (typeof HTMLRewriter === 'undefined' || r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return r;
   try {
     const ficha = soNome(url.pathname); let tem = false, foto = false, linguas = false, outro = false; // outro: o Webflow aponta outro endereço como o principal, ou pede para não indexar
     const canon = 'https://' + OFICIAL + (url.pathname.replace(/\/+$/, '') || '/').replace(/[<>"]/g, encodeURIComponent);
     return new HTMLRewriter()
       .on('link[rel="canonical"]', { element(e) { tem = true; if ((e.getAttribute('href') || '').replace(/\/+$/, '') !== canon.replace(/\/+$/, '')) outro = true; } })
-      .on('link[rel="alternate"][hreflang]', { element() { linguas = true; } }).on('meta[name="robots"]', { element(e) { if (ficha) e.remove(); else if (/noindex/i.test(e.getAttribute('content') || '')) outro = true; } })
+      .on('link[type="application/rss+xml"]', { element(e) { if (rss) e.remove(); } }).on('link[rel="alternate"][hreflang]', { element() { linguas = true; } }).on('meta[name="robots"]', { element(e) { if (ficha) e.remove(); else if (/noindex/i.test(e.getAttribute('content') || '')) outro = true; } })
       .on('meta[property="og:image"]', { element(e) { if ((e.getAttribute('content') || '').trim()) foto = true; else e.remove(); } }).on('meta[property="twitter:image"]', VAZIO).on('a[data-slug]', CARTAO).on('a[href*="/historias/"]', TIRA_HIST)
       .on('nav a[href*="itineraries"], nav a[href*="roteiros"], footer a[href*="itineraries"], footer a[href*="roteiros"], [class*="menu"] a[href*="itineraries"], [class*="menu"] a[href*="roteiros"], [class*="footer"] a[href*="itineraries"], [class*="footer"] a[href*="roteiros"]', TIRA_ROT).on('a[href*="itineraries"], a[href*="roteiros"]', MUDA_ROT) // esta ordem: a segunda troca o endereço
       .on('a[href*="facebook.com/worldadventuresociety" i]', TROCA_FACE).on('script[type="application/ld+json"]', limpaLd()) // 24/12/2026: o Webflow escreve uma etiqueta vazia antes da nossa, e a prévia podia sair sem foto
       .on('img', altDaFoto(url)).on('.wascapa h1.so-leitor', titulo('capa', url)).on('.wasmapa h1.so-leitor', titulo('mapa', url))
-      .on('head', { element(e) { e.onEndTag(f => { if (!tem) f.before('<link rel="canonical" href="' + canon.replace(/&/g, '&amp;') + '">', { html: true }); if (ficha) f.before('<meta name="robots" content="noindex, follow">', { html: true }); if (HREFLANG && !linguas && !outro && !ficha) f.before(rede(() => etiquetasDeLingua(url), ''), { html: true }); if (!foto) f.before('<meta property="og:image" content="' + FOTO_PADRAO + '">', { html: true }); f.before('<script defer src="' + MEDICAO + '"' + (ensaio ? ' data-ensaio' : '') + '></script>', { html: true }); }); } })
+      .on('head', { element(e) { e.onEndTag(f => { if (!tem) f.before('<link rel="canonical" href="' + canon.replace(/&/g, '&amp;') + '">', { html: true }); if (ficha) f.before('<meta name="robots" content="noindex, follow">', { html: true }); if (HREFLANG && !linguas && !outro && !ficha) f.before(rede(() => etiquetasDeLingua(url), ''), { html: true }); if (rss) f.before(rede(() => rss.etiqueta(url), ''), { html: true }); if (!foto) f.before('<meta property="og:image" content="' + FOTO_PADRAO + '">', { html: true }); f.before('<script defer src="' + MEDICAO + '"' + (ensaio ? ' data-ensaio' : '') + '></script>', { html: true }); }); } })
       .transform(r);
   } catch (e) { return r; }
 }
@@ -257,7 +257,9 @@ const FECHADAS = [
 ];
 const semFechadas = p => rede(() => { const m = p.match(/^(\/(?:en|es|fr))?\/(.+)$/); if (!m) return null; for (const [re, para] of FECHADAS) if (re.test(m[2])) return vai((m[1] || '') + para || '/', 302, { 'cache-control': 'no-store' }); return null; }, null);
 const caminho = u => { try { return new URL(u).pathname; } catch (e) { return ''; } };
-export const limpaSitemap = x => x.replace(/<url>[\s\S]*?<\/url>\s*/g, b => { const p = caminho((b.match(/<loc>\s*([^<\s]+)/) || [])[1]); return SEM_MAPA.test(p) || soNome(p) || !!semVelhos(p) || !!semFechadas(p) || VAZIA.test(p) || APOIO.test(p) || FORA.test(p) || GERAIS.test(p) || HIST_FORA.test(p) || ROT_FORA.test(p) || (GUIAS !== 'desligado' && guiaRetido(p)) ? '' : b; });
+// o que não pode aparecer no mapa do site nem no RSS (worker/rss.js)
+export const escondida = p => SEM_MAPA.test(p) || soNome(p) || !!semVelhos(p) || !!semFechadas(p) || VAZIA.test(p) || APOIO.test(p) || FORA.test(p) || GERAIS.test(p) || HIST_FORA.test(p) || ROT_FORA.test(p) || (GUIAS !== 'desligado' && guiaRetido(p));
+export const limpaSitemap = x => x.replace(/<url>[\s\S]*?<\/url>\s*/g, b => escondida(caminho((b.match(/<loc>\s*([^<\s]+)/) || [])[1])) ? '' : b);
 async function sitemap(req) {
   const r = await fetch(req); if (r.status !== 200) return r;
   return new Response(limpaSitemap(await r.text()), { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
@@ -286,7 +288,8 @@ export async function pagina(req, url, ctx, agora = Date.now(), cofre = globalTh
   return marca(r, 'nova');
 }
 
-export async function porteiro(req, url, agora = Date.now(), ctx) {
+// rss: o módulo worker/rss.js, que o index.js entrega. Sem ele, tudo funciona como antes do RSS.
+export async function porteiro(req, url, agora = Date.now(), ctx, rss) {
   const p = url.pathname;
   if (p.startsWith('/.well-known/')) return fetch(req); // renovação do certificado do Webflow
   if (LIXO.test(p)) return texto('404', 404, { 'cache-control': 'public, max-age=86400' }); // varredura de robô: nem chega ao Webflow
@@ -297,7 +300,8 @@ export async function porteiro(req, url, agora = Date.now(), ctx) {
     if (p === '/robots.txt') return texto(ROBOTS, 200, { 'cache-control': 'public, max-age=3600' });
     if (COPIA.test(req.headers.get('user-agent') || '')) return texto('403', 403, { 'cache-control': 'no-store' });
     if (p === '/sitemap.xml' && req.method === 'GET') return sitemap(req);
-    return entrada(req, url, req.cf && req.cf.country) || semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semFechadas(p) || semVelhos(p) || soDele(marcaFicha(marcaGuia(completa(await semCartoes(await umH1(await pagina(req, url, ctx), url), url), url, false), p), p), req, url);
+    const feed = rss && rede(() => rss.responde(req, url, escondida), null); if (feed) return feed;
+    return entrada(req, url, req.cf && req.cf.country) || semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semFechadas(p) || semVelhos(p) || soDele(marcaFicha(marcaGuia(completa(await semCartoes(await umH1(await pagina(req, url, ctx), url), url), url, false, rss), p), p), req, url);
   }
 
   if (p === '/porta/sair') return vai('/', 302, { 'set-cookie': 'was_porta=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax' });
@@ -308,9 +312,10 @@ export async function porteiro(req, url, agora = Date.now(), ctx) {
   }
   const c = (req.headers.get('cookie') || '').match(/(?:^|;\s*)was_porta=([^;]+)/);
   if (c && await confere(c[1])) {
+    const feed = rss && rede(() => rss.responde(req, url, escondida, true), null); if (feed) return feed; // ensaio do RSS
     const d = semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semFechadas(p) || semVelhos(p); if (d) return d;
     const en = url.searchParams.get('ensaio-lingua'), e = entrada(req, url, en ? en.toUpperCase() : req.cf && req.cf.country, ENTRADA || !!en); if (e) return e; // o link secreto já abre como o site vai abrir; /?ensaio-lingua=FR finge outro país
-    const r = completa(await semCartoes(await umH1(url.searchParams.has('ensaio-cache') ? await pagina(req, url, ctx) : await fetch(req), url), url), url, true), s = new Response(r.body, r);
+    const r = completa(await semCartoes(await umH1(url.searchParams.has('ensaio-cache') ? await pagina(req, url, ctx) : await fetch(req), url), url), url, true, rss), s = new Response(r.body, r);
     s.headers.set('x-robots-tag', 'noindex, nofollow');
     s.headers.set('cache-control', 'private, no-store');
     return s;
