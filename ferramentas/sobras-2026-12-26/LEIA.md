@@ -1,5 +1,5 @@
 # Sobras de 26/12/2026 (noite)
-**ESTADO (26/12, 20h20): falta a SEGUNDA LEITURA (quem não escreveu). Por isso os arquivos novos de `v1/` estão em `v1-sem-segunda-leitura.tar.gz`, fora do site.** Para usar: `tar xzf` na raiz do repo, conferir (e corrigir ainda sem mudar a versão), e só então enviar `v1/`.
+**ESTADO: segunda leitura FEITA (26/12). Ler `SEGUNDA-LEITURA.md`: veredito, ordem e sha384. Os arquivos certos já estão em `v1/`. NÃO extrair o `v1-sem-segunda-leitura.tar.gz` (versões erradas). A fila `livros-trilhos-2` NÃO deve ser aplicada sem o Alberto.**
 **Aconcágua, resposta dele (26/12, 19h44):** ele fotografou do helicóptero de resgate, que ATINGIU 7.000 metros durante o voo; o cume tem 6.961 m. Refazer `proposta-aconcagua-altitude.json` dizendo isso.
 Nada foi gravado nem publicado. Arquivos de `v1/`: `gerar.py`. Filas: `monta_filas.py`. Imagens: `infograficos/faz.py`. Teste da troca de imagens: `teste-infograficos.py`.
 **Ordem:** enviar tudo o que é novo em `v1/`, esperar 200 nos `.json` e `.webp`, e só então trocar as linhas no Webflow.
@@ -7,14 +7,14 @@ Nada foi gravado nem publicado. Arquivos de `v1/`: `gerar.py`. Filas: `monta_fil
 ## Trocas de script
 | Novo em `v1/` | Sai | Onde | O que muda | sha384 |
 |---|---|---|---|---|
-| `legendas/waslegendas-1.0.26.js` | 1.0.25 | script registrado `waslegendas` (site) | wascredcards-13: "Igor Bely" | `sha384-rRzj+fv5NYMOgwoe7HVKQS7FP3ZECxhzHS4mtZ/uNALr9QuSuifhnemzBXGj3u6I` |
-| `livros/wasmosaicolivros-1.2.50.js` | 1.2.49 | script registrado (Biblioteca e Rota Polar) | wasmos49: "Igor Bely" | `sha384-JyLSg7+lLtjtxWFiin6mjYi51VPZY8EL+lG+QtyjCGsA00kSa6Jl7LtH0GMS2MzQ` |
-| `site/wasmosaico-1.0.8.js` | 1.0.7 | home, elemento `33052793-ae7c-236c-2a26-1f9da0f724f6` | "Igor Bely" | `sha384-9awpDqu9EPof//QlyhjSQH6QWvjBDHPlKBQh2Js3BrSUjq91EMcbBXpTzW77uinf` |
-| `sugestoes/wascontinue-1.1.6.js` | 1.1.5 | script registrado `wascontinue`, modelos Aventureiros e Grandes exploradores | wassugestoes05: 11 Exploradores WAS; 9 cartões traduzidos em en e es | `sha384-1xZpStlmTb4kyVPnIf3u01lF2lWPD7jj/p5hUQP53Vyzyp45GzJT7kt6Qkxeuk7/` |
+| `legendas/waslegendas-1.0.26.js` | 1.0.25 | script registrado `waslegendas` (site) | wascredcards-13: "Igor Bely" | `sha384-Ia6J0bVmqUangLgkIhVZn7nCLZZVx9kEEHlQJ1IjkAY9j0sc4xgNKUAH/7V5w4x4` |
+| `livros/wasmosaicolivros-1.2.50.js` | 1.2.49 | script registrado (Biblioteca e Rota Polar) | wasmos49: "Igor Bely" | `sha384-GqUvy86GU4/HGTHIG9MigE+dLOaJaumCvPFB0dghJSmN74VafykDofZ6nL5bLSZ3` |
+| `site/wasmosaico-1.0.8.js` | 1.0.7 | home, elemento `33052793-ae7c-236c-2a26-1f9da0f724f6` | "Igor Bely" | `sha384-nITPshX8eBf16g2NkSyxd99zX/Y4HxrY/q77epPw3mSuwWoBW7meDY7W8LceqOz3` |
+| `sugestoes/wascontinue-1.1.6.js` | 1.1.5 | script registrado `wascontinue`, modelos Aventureiros e Grandes exploradores | wassugestoes05: 11 Exploradores WAS; 9 cartões traduzidos em en e es | `sha384-ilpckH+uPxp4+CVoiczGwYO0M3JPB8y3t+xwK0BXFQ1c5sAlKMNCqojiQ69Ck2Un` |
 | `destinos/wasdestav-1.0.4.js` | 1.0.3 | script registrado `wasdestav`, modelo Destinos | dados-4: 8 Exploradores WAS | `sha384-1/XqUp/uLYpyd+0XHqRDJQUvFe0fz6LrlQHbUlDVbO8dYn8M2oVGIkhXhsUF3tAG` |
 | `mapa-aventura/mapa-aventura-v109.js` | v108 | Mapa da aventura, rodapé (`6b072e4ec1da4130bfc80325`) | expedicoes-v3 e dados-v7 (Salar de Uyuni) | `sha384-sKJBqjpfTVhlmd5qi2J18UjBy10xPwPdUoLGqCyr2XrYHwtm/ugpBf5Ei+zsXhIj` |
 | `uma-foto/entrada-1.1.6.js` | 1.1.5 | página Uma foto, uma história | aviso no cartão dos trilhos | `sha384-oueklqnFsN+wPdd6mCH6AdaVLpgdoqlG/HgAAKtc3BHCwO40Gix+s73TQr5RAj5z` |
-| `infograficos/infograficos-1.0.0.js` | novo | rodapé da Rota Polar (`6b08111f9e65b4d1cf73b288`) e de World by Land (`6b079f60d5a645e8c1acc3ea`), depois dos outros scripts | troca 6 infográficos | `sha384-ImYB9DW0FLpqiLtxOWIAL6eo+kNxr+txnZOMDFx7q/OPoAaB/EEy7UA/If5SF+G4` |
+| `infograficos/infograficos-1.0.0.js` | novo | rodapé da Rota Polar (`6b08111f9e65b4d1cf73b288`) e de World by Land (`6b079f60d5a645e8c1acc3ea`), depois dos outros scripts | troca 6 infográficos | `sha384-+I+Q5KCOhqf2lbMUg9ElTrEuYby44aGQLo1V/7sW3Lrnq2NVU/fGK1iUYlbakrEw` |
 - As versões "Sai" são as mais novas do repositório. Ele não prova o que está no ar: conferir antes.
 - Se a v108 do mapa ainda não foi ao ar, ir direto para a v109.
 - Os mini-mapas (`v1/mini/`) continuam com dados-v6. O Salar de Uyuni não aparece neles com essa frase.
