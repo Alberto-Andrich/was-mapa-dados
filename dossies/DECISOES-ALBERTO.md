@@ -628,3 +628,6 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 26/12, 12h12: **78 SIM: esconder até janeiro os pedidos de apoio à vista em "Conhecendo a WAS"** (Participe!, Com você, Empresas). RESERVA: nada se apaga; voltam em janeiro, quando ele retomar apoio e doações. A FAZER.
 - 26/12, 12h12: **66 SIM: RSS nas 4 línguas para o dia 31.** Em andamento (ferramentas/rss-2026-12-26/).
 - 26/12, ~12h20: 79 e 78 APLICADAS nas 4 línguas (esperando publicação). Newsletter: sem "e seus parceiros". Conhecendo a WAS: 6 blocos marcados com data-was-reserva="apoio" (título e texto "Torne-se apoiador", "Apoio à Causa da Aventura", último parágrafo de Empresas e o bloco inteiro de patrocínio), escondidos por uma linha no head da página; e 3 frases sem o pedido (texto antigo em backup-webflow/institucionais-2026-12-26/depois-conhecendo-e-o-que-fazemos.json). EM JANEIRO, para voltar: apagar a linha [data-was-reserva] do head e repor as 3 frases.
+- 26/12, 13h13: **80: os formulários antigos de colaboradores (/contact/members-area) NÃO fecham: revisar todos para voltar a usar.** A FAZER.
+- 26/12, 13h13: **65 SIM: publicar "Caiaque vs Lava"** com o texto e o aviso de risco da WAS. Contar ao Socci que saiu com o aviso. A FAZER.
+- 26/12, 13h13: **75 SIM: Sete Cumes (2017) sem o pedido de contribuição e com o texto no passado**, nas 4 línguas. A FAZER.

@@ -571,7 +571,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 26/12, 12h09: o Alberto mandou o gráfico do Webflow: hoje 135,72 MB até 12h09; acumulado 265,43 GB (plano: 50 GB). A curva ficou quase reta desde ~22/12. Pedido a ele: mandar o mesmo gráfico em 2 e 5/1/2027. Anotar em MISSAO-TRAFEGO-SEO.md.
 - 26/12, ~12h10: GRAVADO e no espelho, em conferência (SÉTIMA RODADA): mapa dos guias nas 4 línguas (mini-mapa-destinos v87), 3 mapas com apóstrofo, 17 autores (34 itens-língua) e ficha curta e longa do Alvanir nas 4 línguas (8), descrições das 3 fotos da Educação (conhecendo-alts 1.1.0).
 - 26/12, ~12h05: PORTEIRO: /product, /category, /checkout, /paypal-checkout, /order-confirmation, /site-styles, /reframe, /em-breve-* desviam para a entrada; departamentos e especialidades para Quem somos (302, provisório; FECHADAS em worker/porteiro.js). Testes: TUDO CERTO.
-- PERGUNTA 80 (até 30/12): ainda usa os formulários antigos de colaboradores (enviar galeria de fotos, cadastrar colaborador, em /contact/members-area)? Se não, fechar também.
+- PERGUNTA 80 RESPONDIDA 26/12, 13h13: revisar todos os formulários de colaboradores para voltar a usar.
 - PERGUNTA 81: em "Entre Trilhas e Aventuras", o "link acima" existe? Se não, tirar a frase.
 - PERGUNTA 82: Valter Patrial ainda trabalha para o Instituto Passo da Panthera? (não achado fora da WAS)
 - PERGUNTAS ao próprio Alvanir: ferramentas/conteudo-antigo-2026-12-26/alvanir-longa/PERGUNTAS.md; aos autores: autores/PERGUNTAS.md.
