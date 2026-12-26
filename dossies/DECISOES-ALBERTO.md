@@ -640,3 +640,5 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 26/12, 14h05: **REGRA PERMANENTE do crédito "/ WAS": PERGUNTAR SEMPRE ao Alberto antes de pôr "/ WAS" no nome de alguém.** Ele diz quem é da organização e quem é só convidado. Sem a resposta dele, o crédito sai só com o nome.
 - 26/12, 14h19: 88: ele autorizou PREPARAR a limpeza do histórico do GitHub (executar só com novo sim). Assistente fazendo o plano.
 - 26/12, 14h34: **PERFIL DA WAS NA PESQUISA GOOGLE: criar em 1º/1/2027, com o portal aberto.** Instagram 13,3 mil seguidores, YouTube 465 (mínimo do Google: 10 mil em uma rede). Preparar antes: apresentação, links e postagens para fixar. Lembrete marcado para 1/1, 10h10.
+- 26/12, 15h01: **BREVO: conta criada pelo Alberto, plano Free.** Situação do envio: "Pending validation" (falta completar o perfil). Próximo: ETAPA 2 do PASSO-A-PASSO (segunda proteção e remetente).
+- 26/12, 14h53: vínculo da conversa com o Mac tentado (app na versão mais nova, reaberto, pasta adicionada): não vinculou. Deixado de lado; não impede o portal.
