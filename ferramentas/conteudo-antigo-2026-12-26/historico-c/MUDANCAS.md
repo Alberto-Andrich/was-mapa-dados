@@ -1,9 +1,7 @@
 # Lote 10, Histórico C: antes e depois (26/12/2026)
-Gerado por `monta.py`. **Nada foi gravado. Falta a segunda leitura.**
-Cópia usada: repositório. Português: página de 22/12 e resumo de 25/12. Francês: CMS de 25/12. PADI: CMS de 26/12, 4 línguas.
+Gerado por `monta.py`. **Nada foi gravado.** Segunda leitura feita: ver `SEGUNDA-LEITURA.md`.
+Cópia usada: texto do CMS (`historico-c-2026-12-26-1812.json.gz`).
 Campos: `texto-principal` é a página, `texto-html` é o resumo da lista, `name` o título, `subtitulo` a linha de apoio.
-
-**Inglês e espanhol sem cópia no repositório (não revistos):** Exposição no metrô (2016); Luzes do Norte (2017); Sport Expo Show (2016); Boulder na Índia (2016); Lives (2020); Monte Roraima (2018).
 
 ## Fontes de fora (consultadas em 26/12/2026)
 | O quê | Fonte | Como li |
@@ -70,6 +68,18 @@ Campos: `texto-principal` é a página, `texto-html` é o resumo da lista, `name
 |---|---|---|---|
 | pt | texto-html | visitante da exposição. "As lentes | visitante da exposição." As lentes |
 
+**8. Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português corrigido**
+
+| | Campo | Antes | Depois |
+|---|---|---|---|
+| en | texto-principal | Aventuras Pelo Mundo is a visual immersion | Aventuras Pelo Mundo was a visual immersion |
+| en | texto-principal | the lenses of nine talented photographers | the lenses of ten talented photographers |
+| en | texto-principal | Instituto 77 and Go Produções. Come and be inspired! | Instituto 77 and Go Produções. |
+| es | texto-principal | Aventuras Pelo Mundo es una inmersión visual | Aventuras Pelo Mundo fue una inmersión visual |
+| es | texto-principal | Una muestra única que celebra el increíble | Una muestra única que celebró el increíble |
+| es | texto-principal | las lentes de nueve talentosos fotógrafos | las lentes de diez talentosos fotógrafos |
+| es | texto-principal | del Instituto 77 y Go Produções. ¡Venga e inspírese! | del Instituto 77 y Go Produções. |
+
 **Frases coladas** no resumo da lista, em português: entrou o espaço depois do ponto em 2 lugar(es).
 
 ## Luzes do Norte (2017)
@@ -118,6 +128,21 @@ Campos: `texto-principal` é a página, `texto-html` é o resumo da lista, `name
 |---|---|---|---|
 | fr | texto-principal e texto-html | la splendeur de la « chasse ». L’immensité | la splendeur de la “chasse”. L’immensité |
 
+**7. Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português corrigido**
+
+| | Campo | Antes | Depois |
+|---|---|---|---|
+| en | texto-principal e texto-html | are working together on an exciting new documentary | worked together in 2017 on an exciting new documentary |
+| en | texto-principal e texto-html | the project will take viewers | the project set out to take viewers |
+| en | texto-principal e texto-html | The footage promises an intimate look | The footage promised an intimate look |
+| en | texto-principal e texto-html | more than 2,000 miles exposed | more than 2,000 miles (about 3,200 km) exposed |
+| en | texto-principal e texto-html | plunging to -22ºC | plunging to -22 °C |
+| es | texto-principal e texto-html | trabajan juntos en un emocionante nuevo documental | trabajaron juntos, en 2017, en un emocionante nuevo documental |
+| es | texto-principal e texto-html | el proyecto llevará al público | el proyecto se proponía llevar al público |
+| es | texto-principal e texto-html | El registro promete ofrecer | El registro prometía ofrecer |
+| es | texto-principal e texto-html | más de 2.000 millas a la intemperie | más de 2.000 millas (unos 3.200 km) a la intemperie |
+| es | texto-principal e texto-html | bajaban a -22 ºC | bajaban a -22 °C |
+
 **Frases coladas** no resumo da lista, em português: entrou o espaço depois do ponto em 1 lugar(es).
 
 ## Sport Expo Show (2016)
@@ -149,6 +174,15 @@ Campos: `texto-principal` é a página, `texto-html` é o resumo da lista, `name
 | pt | texto-principal e texto-html | Esses indivíduos trazem consigo | Eles trouxeram consigo |
 | pt | texto-principal e texto-html | que têm enriquecido nossa | que enriqueceram nossa |
 | fr | texto-principal e texto-html | Ils apportent des compétences | Ils ont apporté des compétences |
+
+**5. Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português corrigido**
+
+| | Campo | Antes | Depois |
+|---|---|---|---|
+| en | texto-principal e texto-html | They bring a range of | They brought a range of |
+| en | texto-principal e texto-html | passions that have enriched our | passions that enriched our |
+| es | texto-principal e texto-html | Ellos aportan una variedad | Ellos aportaron una variedad |
+| es | texto-principal e texto-html | pasiones que han enriquecido nuestra | pasiones que enriquecieron nuestra |
 
 **Frases coladas** no resumo da lista, em português: entrou o espaço depois do ponto em 3 lugar(es).
 
@@ -216,6 +250,15 @@ Campos: `texto-principal` é a página, `texto-html` é o resumo da lista, `name
 |---|---|---|---|
 | pt | texto-principal e texto-html | estamos orgulhosos em ver | estamos orgulhosos de ver |
 
+**7. Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português corrigido**
+
+| | Campo | Antes | Depois |
+|---|---|---|---|
+| en | texto-principal e texto-html | on the island of Hanuvantiya in Khandwa, a place | on the island of Hanuwantiya, in Khandwa district, a place |
+| en | texto-principal e texto-html | led by Deepak Patidar, the | led by Madhusudan Deepak Patidar, the |
+| es | texto-principal e texto-html | en la isla de Hanuvantiya, en Khandwa, un lugar | en la isla de Hanuwantiya, en el distrito de Khandwa, un lugar |
+| es | texto-principal e texto-html | a cargo de Deepak Patidar, embajador | a cargo de Madhusudan Deepak Patidar, embajador |
+
 ## Lives (2020)
 `was-inova-com-lives-inspiradoras-conectando-e-promovendo-a-aventura-responsavel`
 
@@ -250,6 +293,13 @@ Campos: `texto-principal` é a página, `texto-html` é o resumo da lista, `name
 | | Campo | Antes | Depois |
 |---|---|---|---|
 | pt | texto-principal e texto-html | O presidente da WAS, Alberto Andrich comentou | O presidente da WAS, Alberto Andrich, comentou |
+
+**6. Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português corrigido**
+
+| | Campo | Antes | Depois |
+|---|---|---|---|
+| en | texto-principal | began at the start of the Covid-19 lockdown | began in the first months of the Covid-19 pandemic |
+| es | texto-principal | nacieron al comienzo del confinamiento por la pandemia de Covid-19 | nacieron en los primeros meses de la pandemia de Covid-19 |
 
 **Frases coladas** no resumo da lista, em português: entrou o espaço depois do ponto em 3 lugar(es).
 
@@ -366,5 +416,37 @@ Campos: `texto-principal` é a página, `texto-html` é o resumo da lista, `name
 | pt | texto-principal e texto-html | articulou com a FAB – Força Aérea Brasileira, a logística | articulou com a Força Aérea Brasileira (FAB) a logística |
 | pt | texto-principal e texto-html | na região sudeste do Brasil | na região Sudeste do Brasil |
 
+**9. Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português corrigido**
+
+| | Campo | Antes | Depois |
+|---|---|---|---|
+| en | texto-principal e texto-html | has the privilege of helping | had the privilege of helping |
+| en | texto-principal e texto-html | Recently, together with the | In 2018, together with the |
+| en | texto-principal e texto-html | gives WAS the ability to help remote places and communities that it could not otherwise reach | gave WAS the ability to help remote places and communities that it could not otherwise have reached |
+| en | texto-principal e texto-html | the starting point for every expedition to Mount | the starting point for expeditions on foot to Mount |
+| en | texto-principal | The World Adventure Society supports a solid-waste removal action on Mount Roraima. Decathlon provides 40 tents | The World Adventure Society supported a solid-waste removal action on Mount Roraima. Decathlon provided 40 tents |
+| es | texto-principal e texto-html | tiene el privilegio de ayudar | tuvo el privilegio de ayudar |
+| es | texto-principal e texto-html | Recientemente, junto con la | En 2018, junto con la |
+| es | texto-principal e texto-html | da a la WAS la posibilidad de ayudar a lugares y comunidades remotas a los que de otro modo no podría llegar | dio a la WAS la posibilidad de ayudar a lugares y comunidades remotas a los que de otro modo no habría podido llegar |
+| es | texto-principal e texto-html | punto de partida de todas las expediciones al monte | punto de partida de las expediciones a pie al monte |
+| es | texto-principal | La World Adventure Society apoya una acción de retiro de residuos sólidos en el monte Roraima. Decathlon aporta 40 carpas | La World Adventure Society apoyó una acción de retiro de residuos sólidos en el monte Roraima. Decathlon aportó 40 carpas |
+
 **Frases coladas** no resumo da lista, em português: entrou o espaço depois do ponto em 8 lugar(es).
+
+**Links que passavam pelo redirecionador do Tumblr (`t.umblr.com`), com código de rastreio: 12 em cada língua**
+
+| Destino | Fica |
+|---|---|
+| https://www.curtlo.com.br | link direto |
+| http://www.velodrome.com.br | link direto |
+| https://www.tocadomergulhador.com.br | link direto |
+| http://www.jornadasub.com.br/ | link direto |
+| http://www.decathlon.com.br | link direto |
+| https://www.jaspermnt.com.br | link direto |
+| https://www.dreampass.com.br | só o texto, sem link (não confirmado) |
+| https://serraadventure.com.br | só o texto, sem link (não confirmado) |
+| http://www.emilitar.com.br | só o texto, sem link (não confirmado) |
+| https://www.facebook.com/sbrcafe/ | só o texto, sem link (não confirmado) |
+| http://www.roraima-brasil.com.br | só o texto, sem link (não confirmado) |
+| https://www.ontherocksaventuras.com.br | só o texto, sem link (não confirmado) |
 

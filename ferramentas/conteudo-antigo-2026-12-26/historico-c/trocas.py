@@ -134,6 +134,55 @@ T[ROR] = [
  (PH, 'na região sudeste do Brasil', 'na região Sudeste do Brasil')]}),
 ]
 
+# Segunda leitura (26/12/2026): inglês e espanhol dos 6 itens que faltavam, lidos no texto do CMS, para dizerem o mesmo que o português.
+IGUAL = 'Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português corrigido'
+T[MET].append((IGUAL, {
+ 'en': [(P, 'Aventuras Pelo Mundo is a visual immersion', 'Aventuras Pelo Mundo was a visual immersion'),
+        (P, 'the lenses of nine talented photographers', 'the lenses of ten talented photographers'),
+        (P, 'Instituto 77 and Go Produções. Come and be inspired!', 'Instituto 77 and Go Produções.')],
+ 'es': [(P, 'Aventuras Pelo Mundo es una inmersión visual', 'Aventuras Pelo Mundo fue una inmersión visual'),
+        (P, 'Una muestra única que celebra el increíble', 'Una muestra única que celebró el increíble'),
+        (P, 'las lentes de nueve talentosos fotógrafos', 'las lentes de diez talentosos fotógrafos'),
+        (P, 'del Instituto 77 y Go Produções. ¡Venga e inspírese!', 'del Instituto 77 y Go Produções.')]}))
+T[CAC].append((IGUAL, {
+ 'en': [(PH, 'are working together on an exciting new documentary', 'worked together in 2017 on an exciting new documentary'),
+        (PH, 'the project will take viewers', 'the project set out to take viewers'),
+        (PH, 'The footage promises an intimate look', 'The footage promised an intimate look'),
+        (PH, 'more than 2,000 miles exposed', 'more than 2,000 miles (about 3,200 km) exposed'),
+        (PH, 'plunging to -22ºC', 'plunging to -22 °C')],
+ 'es': [(PH, 'trabajan juntos en un emocionante nuevo documental', 'trabajaron juntos, en 2017, en un emocionante nuevo documental'),
+        (PH, 'el proyecto llevará al público', 'el proyecto se proponía llevar al público'),
+        (PH, 'El registro promete ofrecer', 'El registro prometía ofrecer'),
+        (PH, 'más de 2.000 millas a la intemperie', 'más de 2.000 millas (unos 3.200 km) a la intemperie'),
+        (PH, 'bajaban a -22 ºC', 'bajaban a -22 °C')]}))
+T[CRE].append((IGUAL, {
+ 'en': [(PH, 'They bring a range of', 'They brought a range of'), (PH, 'passions that have enriched our', 'passions that enriched our')],
+ 'es': [(PH, 'Ellos aportan una variedad', 'Ellos aportaron una variedad'), (PH, 'pasiones que han enriquecido nuestra', 'pasiones que enriquecieron nuestra')]}))
+T[BOU].append((IGUAL, {
+ 'en': [(PH, 'on the island of Hanuvantiya in Khandwa, a place', 'on the island of Hanuwantiya, in Khandwa district, a place'),
+        (PH, 'led by Deepak Patidar, the', 'led by Madhusudan Deepak Patidar, the')],
+ 'es': [(PH, 'en la isla de Hanuvantiya, en Khandwa, un lugar', 'en la isla de Hanuwantiya, en el distrito de Khandwa, un lugar'),
+        (PH, 'a cargo de Deepak Patidar, embajador', 'a cargo de Madhusudan Deepak Patidar, embajador')]}))
+T[LIV].append((IGUAL, {
+ 'en': [(P, 'began at the start of the Covid-19 lockdown', 'began in the first months of the Covid-19 pandemic')],
+ 'es': [(P, 'nacieron al comienzo del confinamiento por la pandemia de Covid-19', 'nacieron en los primeros meses de la pandemia de Covid-19')]}))
+T[ROR].append((IGUAL, {
+ 'en': [(PH, 'has the privilege of helping', 'had the privilege of helping'), (PH, 'Recently, together with the', 'In 2018, together with the'),
+        (PH, 'gives WAS the ability to help remote places and communities that it could not otherwise reach', 'gave WAS the ability to help remote places and communities that it could not otherwise have reached'),
+        (PH, 'the starting point for every expedition to Mount', 'the starting point for expeditions on foot to Mount'),
+        (P, 'The World Adventure Society supports a solid-waste removal action on Mount Roraima. Decathlon provides 40 tents', 'The World Adventure Society supported a solid-waste removal action on Mount Roraima. Decathlon provided 40 tents')],
+ 'es': [(PH, 'tiene el privilegio de ayudar', 'tuvo el privilegio de ayudar'), (PH, 'Recientemente, junto con la', 'En 2018, junto con la'),
+        (PH, 'da a la WAS la posibilidad de ayudar a lugares y comunidades remotas a los que de otro modo no podría llegar', 'dio a la WAS la posibilidad de ayudar a lugares y comunidades remotas a los que de otro modo no habría podido llegar'),
+        (PH, 'punto de partida de todas las expediciones al monte', 'punto de partida de las expediciones a pie al monte'),
+        (P, 'La World Adventure Society apoya una acción de retiro de residuos sólidos en el monte Roraima. Decathlon aporta 40 carpas', 'La World Adventure Society apoyó una acción de retiro de residuos sólidos en el monte Roraima. Decathlon aportó 40 carpas')]}))
+
+# Links do Monte Roraima que passavam por t.umblr.com. True = destino aberto e confirmado em 26/12/2026; False = não confirmado, fica só o texto.
+LINKS = {
+ 'https://www.curtlo.com.br': True, 'http://www.velodrome.com.br': True, 'https://www.tocadomergulhador.com.br': True,
+ 'http://www.jornadasub.com.br/': True, 'http://www.decathlon.com.br': True, 'https://www.jaspermnt.com.br': True,
+ 'https://www.dreampass.com.br': False, 'https://serraadventure.com.br': False, 'http://www.emilitar.com.br': False,
+ 'https://www.facebook.com/sbrcafe/': False, 'http://www.roraima-brasil.com.br': False, 'https://www.ontherocksaventuras.com.br': False}
+
 FONTES = """
 ## Fontes de fora (consultadas em 26/12/2026)
 | O quê | Fonte | Como li |
