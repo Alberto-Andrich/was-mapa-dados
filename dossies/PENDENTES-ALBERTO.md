@@ -624,4 +624,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 ## 26/12, 17h — ADVENTURE CROSSROADS: numeração
 - Pergunta que decide: houve um Crossroads entre 11/11/2017 e 24/3/2018? Se não houve, proposta: AMAN = X, Vitória = XI, Lagoa dos Ingleses = XII, Curitiba = XIII (contando Socorro). Se houve, vale a contagem do blog antigo (AMAN IX, Vitória X). Ver historico-b/NUMERACAO.md.
 - No IX: Antonio Fonseca apresentou "Travessias Extremas" com o Alberto? (só o blog da WAS sustenta)
-- 26/12, 16h53: LIMPEZA DO HISTÓRICO: incluir também o commit 68358b02 (lote-15/antes.json.gz, 2 ou 3 e-mails de contato de autores de livros, os mesmos que as páginas dos livros mostram). Já tirados do arquivo atual.
+- 26/12, 16h53: LIMPEZA DO HISTÓRICO: incluir também o commit 68358b02 (lote-15/antes.json.gz, 2 e-mails e 2 telefones de contato de autores de livros, os mesmos do campo de informações dos livros). Já tirados do arquivo atual.
+## 26/12, 17h30 — LOTE 15 (O Salto e livros)
+- Os telefones e e-mails de Arthur Simões e de Roy e Michelle continuam públicos nas páginas dos livros? A foto do Arthur deitado nos trilhos fica sem aviso? O livro citado em O Salto vai sair? Há parte 3?
+- Ao Socci: quem desceu a geleira (Pedro Oliva ou Ben Stookesberry, segundo a National Geographic polonesa), 18 ou 20 m, temporada 3 ou 4 de Kaiak, −25 °C no verão.

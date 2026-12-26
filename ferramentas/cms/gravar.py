@@ -45,6 +45,17 @@ os.makedirs('backup-webflow/cms-gravar', exist_ok=True)
 nome = os.path.basename(arq).rsplit('.', 1)[0]
 with gzip.open(f"backup-webflow/cms-gravar/{nome}-{time.strftime('%H%M')}.json.gz", 'wt', encoding='utf-8') as g: json.dump([dict(a, fieldData={k: limpa(k, v) for k, v in a['fieldData'].items()}) if 'fieldData' in a else a for a in antes], g, ensure_ascii=False)
 ruins = []  # trava (24/12, chat 75): item com "trocas" (antes/depois) so grava se cada "antes" existir UMA vez no corpo atual; a troca e feita sobre o texto atual
+MARCA = '{{EMAIL_ATUAL}}'  # 26/12/2026: a fila publica nao leva e-mail de terceiros; aqui a marca vira o e-mail que ja esta no mesmo campo do CMS. Exige antes_sha256 igual.
+import hashlib as _hl
+for it, bk in zip(itens, antes):
+    for campo, v in list(it['fieldData'].items()):
+        if not (isinstance(v, str) and MARCA in v): continue
+        atual = (bk.get('fieldData') or {}).get(campo) or ''
+        soma = _hl.sha256(json.dumps(atual or None, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
+        achados = {m for m in _re.findall(r'[\w.+-]+@(?!worldadventuresociety\.org)(?!\d+x\.)[\w-]+(?:\.[\w-]+)+', atual)}
+        if soma != (it.get('antes_sha256') or {}).get(campo): ruins.append((it.get('slug'), it.get('lingua'), campo, 'texto atual diferente')); continue
+        if len(achados) != 1: ruins.append((it.get('slug'), it.get('lingua'), campo, 'achei', len(achados), 'e-mails')); continue
+        it['fieldData'][campo] = v.replace(MARCA, achados.pop())
 for it, bk in zip(itens, antes):
     if not it.get('trocas') or bk.get('novo'): continue
     c = (bk.get('fieldData') or {}).get('corpo') or ''
