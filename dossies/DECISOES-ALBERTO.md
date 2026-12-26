@@ -18,6 +18,10 @@ Pedido dele (25/12/2026, 19h49): "Manter um tracking de tudo que eu decido e de 
 | Guia da Ilha de Moçambique | sem data |
 | Menu de pesquisa | quando houver termo assinado e material |
 | Página de agradecimento aos fotógrafos | janeiro |
+| Página "Como fazemos" (prévia pronta) | janeiro |
+| Edital de 2022 (fora do ar, guardado como rascunho) | não disse |
+| Endereço da WAS (só "Belo Horizonte, MG, Brasil") | quando ele der o novo |
+| Ficha do filme do Mundo por Terra | janeiro |
 | Aventuras Culturais e "11 países em 31 dias" | Marrakech 26/12; o resto, janeiro |
 | Comida dos aventureiros; O Olhar do Explorador | cobrar dele |
 | Heinz Stücke; Carnê ATA; widget do Plantão | fim da fila, sem data |
@@ -668,3 +672,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 26/12, 19h02: **Endereço do rodapé sai do site** (não vai ser mais aquele). Fica só "Belo Horizonte, MG, Brasil", nas 4 línguas, em todo lugar público, até ele dar o novo.
 - 26/12, 19h06: **REGRA PERMANENTE, MAPAS:** conteúdo de pessoa, guia, lugar, rota ou expedição usa SEMPRE o mapa da WAS, um só por página, com tudo daquela pessoa/lugar/expedição. Mapa desenhado (SVG) só quando for mapa histórico ou de referência. Trocar na página do Léo Papini e ficar atento a todas as outras páginas.
 - 26/12, 19h44 (seis de sim ou não): (1) Waldemar Niclevicz: só o ANO de nascimento: SIM. (2) Marcos Palhares AINDA é do Conselho. (3) Marco Brotto AINDA é embaixador da WAS. (4) Crédito das fotos da Rota Polar: "Igor Bely / WAS / Rota Polar" em TODAS. (5) Aconcágua: ele fotografou do helicóptero de resgate, que ATINGIU 7.000 m de altitude durante o voo: o número fica, dito assim (é a altitude do voo, não do cume, 6.961 m). (6) Valter Patrial e o Instituto Passo da Panthera: ele vai perguntar; mensagem curta feita.
+- 26/12, 19h54: pediu para terminar a tarefa em andamento e depois fazer o prompt completo do próximo chat (WAS Inicial 80), sem esquecer nada, e perguntou se o registro de tudo é mantido. FEITO às 20h20: relatório, dossiê e prompt.

@@ -38,5 +38,5 @@ Which one would you read today? And which book once made you pack your bag? Tell
 4. Capa de "De Volta à Estrada Real", de Flávio Leão, 1999. Rota do Rio de Janeiro a Ouro Preto, cerca de 480 km a pé.
 5. Capa de "Caminho do Ouro, Caminho do Mar", de Flávio Leão, 2006. Rota de Paraty a Ouro Preto, mais de 600 km a pé.
 6. Capa de "Rota Polar", de Beto Pandiani e Igor Bely, com um iceberg visto de cima. Rota de Tuktoyaktuk a Arctic Bay, no Ártico, em 2022.
-7. Capa de "Mundo por Terra: cada canto do mundo", de Roy Rudnick e Michelle Weiss. Duas voltas ao mundo, 301 mil km, 103 países.
+7. Capa de "Mundo por Terra: cada canto do mundo", de Roy Rudnick e Michelle Weiss. Duas voltas ao mundo, 302 mil km, 103 países.
 8. Convite: "Qual você leria hoje?". O novo portal da WAS abre em 31.12.2026, às 20h59 em Brasília (23h59 UTC), em worldadventuresociety.org.

@@ -1,0 +1,86 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "PROPOSTA, esperando o Alberto: não está na pasta da fila de propósito. Com o sim, copiar para ferramentas/cms/fila/aconcagua-altitude-2026-12-26.json; gravar.py em teste, confere_trava.py, e gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b08534b6a462c6b86fb4629",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "aconcagua",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "323f8050c98dc20ea010aecf492799102703c31462dd686bb60e0a6f5374c373"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "O cume do Aconcágua visto de um helicóptero de resgate, a cerca de 7 mil metros.",
+     "depois": "O cume do Aconcágua, a 6.961 metros, visto de um helicóptero de resgate."
+    },
+    {
+     "antes": "de um helicóptero de resgate a cerca de 7 mil metros, de frente para o cume.",
+     "depois": "de um helicóptero de resgate, de frente para o cume."
+    }
+   ]
+  },
+  {
+   "id": "6b08534b6a462c6b86fb4629",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "aconcagua",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "905ec677047983d92550faf2393fc2fb1b6448f235a7e901be78f3221ac4c78d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "The summit of Aconcagua seen from a rescue helicopter at about 7,000 metres.",
+     "depois": "The summit of Aconcagua, at 6,961 metres, seen from a rescue helicopter."
+    },
+    {
+     "antes": "of a rescue helicopter at about 7,000 metres, facing the summit.",
+     "depois": "of a rescue helicopter, facing the summit."
+    }
+   ]
+  },
+  {
+   "id": "6b08534b6a462c6b86fb4629",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "aconcagua",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "ec3466789806b3411442bd7573b90552eeadb9cee0948569718d6a95ce1c8bf0"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "La cumbre del Aconcagua vista desde un helicóptero de rescate, a unos 7.000 metros.",
+     "depois": "La cumbre del Aconcagua, a 6.961 metros, vista desde un helicóptero de rescate."
+    },
+    {
+     "antes": "de un helicóptero de rescate a unos 7.000 metros, frente a la cumbre.",
+     "depois": "de un helicóptero de rescate, frente a la cumbre."
+    }
+   ]
+  },
+  {
+   "id": "6b08534b6a462c6b86fb4629",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "aconcagua",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "bb75c48ea292c887921e83414263300d5b0ce2a98091790aa26257c080852de6"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Le sommet de l’Aconcagua vu d’un hélicoptère de secours, à environ 7 000 mètres.",
+     "depois": "Le sommet de l’Aconcagua, à 6 961 mètres, vu d’un hélicoptère de secours."
+    },
+    {
+     "antes": "d’un hélicoptère de secours à environ 7 000 mètres, face au sommet.",
+     "depois": "d’un hélicoptère de secours, face au sommet."
+    }
+   ]
+  }
+ ]
+}

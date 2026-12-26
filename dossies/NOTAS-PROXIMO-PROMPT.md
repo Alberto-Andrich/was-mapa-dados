@@ -17,3 +17,7 @@ Todo prompt gerado leva, logo depois das prioridades, o bloco "MISSÃO: TRÁFEGO
 - REGRA (26/12, 08h52), pôr em todo prompt: "Tudo que for do site antigo precisa de revisão: português, traduções e fatos." Quadro do que falta: ferramentas/conteudo-antigo-2026-12-26/.
 - 26/12, 14h05 (para todo prompt novo; muda a regra antiga do crédito "Nome / WAS"): perguntar SEMPRE ao Alberto se a pessoa é da organização antes de escrever "/ WAS". Convidado assina só com o nome.
 - 1/1/2027: criar com o Alberto o perfil da WAS na Pesquisa Google (ver DECISOES, 26/12, 14h34).
+- **26/12, 19h06, REGRA DOS MAPAS (em todo prompt):** conteúdo de pessoa, guia, lugar, rota ou expedição usa SEMPRE o mapa da WAS, um só por página, com tudo; mapa desenhado só histórico ou de referência.
+- 26/12, 17h49 (em todo prompt): nome de filho criança de aventureiro não entra no site.
+- 26/12, 07h16 (em todo prompt): todo guia avisa de QUALQUER perigo ou risco possível.
+- 26/12, 17h59 (em todo prompt): fotos dos destinos podem ser de qualquer explorador da WAS, sempre com crédito.

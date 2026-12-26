@@ -1,0 +1,51 @@
+{
+ "home": {
+  "pagina": "64deae254b5dc28b31804160",
+  "elemento": "187e9813-a57e-9f17-3567-72562efa703e",
+  "linguas": {
+   "en": {
+    "antes": "<p class=\"capa-lead\">Roy Rudnick and Michelle Weiss set out from São Bento do Sul, Brazil, and drove 301,000 kilometers through 103 countries. On their second trip around the world, they took the Defender above 70° north, over rivers frozen at minus 55 degrees in Siberia, and reached the high Afghan Pamir on foot.</p>",
+    "depois": "<p class=\"capa-lead\">Roy Rudnick and Michelle Weiss set out from São Bento do Sul, Brazil, and drove 302,000 kilometers through 103 countries. On their second trip around the world, they took the Defender above 70° north, over rivers frozen at minus 55 degrees in Siberia, and reached the high Afghan Pamir on foot.</p>"
+   },
+   "es": {
+    "antes": "<p class=\"capa-lead\">Roy Rudnick y Michelle Weiss salieron de São Bento do Sul, en Brasil, y recorrieron 301 mil kilómetros por 103 países. En la segunda vuelta llevaron el Defender por encima de los 70° norte, sobre ríos congelados a 55 grados bajo cero en Siberia, y llegaron a pie al alto Pamir afgano.</p>",
+    "depois": "<p class=\"capa-lead\">Roy Rudnick y Michelle Weiss salieron de São Bento do Sul, en Brasil, y recorrieron 302 mil kilómetros por 103 países. En la segunda vuelta llevaron el Defender por encima de los 70° norte, sobre ríos congelados a 55 grados bajo cero en Siberia, y llegaron a pie al alto Pamir afgano.</p>"
+   },
+   "fr": {
+    "antes": "<p class=\"capa-lead\">Roy Rudnick et Michelle Weiss sont partis de São Bento do Sul et ont parcouru 301 000 kilomètres à travers 103 pays. Lors de leur deuxième tour, ils ont conduit le Defender au-delà du 70e parallèle nord, sur des rivières gelées à moins 55 degrés en Sibérie, et sont arrivés à pied dans le haut Pamir afghan.</p>",
+    "depois": "<p class=\"capa-lead\">Roy Rudnick et Michelle Weiss sont partis de São Bento do Sul et ont parcouru 302 000 kilomètres à travers 103 pays. Lors de leur deuxième tour, ils ont conduit le Defender au-delà du 70e parallèle nord, sur des rivières gelées à moins 55 degrés en Sibérie, et sont arrivés à pied dans le haut Pamir afghan.</p>"
+   },
+   "pt": {
+    "antes": "<p class=\"capa-lead\">Roy Rudnick e Michelle Weiss saíram de São Bento do Sul e rodaram 301 mil quilômetros por 103 países. Na segunda volta, levaram o Defender acima dos 70° norte, sobre rios congelados a 55 graus negativos na Sibéria, e chegaram a pé ao alto Pamir afegão.</p>",
+    "depois": "<p class=\"capa-lead\">Roy Rudnick e Michelle Weiss saíram de São Bento do Sul e rodaram 302 mil quilômetros por 103 países. Na segunda volta, levaram o Defender acima dos 70° norte, sobre rios congelados a 55 graus negativos na Sibéria, e chegaram a pé ao alto Pamir afegão.</p>"
+   }
+  }
+ },
+ "alt-rota-polar": {
+  "pagina": "6b08111f9e65b4d1cf73b288",
+  "elementos": {
+   "66675a27-91cf-4dfb-5a14-fe2a663e79ac": {
+    "pt": "A viagem em números. Dez números da viagem de Beto Pandiani e Igor Bely pela Passagem Noroeste, até Arctic Bay, em 2022: 3.100 km a vela e a pedal, em 46 dias",
+    "en": "The voyage in numbers. Ten figures from Beto Pandiani and Igor Bely’s 2022 voyage in the Northwest Passage, to Arctic Bay: 3,100 km under sail and by pedal, in 46 days",
+    "es": "El viaje en cifras. Diez cifras del viaje de Beto Pandiani e Igor Bely por el Paso del Noroeste, hasta Arctic Bay, en 2022: 3.100 km a vela y a pedal, en 46 días",
+    "fr": "Le voyage en chiffres. Dix chiffres du voyage de Beto Pandiani et Igor Bely dans le passage du Nord-Ouest, jusqu’à Arctic Bay, en 2022 : 3 100 km à la voile et aux pédales, en 46 jours"
+   },
+   "d4138ef1-13f2-c6a7-8aaf-a1ebdc13d9a4": {
+    "pt": "A viagem, dia a dia. Linha do tempo de Tuktoyaktuk, em 19 de julho, a Arctic Bay, em 3 de setembro de 2022, com nove momentos",
+    "en": "The voyage, day by day. Timeline from Tuktoyaktuk, on July 19, to Arctic Bay, on September 3, 2022, with nine moments",
+    "es": "El viaje, día a día. Línea de tiempo de Tuktoyaktuk, el 19 de julio, a Arctic Bay, el 3 de septiembre de 2022, con nueve momentos",
+    "fr": "Le voyage, jour après jour. Frise de Tuktoyaktuk, le 19 juillet, à Arctic Bay, le 3 septembre 2022, en neuf moments"
+   }
+  }
+ },
+ "alt-world-by-land": {
+  "pagina": "6b079f60d5a645e8c1acc3ea",
+  "elemento": "imagem mpt2-numeros-pt.webp (id do elemento não está no repositório)",
+  "alt": {
+   "pt": "Seis anos de estrada, em números. As duas voltas ao mundo somadas: 302 mil km, 103 países, 2.230 dias, 160 fronteiras e 32 mil litros de diesel",
+   "en": "Six years on the road, in numbers. The two trips around the world combined: 302,000 km, 103 countries, 2,230 days, 160 border crossings and 32,000 litres of diesel",
+   "es": "Seis años de carretera, en cifras. Las dos vueltas al mundo sumadas: 302 mil km, 103 países, 2.230 días, 160 fronteras y 32 mil litros de diésel",
+   "fr": "Six ans de route, en chiffres. Les deux tours du monde additionnés : 302 000 km, 103 pays, 2 230 jours, 160 frontières et 32 000 litres de gazole"
+  }
+ }
+}

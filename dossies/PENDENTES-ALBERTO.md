@@ -642,3 +642,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - PERGUNTAS: (a) prévia da página "Como fazemos" aprovada? (b) o quadro no fim das páginas diz que "o Conselho Editorial revisa por amostragem": isso já acontece? (c) rótulos dos que faltam (LISTA-EXPLORADORES-AVENTUREIROS.md); (d) dia e mês de nascimento do Waldemar: deixar só o ano?; (e) Aconcágua: até que altura o helicóptero foi em 2013?; (f) rota Patagônia: tirada também a idade da criança; (g) crédito das fotos de Igor Bely na Rota Polar com ou sem "/ WAS"; (h) onde encontraram o Léo em 2022?; (i) 32 fotos do Léo: aprovadas as 2 de abertura e rosto?
 - LEMBRETE das 19h: mais itens em "Uma foto, uma história".
 - 19h24 e 19h26: **14ª RODADA PUBLICADA (oficial 2x)**, contagem certa antes e depois; busca refeita. Desfazer: backup-webflow/rodada-14-2026-12-26/LEIA.md. Sobras em preparo: ferramentas/sobras-2026-12-26/; mapas da WAS no lugar dos desenhados: ferramentas/mapas-desenhados-2026-12-26/.
+
+## 26/12, 20h20 (fim do chat 79)
+- 20h13 e 20h15: **15ª RODADA PUBLICADA (oficial 2x)**: Léo Papini com o mapa da WAS; fotos em 40 guias. Contagem certa. Busca refeita.
+- Tudo o que falta e TODAS as perguntas abertas: RELATORIO-PENDENCIAS-2026-12-26-2020.md.
