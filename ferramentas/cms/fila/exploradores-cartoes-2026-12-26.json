@@ -1,0 +1,278 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "OPCIONAL: cartões que levam a exploradores já certos. SÓ COM SEGUNDA LEITURA. DEPOIS de nomes-de-filhos-2026-12-26.json e respostas-1754-reservada.json. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318047a5",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "carolina-schrappe",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "ab9abee376b1d6eb2d3249d4a013b2d244fe42bf5809f12dc6ad9e1142878463"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventureiros WAS</div><h3 class='dw-card-h'>Guilherme Kodja",
+     "depois": "ds-meta'>Exploradores WAS</div><h3 class='dw-card-h'>Guilherme Kodja"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047a5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "carolina-schrappe",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "6135127c266a9bf14abfb0de8b7a392116e4202e3860f0eec8b24f7acf95859a"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>WAS Adventurers</div><h3 class='dw-card-h'>Guilherme Kodja",
+     "depois": "ds-meta'>WAS Explorers</div><h3 class='dw-card-h'>Guilherme Kodja"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047a5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "carolina-schrappe",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "fa5c98c7ba63d71af721c39152d23e0bdd71936c37c43008c842629d04cfe0c5"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventureros WAS</div><h3 class='dw-card-h'>Guilherme Kodja",
+     "depois": "ds-meta'>Exploradores WAS</div><h3 class='dw-card-h'>Guilherme Kodja"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047a5",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "carolina-schrappe",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "6bfa96050f87e84e2c8d850b59caf2bccb2e7a6d96dafcbf4bd12ab55dd18895"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventuriers de la WAS</div><h3 class='dw-card-h'>Guilherme Kodja",
+     "depois": "ds-meta'>Explorateurs WAS</div><h3 class='dw-card-h'>Guilherme Kodja"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "celso-cavallini",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "93a01ccb93370d246e3aea53ee6e7065add6a5e4f09f7de9963edd846f4f999a"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventureiros WAS</div><h3 class='dw-card-h'>Alexandre Socci",
+     "depois": "ds-meta'>Exploradores WAS</div><h3 class='dw-card-h'>Alexandre Socci"
+    },
+    {
+     "antes": "outro aventureiro que conhece",
+     "depois": "outro explorador que conhece"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "celso-cavallini",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "5f4c426f51a11c625c1742897a8fe1dfbcf4ad3ce0a95f03dd7c049317c774f1"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>WAS Adventurers</div><h3 class='dw-card-h'>Alexandre Socci",
+     "depois": "ds-meta'>WAS Explorers</div><h3 class='dw-card-h'>Alexandre Socci"
+    },
+    {
+     "antes": "another adventurer who knows",
+     "depois": "another explorer who knows"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "celso-cavallini",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "23d5c1d25fbc28e7ebc5fec4ebcb4cc9603975dfef5289903372150b857f277d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventureros WAS</div><h3 class='dw-card-h'>Alexandre Socci",
+     "depois": "ds-meta'>Exploradores WAS</div><h3 class='dw-card-h'>Alexandre Socci"
+    },
+    {
+     "antes": "otro aventurero que conoce",
+     "depois": "otro explorador que conoce"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "celso-cavallini",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "83322365468653fbd45f1c30b8f17e6aa4b12e32570d15590ce7d2fddc1ebd67"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventuriers de la WAS</div><h3 class='dw-card-h'>Alexandre Socci",
+     "depois": "ds-meta'>Explorateurs WAS</div><h3 class='dw-card-h'>Alexandre Socci"
+    },
+    {
+     "antes": "un autre aventurier qui connaît",
+     "depois": "un autre explorateur qui connaît"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046bc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "karina-oliani",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "85102c4199e0c126855237549b92a7641a1bf9c241f477f3a5fa577bbaca259e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventureiros WAS</div><h3 class='dw-card-h'>Alexandre Socci",
+     "depois": "ds-meta'>Exploradores WAS</div><h3 class='dw-card-h'>Alexandre Socci"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046bc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "karina-oliani",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "e76cf03defee344dd823f3b17d1169be88c92dc497be6e0b61c0c86a0c6b6b5b"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>WAS Adventurers</div><h3 class='dw-card-h'>Alexandre Socci",
+     "depois": "ds-meta'>WAS Explorers</div><h3 class='dw-card-h'>Alexandre Socci"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046bc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "karina-oliani",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "b2eed961c768f0d054420d69d7d90f5e8d788bdcda390deb9cef8609dff81272"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventureros WAS</div><h3 class='dw-card-h'>Alexandre Socci",
+     "depois": "ds-meta'>Exploradores WAS</div><h3 class='dw-card-h'>Alexandre Socci"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046bc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "karina-oliani",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "48724f1202877d7c6350a64dc591e1966523fe18be89ed97b9771c147e120f3c"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventuriers WAS</div><h3 class='dw-card-h'>Alexandre Socci",
+     "depois": "ds-meta'>Explorateurs WAS</div><h3 class='dw-card-h'>Alexandre Socci"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804799",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "max-fercondini",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "378601875b199580edf19121a8b1ee45def75fbca1067175996283ba7a22ab39"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventureiros WAS</div><h3 class='dw-card-h'>Alberto Andrich",
+     "depois": "ds-meta'>Exploradores WAS</div><h3 class='dw-card-h'>Alberto Andrich"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804799",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "max-fercondini",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "53e4c9c2edd2614c64a055516c51c26b045020ec826027be0cb0cc58b859623e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>WAS Adventurers</div><h3 class='dw-card-h'>Alberto Andrich",
+     "depois": "ds-meta'>WAS Explorers</div><h3 class='dw-card-h'>Alberto Andrich"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804799",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "max-fercondini",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "6c26871f7fb02adc5ccb632e7ab728be52d17c91bea95fa2e6450dca4d1239b0"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventureros WAS</div><h3 class='dw-card-h'>Alberto Andrich",
+     "depois": "ds-meta'>Exploradores WAS</div><h3 class='dw-card-h'>Alberto Andrich"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804799",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "max-fercondini",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "07467c8da66125f8f315c4cb17881b31a62fced8ab733f9bfeb1456c72b8628c"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventuriers WAS</div><h3 class='dw-card-h'>Alberto Andrich",
+     "depois": "ds-meta'>Explorateurs WAS</div><h3 class='dw-card-h'>Alberto Andrich"
+    }
+   ]
+  }
+ ]
+}

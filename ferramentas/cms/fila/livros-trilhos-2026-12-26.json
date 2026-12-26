@@ -1,0 +1,62 @@
+{
+ "colecao": "64deae254b5dc28b318043cb",
+ "aviso": "SÓ COM SEGUNDA LEITURA. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046c1",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "o-mundo-ao-lado",
+   "lingua": "pt",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "4626301b0e1a1b4e483d10fd6a4cd80065c11ea3c8450acff0e68ea54ce9aeb6",
+    "analise": "5830f9102e109cc439d54f741351eb33866b435353359604b18d2124caa02768"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "Foto: arquivo de Arthur Simões (perto do Salar de Uyuni, Bolívia, 2006). Não repita: deitar ou andar em trilhos mata.",
+    "analise": "<h3>Três anos sobre uma bicicleta</h3><p>Em 2005, o brasileiro Arthur Simões juntou o que tinha e decidiu dar a volta ao mundo pedalando. A viagem durou três anos e dois meses, passou por 46 países e somou mais de 40 mil quilômetros. <em>O Mundo ao Lado – Uma volta ao mundo de bicicleta</em>, publicado em 2011, reúne as experiências desse percurso, contadas pelo próprio autor, ciclista, viajante e fotógrafo.</p><h3>O caminho e quem pedala</h3><p>Segundo a apresentação do livro, Simões viajou com bagagem reduzida, por estradas e trilhas, passando de cidades modernas a desertos e a grandes metrópoles, e enfrentou extremos de frio e de calor. O relato não é só geográfico: fala das pessoas que ele encontrou pelo caminho e do desgaste físico, emocional e mental de tanto tempo na estrada, incluindo a solidão, a saudade de casa e imprevistos de saúde. O próprio autor trata a viagem também como uma descoberta interior, da qual voltou diferente de quando partiu.</p><h3>Para quem é</h3><p>É uma leitura para quem pensa em fazer cicloturismo de longa distância ou quer entender o que significa passar anos viajando com o mínimo, longe do trabalho, da família e dos amigos. Por ser um relato pessoal, o interesse está mais na experiência de quem pedala do que em roteiros detalhados ou dados técnicos. O livro entrou nas indicações da WAS por sugestão de Alberto Andrich e está disponível em versão impressa e digital.</p><p><strong>Aviso da WAS:</strong> numa das fotos, Arthur está deitado nos trilhos de um trem. Não repita: deitar ou andar em trilhos mata.</p>"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "o-mundo-ao-lado",
+   "lingua": "en",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "41132b64b60b8ac556b2ebf823468c819df630465eecf6c8ce62d37458512bfd",
+    "analise": "1253a473bead8b252c2dad1bfc23883744bb98c164a34862d1e6f4db988356c7"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "Photo: Arthur Simões archive (near the Uyuni Salt Flat, Bolivia, 2006). Do not copy this: lying or walking on train tracks kills.",
+    "analise": "<h3>Three years on a bicycle</h3><p>In 2005, the Brazilian Arthur Simões gathered his belongings and decided to cycle around the world. The journey lasted three years and two months, took in 46 countries and covered more than 40,000 kilometres. <em>O Mundo ao Lado – Uma volta ao mundo de bicicleta</em> (The World Next Door: Around the World by Bicycle), published in 2011, collects the experiences of that ride, told by the author himself, a cyclist, traveller and photographer.</p><h3>The road and the rider</h3><p>According to the book’s own presentation, Simões travelled with minimal luggage, on roads and trails, moving from modern cities to deserts and to great metropolises, and faced extremes of cold and heat. The account is not only geographical: it tells of the people he met along the way and of the physical, emotional and mental strain of so long on the road, including loneliness, homesickness and unexpected health problems. The author also treats the journey as an inner discovery, from which he came back different from the man who set out.</p><h3>Who it is for</h3><p>It is a read for anyone thinking about long-distance bicycle touring, or who wants to understand what it means to spend years travelling with the bare minimum, far from work, family and friends. Because it is a personal account, its interest lies more in the experience of the rider than in detailed itineraries or technical data. The book, in Portuguese, joined the WAS reading list on the recommendation of Alberto Andrich and is available in print and digital editions.</p><p><strong>WAS safety notice:</strong> in one of the photos, Arthur is lying on train tracks. Do not copy this: lying or walking on train tracks kills.</p>"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "o-mundo-ao-lado",
+   "lingua": "es",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "6594aed4af48c56068994294db50ea93bca6fb66f6ce09e5db43411878897c9f",
+    "analise": "36feb82af24cf6630f785af7dc829fa86633c46b410a6e85f7ceb1c02a8992de"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "Foto: archivo de Arthur Simões (cerca del Salar de Uyuni, Bolivia, 2006). No lo repitas: acostarse o caminar sobre las vías del tren mata.",
+    "analise": "<h3>Tres años sobre una bicicleta</h3><p>En 2005, el brasileño Arthur Simões reunió lo que tenía y decidió dar la vuelta al mundo pedaleando. El viaje duró tres años y dos meses, pasó por 46 países y sumó más de 40.000 kilómetros. <em>O Mundo ao Lado – Uma volta ao mundo de bicicleta</em> (El mundo de al lado: una vuelta al mundo en bicicleta), publicado en 2011, reúne las experiencias de ese recorrido, contadas por el propio autor, ciclista, viajero y fotógrafo.</p><h3>El camino y quien pedalea</h3><p>Según la presentación del libro, Simões viajó con equipaje reducido, por carreteras y senderos, pasando de ciudades modernas a desiertos y a grandes metrópolis, y enfrentó extremos de frío y de calor. El relato no es solo geográfico: habla de las personas que encontró en el camino y del desgaste físico, emocional y mental de tanto tiempo en la ruta, incluidos la soledad, la nostalgia de casa y los imprevistos de salud. El propio autor trata el viaje también como un descubrimiento interior, del que volvió distinto de como había partido.</p><h3>Para quién es</h3><p>Es una lectura para quien piensa hacer cicloturismo de larga distancia o quiere entender qué significa pasar años viajando con lo mínimo, lejos del trabajo, la familia y los amigos. Al ser un relato personal, su interés está más en la experiencia de quien pedalea que en itinerarios detallados o datos técnicos. El libro, en portugués, entró en las recomendaciones de la WAS por sugerencia de Alberto Andrich y está disponible en versión impresa y digital.</p><p><strong>Aviso de la WAS:</strong> en una de las fotos, Arthur está acostado sobre las vías del tren. No lo repitas: acostarse o caminar sobre las vías del tren mata.</p>"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c1",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "o-mundo-ao-lado",
+   "lingua": "fr",
+   "antes_sha256": {
+    "credito-da-foto-do-card": "b265c42c0b9455f28ec60aca8ad7930b3f1b2a39f002fcfb2f3a49d16cc129ac",
+    "analise": "dfeb001aa9a29250308946054fda3ef85ffc8912c65d31d02431cb5e9e5e66e9"
+   },
+   "fieldData": {
+    "credito-da-foto-do-card": "Photo : archives d’Arthur Simões (près du salar d’Uyuni, Bolivie, 2006). Ne l’imitez pas : s’allonger ou marcher sur les rails tue.",
+    "analise": "<h3>Trois ans sur un vélo</h3><p>En 2005, le Brésilien Arthur Simões rassemble ses affaires et décide de faire le tour du monde à vélo. Le voyage dure trois ans et deux mois, traverse 46 pays et dépasse 40 000 kilomètres. <em>O Mundo ao Lado – Uma volta ao mundo de bicicleta</em> (Le monde d’à côté : un tour du monde à vélo), publié en 2011, rassemble les expériences de ce parcours, racontées par l’auteur lui-même, cycliste, voyageur et photographe.</p><h3>La route et celui qui pédale</h3><p>Selon la présentation du livre, Simões a voyagé avec un bagage réduit, sur des routes et des pistes, passant de villes modernes à des déserts et à de grandes métropoles, et a affronté des extrêmes de froid et de chaleur. Le récit n’est pas seulement géographique : il parle des personnes rencontrées en chemin et de l’usure physique, émotionnelle et mentale de tant de temps sur la route, y compris la solitude, le mal du pays et les imprévus de santé. L’auteur traite aussi le voyage comme une découverte intérieure, dont il est revenu différent de celui qui était parti.</p><h3>Pour qui</h3><p>C’est une lecture pour qui envisage un voyage à vélo au long cours ou veut comprendre ce que signifie passer des années à voyager avec le strict minimum, loin du travail, de la famille et des amis. S’agissant d’un récit personnel, son intérêt tient davantage à l’expérience de celui qui pédale qu’à des itinéraires détaillés ou à des données techniques. Le livre, en portugais, est entré dans les recommandations de la WAS sur proposition d’Alberto Andrich et existe en version imprimée et numérique.</p><p><strong>Avertissement de la WAS :</strong> sur l’une des photos, Arthur est allongé sur des rails. Ne l’imitez pas : s’allonger ou marcher sur les rails tue.</p>"
+   }
+  }
+ ]
+}
