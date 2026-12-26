@@ -11,8 +11,18 @@ troca("const ROBO = /bot\\b|", "// 26/12/2026: a Inspeção de URL do Search Con
 troca("// Páginas do portal: acrescenta o canonical", `// ===== SEO da abertura, 26/12/2026. Guia e como desfazer: ferramentas/seo-2026-12-26/LEIA.md =====
 // 1) hreflang: true = o porteiro liga as 4 línguas entre si, só na página que não trouxer hreflang do Webflow.
 const HREFLANG = false;
-// 2) Língua na entrada depois da abertura: true = quem chega de fora em / vai para a língua do país ou do aparelho. Ligar só com o menu 3.60 no ar.
-const ENTRADA = false;
+// 2) Língua na entrada depois da abertura (Alberto, 25/12/2026, 23h10): true = quem chega de fora em / vai para a língua falada no país; país sem nenhuma das 4, inglês. O menu 3.60 tem de estar no ar antes. Guia: LINGUA-POR-PAIS.md
+const ENTRADA = true;
+// Listas do SITE, separadas das do teaser (PAIS e MISTO, lá em cima), que não mudam. Fora delas: inglês.
+const PAIS_SITE = {};
+'BR PT AO MZ CV GW ST TL'.split(' ').forEach(c => PAIS_SITE[c] = 'pt');
+'ES AD MX AR CO CL PE VE EC GT CU BO DO HN PY SV NI CR PA UY'.split(' ').forEach(c => PAIS_SITE[c] = 'es');
+'FR MC LU GP MQ GF RE YT NC PF PM WF BL MF TF HT SN CI ML BF NE TG BJ GN CD CG GA CF TD DJ KM MG MA DZ TN MR'.split(' ').forEach(c => PAIS_SITE[c] = 'fr');
+// países com mais de uma das nossas línguas: o aparelho escolhe entre elas; sem sinal, vale a primeira, a mais falada ali
+const DUAS = { CA: ['en', 'fr'], CH: ['en', 'fr'], BE: ['fr', 'en'], PR: ['es', 'en'], GQ: ['es', 'fr', 'pt'], CM: ['fr', 'en'], BI: ['fr', 'en'], MU: ['fr', 'en'], RW: ['en', 'fr'], SC: ['en', 'fr'], VU: ['en', 'fr'] };
+const doAparelho = (al, quais) => al.split(',').map((x, i) => { const [l, ...r] = x.trim().toLowerCase().split(';'), n = parseFloat((r.join(';').match(/q=([\\d.]+)/) || [0, 1])[1]); return { l: l.split('-')[0], n, i }; })
+  .filter(x => x.n > 0 && quais.includes(x.l)).sort((a, b) => b.n - a.n || a.i - b.i).map(x => x.l)[0] || quais[0];
+export const linguaDoPais = (pais, al = '') => Object.hasOwn(DUAS, pais) ? doAparelho(al, DUAS[pais]) : Object.hasOwn(PAIS_SITE, pais) ? PAIS_SITE[pais] : 'en';
 // Páginas que o índice da busca só achou em português: ficam sem hreflang até alguém conferir as outras línguas. Conferida: tirar o nome daqui.
 const SO_PT = /^\\/historias\\/(?:de-volta-as-origens-da-terra|nos-trilhos-da-vida|onca-pintada)$/;
 const FOTO_PADRAO = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/home/mapa-capa-v2-og-1200.jpg'; // página sem foto de compartilhamento
@@ -25,17 +35,15 @@ const etiquetasDeLingua = url => {
   // x-default: para quem não fala nenhuma das 4. Nas páginas de dentro, inglês; na entrada, / quando ela escolhe a língua sozinha
   return ['pt', ...LINGUAS].map(l => [l, u(l)]).concat([['x-default', !b && ENTRADA ? u('pt') : u('en')]]).map(([l, h]) => '<link rel="alternate" hreflang="' + l + '" href="' + h + '">').join('');
 };
-// Entrada depois da abertura. Ordem: robô e pedido sem língua (o Googlebot não manda) leem / em português; clique dentro do site nunca é desviado; depois vale a escolha do menu (was_lg), o país e o aparelho.
+// Entrada depois da abertura. Ordem: robô e pedido sem língua (o Googlebot não manda) leem / em português; clique dentro do site nunca é desviado; depois vale a escolha do menu (was_lg) e, sem ela, a língua do país.
 export function linguaDaEntrada(req, pais) {
   const h = n => req.headers.get(n) || '', al = h('accept-language');
-  if (ROBO.test(h('user-agent')) || !al) return 'pt';
+  if (ROBO.test(h('user-agent').replace(/Telegram-Android|\\bCUBOT/gi, '')) || !al) return 'pt'; // o navegador de dentro do Telegram e os celulares Cubot são gente, não robô
   if (h('sec-fetch-mode') && h('sec-fetch-mode') !== 'navigate') return 'pt'; // script lendo a página, não uma pessoa chegando
   let de = ''; try { de = new URL(h('referer')).hostname; } catch (e) {}
   if (h('sec-fetch-site') === 'same-origin' || ehOficial(de)) return 'pt'; // já estava no site e clicou num link para /
   const c = h('cookie').match(/(?:^|;\\s*)was_lg=(pt|en|es|fr)(?:;|$)/); if (c) return c[1];
-  if (PAIS[pais]) return PAIS[pais];
-  const m = al.match(/^\\s*(pt|es|fr)\\b/i); // fora das listas de países: a primeira língua do aparelho; nos países mistos só o francês conta, como no teaser
-  return m && (!MISTO.has(pais) || /fr/i.test(m[1])) ? m[1].toLowerCase() : 'en';
+  return linguaDoPais(pais, al);
 }
 const naEntrada = (req, url) => url.pathname === '/' && (req.method === 'GET' || req.method === 'HEAD');
 export function entrada(req, url, pais, ligada = ENTRADA) {
@@ -82,7 +90,7 @@ troca("return VAZIA.test(p) || APOIO.test(p)", "return SEM_MAPA.test(p) || !!sem
 // ligações no porteiro
 troca("    return semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || marcaGuia(completa(await semCartoes(await umH1(await pagina(req, url, ctx), url), url), url, false), p);",
 "    return entrada(req, url, req.cf && req.cf.country) || semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semVelhos(p) || soDele(marcaGuia(completa(await semCartoes(await umH1(await pagina(req, url, ctx), url), url), url, false), p), req, url);");
-troca("semVazia(p); if (d) return d;", "semVazia(p) || semVelhos(p); if (d) return d;\n    if (url.searchParams.has('ensaio-lingua')) { const e = entrada(req, url, url.searchParams.get('ensaio-lingua').toUpperCase(), true); if (e) return e; } // ensaio pelo link secreto: /?ensaio-lingua=FR");
+troca("semVazia(p); if (d) return d;", "semVazia(p) || semVelhos(p); if (d) return d;\n    const en = url.searchParams.get('ensaio-lingua'), e = entrada(req, url, en ? en.toUpperCase() : req.cf && req.cf.country, ENTRADA || !!en); if (e) return e; // o link secreto já abre como o site vai abrir; /?ensaio-lingua=FR finge outro país");
 
 for (const re of [/export const ABERTURA = .*/, /const HASH = .*/, /export function teaser[\s\S]*?\n}/, /export function linguaDoVisitante[\s\S]*?\n}/, /export function desvioDeIdioma[\s\S]*?\n}/]) if (antes.match(re)[0] !== (s.match(re) || [])[0]) { console.error('PAREI: mudou o que não podia: ' + re); process.exit(1); }
 fs.writeFileSync(path.join(AQUI, 'porteiro.js'), s); fs.writeFileSync(path.join(AQUI, 'porteiro-antes.js'), antes);

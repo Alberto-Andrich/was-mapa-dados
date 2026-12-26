@@ -73,13 +73,16 @@ Só com os passos 2, 3 e 4 completos.
 Certo no espelho: publicar no domínio oficial como sempre.
 
 ## 7. GitHub, segundo envio: porteiro (até 29/12)
-Separado, para saber de onde vem um problema. Não depende da publicação.
+Separado, para saber de onde vem um problema. **Só depois do passo 5: o menu 3.60 tem de estar no ar antes**, também no domínio oficial, porque o porteiro agora leva `ENTRADA = true` (o site abre na língua do país; `$S/LINGUA-POR-PAIS.md`).
+0. Conferir: o código de uma página aberta pelo link secreto traz `menu-3.60.js`; escolher PT e ver o cookie `was_lg=pt`. No painel Localize, o desvio automático por língua do navegador está desligado.
 1. `cmp worker/porteiro.js $S/porteiro/porteiro-antes.js` (igual em 25/12, noite). Se diferir: `node $S/porteiro/monta.mjs`.
 2. `MF=/tmp/mf bash $S/testes/roda.sh` termina em TUDO CERTO.
 3. Copiar `$S/porteiro/porteiro.js` para `worker/porteiro.js` e `$S/testes/h1_teste.mjs` para `ferramentas/robos/h1_teste.mjs`. Enviar, esperar PRONTO.
 4. Na hora: teaser nas 4 línguas (`ferramentas/cms/ver-oficial.sh`) e contagem regressiva andando. Pelo link secreto: 1 destino, 1 autor, 1 ficha da equipe, `/galerias/al-andrich-santorini`.
 
-`HREFLANG` e `ENTRADA` ficam em `false`.
+5. Pelo link secreto: `/` abre em português no Brasil; `/?ensaio-lingua=FR`, `US`, `AR` e `JP` levam a `/fr`, `/en`, `/es` e `/en` (digitar, não clicar; janela anônima se já escolheu língua no menu). `/en`, `/es` e `/fr` abrem sem voltar para `/`.
+
+`HREFLANG` fica em `false`. `ENTRADA` vai em `true`. **Se o menu 3.60 não estiver no ar, não enviar assim:** pôr `ENTRADA = false`.
 
 ## 8. Desfazer
 | O quê | Como |

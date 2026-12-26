@@ -7,8 +7,8 @@ Nada foi aplicado: `worker/` e `v1/` estão como estavam. Parte de `dossies/SEO-
 |---|---|---|
 | Porteiro novo, com as 4 trocas do item A1 | `porteiro/porteiro.js` | pronto para subir |
 | hreflang | constante `HREFLANG` no mesmo arquivo | pronto, **desligado** |
-| Língua na entrada | constante `ENTRADA` no mesmo arquivo | pronto, **desligado** |
-| Menu que grava a língua | `menu/menu-3.60.js` | pronto; precisa trocar o número no rodapé do Webflow |
+| Língua na entrada, pelo país | constante `ENTRADA` no mesmo arquivo | pronto, **ligado** (decisão de 25/12, 23h10): `LINGUA-POR-PAIS.md` |
+| Menu que grava a língua | `menu/menu-3.60.js` | pronto; trocar o número no rodapé do Webflow **antes** de subir o porteiro |
 | Descrições | `descricoes/DESCRICOES.md` e `.json` | aprovadas, com 11 trechos corrigidos; filas em `ferramentas/cms/fila/seo-descricoes-*` |
 
 ## 1. O que a segunda leitura mudou nas 4 trocas
@@ -28,6 +28,7 @@ O resto segue a proposta, com desvio provisório (302). Os 6 aventureiros sem pe
 A falha antiga do `h1_teste` (5) citada no dossiê já não existe: o teste foi trocado em 25/12.
 
 ## 2. Subir o porteiro (até 29/12)
+**Antes: o menu 3.60 no ar** (parte 4).
 1. `cmp worker/porteiro.js ferramentas/seo-2026-12-26/porteiro/porteiro-antes.js`. Se for diferente, alguém mexeu: rodar `node ferramentas/seo-2026-12-26/porteiro/monta.mjs` (refaz a partir do atual e para se um trecho mudou).
 2. `MF=/tmp/mf bash ferramentas/seo-2026-12-26/testes/roda.sh` tem de terminar em TUDO CERTO.
 3. Pelo link secreto, ANTES de subir: abrir /videos/7k, /waslives/observando-baleias-parte-1 e /galerias-de-videos/mundo-por-terra-videos. Os 3 modelos ainda estavam publicados no Webflow em 22/12. Se a página existir, tirar a linha dela de `VELHOS`.
@@ -43,30 +44,18 @@ São as etiquetas que dizem ao Google "esta página existe em 4 línguas". Antes
 - **Põe com o endereço do espelho:** o porteiro não corrige, porque só age quando não há nenhuma. Corrigir no painel Localize.
 
 Não escreve em: página que já tem, página com "noindex", página cujo endereço principal é outro, busca, páginas internas e 3 histórias que o índice só achou em português (`SO_PT`; tirar o nome depois de conferir as outras línguas).
-O x-default aponta para o inglês, a língua que o site já usa para quem não fala nenhuma das 4. Na página inicial, aponta para / se a escolha automática estiver ligada. As regras seguem a [ajuda do Google](https://developers.google.com/search/docs/specialty/international/localized-versions). **Desligar:** `false`.
+O x-default aponta para o inglês, a língua que o site já usa para quem não fala nenhuma das 4. Na página inicial, aponta para /, porque a escolha automática está ligada. As regras seguem a [ajuda do Google](https://developers.google.com/search/docs/specialty/international/localized-versions). **Desligar:** `false`.
 
-## 4. Língua na entrada
-### Para o Alberto, em 6 linhas
-1. Hoje, depois da abertura, quem digita o endereço vê o site em português, em qualquer país.
-2. Com isto ligado, na chegada o site abre na língua do país da pessoa; fora dos nossos países, na língua do aparelho; se não for uma das 4, em inglês.
-3. Quem escolhe a língua no menu fica com ela por 30 dias. Quem já está no site e clica num link nunca é trocado de língua.
-4. O Google e as prévias do WhatsApp continuam lendo cada endereço como ele é.
-5. **Risco:** o próprio Google aconselha a não trocar a língua sozinho, porque o palpite pode errar (um brasileiro em viagem com o celular em inglês, por exemplo).
-6. **Minha sugestão:** abrir no dia 31 com isto desligado, pôr o menu novo logo, e decidir em janeiro entre ligar ou mostrar só uma faixa "Ver em inglês".
+## 4. Língua na entrada: LIGADA, por decisão do Alberto (25/12, 23h10)
+O site abre na língua do país de quem chega; país que não fala nenhuma das 4, inglês. Sem faixa. Regras, países, casos discutíveis e testes: **`LINGUA-POR-PAIS.md`**. Só age em `/`, a partir da abertura.
 
-### Como funciona
-Só age em `/`, depois da abertura. Ordem: robô ou pedido sem língua (o Googlebot [não manda](https://developers.google.com/search/docs/specialty/international/locale-adaptive-pages)) → português; clique de dentro do site → português, mesmo sem a escolha gravada; escolha gravada (`was_lg`, o mesmo cookie do teaser) → ela; país das listas do teaser → a língua dele; senão, a primeira língua do aparelho; senão, inglês.
-**Cópia na borda:** o desvio é decidido antes dela e nunca é guardado. Cada língua tem endereço próprio, logo cópia própria. Só a página `/` deixa de ficar no navegador do visitante por 1 minuto.
-**Conselho do Google contra o desvio:** [página oficial](https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites).
-
-### Ligar, nesta ordem
-1. Copiar `menu/menu-3.60.js` para `v1/menu/`, subir, esperar responder 200. No rodapé do site no Webflow, trocar `menu-3.59.js` por `menu-3.60.js` e publicar. Se a linha tiver `integrity`: `sha384-zn29ZGm9q+pTdBhoOAptvZIHayvIqXcs8g3ssxA7Qr3VWpqYu8HROn5/Ox0CowTl`. O menu pode ir antes, sozinho: a tela não muda.
+### Ordem
+1. **Menu 3.60 primeiro.** Copiar `menu/menu-3.60.js` para `v1/menu/`, subir, esperar responder 200. No rodapé do site no Webflow, trocar `menu-3.59.js` por `menu-3.60.js` e publicar. Se a linha tiver `integrity`: `sha384-zn29ZGm9q+pTdBhoOAptvZIHayvIqXcs8g3ssxA7Qr3VWpqYu8HROn5/Ox0CowTl`.
 2. No painel Localize do Webflow, conferir que o desvio automático por língua do navegador está desligado, para não haver dois.
-3. Ensaiar pelo link secreto, mesmo desligado: `/?ensaio-lingua=FR` (ou US, AR, CH). Digitar o endereço, não clicar.
-4. `const ENTRADA = true;` e subir.
+3. Só então subir o porteiro (parte 2). Ele já vem com `ENTRADA = true`.
+4. Ensaiar pelo link secreto: `/` abre em português no Brasil; `/?ensaio-lingua=FR` (ou US, AR, JP) finge outro país. Digitar o endereço, não clicar.
 
-**Desligar:** `false` e subir; vale na hora. **Menu:** voltar o número 3.59.
-**Limite conhecido:** com cookies bloqueados, quem está fora do Brasil, escolhe PT e depois digita o endereço de novo volta à língua do país.
+**Se o menu 3.60 não estiver no ar até a abertura:** pôr `ENTRADA = false` e subir. **Desligar depois:** o mesmo; vale na hora.
 
 ## 5. Descrições
 18 páginas x 4 línguas. Segunda leitura feita em 25/12.
@@ -80,13 +69,14 @@ Só age em `/`, depois da abertura. Ordem: robô ou pedido sem língua (o Google
 ## 6. Testes (sem rede; motor real do Worker, miniflare 4)
 | Teste | Resultado |
 |---|---|
-| antes e depois, em todas as páginas de hoje | 25.440 iguais, 0 diferenças (não vê o HTML) |
+| antes e depois, em todas as páginas de hoje | 25.439 iguais; 1 diferença esperada, a entrada `/`, que o navegador deixa de guardar (não vê o HTML) |
 | cópia na borda | 14 de 14 |
 | H1 de sempre | 95 de 102: as 7 falhas são esperadas, a página sem foto ganhou a foto padrão |
 | H1 ajustado (desconta só essa etiqueta) | 102 de 102 |
 | decisões de 25/12 | 173 de 173 |
 | teaser, link secreto e abertura, com chave de ensaio | 44 de 44 |
-| SEO de 26/12 (`testes/seo_teste.mjs`) | 2.547 de 2.547 (a conta varia com o índice do dia) |
+| SEO de 26/12 (`testes/seo_teste.mjs`) | 2.550 de 2.550 (a conta varia com o índice do dia) |
+| língua por país, 249 países (`testes/lingua_teste.mjs`) | 48.815 de 48.815 |
 | menu 3.60 no navegador, 4 línguas, computador e celular (`testes/menu_teste.py`) | 144 de 144; o menu sai idêntico ao 3.59 |
 
 `ABERTURA`, `HASH`, o teaser e a escolha de língua do teaser são os mesmos: `monta.mjs` para se mudarem. Única diferença no teaser: os leitores do item "Robô do Google" passam a ver / em português.
