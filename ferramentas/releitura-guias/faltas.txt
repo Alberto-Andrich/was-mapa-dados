@@ -1,0 +1,173 @@
+# slug|gravidade|o que falta. Lista feita à mão em 26/12/2026, depois de ler os trechos que a auditoria apontou.
+# GRAVE: falta um risco que mata, na atividade que o guia mostra. IMPORTANTE: falta um risco sério. LUGAR: o aviso existe, mas fora da Segurança. NAOIR: guia que já diz "não vá"; falta citar o risco.
+cotopaxi-volcano|GRAVE|Fendas na geleira, avalanche, queda no gelo e gases. O guia mostra a subida ao cume e a Segurança só fala de altitude, lama e acesso
+mont-blanc-chamonix|GRAVE|Avalanche e fendas de geleira. Nenhuma das duas aparece no guia; a queda de pedra no Goûter está bem avisada
+makalu|GRAVE|Avalanche e fendas de geleira. Nenhuma das duas aparece no guia
+denali-national-park-and-preserve|GRAVE|Avalanche e fendas. O guia oferece pouso e caminhada na geleira e fala da West Buttress sem citar nenhuma das duas
+huascaran-cordillera-blanca|GRAVE|Avalanche, fendas e cheia de lago glacial. Só aparecem na História (1970). Nevados fechados até 31/03/2027: resolver antes de reabrir
+tubbataha-reefs-natural-park|GRAVE|Doença descompressiva, tempo antes de voar e onde fica a câmara hiperbárica. Mergulho em barco, longe de tudo, com volta de avião
+kazbegi-gergeti|GRAVE|Altitude, fendas, avalanche e queda de pedra na Segurança. O guia oferece o cume do Kazbek (5.054 m) e só cita fendas e altitude no cartão do passeio
+mount-roraima|GRAVE|Travessia de rio cheio, frio e hipotermia, quedas, neblina no topo e malária. A Segurança só trata de fronteira e avisos; o do Canaima cita frio e neblina no Roraima
+ol-doinyo-lengai|GRAVE|Gases do vulcão, que está em erupção. Também não cita malária, que existe no país
+mount-karthala|GRAVE|Gases na cratera de vulcão ativo. Também não cita malária, que existe no país
+soufriere-hills-montserrat|GRAVE|A Segurança não diz o que mata: fluxo piroclástico, gases, cinza e enxurrada de lama. O fluxo só aparece em Natureza e História
+gasherbrum-i|GRAVE|Avalanche. Não aparece no guia; o do Broad Peak, ao lado, avisa
+sagarmatha-national-park|GRAVE|Avalanche e queda de gelo ou pedra na trilha. A avalanche de 2015 só aparece na História
+fish-river-canyon|GRAVE|Calor extremo e insolação na Segurança. O guia só diz "até 40 °C" em Quando ir. Falta também a enchente repentina
+lhotse|IMPORTANTE|A palavra avalanche não aparece; a Cascata de Gelo do Khumbu é citada só como "perigo"
+aconcagua|IMPORTANTE|Avalanche e quedas fora da Segurança; avalanche só em Melhor época
+kamchatka-volcanoes|IMPORTANTE|Erupção, gases, água fervente e ataque de urso. Aparecem como atração, sem aviso. O guia já desaconselha a Rússia
+vavau-tonga|IMPORTANTE|Mergulho: descompressão, tempo antes de voar e câmara hiperbárica. Falta também corrente e tubarão
+el-nido-palawan|IMPORTANTE|Tempo entre mergulho e voo, e corrente. Barcos e coletes estão bem avisados
+bikini-atoll|IMPORTANTE|Mar aberto na travessia e tubarões só como descrição, fora da Segurança
+mayotte|IMPORTANTE|Malária pelo nome (só fala em "doenças transmitidas por mosquitos"), corrente e tubarão
+sint-maarten|IMPORTANTE|Corrente e ondas para quem nada
+sint-eustatius|IMPORTANTE|Corrente no mergulho e no banho
+saint-barthelemy|IMPORTANTE|Corrente e ondas para quem nada
+cinque-terre|IMPORTANTE|Ondas e mar agitado nos molhes e pedras
+rapa-nui-easter-island|IMPORTANTE|Ondas e correntes, ditas às claras
+volcanoes-national-park|IMPORTANTE|Malária: existe no país, segundo a ficha de saúde da WAS. O guia não cita
+mount-yasur|IMPORTANTE|Malária: existe no país, segundo a ficha de saúde da WAS. O guia não cita
+lake-assal|IMPORTANTE|Malária: existe no país, segundo a ficha de saúde da WAS. O guia não cita
+kilimanjaro-national-park|IMPORTANTE|Malária nas cidades de base. O guia não cita
+komodo-national-park|IMPORTANTE|Malária: existe em parte do país, segundo a ficha da WAS; conferir a região
+kaw-roura-marshland|IMPORTANTE|Malária pelo nome; hoje só febre amarela e repelente
+tayrona-ciudad-perdida|IMPORTANTE|Malária e mosquito na trilha; os rios que sobem estão fora da Segurança
+phnom-kulen|IMPORTANTE|Malária na mata
+marrakech-high-atlas|IMPORTANTE|Enchente repentina no vale do Ourika e em Imlil, que o guia sugere; altitude na montanha
+ladakh|IMPORTANTE|Enchente repentina e deslizamento; frio fora da Segurança
+kumano-kodo|IMPORTANTE|Tufão, enchente e deslizamento; só aparecem em Quando ir
+great-wall-of-china-beijing|IMPORTANTE|Quedas, gelo, calor e raio. A Segurança não fala de nenhum; degraus e gelo estão em outras partes
+madeira-levadas-and-peaks|IMPORTANTE|Queda de pedra nas levadas; ondas na costa
+furstensteig|IMPORTANTE|Queda de pedra
+taroko-gorge|LUGAR|Os deslizamentos estão no texto de abertura; a Segurança já avisa da queda de pedra
+tre-cime-di-lavaredo-dolomites|IMPORTANTE|Avalanche e gelo para quem sobe no inverno, o que o guia menciona; queda de pedra fora da Segurança
+rila-national-park|IMPORTANTE|Avalanche no inverno
+mount-aragats|IMPORTANTE|Avalanche fora do verão
+rocky-mountain-national-park|IMPORTANTE|Avalanche no inverno, porque o guia sugere caminhada na neve; quedas no Longs Peak fora da Segurança
+picos-de-europa-national-park|IMPORTANTE|Avalanche no inverno; o guia só diz que há neve
+torres-del-paine-national-park|IMPORTANTE|Travessia de rios
+grytviken|IMPORTANTE|Mar grosso na viagem e água gelada no desembarque
+bariloche-nahuel-huapi|IMPORTANTE|Avalanche no inverno e água fria dos lagos
+ushuaia|IMPORTANTE|Avalanche na montanha com neve
+carretera-austral|IMPORTANTE|Água fria e afogamento nos passeios de lago e rio
+carstensz-pyramid|IMPORTANTE|Queda de pedra na parede
+swiss-national-park|LUGAR|O parque fecha com neve; quedas não estão na Segurança
+death-valley|IMPORTANTE|Cobras e escorpiões
+banc-d-arguin-national-park|IMPORTANTE|Minas terrestres no norte do país: conferir a área no aviso oficial
+machu-picchu|IMPORTANTE|Quedas nas trilhas de penhasco, como a Huayna Picchu, e deslizamento na chuva; altitude fora da Segurança
+timanfaya-national-park|IMPORTANTE|Queimadura no chão quente, dita às claras
+vallee-de-mai-nature-reserve|IMPORTANTE|Calor
+kokar-aland|IMPORTANTE|Mar frio
+ile-aux-marins|IMPORTANTE|Mar frio e ondas na travessia
+curonian-spit-national-park|IMPORTANTE|Carrapatos e doenças que passam
+gauja-national-park|IMPORTANTE|Carrapatos e doenças que passam
+inle-lake|NAOIR|Malária
+burkina-faso|NAOIR|Malária
+cameroon|NAOIR|Malária
+central-african-republic|NAOIR|Malária
+chad|NAOIR|Malária e calor
+mali|NAOIR|Malária e calor
+niger|NAOIR|Malária
+nigeria|NAOIR|Malária
+south-sudan|NAOIR|Malária
+sudan|NAOIR|Malária
+libya|NAOIR|Calor do deserto
+somalia|NAOIR|Minas terrestres, que estão no alerta do próprio site; malária
+yemen|NAOIR|Malária
+lalibela|NAOIR|Minas, que estão no alerta do próprio site para a Etiópia
+erta-ale|NAOIR|Minas, que estão no alerta do próprio site para a Etiópia
+simien-mountains|NAOIR|Minas, que estão no alerta do próprio site para a Etiópia; quedas fora da Segurança
+carpathian-national-nature-park|NAOIR|Minas e munição não detonada
+band-e-amir-national-park|NAOIR|Minas; frio
+virunga-national-park|NAOIR|Ebola, malária, erupção e gases do Nyiragongo. O guia do Nyiragongo já avisa
+mount-nyiragongo|NAOIR|Minas e malária
+citadelle-laferriere|NAOIR|Malária e cólera: conferir
+western-sahara|NAOIR|Calor do deserto
+altai-mountains-belukha|NAOIR|Avalanche, fendas e frio
+mount-elbrus|NAOIR|Altitude, fendas e tempestade estão no texto, fora da Segurança
+putorana-plateau|NAOIR|Ursos e frio
+kola-superdeep-borehole|NAOIR|Socorro longe
+socotra|NAOIR|Mar de monção, ondas e correntes
+qadisha-valley|LUGAR|Quedas no penhasco
+barranca-del-cobre|LUGAR|Calor no fundo do cânion
+antigua-guatemala-and-lake-atitlan|LUGAR|Erupção do Fuego
+arenal-monteverde|LUGAR|Erupção e área proibida do vulcão
+arikok|LUGAR|Ondas e quedas
+bounty-bay-pitcairn|LUGAR|Ondas no desembarque
+caminito-del-rey|LUGAR|Calor
+chapada-dos-guimaraes-national-park|LUGAR|Quedas no paredão
+chimgan-mountains|LUGAR|Frio e quedas na crista
+colca-canyon|IMPORTANTE|Quedas na beira do cânion
+cradle-mountain-tasmania|LUGAR|Quedas no trecho íngreme
+forbidden-island-saipan|LUGAR|Quedas na trilha com cordas e calor
+grace-bay|LUGAR|Corrente no canal e tempo entre mergulho e voo
+gunung-mulu-national-park|LUGAR|Quedas na subida dos Pinnacles
+jasper-national-park|LUGAR|Frio
+jericoacoara-national-park|LUGAR|Direção em areia
+jotunheimen-national-park|LUGAR|Quedas em Besseggen e frio
+kakadu-national-park|LUGAR|Cheias
+karakul-lake-tajikistan|LUGAR|Frio
+khao-sok-national-park|LUGAR|Cheia nas trilhas e cavernas
+kong-lor-cave|LUGAR|Cheia na caverna
+klondike-chilkoot-trail|LUGAR|Avalanche até meados de julho: está em Quando ir
+kuelap-chachapoyas|LUGAR|Cheias e deslizamentos
+la-soufriere-guadeloupe|LUGAR|Frio e nuvem no topo
+lake-district-national-park|LUGAR|Quedas na crista Striding Edge
+merzouga-erg-chebbi|LUGAR|Enchente repentina e estrada
+mesa-verde-national-park|LUGAR|Altitude e calor
+monument-valley|LUGAR|Enchente repentina
+mount-rinjani|LUGAR|A queda fatal de 2025 está na abertura; a Segurança avisa da crista estreita sem dizer que mata. Faltam os gases do Barujari
+mount-teide|LUGAR|Gases na cratera
+mount-vesuvius|LUGAR|Gases
+mlilwane-wildlife-sanctuary|LUGAR|Malária nos parques do leste
+new-caledonia|LUGAR|Tempo entre mergulho e voo
+ordesa-y-monte-perdido-national-park|LUGAR|Avalanche e gelo
+paro-taktsang-tigers-nest|LUGAR|Altitude
+pico-basile|LUGAR|Frio no topo
+pico-da-neblina-national-park|LUGAR|Frio no topo
+retezat-national-park|LUGAR|Avalanche e quedas
+rwenzori-mountains|LUGAR|Altitude, frio e fendas
+saba|LUGAR|Mar e corrente
+salar-de-uyuni|LUGAR|Frio
+serra-da-canastra-national-park|LUGAR|Cabeça-d'água
+serra-do-cipo-national-park|LUGAR|Cabeça-d'água
+skellig-michael|LUGAR|Ondas no desembarque
+tongariro-alpine-crossing|LUGAR|Avalanche de maio a outubro
+toubkal-national-park|LUGAR|Quedas no gelo
+triglav-national-park|LUGAR|Avalanche no inverno
+wadi-rum-protected-area|LUGAR|Quedas na escalada: só no cartão do passeio
+yosemite-national-park|LUGAR|Queda de pedra
+zona-colonial-santo-domingo|IMPORTANTE|Dengue
+ngorongoro-crater|IMPORTANTE|Aviso para não descer do carro perto dos animais. O guia os descreve, mas não avisa
+larvotto-marine-reserve|IMPORTANTE|Mergulho: tempo antes de voar e onde fica a câmara hiperbárica
+tintamarre|IMPORTANTE|Mergulho: tempo antes de voar e câmara hiperbárica; corrente fora da Segurança
+zanzibar|IMPORTANTE|Mergulho: tempo antes de voar e câmara hiperbárica; ondas e maré fora da Segurança
+dwejra-gozo|IMPORTANTE|Mergulho: descompressão, tempo antes de voar e câmara hiperbárica. O guia avisa das mortes e da certificação
+alaska|IMPORTANTE|Avalanche e fendas de geleira
+krakatoa|IMPORTANTE|Gases do vulcão
+anavilhanas|IMPORTANTE|Animais: jacaré, arraia e cobra
+central-suriname-nature-reserve|IMPORTANTE|Animais da mata: cobras e outros
+manu-national-park|IMPORTANTE|Animais da mata: cobras, onça e jacaré
+iguazu-national-park|IMPORTANTE|Quatis e macacos, que mordem, e onça
+sutjeska-national-park|IMPORTANTE|Ursos
+vanoise-national-park|IMPORTANTE|Quedas em trilha alta
+bjeshket-e-nemuna-national-park|IMPORTANTE|Quedas; o guia sugere via ferrata
+transylvania|IMPORTANTE|Quedas na montanha
+azores|IMPORTANTE|Quedas nas trilhas de falésia; vulcões ativos
+calf-of-man|IMPORTANTE|Quedas nas falésias
+lofoten-islands|IMPORTANTE|Ondas e água gelada
+le-morne-brabant|IMPORTANTE|Corrente na lagoa e no recife
+sognefjord|IMPORTANTE|Água gelada do fiorde
+saint-helena-island|IMPORTANTE|Ondas e correntes na costa
+ometepe|IMPORTANTE|Crime, que está no alerta do próprio site para a Nicarágua
+mount-paektu|NAOIR|Frio e vento no topo
+grand-teton-national-park|LUGAR|Quedas; avalanche no inverno não aparece
+aoraki-mount-cook|LUGAR|Quedas no trecho íngreme
+arches-canyonlands-moab|LUGAR|Quedas na pedra lisa
+hekla|LUGAR|Queda e pedra solta
+los-glaciares-national-park|LUGAR|Fendas no gelo
+juan-fernandez-islands|LUGAR|Mar grosso
+la-coupee-sark|LUGAR|Ondas e maré nas piscinas
+belem-lisbon-and-sagres|LUGAR|Mar bravo em Sagres
+mount-sinai-saint-catherine|LUGAR|Altitude e sol forte

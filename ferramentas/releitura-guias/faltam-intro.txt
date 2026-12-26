@@ -1,0 +1,10 @@
+**Só a lista. Nenhum aviso foi escrito e nenhum guia foi mudado.** Cada aviso exige fonte oficial aberta no dia, com data, e segunda leitura por outra pessoa.
+
+**Como foi feito.** Para cada um dos 503 guias marquei os riscos esperados do lugar (`riscos.txt`). O programa (`auditoria.py`) procurou esses avisos no corpo em português mais novo guardado no repositório. Li os trechos que ele apontou e escrevi o resultado à mão (`faltas.txt`).
+
+**Como ler com cuidado**
+- É triagem. **Não estar aqui não prova que o guia está completo:** quer dizer que a busca não achou falta nos riscos esperados.
+- Não abri o site. Mudança feita direto no Webflow depois da última cópia não aparece.
+- Os riscos esperados são julgamento meu, sem fonte aberta. Antes de escrever o aviso, confirmar que o risco existe ali. "Conferir" marca os casos com mais dúvida.
+- Não contei como aviso o quadro automático "Antes de ir" (saúde, emergência, documentos e alertas, e altitude em 71 guias), nem o texto geral do fim da página. Onde falta malária, o quadro só leva à ficha do país.
+- Só li o português. As outras três línguas devem ter a mesma falta, mas não conferi.

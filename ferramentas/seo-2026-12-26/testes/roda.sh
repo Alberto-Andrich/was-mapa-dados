@@ -15,5 +15,6 @@ cp $D/porteiro/porteiro.js worker/porteiro.js
 echo "== SEO de 26/12"; node ferramentas/seo-2026-12-26/testes/seo_teste.mjs worker/porteiro.js || F=1
 cd $R; rm -rf $T
 echo "== língua por país: tabela contra o CLDR, e todos os países no porteiro"; node $D/lingua/dados.mjs || F=1; node $D/testes/lingua_teste.mjs || F=1
+echo "== 158 fichas da equipe só com o nome: fora do Google, abertas às pessoas, e nenhuma outra página"; node $D/testes/fichas_teste.mjs || F=1
 echo "== segunda leitura: hoje contra o novo, em 5 horas ao redor da abertura (1 minuto)"; node $D/testes/segunda_leitura.mjs || F=1
 [ $F = 0 ] && echo TUDO CERTO || echo HOUVE FALHA

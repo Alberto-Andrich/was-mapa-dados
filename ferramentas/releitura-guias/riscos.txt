@@ -1,0 +1,504 @@
+# slug nivel(0-3) tipo riscos esperados, do mais grave ao menos (julgamento de 26/12/2026; códigos em gerar.py)
+abisko-national-park 1 P FR AV IS
+abrolhos-marine-national-park 2 D ME MA CA
+abu-simbel 1 H CA CO
+abuko-nature-reserve 1 S ML AN
+aconcagua 3 M AL FR AV QU
+acropolis-of-athens 1 H CA QU
+aggtelek-national-park 0 K QU CV
+aitutaki-lagoon 1 I MA CA
+akamas-peninsula 1 T CA QU VE MA
+alaska 2 G FR AN IS AV
+aleutian-islands 2 V ER MA FR IS
+alhambra-granada 0 H CA
+alps-of-albania-national-park 2 M QU FR IS
+altai-mountains-belukha 2 M CO FR QU AV
+alter-do-chao 1 W AF ML AN DO
+amboseli-national-park 2 S AN ML CO
+anavilhanas 1 W AF ML AN DO
+angkor 1 H CA MI QU DO
+anibare-bay 1 I MA CA IS
+annapurna-i 3 M AL AV QU FR
+antarctic-peninsula 2 G FR IS MA AN
+antelope-canyon-horseshoe-bend 2 Y EN QU CA
+antigua-guatemala-and-lake-atitlan 2 C ER CR AL AF
+aoraki-mount-cook 2 M AV QU FR AG
+aparados-da-serra-national-park 2 Y QU EN FR
+arches-canyonlands-moab 2 X CA QU EN IS
+arenal-monteverde 1 V ER AG AN
+arikok 1 X CA MA QU
+asmara 1 C CO MI AL
+atacama-desert 1 X AL CA FR GA
+ayutthaya-and-sukhothai 1 H CA EN DO
+azores 1 I MA QU FR ER
+baa-atoll-hanifaru-bay 1 I MA AN CA
+bali 1 I MA ER DO VE
+banc-d-arguin-national-park 1 P CO CA IS MI
+band-e-amir-national-park 2 P CO PR MI FR
+banff-national-park 2 M AN AV FR QU
+bariloche-nahuel-huapi 1 M FR AV QU AF
+barranca-del-cobre 2 Y CR QU CA
+bay-of-kotor 1 C CA QU
+bazaruto-archipelago-national-park 2 D ME MA ML CO
+belem-lisbon-and-sagres 1 C QU MA CR
+belovezhskaya-pushcha-national-park 1 P CO PR
+ben-nevis 2 M FR QU AV
+bering-strait 2 G FR MA GE IS
+bialowieza-national-park 0 F AN CO DO
+bijagos-archipelago 1 I ML MA IS CO
+bikini-atoll 3 D ME RD IS MA
+bjeshket-e-nemuna-national-park 1 M FR QU AN
+blue-grotto-capri 1 K MA
+bohemian-switzerland-national-park 0 T QU FO
+boiling-lake 2 V GA QU EN ER
+bonaire-marine-park 2 D ME MA
+bonito 1 W ME AF AN
+borobudur-merapi 2 V ER GA CA
+bouma-national-heritage-park 1 W AG QU EN
+bounty-bay-pitcairn 1 I MA IS QU
+brimstone-hill-fortress 0 H CA QU
+broad-peak 3 M AL AV QU CO
+bryce-canyon-national-park 1 Y QU AL FR CA
+burkina-faso 2 N CO CR ML
+bwindi-mountain-gorillas 2 S DO AN ML CO
+cabo-polonio 1 I MA
+calf-of-man 1 I MA QU
+cameroon 2 N CO CR ML ER
+caminito-del-rey 1 T QU RA CA
+camino-de-santiago 1 T CA VE FR
+canaima-national-park 2 W CO CR ML AF
+cano-cristales 1 W CO DO AF
+caparao-national-park 1 M FR QU RA
+cape-chelyuskin 2 G FR AN CO IS
+cape-horn 2 G MA FR IS
+cape-town 2 C CR MA QU
+cappadocia-hot-air-balloons 2 P BA FR
+carlsbad-caverns 1 K QU CA CV
+carpathian-national-nature-park 2 M CO MI FR
+carretera-austral 1 R VE FR IS AF
+carstensz-pyramid 3 M QU AL CO RA
+cartagena-de-indias 1 C CR CA MA CO
+caves-of-drach 0 K QU
+central-african-republic 2 N CO CR ML MI
+central-suriname-nature-reserve 1 F AN AF IS
+chad 2 N CO MI CA ML
+chapada-diamantina-national-park 1 T QU EN CA AF
+chapada-dos-guimaraes-national-park 1 Y QU CA AF
+chapada-dos-veadeiros-national-park 2 W EN AF QU CA
+charyn-canyon 1 Y CA QU EN
+cherrapunji 1 W EN QU
+chichen-itza-and-yucatan-cenotes 1 H CA AF CR
+chimborazo 3 M AL AV QU FR
+chimgan-mountains 1 M AV FR QU
+cho-oyu 3 M AL AV FR QU
+choquequirao 2 T QU CA AL IS
+christoffelpark 1 T CA QU
+churchill-manitoba 2 G AN FR
+cinque-terre 1 T QU CA MA EN
+citadelle-laferriere 2 H CR CO DO
+cliffs-of-moher 2 T QU FR
+colca-canyon 1 Y AL QU CA
+colonia-del-sacramento 0 C AF
+colosseum-ancient-rome 0 H CA CR
+copan 1 H CR CO DO CA
+corcovado-national-park 2 F AN MA AF CA
+cotopaxi-volcano 3 V ER AL AV GA
+cradle-mountain-tasmania 1 M FR QU
+cueva-de-las-manos 0 H FR VE QU
+cumberland-gap-national-historical-park 0 T AN QU
+curonian-spit-national-park 0 P MA DO CO
+cusco-sacred-valley 1 C AL CR
+darvaza-gas-crater 2 X QU GA CA PR
+dead-sea 2 W CO AF CA BU
+death-valley 2 X CA EN AN IS
+defensores-del-chaco-national-park 2 P CA IS AN CR
+delphi-and-olympia 0 H CA
+denali-national-park-and-preserve 3 M AN FR AV AL
+denman-glacier 1 G FR IS AV
+dhaulagiri 3 M AL AV FR QU
+djoudj-national-bird-sanctuary 1 S ML AN CO
+drake-passage 2 G MA FR IS
+drakensberg 2 M FR QU TE CR
+dubrovnik 0 C CA MA
+durmitor-national-park 1 M FR QU AV AG
+dwejra-gozo 2 D ME MA QU
+eisriesenwelt 1 K QU FR
+el-nido-palawan 2 I MA ME CO
+el-yunque 1 F EN QU
+emas-national-park 1 S AN FO CA
+ephesus 0 H CA CO
+erta-ale 3 V CO ER GA CA
+etosha-national-park 2 S AN ML CA VE
+everglades-national-park 1 P AN CA DO
+failaka-island 1 I CO MI CA
+fernando-de-noronha-marine-national-park 2 D MA ME AN
+fez-medina 0 C CA CR
+fimmvorduhals-eyjafjallajokull 2 V FR QU AG ER
+fiordland-national-park 2 P FR EN AV QU
+fish-river-canyon 2 Y CA QU EN IS
+forbidden-island-saipan 2 T MA QU CA
+fouta-djallon 1 M ML QU VE AG
+frasassi-caves 0 K QU
+funafuti 1 I MA IS CA
+furstensteig 2 T QU FR RA
+galapagos-national-park 2 D ME MA AN
+galicica-national-park 0 M FR QU AN
+ganvie 1 C ML AF CO
+garden-route-otter-trail 2 T MA AG QU CR
+gasherbrum-i 3 M AL AV QU CO
+gauja-national-park 0 P AF DO
+geirangerfjord 1 W AV RA QU FR
+giants-causeway 1 I MA QU
+glacier-national-park-montana 2 M AN QU FR AV
+glencoe-scottish-highlands 2 M FR AV QU
+gobekli-tepe 1 H CO CA
+gobi-gurvansaikhan-national-park 1 X CA IS FR VE
+gobustan-mud-volcanoes 1 V CO MI GA QU
+grace-bay 1 D MA ME CR
+grand-canyon-national-park 2 Y CA QU EN AG
+grand-teton-national-park 2 M AN QU AV FR
+great-barrier-reef-marine-park 2 D ME AN MA CA
+great-blue-hole 3 D ME MA
+great-smoky-mountains-appalachian-trail 1 T AN FR EN QU
+great-wall-of-china-beijing 1 H QU CA TE
+great-zimbabwe 0 H ML CA CR
+grytviken 1 G FR MA AN IS
+gunung-mulu-national-park 2 K CV QU EN DO
+ha-long-bay 1 I MA TE
+hadrians-wall 0 T FR
+hang-son-doong 2 K EN QU CV
+harrisons-cave 0 K QU
+hegra-alula 1 H CO CA
+hekla 2 V ER FR QU
+high-fens 0 P FR FO
+hong-kong-geopark-sharp-island 1 I MA CA TE
+horseshoe-bay-bermuda 1 I MA AN
+huascaran-cordillera-blanca 3 M AL AV QU FR
+hunza-valley 2 M CO RA AL VE
+ichkeul-national-park 1 P CO CA
+iguazu-national-park 1 W AN CA DO AF
+ile-aux-marins 0 I MA FR
+ilha-grande 1 I MA QU AN DO
+inle-lake 2 W CO MI ML
+isle-of-skye 1 I QU FR MA
+istanbul 1 C CO CR
+itatiaia-national-park 1 M FR QU RA
+iztaccihuatl-popocatepetl 3 V ER AL FR CR
+jaco-island 2 I AN MA IS DO
+jalapao-state-park 1 X VE CA AF
+jasper-national-park 2 M AN AV FR FO
+jebel-jais 1 M CO QU EN CA
+jebel-shams 2 M QU EN CO CA
+jeju-hallasan 1 V FR QU TE
+jericoacoara-national-park 1 I MA VE CA
+jesuit-missions-of-the-guarani 0 H CA DO
+jotunheimen-national-park 2 M QU FR AV AG
+juan-fernandez-islands 1 I MA IS QU
+jungfrau-lauterbrunnen 1 M AL QU AV FR
+k2 3 M AL AV QU CO
+kaieteur-national-park 1 W QU CR ML IS
+kakadu-national-park 2 S AN CA EN VE
+kakum-national-park 1 F ML DO CR
+kalandula-falls 1 W QU ML MI VE
+kamchatka-volcanoes 2 V CO ER AN FR
+kangchenjunga 3 M AL AV FR QU
+karakul-lake-tajikistan 2 W AL FR MI CO
+kathmandu-valley 0 C DO TE EN
+kaw-roura-marshland 1 P ML AN AF
+kawah-ijen 2 V GA ER QU
+kazbegi-gergeti 2 M AL AV RA CO
+kaziranga-national-park 1 S AN ML CO EN
+kgari 2 I AN MA VE
+khao-sok-national-park 2 F EN AN CV DO
+khor-al-adaid 1 X VE CA CO MA
+kilauea 2 V ER GA QU
+kilimanjaro-national-park 3 M AL FR ML
+killarney-national-park 0 M FR QU
+kingston-norfolk-island 1 I MA QU
+kiritimati 1 I MA IS CA
+kizhi-island-karelia 1 H CO PR
+klondike-chilkoot-trail 2 T AN FR AV AG
+knossos-minoan-crete 0 H CA
+kokar-aland 0 I MA DO
+kola-superdeep-borehole 1 H CO PR FR IS
+komodo-national-park 2 D ME MA AN ML
+kong-lor-cave 1 K EN MI AF
+koutammakou 1 H CO ML
+krakatoa 2 V ER MA GA
+kruger-national-park 2 S AN ML CR
+kuelap-chachapoyas 1 H AL QU EN
+kumano-kodo 1 T EN CA AN QU
+kyoto-nara 0 C CA TE
+la-corbiere-jersey 2 I MA
+la-coupee-sark 1 I QU MA
+la-rinconada 2 C AL CR GA
+la-soufriere-and-tobago-cays 2 V ER MA QU
+la-soufriere-guadeloupe 2 V GA ER FR
+ladakh 2 M AL CO EN FR
+laguna-san-ignacio 1 I MA IS CR
+lahemaa-national-park 0 P DO FR
+lake-assal 1 X CA MI IS CO ML
+lake-baikal 2 W CO GE FR
+lake-district-national-park 1 M FR QU AF
+lake-lalolalo-wallis 1 W QU IS DO
+lake-malawi-national-park 1 W DO ML AN AF
+lake-titicaca 1 W AL AF CR
+lalibela 2 H CO AL MI
+landmannalaugar-laugavegur 2 T FR AG BU
+lanse-aux-meadows 0 H AN FR
+larvotto-marine-reserve 1 D MA ME
+le-morne-brabant 1 M QU MA
+lena-pillars 1 P CO FR IS PR
+lencois-maranhenses-national-park 1 X CA AF VE
+lhasa-potala-palace 1 C AL PR
+lhotse 3 M AL AV FR QU
+libya 2 N CO MI CA CR
+loango-national-park 2 S AN ML MA
+lofoten-islands 1 I FR QU MA AV
+los-glaciares-national-park 2 M FR AV QU
+luang-prabang 1 C MI AG DO
+lund-route-lagoa-santa 0 K QU DO
+lut-desert 3 X CO CA PR IS
+luxor-valley-of-the-kings 1 H CA CO BA
+macau 0 C TE CA PR
+machu-picchu 1 H AL QU EN RA
+madeira-levadas-and-peaks 2 T QU RA MA
+madriu-perafita-claror-valley 1 T FR AV QU
+makalu 3 M AL AV FR QU
+maletsunyane-falls 1 W QU FR CR
+mali 2 N CO CR ML CA
+mammoth-cave 1 K CV QU
+manaslu 3 M AL AV EN FR
+manaus-meeting-of-waters 1 W ML AF CR DO
+manu-national-park 1 F ML DO AN AF
+marajo-island 1 I ML MA AN CR
+mariposa-monarca 1 F AL CR FR
+marovo-lagoon 2 D ME ML AN IS
+marquesas-islands 1 I MA QU DO
+marrakech-high-atlas 1 C CA AL EN CR
+masai-mara-national-reserve 2 S AN ML CO
+matterhorn-zermatt 3 M QU AV AL FR
+mayotte 1 I CR MA ML DO
+merzouga-erg-chebbi 2 X CA EN VE
+mesa-verde-national-park 1 H AL QU CA
+mesopotamian-marshes 2 W CO MI CA
+meteora 1 H QU CA
+milford-track 2 T EN AV FR AG
+mlilwane-wildlife-sanctuary 1 S AN ML
+molinere-and-grand-etang 1 D ME MA QU
+mons-klint 1 T RA QU
+mont-blanc-chamonix 3 M AV QU AL RA
+mont-saint-michel 2 H MA
+montagne-pelee 1 V ER QU FR
+monte-alban-oaxaca 0 H CR CA
+monument-valley 1 X CA EN VE
+moremi-game-reserve 2 S AN ML
+mount-aragats 1 M AL FR AV CO
+mount-bromo 2 V ER GA FR
+mount-elbrus 3 M CO AL FR AV
+mount-etna 2 V ER GA QU FR
+mount-everest 3 M AL AV FR QU
+mount-fuji 2 V AL FR ER RA
+mount-karthala 2 V ER GA IS ML
+mount-kosciuszko 1 M FR AV
+mount-nyiragongo 3 V CO ER GA MI
+mount-paektu 2 V CO PR FR
+mount-pico 2 V FR QU
+mount-rinjani 3 V QU ER AL FR
+mount-roraima 2 M CO EN QU FR ML
+mount-sinai-saint-catherine 2 M CO FR CA AL
+mount-teide 2 V AL FR ER GA
+mount-titano-three-towers 0 T QU
+mount-vesuvius 1 V ER GA QU
+mount-yasur 3 V ER GA IS ML
+muharraq-pearling-path 1 C CO CA
+mulafossur-gasadalur 1 W QU FR
+mullerthal-trail 0 T QU
+murmansk 1 C CO FR PR
+na-pali-coast 2 T EN MA QU
+nan-madol 1 H MA CA
+nanga-parbat 3 M AL AV CO QU
+nazca-lines 1 H BA CA
+nelsons-dockyard 0 H TE MA
+new-caledonia 1 D MA AN ME CO
+ngorongoro-crater 2 S AN ML AL
+niagara-falls 0 W QU AF
+niger 2 N CO MI CR ML
+nigeria 2 N CO CR ML
+nordkapp-north-cape 1 G FR QU VE
+northeast-greenland-national-park 2 G AN FR IS GE
+northeast-passage 2 G GE FR CO IS
+northwest-passage 2 G GE FR IS AN
+odzala-kokoua-national-park 2 S ML AN DO CO
+ofu-beach-american-samoa 1 I MA IS QU
+ojos-del-salado 3 M AL FR IS
+okavango-delta 2 S AN ML
+ol-doinyo-lengai 3 V ER QU CA GA ML
+old-havana 0 C CO CR DO
+olympic-national-park 1 P MA FR AN QU
+ometepe 1 V ER QU CR PR
+ordesa-y-monte-perdido-national-park 2 M QU AV FR
+orheiul-vechi 1 H CO QU
+oulanka-national-park 0 T FR AG
+ouro-preto-estrada-real 0 C CR RA DO
+outamba-kilimi-national-park 1 S ML AN IS DO
+palenque 1 H CR CO CA
+palmyra 2 H CO MI CR
+pamukkale 0 H CA QU CO
+panama-canal 0 C CR CA CO
+pantanal-matogrossense-national-park 1 S AN FO DO CA
+paraty-gold-trail 1 C MA AG DO
+paro-taktsang-tigers-nest 1 T AL QU
+peruacu-caves 0 K CA QU DO
+petar-caves 1 K EN CV QU
+petra 2 H EN CA CO QU
+phnom-kulen 2 F MI QU ML
+pico-basile 1 V ML FR PR
+pico-cao-grande 2 M QU ML AN
+pico-da-neblina-national-park 2 M ML FR QU IS
+pico-de-orizaba 3 V AL AV QU CR
+pico-do-fogo 2 V ER QU GA
+picos-de-europa-national-park 2 M QU FR AV
+pitch-lake-caroni 1 P CR AF QU
+piton-de-la-fournaise 2 V ER FR CA
+pitons-saint-lucia 1 M QU MA CA
+plitvice-lakes-national-park 0 W QU MI
+pompeii 0 H CA ER
+port-lockroy 1 G FR IS MA
+port-royal 1 H CR TE
+postojna-cave 0 K QU
+potosi-cerro-rico 2 C GA QU AL
+preikestolen 2 T QU FR
+putorana-plateau 2 P CO IS FR AN
+pyramids-of-giza 1 H CA CO CR
+qadisha-valley 2 T CO MI QU
+quebrada-de-humahuaca 1 Y AL CA EN
+raja-ampat 2 D ME MA ML CO
+rapa-nui-easter-island 0 I MA CA
+retezat-national-park 1 M AN FR QU AV
+rila-national-park 1 M FR AV QU
+ritidian-point-guam 1 I MA AN
+robertsport 1 I MA ML CR
+rock-islands-palau 2 D ME MA AN
+rock-of-gibraltar 0 H AN QU CV
+rocky-mountain-national-park 2 M AL TE AV QU
+route-66 0 R CA VE
+rovaniemi-finnish-lapland 1 G FR VE
+rusizi-national-park 1 S AN ML CO
+rwenzori-mountains 3 M DO AL CO FR
+saba 2 D ME MA QU
+sac-actun 3 K ME CV CR
+sagarmatha-national-park 3 M AL AV FR
+saint-barthelemy 1 D MA ME TE
+saint-helena-island 1 I MA QU IS
+sakurajima 2 V ER GA
+salar-de-uyuni 2 X VE AL FR IS
+salvador 1 C CR MA DO
+samaria-gorge 2 Y EN CA RA QU
+samarkand-bukhara-khiva 0 C CA CO
+san-salvador-island 2 D ME MA TE
+santa-ana-volcano 1 V ER GA CR
+santorini-volcano 1 V ER CA QU
+sao-luis-maranhao 1 C CR MA DO
+sapa-and-fansipan 1 M FR EN QU AL
+saqqara 1 H CA CO
+sarek-national-park 2 M AG FR IS AV
+saxon-switzerland-national-park 1 T QU FO
+schiermonnikoog-national-park 1 I MA
+scott-shackleton-huts-ross-island 1 G FR IS MA
+seoraksan-national-park 1 M FR QU FO
+sequoia-kings-canyon 2 M AG AN QU FR
+serengeti-national-park 2 S AN ML
+serra-da-canastra-national-park 1 W EN AF VE
+serra-da-capivara-national-park 0 H CA QU
+serra-do-cipo-national-park 1 W EN AF QU
+serra-dos-orgaos-national-park 2 M QU EN FR RA
+shoal-bay-anguilla 1 D MA ME TE
+simien-mountains 2 M CO AL QU
+sint-eustatius 2 D ME MA QU
+sint-maarten 1 D MA ME CR BA
+skeleton-coast 2 X IS MA VE AN
+skellig-michael 2 I QU MA
+skocjan-caves 0 K QU
+slovak-paradise-national-park 2 T QU EN AN
+socotra 2 I CO PR MA
+sognefjord 1 W AV RA MA
+somalia 2 N CO CR MI PI
+song-kul 1 W AL FR IS
+sossusvlei-deadvlei 1 X CA VE
+sotano-de-las-golondrinas 2 K QU CR
+soufriere-hills-montserrat 2 V ER GA
+south-sudan 2 N CO MI CR ML
+sri-lanka 1 N MA CO DO MI
+ss-thistlegorm 3 D ME MA CO
+st-peters-dome-vatican 0 C CR QU
+stingray-city 1 D AN MA ME
+stonehenge 0 H FR
+stromboli 3 V ER MA QU
+sudan 2 N CO MI CR ML
+suez-canal 1 C CO PR
+sundarbans-bangladesh 2 P AN CO TE ML
+sungei-buloh-wetland-reserve 0 P AN DO CA
+sutjeska-national-park 2 M MI QU AN FR
+svalbard 3 G AN FR AV GE
+swiss-national-park 1 M FR QU AV
+tahiti 1 I MA DO QU
+tai-national-park 1 F ML CO DO
+taj-mahal-agra 0 H CO CA CR
+tara-national-park-serbia 0 M AN QU FR
+taroko-gorge 2 Y RA TE QU
+tassili-n-ajjer-national-park 2 X CO CA IS
+tavurvur-rabaul 2 V ER GA CR ML
+tayrona-ciudad-perdida 2 T CO MA ML EN
+teotihuacan 0 H CR CA AL
+the-baths 1 I MA QU TE
+tijuca-national-park 1 F CR QU EN
+tikal 1 H CR AN CA DO
+timanfaya-national-park 0 V CA BU
+tintamarre 1 D MA ME
+tiwanaku 1 H AL FR
+to-sua-ocean-trench 1 I MA QU
+togo-chasm-niue 1 T QU MA
+tongariro-alpine-crossing 2 V FR ER AV QU
+torres-del-paine-national-park 2 M FR QU AG FO
+torres-strait 1 I AN MA IS DO
+tortuguero-national-park 1 F AN MA DO
+toubkal-national-park 2 M AL AV FR QU
+transylvania 1 M AN FR QU
+tre-cime-di-lavaredo-dolomites 2 M QU FR RA AV
+triglav-national-park 2 M QU FR AV
+trolltunga 2 T QU FR
+trunk-bay 1 D MA ME AN
+tsingy-de-bemaraha-national-park 1 Y QU CR ML
+tubbataha-reefs-natural-park 3 D ME CO IS MA
+ulu-temburong-national-park 1 F AG EN AN DO
+uluru-kata-tjuta-national-park 2 X CA IS
+ushuaia 1 M FR AV QU
+utqiagvik 2 G AN FR GE
+valdes-peninsula 1 S MA VE
+vallee-de-mai-nature-reserve 0 F CA QU
+vanoise-national-park 2 M AV FR QU
+varanasi 1 C DO CO CR
+vatnajokull-national-park 3 G AV FR EN ER
+vavau-tonga 2 D MA ME AN
+venice 0 C EN CR
+vernadsky-station 1 G FR IS GE
+vezere-valley-lascaux 0 H AF CA
+victoria-falls 2 W AG QU ML AN
+villarrica-volcano 3 V ER GA AV QU
+vinson-massif 3 M FR IS AL AV
+virunga-national-park 3 S CO ER DO MI ML
+volcanoes-national-park 2 S CO DO AL AN ML
+volunteer-point 1 P MI FR DO VE
+wadi-rum-protected-area 2 X CO EN CA QU
+waitomo-caves 1 K EN CV
+western-sahara 2 N CO MI CA
+wrangel-island 2 G AN CO FR IS
+xian-terracotta-army 0 H CR CA
+yellowstone-national-park 2 V BU AN AL FR
+yemen 2 N CO CR MI PI
+yosemite-national-park 2 M QU AG RA AN
+zanzibar 1 I MA CO ML ME
+zhangjiajie-national-forest-park 0 T QU
+zion-national-park 2 Y EN QU CA
+zona-colonial-santo-domingo 1 C CR MA DO

@@ -7,6 +7,9 @@ const troca = (a, b) => { const n = s.split(a).length - 1; if (n !== 1) { consol
 // 4) robôs que leem a entrada como ela é
 troca("const ROBO = /bot\\b|", "// 26/12/2026: a Inspeção de URL do Search Console, os outros leitores do Google e quem busca a pedido de um assistente também leem cada endereço como ele é\nconst ROBO = /Google-InspectionTool|GoogleOther|Google-CloudVertexBot|(?:ChatGPT|Claude|Perplexity)-User|bot\\b|");
 
+const FICHAS = fs.readFileSync(path.join(AQUI, 'fichas-so-nome.txt'), 'utf8').trim().split(/\s+/);
+if (FICHAS.some(x => !/^[a-z0-9-]+$/.test(x)) || new Set(FICHAS).size !== FICHAS.length) { console.error('PAREI: fichas-so-nome.txt tem linha estranha ou repetida'); process.exit(1); }
+
 // constantes e funções novas, logo antes das páginas do portal
 troca("// Páginas do portal: acrescenta o canonical", `// ===== SEO da abertura, 26/12/2026. Guia e como desfazer: ferramentas/seo-2026-12-26/LEIA.md =====
 // 1) hreflang: true = o porteiro liga as 4 línguas entre si, só na página que não trouxer hreflang do Webflow.
@@ -17,7 +20,7 @@ const ENTRADA = true;
 const PAIS_SITE = {};
 'BR PT AO MZ CV GW ST TL'.split(' ').forEach(c => PAIS_SITE[c] = 'pt');
 'ES AD MX AR CO CL PE VE EC GT CU BO DO HN PY SV NI CR PA UY'.split(' ').forEach(c => PAIS_SITE[c] = 'es');
-'FR MC LU GP MQ GF RE YT NC PF PM WF BL MF TF HT SN CI ML BF NE TG BJ GN CD CG GA CF TD DJ KM MG MA DZ TN MR'.split(' ').forEach(c => PAIS_SITE[c] = 'fr');
+'FR MC LU GP MQ GF RE YT NC PF PM WF BL MF TF HT SN CI ML BF NE TG BJ GN CD CG GA CF TD DJ KM MG MA DZ TN MR LB'.split(' ').forEach(c => PAIS_SITE[c] = 'fr'); // MA DZ TN MR LB: francês por decisão do Alberto, 26/12/2026, 07h16
 // países com mais de uma das nossas línguas: o aparelho escolhe entre elas; sem sinal, vale a primeira, a mais falada ali
 const DUAS = { CA: ['en', 'fr'], CH: ['en', 'fr'], BE: ['fr', 'en'], PR: ['es', 'en'], GQ: ['es', 'fr', 'pt'], CM: ['fr', 'en'], BI: ['fr', 'en'], MU: ['fr', 'en'], RW: ['en', 'fr'], SC: ['en', 'fr'], VU: ['en', 'fr'] };
 const doAparelho = (al, quais) => al.split(',').map((x, i) => { const [l, ...r] = x.trim().toLowerCase().split(';'), n = parseFloat((r.join(';').match(/q=([\\d.]+)/) || [0, 1])[1]); return { l: l.split('-')[0], n, i }; })
@@ -28,6 +31,11 @@ const SO_PT = /^\\/historias\\/(?:de-volta-as-origens-da-terra|nos-trilhos-da-vi
 const FOTO_PADRAO = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/home/mapa-capa-v2-og-1200.jpg'; // página sem foto de compartilhamento
 // páginas de sistema e de uso interno: fora do mapa do site e sem hreflang
 const SEM_MAPA = /^(?:\\/(?:en|es|fr))?\\/(?:departamentos|especialidades-do-staff|site-styles|product|checkout|order-confirmation|paypal-checkout|search|reframe|photo-sheet-internal|folha-de-fotos-uso-interno|places-data|dados-lugares|em-breve-[a-z0-9]+|401|404)(?:\\/|$)/;
+// 3) Fichas da equipe que só têm o nome (Alberto, 26/12/2026, 07h16): abertas às pessoas, fora do Google e do mapa do site.
+// A ficha ganhou texto? Apagar o nome dela desta lista e subir: volta ao mapa e à busca. Mais nada. Quais já podem sair: node ferramentas/seo-2026-12-26/porteiro/fichas.mjs
+const SO_NOME = new Set('${FICHAS.join(' ')}'.split(' '));
+const soNome = p => { const m = p.match(/^(?:\\/(?:en|es|fr))?\\/staff\\/([^\\/]+)\\/?$/i); return !!m && SO_NOME.has(m[1].toLowerCase()); };
+const marcaFicha = (r, p) => { if (r.status !== 200 || !soNome(p)) return r; const s = new Response(r.body, r); s.headers.set('x-robots-tag', 'noindex, follow'); return s; };
 const etiquetasDeLingua = url => {
   const b = url.pathname.replace(/^\\/(?:en|es|fr)(?=\\/|$)/, '').replace(/\\/+$/, '');
   if (SO_PT.test(b) || SEM_MAPA.test(b)) return '';
@@ -60,10 +68,10 @@ export function soDele(r, req, url, ligada = ENTRADA) {
 // Páginas do portal: acrescenta o canonical`);
 
 // 2) foto padrão + hreflang, dentro de completa()
-troca("    let tem = false;\n", "    let tem = false, foto = false, linguas = false, outro = false; // outro: o Webflow aponta outro endereço como o principal, ou pede para não indexar\n");
-troca(".on('link[rel=\"canonical\"]', { element() { tem = true; } })", ".on('link[rel=\"canonical\"]', { element(e) { tem = true; if ((e.getAttribute('href') || '').replace(/\\/+$/, '') !== canon.replace(/\\/+$/, '')) outro = true; } })\n      .on('link[rel=\"alternate\"][hreflang]', { element() { linguas = true; } }).on('meta[name=\"robots\"]', { element(e) { if (/noindex/i.test(e.getAttribute('content') || '')) outro = true; } })");
+troca("    let tem = false;\n", "    const ficha = soNome(url.pathname); let tem = false, foto = false, linguas = false, outro = false; // outro: o Webflow aponta outro endereço como o principal, ou pede para não indexar\n");
+troca(".on('link[rel=\"canonical\"]', { element() { tem = true; } })", ".on('link[rel=\"canonical\"]', { element(e) { tem = true; if ((e.getAttribute('href') || '').replace(/\\/+$/, '') !== canon.replace(/\\/+$/, '')) outro = true; } })\n      .on('link[rel=\"alternate\"][hreflang]', { element() { linguas = true; } }).on('meta[name=\"robots\"]', { element(e) { if (ficha) e.remove(); else if (/noindex/i.test(e.getAttribute('content') || '')) outro = true; } })");
 troca(".on('meta[property=\"og:image\"]', VAZIO)", ".on('meta[property=\"og:image\"]', { element(e) { if ((e.getAttribute('content') || '').trim()) foto = true; else e.remove(); } })");
-troca("f.before('<script defer src=\"' + MEDICAO", "if (HREFLANG && !linguas && !outro) f.before(etiquetasDeLingua(url), { html: true }); if (!foto) f.before('<meta property=\"og:image\" content=\"' + FOTO_PADRAO + '\">', { html: true }); f.before('<script defer src=\"' + MEDICAO");
+troca("f.before('<script defer src=\"' + MEDICAO", "if (ficha) f.before('<meta name=\"robots\" content=\"noindex, follow\">', { html: true }); if (HREFLANG && !linguas && !outro && !ficha) f.before(etiquetasDeLingua(url), { html: true }); if (!foto) f.before('<meta property=\"og:image\" content=\"' + FOTO_PADRAO + '\">', { html: true }); f.before('<script defer src=\"' + MEDICAO");
 
 // 1) endereços do site antigo
 troca("const caminho = u =>", `// 26/12/2026: endereços do site antigo que não têm página nem regra no Webflow. Conferidos um a um: ferramentas/seo-2026-12-26/ENDERECOS.md
@@ -85,11 +93,11 @@ const VELHOS = [
 const semVelhos = p => { const m = p.match(/^(\\/(?:en|es|fr))?\\/([a-z0-9-]+(?:\\/[a-z0-9-]+)?)\\/?$/); if (!m) return null; for (const [re, para, status] of VELHOS) { const v = m[2].match(re); if (v) return vai((m[1] || '') + para(v), status || 302, { 'cache-control': 'public, max-age=3600' }); } return null; };
 const caminho = u =>`);
 // 3) mapa do site
-troca("return VAZIA.test(p) || APOIO.test(p)", "return SEM_MAPA.test(p) || !!semVelhos(p) || VAZIA.test(p) || APOIO.test(p)");
+troca("return VAZIA.test(p) || APOIO.test(p)", "return SEM_MAPA.test(p) || soNome(p) || !!semVelhos(p) || VAZIA.test(p) || APOIO.test(p)");
 
 // ligações no porteiro
 troca("    return semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || marcaGuia(completa(await semCartoes(await umH1(await pagina(req, url, ctx), url), url), url, false), p);",
-"    return entrada(req, url, req.cf && req.cf.country) || semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semVelhos(p) || soDele(marcaGuia(completa(await semCartoes(await umH1(await pagina(req, url, ctx), url), url), url, false), p), req, url);");
+"    return entrada(req, url, req.cf && req.cf.country) || semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semVelhos(p) || soDele(marcaFicha(marcaGuia(completa(await semCartoes(await umH1(await pagina(req, url, ctx), url), url), url, false), p), p), req, url);");
 troca("semVazia(p); if (d) return d;", "semVazia(p) || semVelhos(p); if (d) return d;\n    const en = url.searchParams.get('ensaio-lingua'), e = entrada(req, url, en ? en.toUpperCase() : req.cf && req.cf.country, ENTRADA || !!en); if (e) return e; // o link secreto já abre como o site vai abrir; /?ensaio-lingua=FR finge outro país");
 
 for (const re of [/export const ABERTURA = .*/, /const HASH = .*/, /export function teaser[\s\S]*?\n}/, /export function linguaDoVisitante[\s\S]*?\n}/, /export function desvioDeIdioma[\s\S]*?\n}/]) if (antes.match(re)[0] !== (s.match(re) || [])[0]) { console.error('PAREI: mudou o que não podia: ' + re); process.exit(1); }

@@ -24,16 +24,16 @@ Sem faixa. Vale só para a entrada (`/`), a partir da abertura: 31/12/2026, 23h5
 | Porto Rico | es, en | espanhol | CLDR: es 87%, en 49% |
 | Guiné Equatorial | es, fr, pt | espanhol | CLDR: es 87%, fr 29%, pt quase zero |
 
-Lista completa, com os 249 códigos da ISO 3166-1: **`lingua/TABELA.md`**. Português 8, espanhol 20, francês 36, aparelho decide 11, inglês 174.
+Lista completa, com os 249 códigos da ISO 3166-1: **`lingua/TABELA.md`**. Português 8, espanhol 20, francês 37, aparelho decide 11, inglês 173.
 
 ## Casos discutíveis
-**Dependem do Alberto** (mudar um país é mover o código de lista em `porteiro/monta.mjs` e em `lingua/dados.mjs`):
+**Decididos pelo Alberto em 26/12/2026, 07h16.** Só o Líbano mudou (era inglês). Para mudar um país: mover o código de lista em `porteiro/monta.mjs` e em `lingua/dados.mjs`, e rodar os dois.
 
-| País | Como está | A dúvida |
+| País | Decisão | O que se sabia |
 |---|---|---|
 | Macau | inglês | O português é oficial, mas o censo de 2021 dá 22,7% para o inglês, e o CLDR dá 2,3% para o português |
 | Marrocos, Argélia, Tunísia, Mauritânia | francês | Não é oficial, mas é a mais falada das nossas (36%, 33%, 52% e 13%, OIF) |
-| Líbano | inglês | Só o árabe é oficial. Quase empate: en 40%, fr 38% |
+| Líbano | **francês** | Só o árabe é oficial. Quase empate: en 40%, fr 38% |
 | Bélgica e Suíça | aparelho decide | Pela regra ao pé da letra (só o francês é oficial) abririam sempre em francês, também para quem fala holandês ou alemão |
 
 **Resolvidos pela regra:** Timor-Leste, português (oficial; 59% dos jovens alfabetizados leem português e 19% inglês, censo de 2022, lido em reportagem). Luxemburgo, francês (92%, OIF). Andorra, espanhol (a oficial é o catalão; es é a língua materna de 43%). Haiti, francês (oficial, 42%). Madagascar, francês (o CLDR ainda marca o inglês como oficial). Mali, Burkina Fasso e Níger, francês: mudaram o estatuto da língua há pouco, mas segue a mais falada das nossas. Belize, Gibraltar, Filipinas e Estados Unidos, inglês. Saara Ocidental e Vaticano, sem dado no CLDR, inglês.
@@ -43,8 +43,7 @@ Tem listas próprias (`PAIS` e `MISTO`) e continua com elas. Diferenças para o 
 
 | País | Teaser | Site |
 |---|---|---|
-| Argélia, Marrocos, Tunísia, Luxemburgo | francês se o aparelho começar em francês; senão, inglês | francês |
-| Líbano | idem | inglês |
+| Argélia, Marrocos, Tunísia, Luxemburgo, Líbano | francês se o aparelho começar em francês; senão, inglês | francês |
 | Mauritânia, Terras Austrais Francesas | inglês | francês |
 | Camarões | francês | aparelho: fr ou en |
 | Porto Rico, Guiné Equatorial | espanhol | aparelho decide |
