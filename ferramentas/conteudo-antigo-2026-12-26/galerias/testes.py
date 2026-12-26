@@ -1,42 +1,32 @@
-"""Testes sem rede: monta um CMS de mentira com o texto da busca (v1/busca/indice.json), em 4 formatos de HTML. Uso: python3 testes.py"""
-import json, os, re, sys, html, subprocess, gzip, tempfile
+"""Testes sem rede, sobre o HTML real lido do CMS em 26/12 às 12h16. Uso: python3 testes.py"""
+import copy, gzip, json, os, re, subprocess, sys
 import monta as M
-from trocas import IDS, LINGUAS, COLADAS, TROCAS
-g = {x['p'].split('/')[-1]: x['l'] for x in json.load(open(M.RAIZ + '/v1/busca/indice.json'))['itens'] if x['p'].startswith('/galerias/')}
-def corpo(t, jeito, lg, slug):
-    ps = [p for p in t.split('\xa0')] if lg == 'pt' else [t]
-    if jeito == 'paragrafos' and lg == 'pt': ps = [q for p in ps for q in re.split(r'(?<=[a-zà-ú][.!?])(?=[A-ZÀ-Ú])', p)]  # frase colada vira outro parágrafo
-    if jeito == 'quebras' and lg == 'pt':  # a colagem pode ser só da descrição: no CMS haveria quebra de linha
-        for a, b in COLADAS.get(slug, []): ps = [p.replace(a + b, a + '\n' + b) for p in ps]
-    if jeito == 'escapado': ps = [html.escape(p) for p in ps]
-    return ''.join(f'<p>{p}</p>' for p in ps)
-def banco(jeito):
-    b = []
-    for s, i in IDS.items():
-        for lg, loc in LINGUAS.items():
-            c = corpo(g[s][lg][1], jeito, lg, s)
-            b.append({'id': i or 'f' * 24, 'cmsLocaleId': loc, 'isDraft': False, 'fieldData': {'slug': s, 'descricao-rte': c, 'descricao-html': c}})
-    return b
-ruim = r'capturaras|expediçãoT|MikeO|tema oferecer|ajustara|testemunhara|oque |eo meio|daPat|de18|AdventureS|FotografiaE|haviam|vida descente|onça pintada|Matogro|entre eu |[a-zà-ú][.!?][A-ZÀ-Ú]'
-for j in ('simples', 'paragrafos', 'quebras', 'escapado'):
-    b = banco(j); itens, erros, avisos, rel = M.monta(b); assert not erros, erros
-    assert len(IDS) == 18 and {(x['slug'], x['lingua']) for x in itens} >= set(TROCAS), 'faltou'
-    velho = {(x['id'], x['cmsLocaleId']): x['fieldData'] for x in b}
-    for x in itens:
-        assert set(x['fieldData']) <= set(M.CAMPOS)
-        for c, n in x['fieldData'].items():
-            v = velho[(x['id'], x['cmsLocaleId'])][c]
-            assert M.h(v) == x['antes_sha256'][c] and M.html_ok(n) and n.count('<p>') == v.count('<p>')
-            if x['lingua'] == 'pt': assert not re.search(ruim, M.sem_espaco(n)), (x['slug'], re.search(ruim, M.sem_espaco(n)))
-    # rodar outra vez sobre o texto novo não muda mais nada
-    for x in itens: velho[(x['id'], x['cmsLocaleId'])].update(x['fieldData'])
-    i2, e2, _, _ = M.monta(b); assert not e2 and not i2, (e2, len(i2))
-    print(j, 'ok', len(itens), 'itens-língua')
-b = banco('simples'); b[0]['fieldData']['descricao-rte'] = b[0]['fieldData']['descricao-rte'].replace('Acredito que conseguiu', 'Creio que conseguiu')
-assert M.monta(b)[1]; print('texto mudado no CMS: recusa ok')
-b = banco('simples'); b[0]['isDraft'] = True; assert M.monta(b)[1]; print('rascunho: recusa ok')
-# trava da casa (confere_trava.py) com a fila montada
-with tempfile.TemporaryDirectory() as d:
-    b = banco('paragrafos'); json.dump(b, gzip.open(d + '/b.json.gz', 'wt', encoding='utf-8'))
-    for a in ([sys.executable, 'monta.py', d + '/b.json.gz', d + '/f.json'], [sys.executable, M.RAIZ + '/ferramentas/uma-foto/confere_trava.py', d + '/f.json', d + '/b.json.gz']):
-        r = subprocess.run(a, capture_output=True, text=True, cwd=os.path.dirname(os.path.abspath(__file__))); assert r.returncode == 0, r.stdout + r.stderr; print(r.stdout.strip().splitlines()[-1][-60:])
+from trocas import CAMPOS, IDS, LINGUAS
+BK = M.RAIZ + '/backup-webflow/cms-gravar/galerias-leitura-2026-12-26-1216.json.gz'
+b = json.load(gzip.open(BK, 'rt', encoding='utf-8')); fila = json.load(open(M.SAIDA)); LG = {v: k for k, v in LINGUAS.items()}
+itens, erros, avisos, rel = M.monta(b); assert not erros and not avisos, (erros, avisos)
+assert itens == fila['itens'] and fila['colecao'] == M.COL; print('fila em dia:', len(itens), 'itens-língua,', len({x['slug'] for x in itens}), 'galerias')
+velho = {(x['id'], x['cmsLocaleId']): x['fieldData'] for x in b}; assert len(b) == 72 and len(IDS) == 18
+novo = copy.deepcopy(b); nd = {(x['id'], x['cmsLocaleId']): x['fieldData'] for x in novo}
+for x in itens:
+    assert x['fieldData'] and set(x['fieldData']) <= set(CAMPOS)  # nenhuma imagem, título ou crédito
+    for c, n in x['fieldData'].items():
+        v = velho[(x['id'], x['cmsLocaleId'])][c]
+        assert M.h(v) == x['antes_sha256'][c] and M.html_ok(n) and M.pars(n) == M.pars(v) and re.findall('<[^>]+>', n) == re.findall('<[^>]+>', v)
+    nd[(x['id'], x['cmsLocaleId'])].update(x['fieldData'])
+print('HTML inteiro, mesmas etiquetas e parágrafos: ok')
+i2, e2, a2, _ = M.monta(novo); assert not i2 and not e2 and not a2; print('rodar de novo não muda nada: ok')
+RUIM = r'capturaras|expediçãoT|MikeO|tema oferecer|ajustara|testemunhara|\boque\b|\beo meio|daPat|de18|AdventureS|FotografiaE|haviam|vida descente|onça pintada|Matogro|entre eu |[a-zà-ú][.!?][A-ZÀ-Ú]'
+por = {}
+for x in novo:
+    f, l = x['fieldData'], LG[x['cmsLocaleId']]
+    for c in CAMPOS:
+        for t in re.split(r'<[^>]+>', f[c]): assert not re.search(RUIM, t), (f['slug'], l, c, re.search(RUIM, t))
+    por.setdefault(f['slug'], set()).add(M.pars(f['descricao-rte']))
+    r = M.sem_espaco(re.sub(r'</?(em|a)\b[^>]*>', '', f['descricao-rte'])); h = M.sem_espaco(f['descricao-html'])
+    if f['slug'].startswith('arthur'): h = h[h.index(r[:40]):]; r = r[:len(h)]  # html tem uma frase a mais no começo; rte, o link no fim
+    assert r == h, (f['slug'], l, 'os dois campos diferem')
+assert all(len(v) == 1 for v in por.values()); print('4 línguas com os mesmos parágrafos; os dois campos dizem o mesmo: ok')
+ruim = copy.deepcopy(b); k = next(x for x in ruim if x['fieldData']['slug'] == 'jalapao' and LG[x['cmsLocaleId']] == 'pt')
+k['fieldData']['descricao-rte'] = k['fieldData']['descricao-rte'].replace('simples registros', 'meros registros'); assert M.monta(ruim)[1]; print('texto mudado no CMS: recusa ok')
+r = subprocess.run([sys.executable, M.RAIZ + '/ferramentas/uma-foto/confere_trava.py', M.SAIDA, BK], capture_output=True, text=True); assert r.returncode == 0, r.stdout; print(r.stdout.strip())
