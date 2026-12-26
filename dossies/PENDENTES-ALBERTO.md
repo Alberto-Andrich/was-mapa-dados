@@ -594,3 +594,4 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 26/12, 14h: LEMBRETE enviado: Search Console, Instagram e YouTube da WAS (e Bing, se faltar). PEND. Lote 8 do conteúdo antigo (6 aventureiros) em andamento.
 - 26/12, 14h09: YouTube da WAS LIGADO no Search Console (dados em até 48 h). Instagram: em andamento com ele.
 - 26/12, ~14h20: PRIVACIDADE: a cópia de segurança dos 6 aventureiros levou e-mails pessoais ao repositório público por alguns minutos. Tirados dos arquivos atuais (também de 1 ficha antiga e 2 dossiês); gravar.py agora nunca copia e-mail, telefone, endereço, nascimento nem documento. Continuam no histórico do Git: PERGUNTA 88, limpar o histórico ou deixar o repositório privado (ver se o Worker e o site dependem dele).
+- 26/12, 14h21: ele quer vincular a conversa ao Mac, DEPOIS do Instagram. Aventureiros A (6 perfis, 24 itens-língua): gravação disparada; conferir e publicar na próxima rodada.
