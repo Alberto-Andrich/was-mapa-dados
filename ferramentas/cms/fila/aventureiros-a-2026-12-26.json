@@ -1,0 +1,1110 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "Lote 8, aventureiros. SÓ COM SEGUNDA LEITURA. gravar.py em teste; python3 -B monta.py <backup do teste>; confere_trava.py; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046db",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "silvio-martins",
+   "lingua": "pt",
+   "antes_sha256": {
+    "descricao-seo": "a805746fb42bcbd3385138da480a3d6a646d9ae686b0a4493604e28d5e686796"
+   },
+   "fieldData": {
+    "descricao-seo": "Silvio Martins, montanhista e fundador da Climb Viagens, apoiou o Programa Antártico Brasileiro e levou brasileiros à Trilha Inca, no Peru."
+   },
+   "trocas": [
+    {
+     "antes": "O montanhista que cuida da segurança no gelo e abriu a Trilha Inca aos brasileiros",
+     "depois": "O montanhista que cuidou da segurança no gelo e levou brasileiros à Trilha Inca"
+    },
+    {
+     "antes": "no Pantanal e foi um dos pioneiros em levar brasileiros à Trilha Inca. É fundador",
+     "depois": "no Pantanal e, segundo ele, foi um dos pioneiros em levar brasileiros à Trilha Inca. É fundador"
+    },
+    {
+     "antes": "manter os pesquisadores bem, em lugares inóspitos, até a volta do navio e dos helicópteros que os levariam de volta.",
+     "depois": "manter os pesquisadores bem, em lugares inóspitos, até o retorno do navio e dos helicópteros que iriam buscá-los. É uma tarefa que o Proantar confia a alpinistas, muitos deles do Clube Alpino Paulista. Em março de 2010, a imprensa de turismo noticiou que ele participaria de mais uma missão naquele ano."
+    },
+    {
+     "antes": ">Pioneiro na Trilha Inca<",
+     "depois": ">Na Trilha Inca<"
+    },
+    {
+     "antes": "Silvio foi um dos pioneiros em levar brasileiros para percorrer a famosa Trilha Inca, no Peru. Desde então fez centenas de viagens a esse país vizinho, guiando",
+     "depois": "Silvio conta que foi um dos pioneiros em levar brasileiros para percorrer a famosa Trilha Inca, no Peru. Desde então, segundo ele, fez centenas de viagens a esse país vizinho, guiando"
+    },
+    {
+     "antes": "Silvio foi um dos pioneiros em levar brasileiros para percorrer a Trilha Inca e já fez",
+     "depois": "Silvio foi, segundo ele, um dos pioneiros em levar brasileiros para percorrer a Trilha Inca e já fez"
+    },
+    {
+     "antes": "Um dos pioneiros em levar brasileiros à Trilha Inca; centenas de viagens ao país.",
+     "depois": "Leva brasileiros à Trilha Inca, segundo ele como um dos pioneiros; centenas de viagens ao país."
+    },
+    {
+     "antes": "e foi pioneiro em levar brasileiros à Trilha Inca.\"",
+     "depois": "e levou brasileiros à Trilha Inca, no Peru.\""
+    },
+    {
+     "antes": "Fonte: perfil anterior da WAS (apresentação, projetos e definição de aventura de Silvio Martins).",
+     "depois": "Fontes: perfil anterior da WAS (apresentação, projetos e definição de aventura de Silvio Martins); Mercado & Eventos (17/03/2010, sobre a Climb e a Antártica); InfoCIRM, da Marinha do Brasil (sobre os alpinistas no Proantar)."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046db",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "silvio-martins",
+   "lingua": "en",
+   "antes_sha256": {
+    "descricao-seo": "51b357b9c3c1cbff8e8e0868f5d1555b2b53780feb99bc399fb3ea628ae1305f"
+   },
+   "fieldData": {
+    "descricao-seo": "Silvio Martins, mountaineer and founder of Climb Viagens, supported the Brazilian Antarctic Programme and led Brazilians on Peru’s Inca Trail."
+   },
+   "trocas": [
+    {
+     "antes": "The mountaineer who keeps people safe on the ice and opened the Inca Trail to Brazilians",
+     "depois": "The mountaineer who kept people safe on the ice and took Brazilians to the Inca Trail"
+    },
+    {
+     "antes": "in the Pantanal and was one of the pioneers in taking Brazilians to the Inca Trail. He founded",
+     "depois": "in the Pantanal and, by his own account, was one of the pioneers in taking Brazilians to the Inca Trail. He founded"
+    },
+    {
+     "antes": "keeping researchers well in inhospitable places until the ship and helicopters came back to pick them up.",
+     "depois": "keeping researchers well in inhospitable places until the ship and helicopters came back to pick them up. Proantar entrusts this task to mountaineers, many of them from the Clube Alpino Paulista. In March 2010, the travel trade press reported that he would join another mission that year."
+    },
+    {
+     "antes": ">A pioneer on the Inca Trail<",
+     "depois": ">On the Inca Trail<"
+    },
+    {
+     "antes": "Silvio was one of the pioneers in taking Brazilians to hike the famous Inca Trail in Peru. Since then he has made hundreds of trips to this neighbouring country, guiding",
+     "depois": "Silvio says he was one of the pioneers in taking Brazilians to hike the famous Inca Trail in Peru. Since then, by his account, he has made hundreds of trips to this neighbouring country, guiding"
+    },
+    {
+     "antes": "Silvio was one of the pioneers in taking Brazilians to hike the Inca Trail and has made",
+     "depois": "Silvio was, by his own account, one of the pioneers in taking Brazilians to hike the Inca Trail and has made"
+    },
+    {
+     "antes": "One of the pioneers in taking Brazilians to the Inca Trail; hundreds of trips to the country.",
+     "depois": "Takes Brazilians to the Inca Trail, by his account as one of the pioneers; hundreds of trips to the country."
+    },
+    {
+     "antes": "and pioneered Inca Trail trips for Brazilians.\"",
+     "depois": "and led Brazilians on Peru’s Inca Trail.\""
+    },
+    {
+     "antes": "Source: previous WAS profile (Silvio Martins’s introduction, projects and definition of adventure).",
+     "depois": "Sources: previous WAS profile (Silvio Martins’s introduction, projects and definition of adventure); Mercado & Eventos (17 Mar 2010, on Climb and Antarctica); InfoCIRM, Brazilian Navy (on mountaineers in Proantar)."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046db",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "silvio-martins",
+   "lingua": "es",
+   "antes_sha256": {
+    "descricao-seo": "55e8dd409fc22d6f478961b4684f02440733ef8ea0ecf8cd50f83d14188c8125"
+   },
+   "fieldData": {
+    "descricao-seo": "Silvio Martins, montañista y fundador de Climb Viagens, apoyó el Programa Antártico Brasileño y llevó a brasileños al Camino Inca, en Perú."
+   },
+   "trocas": [
+    {
+     "antes": "El montañista que cuida la seguridad en el hielo y abrió el Camino Inca a los brasileños",
+     "depois": "El montañista que cuidó la seguridad en el hielo y llevó a brasileños al Camino Inca"
+    },
+    {
+     "antes": "en el Pantanal y fue uno de los pioneros en llevar brasileños al Camino Inca. Fundó",
+     "depois": "en el Pantanal y, según él, fue uno de los pioneros en llevar a brasileños al Camino Inca. Fundó"
+    },
+    {
+     "antes": "en lugares inhóspitos hasta que volvieran el buque y los helicópteros a buscarlos.",
+     "depois": "en lugares inhóspitos hasta que volvieran el buque y los helicópteros a buscarlos. Es una tarea que el Proantar confía a montañistas, muchos de ellos del Clube Alpino Paulista. En marzo de 2010, la prensa de turismo informó que participaría en una misión más ese año."
+    },
+    {
+     "antes": ">Pionero en el Camino Inca<",
+     "depois": ">En el Camino Inca<"
+    },
+    {
+     "antes": "Silvio fue uno de los pioneros en llevar brasileños a recorrer el famoso Camino Inca, en Perú. Desde entonces hizo cientos de viajes a este país vecino, guiando",
+     "depois": "Silvio cuenta que fue uno de los pioneros en llevar a brasileños a recorrer el famoso Camino Inca, en Perú. Desde entonces, según él, hizo cientos de viajes a este país vecino, guiando"
+    },
+    {
+     "antes": "Silvio fue uno de los pioneros en llevar brasileños a recorrer el Camino Inca y ya hizo",
+     "depois": "Silvio fue, según él, uno de los pioneros en llevar a brasileños a recorrer el Camino Inca y ya hizo"
+    },
+    {
+     "antes": "Uno de los pioneros en llevar brasileños al Camino Inca; cientos de viajes al país.",
+     "depois": "Lleva a brasileños al Camino Inca, según él como uno de los pioneros; cientos de viajes al país."
+    },
+    {
+     "antes": "y fue pionero en llevar brasileños al Camino Inca.\"",
+     "depois": "y llevó a brasileños al Camino Inca, en Perú.\""
+    },
+    {
+     "antes": "Fuente: perfil anterior de la WAS (presentación, proyectos y definición de aventura de Silvio Martins).",
+     "depois": "Fuentes: perfil anterior de la WAS (presentación, proyectos y definición de aventura de Silvio Martins); Mercado & Eventos (17/03/2010, sobre Climb y la Antártida); InfoCIRM, de la Marina de Brasil (sobre los montañistas en el Proantar)."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046db",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "silvio-martins",
+   "lingua": "fr",
+   "antes_sha256": {
+    "descricao-seo": "185df18e1e8c3b980f0883c7bdc1474d4e648bedb338bc32803466c7025f2a95"
+   },
+   "fieldData": {
+    "descricao-seo": "Silvio Martins, alpiniste et fondateur de Climb Viagens, a soutenu le Programme antarctique brésilien et guidé des Brésiliens sur le Chemin de l’Inca."
+   },
+   "trocas": [
+    {
+     "antes": "L’alpiniste qui veille à la sécurité sur la glace et a ouvert le Chemin de l’Inca aux Brésiliens",
+     "depois": "L’alpiniste qui a veillé à la sécurité sur la glace et emmené des Brésiliens sur le Chemin de l’Inca"
+    },
+    {
+     "antes": "a accompagné des chercheurs du Programme antarctique brésilien dans des camps isolés, créé un projet de tourisme durable dans le Pantanal et été l’un des pionniers à emmener des Brésiliens sur le Chemin de l’Inca. Il a fondé",
+     "depois": "a accompagné des chercheurs du Programme antarctique brésilien dans des camps isolés et créé un projet de tourisme durable dans le Pantanal. Il dit avoir été l’un des premiers à emmener des Brésiliens sur le Chemin de l’Inca. Il a fondé"
+    },
+    {
+     "antes": "dans des lieux inhospitaliers jusqu’au retour du navire et des hélicoptères venus les chercher.",
+     "depois": "dans des lieux inhospitaliers jusqu’au retour du navire et des hélicoptères venus les chercher. Le Proantar confie cette tâche à des alpinistes, dont beaucoup viennent du Clube Alpino Paulista. En mars 2010, la presse du tourisme annonçait qu’il participerait à une nouvelle mission cette année-là."
+    },
+    {
+     "antes": ">Un pionnier du Chemin de l’Inca<",
+     "depois": ">Sur le Chemin de l’Inca<"
+    },
+    {
+     "antes": "Silvio a été l’un des pionniers à emmener des Brésiliens sur le célèbre Chemin de l’Inca, au Pérou. Depuis, il a fait des centaines de voyages dans ce pays voisin, guidant",
+     "depois": "Silvio raconte avoir été l’un des premiers à emmener des Brésiliens sur le célèbre Chemin de l’Inca, au Pérou. Depuis, selon lui, il a fait des centaines de voyages dans ce pays voisin, guidant"
+    },
+    {
+     "antes": "Silvio a été l’un des pionniers à emmener des Brésiliens sur le Chemin de l’Inca et a fait",
+     "depois": "Silvio a été, selon lui, l’un des premiers à emmener des Brésiliens sur le Chemin de l’Inca et a fait"
+    },
+    {
+     "antes": "L’un des pionniers à emmener des Brésiliens sur le Chemin de l’Inca ; des centaines de voyages dans le pays.",
+     "depois": "Emmène des Brésiliens sur le Chemin de l’Inca, selon lui parmi les premiers ; des centaines de voyages dans le pays."
+    },
+    {
+     "antes": "et ouvert le Chemin de l’Inca aux Brésiliens.\"",
+     "depois": "et guidé des Brésiliens sur le Chemin de l’Inca.\""
+    },
+    {
+     "antes": "Source : ancien profil de la WAS (présentation, projets et définition de l’aventure de Silvio Martins).",
+     "depois": "Sources : ancien profil de la WAS (présentation, projets et définition de l’aventure de Silvio Martins) ; Mercado & Eventos (17 mars 2010, sur Climb et l’Antarctique) ; InfoCIRM, Marine brésilienne (sur les alpinistes du Proantar)."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180479c",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "fernando-barros",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Do caiaque da infância aos Sete Cumes",
+     "depois": "Do caiaque da infância ao projeto dos Sete Cumes"
+    },
+    {
+     "antes": "Já esteve no topo de três delas:",
+     "depois": "Segundo ele, já esteve no topo de três delas:"
+    },
+    {
+     "antes": "depois de anos de trilhas e acampamentos.",
+     "depois": "depois de anos de trilhas e acampamentos. Subir tão alto pede preparo e aclimatação aos poucos: o mal de altitude pode matar."
+    },
+    {
+     "antes": "uma competição de mountain bike de sete dias considerada uma das provas de single track mais bonitas e duras do mundo.",
+     "depois": "uma competição de mountain bike por etapas que durou sete dias até a edição de 2026, conhecida pelas trilhas estreitas (single track)."
+    },
+    {
+     "antes": "Fernando mergulhou em alguns dos melhores lugares do mundo:",
+     "depois": "Fernando já mergulhou em lugares muito diferentes:"
+    },
+    {
+     "antes": "com 15 graus negativos do lado de fora.",
+     "depois": "com 15 graus negativos do lado de fora. Ali a água fica entre 2 e 4 °C, e o parque exige certificado de mergulho e de roupa seca, ou prova de dez mergulhos com ela nos últimos dois anos."
+    },
+    {
+     "antes": "passou quatro meses na estrada com a esposa grávida e percorreu",
+     "depois": "passou quatro meses na estrada com a esposa e percorreu"
+    },
+    {
+     "antes": "a última, de 27.500 km, com a esposa grávida.",
+     "depois": "a última, de 27.500 km, em quatro meses."
+    },
+    {
+     "antes": "na cratera de Ngorongoro e na Suazilândia, entre outros.",
+     "depois": "na cratera de Ngorongoro e em Essuatíni (a antiga Suazilândia), entre outros."
+    },
+    {
+     "antes": "Fonte: perfil anterior da WAS (apresentação, projetos e definição de aventura escritos por Fernando Barros).",
+     "depois": "Fontes: perfil anterior da WAS (apresentação, projetos e definição de aventura escritos por Fernando Barros); BC Bike Race; Parque Nacional de Thingvellir (regras de mergulho); CDC, Estados Unidos (altitude). Consultas em 26/12/2026."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180479c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "fernando-barros",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "From a childhood kayak to the Seven Summits",
+     "depois": "From a childhood kayak to the Seven Summits project"
+    },
+    {
+     "antes": "He has stood on top of three so far:",
+     "depois": "By his own account, he has stood on top of three so far:"
+    },
+    {
+     "antes": "after years of trails and camping.",
+     "depois": "after years of trails and camping. Going this high takes preparation and gradual acclimatisation: altitude illness can kill."
+    },
+    {
+     "antes": "a seven-day mountain bike race considered one of the most beautiful and toughest single-track events in the world.",
+     "depois": "a mountain bike stage race that ran for seven days up to its 2026 edition, known for its single track."
+    },
+    {
+     "antes": "Fernando has dived in some of the world’s best places:",
+     "depois": "Fernando has dived in very different places:"
+    },
+    {
+     "antes": "in midwinter, at minus 15 degrees outside.",
+     "depois": "in midwinter, at minus 15 degrees outside. The water there stays between 2 and 4 °C, and the park requires a diving licence plus a drysuit certificate, or proof of ten drysuit dives in the last two years."
+    },
+    {
+     "antes": "he spent four months on the road with his pregnant wife and covered",
+     "depois": "he spent four months on the road with his wife and covered"
+    },
+    {
+     "antes": "the last, 27,500 km, with his pregnant wife.",
+     "depois": "the last, 27,500 km, over four months."
+    },
+    {
+     "antes": "the Ngorongoro Crater and Swaziland, among others.",
+     "depois": "the Ngorongoro Crater and Eswatini (formerly Swaziland), among others."
+    },
+    {
+     "antes": "Source: previous WAS profile (introduction, projects and definition of adventure written by Fernando Barros).",
+     "depois": "Sources: previous WAS profile (introduction, projects and definition of adventure written by Fernando Barros); BC Bike Race; Thingvellir National Park (diving rules); CDC, United States (altitude). Checked on 26 Dec 2026."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180479c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "fernando-barros",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Del kayak de la infancia a las Siete Cumbres",
+     "depois": "Del kayak de la infancia al proyecto de las Siete Cumbres"
+    },
+    {
+     "antes": "Ya estuvo en la cima de tres:",
+     "depois": "Según él, ya estuvo en la cima de tres:"
+    },
+    {
+     "antes": "después de años de senderos y acampadas.",
+     "depois": "después de años de senderos y acampadas. Subir tan alto exige preparación y aclimatación gradual: el mal de altura puede matar."
+    },
+    {
+     "antes": "una competición de bicicleta de montaña de siete días considerada una de las pruebas de single track más bellas y duras del mundo.",
+     "depois": "una competición de bicicleta de montaña por etapas que duró siete días hasta la edición de 2026, conocida por sus senderos estrechos (single track)."
+    },
+    {
+     "antes": "Fernando buceó en algunos de los mejores lugares del mundo:",
+     "depois": "Fernando buceó en lugares muy distintos:"
+    },
+    {
+     "antes": "en pleno invierno, a 15 grados bajo cero afuera.",
+     "depois": "en pleno invierno, a 15 grados bajo cero afuera. Allí el agua está entre 2 y 4 °C, y el parque exige certificado de buceo y de traje seco, o prueba de diez inmersiones con él en los últimos dos años."
+    },
+    {
+     "antes": "pasó cuatro meses en la carretera con su esposa embarazada y recorrió",
+     "depois": "pasó cuatro meses en la carretera con su esposa y recorrió"
+    },
+    {
+     "antes": "la última, de 27.500 km, con su esposa embarazada.",
+     "depois": "la última, de 27.500 km, en cuatro meses."
+    },
+    {
+     "antes": "el cráter del Ngorongoro y Suazilandia, entre otros.",
+     "depois": "el cráter del Ngorongoro y Esuatini (la antigua Suazilandia), entre otros."
+    },
+    {
+     "antes": "Fuente: perfil anterior de la WAS (presentación, proyectos y definición de aventura escritos por Fernando Barros).",
+     "depois": "Fuentes: perfil anterior de la WAS (presentación, proyectos y definición de aventura escritos por Fernando Barros); BC Bike Race; Parque Nacional de Thingvellir (normas de buceo); CDC, Estados Unidos (altitud). Consultas del 26/12/2026."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180479c",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "fernando-barros",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Du kayak de l’enfance aux Sept Sommets",
+     "depois": "Du kayak de l’enfance au projet des Sept Sommets"
+    },
+    {
+     "antes": "Il a déjà atteint le sommet de trois d’entre elles :",
+     "depois": "Selon lui, il a déjà atteint le sommet de trois d’entre elles :"
+    },
+    {
+     "antes": "après des années de sentiers et de bivouacs.",
+     "depois": "après des années de sentiers et de bivouacs. Monter si haut demande de la préparation et une acclimatation progressive : le mal des montagnes peut tuer."
+    },
+    {
+     "antes": "une course de VTT de sept jours considérée comme l’une des plus belles et des plus dures épreuves de single track au monde.",
+     "depois": "une course de VTT par étapes qui a duré sept jours jusqu’à l’édition 2026, connue pour ses sentiers étroits (single track)."
+    },
+    {
+     "antes": "Fernando a plongé dans certains des plus beaux sites du monde :",
+     "depois": "Fernando a plongé dans des lieux très différents :"
+    },
+    {
+     "antes": "en plein hiver, par moins 15 degrés à l’extérieur.",
+     "depois": "en plein hiver, par moins 15 degrés à l’extérieur. L’eau y reste entre 2 et 4 °C, et le parc exige un brevet de plongée et de combinaison étanche, ou la preuve de dix plongées avec celle-ci au cours des deux dernières années."
+    },
+    {
+     "antes": "il a passé quatre mois sur la route avec sa femme enceinte et parcouru",
+     "depois": "il a passé quatre mois sur la route avec sa femme et parcouru"
+    },
+    {
+     "antes": "la dernière, 27 500 km, avec sa femme enceinte.",
+     "depois": "la dernière, 27 500 km, en quatre mois."
+    },
+    {
+     "antes": "dans le cratère du Ngorongoro et au Swaziland, entre autres.",
+     "depois": "dans le cratère du Ngorongoro et en Eswatini (l’ancien Swaziland), entre autres."
+    },
+    {
+     "antes": "à aller presque chaque week-end et à chaque vacances sur la côte nord",
+     "depois": "à aller presque chaque week-end et à toutes les vacances sur la côte nord"
+    },
+    {
+     "antes": "Source : ancien profil de la WAS (présentation, projets et définition de l’aventure écrits par Fernando Barros).",
+     "depois": "Sources : ancien profil de la WAS (présentation, projets et définition de l’aventure écrits par Fernando Barros) ; BC Bike Race ; parc national de Thingvellir (règles de plongée) ; CDC, États-Unis (altitude). Consultées le 26 décembre 2026."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804768",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alcides-falanghe-e-tatiana-zanardi",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Alcides Falanghe é um dos fotógrafos subaquáticos mais premiados do Brasil.",
+     "depois": "Alcides Falanghe é fotógrafo subaquático e, segundo o casal, um dos mais premiados do Brasil."
+    },
+    {
+     "antes": "Em 2013 foi o único brasileiro indicado ao Hall of Fame do DEMA Awards, considerado o prêmio mais importante do mergulho no mundo.",
+     "depois": "Segundo o casal, em 2013 ele foi o único brasileiro indicado ao Hall of Fame da DEMA, a associação da indústria do mergulho."
+    },
+    {
+     "antes": "Alcides é o único brasileiro indicado ao Hall of Fame do DEMA Awards.",
+     "depois": "Alcides é indicado ao Hall of Fame da DEMA, segundo o casal."
+    },
+    {
+     "antes": "a Associação Brasileira das Empresas de Turismo de Aventura,",
+     "depois": "a Associação Brasileira das Empresas de Ecoturismo e Turismo de Aventura,"
+    },
+    {
+     "antes": "é rescue diver e cinegrafista submarina, uma das pioneiras no Brasil das imagens submarinas em 3D.",
+     "depois": "é rescue diver e cinegrafista submarina e, segundo o casal, uma das pioneiras no Brasil das imagens submarinas em 3D."
+    },
+    {
+     "antes": "para o congresso online Velejando pelo Mundo, e quem quiser pode passar uma semana a bordo com eles pelo Ocean Eyes Experience.",
+     "depois": "para o congresso online Velejando pelo Mundo e criou o Ocean Eyes Experience, de viagens de uma semana a bordo."
+    },
+    {
+     "antes": "que você não imaginava ser capaz e a chegar em lugares que sonhava em estar.",
+     "depois": "que você não imaginava ser capaz de fazer e a chegar a lugares onde sonhava estar."
+    },
+    {
+     "antes": "projetos e definição de aventura); oceanalive.net.",
+     "depois": "projetos e definição de aventura); oceanalive.net; ICMBio, Estação Ecológica de Tamoios (sobre o campeonato de foto submarina, que cita Alcides como editor da Mergulho)."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804768",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alcides-falanghe-e-tatiana-zanardi",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Alcides Falanghe is one of Brazil’s most award-winning underwater photographers.",
+     "depois": "Alcides Falanghe is an underwater photographer and, according to the couple, one of the most award-winning in Brazil."
+    },
+    {
+     "antes": "In 2013 he was the only Brazilian nominated for the DEMA Awards Hall of Fame, regarded as the most important prize in diving worldwide.",
+     "depois": "According to the couple, in 2013 he was the only Brazilian nominated for the Hall of Fame of DEMA, the diving industry association."
+    },
+    {
+     "antes": "Alcides is the only Brazilian nominated for the DEMA Awards Hall of Fame.",
+     "depois": "Alcides is nominated for the DEMA Hall of Fame, according to the couple."
+    },
+    {
+     "antes": "the Brazilian Association of Adventure Tourism Companies,",
+     "depois": "the Brazilian Association of Ecotourism and Adventure Tourism Companies,"
+    },
+    {
+     "antes": "she is a rescue diver and camerawoman, one of Brazil’s pioneers of 3D underwater imagery.",
+     "depois": "she is a rescue diver and camerawoman and, according to the couple, one of Brazil’s pioneers of 3D underwater imagery."
+    },
+    {
+     "antes": "(Sailing the World), and anyone can spend a week on board with them through Ocean Eyes Experience.",
+     "depois": "(Sailing the World) and created Ocean Eyes Experience, offering week-long trips on board."
+    },
+    {
+     "antes": "projects and definition of adventure); oceanalive.net.",
+     "depois": "projects and definition of adventure); oceanalive.net; ICMBio, Tamoios Ecological Station (on the underwater photo championship, naming Alcides as editor of Mergulho)."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804768",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alcides-falanghe-e-tatiana-zanardi",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Alcides Falanghe es uno de los fotógrafos subacuáticos más premiados de Brasil.",
+     "depois": "Alcides Falanghe es fotógrafo subacuático y, según la pareja, uno de los más premiados de Brasil."
+    },
+    {
+     "antes": "En 2013 fue el único brasileño nominado al Hall of Fame de los DEMA Awards, considerado el premio más importante del buceo en el mundo.",
+     "depois": "Según la pareja, en 2013 fue el único brasileño nominado al Hall of Fame de la DEMA, la asociación de la industria del buceo."
+    },
+    {
+     "antes": "Alcides es el único brasileño nominado al Hall of Fame de los DEMA Awards.",
+     "depois": "Alcides es nominado al Hall of Fame de la DEMA, según la pareja."
+    },
+    {
+     "antes": "la Asociación Brasileña de Empresas de Turismo de Aventura,",
+     "depois": "la Asociación Brasileña de Empresas de Ecoturismo y Turismo de Aventura,"
+    },
+    {
+     "antes": "de varias regiones de Brasil y de más de 40 países.",
+     "depois": "de varias regiones de Brasil y de más de otros 40 países."
+    },
+    {
+     "antes": "es rescue diver y camarógrafa submarina, una de las pioneras en Brasil de las imágenes submarinas en 3D.",
+     "depois": "es rescue diver y camarógrafa submarina y, según la pareja, una de las pioneras en Brasil de las imágenes submarinas en 3D."
+    },
+    {
+     "antes": "(Navegando por el mundo), y quien quiera puede pasar una semana a bordo con ellos con el Ocean Eyes Experience.",
+     "depois": "(Navegando por el mundo) y creó Ocean Eyes Experience, de viajes de una semana a bordo."
+    },
+    {
+     "antes": "proyectos y definición de aventura); oceanalive.net.",
+     "depois": "proyectos y definición de aventura); oceanalive.net; ICMBio, Estación Ecológica de Tamoios (sobre el campeonato de foto submarina, que cita a Alcides como editor de Mergulho)."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804768",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alcides-falanghe-e-tatiana-zanardi",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Alcides Falanghe est l’un des photographes sous-marins les plus primés du Brésil.",
+     "depois": "Alcides Falanghe est photographe sous-marin et, selon le couple, l’un des plus primés du Brésil."
+    },
+    {
+     "antes": "En 2013, il a été le seul Brésilien nommé au Hall of Fame des DEMA Awards, considéré comme le prix le plus important de la plongée dans le monde.",
+     "depois": "Selon le couple, il a été en 2013 le seul Brésilien nommé au Hall of Fame de la DEMA, l’association de l’industrie de la plongée."
+    },
+    {
+     "antes": "Alcides est le seul Brésilien nommé au Hall of Fame des DEMA Awards.",
+     "depois": "Alcides est nommé au Hall of Fame de la DEMA, selon le couple."
+    },
+    {
+     "antes": "l’Association brésilienne des entreprises de tourisme d’aventure,",
+     "depois": "l’Association brésilienne des entreprises d’écotourisme et de tourisme d’aventure,"
+    },
+    {
+     "antes": "elle est rescue diver et camérawoman, l’une des pionnières au Brésil de l’image sous-marine en 3D.",
+     "depois": "elle est rescue diver et camérawoman et, selon le couple, l’une des pionnières au Brésil de l’image sous-marine en 3D."
+    },
+    {
+     "antes": "(Naviguer autour du monde), et chacun peut passer une semaine à bord avec eux grâce à Ocean Eyes Experience.",
+     "depois": "(Naviguer autour du monde) et créé Ocean Eyes Experience, des voyages d’une semaine à bord."
+    },
+    {
+     "antes": "projets et définition de l’aventure) ; oceanalive.net.",
+     "depois": "projets et définition de l’aventure) ; oceanalive.net ; ICMBio, station écologique de Tamoios (sur le championnat de photo sous-marine, qui cite Alcides comme rédacteur en chef de Mergulho)."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047da",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "allan-piccinin",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "no rio Paraná, na divisa de Guaíra (PR) com Salto del Guairá, no Paraguai, com apoio",
+     "depois": "no rio Paraná, na fronteira entre Guaíra (PR) e Salto del Guairá, no Paraguai, com apoio"
+    },
+    {
+     "antes": "que estavam entre os maiores saltos d’água do mundo, ficaram",
+     "depois": "que estavam entre as maiores quedas-d’água do mundo em volume, ficaram"
+    },
+    {
+     "antes": "em vários pontos do planeta, na Ásia e na África.",
+     "depois": "em vários pontos do planeta, na Ásia e na África. Entrar num naufrágio exige curso próprio e equipamento específico: lá dentro não dá para subir direto à superfície."
+    },
+    {
+     "antes": "Em fevereiro de 2026, Allan partiu para uma expedição",
+     "depois": "Em fevereiro de 2026, Allan participou de uma expedição"
+    },
+    {
+     "antes": "As imagens devem virar reportagens e um documentário digital lançado em etapas.",
+     "depois": "O plano era transformar as imagens em reportagens e num documentário digital lançado em etapas."
+    },
+    {
+     "antes": "(28/02/2026, sobre a expedição às Galápagos).",
+     "depois": "(28/02/2026, sobre a expedição às Galápagos); allanp.com.br; Guinness World Records (Sete Quedas); DAN (18/07/2021, segurança em naufrágios)."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047da",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "allan-piccinin",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "once among the largest waterfalls in the world, was",
+     "depois": "once among the largest waterfalls in the world by volume, was"
+    },
+    {
+     "antes": "in several parts of the world, in Asia and Africa.",
+     "depois": "in several parts of the world, in Asia and Africa. Entering a wreck requires its own training and specific equipment: inside, you cannot go straight up to the surface."
+    },
+    {
+     "antes": "In February 2026 Allan set off on a technical and documentary diving expedition to the Galápagos Islands, Ecuador, aboard a liveaboard boat,",
+     "depois": "In February 2026 Allan took part in a technical and documentary diving expedition in the Galápagos Islands, Ecuador, aboard a liveaboard,"
+    },
+    {
+     "antes": "The footage is to become reports and a digital documentary released in stages.",
+     "depois": "The plan was to turn the footage into reports and a digital documentary released in stages."
+    },
+    {
+     "antes": "(28 Feb 2026, on the Galápagos expedition).",
+     "depois": "(28 Feb 2026, on the Galápagos expedition); allanp.com.br; Guinness World Records (Sete Quedas); DAN (18 Jul 2021, wreck diving safety)."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047da",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "allan-piccinin",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "que estaban entre los mayores saltos de agua del mundo, quedaron",
+     "depois": "que estaban entre los mayores saltos de agua del mundo por caudal, quedaron"
+    },
+    {
+     "antes": "en varios puntos del planeta, en Asia y África.",
+     "depois": "en varios puntos del planeta, en Asia y África. Entrar en un naufragio exige un curso propio y equipo específico: dentro no se puede subir directo a la superficie."
+    },
+    {
+     "antes": "En febrero de 2026, Allan partió a una expedición",
+     "depois": "En febrero de 2026, Allan participó en una expedición"
+    },
+    {
+     "antes": "Las imágenes se convertirán en reportajes y en un documental digital publicado por etapas.",
+     "depois": "El plan era convertir las imágenes en reportajes y en un documental digital publicado por etapas."
+    },
+    {
+     "antes": "(28/02/2026, sobre la expedición a las Galápagos).",
+     "depois": "(28/02/2026, sobre la expedición a las Galápagos); allanp.com.br; Guinness World Records (Sete Quedas); DAN (18/07/2021, seguridad en naufragios)."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047da",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "allan-piccinin",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "qui comptaient parmi les plus grandes chutes d’eau du monde, ont",
+     "depois": "qui comptaient parmi les plus grandes chutes d’eau du monde par leur débit, ont"
+    },
+    {
+     "antes": "dans plusieurs régions du monde, en Asie et en Afrique.",
+     "depois": "dans plusieurs régions du monde, en Asie et en Afrique. Entrer dans une épave exige une formation propre et un équipement spécifique : à l’intérieur, on ne peut pas remonter directement à la surface."
+    },
+    {
+     "antes": "En février 2026, Allan est parti pour une expédition",
+     "depois": "En février 2026, Allan a participé à une expédition"
+    },
+    {
+     "antes": "Les images doivent donner des reportages et un documentaire numérique diffusé par étapes.",
+     "depois": "Le projet était de tirer des images des reportages et un documentaire numérique diffusé par étapes."
+    },
+    {
+     "antes": "(28 février 2026, sur l’expédition aux Galápagos).",
+     "depois": "(28 février 2026, sur l’expédition aux Galápagos) ; allanp.com.br ; Guinness World Records (Sete Quedas) ; DAN (18 juillet 2021, sécurité sur les épaves)."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046ff",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "sanner-moraes",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "conquistou dezenas de cânions na região e ajudou a trazer ao Brasil o primeiro encontro internacional do esporte.",
+     "depois": "conquistou muitos cânions na região e ajudou a organizar no Brasil, em 2012, um encontro internacional do esporte."
+    },
+    {
+     "antes": ">Paraquedismo, BASE jump e mergulho<",
+     "depois": ">Paraquedismo, mergulho e filmagem de BASE jump<"
+    },
+    {
+     "antes": "Foi o primeiro encontro internacional da modalidade no Brasil.",
+     "depois": "Segundo Sanner, foi o primeiro encontro internacional da modalidade no Brasil."
+    },
+    {
+     "antes": "Anos depois, voltaram como mentores",
+     "depois": "Mais tarde, voltaram como mentores"
+    },
+    {
+     "antes": "A saída foi de noite. Ele contou a jornada num relato para a WAS.",
+     "depois": "Passaram a noite no cânion e só chegaram à estrada às 5h da manhã. Ele contou a jornada num relato para a WAS. Na entrevista ao site, diz que o canionismo é potencialmente perigoso e aconselha: aprenda sem pressa, com quem tem bom histórico, e respeite o próprio nível técnico."
+    },
+    {
+     "antes": "Em 2018, foi ao ar o primeiro conteúdo nacional sobre o esporte na TV e no aplicativo do canal. Sanner também foi pioneiro em palestrar sobre canionismo na Adventure Sports Fair.",
+     "depois": "Em 2018, foi ao ar no aplicativo do canal a produção que, segundo ele, foi a primeira sobre canionismo feita no Brasil. O perfil dele também o apresenta como pioneiro em palestrar sobre o esporte na Adventure Sports Fair."
+    },
+    {
+     "antes": "Sanner também salta de paraquedas, faz BASE jump e mergulha.",
+     "depois": "Sanner também salta de paraquedas, mergulha e filma BASE jump. São esportes de risco: para saltar de paraquedas, lembra ele, o curso é obrigatório."
+    },
+    {
+     "antes": "deu uma entrevista sobre canionismo ao Alberto Andrich",
+     "depois": "deu uma entrevista sobre canionismo a Alberto Andrich"
+    },
+    {
+     "antes": "Nove rapéis e uma saída noturna, contados por Sanner.",
+     "depois": "Nove rapéis e uma noite no cânion, contados por Sanner."
+    },
+    {
+     "antes": "em Delfinópolis; forma-se pela escola francesa.",
+     "depois": "em Delfinópolis; depois, forma-se pela escola francesa."
+    },
+    {
+     "antes": "Ajuda a organizar o RIC Brazil, primeiro encontro internacional do esporte no país.",
+     "depois": "Ajuda a organizar o RIC Brazil, encontro internacional do esporte, em Delfinópolis."
+    },
+    {
+     "antes": "Primeiro conteúdo nacional de canionismo no Canal Off.",
+     "depois": "Sua produção sobre canionismo sai no aplicativo do Canal Off."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046ff",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "sanner-moraes",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "made first descents of many canyons in his region and helped bring the sport’s first international meeting to Brazil.",
+     "depois": "made first descents of many canyons in his region and helped organise an international meeting of the sport in Brazil in 2012."
+    },
+    {
+     "antes": ">Skydiving, BASE jumping and diving<",
+     "depois": ">Skydiving, diving and filming BASE jumping<"
+    },
+    {
+     "antes": "It was the sport’s first international meeting in Brazil.",
+     "depois": "According to Sanner, it was the sport’s first international meeting in Brazil."
+    },
+    {
+     "antes": "Sanner and his partner made the first descent of the 5 Diamantes canyon. Years later they returned",
+     "depois": "Sanner and his partner were on the first descent of the 5 Diamantes canyon. They later returned"
+    },
+    {
+     "antes": "with a whitewater rescue bag,",
+     "depois": "with a whitewater throw bag,"
+    },
+    {
+     "antes": "They came out after dark. He told the story in an account for WAS.",
+     "depois": "They spent the night in the canyon and only reached the road at 5 a.m. He told the story in an account for WAS. In his interview with the site, he says canyoning is potentially dangerous and gives this advice: learn without rushing, from someone with a good track record, and respect your own technical level."
+    },
+    {
+     "antes": "In 2018 the first Brazilian content on the sport aired on the channel’s TV and app. Sanner was also a pioneer in giving talks on canyoning at the Adventure Sports Fair.",
+     "depois": "In 2018 the channel’s app released what he says was the first canyoning production made in Brazil. His profile also presents him as a pioneer in giving talks on the sport at the Adventure Sports Fair."
+    },
+    {
+     "antes": "Sanner also skydives, BASE jumps and dives.",
+     "depois": "Sanner also skydives, dives and films BASE jumping. These are risk sports: for skydiving, he points out, a course is compulsory."
+    },
+    {
+     "antes": "Nine abseils and a night-time exit, told by Sanner.",
+     "depois": "Nine abseils and a night in the canyon, told by Sanner."
+    },
+    {
+     "antes": "in Delfinópolis; qualifies with the French school.",
+     "depois": "in Delfinópolis; later qualifies with the French school."
+    },
+    {
+     "antes": "Helps organise RIC Brazil, the sport’s first international meeting in the country.",
+     "depois": "Helps organise RIC Brazil, an international meeting of the sport, in Delfinópolis."
+    },
+    {
+     "antes": "First Brazilian canyoning content on Canal Off.",
+     "depois": "His canyoning production is released on the Canal Off app."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046ff",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "sanner-moraes",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "abrió decenas de cañones en su región y ayudó a traer a Brasil el primer encuentro internacional de este deporte.",
+     "depois": "abrió muchos cañones en su región y ayudó a organizar en Brasil, en 2012, un encuentro internacional de este deporte."
+    },
+    {
+     "antes": ">Paracaidismo, salto BASE y buceo<",
+     "depois": ">Paracaidismo, buceo y filmación de salto BASE<"
+    },
+    {
+     "antes": "Fue el primer encuentro internacional de la modalidad en Brasil.",
+     "depois": "Según Sanner, fue el primer encuentro internacional de la modalidad en Brasil."
+    },
+    {
+     "antes": "Sanner y su compañero abrieron el cañón 5 Diamantes. Años después volvieron",
+     "depois": "Sanner y su compañero participaron en la apertura del cañón 5 Diamantes. Más tarde volvieron"
+    },
+    {
+     "antes": "Salieron de noche. Contó la jornada en un relato para la WAS.",
+     "depois": "Pasaron la noche en el cañón y no llegaron a la carretera hasta las 5 de la mañana. Contó la jornada en un relato para la WAS. En la entrevista con el sitio, dice que el barranquismo es potencialmente peligroso y aconseja: aprender sin prisa, con alguien de buena trayectoria, y respetar el propio nivel técnico."
+    },
+    {
+     "antes": "En 2018 se emitió el primer contenido brasileño sobre el deporte en la televisión y la aplicación del canal. Sanner también fue pionero en dar charlas sobre barranquismo en la Adventure Sports Fair.",
+     "depois": "En 2018 se estrenó en la aplicación del canal la producción que, según él, fue la primera sobre barranquismo hecha en Brasil. Su perfil también lo presenta como pionero en dar charlas sobre este deporte en la Adventure Sports Fair."
+    },
+    {
+     "antes": "Sanner también salta en paracaídas, hace salto BASE y bucea.",
+     "depois": "Sanner también salta en paracaídas, bucea y filma salto BASE. Son deportes de riesgo: para saltar en paracaídas, recuerda, el curso es obligatorio."
+    },
+    {
+     "antes": "Nueve rápeles y una salida nocturna, contados por Sanner.",
+     "depois": "Nueve rápeles y una noche en el cañón, contados por Sanner."
+    },
+    {
+     "antes": "en Delfinópolis; se forma en la escuela francesa.",
+     "depois": "en Delfinópolis; después se forma en la escuela francesa."
+    },
+    {
+     "antes": "Ayuda a organizar el RIC Brazil, primer encuentro internacional del deporte en el país.",
+     "depois": "Ayuda a organizar el RIC Brazil, encuentro internacional del deporte, en Delfinópolis."
+    },
+    {
+     "antes": "Primer contenido brasileño de barranquismo en Canal Off.",
+     "depois": "Su producción sobre barranquismo sale en la aplicación de Canal Off."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046ff",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "sanner-moraes",
+   "lingua": "fr",
+   "antes_sha256": {
+    "descricao-seo": "8d3b79bdccb9726346c9e9e533d7ca4c1360a0a7408c0a19cb4724f329eae0f2"
+   },
+   "fieldData": {
+    "descricao-seo": "Sanner Moraes, canyoniste formé par l’école française, a ouvert des canyons à Furnas et dans la Serra da Canastra et aidé à amener la rencontre RIC au Brésil."
+   },
+   "trocas": [
+    {
+     "antes": "a ouvert des dizaines de canyons dans sa région et a aidé à faire venir au Brésil la première rencontre internationale de la discipline.",
+     "depois": "a ouvert de nombreux canyons dans sa région et a aidé à organiser au Brésil, en 2012, une rencontre internationale de la discipline."
+    },
+    {
+     "antes": ">Parachutisme, BASE jump et plongée<",
+     "depois": ">Parachutisme, plongée et tournage de BASE jump<"
+    },
+    {
+     "antes": "C’était la première rencontre internationale de la discipline au Brésil.",
+     "depois": "Selon Sanner, c’était la première rencontre internationale de la discipline au Brésil."
+    },
+    {
+     "antes": "Sanner et son binôme ont ouvert le canyon 5 Diamantes. Des années plus tard, ils y sont retournés",
+     "depois": "Sanner et son binôme ont participé à l’ouverture du canyon 5 Diamantes. Plus tard, ils y sont retournés"
+    },
+    {
+     "antes": "La sortie s’est faite de nuit. Il a raconté cette journée dans un récit pour la WAS.",
+     "depois": "Ils ont passé la nuit dans le canyon et n’ont rejoint la route qu’à 5 h du matin. Il a raconté cette journée dans un récit pour la WAS. Dans son entretien avec le site, il dit que le canyonisme est potentiellement dangereux et conseille d’apprendre sans se presser, avec quelqu’un de solide expérience, et de respecter son propre niveau technique."
+    },
+    {
+     "antes": "En 2018, le premier contenu brésilien sur la discipline est diffusé à la télévision et sur l’application de la chaîne. Sanner a aussi été le premier à donner des conférences sur le canyonisme à l’Adventure Sports Fair.",
+     "depois": "En 2018, l’application de la chaîne diffuse ce qui est, selon lui, la première production sur le canyonisme réalisée au Brésil. Son profil le présente aussi comme un pionnier des conférences sur la discipline à l’Adventure Sports Fair."
+    },
+    {
+     "antes": "Sanner fait aussi du parachutisme, du BASE jump et de la plongée.",
+     "depois": "Sanner fait aussi du parachutisme et de la plongée, et il filme le BASE jump. Ce sont des sports à risque : pour le parachutisme, rappelle-t-il, la formation est obligatoire."
+    },
+    {
+     "antes": "Neuf rappels et une sortie de nuit, racontés par Sanner.",
+     "depois": "Neuf rappels et une nuit dans le canyon, racontés par Sanner."
+    },
+    {
+     "antes": "à Delfinópolis ; formation à l’école française.",
+     "depois": "à Delfinópolis ; ensuite, formation à l’école française."
+    },
+    {
+     "antes": "Aide à organiser le RIC Brazil, première rencontre internationale de la discipline au Brésil.",
+     "depois": "Aide à organiser le RIC Brazil, rencontre internationale de la discipline, à Delfinópolis."
+    },
+    {
+     "antes": "Premier contenu brésilien de canyonisme sur Canal Off.",
+     "depois": "Sa production sur le canyonisme sort sur l’application de Canal Off."
+    },
+    {
+     "antes": "et fait venir au Brésil la rencontre internationale RIC.\"",
+     "depois": "et aidé à faire venir au Brésil la rencontre internationale RIC.\""
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804736",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "pt",
+   "antes_sha256": {
+    "descricao-seo": "6fce2b84440f5b5354f4d5555f7f20ce81b7c74fc6c77831e911f2554d326455"
+   },
+   "fieldData": {
+    "descricao-seo": "Alvanir “Jornada” Oliveira, da Jornada Submarina, em Jundiaí, formou com a equipe mais de 3.500 mergulhadores até 2016 e ensina mergulho adaptado."
+   },
+   "trocas": [
+    {
+     "antes": "em Jundiaí, formou com sua equipe mais de 3.500 mergulhadores e há cerca de 20 anos leva",
+     "depois": "em Jundiaí, havia formado com sua equipe, até 2016, mais de 3.500 mergulhadores. Há cerca de 20 anos leva"
+    },
+    {
+     "antes": ">Jornada Submarina, mais de 3.500 mergulhadores formados<",
+     "depois": ">Jornada Submarina, mais de 3.500 mergulhadores formados até 2016<"
+    },
+    {
+     "antes": "Pela escola dele já passaram mais de 3.500 novos mergulhadores,",
+     "depois": "Até 2016, haviam passado pela escola dele mais de 3.500 novos mergulhadores,"
+    },
+    {
+     "antes": "O método de ensinar mergulho a pessoas com deficiência foi desenvolvido em Jundiaí e apresentado a profissionais de outros países.",
+     "depois": "Segundo a Prefeitura, o método de ensinar mergulho a pessoas com deficiência foi desenvolvido em Jundiaí, e passá-lo a profissionais de outras cidades e países foi um dos destaques do encontro de 2015."
+    },
+    {
+     "antes": "como a Gruta do Lago Azul e o Abismo Anhumas.",
+     "depois": "como a Gruta do Lago Azul e o Abismo Anhumas. O mergulho em cavernas é muito técnico e pode matar: exige curso próprio, equipamento específico e equipe preparada, e a certificação comum de mergulho não basta."
+    },
+    {
+     "antes": "Mais de 3.500 mergulhadores formados; aventureiro da World Adventure Society.",
+     "depois": "Instrutor em Jundiaí; aventureiro da World Adventure Society."
+    },
+    {
+     "antes": "Oliveira, instrutor desde 1997 e dono da Jornada Submarina, em Jundiaí, formou mais de 3.500 mergulhadores e ensina",
+     "depois": "Oliveira, da Jornada Submarina, em Jundiaí, formou com a equipe mais de 3.500 mergulhadores até 2016 e ensina"
+    },
+    {
+     "antes": "Fontes: perfil anterior da WAS; Prefeitura",
+     "depois": "Fontes: perfil anterior da WAS (dados até 2016); Prefeitura"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804736",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "en",
+   "antes_sha256": {
+    "descricao-seo": "a756538a6e10fd374a4715bceddfd8edf68c58dd7979bd35910ea9037bfe4cef"
+   },
+   "fieldData": {
+    "descricao-seo": "Alvanir “Jornada” Oliveira, of Jornada Submarina in Jundiaí, had trained over 3,500 divers with his team by 2016 and teaches adapted diving."
+   },
+   "trocas": [
+    {
+     "antes": "he and his team have trained more than 3,500 divers, and for some 20 years he has brought",
+     "depois": "he and his team had trained more than 3,500 divers by 2016. For some 20 years he has brought"
+    },
+    {
+     "antes": ">Jornada Submarina, more than 3,500 divers trained<",
+     "depois": ">Jornada Submarina, more than 3,500 divers trained by 2016<"
+    },
+    {
+     "antes": "More than 3,500 new divers have come through his school,",
+     "depois": "By 2016, more than 3,500 new divers had come through his school,"
+    },
+    {
+     "antes": "The method of teaching diving to people with disabilities was developed in Jundiaí and presented to professionals from other countries.",
+     "depois": "According to the city, the method of teaching diving to people with disabilities was developed in Jundiaí, and passing it on to professionals from other cities and countries was a highlight of the 2015 meeting."
+    },
+    {
+     "antes": "such as the Gruta do Lago Azul and the Abismo Anhumas.",
+     "depois": "such as the Gruta do Lago Azul and the Abismo Anhumas. Cave diving is highly technical and can kill: it requires its own training course, specific equipment and a well-prepared team, and an ordinary diving certification is not enough."
+    },
+    {
+     "antes": "More than 3,500 divers trained; adventurer of the World Adventure Society.",
+     "depois": "Instructor in Jundiaí; adventurer of the World Adventure Society."
+    },
+    {
+     "antes": "Oliveira, instructor since 1997 and owner of Jornada Submarina in Jundiaí, has trained over 3,500 divers and teaches",
+     "depois": "Oliveira, of Jornada Submarina in Jundiaí, had trained over 3,500 divers with his team by 2016 and teaches"
+    },
+    {
+     "antes": "Sources: previous WAS profile; Jundiaí",
+     "depois": "Sources: previous WAS profile (data up to 2016); Jundiaí"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804736",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "es",
+   "antes_sha256": {
+    "descricao-seo": "8cdbbb12f095a6ae4bcd2ddda7ca250bbbba75f567df3820b7c6c60f34ec78d6"
+   },
+   "fieldData": {
+    "descricao-seo": "Alvanir “Jornada” Oliveira, de Jornada Submarina, en Jundiaí, formó con su equipo a más de 3.500 buzos hasta 2016 y enseña buceo adaptado."
+   },
+   "trocas": [
+    {
+     "antes": "en Jundiaí, formó con su equipo a más de 3.500 buzos y desde hace unos 20 años lleva",
+     "depois": "en Jundiaí, hasta 2016 había formado con su equipo a más de 3.500 buzos. Desde hace unos 20 años lleva"
+    },
+    {
+     "antes": ">Jornada Submarina, más de 3.500 buzos formados<",
+     "depois": ">Jornada Submarina, más de 3.500 buzos formados hasta 2016<"
+    },
+    {
+     "antes": "Por su escuela ya pasaron más de 3.500 nuevos buzos,",
+     "depois": "Hasta 2016, habían pasado por su escuela más de 3.500 nuevos buzos,"
+    },
+    {
+     "antes": "El método para enseñar buceo a personas con discapacidad se desarrolló en Jundiaí y se presentó a profesionales de otros países.",
+     "depois": "Según la Alcaldía, el método para enseñar buceo a personas con discapacidad se desarrolló en Jundiaí, y transmitirlo a profesionales de otras ciudades y países fue uno de los puntos fuertes del encuentro de 2015."
+    },
+    {
+     "antes": "como la Gruta do Lago Azul y el Abismo Anhumas.",
+     "depois": "como la Gruta do Lago Azul y el Abismo Anhumas. El buceo en cuevas es muy técnico y puede matar: exige un curso propio, equipo específico y un grupo preparado, y la certificación común de buceo no basta."
+    },
+    {
+     "antes": "Más de 3.500 buzos formados; aventurero de la World Adventure Society.",
+     "depois": "Instructor en Jundiaí; aventurero de la World Adventure Society."
+    },
+    {
+     "antes": "Oliveira, instructor desde 1997 y dueño de Jornada Submarina, en Jundiaí, formó a más de 3.500 buzos y enseña",
+     "depois": "Oliveira, de Jornada Submarina, en Jundiaí, formó con su equipo a más de 3.500 buzos hasta 2016 y enseña"
+    },
+    {
+     "antes": "Fuentes: perfil anterior de la WAS; Alcaldía",
+     "depois": "Fuentes: perfil anterior de la WAS (datos hasta 2016); Alcaldía"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804736",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "fr",
+   "antes_sha256": {
+    "descricao-seo": "f86263852d8f2713a68ca90df767887928c7c3e33c7cc761db3bb890e0089395"
+   },
+   "fieldData": {
+    "descricao-seo": "Alvanir « Jornada » Oliveira, de Jornada Submarina à Jundiaí, a formé avec son équipe plus de 3 500 plongeurs jusqu’en 2016 et enseigne la plongée adaptée."
+   },
+   "trocas": [
+    {
+     "antes": "à Jundiaí, il a formé avec son équipe plus de 3 500 plongeurs et, depuis une vingtaine d’années, il ouvre",
+     "depois": "à Jundiaí, il avait formé avec son équipe, en 2016, plus de 3 500 plongeurs. Depuis une vingtaine d’années, il ouvre"
+    },
+    {
+     "antes": ">Jornada Submarina, plus de 3 500 plongeurs formés<",
+     "depois": ">Jornada Submarina, plus de 3 500 plongeurs formés jusqu’en 2016<"
+    },
+    {
+     "antes": "Plus de 3 500 nouveaux plongeurs sont passés par son école,",
+     "depois": "Jusqu’en 2016, plus de 3 500 nouveaux plongeurs étaient passés par son école,"
+    },
+    {
+     "antes": "La méthode d’enseignement de la plongée aux personnes handicapées a été mise au point à Jundiaí et présentée à des professionnels d’autres pays.",
+     "depois": "Selon la mairie, la méthode d’enseignement de la plongée aux personnes handicapées a été mise au point à Jundiaí, et la transmettre à des professionnels d’autres villes et d’autres pays a été l’un des temps forts de la rencontre de 2015."
+    },
+    {
+     "antes": "comme la Gruta do Lago Azul et l’Abismo Anhumas.",
+     "depois": "comme la Gruta do Lago Azul et l’Abismo Anhumas. La plongée souterraine est très technique et peut tuer : elle exige une formation propre, un matériel spécifique et une équipe préparée, et un brevet de plongée ordinaire ne suffit pas."
+    },
+    {
+     "antes": "Plus de 3 500 plongeurs formés ; aventurier de la World Adventure Society.",
+     "depois": "Instructeur à Jundiaí ; aventurier de la World Adventure Society."
+    },
+    {
+     "antes": "Oliveira, instructeur depuis 1997 et patron de Jornada Submarina à Jundiaí, a formé plus de 3 500 plongeurs et enseigne",
+     "depois": "Oliveira, de Jornada Submarina à Jundiaí, a formé avec son équipe plus de 3 500 plongeurs jusqu’en 2016 et enseigne"
+    },
+    {
+     "antes": "Sources : ancien profil de la WAS ; mairie",
+     "depois": "Sources : ancien profil de la WAS (données jusqu’en 2016) ; mairie"
+    }
+   ]
+  }
+ ]
+}
