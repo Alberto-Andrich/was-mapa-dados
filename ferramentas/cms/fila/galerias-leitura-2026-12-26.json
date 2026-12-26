@@ -477,6 +477,34 @@
    "slug": "valter-patrial-patagonia",
    "lingua": "fr",
    "fieldData": {}
+  },
+  {
+   "id": "676323bbd401d3a75f4b1c56",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alberto-andrich-santorini",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "676323bbd401d3a75f4b1c56",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alberto-andrich-santorini",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "676323bbd401d3a75f4b1c56",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alberto-andrich-santorini",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "676323bbd401d3a75f4b1c56",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alberto-andrich-santorini",
+   "lingua": "fr",
+   "fieldData": {}
   }
  ]
 }
