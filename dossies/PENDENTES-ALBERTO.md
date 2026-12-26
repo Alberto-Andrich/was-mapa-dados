@@ -505,3 +505,6 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 20h34 e 20h36: PUBLICADO 2 vezes: Himalaia no Radar (dados de dezembro, trilhas, avisos; reler 2/1) e Hunza (neve, deslizamento, avalanche; reler 30/12). K'gari pronto para 30/12 (filas kgari-*-2026-12-30).
 - REVISÃO DE SEO: dossies/SEO-ABERTURA-2026-12-25.md. Nada impede a abertura. DECISÃO DELE A PEDIR: na abertura, a entrada (/) abre em português para todos os países; quer que abra na língua de quem chega, como no teaser?
 - A CONSERTAR: guia do Manaslu dá a reabertura do vale de Tsum como fato; no Sagarmatha falta o novo início de Langtang.
+- 20h55: Nepal (Manaslu: Tsum sem confirmação oficial; Sagarmatha: início de Langtang) GRAVADO no CMS, esperando a próxima publicação.
+- 26/12, SEO: ordem de aplicação em ferramentas/seo-2026-12-26/SEGUNDA-LEITURA.md. Antes do porteiro, abrir pelo link secreto /videos/7k, /waslives/observando-baleias-parte-1 e /galerias-de-videos/mundo-por-terra-videos.
+- PERGUNTA ABERTA: língua na entrada. Recomendado: abrir em português no dia 31, faixa "Ver em inglês" logo depois e decidir a troca automática em janeiro.
