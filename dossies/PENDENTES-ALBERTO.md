@@ -611,3 +611,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - Perguntado às 15h36: (1) nomes dos filhos da Carolina fora do perfil ("mãe de três"): concorda? (2) Arthur Simões e Celso Cavallini só com o ano de nascimento?
 - Ainda não perguntado: quantos recordes a Carolina tem e se competiu no Egito em 2006; Isadora, Izadora ou Izabella Bicalho; Valter como "Exploradores WAS" é de propósito?
 - Depois de gravar: versão nova da linha do tempo (onças em Porto Jofre) e do mapa (Paso de Jama).
+## 26/12, 16h — LOTE D DOS AVENTUREIROS: perguntas ao Alberto
+- Regra geral: tirar do site nomes de filhos crianças dos aventureiros (Carolina; a filha de Roy e Michelle no mapa)? Recomendado: sim.
+- 301 ou 302 mil km de Roy e Michelle também no livro e na reportagem? (as voltas do site deles somam 302.484)
+- Manter as lesões da Karina e o dedo perdido do Madhusudan? "Exploradores WAS" em Guilherme, Roy/Michelle e Valter é de propósito? Aviso no cartão do Afeganistão?

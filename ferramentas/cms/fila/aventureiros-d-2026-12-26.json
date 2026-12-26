@@ -1,0 +1,764 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "Lote 13, aventureiros D. SÓ COM SEGUNDA LEITURA. gravar.py em teste; python3 -B monta.py <backup do teste>; confere_trava.py; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b31804774",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "danilo-espana-e-luah-galvao",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "o Caminho Inca e mais de 130 rotas no mapa.",
+     "depois": "o Caminho Inca e cerca de 300 rotas no mapa."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804774",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "danilo-espana-e-luah-galvao",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Luah gave her silver wedding ring, bought",
+     "depois": "Luah gave her silver ring, bought"
+    },
+    {
+     "antes": "the Inca Road and more than 130 routes on the map.",
+     "depois": "the Inca Road and about 300 routes on the map."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804774",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "danilo-espana-e-luah-galvao",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "el Camino Inca y más de 130 rutas en el mapa.",
+     "depois": "el Camino Inca y unas 300 rutas en el mapa."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804774",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "danilo-espana-e-luah-galvao",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "le chemin de l’Inca et plus de 130 itinéraires sur la carte.",
+     "depois": "le chemin de l’Inca et environ 300 itinéraires sur la carte."
+    }
+   ]
+  },
+  {
+   "id": "6b08ac787ed5d091bc861fb5",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "guilherme-kodja",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Retrato de Guilherme Kodja: a pedir a ele (foto com o rosto inteiro, com licença para a WAS).",
+     "depois": "Ainda sem retrato de Guilherme Kodja."
+    },
+    {
+     "antes": "Teve papel na proposta brasileira que levou as mantas à CITES",
+     "depois": "Teve papel na proposta do Brasil, da Colômbia e do Equador que levou as mantas à CITES"
+    },
+    {
+     "antes": "Mantas propostas pelo Brasil na CITES; mobulídeos",
+     "depois": "Mantas entram na CITES, por proposta do Brasil, da Colômbia e do Equador; mobulídeos"
+    },
+    {
+     "antes": "pode chegar a 8 metros de envergadura",
+     "depois": "pode chegar a 7 metros de envergadura"
+    },
+    {
+     "antes": "46 pés de Cidade do Cabo, na",
+     "depois": "46 pés da Cidade do Cabo, na"
+    },
+    {
+     "antes": "travessia de 2022, de Cidade do Cabo a Itajaí",
+     "depois": "travessia de 2022, da Cidade do Cabo a Itajaí"
+    },
+    {
+     "antes": "milhas náuticas de Cidade do Cabo a Itajaí, com escala",
+     "depois": "milhas náuticas da Cidade do Cabo a Itajaí, com escala"
+    },
+    {
+     "antes": "Comanda a travessia de Cidade do Cabo a Itajaí",
+     "depois": "Comanda a travessia da Cidade do Cabo a Itajaí"
+    }
+   ]
+  },
+  {
+   "id": "6b08ac787ed5d091bc861fb5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "guilherme-kodja",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Portrait of Guilherme Kodja: to be requested from him (full face, licensed to WAS).",
+     "depois": "No portrait of Guilherme Kodja yet."
+    },
+    {
+     "antes": "He played a role in Brazil’s proposal to list mantas under CITES",
+     "depois": "He played a role in the proposal by Brazil, Colombia and Ecuador to list mantas under CITES"
+    },
+    {
+     "antes": "Mantas proposed by Brazil at CITES; mobulids",
+     "depois": "Mantas listed under CITES, on a proposal by Brazil, Colombia and Ecuador; mobulids"
+    },
+    {
+     "antes": "it can reach 8 metres across",
+     "depois": "it can reach 7 metres across"
+    },
+    {
+     "antes": "The ban became law in March 2012.",
+     "depois": "The ban became a reality in March 2012."
+    }
+   ]
+  },
+  {
+   "id": "6b08ac787ed5d091bc861fb5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "guilherme-kodja",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Retrato de Guilherme Kodja: a pedirle (rostro completo, con licencia para la WAS).",
+     "depois": "Todavía sin retrato de Guilherme Kodja."
+    },
+    {
+     "antes": "Tuvo un papel en la propuesta brasileña que llevó las mantas a la CITES",
+     "depois": "Tuvo un papel en la propuesta de Brasil, Colombia y Ecuador que llevó las mantas a la CITES"
+    },
+    {
+     "antes": "Mantas propuestas por Brasil en la CITES; los mobúlidos",
+     "depois": "Las mantas entran en la CITES, a propuesta de Brasil, Colombia y Ecuador; los mobúlidos"
+    },
+    {
+     "antes": "puede alcanzar los 8 metros de envergadura",
+     "depois": "puede alcanzar los 7 metros de envergadura"
+    }
+   ]
+  },
+  {
+   "id": "6b08ac787ed5d091bc861fb5",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "guilherme-kodja",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Portrait de Guilherme Kodja : à lui demander (photo avec le visage entier, sous licence pour la WAS).",
+     "depois": "Pas encore de portrait de Guilherme Kodja."
+    },
+    {
+     "antes": "Il a joué un rôle dans la proposition brésilienne qui a fait entrer les mantas à la CITES",
+     "depois": "Il a joué un rôle dans la proposition du Brésil, de la Colombie et de l’Équateur qui a fait entrer les mantas à la CITES"
+    },
+    {
+     "antes": "Mantas proposées par le Brésil à la CITES ; les mobulidés",
+     "depois": "Les mantas entrent à la CITES, sur proposition du Brésil, de la Colombie et de l’Équateur ; les mobulidés"
+    },
+    {
+     "antes": "son envergure peut atteindre 8 mètres",
+     "depois": "son envergure peut atteindre 7 mètres"
+    },
+    {
+     "antes": "Une année sabbatique loin du cabinet",
+     "depois": "Une période sabbatique loin du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046bc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "karina-oliani",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Foi campeã brasileira de wakeboard e de snowboard ainda adolescente. Aos 18, uma lesão na coluna cervical no wakeboard a deixou",
+     "depois": "Foi campeã brasileira de wakeboard aos 18 anos e de snowboard aos 20. Também aos 18, uma lesão na coluna cervical num treino a deixou"
+    },
+    {
+     "antes": "Adolescência",
+     "depois": "Juventude"
+    },
+    {
+     "antes": "Campeã brasileira de wakeboard e de snowboard. Aos 18, uma lesão no wakeboard a leva a escolher a medicina.",
+     "depois": "Campeã brasileira de wakeboard aos 18 anos e de snowboard aos 20. Uma lesão num treino, aos 18, a leva a escolher a medicina."
+    },
+    {
+     "antes": "Foi a primeira brasileira no topo do K2 e a segunda pessoa do país, depois de Waldemar Niclevicz, em 2000.",
+     "depois": "Foi a primeira brasileira no topo do K2. No mesmo dia chegou lá outro brasileiro, Moeses Fiamoncini; antes dos dois, só Waldemar Niclevicz, em 2000."
+    },
+    {
+     "antes": "Karina cruzou numa tirolesa 100,58 metros",
+     "depois": "Karina cruzou em 3 de dezembro de 2017, numa tirolesa, 100,58 metros"
+    },
+    {
+     "antes": "Cume do Everest pela face norte, no Tibete.",
+     "depois": "Cume do Everest pela face norte, no Tibete. Em 3 de dezembro, a travessia do lago de lava do Erta Ale."
+    },
+    {
+     "antes": "O vulcão do recorde do Guinness.",
+     "depois": "O vulcão do recorde do Guinness. Leia os avisos antes de pensar em ir: os Estados Unidos pedem para reconsiderar viagens à Etiópia (27/08/2026)."
+    },
+    {
+     "antes": "Guinness World Records (8 de março de 2021); The",
+     "depois": "Guinness World Records (8 de março de 2021 e página do recorde); ExplorersWeb (26 de julho de 2019, sobre o K2); Departamento de Estado dos EUA (27 de agosto de 2026, sobre a Etiópia); The"
+    },
+    {
+     "antes": "K2 e medicina remota",
+     "depois": "K2 e medicina de áreas remotas"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046bc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "karina-oliani",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "As a teenager she was a Brazilian wakeboard and snowboard champion. At 18 a neck injury from wakeboarding kept",
+     "depois": "She was Brazilian wakeboard champion at 18 and snowboard champion at 20. Also at 18, a neck injury in training kept"
+    },
+    {
+     "antes": "Teens",
+     "depois": "Youth"
+    },
+    {
+     "antes": "Brazilian wakeboard and snowboard champion. At 18 a wakeboarding injury leads her to choose medicine.",
+     "depois": "Brazilian wakeboard champion at 18 and snowboard champion at 20. A training injury at 18 leads her to choose medicine."
+    },
+    {
+     "antes": "She was the first Brazilian woman on top of K2 and the second Brazilian, after Waldemar Niclevicz in 2000.",
+     "depois": "She was the first Brazilian woman on top of K2. Another Brazilian, Moeses Fiamoncini, got there the same day; before the two of them, only Waldemar Niclevicz had, in 2000."
+    },
+    {
+     "antes": "in Ethiopia’s Danakil desert, Karina crossed 100.58 metres",
+     "depois": "in Ethiopia’s Danakil desert, on 3 December 2017 Karina crossed 100.58 metres"
+    },
+    {
+     "antes": "Everest summit by the north face, in Tibet.",
+     "depois": "Everest summit by the north face, in Tibet. On 3 December, the traverse of the Erta Ale lava lake."
+    },
+    {
+     "antes": "The volcano of the Guinness record.",
+     "depois": "The volcano of the Guinness record. Read the warnings before thinking of going: the United States advises reconsidering travel to Ethiopia (27 Aug 2026)."
+    },
+    {
+     "antes": "Guinness World Records (8 March 2021); The",
+     "depois": "Guinness World Records (8 March 2021 and record page); ExplorersWeb (26 July 2019, on K2); US Department of State (27 August 2026, on Ethiopia); The"
+    },
+    {
+     "antes": "K2 and remote medicine",
+     "depois": "K2 and wilderness medicine"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046bc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "karina-oliani",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "De adolescente fue campeona brasileña de wakeboard y de snowboard. A los 18, una lesión cervical haciendo wakeboard la dejó",
+     "depois": "Fue campeona brasileña de wakeboard a los 18 años y de snowboard a los 20. También a los 18, una lesión cervical en un entrenamiento la dejó"
+    },
+    {
+     "antes": "Adolescencia",
+     "depois": "Juventud"
+    },
+    {
+     "antes": "Campeona brasileña de wakeboard y de snowboard. A los 18, una lesión haciendo wakeboard la lleva a elegir la medicina.",
+     "depois": "Campeona brasileña de wakeboard a los 18 años y de snowboard a los 20. Una lesión en un entrenamiento, a los 18, la lleva a elegir la medicina."
+    },
+    {
+     "antes": "Fue la primera brasileña en la cima del K2 y la segunda persona de su país, después de Waldemar Niclevicz en 2000.",
+     "depois": "Fue la primera brasileña en la cima del K2. El mismo día llegó otro brasileño, Moeses Fiamoncini; antes de los dos, solo Waldemar Niclevicz, en 2000."
+    },
+    {
+     "antes": "Karina cruzó en tirolina 100,58 metros",
+     "depois": "Karina cruzó el 3 de diciembre de 2017, en tirolina, 100,58 metros"
+    },
+    {
+     "antes": "Cumbre del Everest por la cara norte, en el Tíbet.",
+     "depois": "Cumbre del Everest por la cara norte, en el Tíbet. El 3 de diciembre, la travesía del lago de lava del Erta Ale."
+    },
+    {
+     "antes": "El volcán del récord Guinness.",
+     "depois": "El volcán del récord Guinness. Lea los avisos antes de pensar en ir: Estados Unidos pide reconsiderar los viajes a Etiopía (27/08/2026)."
+    },
+    {
+     "antes": "Guinness World Records (8 de marzo de 2021); The",
+     "depois": "Guinness World Records (8 de marzo de 2021 y página del récord); ExplorersWeb (26 de julio de 2019, sobre el K2); Departamento de Estado de EE. UU. (27 de agosto de 2026, sobre Etiopía); The"
+    },
+    {
+     "antes": "K2 y medicina remota",
+     "depois": "K2 y medicina de zonas remotas"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046bc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "karina-oliani",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Elle a été championne du Brésil de wakeboard et de snowboard dès l’adolescence. À 18 ans, une blessure aux cervicales en wakeboard l’a immobilisée",
+     "depois": "Elle a été championne du Brésil de wakeboard à 18 ans et de snowboard à 20 ans. À 18 ans aussi, une blessure aux cervicales à l’entraînement l’a immobilisée"
+    },
+    {
+     "antes": "Adolescence",
+     "depois": "Jeunesse"
+    },
+    {
+     "antes": "Championne du Brésil de wakeboard et de snowboard. À 18 ans, une blessure en wakeboard la pousse à choisir la médecine.",
+     "depois": "Championne du Brésil de wakeboard à 18 ans et de snowboard à 20 ans. Une blessure à l’entraînement, à 18 ans, la pousse à choisir la médecine."
+    },
+    {
+     "antes": "Elle a été la première Brésilienne au sommet du K2 et la deuxième personne du pays, après Waldemar Niclevicz, en 2000.",
+     "depois": "Elle a été la première Brésilienne au sommet du K2. Un autre Brésilien, Moeses Fiamoncini, y est arrivé le même jour ; avant eux, seul Waldemar Niclevicz y était parvenu, en 2000."
+    },
+    {
+     "antes": "Karina a traversé en tyrolienne 100,58 mètres",
+     "depois": "Karina a traversé le 3 décembre 2017, en tyrolienne, 100,58 mètres"
+    },
+    {
+     "antes": "Sommet de l’Everest par la face nord, au Tibet.",
+     "depois": "Sommet de l’Everest par la face nord, au Tibet. Le 3 décembre, la traversée du lac de lave de l’Erta Ale."
+    },
+    {
+     "antes": "Le volcan du record Guinness.",
+     "depois": "Le volcan du record Guinness. Lisez les avertissements avant de penser à y aller : les États-Unis demandent de reconsidérer tout voyage en Éthiopie (27 août 2026)."
+    },
+    {
+     "antes": "Guinness World Records (8 mars 2021) ; The",
+     "depois": "Guinness World Records (8 mars 2021 et page du record) ; ExplorersWeb (26 juillet 2019, sur le K2) ; Département d’État des États-Unis (27 août 2026, sur l’Éthiopie) ; The"
+    },
+    {
+     "antes": "le K2 et la médecine isolée",
+     "depois": "le K2 et la médecine des zones isolées"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804777",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "liz-parkinson",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "em Nassau (desde 2007)",
+     "depois": "em Nassau (a partir de 2007)"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804777",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "liz-parkinson",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Nasáu (desde 2007)",
+     "depois": "Nasáu (a partir de 2007)"
+    },
+    {
+     "antes": "trabajó en <em>Avatar: fuego y ceniza</em>",
+     "depois": "trabajó en <em>Avatar: fuego y cenizas</em>"
+    },
+    {
+     "antes": "Doble en Avatar: fuego y ceniza.",
+     "depois": "Doble en Avatar: fuego y cenizas."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804777",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "liz-parkinson",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "à Nassau (depuis 2007)",
+     "depois": "à Nassau (à partir de 2007)"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180478c",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "madhusudan-deepak-patidar",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "a mais de mil quilômetros da neve do Himalaia",
+     "depois": "a cerca de mil quilômetros da neve do Himalaia"
+    },
+    {
+     "antes": "na Caxemira, as duas escolas que formam boa parte dos montanhistas indianos.",
+     "depois": "na Caxemira, duas das escolas que formam os montanhistas indianos."
+    },
+    {
+     "antes": "Madhusudan hipotecou a casa da família, contou ele",
+     "depois": "Madhusudan hipotecou a casa, contou ele"
+    },
+    {
+     "antes": "permanência que a reportagem tratou como recorde.",
+     "depois": "permanência que a reportagem tratou como recorde. Não repita: subir rápido demais ou dormir tão alto sem aclimatação pode causar doença da altitude, que pode matar."
+    },
+    {
+     "antes": "Curly Tales (março de 2023); currículo",
+     "depois": "Curly Tales (março de 2023); CDC dos Estados Unidos (edição de 2026, sobre altitude); currículo"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180478c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "madhusudan-deepak-patidar",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "more than a thousand kilometres from the Himalayan snow",
+     "depois": "about a thousand kilometres from the Himalayan snow"
+    },
+    {
+     "antes": "in Kashmir, the two schools that train many of India’s climbers.",
+     "depois": "in Kashmir, two of the schools that train India’s climbers."
+    },
+    {
+     "antes": "Madhusudan mortgaged his family’s home, he told",
+     "depois": "Madhusudan mortgaged his home, he told"
+    },
+    {
+     "antes": "a stay the report described as a record.",
+     "depois": "a stay the report described as a record. Do not try this: climbing too fast, or sleeping that high without acclimatisation, can cause altitude illness, which can kill."
+    },
+    {
+     "antes": "Curly Tales (March 2023); Madhusudan",
+     "depois": "Curly Tales (March 2023); US CDC (2026 edition, on altitude); Madhusudan"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180478c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "madhusudan-deepak-patidar",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "a más de mil kilómetros de la nieve del Himalaya",
+     "depois": "a unos mil kilómetros de la nieve del Himalaya"
+    },
+    {
+     "antes": "en Cachemira, las dos escuelas que forman a buena parte de los montañistas indios.",
+     "depois": "en Cachemira, dos de las escuelas que forman a los montañistas indios."
+    },
+    {
+     "antes": "Madhusudan hipotecó la casa de su familia, contó",
+     "depois": "Madhusudan hipotecó su casa, contó"
+    },
+    {
+     "antes": "estadía que el reportaje presentó como récord.",
+     "depois": "estadía que el reportaje presentó como récord. No lo repitas: subir demasiado rápido o dormir tan alto sin aclimatación puede causar mal de altura, que puede matar."
+    },
+    {
+     "antes": "Curly Tales (marzo de 2023); currículum",
+     "depois": "Curly Tales (marzo de 2023); CDC de Estados Unidos (edición de 2026, sobre la altitud); currículum"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180478c",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "madhusudan-deepak-patidar",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "à plus de mille kilomètres des neiges de l’Himalaya",
+     "depois": "à environ mille kilomètres des neiges de l’Himalaya"
+    },
+    {
+     "antes": "au Cachemire, les deux écoles qui forment une grande partie des alpinistes indiens.",
+     "depois": "au Cachemire, deux des écoles qui forment les alpinistes indiens."
+    },
+    {
+     "antes": "Madhusudan a hypothéqué la maison familiale, a-t-il",
+     "depois": "Madhusudan a hypothéqué sa maison, a-t-il"
+    },
+    {
+     "antes": "un séjour que l’article présentait comme un record.",
+     "depois": "un séjour que l’article présentait comme un record. À ne pas imiter : monter trop vite ou dormir aussi haut sans acclimatation peut provoquer le mal d’altitude, qui peut tuer."
+    },
+    {
+     "antes": "Curly Tales (mars 2023) ; CV",
+     "depois": "Curly Tales (mars 2023) ; CDC des États-Unis (édition 2026, sur l’altitude) ; CV"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "marcio-lisa",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "onde fez, em 2025, uma das imagens destacadas pelo prêmio da Africa Geographic.",
+     "depois": "onde fez uma das imagens destacadas em 2025 pelo prêmio da Africa Geographic."
+    },
+    {
+     "antes": "Raja Ampat, na Indonésia, onde Marcio Lisa venceu um concurso de fotografia em 2008.",
+     "depois": "Raja Ampat, na Indonésia, tema do concurso de fotografia que Marcio Lisa venceu em 2008."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "marcio-lisa",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "where in 2025 he made one of the images commended in the Africa Geographic awards.",
+     "depois": "where he made one of the images commended in the 2025 Africa Geographic awards."
+    },
+    {
+     "antes": "Raja Ampat, Indonesia, where Marcio Lisa won a photo contest in 2008.",
+     "depois": "Raja Ampat, Indonesia, the subject of the photo contest Marcio Lisa won in 2008."
+    },
+    {
+     "antes": "brings together scalloped hammerheads and grey",
+     "depois": "brings together hammerheads and grey"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "marcio-lisa",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "donde hizo en 2025 una de las imágenes destacadas por el premio de Africa Geographic.",
+     "depois": "donde hizo una de las imágenes destacadas en 2025 por el premio de Africa Geographic."
+    },
+    {
+     "antes": "Raja Ampat, en Indonesia, donde Marcio Lisa ganó un concurso de fotografía en 2008.",
+     "depois": "Raja Ampat, en Indonesia, tema del concurso de fotografía que Marcio Lisa ganó en 2008."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "marcio-lisa",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "où il a réalisé, en 2025, l’une des images distinguées par le prix d’Africa Geographic.",
+     "depois": "où il a réalisé l’une des images distinguées en 2025 par le prix d’Africa Geographic."
+    },
+    {
+     "antes": "Raja Ampat, en Indonésie, où Marcio Lisa a remporté un concours photo en 2008.",
+     "depois": "Raja Ampat, en Indonésie, sujet du concours photo que Marcio Lisa a remporté en 2008."
+    },
+    {
+     "antes": "la galerie « Extinction », sur son site",
+     "depois": "la galerie « Extinção » (Extinction), sur son site"
+    },
+    {
+     "antes": "portfolio et galerie Extinction)",
+     "depois": "portfolio et galerie Extinção)"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046cc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "roy-rudnick-e-michelle-weiss",
+   "lingua": "pt",
+   "antes_sha256": {
+    "descricao-seo": "6b7d846128936218766ca251f94e83380c7d11330212bd837f6ce788f785e87c"
+   },
+   "fieldData": {
+    "descricao-seo": "Exploradores WAS, Roy Rudnick e Michelle Weiss deram duas voltas ao mundo num Land Rover: 103 países, 302 mil km e o projeto Latitude 70, da Sibéria à Noruega."
+   },
+   "trocas": [
+    {
+     "antes": "103 países, 301 mil quilômetros",
+     "depois": "103 países, 302 mil quilômetros"
+    },
+    {
+     "antes": "301 mil km</div>",
+     "depois": "302 mil km</div>"
+    },
+    {
+     "antes": "103 países, 301 mil km e o projeto",
+     "depois": "103 países, 302 mil km e o projeto"
+    },
+    {
+     "antes": "Banda B (2022), sobre os 103 países e 301 mil km;",
+     "depois": "Banda B (2022), sobre os 103 países;"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046cc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "roy-rudnick-e-michelle-weiss",
+   "lingua": "en",
+   "antes_sha256": {
+    "descricao-seo": "0ff74850424de8813f55b791c04dfb60e7589df7506c020bd4499e36ea5100da"
+   },
+   "fieldData": {
+    "descricao-seo": "Roy Rudnick and Michelle Weiss drove around the world twice in a Land Rover: 103 countries, 302,000 km and the Latitude 70 project, from Siberia to Norway."
+   },
+   "trocas": [
+    {
+     "antes": "103 countries, 301,000 kilometers",
+     "depois": "103 countries, 302,000 kilometers"
+    },
+    {
+     "antes": "301,000 km</div>",
+     "depois": "302,000 km</div>"
+    },
+    {
+     "antes": "103 countries, 301,000 km and the",
+     "depois": "103 countries, 302,000 km and the"
+    },
+    {
+     "antes": "Banda B (2022), on the 103 countries and 301,000 km;",
+     "depois": "Banda B (2022), on the 103 countries;"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046cc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "roy-rudnick-e-michelle-weiss",
+   "lingua": "es",
+   "antes_sha256": {
+    "descricao-seo": "afd18dba1f27da464986f8275fff076f8117e6ddcb91dd8d3d353e7e943fe3ae"
+   },
+   "fieldData": {
+    "descricao-seo": "Roy Rudnick y Michelle Weiss dieron dos vueltas al mundo en un Land Rover: 103 países, 302.000 km y el proyecto Latitud 70, de Siberia a Noruega."
+   },
+   "trocas": [
+    {
+     "antes": "103 países, 301.000 kilómetros",
+     "depois": "103 países, 302.000 kilómetros"
+    },
+    {
+     "antes": "301.000 km</div>",
+     "depois": "302.000 km</div>"
+    },
+    {
+     "antes": "103 países, 301.000 km y el proyecto",
+     "depois": "103 países, 302.000 km y el proyecto"
+    },
+    {
+     "antes": "Banda B (2022), sobre los 103 países y 301.000 km;",
+     "depois": "Banda B (2022), sobre los 103 países;"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046cc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "roy-rudnick-e-michelle-weiss",
+   "lingua": "fr",
+   "antes_sha256": {
+    "descricao-seo": "6abd463f69ee76d658f07b51c1e91dc7564070808b5a3dc2044d35ffc86abf0c"
+   },
+   "fieldData": {
+    "descricao-seo": "Roy Rudnick et Michelle Weiss ont fait deux fois le tour du monde en Land Rover : 103 pays, 302 000 km et le projet Latitude 70, de la Sibérie à la Norvège."
+   },
+   "trocas": [
+    {
+     "antes": "103 pays, 301 000 kilomètres",
+     "depois": "103 pays, 302 000 kilomètres"
+    },
+    {
+     "antes": "301 000 km</div>",
+     "depois": "302 000 km</div>"
+    },
+    {
+     "antes": "103 pays, 301 000 km et le projet",
+     "depois": "103 pays, 302 000 km et le projet"
+    },
+    {
+     "antes": "Banda B (2022), sur les 103 pays et les 301 000 km ;",
+     "depois": "Banda B (2022), sur les 103 pays ;"
+    },
+    {
+     "antes": "Roy Rudnick et Michelle Weiss, sur ce qu’est l’aventure",
+     "depois": "Roy Rudnick et Michelle Weiss, sur ce qu’est l’aventure. Traduction de la WAS."
+    },
+    {
+     "antes": "Le documentaire a été présenté en avant-première en 2023",
+     "depois": "Le documentaire a été projeté pour la première fois en 2023"
+    },
+    {
+     "antes": "Avant-première du documentaire",
+     "depois": "Première du documentaire"
+    }
+   ]
+  }
+ ]
+}
