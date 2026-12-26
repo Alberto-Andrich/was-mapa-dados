@@ -254,6 +254,7 @@ const semVelhos = p => rede(() => { const m = p.match(/^(\/(?:en|es|fr))?\/([a-z
 const FECHADAS = [
   [/^(?:product|category|checkout|paypal-checkout|order-confirmation|site-styles|reframe|em-breve-[a-z0-9]+)(?:\/|$)/, ''],
   [/^(?:departamentos|especialidades-do-staff)(?:\/|$)/, '/about/who-we-are'],
+  [/^historico-de-atividades\/edital-de-convocacao(?:\/|$)/, '/about/activity-history'], // 26/12/2026, 18h04, pedido do Alberto: convocação de 2022 fora do site; o texto fica guardado no CMS, em rascunho
 ];
 const semFechadas = p => rede(() => { const m = p.match(/^(\/(?:en|es|fr))?\/(.+)$/); if (!m) return null; for (const [re, para] of FECHADAS) if (re.test(m[2])) return vai((m[1] || '') + para || '/', 302, { 'cache-control': 'no-store' }); return null; }, null);
 const caminho = u => { try { return new URL(u).pathname; } catch (e) { return ''; } };
