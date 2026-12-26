@@ -592,3 +592,4 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 26/12, ~13h54: NONA RODADA PUBLICADA (oficial 2x), contagem certa. FALTA: nas galerias em en, es e fr, a descrição das miniaturas do carrossel segue em português.
 - 26/12, 13h50: Alberto NO COMPUTADOR. Começando a Brevo, etapa 1, um passo por vez.
 - 26/12, 14h: LEMBRETE enviado: Search Console, Instagram e YouTube da WAS (e Bing, se faltar). PEND. Lote 8 do conteúdo antigo (6 aventureiros) em andamento.
+- 26/12, 14h09: YouTube da WAS LIGADO no Search Console (dados em até 48 h). Instagram: em andamento com ele.
