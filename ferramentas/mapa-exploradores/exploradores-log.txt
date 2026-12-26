@@ -1,13 +1,14 @@
-publicados 303 | no mapa 284 | sem ponto 19 | SEM REGISTRO 0
-por precisão: {'regiao': 34, 'cidade': 233, 'disputado': 19, 'pais': 15, 'desconhecido': 2}
+publicados 303 | no mapa 285 | sem ponto 18 | SEM REGISTRO 0
+por precisão: {'regiao': 34, 'cidade': 234, 'disputado': 19, 'pais': 14, 'desconhecido': 2}
 por confirmação: {'forte': 90, 'sem_confirmacao': 89, 'segunda': 124}
 por categoria: Oceanos e navegação 57, Polos 48, Desertos e grandes travessias 44, Montanhas 31, Ciência 30, Heróis Invisíveis 25, Aviação 17, Sertão e povos indígenas 13, Espaço e estratosfera 11, Rios e grandes descidas 11, Cavernas e mundo subterrâneo 9, Selvas e florestas tropicais 7
-{'sem ponto': 19}
+{'sem ponto': 18}
 SEM REGISTRO em nascimentos.json (incluir, ver LEIA.md):
 ERROS de conferência (fora do mapa):
 registro pronto, perfil ainda não publicado:
 atenção:
   abdullah-susi: sem anos no kicker nem nos dados para o Google
+  beto-pandiani: sem anos no kicker nem nos dados para o Google
   kintup: sem anos no kicker nem nos dados para o Google
 fichas, lugares da vida e teses:
   com ficha 303 | com lugares 299 | com teses 24
