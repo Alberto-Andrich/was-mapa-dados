@@ -43,7 +43,11 @@
      ],
      "alt": "Le Shishapangma vu depuis le Cho Oyu, au Tibet"
     }
-   }
+   },
+   "img": "h-lock-1961",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Labuche_Kang_and_Shishapangma_from_Cho_Oyu.jpg/1920px-Labuche_Kang_and_Shishapangma_from_Cho_Oyu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Dirk Groeger (Archived), Wikimedia Commons, CC BY 2.0"
   },
   {
    "id": "892ee1f748",
@@ -129,7 +133,11 @@
      ],
      "alt": "Paysage de l’île de Baffin, dans l’Arctique canadien"
     }
-   }
+   },
+   "img": "861bf1f32e",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/IceBridge_Flight_Over_Baffin_Island.jpg/1920px-IceBridge_Flight_Over_Baffin_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "NASA/Michael Studinger, Wikimedia Commons, Public domain"
   },
   {
    "id": "fb2e054d8f",
@@ -2530,7 +2538,11 @@
      "alt": "Image d’illustration : une musaraigne du genre Sorex"
     }
    },
-   "foco": 50
+   "foco": 50,
+   "img": "187348d20a",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sorex_cinereus%2C_Harwich%2C_Chatham%2C_Ontario%2C_Canada_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_ilustr": true,
+   "img_credito": "Original: rpoort; this edit: MPF, Wikimedia Commons, CC BY 4.0"
   },
   {
    "id": "42169fb50a",
@@ -2622,11 +2634,7 @@
      "alt": "Image d’illustration : l’Everest"
     }
    },
-   "foco": 50,
-   "img": "98fc9243c5",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
+   "foco": 50
   },
   {
    "id": "c2511438a5",
