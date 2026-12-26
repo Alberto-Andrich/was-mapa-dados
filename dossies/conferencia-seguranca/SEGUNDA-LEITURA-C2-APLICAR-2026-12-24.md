@@ -159,7 +159,7 @@ Só a lista, sem mudança. Varri 485 guias nas cópias locais: o corpo geral de 
   - avisos oficiais, visto, vacina e telefones
 - **Fonte aberta em 24/12/2026:** ICMBio, página de visitação sem data (sem hotel no parque, estrada quase intransitável a partir de dezembro); Correio do Estado (morte de 2008 numa barraca); Midiamax 07/12/2026 (estudo dos dez ataques); EUA (travel.state.gov) e Reino Unido (gov.uk) sobre o Brasil: 31/08/2026 e 17/11/2026, vale em 24/12.
 - **Dúvidas:** “Não acampe na margem” é conselho da WAS: o ICMBio só diz onde se hospedar. O aviso americano fala do parque nacional; Porto Jofre não é citado.
-- **Sem confirmar, segundo a segunda leitura:** a exceção americana fala em parques nacionais do Pantanal; Porto Jofre e o Encontro das Águas (parque estadual) não são citados: quem tem seguro ou regra de empresa deve perguntar antes. Distância mínima até a onça: a página do governo de Mato Grosso não abriu; o texto manda respeitar o condutor. O ICMBio põe a melhor época de maio a setembro; o guia diz julho a outubro para onças, o que bate com os operadores. E-mail do parque na página do ICMBio: parnapantanal@gmail.com.
+- **Sem confirmar, segundo a segunda leitura:** a exceção americana fala em parques nacionais do Pantanal; Porto Jofre e o Encontro das Águas (parque estadual) não são citados: quem tem seguro ou regra de empresa deve perguntar antes. Distância mínima até a onça: a página do governo de Mato Grosso não abriu; o texto manda respeitar o condutor. O ICMBio põe a melhor época de maio a setembro; o guia diz julho a outubro para onças, o que bate com os operadores. E-mail do parque na página do ICMBio: (e-mail retirado).
 
 ### marajo-island (Brasil)
 - **O que mudou:**
