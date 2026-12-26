@@ -589,3 +589,4 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - FALTA: modelo do Histórico em en, es e fr ainda diz "Histórico de atividades" e "Voltar ao Histórico"; quadrado do título sem ícone.
 - LEMBRAR O ALBERTO: contar ao Socci que "Caiaque vs Lava" sai com o aviso de risco.
 - 26/12, ~13h55: NO ESPELHO (NONA RODADA, em conferência): rótulos que ficavam em português em en, es e fr nos modelos de Galerias (Por, Clique nas fotos, Outras galerias de, Sobre o fotógrafo, Ver galerias, direitos autorais; ano 2016–2026), Histórico (título e botão) e Autores (Ver todos); selo de idiomas dos livros em francês (wasidiomas 1.0.2, do Worker). Conferidos sem falta: Equipe, Aventureiros, Expedições, Biblioteca, Países, 404, Home.
+- 26/12, ~13h54: NONA RODADA PUBLICADA (oficial 2x), contagem certa. FALTA: nas galerias em en, es e fr, a descrição das miniaturas do carrossel segue em português.
