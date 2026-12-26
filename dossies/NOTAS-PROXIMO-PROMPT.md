@@ -14,3 +14,4 @@ Todo prompt gerado leva, logo depois das prioridades, o bloco "MISSÃO: TRÁFEGO
 - Registro único: dossies/DECISOES-ALBERTO.md. Cada decisão tem data, o que foi decidido, estado (vale sempre, vale por enquanto, em reserva, substituída), quando rever, onde está guardado e como voltar.
 - Toda decisão nova entra ali na hora. Nada é apagado: decisão que muda vira "substituída", com a data da nova.
 - Todo prompt manda ler esse arquivo primeiro e traz a lista do que está em reserva e do que é para rever.
+- REGRA (26/12, 08h52), pôr em todo prompt: "Tudo que for do site antigo precisa de revisão: português, traduções e fatos." Quadro do que falta: ferramentas/conteudo-antigo-2026-12-26/.
