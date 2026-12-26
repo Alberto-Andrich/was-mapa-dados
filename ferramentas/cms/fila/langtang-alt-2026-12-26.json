@@ -1,0 +1,58 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Só o texto alternativo da foto de Langtang. Rodar em modo TESTE antes, DEPOIS da fila nepal-guias-2026-12-26.",
+ "itens": [
+  {
+   "id": "6b085441e3b88aa276549b2f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "sagarmatha-national-park",
+   "lingua": "pt",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "alt='O sol da manhã iluminando montanhas nevadas acima de um vale verde em Langtang'",
+     "depois": "alt='Encosta rochosa escura com manchas de neve e várias linhas de montanhas azuladas sob um céu alaranjado, em Langtang'"
+    }
+   ]
+  },
+  {
+   "id": "6b085441e3b88aa276549b2f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "sagarmatha-national-park",
+   "lingua": "en",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "alt='Morning sun lighting snowy mountains above a green valley in Langtang'",
+     "depois": "alt='Dark rocky slope with patches of snow and several lines of bluish mountains under an orange sky, in Langtang'"
+    }
+   ]
+  },
+  {
+   "id": "6b085441e3b88aa276549b2f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "sagarmatha-national-park",
+   "lingua": "es",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "alt='El sol de la mañana iluminando montañas nevadas sobre un valle verde en Langtang'",
+     "depois": "alt='Ladera rocosa oscura con manchas de nieve y varias líneas de montañas azuladas bajo un cielo anaranjado, en Langtang'"
+    }
+   ]
+  },
+  {
+   "id": "6b085441e3b88aa276549b2f",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "sagarmatha-national-park",
+   "lingua": "fr",
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "alt='Le soleil du matin éclairant des montagnes enneigées au-dessus d’une vallée verte, dans le Langtang'",
+     "depois": "alt='Versant rocheux sombre tacheté de neige et plusieurs lignes de montagnes bleutées sous un ciel orangé, dans le Langtang'"
+    }
+   ]
+  }
+ ]
+}

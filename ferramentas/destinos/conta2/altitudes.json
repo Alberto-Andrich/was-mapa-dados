@@ -166,19 +166,20 @@
   "conferido": "2026-12-23"
  },
  "manaslu": {
-  "max_m": 5160,
+  "max_m": 5106,
   "dorme_m": 4460,
   "nota": {
-   "pt": "Passo Larkya La, a cerca de 5.160 m, no circuito do Manaslu; noite em Dharamsala (cume: 8.163 m).",
-   "en": "Larkya La pass, at about 5,160 m, on the Manaslu Circuit; night in Dharamsala (summit: 8,163 m).",
-   "es": "Paso Larkya La, a cerca de 5.160 m, en el circuito del Manaslu; noche en Dharamsala (cumbre: 8.163 m).",
-   "fr": "Col du Larkya La, à environ 5 160 m, sur le tour du Manaslu ; nuit à Dharamsala (sommet : 8 163 m)."
+   "pt": "Passo Larkya La, no circuito do Manaslu: 5.106 m na maioria das fontes; alguns mapas e agências dão 5.135 ou 5.160 m. Noite em Dharamsala (cume: 8.163 m).",
+   "en": "Larkya La pass, on the Manaslu Circuit: 5,106 m in most sources; some maps and agencies give 5,135 or 5,160 m. Night in Dharamsala (summit: 8,163 m).",
+   "es": "Paso Larkya La, en el circuito del Manaslu: 5.106 m en la mayoría de las fuentes; algunos mapas y agencias dan 5.135 o 5.160 m. Noche en Dharamsala (cumbre: 8.163 m).",
+   "fr": "Col du Larkya La, sur le tour du Manaslu : 5 106 m selon la plupart des sources ; certaines cartes et agences donnent 5 135 ou 5 160 m. Nuit à Dharamsala (sommet : 8 163 m)."
   },
   "fontes": [
    "https://www.magicalnepal.com/travel-guide/manaslu/manaslu-circuit-trek-altitude/",
+   "https://en.wikipedia.org/wiki/Larkya_La",
    "https://en.wikipedia.org/wiki/Eight-thousander"
   ],
-  "conferido": "2026-12-23"
+  "conferido": "2026-12-25"
  },
  "dhaulagiri": {
   "max_m": 5360,
