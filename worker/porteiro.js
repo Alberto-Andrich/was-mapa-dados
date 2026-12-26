@@ -22,7 +22,8 @@ const PAIS = {};
 'FR MC GP MQ GF RE YT NC PF PM WF BL MF SN CI ML BF NE TG BJ GN CD CG GA CM TD CF DJ KM MG HT'.split(' ').forEach(c => PAIS[c] = 'fr');
 // países com mais de uma língua: francês só se o aparelho estiver em francês; senão, inglês
 const MISTO = new Set('BE CH LU CA MA DZ TN RW BI VU SC MU LB'.split(' '));
-const ROBO = /bot\b|bot\/|crawl|spider|slurp|facebookexternalhit|whatsapp|telegram|preview|embedly|lighthouse/i;
+// 26/12/2026: a Inspeção de URL do Search Console, os outros leitores do Google e quem busca a pedido de um assistente também leem cada endereço como ele é
+const ROBO = /Google-InspectionTool|GoogleOther|Google-CloudVertexBot|(?:ChatGPT|Claude|Perplexity)-User|bot\b|bot\/|crawl|spider|slurp|facebookexternalhit|whatsapp|telegram|preview|embedly|lighthouse/i;
 export function linguaDoVisitante(req, pais) {
   const c = (req.headers.get('cookie') || '').match(/(?:^|;\s*)was_lg=(pt|en|es|fr)\b/);
   if (c) return c[1]; // quem escolheu nos botões fica com a escolha
@@ -58,6 +59,62 @@ export function teaser(req, lg, indexar, agora = Date.now()) {
   if (lg === 'pt') h['cache-control'] = 'private, no-cache'; // a entrada depende do visitante
   if (!indexar) h['x-robots-tag'] = 'noindex, nofollow';
   return new Response(req.method === 'HEAD' ? null : TEASER[lg].replace('%ROBOTS%', indexar ? 'index, follow, max-image-preview:large' : 'noindex, nofollow'), { headers: h });
+}
+
+// ===== SEO da abertura, 26/12/2026. Guia e como desfazer: ferramentas/seo-2026-12-26/LEIA.md =====
+// 1) hreflang: true = o porteiro liga as 4 línguas entre si, só na página que não trouxer hreflang do Webflow.
+const HREFLANG = false;
+// 2) Língua na entrada depois da abertura (Alberto, 25/12/2026, 23h10): true = quem chega de fora em / vai para a língua falada no país; país sem nenhuma das 4, inglês. O menu 3.60 tem de estar no ar antes. Guia: LINGUA-POR-PAIS.md
+const ENTRADA = true;
+// Listas do SITE, separadas das do teaser (PAIS e MISTO, lá em cima), que não mudam. Fora delas: inglês.
+const PAIS_SITE = {};
+'BR PT AO MZ CV GW ST TL'.split(' ').forEach(c => PAIS_SITE[c] = 'pt');
+'ES AD MX AR CO CL PE VE EC GT CU BO DO HN PY SV NI CR PA UY'.split(' ').forEach(c => PAIS_SITE[c] = 'es');
+'FR MC LU GP MQ GF RE YT NC PF PM WF BL MF TF HT SN CI ML BF NE TG BJ GN CD CG GA CF TD DJ KM MG MA DZ TN MR LB'.split(' ').forEach(c => PAIS_SITE[c] = 'fr'); // MA DZ TN MR LB: francês por decisão do Alberto, 26/12/2026, 07h16
+// países com mais de uma das nossas línguas: o aparelho escolhe entre elas; sem sinal, vale a primeira, a mais falada ali
+const DUAS = { CA: ['en', 'fr'], CH: ['en', 'fr'], BE: ['fr', 'en'], PR: ['es', 'en'], GQ: ['es', 'fr', 'pt'], CM: ['fr', 'en'], BI: ['fr', 'en'], MU: ['fr', 'en'], RW: ['en', 'fr'], SC: ['en', 'fr'], VU: ['en', 'fr'] };
+const doAparelho = (al, quais) => al.split(',').map((x, i) => { const [l, ...r] = x.trim().toLowerCase().split(';'), n = parseFloat((r.join(';').match(/q=([\d.]+)/) || [0, 1])[1]); return { l: l.split('-')[0], n, i }; })
+  .filter(x => x.n > 0 && quais.includes(x.l)).sort((a, b) => b.n - a.n || a.i - b.i).map(x => x.l)[0] || quais[0];
+export const linguaDoPais = (pais, al = '') => Object.hasOwn(DUAS, pais) ? doAparelho(al, DUAS[pais]) : Object.hasOwn(PAIS_SITE, pais) ? PAIS_SITE[pais] : 'en';
+// Páginas que o índice da busca só achou em português: ficam sem hreflang até alguém conferir as outras línguas. Conferida: tirar o nome daqui.
+const SO_PT = /^\/historias\/(?:de-volta-as-origens-da-terra|nos-trilhos-da-vida|onca-pintada)$/;
+const FOTO_PADRAO = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/home/mapa-capa-v2-og-1200.jpg'; // página sem foto de compartilhamento
+// páginas de sistema e de uso interno: fora do mapa do site e sem hreflang
+const SEM_MAPA = /^(?:\/(?:en|es|fr))?\/(?:departamentos|especialidades-do-staff|site-styles|product|checkout|order-confirmation|paypal-checkout|search|reframe|photo-sheet-internal|folha-de-fotos-uso-interno|places-data|dados-lugares|em-breve-[a-z0-9]+|401|404)(?:\/|$)/;
+// 3) Fichas da equipe que só têm o nome (Alberto, 26/12/2026, 07h16): abertas às pessoas, fora do Google e do mapa do site.
+// A ficha ganhou texto? Apagar o nome dela desta lista e subir: volta ao mapa e à busca. Mais nada. Quais já podem sair: node ferramentas/seo-2026-12-26/porteiro/fichas.mjs
+const SO_NOME = new Set('adalberto-nunes-da-silva adson-lins alan-de-paula alcides-falanghe ale-dupont alessandra-andrich alessandro-venturini alex-benacon alex-mildenberger alexandre-socci allan-piccinin amandio-palhares amanha-andrich anazelia-tedesco babu-sunuwar barbara-moraes baruc-venditto bruno-vargas cai-yinzhou camila-mata carol-oliveira charles-sampaio chicco-mattos cristian-dimitrius cristiano-muller daniel-rosa daniela-carneiro danilo-ferrero deepak-patidar ed ed-bergsteiger eduardo-nery elias-maio eric-henderson erwan-philippe fabiana-senna fatih-cakaci fernanda-paiva fernando-barros flavio-munaretto-amaral fred-furtado geraldo-wilton glauco-fattore gonzalo-sayavedra goyo-lopez-solares hadi-akkouh haroldo-castro helio-araujo helton-laufer helton-nogas henrique-saldanha hudson-lima ingrid-decker iversen-boscoli jaime-rios jan-pollak janair-siqueira jean-baptiste-gerberon jefferson-costa jiajian-koh jim-davis-almeida jorge-hirose joselle-pinheiro juca-ygarape julio-lobo junia-belfort jyothi-rongala karina-haldrea karina-oliani karol-meyer katia-valadares keli-crixtina kelson-rodrigues ken-surritte krushnaa-patil lemuel-araujo lilian-del-gaudio liz-parkinson lucio-flavo-marini-adorno luiz-trivelatto luzivan-russo-de-oliveira magno-souza magnus-olzon maka marcela-lins marcela-tenorio marcelo-batista-serra marcio-prates marco-brotto marco-brotto-2 marcos-henrique-mascarenhas marcus-delacqua marlon-macarini matias-ola matt-maynard matt-traver mauricio-oliveira melissa-jones michel-zylberberg mike-oshea mila-mikhanovskaia milton-nogueira musa-ibrahim nadine-moosdorf nora-audra odimar-lopez pablo-casado pamela-salinas pati-antunes patricia-almeida paulo-renato-de-carvalho-dias pemba-sherpa priscilla-swellen puana-queiroz rafael-balestieri raj-tamang rangel-andrade reinaldo-figueiredo renata-de-oliveira richard-rasmussen rob-flood rodrigo-yaitul romina-cultrera sandro-abreu sanjib-raj-khanal saulo-giordane sergio-franco sergio-franco-2 sergio-jimenez shafraz-naeem silvio-martins simba-munyambo sonia-paz stella-kleinrath stephanie-vidigal sunil-sharma swellen-fraga sylvio-gomes tania-brotto-haddad tatiana-zanardi tenzin-jamtsho tereza-romero thais-tovar thiago-salles tiago-santa-ritta tim-druett unluer-kocan valter-patrial vanessa-coslop veri-bressane veronica-penido vicente-albanez vitor-braga volker-braun walbert-alcoforado wilfredo-yaconis wuilder-copa'.split(' '));
+// rede de proteção (terceira leitura, 26/12/2026): se uma das peças novas falhar, a página sai como saía antes delas
+const rede = (f, senao) => { try { return f(); } catch (e) { return senao; } };
+const soNome = p => rede(() => { const m = p.match(/^(?:\/(?:en|es|fr))?\/staff\/([^\/]+)\/?$/i); return !!m && SO_NOME.has(m[1].toLowerCase()); }, false);
+const marcaFicha = (r, p) => rede(() => { if (r.status !== 200 || !soNome(p)) return r; const s = new Response(r.body, r); s.headers.set('x-robots-tag', 'noindex, follow'); return s; }, r);
+const etiquetasDeLingua = url => {
+  const b = url.pathname.replace(/^\/(?:en|es|fr)(?=\/|$)/, '').replace(/\/+$/, '');
+  if (SO_PT.test(b) || SEM_MAPA.test(b)) return '';
+  const u = l => ('https://' + OFICIAL + ((l === 'pt' ? '' : '/' + l) + b || '/')).replace(/[<>"]/g, encodeURIComponent).replace(/&/g, '&amp;');
+  // x-default: para quem não fala nenhuma das 4. Nas páginas de dentro, inglês; na entrada, / quando ela escolhe a língua sozinha
+  return ['pt', ...LINGUAS].map(l => [l, u(l)]).concat([['x-default', !b && ENTRADA ? u('pt') : u('en')]]).map(([l, h]) => '<link rel="alternate" hreflang="' + l + '" href="' + h + '">').join('');
+};
+// Entrada depois da abertura. Ordem: robô e pedido sem língua (o Googlebot não manda) leem / em português; clique dentro do site nunca é desviado; depois vale a escolha do menu (was_lg) e, sem ela, a língua do país.
+export function linguaDaEntrada(req, pais) {
+  const h = n => req.headers.get(n) || '', al = h('accept-language');
+  if (ROBO.test(h('user-agent').replace(/Telegram-Android|\bCUBOT/gi, '')) || !al) return 'pt'; // o navegador de dentro do Telegram e os celulares Cubot são gente, não robô
+  if (h('sec-fetch-mode') && h('sec-fetch-mode') !== 'navigate') return 'pt'; // script lendo a página, não uma pessoa chegando
+  let de = ''; try { de = new URL(h('referer')).hostname; } catch (e) {}
+  if (h('sec-fetch-site') === 'same-origin' || ehOficial(de)) return 'pt'; // já estava no site e clicou num link para /
+  const c = h('cookie').match(/(?:^|;\s*)was_lg=(pt|en|es|fr)(?:;|$)/); if (c) return c[1];
+  return linguaDoPais(pais, al);
+}
+const naEntrada = (req, url) => url.pathname === '/' && (req.method === 'GET' || req.method === 'HEAD');
+export function entrada(req, url, pais, ligada = ENTRADA) {
+  if (!ligada || !naEntrada(req, url)) return null;
+  const lg = rede(() => linguaDaEntrada(req, pais), 'pt');
+  return lg === 'pt' ? null : vai('/' + lg + url.search, 302, { 'cache-control': 'private, no-store', vary: 'Cookie, Accept-Language, User-Agent, Referer, Sec-Fetch-Site' });
+}
+// a página / passa a depender de quem chega: o navegador não a guarda (a cópia na borda continua, uma por endereço)
+export function soDele(r, req, url, ligada = ENTRADA) {
+  if (!ligada || !naEntrada(req, url)) return r;
+  return rede(() => { const s = new Response(r.body, r); s.headers.set('cache-control', 'private, no-cache'); return s; }, r);
 }
 
 // Páginas do portal: acrescenta o canonical (se faltar) e a medição com aviso de cookies. Se algo falhar, a página segue como veio.
@@ -122,15 +179,16 @@ export async function semCartoes(r, url) {
 export function completa(r, url, ensaio) {
   if (typeof HTMLRewriter === 'undefined' || r.status !== 200 || !/^text\/html/i.test(r.headers.get('content-type') || '')) return r;
   try {
-    let tem = false;
+    const ficha = soNome(url.pathname); let tem = false, foto = false, linguas = false, outro = false; // outro: o Webflow aponta outro endereço como o principal, ou pede para não indexar
     const canon = 'https://' + OFICIAL + (url.pathname.replace(/\/+$/, '') || '/').replace(/[<>"]/g, encodeURIComponent);
     return new HTMLRewriter()
-      .on('link[rel="canonical"]', { element() { tem = true; } })
-      .on('meta[property="og:image"]', VAZIO).on('meta[property="twitter:image"]', VAZIO).on('a[data-slug]', CARTAO).on('a[href*="/historias/"]', TIRA_HIST)
+      .on('link[rel="canonical"]', { element(e) { tem = true; if ((e.getAttribute('href') || '').replace(/\/+$/, '') !== canon.replace(/\/+$/, '')) outro = true; } })
+      .on('link[rel="alternate"][hreflang]', { element() { linguas = true; } }).on('meta[name="robots"]', { element(e) { if (ficha) e.remove(); else if (/noindex/i.test(e.getAttribute('content') || '')) outro = true; } })
+      .on('meta[property="og:image"]', { element(e) { if ((e.getAttribute('content') || '').trim()) foto = true; else e.remove(); } }).on('meta[property="twitter:image"]', VAZIO).on('a[data-slug]', CARTAO).on('a[href*="/historias/"]', TIRA_HIST)
       .on('nav a[href*="itineraries"], nav a[href*="roteiros"], footer a[href*="itineraries"], footer a[href*="roteiros"], [class*="menu"] a[href*="itineraries"], [class*="menu"] a[href*="roteiros"], [class*="footer"] a[href*="itineraries"], [class*="footer"] a[href*="roteiros"]', TIRA_ROT).on('a[href*="itineraries"], a[href*="roteiros"]', MUDA_ROT) // esta ordem: a segunda troca o endereço
       .on('a[href*="facebook.com/worldadventuresociety" i]', TROCA_FACE).on('script[type="application/ld+json"]', limpaLd()) // 24/12/2026: o Webflow escreve uma etiqueta vazia antes da nossa, e a prévia podia sair sem foto
       .on('img', altDaFoto(url)).on('.wascapa h1.so-leitor', titulo('capa', url)).on('.wasmapa h1.so-leitor', titulo('mapa', url))
-      .on('head', { element(e) { e.onEndTag(f => { if (!tem) f.before('<link rel="canonical" href="' + canon.replace(/&/g, '&amp;') + '">', { html: true }); f.before('<script defer src="' + MEDICAO + '"' + (ensaio ? ' data-ensaio' : '') + '></script>', { html: true }); }); } })
+      .on('head', { element(e) { e.onEndTag(f => { if (!tem) f.before('<link rel="canonical" href="' + canon.replace(/&/g, '&amp;') + '">', { html: true }); if (ficha) f.before('<meta name="robots" content="noindex, follow">', { html: true }); if (HREFLANG && !linguas && !outro && !ficha) f.before(rede(() => etiquetasDeLingua(url), ''), { html: true }); if (!foto) f.before('<meta property="og:image" content="' + FOTO_PADRAO + '">', { html: true }); f.before('<script defer src="' + MEDICAO + '"' + (ensaio ? ' data-ensaio' : '') + '></script>', { html: true }); }); } })
       .transform(r);
   } catch (e) { return r; }
 }
@@ -175,8 +233,25 @@ const semGerais = p => { const m = p.match(GERAIS); return m ? vai(m[1] || '/', 
 // 23/12/2026: as 90 páginas /temas/... do site antigo estão vazias. Quem chega nelas vai para a busca do mesmo tema, e elas saem do mapa do site.
 const VAZIA = /^(\/(?:en|es|fr))?\/temas\/([a-z0-9-]+)\/?$/;
 const semVazia = p => { const m = p.match(VAZIA); return m ? vai((m[1] || '') + '/search?query=' + encodeURIComponent(m[2].replace(/-/g, ' ')), 301, { 'cache-control': 'public, max-age=3600' }) : null; };
+// 26/12/2026: endereços do site antigo que não têm página nem regra no Webflow. Conferidos um a um: ferramentas/seo-2026-12-26/ENDERECOS.md
+// 301 = a mesma página com outro nome. 302 = a mais próxima, enquanto não se decide se a antiga volta.
+const GENTE = '/aventureiros-e-exploradores/';
+const VELHOS = [
+  [/^galerias\/al-andrich-(a-beleza-oculta-da-natureza|santorini)$/, m => '/galerias/alberto-andrich-' + m[1], 301],
+  [/^(?:videos\/(?:alexandre-socci-kaiak(?:-no-vulcao-kilauea)?|teaser-do-programa-kaiak)|galerias-de-videos\/alexandre-socci-videos)$/, () => GENTE + 'alexandre-socci'],
+  [/^(?:videos\/arthur-simoes-e-a-volta-ao-mundo-de-bicicleta|galerias-de-videos\/arthur-simoes-videos)$/, () => GENTE + 'arthur-simoes'],
+  [/^(?:videos\/canyoning-ou-canionismo-por-sanner-moraes|galerias-de-videos\/sanner-moraes-videos)$/, () => GENTE + 'sanner-moraes'],
+  [/^(?:videos\/mundo-por-terra-[a-z0-9-]+|galerias-de-videos\/mundo-por-terra-videos)$/, () => GENTE + 'roy-rudnick-e-michelle-weiss'],
+  [/^galerias-de-videos\/(al-andrich|marcos-palhares|valter-patrial)-videos$/, m => GENTE + m[1]],
+  [/^(?:waslives(?:\/[a-z0-9-]+)?|(?:conteudo|content)\/(?:canal-was|was-channel))$/, () => '/historico-de-atividades/was-inova-com-lives-inspiradoras-conectando-e-promovendo-a-aventura-responsavel'],
+  [/^(?:videos|galerias-de-videos|canal-was)(?:\/[a-z0-9-]+)?$/, () => '/content/film-library'],
+  [/^(?:conteudo|content)\/(?:autores|authors)$/, () => '/world/one-photo-one-story'],
+  [/^aventureiros-e-exploradores\/marlon-macarini$/, () => '/autores/marlon-macarini'],
+  [/^aventureiros-e-exploradores\/(?:bruno-vargas|sabrina-marmirolli-paschoal|thiago-salles|tiago-santa-ritta|vicente-albanez)$/, () => '/world/explorers-and-adventurers'],
+];
+const semVelhos = p => rede(() => { const m = p.match(/^(\/(?:en|es|fr))?\/([a-z0-9-]+(?:\/[a-z0-9-]+)?)\/?$/); if (!m) return null; for (const [re, para, status] of VELHOS) { const v = m[2].match(re); if (v) return vai((m[1] || '') + para(v), status || 302, { 'cache-control': 'public, max-age=3600' }); } return null; }, null);
 const caminho = u => { try { return new URL(u).pathname; } catch (e) { return ''; } };
-export const limpaSitemap = x => x.replace(/<url>[\s\S]*?<\/url>\s*/g, b => { const p = caminho((b.match(/<loc>\s*([^<\s]+)/) || [])[1]); return VAZIA.test(p) || APOIO.test(p) || FORA.test(p) || GERAIS.test(p) || HIST_FORA.test(p) || ROT_FORA.test(p) || (GUIAS !== 'desligado' && guiaRetido(p)) ? '' : b; });
+export const limpaSitemap = x => x.replace(/<url>[\s\S]*?<\/url>\s*/g, b => { const p = caminho((b.match(/<loc>\s*([^<\s]+)/) || [])[1]); return SEM_MAPA.test(p) || soNome(p) || !!semVelhos(p) || VAZIA.test(p) || APOIO.test(p) || FORA.test(p) || GERAIS.test(p) || HIST_FORA.test(p) || ROT_FORA.test(p) || (GUIAS !== 'desligado' && guiaRetido(p)) ? '' : b; });
 async function sitemap(req) {
   const r = await fetch(req); if (r.status !== 200) return r;
   return new Response(limpaSitemap(await r.text()), { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
@@ -216,7 +291,7 @@ export async function porteiro(req, url, agora = Date.now(), ctx) {
     if (p === '/robots.txt') return texto(ROBOTS, 200, { 'cache-control': 'public, max-age=3600' });
     if (COPIA.test(req.headers.get('user-agent') || '')) return texto('403', 403, { 'cache-control': 'no-store' });
     if (p === '/sitemap.xml' && req.method === 'GET') return sitemap(req);
-    return semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || marcaGuia(completa(await semCartoes(await umH1(await pagina(req, url, ctx), url), url), url, false), p);
+    return entrada(req, url, req.cf && req.cf.country) || semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semVelhos(p) || soDele(marcaFicha(marcaGuia(completa(await semCartoes(await umH1(await pagina(req, url, ctx), url), url), url, false), p), p), req, url);
   }
 
   if (p === '/porta/sair') return vai('/', 302, { 'set-cookie': 'was_porta=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax' });
@@ -227,7 +302,8 @@ export async function porteiro(req, url, agora = Date.now(), ctx) {
   }
   const c = (req.headers.get('cookie') || '').match(/(?:^|;\s*)was_porta=([^;]+)/);
   if (c && await confere(c[1])) {
-    const d = semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p); if (d) return d;
+    const d = semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semVelhos(p); if (d) return d;
+    const en = url.searchParams.get('ensaio-lingua'), e = entrada(req, url, en ? en.toUpperCase() : req.cf && req.cf.country, ENTRADA || !!en); if (e) return e; // o link secreto já abre como o site vai abrir; /?ensaio-lingua=FR finge outro país
     const r = completa(await semCartoes(await umH1(url.searchParams.has('ensaio-cache') ? await pagina(req, url, ctx) : await fetch(req), url), url), url, true), s = new Response(r.body, r);
     s.headers.set('x-robots-tag', 'noindex, nofollow');
     s.headers.set('cache-control', 'private, no-store');

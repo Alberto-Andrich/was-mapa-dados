@@ -24,7 +24,7 @@ let bom = 0, ruim = 0; const ok = (n, c, x = '') => { c ? bom++ : (ruim++, conso
 const pede = async (p, modo) => { const r = await mf.dispatchFetch(W + p, { redirect: 'manual', headers: modo === 'depois' ? { 'x-t': 'depois' } : modo === 'link' ? { cookie: 'was_porta=' + K } : {} }); return { s: r.status, l: r.headers.get('location'), t: await r.text(), c: r.headers.get('cache-control') }; };
 const h1s = t => [...t.replace(/<script[\s\S]*?<\/script>|<!--[\s\S]*?-->/g, '').matchAll(/<h1\b[^>]*>([\s\S]*?)<\/h1>/g)].map(m => m[1].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim());
 // tira o que o porteiro acrescenta: tem de sobrar o HTML de origem, letra por letra
-const volta = t => t.replace(/<style>html h1:where[\s\S]*?<\/style>/, '').replace(/<link rel="canonical"[^>]*><script defer src="\/v1\/site\/medicao[^>]*><\/script>/, '');
+const volta = t => t.replace(/<style>html h1:where[\s\S]*?<\/style>/, '').replace('<meta property="og:image" content="https://was-mapa-dados.albertoandrich.workers.dev/v1/home/mapa-capa-v2-og-1200.jpg">', '').replace(/<link rel="canonical"[^>]*><script defer src="\/v1\/site\/medicao[^>]*><\/script>/, '');
 try {
   for (const modo of ['link', 'depois', 'depois']) for (const [p, txt] of [['/downloads/was-logo', 'Clique na imagem para baixar o logo da WAS'], ['/downloads/was-logo/', null], ['/es/downloads/was-logo', 'Clique na imagem para baixar o logo da WAS'],
     ['/world/explorers-and-adventurers', 'Exploradores e Aventureiros'], ['/fr/world/explorers-and-adventurers', 'Explorateurs et aventuriers'], ['/about/activity-history', 'Histórico DE Atividades'], ['/en/about/activity-history', 'Histórico DE Atividades']]) {

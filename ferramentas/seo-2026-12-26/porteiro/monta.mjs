@@ -34,8 +34,10 @@ const SEM_MAPA = /^(?:\\/(?:en|es|fr))?\\/(?:departamentos|especialidades-do-sta
 // 3) Fichas da equipe que só têm o nome (Alberto, 26/12/2026, 07h16): abertas às pessoas, fora do Google e do mapa do site.
 // A ficha ganhou texto? Apagar o nome dela desta lista e subir: volta ao mapa e à busca. Mais nada. Quais já podem sair: node ferramentas/seo-2026-12-26/porteiro/fichas.mjs
 const SO_NOME = new Set('${FICHAS.join(' ')}'.split(' '));
-const soNome = p => { const m = p.match(/^(?:\\/(?:en|es|fr))?\\/staff\\/([^\\/]+)\\/?$/i); return !!m && SO_NOME.has(m[1].toLowerCase()); };
-const marcaFicha = (r, p) => { if (r.status !== 200 || !soNome(p)) return r; const s = new Response(r.body, r); s.headers.set('x-robots-tag', 'noindex, follow'); return s; };
+// rede de proteção (terceira leitura, 26/12/2026): se uma das peças novas falhar, a página sai como saía antes delas
+const rede = (f, senao) => { try { return f(); } catch (e) { return senao; } };
+const soNome = p => rede(() => { const m = p.match(/^(?:\\/(?:en|es|fr))?\\/staff\\/([^\\/]+)\\/?$/i); return !!m && SO_NOME.has(m[1].toLowerCase()); }, false);
+const marcaFicha = (r, p) => rede(() => { if (r.status !== 200 || !soNome(p)) return r; const s = new Response(r.body, r); s.headers.set('x-robots-tag', 'noindex, follow'); return s; }, r);
 const etiquetasDeLingua = url => {
   const b = url.pathname.replace(/^\\/(?:en|es|fr)(?=\\/|$)/, '').replace(/\\/+$/, '');
   if (SO_PT.test(b) || SEM_MAPA.test(b)) return '';
@@ -56,13 +58,13 @@ export function linguaDaEntrada(req, pais) {
 const naEntrada = (req, url) => url.pathname === '/' && (req.method === 'GET' || req.method === 'HEAD');
 export function entrada(req, url, pais, ligada = ENTRADA) {
   if (!ligada || !naEntrada(req, url)) return null;
-  const lg = linguaDaEntrada(req, pais);
+  const lg = rede(() => linguaDaEntrada(req, pais), 'pt');
   return lg === 'pt' ? null : vai('/' + lg + url.search, 302, { 'cache-control': 'private, no-store', vary: 'Cookie, Accept-Language, User-Agent, Referer, Sec-Fetch-Site' });
 }
 // a página / passa a depender de quem chega: o navegador não a guarda (a cópia na borda continua, uma por endereço)
 export function soDele(r, req, url, ligada = ENTRADA) {
   if (!ligada || !naEntrada(req, url)) return r;
-  const s = new Response(r.body, r); s.headers.set('cache-control', 'private, no-cache'); return s;
+  return rede(() => { const s = new Response(r.body, r); s.headers.set('cache-control', 'private, no-cache'); return s; }, r);
 }
 
 // Páginas do portal: acrescenta o canonical`);
@@ -71,7 +73,7 @@ export function soDele(r, req, url, ligada = ENTRADA) {
 troca("    let tem = false;\n", "    const ficha = soNome(url.pathname); let tem = false, foto = false, linguas = false, outro = false; // outro: o Webflow aponta outro endereço como o principal, ou pede para não indexar\n");
 troca(".on('link[rel=\"canonical\"]', { element() { tem = true; } })", ".on('link[rel=\"canonical\"]', { element(e) { tem = true; if ((e.getAttribute('href') || '').replace(/\\/+$/, '') !== canon.replace(/\\/+$/, '')) outro = true; } })\n      .on('link[rel=\"alternate\"][hreflang]', { element() { linguas = true; } }).on('meta[name=\"robots\"]', { element(e) { if (ficha) e.remove(); else if (/noindex/i.test(e.getAttribute('content') || '')) outro = true; } })");
 troca(".on('meta[property=\"og:image\"]', VAZIO)", ".on('meta[property=\"og:image\"]', { element(e) { if ((e.getAttribute('content') || '').trim()) foto = true; else e.remove(); } })");
-troca("f.before('<script defer src=\"' + MEDICAO", "if (ficha) f.before('<meta name=\"robots\" content=\"noindex, follow\">', { html: true }); if (HREFLANG && !linguas && !outro && !ficha) f.before(etiquetasDeLingua(url), { html: true }); if (!foto) f.before('<meta property=\"og:image\" content=\"' + FOTO_PADRAO + '\">', { html: true }); f.before('<script defer src=\"' + MEDICAO");
+troca("f.before('<script defer src=\"' + MEDICAO", "if (ficha) f.before('<meta name=\"robots\" content=\"noindex, follow\">', { html: true }); if (HREFLANG && !linguas && !outro && !ficha) f.before(rede(() => etiquetasDeLingua(url), ''), { html: true }); if (!foto) f.before('<meta property=\"og:image\" content=\"' + FOTO_PADRAO + '\">', { html: true }); f.before('<script defer src=\"' + MEDICAO");
 
 // 1) endereços do site antigo
 troca("const caminho = u =>", `// 26/12/2026: endereços do site antigo que não têm página nem regra no Webflow. Conferidos um a um: ferramentas/seo-2026-12-26/ENDERECOS.md
@@ -90,7 +92,7 @@ const VELHOS = [
   [/^aventureiros-e-exploradores\\/marlon-macarini$/, () => '/autores/marlon-macarini'],
   [/^aventureiros-e-exploradores\\/(?:bruno-vargas|sabrina-marmirolli-paschoal|thiago-salles|tiago-santa-ritta|vicente-albanez)$/, () => '/world/explorers-and-adventurers'],
 ];
-const semVelhos = p => { const m = p.match(/^(\\/(?:en|es|fr))?\\/([a-z0-9-]+(?:\\/[a-z0-9-]+)?)\\/?$/); if (!m) return null; for (const [re, para, status] of VELHOS) { const v = m[2].match(re); if (v) return vai((m[1] || '') + para(v), status || 302, { 'cache-control': 'public, max-age=3600' }); } return null; };
+const semVelhos = p => rede(() => { const m = p.match(/^(\\/(?:en|es|fr))?\\/([a-z0-9-]+(?:\\/[a-z0-9-]+)?)\\/?$/); if (!m) return null; for (const [re, para, status] of VELHOS) { const v = m[2].match(re); if (v) return vai((m[1] || '') + para(v), status || 302, { 'cache-control': 'public, max-age=3600' }); } return null; }, null);
 const caminho = u =>`);
 // 3) mapa do site
 troca("return VAZIA.test(p) || APOIO.test(p)", "return SEM_MAPA.test(p) || soNome(p) || !!semVelhos(p) || VAZIA.test(p) || APOIO.test(p)");
