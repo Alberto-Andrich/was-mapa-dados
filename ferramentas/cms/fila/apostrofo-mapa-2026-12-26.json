@@ -1,0 +1,150 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Apostrofo reto quebrava o data-mm (o mapa nao abria). Teste, trava, gravar.",
+ "itens": [
+  {
+   "id": "6b27d0d4c46ad96859f81509",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "saint-helena-island",
+   "lingua": "pt",
+   "trocas": [
+    {
+     "antes": ",\"Diana's Peak\",\"poi\"]",
+     "depois": ",\"Diana’s Peak\",\"poi\"]"
+    }
+   ]
+  },
+  {
+   "id": "6b27d0d4c46ad96859f81509",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "saint-helena-island",
+   "lingua": "en",
+   "trocas": [
+    {
+     "antes": ",\"Diana's Peak\",\"poi\"]",
+     "depois": ",\"Diana’s Peak\",\"poi\"]"
+    }
+   ]
+  },
+  {
+   "id": "6b27d0d4c46ad96859f81509",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "saint-helena-island",
+   "lingua": "es",
+   "trocas": [
+    {
+     "antes": ",\"Diana's Peak\",\"poi\"]",
+     "depois": ",\"Diana’s Peak\",\"poi\"]"
+    }
+   ]
+  },
+  {
+   "id": "6b27d0d4c46ad96859f81509",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "saint-helena-island",
+   "lingua": "fr",
+   "trocas": [
+    {
+     "antes": ",\"Diana's Peak\",\"poi\"]",
+     "depois": ",\"Diana’s Peak\",\"poi\"]"
+    }
+   ]
+  },
+  {
+   "id": "6b27d37141363cf07908bbcb",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mayotte",
+   "lingua": "pt",
+   "trocas": [
+    {
+     "antes": ",\"N'Gouja\",\"poi\"]",
+     "depois": ",\"N’Gouja\",\"poi\"]"
+    }
+   ]
+  },
+  {
+   "id": "6b27d37141363cf07908bbcb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mayotte",
+   "lingua": "en",
+   "trocas": [
+    {
+     "antes": ",\"N'Gouja\",\"poi\"]",
+     "depois": ",\"N’Gouja\",\"poi\"]"
+    }
+   ]
+  },
+  {
+   "id": "6b27d37141363cf07908bbcb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mayotte",
+   "lingua": "es",
+   "trocas": [
+    {
+     "antes": ",\"N'Gouja\",\"poi\"]",
+     "depois": ",\"N’Gouja\",\"poi\"]"
+    }
+   ]
+  },
+  {
+   "id": "6b27d37141363cf07908bbcb",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mayotte",
+   "lingua": "fr",
+   "trocas": [
+    {
+     "antes": ",\"N'Gouja\",\"poi\"]",
+     "depois": ",\"N’Gouja\",\"poi\"]"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe914",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "giants-causeway",
+   "lingua": "pt",
+   "trocas": [
+    {
+     "antes": ",55.2408,\"Giant's Causeway\"]",
+     "depois": ",55.2408,\"Giant’s Causeway\"]"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe914",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "giants-causeway",
+   "lingua": "en",
+   "trocas": [
+    {
+     "antes": ",55.2408,\"Giant's Causeway\"]",
+     "depois": ",55.2408,\"Giant’s Causeway\"]"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe914",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "giants-causeway",
+   "lingua": "es",
+   "trocas": [
+    {
+     "antes": ",55.2408,\"Giant's Causeway\"]",
+     "depois": ",55.2408,\"Giant’s Causeway\"]"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe914",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "giants-causeway",
+   "lingua": "fr",
+   "trocas": [
+    {
+     "antes": ",55.2408,\"Giant's Causeway\"]",
+     "depois": ",55.2408,\"Giant’s Causeway\"]"
+    }
+   ]
+  }
+ ]
+}
