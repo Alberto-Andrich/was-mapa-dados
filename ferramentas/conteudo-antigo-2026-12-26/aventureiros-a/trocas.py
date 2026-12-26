@@ -15,26 +15,26 @@ T['silvio-martins'] = [
 ('Entra a função com fonte de fora (InfoCIRM, Mercado & Eventos); sai a repetição "volta... de volta"', {
  'pt': ("manter os pesquisadores bem, em lugares inóspitos, até a volta do navio e dos helicópteros que os levariam de volta.", "manter os pesquisadores bem, em lugares inóspitos, até o retorno do navio e dos helicópteros que iriam buscá-los. É uma tarefa que o Proantar confia a alpinistas, muitos deles do Clube Alpino Paulista. Em março de 2010, a imprensa de turismo noticiou que ele participaria de mais uma missão naquele ano."),
  'en': ("keeping researchers well in inhospitable places until the ship and helicopters came back to pick them up.", "keeping researchers well in inhospitable places until the ship and helicopters came back to pick them up. Proantar entrusts this task to mountaineers, many of them from the Clube Alpino Paulista. In March 2010, the travel trade press reported that he would join another mission that year."),
- 'es': ("en lugares inhóspitos hasta que volvieran el buque y los helicópteros a buscarlos.", "en lugares inhóspitos hasta que volvieran el buque y los helicópteros a buscarlos. Es una tarea que el Proantar confía a montañistas, muchos de ellos del Clube Alpino Paulista. En marzo de 2010, la prensa de turismo informó que participaría en una misión más ese año."),
+ 'es': ("en lugares inhóspitos hasta que volvieran el buque y los helicópteros a buscarlos.", "en lugares inhóspitos hasta que volvieran el buque y los helicópteros a buscarlos. Es una tarea que el Proantar confía a montañistas, muchos de ellos del Clube Alpino Paulista. En marzo de 2010, la prensa de turismo informó que participaría en una nueva misión ese año."),
  'fr': ("dans des lieux inhospitaliers jusqu’au retour du navire et des hélicoptères venus les chercher.", "dans des lieux inhospitaliers jusqu’au retour du navire et des hélicoptères venus les chercher. Le Proantar confie cette tâche à des alpinistes, dont beaucoup viennent du Clube Alpino Paulista. En mars 2010, la presse du tourisme annonçait qu’il participerait à une nouvelle mission cette année-là.")}),
 ('Título de seção sem o superlativo', {
  'pt': (">Pioneiro na Trilha Inca<", ">Na Trilha Inca<"), 'en': (">A pioneer on the Inca Trail<", ">On the Inca Trail<"),
  'es': (">Pionero en el Camino Inca<", ">En el Camino Inca<"), 'fr': (">Un pionnier du Chemin de l’Inca<", ">Sur le Chemin de l’Inca<")}),
 (SEG + ', no corpo; "centenas de viagens" também', {
- 'pt': ("Silvio foi um dos pioneiros em levar brasileiros para percorrer a famosa Trilha Inca, no Peru. Desde então fez centenas de viagens a esse país vizinho, guiando", "Silvio conta que foi um dos pioneiros em levar brasileiros para percorrer a famosa Trilha Inca, no Peru. Desde então, segundo ele, fez centenas de viagens a esse país vizinho, guiando"),
- 'en': ("Silvio was one of the pioneers in taking Brazilians to hike the famous Inca Trail in Peru. Since then he has made hundreds of trips to this neighbouring country, guiding", "Silvio says he was one of the pioneers in taking Brazilians to hike the famous Inca Trail in Peru. Since then, by his account, he has made hundreds of trips to this neighbouring country, guiding"),
- 'es': ("Silvio fue uno de los pioneros en llevar brasileños a recorrer el famoso Camino Inca, en Perú. Desde entonces hizo cientos de viajes a este país vecino, guiando", "Silvio cuenta que fue uno de los pioneros en llevar a brasileños a recorrer el famoso Camino Inca, en Perú. Desde entonces, según él, hizo cientos de viajes a este país vecino, guiando"),
- 'fr': ("Silvio a été l’un des pionniers à emmener des Brésiliens sur le célèbre Chemin de l’Inca, au Pérou. Depuis, il a fait des centaines de voyages dans ce pays voisin, guidant", "Silvio raconte avoir été l’un des premiers à emmener des Brésiliens sur le célèbre Chemin de l’Inca, au Pérou. Depuis, selon lui, il a fait des centaines de voyages dans ce pays voisin, guidant")}),
-(SEG + ', no ponto do mapa', {
- 'pt': ("Silvio foi um dos pioneiros em levar brasileiros para percorrer a Trilha Inca e já fez", "Silvio foi, segundo ele, um dos pioneiros em levar brasileiros para percorrer a Trilha Inca e já fez"),
- 'en': ("Silvio was one of the pioneers in taking Brazilians to hike the Inca Trail and has made", "Silvio was, by his own account, one of the pioneers in taking Brazilians to hike the Inca Trail and has made"),
- 'es': ("Silvio fue uno de los pioneros en llevar brasileños a recorrer el Camino Inca y ya hizo", "Silvio fue, según él, uno de los pioneros en llevar a brasileños a recorrer el Camino Inca y ya hizo"),
- 'fr': ("Silvio a été l’un des pionniers à emmener des Brésiliens sur le Chemin de l’Inca et a fait", "Silvio a été, selon lui, l’un des premiers à emmener des Brésiliens sur le Chemin de l’Inca et a fait")}),
-(SEG + ', na linha do tempo', {
- 'pt': ("Um dos pioneiros em levar brasileiros à Trilha Inca; centenas de viagens ao país.", "Leva brasileiros à Trilha Inca, segundo ele como um dos pioneiros; centenas de viagens ao país."),
- 'en': ("One of the pioneers in taking Brazilians to the Inca Trail; hundreds of trips to the country.", "Takes Brazilians to the Inca Trail, by his account as one of the pioneers; hundreds of trips to the country."),
- 'es': ("Uno de los pioneros en llevar brasileños al Camino Inca; cientos de viajes al país.", "Lleva a brasileños al Camino Inca, según él como uno de los pioneros; cientos de viajes al país."),
- 'fr': ("L’un des pionniers à emmener des Brésiliens sur le Chemin de l’Inca ; des centaines de voyages dans le pays.", "Emmène des Brésiliens sur le Chemin de l’Inca, selon lui parmi les premiers ; des centaines de voyages dans le pays.")}),
+ 'pt': ("Silvio foi um dos pioneiros em levar brasileiros para percorrer a famosa Trilha Inca, no Peru. Desde então fez centenas de viagens a esse país vizinho, guiando", "Silvio conta que foi um dos pioneiros em levar brasileiros para percorrer a famosa Trilha Inca, no Peru, e que desde então fez centenas de viagens a esse país vizinho, guiando"),
+ 'en': ("Silvio was one of the pioneers in taking Brazilians to hike the famous Inca Trail in Peru. Since then he has made hundreds of trips to this neighbouring country, guiding", "Silvio says he was one of the pioneers in taking Brazilians to hike the famous Inca Trail in Peru, and that he has since made hundreds of trips to this neighbouring country, guiding"),
+ 'es': ("Silvio fue uno de los pioneros en llevar brasileños a recorrer el famoso Camino Inca, en Perú. Desde entonces hizo cientos de viajes a este país vecino, guiando", "Silvio cuenta que fue uno de los pioneros en llevar a brasileños a recorrer el famoso Camino Inca, en Perú, y que desde entonces hizo cientos de viajes a este país vecino, guiando"),
+ 'fr': ("Silvio a été l’un des pionniers à emmener des Brésiliens sur le célèbre Chemin de l’Inca, au Pérou. Depuis, il a fait des centaines de voyages dans ce pays voisin, guidant", "Silvio raconte avoir été l’un des premiers à emmener des Brésiliens sur le célèbre Chemin de l’Inca, au Pérou, et avoir fait depuis des centaines de voyages dans ce pays voisin, guidant")}),
+('Sai o "pioneiro" do ponto do mapa; a abertura e o corpo já dizem, com "segundo ele"', {
+ 'pt': ("Silvio foi um dos pioneiros em levar brasileiros para percorrer a Trilha Inca e já fez", "Silvio levou brasileiros para percorrer a Trilha Inca e já fez"),
+ 'en': ("Silvio was one of the pioneers in taking Brazilians to hike the Inca Trail and has made", "Silvio has taken Brazilians to hike the Inca Trail and has made"),
+ 'es': ("Silvio fue uno de los pioneros en llevar brasileños a recorrer el Camino Inca y ya hizo", "Silvio llevó a brasileños a recorrer el Camino Inca y ya hizo"),
+ 'fr': ("Silvio a été l’un des pionniers à emmener des Brésiliens sur le Chemin de l’Inca et a fait", "Silvio a emmené des Brésiliens sur le Chemin de l’Inca et a fait")}),
+('Sai o "pioneiro" da linha do tempo, pelo mesmo motivo', {
+ 'pt': ("Um dos pioneiros em levar brasileiros à Trilha Inca; centenas de viagens ao país.", "Leva brasileiros à Trilha Inca e faz centenas de viagens ao país."),
+ 'en': ("One of the pioneers in taking Brazilians to the Inca Trail; hundreds of trips to the country.", "Takes Brazilians to the Inca Trail and makes hundreds of trips to the country."),
+ 'es': ("Uno de los pioneros en llevar brasileños al Camino Inca; cientos de viajes al país.", "Lleva a brasileños al Camino Inca y hace cientos de viajes al país."),
+ 'fr': ("L’un des pionniers à emmener des Brésiliens sur le Chemin de l’Inca ; des centaines de voyages dans le pays.", "Emmène des Brésiliens sur le Chemin de l’Inca et fait des centaines de voyages dans le pays.")}),
 ('Descrição nos dados estruturados, igual à nova descrição de busca', {
  'pt': ("e foi pioneiro em levar brasileiros à Trilha Inca.\"", "e levou brasileiros à Trilha Inca, no Peru.\""),
  'en': ("and pioneered Inca Trail trips for Brazilians.\"", "and led Brazilians on Peru’s Inca Trail.\""),
@@ -63,20 +63,20 @@ T['fernando-barros'] = [
  'es': ("después de años de senderos y acampadas.", "después de años de senderos y acampadas. Subir tan alto exige preparación y aclimatación gradual: el mal de altura puede matar."),
  'fr': ("après des années de sentiers et de bivouacs.", "après des années de sentiers et de bivouacs. Monter si haut demande de la préparation et une acclimatation progressive : le mal des montagnes peut tuer.")}),
 ('Superlativo sem fonte ("das mais bonitas e duras do mundo"); a prova de 7 dias acaba em 2026 e passa a 5 (site da prova)', {
- 'pt': ("uma competição de mountain bike de sete dias considerada uma das provas de single track mais bonitas e duras do mundo.", "uma competição de mountain bike por etapas que durou sete dias até a edição de 2026, conhecida pelas trilhas estreitas (single track)."),
- 'en': ("a seven-day mountain bike race considered one of the most beautiful and toughest single-track events in the world.", "a mountain bike stage race that ran for seven days up to its 2026 edition, known for its single track."),
- 'es': ("una competición de bicicleta de montaña de siete días considerada una de las pruebas de single track más bellas y duras del mundo.", "una competición de bicicleta de montaña por etapas que duró siete días hasta la edición de 2026, conocida por sus senderos estrechos (single track)."),
- 'fr': ("une course de VTT de sept jours considérée comme l’une des plus belles et des plus dures épreuves de single track au monde.", "une course de VTT par étapes qui a duré sept jours jusqu’à l’édition 2026, connue pour ses sentiers étroits (single track).")}),
+ 'pt': ("uma competição de mountain bike de sete dias considerada uma das provas de single track mais bonitas e duras do mundo.", "uma competição de mountain bike por etapas, conhecida pelas trilhas estreitas (single track). Até 2026, a prova durava sete dias."),
+ 'en': ("a seven-day mountain bike race considered one of the most beautiful and toughest single-track events in the world.", "a mountain bike stage race known for its single track. Until 2026 it lasted seven days."),
+ 'es': ("una competición de bicicleta de montaña de siete días considerada una de las pruebas de single track más bellas y duras del mundo.", "una competición de bicicleta de montaña por etapas, conocida por sus senderos estrechos (single track). Hasta 2026, la prueba duraba siete días."),
+ 'fr': ("une course de VTT de sept jours considérée comme l’une des plus belles et des plus dures épreuves de single track au monde.", "une course de VTT par étapes, connue pour ses sentiers étroits (single track). Jusqu’en 2026, l’épreuve durait sept jours.")}),
 ('Superlativo sem fonte ("melhores lugares do mundo")', {
  'pt': ("Fernando mergulhou em alguns dos melhores lugares do mundo:", "Fernando já mergulhou em lugares muito diferentes:"),
  'en': ("Fernando has dived in some of the world’s best places:", "Fernando has dived in very different places:"),
  'es': ("Fernando buceó en algunos de los mejores lugares del mundo:", "Fernando buceó en lugares muy distintos:"),
  'fr': ("Fernando a plongé dans certains des plus beaux sites du monde :", "Fernando a plongé dans des lieux très différents :")}),
 ('Frase de segurança que faltava (regra do parque)', {
- 'pt': ("com 15 graus negativos do lado de fora.", "com 15 graus negativos do lado de fora. Ali a água fica entre 2 e 4 °C, e o parque exige certificado de mergulho e de roupa seca, ou prova de dez mergulhos com ela nos últimos dois anos."),
- 'en': ("in midwinter, at minus 15 degrees outside.", "in midwinter, at minus 15 degrees outside. The water there stays between 2 and 4 °C, and the park requires a diving licence plus a drysuit certificate, or proof of ten drysuit dives in the last two years."),
- 'es': ("en pleno invierno, a 15 grados bajo cero afuera.", "en pleno invierno, a 15 grados bajo cero afuera. Allí el agua está entre 2 y 4 °C, y el parque exige certificado de buceo y de traje seco, o prueba de diez inmersiones con él en los últimos dos años."),
- 'fr': ("en plein hiver, par moins 15 degrés à l’extérieur.", "en plein hiver, par moins 15 degrés à l’extérieur. L’eau y reste entre 2 et 4 °C, et le parc exige un brevet de plongée et de combinaison étanche, ou la preuve de dix plongées avec celle-ci au cours des deux dernières années.")}),
+ 'pt': ("com 15 graus negativos do lado de fora.", "com 15 graus negativos do lado de fora. Ali a água fica entre 2 e 4 °C, e o parque exige certificado de mergulho de todos. Para a roupa seca, pede outro certificado ou a prova de dez mergulhos com ela nos últimos dois anos."),
+ 'en': ("in midwinter, at minus 15 degrees outside.", "in midwinter, at minus 15 degrees outside. The water there stays between 2 and 4 °C, and the park requires every diver to hold a diving licence. For the drysuit, it asks for a separate certificate or proof of ten drysuit dives in the last two years."),
+ 'es': ("en pleno invierno, a 15 grados bajo cero afuera.", "en pleno invierno, a 15 grados bajo cero afuera. Allí el agua está entre 2 y 4 °C, y el parque exige a todos el certificado de buceo. Para el traje seco, pide otro certificado o la prueba de diez inmersiones con él en los últimos dos años."),
+ 'fr': ("en plein hiver, par moins 15 degrés à l’extérieur.", "en plein hiver, par moins 15 degrés à l’extérieur. L’eau y reste entre 2 et 4 °C, et le parc exige de tous un brevet de plongée. Pour la combinaison étanche, il demande un autre certificat ou la preuve de dix plongées avec elle au cours des deux dernières années.")}),
 ('Privacidade: gravidez da esposa é dado de saúde e de família', {
  'pt': ("passou quatro meses na estrada com a esposa grávida e percorreu", "passou quatro meses na estrada com a esposa e percorreu"),
  'en': ("he spent four months on the road with his pregnant wife and covered", "he spent four months on the road with his wife and covered"),
@@ -106,31 +106,31 @@ T['alcides-falanghe-e-tatiana-zanardi'] = [
  'es': ("Alcides Falanghe es uno de los fotógrafos subacuáticos más premiados de Brasil.", "Alcides Falanghe es fotógrafo subacuático y, según la pareja, uno de los más premiados de Brasil."),
  'fr': ("Alcides Falanghe est l’un des photographes sous-marins les plus primés du Brésil.", "Alcides Falanghe est photographe sous-marin et, selon le couple, l’un des plus primés du Brésil.")}),
 ('A indicação não tem fonte de fora; "prêmio mais importante do mundo" sai', {
- 'pt': ("Em 2013 foi o único brasileiro indicado ao Hall of Fame do DEMA Awards, considerado o prêmio mais importante do mergulho no mundo.", "Segundo o casal, em 2013 ele foi o único brasileiro indicado ao Hall of Fame da DEMA, a associação da indústria do mergulho."),
- 'en': ("In 2013 he was the only Brazilian nominated for the DEMA Awards Hall of Fame, regarded as the most important prize in diving worldwide.", "According to the couple, in 2013 he was the only Brazilian nominated for the Hall of Fame of DEMA, the diving industry association."),
- 'es': ("En 2013 fue el único brasileño nominado al Hall of Fame de los DEMA Awards, considerado el premio más importante del buceo en el mundo.", "Según la pareja, en 2013 fue el único brasileño nominado al Hall of Fame de la DEMA, la asociación de la industria del buceo."),
- 'fr': ("En 2013, il a été le seul Brésilien nommé au Hall of Fame des DEMA Awards, considéré comme le prix le plus important de la plongée dans le monde.", "Selon le couple, il a été en 2013 le seul Brésilien nommé au Hall of Fame de la DEMA, l’association de l’industrie de la plongée.")}),
+ 'pt': ("Em 2013 foi o único brasileiro indicado ao Hall of Fame do DEMA Awards, considerado o prêmio mais importante do mergulho no mundo.", "Em 2013, conta o casal, ele foi o único brasileiro indicado ao Hall of Fame da DEMA, a associação da indústria do mergulho."),
+ 'en': ("In 2013 he was the only Brazilian nominated for the DEMA Awards Hall of Fame, regarded as the most important prize in diving worldwide.", "In 2013, the couple say, he was the only Brazilian nominated for the Hall of Fame of DEMA, the diving industry association."),
+ 'es': ("En 2013 fue el único brasileño nominado al Hall of Fame de los DEMA Awards, considerado el premio más importante del buceo en el mundo.", "En 2013, cuenta la pareja, fue el único brasileño nominado al Hall of Fame de la DEMA, la asociación de la industria del buceo."),
+ 'fr': ("En 2013, il a été le seul Brésilien nommé au Hall of Fame des DEMA Awards, considéré comme le prix le plus important de la plongée dans le monde.", "En 2013, raconte le couple, il a été le seul Brésilien proposé pour le Hall of Fame de la DEMA, l’association de l’industrie de la plongée.")}),
 ('Idem, na linha do tempo', {
  'pt': ("Alcides é o único brasileiro indicado ao Hall of Fame do DEMA Awards.", "Alcides é indicado ao Hall of Fame da DEMA, segundo o casal."),
  'en': ("Alcides is the only Brazilian nominated for the DEMA Awards Hall of Fame.", "Alcides is nominated for the DEMA Hall of Fame, according to the couple."),
  'es': ("Alcides es el único brasileño nominado al Hall of Fame de los DEMA Awards.", "Alcides es nominado al Hall of Fame de la DEMA, según la pareja."),
- 'fr': ("Alcides est le seul Brésilien nommé au Hall of Fame des DEMA Awards.", "Alcides est nommé au Hall of Fame de la DEMA, selon le couple.")}),
+ 'fr': ("Alcides est le seul Brésilien nommé au Hall of Fame des DEMA Awards.", "Alcides est proposé pour le Hall of Fame de la DEMA, selon le couple.")}),
 ('Nome completo da ABETA (site do Ministério do Turismo)', {
  'pt': ("a Associação Brasileira das Empresas de Turismo de Aventura,", "a Associação Brasileira das Empresas de Ecoturismo e Turismo de Aventura,"),
  'en': ("the Brazilian Association of Adventure Tourism Companies,", "the Brazilian Association of Ecotourism and Adventure Tourism Companies,"),
  'es': ("la Asociación Brasileña de Empresas de Turismo de Aventura,", "la Asociación Brasileña de Empresas de Ecoturismo y Turismo de Aventura,"),
  'fr': ("l’Association brésilienne des entreprises de tourisme d’aventure,", "l’Association brésilienne des entreprises d’écotourisme et de tourisme d’aventure,")}),
-('Espanhol: faltava "otros"', {'es': ("de varias regiones de Brasil y de más de 40 países.", "de varias regiones de Brasil y de más de otros 40 países.")}),
+('Espanhol: faltava "otros"', {'es': ("de varias regiones de Brasil y de más de 40 países.", "de varias regiones de Brasil y de más de 40 países del exterior.")}),
 ('Superlativo só do perfil: vira "segundo o casal"', {
- 'pt': ("é rescue diver e cinegrafista submarina, uma das pioneiras no Brasil das imagens submarinas em 3D.", "é rescue diver e cinegrafista submarina e, segundo o casal, uma das pioneiras no Brasil das imagens submarinas em 3D."),
- 'en': ("she is a rescue diver and camerawoman, one of Brazil’s pioneers of 3D underwater imagery.", "she is a rescue diver and camerawoman and, according to the couple, one of Brazil’s pioneers of 3D underwater imagery."),
- 'es': ("es rescue diver y camarógrafa submarina, una de las pioneras en Brasil de las imágenes submarinas en 3D.", "es rescue diver y camarógrafa submarina y, según la pareja, una de las pioneras en Brasil de las imágenes submarinas en 3D."),
- 'fr': ("elle est rescue diver et camérawoman, l’une des pionnières au Brésil de l’image sous-marine en 3D.", "elle est rescue diver et camérawoman et, selon le couple, l’une des pionnières au Brésil de l’image sous-marine en 3D.")}),
+ 'pt': ("é rescue diver e cinegrafista submarina, uma das pioneiras no Brasil das imagens submarinas em 3D.", "é rescue diver e cinegrafista submarina, e se apresenta como uma das pioneiras no Brasil das imagens submarinas em 3D."),
+ 'en': ("she is a rescue diver and camerawoman, one of Brazil’s pioneers of 3D underwater imagery.", "she is a rescue diver and camerawoman, and describes herself as one of Brazil’s pioneers of 3D underwater imagery."),
+ 'es': ("es rescue diver y camarógrafa submarina, una de las pioneras en Brasil de las imágenes submarinas en 3D.", "es rescue diver y camarógrafa submarina, y se presenta como una de las pioneras en Brasil de las imágenes submarinas en 3D."),
+ 'fr': ("elle est rescue diver et camérawoman, l’une des pionnières au Brésil de l’image sous-marine en 3D.", "elle est rescue diver et camérawoman, et se présente comme l’une des pionnières au Brésil de l’image sous-marine en 3D.")}),
 ('Era convite para comprar viagem, sem prova de que a oferta continua', {
- 'pt': ("para o congresso online Velejando pelo Mundo, e quem quiser pode passar uma semana a bordo com eles pelo Ocean Eyes Experience.", "para o congresso online Velejando pelo Mundo e criou o Ocean Eyes Experience, de viagens de uma semana a bordo."),
+ 'pt': ("para o congresso online Velejando pelo Mundo, e quem quiser pode passar uma semana a bordo com eles pelo Ocean Eyes Experience.", "para o congresso online Velejando pelo Mundo e criou o Ocean Eyes Experience, com viagens de uma semana a bordo."),
  'en': ("(Sailing the World), and anyone can spend a week on board with them through Ocean Eyes Experience.", "(Sailing the World) and created Ocean Eyes Experience, offering week-long trips on board."),
- 'es': ("(Navegando por el mundo), y quien quiera puede pasar una semana a bordo con ellos con el Ocean Eyes Experience.", "(Navegando por el mundo) y creó Ocean Eyes Experience, de viajes de una semana a bordo."),
- 'fr': ("(Naviguer autour du monde), et chacun peut passer une semaine à bord avec eux grâce à Ocean Eyes Experience.", "(Naviguer autour du monde) et créé Ocean Eyes Experience, des voyages d’une semaine à bord.")}),
+ 'es': ("(Navegando por el mundo), y quien quiera puede pasar una semana a bordo con ellos con el Ocean Eyes Experience.", "(Navegando por el mundo) y creó Ocean Eyes Experience, con viajes de una semana a bordo."),
+ 'fr': ("(Naviguer autour du monde), et chacun peut passer une semaine à bord avec eux grâce à Ocean Eyes Experience.", "(Naviguer autour du monde) et créé Ocean Eyes Experience, avec des voyages d’une semaine à bord.")}),
 ('Regência: "chegar a"', {'pt': ("que você não imaginava ser capaz e a chegar em lugares que sonhava em estar.", "que você não imaginava ser capaz de fazer e a chegar a lugares onde sonhava estar.")}),
 ('Fontes de fora', {
  'pt': ("projetos e definição de aventura); oceanalive.net.", "projetos e definição de aventura); oceanalive.net; ICMBio, Estação Ecológica de Tamoios (sobre o campeonato de foto submarina, que cita Alcides como editor da Mergulho)."),
@@ -147,14 +147,19 @@ T['allan-piccinin'] = [
  'fr': ("qui comptaient parmi les plus grandes chutes d’eau du monde, ont", "qui comptaient parmi les plus grandes chutes d’eau du monde par leur débit, ont")}),
 ('Frase de segurança que faltava (DAN)', {
  'pt': ("em vários pontos do planeta, na Ásia e na África.", "em vários pontos do planeta, na Ásia e na África. Entrar num naufrágio exige curso próprio e equipamento específico: lá dentro não dá para subir direto à superfície."),
- 'en': ("in several parts of the world, in Asia and Africa.", "in several parts of the world, in Asia and Africa. Entering a wreck requires its own training and specific equipment: inside, you cannot go straight up to the surface."),
- 'es': ("en varios puntos del planeta, en Asia y África.", "en varios puntos del planeta, en Asia y África. Entrar en un naufragio exige un curso propio y equipo específico: dentro no se puede subir directo a la superficie."),
- 'fr': ("dans plusieurs régions du monde, en Asie et en Afrique.", "dans plusieurs régions du monde, en Asie et en Afrique. Entrer dans une épave exige une formation propre et un équipement spécifique : à l’intérieur, on ne peut pas remonter directement à la surface.")}),
+ 'en': ("in several parts of the world, in Asia and Africa.", "in several parts of the world, in Asia and Africa. Entering a wreck requires dedicated training and specific equipment: inside, you cannot go straight up to the surface."),
+ 'es': ("en varios puntos del planeta, en Asia y África.", "en varios puntos del planeta, en Asia y África. Entrar en un naufragio exige un curso específico y el equipo adecuado: dentro no se puede subir directo a la superficie."),
+ 'fr': ("dans plusieurs régions du monde, en Asie et en Afrique.", "dans plusieurs régions du monde, en Asie et en Afrique. Entrer dans une épave exige une formation spécifique et un équipement adapté : à l’intérieur, on ne peut pas remonter directement à la surface.")}),
 ('A fonte (Teleamazonas, 28/2/2026) diz que ele estava na expedição; não dá a data de partida', {
  'pt': ("Em fevereiro de 2026, Allan partiu para uma expedição", "Em fevereiro de 2026, Allan participou de uma expedição"),
  'en': ("In February 2026 Allan set off on a technical and documentary diving expedition to the Galápagos Islands, Ecuador, aboard a liveaboard boat,", "In February 2026 Allan took part in a technical and documentary diving expedition in the Galápagos Islands, Ecuador, aboard a liveaboard,"),
  'es': ("En febrero de 2026, Allan partió a una expedición", "En febrero de 2026, Allan participó en una expedición"),
  'fr': ("En février 2026, Allan est parti pour une expédition", "En février 2026, Allan a participé à une expédition")}),
+('A comparação com o Atlântico Sul é da reportagem (Teleamazonas), sem fala dele', {
+ 'pt': ("Para ele, Galápagos tem uma densidade", "Segundo a emissora equatoriana Teleamazonas, Galápagos tem uma densidade"),
+ 'en': ("For him, the Galápagos has a density", "According to the Ecuadorian broadcaster Teleamazonas, the Galápagos has a density"),
+ 'es': ("Para él, Galápagos tiene una densidad", "Según la cadena ecuatoriana Teleamazonas, Galápagos tiene una densidad"),
+ 'fr': ("Pour lui, les Galápagos offrent une densité", "Selon la chaîne équatorienne Teleamazonas, les Galápagos offrent une densité")}),
 ('O plano era de fevereiro; não sei se saiu', {
  'pt': ("As imagens devem virar reportagens e um documentário digital lançado em etapas.", "O plano era transformar as imagens em reportagens e num documentário digital lançado em etapas."),
  'en': ("The footage is to become reports and a digital documentary released in stages.", "The plan was to turn the footage into reports and a digital documentary released in stages."),
@@ -168,41 +173,41 @@ T['allan-piccinin'] = [
 ]
 T['sanner-moraes'] = [
 ('"Dezenas" não tem fonte (ele diz "inúmeros"); "primeiro do esporte" parecia o primeiro do mundo', {
- 'pt': ("conquistou dezenas de cânions na região e ajudou a trazer ao Brasil o primeiro encontro internacional do esporte.", "conquistou muitos cânions na região e ajudou a organizar no Brasil, em 2012, um encontro internacional do esporte."),
+ 'pt': ("conquistou dezenas de cânions na região e ajudou a trazer ao Brasil o primeiro encontro internacional do esporte.", "conquistou muitos cânions na região e ajudou a organizar um encontro internacional do esporte no Brasil."),
  'en': ("made first descents of many canyons in his region and helped bring the sport’s first international meeting to Brazil.", "made first descents of many canyons in his region and helped organise an international meeting of the sport in Brazil in 2012."),
  'es': ("abrió decenas de cañones en su región y ayudó a traer a Brasil el primer encuentro internacional de este deporte.", "abrió muchos cañones en su región y ayudó a organizar en Brasil, en 2012, un encuentro internacional de este deporte."),
- 'fr': ("a ouvert des dizaines de canyons dans sa région et a aidé à faire venir au Brésil la première rencontre internationale de la discipline.", "a ouvert de nombreux canyons dans sa région et a aidé à organiser au Brésil, en 2012, une rencontre internationale de la discipline.")}),
+ 'fr': ("a ouvert des dizaines de canyons dans sa région et a aidé à faire venir au Brésil la première rencontre internationale de la discipline.", "a ouvert de nombreux canyons dans sa région et a aidé à organiser une rencontre internationale au Brésil.")}),
 ('Ele salta de paraquedas; o BASE jump ele filma (entrevista de 2020 e página de autor)', {
  'pt': (">Paraquedismo, BASE jump e mergulho<", ">Paraquedismo, mergulho e filmagem de BASE jump<"),
  'en': (">Skydiving, BASE jumping and diving<", ">Skydiving, diving and filming BASE jumping<"),
  'es': (">Paracaidismo, salto BASE y buceo<", ">Paracaidismo, buceo y filmación de salto BASE<"),
  'fr': (">Parachutisme, BASE jump et plongée<", ">Parachutisme, plongée et tournage de BASE jump<")}),
 ('Só ele diz que foi o primeiro', {
- 'pt': ("Foi o primeiro encontro internacional da modalidade no Brasil.", "Segundo Sanner, foi o primeiro encontro internacional da modalidade no Brasil."),
- 'en': ("It was the sport’s first international meeting in Brazil.", "According to Sanner, it was the sport’s first international meeting in Brazil."),
- 'es': ("Fue el primer encuentro internacional de la modalidad en Brasil.", "Según Sanner, fue el primer encuentro internacional de la modalidad en Brasil."),
- 'fr': ("C’était la première rencontre internationale de la discipline au Brésil.", "Selon Sanner, c’était la première rencontre internationale de la discipline au Brésil.")}),
+ 'pt': ("Foi o primeiro encontro internacional da modalidade no Brasil.", "Sanner conta que foi o primeiro encontro internacional da modalidade no Brasil."),
+ 'en': ("It was the sport’s first international meeting in Brazil.", "Sanner says it was the sport’s first international meeting in Brazil."),
+ 'es': ("Fue el primer encuentro internacional de la modalidad en Brasil.", "Sanner cuenta que fue el primer encuentro internacional de la modalidad en Brasil."),
+ 'fr': ("C’était la première rencontre internationale de la discipline au Brésil.", "Sanner raconte que c’était la première rencontre internationale de la discipline au Brésil.")}),
 ('O relato diz que os dois estavam na conquista, não que a fizeram sozinhos; e não diz quantos anos passaram', {
  'pt': ("Anos depois, voltaram como mentores", "Mais tarde, voltaram como mentores"),
- 'en': ("Sanner and his partner made the first descent of the 5 Diamantes canyon. Years later they returned", "Sanner and his partner were on the first descent of the 5 Diamantes canyon. They later returned"),
+ 'en': ("Sanner and his partner made the first descent of the 5 Diamantes canyon. Years later they returned", "Sanner and his partner took part in the first descent of the 5 Diamantes canyon. They later returned"),
  'es': ("Sanner y su compañero abrieron el cañón 5 Diamantes. Años después volvieron", "Sanner y su compañero participaron en la apertura del cañón 5 Diamantes. Más tarde volvieron"),
  'fr': ("Sanner et son binôme ont ouvert le canyon 5 Diamantes. Des années plus tard, ils y sont retournés", "Sanner et son binôme ont participé à l’ouverture du canyon 5 Diamantes. Plus tard, ils y sont retournés")}),
 ('O nome do equipamento em inglês', {'en': ("with a whitewater rescue bag,", "with a whitewater throw bag,")}),
 ('O relato: 3h no fim do cânion, 5h na estrada. E a frase de segurança, com o que ele diz na entrevista', {
  'pt': ("A saída foi de noite. Ele contou a jornada num relato para a WAS.", "Passaram a noite no cânion e só chegaram à estrada às 5h da manhã. Ele contou a jornada num relato para a WAS. Na entrevista ao site, diz que o canionismo é potencialmente perigoso e aconselha: aprenda sem pressa, com quem tem bom histórico, e respeite o próprio nível técnico."),
  'en': ("They came out after dark. He told the story in an account for WAS.", "They spent the night in the canyon and only reached the road at 5 a.m. He told the story in an account for WAS. In his interview with the site, he says canyoning is potentially dangerous and gives this advice: learn without rushing, from someone with a good track record, and respect your own technical level."),
- 'es': ("Salieron de noche. Contó la jornada en un relato para la WAS.", "Pasaron la noche en el cañón y no llegaron a la carretera hasta las 5 de la mañana. Contó la jornada en un relato para la WAS. En la entrevista con el sitio, dice que el barranquismo es potencialmente peligroso y aconseja: aprender sin prisa, con alguien de buena trayectoria, y respetar el propio nivel técnico."),
- 'fr': ("La sortie s’est faite de nuit. Il a raconté cette journée dans un récit pour la WAS.", "Ils ont passé la nuit dans le canyon et n’ont rejoint la route qu’à 5 h du matin. Il a raconté cette journée dans un récit pour la WAS. Dans son entretien avec le site, il dit que le canyonisme est potentiellement dangereux et conseille d’apprendre sans se presser, avec quelqu’un de solide expérience, et de respecter son propre niveau technique.")}),
+ 'es': ("Salieron de noche. Contó la jornada en un relato para la WAS.", "Pasaron la noche en el cañón y no llegaron a la carretera hasta las 5 de la mañana. Contó la jornada en un relato para la WAS. En la entrevista con el sitio, dice que el barranquismo es potencialmente peligroso y aconseja: aprender sin prisa, con alguien que tenga buena trayectoria, y respetar el propio nivel técnico."),
+ 'fr': ("La sortie s’est faite de nuit. Il a raconté cette journée dans un récit pour la WAS.", "Ils ont passé la nuit dans le canyon et n’ont rejoint la route qu’à 5 h du matin. Il a raconté cette journée dans un récit pour la WAS. Dans son entretien avec le site, il dit que le canyonisme est potentiellement dangereux et conseille d’apprendre sans se presser, avec quelqu’un qui a fait ses preuves, et de respecter son propre niveau technique.")}),
 ('Na entrevista ele diz que saiu no aplicativo, não na TV; e o "primeiro" é dele', {
- 'pt': ("Em 2018, foi ao ar o primeiro conteúdo nacional sobre o esporte na TV e no aplicativo do canal. Sanner também foi pioneiro em palestrar sobre canionismo na Adventure Sports Fair.", "Em 2018, foi ao ar no aplicativo do canal a produção que, segundo ele, foi a primeira sobre canionismo feita no Brasil. O perfil dele também o apresenta como pioneiro em palestrar sobre o esporte na Adventure Sports Fair."),
- 'en': ("In 2018 the first Brazilian content on the sport aired on the channel’s TV and app. Sanner was also a pioneer in giving talks on canyoning at the Adventure Sports Fair.", "In 2018 the channel’s app released what he says was the first canyoning production made in Brazil. His profile also presents him as a pioneer in giving talks on the sport at the Adventure Sports Fair."),
- 'es': ("En 2018 se emitió el primer contenido brasileño sobre el deporte en la televisión y la aplicación del canal. Sanner también fue pionero en dar charlas sobre barranquismo en la Adventure Sports Fair.", "En 2018 se estrenó en la aplicación del canal la producción que, según él, fue la primera sobre barranquismo hecha en Brasil. Su perfil también lo presenta como pionero en dar charlas sobre este deporte en la Adventure Sports Fair."),
- 'fr': ("En 2018, le premier contenu brésilien sur la discipline est diffusé à la télévision et sur l’application de la chaîne. Sanner a aussi été le premier à donner des conférences sur le canyonisme à l’Adventure Sports Fair.", "En 2018, l’application de la chaîne diffuse ce qui est, selon lui, la première production sur le canyonisme réalisée au Brésil. Son profil le présente aussi comme un pionnier des conférences sur la discipline à l’Adventure Sports Fair.")}),
+ 'pt': ("Em 2018, foi ao ar o primeiro conteúdo nacional sobre o esporte na TV e no aplicativo do canal. Sanner também foi pioneiro em palestrar sobre canionismo na Adventure Sports Fair.", "Em 2018, foi ao ar no aplicativo do canal a produção que, segundo ele, foi a primeira sobre canionismo feita no Brasil. Ele também se apresenta como pioneiro nas palestras sobre o esporte na Adventure Sports Fair."),
+ 'en': ("In 2018 the first Brazilian content on the sport aired on the channel’s TV and app. Sanner was also a pioneer in giving talks on canyoning at the Adventure Sports Fair.", "In 2018 the channel’s app released what he says was the first canyoning production made in Brazil. He also describes himself as a pioneer in giving talks on the sport at the Adventure Sports Fair."),
+ 'es': ("En 2018 se emitió el primer contenido brasileño sobre el deporte en la televisión y la aplicación del canal. Sanner también fue pionero en dar charlas sobre barranquismo en la Adventure Sports Fair.", "En 2018 se estrenó en la aplicación del canal la producción que, según él, fue la primera sobre barranquismo hecha en Brasil. También se presenta como pionero en dar charlas sobre este deporte en la Adventure Sports Fair."),
+ 'fr': ("En 2018, le premier contenu brésilien sur la discipline est diffusé à la télévision et sur l’application de la chaîne. Sanner a aussi été le premier à donner des conférences sur le canyonisme à l’Adventure Sports Fair.", "En 2018, l’application de la chaîne diffuse ce qui est, selon lui, la première production sur le canyonisme réalisée au Brésil. Il se présente aussi comme un pionnier des conférences sur la discipline à l’Adventure Sports Fair.")}),
 ('BASE jump: ele filma. Frase curta de segurança, também dele', {
- 'pt': ("Sanner também salta de paraquedas, faz BASE jump e mergulha.", "Sanner também salta de paraquedas, mergulha e filma BASE jump. São esportes de risco: para saltar de paraquedas, lembra ele, o curso é obrigatório."),
- 'en': ("Sanner also skydives, BASE jumps and dives.", "Sanner also skydives, dives and films BASE jumping. These are risk sports: for skydiving, he points out, a course is compulsory."),
- 'es': ("Sanner también salta en paracaídas, hace salto BASE y bucea.", "Sanner también salta en paracaídas, bucea y filma salto BASE. Son deportes de riesgo: para saltar en paracaídas, recuerda, el curso es obligatorio."),
- 'fr': ("Sanner fait aussi du parachutisme, du BASE jump et de la plongée.", "Sanner fait aussi du parachutisme et de la plongée, et il filme le BASE jump. Ce sont des sports à risque : pour le parachutisme, rappelle-t-il, la formation est obligatoire.")}),
+ 'pt': ("Sanner também salta de paraquedas, faz BASE jump e mergulha.", "Sanner também salta de paraquedas, mergulha e filma BASE jump. São esportes de risco: para saltar sozinho de paraquedas, lembra ele, o curso é obrigatório."),
+ 'en': ("Sanner also skydives, BASE jumps and dives.", "Sanner also skydives, dives and films BASE jumping. These are risk sports: to skydive solo, he points out, a course is compulsory."),
+ 'es': ("Sanner también salta en paracaídas, hace salto BASE y bucea.", "Sanner también salta en paracaídas, bucea y filma salto BASE. Son deportes de riesgo: para saltar solo en paracaídas, recuerda, el curso es obligatorio."),
+ 'fr': ("Sanner fait aussi du parachutisme, du BASE jump et de la plongée.", "Sanner fait aussi du parachutisme et de la plongée, et il filme le BASE jump. Ce sont des sports à risque : pour sauter seul en parachute, rappelle-t-il, la formation est obligatoire.")}),
 ('Português', {'pt': ("deu uma entrevista sobre canionismo ao Alberto Andrich", "deu uma entrevista sobre canionismo a Alberto Andrich")}),
 ('Cartão igual ao relato', {
  'pt': ("Nove rapéis e uma saída noturna, contados por Sanner.", "Nove rapéis e uma noite no cânion, contados por Sanner."),
@@ -231,7 +236,7 @@ T['alvanir-jornada-oliveira'] = [
  'pt': ("em Jundiaí, formou com sua equipe mais de 3.500 mergulhadores e há cerca de 20 anos leva", "em Jundiaí, havia formado com sua equipe, até 2016, mais de 3.500 mergulhadores. Há cerca de 20 anos leva"),
  'en': ("he and his team have trained more than 3,500 divers, and for some 20 years he has brought", "he and his team had trained more than 3,500 divers by 2016. For some 20 years he has brought"),
  'es': ("en Jundiaí, formó con su equipo a más de 3.500 buzos y desde hace unos 20 años lleva", "en Jundiaí, hasta 2016 había formado con su equipo a más de 3.500 buzos. Desde hace unos 20 años lleva"),
- 'fr': ("à Jundiaí, il a formé avec son équipe plus de 3 500 plongeurs et, depuis une vingtaine d’années, il ouvre", "à Jundiaí, il avait formé avec son équipe, en 2016, plus de 3 500 plongeurs. Depuis une vingtaine d’années, il ouvre")}),
+ 'fr': ("à Jundiaí, il a formé avec son équipe plus de 3 500 plongeurs et, depuis une vingtaine d’années, il ouvre", "à Jundiaí, il avait déjà formé avec son équipe, en 2016, plus de 3 500 plongeurs. Depuis une vingtaine d’années, il ouvre")}),
 ('Idem, no quadro', {
  'pt': (">Jornada Submarina, mais de 3.500 mergulhadores formados<", ">Jornada Submarina, mais de 3.500 mergulhadores formados até 2016<"),
  'en': (">Jornada Submarina, more than 3,500 divers trained<", ">Jornada Submarina, more than 3,500 divers trained by 2016<"),
@@ -249,9 +254,9 @@ T['alvanir-jornada-oliveira'] = [
  'fr': ("La méthode d’enseignement de la plongée aux personnes handicapées a été mise au point à Jundiaí et présentée à des professionnels d’autres pays.", "Selon la mairie, la méthode d’enseignement de la plongée aux personnes handicapées a été mise au point à Jundiaí, et la transmettre à des professionnels d’autres villes et d’autres pays a été l’un des temps forts de la rencontre de 2015.")}),
 ('Frase de segurança, a mesma já usada na ficha da equipe', {
  'pt': ("como a Gruta do Lago Azul e o Abismo Anhumas.", "como a Gruta do Lago Azul e o Abismo Anhumas. O mergulho em cavernas é muito técnico e pode matar: exige curso próprio, equipamento específico e equipe preparada, e a certificação comum de mergulho não basta."),
- 'en': ("such as the Gruta do Lago Azul and the Abismo Anhumas.", "such as the Gruta do Lago Azul and the Abismo Anhumas. Cave diving is highly technical and can kill: it requires its own training course, specific equipment and a well-prepared team, and an ordinary diving certification is not enough."),
- 'es': ("como la Gruta do Lago Azul y el Abismo Anhumas.", "como la Gruta do Lago Azul y el Abismo Anhumas. El buceo en cuevas es muy técnico y puede matar: exige un curso propio, equipo específico y un grupo preparado, y la certificación común de buceo no basta."),
- 'fr': ("comme la Gruta do Lago Azul et l’Abismo Anhumas.", "comme la Gruta do Lago Azul et l’Abismo Anhumas. La plongée souterraine est très technique et peut tuer : elle exige une formation propre, un matériel spécifique et une équipe préparée, et un brevet de plongée ordinaire ne suffit pas.")}),
+ 'en': ("such as the Gruta do Lago Azul and the Abismo Anhumas.", "such as the Gruta do Lago Azul and the Abismo Anhumas. Cave diving is highly technical and can kill: it requires a dedicated training course, specific equipment and a well-prepared team, and an ordinary diving certification is not enough."),
+ 'es': ("como la Gruta do Lago Azul y el Abismo Anhumas.", "como la Gruta do Lago Azul y el Abismo Anhumas. El buceo en cuevas es muy técnico y puede ser mortal: exige un curso específico, el equipo adecuado y compañeros preparados, y la certificación común de buceo no basta."),
+ 'fr': ("comme la Gruta do Lago Azul et l’Abismo Anhumas.", "comme la Gruta do Lago Azul et l’Abismo Anhumas. La plongée souterraine est très technique et peut être mortelle : elle exige une formation spécifique, un équipement adapté et une équipe préparée, et un brevet de plongée ordinaire ne suffit pas.")}),
 ('"Hoje" não pode levar número de 2016; a Prefeitura mostra que ele seguia como instrutor em 2025', {
  'pt': ("Mais de 3.500 mergulhadores formados; aventureiro da World Adventure Society.", "Instrutor em Jundiaí; aventureiro da World Adventure Society."),
  'en': ("More than 3,500 divers trained; adventurer of the World Adventure Society.", "Instructor in Jundiaí; adventurer of the World Adventure Society."),
@@ -273,4 +278,22 @@ SEO = {
  'silvio-martins': {l: tuple(x.rstrip('"') for x in T['silvio-martins'][7][1][l]) for l in ('pt', 'en', 'es', 'fr')},
  'alvanir-jornada-oliveira': T['alvanir-jornada-oliveira'][6][1],
  'sanner-moraes': {'fr': ("et fait venir au Brésil la rencontre RIC.", "et aidé à amener la rencontre RIC au Brésil.")},
+}
+# resumo dos cartões (campo "resumo"): segunda leitura, 26/12/2026; o corpo mudou e o cartão não pode dizer o contrário
+RESUMO = {
+ 'silvio-martins': {
+  'pt': ("e foi pioneiro em levar brasileiros à Trilha Inca.", "e levou brasileiros à Trilha Inca."),
+  'en': ("and was a pioneer in taking Brazilians to the Inca Trail.", "and took Brazilians to the Inca Trail."),
+  'es': ("y fue pionero en llevar brasileños al Camino Inca.", "y llevó a brasileños al Camino Inca."),
+  'fr': ("et a été un pionnier des voyages de Brésiliens sur le Chemin de l’Inca.", "et a emmené des Brésiliens sur le Chemin de l’Inca.")},
+ 'sanner-moraes': {
+  'pt': ("ajudou a organizar o primeiro encontro internacional do esporte no Brasil.", "ajudou a organizar um encontro internacional do esporte no Brasil."),
+  'en': ("helped organise Brazil’s first international canyoning meeting.", "helped organise an international canyoning meeting in Brazil."),
+  'es': ("ayudó a organizar el primer encuentro internacional del deporte en Brasil.", "ayudó a organizar un encuentro internacional del deporte en Brasil."),
+  'fr': ("aidé à organiser la première rencontre internationale au Brésil.", "aidé à organiser une rencontre internationale au Brésil.")},
+ 'alvanir-jornada-oliveira': {
+  'pt': ("formou mais de 3.500 mergulhadores em Jundiaí", "formou com a equipe, até 2016, mais de 3.500 mergulhadores em Jundiaí"),
+  'en': ("has trained more than 3,500 divers in Jundiaí", "had trained more than 3,500 divers in Jundiaí with his team by 2016"),
+  'es': ("formó a más de 3.500 buzos en Jundiaí", "formó con su equipo, hasta 2016, a más de 3.500 buzos en Jundiaí"),
+  'fr': ("a formé plus de 3 500 plongeurs à Jundiaí", "a formé avec son équipe, jusqu’en 2016, plus de 3 500 plongeurs à Jundiaí")},
 }
