@@ -596,3 +596,14 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 26/12, ~14h20: PRIVACIDADE: a cópia de segurança dos 6 aventureiros levou e-mails pessoais ao repositório público por alguns minutos. Tirados dos arquivos atuais (também de 1 ficha antiga e 2 dossiês); gravar.py agora nunca copia e-mail, telefone, endereço, nascimento nem documento. Continuam no histórico do Git: PERGUNTA 88, limpar o histórico ou deixar o repositório privado (ver se o Worker e o site dependem dele).
 - 26/12, 14h21: ele quer vincular a conversa ao Mac, DEPOIS do Instagram. Aventureiros A (6 perfis, 24 itens-língua): gravação disparada; conferir e publicar na próxima rodada.
 - 26/12, 14h30: Instagram da WAS LIGADO no Search Console. Os dois feitos (YouTube e Instagram). NOVO: o Google oferece 'Configurar perfil' com @identificador na Pesquisa; avaliar com ele. Agora: vínculo da conversa com o Mac.
+
+## 26/12, 15h20 — LIMPEZA DO HISTÓRICO DO GITHUB (88): plano e ensaio prontos, ESPERA O "SIM" COM DIA E HORA
+- Recomendado: 27 ou 28/12, no máximo 29/12 às 18h; senão, a partir de 2/1. Ele fecha a outra conta, desliga e religa o Actions e pede a limpeza ao suporte do GitHub (roteiro pronto fora do repo público).
+- Antes: já tirados hoje do arquivo atual o e-mail do PORTEIRO.md e os dados escondidos de 3 fotos. Falta trocar pelo Worker a imagem do jsDelivr @dd177a10 (menu 3.62 e v1/busca/indice.json).
+- Pergunta: o endereço no rodapé do site antigo é residência de alguém?
+## 26/12, 15h20 — PERGUNTAS DO CONTEÚDO ANTIGO (lotes 10 e 11)
+- Usar "até Arctic Bay" também no perfil do Alberto, no do Socci e na reportagem Rota Polar?
+- Brejões: quem dirigiu, Socci ou os dois?
+- Igor Bely: só o ano de nascimento, como Beto e Flávio? Ele fotografou na Patagônia?
+- Svalbard: quem desceu a geleira, Pedro Oliva ou Ben Stookesberry? (perguntar ao Socci)
+- Índia 2016: era mesmo o "Campeonato Nacional" de boulder? Documentário com Marco Brotto saiu? "Ártico inexplorado" pode virar "selvagem"? Simão Felipe, Felippe ou Filippe? Estações e datas da mostra no metrô? Quanto lixo saiu do Monte Roraima?
