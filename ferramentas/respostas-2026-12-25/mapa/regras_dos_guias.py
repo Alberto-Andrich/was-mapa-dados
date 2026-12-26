@@ -4,7 +4,7 @@ Uso, na raiz do repositório: python3 -B ferramentas/respostas-2026-12-25/mapa/r
                              python3 -B ferramentas/respostas-2026-12-25/mapa/regras_dos_guias.py --conferir  compara regras.json com os guias de agora (usar sempre que um guia mudar)
 Guia mais novo = última cópia em backup-webflow/ ou na fila do CMS, mais as trocas já gravadas depois dela. Fila com data futura não entra."""
 import glob, gzip, html, json, os, re, sys
-AQ = os.path.dirname(os.path.abspath(__file__)); os.chdir(os.path.join(AQ, '..', '..', '..')); HOJE = '2026-12-25'
+AQ = os.path.dirname(os.path.abspath(__file__)); os.chdir(os.path.join(AQ, '..', '..', '..')); HOJE = '2026-12-26'
 LO = {'64deae2f4b5dc28b318084c2': 'pt', '6b084c5316d65d07bf2c66dc': 'en', '6b084c5316d65d07bf2c66dd': 'es', '6b0db0cbbd280a2da6c9d11f': 'fr'}; LG = ('pt', 'en', 'es', 'fr')
 tx = lambda s: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', s))).strip()
 def lp(s): return re.sub(r' ([,.])', r'\1', s)
@@ -14,30 +14,30 @@ R4 = lambda *a: dict(zip(LG, a))
 # guia: [(começo do parágrafo em português, frases usadas, mostrar até ('' = sempre), rótulo)]
 SEL = {
  'huascaran-cordillera-blanca': [('De 14 de dezembro de 2026', (0, 1, 2), '2027-03-31', None), ('A lagoa azul fica', (2,), '', IGUAL('Laguna 69'))],
- 'mount-fuji': [('Fora da temporada, não suba', (0, 1, 2), '', None), ('Para subir: em 2026', (2, 3), '2027-06-30', None), ('Bota, roupa de frio', (2, 3), '', None)],
+ 'mount-fuji': [('Fora da temporada, não suba', (0, 1, 2), '', None), ('Para subir: em 2026', (2, 3), '2027-03-31', None)],
  'manaslu': [('Acima de 3 mil metros', (1, 2), '', None)],
- 'tubbataha-reefs-natural-park': [('O aviso não é claro', (0, 1, 2, 3), '', None), ('A temporada vai', {'pt': (0, 1), 'en': (0,), 'es': (0,), 'fr': (0,)}, '', None)],
- 'grand-canyon-national-park': [('Desce pela crista', (3,), '', None), ('Mais alta, fresca', (3, 4), '2027-05-15', R4('Borda Norte', 'North Rim', 'Borde Norte', 'Rive Nord'))],
+ 'tubbataha-reefs-natural-park': [('Os Estados Unidos colocam as Filipinas', (0, 1), '', None), ('O aviso não é claro', (0, 1, 2, 3), '', None), ('A temporada vai', {'pt': (0, 1), 'en': (0,), 'es': (0,), 'fr': (0,)}, '', None)],
+ 'grand-canyon-national-park': [('Desce pela crista', (3,), '', IGUAL('South Kaibab Trail')), ('Mais alta, fresca', (3, 4), '2027-05-15', R4('Borda Norte', 'North Rim', 'Borde Norte', 'Rive Nord'))],
  'toubkal-national-park': [('Para subir o Toubkal é', (0,), '', None)],
  'sac-actun': [('Mergulho em caverna só com', (0, 1), '', None), ('Na zona de luz', (0,), '', None)],
  'yosemite-national-park': [('A trilha mais famosa do parque', (3, 4, 5), '', None), ('A trilha de um dia mais', (1, 2), '', IGUAL('Half Dome'))],
- 'moremi-game-reserve': [('Na divisa norte', (0,), '', None)],
- 'mount-everest': [('O campo-base norte', (1, 2), '', None)],
- 'annapurna-i': [('Para caminhar na região', (0,), '', None), ('De dezembro a março, o passo', (0, 1, 2), '', IGUAL('Thorong La'))],
- 'sagarmatha-national-park': [('Neblina, neve', (1,), '', None)],
+ 'moremi-game-reserve': [('Os animais passam pelos campings', (1,), '', None)],
+ 'mount-everest': [('Vá com guia licenciado. O Nepal', (0, 1, 2, 3, 4), '', None), ('O campo-base norte', (1, 2), '', None)],
+ 'annapurna-i': [('Para caminhar na região', (0,), '', None), ('Vá também com guia licenciado', (0, 1, 2, 3, 4), '', None), ('De dezembro a março, o passo', (0, 1, 2), '', IGUAL('Thorong La'))],
+ 'sagarmatha-national-park': [('Neblina, neve', (1, 2, 3, 4, 5), '', None)],
  'vatnajokull-national-park': [('Fendas podem', (1, 2, 3), '', None), ('Entre só com empresas', (0,), '', R4('Cavernas de gelo', 'Ice caves', 'Cuevas de hielo', 'Grottes de glace'))],
  'akamas-peninsula': [('O desfiladeiro de Avakas', (0, 2, 3), '', None)],
  'carlsbad-caverns': [('Outra caverna do parque', (1, 2), '', IGUAL('Slaughter Canyon Cave'))],
  'cinque-terre': [('As vilas são', (1,), '', None)],
- 'cliffs-of-moher': [('Desde agosto de 2024', (0, 1, 3, 4), '', None)],
+ 'cliffs-of-moher': [('Desde agosto de 2024', (0, 1, 2, 3, 4), '', None)],
  'el-yunque': [('Trilhas levam', (1,), '2027-01-08', None), ('Trilhas levam', (2, 3), '', None)],
  'jasper-national-park': [('Hoje quase todas', (1, 3), '', None)],
  'kgari': [('O que está fechado?', (1,), '2027-11-17', None), ('O que está fechado?', (4,), '', None)],
- 'krakatoa': [('Antes das fases', (0, 1), '', R4('A cratera', 'The crater', 'El cráter', 'Le cratère'))],
+ 'krakatoa': [('Barcos saem de Carita', (1,), '', None), ('Antes das fases', (0, 1), '', R4('A cratera', 'The crater', 'El cráter', 'Le cratère'))],
  'kumano-kodo': [('O risco mais comum', (4,), '2027-04-30', None)],
  'le-morne-brabant': [('O cume está fechado', (0, 1, 2, 4), '', None)],
  'mesa-verde-national-park': [('Em 2026 os tours', (2,), '', None), ('A segunda maior casa', (3,), '', R4('Long House e Step House', 'Long House and Step House', 'Long House y Step House', 'Long House et Step House'))],
- 'mount-bromo': [('Suspensa enquanto', {'pt': (0, 1), 'en': (0, 1, 2), 'es': (0, 1), 'fr': (0, 1, 2)}, '', R4('Borda da cratera', 'Crater rim', 'Borde del cráter', 'Bord du cratère'))],
+ 'mount-bromo': [('O Bromo fica no Parque', (3,), '', None)],
  'mount-rinjani': [('Do lado norte', (3,), '2027-03-31', None), ('Perto da vila, cachoeiras', (1,), '', None)],
  'olympic-national-park': [('Ruby fica', (2,), '', None)],
  'raja-ampat': [('O cartão-postal', (1, 2, 3), '', IGUAL('Wayag'))],

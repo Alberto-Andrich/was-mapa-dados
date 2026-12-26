@@ -91,3 +91,63 @@ Separado, para saber de onde vem um problema. **Só depois do passo 5: o menu 3.
 | CMS | montar uma fila com o backup do **teste** daquela fila e gravar. Se a e b foram gravadas, desfazer b antes de a |
 | Porteiro | copiar `porteiro-antes.js` para `worker/porteiro.js` e enviar |
 | Arquivos novos em `v1/` | deixar: sem ninguém apontando, não fazem nada |
+
+# Acréscimo de 26/12: respostas do Alberto e guia obrigatório (mesma rodada, uma só publicação)
+Fazer **dentro** dos passos acima, **antes do passo 5**. `R` = `ferramentas/respostas-2026-12-25`. Motivos e fontes: `R/SEGUNDA-LEITURA.md`.
+
+## 9. Junto do passo 2 (GitHub, primeiro envio)
+```
+R=ferramentas/respostas-2026-12-25
+python3 -B $R/mapa/regras_dos_guias.py --conferir   # tem de dizer IGUAL AOS GUIAS
+python3 -B $R/mapa/versao_104.py --testar
+cp -rn $R/mapa/saida/v1/. v1/
+cp -rn $R/livro-huni-kuin/saida/v1/. v1/
+cp -n $R/livro-huni-kuin/hk-fotos-livro.json $R/pedras-secas/pedras-secas.json ferramentas/cms/fila/
+for d in $R/mapa/saida/v1 $R/livro-huni-kuin/saida/v1; do (cd $d && find . -type f) | while read f; do cmp $d/$f v1/$f; done; done
+```
+O `cmp` não pode dizer nada. São 11 arquivos novos em `v1/`. A fila `guia-obrigatorio-2026-12-26.json` já está em `ferramentas/cms/fila/`.
+
+## 10. Junto do passo 3 (CMS), depois das filas a e b
+| | Fila | Trava | Itens |
+|---|---|---|---|
+| e | `guia-obrigatorio-2026-12-26` (segurança) | a do `gravar.py` | 12 |
+| f | `hk-fotos-livro` | `confere_trava.py` tem de dizer PODE GRAVAR | 4 |
+| g | `pedras-secas` | a mesma de f | 4 |
+
+**e depois de a e b**, com teste novo: as três mexem no corpo do Sagarmatha. Se a fila e não for gravada, **não trocar o mapa** (passo 11): a caixa mostraria frases que o guia não tem.
+
+## 11. Junto do passo 4 (Webflow)
+| Onde | Sai | Entra |
+|---|---|---|
+| Rodapé da página do mapa `6b072e4ec1da4130bfc80325` | `mapa-aventura-v103.js` | `mapa-aventura-v104.js` |
+| Onde estiver cada script (conferir a página e a versão antes) | `perfil-livros-1.0.3.js` | `perfil-livros-1.0.4.js` |
+| idem | `perfil-livros-explorador-1.0.3.js` | `perfil-livros-explorador-1.0.4.js` |
+| idem | `reportagem-livros-1.0.2.js` | `reportagem-livros-1.0.3.js` |
+| idem | `bib-complemento-1.0.2.js` | `bib-complemento-1.0.3.js` |
+| Script registrado `wasmosaicolivros` (Biblioteca e Rota Polar) | 1.2.48 | 1.2.49 |
+
+Se a linha tiver `integrity`, trocar junto:
+
+| Arquivo | integrity |
+|---|---|
+| `mapa-aventura/mapa-aventura-v104.js` | `sha384-bVUcWB1ZDA0CTecvjkFsiTZ802p8ywTr1EzHMg7YTMvNW24jR6yC/GipnOabfT2/` |
+| `livros/perfil-livros-1.0.4.js` | `sha384-tNqzLCmGhBsQYKNkpMuy/3F9ScTIJHppyPXrQruXKAl2+RD3fcdpYCkfO2e79BWU` |
+| `livros/perfil-livros-explorador-1.0.4.js` | `sha384-GHYEXj+hx+EkJtoyvnuOjTPYSfvIAN2psCBq36jv4+b5/+puYUeRRvKZIh0zXZr6` |
+| `livros/reportagem-livros-1.0.3.js` | `sha384-9aDpGJc9k5Z4rZSa0NdtDd/b31oCtgZ4hs1aWrnADDvv84AXPz+tnODYMkXw28V1` |
+| `biblioteca/bib-complemento-1.0.3.js` | `sha384-I2S6x/2XyYEgFlyy/ym6oh+15LkiE3v02dYLzmKvT/kTSsJaD6+eaCAveaWfCdug` |
+| `livros/wasmosaicolivros-1.2.49.js` | `sha384-beRxNsriqrhKgSaAsQ5QWnB3qTHa1EFe0gavErl8rsYKZjNmlligLJwEKFfw1VOG` |
+
+## 12. Junto do passo 6 (conferir, claro e escuro, 1280 e celular)
+1. `/destinations/mount-everest`: cartão "Guia no trekking" em Segurança. `/destinations/annapurna-i`: parágrafo novo em Custos e regras. `/destinations/sagarmatha-national-park`: "Não ande sozinho" com as versões.
+2. Mapa: cartões do Huascarán, do Everest e de Tubbataha com a caixa "Fechamentos e regras"; ficha do Kilimanjaro com "Ninguém sobe sozinho".
+3. Página do livro `una-isi-kayawa`: só a capa, sem buraco. O mesmo no card da Biblioteca.
+4. O Arco de Pedras Secas: "Era 2021, em plena pandemia".
+
+## 13. Desfazer
+| O quê | Como |
+|---|---|
+| Fila e | montar uma fila com o backup do teste dela. Antes de desfazer b ou a. Voltar também o mapa para a v103 |
+| Filas f e g | `hk-fotos-livro-DESFAZER.json` e `pedras-secas-DESFAZER.json`, com a mesma trava |
+| Mapa e scripts dos livros | voltar o número (e o `integrity`) de antes e publicar |
+
+**Depois de 30/12:** a fila `kgari-2026-12-30` não mexe nas frases da caixa do K’gari. Sempre que um guia mudar: `regras_dos_guias.py --conferir`.
