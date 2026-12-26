@@ -1,0 +1,189 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "itens": [
+  {
+   "id": "6b1ef1d1308ef738e3eb5076",
+   "slug": "beto-pandiani",
+   "lingua": "pt",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "fieldData": {
+    "kicker-do-card": "Oceanos e navegação · nascido em 1957"
+   },
+   "trocas": [
+    {
+     "antes": "<div class='dw-fact-l'>Nacionalidade</div><div class='dw-fact-v'>Brasileira, de São Paulo</div>",
+     "depois": "<div class='dw-fact-l'>Nascimento</div><div class='dw-fact-v'>1957, Santos (SP)</div><div class='dw-fact-l'>Nacionalidade</div><div class='dw-fact-v'>Brasileira, de São Paulo</div>"
+    },
+    {
+     "antes": "<div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>1994</div><div class='dw-tl-t'>Entre Trópicos: de Miami a Ilhabela, em 289 dias.</div></div>",
+     "depois": "<div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>1957</div><div class='dw-tl-t'>Nasce em Santos, São Paulo.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>1994</div><div class='dw-tl-t'>Entre Trópicos: de Miami a Ilhabela, em 289 dias.</div></div>"
+    },
+    {
+     "antes": "\"nationality\": \"Brasil\", \"sameAs\"",
+     "depois": "\"nationality\": \"Brasil\", \"birthDate\": \"1957\", \"birthPlace\": \"Santos, São Paulo, Brasil\", \"sameAs\""
+    }
+   ]
+  },
+  {
+   "id": "6b1ef1d1308ef738e3eb5076",
+   "slug": "beto-pandiani",
+   "lingua": "en",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "fieldData": {
+    "kicker-do-card": "Oceans and navigation · born 1957"
+   },
+   "trocas": [
+    {
+     "antes": "<div class='dw-fact-l'>Nationality</div><div class='dw-fact-v'>Brazilian, from São Paulo</div>",
+     "depois": "<div class='dw-fact-l'>Born</div><div class='dw-fact-v'>1957, Santos (São Paulo, Brazil)</div><div class='dw-fact-l'>Nationality</div><div class='dw-fact-v'>Brazilian, from São Paulo</div>"
+    },
+    {
+     "antes": "<div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>1994</div><div class='dw-tl-t'>Entre Trópicos: Miami to Ilhabela in 289 days.</div></div>",
+     "depois": "<div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>1957</div><div class='dw-tl-t'>Born in Santos, São Paulo.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>1994</div><div class='dw-tl-t'>Entre Trópicos: Miami to Ilhabela in 289 days.</div></div>"
+    },
+    {
+     "antes": "\"nationality\": \"Brazil\", \"sameAs\"",
+     "depois": "\"nationality\": \"Brazil\", \"birthDate\": \"1957\", \"birthPlace\": \"Santos, São Paulo, Brasil\", \"sameAs\""
+    }
+   ]
+  },
+  {
+   "id": "6b1ef1d1308ef738e3eb5076",
+   "slug": "beto-pandiani",
+   "lingua": "es",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "fieldData": {
+    "kicker-do-card": "Océanos y navegación · nacido en 1957"
+   },
+   "trocas": [
+    {
+     "antes": "<div class='dw-fact-l'>Nacionalidad</div><div class='dw-fact-v'>Brasileña, de São Paulo</div>",
+     "depois": "<div class='dw-fact-l'>Nacimiento</div><div class='dw-fact-v'>1957, Santos (São Paulo, Brasil)</div><div class='dw-fact-l'>Nacionalidad</div><div class='dw-fact-v'>Brasileña, de São Paulo</div>"
+    },
+    {
+     "antes": "<div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>1994</div><div class='dw-tl-t'>Entre Trópicos: de Miami a Ilhabela en 289 días.</div></div>",
+     "depois": "<div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>1957</div><div class='dw-tl-t'>Nace en Santos, São Paulo.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>1994</div><div class='dw-tl-t'>Entre Trópicos: de Miami a Ilhabela en 289 días.</div></div>"
+    },
+    {
+     "antes": "\"nationality\": \"Brasil\", \"sameAs\"",
+     "depois": "\"nationality\": \"Brasil\", \"birthDate\": \"1957\", \"birthPlace\": \"Santos, São Paulo, Brasil\", \"sameAs\""
+    }
+   ]
+  },
+  {
+   "id": "6b1ef1d1308ef738e3eb5076",
+   "slug": "beto-pandiani",
+   "lingua": "fr",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "fieldData": {
+    "kicker-do-card": "Océans et navigation · né en 1957"
+   },
+   "trocas": [
+    {
+     "antes": "<div class='dw-fact-l'>Nationalité</div><div class='dw-fact-v'>Brésilienne, de São Paulo</div>",
+     "depois": "<div class='dw-fact-l'>Naissance</div><div class='dw-fact-v'>1957, Santos (São Paulo, Brésil)</div><div class='dw-fact-l'>Nationalité</div><div class='dw-fact-v'>Brésilienne, de São Paulo</div>"
+    },
+    {
+     "antes": "<div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>1994</div><div class='dw-tl-t'>Entre Trópicos : de Miami à Ilhabela en 289 jours.</div></div>",
+     "depois": "<div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>1957</div><div class='dw-tl-t'>Naît à Santos, São Paulo.</div></div><div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>1994</div><div class='dw-tl-t'>Entre Trópicos : de Miami à Ilhabela en 289 jours.</div></div>"
+    },
+    {
+     "antes": "\"nationality\": \"Brésil\", \"sameAs\"",
+     "depois": "\"nationality\": \"Brésil\", \"birthDate\": \"1957\", \"birthPlace\": \"Santos, São Paulo, Brasil\", \"sameAs\""
+    }
+   ]
+  },
+  {
+   "id": "6b13f1a925a2f752e609a1c8",
+   "slug": "flavio-leao",
+   "lingua": "pt",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "fieldData": {
+    "descricao-seo": "Flávio Leão caminhou da França a Santiago e a Lisboa, percorreu os quatro caminhos da Estrada Real e, aos 65 anos, completou quase mil km até Diamantina."
+   },
+   "trocas": [
+    {
+     "antes": "Flávio tinha 65 anos, segundo ele mesmo conta, e o plano era seguir até Diamantina.",
+     "depois": "Flávio, nascido em 1947, planejava seguir até Diamantina."
+    },
+    {
+     "antes": "Perto de mil quilômetros aos 65 anos</h3>",
+     "depois": "Perto de mil quilômetros, concluídos aos 65 anos</h3>"
+    },
+    {
+     "antes": "aos 65 anos, andou perto de mil quilômetros até Diamantina. Perfil",
+     "depois": "aos 65 anos, completou perto de mil quilômetros até Diamantina. Perfil"
+    }
+   ]
+  },
+  {
+   "id": "6b13f1a925a2f752e609a1c8",
+   "slug": "flavio-leao",
+   "lingua": "en",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "fieldData": {
+    "descricao-seo": "Flávio Leão walked from France to Santiago and Lisbon, covered all four trails of Brazil’s Estrada Real and, at 65, completed nearly 1,000 km to Diamantina."
+   },
+   "trocas": [
+    {
+     "antes": "Flávio was 65, as he tells it, and the plan was to go on to Diamantina.",
+     "depois": "Flávio, born in 1947, planned to go on to Diamantina."
+    },
+    {
+     "antes": "Close to a thousand kilometres at 65</h3>",
+     "depois": "Close to a thousand kilometres, completed at 65</h3>"
+    },
+    {
+     "antes": "at 65, walked close to a thousand kilometres to Diamantina. Profile",
+     "depois": "at 65, completed close to a thousand kilometres to Diamantina. Profile"
+    }
+   ]
+  },
+  {
+   "id": "6b13f1a925a2f752e609a1c8",
+   "slug": "flavio-leao",
+   "lingua": "es",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "fieldData": {
+    "descricao-seo": "Flávio Leão caminó de Francia a Santiago y a Lisboa, recorrió los cuatro caminos de la Estrada Real y, a los 65 años, completó casi mil km hasta Diamantina."
+   },
+   "trocas": [
+    {
+     "antes": "Flávio tenía 65 años, según cuenta él mismo, y el plan era llegar a Diamantina.",
+     "depois": "Flávio, nacido en 1947, planeaba llegar a Diamantina."
+    },
+    {
+     "antes": "Cerca de mil kilómetros a los 65 años</h3>",
+     "depois": "Cerca de mil kilómetros, completados a los 65 años</h3>"
+    },
+    {
+     "antes": "a los 65 años, anduvo cerca de mil kilómetros hasta Diamantina. Perfil",
+     "depois": "a los 65 años, completó cerca de mil kilómetros hasta Diamantina. Perfil"
+    }
+   ]
+  },
+  {
+   "id": "6b13f1a925a2f752e609a1c8",
+   "slug": "flavio-leao",
+   "lingua": "fr",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "fieldData": {
+    "descricao-seo": "Flávio Leão a marché de la France à Compostelle puis Lisbonne, suivi les quatre chemins de l’Estrada Real et, à 65 ans, achevé près de 1 000 km de marche."
+   },
+   "trocas": [
+    {
+     "antes": "Flávio avait 65 ans, comme il le raconte lui-même, et voulait aller jusqu’à Diamantina.",
+     "depois": "Flávio, né en 1947, voulait aller jusqu’à Diamantina."
+    },
+    {
+     "antes": "Près de mille kilomètres à 65 ans</h3>",
+     "depois": "Près de mille kilomètres, achevés à 65 ans</h3>"
+    },
+    {
+     "antes": "à 65 ans, parcouru près de mille kilomètres jusqu’à Diamantina. Portrait",
+     "depois": "à 65 ans, achevé près de mille kilomètres de marche jusqu’à Diamantina. Portrait"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "colecao": "64deae254b5dc28b318042a4",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b31804766",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "al-andrich",
+   "lingua": "pt",
+   "fieldData": {
+    "apresentacao-curta": "Pesquisador, documentarista, fotógrafo e fundador da World Adventure Society."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804766",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "al-andrich",
+   "lingua": "en",
+   "fieldData": {
+    "apresentacao-curta": "Researcher, documentary filmmaker, photographer and founder of the World Adventure Society."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804766",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "al-andrich",
+   "lingua": "es",
+   "fieldData": {
+    "apresentacao-curta": "Investigador, documentalista, fotógrafo y fundador de la World Adventure Society."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804766",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "al-andrich",
+   "lingua": "fr",
+   "fieldData": {
+    "apresentacao-curta": "Chercheur, documentariste, photographe et fondateur de la World Adventure Society."
+   }
+  }
+ ]
+}
