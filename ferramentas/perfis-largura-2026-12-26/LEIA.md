@@ -38,3 +38,8 @@ Alternativa ao passo 1, melhor se der: no Webflow, trocar `100vw` por `100%` na 
 
 ## Desfazer
 Voltar o tema a 1.1.38 (ajustes 1.0.50) e o `wascontinue` a 1.1.3. Publicar.
+
+## 26/12, aplicado no Webflow (falta conferir no espelho antes do oficial)
+- `wascontinue` 1.1.4 nos modelos Aventureiros (antes 1.1.2) e Grandes exploradores (antes 1.1.3). Desfazer: voltar a essas versoes.
+- Classe `FOOTER-Section`, computador: largura de `100vw` para `100%` (causa da sobra lateral: a largura da barra de rolagem). Desfazer: `100vw`.
+- `ajustes-1.0.51.js` NAO aplicado: 5 px num cartao a 500 px; esperar o proximo tema.
