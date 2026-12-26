@@ -1,9 +1,7 @@
 # Lote 9, Histórico B, os Adventure Crossroads: antes e depois (26/12/2026)
 Gerado por `monta.py`. **Nada foi gravado.** Nenhum número de edição mudou: ver `NUMERACAO.md`.
-Cópia usada: repositório. CMS de 26/12 nas 4 línguas para I, II, base de Socorro, Vitória, XI e XIII. Nos outros 8: francês do CMS de 25/12; português da página de 22/12 e do resumo de 25/12.
+Cópia usada: texto do CMS (`hb.json.gz`).
 Campos: `texto-principal` é a página, `texto-html` é o resumo da lista, `name` o título, `subtitulo` a linha de apoio.
-
-**Inglês e espanhol sem cópia no repositório (não revistos):** III, São Paulo (18/8/2016); IV (15/9/2016); V, Belo Horizonte (19/9/2016); VI, Socorro (29/10/2016); VII, São Paulo (28/11/2016); VIII, Belo Horizonte (14/12/2016); IX, Belo Horizonte (10/2/2017); X, AMAN, Resende (9/3/2017).
 
 ## Fontes de fora (consultadas em 26/12/2026)
 | O quê | Fonte | Como li |
@@ -75,6 +73,15 @@ Campos: `texto-principal` é a página, `texto-html` é o resumo da lista, `name
 |---|---|---|---|
 | pt | texto-principal e texto-html | pessoas portadoras de deficiência | pessoas com deficiência |
 
+**5. Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português: quatro palestrantes, e a morada no veleiro no passado**
+
+| | Campo | Antes | Depois |
+|---|---|---|---|
+| en | texto-principal e texto-html | welcoming three notable speakers | welcoming four notable speakers |
+| en | texto-principal e texto-html | who have lived on a sailboat in the Caribbean for years | who had been living on a sailboat in the Caribbean for years |
+| es | texto-principal e texto-html | contar con tres conferencistas destacados | contar con cuatro conferencistas destacados |
+| es | texto-principal e texto-html | que viven desde hace años en un velero | que vivían desde hacía años en un velero |
+
 **Frases coladas** no resumo da lista, em português: entrou o espaço em 6 lugar(es).
 
 ## IV (15/9/2016)
@@ -109,6 +116,13 @@ Campos: `texto-principal` é a página, `texto-html` é o resumo da lista, `name
 |---|---|---|---|
 | pt | texto-principal e texto-html | no dia 19 de setembro em Belo Horizonte - MG, | no dia 19 de setembro de 2016 em Belo Horizonte (MG), |
 | fr | texto-principal e texto-html | le 19 septembre à Belo Horizonte | le 19 septembre 2016 à Belo Horizonte |
+
+**3. Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português: o ano**
+
+| | Campo | Antes | Depois |
+|---|---|---|---|
+| en | texto-principal e texto-html | on September 19 in Belo Horizonte | on September 19, 2016, in Belo Horizonte |
+| es | texto-principal e texto-html | el 19 de septiembre en Belo Horizonte | el 19 de septiembre de 2016 en Belo Horizonte |
 
 **Frases coladas** no resumo da lista, em português: entrou o espaço em 3 lugar(es).
 
@@ -205,6 +219,15 @@ Campos: `texto-principal` é a página, `texto-html` é o resumo da lista, `name
 | pt | texto-principal e texto-html | cotidiana", afirma Alberto | cotidiana", afirmou Alberto |
 | fr | texto-principal e texto-html | », affirme Alberto | », a affirmé Alberto |
 
+**5. Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português: o ano, e a fala no passado**
+
+| | Campo | Antes | Depois |
+|---|---|---|---|
+| en | texto-principal e texto-html | On December 14, the | On December 14, 2016, the |
+| en | texto-principal e texto-html | everyday lives," says Alberto | everyday lives," said Alberto |
+| es | texto-principal e texto-html | El 14 de diciembre, la | El 14 de diciembre de 2016, la |
+| es | texto-principal e texto-html | vida cotidiana", afirma Alberto | vida cotidiana", afirmó Alberto |
+
 **Frases coladas** no resumo da lista, em português: entrou o espaço em 1 lugar(es).
 
 ## IX, Belo Horizonte (10/2/2017)
@@ -223,12 +246,12 @@ Campos: `texto-principal` é a página, `texto-html` é o resumo da lista, `name
 | pt | texto-principal e texto-html | No dia 10 de fevereiro, a | No dia 10 de fevereiro de 2017, a |
 | fr | texto-principal e texto-html | Le 10 février, la | Le 10 février 2017, la |
 
-**3. O texto anuncia três palestrantes e esquece Antonio Fonseca. O blog da WAS da época diz que ele e Alberto apresentaram "Travessias Extremas". O projeto era futuro em 2017: vai para o passado**
+**3. Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português: o ano**
 
 | | Campo | Antes | Depois |
 |---|---|---|---|
-| pt | texto-principal e texto-html | Em seguida Alberto Andrich se juntou a ele, revelando um próximo projeto audacioso, "Travessias Extremas". Este desafio consiste em | Em seguida, Antonio Fonseca e Alberto Andrich revelaram um projeto audacioso, ainda por realizar, "Travessias Extremas". O desafio consistia em |
-| fr | texto-principal e texto-html | Alberto Andrich l’a ensuite rejoint pour dévoiler un projet audacieux à venir, | Antonio Fonseca et Alberto Andrich ont ensuite dévoilé un projet audacieux, alors à venir, |
+| en | texto-principal e texto-html | On February 10, the | On February 10, 2017, the |
+| es | texto-principal e texto-html | El 10 de febrero, la | El 10 de febrero de 2017, la |
 
 **Frases coladas** no resumo da lista, em português: entrou o espaço em 3 lugar(es).
 
@@ -252,6 +275,15 @@ Campos: `texto-principal` é a página, `texto-html` é o resumo da lista, `name
 | pt | texto-principal e texto-html | Waldemar Niclewicz, montanhista | Waldemar Niclevicz, montanhista |
 | fr | texto-principal e texto-html | Coronel Leite et Waldemar Niclewicz | Coronel Leite et Waldemar Niclevicz |
 | fr | texto-principal e texto-html | Waldemar Niclewicz, alpiniste | Waldemar Niclevicz, alpiniste |
+
+**3. Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português: Niclevicz com "v"**
+
+| | Campo | Antes | Depois |
+|---|---|---|---|
+| en | texto-principal e texto-html | Coronel Leite and Waldemar Niclewicz | Coronel Leite and Waldemar Niclevicz |
+| en | texto-principal e texto-html | Waldemar Niclewicz, an experienced | Waldemar Niclevicz, an experienced |
+| es | texto-principal e texto-html | Coronel Leite y Waldemar Niclewicz | Coronel Leite y Waldemar Niclevicz |
+| es | texto-principal e texto-html | Waldemar Niclewicz, montañista | Waldemar Niclevicz, montañista |
 
 ## X, Vitória (24/6/2017)
 `adventure-crossroads-x-celebracao-de-aventura-e-exploracao-em-vitoria-es`
@@ -290,7 +322,7 @@ Campos: `texto-principal` é a página, `texto-html` é o resumo da lista, `name
 
 | | Campo | Antes | Depois |
 |---|---|---|---|
-| pt | texto-principal e texto-html | e a aventura, uma que esperamos que continue | e a aventura, que esperamos que continue |
+| pt | texto-principal e texto-html | e a aventura, uma que esperamos que continue | e a aventura, uma missão que esperamos que continue |
 | pt | texto-principal e texto-html | nossos próximos eventos e junte-se a nós | nossos próximos eventos e a se juntar a nós |
 
 ## XI, Lagoa dos Ingleses (11/11/2017)

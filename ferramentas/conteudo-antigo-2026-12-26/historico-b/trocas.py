@@ -40,6 +40,9 @@ T[I3] = [
  'pt': [(PH, 'que há anos residem em um veleiro no Caribe', 'que viviam havia anos em um veleiro no Caribe')],
  'fr': [(PH, 'qui vivent depuis des années sur un voilier', 'qui vivaient depuis des années sur un voilier')]}),
 ('Termo em desuso; o francês já diz "en situation de handicap"', {'pt': [(PH, 'pessoas portadoras de deficiência', 'pessoas com deficiência')]}),
+('Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português: quatro palestrantes, e a morada no veleiro no passado', {
+ 'en': [(PH, 'welcoming three notable speakers', 'welcoming four notable speakers'), (PH, 'who have lived on a sailboat in the Caribbean for years', 'who had been living on a sailboat in the Caribbean for years')],
+ 'es': [(PH, 'contar con tres conferencistas destacados', 'contar con cuatro conferencistas destacados'), (PH, 'que viven desde hace años en un velero', 'que vivían desde hacía años en un velero')]}),
 ]
 T[I4] = [
 (MAI, {'pt': [(S, 'Reunindo Pioneiros da Aventura em Prol da Educação e Preservação Ambiental', 'Reunindo pioneiros da aventura em prol da educação e preservação ambiental')]}),
@@ -50,6 +53,9 @@ T[I5] = [
 (MAI, {'pt': [(S, 'Celebrando a Diversidade e Inclusão no Mundo da Aventura', 'Celebrando a diversidade e inclusão no mundo da aventura')]}),
 (ANO, {'pt': [(PH, 'no dia 19 de setembro em Belo Horizonte - MG,', 'no dia 19 de setembro de 2016 em Belo Horizonte (MG),')],
        'fr': [(PH, 'le 19 septembre à Belo Horizonte', 'le 19 septembre 2016 à Belo Horizonte')]}),
+('Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português: o ano', {
+ 'en': [(PH, 'on September 19 in Belo Horizonte', 'on September 19, 2016, in Belo Horizonte')],
+ 'es': [(PH, 'el 19 de septiembre en Belo Horizonte', 'el 19 de septiembre de 2016 en Belo Horizonte')]}),
 ]
 T[I6] = [
 ('Travessão no título vira vírgula, como no francês', {'pt': [(N, 'Pedra Bela Vista – um marco', 'Pedra Bela Vista, um marco')]}),
@@ -74,14 +80,17 @@ T[I8] = [
  'fr': [(PH, 'Le 14 décembre dernier,', 'Le 14 décembre 2016,')]}),
 ('"Hospedou" um evento é inglês traduzido', {'pt': [(PH, 'que hospedou o evento', 'que sediou o evento')]}),
 ('Fala da época, no passado', {'pt': [(PH, 'cotidiana", afirma Alberto', 'cotidiana", afirmou Alberto')], 'fr': [(PH, '», affirme Alberto', '», a affirmé Alberto')]}),
+('Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português: o ano, e a fala no passado', {
+ 'en': [(PH, 'On December 14, the', 'On December 14, 2016, the'), (PH, 'everyday lives," says Alberto', 'everyday lives," said Alberto')],
+ 'es': [(PH, 'El 14 de diciembre, la', 'El 14 de diciembre de 2016, la'), (PH, 'vida cotidiana", afirma Alberto', 'vida cotidiana", afirmó Alberto')]}),
 ]
 T[I9] = [
 (MAI, {'pt': [(S, 'Celebrando a Aventura com Palestrantes Experientes', 'Celebrando a aventura com palestrantes experientes')]}),
 (ANO, {'pt': [(PH, 'No dia 10 de fevereiro, a', 'No dia 10 de fevereiro de 2017, a')], 'fr': [(PH, 'Le 10 février, la', 'Le 10 février 2017, la')]}),
-('O texto anuncia três palestrantes e esquece Antonio Fonseca. O blog da WAS da época diz que ele e Alberto apresentaram "Travessias Extremas". O projeto era futuro em 2017: vai para o passado', {
- 'pt': [(PH, 'Em seguida Alberto Andrich se juntou a ele, revelando um próximo projeto audacioso, "Travessias Extremas". Este desafio consiste em',
-             'Em seguida, Antonio Fonseca e Alberto Andrich revelaram um projeto audacioso, ainda por realizar, "Travessias Extremas". O desafio consistia em')],
- 'fr': [(PH, 'Alberto Andrich l’a ensuite rejoint pour dévoiler un projet audacieux à venir,', 'Antonio Fonseca et Alberto Andrich ont ensuite dévoilé un projet audacieux, alors à venir,')]}),
+# TIRADA na segunda leitura: a frase de "Travessias Extremas" (Antonio Fonseca). Só o blog da WAS sustenta; virou pergunta ao Alberto. O texto fica como estava.
+('Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português: o ano', {
+ 'en': [(PH, 'On February 10, the', 'On February 10, 2017, the')],
+ 'es': [(PH, 'El 10 de febrero, la', 'El 10 de febrero de 2017, la')]}),
 ]
 T[AMAN] = [
 ('O nome oficial é Academia Militar das Agulhas Negras; e o travessão do título vira parênteses', {'pt': [
@@ -92,6 +101,9 @@ T[AMAN] = [
 ('O sobrenome é Niclevicz, com "v"', {
  'pt': [(PH, 'Coronel Leite e Waldemar Niclewicz', 'Coronel Leite e Waldemar Niclevicz'), (PH, 'Waldemar Niclewicz, montanhista', 'Waldemar Niclevicz, montanhista')],
  'fr': [(PH, 'Coronel Leite et Waldemar Niclewicz', 'Coronel Leite et Waldemar Niclevicz'), (PH, 'Waldemar Niclewicz, alpiniste', 'Waldemar Niclevicz, alpiniste')]}),
+('Segunda leitura: inglês e espanhol passam a dizer o mesmo que o português: Niclevicz com "v"', {
+ 'en': [(PH, 'Coronel Leite and Waldemar Niclewicz', 'Coronel Leite and Waldemar Niclevicz'), (PH, 'Waldemar Niclewicz, an experienced', 'Waldemar Niclevicz, an experienced')],
+ 'es': [(PH, 'Coronel Leite y Waldemar Niclewicz', 'Coronel Leite y Waldemar Niclevicz'), (PH, 'Waldemar Niclewicz, montañista', 'Waldemar Niclevicz, montañista')]}),
 ]
 T[VIT] = [
 ('Legenda no passado', {
@@ -109,7 +121,7 @@ T[VIT] = [
  'es': [(PH, 'tuvo lugar el 24 de junio en', 'tuvo lugar el 24 de junio de 2017 en'), (S, 'el 24 de junio: Alberto Andrich y Marco Brotto hablan de', 'el 24 de junio de 2017: Alberto Andrich y Marco Brotto hablaron de')],
  'fr': [(PH, 'a eu lieu le 24 juin, dans', 'a eu lieu le 24 juin 2017, dans'), (S, 'le 24 juin : Alberto Andrich et Marco Brotto parlent d’aurores', 'le 24 juin 2017 : Alberto Andrich et Marco Brotto ont parlé d’aurores')]}),
 ('Concordância e construção traduzida', {'pt': [
- (PH, 'e a aventura, uma que esperamos que continue', 'e a aventura, que esperamos que continue'),
+ (PH, 'e a aventura, uma que esperamos que continue', 'e a aventura, uma missão que esperamos que continue'),
  (PH, 'nossos próximos eventos e junte-se a nós', 'nossos próximos eventos e a se juntar a nós')]}),
 ]
 T[I11] = [
