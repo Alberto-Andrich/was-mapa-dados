@@ -40,3 +40,6 @@ Só prometer se alguém for cumprir: o Webflow não apaga sozinho. Precisa de um
 - Não achei no repositório uma página de política de privacidade. O aviso dentro do formulário cobre o básico, mas a política faz falta.
 
 Fonte: [Lei 13.709/2018](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/L13709compilado.htm), arts. 8º, 9º, 14, 15, 16, 18 e 33, consulta em 26/12/2026.
+
+
+**Decisão de 26/12, 13h54:** "Nome / WAS" só para equipe, Exploradores WAS e quem tem ligação forte com a WAS. Colaborador de fora assina só com o nome.

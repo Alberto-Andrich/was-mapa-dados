@@ -160,7 +160,7 @@ Mande até 8 fotos de uma aventura e conte a história por trás delas. Se tiver
 
 **Uso do material**
 
-O material continua sendo seu. Você autoriza a World Adventure Society (WAS) a publicá-lo no site e nas redes sociais da WAS, sem pagamento e sem exclusividade, com o crédito "Nome / WAS". Podemos ajustar tamanho e corte, revisar o texto e traduzir, sem mudar o sentido. Não vendemos o material nem o entregamos a parceiros. O envio não garante a publicação.
+O material continua sendo seu. Você autoriza a World Adventure Society (WAS) a publicá-lo no site e nas redes sociais da WAS, sem pagamento e sem exclusividade, com o crédito em seu nome. Podemos ajustar tamanho e corte, revisar o texto e traduzir, sem mudar o sentido. Não vendemos o material nem o entregamos a parceiros. O envio não garante a publicação.
 
 Para pedir a retirada, escreva pela página Enviar mensagem. Tiramos do site e das redes da WAS em até 15 dias. Não conseguimos apagar cópias que outras pessoas já tenham compartilhado.
 
@@ -199,7 +199,7 @@ Send up to 8 photos from one adventure and tell us the story behind them. If you
 
 **How we use your material**
 
-The material remains yours. You authorize the World Adventure Society (WAS) to publish it on the WAS website and social media, without payment and on a non-exclusive basis, credited as "Name / WAS". We may resize or crop images, edit the text and translate it, without changing its meaning. We do not sell the material or hand it to partners. Submitting does not guarantee publication.
+The material remains yours. You authorize the World Adventure Society (WAS) to publish it on the WAS website and social media, without payment and on a non-exclusive basis, credited to you by name. We may resize or crop images, edit the text and translate it, without changing its meaning. We do not sell the material or hand it to partners. Submitting does not guarantee publication.
 
 To ask us to remove it, write to us through the Send a message page. We will take it off the WAS website and social media within 15 days. We cannot delete copies that other people have already shared.
 
@@ -238,7 +238,7 @@ Envía hasta 8 fotos de una aventura y cuenta la historia detrás de ellas. Si t
 
 **Uso del material**
 
-El material sigue siendo tuyo. Autorizas a la World Adventure Society (WAS) a publicarlo en el sitio y en las redes sociales de la WAS, sin pago y sin exclusividad, con el crédito "Nombre / WAS". Podemos ajustar el tamaño y el encuadre, revisar el texto y traducirlo, sin cambiar el sentido. No vendemos el material ni lo entregamos a terceros. El envío no garantiza la publicación.
+El material sigue siendo tuyo. Autorizas a la World Adventure Society (WAS) a publicarlo en el sitio y en las redes sociales de la WAS, sin pago y sin exclusividad, con el crédito a tu nombre. Podemos ajustar el tamaño y el encuadre, revisar el texto y traducirlo, sin cambiar el sentido. No vendemos el material ni lo entregamos a terceros. El envío no garantiza la publicación.
 
 Para pedir que lo retiremos, escríbenos desde la página Enviar mensaje. Lo quitamos del sitio y de las redes de la WAS en un plazo de 15 días. No podemos borrar copias que otras personas ya hayan compartido.
 
@@ -277,7 +277,7 @@ Envoyez jusqu’à 8 photos d’une aventure et racontez leur histoire. Si vous 
 
 **Utilisation du contenu**
 
-Le contenu reste le vôtre. Vous autorisez la World Adventure Society (WAS) à le publier sur son site et ses réseaux sociaux, sans rémunération et sans exclusivité, avec le crédit « Nom / WAS ». Nous pouvons ajuster la taille et le cadrage, relire le texte et le traduire, sans en changer le sens. Nous ne vendons pas le contenu et ne le transmettons pas à des partenaires. L’envoi ne garantit pas la publication.
+Le contenu reste le vôtre. Vous autorisez la World Adventure Society (WAS) à le publier sur son site et ses réseaux sociaux, sans rémunération et sans exclusivité, avec le crédit à votre nom. Nous pouvons ajuster la taille et le cadrage, relire le texte et le traduire, sans en changer le sens. Nous ne vendons pas le contenu et ne le transmettons pas à des partenaires. L’envoi ne garantit pas la publication.
 
 Pour demander le retrait, écrivez-nous depuis la page Envoyer un message. Nous le retirons du site et des réseaux de la WAS sous 15 jours. Nous ne pouvons pas effacer les copies déjà partagées par d’autres personnes.
 
@@ -331,7 +331,7 @@ Tem um relato, um vídeo, um áudio ou um documento sobre aventura? Cole o texto
 
 **Uso do material**
 
-O material continua sendo seu. Você autoriza a World Adventure Society (WAS) a publicá-lo no site e nas redes sociais da WAS, sem pagamento e sem exclusividade, com o crédito "Nome / WAS". Podemos ajustar tamanho e corte, revisar o texto e traduzir, sem mudar o sentido. Não vendemos o material nem o entregamos a parceiros. O envio não garante a publicação.
+O material continua sendo seu. Você autoriza a World Adventure Society (WAS) a publicá-lo no site e nas redes sociais da WAS, sem pagamento e sem exclusividade, com o crédito em seu nome. Podemos ajustar tamanho e corte, revisar o texto e traduzir, sem mudar o sentido. Não vendemos o material nem o entregamos a parceiros. O envio não garante a publicação.
 
 Para pedir a retirada, escreva pela página Enviar mensagem. Tiramos do site e das redes da WAS em até 15 dias. Não conseguimos apagar cópias que outras pessoas já tenham compartilhado.
 
@@ -365,7 +365,7 @@ Do you have a story, a video, a recording or a document about adventure? Paste t
 
 **How we use your material**
 
-The material remains yours. You authorize the World Adventure Society (WAS) to publish it on the WAS website and social media, without payment and on a non-exclusive basis, credited as "Name / WAS". We may resize or crop images, edit the text and translate it, without changing its meaning. We do not sell the material or hand it to partners. Submitting does not guarantee publication.
+The material remains yours. You authorize the World Adventure Society (WAS) to publish it on the WAS website and social media, without payment and on a non-exclusive basis, credited to you by name. We may resize or crop images, edit the text and translate it, without changing its meaning. We do not sell the material or hand it to partners. Submitting does not guarantee publication.
 
 To ask us to remove it, write to us through the Send a message page. We will take it off the WAS website and social media within 15 days. We cannot delete copies that other people have already shared.
 
@@ -399,7 +399,7 @@ We keep only what you enter here, plus the date and language of the submission, 
 
 **Uso del material**
 
-El material sigue siendo tuyo. Autorizas a la World Adventure Society (WAS) a publicarlo en el sitio y en las redes sociales de la WAS, sin pago y sin exclusividad, con el crédito "Nombre / WAS". Podemos ajustar el tamaño y el encuadre, revisar el texto y traducirlo, sin cambiar el sentido. No vendemos el material ni lo entregamos a terceros. El envío no garantiza la publicación.
+El material sigue siendo tuyo. Autorizas a la World Adventure Society (WAS) a publicarlo en el sitio y en las redes sociales de la WAS, sin pago y sin exclusividad, con el crédito a tu nombre. Podemos ajustar el tamaño y el encuadre, revisar el texto y traducirlo, sin cambiar el sentido. No vendemos el material ni lo entregamos a terceros. El envío no garantiza la publicación.
 
 Para pedir que lo retiremos, escríbenos desde la página Enviar mensaje. Lo quitamos del sitio y de las redes de la WAS en un plazo de 15 días. No podemos borrar copias que otras personas ya hayan compartido.
 
@@ -433,7 +433,7 @@ Vous avez un récit, une vidéo, un enregistrement ou un document sur l’aventu
 
 **Utilisation du contenu**
 
-Le contenu reste le vôtre. Vous autorisez la World Adventure Society (WAS) à le publier sur son site et ses réseaux sociaux, sans rémunération et sans exclusivité, avec le crédit « Nom / WAS ». Nous pouvons ajuster la taille et le cadrage, relire le texte et le traduire, sans en changer le sens. Nous ne vendons pas le contenu et ne le transmettons pas à des partenaires. L’envoi ne garantit pas la publication.
+Le contenu reste le vôtre. Vous autorisez la World Adventure Society (WAS) à le publier sur son site et ses réseaux sociaux, sans rémunération et sans exclusivité, avec le crédit à votre nom. Nous pouvons ajuster la taille et le cadrage, relire le texte et le traduire, sans en changer le sens. Nous ne vendons pas le contenu et ne le transmettons pas à des partenaires. L’envoi ne garantit pas la publication.
 
 Pour demander le retrait, écrivez-nous depuis la page Envoyer un message. Nous le retirons du site et des réseaux de la WAS sous 15 jours. Nous ne pouvons pas effacer les copies déjà partagées par d’autres personnes.
 
