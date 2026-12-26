@@ -616,3 +616,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
   - 60: LÍNGUA: Marrocos, Argélia, Tunísia e Mauritânia francês; LÍBANO FRANCÊS (não inglês); Macau inglês; Bélgica e Suíça pela língua do aparelho.
   - Mais tarde, no computador: 1, 2, 3, 5, 11b, 17, 18, 46 a 51, 55, 57, 59 e os nomes do Conselho. Vai ler: 12, 13, 35. Aguardando terceiros: 52, 54 (chegou uma prévia). 53 respondida na conversa. Pediu explicação: 25, 26, 38, 39, 56.
 - 26/12, 08h11: 61 ícones de muralha e templo APROVADOS; para a Ásia, templo com telhado oriental. 62 SIM: texto da ficha dele. 63 SIM: tirar o botão de assistir dos 3 filmes em teste até confirmar direitos (RESERVA: voltam um a um). 56: ele mesmo liga para os hospitais de Soure e Salvaterra. 25, 26, 38 (painel depois da abertura), 39 (filtro do Gmail), 40 e 42 confirmados.
+- 26/12, 08h15: 52 e 53 RESPONDIDAS na conversa. No site e no repositório entra só o ano: Beto Pandiani 1957, Flávio Leão 1947.

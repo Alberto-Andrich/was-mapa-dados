@@ -1,0 +1,173 @@
+{
+ "colecao": "6b11bc15e113e6af2fe53f4d",
+ "itens": [
+  {
+   "id": "6b11bce80ccd28bf5f7c8bdf",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "en-las-ruinas-de-chan-chan",
+   "lingua": "pt",
+   "antes_sha256": {
+    "link-do-arquivo-de-video": "59588b748d816229d383c246faf5836e50792af039802ade53d61a0a0c38664a",
+    "forma-de-exibicao": "d5c696ef2535f82edb3fc3dd4e50ad23bc3369634553525e2899cac7ed387228"
+   },
+   "fieldData": {
+    "link-do-arquivo-de-video": null,
+    "forma-de-exibicao": "f02e645a4cad55d12ba9dbfc13b21ea2"
+   }
+  },
+  {
+   "id": "6b11bce80ccd28bf5f7c8bdf",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "en-las-ruinas-de-chan-chan",
+   "lingua": "en",
+   "antes_sha256": {
+    "link-do-arquivo-de-video": "59588b748d816229d383c246faf5836e50792af039802ade53d61a0a0c38664a",
+    "forma-de-exibicao": "d5c696ef2535f82edb3fc3dd4e50ad23bc3369634553525e2899cac7ed387228"
+   },
+   "fieldData": {
+    "link-do-arquivo-de-video": null,
+    "forma-de-exibicao": "f02e645a4cad55d12ba9dbfc13b21ea2"
+   }
+  },
+  {
+   "id": "6b11bce80ccd28bf5f7c8bdf",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "en-las-ruinas-de-chan-chan",
+   "lingua": "es",
+   "antes_sha256": {
+    "link-do-arquivo-de-video": "59588b748d816229d383c246faf5836e50792af039802ade53d61a0a0c38664a",
+    "forma-de-exibicao": "d5c696ef2535f82edb3fc3dd4e50ad23bc3369634553525e2899cac7ed387228"
+   },
+   "fieldData": {
+    "link-do-arquivo-de-video": null,
+    "forma-de-exibicao": "f02e645a4cad55d12ba9dbfc13b21ea2"
+   }
+  },
+  {
+   "id": "6b11bce80ccd28bf5f7c8bdf",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "en-las-ruinas-de-chan-chan",
+   "lingua": "fr",
+   "antes_sha256": {
+    "link-do-arquivo-de-video": "59588b748d816229d383c246faf5836e50792af039802ade53d61a0a0c38664a",
+    "forma-de-exibicao": "d5c696ef2535f82edb3fc3dd4e50ad23bc3369634553525e2899cac7ed387228"
+   },
+   "fieldData": {
+    "link-do-arquivo-de-video": null,
+    "forma-de-exibicao": "f02e645a4cad55d12ba9dbfc13b21ea2"
+   }
+  },
+  {
+   "id": "6b11bce80ccd28bf5f7c8bd3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "preparativos-kon-tiki",
+   "lingua": "pt",
+   "antes_sha256": {
+    "link-do-arquivo-de-video": "a41ff89ca8759e5c19f113043350a2012805df290d0af493bec6e1a10159e811",
+    "forma-de-exibicao": "d5c696ef2535f82edb3fc3dd4e50ad23bc3369634553525e2899cac7ed387228"
+   },
+   "fieldData": {
+    "link-do-arquivo-de-video": null,
+    "forma-de-exibicao": "f02e645a4cad55d12ba9dbfc13b21ea2"
+   }
+  },
+  {
+   "id": "6b11bce80ccd28bf5f7c8bd3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "preparativos-kon-tiki",
+   "lingua": "en",
+   "antes_sha256": {
+    "link-do-arquivo-de-video": "a41ff89ca8759e5c19f113043350a2012805df290d0af493bec6e1a10159e811",
+    "forma-de-exibicao": "d5c696ef2535f82edb3fc3dd4e50ad23bc3369634553525e2899cac7ed387228"
+   },
+   "fieldData": {
+    "link-do-arquivo-de-video": null,
+    "forma-de-exibicao": "f02e645a4cad55d12ba9dbfc13b21ea2"
+   }
+  },
+  {
+   "id": "6b11bce80ccd28bf5f7c8bd3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "preparativos-kon-tiki",
+   "lingua": "es",
+   "antes_sha256": {
+    "link-do-arquivo-de-video": "a41ff89ca8759e5c19f113043350a2012805df290d0af493bec6e1a10159e811",
+    "forma-de-exibicao": "d5c696ef2535f82edb3fc3dd4e50ad23bc3369634553525e2899cac7ed387228"
+   },
+   "fieldData": {
+    "link-do-arquivo-de-video": null,
+    "forma-de-exibicao": "f02e645a4cad55d12ba9dbfc13b21ea2"
+   }
+  },
+  {
+   "id": "6b11bce80ccd28bf5f7c8bd3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "preparativos-kon-tiki",
+   "lingua": "fr",
+   "antes_sha256": {
+    "link-do-arquivo-de-video": "a41ff89ca8759e5c19f113043350a2012805df290d0af493bec6e1a10159e811",
+    "forma-de-exibicao": "d5c696ef2535f82edb3fc3dd4e50ad23bc3369634553525e2899cac7ed387228"
+   },
+   "fieldData": {
+    "link-do-arquivo-de-video": null,
+    "forma-de-exibicao": "f02e645a4cad55d12ba9dbfc13b21ea2"
+   }
+  },
+  {
+   "id": "6b11bce80ccd28bf5f7c8bd1",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "agricultural-explorations-ceylon-sumatra-java",
+   "lingua": "pt",
+   "antes_sha256": {
+    "link-do-arquivo-de-video": "db7317847758095463192c23cf52dbee9a9e94fcac88afed4330593e8b16bccb",
+    "forma-de-exibicao": "d5c696ef2535f82edb3fc3dd4e50ad23bc3369634553525e2899cac7ed387228"
+   },
+   "fieldData": {
+    "link-do-arquivo-de-video": null,
+    "forma-de-exibicao": "f02e645a4cad55d12ba9dbfc13b21ea2"
+   }
+  },
+  {
+   "id": "6b11bce80ccd28bf5f7c8bd1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "agricultural-explorations-ceylon-sumatra-java",
+   "lingua": "en",
+   "antes_sha256": {
+    "link-do-arquivo-de-video": "db7317847758095463192c23cf52dbee9a9e94fcac88afed4330593e8b16bccb",
+    "forma-de-exibicao": "d5c696ef2535f82edb3fc3dd4e50ad23bc3369634553525e2899cac7ed387228"
+   },
+   "fieldData": {
+    "link-do-arquivo-de-video": null,
+    "forma-de-exibicao": "f02e645a4cad55d12ba9dbfc13b21ea2"
+   }
+  },
+  {
+   "id": "6b11bce80ccd28bf5f7c8bd1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "agricultural-explorations-ceylon-sumatra-java",
+   "lingua": "es",
+   "antes_sha256": {
+    "link-do-arquivo-de-video": "db7317847758095463192c23cf52dbee9a9e94fcac88afed4330593e8b16bccb",
+    "forma-de-exibicao": "d5c696ef2535f82edb3fc3dd4e50ad23bc3369634553525e2899cac7ed387228"
+   },
+   "fieldData": {
+    "link-do-arquivo-de-video": null,
+    "forma-de-exibicao": "f02e645a4cad55d12ba9dbfc13b21ea2"
+   }
+  },
+  {
+   "id": "6b11bce80ccd28bf5f7c8bd1",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "agricultural-explorations-ceylon-sumatra-java",
+   "lingua": "fr",
+   "antes_sha256": {
+    "link-do-arquivo-de-video": "db7317847758095463192c23cf52dbee9a9e94fcac88afed4330593e8b16bccb",
+    "forma-de-exibicao": "d5c696ef2535f82edb3fc3dd4e50ad23bc3369634553525e2899cac7ed387228"
+   },
+   "fieldData": {
+    "link-do-arquivo-de-video": null,
+    "forma-de-exibicao": "f02e645a4cad55d12ba9dbfc13b21ea2"
+   }
+  }
+ ]
+}
