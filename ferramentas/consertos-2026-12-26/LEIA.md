@@ -1,5 +1,7 @@
 # Consertos de 26/12/2026: passo a passo para a conversa principal
 
+**Já teve segunda leitura (25/12, noite). A ordem de aplicação é a de `ORDEM-26-12.md`, que junta este pacote com o de SEO.** A leitura mudou só o `site-registrados-1.0.2.js` (Sabá, no guia do Iêmen) e o `integrity` dele.
+
 Preparado em 25/12/2026, noite, a partir de `dossies/conferencia-seguranca/TELA-2026-12-25-NOITE.md`. Nada foi publicado, nem gravado no Webflow, nem enviado ao git. `worker/` e `v1/` não foram tocados.
 
 Site `5c8fb586e1e6032286bcf1ef`. Endereço base (abaixo, `W`): `https://was-mapa-dados.albertoandrich.workers.dev/v1/`.
@@ -15,7 +17,7 @@ Site `5c8fb586e1e6032286bcf1ef`. Endereço base (abaixo, `W`): `https://was-mapa
 | `destinos/servicos-destino-1.0.4.js` | `sha384-PERuO69P6gJosxDaZan6KpIzGz2eGKt1f8S71eJwzLekUqgQ+FLsC5BgTm1lfQ5E` |
 | `saude/saude-1.0.8.js` | `sha384-qA7sHCiEPc7Ot0dAKtzIEhNAeLQgAj4ZaY+1GXVeFBEqj7mfThmMqCD35d9g2zpp` |
 | `capas/capa-foco-1.0.3.js` | `sha384-kYp+Ch2sz5iwqPeS6CE6RufIB1tAllVpVz4CnVqBlW0JOYuwUWZ8xVsB2g3GBMH4` |
-| `site/site-registrados-1.0.2.js` | `sha384-ZosZxsEywb6ei1K9eP0X4Cd0Lhxs87yqqMziegHqZNlwGWZJIAHOoeJPMHDSqmai` |
+| `site/site-registrados-1.0.2.js` | `sha384-SM3hHwQ5i+QZAuMvffw0oWyvD6lRDIaZ77gUbOfNKGVWrXnZ4FlX02j0dUIJSDTp` |
 | `site/wasmosaico-1.0.6.js` | `sha384-d02nrWgK5U8PQtkJRvkJFkf4xO39S2A8HqMsIyIBUf5O7x7OisaQZ9ud9fqNO0Cj` |
 | `saude/altitudes-3.json` | não se usa (é lido por `fetch`) |
 
@@ -85,12 +87,14 @@ Limite: usei os corpos guardados, e alguma capa pode ter sido trocada depois. O 
 | Palenque | Palenque, México | San Basilio de Palenque e o guia de Cartagena |
 | Potosí | Potosí, Bolívia | San Luis Potosí, México |
 | Le Cap (fr) | Cidade do Cabo | Le Cap-Haïtien, Le Cap Horn, Le Cap-Vert |
-| Saba | ilha de Saba | reino de Sabá, rainha de Sabá |
+| Saba | ilha de Saba | reino de Sabá, rainha de Sabá; guia do Iêmen inteiro (acrescentado na segunda leitura) |
 | Churchill | Churchill, Manitoba | Winston Churchill e outros nomes de pessoa |
 | Fez (pt) | medina de Fez | o verbo "Fez" no começo da frase |
 | The Baths, Ilha Grande, Killarney, Parque dos Vulcões | outro lugar | banhos de Afrodite (Chipre), Upaon-Açu (São Luís), a samambaia, o parque do Havaí |
 
-**Teste:** 2.527 textos guardados, 4 línguas, versão antiga contra a nova: 1.842 links antes, 147 a menos, nenhum link novo, nenhum erro. Li a lista: 146 iam para o lugar errado. O outro é a samambaia "Killarney", link dispensável. "Mira el Perito Moreno y el Fitz Roy" continua ligando à geleira.
+**Teste:** 2.527 textos guardados, 4 línguas, versão antiga contra a nova: 1.842 links antes, 150 a menos, nenhum link novo, nenhum erro. A lista foi lida inteira duas vezes: 149 iam para o lugar errado. O outro é a samambaia "Killarney", link dispensável. "Mira el Perito Moreno y el Fitz Roy" continua ligando à geleira.
+
+**No site real:** o ligador só aceita nomes com mais de 3 letras, e o teste não aplicava isso. "Fez" (7 dos 150) e "K2" não devem virar link hoje; a regra do "Fez" fica como prevenção.
 
 **Limite:** a lista usada foi a dos nomes dos destinos do repositório, mais "Perito Moreno" e as correções do `grupos.json`. A lista completa de `/dados-lugares` só existe no Webflow. Se ela tiver outras formas curtas, pode haver outros casos.
 
@@ -121,7 +125,7 @@ Vem do mosaico, `site/wasmosaico-1.0.5.js`: os créditos estão escritos em port
 ## 5. Texto alternativo da foto de Langtang (guia do Sagarmatha)
 Vi a foto: `v1/leves/6b083fff7f20dbf2ad38a38e_sagarmatha-langtang-1600.webp`. Não há vale verde. O lugar vem do texto antigo; não dá para confirmar pela imagem.
 
-No CMS, corpo do destino `sagarmatha-national-park`, trocar só o `alt` dessa imagem:
+Fila pronta: `fila/langtang-alt-2026-12-26.json`, para rodar depois da fila do Nepal, que mexe no mesmo corpo. No CMS, corpo do destino `sagarmatha-national-park`, trocar só o `alt` dessa imagem:
 | | Sai | Entra |
 |---|---|---|
 | pt | O sol da manhã iluminando montanhas nevadas acima de um vale verde em Langtang | Encosta rochosa escura com manchas de neve e várias linhas de montanhas azuladas sob um céu alaranjado, em Langtang |
