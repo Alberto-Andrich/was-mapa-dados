@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gera os 2 CSS e a página de prévia. Uso, na raiz do repo: python3 -B ferramentas/decisoes-2026-12-26/icones/gerar.py
+"""Gera os 3 CSS e a página de prévia. Uso, na raiz do repo: python3 -B ferramentas/decisoes-2026-12-26/icones/gerar.py
 Mudar um guia de ícone: mover o nome de lista aqui e rodar de novo."""
 import html, json, os, re
 A = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(A, '../../..')
@@ -28,6 +28,11 @@ CAB = '''/* WAS ícones por página %s (26/12/2026). %s
 g = regra(EXPL, ['niede-guidon'], 'explorar-ciencia-1.svg')
 open(A + '/icones-itens-1.0.0.css', 'w').write(CAB % ('1.0.0', 'Niède Guidon com o ícone de exploração e ciência (sim do Alberto, 26/12).') + g + '}\n')
 open(A + '/icones-itens-1.1.0.css', 'w').write(CAB % ('1.1.0', '= 1.0.0 + muralha e templo em %d guias. SÓ DEPOIS de o Alberto aprovar os desenhos.' % len(MURALHA + TEMPLO)) + g + regra(DEST, MURALHA, 'cidade-muralha-1.svg') + regra(DEST, TEMPLO, 'templo-1.svg') + '}\n')
+
+# 1.2.0 (26/12, sim do Alberto à muralha e ao templo; templo de telhado oriental para a Ásia). Os 7 abaixo saem do templo grego; os outros 9 ficam com ele.
+ORIENTAL = 'angkor ayutthaya-and-sukhothai kathmandu-valley kyoto-nara lhasa-potala-palace luang-prabang varanasi'.split()
+GREGO = [s for s in TEMPLO if s not in ORIENTAL]; assert set(ORIENTAL) <= set(TEMPLO) and len(GREGO) == 9
+open(A + '/icones-itens-1.2.0.css', 'w').write(CAB % ('1.2.0', 'Niède Guidon com o ícone de ciência; muralha em %d guias, templo em %d e templo oriental em %d (aprovado pelo Alberto, 26/12).' % (len(MURALHA), len(GREGO), len(ORIENTAL))) + g + regra(DEST, MURALHA, 'cidade-muralha-1.svg') + regra(DEST, GREGO, 'templo-1.svg') + regra(DEST, ORIENTAL, 'templo-oriental-1.svg') + '}\n')
 
 svg = lambda f: open(f).read().strip().replace('width="64" height="64" ', 'aria-hidden="true" ')
 novo = lambda n: svg(f'{A}/{n}.svg'); velho = lambda n: svg(f'{R}/v1/icones-cabecalho/{n}.svg')
