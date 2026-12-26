@@ -7,7 +7,9 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "ale-dupont",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "31db9094518e9ee59140dca6c7109ade4320eb28d6ea987239601fc3c9930342"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -21,7 +23,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "ale-dupont",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "5bcddb116d5a6738467ca8c467ca66e07f33d431ec00194b28068d9fc90c02b3"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -39,7 +43,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "ale-dupont",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "9f70757bc888774a016d47c3e9e3861fdf4c78cc4530229b13ea9d30948ec00e"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -53,7 +59,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "ale-dupont",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "e23a082f33cf921b08488911b5199c7cbb4ce9c6035cdef955a2807359784fad"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -71,7 +79,9 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "arthur-simoes",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "7bae8da619a2cf8d73438af85502d43121e611d3e9e59bc9abb67e1f06ead24e"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -85,7 +95,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "arthur-simoes",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "27e11f7c78e4f32e595dda3bbb55bed270ceaf1021825dc04e442d7b9b36f838"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -99,7 +111,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "arthur-simoes",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "8ee3f59c1f68e0b87365c0e58225c9b31093bedfc018e62ce6011f2644be9b30"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -113,7 +127,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "arthur-simoes",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "b2bd48d5514611ff3b8af6ff12f0716dd14eeddb67b386056c2eae0a4457706a"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -135,7 +151,9 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "carolina-schrappe",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "d50d3c4e9a1ce0d61e1c6d31c5cada1fc70b2bbd742daf54ad4139c03e2cdff3"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -148,27 +166,31 @@
     },
     {
      "antes": "Em dezembro, estava no Mundial por equipes, em Hurghada, no Egito.",
-     "depois": "Em dezembro, estava inscrita no Mundial por equipes, em Hurghada, no Egito, pela seleção mista do Brasil."
+     "depois": "Foi convocada para o Mundial por equipes de dezembro, em Hurghada, no Egito, pela seleção mista do Brasil."
+    },
+    {
+     "antes": "em Florianópolis; Mundial por equipes no Egito.",
+     "depois": "em Florianópolis; convocada para o Mundial por equipes no Egito."
     },
     {
      "antes": "Ao longo da carreira, Carol somou nove recordes",
-     "depois": "Ao longo da carreira, Carol somou, segundo ela, nove recordes"
+     "depois": "Ao longo da carreira, Carol somou vários recordes"
     },
     {
      "antes": "Mundial por equipes, no Egito, na volta às competições depois de quatro anos.",
-     "depois": "Mundial por equipes, no Egito, no ano da volta às competições."
+     "depois": "Convocada para o Mundial por equipes, no Egito, no ano da volta às competições."
     },
     {
      "antes": "Team World Championship in Egypt, her return to competition after four years.",
-     "depois": "Team World Championship in Egypt, in the year she returned to competition."
+     "depois": "Selected for the Team World Championship in Egypt, in the year she returned to competition."
     },
     {
      "antes": "Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años.",
-     "depois": "Mundial por equipos, en Egipto, en el año de su regreso a la competición."
+     "depois": "Convocada para el Mundial por equipos, en Egipto, en el año de su regreso a la competición."
     },
     {
      "antes": "Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans.",
-     "depois": "Championnat du monde par équipes, en Égypte, l’année de son retour à la compétition."
+     "depois": "Sélectionnée pour le championnat du monde par équipes, en Égypte, l’année de son retour à la compétition."
     }
    ]
   },
@@ -177,7 +199,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "carolina-schrappe",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "bfa406e63c4891bd06f0a92a40d7b4de41d0fc35989d05a6ad1ffbc57e69d6c8"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -190,27 +214,31 @@
     },
     {
      "antes": "In December she competed at the Team World Championship in Hurghada, Egypt.",
-     "depois": "In December she was entered in the Team World Championship in Hurghada, Egypt, on Brazil’s mixed team."
+     "depois": "She was selected for Brazil’s mixed team at the December Team World Championship in Hurghada, Egypt."
+    },
+    {
+     "antes": "in Florianópolis; Team World Championship in Egypt.",
+     "depois": "in Florianópolis; selected for the Team World Championship in Egypt."
     },
     {
      "antes": "Over her career, Carol has set nine Brazilian",
-     "depois": "Over her career, Carol has set, by her own count, nine Brazilian"
+     "depois": "Over her career, Carol has set several Brazilian"
     },
     {
      "antes": "Mundial por equipes, no Egito, na volta às competições depois de quatro anos.",
-     "depois": "Mundial por equipes, no Egito, no ano da volta às competições."
+     "depois": "Convocada para o Mundial por equipes, no Egito, no ano da volta às competições."
     },
     {
      "antes": "Team World Championship in Egypt, her return to competition after four years.",
-     "depois": "Team World Championship in Egypt, in the year she returned to competition."
+     "depois": "Selected for the Team World Championship in Egypt, in the year she returned to competition."
     },
     {
      "antes": "Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años.",
-     "depois": "Mundial por equipos, en Egipto, en el año de su regreso a la competición."
+     "depois": "Convocada para el Mundial por equipos, en Egipto, en el año de su regreso a la competición."
     },
     {
      "antes": "Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans.",
-     "depois": "Championnat du monde par équipes, en Égypte, l’année de son retour à la compétition."
+     "depois": "Sélectionnée pour le championnat du monde par équipes, en Égypte, l’année de son retour à la compétition."
     }
    ]
   },
@@ -219,7 +247,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "carolina-schrappe",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "4e695ac50c1488e51a66d789b504933e459f60e672b50ba1b0a01f5ace8b2696"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -232,27 +262,31 @@
     },
     {
      "antes": "En diciembre compitió en el Mundial por equipos de Hurghada, en Egipto.",
-     "depois": "En diciembre estaba inscrita en el Mundial por equipos de Hurghada, en Egipto, con la selección mixta de Brasil."
+     "depois": "Fue convocada para el Mundial por equipos de diciembre, en Hurghada, Egipto, con la selección mixta de Brasil."
+    },
+    {
+     "antes": "en Florianópolis; Mundial por equipos en Egipto.",
+     "depois": "en Florianópolis; convocada para el Mundial por equipos en Egipto."
     },
     {
      "antes": "A lo largo de su carrera, Carol ha sumado nueve récords",
-     "depois": "A lo largo de su carrera, Carol ha sumado, según ella, nueve récords"
+     "depois": "A lo largo de su carrera, Carol ha sumado varios récords"
     },
     {
      "antes": "Mundial por equipes, no Egito, na volta às competições depois de quatro anos.",
-     "depois": "Mundial por equipes, no Egito, no ano da volta às competições."
+     "depois": "Convocada para o Mundial por equipes, no Egito, no ano da volta às competições."
     },
     {
      "antes": "Team World Championship in Egypt, her return to competition after four years.",
-     "depois": "Team World Championship in Egypt, in the year she returned to competition."
+     "depois": "Selected for the Team World Championship in Egypt, in the year she returned to competition."
     },
     {
      "antes": "Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años.",
-     "depois": "Mundial por equipos, en Egipto, en el año de su regreso a la competición."
+     "depois": "Convocada para el Mundial por equipos, en Egipto, en el año de su regreso a la competición."
     },
     {
      "antes": "Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans.",
-     "depois": "Championnat du monde par équipes, en Égypte, l’année de son retour à la compétition."
+     "depois": "Sélectionnée pour le championnat du monde par équipes, en Égypte, l’année de son retour à la compétition."
     },
     {
      "antes": "Toque un punto para leer",
@@ -265,7 +299,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "carolina-schrappe",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "f8c3fd3ecf5f34480c368ce9a0979467b849df57a0f9e15f2e1c03453a3fed0d"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -278,27 +314,31 @@
     },
     {
      "antes": "En décembre, elle disputait le championnat du monde par équipes à Hurghada, en Égypte.",
-     "depois": "En décembre, elle était inscrite au championnat du monde par équipes à Hurghada, en Égypte, dans l’équipe mixte du Brésil."
+     "depois": "Elle a été sélectionnée dans l’équipe mixte du Brésil pour le championnat du monde par équipes de décembre, à Hurghada, en Égypte."
+    },
+    {
+     "antes": "à Florianópolis ; championnat du monde par équipes en Égypte.",
+     "depois": "à Florianópolis ; sélectionnée pour le championnat du monde par équipes en Égypte."
     },
     {
      "antes": "Au fil de sa carrière, Carol a établi neuf records",
-     "depois": "Au fil de sa carrière, Carol a établi, selon elle, neuf records"
+     "depois": "Au fil de sa carrière, Carol a établi plusieurs records"
     },
     {
      "antes": "Mundial por equipes, no Egito, na volta às competições depois de quatro anos.",
-     "depois": "Mundial por equipes, no Egito, no ano da volta às competições."
+     "depois": "Convocada para o Mundial por equipes, no Egito, no ano da volta às competições."
     },
     {
      "antes": "Team World Championship in Egypt, her return to competition after four years.",
-     "depois": "Team World Championship in Egypt, in the year she returned to competition."
+     "depois": "Selected for the Team World Championship in Egypt, in the year she returned to competition."
     },
     {
      "antes": "Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años.",
-     "depois": "Mundial por equipos, en Egipto, en el año de su regreso a la competición."
+     "depois": "Convocada para el Mundial por equipos, en Egipto, en el año de su regreso a la competición."
     },
     {
      "antes": "Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans.",
-     "depois": "Championnat du monde par équipes, en Égypte, l’année de son retour à la compétition."
+     "depois": "Sélectionnée pour le championnat du monde par équipes, en Égypte, l’année de son retour à la compétition."
     }
    ]
   },
@@ -307,8 +347,15 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "celso-cavallini",
    "lingua": "pt",
-   "antes_sha256": {},
-   "fieldData": {},
+   "antes_sha256": {
+    "descricao-seo": "0e9c86eb06304de8eb418c13d09dfa60bd147c462f2056f91f0f69677d39f4af",
+    "resumo": "b9824268c407840b7fd656fd57b5ae7acae35b14c4c6e5f5efb5c3e50894fcb7",
+    "corpo": "31585c4d9537c48d36420552eb01ba2b3b2e3196b259dea683151512eef1ee18"
+   },
+   "fieldData": {
+    "descricao-seo": "Celso Cavallini, faixa-preta de jiu-jítsu, fez reportagens de risco na Record e apresentou a série Parques SP (Nat Geo, 2014) sobre os parques de São Paulo.",
+    "resumo": "Faixa-preta de jiu-jítsu que virou repórter de aventura, Celso Cavallini entrou em jaula de leão, ficou sobre avião em voo e apresentou a série Parques SP no Nat Geo."
+   },
    "trocas": [
     {
      "antes": "Parques (Nat Geo, 2014), dez episódios",
@@ -323,12 +370,24 @@
      "depois": "Estreia de Parques SP, no Nat Geo."
     },
     {
-     "antes": "ao lado de Isadora Bicalho",
-     "depois": "ao lado de Izadora Bicalho"
+     "antes": "primeiro episódio da série Parques. Foto",
+     "depois": "primeiro episódio da série Parques SP. Foto"
+    },
+    {
+     "antes": "Os dez parques da série Parques, a selva",
+     "depois": "Os dez parques da série Parques SP, a selva"
+    },
+    {
+     "antes": "a série Parques (Nat Geo, 2014) sobre",
+     "depois": "a série Parques SP (Nat Geo, 2014) sobre"
+    },
+    {
+     "antes": "Parques: um dos grandes berçários marinhos do Atlântico Sul.\", \"en\": \"First episode of the Parques series: one of the great marine nurseries of the South Atlantic.\", \"es\": \"Primer episodio de la serie Parques: uno de los grandes criaderos marinos del Atlántico Sur.\", \"fr\": \"Premier épisode de la série Parques : l’une des grandes nurseries marines de l’Atlantique Sud.\"}], [-48.58, -24.53, {\"pt\": \"PETAR\", \"en\": \"PETAR\", \"es\": \"PETAR\", \"fr\": \"PETAR\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-48.42, -24.27, {\"pt\": \"Intervales\", \"en\": \"Intervales\", \"es\": \"Intervales\", \"fr\": \"Intervales\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-47.98, -24.06, {\"pt\": \"Carlos Botelho\", \"en\": \"Carlos Botelho\", \"es\": \"Carlos Botelho\", \"fr\": \"Carlos Botelho\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-45.35, -23.82, {\"pt\": \"Ilhabela\", \"en\": \"Ilhabela\", \"es\": \"Ilhabela\", \"fr\": \"Ilhabela\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-45.06, -23.54, {\"pt\": \"Ilha Anchieta\", \"en\": \"Ilha Anchieta\", \"es\": \"Ilha Anchieta\", \"fr\": \"Ilha Anchieta\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-46.42, -23.88, {\"pt\": \"Serra do Mar (Cubatão)\", \"en\": \"Serra do Mar (Cubatão)\", \"es\": \"Serra do Mar (Cubatão)\", \"fr\": \"Serra do Mar (Cubatão)\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-46.63, -23.43, {\"pt\": \"Cantareira\", \"en\": \"Cantareira\", \"es\": \"Cantareira\", \"fr\": \"Cantareira\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-45.59, -22.73, {\"pt\": \"Campos do Jordão\", \"en\": \"Campos do Jordão\", \"es\": \"Campos do Jordão\", \"fr\": \"Campos do Jordão\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-52.3, -22.6, {\"pt\": \"Morro do Diabo\", \"en\": \"Morro do Diabo\", \"es\": \"Morro do Diabo\", \"fr\": \"Morro do Diabo\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (",
+     "depois": "Parques SP: um dos grandes berçários marinhos do Atlântico Sul.\", \"en\": \"First episode of the Parques SP series: one of the great marine nurseries of the South Atlantic.\", \"es\": \"Primer episodio de la serie Parques SP: uno de los grandes criaderos marinos del Atlántico Sur.\", \"fr\": \"Premier épisode de la série Parques SP : l’une des grandes nurseries marines de l’Atlantique Sud.\"}], [-48.58, -24.53, {\"pt\": \"PETAR\", \"en\": \"PETAR\", \"es\": \"PETAR\", \"fr\": \"PETAR\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-48.42, -24.27, {\"pt\": \"Intervales\", \"en\": \"Intervales\", \"es\": \"Intervales\", \"fr\": \"Intervales\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-47.98, -24.06, {\"pt\": \"Carlos Botelho\", \"en\": \"Carlos Botelho\", \"es\": \"Carlos Botelho\", \"fr\": \"Carlos Botelho\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-45.35, -23.82, {\"pt\": \"Ilhabela\", \"en\": \"Ilhabela\", \"es\": \"Ilhabela\", \"fr\": \"Ilhabela\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-45.06, -23.54, {\"pt\": \"Ilha Anchieta\", \"en\": \"Ilha Anchieta\", \"es\": \"Ilha Anchieta\", \"fr\": \"Ilha Anchieta\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-46.42, -23.88, {\"pt\": \"Serra do Mar (Cubatão)\", \"en\": \"Serra do Mar (Cubatão)\", \"es\": \"Serra do Mar (Cubatão)\", \"fr\": \"Serra do Mar (Cubatão)\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-46.63, -23.43, {\"pt\": \"Cantareira\", \"en\": \"Cantareira\", \"es\": \"Cantareira\", \"fr\": \"Cantareira\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-45.59, -22.73, {\"pt\": \"Campos do Jordão\", \"en\": \"Campos do Jordão\", \"es\": \"Campos do Jordão\", \"fr\": \"Campos do Jordão\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-52.3, -22.6, {\"pt\": \"Morro do Diabo\", \"en\": \"Morro do Diabo\", \"es\": \"Morro do Diabo\", \"fr\": \"Morro do Diabo\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP ("
     },
     {
      "antes": "Em mais de duas décadas, apresentou cinco programas",
-     "depois": "Em mais de duas décadas, segundo ele, apresentou cinco programas"
+     "depois": "Em mais de duas décadas, segundo o site dele, apresentou cinco programas"
     }
    ]
   },
@@ -337,8 +396,15 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "celso-cavallini",
    "lingua": "en",
-   "antes_sha256": {},
-   "fieldData": {},
+   "antes_sha256": {
+    "descricao-seo": "c2de744ca089ed638a261ca519d9facde6aea9641c27f675f8632fe5ab5a5468",
+    "resumo": "946051f5ed1686dab21d4e16ee709eb7593764559b087dd96eea30becac85cfc",
+    "corpo": "6a829ed5b2110b5ef03868ceb8540b34e29841a830742f61c52c84a31caa134f"
+   },
+   "fieldData": {
+    "descricao-seo": "Celso Cavallini, a jiu-jitsu black belt, made risk reports for Record TV and hosted Parques SP (Nat Geo, 2014) on the parks of São Paulo state.",
+    "resumo": "A jiu-jitsu black belt turned adventure reporter, Celso Cavallini entered a lion’s cage, stood on a plane in flight and hosted the Parques SP series on Nat Geo."
+   },
    "trocas": [
     {
      "antes": "Parques (Nat Geo, 2014), ten episodes",
@@ -353,12 +419,24 @@
      "depois": "Premiere of Parques SP on Nat Geo."
     },
     {
-     "antes": "with Isadora Bicalho",
-     "depois": "with Izadora Bicalho"
+     "antes": "the first episode of Parques. Photo",
+     "depois": "the first episode of Parques SP. Photo"
+    },
+    {
+     "antes": "The ten parks of the Parques series, the",
+     "depois": "The ten parks of the Parques SP series, the"
+    },
+    {
+     "antes": "hosted Parques (Nat Geo, 2014) on",
+     "depois": "hosted Parques SP (Nat Geo, 2014) on"
+    },
+    {
+     "antes": "Parques: um dos grandes berçários marinhos do Atlântico Sul.\", \"en\": \"First episode of the Parques series: one of the great marine nurseries of the South Atlantic.\", \"es\": \"Primer episodio de la serie Parques: uno de los grandes criaderos marinos del Atlántico Sur.\", \"fr\": \"Premier épisode de la série Parques : l’une des grandes nurseries marines de l’Atlantique Sud.\"}], [-48.58, -24.53, {\"pt\": \"PETAR\", \"en\": \"PETAR\", \"es\": \"PETAR\", \"fr\": \"PETAR\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-48.42, -24.27, {\"pt\": \"Intervales\", \"en\": \"Intervales\", \"es\": \"Intervales\", \"fr\": \"Intervales\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-47.98, -24.06, {\"pt\": \"Carlos Botelho\", \"en\": \"Carlos Botelho\", \"es\": \"Carlos Botelho\", \"fr\": \"Carlos Botelho\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-45.35, -23.82, {\"pt\": \"Ilhabela\", \"en\": \"Ilhabela\", \"es\": \"Ilhabela\", \"fr\": \"Ilhabela\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-45.06, -23.54, {\"pt\": \"Ilha Anchieta\", \"en\": \"Ilha Anchieta\", \"es\": \"Ilha Anchieta\", \"fr\": \"Ilha Anchieta\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-46.42, -23.88, {\"pt\": \"Serra do Mar (Cubatão)\", \"en\": \"Serra do Mar (Cubatão)\", \"es\": \"Serra do Mar (Cubatão)\", \"fr\": \"Serra do Mar (Cubatão)\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-46.63, -23.43, {\"pt\": \"Cantareira\", \"en\": \"Cantareira\", \"es\": \"Cantareira\", \"fr\": \"Cantareira\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-45.59, -22.73, {\"pt\": \"Campos do Jordão\", \"en\": \"Campos do Jordão\", \"es\": \"Campos do Jordão\", \"fr\": \"Campos do Jordão\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-52.3, -22.6, {\"pt\": \"Morro do Diabo\", \"en\": \"Morro do Diabo\", \"es\": \"Morro do Diabo\", \"fr\": \"Morro do Diabo\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (",
+     "depois": "Parques SP: um dos grandes berçários marinhos do Atlântico Sul.\", \"en\": \"First episode of the Parques SP series: one of the great marine nurseries of the South Atlantic.\", \"es\": \"Primer episodio de la serie Parques SP: uno de los grandes criaderos marinos del Atlántico Sur.\", \"fr\": \"Premier épisode de la série Parques SP : l’une des grandes nurseries marines de l’Atlantique Sud.\"}], [-48.58, -24.53, {\"pt\": \"PETAR\", \"en\": \"PETAR\", \"es\": \"PETAR\", \"fr\": \"PETAR\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-48.42, -24.27, {\"pt\": \"Intervales\", \"en\": \"Intervales\", \"es\": \"Intervales\", \"fr\": \"Intervales\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-47.98, -24.06, {\"pt\": \"Carlos Botelho\", \"en\": \"Carlos Botelho\", \"es\": \"Carlos Botelho\", \"fr\": \"Carlos Botelho\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-45.35, -23.82, {\"pt\": \"Ilhabela\", \"en\": \"Ilhabela\", \"es\": \"Ilhabela\", \"fr\": \"Ilhabela\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-45.06, -23.54, {\"pt\": \"Ilha Anchieta\", \"en\": \"Ilha Anchieta\", \"es\": \"Ilha Anchieta\", \"fr\": \"Ilha Anchieta\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-46.42, -23.88, {\"pt\": \"Serra do Mar (Cubatão)\", \"en\": \"Serra do Mar (Cubatão)\", \"es\": \"Serra do Mar (Cubatão)\", \"fr\": \"Serra do Mar (Cubatão)\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-46.63, -23.43, {\"pt\": \"Cantareira\", \"en\": \"Cantareira\", \"es\": \"Cantareira\", \"fr\": \"Cantareira\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-45.59, -22.73, {\"pt\": \"Campos do Jordão\", \"en\": \"Campos do Jordão\", \"es\": \"Campos do Jordão\", \"fr\": \"Campos do Jordão\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-52.3, -22.6, {\"pt\": \"Morro do Diabo\", \"en\": \"Morro do Diabo\", \"es\": \"Morro do Diabo\", \"fr\": \"Morro do Diabo\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP ("
     },
     {
      "antes": "In more than two decades he hosted five programmes",
-     "depois": "In more than two decades, by his own count, he hosted five programmes"
+     "depois": "In more than two decades, according to his website, he hosted five programmes"
     }
    ]
   },
@@ -367,8 +445,15 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "celso-cavallini",
    "lingua": "es",
-   "antes_sha256": {},
-   "fieldData": {},
+   "antes_sha256": {
+    "descricao-seo": "1bf2d65690ddc081af4eab6a1d9c33c4b2ba7e50fdf43b3ab54244b7fcb3f1db",
+    "resumo": "0c2dfaa4552521da42854c1acec9de450e46897adba01b97ebf793543792bc6b",
+    "corpo": "2270dbf3bd1b6e5fd52b5a060d4854fe3c1f2331eb35ae4a5bb08626d5e7e163"
+   },
+   "fieldData": {
+    "descricao-seo": "Celso Cavallini, cinturón negro de jiu-jitsu, hizo reportajes de riesgo en la Record y presentó Parques SP (Nat Geo, 2014) sobre los parques de São Paulo.",
+    "resumo": "Cinturón negro de jiu-jitsu convertido en reportero de aventura, Celso Cavallini entró en una jaula de leones, se paró sobre un avión en vuelo y presentó Parques SP en Nat Geo."
+   },
    "trocas": [
     {
      "antes": "Parques (Nat Geo, 2014), diez episodios",
@@ -383,12 +468,24 @@
      "depois": "Estreno de Parques SP en Nat Geo."
     },
     {
-     "antes": "junto a Isadora Bicalho",
-     "depois": "junto a Izadora Bicalho"
+     "antes": "primer episodio de Parques. Foto",
+     "depois": "primer episodio de Parques SP. Foto"
+    },
+    {
+     "antes": "Los diez parques de la serie Parques, la selva",
+     "depois": "Los diez parques de la serie Parques SP, la selva"
+    },
+    {
+     "antes": "presentó Parques (Nat Geo, 2014) sobre",
+     "depois": "presentó Parques SP (Nat Geo, 2014) sobre"
+    },
+    {
+     "antes": "Parques: um dos grandes berçários marinhos do Atlântico Sul.\", \"en\": \"First episode of the Parques series: one of the great marine nurseries of the South Atlantic.\", \"es\": \"Primer episodio de la serie Parques: uno de los grandes criaderos marinos del Atlántico Sur.\", \"fr\": \"Premier épisode de la série Parques : l’une des grandes nurseries marines de l’Atlantique Sud.\"}], [-48.58, -24.53, {\"pt\": \"PETAR\", \"en\": \"PETAR\", \"es\": \"PETAR\", \"fr\": \"PETAR\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-48.42, -24.27, {\"pt\": \"Intervales\", \"en\": \"Intervales\", \"es\": \"Intervales\", \"fr\": \"Intervales\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-47.98, -24.06, {\"pt\": \"Carlos Botelho\", \"en\": \"Carlos Botelho\", \"es\": \"Carlos Botelho\", \"fr\": \"Carlos Botelho\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-45.35, -23.82, {\"pt\": \"Ilhabela\", \"en\": \"Ilhabela\", \"es\": \"Ilhabela\", \"fr\": \"Ilhabela\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-45.06, -23.54, {\"pt\": \"Ilha Anchieta\", \"en\": \"Ilha Anchieta\", \"es\": \"Ilha Anchieta\", \"fr\": \"Ilha Anchieta\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-46.42, -23.88, {\"pt\": \"Serra do Mar (Cubatão)\", \"en\": \"Serra do Mar (Cubatão)\", \"es\": \"Serra do Mar (Cubatão)\", \"fr\": \"Serra do Mar (Cubatão)\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-46.63, -23.43, {\"pt\": \"Cantareira\", \"en\": \"Cantareira\", \"es\": \"Cantareira\", \"fr\": \"Cantareira\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-45.59, -22.73, {\"pt\": \"Campos do Jordão\", \"en\": \"Campos do Jordão\", \"es\": \"Campos do Jordão\", \"fr\": \"Campos do Jordão\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-52.3, -22.6, {\"pt\": \"Morro do Diabo\", \"en\": \"Morro do Diabo\", \"es\": \"Morro do Diabo\", \"fr\": \"Morro do Diabo\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (",
+     "depois": "Parques SP: um dos grandes berçários marinhos do Atlântico Sul.\", \"en\": \"First episode of the Parques SP series: one of the great marine nurseries of the South Atlantic.\", \"es\": \"Primer episodio de la serie Parques SP: uno de los grandes criaderos marinos del Atlántico Sur.\", \"fr\": \"Premier épisode de la série Parques SP : l’une des grandes nurseries marines de l’Atlantique Sud.\"}], [-48.58, -24.53, {\"pt\": \"PETAR\", \"en\": \"PETAR\", \"es\": \"PETAR\", \"fr\": \"PETAR\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-48.42, -24.27, {\"pt\": \"Intervales\", \"en\": \"Intervales\", \"es\": \"Intervales\", \"fr\": \"Intervales\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-47.98, -24.06, {\"pt\": \"Carlos Botelho\", \"en\": \"Carlos Botelho\", \"es\": \"Carlos Botelho\", \"fr\": \"Carlos Botelho\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-45.35, -23.82, {\"pt\": \"Ilhabela\", \"en\": \"Ilhabela\", \"es\": \"Ilhabela\", \"fr\": \"Ilhabela\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-45.06, -23.54, {\"pt\": \"Ilha Anchieta\", \"en\": \"Ilha Anchieta\", \"es\": \"Ilha Anchieta\", \"fr\": \"Ilha Anchieta\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-46.42, -23.88, {\"pt\": \"Serra do Mar (Cubatão)\", \"en\": \"Serra do Mar (Cubatão)\", \"es\": \"Serra do Mar (Cubatão)\", \"fr\": \"Serra do Mar (Cubatão)\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-46.63, -23.43, {\"pt\": \"Cantareira\", \"en\": \"Cantareira\", \"es\": \"Cantareira\", \"fr\": \"Cantareira\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-45.59, -22.73, {\"pt\": \"Campos do Jordão\", \"en\": \"Campos do Jordão\", \"es\": \"Campos do Jordão\", \"fr\": \"Campos do Jordão\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-52.3, -22.6, {\"pt\": \"Morro do Diabo\", \"en\": \"Morro do Diabo\", \"es\": \"Morro do Diabo\", \"fr\": \"Morro do Diabo\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP ("
     },
     {
      "antes": "En más de dos décadas presentó cinco programas",
-     "depois": "En más de dos décadas, según él, presentó cinco programas"
+     "depois": "En más de dos décadas, según su sitio web, presentó cinco programas"
     },
     {
      "antes": "Toque un punto para leer",
@@ -401,8 +498,15 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "celso-cavallini",
    "lingua": "fr",
-   "antes_sha256": {},
-   "fieldData": {},
+   "antes_sha256": {
+    "descricao-seo": "5f53e346e2f49ff75f2148da6e70bb7b043ea3d53b0f4c10affbb12897259e8f",
+    "resumo": "f127a08f7283b8811bcc63b9ce4d2799a3671e3faf4a198bd6c418ffb8c70138",
+    "corpo": "55f2bf92587f30eab30c2f836752bc5608663d427308b79e1bde62b13add8d94"
+   },
+   "fieldData": {
+    "descricao-seo": "Celso Cavallini, ceinture noire de jiu-jitsu, a signé des reportages à risque sur la Record et présenté Parques SP (Nat Geo, 2014) sur les parcs de São Paulo.",
+    "resumo": "Ceinture noire de jiu-jitsu devenue reporter d’aventure, Celso Cavallini est entré dans une cage aux lions, s’est tenu sur un avion en vol et a présenté Parques SP sur Nat Geo."
+   },
    "trocas": [
     {
      "antes": "Parques (Nat Geo, 2014), dix épisodes",
@@ -417,12 +521,24 @@
      "depois": "Lancement de Parques SP sur Nat Geo."
     },
     {
-     "antes": "avec Isadora Bicalho",
-     "depois": "avec Izadora Bicalho"
+     "antes": "premier épisode de Parques. Photo",
+     "depois": "premier épisode de Parques SP. Photo"
+    },
+    {
+     "antes": "Les dix parcs de la série Parques, la jungle",
+     "depois": "Les dix parcs de la série Parques SP, la jungle"
+    },
+    {
+     "antes": "présenté Parques (Nat Geo, 2014) sur",
+     "depois": "présenté Parques SP (Nat Geo, 2014) sur"
+    },
+    {
+     "antes": "Parques: um dos grandes berçários marinhos do Atlântico Sul.\", \"en\": \"First episode of the Parques series: one of the great marine nurseries of the South Atlantic.\", \"es\": \"Primer episodio de la serie Parques: uno de los grandes criaderos marinos del Atlántico Sur.\", \"fr\": \"Premier épisode de la série Parques : l’une des grandes nurseries marines de l’Atlantique Sud.\"}], [-48.58, -24.53, {\"pt\": \"PETAR\", \"en\": \"PETAR\", \"es\": \"PETAR\", \"fr\": \"PETAR\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-48.42, -24.27, {\"pt\": \"Intervales\", \"en\": \"Intervales\", \"es\": \"Intervales\", \"fr\": \"Intervales\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-47.98, -24.06, {\"pt\": \"Carlos Botelho\", \"en\": \"Carlos Botelho\", \"es\": \"Carlos Botelho\", \"fr\": \"Carlos Botelho\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-45.35, -23.82, {\"pt\": \"Ilhabela\", \"en\": \"Ilhabela\", \"es\": \"Ilhabela\", \"fr\": \"Ilhabela\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-45.06, -23.54, {\"pt\": \"Ilha Anchieta\", \"en\": \"Ilha Anchieta\", \"es\": \"Ilha Anchieta\", \"fr\": \"Ilha Anchieta\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-46.42, -23.88, {\"pt\": \"Serra do Mar (Cubatão)\", \"en\": \"Serra do Mar (Cubatão)\", \"es\": \"Serra do Mar (Cubatão)\", \"fr\": \"Serra do Mar (Cubatão)\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-46.63, -23.43, {\"pt\": \"Cantareira\", \"en\": \"Cantareira\", \"es\": \"Cantareira\", \"fr\": \"Cantareira\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-45.59, -22.73, {\"pt\": \"Campos do Jordão\", \"en\": \"Campos do Jordão\", \"es\": \"Campos do Jordão\", \"fr\": \"Campos do Jordão\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (Nat Geo, 2014).\"}], [-52.3, -22.6, {\"pt\": \"Morro do Diabo\", \"en\": \"Morro do Diabo\", \"es\": \"Morro do Diabo\", \"fr\": \"Morro do Diabo\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques (Nat Geo, 2014).\", \"en\": \"Episode of the Parques series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques (",
+     "depois": "Parques SP: um dos grandes berçários marinhos do Atlântico Sul.\", \"en\": \"First episode of the Parques SP series: one of the great marine nurseries of the South Atlantic.\", \"es\": \"Primer episodio de la serie Parques SP: uno de los grandes criaderos marinos del Atlántico Sur.\", \"fr\": \"Premier épisode de la série Parques SP : l’une des grandes nurseries marines de l’Atlantique Sud.\"}], [-48.58, -24.53, {\"pt\": \"PETAR\", \"en\": \"PETAR\", \"es\": \"PETAR\", \"fr\": \"PETAR\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-48.42, -24.27, {\"pt\": \"Intervales\", \"en\": \"Intervales\", \"es\": \"Intervales\", \"fr\": \"Intervales\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-47.98, -24.06, {\"pt\": \"Carlos Botelho\", \"en\": \"Carlos Botelho\", \"es\": \"Carlos Botelho\", \"fr\": \"Carlos Botelho\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-45.35, -23.82, {\"pt\": \"Ilhabela\", \"en\": \"Ilhabela\", \"es\": \"Ilhabela\", \"fr\": \"Ilhabela\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-45.06, -23.54, {\"pt\": \"Ilha Anchieta\", \"en\": \"Ilha Anchieta\", \"es\": \"Ilha Anchieta\", \"fr\": \"Ilha Anchieta\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-46.42, -23.88, {\"pt\": \"Serra do Mar (Cubatão)\", \"en\": \"Serra do Mar (Cubatão)\", \"es\": \"Serra do Mar (Cubatão)\", \"fr\": \"Serra do Mar (Cubatão)\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-46.63, -23.43, {\"pt\": \"Cantareira\", \"en\": \"Cantareira\", \"es\": \"Cantareira\", \"fr\": \"Cantareira\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-45.59, -22.73, {\"pt\": \"Campos do Jordão\", \"en\": \"Campos do Jordão\", \"es\": \"Campos do Jordão\", \"fr\": \"Campos do Jordão\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP (Nat Geo, 2014).\"}], [-52.3, -22.6, {\"pt\": \"Morro do Diabo\", \"en\": \"Morro do Diabo\", \"es\": \"Morro do Diabo\", \"fr\": \"Morro do Diabo\"}, \"poi\", {\"pt\": \"2014\", \"en\": \"2014\", \"es\": \"2014\", \"fr\": \"2014\"}, {\"pt\": \"Episódio da série Parques SP (Nat Geo, 2014).\", \"en\": \"Episode of the Parques SP series (Nat Geo, 2014).\", \"es\": \"Episodio de la serie Parques SP (Nat Geo, 2014).\", \"fr\": \"Épisode de la série Parques SP ("
     },
     {
      "antes": "En plus de vingt ans, il a présenté cinq émissions",
-     "depois": "En plus de vingt ans, selon lui, il a présenté cinq émissions"
+     "depois": "En plus de vingt ans, selon son site, il a présenté cinq émissions"
     }
    ]
   },
@@ -431,7 +547,9 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "coronel-leite",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "10eae5a246510098a8f67e63433a62e9f3c5a0cae0e87cae9fac62b47d732f14"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -477,7 +595,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "coronel-leite",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "203be9ba7529eaf62497f3f803eabbb16d773c85eac98b498ef3da5b85ae814c"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -523,7 +643,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "coronel-leite",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "383baa10b5b5d710a31e12f8050435b5753e38b09fe740bae7e4aa1f98a66ce6"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -569,7 +691,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "coronel-leite",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "66568419d9935685171a7e929c21f8ee8b2022a8cdfa037bd97bceac2d3b92bb"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -619,7 +743,9 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "cristian-dimitrius",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "01dddd734066d40be3d44008218d2f80096fb155883d2eb36693956f903c94f3"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -637,7 +763,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "cristian-dimitrius",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "dc6126827ed2843ff5d7e6fedcd0dc6d48448a40eb7b7369c5977f1ad1873f7b"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -659,7 +787,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "cristian-dimitrius",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "251f20d634021a4b72299f3eeae63d5fd4aff97edb1b0d0eccf8a712229f6ae8"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -677,7 +807,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "cristian-dimitrius",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "b61632904c58ff4856aaff3fc82f5c50a3684c1fb331924adcb1c26a7b52c53c"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -695,7 +827,9 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "valter-patrial",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "ad0d5f668c527dd356eb7d19618776c76584e18e33522d5e723a655e6db7ec0a"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -713,7 +847,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "valter-patrial",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "29e77f8291b747eb62586b5844824f0c7b2de97042d3b0c9e33ddba98cf4b2e1"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -727,7 +863,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "valter-patrial",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "9480338ef886c8e75e9a25829222f8bae21d2d39f6f2d36e6e29904ac6382201"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -741,7 +879,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "valter-patrial",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "cf93836590c96efa174a98d35e50e89dd4325dc14923527a42c72abb56eab750"
+   },
    "fieldData": {},
    "trocas": [
     {

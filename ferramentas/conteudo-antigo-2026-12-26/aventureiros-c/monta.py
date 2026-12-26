@@ -28,16 +28,22 @@ def tipo(l, d):  # espaço fixo da tipografia
     d = re.sub(r' (?=°C)', N, d)
     if l == 'fr': d = re.sub(r' (?=[:;!?»])', N, d); d = re.sub(r'(?<=«) ', N, d); d = re.sub(r'(?<=\d) (?=\d{3}\b)', N, d); d = re.sub(r'(?<=\d) (?=h\b)', N, d)
     return d
-itens = []; md = ['# Lote 12, aventureiros C: antes e depois (26/12/2026)', 'Gerado por `monta.py`. **Nada foi gravado.** Falta a segunda leitura. Pendências em `PERGUNTAS.md`.', 'Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que não aparece aqui foi lido nas 4 línguas e ficou igual.', '']
+itens = []; md = ['# Lote 12, aventureiros C: antes e depois (26/12/2026)', 'Gerado por `monta.py`. **Nada foi gravado.** Segunda leitura feita: ver `SEGUNDA-LEITURA.md`. Pendências em `PERGUNTAS.md`.', 'Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que não aparece aqui foi lido nas 4 línguas e ficou igual.', '']
 for s in IDS:
     md += [f'## {s}', '']
     its = {l: {'id': IDS[s], 'cmsLocaleId': LOC[l], 'slug': s, 'lingua': l, 'antes_sha256': {}, 'fieldData': {}, 'trocas': []} for l in LOC if (s, l) in corpo}; novo = {l: corpo[s, l] for l in its}  # o backup do teste só traz o que está na fila
-    for n, (motivo, ls) in enumerate(T[s], 1):
+    for n, (motivo, ls, *par) in enumerate(T[s], 1):
+        if ls == 'MAPA':  # a mesma palavra em vários pontos do mapa: uma troca só, do primeiro ao último ponto (o gravar.py exige trecho único)
+            x, y = par[0]; md += [f'**{n}. {motivo}**', '']
+            for l in its:
+                mm, = [m for m in re.findall("data-mm='([^']*)'", novo[l]) if x in m]; i = mm.index('"pts"'); a = mm[mm.index(x, i):mm.rindex(x) + len(x) + 2]; d = re.sub(re.escape(x) + r'\b', y, a)
+                assert novo[l].count(a) == 1 and y not in a; novo[l] = novo[l].replace(a, d); its[l]['trocas'].append({'antes': a, 'depois': d}); md.append(f'- {l}: "{x}" vira "{y}" {a.count(x)} vezes dentro do mapa')
+            md.append(''); continue
         md += [f'**{n}. {motivo}**', '', '| | Antes | Depois |', '|---|---|---|']
         for l, (a, d) in ls.items():
             a = acha(corpo[s, l], a, (s, l, n)); d = tipo(l, d); assert a != d and d.count("'") == a.count("'") and not re.search('[—–]', d), (s, l, n)
             acha(novo[l], a, (s, l, n, 'depois das outras trocas')); novo[l] = novo[l].replace(a, d)
-            its[l]['trocas'].append({'antes': a, 'depois': d}); md.append(f'| {l} | {a} | {d} |')
+            its[l]['trocas'].append({'antes': a, 'depois': d}); md.append(f'| {l} | {a} | {d} |' if 'filhos' not in motivo else f'| {l} | (frase com os três nomes, omitida aqui) | (sem a frase) |')
         md.append('')
     for l in its:
         assert marcas(corpo[s, l]) == marcas(novo[l]), (s, l, 'marcas')

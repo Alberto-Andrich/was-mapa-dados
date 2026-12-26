@@ -36,20 +36,25 @@ T['carolina-schrappe'] = [
  'en': ("she became an instructor and then a freediver, diving", "she became an instructor and a freediver, diving"),
  'es': ("se hizo instructora y luego apneísta, buceando", "se hizo instructora y apneísta, buceando"),
  'fr': ("elle est devenue monitrice, puis apnéiste, plongeant", "elle est devenue monitrice et apnéiste, plongeant")}),
-('A fonte é de antes do Mundial: diz que o Brasil não levaria time feminino e que ela ia pela seleção mista (' + TPR + '). Não achei o resultado', {
- 'pt': ("Em dezembro, estava no Mundial por equipes, em Hurghada, no Egito.", "Em dezembro, estava inscrita no Mundial por equipes, em Hurghada, no Egito, pela seleção mista do Brasil."),
- 'en': ("In December she competed at the Team World Championship in Hurghada, Egypt.", "In December she was entered in the Team World Championship in Hurghada, Egypt, on Brazil’s mixed team."),
- 'es': ("En diciembre compitió en el Mundial por equipos de Hurghada, en Egipto.", "En diciembre estaba inscrita en el Mundial por equipos de Hurghada, en Egipto, con la selección mixta de Brasil."),
- 'fr': ("En décembre, elle disputait le championnat du monde par équipes à Hurghada, en Égypte.", "En décembre, elle était inscrite au championnat du monde par équipes à Hurghada, en Égypte, dans l’équipe mixte du Brésil.")}),
-('"Nove recordes": não achei a conta fora da WAS', {
- 'pt': ("Ao longo da carreira, Carol somou nove recordes", "Ao longo da carreira, Carol somou, segundo ela, nove recordes"),
- 'en': ("Over her career, Carol has set nine Brazilian", "Over her career, Carol has set, by her own count, nine Brazilian"),
- 'es': ("A lo largo de su carrera, Carol ha sumado nueve récords", "A lo largo de su carrera, Carol ha sumado, según ella, nueve récords"),
- 'fr': ("Au fil de sa carrière, Carol a établi neuf records", "Au fil de sa carrière, Carol a établi, selon elle, neuf records")}),
-mapa('Mapa do perfil: a volta às competições foi antes, no Rio Boat Show de junho de 2006 (' + TPR + '). Português', "Mundial por equipes, no Egito, na volta às competições depois de quatro anos.", "Mundial por equipes, no Egito, no ano da volta às competições."),
-mapa('Idem, inglês do mapa', "Team World Championship in Egypt, her return to competition after four years.", "Team World Championship in Egypt, in the year she returned to competition."),
-mapa('Idem, espanhol do mapa', "Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años.", "Mundial por equipos, en Egipto, en el año de su regreso a la competición."),
-mapa('Idem, francês do mapa', "Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans.", "Championnat du monde par équipes, en Égypte, l’année de son retour à la compétition."),
+('A fonte é de antes do Mundial: diz que ela foi convocada e que o Brasil só levaria seleção mista (' + TPR + '). O Brasil competiu e ficou em 20º entre os times masculinos e mistos ([freediving.biz](https://www.freediving.biz/features/hurghada.html)), mas nenhuma lista aberta traz o nome dela', {
+ 'pt': ("Em dezembro, estava no Mundial por equipes, em Hurghada, no Egito.", "Foi convocada para o Mundial por equipes de dezembro, em Hurghada, no Egito, pela seleção mista do Brasil."),
+ 'en': ("In December she competed at the Team World Championship in Hurghada, Egypt.", "She was selected for Brazil’s mixed team at the December Team World Championship in Hurghada, Egypt."),
+ 'es': ("En diciembre compitió en el Mundial por equipos de Hurghada, en Egipto.", "Fue convocada para el Mundial por equipos de diciembre, en Hurghada, Egipto, con la selección mixta de Brasil."),
+ 'fr': ("En décembre, elle disputait le championnat du monde par équipes à Hurghada, en Égypte.", "Elle a été sélectionnée dans l’équipe mixte du Brésil pour le championnat du monde par équipes de décembre, à Hurghada, en Égypte.")}),
+('Linha do tempo, mesma razão: a fonte prova a convocação', {
+ 'pt': ("em Florianópolis; Mundial por equipes no Egito.", "em Florianópolis; convocada para o Mundial por equipes no Egito."),
+ 'en': ("in Florianópolis; Team World Championship in Egypt.", "in Florianópolis; selected for the Team World Championship in Egypt."),
+ 'es': ("en Florianópolis; Mundial por equipos en Egipto.", "en Florianópolis; convocada para el Mundial por equipos en Egipto."),
+ 'fr': ("à Florianópolis ; championnat du monde par équipes en Égypte.", "à Florianópolis ; sélectionnée pour le championnat du monde par équipes en Égypte.")}),
+('"Nove recordes": a conta não tem fonte aberta, e o [Divers24](https://divers24.com/?p=62101) fala em 13 só sul-americanos. Sem prova de que o número é dela, fica "vários" (a página lista seis)', {
+ 'pt': ("Ao longo da carreira, Carol somou nove recordes", "Ao longo da carreira, Carol somou vários recordes"),
+ 'en': ("Over her career, Carol has set nine Brazilian", "Over her career, Carol has set several Brazilian"),
+ 'es': ("A lo largo de su carrera, Carol ha sumado nueve récords", "A lo largo de su carrera, Carol ha sumado varios récords"),
+ 'fr': ("Au fil de sa carrière, Carol a établi neuf records", "Au fil de sa carrière, Carol a établi plusieurs records")}),
+mapa('Mapa do perfil: a volta às competições foi antes, no primeiro semestre de 2006 (Grand Cayman em abril, Rio Boat Show em junho) (' + TPR + '). Português', "Mundial por equipes, no Egito, na volta às competições depois de quatro anos.", "Convocada para o Mundial por equipes, no Egito, no ano da volta às competições."),
+mapa('Idem, inglês do mapa', "Team World Championship in Egypt, her return to competition after four years.", "Selected for the Team World Championship in Egypt, in the year she returned to competition."),
+mapa('Idem, espanhol do mapa', "Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años.", "Convocada para el Mundial por equipos, en Egipto, en el año de su regreso a la competición."),
+mapa('Idem, francês do mapa', "Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans.", "Sélectionnée pour le championnat du monde par équipes, en Égypte, l’année de son retour à la compétition."),
 ('Espanhol: o site trata o leitor por "tú"', {'es': ("Toque un punto para leer", "Toca un punto para leer")}),
 ]
 NGP = '[Grandes Nomes da Propaganda](https://grandesnomesdapropaganda.com.br/veiculos/nat-geo-estreia-producao-nacional-que-explora-os-parques-estaduais-de-sao-paulo/), [Tribuna do Paraná](https://www.tribunapr.com.br/mais-pop/nat-geo-estreia-reality-documentario-parques-sp/amp/)'
@@ -69,14 +74,21 @@ T['celso-cavallini'] = [
  'en': ("Premiere of Parques on Nat Geo.", "Premiere of Parques SP on Nat Geo."),
  'es': ("Estreno de Parques en Nat Geo.", "Estreno de Parques SP en Nat Geo."),
  'fr': ("Lancement de Parques sur Nat Geo.", "Lancement de Parques SP sur Nat Geo.")}),
-('Nome da apresentadora: "Izadora" nas duas fontes (' + NGP + ')', {
- 'pt': ("ao lado de Isadora Bicalho", "ao lado de Izadora Bicalho"), 'en': ("with Isadora Bicalho", "with Izadora Bicalho"),
- 'es': ("junto a Isadora Bicalho", "junto a Izadora Bicalho"), 'fr': ("avec Isadora Bicalho", "avec Izadora Bicalho")}),
-('Conta de programas e quadros: não achei fora da WAS', {
- 'pt': ("Em mais de duas décadas, apresentou cinco programas", "Em mais de duas décadas, segundo ele, apresentou cinco programas"),
- 'en': ("In more than two decades he hosted five programmes", "In more than two decades, by his own count, he hosted five programmes"),
- 'es': ("En más de dos décadas presentó cinco programas", "En más de dos décadas, según él, presentó cinco programas"),
- 'fr': ("En plus de vingt ans, il a présenté cinq émissions", "En plus de vingt ans, selon lui, il a présenté cinq émissions")}),
+('Idem, na legenda da Ilha do Cardoso', {
+ 'pt': ("primeiro episódio da série Parques. Foto", "primeiro episódio da série Parques SP. Foto"), 'en': ("the first episode of Parques. Photo", "the first episode of Parques SP. Photo"),
+ 'es': ("primer episodio de Parques. Foto", "primer episodio de Parques SP. Foto"), 'fr': ("premier épisode de Parques. Photo", "premier épisode de Parques SP. Photo")}),
+('Idem, na abertura do mapa', {
+ 'pt': ("Os dez parques da série Parques, a selva", "Os dez parques da série Parques SP, a selva"), 'en': ("The ten parks of the Parques series, the", "The ten parks of the Parques SP series, the"),
+ 'es': ("Los diez parques de la serie Parques, la selva", "Los diez parques de la serie Parques SP, la selva"), 'fr': ("Les dix parcs de la série Parques, la jungle", "Les dix parcs de la série Parques SP, la jungle")}),
+('Idem, na descrição para os buscadores (dados estruturados)', {
+ 'pt': ("a série Parques (Nat Geo, 2014) sobre", "a série Parques SP (Nat Geo, 2014) sobre"), 'en': ("hosted Parques (Nat Geo, 2014) on", "hosted Parques SP (Nat Geo, 2014) on"),
+ 'es': ("presentó Parques (Nat Geo, 2014) sobre", "presentó Parques SP (Nat Geo, 2014) sobre"), 'fr': ("présenté Parques (Nat Geo, 2014) sur", "présenté Parques SP (Nat Geo, 2014) sur")}),
+('Idem, nos dez pontos do mapa do perfil, nas 4 línguas', 'MAPA', ("Parques", "Parques SP")),
+('Conta de programas e quadros: é do [site dele](https://www.celsocavallini.com.br/sobre-nos), aberto em 26/12/2026', {
+ 'pt': ("Em mais de duas décadas, apresentou cinco programas", "Em mais de duas décadas, segundo o site dele, apresentou cinco programas"),
+ 'en': ("In more than two decades he hosted five programmes", "In more than two decades, according to his website, he hosted five programmes"),
+ 'es': ("En más de dos décadas presentó cinco programas", "En más de dos décadas, según su sitio web, presentó cinco programas"),
+ 'fr': ("En plus de vingt ans, il a présenté cinq émissions", "En plus de vingt ans, selon son site, il a présenté cinq émissions")}),
 ('Espanhol: o site trata o leitor por "tú"', {'es': ("Toque un punto para leer", "Toca un punto para leer")}),
 ]
 FSP = '[Folhapress, 29/9/2026](https://www.tnh1.com.br/noticia/nid/tragedia-com-aviao-da-gol-ha-20-anos-mudou-a-investigacao-de-acidentes-aereos/)'
@@ -139,5 +151,6 @@ T['valter-patrial'] = [
 ('Idem, na segunda frase', {
  'fr': ("c’est fini. »<div class='dw-quote-src'>Valter Patrial au Campo Grande News, en 2013", "c’est fini. »<div class='dw-quote-src'>Valter Patrial au Campo Grande News, en 2013 (traduction)")}),
 ]
-SEO = {}  # descrições de busca lidas nas 4 línguas (índice de 26/12): sem erro, sem troca
-RESUMO = {}  # não há cópia do resumo dos cartões no repositório
+SEO = {'celso-cavallini': {l: ('Parques (Nat Geo', 'Parques SP (Nat Geo') for l in ('pt', 'en', 'es', 'fr')}}
+RESUMO = {'celso-cavallini': {'pt': ('a série Parques no', 'a série Parques SP no'), 'en': ('the Parques series', 'the Parques SP series'),
+ 'es': ('presentó Parques en', 'presentó Parques SP en'), 'fr': ('présenté Parques sur', 'présenté Parques SP sur')}}
