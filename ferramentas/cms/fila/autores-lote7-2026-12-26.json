@@ -1,0 +1,414 @@
+{
+ "colecao": "64deae254b5dc28b318043d1",
+ "aviso": "Lote 7, autores. SÓ COM SEGUNDA LEITURA. gravar.py em teste, depois ferramentas/uma-foto/confere_trava.py; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b3180477b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "al-andrich",
+   "lingua": "fr",
+   "antes_sha256": {
+    "sobre-o-autor": "ed0c494e1f332c654c63e1246dba181d9f7e060d19a5185464fbd20d7bbf9448"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Alberto Andrich est chercheur, documentariste, photographe et fondateur de la World Adventure Society, avec de nombreux travaux publiés dans le monde. Sa passion : fixer paysages naturels, cultures originelles, peuples ancestraux et grandes aventures, en montrant si possible une nature vierge et intacte, ainsi que des coutumes, des traditions et des peuples lointains et isolés."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180477b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "al-andrich",
+   "lingua": "pt",
+   "antes_sha256": {
+    "sobre-o-autor": "ee940efe87facb14c1d3e80cbb730d497bd891fb193144f92902627b0c4e6bf9"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Alberto Andrich é pesquisador, documentarista, fotógrafo e fundador da World Adventure Society, com inúmeros trabalhos publicados no mundo. Sua paixão é registrar paisagens naturais, culturas originais, povos ancestrais e grandes aventuras, mostrando, sempre que possível, uma natureza virgem e intocada, além de costumes, tradições e povos remotos e isolados."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180477b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "al-andrich",
+   "lingua": "en",
+   "antes_sha256": {
+    "sobre-o-autor": "135e8ac8bd4d961d50fe41da6c8193bfc85c3690049d8c5b2b3b47f979b39c57"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Alberto Andrich is a researcher, documentary filmmaker, photographer and founder of the World Adventure Society, with many works published around the world. His passion is recording natural landscapes, original cultures, ancestral peoples and great adventures, showing, whenever possible, wild and untouched nature, as well as the customs and traditions of remote and isolated peoples."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180477b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "al-andrich",
+   "lingua": "es",
+   "antes_sha256": {
+    "sobre-o-autor": "792c52a8bcaf67505a951a515d7e5eee7c33de9324b92290f8a75cfc00c06bc3"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Alberto Andrich es investigador, documentalista, fotógrafo y fundador de la World Adventure Society, con numerosos trabajos publicados en el mundo. Su pasión es registrar paisajes naturales, culturas originarias, pueblos ancestrales y grandes aventuras, mostrando, siempre que es posible, una naturaleza virgen e intacta, además de costumbres, tradiciones y pueblos remotos y aislados."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804756",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alexandre-socci",
+   "lingua": "pt",
+   "antes_sha256": {
+    "sobre-o-autor": "f255afb23208db0947e5d26a228d3519fcd3aeb74ee7049fee680120895c5529"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Alexandre Socci sempre foi fascinado por esportes extremos e viaja pelo mundo para registrar uma combinação das paisagens mais belas com os esportes mais extremos em seus cliques."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046fe",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "allan-piccinin",
+   "lingua": "pt",
+   "antes_sha256": {
+    "sobre-o-autor": "cbce9ec338e055e0c059cfae10b83435c12c61699b9ee242ef694076c8841017"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Apaixonado pela natureza e pelo meio ambiente aquático, Allan Piccinin dedicou a última década à prática e ao estudo do mergulho e da fotografia, organizou expedições e explorou o Brasil e alguns outros lugares do planeta em busca de entender a diversidade da fauna subaquática."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046fe",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "allan-piccinin",
+   "lingua": "en",
+   "antes_sha256": {
+    "sobre-o-autor": "5d082b71c5922e553063a96550b6a824313a31af9c2009a041302fcd952e3980"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Passionate about nature and the underwater world, Allan Piccinin has devoted the last decade to practising and studying diving and photography. He has organised expeditions and explored Brazil and other parts of the planet to understand the diversity of underwater life."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804738",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "es",
+   "antes_sha256": {
+    "sobre-o-autor": "69d9dd798f71312e16e92e0d084bde6aba875161212c8e29e934337814d05ecf"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Alvanir Silveira de Oliveira, conocido como «Jornada», es profesional del buceo desde 1997, instructor y propietario de la escuela de buceo Jornada Submarina, donde ha formado a más de 3.500 nuevos buceadores."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180471c",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "arthur-simoes",
+   "lingua": "pt",
+   "antes_sha256": {
+    "sobre-o-autor": "35deb128a195d945551fc5f740b6fc8d50e1b456df07295c730a8b1c3fd9f6fc"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Em 2006, Arthur Simões iniciou o projeto Pedal na Estrada, uma volta ao mundo de bicicleta, percorrendo sozinho 46 países em 5 continentes. Voltou ao Brasil em 2009, após 3 anos e 2 meses. Lançou o livro O Mundo ao Lado, sobre sua viagem, realizou exposições fotográficas e atualmente trabalha com fotografia e viagens."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804788",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "beto-pandiani",
+   "lingua": "pt",
+   "antes_sha256": {
+    "sobre-o-autor": "09d63a6d2b65c55e0c703f6e887996c8abfa5622f4fbe1d2e5850ff56ba19901"
+   },
+   "fieldData": {
+    "sobre-o-autor": "O gosto pela aventura corre nas veias de Beto Pandiani. Com mais de 30 anos de experiência em navegação, já desafiou alguns dos mares mais temidos do mundo a bordo de catamarãs sem cabine."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804788",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "beto-pandiani",
+   "lingua": "en",
+   "antes_sha256": {
+    "sobre-o-autor": "a86f214efec2a35e0529e0787cd74bf41f5e60da180d5eb6e6aa9a82e1fab3c3"
+   },
+   "fieldData": {
+    "sobre-o-autor": "A taste for adventure runs in Beto Pandiani’s veins. With more than 30 years of sailing experience, he has taken on some of the world’s most feared seas aboard catamarans without a cabin."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804788",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "beto-pandiani",
+   "lingua": "es",
+   "antes_sha256": {
+    "sobre-o-autor": "7a727d9010b4fab9607e2072bb6cadf4ab8b7260d8f078423f6261a753e65fbe"
+   },
+   "fieldData": {
+    "sobre-o-autor": "El gusto por la aventura corre por las venas de Beto Pandiani. Con más de 30 años de experiencia en navegación, ha desafiado algunos de los mares más temidos del mundo a bordo de catamaranes sin cabina."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804788",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "beto-pandiani",
+   "lingua": "fr",
+   "antes_sha256": {
+    "sobre-o-autor": "e266348a1cb7d771d3f39255801be790043d642708779b7db050c7072fb46a6d"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Le goût de l’aventure coule dans les veines de Beto Pandiani. Avec plus de 30 ans d’expérience en navigation, il a déjà défié certaines des mers les plus redoutées du monde à bord de catamarans sans cabine."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804764",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "entre-trilhas-e-aventuras",
+   "lingua": "pt",
+   "antes_sha256": {
+    "sobre-o-autor": "5da9d8359070252014714e9afad82d07ea44fd558678f9da62a7aab603e5a620"
+   },
+   "fieldData": {
+    "sobre-o-autor": "A coluna Entre Trilhas e Aventuras é uma colaboração de Reinaldo Figueiredo e Priscilla Suelen, que escrevem juntos todos os conteúdos. Para ler mais conteúdo desses autores, acesse o link acima."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804764",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "entre-trilhas-e-aventuras",
+   "lingua": "es",
+   "antes_sha256": {
+    "sobre-o-autor": "52a3ce33749c7c4160688c6709742ae5aeaf1d6767a2f17b14cc08d6543a8791"
+   },
+   "fieldData": {
+    "sobre-o-autor": "La columna Entre Trilhas e Aventuras es una colaboración de Reinaldo Figueiredo y Priscilla Suelen, que escriben juntos todos los contenidos. Para leer más contenido de estos autores, accede al enlace de arriba."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318047ad",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "fernando-barros",
+   "lingua": "pt",
+   "antes_sha256": {
+    "sobre-o-autor": "7196a3ab7e84bf9236bf077c4f0af58eff2a1138df44593afd23014b09f45faf"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Fernando Barros é arquiteto e empreendedor do turismo de aventura, tendo como pano de fundo para o seu trabalho fotográfico as inúmeras aventuras vividas em mais de 45 países somadas ao olhar da composição arquitetônica. As fotografias dão destaque a paisagens inóspitas, locais de difícil acesso e momentos captados, algumas vezes, durante situações de grande desgaste físico e mental."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318047b4",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "fred-furtado",
+   "lingua": "pt",
+   "antes_sha256": {
+    "sobre-o-autor": "30af0ca2f3c989b1bd1eb3102b05b012527a05c40e06c9e5a6aa3b4b1ff396f4"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Fred Furtado é documentarista da vida local e do mundo, tendo dirigido 3 documentários; escritor com 2 livros publicados; apaixonado pela música e por suas manifestações na vida; aventureiro por essência. Mergulhador PADI, andarilho e ciclista. Acredita que trabalhar é contribuir para tornar melhor a vida das pessoas. E a missão é ir sempre em frente, morro acima."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804767",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "marlon-macarini",
+   "lingua": "pt",
+   "antes_sha256": {
+    "sobre-o-autor": "84951d06a0f03cb726815c82a3762a112da3ff73f41f2c896cee00dc38cfa161"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Marlon Macarini é um viajante apaixonado por gastronomia, literatura e música. Já se aventurou por mais de cinquenta países, dos quais trouxe as experiências que compartilha aqui nesta coluna."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804754",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "rapha-raine",
+   "lingua": "pt",
+   "antes_sha256": {
+    "sobre-o-autor": "fe9ed76c1c806edbe60c64c1d5190c2938c4fa3f318ab7430d1fe4175d2544e4"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Rapha Raine é montanhista, escalador e instrutor de escalada em rocha certificado pela AGUIPERJ desde 2009. Mestre em Ciências Ambientais e turismólogo especialista em turismo de aventura, também é palestrante e treinador corporativo em habilidades comportamentais (soft skills). Foi docente de turismo por 12 anos e conta com apoio da Deuter, Innova Safety e SubSub Equipamentos de Aventura."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804754",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "rapha-raine",
+   "lingua": "fr",
+   "antes_sha256": {
+    "sobre-o-autor": "b7b9c6071c35488f2f68a87ddd26b322004c8d446a9f566a8b1545707fe16223"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Rapha Raine est alpiniste, grimpeur et moniteur d’escalade sur rocher certifié par l’AGUIPERJ depuis 2009. Titulaire d’un master en sciences de l’environnement et spécialiste du tourisme d’aventure, il est conférencier, formateur en entreprise (soft skills) et a enseigné le tourisme pendant 12 ans. Il est soutenu par Deuter, Innova Safety et SubSub Equipamentos de Aventura."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046e3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "roy-rudnick-e-michelle-weiss",
+   "lingua": "pt",
+   "antes_sha256": {
+    "sobre-o-autor": "3410bfda7ebde60ba28f5c1e4cfbe5f9e03ea2fcdc25c37a09a61a7d61b76f4b"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Roy é administrador e Michelle é arquiteta, mas, em certo momento de suas vidas, quando o trabalho entre quatro paredes não lhes proporcionava mais tanta satisfação, criaram coragem e largaram a vida trivial. Decidiram procurar no mundo as suas verdadeiras paixões e realizaram duas viagens de volta ao mundo de carro. O projeto de vida do casal foi intitulado Mundo por Terra."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046e3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "roy-rudnick-e-michelle-weiss",
+   "lingua": "en",
+   "antes_sha256": {
+    "name": "b14d64de8fae496063e158bb81df8811b66e310d8dd8a3c54e6f2e5f20b7bc72"
+   },
+   "fieldData": {
+    "name": "Roy Rudnick and Michelle Weiss"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046e3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "roy-rudnick-e-michelle-weiss",
+   "lingua": "es",
+   "antes_sha256": {
+    "name": "b14d64de8fae496063e158bb81df8811b66e310d8dd8a3c54e6f2e5f20b7bc72"
+   },
+   "fieldData": {
+    "name": "Roy Rudnick y Michelle Weiss"
+   }
+  },
+  {
+   "id": "64f3a3b9de2369f4a433a632",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ruver-bandeira",
+   "lingua": "pt",
+   "antes_sha256": {
+    "sobre-o-autor": "3e98bc0bd946480c41446f06b054abf44dcd5b912eb9937f2c5853b7cb44f39b"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Ruver Bandeira é professor de geografia e fotógrafo especializado em imagens subaquáticas. Busca promover uma maior conscientização ambiental e a preservação não somente do meio subaquático, mas principalmente da natureza como um todo. Tem vários artigos publicados, participação em livros, matérias em revistas e documentários focados em mostrar as belezas naturais submersas."
+   }
+  },
+  {
+   "id": "64f3a3b9de2369f4a433a632",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ruver-bandeira",
+   "lingua": "en",
+   "antes_sha256": {
+    "sobre-o-autor": "cb556961251d27f29d14da859393838a18d049a241d259ef4057da44e2339494"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Ruver Bandeira is a geography teacher and a photographer specialising in underwater images. His aim is to raise environmental awareness and support conservation, not only of the underwater world but above all of nature as a whole. He has published several articles, contributed to books, and appeared in magazine features and documentaries that show the beauty of the world beneath the surface."
+   }
+  },
+  {
+   "id": "64f3a3b9de2369f4a433a632",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ruver-bandeira",
+   "lingua": "es",
+   "antes_sha256": {
+    "sobre-o-autor": "d5c93672067c9a0d77d00f97059c0ad1ec4c9399143a978c69f727418d142ba0"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Ruver Bandeira es profesor de geografía y fotógrafo especializado en imágenes subacuáticas. Busca generar mayor conciencia ambiental y promover la conservación, no solo del medio subacuático, sino sobre todo de la naturaleza en su conjunto. Ha publicado varios artículos, ha participado en libros y ha aparecido en reportajes de revistas y documentales que muestran la belleza natural bajo el agua."
+   }
+  },
+  {
+   "id": "64f3a3b9de2369f4a433a632",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ruver-bandeira",
+   "lingua": "fr",
+   "antes_sha256": {
+    "sobre-o-autor": "2dcdbe2b73e61fc349aecbee144ed4dddd111cf4869fcb801dbd4de8495b79c3"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Ruver Bandeira est professeur de géographie et photographe spécialisé dans les images sous-marines. Il veut éveiller la conscience environnementale et encourager la préservation, non seulement du milieu sous-marin, mais surtout de la nature dans son ensemble. Il a publié plusieurs articles et participé à des livres, des magazines et des documentaires sur les beautés naturelles immergées."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318047c6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "sanner-moraes",
+   "lingua": "pt",
+   "antes_sha256": {
+    "sobre-o-autor": "371692023a79f6ec7c1323ece5637f4041b334226bf6f0dd64dd7651a30a0ace"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Com mais de 20 anos de aventuras, em especial no canionismo, Sanner Moraes começou a registrá-las em fotos e vídeos. Produziu por 7 anos seguidos seu programa de TV sobre aventuras. O base jump é outra vertente que produz há algum tempo, e sua nova paixão, o paraquedismo, permitiu-lhe gravar o então recorde sul-americano de maior número de saltos de paraquedas em um dia (107 saltos)."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318047c6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "sanner-moraes",
+   "lingua": "en",
+   "antes_sha256": {
+    "sobre-o-autor": "53fd9c1897a0cd90edbbee094ea565b87d90cc5fdbb70a6078999843b2bb15da"
+   },
+   "fieldData": {
+    "sobre-o-autor": "With more than 20 years of adventures, especially canyoning, Sanner Moraes began recording them in photos and video. He produced his own adventure TV programme for 7 years in a row. BASE jumping is another field he has been filming for some time, and his new passion, skydiving, allowed him to film the then South American record for the most parachute jumps in a single day (107 jumps)."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318047c6",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "sanner-moraes",
+   "lingua": "es",
+   "antes_sha256": {
+    "sobre-o-autor": "1e22d137cac48b25ad92895bf17c7138dee3b9b10a926d3ddc7c85befbaa06cd"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Con más de 20 años de aventuras, en especial en el barranquismo, Sanner Moraes empezó a registrarlas en fotos y vídeos. Produjo su programa de televisión de aventuras durante 7 años seguidos. El salto BASE es otra vertiente que filma desde hace tiempo, y su nueva pasión, el paracaidismo, le permitió grabar el entonces récord sudamericano de saltos en paracaídas en un día (107 saltos)."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318047c6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "sanner-moraes",
+   "lingua": "fr",
+   "antes_sha256": {
+    "sobre-o-autor": "3eaf3d2fd414723701aff15091466aa73b89097d8cfa549e78930d1d345b2adc"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Après plus de 20 ans d’aventures, surtout en canyonisme, Sanner Moraes a commencé à les filmer et à les photographier. Il a produit pendant 7 ans de suite son émission de télévision sur l’aventure. Il filme aussi le base jump depuis quelque temps, et sa nouvelle passion, le parachutisme, lui a permis de filmer le record sud-américain d’alors de sauts en parachute en un jour (107 sauts)."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318047b0",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "tatiana-zanardi",
+   "lingua": "fr",
+   "antes_sha256": {
+    "sobre-o-autor": "f5eef46098beeb1ea34e92813a6ff4c505aef1b9d94d5858669adfeec7d492f1"
+   },
+   "fieldData": {
+    "sobre-o-autor": "En 2011, Tatiana Zanardi et son mari sont allés vivre sur un catamaran et ont créé le projet Oceano Vivo, pour cartographier des sites de plongée et documenter les îles et la vie marine, en mettant l’accent sur la durabilité."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180476e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "valter-patrial",
+   "lingua": "fr",
+   "antes_sha256": {
+    "sobre-o-autor": "3a7cb8272dd93b49d08474a1b3258759805b1f36aae28173b4db9ea1ace07e85"
+   },
+   "fieldData": {
+    "sobre-o-autor": "Valter Patrial est photographe, spécialiste des poses longues et de la nature. Il organise des expéditions photographiques et documente scientifiquement le jaguar dans le sud du Pantanal pour l’Instituto Passo da Panthera."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180468e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "varios-fotografos",
+   "lingua": "fr",
+   "antes_sha256": {
+    "sobre-o-autor": "4c337e3fc888e576cdc513cc99c2819e9693b9f9ff962be3ca415e150ba2a2c4"
+   },
+   "fieldData": {
+    "sobre-o-autor": "(*) Ce travail a réuni plusieurs professionnels, comme un collectif d’auteurs et/ou de photographes.\nMerci de vérifier les crédits des auteurs lorsqu’ils sont disponibles."
+   }
+  }
+ ]
+}

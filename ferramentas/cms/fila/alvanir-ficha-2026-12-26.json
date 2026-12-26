@@ -1,0 +1,54 @@
+{
+ "colecao": "64deae254b5dc28b318042a4",
+ "aviso": "Ficha de Alvanir. SÓ COM SEGUNDA LEITURA. gravar.py em teste, depois ferramentas/uma-foto/confere_trava.py; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b31804737",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "pt",
+   "antes_sha256": {
+    "apresentacao-curta": "af5cb2c784a70e3c9506fe6b3144aaf42c6c02c4fb2a80552faf720cd0cc6656"
+   },
+   "fieldData": {
+    "apresentacao-curta": "Alvanir Silveira de Oliveira, o “Jornada”, é profissional de mergulho desde 1997, instrutor e proprietário da Escola de Mergulho Jornada Submarina, tendo formado mais de 3.500 novos mergulhadores."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804737",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "en",
+   "antes_sha256": {
+    "apresentacao-curta": "af5cb2c784a70e3c9506fe6b3144aaf42c6c02c4fb2a80552faf720cd0cc6656"
+   },
+   "fieldData": {
+    "apresentacao-curta": "Alvanir Silveira de Oliveira, known as “Jornada”, has been a diving professional since 1997. An instructor and owner of the Jornada Submarina diving school, he has trained over 3,500 new divers."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804737",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "es",
+   "antes_sha256": {
+    "apresentacao-curta": "af5cb2c784a70e3c9506fe6b3144aaf42c6c02c4fb2a80552faf720cd0cc6656"
+   },
+   "fieldData": {
+    "apresentacao-curta": "Alvanir Silveira de Oliveira, «Jornada», es profesional del buceo desde 1997, instructor y propietario de la escuela de buceo Jornada Submarina, donde ha formado a más de 3.500 nuevos buceadores."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804737",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "fr",
+   "antes_sha256": {
+    "apresentacao-curta": "af5cb2c784a70e3c9506fe6b3144aaf42c6c02c4fb2a80552faf720cd0cc6656"
+   },
+   "fieldData": {
+    "apresentacao-curta": "Alvanir Silveira de Oliveira, dit « Jornada », est plongeur professionnel depuis 1997. Moniteur et propriétaire de l’école de plongée Jornada Submarina, il a formé plus de 3 500 plongeurs."
+   }
+  }
+ ]
+}
