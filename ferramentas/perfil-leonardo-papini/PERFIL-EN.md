@@ -82,11 +82,11 @@ Léo joins WAS as a WAS Explorer, wanting to share what he has learned in years 
 - **Beto Pandiani** (WAS Explorers): A sailor of great crossings in boats with no cabin. [See the profile](/en/aventureiros-e-exploradores/beto-pandiani)
 - **Alexandre Socci** (WAS Explorers): The photographer who documented Rota Polar from land. [See the profile](/en/aventureiros-e-exploradores/alexandre-socci)
 
-## The voyage on the map
+## The places on the map
 
-From Salvador to the Arctic and back: the Fraternidade’s route in 2022, with Léo in the crew.
+From Bahia to the Arctic, from Antarctica to Japan: the places of Léo’s work and the Fraternidade’s route in 2022. Tap a point to read more.
 
-The Fraternidade’s voyage in 2022. Approximate route. Map: World Adventure Society. Base: Natural Earth.
+Leonardo Papini’s places and the Fraternidade’s voyage in 2022, on an approximate route. Map: World Adventure Society.
 
 ## Timeline
 
@@ -103,7 +103,7 @@ The Fraternidade’s voyage in 2022. Approximate route. Map: World Adventure Soc
 
 ## Credits and sources
 
-Portrait of Aleixo Belov: Leonardo Papini, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg). Sea ice, Igloo, ice floe and Arctic Bay: Igor Bely / WAS / Rota Polar. Map: World Adventure Society, based on Natural Earth.
+Portrait of Aleixo Belov: Leonardo Papini, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg). Sea ice, Igloo, ice floe and Arctic Bay: Igor Bely / WAS / Rota Polar. Map: World Adventure Society.
 
 **Sources:** [Correio (5/2/2022)](https://www.correio24horas.com.br/noticia/nid/aleixo-belov-inicia-nova-aventura-desta-vez-rumo-ao-artico-o-mar-me-chamou); [Jornal Grande Bahia (20/6/2022)](https://jornalgrandebahia.com.br/?p=979792); [B&G Yacht Design (2022)](https://bgyachtdesign.com/?p=5231); [Bahia Notícias (13/11/2022)](https://www.bahianoticias.com.br/bnhall/noticia/2358-apos-expedicao-no-artico-belov-e-tripulacao-chegam-a-salvador); [Bahia Notícias (25/5/2023)](https://www.bahianoticias.com.br/bnhall/noticia/3711-livro-sobre-viagem-inedita-a-passagem-noroeste-de-aleixo-belov-sera-lancado-em-junho); [Correio (1/6/2023)](https://www.correio24horas.com.br/salvador/aleixo-belov-lanca-livro-sobre-a-viagem-inedita-a-passagem-noroeste-0623); [Portal Umbu (3/7/2023)](https://portalumbu.com.br/museu-do-mar-inaugura-exposicao-passagem-noroeste-nesta-terca-feira-04/); [Jornal Estância de Atibaia (24/11/2021)](https://www.jornalestanciadeatibaia.com.br/post/museu-ser%C3%A1-inaugurado-em-salvador-com-imagens-do-fot%C3%B3grafo-de-atibaia-leonardo-papini); [Bahia Marina (8/12/2021)](http://www.bahiamarina.com.br/site/mundo-nautico/2021/12/08/vigiado-pela-baia-de-todos-os-santos-museu-do-mar-e-inaugurado-em-salvador/); [Bahia Notícias (25/5/2024)](https://www.bahianoticias.com.br/bnhall/noticia/5902-documentario-biografico-belov-uma-vida-no-mar-e-finalista-no-wild-oceans-filmfest); [Scott Polar Research Institute, Headland (2022)](https://ciltna.com/wp-content/uploads/2022/11/NWP-2022.pdf); [Ocean Cruising Club / Noonsite (2022)](https://www.noonsite.com/report/northwest-passage-overview-of-2022-season/); [Belov: A Life at Sea, press kit (2024)](https://filmfreeway-production-storage-01.filmfreeway.com/attachments/files/009/297/015/original/BELOV_INTERNATIONAL_EPK.pdf); [A Tarde (Cineinsite)](https://atarde.com.br/cineinsite/documentario-sobre-aleixo-belov-e-reconhecido-pela-unesco-1307413); [Bahia Notícias (12/2016)](https://www.bahianoticias.com.br/esportes/noticia/42647-ucraniano-radicado-na-bahia-faz-nova-viagem-em-alto-mar-e-leva-jovens-para-o-alasca); [Tribuna do Paraná](https://www.tribunapr.com.br/esportes/eldorado-brasilis-larga-para-a-ilha-de-trindade/); [A Tribuna (14/8/2025)](https://tribunaonline.com.br/esportes/esportecapixaba/regata-tradicional-de-vela-nao-deve-ter-largada-em-vitoria-271605); [Coatings World (10/8/2006)](https://www.coatingsworld.com/contents/view_latin-america-reports/2006-08-10/brazil-highlights-historical-architecture-renovati); World Adventure Society archive.
 

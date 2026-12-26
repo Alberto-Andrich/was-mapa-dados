@@ -12,6 +12,10 @@
    "fieldData": {},
    "trocas": [
     {
+     "antes": ".lp-abre img{aspect-ratio:4/5;object-fit:cover;object-position:80% 50%;max-width:460px;width:100%}#av2 .w-richtext #mundo .dw-fig-map,#av2 .w-richtext #mundo .dw-fig-map img{max-width:1360px;width:100%}",
+     "depois": ".lp-abre img{aspect-ratio:4/5;object-fit:cover;object-position:80% 50%;max-width:460px;width:100%}"
+    },
+    {
      "antes": "Leonardo Papini, o Léo, fotografa desde os tempos do filme. Passou por redações de São Paulo e, segundo ele, fotografou o Brasil e dezenas de outros países. Desde 2013, conta, participa de viagens do navegador Aleixo Belov. Em 2022, foi o fotógrafo da viagem em que o Fraternidade, o veleiro-escola de Belov, atravessou a Passagem Noroeste, no Ártico.",
      "depois": "Leonardo Papini, o Léo, fotografa desde os tempos do filme. Trabalhou na <em>Folha de S.Paulo</em> e na Editora Abril, até trocar as redações pelas viagens do navegador Aleixo Belov, que acompanhou da Antártica ao Alasca. Segundo ele, já fotografou o Brasil e dezenas de outros países. Em 2022, foi o fotógrafo da viagem em que o Fraternidade, o veleiro-escola de Belov, atravessou a Passagem Noroeste, no Ártico."
     },
@@ -56,6 +60,22 @@
      "depois": ", de Aleixo Belov, lançado em 1º de junho de 2023 no Yacht Clube da Bahia, com uma exposição de fotos de Léo. Em 4 de julho, o Museu do Mar abriu a mostra dele, <em>Aleixo Belov na Passagem Noroeste</em>, com 44 imagens."
     },
     {
+     "antes": "A viagem no mapa",
+     "depois": "Os lugares no mapa"
+    },
+    {
+     "antes": "De Salvador ao Ártico e de volta: a rota do Fraternidade em 2022, com Léo na tripulação.",
+     "depois": "Da Bahia ao Ártico, da Antártica ao Japão: os lugares do trabalho de Léo e a rota do Fraternidade em 2022. Toque num ponto para ler mais."
+    },
+    {
+     "antes": "<img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/mapas/leonardo-papini-mapa-pt.svg' loading='lazy' alt='Mapa da viagem do Fraternidade em 2022: Salvador, Panamá, Havaí, Alasca, Passagem Noroeste, Groenlândia, Açores e Salvador' class='dw-img'>",
+     "depois": ""
+    },
+    {
+     "antes": "A viagem do Fraternidade em 2022. Traçado aproximado. Mapa: World Adventure Society. Base: Natural Earth.",
+     "depois": "Os lugares de Leonardo Papini e a viagem do Fraternidade em 2022, em traçado aproximado. Mapa: World Adventure Society."
+    },
+    {
      "antes": "Fotógrafo da ",
      "depois": "Trabalha na "
     },
@@ -73,7 +93,7 @@
     },
     {
      "antes": "Nenhuma foto desta página é de Leonardo Papini, por enquanto. Mar de gelo, Igloo, placa de gelo e Arctic Bay: Igor Bely / WAS / Rota Polar; retrato de Aleixo Belov: Juliana Pessoa Gonçalves, CC BY-SA 4.0, Wikimedia Commons. Mapa: World Adventure Society, com base do Natural Earth.",
-     "depois": "Retrato de Aleixo Belov: Leonardo Papini, <a class='dw-link' href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, via <a class='dw-link' href='https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg' target='_blank' rel='noopener'>Wikimedia Commons</a>. Mar de gelo, Igloo, placa de gelo e Arctic Bay: Igor Bely / WAS / Rota Polar. Mapa: World Adventure Society, com base do Natural Earth."
+     "depois": "Retrato de Aleixo Belov: Leonardo Papini, <a class='dw-link' href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, via <a class='dw-link' href='https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg' target='_blank' rel='noopener'>Wikimedia Commons</a>. Mar de gelo, Igloo, placa de gelo e Arctic Bay: Igor Bely / WAS / Rota Polar. Mapa: World Adventure Society."
     },
     {
      "antes": "Bahia Notícias (25/5/2023)</a>",
@@ -85,7 +105,7 @@
     }
    ],
    "depois_sha256": {
-    "corpo": "6bbd52f444fa1cce53aabeaf7767147fe386c0870458136038f07b6919ea4978"
+    "corpo": "4f748240e661c12d94c7fc70029cc87e3f9adef3fe8fbfdbf5b827803af69c12"
    }
   },
   {
@@ -98,6 +118,10 @@
    },
    "fieldData": {},
    "trocas": [
+    {
+     "antes": ".lp-abre img{aspect-ratio:4/5;object-fit:cover;object-position:80% 50%;max-width:460px;width:100%}#av2 .w-richtext #mundo .dw-fig-map,#av2 .w-richtext #mundo .dw-fig-map img{max-width:1360px;width:100%}",
+     "depois": ".lp-abre img{aspect-ratio:4/5;object-fit:cover;object-position:80% 50%;max-width:460px;width:100%}"
+    },
     {
      "antes": "Leonardo Papini, known as Léo, has been taking photographs since the days of film. He worked in São Paulo newsrooms and, by his account, has photographed Brazil and dozens of other countries. Since 2013, he says, he has taken part in voyages by the sailor Aleixo Belov. In 2022 he was the photographer on the voyage that took the Fraternidade, Belov’s training yacht, through the Northwest Passage, in the Arctic.",
      "depois": "Leonardo Papini, known as Léo, has been taking photographs since the days of film. He worked at the newspaper <em>Folha de S.Paulo</em> and the magazine publisher Editora Abril, until he traded newsrooms for the voyages of the sailor Aleixo Belov, whom he followed from Antarctica to Alaska. By his account, he has photographed Brazil and dozens of other countries. In 2022 he was the photographer on the voyage that took the Fraternidade, Belov’s training yacht, through the Northwest Passage, in the Arctic."
@@ -143,6 +167,22 @@
      "depois": " (Northwest Passage 2022), by Aleixo Belov, launched on 1 June 2023 at the Yacht Clube da Bahia with an exhibition of Léo’s photographs. On 4 July the Museu do Mar opened his show, <em>Aleixo Belov na Passagem Noroeste</em>, with 44 images."
     },
     {
+     "antes": "The voyage on the map",
+     "depois": "The places on the map"
+    },
+    {
+     "antes": "From Salvador to the Arctic and back: the Fraternidade’s route in 2022, with Léo in the crew.",
+     "depois": "From Bahia to the Arctic, from Antarctica to Japan: the places of Léo’s work and the Fraternidade’s route in 2022. Tap a point to read more."
+    },
+    {
+     "antes": "<img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/mapas/leonardo-papini-mapa-en.svg' loading='lazy' alt='Map of the Fraternidade’s 2022 voyage: Salvador, Panama, Hawaii, Alaska, Northwest Passage, Greenland, Azores and Salvador' class='dw-img'>",
+     "depois": ""
+    },
+    {
+     "antes": "The Fraternidade’s voyage in 2022. Approximate route. Map: World Adventure Society. Base: Natural Earth.",
+     "depois": "Leonardo Papini’s places and the Fraternidade’s voyage in 2022, on an approximate route. Map: World Adventure Society."
+    },
+    {
      "antes": "Staff photographer at ",
      "depois": "Works at "
     },
@@ -160,7 +200,7 @@
     },
     {
      "antes": "None of the photos on this page are by Leonardo Papini, for now. Sea ice, Igloo, ice floe and Arctic Bay: Igor Bely / WAS / Rota Polar; portrait of Aleixo Belov: Juliana Pessoa Gonçalves, CC BY-SA 4.0, Wikimedia Commons. Map: World Adventure Society, based on Natural Earth.",
-     "depois": "Portrait of Aleixo Belov: Leonardo Papini, <a class='dw-link' href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, via <a class='dw-link' href='https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg' target='_blank' rel='noopener'>Wikimedia Commons</a>. Sea ice, Igloo, ice floe and Arctic Bay: Igor Bely / WAS / Rota Polar. Map: World Adventure Society, based on Natural Earth."
+     "depois": "Portrait of Aleixo Belov: Leonardo Papini, <a class='dw-link' href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, via <a class='dw-link' href='https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg' target='_blank' rel='noopener'>Wikimedia Commons</a>. Sea ice, Igloo, ice floe and Arctic Bay: Igor Bely / WAS / Rota Polar. Map: World Adventure Society."
     },
     {
      "antes": "Bahia Notícias (25/5/2023)</a>",
@@ -172,7 +212,7 @@
     }
    ],
    "depois_sha256": {
-    "corpo": "714b18b0f73b01b973f9361c6365ca4da3ea3d81aab5834be7c56d9a6657b561"
+    "corpo": "2b3461a586dad8a38fe311bebb91e30fb9efc00d265a2541cc3b354cc09c4ea8"
    }
   },
   {
@@ -185,6 +225,10 @@
    },
    "fieldData": {},
    "trocas": [
+    {
+     "antes": ".lp-abre img{aspect-ratio:4/5;object-fit:cover;object-position:80% 50%;max-width:460px;width:100%}#av2 .w-richtext #mundo .dw-fig-map,#av2 .w-richtext #mundo .dw-fig-map img{max-width:1360px;width:100%}",
+     "depois": ".lp-abre img{aspect-ratio:4/5;object-fit:cover;object-position:80% 50%;max-width:460px;width:100%}"
+    },
     {
      "antes": "Leonardo Papini, conocido como Léo, hace fotos desde los tiempos del carrete. Pasó por redacciones de São Paulo y, según él, fotografió Brasil y decenas de otros países. Desde 2013, cuenta, participa en viajes del navegante Aleixo Belov. En 2022 fue el fotógrafo del viaje en que el Fraternidade, el velero escuela de Belov, cruzó el Paso del Noroeste, en el Ártico.",
      "depois": "Leonardo Papini, conocido como Léo, hace fotos desde los tiempos del carrete. Trabajó en el diario <em>Folha de S.Paulo</em> y en la Editora Abril, hasta que cambió las redacciones por los viajes del navegante Aleixo Belov, a quien acompañó de la Antártida a Alaska. Según él, ya fotografió Brasil y decenas de otros países. En 2022 fue el fotógrafo del viaje en que el Fraternidade, el velero escuela de Belov, cruzó el Paso del Noroeste, en el Ártico."
@@ -230,6 +274,22 @@
      "depois": ", de Aleixo Belov, presentado el 1 de junio de 2023 en el Yacht Clube da Bahia con una exposición de fotos de Léo. El 4 de julio, el Museu do Mar abrió su muestra, <em>Aleixo Belov na Passagem Noroeste</em>, con 44 imágenes."
     },
     {
+     "antes": "El viaje en el mapa",
+     "depois": "Los lugares en el mapa"
+    },
+    {
+     "antes": "De Salvador al Ártico y de vuelta: la ruta del Fraternidade en 2022, con Léo en la tripulación.",
+     "depois": "De Bahía al Ártico, de la Antártida a Japón: los lugares del trabajo de Léo y la ruta del Fraternidade en 2022. Toque un punto para leer más."
+    },
+    {
+     "antes": "<img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/mapas/leonardo-papini-mapa-es.svg' loading='lazy' alt='Mapa del viaje del Fraternidade en 2022: Salvador, Panamá, Hawái, Alaska, Paso del Noroeste, Groenlandia, Azores y Salvador' class='dw-img'>",
+     "depois": ""
+    },
+    {
+     "antes": "El viaje del Fraternidade en 2022. Trazado aproximado. Mapa: World Adventure Society. Base: Natural Earth.",
+     "depois": "Los lugares de Leonardo Papini y el viaje del Fraternidade en 2022, en trazado aproximado. Mapa: World Adventure Society."
+    },
+    {
      "antes": "<div class='dw-tl-t'>Fotógrafo de <em>",
      "depois": "<div class='dw-tl-t'>Trabaja en <em>"
     },
@@ -247,7 +307,7 @@
     },
     {
      "antes": "Ninguna foto de esta página es de Leonardo Papini, por ahora. Mar de hielo, Igloo, placa de hielo y Arctic Bay: Igor Bely / WAS / Rota Polar; retrato de Aleixo Belov: Juliana Pessoa Gonçalves, CC BY-SA 4.0, Wikimedia Commons. Mapa: World Adventure Society, con base de Natural Earth.",
-     "depois": "Retrato de Aleixo Belov: Leonardo Papini, <a class='dw-link' href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, vía <a class='dw-link' href='https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg' target='_blank' rel='noopener'>Wikimedia Commons</a>. Mar de hielo, Igloo, placa de hielo y Arctic Bay: Igor Bely / WAS / Rota Polar. Mapa: World Adventure Society, con base de Natural Earth."
+     "depois": "Retrato de Aleixo Belov: Leonardo Papini, <a class='dw-link' href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, vía <a class='dw-link' href='https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg' target='_blank' rel='noopener'>Wikimedia Commons</a>. Mar de hielo, Igloo, placa de hielo y Arctic Bay: Igor Bely / WAS / Rota Polar. Mapa: World Adventure Society."
     },
     {
      "antes": "Bahia Notícias (25/5/2023)</a>",
@@ -259,7 +319,7 @@
     }
    ],
    "depois_sha256": {
-    "corpo": "d8837e1c3d514be94cb30ae160f643abd65d474198338c1bf59e2f0807546d94"
+    "corpo": "3b238d1229e4b4fe022b7e922aaeaccc55813d173af1e100ae44ffb8044fa2c6"
    }
   },
   {
@@ -272,6 +332,10 @@
    },
    "fieldData": {},
    "trocas": [
+    {
+     "antes": ".lp-abre img{aspect-ratio:4/5;object-fit:cover;object-position:80% 50%;max-width:460px;width:100%}#av2 .w-richtext #mundo .dw-fig-map,#av2 .w-richtext #mundo .dw-fig-map img{max-width:1360px;width:100%}",
+     "depois": ".lp-abre img{aspect-ratio:4/5;object-fit:cover;object-position:80% 50%;max-width:460px;width:100%}"
+    },
     {
      "antes": "Leonardo Papini, dit Léo, photographie depuis l’époque de la pellicule. Il est passé par des rédactions de São Paulo et, selon lui, a photographié le Brésil et des dizaines d’autres pays. Depuis 2013, raconte-t-il, il participe à des voyages du navigateur Aleixo Belov. En 2022, il était le photographe du voyage qui a mené le Fraternidade, le voilier-école de Belov, à travers le passage du Nord-Ouest, dans l’Arctique.",
      "depois": "Leonardo Papini, dit Léo, photographie depuis l’époque de la pellicule. Il a travaillé au quotidien <em>Folha de S.Paulo</em> et chez l’éditeur de magazines Editora Abril, avant de quitter les rédactions pour les voyages du navigateur Aleixo Belov, qu’il a accompagné de l’Antarctique à l’Alaska. Selon lui, il a photographié le Brésil et des dizaines d’autres pays. En 2022, il était le photographe du voyage qui a mené le Fraternidade, le voilier-école de Belov, à travers le passage du Nord-Ouest, dans l’Arctique."
@@ -317,6 +381,22 @@
      "depois": ", d’Aleixo Belov, lancé le 1er juin 2023 au Yacht Clube da Bahia avec une exposition de photos de Léo. Le 4 juillet, le Museu do Mar a ouvert son exposition, <em>Aleixo Belov na Passagem Noroeste</em>, avec 44 images."
     },
     {
+     "antes": "Le voyage sur la carte",
+     "depois": "Les lieux sur la carte"
+    },
+    {
+     "antes": "De Salvador à l’Arctique et retour : la route du Fraternidade en 2022, avec Léo dans l’équipage.",
+     "depois": "De la Bahia à l’Arctique, de l’Antarctique au Japon : les lieux du travail de Léo et la route du Fraternidade en 2022. Touchez un point pour en savoir plus."
+    },
+    {
+     "antes": "<img src='https://was-mapa-dados.albertoandrich.workers.dev/v1/exploradores/mapas/leonardo-papini-mapa-fr.svg' loading='lazy' alt='Carte du voyage du Fraternidade en 2022 : Salvador, Panama, Hawaï, Alaska, passage du Nord-Ouest, Groenland, Açores et Salvador' class='dw-img'>",
+     "depois": ""
+    },
+    {
+     "antes": "Le voyage du Fraternidade en 2022. Tracé approximatif. Carte : World Adventure Society. Fond : Natural Earth.",
+     "depois": "Les lieux de Leonardo Papini et le voyage du Fraternidade en 2022, en tracé approximatif. Carte : World Adventure Society."
+    },
+    {
      "antes": "Photographe de la ",
      "depois": "Travaille à la "
     },
@@ -334,7 +414,7 @@
     },
     {
      "antes": "Aucune photo de cette page n’est de Leonardo Papini, pour l’instant. Mer couverte de glaces, Igloo, plaque de glace et Arctic Bay : Igor Bely / WAS / Rota Polar ; portrait d’Aleixo Belov : Juliana Pessoa Gonçalves, CC BY-SA 4.0, Wikimedia Commons. Carte : World Adventure Society, sur fond Natural Earth.",
-     "depois": "Portrait d’Aleixo Belov : Leonardo Papini, <a class='dw-link' href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, via <a class='dw-link' href='https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg' target='_blank' rel='noopener'>Wikimedia Commons</a>. Mer couverte de glaces, Igloo, plaque de glace et Arctic Bay : Igor Bely / WAS / Rota Polar. Carte : World Adventure Society, sur fond Natural Earth."
+     "depois": "Portrait d’Aleixo Belov : Leonardo Papini, <a class='dw-link' href='https://creativecommons.org/licenses/by-sa/4.0/' target='_blank' rel='noopener'>CC BY-SA 4.0</a>, via <a class='dw-link' href='https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg' target='_blank' rel='noopener'>Wikimedia Commons</a>. Mer couverte de glaces, Igloo, plaque de glace et Arctic Bay : Igor Bely / WAS / Rota Polar. Carte : World Adventure Society."
     },
     {
      "antes": "Bahia Notícias (25/5/2023)</a>",
@@ -346,7 +426,7 @@
     }
    ],
    "depois_sha256": {
-    "corpo": "18d0e66110bb9f1cee4621570a323a73942f08443f3ff3a72e91257392aa91d7"
+    "corpo": "a5fc4d2a365d58a1a1689ed6502d0a369a52089c8578600b8076e815f8e4a350"
    }
   }
  ]
