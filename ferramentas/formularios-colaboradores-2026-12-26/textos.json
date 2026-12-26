@@ -1,0 +1,1278 @@
+[
+ {
+  "id": "a",
+  "slug": "/contact/members-area/register-contributor",
+  "page_id": "64deae254b5dc28b318041c2",
+  "icone": "cadastro-1.svg",
+  "quando": "31/12",
+  "titulo": {
+   "pt": "Quero colaborar",
+   "en": "Become a contributor",
+   "es": "Quiero colaborar",
+   "fr": "Je veux contribuer"
+  },
+  "abertura": {
+   "pt": "Você viaja, fotografa, escreve, pesquisa ou traduz? Conte em poucas linhas como gostaria de participar da WAS.",
+   "en": "Do you travel, take photos, write, research or translate? Tell us in a few lines how you would like to take part in WAS.",
+   "es": "¿Viajas, haces fotos, escribes, investigas o traduces? Cuéntanos en pocas líneas cómo te gustaría participar en la WAS.",
+   "fr": "Vous voyagez, photographiez, écrivez, faites des recherches ou traduisez ? Dites-nous en quelques lignes comment vous aimeriez participer à la WAS."
+  },
+  "campos": [
+   {
+    "nome_interno": "Nome",
+    "tipo": "texto",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Seu nome",
+     "en": "Your name",
+     "es": "Tu nombre",
+     "fr": "Votre nom"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "E-mail",
+    "tipo": "e-mail",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "E-mail",
+     "en": "Email",
+     "es": "Correo electrónico",
+     "fr": "E-mail"
+    },
+    "ajuda": {
+     "pt": "Usamos só para responder sobre este envio.",
+     "en": "We only use it to reply about this submission.",
+     "es": "Solo lo usamos para responder sobre este envío.",
+     "fr": "Nous l’utilisons uniquement pour vous répondre au sujet de cet envoi."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Cidade e país",
+    "tipo": "texto",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Cidade e país (opcional)",
+     "en": "City and country (optional)",
+     "es": "Ciudad y país (opcional)",
+     "fr": "Ville et pays (facultatif)"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Como quer colaborar",
+    "tipo": "lista",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Como você quer colaborar?",
+     "en": "How would you like to contribute?",
+     "es": "¿Cómo quieres colaborar?",
+     "fr": "Comment souhaitez-vous contribuer ?"
+    },
+    "ajuda": null,
+    "opcoes": {
+     "pt": [
+      "Fotos",
+      "Textos",
+      "Vídeos",
+      "Live ou conversa",
+      "Pesquisa",
+      "Tradução ou revisão",
+      "Outra forma"
+     ],
+     "en": [
+      "Photos",
+      "Writing",
+      "Videos",
+      "Live session or talk",
+      "Research",
+      "Translation or proofreading",
+      "Something else"
+     ],
+     "es": [
+      "Fotos",
+      "Textos",
+      "Videos",
+      "Live o charla",
+      "Investigación",
+      "Traducción o revisión",
+      "Otra forma"
+     ],
+     "fr": [
+      "Photos",
+      "Textes",
+      "Vidéos",
+      "Live ou discussion",
+      "Recherche",
+      "Traduction ou relecture",
+      "Autre"
+     ]
+    }
+   },
+   {
+    "nome_interno": "Sobre você",
+    "tipo": "texto longo",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Conte um pouco sobre você",
+     "en": "Tell us a little about yourself",
+     "es": "Cuéntanos un poco sobre ti",
+     "fr": "Parlez-nous un peu de vous"
+    },
+    "ajuda": {
+     "pt": "Um parágrafo basta: o que você faz e o que gostaria de fazer com a WAS.",
+     "en": "One paragraph is enough: what you do and what you would like to do with WAS.",
+     "es": "Basta un párrafo: qué haces y qué te gustaría hacer con la WAS.",
+     "fr": "Un paragraphe suffit : ce que vous faites et ce que vous aimeriez faire avec la WAS."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Link",
+    "tipo": "texto",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Link (opcional)",
+     "en": "Link (optional)",
+     "es": "Enlace (opcional)",
+     "fr": "Lien (facultatif)"
+    },
+    "ajuda": {
+     "pt": "Seu site, perfil ou trabalho que queira mostrar.",
+     "en": "Your website, profile or any work you want to show us.",
+     "es": "Tu sitio, perfil o trabajo que quieras mostrar.",
+     "fr": "Votre site, votre profil ou un travail à nous montrer."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Aceite dados",
+    "tipo": "caixa",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Tenho 18 anos ou mais, li \"Seus dados\" e concordo com esse uso.",
+     "en": "I am 18 or older, I have read \"Your data\" and I agree to this use.",
+     "es": "Tengo 18 años o más, leí \"Tus datos\" y estoy de acuerdo con ese uso.",
+     "fr": "J’ai 18 ans ou plus, j’ai lu « Vos données » et j’accepte cette utilisation."
+    },
+    "ajuda": null,
+    "opcoes": null
+   }
+  ],
+  "avisos": [
+   {
+    "titulo": {
+     "pt": "Seus dados",
+     "en": "Your data",
+     "es": "Tus datos",
+     "fr": "Vos données"
+    },
+    "texto": {
+     "pt": "Guardamos só o que você preencher aqui, a data e a língua do envio, para conversar com você sobre este assunto. Não passamos seus dados a parceiros nem incluímos você na newsletter. Se a conversa não seguir, apagamos tudo em até 12 meses. O formulário é guardado pelo Webflow e protegido pelo reCAPTCHA do Google, empresas dos Estados Unidos. Você pode pedir para ver, corrigir ou apagar seus dados pela página Enviar mensagem.",
+     "en": "We keep only what you enter here, plus the date and language of the submission, so we can talk with you about this. We do not pass your data to partners or add you to the newsletter. If the conversation goes no further, we delete everything within 12 months. The form is stored by Webflow and protected by Google reCAPTCHA, both US companies. You can ask to see, correct or delete your data through the Send a message page.",
+     "es": "Guardamos solo lo que completes aquí, la fecha y el idioma del envío, para hablar contigo sobre este tema. No entregamos tus datos a terceros ni te sumamos a la newsletter. Si la conversación no avanza, borramos todo en un plazo de 12 meses. El formulario se guarda en Webflow y está protegido por reCAPTCHA de Google, empresas de Estados Unidos. Puedes pedir ver, corregir o borrar tus datos desde la página Enviar mensaje.",
+     "fr": "Nous conservons uniquement ce que vous indiquez ici, ainsi que la date et la langue de l’envoi, pour échanger avec vous à ce sujet. Nous ne transmettons pas vos données à des partenaires et ne vous inscrivons pas à la newsletter. Si l’échange ne se poursuit pas, nous effaçons tout sous 12 mois. Le formulaire est stocké par Webflow et protégé par reCAPTCHA de Google, deux entreprises des États-Unis. Vous pouvez demander à consulter, corriger ou effacer vos données depuis la page Envoyer un message."
+    }
+   }
+  ],
+  "botao": {
+   "pt": "Enviar",
+   "en": "Send",
+   "es": "Enviar",
+   "fr": "Envoyer"
+  },
+  "botao_aguarde": {
+   "pt": "Enviando...",
+   "en": "Sending...",
+   "es": "Enviando...",
+   "fr": "Envoi en cours..."
+  },
+  "sucesso": {
+   "pt": "Recebemos sua mensagem. Obrigado por querer participar da WAS! Vamos ler e responder por e-mail.",
+   "en": "We have your message. Thank you for wanting to take part in WAS! We will read it and reply by email.",
+   "es": "Recibimos tu mensaje. ¡Gracias por querer participar en la WAS! Lo leeremos y te responderemos por correo.",
+   "fr": "Nous avons bien reçu votre message. Merci de vouloir participer à la WAS ! Nous le lirons et vous répondrons par e-mail."
+  },
+  "erro": {
+   "pt": "O envio não funcionou. Confira os campos obrigatórios e a caixa \"Não sou um robô\" e tente de novo. Se continuar, escreva pela página Enviar mensagem.",
+   "en": "Your submission did not go through. Check the required fields and the \"I’m not a robot\" box, then try again. If it keeps failing, write to us through the Send a message page.",
+   "es": "El envío no funcionó. Revisa los campos obligatorios y la casilla \"No soy un robot\" e inténtalo de nuevo. Si sigue fallando, escríbenos desde la página Enviar mensaje.",
+   "fr": "L’envoi n’a pas abouti. Vérifiez les champs obligatoires et la case « Je ne suis pas un robot », puis réessayez. Si le problème persiste, écrivez-nous depuis la page Envoyer un message."
+  },
+  "erros_arquivo": null,
+  "seo_titulo": {
+   "pt": "Quero colaborar com a WAS",
+   "en": "Become a WAS contributor",
+   "es": "Quiero colaborar con la WAS",
+   "fr": "Contribuer à la WAS"
+  },
+  "seo_descricao": {
+   "pt": "Colabore com a World Adventure Society com fotos, textos, vídeos, pesquisa ou tradução. Conte quem você é em um formulário curto.",
+   "en": "Contribute photos, writing, videos, research or translation to the World Adventure Society. Tell us who you are in one short form.",
+   "es": "Colabora con la World Adventure Society con fotos, textos, videos, investigación o traducción. Cuéntanos quién eres en un formulario corto.",
+   "fr": "Photos, textes, vidéos, recherche ou traduction : contribuez à la World Adventure Society. Présentez-vous dans un court formulaire."
+  }
+ },
+ {
+  "id": "b",
+  "slug": "/contact/members-area/submit-photo-gallery",
+  "page_id": "64deae254b5dc28b31804256",
+  "icone": "galerias-1.svg",
+  "quando": "31/12",
+  "titulo": {
+   "pt": "Enviar galeria de fotos",
+   "en": "Submit a photo gallery",
+   "es": "Enviar galería de fotos",
+   "fr": "Envoyer une galerie photo"
+  },
+  "abertura": {
+   "pt": "Mande até 8 fotos de uma aventura e conte a história por trás delas. Se tiver mais, use o link.",
+   "en": "Send up to 8 photos from one adventure and tell us the story behind them. If you have more, use the link field.",
+   "es": "Envía hasta 8 fotos de una aventura y cuenta la historia detrás de ellas. Si tienes más, usa el enlace.",
+   "fr": "Envoyez jusqu’à 8 photos d’une aventure et racontez leur histoire. Si vous en avez plus, utilisez le lien."
+  },
+  "campos": [
+   {
+    "nome_interno": "Nome",
+    "tipo": "texto",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Seu nome",
+     "en": "Your name",
+     "es": "Tu nombre",
+     "fr": "Votre nom"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "E-mail",
+    "tipo": "e-mail",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "E-mail",
+     "en": "Email",
+     "es": "Correo electrónico",
+     "fr": "E-mail"
+    },
+    "ajuda": {
+     "pt": "Usamos só para responder sobre este envio.",
+     "en": "We only use it to reply about this submission.",
+     "es": "Solo lo usamos para responder sobre este envío.",
+     "fr": "Nous l’utilisons uniquement pour vous répondre au sujet de cet envoi."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Nome para o crédito",
+    "tipo": "texto",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Nome para o crédito (opcional)",
+     "en": "Name for the credit (optional)",
+     "es": "Nombre para el crédito (opcional)",
+     "fr": "Nom pour le crédit (facultatif)"
+    },
+    "ajuda": {
+     "pt": "Preencha se quiser assinar com um nome diferente do que está acima.",
+     "en": "Fill this in if you want to be credited under a different name.",
+     "es": "Complétalo si quieres firmar con un nombre distinto al de arriba.",
+     "fr": "À remplir si vous souhaitez signer sous un autre nom que celui indiqué plus haut."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Título da galeria",
+    "tipo": "texto",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Título da galeria",
+     "en": "Gallery title",
+     "es": "Título de la galería",
+     "fr": "Titre de la galerie"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Lugar e data",
+    "tipo": "texto",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Onde e quando",
+     "en": "Where and when",
+     "es": "Dónde y cuándo",
+     "fr": "Où et quand"
+    },
+    "ajuda": {
+     "pt": "Exemplo: Serra da Canastra, Brasil, julho de 2025.",
+     "en": "Example: Serra da Canastra, Brazil, July 2025.",
+     "es": "Ejemplo: Serra da Canastra, Brasil, julio de 2025.",
+     "fr": "Exemple : Serra da Canastra, Brésil, juillet 2025."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "História",
+    "tipo": "texto longo",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "A história das fotos",
+     "en": "The story behind the photos",
+     "es": "La historia de las fotos",
+     "fr": "L’histoire des photos"
+    },
+    "ajuda": {
+     "pt": "Um ou dois parágrafos bastam.",
+     "en": "One or two paragraphs are enough.",
+     "es": "Bastan uno o dos párrafos.",
+     "fr": "Un ou deux paragraphes suffisent."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Autores das fotos",
+    "tipo": "texto longo",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Outras pessoas fotografaram? (opcional)",
+     "en": "Did anyone else take the photos? (optional)",
+     "es": "¿Fotografiaron otras personas? (opcional)",
+     "fr": "D’autres personnes ont-elles pris ces photos ? (facultatif)"
+    },
+    "ajuda": {
+     "pt": "Diga quem fez cada foto. Exemplo: fotos 2 e 5, Maria Silva.",
+     "en": "Tell us who took each photo. Example: photos 2 and 5, Maria Silva.",
+     "es": "Indica quién hizo cada foto. Ejemplo: fotos 2 y 5, Maria Silva.",
+     "fr": "Précisez l’auteur de chaque photo. Exemple : photos 2 et 5, Maria Silva."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Foto 1",
+    "tipo": "arquivo",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Foto 1",
+     "en": "Photo 1",
+     "es": "Foto 1",
+     "fr": "Photo 1"
+    },
+    "ajuda": {
+     "pt": "JPG, PNG ou HEIC, até 10 MB cada. Prefira fotos com 2400 pixels ou mais no lado maior, sem marca d’água.",
+     "en": "JPG, PNG or HEIC, up to 10 MB each. Photos with at least 2400 pixels on the longest side and no watermark work best.",
+     "es": "JPG, PNG o HEIC, hasta 10 MB cada una. Mejor si tienen 2400 píxeles o más en el lado mayor y sin marca de agua.",
+     "fr": "JPG, PNG ou HEIC, 10 Mo maximum par photo. De préférence 2400 pixels ou plus sur le grand côté, sans filigrane."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Foto 2",
+    "tipo": "arquivo",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Foto 2",
+     "en": "Photo 2",
+     "es": "Foto 2",
+     "fr": "Photo 2"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Foto 3",
+    "tipo": "arquivo",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Foto 3",
+     "en": "Photo 3",
+     "es": "Foto 3",
+     "fr": "Photo 3"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Foto 4",
+    "tipo": "arquivo",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Foto 4",
+     "en": "Photo 4",
+     "es": "Foto 4",
+     "fr": "Photo 4"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Foto 5",
+    "tipo": "arquivo",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Foto 5",
+     "en": "Photo 5",
+     "es": "Foto 5",
+     "fr": "Photo 5"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Foto 6",
+    "tipo": "arquivo",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Foto 6",
+     "en": "Photo 6",
+     "es": "Foto 6",
+     "fr": "Photo 6"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Foto 7",
+    "tipo": "arquivo",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Foto 7",
+     "en": "Photo 7",
+     "es": "Foto 7",
+     "fr": "Photo 7"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Foto 8",
+    "tipo": "arquivo",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Foto 8",
+     "en": "Photo 8",
+     "es": "Foto 8",
+     "fr": "Photo 8"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Link",
+    "tipo": "texto",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Link (opcional)",
+     "en": "Link (optional)",
+     "es": "Enlace (opcional)",
+     "fr": "Lien (facultatif)"
+    },
+    "ajuda": {
+     "pt": "Para arquivos grandes, cole aqui um link do Google Drive ou parecido, aberto para quem tem o link. Deixe o link ativo por pelo menos 30 dias. No WeTransfer gratuito ele vence em poucos dias.",
+     "en": "For large files, paste a link from Google Drive or a similar service, open to anyone with the link. Keep it active for at least 30 days. Free WeTransfer links expire within a few days.",
+     "es": "Para archivos grandes, pega aquí un enlace de Google Drive o similar, abierto para quien tenga el enlace. Mantenlo activo al menos 30 días. En WeTransfer gratuito caduca en pocos días.",
+     "fr": "Pour les fichiers volumineux, collez ici un lien Google Drive ou équivalent, ouvert à toute personne disposant du lien. Gardez-le actif au moins 30 jours. Avec WeTransfer gratuit, il expire en quelques jours."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Autorização de uso",
+    "tipo": "caixa",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Fiz este material ou tenho permissão de quem fez. Autorizo a WAS a publicá-lo como explicado em \"Uso do material\".",
+     "en": "I made this material or have permission from whoever did. I authorize WAS to publish it as explained in \"How we use your material\".",
+     "es": "Hice este material o tengo permiso de quien lo hizo. Autorizo a la WAS a publicarlo como se explica en \"Uso del material\".",
+     "fr": "J’ai réalisé ce contenu ou j’ai l’accord de son auteur. J’autorise la WAS à le publier comme expliqué dans « Utilisation du contenu »."
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Pessoas retratadas",
+    "tipo": "caixa",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Se há pessoas que podem ser reconhecidas, elas autorizaram a publicação. Se há menores de 18 anos, tenho a autorização por escrito da mãe, do pai ou do responsável legal.",
+     "en": "If anyone can be recognized, they have agreed to publication. If anyone is under 18, I have written permission from a parent or legal guardian.",
+     "es": "Si hay personas que se pueden reconocer, autorizaron la publicación. Si hay menores de 18 años, tengo la autorización por escrito de su madre, padre o tutor legal.",
+     "fr": "Si des personnes sont reconnaissables, elles ont accepté la publication. Si des mineurs apparaissent, j’ai l’autorisation écrite d’un parent ou du représentant légal."
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Aceite dados",
+    "tipo": "caixa",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Tenho 18 anos ou mais, li \"Seus dados\" e concordo com esse uso.",
+     "en": "I am 18 or older, I have read \"Your data\" and I agree to this use.",
+     "es": "Tengo 18 años o más, leí \"Tus datos\" y estoy de acuerdo con ese uso.",
+     "fr": "J’ai 18 ans ou plus, j’ai lu « Vos données » et j’accepte cette utilisation."
+    },
+    "ajuda": null,
+    "opcoes": null
+   }
+  ],
+  "avisos": [
+   {
+    "titulo": {
+     "pt": "Uso do material",
+     "en": "How we use your material",
+     "es": "Uso del material",
+     "fr": "Utilisation du contenu"
+    },
+    "texto": {
+     "pt": "O material continua sendo seu. Você autoriza a World Adventure Society (WAS) a publicá-lo no site e nas redes sociais da WAS, sem pagamento e sem exclusividade, com o crédito \"Nome / WAS\". Podemos ajustar tamanho e corte, revisar o texto e traduzir, sem mudar o sentido. Não vendemos o material nem o entregamos a parceiros. O envio não garante a publicação.\n\nPara pedir a retirada, escreva pela página Enviar mensagem. Tiramos do site e das redes da WAS em até 15 dias. Não conseguimos apagar cópias que outras pessoas já tenham compartilhado.",
+     "en": "The material remains yours. You authorize the World Adventure Society (WAS) to publish it on the WAS website and social media, without payment and on a non-exclusive basis, credited as \"Name / WAS\". We may resize or crop images, edit the text and translate it, without changing its meaning. We do not sell the material or hand it to partners. Submitting does not guarantee publication.\n\nTo ask us to remove it, write to us through the Send a message page. We will take it off the WAS website and social media within 15 days. We cannot delete copies that other people have already shared.",
+     "es": "El material sigue siendo tuyo. Autorizas a la World Adventure Society (WAS) a publicarlo en el sitio y en las redes sociales de la WAS, sin pago y sin exclusividad, con el crédito \"Nombre / WAS\". Podemos ajustar el tamaño y el encuadre, revisar el texto y traducirlo, sin cambiar el sentido. No vendemos el material ni lo entregamos a terceros. El envío no garantiza la publicación.\n\nPara pedir que lo retiremos, escríbenos desde la página Enviar mensaje. Lo quitamos del sitio y de las redes de la WAS en un plazo de 15 días. No podemos borrar copias que otras personas ya hayan compartido.",
+     "fr": "Le contenu reste le vôtre. Vous autorisez la World Adventure Society (WAS) à le publier sur son site et ses réseaux sociaux, sans rémunération et sans exclusivité, avec le crédit « Nom / WAS ». Nous pouvons ajuster la taille et le cadrage, relire le texte et le traduire, sans en changer le sens. Nous ne vendons pas le contenu et ne le transmettons pas à des partenaires. L’envoi ne garantit pas la publication.\n\nPour demander le retrait, écrivez-nous depuis la page Envoyer un message. Nous le retirons du site et des réseaux de la WAS sous 15 jours. Nous ne pouvons pas effacer les copies déjà partagées par d’autres personnes."
+    }
+   },
+   {
+    "titulo": {
+     "pt": "Seus dados",
+     "en": "Your data",
+     "es": "Tus datos",
+     "fr": "Vos données"
+    },
+    "texto": {
+     "pt": "Guardamos só o que você preencher aqui, a data e a língua do envio, para responder e cuidar do seu material. O que não for publicado é apagado em até 6 meses. O que for publicado fica enquanto estiver no ar, e o registro da sua autorização, por até 5 anos depois. O formulário é guardado pelo Webflow e protegido pelo reCAPTCHA do Google, empresas dos Estados Unidos. Você pode pedir para ver, corrigir ou apagar seus dados pela página Enviar mensagem.",
+     "en": "We keep only what you enter here, plus the date and language of the submission, so we can reply and handle your material. Anything not published is deleted within 6 months. Published material is kept while it is online, and the record of your authorization for up to 5 years after that. The form is stored by Webflow and protected by Google reCAPTCHA, both US companies. You can ask to see, correct or delete your data through the Send a message page.",
+     "es": "Guardamos solo lo que completes aquí, la fecha y el idioma del envío, para responderte y ocuparnos de tu material. Lo que no se publique se borra en un plazo de 6 meses. Lo publicado se conserva mientras esté en línea, y el registro de tu autorización, hasta 5 años después. El formulario se guarda en Webflow y está protegido por reCAPTCHA de Google, empresas de Estados Unidos. Puedes pedir ver, corregir o borrar tus datos desde la página Enviar mensaje.",
+     "fr": "Nous conservons uniquement ce que vous indiquez ici, ainsi que la date et la langue de l’envoi, pour vous répondre et traiter votre contenu. Ce qui n’est pas publié est effacé sous 6 mois. Ce qui est publié est conservé tant qu’il est en ligne, et la trace de votre autorisation jusqu’à 5 ans après. Le formulaire est stocké par Webflow et protégé par reCAPTCHA de Google, deux entreprises des États-Unis. Vous pouvez demander à consulter, corriger ou effacer vos données depuis la page Envoyer un message."
+    }
+   }
+  ],
+  "botao": {
+   "pt": "Enviar",
+   "en": "Send",
+   "es": "Enviar",
+   "fr": "Envoyer"
+  },
+  "botao_aguarde": {
+   "pt": "Enviando...",
+   "en": "Sending...",
+   "es": "Enviando...",
+   "fr": "Envoi en cours..."
+  },
+  "sucesso": {
+   "pt": "Recebemos suas fotos. Obrigado! Vamos ver cada uma com calma e responder por e-mail antes de publicar.",
+   "en": "We have your photos. Thank you! We will look at each one carefully and email you before publishing.",
+   "es": "Recibimos tus fotos. ¡Gracias! Las veremos con calma y te escribiremos antes de publicarlas.",
+   "fr": "Nous avons bien reçu vos photos. Merci ! Nous les regarderons avec soin et vous écrirons avant toute publication."
+  },
+  "erro": {
+   "pt": "O envio não funcionou. Confira os campos obrigatórios e a caixa \"Não sou um robô\" e tente de novo. Se continuar, escreva pela página Enviar mensagem.",
+   "en": "Your submission did not go through. Check the required fields and the \"I’m not a robot\" box, then try again. If it keeps failing, write to us through the Send a message page.",
+   "es": "El envío no funcionó. Revisa los campos obligatorios y la casilla \"No soy un robot\" e inténtalo de nuevo. Si sigue fallando, escríbenos desde la página Enviar mensaje.",
+   "fr": "L’envoi n’a pas abouti. Vérifiez les champs obligatoires et la case « Je ne suis pas un robot », puis réessayez. Si le problème persiste, écrivez-nous depuis la page Envoyer un message."
+  },
+  "erros_arquivo": {
+   "tamanho": {
+    "pt": "Esta foto passa de 10 MB. Escolha uma versão menor ou mande por link.",
+    "en": "This photo is over 10 MB. Choose a smaller version or send it by link.",
+    "es": "Esta foto supera los 10 MB. Elige una versión más pequeña o envíala por enlace.",
+    "fr": "Cette photo dépasse 10 Mo. Choisissez une version plus légère ou envoyez-la par lien."
+   },
+   "tipo": {
+    "pt": "Aceitamos fotos em JPG, PNG ou HEIC.",
+    "en": "We accept JPG, PNG or HEIC photos.",
+    "es": "Aceptamos fotos en JPG, PNG o HEIC.",
+    "fr": "Nous acceptons les photos JPG, PNG ou HEIC."
+   },
+   "geral": {
+    "pt": "A foto não subiu. Confira a internet e tente de novo.",
+    "en": "The photo did not upload. Check your connection and try again.",
+    "es": "La foto no se subió. Revisa tu conexión e inténtalo de nuevo.",
+    "fr": "La photo n’a pas été envoyée. Vérifiez votre connexion et réessayez."
+   }
+  },
+  "seo_titulo": {
+   "pt": "Enviar galeria de fotos | WAS",
+   "en": "Submit a photo gallery | WAS",
+   "es": "Enviar galería de fotos | WAS",
+   "fr": "Envoyer une galerie photo | WAS"
+  },
+  "seo_descricao": {
+   "pt": "Envie até 8 fotos da sua aventura para a World Adventure Society e conte a história delas. As fotos continuam suas, com crédito.",
+   "en": "Send up to 8 photos of your adventure to the World Adventure Society and tell their story. The photos stay yours, with credit.",
+   "es": "Envía hasta 8 fotos de tu aventura a la World Adventure Society y cuenta su historia. Las fotos siguen siendo tuyas, con crédito.",
+   "fr": "Envoyez jusqu’à 8 photos de votre aventure à la World Adventure Society et racontez-les. Elles restent les vôtres, avec crédit."
+  }
+ },
+ {
+  "id": "c",
+  "slug": "/contact/members-area/submit-content",
+  "page_id": "64deae254b5dc28b31804254",
+  "icone": "enviar-conteudo-1.svg",
+  "quando": "31/12",
+  "titulo": {
+   "pt": "Enviar texto, vídeo ou arquivos",
+   "en": "Submit writing, video or files",
+   "es": "Enviar texto, video o archivos",
+   "fr": "Envoyer un texte, une vidéo ou des fichiers"
+  },
+  "abertura": {
+   "pt": "Tem um relato, um vídeo, um áudio ou um documento sobre aventura? Cole o texto aqui ou mande o link.",
+   "en": "Do you have a story, a video, a recording or a document about adventure? Paste the text here or send a link.",
+   "es": "¿Tienes un relato, un video, un audio o un documento sobre aventura? Pega el texto aquí o envía el enlace.",
+   "fr": "Vous avez un récit, une vidéo, un enregistrement ou un document sur l’aventure ? Collez le texte ici ou envoyez le lien."
+  },
+  "campos": [
+   {
+    "nome_interno": "Nome",
+    "tipo": "texto",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Seu nome",
+     "en": "Your name",
+     "es": "Tu nombre",
+     "fr": "Votre nom"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "E-mail",
+    "tipo": "e-mail",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "E-mail",
+     "en": "Email",
+     "es": "Correo electrónico",
+     "fr": "E-mail"
+    },
+    "ajuda": {
+     "pt": "Usamos só para responder sobre este envio.",
+     "en": "We only use it to reply about this submission.",
+     "es": "Solo lo usamos para responder sobre este envío.",
+     "fr": "Nous l’utilisons uniquement pour vous répondre au sujet de cet envoi."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Nome para o crédito",
+    "tipo": "texto",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Nome para o crédito (opcional)",
+     "en": "Name for the credit (optional)",
+     "es": "Nombre para el crédito (opcional)",
+     "fr": "Nom pour le crédit (facultatif)"
+    },
+    "ajuda": {
+     "pt": "Preencha se quiser assinar com um nome diferente do que está acima.",
+     "en": "Fill this in if you want to be credited under a different name.",
+     "es": "Complétalo si quieres firmar con un nombre distinto al de arriba.",
+     "fr": "À remplir si vous souhaitez signer sous un autre nom que celui indiqué plus haut."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Tipo de material",
+    "tipo": "lista",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "O que você está enviando?",
+     "en": "What are you sending?",
+     "es": "¿Qué envías?",
+     "fr": "Qu’envoyez-vous ?"
+    },
+    "ajuda": null,
+    "opcoes": {
+     "pt": [
+      "Texto",
+      "Vídeo",
+      "Áudio",
+      "Documento",
+      "Outro"
+     ],
+     "en": [
+      "Writing",
+      "Video",
+      "Audio",
+      "Document",
+      "Other"
+     ],
+     "es": [
+      "Texto",
+      "Video",
+      "Audio",
+      "Documento",
+      "Otro"
+     ],
+     "fr": [
+      "Texte",
+      "Vidéo",
+      "Audio",
+      "Document",
+      "Autre"
+     ]
+    }
+   },
+   {
+    "nome_interno": "Título",
+    "tipo": "texto",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Título",
+     "en": "Title",
+     "es": "Título",
+     "fr": "Titre"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Texto ou descrição",
+    "tipo": "texto longo",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Seu texto ou uma descrição",
+     "en": "Your text or a description",
+     "es": "Tu texto o una descripción",
+     "fr": "Votre texte ou une description"
+    },
+    "ajuda": {
+     "pt": "Cole o texto inteiro. Para vídeo, áudio ou documento, diga do que trata, onde e quando foi feito.",
+     "en": "Paste the full text. For a video, recording or document, tell us what it is about, and where and when it was made.",
+     "es": "Pega el texto completo. Para video, audio o documento, di de qué trata, dónde y cuándo se hizo.",
+     "fr": "Collez le texte complet. Pour une vidéo, un audio ou un document, dites de quoi il s’agit, où et quand il a été réalisé."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Link",
+    "tipo": "texto",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Link (opcional)",
+     "en": "Link (optional)",
+     "es": "Enlace (opcional)",
+     "fr": "Lien (facultatif)"
+    },
+    "ajuda": {
+     "pt": "Para arquivos grandes, cole aqui um link do Google Drive ou parecido, aberto para quem tem o link. Deixe o link ativo por pelo menos 30 dias. No WeTransfer gratuito ele vence em poucos dias.",
+     "en": "For large files, paste a link from Google Drive or a similar service, open to anyone with the link. Keep it active for at least 30 days. Free WeTransfer links expire within a few days.",
+     "es": "Para archivos grandes, pega aquí un enlace de Google Drive o similar, abierto para quien tenga el enlace. Mantenlo activo al menos 30 días. En WeTransfer gratuito caduca en pocos días.",
+     "fr": "Pour les fichiers volumineux, collez ici un lien Google Drive ou équivalent, ouvert à toute personne disposant du lien. Gardez-le actif au moins 30 jours. Avec WeTransfer gratuit, il expire en quelques jours."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Autorização de uso",
+    "tipo": "caixa",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Fiz este material ou tenho permissão de quem fez. Autorizo a WAS a publicá-lo como explicado em \"Uso do material\".",
+     "en": "I made this material or have permission from whoever did. I authorize WAS to publish it as explained in \"How we use your material\".",
+     "es": "Hice este material o tengo permiso de quien lo hizo. Autorizo a la WAS a publicarlo como se explica en \"Uso del material\".",
+     "fr": "J’ai réalisé ce contenu ou j’ai l’accord de son auteur. J’autorise la WAS à le publier comme expliqué dans « Utilisation du contenu »."
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Pessoas retratadas",
+    "tipo": "caixa",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Se há pessoas que podem ser reconhecidas, elas autorizaram a publicação. Se há menores de 18 anos, tenho a autorização por escrito da mãe, do pai ou do responsável legal.",
+     "en": "If anyone can be recognized, they have agreed to publication. If anyone is under 18, I have written permission from a parent or legal guardian.",
+     "es": "Si hay personas que se pueden reconocer, autorizaron la publicación. Si hay menores de 18 años, tengo la autorización por escrito de su madre, padre o tutor legal.",
+     "fr": "Si des personnes sont reconnaissables, elles ont accepté la publication. Si des mineurs apparaissent, j’ai l’autorisation écrite d’un parent ou du représentant légal."
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Aceite dados",
+    "tipo": "caixa",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Tenho 18 anos ou mais, li \"Seus dados\" e concordo com esse uso.",
+     "en": "I am 18 or older, I have read \"Your data\" and I agree to this use.",
+     "es": "Tengo 18 años o más, leí \"Tus datos\" y estoy de acuerdo con ese uso.",
+     "fr": "J’ai 18 ans ou plus, j’ai lu « Vos données » et j’accepte cette utilisation."
+    },
+    "ajuda": null,
+    "opcoes": null
+   }
+  ],
+  "avisos": [
+   {
+    "titulo": {
+     "pt": "Uso do material",
+     "en": "How we use your material",
+     "es": "Uso del material",
+     "fr": "Utilisation du contenu"
+    },
+    "texto": {
+     "pt": "O material continua sendo seu. Você autoriza a World Adventure Society (WAS) a publicá-lo no site e nas redes sociais da WAS, sem pagamento e sem exclusividade, com o crédito \"Nome / WAS\". Podemos ajustar tamanho e corte, revisar o texto e traduzir, sem mudar o sentido. Não vendemos o material nem o entregamos a parceiros. O envio não garante a publicação.\n\nPara pedir a retirada, escreva pela página Enviar mensagem. Tiramos do site e das redes da WAS em até 15 dias. Não conseguimos apagar cópias que outras pessoas já tenham compartilhado.",
+     "en": "The material remains yours. You authorize the World Adventure Society (WAS) to publish it on the WAS website and social media, without payment and on a non-exclusive basis, credited as \"Name / WAS\". We may resize or crop images, edit the text and translate it, without changing its meaning. We do not sell the material or hand it to partners. Submitting does not guarantee publication.\n\nTo ask us to remove it, write to us through the Send a message page. We will take it off the WAS website and social media within 15 days. We cannot delete copies that other people have already shared.",
+     "es": "El material sigue siendo tuyo. Autorizas a la World Adventure Society (WAS) a publicarlo en el sitio y en las redes sociales de la WAS, sin pago y sin exclusividad, con el crédito \"Nombre / WAS\". Podemos ajustar el tamaño y el encuadre, revisar el texto y traducirlo, sin cambiar el sentido. No vendemos el material ni lo entregamos a terceros. El envío no garantiza la publicación.\n\nPara pedir que lo retiremos, escríbenos desde la página Enviar mensaje. Lo quitamos del sitio y de las redes de la WAS en un plazo de 15 días. No podemos borrar copias que otras personas ya hayan compartido.",
+     "fr": "Le contenu reste le vôtre. Vous autorisez la World Adventure Society (WAS) à le publier sur son site et ses réseaux sociaux, sans rémunération et sans exclusivité, avec le crédit « Nom / WAS ». Nous pouvons ajuster la taille et le cadrage, relire le texte et le traduire, sans en changer le sens. Nous ne vendons pas le contenu et ne le transmettons pas à des partenaires. L’envoi ne garantit pas la publication.\n\nPour demander le retrait, écrivez-nous depuis la page Envoyer un message. Nous le retirons du site et des réseaux de la WAS sous 15 jours. Nous ne pouvons pas effacer les copies déjà partagées par d’autres personnes."
+    }
+   },
+   {
+    "titulo": {
+     "pt": "Seus dados",
+     "en": "Your data",
+     "es": "Tus datos",
+     "fr": "Vos données"
+    },
+    "texto": {
+     "pt": "Guardamos só o que você preencher aqui, a data e a língua do envio, para responder e cuidar do seu material. O que não for publicado é apagado em até 6 meses. O que for publicado fica enquanto estiver no ar, e o registro da sua autorização, por até 5 anos depois. O formulário é guardado pelo Webflow e protegido pelo reCAPTCHA do Google, empresas dos Estados Unidos. Você pode pedir para ver, corrigir ou apagar seus dados pela página Enviar mensagem.",
+     "en": "We keep only what you enter here, plus the date and language of the submission, so we can reply and handle your material. Anything not published is deleted within 6 months. Published material is kept while it is online, and the record of your authorization for up to 5 years after that. The form is stored by Webflow and protected by Google reCAPTCHA, both US companies. You can ask to see, correct or delete your data through the Send a message page.",
+     "es": "Guardamos solo lo que completes aquí, la fecha y el idioma del envío, para responderte y ocuparnos de tu material. Lo que no se publique se borra en un plazo de 6 meses. Lo publicado se conserva mientras esté en línea, y el registro de tu autorización, hasta 5 años después. El formulario se guarda en Webflow y está protegido por reCAPTCHA de Google, empresas de Estados Unidos. Puedes pedir ver, corregir o borrar tus datos desde la página Enviar mensaje.",
+     "fr": "Nous conservons uniquement ce que vous indiquez ici, ainsi que la date et la langue de l’envoi, pour vous répondre et traiter votre contenu. Ce qui n’est pas publié est effacé sous 6 mois. Ce qui est publié est conservé tant qu’il est en ligne, et la trace de votre autorisation jusqu’à 5 ans après. Le formulaire est stocké par Webflow et protégé par reCAPTCHA de Google, deux entreprises des États-Unis. Vous pouvez demander à consulter, corriger ou effacer vos données depuis la page Envoyer un message."
+    }
+   }
+  ],
+  "botao": {
+   "pt": "Enviar",
+   "en": "Send",
+   "es": "Enviar",
+   "fr": "Envoyer"
+  },
+  "botao_aguarde": {
+   "pt": "Enviando...",
+   "en": "Sending...",
+   "es": "Enviando...",
+   "fr": "Envoi en cours..."
+  },
+  "sucesso": {
+   "pt": "Recebemos seu material. Obrigado! Vamos ler ou assistir com calma e responder por e-mail antes de publicar.",
+   "en": "We have your material. Thank you! We will go through it carefully and email you before publishing.",
+   "es": "Recibimos tu material. ¡Gracias! Lo revisaremos con calma y te escribiremos antes de publicarlo.",
+   "fr": "Nous avons bien reçu votre contenu. Merci ! Nous le regarderons avec soin et vous écrirons avant toute publication."
+  },
+  "erro": {
+   "pt": "O envio não funcionou. Confira os campos obrigatórios e a caixa \"Não sou um robô\" e tente de novo. Se continuar, escreva pela página Enviar mensagem.",
+   "en": "Your submission did not go through. Check the required fields and the \"I’m not a robot\" box, then try again. If it keeps failing, write to us through the Send a message page.",
+   "es": "El envío no funcionó. Revisa los campos obligatorios y la casilla \"No soy un robot\" e inténtalo de nuevo. Si sigue fallando, escríbenos desde la página Enviar mensaje.",
+   "fr": "L’envoi n’a pas abouti. Vérifiez les champs obligatoires et la case « Je ne suis pas un robot », puis réessayez. Si le problème persiste, écrivez-nous depuis la page Envoyer un message."
+  },
+  "erros_arquivo": null,
+  "seo_titulo": {
+   "pt": "Enviar texto, vídeo ou arquivos | WAS",
+   "en": "Submit writing, video or files | WAS",
+   "es": "Enviar texto, video o archivos | WAS",
+   "fr": "Envoyer texte, vidéo ou fichiers | WAS"
+  },
+  "seo_descricao": {
+   "pt": "Mande seu relato, vídeo, áudio ou documento de aventura para a World Adventure Society. O material continua seu, com crédito.",
+   "en": "Send your adventure story, video, recording or document to the World Adventure Society. The material stays yours, with credit.",
+   "es": "Envía tu relato, video, audio o documento de aventura a la World Adventure Society. El material sigue siendo tuyo, con crédito.",
+   "fr": "Envoyez votre récit, vidéo, audio ou document à la World Adventure Society. Le contenu reste le vôtre, avec crédit."
+  }
+ },
+ {
+  "id": "d",
+  "slug": "/contact/members-area/register-live",
+  "page_id": "64deae254b5dc28b318041c0",
+  "icone": "waslives-1.svg",
+  "quando": "janeiro",
+  "titulo": {
+   "pt": "Propor uma live",
+   "en": "Propose a live session",
+   "es": "Proponer una live",
+   "fr": "Proposer un live"
+  },
+  "abertura": {
+   "pt": "Tem uma boa história ou um assunto que domina? Sugira uma conversa ao vivo com a WAS.",
+   "en": "Do you have a good story or a subject you know well? Suggest a live conversation with WAS.",
+   "es": "¿Tienes una buena historia o un tema que dominas? Sugiere una charla en vivo con la WAS.",
+   "fr": "Vous avez une belle histoire ou un sujet que vous maîtrisez ? Proposez une discussion en direct avec la WAS."
+  },
+  "campos": [
+   {
+    "nome_interno": "Nome",
+    "tipo": "texto",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Seu nome",
+     "en": "Your name",
+     "es": "Tu nombre",
+     "fr": "Votre nom"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "E-mail",
+    "tipo": "e-mail",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "E-mail",
+     "en": "Email",
+     "es": "Correo electrónico",
+     "fr": "E-mail"
+    },
+    "ajuda": {
+     "pt": "Usamos só para responder sobre este envio.",
+     "en": "We only use it to reply about this submission.",
+     "es": "Solo lo usamos para responder sobre este envío.",
+     "fr": "Nous l’utilisons uniquement pour vous répondre au sujet de cet envoi."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Tema",
+    "tipo": "texto",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Tema da live",
+     "en": "Topic",
+     "es": "Tema de la live",
+     "fr": "Sujet du live"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Assunto",
+    "tipo": "texto longo",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "O que você quer contar?",
+     "en": "What would you like to talk about?",
+     "es": "¿Qué quieres contar?",
+     "fr": "Que souhaitez-vous raconter ?"
+    },
+    "ajuda": {
+     "pt": "Um parágrafo basta. Se houver outros convidados, diga quem são.",
+     "en": "One paragraph is enough. If there are other guests, tell us who they are.",
+     "es": "Basta un párrafo. Si hay otros invitados, di quiénes son.",
+     "fr": "Un paragraphe suffit. S’il y a d’autres invités, dites-nous qui ils sont."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Idioma da live",
+    "tipo": "lista",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Idioma da live",
+     "en": "Language of the session",
+     "es": "Idioma de la live",
+     "fr": "Langue du live"
+    },
+    "ajuda": null,
+    "opcoes": {
+     "pt": [
+      "Português",
+      "Inglês",
+      "Espanhol",
+      "Francês"
+     ],
+     "en": [
+      "Portuguese",
+      "English",
+      "Spanish",
+      "French"
+     ],
+     "es": [
+      "Portugués",
+      "Inglés",
+      "Español",
+      "Francés"
+     ],
+     "fr": [
+      "Portugais",
+      "Anglais",
+      "Espagnol",
+      "Français"
+     ]
+    }
+   },
+   {
+    "nome_interno": "Dias e horários",
+    "tipo": "texto",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Melhores dias e horários (opcional)",
+     "en": "Best days and times (optional)",
+     "es": "Mejores días y horarios (opcional)",
+     "fr": "Jours et horaires préférés (facultatif)"
+    },
+    "ajuda": {
+     "pt": "Diga também a cidade, para acertarmos o fuso.",
+     "en": "Include your city so we can work out the time zone.",
+     "es": "Indica también tu ciudad, para calcular la zona horaria.",
+     "fr": "Indiquez aussi votre ville, pour le fuseau horaire."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Link",
+    "tipo": "texto",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Link (opcional)",
+     "en": "Link (optional)",
+     "es": "Enlace (opcional)",
+     "fr": "Lien (facultatif)"
+    },
+    "ajuda": {
+     "pt": "Um vídeo, perfil ou site que mostre seu trabalho.",
+     "en": "A video, profile or website that shows your work.",
+     "es": "Un video, perfil o sitio que muestre tu trabajo.",
+     "fr": "Une vidéo, un profil ou un site qui montre votre travail."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Aceite dados",
+    "tipo": "caixa",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Tenho 18 anos ou mais, li \"Seus dados\" e concordo com esse uso.",
+     "en": "I am 18 or older, I have read \"Your data\" and I agree to this use.",
+     "es": "Tengo 18 años o más, leí \"Tus datos\" y estoy de acuerdo con ese uso.",
+     "fr": "J’ai 18 ans ou plus, j’ai lu « Vos données » et j’accepte cette utilisation."
+    },
+    "ajuda": null,
+    "opcoes": null
+   }
+  ],
+  "avisos": [
+   {
+    "titulo": {
+     "pt": "Seus dados",
+     "en": "Your data",
+     "es": "Tus datos",
+     "fr": "Vos données"
+    },
+    "texto": {
+     "pt": "Guardamos só o que você preencher aqui, a data e a língua do envio, para conversar com você sobre este assunto. Não passamos seus dados a parceiros nem incluímos você na newsletter. Se a conversa não seguir, apagamos tudo em até 12 meses. O formulário é guardado pelo Webflow e protegido pelo reCAPTCHA do Google, empresas dos Estados Unidos. Você pode pedir para ver, corrigir ou apagar seus dados pela página Enviar mensagem.",
+     "en": "We keep only what you enter here, plus the date and language of the submission, so we can talk with you about this. We do not pass your data to partners or add you to the newsletter. If the conversation goes no further, we delete everything within 12 months. The form is stored by Webflow and protected by Google reCAPTCHA, both US companies. You can ask to see, correct or delete your data through the Send a message page.",
+     "es": "Guardamos solo lo que completes aquí, la fecha y el idioma del envío, para hablar contigo sobre este tema. No entregamos tus datos a terceros ni te sumamos a la newsletter. Si la conversación no avanza, borramos todo en un plazo de 12 meses. El formulario se guarda en Webflow y está protegido por reCAPTCHA de Google, empresas de Estados Unidos. Puedes pedir ver, corregir o borrar tus datos desde la página Enviar mensaje.",
+     "fr": "Nous conservons uniquement ce que vous indiquez ici, ainsi que la date et la langue de l’envoi, pour échanger avec vous à ce sujet. Nous ne transmettons pas vos données à des partenaires et ne vous inscrivons pas à la newsletter. Si l’échange ne se poursuit pas, nous effaçons tout sous 12 mois. Le formulaire est stocké par Webflow et protégé par reCAPTCHA de Google, deux entreprises des États-Unis. Vous pouvez demander à consulter, corriger ou effacer vos données depuis la page Envoyer un message."
+    }
+   }
+  ],
+  "botao": {
+   "pt": "Enviar",
+   "en": "Send",
+   "es": "Enviar",
+   "fr": "Envoyer"
+  },
+  "botao_aguarde": {
+   "pt": "Enviando...",
+   "en": "Sending...",
+   "es": "Enviando...",
+   "fr": "Envoi en cours..."
+  },
+  "sucesso": {
+   "pt": "Recebemos sua proposta. Obrigado! A live ainda não está marcada: respondemos por e-mail para combinar. Antes de gravar, pediremos sua autorização de imagem.",
+   "en": "We have your proposal. Thank you! The session is not scheduled yet: we will email you to arrange it. Before recording, we will ask for your permission to use your image.",
+   "es": "Recibimos tu propuesta. ¡Gracias! La live aún no está agendada: te escribiremos para acordarla. Antes de grabar, te pediremos tu autorización de imagen.",
+   "fr": "Nous avons bien reçu votre proposition. Merci ! Le live n’est pas encore programmé : nous vous écrirons pour en convenir. Avant tout enregistrement, nous vous demanderons votre autorisation à l’image."
+  },
+  "erro": {
+   "pt": "O envio não funcionou. Confira os campos obrigatórios e a caixa \"Não sou um robô\" e tente de novo. Se continuar, escreva pela página Enviar mensagem.",
+   "en": "Your submission did not go through. Check the required fields and the \"I’m not a robot\" box, then try again. If it keeps failing, write to us through the Send a message page.",
+   "es": "El envío no funcionó. Revisa los campos obligatorios y la casilla \"No soy un robot\" e inténtalo de nuevo. Si sigue fallando, escríbenos desde la página Enviar mensaje.",
+   "fr": "L’envoi n’a pas abouti. Vérifiez les champs obligatoires et la case « Je ne suis pas un robot », puis réessayez. Si le problème persiste, écrivez-nous depuis la page Envoyer un message."
+  },
+  "erros_arquivo": null,
+  "seo_titulo": {
+   "pt": "Propor uma live com a WAS",
+   "en": "Propose a live session with WAS",
+   "es": "Proponer una live con la WAS",
+   "fr": "Proposer un live avec la WAS"
+  },
+  "seo_descricao": {
+   "pt": "Sugira uma conversa ao vivo com a World Adventure Society sobre aventura, exploração, ciência ou cultura.",
+   "en": "Suggest a live conversation with the World Adventure Society about adventure, exploration, science or culture.",
+   "es": "Sugiere una charla en vivo con la World Adventure Society sobre aventura, exploración, ciencia o cultura.",
+   "fr": "Proposez une discussion en direct avec la World Adventure Society sur l’aventure, l’exploration, la science ou la culture."
+  }
+ },
+ {
+  "id": "e",
+  "slug": "/contact/members-area/register-operating-partner",
+  "page_id": "64deae254b5dc28b318041c3",
+  "icone": "parceiros-1.svg",
+  "quando": "janeiro",
+  "titulo": {
+   "pt": "Ser parceiro da WAS",
+   "en": "Partner with WAS",
+   "es": "Ser aliado de la WAS",
+   "fr": "Devenir partenaire de la WAS"
+  },
+  "abertura": {
+   "pt": "Sua organização trabalha com aventura, ciência, natureza, cultura ou educação? Conte o que podemos fazer juntos.",
+   "en": "Does your organization work in adventure, science, nature, culture or education? Tell us what we could do together.",
+   "es": "¿Tu organización trabaja con aventura, ciencia, naturaleza, cultura o educación? Cuéntanos qué podemos hacer juntos.",
+   "fr": "Votre organisation travaille dans l’aventure, la science, la nature, la culture ou l’éducation ? Dites-nous ce que nous pourrions faire ensemble."
+  },
+  "campos": [
+   {
+    "nome_interno": "Organização",
+    "tipo": "texto",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Nome da organização",
+     "en": "Organization name",
+     "es": "Nombre de la organización",
+     "fr": "Nom de l’organisation"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Nome",
+    "tipo": "texto",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Pessoa de contato",
+     "en": "Contact person",
+     "es": "Persona de contacto",
+     "fr": "Personne à contacter"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "E-mail",
+    "tipo": "e-mail",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "E-mail",
+     "en": "Email",
+     "es": "Correo electrónico",
+     "fr": "E-mail"
+    },
+    "ajuda": {
+     "pt": "Usamos só para responder sobre este envio.",
+     "en": "We only use it to reply about this submission.",
+     "es": "Solo lo usamos para responder sobre este envío.",
+     "fr": "Nous l’utilisons uniquement pour vous répondre au sujet de cet envoi."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Cidade e país",
+    "tipo": "texto",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Cidade e país (opcional)",
+     "en": "City and country (optional)",
+     "es": "Ciudad y país (opcional)",
+     "fr": "Ville et pays (facultatif)"
+    },
+    "ajuda": null,
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Proposta",
+    "tipo": "texto longo",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "O que podemos fazer juntos?",
+     "en": "What could we do together?",
+     "es": "¿Qué podemos hacer juntos?",
+     "fr": "Que pourrions-nous faire ensemble ?"
+    },
+    "ajuda": {
+     "pt": "Exemplo: expedição, pesquisa, exposição, atividade educativa. Este formulário não trata de doações nem patrocínio.",
+     "en": "Example: an expedition, research, an exhibition, an educational activity. This form is not for donations or sponsorship.",
+     "es": "Ejemplo: expedición, investigación, exposición, actividad educativa. Este formulario no es para donaciones ni patrocinio.",
+     "fr": "Exemple : expédition, recherche, exposition, activité éducative. Ce formulaire ne concerne ni les dons ni le parrainage."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Link",
+    "tipo": "texto",
+    "obrigatorio": false,
+    "rotulo": {
+     "pt": "Link (opcional)",
+     "en": "Link (optional)",
+     "es": "Enlace (opcional)",
+     "fr": "Lien (facultatif)"
+    },
+    "ajuda": {
+     "pt": "Site ou rede social da organização.",
+     "en": "The organization’s website or social media.",
+     "es": "Sitio o red social de la organización.",
+     "fr": "Site ou réseau social de l’organisation."
+    },
+    "opcoes": null
+   },
+   {
+    "nome_interno": "Aceite dados",
+    "tipo": "caixa",
+    "obrigatorio": true,
+    "rotulo": {
+     "pt": "Tenho 18 anos ou mais, li \"Seus dados\" e concordo com esse uso.",
+     "en": "I am 18 or older, I have read \"Your data\" and I agree to this use.",
+     "es": "Tengo 18 años o más, leí \"Tus datos\" y estoy de acuerdo con ese uso.",
+     "fr": "J’ai 18 ans ou plus, j’ai lu « Vos données » et j’accepte cette utilisation."
+    },
+    "ajuda": null,
+    "opcoes": null
+   }
+  ],
+  "avisos": [
+   {
+    "titulo": {
+     "pt": "Seus dados",
+     "en": "Your data",
+     "es": "Tus datos",
+     "fr": "Vos données"
+    },
+    "texto": {
+     "pt": "Guardamos só o que você preencher aqui, a data e a língua do envio, para conversar com você sobre este assunto. Não passamos seus dados a parceiros nem incluímos você na newsletter. Se a conversa não seguir, apagamos tudo em até 12 meses. O formulário é guardado pelo Webflow e protegido pelo reCAPTCHA do Google, empresas dos Estados Unidos. Você pode pedir para ver, corrigir ou apagar seus dados pela página Enviar mensagem.",
+     "en": "We keep only what you enter here, plus the date and language of the submission, so we can talk with you about this. We do not pass your data to partners or add you to the newsletter. If the conversation goes no further, we delete everything within 12 months. The form is stored by Webflow and protected by Google reCAPTCHA, both US companies. You can ask to see, correct or delete your data through the Send a message page.",
+     "es": "Guardamos solo lo que completes aquí, la fecha y el idioma del envío, para hablar contigo sobre este tema. No entregamos tus datos a terceros ni te sumamos a la newsletter. Si la conversación no avanza, borramos todo en un plazo de 12 meses. El formulario se guarda en Webflow y está protegido por reCAPTCHA de Google, empresas de Estados Unidos. Puedes pedir ver, corregir o borrar tus datos desde la página Enviar mensaje.",
+     "fr": "Nous conservons uniquement ce que vous indiquez ici, ainsi que la date et la langue de l’envoi, pour échanger avec vous à ce sujet. Nous ne transmettons pas vos données à des partenaires et ne vous inscrivons pas à la newsletter. Si l’échange ne se poursuit pas, nous effaçons tout sous 12 mois. Le formulaire est stocké par Webflow et protégé par reCAPTCHA de Google, deux entreprises des États-Unis. Vous pouvez demander à consulter, corriger ou effacer vos données depuis la page Envoyer un message."
+    }
+   }
+  ],
+  "botao": {
+   "pt": "Enviar",
+   "en": "Send",
+   "es": "Enviar",
+   "fr": "Envoyer"
+  },
+  "botao_aguarde": {
+   "pt": "Enviando...",
+   "en": "Sending...",
+   "es": "Enviando...",
+   "fr": "Envoi en cours..."
+  },
+  "sucesso": {
+   "pt": "Recebemos a proposta. Obrigado! Vamos ler e responder por e-mail. O envio ainda não cria uma parceria.",
+   "en": "We have your proposal. Thank you! We will read it and reply by email. Submitting it does not create a partnership.",
+   "es": "Recibimos la propuesta. ¡Gracias! La leeremos y responderemos por correo. El envío todavía no crea una alianza.",
+   "fr": "Nous avons bien reçu la proposition. Merci ! Nous la lirons et vous répondrons par e-mail. L’envoi ne crée pas encore de partenariat."
+  },
+  "erro": {
+   "pt": "O envio não funcionou. Confira os campos obrigatórios e a caixa \"Não sou um robô\" e tente de novo. Se continuar, escreva pela página Enviar mensagem.",
+   "en": "Your submission did not go through. Check the required fields and the \"I’m not a robot\" box, then try again. If it keeps failing, write to us through the Send a message page.",
+   "es": "El envío no funcionó. Revisa los campos obligatorios y la casilla \"No soy un robot\" e inténtalo de nuevo. Si sigue fallando, escríbenos desde la página Enviar mensaje.",
+   "fr": "L’envoi n’a pas abouti. Vérifiez les champs obligatoires et la case « Je ne suis pas un robot », puis réessayez. Si le problème persiste, écrivez-nous depuis la page Envoyer un message."
+  },
+  "erros_arquivo": null,
+  "seo_titulo": {
+   "pt": "Ser parceiro da WAS",
+   "en": "Partner with WAS",
+   "es": "Ser aliado de la WAS",
+   "fr": "Devenir partenaire de la WAS"
+  },
+  "seo_descricao": {
+   "pt": "Proponha uma cooperação entre sua organização e a World Adventure Society em aventura, ciência, natureza, cultura ou educação.",
+   "en": "Propose a collaboration between your organization and the World Adventure Society in adventure, science, nature, culture or education.",
+   "es": "Propón una cooperación entre tu organización y la World Adventure Society en aventura, ciencia, naturaleza, cultura o educación.",
+   "fr": "Proposez une coopération entre votre organisation et la World Adventure Society : aventure, science, nature, culture, éducation."
+  }
+ }
+]
