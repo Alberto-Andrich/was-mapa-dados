@@ -35,7 +35,7 @@ T['guilherme-kodja'] = [
  'en': ("Mantas proposed by Brazil at CITES; mobulids", "Mantas listed under CITES, on a proposal by Brazil, Colombia and Ecuador; mobulids"),
  'es': ("Mantas propuestas por Brasil en la CITES; los mobúlidos", "Las mantas entran en la CITES, a propuesta de Brasil, Colombia y Ecuador; los mobúlidos"),
  'fr': ("Mantas proposées par le Brésil à la CITES ; les mobulidés", "Les mantas entrent à la CITES, sur proposition du Brésil, de la Colombie et de l’Équateur ; les mobulidés")}),
-('A maior largura aceita é de 7 metros ([Wikipedia, raia-manta](https://en.wikipedia.org/wiki/Manta_ray), que cita os estudos)', {
+('Largura máxima de 7 metros na avaliação da IUCN e em Rays of the World (2016), citadas pela [FRDC da Austrália, 2023](https://fish.gov.au/docs/SharkReport/2023_FRDC_Mobula_birostris_Final.pdf), e no [guia de observadores da NOAA](https://fisheries.noaa.gov/s3/dam-migration/manta_and_devil_ray_id_fishery_obsever_guide.pdf). A página da espécie na NOAA diz até 26 pés, uns 8 m; 7 m vale em todas as fontes', {
  'pt': ("pode chegar a 8 metros de envergadura", "pode chegar a 7 metros de envergadura"),
  'en': ("it can reach 8 metres across", "it can reach 7 metres across"),
  'es': ("puede alcanzar los 8 metros de envergadura", "puede alcanzar los 7 metros de envergadura"),
@@ -50,17 +50,17 @@ T['guilherme-kodja'] = [
 ('Idem, na linha do tempo', {'pt': ("Comanda a travessia de Cidade do Cabo a Itajaí", "Comanda a travessia da Cidade do Cabo a Itajaí")}),
 ]
 T['karina-oliani'] = [
-('Ela foi campeã de wakeboard aos 18 e de snowboard aos 20, não "ainda adolescente" nos dois; a lesão foi num treino, fora da prancha (' + FB25 + ')', {
- 'pt': ("Foi campeã brasileira de wakeboard e de snowboard ainda adolescente. Aos 18, uma lesão na coluna cervical no wakeboard a deixou", "Foi campeã brasileira de wakeboard aos 18 anos e de snowboard aos 20. Também aos 18, uma lesão na coluna cervical num treino a deixou"),
- 'en': ("As a teenager she was a Brazilian wakeboard and snowboard champion. At 18 a neck injury from wakeboarding kept", "She was Brazilian wakeboard champion at 18 and snowboard champion at 20. Also at 18, a neck injury in training kept"),
- 'es': ("De adolescente fue campeona brasileña de wakeboard y de snowboard. A los 18, una lesión cervical haciendo wakeboard la dejó", "Fue campeona brasileña de wakeboard a los 18 años y de snowboard a los 20. También a los 18, una lesión cervical en un entrenamiento la dejó"),
- 'fr': ("Elle a été championne du Brésil de wakeboard et de snowboard dès l’adolescence. À 18 ans, une blessure aux cervicales en wakeboard l’a immobilisée", "Elle a été championne du Brésil de wakeboard à 18 ans et de snowboard à 20 ans. À 18 ans aussi, une blessure aux cervicales à l’entraînement l’a immobilisée")}),
+('Ela foi campeã de wakeboard aos 18 e de snowboard aos 20, não "ainda adolescente" nos dois (' + FB25 + '). A frase da lesão fica como está: pergunta aberta ao dono', {
+ 'pt': ("Foi campeã brasileira de wakeboard e de snowboard ainda adolescente.", "Foi campeã brasileira de wakeboard aos 18 anos e de snowboard aos 20."),
+ 'en': ("As a teenager she was a Brazilian wakeboard and snowboard champion.", "She was Brazilian wakeboard champion at 18 and snowboard champion at 20."),
+ 'es': ("De adolescente fue campeona brasileña de wakeboard y de snowboard.", "Fue campeona brasileña de wakeboard a los 18 años y de snowboard a los 20."),
+ 'fr': ("Elle a été championne du Brésil de wakeboard et de snowboard dès l’adolescence.", "Elle a été championne du Brésil de wakeboard à 18 ans et de snowboard à 20 ans.")}),
 ('Idem, no rótulo da linha do tempo', {'pt': ("Adolescência", "Juventude"), 'en': ("Teens", "Youth"), 'es': ("Adolescencia", "Juventud"), 'fr': ("Adolescence", "Jeunesse")}),
 ('Idem, no texto da linha do tempo', {
- 'pt': ("Campeã brasileira de wakeboard e de snowboard. Aos 18, uma lesão no wakeboard a leva a escolher a medicina.", "Campeã brasileira de wakeboard aos 18 anos e de snowboard aos 20. Uma lesão num treino, aos 18, a leva a escolher a medicina."),
- 'en': ("Brazilian wakeboard and snowboard champion. At 18 a wakeboarding injury leads her to choose medicine.", "Brazilian wakeboard champion at 18 and snowboard champion at 20. A training injury at 18 leads her to choose medicine."),
- 'es': ("Campeona brasileña de wakeboard y de snowboard. A los 18, una lesión haciendo wakeboard la lleva a elegir la medicina.", "Campeona brasileña de wakeboard a los 18 años y de snowboard a los 20. Una lesión en un entrenamiento, a los 18, la lleva a elegir la medicina."),
- 'fr': ("Championne du Brésil de wakeboard et de snowboard. À 18 ans, une blessure en wakeboard la pousse à choisir la médecine.", "Championne du Brésil de wakeboard à 18 ans et de snowboard à 20 ans. Une blessure à l’entraînement, à 18 ans, la pousse à choisir la médecine.")}),
+ 'pt': ("Campeã brasileira de wakeboard e de snowboard.", "Campeã brasileira de wakeboard aos 18 anos e de snowboard aos 20."),
+ 'en': ("Brazilian wakeboard and snowboard champion. At 18 a wakeboarding", "Brazilian wakeboard champion at 18 and snowboard champion at 20. At 18 a wakeboarding"),
+ 'es': ("Campeona brasileña de wakeboard y de snowboard.", "Campeona brasileña de wakeboard a los 18 años y de snowboard a los 20."),
+ 'fr': ("Championne du Brésil de wakeboard et de snowboard.", "Championne du Brésil de wakeboard à 18 ans et de snowboard à 20 ans.")}),
 ('Moeses Fiamoncini, também do Brasil, chegou ao cume do K2 no mesmo dia (' + EXW + '); a lista não dá a hora de cada um. Antes dos dois, só Niclevicz (' + FB20 + ')', {
  'pt': ("Foi a primeira brasileira no topo do K2 e a segunda pessoa do país, depois de Waldemar Niclevicz, em 2000.", "Foi a primeira brasileira no topo do K2. No mesmo dia chegou lá outro brasileiro, Moeses Fiamoncini; antes dos dois, só Waldemar Niclevicz, em 2000."),
  'en': ("She was the first Brazilian woman on top of K2 and the second Brazilian, after Waldemar Niclevicz in 2000.", "She was the first Brazilian woman on top of K2. Another Brazilian, Moeses Fiamoncini, got there the same day; before the two of them, only Waldemar Niclevicz had, in 2000."),

@@ -1,13 +1,15 @@
 {
  "colecao": "64deae254b5dc28b3180428d",
- "aviso": "Lote 13, aventureiros D. SÓ COM SEGUNDA LEITURA. gravar.py em teste; python3 -B monta.py <backup do teste>; confere_trava.py; gravar só com PODE GRAVAR.",
+ "aviso": "Lote 13, aventureiros D. Segunda leitura feita em 26/12. gravar.py em teste; python3 -B monta.py <backup do teste>; confere_trava.py; gravar só com PODE GRAVAR.",
  "itens": [
   {
    "id": "64deae264b5dc28b31804774",
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "danilo-espana-e-luah-galvao",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "d2ed295781b4fb7ec68eb958107c50fb0723aa6f75f5a80717fec61d8d628ad5"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -21,7 +23,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "danilo-espana-e-luah-galvao",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "d8dab943ecdc3216cb0c1fb4bacaaac8758073fbf581b6a9e0a77533196924d2"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -39,7 +43,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "danilo-espana-e-luah-galvao",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "02b8fdce0f3644f3c382da28476efd93c631247d1c77f149968524d5748f8a0e"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -53,7 +59,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "danilo-espana-e-luah-galvao",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "142639aae203926979ecc1094e510583124145a4e5b04fee4cbc84fe53df5ea9"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -67,7 +75,9 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "guilherme-kodja",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "8424390b22dad6e67c966c44ec3d10f06439d2438936c9ee7180a67e64721164"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -109,7 +119,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "guilherme-kodja",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "4771f07a393acc6cb01816683c6ea51bfa5dade944c982bd469e4d2b9c5dbc20"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -139,7 +151,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "guilherme-kodja",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "9a202ea86b0a374c8b75c1938563f8a399e433977466261677bc48c8f93f1cf4"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -165,7 +179,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "guilherme-kodja",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "585dbde14b0799d23c7961a3c66fdb8d5b9b8abf102f8780e8bd9e60154f25e1"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -195,20 +211,22 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "karina-oliani",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "725cd8d8de216f9dea133531ce3a74aa0d897c87cbff89b34db45dcc93c6efe0"
+   },
    "fieldData": {},
    "trocas": [
     {
-     "antes": "Foi campeã brasileira de wakeboard e de snowboard ainda adolescente. Aos 18, uma lesão na coluna cervical no wakeboard a deixou",
-     "depois": "Foi campeã brasileira de wakeboard aos 18 anos e de snowboard aos 20. Também aos 18, uma lesão na coluna cervical num treino a deixou"
+     "antes": "Foi campeã brasileira de wakeboard e de snowboard ainda adolescente.",
+     "depois": "Foi campeã brasileira de wakeboard aos 18 anos e de snowboard aos 20."
     },
     {
      "antes": "Adolescência",
      "depois": "Juventude"
     },
     {
-     "antes": "Campeã brasileira de wakeboard e de snowboard. Aos 18, uma lesão no wakeboard a leva a escolher a medicina.",
-     "depois": "Campeã brasileira de wakeboard aos 18 anos e de snowboard aos 20. Uma lesão num treino, aos 18, a leva a escolher a medicina."
+     "antes": "Campeã brasileira de wakeboard e de snowboard.",
+     "depois": "Campeã brasileira de wakeboard aos 18 anos e de snowboard aos 20."
     },
     {
      "antes": "Foi a primeira brasileira no topo do K2 e a segunda pessoa do país, depois de Waldemar Niclevicz, em 2000.",
@@ -241,20 +259,22 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "karina-oliani",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "fc3132ed830dd1c5229da16d772dc813c231b8008d46c95973b17f53198cedab"
+   },
    "fieldData": {},
    "trocas": [
     {
-     "antes": "As a teenager she was a Brazilian wakeboard and snowboard champion. At 18 a neck injury from wakeboarding kept",
-     "depois": "She was Brazilian wakeboard champion at 18 and snowboard champion at 20. Also at 18, a neck injury in training kept"
+     "antes": "As a teenager she was a Brazilian wakeboard and snowboard champion.",
+     "depois": "She was Brazilian wakeboard champion at 18 and snowboard champion at 20."
     },
     {
      "antes": "Teens",
      "depois": "Youth"
     },
     {
-     "antes": "Brazilian wakeboard and snowboard champion. At 18 a wakeboarding injury leads her to choose medicine.",
-     "depois": "Brazilian wakeboard champion at 18 and snowboard champion at 20. A training injury at 18 leads her to choose medicine."
+     "antes": "Brazilian wakeboard and snowboard champion. At 18 a wakeboarding",
+     "depois": "Brazilian wakeboard champion at 18 and snowboard champion at 20. At 18 a wakeboarding"
     },
     {
      "antes": "She was the first Brazilian woman on top of K2 and the second Brazilian, after Waldemar Niclevicz in 2000.",
@@ -287,20 +307,22 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "karina-oliani",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "99e064a8e0090e1203fab27183b693d4d2f497f3c19e7edc244f552147aa4e3e"
+   },
    "fieldData": {},
    "trocas": [
     {
-     "antes": "De adolescente fue campeona brasileña de wakeboard y de snowboard. A los 18, una lesión cervical haciendo wakeboard la dejó",
-     "depois": "Fue campeona brasileña de wakeboard a los 18 años y de snowboard a los 20. También a los 18, una lesión cervical en un entrenamiento la dejó"
+     "antes": "De adolescente fue campeona brasileña de wakeboard y de snowboard.",
+     "depois": "Fue campeona brasileña de wakeboard a los 18 años y de snowboard a los 20."
     },
     {
      "antes": "Adolescencia",
      "depois": "Juventud"
     },
     {
-     "antes": "Campeona brasileña de wakeboard y de snowboard. A los 18, una lesión haciendo wakeboard la lleva a elegir la medicina.",
-     "depois": "Campeona brasileña de wakeboard a los 18 años y de snowboard a los 20. Una lesión en un entrenamiento, a los 18, la lleva a elegir la medicina."
+     "antes": "Campeona brasileña de wakeboard y de snowboard.",
+     "depois": "Campeona brasileña de wakeboard a los 18 años y de snowboard a los 20."
     },
     {
      "antes": "Fue la primera brasileña en la cima del K2 y la segunda persona de su país, después de Waldemar Niclevicz en 2000.",
@@ -333,20 +355,22 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "karina-oliani",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "8e857111d9356923a69b2b62dbc9a1e7b3633d05358c27883e580ae3247479c5"
+   },
    "fieldData": {},
    "trocas": [
     {
-     "antes": "Elle a été championne du Brésil de wakeboard et de snowboard dès l’adolescence. À 18 ans, une blessure aux cervicales en wakeboard l’a immobilisée",
-     "depois": "Elle a été championne du Brésil de wakeboard à 18 ans et de snowboard à 20 ans. À 18 ans aussi, une blessure aux cervicales à l’entraînement l’a immobilisée"
+     "antes": "Elle a été championne du Brésil de wakeboard et de snowboard dès l’adolescence.",
+     "depois": "Elle a été championne du Brésil de wakeboard à 18 ans et de snowboard à 20 ans."
     },
     {
      "antes": "Adolescence",
      "depois": "Jeunesse"
     },
     {
-     "antes": "Championne du Brésil de wakeboard et de snowboard. À 18 ans, une blessure en wakeboard la pousse à choisir la médecine.",
-     "depois": "Championne du Brésil de wakeboard à 18 ans et de snowboard à 20 ans. Une blessure à l’entraînement, à 18 ans, la pousse à choisir la médecine."
+     "antes": "Championne du Brésil de wakeboard et de snowboard.",
+     "depois": "Championne du Brésil de wakeboard à 18 ans et de snowboard à 20 ans."
     },
     {
      "antes": "Elle a été la première Brésilienne au sommet du K2 et la deuxième personne du pays, après Waldemar Niclevicz, en 2000.",
@@ -379,7 +403,9 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "liz-parkinson",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "c856740706c87f0de1b44be170a85e4ee64acbffd3727b75835700496dc75d22"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -393,7 +419,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "liz-parkinson",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "dd18181f77b1676db3b544ca3c508c5c0e51772543e37e40ab391d19739e140a"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -415,7 +443,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "liz-parkinson",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "6b7f8bfd4005482e454deb366c4dcc790ff9e406406c8f38aba8e72639105255"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -429,7 +459,9 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "madhusudan-deepak-patidar",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "a0e70f62e963c6c51400d57eb5142b90950656121bab3577b3ab2177772cd176"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -459,7 +491,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "madhusudan-deepak-patidar",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "93de24fe224562dbdb8a05890abff8d32324683f52584922f7450a863b0e94d2"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -489,7 +523,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "madhusudan-deepak-patidar",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "a8ba3c42626cdc3d3c8e45ddec286cd6e41287d2509e6951f2cbfca844c04974"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -519,7 +555,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "madhusudan-deepak-patidar",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "d6d626be07adb33c3150375a8009a407e5f9edd5f01709e832cdf1979d8cbb85"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -549,7 +587,9 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "marcio-lisa",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "02549903f04d99abe2e30059dbf9fb9da495002ecd10cc3b731d0141c5e678a7"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -567,7 +607,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "marcio-lisa",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "f1cd9b44fd58ff3a585da0e410d828eade4bbfd8010775d2020036ccaa5eca98"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -589,7 +631,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "marcio-lisa",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "259e066a87ed90fc6608d3fa2d3b5d894626e41c8a5498a2f737f88ab55f9f18"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -607,7 +651,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "marcio-lisa",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "42f94782a6a8f407eed46e0acc82fbdd61b88f98677c3eaf6cd843d693a97698"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -634,10 +680,13 @@
    "slug": "roy-rudnick-e-michelle-weiss",
    "lingua": "pt",
    "antes_sha256": {
-    "descricao-seo": "6b7d846128936218766ca251f94e83380c7d11330212bd837f6ce788f785e87c"
+    "descricao-seo": "6b7d846128936218766ca251f94e83380c7d11330212bd837f6ce788f785e87c",
+    "resumo": "650a8cd94644865b09420479bc5d7e60b4a4919159992ec4172e545ae41b448f",
+    "corpo": "caa1ffcf210bbaa54e75cbef528086fb7c671eac9ccb2a7eee5f3021cdaf10ef"
    },
    "fieldData": {
-    "descricao-seo": "Exploradores WAS, Roy Rudnick e Michelle Weiss deram duas voltas ao mundo num Land Rover: 103 países, 302 mil km e o projeto Latitude 70, da Sibéria à Noruega."
+    "descricao-seo": "Exploradores WAS, Roy Rudnick e Michelle Weiss deram duas voltas ao mundo num Land Rover: 103 países, 302 mil km e o projeto Latitude 70, da Sibéria à Noruega.",
+    "resumo": "O casal catarinense que deu duas voltas ao mundo de carro: 103 países, 302 mil km e três pontos acima de 70° norte."
    },
    "trocas": [
     {
@@ -664,10 +713,13 @@
    "slug": "roy-rudnick-e-michelle-weiss",
    "lingua": "en",
    "antes_sha256": {
-    "descricao-seo": "0ff74850424de8813f55b791c04dfb60e7589df7506c020bd4499e36ea5100da"
+    "descricao-seo": "0ff74850424de8813f55b791c04dfb60e7589df7506c020bd4499e36ea5100da",
+    "resumo": "b60ee29a5c397af66f025ed2fe6de68aabb2866c84247c9699ec2dd7a4045110",
+    "corpo": "13cf2ad55c6054a0c0e4c4e3efc2839c6b17f93aba59206c4c1a9ee704643569"
    },
    "fieldData": {
-    "descricao-seo": "Roy Rudnick and Michelle Weiss drove around the world twice in a Land Rover: 103 countries, 302,000 km and the Latitude 70 project, from Siberia to Norway."
+    "descricao-seo": "Roy Rudnick and Michelle Weiss drove around the world twice in a Land Rover: 103 countries, 302,000 km and the Latitude 70 project, from Siberia to Norway.",
+    "resumo": "The Brazilian couple who drove around the world twice: 103 countries, 302,000 km and three points above 70° north."
    },
    "trocas": [
     {
@@ -694,10 +746,13 @@
    "slug": "roy-rudnick-e-michelle-weiss",
    "lingua": "es",
    "antes_sha256": {
-    "descricao-seo": "afd18dba1f27da464986f8275fff076f8117e6ddcb91dd8d3d353e7e943fe3ae"
+    "descricao-seo": "afd18dba1f27da464986f8275fff076f8117e6ddcb91dd8d3d353e7e943fe3ae",
+    "resumo": "781dcb2599f4cc6bfffdda962085f88ef90607aad5a4ad79dea28bb56ffedee1",
+    "corpo": "049c0253ecc217bdc315d0c838025d901df488a8c56562a2b1d03fdb47886968"
    },
    "fieldData": {
-    "descricao-seo": "Roy Rudnick y Michelle Weiss dieron dos vueltas al mundo en un Land Rover: 103 países, 302.000 km y el proyecto Latitud 70, de Siberia a Noruega."
+    "descricao-seo": "Roy Rudnick y Michelle Weiss dieron dos vueltas al mundo en un Land Rover: 103 países, 302.000 km y el proyecto Latitud 70, de Siberia a Noruega.",
+    "resumo": "La pareja brasileña que dio dos vueltas al mundo en coche: 103 países, 302.000 km y tres puntos por encima de los 70° norte."
    },
    "trocas": [
     {
@@ -724,10 +779,13 @@
    "slug": "roy-rudnick-e-michelle-weiss",
    "lingua": "fr",
    "antes_sha256": {
-    "descricao-seo": "6abd463f69ee76d658f07b51c1e91dc7564070808b5a3dc2044d35ffc86abf0c"
+    "descricao-seo": "6abd463f69ee76d658f07b51c1e91dc7564070808b5a3dc2044d35ffc86abf0c",
+    "resumo": "3d2a73fde0952b28e09fb5a57231a7448327e2a2efecd5e985bf51c73a3c382b",
+    "corpo": "65badc5a7ac65fdfd2f336426d6aba76ddca3bd09eac74d6fb0174130e5fb745"
    },
    "fieldData": {
-    "descricao-seo": "Roy Rudnick et Michelle Weiss ont fait deux fois le tour du monde en Land Rover : 103 pays, 302 000 km et le projet Latitude 70, de la Sibérie à la Norvège."
+    "descricao-seo": "Roy Rudnick et Michelle Weiss ont fait deux fois le tour du monde en Land Rover : 103 pays, 302 000 km et le projet Latitude 70, de la Sibérie à la Norvège.",
+    "resumo": "Le couple de Santa Catarina qui a fait deux fois le tour du monde en voiture : 103 pays, 302 000 km et trois points au-dessus de 70° nord."
    },
    "trocas": [
     {
