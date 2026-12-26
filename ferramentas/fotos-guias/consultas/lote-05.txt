@@ -1,0 +1,124 @@
+# Lote 5 (26/12/2026): 40 guias que mostram 1 foto só. Formato: slug na linha, "C:" categorias do Commons, "B:" buscas por texto (separadas por |).
+# Copiar para ferramentas/fotos-guias/consultas/lote-05.txt SÓ junto com a saída de tmp/lote-04 (ver ../LOTE-05.md). Mudar as linhas de um guia refaz só esse guia.
+# Fotos SEM selo do Commons só vêm das 2 primeiras C: e das 3 primeiras B:. Por isso elas pedem assuntos diferentes; as outras só trazem foto com selo.
+# B: curtas, de 1 a 3 palavras: nos lotes 1 a 3, as mais longas voltaram vazias muito mais vezes.
+marajo-island
+C: Salvaterra (Pará) | Ilha de Marajó | Marajó Várzea Ecoregion | Marajoara art
+B: búfalo Marajó | Soure Marajó | Eudocimus ruber Pará | Marajó | Salvaterra Pará | cerâmica marajoara
+cabo-polonio
+C: Cabo Polonio | Faro de Cabo Polonio | Arctocephalus australis
+B: Cabo Polonio dunas | Cabo Polonio lobos | Barra de Valizas | Cabo Polonio | Otaria flavescens Uruguay | Rocha Uruguay playa
+zona-colonial-santo-domingo
+C: Calle Las Damas | Ciudad Colonial | Fortaleza Ozama | Alcázar de Colón
+B: Catedral Primada América | Fortaleza Ozama | Ruinas San Francisco Santo Domingo | Santo Domingo colonial | Pico Duarte | Zona Colonial Santo Domingo
+pitons-saint-lucia
+C: Pitons (Saint Lucia) | Sulphur Springs, Saint Lucia | Qualibou | Soufrière, Saint Lucia
+B: Soufriere Saint Lucia | Amazona versicolor | Anse Chastanet | Petit Piton | Gros Piton | Saint Lucia rainforest
+el-yunque
+C: El Yunque National Forest | El Yunque (Puerto Rico) | Yokahú Tower | La Mina Falls
+B: Eleutherodactylus coqui | Amazona vittata | Mount Britton Tower | El Yunque | Luquillo Puerto Rico | Todus mexicanus
+the-baths
+C: The Baths (Virgin Gorda) | Views of Virgin Gorda | Beaches of Virgin Gorda | Virgin Gorda
+B: Devil's Bay Virgin Gorda | Virgin Gorda granite | Spring Bay Virgin Gorda | The Baths Virgin Gorda | Virgin Gorda | British Virgin Islands beach
+stingray-city
+C: Stingray City | Grand Cayman Island | Seven Mile Beach, Grand Cayman | Hypanus americanus
+B: Stingray City Cayman | Cyclura lewisi | Starfish Point Cayman | Hypanus americanus | Grand Cayman | Seven Mile Beach Cayman
+vallee-de-mai-nature-reserve
+C: Vallée de Mai | Flora of Vallée de Mai | Coracopsis barklyi | Lodoicea maldivica
+B: Vallée de Mai Praslin | Coracopsis Praslin | Ailuronyx | Lodoicea maldivica | Praslin | Phoenicophorium borsigianum
+le-morne-brabant
+C: Le Morne Brabant | Le Morne | Aerial photographs of Mauritius | World Heritage Sites in Mauritius
+B: Le Morne kitesurfing | Le Morne sunset | Chamarel Mauritius | Le Morne Brabant | Phaethon lepturus Mauritius | Mauritius lagoon
+tsingy-de-bemaraha-national-park
+C: Tsingy de Bemaraha Strict Nature Reserve | Animals of Tsingy de Bemaraha Strict Nature Reserve | Tsingy Suspension Bridge | Manambolo
+B: Manambolo Madagascar | Tsingy bridge | Propithecus deckenii | Tsingy de Bemaraha | Bekopaka | Adansonia Morondava
+lake-malawi-national-park
+C: Cape Maclear | Lake Malawi cichlids | Lake Malawi National Park | Lake Malawi
+B: Cape Maclear | Lake Malawi fishing boats | Haliaeetus vocifer Malawi | Lake Malawi | Maylandia zebra | Lake Malawi sunset
+bazaruto-archipelago-national-park
+C: Bazaruto Archipelago | Benguerra | Ilha de Bazaruto | Santa Carolina, Bazaruto Archipelago
+B: Vilanculos dhow | Bazaruto dunes | Benguerra Island | Bazaruto | Vilankulo | Dugong dugon
+cherrapunji
+C: Nohkalikai Falls | Umshiang Double-Decker Root Bridge | Nohsngithiang Falls | Living root bridges in Meghalaya
+B: Mawsmai Cave | Cherrapunji clouds | Rainbow Falls Meghalaya | Cherrapunji | Nongriat | Khasi Hills
+seoraksan-national-park
+C: Seoraksan | Sinheungsa | Landscapes of Seoraksan | Gongnyong Ridge
+B: Seoraksan autumn | Biseondae | Biryong Falls Seoraksan | Seoraksan | Ulsanbawi | Naksansa
+cradle-mountain-tasmania
+C: Cradle Mountain-Lake St. Clair National Park | Cradle Mountain | Snow on Cradle Mountain | Dove Lake
+B: Vombatus ursinus Cradle Mountain | Nothofagus gunnii | Wineglass Bay | Cradle Mountain | Bay of Fires Tasmania | Overland Track Tasmania
+rock-islands-palau
+C: Rock Islands | Jellyfish Lake | Mastigias cf. papua etpisoni | Eil Malk
+B: Palau reef | Manta Palau | Palau aerial islands | Rock Islands Palau | Jellyfish Lake | Koror Palau
+bikini-atoll
+C: Bikini Atoll | USS Saratoga (CV-3) | Operation Crossroads
+B: shipwrecked aircraft carrier Saratoga | Bikini Atoll | Majuro | Marshall Islands | Carcharhinus amblyrhynchos | Laura Majuro
+aitutaki-lagoon
+C: Aitutaki | Beaches of Aitutaki | Beaches of Tapuaetai | Tapuaetai
+B: Aitutaki lagoon | One Foot Island | Phaethon rubricauda Cook Islands | Aitutaki | Akaiami | Cook Islands lagoon
+vavau-tonga
+C: Vavaʻu Islands | Neiafu | Vava'u | Aerial photographs of Vavaʻu Islands
+B: Vava'u Tonga | Megaptera novaeangliae Tonga | Swallows Cave Tonga | Neiafu | Vavaʻu | Tonga beach
+to-sua-ocean-trench
+C: Bodies of water in Samoa | Beaches of Samoa | Coasts of Samoa | Nature of Samoa
+B: To Sua Ocean Trench | Alofaaga Blowholes | Upolu waterfall | Lalomanu Beach | Saleaula lava | Upolu Samoa
+nan-madol
+C: Nan Madol | Pohnpei Island | Views from Sokehs | Sokehs
+B: Nan Madol Pohnpei | Sokehs Rock | Kepirohi Waterfall | Pohnpei | Kolonia Pohnpei | Madolenihmw
+rock-of-gibraltar
+C: Macaca sylvanus in Gibraltar | St. Michael's Cave | Moorish Castle, Gibraltar | Upper Rock Nature Reserve
+B: Europa Point Lighthouse | Gibraltar Mediterranean Steps | Alectoris barbara Gibraltar | Rock of Gibraltar | Barbary macaque Gibraltar | Gibraltar Strait Africa
+durmitor-national-park
+C: Durmitor National Park | Đurđevića Tara Bridge | Tara River Canyon | Crno jezero
+B: Bobotov Kuk | Žabljak winter | Sedlo Durmitor | Durmitor | Tara canyon | Crno jezero Durmitor
+rila-national-park
+C: Malyovitsa | Musala | Seven Rila Lakes | Rila National Park
+B: Rila Lakes winter | Skakavitsa waterfall | Rila Monastery | Rila | Seven Rila Lakes | Musala
+jotunheimen-national-park
+C: Hurrungane | Galdhøpiggen | Jotunheimen | Gjende
+B: Rangifer tarandus Jotunheimen | Gjendesheim | Knutshøe | Jotunheimen | Besseggen | Sognefjellet
+bialowieza-national-park
+C: Białowieski National Park | Tsar Palace ensemble in Białowieża | Białowieża Forest | European bison Show Reserve in Białowieski National Park
+B: Białowieża żubr | Białowieski Park Narodowy | Dendrocopos leucotos Białowieża | Białowieża | Puszcza Białowieska | Bison bonasus Poland
+skellig-michael
+C: Skellig Michael Monastery | Skellig Michael | Skellig Islands | Skellig Michael Lighthouse
+B: Little Skellig | Fratercula arctica Skellig | Skelligs Portmagee | Skellig Michael | Morus bassanus Skellig | Valentia Island
+ben-nevis
+C: Ben Nevis (summit) | Glen Nevis | Ben Nevis North Face (Winter) | Càrn Mòr Dearg
+B: Ben Nevis Loch Linnhe | Steall Falls | Ben Nevis Corpach | Ben Nevis | Glen Nevis | Glenfinnan Viaduct
+lanse-aux-meadows
+C: Reconstructed Viking building of L'Anse aux Meadows | L'Anse aux Meadows | Norstead
+B: L'Anse aux Meadows | St. Anthony Newfoundland | Newfoundland iceberg | Gros Morne National Park | Alces alces Newfoundland | Great Northern Peninsula
+klondike-chilkoot-trail
+C: Chilkoot Trail | Dawson City | White Pass and Yukon Route | Dredge No. 4
+B: Bennett Lake Yukon | Skagway Broadway | Dredge Dawson City | Chilkoot Trail | Dawson City Yukon | White Pass Yukon Route
+ordesa-y-monte-perdido-national-park
+C: Cañón de Añisclo | Gradas de Soaso | Valle de Pineta | Valle de Ordesa
+B: Cola de Caballo Ordesa | Gypaetus barbatus Pirineos | Torla Ordesa | Ordesa | Monte Perdido | Añisclo
+swiss-national-park
+C: Swiss National Park | Val Trupchun | Val Mingèr | Ofenpass
+B: Lais da Macun | Cervus elaphus Nationalpark Schweiz | Zernez | Schweizerischer Nationalpark | Marmota marmota Graubünden | Val Trupchun
+abisko-national-park
+C: Abiskojåkka | Abisko National Park | Lapporten | Njullá
+B: Abisko aurora | Kungsleden Abisko | Torneträsk winter | Abisko | Lapporten | Torneträsk
+grytviken
+C: Grytviken whaling station | Animals of Grytviken | Grytviken kirke | Grytviken
+B: Grytviken church | Shackleton grave Grytviken | Aptenodytes patagonicus South Georgia | Grytviken | South Georgia Island | Mirounga leonina South Georgia
+volunteer-point
+C: Beaches of the Falkland Islands | Pygoscelis papua of the Falkland Islands | Birds of the Falkland Islands
+B: Volunteer Point Falkland | Aptenodytes patagonicus Falkland | Spheniscus magellanicus Falkland | Volunteer Point | king penguin Falkland Islands | Tachyeres brachypterus
+scott-shackleton-huts-ross-island
+C: Scott's Hut | Shackleton's Hut, Cape Royds | Discovery Hut | Ross Island
+B: Mount Erebus | Cape Royds Adélie penguin | Cape Evans Antarctica | Ross Island Antarctica | Pygoscelis adeliae Ross Island | McMurdo Sound
+pico-de-orizaba
+C: Citlaltépetl | Aerial photographs of Citlaltépetl | Glaciers of Citlaltépetl | Sierra Negra (Puebla)
+B: Pico de Orizaba | Gran Telescopio Milimétrico | Ciudad Serdán | Citlaltépetl | La Malinche volcán | Orizaba Veracruz
+iztaccihuatl-popocatepetl
+C: Iztaccíhuatl-Popocatépetl National Park | Iztaccíhuatl | Popocatépetl | Views of Iztaccíhuatl
+B: Popocatépetl fumarola | Paso de Cortés | Amecameca volcanes | Popocatépetl | Iztaccíhuatl | Cholula Popocatépetl
+sotano-de-las-golondrinas
+C: Sótano de las Golondrinas | Cascada de Tamul | La Huasteca | Las Pozas de Xilitla
+B: Aquismón | Huasteca Potosina | Psittacara holochlorus | Sótano Golondrinas | Cascada de Tamul | Xilitla
+laguna-san-ignacio
+C: Laguna San Ignacio | Misión San Ignacio Kadakaamán | Whale Sanctuary of El Vizcaino | Eschrichtius robustus
+B: Eschrichtius robustus Baja California | San Ignacio Baja California Sur | Vizcaíno desierto | Laguna San Ignacio | Sierra de San Francisco pinturas | Pandion haliaetus Baja California
