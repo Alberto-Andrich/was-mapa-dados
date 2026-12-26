@@ -2,7 +2,7 @@
 Sem argumento: "antes" = última cópia do corpo no repositório (Marco Brotto e Waldemar 22/12; Marcos, Maximo e Ruver 20/12; Max 25/12/2026, o texto gravado naquele dia) e índice da busca de 26/12 para "descricao-seo".
 Com argumento: o backup que o gravar.py em teste acabou de guardar. Aí confere tudo contra o CMS de agora e grava também a soma do corpo."""
 import gzip, hashlib, json, os, re, sys
-from trocas import T, SEO, RESUMO
+from trocas import T, SEO, RESUMO, TITULO
 R = '/home/claude/was-mapa-dados/'; A = os.path.dirname(os.path.abspath(__file__)) + '/'; COL = '64deae254b5dc28b3180428d'
 FILA = R + 'ferramentas/cms/fila/aventureiros-e-2026-12-26.json'
 LOC = {'pt': '64deae2f4b5dc28b318084c2', 'en': '6b084c5316d65d07bf2c66dc', 'es': '6b084c5316d65d07bf2c66dd', 'fr': '6b0db0cbbd280a2da6c9d11f'}
@@ -10,10 +10,10 @@ IDS = {'marco-brotto': '64deae264b5dc28b318046f0', 'marcos-palhares': '64deae264
  'ruver-bandeira': '64ef9bba94d80826aa2ed7bc', 'waldemar-niclevicz': '64deae264b5dc28b3180474b'}
 h = lambda v: hashlib.sha256(json.dumps(v, ensure_ascii=False, sort_keys=True).encode()).hexdigest()
 N = '\u00a0'; SLUG = {v: k for k, v in IDS.items()}; LING = {v: k for k, v in LOC.items()}
-corpo, desc, resu, cru = {}, {}, {}, len(sys.argv) > 1
+corpo, desc, resu, titu, cru = {}, {}, {}, {}, len(sys.argv) > 1
 if cru:
     for x in json.load(gzip.open(sys.argv[1], 'rt')):
-        k = SLUG[x['id']], LING[x['cmsLocaleId']]; corpo[k] = x['fieldData']['corpo']; desc[k] = x['fieldData'].get('descricao-seo'); resu[k] = x['fieldData'].get('resumo')
+        k = SLUG[x['id']], LING[x['cmsLocaleId']]; corpo[k] = x['fieldData']['corpo']; desc[k] = x['fieldData'].get('descricao-seo'); resu[k] = x['fieldData'].get('resumo'); titu[k] = x['fieldData'].get('titulo-seo')
 else:
     for p in ('trafego-corpos-2026-12-20', 'trafego-corpos-otimiza-2026-12-22-0144'):
         for x in json.load(gzip.open(f'{R}backup-webflow/{p}/{COL}.json.gz', 'rt')):
@@ -33,7 +33,7 @@ def troca(l, a, d):  # guarda os espaços fixos do original quando só muda uma 
     p, q = re.split('[ \u00a0\u202f]', a), d.split(' ')
     if len(p) == len(q) and sum(x != y for x, y in zip(p, q)) <= 2: return ''.join(x + y for x, y in zip(q, re.findall('[ \u00a0\u202f]', a) + ['']))
     return tipo(l, d)
-itens = []; md = ['# Lote 14, aventureiros E: antes e depois (26/12/2026)', 'Gerado por `monta.py`. **Nada foi gravado.** **Falta a segunda leitura.** Pendências em `PERGUNTAS.md`.', 'Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que não aparece aqui foi lido nas 4 línguas e ficou igual.', '']
+itens = []; md = ['# Lote 14, aventureiros E: antes e depois (26/12/2026)', 'Gerado por `monta.py`. **Nada foi gravado.** **Segunda leitura feita: `SEGUNDA-LEITURA.md`.** Pendências em `PERGUNTAS.md`.', 'Trocas no campo `corpo`; onde está escrito, também em `resumo` e `titulo-seo`. O que não aparece aqui foi lido nas 4 línguas e ficou igual.', '']
 for s in IDS:
     md += [f'## {s}', '']
     its = {l: {'id': IDS[s], 'cmsLocaleId': LOC[l], 'slug': s, 'lingua': l, 'antes_sha256': {}, 'fieldData': {}, 'trocas': []} for l in LOC if (s, l) in corpo}; novo = {l: corpo[s, l] for l in its}  # o backup do teste só traz o que está na fila
@@ -57,9 +57,12 @@ for s in IDS:
         if a:
             x = acha(a, x, (s, l, 'resumo')); d = a.replace(x, troca(l, x, y))
             its[l]['fieldData']['resumo'] = d; its[l]['antes_sha256']['resumo'] = h(a); md += [f'- **{l}, `resumo`** ({len(d)} letras). Antes: {a} Depois: {d}']
+        if cru and l in TITULO.get(s, {}):
+            a = titu[s, l]; x, y = TITULO[s][l]; x = acha(a, x, (s, l, 'titulo')); d = a.replace(x, troca(l, x, y))
+            its[l]['fieldData']['titulo-seo'] = d; its[l]['antes_sha256']['titulo-seo'] = h(a); md += [f'- **{l}, `titulo-seo`** ({len(d)} letras). Antes: {a} Depois: {d}']
         if cru: its[l]['antes_sha256']['corpo'] = h(corpo[s, l])
         if its[l]['trocas'] or its[l]['fieldData']: itens.append(its[l])  # língua sem mudança fica fora da fila
     if cru: [print('  resumo no CMS', s, l, '|', resu[s, l]) for l in its]
     md.append(''); print(s, {l: len(its[l]['trocas']) for l in its})
-json.dump({'colecao': COL, 'aviso': 'Lote 14, aventureiros E. Falta a segunda leitura. gravar.py em teste; python3 -B monta.py <backup do teste>; confere_trava.py; gravar só com PODE GRAVAR.', 'itens': itens}, open(FILA, 'w'), ensure_ascii=False, indent=1)
+json.dump({'colecao': COL, 'aviso': 'Lote 14, aventureiros E. Segunda leitura feita. gravar.py em teste; python3 -B monta.py <backup do teste>; confere_trava.py; gravar só com PODE GRAVAR.', 'itens': itens}, open(FILA, 'w'), ensure_ascii=False, indent=1)
 open(A + 'MUDANCAS.md', 'w').write('\n'.join(md) + '\n'); print('itens', len(itens), 'trocas', sum(len(i['trocas']) for i in itens), 'cópia do CMS' if cru else 'cópia do repositório')
