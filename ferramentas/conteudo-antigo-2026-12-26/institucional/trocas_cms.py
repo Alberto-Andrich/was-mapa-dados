@@ -67,11 +67,15 @@ TROCAS = {
    ('hinos nacionais de Nepal e Singapura antes iniciar', 'hinos nacionais do Nepal e de Singapura antes de iniciar')]},
  (UYU, 'pt'): {'subtitulo': [('pelo Majestoso Salar', 'pelo majestoso Salar')],
   PH: [('tal adversidade.", enquanto', 'tal adversidade", enquanto')]},
- (BAL, 'pt'): {PH: [
+ (BAL, 'pt'): {
+  'name': [('baleias jubarte', 'baleias-jubarte')],
+  'nome-curto-bem-curto': [('Baleias Jubarte', 'Baleias-Jubarte')],
+  PH: [
+  ('baleias jubarte', 'baleias-jubarte', 3), ('baleia jubarte', 'baleia-jubarte'),
   ('trabalhar com baleias, e hoje realiza', 'trabalhar com baleias e hoje realiza'),
   ('do ciclone bomba que dificultou nossos trabalhos em Ilhabela e o fechamento', 'do ciclone bomba, que dificultou nossos trabalhos em Ilhabela, e o fechamento'),
   ('golfinhos pintados do Atlântico', 'golfinhos-pintados-do-atlântico')]},
- (MIK, 'es'): {PH: [('Guió muchas expediciones', 'Guio muchas expediciones')]},
+ (MIK, 'es'): {PH: [('Guió muchas expediciones', 'Guio muchas expediciones'), ('Conozca su', 'Conoce su'), ('Haga clic aquí', 'Haz clic aquí')]},
  (PRE, 'en'): {PH: [('The unanimous consensus, stressed', 'The consensus, stressed')]},
  (PRE, 'es'): {PH: [('El consenso unánime, subrayado', 'El consenso, subrayado')]},
  (BAL, 'es'): {PH: [('se estrene antes de 2025', 'se estrene a más tardar en 2025')]},
@@ -80,7 +84,7 @@ TROCAS = {
  ('tatiana-zanardi', 'pt'): {'sobre-o-autor': [('documentar as ilhas a vida marinha', 'documentar as ilhas e a vida marinha'), ('num catamaran', 'num catamarã')]},
  ('valter-patrial', 'pt'): {'sobre-o-autor': [('Valter Patrial, é fotógrafo', 'Valter Patrial é fotógrafo'), ('onça pintada', 'onça-pintada')]},
  ('varios-fotografos', 'en'): {'name': [('Vários fotógrafos', 'Various photographers')]},
- ('varios-fotografos', 'es'): {'name': [('Vários fotógrafos', 'Varios fotógrafos')]},
+ ('varios-fotografos', 'es'): {'name': [('Vários fotógrafos', 'Varios fotógrafos')], 'sobre-o-autor': [('Por favor, verifique los', 'Por favor, verifica los')]},
 }
 
 # PROPOSTA PARA O DONO: Sete Cumes sem o pedido de contribuição. Nunca entra na fila principal, nem a trava.
