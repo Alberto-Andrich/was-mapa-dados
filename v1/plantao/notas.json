@@ -47,7 +47,8 @@
    "img": "h-lock-1961",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Labuche_Kang_and_Shishapangma_from_Cho_Oyu.jpg/1920px-Labuche_Kang_and_Shishapangma_from_Cho_Oyu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Dirk Groeger (Archived), Wikimedia Commons, CC BY 2.0"
+   "img_credito": "Dirk Groeger (Archived), Wikimedia Commons, CC BY 2.0",
+   "foco": 50
   },
   {
    "id": "892ee1f748",
@@ -94,7 +95,8 @@
    "img": "892ee1f748",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Artemis_I_First_Rollout_%28NHQ202203170023%29_crop.jpg/1920px-Artemis_I_First_Rollout_%28NHQ202203170023%29_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "NASA, Wikimedia Commons, Public domain"
+   "img_credito": "NASA, Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "861bf1f32e",
@@ -141,7 +143,8 @@
    "img": "861bf1f32e",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/IceBridge_Flight_Over_Baffin_Island.jpg/1920px-IceBridge_Flight_Over_Baffin_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "NASA/Michael Studinger, Wikimedia Commons, Public domain"
+   "img_credito": "NASA/Michael Studinger, Wikimedia Commons, Public domain",
+   "foco": 50
   },
   {
    "id": "fb2e054d8f",
@@ -188,7 +191,8 @@
    "img": "fb2e054d8f",
    "img_src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Pan_troglodytes_verus_111187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
    "img_ilustr": true,
-   "img_credito": "Scott Loarie, Wikimedia Commons, CC0"
+   "img_credito": "Scott Loarie, Wikimedia Commons, CC0",
+   "foco": 50
   },
   {
    "id": "6fe5f4d82b",
@@ -235,7 +239,8 @@
    "img": "6fe5f4d82b",
    "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Udzungwa_Mountains-2.jpg/1920px-Udzungwa_Mountains-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Marc Veraart, Wikimedia Commons, CC BY 2.0"
+   "img_credito": "Marc Veraart, Wikimedia Commons, CC BY 2.0",
+   "foco": 50
   },
   {
    "id": "ha-2026-12-26-2004",
