@@ -132,6 +132,38 @@
   {
    "pagina": "quem-somos",
    "page_id": "64deae254b5dc28b318042c3",
+   "nodeId": "3d6bfe02-9b9a-a2b9-cac2-b052ccbe122e",
+   "texto_antigo": "zimbabwe",
+   "texto_novo": "zimbábue",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "zimbabwe",
+     "zimbábue"
+    ]
+   ],
+   "html_antigo": "<div class=\"pg-equipe-nomefuncao-nome\">zimbabwe</div>",
+   "html_novo": "<div class=\"pg-equipe-nomefuncao-nome\">zimbábue</div>"
+  },
+  {
+   "pagina": "quem-somos",
+   "page_id": "64deae254b5dc28b318042c3",
+   "nodeId": "c605fbac-6657-96cc-89bf-ce746fa48dec",
+   "texto_antigo": "Amanha Andrich, Ingrid Decker, Javier Barreda",
+   "texto_novo": "Amanda Andrich, Ingrid Decker, Javier Barreda",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "Amanha Andrich",
+     "Amanda Andrich"
+    ]
+   ],
+   "html_antigo": "<div class=\"pg-equipe-nomefuncao-funcao\">Amanha Andrich, Ingrid Decker, Javier Barreda</div>",
+   "html_novo": "<div class=\"pg-equipe-nomefuncao-funcao\">Amanda Andrich, Ingrid Decker, Javier Barreda</div>"
+  },
+  {
+   "pagina": "quem-somos",
+   "page_id": "64deae254b5dc28b318042c3",
    "nodeId": "f813cb34-0f0c-f018-0c0d-4679920ad1e6",
    "texto_antigo": "suiça",
    "texto_novo": "Suíça",
@@ -239,6 +271,22 @@
   {
    "pagina": "onde-estamos",
    "page_id": "64deae254b5dc28b318042a3",
+   "nodeId": "b96ead7a-2961-10fb-be97-7a7b8f36f674",
+   "texto_antigo": "África do Sul, Marrocos, Zimbabwe, Tanzânia",
+   "texto_novo": "África do Sul, Marrocos, Zimbábue, Tanzânia",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "Zimbabwe",
+     "Zimbábue"
+    ]
+   ],
+   "html_antigo": "<div class=\"sobre-pais-text\">África do Sul, Marrocos, Zimbabwe, Tanzânia</div>",
+   "html_novo": "<div class=\"sobre-pais-text\">África do Sul, Marrocos, Zimbábue, Tanzânia</div>"
+  },
+  {
+   "pagina": "onde-estamos",
+   "page_id": "64deae254b5dc28b318042a3",
    "nodeId": "52a1b812-a7d4-19c7-da38-84a8b11beb77",
    "texto_antigo": "Bangladeche",
    "texto_novo": "Bangladesh",
@@ -251,6 +299,22 @@
    ],
    "html_antigo": "<div class=\"sobre-embaixadores-pais\">Bangladeche</div>",
    "html_novo": "<div class=\"sobre-embaixadores-pais\">Bangladesh</div>"
+  },
+  {
+   "pagina": "onde-estamos",
+   "page_id": "64deae254b5dc28b318042a3",
+   "nodeId": "91b102c1-d6b8-302b-3268-895de668275f",
+   "texto_antigo": "Amanha Andrich, Goyo Lopez Solares, Ingrid Decker",
+   "texto_novo": "Amanda Andrich, Goyo Lopez Solares, Ingrid Decker",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "Amanha Andrich",
+     "Amanda Andrich"
+    ]
+   ],
+   "html_antigo": "<div class=\"sobre-embaixadores-nomes\">Amanha Andrich, Goyo Lopez Solares, Ingrid Decker</div>",
+   "html_novo": "<div class=\"sobre-embaixadores-nomes\">Amanda Andrich, Goyo Lopez Solares, Ingrid Decker</div>"
   },
   {
    "pagina": "onde-estamos",
@@ -283,6 +347,22 @@
    ],
    "html_antigo": "<div class=\"sobre-embaixadores-pais\">suiça</div>",
    "html_novo": "<div class=\"sobre-embaixadores-pais\">Suíça</div>"
+  },
+  {
+   "pagina": "onde-estamos",
+   "page_id": "64deae254b5dc28b318042a3",
+   "nodeId": "2635be69-337e-d807-b2db-bcb6a64b0803",
+   "texto_antigo": "zimbabwe",
+   "texto_novo": "zimbábue",
+   "formatacao_interna": [],
+   "trocas": [
+    [
+     "zimbabwe",
+     "zimbábue"
+    ]
+   ],
+   "html_antigo": "<div class=\"sobre-embaixadores-pais\">zimbabwe</div>",
+   "html_novo": "<div class=\"sobre-embaixadores-pais\">zimbábue</div>"
   },
   {
    "pagina": "onde-estamos",

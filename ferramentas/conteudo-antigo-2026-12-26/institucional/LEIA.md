@@ -1,5 +1,5 @@
 # Lotes 1 a 4: autores, países, institucionais e Histórico A (26/12/2026)
-Estado: tudo lido nas 4 línguas e **filas finais prontas**. Nada gravado. Falta a segunda leitura.
+Estado: tudo lido nas 4 línguas e **filas finais prontas**. Nada gravado. Segunda leitura feita: ver `SEGUNDA-LEITURA.md`.
 
 | Arquivo | Para quê |
 |---|---|
@@ -7,6 +7,7 @@ Estado: tudo lido nas 4 línguas e **filas finais prontas**. Nada gravado. Falta
 | `../../cms/fila/autores-a-revisao-2026-12-26.json` | fila final, 5 autores, 6 itens-língua |
 | `PROPOSTA-sete-cumes.json` | 4 itens-língua; **só depois do sim do Alberto** |
 | `paginas/pt-*.json` | português das páginas fixas, para a ferramenta de elementos |
+| `paginas/APLICAR-PT.json` | o mesmo português, junto: nós que aceitam o texto inteiro e, à parte, os 8 com formatação (`monta_aplicar_pt.py`) |
 | `paginas/nos-*-<língua>.json` | en, es, fr: `localeId` e `nodes` para `update_static_content` |
 | `paginas/pt-blocos-antigos.json`, `paginas/formulario-newsletter.json` | dois casos a conferir antes (abaixo) |
 | `LER-historico.md`, `LER-autores.md` | textos como ficam, para a segunda leitura |

@@ -112,7 +112,7 @@
 
 **name**: Varios fotógrafos
 
-**sobre-o-autor**: (*) Este trabajo contó con la colaboración de varios profesionales, como un colectivo de autores y/o fotógrafos. Por favor, verifique los detalles de autoría cuando estén disponibles.
+**sobre-o-autor**: (*) Este trabajo contó con la colaboración de varios profesionales, como un colectivo de autores y/o fotógrafos. Por favor, verifica los detalles de autoría cuando estén disponibles.
 
 ## varios-fotografos · fr
 

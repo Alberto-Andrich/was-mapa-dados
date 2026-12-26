@@ -68,10 +68,12 @@
    "slug": "varios-fotografos",
    "lingua": "es",
    "antes_sha256": {
-    "name": "ffdc0196e2b5140e48e33dfc3b3296acb33e06085863aae700bcc4c64e009b10"
+    "name": "ffdc0196e2b5140e48e33dfc3b3296acb33e06085863aae700bcc4c64e009b10",
+    "sobre-o-autor": "d339e9b04b47f53f91fd23b06c4aa115ec4b60d22db05e4d4df0b7176226c270"
    },
    "fieldData": {
-    "name": "Varios fotógrafos"
+    "name": "Varios fotógrafos",
+    "sobre-o-autor": "(*) Este trabajo contó con la colaboración de varios profesionales, como un colectivo de autores y/o fotógrafos.\nPor favor, verifica los detalles de autoría cuando estén disponibles."
    }
   }
  ]

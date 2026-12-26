@@ -47,6 +47,12 @@ As 18 galerias já foram feitas em `../galerias/`. Ficaram os autores e a frase 
 |---|---|
 | Vários fotógrafos | Varios fotógrafos |
 
+**varios-fotografos**, es, `sobre-o-autor`
+
+| Antes | Depois |
+|---|---|
+| Por favor, verifique los | Por favor, verifica los |
+
 As traduções dos quatro autores já estavam certas no trecho corrigido (inglês, espanhol e francês lidos no índice da busca).
 
 ### Países: descrição para o Google, uma frase no modelo (43 páginas)
@@ -86,6 +92,7 @@ Página do modelo: `64deae254b5dc28b3180422e`. `NOME` é a etiqueta do campo Nam
 | estudantes de Kathmandu | estudantes de Katmandu |
 | durante uma das palestras enquanto | durante uma das palestras, enquanto |
 | auxiliar na identificação de áreas de melhoria, definir metas e indicadores de desempenho ambiental e social, e auxiliar na criação de programas | auxiliar na identificação de áreas de melhoria, na definição de metas e indicadores de desempenho ambiental e social e na criação de programas |
+| participar de ações de voluntariado, projetos de conservação, e contribuir | participar de ações de voluntariado e de projetos de conservação e contribuir |
 | WAS organiza eventos emocionantes | A WAS organiza eventos emocionantes |
 | incentivar o respeito e preservação da natureza | incentivar o respeito à natureza e a sua preservação |
 | serviços e produtos parceiros | serviços e produtos de parceiros (2 vezes) |
@@ -210,6 +217,8 @@ quem-somos
 | noMeados | nomeados (5 vezes) |
 | AMérica | América (2 vezes) |
 | SobrevivÊncia | Sobrevivência |
+| Amanha Andrich | Amanda Andrich |
+| zimbabwe | zimbábue |
 | Bangladeche | Bangladesh |
 | suiça | Suíça |
 | Alaska | Alasca |
@@ -225,6 +234,8 @@ onde-estamos
 | Alaska | Alasca (2 vezes) |
 | Chile , Colômbia | Chile, Colômbia |
 | Audrá ,Tiago | Audrá, Tiago |
+| Amanha Andrich | Amanda Andrich |
+| Zimbabwe, zimbabwe | Zimbábue, zimbábue |
 
 newsletter
 
@@ -310,6 +321,8 @@ es, `texto-principal` e `texto-html`
 | Antes | Depois |
 |---|---|
 | Guió muchas expediciones | Guio muchas expediciones |
+| Conozca su | Conoce su |
+| Haga clic aquí | Haz clic aquí |
 
 ### prevencao-de-acidentes-em-aventuras-especialistas-se-reunem-para-dialogo-importante-na-world-adventure-society
 
@@ -407,6 +420,8 @@ pt, `texto-principal` e `texto-html`
 | tal adversidade.", enquanto | tal adversidade", enquanto |
 
 ### was-inicia-filmagens-de-documentario-sobre-baleias-jubarte
+
+pt, `name`, `nome-curto-bem-curto`, `texto-principal` e `texto-html`: "baleias jubarte" vira "baleias-jubarte" (e "Baleias-Jubarte", "baleia-jubarte"), como no resto do site.
 
 pt, `texto-principal` e `texto-html`
 

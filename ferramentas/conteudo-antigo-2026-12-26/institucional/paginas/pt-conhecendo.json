@@ -273,6 +273,29 @@
    ]
   },
   {
+   "nodeId": "d03c8aa4-cf33-34d6-3673-eed94070ad5e",
+   "texto_antigo": "A WAS realiza eventos e programas de responsabilidade social que permitem que empresas apoiem causas ambientais e sociais relevantes. As empresas podem participar de ações de voluntariado, projetos de conservação, e contribuir financeiramente para iniciativas de impacto positivo.\n",
+   "texto_novo": "A WAS realiza eventos e programas de responsabilidade social que permitem que empresas apoiem causas ambientais e sociais relevantes. As empresas podem participar de ações de voluntariado e de projetos de conservação e contribuir financeiramente para iniciativas de impacto positivo.\n",
+   "formatacao_interna": [
+    "quebra de linha no fim"
+   ],
+   "trocas": [
+    [
+     "participar de ações de voluntariado, projetos de conservação, e contribuir",
+     "participar de ações de voluntariado e de projetos de conservação e contribuir"
+    ]
+   ],
+   "html_antigo": "<p class=\"about-paragtxt\">A WAS realiza eventos e programas de responsabilidade social que permitem que empresas apoiem causas ambientais e sociais relevantes. As empresas podem participar de ações de voluntariado, projetos de conservação, e contribuir financeiramente para iniciativas de impacto positivo.<br data-w-id=\"d03c8aa4-cf33-34d6-3673-eed94070ad60\"></p>",
+   "html_novo": "<p class=\"about-paragtxt\">A WAS realiza eventos e programas de responsabilidade social que permitem que empresas apoiem causas ambientais e sociais relevantes. As empresas podem participar de ações de voluntariado e de projetos de conservação e contribuir financeiramente para iniciativas de impacto positivo.<br data-w-id=\"d03c8aa4-cf33-34d6-3673-eed94070ad60\"></p>",
+   "por_partes": [
+    {
+     "textoId": "d03c8aa4-cf33-34d6-3673-eed94070ad5f",
+     "antigo": "A WAS realiza eventos e programas de responsabilidade social que permitem que empresas apoiem causas ambientais e sociais relevantes. As empresas podem participar de ações de voluntariado, projetos de conservação, e contribuir financeiramente para iniciativas de impacto positivo.",
+     "novo": "A WAS realiza eventos e programas de responsabilidade social que permitem que empresas apoiem causas ambientais e sociais relevantes. As empresas podem participar de ações de voluntariado e de projetos de conservação e contribuir financeiramente para iniciativas de impacto positivo."
+    }
+   ]
+  },
+  {
    "nodeId": "bb1df45a-102c-ecd7-640e-072b2fb6bf3e",
    "texto_antigo": "WAS organiza eventos emocionantes, encontros e expedições que proporcionam a oportunidade de explorar novos lugares e conhecer aventureiros de todas as partes do mundo. Desafie-se em trilhas épicas, viagens inesquecíveis e atividades emocionantes.",
    "texto_novo": "A WAS organiza eventos emocionantes, encontros e expedições que proporcionam a oportunidade de explorar novos lugares e conhecer aventureiros de todas as partes do mundo. Desafie-se em trilhas épicas, viagens inesquecíveis e atividades emocionantes.",
