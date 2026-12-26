@@ -180,7 +180,11 @@
      ],
      "alt": "Chimpanzé dans la forêt tropicale d’Afrique de l’Ouest"
     }
-   }
+   },
+   "img": "fb2e054d8f",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Pan_troglodytes_verus_111187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_ilustr": true,
+   "img_credito": "Scott Loarie, Wikimedia Commons, CC0"
   },
   {
    "id": "6fe5f4d82b",
@@ -223,7 +227,11 @@
      ],
      "alt": "Forêt des monts Udzungwa, en Tanzanie"
     }
-   }
+   },
+   "img": "6fe5f4d82b",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Udzungwa_Mountains-2.jpg/1920px-Udzungwa_Mountains-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Marc Veraart, Wikimedia Commons, CC BY 2.0"
   },
   {
    "id": "ha-2026-12-26-2004",
@@ -2538,7 +2546,11 @@
      "alt": "Image d’illustration : une musaraigne du genre Sorex"
     }
    },
-   "foco": 50
+   "foco": 50,
+   "img": "187348d20a",
+   "img_src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sorex_cinereus%2C_Harwich%2C_Chatham%2C_Ontario%2C_Canada_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "img_ilustr": true,
+   "img_credito": "Original: rpoort; this edit: MPF, Wikimedia Commons, CC BY 4.0"
   },
   {
    "id": "42169fb50a",
@@ -2630,11 +2642,7 @@
      "alt": "Image d’illustration : l’Everest"
     }
    },
-   "foco": 50,
-   "img": "98fc9243c5",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
+   "foco": 50
   },
   {
    "id": "c2511438a5",
@@ -3408,11 +3416,7 @@
      ]
     }
    },
-   "foco": 50,
-   "img": "5f1627b64b",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg/1920px-Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "W.Strickling, Wikimedia Commons, CC BY-SA 4.0"
+   "foco": 50
   },
   {
    "id": "f6aa6395ef",
