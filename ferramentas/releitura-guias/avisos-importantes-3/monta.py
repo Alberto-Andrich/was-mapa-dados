@@ -17,8 +17,8 @@ for g in G:
     x=b[g]['linguas'][l]; c=x['corpo']
     def aj(s):
       s=esc(s)
-      if l=='fr' and '\u00a0:' in c: s=re.sub(r' ([:;?!%])','\u00a0\\1',s)
-      if l=='fr' and '\u00a0:' in c: s=re.sub(r'(?<=\d) (?=\d{3}\b)','\u00a0',s)
+      if l=='fr': s=re.sub(r' ([:;?!%])','\u00a0\\1',s)
+      if l=='fr': s=re.sub(r'(?<=\d) (?=\d{3}\b)','\u00a0',s)
       if l=='en' and ('meters' in c and 'metres' not in c): s=s.replace('metres','meters')
       return s
     q="'" if "class='dw-h2'" in c else '"'; Q=lambda s:s.replace('"',q)  # Manu usa aspas simples
@@ -36,5 +36,5 @@ for g in G:
     fs=''.join(Q('<p class="dw-small"><a href="')+esc(s[0])+Q('" class="dw-link" target="_blank" rel="noopener">')+aj(s[n])+'</a></p>' for s in t['f'] if s[0] not in c)
     itens.append({'id':b[g]['id'],'cmsLocaleId':x['loc'],'slug':g,'lingua':l,'base':x['fonte'],'corpo_antes_sha256':h(c),'secao_antes_sha256':h(antes),
       'fieldData':{'atualizado-em':'2026-12-26T12:00:00.000Z'},'trocas':[{'antes':antes,'depois':antes+novo},{'antes':p,'depois':p[:-4]+' '+fd+'</p>'},{'antes':u,'depois':u+fs}]})
-AV='Base real do CMS. Falta a segunda leitura. Depois: gravar.py em modo TESTE, confere_trava.py com esse backup, e gravar so com PODE GRAVAR.' if REAL else 'NAO GRAVAR: base provisoria, copia do repositorio. Rodar antes a fila avisos-imp-3-leitura em modo TESTE e refazer (LEIA.md).'
+AV='Base real do CMS. Segunda leitura feita em 26/12/2026 (SEGUNDA-LEITURA.md). Agora: gravar.py em modo TESTE, confere_trava.py com esse backup, e gravar so com PODE GRAVAR.' if REAL else 'NAO GRAVAR: base provisoria, copia do repositorio. Rodar antes a fila avisos-imp-3-leitura em modo TESTE e refazer (LEIA.md).'
 json.dump({'colecao':'6b0837c81c01a8c7356ac72e','aviso':AV,'itens':itens},open(R+'/ferramentas/cms/fila/avisos-imp-3-2026-12-26.json','w'),ensure_ascii=False,indent=1); print(len(itens),'itens')
