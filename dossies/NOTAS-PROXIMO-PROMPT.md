@@ -21,3 +21,4 @@ Todo prompt gerado leva, logo depois das prioridades, o bloco "MISSÃO: TRÁFEGO
 - 26/12, 17h49 (em todo prompt): nome de filho criança de aventureiro não entra no site.
 - 26/12, 07h16 (em todo prompt): todo guia avisa de QUALQUER perigo ou risco possível.
 - 26/12, 17h59 (em todo prompt): fotos dos destinos podem ser de qualquer explorador da WAS, sempre com crédito.
+- 26/12, 20h35 (em todo prompt, até ele mudar): bloco "MEU COMPUTADOR": pedir o vínculo com o Mac no começo do chat e usar a pasta que ele adicionar.
