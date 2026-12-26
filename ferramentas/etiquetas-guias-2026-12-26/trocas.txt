@@ -1,0 +1,60 @@
+# guia|posicao do cartao (0 = primeiro)|pt|en|es|fr
+alps-of-albania-national-park|0|Travessia|Traverse|Travesía|Traversée
+alps-of-albania-national-park|1|Cachoeira|Waterfall|Cascada|Cascade
+alps-of-albania-national-park|2|Piscina natural|Natural pool|Piscina natural|Piscine naturelle
+alps-of-albania-national-park|3|História|History|Historia|Histoire
+banc-d-arguin-national-park|1|Cultura|Culture|Cultura|Culture
+banc-d-arguin-national-park|2|De barco|By boat|En barco|En bateau
+bijagos-archipelago|0|Ilha|Island|Isla|Île
+bijagos-archipelago|1|Fauna|Wildlife|Fauna|Faune
+fouta-djallon|0|Cachoeira|Waterfall|Cascada|Cascade
+fouta-djallon|1|Cachoeira|Waterfall|Cascada|Cascade
+fouta-djallon|2|Cânion|Canyon|Cañón|Canyon
+fouta-djallon|3|Cidade|Town|Ciudad|Ville
+ganvie|2|Pesca|Fishing|Pesca|Pêche
+high-fens|0|A pé|On foot|A pie|À pied
+high-fens|1|Ponto mais alto|Highest point|Punto más alto|Point culminant
+high-fens|2|Com guia|With a guide|Con guía|Avec un guide
+high-fens|3|História|History|Historia|Histoire
+kalandula-falls|1|Trilha|Trail|Sendero|Sentier
+kalandula-falls|2|Pousada|Guesthouse|Posada|Auberge
+kalandula-falls|3|Perto|Nearby|Cerca|À proximité
+kaw-roura-marshland|0|À noite|At night|De noche|La nuit
+koutammakou|0|Arquitetura|Architecture|Arquitectura|Architecture
+koutammakou|3|Perto|Nearby|Cerca|À proximité
+laguna-san-ignacio|0|Baleias|Whales|Ballenas|Baleines
+lake-assal|3|Cultura|Culture|Cultura|Culture
+le-morne-brabant|2|Museu|Museum|Museo|Musée
+madriu-perafita-claror-valley|0|Trilha|Trail|Sendero|Sentier
+madriu-perafita-claror-valley|1|Lago|Lake|Lago|Lac
+madriu-perafita-claror-valley|2|Patrimônio|Heritage|Patrimonio|Patrimoine
+madriu-perafita-claror-valley|3|Lago|Lake|Lago|Lac
+masai-mara-national-reserve|3|Conservação|Conservation|Conservación|Conservation
+mayotte|0|Baleias|Whales|Ballenas|Baleines
+mayotte|1|Praia|Beach|Playa|Plage
+mayotte|2|Lago|Lake|Lago|Lac
+mayotte|3|Tartarugas|Turtles|Tortugas|Tortues
+mlilwane-wildlife-sanctuary|0|A pé|On foot|A pie|À pied
+mlilwane-wildlife-sanctuary|1|Cavalgada|Horse riding|Cabalgata|Équitation
+mount-karthala|3|Rota|Route|Ruta|Itinéraire
+odzala-kokoua-national-park|1|Fauna|Wildlife|Fauna|Faune
+outamba-kilimi-national-park|1|Trilha|Trail|Sendero|Sentier
+pico-basile|1|Floresta|Forest|Bosque|Forêt
+pico-basile|3|Vista|View|Vista|Vue
+pico-cao-grande|2|Cume|Summit|Cumbre|Sommet
+pico-do-fogo|1|Cratera|Crater|Cráter|Cratère
+pico-do-fogo|2|Travessia|Traverse|Travesía|Traversée
+robertsport|1|Canoa|Canoe|Canoa|Pirogue
+rusizi-national-park|3|Lago|Lake|Lago|Lac
+saint-helena-island|0|A pé|On foot|A pie|À pied
+saint-helena-island|1|História|History|Historia|Histoire
+saint-helena-island|2|Trilha|Trail|Sendero|Sentier
+saint-helena-island|3|No mar|At sea|En el mar|En mer
+saxon-switzerland-national-park|0|Ponte|Bridge|Puente|Pont
+saxon-switzerland-national-park|1|Trilha|Trail|Sendero|Sentier
+saxon-switzerland-national-park|2|Mirante|Viewpoint|Mirador|Belvédère
+saxon-switzerland-national-park|3|Escalada|Climbing|Escalada|Escalade
+tai-national-park|1|Subida|Climb|Subida|Ascension
+vallee-de-mai-nature-reserve|1|Flora|Flora|Flora|Flore
+vallee-de-mai-nature-reserve|3|Fauna|Wildlife|Fauna|Faune
+volunteer-point|2|Pinguins|Penguins|Pingüinos|Manchots
