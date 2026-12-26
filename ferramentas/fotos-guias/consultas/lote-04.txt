@@ -1,0 +1,124 @@
+# Lote 4 (26/12/2026): 40 guias que mostram 1 foto só. Formato: slug na linha, "C:" categorias do Commons, "B:" buscas por texto (separadas por |).
+# Copiar para ferramentas/fotos-guias/consultas/lote-04.txt SÓ junto com a saída de tmp/lote-03 (ver ../LOTE-04.md). Mudar as linhas de um guia refaz só esse guia.
+# Fotos SEM selo do Commons só vêm das 2 primeiras C: e das 3 primeiras B:. Por isso elas pedem assuntos diferentes; as outras só trazem foto com selo.
+# B: curtas, de 1 a 3 palavras: nos lotes 1 a 3, as mais longas voltaram vazias muito mais vezes.
+garden-route-otter-trail
+C: Robberg Nature Reserve and Marine Protected Area | Shoreline of Tsitsikamma National Park | Storms River Mouth Suspension Bridges, Tsitsikamma | Knysna Heads
+B: Otter Trail | Tauraco corythaix | Knysna Heads | Garden Route | Tsitsikamma | Robberg Nature Reserve
+cotopaxi-volcano
+C: Cotopaxi | Cotopaxi National Park | Views of Cotopaxi | Horses of Ecuador
+B: Cotopaxi horse | Cotopaxi llamas | Rumiñahui volcano | Cotopaxi | Oreotrochilus chimborazo | Limpiopungo
+carretera-austral
+C: Catedral de Mármol | Queulat National Park | Carretera Austral | Ventisquero river (PN Queulat)
+B: Caleta Tortel | Cerro Castillo Patagonia | Valle Chacabuco | Queulat | Capillas de Mármol | Parque Patagonia Chile
+manaus-meeting-of-waters
+C: Teatro Amazonas | Museu da Amazônia | Mercado Municipal Adolpho Lisboa | Historic center of Manaus
+B: Encontro das Águas | Saguinus bicolor | Ponta Negra Manaus | Teatro Amazonas | Manaus | Victoria amazonica Amazonas
+alter-do-chao
+C: Alter do Chão (Brazil) | Floresta Nacional de Tapajós | Área de Proteção Ambiental de Alter do Chão | Tapajós River
+B: Tapajós praia | Samaúma Tapajós | Sairé Alter do Chão | Tapajós | Alter do Chão Pará | Santarém Pará
+anavilhanas
+C: Parque Nacional de Anavilhanas | Novo Airão | Inia geoffrensis | Central Amazon Conservation Complex
+B: Anavilhanas igapó | Velho Airão | Anavilhanas aérea | Anavilhanas | Rio Negro Amazonas | Parque Nacional do Jaú
+sao-luis-maranhao
+C: Palácio dos Leões | Bumba meu boi do Maranhão | Historic Centre of São Luís | São Luís (Maranhão)
+B: Alcântara Maranhão | centro histórico São Luís | azulejos São Luís | São Luís Maranhão | Tambor de crioula | Teatro Arthur Azevedo
+jesuit-missions-of-the-guarani
+C: Ruinas Jesuíticas de San Ignacio Miní | Misión jesuítica de Jesús de Tavarangüé | Ruins of São Miguel das Missões | Santa María la Mayor
+B: Trinidad Paraguay ruinas | São Miguel das Missões | Santa Ana Misiones | San Ignacio Miní | La Santísima Trinidad de Paraná | Jesús de Tavarangüé
+petar-caves
+C: Caverna Santana | Parque Estadual Turístico do Alto Ribeira | Caverna do Diabo | Parque Estadual da Caverna do Diabo
+B: Caverna Temimina | PETAR cachoeira | Caverna Ouro Grosso | PETAR | Iporanga | Alto Ribeira
+colonia-del-sacramento
+C: Historic Quarter of the City of Colonia del Sacramento | Faro de Colonia | Bullring Real de San Carlos | Colonia del Sacramento
+B: Calle de los Suspiros | Colonia del Sacramento sunset | Portón de Campo | Colonia del Sacramento | Real de San Carlos | Colonia Uruguay
+potosi-cerro-rico
+C: Casa de la Moneda de Potosí | San Francisco Convent, Potosí | Convento de Santa Teresa, Potosí | Cathedral of Potosí
+B: Potosí Bolivia calle | Tarapaya | Potosí Bolivia tejados | Potosí Bolivia | Cerro Rico | Casa Nacional de Moneda
+kuelap-chachapoyas
+C: Karajía | Kuelap | Museo de Leimebamba | Chachapoyas culture
+B: Gocta | Loddigesia mirabilis | Chachapoyas plaza | Kuélap | Utcubamba | Catarata Gocta
+choquequirao
+C: Terraces at Choquequirao | Choquequirao | Remote views of Choquequirao | Choquequirao Regional Conservation Area
+B: Apurímac canyon | Camino Choquequirao | Choquequirao llamas | Choquequirao | Cañón del Apurímac | Vultur gryphus Peru
+tiwanaku
+C: Puma Punku | Tiwanaku Semi-subterranean Temple | Kalasasaya | Akapana Pyramid
+B: Monolito Ponce | Willkakuti | Tiwanaku museo | Tiwanaku | Tiahuanaco | Pumapunku
+cueva-de-las-manos
+C: Cueva de las Manos, Río Pinturas | Pinturas River | Rock paintings of hands
+B: Cañadón Pinturas | Tierra de Colores Santa Cruz | guanaco Santa Cruz Argentina | Cueva de las Manos | Río Pinturas | Lama guanicoe Patagonia
+juan-fernandez-islands
+C: Robinson Crusoe Island | Juan Fernández Islands | Sephanoides fernandensis | Arctocephalus philippii
+B: Arctocephalus philippii | Dendroseris litoralis | Sephanoides fernandensis | Isla Robinson Crusoe | Juan Fernández | San Juan Bautista Juan Fernández
+chimborazo
+C: Vicugna vicugna in Ecuador | Chimborazo | Glaciers of Ecuador
+B: Chimborazo refugio | Oreotrochilus chimborazo | Chimborazo páramo | Chimborazo | vicuña Chimborazo | Carihuairazo
+monte-alban-oaxaca
+C: Hierve el Agua | Mitla | Monte Albán | Architectural elements in Mitla
+B: Santo Domingo Oaxaca | Día de Muertos Oaxaca | Danzantes Monte Albán | Monte Albán | Hierve el Agua | Guelaguetza
+sac-actun
+C: Dos Ojos Caves | Cobá | Cenote of Tulum | Tulum (archaeological site)
+B: Gran Cenote | cenote Quintana Roo | Eumomota superciliosa Quintana Roo | Cenote Dos Ojos | Tulum | Sac Actun
+great-blue-hole
+C: Half Moon Caye | Lighthouse Reef | Great Blue Hole (Belize) | Belize Barrier Reef
+B: Sula sula Belize | Belize reef | Caye Caulker | Great Blue Hole | Belize barrier reef | Fregata magnificens Belize
+arenal-monteverde
+C: La Fortuna Waterfall | Monteverde Cloud Forest Reserve | Arenal Hanging Bridges | Monteverde Suspension Bridges
+B: Pharomachrus mocinno Monteverde | Lago Arenal | Agalychnis callidryas Costa Rica | Arenal Volcano | Monteverde Costa Rica | quetzal Costa Rica
+tortuguero-national-park
+C: Tortuguero National Park | Tortuguero Conservation Area | Reptiles of Tortuguero National Park | Cerro Tortuguero
+B: Chelonia mydas Tortuguero | Tortuguero canal | Tortuguero village | Tortuguero | Ara ambiguus Costa Rica | Bradypus variegatus Costa Rica
+bonaire-marine-park
+C: Bonaire National Marine Park | Washington Slagbaai National Park | Salt production in Bonaire | Lighthouses in Bonaire
+B: Klein Bonaire | Phoenicopterus ruber Bonaire | Lac Bay Bonaire | Bonaire | Amazona barbadensis Bonaire | Bonaire reef
+drakensberg
+C: Royal Natal National Park | Giant's Castle | Rock paintings in Giant's Castle Game Reserve | Amphitheater (Drakensberg)
+B: Gypaetus barbatus Drakensberg | Drakensberg snow | Tugela Falls | Drakensberg | Drakensberg rock art | Protea Drakensberg
+fish-river-canyon
+C: Fish River Canyon, Namibia | 2017 aerial photographs of Namibia | Canyon Lodge (Namibia) | Ai-Ais
+B: Aloidendron dichotomum Namibia | Oreotragus Namibia | Fish River Namibia | Fish River Canyon | Equus zebra hartmannae Namibia | Ai-Ais
+skeleton-coast
+C: Cape Cross Seal Reserve | Shipwrecks in Skeleton Coast | L-758 Zeila (ship, 1975) | Skeleton Coast
+B: Welwitschia mirabilis Namibia | Skeleton Coast dunes | Canis mesomelas Namibia | Skeleton Coast | Cape Cross | Arctocephalus pusillus Namibia
+great-zimbabwe
+C: Great enclosure in Great Zimbabwe | Great Zimbabwe
+B: Zimbabwe bird | Mutirikwi | Hill Complex Zimbabwe | Great Zimbabwe | Masvingo | Aloe Zimbabwe
+toubkal-national-park
+C: Aroumd | Jbel Toubkal | Toubkal National Park | Ifni Lake
+B: Toubkal winter | Imlil valley | Toubkal refuge | Toubkal | High Atlas Morocco | Imlil
+el-nido-palawan
+C: Beaches of El Nido, Palawan | El Nido, Palawan | Cadlao Island | Nacpan Beach
+B: Snake Island Nido | Bacuit Bay | Anthracoceros marchei | El Nido Palawan | Big Lagoon Nido | Miniloc
+sapa-and-fansipan
+C: Tả Van | Fansipan Cable Car | Sa Pa | Panoramics in Sa Pa
+B: Cát Cát Village | Fansipan summit | Sa Pa market | Sa Pa | Mường Hoa Valley | Fansipan
+jeju-hallasan
+C: Baengnokdam | Dol hareubangs | Haenyeo | Quality images of Jeju Island
+B: Hallasan Yeongsil | Manjanggul | Udo Jeju | Hallasan | Seongsan Ilchulbong | Jeju
+ladakh
+C: Nubra Valley | Thiksey Monastery | Ladakh | Trees in Ladakh
+B: Leh Palace | Khardung La | Hemis festival | Ladakh | Nubra | Zanskar
+kumano-kodo
+C: Nakahechi | Kumano Hongu Taisha | Daimonzaka | Kumano-Hayatama-shrine
+B: Oyunohara | Yunomine Onsen | Kumano Kodo forest | Kumano Kodo | Nachi | Kumano River
+baa-atoll-hanifaru-bay
+C: Landaagiraavaru | Fish of the Maldives | Aerial photographs of the Maldives
+B: Baa Atoll | Rhincodon typus Maldives | Maldives lacquer | Manta alfredi | Baa Atoll Maldives | Chelonia mydas Maldives
+kazbegi-gergeti
+C: Truso valley | Chaukhi mountain | Kazbek | Stepantsminda
+B: Gergeti Glacier | Juta valley | Gergeti winter | Kazbegi | Gergeti | Dariali
+gobekli-tepe
+C: Karahan Tepe | Beehive houses in Harran, Şanlıurfa | Göbekli Tepe finds in Şanlıurfa Museum Neolithic Age Hall | Göbekli Tepe
+B: Balıklıgöl | Şanlıurfa bazaar | Urfa Man | Göbekli Tepe | Harran | Şanlıurfa
+khao-sok-national-park
+C: Rafflesia kerrii in Khao Sok National Park | Forests in Khao Sok National Park | Ratchaprapha reservoir | Khao Sok National Park
+B: Cheow Lan floating | Khao Sok river | Buceros bicornis Thailand | Khao Sok | Cheow Lan Lake | Hylobates lar Thailand
+gobi-gurvansaikhan-national-park
+C: Bayanzag | Yolyn Am | Khongoryn Els | Landscapes of Ömnögovi Aimag
+B: Camelus bactrianus Gobi | ger Gobi | Khongoryn Gol | Khongoryn Els | Bayanzag | Gobi Mongolia
+song-kul
+C: Song Kol | Yurts in Kyrgyzstan | Horses of Kyrgyzstan | Steppes in Kyrgyzstan
+B: Song Köl | Son Kol | Song-Kul horses | Song-Kul | Son-Kul | Leontopodium Kyrgyzstan
+charyn-canyon
+C: Sharyn canyon | Charyn ash forest | Charyn national park | Canyons in Kazakhstan
+B: Charyn River | Kaindy | Чарынский каньон зимой | Charyn Canyon | Kolsai | Sharyn canyon
