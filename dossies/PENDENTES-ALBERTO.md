@@ -607,3 +607,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - Igor Bely: só o ano de nascimento, como Beto e Flávio? Ele fotografou na Patagônia?
 - Svalbard: quem desceu a geleira, Pedro Oliva ou Ben Stookesberry? (perguntar ao Socci)
 - Índia 2016: era mesmo o "Campeonato Nacional" de boulder? Documentário com Marco Brotto saiu? "Ártico inexplorado" pode virar "selvagem"? Simão Felipe, Felippe ou Filippe? Estações e datas da mostra no metrô? Quanto lixo saiu do Monte Roraima?
+## 26/12, 15h45 — LOTE C DOS AVENTUREIROS: PODE GRAVAR, espera a resposta dele sobre a Carolina
+- Perguntado às 15h36: (1) nomes dos filhos da Carolina fora do perfil ("mãe de três"): concorda? (2) Arthur Simões e Celso Cavallini só com o ano de nascimento?
+- Ainda não perguntado: quantos recordes a Carolina tem e se competiu no Egito em 2006; Isadora, Izadora ou Izabella Bicalho; Valter como "Exploradores WAS" é de propósito?
+- Depois de gravar: versão nova da linha do tempo (onças em Porto Jofre) e do mapa (Paso de Jama).

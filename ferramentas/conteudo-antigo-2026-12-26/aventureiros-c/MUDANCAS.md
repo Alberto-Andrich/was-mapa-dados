@@ -1,5 +1,5 @@
 # Lote 12, aventureiros C: antes e depois (26/12/2026)
-Gerado por `monta.py`. **Nada foi gravado.** Falta a segunda leitura. Pendências em `PERGUNTAS.md`.
+Gerado por `monta.py`. **Nada foi gravado.** Segunda leitura feita: ver `SEGUNDA-LEITURA.md`. Pendências em `PERGUNTAS.md`.
 Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que não aparece aqui foi lido nas 4 línguas e ficou igual.
 
 ## ale-dupont
@@ -56,10 +56,10 @@ Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que n
 
 | | Antes | Depois |
 |---|---|---|
-| pt |  É mãe de Fernanda, Pietro e Enzo.</p> | </p> |
-| en |  She is the mother of Fernanda, Pietro and Enzo.</p> | </p> |
-| es |  Es madre de Fernanda, Pietro y Enzo.</p> | </p> |
-| fr |  Elle est la mère de Fernanda, Pietro et Enzo.</p> | </p> |
+| pt | (frase com os três nomes, omitida aqui) | (sem a frase) |
+| en | (frase com os três nomes, omitida aqui) | (sem a frase) |
+| es | (frase com os três nomes, omitida aqui) | (sem a frase) |
+| fr | (frase com os três nomes, omitida aqui) | (sem a frase) |
 
 **2. Ela virou instrutora "na mesma época" em que começou a competir, não antes ([Tribuna do Paraná, 15/11/2006](https://www.tribunapr.com.br/noticias/curitibana-disputa-campeonato-mundial-de-mergulho-livre-2006/amp/))**
 
@@ -70,61 +70,70 @@ Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que n
 | es | se hizo instructora y luego apneísta, buceando | se hizo instructora y apneísta, buceando |
 | fr | elle est devenue monitrice, puis apnéiste, plongeant | elle est devenue monitrice et apnéiste, plongeant |
 
-**3. A fonte é de antes do Mundial: diz que o Brasil não levaria time feminino e que ela ia pela seleção mista ([Tribuna do Paraná, 15/11/2006](https://www.tribunapr.com.br/noticias/curitibana-disputa-campeonato-mundial-de-mergulho-livre-2006/amp/)). Não achei o resultado**
+**3. A fonte é de antes do Mundial: diz que ela foi convocada e que o Brasil só levaria seleção mista ([Tribuna do Paraná, 15/11/2006](https://www.tribunapr.com.br/noticias/curitibana-disputa-campeonato-mundial-de-mergulho-livre-2006/amp/)). O Brasil competiu e ficou em 20º entre os times masculinos e mistos ([freediving.biz](https://www.freediving.biz/features/hurghada.html)), mas nenhuma lista aberta traz o nome dela**
 
 | | Antes | Depois |
 |---|---|---|
-| pt | Em dezembro, estava no Mundial por equipes, em Hurghada, no Egito. | Em dezembro, estava inscrita no Mundial por equipes, em Hurghada, no Egito, pela seleção mista do Brasil. |
-| en | In December she competed at the Team World Championship in Hurghada, Egypt. | In December she was entered in the Team World Championship in Hurghada, Egypt, on Brazil’s mixed team. |
-| es | En diciembre compitió en el Mundial por equipos de Hurghada, en Egipto. | En diciembre estaba inscrita en el Mundial por equipos de Hurghada, en Egipto, con la selección mixta de Brasil. |
-| fr | En décembre, elle disputait le championnat du monde par équipes à Hurghada, en Égypte. | En décembre, elle était inscrite au championnat du monde par équipes à Hurghada, en Égypte, dans l’équipe mixte du Brésil. |
+| pt | Em dezembro, estava no Mundial por equipes, em Hurghada, no Egito. | Foi convocada para o Mundial por equipes de dezembro, em Hurghada, no Egito, pela seleção mista do Brasil. |
+| en | In December she competed at the Team World Championship in Hurghada, Egypt. | She was selected for Brazil’s mixed team at the December Team World Championship in Hurghada, Egypt. |
+| es | En diciembre compitió en el Mundial por equipos de Hurghada, en Egipto. | Fue convocada para el Mundial por equipos de diciembre, en Hurghada, Egipto, con la selección mixta de Brasil. |
+| fr | En décembre, elle disputait le championnat du monde par équipes à Hurghada, en Égypte. | Elle a été sélectionnée dans l’équipe mixte du Brésil pour le championnat du monde par équipes de décembre, à Hurghada, en Égypte. |
 
-**4. "Nove recordes": não achei a conta fora da WAS**
-
-| | Antes | Depois |
-|---|---|---|
-| pt | Ao longo da carreira, Carol somou nove recordes | Ao longo da carreira, Carol somou, segundo ela, nove recordes |
-| en | Over her career, Carol has set nine Brazilian | Over her career, Carol has set, by her own count, nine Brazilian |
-| es | A lo largo de su carrera, Carol ha sumado nueve récords | A lo largo de su carrera, Carol ha sumado, según ella, nueve récords |
-| fr | Au fil de sa carrière, Carol a établi neuf records | Au fil de sa carrière, Carol a établi, selon elle, neuf records |
-
-**5. Mapa do perfil: a volta às competições foi antes, no Rio Boat Show de junho de 2006 ([Tribuna do Paraná, 15/11/2006](https://www.tribunapr.com.br/noticias/curitibana-disputa-campeonato-mundial-de-mergulho-livre-2006/amp/)). Português**
+**4. Linha do tempo, mesma razão: a fonte prova a convocação**
 
 | | Antes | Depois |
 |---|---|---|
-| pt | Mundial por equipes, no Egito, na volta às competições depois de quatro anos. | Mundial por equipes, no Egito, no ano da volta às competições. |
-| en | Mundial por equipes, no Egito, na volta às competições depois de quatro anos. | Mundial por equipes, no Egito, no ano da volta às competições. |
-| es | Mundial por equipes, no Egito, na volta às competições depois de quatro anos. | Mundial por equipes, no Egito, no ano da volta às competições. |
-| fr | Mundial por equipes, no Egito, na volta às competições depois de quatro anos. | Mundial por equipes, no Egito, no ano da volta às competições. |
+| pt | em Florianópolis; Mundial por equipes no Egito. | em Florianópolis; convocada para o Mundial por equipes no Egito. |
+| en | in Florianópolis; Team World Championship in Egypt. | in Florianópolis; selected for the Team World Championship in Egypt. |
+| es | en Florianópolis; Mundial por equipos en Egipto. | en Florianópolis; convocada para el Mundial por equipos en Egipto. |
+| fr | à Florianópolis ; championnat du monde par équipes en Égypte. | à Florianópolis ; sélectionnée pour le championnat du monde par équipes en Égypte. |
 
-**6. Idem, inglês do mapa**
-
-| | Antes | Depois |
-|---|---|---|
-| pt | Team World Championship in Egypt, her return to competition after four years. | Team World Championship in Egypt, in the year she returned to competition. |
-| en | Team World Championship in Egypt, her return to competition after four years. | Team World Championship in Egypt, in the year she returned to competition. |
-| es | Team World Championship in Egypt, her return to competition after four years. | Team World Championship in Egypt, in the year she returned to competition. |
-| fr | Team World Championship in Egypt, her return to competition after four years. | Team World Championship in Egypt, in the year she returned to competition. |
-
-**7. Idem, espanhol do mapa**
+**5. "Nove recordes": a conta não tem fonte aberta, e o [Divers24](https://divers24.com/?p=62101) fala em 13 só sul-americanos. Sem prova de que o número é dela, fica "vários" (a página lista seis)**
 
 | | Antes | Depois |
 |---|---|---|
-| pt | Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años. | Mundial por equipos, en Egipto, en el año de su regreso a la competición. |
-| en | Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años. | Mundial por equipos, en Egipto, en el año de su regreso a la competición. |
-| es | Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años. | Mundial por equipos, en Egipto, en el año de su regreso a la competición. |
-| fr | Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años. | Mundial por equipos, en Egipto, en el año de su regreso a la competición. |
+| pt | Ao longo da carreira, Carol somou nove recordes | Ao longo da carreira, Carol somou vários recordes |
+| en | Over her career, Carol has set nine Brazilian | Over her career, Carol has set several Brazilian |
+| es | A lo largo de su carrera, Carol ha sumado nueve récords | A lo largo de su carrera, Carol ha sumado varios récords |
+| fr | Au fil de sa carrière, Carol a établi neuf records | Au fil de sa carrière, Carol a établi plusieurs records |
 
-**8. Idem, francês do mapa**
+**6. Mapa do perfil: a volta às competições foi antes, no primeiro semestre de 2006 (Grand Cayman em abril, Rio Boat Show em junho) ([Tribuna do Paraná, 15/11/2006](https://www.tribunapr.com.br/noticias/curitibana-disputa-campeonato-mundial-de-mergulho-livre-2006/amp/)). Português**
 
 | | Antes | Depois |
 |---|---|---|
-| pt | Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans. | Championnat du monde par équipes, en Égypte, l’année de son retour à la compétition. |
-| en | Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans. | Championnat du monde par équipes, en Égypte, l’année de son retour à la compétition. |
-| es | Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans. | Championnat du monde par équipes, en Égypte, l’année de son retour à la compétition. |
-| fr | Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans. | Championnat du monde par équipes, en Égypte, l’année de son retour à la compétition. |
+| pt | Mundial por equipes, no Egito, na volta às competições depois de quatro anos. | Convocada para o Mundial por equipes, no Egito, no ano da volta às competições. |
+| en | Mundial por equipes, no Egito, na volta às competições depois de quatro anos. | Convocada para o Mundial por equipes, no Egito, no ano da volta às competições. |
+| es | Mundial por equipes, no Egito, na volta às competições depois de quatro anos. | Convocada para o Mundial por equipes, no Egito, no ano da volta às competições. |
+| fr | Mundial por equipes, no Egito, na volta às competições depois de quatro anos. | Convocada para o Mundial por equipes, no Egito, no ano da volta às competições. |
 
-**9. Espanhol: o site trata o leitor por "tú"**
+**7. Idem, inglês do mapa**
+
+| | Antes | Depois |
+|---|---|---|
+| pt | Team World Championship in Egypt, her return to competition after four years. | Selected for the Team World Championship in Egypt, in the year she returned to competition. |
+| en | Team World Championship in Egypt, her return to competition after four years. | Selected for the Team World Championship in Egypt, in the year she returned to competition. |
+| es | Team World Championship in Egypt, her return to competition after four years. | Selected for the Team World Championship in Egypt, in the year she returned to competition. |
+| fr | Team World Championship in Egypt, her return to competition after four years. | Selected for the Team World Championship in Egypt, in the year she returned to competition. |
+
+**8. Idem, espanhol do mapa**
+
+| | Antes | Depois |
+|---|---|---|
+| pt | Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años. | Convocada para el Mundial por equipos, en Egipto, en el año de su regreso a la competición. |
+| en | Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años. | Convocada para el Mundial por equipos, en Egipto, en el año de su regreso a la competición. |
+| es | Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años. | Convocada para el Mundial por equipos, en Egipto, en el año de su regreso a la competición. |
+| fr | Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años. | Convocada para el Mundial por equipos, en Egipto, en el año de su regreso a la competición. |
+
+**9. Idem, francês do mapa**
+
+| | Antes | Depois |
+|---|---|---|
+| pt | Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans. | Sélectionnée pour le championnat du monde par équipes, en Égypte, l’année de son retour à la compétition. |
+| en | Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans. | Sélectionnée pour le championnat du monde par équipes, en Égypte, l’année de son retour à la compétition. |
+| es | Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans. | Sélectionnée pour le championnat du monde par équipes, en Égypte, l’année de son retour à la compétition. |
+| fr | Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans. | Sélectionnée pour le championnat du monde par équipes, en Égypte, l’année de son retour à la compétition. |
+
+**10. Espanhol: o site trata o leitor por "tú"**
 
 | | Antes | Depois |
 |---|---|---|
@@ -160,30 +169,63 @@ Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que n
 | es | Estreno de Parques en Nat Geo. | Estreno de Parques SP en Nat Geo. |
 | fr | Lancement de Parques sur Nat Geo. | Lancement de Parques SP sur Nat Geo. |
 
-**4. Nome da apresentadora: "Izadora" nas duas fontes ([Grandes Nomes da Propaganda](https://grandesnomesdapropaganda.com.br/veiculos/nat-geo-estreia-producao-nacional-que-explora-os-parques-estaduais-de-sao-paulo/), [Tribuna do Paraná](https://www.tribunapr.com.br/mais-pop/nat-geo-estreia-reality-documentario-parques-sp/amp/))**
+**4. Idem, na legenda da Ilha do Cardoso**
 
 | | Antes | Depois |
 |---|---|---|
-| pt | ao lado de Isadora Bicalho | ao lado de Izadora Bicalho |
-| en | with Isadora Bicalho | with Izadora Bicalho |
-| es | junto a Isadora Bicalho | junto a Izadora Bicalho |
-| fr | avec Isadora Bicalho | avec Izadora Bicalho |
+| pt | primeiro episódio da série Parques. Foto | primeiro episódio da série Parques SP. Foto |
+| en | the first episode of Parques. Photo | the first episode of Parques SP. Photo |
+| es | primer episodio de Parques. Foto | primer episodio de Parques SP. Foto |
+| fr | premier épisode de Parques. Photo | premier épisode de Parques SP. Photo |
 
-**5. Conta de programas e quadros: não achei fora da WAS**
+**5. Idem, na abertura do mapa**
 
 | | Antes | Depois |
 |---|---|---|
-| pt | Em mais de duas décadas, apresentou cinco programas | Em mais de duas décadas, segundo ele, apresentou cinco programas |
-| en | In more than two decades he hosted five programmes | In more than two decades, by his own count, he hosted five programmes |
-| es | En más de dos décadas presentó cinco programas | En más de dos décadas, según él, presentó cinco programas |
-| fr | En plus de vingt ans, il a présenté cinq émissions | En plus de vingt ans, selon lui, il a présenté cinq émissions |
+| pt | Os dez parques da série Parques, a selva | Os dez parques da série Parques SP, a selva |
+| en | The ten parks of the Parques series, the | The ten parks of the Parques SP series, the |
+| es | Los diez parques de la serie Parques, la selva | Los diez parques de la serie Parques SP, la selva |
+| fr | Les dix parcs de la série Parques, la jungle | Les dix parcs de la série Parques SP, la jungle |
 
-**6. Espanhol: o site trata o leitor por "tú"**
+**6. Idem, na descrição para os buscadores (dados estruturados)**
+
+| | Antes | Depois |
+|---|---|---|
+| pt | a série Parques (Nat Geo, 2014) sobre | a série Parques SP (Nat Geo, 2014) sobre |
+| en | hosted Parques (Nat Geo, 2014) on | hosted Parques SP (Nat Geo, 2014) on |
+| es | presentó Parques (Nat Geo, 2014) sobre | presentó Parques SP (Nat Geo, 2014) sobre |
+| fr | présenté Parques (Nat Geo, 2014) sur | présenté Parques SP (Nat Geo, 2014) sur |
+
+**7. Idem, nos dez pontos do mapa do perfil, nas 4 línguas**
+
+- pt: "Parques" vira "Parques SP" 40 vezes dentro do mapa
+- en: "Parques" vira "Parques SP" 40 vezes dentro do mapa
+- es: "Parques" vira "Parques SP" 40 vezes dentro do mapa
+- fr: "Parques" vira "Parques SP" 40 vezes dentro do mapa
+
+**8. Conta de programas e quadros: é do [site dele](https://www.celsocavallini.com.br/sobre-nos), aberto em 26/12/2026**
+
+| | Antes | Depois |
+|---|---|---|
+| pt | Em mais de duas décadas, apresentou cinco programas | Em mais de duas décadas, segundo o site dele, apresentou cinco programas |
+| en | In more than two decades he hosted five programmes | In more than two decades, according to his website, he hosted five programmes |
+| es | En más de dos décadas presentó cinco programas | En más de dos décadas, según su sitio web, presentó cinco programas |
+| fr | En plus de vingt ans, il a présenté cinq émissions | En plus de vingt ans, selon son site, il a présenté cinq émissions |
+
+**9. Espanhol: o site trata o leitor por "tú"**
 
 | | Antes | Depois |
 |---|---|---|
 | es | Toque un punto para leer | Toca un punto para leer |
 
+- **pt, `descricao-seo`** (156 letras). Antes: Celso Cavallini, faixa-preta de jiu-jítsu, fez reportagens de risco na Record e apresentou a série Parques (Nat Geo, 2014) sobre os parques de São Paulo. Depois: Celso Cavallini, faixa-preta de jiu-jítsu, fez reportagens de risco na Record e apresentou a série Parques SP (Nat Geo, 2014) sobre os parques de São Paulo.
+- **pt, `resumo`** (166 letras). Antes: Faixa-preta de jiu-jítsu que virou repórter de aventura, Celso Cavallini entrou em jaula de leão, ficou sobre avião em voo e apresentou a série Parques no Nat Geo. Depois: Faixa-preta de jiu-jítsu que virou repórter de aventura, Celso Cavallini entrou em jaula de leão, ficou sobre avião em voo e apresentou a série Parques SP no Nat Geo.
+- **en, `descricao-seo`** (143 letras). Antes: Celso Cavallini, a jiu-jitsu black belt, made risk reports for Record TV and hosted Parques (Nat Geo, 2014) on the parks of São Paulo state. Depois: Celso Cavallini, a jiu-jitsu black belt, made risk reports for Record TV and hosted Parques SP (Nat Geo, 2014) on the parks of São Paulo state.
+- **en, `resumo`** (160 letras). Antes: A jiu-jitsu black belt turned adventure reporter, Celso Cavallini entered a lion’s cage, stood on a plane in flight and hosted the Parques series on Nat Geo. Depois: A jiu-jitsu black belt turned adventure reporter, Celso Cavallini entered a lion’s cage, stood on a plane in flight and hosted the Parques SP series on Nat Geo.
+- **es, `descricao-seo`** (154 letras). Antes: Celso Cavallini, cinturón negro de jiu-jitsu, hizo reportajes de riesgo en la Record y presentó Parques (Nat Geo, 2014) sobre los parques de São Paulo. Depois: Celso Cavallini, cinturón negro de jiu-jitsu, hizo reportajes de riesgo en la Record y presentó Parques SP (Nat Geo, 2014) sobre los parques de São Paulo.
+- **es, `resumo`** (176 letras). Antes: Cinturón negro de jiu-jitsu convertido en reportero de aventura, Celso Cavallini entró en una jaula de leones, se paró sobre un avión en vuelo y presentó Parques en Nat Geo. Depois: Cinturón negro de jiu-jitsu convertido en reportero de aventura, Celso Cavallini entró en una jaula de leones, se paró sobre un avión en vuelo y presentó Parques SP en Nat Geo.
+- **fr, `descricao-seo`** (158 letras). Antes: Celso Cavallini, ceinture noire de jiu-jitsu, a signé des reportages à risque sur la Record et présenté Parques (Nat Geo, 2014) sur les parcs de São Paulo. Depois: Celso Cavallini, ceinture noire de jiu-jitsu, a signé des reportages à risque sur la Record et présenté Parques SP (Nat Geo, 2014) sur les parcs de São Paulo.
+- **fr, `resumo`** (176 letras). Antes: Ceinture noire de jiu-jitsu devenue reporter d’aventure, Celso Cavallini est entré dans une cage aux lions, s’est tenu sur un avion en vol et a présenté Parques sur Nat Geo. Depois: Ceinture noire de jiu-jitsu devenue reporter d’aventure, Celso Cavallini est entré dans une cage aux lions, s’est tenu sur un avion en vol et a présenté Parques SP sur Nat Geo.
 
 ## coronel-leite
 
