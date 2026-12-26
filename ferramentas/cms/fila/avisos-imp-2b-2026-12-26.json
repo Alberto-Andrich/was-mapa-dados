@@ -8,11 +8,9 @@
    "slug": "ometepe",
    "lingua": "pt",
    "base": [
-    "trafego-corpos-otimiza-2026-12-22-0140",
-    "trafego-corpos-otimiza-2026-12-22-0144",
-    "trafego-corpos-otimiza-2026-12-22"
+    "antes:avisos-imp-2b-2026-12-26-1345"
    ],
-   "corpo_antes_sha256": "20e843bf4b5878b16e6042c699cd61f214fc8f3f37465047d5fee422d5a79f62",
+   "corpo_antes_sha256": "b7a20997bd767e4e8419f2b88aa8dae22d7a89cfcc263cd926ad318b33751a90",
    "secao_antes_sha256": "1337ca981fbc534fd39580bdd0ac8e0ce0f8c2caf64655766a5e608dbc4d9ed8",
    "fieldData": {
     "atualizado-em": "2026-12-26T12:00:00.000Z"
@@ -38,11 +36,9 @@
    "slug": "ometepe",
    "lingua": "en",
    "base": [
-    "trafego-corpos-otimiza-2026-12-22-0140",
-    "trafego-corpos-otimiza-2026-12-22-0144",
-    "trafego-corpos-otimiza-2026-12-22"
+    "antes:avisos-imp-2b-2026-12-26-1345"
    ],
-   "corpo_antes_sha256": "964ec66d63c8efa2fc9f982f57afaccdb7f3664fd3a9b9c666a7a2a0999aefe3",
+   "corpo_antes_sha256": "09bba7223b74d1ffe8c0fc0a3f64c931c4c6828319a5960743c959b7cdc44048",
    "secao_antes_sha256": "25dfb6024cd54eeb22dfbf3cfdfbd2a9a75c5e2b4938234d85948c5aa1906c8c",
    "fieldData": {
     "atualizado-em": "2026-12-26T12:00:00.000Z"
@@ -68,11 +64,9 @@
    "slug": "ometepe",
    "lingua": "es",
    "base": [
-    "trafego-corpos-otimiza-2026-12-22-0140",
-    "trafego-corpos-otimiza-2026-12-22-0144",
-    "trafego-corpos-otimiza-2026-12-22"
+    "antes:avisos-imp-2b-2026-12-26-1345"
    ],
-   "corpo_antes_sha256": "60ca36a84500928071777e78263377924fa1f34d27d2812dc359f278cd7ee655",
+   "corpo_antes_sha256": "e6e66471c92b27ac1d29ee7132c0536029a16257155a28b37344d1998dcc8012",
    "secao_antes_sha256": "600aedf0abf221fe2c812cae47f36e08ad0f3cf584024d9308f1da5742a270fb",
    "fieldData": {
     "atualizado-em": "2026-12-26T12:00:00.000Z"
@@ -98,11 +92,9 @@
    "slug": "ometepe",
    "lingua": "fr",
    "base": [
-    "trafego-corpos-otimiza-2026-12-22-0140",
-    "trafego-corpos-otimiza-2026-12-22-0144",
-    "trafego-corpos-otimiza-2026-12-22"
+    "antes:avisos-imp-2b-2026-12-26-1345"
    ],
-   "corpo_antes_sha256": "77c8b30318987705e9efdd0b3d2df0a7b30b5478f3ff5acc637b6e85889fea8e",
+   "corpo_antes_sha256": "fb1d82921e4278fc8ae9ea3f8d116afd810a56a15f4aaf16c7fc2bde61a0d452",
    "secao_antes_sha256": "5777ba49e4b4cf2e8aee2f42adb52c401383e8578535ea0f745414a799f9cb67",
    "fieldData": {
     "atualizado-em": "2026-12-26T12:00:00.000Z"
@@ -128,12 +120,9 @@
    "slug": "bjeshket-e-nemuna-national-park",
    "lingua": "pt",
    "base": [
-    "trafego-corpos-otimiza-2026-12-22-0140",
-    "trafego-corpos-otimiza-2026-12-22",
-    "antes:og-destinos-europa-0122",
-    "depois:e63-bjeshket-e-nemuna (SEM BACKUP: talvez nao gravada)"
+    "antes:avisos-imp-2b-2026-12-26-1345"
    ],
-   "corpo_antes_sha256": "dcc8150818725b243e349c01e7d2862729ca4d9c97cf7dc1c697b666dbec771e",
+   "corpo_antes_sha256": "a2e219677dbc10015c153985d46fc38a17c9a6b65d1a7850bd2f0fc13ae2411d",
    "secao_antes_sha256": "1ebe3d1562253ca14b16a55123c9cd42c9a129bf7d0e14c101ee24696a467bbb",
    "fieldData": {
     "atualizado-em": "2026-12-26T12:00:00.000Z"
@@ -159,13 +148,9 @@
    "slug": "bjeshket-e-nemuna-national-park",
    "lingua": "en",
    "base": [
-    "trafego-corpos-otimiza-2026-12-22-0140",
-    "trafego-corpos-otimiza-2026-12-22-0144",
-    "trafego-corpos-otimiza-2026-12-22",
-    "antes:og-destinos-europa-0122",
-    "depois:e63-bjeshket-e-nemuna (SEM BACKUP: talvez nao gravada)"
+    "antes:avisos-imp-2b-2026-12-26-1345"
    ],
-   "corpo_antes_sha256": "506010b328c8c38b38a061a3bb67e2de9f03eda3f9752bffd02bc4fd9cb0704d",
+   "corpo_antes_sha256": "bdcfc2977ed96bc0a98170a2f965676dcbf8e5bc094f302452b5bf02c67987d2",
    "secao_antes_sha256": "b6fc6d696b8c9976bc66a6a3b7d1ffa9172068f96857d843965084facfd8c09e",
    "fieldData": {
     "atualizado-em": "2026-12-26T12:00:00.000Z"
@@ -191,13 +176,9 @@
    "slug": "bjeshket-e-nemuna-national-park",
    "lingua": "es",
    "base": [
-    "trafego-corpos-otimiza-2026-12-22-0140",
-    "trafego-corpos-otimiza-2026-12-22-0144",
-    "trafego-corpos-otimiza-2026-12-22",
-    "antes:og-destinos-europa-0122",
-    "depois:e63-bjeshket-e-nemuna (SEM BACKUP: talvez nao gravada)"
+    "antes:avisos-imp-2b-2026-12-26-1345"
    ],
-   "corpo_antes_sha256": "8a779d9c568418efa4f78dc99a9b1edc591d77b9c8b2db6b650f732a54f13ec5",
+   "corpo_antes_sha256": "81bf9187c228ae580ba3d54f292a5d7f7bca7e13a8173e076cee52aae6a620d8",
    "secao_antes_sha256": "8731641781b2ea01367f63d326c67c9580c0766362acc4feecbc4c874d236012",
    "fieldData": {
     "atualizado-em": "2026-12-26T12:00:00.000Z"
@@ -223,13 +204,9 @@
    "slug": "bjeshket-e-nemuna-national-park",
    "lingua": "fr",
    "base": [
-    "trafego-corpos-otimiza-2026-12-22-0140",
-    "trafego-corpos-otimiza-2026-12-22-0144",
-    "trafego-corpos-otimiza-2026-12-22",
-    "antes:og-destinos-europa-0122",
-    "depois:e63-bjeshket-e-nemuna (SEM BACKUP: talvez nao gravada)"
+    "antes:avisos-imp-2b-2026-12-26-1345"
    ],
-   "corpo_antes_sha256": "c4473714b3f93fbfd20e68e157e050a07a324a0a42ac05d5e6d330371ce1d0aa",
+   "corpo_antes_sha256": "2a6c3fa0df8c64df7aa7c2add679d63b1189d016f14f399535bb5850ecfaacc7",
    "secao_antes_sha256": "7980505ead183a39ac72bb531e5550f2063c6997fffc15fe5855a5e841493390",
    "fieldData": {
     "atualizado-em": "2026-12-26T12:00:00.000Z"

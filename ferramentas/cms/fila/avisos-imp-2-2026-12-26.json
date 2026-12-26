@@ -8,10 +8,7 @@
    "slug": "rocky-mountain-national-park",
    "lingua": "pt",
    "base": [
-    "antes:exploradores-lote1-lugares-2-1721",
-    "antes:exploradores-lote1-lugares-ler-2-1716",
-    "depois:continente-certo",
-    "galeria do lote 03 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "837a2cb22a4f2f2a7e86af0f20c7bb57278f499edb8ca456c13badb8fef5755d",
    "secao_antes_sha256": "01a0d1d08f47a4a38584de9d33e8e79bc0f1858912206a61e917531169d2e424",
@@ -39,10 +36,7 @@
    "slug": "rocky-mountain-national-park",
    "lingua": "en",
    "base": [
-    "antes:exploradores-lote1-lugares-2-1721",
-    "antes:exploradores-lote1-lugares-ler-2-1716",
-    "depois:continente-certo",
-    "galeria do lote 03 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "1ade9123505a220a7b424026903a6d02e5bddb62abab9b51902199c6126ffbd5",
    "secao_antes_sha256": "842f1b2ed8af7912e883e43723125a1a8683951d8e5db56ce96b26f2322de6a3",
@@ -70,10 +64,7 @@
    "slug": "rocky-mountain-national-park",
    "lingua": "es",
    "base": [
-    "antes:exploradores-lote1-lugares-2-1721",
-    "antes:exploradores-lote1-lugares-ler-2-1716",
-    "depois:continente-certo",
-    "galeria do lote 03 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "eb71dfa3bdeec19d7ec1b8323f48c91e91442008a3c7a68992ed0ccb67793224",
    "secao_antes_sha256": "7caef0374f6386df7703757e26f5d77a52f613d093744e1fcdd9a500e159b75e",
@@ -101,10 +92,7 @@
    "slug": "rocky-mountain-national-park",
    "lingua": "fr",
    "base": [
-    "antes:exploradores-lote1-lugares-2-1721",
-    "antes:exploradores-lote1-lugares-ler-2-1716",
-    "depois:continente-certo",
-    "galeria do lote 03 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "662aa94cf6ee2f0eae0237828814d4bb790195d4451bf63222660f189d76a230",
    "secao_antes_sha256": "c4f4c55b273ad0ed1ab829abc302d7c7e133677882b2c07af6c9822ae17640c8",
@@ -132,6 +120,7 @@
    "slug": "komodo-national-park",
    "lingua": "pt",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-ajustes-3"
    ],
    "corpo_antes_sha256": "b7cc6e33786021103eeed30ffc138f3251de0c4cc1afb8d2108e31ac7e034ca8",
@@ -160,6 +149,7 @@
    "slug": "komodo-national-park",
    "lingua": "en",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-ajustes-3"
    ],
    "corpo_antes_sha256": "f6ba0916b8747b856f01318dd0bbaba68be193716707413eeacd66ba27153bb2",
@@ -188,6 +178,7 @@
    "slug": "komodo-national-park",
    "lingua": "es",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-ajustes-3"
    ],
    "corpo_antes_sha256": "0460fa63d804c0213ea4c497679869f03f5fe4eabc5c62b3db36a5e46983ce99",
@@ -216,6 +207,7 @@
    "slug": "komodo-national-park",
    "lingua": "fr",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-ajustes-3"
    ],
    "corpo_antes_sha256": "21fc5dcc889078b33bf0ecdb4a0214529b6c0316d9c857424069e736c28f5434",
@@ -244,6 +236,7 @@
    "slug": "phnom-kulen",
    "lingua": "pt",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-prazos-1"
    ],
    "corpo_antes_sha256": "e9b0a31a4e1314d80d1ec46d9f2d8dc69c6a687bf026790f0692158e5ad947db",
@@ -272,6 +265,7 @@
    "slug": "phnom-kulen",
    "lingua": "en",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-prazos-1"
    ],
    "corpo_antes_sha256": "4e2981d8e0f36caef45bddbd95acd9f48ca10a7810c7cfe469571d8f8d0e35f6",
@@ -300,6 +294,7 @@
    "slug": "phnom-kulen",
    "lingua": "es",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-prazos-1"
    ],
    "corpo_antes_sha256": "cb2bef573526e57a15d5316784c90a11b1220467128e1b1270f369900c9fca97",
@@ -328,6 +323,7 @@
    "slug": "phnom-kulen",
    "lingua": "fr",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-prazos-1"
    ],
    "corpo_antes_sha256": "590eacbba8bda6a71eb952a38a733091df07ef4e3b82d15846ff38547aeead1e",
@@ -356,8 +352,7 @@
    "slug": "picos-de-europa-national-park",
    "lingua": "pt",
    "base": [
-    "depois:correcoes-lote10-2",
-    "galeria do lote 03 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "dcc47d0fe13614773b95b16abb332b1d9d8d18dd97085fb281643ee73041ea6a",
    "secao_antes_sha256": "4edbe185cb375351e8813cf6c56087cc1669574592eb6de80e1c6eb299979e0a",
@@ -385,8 +380,7 @@
    "slug": "picos-de-europa-national-park",
    "lingua": "en",
    "base": [
-    "depois:correcoes-lote10-2",
-    "galeria do lote 03 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "9bca838569e9171458284e7e9b7e39129a51d11e9fe61ee98d755001eefe21ca",
    "secao_antes_sha256": "743ff7e925300b760ee9b183f8ce832ae16188db1f520179a6d132c8d19c63ba",
@@ -414,8 +408,7 @@
    "slug": "picos-de-europa-national-park",
    "lingua": "es",
    "base": [
-    "depois:correcoes-lote10-2",
-    "galeria do lote 03 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "c19b4676aa83cded1812a565ae6ec5001dee37bbd4746527f33feaad0e7e117d",
    "secao_antes_sha256": "23a5db987b19cdace3a622269f548e9b73ac6fdc6932b55d1c483af90d9ff67c",
@@ -443,8 +436,7 @@
    "slug": "picos-de-europa-national-park",
    "lingua": "fr",
    "base": [
-    "depois:correcoes-lote10-2",
-    "galeria do lote 03 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "d95ee311fdf79c562541925f5ea9ca37aba163c247ce90f53c9801dd0a569ff2",
    "secao_antes_sha256": "33b05b44ab23ab4fcfe3c4b9d606ef7a5e383a5657e6a122d4f915afc449f70c",
@@ -472,6 +464,7 @@
    "slug": "sint-eustatius",
    "lingua": "pt",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-leitura2c-3"
    ],
    "corpo_antes_sha256": "30382e6e4c340ae7c451fcd668a580bbe39aae49e9547ef7b51407c7f0c6330b",
@@ -500,6 +493,7 @@
    "slug": "sint-eustatius",
    "lingua": "en",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-leitura2c-3"
    ],
    "corpo_antes_sha256": "359c5f900061105f30876a16e4683d8b2f330116600f04a85272bd273969f1df",
@@ -528,6 +522,7 @@
    "slug": "sint-eustatius",
    "lingua": "es",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-leitura2c-3"
    ],
    "corpo_antes_sha256": "00b0f0c951ad43b2880ac54c0980a8790ab6dc42f1a4eb227af15afaa7a0a2ad",
@@ -556,6 +551,7 @@
    "slug": "sint-eustatius",
    "lingua": "fr",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-leitura2c-3"
    ],
    "corpo_antes_sha256": "2c1a0e3d00c3edd7c8970aa0497d0667e16dcba641646feb4cf557ed9201c1fd",
@@ -584,6 +580,7 @@
    "slug": "sutjeska-national-park",
    "lingua": "pt",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "antes:destinos-foto-dupla-2026-12-24-1918"
    ],
    "corpo_antes_sha256": "cc0a43d232183454a5f21e58d1d5c3e6d58d1abdb70b28cb97b04ba3ab17db97",
@@ -612,6 +609,7 @@
    "slug": "sutjeska-national-park",
    "lingua": "en",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "antes:destinos-foto-dupla-2026-12-24-1918"
    ],
    "corpo_antes_sha256": "c17275908fffcbc7529f761cf93d2643af8ec51d913d54d71ace98cfee8c047d",
@@ -640,6 +638,7 @@
    "slug": "sutjeska-national-park",
    "lingua": "es",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "antes:destinos-foto-dupla-2026-12-24-1918"
    ],
    "corpo_antes_sha256": "ecd4bad923e00143e88a6344ad25eb831ffcbf665a26d221f74df52e012e85de",
@@ -668,6 +667,7 @@
    "slug": "sutjeska-national-park",
    "lingua": "fr",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "antes:destinos-foto-dupla-2026-12-24-1918"
    ],
    "corpo_antes_sha256": "1687e80a5dfecfe5a3c89bd9f4e97ed57d9299a58f6a7e02bee628cc836aa955",
@@ -696,8 +696,7 @@
    "slug": "tre-cime-di-lavaredo-dolomites",
    "lingua": "pt",
    "base": [
-    "depois:correcoes-lote10-1",
-    "galeria do lote 01 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "e269ae85cb17a84de708570dac5c59b2acf1294d8f13dc6eee9cef9036362608",
    "secao_antes_sha256": "9c113ccf63899035c5761ec8d4315e6b6fde317029a84ae90308894a9863dd2f",
@@ -725,8 +724,7 @@
    "slug": "tre-cime-di-lavaredo-dolomites",
    "lingua": "en",
    "base": [
-    "depois:correcoes-lote10-1",
-    "galeria do lote 01 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "02767d8429849ba3ed4895fbc4656fa1cf7faade4158deec4cf01fe6f8b909a1",
    "secao_antes_sha256": "27fffac90f6754e2ae0aed52c6166b0c44a925258f7ce6e3355b23ea6fdf0531",
@@ -754,8 +752,7 @@
    "slug": "tre-cime-di-lavaredo-dolomites",
    "lingua": "es",
    "base": [
-    "depois:correcoes-lote10-1",
-    "galeria do lote 01 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "f554a1a00d9261a6bee20173898276cd85d6859f620fde2463684102e1629b43",
    "secao_antes_sha256": "b1a3b37a113b8507f604a574ce76ff82fb3e50a0b9309b0bc1641478516c0541",
@@ -783,8 +780,7 @@
    "slug": "tre-cime-di-lavaredo-dolomites",
    "lingua": "fr",
    "base": [
-    "depois:correcoes-lote10-1",
-    "galeria do lote 01 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "c903d74242ddcbfe95ab5268b1c16021feb5041d5dd8353625132e0e3a5c14f7",
    "secao_antes_sha256": "02262326298f6b611e3beccc67bc0ce92a194f8ffa72a0a93386652f16e52ce6",
@@ -812,8 +808,7 @@
    "slug": "death-valley",
    "lingua": "pt",
    "base": [
-    "depois:seg-leitura2d-1",
-    "galeria do lote 01 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "8ed4bc8bf12a33e6ac90d726d6eee74e4f9aaae6505bdad90e28f3385d2c4cf4",
    "secao_antes_sha256": "ed848066e781e2600b7172438d6f9b4a36f3c328e43a0986e352ed54aa82687c",
@@ -841,8 +836,7 @@
    "slug": "death-valley",
    "lingua": "en",
    "base": [
-    "depois:seg-leitura2d-1",
-    "galeria do lote 01 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "284595f4ee771072a256745bd0b893a538558a0591c3a38796cbce96482f643e",
    "secao_antes_sha256": "fc8f5460bf3333a31761e835103e5693b0288284f7db4211634d5a0251ddc229",
@@ -870,8 +864,7 @@
    "slug": "death-valley",
    "lingua": "es",
    "base": [
-    "depois:seg-leitura2d-1",
-    "galeria do lote 01 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "e17932e1ed4e4ac6894ecd4edfc33c252666404aa8086992a6b66e47f47caf6c",
    "secao_antes_sha256": "826ecd6e383ef010b46d876d211c9b93b3eaddcbe4c5199ff8a8e923a5b8e5a1",
@@ -899,8 +892,7 @@
    "slug": "death-valley",
    "lingua": "fr",
    "base": [
-    "depois:seg-leitura2d-1",
-    "galeria do lote 01 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "cc7239f18ddca5868eba26d0e43ca49210d724763d227b7c7ed784eeea9de50f",
    "secao_antes_sha256": "2a7cf8854525778c31c726f037b0e6e16714618ef6ba498b6ca1ff3906b9ab65",
@@ -928,6 +920,7 @@
    "slug": "vanoise-national-park",
    "lingua": "pt",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "antes:destinos-foto-dupla-2026-12-24-1918"
    ],
    "corpo_antes_sha256": "3394fc2dbf3c0194b20bf2a75fcfc7e5cf3ff084655445596f7c4c00e7f3e489",
@@ -956,6 +949,7 @@
    "slug": "vanoise-national-park",
    "lingua": "en",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "antes:destinos-foto-dupla-2026-12-24-1918"
    ],
    "corpo_antes_sha256": "4534cfbad5646f89d3ecf77e5f548dbbd7682ed7829ee976add08232eee3a444",
@@ -984,6 +978,7 @@
    "slug": "vanoise-national-park",
    "lingua": "es",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "antes:destinos-foto-dupla-2026-12-24-1918"
    ],
    "corpo_antes_sha256": "9641a7557a865e4a28f0b11b79656e0f1ea552225aa631253c4d073bce2c812e",
@@ -1012,6 +1007,7 @@
    "slug": "vanoise-national-park",
    "lingua": "fr",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "antes:destinos-foto-dupla-2026-12-24-1918"
    ],
    "corpo_antes_sha256": "465672a8a3e7963fbf401b71b4e47419d6d65be2fa02f3e5a56ee33af505da2a",
@@ -1040,6 +1036,7 @@
    "slug": "vavau-tonga",
    "lingua": "pt",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:e134-tonga (SEM BACKUP: talvez nao gravada)"
    ],
    "corpo_antes_sha256": "9346bf3299da43cbbfb6f3e2e569e146db0e6dfbe6373b6581f2939e3ff18808",
@@ -1068,6 +1065,7 @@
    "slug": "vavau-tonga",
    "lingua": "en",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:e134-tonga (SEM BACKUP: talvez nao gravada)"
    ],
    "corpo_antes_sha256": "798b66cac27a7ecbe5568317ceb6f7199494c5adcd19cde0a9efe97a1c3b9356",
@@ -1096,6 +1094,7 @@
    "slug": "vavau-tonga",
    "lingua": "es",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:e134-tonga (SEM BACKUP: talvez nao gravada)"
    ],
    "corpo_antes_sha256": "403fc490da25a4182054c62503cde32e33c23b88917fb88f9f39b9c62d2e75d6",
@@ -1124,6 +1123,7 @@
    "slug": "vavau-tonga",
    "lingua": "fr",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:e134-tonga (SEM BACKUP: talvez nao gravada)"
    ],
    "corpo_antes_sha256": "39acd5cf25af38e60d62adbd90e5b1767f00a505d8dff084623438ea9adca573",
@@ -1152,6 +1152,7 @@
    "slug": "lake-assal",
    "lingua": "pt",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-leitura2-2"
    ],
    "corpo_antes_sha256": "81f4c20fa8d9b43fcf757c46b49bc7ab0c90b31fe23f970ff402faecd80ac1a7",
@@ -1180,6 +1181,7 @@
    "slug": "lake-assal",
    "lingua": "en",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-leitura2-2"
    ],
    "corpo_antes_sha256": "a70cee0b3834588e256aa19ceb97d12a6096f434e672d5d640e22cb6ce1b5421",
@@ -1208,6 +1210,7 @@
    "slug": "lake-assal",
    "lingua": "es",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-leitura2-2"
    ],
    "corpo_antes_sha256": "fb3ca49acede086e42c82b60f2fbcff07f06aeaab8e488f7766608c9047af6b1",
@@ -1236,6 +1239,7 @@
    "slug": "lake-assal",
    "lingua": "fr",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-leitura2-2"
    ],
    "corpo_antes_sha256": "55dea1b22c5b08292ca5560c20a3c088907d6b8d5a42d1ebc7111ffe6fc30b84",
@@ -1264,6 +1268,7 @@
    "slug": "banc-d-arguin-national-park",
    "lingua": "pt",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-leitura2-3"
    ],
    "corpo_antes_sha256": "c0a8bfea4fe75845378e434e99e9cb781edea0ee2fbde844b572669454577ea7",
@@ -1292,6 +1297,7 @@
    "slug": "banc-d-arguin-national-park",
    "lingua": "en",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-leitura2-3"
    ],
    "corpo_antes_sha256": "177609aef1da07a5580928297133843956c726c1f961212cff11f10e194baa85",
@@ -1320,6 +1326,7 @@
    "slug": "banc-d-arguin-national-park",
    "lingua": "es",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-leitura2-3"
    ],
    "corpo_antes_sha256": "d16e3075ed03fb92fd3beda4820c533f227ea8bf0ad3a423b642c0f51ea75eba",
@@ -1348,6 +1355,7 @@
    "slug": "banc-d-arguin-national-park",
    "lingua": "fr",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-leitura2-3"
    ],
    "corpo_antes_sha256": "8f41365b05505ae5c767ee0d2bc3f2bc12726f4cbff4ebef9a9f48328958d52a",
@@ -1376,6 +1384,7 @@
    "slug": "mount-aragats",
    "lingua": "pt",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:e94-mount-aragats (SEM BACKUP: talvez nao gravada)"
    ],
    "corpo_antes_sha256": "83f2b1c83f9ad25d179262d0d205952e4798c1d7d43a7e689697038505cd2930",
@@ -1404,6 +1413,7 @@
    "slug": "mount-aragats",
    "lingua": "en",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:e94-mount-aragats (SEM BACKUP: talvez nao gravada)"
    ],
    "corpo_antes_sha256": "e194f620a168dad381f06c63bb687e2b703c208923755470e97db6c3e0b9add7",
@@ -1432,6 +1442,7 @@
    "slug": "mount-aragats",
    "lingua": "es",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:e94-mount-aragats (SEM BACKUP: talvez nao gravada)"
    ],
    "corpo_antes_sha256": "09b08de4c2c7ce1194ed5fc28e14053d976549b583f12b6e2594a5115862ea36",
@@ -1460,6 +1471,7 @@
    "slug": "mount-aragats",
    "lingua": "fr",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:e94-mount-aragats (SEM BACKUP: talvez nao gravada)"
    ],
    "corpo_antes_sha256": "cc2c8a9a0262a53e0e53862d040f7eb5586285603e467bb4c015d77d9d8c4dff",
@@ -1488,6 +1500,7 @@
    "slug": "anavilhanas",
    "lingua": "pt",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:e225-anavilhanas (SEM BACKUP: talvez nao gravada)",
     "depois:lote8-2 (SEM BACKUP: talvez nao gravada)"
    ],
@@ -1517,6 +1530,7 @@
    "slug": "anavilhanas",
    "lingua": "en",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:e225-anavilhanas (SEM BACKUP: talvez nao gravada)",
     "depois:lote8-2 (SEM BACKUP: talvez nao gravada)"
    ],
@@ -1546,6 +1560,7 @@
    "slug": "anavilhanas",
    "lingua": "es",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:e225-anavilhanas (SEM BACKUP: talvez nao gravada)",
     "depois:lote8-2 (SEM BACKUP: talvez nao gravada)"
    ],
@@ -1575,6 +1590,7 @@
    "slug": "anavilhanas",
    "lingua": "fr",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:e225-anavilhanas (SEM BACKUP: talvez nao gravada)",
     "depois:lote8-2 (SEM BACKUP: talvez nao gravada)"
    ],
@@ -1604,6 +1620,7 @@
    "slug": "azores",
    "lingua": "pt",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-leitura2c-2"
    ],
    "corpo_antes_sha256": "8fb2f947ee1b1ee6984d38297037fd35f76f15bae2281fd17e7670116932db52",
@@ -1632,6 +1649,7 @@
    "slug": "azores",
    "lingua": "en",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-leitura2c-2"
    ],
    "corpo_antes_sha256": "ce0821dc474398784f72a021680a1c5b1981d7e357986b33e46fbbd6edf80dd5",
@@ -1660,6 +1678,7 @@
    "slug": "azores",
    "lingua": "es",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-leitura2c-2"
    ],
    "corpo_antes_sha256": "03973522e78c67ec117063602e3ffc6317c00694f9d1bd25490f15251c31952a",
@@ -1688,6 +1707,7 @@
    "slug": "azores",
    "lingua": "fr",
    "base": [
+    "antes:avisos-imp-2-2026-12-26-1343",
     "depois:seg-leitura2c-2"
    ],
    "corpo_antes_sha256": "75b4b5f78eaa1bdb0bf3fd7df8bc795b30cbc682642c852da213453f918839f2",
@@ -1716,10 +1736,7 @@
    "slug": "bariloche-nahuel-huapi",
    "lingua": "pt",
    "base": [
-    "antes:exploradores-lote2-lugares-1751",
-    "antes:exploradores-lote2-lugares-ler-1745",
-    "depois:continente-certo",
-    "galeria do lote 01 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "2cad43a58dbc49aa9f68cf0fa49f4e77bdef3a8d1e40072b0abf44936fb4a921",
    "secao_antes_sha256": "eaeb368526baf79df36b0aae38a7e32747c6b545a51a724cccbd622e140856d3",
@@ -1747,10 +1764,7 @@
    "slug": "bariloche-nahuel-huapi",
    "lingua": "en",
    "base": [
-    "antes:exploradores-lote2-lugares-1751",
-    "antes:exploradores-lote2-lugares-ler-1745",
-    "depois:continente-certo",
-    "galeria do lote 01 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "f04710f66a053c452f35fcc0c066bf013ad231a4f28b3f1c1e95a7be8f11b152",
    "secao_antes_sha256": "6e9f6f2211573f71cdef1f6867ac20d8834b5fc226fe65f2f270723b8aba927a",
@@ -1778,10 +1792,7 @@
    "slug": "bariloche-nahuel-huapi",
    "lingua": "es",
    "base": [
-    "antes:exploradores-lote2-lugares-1751",
-    "antes:exploradores-lote2-lugares-ler-1745",
-    "depois:continente-certo",
-    "galeria do lote 01 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "59bf5a9b89e3ce5b01cfe5d92391bbcc38956636abb29d56a2e755674e3c9365",
    "secao_antes_sha256": "daadee630dae7c8f6d2bde2c48b6bbba48d9cb2ebfa9d468cf15752850d4d62d",
@@ -1809,10 +1820,7 @@
    "slug": "bariloche-nahuel-huapi",
    "lingua": "fr",
    "base": [
-    "antes:exploradores-lote2-lugares-1751",
-    "antes:exploradores-lote2-lugares-ler-1745",
-    "depois:continente-certo",
-    "galeria do lote 01 refeita"
+    "antes:avisos-imp-2-2026-12-26-1343"
    ],
    "corpo_antes_sha256": "2b23f8f6a2a7733cf0dcfeb84e9886d0ea503bab160641bbebbf9c6f9eef9861",
    "secao_antes_sha256": "07fbcf984ae36085b8e7e7a6a3661c7cbf12ce37c10933a9909436721db20bb2",
