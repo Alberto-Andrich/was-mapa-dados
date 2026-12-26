@@ -1,0 +1,488 @@
+tipo,pagina,situacao,desenho,onde_esta,pontos_no_interativo,rotas_no_interativo,falta_no_interativo,lote,observacao
+destinos,/destinations/aconcagua,os dois,lugar-mapa-aconcagua.svg,Webflow,11,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/alaska,os dois,lugar-mapa-alaska.svg,Webflow,9,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/aleutian-islands,os dois,lugar-mapa-aleutian-islands.svg,Webflow,8,1,lugar: Atka,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/annapurna-i,os dois,lugar-mapa-annapurna-i.svg,Webflow,13,3,rota: trilha de Pokhara ao campo-base do Annapurna,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/antarctic-peninsula,os dois,lugar-mapa-peninsula-antartica.svg,Webflow,12,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/azores,os dois,lugar-mapa-acores.svg,Webflow,8,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/bali,os dois,lugar-mapa-bali.svg,Webflow,13,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/banff-national-park,os dois,banff-mapa-was.svg,Webflow,12,1,lugar: estradas Trans-Canada e Bow Valley Parkway,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/bering-strait,os dois,lugar-mapa-bering-strait.svg,Webflow,7,2,,2,comparado só com a descrição do desenho
+destinos,/destinations/blue-grotto-capri,os dois,lugar-mapa-blue-grotto-capri.svg,Webflow,5,0,"lugar: Villa Jovis, Sorrento, Punta Campanella",2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/broad-peak,os dois,lugar-mapa-broad-peak.svg,Webflow,12,3,rota: trekking de Skardu a Concordia e saída por Hushe,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/bwindi-mountain-gorillas,os dois,lugar-mapa-bwindi.svg,Webflow,10,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/canaima-national-park,os dois,canaima-mapa-was.svg,Webflow,12,2,,2,comparado só com a descrição do desenho
+destinos,/destinations/cape-chelyuskin,os dois,lugar-mapa-cape-chelyuskin.svg,Webflow,6,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/cape-horn,os dois,lugar-mapa-cabo-horn.svg,Webflow,6,0,"lugar: canal Beagle, ilha Navarino",2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/cape-town,os dois,lugar-mapa-cape-town.svg,Webflow,12,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/cappadocia-hot-air-balloons,os dois,lugar-mapa-capadocia.svg,Webflow,9,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/carlsbad-caverns,os dois,lugar-mapa-carlsbad-caverns.svg,Webflow,4,0,lugar: estrada US 62/180,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/carstensz-pyramid,os dois,lugar-mapa-carstensz.svg,Webflow,5,0,rota: voo de helicóptero desde Timika,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/caves-of-drach,os dois,lugar-mapa-caves-of-drach.svg,Webflow,4,0,"lugar: Sa Coma, s’Illot, Cala Anguila, Cala Varques",2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/chapada-diamantina-national-park,os dois,chapada-mapa-regiao.svg,Webflow,23,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/chapada-dos-veadeiros-national-park,os dois,veadeiros-mapa-regiao.svg; veadeiros-mapa-trilhas.svg,Webflow,26,2,,2,comparado só com a descrição do desenho
+destinos,/destinations/cho-oyu,os dois,lugar-mapa-cho-oyu.svg,Webflow,10,3,"rota: trekking de Lukla a Gokyo, Renjo La e Thame",2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/churchill-manitoba,os dois,lugar-mapa-churchill.svg,Webflow,5,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/corcovado-national-park,os dois,corcovado-mapa-was.svg,Webflow,12,6,,2,comparado só com a descrição do desenho
+destinos,/destinations/denali-national-park-and-preserve,os dois,denali-mapa-was.svg,Webflow,12,2,,2,comparado só com a descrição do desenho
+destinos,/destinations/dhaulagiri,os dois,lugar-mapa-dhaulagiri.svg,Webflow,15,3,rota: circuito de Darbang a Marpha e trilha do Kali Gandaki,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/drake-passage,os dois,lugar-mapa-passagem-drake.svg,Webflow,4,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/eisriesenwelt,os dois,lugar-mapa-eisriesenwelt.svg,Webflow,3,0,"lugar: rio Salzach, Tennengebirge",2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/erta-ale,os dois,lugar-mapa-erta-ale.svg,Webflow,6,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/etosha-national-park,os dois,etosha-mapa-was.svg,Webflow,18,2,,2,comparado só com a descrição do desenho
+destinos,/destinations/fernando-de-noronha-marine-national-park,os dois,noronha-mapa.svg,Webflow,19,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/fimmvorduhals-eyjafjallajokull,os dois,lugar-mapa-eyjafjallajokull.svg,Webflow,5,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/fiordland-national-park,os dois,lugar-mapa-fiord.svg,Webflow,10,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/frasassi-caves,os dois,lugar-mapa-frasassi-caves.svg,Webflow,4,0,"lugar: rios Sentino e Esino, Sassoferrato, Serra San Quirico",2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/galapagos-national-park,os dois,galapagos-mapa-was.svg,Webflow,9,3,,2,comparado só com a descrição do desenho
+destinos,/destinations/gasherbrum-i,os dois,lugar-mapa-gasherbrum-i.svg,Webflow,12,3,rota: trekking de Skardu a Concordia e saída por Hushe,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/grand-canyon-national-park,os dois,grand-canyon-mapa-was.svg,Webflow,16,4,,2,comparado só com a descrição do desenho
+destinos,/destinations/great-barrier-reef-marine-park,os dois,lugar-mapa-gbr.svg,Webflow,13,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/gunung-mulu-national-park,os dois,lugar-mapa-mulu.svg,Webflow,7,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/hang-son-doong,os dois,lugar-mapa-son-doong.svg,Webflow,6,1,rota: caminhada da estrada 20 por Ban Đoòng e Hang Én,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/hekla,os dois,lugar-mapa-hekla.svg,Webflow,4,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/iguazu-national-park,os dois,iguacu-mapa-regiao.svg; iguacu-mapa-trilhas.svg; iguacu-mapa-quedas.svg,Webflow,22,0,rota: traçado das trilhas dos dois parques,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/itatiaia-national-park,os dois,itatiaia-mapa.svg,Webflow,15,2,,2,comparado só com a descrição do desenho
+destinos,/destinations/jalapao-state-park,os dois,lugar-mapa-jalapao.svg,Webflow,4,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/k2,os dois,lugar-mapa-k2.svg,Webflow,9,3,rota: trekking de Skardu a Concordia e saída por Hushe; Paiju e Urdukas,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/kakadu-national-park,os dois,lugar-mapa-kakadu.svg,Webflow,12,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/kangchenjunga,os dois,lugar-mapa-kangchenjunga.svg,Webflow,10,3,"rota: trekking de Taplejung aos dois campos-base; Kambachen, Lhonak e Tseram",2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/kawah-ijen,os dois,lugar-mapa-ijen.svg,Webflow,4,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/kaziranga-national-park,os dois,mapa-kaziranga.svg,Webflow,7,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/kgari,os dois,reserva-1.0.0.svg,Worker,4,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/kilauea,os dois,lugar-mapa-kilauea.svg,Webflow,8,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/kilimanjaro-national-park,os dois,kilimanjaro-mapa-was.svg,Webflow,17,4,,2,comparado só com a descrição do desenho
+destinos,/destinations/komodo-national-park,os dois,lugar-mapa-komodo.svg,Webflow,10,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/krakatoa,os dois,lugar-mapa-krakatoa.svg,Webflow,4,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/kruger-national-park,os dois,kruger-mapa-was.svg,Webflow,19,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/lencois-maranhenses-national-park,os dois,lencois-mapa-regiao.svg,Webflow,14,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/lhotse,os dois,lugar-mapa-lhotse.svg,Webflow,10,3,rota: trekking de Lukla a Chhukung,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/los-glaciares-national-park,os dois,los-glaciares-mapa-was.svg,Webflow,10,5,,2,comparado só com a descrição do desenho
+destinos,/destinations/makalu,os dois,lugar-mapa-makalu.svg,Webflow,10,3,rota: trekking de Tumlingtar ao campo-base,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/mammoth-cave,os dois,lugar-mapa-mammoth-cave.svg,Webflow,6,0,"lugar: rios Green e Nolin, Diamond Caverns",2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/manaslu,os dois,lugar-mapa-manaslu.svg,Webflow,16,3,rota: circuito de Arughat a Dharapani; vale de Tsum,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/manu-national-park,os dois,manu-mapa-was.svg,Webflow,10,1,lugar: estrada de Cusco a Atalaya,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/marquesas-islands,os dois,lugar-mapa-marquesas-islands.svg,Webflow,10,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/milford-track,os dois,lugar-mapa-milford-track.svg,Webflow,12,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/moremi-game-reserve,os dois,moremi-mapa-was.svg,Webflow,11,6,,2,comparado só com a descrição do desenho
+destinos,/destinations/mount-bromo,os dois,lugar-mapa-bromo.svg,Webflow,7,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/mount-etna,os dois,lugar-mapa-etna.svg,Webflow,8,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/mount-everest,os dois,lugar-mapa-everest.svg,Webflow,10,0,rota: caminho do trekking e as rotas ao cume,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/mount-kosciuszko,os dois,lugar-mapa-kosciuszko.svg,Webflow,11,2,"rota: caminhadas de Thredbo e Charlotte Pass; Rawson Pass, lago Cootapatamba e Blue Lake",2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/mount-nyiragongo,os dois,lugar-mapa-nyiragongo.svg,Webflow,5,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/mount-pico,os dois,lugar-mapa-pico.svg,Webflow,7,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/mount-rinjani,os dois,lugar-mapa-rinjani.svg,Webflow,5,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/mount-teide,os dois,lugar-mapa-teide.svg,Webflow,9,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/mount-vesuvius,os dois,lugar-mapa-vesuvio.svg,Webflow,7,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/mount-yasur,os dois,lugar-mapa-yasur.svg,Webflow,5,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/murmansk,os dois,lugar-mapa-murmansk.svg,Webflow,5,2,,2,comparado só com a descrição do desenho
+destinos,/destinations/nanga-parbat,os dois,lugar-mapa-nanga-parbat.svg,Webflow,10,3,rota: caminhos a Fairy Meadows e ao campo-base Rupal,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/new-caledonia,os dois,lugar-mapa-new-caledonia.svg,Webflow,9,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/northeast-greenland-national-park,os dois,groenlandia-mapa-was.svg; groenlandia-fiordes-mapa-was.svg,Webflow,11,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/northeast-passage,os dois,lugar-mapa-northeast-passage.svg,Webflow,8,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/northwest-passage,os dois,pnw-mapa-rotas.svg,Webflow,7,2,,2,comparado só com a descrição do desenho
+destinos,/destinations/ojos-del-salado,os dois,lugar-mapa-ojos-del-salado.svg,Webflow,12,3,rota: Rutas 31 e 60 e refúgio Tejos,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/ol-doinyo-lengai,os dois,lugar-mapa-lengai.svg,Webflow,1,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/panama-canal,os dois,lugar-mapa-panama-canal.svg,Webflow,12,2,,2,comparado só com a descrição do desenho
+destinos,/destinations/pantanal-matogrossense-national-park,os dois,pantanal-mapa.svg,Webflow,6,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/piton-de-la-fournaise,os dois,lugar-mapa-fournaise.svg,Webflow,6,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/plitvice-lakes-national-park,os dois,plitvice-mapa-was.svg,Webflow,4,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/port-lockroy,os dois,lugar-mapa-port-lockroy.svg,Webflow,8,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/postojna-cave,os dois,lugar-mapa-postojna-cave.svg,Webflow,4,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/raja-ampat,os dois,lugar-mapa-raja-ampat.svg,Webflow,8,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/sagarmatha-national-park,os dois,sagarmatha-mapa-was.svg,Webflow,19,7,,2,comparado só com a descrição do desenho
+destinos,/destinations/sakurajima,os dois,lugar-mapa-sakurajima.svg,Webflow,3,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/salvador,os dois,lugar-mapa-salvador.svg,Webflow,8,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/santorini-volcano,os dois,lugar-mapa-santorini.svg,Webflow,6,0,lugar: Nea Kameni,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/sarek-national-park,os dois,sarek-mapa-was.svg,Webflow,5,2,,2,comparado só com a descrição do desenho
+destinos,/destinations/serengeti-national-park,os dois,serengeti-mapa-was.svg,Webflow,10,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/serra-da-capivara-national-park,os dois,capivara-mapa.svg,Webflow,8,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/skocjan-caves,os dois,lugar-mapa-skocjan-caves.svg,Webflow,5,0,"lugar: rio Reka, Famlje",2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/sri-lanka,os dois,lugar-mapa-sri-lanka.svg,Webflow,11,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/ss-thistlegorm,os dois,lugar-mapa-thistlegorm.svg,Webflow,6,0,lugar: Ras Mohammed,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/stromboli,os dois,lugar-mapa-stromboli.svg,Webflow,8,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/suez-canal,os dois,lugar-mapa-suez-canal.svg,Webflow,6,2,,2,comparado só com a descrição do desenho
+destinos,/destinations/tahiti,os dois,lugar-mapa-tahiti.svg,Webflow,10,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/timanfaya-national-park,os dois,lugar-mapa-timanfaya.svg,Webflow,6,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/torres-del-paine-national-park,os dois,torres-del-paine-mapa-was.svg,Webflow,16,5,,2,comparado só com a descrição do desenho
+destinos,/destinations/torres-strait,os dois,lugar-mapa-torres-strait.svg,Webflow,9,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/uluru-kata-tjuta-national-park,os dois,lugar-mapa-uluru.svg,Webflow,8,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/ushuaia,os dois,lugar-mapa-ushuaia.svg,Webflow,11,5,,2,comparado só com a descrição do desenho
+destinos,/destinations/utqiagvik,os dois,lugar-mapa-utqiagvik.svg,Webflow,3,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/valdes-peninsula,os dois,lugar-mapa-valdes.svg,Webflow,7,0,lugar: Punta Cantor,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/vatnajokull-national-park,os dois,vatnajokull-mapa-was.svg,Webflow,11,3,,2,comparado só com a descrição do desenho
+destinos,/destinations/vernadsky-station,os dois,lugar-mapa-vernadsky.svg,Webflow,6,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/villarrica-volcano,os dois,lugar-mapa-villarrica.svg,Webflow,6,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/vinson-massif,os dois,lugar-mapa-vinson.svg,Webflow,6,0,rota: rota normal; geleira Branscomb,2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/virunga-national-park,os dois,lugar-mapa-virunga.svg,Webflow,12,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/wadi-rum-protected-area,os dois,lugar-mapa-wadirum.svg,Webflow,9,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/waitomo-caves,os dois,lugar-mapa-waitomo-caves.svg,Webflow,5,0,"lugar: Glowworm Cave, Aranui",2 e 3,comparado só com a descrição do desenho
+destinos,/destinations/wrangel-island,os dois,lugar-mapa-wrangel-island.svg,Webflow,4,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/yellowstone-national-park,os dois,yellowstone-mapa-was.svg,Webflow,18,0,,2,comparado só com a descrição do desenho
+destinos,/destinations/yemen,os dois,lugar-mapa-yemen.svg,Webflow,11,1,,2,comparado só com a descrição do desenho
+destinos,/destinations/yosemite-national-park,os dois,yosemite-mapa-was.svg,Webflow,18,2,,2,comparado só com a descrição do desenho
+destinos,/destinations/zhangjiajie-national-forest-park,os dois,lugar-mapa-zhangjiajie.svg,Webflow,12,0,,2,comparado só com a descrição do desenho
+exploradores,/explorers/abdullah-susi,os dois,abdullah-susi-mapa-pt.svg,Worker,5,1,,2,comparado com o SVG
+exploradores,/explorers/abel-tasman,os dois,abel-tasman-mapa.svg,Webflow,7,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/ada-blackjack,os dois,ada-blackjack-mapa-pt.svg,Worker,7,1,,2,comparado com o SVG
+exploradores,/explorers/ada-rogato,os dois,ada-rogato-mapa-pt.svg,Worker,6,1,,2,comparado com o SVG
+exploradores,/explorers/adrien-de-gerlache,os dois,gerlache-mapa-pt.svg,Webflow,7,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/ahmed-gabr,os dois,ahmed-gabr-mapa-pt.svg,Worker,2,0,,2,comparado com o SVG
+exploradores,/explorers/ahmed-hassanein,só desenho,ahmed-hassanein-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/aime-bonpland,os dois,aime-bonpland-pt.svg,Worker,7,2,,2,comparado com o SVG
+exploradores,/explorers/al-biruni,só desenho,al-biruni-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/alan-eustace,os dois,alan-eustace-mapa-pt.svg,Worker,4,0,,2,comparado com o SVG
+exploradores,/explorers/alberto-de-agostini,os dois,alberto-de-agostini-mapa-pt.svg,Webflow,6,1,,2,comparado só com a descrição do desenho
+exploradores,/explorers/alberto-santos-dumont,os dois,santosdumont-mapa.svg,Webflow,8,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/aleixo-belov,os dois,belov-mapa-pt.svg,Webflow,16,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/aleksander-doba,os dois,aleksander-doba-mapa-pt.svg,Worker,9,3,,2,comparado com o SVG
+exploradores,/explorers/alexander-von-frantzius,os dois,cr-frantzius-mapa-pt-1600.webp,Worker,7,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/alexander-von-humboldt,os dois,humboldt-mapa.svg,Webflow,12,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/alexandre-rodrigues-ferreira,os dois,alexandre-rodrigues-ferreira-mapa-pt.svg,Worker,6,4,,2,comparado com o SVG
+exploradores,/explorers/alexei-leonov,os dois,alexei-leonov-mapa-pt.svg,Worker,7,0,,2,comparado com o SVG
+exploradores,/explorers/alexey-molchanov,os dois,alexey-molchanov-mapa-pt.svg,Worker,6,0,,2,comparado com o SVG
+exploradores,/explorers/alfred-russel-wallace,os dois,wallace-mapa.svg,Webflow,8,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/alfred-wegener,os dois,wegener-mapa-pt.svg,Webflow,6,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/ali-wallace,só desenho,ali-wallace-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/alonso-de-hojeda,só desenho,alonso-de-hojeda-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/alvar-nunez-cabeza-de-vaca,os dois,alvar-nunez-cabeza-de-vaca-mapa-pt.svg,Worker,7,5,,2,comparado com o SVG
+exploradores,/explorers/amelia-earhart,os dois,earhart-mapa.svg,Webflow,14,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/amerigo-vespucci,os dois,americo-vespucio-mapa.svg,Webflow,11,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/amyr-klink,os dois,klink-mapa.svg,Webflow,7,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/andrew-irvine,os dois,andrew-irvine-mapa-pt.svg,Worker,5,0,,2,comparado com o SVG
+exploradores,/explorers/ang-tharkay,os dois,ang-tharkay-mapa-pt.svg,Worker,6,0,,2,comparado com o SVG
+exploradores,/explorers/annette-laming-emperaire,só desenho,annette-laming-emperaire-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/annie-smith-peck,os dois,annie-smith-peck-mapa-pt.svg,Worker,7,2,,2,comparado com o SVG
+exploradores,/explorers/antoine-de-saint-exupery,os dois,sx-mapa-aeropostale.svg,Webflow,12,6,,2,comparado só com a descrição do desenho
+exploradores,/explorers/arnarulunnguaq,os dois,arnarulunnguaq-mapa-pt.svg,Worker,5,2,,2,comparado com o SVG
+exploradores,/explorers/auda-abu-tayi,os dois,auda-abu-tayi-mapa-pt.svg,Webflow,9,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/auguste-mariette,só desenho,auguste-mariette-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/auguste-piccard,os dois,piccard-mapa.svg,Webflow,10,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/augusto-ruschi,os dois,ruschi-mapa.svg,Webflow,3,0,,2,comparado só com a descrição do desenho
+exploradores,/explorers/barao-de-langsdorff,os dois,barao-de-langsdorff-mapa-pt.svg,Worker,6,1,,2,comparado com o SVG
+exploradores,/explorers/bartolomeu-dias,os dois,dias-mapa-boa-esperanca.svg,Webflow,7,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/bertrand-piccard,os dois,bertrand-piccard-mapa-pt.svg,Worker,5,0,,2,comparado com o SVG
+exploradores,/explorers/beryl-markham,os dois,beryl-markham-mapa-pt.svg,Worker,4,2,,2,comparado com o SVG
+exploradores,/explorers/bessie-coleman,os dois,bessie-coleman-mapa-pt.svg,Worker,10,0,,2,comparado com o SVG
+exploradores,/explorers/bill-stone,os dois,bill-stone-mapa-pt.svg,Worker,5,4,,2,comparado com o SVG
+exploradores,/explorers/borge-ousland,os dois,ousland-mapa-artico.svg; ousland-mapa-antartida.svg,Webflow,7,5,,2,comparado só com a descrição do desenho
+exploradores,/explorers/brian-jones,os dois,brian-jones-mapa-pt.svg,Worker,5,0,,2,comparado com o SVG
+exploradores,/explorers/bruce-heezen,os dois,bruce-heezen-mapa-pt.svg,Worker,7,0,,2,comparado com o SVG
+exploradores,/explorers/candido-rondon,os dois,rondon-mapa-telegrafo-roosevelt.svg,Webflow,13,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/carl-von-martius,os dois,martius-mapa.svg,Webflow,12,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/carsten-borchgrevink,os dois,borchgrevink-mapa-pt.svg,Webflow,5,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/charles-darwin,os dois,darwin-mapa-rota-beagle.svg; darwin-mapa-america-do-sul.svg,Webflow,32,5,,2,comparado só com a descrição do desenho
+exploradores,/explorers/charles-francis-hall,os dois,hall-mapa-pt.svg,Webflow,5,5,,2,comparado só com a descrição do desenho
+exploradores,/explorers/charles-lindbergh,os dois,lindbergh-mapa.svg,Webflow,8,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/chris-bonington,os dois,bonington-mapa-pt.svg,Webflow,9,0,,2,comparado só com a descrição do desenho
+exploradores,/explorers/christopher-columbus,os dois,cristovao-colombo-mapa.svg,Webflow,11,5,,2,comparado só com a descrição do desenho
+exploradores,/explorers/couto-de-magalhaes,os dois,couto-de-magalhaes-mapa-pt.svg,Worker,8,2,,2,comparado com o SVG
+exploradores,/explorers/daniel-boone,os dois,daniel-boone-mapa-pt.svg,Webflow,7,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/daniel-janzen,os dois,cr-janzen-mapa-pt-1600.webp,Worker,7,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/david-livingstone,os dois,david-livingstone-mapa.svg,Webflow,10,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/dersu-uzala,os dois,dersu-uzala-mapa-pt.svg,Worker,4,1,,2,comparado com o SVG
+exploradores,/explorers/didier-daurat,os dois,daurat-mapa-pt.svg,Webflow,10,5,,2,comparado só com a descrição do desenho
+exploradores,/explorers/don-walsh,os dois,don-walsh-mapa-pt.svg,Worker,5,1,,2,comparado com o SVG
+exploradores,/explorers/dorothy-garrod,só desenho,dorothy-garrod-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/douglas-mawson,os dois,mawson-mapa.svg,Webflow,7,5,,2,comparado só com a descrição do desenho
+exploradores,/explorers/duarte-pacheco-pereira,só desenho,duarte-pacheco-pereira-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/edmund-hillary,os dois,edmund-hillary-mapa-pt.svg,Worker,3,0,,2,comparado com o SVG
+exploradores,/explorers/edouard-alfred-martel,os dois,edouard-alfred-martel-mapa.svg,Webflow,9,0,,2,comparado só com a descrição do desenho
+exploradores,/explorers/edward-whymper,os dois,edward-whymper-mapa-pt.svg,Worker,8,0,,2,comparado com o SVG
+exploradores,/explorers/ejnar-mikkelsen,os dois,grl-mapa-expedicoes.svg,Webflow,5,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/ella-maillart,os dois,ella-maillart-mapa.svg,Webflow,10,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/emil-racovita,só desenho,emil-racovita-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/emilie-snethlage,os dois,emilie-snethlage-mapa-pt.svg,Worker,7,1,,2,comparado com o SVG
+exploradores,/explorers/eric-shipton,os dois,shipton-mapa-pt.svg,Webflow,8,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/ernest-shackleton,os dois,shackleton-mapa-endurance.svg,Webflow,6,5,,2,comparado só com a descrição do desenho
+exploradores,/explorers/estevanico,os dois,estevanico-mapa-pt.svg,Worker,6,2,,2,comparado com o SVG
+exploradores,/explorers/euclides-da-cunha,os dois,euclides-da-cunha-mapa-pt.svg,Worker,5,1,,2,comparado com o SVG
+exploradores,/explorers/fabian-von-bellingshausen,os dois,bellingshausen-mapa-pt.svg,Webflow,9,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/faisal-i,os dois,faisal-i-mapa-pt.svg,Webflow,10,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/fanny-bullock-workman,os dois,fanny-bullock-workman-mapa-pt.svg,Worker,8,0,,2,comparado com o SVG
+exploradores,/explorers/felicity-aston,os dois,felicity-aston-mapa-pt.svg,Worker,5,1,,2,comparado com o SVG
+exploradores,/explorers/ferdinand-hayden,os dois,hayden-mapa-pt.svg,Webflow,9,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/ferdinand-magellan,os dois,mag-mapa-circum-navegacao.svg,Webflow,8,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/fernao-dias-pais,os dois,fernao-dias-mapa-pt-1600.webp,Worker,11,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/fernao-mendes-pinto,os dois,fernao-mendes-pinto-mapa.svg,Webflow,10,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/florence-dixie,os dois,florence-dixie-mapa-pt.svg,Webflow,3,1,,2,comparado só com a descrição do desenho
+exploradores,/explorers/francis-drake,os dois,francis-drake-mapa.svg,Webflow,7,1,,2,comparado só com a descrição do desenho
+exploradores,/explorers/francisco-de-orellana,os dois,francisco-de-orellana-mapa.svg,Webflow,6,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/francisco-moreno,os dois,moreno-mapa-pt.svg,Webflow,8,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/francisco-pizarro,os dois,francisco-pizarro-mapa-pt.svg,Worker,6,1,,2,comparado com o SVG
+exploradores,/explorers/francois-gabart,os dois,francois-gabart-mapa-pt.svg,Worker,5,0,,2,comparado com o SVG
+exploradores,/explorers/frank-hurley,os dois,hurley-mapa-pt.svg,Webflow,8,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/frank-wild,os dois,wild-mapa-pt.svg,Webflow,7,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/frank-worsley,os dois,worsley-mapa-pt.svg,Webflow,6,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/freya-stark,os dois,freya-stark-mapa-pt.svg,Worker,10,0,,2,comparado com o SVG
+exploradores,/explorers/fridtjof-nansen,os dois,nansen-mapa.svg,Webflow,11,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/gaspar-corte-real,os dois,gaspar-corte-real-mapa.svg,Webflow,5,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/george-mallory,os dois,george-mallory-mapa-pt.svg,Worker,5,0,,2,comparado com o SVG
+exploradores,/explorers/george-vancouver,os dois,cr-vancouver-mapa-pt-1600.webp,Worker,14,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/gertrude-bell,os dois,gertrude-bell-mapa.svg,Webflow,10,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/gertrude-ederle,os dois,gertrude-ederle-mapa-pt.svg,Worker,4,1,,2,comparado com o SVG
+exploradores,/explorers/ghulam-rassul-galwan,os dois,ghulam-rassul-galwan-mapa-pt.svg,Worker,5,2,,2,comparado com o SVG
+exploradores,/explorers/gil-gonzalez-davila,os dois,cr-gilgonzalez-mapa-pt-1600.webp,Worker,8,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/hans-hendrik,os dois,hans-hendrik-mapa-pt.svg,Worker,8,1,,2,comparado com o SVG
+exploradores,/explorers/hans-meyer,os dois,meyer-mapa-v2-pt.svg,Webflow,7,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/hasekura-tsunenaga,os dois,hasekura-tsunenaga-mapa-pt.svg,Worker,7,2,,2,comparado com o SVG
+exploradores,/explorers/henri-coudreau,os dois,coudreau-mapa.svg,Webflow,11,6,,2,comparado só com a descrição do desenho
+exploradores,/explorers/henri-guillaumet,os dois,guillaumet-mapa-andes.svg,Webflow,7,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/henri-pittier,os dois,cr-pittier-mapa-pt-1600.webp,Worker,7,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/henry-hudson,os dois,hudson-mapa-pt.svg,Webflow,7,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/henry-morton-stanley,os dois,henry-morton-stanley-mapa.svg,Webflow,8,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/henry-walter-bates,os dois,bates-mapa.svg,Webflow,6,1,,2,comparado só com a descrição do desenho
+exploradores,/explorers/hercule-florence,os dois,hercule-florence-mapa-pt.svg,Worker,8,1,,2,comparado com o SVG
+exploradores,/explorers/hermann-buhl,os dois,hermann-buhl-mapa-pt.svg,Worker,5,0,,2,comparado com o SVG
+exploradores,/explorers/hernando-de-soto,os dois,hernando-de-soto-mapa.svg,Webflow,8,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/hiram-bingham,os dois,hiram-bingham-mapa-pt.svg,Worker,6,2,,2,comparado com o SVG
+exploradores,/explorers/hjalmar-johansen,os dois,hjalmar-johansen-pt.svg,Worker,5,2,,2,comparado com o SVG
+exploradores,/explorers/hudson-stuck,os dois,hudson-stuck-mapa-pt.svg,Worker,5,1,,2,comparado com o SVG
+exploradores,/explorers/hyecho,os dois,hyecho-mapa-pt.svg,Worker,8,1,,2,comparado com o SVG
+exploradores,/explorers/ibn-battuta,os dois,ibn-battuta-mapa.svg,Webflow,13,6,,2,comparado só com a descrição do desenho
+exploradores,/explorers/ida-pfeiffer,só desenho,ida-pfeiffer-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/isabel-godin-des-odonais,os dois,isabel-godin-des-odonais-mapa-pt.svg,Worker,7,1,,2,comparado com o SVG
+exploradores,/explorers/isabella-bird,os dois,isabella-bird-mapa-pt.svg,Worker,10,0,,2,comparado com o SVG
+exploradores,/explorers/isabelle-eberhardt,os dois,isabelle-eberhardt-mapa.svg,Webflow,9,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/jackey-jackey,os dois,jackey-jackey-mapa-pt.svg,Worker,6,1,,2,comparado com o SVG
+exploradores,/explorers/jacques-cartier,os dois,jacques-cartier-mapa.svg,Webflow,5,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/jacques-cousteau,os dois,cousteau-mapa.svg,Webflow,9,1,,2,comparado só com a descrição do desenho
+exploradores,/explorers/james-bruce,os dois,james-bruce-mapa-pt.svg,Webflow,15,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/james-chuma,os dois,james-chuma-mapa-pt.svg,Worker,5,1,,2,comparado com o SVG
+exploradores,/explorers/james-clark-ross,os dois,jcross-mapa-pt.svg,Webflow,11,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/james-cook,os dois,cook-mapa.svg,Webflow,12,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/james-weddell,os dois,james-weddell-pt.svg,Worker,6,1,,2,comparado com o SVG
+exploradores,/explorers/jane-goodall,os dois,goodall-mapa.svg,Webflow,5,1,,2,comparado só com a descrição do desenho
+exploradores,/explorers/jean-mermoz,os dois,mermoz-mapa-atlantico-sul.svg,Webflow,10,5,,2,comparado só com a descrição do desenho
+exploradores,/explorers/jean-philippe-lauer,só desenho,jean-philippe-lauer-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/jerzy-kukuczka,os dois,jerzy-kukuczka-mapa-pt.svg,Worker,15,0,,2,comparado com o SVG
+exploradores,/explorers/johannes-rebmann,os dois,rebmann-mapa-pt.svg,Webflow,3,1,,2,comparado só com a descrição do desenho
+exploradores,/explorers/john-cabot,os dois,giovanni-caboto-mapa.svg,Webflow,4,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/john-franklin,os dois,john-franklin-mapa.svg,Webflow,9,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/john-hanning-speke,os dois,john-hanning-speke-mapa.svg,Webflow,9,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/john-muir,os dois,muir-mapa-v2-pt.svg,Webflow,9,5,,2,comparado só com a descrição do desenho
+exploradores,/explorers/john-rae,os dois,rae-mapa-pt.svg,Webflow,6,3,lugar: Churchill,2 e 3,comparado só com a descrição do desenho
+exploradores,/explorers/joseph-banks,os dois,banks-mapa-pt.svg,Webflow,14,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/juan-rodriguez-cabrillo,os dois,joao-rodrigues-cabrilho-mapa.svg,Webflow,8,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/juan-sebastian-elcano,os dois,juan-sebastian-elcano-mapa.svg,Webflow,8,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/juan-vazquez-de-coronado,os dois,cr-coronado-mapa-pt-1600.webp,Worker,10,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/jules-dumont-durville,os dois,durville-mapa-pt.svg,Webflow,12,4,"lugar: Milos, Vanikoro",2 e 3,comparado só com a descrição do desenho
+exploradores,/explorers/julio-c-tello,só desenho,julio-c-tello-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/julius-payer,os dois,payer-mapa-pt.svg,Webflow,6,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/junko-tabei,os dois,tabei-mapa.svg,Webflow,8,0,,2,comparado só com a descrição do desenho
+exploradores,/explorers/kalpana-chawla,os dois,kalpana-chawla-mapa-pt.svg,Worker,5,1,,2,comparado com o SVG
+exploradores,/explorers/keish-skookum-jim,os dois,keish-skookum-jim-mapa-pt.svg,Worker,4,1,,2,comparado com o SVG
+exploradores,/explorers/khaemwaset,só desenho,khaemwaset-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/kintup,os dois,kintup-mapa-pt.svg,Worker,5,1,,2,comparado com o SVG
+exploradores,/explorers/knud-rasmussen,os dois,rasmussen-mapa.svg,Webflow,9,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/kristin-harila,os dois,kristin-harila-mapa-pt.svg,Worker,14,1,,2,comparado com o SVG
+exploradores,/explorers/leif-erikson,os dois,leif-mapa.svg,Webflow,6,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/leo-africanus,só desenho,leo-africanus-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/louis-bleriot,os dois,louis-bleriot-mapa-pt.svg,Worker,8,1,,2,comparado com o SVG
+exploradores,/explorers/louis-lachenal,os dois,louis-lachenal-mapa-pt.svg,Worker,4,0,,2,comparado com o SVG
+exploradores,/explorers/ludvig-mylius-erichsen,os dois,grl-mapa-expedicoes.svg,Webflow,4,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/luis-vaz-de-torres,os dois,luis-vaz-de-torres-mapa-pt.svg,Worker,5,1,,2,comparado com o SVG
+exploradores,/explorers/lynne-cox,os dois,lynne-cox-mapa-pt.svg,Worker,7,4,,2,comparado com o SVG
+exploradores,/explorers/marco-polo,os dois,marco-polo-mapa.svg,Webflow,11,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/marcos-pontes,os dois,marcos-pontes-mapa.svg,Webflow,7,0,,2,comparado só com a descrição do desenho
+exploradores,/explorers/marie-tharp,os dois,marie-tharp-mapa-pt.svg,Worker,6,0,,2,comparado com o SVG
+exploradores,/explorers/martin-alonso-pinzon,os dois,martin-alonso-pinzon-mapa-pt.svg,Worker,6,2,,2,comparado com o SVG
+exploradores,/explorers/martin-frobisher,os dois,frobisher-mapa-pt.svg,Webflow,7,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/mary-kingsley,os dois,kingsley-mapa.svg,Webflow,8,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/matonabbee,os dois,matonabbee-mapa-pt.svg,Worker,4,2,,2,comparado com o SVG
+exploradores,/explorers/matthew-henson,os dois,henson-mapa.svg,Webflow,6,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/matthias-zurbriggen,os dois,zurbriggen-mapa-pt.svg,Webflow,8,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/mau-piailug,os dois,mau-piailug-mapa-pt.svg,Worker,7,2,,2,comparado com o SVG
+exploradores,/explorers/maurice-herzog,os dois,maurice-herzog-mapa-pt.svg,Worker,4,0,,2,comparado com o SVG
+exploradores,/explorers/maya-gabeira,os dois,maya-gabeira-mapa-pt.svg,Worker,6,0,,2,comparado com o SVG
+exploradores,/explorers/meriwether-lewis,os dois,meriwether-lewis-mapa-pt.svg,Worker,5,1,,2,comparado com o SVG
+exploradores,/explorers/michael-collins,os dois,michael-collins-mapa-pt.svg,Worker,7,0,,2,comparado com o SVG
+exploradores,/explorers/michel-siffre,os dois,michel-siffre-mapa.svg,Webflow,5,0,,2,comparado só com a descrição do desenho
+exploradores,/explorers/nain-singh,os dois,nain-singh-mapa-pt.svg,Worker,8,2,,2,comparado com o SVG
+exploradores,/explorers/nakahama-manjiro,os dois,nakahama-manjiro-mapa-pt.svg,Worker,7,2,,2,comparado com o SVG
+exploradores,/explorers/nasib-al-bakri,os dois,nasib-al-bakri-mapa-pt.svg,Webflow,7,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/neil-armstrong,os dois,neil-armstrong-mapa.svg,Webflow,6,0,,2,comparado só com a descrição do desenho
+exploradores,/explorers/nellie-bly,os dois,nellie-bly-mapa-pt.svg,Worker,12,7,,2,comparado com o SVG
+exploradores,/explorers/niede-guidon,os dois,niede-guidon-mapa-pt.svg,Worker,4,0,,2,comparado com o SVG
+exploradores,/explorers/nikolai-przhevalsky,os dois,nikolai-przhevalsky-mapa-pt.svg,Worker,12,4,,2,comparado com o SVG
+exploradores,/explorers/nirmal-purja,os dois,nirmal-purja-mapa-pt.svg,Worker,15,3,,2,comparado com o SVG
+exploradores,/explorers/norbert-casteret,os dois,norbert-casteret-mapa.svg,Webflow,8,0,,2,comparado só com a descrição do desenho
+exploradores,/explorers/odoric-of-pordenone,só desenho,odoric-of-pordenone-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/oleg-and-sophie-belly,os dois,belly-mapa-pt.svg,Webflow,8,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/oleg-kononenko,os dois,oleg-kononenko-mapa-pt.svg,Worker,6,0,,2,comparado com o SVG
+exploradores,/explorers/ootah-egingwah-seegloo-ooqueah,só desenho,ootah-egingwah-seegloo-ooqueah-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/otto-nordenskjold,os dois,otto-nordenskjold-mapa-pt.svg,Webflow,6,1,,2,comparado só com a descrição do desenho
+exploradores,/explorers/pasang-lhamu-sherpa,os dois,pasang-lhamu-sherpa-mapa-pt.svg,Worker,5,0,,2,comparado com o SVG
+exploradores,/explorers/pedro-alvares-cabral,os dois,cabral-mapa-armada-1500.svg,Webflow,8,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/pedro-joao-baptista,os dois,pedro-joao-baptista-mapa-pt.svg,Worker,5,1,,2,comparado com o SVG
+exploradores,/explorers/pedro-teixeira,os dois,pedro-teixeira-mapa.svg,Webflow,5,1,,2,comparado só com a descrição do desenho
+exploradores,/explorers/percy-fawcett,os dois,fawcett-mapa.svg,Webflow,7,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/pero-da-covilha,os dois,pero-da-covilha-mapa.svg,Webflow,10,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/peter-freuchen,os dois,freuchen-mapa-pt.svg,Webflow,5,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/peter-wilhelm-lund,os dois,lund-mapa-pt-1600.webp,Worker,6,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/prince-henry-the-navigator,os dois,hen-mapa-descobertas.svg,Webflow,12,1,,2,comparado só com a descrição do desenho
+exploradores,/explorers/rabban-bar-sauma,os dois,rabban-bar-sauma-mapa-pt.svg,Worker,9,2,,2,comparado com o SVG
+exploradores,/explorers/radhanath-sikdar,só desenho,radhanath-sikdar-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/ralph-plaisted,só desenho,ralph-plaisted-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/reinhold-messner,os dois,messner-mapa-oito-mil.svg,Webflow,14,0,,2,comparado só com a descrição do desenho
+exploradores,/explorers/richard-burton,os dois,richard-burton-mapa.svg; richard-burton-brasil-1867-mapa-pt-1600.webp,Webflow; Worker,28,10,,2 e 4,dois mapas da WAS na página: juntar num só
+exploradores,/explorers/richard-byrd,os dois,byrd-mapa.svg,Webflow,5,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/richard-spruce,os dois,richard-spruce-mapa.svg,Webflow,10,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/roald-amundsen,os dois,amundsen-mapa-artico.svg; amundsen-mapa-polo-sul.svg,Webflow,18,6,,2,comparado só com a descrição do desenho
+exploradores,/explorers/robert-falcon-scott,os dois,scott-mapa.svg,Webflow,8,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/robert-fitzroy,os dois,fitzroy-mapa-pt.svg,Webflow,12,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/robert-peary,os dois,peary-mapa.svg,Webflow,9,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/robert-schomburgk,os dois,schomburgk-mapa-pt.svg,Webflow,8,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/sally-ride,os dois,sally-ride-mapa-pt.svg,Worker,7,0,,2,comparado com o SVG
+exploradores,/explorers/salomon-august-andree,os dois,salomon-august-andree-mapa-pt.svg,Worker,5,2,,2,comparado com o SVG
+exploradores,/explorers/samuel-ajayi-crowther,os dois,samuel-ajayi-crowther-mapa-pt.svg,Worker,8,1,,2,comparado com o SVG
+exploradores,/explorers/samuel-de-champlain,os dois,samuel-de-champlain-mapa-pt.svg,Worker,9,1,,2,comparado com o SVG
+exploradores,/explorers/shoqan-walikhanov,só desenho,shoqan-walikhanov-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/sidi-mubarak-bombay,os dois,sidi-mubarak-bombay-mapa-pt.svg,Worker,9,5,,2,comparado com o SVG
+exploradores,/explorers/stephen-bishop,os dois,stephen-bishop-mapa.svg,Webflow,3,0,,2,comparado só com a descrição do desenho
+exploradores,/explorers/sven-hedin,os dois,sven-hedin-mapa-pt.svg,Worker,10,0,,2,comparado com o SVG
+exploradores,/explorers/sydney-possuelo,os dois,possuelo-mapa.svg,Webflow,9,0,,2,comparado só com a descrição do desenho
+exploradores,/explorers/sylvia-earle,os dois,earle-mapa.svg,Webflow,8,0,,2,comparado só com a descrição do desenho
+exploradores,/explorers/t-e-lawrence,os dois,t-e-lawrence-mapa-pt.svg,Webflow,18,7,,2,comparado só com a descrição do desenho
+exploradores,/explorers/taqulittuq,os dois,taqulittuq-mapa-pt.svg,Worker,11,1,,2,comparado com o SVG
+exploradores,/explorers/te-rangi-hiroa,só desenho,te-rangi-hiroa-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/tenjen-lama-sherpa,os dois,tenjen-lama-sherpa-mapa-pt.svg,Worker,5,0,,2,comparado com o SVG
+exploradores,/explorers/tenzing-norgay,os dois,tenzing-norgay-mapa-pt.svg,Worker,4,0,,2,comparado com o SVG
+exploradores,/explorers/teodoro-sampaio,os dois,teodoro-sampaio-mapa-pt.svg,Worker,10,1,,2,comparado com o SVG
+exploradores,/explorers/thanadelthur,os dois,thanadelthur-mapa-pt.svg,Worker,4,1,,2,comparado com o SVG
+exploradores,/explorers/theodore-roosevelt,os dois,theodore-roosevelt-pt.svg,Worker,4,1,,2,comparado com o SVG
+exploradores,/explorers/thor-heyerdahl,os dois,heyerdahl-mapa.svg,Webflow,9,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/umberto-nobile,os dois,nobile-mapa.svg,Webflow,10,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/valentina-tereshkova,os dois,valentina-tereshkova-mapa.svg,Webflow,4,0,,2,comparado só com a descrição do desenho
+exploradores,/explorers/vasco-da-gama,os dois,gama-mapa-india.svg,Webflow,9,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/vasco-nunez-de-balboa,os dois,vasco-nunez-de-balboa-mapa.svg,Webflow,6,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/vicente-yanez-pinzon,os dois,vicente-yanez-pinzon-mapa-pt.svg,Worker,7,1,,2,comparado com o SVG
+exploradores,/explorers/victor-vescovo,os dois,victor-vescovo-mapa-pt.svg,Worker,5,4,,2,comparado com o SVG
+exploradores,/explorers/villas-boas-brothers,os dois,vb-mapa-roncador-xingu.svg,Webflow,7,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/vitus-bering,os dois,vitus-bering-mapa-pt.svg,Webflow,8,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/vivian-fuchs,os dois,fuchs-mapa-pt.svg,Webflow,5,2,,2,comparado só com a descrição do desenho
+exploradores,/explorers/wally-herbert,só desenho,wally-herbert-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/walter-bonatti,os dois,bonatti-mapa.svg,Webflow,8,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/walter-harper,os dois,walter-harper-mapa-pt.svg,Worker,5,1,,2,comparado com o SVG
+exploradores,/explorers/wanda-rutkiewicz,os dois,rutkiewicz-mapa.svg,Webflow,8,0,,2,comparado só com a descrição do desenho
+exploradores,/explorers/wilfred-thesiger,os dois,wilfred-thesiger-mapa.svg,Webflow,7,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/willem-barentsz,os dois,willem-barentsz-mapa.svg,Webflow,6,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/william-beebe,os dois,cr-beebe-mapa-pt-1600.webp,Worker,8,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/william-clark,os dois,william-clark-mapa-pt.svg,Worker,5,1,,2,comparado com o SVG
+exploradores,/explorers/william-more-gabb,os dois,cr-gabb-mapa-pt-1600.webp,Worker,7,3,,2,comparado só com a descrição do desenho
+exploradores,/explorers/wright-brothers,só desenho,wright-brothers-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/xu-xiake,os dois,xu-xiake-mapa-pt.svg,Worker,8,1,,2,comparado com o SVG
+exploradores,/explorers/ynes-mexia,os dois,ynes-mexia-mapa-pt.svg,Worker,10,4,,2,comparado com o SVG
+exploradores,/explorers/york,os dois,york-mapa-pt.svg,Worker,6,1,,2,comparado com o SVG
+exploradores,/explorers/yuri-gagarin,os dois,yuri-gagarin-mapa.svg,Webflow,5,1,,2,comparado só com a descrição do desenho
+exploradores,/explorers/zakaria-goneim,só desenho,zakaria-goneim-mapa-pt.svg,Worker,,,,1,pontos e rotas já estão no gerador
+exploradores,/explorers/zhang-qian,os dois,zhang-qian-mapa-pt.svg,Worker,9,0,,2,comparado com o SVG
+exploradores,/explorers/zheng-he,os dois,zheng-he-mapa.svg,Webflow,13,4,,2,comparado só com a descrição do desenho
+exploradores,/explorers/jacques-piccard,os dois,(texto novo não está nas cópias),,5,1,,2,situação deduzida pela tabela do mini-mapa v144
+exploradores,/explorers/lincoln-ellsworth,os dois,(texto novo não está nas cópias),,4,1,,2,situação deduzida pela tabela do mini-mapa v144
+aventureiros,/aventureiros-e-exploradores/al-andrich,os dois,aa-mapa-feitos-v2-pt.svg,Webflow,9,1,,2,comparado só com a descrição do desenho
+aventureiros,/aventureiros-e-exploradores/alexandre-socci,os dois,as-mapa-artico-pt.svg; as-mapa-mundo-pt.svg,Webflow,11,2,,2,comparado só com a descrição do desenho
+aventureiros,/aventureiros-e-exploradores/beto-pandiani,os dois,bp-mapa-drake-pt.svg; bp-mapa-artico-pt.svg; bp-mapa-mundo-pt.svg,Webflow,24,8,,2,comparado só com a descrição do desenho
+aventureiros,/aventureiros-e-exploradores/guilherme-kodja,os dois,gk-mapa-litoral-v2-pt.svg; gk-mapa-atlantico-v2-pt.svg,Webflow,10,1,,2,comparado só com a descrição do desenho
+aventureiros,/aventureiros-e-exploradores/igor-bely,os dois,ib-mapa-mundo-pt-v2.svg,Webflow,9,3,,2,comparado só com a descrição do desenho
+aventureiros,/aventureiros-e-exploradores/karina-oliani,os dois,ko-mapa-mundo-pt.svg,Webflow,11,0,,2,comparado só com a descrição do desenho
+aventureiros,/aventureiros-e-exploradores/leonardo-papini,só desenho,leonardo-papini-mapa-pt.svg,Worker,,,,1,"mini-mapa-aventureiros-v5 já feito em 26/12, com a figura vazia"
+aventureiros,/aventureiros-e-exploradores/roy-rudnick-e-michelle-weiss,os dois,mpt-mapa-voltas.svg; mpt-mapa-latitude70.svg,Webflow,14,51,,2,comparado só com a descrição do desenho
+aventureiros,/aventureiros-e-exploradores/valter-patrial,os dois,vp-mapa-pantanal-pt.svg; vp-mapa-mundo-pt.svg,Webflow,11,1,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/amundsen-south-pole,os dois,amundsen-mapa-polo-sul.svg,Webflow,5,2,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/apollo-10,os dois,apollo-10-mapa-pt.svg,Worker,3,0,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/apollo-11,os dois,neil-armstrong-mapa.svg,Webflow,3,0,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/artemis-ii,os dois,artemis-ii-mapa-pt.svg,Worker,3,0,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/australasian-antarctic-expedition,os dois,mawson-mapa.svg,Webflow,4,4,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/beagle-voyage,os dois,darwin-mapa-rota-beagle.svg,Webflow,32,5,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/belgica-expedition,os dois,gerlache-mapa-pt.svg,Webflow,7,2,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/cabral-armada-1500,os dois,cabral-mapa-armada-1500.svg,Webflow,8,2,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/columbus-first-voyage,os dois,cristovao-colombo-mapa.svg,Webflow,7,2,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/cook-endeavour-voyage,os dois,cook-mapa.svg,Webflow,5,1,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/endurance,os dois,shackleton-mapa-endurance.svg,Webflow,6,5,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/everest-1953,os dois,hillary-mapa.svg,Webflow,6,2,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/fifth-thule-expedition,os dois,rasmussen-mapa.svg,Webflow,6,3,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/fram-expedition,os dois,nansen-mapa.svg,Webflow,9,3,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/franklin-lost-expedition,os dois,john-franklin-mapa.svg,Webflow,4,2,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/great-northern-expedition,os dois,vitus-bering-mapa-pt.svg,Webflow,5,1,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/humboldt-bonpland-americas,os dois,humboldt-mapa.svg,Webflow,12,4,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/ibn-battuta-travels,os dois,ibn-battuta-mapa.svg,Webflow,13,6,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/kon-tiki,os dois,heyerdahl-mapa.svg,Webflow,2,1,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/lewis-and-clark-expedition,os dois,lewisclark-mapa-pt.svg,Webflow,10,4,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/magellan-elcano-circumnavigation,os dois,mag-mapa-circum-navegacao.svg,Webflow,8,2,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/marco-polo-travels,os dois,marco-polo-mapa.svg,Webflow,11,3,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/orellana-amazon-expedition,os dois,francisco-de-orellana-mapa.svg,Webflow,6,3,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/pedro-teixeira-amazon-expedition,os dois,pedro-teixeira-mapa.svg,Webflow,5,1,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/roncador-xingu-expedition,os dois,vb-mapa-roncador-xingu.svg,Webflow,7,2,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/roosevelt-rondon-expedition,os dois,rondon-mapa-telegrafo-roosevelt.svg,Webflow,4,2,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/sodebo,os dois,sodebo-mapa-pt.svg,Worker,4,2,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/terra-nova-expedition,os dois,scott-mapa.svg,Webflow,6,3,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/vasco-da-gama-india-voyage,os dois,gama-mapa-india.svg,Webflow,9,2,,2,comparado só com a descrição do desenho
+expedicoes-historicas,/historic-expeditions/zheng-he-treasure-voyages,os dois,zheng-he-mapa.svg,Webflow,13,4,,2,comparado só com a descrição do desenho
+reportagens,/world/aeropostale,os dois,aero-mapa-rotas,Webflow,24,6,,2,só pela tabela do mini-mapa e pelos nomes dos arquivos: o corpo não está no repositório
+reportagens,/world/portuguese-navigators,os dois,nav-mapa-viagens,Webflow,18,6,,2,só pela tabela do mini-mapa e pelos nomes dos arquivos: o corpo não está no repositório
+reportagens,/world/brejoes-connection,os dois,brj-mapa-regiao; brj-mapa-conexao,Webflow,10,1,,2,só pela tabela do mini-mapa e pelos nomes dos arquivos: o corpo não está no repositório
+reportagens,/world/pantanal-fires-2020,os dois,ipn-mapa-fogo,Webflow,0,0,,2,só pela tabela do mini-mapa e pelos nomes dos arquivos: o corpo não está no repositório
+reportagens,/world/inuit,os dois,inu-mapa-terras,Webflow,0,0,,2,só pela tabela do mini-mapa e pelos nomes dos arquivos: o corpo não está no repositório
+reportagens,/world/world-by-land,os dois,mpt-mapa-voltas; mpt-mapa-latitude70,Webflow,11,51,,2,só pela tabela do mini-mapa e pelos nomes dos arquivos: o corpo não está no repositório
+reportagens,/world/northeast-greenland,os dois,grl-mapa-territorio; grl-mapa-expedicoes,Webflow,24,11,,2,só pela tabela do mini-mapa e pelos nomes dos arquivos: o corpo não está no repositório
+reportagens,/world/northwest-passage,os dois,pnw-mapa-rotas; pnw-mapa-franklin,Webflow,18,9,,2,só pela tabela do mini-mapa e pelos nomes dos arquivos: o corpo não está no repositório
+reportagens,/world/the-leap,os dois,salto-mapa-svalbard; salto-mapa-artico,Webflow,10,1,,2,só pela tabela do mini-mapa e pelos nomes dos arquivos: o corpo não está no repositório
+reportagens,/world/pantanal,os dois,pnt-mapa-pantanal; pnt-mapa-historia,Webflow,22,4,,2,só pela tabela do mini-mapa e pelos nomes dos arquivos: o corpo não está no repositório
+reportagens,/world/polar-route,os dois,rp-mapa-caminho; rp-mapa-travessia,Webflow,14,3,,2,só pela tabela do mini-mapa e pelos nomes dos arquivos: o corpo não está no repositório
+reportagens,/world/socotra,os dois,socotra-mapa-ilha; socotra-mapa-regiao,Webflow,15,0,,2,só pela tabela do mini-mapa e pelos nomes dos arquivos: o corpo não está no repositório
+reportagens,/world/yellowstone,os dois,ysr-mapa-ponto-quente; ysr-mapa-caldeira; ysr-mapa-expedicoes,Webflow,21,3,,2,só pela tabela do mini-mapa e pelos nomes dos arquivos: o corpo não está no repositório
+reportagens,/world/antarctica,os dois,ant-mapa-continente; ant-mapa-polo; ant-mapa-endurance,Webflow,24,7,,2,só pela tabela do mini-mapa e pelos nomes dos arquivos: o corpo não está no repositório
+reportagens,/world/cambridge-bay,os dois,cb-mapa,Webflow,5,2,,2,mini-mapa v68 no rodapé da página; varredura de 15/12 na FILA-TRABALHO.md
+reportagens,/world/costa-rica,os dois,cr-mapa,Webflow,14,8,,2,mini-mapa v68 no rodapé da página; varredura de 15/12 na FILA-TRABALHO.md
+perrengues,/mishaps/ibn-battuta-lost-ship,fica,500px-A_junk_or_jong_in_the_Arabian_Sea%252C_from_,,,,,-,"detalhe do Atlas Catalão, 1375"
+perrengues,/mishaps/orellana-amazon,fica,6b107ffb1d199c3c2969943e_perrengue-orellana-mapa-1,,,,,-,mapa português de 1546
+perrengues,/mishaps/orellana-amazon,fica,epoca-orellana-de-bry-1599.jpg,,,,,-,"Theodor de Bry, 1599"
+radar,/radar/super-el-nino-2026,fica,rdr-eln-mapa-1600.webp,,,,,-,"imagem científica da NOAA (temperatura do mar, 1997)"
+descobertas,/accidental-discoveries/bermuda-sea-venture,fica,6b10b6449a2eb6aac925b2c2_descobertas-bermudas-mapa,,,,,-,"John Smith, 1624"
+descobertas,/accidental-discoveries/easter-island-roggeveen,fica,1280px-AMH-6903-KB_Map_of_the_voyage_to_the_%2527S,,,,,-,mapa holandês da viagem de 1721–1722
+descobertas,/accidental-discoveries/galapagos-detour,fica,6b10b64451c7369500b71ab6_descobertas-galapagos-car,,,,,-,"carta de Basil Ringrose, 1684"
+destinos,/destinations/mammoth-cave,fica,lugar-mammoth-mapa1842-1600.webp,,,,,-,"mapa de caverna de Stephen Bishop, 1842"
+destinos,/destinations/wrangel-island,fica,lugar-wrg-g6-1600.webp,,,,,-,"Robert Bartlett, 1916"
+destinos,/destinations/kangchenjunga,fica,lugar-kangchenjunga-garwood-1600.webp,,,,,-,"Edmund Garwood, 1903"
+destinos,/destinations/kilimanjaro-national-park,fica,kilimanjaro-mapa_meyer-1600.webp,,,,,-,mapa da época de Hans Meyer
+exploradores,/explorers/samuel-de-champlain,fica,champlain-carte-1612-1600.webp,,,,,-,"Champlain, 1612"
+exploradores,/explorers/kintup,fica,Map_illustrating_the_journey_of_the_Pundit_Nain_Singh_throug,,,,,-,"Henry Trotter, 1877"
+exploradores,/explorers/nain-singh,fica,Map_illustrating_the_journey_of_the_Pundit_Nain_Singh_throug,,,,,-,"Henry Trotter, 1877"
+exploradores,/explorers/fernao-dias-pais,fica,fernao-dias-mapa-missoes-1732-1600.webp,,,,,-,"mapa jesuítico, 1732"
+exploradores,/explorers/ferdinand-magellan,fica,mag-ortelius-1589-1600.webp,,,,,-,"Ortelius, 1589"
+exploradores,/explorers/amerigo-vespucci,fica,av-waldseemuller-1600.webp,,,,,-,"Waldseemüller, 1507"
+exploradores,/explorers/pedro-alvares-cabral,fica,nav-cantino-1502-1600.webp,,,,,-,"planisfério de Cantino, 1502"
+exploradores,/explorers/bartolomeu-dias,fica,dias-cantino-africa-1600.webp,,,,,-,"planisfério de Cantino, 1502"
+exploradores,/explorers/vasco-da-gama,fica,gama-rota-1600.webp,,,,,-,"mapa de 1900, domínio público"
+exploradores,/explorers/stephen-bishop,fica,sb-mapa-1600.webp,,,,,-,"mapa de caverna do próprio Bishop, 1842"
+exploradores,/explorers/samuel-fritz,fica,The_Mara_on_or_Amazon_River_with_the_Mission_of_the_Society_,,,,,-,"Samuel Fritz, 1707"
+exploradores,/explorers/samuel-fritz,fica,Cours_Du_Fleuve_Maragnon_autrement_dit_Des_Amazones-87beb150,,,,,-,versão francesa do mapa de Fritz
+exploradores,/explorers/tupaia,fica,Tupaia_s_map__c__1769-3c3324f1-1600.webp,,,,,-,"mapa de Tupaia, c. 1769"
+exploradores,/explorers/matteo-ricci,fica,Kunyu_Wanguo_Quantu_________-9c37c4b9-1600.webp,,,,,-,cópia de c. 1604
+exploradores,/explorers/ino-tadataka,fica,Map_of_Kyushu__Large_scale__No__7__by_Ino_Tadataka__Edo_peri,,,,,-,"Inō Tadataka, período Edo"
+exploradores,/explorers/abraham-ortelius,fica,OrteliusWorldMap1570-4926f764-1600.webp,,,,,-,"Ortelius, 1570"
+exploradores,/explorers/gerardus-mercator,fica,Mercator_1569_world_map_composite-2fbec1a7-1600.webp,,,,,-,"Mercator, 1569"
+exploradores,/explorers/martin-waldseemuller,fica,Waldseemuller_map_2-28fdfc9a-1600.webp,,,,,-,"Waldseemüller, 1507"
+exploradores,/explorers/al-idrisi,fica,TabulaRogeriana_upside-down-e24679ed-1600.webp,,,,,-,"Tabula Rogeriana, reconstrução de Konrad Miller"
+exploradores,/explorers/piri-reis,fica,Piri_reis_world_map_01-39f342c6-1600.webp,,,,,-,"Piri Reis, 1513"
+exploradores,/explorers/pei-xiu,fica,Yu_ji_tu__LOC_gm71005080-c75a2b77-1600.webp,,,,,-,"Yu Ji Tu, 1136"
+exploradores,/explorers/ptolemy,fica,Claudius_Ptolemy-_The_World-9bc2c6d9-1600.webp,,,,,-,"mapa de Ulm, 1482"
+exploradores,/explorers/thanadelthur,fica,Native_Map_Seventeen_Rivers_beyond_Churchill_1719__1969_-adc,,,,,-,cópia do mapa dene de 1719
+exploradores,/explorers/teodoro-sampaio,fica,Mapa_do_rec_ncavo_baiano_elaborado_por_Theodoro_Fernandes_Sa,,,,,-,"Teodoro Sampaio, 1899"
+exploradores,/explorers/duarte-pacheco-pereira,fica,Cantino_planisphere__1502_-33bc3622-1600.webp,,,,,-,"planisfério de Cantino, 1502"
+exploradores,/explorers/alonso-de-hojeda,fica,1500_map_by_Juan_de_la_Cosa-North_up-d110b78f-1600.webp,,,,,-,"Juan de la Cosa, 1500"
+misterios,/unsolved-mysteries/corte-real-brothers-1501-1502,fica,Pedro_Reinel_1504-a61e84c3-1600.webp,,,,,-,"Pedro Reinel, c. 1504"
+tribunal,/court-of-history/who-reached-brazil-first,fica,1500_map_by_Juan_de_la_Cosa-North_up-d110b78f-1600.webp,,,,,-,"Juan de la Cosa, 1500"
+exploradores,/explorers/candido-rondon,fica,rondon-roosevelt-mapa-1914,,,,,-,mapa publicado em outubro de 1914
+exploradores,/explorers/villas-boas-brothers,fica,vb-xingu-modis-2019,,,,,-,"foto de satélite da NASA, não é desenho"
+expedicoes-historicas,/historic-expeditions/cabral-armada-1500,fica,nav-cantino-1502,,,,,-,"planisfério de Cantino, 1502"
+reportagens,/world/portuguese-navigators,fica,planisfério de Cantino,,,,,-,mapa de 1502
+reportagens,/world/science-ships,fica,Endeavour_track_chart,,,,,-,"mapa histórico da rota do Endeavour, publicado em 1893"
+reportagens,/world/continents,fica,desenhos dos modelos de 4 a 7 continentes,,,,,-,esquema de referência: explica como se contam os continentes
+reportagens,/world/auroras,fica,mapa do Kp,,,,,-,esquema científico: até onde a aurora é vista em cada nível de Kp
+acervo,/content/maps,fica,acervo de mapas,,,,,-,mapas de época
+reportagens,/world/world-by-land,decidir,"o mapa das duas voltas, do livro",,,,,4,"foto do mapa impresso no livro do casal: documento do livro, sugiro manter"
+exploradores,/explorers/flavio-leao,decidir,flavio-leao-info-etapas; flavio-leao-info-quatro,,,,,4,"infográfico da WAS com o traçado das etapas ao lado do mapa da WAS: é gráfico, mas tem mapa dentro"
+aventureiros,/aventureiros-e-exploradores/arthur-simoes,decidir,Mapa e números Pedal na Estrada.jpg,,,,,4,imagem antiga no campo projeto-1; o mapa da WAS já está no corpo. Não sei se o modelo ainda mostra esse campo
+alertas,/alerts,decidir,238 minimapas de país,,,,,4,ícone de localização pedido em 17 e 18/12; sugiro manter como referência
