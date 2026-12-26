@@ -588,3 +588,4 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 26/12, ~13h44: OITAVA RODADA PUBLICADA (oficial 2x) e porteiro com Caiaque vs Lava aberto (atrás da contagem). Os 84 guias com avisos graves ou importantes em falta estão feitos, menos Puncak Jaya (sem fonte oficial).
 - FALTA: modelo do Histórico em en, es e fr ainda diz "Histórico de atividades" e "Voltar ao Histórico"; quadrado do título sem ícone.
 - LEMBRAR O ALBERTO: contar ao Socci que "Caiaque vs Lava" sai com o aviso de risco.
+- 26/12, ~13h55: NO ESPELHO (NONA RODADA, em conferência): rótulos que ficavam em português em en, es e fr nos modelos de Galerias (Por, Clique nas fotos, Outras galerias de, Sobre o fotógrafo, Ver galerias, direitos autorais; ano 2016–2026), Histórico (título e botão) e Autores (Ver todos); selo de idiomas dos livros em francês (wasidiomas 1.0.2, do Worker). Conferidos sem falta: Equipe, Aventureiros, Expedições, Biblioteca, Países, 404, Home.
