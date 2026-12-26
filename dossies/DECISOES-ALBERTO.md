@@ -643,3 +643,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 26/12, 15h01: **BREVO: conta criada pelo Alberto, plano Free.** Situação do envio: "Pending validation" (falta completar o perfil). Próximo: ETAPA 2 do PASSO-A-PASSO (segunda proteção e remetente).
 - 26/12, 14h53: vínculo da conversa com o Mac tentado (app na versão mais nova, reaberto, pasta adicionada): não vinculou. Deixado de lado; não impede o portal.
 - 26/12, 15h06: **BREVO: envio liberado ("Validated").** Etapa 1 concluída. Agora: remetente (2.2) e domínio (3).
+- 26/12, 15h09: DNS visto pelo Alberto na Cloudflare, 16 registros. **SPF do Google e google._domainkey (DKIM) JÁ EXISTEM** (em 23/12 não havia); DMARC não existe; MX do Google certos (5). Falta: confirmar no Google Admin que o DKIM está ligado e desde quando; pôr código e DKIM da Brevo; DMARC p=none por último.
