@@ -1,0 +1,482 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "SÓ LEITURA: rodar gravar.py em modo TESTE, nunca gravar. O backup traz o texto real do CMS; depois ver ferramentas/releitura-guias/avisos-importantes-4/LEIA.md.",
+ "itens": [
+  {
+   "id": "6b26a8015fe7ad29c5255559",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "central-suriname-nature-reserve",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26a8015fe7ad29c5255559",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "central-suriname-nature-reserve",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26a8015fe7ad29c5255559",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "central-suriname-nature-reserve",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26a8015fe7ad29c5255559",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "central-suriname-nature-reserve",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26a9b15e2357de16466383",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "kaw-roura-marshland",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26a9b15e2357de16466383",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "kaw-roura-marshland",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26a9b15e2357de16466383",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "kaw-roura-marshland",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26a9b15e2357de16466383",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "kaw-roura-marshland",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b28bb50344aa9b017c587b3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "rila-national-park",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b28bb50344aa9b017c587b3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "rila-national-park",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b28bb50344aa9b017c587b3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "rila-national-park",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b28bb50344aa9b017c587b3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "rila-national-park",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26996f12b9a2c3556d3ef5",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "sint-maarten",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26996f12b9a2c3556d3ef5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "sint-maarten",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26996f12b9a2c3556d3ef5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "sint-maarten",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26996f12b9a2c3556d3ef5",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "sint-maarten",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502c0",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "sognefjord",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502c0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "sognefjord",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502c0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "sognefjord",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502c0",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "sognefjord",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26972ae9ea6f911e2d91b9",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "saint-barthelemy",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26972ae9ea6f911e2d91b9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "saint-barthelemy",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26972ae9ea6f911e2d91b9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "saint-barthelemy",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26972ae9ea6f911e2d91b9",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "saint-barthelemy",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502de",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "transylvania",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502de",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "transylvania",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502de",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "transylvania",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2d5d5a6c83cbee27e502de",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "transylvania",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b097457ed0b64a00f2de85d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ushuaia",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b097457ed0b64a00f2de85d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ushuaia",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b097457ed0b64a00f2de85d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ushuaia",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b097457ed0b64a00f2de85d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ushuaia",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe928",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "zanzibar",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe928",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "zanzibar",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe928",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "zanzibar",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c4dafb44bdc67fadbe928",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "zanzibar",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b1ed2c7107a4210cddb8ea7",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "zona-colonial-santo-domingo",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b1ed2c7107a4210cddb8ea7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "zona-colonial-santo-domingo",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b1ed2c7107a4210cddb8ea7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "zona-colonial-santo-domingo",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b1ed2c7107a4210cddb8ea7",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "zona-colonial-santo-domingo",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b29144c2c4acac37aa57749",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "gauja-national-park",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b29144c2c4acac37aa57749",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "gauja-national-park",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b29144c2c4acac37aa57749",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "gauja-national-park",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b29144c2c4acac37aa57749",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "gauja-national-park",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b291923cd0c3e6662948818",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "curonian-spit-national-park",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b291923cd0c3e6662948818",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "curonian-spit-national-park",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b291923cd0c3e6662948818",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "curonian-spit-national-park",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b291923cd0c3e6662948818",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "curonian-spit-national-park",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2bfa9a370154d6dd3d82c8",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "kokar-aland",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2bfa9a370154d6dd3d82c8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "kokar-aland",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2bfa9a370154d6dd3d82c8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "kokar-aland",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2bfa9a370154d6dd3d82c8",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "kokar-aland",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c2d71c8e43fc4945627f4",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "rapa-nui-easter-island",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c2d71c8e43fc4945627f4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "rapa-nui-easter-island",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c2d71c8e43fc4945627f4",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "rapa-nui-easter-island",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2c2d71c8e43fc4945627f4",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "rapa-nui-easter-island",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b0873f650c94a87454de9dc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "timanfaya-national-park",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b0873f650c94a87454de9dc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "timanfaya-national-park",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b0873f650c94a87454de9dc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "timanfaya-national-park",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b0873f650c94a87454de9dc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "timanfaya-national-park",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26cfa93367099ea033e28c",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "vallee-de-mai-nature-reserve",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26cfa93367099ea033e28c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "vallee-de-mai-nature-reserve",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26cfa93367099ea033e28c",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "vallee-de-mai-nature-reserve",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b26cfa93367099ea033e28c",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "vallee-de-mai-nature-reserve",
+   "lingua": "fr",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2bfa4d16ab16bfe1b052a3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ile-aux-marins",
+   "lingua": "pt",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2bfa4d16ab16bfe1b052a3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ile-aux-marins",
+   "lingua": "en",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2bfa4d16ab16bfe1b052a3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ile-aux-marins",
+   "lingua": "es",
+   "fieldData": {}
+  },
+  {
+   "id": "6b2bfa4d16ab16bfe1b052a3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ile-aux-marins",
+   "lingua": "fr",
+   "fieldData": {}
+  }
+ ]
+}
