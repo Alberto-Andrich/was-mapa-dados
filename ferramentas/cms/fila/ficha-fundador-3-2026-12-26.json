@@ -1,0 +1,41 @@
+{
+ "colecao": "64deae254b5dc28b318042a4",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b31804766",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "al-andrich",
+   "lingua": "pt",
+   "fieldData": {
+    "apresentacao-curta": "Pesquisador, documentarista, fotógrafo e fundador da World Adventure Society. É o presidente da associação, que desde 2016 reúne aventureiros, exploradores e amantes da natureza."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804766",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "al-andrich",
+   "lingua": "en",
+   "fieldData": {
+    "apresentacao-curta": "Researcher, documentary filmmaker, photographer and founder of the World Adventure Society. President of the association, which has united adventurers and nature lovers since 2016."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804766",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "al-andrich",
+   "lingua": "es",
+   "fieldData": {
+    "apresentacao-curta": "Investigador, documentalista, fotógrafo y fundador de la World Adventure Society. Es el presidente de la asociación, que desde 2016 reúne a aventureros, exploradores y amantes de la naturaleza."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804766",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "al-andrich",
+   "lingua": "fr",
+   "fieldData": {
+    "apresentacao-curta": "Chercheur, documentariste, photographe et fondateur de la World Adventure Society. Il préside l’association qui, depuis 2016, réunit aventuriers, explorateurs et amoureux de la nature."
+   }
+  }
+ ]
+}
