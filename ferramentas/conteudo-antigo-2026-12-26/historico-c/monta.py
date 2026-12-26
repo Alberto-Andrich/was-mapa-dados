@@ -4,7 +4,7 @@
          com --ler, mostra também na tela os textos em inglês e espanhol, que ninguém leu neste lote.
 Por que não há "trocas" na fila: o gravar.py só faz trocas no campo "corpo", que esta coleção não tem; com "trocas" ele para com erro
 antes de o robô guardar o backup. Como no lote do Histórico A, vai o campo inteiro em "fieldData", com "antes_sha256"."""
-import gzip, hashlib, html, json, os, re, sys
+import gzip, hashlib, html, json, os, re, sys, urllib.parse
 from trocas import *
 A = os.path.dirname(os.path.abspath(__file__)) + '/'; R = os.path.abspath(A + '../../..') + '/'; B = R + 'backup-webflow/'
 COL = '64deae254b5dc28b31804211'; FILA = R + 'ferramentas/cms/fila/historico-c-2026-12-26.json'
@@ -21,6 +21,10 @@ def tipo(l, d):  # espaço fixo
 def descola(v):  # "ambiente.O campeonato" -> "ambiente. O campeonato" (resumo da lista, só em português)
     v, a = re.subn(r'((?<=[a-zà-ú0-9)])[.!?]["”]?|(?<=WAS)\.)\u200d?(?=[A-ZÀ-Ú][a-zà-ú]|[A-ZÀ-Ú] )', r'\1 ', v)
     return v, a
+UMB = r'<a [^>]*href="https://t\.umblr\.com/redirect\?z=([^&"]+)[^"]*"[^>]*>(.*?)</a>'
+def troca_link(m):  # destino direto, ou só o texto quando a loja não foi confirmada (LINKS em trocas.py)
+    d = urllib.parse.unquote(m[1]); return f'<a id="" href="{d}">{m[2]}</a>' if LINKS[d] else m[2]
+def sem_umblr(v): return re.sub(UMB, troca_link, v)
 tags = lambda v: re.findall(r'<[^>]+>', v)
 simples = lambda t: re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', t))).strip()
 
@@ -65,6 +69,12 @@ for s in IDS:
     if novo['pt'].get(H):
         novo['pt'][H], k = descola(novo['pt'][H])
         if k: total += 1; md += [f'**Frases coladas** no resumo da lista, em português: entrou o espaço depois do ponto em {k} lugar(es).', '']
+    if s == ROR and cru:
+        md += ['**Links que passavam pelo redirecionador do Tumblr (`t.umblr.com`), com código de rastreio: 12 em cada língua**', '', '| Destino | Fica |', '|---|---|']
+        md += [f"| {d} | {'link direto' if ok else 'só o texto, sem link (não confirmado)'} |" for d, ok in LINKS.items()] + ['']
+        for l in LOC:
+            v, k = re.subn(UMB, troca_link, novo[l][P]); total += k; novo[l][P] = v
+            if k != 12 or 'umblr' in v: erros.append((s[:30], l, P, k, 'links do Tumblr'))
     for l in LOC:
         f = novo.get(l)
         it = {'id': IDS[s], 'cmsLocaleId': LOC[l], 'slug': s, 'lingua': l, 'antes_sha256': {}, 'fieldData': {}}
@@ -72,9 +82,10 @@ for s in IDS:
             for c in (N, S, P, H):
                 a, b = at[s, l].get(c), f.get(c)
                 if isinstance(a, str) and a != b:
-                    if tags(a) != tags(b): erros.append((s[:30], l, c, 'etiqueta mudou'))
+                    if tags(sem_umblr(a)) != tags(b): erros.append((s[:30], l, c, 'etiqueta mudou'))
                     it['fieldData'][c] = b; it['antes_sha256'][c] = h(a or None)
             if it['fieldData']: itens.append(it)
+        elif cru: falta.append((s, l)); assert not any(l in ls for _, ls in T[s]), (s, l)  # o teste não leu e não há troca
         else:  # sem a cópia exata do CMS: entra só para ser lido, com uma soma que nunca bate
             it['antes_sha256'] = {P: 'FALTA-LER-O-CMS'}; itens.append(it)
             if not f or P not in f: falta.append((s, l))
@@ -82,10 +93,10 @@ if erros: print('NADA FOI ESCRITO:'); [print('  ', *e) for e in erros]; sys.exit
 aviso = 'Lote 10, Histórico C. SÓ COM SEGUNDA LEITURA. gravar.py em teste; python3 -B monta.py <backup do teste>; ferramentas/uma-foto/confere_trava.py; gravar só com PODE GRAVAR.'
 if not cru: aviso = 'TRAVADA DE PROPÓSITO: serve só para o teste, que lê 31 textos. ' + aviso
 json.dump({'colecao': COL, 'aviso': aviso, 'itens': itens}, open(FILA, 'w'), ensure_ascii=False, indent=1)
-cab = ['# Lote 10, Histórico C: antes e depois (26/12/2026)', 'Gerado por `monta.py`. **Nada foi gravado. Falta a segunda leitura.**',
+cab = ['# Lote 10, Histórico C: antes e depois (26/12/2026)', 'Gerado por `monta.py`. **Nada foi gravado.** ' + ('Segunda leitura feita: ver `SEGUNDA-LEITURA.md`.' if cru else 'Falta a segunda leitura.'),
  'Cópia usada: ' + ('texto do CMS (`' + os.path.basename(cru[0]) + '`).' if cru else 'repositório. Português: página de 22/12 e resumo de 25/12. Francês: CMS de 25/12. PADI: CMS de 26/12, 4 línguas.'),
  'Campos: `texto-principal` é a página, `texto-html` é o resumo da lista, `name` o título, `subtitulo` a linha de apoio.', '']
-if falta: cab += ['**Inglês e espanhol sem cópia no repositório (não revistos):** ' + '; '.join(TIT[s] for s in IDS if (s, 'en') in falta) + '.', '']
+if falta and not cru: cab += ['**Inglês e espanhol sem cópia no repositório (não revistos):** ' + '; '.join(TIT[s] for s in IDS if (s, 'en') in falta) + '.', '']
 cab += [FONTES.strip(), '']
 open(A + 'MUDANCAS.md', 'w').write('\n'.join(cab + md) + '\n')
 print('mudanças', total, '| itens-língua na fila', len(itens), '| com texto pronto', sum(bool(i['fieldData']) for i in itens), '| sem cópia', len(falta))
