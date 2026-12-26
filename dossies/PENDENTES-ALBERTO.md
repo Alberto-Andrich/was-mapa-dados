@@ -518,3 +518,4 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - PERGUNTA (depois da abertura): 15 guias com risco de foto principal cortada no computador, listados no LEIA. Sugestão: ver um por um e ajustar.
 - 25/12, 22h54: Search Console VERIFICADO (sai da lista de 26/12). Falta: Bing (importar do Google); segundo proprietário; Instagram e YouTube da WAS no Search Console, depois da abertura; em 31/12, após 21h15, enviar o sitemap e pedir indexação das 4 entradas.
 - 25/12, 22h59: ele pediu para ser lembrado em 26/12 de ligar Instagram e YouTube da WAS no Search Console (lembrete marcado para 14h). Bing: ele está fazendo agora; esperar a confirmação.
+- 25/12, 23h04: Bing Webmaster LIGADO por ele (importado do Google Search Console). FEITA. Falta só enviar o sitemap em 31/12, depois da abertura.
