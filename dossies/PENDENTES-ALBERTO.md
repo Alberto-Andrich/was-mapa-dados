@@ -507,7 +507,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - A CONSERTAR: guia do Manaslu dá a reabertura do vale de Tsum como fato; no Sagarmatha falta o novo início de Langtang.
 - 20h55: Nepal (Manaslu: Tsum sem confirmação oficial; Sagarmatha: início de Langtang) GRAVADO e PUBLICADO às 21h09 (2 vezes); falta ver na tela.
 - 26/12, SEO: ordem de aplicação em ferramentas/seo-2026-12-26/SEGUNDA-LEITURA.md. Antes do porteiro, abrir pelo link secreto /videos/7k, /waslives/observando-baleias-parte-1 e /galerias-de-videos/mundo-por-terra-videos.
-- PERGUNTA ABERTA: língua na entrada. Recomendado: abrir em português no dia 31, faixa "Ver em inglês" logo depois e decidir a troca automática em janeiro.
+- RESPONDIDA 25/12 23h10: língua na entrada = idioma do país; país sem uma das 4 línguas, inglês. Sem faixa.
 - 21h12: vistos na tela, tema escuro: Manaslu (pt, computador; os 3 trechos de Tsum certos), Himalaia do Radar (fr, celular) e o topo da página inicial (es, celular). Conferência do resto com um assistente.
 - A CONSERTAR: Manaslu dá o passo Larkya La com 5.106 m no texto e cerca de 5.160 m na caixa de altitude.
 - 22h02: visto no domínio oficial pelo link secreto (tema claro, computador): página inicial abre; /autores/alexandre-socci sem "Caiaque vs Lava"; /historias/caiaque-vs-lava leva à página da série (10 cartões, sem Facebook). No espelho a história continua, porque o Webflow não despublica item citado pela página do autor.
