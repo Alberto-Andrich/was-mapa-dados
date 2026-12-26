@@ -47,4 +47,4 @@ As páginas não mostram editora, páginas nem ISBN: nada a corrigir, só a comp
 - **Só o resumo da busca:** Visit Svalbard, UNIS, Instituto Polar, Museu de Svalbard, BarentsWatch, World History Encyclopedia, população de 2012, Livraria Cultura.
 - **"Primeiro salto":** mantido. O lote 11 abriu a National Geographic de 6/12/2016, que diz ser a primeira vez. O blog da Jackson Kayak, de 9/10/2012, traz "First waterfall descent of Braswell Glacier" no resumo da busca, mas a página não abriu.
 - **Não conferi:** link da Amazon (o site recusa leitura automática), o site do Arthur, alexandresocci.com, a 5ª reimpressão, os 45 mil dólares, as datas de 2007 a 2009, e as páginas no ar nos temas claro e escuro.
-- **Regra das geleiras:** vale para barcos com até 12 passageiros. O aviso diz "barcos de passageiros menores".
+- **Regra das geleiras:** vale para barcos com até 12 passageiros. O aviso diz "barcos com até 12 passageiros" (corrigido na segunda leitura).
