@@ -86,3 +86,7 @@ marco-brotto, marcos-palhares, max-fercondini, maximo-kausch, ruver-bandeira, wa
 ## Para a conversa principal conferir
 - Departamentos, especialidades, loja, produtos de teste e promoções: não achei desvio no porteiro. Abrir um de cada pelo link secreto; se abrir, esconder.
 - Exportar do CMS as legendas das 18 galerias antigas: não foram medidas aqui.
+
+## 26/12, 14h51 — Aventureiros A no ar
+- 24 itens gravados e conferidos "igual"; oficial 2 vezes, contagem certa. O cartão antigo do Alvanir visto às 14h40 era página em cache: o `resumo` novo está gravado (conferir na próxima amostra).
+- A VER: /fr/ Fernando a 500 px mais larga que a tela; Alcides e Allan a 1400 px com barra lateral (suspeita: grade "Outros aventureiros"). Cartões de Fernando, Alcides, Alvanir e Ruver sem frase em "Continue a aventura".
