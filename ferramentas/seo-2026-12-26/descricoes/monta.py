@@ -1,5 +1,6 @@
 # Confere e escreve descricoes.json e DESCRICOES.md. Uso, na raiz: python3 ferramentas/seo-2026-12-26/descricoes/monta.py
-import json,os,sys
+import json,os,re,sys
+def fr(s): return re.sub(r'(?<=\d) (?=(?:\d{3}|h|m|km|°C)\b)|(?<=\d) (?=°C)|(?<=-20) | (?=[:;?!%»])','\u00a0',s) # espaço que não quebra, como no resto do site
 A=os.path.dirname(os.path.abspath(__file__)); H='/historias/'; T='/historico-de-atividades/'
 # endereço: (situação, nomes que têm de aparecer nas 4 línguas, pt, en, es, fr)
 D={
@@ -9,7 +10,7 @@ H+'de-volta-as-origens-da-terra':('no ar',['Alberto Andrich','La Payunia','Mendo
 "Alberto Andrich recuerda su expedición de 2010 a La Payunia, en Mendoza, Argentina: volcanes dormidos, suelo oscuro de basalto, guanacos y viento helado.",
 "Alberto Andrich raconte son expédition de 2010 à La Payunia, à Mendoza, en Argentine : volcans en sommeil, sol sombre de basalte, guanacos et vent glacé."),
 H+'nos-trilhos-da-vida':('no ar',['Arthur Simões','Uyuni'],
-"Arthur Simões conta como fez, de brincadeira, a foto nos trilhos do Salar de Uyuni, na Bolívia, e por que ela ganhou um sentido que ele não previa.",
+"Arthur Simões conta como a foto que fez de brincadeira nos trilhos do Salar de Uyuni, na Bolívia, ganhou um sentido que ele não previa.",
 "Arthur Simões tells how a photo taken as a joke on the train tracks of the Salar de Uyuni, in Bolivia, took on a meaning he had never intended.",
 "Arthur Simões cuenta cómo una foto hecha en broma en las vías del tren del Salar de Uyuni, en Bolivia, cobró un sentido que él no había previsto.",
 "Arthur Simões raconte comment une photo prise pour rire sur les rails du salar d’Uyuni, en Bolivie, a pris un sens qu’il n’avait pas prévu."),
@@ -21,13 +22,13 @@ H+'porta-aberta-nas-alturas':('no ar',['Alberto Andrich','2013','20 °C'],
 H+'sol-sob-a-agua':('no ar',['Alexandre Socci','Ben Stookesberry','Upside Down'],
 "No mar cristalino do Havaí, Alexandre Socci fotografa o rolamento de caiaque de Ben Stookesberry e vira a imagem de ponta-cabeça: nasce Upside Down.",
 "In Hawaii’s crystal-clear water, Alexandre Socci photographs Ben Stookesberry’s kayak roll and then flips the image: that is how Upside Down was born.",
-"En el agua cristalina de Hawái, Alexandre Socci fotografía el giro en kayak de Ben Stookesberry y pone la imagen del revés: así nace Upside Down.",
+"En el agua cristalina de Hawái, Alexandre Socci fotografía el esquimotaje de Ben Stookesberry y pone la imagen del revés: así nace Upside Down.",
 "Dans l’eau cristalline d’Hawaï, Alexandre Socci photographie l’esquimautage de Ben Stookesberry, puis retourne l’image : ainsi naît Upside Down."),
 H+'uma-manha-especial':('no ar',['Valter Patrial','Fitz Roy','Poincenot'],
-"Após dois dias de trekking sem ver o cume, Valter Patrial acorda às 4h no acampamento Poincenot e fotografa o Fitz Roy na luz laranja da manhã.",
-"After two days of trekking without seeing the summit, Valter Patrial wakes at 4 a.m. at Poincenot camp and photographs Fitz Roy in orange morning light.",
-"Tras dos días de trekking sin ver la cumbre, Valter Patrial despierta a las 4 en el campamento Poincenot y fotografía el Fitz Roy con luz naranja.",
-"Après deux jours de trek sans voir le sommet, Valter Patrial se lève à 4 h au camp Poincenot et photographie le Fitz Roy dans la lumière orangée."),
+"Após dois dias de trekking sem ver o cume, Valter Patrial acorda por volta das 4h no acampamento Poincenot e fotografa o Fitz Roy na luz laranja da manhã.",
+"After two days of trekking without seeing the summit, Valter Patrial wakes around 4 a.m. at Poincenot camp and photographs Fitz Roy in orange dawn light.",
+"Tras dos días de trekking sin ver la cumbre, Valter Patrial despierta hacia las 4 en el campamento Poincenot y fotografía el Fitz Roy con luz naranja.",
+"Après deux jours de trek sans voir le sommet, Valter Patrial se lève vers 4 h au camp Poincenot et photographie le Fitz Roy dans la lumière orangée."),
 H+'vestidos-e-tubaroes':('no ar',['Alexandre Socci','Karina Oliani','Bahamas'],
 "Nas Bahamas, Karina Oliani posa de vestido entre tubarões para chamar a atenção para a matança desses animais. Alexandre Socci conta como foi o ensaio.",
 "In the Bahamas, Karina Oliani poses in a dress among sharks to draw attention to the killing of these animals. Alexandre Socci tells the story.",
@@ -37,7 +38,7 @@ H+'caiaque-vs-lava':('retida',['Alexandre Socci','Pedro Oliva'],
 "Alexandre Socci conta a manhã em que fotografou o atleta Pedro Oliva de caiaque perto da lava que caía no mar, no Havaí. Feito por profissionais.",
 "Alexandre Socci recalls the morning he photographed athlete Pedro Oliva kayaking near lava falling into the sea in Hawaii. Done by professionals.",
 "Alexandre Socci cuenta la mañana en que fotografió al atleta Pedro Oliva en kayak cerca de la lava que caía al mar, en Hawái. Hecho por profesionales.",
-"Alexandre Socci raconte le matin où il a photographié l’athlète Pedro Oliva en kayak près de la lave tombant dans la mer, à Hawaï. Des professionnels."),
+"Alexandre Socci raconte le matin où il a photographié l’athlète Pedro Oliva en kayak près de la lave tombant dans la mer, à Hawaï. Par des professionnels."),
 H+'escoltado-no-iemen':('retida',['Arthur Simões','200 km','2008'],
 "Relato de 2008: na volta ao mundo de bicicleta, Arthur Simões é escoltado por soldados por cerca de 200 km no Iêmen. A história por trás da foto.",
 "A 2008 account: on his bicycle trip around the world, Arthur Simões is escorted by soldiers for about 200 km in Yemen. The story behind the photo.",
@@ -50,7 +51,7 @@ T+'adventure-crossroads-x-celebracao-de-aventura-e-exploracao-em-vitoria-es':('n
 "Rencontre de la WAS à Vitória, au Brésil, le 24 juin : Alberto Andrich et Marco Brotto parlent d’aurores ; autres sujets, traversées et plongée."),
 T+'diretoria-da-world-adventure-society-assina-ata-constitutiva':('no ar',['World Adventure Society','Casa Argentina','São Paulo','Adventure Sports Fair'],
 "A World Adventure Society nasce na Casa Argentina, em São Paulo: diretores assinam a ata constitutiva no lançamento da Adventure Sports Fair.",
-"The World Adventure Society is born at Casa Argentina, in São Paulo: directors sign its founding act at the launch of the Adventure Sports Fair.",
+"The World Adventure Society is born at Casa Argentina, in São Paulo: directors sign its founding charter at the launch of the Adventure Sports Fair.",
 "La World Adventure Society nace en la Casa Argentina, en São Paulo: directores firman el acta constitutiva en el lanzamiento de la Adventure Sports Fair.",
 "La World Adventure Society naît à la Casa Argentina, à São Paulo : ses directeurs signent l’acte constitutif au lancement de l’Adventure Sports Fair."),
 T+'ii-adventure-crossroads-uma-celebracao-inesquecivel-da-aventura-e-exploracao':('no ar',['2016','Danilo España','Luah Galvão','Sabrina Paschoal','Alexandre Socci','São Paulo'],
@@ -78,39 +79,40 @@ T+'was-realiza-primeiro-adventure-crossroads-em-parceria-com-adventure-sports-fa
 "On June 30, 2016, the first Adventure Crossroads brought TV reporter Celso Cavallini and diving instructor Allan Piccinin to São Paulo Expo.",
 "El 30 de junio de 2016, el primer Adventure Crossroads llevó al São Paulo Expo al reportero Celso Cavallini y al instructor de buceo Allan Piccinin.",
 "Le 30 juin 2016, le premier Adventure Crossroads a accueilli au São Paulo Expo le reporter Celso Cavallini et le moniteur de plongée Allan Piccinin."),
-T+'xi-adventure-crossroads-refletindo-sobre-o-encontro-inspirador-entre-aventura-e-conhecimento':('no ar',['XI Adventure Crossroads','Alphaville Mall','Alberto Andrich','Sanner Moraes'],
+T+'xi-adventure-crossroads-refletindo-sobre-o-encontro-inspirador-entre-aventura-e-conhecimento':('no ar',['Adventure Crossroads','Alphaville Mall','Alberto Andrich','Sanner Moraes'],
 "O XI Adventure Crossroads, no Alphaville Mall Lagoa dos Ingleses, teve Alberto Andrich sobre fotografia de aventura e Sanner Moraes sobre canionismo.",
-"The XI Adventure Crossroads, at Alphaville Mall Lagoa dos Ingleses, featured Alberto Andrich on adventure photography and Sanner Moraes on canyoning.",
+"The 11th Adventure Crossroads, at Alphaville Mall Lagoa dos Ingleses, featured Alberto Andrich on adventure photography and Sanner Moraes on canyoning.",
 "El XI Adventure Crossroads, en el Alphaville Mall Lagoa dos Ingleses, contó con Alberto Andrich (fotografía de aventura) y Sanner Moraes (barranquismo).",
 "Le XI Adventure Crossroads, à l’Alphaville Mall Lagoa dos Ingleses : Alberto Andrich sur la photo d’aventure et Sanner Moraes sur le canyoning."),
-T+'xiii-adventure-crossroads-aconteceu-no-ultimo-fim-de-semana-em-curitiba':('no ar',['XIII Adventure Crossroads','2018','Curitiba','Marco Brotto','Roy Rudnick','Michelle Weiss'],
+T+'xiii-adventure-crossroads-aconteceu-no-ultimo-fim-de-semana-em-curitiba':('no ar',['Adventure Crossroads','2018','Curitiba','Marco Brotto','Roy Rudnick','Michelle Weiss'],
 "Em 24 de março de 2018, o XIII Adventure Crossroads levou a Curitiba Marco Brotto, caçador de auroras, e o casal viajante Roy Rudnick e Michelle Weiss.",
-"On March 24, 2018, the XIII Adventure Crossroads brought aurora hunter Marco Brotto and travelers Roy Rudnick and Michelle Weiss to Curitiba, Brazil.",
+"On March 24, 2018, the 13th Adventure Crossroads brought aurora hunter Marco Brotto and travelers Roy Rudnick and Michelle Weiss to Curitiba, Brazil.",
 "El 24 de marzo de 2018, el XIII Adventure Crossroads llevó a Curitiba a Marco Brotto, cazador de auroras, y a los viajeros Roy Rudnick y Michelle Weiss.",
 "Le 24 mars 2018, le XIII Adventure Crossroads a réuni à Curitiba Marco Brotto, chasseur d’aurores, et les voyageurs Roy Rudnick et Michelle Weiss."),
-T+'was-lanca-primeira-base-em-socorro-sp-e-realiza-vi-adventure-crossroads':('no ar',['2016','WAS','Pedra Bela Vista','Socorro','VI Adventure Crossroads'],
+T+'was-lanca-primeira-base-em-socorro-sp-e-realiza-vi-adventure-crossroads':('no ar',['2016','WAS','Pedra Bela Vista','Socorro','Adventure Crossroads'],
 "Em 29 de outubro de 2016, a WAS abriu sua primeira base na Pedra Bela Vista, em Socorro (SP), com o VI Adventure Crossroads, palestras e música.",
-"On October 29, 2016, WAS opened its first base at Pedra Bela Vista, in Socorro, Brazil, with the VI Adventure Crossroads, talks and live music.",
+"On October 29, 2016, WAS opened its first base at Pedra Bela Vista, in Socorro, Brazil, with the 6th Adventure Crossroads, talks and live music.",
 "El 29 de octubre de 2016, la WAS abrió su primera base en la Pedra Bela Vista, en Socorro, Brasil, con el VI Adventure Crossroads, charlas y música.",
 "Le 29 octobre 2016, la WAS a ouvert sa première base à la Pedra Bela Vista, à Socorro, au Brésil, avec le VI Adventure Crossroads et des concerts."),
 }
 J=json.load(open('v1/busca/indice.json')); S={i['p']:i for i in J['itens']}; F=set(json.load(open('v1/busca/faltas.json'))['seo_sem_meta_description'])
 velhas={r[1] for i in J['itens'] for r in i['l'].values() if r}; ruim=[]; vistos=set()
 for p,(sit,nomes,*tx) in D.items():
-    if p not in F and 'socorro-sp' not in p: ruim.append(('não estava na lista de faltas',p))
+    tx[3]=fr(tx[3]); D[p]=(sit,nomes,*tx)
+    if sit=='no ar' and p not in F and 'socorro-sp' not in p: ruim.append(('não estava na lista de faltas',p))
     if (sit=='no ar')!=(p in S): ruim.append(('situação',p))
     for l,t in zip(('pt','en','es','fr'),tx):
         if not 120<=len(t)<=155: ruim.append((len(t),l,p,t))
         if '—' in t or '–' in t or t in velhas or t in vistos or not t.endswith('.'): ruim.append(('forma',l,p))
         vistos.add(t)
         for n in nomes:
-            if n not in t: ruim.append(('falta '+n,l,p))
+            if n not in t.replace('\u00a0',' '): ruim.append(('falta '+n,l,p))
 falta=F-set(D)-{x for x in F if x.startswith(('/staff','/parceiros'))}
 for r in ruim: print(r)
 print(len(D),'páginas; sem texto:',falta)
 if ruim: sys.exit(1)
 json.dump({p:{'situacao':v[0],'campo':'leading-de-destaque-do-texto' if p.startswith(H) else 'subtitulo',**dict(zip(('pt','en','es','fr'),v[2:]))} for p,v in D.items()},open(A+'/descricoes.json','w'),ensure_ascii=False,indent=1)
-m=['# Descrições para segunda leitura (26/12/2026)','Todas têm de 120 a 155 letras. Nada foi gravado. Observações e fontes no LEIA.md da pasta de cima.','']
+m=['# Descrições, já com a segunda leitura de 25/12/2026','Todas têm de 120 a 155 letras. Nada foi gravado. Observações e fontes no LEIA.md da pasta de cima.','']
 for p,v in D.items():
     m+=['## '+p,('**RETIDA: não gravar enquanto a história não voltar.**' if v[0]=='retida' else 'No ar.'),'']+['- **%s** (%d): %s'%(l,len(t),t) for l,t in zip(('pt','en','es','fr'),v[2:])]+['']
 open(A+'/DESCRICOES.md','w').write('\n'.join(m))

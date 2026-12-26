@@ -1,4 +1,6 @@
 # SEO da abertura: segunda leitura e peças prontas (26/12/2026)
+**Já teve segunda leitura, em 25/12/2026: ver `SEGUNDA-LEITURA.md`. Onde os dois diferem, vale ele, e a ordem de aplicação é a dele.**
+
 Nada foi aplicado: `worker/` e `v1/` estão como estavam. Parte de `dossies/SEO-ABERTURA-2026-12-25.md`.
 
 | Peça | Arquivo | Estado |
@@ -7,13 +9,13 @@ Nada foi aplicado: `worker/` e `v1/` estão como estavam. Parte de `dossies/SEO-
 | hreflang | constante `HREFLANG` no mesmo arquivo | pronto, **desligado** |
 | Língua na entrada | constante `ENTRADA` no mesmo arquivo | pronto, **desligado** |
 | Menu que grava a língua | `menu/menu-3.60.js` | pronto; precisa trocar o número no rodapé do Webflow |
-| Descrições | `descricoes/DESCRICOES.md` e `.json` | para segunda leitura |
+| Descrições | `descricoes/DESCRICOES.md` e `.json` | aprovadas, com 11 trechos corrigidos; filas em `ferramentas/cms/fila/seo-descricoes-*` |
 
 ## 1. O que a segunda leitura mudou nas 4 trocas
 **Endereços antigos.** Os 52 estão certos: todos no mapa do site antigo, nenhum no índice de hoje. O destino mudou em 28 (lista em `ENDERECOS.md`):
 - as 2 galerias (`al-andrich-...`) não acabaram, só trocaram de nome: agora vão para a própria galeria, com desvio definitivo (301), e não para a lista;
 - vídeos com nome de pessoa ou do projeto dela (19) vão para a página da pessoa. A Filmoteca é de filmes históricos e não tem esses vídeos;
-- as 7 lives vão para a página "WAS inova com lives inspiradoras", que conta essa história.
+- as 7 lives vão para a página "WAS inova com lives inspiradoras", que conta essa história. A antiga página Canal WAS também, porque era a lista das lives.
 
 O resto segue a proposta, com desvio provisório (302). Os 6 aventureiros sem perfil continuam assim até o dono dizer se voltam.
 
@@ -28,7 +30,7 @@ A falha antiga do `h1_teste` (5) citada no dossiê já não existe: o teste foi 
 ## 2. Subir o porteiro (até 29/12)
 1. `cmp worker/porteiro.js ferramentas/seo-2026-12-26/porteiro/porteiro-antes.js`. Se for diferente, alguém mexeu: rodar `node ferramentas/seo-2026-12-26/porteiro/monta.mjs` (refaz a partir do atual e para se um trecho mudou).
 2. `MF=/tmp/mf bash ferramentas/seo-2026-12-26/testes/roda.sh` tem de terminar em TUDO CERTO.
-3. Pelo link secreto, ANTES de subir: abrir /videos/7k e /waslives/observando-baleias-parte-1. Se a página existir, tirar a linha dela de `VELHOS`.
+3. Pelo link secreto, ANTES de subir: abrir /videos/7k, /waslives/observando-baleias-parte-1 e /galerias-de-videos/mundo-por-terra-videos. Os 3 modelos ainda estavam publicados no Webflow em 22/12. Se a página existir, tirar a linha dela de `VELHOS`.
 4. Copiar `porteiro/porteiro.js` por cima de `worker/porteiro.js` e `testes/h1_teste.mjs` por cima de `ferramentas/robos/h1_teste.mjs`. Subir.
 5. Conferir o teaser nas 4 línguas (`ferramentas/cms/ver-oficial.sh`). Pelo link secreto: 1 destino, 1 autor, 1 ficha da equipe, /videos/7k e /galerias/al-andrich-santorini.
 
@@ -67,7 +69,7 @@ Só age em `/`, depois da abertura. Ordem: robô ou pedido sem língua (o Google
 **Limite conhecido:** com cookies bloqueados, quem está fora do Brasil, escolhe PT e depois digita o endereço de novo volta à língua do país.
 
 ## 5. Descrições
-18 páginas x 4 línguas. **Quem escreveu não pode aprovar:** falta a segunda leitura.
+18 páginas x 4 línguas. Segunda leitura feita em 25/12.
 - **Sem texto no repositório:** Um Amigo na Fronteira. O que há é o texto de outra história, colado por engano. Não escrevi.
 - **Retidas:** Caiaque vs Lava e As Aparências Enganam têm descrição pronta, mas só para quando voltarem.
 - **Histórico:** no repositório há o texto em português (site antigo) e em francês. Inglês e espanhol foram traduzidos daqui.
@@ -84,7 +86,7 @@ Só age em `/`, depois da abertura. Ordem: robô ou pedido sem língua (o Google
 | H1 ajustado (desconta só essa etiqueta) | 102 de 102 |
 | decisões de 25/12 | 173 de 173 |
 | teaser, link secreto e abertura, com chave de ensaio | 44 de 44 |
-| SEO de 26/12 (`testes/seo_teste.mjs`) | 2.550 de 2.550 |
+| SEO de 26/12 (`testes/seo_teste.mjs`) | 2.547 de 2.547 (a conta varia com o índice do dia) |
 | menu 3.60 no navegador, 4 línguas, computador e celular (`testes/menu_teste.py`) | 144 de 144; o menu sai idêntico ao 3.59 |
 
 `ABERTURA`, `HASH`, o teaser e a escolha de língua do teaser são os mesmos: `monta.mjs` para se mudarem. Única diferença no teaser: os leitores do item "Robô do Google" passam a ver / em português.

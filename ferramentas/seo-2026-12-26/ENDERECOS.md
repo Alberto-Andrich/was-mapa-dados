@@ -6,7 +6,7 @@ Cada um estava no mapa do site antigo, não existe no índice da busca de hoje e
 | Antigo | Vai para | Tipo | Cópia |
 |---|---|---|---|
 | /conteudo/autores | /world/one-photo-one-story (Uma foto, uma história) | 302 | sim |
-| /conteudo/canal-was | /content/film-library (Filmoteca da WAS · Filmes históricos de exploração e aventura) | 302 | sim |
+| /conteudo/canal-was | /historico-de-atividades/was-inova-com-lives-inspiradoras-conectando-e-promovendo-a-aventura-responsavel (WAS inova com lives inspiradoras: conectando e promovendo a aventura responsável) | 302 | sim |
 | /waslives/de-bicicleta-no-tajiquistao-parte-1 | /historico-de-atividades/was-inova-com-lives-inspiradoras-conectando-e-promovendo-a-aventura-responsavel (WAS inova com lives inspiradoras: conectando e promovendo a aventura responsável) | 302 | sim |
 | /waslives/de-bicicleta-no-tajiquistao-parte-2 | /historico-de-atividades/was-inova-com-lives-inspiradoras-conectando-e-promovendo-a-aventura-responsavel (WAS inova com lives inspiradoras: conectando e promovendo a aventura responsável) | 302 | sim |
 | /waslives/na-natureza-selvagem-do-alaska | /historico-de-atividades/was-inova-com-lives-inspiradoras-conectando-e-promovendo-a-aventura-responsavel (WAS inova com lives inspiradoras: conectando e promovendo a aventura responsável) | 302 | sim |

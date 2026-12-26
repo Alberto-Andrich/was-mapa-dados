@@ -1,0 +1,366 @@
+{
+ "colecao": "64deae254b5dc28b318043ce",
+ "aviso": "LER O CMS ANTES. Rodar gravar.py em modo teste, depois ferramentas/uma-foto/confere_trava.py com esta fila e o backup que o teste guardou; gravar só com PODE GRAVAR. Isto muda a descrição que o Google lê; ver uma página antes de gravar todas. antes_esperado lido nos backups de 25/12, nas 4 línguas.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b3180473f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "de-volta-as-origens-da-terra",
+   "lingua": "pt",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "Alberto Andrich conta a expedição de 2010 a La Payunia, em Mendoza, Argentina: vulcões adormecidos, solo escuro de basalto, guanacos e vento gelado."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "de-volta-as-origens-da-terra",
+   "lingua": "en",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "Alberto Andrich recalls his 2010 expedition to La Payunia, in Mendoza, Argentina: dormant volcanoes, dark basalt ground, guanacos and freezing wind."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "de-volta-as-origens-da-terra",
+   "lingua": "es",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "Alberto Andrich recuerda su expedición de 2010 a La Payunia, en Mendoza, Argentina: volcanes dormidos, suelo oscuro de basalto, guanacos y viento helado."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473f",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "de-volta-as-origens-da-terra",
+   "lingua": "fr",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "Alberto Andrich raconte son expédition de 2010 à La Payunia, à Mendoza, en Argentine : volcans en sommeil, sol sombre de basalte, guanacos et vent glacé."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "nos-trilhos-da-vida",
+   "lingua": "pt",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "Arthur Simões conta como a foto que fez de brincadeira nos trilhos do Salar de Uyuni, na Bolívia, ganhou um sentido que ele não previa."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "nos-trilhos-da-vida",
+   "lingua": "en",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "Arthur Simões tells how a photo taken as a joke on the train tracks of the Salar de Uyuni, in Bolivia, took on a meaning he had never intended."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "nos-trilhos-da-vida",
+   "lingua": "es",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "Arthur Simões cuenta cómo una foto hecha en broma en las vías del tren del Salar de Uyuni, en Bolivia, cobró un sentido que él no había previsto."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "nos-trilhos-da-vida",
+   "lingua": "fr",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "Arthur Simões raconte comment une photo prise pour rire sur les rails du salar d’Uyuni, en Bolivie, a pris un sens qu’il n’avait pas prévu."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473a",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "porta-aberta-nas-alturas",
+   "lingua": "pt",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "Em março de 2013, Alberto Andrich fotografou o cume do Aconcágua da porta aberta de um helicóptero de resgate, a 7 mil metros e cerca de -20 °C."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "porta-aberta-nas-alturas",
+   "lingua": "en",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "In March 2013, Alberto Andrich photographed the summit of Aconcagua from the open door of a rescue helicopter, at 7,000 meters and about -20 °C."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "porta-aberta-nas-alturas",
+   "lingua": "es",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "En marzo de 2013, Alberto Andrich fotografió la cumbre del Aconcagua desde la puerta abierta de un helicóptero de rescate, a 7000 metros y unos -20 °C."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180473a",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "porta-aberta-nas-alturas",
+   "lingua": "fr",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "En mars 2013, Alberto Andrich a photographié le sommet de l’Aconcagua par la porte ouverte d’un hélicoptère de secours, à 7 000 m et environ -20 °C."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046f9",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "sol-sob-a-agua",
+   "lingua": "pt",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "No mar cristalino do Havaí, Alexandre Socci fotografa o rolamento de caiaque de Ben Stookesberry e vira a imagem de ponta-cabeça: nasce Upside Down."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046f9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "sol-sob-a-agua",
+   "lingua": "en",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "In Hawaii’s crystal-clear water, Alexandre Socci photographs Ben Stookesberry’s kayak roll and then flips the image: that is how Upside Down was born."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046f9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "sol-sob-a-agua",
+   "lingua": "es",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "En el agua cristalina de Hawái, Alexandre Socci fotografía el esquimotaje de Ben Stookesberry y pone la imagen del revés: así nace Upside Down."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046f9",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "sol-sob-a-agua",
+   "lingua": "fr",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "Dans l’eau cristalline d’Hawaï, Alexandre Socci photographie l’esquimautage de Ben Stookesberry, puis retourne l’image : ainsi naît Upside Down."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c0",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "uma-manha-especial",
+   "lingua": "pt",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "Após dois dias de trekking sem ver o cume, Valter Patrial acorda por volta das 4h no acampamento Poincenot e fotografa o Fitz Roy na luz laranja da manhã."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "uma-manha-especial",
+   "lingua": "en",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "After two days of trekking without seeing the summit, Valter Patrial wakes around 4 a.m. at Poincenot camp and photographs Fitz Roy in orange dawn light."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "uma-manha-especial",
+   "lingua": "es",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "Tras dos días de trekking sin ver la cumbre, Valter Patrial despierta hacia las 4 en el campamento Poincenot y fotografía el Fitz Roy con luz naranja."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c0",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "uma-manha-especial",
+   "lingua": "fr",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "Après deux jours de trek sans voir le sommet, Valter Patrial se lève vers 4 h au camp Poincenot et photographie le Fitz Roy dans la lumière orangée."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c7",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "vestidos-e-tubaroes",
+   "lingua": "pt",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "Nas Bahamas, Karina Oliani posa de vestido entre tubarões para chamar a atenção para a matança desses animais. Alexandre Socci conta como foi o ensaio."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "vestidos-e-tubaroes",
+   "lingua": "en",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "In the Bahamas, Karina Oliani poses in a dress among sharks to draw attention to the killing of these animals. Alexandre Socci tells the story."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c7",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "vestidos-e-tubaroes",
+   "lingua": "es",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "En las Bahamas, Karina Oliani posa con vestido entre tiburones para llamar la atención sobre su matanza. Alexandre Socci cuenta cómo fue la sesión."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c7",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "vestidos-e-tubaroes",
+   "lingua": "fr",
+   "antes_esperado": {
+    "leading-de-destaque-do-texto": null
+   },
+   "antes_sha256": {
+    "leading-de-destaque-do-texto": "74234e98afe7498fb5daf1f36ac2d78acc339464f950703b8c019892f982b90b"
+   },
+   "fieldData": {
+    "leading-de-destaque-do-texto": "Aux Bahamas, Karina Oliani pose en robe parmi les requins pour alerter sur leur massacre. Alexandre Socci raconte cette séance photo sous l’eau."
+   }
+  }
+ ]
+}
