@@ -16,22 +16,49 @@
  },
  "892ee1f748": {
   "termo": "Artemis rollout",
-  "candidatas": [],
+  "candidatas": [
+   {
+    "titulo": "File:Artemis I First Rollout (NHQ202203170023) crop.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Artemis_I_First_Rollout_%28NHQ202203170023%29_crop.jpg/1920px-Artemis_I_First_Rollout_%28NHQ202203170023%29_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Artemis_I_First_Rollout_(NHQ202203170023)_crop.jpg",
+    "lic": "Public domain",
+    "autor": "NASA",
+    "w": 3200,
+    "h": 3712
+   },
+   {
+    "titulo": "File:Artemis II Rollout (NHQ202603200037).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Artemis_II_Rollout_%28NHQ202603200037%29.jpg/1920px-Artemis_II_Rollout_%28NHQ202603200037%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Artemis_II_Rollout_(NHQ202603200037).jpg",
+    "lic": "Public domain",
+    "autor": "NASA Headquarters / NASA/Aubrey Gemignani",
+    "w": 8079,
+    "h": 5386
+   },
+   {
+    "titulo": "File:Artemis II Rollout (NHQ202601170091).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Artemis_II_Rollout_%28NHQ202601170091%29.jpg/1920px-Artemis_II_Rollout_%28NHQ202601170091%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Artemis_II_Rollout_(NHQ202601170091).jpg",
+    "lic": "Public domain",
+    "autor": "NASA Headquarters / NASA/Joel Kowsky",
+    "w": 8256,
+    "h": 5260
+   },
+   {
+    "titulo": "File:NASA's Artemis II SLS Rocket and Orion Spacecraft Rollout to Launch Pad 39B (KSC-01172026-Artemis II Rollout-26).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/NASA%27s_Artemis_II_SLS_Rocket_and_Orion_Spacecraft_Rollout_to_Launch_Pad_39B_%28KSC-01172026-Artemis_II_Rollout-26%29.jpg/1920px-NASA%27s_Artemis_II_SLS_Rocket_and_Orion_Spacecraft_Rollout_to_Launch_Pad_39B_%28KSC-01172026-Artemis_II_Rollout-26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:NASA%27s_Artemis_II_SLS_Rocket_and_Orion_Spacecraft_Rollout_to_Launch_Pad_39B_(KSC-01172026-Artemis_II_Rollout-26).jpg",
+    "lic": "Public domain",
+    "autor": "NASA Marshall Space Flight Center / NASA/Brandon Hancock",
+    "w": 6866,
+    "h": 3864
+   }
+  ],
   "recusadas": []
  },
  "861bf1f32e": {
   "termo": "Baffin Island Auyuittuq landscape",
-  "candidatas": [
-   {
-    "titulo": "File:IceBridge Flight Over Baffin Island.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/IceBridge_Flight_Over_Baffin_Island.jpg/1920px-IceBridge_Flight_Over_Baffin_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:IceBridge_Flight_Over_Baffin_Island.jpg",
-    "lic": "Public domain",
-    "autor": "NASA/Michael Studinger",
-    "w": 2400,
-    "h": 1590
-   }
-  ],
+  "candidatas": [],
   "recusadas": []
  },
  "fb2e054d8f": {
@@ -50,43 +77,16 @@
   "recusadas": []
  },
  "6fe5f4d82b": {
-  "termo": "Udzungwa",
+  "termo": "File:Udzungwa Mountains-2.jpg",
   "candidatas": [
    {
-    "titulo": "File:Exercising in the Udzungwa - Tanzania.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Exercising_in_the_Udzungwa_-_Tanzania.jpg/1920px-Exercising_in_the_Udzungwa_-_Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Exercising_in_the_Udzungwa_-_Tanzania.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Erasmus Kamugisha",
-    "w": 2000,
-    "h": 1325
-   },
-   {
-    "titulo": "File:Exercising while having fun in the Udzungwa - Tanzania.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Exercising_while_having_fun_in_the_Udzungwa_-_Tanzania.jpg/1920px-Exercising_while_having_fun_in_the_Udzungwa_-_Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Exercising_while_having_fun_in_the_Udzungwa_-_Tanzania.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Erasmus Kamugisha",
-    "w": 2000,
-    "h": 1181
-   },
-   {
-    "titulo": "File:Udzungwa Scarp Forest 20251206 070737.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Udzungwa_Scarp_Forest_20251206_070737.jpg/1920px-Udzungwa_Scarp_Forest_20251206_070737.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Udzungwa_Scarp_Forest_20251206_070737.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Josefito123",
-    "w": 3264,
-    "h": 2448
-   },
-   {
-    "titulo": "File:Udzungwa Scarp Forest 20251205 161308.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Udzungwa_Scarp_Forest_20251205_161308.jpg/1920px-Udzungwa_Scarp_Forest_20251205_161308.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Udzungwa_Scarp_Forest_20251205_161308.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Josefito123",
-    "w": 4080,
-    "h": 3060
+    "titulo": "File:Udzungwa Mountains-2.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Udzungwa_Mountains-2.jpg/1920px-Udzungwa_Mountains-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Udzungwa_Mountains-2.jpg",
+    "lic": "CC BY 2.0",
+    "autor": "Marc Veraart",
+    "w": 2048,
+    "h": 1365
    }
   ],
   "recusadas": []
@@ -557,66 +557,8 @@
  },
  "98fc9243c5": {
   "termo": "Mount Everest west ridge",
-  "candidatas": [
-   {
-    "titulo": "File:Everest West Ridge, Mount Everest, Himalayas.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Everest_West_Ridge,_Mount_Everest,_Himalayas.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Vyacheslav Argenberg",
-    "w": 3409,
-    "h": 2688
-   },
-   {
-    "titulo": "File:Hillary Step near Everest top (retouched).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Hillary_Step_near_Everest_top_%28retouched%29.jpg/1920px-Hillary_Step_near_Everest_top_%28retouched%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Hillary_Step_near_Everest_top_(retouched).jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "Debasish biswas kolkata Derivative work MagentaGreen",
-    "w": 2816,
-    "h": 2112
-   },
-   {
-    "titulo": "File:Mount Everest, the reconnaissance, 1921 (1922) (14745980196).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Mount_Everest%2C_the_reconnaissance%2C_1921_%281922%29_%2814745980196%29.jpg/1920px-Mount_Everest%2C_the_reconnaissance%2C_1921_%281922%29_%2814745980196%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Mount_Everest,_the_reconnaissance,_1921_(1922)_(14745980196).jpg",
-    "lic": "No restrictions",
-    "autor": "Internet Archive Book Images",
-    "w": 2128,
-    "h": 1530
-   },
-   {
-    "titulo": "File:ISS056-E-201412 - View of Himalayas - Mount Everest (East side) - Changtse Peak - Pumori - West Lingtren - West Rongbuk Glacier (cropped).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg/1920px-ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_%28East_side%29_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:ISS056-E-201412_-_View_of_Himalayas_-_Mount_Everest_(East_side)_-_Changtse_Peak_-_Pumori_-_West_Lingtren_-_West_Rongbuk_Glacier_(cropped).jpg",
-    "lic": "Public domain",
-    "autor": "Earth Science and Remote Sensing Unit, NASA Johnson Space Center",
-    "w": 2644,
-    "h": 1772
-   }
-  ],
-  "recusadas": [
-   [
-    "File:Mount Everest, West Ridge.jpg",
-    "largura 513"
-   ],
-   [
-    "File:Everest with West Ridge (cropped).jpg",
-    "largura 581"
-   ],
-   [
-    "File:Mt Everest north face marked01.png",
-    "largura 720"
-   ],
-   [
-    "File:North face marked.png",
-    "largura 720"
-   ],
-   [
-    "File:Lage des Mount Everest.PNG",
-    "largura 500"
-   ]
-  ]
+  "candidatas": [],
+  "recusadas": []
  },
  "53219799b9": {
   "termo": "File:Adult Caenorhabditis elegans.jpg",

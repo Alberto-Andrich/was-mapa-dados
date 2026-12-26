@@ -90,7 +90,11 @@
      ],
      "alt": "Fusée SLS du programme Artemis au centre spatial Kennedy"
     }
-   }
+   },
+   "img": "892ee1f748",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Artemis_I_First_Rollout_%28NHQ202203170023%29_crop.jpg/1920px-Artemis_I_First_Rollout_%28NHQ202203170023%29_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "NASA, Wikimedia Commons, Public domain"
   },
   {
    "id": "861bf1f32e",
@@ -133,11 +137,7 @@
      ],
      "alt": "Paysage de l’île de Baffin, dans l’Arctique canadien"
     }
-   },
-   "img": "861bf1f32e",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/IceBridge_Flight_Over_Baffin_Island.jpg/1920px-IceBridge_Flight_Over_Baffin_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "NASA/Michael Studinger, Wikimedia Commons, Public domain"
+   }
   },
   {
    "id": "fb2e054d8f",
@@ -229,9 +229,9 @@
     }
    },
    "img": "6fe5f4d82b",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Exercising_in_the_Udzungwa_-_Tanzania.jpg/1920px-Exercising_in_the_Udzungwa_-_Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Udzungwa_Mountains-2.jpg/1920px-Udzungwa_Mountains-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "img_ilustr": true,
-   "img_credito": "Erasmus Kamugisha, Wikimedia Commons, CC BY-SA 4.0"
+   "img_credito": "Marc Veraart, Wikimedia Commons, CC BY 2.0"
   },
   {
    "id": "ha-2026-12-26-2004",
@@ -2642,11 +2642,7 @@
      "alt": "Image d’illustration : l’Everest"
     }
    },
-   "foco": 50,
-   "img": "98fc9243c5",
-   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg/1920px-Everest_West_Ridge%2C_Mount_Everest%2C_Himalayas.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "img_ilustr": true,
-   "img_credito": "Vyacheslav Argenberg, Wikimedia Commons, CC BY 4.0"
+   "foco": 50
   },
   {
    "id": "c2511438a5",
