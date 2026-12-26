@@ -50,8 +50,7 @@ T = dict(
   ('Retrato de Aleixo Belov','Grandes exploradores','Aleixo Belov','El navegante que invitó a Léo al Fraternidade.','Ver el perfil'),
   ('El catamarán Igloo al pie de los acantilados de Arctic Bay','Exploradores WAS','Beto Pandiani','Navegante de grandes travesías en barcos sin cabina.','Ver el perfil'),
   ('Una placa de hielo vista desde arriba, con el pequeño Igloo al lado','Exploradores WAS','Alexandre Socci','El fotógrafo que documentó la Rota Polar por tierra.','Ver el perfil')])],
- mapa=dict(h='El viaje en el mapa',p='De Salvador al Ártico y de vuelta: la ruta del Fraternidade en 2022, con Léo en la tripulación.',alt='Mapa del viaje del Fraternidade en 2022: Salvador, Panamá, Hawái, Alaska, Paso del Noroeste, Groenlandia, Azores y Salvador',cap='El viaje del Fraternidade en 2022. Trazado aproximado. Mapa: World Adventure Society. Base: Natural Earth.',
-   pts=['Salvador','Panamá','Hilo, Hawái','Dutch Harbor','Nome','Paso del Noroeste','Groenlandia','Horta, Azores']),
+ mapa=dict(h='Los lugares en el mapa',p='De Bahía al Ártico, de la Antártida a Japón: los lugares del trabajo de Léo y la ruta del Fraternidade en 2022. Toque un punto para leer más.',cap='Los lugares de Leonardo Papini y el viaje del Fraternidade en 2022, en trazado aproximado. Mapa: World Adventure Society.'),
  tl=dict(h='Cronología',i=[
   ('1998','Estudia Diseño Industrial en la FAAP y pasa por el Senac, en São Paulo.'),
   ('2000','Hace el Curso Abril de Jornalismo y es becario en *Quatro Rodas* y en *Folha de S.Paulo*.'),
@@ -63,6 +62,6 @@ T = dict(
   ('2023','Expone 44 fotos en *Aleixo Belov na Passagem Noroeste*, en el Museu do Mar, en Salvador, a partir del 4 de julio.'),
   ('2024','Sus imágenes están en el corto *Belov: Uma Vida no Mar*, premiado en Venecia.'),
   ('2026','Entra en la WAS como Explorador WAS.')]),
- cred=dict(h='Créditos y fuentes',fotos='Retrato de Aleixo Belov: Leonardo Papini, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg). Mar de hielo, Igloo, placa de hielo y Arctic Bay: Igor Bely / WAS / Rota Polar. Mapa: World Adventure Society, con base de Natural Earth.',
+ cred=dict(h='Créditos y fuentes',fotos='Retrato de Aleixo Belov: Leonardo Papini, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), vía [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Foto_Belov_-_Viagem_Passagem_Noroeste.jpg). Mar de hielo, Igloo, placa de hielo y Arctic Bay: Igor Bely / WAS / Rota Polar. Mapa: World Adventure Society.',
   fontes_l='Fuentes:',nota='Lo que aparece como “según él”, “según sus cuentas”, “cuenta” o “dice”, además de la formación y de las fechas de su carrera en la prensa, viene del texto que Leonardo Papini envió a la WAS en 2026.',acervo='archivo de la World Adventure Society'),
 )

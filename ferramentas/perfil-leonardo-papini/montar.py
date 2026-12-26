@@ -1,6 +1,6 @@
-"""Monta PERFIL-<L>.md, CAMPOS.json e os mapas do perfil de Leonardo Papini. python3 -B montar.py [pt en es fr]. Nada é enviado ao Webflow."""
+"""Monta PERFIL-<L>.md e CAMPOS.json do perfil de Leonardo Papini. python3 -B montar.py [pt en es fr]. Nada é enviado ao Webflow."""
 import importlib, json, os, re, sys
-AQ = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [AQ, os.path.join(AQ, '..', 'exploradores')]
+AQ = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, AQ)
 from fontes_l import F
 W = 'https://was-mapa-dados.albertoandrich.workers.dev/v1/'
 CDN = 'https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/'
@@ -25,7 +25,7 @@ def corpo(T):
         return f"<div class='{c}' id='{id}'><div class='dw-wrap'><h2 class='dw-h2'>{i(h)}</h2>{miolo}</div></div>"
     fig = lambda d: f"<figure class='dw-fig'>{img(d['img'], 1600, d['alt'], 'dw-img')}<figcaption class='dw-cap'>{i(d['cap'])}</figcaption></figure>"
     P = lambda ps: ''.join(fig(p) if isinstance(p, dict) else f"<p class='dw-p'{sem_auto(p)}>{i(p)}</p>" for p in ps)
-    o = [f"<div data-rt-embed-type='true'><p class='av2-sub' data-subtitulo='1'>{i(T['sub'])}</p><style>.lp-abre img{{aspect-ratio:4/5;object-fit:cover;object-position:80% 50%;max-width:460px;width:100%}}#av2 .w-richtext #mundo .dw-fig-map,#av2 .w-richtext #mundo .dw-fig-map img{{max-width:1360px;width:100%}}</style>"]
+    o = [f"<div data-rt-embed-type='true'><p class='av2-sub' data-subtitulo='1'>{i(T['sub'])}</p><style>.lp-abre img{{aspect-ratio:4/5;object-fit:cover;object-position:80% 50%;max-width:460px;width:100%}}</style>"]
     o.append(f"<div class='dw-section' id='inicio'><div class='dw-wrap'><div class='dw-kicker'>{i(T['kicker'])}</div><p class='dw-lead'>{i(T['lead'])}</p><div class='dw-grid2'><figure class='dw-fig lp-abre'>{img(GELO, 1600, T['abre_alt'], 'dw-img', 'webp')}<figcaption class='dw-cap'>{i(T['abre_cap'])}</figcaption></figure><div class='dw-facts'>" + ''.join(f"<div class='dw-fact-l'>{i(a)}</div><div class='dw-fact-v'>{i(b)}</div>" for a, b in T['fatos']) + "</div></div><div class='dw-nav'>" + ''.join(f"<a href='#{a}' class='dw-nav-a'>{i(b)}</a>" for a, b in T['nav']) + "</div></div></div>")
     for s in T['secoes']:
         m = P(s['p'])
@@ -34,7 +34,7 @@ def corpo(T):
         o.append(sec(s['id'], s['h'], m))
     cards = ''.join(f"<a href='{pre}{u}' class='ds-card ds-card-link'>{img(b, 960, alt, 'ds-card-img')}<div class='ds-card-body'><div class='ds-meta'>{i(me)}</div><h3 class='dw-card-h'>{i(h)}</h3><p class='dw-card-p'>{i(p)}</p><div class='ds-more'>{i(mo)}</div></div></a>" for u, b, alt, me, h, p, mo in T['cards'])
     o.append(sec('na-was', T['was']['h'], P(T['was']['p']) + f"<div class='dw-cards'>{cards}</div>"))
-    M = T['mapa']; o.append(sec('mundo', M['h'], P([M['p']]) + f"<figure class='dw-fig-map'><img src='{W}exploradores/mapas/{SLUG}-mapa-{L}.svg' loading='lazy' alt='{at(M['alt'])}' class='dw-img'><figcaption class='dw-cap'>{i(M['cap'])}</figcaption></figure>"))
+    M = T['mapa']; o.append(sec('mundo', M['h'], P([M['p']]) + f"<figure class='dw-fig-map'><figcaption class='dw-cap'>{i(M['cap'])}</figcaption></figure>"))
     o.append(sec('linha-do-tempo', T['tl']['h'], "<div class='dw-tl'>" + ''.join(f"<div class='dw-tl-item'><div class='dw-tl-dot'></div><div class='dw-tl-y'>{y}</div><div class='dw-tl-t'{sem_auto(t)}>{i(t)}</div></div>" for y, t in T['tl']['i']) + '</div>'))
     C = T['cred']; fl = '; '.join(f"<a href='{u}' class='dw-link' target='_blank' rel='noopener'>{at(r)}</a>" for u, r in T.get('fontes', F))
     o.append(sec('creditos', C['h'], f"<p class='dw-small'>{i(C['fotos'])}</p><p class='dw-small'><strong>{C['fontes_l']}</strong> {fl}; {i(C['acervo'])}.</p><p class='dw-small'>{i(C['nota'])}</p>"))
@@ -57,13 +57,6 @@ def md(T):
     o += [f"## {T['mapa']['h']}", T['mapa']['p'], T['mapa']['cap'], f"## {T['tl']['h']}", '\n'.join(f'- **{y}:** {t}' for y, t in T['tl']['i'])]
     C = T['cred']; o += [f"## {C['h']}", C['fotos'], f"**{C['fontes_l']}** " + '; '.join(f'[{r}]({u})' for u, r in T.get('fontes', F)) + f"; {C['acervo']}.", C['nota']]
     return '\n\n'.join(o) + '\n'
-def mapa(T):
-    import mapa as mp
-    g = json.load(open(os.path.join(AQ, 'mapas', 'rota-2022.json')))
-    n = T['mapa']['pts']
-    P = [(-38.5, -13.0, 'l'), (-79.5, 9.0, 'rd'), (-155.1, 19.7, 'r'), (-166.5, 53.9, 'rd'), (-165.4, 64.5, 'r'), (-101.4, 68.7, 'cd'), (-51.7, 64.2, 'rd'), (-28.6, 38.5, 'l')]
-    s = mp.svg(dict(proj='merc', bbox=(-185, -5, -24, 78), W=1360, rotas=[g], pts=[(a, b, n[k], c) for k, (a, b, c) in enumerate(P)], titulo=T['mapa']['alt'].replace('"', '')))
-    open(os.path.join(AQ, 'mapas', f"{SLUG}-mapa-{T['lang']}.svg"), 'w').write(s)
 FOTO = {'fileId': '6b086b18632266b42ef2de38', 'url': CDN + GELO + '.webp'}
 ICO = {'fileId': '6b0c6a4b67f0b8c243a7eedd', 'url': 'https://cdn.prod.website-files.com/5c923f7917f49d6c349d9483/6b0c6a4b67f0b8c243a7eedd_6b0c68bd77d6d4459f508167_perereca-camera.svg', 'alt': None}
 def campos(T):
@@ -77,11 +70,11 @@ if __name__ == '__main__':
     ls = sys.argv[1:] or ['pt', 'en', 'es', 'fr']; itens = []; com = []
     for L in ls:
         T = importlib.import_module('texto_' + L).T
-        open(os.path.join(AQ, f'PERFIL-{L.upper()}.md'), 'w').write(md(T)); mapa(T); f = campos(T)
+        open(os.path.join(AQ, f'PERFIL-{L.upper()}.md'), 'w').write(md(T)); f = campos(T)
         FRASE = True; com.append({'id': ITEM, 'lingua': L, 'slug': SLUG, 'cmsLocaleId': LOC[L], 'fieldData': campos(T)}); FRASE = False
         itens.append({'id': ITEM, 'lingua': L, 'slug': SLUG, 'cmsLocaleId': LOC[L], 'fieldData': f})
         print(L, 'corpo', len(f['corpo']), 'título', len(f['titulo-seo']), 'descrição', len(f['descricao-seo']), 'resumo', len(f['resumo']))
-    if len(ls) == 4: saida = {'_como_criar': ['1. Copiar mapas/*.svg para v1/exploradores/mapas/ e esperar o Worker.',
+    if len(ls) == 4: saida = {'_como_criar': ['1. O mapa é o interativo da WAS (mini-mapa-aventureiros-v5.js, rodapé do modelo): ver MAPA.md. Os SVG em mapas/ ficaram sem uso.',
       '2. MCP create_collection_items na coleção, isDraft true, cmsLocaleIds com as 4 línguas de uma vez, fieldData só com name e slug (chave criar). NUNCA criar língua por POST com id.',
       '0. O ITEM JÁ EXISTE (6b30335b3453bf532c4c3e2b, 26/12/2026): não criar de novo. Correções vão por fila com trocas (fila_correcao.py).',
       '3. Copiar este arquivo para ferramentas/cms/fila/perfil-leonardo-papini.json.',
