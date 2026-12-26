@@ -1,0 +1,263 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "SÓ COM SEGUNDA LEITURA. DEPOIS de respostas-1754-aventureiros.json (mexe nos mesmos dois perfis). gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "al-andrich",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "c54f4a5521a92b0bfe676224de929730ec3fe3c80b2b3e3883d174cfba1766ac",
+    "descricao-seo": "da1298a4ff0ff5317bda798bcb50693f5a198bd47af8f67088164c62683d0190"
+   },
+   "fieldData": {
+    "descricao-seo": "Fundador e presidente da World Adventure Society, Alberto Andrich filmou a Rota Polar no Ártico, codirigiu Brejões Connection e fotografou do Aconcágua ao Uyuni."
+   },
+   "trocas": [
+    {
+     "antes": "dirigiu o filme sobre a conexão submersa",
+     "depois": "dirigiu com Alexandre Socci o filme sobre a conexão submersa"
+    },
+    {
+     "antes": "dirigiu Brejões Connection",
+     "depois": "codirigiu Brejões Connection"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "al-andrich",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "b731fa866a86fe565940862076c4ad785d512395cbfa0b105c227919cd1031d5",
+    "descricao-seo": "bbd47faefc2265151fd618497d01b1137719b3002fbff8370ce2d410cf0f91fd"
+   },
+   "fieldData": {
+    "descricao-seo": "Founder and president of the World Adventure Society, Alberto Andrich filmed Polar Route in the Arctic, co-directed Brejões Connection and shot Aconcagua and Uyuni."
+   },
+   "trocas": [
+    {
+     "antes": "directed the film about the underwater connection of",
+     "depois": "co-directed with Alexandre Socci the film about the underwater connection of"
+    },
+    {
+     "antes": "directed Brejões Connection",
+     "depois": "co-directed Brejões Connection"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "al-andrich",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "4dc4e5f79f88cc8b6bb5a9a9ebf681dd680a53569e6141f3e6e9c8e2af2cae25",
+    "descricao-seo": "37ebc7ab1d9ee7834bfa56aaa409efbf15ba8ad4283b7a0ad716342f52c556ea"
+   },
+   "fieldData": {
+    "descricao-seo": "Fundador y presidente de la World Adventure Society, Alberto Andrich filmó Ruta Polar en el Ártico, codirigió Brejões Connection y fotografió el Aconcagua y Uyuni."
+   },
+   "trocas": [
+    {
+     "antes": "dirigió la película sobre la conexión sumergida",
+     "depois": "dirigió con Alexandre Socci la película sobre la conexión sumergida"
+    },
+    {
+     "antes": "dirigió Brejões Connection",
+     "depois": "codirigió Brejões Connection"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046fb",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "al-andrich",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "6f31e3359274dddb884f4360160c52da7f37ab87abbc4d7faeca58b35ad9fdff"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "a coréalisé le film sur la jonction immergée",
+     "depois": "a coréalisé avec Alexandre Socci le film sur la jonction immergée"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alexandre-socci",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "00de25dc41b7efe62b6fccaccaef32b4d69788685ed4f11effaff2f5e4fd8fc1",
+    "descricao-seo": "888646dc1595d1164f6999e570bbf5691baa5169812c279b775258ef858284d8"
+   },
+   "fieldData": {
+    "descricao-seo": "Alexandre Socci, vice-presidente da WAS, fotografou o salto de caiaque de uma geleira em Svalbard, filmou a Rota Polar e codirigiu Brejões Connection."
+   },
+   "trocas": [
+    {
+     "antes": "e dirigiu o filme <em>Brejões Connection</em>",
+     "depois": "e dirigiu com Alberto Andrich o filme <em>Brejões Connection</em>"
+    },
+    {
+     "antes": "diretor de <em>Brejões Connection</em>",
+     "depois": "codiretor de <em>Brejões Connection</em>"
+    },
+    {
+     "antes": "filme de 62 minutos dirigido por ele e lançado",
+     "depois": "filme de 62 minutos dirigido por ele e por Alberto Andrich e lançado"
+    },
+    {
+     "antes": ", dirigiu <em>Brejões Connection</em> e trabalhou",
+     "depois": ", codirigiu <em>Brejões Connection</em> e trabalhou"
+    },
+    {
+     "antes": "O filme da conexão submersa, dirigido por Socci.",
+     "depois": "O filme da conexão submersa, dirigido por Socci e Alberto Andrich."
+    },
+    {
+     "antes": "<em>Brejões Connection</em>, dirigido por ele, que recebe",
+     "depois": "<em>Brejões Connection</em>, dirigido por ele e por Alberto Andrich, que recebe"
+    },
+    {
+     "antes": "dirigiu Brejões Connection",
+     "depois": "codirigiu Brejões Connection"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alexandre-socci",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "2de661609165a2bf1a00ac8a7c6504ee1229fea434c1d3302a3997d3f9fc57f8",
+    "descricao-seo": "2995197bdfe20660809b8bac136f51053f570735a8b1fc06529873893193e49d"
+   },
+   "fieldData": {
+    "descricao-seo": "Alexandre Socci, WAS vice-president, shot the kayak jump from a Svalbard glacier, filmed Rota Polar in the Arctic and co-directed Brejões Connection."
+   },
+   "trocas": [
+    {
+     "antes": "and directed the film <em>Brejões Connection</em>",
+     "depois": "and co-directed with Alberto Andrich the film <em>Brejões Connection</em>"
+    },
+    {
+     "antes": "director of <em>Brejões Connection</em>",
+     "depois": "co-director of <em>Brejões Connection</em>"
+    },
+    {
+     "antes": "a 62-minute film he directed, released",
+     "depois": "a 62-minute film he directed with Alberto Andrich, released"
+    },
+    {
+     "antes": ", directed <em>Brejões Connection</em> and worked",
+     "depois": ", co-directed <em>Brejões Connection</em> and worked"
+    },
+    {
+     "antes": "The film of the underwater connection, directed by Socci.",
+     "depois": "The film of the underwater connection, directed by Socci and Alberto Andrich."
+    },
+    {
+     "antes": "<em>Brejões Connection</em>, which he directed and which wins",
+     "depois": "<em>Brejões Connection</em>, which he directed with Alberto Andrich and which wins"
+    },
+    {
+     "antes": "directed Brejões Connection",
+     "depois": "co-directed Brejões Connection"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alexandre-socci",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "22ca0d5752153a3a91d5efc8e280c3839c85fd16b01567d61d5ea2a9c1217cf5",
+    "descricao-seo": "549599ef3e78f959c50f04ef5feef534cab2caf790f2982edd35172d76581d34"
+   },
+   "fieldData": {
+    "descricao-seo": "Alexandre Socci, vicepresidente de la WAS, fotografió el salto en kayak desde un glaciar de Svalbard, filmó Rota Polar y codirigió Brejões Connection."
+   },
+   "trocas": [
+    {
+     "antes": "y dirigió la película <em>Brejões Connection</em>",
+     "depois": "y dirigió con Alberto Andrich la película <em>Brejões Connection</em>"
+    },
+    {
+     "antes": "director de <em>Brejões Connection</em>",
+     "depois": "codirector de <em>Brejões Connection</em>"
+    },
+    {
+     "antes": "película de 62 minutos dirigida por él y estrenada",
+     "depois": "película de 62 minutos dirigida por él y por Alberto Andrich y estrenada"
+    },
+    {
+     "antes": ", dirigió <em>Brejões Connection</em> y trabajó",
+     "depois": ", codirigió <em>Brejões Connection</em> y trabajó"
+    },
+    {
+     "antes": "dirigida por Socci.",
+     "depois": "dirigida por Socci y Alberto Andrich."
+    },
+    {
+     "antes": "<em>Brejões Connection</em>, dirigida por él, que recibe",
+     "depois": "<em>Brejões Connection</em>, dirigida por él y por Alberto Andrich, que recibe"
+    },
+    {
+     "antes": "dirigió Brejões Connection",
+     "depois": "codirigió Brejões Connection"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804755",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alexandre-socci",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "e24c59e3cb0723e3c22bccf9bf7153887d9be9c2745159b8b3a2977901eabd43",
+    "descricao-seo": "7ddd527cd7f717ba174b6e3ceca1f4041c6f6b662f75fa9f8c32dc94ee625391"
+   },
+   "fieldData": {
+    "descricao-seo": "Alexandre Socci, vice-président de la WAS, a photographié le saut en kayak d’un glacier au Svalbard, filmé la Rota Polar et coréalisé Brejões Connection."
+   },
+   "trocas": [
+    {
+     "antes": "et a réalisé le film <em>Brejões Connection</em>",
+     "depois": "et a coréalisé avec Alberto Andrich le film <em>Brejões Connection</em>"
+    },
+    {
+     "antes": "réalisateur de <em>Brejões Connection</em>",
+     "depois": "coréalisateur de <em>Brejões Connection</em>"
+    },
+    {
+     "antes": "film de 62 minutes qu’il a réalisé et que",
+     "depois": "film de 62 minutes qu’il a réalisé avec Alberto Andrich et que"
+    },
+    {
+     "antes": ", réalisé <em>Brejões Connection</em> et travaillé",
+     "depois": ", coréalisé <em>Brejões Connection</em> et travaillé"
+    },
+    {
+     "antes": "réalisé par Socci.",
+     "depois": "réalisé par Socci et Alberto Andrich."
+    },
+    {
+     "antes": "<em>Brejões Connection</em>, qu’il a réalisé et qui reçoit",
+     "depois": "<em>Brejões Connection</em>, qu’il a réalisé avec Alberto Andrich et qui reçoit"
+    },
+    {
+     "antes": "réalisé Brejões Connection",
+     "depois": "coréalisé Brejões Connection"
+    }
+   ]
+  }
+ ]
+}

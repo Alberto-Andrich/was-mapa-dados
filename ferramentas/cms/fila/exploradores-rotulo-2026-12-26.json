@@ -1,0 +1,486 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "SÓ COM SEGUNDA LEITURA. DEPOIS de respostas-1754-reservada.json (a soma do Marco Brotto conta com ela). gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b3180470a",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ale-dupont",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "b19bab8f1a254bf1dd67946b4a9d4a05d324c5d4ee512bdda53cd5b4aceae9e7"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureiros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    },
+    {
+     "antes": "Ale Dupont é aventureiro da WAS.",
+     "depois": "Ale Dupont é explorador da WAS."
+    },
+    {
+     "antes": "ds-meta'>Aventureiros WAS</div><h3 class='dw-card-h'>Alexandre Socci",
+     "depois": "ds-meta'>Exploradores WAS</div><h3 class='dw-card-h'>Alexandre Socci"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180470a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ale-dupont",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "a72e357f1048318843d928aa6f0829e79342e6e67c71c8627c7a860f609b166b"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>WAS Adventurers ·",
+     "depois": "dw-kicker'>WAS Explorers ·"
+    },
+    {
+     "antes": "Ale Dupont is a WAS adventurer.",
+     "depois": "Ale Dupont is a WAS explorer."
+    },
+    {
+     "antes": "ds-meta'>WAS Adventurers</div><h3 class='dw-card-h'>Alexandre Socci",
+     "depois": "ds-meta'>WAS Explorers</div><h3 class='dw-card-h'>Alexandre Socci"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180470a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ale-dupont",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "185ac1c113392630d3201e8ee95fec2117f772155776bded599f7c83ee8ac44e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    },
+    {
+     "antes": "Ale Dupont es aventurero de la WAS.",
+     "depois": "Ale Dupont es explorador de la WAS."
+    },
+    {
+     "antes": "ds-meta'>Aventureros WAS</div><h3 class='dw-card-h'>Alexandre Socci",
+     "depois": "ds-meta'>Exploradores WAS</div><h3 class='dw-card-h'>Alexandre Socci"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180470a",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ale-dupont",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "5dfc87f98e40d01dc472c3c27ac332c3adba79c42851d1ec378ad20e11ae2764"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventuriers WAS ·",
+     "depois": "dw-kicker'>Explorateurs WAS ·"
+    },
+    {
+     "antes": "Ale Dupont est un aventurier de la WAS.",
+     "depois": "Ale Dupont est un explorateur de la WAS."
+    },
+    {
+     "antes": "ds-meta'>Aventuriers WAS</div><h3 class='dw-card-h'>Alexandre Socci",
+     "depois": "ds-meta'>Explorateurs WAS</div><h3 class='dw-card-h'>Alexandre Socci"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804736",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "9ffcce10285b581a0fc86622b34137066ef98a5f5137d2fdde9127430e671537"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventureiro WAS</div><h3 class='dw-card-h'>Ale Dupont",
+     "depois": "ds-meta'>Explorador WAS</div><h3 class='dw-card-h'>Ale Dupont"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804736",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "a81bf67d30546a60b4073455e40a5b80e2fcec59914e64e6d188920e73c5d339"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>WAS Adventurer</div><h3 class='dw-card-h'>Ale Dupont",
+     "depois": "ds-meta'>WAS Explorer</div><h3 class='dw-card-h'>Ale Dupont"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804736",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "48625e16266b78c10f201c271300608b815570932f5c93f09063d68fd4509954"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventurero WAS</div><h3 class='dw-card-h'>Ale Dupont",
+     "depois": "ds-meta'>Explorador WAS</div><h3 class='dw-card-h'>Ale Dupont"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804736",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "alvanir-jornada-oliveira",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "b405608faff77ada4704dac2913badabcf80f650961c5db2ce1b429ce3b9fdbe"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventurier WAS</div><h3 class='dw-card-h'>Ale Dupont",
+     "depois": "ds-meta'>Explorateur WAS</div><h3 class='dw-card-h'>Ale Dupont"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047aa",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "coronel-leite",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "b718d38a87ea73f187f3e9ab6d6abff510e56172c9caba834a7b5c11c34b774f"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureiros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    },
+    {
+     "antes": "ds-meta'>Aventureiros WAS</div><h3 class='dw-card-h'>Marco Brotto",
+     "depois": "ds-meta'>Exploradores WAS</div><h3 class='dw-card-h'>Marco Brotto"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047aa",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "coronel-leite",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "62f38b0c8012167d4b3cf9f3899f04090c4a211396fe1e70422c674b913a5eb6"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>WAS Adventurers ·",
+     "depois": "dw-kicker'>WAS Explorers ·"
+    },
+    {
+     "antes": "ds-meta'>WAS Adventurers</div><h3 class='dw-card-h'>Marco Brotto",
+     "depois": "ds-meta'>WAS Explorers</div><h3 class='dw-card-h'>Marco Brotto"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047aa",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "coronel-leite",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "4ab57e3de2a141a0729accc80b83f8d7dee99cd6adbe71925ad7f8a9ce743d32"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    },
+    {
+     "antes": "ds-meta'>Aventureros WAS</div><h3 class='dw-card-h'>Marco Brotto",
+     "depois": "ds-meta'>Exploradores WAS</div><h3 class='dw-card-h'>Marco Brotto"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047aa",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "coronel-leite",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "2ab31142653f3b36c604646a035dea22f3919f892a3bbc6ea59ab5777d891ca4"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventuriers de la WAS ·",
+     "depois": "dw-kicker'>Explorateurs WAS ·"
+    },
+    {
+     "antes": "ds-meta'>Aventuriers de la WAS</div><h3 class='dw-card-h'>Marco Brotto",
+     "depois": "ds-meta'>Explorateurs WAS</div><h3 class='dw-card-h'>Marco Brotto"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804796",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "cristian-dimitrius",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "9a0ea4fc1e8014d8a1d43be9a6965869675e6ad3035b62d937427c9060b8ced3"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureiros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    },
+    {
+     "antes": "é um dos aventureiros da WAS.",
+     "depois": "é um dos exploradores da WAS."
+    },
+    {
+     "antes": "ds-meta'>Aventureiros WAS</div><h3 class='dw-card-h'>Valter Patrial",
+     "depois": "ds-meta'>Exploradores WAS</div><h3 class='dw-card-h'>Valter Patrial"
+    },
+    {
+     "antes": "Outro aventureiro da WAS que",
+     "depois": "Outro explorador da WAS que"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804796",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "cristian-dimitrius",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "6bbca9e18317a6d25e45344a3c6fb3b3c64d9522a45cb1d998ebebb4cfea8599"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>WAS Adventurers ·",
+     "depois": "dw-kicker'>WAS Explorers ·"
+    },
+    {
+     "antes": "is one of the WAS adventurers.",
+     "depois": "is one of the WAS explorers."
+    },
+    {
+     "antes": "ds-meta'>WAS Adventurers</div><h3 class='dw-card-h'>Valter Patrial",
+     "depois": "ds-meta'>WAS Explorers</div><h3 class='dw-card-h'>Valter Patrial"
+    },
+    {
+     "antes": "Another WAS adventurer who",
+     "depois": "Another WAS explorer who"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804796",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "cristian-dimitrius",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "45984d69372a9f5350ac237ca1bb0e416b001e950df0f3c11ba120c517df1043"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    },
+    {
+     "antes": "es uno de los aventureros de la WAS.",
+     "depois": "es uno de los exploradores de la WAS."
+    },
+    {
+     "antes": "ds-meta'>Aventureros WAS</div><h3 class='dw-card-h'>Valter Patrial",
+     "depois": "ds-meta'>Exploradores WAS</div><h3 class='dw-card-h'>Valter Patrial"
+    },
+    {
+     "antes": "Otro aventurero de la WAS que",
+     "depois": "Otro explorador de la WAS que"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804796",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "cristian-dimitrius",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "7181b18eebed7891f01fbf534fdcbe3d506738ba4adc280ee2392be18010865e"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventuriers WAS ·",
+     "depois": "dw-kicker'>Explorateurs WAS ·"
+    },
+    {
+     "antes": "est l’un des aventuriers de la WAS.",
+     "depois": "est l’un des explorateurs de la WAS."
+    },
+    {
+     "antes": "ds-meta'>Aventuriers WAS</div><h3 class='dw-card-h'>Valter Patrial",
+     "depois": "ds-meta'>Explorateurs WAS</div><h3 class='dw-card-h'>Valter Patrial"
+    },
+    {
+     "antes": "Un autre aventurier de la WAS qui",
+     "depois": "Un autre explorateur de la WAS qui"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046f0",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "marco-brotto",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "576a7e2914332a24f5610b8b75fc96d2feb54946d53dc8b803ce4746c95244f3"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureiros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046f0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "marco-brotto",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "82fc380f32e0d05205474dd10f80b3c61c552541fabb101440e8e536aa40a20d"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>WAS Adventurers ·",
+     "depois": "dw-kicker'>WAS Explorers ·"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046f0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "marco-brotto",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "7b037257fb14ea24a017abd92c5402db90ae6377894b02a7501e7c8bbdf82073"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventureros WAS ·",
+     "depois": "dw-kicker'>Exploradores WAS ·"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318046f0",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "marco-brotto",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "15a873be43028613d1cc857e099b7e4fd60bbb549803481fab703ff8fc210f3c"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "dw-kicker'>Aventuriers WAS ·",
+     "depois": "dw-kicker'>Explorateurs WAS ·"
+    }
+   ]
+  },
+  {
+   "id": "64ef9bba94d80826aa2ed7bc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ruver-bandeira",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "095024c4188351e09bde6dc69bdd46891c758ce90435bd9785db640cdac47dbe"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventureiro WAS</div><h3 class='dw-card-h'>Ale Dupont",
+     "depois": "ds-meta'>Explorador WAS</div><h3 class='dw-card-h'>Ale Dupont"
+    }
+   ]
+  },
+  {
+   "id": "64ef9bba94d80826aa2ed7bc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ruver-bandeira",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "ff1717417f30fe64373f3c162d05a9201c63d2b39738ddd6f4ddd04b31741bb7"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>WAS Adventurer</div><h3 class='dw-card-h'>Ale Dupont",
+     "depois": "ds-meta'>WAS Explorer</div><h3 class='dw-card-h'>Ale Dupont"
+    }
+   ]
+  },
+  {
+   "id": "64ef9bba94d80826aa2ed7bc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ruver-bandeira",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "c2c1a47cddd51b71ad62a6ce7b97f4e17e36f17d38868ad1d0036a379d00411c"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventurero WAS</div><h3 class='dw-card-h'>Ale Dupont",
+     "depois": "ds-meta'>Explorador WAS</div><h3 class='dw-card-h'>Ale Dupont"
+    }
+   ]
+  },
+  {
+   "id": "64ef9bba94d80826aa2ed7bc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ruver-bandeira",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "d72b19faa7f798f7307d7df9bcee9379f89340938ba39c5c618c6c59a8e6d59c"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "ds-meta'>Aventurier WAS</div><h3 class='dw-card-h'>Ale Dupont",
+     "depois": "ds-meta'>Explorateur WAS</div><h3 class='dw-card-h'>Ale Dupont"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "colecao": "6b0837c0a87db1ef502abe95",
+ "aviso": "SÓ COM SEGUNDA LEITURA. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "6b1ef1d1308ef738e3eb5076",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "beto-pandiani",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "3aa84550c65dc68fe47e412baaa70e340d4595cb6114b5a6633d715ccee2c282",
+    "descricao-seo": "1bfe7ccd55dea18804c641e9dae2942512bb45b8728d33d6765c407c34fd7eae"
+   },
+   "fieldData": {
+    "descricao-seo": "Beto Pandiani cruzou a Passagem de Drake, o Pacífico e o Atlântico e navegou pela Passagem Noroeste até Arctic Bay em catamarãs abertos, sem cabine."
+   },
+   "trocas": [
+    {
+     "antes": "Beto Pandiani cruzou a Passagem de Drake até a Antártica, o Pacífico, o Atlântico e o Ártico canadense em catamarãs abertos, sem cabine e sem motor.",
+     "depois": "Beto Pandiani cruzou a Passagem de Drake, o Pacífico e o Atlântico e navegou pela Passagem Noroeste até Arctic Bay em catamarãs abertos, sem cabine."
+    }
+   ]
+  },
+  {
+   "id": "6b1ef1d1308ef738e3eb5076",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "beto-pandiani",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "4c283ccaa682f2beddce3adc65007e982ff9af7e232d27d2c98907b0a88f70f1",
+    "descricao-seo": "24a8fe12bc5b2e7d5bb1e11be890cb1c82bbc961a8819dde450bd010f263aa56"
+   },
+   "fieldData": {
+    "descricao-seo": "Beto Pandiani crossed the Drake Passage, the Pacific and the Atlantic and sailed the Northwest Passage to Arctic Bay in open catamarans with no cabin."
+   },
+   "trocas": [
+    {
+     "antes": "Beto Pandiani crossed the Drake Passage to Antarctica, the Pacific, the Atlantic and the Canadian Arctic in open catamarans with no cabin and no engine.",
+     "depois": "Beto Pandiani crossed the Drake Passage, the Pacific and the Atlantic and sailed the Northwest Passage to Arctic Bay in open catamarans with no cabin."
+    }
+   ]
+  },
+  {
+   "id": "6b1ef1d1308ef738e3eb5076",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "beto-pandiani",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "0ade751ddbee8e11b6515f60677b8d8db48f67354d228ec190bc567d766e5e96",
+    "descricao-seo": "80b9c6ae0f45f3cd8432e74eb73f4948ec251c3b5842448eee54617fe1911f25"
+   },
+   "fieldData": {
+    "descricao-seo": "Beto Pandiani cruzó el Pasaje de Drake, el Pacífico y el Atlántico y navegó por el Paso del Noroeste hasta Arctic Bay en catamaranes abiertos, sin cabina."
+   },
+   "trocas": [
+    {
+     "antes": "Beto Pandiani cruzó el Pasaje de Drake hasta la Antártida, el Pacífico, el Atlántico y el Ártico canadiense en catamaranes abiertos, sin cabina y sin motor.",
+     "depois": "Beto Pandiani cruzó el Pasaje de Drake, el Pacífico y el Atlántico y navegó por el Paso del Noroeste hasta Arctic Bay en catamaranes abiertos, sin cabina."
+    }
+   ]
+  },
+  {
+   "id": "6b1ef1d1308ef738e3eb5076",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "beto-pandiani",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "f8761d3c618715604d17d7b20c9c0a933f538725e4bce58de8054b8c7d2a74fa",
+    "descricao-seo": "db7ee5bef58f25d29474560c1d9f3a799cae2456a935584108383a635f3c2248"
+   },
+   "fieldData": {
+    "descricao-seo": "Beto Pandiani a franchi le Drake, le Pacifique et l’Atlantique et navigué par le passage du Nord-Ouest jusqu’à Arctic Bay, en catamarans sans cabine."
+   },
+   "trocas": [
+    {
+     "antes": "Beto Pandiani a traversé le passage de Drake jusqu’à l’Antarctique, le Pacifique, l’Atlantique et l’Arctique canadien sur des catamarans ouverts, sans cabine ni moteur.",
+     "depois": "Beto Pandiani a franchi le Drake, le Pacifique et l’Atlantique et navigué par le passage du Nord-Ouest jusqu’à Arctic Bay, en catamarans sans cabine."
+    }
+   ]
+  }
+ ]
+}
