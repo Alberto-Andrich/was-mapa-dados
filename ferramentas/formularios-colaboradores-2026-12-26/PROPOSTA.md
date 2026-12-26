@@ -43,3 +43,5 @@ Fonte: [Lei 13.709/2018](https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/le
 
 
 **Decisão de 26/12, 13h54:** "Nome / WAS" só para equipe, Exploradores WAS e quem tem ligação forte com a WAS. Colaborador de fora assina só com o nome.
+
+**Decisão de 26/12, 14h04:** a autorização de uso é por PRAZO INDETERMINADO, por causa do registro histórico; saem os 5 anos. O registro da autorização fica enquanto o material estiver no ar e, se sair, pelo tempo necessário para comprovar (o jurídico diz quanto).

@@ -160,13 +160,13 @@ Mande até 8 fotos de uma aventura e conte a história por trás delas. Se tiver
 
 **Uso do material**
 
-O material continua sendo seu. Você autoriza a World Adventure Society (WAS) a publicá-lo no site e nas redes sociais da WAS, sem pagamento e sem exclusividade, com o crédito em seu nome. Podemos ajustar tamanho e corte, revisar o texto e traduzir, sem mudar o sentido. Não vendemos o material nem o entregamos a parceiros. O envio não garante a publicação.
+O material continua sendo seu. Você autoriza a World Adventure Society (WAS) a publicá-lo no site e nas redes sociais da WAS, por prazo indeterminado, sem pagamento e sem exclusividade, com o crédito em seu nome. Podemos ajustar tamanho e corte, revisar o texto e traduzir, sem mudar o sentido. Não vendemos o material nem o entregamos a parceiros. O envio não garante a publicação.
 
 Para pedir a retirada, escreva pela página Enviar mensagem. Tiramos do site e das redes da WAS em até 15 dias. Não conseguimos apagar cópias que outras pessoas já tenham compartilhado.
 
 **Seus dados**
 
-Guardamos só o que você preencher aqui, a data e a língua do envio, para responder e cuidar do seu material. O que não for publicado é apagado em até 6 meses. O que for publicado fica enquanto estiver no ar, e o registro da sua autorização, por até 5 anos depois. O formulário é guardado pelo Webflow e protegido pelo reCAPTCHA do Google, empresas dos Estados Unidos. Você pode pedir para ver, corrigir ou apagar seus dados pela página Enviar mensagem.
+Guardamos só o que você preencher aqui, a data e a língua do envio, para responder e cuidar do seu material. O que não for publicado é apagado em até 6 meses. O que for publicado pode ficar no ar por prazo indeterminado, também como registro histórico. O registro da sua autorização fica guardado enquanto o material estiver no ar e, se ele sair, pelo tempo necessário para comprovar a autorização. O formulário é guardado pelo Webflow e protegido pelo reCAPTCHA do Google, empresas dos Estados Unidos. Você pode pedir para ver, corrigir ou apagar seus dados pela página Enviar mensagem.
 
 - [ ] Fiz este material ou tenho permissão de quem fez. Autorizo a WAS a publicá-lo como explicado em "Uso do material".
 - [ ] Se há pessoas que podem ser reconhecidas, elas autorizaram a publicação. Se há menores de 18 anos, tenho a autorização por escrito da mãe, do pai ou do responsável legal.
@@ -199,13 +199,13 @@ Send up to 8 photos from one adventure and tell us the story behind them. If you
 
 **How we use your material**
 
-The material remains yours. You authorize the World Adventure Society (WAS) to publish it on the WAS website and social media, without payment and on a non-exclusive basis, credited to you by name. We may resize or crop images, edit the text and translate it, without changing its meaning. We do not sell the material or hand it to partners. Submitting does not guarantee publication.
+The material remains yours. You authorize the World Adventure Society (WAS) to publish it on the WAS website and social media, for an indefinite period, without payment and on a non-exclusive basis, credited to you by name. We may resize or crop images, edit the text and translate it, without changing its meaning. We do not sell the material or hand it to partners. Submitting does not guarantee publication.
 
 To ask us to remove it, write to us through the Send a message page. We will take it off the WAS website and social media within 15 days. We cannot delete copies that other people have already shared.
 
 **Your data**
 
-We keep only what you enter here, plus the date and language of the submission, so we can reply and handle your material. Anything not published is deleted within 6 months. Published material is kept while it is online, and the record of your authorization for up to 5 years after that. The form is stored by Webflow and protected by Google reCAPTCHA, both US companies. You can ask to see, correct or delete your data through the Send a message page.
+We keep only what you enter here, plus the date and language of the submission, so we can reply and handle your material. Anything not published is deleted within 6 months. Published material may stay online for an indefinite period, including as a historical record. We keep the record of your authorization while the material is online and, if it is removed, for as long as needed to prove the authorization. The form is stored by Webflow and protected by Google reCAPTCHA, both US companies. You can ask to see, correct or delete your data through the Send a message page.
 
 - [ ] I made this material or have permission from whoever did. I authorize WAS to publish it as explained in "How we use your material".
 - [ ] If anyone can be recognized, they have agreed to publication. If anyone is under 18, I have written permission from a parent or legal guardian.
@@ -238,13 +238,13 @@ Envía hasta 8 fotos de una aventura y cuenta la historia detrás de ellas. Si t
 
 **Uso del material**
 
-El material sigue siendo tuyo. Autorizas a la World Adventure Society (WAS) a publicarlo en el sitio y en las redes sociales de la WAS, sin pago y sin exclusividad, con el crédito a tu nombre. Podemos ajustar el tamaño y el encuadre, revisar el texto y traducirlo, sin cambiar el sentido. No vendemos el material ni lo entregamos a terceros. El envío no garantiza la publicación.
+El material sigue siendo tuyo. Autorizas a la World Adventure Society (WAS) a publicarlo en el sitio y en las redes sociales de la WAS, por tiempo indefinido, sin pago y sin exclusividad, con el crédito a tu nombre. Podemos ajustar el tamaño y el encuadre, revisar el texto y traducirlo, sin cambiar el sentido. No vendemos el material ni lo entregamos a terceros. El envío no garantiza la publicación.
 
 Para pedir que lo retiremos, escríbenos desde la página Enviar mensaje. Lo quitamos del sitio y de las redes de la WAS en un plazo de 15 días. No podemos borrar copias que otras personas ya hayan compartido.
 
 **Tus datos**
 
-Guardamos solo lo que completes aquí, la fecha y el idioma del envío, para responderte y ocuparnos de tu material. Lo que no se publique se borra en un plazo de 6 meses. Lo publicado se conserva mientras esté en línea, y el registro de tu autorización, hasta 5 años después. El formulario se guarda en Webflow y está protegido por reCAPTCHA de Google, empresas de Estados Unidos. Puedes pedir ver, corregir o borrar tus datos desde la página Enviar mensaje.
+Guardamos solo lo que completes aquí, la fecha y el idioma del envío, para responderte y ocuparnos de tu material. Lo que no se publique se borra en un plazo de 6 meses. Lo publicado puede quedar en línea por tiempo indefinido, también como registro histórico. El registro de tu autorización se conserva mientras el material esté en línea y, si se retira, durante el tiempo necesario para acreditar la autorización. El formulario se guarda en Webflow y está protegido por reCAPTCHA de Google, empresas de Estados Unidos. Puedes pedir ver, corregir o borrar tus datos desde la página Enviar mensaje.
 
 - [ ] Hice este material o tengo permiso de quien lo hizo. Autorizo a la WAS a publicarlo como se explica en "Uso del material".
 - [ ] Si hay personas que se pueden reconocer, autorizaron la publicación. Si hay menores de 18 años, tengo la autorización por escrito de su madre, padre o tutor legal.
@@ -277,13 +277,13 @@ Envoyez jusqu’à 8 photos d’une aventure et racontez leur histoire. Si vous 
 
 **Utilisation du contenu**
 
-Le contenu reste le vôtre. Vous autorisez la World Adventure Society (WAS) à le publier sur son site et ses réseaux sociaux, sans rémunération et sans exclusivité, avec le crédit à votre nom. Nous pouvons ajuster la taille et le cadrage, relire le texte et le traduire, sans en changer le sens. Nous ne vendons pas le contenu et ne le transmettons pas à des partenaires. L’envoi ne garantit pas la publication.
+Le contenu reste le vôtre. Vous autorisez la World Adventure Society (WAS) à le publier sur son site et ses réseaux sociaux, pour une durée indéterminée, sans rémunération et sans exclusivité, avec le crédit à votre nom. Nous pouvons ajuster la taille et le cadrage, relire le texte et le traduire, sans en changer le sens. Nous ne vendons pas le contenu et ne le transmettons pas à des partenaires. L’envoi ne garantit pas la publication.
 
 Pour demander le retrait, écrivez-nous depuis la page Envoyer un message. Nous le retirons du site et des réseaux de la WAS sous 15 jours. Nous ne pouvons pas effacer les copies déjà partagées par d’autres personnes.
 
 **Vos données**
 
-Nous conservons uniquement ce que vous indiquez ici, ainsi que la date et la langue de l’envoi, pour vous répondre et traiter votre contenu. Ce qui n’est pas publié est effacé sous 6 mois. Ce qui est publié est conservé tant qu’il est en ligne, et la trace de votre autorisation jusqu’à 5 ans après. Le formulaire est stocké par Webflow et protégé par reCAPTCHA de Google, deux entreprises des États-Unis. Vous pouvez demander à consulter, corriger ou effacer vos données depuis la page Envoyer un message.
+Nous conservons uniquement ce que vous indiquez ici, ainsi que la date et la langue de l’envoi, pour vous répondre et traiter votre contenu. Ce qui n’est pas publié est effacé sous 6 mois. Ce qui est publié peut rester en ligne pour une durée indéterminée, y compris à titre de document historique. La trace de votre autorisation est conservée tant que le contenu est en ligne et, s’il est retiré, le temps nécessaire pour prouver l’autorisation. Le formulaire est stocké par Webflow et protégé par reCAPTCHA de Google, deux entreprises des États-Unis. Vous pouvez demander à consulter, corriger ou effacer vos données depuis la page Envoyer un message.
 
 - [ ] J’ai réalisé ce contenu ou j’ai l’accord de son auteur. J’autorise la WAS à le publier comme expliqué dans « Utilisation du contenu ».
 - [ ] Si des personnes sont reconnaissables, elles ont accepté la publication. Si des mineurs apparaissent, j’ai l’autorisation écrite d’un parent ou du représentant légal.
@@ -331,13 +331,13 @@ Tem um relato, um vídeo, um áudio ou um documento sobre aventura? Cole o texto
 
 **Uso do material**
 
-O material continua sendo seu. Você autoriza a World Adventure Society (WAS) a publicá-lo no site e nas redes sociais da WAS, sem pagamento e sem exclusividade, com o crédito em seu nome. Podemos ajustar tamanho e corte, revisar o texto e traduzir, sem mudar o sentido. Não vendemos o material nem o entregamos a parceiros. O envio não garante a publicação.
+O material continua sendo seu. Você autoriza a World Adventure Society (WAS) a publicá-lo no site e nas redes sociais da WAS, por prazo indeterminado, sem pagamento e sem exclusividade, com o crédito em seu nome. Podemos ajustar tamanho e corte, revisar o texto e traduzir, sem mudar o sentido. Não vendemos o material nem o entregamos a parceiros. O envio não garante a publicação.
 
 Para pedir a retirada, escreva pela página Enviar mensagem. Tiramos do site e das redes da WAS em até 15 dias. Não conseguimos apagar cópias que outras pessoas já tenham compartilhado.
 
 **Seus dados**
 
-Guardamos só o que você preencher aqui, a data e a língua do envio, para responder e cuidar do seu material. O que não for publicado é apagado em até 6 meses. O que for publicado fica enquanto estiver no ar, e o registro da sua autorização, por até 5 anos depois. O formulário é guardado pelo Webflow e protegido pelo reCAPTCHA do Google, empresas dos Estados Unidos. Você pode pedir para ver, corrigir ou apagar seus dados pela página Enviar mensagem.
+Guardamos só o que você preencher aqui, a data e a língua do envio, para responder e cuidar do seu material. O que não for publicado é apagado em até 6 meses. O que for publicado pode ficar no ar por prazo indeterminado, também como registro histórico. O registro da sua autorização fica guardado enquanto o material estiver no ar e, se ele sair, pelo tempo necessário para comprovar a autorização. O formulário é guardado pelo Webflow e protegido pelo reCAPTCHA do Google, empresas dos Estados Unidos. Você pode pedir para ver, corrigir ou apagar seus dados pela página Enviar mensagem.
 
 - [ ] Fiz este material ou tenho permissão de quem fez. Autorizo a WAS a publicá-lo como explicado em "Uso do material".
 - [ ] Se há pessoas que podem ser reconhecidas, elas autorizaram a publicação. Se há menores de 18 anos, tenho a autorização por escrito da mãe, do pai ou do responsável legal.
@@ -365,13 +365,13 @@ Do you have a story, a video, a recording or a document about adventure? Paste t
 
 **How we use your material**
 
-The material remains yours. You authorize the World Adventure Society (WAS) to publish it on the WAS website and social media, without payment and on a non-exclusive basis, credited to you by name. We may resize or crop images, edit the text and translate it, without changing its meaning. We do not sell the material or hand it to partners. Submitting does not guarantee publication.
+The material remains yours. You authorize the World Adventure Society (WAS) to publish it on the WAS website and social media, for an indefinite period, without payment and on a non-exclusive basis, credited to you by name. We may resize or crop images, edit the text and translate it, without changing its meaning. We do not sell the material or hand it to partners. Submitting does not guarantee publication.
 
 To ask us to remove it, write to us through the Send a message page. We will take it off the WAS website and social media within 15 days. We cannot delete copies that other people have already shared.
 
 **Your data**
 
-We keep only what you enter here, plus the date and language of the submission, so we can reply and handle your material. Anything not published is deleted within 6 months. Published material is kept while it is online, and the record of your authorization for up to 5 years after that. The form is stored by Webflow and protected by Google reCAPTCHA, both US companies. You can ask to see, correct or delete your data through the Send a message page.
+We keep only what you enter here, plus the date and language of the submission, so we can reply and handle your material. Anything not published is deleted within 6 months. Published material may stay online for an indefinite period, including as a historical record. We keep the record of your authorization while the material is online and, if it is removed, for as long as needed to prove the authorization. The form is stored by Webflow and protected by Google reCAPTCHA, both US companies. You can ask to see, correct or delete your data through the Send a message page.
 
 - [ ] I made this material or have permission from whoever did. I authorize WAS to publish it as explained in "How we use your material".
 - [ ] If anyone can be recognized, they have agreed to publication. If anyone is under 18, I have written permission from a parent or legal guardian.
@@ -399,13 +399,13 @@ We keep only what you enter here, plus the date and language of the submission, 
 
 **Uso del material**
 
-El material sigue siendo tuyo. Autorizas a la World Adventure Society (WAS) a publicarlo en el sitio y en las redes sociales de la WAS, sin pago y sin exclusividad, con el crédito a tu nombre. Podemos ajustar el tamaño y el encuadre, revisar el texto y traducirlo, sin cambiar el sentido. No vendemos el material ni lo entregamos a terceros. El envío no garantiza la publicación.
+El material sigue siendo tuyo. Autorizas a la World Adventure Society (WAS) a publicarlo en el sitio y en las redes sociales de la WAS, por tiempo indefinido, sin pago y sin exclusividad, con el crédito a tu nombre. Podemos ajustar el tamaño y el encuadre, revisar el texto y traducirlo, sin cambiar el sentido. No vendemos el material ni lo entregamos a terceros. El envío no garantiza la publicación.
 
 Para pedir que lo retiremos, escríbenos desde la página Enviar mensaje. Lo quitamos del sitio y de las redes de la WAS en un plazo de 15 días. No podemos borrar copias que otras personas ya hayan compartido.
 
 **Tus datos**
 
-Guardamos solo lo que completes aquí, la fecha y el idioma del envío, para responderte y ocuparnos de tu material. Lo que no se publique se borra en un plazo de 6 meses. Lo publicado se conserva mientras esté en línea, y el registro de tu autorización, hasta 5 años después. El formulario se guarda en Webflow y está protegido por reCAPTCHA de Google, empresas de Estados Unidos. Puedes pedir ver, corregir o borrar tus datos desde la página Enviar mensaje.
+Guardamos solo lo que completes aquí, la fecha y el idioma del envío, para responderte y ocuparnos de tu material. Lo que no se publique se borra en un plazo de 6 meses. Lo publicado puede quedar en línea por tiempo indefinido, también como registro histórico. El registro de tu autorización se conserva mientras el material esté en línea y, si se retira, durante el tiempo necesario para acreditar la autorización. El formulario se guarda en Webflow y está protegido por reCAPTCHA de Google, empresas de Estados Unidos. Puedes pedir ver, corregir o borrar tus datos desde la página Enviar mensaje.
 
 - [ ] Hice este material o tengo permiso de quien lo hizo. Autorizo a la WAS a publicarlo como se explica en "Uso del material".
 - [ ] Si hay personas que se pueden reconocer, autorizaron la publicación. Si hay menores de 18 años, tengo la autorización por escrito de su madre, padre o tutor legal.
@@ -433,13 +433,13 @@ Vous avez un récit, une vidéo, un enregistrement ou un document sur l’aventu
 
 **Utilisation du contenu**
 
-Le contenu reste le vôtre. Vous autorisez la World Adventure Society (WAS) à le publier sur son site et ses réseaux sociaux, sans rémunération et sans exclusivité, avec le crédit à votre nom. Nous pouvons ajuster la taille et le cadrage, relire le texte et le traduire, sans en changer le sens. Nous ne vendons pas le contenu et ne le transmettons pas à des partenaires. L’envoi ne garantit pas la publication.
+Le contenu reste le vôtre. Vous autorisez la World Adventure Society (WAS) à le publier sur son site et ses réseaux sociaux, pour une durée indéterminée, sans rémunération et sans exclusivité, avec le crédit à votre nom. Nous pouvons ajuster la taille et le cadrage, relire le texte et le traduire, sans en changer le sens. Nous ne vendons pas le contenu et ne le transmettons pas à des partenaires. L’envoi ne garantit pas la publication.
 
 Pour demander le retrait, écrivez-nous depuis la page Envoyer un message. Nous le retirons du site et des réseaux de la WAS sous 15 jours. Nous ne pouvons pas effacer les copies déjà partagées par d’autres personnes.
 
 **Vos données**
 
-Nous conservons uniquement ce que vous indiquez ici, ainsi que la date et la langue de l’envoi, pour vous répondre et traiter votre contenu. Ce qui n’est pas publié est effacé sous 6 mois. Ce qui est publié est conservé tant qu’il est en ligne, et la trace de votre autorisation jusqu’à 5 ans après. Le formulaire est stocké par Webflow et protégé par reCAPTCHA de Google, deux entreprises des États-Unis. Vous pouvez demander à consulter, corriger ou effacer vos données depuis la page Envoyer un message.
+Nous conservons uniquement ce que vous indiquez ici, ainsi que la date et la langue de l’envoi, pour vous répondre et traiter votre contenu. Ce qui n’est pas publié est effacé sous 6 mois. Ce qui est publié peut rester en ligne pour une durée indéterminée, y compris à titre de document historique. La trace de votre autorisation est conservée tant que le contenu est en ligne et, s’il est retiré, le temps nécessaire pour prouver l’autorisation. Le formulaire est stocké par Webflow et protégé par reCAPTCHA de Google, deux entreprises des États-Unis. Vous pouvez demander à consulter, corriger ou effacer vos données depuis la page Envoyer un message.
 
 - [ ] J’ai réalisé ce contenu ou j’ai l’accord de son auteur. J’autorise la WAS à le publier comme expliqué dans « Utilisation du contenu ».
 - [ ] Si des personnes sont reconnaissables, elles ont accepté la publication. Si des mineurs apparaissent, j’ai l’autorisation écrite d’un parent ou du représentant légal.

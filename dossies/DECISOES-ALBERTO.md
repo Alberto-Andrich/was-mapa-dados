@@ -636,3 +636,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 26/12, 13h54: **84 NÃO: "Nome / WAS" é só para quem é da equipe, Explorador WAS ou tem ligação forte com a WAS.** Colaborador de fora assina só com o nome, sem "/ WAS". Vale para os formulários novos e, daqui em diante, para todo crédito.
 - 26/12, 13h54: 85 (prazos) e 86 (live e parceiro em janeiro): pediu explicação antes de decidir. PEND.
 - 26/12, 13h54: 87: acha que o jurídico lê a autorização até 30/12; pediu o texto na tela e ele mesmo manda. PEND.
+- 26/12, 14h04: **Autorização de uso de fotos e textos é por PRAZO INDETERMINADO**, não 5 anos: o conteúdo importante fica no site como registro histórico. Aplicado nos textos dos formulários, 4 línguas; falta o jurídico.
