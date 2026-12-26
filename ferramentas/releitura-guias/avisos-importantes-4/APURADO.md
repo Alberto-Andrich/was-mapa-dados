@@ -5,7 +5,7 @@ Lido por ferramenta de resumo, muitas vezes em cópia guardada. "Aberta" = a pá
 |---|---|---|
 | suriname | aberta: travel.gc.ca/destinations/suriname (13/10/2026) | mata e fauna perigosas; não ir só, guia, trilha; evitar cobras, morcegos, macacos; raiva comum, lavar 15 min, tratamento pode faltar no país; sem ambulância fora de Paramaribo; 113 e 110 |
 | suriname | aberta: pmc.ncbi.nlm.nih.gov/articles/PMC6042683 (12/07/2018) | cobras venenosas no país: Bothrops atrox, Lachesis muta, Crotalus durissus, corais; sem número de picadas |
-| kaw-roura | aberta: gov.uk malária por país (cópia de 17/12/2026) | risco ao longo dos grandes rios e partes de Saül, Maripasoula, Camopi: remédio; resto baixo ou muito baixo; sem risco em Caiena |
+| kaw-roura | aberta: gov.uk malária por país (cópia de 17/12/2026) | risco ao longo dos grandes rios e partes de Saül, Maripasoula, Camopi e **Régina** (corrigido na segunda leitura; Kaw fica em Régina): remédio; resto baixo ou muito baixo; sem risco em Caiena |
 | kaw-roura | aberta: Santé publique France, boletim 23/10/2026 | 30 casos no 3º trimestre, atividade fraca; garimpo e Haut-Maroni; não cita Kaw, Roura, Régina |
 | kaw-roura | só trecho: SpF, balanço 2025 | nenhum foco em Roura; 181 casos em 2025 |
 | rila | aberta: BTA 617036 (16/01, ano a conferir) | snowboarder grego morto em avalanche, segundo o serviço de resgate |
