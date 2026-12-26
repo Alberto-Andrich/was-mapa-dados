@@ -16,59 +16,79 @@
  },
  "892ee1f748": {
   "termo": "Artemis rollout",
-  "candidatas": [
-   {
-    "titulo": "File:Artemis I First Rollout (NHQ202203170023) crop.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Artemis_I_First_Rollout_%28NHQ202203170023%29_crop.jpg/1920px-Artemis_I_First_Rollout_%28NHQ202203170023%29_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Artemis_I_First_Rollout_(NHQ202203170023)_crop.jpg",
-    "lic": "Public domain",
-    "autor": "NASA",
-    "w": 3200,
-    "h": 3712
-   },
-   {
-    "titulo": "File:Artemis II Rollout (NHQ202603200037).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Artemis_II_Rollout_%28NHQ202603200037%29.jpg/1920px-Artemis_II_Rollout_%28NHQ202603200037%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Artemis_II_Rollout_(NHQ202603200037).jpg",
-    "lic": "Public domain",
-    "autor": "NASA Headquarters / NASA/Aubrey Gemignani",
-    "w": 8079,
-    "h": 5386
-   },
-   {
-    "titulo": "File:Artemis II Rollout (NHQ202601170091).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Artemis_II_Rollout_%28NHQ202601170091%29.jpg/1920px-Artemis_II_Rollout_%28NHQ202601170091%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Artemis_II_Rollout_(NHQ202601170091).jpg",
-    "lic": "Public domain",
-    "autor": "NASA Headquarters / NASA/Joel Kowsky",
-    "w": 8256,
-    "h": 5260
-   },
-   {
-    "titulo": "File:NASA's Artemis II SLS Rocket and Orion Spacecraft Rollout to Launch Pad 39B (KSC-01172026-Artemis II Rollout-26).jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/NASA%27s_Artemis_II_SLS_Rocket_and_Orion_Spacecraft_Rollout_to_Launch_Pad_39B_%28KSC-01172026-Artemis_II_Rollout-26%29.jpg/1920px-NASA%27s_Artemis_II_SLS_Rocket_and_Orion_Spacecraft_Rollout_to_Launch_Pad_39B_%28KSC-01172026-Artemis_II_Rollout-26%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:NASA%27s_Artemis_II_SLS_Rocket_and_Orion_Spacecraft_Rollout_to_Launch_Pad_39B_(KSC-01172026-Artemis_II_Rollout-26).jpg",
-    "lic": "Public domain",
-    "autor": "NASA Marshall Space Flight Center / NASA/Brandon Hancock",
-    "w": 6866,
-    "h": 3864
-   }
-  ],
+  "candidatas": [],
   "recusadas": []
  },
  "861bf1f32e": {
   "termo": "Baffin Island Auyuittuq landscape",
-  "candidatas": [],
+  "candidatas": [
+   {
+    "titulo": "File:IceBridge Flight Over Baffin Island.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/IceBridge_Flight_Over_Baffin_Island.jpg/1920px-IceBridge_Flight_Over_Baffin_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:IceBridge_Flight_Over_Baffin_Island.jpg",
+    "lic": "Public domain",
+    "autor": "NASA/Michael Studinger",
+    "w": 2400,
+    "h": 1590
+   }
+  ],
   "recusadas": []
  },
  "fb2e054d8f": {
-  "termo": "chimpanzee",
-  "candidatas": [],
+  "termo": "File:Pan troglodytes verus 111187.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Pan troglodytes verus 111187.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Pan_troglodytes_verus_111187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pan_troglodytes_verus_111187.jpg",
+    "lic": "CC0",
+    "autor": "Scott Loarie",
+    "w": 1875,
+    "h": 2048
+   }
+  ],
   "recusadas": []
  },
  "6fe5f4d82b": {
   "termo": "Udzungwa",
-  "candidatas": [],
+  "candidatas": [
+   {
+    "titulo": "File:Exercising in the Udzungwa - Tanzania.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Exercising_in_the_Udzungwa_-_Tanzania.jpg/1920px-Exercising_in_the_Udzungwa_-_Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Exercising_in_the_Udzungwa_-_Tanzania.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Erasmus Kamugisha",
+    "w": 2000,
+    "h": 1325
+   },
+   {
+    "titulo": "File:Exercising while having fun in the Udzungwa - Tanzania.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Exercising_while_having_fun_in_the_Udzungwa_-_Tanzania.jpg/1920px-Exercising_while_having_fun_in_the_Udzungwa_-_Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Exercising_while_having_fun_in_the_Udzungwa_-_Tanzania.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Erasmus Kamugisha",
+    "w": 2000,
+    "h": 1181
+   },
+   {
+    "titulo": "File:Udzungwa Scarp Forest 20251206 070737.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Udzungwa_Scarp_Forest_20251206_070737.jpg/1920px-Udzungwa_Scarp_Forest_20251206_070737.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Udzungwa_Scarp_Forest_20251206_070737.jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Josefito123",
+    "w": 3264,
+    "h": 2448
+   },
+   {
+    "titulo": "File:Udzungwa Scarp Forest 20251205 161308.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Udzungwa_Scarp_Forest_20251205_161308.jpg/1920px-Udzungwa_Scarp_Forest_20251205_161308.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Udzungwa_Scarp_Forest_20251205_161308.jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Josefito123",
+    "w": 4080,
+    "h": 3060
+   }
+  ],
   "recusadas": []
  },
  "8bd18a8d71": {
@@ -463,8 +483,62 @@
  },
  "187348d20a": {
   "termo": "Sorex shrew",
-  "candidatas": [],
-  "recusadas": []
+  "candidatas": [
+   {
+    "titulo": "File:Sorex cinereus, Harwich, Chatham, Ontario, Canada 1 (crop).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sorex_cinereus%2C_Harwich%2C_Chatham%2C_Ontario%2C_Canada_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sorex_cinereus,_Harwich,_Chatham,_Ontario,_Canada_1_(crop).jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Original: rpoort; this edit: MPF",
+    "w": 1500,
+    "h": 1000
+   },
+   {
+    "titulo": "File:Sorex cinereus, Billings National Historical Park, Woodstock, Vermont, USA 1 (crop).jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Sorex_cinereus%2C_Billings_National_Historical_Park%2C_Woodstock%2C_Vermont%2C_USA_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Sorex_cinereus,_Billings_National_Historical_Park,_Woodstock,_Vermont,_USA_1_(crop).jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Original: er-birds; this edit: MPF",
+    "w": 1500,
+    "h": 1000
+   },
+   {
+    "titulo": "File:Common Shrew - Sorex araneus - geograph.org.uk - 6913050.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg/1920px-Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6913050.jpg",
+    "lic": "CC BY-SA 2.0",
+    "autor": "M J Richardson",
+    "w": 4635,
+    "h": 3478
+   },
+   {
+    "titulo": "File:Common Shrew - Sorex araneus - geograph.org.uk - 6914485.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg/1920px-Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Common_Shrew_-_Sorex_araneus_-_geograph.org.uk_-_6914485.jpg",
+    "lic": "CC BY-SA 2.0",
+    "autor": "M J Richardson",
+    "w": 3321,
+    "h": 2490
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Common Shrew or Eurasian Shrew (Sorex araneus) - geograph.org.uk - 1368508.jpg",
+    "largura 640"
+   ],
+   [
+    "File:Found dead, common shrew (Sorex aranaeus) - geograph.org.uk - 1368889.jpg",
+    "largura 640"
+   ],
+   [
+    "File:Sorex vagrans.jpg",
+    "largura 814"
+   ],
+   [
+    "File:Sorex minutus.jpg",
+    "largura 800"
+   ]
+  ]
  },
  "42169fb50a": {
   "termo": "File:LosGemelos.jpg",
@@ -741,86 +815,8 @@
  },
  "5f1627b64b": {
   "termo": "scuba diver",
-  "candidatas": [
-   {
-    "titulo": "File:Ship wreck Carnatic 2017-04-22 Egypt-7947.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg/1920px-Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg",
-    "lic": "CC BY-SA 4.0",
-    "autor": "W.Strickling",
-    "w": 2954,
-    "h": 2214
-   },
-   {
-    "titulo": "File:Ice tube.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ice_tube.jpg/1920px-Ice_tube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Ice_tube.jpg",
-    "lic": "CC BY 4.0",
-    "autor": "Erwan AMICE",
-    "w": 4256,
-    "h": 2832
-   },
-   {
-    "titulo": "File:Scuba diver SCTLD antibiotic paste.png",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/25/Scuba_diver_SCTLD_antibiotic_paste.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Scuba_diver_SCTLD_antibiotic_paste.png",
-    "lic": "Public domain",
-    "autor": "Joe Snyder/NOAA",
-    "w": 1153,
-    "h": 939
-   },
-   {
-    "titulo": "File:Scuba diver hand signal P for plastic.png",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/78/Scuba_diver_hand_signal_P_for_plastic.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Scuba_diver_hand_signal_P_for_plastic.png",
-    "lic": "CC BY-SA 3.0",
-    "autor": "Eric Hamiter",
-    "w": 1000,
-    "h": 1000
-   }
-  ],
-  "recusadas": [
-   [
-    "File:Scuba diver laser photogrammetry shipwreck.png",
-    "largura 433"
-   ],
-   [
-    "File:Underwater photograph of a recreational scuba diver in Playa del Carmen 2006.jpg",
-    "largura 691"
-   ],
-   [
-    "File:Wisconsin Shipwreck Coast National Marine Sanctuary scuba diver on ship.png",
-    "largura 432"
-   ],
-   [
-    "File:Florida Keys National Marine Sanctuary scuba diver filmng coral reef nursery.png",
-    "largura 607"
-   ],
-   [
-    "File:NOAA scuba diver surveying bleached corals.jpg",
-    "largura 960"
-   ],
-   [
-    "File:Scuba diver practising a no mask swim.jpg",
-    "largura 720"
-   ],
-   [
-    "File:Joseph S. Fay with scuba diver.png",
-    "largura 936"
-   ],
-   [
-    "File:A scuba diver with arms positioned ready for ascent.jpg",
-    "largura 540"
-   ],
-   [
-    "File:A scuba diver blowing a bubble ring.jpg",
-    "largura 540"
-   ],
-   [
-    "File:Molasses Reef diver transplants sea plume.png",
-    "largura 745"
-   ]
-  ]
+  "candidatas": [],
+  "recusadas": []
  },
  "f6aa6395ef": {
   "termo": "File:The Gulf of California separates mainland Mexico from the Baja California Peninsula (iss073e0865795).jpg",
