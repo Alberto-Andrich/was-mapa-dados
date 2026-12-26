@@ -597,3 +597,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 6. Os 6 aventureiros tirados do ar em 14/12: voltam um dia ou saíram de vez?
 7. Guia da Ilha de Moçambique: esperar até quando?
 8. Heinz Stücke e a reportagem sobre deficiência: ficam para quando?
+- 25/12, 22h54: Google Search Console LIGADO por ele (propriedade de domínio, verificada pelo DNS na Cloudflare). FEITA. Nunca apagar o registro TXT google-site-verification.
