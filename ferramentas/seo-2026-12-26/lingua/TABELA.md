@@ -1,5 +1,5 @@
 # Todos os países e a língua em que o site abre
-Gerada por `dados.mjs`. Códigos ISO 3166-1: 249. Português 8, espanhol 20, francês 36, aparelho decide 11, inglês 174. A última coluna é o percentual da população que usa cada uma das nossas quatro línguas, segundo o Unicode CLDR 49.1.0; "oficial" é a marca do CLDR, que tem erros (ver LINGUA-POR-PAIS.md).
+Gerada por `dados.mjs`. Códigos ISO 3166-1: 249. Português 8, espanhol 20, francês 37, aparelho decide 11, inglês 173. A última coluna é o percentual da população que usa cada uma das nossas quatro línguas, segundo o Unicode CLDR 49.1.0; "oficial" é a marca do CLDR, que tem erros (ver LINGUA-POR-PAIS.md).
 
 | Código | País | Abre em | Nossas línguas ali (%) |
 |---|---|---|---|
@@ -129,7 +129,7 @@ Gerada por `dados.mjs`. Códigos ISO 3166-1: 249. Português 8, espanhol 20, fra
 | KY | Ilhas Cayman | inglês | en 98 oficial |
 | KZ | Cazaquistão | inglês | en 15 |
 | LA | Laos | inglês | sem dado |
-| LB | Líbano | inglês | en 40, fr 38 |
+| LB | Líbano | francês | en 40, fr 38 |
 | LC | Santa Lúcia | inglês | en 90 oficial |
 | LI | Liechtenstein | inglês | sem dado |
 | LK | Sri Lanka | inglês | en 10 |

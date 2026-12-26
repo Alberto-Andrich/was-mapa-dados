@@ -1,0 +1,37 @@
+{
+"colecao": "6b0837c0a87db1ef502abe95",
+"itens": [
+{
+"id": "6b1ef28b324727c95a9bd9ca",
+"cmsLocaleId": "64deae2f4b5dc28b318084c2",
+"fieldData": {
+"paises": "fr",
+"pais-principal": "fr"
+}
+},
+{
+"id": "6b1ef28b324727c95a9bd9ca",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+"fieldData": {
+"paises": "fr",
+"pais-principal": "fr"
+}
+},
+{
+"id": "6b1ef28b324727c95a9bd9ca",
+"cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+"fieldData": {
+"paises": "fr",
+"pais-principal": "fr"
+}
+},
+{
+"id": "6b1ef28b324727c95a9bd9ca",
+"cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+"fieldData": {
+"paises": "fr",
+"pais-principal": "fr"
+}
+}
+]
+}
