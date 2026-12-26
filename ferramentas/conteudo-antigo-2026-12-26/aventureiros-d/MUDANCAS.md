@@ -1,5 +1,5 @@
 # Lote 13, aventureiros D: antes e depois (26/12/2026)
-Gerado por `monta.py`. **Nada foi gravado.** **Falta a segunda leitura.** Pendências em `PERGUNTAS.md`.
+Gerado por `monta.py`. **Nada foi gravado.** **Segunda leitura feita: `SEGUNDA-LEITURA.md`.** Pendências em `PERGUNTAS.md`.
 Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que não aparece aqui foi lido nas 4 línguas e ficou igual.
 
 ## danilo-espana-e-luah-galvao
@@ -49,7 +49,7 @@ Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que n
 | es | Mantas propuestas por Brasil en la CITES; los mobúlidos | Las mantas entran en la CITES, a propuesta de Brasil, Colombia y Ecuador; los mobúlidos |
 | fr | Mantas proposées par le Brésil à la CITES ; les mobulidés | Les mantas entrent à la CITES, sur proposition du Brésil, de la Colombie et de l’Équateur ; les mobulidés |
 
-**4. A maior largura aceita é de 7 metros ([Wikipedia, raia-manta](https://en.wikipedia.org/wiki/Manta_ray), que cita os estudos)**
+**4. Largura máxima de 7 metros na avaliação da IUCN e em Rays of the World (2016), citadas pela [FRDC da Austrália, 2023](https://fish.gov.au/docs/SharkReport/2023_FRDC_Mobula_birostris_Final.pdf), e no [guia de observadores da NOAA](https://fisheries.noaa.gov/s3/dam-migration/manta_and_devil_ray_id_fishery_obsever_guide.pdf). A página da espécie na NOAA diz até 26 pés, uns 8 m; 7 m vale em todas as fontes**
 
 | | Antes | Depois |
 |---|---|---|
@@ -97,14 +97,14 @@ Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que n
 
 ## karina-oliani
 
-**1. Ela foi campeã de wakeboard aos 18 e de snowboard aos 20, não "ainda adolescente" nos dois; a lesão foi num treino, fora da prancha ([Forbes Brasil, março de 2025](https://forbes.com.br/escolhas-do-editor/2025/03/conheca-a-unica-brasileira-a-escalar-o-everest-pelos-dois-lados/))**
+**1. Ela foi campeã de wakeboard aos 18 e de snowboard aos 20, não "ainda adolescente" nos dois ([Forbes Brasil, março de 2025](https://forbes.com.br/escolhas-do-editor/2025/03/conheca-a-unica-brasileira-a-escalar-o-everest-pelos-dois-lados/)). A frase da lesão fica como está: pergunta aberta ao dono**
 
 | | Antes | Depois |
 |---|---|---|
-| pt | Foi campeã brasileira de wakeboard e de snowboard ainda adolescente. Aos 18, uma lesão na coluna cervical no wakeboard a deixou | Foi campeã brasileira de wakeboard aos 18 anos e de snowboard aos 20. Também aos 18, uma lesão na coluna cervical num treino a deixou |
-| en | As a teenager she was a Brazilian wakeboard and snowboard champion. At 18 a neck injury from wakeboarding kept | She was Brazilian wakeboard champion at 18 and snowboard champion at 20. Also at 18, a neck injury in training kept |
-| es | De adolescente fue campeona brasileña de wakeboard y de snowboard. A los 18, una lesión cervical haciendo wakeboard la dejó | Fue campeona brasileña de wakeboard a los 18 años y de snowboard a los 20. También a los 18, una lesión cervical en un entrenamiento la dejó |
-| fr | Elle a été championne du Brésil de wakeboard et de snowboard dès l’adolescence. À 18 ans, une blessure aux cervicales en wakeboard l’a immobilisée | Elle a été championne du Brésil de wakeboard à 18 ans et de snowboard à 20 ans. À 18 ans aussi, une blessure aux cervicales à l’entraînement l’a immobilisée |
+| pt | Foi campeã brasileira de wakeboard e de snowboard ainda adolescente. | Foi campeã brasileira de wakeboard aos 18 anos e de snowboard aos 20. |
+| en | As a teenager she was a Brazilian wakeboard and snowboard champion. | She was Brazilian wakeboard champion at 18 and snowboard champion at 20. |
+| es | De adolescente fue campeona brasileña de wakeboard y de snowboard. | Fue campeona brasileña de wakeboard a los 18 años y de snowboard a los 20. |
+| fr | Elle a été championne du Brésil de wakeboard et de snowboard dès l’adolescence. | Elle a été championne du Brésil de wakeboard à 18 ans et de snowboard à 20 ans. |
 
 **2. Idem, no rótulo da linha do tempo**
 
@@ -119,10 +119,10 @@ Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que n
 
 | | Antes | Depois |
 |---|---|---|
-| pt | Campeã brasileira de wakeboard e de snowboard. Aos 18, uma lesão no wakeboard a leva a escolher a medicina. | Campeã brasileira de wakeboard aos 18 anos e de snowboard aos 20. Uma lesão num treino, aos 18, a leva a escolher a medicina. |
-| en | Brazilian wakeboard and snowboard champion. At 18 a wakeboarding injury leads her to choose medicine. | Brazilian wakeboard champion at 18 and snowboard champion at 20. A training injury at 18 leads her to choose medicine. |
-| es | Campeona brasileña de wakeboard y de snowboard. A los 18, una lesión haciendo wakeboard la lleva a elegir la medicina. | Campeona brasileña de wakeboard a los 18 años y de snowboard a los 20. Una lesión en un entrenamiento, a los 18, la lleva a elegir la medicina. |
-| fr | Championne du Brésil de wakeboard et de snowboard. À 18 ans, une blessure en wakeboard la pousse à choisir la médecine. | Championne du Brésil de wakeboard à 18 ans et de snowboard à 20 ans. Une blessure à l’entraînement, à 18 ans, la pousse à choisir la médecine. |
+| pt | Campeã brasileira de wakeboard e de snowboard. | Campeã brasileira de wakeboard aos 18 anos e de snowboard aos 20. |
+| en | Brazilian wakeboard and snowboard champion. At 18 a wakeboarding | Brazilian wakeboard champion at 18 and snowboard champion at 20. At 18 a wakeboarding |
+| es | Campeona brasileña de wakeboard y de snowboard. | Campeona brasileña de wakeboard a los 18 años y de snowboard a los 20. |
+| fr | Championne du Brésil de wakeboard et de snowboard. | Championne du Brésil de wakeboard à 18 ans et de snowboard à 20 ans. |
 
 **4. Moeses Fiamoncini, também do Brasil, chegou ao cume do K2 no mesmo dia ([ExplorersWeb, 26/7/2019](https://explorersweb.com/2019/07/26/k2-summit-tally-spikes-from-zero-to-24)); a lista não dá a hora de cada um. Antes dos dois, só Niclevicz ([Forbes Brasil, setembro de 2020](https://forbes.com.br/forbes-life/2020/09/conheca-as-dolorosas-licoes-da-montanha-da-primeira-brasileira-a-escalar-duas-vezes-o-everest/))**
 
@@ -346,7 +346,11 @@ Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que n
 | fr | Avant-première du documentaire | Première du documentaire |
 
 - **pt, `descricao-seo`** (159 letras). Antes: Exploradores WAS, Roy Rudnick e Michelle Weiss deram duas voltas ao mundo num Land Rover: 103 países, 301 mil km e o projeto Latitude 70, da Sibéria à Noruega. Depois: Exploradores WAS, Roy Rudnick e Michelle Weiss deram duas voltas ao mundo num Land Rover: 103 países, 302 mil km e o projeto Latitude 70, da Sibéria à Noruega.
+- **pt, `resumo`** (115 letras). Antes: O casal catarinense que deu duas voltas ao mundo de carro: 103 países, 301 mil km e três pontos acima de 70° norte. Depois: O casal catarinense que deu duas voltas ao mundo de carro: 103 países, 302 mil km e três pontos acima de 70° norte.
 - **en, `descricao-seo`** (155 letras). Antes: Roy Rudnick and Michelle Weiss drove around the world twice in a Land Rover: 103 countries, 301,000 km and the Latitude 70 project, from Siberia to Norway. Depois: Roy Rudnick and Michelle Weiss drove around the world twice in a Land Rover: 103 countries, 302,000 km and the Latitude 70 project, from Siberia to Norway.
+- **en, `resumo`** (114 letras). Antes: The Brazilian couple who drove around the world twice: 103 countries, 301,000 km and three points above 70° north. Depois: The Brazilian couple who drove around the world twice: 103 countries, 302,000 km and three points above 70° north.
 - **es, `descricao-seo`** (145 letras). Antes: Roy Rudnick y Michelle Weiss dieron dos vueltas al mundo en un Land Rover: 103 países, 301.000 km y el proyecto Latitud 70, de Siberia a Noruega. Depois: Roy Rudnick y Michelle Weiss dieron dos vueltas al mundo en un Land Rover: 103 países, 302.000 km y el proyecto Latitud 70, de Siberia a Noruega.
+- **es, `resumo`** (124 letras). Antes: La pareja brasileña que dio dos vueltas al mundo en coche: 103 países, 301.000 km y tres puntos por encima de los 70° norte. Depois: La pareja brasileña que dio dos vueltas al mundo en coche: 103 países, 302.000 km y tres puntos por encima de los 70° norte.
 - **fr, `descricao-seo`** (156 letras). Antes: Roy Rudnick et Michelle Weiss ont fait deux fois le tour du monde en Land Rover : 103 pays, 301 000 km et le projet Latitude 70, de la Sibérie à la Norvège. Depois: Roy Rudnick et Michelle Weiss ont fait deux fois le tour du monde en Land Rover : 103 pays, 302 000 km et le projet Latitude 70, de la Sibérie à la Norvège.
+- **fr, `resumo`** (138 letras). Antes: Le couple de Santa Catarina qui a fait deux fois le tour du monde en voiture : 103 pays, 301 000 km et trois points au-dessus de 70° nord. Depois: Le couple de Santa Catarina qui a fait deux fois le tour du monde en voiture : 103 pays, 302 000 km et trois points au-dessus de 70° nord.
 

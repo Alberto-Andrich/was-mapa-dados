@@ -32,7 +32,7 @@ def troca(l, a, d):  # guarda os espaços fixos do original quando só muda uma 
     p, q = re.split('[ \u00a0\u202f]', a), d.split(' ')
     if len(p) == len(q) and sum(x != y for x, y in zip(p, q)) <= 2: return ''.join(x + y for x, y in zip(q, re.findall('[ \u00a0\u202f]', a) + ['']))
     return tipo(l, d)
-itens = []; md = ['# Lote 13, aventureiros D: antes e depois (26/12/2026)', 'Gerado por `monta.py`. **Nada foi gravado.** **Falta a segunda leitura.** Pendências em `PERGUNTAS.md`.', 'Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que não aparece aqui foi lido nas 4 línguas e ficou igual.', '']
+itens = []; md = ['# Lote 13, aventureiros D: antes e depois (26/12/2026)', 'Gerado por `monta.py`. **Nada foi gravado.** **Segunda leitura feita: `SEGUNDA-LEITURA.md`.** Pendências em `PERGUNTAS.md`.', 'Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que não aparece aqui foi lido nas 4 línguas e ficou igual.', '']
 for s in IDS:
     md += [f'## {s}', '']
     its = {l: {'id': IDS[s], 'cmsLocaleId': LOC[l], 'slug': s, 'lingua': l, 'antes_sha256': {}, 'fieldData': {}, 'trocas': []} for l in LOC if (s, l) in corpo}; novo = {l: corpo[s, l] for l in its}  # o backup do teste só traz o que está na fila
@@ -59,5 +59,5 @@ for s in IDS:
         if cru: its[l]['antes_sha256']['corpo'] = h(corpo[s, l])
         if its[l]['trocas'] or its[l]['fieldData']: itens.append(its[l])  # língua sem mudança fica fora da fila
     md.append(''); print(s, {l: len(its[l]['trocas']) for l in its})
-json.dump({'colecao': COL, 'aviso': 'Lote 13, aventureiros D. SÓ COM SEGUNDA LEITURA. gravar.py em teste; python3 -B monta.py <backup do teste>; confere_trava.py; gravar só com PODE GRAVAR.', 'itens': itens}, open(FILA, 'w'), ensure_ascii=False, indent=1)
+json.dump({'colecao': COL, 'aviso': 'Lote 13, aventureiros D. Segunda leitura feita em 26/12. gravar.py em teste; python3 -B monta.py <backup do teste>; confere_trava.py; gravar só com PODE GRAVAR.', 'itens': itens}, open(FILA, 'w'), ensure_ascii=False, indent=1)
 open(A + 'MUDANCAS.md', 'w').write('\n'.join(md) + '\n'); print('itens', len(itens), 'trocas', sum(len(i['trocas']) for i in itens), 'cópia do CMS' if cru else 'cópia do repositório')
