@@ -647,3 +647,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 26/12, 15h21: Cloudflare com 19 registros: código e os 2 DKIM da Brevo postos pelo Alberto, nuvem cinza. DMARC ainda não (depois de confirmar o DKIM do Google).
 - 26/12, 15h27: teste do Alberto: DKIM do Google PASS com o domínio da WAS. DMARC p=none (só observa) liberado para pôr hoje.
 - 26/12, 15h32: **BREVO: DOMÍNIO AUTENTICADO** (código, 2 DKIM e DMARC p=none na Cloudflare, 20 registros). Conta "Validated". Falta: remetente (2.2), lista WAS Teste e WAS Newsletter (4), contatos do Avise-me (5), envio de teste (6). Meses depois, com os relatórios bons, pensar em DMARC mais firme.
+- 26/12, 15h51: **BREVO: remetente da newsletter = "WAS Newsletter", endereço news@ do domínio da WAS** ("Verified", DKIM e DMARC verdes). Confirmar que a caixa news@ existe e recebe. O subdomínio de marca dos links fica para janeiro.
