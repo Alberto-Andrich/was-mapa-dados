@@ -151,7 +151,7 @@ Na Cloudflare, **DNS > Records > Add record**, um de cada vez, copiando da tela 
 # ETAPA 5: trazer os contatos do "Avise-me" (20 minutos)
 
 1. No Webflow: **Site settings > Forms > Cadastrar Mailing > View submissions > Export all**. [Fonte](https://help.webflow.com/hc/en-us/articles/33961344521235-Form-submissions)
-2. Organize a planilha seguindo ORGANIZAR-CONTATOS.md. Tire os testes.
+2. Organize a planilha seguindo ORGANIZAR-CONTATOS.md. Tire os testes. **Na coluna ORIGEM, troque "Teaser do lançamento" por "Avise-me"**: é por esse nome que as campanhas do dia 31 filtram.
 3. Na Brevo: **CRM > Contacts > Import contacts > Upload a file > Confirm your file**.
 4. Ligue cada coluna ao campo certo e clique em **Confirm mapping**. Para o que não quer levar, **Do not import**.
 5. Primeiro use só a lista **WAS Teste**, com duas linhas suas.
