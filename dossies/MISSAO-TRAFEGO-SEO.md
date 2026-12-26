@@ -62,3 +62,5 @@ Conta de 23/12: uma leitura completa da busca pesa cerca de 230 a 250 MB (medido
 
 - 25/12, 14h52 (chat 78): **texto alternativo** certo nas 4 línguas em 62 destinos (lista da home) e 12 histórias, pelo Worker (worker/alts.js). Cada página de história repetia textos inteiros no alt de até 15 fotos: menos HTML para robôs e leitura melhor para quem usa leitor de tela. Conferir com a rotina "Ver fotos no HTML". 273 destinos não têm alt na foto principal do CMS: a lista da home usa o nome do lugar no lugar.
 - 25/12, 16h30 (chat 78): 143 fotos novas em 38 guias, todas no Worker, com alt em 4 línguas. Amostra vista: /en/destinations/ephesus (galeria com 6 fotos, créditos e licenças certos).
+
+- **26/12/2026, 12h09 (gráfico enviado pelo Alberto):** 135,72 MB no dia até 12h09; acumulado 265,43 GB. No pico (cerca de 12 a 20/12) eram, pelo desenho, 15 a 20 GB por dia. O portal ainda está fechado: comparar com 2 e 5/1/2027.
