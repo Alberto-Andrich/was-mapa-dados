@@ -7,7 +7,7 @@ JAM = '[JAMSTEC, lista de mergulhos](https://www.godac.jamstec.go.jp/darwin_crui
 EXW = '[ExplorersWeb, março de 2018](https://explorersweb.com/interview-maximo-kausch-on-the-underexplored-andes-2018-03-13-11904-2/)'
 CDC = '[CDC Yellow Book, edição de 2026](https://www.cdc.gov/yellow-book/hcp/environmental-hazards-risks/high-altitude-travel-and-altitude-illness.html)'
 A35 = '[página oficial do concurso](https://35awards.com/page/contests/num/913)'
-LNI = '[Departamento do Trabalho do estado de Washington, novembro de 1998](https://lni.wa.gov/safety-health/preventing-injuries-illnesses/hazardalerts/UnderwaterConfinedSpacesPoseSeriousHazardsforSCUBADiver.pdf) e, para navios, [DAN](https://dan.org/alert-diver/article/hazards-in-wreck-diving/)'
+LNI = '[NOAA, manual de segurança de mergulho, maio de 2023, seção 9: cavernas e naufrágios](https://www.omao.noaa.gov/sites/default/files/2023-05/NDSSM%20MAY%202023%20FINAL.pdf)'
 BEM = '[Bem Paraná, 18/5/2025](https://www.bemparana.com.br/noticias/parana/paranaense-desiste-da-missao-de-alcancar-o-topo-do-everest-maior-montanha-do-mundo/amp/)'
 ALT = {'pt': " Quem pensa em subir precisa de tempo para se aclimatar: ganhar altitude rápido demais pode causar doença da altitude, que pode matar.",
        'en': " Anyone thinking of climbing needs time to acclimatise: gaining height too fast can cause altitude illness, which can kill.",
@@ -98,10 +98,10 @@ T['ruver-bandeira'] = [
  'es': " Entrar en un barco hundido o en una cueva inundada exige formación y equipo específicos: no hay salida directa a la superficie.",
  'fr': " Entrer dans une épave ou une grotte noyée exige une formation et un équipement spécifiques : il n’y a pas de remontée directe vers la surface."})),
 ('Fontes das correções acima', {
- 'pt': ("Campo Grande News; perfil", "Campo Grande News; 35AWARDS (página do concurso Diving & Freediving); Departamento do Trabalho do estado de Washington (1998) e DAN, sobre mergulho em cavernas e naufrágios; perfil"),
- 'en': ("Campo Grande News; previous", "Campo Grande News; 35AWARDS (Diving & Freediving contest page); Washington State Department of Labor & Industries (1998) and DAN, on cave and wreck diving; previous"),
- 'es': ("Campo Grande News; perfil", "Campo Grande News; 35AWARDS (página del concurso Diving & Freediving); Departamento de Trabajo del estado de Washington (1998) y DAN, sobre el buceo en cuevas y naufragios; perfil"),
- 'fr': ("Campo Grande News ; ancien", "Campo Grande News ; 35AWARDS (page du concours Diving & Freediving) ; département du Travail de l’État de Washington (1998) et DAN, sur la plongée en grotte et sur épave ; ancien")}),
+ 'pt': ("Campo Grande News; perfil", "Campo Grande News; 35AWARDS (página do concurso Diving & Freediving); NOAA (manual de mergulho, maio de 2023, sobre cavernas e naufrágios); perfil"),
+ 'en': ("Campo Grande News; previous", "Campo Grande News; 35AWARDS (Diving & Freediving contest page); NOAA (diving manual, May 2023, on caves and wrecks); previous"),
+ 'es': ("Campo Grande News; perfil", "Campo Grande News; 35AWARDS (página del concurso Diving & Freediving); NOAA (manual de buceo, mayo de 2023, sobre cuevas y naufragios); perfil"),
+ 'fr': ("Campo Grande News ; ancien", "Campo Grande News ; 35AWARDS (page du concours Diving & Freediving) ; NOAA (manuel de plongée, mai 2023, sur les grottes et les épaves) ; ancien")}),
 ]
 for q, a, d in (('português', "“Entre as Sombras do Abismo”, a melhor foto do 35AWARDS", "“Entre as Sombras do Abismo”, uma das fotos Best of Contest do 35AWARDS"),
                 ('inglês', "“Between the Shadows of the Abyss”, the best photo of 35AWARDS", "“Between the Shadows of the Abyss”, one of the Best of Contest photos of 35AWARDS"),
@@ -109,11 +109,11 @@ for q, a, d in (('português', "“Entre as Sombras do Abismo”, a melhor foto 
                 ('francês', "« Entre les ombres de l’abîme », meilleure photo du 35AWARDS", "«\u00a0Entre les ombres de l’abîme\u00a0», l’une des photos Best of Contest du 35AWARDS")):
     T['ruver-bandeira'].append((f'Idem, na ficha do mapa, texto em {q} (cada página guarda as 4 línguas do mapa)', {l: (a, d) for l in ('pt', 'en', 'es', 'fr')}))
 T['waldemar-niclevicz'] = [
-('Faltava dizer que ele não chegou ao cume em 2025: recuou a cerca de 8 mil metros, em 12 de maio, por causa do vento (' + BEM + ')', {
- 'pt': ("pela face sul, no Nepal.", "pela face sul, no Nepal. Em 12 de maio chegou a cerca de 8 mil metros e recuou por causa do vento forte, sem ir ao cume."),
- 'en': ("on the south side, in Nepal.", "on the south side, in Nepal. On 12 May he reached about 8,000 metres and turned back because of strong wind, without going to the summit."),
- 'es': ("por la vertiente sur, en Nepal.", "por la vertiente sur, en Nepal. El 12 de mayo llegó a unos 8.000 metros y se retiró por el viento fuerte, sin ir a la cima."),
- 'fr': ("par la face sud, au Népal.", "par la face sud, au Népal. Le 12 mai, il a atteint environ 8 000 mètres et fait demi-tour à cause du vent fort, sans aller au sommet.")}),
+('Faltava dizer que ele não chegou ao cume em 2025: recuou a cerca de 8 mil metros, em meados de maio, por causa do vento (' + BEM + '; o [Himalayan Database](https://himalayan-database.climbing-history.org/expedition/EVER25102/2025) dá 7.950 m e sem cume; as fontes variam entre 12 e 13 de maio)', {
+ 'pt': ("pela face sul, no Nepal.", "pela face sul, no Nepal. Em meados de maio chegou a cerca de 8 mil metros e recuou por causa do vento forte, sem ir ao cume."),
+ 'en': ("on the south side, in Nepal.", "on the south side, in Nepal. In mid-May he reached about 8,000 metres and turned back because of strong wind, without going to the summit."),
+ 'es': ("por la vertiente sur, en Nepal.", "por la vertiente sur, en Nepal. A mediados de mayo llegó a unos 8.000 metros y se retiró por el viento fuerte, sin ir a la cima."),
+ 'fr': ("par la face sud, au Népal.", "par la face sud, au Népal. À la mi-mai, il a atteint environ 8 000 mètres et fait demi-tour à cause du vent fort, sans aller au sommet.")}),
 ('Idem, na linha do tempo', {
  'pt': ("Lidera uma expedição ao Everest, 30 anos depois da primeira subida.", "Lidera uma expedição ao Everest, 30 anos depois da primeira subida, e recua a cerca de 8 mil metros por causa do vento."),
  'en': ("Leads an Everest expedition, 30 years after his first ascent.", "Leads an Everest expedition, 30 years after his first ascent, and turns back at about 8,000 metres because of the wind."),
@@ -131,4 +131,9 @@ T['waldemar-niclevicz'] = [
 ('Francês: "serra" ficou em português', {'fr': ("la serra proche de Curitiba", "la chaîne de montagnes proche de Curitiba")}),
 ]
 SEO = {}     # descricao-seo: {slug: {lingua: (antes, depois)}}. As 24 descrições foram lidas e nenhuma repete os erros
-RESUMO = {}  # resumo do cartão, mesmo formato: sem cópia no repositório (só o de Max); o monta.py mostra os resumos do backup do teste
+RESUMO = {  # segunda leitura, 26/12: lidos os 24 resumos no backup do teste
+ # o corpo fala em visitas; treino, só o ATX, no Kennedy Space Center
+ 'marcos-palhares': {'pt': ("treinou em centros", "passou por centros"), 'en': ("trained at NASA", "visited NASA"), 'es': ("entrenó en centros", "pasó por centros"), 'fr': ("s’est entraîné dans des centres", "est passé par des centres")},
+ # ele é o recordista, não "o recorde"
+ 'maximo-kausch': {'es': ("Récord Guinness en montañas", "Recordista Guinness de montañas")}}
+TITULO = {'maximo-kausch': {'es': ("el récord de los seismiles", "el recordista de los seismiles")}}  # titulo-seo, igual ao título dos dados estruturados

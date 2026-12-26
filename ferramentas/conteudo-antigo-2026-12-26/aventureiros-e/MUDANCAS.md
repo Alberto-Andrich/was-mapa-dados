@@ -1,6 +1,6 @@
 # Lote 14, aventureiros E: antes e depois (26/12/2026)
-Gerado por `monta.py`. **Nada foi gravado.** **Falta a segunda leitura.** Pendências em `PERGUNTAS.md`.
-Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que não aparece aqui foi lido nas 4 línguas e ficou igual.
+Gerado por `monta.py`. **Nada foi gravado.** **Segunda leitura feita: `SEGUNDA-LEITURA.md`.** Pendências em `PERGUNTAS.md`.
+Trocas no campo `corpo`; onde está escrito, também em `resumo` e `titulo-seo`. O que não aparece aqui foi lido nas 4 línguas e ficou igual.
 
 ## marco-brotto
 
@@ -61,6 +61,10 @@ Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que n
 | es | Según el perfil anterior de la WAS, fue el brasileño que llegó más hondo en el océano. También es buceador | También es buceador |
 | fr | Selon l’ancien profil de la WAS, aucun Brésilien n’était descendu aussi profond dans l’océan. Il est aussi plongeur | Il est aussi plongeur |
 
+- **pt, `resumo`** (176 letras). Antes: Futuro astronauta da Virgin Galactic, Marcos Palhares treinou em centros da NASA e da Roscosmos, comandou uma missão simulada de Marte e desceu ao fundo do mar num submergível. Depois: Futuro astronauta da Virgin Galactic, Marcos Palhares passou por centros da NASA e da Roscosmos, comandou uma missão simulada de Marte e desceu ao fundo do mar num submergível.
+- **en, `resumo`** (165 letras). Antes: Future Virgin Galactic astronaut Marcos Palhares trained at NASA and Roscosmos centres, commanded a simulated Mars mission and went down to the seabed in a submersible. Depois: Future Virgin Galactic astronaut Marcos Palhares visited NASA and Roscosmos centres, commanded a simulated Mars mission and went down to the seabed in a submersible.
+- **es, `resumo`** (175 letras). Antes: Futuro astronauta de Virgin Galactic, Marcos Palhares entrenó en centros de la NASA y de Roscosmos, comandó una misión simulada a Marte y bajó al fondo del mar en un sumergible. Depois: Futuro astronauta de Virgin Galactic, Marcos Palhares pasó por centros de la NASA y de Roscosmos, comandó una misión simulada a Marte y bajó al fondo del mar en un sumergible.
+- **fr, `resumo`** (173 letras). Antes: Futur astronaute de Virgin Galactic, Marcos Palhares s’est entraîné dans des centres de la NASA et de Roscosmos, a commandé une mission martienne simulée et plongé en submersible. Depois: Futur astronaute de Virgin Galactic, Marcos Palhares est passé par des centres de la NASA et de Roscosmos, a commandé une mission martienne simulée et plongé en submersible.
 
 ## max-fercondini
 
@@ -121,6 +125,8 @@ Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que n
 |---|---|---|
 | es | Maximo Kausch: el récord de los seismiles | Maximo Kausch: el recordista de los seismiles |
 
+- **es, `resumo`** (128 letras). Antes: Récord Guinness en montañas de más de 6.000 metros en los Andes, completó todos los seismiles de Bolivia, Chile y Argentina. Depois: Recordista Guinness de montañas de más de 6.000 metros en los Andes, completó todos los seismiles de Bolivia, Chile y Argentina.
+- **es, `titulo-seo`** (64 letras). Antes: Maximo Kausch: el récord de los seismiles de los Andes | WAS Depois: Maximo Kausch: el recordista de los seismiles de los Andes | WAS
 
 ## ruver-bandeira
 
@@ -160,7 +166,7 @@ Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que n
 | es | Mejor fotógrafo y mejor foto del 35AWARDS Diving & Freediving, con “Entre | Mejor fotógrafo del 35AWARDS Diving & Freediving y sello Best of Contest para “Entre |
 | fr | Meilleur photographe et meilleure photo du 35AWARDS Diving & Freediving, avec « Entre | Meilleur photographe du 35AWARDS Diving & Freediving et distinction Best of Contest pour « Entre |
 
-**5. Segurança: o texto convida a ver navios afundados de perto, numa página sobre cavernas alagadas. Fonte: [Departamento do Trabalho do estado de Washington, novembro de 1998](https://lni.wa.gov/safety-health/preventing-injuries-illnesses/hazardalerts/UnderwaterConfinedSpacesPoseSeriousHazardsforSCUBADiver.pdf) e, para navios, [DAN](https://dan.org/alert-diver/article/hazards-in-wreck-diving/)**
+**5. Segurança: o texto convida a ver navios afundados de perto, numa página sobre cavernas alagadas. Fonte: [NOAA, manual de segurança de mergulho, maio de 2023, seção 9: cavernas e naufrágios](https://www.omao.noaa.gov/sites/default/files/2023-05/NDSSM%20MAY%202023%20FINAL.pdf)**
 
 | | Antes | Depois |
 |---|---|---|
@@ -173,10 +179,10 @@ Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que n
 
 | | Antes | Depois |
 |---|---|---|
-| pt | Campo Grande News; perfil | Campo Grande News; 35AWARDS (página do concurso Diving & Freediving); Departamento do Trabalho do estado de Washington (1998) e DAN, sobre mergulho em cavernas e naufrágios; perfil |
-| en | Campo Grande News; previous | Campo Grande News; 35AWARDS (Diving & Freediving contest page); Washington State Department of Labor & Industries (1998) and DAN, on cave and wreck diving; previous |
-| es | Campo Grande News; perfil | Campo Grande News; 35AWARDS (página del concurso Diving & Freediving); Departamento de Trabajo del estado de Washington (1998) y DAN, sobre el buceo en cuevas y naufragios; perfil |
-| fr | Campo Grande News ; ancien | Campo Grande News ; 35AWARDS (page du concours Diving & Freediving) ; département du Travail de l’État de Washington (1998) et DAN, sur la plongée en grotte et sur épave ; ancien |
+| pt | Campo Grande News; perfil | Campo Grande News; 35AWARDS (página do concurso Diving & Freediving); NOAA (manual de mergulho, maio de 2023, sobre cavernas e naufrágios); perfil |
+| en | Campo Grande News; previous | Campo Grande News; 35AWARDS (Diving & Freediving contest page); NOAA (diving manual, May 2023, on caves and wrecks); previous |
+| es | Campo Grande News; perfil | Campo Grande News; 35AWARDS (página del concurso Diving & Freediving); NOAA (manual de buceo, mayo de 2023, sobre cuevas y naufragios); perfil |
+| fr | Campo Grande News ; ancien | Campo Grande News ; 35AWARDS (page du concours Diving & Freediving) ; NOAA (manuel de plongée, mai 2023, sur les grottes et les épaves) ; ancien |
 
 **7. Idem, na ficha do mapa, texto em português (cada página guarda as 4 línguas do mapa)**
 
@@ -217,14 +223,14 @@ Trocas no campo `corpo`; onde está escrito, também em `descricao-seo`. O que n
 
 ## waldemar-niclevicz
 
-**1. Faltava dizer que ele não chegou ao cume em 2025: recuou a cerca de 8 mil metros, em 12 de maio, por causa do vento ([Bem Paraná, 18/5/2025](https://www.bemparana.com.br/noticias/parana/paranaense-desiste-da-missao-de-alcancar-o-topo-do-everest-maior-montanha-do-mundo/amp/))**
+**1. Faltava dizer que ele não chegou ao cume em 2025: recuou a cerca de 8 mil metros, em meados de maio, por causa do vento ([Bem Paraná, 18/5/2025](https://www.bemparana.com.br/noticias/parana/paranaense-desiste-da-missao-de-alcancar-o-topo-do-everest-maior-montanha-do-mundo/amp/); o [Himalayan Database](https://himalayan-database.climbing-history.org/expedition/EVER25102/2025) dá 7.950 m e sem cume; as fontes variam entre 12 e 13 de maio)**
 
 | | Antes | Depois |
 |---|---|---|
-| pt | pela face sul, no Nepal. | pela face sul, no Nepal. Em 12 de maio chegou a cerca de 8 mil metros e recuou por causa do vento forte, sem ir ao cume. |
-| en | on the south side, in Nepal. | on the south side, in Nepal. On 12 May he reached about 8,000 metres and turned back because of strong wind, without going to the summit. |
-| es | por la vertiente sur, en Nepal. | por la vertiente sur, en Nepal. El 12 de mayo llegó a unos 8.000 metros y se retiró por el viento fuerte, sin ir a la cima. |
-| fr | par la face sud, au Népal. | par la face sud, au Népal. Le 12 mai, il a atteint environ 8 000 mètres et fait demi-tour à cause du vent fort, sans aller au sommet. |
+| pt | pela face sul, no Nepal. | pela face sul, no Nepal. Em meados de maio chegou a cerca de 8 mil metros e recuou por causa do vento forte, sem ir ao cume. |
+| en | on the south side, in Nepal. | on the south side, in Nepal. In mid-May he reached about 8,000 metres and turned back because of strong wind, without going to the summit. |
+| es | por la vertiente sur, en Nepal. | por la vertiente sur, en Nepal. A mediados de mayo llegó a unos 8.000 metros y se retiró por el viento fuerte, sin ir a la cima. |
+| fr | par la face sud, au Népal. | par la face sud, au Népal. À la mi-mai, il a atteint environ 8 000 mètres et fait demi-tour à cause du vent fort, sans aller au sommet. |
 
 **2. Idem, na linha do tempo**
 

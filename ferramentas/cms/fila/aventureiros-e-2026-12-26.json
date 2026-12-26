@@ -1,13 +1,15 @@
 {
  "colecao": "64deae254b5dc28b3180428d",
- "aviso": "Lote 14, aventureiros E. Falta a segunda leitura. gravar.py em teste; python3 -B monta.py <backup do teste>; confere_trava.py; gravar só com PODE GRAVAR.",
+ "aviso": "Lote 14, aventureiros E. Segunda leitura feita. gravar.py em teste; python3 -B monta.py <backup do teste>; confere_trava.py; gravar só com PODE GRAVAR.",
  "itens": [
   {
    "id": "64deae264b5dc28b318046f0",
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "marco-brotto",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "9afc9301694f38e11210dabe2d2e594e530ba25f5faa6e1bfd279ae4d9bccbd2"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -37,7 +39,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "marco-brotto",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "b0eed4af91526d92c0572a3c5b3d4875277e5ca8077cb43de510daa69dd76e8a"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -67,7 +71,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "marco-brotto",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "eebc4333ad67e6967db239178c9b0fc48f6fb2fec1db0fc7d852542a3abd11b2"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -97,7 +103,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "marco-brotto",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "6844cd78804ee60e1344ffdfa8dc169e21b52826f2ebcb9fe3dc45a3525c1817"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -127,8 +135,13 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "marcos-palhares",
    "lingua": "pt",
-   "antes_sha256": {},
-   "fieldData": {},
+   "antes_sha256": {
+    "resumo": "a7aec32b417c29b9ef510a755a70b6ab5a8b22433157a81b3e538830db9fa08d",
+    "corpo": "093e5ffd4242baab8ebdf0a7f25eebe5c22f5c6ef9efd3b2b4195ca1594de800"
+   },
+   "fieldData": {
+    "resumo": "Futuro astronauta da Virgin Galactic, Marcos Palhares passou por centros da NASA e da Roscosmos, comandou uma missão simulada de Marte e desceu ao fundo do mar num submergível."
+   },
    "trocas": [
     {
      "antes": "Segundo o perfil anterior da WAS, foi o brasileiro que chegou mais fundo no oceano. Ele também é mergulhador",
@@ -141,8 +154,13 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "marcos-palhares",
    "lingua": "en",
-   "antes_sha256": {},
-   "fieldData": {},
+   "antes_sha256": {
+    "resumo": "b2543972d5b84600e0e1a5fb0392bc68b4bb22f06505312c35c4b48e2da6ed06",
+    "corpo": "c62df375085a86d6e3755af02fed541e855bd8c303b2f1b4efecb99bc6afdde4"
+   },
+   "fieldData": {
+    "resumo": "Future Virgin Galactic astronaut Marcos Palhares visited NASA and Roscosmos centres, commanded a simulated Mars mission and went down to the seabed in a submersible."
+   },
    "trocas": [
     {
      "antes": "According to the earlier WAS profile, that made him the Brazilian who had gone deepest in the ocean. He is also a PADI",
@@ -155,8 +173,13 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "marcos-palhares",
    "lingua": "es",
-   "antes_sha256": {},
-   "fieldData": {},
+   "antes_sha256": {
+    "resumo": "f5bda1f727f673417334798eab30d3421f7bffaa8ef15fb94ea8edd31fdf3716",
+    "corpo": "ebf862288c31e3e20abd07ea40a964bce8c3f4d048053d9b7bbf8b6a5cd3d176"
+   },
+   "fieldData": {
+    "resumo": "Futuro astronauta de Virgin Galactic, Marcos Palhares pasó por centros de la NASA y de Roscosmos, comandó una misión simulada a Marte y bajó al fondo del mar en un sumergible."
+   },
    "trocas": [
     {
      "antes": "Según el perfil anterior de la WAS, fue el brasileño que llegó más hondo en el océano. También es buceador",
@@ -169,8 +192,13 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "marcos-palhares",
    "lingua": "fr",
-   "antes_sha256": {},
-   "fieldData": {},
+   "antes_sha256": {
+    "resumo": "89d16db5c8e4fc9e48bfea1157d36c190a830bffe6811253d1f943016196e4e8",
+    "corpo": "4ec65414b3a30b81c0a2797eaae1051ab00228c5a8846b17bfb16732809a5dec"
+   },
+   "fieldData": {
+    "resumo": "Futur astronaute de Virgin Galactic, Marcos Palhares est passé par des centres de la NASA et de Roscosmos, a commandé une mission martienne simulée et plongé en submersible."
+   },
    "trocas": [
     {
      "antes": "Selon l’ancien profil de la WAS, aucun Brésilien n’était descendu aussi profond dans l’océan. Il est aussi plongeur",
@@ -183,7 +211,9 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "max-fercondini",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "1692f468625c1a570e87722d0b495682e2c8f90b8d236b83b7de5eb8a51d483a"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -197,7 +227,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "max-fercondini",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "6c171eea283cfbd4ca5e7c2b46bb370c35b316fa6925e2db6fe27b14066424e1"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -211,7 +243,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "max-fercondini",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "50925dbc26de998fc9022f0fea8e66e9dc18d377592105984f4e2e6a3e41cee7"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -225,7 +259,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "max-fercondini",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "a09e74050e006930411ed5913ce3760fefd80eb14717efba6a6eb98a8db7c359"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -239,7 +275,9 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "maximo-kausch",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "bf3dff093841b6ae2c80c3e31b6fba5494d3041ec3061f3d0bf2802f8ee2228f"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -261,7 +299,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "maximo-kausch",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "c1ba11441a8e2c79e29daf1860ae842126b2172bf6f60080a390cf4595b0cc60"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -283,8 +323,15 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "maximo-kausch",
    "lingua": "es",
-   "antes_sha256": {},
-   "fieldData": {},
+   "antes_sha256": {
+    "resumo": "9088041612f35f78ccfea8204bf7a77e70ef64c0320358ba2f43e5421aab222f",
+    "titulo-seo": "e21cdd87f2404f15bc0aaa4812e7f47f4ce54a469c4dbdb1e3b13a0c72823c32",
+    "corpo": "60efa8c978dae30ce17d063ba71ba85afe474e6a411a88898719d1ae1a617613"
+   },
+   "fieldData": {
+    "resumo": "Recordista Guinness de montañas de más de 6.000 metros en los Andes, completó todos los seismiles de Bolivia, Chile y Argentina.",
+    "titulo-seo": "Maximo Kausch: el recordista de los seismiles de los Andes | WAS"
+   },
    "trocas": [
     {
      "antes": "Los seismiles andinos están casi todos en lugares remotos y secos,",
@@ -317,7 +364,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "maximo-kausch",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "1d64179b3505905746ed75508f164131affcd52f44875a62ba1166ad3c539856"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -339,7 +388,9 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "ruver-bandeira",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "3390e9b6b0833623fb9240bd02e5e55097acecf7e0405397757f4bcec646b7f4"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -364,7 +415,7 @@
     },
     {
      "antes": "Campo Grande News; perfil",
-     "depois": "Campo Grande News; 35AWARDS (página do concurso Diving & Freediving); Departamento do Trabalho do estado de Washington (1998) e DAN, sobre mergulho em cavernas e naufrágios; perfil"
+     "depois": "Campo Grande News; 35AWARDS (página do concurso Diving & Freediving); NOAA (manual de mergulho, maio de 2023, sobre cavernas e naufrágios); perfil"
     },
     {
      "antes": "“Entre as Sombras do Abismo”, a melhor foto do 35AWARDS",
@@ -389,7 +440,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "ruver-bandeira",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "3786984d9eb0e3990ba9b124548806d0046f3f65f5a7c381c38415b5fd29fbf2"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -414,7 +467,7 @@
     },
     {
      "antes": "Campo Grande News; previous",
-     "depois": "Campo Grande News; 35AWARDS (Diving & Freediving contest page); Washington State Department of Labor & Industries (1998) and DAN, on cave and wreck diving; previous"
+     "depois": "Campo Grande News; 35AWARDS (Diving & Freediving contest page); NOAA (diving manual, May 2023, on caves and wrecks); previous"
     },
     {
      "antes": "“Entre as Sombras do Abismo”, a melhor foto do 35AWARDS",
@@ -439,7 +492,9 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "ruver-bandeira",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "a5653dcdc5a186e2e6c64351ac90b6fcfc64110c84d48ebd0298295808806f76"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -464,7 +519,7 @@
     },
     {
      "antes": "Campo Grande News; perfil",
-     "depois": "Campo Grande News; 35AWARDS (página del concurso Diving & Freediving); Departamento de Trabajo del estado de Washington (1998) y DAN, sobre el buceo en cuevas y naufragios; perfil"
+     "depois": "Campo Grande News; 35AWARDS (página del concurso Diving & Freediving); NOAA (manual de buceo, mayo de 2023, sobre cuevas y naufragios); perfil"
     },
     {
      "antes": "“Entre as Sombras do Abismo”, a melhor foto do 35AWARDS",
@@ -489,7 +544,9 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "ruver-bandeira",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "1995e5e124de6c316f790754aa08b4c4428f2e2ef5b1f3976d75a7b2ba1f0528"
+   },
    "fieldData": {},
    "trocas": [
     {
@@ -514,7 +571,7 @@
     },
     {
      "antes": "Campo Grande News ; ancien",
-     "depois": "Campo Grande News ; 35AWARDS (page du concours Diving & Freediving) ; département du Travail de l’État de Washington (1998) et DAN, sur la plongée en grotte et sur épave ; ancien"
+     "depois": "Campo Grande News ; 35AWARDS (page du concours Diving & Freediving) ; NOAA (manuel de plongée, mai 2023, sur les grottes et les épaves) ; ancien"
     },
     {
      "antes": "“Entre as Sombras do Abismo”, a melhor foto do 35AWARDS",
@@ -539,12 +596,14 @@
    "cmsLocaleId": "64deae2f4b5dc28b318084c2",
    "slug": "waldemar-niclevicz",
    "lingua": "pt",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "36447048eb94e4ccdd4941a3e4178409ff2b13ba00cd791fe572d832143d743e"
+   },
    "fieldData": {},
    "trocas": [
     {
      "antes": "pela face sul, no Nepal.",
-     "depois": "pela face sul, no Nepal. Em 12 de maio chegou a cerca de 8 mil metros e recuou por causa do vento forte, sem ir ao cume."
+     "depois": "pela face sul, no Nepal. Em meados de maio chegou a cerca de 8 mil metros e recuou por causa do vento forte, sem ir ao cume."
     },
     {
      "antes": "Lidera uma expedição ao Everest, 30 anos depois da primeira subida.",
@@ -565,12 +624,14 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
    "slug": "waldemar-niclevicz",
    "lingua": "en",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "89d116fd9f8f34f43028147eabb50dad4b27797ab4e7581081fb150b68c65d8b"
+   },
    "fieldData": {},
    "trocas": [
     {
      "antes": "on the south side, in Nepal.",
-     "depois": "on the south side, in Nepal. On 12 May he reached about 8,000 metres and turned back because of strong wind, without going to the summit."
+     "depois": "on the south side, in Nepal. In mid-May he reached about 8,000 metres and turned back because of strong wind, without going to the summit."
     },
     {
      "antes": "Leads an Everest expedition, 30 years after his first ascent.",
@@ -591,12 +652,14 @@
    "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
    "slug": "waldemar-niclevicz",
    "lingua": "es",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "46cf1e0d40baacc164da4d0d8d965a79f4a356ac83c762a671b0993f97ebff06"
+   },
    "fieldData": {},
    "trocas": [
     {
      "antes": "por la vertiente sur, en Nepal.",
-     "depois": "por la vertiente sur, en Nepal. El 12 de mayo llegó a unos 8.000 metros y se retiró por el viento fuerte, sin ir a la cima."
+     "depois": "por la vertiente sur, en Nepal. A mediados de mayo llegó a unos 8.000 metros y se retiró por el viento fuerte, sin ir a la cima."
     },
     {
      "antes": "Lidera una expedición al Everest, 30 años después de su primera subida.",
@@ -617,12 +680,14 @@
    "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
    "slug": "waldemar-niclevicz",
    "lingua": "fr",
-   "antes_sha256": {},
+   "antes_sha256": {
+    "corpo": "b50fb76cea7536c7bf3d9389271bde44395181916198e5fad97b6f6cc22902b3"
+   },
    "fieldData": {},
    "trocas": [
     {
      "antes": "par la face sud, au Népal.",
-     "depois": "par la face sud, au Népal. Le 12 mai, il a atteint environ 8 000 mètres et fait demi-tour à cause du vent fort, sans aller au sommet."
+     "depois": "par la face sud, au Népal. À la mi-mai, il a atteint environ 8 000 mètres et fait demi-tour à cause du vent fort, sans aller au sommet."
     },
     {
      "antes": "Dirige une expédition à l’Everest, 30 ans après sa première ascension.",
