@@ -137,7 +137,11 @@
      ],
      "alt": "Paysage de l’île de Baffin, dans l’Arctique canadien"
     }
-   }
+   },
+   "img": "861bf1f32e",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/IceBridge_Flight_Over_Baffin_Island.jpg/1920px-IceBridge_Flight_Over_Baffin_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "NASA/Michael Studinger, Wikimedia Commons, Public domain"
   },
   {
    "id": "fb2e054d8f",
@@ -2546,11 +2550,7 @@
      "alt": "Image d’illustration : une musaraigne du genre Sorex"
     }
    },
-   "foco": 50,
-   "img": "187348d20a",
-   "img_src": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sorex_cinereus%2C_Harwich%2C_Chatham%2C_Ontario%2C_Canada_1_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-   "img_ilustr": true,
-   "img_credito": "Original: rpoort; this edit: MPF, Wikimedia Commons, CC BY 4.0"
+   "foco": 50
   },
   {
    "id": "42169fb50a",
