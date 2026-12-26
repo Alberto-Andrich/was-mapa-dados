@@ -4,7 +4,7 @@ set -u; R=$(pwd); D=$R/ferramentas/seo-2026-12-26; T=$(mktemp -d); export MF=${M
 mkdir -p $T/v1 $T/ferramentas; cp -r $R/worker $T/worker; cp $D/porteiro/porteiro.js $T/worker/porteiro.js
 for x in busca home; do ln -s $R/v1/$x $T/v1/$x; done; ln -s $R/backup-webflow $T/backup-webflow
 for x in robos teaser decisoes-2026-12-25 seo-2026-12-26; do cp -r $R/ferramentas/$x $T/ferramentas/; done; cd $T
-echo "== antes e depois: 1 diferença ESPERADA, a entrada / aberta, que o navegador deixa de guardar; nenhuma outra (o ^\$ não casa com nada)"; S=$(node ferramentas/robos/teste_antes_depois.mjs $R/worker/porteiro.js '^$' | tail -8); echo "$S"; [ "$(grep -c 'mudou\|devia' <<< "$S")" = 1 ] && grep -qx 'mudou sem dever aberto /' <<< "$S" && grep -q 'mudaram 0 erros 1 ' <<< "$S" || F=1
+echo "== antes e depois: nenhuma diferença: a cópia tem de ser igual ao porteiro no ar (o ^\$ não casa com nada)"; S=$(node ferramentas/robos/teste_antes_depois.mjs $R/worker/porteiro.js '^$' | tail -8); echo "$S"; grep -q 'mudaram 0 erros 0 ' <<< "$S" || F=1
 echo "== cópia na borda"; node ferramentas/robos/copia_teste.mjs || F=1
 echo "== H1, teste de sempre: 7 falhas ESPERADAS (só porque a página sem foto ganhou a foto padrão)"; node ferramentas/robos/h1_teste.mjs worker/porteiro.js | tail -1
 echo "== H1, teste ajustado (desconta só essa etiqueta)"; node ferramentas/seo-2026-12-26/testes/h1_teste.mjs worker/porteiro.js || F=1

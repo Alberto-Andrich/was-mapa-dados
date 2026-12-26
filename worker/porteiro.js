@@ -250,8 +250,14 @@ const VELHOS = [
   [/^aventureiros-e-exploradores\/(?:bruno-vargas|sabrina-marmirolli-paschoal|thiago-salles|tiago-santa-ritta|vicente-albanez)$/, () => '/world/explorers-and-adventurers'],
 ];
 const semVelhos = p => rede(() => { const m = p.match(/^(\/(?:en|es|fr))?\/([a-z0-9-]+(?:\/[a-z0-9-]+)?)\/?$/); if (!m) return null; for (const [re, para, status] of VELHOS) { const v = m[2].match(re); if (v) return vai((m[1] || '') + para(v), status || 302, { 'cache-control': 'public, max-age=3600' }); } return null; }, null);
+// 26/12/2026: páginas de modelo e de teste que ainda abriam (loja com checkout pedindo CPF, departamentos em construção, teaser antigo). Desvio provisório; desfazer: esvaziar FECHADAS. /contact/members-area espera resposta do Alberto.
+const FECHADAS = [
+  [/^(?:product|category|checkout|paypal-checkout|order-confirmation|site-styles|reframe|em-breve-[a-z0-9]+)(?:\/|$)/, ''],
+  [/^(?:departamentos|especialidades-do-staff)(?:\/|$)/, '/about/who-we-are'],
+];
+const semFechadas = p => rede(() => { const m = p.match(/^(\/(?:en|es|fr))?\/(.+)$/); if (!m) return null; for (const [re, para] of FECHADAS) if (re.test(m[2])) return vai((m[1] || '') + para || '/', 302, { 'cache-control': 'no-store' }); return null; }, null);
 const caminho = u => { try { return new URL(u).pathname; } catch (e) { return ''; } };
-export const limpaSitemap = x => x.replace(/<url>[\s\S]*?<\/url>\s*/g, b => { const p = caminho((b.match(/<loc>\s*([^<\s]+)/) || [])[1]); return SEM_MAPA.test(p) || soNome(p) || !!semVelhos(p) || VAZIA.test(p) || APOIO.test(p) || FORA.test(p) || GERAIS.test(p) || HIST_FORA.test(p) || ROT_FORA.test(p) || (GUIAS !== 'desligado' && guiaRetido(p)) ? '' : b; });
+export const limpaSitemap = x => x.replace(/<url>[\s\S]*?<\/url>\s*/g, b => { const p = caminho((b.match(/<loc>\s*([^<\s]+)/) || [])[1]); return SEM_MAPA.test(p) || soNome(p) || !!semVelhos(p) || !!semFechadas(p) || VAZIA.test(p) || APOIO.test(p) || FORA.test(p) || GERAIS.test(p) || HIST_FORA.test(p) || ROT_FORA.test(p) || (GUIAS !== 'desligado' && guiaRetido(p)) ? '' : b; });
 async function sitemap(req) {
   const r = await fetch(req); if (r.status !== 200) return r;
   return new Response(limpaSitemap(await r.text()), { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
@@ -291,7 +297,7 @@ export async function porteiro(req, url, agora = Date.now(), ctx) {
     if (p === '/robots.txt') return texto(ROBOTS, 200, { 'cache-control': 'public, max-age=3600' });
     if (COPIA.test(req.headers.get('user-agent') || '')) return texto('403', 403, { 'cache-control': 'no-store' });
     if (p === '/sitemap.xml' && req.method === 'GET') return sitemap(req);
-    return entrada(req, url, req.cf && req.cf.country) || semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semVelhos(p) || soDele(marcaFicha(marcaGuia(completa(await semCartoes(await umH1(await pagina(req, url, ctx), url), url), url, false), p), p), req, url);
+    return entrada(req, url, req.cf && req.cf.country) || semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semFechadas(p) || semVelhos(p) || soDele(marcaFicha(marcaGuia(completa(await semCartoes(await umH1(await pagina(req, url, ctx), url), url), url, false), p), p), req, url);
   }
 
   if (p === '/porta/sair') return vai('/', 302, { 'set-cookie': 'was_porta=; Path=/; Max-Age=0; HttpOnly; Secure; SameSite=Lax' });
@@ -302,7 +308,7 @@ export async function porteiro(req, url, agora = Date.now(), ctx) {
   }
   const c = (req.headers.get('cookie') || '').match(/(?:^|;\s*)was_porta=([^;]+)/);
   if (c && await confere(c[1])) {
-    const d = semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semVelhos(p); if (d) return d;
+    const d = semApoio(p) || semFora(p) || semGerais(p) || semRetidas(p) || semVazia(p) || semFechadas(p) || semVelhos(p); if (d) return d;
     const en = url.searchParams.get('ensaio-lingua'), e = entrada(req, url, en ? en.toUpperCase() : req.cf && req.cf.country, ENTRADA || !!en); if (e) return e; // o link secreto já abre como o site vai abrir; /?ensaio-lingua=FR finge outro país
     const r = completa(await semCartoes(await umH1(url.searchParams.has('ensaio-cache') ? await pagina(req, url, ctx) : await fetch(req), url), url), url, true), s = new Response(r.body, r);
     s.headers.set('x-robots-tag', 'noindex, nofollow');
