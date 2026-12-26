@@ -1,0 +1,253 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "NAO GRAVAR COMO ESTA: base antiga (Ometepe e Bjeshket). Rodar gravar.py em modo TESTE com esta fila, python3 base.py e monta.py de novo com esse backup, reler a seguranca nova e so entao confere_trava.py BACKUP 2b.",
+ "itens": [
+  {
+   "id": "6b1eb5854346e4c7a4cd58e1",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ometepe",
+   "lingua": "pt",
+   "base": [
+    "trafego-corpos-otimiza-2026-12-22-0140",
+    "trafego-corpos-otimiza-2026-12-22-0144",
+    "trafego-corpos-otimiza-2026-12-22"
+   ],
+   "corpo_antes_sha256": "20e843bf4b5878b16e6042c699cd61f214fc8f3f37465047d5fee422d5a79f62",
+   "secao_antes_sha256": "1337ca981fbc534fd39580bdd0ac8e0ce0f8c2caf64655766a5e608dbc4d9ed8",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<h2 class=\"dw-h2\">Segurança</h2><ul class=\"ds-list\"><li class=\"ds-li\">O Concepción é um vulcão ativo e teve uma explosão de cinzas em maio de 2024. Suba só com guia local e respeite fechamentos e alertas do INETER, o instituto de estudos territoriais da Nicarágua.</li><li class=\"ds-li\">Comece a subida muito cedo, com pelo menos 3 litros de água, roupa para vento e sapato firme. No alto do Concepción a pedra é solta e o vento é forte.</li><li class=\"ds-li\">Na estação das chuvas, as trilhas do Maderas ficam muito escorregadias, e chuvas fortes podem provocar enxurradas de lama nas encostas.</li><li class=\"ds-li\">Antes de viajar, leia o aviso de viagem do seu país para a Nicarágua. Os Estados Unidos recomendam reconsiderar a viagem, e o Canadá pede um alto grau de cautela.</li><li class=\"ds-li\">Faça seguro de viagem com assistência médica: os recursos de saúde na ilha são limitados.</li>",
+     "depois": "<h2 class=\"dw-h2\">Segurança</h2><ul class=\"ds-list\"><li class=\"ds-li\">O Concepción é um vulcão ativo e teve uma explosão de cinzas em maio de 2024. Suba só com guia local e respeite fechamentos e alertas do INETER, o instituto de estudos territoriais da Nicarágua.</li><li class=\"ds-li\">Comece a subida muito cedo, com pelo menos 3 litros de água, roupa para vento e sapato firme. No alto do Concepción a pedra é solta e o vento é forte.</li><li class=\"ds-li\">Na estação das chuvas, as trilhas do Maderas ficam muito escorregadias, e chuvas fortes podem provocar enxurradas de lama nas encostas.</li><li class=\"ds-li\">Antes de viajar, leia o aviso de viagem do seu país para a Nicarágua. Os Estados Unidos recomendam reconsiderar a viagem, e o Canadá pede um alto grau de cautela.</li><li class=\"ds-li\">Faça seguro de viagem com assistência médica: os recursos de saúde na ilha são limitados.</li><li class=\"ds-li\">Crime. O aviso dos Estados Unidos para a Nicarágua (nível 3 de 4, 14 de maio de 2026) diz que roubo, agressão sexual e assassinato podem acontecer em qualquer lugar do país. Com estrangeiros, o mais comum é o furto. Não achamos aviso oficial só sobre a ilha. No caminho até o barco, evite ônibus e estrada à noite e use táxi chamado por rádio ou autorizado, de placa vermelha, como pede o Reino Unido. Se for assaltado, não reaja. Polícia: 118.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 13 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 13 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Riscos de segurança conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/nicaragua.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA, aviso de viagem para a Nicarágua</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/nicaragua.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado dos EUA, aviso de viagem para a Nicarágua</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nicaragua/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: segurança na Nicarágua (05/11/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1eb5854346e4c7a4cd58e1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ometepe",
+   "lingua": "en",
+   "base": [
+    "trafego-corpos-otimiza-2026-12-22-0140",
+    "trafego-corpos-otimiza-2026-12-22-0144",
+    "trafego-corpos-otimiza-2026-12-22"
+   ],
+   "corpo_antes_sha256": "964ec66d63c8efa2fc9f982f57afaccdb7f3664fd3a9b9c666a7a2a0999aefe3",
+   "secao_antes_sha256": "25dfb6024cd54eeb22dfbf3cfdfbd2a9a75c5e2b4938234d85948c5aa1906c8c",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<h2 class=\"dw-h2\">Safety</h2><ul class=\"ds-list\"><li class=\"ds-li\">Concepción is an active volcano and had an ash explosion in May 2024. Climb only with a local guide and respect closures and alerts from INETER, Nicaragua’s institute of territorial studies.</li><li class=\"ds-li\">Start very early, with at least 3 litres of water, a windproof layer and sturdy shoes. Near the top of Concepción the rock is loose and the wind is strong.</li><li class=\"ds-li\">In the rainy season the Maderas trails become very slippery, and heavy rain can send mudflows down the slopes.</li><li class=\"ds-li\">Before you travel, read your country’s travel advice for Nicaragua. The United States advises travellers to reconsider travel, and Canada asks for a high degree of caution.</li><li class=\"ds-li\">Take travel insurance with medical cover: health care on the island is limited.</li>",
+     "depois": "<h2 class=\"dw-h2\">Safety</h2><ul class=\"ds-list\"><li class=\"ds-li\">Concepción is an active volcano and had an ash explosion in May 2024. Climb only with a local guide and respect closures and alerts from INETER, Nicaragua’s institute of territorial studies.</li><li class=\"ds-li\">Start very early, with at least 3 litres of water, a windproof layer and sturdy shoes. Near the top of Concepción the rock is loose and the wind is strong.</li><li class=\"ds-li\">In the rainy season the Maderas trails become very slippery, and heavy rain can send mudflows down the slopes.</li><li class=\"ds-li\">Before you travel, read your country’s travel advice for Nicaragua. The United States advises travellers to reconsider travel, and Canada asks for a high degree of caution.</li><li class=\"ds-li\">Take travel insurance with medical cover: health care on the island is limited.</li><li class=\"ds-li\">Crime. The US advisory for Nicaragua (level 3 of 4, 14 May 2026) says that robbery, sexual assault and murder can happen anywhere in the country. For foreigners, petty theft is the most common. We found no official warning about the island alone. On the way to the boat, avoid buses and roads at night and use a radio-dispatched or authorised taxi, with red plates, as the UK advises. If you are robbed, do not resist. Police: 118.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 13 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 13 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Security risks checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/nicaragua.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">US Department of State, Nicaragua travel advisory</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/nicaragua.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">US Department of State, Nicaragua travel advisory</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nicaragua/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK government: safety in Nicaragua (05/11/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1eb5854346e4c7a4cd58e1",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ometepe",
+   "lingua": "es",
+   "base": [
+    "trafego-corpos-otimiza-2026-12-22-0140",
+    "trafego-corpos-otimiza-2026-12-22-0144",
+    "trafego-corpos-otimiza-2026-12-22"
+   ],
+   "corpo_antes_sha256": "60ca36a84500928071777e78263377924fa1f34d27d2812dc359f278cd7ee655",
+   "secao_antes_sha256": "600aedf0abf221fe2c812cae47f36e08ad0f3cf584024d9308f1da5742a270fb",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<h2 class=\"dw-h2\">Seguridad</h2><ul class=\"ds-list\"><li class=\"ds-li\">El Concepción es un volcán activo y tuvo una explosión de ceniza en mayo de 2024. Suba solo con guía local y respete los cierres y alertas del INETER, el Instituto Nicaragüense de Estudios Territoriales.</li><li class=\"ds-li\">Empiece muy temprano, con al menos 3 litros de agua, ropa contra el viento y calzado firme. Cerca de la cima del Concepción la piedra está suelta y el viento es fuerte.</li><li class=\"ds-li\">En la época de lluvias los senderos del Maderas resbalan mucho, y los aguaceros fuertes pueden provocar flujos de lodo en las laderas.</li><li class=\"ds-li\">Antes de viajar, lea las recomendaciones de viaje de su país para Nicaragua. Estados Unidos aconseja reconsiderar el viaje, y Canadá pide un alto grado de precaución.</li><li class=\"ds-li\">Contrate un seguro de viaje con asistencia médica: los servicios de salud en la isla son limitados.</li>",
+     "depois": "<h2 class=\"dw-h2\">Seguridad</h2><ul class=\"ds-list\"><li class=\"ds-li\">El Concepción es un volcán activo y tuvo una explosión de ceniza en mayo de 2024. Suba solo con guía local y respete los cierres y alertas del INETER, el Instituto Nicaragüense de Estudios Territoriales.</li><li class=\"ds-li\">Empiece muy temprano, con al menos 3 litros de agua, ropa contra el viento y calzado firme. Cerca de la cima del Concepción la piedra está suelta y el viento es fuerte.</li><li class=\"ds-li\">En la época de lluvias los senderos del Maderas resbalan mucho, y los aguaceros fuertes pueden provocar flujos de lodo en las laderas.</li><li class=\"ds-li\">Antes de viajar, lea las recomendaciones de viaje de su país para Nicaragua. Estados Unidos aconseja reconsiderar el viaje, y Canadá pide un alto grado de precaución.</li><li class=\"ds-li\">Contrate un seguro de viaje con asistencia médica: los servicios de salud en la isla son limitados.</li><li class=\"ds-li\">Delincuencia. El aviso de Estados Unidos para Nicaragua (nivel 3 de 4, 14 de mayo de 2026) dice que puede haber robos, agresiones sexuales y asesinatos en cualquier lugar del país. Con los extranjeros, lo más común es el hurto. No encontramos ningún aviso oficial solo sobre la isla. En el camino hasta el barco, evite los autobuses y la carretera de noche y use un taxi pedido por radio o autorizado, de placa roja, como aconseja el Reino Unido. Si le asaltan, no se resista. Policía: 118.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 13 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 13 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Riesgos de seguridad verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/nicaragua.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU., aviso de viaje para Nicaragua</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/nicaragua.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Estado de EE. UU., aviso de viaje para Nicaragua</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nicaragua/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: seguridad en Nicaragua (05/11/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b1eb5854346e4c7a4cd58e1",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ometepe",
+   "lingua": "fr",
+   "base": [
+    "trafego-corpos-otimiza-2026-12-22-0140",
+    "trafego-corpos-otimiza-2026-12-22-0144",
+    "trafego-corpos-otimiza-2026-12-22"
+   ],
+   "corpo_antes_sha256": "77c8b30318987705e9efdd0b3d2df0a7b30b5478f3ff5acc637b6e85889fea8e",
+   "secao_antes_sha256": "5777ba49e4b4cf2e8aee2f42adb52c401383e8578535ea0f745414a799f9cb67",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<h2 class=\"dw-h2\">Sécurité</h2><ul class=\"ds-list\"><li class=\"ds-li\">Le Concepción est un volcan actif et a connu une explosion de cendres en mai 2024. Montez uniquement avec un guide local et respectez les fermetures et les alertes de l’INETER, l’institut nicaraguayen d’études territoriales.</li><li class=\"ds-li\">Partez très tôt, avec au moins 3 litres d’eau, un coupe-vent et de bonnes chaussures. Près du sommet du Concepción, la roche est instable et le vent violent.</li><li class=\"ds-li\">À la saison des pluies, les sentiers du Maderas deviennent très glissants, et de fortes pluies peuvent déclencher des coulées de boue sur les pentes.</li><li class=\"ds-li\">Avant de partir, lisez les conseils aux voyageurs de votre pays pour le Nicaragua. Les États-Unis recommandent de reconsidérer le voyage, et le Canada demande un degré élevé de prudence.</li><li class=\"ds-li\">Souscrivez une assurance voyage avec assistance médicale : les soins sur l’île sont limités.</li>",
+     "depois": "<h2 class=\"dw-h2\">Sécurité</h2><ul class=\"ds-list\"><li class=\"ds-li\">Le Concepción est un volcan actif et a connu une explosion de cendres en mai 2024. Montez uniquement avec un guide local et respectez les fermetures et les alertes de l’INETER, l’institut nicaraguayen d’études territoriales.</li><li class=\"ds-li\">Partez très tôt, avec au moins 3 litres d’eau, un coupe-vent et de bonnes chaussures. Près du sommet du Concepción, la roche est instable et le vent violent.</li><li class=\"ds-li\">À la saison des pluies, les sentiers du Maderas deviennent très glissants, et de fortes pluies peuvent déclencher des coulées de boue sur les pentes.</li><li class=\"ds-li\">Avant de partir, lisez les conseils aux voyageurs de votre pays pour le Nicaragua. Les États-Unis recommandent de reconsidérer le voyage, et le Canada demande un degré élevé de prudence.</li><li class=\"ds-li\">Souscrivez une assurance voyage avec assistance médicale : les soins sur l’île sont limités.</li><li class=\"ds-li\">Criminalité. L’avis des États-Unis pour le Nicaragua (niveau 3 sur 4, 14 mai 2026) dit que vols avec violence, agressions sexuelles et meurtres peuvent se produire partout dans le pays. Pour les étrangers, le plus courant est le vol à la tire. Nous n’avons trouvé aucun avis officiel propre à l’île. Sur le trajet jusqu’au bateau, évitez les bus et la route la nuit et prenez un taxi appelé par radio ou autorisé, à plaque rouge, comme le conseille le Royaume-Uni. En cas d’agression, ne résistez pas. Police : 118.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 13 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 13 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Risques de sécurité vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/nicaragua.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis, avis aux voyageurs pour le Nicaragua</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://travel.state.gov/en/international-travel/travel-advisories/nicaragua.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département d’État des États-Unis, avis aux voyageurs pour le Nicaragua</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nicaragua/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Royaume-Uni : sécurité au Nicaragua (05/11/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b291299d9cc940197d0a434",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "bjeshket-e-nemuna-national-park",
+   "lingua": "pt",
+   "base": [
+    "trafego-corpos-otimiza-2026-12-22-0140",
+    "trafego-corpos-otimiza-2026-12-22",
+    "antes:og-destinos-europa-0122",
+    "depois:e63-bjeshket-e-nemuna (SEM BACKUP: talvez nao gravada)"
+   ],
+   "corpo_antes_sha256": "dcc8150818725b243e349c01e7d2862729ca4d9c97cf7dc1c697b666dbec771e",
+   "secao_antes_sha256": "1ebe3d1562253ca14b16a55123c9cd42c9a129bf7d0e14c101ee24696a467bbb",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<h2 class=\"dw-h2\">Segurança</h2><ul class=\"ds-list\"><li class=\"ds-li\">Os Estados Unidos pedem cuidado redobrado no Kosovo (nível 2, aviso de 25 de agosto de 2026), por risco de agitação e terrorismo, e pedem para reconsiderar viagens ao norte (Mitrovica Norte, Leposavić, Zubin Potok e Zvečan), longe do parque.</li><li class=\"ds-li\">Nas montanhas, o tempo muda rápido e as trilhas altas são pouco sinalizadas: leve mapa ou GPS, ou contrate guia. Ainda há áreas de fronteira com regras próprias; não cruze para a Albânia ou Montenegro fora dos pontos autorizados sem as permissões da Peaks of the Balkans.</li><li class=\"ds-li\">Há ursos e lobos na região: faça barulho na trilha e guarde a comida. Em emergência, ligue 112.</li>",
+     "depois": "<h2 class=\"dw-h2\">Segurança</h2><ul class=\"ds-list\"><li class=\"ds-li\">Os Estados Unidos pedem cuidado redobrado no Kosovo (nível 2, aviso de 25 de agosto de 2026), por risco de agitação e terrorismo, e pedem para reconsiderar viagens ao norte (Mitrovica Norte, Leposavić, Zubin Potok e Zvečan), longe do parque.</li><li class=\"ds-li\">Nas montanhas, o tempo muda rápido e as trilhas altas são pouco sinalizadas: leve mapa ou GPS, ou contrate guia. Ainda há áreas de fronteira com regras próprias; não cruze para a Albânia ou Montenegro fora dos pontos autorizados sem as permissões da Peaks of the Balkans.</li><li class=\"ds-li\">Há ursos e lobos na região: faça barulho na trilha e guarde a comida. Em emergência, ligue 112.</li><li class=\"ds-li\">Na garganta de Rugova, uma queda pode matar. Em 8 de março de 2026, um caminhante escorregou na trilha Mushkave, se feriu e ficou preso num ponto com risco de cair no abismo até o resgate chegar, segundo o serviço de resgate de montanha do Kosovo, citado pelo site Telegrafi. Há quatro vias ferratas em Peja, rotas de escalada com cabo de aço, de dificuldades diferentes. Vá com guia, use capacete e cadeirinha e fique sempre preso ao cabo. Com chuva, raio ou gelo, não suba.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informações práticas conferidas em 21 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informações práticas conferidas em 21 de dezembro de 2026. Horários, regras, preços e reservas mudam; confirme nos canais oficiais antes de ir. Se encontrar algo desatualizado, escreva para a WAS. Perigos naturais e de saúde conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://doaj.org/article/69cd8d28222744188fbf7e849d52a1c6\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Micro, Macro & Mezzo Geoinformation (dez. 2014): hidrografia e geologia do parque (de 500 a 2.656 m; garganta de Rugova, garganta do Lumbardh de Deçan, fonte de Radavc)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://doaj.org/article/69cd8d28222744188fbf7e849d52a1c6\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Micro, Macro & Mezzo Geoinformation (dez. 2014): hidrografia e geologia do parque (de 500 a 2.656 m; garganta de Rugova, garganta do Lumbardh de Deçan, fonte de Radavc)</a></p><p class=\"dw-small\"><a href=\"https://telegrafi.com/en/A-citizen-is-rescued-in-the-gorge-of-Rugova-after-slipping-on-dangerous-terrain./\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Telegrafi: resgate na garganta de Rugova (08/03/2026)</a></p><p class=\"dw-small\"><a href=\"https://periskopi.com/en/2024/2/accident-ferra-pec-search-saving-operation\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Periskopi: as quatro vias ferratas de Peja (fevereiro de 2024)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b291299d9cc940197d0a434",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "bjeshket-e-nemuna-national-park",
+   "lingua": "en",
+   "base": [
+    "trafego-corpos-otimiza-2026-12-22-0140",
+    "trafego-corpos-otimiza-2026-12-22-0144",
+    "trafego-corpos-otimiza-2026-12-22",
+    "antes:og-destinos-europa-0122",
+    "depois:e63-bjeshket-e-nemuna (SEM BACKUP: talvez nao gravada)"
+   ],
+   "corpo_antes_sha256": "506010b328c8c38b38a061a3bb67e2de9f03eda3f9752bffd02bc4fd9cb0704d",
+   "secao_antes_sha256": "b6fc6d696b8c9976bc66a6a3b7d1ffa9172068f96857d843965084facfd8c09e",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<h2 class=\"dw-h2\">Safety</h2><ul class=\"ds-list\"><li class=\"ds-li\">The United States advises increased caution in Kosovo (level 2, advisory of 25 August 2026) over unrest and terrorism, and advises reconsidering travel to the north (North Mitrovica, Leposavić, Zubin Potok and Zvečan), far from the park.</li><li class=\"ds-li\">In the mountains the weather changes fast and the high trails are poorly marked: carry a map or GPS, or hire a guide. Border areas have their own rules; do not cross into Albania or Montenegro outside authorised points without the Peaks of the Balkans permits.</li><li class=\"ds-li\">Bears and wolves live in the area: make noise on the trail and store food. In an emergency, call 112.</li>",
+     "depois": "<h2 class=\"dw-h2\">Safety</h2><ul class=\"ds-list\"><li class=\"ds-li\">The United States advises increased caution in Kosovo (level 2, advisory of 25 August 2026) over unrest and terrorism, and advises reconsidering travel to the north (North Mitrovica, Leposavić, Zubin Potok and Zvečan), far from the park.</li><li class=\"ds-li\">In the mountains the weather changes fast and the high trails are poorly marked: carry a map or GPS, or hire a guide. Border areas have their own rules; do not cross into Albania or Montenegro outside authorised points without the Peaks of the Balkans permits.</li><li class=\"ds-li\">Bears and wolves live in the area: make noise on the trail and store food. In an emergency, call 112.</li><li class=\"ds-li\">In Rugova gorge, a fall can kill. On 8 March 2026 a hiker slipped on the Mushkave trail, was injured and was stuck at a spot where he risked falling into the gorge until rescuers arrived, according to Kosovo’s mountain rescue service, quoted by the website Telegrafi. Peja has four via ferratas, climbing routes with a steel cable, of varying difficulty. Go with a guide, wear a helmet and harness, and stay clipped to the cable. In rain, lightning or ice, do not go up.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Practical information checked on 21 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS.</p>",
+     "depois": "<p class=\"dw-p\">Practical information checked on 21 December 2026. Schedules, rules, prices and bookings change; check official channels before you go. If you find something out of date, write to WAS. Natural and health hazards checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://doaj.org/article/69cd8d28222744188fbf7e849d52a1c6\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Micro, Macro & Mezzo Geoinformation (Dec 2014): the park’s hydrography and geology (500 to 2,656 m; Rugova Gorge, Deçan Lumbardh gorge, Radavc spring)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://doaj.org/article/69cd8d28222744188fbf7e849d52a1c6\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Micro, Macro & Mezzo Geoinformation (Dec 2014): the park’s hydrography and geology (500 to 2,656 m; Rugova Gorge, Deçan Lumbardh gorge, Radavc spring)</a></p><p class=\"dw-small\"><a href=\"https://telegrafi.com/en/A-citizen-is-rescued-in-the-gorge-of-Rugova-after-slipping-on-dangerous-terrain./\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Telegrafi: rescue in Rugova gorge (08/03/2026)</a></p><p class=\"dw-small\"><a href=\"https://periskopi.com/en/2024/2/accident-ferra-pec-search-saving-operation\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Periskopi: the four via ferratas of Peja (February 2024)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b291299d9cc940197d0a434",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "bjeshket-e-nemuna-national-park",
+   "lingua": "es",
+   "base": [
+    "trafego-corpos-otimiza-2026-12-22-0140",
+    "trafego-corpos-otimiza-2026-12-22-0144",
+    "trafego-corpos-otimiza-2026-12-22",
+    "antes:og-destinos-europa-0122",
+    "depois:e63-bjeshket-e-nemuna (SEM BACKUP: talvez nao gravada)"
+   ],
+   "corpo_antes_sha256": "8a779d9c568418efa4f78dc99a9b1edc591d77b9c8b2db6b650f732a54f13ec5",
+   "secao_antes_sha256": "8731641781b2ea01367f63d326c67c9580c0766362acc4feecbc4c874d236012",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<h2 class=\"dw-h2\">Seguridad</h2><ul class=\"ds-list\"><li class=\"ds-li\">Estados Unidos pide mayor precaución en Kosovo (nivel 2, aviso del 25 de agosto de 2026) por riesgo de disturbios y terrorismo, y pide reconsiderar los viajes al norte (Mitrovica Norte, Leposavić, Zubin Potok y Zvečan), lejos del parque.</li><li class=\"ds-li\">En la montaña el tiempo cambia rápido y los senderos altos están poco señalizados: lleva mapa o GPS, o contrata guía. Las zonas fronterizas tienen sus propias reglas; no cruces a Albania o Montenegro fuera de los puntos autorizados sin los permisos de la Peaks of the Balkans.</li><li class=\"ds-li\">Hay osos y lobos en la zona: haz ruido en el sendero y guarda la comida. En caso de emergencia, llama al 112.</li>",
+     "depois": "<h2 class=\"dw-h2\">Seguridad</h2><ul class=\"ds-list\"><li class=\"ds-li\">Estados Unidos pide mayor precaución en Kosovo (nivel 2, aviso del 25 de agosto de 2026) por riesgo de disturbios y terrorismo, y pide reconsiderar los viajes al norte (Mitrovica Norte, Leposavić, Zubin Potok y Zvečan), lejos del parque.</li><li class=\"ds-li\">En la montaña el tiempo cambia rápido y los senderos altos están poco señalizados: lleva mapa o GPS, o contrata guía. Las zonas fronterizas tienen sus propias reglas; no cruces a Albania o Montenegro fuera de los puntos autorizados sin los permisos de la Peaks of the Balkans.</li><li class=\"ds-li\">Hay osos y lobos en la zona: haz ruido en el sendero y guarda la comida. En caso de emergencia, llama al 112.</li><li class=\"ds-li\">En la garganta de Rugova, una caída puede matar. El 8 de marzo de 2026, un senderista resbaló en el sendero Mushkave, se hirió y quedó atrapado en un punto con riesgo de caer al abismo hasta que llegó el rescate, según el servicio de rescate de montaña de Kosovo, citado por el sitio Telegrafi. En Peja hay cuatro vías ferratas, rutas de escalada con cable de acero, de distinta dificultad. Ve con guía, usa casco y arnés y mantente siempre enganchado al cable. Con lluvia, rayos o hielo, no subas.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Información práctica verificada el 21 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Información práctica verificada el 21 de diciembre de 2026. Horarios, reglas, precios y reservas cambian; confírmelos en los canales oficiales antes de ir. Si encuentra algo desactualizado, escriba a la WAS. Peligros naturales y de salud verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://doaj.org/article/69cd8d28222744188fbf7e849d52a1c6\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Micro, Macro & Mezzo Geoinformation (dic. 2014): hidrografía y geología del parque (de 500 a 2.656 m; garganta de Rugova, garganta del Lumbardh de Deçan, fuente de Radavc)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://doaj.org/article/69cd8d28222744188fbf7e849d52a1c6\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Micro, Macro & Mezzo Geoinformation (dic. 2014): hidrografía y geología del parque (de 500 a 2.656 m; garganta de Rugova, garganta del Lumbardh de Deçan, fuente de Radavc)</a></p><p class=\"dw-small\"><a href=\"https://telegrafi.com/en/A-citizen-is-rescued-in-the-gorge-of-Rugova-after-slipping-on-dangerous-terrain./\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Telegrafi: rescate en la garganta de Rugova (08/03/2026)</a></p><p class=\"dw-small\"><a href=\"https://periskopi.com/en/2024/2/accident-ferra-pec-search-saving-operation\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Periskopi: las cuatro vías ferratas de Peja (febrero de 2024)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b291299d9cc940197d0a434",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "bjeshket-e-nemuna-national-park",
+   "lingua": "fr",
+   "base": [
+    "trafego-corpos-otimiza-2026-12-22-0140",
+    "trafego-corpos-otimiza-2026-12-22-0144",
+    "trafego-corpos-otimiza-2026-12-22",
+    "antes:og-destinos-europa-0122",
+    "depois:e63-bjeshket-e-nemuna (SEM BACKUP: talvez nao gravada)"
+   ],
+   "corpo_antes_sha256": "c4473714b3f93fbfd20e68e157e050a07a324a0a42ac05d5e6d330371ce1d0aa",
+   "secao_antes_sha256": "7980505ead183a39ac72bb531e5550f2063c6997fffc15fe5855a5e841493390",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<h2 class=\"dw-h2\">Sécurité</h2><ul class=\"ds-list\"><li class=\"ds-li\">Les États-Unis recommandent une vigilance accrue au Kosovo (niveau 2, avis du 25 août 2026) en raison de troubles et du terrorisme, et de reconsidérer les voyages dans le nord (Mitrovica-Nord, Leposavić, Zubin Potok et Zvečan), loin du parc.</li><li class=\"ds-li\">En montagne, le temps change vite et les sentiers d’altitude sont peu balisés : emportez carte ou GPS, ou engagez un guide. Les zones frontalières ont leurs propres règles ; ne passez pas en Albanie ou au Monténégro hors des points autorisés sans les permis du Peaks of the Balkans.</li><li class=\"ds-li\">Ours et loups vivent dans la région : faites du bruit sur le sentier et rangez la nourriture. En cas d’urgence, composez le 112.</li>",
+     "depois": "<h2 class=\"dw-h2\">Sécurité</h2><ul class=\"ds-list\"><li class=\"ds-li\">Les États-Unis recommandent une vigilance accrue au Kosovo (niveau 2, avis du 25 août 2026) en raison de troubles et du terrorisme, et de reconsidérer les voyages dans le nord (Mitrovica-Nord, Leposavić, Zubin Potok et Zvečan), loin du parc.</li><li class=\"ds-li\">En montagne, le temps change vite et les sentiers d’altitude sont peu balisés : emportez carte ou GPS, ou engagez un guide. Les zones frontalières ont leurs propres règles ; ne passez pas en Albanie ou au Monténégro hors des points autorisés sans les permis du Peaks of the Balkans.</li><li class=\"ds-li\">Ours et loups vivent dans la région : faites du bruit sur le sentier et rangez la nourriture. En cas d’urgence, composez le 112.</li><li class=\"ds-li\">Dans les gorges de Rugova, une chute peut tuer. Le 8 mars 2026, un randonneur a glissé sur le sentier Mushkave, s’est blessé et est resté bloqué à un endroit où il risquait de tomber dans le vide jusqu’à l’arrivée des secours, selon le service de secours en montagne du Kosovo, cité par le site Telegrafi. Peja compte quatre via ferrata, des voies d’escalade avec câble d’acier, de difficulté variable. Allez-y avec un guide, portez un casque et un baudrier et restez toujours attaché au câble. En cas de pluie, d’orage ou de glace, ne montez pas.</li>"
+    },
+    {
+     "antes": "<p class=\"dw-p\">Informations pratiques vérifiées le 21 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS.</p>",
+     "depois": "<p class=\"dw-p\">Informations pratiques vérifiées le 21 décembre 2026. Horaires, règles, prix et réservations changent ; vérifiez auprès des canaux officiels avant de partir. Si vous trouvez une information périmée, écrivez à la WAS. Dangers naturels et sanitaires vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://doaj.org/article/69cd8d28222744188fbf7e849d52a1c6\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Micro, Macro & Mezzo Geoinformation (déc. 2014) : hydrographie et géologie du parc (de 500 à 2 656 m ; gorges de Rugova, gorges du Lumbardh de Deçan, source de Radavc)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://doaj.org/article/69cd8d28222744188fbf7e849d52a1c6\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Micro, Macro & Mezzo Geoinformation (déc. 2014) : hydrographie et géologie du parc (de 500 à 2 656 m ; gorges de Rugova, gorges du Lumbardh de Deçan, source de Radavc)</a></p><p class=\"dw-small\"><a href=\"https://telegrafi.com/en/A-citizen-is-rescued-in-the-gorge-of-Rugova-after-slipping-on-dangerous-terrain./\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Telegrafi : sauvetage dans les gorges de Rugova (08/03/2026)</a></p><p class=\"dw-small\"><a href=\"https://periskopi.com/en/2024/2/accident-ferra-pec-search-saving-operation\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Periskopi : les quatre via ferrata de Peja (février 2024)</a></p>"
+    }
+   ]
+  }
+ ]
+}
