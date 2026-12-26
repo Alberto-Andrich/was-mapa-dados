@@ -510,3 +510,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - PERGUNTA ABERTA: língua na entrada. Recomendado: abrir em português no dia 31, faixa "Ver em inglês" logo depois e decidir a troca automática em janeiro.
 - 21h12: vistos na tela, tema escuro: Manaslu (pt, computador; os 3 trechos de Tsum certos), Himalaia do Radar (fr, celular) e o topo da página inicial (es, celular). Conferência do resto com um assistente.
 - A CONSERTAR: Manaslu dá o passo Larkya La com 5.106 m no texto e cerca de 5.160 m na caixa de altitude.
+- 22h02: visto no domínio oficial pelo link secreto (tema claro, computador): página inicial abre; /autores/alexandre-socci sem "Caiaque vs Lava"; /historias/caiaque-vs-lava leva à página da série (10 cartões, sem Facebook). No espelho a história continua, porque o Webflow não despublica item citado pela página do autor.
+- 22h02: /videos/7k, /waslives/observando-baleias-parte-1 e /galerias-de-videos/mundo-por-terra-videos NÃO existem no portal: o porteiro novo do pacote de SEO está liberado para 26/12.
+- Em preparo: ferramentas/consertos-2026-12-26/ (Larkya La, foto de Petra, link de Perito Moreno, "ver todas as galerias", créditos em espanhol).
+- Notado: "Upside Down" cita a foto "Caiaque vs Lava", que está retida. Se a história não voltar até a abertura, a frase fica sem par (não é erro).
