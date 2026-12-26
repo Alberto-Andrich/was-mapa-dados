@@ -1,8 +1,8 @@
 {
- "gerado": "2026-12-26T11:10+00:00",
+ "gerado": "2026-12-26T16:57+00:00",
  "status": {
-  "sd-sci": "ok 42 de 60",
-  "sd-env": "ok 34 de 60",
+  "sd-sci": "ok 40 de 60",
+  "sd-env": "ok 31 de 60",
   "conv": "ok 4 de 25",
   "mongabay": "ok 26 de 32",
   "mongabay-br": "ok 6 de 20",
@@ -15,11 +15,23 @@
   "nasa-iotd": "ok 6 de 60",
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 1 de 15",
-  "explorersweb": "ok 20 de 63",
-  "gripped": "ok 9 de 10",
+  "explorersweb": "ok 18 de 63",
+  "gripped": "ok 10 de 10",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
+  {
+   "id": "0e5293cb17",
+   "feed": "gripped",
+   "fonte": "Gripped",
+   "cat": "aventura",
+   "lic": "com",
+   "titulo": "New 740-metre Ice Climb Adventure in Greece",
+   "link": "https://gripped.com/news/new-740-metre-ice-climb-adventure-in-greece/",
+   "data": "2026-12-26T14:52:10+00:00",
+   "desc": "The multi-pitch WI5 M3+ is the first of its kind in the area. The climbers waited years for conditions to line up just right The post New 740-metre Ice Climb Adventure in Greece appeared first on Gripped Magazine .",
+   "img": ""
+  },
   {
    "id": "861bf1f32e",
    "feed": "explorersweb",
@@ -1902,66 +1914,6 @@
    "link": "https://www.deeperblue.com/sei-whale-moves-from-endangered-to-vulnerable/",
    "data": "2026-12-15T18:00:00+00:00",
    "desc": "The sei whale is showing signs of recovery after decades of international protection, according to the latest IUCN Red List update.",
-   "img": ""
-  },
-  {
-   "id": "ddf7d46007",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Alpinist Survives 50-Meter Fall, Night Alone in the Pyrenees",
-   "link": "https://explorersweb.com/alpinist-survives-50-meter-fall-night-alone-in-the-pyrenees/",
-   "data": "2026-12-15T14:10:21+00:00",
-   "desc": "After severely injuring his ankle in a fall, a Basque climber was stranded on a frozen slope for almost 24 hours. Rescuers were surprised to find him alive.",
-   "img": ""
-  },
-  {
-   "id": "78760fa9c9",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "A scorpion the size of a coffee table roamed Earth before trees existed",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
-   "data": "2026-12-15T12:52:46+00:00",
-   "desc": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil evidence suggests it may have moved between water and land. Its remarkable size challenges long-standing assumptions about what allowed prehistoric creatures to b",
-   "img": ""
-  },
-  {
-   "id": "d5e370baf8",
-   "feed": "sd-sci",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "Earth’s oldest crystals are rewriting our planet’s origin story",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
-   "data": "2026-12-15T12:37:07+00:00",
-   "desc": "Ancient crystals from Western Australia have revealed compelling evidence that Earth may have been forming continents and recycling its crust more than 4 billion years ago. The discovery challenges longstanding theories about the young planet and suggests that habitable environments emerged remarkably early in Earth's history.",
-   "img": ""
-  },
-  {
-   "id": "ceb8840a21",
-   "feed": "sd-env",
-   "fonte": "ScienceDaily",
-   "cat": "terra",
-   "lic": "com",
-   "titulo": "This bizarre snail has been rocking the same hairdo for 99 million years",
-   "link": "https://www.sciencedaily.com/releases/2026/12/261210215153.htm",
-   "data": "2026-12-15T12:27:29+00:00",
-   "desc": "A bizarre, hairy snail discovered in 99-million-year-old amber has been named after Keith Flint, the late lead singer of The Prodigy. Its unusual shell is covered in distinctive fringes that reminded scientists of the musician’s iconic hairstyle. Advanced 3D scans also revealed a mysterious cone-shaped “trapdoor” unlike anything found in its known fossil relatives.",
-   "img": ""
-  },
-  {
-   "id": "bccf7fa433",
-   "feed": "explorersweb",
-   "fonte": "ExplorersWeb",
-   "cat": "aventura",
-   "lic": "com",
-   "titulo": "Mera Peak Victims Identified",
-   "link": "https://explorersweb.com/mera-peak-victims-identified/",
-   "data": "2026-12-15T12:12:29+00:00",
-   "desc": "The two deceased found yesterday near 6,476m Mera Peak have been identified as seasonal workers seeking carpentry jobs. The men were wearing flip-flops.",
    "img": ""
   },
   {
