@@ -5,7 +5,7 @@ Pedido dele (25/12/2026, 19h49): "Manter um tracking de tudo que eu decido e de 
 ## QUADRO DA RESERVA (copiar em todo prompt)
 | Em reserva: pode voltar | Rever |
 |---|---|
-| 3 histórias: Um Amigo na Fronteira, Caiaque vs Lava, As Aparências Enganam | até 30/12 |
+| 2 histórias: Um Amigo na Fronteira, As Aparências Enganam (Caiaque vs Lava voltou em 26/12) | até 30/12 |
 | /world/itineraries (escondida) | sem data |
 | Ícone do Facebook no rodapé | quando a página nova existir |
 | 29 textos do blog antigo | janeiro (cobrar) |
@@ -652,3 +652,4 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 26/12, 16h10: **CONTATOS ANTIGOS DA WAS:** ele quer aproveitar as inscrições recebidas desde 2016, bem organizadas por origem: associados (inclusive pagantes), newsletter antiga, "Avise-me" do teaser e outras. Muitos registros vieram como e-mail (Locaweb, depois Hostinger, hoje Gmail) e estão no aplicativo Mail do Mac. Pediu para saber como buscá-los. Lista nunca no repositório nem no chat.
 - 26/12, 16h20: plano proposto a ele para os contatos antigos: um campo ORIGEM e a data em cada pessoa; Avise-me e inscritos no site com menos de 2 anos entram direto; antigos e associados recebem antes uma mensagem de confirmação, em janeiro, com o jurídico; buscar no Mail do Mac pelo assunto, exportar a pasta (.mbox) e rodar um programa NO MAC DELE (a fazer). Webflow tem formulários desde 17/8/2023.
 - 26/12, 16h23: **BREVO: PRIMEIRO ENVIO DE TESTE CHEGOU na caixa de entrada do Gmail pessoal**, em menos de 1 minuto, como "WAS Newsletter". O link de saída veio em inglês e há o selo "Sent with Brevo" (plano grátis). Falta: modelo nas 4 línguas (em preparo), contatos do Avise-me, contatos antigos.
+- 26/12, 17h28: E-mail da abertura (teste 2) chegou "bem bonito": **visual aprovado**. Coworking (Coworka, Savassi): ele liga na segunda, 28/12, e contrata pela web; depois, pôr o endereço no modelo.

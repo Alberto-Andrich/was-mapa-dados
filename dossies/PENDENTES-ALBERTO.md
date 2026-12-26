@@ -599,7 +599,7 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 
 ## 26/12, 15h20 — LIMPEZA DO HISTÓRICO DO GITHUB (88): plano e ensaio prontos, ESPERA O "SIM" COM DIA E HORA
 - Recomendado: 27 ou 28/12, no máximo 29/12 às 18h; senão, a partir de 2/1. Ele fecha a outra conta, desliga e religa o Actions e pede a limpeza ao suporte do GitHub (roteiro pronto fora do repo público).
-- Antes: já tirados hoje do arquivo atual o e-mail do PORTEIRO.md e os dados escondidos de 3 fotos. Falta trocar pelo Worker a imagem do jsDelivr @dd177a10 (menu 3.62 e v1/busca/indice.json).
+- Antes: falta trocar pelo Worker a imagem do jsDelivr @dd177a10 (menu 3.62 e v1/busca/indice.json).
 - Pergunta: o endereço no rodapé do site antigo é residência de alguém?
 ## 26/12, 15h20 — PERGUNTAS DO CONTEÚDO ANTIGO (lotes 10 e 11)
 - Usar "até Arctic Bay" também no perfil do Alberto, no do Socci e na reportagem Rota Polar?
@@ -624,7 +624,10 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 ## 26/12, 17h — ADVENTURE CROSSROADS: numeração
 - Pergunta que decide: houve um Crossroads entre 11/11/2017 e 24/3/2018? Se não houve, proposta: AMAN = X, Vitória = XI, Lagoa dos Ingleses = XII, Curitiba = XIII (contando Socorro). Se houve, vale a contagem do blog antigo (AMAN IX, Vitória X). Ver historico-b/NUMERACAO.md.
 - No IX: Antonio Fonseca apresentou "Travessias Extremas" com o Alberto? (só o blog da WAS sustenta)
-- 26/12, 16h53: LIMPEZA DO HISTÓRICO: incluir também o commit 68358b02 (lote-15/antes.json.gz, 2 e-mails e 2 telefones de contato de autores de livros, os mesmos do campo de informações dos livros). Já tirados do arquivo atual.
+- 26/12, 16h53: limpeza do histórico: lista completa do que tirar fica só na conversa e no prompt, nunca aqui.
 ## 26/12, 17h30 — LOTE 15 (O Salto e livros)
 - Os telefones e e-mails de Arthur Simões e de Roy e Michelle continuam públicos nas páginas dos livros? A foto do Arthur deitado nos trilhos fica sem aviso? O livro citado em O Salto vai sair? Há parte 3?
 - Ao Socci: quem desceu a geleira (Pedro Oliva ou Ben Stookesberry, segundo a National Geographic polonesa), 18 ou 20 m, temporada 3 ou 4 de Kaiak, −25 °C no verão.
+
+## 26/12, 17h29 — DEZ PERGUNTAS DE SIM OU NÃO MANDADAS A ELE (no celular)
+1 tirar nomes de filhos crianças; 2 Arthur e Celso só ano de nascimento; 3 tirar noiva do Marco e casa/rotina do Waldemar; 4 tirar telefones das páginas de dois livros; 5 Waldemar "primeiro brasileiro" com frase sobre Michel Vincent; 6 "viagem até Arctic Bay" no perfil dele, do Socci e na reportagem Rota Polar; 7 houve Crossroads entre nov/2017 e mar/2018?; 8 "Exploradores WAS" em Valter, Guilherme, Roy e Michelle está certo?; 9 envio do e-mail da abertura 31/12 às 21h05; 10 limpeza do histórico 27/12 às 9h. Mais: Mapa da aventura no espelho (libera a publicação no oficial).
