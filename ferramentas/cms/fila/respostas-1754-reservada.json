@@ -1,0 +1,430 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "Fila reservada (ferramentas/cms/RESERVADA.md): o que sai não aparece aqui. Gravar ANTES de respostas-1754-aventureiros.json. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b3180471b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "arthur-simoes",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1580,
+      "ate": " dos Campos ",
+      "depois": "<div class='dw-fact-v'>1981, São José"
+     },
+     {
+      "pos": 2699,
+      "ate": " em Jacareí,",
+      "depois": "São José dos Campos, em 1981, e cresceu"
+     },
+     {
+      "pos": 14871,
+      "ate": "</div></div>",
+      "depois": "Nasce em São José dos Campos (SP)."
+     },
+     {
+      "pos": 18226,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1981\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "12dc3bf303caa3ed11846d3c012c72d815320872febab968d95054e9d192a0bf"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180471b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "arthur-simoes",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1600,
+      "ate": " dos Campos,",
+      "depois": "<div class='dw-fact-v'>1981, São José"
+     },
+     {
+      "pos": 2712,
+      "ate": " up in Jacar",
+      "depois": "São José dos Campos in 1981 and grew"
+     },
+     {
+      "pos": 14961,
+      "ate": "</div></div>",
+      "depois": "Born in São José dos Campos, Brazil."
+     },
+     {
+      "pos": 18332,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1981\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "b4f95c0ffea11c04c68fa2ee651918ca8d36a0a403ea9ee2ea14e4334aff30e3"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180471b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "arthur-simoes",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1606,
+      "ate": " dos Campos ",
+      "depois": "<div class='dw-fact-v'>1981, São José"
+     },
+     {
+      "pos": 2731,
+      "ate": " en Jacareí,",
+      "depois": "São José dos Campos en 1981 y creció"
+     },
+     {
+      "pos": 15004,
+      "ate": "</div></div>",
+      "depois": "Nace en São José dos Campos (Brasil)."
+     },
+     {
+      "pos": 18395,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1981\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "30e6205362258f577e6e51f8495bea8f1cb4ce2966e4ef48ef52d6457d374bd5"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180471b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "arthur-simoes",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1570,
+      "ate": " dos Campos ",
+      "depois": "<div class='dw-fact-v'>1981, São José"
+     },
+     {
+      "pos": 2671,
+      "ate": " à Jacareí, ",
+      "depois": "São José dos Campos en 1981 et a grandi"
+     },
+     {
+      "pos": 15331,
+      "ate": "</div></div>",
+      "depois": "Naissance à São José dos Campos (Brésil)."
+     },
+     {
+      "pos": 18715,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1981\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "5121b89f5f63dc08ba96699566223985f122629a0d3353a9a0c9ef4c55187fc1"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "celso-cavallini",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1178,
+      "ate": "</div><div c",
+      "depois": "nascido em São Paulo em 1974"
+     },
+     {
+      "pos": 16622,
+      "ate": "</div></div>",
+      "depois": "Nasce em São Paulo."
+     },
+     {
+      "pos": 19248,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1974\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "a506722134efac574ac36ff7861cee1f3c00ff7c98465435e8c3eac7eb0319f4"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "celso-cavallini",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1167,
+      "ate": "</div><div c",
+      "depois": "born in São Paulo in 1974"
+     },
+     {
+      "pos": 16575,
+      "ate": "</div></div>",
+      "depois": "Born in São Paulo."
+     },
+     {
+      "pos": 19200,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1974\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "7bab1bef852cae11def78d4ce3810ae98290ddb6b47a99fcfe17adbe4aeadba0"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "celso-cavallini",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1202,
+      "ate": "</div><div c",
+      "depois": "nacido en São Paulo en 1974"
+     },
+     {
+      "pos": 16788,
+      "ate": "</div></div>",
+      "depois": "Nace en São Paulo."
+     },
+     {
+      "pos": 19456,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1974\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "564a068596b62f640ae72e361ce09a4647d06d46de27c87b28c1205bff221571"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "celso-cavallini",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 1253,
+      "ate": "</div><div c",
+      "depois": "né à São Paulo en 1974"
+     },
+     {
+      "pos": 17095,
+      "ate": "</div></div>",
+      "depois": "Naissance à São Paulo."
+     },
+     {
+      "pos": 19804,
+      "ate": ", \"birthPlac",
+      "depois": "\"birthDate\": \"1974\""
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "8ae3056e44630dfb2f5d57c588c8a3d2cb5e4999f66fcde38d0168d37fc9e437"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046f0",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "marco-brotto",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 4498,
+      "ate": ", num progra",
+      "depois": "pediu a namorada em casamento"
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "23ed4100c83b9af298a1ccefa315b0bc3d261baaed4065c2eee5ab43d7de2347"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046f0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "marco-brotto",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 4558,
+      "ate": " timed for t",
+      "depois": "proposed to his girlfriend on an outing"
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "500feb73c150d32345185edc2fe72ddee64199ae934e3d2dbc06d5b5672ac260"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046f0",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "marco-brotto",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 4590,
+      "ate": " pensado par",
+      "depois": "la mano de su novia en un plan"
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "5649f794c0b1520fb624071749c87b5d8e5254190565bace1f8e7e5716aaa3c3"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046f0",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "marco-brotto",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 4741,
+      "ate": ", lors d’une",
+      "depois": "il demande sa compagne en mariage"
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "62951f257cc99ea80b8818b4e0ab9c482fb811b9f6cc971ab1cce0489bd4848b"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180474b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "waldemar-niclevicz",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 3103,
+      "ate": "</p><p class",
+      "depois": "Universidade Federal do Paraná."
+     },
+     {
+      "pos": 3174,
+      "ate": " Também abri",
+      "depois": "uma serra perto de Curitiba."
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "4331db50e171dbc7245a899074e306d9eb94b5f3c36b70e77f1efa12987fd8d9"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180474b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "waldemar-niclevicz",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 3151,
+      "ate": "</p><p class",
+      "depois": "Federal University of Paraná."
+     },
+     {
+      "pos": 3215,
+      "ate": " He also ope",
+      "depois": "a range near Curitiba."
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "0b654554ae72a8321c9f99d6035541f0c42cc82ac4bc7514da77f6da9838e040"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180474b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "waldemar-niclevicz",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 3163,
+      "ate": "</p><p class",
+      "depois": "Universidad Federal de Paraná."
+     },
+     {
+      "pos": 3238,
+      "ate": " También abr",
+      "depois": "una sierra cercana a Curitiba."
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "aa92693d638cb498fc6451110d4a5e962f91653525857c99c14c2f7e44c40af7"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180474b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "waldemar-niclevicz",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "corpo": [
+     {
+      "pos": 3117,
+      "ate": "</p><p class",
+      "depois": "Il est diplômé en tourisme de l’Université fédérale du Paraná."
+     },
+     {
+      "pos": 3201,
+      "ate": " Il a aussi ",
+      "depois": "une chaîne de montagnes proche de Curitiba."
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "corpo": "bb5daafb8574f7dbc910f660319d297dfdce0e447350a679e9404eb2fdedaf9a"
+   }
+  }
+ ]
+}

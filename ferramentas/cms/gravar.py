@@ -4,8 +4,10 @@ Arquivo (ferramentas/cms/fila/<nome>.json): {"colecao": "<id>", "itens": [{"id":
 Uso: python3 gravar.py <arquivo> teste|gravar
 - teste: lê cada item/locale atual e guarda o backup (não muda nada).
 - gravar: guarda o backup e faz PATCH (até 50 por chamada). Itens ficam "prontos" (isDraft false); publicar SÓ o espelho depois.
-Backup: backup-webflow/cms-gravar/<nome>-<HHMM>.json.gz. Desfazer: gravar o backup de volta com este mesmo script."""
+Backup: backup-webflow/cms-gravar/<nome>-<HHMM>.json.gz. Desfazer: gravar o backup de volta com este mesmo script.
+Fila RESERVADA (26/12/2026), para tirar dado pessoal sem expor o que sai: ferramentas/cms/RESERVADA.md."""
 import gzip, json, os, sys, time, urllib.request, urllib.error
+import reservada  # ao lado deste arquivo
 TOK = os.environ.get('WEBFLOW_TOKEN_CMS', '')
 arq, modo = sys.argv[1], (sys.argv[2] if len(sys.argv) > 2 else 'teste')
 
@@ -24,6 +26,7 @@ def api(metodo, caminho, corpo=None, falta_ok=False):
 
 if not TOK: raise SystemExit('falta o segredo WEBFLOW_TOKEN_CMS')
 d = json.load(open(arq)); col = d['colecao']; itens = d['itens']
+reservada.confere_formato(itens)  # fila mal montada para aqui, antes de ler o CMS
 PESSOAIS = {'e-mail', 'email', 'e-mail-2', 'telefone', 'celular', 'whatsapp', 'endereco', 'data-de-nascimento', 'cpf', 'rg'}  # campos de pessoas: nunca entram na copia de seguranca
 import re as _re
 def pessoal(k):  # 26/12/2026: pega tambem telefone-para-informacoes, email-do-autor etc.
@@ -39,12 +42,15 @@ for it in itens:
     if r is None: it['_novo'] = True; antes.append({'id': it['id'], 'cmsLocaleId': it['cmsLocaleId'], 'novo': True}); print('falta a língua (será criada)', it['cmsLocaleId'], flush=True); time.sleep(1.1); continue
     fd = r.get('fieldData') or {}  # o texto verdadeiro fica so na memoria: as trocas sao feitas sobre ele
     antes.append({'id': it['id'], 'cmsLocaleId': it['cmsLocaleId'], 'fieldData': fd, 'isDraft': r.get('isDraft')})
+    if it.get('reservadas'): print('lido (reservado)', it['id'], it['cmsLocaleId'], flush=True); time.sleep(1.1); continue  # sem tamanho: a diferenca entre antes e depois diria o tamanho do trecho
     print('lido', it['id'], it['cmsLocaleId'], 'corpo atual:', len((r.get('fieldData') or {}).get('corpo') or ''), flush=True)
     time.sleep(1.1)
+ruins_res = reservada.aplica(itens, antes)  # poe o texto novo em it['fieldData'] e devolve as recusas; a copia desses itens sai mascarada logo abaixo
+copia = [reservada.para_copia(it, a) for it, a in zip(itens, antes)]
 os.makedirs('backup-webflow/cms-gravar', exist_ok=True)
 nome = os.path.basename(arq).rsplit('.', 1)[0]
-with gzip.open(f"backup-webflow/cms-gravar/{nome}-{time.strftime('%H%M')}.json.gz", 'wt', encoding='utf-8') as g: json.dump([dict(a, fieldData={k: limpa(k, v) for k, v in a['fieldData'].items()}) if 'fieldData' in a else a for a in antes], g, ensure_ascii=False)
-ruins = []  # trava (24/12, chat 75): item com "trocas" (antes/depois) so grava se cada "antes" existir UMA vez no corpo atual; a troca e feita sobre o texto atual
+with gzip.open(f"backup-webflow/cms-gravar/{nome}-{time.strftime('%H%M')}.json.gz", 'wt', encoding='utf-8') as g: json.dump([dict(a, fieldData={k: limpa(k, v) for k, v in a['fieldData'].items()}) if 'fieldData' in a else a for a in copia], g, ensure_ascii=False)
+ruins = ruins_res  # trava (24/12, chat 75): item com "trocas" (antes/depois) so grava se cada "antes" existir UMA vez no corpo atual; a troca e feita sobre o texto atual
 MARCA = '{{EMAIL_ATUAL}}'  # 26/12/2026: a fila publica nao leva e-mail de terceiros; aqui a marca vira o e-mail que ja esta no mesmo campo do CMS. Exige antes_sha256 igual.
 import hashlib as _hl
 for it, bk in zip(itens, antes):
@@ -75,5 +81,6 @@ if modo == 'gravar':
     for it in itens:
         r = api('GET', f"/collections/{col}/items/{it['id']}?cmsLocaleId={it['cmsLocaleId']}")
         ok = all(r['fieldData'].get(k) == v for k, v in it['fieldData'].items() if isinstance(v, str))
+        if it.get('reservadas'): print('conferido (reservado)', it['cmsLocaleId'], 'igual' if ok else 'DIFERENTE', flush=True); time.sleep(1.1); continue
         print('conferido', it['cmsLocaleId'], 'igual' if ok else 'DIFERENTE', len(r['fieldData'].get('corpo') or ''), flush=True); time.sleep(1.1)
 print('fim', modo, len(itens))

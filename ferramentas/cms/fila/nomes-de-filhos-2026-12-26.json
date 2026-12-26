@@ -1,0 +1,114 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "Fila reservada (ferramentas/cms/RESERVADA.md): dois campos antigos de um perfil, 4 línguas; saem nomes de filhos (decisão de 26/12/2026, 17h49). Segunda leitura feita. gravar.py em teste; ferramentas/uma-foto/confere_trava.py <fila> <cópia do teste>; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318047a5",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "carolina-schrappe",
+   "lingua": "pt",
+   "fieldData": {},
+   "reservadas": {
+    "texto-de-apresentacao": [
+     {
+      "pos": 333,
+      "ate": " Começou a c",
+      "depois": "de três."
+     }
+    ],
+    "texto-de-apresentacao-rtf": [
+     {
+      "pos": 342,
+      "ate": " Começou a c",
+      "depois": "de três."
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "texto-de-apresentacao": "255f94c8fcb2ce1fa4971c741fa846a01bbeb395e9d800d0c120af85eea24870",
+    "texto-de-apresentacao-rtf": "e340e84d62162581b7c4fc6265a8957fa05780c24646ae172e1d0b249736e27c"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318047a5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "carolina-schrappe",
+   "lingua": "en",
+   "fieldData": {},
+   "reservadas": {
+    "texto-de-apresentacao": [
+     {
+      "pos": 308,
+      "ate": " Her diving ",
+      "depois": "a mother of three."
+     }
+    ],
+    "texto-de-apresentacao-rtf": [
+     {
+      "pos": 317,
+      "ate": " Her diving ",
+      "depois": "a mother of three."
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "texto-de-apresentacao": "1808888b548a0eec06109dc4feb6067b0f387ca6ada024bf892e238e23971137",
+    "texto-de-apresentacao-rtf": "1df20dd14e079b751ab7174c9a4d009988c7fe8dbf7563917beb731bd59e6ff7"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318047a5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "carolina-schrappe",
+   "lingua": "es",
+   "fieldData": {},
+   "reservadas": {
+    "texto-de-apresentacao": [
+     {
+      "pos": 328,
+      "ate": " Comenzó su ",
+      "depois": "tres."
+     }
+    ],
+    "texto-de-apresentacao-rtf": [
+     {
+      "pos": 337,
+      "ate": " Comenzó su ",
+      "depois": "tres."
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "texto-de-apresentacao": "36e86bd92e82cb576031789fb499f059ec82d45f13309806395085c2d32d5fa9",
+    "texto-de-apresentacao-rtf": "323e403aef52aff36861e9cafe678df012d97267118c5def64c2be6abf766a31"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318047a5",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "carolina-schrappe",
+   "lingua": "fr",
+   "fieldData": {},
+   "reservadas": {
+    "texto-de-apresentacao": [
+     {
+      "pos": 346,
+      "ate": " Sa carrière",
+      "depois": "trois enfants."
+     }
+    ],
+    "texto-de-apresentacao-rtf": [
+     {
+      "pos": 355,
+      "ate": " Sa carrière",
+      "depois": "trois enfants."
+     }
+    ]
+   },
+   "mascarado_sha256": {
+    "texto-de-apresentacao": "2dfbba312f59fc59224f9990dd5860616b9b46aad886d29758bbce44f2e940a1",
+    "texto-de-apresentacao-rtf": "a75b7e6311b392e0af68177e72abc51e2558196d72e9b27b6ac090810544f3b6"
+   }
+  }
+ ]
+}
