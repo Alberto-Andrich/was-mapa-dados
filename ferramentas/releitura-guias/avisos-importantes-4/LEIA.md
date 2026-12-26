@@ -1,5 +1,5 @@
 # Avisos importantes, lote 4 (guias 54 a 70), 26/12/2026
-17 guias, 68 itens (4 línguas). **NÃO GRAVAR ainda:** a base é cópia do repositório, e falta a segunda leitura por quem não escreveu.
+17 guias, 68 itens (4 línguas). A base é o texto real do CMS (26/12, 12h13) e a segunda leitura foi feita: ver `SEGUNDA-LEITURA.md`. Antes de gravar, passo 5.
 
 | Arquivo | O que é |
 |---|---|
@@ -19,6 +19,6 @@
 - **Ushuaia:** o corpo em francês vai a uns 59.200 caracteres. O `galeria.py` usa 60.000 como teto.
 - **Timanfaya em en e es:** HTML com aspas simples e sem `<section>`. O montador se adapta. Outros guias podem ser iguais.
 - **Kaw e Rila em espanhol:** o guia usa "usted"; os outros usam "tú".
-- **Zanzibar:** o Canadá diz que as correntes de retorno são comuns na Tanzânia; a agência Altezza, já citada no guia, diz que não há em Zanzibar. Ficou o aviso oficial, com "costa da Tanzânia". Câmara hiperbárica: não confirmada, e dito no texto.
+- **Zanzibar:** o Canadá diz que as correntes de retorno são comuns na Tanzânia; a agência Altezza, já citada no guia, diz que não há em Zanzibar. Ficou o aviso oficial, e o texto diz para não confiar em quem nega as correntes. Câmara hiperbárica: as fontes discordam, e o texto diz para não contar com ela.
 - **Vallée de Mai:** sem aviso oficial de calor para o lugar. O texto é conselho geral com fonte de saúde.
 - **Sem fonte oficial direta:** quedas na Transilvânia (imprensa citando o Salvamont), avalanche em Ushuaia (imprensa citando a Defesa Civil e a Comisión de Auxilio), temperatura do mar em Île aux Marins (Climats et Voyages).
