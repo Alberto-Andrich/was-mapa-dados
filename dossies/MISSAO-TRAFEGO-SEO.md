@@ -64,3 +64,4 @@ Conta de 23/12: uma leitura completa da busca pesa cerca de 230 a 250 MB (medido
 - 25/12, 16h30 (chat 78): 143 fotos novas em 38 guias, todas no Worker, com alt em 4 línguas. Amostra vista: /en/destinations/ephesus (galeria com 6 fotos, créditos e licenças certos).
 
 - **26/12/2026, 12h09 (gráfico enviado pelo Alberto):** 135,72 MB no dia até 12h09; acumulado 265,43 GB. No pico (cerca de 12 a 20/12) eram, pelo desenho, 15 a 20 GB por dia. O portal ainda está fechado: comparar com 2 e 5/1/2027.
+- **26/12/2026, 13h50 (tela do Webflow, no computador):** ciclo de 4/12/2026 a 3/1/2027; 265,48 GB (530% de 50 GB); média 11,54 GB por dia; pico 37,72 GB em 15/12 e 26,75 GB em 16/12 (corrige a estimativa pelo desenho, de 15 a 20 GB); hoje 185,53 MB até 13h50. O aviso do painel sugere o plano Enterprise: não clicar.
