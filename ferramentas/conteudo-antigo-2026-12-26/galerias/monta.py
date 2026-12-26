@@ -5,7 +5,7 @@ com contagem exata de cada trecho; se um só não bater, NADA é escrito. O valo
 import gzip, hashlib, html, json, os, re, sys
 from html.parser import HTMLParser
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from trocas import CAMPOS, COLADAS, IDS, LINGUAS, TROCAS
+from trocas import CAMPOS, COLADAS, IDS, LINGUAS, SO_CAMPO, TROCAS
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..'))
 SAIDA = os.path.join(RAIZ, 'ferramentas/cms/fila/galerias-revisao-2026-12-26.json')
 COL = '64deae254b5dc28b318043cd'
@@ -21,7 +21,7 @@ def rx(t):
     return s
 def sem_espaco(t): return re.sub(r'[\s\u200d\u200b]+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', t))).strip()
 FRASE = re.compile(r'(?<=[a-zà-ú0-9])([.!?])(?=[A-ZÀ-Ú][a-zà-ú]|[A-ZÀ-Ú] )')
-def corrige(slug, lg, v):
+def corrige(slug, lg, campo, v):
     """HTML antigo -> (HTML novo, mudanças, erros)."""
     mud, err = [], []
     if lg == 'pt':
@@ -31,12 +31,12 @@ def corrige(slug, lg, v):
             for x in ach:
                 if x[1] != ' ': mud.append(('colada' if not x[1] else 'quebra de linha', a + x[1] + b, a + ' ' + b))
             v = padrao.sub(r'\1 \3', v)
-        partes = re.split(r'(<[^>]+>)', v)  # frase colada depois do ponto: só dentro do mesmo trecho de texto, nunca entre parágrafos
-        for i in range(0, len(partes), 2):
-            for m in FRASE.finditer(partes[i]): mud.append(('frase colada', partes[i][max(0, m.start() - 12):m.end() + 12], 'espaço depois do ponto'))
-            partes[i] = FRASE.sub(r'\1 ', partes[i])
-        v = ''.join(partes)
-    for t in TROCAS.get((slug, lg), []):
+    partes = re.split(r'(<[^>]+>)', v)  # frase colada depois do ponto, nas 4 línguas: só dentro do mesmo trecho de texto, nunca entre parágrafos
+    for i in range(0, len(partes), 2):
+        for m in FRASE.finditer(partes[i]): mud.append(('frase colada', partes[i][max(0, m.start() - 12):m.end() + 12], 'espaço depois do ponto'))
+        partes[i] = FRASE.sub(r'\1 ', partes[i])
+    v = ''.join(partes)
+    for t in SO_CAMPO.get((slug, lg, campo), []) + TROCAS.get((slug, lg), []):
         a, d, n = t[0], t[1], (t[2] if len(t) > 2 else 1)
         k = len(re.findall(rx(a), v))
         if k == n: v = re.sub(rx(a), lambda m: d, v); mud.append(('troca', a, d))
@@ -76,7 +76,7 @@ def monta(bk):
             campos = [c for c in CAMPOS if isinstance(fd.get(c), str) and sem_espaco(fd[c])]
             if not campos: erros.append(f'{slug} {lg}: descrição vazia')
             for c in campos:
-                v = fd[c]; n, mud, err = corrige(slug, lg, v)
+                v = fd[c]; n, mud, err = corrige(slug, lg, c, v)
                 erros += [f'{slug} {lg} {c}: {e}' for e in err]
                 np.setdefault(c, {})[lg] = pars(n)
                 if html_ok(v) and not html_ok(n): erros.append(f'{slug} {lg} {c}: HTML quebrado')

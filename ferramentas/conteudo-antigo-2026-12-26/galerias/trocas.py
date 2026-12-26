@@ -16,7 +16,12 @@ LINGUAS = {'pt': '64deae2f4b5dc28b318084c2', 'en': '6b084c5316d65d07bf2c66dc', '
 CAMPOS = ('descricao-rte', 'descricao-html')
 
 COLADAS = {
- 'salar-de-uyuni': [('expedição', 'Travessias'), ('capturar', 'as nuances'), ('tem', 'a oferecer')],
+ 'salar-de-uyuni': [('expedição', 'Travessias'), ('capturar', 'as nuances'), ('tem', 'a oferecer'),
+  # estas só estão coladas em descricao-rte, que é o texto da página
+  ('Considero estas', 'fotos'), ('beleza', 'surreal'), ('As', 'fotografias retratam'), ('branco puro da', 'superfície'),
+  ('Cada', 'foto é um convite'), ('maravilhas naturais', 'deste'), ('cantos mais', 'remotos'), ('rachaduras', 'do sal'), ('Esse lugar', 'me remete'),
+  ('brincar com a', 'imaginação'), ('reverência', 'pela Terra'), ('Esta galeria', 'me inspira'), ('que a', 'natureza oferece'), ('e dos', 'aventureiros'),
+  ('simples registro', 'visual'), ('todos nós a', 'importância')],
  'campanha-adventure-sports-fair-2013': [('Adventure', 'Sports')],
  'mike-oshea-explorador-polar': [('Mike', "O'Shea")],
  'monte-aconcagua-aereo': [('ajustar', 'a câmera'), ('testemunhar', 'a majestade')],
@@ -37,7 +42,7 @@ _PEDAL = [
 ]
 TROCAS = {
  ('salar-de-uyuni', 'pt'): [
-  ('Acredito que conseguiu transmitir', 'Acredito que consegui transmitir'),
+  ('Acredito que conseguiu¦transmitir', 'Acredito que consegui transmitir'),
   ('Me esforcei para', 'Esforcei-me para')],
  ('campanha-adventure-sports-fair-2013', 'pt'): [
   ('inspirar a todos a explorar novos desafios e viverem experiências', 'inspirar todos a explorar novos desafios e viver experiências')],
@@ -88,7 +93,6 @@ TROCAS = {
  ('ruver-bandeira-abismo-anhumas', 'fr'): [
   ('La salle n’est le mieux éclairée naturellement qu’entre décembre et début février.', 'C’est seulement entre décembre et début février que la salle est le mieux éclairée naturellement.')],
  ('alberto-andrich-santorini', 'pt'): [('esculpidas pela natureza e história', 'esculpidas pela natureza e pela história')],
- ('alexandre-socci-svalbard', 'pt'): [('localizado no Círculo Polar Ártico', 'localizado acima do Círculo Polar Ártico')],
  ('arthur-simoes-pedal-pelo-mundo', 'pt'): _PEDAL,
  ('arthur-simoes-pedal-pelo-mundo-ii', 'pt'): _PEDAL,
  ('jalapao', 'pt'): [
@@ -121,4 +125,13 @@ TROCAS = {
  ('valter-patrial-patagonia', 'pt'): [
   ('Sejam transportados para', 'Deixe-se transportar para'),
   ('mudanças climáticas rápidas', 'mudanças de tempo rápidas')],
+}
+
+# (slug, língua, campo): acertos de um campo só, para os dois campos dizerem o mesmo
+SO_CAMPO = {
+ ('salar-de-uyuni', 'pt', 'descricao-rte'): [('Essa¦coleção de fotografias', 'Essa coleção de fotografias')],
+ ('salar-de-uyuni', 'pt', 'descricao-html'): [('Esse ensaio fotográfico sobre o Salar', 'Essa coleção de fotografias do Salar')],
+ ('alberto-andrich-santorini', 'pt', 'descricao-html'): [('cartão-postal.¦Essa coleção', 'cartão-postal. Pequenas vilas de pescadores, como Ammoudi, preservam o charme autêntico de Santorini, com suas tavernas à beira-mar, barcos coloridos e a serenidade das águas cristalinas do Egeu. Essa coleção')],
+ ('arthur-simoes-pedal-pelo-mundo', 'fr', 'descricao-html'): [('¦Voir la galerie de photos « Le tour du monde à vélo II »', '')],
+ ('arthur-simoes-pedal-pelo-mundo-ii', 'fr', 'descricao-html'): [('¦Voir la galerie de photos « Le tour du monde à vélo I »', '')],
 }
