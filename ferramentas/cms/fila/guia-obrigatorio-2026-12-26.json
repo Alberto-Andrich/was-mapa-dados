@@ -1,0 +1,266 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Rodar gravar.py em modo TESTE antes: se um \"antes\" não bater, nada é gravado. Depois de nepal-guias-2026-12-26 e langtang-alt-2026-12-26. Fontes conferidas em 25 e 26/12/2026.",
+ "itens": [
+  {
+   "id": "6b098113de100dd4fdedcf01",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mount-everest",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<h3 class=\"dw-card-h\">Aclimatação</h3><p class=\"dw-card-p\">",
+     "depois": "<h3 class=\"dw-card-h\">Guia no trekking</h3><p class=\"dw-card-p\">Vá com guia licenciado. O Nepal Tourism Board, órgão oficial de turismo, exige esse guia nas trilhas da região do Everest, como a do campo-base. Os EUA e o Canadá também falam em guia local licenciado; o Reino Unido fala em guia ou carregador. O município do Khumbu disse em 2023 que o guia não é obrigatório ali, e não achamos aviso oficial mais novo. Sem acordo entre as regras, não conte com a exceção: confirme com uma agência registrada antes de ir.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Aclimatação</h3><p class=\"dw-card-p\">"
+    },
+    {
+     "antes": "segurança conferidos em 24 de dezembro de 2026.",
+     "depois": "segurança conferidos em 24 de dezembro de 2026; regra do guia, em 25 de dezembro."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.alanarnette.com/2025/09/03/everest-just-became-more-expensive-and-unattractive-to-some/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Alan Arnette, novas taxas do Nepal (03/09/2025)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.alanarnette.com/2025/09/03/everest-just-became-more-expensive-and-unattractive-to-some/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Alan Arnette, novas taxas do Nepal (03/09/2025)</a></p><p class=\"dw-small\"><a href=\"https://ntb.gov.np/plan-your-trip/before-you-come/tims-card\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nepal Tourism Board, cartão TIMS e guia licenciado (consultado em 25/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nepal.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo dos Estados Unidos, Nepal</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/nepal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, Nepal (07/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido, segurança no Nepal</a></p><p class=\"dw-small\"><a href=\"https://kathmandupost.com/money/2023/04/03/everest-region-nepal-tourism-board-dispute-over-solo-trek-ban-heats-up\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Kathmandu Post, 03/04/2023: o município do Khumbu e a regra do guia</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b098113de100dd4fdedcf01",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mount-everest",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<h3 class=\"dw-card-h\">Acclimatisation</h3><p class=\"dw-card-p\">",
+     "depois": "<h3 class=\"dw-card-h\">A guide for the trek</h3><p class=\"dw-card-p\">Go with a licensed guide. The Nepal Tourism Board, the official tourism body, requires one on the trails of the Everest region, including the base camp trek. The US and Canada also call for a licensed local guide; the UK says a guide or a porter. The Khumbu municipality said in 2023 that a guide is not mandatory there, and we found no newer official notice. Since the rules conflict, do not count on the exception: check with a registered agency before you go.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Acclimatisation</h3><p class=\"dw-card-p\">"
+    },
+    {
+     "antes": "rules checked on 24 December 2026.",
+     "depois": "rules checked on 24 December 2026; guide rule, on 25 December."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.alanarnette.com/2025/09/03/everest-just-became-more-expensive-and-unattractive-to-some/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Alan Arnette, Nepal's new fees (03/09/2025)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.alanarnette.com/2025/09/03/everest-just-became-more-expensive-and-unattractive-to-some/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Alan Arnette, Nepal's new fees (03/09/2025)</a></p><p class=\"dw-small\"><a href=\"https://ntb.gov.np/plan-your-trip/before-you-come/tims-card\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nepal Tourism Board, TIMS card and licensed guide (checked 25 Dec 2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nepal.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">US government, Nepal</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/nepal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, Nepal (7 Dec 2026)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK government, safety in Nepal</a></p><p class=\"dw-small\"><a href=\"https://kathmandupost.com/money/2023/04/03/everest-region-nepal-tourism-board-dispute-over-solo-trek-ban-heats-up\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Kathmandu Post, 3 Apr 2023: the Khumbu municipality and the guide rule</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b098113de100dd4fdedcf01",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mount-everest",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<h3 class=\"dw-card-h\">Aclimatación</h3><p class=\"dw-card-p\">",
+     "depois": "<h3 class=\"dw-card-h\">Guía en el trekking</h3><p class=\"dw-card-p\">Ve con un guía con licencia. El Nepal Tourism Board, el organismo oficial de turismo, lo exige en los senderos de la región del Everest, como el del campo base. EE. UU. y Canadá también hablan de un guía local con licencia; el Reino Unido habla de guía o porteador. El municipio del Khumbu dijo en 2023 que allí el guía no es obligatorio, y no encontramos un aviso oficial más reciente. Como las reglas no coinciden, no cuentes con la excepción: confírmalo con una agencia registrada antes de ir.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Aclimatación</h3><p class=\"dw-card-p\">"
+    },
+    {
+     "antes": "seguridad verificados el 24 de diciembre de 2026.",
+     "depois": "seguridad verificados el 24 de diciembre de 2026; regla del guía, el 25 de diciembre."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.alanarnette.com/2025/09/03/everest-just-became-more-expensive-and-unattractive-to-some/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Alan Arnette, nuevas tasas de Nepal (03/09/2025)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.alanarnette.com/2025/09/03/everest-just-became-more-expensive-and-unattractive-to-some/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Alan Arnette, nuevas tasas de Nepal (03/09/2025)</a></p><p class=\"dw-small\"><a href=\"https://ntb.gov.np/plan-your-trip/before-you-come/tims-card\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nepal Tourism Board, tarjeta TIMS y guía con licencia (consultado el 25/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nepal.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Estados Unidos, Nepal</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/nepal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, Nepal (07/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido, seguridad en Nepal</a></p><p class=\"dw-small\"><a href=\"https://kathmandupost.com/money/2023/04/03/everest-region-nepal-tourism-board-dispute-over-solo-trek-ban-heats-up\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Kathmandu Post, 03/04/2023: el municipio del Khumbu y la regla del guía</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b098113de100dd4fdedcf01",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mount-everest",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<h3 class=\"dw-card-h\">Acclimatation</h3><p class=\"dw-card-p\">",
+     "depois": "<h3 class=\"dw-card-h\">Un guide pour le trek</h3><p class=\"dw-card-p\">Partez avec un guide agréé. Le Nepal Tourism Board, l’organisme officiel du tourisme, l’exige sur les sentiers de la région de l’Everest, comme celui du camp de base. Les États-Unis et le Canada parlent aussi d’un guide local agréé ; le Royaume-Uni parle d’un guide ou d’un porteur. La municipalité du Khumbu a déclaré en 2023 que le guide n’y est pas obligatoire, et nous n’avons pas trouvé d’avis officiel plus récent. Comme les règles se contredisent, ne comptez pas sur l’exception : vérifiez auprès d’une agence enregistrée avant de partir.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Acclimatation</h3><p class=\"dw-card-p\">"
+    },
+    {
+     "antes": "sécurité vérifiés le 24 décembre 2026.",
+     "depois": "sécurité vérifiés le 24 décembre 2026 ; règle du guide, le 25 décembre."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://www.alanarnette.com/2025/09/03/everest-just-became-more-expensive-and-unattractive-to-some/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Alan Arnette, nouvelles taxes du Népal (03/09/2025)</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.alanarnette.com/2025/09/03/everest-just-became-more-expensive-and-unattractive-to-some/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Alan Arnette, nouvelles taxes du Népal (03/09/2025)</a></p><p class=\"dw-small\"><a href=\"https://ntb.gov.np/plan-your-trip/before-you-come/tims-card\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nepal Tourism Board, carte TIMS et guide agréé (consulté le 25/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nepal.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement des États-Unis, Népal</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/nepal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, Népal (07/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement britannique, sécurité au Népal</a></p><p class=\"dw-small\"><a href=\"https://kathmandupost.com/money/2023/04/03/everest-region-nepal-tourism-board-dispute-over-solo-trek-ban-heats-up\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Kathmandu Post, 03/04/2023 : la municipalité du Khumbu et la règle du guide</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09d42c3f745de4cdd1bbc5",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "annapurna-i",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-p\">Para caminhar na região é preciso a licença da Área de Conservação do Annapurna, emitida em Katmandu ou em Pokhara. Valores conferidos pela WAS em 27 de novembro de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Para caminhar na região é preciso a licença da Área de Conservação do Annapurna, emitida em Katmandu ou em Pokhara. Valores conferidos pela WAS em 27 de novembro de 2026.</p><p class=\"dw-p\">Vá também com guia licenciado. O Nepal Tourism Board, órgão oficial de turismo, exige esse guia e o cartão TIMS, emitido por agência registrada, nas trilhas da região, inclusive o Circuito e a do campo-base do Annapurna. Os EUA e o Canadá também falam em guia local licenciado; o Reino Unido fala em guia ou carregador. Em 27 de setembro de 2026, depois de enchentes, a área de conservação pediu guia licenciado nas trilhas, mas disse que ele não é obrigatório para ir a Jomsom, Muktinath e Ghandruk. Confirme com uma agência registrada antes de ir.</p>"
+    },
+    {
+     "antes": "segurança conferidos em 24 de dezembro de 2026.",
+     "depois": "segurança conferidos em 24 de dezembro de 2026; regra do guia, em 25 de dezembro."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://tourismdepartment.gov.np/pages/mountaineering-fee/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Turismo do Nepal, taxas de montanhismo</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://tourismdepartment.gov.np/pages/mountaineering-fee/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Turismo do Nepal, taxas de montanhismo</a></p><p class=\"dw-small\"><a href=\"https://ntb.gov.np/plan-your-trip/before-you-come/tims-card\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nepal Tourism Board, cartão TIMS e guia licenciado (consultado em 25/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nepal.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo dos Estados Unidos, Nepal</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/nepal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Canadá, Nepal (07/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido, segurança no Nepal</a></p><p class=\"dw-small\"><a href=\"https://english.onlinekhabar.com/acap-trek-hire-guide.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OnlineKhabar, 27/09/2026: a área de conservação do Annapurna pede guia</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09d42c3f745de4cdd1bbc5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "annapurna-i",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-p\">To trek in the region you need the Annapurna Conservation Area permit, issued in Kathmandu or Pokhara. Figures checked by WAS on 27 November 2026.</p>",
+     "depois": "<p class=\"dw-p\">To trek in the region you need the Annapurna Conservation Area permit, issued in Kathmandu or Pokhara. Figures checked by WAS on 27 November 2026.</p><p class=\"dw-p\">Go with a licensed guide too. The Nepal Tourism Board, the official tourism body, requires a guide and a TIMS card, issued by a registered agency, on the trails of the region, including the Circuit and the Annapurna Base Camp trek. The US and Canada also call for a licensed local guide; the UK says a guide or a porter. On 27 September 2026, after floods, the conservation area asked trekkers to take a licensed guide, but said one is not mandatory for going to Jomsom, Muktinath and Ghandruk. Check with a registered agency before you go.</p>"
+    },
+    {
+     "antes": "rules checked on 24 December 2026.",
+     "depois": "rules checked on 24 December 2026; guide rule, on 25 December."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://tourismdepartment.gov.np/pages/mountaineering-fee/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nepal Department of Tourism, mountaineering fees</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://tourismdepartment.gov.np/pages/mountaineering-fee/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nepal Department of Tourism, mountaineering fees</a></p><p class=\"dw-small\"><a href=\"https://ntb.gov.np/plan-your-trip/before-you-come/tims-card\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nepal Tourism Board, TIMS card and licensed guide (checked 25 Dec 2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nepal.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">US government, Nepal</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/nepal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Government of Canada, Nepal (7 Dec 2026)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK government, safety in Nepal</a></p><p class=\"dw-small\"><a href=\"https://english.onlinekhabar.com/acap-trek-hire-guide.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OnlineKhabar, 27 Sep 2026: the Annapurna conservation area asks for guides</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09d42c3f745de4cdd1bbc5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "annapurna-i",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-p\">Para caminar en la región se necesita el permiso del Área de Conservación del Annapurna, que se emite en Katmandú o en Pokhara. Valores verificados por la WAS el 27 de noviembre de 2026.</p>",
+     "depois": "<p class=\"dw-p\">Para caminar en la región se necesita el permiso del Área de Conservación del Annapurna, que se emite en Katmandú o en Pokhara. Valores verificados por la WAS el 27 de noviembre de 2026.</p><p class=\"dw-p\">Ve también con un guía con licencia. El Nepal Tourism Board, el organismo oficial de turismo, exige ese guía y la tarjeta TIMS, emitida por una agencia registrada, en los senderos de la región, incluidos el Circuito y el del campo base del Annapurna. EE. UU. y Canadá también hablan de un guía local con licencia; el Reino Unido habla de guía o porteador. El 27 de septiembre de 2026, tras unas inundaciones, el área de conservación pidió ir con guía con licencia en los senderos, pero dijo que no es obligatorio para ir a Jomsom, Muktinath y Ghandruk. Confírmalo con una agencia registrada antes de ir.</p>"
+    },
+    {
+     "antes": "seguridad verificados el 24 de diciembre de 2026.",
+     "depois": "seguridad verificados el 24 de diciembre de 2026; regla del guía, el 25 de diciembre."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://tourismdepartment.gov.np/pages/mountaineering-fee/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Turismo de Nepal, tasas de montañismo</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://tourismdepartment.gov.np/pages/mountaineering-fee/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Departamento de Turismo de Nepal, tasas de montañismo</a></p><p class=\"dw-small\"><a href=\"https://ntb.gov.np/plan-your-trip/before-you-come/tims-card\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nepal Tourism Board, tarjeta TIMS y guía con licencia (consultado el 25/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nepal.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Estados Unidos, Nepal</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/nepal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno de Canadá, Nepal (07/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido, seguridad en Nepal</a></p><p class=\"dw-small\"><a href=\"https://english.onlinekhabar.com/acap-trek-hire-guide.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OnlineKhabar, 27/09/2026: el área de conservación del Annapurna pide guía</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09d42c3f745de4cdd1bbc5",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "annapurna-i",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-p\">Pour randonner dans la région, il faut le permis de l’Aire de conservation de l’Annapurna, délivré à Katmandou ou à Pokhara. Tarifs vérifiés par la WAS le 27 novembre 2026.</p>",
+     "depois": "<p class=\"dw-p\">Pour randonner dans la région, il faut le permis de l’Aire de conservation de l’Annapurna, délivré à Katmandou ou à Pokhara. Tarifs vérifiés par la WAS le 27 novembre 2026.</p><p class=\"dw-p\">Partez aussi avec un guide agréé. Le Nepal Tourism Board, l’organisme officiel du tourisme, exige ce guide et la carte TIMS, délivrée par une agence enregistrée, sur les sentiers de la région, y compris le Circuit et celui du camp de base de l’Annapurna. Les États-Unis et le Canada parlent aussi d’un guide local agréé ; le Royaume-Uni parle d’un guide ou d’un porteur. Le 27 septembre 2026, après des inondations, l’aire de conservation a demandé de prendre un guide agréé sur les sentiers, mais a dit qu’il n’est pas obligatoire pour aller à Jomsom, Muktinath et Ghandruk. Vérifiez auprès d’une agence enregistrée avant de partir.</p>"
+    },
+    {
+     "antes": "sécurité vérifiés le 24 décembre 2026.",
+     "depois": "sécurité vérifiés le 24 décembre 2026 ; règle du guide, le 25 décembre."
+    },
+    {
+     "antes": "<p class=\"dw-small\"><a href=\"https://tourismdepartment.gov.np/pages/mountaineering-fee/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département du tourisme du Népal, redevances d’alpinisme</a></p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://tourismdepartment.gov.np/pages/mountaineering-fee/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Département du tourisme du Népal, redevances d’alpinisme</a></p><p class=\"dw-small\"><a href=\"https://ntb.gov.np/plan-your-trip/before-you-come/tims-card\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Nepal Tourism Board, carte TIMS et guide agréé (consulté le 25/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nepal.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement des États-Unis, Népal</a></p><p class=\"dw-small\"><a href=\"https://travel.gc.ca/destinations/nepal\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement du Canada, Népal (07/12/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement britannique, sécurité au Népal</a></p><p class=\"dw-small\"><a href=\"https://english.onlinekhabar.com/acap-trek-hire-guide.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">OnlineKhabar, 27/09/2026 : l’aire de conservation de l’Annapurna demande un guide</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085441e3b88aa276549b2f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "sagarmatha-national-park",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Ande com guia licenciado, que os governos dos EUA e do Reino Unido dizem ser obrigatório, e avise a pousada para onde vai.",
+     "depois": "Ande com guia licenciado e avise a pousada para onde vai. O Nepal Tourism Board, órgão oficial de turismo, exige esse guia nas trilhas da região do Everest. Os EUA e o Canadá também falam em guia local licenciado; o Reino Unido fala em guia ou carregador. O município do Khumbu disse em 2023 que o guia não é obrigatório ali, e não achamos aviso oficial mais novo. Sem acordo entre as regras, não conte com a exceção: confirme com uma agência registrada antes de ir."
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://explorersweb.com/solo-trekking-banned-nepal/' rel='noopener' class='dw-link'>Explorersweb, regra do guia obrigatório no Nepal (07/03/2023)</a></p>",
+     "depois": "<p class='dw-small'><a href='https://explorersweb.com/solo-trekking-banned-nepal/' rel='noopener' class='dw-link'>Explorersweb, regra do guia obrigatório no Nepal (07/03/2023)</a></p><p class='dw-small'><a href='https://ntb.gov.np/plan-your-trip/before-you-come/tims-card' class='dw-link' target='_blank' rel='noopener'>Nepal Tourism Board, cartão TIMS e guia licenciado (consultado em 25/12/2026)</a></p><p class='dw-small'><a href='https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nepal.html' class='dw-link' target='_blank' rel='noopener'>Governo dos Estados Unidos, Nepal</a></p><p class='dw-small'><a href='https://travel.gc.ca/destinations/nepal' class='dw-link' target='_blank' rel='noopener'>Governo do Canadá, Nepal (07/12/2026)</a></p><p class='dw-small'><a href='https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security' class='dw-link' target='_blank' rel='noopener'>Governo do Reino Unido, segurança no Nepal</a></p><p class='dw-small'><a href='https://kathmandupost.com/money/2023/04/03/everest-region-nepal-tourism-board-dispute-over-solo-trek-ban-heats-up' class='dw-link' target='_blank' rel='noopener'>The Kathmandu Post, 03/04/2023: o município do Khumbu e a regra do guia</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085441e3b88aa276549b2f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "sagarmatha-national-park",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Walk with a licensed guide, which the US and UK governments say is mandatory, and tell your lodge where you are going.",
+     "depois": "Walk with a licensed guide and tell your lodge where you are going. The Nepal Tourism Board, the official tourism body, requires a guide on the trails of the Everest region. The US and Canada also call for a licensed local guide; the UK says a guide or a porter. The Khumbu municipality said in 2023 that a guide is not mandatory there, and we found no newer official notice. Since the rules conflict, do not count on the exception: check with a registered agency before you go."
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://explorersweb.com/solo-trekking-banned-nepal/' rel='noopener' class='dw-link'>Explorersweb, Nepal's mandatory guide rule (03/07/2023)</a></p>",
+     "depois": "<p class='dw-small'><a href='https://explorersweb.com/solo-trekking-banned-nepal/' rel='noopener' class='dw-link'>Explorersweb, Nepal's mandatory guide rule (03/07/2023)</a></p><p class='dw-small'><a href='https://ntb.gov.np/plan-your-trip/before-you-come/tims-card' class='dw-link' target='_blank' rel='noopener'>Nepal Tourism Board, TIMS card and licensed guide (checked 25 Dec 2026)</a></p><p class='dw-small'><a href='https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nepal.html' class='dw-link' target='_blank' rel='noopener'>US government, Nepal</a></p><p class='dw-small'><a href='https://travel.gc.ca/destinations/nepal' class='dw-link' target='_blank' rel='noopener'>Government of Canada, Nepal (7 Dec 2026)</a></p><p class='dw-small'><a href='https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security' class='dw-link' target='_blank' rel='noopener'>UK government, safety in Nepal</a></p><p class='dw-small'><a href='https://kathmandupost.com/money/2023/04/03/everest-region-nepal-tourism-board-dispute-over-solo-trek-ban-heats-up' class='dw-link' target='_blank' rel='noopener'>The Kathmandu Post, 3 Apr 2023: the Khumbu municipality and the guide rule</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085441e3b88aa276549b2f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "sagarmatha-national-park",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Camina con un guía con licencia, que los gobiernos de EE. UU. y del Reino Unido dan por obligatorio, y avisa en el albergue adónde vas.",
+     "depois": "Camina con un guía con licencia y avisa en el albergue adónde vas. El Nepal Tourism Board, el organismo oficial de turismo, exige ese guía en los senderos de la región del Everest. EE. UU. y Canadá también hablan de un guía local con licencia; el Reino Unido habla de guía o porteador. El municipio del Khumbu dijo en 2023 que allí el guía no es obligatorio, y no encontramos un aviso oficial más reciente. Como las reglas no coinciden, no cuentes con la excepción: confírmalo con una agencia registrada antes de ir."
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://explorersweb.com/solo-trekking-banned-nepal/' rel='noopener' class='dw-link'>Explorersweb, norma del guía obligatorio en Nepal (07/03/2023)</a></p>",
+     "depois": "<p class='dw-small'><a href='https://explorersweb.com/solo-trekking-banned-nepal/' rel='noopener' class='dw-link'>Explorersweb, norma del guía obligatorio en Nepal (07/03/2023)</a></p><p class='dw-small'><a href='https://ntb.gov.np/plan-your-trip/before-you-come/tims-card' class='dw-link' target='_blank' rel='noopener'>Nepal Tourism Board, tarjeta TIMS y guía con licencia (consultado el 25/12/2026)</a></p><p class='dw-small'><a href='https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nepal.html' class='dw-link' target='_blank' rel='noopener'>Gobierno de Estados Unidos, Nepal</a></p><p class='dw-small'><a href='https://travel.gc.ca/destinations/nepal' class='dw-link' target='_blank' rel='noopener'>Gobierno de Canadá, Nepal (07/12/2026)</a></p><p class='dw-small'><a href='https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security' class='dw-link' target='_blank' rel='noopener'>Gobierno del Reino Unido, seguridad en Nepal</a></p><p class='dw-small'><a href='https://kathmandupost.com/money/2023/04/03/everest-region-nepal-tourism-board-dispute-over-solo-trek-ban-heats-up' class='dw-link' target='_blank' rel='noopener'>The Kathmandu Post, 03/04/2023: el municipio del Khumbu y la regla del guía</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085441e3b88aa276549b2f",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "sagarmatha-national-park",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Marchez avec un guide agréé, que les gouvernements américain et britannique disent obligatoire, et prévenez votre auberge de votre destination.",
+     "depois": "Marchez avec un guide agréé et prévenez votre auberge de votre destination. Le Nepal Tourism Board, l’organisme officiel du tourisme, exige ce guide sur les sentiers de la région de l’Everest. Les États-Unis et le Canada parlent aussi d’un guide local agréé ; le Royaume-Uni parle d’un guide ou d’un porteur. La municipalité du Khumbu a déclaré en 2023 que le guide n’y est pas obligatoire, et nous n’avons pas trouvé d’avis officiel plus récent. Comme les règles se contredisent, ne comptez pas sur l’exception : vérifiez auprès d’une agence enregistrée avant de partir."
+    },
+    {
+     "antes": "<p class='dw-small'><a href='https://explorersweb.com/solo-trekking-banned-nepal/' rel='noopener' class='dw-link'>Explorersweb, règle du guide obligatoire au Népal (07/03/2023)</a></p>",
+     "depois": "<p class='dw-small'><a href='https://explorersweb.com/solo-trekking-banned-nepal/' rel='noopener' class='dw-link'>Explorersweb, règle du guide obligatoire au Népal (07/03/2023)</a></p><p class='dw-small'><a href='https://ntb.gov.np/plan-your-trip/before-you-come/tims-card' class='dw-link' target='_blank' rel='noopener'>Nepal Tourism Board, carte TIMS et guide agréé (consulté le 25/12/2026)</a></p><p class='dw-small'><a href='https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Nepal.html' class='dw-link' target='_blank' rel='noopener'>Gouvernement des États-Unis, Népal</a></p><p class='dw-small'><a href='https://travel.gc.ca/destinations/nepal' class='dw-link' target='_blank' rel='noopener'>Gouvernement du Canada, Népal (07/12/2026)</a></p><p class='dw-small'><a href='https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security' class='dw-link' target='_blank' rel='noopener'>Gouvernement britannique, sécurité au Népal</a></p><p class='dw-small'><a href='https://kathmandupost.com/money/2023/04/03/everest-region-nepal-tourism-board-dispute-over-solo-trek-ban-heats-up' class='dw-link' target='_blank' rel='noopener'>The Kathmandu Post, 03/04/2023 : la municipalité du Khumbu et la règle du guide</a></p>"
+    }
+   ]
+  }
+ ]
+}

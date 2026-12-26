@@ -1,4 +1,5 @@
 # Respostas 6, 9, 10 e 11 do Alberto: peças prontas (25/12/2026, noite)
+**Segunda leitura feita em 26/12: ver `SEGUNDA-LEITURA.md` (mudou o mapa v104). A ordem de aplicar é a dos passos 9 a 13 de `ferramentas/consertos-2026-12-26/ORDEM-26-12.md`; onde este arquivo diferir, valem aqueles.**
 Perguntas em `dossies/REVISAO-DECISOES.md`. **Nada foi aplicado:** sem git, sem Webflow, sem publicar; `v1/` e `worker/` não foram tocados. Tudo está nesta pasta. Os comandos rodam na raiz do repositório.
 
 ## Travas das filas 9 e 11
@@ -57,8 +58,8 @@ A frase existe uma vez em `historia` e uma em `historia-html`, e a fila troca as
 **Reler no guia e aqui:** Mykines, Le Morne, Rinjani (cachoeiras), Rialto (Olympic), Bromo, Krakatoa e Svínafellsjökull em janeiro; Mesa Verde e Yosemite em maio; Fuji em junho.
 
 **Achados, sem mexer**
-- Grand Canyon, Yosemite, Moremi, Sagarmatha, Vatnajökull e Kilimanjaro são destaques da WAS: a busca abre a ficha do destaque, não o cartão do guia. Nos cinco primeiros, a ficha já traz a regra desde a v101. **No Kilimanjaro, não:** a ficha não diz que o guia é obrigatório.
-- Os guias do Everest e do Annapurna não dizem que estrangeiro precisa de guia licenciado; o do Sagarmatha e as fichas do mapa dizem. Vale acertar nos guias.
+- Grand Canyon, Yosemite, Moremi, Sagarmatha, Vatnajökull e Kilimanjaro são destaques da WAS: a busca abre a ficha do destaque, não o cartão do guia. Nos cinco primeiros, a ficha já traz a regra desde a v101. No Kilimanjaro, a v104 agora diz que o guia é obrigatório.
+- Os guias do Everest e do Annapurna não diziam que o guia licenciado é exigido: resolvido na fila `guia-obrigatorio-2026-12-26.json`.
 - Em espanhol, a frase das cavernas do Vatnajökull usa "Entre", e o resto do guia trata por "tú".
 - Outros guias têm regras menores (reservas, horários, trechos fechados) que ficaram fora, para a caixa valer por segurança.
 

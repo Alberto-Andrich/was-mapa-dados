@@ -30,14 +30,17 @@
    "ferramentas/cms/fila/seg-leitura2c-5.json"
   ],
   "mount-everest": [
-   "backup-webflow/cms-gravar/exploradores-lote2-lugares-1751.json.gz"
+   "backup-webflow/cms-gravar/exploradores-lote2-lugares-1751.json.gz",
+   "ferramentas/cms/fila/guia-obrigatorio-2026-12-26.json (3 trocas)"
   ],
   "annapurna-i": [
-   "backup-webflow/cms-gravar/exploradores-lote2-lugares-1751.json.gz"
+   "backup-webflow/cms-gravar/exploradores-lote2-lugares-1751.json.gz",
+   "ferramentas/cms/fila/guia-obrigatorio-2026-12-26.json (3 trocas)"
   ],
   "sagarmatha-national-park": [
    "backup-webflow/cms-gravar/exploradores-lote2-lugares-1751.json.gz",
-   "ferramentas/cms/fila/nepal-guias-2026-12-26.json (3 trocas)"
+   "ferramentas/cms/fila/nepal-guias-2026-12-26.json (3 trocas)",
+   "ferramentas/cms/fila/guia-obrigatorio-2026-12-26.json (2 trocas)"
   ],
   "vatnajokull-national-park": [
    "ferramentas/cms/fila/seg-leitura2c-1.json"
@@ -137,7 +140,7 @@
    ]
   },
   "mount-fuji": {
-   "d": "2026-12-25",
+   "d": "2026-12-26",
    "i": [
     {
      "ate": "",
@@ -150,23 +153,13 @@
      }
     },
     {
-     "ate": "2027-06-30",
+     "ate": "2027-03-31",
      "r": null,
      "t": {
       "pt": "Para 2027 o site oficial só fala em começo de julho a começo de setembro. Datas exatas, taxa e reserva ainda não saíram.",
       "en": "For 2027 the official site says only early July to early September. Exact dates, fee and booking are not out yet.",
       "es": "Para 2027 el sitio oficial solo habla de principios de julio a principios de septiembre. Las fechas exactas, la tasa y la reserva aún no han salido.",
       "fr": "Pour 2027, le site officiel parle seulement de début juillet à début septembre. Les dates exactes, le tarif et la réservation ne sont pas encore publiés."
-     }
-    },
-    {
-     "ate": "",
-     "r": null,
-     "t": {
-      "pt": "Entre 14h e 3h só passa quem tem cabana reservada. Não suba direto à noite, sem dormir.",
-      "en": "Between 2pm and 3am only people with a hut booking may pass. Do not climb straight through the night without sleep.",
-      "es": "Entre las 14 y las 3 h solo pasa quien tiene refugio reservado. No subas de un tirón por la noche, sin dormir.",
-      "fr": "Entre 14 h et 3 h, seuls passent ceux qui ont réservé un refuge. Ne montez pas d’une traite la nuit, sans dormir."
      }
     }
    ]
@@ -189,6 +182,16 @@
   "tubbataha-reefs-natural-park": {
    "d": "2026-12-23",
    "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Os Estados Unidos colocam as Filipinas no nível 2, cautela maior (1º de setembro de 2026), por crime, terrorismo, agitação e sequestro. Mas o arquipélago de Sulu e o mar de Sulu estão no nível 4, \"não viaje\", por causa de sequestros para resgate, no mar e em terra.",
+      "en": "The United States places the Philippines at level 2, increased caution (1 September 2026), because of crime, terrorism, unrest and kidnapping. The Sulu Archipelago and the Sulu Sea, however, are at level 4, “do not travel”, because of kidnappings for ransom at sea and on land.",
+      "es": "Estados Unidos sitúa a Filipinas en el nivel 2, mayor precaución (1 de septiembre de 2026), por delincuencia, terrorismo, disturbios y secuestro. Pero el archipiélago de Sulu y el mar de Sulu están en el nivel 4, «no viaje», por secuestros para pedir rescate, en el mar y en tierra.",
+      "fr": "Les États-Unis placent les Philippines au niveau 2, prudence accrue (1er septembre 2026), en raison de la criminalité, du terrorisme, des troubles et des enlèvements. Mais l’archipel de Sulu et la mer de Sulu sont au niveau 4, « ne pas voyager », à cause d’enlèvements contre rançon, en mer et à terre."
+     }
+    },
     {
      "ate": "",
      "r": null,
@@ -216,7 +219,12 @@
    "i": [
     {
      "ate": "",
-     "r": null,
+     "r": {
+      "pt": "South Kaibab Trail",
+      "en": "South Kaibab Trail",
+      "es": "South Kaibab Trail",
+      "fr": "South Kaibab Trail"
+     },
      "t": {
       "pt": "Em dezembro de 2026, as pontes sobre o rio seguiam fechadas: não dá para atravessar.",
       "en": "In December 2026, the bridges over the river were still closed, so you cannot cross.",
@@ -318,17 +326,27 @@
      "ate": "",
      "r": null,
      "t": {
-      "pt": "Na divisa norte da reserva, a área comunitária de Khwai tem lodges e acampamentos com tendas grandes, à beira do rio, onde se pode fazer safári noturno e caminhadas, proibidos dentro de Moremi.",
-      "en": "On the reserve's northern boundary, the Khwai community area has lodges and large-tent camps on the riverbank, where night drives and walks are allowed, both forbidden inside Moremi.",
-      "es": "En el límite norte de la reserva, el área comunitaria de Khwai tiene lodges y campamentos con tiendas grandes a orillas del río, donde se pueden hacer safaris nocturnos y caminatas, prohibidos dentro de Moremi.",
-      "fr": "À la limite nord de la réserve, la zone communautaire de Khwai compte des lodges et des camps de grandes tentes au bord de la rivière, où l’on peut faire des safaris de nuit et des marches, interdits à l’intérieur de Moremi."
+      "pt": "Nunca saia do carro fora das áreas permitidas, não durma fora da barraca, use lanterna à noite e não deixe comida nem lixo do lado de fora.",
+      "en": "Never leave the vehicle outside permitted areas, do not sleep outside the tent, use a flashlight at night and do not leave food or trash outside.",
+      "es": "Nunca bajes del vehículo fuera de las áreas permitidas, no duermas fuera de la tienda, usa linterna de noche y no dejes comida ni basura afuera.",
+      "fr": "Ne sortez jamais du véhicule en dehors des zones autorisées, ne dormez pas hors de la tente, utilisez une lampe torche la nuit et ne laissez ni nourriture ni déchets dehors."
      }
     }
    ]
   },
   "mount-everest": {
-   "d": "2026-12-24",
+   "d": "2026-12-26",
    "i": [
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Vá com guia licenciado. O Nepal Tourism Board, órgão oficial de turismo, exige esse guia nas trilhas da região do Everest, como a do campo-base. Os EUA e o Canadá também falam em guia local licenciado; o Reino Unido fala em guia ou carregador. O município do Khumbu disse em 2023 que o guia não é obrigatório ali, e não achamos aviso oficial mais novo. Sem acordo entre as regras, não conte com a exceção: confirme com uma agência registrada antes de ir.",
+      "en": "Go with a licensed guide. The Nepal Tourism Board, the official tourism body, requires one on the trails of the Everest region, including the base camp trek. The US and Canada also call for a licensed local guide; the UK says a guide or a porter. The Khumbu municipality said in 2023 that a guide is not mandatory there, and we found no newer official notice. Since the rules conflict, do not count on the exception: check with a registered agency before you go.",
+      "es": "Ve con un guía con licencia. El Nepal Tourism Board, el organismo oficial de turismo, lo exige en los senderos de la región del Everest, como el del campo base. EE. UU. y Canadá también hablan de un guía local con licencia; el Reino Unido habla de guía o porteador. El municipio del Khumbu dijo en 2023 que allí el guía no es obligatorio, y no encontramos un aviso oficial más reciente. Como las reglas no coinciden, no cuentes con la excepción: confírmalo con una agencia registrada antes de ir.",
+      "fr": "Partez avec un guide agréé. Le Nepal Tourism Board, l’organisme officiel du tourisme, l’exige sur les sentiers de la région de l’Everest, comme celui du camp de base. Les États-Unis et le Canada parlent aussi d’un guide local agréé ; le Royaume-Uni parle d’un guide ou d’un porteur. La municipalité du Khumbu a déclaré en 2023 que le guide n’y est pas obligatoire, et nous n’avons pas trouvé d’avis officiel plus récent. Comme les règles se contredisent, ne comptez pas sur l’exception : vérifiez auprès d’une agence enregistrée avant de partir."
+     }
+    },
     {
      "ate": "",
      "r": null,
@@ -342,7 +360,7 @@
    ]
   },
   "annapurna-i": {
-   "d": "2026-12-24",
+   "d": "2026-12-26",
    "i": [
     {
      "ate": "",
@@ -352,6 +370,16 @@
       "en": "To trek in the region you need the Annapurna Conservation Area permit, issued in Kathmandu or Pokhara.",
       "es": "Para caminar en la región se necesita el permiso del Área de Conservación del Annapurna, que se emite en Katmandú o en Pokhara.",
       "fr": "Pour randonner dans la région, il faut le permis de l’Aire de conservation de l’Annapurna, délivré à Katmandou ou à Pokhara."
+     }
+    },
+    {
+     "ate": "",
+     "r": null,
+     "t": {
+      "pt": "Vá também com guia licenciado. O Nepal Tourism Board, órgão oficial de turismo, exige esse guia e o cartão TIMS, emitido por agência registrada, nas trilhas da região, inclusive o Circuito e a do campo-base do Annapurna. Os EUA e o Canadá também falam em guia local licenciado; o Reino Unido fala em guia ou carregador. Em 27 de setembro de 2026, depois de enchentes, a área de conservação pediu guia licenciado nas trilhas, mas disse que ele não é obrigatório para ir a Jomsom, Muktinath e Ghandruk. Confirme com uma agência registrada antes de ir.",
+      "en": "Go with a licensed guide too. The Nepal Tourism Board, the official tourism body, requires a guide and a TIMS card, issued by a registered agency, on the trails of the region, including the Circuit and the Annapurna Base Camp trek. The US and Canada also call for a licensed local guide; the UK says a guide or a porter. On 27 September 2026, after floods, the conservation area asked trekkers to take a licensed guide, but said one is not mandatory for going to Jomsom, Muktinath and Ghandruk. Check with a registered agency before you go.",
+      "es": "Ve también con un guía con licencia. El Nepal Tourism Board, el organismo oficial de turismo, exige ese guía y la tarjeta TIMS, emitida por una agencia registrada, en los senderos de la región, incluidos el Circuito y el del campo base del Annapurna. EE. UU. y Canadá también hablan de un guía local con licencia; el Reino Unido habla de guía o porteador. El 27 de septiembre de 2026, tras unas inundaciones, el área de conservación pidió ir con guía con licencia en los senderos, pero dijo que no es obligatorio para ir a Jomsom, Muktinath y Ghandruk. Confírmalo con una agencia registrada antes de ir.",
+      "fr": "Partez aussi avec un guide agréé. Le Nepal Tourism Board, l’organisme officiel du tourisme, exige ce guide et la carte TIMS, délivrée par une agence enregistrée, sur les sentiers de la région, y compris le Circuit et celui du camp de base de l’Annapurna. Les États-Unis et le Canada parlent aussi d’un guide local agréé ; le Royaume-Uni parle d’un guide ou d’un porteur. Le 27 septembre 2026, après des inondations, l’aire de conservation a demandé de prendre un guide agréé sur les sentiers, mais a dit qu’il n’est pas obligatoire pour aller à Jomsom, Muktinath et Ghandruk. Vérifiez auprès d’une agence enregistrée avant de partir."
      }
     },
     {
@@ -372,16 +400,16 @@
    ]
   },
   "sagarmatha-national-park": {
-   "d": "2026-12-25",
+   "d": "2026-12-26",
    "i": [
     {
      "ate": "",
      "r": null,
      "t": {
-      "pt": "Ande com guia licenciado, que os governos dos EUA e do Reino Unido dizem ser obrigatório, e avise a pousada para onde vai.",
-      "en": "Walk with a licensed guide, which the US and UK governments say is mandatory, and tell your lodge where you are going.",
-      "es": "Camina con un guía con licencia, que los gobiernos de EE. UU. y del Reino Unido dan por obligatorio, y avisa en el albergue adónde vas.",
-      "fr": "Marchez avec un guide agréé, que les gouvernements américain et britannique disent obligatoire, et prévenez votre auberge de votre destination."
+      "pt": "Ande com guia licenciado e avise a pousada para onde vai. O Nepal Tourism Board, órgão oficial de turismo, exige esse guia nas trilhas da região do Everest. Os EUA e o Canadá também falam em guia local licenciado; o Reino Unido fala em guia ou carregador. O município do Khumbu disse em 2023 que o guia não é obrigatório ali, e não achamos aviso oficial mais novo. Sem acordo entre as regras, não conte com a exceção: confirme com uma agência registrada antes de ir.",
+      "en": "Walk with a licensed guide and tell your lodge where you are going. The Nepal Tourism Board, the official tourism body, requires a guide on the trails of the Everest region. The US and Canada also call for a licensed local guide; the UK says a guide or a porter. The Khumbu municipality said in 2023 that a guide is not mandatory there, and we found no newer official notice. Since the rules conflict, do not count on the exception: check with a registered agency before you go.",
+      "es": "Camina con un guía con licencia y avisa en el albergue adónde vas. El Nepal Tourism Board, el organismo oficial de turismo, exige ese guía en los senderos de la región del Everest. EE. UU. y Canadá también hablan de un guía local con licencia; el Reino Unido habla de guía o porteador. El municipio del Khumbu dijo en 2023 que allí el guía no es obligatorio, y no encontramos un aviso oficial más reciente. Como las reglas no coinciden, no cuentes con la excepción: confírmalo con una agencia registrada antes de ir.",
+      "fr": "Marchez avec un guide agréé et prévenez votre auberge de votre destination. Le Nepal Tourism Board, l’organisme officiel du tourisme, exige ce guide sur les sentiers de la région de l’Everest. Les États-Unis et le Canada parlent aussi d’un guide local agréé ; le Royaume-Uni parle d’un guide ou d’un porteur. La municipalité du Khumbu a déclaré en 2023 que le guide n’y est pas obligatoire, et nous n’avons pas trouvé d’avis officiel plus récent. Comme les règles se contredisent, ne comptez pas sur l’exception : vérifiez auprès d’une agence enregistrée avant de partir."
      }
     }
    ]
@@ -473,10 +501,10 @@
      "ate": "",
      "r": null,
      "t": {
-      "pt": "Desde agosto de 2024 há trechos fechados na trilha costeira. Pelo aviso oficial de 1º de agosto de 2026, os 6 km entre Liscannor, Hag’s Head e o centro estão fechados, sem entrada por nenhum lado. Não há data de reabertura. Não pule cerca, mesmo que um aplicativo mostre o caminho.",
-      "en": "Since August 2024 there have been closed sections on the coastal trail. Under the official notice of 1 August 2026, the 6 km between Liscannor, Hag’s Head and the centre are closed, with no way in from either end. There is no reopening date. Do not climb a fence, even if an app shows the path.",
-      "es": "Desde agosto de 2024 hay tramos cerrados en el sendero costero. Según el aviso oficial del 1 de agosto de 2026, los 6 km entre Liscannor, Hag’s Head y el centro están cerrados, sin entrada por ningún lado. No hay fecha de reapertura. No saltes vallas, aunque una aplicación muestre el camino.",
-      "fr": "Depuis août 2024, des tronçons du sentier côtier sont fermés. Selon l’avis officiel du 1er août 2026, les 6 km entre Liscannor, Hag’s Head et le centre sont fermés, sans accès d’aucun côté. Aucune date de réouverture n’est donnée. N’enjambez pas de clôture, même si une application montre le chemin."
+      "pt": "Desde agosto de 2024 há trechos fechados na trilha costeira. Pelo aviso oficial de 1º de agosto de 2026, os 6 km entre Liscannor, Hag’s Head e o centro estão fechados, sem entrada por nenhum lado. Do lado de Doolin só dá para ir até Surfers Path. Não há data de reabertura. Não pule cerca, mesmo que um aplicativo mostre o caminho.",
+      "en": "Since August 2024 there have been closed sections on the coastal trail. Under the official notice of 1 August 2026, the 6 km between Liscannor, Hag’s Head and the centre are closed, with no way in from either end. From Doolin you can only go as far as Surfers Path. There is no reopening date. Do not climb a fence, even if an app shows the path.",
+      "es": "Desde agosto de 2024 hay tramos cerrados en el sendero costero. Según el aviso oficial del 1 de agosto de 2026, los 6 km entre Liscannor, Hag’s Head y el centro están cerrados, sin entrada por ningún lado. Desde Doolin solo se puede ir hasta Surfers Path. No hay fecha de reapertura. No saltes vallas, aunque una aplicación muestre el camino.",
+      "fr": "Depuis août 2024, des tronçons du sentier côtier sont fermés. Selon l’avis officiel du 1er août 2026, les 6 km entre Liscannor, Hag’s Head et le centre sont fermés, sans accès d’aucun côté. Depuis Doolin, on ne va que jusqu’à Surfers Path. Aucune date de réouverture n’est donnée. N’enjambez pas de clôture, même si une application montre le chemin."
      }
     }
    ]
@@ -551,6 +579,16 @@
    "i": [
     {
      "ate": "",
+     "r": null,
+     "t": {
+      "pt": "O barco tem de ficar fora das zonas proibidas.",
+      "en": "The boat must stay outside the exclusion zones.",
+      "es": "El barco tiene que quedarse fuera de las zonas prohibidas.",
+      "fr": "Le bateau doit rester en dehors des zones interdites."
+     }
+    },
+    {
+     "ate": "",
      "r": {
       "pt": "A cratera",
       "en": "The crater",
@@ -567,7 +605,7 @@
    ]
   },
   "kumano-kodo": {
-   "d": "2026-12-25",
+   "d": "2026-12-26",
    "i": [
     {
      "ate": "2027-04-30",
@@ -631,17 +669,12 @@
    "i": [
     {
      "ate": "",
-     "r": {
-      "pt": "Borda da cratera",
-      "en": "Crater rim",
-      "es": "Borde del cráter",
-      "fr": "Bord du cratère"
-     },
+     "r": null,
      "t": {
-      "pt": "Suspensa enquanto valer o limite de 1 km da cratera, que acompanha o nível II de alerta. Veja a cratera dos mirantes.",
-      "en": "Off limits while the 1 km limit around the crater is in force. It goes with alert level II. See the crater from the viewpoints.",
-      "es": "Suspendida mientras siga el límite de 1 km del cráter, que acompaña al nivel II de alerta. Mira el cráter desde los miradores.",
-      "fr": "Suspendue tant que la limite de 1 km autour du cratère est en vigueur. Elle accompagne le niveau II d’alerte. Regardez le cratère depuis les belvédères."
+      "pt": "O serviço de vulcões manda ficar a pelo menos 1 km da cratera, e desde a erupção de 5 de novembro de 2026 o parque vigia esse limite: não suba a escada.",
+      "en": "The volcano service tells everyone to stay at least 1 km from the crater, and since the eruption of November 5, 2026 the park has been enforcing that limit: do not climb the staircase.",
+      "es": "El servicio de volcanes pide quedarse al menos a 1 km del cráter, y desde la erupción del 5 de noviembre de 2026 el parque vigila ese límite: no subas la escalera.",
+      "fr": "Le service des volcans demande de rester à au moins 1 km du cratère et, depuis l’éruption du 5 novembre 2026, le parc fait respecter cette limite : ne montez pas l’escalier."
      }
     }
    ]
