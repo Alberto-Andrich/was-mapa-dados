@@ -3,7 +3,7 @@
 
 | Já certos: Exploradores WAS |
 |---|
-| Al Andrich, Alexandre Socci, Beto Pandiani, Igor Bely, Valter Patrial, Guilherme Kodja, Roy Rudnick e Michelle Weiss, Marco Brotto (26/12; falta o rótulo no perfil) |
+| Al Andrich, Alexandre Socci, Beto Pandiani, Igor Bely, Valter Patrial, Guilherme Kodja, Roy Rudnick e Michelle Weiss, Marco Brotto, Ale Dupont, Coronel Leite e Cristian Dimitrius (26/12; falta trocar o rótulo nos perfis) |
 | Sem perfil ainda: Léo Papini |
 
 | Hoje dizem "Aventureiros WAS" | Decisão |
@@ -11,11 +11,8 @@
 | Alcides Falanghe e Tatiana Zanardi | |
 | Allan Piccinin | |
 | Alvanir "Jornada" Oliveira | |
-| Ale Dupont | |
 | Carolina Schrappe | |
 | Celso Cavallini | |
-| Coronel Leite | |
-| Cristian Dimitrius | |
 | Danilo España e Luah Galvão | |
 | Karina Oliani | |
 | Liz Parkinson | |
