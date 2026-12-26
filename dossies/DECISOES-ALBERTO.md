@@ -620,3 +620,6 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 26/12, 08h52: **REGRA PERMANENTE: todo conteúdo que veio do site antigo precisa de revisão** (português, traduções e fatos), sempre, antes de ser dado como pronto. Nasceu de "Uma foto, uma história". Levantamento do que veio do site antigo e do que já foi revisto: ferramentas/conteudo-antigo-2026-12-26/. A FAZER.
 - 26/12, 08h53: **"Uma foto, uma história": ordem sorteada a cada visita**, com um destaque diferente e os outros também em ordem sorteada. A FAZER (ferramentas/uma-foto/sorteio/).
 - 26/12, 08h53: **Pôr mais histórias em "Uma foto, uma história".** Ele pediu para ser lembrado. PEND.
+- 26/12, 08h54: **"Fora da sala" vira "Fora da sala de aula"** no menu e no título da reportagem /world/adventure-in-education (pt). Inglês, espanhol e francês já diziam certo. Menu 3.62, teaser 3.1.19.
+- 26/12, 08h58: **BREVO: ele quer ativar a conta HOJE, no computador, e começar a organizar os e-mails da newsletter.** Passo a passo, uma coisa por vez. A lista de e-mails nunca entra no repositório. PEND.
+- 26/12, 08h58: **RSS da WAS:** ele gostou da ideia e pediu explicação. PERGUNTA 66: fazer nas 4 línguas para o dia 31? PEND.
