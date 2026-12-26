@@ -1,0 +1,1326 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "NÃO GRAVAR antes da segunda leitura por outra pessoa. Rodar gravar.py em modo TESTE antes: se um \"antes\" não bater, nada é gravado. O \"antes\" vem da cópia mais nova do repositório, não do CMS de hoje. Rodar depois de guia-obrigatorio-2026-12-26. Fontes conferidas em 26/12/2026.",
+ "itens": [
+  {
+   "id": "6b2c117db61fe18b9a608ad8",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "cotopaxi-volcano",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "na semana da viagem.</li>",
+     "depois": "na semana da viagem.</li><li class=\"ds-li\">O gelo do cume tem fendas, rachaduras fundas que a neve pode esconder. Em novembro de 2019, uma delas se abriu quando um grupo cruzava uma ponte natural de gelo: três pessoas caíram e uma morreu. Um escorregão nas rampas também pode virar uma queda longa. Só pise no gelo com guia certificado, corda, capacete, piqueta (machadinha de gelo) e crampons (pontas de metal na bota).</li><li class=\"ds-li\">Também há avalanche. Em 16 de março de 2025, a neve se soltou a uns 5.800 metros, arrastou cerca de 30 pessoas e feriu oito. Em 14 de março de 2026, blocos de gelo caíram da parede de Yanasacha. Chuva recente, sol forte e neve solta aumentam o perigo. Pergunte ao guia como está a neve no dia. Se ele mandar voltar, volte.</li><li class=\"ds-li\">A cratera solta gases de vulcão. Eles podem irritar os olhos e a garganta, dar tontura, dor de cabeça e falta de ar e, em dose alta, matar. Alguns não têm cheiro nem cor. Não desça na cratera e não pare em buracos e baixadas perto dela, onde o gás se junta. Ao primeiro sinal, saia dali.</li>"
+    },
+    {
+     "antes": "desatualizado, escreva para a WAS.</p>",
+     "depois": "desatualizado, escreva para a WAS. Perigos naturais e de saúde conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "vistos do Equador</a></p>",
+     "depois": "vistos do Equador</a></p><p class=\"dw-small\"><a href=\"https://www.primicias.ec/noticias/lo-ultimo/policia-recupera-cuerpo-montanista-suiza-fallecida/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Primicias: queda em fenda no Cotopaxi (05/11/2019)</a></p><p class=\"dw-small\"><a href=\"https://primicias.ec/sociedad/avalancha-volcan-cotopaxi-rescate-andinistas-guias-nieve-bomberos-91919\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Primicias: a avalanche de março de 2025 (17/03/2025)</a></p><p class=\"dw-small\"><a href=\"https://www.primicias.ec/sociedad/volcan-cotopaxi-nieve-hielo-ecuador-118119/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Primicias: queda de gelo em Yanasacha (15/03/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.igepn.edu.ec/transparencia/rdc-2024/2024-fase1/25138-presentacion-rendicion-de-cuentas-ig-epn-2024/file\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Instituto Geofísico do Equador: gases medidos no cume do Cotopaxi (2024)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/volcanoes/risk-factors/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, saúde pública dos EUA: gases e cinza de vulcão (25/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">USGS, serviço geológico dos EUA: gases de vulcão, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c117db61fe18b9a608ad8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "cotopaxi-volcano",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "the week of your trip.</li>",
+     "depois": "the week of your trip.</li><li class=\"ds-li\">The summit ice has crevasses, deep cracks that snow can hide. In November 2019 one opened as a group crossed a natural ice bridge: three people fell and one died. A slip on the slopes can also turn into a long fall. Only step on the ice with a certified guide, a rope, a helmet, an ice axe and crampons (metal spikes for your boots).</li><li class=\"ds-li\">There are avalanches too. On 16 March 2025 the snow broke loose at about 5,800 metres, swept away around 30 people and injured eight. On 14 March 2026 blocks of ice fell from the Yanasacha wall. Recent rain, strong sun and loose snow raise the danger. Ask the guide about the snow that day. If the guide says turn back, turn back.</li><li class=\"ds-li\">The crater gives off volcanic gases. They can irritate eyes and throat, cause dizziness, headache and shortness of breath and, in high doses, kill. Some have no smell or colour. Do not go down into the crater, and do not stop in hollows or low spots near it, where gas collects. At the first sign, move away.</li>"
+    },
+    {
+     "antes": "of date, write to WAS.</p>",
+     "depois": "of date, write to WAS. Natural and health hazards checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "policy of Ecuador</a></p>",
+     "depois": "policy of Ecuador</a></p><p class=\"dw-small\"><a href=\"https://www.primicias.ec/noticias/lo-ultimo/policia-recupera-cuerpo-montanista-suiza-fallecida/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Primicias: fall into a crevasse on Cotopaxi (05/11/2019)</a></p><p class=\"dw-small\"><a href=\"https://primicias.ec/sociedad/avalancha-volcan-cotopaxi-rescate-andinistas-guias-nieve-bomberos-91919\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Primicias: the March 2025 avalanche (17/03/2025)</a></p><p class=\"dw-small\"><a href=\"https://www.primicias.ec/sociedad/volcan-cotopaxi-nieve-hielo-ecuador-118119/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Primicias: icefall at Yanasacha (15/03/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.igepn.edu.ec/transparencia/rdc-2024/2024-fase1/25138-presentacion-rendicion-de-cuentas-ig-epn-2024/file\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Ecuador’s Geophysical Institute: gases measured at the summit of Cotopaxi (2024)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/volcanoes/risk-factors/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, US public health agency: volcanic gases and ash (25/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">USGS, US Geological Survey: volcanic gases, consulted on 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c117db61fe18b9a608ad8",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "cotopaxi-volcano",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "la semana del viaje.</li>",
+     "depois": "la semana del viaje.</li><li class=\"ds-li\">El hielo de la cumbre tiene grietas profundas que la nieve puede ocultar. En noviembre de 2019, una se abrió cuando un grupo cruzaba un puente natural de hielo: cayeron tres personas y una murió. Un resbalón en las rampas también puede acabar en una caída larga. Pisa el hielo solo con guía certificado, cuerda, casco, piolet y crampones (puntas de metal para la bota).</li><li class=\"ds-li\">También hay avalanchas. El 16 de marzo de 2025, la nieve se soltó a unos 5800 metros, arrastró a cerca de 30 personas e hirió a ocho. El 14 de marzo de 2026 cayeron bloques de hielo de la pared de Yanasacha. La lluvia reciente, el sol fuerte y la nieve suelta aumentan el peligro. Pregunta al guía cómo está la nieve ese día. Si dice que hay que volver, vuelve.</li><li class=\"ds-li\">El cráter suelta gases volcánicos. Pueden irritar los ojos y la garganta, dar mareo, dolor de cabeza y falta de aire y, en dosis altas, matar. Algunos no tienen olor ni color. No bajes al cráter ni te detengas en huecos y hondonadas cercanas, donde se acumula el gas. A la primera señal, aléjate.</li>"
+    },
+    {
+     "antes": "desactualizado, escriba a la WAS.</p>",
+     "depois": "desactualizado, escriba a la WAS. Peligros naturales y de salud verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "visados de Ecuador</a></p>",
+     "depois": "visados de Ecuador</a></p><p class=\"dw-small\"><a href=\"https://www.primicias.ec/noticias/lo-ultimo/policia-recupera-cuerpo-montanista-suiza-fallecida/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Primicias: caída en una grieta del Cotopaxi (05/11/2019)</a></p><p class=\"dw-small\"><a href=\"https://primicias.ec/sociedad/avalancha-volcan-cotopaxi-rescate-andinistas-guias-nieve-bomberos-91919\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Primicias: la avalancha de marzo de 2025 (17/03/2025)</a></p><p class=\"dw-small\"><a href=\"https://www.primicias.ec/sociedad/volcan-cotopaxi-nieve-hielo-ecuador-118119/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Primicias: caída de hielo en Yanasacha (15/03/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.igepn.edu.ec/transparencia/rdc-2024/2024-fase1/25138-presentacion-rendicion-de-cuentas-ig-epn-2024/file\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Instituto Geofísico de Ecuador: gases medidos en la cumbre del Cotopaxi (2024)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/volcanoes/risk-factors/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, salud pública de EE. UU.: gases y ceniza de volcán (25/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">USGS, servicio geológico de EE. UU.: gases volcánicos, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c117db61fe18b9a608ad8",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "cotopaxi-volcano",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "la semaine du départ.</li>",
+     "depois": "la semaine du départ.</li><li class=\"ds-li\">La glace du sommet a des crevasses, des fentes profondes que la neige peut cacher. En novembre 2019, l’une d’elles s’est ouverte alors qu’un groupe passait un pont de glace naturel : trois personnes sont tombées et une est morte. Une glissade sur les pentes peut aussi finir en longue chute. Ne marchez sur la glace qu’avec un guide certifié, une corde, un casque, un piolet et des crampons (pointes de métal fixées aux chaussures).</li><li class=\"ds-li\">Il y a aussi des avalanches. Le 16 mars 2025, la neige s’est décrochée vers 5 800 mètres, a emporté une trentaine de personnes et en a blessé huit. Le 14 mars 2026, des blocs de glace sont tombés de la paroi de Yanasacha. La pluie récente, le soleil fort et la neige peu tassée augmentent le danger. Demandez au guide l’état de la neige du jour. S’il dit de faire demi-tour, faites demi-tour.</li><li class=\"ds-li\">Le cratère dégage des gaz volcaniques. Ils peuvent irriter les yeux et la gorge, donner des vertiges, des maux de tête et un essoufflement et, à forte dose, tuer. Certains n’ont ni odeur ni couleur. Ne descendez pas dans le cratère et ne vous arrêtez pas dans les creux voisins, où le gaz s’accumule. Au premier signe, éloignez-vous.</li>"
+    },
+    {
+     "antes": "périmée, écrivez à la WAS.</p>",
+     "depois": "périmée, écrivez à la WAS. Dangers naturels et sanitaires vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "visas de l’Équateur</a></p>",
+     "depois": "visas de l’Équateur</a></p><p class=\"dw-small\"><a href=\"https://www.primicias.ec/noticias/lo-ultimo/policia-recupera-cuerpo-montanista-suiza-fallecida/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Primicias : chute dans une crevasse au Cotopaxi (05/11/2019)</a></p><p class=\"dw-small\"><a href=\"https://primicias.ec/sociedad/avalancha-volcan-cotopaxi-rescate-andinistas-guias-nieve-bomberos-91919\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Primicias : l’avalanche de mars 2025 (17/03/2025)</a></p><p class=\"dw-small\"><a href=\"https://www.primicias.ec/sociedad/volcan-cotopaxi-nieve-hielo-ecuador-118119/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Primicias : chute de glace à Yanasacha (15/03/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.igepn.edu.ec/transparencia/rdc-2024/2024-fase1/25138-presentacion-rendicion-de-cuentas-ig-epn-2024/file\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Institut géophysique d’Équateur : gaz mesurés au sommet du Cotopaxi (2024)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/volcanoes/risk-factors/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, santé publique des États-Unis : gaz et cendres volcaniques (25/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">USGS, service géologique des États-Unis : gaz volcaniques, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6e3",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mont-blanc-chamonix",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "quedas entre 10h e 16h.</li>",
+     "depois": "quedas entre 10h e 16h.</li><li class=\"ds-li\">Avalanche e queda de blocos de gelo estão entre os perigos que matam todo ano na subida, segundo o governo da Haute-Savoie. O risco também existe na primavera e para quem esquia fora das pistas. Antes de sair, veja o boletim de avalanche da Météo-France e ligue para o escritório da montanha, La Chamoniarde: +33 4 50 53 22 08. Com alerta alto ou dúvida, não vá.</li><li class=\"ds-li\">As geleiras têm fendas, rachaduras fundas que uma camada de neve pode esconder. Em 28 de março de 2022, uma dessas pontes de neve cedeu sob um esquiador que estava sem corda. Ele foi retirado com vida horas depois, com o corpo a 26 °C. Não pise em geleira, nem para uma foto, sem corda, equipamento e guia ou experiência de resgate.</li>"
+    },
+    {
+     "antes": "desatualizado, escreva para a WAS.</p>",
+     "depois": "desatualizado, escreva para a WAS. Perigos naturais e de saúde conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "Wikipédia: Mer de Glace</a></p>",
+     "depois": "Wikipédia: Mer de Glace</a></p><p class=\"dw-small\"><a href=\"https://www.haute-savoie.gouv.fr/index.php/contenu/telechargement/42160/270206/file/20230515-CP-montagne+week+end+Ascension.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo da Haute-Savoie: avalanche e queda de gelo na primavera (15/05/2023)</a></p><p class=\"dw-small\"><a href=\"https://www.gendarmerie.interieur.gouv.fr/gendinfo/actualites/2022/secours-a-haut-risque-pour-les-gendarmes-du-pghm-de-chamonix\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gendarmeria francesa: resgate em fenda no Mont Blanc (01/04/2022)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6e3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mont-blanc-chamonix",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "between 10am and 4pm.</li>",
+     "depois": "between 10am and 4pm.</li><li class=\"ds-li\">Avalanches and falling blocks of ice are among the dangers that kill every year on the climb, according to the Haute-Savoie prefecture. The risk is also there in spring, and for anyone skiing off the runs. Before you set out, read the Météo-France avalanche bulletin and call the mountain office, La Chamoniarde: +33 4 50 53 22 08. If the warning is high or you are in doubt, do not go.</li><li class=\"ds-li\">The glaciers have crevasses, deep cracks that a layer of snow can hide. On 28 March 2022 one of these snow bridges gave way under a skier who was not roped. He was pulled out alive hours later, with a body temperature of 26 °C. Do not step onto a glacier, not even for a photo, without a rope, the right gear and a guide or rescue experience.</li>"
+    },
+    {
+     "antes": "of date, write to WAS.</p>",
+     "depois": "of date, write to WAS. Natural and health hazards checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "Wikipedia: Mer de Glace</a></p>",
+     "depois": "Wikipedia: Mer de Glace</a></p><p class=\"dw-small\"><a href=\"https://www.haute-savoie.gouv.fr/index.php/contenu/telechargement/42160/270206/file/20230515-CP-montagne+week+end+Ascension.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Haute-Savoie prefecture: avalanches and falling ice in spring (15/05/2023)</a></p><p class=\"dw-small\"><a href=\"https://www.gendarmerie.interieur.gouv.fr/gendinfo/actualites/2022/secours-a-haut-risque-pour-les-gendarmes-du-pghm-de-chamonix\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">French Gendarmerie: crevasse rescue on Mont Blanc (01/04/2022)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6e3",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mont-blanc-chamonix",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "entre las 10 y las 16 h.</li>",
+     "depois": "entre las 10 y las 16 h.</li><li class=\"ds-li\">Las avalanchas y la caída de bloques de hielo están entre los peligros que matan cada año en la subida, según la prefectura de Alta Saboya. El riesgo existe también en primavera y para quien esquía fuera de las pistas. Antes de salir, mira el boletín de avalanchas de Météo-France y llama a la oficina de la montaña, La Chamoniarde: +33 4 50 53 22 08. Con alerta alta o con dudas, no vayas.</li><li class=\"ds-li\">Los glaciares tienen grietas profundas que una capa de nieve puede ocultar. El 28 de marzo de 2022, uno de esos puentes de nieve cedió bajo un esquiador que iba sin cuerda. Lo sacaron con vida horas después, con el cuerpo a 26 °C. No pises un glaciar, ni para una foto, sin cuerda, equipo y guía o experiencia en rescate.</li>"
+    },
+    {
+     "antes": "desactualizado, escriba a la WAS.</p>",
+     "depois": "desactualizado, escriba a la WAS. Peligros naturales y de salud verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "Wikipedia: Mer de Glace</a></p>",
+     "depois": "Wikipedia: Mer de Glace</a></p><p class=\"dw-small\"><a href=\"https://www.haute-savoie.gouv.fr/index.php/contenu/telechargement/42160/270206/file/20230515-CP-montagne+week+end+Ascension.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Prefectura de Alta Saboya: avalanchas y caída de hielo en primavera (15/05/2023)</a></p><p class=\"dw-small\"><a href=\"https://www.gendarmerie.interieur.gouv.fr/gendinfo/actualites/2022/secours-a-haut-risque-pour-les-gendarmes-du-pghm-de-chamonix\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gendarmería francesa: rescate en una grieta del Mont Blanc (01/04/2022)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c08911bcdac593d27a6e3",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mont-blanc-chamonix",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "entre 10 h et 16 h.</li>",
+     "depois": "entre 10 h et 16 h.</li><li class=\"ds-li\">Les avalanches et les chutes de séracs (blocs de glace) font partie des dangers qui tuent chaque année pendant l’ascension, selon la préfecture de la Haute-Savoie. Le risque existe aussi au printemps et pour ceux qui skient hors des pistes. Avant de partir, lisez le bulletin d’avalanche de Météo-France et appelez La Chamoniarde : +33 4 50 53 22 08. Si le risque est élevé ou en cas de doute, n’y allez pas.</li><li class=\"ds-li\">Les glaciers ont des crevasses, des fentes profondes qu’une couche de neige peut cacher. Le 28 mars 2022, l’un de ces ponts de neige a cédé sous un skieur qui n’était pas encordé. Il a été sorti vivant des heures plus tard, avec une température de 26 °C. Ne marchez pas sur un glacier, même pour une photo, sans corde, sans matériel et sans guide ou expérience du secours.</li>"
+    },
+    {
+     "antes": "périmée, écrivez à la WAS.</p>",
+     "depois": "périmée, écrivez à la WAS. Dangers naturels et sanitaires vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "Wikipédia : mer de Glace</a></p>",
+     "depois": "Wikipédia : mer de Glace</a></p><p class=\"dw-small\"><a href=\"https://www.haute-savoie.gouv.fr/index.php/contenu/telechargement/42160/270206/file/20230515-CP-montagne+week+end+Ascension.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Préfecture de la Haute-Savoie : avalanches et chutes de séracs au printemps (15/05/2023)</a></p><p class=\"dw-small\"><a href=\"https://www.gendarmerie.interieur.gouv.fr/gendinfo/actualites/2022/secours-a-haut-risque-pour-les-gendarmes-du-pghm-de-chamonix\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gendarmerie nationale : secours en crevasse au mont Blanc (01/04/2022)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09ad1d4b2f0a0558a8756e",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "makalu",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "do guia.</p></div></div>",
+     "depois": "do guia.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Avalanche e queda de pedra</h3><p class=\"dw-card-p\">Os dois já mataram aqui. Em maio de 2026, uma avalanche perto dos 7.000 metros, na rota normal, matou uma alpinista que descia. Em 2025, um caminhante morreu numa queda de pedra na região, segundo o relato de um grupo que fazia o trekking. Depois de muita neve ou chuva, espere na aldeia até o guia dizer que dá para seguir. Não pare embaixo de paredões nem de encostas com neve.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Fendas na geleira</h3><p class=\"dw-card-p\">As geleiras têm fendas, rachaduras fundas que a neve pode esconder. Em janeiro de 2006, o francês Jean-Christophe Lafaille sumiu acima dos 7.600 metros, e é provável que tenha caído em uma delas. Quem faz só o trekking não deve andar sobre o gelo por conta própria. Quem escala vai encordado e sabe tirar um colega da fenda.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Cheia de lago glacial</h3><p class=\"dw-card-p\">Em 20 de abril de 2017, pedra e gelo caíram num lago de geleira acima de Langmale. A água desceu o vale do Barun, destruiu quatro construções e levou seis pontes. Ninguém morreu, mas uma queda menor, uma hora antes, tinha sido ignorada. Se ouvir um estrondo no alto ou vir o rio subir de repente, saia da margem e suba a encosta.</p></div></div>"
+    },
+    {
+     "antes": "de dezembro de 2026.</p>",
+     "depois": "de dezembro de 2026. Perigos naturais e de saúde conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "Wikipedia, Aleš Kunaver</a></p>",
+     "depois": "Wikipedia, Aleš Kunaver</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/american-woman-dies-in-avalanche-on-makalu-three-injured/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb: avalanche na rota normal do Makalu (11/05/2026)</a></p><p class=\"dw-small\"><a href=\"https://kathmandupost.com/art-culture/2025/11/28/across-passes-and-valleys-on-the-makalu-barun-trek\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Kathmandu Post: neve e queda de pedra no trekking (28/11/2025)</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/flashback-lafailles-death-on-winter-makalu/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb: o sumiço de Lafaille no Makalu em 2006</a></p><p class=\"dw-small\"><a href=\"https://link.springer.com/article/10.1007/s10346-018-1079-9\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Revista Landslides: a cheia do vale do Barun em 2017</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Governo do Reino Unido: segurança no Nepal, consultado em 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09ad1d4b2f0a0558a8756e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "makalu",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "guide’s advice.</p></div></div>",
+     "depois": "guide’s advice.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Avalanches and rockfall</h3><p class=\"dw-card-p\">Both have killed here. In May 2026 an avalanche at around 7,000 metres, on the normal route, killed a climber on the way down. In 2025 a trekker died in a rockfall in the area, according to a group on the trek at the time. After heavy snow or rain, wait in the village until the guide says you can go on. Do not stop below cliffs or snowy slopes.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Crevasses on the glacier</h3><p class=\"dw-card-p\">Glaciers have crevasses, deep cracks that snow can hide. In January 2006 the French climber Jean-Christophe Lafaille disappeared above 7,600 metres, and he probably fell into one. If you are only trekking, do not walk on the ice on your own. If you are climbing, stay roped and know how to pull a partner out of a crevasse.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Glacial lake flood</h3><p class=\"dw-card-p\">On 20 April 2017 rock and ice fell into a glacial lake above Langmale. The water rushed down the Barun valley, destroyed four buildings and took out six bridges. Nobody died, but a smaller fall an hour earlier had been ignored. If you hear a roar from above or see the river rise suddenly, leave the bank and climb the slope.</p></div></div>"
+    },
+    {
+     "antes": "on 24 December 2026.</p>",
+     "depois": "on 24 December 2026. Natural and health hazards checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "Wikipedia, Aleš Kunaver</a></p>",
+     "depois": "Wikipedia, Aleš Kunaver</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/american-woman-dies-in-avalanche-on-makalu-three-injured/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb: avalanche on Makalu’s normal route (11/05/2026)</a></p><p class=\"dw-small\"><a href=\"https://kathmandupost.com/art-culture/2025/11/28/across-passes-and-valleys-on-the-makalu-barun-trek\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Kathmandu Post: snow and rockfall on the trek (28/11/2025)</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/flashback-lafailles-death-on-winter-makalu/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb: Lafaille’s disappearance on Makalu in 2006</a></p><p class=\"dw-small\"><a href=\"https://link.springer.com/article/10.1007/s10346-018-1079-9\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Landslides journal: the 2017 Barun valley flood</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">UK government: safety in Nepal, consulted on 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09ad1d4b2f0a0558a8756e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "makalu",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "del guía.</p></div></div>",
+     "depois": "del guía.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Avalanchas y caída de piedras</h3><p class=\"dw-card-p\">Las dos cosas ya han matado aquí. En mayo de 2026, una avalancha cerca de los 7.000 metros, en la ruta normal, mató a una alpinista que bajaba. En 2025, un senderista murió por una caída de piedras en la zona, según el relato de un grupo que hacía el trekking. Después de mucha nieve o lluvia, espera en la aldea hasta que el guía diga que se puede seguir. No te pares debajo de paredes ni de laderas con nieve.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Grietas en el glaciar</h3><p class=\"dw-card-p\">Los glaciares tienen grietas profundas que la nieve puede ocultar. En enero de 2006, el francés Jean-Christophe Lafaille desapareció por encima de los 7.600 metros, y es probable que cayera en una de ellas. Si solo haces el trekking, no camines sobre el hielo por tu cuenta. Si escalas, ve encordado y aprende a sacar a un compañero de una grieta.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Crecida de lago glaciar</h3><p class=\"dw-card-p\">El 20 de abril de 2017, roca y hielo cayeron en un lago glaciar por encima de Langmale. El agua bajó por el valle del Barun, destruyó cuatro construcciones y se llevó seis puentes. No murió nadie, pero una caída menor, una hora antes, había sido ignorada. Si oyes un estruendo arriba o ves que el río sube de golpe, aléjate de la orilla y sube por la ladera.</p></div></div>"
+    },
+    {
+     "antes": "de diciembre de 2026.</p>",
+     "depois": "de diciembre de 2026. Peligros naturales y de salud verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "Wikipedia, Aleš Kunaver</a></p>",
+     "depois": "Wikipedia, Aleš Kunaver</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/american-woman-dies-in-avalanche-on-makalu-three-injured/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb: avalancha en la ruta normal del Makalu (11/05/2026)</a></p><p class=\"dw-small\"><a href=\"https://kathmandupost.com/art-culture/2025/11/28/across-passes-and-valleys-on-the-makalu-barun-trek\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Kathmandu Post: nieve y caída de piedras en el trekking (28/11/2025)</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/flashback-lafailles-death-on-winter-makalu/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb: la desaparición de Lafaille en el Makalu en 2006</a></p><p class=\"dw-small\"><a href=\"https://link.springer.com/article/10.1007/s10346-018-1079-9\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Revista Landslides: la crecida del valle del Barun en 2017</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gobierno del Reino Unido: seguridad en Nepal, consultado el 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09ad1d4b2f0a0558a8756e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "makalu",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "du guide.</p></div></div>",
+     "depois": "du guide.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Avalanches et chutes de pierres</h3><p class=\"dw-card-p\">Les deux ont déjà tué ici. En mai 2026, une avalanche vers 7 000 mètres, sur la voie normale, a tué une alpiniste à la descente. En 2025, un randonneur est mort dans une chute de pierres dans la région, selon le récit d’un groupe qui faisait le trek. Après de fortes neiges ou pluies, attendez au village que le guide donne le feu vert. Ne vous arrêtez pas sous des parois ou des pentes enneigées.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Crevasses sur le glacier</h3><p class=\"dw-card-p\">Les glaciers ont des crevasses, des fentes profondes que la neige peut cacher. En janvier 2006, le Français Jean-Christophe Lafaille a disparu au-dessus de 7 600 mètres, et il est probable qu’il soit tombé dans l’une d’elles. Si vous faites seulement le trek, ne marchez pas seul sur la glace. Si vous grimpez, restez encordé et sachez sortir un compagnon d’une crevasse.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Crue de lac glaciaire</h3><p class=\"dw-card-p\">Le 20 avril 2017, de la roche et de la glace sont tombées dans un lac glaciaire au-dessus de Langmale. L’eau a dévalé la vallée du Barun, détruit quatre bâtiments et emporté six ponts. Personne n’est mort, mais une chute plus petite, une heure avant, avait été ignorée. Si vous entendez un grondement en hauteur ou voyez la rivière monter d’un coup, quittez la rive et montez sur la pente.</p></div></div>"
+    },
+    {
+     "antes": "le 24 décembre 2026.</p>",
+     "depois": "le 24 décembre 2026. Dangers naturels et sanitaires vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "Wikipédia, Aleš Kunaver</a></p>",
+     "depois": "Wikipédia, Aleš Kunaver</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/american-woman-dies-in-avalanche-on-makalu-three-injured/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb : avalanche sur la voie normale du Makalu (11/05/2026)</a></p><p class=\"dw-small\"><a href=\"https://kathmandupost.com/art-culture/2025/11/28/across-passes-and-valleys-on-the-makalu-barun-trek\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Kathmandu Post : neige et chute de pierres sur le trek (28/11/2025)</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/flashback-lafailles-death-on-winter-makalu/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb : la disparition de Lafaille au Makalu en 2006</a></p><p class=\"dw-small\"><a href=\"https://link.springer.com/article/10.1007/s10346-018-1079-9\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Revue Landslides : la crue de la vallée du Barun en 2017</a></p><p class=\"dw-small\"><a href=\"https://www.gov.uk/foreign-travel-advice/nepal/safety-and-security\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Gouvernement britannique : sécurité au Népal, consulté le 26/12/2026</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08543ef3f3bb23434f37cc",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "denali-national-park-and-preserve",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "socorro.</p></div></div>",
+     "depois": "socorro.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Fendas nas geleiras</h3><p class='dw-card-p'>As geleiras têm fendas, rachaduras fundas que a neve pode esconder. Em 3 de maio de 2021, um esquiador morreu ao cair em uma, a cerca de 30 metros de fundo. Em 4 de junho de 2026, uma pessoa da equipe do parque morreu do mesmo jeito perto do acampamento dos 14.000 pés, no Denali. O NPS manda os grupos com guia andarem encordados na geleira. No voo que pousa no gelo, pise só onde o piloto indicar.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Avalanche</h3><p class='dw-card-p'>A neve pode descer de repente, inclusive de uma encosta acima da sua. Em 13 de maio de 2025, uma avalanche perto da geleira Pika arrastou três esquiadores e feriu dois. Neve nova, vento e sol na encosta aumentam o risco. Antes de subir, pergunte aos guardas em Talkeetna e leia o boletim do dia. Vá só com quem sabe avaliar a neve e fazer resgate.</p></div></div>"
+    },
+    {
+     "antes": "de dezembro de 2026.</p>",
+     "depois": "de dezembro de 2026. Perigos naturais e de saúde conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "2027 (29/09/2026)</a></p>",
+     "depois": "2027 (29/09/2026)</a></p><p class='dw-small'><a href='https://www.nps.gov/dena/learn/news/employee-death-mountaineering-060526.htm' class='dw-link' target='_blank' rel='noopener'>NPS: morte em fenda perto do acampamento dos 14.000 pés (05/06/2026)</a></p><p class='dw-small'><a href='https://www.nps.gov/dena/learn/news/crevasse-fall-fatality.htm' class='dw-link' target='_blank' rel='noopener'>NPS: morte em fenda na geleira Eldridge (04/05/2021)</a></p><p class='dw-small'><a href='https://www.nps.gov/dena/getinvolved/guided-mountaineering.htm' class='dw-link' target='_blank' rel='noopener'>NPS: regra da corda nas geleiras para grupos com guia (16/11/2026)</a></p><p class='dw-small'><a href='https://www.nps.gov/dena/blogs/incident-report-may-15-2025.htm' class='dw-link' target='_blank' rel='noopener'>NPS: avalanche perto da geleira Pika (15/05/2025)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08543ef3f3bb23434f37cc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "denali-national-park-and-preserve",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "for help.</p></div></div>",
+     "depois": "for help.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Crevasses on the glaciers</h3><p class='dw-card-p'>Glaciers have crevasses, deep cracks that snow can hide. On May 3, 2021, a skier died after falling into one, about 30 meters down. On June 4, 2026, a member of the park staff died the same way near 14,000 Foot Camp, on Denali. The NPS requires guided groups to travel roped on glaciers. If your flight lands on the ice, walk only where the pilot tells you.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Avalanches</h3><p class='dw-card-p'>Snow can come down suddenly, even from a slope above yours. On May 13, 2025, an avalanche near the Pika Glacier caught three skiers and injured two. New snow, wind and sun on the slope raise the risk. Before you go up, ask the rangers in Talkeetna and read the day’s report. Go only with people who can judge the snow and carry out a rescue.</p></div></div>"
+    },
+    {
+     "antes": "on December 24, 2026.</p>",
+     "depois": "on December 24, 2026. Natural and health hazards checked on December 26, 2026.</p>"
+    },
+    {
+     "antes": "season (29/09/2026)</a></p>",
+     "depois": "season (29/09/2026)</a></p><p class='dw-small'><a href='https://www.nps.gov/dena/learn/news/employee-death-mountaineering-060526.htm' class='dw-link' target='_blank' rel='noopener'>NPS: crevasse death near 14,000 Foot Camp (05/06/2026)</a></p><p class='dw-small'><a href='https://www.nps.gov/dena/learn/news/crevasse-fall-fatality.htm' class='dw-link' target='_blank' rel='noopener'>NPS: crevasse death on the Eldridge Glacier (04/05/2021)</a></p><p class='dw-small'><a href='https://www.nps.gov/dena/getinvolved/guided-mountaineering.htm' class='dw-link' target='_blank' rel='noopener'>NPS: rope rule on glaciers for guided groups (16/11/2026)</a></p><p class='dw-small'><a href='https://www.nps.gov/dena/blogs/incident-report-may-15-2025.htm' class='dw-link' target='_blank' rel='noopener'>NPS: avalanche near the Pika Glacier (15/05/2025)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08543ef3f3bb23434f37cc",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "denali-national-park-and-preserve",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "pide ayuda.</p></div></div>",
+     "depois": "pide ayuda.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Grietas en los glaciares</h3><p class='dw-card-p'>Los glaciares tienen grietas profundas que la nieve puede ocultar. El 3 de mayo de 2021, un esquiador murió al caer en una, a unos 30 metros de profundidad. El 4 de junio de 2026, una persona del equipo del parque murió de la misma forma cerca del campo de los 14.000 pies, en el Denali. El NPS exige que los grupos con guía vayan encordados en el glaciar. Si tu vuelo aterriza en el hielo, pisa solo donde indique el piloto.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Avalanchas</h3><p class='dw-card-p'>La nieve puede bajar de golpe, incluso desde una ladera por encima de la tuya. El 13 de mayo de 2025, una avalancha cerca del glaciar Pika arrastró a tres esquiadores e hirió a dos. La nieve nueva, el viento y el sol en la ladera aumentan el riesgo. Antes de subir, pregunta a los guardas en Talkeetna y lee el parte del día. Ve solo con quien sepa evaluar la nieve y hacer un rescate.</p></div></div>"
+    },
+    {
+     "antes": "de diciembre de 2026.</p>",
+     "depois": "de diciembre de 2026. Peligros naturales y de salud verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "2027 (29/09/2026)</a></p>",
+     "depois": "2027 (29/09/2026)</a></p><p class='dw-small'><a href='https://www.nps.gov/dena/learn/news/employee-death-mountaineering-060526.htm' class='dw-link' target='_blank' rel='noopener'>NPS: muerte en una grieta cerca del campo de los 14.000 pies (05/06/2026)</a></p><p class='dw-small'><a href='https://www.nps.gov/dena/learn/news/crevasse-fall-fatality.htm' class='dw-link' target='_blank' rel='noopener'>NPS: muerte en una grieta del glaciar Eldridge (04/05/2021)</a></p><p class='dw-small'><a href='https://www.nps.gov/dena/getinvolved/guided-mountaineering.htm' class='dw-link' target='_blank' rel='noopener'>NPS: norma de la cuerda en los glaciares para grupos con guía (16/11/2026)</a></p><p class='dw-small'><a href='https://www.nps.gov/dena/blogs/incident-report-may-15-2025.htm' class='dw-link' target='_blank' rel='noopener'>NPS: avalancha cerca del glaciar Pika (15/05/2025)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08543ef3f3bb23434f37cc",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "denali-national-park-and-preserve",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "secours.</p></div></div>",
+     "depois": "secours.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Crevasses sur les glaciers</h3><p class='dw-card-p'>Les glaciers ont des crevasses, des fentes profondes que la neige peut cacher. Le 3 mai 2021, un skieur est mort en tombant dans l’une d’elles, à une trentaine de mètres de profondeur. Le 4 juin 2026, une personne de l’équipe du parc est morte de la même façon près du camp des 14 000 pieds, sur le Denali. Le NPS impose aux groupes guidés de s’encorder sur le glacier. Si votre avion se pose sur la glace, ne marchez que là où le pilote l’indique.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Avalanches</h3><p class='dw-card-p'>La neige peut partir d’un coup, même d’une pente au-dessus de la vôtre. Le 13 mai 2025, une avalanche près du glacier Pika a emporté trois skieurs et en a blessé deux. La neige fraîche, le vent et le soleil sur la pente augmentent le risque. Avant de monter, interrogez les rangers à Talkeetna et lisez le bulletin du jour. Ne partez qu’avec des gens qui savent évaluer la neige et porter secours.</p></div></div>"
+    },
+    {
+     "antes": "le 24 décembre 2026.</p>",
+     "depois": "le 24 décembre 2026. Dangers naturels et sanitaires vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "2027 (29/09/2026)</a></p>",
+     "depois": "2027 (29/09/2026)</a></p><p class='dw-small'><a href='https://www.nps.gov/dena/learn/news/employee-death-mountaineering-060526.htm' class='dw-link' target='_blank' rel='noopener'>NPS : mort dans une crevasse près du camp des 14 000 pieds (05/06/2026)</a></p><p class='dw-small'><a href='https://www.nps.gov/dena/learn/news/crevasse-fall-fatality.htm' class='dw-link' target='_blank' rel='noopener'>NPS : mort dans une crevasse du glacier Eldridge (04/05/2021)</a></p><p class='dw-small'><a href='https://www.nps.gov/dena/getinvolved/guided-mountaineering.htm' class='dw-link' target='_blank' rel='noopener'>NPS : règle de l’encordement sur glacier pour les groupes guidés (16/11/2026)</a></p><p class='dw-small'><a href='https://www.nps.gov/dena/blogs/incident-report-may-15-2025.htm' class='dw-link' target='_blank' rel='noopener'>NPS : avalanche près du glacier Pika (15/05/2025)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c0970b49a1f0c2345d773",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "huascaran-cordillera-blanca",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "piorar, desça na hora.</li>",
+     "depois": "piorar, desça na hora.</li><li class=\"ds-li\">Avalanche e fendas matam nos nevados. Fendas são rachaduras fundas no gelo, que a neve pode esconder. Em 16 de julho de 2026, uma avalanche a uns 5.500 metros, no Huascarán, matou uma pessoa e feriu duas. Dias depois, a busca por três alpinistas sumidos parou por causa de fendas, blocos de gelo e risco de avalanche. Quando os nevados reabrirem, suba só encordado, com guia de montanha, e pergunte no parque como está o gelo.</li><li class=\"ds-li\">Um lago de geleira pode transbordar de repente, quando gelo ou pedra cai na água. Aí desce uma enxurrada de lama e pedra pelo vale. O Inaigem, o instituto peruano de geleiras, põe a Laguna Parón entre as de risco muito alto. A Palcacocha, acima de Huaraz, ameaça umas 4.000 casas. Não acampe na beira de rio ou lagoa. Se a terra tremer, se ouvir um estrondo ou se a água subir ou ficar barrenta, largue tudo e suba a encosta.</li>"
+    },
+    {
+     "antes": "desatualizado, escreva para a WAS.</p>",
+     "depois": "desatualizado, escreva para a WAS. Perigos naturais e de saúde conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "Nacional Huascarán</a></p>",
+     "depois": "Nacional Huascarán</a></p><p class=\"dw-small\"><a href=\"https://andina.pe/agencia/noticia-emergencia-ancash-nueva-avalancha-nevado-huascaran-deja-un-fallecido-y-dos-heridos-1083890.aspx\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Agência Andina: avalanche no Huascarán (16/07/2026)</a></p><p class=\"dw-small\"><a href=\"https://larepublica.pe/sociedad/2026/07/28/suspenden-busqueda-de-tres-montanistas-desaparecidos-en-el-huascaran-por-riesgo-de-avalanchas-2311008\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">La República: busca suspensa por fendas e avalanches (28/07/2026)</a></p><p class=\"dw-small\"><a href=\"https://elbuho.pe/2026/08/peru-corre-similar-peligro-glaciar-al-de-nepal-y-china-porque-hay-58-lagunas-con-riesgo-muy-alto-de-desborde/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">El Búho: lagoas com risco muito alto, segundo o Inaigem (28/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://andina.pe/agencia/noticia-ancash-minam-supervisa-sistemas-monitoreo-y-seguridad-de-laguna-palcacocha-1104602.aspx\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Agência Andina: a lagoa Palcacocha (21/12/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c0970b49a1f0c2345d773",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "huascaran-cordillera-blanca",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "worse, go down at once.</li>",
+     "depois": "worse, go down at once.</li><li class=\"ds-li\">Avalanches and crevasses kill on the snow peaks. Crevasses are deep cracks in the ice that snow can hide. On 16 July 2026 an avalanche at about 5,500 metres on Huascarán killed one person and injured two. Days later, the search for three missing climbers stopped because of crevasses, blocks of ice and avalanche risk. When the peaks reopen, go up only roped and with a mountain guide, and ask the park about the state of the ice.</li><li class=\"ds-li\">A glacial lake can overflow suddenly when ice or rock falls into it. A torrent of mud and rock then runs down the valley. Inaigem, Peru’s glacier institute, lists Laguna Parón among the lakes at very high risk. Palcacocha, above Huaraz, threatens about 4,000 homes. Do not camp beside a river or lake. If the ground shakes, if you hear a roar, or if the water rises or turns muddy, drop everything and climb the slope.</li>"
+    },
+    {
+     "antes": "of date, write to WAS.</p>",
+     "depois": "of date, write to WAS. Natural and health hazards checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "Huascarán National Park</a></p>",
+     "depois": "Huascarán National Park</a></p><p class=\"dw-small\"><a href=\"https://andina.pe/agencia/noticia-emergencia-ancash-nueva-avalancha-nevado-huascaran-deja-un-fallecido-y-dos-heridos-1083890.aspx\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Andina news agency: avalanche on Huascarán (16/07/2026)</a></p><p class=\"dw-small\"><a href=\"https://larepublica.pe/sociedad/2026/07/28/suspenden-busqueda-de-tres-montanistas-desaparecidos-en-el-huascaran-por-riesgo-de-avalanchas-2311008\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">La República: search suspended because of crevasses and avalanches (28/07/2026)</a></p><p class=\"dw-small\"><a href=\"https://elbuho.pe/2026/08/peru-corre-similar-peligro-glaciar-al-de-nepal-y-china-porque-hay-58-lagunas-con-riesgo-muy-alto-de-desborde/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">El Búho: lakes at very high risk, according to Inaigem (28/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://andina.pe/agencia/noticia-ancash-minam-supervisa-sistemas-monitoreo-y-seguridad-de-laguna-palcacocha-1104602.aspx\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Andina news agency: Lake Palcacocha (21/12/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c0970b49a1f0c2345d773",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "huascaran-cordillera-blanca",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "empeoras, baja enseguida.</li>",
+     "depois": "empeoras, baja enseguida.</li><li class=\"ds-li\">Las avalanchas y las grietas matan en los nevados. Las grietas son cortes profundos en el hielo que la nieve puede ocultar. El 16 de julio de 2026, una avalancha a unos 5500 metros, en el Huascarán, mató a una persona e hirió a dos. Días después, la búsqueda de tres montañistas desaparecidos se detuvo por las grietas, los bloques de hielo y el riesgo de avalancha. Cuando los nevados reabran, sube solo encordado y con guía de montaña, y pregunta en el parque cómo está el hielo.</li><li class=\"ds-li\">Un lago glaciar puede desbordarse de golpe cuando cae hielo o roca al agua. Entonces baja por el valle un torrente de lodo y piedras. El Inaigem, el instituto peruano de glaciares, pone la laguna Parón entre las de riesgo muy alto. La Palcacocha, encima de Huaraz, amenaza unas 4000 casas. No acampes a la orilla de un río o una laguna. Si la tierra tiembla, si oyes un estruendo o si el agua sube o se enturbia, déjalo todo y sube por la ladera.</li>"
+    },
+    {
+     "antes": "desactualizado, escriba a la WAS.</p>",
+     "depois": "desactualizado, escriba a la WAS. Peligros naturales y de salud verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "Nacional Huascarán</a></p>",
+     "depois": "Nacional Huascarán</a></p><p class=\"dw-small\"><a href=\"https://andina.pe/agencia/noticia-emergencia-ancash-nueva-avalancha-nevado-huascaran-deja-un-fallecido-y-dos-heridos-1083890.aspx\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Agencia Andina: avalancha en el Huascarán (16/07/2026)</a></p><p class=\"dw-small\"><a href=\"https://larepublica.pe/sociedad/2026/07/28/suspenden-busqueda-de-tres-montanistas-desaparecidos-en-el-huascaran-por-riesgo-de-avalanchas-2311008\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">La República: búsqueda suspendida por grietas y avalanchas (28/07/2026)</a></p><p class=\"dw-small\"><a href=\"https://elbuho.pe/2026/08/peru-corre-similar-peligro-glaciar-al-de-nepal-y-china-porque-hay-58-lagunas-con-riesgo-muy-alto-de-desborde/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">El Búho: lagunas con riesgo muy alto, según el Inaigem (28/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://andina.pe/agencia/noticia-ancash-minam-supervisa-sistemas-monitoreo-y-seguridad-de-laguna-palcacocha-1104602.aspx\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Agencia Andina: la laguna Palcacocha (21/12/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c0970b49a1f0c2345d773",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "huascaran-cordillera-blanca",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "descendez aussitôt.</li>",
+     "depois": "descendez aussitôt.</li><li class=\"ds-li\">Les avalanches et les crevasses tuent sur les sommets enneigés. Les crevasses sont des fentes profondes dans la glace, que la neige peut cacher. Le 16 juillet 2026, une avalanche vers 5 500 mètres, au Huascarán, a tué une personne et en a blessé deux. Quelques jours plus tard, la recherche de trois alpinistes disparus s’est arrêtée à cause des crevasses, des blocs de glace et du risque d’avalanche. Quand les sommets rouvriront, ne montez qu’encordé, avec un guide de montagne, et demandez au parc l’état de la glace.</li><li class=\"ds-li\">Un lac glaciaire peut déborder d’un coup quand de la glace ou de la roche tombe dans l’eau. Un torrent de boue et de pierres descend alors la vallée. L’Inaigem, l’institut péruvien des glaciers, classe la Laguna Parón parmi les lacs à risque très élevé. La Palcacocha, au-dessus de Huaraz, menace environ 4 000 maisons. Ne campez pas au bord d’une rivière ou d’un lac. Si la terre tremble, si vous entendez un grondement ou si l’eau monte ou devient boueuse, laissez tout et montez sur la pente.</li>"
+    },
+    {
+     "antes": "périmée, écrivez à la WAS.</p>",
+     "depois": "périmée, écrivez à la WAS. Dangers naturels et sanitaires vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "national de Huascarán</a></p>",
+     "depois": "national de Huascarán</a></p><p class=\"dw-small\"><a href=\"https://andina.pe/agencia/noticia-emergencia-ancash-nueva-avalancha-nevado-huascaran-deja-un-fallecido-y-dos-heridos-1083890.aspx\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Agence Andina : avalanche au Huascarán (16/07/2026)</a></p><p class=\"dw-small\"><a href=\"https://larepublica.pe/sociedad/2026/07/28/suspenden-busqueda-de-tres-montanistas-desaparecidos-en-el-huascaran-por-riesgo-de-avalanchas-2311008\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">La República : recherches suspendues à cause des crevasses et des avalanches (28/07/2026)</a></p><p class=\"dw-small\"><a href=\"https://elbuho.pe/2026/08/peru-corre-similar-peligro-glaciar-al-de-nepal-y-china-porque-hay-58-lagunas-con-riesgo-muy-alto-de-desborde/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">El Búho : lacs à risque très élevé, selon l’Inaigem (28/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://andina.pe/agencia/noticia-ancash-minam-supervisa-sistemas-monitoreo-y-seguridad-de-laguna-palcacocha-1104602.aspx\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Agence Andina : le lac Palcacocha (21/12/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bdbd1c5ca0356b9ab5d6d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "tubbataha-reefs-natural-park",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "mergulho e resgate no mar.</li>",
+     "depois": "mergulho e resgate no mar.</li><li class=\"ds-li\">Subir rápido demais ou passar do limite pode causar doença descompressiva, quando bolhas de gás se formam no corpo. Os sinais costumam vir entre 15 minutos e 12 horas depois do mergulho: dor nas juntas, formigamento, cansaço fora do comum, tontura, manchas na pele ou fraqueza. Avise a tripulação na hora, respire oxigênio puro e não mergulhe mais. A DAN, rede de segurança do mergulho, atende emergências no +1 919 684 9111.</li><li class=\"ds-li\">O socorro fica longe: são umas 10 horas de barco até Puerto Princesa. É lá, no hospital Ospital ng Palawan, que fica a câmara hiperbárica mais próxima, a sala de pressão que trata essa doença, segundo um dos barcos (agosto de 2026). Não conseguimos confirmar se ela funciona hoje. Antes de pagar, pergunte ao barco se a câmara está aberta, se há oxigênio a bordo e como é a retirada de um doente.</li><li class=\"ds-li\">Não voe logo depois de mergulhar: no avião a pressão cai, e as bolhas podem se formar. Depois de vários dias de mergulho, a DAN pede pelo menos 18 horas de espera, e bem mais se houve parada de descompressão. Deixe 24 horas livres antes do voo de volta. Com qualquer sinal da doença, não embarque sem falar com um médico.</li>"
+    },
+    {
+     "antes": "desatualizado, escreva para a WAS.</p>",
+     "depois": "desatualizado, escreva para a WAS. Perigos naturais e de saúde conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "um roteiro de 2027</a></p>",
+     "depois": "um roteiro de 2027</a></p><p class=\"dw-small\"><a href=\"https://dan.org/health-medicine/health-resources/diseases-conditions/decompression-illness/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DAN, rede de segurança do mergulho: doença descompressiva, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://dan.org/alert-diver/article/what-will-the-doctor-do/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DAN: telefone de emergência e o que fazer</a></p><p class=\"dw-small\"><a href=\"https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DAN: quanto esperar para voar depois de mergulhar</a></p><p class=\"dw-small\"><a href=\"https://www.aggressor.com/kbyg_document/Philippines/Tubbataha\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Aggressor Adventures: câmara hiperbárica e oxigênio a bordo (17/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.philstar.com/cebu-news/2025/02/08/2420112/more-hyperbaric-chambers-coming-soon\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Freeman: câmaras em operação nas Filipinas (08/02/2025)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bdbd1c5ca0356b9ab5d6d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "tubbataha-reefs-natural-park",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "diving and rescue at sea.</li>",
+     "depois": "diving and rescue at sea.</li><li class=\"ds-li\">Coming up too fast or going past your limits can cause decompression sickness, when gas bubbles form in the body. Signs usually appear between 15 minutes and 12 hours after the dive: joint pain, tingling, unusual tiredness, dizziness, skin blotches or weakness. Tell the crew at once, breathe pure oxygen and stop diving. DAN, the diving safety network, answers emergencies on +1 919 684 9111.</li><li class=\"ds-li\">Help is far away: Puerto Princesa is about 10 hours by boat. The nearest hyperbaric chamber, the pressure room that treats this illness, is there, at the Ospital ng Palawan hospital, according to one of the boats (August 2026). We could not confirm that it is working today. Before you pay, ask the boat whether the chamber is open, whether there is oxygen on board and how a sick diver is evacuated.</li><li class=\"ds-li\">Do not fly soon after diving: pressure drops in the plane, and bubbles can form. After several days of diving, DAN asks for a wait of at least 18 hours, and much longer if you made a decompression stop. Keep 24 hours free before your flight home. With any sign of the illness, do not board before talking to a doctor.</li>"
+    },
+    {
+     "antes": "of date, write to WAS.</p>",
+     "depois": "of date, write to WAS. Natural and health hazards checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "required on a 2027 trip</a></p>",
+     "depois": "required on a 2027 trip</a></p><p class=\"dw-small\"><a href=\"https://dan.org/health-medicine/health-resources/diseases-conditions/decompression-illness/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DAN, diving safety network: decompression illness, consulted on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://dan.org/alert-diver/article/what-will-the-doctor-do/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DAN: emergency phone and what to do</a></p><p class=\"dw-small\"><a href=\"https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DAN: how long to wait before flying after diving</a></p><p class=\"dw-small\"><a href=\"https://www.aggressor.com/kbyg_document/Philippines/Tubbataha\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Aggressor Adventures: hyperbaric chamber and oxygen on board (17/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.philstar.com/cebu-news/2025/02/08/2420112/more-hyperbaric-chambers-coming-soon\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Freeman: chambers operating in the Philippines (08/02/2025)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bdbd1c5ca0356b9ab5d6d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "tubbataha-reefs-natural-park",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "y rescate en el mar.</li>",
+     "depois": "y rescate en el mar.</li><li class=\"ds-li\">Subir demasiado rápido o pasarte del límite puede causar enfermedad descompresiva, cuando se forman burbujas de gas en el cuerpo. Las señales suelen aparecer entre 15 minutos y 12 horas después de la inmersión: dolor en las articulaciones, hormigueo, cansancio poco común, mareo, manchas en la piel o debilidad. Avisa a la tripulación enseguida, respira oxígeno puro y no bucees más. DAN, la red de seguridad del buceo, atiende emergencias en el +1 919 684 9111.</li><li class=\"ds-li\">La ayuda está lejos: son unas 10 horas en barco hasta Puerto Princesa. Allí, en el hospital Ospital ng Palawan, está la cámara hiperbárica más cercana, la sala de presión que trata esta enfermedad, según uno de los barcos (agosto de 2026). No pudimos confirmar si funciona hoy. Antes de pagar, pregunta al barco si la cámara está abierta, si hay oxígeno a bordo y cómo se evacúa a un enfermo.</li><li class=\"ds-li\">No vueles poco después de bucear: en el avión baja la presión y pueden formarse burbujas. Después de varios días de buceo, DAN pide esperar al menos 18 horas, y bastante más si hubo parada de descompresión. Deja 24 horas libres antes del vuelo de vuelta. Con cualquier señal de la enfermedad, no embarques sin hablar con un médico.</li>"
+    },
+    {
+     "antes": "desactualizado, escriba a la WAS.</p>",
+     "depois": "desactualizado, escriba a la WAS. Peligros naturales y de salud verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "un viaje de 2027</a></p>",
+     "depois": "un viaje de 2027</a></p><p class=\"dw-small\"><a href=\"https://dan.org/health-medicine/health-resources/diseases-conditions/decompression-illness/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DAN, red de seguridad del buceo: enfermedad descompresiva, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://dan.org/alert-diver/article/what-will-the-doctor-do/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DAN: teléfono de emergencia y qué hacer</a></p><p class=\"dw-small\"><a href=\"https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DAN: cuánto esperar para volar después de bucear</a></p><p class=\"dw-small\"><a href=\"https://www.aggressor.com/kbyg_document/Philippines/Tubbataha\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Aggressor Adventures: cámara hiperbárica y oxígeno a bordo (17/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.philstar.com/cebu-news/2025/02/08/2420112/more-hyperbaric-chambers-coming-soon\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Freeman: cámaras en funcionamiento en Filipinas (08/02/2025)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bdbd1c5ca0356b9ab5d6d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "tubbataha-reefs-natural-park",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "et le secours en mer.</li>",
+     "depois": "et le secours en mer.</li><li class=\"ds-li\">Remonter trop vite ou dépasser ses limites peut causer un accident de décompression : des bulles de gaz se forment dans le corps. Les signes apparaissent en général entre 15 minutes et 12 heures après la plongée : douleur aux articulations, fourmillements, fatigue inhabituelle, vertiges, taches sur la peau ou faiblesse. Prévenez aussitôt l’équipage, respirez de l’oxygène pur et ne replongez pas. DAN, le réseau de sécurité de la plongée, répond aux urgences au +1 919 684 9111.</li><li class=\"ds-li\">Les secours sont loin : il faut environ 10 heures de bateau jusqu’à Puerto Princesa. C’est là, à l’hôpital Ospital ng Palawan, que se trouve le caisson hyperbare le plus proche, la chambre sous pression qui soigne cet accident, selon l’un des bateaux (août 2026). Nous n’avons pas pu confirmer qu’il fonctionne aujourd’hui. Avant de payer, demandez au bateau si le caisson est ouvert, s’il y a de l’oxygène à bord et comment un malade est évacué.</li><li class=\"ds-li\">Ne prenez pas l’avion juste après une plongée : la pression baisse en cabine et des bulles peuvent se former. Après plusieurs jours de plongée, DAN demande d’attendre au moins 18 heures, et bien plus s’il y a eu un palier de décompression obligatoire. Gardez 24 heures libres avant le vol du retour. Au moindre signe, n’embarquez pas sans avoir parlé à un médecin.</li>"
+    },
+    {
+     "antes": "périmée, écrivez à la WAS.</p>",
+     "depois": "périmée, écrivez à la WAS. Dangers naturels et sanitaires vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "un voyage de 2027</a></p>",
+     "depois": "un voyage de 2027</a></p><p class=\"dw-small\"><a href=\"https://dan.org/health-medicine/health-resources/diseases-conditions/decompression-illness/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DAN, réseau de sécurité de la plongée : accident de décompression, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://dan.org/alert-diver/article/what-will-the-doctor-do/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DAN : numéro d’urgence et conduite à tenir</a></p><p class=\"dw-small\"><a href=\"https://dan.org/health-medicine/health-resource/health-safety-guidelines/guidelines-for-flying-after-diving/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DAN : combien de temps attendre avant l’avion après la plongée</a></p><p class=\"dw-small\"><a href=\"https://www.aggressor.com/kbyg_document/Philippines/Tubbataha\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Aggressor Adventures : caisson hyperbare et oxygène à bord (17/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.philstar.com/cebu-news/2025/02/08/2420112/more-hyperbaric-chambers-coming-soon\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The Freeman : caissons en service aux Philippines (08/02/2025)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bb7d827a58c537f5965ce",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "kazbegi-gergeti",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "passe longe das ovelhas.</li>",
+     "depois": "passe longe das ovelhas.</li><li class=\"ds-li\">A geleira de Gergeti e o platô acima dela têm fendas, rachaduras fundas que a neve pode esconder. No trecho chamado Khmaura caem pedras, sobretudo quando o dia esquenta. Em passeio de um dia, não pise no gelo. Para o cume, vá com guia de montanha, corda, capacete e crampons (pontas de metal na bota), e saia de madrugada.</li><li class=\"ds-li\">Há avalanche na montanha e também perto da igreja. Em janeiro de 2013, uma delas pegou quatro alpinistas russos ali perto, e três morreram. Em agosto de 2021, outra, a uns 4.700 metros, feriu três pessoas. Com neve recente, não suba antes de perguntar em Stepantsminda como está a encosta. A emergência é o 112, mas o helicóptero não é garantido.</li><li class=\"ds-li\">O cume passa de 5.000 metros, e a base, de 3.600. Dor de cabeça, enjoo ou andar sem equilíbrio são sinais de mal da altitude: pare de subir e desça. Reserve dias para o corpo se acostumar. No vale, ao norte, deslizamentos vindos da geleira de Devdoraki mataram várias pessoas em 2014 na garganta de Dariali. Com chuva forte, evite essa estrada.</li>"
+    },
+    {
+     "antes": "desatualizado, escreva para a WAS.</p>",
+     "depois": "desatualizado, escreva para a WAS. Perigos naturais e de saúde conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "Trindade de Gergeti</a></p>",
+     "depois": "Trindade de Gergeti</a></p><p class=\"dw-small\"><a href=\"https://georgia.travel/mountain-climbing-climb-up-mkinvartsveri\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo da Geórgia: a rota normal do Kazbek, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://globalsummitguide.com/?p=882\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Global Summit Guide: altitude e fendas no Kazbek (04/09/2026)</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/avalanche-on-kazbek/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb: avalanche no Kazbek (31/08/2021)</a></p><p class=\"dw-small\"><a href=\"https://dfwatch.net/three-russian-climbers-dead-in-avalanche-60943-16455/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DFWatch: avalanche perto da igreja de Gergeti (10/01/2013)</a></p><p class=\"dw-small\"><a href=\"https://civil.ge/?p=125567\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Civil.ge: deslizamentos na garganta de Dariali em 2014</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bb7d827a58c537f5965ce",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "kazbegi-gergeti",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "away from the sheep.</li>",
+     "depois": "away from the sheep.</li><li class=\"ds-li\">The Gergeti glacier and the plateau above it have crevasses, deep cracks that snow can hide. Rocks fall on the stretch called Khmaura, above all as the day warms up. On a day hike, do not step on the ice. For the summit, go with a mountain guide, a rope, a helmet and crampons (metal spikes for your boots), and start before dawn.</li><li class=\"ds-li\">Avalanches happen on the mountain and also near the church. In January 2013 one caught four Russian climbers close to it, and three died. In August 2021 another, at about 4,700 metres, injured three people. After fresh snow, do not go up before asking in Stepantsminda about the slope. The emergency number is 112, but a helicopter is not guaranteed.</li><li class=\"ds-li\">The summit is above 5,000 metres and the base camp above 3,600. Headache, nausea or loss of balance are signs of altitude sickness: stop climbing and go down. Set aside days for your body to adjust. In the valley to the north, landslides from the Devdoraki glacier killed several people in the Dariali gorge in 2014. In heavy rain, avoid that road.</li>"
+    },
+    {
+     "antes": "of date, write to WAS.</p>",
+     "depois": "of date, write to WAS. Natural and health hazards checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "Gergeti Trinity Church</a></p>",
+     "depois": "Gergeti Trinity Church</a></p><p class=\"dw-small\"><a href=\"https://georgia.travel/mountain-climbing-climb-up-mkinvartsveri\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Georgia’s tourism board: the normal route on Kazbek, consulted on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://globalsummitguide.com/?p=882\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Global Summit Guide: altitude and crevasses on Kazbek (04/09/2026)</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/avalanche-on-kazbek/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb: avalanche on Kazbek (31/08/2021)</a></p><p class=\"dw-small\"><a href=\"https://dfwatch.net/three-russian-climbers-dead-in-avalanche-60943-16455/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DFWatch: avalanche near Gergeti church (10/01/2013)</a></p><p class=\"dw-small\"><a href=\"https://civil.ge/?p=125567\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Civil.ge: the 2014 landslides in the Dariali gorge</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bb7d827a58c537f5965ce",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "kazbegi-gergeti",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "lejos de las ovejas.</li>",
+     "depois": "lejos de las ovejas.</li><li class=\"ds-li\">El glaciar de Gergeti y la meseta de arriba tienen grietas profundas que la nieve puede ocultar. En el tramo llamado Khmaura caen piedras, sobre todo cuando el día se calienta. En una excursión de un día, no pise el hielo. Para la cumbre, vaya con guía de montaña, cuerda, casco y crampones (puntas de metal para la bota), y salga de madrugada.</li><li class=\"ds-li\">Hay avalanchas en la montaña y también cerca de la iglesia. En enero de 2013, una alcanzó a cuatro alpinistas rusos en los alrededores, y tres murieron. En agosto de 2021, otra, a unos 4700 metros, hirió a tres personas. Con nieve reciente, no suba sin preguntar antes en Stepantsminda cómo está la ladera. La emergencia es el 112, pero el helicóptero no está garantizado.</li><li class=\"ds-li\">La cumbre supera los 5000 metros y el campo base, los 3600. Dolor de cabeza, náuseas o falta de equilibrio son señales de mal de altura: deje de subir y baje. Reserve días para que el cuerpo se acostumbre. En el valle, al norte, unos deslizamientos del glaciar de Devdoraki mataron a varias personas en 2014 en la garganta de Dariali. Con lluvia fuerte, evite esa carretera.</li>"
+    },
+    {
+     "antes": "desactualizado, escriba a la WAS.</p>",
+     "depois": "desactualizado, escriba a la WAS. Peligros naturales y de salud verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "Trinidad de Gergeti</a></p>",
+     "depois": "Trinidad de Gergeti</a></p><p class=\"dw-small\"><a href=\"https://georgia.travel/mountain-climbing-climb-up-mkinvartsveri\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Turismo de Georgia: la ruta normal del Kazbek, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://globalsummitguide.com/?p=882\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Global Summit Guide: altitud y grietas en el Kazbek (04/09/2026)</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/avalanche-on-kazbek/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb: avalancha en el Kazbek (31/08/2021)</a></p><p class=\"dw-small\"><a href=\"https://dfwatch.net/three-russian-climbers-dead-in-avalanche-60943-16455/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DFWatch: avalancha cerca de la iglesia de Gergeti (10/01/2013)</a></p><p class=\"dw-small\"><a href=\"https://civil.ge/?p=125567\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Civil.ge: los deslizamientos de 2014 en la garganta de Dariali</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2bb7d827a58c537f5965ce",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "kazbegi-gergeti",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "passez loin des moutons.</li>",
+     "depois": "passez loin des moutons.</li><li class=\"ds-li\">Le glacier de Gergeti et le plateau au-dessus ont des crevasses, des fentes profondes que la neige peut cacher. Dans le passage appelé Khmaura, des pierres tombent, surtout quand la journée se réchauffe. En randonnée d’un jour, ne marchez pas sur la glace. Pour le sommet, partez avant l’aube avec un guide de montagne, une corde, un casque et des crampons (pointes de métal fixées aux chaussures).</li><li class=\"ds-li\">Il y a des avalanches sur la montagne et aussi près de l’église. En janvier 2013, l’une d’elles a surpris quatre alpinistes russes tout près, et trois sont morts. En août 2021, une autre, vers 4 700 mètres, a blessé trois personnes. Après une chute de neige, ne montez pas sans demander à Stepantsminda l’état de la pente. Le numéro d’urgence est le 112, mais l’hélicoptère n’est pas garanti.</li><li class=\"ds-li\">Le sommet dépasse 5 000 mètres et le camp de base 3 600. Maux de tête, nausées ou perte d’équilibre sont des signes du mal des montagnes : arrêtez de monter et redescendez. Gardez des jours pour que le corps s’habitue. Dans la vallée, au nord, des glissements venus du glacier de Devdoraki ont tué plusieurs personnes en 2014 dans les gorges de Dariali. Par forte pluie, évitez cette route.</li>"
+    },
+    {
+     "antes": "périmée, écrivez à la WAS.</p>",
+     "depois": "périmée, écrivez à la WAS. Dangers naturels et sanitaires vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "Trinité de Gergeti</a></p>",
+     "depois": "Trinité de Gergeti</a></p><p class=\"dw-small\"><a href=\"https://georgia.travel/mountain-climbing-climb-up-mkinvartsveri\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Office du tourisme de Géorgie : la voie normale du Kazbek, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://globalsummitguide.com/?p=882\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Global Summit Guide : altitude et crevasses au Kazbek (04/09/2026)</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/avalanche-on-kazbek/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb : avalanche au Kazbek (31/08/2021)</a></p><p class=\"dw-small\"><a href=\"https://dfwatch.net/three-russian-climbers-dead-in-avalanche-60943-16455/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">DFWatch : avalanche près de l’église de Gergeti (10/01/2013)</a></p><p class=\"dw-small\"><a href=\"https://civil.ge/?p=125567\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Civil.ge : les glissements de terrain de 2014 dans les gorges de Dariali</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dae8539b8d1e1763fe2",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mount-roraima",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "se piorar.</p></div></div>",
+     "depois": "se piorar.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Segurança</div><h3 class=\"dw-card-h\">Rios que sobem</h3><p class=\"dw-card-p\">Com chuva, os rios Tek e Kukenán enchem e correm forte. Um grupo contou que esperou horas e cruzou com corda. Se a água corre e passa do joelho, espere baixar: perder um dia é melhor que arriscar. Só entre com o guia, solte as fivelas da barriga e do peito da mochila e não cruze descalço.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Segurança</div><h3 class=\"dw-card-h\">Frio, neblina e quedas</h3><p class=\"dw-card-p\">Roupa molhada e vento esfriam o corpo mesmo sem gelo. Tremor, confusão, fala enrolada e mãos sem jeito são sinais de hipotermia, quando o corpo perde calor demais: abrigue a pessoa, troque a roupa molhada e aqueça o peito e a barriga. No alto, a neblina fecha em minutos e esconde buracos e beiradas. Pare, fique com o guia e não ande sozinho. Pedra molhada escorrega.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Saúde</div><h3 class=\"dw-card-h\">Malária</h3><p class=\"dw-card-p\">Há malária em toda a Venezuela abaixo de 1.700 metros, segundo a CDC, a agência de saúde dos Estados Unidos. O topo passa dessa altura, mas a viagem até lá não. Antes de ir, pergunte ao médico sobre o remédio que previne. Use repelente, manga comprida e mosquiteiro, sobretudo do anoitecer ao amanhecer. Se tiver febre na viagem ou meses depois, procure um médico no mesmo dia e diga por onde passou.</p></div></div>"
+    },
+    {
+     "antes": "desatualizado, escreva para a WAS.</p>",
+     "depois": "desatualizado, escreva para a WAS. Perigos naturais e de saúde conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "Nacional Canaima</a></p>",
+     "depois": "Nacional Canaima</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/kaww/stream-crossing-safety.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, parques dos EUA: como atravessar rios a pé (27/03/2024)</a></p><p class=\"dw-small\"><a href=\"https://www.mochileiros.com/topic/79602-expedi%C3%A7%C3%A3o-monte-roraima-8-dias-venezuela-guiana-brasil/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mochileiros: os rios Tek e Kukenán cheios, relato (17/10/2018)</a></p><p class=\"dw-small\"><a href=\"https://cdc.gov/winter-weather/prevention/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, saúde pública dos EUA: hipotermia (25/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/malaria/travelers/country_table/v.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC: malária na Venezuela, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC: malária em viagem, sinais e prevenção (edição 2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dae8539b8d1e1763fe2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mount-roraima",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "gets worse.</p></div></div>",
+     "depois": "gets worse.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Safety</div><h3 class=\"dw-card-h\">Rivers that rise</h3><p class=\"dw-card-p\">When it rains, the Tek and Kukenán rivers swell and run hard. One group reported waiting for hours and crossing with a rope. If the water is moving and above your knees, wait for it to drop: losing a day is better than taking the risk. Go in only with the guide, undo the waist and chest straps of your pack and never cross barefoot.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Safety</div><h3 class=\"dw-card-h\">Cold, fog and falls</h3><p class=\"dw-card-p\">Wet clothes and wind chill the body even without ice. Shivering, confusion, slurred speech and clumsy hands are signs of hypothermia, when the body loses too much heat: get the person under shelter, change wet clothes and warm the chest and belly. On top, fog closes in within minutes and hides holes and edges. Stop, stay with the guide and do not wander alone. Wet rock is slippery.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Health</div><h3 class=\"dw-card-h\">Malaria</h3><p class=\"dw-card-p\">There is malaria all over Venezuela below 1,700 metres, according to the CDC, the US health agency. The top is higher than that, but the journey there is not. Before you go, ask your doctor about preventive medicine. Use repellent, long sleeves and a mosquito net, above all from dusk to dawn. If you get a fever during the trip or months later, see a doctor the same day and say where you have been.</p></div></div>"
+    },
+    {
+     "antes": "of date, write to WAS.</p>",
+     "depois": "of date, write to WAS. Natural and health hazards checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "Canaima National Park</a></p>",
+     "depois": "Canaima National Park</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/kaww/stream-crossing-safety.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, US national parks: how to cross rivers on foot (27/03/2024)</a></p><p class=\"dw-small\"><a href=\"https://www.mochileiros.com/topic/79602-expedi%C3%A7%C3%A3o-monte-roraima-8-dias-venezuela-guiana-brasil/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mochileiros: the Tek and Kukenán rivers in spate, trip report (17/10/2018)</a></p><p class=\"dw-small\"><a href=\"https://cdc.gov/winter-weather/prevention/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, US public health agency: hypothermia (25/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/malaria/travelers/country_table/v.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC: malaria in Venezuela, consulted on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC: malaria in travellers, signs and prevention (2026 edition)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dae8539b8d1e1763fe2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mount-roraima",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "empeoras.</p></div></div>",
+     "depois": "empeoras.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Seguridad</div><h3 class=\"dw-card-h\">Ríos que crecen</h3><p class=\"dw-card-p\">Con lluvia, los ríos Tek y Kukenán crecen y bajan con fuerza. Un grupo contó que esperó horas y cruzó con cuerda. Si el agua corre y pasa de la rodilla, espera a que baje: perder un día es mejor que arriesgarse. Entra solo con el guía, suelta las correas de la cintura y del pecho de la mochila y no cruces descalzo.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Seguridad</div><h3 class=\"dw-card-h\">Frío, niebla y caídas</h3><p class=\"dw-card-p\">La ropa mojada y el viento enfrían el cuerpo aunque no haya hielo. Temblores, confusión, habla torpe y manos torpes son señales de hipotermia, cuando el cuerpo pierde demasiado calor: pon a la persona a cubierto, cámbiale la ropa mojada y calienta el pecho y el vientre. Arriba, la niebla se cierra en minutos y oculta huecos y bordes. Detente, quédate con el guía y no camines solo. La roca mojada resbala.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Salud</div><h3 class=\"dw-card-h\">Malaria</h3><p class=\"dw-card-p\">Hay malaria en toda Venezuela por debajo de 1700 metros, según los CDC, la agencia de salud de Estados Unidos. La cima supera esa altura, pero el viaje hasta allí no. Antes de ir, pregunta a tu médico por el medicamento preventivo. Usa repelente, manga larga y mosquitero, sobre todo del anochecer al amanecer. Si tienes fiebre en el viaje o meses después, ve al médico ese mismo día y di por dónde pasaste.</p></div></div>"
+    },
+    {
+     "antes": "desactualizado, escriba a la WAS.</p>",
+     "depois": "desactualizado, escriba a la WAS. Peligros naturales y de salud verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "Nacional Canaima</a></p>",
+     "depois": "Nacional Canaima</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/kaww/stream-crossing-safety.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, parques de EE. UU.: cómo cruzar ríos a pie (27/03/2024)</a></p><p class=\"dw-small\"><a href=\"https://www.mochileiros.com/topic/79602-expedi%C3%A7%C3%A3o-monte-roraima-8-dias-venezuela-guiana-brasil/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mochileiros: los ríos Tek y Kukenán crecidos, relato (17/10/2018)</a></p><p class=\"dw-small\"><a href=\"https://cdc.gov/winter-weather/prevention/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, salud pública de EE. UU.: hipotermia (25/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/malaria/travelers/country_table/v.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC: malaria en Venezuela, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC: malaria en viajes, señales y prevención (edición 2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c4dae8539b8d1e1763fe2",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mount-roraima",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "cela empire.</p></div></div>",
+     "depois": "cela empire.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Sécurité</div><h3 class=\"dw-card-h\">Des rivières qui montent</h3><p class=\"dw-card-p\">Quand il pleut, les rivières Tek et Kukenán gonflent et coulent fort. Un groupe a raconté avoir attendu des heures et traversé avec une corde. Si l’eau court et dépasse le genou, attendez qu’elle baisse : mieux vaut perdre un jour que prendre le risque. N’entrez dans l’eau qu’avec le guide, détachez les sangles du ventre et de la poitrine de votre sac et ne traversez pas pieds nus.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Sécurité</div><h3 class=\"dw-card-h\">Froid, brouillard et chutes</h3><p class=\"dw-card-p\">Les vêtements mouillés et le vent refroidissent le corps même sans gel. Frissons, confusion, paroles pâteuses et mains maladroites sont des signes d’hypothermie, quand le corps perd trop de chaleur : mettez la personne à l’abri, changez ses vêtements mouillés et réchauffez la poitrine et le ventre. En haut, le brouillard tombe en quelques minutes et cache les trous et les bords. Arrêtez-vous, restez avec le guide et ne marchez pas seul. La roche mouillée glisse.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><div class=\"ds-meta\">Santé</div><h3 class=\"dw-card-h\">Paludisme</h3><p class=\"dw-card-p\">Il y a du paludisme dans tout le Venezuela au-dessous de 1 700 mètres, selon les CDC, l’agence de santé des États-Unis. Le sommet dépasse cette altitude, mais pas le trajet pour y aller. Avant de partir, interrogez votre médecin sur le traitement préventif. Utilisez un répulsif, des manches longues et une moustiquaire, surtout du crépuscule à l’aube. En cas de fièvre pendant le voyage ou des mois après, consultez le jour même et dites où vous êtes passé.</p></div></div>"
+    },
+    {
+     "antes": "périmée, écrivez à la WAS.</p>",
+     "depois": "périmée, écrivez à la WAS. Dangers naturels et sanitaires vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "national Canaima</a></p>",
+     "depois": "national Canaima</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/kaww/stream-crossing-safety.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, parcs des États-Unis : traverser une rivière à pied (27/03/2024)</a></p><p class=\"dw-small\"><a href=\"https://www.mochileiros.com/topic/79602-expedi%C3%A7%C3%A3o-monte-roraima-8-dias-venezuela-guiana-brasil/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Mochileiros : les rivières Tek et Kukenán en crue, récit (17/10/2018)</a></p><p class=\"dw-small\"><a href=\"https://cdc.gov/winter-weather/prevention/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, santé publique des États-Unis : hypothermie (25/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/malaria/travelers/country_table/v.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC : paludisme au Venezuela, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC : paludisme en voyage, signes et prévention (édition 2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08768c78c05527ab9b3198",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ol-doinyo-lengai",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "ou cinza.</p></div></div>",
+     "depois": "ou cinza.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Gases do vulcão</h3><p class=\"dw-card-p\">A cratera solta muito gás carbônico, que não tem cor nem cheiro e se junta em buracos e baixadas. Dor de cabeça, tontura, falta de ar e olhos ardendo são sinais de alerta. No topo, fique longe da beirada, do lado em que o vento sopra para a cratera, e não descanse em buracos. Ao primeiro sinal, avise o guia e desça. Quem tem asma ou problema no coração ou no pulmão deve falar com o médico antes.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Malária</h3><p class=\"dw-card-p\">Há malária na Tanzânia em todas as áreas abaixo de 1.800 metros, segundo a CDC, a agência de saúde dos Estados Unidos. Antes de viajar, pergunte ao médico sobre o remédio que previne. Use repelente, manga comprida e mosquiteiro, sobretudo do anoitecer ao amanhecer, que é a hora da subida. Se tiver febre na viagem ou meses depois, procure um médico no mesmo dia e diga onde esteve.</p></div></div>"
+    },
+    {
+     "antes": "de dezembro de 2026.</p>",
+     "depois": "de dezembro de 2026. Perigos naturais e de saúde conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "SafariBookings, preço de 2026</a></p>",
+     "depois": "SafariBookings, preço de 2026</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/publications/volatile-emissions-crater-and-flank-oldoinyo-lengai-volcano-tanzania\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">USGS: o gás carbônico do Ol Doinyo Lengai (1996)</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">USGS, serviço geológico dos EUA: gases de vulcão, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/volcanoes/risk-factors/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, saúde pública dos EUA: gases e cinza de vulcão (25/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/malaria/travelers/country_table/t.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, saúde pública dos EUA: malária na Tanzânia, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC: malária em viagem, sinais e prevenção (edição 2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08768c78c05527ab9b3198",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ol-doinyo-lengai",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "tremors or ash.</p></div></div>",
+     "depois": "tremors or ash.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Volcanic gases</h3><p class='dw-card-p'>The crater gives off a lot of carbon dioxide, which has no colour or smell and collects in hollows and low spots. Headache, dizziness, shortness of breath and stinging eyes are warning signs. At the top, keep away from the edge and on the side where the wind blows towards the crater, and do not rest in hollows. At the first sign, tell the guide and go down. If you have asthma or a heart or lung condition, talk to your doctor first.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Malaria</h3><p class='dw-card-p'>There is malaria in Tanzania in all areas below 1,800 meters, according to the CDC, the US health agency. Before you travel, ask your doctor about preventive medicine. Use repellent, long sleeves and a mosquito net, above all from dusk to dawn, which is when you climb. If you get a fever during the trip or months later, see a doctor the same day and say where you have been.</p></div></div>"
+    },
+    {
+     "antes": "on December 24, 2026.</p>",
+     "depois": "on December 24, 2026. Natural and health hazards checked on December 26, 2026.</p>"
+    },
+    {
+     "antes": "SafariBookings, 2026 price</a></p>",
+     "depois": "SafariBookings, 2026 price</a></p><p class='dw-small'><a href='https://www.usgs.gov/publications/volatile-emissions-crater-and-flank-oldoinyo-lengai-volcano-tanzania' class='dw-link' target='_blank' rel='noopener'>USGS: carbon dioxide from Ol Doinyo Lengai (1996)</a></p><p class='dw-small'><a href='https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure' class='dw-link' target='_blank' rel='noopener'>USGS, US Geological Survey: volcanic gases, consulted on 26/12/2026</a></p><p class='dw-small'><a href='https://www.cdc.gov/volcanoes/risk-factors/index.html' class='dw-link' target='_blank' rel='noopener'>CDC, US public health agency: volcanic gases and ash (25/08/2026)</a></p><p class='dw-small'><a href='https://www.cdc.gov/malaria/travelers/country_table/t.html' class='dw-link' target='_blank' rel='noopener'>CDC, US public health agency: malaria in Tanzania, consulted on 26/12/2026</a></p><p class='dw-small'><a href='https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html' class='dw-link' target='_blank' rel='noopener'>CDC: malaria in travellers, signs and prevention (2026 edition)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08768c78c05527ab9b3198",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ol-doinyo-lengai",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "o ceniza.</p></div></div>",
+     "depois": "o ceniza.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Gases del volcán</h3><p class='dw-card-p'>El cráter suelta mucho dióxido de carbono, que no tiene color ni olor y se acumula en huecos y hondonadas. Dolor de cabeza, mareo, falta de aire y ojos irritados son señales de alerta. Arriba, mantente lejos del borde y en el lado donde el viento sopla hacia el cráter, y no descanses en huecos. A la primera señal, avisa al guía y baja. Si tienes asma o un problema de corazón o de pulmón, habla antes con tu médico.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Malaria</h3><p class='dw-card-p'>Hay malaria en Tanzania en todas las zonas por debajo de 1.800 metros, según los CDC, la agencia de salud de Estados Unidos. Antes de viajar, pregunta a tu médico por el medicamento preventivo. Usa repelente, manga larga y mosquitero, sobre todo del anochecer al amanecer, que es la hora de la subida. Si tienes fiebre en el viaje o meses después, ve al médico ese mismo día y di dónde estuviste.</p></div></div>"
+    },
+    {
+     "antes": "de diciembre de 2026.</p>",
+     "depois": "de diciembre de 2026. Peligros naturales y de salud verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "SafariBookings, precio de 2026</a></p>",
+     "depois": "SafariBookings, precio de 2026</a></p><p class='dw-small'><a href='https://www.usgs.gov/publications/volatile-emissions-crater-and-flank-oldoinyo-lengai-volcano-tanzania' class='dw-link' target='_blank' rel='noopener'>USGS: el dióxido de carbono del Ol Doinyo Lengai (1996)</a></p><p class='dw-small'><a href='https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure' class='dw-link' target='_blank' rel='noopener'>USGS, servicio geológico de EE. UU.: gases volcánicos, consultado el 26/12/2026</a></p><p class='dw-small'><a href='https://www.cdc.gov/volcanoes/risk-factors/index.html' class='dw-link' target='_blank' rel='noopener'>CDC, salud pública de EE. UU.: gases y ceniza de volcán (25/08/2026)</a></p><p class='dw-small'><a href='https://www.cdc.gov/malaria/travelers/country_table/t.html' class='dw-link' target='_blank' rel='noopener'>CDC, salud pública de EE. UU.: malaria en Tanzania, consultado el 26/12/2026</a></p><p class='dw-small'><a href='https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html' class='dw-link' target='_blank' rel='noopener'>CDC: malaria en viajes, señales y prevención (edición 2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b08768c78c05527ab9b3198",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ol-doinyo-lengai",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "de cendre.</p></div></div>",
+     "depois": "de cendre.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Gaz du volcan</h3><p class=\"dw-card-p\">Le cratère dégage beaucoup de dioxyde de carbone, un gaz sans couleur ni odeur qui s’accumule dans les creux. Maux de tête, vertiges, essoufflement et yeux qui piquent sont des signes d’alerte. En haut, restez loin du bord, du côté où le vent souffle vers le cratère, et ne vous reposez pas dans un creux. Au premier signe, prévenez le guide et redescendez. En cas d’asthme ou de maladie du cœur ou des poumons, parlez-en d’abord à votre médecin.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Paludisme</h3><p class=\"dw-card-p\">Il y a du paludisme en Tanzanie dans toutes les zones au-dessous de 1 800 mètres, selon les CDC, l’agence de santé des États-Unis. Avant de partir, interrogez votre médecin sur le traitement préventif. Utilisez un répulsif, des manches longues et une moustiquaire, surtout du crépuscule à l’aube, l’heure de la montée. En cas de fièvre pendant le voyage ou des mois après, consultez le jour même et dites où vous étiez.</p></div></div>"
+    },
+    {
+     "antes": "le 24 décembre 2026.</p>",
+     "depois": "le 24 décembre 2026. Dangers naturels et sanitaires vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "SafariBookings, prix 2026</a></p>",
+     "depois": "SafariBookings, prix 2026</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/publications/volatile-emissions-crater-and-flank-oldoinyo-lengai-volcano-tanzania\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">USGS : le dioxyde de carbone de l’Ol Doinyo Lengai (1996)</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">USGS, service géologique des États-Unis : gaz volcaniques, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/volcanoes/risk-factors/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, santé publique des États-Unis : gaz et cendres volcaniques (25/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/malaria/travelers/country_table/t.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, santé publique des États-Unis : paludisme en Tanzanie, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC : paludisme en voyage, signes et prévention (édition 2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26de5cd5543979ef632a32",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "mount-karthala",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "ambulância no país.</li>",
+     "depois": "ambulância no país.</li><li class=\"ds-li\">Dentro da cratera há fumarolas, saídas de gás quente, e o chão das encostas também solta gás carbônico, que não tem cor nem cheiro. Ele se junta em buracos e baixadas e, em dose alta, mata. Dor de cabeça, tontura, falta de ar e olhos ardendo são sinais de alerta: saia dali na hora e avise o guia. Não desça na cratera sem guia e sem falar com o observatório, e não acampe em baixadas.</li><li class=\"ds-li\">O vulcão também pode explodir com vapor e cinza, como em 1991. Em novembro de 2005, a cinza cobriu boa parte da ilha, e as autoridades avisaram do risco de gás venenoso e pediram que todos ficassem em casa. Se a terra tremer, se ouvir estrondos ou se a fumaça aumentar, desça. Com cinza no ar, cubra o nariz e a boca e fique em lugar fechado.</li><li class=\"ds-li\">Há malária em todo o país, segundo a CDC, a agência de saúde dos Estados Unidos. Antes de viajar, pergunte ao médico sobre o remédio que previne. Use repelente, manga comprida e mosquiteiro, sobretudo do anoitecer ao amanhecer. Se tiver febre na viagem ou meses depois, procure um médico no mesmo dia e diga onde esteve.</li>"
+    },
+    {
+     "antes": "de dezembro de 2026.</p>",
+     "depois": "de dezembro de 2026. Perigos naturais e de saúde conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "partir de M'vouni</a></p>",
+     "depois": "partir de M'vouni</a></p><p class=\"dw-small\"><a href=\"https://meetingorganizer.copernicus.org/EGU23/EGU23-8962.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">União Europeia de Geociências: gases e monitoramento do Karthala (2023)</a></p><p class=\"dw-small\"><a href=\"https://doi.org/10.1007/978-3-642-31395-0_22\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Springer: explosões de vapor no Karthala, como a de 1991</a></p><p class=\"dw-small\"><a href=\"https://www.thenewhumanitarian.org/report/57354/comoros-health-concerns-grow-volcanic-ash-rains-down\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The New Humanitarian: cinza e aviso de gás no Karthala (25/11/2005)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/volcanoes/risk-factors/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, saúde pública dos EUA: gases e cinza de vulcão (25/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">USGS, serviço geológico dos EUA: gases de vulcão, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/malaria/travelers/country_table/c.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC: malária nas Comores, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC: malária em viagem, sinais e prevenção (edição 2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26de5cd5543979ef632a32",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "mount-karthala",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "exist in the country.</li>",
+     "depois": "exist in the country.</li><li class=\"ds-li\">Inside the crater there are fumaroles, vents of hot gas, and the ground on the slopes also gives off carbon dioxide, which has no colour or smell. It collects in hollows and low spots and kills in high doses. Headache, dizziness, shortness of breath and stinging eyes are warning signs: leave at once and tell the guide. Do not go down into the crater without a guide and without checking with the observatory, and do not camp in low spots.</li><li class=\"ds-li\">The volcano can also explode with steam and ash, as in 1991. In November 2005 ash covered much of the island, and officials warned of poisonous gas and asked people to stay indoors. If the ground shakes, if you hear booms or if the smoke grows, go down. With ash in the air, cover your nose and mouth and stay inside.</li><li class=\"ds-li\">There is malaria throughout the country, according to the CDC, the US health agency. Before you travel, ask your doctor about preventive medicine. Use repellent, long sleeves and a mosquito net, above all from dusk to dawn. If you get a fever during the trip or months later, see a doctor the same day and say where you have been.</li>"
+    },
+    {
+     "antes": "on 24 December 2026.</p>",
+     "depois": "on 24 December 2026. Natural and health hazards checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "climb from M'vouni</a></p>",
+     "depois": "climb from M'vouni</a></p><p class=\"dw-small\"><a href=\"https://meetingorganizer.copernicus.org/EGU23/EGU23-8962.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">European Geosciences Union: Karthala’s gases and monitoring (2023)</a></p><p class=\"dw-small\"><a href=\"https://doi.org/10.1007/978-3-642-31395-0_22\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Springer: steam explosions at Karthala, like the one in 1991</a></p><p class=\"dw-small\"><a href=\"https://www.thenewhumanitarian.org/report/57354/comoros-health-concerns-grow-volcanic-ash-rains-down\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The New Humanitarian: ash and gas warning at Karthala (25/11/2005)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/volcanoes/risk-factors/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, US public health agency: volcanic gases and ash (25/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">USGS, US Geological Survey: volcanic gases, consulted on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/malaria/travelers/country_table/c.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC: malaria in the Comoros, consulted on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC: malaria in travellers, signs and prevention (2026 edition)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26de5cd5543979ef632a32",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "mount-karthala",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "ambulancias en el país.</li>",
+     "depois": "ambulancias en el país.</li><li class=\"ds-li\">Dentro del cráter hay fumarolas, salidas de gas caliente, y el suelo de las laderas también suelta dióxido de carbono, que no tiene color ni olor. Se acumula en huecos y hondonadas y, en dosis altas, mata. Dolor de cabeza, mareo, falta de aire y ojos irritados son señales de alerta: sal de allí enseguida y avisa al guía. No bajes al cráter sin guía ni sin hablar con el observatorio, y no acampes en hondonadas.</li><li class=\"ds-li\">El volcán también puede explotar con vapor y ceniza, como en 1991. En noviembre de 2005, la ceniza cubrió buena parte de la isla, y las autoridades avisaron del riesgo de gas venenoso y pidieron quedarse en casa. Si la tierra tiembla, si oyes estruendos o si aumenta el humo, baja. Con ceniza en el aire, cúbrete la nariz y la boca y quédate bajo techo.</li><li class=\"ds-li\">Hay malaria en todo el país, según los CDC, la agencia de salud de Estados Unidos. Antes de viajar, pregunta a tu médico por el medicamento preventivo. Usa repelente, manga larga y mosquitero, sobre todo del anochecer al amanecer. Si tienes fiebre en el viaje o meses después, ve al médico ese mismo día y di dónde estuviste.</li>"
+    },
+    {
+     "antes": "de diciembre de 2026.</p>",
+     "depois": "de diciembre de 2026. Peligros naturales y de salud verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "subida desde M'vouni</a></p>",
+     "depois": "subida desde M'vouni</a></p><p class=\"dw-small\"><a href=\"https://meetingorganizer.copernicus.org/EGU23/EGU23-8962.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Unión Europea de Geociencias: gases y vigilancia del Karthala (2023)</a></p><p class=\"dw-small\"><a href=\"https://doi.org/10.1007/978-3-642-31395-0_22\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Springer: explosiones de vapor en el Karthala, como la de 1991</a></p><p class=\"dw-small\"><a href=\"https://www.thenewhumanitarian.org/report/57354/comoros-health-concerns-grow-volcanic-ash-rains-down\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The New Humanitarian: ceniza y aviso de gas en el Karthala (25/11/2005)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/volcanoes/risk-factors/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, salud pública de EE. UU.: gases y ceniza de volcán (25/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">USGS, servicio geológico de EE. UU.: gases volcánicos, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/malaria/travelers/country_table/c.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC: malaria en las Comoras, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC: malaria en viajes, señales y prevención (edición 2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b26de5cd5543979ef632a32",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "mount-karthala",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "d’ambulances dans le pays.</li>",
+     "depois": "d’ambulances dans le pays.</li><li class=\"ds-li\">Dans le cratère, il y a des fumerolles, des sorties de gaz chaud, et le sol des pentes dégage aussi du dioxyde de carbone, sans couleur ni odeur. Il s’accumule dans les creux et, à forte dose, il tue. Maux de tête, vertiges, essoufflement et yeux qui piquent sont des signes d’alerte : partez aussitôt et prévenez le guide. Ne descendez pas dans le cratère sans guide et sans avis de l’observatoire, et ne campez pas dans un creux.</li><li class=\"ds-li\">Le volcan peut aussi exploser avec de la vapeur et des cendres, comme en 1991. En novembre 2005, la cendre a couvert une grande partie de l’île ; les autorités ont averti d’un risque de gaz toxique et demandé à chacun de rester chez soi. Si la terre tremble, si vous entendez des détonations ou si la fumée augmente, redescendez. Avec de la cendre dans l’air, couvrez-vous le nez et la bouche et restez à l’intérieur.</li><li class=\"ds-li\">Il y a du paludisme dans tout le pays, selon les CDC, l’agence de santé des États-Unis. Avant de partir, interrogez votre médecin sur le traitement préventif. Utilisez un répulsif, des manches longues et une moustiquaire, surtout du crépuscule à l’aube. En cas de fièvre pendant le voyage ou des mois après, consultez le jour même et dites où vous étiez.</li>"
+    },
+    {
+     "antes": "le 24 décembre 2026.</p>",
+     "depois": "le 24 décembre 2026. Dangers naturels et sanitaires vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "l’ascension depuis M’vouni</a></p>",
+     "depois": "l’ascension depuis M’vouni</a></p><p class=\"dw-small\"><a href=\"https://meetingorganizer.copernicus.org/EGU23/EGU23-8962.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Union européenne des géosciences : gaz et surveillance du Karthala (2023)</a></p><p class=\"dw-small\"><a href=\"https://doi.org/10.1007/978-3-642-31395-0_22\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Springer : explosions de vapeur au Karthala, comme celle de 1991</a></p><p class=\"dw-small\"><a href=\"https://www.thenewhumanitarian.org/report/57354/comoros-health-concerns-grow-volcanic-ash-rains-down\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">The New Humanitarian : cendres et alerte au gaz au Karthala (25/11/2005)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/volcanoes/risk-factors/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, santé publique des États-Unis : gaz et cendres volcaniques (25/08/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/volcanic-gases-can-be-harmful-health-vegetation-and-infrastructure\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">USGS, service géologique des États-Unis : gaz volcaniques, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/malaria/travelers/country_table/c.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC : paludisme aux Comores, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/malaria.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC : paludisme en voyage, signes et prévention (édition 2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b22b2c4854014c8df85198d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "soufriere-hills-montserrat",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "autoridades de Montserrat.</li>",
+     "depois": "autoridades de Montserrat.</li><li class=\"ds-li\">O que mais mata é a nuvem ardente, ou fluxo piroclástico: gás, cinza e pedra a centenas de graus, que descem a encosta a mais de 80 km/h. Não dá para fugir dela correndo. O observatório da ilha, o MVO, avisa que ela pode descer a qualquer hora, sem sinal antes, por qualquer lado do vulcão, e chegar a Plymouth. Isso vale mesmo com o perigo no nível 1, o de dezembro de 2026. A defesa é não entrar na zona V.</li><li class=\"ds-li\">Chuva forte solta enxurradas de lama e pedra, chamadas de lahar, que descem o vale do Belham e apagam os caminhos. Não atravesse o vale durante a chuva nem logo depois. Se a água subir ou ouvir um ronco, vá para um lugar alto.</li><li class=\"ds-li\">O vento pode levar cinza e gases até a parte habitada. Eles irritam os olhos e a garganta e são piores para quem tem asma, para crianças e para quem tem problema no coração. Se cair cinza, entre e feche portas e janelas. Na rua, use máscara N95 e óculos fechados. Se a sirene tocar fora do teste do meio-dia, ligue a Rádio Montserrat, em FM 88.3 ou 95.5, e siga as ordens.</li>"
+    },
+    {
+     "antes": "Barcos também não podem entrar nas zonas marítimas sem permissão.",
+     "depois": "Nas zonas marítimas E e W, barcos só podem passar de dia, sem parar (MVO, dezembro de 2026)."
+    },
+    {
+     "antes": "desatualizado, escreva para a WAS.</p>",
+     "depois": "desatualizado, escreva para a WAS. Perigos naturais e de saúde conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "Volcano Observatory</a></p>",
+     "depois": "Volcano Observatory</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/pyroclastic-flows-move-fast-and-destroy-everything-their-path\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">USGS, serviço geológico dos EUA: nuvem ardente, consultado em 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.vulkane.net/blogmobil/soufriere-hills-mit-leicht-erhoehter-seismizitaet/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Vulkane.net: relatório do MVO de 4 a 11/12/2026 (15/12/2026, em alemão)</a></p><p class=\"dw-small\"><a href=\"https://antiguantrumpet.com/?p=16707\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Antiguan Trumpet: aviso do MVO sobre nuvem ardente e enxurrada (02/05/2025)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/volcanoes/risk-factors/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, saúde pública dos EUA: gases e cinza de vulcão (25/08/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b22b2c4854014c8df85198d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "soufriere-hills-montserrat",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "Montserrat authorities.</li>",
+     "depois": "Montserrat authorities.</li><li class=\"ds-li\">The biggest killer is the pyroclastic flow: gas, ash and rock at hundreds of degrees, racing down the slope at more than 80 km/h. You cannot outrun it. The island’s observatory, the MVO, warns that one can come down at any time, without warning, on any side of the volcano, and reach Plymouth. That holds even at hazard level 1, the level in December 2026. The defence is to stay out of zone V.</li><li class=\"ds-li\">Heavy rain sets off torrents of mud and rock, called lahars, which run down the Belham valley and wipe out the tracks. Do not cross the valley during rain or just after it. If the water rises or you hear a rumble, get to high ground.</li><li class=\"ds-li\">Wind can carry ash and gases to the inhabited part of the island. They irritate eyes and throat and are worse for people with asthma, for children and for anyone with a heart condition. If ash falls, go inside and close doors and windows. Outdoors, wear an N95 mask and goggles. If the siren sounds at any time other than the midday test, tune in to Radio Montserrat, on FM 88.3 or 95.5, and follow the orders.</li>"
+    },
+    {
+     "antes": "Boats may not enter the maritime zones without permission either.",
+     "depois": "In maritime zones E and W, boats may only pass through in daylight, without stopping (MVO, December 2026)."
+    },
+    {
+     "antes": "of date, write to WAS.</p>",
+     "depois": "of date, write to WAS. Natural and health hazards checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "Volcano Observatory</a></p>",
+     "depois": "Volcano Observatory</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/pyroclastic-flows-move-fast-and-destroy-everything-their-path\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">USGS, US Geological Survey: pyroclastic flows, consulted on 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.vulkane.net/blogmobil/soufriere-hills-mit-leicht-erhoehter-seismizitaet/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Vulkane.net: MVO report for 4 to 11/12/2026 (15/12/2026, in German)</a></p><p class=\"dw-small\"><a href=\"https://antiguantrumpet.com/?p=16707\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Antiguan Trumpet: MVO warning on pyroclastic flows and mudflows (02/05/2025)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/volcanoes/risk-factors/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, US public health agency: volcanic gases and ash (25/08/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b22b2c4854014c8df85198d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "soufriere-hills-montserrat",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "autoridades de Montserrat.</li>",
+     "depois": "autoridades de Montserrat.</li><li class=\"ds-li\">Lo que más mata es el flujo piroclástico, o nube ardiente: gas, ceniza y roca a cientos de grados que bajan por la ladera a más de 80 km/h. No se puede escapar corriendo. El observatorio de la isla, el MVO, avisa de que puede bajar a cualquier hora, sin señal previa, por cualquier lado del volcán, y llegar a Plymouth. Eso vale incluso con el peligro en el nivel 1, el de diciembre de 2026. La defensa es no entrar en la zona V.</li><li class=\"ds-li\">La lluvia fuerte provoca torrentes de lodo y piedras, llamados lahares, que bajan por el valle del Belham y borran los caminos. No cruce el valle durante la lluvia ni justo después. Si el agua sube u oye un rugido, vaya a un lugar alto.</li><li class=\"ds-li\">El viento puede llevar ceniza y gases hasta la parte habitada. Irritan los ojos y la garganta y son peores para quien tiene asma, para los niños y para quien tiene un problema de corazón. Si cae ceniza, entre y cierre puertas y ventanas. En la calle, use mascarilla N95 y gafas cerradas. Si la sirena suena fuera de la prueba del mediodía, ponga Radio Montserrat, en FM 88.3 o 95.5, y siga las órdenes.</li>"
+    },
+    {
+     "antes": "Los barcos tampoco pueden entrar en las zonas marítimas sin permiso.",
+     "depois": "En las zonas marítimas E y W, los barcos solo pueden pasar de día, sin parar (MVO, diciembre de 2026)."
+    },
+    {
+     "antes": "desactualizado, escriba a la WAS.</p>",
+     "depois": "desactualizado, escriba a la WAS. Peligros naturales y de salud verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "Volcano Observatory</a></p>",
+     "depois": "Volcano Observatory</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/pyroclastic-flows-move-fast-and-destroy-everything-their-path\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">USGS, servicio geológico de EE. UU.: flujos piroclásticos, consultado el 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.vulkane.net/blogmobil/soufriere-hills-mit-leicht-erhoehter-seismizitaet/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Vulkane.net: informe del MVO del 4 al 11/12/2026 (15/12/2026, en alemán)</a></p><p class=\"dw-small\"><a href=\"https://antiguantrumpet.com/?p=16707\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Antiguan Trumpet: aviso del MVO sobre flujos piroclásticos y de lodo (02/05/2025)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/volcanoes/risk-factors/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, salud pública de EE. UU.: gases y ceniza de volcán (25/08/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b22b2c4854014c8df85198d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "soufriere-hills-montserrat",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "autorités de Montserrat.</li>",
+     "depois": "autorités de Montserrat.</li><li class=\"ds-li\">Ce qui tue le plus, c’est la nuée ardente, ou coulée pyroclastique : du gaz, de la cendre et des roches à des centaines de degrés, qui dévalent la pente à plus de 80 km/h. On ne peut pas la fuir en courant. L’observatoire de l’île, le MVO, avertit qu’elle peut descendre à tout moment, sans signe avant-coureur, sur n’importe quel flanc du volcan, et atteindre Plymouth. C’est vrai même au niveau de danger 1, celui de décembre 2026. La défense, c’est de ne pas entrer dans la zone V.</li><li class=\"ds-li\">Les fortes pluies déclenchent des torrents de boue et de pierres, appelés lahars, qui descendent la vallée de Belham et effacent les pistes. Ne traversez pas la vallée pendant la pluie ni juste après. Si l’eau monte ou si vous entendez un grondement, gagnez un point haut.</li><li class=\"ds-li\">Le vent peut porter la cendre et les gaz jusqu’à la partie habitée. Ils irritent les yeux et la gorge et sont pires pour les personnes asthmatiques, les enfants et les cardiaques. Si de la cendre tombe, rentrez et fermez portes et fenêtres. Dehors, portez un masque N95 et des lunettes étanches. Si la sirène sonne en dehors du test de midi, écoutez Radio Montserrat, sur FM 88.3 ou 95.5, et suivez les consignes.</li>"
+    },
+    {
+     "antes": "Les bateaux ne peuvent pas non plus entrer dans les zones maritimes sans permission.",
+     "depois": "Dans les zones maritimes E et W, les bateaux ne peuvent passer que de jour, sans s’arrêter (MVO, décembre 2026)."
+    },
+    {
+     "antes": "périmée, écrivez à la WAS.</p>",
+     "depois": "périmée, écrivez à la WAS. Dangers naturels et sanitaires vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "Volcano Observatory</a></p>",
+     "depois": "Volcano Observatory</a></p><p class=\"dw-small\"><a href=\"https://www.usgs.gov/programs/vhp/pyroclastic-flows-move-fast-and-destroy-everything-their-path\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">USGS, service géologique des États-Unis : nuées ardentes, consulté le 26/12/2026</a></p><p class=\"dw-small\"><a href=\"https://www.vulkane.net/blogmobil/soufriere-hills-mit-leicht-erhoehter-seismizitaet/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Vulkane.net : rapport du MVO du 4 au 11/12/2026 (15/12/2026, en allemand)</a></p><p class=\"dw-small\"><a href=\"https://antiguantrumpet.com/?p=16707\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Antiguan Trumpet : avis du MVO sur les nuées ardentes et les coulées de boue (02/05/2025)</a></p><p class=\"dw-small\"><a href=\"https://www.cdc.gov/volcanoes/risk-factors/index.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">CDC, santé publique des États-Unis : gaz et cendres volcaniques (25/08/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09d920111c6a49eae32b66",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "gasherbrum-i",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "momento.</p></div></div>",
+     "depois": "momento.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Avalanche</h3><p class=\"dw-card-p\">Avalanche mata no Gasherbrum I e nos vizinhos. O Clube Alpino Americano conta que, nos anos 1980, uma delas arrastou quatro militares paquistaneses por uns 500 metros, e ninguém foi achado vivo. Em 30 de julho de 2026, outra matou dez pessoas no Broad Peak, ao lado, depois de dias de neve forte. Neve nova, vento e calor aumentam o risco. Se nevou muito, espere no acampamento, e não monte barraca nem pare embaixo de encosta com neve.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Fendas na rota do cume</h3><p class=\"dw-card-p\">Entre o campo-base e o passo Gasherbrum La, a geleira tem muitas fendas, rachaduras fundas que a neve esconde. Em 2007, uma queda dessas matou um alpinista francês entre os campos 1 e 2. O sol enfraquece as pontes de neve. Cruze de noite ou bem cedo, sempre encordado, e saiba tirar um colega da fenda.</p></div></div>"
+    },
+    {
+     "antes": "de dezembro de 2026.</p>",
+     "depois": "de dezembro de 2026. Perigos naturais e de saúde conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "disputa sobre as taxas</a></p>",
+     "depois": "disputa sobre as taxas</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/gasherbrum-i-a-climbers-guide/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb: a rota do Gasherbrum I, com fendas e avalanche (30/06/2021)</a></p><p class=\"dw-small\"><a href=\"https://publications.americanalpineclub.org/articles/12198824602/Asia-Pakistan-Gasherbrum-I-Hidden-Peak-Attempts-and-Tragedy\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Clube Alpino Americano: avalanche no Gasherbrum I (1988)</a></p><p class=\"dw-small\"><a href=\"https://www.alanarnette.com/2026/08/22/karakorum-2026-season-wrap-up/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Alan Arnette: a avalanche do Broad Peak e a temporada de 2026 (22/08/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09d920111c6a49eae32b66",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "gasherbrum-i",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "best time.</p></div></div>",
+     "depois": "best time.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Avalanches</h3><p class=\"dw-card-p\">Avalanches kill on Gasherbrum I and its neighbours. The American Alpine Club tells how, in the 1980s, one dragged four Pakistani soldiers for some 500 metres, and nobody was found alive. On 30 July 2026 another killed ten people on nearby Broad Peak, after days of heavy snow. New snow, wind and warmth raise the risk. After heavy snow, wait in camp, and do not pitch a tent or stop below a snowy slope.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Crevasses on the summit route</h3><p class=\"dw-card-p\">Between base camp and the Gasherbrum La pass, the glacier has many crevasses, deep cracks that snow hides. In 2007 a fall into one killed a French climber between camps 1 and 2. The sun weakens the snow bridges. Cross at night or very early, always roped, and know how to pull a partner out of a crevasse.</p></div></div>"
+    },
+    {
+     "antes": "on 24 December 2026.</p>",
+     "depois": "on 24 December 2026. Natural and health hazards checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "dispute over fees</a></p>",
+     "depois": "dispute over fees</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/gasherbrum-i-a-climbers-guide/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb: the Gasherbrum I route, with crevasses and avalanches (30/06/2021)</a></p><p class=\"dw-small\"><a href=\"https://publications.americanalpineclub.org/articles/12198824602/Asia-Pakistan-Gasherbrum-I-Hidden-Peak-Attempts-and-Tragedy\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">American Alpine Club: avalanche on Gasherbrum I (1988)</a></p><p class=\"dw-small\"><a href=\"https://www.alanarnette.com/2026/08/22/karakorum-2026-season-wrap-up/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Alan Arnette: the Broad Peak avalanche and the 2026 season (22/08/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09d920111c6a49eae32b66",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "gasherbrum-i",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "momento.</p></div></div>",
+     "depois": "momento.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Avalanchas</h3><p class=\"dw-card-p\">Las avalanchas matan en el Gasherbrum I y en sus vecinos. El Club Alpino Americano cuenta que, en los años ochenta, una arrastró a cuatro militares paquistaníes unos 500 metros, y no se encontró a nadie con vida. El 30 de julio de 2026, otra mató a diez personas en el Broad Peak, al lado, tras días de nieve fuerte. La nieve nueva, el viento y el calor aumentan el riesgo. Si ha nevado mucho, espera en el campamento, y no montes la tienda ni te pares debajo de una ladera con nieve.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Grietas en la ruta a la cumbre</h3><p class=\"dw-card-p\">Entre el campo base y el paso Gasherbrum La, el glaciar tiene muchas grietas profundas que la nieve oculta. En 2007, una caída así mató a un alpinista francés entre los campos 1 y 2. El sol debilita los puentes de nieve. Cruza de noche o muy temprano, siempre encordado, y aprende a sacar a un compañero de una grieta.</p></div></div>"
+    },
+    {
+     "antes": "de diciembre de 2026.</p>",
+     "depois": "de diciembre de 2026. Peligros naturales y de salud verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "disputa sobre las tasas</a></p>",
+     "depois": "disputa sobre las tasas</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/gasherbrum-i-a-climbers-guide/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb: la ruta del Gasherbrum I, con grietas y avalanchas (30/06/2021)</a></p><p class=\"dw-small\"><a href=\"https://publications.americanalpineclub.org/articles/12198824602/Asia-Pakistan-Gasherbrum-I-Hidden-Peak-Attempts-and-Tragedy\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Club Alpino Americano: avalancha en el Gasherbrum I (1988)</a></p><p class=\"dw-small\"><a href=\"https://www.alanarnette.com/2026/08/22/karakorum-2026-season-wrap-up/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Alan Arnette: la avalancha del Broad Peak y la temporada de 2026 (22/08/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09d920111c6a49eae32b66",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "gasherbrum-i",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "meilleur moment.</p></div></div>",
+     "depois": "meilleur moment.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Avalanches</h3><p class=\"dw-card-p\">Les avalanches tuent au Gasherbrum I et chez ses voisins. L’American Alpine Club raconte que, dans les années 1980, l’une d’elles a emporté quatre militaires pakistanais sur environ 500 mètres, et personne n’a été retrouvé vivant. Le 30 juillet 2026, une autre a tué dix personnes au Broad Peak, juste à côté, après des jours de fortes chutes de neige. La neige fraîche, le vent et la chaleur augmentent le risque. S’il a beaucoup neigé, attendez au camp ; ne plantez pas la tente et ne vous arrêtez pas sous une pente enneigée.</p></div></div><div class=\"ds-card\"><div class=\"ds-card-body\"><h3 class=\"dw-card-h\">Crevasses sur la voie du sommet</h3><p class=\"dw-card-p\">Entre le camp de base et le col Gasherbrum La, le glacier a beaucoup de crevasses, des fentes profondes que la neige cache. En 2007, une chute dans l’une d’elles a tué un alpiniste français entre les camps 1 et 2. Le soleil fragilise les ponts de neige. Traversez de nuit ou très tôt, toujours encordé, et sachez sortir un compagnon d’une crevasse.</p></div></div>"
+    },
+    {
+     "antes": "le 24 décembre 2026.</p>",
+     "depois": "le 24 décembre 2026. Dangers naturels et sanitaires vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "sur les redevances</a></p>",
+     "depois": "sur les redevances</a></p><p class=\"dw-small\"><a href=\"https://explorersweb.com/gasherbrum-i-a-climbers-guide/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">ExplorersWeb : la voie du Gasherbrum I, crevasses et avalanches (30/06/2021)</a></p><p class=\"dw-small\"><a href=\"https://publications.americanalpineclub.org/articles/12198824602/Asia-Pakistan-Gasherbrum-I-Hidden-Peak-Attempts-and-Tragedy\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">American Alpine Club : avalanche au Gasherbrum I (1988)</a></p><p class=\"dw-small\"><a href=\"https://www.alanarnette.com/2026/08/22/karakorum-2026-season-wrap-up/\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Alan Arnette : l’avalanche du Broad Peak et la saison 2026 (22/08/2026)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085441e3b88aa276549b2f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "sagarmatha-national-park",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "e gorro.</p></div></div>",
+     "depois": "e gorro.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Avalanche e queda de pedra</h3><p class='dw-card-p'>Acima de 3.000 metros há risco de avalanche, deslizamento e queda de pedra, avisa o governo britânico. Em 2015, um terremoto soltou uma avalanche que matou 18 pessoas no campo-base do Everest. No fim de outubro de 2026, com previsão de muita neve, o Departamento de Turismo pediu que ninguém seguisse para as partes altas. Veja a previsão todo dia. Se nevar muito, espere na vila até o guia liberar. Não pare embaixo de paredões e não ande sobre geleira sem guia: há fendas, rachaduras fundas que a neve esconde.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Cheia de lago glacial</h3><p class='dw-card-p'>Em 16 de agosto de 2024, pedras caíram num lago de geleira acima de Thame e dois lagos transbordaram. A água atingiu casas, a escola e o posto de saúde da vila. Ninguém morreu, em parte porque era dia. Se ouvir um estrondo no alto do vale ou vir o rio subir ou escurecer de repente, saia da margem e suba a encosta.</p></div></div>"
+    },
+    {
+     "antes": "Langtang, em 25 de dezembro.</p>",
+     "depois": "Langtang, em 25 de dezembro. Perigos naturais e de saúde conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "Syafrubesi em obras</a></p>",
+     "depois": "Syafrubesi em obras</a></p><p class='dw-small'><a href='https://thehimalayantimes.com/nepal/dot-warns-trekkers-and-climbers-of-snowstorm-avalanche-risks' class='dw-link' target='_blank' rel='noopener'>The Himalayan Times: aviso de neve e avalanche do Departamento de Turismo (29/10/2026)</a></p><p class='dw-small'><a href='https://www.voanews.com/a/nepalis-demand-safeguards-a-decade-after-deadly-everest-disaster/7570251.html' class='dw-link' target='_blank' rel='noopener'>VOA: as avalanches de 2014 e 2015 no Everest (2024)</a></p><p class='dw-small'><a href='https://www.dhakatribune.com/world/south-asia/394028/study-everest-region-a-hotspot-of' class='dw-link' target='_blank' rel='noopener'>Dhaka Tribune: estudo do ICIMOD sobre a cheia de Thame (2025)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085441e3b88aa276549b2f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "sagarmatha-national-park",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "warm hat.</p></div></div>",
+     "depois": "warm hat.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Avalanches and rockfall</h3><p class='dw-card-p'>Above 3,000 meters there is a risk of avalanches, landslides and rockfall, the UK government warns. In 2015 an earthquake set off an avalanche that killed 18 people at Everest Base Camp. In late October 2026, with heavy snow forecast, the Tourism Department asked people not to go on to the higher areas. Check the forecast every day. If it snows hard, wait in the village until the guide says it is safe. Do not stop below cliffs, and do not walk on a glacier without a guide: there are crevasses, deep cracks that snow hides.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Glacial lake flood</h3><p class='dw-card-p'>On August 16, 2024, rocks fell into a glacial lake above Thame and two lakes burst. The water hit houses, the school and the health post in the village. Nobody died, partly because it was daytime. If you hear a roar up the valley, or see the river rise or darken suddenly, leave the bank and climb the slope.</p></div></div>"
+    },
+    {
+     "antes": "Langtang, on December 25.</p>",
+     "depois": "Langtang, on December 25. Natural and health hazards checked on December 26, 2026.</p>"
+    },
+    {
+     "antes": "under construction</a></p>",
+     "depois": "under construction</a></p><p class='dw-small'><a href='https://thehimalayantimes.com/nepal/dot-warns-trekkers-and-climbers-of-snowstorm-avalanche-risks' class='dw-link' target='_blank' rel='noopener'>The Himalayan Times: Tourism Department warning on snow and avalanches (29/10/2026)</a></p><p class='dw-small'><a href='https://www.voanews.com/a/nepalis-demand-safeguards-a-decade-after-deadly-everest-disaster/7570251.html' class='dw-link' target='_blank' rel='noopener'>VOA: the 2014 and 2015 avalanches on Everest (2024)</a></p><p class='dw-small'><a href='https://www.dhakatribune.com/world/south-asia/394028/study-everest-region-a-hotspot-of' class='dw-link' target='_blank' rel='noopener'>Dhaka Tribune: ICIMOD study on the Thame flood (2025)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085441e3b88aa276549b2f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "sagarmatha-national-park",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "y gorro.</p></div></div>",
+     "depois": "y gorro.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Avalanchas y caída de piedras</h3><p class='dw-card-p'>Por encima de 3.000 metros hay riesgo de avalanchas, deslizamientos y caída de piedras, avisa el Gobierno británico. En 2015, un terremoto soltó una avalancha que mató a 18 personas en el campo base del Everest. A finales de octubre de 2026, con previsión de mucha nieve, el Departamento de Turismo pidió no seguir hacia las zonas altas. Mira la previsión cada día. Si nieva mucho, espera en la aldea hasta que el guía dé el visto bueno. No te pares debajo de paredes ni camines sobre un glaciar sin guía: hay grietas profundas que la nieve oculta.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Crecida de lago glaciar</h3><p class='dw-card-p'>El 16 de agosto de 2024 cayeron rocas en un lago glaciar por encima de Thame y se desbordaron dos lagos. El agua golpeó casas, la escuela y el puesto de salud de la aldea. No murió nadie, en parte porque era de día. Si oyes un estruendo valle arriba o ves que el río sube o se oscurece de golpe, aléjate de la orilla y sube por la ladera.</p></div></div>"
+    },
+    {
+     "antes": "Langtang, el 25 de diciembre.</p>",
+     "depois": "Langtang, el 25 de diciembre. Peligros naturales y de salud verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "Syafrubesi en obras</a></p>",
+     "depois": "Syafrubesi en obras</a></p><p class='dw-small'><a href='https://thehimalayantimes.com/nepal/dot-warns-trekkers-and-climbers-of-snowstorm-avalanche-risks' class='dw-link' target='_blank' rel='noopener'>The Himalayan Times: aviso de nieve y avalanchas del Departamento de Turismo (29/10/2026)</a></p><p class='dw-small'><a href='https://www.voanews.com/a/nepalis-demand-safeguards-a-decade-after-deadly-everest-disaster/7570251.html' class='dw-link' target='_blank' rel='noopener'>VOA: las avalanchas de 2014 y 2015 en el Everest (2024)</a></p><p class='dw-small'><a href='https://www.dhakatribune.com/world/south-asia/394028/study-everest-region-a-hotspot-of' class='dw-link' target='_blank' rel='noopener'>Dhaka Tribune: estudio del ICIMOD sobre la crecida de Thame (2025)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b085441e3b88aa276549b2f",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "sagarmatha-national-park",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "un bonnet.</p></div></div>",
+     "depois": "un bonnet.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Avalanches et chutes de pierres</h3><p class='dw-card-p'>Au-dessus de 3 000 mètres, il y a un risque d’avalanche, de glissement de terrain et de chute de pierres, avertit le gouvernement britannique. En 2015, un séisme a déclenché une avalanche qui a tué 18 personnes au camp de base de l’Everest. Fin octobre 2026, alors que de fortes neiges étaient annoncées, le Département du tourisme a demandé de ne pas monter vers les zones hautes. Regardez la météo chaque jour. S’il neige beaucoup, attendez au village que le guide donne le feu vert. Ne vous arrêtez pas sous des parois et ne marchez pas sur un glacier sans guide : il y a des crevasses, des fentes profondes que la neige cache.</p></div></div><div class='ds-card'><div class='ds-card-body'><h3 class='dw-card-h'>Crue de lac glaciaire</h3><p class='dw-card-p'>Le 16 août 2024, des rochers sont tombés dans un lac glaciaire au-dessus de Thame et deux lacs ont débordé. L’eau a frappé des maisons, l’école et le poste de santé du village. Personne n’est mort, en partie parce qu’il faisait jour. Si vous entendez un grondement en haut de la vallée ou voyez la rivière monter ou s’assombrir d’un coup, quittez la rive et montez sur la pente.</p></div></div>"
+    },
+    {
+     "antes": "Langtang, le 25 décembre.</p>",
+     "depois": "Langtang, le 25 décembre. Dangers naturels et sanitaires vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "Syafrubesi en travaux</a></p>",
+     "depois": "Syafrubesi en travaux</a></p><p class='dw-small'><a href='https://thehimalayantimes.com/nepal/dot-warns-trekkers-and-climbers-of-snowstorm-avalanche-risks' class='dw-link' target='_blank' rel='noopener'>The Himalayan Times : alerte neige et avalanches du Département du tourisme (29/10/2026)</a></p><p class='dw-small'><a href='https://www.voanews.com/a/nepalis-demand-safeguards-a-decade-after-deadly-everest-disaster/7570251.html' class='dw-link' target='_blank' rel='noopener'>VOA : les avalanches de 2014 et 2015 à l’Everest (2024)</a></p><p class='dw-small'><a href='https://www.dhakatribune.com/world/south-asia/394028/study-everest-region-a-hotspot-of' class='dw-link' target='_blank' rel='noopener'>Dhaka Tribune : étude de l’ICIMOD sur la crue de Thame (2025)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d71c8e43fc49456282b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "fish-river-canyon",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "não dependem disso.</li>",
+     "depois": "não dependem disso.</li><li class=\"ds-li\">O calor no fundo do cânion mata. No verão chega a uns 48 °C de dia e 30 °C à noite, e por isso a trilha fecha. Mesmo na temporada, ande cedo e pare na sombra das 10h às 16h. Leve toda a água de que precisa e coma algo salgado. Dor de cabeça, enjoo, tontura ou confusão são sinais de alerta: pare, vá para a sombra, molhe o corpo e não deixe a pessoa sozinha.</li><li class=\"ds-li\">O rio pode encher de repente, mesmo com chuva longe dali: há represas rio acima, e a água que elas soltam chega ao cânion. Em junho de 2026, 96 caminhantes ficaram presos e foram retirados, parte deles de helicóptero. Em fevereiro de 2019, uma enxurrada em Hobas afogou um funcionário que dormia numa barraca. Não acampe no leito do rio nem em canal seco. Se a água subir ou ficar barrenta, vá para um lugar alto e espere. Não atravesse.</li>"
+    },
+    {
+     "antes": "Em 2026 a trilha só abriu em 17 de julho, porque o rio estava alto.",
+     "depois": "Em 2026 a trilha só abriu em 15 de maio, fechou em 21 de junho porque o rio subiu e reabriu em 17 de julho."
+    },
+    {
+     "antes": "desatualizado, escreva para a WAS.</p>",
+     "depois": "desatualizado, escreva para a WAS. Perigos naturais e de saúde conferidos em 26 de dezembro de 2026.</p>"
+    },
+    {
+     "antes": "posição do mirante</a></p>",
+     "depois": "posição do mirante</a></p><p class=\"dw-small\"><a href=\"https://www.embassyofnamibia.fr/perch/resources/pdf/ai-ais-fact-sheet-fishriver-2.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Embaixada da Namíbia na França: ficha da trilha, com o calor do verão</a></p><p class=\"dw-small\"><a href=\"https://home.nps.gov/grca/planyourvisit/hike-smart.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, parques dos EUA: caminhar no calor de um cânion (26/06/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/grca/learn/news/grand-canyon-national-park-warns-hikers-to-avoid-the-inner-canyon-between-10-a-m-and-4-p-m.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS: sinais do mal do calor (18/06/2026)</a></p><p class=\"dw-small\"><a href=\"https://allafrica.com/stories/202606230477.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AllAfrica: 96 caminhantes retirados do cânion (23/06/2026)</a></p><p class=\"dw-small\"><a href=\"https://umhambi.blogspot.com/2026/05/fish-river-canyon-hiking-trail-reopens.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Umhambi: a trilha abriu em 15 de maio (15/05/2026)</a></p><p class=\"dw-small\"><a href=\"https://travelnews.africa/news-single.html?id=17811\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Travel News Africa: a trilha fechou em 21 de junho de 2026</a></p><p class=\"dw-small\"><a href=\"https://namibiansun.com/news/hobas-opens-in-time-for-hiking-season2019-05-22\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Namibian Sun: a enxurrada em Hobas (22/05/2019)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d71c8e43fc49456282b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "fish-river-canyon",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "do not depend on it.</li>",
+     "depois": "do not depend on it.</li><li class=\"ds-li\">The heat at the bottom of the canyon kills. In summer it reaches about 48 °C by day and 30 °C at night, which is why the trail closes. Even in season, walk early and rest in the shade from 10am to 4pm. Carry all the water you need and eat something salty. Headache, nausea, dizziness or confusion are warning signs: stop, get into the shade, wet the body and do not leave the person alone.</li><li class=\"ds-li\">The river can flood suddenly, even when the rain falls far away: there are dams upstream, and the water they release reaches the canyon. In June 2026, 96 hikers were trapped and taken out, some of them by helicopter. In February 2019 a flash flood at Hobas drowned a staff member sleeping in a tent. Do not camp in the river bed or in a dry channel. If the water rises or turns muddy, get to high ground and wait. Do not cross.</li>"
+    },
+    {
+     "antes": "In 2026 the trail opened only on 17 July, because the river was high.",
+     "depois": "In 2026 the trail opened only on 15 May, closed on 21 June because the river rose, and reopened on 17 July."
+    },
+    {
+     "antes": "of date, write to WAS.</p>",
+     "depois": "of date, write to WAS. Natural and health hazards checked on 26 December 2026.</p>"
+    },
+    {
+     "antes": "of the viewpoint</a></p>",
+     "depois": "of the viewpoint</a></p><p class=\"dw-small\"><a href=\"https://www.embassyofnamibia.fr/perch/resources/pdf/ai-ais-fact-sheet-fishriver-2.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Embassy of Namibia in France: trail fact sheet, with summer heat</a></p><p class=\"dw-small\"><a href=\"https://home.nps.gov/grca/planyourvisit/hike-smart.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, US national parks: hiking in canyon heat (26/06/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/grca/learn/news/grand-canyon-national-park-warns-hikers-to-avoid-the-inner-canyon-between-10-a-m-and-4-p-m.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS: signs of heat illness (18/06/2026)</a></p><p class=\"dw-small\"><a href=\"https://allafrica.com/stories/202606230477.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AllAfrica: 96 hikers taken out of the canyon (23/06/2026)</a></p><p class=\"dw-small\"><a href=\"https://umhambi.blogspot.com/2026/05/fish-river-canyon-hiking-trail-reopens.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Umhambi: the trail opened on 15 May (15/05/2026)</a></p><p class=\"dw-small\"><a href=\"https://travelnews.africa/news-single.html?id=17811\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Travel News Africa: the trail closed on 21 June 2026</a></p><p class=\"dw-small\"><a href=\"https://namibiansun.com/news/hobas-opens-in-time-for-hiking-season2019-05-22\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Namibian Sun: the flash flood at Hobas (22/05/2019)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d71c8e43fc49456282b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "fish-river-canyon",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "no dependen de eso.</li>",
+     "depois": "no dependen de eso.</li><li class=\"ds-li\">El calor en el fondo del cañón mata. En verano llega a unos 48 °C de día y 30 °C de noche, y por eso la ruta cierra. Incluso en temporada, camina temprano y descansa a la sombra de las 10 a las 16 h. Lleva toda el agua que necesites y come algo salado. Dolor de cabeza, náuseas, mareo o confusión son señales de alerta: detente, ve a la sombra, moja el cuerpo y no dejes sola a la persona.</li><li class=\"ds-li\">El río puede crecer de golpe, aunque la lluvia caiga lejos: hay presas río arriba, y el agua que sueltan llega al cañón. En junio de 2026, 96 caminantes quedaron atrapados y fueron evacuados, parte de ellos en helicóptero. En febrero de 2019, una riada en Hobas ahogó a un empleado que dormía en una tienda. No acampes en el lecho del río ni en un cauce seco. Si el agua sube o se enturbia, ve a un lugar alto y espera. No cruces.</li>"
+    },
+    {
+     "antes": "En 2026 la ruta no abrió hasta el 17 de julio, porque el río iba alto.",
+     "depois": "En 2026 la ruta no abrió hasta el 15 de mayo, cerró el 21 de junio porque subió el río y reabrió el 17 de julio."
+    },
+    {
+     "antes": "desactualizado, escribe a la WAS.</p>",
+     "depois": "desactualizado, escribe a la WAS. Peligros naturales y de salud verificados el 26 de diciembre de 2026.</p>"
+    },
+    {
+     "antes": "posición del mirador</a></p>",
+     "depois": "posición del mirador</a></p><p class=\"dw-small\"><a href=\"https://www.embassyofnamibia.fr/perch/resources/pdf/ai-ais-fact-sheet-fishriver-2.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Embajada de Namibia en Francia: ficha de la ruta, con el calor del verano</a></p><p class=\"dw-small\"><a href=\"https://home.nps.gov/grca/planyourvisit/hike-smart.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, parques de EE. UU.: caminar con el calor de un cañón (26/06/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/grca/learn/news/grand-canyon-national-park-warns-hikers-to-avoid-the-inner-canyon-between-10-a-m-and-4-p-m.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS: señales de la enfermedad por calor (18/06/2026)</a></p><p class=\"dw-small\"><a href=\"https://allafrica.com/stories/202606230477.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AllAfrica: 96 caminantes evacuados del cañón (23/06/2026)</a></p><p class=\"dw-small\"><a href=\"https://umhambi.blogspot.com/2026/05/fish-river-canyon-hiking-trail-reopens.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Umhambi: la ruta abrió el 15 de mayo (15/05/2026)</a></p><p class=\"dw-small\"><a href=\"https://travelnews.africa/news-single.html?id=17811\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Travel News Africa: la ruta cerró el 21 de junio de 2026</a></p><p class=\"dw-small\"><a href=\"https://namibiansun.com/news/hobas-opens-in-time-for-hiking-season2019-05-22\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Namibian Sun: la riada en Hobas (22/05/2019)</a></p>"
+    }
+   ]
+  },
+  {
+   "id": "6b2c2d71c8e43fc49456282b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "fish-river-canyon",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-26T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "n’en dépendent pas.</li>",
+     "depois": "n’en dépendent pas.</li><li class=\"ds-li\">La chaleur au fond du canyon tue. L’été, il fait jusqu’à 48 °C environ le jour et 30 °C la nuit, et c’est pour cela que le sentier ferme. Même en saison, marchez tôt et reposez-vous à l’ombre de 10 h à 16 h. Emportez toute l’eau nécessaire et mangez salé. Maux de tête, nausées, vertiges ou confusion sont des signes d’alerte : arrêtez-vous, mettez-vous à l’ombre, mouillez le corps et ne laissez pas la personne seule.</li><li class=\"ds-li\">La rivière peut monter d’un coup, même quand la pluie tombe loin : il y a des barrages en amont, et l’eau qu’ils lâchent arrive dans le canyon. En juin 2026, 96 marcheurs ont été bloqués puis évacués, une partie en hélicoptère. En février 2019, une crue éclair à Hobas a noyé un employé qui dormait sous une tente. Ne campez pas dans le lit de la rivière ni dans un chenal à sec. Si l’eau monte ou devient boueuse, gagnez un point haut et attendez. Ne traversez pas.</li>"
+    },
+    {
+     "antes": "En 2026, le sentier n’a ouvert que le 17 juillet, parce que la rivière était haute.",
+     "depois": "En 2026, le sentier n’a ouvert que le 15 mai, a fermé le 21 juin parce que la rivière montait et a rouvert le 17 juillet."
+    },
+    {
+     "antes": "périmée, écrivez à la WAS.</p>",
+     "depois": "périmée, écrivez à la WAS. Dangers naturels et sanitaires vérifiés le 26 décembre 2026.</p>"
+    },
+    {
+     "antes": "position du belvédère</a></p>",
+     "depois": "position du belvédère</a></p><p class=\"dw-small\"><a href=\"https://www.embassyofnamibia.fr/perch/resources/pdf/ai-ais-fact-sheet-fishriver-2.pdf\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Ambassade de Namibie en France : fiche du sentier, avec la chaleur de l’été</a></p><p class=\"dw-small\"><a href=\"https://home.nps.gov/grca/planyourvisit/hike-smart.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS, parcs des États-Unis : marcher dans la chaleur d’un canyon (26/06/2026)</a></p><p class=\"dw-small\"><a href=\"https://www.nps.gov/grca/learn/news/grand-canyon-national-park-warns-hikers-to-avoid-the-inner-canyon-between-10-a-m-and-4-p-m.htm\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">NPS : signes du coup de chaleur (18/06/2026)</a></p><p class=\"dw-small\"><a href=\"https://allafrica.com/stories/202606230477.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">AllAfrica : 96 marcheurs évacués du canyon (23/06/2026)</a></p><p class=\"dw-small\"><a href=\"https://umhambi.blogspot.com/2026/05/fish-river-canyon-hiking-trail-reopens.html\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Umhambi : le sentier a ouvert le 15 mai (15/05/2026)</a></p><p class=\"dw-small\"><a href=\"https://travelnews.africa/news-single.html?id=17811\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Travel News Africa : le sentier a fermé le 21 juin 2026</a></p><p class=\"dw-small\"><a href=\"https://namibiansun.com/news/hobas-opens-in-time-for-hiking-season2019-05-22\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Namibian Sun : la crue éclair à Hobas (22/05/2019)</a></p>"
+    }
+   ]
+  }
+ ]
+}
