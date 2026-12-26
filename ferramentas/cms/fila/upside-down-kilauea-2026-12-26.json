@@ -1,0 +1,81 @@
+{
+ "colecao": "64deae254b5dc28b318043ce",
+ "aviso": "gravar.py em modo teste; depois ferramentas/uma-foto/confere_trava.py com esta fila e o backup do teste; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b318046f9",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "sol-sob-a-agua",
+   "lingua": "pt",
+   "antes_esperado": {
+    "historia": "<p>Esta foto foi feita na volta do Kilauea National Park, ou seja, no mesmo dia da foto <em>Caiaque vs Lava</em>.</p><p>Estávamos de barco, com os caiaques, e, como as águas do Havaí são extremamente cristalinas, aproveitamos para experimentar alguns cliques com o atleta Ben Stookesberry fazendo o famoso rolamento, manobra clássica do caiaque em que o objetivo é desvirar a embarcação sem sair de dentro dela.</p><p>O efeito dos raios de sol refletindo na superfície da água ficou em evidência e deu um toque ainda mais especial à composição como um todo. Durante a pós-produção, achei que a foto poderia chamar ainda mais atenção se estivesse de ponta-cabeça, e foi daí que surgiu o título <em>Upside Down</em>.</p>",
+    "historia-html": "Esta foto foi feita na volta do Kilauea National Park, ou seja, no mesmo dia da foto Caiaque vs Lava. Estávamos de barco, com os caiaques, e, como as águas do Havaí são extremamente cristalinas, aproveitamos para experimentar alguns cliques com o atleta Ben Stookesberry fazendo o famoso rolamento, manobra clássica do caiaque em que o objetivo é desvirar a embarcação sem sair de dentro dela. O efeito dos raios de sol refletindo na superfície da água ficou em evidência e deu um toque ainda mais especial à composição como um todo. Durante a pós-produção, achei que a foto poderia chamar ainda mais atenção se estivesse de ponta-cabeça, e foi daí que surgiu o título Upside Down.",
+    "keywords": "Caiaque, Havaí, Ben Stookesberry, Upside Down, mar, rolamento, manobra, esporte, Kilauea National Park, Volta, Foto, Barco, Caiaques, Águas Cristalinas, Cliques Subaquáticos, Atleta, Rolamento no Caiaque, Esporte Aquático, Efeito de Raios de Sol, Reflexos na Água, Composição Fotográfica, Pós-produção, Imagem Invertida, Aventura, Fotografia Aquática, Habilidade Esportiva, Atividades no Havaí, Natureza Subaquática, Ação e Movimento, Momentos Criativos, Fotografia de Aventura, Atmosfera Única."
+   },
+   "antes_sha256": {
+    "historia": "48fa3fdb642a8cbeb63ebdc8508451810c30bc918dad09ef6802cfd9f5d5ad1f",
+    "historia-html": "99551fc10cff736049adf1a957532945ee08624cfa9f3764536ec7ac3b72b528",
+    "keywords": "023a778d2ba65e5242d93102e193a5e56182c7be3d7abc20431d491761d2d4a3"
+   },
+   "fieldData": {
+    "historia": "<p>Esta foto foi feita na volta do vulcão Kīlauea, ou seja, no mesmo dia da foto <em>Caiaque vs Lava</em>.</p><p>Estávamos de barco, com os caiaques, e, como as águas do Havaí são extremamente cristalinas, aproveitamos para experimentar alguns cliques com o atleta Ben Stookesberry fazendo o famoso rolamento, manobra clássica do caiaque em que o objetivo é desvirar a embarcação sem sair de dentro dela.</p><p>O efeito dos raios de sol refletindo na superfície da água ficou em evidência e deu um toque ainda mais especial à composição como um todo. Durante a pós-produção, achei que a foto poderia chamar ainda mais atenção se estivesse de ponta-cabeça, e foi daí que surgiu o título <em>Upside Down</em>.</p>",
+    "historia-html": "Esta foto foi feita na volta do vulcão Kīlauea, ou seja, no mesmo dia da foto Caiaque vs Lava. Estávamos de barco, com os caiaques, e, como as águas do Havaí são extremamente cristalinas, aproveitamos para experimentar alguns cliques com o atleta Ben Stookesberry fazendo o famoso rolamento, manobra clássica do caiaque em que o objetivo é desvirar a embarcação sem sair de dentro dela. O efeito dos raios de sol refletindo na superfície da água ficou em evidência e deu um toque ainda mais especial à composição como um todo. Durante a pós-produção, achei que a foto poderia chamar ainda mais atenção se estivesse de ponta-cabeça, e foi daí que surgiu o título Upside Down.",
+    "keywords": "Caiaque, Havaí, Ben Stookesberry, Upside Down, mar, rolamento, manobra, esporte, Vulcão Kīlauea, Volta, Foto, Barco, Caiaques, Águas Cristalinas, Cliques Subaquáticos, Atleta, Rolamento no Caiaque, Esporte Aquático, Efeito de Raios de Sol, Reflexos na Água, Composição Fotográfica, Pós-produção, Imagem Invertida, Aventura, Fotografia Aquática, Habilidade Esportiva, Atividades no Havaí, Natureza Subaquática, Ação e Movimento, Momentos Criativos, Fotografia de Aventura, Atmosfera Única."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046f9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "sol-sob-a-agua",
+   "lingua": "en",
+   "antes_esperado": {
+    "historia": "<p>This photo was taken on the way back from Kilauea National Park, on the same day as the photo <em>Kayak vs Lava</em>.</p><p>We were on a boat, with the kayaks on board, and since the waters of Hawaii are extremely clear, we took the chance to try a few shots of athlete Ben Stookesberry doing the famous roll, a classic kayaking move in which the goal is to right the boat without getting out of it.</p><p>The effect of the sun’s rays reflecting on the surface of the water really stood out and gave an even more special touch to the composition as a whole. In post-production, I felt the photo might be even more striking if it were upside down, and that is where the title <em>Upside Down</em> came from.</p>",
+    "historia-html": "This photo was taken on the way back from Kilauea National Park, on the same day as the photo Kayak vs Lava. We were on a boat, with the kayaks on board, and since the waters of Hawaii are extremely clear, we took the chance to try a few shots of athlete Ben Stookesberry doing the famous roll, a classic kayaking move in which the goal is to right the boat without getting out of it. The effect of the sun’s rays reflecting on the surface of the water really stood out and gave an even more special touch to the composition as a whole. In post-production, I felt the photo might be even more striking if it were upside down, and that is where the title Upside Down came from."
+   },
+   "antes_sha256": {
+    "historia": "34ad722a35e9dc3530669e1aa2de8d5bf7ba2cb5c38e1238d7a869c6d575d3de",
+    "historia-html": "42489d853f118daee7e30666658cafccb773bce7f52f8bf97de7b44495d58081"
+   },
+   "fieldData": {
+    "historia": "<p>This photo was taken on the way back from Kīlauea volcano, on the same day as the photo <em>Kayak vs Lava</em>.</p><p>We were on a boat, with the kayaks on board, and since the waters of Hawaii are extremely clear, we took the chance to try a few shots of athlete Ben Stookesberry doing the famous roll, a classic kayaking move in which the goal is to right the boat without getting out of it.</p><p>The effect of the sun’s rays reflecting on the surface of the water really stood out and gave an even more special touch to the composition as a whole. In post-production, I felt the photo might be even more striking if it were upside down, and that is where the title <em>Upside Down</em> came from.</p>",
+    "historia-html": "This photo was taken on the way back from Kīlauea volcano, on the same day as the photo Kayak vs Lava. We were on a boat, with the kayaks on board, and since the waters of Hawaii are extremely clear, we took the chance to try a few shots of athlete Ben Stookesberry doing the famous roll, a classic kayaking move in which the goal is to right the boat without getting out of it. The effect of the sun’s rays reflecting on the surface of the water really stood out and gave an even more special touch to the composition as a whole. In post-production, I felt the photo might be even more striking if it were upside down, and that is where the title Upside Down came from."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046f9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "sol-sob-a-agua",
+   "lingua": "es",
+   "antes_esperado": {
+    "historia": "<p>Esta foto se hizo a la vuelta del Kilauea National Park, es decir, el mismo día que la foto <em>Kayak vs. lava</em>.</p><p>Íbamos en barco, con los kayaks, y, como las aguas de Hawái son extremadamente cristalinas, aprovechamos para probar algunas tomas con el atleta Ben Stookesberry haciendo el famoso esquimotaje, una maniobra clásica del kayak cuyo objetivo es enderezar la embarcación sin salir de ella.</p><p>El efecto de los rayos de sol reflejados en la superficie del agua resaltó y dio un toque aún más especial a la composición en su conjunto. Durante la posproducción pensé que la foto podría llamar todavía más la atención si estuviera cabeza abajo, y de ahí surgió el título <em>Upside Down</em> (“al revés”, en inglés).</p>",
+    "historia-html": "Esta foto se hizo a la vuelta del Kilauea National Park, es decir, el mismo día que la foto Kayak vs. lava. Íbamos en barco, con los kayaks, y, como las aguas de Hawái son extremadamente cristalinas, aprovechamos para probar algunas tomas con el atleta Ben Stookesberry haciendo el famoso esquimotaje, una maniobra clásica del kayak cuyo objetivo es enderezar la embarcación sin salir de ella. El efecto de los rayos de sol reflejados en la superficie del agua resaltó y dio un toque aún más especial a la composición en su conjunto. Durante la posproducción pensé que la foto podría llamar todavía más la atención si estuviera cabeza abajo, y de ahí surgió el título Upside Down (“al revés”, en inglés)."
+   },
+   "antes_sha256": {
+    "historia": "c1890f913b2848af3f7bd01fdf3cf100ae794317b8fe82e4badc319ed098346b",
+    "historia-html": "3bb3382669f8c58d56a5f30863fca53fa30888661152e58ac7ba36a63dba21af"
+   },
+   "fieldData": {
+    "historia": "<p>Esta foto se hizo a la vuelta del volcán Kīlauea, es decir, el mismo día que la foto <em>Kayak vs. lava</em>.</p><p>Íbamos en barco, con los kayaks, y, como las aguas de Hawái son extremadamente cristalinas, aprovechamos para probar algunas tomas con el atleta Ben Stookesberry haciendo el famoso esquimotaje, una maniobra clásica del kayak cuyo objetivo es enderezar la embarcación sin salir de ella.</p><p>El efecto de los rayos de sol reflejados en la superficie del agua resaltó y dio un toque aún más especial a la composición en su conjunto. Durante la posproducción pensé que la foto podría llamar todavía más la atención si estuviera cabeza abajo, y de ahí surgió el título <em>Upside Down</em> (“al revés”, en inglés).</p>",
+    "historia-html": "Esta foto se hizo a la vuelta del volcán Kīlauea, es decir, el mismo día que la foto Kayak vs. lava. Íbamos en barco, con los kayaks, y, como las aguas de Hawái son extremadamente cristalinas, aprovechamos para probar algunas tomas con el atleta Ben Stookesberry haciendo el famoso esquimotaje, una maniobra clásica del kayak cuyo objetivo es enderezar la embarcación sin salir de ella. El efecto de los rayos de sol reflejados en la superficie del agua resaltó y dio un toque aún más especial a la composición en su conjunto. Durante la posproducción pensé que la foto podría llamar todavía más la atención si estuviera cabeza abajo, y de ahí surgió el título Upside Down (“al revés”, en inglés)."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046f9",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "sol-sob-a-agua",
+   "lingua": "fr",
+   "antes_esperado": {
+    "historia": "<p>Cette photo a été prise au retour du Kilauea National Park, c’est-à-dire le même jour que la photo <em>Kayak contre lave</em>.</p><p>Nous étions en bateau, avec les kayaks, et comme les eaux d’Hawaï sont extrêmement cristallines, nous en avons profité pour tenter quelques clichés de l’athlète Ben Stookesberry en plein esquimautage, cette manœuvre classique du kayak qui consiste à redresser l’embarcation sans en sortir.</p><p>L’effet des rayons du soleil qui se reflètent à la surface de l’eau est ressorti et a donné une touche encore plus spéciale à l’ensemble de la composition. En postproduction, je me suis dit que la photo attirerait encore plus l’attention si elle était à l’envers, et c’est de là qu’est venu le titre <em>Upside Down</em> (« à l’envers », en anglais).</p>",
+    "historia-html": "Cette photo a été prise au retour du Kilauea National Park, c’est-à-dire le même jour que la photo Kayak contre lave. Nous étions en bateau, avec les kayaks, et comme les eaux d’Hawaï sont extrêmement cristallines, nous en avons profité pour tenter quelques clichés de l’athlète Ben Stookesberry en plein esquimautage, cette manœuvre classique du kayak qui consiste à redresser l’embarcation sans en sortir. L’effet des rayons du soleil qui se reflètent à la surface de l’eau est ressorti et a donné une touche encore plus spéciale à l’ensemble de la composition. En postproduction, je me suis dit que la photo attirerait encore plus l’attention si elle était à l’envers, et c’est de là qu’est venu le titre Upside Down (« à l’envers », en anglais)."
+   },
+   "antes_sha256": {
+    "historia": "bfbcafc3805269997fa17b21cb4f8319865585855a936b990cc4c6510e77a9c2",
+    "historia-html": "1acbe51e68a97dba689f219952d0e6bf76e7356fbae4d98338959604e4014c52"
+   },
+   "fieldData": {
+    "historia": "<p>Cette photo a été prise au retour du volcan Kīlauea, c’est-à-dire le même jour que la photo <em>Kayak contre lave</em>.</p><p>Nous étions en bateau, avec les kayaks, et comme les eaux d’Hawaï sont extrêmement cristallines, nous en avons profité pour tenter quelques clichés de l’athlète Ben Stookesberry en plein esquimautage, cette manœuvre classique du kayak qui consiste à redresser l’embarcation sans en sortir.</p><p>L’effet des rayons du soleil qui se reflètent à la surface de l’eau est ressorti et a donné une touche encore plus spéciale à l’ensemble de la composition. En postproduction, je me suis dit que la photo attirerait encore plus l’attention si elle était à l’envers, et c’est de là qu’est venu le titre <em>Upside Down</em> (« à l’envers », en anglais).</p>",
+    "historia-html": "Cette photo a été prise au retour du volcan Kīlauea, c’est-à-dire le même jour que la photo Kayak contre lave. Nous étions en bateau, avec les kayaks, et comme les eaux d’Hawaï sont extrêmement cristallines, nous en avons profité pour tenter quelques clichés de l’athlète Ben Stookesberry en plein esquimautage, cette manœuvre classique du kayak qui consiste à redresser l’embarcation sans en sortir. L’effet des rayons du soleil qui se reflètent à la surface de l’eau est ressorti et a donné une touche encore plus spéciale à l’ensemble de la composition. En postproduction, je me suis dit que la photo attirerait encore plus l’attention si elle était à l’envers, et c’est de là qu’est venu le titre Upside Down (« à l’envers », en anglais)."
+   }
+  }
+ ]
+}
