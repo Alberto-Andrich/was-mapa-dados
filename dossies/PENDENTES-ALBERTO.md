@@ -43,6 +43,7 @@ Prioridade: A = trava trabalho ou tráfego; B = importante; C = quando puder.
 | 97 | **Alta** (28/12) | 26/12 16h28 | Endereço da WAS na newsletter (Coworka) | Ligar, contratar e mandar o endereço |
 | 98 | **Alta** (até 30/12) | 26/12 13h54 | Formulários de colaboradores: prazos, live e parceiro, leitura do jurídico | Responder; sem o jurídico, abre só "Quero colaborar" |
 | 99 | Média | 26/12 19h44 | Valter Patrial e o Instituto Passo da Panthera | Trazer a resposta dele |
+| 101 | Média | 26/12 20h50 | Fotos: 10 guias de países em nível 3 dos EUA (caño Cristales, Kaieteur, Antigua, Palenque, Copán, Amboseli, Volcanoes, Hunza, Macau, Jebel Shams) | Podem ganhar galeria, mantendo o aviso na página? Sim ou não |
 | 100 | Baixa | 26/12 20h20 | Todas as outras perguntas: RELATORIO-PENDENCIAS-2026-12-26-2020.md, parte K | Responder quando puder |
 
 Decisões de 22/12 05h25: lançamento do domínio oficial em **31/12**. Prioridade: proteger o domínio ANTES de publicar. Plano: Cloudflare O2O hoje/amanhã (print de todo o DNS antes, sobretudo MX/e-mail), observar até 27, cache do HTML e testes 28–30, publicar 31 com tudo ligado. O robots.txt pode ir pelo Cloudflare (managed robots.txt), sem publicar; o canonical só entra na publicação. O espelho já responde "Disallow: /" e X-Robots-Tag noindex (conferido 22/12 05h26); não se pode pôr proxy em *.webflow.io (documentação do Webflow).
