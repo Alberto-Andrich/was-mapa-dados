@@ -1,0 +1,3855 @@
+{
+"/world/adventure-in-education": null,
+"/world/adventure-map": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "WebPage",
+"description": "Mapa interativo com mais de 6 mil parques nacionais, estaduais, provinciais e marinhos e reservas do mundo, com destaques da World Adventure Society.",
+"inLanguage": "pt-BR",
+"mainEntity": {
+"@type": "Map",
+"about": "Parques nacionais e áreas protegidas do mundo",
+"mapType": "https://schema.org/VenueMap",
+"name": "Mapa da aventura no mundo"
+},
+"name": "Mapa da aventura no mundo",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society",
+"url": "https://worldadventuresociety.org"
+},
+"url": "https://worldadventuresociety.org/mundo-was/mapa-da-aventura"
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/",
+"name": "Início",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was/mapa-da-aventura",
+"name": "Mapa da aventura no mundo",
+"position": 2
+}
+]
+}
+]
+},
+"/world/adventure-territories": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "CollectionPage",
+"name": "Territórios de Aventura",
+"url": "https://www.worldadventuresociety.org/mundo-was/territorios-de-aventura",
+"inLanguage": "pt-BR",
+"description": "Grandes reportagens e guias de destino dos lugares selvagens do planeta, da World Adventure Society.",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society",
+"url": "https://www.worldadventuresociety.org"
+},
+"mainEntity": {
+"@type": "ItemList",
+"numberOfItems": 38,
+"itemListElement": [
+{
+"@type": "ListItem",
+"position": 1,
+"url": "https://www.worldadventuresociety.org/mundo-was/costa-rica",
+"name": "Costa Rica: a ponte entre dois oceanos"
+},
+{
+"@type": "ListItem",
+"position": 2,
+"url": "https://www.worldadventuresociety.org/mundo-was/cambridge-bay",
+"name": "Cambridge Bay: a vila inuíte que virou base da ciência no Ártico"
+},
+{
+"@type": "ListItem",
+"position": 3,
+"url": "https://www.worldadventuresociety.org/mundo-was/antarctica",
+"name": "Antártica: o continente que não tem dono"
+},
+{
+"@type": "ListItem",
+"position": 4,
+"url": "https://www.worldadventuresociety.org/mundo-was/northwest-passage",
+"name": "Passagem Noroeste: o atalho de gelo entre dois oceanos"
+},
+{
+"@type": "ListItem",
+"position": 5,
+"url": "https://www.worldadventuresociety.org/mundo-was/incendios-do-pantanal-2020",
+"name": "O ano em que o Pantanal queimou"
+},
+{
+"@type": "ListItem",
+"position": 6,
+"url": "https://www.worldadventuresociety.org/mundo-was/pantanal",
+"name": "Pantanal: o pulso das águas"
+},
+{
+"@type": "ListItem",
+"position": 7,
+"url": "https://www.worldadventuresociety.org/mundo-was/northeast-greenland",
+"name": "Nordeste da Groenlândia: o parque no fim da terra"
+},
+{
+"@type": "ListItem",
+"position": 8,
+"url": "https://www.worldadventuresociety.org/mundo-was/yellowstone",
+"name": "Yellowstone: a vida sobre o supervulcão"
+},
+{
+"@type": "ListItem",
+"position": 9,
+"url": "https://www.worldadventuresociety.org/mundo-was/socotra",
+"name": "Socotra: a ilha do sangue de dragão"
+},
+{
+"@type": "ListItem",
+"position": 10,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-do-iguacu",
+"name": "Parque Nacional do Iguaçu"
+},
+{
+"@type": "ListItem",
+"position": 11,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-dos-lencois-maranhenses",
+"name": "Lençóis Maranhenses"
+},
+{
+"@type": "ListItem",
+"position": 12,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-da-chapada-diamantina",
+"name": "Chapada Diamantina"
+},
+{
+"@type": "ListItem",
+"position": 13,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-da-chapada-dos-veadeiros",
+"name": "Chapada dos Veadeiros"
+},
+{
+"@type": "ListItem",
+"position": 14,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-marinho-de-fernando-de-noronha",
+"name": "Fernando de Noronha"
+},
+{
+"@type": "ListItem",
+"position": 15,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-do-pantanal-matogrossense",
+"name": "Pantanal"
+},
+{
+"@type": "ListItem",
+"position": 16,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-da-serra-da-capivara",
+"name": "Serra da Capivara"
+},
+{
+"@type": "ListItem",
+"position": 17,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-do-itatiaia",
+"name": "Itatiaia"
+},
+{
+"@type": "ListItem",
+"position": 18,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-torres-del-paine",
+"name": "Torres del Paine"
+},
+{
+"@type": "ListItem",
+"position": 19,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-los-glaciares",
+"name": "Los Glaciares"
+},
+{
+"@type": "ListItem",
+"position": 20,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-galapagos",
+"name": "Galápagos"
+},
+{
+"@type": "ListItem",
+"position": 21,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-canaima",
+"name": "Canaima"
+},
+{
+"@type": "ListItem",
+"position": 22,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-del-manu",
+"name": "Manu"
+},
+{
+"@type": "ListItem",
+"position": 23,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-corcovado",
+"name": "Corcovado"
+},
+{
+"@type": "ListItem",
+"position": 24,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-de-yellowstone",
+"name": "Yellowstone"
+},
+{
+"@type": "ListItem",
+"position": 25,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-de-yosemite",
+"name": "Yosemite"
+},
+{
+"@type": "ListItem",
+"position": 26,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-do-grand-canyon",
+"name": "Grand Canyon"
+},
+{
+"@type": "ListItem",
+"position": 27,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-e-reserva-denali",
+"name": "Denali"
+},
+{
+"@type": "ListItem",
+"position": 28,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-banff",
+"name": "Banff"
+},
+{
+"@type": "ListItem",
+"position": 29,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-do-nordeste-da-groenlandia",
+"name": "Nordeste da Groenlândia"
+},
+{
+"@type": "ListItem",
+"position": 30,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-vatnajokull",
+"name": "Vatnajökull"
+},
+{
+"@type": "ListItem",
+"position": 31,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-dos-lagos-de-plitvice",
+"name": "Lagos de Plitvice"
+},
+{
+"@type": "ListItem",
+"position": 32,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-de-sarek",
+"name": "Sarek"
+},
+{
+"@type": "ListItem",
+"position": 33,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-do-serengeti",
+"name": "Serengeti"
+},
+{
+"@type": "ListItem",
+"position": 34,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-kruger",
+"name": "Kruger"
+},
+{
+"@type": "ListItem",
+"position": 35,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-de-etosha",
+"name": "Etosha"
+},
+{
+"@type": "ListItem",
+"position": 36,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-do-kilimanjaro",
+"name": "Kilimanjaro"
+},
+{
+"@type": "ListItem",
+"position": 37,
+"url": "https://www.worldadventuresociety.org/mundo-was/reserva-de-caca-de-moremi",
+"name": "Moremi"
+},
+{
+"@type": "ListItem",
+"position": 38,
+"url": "https://www.worldadventuresociety.org/mundo-was/parque-nacional-sagarmatha",
+"name": "Sagarmatha"
+}
+]
+}
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"position": 1,
+"name": "Início",
+"item": "https://www.worldadventuresociety.org/"
+},
+{
+"@type": "ListItem",
+"position": 2,
+"name": "Mundo WAS",
+"item": "https://www.worldadventuresociety.org/mundo-was"
+},
+{
+"@type": "ListItem",
+"position": 3,
+"name": "Territórios de Aventura",
+"item": "https://www.worldadventuresociety.org/mundo-was/territorios-de-aventura"
+}
+]
+}
+]
+},
+"/world/aeropostale": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@id": "https://www.worldadventuresociety.org/mundo-was/a-saga-da-aeropostale#artigo",
+"@type": "Article",
+"about": {
+"@type": "Organization",
+"dissolutionDate": "1933",
+"foundingDate": "1918",
+"name": "Aéropostale (Compagnie générale aéropostale)",
+"sameAs": [
+"https://fr.wikipedia.org/wiki/Compagnie_g%C3%A9n%C3%A9rale_a%C3%A9ropostale",
+"https://en.wikipedia.org/wiki/A%C3%A9ropostale_(aviation)"
+]
+},
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society",
+"url": "https://www.worldadventuresociety.org/"
+},
+"dateModified": "2026-11-25",
+"datePublished": "2026-11-25",
+"description": "A história da Aéropostale (1918–1933): a linha que levou cartas de avião da França à África e à América do Sul, com Mermoz, Saint-Exupéry, Guillaumet e o voo noturno.",
+"headline": "O correio tem de passar: a Aéropostale, do Saara aos Andes",
+"image": [
+"https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0706c2d57085eb9c1ca9ee_aero-cartaz-america-do-sul-1930.jpg",
+"https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0707c2a1a427d80366dd35_aero-mapa-rotas.svg",
+"https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0706c34f804e346925e9ca_aero-late-28-3-hidroaviao-1931.jpg"
+],
+"inLanguage": "pt-BR",
+"keywords": "Aéropostale, Latécoère, correio aéreo, Jean Mermoz, Saint-Exupéry, Henri Guillaumet, Atlântico Sul, Natal, Cap Juby, Andes, Patagônia, voo noturno, história da aviação",
+"mainEntityOfPage": "https://www.worldadventuresociety.org/mundo-was/a-saga-da-aeropostale",
+"mentions": [
+{
+"@type": "Person",
+"name": "Jean Mermoz",
+"url": "https://www.worldadventuresociety.org/explorers/jean-mermoz"
+},
+{
+"@type": "Person",
+"name": "Antoine de Saint-Exupéry",
+"sameAs": "https://www.wikidata.org/wiki/Q2908",
+"url": "https://www.worldadventuresociety.org/explorers/antoine-de-saint-exupery"
+},
+{
+"@type": "Person",
+"name": "Henri Guillaumet",
+"sameAs": "https://www.wikidata.org/wiki/Q927427",
+"url": "https://www.worldadventuresociety.org/explorers/henri-guillaumet"
+},
+{
+"@type": "Person",
+"name": "Pierre-Georges Latécoère"
+},
+{
+"@type": "Person",
+"name": "Didier Daurat"
+},
+{
+"@type": "Person",
+"name": "Marcel Bouilloux-Lafont"
+},
+{
+"@type": "Place",
+"name": "Cap Juby"
+},
+{
+"@type": "Place",
+"name": "Natal"
+},
+{
+"@type": "Place",
+"name": "Cordilheira dos Andes"
+},
+{
+"@type": "Place",
+"name": "Patagônia"
+}
+],
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society",
+"url": "https://www.worldadventuresociety.org/"
+}
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/",
+"name": "Início",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores",
+"name": "Grandes exploradores",
+"position": 2
+},
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/mundo-was/a-saga-da-aeropostale",
+"name": "O correio tem de passar",
+"position": 3
+}
+]
+}
+]
+},
+"/world/antarctica": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Article",
+"about": {
+"@id": "#antarctica"
+},
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society"
+},
+"datePublished": "2026-11-26",
+"description": "Grande reportagem sobre a Antártica: a descoberta, a Era Heroica, Amundsen, Scott, Shackleton e Mawson, a vida no gelo, o Tratado Antártico, o Brasil no continente, o clima e como visitar.",
+"headline": "Antártica: o continente que não tem dono",
+"image": "https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b08b0c990b5cfb1659ef705_ant-paradise.jpg",
+"inLanguage": "pt-BR",
+"mentions": [
+{
+"@type": "Person",
+"name": "Amyr Klink",
+"url": "https://worldadventuresociety.org/explorers/amyr-klink"
+},
+{
+"@type": "Person",
+"name": "Edmund Hillary",
+"url": "https://worldadventuresociety.org/explorers/hillary-and-tenzing"
+},
+{
+"@type": "Person",
+"name": "Richard Byrd",
+"url": "https://worldadventuresociety.org/explorers/richard-byrd"
+},
+{
+"@type": "Person",
+"name": "James Cook",
+"url": "https://worldadventuresociety.org/explorers/james-cook"
+},
+{
+"@type": "Person",
+"name": "Ernest Shackleton",
+"url": "https://worldadventuresociety.org/explorers/ernest-shackleton"
+},
+{
+"@type": "Person",
+"name": "Douglas Mawson",
+"url": "https://worldadventuresociety.org/explorers/douglas-mawson"
+},
+{
+"@type": "Person",
+"name": "Robert Falcon Scott",
+"url": "https://worldadventuresociety.org/explorers/robert-falcon-scott"
+},
+{
+"@type": "Person",
+"name": "Børge Ousland",
+"url": "https://worldadventuresociety.org/explorers/borge-ousland"
+},
+{
+"@type": "Person",
+"name": "Roald Amundsen",
+"url": "https://worldadventuresociety.org/explorers/roald-amundsen"
+},
+{
+"@type": "Person",
+"name": "Fabian von Bellingshausen"
+},
+{
+"@type": "Person",
+"name": "Carsten Borchgrevink"
+},
+{
+"@type": "Person",
+"name": "Adrien de Gerlache"
+},
+{
+"@type": "Person",
+"name": "Jules Dumont d'Urville"
+},
+{
+"@type": "Person",
+"name": "James Clark Ross"
+},
+{
+"@type": "Person",
+"name": "Vivian Fuchs"
+},
+{
+"@type": "Person",
+"name": "Frank Hurley"
+}
+],
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society"
+}
+},
+{
+"@id": "#antarctica",
+"@type": [
+"Place",
+"TouristDestination",
+"Continent"
+],
+"alternateName": [
+"Antarctica",
+"Antártida"
+],
+"geo": {
+"@type": "GeoCoordinates",
+"latitude": -82.86,
+"longitude": 135
+},
+"name": "Antártica"
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was",
+"name": "Mundo WAS",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was/territorios-de-aventura",
+"name": "Territórios de Aventura",
+"position": 2
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was/antarctica",
+"name": "Antártica",
+"position": 3
+}
+]
+}
+]
+},
+"/world/astrophotography": null,
+"/world/auroras": null,
+"/world/bats": {
+"@context": "https://schema.org",
+"@type": "Article",
+"about": {
+"@type": "Thing",
+"name": "Chiroptera"
+},
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society"
+},
+"datePublished": "2026-11-28",
+"description": "São 1.515 espécies de morcegos. Evolução, ecolocalização, gigantes e minúsculos, vampiros, longevidade e por que eles são essenciais à natureza.",
+"headline": "Quantos morcegos tem o mundo?",
+"image": "https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0a198fc9436c3d37b7d4bd_morc-hero.jpg",
+"inLanguage": "pt-BR",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society"
+}
+},
+"/world/brejoes-connection": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Article",
+"about": [
+{
+"@type": "Place",
+"address": {
+"@type": "PostalAddress",
+"addressCountry": "BR",
+"addressLocality": "Morro do Chapéu",
+"addressRegion": "BA"
+},
+"geo": {
+"@type": "GeoCoordinates",
+"latitude": -11.0065,
+"longitude": -41.4354
+},
+"name": "Gruta dos Brejões"
+},
+{
+"@type": "Movie",
+"alternateName": "Conexão Brejões: O Elo Submerso",
+"dateCreated": "2025",
+"director": [
+{
+"@type": "Person",
+"name": "Alberto Andrich"
+},
+{
+"@type": "Person",
+"name": "Alexandre Socci"
+}
+],
+"duration": "PT62M",
+"name": "Brejões Connection: The Underwater Bond",
+"productionCompany": {
+"@type": "Organization",
+"name": "World Adventure Society"
+},
+"url": "https://www.youtube.com/watch?v=Z6mcttt5DQk"
+}
+],
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society",
+"url": "https://worldadventuresociety.org"
+},
+"dateModified": "2026-11-26",
+"datePublished": "2026-11-26",
+"description": "Em 2021, mergulhadores uniram Brejões I e II, na Bahia, por um sifão de 463 metros. A história da conexão e do filme Brejões Connection, da WAS.",
+"headline": "Brejões: a conexão debaixo da caverna",
+"image": [
+"https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0812eba71108347a9f0393_brj-canion-boca.jpg",
+"https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0812ee07056029e2194fc0_brj-mapa-conexao.svg"
+],
+"inLanguage": "pt-BR",
+"keywords": "Gruta dos Brejões, Lapa dos Brejões, Brejões Connection, espeleomergulho, mergulho em caverna, Morro do Chapéu, Chapada Diamantina, Bahia, Passagem do Flávio, ABRAMEC, documentário",
+"mainEntityOfPage": "https://worldadventuresociety.org/mundo-was/brejoes-connection",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society",
+"url": "https://worldadventuresociety.org"
+}
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/",
+"name": "Início",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was",
+"name": "Mundo WAS",
+"position": 2
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was/brejoes-connection",
+"name": "Brejões: a conexão debaixo da caverna",
+"position": 3
+}
+]
+}
+]
+},
+"/world/calculated-risk": {
+"@context": "https://schema.org",
+"@type": "Article",
+"about": [
+{
+"@type": "Thing",
+"name": "Risk management in adventure"
+},
+{
+"@type": "Thing",
+"name": "Avalanche safety"
+},
+{
+"@type": "Person",
+"name": "Ernest Shackleton"
+},
+{
+"@type": "Person",
+"name": "Roald Amundsen"
+},
+{
+"@type": "Person",
+"name": "Robert Falcon Scott"
+}
+],
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society"
+},
+"dateModified": "2026-12-06",
+"datePublished": "2026-12-06",
+"description": "O que os números dizem sobre o risco na montanha, as seis armadilhas da cabeça, a conta de Munter para avalanches e a lição de Shackleton, Amundsen e Scott. Grande reportagem da World Adventure Society.",
+"headline": "O risco calculado: como os aventureiros decidem",
+"image": "https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b14b6d02adf8032940a8488_rc-skitour.jpg",
+"inLanguage": "pt-BR",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society"
+}
+},
+"/world/cambridge-bay": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Article",
+"about": {
+"@id": "#cambridge-bay"
+},
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society"
+},
+"datePublished": "2026-11-27",
+"description": "Cambridge Bay, Iqaluktuuttiaq, na ilha Victoria: os inuinnait, Rae e Amundsen, o naufrágio do Maud, a estação de pesquisa CHARS e a parada da Rota Polar em 2022.",
+"headline": "Cambridge Bay: a vila inuíte que virou base da ciência no Ártico",
+"image": "https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0951e6a14199eab173e4be_cb-hero.jpg",
+"inLanguage": "pt-BR",
+"mentions": [
+{
+"@type": "Person",
+"name": "John Rae",
+"url": "https://worldadventuresociety.org/explorers/john-rae"
+},
+{
+"@type": "Person",
+"name": "Roald Amundsen",
+"url": "https://worldadventuresociety.org/explorers/roald-amundsen"
+},
+{
+"@type": "Person",
+"name": "Aleixo Belov",
+"url": "https://worldadventuresociety.org/explorers/aleixo-belov"
+},
+{
+"@type": "Person",
+"name": "Beto Pandiani",
+"url": "https://worldadventuresociety.org/aventureiros-e-exploradores/beto-pandiani"
+},
+{
+"@type": "Person",
+"name": "Igor Bely",
+"url": "https://worldadventuresociety.org/aventureiros-e-exploradores/igor-belly"
+},
+{
+"@type": "Person",
+"name": "Alberto Andrich",
+"url": "https://worldadventuresociety.org/aventureiros-e-exploradores/al-andrich"
+},
+{
+"@type": "Person",
+"name": "Thomas Simpson"
+},
+{
+"@type": "Person",
+"name": "Peter Warren Dease"
+},
+{
+"@type": "Person",
+"name": "Richard Collinson"
+},
+{
+"@type": "Person",
+"name": "Diamond Jenness"
+},
+{
+"@type": "ResearchOrganization",
+"name": "Canadian High Arctic Research Station (CHARS)",
+"url": "https://www.canada.ca/en/polar-knowledge.html"
+}
+],
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society"
+}
+},
+{
+"@id": "#cambridge-bay",
+"@type": [
+"Place",
+"TouristDestination"
+],
+"alternateName": [
+"Iqaluktuuttiaq",
+"Ikaluktutiak"
+],
+"containedInPlace": {
+"@type": "AdministrativeArea",
+"name": "Nunavut, Canada"
+},
+"geo": {
+"@type": "GeoCoordinates",
+"latitude": 69.1139,
+"longitude": -105.0528
+},
+"name": "Cambridge Bay"
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was",
+"name": "Mundo WAS",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was/territorios-de-aventura",
+"name": "Territórios de Aventura",
+"position": 2
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was/cambridge-bay",
+"name": "Cambridge Bay",
+"position": 3
+}
+]
+}
+]
+},
+"/world/castles": {
+"@context": "https://schema.org",
+"@type": "Article",
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society"
+},
+"datePublished": "2026-11-28",
+"description": "30 castelos e fortalezas de quatro continentes, escolhidos pela integração com a paisagem, e os exploradores que passaram por eles.",
+"headline": "Muralhas: mil anos de castelos, do penhasco ao deserto",
+"image": "https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0a1972261cfcaebbf1f44b_cas-hero.jpg",
+"inLanguage": "pt-BR",
+"mainEntityOfPage": "https://worldadventuresociety.org/mundo-was/castles",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society",
+"url": "https://worldadventuresociety.org"
+}
+},
+"/world/continents": null,
+"/world/costa-rica": null,
+"/world/expeditions": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "CollectionPage",
+"hasPart": [
+{
+"@type": "Article",
+"headline": "O Salto: um caiaque, uma geleira e o paralelo 80",
+"url": "https://www.worldadventuresociety.org/mundo-was/o-salto"
+},
+{
+"@type": "Article",
+"headline": "Rota Polar",
+"url": "https://www.worldadventuresociety.org/mundo-was/rota-polar"
+},
+{
+"@type": "Article",
+"headline": "Brejões: a conexão debaixo da caverna",
+"url": "https://www.worldadventuresociety.org/mundo-was/brejoes-connection"
+},
+{
+"@type": "Article",
+"headline": "Mundo por Terra: duas voltas ao mundo num Land Rover",
+"url": "https://www.worldadventuresociety.org/mundo-was/mundo-por-terra"
+}
+],
+"inLanguage": "pt-BR",
+"name": "Expedições",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society"
+},
+"url": "https://www.worldadventuresociety.org/mundo-was/expedicoes"
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/",
+"name": "Início",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/mundo-was/expedicoes",
+"name": "Expedições",
+"position": 2
+}
+]
+}
+]
+},
+"/world/explorers-and-adventurers": null,
+"/world/great-explorers": {
+"@context": "https://schema.org",
+"@type": "CollectionPage",
+"description": "Histórias dos grandes exploradores e aventureiros do passado e do presente, contadas pela World Adventure Society, organizadas por categoria e por país.",
+"hasPart": [
+{
+"@type": "CollectionPage",
+"name": "Grandes exploradores: Polos",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-polos"
+},
+{
+"@type": "CollectionPage",
+"name": "Grandes exploradores: Oceanos e navegação",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-oceanos-e-navegacao"
+},
+{
+"@type": "CollectionPage",
+"name": "Grandes exploradores: Aviação",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-aviacao"
+},
+{
+"@type": "CollectionPage",
+"name": "Grandes exploradores: Montanhas",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-montanhas"
+},
+{
+"@type": "CollectionPage",
+"name": "Grandes exploradores: Sertão e povos indígenas",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-sertao-e-povos-indigenas"
+},
+{
+"@type": "CollectionPage",
+"name": "Grandes exploradores: Ciência",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-ciencia"
+},
+{
+"@type": "CollectionPage",
+"name": "Grandes exploradores: Desertos e grandes travessias",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-desertos-e-grandes-travessias"
+},
+{
+"@type": "CollectionPage",
+"name": "Grandes exploradores: Selvas e florestas tropicais",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-selvas-e-florestas-tropicais"
+},
+{
+"@type": "CollectionPage",
+"name": "Grandes exploradores: Rios e grandes descidas",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-rios-e-grandes-descidas"
+},
+{
+"@type": "CollectionPage",
+"name": "Grandes exploradores: Cavernas e mundo subterrâneo",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-cavernas-e-mundo-subterraneo"
+},
+{
+"@type": "CollectionPage",
+"name": "Grandes exploradores: Espaço e estratosfera",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-espaco-e-estratosfera"
+}
+],
+"inLanguage": "pt-BR",
+"mainEntity": {
+"@type": "ItemList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"position": 1,
+"url": "https://www.worldadventuresociety.org/explorers/abel-tasman"
+},
+{
+"@type": "ListItem",
+"position": 2,
+"url": "https://www.worldadventuresociety.org/explorers/adrien-de-gerlache"
+},
+{
+"@type": "ListItem",
+"position": 3,
+"url": "https://www.worldadventuresociety.org/explorers/alberto-de-agostini"
+},
+{
+"@type": "ListItem",
+"position": 4,
+"url": "https://www.worldadventuresociety.org/explorers/alberto-santos-dumont"
+},
+{
+"@type": "ListItem",
+"position": 5,
+"url": "https://www.worldadventuresociety.org/explorers/aleixo-belov"
+},
+{
+"@type": "ListItem",
+"position": 6,
+"url": "https://www.worldadventuresociety.org/explorers/alexander-von-frantzius"
+},
+{
+"@type": "ListItem",
+"position": 7,
+"url": "https://www.worldadventuresociety.org/explorers/alexander-von-humboldt"
+},
+{
+"@type": "ListItem",
+"position": 8,
+"url": "https://www.worldadventuresociety.org/explorers/alfred-russel-wallace"
+},
+{
+"@type": "ListItem",
+"position": 9,
+"url": "https://www.worldadventuresociety.org/explorers/alfred-wegener"
+},
+{
+"@type": "ListItem",
+"position": 10,
+"url": "https://www.worldadventuresociety.org/explorers/amelia-earhart"
+},
+{
+"@type": "ListItem",
+"position": 11,
+"url": "https://www.worldadventuresociety.org/explorers/amerigo-vespucci"
+},
+{
+"@type": "ListItem",
+"position": 12,
+"url": "https://www.worldadventuresociety.org/explorers/amyr-klink"
+},
+{
+"@type": "ListItem",
+"position": 13,
+"url": "https://www.worldadventuresociety.org/explorers/antoine-de-saint-exupery"
+},
+{
+"@type": "ListItem",
+"position": 14,
+"url": "https://www.worldadventuresociety.org/explorers/auda-abu-tayi"
+},
+{
+"@type": "ListItem",
+"position": 15,
+"url": "https://www.worldadventuresociety.org/explorers/auguste-piccard"
+},
+{
+"@type": "ListItem",
+"position": 16,
+"url": "https://www.worldadventuresociety.org/explorers/augusto-ruschi"
+},
+{
+"@type": "ListItem",
+"position": 17,
+"url": "https://www.worldadventuresociety.org/explorers/bartolomeu-dias"
+},
+{
+"@type": "ListItem",
+"position": 18,
+"url": "https://www.worldadventuresociety.org/explorers/borge-ousland"
+},
+{
+"@type": "ListItem",
+"position": 19,
+"url": "https://www.worldadventuresociety.org/explorers/candido-rondon"
+},
+{
+"@type": "ListItem",
+"position": 20,
+"url": "https://www.worldadventuresociety.org/explorers/carl-von-martius"
+},
+{
+"@type": "ListItem",
+"position": 21,
+"url": "https://www.worldadventuresociety.org/explorers/carsten-borchgrevink"
+},
+{
+"@type": "ListItem",
+"position": 22,
+"url": "https://www.worldadventuresociety.org/explorers/charles-darwin"
+},
+{
+"@type": "ListItem",
+"position": 23,
+"url": "https://www.worldadventuresociety.org/explorers/charles-francis-hall"
+},
+{
+"@type": "ListItem",
+"position": 24,
+"url": "https://www.worldadventuresociety.org/explorers/charles-lindbergh"
+},
+{
+"@type": "ListItem",
+"position": 25,
+"url": "https://www.worldadventuresociety.org/explorers/chris-bonington"
+},
+{
+"@type": "ListItem",
+"position": 26,
+"url": "https://www.worldadventuresociety.org/explorers/christopher-columbus"
+},
+{
+"@type": "ListItem",
+"position": 27,
+"url": "https://www.worldadventuresociety.org/explorers/daniel-boone"
+},
+{
+"@type": "ListItem",
+"position": 28,
+"url": "https://www.worldadventuresociety.org/explorers/daniel-janzen"
+},
+{
+"@type": "ListItem",
+"position": 29,
+"url": "https://www.worldadventuresociety.org/explorers/david-livingstone"
+},
+{
+"@type": "ListItem",
+"position": 30,
+"url": "https://www.worldadventuresociety.org/explorers/didier-daurat"
+},
+{
+"@type": "ListItem",
+"position": 31,
+"url": "https://www.worldadventuresociety.org/explorers/douglas-mawson"
+},
+{
+"@type": "ListItem",
+"position": 32,
+"url": "https://www.worldadventuresociety.org/explorers/edouard-alfred-martel"
+},
+{
+"@type": "ListItem",
+"position": 33,
+"url": "https://www.worldadventuresociety.org/explorers/ejnar-mikkelsen"
+},
+{
+"@type": "ListItem",
+"position": 34,
+"url": "https://www.worldadventuresociety.org/explorers/ella-maillart"
+},
+{
+"@type": "ListItem",
+"position": 35,
+"url": "https://www.worldadventuresociety.org/explorers/eric-shipton"
+},
+{
+"@type": "ListItem",
+"position": 36,
+"url": "https://www.worldadventuresociety.org/explorers/ernest-shackleton"
+},
+{
+"@type": "ListItem",
+"position": 37,
+"url": "https://www.worldadventuresociety.org/explorers/fabian-von-bellingshausen"
+},
+{
+"@type": "ListItem",
+"position": 38,
+"url": "https://www.worldadventuresociety.org/explorers/faisal-i"
+},
+{
+"@type": "ListItem",
+"position": 39,
+"url": "https://www.worldadventuresociety.org/explorers/ferdinand-hayden"
+},
+{
+"@type": "ListItem",
+"position": 40,
+"url": "https://www.worldadventuresociety.org/explorers/ferdinand-magellan"
+},
+{
+"@type": "ListItem",
+"position": 41,
+"url": "https://www.worldadventuresociety.org/explorers/fernao-dias-pais"
+},
+{
+"@type": "ListItem",
+"position": 42,
+"url": "https://www.worldadventuresociety.org/explorers/fernao-mendes-pinto"
+},
+{
+"@type": "ListItem",
+"position": 43,
+"url": "https://www.worldadventuresociety.org/explorers/florence-dixie"
+},
+{
+"@type": "ListItem",
+"position": 44,
+"url": "https://www.worldadventuresociety.org/explorers/francis-drake"
+},
+{
+"@type": "ListItem",
+"position": 45,
+"url": "https://www.worldadventuresociety.org/explorers/francisco-de-orellana"
+},
+{
+"@type": "ListItem",
+"position": 46,
+"url": "https://www.worldadventuresociety.org/explorers/francisco-moreno"
+},
+{
+"@type": "ListItem",
+"position": 47,
+"url": "https://www.worldadventuresociety.org/explorers/frank-hurley"
+},
+{
+"@type": "ListItem",
+"position": 48,
+"url": "https://www.worldadventuresociety.org/explorers/frank-wild"
+},
+{
+"@type": "ListItem",
+"position": 49,
+"url": "https://www.worldadventuresociety.org/explorers/frank-worsley"
+},
+{
+"@type": "ListItem",
+"position": 50,
+"url": "https://www.worldadventuresociety.org/explorers/fridtjof-nansen"
+},
+{
+"@type": "ListItem",
+"position": 51,
+"url": "https://www.worldadventuresociety.org/explorers/gaspar-corte-real"
+},
+{
+"@type": "ListItem",
+"position": 52,
+"url": "https://www.worldadventuresociety.org/explorers/george-vancouver"
+},
+{
+"@type": "ListItem",
+"position": 53,
+"url": "https://www.worldadventuresociety.org/explorers/gertrude-bell"
+},
+{
+"@type": "ListItem",
+"position": 54,
+"url": "https://www.worldadventuresociety.org/explorers/gil-gonzalez-davila"
+},
+{
+"@type": "ListItem",
+"position": 55,
+"url": "https://www.worldadventuresociety.org/explorers/hans-meyer"
+},
+{
+"@type": "ListItem",
+"position": 56,
+"url": "https://www.worldadventuresociety.org/explorers/harper-and-stuck"
+},
+{
+"@type": "ListItem",
+"position": 57,
+"url": "https://www.worldadventuresociety.org/explorers/henri-coudreau"
+},
+{
+"@type": "ListItem",
+"position": 58,
+"url": "https://www.worldadventuresociety.org/explorers/henri-guillaumet"
+},
+{
+"@type": "ListItem",
+"position": 59,
+"url": "https://www.worldadventuresociety.org/explorers/henri-pittier"
+},
+{
+"@type": "ListItem",
+"position": 60,
+"url": "https://www.worldadventuresociety.org/explorers/henry-hudson"
+},
+{
+"@type": "ListItem",
+"position": 61,
+"url": "https://www.worldadventuresociety.org/explorers/henry-morton-stanley"
+},
+{
+"@type": "ListItem",
+"position": 62,
+"url": "https://www.worldadventuresociety.org/explorers/henry-walter-bates"
+},
+{
+"@type": "ListItem",
+"position": 63,
+"url": "https://www.worldadventuresociety.org/explorers/hernando-de-soto"
+},
+{
+"@type": "ListItem",
+"position": 64,
+"url": "https://www.worldadventuresociety.org/explorers/hillary-and-tenzing"
+},
+{
+"@type": "ListItem",
+"position": 65,
+"url": "https://www.worldadventuresociety.org/explorers/ibn-battuta"
+},
+{
+"@type": "ListItem",
+"position": 66,
+"url": "https://www.worldadventuresociety.org/explorers/isabelle-eberhardt"
+},
+{
+"@type": "ListItem",
+"position": 67,
+"url": "https://www.worldadventuresociety.org/explorers/jacques-cartier"
+},
+{
+"@type": "ListItem",
+"position": 68,
+"url": "https://www.worldadventuresociety.org/explorers/jacques-cousteau"
+},
+{
+"@type": "ListItem",
+"position": 69,
+"url": "https://www.worldadventuresociety.org/explorers/james-bruce"
+},
+{
+"@type": "ListItem",
+"position": 70,
+"url": "https://www.worldadventuresociety.org/explorers/james-clark-ross"
+},
+{
+"@type": "ListItem",
+"position": 71,
+"url": "https://www.worldadventuresociety.org/explorers/james-cook"
+},
+{
+"@type": "ListItem",
+"position": 72,
+"url": "https://www.worldadventuresociety.org/explorers/jane-goodall"
+},
+{
+"@type": "ListItem",
+"position": 73,
+"url": "https://www.worldadventuresociety.org/explorers/jean-mermoz"
+},
+{
+"@type": "ListItem",
+"position": 74,
+"url": "https://www.worldadventuresociety.org/explorers/johannes-rebmann"
+},
+{
+"@type": "ListItem",
+"position": 75,
+"url": "https://www.worldadventuresociety.org/explorers/john-cabot"
+},
+{
+"@type": "ListItem",
+"position": 76,
+"url": "https://www.worldadventuresociety.org/explorers/john-franklin"
+},
+{
+"@type": "ListItem",
+"position": 77,
+"url": "https://www.worldadventuresociety.org/explorers/john-hanning-speke"
+},
+{
+"@type": "ListItem",
+"position": 78,
+"url": "https://www.worldadventuresociety.org/explorers/john-muir"
+},
+{
+"@type": "ListItem",
+"position": 79,
+"url": "https://www.worldadventuresociety.org/explorers/john-rae"
+},
+{
+"@type": "ListItem",
+"position": 80,
+"url": "https://www.worldadventuresociety.org/explorers/joseph-banks"
+},
+{
+"@type": "ListItem",
+"position": 81,
+"url": "https://www.worldadventuresociety.org/explorers/juan-rodriguez-cabrillo"
+},
+{
+"@type": "ListItem",
+"position": 82,
+"url": "https://www.worldadventuresociety.org/explorers/juan-sebastian-elcano"
+},
+{
+"@type": "ListItem",
+"position": 83,
+"url": "https://www.worldadventuresociety.org/explorers/juan-vazquez-de-coronado"
+},
+{
+"@type": "ListItem",
+"position": 84,
+"url": "https://www.worldadventuresociety.org/explorers/jules-dumont-durville"
+},
+{
+"@type": "ListItem",
+"position": 85,
+"url": "https://www.worldadventuresociety.org/explorers/julius-payer"
+},
+{
+"@type": "ListItem",
+"position": 86,
+"url": "https://www.worldadventuresociety.org/explorers/junko-tabei"
+},
+{
+"@type": "ListItem",
+"position": 87,
+"url": "https://www.worldadventuresociety.org/explorers/knud-rasmussen"
+},
+{
+"@type": "ListItem",
+"position": 88,
+"url": "https://www.worldadventuresociety.org/explorers/leif-erikson"
+},
+{
+"@type": "ListItem",
+"position": 89,
+"url": "https://www.worldadventuresociety.org/explorers/lewis-and-clark"
+},
+{
+"@type": "ListItem",
+"position": 90,
+"url": "https://www.worldadventuresociety.org/explorers/ludvig-mylius-erichsen"
+},
+{
+"@type": "ListItem",
+"position": 91,
+"url": "https://www.worldadventuresociety.org/explorers/marco-polo"
+},
+{
+"@type": "ListItem",
+"position": 92,
+"url": "https://www.worldadventuresociety.org/explorers/marcos-pontes"
+},
+{
+"@type": "ListItem",
+"position": 93,
+"url": "https://www.worldadventuresociety.org/explorers/martin-frobisher"
+},
+{
+"@type": "ListItem",
+"position": 94,
+"url": "https://www.worldadventuresociety.org/explorers/mary-kingsley"
+},
+{
+"@type": "ListItem",
+"position": 95,
+"url": "https://www.worldadventuresociety.org/explorers/matthew-henson"
+},
+{
+"@type": "ListItem",
+"position": 96,
+"url": "https://www.worldadventuresociety.org/explorers/matthias-zurbriggen"
+},
+{
+"@type": "ListItem",
+"position": 97,
+"url": "https://www.worldadventuresociety.org/explorers/michel-siffre"
+},
+{
+"@type": "ListItem",
+"position": 98,
+"url": "https://www.worldadventuresociety.org/explorers/nasib-al-bakri"
+},
+{
+"@type": "ListItem",
+"position": 99,
+"url": "https://www.worldadventuresociety.org/explorers/neil-armstrong"
+},
+{
+"@type": "ListItem",
+"position": 100,
+"url": "https://www.worldadventuresociety.org/explorers/norbert-casteret"
+},
+{
+"@type": "ListItem",
+"position": 101,
+"url": "https://www.worldadventuresociety.org/explorers/oleg-and-sophie-belly"
+},
+{
+"@type": "ListItem",
+"position": 102,
+"url": "https://www.worldadventuresociety.org/explorers/otto-nordenskjold"
+},
+{
+"@type": "ListItem",
+"position": 103,
+"url": "https://www.worldadventuresociety.org/explorers/pedro-alvares-cabral"
+},
+{
+"@type": "ListItem",
+"position": 104,
+"url": "https://www.worldadventuresociety.org/explorers/pedro-teixeira"
+},
+{
+"@type": "ListItem",
+"position": 105,
+"url": "https://www.worldadventuresociety.org/explorers/percy-fawcett"
+},
+{
+"@type": "ListItem",
+"position": 106,
+"url": "https://www.worldadventuresociety.org/explorers/pero-da-covilha"
+},
+{
+"@type": "ListItem",
+"position": 107,
+"url": "https://www.worldadventuresociety.org/explorers/peter-freuchen"
+},
+{
+"@type": "ListItem",
+"position": 108,
+"url": "https://www.worldadventuresociety.org/explorers/peter-wilhelm-lund"
+},
+{
+"@type": "ListItem",
+"position": 109,
+"url": "https://www.worldadventuresociety.org/explorers/prince-henry-the-navigator"
+},
+{
+"@type": "ListItem",
+"position": 110,
+"url": "https://www.worldadventuresociety.org/explorers/reinhold-messner"
+},
+{
+"@type": "ListItem",
+"position": 111,
+"url": "https://www.worldadventuresociety.org/explorers/richard-burton"
+},
+{
+"@type": "ListItem",
+"position": 112,
+"url": "https://www.worldadventuresociety.org/explorers/richard-byrd"
+},
+{
+"@type": "ListItem",
+"position": 113,
+"url": "https://www.worldadventuresociety.org/explorers/richard-spruce"
+},
+{
+"@type": "ListItem",
+"position": 114,
+"url": "https://www.worldadventuresociety.org/explorers/roald-amundsen"
+},
+{
+"@type": "ListItem",
+"position": 115,
+"url": "https://www.worldadventuresociety.org/explorers/robert-falcon-scott"
+},
+{
+"@type": "ListItem",
+"position": 116,
+"url": "https://www.worldadventuresociety.org/explorers/robert-fitzroy"
+},
+{
+"@type": "ListItem",
+"position": 117,
+"url": "https://www.worldadventuresociety.org/explorers/robert-peary"
+},
+{
+"@type": "ListItem",
+"position": 118,
+"url": "https://www.worldadventuresociety.org/explorers/robert-schomburgk"
+},
+{
+"@type": "ListItem",
+"position": 119,
+"url": "https://www.worldadventuresociety.org/explorers/stephen-bishop"
+},
+{
+"@type": "ListItem",
+"position": 120,
+"url": "https://www.worldadventuresociety.org/explorers/sydney-possuelo"
+},
+{
+"@type": "ListItem",
+"position": 121,
+"url": "https://www.worldadventuresociety.org/explorers/sylvia-earle"
+},
+{
+"@type": "ListItem",
+"position": 122,
+"url": "https://www.worldadventuresociety.org/explorers/t-e-lawrence"
+},
+{
+"@type": "ListItem",
+"position": 123,
+"url": "https://www.worldadventuresociety.org/explorers/thor-heyerdahl"
+},
+{
+"@type": "ListItem",
+"position": 124,
+"url": "https://www.worldadventuresociety.org/explorers/umberto-nobile"
+},
+{
+"@type": "ListItem",
+"position": 125,
+"url": "https://www.worldadventuresociety.org/explorers/valentina-tereshkova"
+},
+{
+"@type": "ListItem",
+"position": 126,
+"url": "https://www.worldadventuresociety.org/explorers/vasco-da-gama"
+},
+{
+"@type": "ListItem",
+"position": 127,
+"url": "https://www.worldadventuresociety.org/explorers/vasco-nunez-de-balboa"
+},
+{
+"@type": "ListItem",
+"position": 128,
+"url": "https://www.worldadventuresociety.org/explorers/villas-boas-brothers"
+},
+{
+"@type": "ListItem",
+"position": 129,
+"url": "https://www.worldadventuresociety.org/explorers/vitus-bering"
+},
+{
+"@type": "ListItem",
+"position": 130,
+"url": "https://www.worldadventuresociety.org/explorers/vivian-fuchs"
+},
+{
+"@type": "ListItem",
+"position": 131,
+"url": "https://www.worldadventuresociety.org/explorers/walter-bonatti"
+},
+{
+"@type": "ListItem",
+"position": 132,
+"url": "https://www.worldadventuresociety.org/explorers/wanda-rutkiewicz"
+},
+{
+"@type": "ListItem",
+"position": 133,
+"url": "https://www.worldadventuresociety.org/explorers/wilfred-thesiger"
+},
+{
+"@type": "ListItem",
+"position": 134,
+"url": "https://www.worldadventuresociety.org/explorers/willem-barentsz"
+},
+{
+"@type": "ListItem",
+"position": 135,
+"url": "https://www.worldadventuresociety.org/explorers/william-beebe"
+},
+{
+"@type": "ListItem",
+"position": 136,
+"url": "https://www.worldadventuresociety.org/explorers/william-more-gabb"
+},
+{
+"@type": "ListItem",
+"position": 137,
+"url": "https://www.worldadventuresociety.org/explorers/yuri-gagarin"
+},
+{
+"@type": "ListItem",
+"position": 138,
+"url": "https://www.worldadventuresociety.org/explorers/zheng-he"
+}
+],
+"numberOfItems": 138
+},
+"name": "Grandes exploradores",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society (WAS)",
+"url": "https://www.worldadventuresociety.org/"
+},
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores"
+},
+"/world/great-explorers-aviation": {
+"@context": "https://schema.org",
+"@type": "CollectionPage",
+"description": "Pioneiros da aviação e da exploração aérea.",
+"inLanguage": "pt-BR",
+"isPartOf": {
+"@type": "CollectionPage",
+"name": "Grandes exploradores",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores"
+},
+"mainEntity": {
+"@type": "ItemList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"name": "Jean Mermoz",
+"position": 1,
+"url": "https://www.worldadventuresociety.org/explorers/jean-mermoz"
+},
+{
+"@type": "ListItem",
+"name": "Antoine de Saint-Exupéry",
+"position": 2,
+"url": "https://www.worldadventuresociety.org/explorers/antoine-de-saint-exupery"
+},
+{
+"@type": "ListItem",
+"name": "Henri Guillaumet",
+"position": 3,
+"url": "https://www.worldadventuresociety.org/explorers/henri-guillaumet"
+},
+{
+"@type": "ListItem",
+"name": "Roald Amundsen",
+"position": 4,
+"url": "https://www.worldadventuresociety.org/explorers/roald-amundsen"
+},
+{
+"@type": "ListItem",
+"name": "Alberto Santos-Dumont",
+"position": 5,
+"url": "https://www.worldadventuresociety.org/explorers/alberto-santos-dumont"
+},
+{
+"@type": "ListItem",
+"name": "Amelia Earhart",
+"position": 6,
+"url": "https://www.worldadventuresociety.org/explorers/amelia-earhart"
+},
+{
+"@type": "ListItem",
+"name": "Charles Lindbergh",
+"position": 7,
+"url": "https://www.worldadventuresociety.org/explorers/charles-lindbergh"
+},
+{
+"@type": "ListItem",
+"name": "Richard Byrd",
+"position": 8,
+"url": "https://www.worldadventuresociety.org/explorers/richard-byrd"
+},
+{
+"@type": "ListItem",
+"name": "Auguste Piccard",
+"position": 9,
+"url": "https://www.worldadventuresociety.org/explorers/auguste-piccard"
+},
+{
+"@type": "ListItem",
+"name": "Umberto Nobile",
+"position": 10,
+"url": "https://www.worldadventuresociety.org/explorers/umberto-nobile"
+}
+]
+},
+"name": "Grandes exploradores: Aviação",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society (WAS)",
+"url": "https://www.worldadventuresociety.org/"
+},
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-aviacao"
+},
+"/world/great-explorers-backlands-and-indigenous-peoples": {
+"@context": "https://schema.org",
+"@type": "CollectionPage",
+"description": "Exploradores do sertão brasileiro e da Amazônia e defensores dos povos indígenas.",
+"inLanguage": "pt-BR",
+"isPartOf": {
+"@type": "CollectionPage",
+"name": "Grandes exploradores",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores"
+},
+"mainEntity": {
+"@type": "ItemList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"position": 1,
+"url": "https://www.worldadventuresociety.org/explorers/villas-boas-brothers"
+},
+{
+"@type": "ListItem",
+"position": 2,
+"url": "https://www.worldadventuresociety.org/explorers/candido-rondon"
+},
+{
+"@type": "ListItem",
+"position": 3,
+"url": "https://www.worldadventuresociety.org/explorers/percy-fawcett"
+},
+{
+"@type": "ListItem",
+"position": 4,
+"url": "https://www.worldadventuresociety.org/explorers/henri-coudreau"
+},
+{
+"@type": "ListItem",
+"position": 5,
+"url": "https://www.worldadventuresociety.org/explorers/carl-von-martius"
+},
+{
+"@type": "ListItem",
+"position": 6,
+"url": "https://www.worldadventuresociety.org/explorers/sydney-possuelo"
+},
+{
+"@type": "ListItem",
+"position": 7,
+"url": "https://www.worldadventuresociety.org/explorers/pedro-teixeira"
+},
+{
+"@type": "ListItem",
+"position": 8,
+"url": "https://www.worldadventuresociety.org/explorers/francisco-de-orellana"
+},
+{
+"@type": "ListItem",
+"position": 9,
+"url": "https://www.worldadventuresociety.org/explorers/hernando-de-soto"
+},
+{
+"@type": "ListItem",
+"position": 10,
+"url": "https://www.worldadventuresociety.org/explorers/fernao-dias-pais"
+}
+],
+"numberOfItems": 10
+},
+"name": "Grandes exploradores: Sertão e povos indígenas",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society (WAS)",
+"url": "https://www.worldadventuresociety.org/"
+},
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-sertao-e-povos-indigenas"
+},
+"/world/great-explorers-caves-and-underground": {
+"@context": "https://schema.org",
+"@type": "CollectionPage",
+"description": "Grandes exploradores das cavernas e do mundo subterrâneo: Padirac, Montespan, a Caverna Mammoth, as grutas de Lagoa Santa e as experiências fora do tempo.",
+"inLanguage": "pt-BR",
+"isPartOf": {
+"@type": "CollectionPage",
+"name": "Grandes exploradores",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores"
+},
+"mainEntity": {
+"@type": "ItemList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"position": 1,
+"url": "https://www.worldadventuresociety.org/explorers/edouard-alfred-martel"
+},
+{
+"@type": "ListItem",
+"position": 2,
+"url": "https://www.worldadventuresociety.org/explorers/norbert-casteret"
+},
+{
+"@type": "ListItem",
+"position": 3,
+"url": "https://www.worldadventuresociety.org/explorers/stephen-bishop"
+},
+{
+"@type": "ListItem",
+"position": 4,
+"url": "https://www.worldadventuresociety.org/explorers/michel-siffre"
+},
+{
+"@type": "ListItem",
+"position": 5,
+"url": "https://www.worldadventuresociety.org/explorers/peter-wilhelm-lund"
+}
+],
+"numberOfItems": 5
+},
+"name": "Grandes exploradores: Cavernas e mundo subterrâneo",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society (WAS)",
+"url": "https://www.worldadventuresociety.org/"
+},
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-cavernas-e-mundo-subterraneo"
+},
+"/world/great-explorers-deserts-and-great-crossings": {
+"@context": "https://schema.org",
+"@type": "CollectionPage",
+"description": "Grandes exploradores dos desertos e das grandes travessias por terra: Saara, Arábia, Rota da Seda e Ásia Central.",
+"inLanguage": "pt-BR",
+"isPartOf": {
+"@type": "CollectionPage",
+"name": "Grandes exploradores",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores"
+},
+"mainEntity": {
+"@type": "ItemList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"name": "Pero da Covilhã",
+"position": 1,
+"url": "https://www.worldadventuresociety.org/explorers/pero-da-covilha"
+},
+{
+"@type": "ListItem",
+"name": "Ibn Battuta",
+"position": 2,
+"url": "https://www.worldadventuresociety.org/explorers/ibn-battuta"
+},
+{
+"@type": "ListItem",
+"name": "Marco Polo",
+"position": 3,
+"url": "https://www.worldadventuresociety.org/explorers/marco-polo"
+},
+{
+"@type": "ListItem",
+"name": "Gertrude Bell",
+"position": 4,
+"url": "https://www.worldadventuresociety.org/explorers/gertrude-bell"
+},
+{
+"@type": "ListItem",
+"name": "Wilfred Thesiger",
+"position": 5,
+"url": "https://www.worldadventuresociety.org/explorers/wilfred-thesiger"
+},
+{
+"@type": "ListItem",
+"name": "Isabelle Eberhardt",
+"position": 6,
+"url": "https://www.worldadventuresociety.org/explorers/isabelle-eberhardt"
+},
+{
+"@type": "ListItem",
+"name": "Ella Maillart",
+"position": 7,
+"url": "https://www.worldadventuresociety.org/explorers/ella-maillart"
+},
+{
+"@type": "ListItem",
+"name": "Zheng He",
+"position": 8,
+"url": "https://www.worldadventuresociety.org/explorers/zheng-he"
+},
+{
+"@type": "ListItem",
+"name": "T. E. Lawrence",
+"position": 9,
+"url": "https://www.worldadventuresociety.org/explorers/t-e-lawrence"
+},
+{
+"@type": "ListItem",
+"name": "Auda abu Tayi",
+"position": 10,
+"url": "https://www.worldadventuresociety.org/explorers/auda-abu-tayi"
+},
+{
+"@type": "ListItem",
+"name": "Faisal I",
+"position": 11,
+"url": "https://www.worldadventuresociety.org/explorers/faisal-i"
+},
+{
+"@type": "ListItem",
+"name": "Nasib al-Bakri",
+"position": 12,
+"url": "https://www.worldadventuresociety.org/explorers/nasib-al-bakri"
+}
+]
+},
+"name": "Grandes exploradores: Desertos e grandes travessias",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society (WAS)",
+"url": "https://www.worldadventuresociety.org/"
+},
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-desertos-e-grandes-travessias"
+},
+"/world/great-explorers-jungles-and-rainforests": {
+"@context": "https://schema.org",
+"@type": "CollectionPage",
+"description": "Grandes exploradores das selvas e florestas tropicais: Amazônia, Orinoco e a floresta equatorial da África.",
+"inLanguage": "pt-BR",
+"isPartOf": {
+"@type": "CollectionPage",
+"name": "Grandes exploradores",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores"
+},
+"mainEntity": {
+"@type": "ItemList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"name": "Francisco de Orellana",
+"position": 1,
+"url": "https://www.worldadventuresociety.org/explorers/francisco-de-orellana"
+},
+{
+"@type": "ListItem",
+"name": "Pedro Teixeira",
+"position": 2,
+"url": "https://www.worldadventuresociety.org/explorers/pedro-teixeira"
+},
+{
+"@type": "ListItem",
+"name": "Alexander von Humboldt",
+"position": 3,
+"url": "https://www.worldadventuresociety.org/explorers/alexander-von-humboldt"
+},
+{
+"@type": "ListItem",
+"name": "Carl von Martius",
+"position": 4,
+"url": "https://www.worldadventuresociety.org/explorers/carl-von-martius"
+},
+{
+"@type": "ListItem",
+"name": "Alfred Russel Wallace",
+"position": 5,
+"url": "https://www.worldadventuresociety.org/explorers/alfred-russel-wallace"
+},
+{
+"@type": "ListItem",
+"name": "Henry Walter Bates",
+"position": 6,
+"url": "https://www.worldadventuresociety.org/explorers/henry-walter-bates"
+},
+{
+"@type": "ListItem",
+"name": "Henri Coudreau",
+"position": 7,
+"url": "https://www.worldadventuresociety.org/explorers/henri-coudreau"
+},
+{
+"@type": "ListItem",
+"name": "Mary Kingsley",
+"position": 8,
+"url": "https://www.worldadventuresociety.org/explorers/mary-kingsley"
+},
+{
+"@type": "ListItem",
+"name": "Marechal Rondon",
+"position": 9,
+"url": "https://www.worldadventuresociety.org/explorers/candido-rondon"
+},
+{
+"@type": "ListItem",
+"name": "Percy Fawcett",
+"position": 10,
+"url": "https://www.worldadventuresociety.org/explorers/percy-fawcett"
+},
+{
+"@type": "ListItem",
+"name": "Richard Spruce",
+"position": 11,
+"url": "https://www.worldadventuresociety.org/explorers/richard-spruce"
+}
+]
+},
+"name": "Grandes exploradores: Selvas e florestas tropicais",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society (WAS)",
+"url": "https://www.worldadventuresociety.org/"
+},
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-selvas-e-florestas-tropicais"
+},
+"/world/great-explorers-mountains": {
+"@context": "https://schema.org",
+"@type": "CollectionPage",
+"description": "Grandes exploradores das montanhas e alpinistas.",
+"inLanguage": "pt-BR",
+"isPartOf": {
+"@type": "CollectionPage",
+"name": "Grandes exploradores",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores"
+},
+"mainEntity": {
+"@type": "ItemList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"name": "Reinhold Messner",
+"position": 1,
+"url": "https://www.worldadventuresociety.org/explorers/reinhold-messner"
+},
+{
+"@type": "ListItem",
+"name": "Edmund Hillary e Tenzing Norgay",
+"position": 2,
+"url": "https://www.worldadventuresociety.org/explorers/hillary-and-tenzing"
+},
+{
+"@type": "ListItem",
+"name": "Junko Tabei",
+"position": 3,
+"url": "https://www.worldadventuresociety.org/explorers/junko-tabei"
+},
+{
+"@type": "ListItem",
+"name": "Walter Bonatti",
+"position": 4,
+"url": "https://www.worldadventuresociety.org/explorers/walter-bonatti"
+},
+{
+"@type": "ListItem",
+"name": "Wanda Rutkiewicz",
+"position": 5,
+"url": "https://www.worldadventuresociety.org/explorers/wanda-rutkiewicz"
+}
+]
+},
+"name": "Grandes exploradores: Montanhas",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society (WAS)",
+"url": "https://www.worldadventuresociety.org/"
+},
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-montanhas"
+},
+"/world/great-explorers-oceans-and-navigation": {
+"@context": "https://schema.org",
+"@type": "CollectionPage",
+"description": "Grandes exploradores dos oceanos e navegadores.",
+"inLanguage": "pt-BR",
+"isPartOf": {
+"@type": "CollectionPage",
+"name": "Grandes exploradores",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores"
+},
+"mainEntity": {
+"@type": "ItemList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"name": "Infante Dom Henrique",
+"position": 1,
+"url": "https://www.worldadventuresociety.org/explorers/prince-henry-the-navigator"
+},
+{
+"@type": "ListItem",
+"name": "Bartolomeu Dias",
+"position": 2,
+"url": "https://www.worldadventuresociety.org/explorers/bartolomeu-dias"
+},
+{
+"@type": "ListItem",
+"name": "Cristóvão Colombo",
+"position": 3,
+"url": "https://www.worldadventuresociety.org/explorers/christopher-columbus"
+},
+{
+"@type": "ListItem",
+"name": "Américo Vespúcio",
+"position": 4,
+"url": "https://www.worldadventuresociety.org/explorers/amerigo-vespucci"
+},
+{
+"@type": "ListItem",
+"name": "Vasco da Gama",
+"position": 5,
+"url": "https://www.worldadventuresociety.org/explorers/vasco-da-gama"
+},
+{
+"@type": "ListItem",
+"name": "Pedro Álvares Cabral",
+"position": 6,
+"url": "https://www.worldadventuresociety.org/explorers/pedro-alvares-cabral"
+},
+{
+"@type": "ListItem",
+"name": "Fernão de Magalhães",
+"position": 7,
+"url": "https://www.worldadventuresociety.org/explorers/ferdinand-magellan"
+},
+{
+"@type": "ListItem",
+"name": "Francis Drake",
+"position": 8,
+"url": "https://www.worldadventuresociety.org/explorers/francis-drake"
+},
+{
+"@type": "ListItem",
+"name": "Ernest Shackleton",
+"position": 9,
+"url": "https://www.worldadventuresociety.org/explorers/ernest-shackleton"
+},
+{
+"@type": "ListItem",
+"name": "Charles Darwin",
+"position": 10,
+"url": "https://www.worldadventuresociety.org/explorers/charles-darwin"
+},
+{
+"@type": "ListItem",
+"name": "Jacques Cousteau",
+"position": 11,
+"url": "https://www.worldadventuresociety.org/explorers/jacques-cousteau"
+},
+{
+"@type": "ListItem",
+"name": "James Cook",
+"position": 12,
+"url": "https://www.worldadventuresociety.org/explorers/james-cook"
+},
+{
+"@type": "ListItem",
+"name": "Thor Heyerdahl",
+"position": 13,
+"url": "https://www.worldadventuresociety.org/explorers/thor-heyerdahl"
+},
+{
+"@type": "ListItem",
+"name": "Auguste Piccard",
+"position": 14,
+"url": "https://www.worldadventuresociety.org/explorers/auguste-piccard"
+},
+{
+"@type": "ListItem",
+"name": "Sylvia Earle",
+"position": 15,
+"url": "https://www.worldadventuresociety.org/explorers/sylvia-earle"
+},
+{
+"@type": "ListItem",
+"name": "Amyr Klink",
+"position": 16,
+"url": "https://www.worldadventuresociety.org/explorers/amyr-klink"
+},
+{
+"@type": "ListItem",
+"name": "Leif Eriksson",
+"position": 17,
+"url": "https://www.worldadventuresociety.org/explorers/leif-erikson"
+},
+{
+"@type": "ListItem",
+"name": "Juan Sebastián Elcano",
+"position": 18,
+"url": "https://www.worldadventuresociety.org/explorers/juan-sebastian-elcano"
+},
+{
+"@type": "ListItem",
+"name": "Giovanni Caboto",
+"position": 19,
+"url": "https://www.worldadventuresociety.org/explorers/john-cabot"
+},
+{
+"@type": "ListItem",
+"name": "Vasco Núñez de Balboa",
+"position": 20,
+"url": "https://www.worldadventuresociety.org/explorers/vasco-nunez-de-balboa"
+},
+{
+"@type": "ListItem",
+"name": "Pero da Covilhã",
+"position": 21,
+"url": "https://www.worldadventuresociety.org/explorers/pero-da-covilha"
+},
+{
+"@type": "ListItem",
+"name": "Gaspar Corte-Real",
+"position": 22,
+"url": "https://www.worldadventuresociety.org/explorers/gaspar-corte-real"
+},
+{
+"@type": "ListItem",
+"name": "João Rodrigues Cabrilho",
+"position": 23,
+"url": "https://www.worldadventuresociety.org/explorers/juan-rodriguez-cabrillo"
+},
+{
+"@type": "ListItem",
+"name": "Fernão Mendes Pinto",
+"position": 24,
+"url": "https://www.worldadventuresociety.org/explorers/fernao-mendes-pinto"
+},
+{
+"@type": "ListItem",
+"name": "Jacques Cartier",
+"position": 25,
+"url": "https://www.worldadventuresociety.org/explorers/jacques-cartier"
+},
+{
+"@type": "ListItem",
+"name": "Abel Tasman",
+"position": 26,
+"url": "https://www.worldadventuresociety.org/explorers/abel-tasman"
+}
+]
+},
+"name": "Grandes exploradores: Oceanos e navegação",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society (WAS)",
+"url": "https://www.worldadventuresociety.org/"
+},
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-oceanos-e-navegacao"
+},
+"/world/great-explorers-poles": {
+"@context": "https://schema.org",
+"@type": "CollectionPage",
+"description": "Grandes exploradores dos polos: Ártico e Antártida.",
+"inLanguage": "pt-BR",
+"isPartOf": {
+"@type": "CollectionPage",
+"name": "Grandes exploradores",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores"
+},
+"mainEntity": {
+"@type": "ItemList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"name": "Ernest Shackleton",
+"position": 1,
+"url": "https://www.worldadventuresociety.org/explorers/ernest-shackleton"
+},
+{
+"@type": "ListItem",
+"name": "Roald Amundsen",
+"position": 2,
+"url": "https://www.worldadventuresociety.org/explorers/roald-amundsen"
+},
+{
+"@type": "ListItem",
+"name": "Fridtjof Nansen",
+"position": 3,
+"url": "https://www.worldadventuresociety.org/explorers/fridtjof-nansen"
+},
+{
+"@type": "ListItem",
+"name": "Robert Peary",
+"position": 4,
+"url": "https://www.worldadventuresociety.org/explorers/robert-peary"
+},
+{
+"@type": "ListItem",
+"name": "Matthew Henson",
+"position": 5,
+"url": "https://www.worldadventuresociety.org/explorers/matthew-henson"
+},
+{
+"@type": "ListItem",
+"name": "Robert Falcon Scott",
+"position": 6,
+"url": "https://www.worldadventuresociety.org/explorers/robert-falcon-scott"
+},
+{
+"@type": "ListItem",
+"name": "Børge Ousland",
+"position": 7,
+"url": "https://www.worldadventuresociety.org/explorers/borge-ousland"
+},
+{
+"@type": "ListItem",
+"name": "Douglas Mawson",
+"position": 8,
+"url": "https://www.worldadventuresociety.org/explorers/douglas-mawson"
+},
+{
+"@type": "ListItem",
+"name": "Richard Byrd",
+"position": 9,
+"url": "https://www.worldadventuresociety.org/explorers/richard-byrd"
+},
+{
+"@type": "ListItem",
+"name": "Knud Rasmussen",
+"position": 10,
+"url": "https://www.worldadventuresociety.org/explorers/knud-rasmussen"
+},
+{
+"@type": "ListItem",
+"name": "Amyr Klink",
+"position": 11,
+"url": "https://www.worldadventuresociety.org/explorers/amyr-klink"
+},
+{
+"@type": "ListItem",
+"name": "Umberto Nobile",
+"position": 12,
+"url": "https://www.worldadventuresociety.org/explorers/umberto-nobile"
+},
+{
+"@type": "ListItem",
+"name": "Willem Barentsz",
+"position": 13,
+"url": "https://www.worldadventuresociety.org/explorers/willem-barentsz"
+},
+{
+"@type": "ListItem",
+"name": "John Franklin",
+"position": 14,
+"url": "https://www.worldadventuresociety.org/explorers/john-franklin"
+}
+]
+},
+"name": "Grandes exploradores: Polos",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society (WAS)",
+"url": "https://www.worldadventuresociety.org/"
+},
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-polos"
+},
+"/world/great-explorers-rivers-and-great-descents": {
+"@context": "https://schema.org",
+"@type": "CollectionPage",
+"description": "Grandes exploradores dos rios e das grandes descidas: Amazonas, Nilo, Congo, Zambeze, Mississippi e São Lourenço.",
+"inLanguage": "pt-BR",
+"isPartOf": {
+"@type": "CollectionPage",
+"name": "Grandes exploradores",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores"
+},
+"mainEntity": {
+"@type": "ItemList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"name": "Francisco de Orellana",
+"position": 1,
+"url": "https://www.worldadventuresociety.org/explorers/francisco-de-orellana"
+},
+{
+"@type": "ListItem",
+"name": "Hernando de Soto",
+"position": 2,
+"url": "https://www.worldadventuresociety.org/explorers/hernando-de-soto"
+},
+{
+"@type": "ListItem",
+"name": "Jacques Cartier",
+"position": 3,
+"url": "https://www.worldadventuresociety.org/explorers/jacques-cartier"
+},
+{
+"@type": "ListItem",
+"name": "Pedro Teixeira",
+"position": 4,
+"url": "https://www.worldadventuresociety.org/explorers/pedro-teixeira"
+},
+{
+"@type": "ListItem",
+"name": "Richard Burton",
+"position": 5,
+"url": "https://www.worldadventuresociety.org/explorers/richard-burton"
+},
+{
+"@type": "ListItem",
+"name": "John Hanning Speke",
+"position": 6,
+"url": "https://www.worldadventuresociety.org/explorers/john-hanning-speke"
+},
+{
+"@type": "ListItem",
+"name": "David Livingstone",
+"position": 7,
+"url": "https://www.worldadventuresociety.org/explorers/david-livingstone"
+},
+{
+"@type": "ListItem",
+"name": "Henry Morton Stanley",
+"position": 8,
+"url": "https://www.worldadventuresociety.org/explorers/henry-morton-stanley"
+},
+{
+"@type": "ListItem",
+"name": "Henri Coudreau",
+"position": 9,
+"url": "https://www.worldadventuresociety.org/explorers/henri-coudreau"
+},
+{
+"@type": "ListItem",
+"name": "Mary Kingsley",
+"position": 10,
+"url": "https://www.worldadventuresociety.org/explorers/mary-kingsley"
+}
+]
+},
+"name": "Grandes exploradores: Rios e grandes descidas",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society (WAS)",
+"url": "https://www.worldadventuresociety.org/"
+},
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-rios-e-grandes-descidas"
+},
+"/world/great-explorers-science": {
+"@context": "https://schema.org",
+"@type": "CollectionPage",
+"description": "Exploradores cujas expedições mudaram a ciência.",
+"inLanguage": "pt-BR",
+"isPartOf": {
+"@type": "CollectionPage",
+"name": "Grandes exploradores",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores"
+},
+"mainEntity": {
+"@type": "ItemList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"position": 1,
+"url": "https://www.worldadventuresociety.org/explorers/charles-darwin"
+},
+{
+"@type": "ListItem",
+"position": 2,
+"url": "https://www.worldadventuresociety.org/explorers/candido-rondon"
+},
+{
+"@type": "ListItem",
+"position": 3,
+"url": "https://www.worldadventuresociety.org/explorers/jacques-cousteau"
+},
+{
+"@type": "ListItem",
+"position": 4,
+"url": "https://www.worldadventuresociety.org/explorers/henri-coudreau"
+},
+{
+"@type": "ListItem",
+"position": 5,
+"url": "https://www.worldadventuresociety.org/explorers/alexander-von-humboldt"
+},
+{
+"@type": "ListItem",
+"position": 6,
+"url": "https://www.worldadventuresociety.org/explorers/alfred-russel-wallace"
+},
+{
+"@type": "ListItem",
+"position": 7,
+"url": "https://www.worldadventuresociety.org/explorers/henry-walter-bates"
+},
+{
+"@type": "ListItem",
+"position": 8,
+"url": "https://www.worldadventuresociety.org/explorers/james-cook"
+},
+{
+"@type": "ListItem",
+"position": 9,
+"url": "https://www.worldadventuresociety.org/explorers/carl-von-martius"
+},
+{
+"@type": "ListItem",
+"position": 10,
+"url": "https://www.worldadventuresociety.org/explorers/jane-goodall"
+},
+{
+"@type": "ListItem",
+"position": 11,
+"url": "https://www.worldadventuresociety.org/explorers/mary-kingsley"
+},
+{
+"@type": "ListItem",
+"position": 12,
+"url": "https://www.worldadventuresociety.org/explorers/augusto-ruschi"
+},
+{
+"@type": "ListItem",
+"position": 13,
+"url": "https://www.worldadventuresociety.org/explorers/sylvia-earle"
+},
+{
+"@type": "ListItem",
+"position": 14,
+"url": "https://www.worldadventuresociety.org/explorers/alfred-wegener"
+},
+{
+"@type": "ListItem",
+"position": 15,
+"url": "https://www.worldadventuresociety.org/explorers/john-muir"
+},
+{
+"@type": "ListItem",
+"position": 16,
+"url": "https://www.worldadventuresociety.org/explorers/ferdinand-hayden"
+},
+{
+"@type": "ListItem",
+"position": 17,
+"url": "https://www.worldadventuresociety.org/explorers/francisco-moreno"
+},
+{
+"@type": "ListItem",
+"position": 18,
+"url": "https://www.worldadventuresociety.org/explorers/joseph-banks"
+},
+{
+"@type": "ListItem",
+"position": 19,
+"url": "https://www.worldadventuresociety.org/explorers/alexander-von-frantzius"
+},
+{
+"@type": "ListItem",
+"position": 20,
+"url": "https://www.worldadventuresociety.org/explorers/william-more-gabb"
+},
+{
+"@type": "ListItem",
+"position": 21,
+"url": "https://www.worldadventuresociety.org/explorers/henri-pittier"
+},
+{
+"@type": "ListItem",
+"position": 22,
+"url": "https://www.worldadventuresociety.org/explorers/william-beebe"
+},
+{
+"@type": "ListItem",
+"position": 23,
+"url": "https://www.worldadventuresociety.org/explorers/daniel-janzen"
+},
+{
+"@type": "ListItem",
+"position": 24,
+"url": "https://www.worldadventuresociety.org/explorers/peter-wilhelm-lund"
+}
+],
+"numberOfItems": 24
+},
+"name": "Grandes exploradores: Ciência",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society (WAS)",
+"url": "https://www.worldadventuresociety.org/"
+},
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-ciencia"
+},
+"/world/great-explorers-space-and-stratosphere": {
+"@context": "https://schema.org",
+"@type": "CollectionPage",
+"description": "Grandes exploradores do espaço e da estratosfera: Piccard no balão, Gagarin, Tereshkova, Armstrong na Lua e Marcos Pontes, o primeiro astronauta brasileiro.",
+"inLanguage": "pt-BR",
+"isPartOf": {
+"@type": "CollectionPage",
+"name": "Grandes exploradores",
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores"
+},
+"mainEntity": {
+"@type": "ItemList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"name": "Auguste Piccard",
+"position": 1,
+"url": "https://www.worldadventuresociety.org/explorers/auguste-piccard"
+},
+{
+"@type": "ListItem",
+"name": "Yuri Gagarin",
+"position": 2,
+"url": "https://www.worldadventuresociety.org/explorers/yuri-gagarin"
+},
+{
+"@type": "ListItem",
+"name": "Valentina Tereshkova",
+"position": 3,
+"url": "https://www.worldadventuresociety.org/explorers/valentina-tereshkova"
+},
+{
+"@type": "ListItem",
+"name": "Neil Armstrong",
+"position": 4,
+"url": "https://www.worldadventuresociety.org/explorers/neil-armstrong"
+},
+{
+"@type": "ListItem",
+"name": "Marcos Pontes",
+"position": 5,
+"url": "https://www.worldadventuresociety.org/explorers/marcos-pontes"
+}
+]
+},
+"name": "Grandes exploradores: Espaço e estratosfera",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society (WAS)",
+"url": "https://www.worldadventuresociety.org/"
+},
+"url": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores-espaco-e-estratosfera"
+},
+"/world/highlight-of-the-day": null,
+"/world/historic-expeditions": null,
+"/world/inuit": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Article",
+"about": [
+{
+"@type": "Thing",
+"name": "Inuit",
+"sameAs": "https://pt.wikipedia.org/wiki/Inuítes"
+},
+{
+"@type": "Place",
+"name": "Inuit Nunangat"
+},
+{
+"@type": "Place",
+"name": "Groenlândia"
+},
+{
+"@type": "Place",
+"name": "Nunavut"
+}
+],
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society",
+"url": "https://worldadventuresociety.org"
+},
+"dateModified": "2026-11-26",
+"datePublished": "2026-11-26",
+"description": "Grande reportagem sobre os Inuit do Alasca, do Canadá e da Groenlândia: história, caça, iglus, trenós e caiaques, espiritualidade, arte, direitos e o Ártico que esquenta.",
+"headline": "Inuit: viver onde o mar congela",
+"image": [
+"https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b07932dc387e756c84ecb35_inu-hero.jpg",
+"https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b079495eadc3e66eef8559e_inu-mapa-terras.svg"
+],
+"inLanguage": "pt-BR",
+"keywords": "Inuit, Inuk, esquimó, Ártico, iglu, caiaque, Nunavut, Groenlândia, Alasca, mudanças climáticas, gelo marinho",
+"mainEntityOfPage": "https://worldadventuresociety.org/mundo-was/inuit",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society",
+"url": "https://worldadventuresociety.org"
+}
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/",
+"name": "Início",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was",
+"name": "Mundo WAS",
+"position": 2
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was/inuit",
+"name": "Inuit: viver onde o mar congela",
+"position": 3
+}
+]
+}
+]
+},
+"/world/living-jewels-of-costa-rica": {
+"@context": "https://schema.org",
+"@type": "Article",
+"about": [
+"Costa Rica",
+"Biodiversidade",
+"Anfíbios",
+"Aves",
+"Borboletas"
+],
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society"
+},
+"datePublished": "2026-11-28",
+"headline": "As joias vivas da Costa Rica",
+"image": "https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b0acbde1f6346cca8fd4b7a_jv-frog-d.jpg",
+"inLanguage": "pt-BR",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society"
+}
+},
+"/world/northeast-greenland": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Article",
+"about": {
+"@id": "#parque"
+},
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society"
+},
+"datePublished": "2026-11-26",
+"description": "Grande reportagem sobre o Parque Nacional do Nordeste da Groenlândia, o maior do mundo: gelo, primeiros povos, expedições, guerra, Patrulha Sirius e as geleiras que mudam.",
+"headline": "Nordeste da Groenlândia: o parque no fim da terra",
+"image": "https://s3.amazonaws.com/webflow-prod-assets/5c8fb586e1e6032286bcf1ef/6b0860392fba12256c55562e_grl-hero.jpg",
+"inLanguage": "pt-BR",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society"
+}
+},
+{
+"@id": "#parque",
+"@type": [
+"Park",
+"TouristDestination"
+],
+"alternateName": "Northeast Greenland National Park",
+"containedInPlace": {
+"@type": "Place",
+"name": "Groenlândia"
+},
+"geo": {
+"@type": "GeoCoordinates",
+"latitude": 77,
+"longitude": -30
+},
+"name": "Parque Nacional do Nordeste da Groenlândia"
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was",
+"name": "Mundo WAS",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was/territorios-de-aventura",
+"name": "Territórios de Aventura",
+"position": 2
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was/northeast-greenland",
+"name": "Nordeste da Groenlândia",
+"position": 3
+}
+]
+}
+]
+},
+"/world/northwest-passage": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Article",
+"about": {
+"@id": "#northwest-passage"
+},
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society"
+},
+"datePublished": "2026-11-26",
+"description": "Grande reportagem sobre a Passagem Noroeste, a rota de gelo entre o Atlântico e o Pacífico pelo Ártico canadense: os inuítes, Frobisher, Hudson, a expedição Franklin, as buscas, McClure, Amundsen, o St. Roch, Rasmussen, os naufrágios achados, o degelo e a travessia Rota Polar.",
+"headline": "Passagem Noroeste: o atalho de gelo entre dois oceanos",
+"image": "https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b089d2959c1ec41a0c71835_pnw-hero.jpg",
+"inLanguage": "pt-BR",
+"mentions": [
+{
+"@type": "Person",
+"name": "Martin Frobisher",
+"url": "https://worldadventuresociety.org/explorers/martin-frobisher"
+},
+{
+"@type": "Person",
+"name": "Henry Hudson",
+"url": "https://worldadventuresociety.org/explorers/henry-hudson"
+},
+{
+"@type": "Person",
+"name": "John Franklin",
+"url": "https://worldadventuresociety.org/explorers/john-franklin"
+},
+{
+"@type": "Person",
+"name": "Charles Francis Hall",
+"url": "https://worldadventuresociety.org/explorers/charles-francis-hall"
+},
+{
+"@type": "Person",
+"name": "Roald Amundsen",
+"url": "https://worldadventuresociety.org/explorers/roald-amundsen"
+},
+{
+"@type": "Person",
+"name": "Knud Rasmussen",
+"url": "https://worldadventuresociety.org/explorers/knud-rasmussen"
+},
+{
+"@type": "Person",
+"name": "Børge Ousland",
+"url": "https://worldadventuresociety.org/explorers/borge-ousland"
+},
+{
+"@type": "Person",
+"name": "James Cook",
+"url": "https://worldadventuresociety.org/explorers/james-cook"
+},
+{
+"@type": "Person",
+"name": "John Rae"
+},
+{
+"@type": "Person",
+"name": "Robert McClure"
+},
+{
+"@type": "Person",
+"name": "Francis Leopold McClintock"
+},
+{
+"@type": "Person",
+"name": "William Edward Parry"
+},
+{
+"@type": "Person",
+"name": "Henry Larsen"
+},
+{
+"@type": "Person",
+"name": "Alberto Andrich",
+"url": "https://worldadventuresociety.org/aventureiros-e-exploradores/al-andrich"
+},
+{
+"@type": "Article",
+"name": "Rota Polar",
+"url": "https://worldadventuresociety.org/mundo-was/rota-polar"
+}
+],
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society"
+}
+},
+{
+"@id": "#northwest-passage",
+"@type": [
+"Place",
+"TouristDestination"
+],
+"alternateName": [
+"Northwest Passage",
+"Paso del Noroeste"
+],
+"containedInPlace": {
+"@type": "Country",
+"name": "Canadá"
+},
+"geo": {
+"@type": "GeoCoordinates",
+"latitude": 74,
+"longitude": -95
+},
+"name": "Passagem Noroeste"
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was",
+"name": "Mundo WAS",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was/territorios-de-aventura",
+"name": "Territórios de Aventura",
+"position": 2
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was/northwest-passage",
+"name": "Passagem Noroeste",
+"position": 3
+}
+]
+}
+]
+},
+"/world/one-photo-one-story": null,
+"/world/pantanal": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Article",
+"about": {
+"@id": "#pantanal"
+},
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society"
+},
+"datePublished": "2026-11-26",
+"description": "Grande reportagem sobre o Pantanal Mato-Grossense: o pulso das cheias, os povos das águas, as monções, a expedição Langsdorff, Rondon e Roosevelt, os pantaneiros, a onça-pintada, o fogo e a proteção da maior planície alagável do planeta.",
+"headline": "Pantanal: o pulso das águas",
+"image": "https://s3.amazonaws.com/webflow-prod-assets/5c8fb586e1e6032286bcf1ef/6b088e7ed0d61c886b50870e_pnt-hero.jpg",
+"inLanguage": "pt-BR",
+"mentions": [
+{
+"@type": "Person",
+"name": "Cândido Rondon",
+"url": "https://worldadventuresociety.org/explorers/candido-rondon"
+},
+{
+"@type": "Person",
+"name": "Percy Fawcett",
+"url": "https://worldadventuresociety.org/explorers/percy-fawcett"
+},
+{
+"@type": "Person",
+"name": "Theodore Roosevelt"
+},
+{
+"@type": "Person",
+"name": "Georg Heinrich von Langsdorff"
+},
+{
+"@type": "Person",
+"name": "Hercule Florence"
+},
+{
+"@type": "Person",
+"name": "Álvar Núñez Cabeza de Vaca"
+}
+],
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society"
+}
+},
+{
+"@id": "#pantanal",
+"@type": [
+"Place",
+"TouristDestination"
+],
+"alternateName": "Pantanal",
+"containedInPlace": {
+"@type": "Country",
+"name": "Brasil"
+},
+"geo": {
+"@type": "GeoCoordinates",
+"latitude": -17.8,
+"longitude": -57.5
+},
+"name": "Pantanal Mato-Grossense"
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was",
+"name": "Mundo WAS",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was/territorios-de-aventura",
+"name": "Territórios de Aventura",
+"position": 2
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was/pantanal",
+"name": "Pantanal",
+"position": 3
+}
+]
+}
+]
+},
+"/world/pantanal-fires-2020": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Article",
+"about": [
+{
+"@id": "#pantanal"
+},
+{
+"@type": "Event",
+"endDate": "2020-12",
+"location": {
+"@id": "#pantanal"
+},
+"name": "Incêndios no Pantanal em 2020",
+"startDate": "2020-06"
+}
+],
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society"
+},
+"datePublished": "2026-11-26",
+"description": "Grande reportagem sobre os incêndios de 2020 no Pantanal: a seca, o fogo recorde, a origem humana das queimadas, os 17 milhões de animais mortos, o posto de resgate da Transpantaneira, a brigada e a volta da chuva, com o registro da World Adventure Society.",
+"headline": "O ano em que o Pantanal queimou",
+"image": "https://s3.amazonaws.com/webflow-prod-assets/5c8fb586e1e6032286bcf1ef/6b089f904553abea45aea49c_ipn-abertura.jpg",
+"inLanguage": "pt-BR",
+"mentions": [
+{
+"@type": "Person",
+"name": "Alberto Andrich",
+"url": "https://worldadventuresociety.org/aventureiros-e-exploradores/al-andrich"
+},
+{
+"@type": "Person",
+"name": "Magnus Olzon"
+},
+{
+"@type": "CreativeWork",
+"name": "Pantanal: o pulso das águas",
+"url": "https://worldadventuresociety.org/mundo-was/pantanal"
+}
+],
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society"
+}
+},
+{
+"@id": "#pantanal",
+"@type": [
+"Place",
+"TouristDestination"
+],
+"alternateName": "Pantanal",
+"containedInPlace": {
+"@type": "Country",
+"name": "Brasil"
+},
+"geo": {
+"@type": "GeoCoordinates",
+"latitude": -17,
+"longitude": -56.9
+},
+"name": "Pantanal Mato-Grossense"
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was",
+"name": "Mundo WAS",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was/territorios-de-aventura",
+"name": "Territórios de Aventura",
+"position": 2
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was/incendios-do-pantanal-2020",
+"name": "Incêndios do Pantanal em 2020",
+"position": 3
+}
+]
+}
+]
+},
+"/world/partner-expeditions": null,
+"/world/portuguese-navigators": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@id": "https://www.worldadventuresociety.org/mundo-was/a-saga-da-navegacao-portuguesa#artigo",
+"@type": "Article",
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society",
+"url": "https://www.worldadventuresociety.org/"
+},
+"dateModified": "2026-11-25",
+"datePublished": "2026-11-25",
+"description": "Da conquista de Ceuta à volta ao mundo: como os navegadores portugueses dobraram o Bojador e a Boa Esperança, chegaram à Índia e ao Brasil e mudaram o mapa do mundo.",
+"headline": "Além do Bojador: os portugueses que abriram os oceanos",
+"inLanguage": "pt-BR",
+"keywords": "navegação portuguesa, descobrimentos, Infante D. Henrique, Bartolomeu Dias, Vasco da Gama, Pedro Álvares Cabral, Fernão de Magalhães, Cabo Bojador, Cabo da Boa Esperança, caravela, astrolábio",
+"mainEntityOfPage": "https://www.worldadventuresociety.org/mundo-was/a-saga-da-navegacao-portuguesa",
+"mentions": [
+{
+"@type": "Person",
+"name": "Infante D. Henrique",
+"url": "https://www.worldadventuresociety.org/explorers/prince-henry-the-navigator"
+},
+{
+"@type": "Person",
+"name": "Bartolomeu Dias",
+"url": "https://www.worldadventuresociety.org/explorers/bartolomeu-dias"
+},
+{
+"@type": "Person",
+"name": "Vasco da Gama",
+"url": "https://www.worldadventuresociety.org/explorers/vasco-da-gama"
+},
+{
+"@type": "Person",
+"name": "Pedro Álvares Cabral",
+"url": "https://www.worldadventuresociety.org/explorers/pedro-alvares-cabral"
+},
+{
+"@type": "Person",
+"name": "Fernão de Magalhães",
+"url": "https://www.worldadventuresociety.org/explorers/ferdinand-magellan"
+}
+],
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society",
+"url": "https://www.worldadventuresociety.org/"
+}
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/",
+"name": "Início",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/mundo-was/grandes-exploradores",
+"name": "Grandes exploradores",
+"position": 2
+},
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/mundo-was/a-saga-da-navegacao-portuguesa",
+"name": "Além do Bojador",
+"position": 3
+}
+]
+}
+]
+},
+"/world/routes-and-trails": null,
+"/world/science-ships": null,
+"/world/socotra": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Article",
+"about": {
+"@type": "Place",
+"containedInPlace": {
+"@type": "Country",
+"name": "Iêmen"
+},
+"geo": {
+"@type": "GeoCoordinates",
+"latitude": 12.46,
+"longitude": 53.82
+},
+"name": "Socotra"
+},
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society"
+},
+"dateModified": "2026-12-24",
+"datePublished": "2026-11-25",
+"description": "Grande reportagem da World Adventure Society sobre Socotra, no Iêmen: o dragoeiro e as plantas únicas, os bichos, a caverna de Hoq, o povo soqotri e por que os governos pedem para não viajar à ilha.",
+"headline": "Socotra: a ilha do sangue de dragão",
+"image": "https://s3.amazonaws.com/webflow-prod-assets/5c8fb586e1e6032286bcf1ef/6b07573a9a1a121330fb7b24_socotra-hero.jpg",
+"inLanguage": "pt-BR",
+"mainEntityOfPage": "https://www.worldadventuresociety.org/mundo-was/socotra",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society",
+"url": "https://www.worldadventuresociety.org"
+}
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/",
+"name": "Início",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/mundo-was",
+"name": "Mundo WAS",
+"position": 2
+},
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/mundo-was/socotra",
+"name": "Socotra: a ilha do sangue de dragão",
+"position": 3
+}
+]
+}
+]
+},
+"/world/the-leap": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Article",
+"headline": "O Salto: um caiaque, uma geleira e o paralelo 80",
+"description": "Em 2012, uma expedição brasileira navegou além do paralelo 80, em Svalbard, para descer de caiaque uma cachoeira que despenca do alto de uma geleira. Fotos de Alexandre Socci.",
+"image": "https://s3.amazonaws.com/webflow-prod-assets/5c8fb586e1e6032286bcf1ef/6b0867c276175c63dc19bec5_salto-pedro-topo.jpg",
+"inLanguage": "pt-BR",
+"author": {
+"@type": "Person",
+"name": "Alexandre Socci"
+},
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society",
+"url": "https://www.worldadventuresociety.org/"
+},
+"about": [
+{
+"@type": "Place",
+"name": "Svalbard"
+},
+{
+"@type": "Thing",
+"name": "Caiaque extremo"
+}
+],
+"mainEntityOfPage": "https://www.worldadventuresociety.org/mundo-was/o-salto"
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"position": 1,
+"name": "Início",
+"item": "https://www.worldadventuresociety.org/"
+},
+{
+"@type": "ListItem",
+"position": 2,
+"name": "Expedições",
+"item": "https://www.worldadventuresociety.org/mundo-was/expedicoes"
+},
+{
+"@type": "ListItem",
+"position": 3,
+"name": "O Salto",
+"item": "https://www.worldadventuresociety.org/mundo-was/o-salto"
+}
+]
+}
+]
+},
+"/world/unsung-heroes": null,
+"/world/weather": {
+"@context": "https://schema.org",
+"@type": "Article",
+"about": [
+{
+"@type": "Person",
+"name": "Robert FitzRoy"
+},
+{
+"@type": "Thing",
+"name": "Weather forecasting"
+}
+],
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society"
+},
+"dateModified": "2026-12-06",
+"datePublished": "2026-12-06",
+"description": "Da tempestade do Royal Charter ao satélite: como FitzRoy criou a previsão do tempo e como ler hoje uma previsão de montanha e de mar. Grande reportagem da World Adventure Society.",
+"headline": "O tempo manda: a previsão do tempo na aventura, de FitzRoy ao satélite",
+"image": "https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b14aa84dc6471be30c4f08e_tm-hero.jpg",
+"inLanguage": "pt-BR",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society"
+}
+},
+"/world/world-by-land": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Article",
+"about": [
+{
+"@type": "Person",
+"name": "Roy Rudnick"
+},
+{
+"@type": "Person",
+"name": "Michelle Weiss"
+},
+{
+"@type": "CreativeWork",
+"name": "Mundo por Terra",
+"url": "https://mundoporterra.com.br/"
+},
+{
+"@type": "Place",
+"name": "Iacútia"
+},
+{
+"@type": "Place",
+"name": "Corredor de Wakhan"
+}
+],
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society",
+"url": "https://worldadventuresociety.org"
+},
+"dateModified": "2026-12-08",
+"datePublished": "2026-11-26",
+"description": "Roy Rudnick e Michelle Weiss rodaram 301 mil km por 103 países num Land Rover Defender, cruzaram rios congelados a −55 °C na Sibéria e o Corredor de Wakhan. Grande reportagem da WAS.",
+"headline": "Mundo por Terra: duas voltas ao mundo num Land Rover",
+"image": [
+"https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b079ece005cc00c25fe0363_mpt-r16.jpg",
+"https://cdn.prod.website-files.com/5c8fb586e1e6032286bcf1ef/6b1795fb663be20497bbcbb0_mpt-mapa-voltas-v2-pt.webp"
+],
+"inLanguage": "pt-BR",
+"keywords": "Mundo por Terra, Roy Rudnick, Michelle Weiss, volta ao mundo de carro, Land Rover Defender, Latitude 70, Sibéria, Iacútia, Corredor de Wakhan, Mangystau, expedição",
+"mainEntityOfPage": "https://worldadventuresociety.org/mundo-was/mundo-por-terra",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society",
+"url": "https://worldadventuresociety.org"
+}
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/",
+"name": "Início",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was",
+"name": "Mundo WAS",
+"position": 2
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/mundo-was/mundo-por-terra",
+"name": "Mundo por Terra: duas voltas ao mundo num Land Rover",
+"position": 3
+}
+]
+}
+]
+},
+"/world/yellowstone": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "Article",
+"about": {
+"@type": [
+"Place",
+"TouristAttraction"
+],
+"containedInPlace": {
+"@type": "Country",
+"name": "Estados Unidos"
+},
+"geo": {
+"@type": "GeoCoordinates",
+"latitude": 44.6,
+"longitude": -110.5
+},
+"name": "Parque Nacional de Yellowstone"
+},
+"author": {
+"@type": "Organization",
+"name": "World Adventure Society"
+},
+"dateModified": "2026-11-26",
+"datePublished": "2026-11-26",
+"description": "Grande reportagem da World Adventure Society sobre Yellowstone: o supervulcão, os gêiseres, os povos indígenas, as expedições de 1870 e 1871, a criação do primeiro parque nacional do mundo, a volta dos lobos e como visitar.",
+"headline": "Yellowstone: a vida sobre o supervulcão",
+"image": "https://s3.amazonaws.com/webflow-prod-assets/5c8fb586e1e6032286bcf1ef/6b078d4eeadc3e66eef6c0e6_ysr-hero.jpg",
+"inLanguage": "pt-BR",
+"isPartOf": {
+"@type": "CollectionPage",
+"name": "Territórios de Aventura",
+"url": "https://www.worldadventuresociety.org/mundo-was/territorios-de-aventura"
+},
+"mainEntityOfPage": "https://www.worldadventuresociety.org/mundo-was/yellowstone",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society",
+"url": "https://www.worldadventuresociety.org"
+}
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/",
+"name": "Início",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/mundo-was",
+"name": "Mundo WAS",
+"position": 2
+},
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/mundo-was/territorios-de-aventura",
+"name": "Territórios de Aventura",
+"position": 3
+},
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/mundo-was/yellowstone",
+"name": "Yellowstone: a vida sobre o supervulcão",
+"position": 4
+}
+]
+}
+]
+},
+"/accidental-discoveries": null,
+"/mishaps": null,
+"/on-this-day": null,
+"/records": null,
+"/radar": {
+"@context": "https://schema.org",
+"@type": "CollectionPage",
+"description": "Assuntos do momento para viajantes, aventureiros e expedições, classificados em alta e em baixa, com datas de publicação e atualização e a Memória do Radar.",
+"inLanguage": "pt-BR",
+"mainEntity": {
+"@type": "ItemList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"name": "Viajar para fora em tempos de tensão",
+"position": 1,
+"url": "https://worldadventuresociety.org/radar/travel-safely-in-tense-times"
+},
+{
+"@type": "ListItem",
+"name": "Jubartes: poucos filhotes na temporada de 2026",
+"position": 2,
+"url": "https://worldadventuresociety.org/radar/humpback-whales-few-calves-2026"
+},
+{
+"@type": "ListItem",
+"name": "Super El Niño: o verão de quem viaja e faz expedição",
+"position": 3,
+"url": "https://worldadventuresociety.org/radar/super-el-nino-2026"
+},
+{
+"@type": "ListItem",
+"name": "Temporada antártica 2026-27: quem vai ao gelo e como",
+"position": 4,
+"url": "https://worldadventuresociety.org/radar/antarctic-expedition-season-2026-27"
+},
+{
+"@type": "ListItem",
+"name": "Gripe aviária nas ilhas subantárticas: o que muda para quem visita",
+"position": 5,
+"url": "https://worldadventuresociety.org/radar/bird-flu-subantarctic-wildlife"
+},
+{
+"@type": "ListItem",
+"name": "Everest mais caro e mais cheio: o que mudou no Nepal",
+"position": 6,
+"url": "https://worldadventuresociety.org/radar/everest-costlier-crowded"
+},
+{
+"@type": "ListItem",
+"name": "Himalaia instável: o desastre de Langtang e o que muda no trekking no Nepal",
+"position": 7,
+"url": "https://worldadventuresociety.org/radar/himalaya-trekking-disasters-2026"
+},
+{
+"@type": "ListItem",
+"name": "Chiricahua vira o 64º parque nacional dos Estados Unidos",
+"position": 8,
+"url": "https://worldadventuresociety.org/radar/chiricahua-new-national-park"
+},
+{
+"@type": "ListItem",
+"name": "O Brasil ganha um sistema nacional de trilhas de longo curso",
+"position": 9,
+"url": "https://worldadventuresociety.org/radar/brazil-national-trails-system"
+},
+{
+"@type": "ListItem",
+"name": "O tratado do alto-mar entra em vigor e abre caminho para santuários em águas internacionais",
+"position": 10,
+"url": "https://worldadventuresociety.org/radar/high-seas-treaty-in-force"
+},
+{
+"@type": "ListItem",
+"name": "Tigres, tartarugas e gorilas: os animais que estão voltando",
+"position": 11,
+"url": "https://worldadventuresociety.org/radar/wildlife-comebacks-2026"
+},
+{
+"@type": "ListItem",
+"name": "Albardão, Sete Cidades, Serra das Confusões: o Brasil amplia seus parques em 2026",
+"position": 12,
+"url": "https://worldadventuresociety.org/radar/new-protected-areas-brazil-2026"
+},
+{
+"@type": "ListItem",
+"name": "Coast to Coast: a travessia a pé da Inglaterra vira trilha nacional",
+"position": 13,
+"url": "https://worldadventuresociety.org/radar/coast-to-coast-national-trail"
+}
+]
+},
+"name": "Radar WAS",
+"publisher": {
+"@type": "Organization",
+"name": "World Adventure Society"
+},
+"url": "https://worldadventuresociety.org/radar"
+},
+"/about/presidents-message": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "WebPage",
+"author": {
+"@type": "Person",
+"jobTitle": "Fundador e presidente",
+"name": "Alberto Andrich",
+"url": "https://worldadventuresociety.org/aventureiros-e-exploradores/al-andrich",
+"worksFor": {
+"@type": "NGO",
+"name": "World Adventure Society",
+"url": "https://worldadventuresociety.org/"
+}
+},
+"description": "Carta de Alberto Andrich, fundador e presidente da World Adventure Society.",
+"inLanguage": "pt-BR",
+"name": "Palavra do presidente",
+"publisher": {
+"@type": "NGO",
+"name": "World Adventure Society"
+},
+"url": "https://worldadventuresociety.org/sobre-a-was/palavra-do-presidente"
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/",
+"name": "Início",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/sobre-a-was/conhecendo-a-was",
+"name": "A WAS",
+"position": 2
+},
+{
+"@type": "ListItem",
+"item": "https://worldadventuresociety.org/sobre-a-was/palavra-do-presidente",
+"name": "Palavra do presidente",
+"position": 3
+}
+]
+}
+]
+},
+"/about/timeline": {
+"@context": "https://schema.org",
+"@graph": [
+{
+"@type": "WebPage",
+"about": {
+"@type": "NGO",
+"address": {
+"@type": "PostalAddress",
+"addressCountry": "BR",
+"addressLocality": "Belo Horizonte",
+"addressRegion": "MG"
+},
+"alternateName": "WAS",
+"founder": {
+"@type": "Person",
+"name": "Alberto Andrich"
+},
+"foundingDate": "2016-02-18",
+"foundingLocation": "São Paulo, Brasil",
+"name": "World Adventure Society",
+"url": "https://www.worldadventuresociety.org"
+},
+"description": "Os principais fatos, eventos, expedições e parcerias da World Adventure Society (WAS), desde a fundação em 2016.",
+"inLanguage": "pt-BR",
+"name": "Linha do tempo da WAS"
+},
+{
+"@type": "BreadcrumbList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/",
+"name": "Início",
+"position": 1
+},
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/sobre-a-was/conhecendo-a-was",
+"name": "Sobre a WAS",
+"position": 2
+},
+{
+"@type": "ListItem",
+"item": "https://www.worldadventuresociety.org/sobre-a-was/linha-do-tempo",
+"name": "Linha do tempo",
+"position": 3
+}
+]
+}
+]
+},
+"/about/meet-the-was": null,
+"/about/what-we-do": null,
+"/about/where-we-are": null,
+"/about/who-we-are": null,
+"/about/activity-history": null,
+"/content/audio": null,
+"/content/documents": null,
+"/content/film-library": null,
+"/content/library": null,
+"/content/maps": {
+"@context": "https://schema.org",
+"@type": "CollectionPage",
+"name": "Mapas históricos",
+"url": "https://was-mirror.webflow.io/conteudo/mapas",
+"inLanguage": "pt-BR",
+"mainEntity": {
+"@type": "ItemList",
+"itemListElement": [
+{
+"@type": "ListItem",
+"position": 1,
+"name": "A Tabula Rogeriana (1154)"
+},
+{
+"@type": "ListItem",
+"position": 2,
+"name": "O mapa-múndi de Hereford (c. 1300)"
+},
+{
+"@type": "ListItem",
+"position": 3,
+"name": "O Atlas Catalão (1375)"
+},
+{
+"@type": "ListItem",
+"position": 4,
+"name": "O mapa de Fra Mauro (c. 1450)"
+},
+{
+"@type": "ListItem",
+"position": 5,
+"name": "A carta de Juan de la Cosa (1500)"
+},
+{
+"@type": "ListItem",
+"position": 6,
+"name": "O planisfério de Cantino (1502)"
+},
+{
+"@type": "ListItem",
+"position": 7,
+"name": "O mapa de Waldseemüller (1507)"
+},
+{
+"@type": "ListItem",
+"position": 8,
+"name": "O mapa de Piri Reis (1513)"
+},
+{
+"@type": "ListItem",
+"position": 9,
+"name": "O mapa-múndi de Mercator (1569)"
+},
+{
+"@type": "ListItem",
+"position": 10,
+"name": "O primeiro atlas moderno (1570)"
+},
+{
+"@type": "ListItem",
+"position": 11,
+"name": "O Mapa das Cortes (1749)"
+},
+{
+"@type": "ListItem",
+"position": 12,
+"name": "A carta da Nova Zelândia (1770)"
+},
+{
+"@type": "ListItem",
+"position": 13,
+"name": "O quadro físico dos Andes (1807)"
+},
+{
+"@type": "ListItem",
+"position": 14,
+"name": "As rotas ao Polo Sul (1913)"
+}
+]
+}
+},
+"/content/newspapers-and-magazines": null,
+"/content/photo-galleries": null,
+"/unsolved-mysteries": null,
+"/survivors": null,
+"/court-of-history": null,
+"/news-now": null,
+"/travel-requirements": null,
+"/travel-health": null,
+"/alerts": null,
+"/": null
+}
