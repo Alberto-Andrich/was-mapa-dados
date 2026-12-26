@@ -621,3 +621,6 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 ## 26/12, 16h28 — ENDEREÇO PÚBLICO DA WAS (rodapé da newsletter)
 - Ele está de mudança para outra cidade e pediu coworking com serviço de correspondência na Savassi, BH. NUNCA usar o endereço da casa dele. Opções mandadas em 26/12: endereço comercial de coworking ou caixa postal dos Correios. Ele escolhe e contrata. Depois: trocar [ENDEREÇO DA WAS] em ferramentas/brevo-2026-12-26/modelo/gerar.py e conferir o endereço posto no perfil da Brevo e no Google.
 - Também sem resposta: aprovação do e-mail da abertura; envio 31/12 21h05 ou 1º/1 10h; mapa v107 no espelho.
+## 26/12, 17h — ADVENTURE CROSSROADS: numeração
+- Pergunta que decide: houve um Crossroads entre 11/11/2017 e 24/3/2018? Se não houve, proposta: AMAN = X, Vitória = XI, Lagoa dos Ingleses = XII, Curitiba = XIII (contando Socorro). Se houve, vale a contagem do blog antigo (AMAN IX, Vitória X). Ver historico-b/NUMERACAO.md.
+- No IX: Antonio Fonseca apresentou "Travessias Extremas" com o Alberto? (só o blog da WAS sustenta)
