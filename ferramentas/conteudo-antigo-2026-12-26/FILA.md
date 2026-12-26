@@ -106,3 +106,7 @@ marco-brotto, marcos-palhares, max-fercondini, maximo-kausch, ruver-bandeira, wa
 - Lote 9 (Histórico B, 40 itens) e lote 15 (O Salto 1 e 2, dois livros, 20 gravações): gravados, "igual". Lote 9 e tema 1.1.42 conferidos no espelho (PODE PUBLICAR); lote 15 em conferência.
 - Falta: lote 12 (respostas dele), lote 16 (parceiros e países, respostas dele), #WaldemarNiclewicz com "w" na página da AMAN, "Para ler" sem relação em alguns perfis.
 - gravar.py: contatos de terceiros nunca vão à cópia; {{EMAIL_ATUAL}} na fila vira o e-mail que já está no campo.
+
+## 26/12, 17h55 — 13ª rodada NO OFICIAL, contagem certa antes e depois
+- Entrou: tema 1.1.42, wascontinue 1.1.5, wasdestav 1.0.3, perfil-livros 1.0.5, mapa v107, globo 1.8.6, lotes 9, 13, 14 e 15. O Alberto abriu o mapa no espelho e aprovou.
+- Lote 12 (C) gravado às 17h56: falta ver no espelho e publicar. Depois: LOTE-C.md dos laços; linha do tempo; mapa v2 dos aventureiros (em preparo, sem nomes de crianças).
