@@ -601,3 +601,17 @@ Está parado, mas a fonte não mostra ordem dele. Não tratar como decisão:
 - 25/12, 23h04: Bing Webmaster LIGADO por ele (importado do Google Search Console). FEITA. Falta só enviar o sitemap em 31/12, depois da abertura.
 - 25/12, 23h10: LÍNGUA NA ENTRADA. O site abre no idioma falado no país de quem chega; país que não fala português, inglês, espanhol nem francês abre em INGLÊS. Sem faixa "Ver em inglês" (recusada). VALE SEMPRE. Substitui a recomendação de abrir só em português.
 - 25/12, 23h22 (números de REVISAO-DECISOES.md): 6 SIM (cartão do guia no mapa mostra fechamentos e regras). 8 SIM (se nenhum guia for relido até 30/12, abrir com todos visíveis no Google). 9 SIM (tirar as 2 fotos Huni Kuin do livro Una Isi Kayawa até confirmar o direito; RESERVA, voltam se confirmar). 10 SIM (preparar mensagens a Arthur Simões e Alexandre Socci; quem envia é ele). 11 SIM (O Arco de Pedras Secas: "Era 2021, em plena pandemia"). 15 SIM (tema automático, segue o aparelho; substitui "sempre claro" de 13/12). 7 perguntou quantos e quais; 16 veio em branco.
+- 26/12, 07h16 (números de REVISAO-DECISOES.md). SIM: 16 (158 fichas só com nome fora da busca do Google), 19, 20, 22, 23, 24, 27, 28, 29, 30, 33, 34, 36, 37, 41.
+  - 4: ele mesmo relê guias; vai buscar outros leitores. Já leu alguns, precisa repassar quais. Releitura começa pelos de risco. REGRA QUE VALE SEMPRE: todo guia avisa de QUALQUER perigo ou risco possível do lugar. Pediu a planilha dos 503.
+  - 14: SIM, o diretor jurídico da WAS lê o aviso "Antes de ir".
+  - 31: Igor Bely é FRANCÊS: sai da lista de exploradores brasileiros.
+  - 32: TALVEZ (RESERVA): 6 aventureiros sem texto.
+  - 40: página nova do Facebook ANTES do lançamento (muda a recomendação de janeiro).
+  - 42: espelho sem senha por enquanto; NO DIA 31 GANHA SENHA. Conferir antes o que lê o espelho.
+  - 43: "O Olhar do Explorador": textos de autoria dele, sua visão, opinião ou versão sobre um tema. Aceita ideias.
+  - 44: comida dos aventureiros: quando tem e quando falta; boa ou ruim; arriscada ou segura; diferente e exótica.
+  - 45: o que ele precisava escrever era OUTRA coisa (não lembrou qual).
+  - 21: não vai revisar os 29 textos um por um: escolher e consertar sem ele, e mostrar só o resumo.
+  - 58: quer a lista; pode ajustar na ferramenta de enquadramento de fotos.
+  - 60: LÍNGUA: Marrocos, Argélia, Tunísia e Mauritânia francês; LÍBANO FRANCÊS (não inglês); Macau inglês; Bélgica e Suíça pela língua do aparelho.
+  - Mais tarde, no computador: 1, 2, 3, 5, 11b, 17, 18, 46 a 51, 55, 57, 59 e os nomes do Conselho. Vai ler: 12, 13, 35. Aguardando terceiros: 52, 54 (chegou uma prévia). 53 respondida na conversa. Pediu explicação: 25, 26, 38, 39, 56.
