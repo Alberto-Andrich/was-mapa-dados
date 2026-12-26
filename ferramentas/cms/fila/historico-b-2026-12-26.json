@@ -1,0 +1,570 @@
+{
+ "colecao": "64deae254b5dc28b31804211",
+ "aviso": "TRAVADA DE PROPÓSITO: serve só para o teste, que lê 46 textos. Lote 9, Histórico B. SÓ COM SEGUNDA LEITURA. gravar.py em teste; python3 -B monta.py <backup do teste>; ferramentas/uma-foto/confere_trava.py; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b31804779",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "was-realiza-primeiro-adventure-crossroads-em-parceria-com-adventure-sports-fair-em-sao-paulo",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "6f7a77a5aeb1b7d13686ad571e2ae37b639fdbf619a627a3f233c6b9ef1e3b21",
+    "texto-html": "7627120fb84956fc12aad33dad1be72058c9f91fdf31eaa3689a0ee9e71125e8"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">No dia 30 de junho de 2016, a World Adventure Society (WAS), em colaboração com a Adventure Sports Fair, inaugurou uma nova era na promoção das atividades de aventura e exploração com a realização da primeira edição do Adventure Crossroads. Este evento inaugural teve lugar no renomado São Paulo Expo, um dos mais conceituados espaços de exposição do Brasil.</p><p id=\"\">O Adventure Crossroads se destaca como um evento que reúne influentes pensadores, profissionais experientes e entusiastas apaixonados pelo mundo dos esportes de aventura. O seu principal objetivo é estimular a troca de ideias, experiências e inovações, contribuindo significativamente para o avanço dos esportes de aventura em escala global.</p><p id=\"\">A primeira edição do Adventure Crossroads foi caracterizada por um programa de palestras intensas e extremamente informativas. Tivemos a honra de acolher dois oradores proeminentes - Celso Cavallini e Allan Piccinin.</p><p id=\"\">Celso Cavallini, um reconhecido repórter de televisão, tem uma longa história de exploração de atividades de risco e perigo, sempre com o intuito de informar e gerar conhecimento sobre elas. Suas experiências inestimáveis e perspectivas únicas trouxeram aos participantes uma compreensão aprofundada do fascinante mundo dos esportes de aventura.</p><p id=\"\">Allan Piccinin, um experiente instrutor de mergulho com vasta experiência em diversos aspectos dessa atividade, compartilhou seu conhecimento valioso, enriquecendo a discussão com detalhes e nuances da prática de mergulho. Sua contribuição foi ainda mais relevante, visto que treinou vários membros da World Adventure Society, fortalecendo a conexão entre o evento e nossa organização.</p><p id=\"\">A realização do primeiro Adventure Crossroads marcou um importante passo na jornada da WAS, reforçando nosso compromisso de fomentar e promover os esportes de aventura através do compartilhamento de experiências e conhecimentos valiosos. Este evento exemplifica nossa missão de criar uma plataforma sólida para discussões produtivas, aprendizado contínuo e desenvolvimento no âmbito dos esportes de aventura.</p>",
+    "texto-html": "No dia 30 de junho de 2016, a World Adventure Society (WAS), em colaboração com a Adventure Sports Fair, inaugurou uma nova era na promoção das atividades de aventura e exploração com a realização da primeira edição do Adventure Crossroads. Este evento inaugural teve lugar no renomado São Paulo Expo, um dos mais conceituados espaços de exposição do Brasil. O Adventure Crossroads se destaca como um evento que reúne influentes pensadores, profissionais experientes e entusiastas apaixonados pelo mundo dos esportes de aventura. O seu principal objetivo é estimular a troca de ideias, experiências e inovações, contribuindo significativamente para o avanço dos esportes de aventura em escala global. A primeira edição do Adventure Crossroads foi caracterizada por um programa de palestras intensas e extremamente informativas. Tivemos a honra de acolher dois oradores proeminentes - Celso Cavallini e Allan Piccinin. Celso Cavallini, um reconhecido repórter de televisão, tem uma longa história de exploração de atividades de risco e perigo, sempre com o intuito de informar e gerar conhecimento sobre elas. Suas experiências inestimáveis e perspectivas únicas trouxeram aos participantes uma compreensão aprofundada do fascinante mundo dos esportes de aventura. Allan Piccinin, um experiente instrutor de mergulho com vasta experiência em diversos aspectos dessa atividade, compartilhou seu conhecimento valioso, enriquecendo a discussão com detalhes e nuances da prática de mergulho. Sua contribuição foi ainda mais relevante, visto que treinou vários membros da World Adventure Society, fortalecendo a conexão entre o evento e nossa organização. A realização do primeiro Adventure Crossroads marcou um importante passo na jornada da WAS, reforçando nosso compromisso de fomentar e promover os esportes de aventura através do compartilhamento de experiências e conhecimentos valiosos. Este evento exemplifica nossa missão de criar uma plataforma sólida para discussões produtivas, aprendizado contínuo e desenvolvimento no âmbito dos esportes de aventura."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046ef",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ii-adventure-crossroads-uma-celebracao-inesquecivel-da-aventura-e-exploracao",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "6d7e78beeba23a3858f39f65b7ab37ad9ef1a1bc315a5ce94ddd6cde16fcc374",
+    "texto-html": "252477b9f1857e9290c287568f49474df387e9ab718d00e6063717ab78212460"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">É com orgulho que recordamos a realização do segundo Adventure Crossroads, um evento marcante que ocorreu em 21 de julho de 2016. Esta celebração da aventura e exploração foi organizada pela World Adventure Society em parceria com a Adventure Sports Fair, tendo como palco o São Paulo Expo.</p><p id=\"\">O evento teve o privilégio de apresentar palestras de personalidades ilustres do universo da aventura e da exploração:</p><p id=\"\">- Danilo España &amp; Luah Galvão: Este casal inspirador compartilhou experiências e aprendizados de suas incríveis jornadas pelo mundo, levando o público a refletir sobre a magnitude da exploração e o papel transformador da aventura.</p><p id=\"\">- Sabrina Paschoal: Como uma das vozes femininas mais respeitadas na comunidade aventureira, Paschoal ofereceu insights valiosos e inspiração, destacando a importância do empoderamento feminino no mundo outdoor.</p><p id=\"\">- Alexandre Socci: Reconhecido como um dos mais importantes fotógrafos de aventura do Brasil, Socci discorreu sobre a arte de capturar momentos de adrenalina e beleza na natureza, oferecendo uma nova perspectiva sobre a aventura através das lentes da sua câmera.</p><p id=\"\">A segunda edição do Adventure Crossroads, apresentada pelo nosso presidente Alberto Andrich, foi uma celebração marcante de nossa missão de promover a exploração e a aventura. Convidamos você a continuar conectado com a WAS para acompanhar nossos próximos eventos e se juntar a nós na contínua celebração da aventura e da descoberta.</p>",
+    "texto-html": "É com orgulho que recordamos a realização do segundo Adventure Crossroads, um evento marcante que ocorreu em 21 de julho de 2016. Esta celebração da aventura e exploração foi organizada pela World Adventure Society em parceria com a Adventure Sports Fair, tendo como palco o São Paulo Expo. O evento teve o privilégio de apresentar palestras de personalidades ilustres do universo da aventura e da exploração: - Danilo España & Luah Galvão: Este casal inspirador compartilhou experiências e aprendizados de suas incríveis jornadas pelo mundo, levando o público a refletir sobre a magnitude da exploração e o papel transformador da aventura. - Sabrina Paschoal: Como uma das vozes femininas mais respeitadas na comunidade aventureira, Paschoal ofereceu insights valiosos e inspiração, destacando a importância do empoderamento feminino no mundo outdoor. - Alexandre Socci: Reconhecido como um dos mais importantes fotógrafos de aventura do Brasil, Socci discorreu sobre a arte de capturar momentos de adrenalina e beleza na natureza, oferecendo uma nova perspectiva sobre a aventura através das lentes da sua câmera. A segunda edição do Adventure Crossroads, apresentada pelo nosso presidente Alberto Andrich, foi uma celebração marcante de nossa missão de promover a exploração e a aventura. Convidamos você a continuar conectado com a WAS para acompanhar nossos próximos eventos e se juntar a nós na contínua celebração da aventura e da descoberta."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046ef",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ii-adventure-crossroads-uma-celebracao-inesquecivel-da-aventura-e-exploracao",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "fa44e648fc31756c3e7d05ddc1fff2b97393042152d18778d47ce14d1f32a185",
+    "texto-html": "f5c5e42a0b0b954c8f6c60c3846c8a518692bad51aec892abaa9c28e312ac6fb"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">Con orgullo recordamos la realización del segundo Adventure Crossroads, un evento memorable que tuvo lugar el 21 de julio de 2016. Esta celebración de la aventura y la exploración fue organizada por la World Adventure Society en alianza con la Adventure Sports Fair, en el São Paulo Expo.</p><p id=\"\">El evento tuvo el privilegio de presentar charlas de personalidades ilustres del mundo de la aventura y la exploración:</p><p id=\"\">- Danilo España &amp; Luah Galvão: esta pareja inspiradora compartió experiencias y aprendizajes de sus increíbles viajes por el mundo y llevó al público a reflexionar sobre la magnitud de la exploración y el papel transformador de la aventura.</p><p id=\"\">- Sabrina Paschoal: como una de las voces femeninas más respetadas de la comunidad aventurera, Paschoal ofreció ideas valiosas e inspiración y destacó la importancia del empoderamiento femenino en el mundo al aire libre.</p><p id=\"\">- Alexandre Socci: reconocido como uno de los fotógrafos de aventura más importantes de Brasil, Socci habló sobre el arte de captar momentos de adrenalina y belleza en la naturaleza y ofreció una nueva mirada sobre la aventura a través de la lente de su cámara.</p><p id=\"\">La segunda edición del Adventure Crossroads, presentada por nuestro presidente Alberto Andrich, fue una celebración memorable de nuestra misión de promover la exploración y la aventura. Lo invitamos a seguir conectado con la WAS para estar al tanto de nuestros próximos eventos y sumarse a la celebración continua de la aventura y el descubrimiento.</p>",
+    "texto-html": "Con orgullo recordamos la realización del segundo Adventure Crossroads, un evento memorable que tuvo lugar el 21 de julio de 2016. Esta celebración de la aventura y la exploración fue organizada por la World Adventure Society en alianza con la Adventure Sports Fair, en el São Paulo Expo. El evento tuvo el privilegio de presentar charlas de personalidades ilustres del mundo de la aventura y la exploración: - Danilo España & Luah Galvão: esta pareja inspiradora compartió experiencias y aprendizajes de sus increíbles viajes por el mundo y llevó al público a reflexionar sobre la magnitud de la exploración y el papel transformador de la aventura. - Sabrina Paschoal: como una de las voces femeninas más respetadas de la comunidad aventurera, Paschoal ofreció ideas valiosas e inspiración y destacó la importancia del empoderamiento femenino en el mundo al aire libre. - Alexandre Socci: reconocido como uno de los fotógrafos de aventura más importantes de Brasil, Socci habló sobre el arte de captar momentos de adrenalina y belleza en la naturaleza y ofreció una nueva mirada sobre la aventura a través de la lente de su cámara. La segunda edición del Adventure Crossroads, presentada por nuestro presidente Alberto Andrich, fue una celebración memorable de nuestra misión de promover la exploración y la aventura. Lo invitamos a seguir conectado con la WAS para estar al tanto de nuestros próximos eventos y sumarse a la celebración continua de la aventura y el descubrimiento."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180470d",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "iii-adventure-crossroads-um-marco-de-conhecimento-e-experiencia",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180470d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "iii-adventure-crossroads-um-marco-de-conhecimento-e-experiencia",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180470d",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "iii-adventure-crossroads-um-marco-de-conhecimento-e-experiencia",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180470d",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "iii-adventure-crossroads-um-marco-de-conhecimento-e-experiencia",
+   "lingua": "fr",
+   "antes_sha256": {
+    "texto-principal": "af51b7229a48dd797f4140e196f91f457bd6e20f8f78b61e6cd510fdfb7cad78",
+    "texto-html": "286a0ea8c93ebcbe0c31cbb29ca694d5c473fe4e5f080df0db916af4e0a3e98b"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">Le 18 août 2016, la World Adventure Society (WAS), en collaboration avec l’Adventure Sports Fair, a organisé avec succès la troisième édition de l’Adventure Crossroads. L’événement s’est tenu au prestigieux São Paulo Expo, l’un des plus grands et des plus modernes centres d’exposition du Brésil.</p><p id=\"\">L’Adventure Crossroads est un événement emblématique qui réunit les principaux penseurs, professionnels et passionnés du monde des sports d’aventure. L’objectif de la rencontre est de favoriser l’échange d’idées, d’expériences et de connaissances, et de contribuer ainsi à la croissance et à l’essor des sports d’aventure.</p><p id=\"\">La troisième édition de l’Adventure Crossroads a été marquée par un programme de conférences riche et varié. Nous avons eu l’honneur d’accueillir des intervenants remarquables : Renato Castanho, Alcides Falanghe &amp; Tatiana Zanardi, et Vicente Albanez.</p><p id=\"\">Renato Castanho, dont le vaste parcours comprend des expéditions et la production audiovisuelle, a apporté une contribution importante à l’événement en partageant des idées et des connaissances précieuses.</p><p id=\"\">Alcides Falanghe et Tatiana Zanardi, qui vivaient depuis des années sur un voilier dans les Caraïbes, ont nourri le débat de leurs expériences uniques et inestimables, offrant aux participants un regard enrichissant sur la vie d’aventure et les sports nautiques.</p><p id=\"\">Vicente Albanez, reconnu comme l’un des précurseurs de la plongée adaptée aux personnes en situation de handicap, a ajouté au dialogue une dimension d’inclusion et d’accessibilité. Par son approche innovante et progressiste, il a joué un rôle essentiel pour mieux faire comprendre comment les sports d’aventure peuvent être adaptés afin de devenir plus inclusifs.</p><p id=\"\">Le troisième Adventure Crossroads a été un événement important dans le parcours de la WAS, réaffirmant notre engagement à promouvoir les sports d’aventure par le partage de connaissances et d’expériences. Il illustre notre objectif de créer un espace de discussion, d’apprentissage et de développement au sein du secteur des sports d’aventure.</p>",
+    "texto-html": "Le 18 août 2016, la World Adventure Society (WAS), en collaboration avec l’Adventure Sports Fair, a organisé avec succès la troisième édition de l’Adventure Crossroads. L’événement s’est tenu au prestigieux São Paulo Expo, l’un des plus grands et des plus modernes centres d’exposition du Brésil. L’Adventure Crossroads est un événement emblématique qui réunit les principaux penseurs, professionnels et passionnés du monde des sports d’aventure. L’objectif de la rencontre est de favoriser l’échange d’idées, d’expériences et de connaissances, et de contribuer ainsi à la croissance et à l’essor des sports d’aventure. La troisième édition de l’Adventure Crossroads a été marquée par un programme de conférences riche et varié. Nous avons eu l’honneur d’accueillir des intervenants remarquables : Renato Castanho, Alcides Falanghe & Tatiana Zanardi, et Vicente Albanez. Renato Castanho, dont le vaste parcours comprend des expéditions et la production audiovisuelle, a apporté une contribution importante à l’événement en partageant des idées et des connaissances précieuses. Alcides Falanghe et Tatiana Zanardi, qui vivaient depuis des années sur un voilier dans les Caraïbes, ont nourri le débat de leurs expériences uniques et inestimables, offrant aux participants un regard enrichissant sur la vie d’aventure et les sports nautiques. Vicente Albanez, reconnu comme l’un des précurseurs de la plongée adaptée aux personnes en situation de handicap, a ajouté au dialogue une dimension d’inclusion et d’accessibilité. Par son approche innovante et progressiste, il a joué un rôle essentiel pour mieux faire comprendre comment les sports d’aventure peuvent être adaptés afin de devenir plus inclusifs. Le troisième Adventure Crossroads a été un événement important dans le parcours de la WAS, réaffirmant notre engagement à promouvoir les sports d’aventure par le partage de connaissances et d’expériences. Il illustre notre objectif de créer un espace de discussion, d’apprentissage et de développement au sein du secteur des sports d’aventure."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318047b9",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "iv-adventure-crossroads-reunindo-pioneiros-da-aventura-em-prol-da-educacao-e-preservacao-ambiental",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047b9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "iv-adventure-crossroads-reunindo-pioneiros-da-aventura-em-prol-da-educacao-e-preservacao-ambiental",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047b9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "iv-adventure-crossroads-reunindo-pioneiros-da-aventura-em-prol-da-educacao-e-preservacao-ambiental",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804761",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "v-adventure-crossroads-celebrando-a-diversidade-e-inclusao-no-mundo-da-aventura",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804761",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "v-adventure-crossroads-celebrando-a-diversidade-e-inclusao-no-mundo-da-aventura",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804761",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "v-adventure-crossroads-celebrando-a-diversidade-e-inclusao-no-mundo-da-aventura",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804761",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "v-adventure-crossroads-celebrando-a-diversidade-e-inclusao-no-mundo-da-aventura",
+   "lingua": "fr",
+   "antes_sha256": {
+    "texto-principal": "abbcd2dfc28a280faea317099a6060eb5d3674727830105de02b672845af3151",
+    "texto-html": "76485457d9f741b89a9dd95506315bdd36e57d845d5828f887d51be30b8b9874"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">Adventure Crossroads V : cette rencontre emblématique, organisée par la WAS&nbsp;le 19 septembre 2016 à Belo Horizonte (MG), a permis d’entendre Vicente Albanez, spécialiste reconnu de la plongée adaptée. Albanez s’est donné pour mission de faire de la plongée une activité accessible à tous, quelles que soient leurs capacités physiques. Il a changé la vie de nombreuses personnes en les aidant à surmonter les obstacles et à découvrir la beauté du monde sous-marin. Sa passion et son engagement pour la plongée adaptée sont vraiment inspirants.</p><p id=\"\">Nous avons aussi eu le plaisir d’accueillir Marcelo Serra, président de la Fédération de trekking du Minas Gerais. Fort d’une longue expérience, Serra connaît en profondeur le monde du trekking. Ses réflexions sur l’importance du trekking et du respect de la nature ont été très précieuses et inspirantes.</p><p id=\"\">À leurs côtés, Alberto Andrich, notre président, a enrichi la discussion avec sa vision du lien entre aventure, photographie et protection de l’environnement.</p><p id=\"\">Le cinquième Adventure Crossroads a illustré notre engagement constant à offrir un espace de partage de savoirs et d’expériences précieuses dans le monde de l’aventure et de l’exploration. Nous attendons avec impatience la suite de ce parcours, pour célébrer l’esprit d’aventure et de découverte lors de nos prochains événements.</p>",
+    "texto-html": "Adventure Crossroads V : cette rencontre emblématique, organisée par la WAS le 19 septembre 2016 à Belo Horizonte (MG), a permis d’entendre Vicente Albanez, spécialiste reconnu de la plongée adaptée. Albanez s’est donné pour mission de faire de la plongée une activité accessible à tous, quelles que soient leurs capacités physiques. Il a changé la vie de nombreuses personnes en les aidant à surmonter les obstacles et à découvrir la beauté du monde sous-marin. Sa passion et son engagement pour la plongée adaptée sont vraiment inspirants. Nous avons aussi eu le plaisir d’accueillir Marcelo Serra, président de la Fédération de trekking du Minas Gerais. Fort d’une longue expérience, Serra connaît en profondeur le monde du trekking. Ses réflexions sur l’importance du trekking et du respect de la nature ont été très précieuses et inspirantes. À leurs côtés, Alberto Andrich, notre président, a enrichi la discussion avec sa vision du lien entre aventure, photographie et protection de l’environnement. Le cinquième Adventure Crossroads a illustré notre engagement constant à offrir un espace de partage de savoirs et d’expériences précieuses dans le monde de l’aventure et de l’exploration. Nous attendons avec impatience la suite de ce parcours, pour célébrer l’esprit d’aventure et de découverte lors de nos prochains événements."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318047e9",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "vi-adventure-crossroads-versao-outdoor-na-pedra-bela-vista-um-marco-na-historia-da-world-adventure-society",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047e9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "vi-adventure-crossroads-versao-outdoor-na-pedra-bela-vista-um-marco-na-historia-da-world-adventure-society",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047e9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "vi-adventure-crossroads-versao-outdoor-na-pedra-bela-vista-um-marco-na-historia-da-world-adventure-society",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318047a6",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "was-lanca-primeira-base-em-socorro-sp-e-realiza-vi-adventure-crossroads",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "6584492ec407198538a4adfe6c91a058b181813c57243a67a9299aa452b35da7",
+    "texto-html": "e94fb06c591454b43436ec5052d95d34a6fd368b5012fc0dec3c0f6809bf64f1"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">Em consonância com a missão de estabelecer presença global, a World Adventure Society deu um passo importante ao lançar sua primeira base oficial em Socorro, São Paulo, em 29 de outubro de 2016. O local escolhido foi a notável Pedra Bela Vista, que desde então se tornou um importante ponto de referência e suporte para nossos associados. O local, de propriedade de Daniel Rosa, embaixador e membro fundador da WAS, é um agradável e já tradicional ponto de encontro de aventureiros e turistas que vão até ali ver o belo pôr do sol ou visitar o restaurante homônimo que serve deliciosos petiscos e refeições. Ciclistas, caminhantes, motociclistas, jipeiros e escaladores são alguns dos frequentadores do local.</p><p id=\"\">Menos de um mês após o lançamento oficial da WAS, a inauguração da Pedra Bela Vista representou um marco significativo para a organização. A cerimônia inaugural foi celebrada com uma série de atrações, incluindo o Adventure Crossroads Outdoor, um evento com a presença de convidados especiais: Arthur Simões, Evandro Duarte e Daniel Rosa.</p><p id=\"\">O dia foi aberto por Evandro Duarte, um experiente escalador com mais de 20 anos de prática, que destacou a importância da segurança nas aventuras ao ar livre, com ênfase especial na escalada. Ele discutiu a atenção necessária com os equipamentos, cordas e nós usados ​​na atividade.</p><p id=\"\">Em seguida, Arthur Simões compartilhou suas experiências de cicloturismo, inclusive sua incrível viagem ao redor do mundo em uma bicicleta. Ele abordou temas variados, incluindo a organização de uma viagem, o foco nos objetivos, encontros com pessoas reais e uma visão autêntica do mundo.</p><p id=\"\">O ciclo de palestras foi encerrado pelo talentoso fotógrafo Daniel Rosa, que deu valiosas dicas para capturar o pôr do sol. Após uma breve introdução teórica, os participantes tiveram a oportunidade de aplicar os conhecimentos recém-adquiridos, fotografando um dos cenários mais deslumbrantes do interior paulista.</p><p id=\"\">Para concluir a noite comemorativa, os visitantes desfrutaram de apresentações musicais ao vivo até o amanhecer, com performances das bandas Dona Rute, Bluzzeira de Responsa e o DJ Discolando. Desde essa memorável celebração, a Pedra Bela Vista continua sendo um ponto de encontro e suporte vital para aventureiros, turistas e membros da WAS.<br></p>",
+    "texto-html": "Em consonância com a missão de estabelecer presença global, a World Adventure Society deu um passo importante ao lançar sua primeira base oficial em Socorro, São Paulo, em 29 de outubro de 2016. O local escolhido foi a notável Pedra Bela Vista, que desde então se tornou um importante ponto de referência e suporte para nossos associados. O local, de propriedade de Daniel Rosa, embaixador e membro fundador da WAS, é um agradável e já tradicional ponto de encontro de aventureiros e turistas que vão até ali ver o belo pôr do sol ou visitar o restaurante homônimo que serve deliciosos petiscos e refeições. Ciclistas, caminhantes, motociclistas, jipeiros e escaladores são alguns dos frequentadores do local. Menos de um mês após o lançamento oficial da WAS, a inauguração da Pedra Bela Vista representou um marco significativo para a organização. A cerimônia inaugural foi celebrada com uma série de atrações, incluindo o Adventure Crossroads Outdoor, um evento com a presença de convidados especiais: Arthur Simões, Evandro Duarte e Daniel Rosa. O dia foi aberto por Evandro Duarte, um experiente escalador com mais de 20 anos de prática, que destacou a importância da segurança nas aventuras ao ar livre, com ênfase especial na escalada. Ele discutiu a atenção necessária com os equipamentos, cordas e nós usados ​​na atividade. Em seguida, Arthur Simões compartilhou suas experiências de cicloturismo, inclusive sua incrível viagem ao redor do mundo em uma bicicleta. Ele abordou temas variados, incluindo a organização de uma viagem, o foco nos objetivos, encontros com pessoas reais e uma visão autêntica do mundo. O ciclo de palestras foi encerrado pelo talentoso fotógrafo Daniel Rosa, que deu valiosas dicas para capturar o pôr do sol. Após uma breve introdução teórica, os participantes tiveram a oportunidade de aplicar os conhecimentos recém-adquiridos, fotografando um dos cenários mais deslumbrantes do interior paulista. Para concluir a noite comemorativa, os visitantes desfrutaram de apresentações musicais ao vivo até o amanhecer, com performances das bandas Dona Rute, Bluzzeira de Responsa e o DJ Discolando. Desde essa memorável celebração, a Pedra Bela Vista continua sendo um ponto de encontro e suporte vital para aventureiros, turistas e membros da WAS."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318047a6",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "was-lanca-primeira-base-em-socorro-sp-e-realiza-vi-adventure-crossroads",
+   "lingua": "fr",
+   "antes_sha256": {
+    "texto-principal": "7e751b535afc19158fa80f6acbfdc69d5a9e463a9e5e4242bc1e2bcd49f18562",
+    "texto-html": "f243db992ff4d0511ec9c1e2e2b46b0437414f48c94a2fd1fb95989bbaa6ce9e"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">Fidèle à sa mission d’être présente dans le monde entier, la World Adventure Society a franchi une étape importante en ouvrant sa première base officielle à Socorro, dans l’État de São Paulo, le 29 octobre 2016. Le lieu choisi, la remarquable Pedra Bela Vista, est devenu depuis un point de repère et d’appui important pour nos membres. Ce site, propriété de Daniel Rosa, ambassadeur et membre fondateur de la WAS, est un lieu de rendez-vous agréable et déjà traditionnel pour les aventuriers et les touristes qui viennent y admirer le beau coucher de soleil ou goûter les délicieux en-cas et repas du restaurant du même nom. Cyclistes, randonneurs, motards, amateurs de 4x4 et grimpeurs font partie des habitués.</p><p id=\"\">Moins d’un mois après le lancement officiel de la WAS, l’inauguration de la Pedra Bela Vista a marqué une étape importante pour l’organisation. La cérémonie a été célébrée avec plusieurs temps forts, dont l’Adventure Crossroads Outdoor, en présence d’invités spéciaux : Arthur Simões, Evandro Duarte et Daniel Rosa.</p><p id=\"\">La journée a été ouverte par Evandro Duarte, grimpeur expérimenté qui pratique depuis plus de 20 ans. Il a souligné l’importance de la sécurité dans les aventures de plein air, en particulier en escalade, et a parlé de l’attention à porter au matériel, aux cordes et aux nœuds.</p><p id=\"\">Arthur Simões a ensuite partagé ses expériences de cyclotourisme, dont son incroyable tour du monde à vélo. Il a abordé des thèmes variés : l’organisation d’un voyage, la concentration sur les objectifs, les rencontres avec les gens et une vision authentique du monde.</p><p id=\"\">Le cycle de conférences s’est achevé avec le talentueux photographe Daniel Rosa, qui a donné de précieux conseils pour photographier le coucher de soleil. Après une brève introduction théorique, les participants ont pu mettre en pratique leurs nouvelles connaissances en photographiant l’un des paysages les plus éblouissants de l’intérieur de l’État de São Paulo.</p><p id=\"\">Pour clôturer cette soirée de fête, les visiteurs ont profité de concerts jusqu’à l’aube, avec les groupes Dona Rute et Bluzzeira de Responsa et le DJ Discolando. Depuis cette célébration mémorable, la Pedra Bela Vista reste un lieu de rencontre et d’appui essentiel pour les aventuriers, les touristes et les membres de la WAS.<br></p>",
+    "texto-html": "Fidèle à sa mission d’être présente dans le monde entier, la World Adventure Society a franchi une étape importante en ouvrant sa première base officielle à Socorro, dans l’État de São Paulo, le 29 octobre 2016. Le lieu choisi, la remarquable Pedra Bela Vista, est devenu depuis un point de repère et d’appui important pour nos membres. Ce site, propriété de Daniel Rosa, ambassadeur et membre fondateur de la WAS, est un lieu de rendez-vous agréable et déjà traditionnel pour les aventuriers et les touristes qui viennent y admirer le beau coucher de soleil ou goûter les délicieux en-cas et repas du restaurant du même nom. Cyclistes, randonneurs, motards, amateurs de 4x4 et grimpeurs font partie des habitués. Moins d’un mois après le lancement officiel de la WAS, l’inauguration de la Pedra Bela Vista a marqué une étape importante pour l’organisation. La cérémonie a été célébrée avec plusieurs temps forts, dont l’Adventure Crossroads Outdoor, en présence d’invités spéciaux : Arthur Simões, Evandro Duarte et Daniel Rosa. La journée a été ouverte par Evandro Duarte, grimpeur expérimenté qui pratique depuis plus de 20 ans. Il a souligné l’importance de la sécurité dans les aventures de plein air, en particulier en escalade, et a parlé de l’attention à porter au matériel, aux cordes et aux nœuds. Arthur Simões a ensuite partagé ses expériences de cyclotourisme, dont son incroyable tour du monde à vélo. Il a abordé des thèmes variés : l’organisation d’un voyage, la concentration sur les objectifs, les rencontres avec les gens et une vision authentique du monde. Le cycle de conférences s’est achevé avec le talentueux photographe Daniel Rosa, qui a donné de précieux conseils pour photographier le coucher de soleil. Après une brève introduction théorique, les participants ont pu mettre en pratique leurs nouvelles connaissances en photographiant l’un des paysages les plus éblouissants de l’intérieur de l’État de São Paulo. Pour clôturer cette soirée de fête, les visiteurs ont profité de concerts jusqu’à l’aube, avec les groupes Dona Rute et Bluzzeira de Responsa et le DJ Discolando. Depuis cette célébration mémorable, la Pedra Bela Vista reste un lieu de rencontre et d’appui essentiel pour les aventuriers, les touristes et les membres de la WAS."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804781",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "vii-adventure-crossroads-encontro-de-gigantes-da-aventura-em-sao-paulo",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804781",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "vii-adventure-crossroads-encontro-de-gigantes-da-aventura-em-sao-paulo",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804781",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "vii-adventure-crossroads-encontro-de-gigantes-da-aventura-em-sao-paulo",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804795",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "viii-adventure-crossroads-belo-horizonte-recebe-palestras-inspiradoras-de-leo-hipertensao-e-al-andrich",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804795",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "viii-adventure-crossroads-belo-horizonte-recebe-palestras-inspiradoras-de-leo-hipertensao-e-al-andrich",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804795",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "viii-adventure-crossroads-belo-horizonte-recebe-palestras-inspiradoras-de-leo-hipertensao-e-al-andrich",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b31804795",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "viii-adventure-crossroads-belo-horizonte-recebe-palestras-inspiradoras-de-leo-hipertensao-e-al-andrich",
+   "lingua": "fr",
+   "antes_sha256": {
+    "texto-principal": "53cc173c953a5242dae408cc0bafb79770114202dd7c9fd9d8d35b5839096d1a",
+    "texto-html": "b9b6610c2be55d26f5c51213df9de70e5a7593e8f59e85bd8b086a41f95a3883"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">Le 14 décembre 2016, la World Adventure Society a fièrement organisé la huitième édition du célèbre Adventure Crossroads. Elle s’est tenue dans la ville animée de Belo Horizonte (MG), grâce au partenariat avec la prestigieuse salle d’escalade Rokaz Ginásio, qui a accueilli l’événement. Réflexions et débats ont été menés par deux intervenants remarquables : Leo Hipertensão, l’un des noms les plus respectés de l’escalade brésilienne, et Alberto Andrich, président de la WAS et passionné d’aventure, qui ont apporté au débat une riche combinaison d’expérience pratique et de regards novateurs.</p><p id=\"\">« L’Adventure Crossroads est un maillon essentiel de notre mission : relier et inspirer les aventuriers. Chaque édition apporte de nouvelles histoires, de nouveaux regards, et réaffirme l’importance de l’esprit d’aventure dans notre vie quotidienne », a affirmé Alberto Andrich, président de la WAS.</p>",
+    "texto-html": "Le 14 décembre 2016, la World Adventure Society a fièrement organisé la huitième édition du célèbre Adventure Crossroads. Elle s’est tenue dans la ville animée de Belo Horizonte (MG), grâce au partenariat avec la prestigieuse salle d’escalade Rokaz Ginásio, qui a accueilli l’événement. Réflexions et débats ont été menés par deux intervenants remarquables : Leo Hipertensão, l’un des noms les plus respectés de l’escalade brésilienne, et Alberto Andrich, président de la WAS et passionné d’aventure, qui ont apporté au débat une riche combinaison d’expérience pratique et de regards novateurs. « L’Adventure Crossroads est un maillon essentiel de notre mission : relier et inspirer les aventuriers. Chaque édition apporte de nouvelles histoires, de nouveaux regards, et réaffirme l’importance de l’esprit d’aventure dans notre vie quotidienne », a affirmé Alberto Andrich, président de la WAS."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b3180477f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ix-adventure-crossroads-celebrando-a-aventura-com-palestrantes-experientes",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180477f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ix-adventure-crossroads-celebrando-a-aventura-com-palestrantes-experientes",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180477f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ix-adventure-crossroads-celebrando-a-aventura-com-palestrantes-experientes",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b3180477f",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ix-adventure-crossroads-celebrando-a-aventura-com-palestrantes-experientes",
+   "lingua": "fr",
+   "antes_sha256": {
+    "texto-principal": "eec13ac2484db9e08bc677c5515c4e0912ecf8d19e9901e1d7a05694902fed5f",
+    "texto-html": "b929f19eca11c1d92ed382273dc78953b8c664d80a7cacc3fb60ab0aea30914f"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">Le 10 février 2017, la World Adventure Society a organisé le 9e Adventure Crossroads dans le magasin E-Militar, à Belo Horizonte. L’événement a proposé des conférences passionnantes et instructives des aventuriers renommés Coronel Leite, Antonio Fonseca et Alberto Andrich.</p><p id=\"\">Coronel Leite, connu pour la série « Desafio em Dose Dupla » sur Discovery Channel, a donné une conférence intitulée « Aventure en sécurité : les gestes qui facilitent les secours en plein air ». Fort de sa vaste expérience des sauvetages dans la Force aérienne brésilienne, il a livré de précieux conseils sur la sécurité et l’efficacité dans les situations de plein air.</p><p id=\"\">Antonio Fonseca et Alberto Andrich ont ensuite dévoilé un projet audacieux, alors à venir, Travessias Extremas : traverser à pied, dans sa plus grande longueur, le plus grand désert de sel du monde, le salar d’Uyuni, soit 165 km au total.</p><p id=\"\">L’événement a réuni plus de 100 passionnés d’aventure en plein air, avec le soutien de la marque <a id=\"\" href=\"/fr/aventureiros-e-exploradores/coronel-leite\">Coronel Leite</a> et du magasin E-Militar, renforçant encore le lien entre la communauté des aventuriers et les références du domaine.<br></p>",
+    "texto-html": "Le 10 février 2017, la World Adventure Society a organisé le 9e Adventure Crossroads dans le magasin E-Militar, à Belo Horizonte. L’événement a proposé des conférences passionnantes et instructives des aventuriers renommés Coronel Leite, Antonio Fonseca et Alberto Andrich. Coronel Leite, connu pour la série « Desafio em Dose Dupla » sur Discovery Channel, a donné une conférence intitulée « Aventure en sécurité : les gestes qui facilitent les secours en plein air ». Fort de sa vaste expérience des sauvetages dans la Force aérienne brésilienne, il a livré de précieux conseils sur la sécurité et l’efficacité dans les situations de plein air. Antonio Fonseca et Alberto Andrich ont ensuite dévoilé un projet audacieux, alors à venir, Travessias Extremas : traverser à pied, dans sa plus grande longueur, le plus grand désert de sel du monde, le salar d’Uyuni, soit 165 km au total. L’événement a réuni plus de 100 passionnés d’aventure en plein air, avec le soutien de la marque Coronel Leite et du magasin E-Militar, renforçant encore le lien entre la communauté des aventuriers et les références du domaine."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b318046c9",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "x-adventure-crossroads-academia-militar-agulhas-negras-aman-recebe-a-was-com-entusiasmo",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046c9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "x-adventure-crossroads-academia-militar-agulhas-negras-aman-recebe-a-was-com-entusiasmo",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046c9",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "x-adventure-crossroads-academia-militar-agulhas-negras-aman-recebe-a-was-com-entusiasmo",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "FALTA-LER-O-CMS"
+   },
+   "fieldData": {}
+  },
+  {
+   "id": "64deae264b5dc28b318046c9",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "x-adventure-crossroads-academia-militar-agulhas-negras-aman-recebe-a-was-com-entusiasmo",
+   "lingua": "fr",
+   "antes_sha256": {
+    "texto-principal": "044c0714891b2f43ec9a97b056f43befd0ecf47714ca7b58074203aca9b3a25b",
+    "texto-html": "84068cc6fb8a8994685dff5b1a518376f2f960b90c8b91e9cd7f56c689ee0c6a"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">La dixième édition de l’Adventure Crossroads, organisée le 9 mars 2017 à Resende, dans l’État de Rio de Janeiro, a été un moment historique pour l’événement. En partenariat avec la prestigieuse AMAN, l’Académie militaire d’Agulhas Negras, la rencontre a été un véritable triomphe, avec la participation inspirante de trois intervenants remarquables : Celso Cavallini, Coronel Leite et Waldemar Niclevicz.</p><p id=\"\">Celso Cavallini, explorateur et aventurier renommé, a partagé ses expériences uniques de régions inexplorées et ses récits passionnants de défis extrêmes surmontés. Sa présence a apporté un regard singulier sur la quête de l’inconnu et sur l’importance de la résilience face aux situations redoutables et hostiles.</p><p id=\"\">Coronel Leite, figure marquante des forces armées brésiliennes, a apporté une approche unique à l’événement. Fort d’une vaste expérience des opérations à haut risque, il a partagé de précieuses leçons sur le leadership, le travail d’équipe et la stratégie, des aspects essentiels des grandes aventures.</p><p id=\"\">Waldemar Niclevicz, alpiniste expérimenté et respecté dans le monde entier, a captivé le public avec ses récits d’ascensions difficiles sur certaines des montagnes les plus imposantes du monde. Il a aussi souligné l’importance du respect de la nature et de la préservation de l’environnement dans toutes les expéditions.</p><p id=\"\">Ces trois intervenants exceptionnels ont non seulement inspiré le public, composé surtout de cadets et d’officiers de l’AMAN, mais ont aussi renforcé le lien entre l’aventure, le dépassement de soi et le dévouement et le courage propres aux forces armées brésiliennes.</p><p id=\"\">La participation active des cadets et des officiers de l’Académie militaire d’Agulhas Negras a été un autre temps fort, offrant à ces jeunes militaires une occasion unique de se rapprocher de la nature, d’apprendre auprès d’intervenants expérimentés et de se motiver à chercher de nouveaux défis dans leur carrière et dans leur vie personnelle.</p><p id=\"\">Le partenariat avec l’AMAN a encore enrichi l’Adventure Crossroads et l’a hissé à un niveau exceptionnel. Resende, connue pour sa beauté naturelle et sa situation stratégique près de la Serra da Mantiqueira, a été le cadre idéal de cette dixième édition, qui a réuni esprits aventureux et militaires engagés à dépasser leurs limites.</p><p id=\"\">Cette édition de l’Adventure Crossroads a été particulièrement mémorable, avec des intervenants renommés et un public enthousiaste, composé surtout de cadets et d’officiers de l’AMAN. Le record d’environ 400 participants a reflété la popularité croissante de l’événement et son importance pour ceux qui cherchent inspiration, savoir et liens avec d’autres aventuriers.</p><p id=\"\">La World Adventure Society est fière d’avoir offert cette expérience inspirante aux futurs chefs des forces armées brésiliennes et entend continuer à organiser des rencontres qui encouragent la recherche de nouveaux défis et la préservation des valeurs fondamentales de l’aventure. La dixième édition de l’Adventure Crossroads a encore renforcé l’importance de l’esprit d’aventure et de la volonté de surmonter les obstacles pour grandir sur le plan personnel et professionnel.</p>",
+    "texto-html": "La dixième édition de l’Adventure Crossroads, organisée le 9 mars 2017 à Resende, dans l’État de Rio de Janeiro, a été un moment historique pour l’événement. En partenariat avec la prestigieuse AMAN, l’Académie militaire d’Agulhas Negras, la rencontre a été un véritable triomphe, avec la participation inspirante de trois intervenants remarquables : Celso Cavallini, Coronel Leite et Waldemar Niclevicz. Celso Cavallini, explorateur et aventurier renommé, a partagé ses expériences uniques de régions inexplorées et ses récits passionnants de défis extrêmes surmontés. Sa présence a apporté un regard singulier sur la quête de l’inconnu et sur l’importance de la résilience face aux situations redoutables et hostiles. Coronel Leite, figure marquante des forces armées brésiliennes, a apporté une approche unique à l’événement. Fort d’une vaste expérience des opérations à haut risque, il a partagé de précieuses leçons sur le leadership, le travail d’équipe et la stratégie, des aspects essentiels des grandes aventures. Waldemar Niclevicz, alpiniste expérimenté et respecté dans le monde entier, a captivé le public avec ses récits d’ascensions difficiles sur certaines des montagnes les plus imposantes du monde. Il a aussi souligné l’importance du respect de la nature et de la préservation de l’environnement dans toutes les expéditions. Ces trois intervenants exceptionnels ont non seulement inspiré le public, composé surtout de cadets et d’officiers de l’AMAN, mais ont aussi renforcé le lien entre l’aventure, le dépassement de soi et le dévouement et le courage propres aux forces armées brésiliennes. La participation active des cadets et des officiers de l’Académie militaire d’Agulhas Negras a été un autre temps fort, offrant à ces jeunes militaires une occasion unique de se rapprocher de la nature, d’apprendre auprès d’intervenants expérimentés et de se motiver à chercher de nouveaux défis dans leur carrière et dans leur vie personnelle. Le partenariat avec l’AMAN a encore enrichi l’Adventure Crossroads et l’a hissé à un niveau exceptionnel. Resende, connue pour sa beauté naturelle et sa situation stratégique près de la Serra da Mantiqueira, a été le cadre idéal de cette dixième édition, qui a réuni esprits aventureux et militaires engagés à dépasser leurs limites. Cette édition de l’Adventure Crossroads a été particulièrement mémorable, avec des intervenants renommés et un public enthousiaste, composé surtout de cadets et d’officiers de l’AMAN. Le record d’environ 400 participants a reflété la popularité croissante de l’événement et son importance pour ceux qui cherchent inspiration, savoir et liens avec d’autres aventuriers. La World Adventure Society est fière d’avoir offert cette expérience inspirante aux futurs chefs des forces armées brésiliennes et entend continuer à organiser des rencontres qui encouragent la recherche de nouveaux défis et la préservation des valeurs fondamentales de l’aventure. La dixième édition de l’Adventure Crossroads a encore renforcé l’importance de l’esprit d’aventure et de la volonté de surmonter les obstacles pour grandir sur le plan personnel et professionnel."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804717",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "adventure-crossroads-x-celebracao-de-aventura-e-exploracao-em-vitoria-es",
+   "lingua": "pt",
+   "antes_sha256": {
+    "subtitulo": "079ac579b89037532c950aabdeac50624ef2868e2facff4650e06cf2f6040489",
+    "texto-principal": "ae674d1f453d65e64319cc8058fef9bde7740047fc116ba5ce2b4b51ad29216a",
+    "texto-html": "f4b50ce4851ce1a74694e2168723c829654f05479c7078b07d8527a2ab0b002c"
+   },
+   "fieldData": {
+    "subtitulo": "Encontro da WAS em Vitória (ES), em 24 de junho de 2017: Alberto Andrich e Marco Brotto falaram de auroras; outras palestras, de travessias e mergulho.",
+    "texto-principal": "<figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1279px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1279px\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ca1f413b7e3ed5ce2231c80_Screenshot%202019-03-31%2021.58.17.png\" width=\"auto\" height=\"auto\" loading=\"auto\"></div><figcaption id=\"\">Com auditório participativo, Adventure Crossroads foi sucesso em Vitória, ES.</figcaption></figure><p id=\"\">‍</p><p id=\"\">A WAS realizou a décima edição do Adventure Crossroads com apoio de seus embaixadores no Espírito Santo, Vitor Braga e Vanessa Coslop. O evento ocorreu no dia 24 de junho de 2017, na bela cidade de Vitória. Esta celebração da aventura e exploração foi organizada graças a uma valiosa parceria com a Casa Marlin.</p><p id=\"\">Entre os palestrantes, tivemos a honra de contar com figuras renomadas no universo das aventuras:</p><p id=\"\">- Alberto Andrich e Marco Brotto: Esses dois exploradores compartilharam as emoções e os desafios da busca pela Aurora Boreal, em uma palestra cativante intitulada \"Caçadores da Aurora Boreal\". </p><p id=\"\">- Coronel Leite e Antonio Fonseca: Juntos, abordaram as nuances e desafios das \"Travessias Extremas\", compartilhando experiências únicas que testam os limites do corpo humano e do espírito aventureiro.</p><p id=\"\">- Vicente Albanez: Em sua palestra \"Mergulho Para Todos\", Albanez revelou o universo subaquático para uma audiência empolgada, mostrando que o mergulho é uma atividade acessível e encantadora, capaz de abrir novos horizontes para todos os aventureiros, mesmo aqueles com limitações.</p><p id=\"\">Esta edição do Adventure Crossroads foi uma celebração marcante de nossa missão de promover a exploração e a aventura, que esperamos que continue a inspirar as futuras gerações de aventureiros. Convidamos você a acompanhar nossos próximos eventos e a se juntar a nós na contínua celebração da aventura e da descoberta.</p>",
+    "texto-html": "A WAS realizou a décima edição do Adventure Crossroads com apoio de seus embaixadores no Espírito Santo, Vitor Braga e Vanessa Coslop. O evento ocorreu no dia 24 de junho de 2017, na bela cidade de Vitória. Esta celebração da aventura e exploração foi organizada graças a uma valiosa parceria com a Casa Marlin. Entre os palestrantes, tivemos a honra de contar com figuras renomadas no universo das aventuras:\n- Alberto Andrich e Marco Brotto: Esses dois exploradores compartilharam as emoções e os desafios da busca pela Aurora Boreal, em uma palestra cativante intitulada \"Caçadores da Aurora Boreal\".\n- Coronel Leite e Antonio Fonseca: Juntos, abordaram as nuances e desafios das \"Travessias Extremas\", compartilhando experiências únicas que testam os limites do corpo humano e do espírito aventureiro.\n- Vicente Albanez: Em sua palestra \"Mergulho Para Todos\", Albanez revelou o universo subaquático para uma audiência empolgada, mostrando que o mergulho é uma atividade acessível e encantadora, capaz de abrir novos horizontes para todos os aventureiros, mesmo aqueles com limitações.\nEsta edição do Adventure Crossroads foi uma celebração marcante de nossa missão de promover a exploração e a aventura, que esperamos que continue a inspirar as futuras gerações de aventureiros. Convidamos você a acompanhar nossos próximos eventos e a se juntar a nós na contínua celebração da aventura e da descoberta."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804717",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "adventure-crossroads-x-celebracao-de-aventura-e-exploracao-em-vitoria-es",
+   "lingua": "en",
+   "antes_sha256": {
+    "subtitulo": "ef68bd0ee58117303627b0cdb76b224657535d9999272e3abff56c3b1059f1a9",
+    "texto-principal": "768d0d64fcd9a021c2706d6c1a423d4d533d55a7fbd0551e6eec2053bbc97648",
+    "texto-html": "f01c5afb225048c15e2dfb1f23253e4e25b8088b1930527612ea8f3fbf26f263"
+   },
+   "fieldData": {
+    "subtitulo": "WAS gathering in Vitória, Brazil, on June 24, 2017: Alberto Andrich and Marco Brotto on the northern lights, plus talks on extreme crossings and diving.",
+    "texto-principal": "<figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1279px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1279px\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ca1f413b7e3ed5ce2231c80_Screenshot%202019-03-31%2021.58.17.png\" width=\"auto\" height=\"auto\" loading=\"auto\"></div><figcaption id=\"\">With a lively, engaged audience, Adventure Crossroads was a success in Vitória, Espírito Santo.</figcaption></figure><p id=\"\">‍</p><p id=\"\">WAS held the tenth Adventure Crossroads with the support of its ambassadors in Espírito Santo, Vitor Braga and Vanessa Coslop. The event took place on June 24, 2017, in the beautiful city of Vitória. This celebration of adventure and exploration was made possible by a valuable partnership with Casa Marlin.</p><p id=\"\">We were honored to welcome renowned figures from the adventure world as speakers:</p><p id=\"\">- Alberto Andrich and Marco Brotto: These two explorers shared the thrills and challenges of searching for the Northern Lights in a captivating talk titled \"Northern Lights Hunters\". </p><p id=\"\">- Coronel Leite and Antonio Fonseca: Together they discussed the nuances and challenges of \"Travessias Extremas\" (Extreme Crossings), sharing unique experiences that test the limits of the human body and the adventurous spirit.</p><p id=\"\">- Vicente Albanez: In his talk \"Diving for All\", Albanez revealed the underwater world to an excited audience, showing that diving is an accessible and enchanting activity that can open new horizons for every adventurer, even those with physical limitations.</p><p id=\"\">This edition of Adventure Crossroads was a remarkable celebration of our mission to promote exploration and adventure, one we hope will keep inspiring future generations of adventurers. We invite you to follow our upcoming events and join us in the ongoing celebration of adventure and discovery.</p>",
+    "texto-html": "WAS held the tenth Adventure Crossroads with the support of its ambassadors in Espírito Santo, Vitor Braga and Vanessa Coslop. The event took place on June 24, 2017, in the beautiful city of Vitória. This celebration of adventure and exploration was made possible by a valuable partnership with Casa Marlin. We were honored to welcome renowned figures from the adventure world as speakers: - Alberto Andrich and Marco Brotto: These two explorers shared the thrills and challenges of searching for the Northern Lights in a captivating talk titled \"Northern Lights Hunters\". - Coronel Leite and Antonio Fonseca: Together they discussed the nuances and challenges of \"Travessias Extremas\" (Extreme Crossings), sharing unique experiences that test the limits of the human body and the adventurous spirit. - Vicente Albanez: In his talk \"Diving for All\", Albanez revealed the underwater world to an excited audience, showing that diving is an accessible and enchanting activity that can open new horizons for every adventurer, even those with physical limitations. This edition of Adventure Crossroads was a remarkable celebration of our mission to promote exploration and adventure, one we hope will keep inspiring future generations of adventurers. We invite you to follow our upcoming events and join us in the ongoing celebration of adventure and discovery."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804717",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "adventure-crossroads-x-celebracao-de-aventura-e-exploracao-em-vitoria-es",
+   "lingua": "es",
+   "antes_sha256": {
+    "subtitulo": "e92606400ec6805962355800c6d5bab7d26f9a83655a628f14e40515a8523143",
+    "texto-principal": "0a9fa88e392b6efe3cf050aef07a7ab958880f81871ab1f751faab1e7fc51a05",
+    "texto-html": "32e8443ddd40c29fb6885f8db810595a3a9871d495fde34cd2bccfc94c94fb95"
+   },
+   "fieldData": {
+    "subtitulo": "Encuentro de la WAS en Vitória, Brasil, el 24 de junio de 2017: Alberto Andrich y Marco Brotto hablaron de auroras; hubo charlas sobre travesías y buceo.",
+    "texto-principal": "<figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1279px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1279px\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ca1f413b7e3ed5ce2231c80_Screenshot%202019-03-31%2021.58.17.png\" width=\"auto\" height=\"auto\" loading=\"auto\"></div><figcaption id=\"\">Con un auditorio muy participativo, el Adventure Crossroads fue un éxito en Vitória, Espírito Santo.</figcaption></figure><p id=\"\">‍</p><p id=\"\">La WAS realizó la décima edición del Adventure Crossroads con el apoyo de sus embajadores en Espírito Santo, Vitor Braga y Vanessa Coslop. El evento tuvo lugar el 24 de junio de 2017 en la hermosa ciudad de Vitória. Esta celebración de la aventura y la exploración fue posible gracias a una valiosa alianza con Casa Marlin.</p><p id=\"\">Tuvimos el honor de contar con figuras reconocidas del mundo de la aventura como conferencistas:</p><p id=\"\">- Alberto Andrich y Marco Brotto: estos dos exploradores compartieron las emociones y los desafíos de la búsqueda de la aurora boreal en una charla cautivadora titulada \"Cazadores de la aurora boreal\". </p><p id=\"\">- Coronel Leite y Antonio Fonseca: juntos abordaron los matices y desafíos de las \"Travessias Extremas\" (Travesías extremas) y compartieron experiencias únicas que ponen a prueba los límites del cuerpo humano y del espíritu aventurero.</p><p id=\"\">- Vicente Albanez: en su charla \"Buceo para todos\", Albanez mostró el mundo subacuático a un público entusiasmado y demostró que el buceo es una actividad accesible y fascinante, capaz de abrir nuevos horizontes para todos los aventureros, incluso para quienes tienen limitaciones.</p><p id=\"\">Esta edición del Adventure Crossroads fue una celebración memorable de nuestra misión de promover la exploración y la aventura, que esperamos siga inspirando a las futuras generaciones de aventureros. Lo invitamos a seguir nuestros próximos eventos y a acompañarnos en la celebración continua de la aventura y el descubrimiento.</p>",
+    "texto-html": "La WAS realizó la décima edición del Adventure Crossroads con el apoyo de sus embajadores en Espírito Santo, Vitor Braga y Vanessa Coslop. El evento tuvo lugar el 24 de junio de 2017 en la hermosa ciudad de Vitória. Esta celebración de la aventura y la exploración fue posible gracias a una valiosa alianza con Casa Marlin. Tuvimos el honor de contar con figuras reconocidas del mundo de la aventura como conferencistas: - Alberto Andrich y Marco Brotto: estos dos exploradores compartieron las emociones y los desafíos de la búsqueda de la aurora boreal en una charla cautivadora titulada \"Cazadores de la aurora boreal\". - Coronel Leite y Antonio Fonseca: juntos abordaron los matices y desafíos de las \"Travessias Extremas\" (Travesías extremas) y compartieron experiencias únicas que ponen a prueba los límites del cuerpo humano y del espíritu aventurero. - Vicente Albanez: en su charla \"Buceo para todos\", Albanez mostró el mundo subacuático a un público entusiasmado y demostró que el buceo es una actividad accesible y fascinante, capaz de abrir nuevos horizontes para todos los aventureros, incluso para quienes tienen limitaciones. Esta edición del Adventure Crossroads fue una celebración memorable de nuestra misión de promover la exploración y la aventura, que esperamos siga inspirando a las futuras generaciones de aventureros. Lo invitamos a seguir nuestros próximos eventos y a acompañarnos en la celebración continua de la aventura y el descubrimiento."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804717",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "adventure-crossroads-x-celebracao-de-aventura-e-exploracao-em-vitoria-es",
+   "lingua": "fr",
+   "antes_sha256": {
+    "subtitulo": "3400b0e7ca0492c5f68190dae3b8de2dc2103bbd86a18b69d80f4c0579aef361",
+    "texto-principal": "985ddc55f4cd0078c0fad62f4501298a249c376c4ae890c9e2faf0d307af1de4",
+    "texto-html": "4cadde748f0e8c55f700a9343c43d330abd2053862c164f35a4b7f2dab760feb"
+   },
+   "fieldData": {
+    "subtitulo": "Rencontre de la WAS à Vitória, au Brésil, le 24 juin 2017 : Alberto Andrich et Marco Brotto ont parlé d’aurores ; autres sujets, traversées et plongée.",
+    "texto-principal": "<figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-fullwidth\" style=\"max-width:1279px\" data-rt-type=\"image\" data-rt-align=\"fullwidth\" data-rt-max-width=\"1279px\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ca1f413b7e3ed5ce2231c80_Screenshot%202019-03-31%2021.58.17.png\" width=\"auto\" height=\"auto\" loading=\"auto\"></div><figcaption id=\"\">Avec un public très participatif, l’Adventure Crossroads a été un succès à Vitória (Espírito Santo).</figcaption></figure><p id=\"\">‍</p><p id=\"\">La WAS a organisé la dixième édition de l’Adventure Crossroads avec le soutien de ses ambassadeurs dans l’État d’Espírito Santo, Vitor Braga et Vanessa Coslop. L’événement a eu lieu le 24 juin 2017, dans la belle ville de Vitória. Cette célébration de l’aventure et de l’exploration a pu être organisée grâce à un précieux partenariat avec la Casa Marlin.</p><p id=\"\">Parmi les conférenciers, nous avons eu l’honneur d’accueillir des figures reconnues du monde de l’aventure :</p><p id=\"\">- Alberto Andrich et Marco Brotto : ces deux explorateurs ont partagé les émotions et les défis de la quête des aurores boréales, lors d’une conférence captivante intitulée « Chasseurs d’aurores boréales ».</p><p id=\"\">- Coronel Leite et Antonio Fonseca : ensemble, ils ont abordé les nuances et les défis des « Traversées extrêmes », en partageant des expériences uniques qui mettent à l’épreuve les limites du corps humain et de l’esprit d’aventure.</p><p id=\"\">- Vicente Albanez : dans sa conférence « La plongée pour tous », Albanez a dévoilé le monde sous-marin à un public enthousiaste, en montrant que la plongée est une activité accessible et fascinante, capable d’ouvrir de nouveaux horizons à tous les aventuriers, même à ceux qui ont des limitations.</p><p id=\"\">Cette édition de l’Adventure Crossroads a été une célébration marquante de notre mission de promouvoir l’exploration et l’aventure, une mission qui, nous l’espérons, continuera d’inspirer les futures générations d’aventuriers. Nous vous invitons à suivre nos prochains événements et à nous rejoindre pour continuer à célébrer l’aventure et la découverte.</p>",
+    "texto-html": "La WAS a organisé la dixième édition de l’Adventure Crossroads avec le soutien de ses ambassadeurs dans l’État d’Espírito Santo, Vitor Braga et Vanessa Coslop. L’événement a eu lieu le 24 juin 2017, dans la belle ville de Vitória. Cette célébration de l’aventure et de l’exploration a pu être organisée grâce à un précieux partenariat avec la Casa Marlin. Parmi les conférenciers, nous avons eu l’honneur d’accueillir des figures reconnues du monde de l’aventure : - Alberto Andrich et Marco Brotto : ces deux explorateurs ont partagé les émotions et les défis de la quête des aurores boréales, lors d’une conférence captivante intitulée « Chasseurs d’aurores boréales ». - Coronel Leite et Antonio Fonseca : ensemble, ils ont abordé les nuances et les défis des « Traversées extrêmes », en partageant des expériences uniques qui mettent à l’épreuve les limites du corps humain et de l’esprit d’aventure. - Vicente Albanez : dans sa conférence « La plongée pour tous », Albanez a dévoilé le monde sous-marin à un public enthousiaste, en montrant que la plongée est une activité accessible et fascinante, capable d’ouvrir de nouveaux horizons à tous les aventuriers, même à ceux qui ont des limitations. Cette édition de l’Adventure Crossroads a été une célébration marquante de notre mission de promouvoir l’exploration et l’aventure, une mission qui, nous l’espérons, continuera d’inspirer les futures générations d’aventuriers. Nous vous invitons à suivre nos prochains événements et à nous rejoindre pour continuer à célébrer l’aventure et la découverte."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804734",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "xi-adventure-crossroads-refletindo-sobre-o-encontro-inspirador-entre-aventura-e-conhecimento",
+   "lingua": "pt",
+   "antes_sha256": {
+    "texto-principal": "d3e6b2ce860d4845223081a0810f91f7c6c08e6c10b89fea5e8eba0458018dad",
+    "texto-html": "18005a2b591b65d9be13591db0c5049afc4a211d5ec3830aa96fcb3c25851a02"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">Seja bem-vindo ao site oficial da World Adventure Society (WAS). Com imenso orgulho, realizamos um evento icônico de nossa organização, concebido para promover o diálogo entre aventureiros profissionais e entusiastas do mundo outdoor. Essa foi uma oportunidade única para aprofundar o entendimento sobre a relação com o ambiente natural e ampliar o conhecimento técnico e cultural na área de aventuras.</p><p id=\"\">O evento, que contou com o valioso apoio da Jasper MNT, ocorreu no sábado, 11 de novembro de 2017, a partir das 17h, no Alphaville Mall Lagoa dos Ingleses. O acesso foi gratuito, abrindo as portas para todos aqueles que se sentiam atraídos pelo mundo da aventura e da exploração.</p><p id=\"\">Entre os palestrantes, tivemos a presença de personalidades notáveis do universo das aventuras:</p><p id=\"\">- Alberto Andrich: presidente da World Adventure Society e também premiado fotógrafo e cineasta, especializado em produção de conteúdo, Andrich compartilhou sua experiência e insights sobre como se tornar um fotógrafo de aventura.</p><p id=\"\">- Sanner Moraes: Membro do comitê de canyoning da World Adventure Society, Moraes é um dos principais canyonistas do Brasil. Em sua palestra, ele apresentou seus vastos conhecimentos sobre este esporte emocionante que conquista cada vez mais adeptos.</p><p id=\"\">Convidamos todos para se juntarem a nós nos próximos eventos enriquecedores e inspiradores, nos quais a aventura e o conhecimento se entrelaçam. Esperamos por vocês!<br></p>",
+    "texto-html": "Seja bem-vindo ao site oficial da World Adventure Society (WAS). Com imenso orgulho, realizamos um evento icônico de nossa organização, concebido para promover o diálogo entre aventureiros profissionais e entusiastas do mundo outdoor. Essa foi uma oportunidade única para aprofundar o entendimento sobre a relação com o ambiente natural e ampliar o conhecimento técnico e cultural na área de aventuras. O evento, que contou com o valioso apoio da Jasper MNT, ocorreu no sábado, 11 de novembro de 2017, a partir das 17h, no Alphaville Mall Lagoa dos Ingleses. O acesso foi gratuito, abrindo as portas para todos aqueles que se sentiam atraídos pelo mundo da aventura e da exploração. Entre os palestrantes, tivemos a presença de personalidades notáveis do universo das aventuras: - Alberto Andrich: presidente da World Adventure Society e também premiado fotógrafo e cineasta, especializado em produção de conteúdo, Andrich compartilhou sua experiência e insights sobre como se tornar um fotógrafo de aventura. - Sanner Moraes: Membro do comitê de canyoning da World Adventure Society, Moraes é um dos principais canyonistas do Brasil. Em sua palestra, ele apresentou seus vastos conhecimentos sobre este esporte emocionante que conquista cada vez mais adeptos. Convidamos todos para se juntarem a nós nos próximos eventos enriquecedores e inspiradores, nos quais a aventura e o conhecimento se entrelaçam. Esperamos por vocês!"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804734",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "xi-adventure-crossroads-refletindo-sobre-o-encontro-inspirador-entre-aventura-e-conhecimento",
+   "lingua": "en",
+   "antes_sha256": {
+    "texto-principal": "be11eba31e125c07d7e74435ecf41bebda820431d31b239c11ff7afedd4b998f",
+    "texto-html": "9cb58b279992f07042906200e567aa19cbafdd563c046d83c51d96d39ed9aefa"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">Welcome to the official website of the World Adventure Society (WAS). With great pride, we held an iconic event of our organization, designed to promote dialogue between professional adventurers and outdoor enthusiasts. It was a unique opportunity to deepen understanding of our relationship with the natural environment and to broaden technical and cultural knowledge of adventure.</p><p id=\"\">The event, held with the valuable support of Jasper MNT, took place on Saturday, November 11, 2017, from 5:00 pm at Alphaville Mall Lagoa dos Ingleses. Admission was free, opening the doors to everyone drawn to the world of adventure and exploration.</p><p id=\"\">The speakers included notable figures from the adventure world:</p><p id=\"\">- Alberto Andrich: President of the World Adventure Society and an award-winning photographer and filmmaker specializing in content production, Andrich shared his experience and insights on how to become an adventure photographer.</p><p id=\"\">- Sanner Moraes: A member of the World Adventure Society canyoning committee, Moraes is one of Brazil's leading canyoners. In his talk he shared his extensive knowledge of this exciting sport, which is winning more and more followers.</p><p id=\"\">We invite everyone to join us at our next enriching and inspiring events, where adventure and knowledge come together. We look forward to seeing you!<br></p>",
+    "texto-html": "Welcome to the official website of the World Adventure Society (WAS). With great pride, we held an iconic event of our organization, designed to promote dialogue between professional adventurers and outdoor enthusiasts. It was a unique opportunity to deepen understanding of our relationship with the natural environment and to broaden technical and cultural knowledge of adventure. The event, held with the valuable support of Jasper MNT, took place on Saturday, November 11, 2017, from 5:00 pm at Alphaville Mall Lagoa dos Ingleses. Admission was free, opening the doors to everyone drawn to the world of adventure and exploration. The speakers included notable figures from the adventure world: - Alberto Andrich: President of the World Adventure Society and an award-winning photographer and filmmaker specializing in content production, Andrich shared his experience and insights on how to become an adventure photographer. - Sanner Moraes: A member of the World Adventure Society canyoning committee, Moraes is one of Brazil's leading canyoners. In his talk he shared his extensive knowledge of this exciting sport, which is winning more and more followers. We invite everyone to join us at our next enriching and inspiring events, where adventure and knowledge come together. We look forward to seeing you!"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804734",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "xi-adventure-crossroads-refletindo-sobre-o-encontro-inspirador-entre-aventura-e-conhecimento",
+   "lingua": "es",
+   "antes_sha256": {
+    "texto-principal": "a91e8663f1ab5173850a43ab01716c196481cd4cd356b3628d01436464d5173d",
+    "texto-html": "acb0f269789cc0f7a4aa854c3ef387704b38a4fb99edf83fe3f825fc6851e925"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">Bienvenido al sitio oficial de la World Adventure Society (WAS). Con inmenso orgullo realizamos un evento emblemático de nuestra organización, pensado para promover el diálogo entre aventureros profesionales y entusiastas del aire libre. Fue una oportunidad única para profundizar en nuestra relación con el entorno natural y ampliar el conocimiento técnico y cultural sobre la aventura.</p><p id=\"\">El evento, que contó con el valioso apoyo de Jasper MNT, tuvo lugar el sábado 11 de noviembre de 2017, a partir de las 17:00, en el Alphaville Mall Lagoa dos Ingleses. La entrada fue gratuita, con las puertas abiertas para todos los que se sienten atraídos por el mundo de la aventura y la exploración.</p><p id=\"\">Entre los conferencistas contamos con figuras destacadas del mundo de la aventura:</p><p id=\"\">- Alberto Andrich: presidente de la World Adventure Society y fotógrafo y cineasta premiado, especializado en producción de contenidos, Andrich compartió su experiencia y sus ideas sobre cómo convertirse en fotógrafo de aventura.</p><p id=\"\">- Sanner Moraes: miembro del comité de barranquismo de la World Adventure Society, Moraes es uno de los principales barranquistas de Brasil. En su charla presentó sus amplios conocimientos sobre este emocionante deporte, que gana cada vez más adeptos.</p><p id=\"\">Invitamos a todos a acompañarnos en los próximos eventos, enriquecedores e inspiradores, donde la aventura y el conocimiento se entrelazan. ¡Los esperamos!<br></p>",
+    "texto-html": "Bienvenido al sitio oficial de la World Adventure Society (WAS). Con inmenso orgullo realizamos un evento emblemático de nuestra organización, pensado para promover el diálogo entre aventureros profesionales y entusiastas del aire libre. Fue una oportunidad única para profundizar en nuestra relación con el entorno natural y ampliar el conocimiento técnico y cultural sobre la aventura. El evento, que contó con el valioso apoyo de Jasper MNT, tuvo lugar el sábado 11 de noviembre de 2017, a partir de las 17:00, en el Alphaville Mall Lagoa dos Ingleses. La entrada fue gratuita, con las puertas abiertas para todos los que se sienten atraídos por el mundo de la aventura y la exploración. Entre los conferencistas contamos con figuras destacadas del mundo de la aventura: - Alberto Andrich: presidente de la World Adventure Society y fotógrafo y cineasta premiado, especializado en producción de contenidos, Andrich compartió su experiencia y sus ideas sobre cómo convertirse en fotógrafo de aventura. - Sanner Moraes: miembro del comité de barranquismo de la World Adventure Society, Moraes es uno de los principales barranquistas de Brasil. En su charla presentó sus amplios conocimientos sobre este emocionante deporte, que gana cada vez más adeptos. Invitamos a todos a acompañarnos en los próximos eventos, enriquecedores e inspiradores, donde la aventura y el conocimiento se entrelazan. ¡Los esperamos!"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804734",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "xi-adventure-crossroads-refletindo-sobre-o-encontro-inspirador-entre-aventura-e-conhecimento",
+   "lingua": "fr",
+   "antes_sha256": {
+    "texto-principal": "7c0d0bec4d5525578e9a12b042640e5a2c6eb588bfe49976b91674d87f76f136",
+    "texto-html": "9b59a5ee2b025b43796fd200febd3295fe8d71b26bac7203df989c37d27b9e4d"
+   },
+   "fieldData": {
+    "texto-principal": "<p id=\"\">Bienvenue sur le site officiel de la World Adventure Society (WAS). Avec une immense fierté, nous avons organisé un événement emblématique de notre organisation, conçu pour favoriser le dialogue entre aventuriers professionnels et passionnés de plein air. Ce fut une occasion unique d’approfondir notre relation avec le milieu naturel et d’élargir les connaissances techniques et culturelles dans le domaine de l’aventure.</p><p id=\"\">L’événement, qui a bénéficié du précieux soutien de Jasper MNT, a eu lieu le samedi 11 novembre 2017, à partir de 17 h, à l’Alphaville Mall Lagoa dos Ingleses. L’entrée était gratuite, ouvrant les portes à tous ceux qu’attirent l’aventure et l’exploration.</p><p id=\"\">Parmi les intervenants figuraient des personnalités marquantes de l’univers de l’aventure :</p><p id=\"\">- Alberto Andrich : président de la World Adventure Society, photographe et cinéaste primé, spécialisé dans la production de contenus. Alberto Andrich a partagé son expérience et ses conseils pour devenir photographe d’aventure.</p><p id=\"\">- Sanner Moraes : membre du comité de canyonisme de la World Adventure Society, il est l’un des principaux canyonistes du Brésil. Dans sa conférence, il a présenté sa vaste connaissance de ce sport passionnant qui gagne toujours plus d’adeptes.</p><p id=\"\">Nous invitons chacun à nous rejoindre lors de nos prochains événements, riches et inspirants, où l’aventure et le savoir se rencontrent. Nous vous attendons !<br></p>",
+    "texto-html": "Bienvenue sur le site officiel de la World Adventure Society (WAS). Avec une immense fierté, nous avons organisé un événement emblématique de notre organisation, conçu pour favoriser le dialogue entre aventuriers professionnels et passionnés de plein air. Ce fut une occasion unique d’approfondir notre relation avec le milieu naturel et d’élargir les connaissances techniques et culturelles dans le domaine de l’aventure. L’événement, qui a bénéficié du précieux soutien de Jasper MNT, a eu lieu le samedi 11 novembre 2017, à partir de 17 h, à l’Alphaville Mall Lagoa dos Ingleses. L’entrée était gratuite, ouvrant les portes à tous ceux qu’attirent l’aventure et l’exploration. Parmi les intervenants figuraient des personnalités marquantes de l’univers de l’aventure : - Alberto Andrich : président de la World Adventure Society, photographe et cinéaste primé, spécialisé dans la production de contenus. Alberto Andrich a partagé son expérience et ses conseils pour devenir photographe d’aventure. - Sanner Moraes : membre du comité de canyonisme de la World Adventure Society, il est l’un des principaux canyonistes du Brésil. Dans sa conférence, il a présenté sa vaste connaissance de ce sport passionnant qui gagne toujours plus d’adeptes. Nous invitons chacun à nous rejoindre lors de nos prochains événements, riches et inspirants, où l’aventure et le savoir se rencontrent. Nous vous attendons !"
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804770",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "xiii-adventure-crossroads-aconteceu-no-ultimo-fim-de-semana-em-curitiba",
+   "lingua": "pt",
+   "antes_sha256": {
+    "name": "80135fd35d7496b105f86b3092608a36470a45b8387c31a2955a47987289fbf7",
+    "texto-principal": "c9f06b2ed767a8e828ca660f15597ebbf082b6fd2b6479d069cb54265f8bc339",
+    "texto-html": "9966527e50a0aafe1789c22521632e7fdc1fccf308176b27f44f590017279268"
+   },
+   "fieldData": {
+    "name": "XIII Adventure Crossroads aconteceu em Curitiba em março de 2018",
+    "texto-principal": "<p id=\"\">Aconteceu em Curitiba, no dia 24 de março de 2018, o XIII Adventure Crossroads, dentro da Wellness &amp; Sports Fair 2018, organizado pelo embaixador da World Adventure Society no Paraná, Marcos Mascarenhas. O evento proporcionou um espaço para discussões significativas e trocas de experiências na área de aventura e esportes. Entre os palestrantes que compartilharam suas histórias e experiências únicas, contamos com a presença de Marco Brotto, o caçador de auroras boreais, e do casal Roy Rudnick e Michelle Weiss, que se destacaram por realizar duas voltas ao mundo de carro no projeto Mundo por Terra. Eles enriqueceram o evento com suas contribuições e experiências vividas, tornando a Wellness &amp; Sports Fair 2018 uma plataforma inspiradora para a promoção de estilos de vida saudáveis e aventurosos.</p><p id=\"\">‍</p><figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-center\" data-rt-type=\"image\" data-rt-align=\"center\" data-rt-max-width=\"\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ca34b67bd05094d290cefc8_XIII%20ADVENTURE%20CROSSROADS%20ACONTECE%20NESTE%20FIM%20DE%20SEMANA%20EM%20CURITIBA.jpg\" width=\"auto\" height=\"auto\" loading=\"auto\"></div><figcaption id=\"\">Curitiba sediou o Adventure Crossroads pela primeira vez e levou para palestrar o casal Roy Rudnick e Michelle Weiss, do projeto Mundo por Terra, e Marco Brotto, o caçador de auroras boreais.</figcaption></figure><p id=\"\">‍</p><p id=\"\">O movimento Wellness, uma filosofia que valoriza a alimentação saudável, exercícios físicos e cuidados com a saúde, vinha ganhando notoriedade, impulsionando uma indústria global que movimentava anualmente cerca de US$ 3 trilhões.</p><p id=\"\">Nesse cenário, a Wellness &amp; Sports Fair 2018 aconteceu em Curitiba, nos dias 24 e 25 de março. Este evento pioneiro uniu diversos aspectos do bem-estar, fitness, saúde, esportes e qualidade de vida. A feira foi concebida para atrair uma ampla gama de públicos, desde entusiastas do esporte e atletas, até indivíduos interessados em nutrição e em adotar um estilo de vida mais saudável.</p><p id=\"\">Em consonância com sua missão institucional, a WAS marcou presença promovendo os princípios de um estilo de vida aventureiro que é ao mesmo tempo saudável, sustentável e consciente em termos sociais e ambientais.</p>",
+    "texto-html": "Aconteceu em Curitiba, no dia 24 de março de 2018, o XIII Adventure Crossroads, dentro da Wellness & Sports Fair 2018, organizado pelo embaixador da World Adventure Society no Paraná, Marcos Mascarenhas. O evento proporcionou um espaço para discussões significativas e trocas de experiências na área de aventura e esportes. Entre os palestrantes que compartilharam suas histórias e experiências únicas, contamos com a presença de Marco Brotto, o caçador de auroras boreais, e do casal Roy Rudnick e Michelle Weiss, que se destacaram por realizar duas voltas ao mundo de carro no projeto Mundo por Terra. Eles enriqueceram o evento com suas contribuições e experiências vividas, tornando a Wellness & Sports Fair 2018 uma plataforma inspiradora para a promoção de estilos de vida saudáveis e aventurosos.\nO movimento Wellness, uma filosofia que valoriza a alimentação saudável, exercícios físicos e cuidados com a saúde, vinha ganhando notoriedade, impulsionando uma indústria global que movimentava anualmente cerca de US$ 3 trilhões. Nesse cenário, a Wellness & Sports Fair 2018 aconteceu em Curitiba, nos dias 24 e 25 de março. Este evento pioneiro uniu diversos aspectos do bem-estar, fitness, saúde, esportes e qualidade de vida. A feira foi concebida para atrair uma ampla gama de públicos, desde entusiastas do esporte e atletas, até indivíduos interessados em nutrição e em adotar um estilo de vida mais saudável. Em consonância com sua missão institucional, a WAS marcou presença promovendo os princípios de um estilo de vida aventureiro que é ao mesmo tempo saudável, sustentável e consciente em termos sociais e ambientais."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804770",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "xiii-adventure-crossroads-aconteceu-no-ultimo-fim-de-semana-em-curitiba",
+   "lingua": "en",
+   "antes_sha256": {
+    "name": "1f5c44a097e1ce466f82ed60e31bbbd488585ccf4d0546e3d861f5853cd03005",
+    "texto-principal": "fedd4fbda9216bd14af23d3134a2cdc67a95c931730546f97e9fcbf1d7e1ec92",
+    "texto-html": "a8ebd2534ad59ae891cdcdb1d3b29f1b5468debc5de0dd3c468177cffb022ecc"
+   },
+   "fieldData": {
+    "name": "The 13th Adventure Crossroads took place in Curitiba in March 2018",
+    "texto-principal": "<p id=\"\">The 13th Adventure Crossroads took place in Curitiba on March 24, 2018, as part of the Wellness &amp; Sports Fair 2018, organized by the World Adventure Society ambassador in Paraná, Marcos Mascarenhas. The event offered a space for meaningful discussion and exchange of experience in adventure and sports. Among the speakers who shared their stories and unique experiences were Marco Brotto, the Northern Lights hunter, and the couple Roy Rudnick and Michelle Weiss, known for driving around the world twice in the Mundo por Terra project. Their contributions and first-hand experience enriched the event, making the Wellness &amp; Sports Fair 2018 an inspiring platform for promoting healthy, adventurous lifestyles.</p><p id=\"\">‍</p><figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-center\" data-rt-type=\"image\" data-rt-align=\"center\" data-rt-max-width=\"\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ca34b67bd05094d290cefc8_XIII%20ADVENTURE%20CROSSROADS%20ACONTECE%20NESTE%20FIM%20DE%20SEMANA%20EM%20CURITIBA.jpg\" width=\"auto\" height=\"auto\" loading=\"auto\"></div><figcaption id=\"\">Curitiba hosted the Adventure Crossroads for the first time, with talks by the couple Roy Rudnick and Michelle Weiss, of the Mundo por Terra project, and Marco Brotto, the Northern Lights hunter.</figcaption></figure><p id=\"\">‍</p><p id=\"\">The wellness movement, a philosophy that values healthy eating, physical exercise and looking after one's health, was gaining ground, driving a global industry then worth about US$ 3 trillion a year.</p><p id=\"\">Against this backdrop, the Wellness &amp; Sports Fair 2018 took place in Curitiba on March 24 and 25. This pioneering event brought together many aspects of well-being, fitness, health, sport and quality of life. The fair was designed to attract a wide range of visitors, from sports enthusiasts and athletes to people interested in nutrition and in adopting a healthier lifestyle.</p><p id=\"\">In line with its institutional mission, WAS was present to promote the principles of an adventurous lifestyle that is at once healthy, sustainable and socially and environmentally aware.</p>",
+    "texto-html": "The 13th Adventure Crossroads took place in Curitiba on March 24, 2018, as part of the Wellness & Sports Fair 2018, organized by the World Adventure Society ambassador in Paraná, Marcos Mascarenhas. The event offered a space for meaningful discussion and exchange of experience in adventure and sports. Among the speakers who shared their stories and unique experiences were Marco Brotto, the Northern Lights hunter, and the couple Roy Rudnick and Michelle Weiss, known for driving around the world twice in the Mundo por Terra project. Their contributions and first-hand experience enriched the event, making the Wellness & Sports Fair 2018 an inspiring platform for promoting healthy, adventurous lifestyles. The wellness movement, a philosophy that values healthy eating, physical exercise and looking after one's health, was gaining ground, driving a global industry then worth about US$ 3 trillion a year. Against this backdrop, the Wellness & Sports Fair 2018 took place in Curitiba on March 24 and 25. This pioneering event brought together many aspects of well-being, fitness, health, sport and quality of life. The fair was designed to attract a wide range of visitors, from sports enthusiasts and athletes to people interested in nutrition and in adopting a healthier lifestyle. In line with its institutional mission, WAS was present to promote the principles of an adventurous lifestyle that is at once healthy, sustainable and socially and environmentally aware."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804770",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "xiii-adventure-crossroads-aconteceu-no-ultimo-fim-de-semana-em-curitiba",
+   "lingua": "es",
+   "antes_sha256": {
+    "name": "738d55b0ab1f1e85aa8a8a3bb4ab1c369880ed619f36b47b6f2695282c8f19bb",
+    "texto-principal": "d9440a9d54e7c36c108818dbfb5306f083ea7c0b4166ab4388c8bbb3c95a75ab",
+    "texto-html": "accffe738ad8c3bc4839dce6185c3b496c1d89542492f119c0d3b0e84c59ed1e"
+   },
+   "fieldData": {
+    "name": "El XIII Adventure Crossroads se realizó en Curitiba en marzo de 2018",
+    "texto-principal": "<p id=\"\">El 24 de marzo de 2018 se realizó en Curitiba el XIII Adventure Crossroads, dentro de la Wellness &amp; Sports Fair 2018, organizado por el embajador de la World Adventure Society en Paraná, Marcos Mascarenhas. El evento ofreció un espacio para debates significativos e intercambio de experiencias en el ámbito de la aventura y el deporte. Entre los conferencistas que compartieron sus historias y experiencias únicas estuvieron Marco Brotto, el cazador de auroras boreales, y la pareja Roy Rudnick y Michelle Weiss, conocidos por dar dos vueltas al mundo en coche con el proyecto Mundo por Terra. Sus aportes y vivencias enriquecieron el evento e hicieron de la Wellness &amp; Sports Fair 2018 una plataforma inspiradora para promover estilos de vida saludables y aventureros.</p><p id=\"\">‍</p><figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-center\" data-rt-type=\"image\" data-rt-align=\"center\" data-rt-max-width=\"\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ca34b67bd05094d290cefc8_XIII%20ADVENTURE%20CROSSROADS%20ACONTECE%20NESTE%20FIM%20DE%20SEMANA%20EM%20CURITIBA.jpg\" width=\"auto\" height=\"auto\" loading=\"auto\"></div><figcaption id=\"\">Curitiba fue sede del Adventure Crossroads por primera vez, con charlas de la pareja Roy Rudnick y Michelle Weiss, del proyecto Mundo por Terra, y de Marco Brotto, el cazador de auroras boreales.</figcaption></figure><p id=\"\">‍</p><p id=\"\">El movimiento wellness, una filosofía que valora la alimentación sana, el ejercicio físico y el cuidado de la salud, ganaba cada vez más notoriedad e impulsaba una industria global que movía unos 3 billones de dólares al año.</p><p id=\"\">En ese contexto, la Wellness &amp; Sports Fair 2018 tuvo lugar en Curitiba los días 24 y 25 de marzo. Este evento pionero reunió muchos aspectos del bienestar, el fitness, la salud, el deporte y la calidad de vida. La feria se pensó para atraer a un público amplio, desde aficionados al deporte y atletas hasta personas interesadas en la nutrición y en adoptar un estilo de vida más saludable.</p><p id=\"\">En línea con su misión institucional, la WAS estuvo presente promoviendo los principios de un estilo de vida aventurero que es a la vez saludable, sostenible y consciente en lo social y lo ambiental.</p>",
+    "texto-html": "El 24 de marzo de 2018 se realizó en Curitiba el XIII Adventure Crossroads, dentro de la Wellness & Sports Fair 2018, organizado por el embajador de la World Adventure Society en Paraná, Marcos Mascarenhas. El evento ofreció un espacio para debates significativos e intercambio de experiencias en el ámbito de la aventura y el deporte. Entre los conferencistas que compartieron sus historias y experiencias únicas estuvieron Marco Brotto, el cazador de auroras boreales, y la pareja Roy Rudnick y Michelle Weiss, conocidos por dar dos vueltas al mundo en coche con el proyecto Mundo por Terra. Sus aportes y vivencias enriquecieron el evento e hicieron de la Wellness & Sports Fair 2018 una plataforma inspiradora para promover estilos de vida saludables y aventureros. El movimiento wellness, una filosofía que valora la alimentación sana, el ejercicio físico y el cuidado de la salud, ganaba cada vez más notoriedad e impulsaba una industria global que movía unos 3 billones de dólares al año. En ese contexto, la Wellness & Sports Fair 2018 tuvo lugar en Curitiba los días 24 y 25 de marzo. Este evento pionero reunió muchos aspectos del bienestar, el fitness, la salud, el deporte y la calidad de vida. La feria se pensó para atraer a un público amplio, desde aficionados al deporte y atletas hasta personas interesadas en la nutrición y en adoptar un estilo de vida más saludable. En línea con su misión institucional, la WAS estuvo presente promoviendo los principios de un estilo de vida aventurero que es a la vez saludable, sostenible y consciente en lo social y lo ambiental."
+   }
+  },
+  {
+   "id": "64deae264b5dc28b31804770",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "xiii-adventure-crossroads-aconteceu-no-ultimo-fim-de-semana-em-curitiba",
+   "lingua": "fr",
+   "antes_sha256": {
+    "name": "e45f7c716a5e7375063e75878dc81bbd81afa5ba0b7a81371181747ee3a0e2b7",
+    "texto-principal": "a4171c1d8403d35ccc71af1243c48c9b52d8841e6bdaf5874d1dbca2d556c50f",
+    "texto-html": "c7d4c246b4441fda7e992a398318b7817ebf48504d9a01d5334c4bda1655f57d"
+   },
+   "fieldData": {
+    "name": "Le XIII Adventure Crossroads a eu lieu à Curitiba en mars 2018",
+    "texto-principal": "<p id=\"\">Le XIII Adventure Crossroads s’est tenu à Curitiba le 24 mars 2018, dans le cadre de la Wellness &amp; Sports Fair 2018, organisé par l’ambassadeur de la World Adventure Society dans le Paraná, Marcos Mascarenhas. L’événement a offert un espace de débats riches et d’échanges d’expériences dans le domaine de l’aventure et du sport. Parmi les intervenants venus partager leurs histoires et leurs expériences uniques figuraient Marco Brotto, le chasseur d’aurores boréales, et le couple Roy Rudnick et Michelle Weiss, connus pour avoir fait deux tours du monde en voiture avec le projet Mundo por Terra. Leurs contributions et leurs vécus ont enrichi l’événement et fait de la Wellness &amp; Sports Fair 2018 une plateforme inspirante pour promouvoir des modes de vie sains et aventureux.</p><p id=\"\">‍</p><figure id=\"\" class=\"w-richtext-figure-type-image w-richtext-align-center\" data-rt-type=\"image\" data-rt-align=\"center\" data-rt-max-width=\"\"><div id=\"\"><img id=\"\" src=\"https://uploads-ssl.webflow.com/5c923f7917f49d6c349d9483/5ca34b67bd05094d290cefc8_XIII%20ADVENTURE%20CROSSROADS%20ACONTECE%20NESTE%20FIM%20DE%20SEMANA%20EM%20CURITIBA.jpg\" width=\"auto\" height=\"auto\" loading=\"auto\"></div><figcaption id=\"\">Curitiba a accueilli l’Adventure Crossroads pour la première fois, avec comme intervenants le couple Roy Rudnick et Michelle Weiss, du projet Mundo por Terra, et Marco Brotto, le chasseur d’aurores boréales.</figcaption></figure><p id=\"\">‍</p><p id=\"\">Le mouvement Wellness, une philosophie qui valorise l’alimentation saine, l’exercice physique et le soin de la santé, gagnait en notoriété et alimentait une industrie mondiale qui pesait environ 3 000 milliards de dollars par an.</p><p id=\"\">Dans ce contexte, la Wellness &amp; Sports Fair 2018 s’est tenue à Curitiba les 24 et 25 mars. Cet événement pionnier a réuni plusieurs facettes du bien-être, du fitness, de la santé, du sport et de la qualité de vie. Le salon a été pensé pour attirer un large public, des passionnés de sport et des athlètes aux personnes intéressées par la nutrition et par un mode de vie plus sain.</p><p id=\"\">Fidèle à sa mission, la WAS était présente pour promouvoir un mode de vie aventureux, à la fois sain, durable et responsable sur les plans social et environnemental.</p>",
+    "texto-html": "Le XIII Adventure Crossroads s’est tenu à Curitiba le 24 mars 2018, dans le cadre de la Wellness & Sports Fair 2018, organisé par l’ambassadeur de la World Adventure Society dans le Paraná, Marcos Mascarenhas. L’événement a offert un espace de débats riches et d’échanges d’expériences dans le domaine de l’aventure et du sport. Parmi les intervenants venus partager leurs histoires et leurs expériences uniques figuraient Marco Brotto, le chasseur d’aurores boréales, et le couple Roy Rudnick et Michelle Weiss, connus pour avoir fait deux tours du monde en voiture avec le projet Mundo por Terra. Leurs contributions et leurs vécus ont enrichi l’événement et fait de la Wellness & Sports Fair 2018 une plateforme inspirante pour promouvoir des modes de vie sains et aventureux. Le mouvement Wellness, une philosophie qui valorise l’alimentation saine, l’exercice physique et le soin de la santé, gagnait en notoriété et alimentait une industrie mondiale qui pesait environ 3 000 milliards de dollars par an. Dans ce contexte, la Wellness & Sports Fair 2018 s’est tenue à Curitiba les 24 et 25 mars. Cet événement pionnier a réuni plusieurs facettes du bien-être, du fitness, de la santé, du sport et de la qualité de vie. Le salon a été pensé pour attirer un large public, des passionnés de sport et des athlètes aux personnes intéressées par la nutrition et par un mode de vie plus sain. Fidèle à sa mission, la WAS était présente pour promouvoir un mode de vie aventureux, à la fois sain, durable et responsable sur les plans social et environnemental."
+   }
+  }
+ ]
+}
