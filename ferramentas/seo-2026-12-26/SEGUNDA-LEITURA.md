@@ -1,11 +1,14 @@
 # Segunda leitura do SEO da abertura, e os guias do Nepal (25/12/2026, noite)
+**Mudou depois, por decisão do Alberto (25/12, 23h10): `ENTRADA` agora está em `true`, e o menu 3.60 vai ao ar ANTES do porteiro. Ver `LINGUA-POR-PAIS.md`. O porteiro foi montado e testado de novo.**
+
 **Nada foi aplicado.** `worker/` e `v1/` não mudaram, e nada foi gravado no CMS nem publicado.
 
 ## Vereditos
 | Item | Veredito |
 |---|---|
 | Porteiro novo | **APROVADO**, com 1 destino trocado. Subir só depois do passo 2 abaixo |
-| hreflang e língua na entrada | Desligados de verdade, sem efeito |
+| hreflang | Desligado de verdade, sem efeito |
+| Língua na entrada | **Ligada** para depois da abertura, por país; antes dela, nada muda para o público |
 | Menu 3.60 | **APROVADO**: igual ao 3.59 mais uma linha que grava a língua no clique. O `integrity` do LEIA confere |
 | 52 endereços antigos | 15 conferidos: 14 certos, 1 trocado |
 | Descrições | 16 páginas **APROVADAS**, com 11 trechos corrigidos. As 2 retidas ficaram fora da fila |
@@ -15,7 +18,7 @@
 Li o diff inteiro. `worker/porteiro.js` ainda é igual a `porteiro-antes.js`.
 - **Não abre antes da hora.** Não mudaram a data, a chave, o teaser nem o caminho de quem não tem o link secreto. Os desvios novos só rodam depois da abertura ou com o link.
 - **Única mudança antes da abertura, para quem não tem o link:** alguns leitores do Google e de assistentes de IA, na entrada, passam a ler o teaser em português em vez de ir para o inglês.
-- **`HREFLANG` e `ENTRADA` estão em `false`.** Com `false`, a primeira não escreve nada e a segunda devolve a página como veio. O ensaio `?ensaio-lingua=` só responde a quem tem o link secreto.
+- **`HREFLANG` está em `false`** e não escreve nada. **`ENTRADA` está em `true`:** só age depois da abertura, ou com o link secreto. O ensaio `?ensaio-lingua=` só responde a quem tem o link secreto.
 - **Teste novo, `testes/segunda_leitura.mjs`:** 17.400 pedidos iguais ao porteiro de hoje e ao novo, em 5 horas: 1 dia, 1 segundo e 1 milésimo antes da abertura, na hora exata e 1 segundo depois. Só mudou o previsto, e nenhuma página do portal apareceu antes da hora.
 - **`testes/roda.sh`:** TUDO CERTO. Consertei uma falha dele: dois dos testes (antes e depois; teaser) podiam falhar e o final ainda dizer TUDO CERTO.
 
@@ -67,8 +70,8 @@ Fila: `nepal-guias-2026-12-26.json` (2 guias, 4 línguas). Script e corpos monta
 3. Rodar `cmp worker/porteiro.js ferramentas/seo-2026-12-26/porteiro/porteiro-antes.js` e `MF=/tmp/mf bash ferramentas/seo-2026-12-26/testes/roda.sh`.
 4. Subir o porteiro e o `h1_teste.mjs` (passo 4 da parte 2 do LEIA). Conferir o teaser nas 4 línguas e a contagem regressiva logo depois.
 5. **Descrições:** as 2 filas em modo teste, depois `confere_trava.py` em cada uma. Gravar uma página de cada coleção, publicar o espelho e olhar em claro e escuro se o texto apareceu na tela. Se não apareceu, ou se ficou bem, gravar o resto.
-6. **Menu 3.60:** pode ir sozinho, quando houver outra mudança no rodapé.
-7. Deixar `HREFLANG` e `ENTRADA` desligados. O primeiro depende do passo 2; o segundo, do Alberto.
+6. **Menu 3.60: tem de estar no ar ANTES do passo 4.**
+7. Deixar `HREFLANG` desligado até o passo 2 responder. `ENTRADA` vai ligada.
 
 **Desfazer:** porteiro, voltar `porteiro-antes.js`; CMS, gravar de volta o backup de `backup-webflow/cms-gravar/`.
 

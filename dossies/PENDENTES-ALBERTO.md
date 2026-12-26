@@ -519,3 +519,6 @@ REGRA NOVA para as duas contas: onde houver dúvida séria sobre um explorador, 
 - 25/12, 22h54: Search Console VERIFICADO (sai da lista de 26/12). Falta: Bing (importar do Google); segundo proprietário; Instagram e YouTube da WAS no Search Console, depois da abertura; em 31/12, após 21h15, enviar o sitemap e pedir indexação das 4 entradas.
 - 25/12, 22h59: ele pediu para ser lembrado em 26/12 de ligar Instagram e YouTube da WAS no Search Console (lembrete marcado para 14h). Bing: ele está fazendo agora; esperar a confirmação.
 - 25/12, 23h04: Bing Webmaster LIGADO por ele (importado do Google Search Console). FEITA. Falta só enviar o sitemap em 31/12, depois da abertura.
+- 25/12, 23h30: língua pelo país PRONTA e testada, não aplicada (ferramentas/seo-2026-12-26/LINGUA-POR-PAIS.md). Menu 3.60 tem de ir ao ar ANTES do porteiro. Conferir antes: desvio automático do Localize desligado.
+- 25/12, 23h20: lista completa de perguntas mostrada a ele, com a numeração de REVISAO-DECISOES.md mais: 11b (Lud Ivo), 58 (15 guias com risco de foto cortada), 59 (segundo dono do Search Console).
+- PERGUNTA 60: países em dúvida na língua de entrada. Proposta: Macau em inglês; Marrocos, Argélia, Tunísia e Mauritânia em francês; Líbano em inglês; Bélgica e Suíça pela língua do aparelho. Sem resposta, vale a proposta.

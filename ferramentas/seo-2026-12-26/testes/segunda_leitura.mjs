@@ -1,6 +1,6 @@
 // Segunda leitura (25/12/2026): porteiro de hoje contra o novo, pedido a pedido, em 5 horas ao redor da abertura. Sem rede.
 // Uso, na raiz: MF=/tmp/mf node ferramentas/seo-2026-12-26/testes/segunda_leitura.mjs
-// Só podem mudar: os robôs acrescentados na entrada do teaser, os 52 endereços antigos, e a foto padrão em página sem foto.
+// Só podem mudar: os robôs acrescentados na entrada do teaser, os 52 endereços antigos, a foto padrão em página sem foto, e a língua da entrada (depois da abertura, ou com o link secreto).
 import fs from 'node:fs'; import path from 'node:path'; import { createHash } from 'node:crypto'; import { createRequire } from 'node:module';
 const { Miniflare, Response: R } = createRequire(path.join(path.resolve(process.env.MF || '.'), 'x.js'))('miniflare');
 const A = 'worker/porteiro.js', B = 'ferramentas/seo-2026-12-26/porteiro/porteiro.js', K = 'ensaio', H = createHash('sha256').update(K).digest('hex'), W = 'https://www.worldadventuresociety.org';
@@ -32,6 +32,8 @@ for (const d of [-864e5, -1000, -1, 0, 1000]) for (const p of PS) for (const [u,
   if (JSON.stringify(v) === JSON.stringify(o)) continue;
   const velho = /^(\/en)?\/(videos\/7k|waslives|galerias\/al-andrich)/.test(p) && (d >= 0 || !semChave), robo = d < 0 && semChave && ['inspecao', 'claude'].includes(u) && /^\/(\?|$)/.test(p) && v.s === 302 && o.s === 200;
   const foto = p.includes('sem-foto') && v.s === 200 && o.s === 200 && o.t.replace(/<meta property="og:image" content="[^"]*mapa-capa-v2-og-1200.jpg">/, '') === v.t && JSON.stringify(v.h) === JSON.stringify(o.h), ens = p === '/?ensaio-lingua=FR' && d < 0 && !semChave;
-  const q = velho ? 'endereço antigo' : robo ? 'robô novo na entrada do teaser' : foto ? 'foto padrão' : ens ? 'ensaio de língua com o link secreto' : null; certo(q, 'mudança não prevista'); mudou[q] = (mudou[q] || 0) + 1;
+  // a entrada: desvio 302 para uma das línguas, ou só o cabeçalho que impede o navegador de guardar a página /
+  const semCc = h => JSON.stringify(h.filter(x => x[0] !== 'cache-control')), ent = /^\/(\?|$)/.test(p) && m !== 'POST' && (d >= 0 || !semChave) && v.s === 200 && (o.s === 302 ? /^\/(en|es|fr)(\?|$)/.test(Object.fromEntries(o.h).location) && /no-store/.test(Object.fromEntries(o.h)['cache-control']) : o.s === 200 && o.t === v.t && semCc(o.h) === semCc(v.h));
+  const q = velho ? 'endereço antigo' : robo ? 'robô novo na entrada do teaser' : foto ? 'foto padrão' : ens ? 'ensaio de língua com o link secreto' : ent ? 'língua na entrada' : null; certo(q, 'mudança não prevista'); mudou[q] = (mudou[q] || 0) + 1;
 }
 await mf.dispose(); console.log('pedidos', n, '| mudaram, todas previstas:', JSON.stringify(mudou), '| falhas', ruim); process.exit(ruim ? 1 : 0);
