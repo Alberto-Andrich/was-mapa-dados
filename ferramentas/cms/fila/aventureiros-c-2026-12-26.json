@@ -1,0 +1,766 @@
+{
+ "colecao": "64deae254b5dc28b3180428d",
+ "aviso": "Lote 12, aventureiros C. SÓ COM SEGUNDA LEITURA. gravar.py em teste; python3 -B monta.py <backup do teste>; confere_trava.py; gravar só com PODE GRAVAR.",
+ "itens": [
+  {
+   "id": "64deae264b5dc28b3180470a",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "ale-dupont",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "a SBE formalizou o GT Base Zero, grupo",
+     "depois": "a SBE formalizou a retomada do GT Base Zero, grupo"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180470a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "ale-dupont",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "the SBE formalised the Base Zero working group, a volunteer",
+     "depois": "the SBE formalised the relaunch of the Base Zero working group, a volunteer"
+    },
+    {
+     "antes": "a link cavers had been looking for for more than 50 years",
+     "depois": "a link cavers had been seeking for more than 50 years"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180470a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "ale-dupont",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "la SBE formalizó el GT Base Zero, un grupo",
+     "depois": "la SBE formalizó la reanudación del GT Base Zero, un grupo"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180470a",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "ale-dupont",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "la SBE a officialisé le GT Base Zero, un groupe",
+     "depois": "la SBE a officialisé la reprise du GT Base Zero, un groupe"
+    },
+    {
+     "antes": "le Salão Tão Só, haut de 80 mètres",
+     "depois": "le Salão Tão Só, de 80 mètres"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180471b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "arthur-simoes",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "pelo Paso de Jama, a mais de 4.700 metros de altitude.",
+     "depois": "pelo Paso de Jama, numa estrada que passa dos 4.700 metros de altitude."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180471b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "arthur-simoes",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "by the Paso de Jama, at more than 4,700 metres.",
+     "depois": "by the Paso de Jama, on a road that climbs above 4,700 metres."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180471b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "arthur-simoes",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "por el Paso de Jama, a más de 4.700 metros de altura.",
+     "depois": "por el Paso de Jama, en una ruta que supera los 4.700 metros de altura."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180471b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "arthur-simoes",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "par le Paso de Jama, à plus de 4 700 mètres d’altitude.",
+     "depois": "par le Paso de Jama, sur une route qui dépasse 4 700 mètres d’altitude."
+    },
+    {
+     "antes": "31 décembre 1981, São José dos Campos (SP)",
+     "depois": "31 décembre 1981, São José dos Campos (Brésil)"
+    },
+    {
+     "antes": "Naissance à São José dos Campos (SP), le",
+     "depois": "Naissance à São José dos Campos (Brésil), le"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047a5",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "carolina-schrappe",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": " É mãe de Fernanda, Pietro e Enzo.</p>",
+     "depois": "</p>"
+    },
+    {
+     "antes": "virou instrutora e, depois, atleta de mergulho livre",
+     "depois": "virou instrutora e atleta de mergulho livre"
+    },
+    {
+     "antes": "Em dezembro, estava no Mundial por equipes, em Hurghada, no Egito.",
+     "depois": "Em dezembro, estava inscrita no Mundial por equipes, em Hurghada, no Egito, pela seleção mista do Brasil."
+    },
+    {
+     "antes": "Ao longo da carreira, Carol somou nove recordes",
+     "depois": "Ao longo da carreira, Carol somou, segundo ela, nove recordes"
+    },
+    {
+     "antes": "Mundial por equipes, no Egito, na volta às competições depois de quatro anos.",
+     "depois": "Mundial por equipes, no Egito, no ano da volta às competições."
+    },
+    {
+     "antes": "Team World Championship in Egypt, her return to competition after four years.",
+     "depois": "Team World Championship in Egypt, in the year she returned to competition."
+    },
+    {
+     "antes": "Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años.",
+     "depois": "Mundial por equipos, en Egipto, en el año de su regreso a la competición."
+    },
+    {
+     "antes": "Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans.",
+     "depois": "Championnat du monde par équipes, en Égypte, l’année de son retour à la compétition."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047a5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "carolina-schrappe",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": " She is the mother of Fernanda, Pietro and Enzo.</p>",
+     "depois": "</p>"
+    },
+    {
+     "antes": "she became an instructor and then a freediver, diving",
+     "depois": "she became an instructor and a freediver, diving"
+    },
+    {
+     "antes": "In December she competed at the Team World Championship in Hurghada, Egypt.",
+     "depois": "In December she was entered in the Team World Championship in Hurghada, Egypt, on Brazil’s mixed team."
+    },
+    {
+     "antes": "Over her career, Carol has set nine Brazilian",
+     "depois": "Over her career, Carol has set, by her own count, nine Brazilian"
+    },
+    {
+     "antes": "Mundial por equipes, no Egito, na volta às competições depois de quatro anos.",
+     "depois": "Mundial por equipes, no Egito, no ano da volta às competições."
+    },
+    {
+     "antes": "Team World Championship in Egypt, her return to competition after four years.",
+     "depois": "Team World Championship in Egypt, in the year she returned to competition."
+    },
+    {
+     "antes": "Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años.",
+     "depois": "Mundial por equipos, en Egipto, en el año de su regreso a la competición."
+    },
+    {
+     "antes": "Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans.",
+     "depois": "Championnat du monde par équipes, en Égypte, l’année de son retour à la compétition."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047a5",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "carolina-schrappe",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": " Es madre de Fernanda, Pietro y Enzo.</p>",
+     "depois": "</p>"
+    },
+    {
+     "antes": "se hizo instructora y luego apneísta, buceando",
+     "depois": "se hizo instructora y apneísta, buceando"
+    },
+    {
+     "antes": "En diciembre compitió en el Mundial por equipos de Hurghada, en Egipto.",
+     "depois": "En diciembre estaba inscrita en el Mundial por equipos de Hurghada, en Egipto, con la selección mixta de Brasil."
+    },
+    {
+     "antes": "A lo largo de su carrera, Carol ha sumado nueve récords",
+     "depois": "A lo largo de su carrera, Carol ha sumado, según ella, nueve récords"
+    },
+    {
+     "antes": "Mundial por equipes, no Egito, na volta às competições depois de quatro anos.",
+     "depois": "Mundial por equipes, no Egito, no ano da volta às competições."
+    },
+    {
+     "antes": "Team World Championship in Egypt, her return to competition after four years.",
+     "depois": "Team World Championship in Egypt, in the year she returned to competition."
+    },
+    {
+     "antes": "Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años.",
+     "depois": "Mundial por equipos, en Egipto, en el año de su regreso a la competición."
+    },
+    {
+     "antes": "Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans.",
+     "depois": "Championnat du monde par équipes, en Égypte, l’année de son retour à la compétition."
+    },
+    {
+     "antes": "Toque un punto para leer",
+     "depois": "Toca un punto para leer"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047a5",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "carolina-schrappe",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": " Elle est la mère de Fernanda, Pietro et Enzo.</p>",
+     "depois": "</p>"
+    },
+    {
+     "antes": "elle est devenue monitrice, puis apnéiste, plongeant",
+     "depois": "elle est devenue monitrice et apnéiste, plongeant"
+    },
+    {
+     "antes": "En décembre, elle disputait le championnat du monde par équipes à Hurghada, en Égypte.",
+     "depois": "En décembre, elle était inscrite au championnat du monde par équipes à Hurghada, en Égypte, dans l’équipe mixte du Brésil."
+    },
+    {
+     "antes": "Au fil de sa carrière, Carol a établi neuf records",
+     "depois": "Au fil de sa carrière, Carol a établi, selon elle, neuf records"
+    },
+    {
+     "antes": "Mundial por equipes, no Egito, na volta às competições depois de quatro anos.",
+     "depois": "Mundial por equipes, no Egito, no ano da volta às competições."
+    },
+    {
+     "antes": "Team World Championship in Egypt, her return to competition after four years.",
+     "depois": "Team World Championship in Egypt, in the year she returned to competition."
+    },
+    {
+     "antes": "Mundial por equipos, en Egipto, su regreso a la competición tras cuatro años.",
+     "depois": "Mundial por equipos, en Egipto, en el año de su regreso a la competición."
+    },
+    {
+     "antes": "Championnat du monde par équipes, en Égypte, son retour à la compétition après quatre ans.",
+     "depois": "Championnat du monde par équipes, en Égypte, l’année de son retour à la compétition."
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "celso-cavallini",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Parques (Nat Geo, 2014), dez episódios",
+     "depois": "Parques SP (Nat Geo, 2014), dez episódios"
+    },
+    {
+     "antes": "estreou Parques, série de dez",
+     "depois": "estreou Parques SP, série de dez"
+    },
+    {
+     "antes": "Estreia de Parques, no Nat Geo.",
+     "depois": "Estreia de Parques SP, no Nat Geo."
+    },
+    {
+     "antes": "ao lado de Isadora Bicalho",
+     "depois": "ao lado de Izadora Bicalho"
+    },
+    {
+     "antes": "Em mais de duas décadas, apresentou cinco programas",
+     "depois": "Em mais de duas décadas, segundo ele, apresentou cinco programas"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "celso-cavallini",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Parques (Nat Geo, 2014), ten episodes",
+     "depois": "Parques SP (Nat Geo, 2014), ten episodes"
+    },
+    {
+     "antes": "premiered Parques, ten half-hour",
+     "depois": "premiered Parques SP, ten half-hour"
+    },
+    {
+     "antes": "Premiere of Parques on Nat Geo.",
+     "depois": "Premiere of Parques SP on Nat Geo."
+    },
+    {
+     "antes": "with Isadora Bicalho",
+     "depois": "with Izadora Bicalho"
+    },
+    {
+     "antes": "In more than two decades he hosted five programmes",
+     "depois": "In more than two decades, by his own count, he hosted five programmes"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "celso-cavallini",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Parques (Nat Geo, 2014), diez episodios",
+     "depois": "Parques SP (Nat Geo, 2014), diez episodios"
+    },
+    {
+     "antes": "estrenó Parques, diez episodios de media",
+     "depois": "estrenó Parques SP, diez episodios de media"
+    },
+    {
+     "antes": "Estreno de Parques en Nat Geo.",
+     "depois": "Estreno de Parques SP en Nat Geo."
+    },
+    {
+     "antes": "junto a Isadora Bicalho",
+     "depois": "junto a Izadora Bicalho"
+    },
+    {
+     "antes": "En más de dos décadas presentó cinco programas",
+     "depois": "En más de dos décadas, según él, presentó cinco programas"
+    },
+    {
+     "antes": "Toque un punto para leer",
+     "depois": "Toca un punto para leer"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804700",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "celso-cavallini",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Parques (Nat Geo, 2014), dix épisodes",
+     "depois": "Parques SP (Nat Geo, 2014), dix épisodes"
+    },
+    {
+     "antes": "a lancé Parques, dix épisodes d’une",
+     "depois": "a lancé Parques SP, dix épisodes d’une"
+    },
+    {
+     "antes": "Lancement de Parques sur Nat Geo.",
+     "depois": "Lancement de Parques SP sur Nat Geo."
+    },
+    {
+     "antes": "avec Isadora Bicalho",
+     "depois": "avec Izadora Bicalho"
+    },
+    {
+     "antes": "En plus de vingt ans, il a présenté cinq émissions",
+     "depois": "En plus de vingt ans, selon lui, il a présenté cinq émissions"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047aa",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "coronel-leite",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "integrou equipes de resgate da Força Aérea Brasileira por mais de 25 anos.",
+     "depois": "integrou equipes de resgate da Força Aérea Brasileira por mais de 25 anos, segundo a biografia enviada pela equipe dele."
+    },
+    {
+     "antes": "que durou 54 dias em plena mata fechada, uma das missões mais difíceis da história da FAB.",
+     "depois": "que durou 54 dias em plena mata fechada."
+    },
+    {
+     "antes": "Trabalha 54 dias na busca e recuperação das vítimas do voo Gol 1907.",
+     "depois": "Participa da busca e recuperação das vítimas do voo Gol 1907, operação de 54 dias."
+    },
+    {
+     "antes": "Coronel Leite trabalhou 54 dias na busca e recuperação das vítimas.",
+     "depois": "Coronel Leite participou da busca e recuperação das vítimas, que durou 54 dias."
+    },
+    {
+     "antes": "Coronel Leite spent 54 days on the search and recovery of the victims.",
+     "depois": "Coronel Leite took part in the 54-day search and recovery of the victims."
+    },
+    {
+     "antes": "Coronel Leite trabajó 54 días en la búsqueda y recuperación de las víctimas.",
+     "depois": "Coronel Leite participó en la búsqueda y recuperación de las víctimas, que duró 54 días."
+    },
+    {
+     "antes": "Coronel Leite a passé 54 jours à rechercher et à récupérer les victimes.",
+     "depois": "Coronel Leite a participé à la recherche et à la récupération des victimes, qui ont duré 54 jours."
+    },
+    {
+     "antes": "soterrou parte da cidade sob a lama",
+     "depois": "soterrou parte do município sob a lama"
+    },
+    {
+     "antes": "nas enchentes que cobriram boa parte do Rio Grande do Sul",
+     "depois": "nas enchentes que atingiram boa parte do Rio Grande do Sul"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047aa",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "coronel-leite",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "served on Brazilian Air Force rescue teams for more than 25 years.",
+     "depois": "served on Brazilian Air Force rescue teams for more than 25 years, according to the biography provided by his team."
+    },
+    {
+     "antes": "an operation that lasted 54 days deep in the jungle and one of the hardest missions in the history of the Brazilian Air Force.",
+     "depois": "an operation that lasted 54 days deep in the jungle."
+    },
+    {
+     "antes": "Spends 54 days on the search and recovery of the victims of Gol Flight 1907.",
+     "depois": "Takes part in the 54-day search and recovery of the victims of Gol Flight 1907."
+    },
+    {
+     "antes": "Coronel Leite trabalhou 54 dias na busca e recuperação das vítimas.",
+     "depois": "Coronel Leite participou da busca e recuperação das vítimas, que durou 54 dias."
+    },
+    {
+     "antes": "Coronel Leite spent 54 days on the search and recovery of the victims.",
+     "depois": "Coronel Leite took part in the 54-day search and recovery of the victims."
+    },
+    {
+     "antes": "Coronel Leite trabajó 54 días en la búsqueda y recuperación de las víctimas.",
+     "depois": "Coronel Leite participó en la búsqueda y recuperación de las víctimas, que duró 54 días."
+    },
+    {
+     "antes": "Coronel Leite a passé 54 jours à rechercher et à récupérer les victimes.",
+     "depois": "Coronel Leite a participé à la recherche et à la récupération des victimes, qui ont duré 54 jours."
+    },
+    {
+     "antes": "burying part of the town in mud",
+     "depois": "burying part of the municipality in mud"
+    },
+    {
+     "antes": "the floods that covered much of Rio Grande do Sul",
+     "depois": "the floods that hit much of Rio Grande do Sul"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047aa",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "coronel-leite",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "integró equipos de rescate de la Fuerza Aérea Brasileña durante más de 25 años.",
+     "depois": "integró equipos de rescate de la Fuerza Aérea Brasileña durante más de 25 años, según la biografía enviada por su equipo."
+    },
+    {
+     "antes": "que duró 54 días en plena selva, una de las misiones más difíciles de la historia de la Fuerza Aérea Brasileña.",
+     "depois": "que duró 54 días en plena selva."
+    },
+    {
+     "antes": "Trabaja 54 días en la búsqueda y recuperación de las víctimas del vuelo Gol 1907.",
+     "depois": "Participa en la búsqueda y recuperación de las víctimas del vuelo Gol 1907, una operación de 54 días."
+    },
+    {
+     "antes": "Coronel Leite trabalhou 54 dias na busca e recuperação das vítimas.",
+     "depois": "Coronel Leite participou da busca e recuperação das vítimas, que durou 54 dias."
+    },
+    {
+     "antes": "Coronel Leite spent 54 days on the search and recovery of the victims.",
+     "depois": "Coronel Leite took part in the 54-day search and recovery of the victims."
+    },
+    {
+     "antes": "Coronel Leite trabajó 54 días en la búsqueda y recuperación de las víctimas.",
+     "depois": "Coronel Leite participó en la búsqueda y recuperación de las víctimas, que duró 54 días."
+    },
+    {
+     "antes": "Coronel Leite a passé 54 jours à rechercher et à récupérer les victimes.",
+     "depois": "Coronel Leite a participé à la recherche et à la récupération des victimes, qui ont duré 54 jours."
+    },
+    {
+     "antes": "sepultó parte de la ciudad bajo el lodo",
+     "depois": "sepultó parte del municipio bajo el lodo"
+    },
+    {
+     "antes": "en las inundaciones que cubrieron buena parte de Rio Grande do Sul",
+     "depois": "en las inundaciones que afectaron a buena parte de Rio Grande do Sul"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b318047aa",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "coronel-leite",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "a fait partie des équipes de sauvetage de l’Armée de l’air brésilienne pendant plus de 25 ans.",
+     "depois": "a fait partie des équipes de sauvetage de l’Armée de l’air brésilienne pendant plus de 25 ans, selon la biographie transmise par son équipe."
+    },
+    {
+     "antes": "qui a duré 54 jours en pleine forêt, l’une des missions les plus difficiles de l’histoire de l’Armée de l’air brésilienne.",
+     "depois": "qui a duré 54 jours en pleine forêt."
+    },
+    {
+     "antes": "Passe 54 jours à rechercher et à récupérer les victimes du vol Gol 1907.",
+     "depois": "Participe à la recherche et à la récupération des victimes du vol Gol 1907, une opération de 54 jours."
+    },
+    {
+     "antes": "Coronel Leite trabalhou 54 dias na busca e recuperação das vítimas.",
+     "depois": "Coronel Leite participou da busca e recuperação das vítimas, que durou 54 dias."
+    },
+    {
+     "antes": "Coronel Leite spent 54 days on the search and recovery of the victims.",
+     "depois": "Coronel Leite took part in the 54-day search and recovery of the victims."
+    },
+    {
+     "antes": "Coronel Leite trabajó 54 días en la búsqueda y recuperación de las víctimas.",
+     "depois": "Coronel Leite participó en la búsqueda y recuperación de las víctimas, que duró 54 días."
+    },
+    {
+     "antes": "Coronel Leite a passé 54 jours à rechercher et à récupérer les victimes.",
+     "depois": "Coronel Leite a participé à la recherche et à la récupération des victimes, qui ont duré 54 jours."
+    },
+    {
+     "antes": "englouti une partie de la ville sous la boue",
+     "depois": "englouti une partie de la commune sous la boue"
+    },
+    {
+     "antes": "des inondations qui ont recouvert une grande partie du Rio Grande do Sul",
+     "depois": "des inondations qui ont touché une grande partie du Rio Grande do Sul"
+    },
+    {
+     "antes": "connaisseur de la culture indigène",
+     "depois": "connaisseur de la culture autochtone"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804796",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "cristian-dimitrius",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "Em 2024, a Band anunciou uma série de natureza com 38 episódios apresentada por ele, com estreia prevista para abril de 2025.",
+     "depois": "Na Band, apresentou o quadro Planeta Incrível, no programa Melhor da Noite. Em 2024, a emissora anunciou uma série de natureza com 38 episódios apresentada por ele, com estreia então prevista para abril de 2025."
+    },
+    {
+     "antes": "Band (novembro de 2024);",
+     "depois": "Band (novembro de 2024 e março de 2025);"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804796",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "cristian-dimitrius",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "In 2024, the Band network announced a 38-episode nature series presented by him, due to premiere in April 2025.",
+     "depois": "On the Band network, he presented the segment Planeta Incrível, on the show Melhor da Noite. In 2024, the network announced a 38-episode nature series presented by him, at the time due to premiere in April 2025."
+    },
+    {
+     "antes": "Band (November 2024);",
+     "depois": "Band (November 2024 and March 2025);"
+    },
+    {
+     "antes": "Adventure on prime-time TV",
+     "depois": "Adventure on free-to-air TV"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804796",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "cristian-dimitrius",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "En 2024, la cadena Band anunció una serie de naturaleza de 38 episodios presentada por él, con estreno previsto para abril de 2025.",
+     "depois": "En la cadena Band presentó la sección Planeta Incrível, en el programa Melhor da Noite. En 2024, la cadena anunció una serie de naturaleza de 38 episodios presentada por él, con estreno previsto entonces para abril de 2025."
+    },
+    {
+     "antes": "Band (noviembre de 2024);",
+     "depois": "Band (noviembre de 2024 y marzo de 2025);"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b31804796",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "cristian-dimitrius",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "En 2024, la chaîne Band a annoncé une série nature de 38 épisodes présentée par lui, dont la diffusion était prévue pour avril 2025.",
+     "depois": "Sur la chaîne Band, il a présenté la rubrique Planeta Incrível, dans l’émission Melhor da Noite. En 2024, la chaîne a annoncé une série nature de 38 épisodes présentée par lui, dont la diffusion était alors prévue pour avril 2025."
+    },
+    {
+     "antes": "Band (novembre 2024) ;",
+     "depois": "Band (novembre 2024 et mars 2025) ;"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180476f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "valter-patrial",
+   "lingua": "pt",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "onde vive a maior concentração de onças-pintadas do planeta",
+     "depois": "onde vive uma das maiores concentrações de onças-pintadas do planeta"
+    },
+    {
+     "antes": "aprendeu a fotografar com o olho no fotômetro e a paciência de quem",
+     "depois": "aprendeu a fotografar medindo a luz no olho e com a paciência de quem"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180476f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "valter-patrial",
+   "lingua": "en",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "home to the highest concentration of jaguars on the planet",
+     "depois": "home to one of the highest concentrations of jaguars on the planet"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180476f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "valter-patrial",
+   "lingua": "es",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "donde vive la mayor concentración de jaguares del planeta",
+     "depois": "donde vive una de las mayores concentraciones de jaguares del planeta"
+    }
+   ]
+  },
+  {
+   "id": "64deae264b5dc28b3180476f",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "valter-patrial",
+   "lingua": "fr",
+   "antes_sha256": {},
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "où vit la plus forte concentration de jaguars de la planète",
+     "depois": "où vit l’une des plus fortes concentrations de jaguars de la planète"
+    },
+    {
+     "antes": "il a appris à photographier l’œil sur le posemètre, avec la patience",
+     "depois": "il a appris à photographier en mesurant la lumière à l’œil, avec la patience"
+    },
+    {
+     "antes": "seulement à enregistrer. »<div class='dw-quote-src'>Valter Patrial au Campo Grande News, en 2013",
+     "depois": "seulement à enregistrer. »<div class='dw-quote-src'>Valter Patrial au Campo Grande News, en 2013 (traduction)"
+    },
+    {
+     "antes": "c’est fini. »<div class='dw-quote-src'>Valter Patrial au Campo Grande News, en 2013",
+     "depois": "c’est fini. »<div class='dw-quote-src'>Valter Patrial au Campo Grande News, en 2013 (traduction)"
+    }
+   ]
+  }
+ ]
+}
