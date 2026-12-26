@@ -96,3 +96,8 @@ marco-brotto, marcos-palhares, max-fercondini, maximo-kausch, ruver-bandeira, wa
 - Webflow: head do site `tema-1.1.38` → `tema-1.1.39` (traz ajustes 1.0.52); rodapé do modelo Aventureiros `mini-mapa-v74.js` → `mini-mapa-aventureiros-v1.js`. Desfazer: voltar aos nomes antigos.
 - Seis perfis vazios (Bruno Vargas, Marlon Macarini, Sabrina, Thiago Salles, Tiago Santa Ritta, Vicente Albanez): rascunho nas 4 línguas; en/es/fr ainda abrem no espelho, mas o porteiro desvia no oficial.
 - A FAZER: no modelo Aventureiros o mapa usa camadas antigas, sem "Regras e riscos"; testar a mini-mapa-v143 nele.
+
+## 26/12, 16h55 — situação
+- Lotes 8 (A), 11 (B) e 10 (Histórico C): no OFICIAL. Lotes 13 (D) e 14 (E), tema 1.1.41, wascontinue 1.1.5, wasdestav 1.0.3 e mapa v107: gravados e no ESPELHO, conferidos (PODE PUBLICAR); o oficial espera só o Alberto abrir o Mapa da aventura no espelho.
+- Lote 12 (C): PODE GRAVAR, espera respostas (nomes de filhos crianças; ano de nascimento). Backup /tmp some: rodar o teste de novo.
+- Lote 9 (Histórico B): em revisão. Faltam 15 e 16.
