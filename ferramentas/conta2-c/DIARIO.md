@@ -11,8 +11,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | voltaaomundo | 2 | em conferência |
 | pirireis | 2 | em conferência |
 | gusmao | 2 | em conferência |
-| cerrotorre | 2 | em conferência |
-| mapavinland | 3 | na fila |
+| cerrotorre | 2 | pronto |
+| mapavinland | 3 | escrevendo |
 | primeirosamericanos | 3 | na fila |
 | Sobreviventes: lista de 6 | B | lista pronta, espera o sim do Alberto |
 
@@ -59,3 +59,5 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 12h46: voltaaomundo escrito por I e gusmao por K, os dois com monta.py OK. Recusaram: Berita Harian, OpenEdition, Unesco, Smithsonian (não contornados). Conferem: O = voltaaomundo, P = gusmao.
 - 27/12 12h46: já existe a ficha do Enrique em ferramentas/destinos/conta2/exploradores/enrique.py, ainda fora do ar. Quando entrar, ligar os dois.
 - 27/12 12h46: o leitor M (pirireis) parou à espera de permissão do Alberto. Avisado.
+- 27/12 12h48: cerrotorre: segunda leitura feita por N, veredito PODE. Mais voz de Maestri (2009, 2015, carta do filho em 2022); restos de Egger com as duas datas; foto do corpo trocada. Decisão: ficou fora a acusação de Garibotti e Cordes sobre o destino da câmera, por tratar de mortos com família viva. Lacuna: nenhuma fonte argentina sobre a disputa. A conversa principal leu o texto em português.
+- 27/12 12h48: Lote 3 começou: mapavinland, escreve Q.
