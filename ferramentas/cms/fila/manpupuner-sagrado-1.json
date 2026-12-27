@@ -1,0 +1,70 @@
+{
+ "colecao": "6b0837c81c01a8c7356ac72e",
+ "aviso": "Manpupuner: nota sobre o lugar sagrado (sim do Alberto)",
+ "itens": [
+  {
+   "id": "6b30b6bdf320c61ed94d0aa2",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "manpupuner",
+   "lingua": "pt",
+   "antes_sha256": {
+    "corpo": "e21068a5d06d224e4a0e19f038bc1b0d987bebd623d4ab7bc524e37e3232c510"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"mapa\" class=\"dw-section\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Mapa da WAS</h2><p class=\"dw-p\">O mapa mostra a região dos pilares, o povoado de Yaksha e a vila de Troitsko-Pechorsk. A posição dos pilares foi arredondada, porque o lugar é frágil.</p>",
+     "depois": "<section id=\"mapa\" class=\"dw-section\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Mapa da WAS</h2><p class=\"dw-p\">O mapa mostra a região dos pilares, o povoado de Yaksha e a vila de Troitsko-Pechorsk. A posição dos pilares foi arredondada, porque o lugar é frágil.</p><p class=\"dw-p\"><strong>Um lugar sagrado.</strong> Para o povo mansi, este planalto é morada de espíritos, e subir nos pilares era uma falta grave. A WAS mostra o ponto no mapa de forma aproximada, para contar a história do lugar. Quem um dia for até lá deve olhar de longe: não suba nos pilares, não toque neles, não leve pedras e não deixe nada.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aa2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "manpupuner",
+   "lingua": "en",
+   "antes_sha256": {
+    "corpo": "a6f8a4c8bb3a0d3f147c49fee553eb7f9f73d7c3c0f6abf5e3df7fdeb2c7bb51"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"mapa\" class=\"dw-section\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">WAS Map</h2><p class=\"dw-p\">The map shows the area of the pillars, the village of Yaksha and the settlement of Troitsko-Pechorsk. The position of the pillars has been rounded, because the place is fragile.</p>",
+     "depois": "<section id=\"mapa\" class=\"dw-section\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">WAS Map</h2><p class=\"dw-p\">The map shows the area of the pillars, the village of Yaksha and the settlement of Troitsko-Pechorsk. The position of the pillars has been rounded, because the place is fragile.</p><p class=\"dw-p\"><strong>A sacred place.</strong> For the Mansi people this plateau is home to spirits, and climbing the pillars was a grave offence. WAS shows only an approximate point on the map, to tell the story of the place. Anyone who goes there one day should look from a distance: do not climb or touch the pillars, take no stones and leave nothing behind.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aa2",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "manpupuner",
+   "lingua": "es",
+   "antes_sha256": {
+    "corpo": "b7585e36418e0981e1f1247fb3763a1e31990b00fbd4938b804aefc5b482c706"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"mapa\" class=\"dw-section\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Mapa de la WAS</h2><p class=\"dw-p\">El mapa muestra la zona de los pilares, el pueblo de Yaksha y la localidad de Troitsko-Pechorsk. La posición de los pilares está redondeada, porque el lugar es frágil.</p>",
+     "depois": "<section id=\"mapa\" class=\"dw-section\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Mapa de la WAS</h2><p class=\"dw-p\">El mapa muestra la zona de los pilares, el pueblo de Yaksha y la localidad de Troitsko-Pechorsk. La posición de los pilares está redondeada, porque el lugar es frágil.</p><p class=\"dw-p\"><strong>Un lugar sagrado.</strong> Para el pueblo mansi, esta meseta es morada de espíritus, y subir a los pilares era una falta grave. La WAS muestra en el mapa solo un punto aproximado, para contar la historia del lugar. Quien vaya algún día debe mirar de lejos: no suba a los pilares, no los toque, no se lleve piedras y no deje nada.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b30b6bdf320c61ed94d0aa2",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "manpupuner",
+   "lingua": "fr",
+   "antes_sha256": {
+    "corpo": "cca30aebdda998ec961204ecd62cf95d77b23e1309be5f0ee2df27efc546606a"
+   },
+   "fieldData": {},
+   "trocas": [
+    {
+     "antes": "<section id=\"mapa\" class=\"dw-section\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Carte de la WAS</h2><p class=\"dw-p\">La carte montre la région des piliers, le village de Iakcha (Yaksha) et la localité de Troïtsko-Petchorsk. La position des piliers a été arrondie, car le lieu est fragile.</p>",
+     "depois": "<section id=\"mapa\" class=\"dw-section\"><div class=\"dw-wrap\"><h2 class=\"dw-h2\">Carte de la WAS</h2><p class=\"dw-p\">La carte montre la région des piliers, le village de Iakcha (Yaksha) et la localité de Troïtsko-Petchorsk. La position des piliers a été arrondie, car le lieu est fragile.</p><p class=\"dw-p\"><strong>Un lieu sacré.</strong> Pour le peuple mansi, ce plateau est la demeure d’esprits, et grimper sur les piliers était une faute grave. La WAS n’indique sur la carte qu’un point approximatif, pour raconter l’histoire du lieu. Qui s’y rendra un jour devra regarder de loin : ne grimpez pas sur les piliers, ne les touchez pas, n’emportez aucune pierre et ne laissez rien.</p>"
+    }
+   ]
+  }
+ ]
+}
