@@ -19,8 +19,8 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 | 16 perfis de exploradores que estavam parados (Luis Pardo, Sobral, Faxian e outros) | 1 | 27/12 16h58 | `ferramentas/exploradores-16-2026-12-27/` |
 | Cabeçalho com ícone (WAS Lives, O que fazemos) e listas da home pelo Worker | 1 | 27/12 17h08 | `ferramentas/cabecalhos-e-home-2026-12-27/` |
 | Galeria do Thistlegorm com fotos reais | 1 | 27/12 17h25 | `ferramentas/respostas-1632-2026-12-27/` |
-| Leitura cruzada dos 5 Encontros escritos pela Conta 1 | 2 | a começar (PROMPT-4) | `ferramentas/conta2-c/encontros/leitura/` |
-| Encontros 8, 11 a 25, 27 e 30 a 34 da LISTA | 2 | a começar (PROMPT-4) | `ferramentas/conta2-c/encontros/` |
+| Leitura cruzada dos 5 Encontros escritos pela Conta 1 | 2 | 27/12 17h27 | `ferramentas/conta2-c/encontros/leitura/` |
+| Encontros 8, 11 a 25, 27 e 30 a 34 da LISTA | 2 | 27/12 17h27, lote A primeiro | `ferramentas/conta2-c/encontros/` |
 
 ## Entregue, à espera de conferência
 | O quê | De | Para conferir | Onde |
