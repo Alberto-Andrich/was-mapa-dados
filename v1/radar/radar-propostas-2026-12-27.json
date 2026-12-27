@@ -1,0 +1,72 @@
+{
+ "versao": "2026-12-27",
+ "nota": "Propostas do Radar de 27/12/2026, ainda NÃO aprovadas pelo Alberto e fora de radar-dados.json. Mesmo formato e mesmos passos de radar-propostas-2026-12-12.json (criar a página /radar/<slug> no Webflow nas 4 línguas, foto livre pelo Worker, tirar u/u2/fr, mover para ativos e pôr fr em radar-fr.json com a chave fnv1a32(t[0])). img vazio = falta foto. Um par (1 em baixa, 1 em alta) para manter o equilíbrio de 6 e 6. As propostas de 12/12 e de 20/12 seguem pendentes.",
+ "propostas": [
+  {
+   "k": "radar",
+   "slug": "coral-bleaching-forecast-2027",
+   "s": "neg",
+   "i": 3,
+   "r": "men",
+   "pub": "2026-12-27",
+   "atu": "2026-12-16",
+   "ch": [
+    "Mergulho",
+    "Diving",
+    "Buceo"
+   ],
+   "t": [
+    "Corais: previsão de branqueamento em massa até maio de 2027",
+    "Corals: mass bleaching forecast through May 2027",
+    "Corales: pronóstico de blanqueo masivo hasta mayo de 2027"
+   ],
+   "x": [
+    "Uma previsão do Climate Risk Lab e do Barcelona Supercomputing Center, divulgada em 16 de dezembro, aponta risco severo de branqueamento para 77% dos recifes do Índico, da Grande Barreira e do Triângulo de Coral até maio. Para quem mergulha, a temporada pode mostrar recifes brancos.",
+    "A forecast by Climate Risk Lab and the Barcelona Supercomputing Center, released on 16 December, puts 77% of reefs in the Indian Ocean, the Great Barrier Reef and the Coral Triangle at severe risk of bleaching through May. Divers may find white reefs this season.",
+    "Un pronóstico del Climate Risk Lab y del Barcelona Supercomputing Center, publicado el 16 de diciembre, señala riesgo severo de blanqueo para el 77% de los arrecifes del Índico, la Gran Barrera y el Triángulo de Coral hasta mayo. Quien bucea puede encontrar arrecifes blancos esta temporada."
+   ],
+   "img": "",
+   "u": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+   "u2": "https://news.cgtn.com/news/2026-12-19/Fifth-mass-coral-bleaching-event-forecast-amid-strong-El-Ni-o-1T0y9CZHah2/share_amp.html",
+   "fr": [
+    "Plongée",
+    "Coraux : un blanchissement massif prévu jusqu’en mai 2027",
+    "Une prévision du Climate Risk Lab et du Barcelona Supercomputing Center, publiée le 16 décembre, place 77 % des récifs de l’océan Indien, de la Grande Barrière et du Triangle de corail en risque sévère de blanchissement jusqu’en mai. Les plongeurs pourraient trouver des récifs blancs cette saison.",
+    ""
+   ]
+  },
+  {
+   "k": "radar",
+   "slug": "portugal-rei-dom-carlos-marine-reserve",
+   "s": "pos",
+   "i": 2,
+   "r": "men",
+   "pub": "2026-12-27",
+   "atu": "2026-12-07",
+   "ch": [
+    "Oceano",
+    "Ocean",
+    "Océano"
+   ],
+   "t": [
+    "Portugal cria reserva marinha de 173 mil km² entre Lisboa e a Madeira",
+    "Portugal creates a 173,000 km² marine reserve between Lisbon and Madeira",
+    "Portugal crea una reserva marina de 173.000 km² entre Lisboa y Madeira"
+   ],
+   "x": [
+    "A Reserva Natural Marinha Rei Dom Carlos protege os montes submarinos entre o continente e a Madeira, incluindo o banco Gorringe, a montanha submarina mais alta da Europa Ocidental. As águas protegidas de Portugal passam de 19% para 25%.",
+    "The Rei Dom Carlos Marine Nature Reserve protects the seamounts between mainland Portugal and Madeira, including Gorringe Ridge, Western Europe’s tallest underwater mountain. Portugal’s protected waters rise from 19% to 25%.",
+    "La Reserva Natural Marina Rei Dom Carlos protege los montes submarinos entre el continente y Madeira, incluido el banco Gorringe, la montaña submarina más alta de Europa Occidental. Las aguas protegidas de Portugal pasan del 19% al 25%."
+   ],
+   "img": "",
+   "u": "https://www.deeperblue.com/portugal-approves-new-atlantic-marine-reserve/",
+   "u2": "",
+   "fr": [
+    "Océan",
+    "Le Portugal crée une réserve marine de 173 000 km² entre Lisbonne et Madère",
+    "La réserve naturelle marine Rei Dom Carlos protège les monts sous-marins entre le continent et Madère, dont le banc de Gorringe, la plus haute montagne sous-marine d’Europe occidentale. Les eaux protégées du Portugal passent de 19 % à 25 %.",
+    ""
+   ]
+  }
+ ]
+}

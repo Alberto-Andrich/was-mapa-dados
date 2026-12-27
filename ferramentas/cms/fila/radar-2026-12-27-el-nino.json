@@ -1,0 +1,81 @@
+{
+ "colecao": "6b0980a99af63138cccd2430",
+ "itens": [
+  {
+   "id": "6b09896d46bc592a9d3549ce",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "super-el-nino-2026",
+   "lingua": "pt",
+   "fieldData": {
+    "atualizado-em": "2026-12-23T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-small\">Atualizado em 19 de dezembro de 2026</p>",
+     "depois": "<p class=\"dw-p\"><strong>Atualização de 23 de dezembro.</strong> A chuva piorou às vésperas do Natal. Em 23 de dezembro, o Paraguai decretou catástrofe climática em todo o país por 120 dias: mais de 200 mil pessoas deixaram suas casas ou estão sob risco de evacuação, cerca de 70 mil só em Assunção, e ao menos 25 morreram. Concepción, Pilar, Villeta e Nanawa também foram atingidas. No Peru, um deslizamento na região de Puno, na noite de 21 de dezembro, matou ao menos 54 pessoas e deixou 60 desaparecidas; dias antes, outro, em Huancavelica, matou 25. Na Bolívia, 34 mineiros ficaram presos por mais de 30 horas numa mina de ouro ao norte de La Paz. Quem pensa em descer o rio Paraguai, cruzar o Chaco ou subir o altiplano nestas semanas deve conferir estradas e alertas locais no próprio dia e levar um plano B.</p><p class=\"dw-small\">Atualizado em 23 de dezembro de 2026</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\">Fotos: Wikimedia Commons, com autor e licença em cada legenda.</p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Al Jazeera e Reuters, 23/12/2026: enchentes e deslizamentos do El Niño na América do Sul</a></p><p class=\"dw-small\">Fotos: Wikimedia Commons, com autor e licença em cada legenda.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09896d46bc592a9d3549ce",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "super-el-nino-2026",
+   "lingua": "en",
+   "fieldData": {
+    "atualizado-em": "2026-12-23T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-small\">Updated 19 December 2026</p>",
+     "depois": "<p class=\"dw-p\"><strong>Update, 23 December.</strong> The rain got worse in the run-up to Christmas. On 23 December, Paraguay declared a nationwide climate catastrophe for 120 days: more than 200,000 people have left their homes or face evacuation, about 70,000 in Asunción alone, and at least 25 have died. Concepción, Pilar, Villeta and Nanawa were also hit. In Peru, a landslide in the Puno region on the night of 21 December killed at least 54 people and left 60 missing; days earlier another, in Huancavelica, killed 25. In Bolivia, 34 miners were trapped for more than 30 hours in a gold mine north of La Paz. Anyone planning to travel down the Paraguay River, cross the Chaco or head up to the altiplano in the coming weeks should check roads and local alerts on the day itself and carry a plan B.</p><p class=\"dw-small\">Updated 23 December 2026</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\">Photos: Wikimedia Commons, with author and licence in each caption.</p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Al Jazeera and Reuters, 23 Dec 2026: El Niño floods and landslides in South America</a></p><p class=\"dw-small\">Photos: Wikimedia Commons, with author and licence in each caption.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09896d46bc592a9d3549ce",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "super-el-nino-2026",
+   "lingua": "es",
+   "fieldData": {
+    "atualizado-em": "2026-12-23T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-small\">Actualizado el 19 de diciembre de 2026</p>",
+     "depois": "<p class=\"dw-p\"><strong>Actualización del 23 de diciembre.</strong> La lluvia empeoró en vísperas de Navidad. El 23 de diciembre, Paraguay declaró catástrofe climática en todo el país por 120 días: más de 200.000 personas dejaron sus casas o están en riesgo de evacuación, unas 70.000 solo en Asunción, y al menos 25 murieron. Concepción, Pilar, Villeta y Nanawa también fueron afectadas. En Perú, un deslizamiento en la región de Puno, la noche del 21 de diciembre, mató al menos a 54 personas y dejó 60 desaparecidas; días antes, otro en Huancavelica mató a 25. En Bolivia, 34 mineros quedaron atrapados más de 30 horas en una mina de oro al norte de La Paz. Quien piense bajar por el río Paraguay, cruzar el Chaco o subir al altiplano en estas semanas debe revisar rutas y alertas locales el mismo día y llevar un plan B.</p><p class=\"dw-small\">Actualizado el 23 de diciembre de 2026</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\">Fotos: Wikimedia Commons, con autor y licencia en cada pie de foto.</p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Al Jazeera y Reuters, 23/12/2026: inundaciones y deslizamientos de El Niño en Sudamérica</a></p><p class=\"dw-small\">Fotos: Wikimedia Commons, con autor y licencia en cada pie de foto.</p>"
+    }
+   ]
+  },
+  {
+   "id": "6b09896d46bc592a9d3549ce",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "super-el-nino-2026",
+   "lingua": "fr",
+   "fieldData": {
+    "atualizado-em": "2026-12-23T12:00:00.000Z"
+   },
+   "trocas": [
+    {
+     "antes": "<p class=\"dw-small\">Mis à jour le 19 décembre 2026</p>",
+     "depois": "<p class=\"dw-p\"><strong>Mise à jour du 23 décembre.</strong> La pluie a redoublé à l’approche de Noël. Le 23 décembre, le Paraguay a décrété une catastrophe climatique dans tout le pays pour 120 jours : plus de 200 000 personnes ont quitté leur maison ou risquent d’être évacuées, dont environ 70 000 à Asunción, et au moins 25 sont mortes. Concepción, Pilar, Villeta et Nanawa ont aussi été touchées. Au Pérou, un glissement de terrain dans la région de Puno, dans la nuit du 21 décembre, a tué au moins 54 personnes et fait 60 disparus ; quelques jours plus tôt, un autre, à Huancavelica, avait tué 25 personnes. En Bolivie, 34 mineurs sont restés bloqués plus de 30 heures dans une mine d’or au nord de La Paz. Si vous comptez descendre le fleuve Paraguay, traverser le Chaco ou monter sur l’altiplano ces prochaines semaines, vérifiez les routes et les alertes locales le jour même et prévoyez un plan B.</p><p class=\"dw-small\">Mis à jour le 23 décembre 2026</p>"
+    },
+    {
+     "antes": "<p class=\"dw-small\">Photos : Wikimedia Commons, avec auteur et licence dans chaque légende.</p>",
+     "depois": "<p class=\"dw-small\"><a href=\"https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays\" class=\"dw-link\" target=\"_blank\" rel=\"noopener\">Al Jazeera et Reuters, 23/12/2026 : inondations et glissements de terrain d’El Niño en Amérique du Sud</a></p><p class=\"dw-small\">Photos : Wikimedia Commons, avec auteur et licence dans chaque légende.</p>"
+    }
+   ]
+  }
+ ]
+}
