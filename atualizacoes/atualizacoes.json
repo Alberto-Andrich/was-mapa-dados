@@ -1,10 +1,10 @@
 {
- "at": "2026-12-27T18:36:13Z",
+ "at": "2026-12-27T20:11:27Z",
  "fonte": "ENTRADAS-NO-SITE.md",
  "site": "https://was-mirror.webflow.io",
- "hoje": 26,
+ "hoje": 28,
  "dias": {
-  "2026-12-27": 26,
+  "2026-12-27": 28,
   "2026-12-26": 0,
   "2026-12-25": 2,
   "2026-12-24": 92,
@@ -20,6 +20,22 @@
   "2026-12-14": 34
  },
  "itens": [
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Reportagens",
+   "titulo": "Onde é o fim do mundo?",
+   "link": "https://was-mirror.webflow.io/world/where-is-the-end-of-the-world",
+   "publicado": false
+  },
+  {
+   "t": "2026-12-27T12:00-03:00",
+   "hora": false,
+   "secao": "Histórias",
+   "titulo": "As Aparências Enganam",
+   "link": "https://was-mirror.webflow.io/historias/escoltado-no-iemen",
+   "publicado": false
+  },
   {
    "t": "2026-12-27T12:00-03:00",
    "hora": false,
@@ -216,7 +232,7 @@
    "t": "2026-12-27T12:00-03:00",
    "hora": false,
    "secao": "Acervo",
-   "titulo": "WAS Lives, as conversas de 2020",
+   "titulo": "WASlives, as conversas de 2020",
    "link": "https://was-mirror.webflow.io/lives",
    "publicado": false
   },
@@ -322,22 +338,6 @@
    "secao": "Livros",
    "titulo": "L’Africain du Groenland",
    "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/lafricain-du-groenland",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "Into the Silence",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/into-the-silence",
-   "publicado": false
-  },
-  {
-   "t": "2026-12-24T12:00-03:00",
-   "hora": false,
-   "secao": "Livros",
-   "titulo": "The Climb",
-   "link": "https://was-mirror.webflow.io/indicacoes-de-literatura/the-climb",
    "publicado": false
   }
  ]
