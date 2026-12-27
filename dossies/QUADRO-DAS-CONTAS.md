@@ -13,17 +13,13 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 ## Em andamento
 | Tarefa | Conta | Desde | Pasta |
 |---|---|---|---|
-| Série Encontros: 13 no espelho; montar os lotes B, C e D no molde, com foto e mapa; conferir as frases entre aspas; publicar com o sim do Alberto | 1 | 27/12 18h45 | `ferramentas/series/encontros/aprovados/` e `citacoes-2026-12-27/` |
-| Encontro novo: Saint-Exupéry e Guillaumet, junho de 1930 (pedido às 18h30) | 1 | 27/12 18h32 | `ferramentas/series/encontros/aprovados/` |
+| Série Encontros: **31 histórias no espelho** (1.2.2), com foto, mapa e frases entre aspas conferidas; falta só o sim do Alberto para o oficial (depois: menu, busca, ENTRADAS) | 1 | 27/12 20h10 | `ferramentas/series/encontros/aprovados/` |
 | 16 perfis de exploradores: 8 no ar (27/12, 18h35); 8 sem retrato esperam o Alberto | 1 | 27/12 18h35 | `ferramentas/exploradores-16-2026-12-27/` |
 | Proteção da abertura de 31/12 (página de espera e chave), à espera do sim | 1 | 27/12 18h10 | `ferramentas/ensaio-abertura-2026-12-27/` |
 
 ## Entregue, à espera de conferência
 | O quê | De | Para conferir | Onde |
 |---|---|---|---|
-| Encontros, lote B: 11, 16, 17, 18, 19 e 20 (4 línguas) | 2 | 1, em montagem desde 18h45 | `ferramentas/conta2-c/RETORNO-10.md` |
-| Encontros, lote C: 21, 22, 23 e 24 (4 línguas); o 27 ficou fora | 2 | 1, em montagem desde 18h45 | `ferramentas/conta2-c/RETORNO-11.md` |
-| Encontros, lote D: 30, 31, 32, 33 e 34 (4 línguas). Retorno único do PROMPT-4 | 2 | 1, em montagem desde 18h45 | `ferramentas/conta2-c/RETORNO-12.md` |
 
 ## Entregue e conferido
 | O quê | De | Conferido por |
@@ -31,6 +27,10 @@ Criado em 27/12/2026, 17h30, a pedido do Alberto: "uma conta não saber o que a 
 | Avisos de segurança (115 trocas) | 2 | 1, 27/12 17h20 (amostra em fonte oficial; o resto na trava do gravador) |
 | Leitura cruzada dos 5 Encontros da Conta 1 (22 trocas, RETORNO-8) | 2 | 1, 27/12 17h50: trocas sendo aplicadas em `aprovados/` |
 | Encontros, lote A: 8, 12, 13, 14, 15 e 25 | 2 | 1, 27/12 18h10: no molde, com foto; saíram três frases de fonte única |
+| Encontros, lote B: 11, 16, 17, 18, 19 e 20 (RETORNO-10) | 2 | 1, 27/12 20h10: no molde, com foto e mapa; citações conferidas |
+| Encontros, lote C: 21, 22, 23 e 24 (RETORNO-11); o 27 ficou fora | 2 | 1, 27/12 20h10: no molde, com foto e mapa; citações conferidas |
+| Encontros, lote D: 30, 31, 32, 33 e 34 (RETORNO-12) | 2 | 1, 27/12 20h10: no molde, com foto e mapa; citações conferidas, uma trocada (Bly) |
+| Encontro novo: Saint-Exupéry e Guillaumet, 1930 (escrito pela Conta 1) | 1 | no molde e no espelho, 27/12 |
 | Tribunal, 10 casos; Sobreviventes, 6; Onde é o fim do mundo? | 2 | 1, no ar em 27/12 |
 
 ## Aprovações que valem para as duas contas
