@@ -18,7 +18,7 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | grafton | B | pronto |
 | polaris | B | pronto |
 | kodayu | B | pronto |
-| wager | B | em conferência |
+| wager | B | pronto |
 | karluk | B | pronto |
 | jessop | B | pronto |
 
@@ -101,3 +101,5 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 14h02: jessop: segunda leitura por GG, PODE. A conversa principal tirou o nome de um pescador que só aparecia numa página sem fonte.
 - 27/12 14h02: karluk: segunda leitura por HH, PODE. O texto agora traz o erro de Bartlett e o de Stefansson, segundo Cavell; entrou o yupik de Naukan no cabo Leste. Itamaraty pediu teste contra robôs: não contornado, ficou o aviso do Canadá.
 - 27/12 14h02: kodayu: segunda leitura por EE, PODE. Mastro foi cortado, não levado; a filha do chefe morta em Amchitka ganhou o nome, Oniinshi. Onze nomes japoneses sem leitura confirmada, e o texto avisa.
+- 27/12 14h05: wager: segunda leitura por FF, PODE. Quem mandou Olleta buscar Hamilton foi o governador de Chiloé; entrou uma linha sobre os kawésqar de hoje; o 137 foi confirmado em página chilena de 30/06/2026. Ficou fora a acusação de Byron contra Olleta, palavra de um só.
+- 27/12 14h05: as 6 histórias dos Sobreviventes prontas, todas com confere.py OK e PODE. FOTOS.md e SEGUNDA-LEITURA.md gerados. Falta só a resposta do Alberto sobre a foto do Polaris; depois sai o prompt de retorno único.
