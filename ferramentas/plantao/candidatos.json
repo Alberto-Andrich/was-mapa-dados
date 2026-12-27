@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-26T22:12+00:00",
+ "gerado": "2026-12-27T01:16+00:00",
  "status": {
   "sd-sci": "ok 42 de 60",
   "sd-env": "ok 33 de 60",
-  "conv": "ok 3 de 25",
+  "conv": "ok 2 de 25",
   "mongabay": "ok 26 de 32",
   "mongabay-br": "ok 6 de 20",
   "indepth": "ok 0 de 10",
@@ -16,7 +16,7 @@
   "nasa-apod": "ok 11 de 30",
   "esa-eo": "ok 1 de 15",
   "explorersweb": "ok 18 de 63",
-  "gripped": "ok 10 de 10",
+  "gripped": "falhou: RuntimeError('sem resposta: https://gripped.com/feed/')",
   "gearjunkie": "falhou: RuntimeError('sem resposta: https://gearjunkie.com/climbing/feed/')"
  },
  "itens": [
@@ -1938,18 +1938,6 @@
    "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
    "data": "2026-12-16T05:05:00+00:00",
    "desc": "Explanation: From Baby Eagle to baby stars! Today’s image reveals LBN 777 , also known as the Baby Eagle Nebula . Despite being relatively faint, this nebula is listed in Beverly Lynds ’ Catalogue of Bright Nebulas . Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into a reflection nebula . It is fitting that the",
-   "img": ""
-  },
-  {
-   "id": "cbd4f09d38",
-   "feed": "conv",
-   "fonte": "The Conversation",
-   "cat": "terra",
-   "lic": "cc-by-nd",
-   "titulo": "Those three arrows don’t always mean your Christmas packaging can be recycled",
-   "link": "https://theconversation.com/those-three-arrows-dont-always-mean-your-christmas-packaging-can-be-recycled-298723",
-   "data": "2026-12-15T22:33:26+00:00",
-   "desc": "One of the world’s most familiar packaging symbols can mislead consumers about recyclability, even when businesses have no intention of doing so.",
    "img": ""
   },
   {
