@@ -1,0 +1,582 @@
+{
+ "colecao": "6b317b7c33d0dd7ce56afd3e",
+ "aviso": "Encontros 1.1.0: 8 histórias novas e o que mudou nas 13.",
+ "itens": [
+  {
+   "id": "6b318315670dc3d53b523063",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "cambridge-bay-igloo-fraternidade",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "Eles esperavam o tempo no Ártico. Chegou um barco da Bahia",
+    "chapeu": "Encontros · Cambridge Bay, Nunavut, Canadá",
+    "resumo": "Em agosto de 2022, um catamarã sem motor e um veleiro-escola de Salvador se encontraram numa vila do Ártico canadense.",
+    "titulo-seo": "Pandiani e Belov: o encontro em Cambridge Bay, 2022 | WAS",
+    "descricao-seo": "Beto Pandiani e Igor Bely esperavam o vento em Cambridge Bay quando chegou o Fraternidade, de Aleixo Belov. A história de dois barcos na Passagem Noroeste.",
+    "quando": "Agosto de 2022",
+    "onde": "Cambridge Bay, Nunavut, Canadá",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/rota-polar/cambridge-bay-igloo-fraternidade-2022-08-08-1600.webp"
+   }
+  },
+  {
+   "id": "6b318315670dc3d53b523063",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "cambridge-bay-igloo-fraternidade",
+   "lingua": "en",
+   "fieldData": {
+    "name": "They were waiting out the weather in the Arctic. A boat from Bahia sailed in",
+    "chapeu": "Encounters · Cambridge Bay, Nunavut, Canada",
+    "resumo": "In August 2022 a catamaran with no engine and a training yacht from Salvador, Brazil, met in a village in the Canadian Arctic.",
+    "titulo-seo": "Pandiani and Belov: a meeting in Cambridge Bay, 2022 | WAS",
+    "descricao-seo": "Beto Pandiani and Igor Bely were stuck in Cambridge Bay when Aleixo Belov’s Fraternidade came in. The story of two boats in the Northwest Passage.",
+    "quando": "August 2022",
+    "onde": "Cambridge Bay, Nunavut, Canada",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/rota-polar/cambridge-bay-igloo-fraternidade-2022-08-08-1600.webp"
+   }
+  },
+  {
+   "id": "6b318315670dc3d53b523063",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "cambridge-bay-igloo-fraternidade",
+   "lingua": "es",
+   "fieldData": {
+    "name": "Esperaban buen tiempo en el Ártico. Llegó un barco de Bahía",
+    "chapeu": "Encuentros · Cambridge Bay, Nunavut, Canadá",
+    "resumo": "En agosto de 2022, un catamarán sin motor y un velero escuela de Salvador de Bahía se encontraron en un pueblo del Ártico canadiense.",
+    "titulo-seo": "Pandiani y Belov: el encuentro en Cambridge Bay, 2022 | WAS",
+    "descricao-seo": "Beto Pandiani e Igor Bely esperaban en Cambridge Bay cuando llegó el Fraternidade, de Aleixo Belov. Historia de dos barcos en el Paso del Noroeste.",
+    "quando": "Agosto de 2022",
+    "onde": "Cambridge Bay, Nunavut, Canadá",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/rota-polar/cambridge-bay-igloo-fraternidade-2022-08-08-1600.webp"
+   }
+  },
+  {
+   "id": "6b318315670dc3d53b523063",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "cambridge-bay-igloo-fraternidade",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "Ils attendaient une éclaircie dans l’Arctique. Un voilier de Bahia est arrivé",
+    "chapeu": "Rencontres · Cambridge Bay, Nunavut, Canada",
+    "resumo": "En août 2022, un catamaran sans moteur et un voilier-école de Salvador se sont croisés dans un village de l’Arctique canadien.",
+    "titulo-seo": "Pandiani et Belov : la rencontre de Cambridge Bay, 2022 | WAS",
+    "descricao-seo": "Beto Pandiani et Igor Bely attendaient à Cambridge Bay quand est arrivé le Fraternidade d’Aleixo Belov. Deux bateaux dans le passage du Nord-Ouest.",
+    "quando": "Août 2022",
+    "onde": "Cambridge Bay, Nunavut, Canada",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/rota-polar/cambridge-bay-igloo-fraternidade-2022-08-08-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea7327b",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "saint-exupery-guillaumet-andes",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "Ele procurava o amigo nos Andes. A notícia entrou pela porta",
+    "chapeu": "Encontros · San Carlos, Mendoza, Argentina",
+    "resumo": "Saint-Exupéry voou cinco dias sobre os Andes sem achar Guillaumet. No sétimo dia, pousou ao lado de uma estrada e o abraçou.",
+    "titulo-seo": "Saint-Exupéry e Guillaumet: o reencontro nos Andes | WAS",
+    "descricao-seo": "Em junho de 1930, Saint-Exupéry procurou Guillaumet de avião por cinco dias. Como veio a notícia, onde se abraçaram e o que se discute até hoje.",
+    "quando": "20 de junho de 1930",
+    "onde": "San Carlos, Mendoza, Argentina",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b070138eba49f25106afb69_sx-aeroposta-argentina-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea7327b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "saint-exupery-guillaumet-andes",
+   "lingua": "en",
+   "fieldData": {
+    "name": "He was searching the Andes for his friend. The news came through the door",
+    "chapeu": "Encounters · San Carlos, Mendoza, Argentina",
+    "resumo": "Saint-Exupéry flew over the Andes for five days and did not find Guillaumet. On the seventh day he landed by a road and hugged him.",
+    "titulo-seo": "Saint-Exupéry and Guillaumet: reunion in the Andes | WAS",
+    "descricao-seo": "In June 1930 Saint-Exupéry searched for Guillaumet by plane for five days. How the news came, where they met and what is still debated.",
+    "quando": "20 June 1930",
+    "onde": "San Carlos, Mendoza, Argentina",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b070138eba49f25106afb69_sx-aeroposta-argentina-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea7327b",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "saint-exupery-guillaumet-andes",
+   "lingua": "es",
+   "fieldData": {
+    "name": "Buscaba a su amigo en los Andes. La noticia entró por la puerta",
+    "chapeu": "Encuentros · San Carlos, Mendoza, Argentina",
+    "resumo": "Saint-Exupéry voló cinco días sobre los Andes sin hallar a Guillaumet. Al séptimo día, aterrizó junto a un camino y lo abrazó.",
+    "titulo-seo": "Saint-Exupéry y Guillaumet: reencuentro en los Andes | WAS",
+    "descricao-seo": "En junio de 1930, Saint-Exupéry buscó a Guillaumet en avión durante cinco días. Cómo llegó la noticia, dónde se abrazaron y qué se discute aún.",
+    "quando": "20 de junio de 1930",
+    "onde": "San Carlos, Mendoza, Argentina",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b070138eba49f25106afb69_sx-aeroposta-argentina-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea7327b",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "saint-exupery-guillaumet-andes",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "Il cherchait son ami dans les Andes. La nouvelle entra par la porte",
+    "chapeu": "Rencontres · San Carlos, Mendoza, Argentine",
+    "resumo": "Saint-Exupéry survola les Andes cinq jours sans trouver Guillaumet. Le septième jour, il se posa au bord d’une route et le serra dans ses bras.",
+    "titulo-seo": "Saint-Exupéry et Guillaumet, retrouvailles des Andes | WAS",
+    "descricao-seo": "En juin 1930, Saint-Exupéry chercha Guillaumet en avion pendant cinq jours. Comment vint la nouvelle, où ils se retrouvèrent, ce qui fait débat.",
+    "quando": "20 juin 1930",
+    "onde": "San Carlos, Mendoza, Argentine",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b070138eba49f25106afb69_sx-aeroposta-argentina-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea73280",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "john-rae-inuit-franklin-1854",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "O caçador de focas que falou dos mortos",
+    "chapeu": "Encontros · Perto da baía Pelly (hoje Kugaaruk), Nunavut, Canadá",
+    "resumo": "Londres procurava Franklin havia anos. Em 1854, um inuk contou a John Rae o que tinha acontecido. Charles Dickens não quis acreditar.",
+    "titulo-seo": "John Rae, os Inuit e o fim de Franklin, 1854 | WAS",
+    "descricao-seo": "Em abril de 1854, John Rae e William Ouligbuck ouviram dos Inuit o destino da expedição de Franklin. O relato, o ataque de Dickens e o que os ossos mostram.",
+    "quando": "21 de abril de 1854",
+    "onde": "Perto da baía Pelly (hoje Kugaaruk), Nunavut, Canadá",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08dfb8f8515d17f740a843_rae-retrato-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea73280",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "john-rae-inuit-franklin-1854",
+   "lingua": "en",
+   "fieldData": {
+    "name": "The seal hunter who told of the dead",
+    "chapeu": "Encounters · Near Pelly Bay (now Kugaaruk), Nunavut, Canada",
+    "resumo": "London had been searching for Franklin for years. In 1854 an Inuk told John Rae what had happened. Charles Dickens refused to believe it.",
+    "titulo-seo": "John Rae, the Inuit and Franklin’s fate, 1854 | WAS",
+    "descricao-seo": "In April 1854 John Rae and William Ouligbuck heard from Inuit what became of Franklin’s expedition. The account, Dickens’s attack and what the bones show.",
+    "quando": "21 April 1854",
+    "onde": "Near Pelly Bay (now Kugaaruk), Nunavut, Canada",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08dfb8f8515d17f740a843_rae-retrato-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea73280",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "john-rae-inuit-franklin-1854",
+   "lingua": "es",
+   "fieldData": {
+    "name": "El cazador de focas que habló de los muertos",
+    "chapeu": "Encuentros · Cerca de la bahía Pelly (hoy Kugaaruk), Nunavut, Canadá",
+    "resumo": "Londres llevaba años buscando a Franklin. En 1854, un inuk contó a John Rae lo que había pasado. Charles Dickens no quiso creerlo.",
+    "titulo-seo": "John Rae, los inuit y el fin de Franklin, 1854 | WAS",
+    "descricao-seo": "En abril de 1854, John Rae y William Ouligbuck oyeron de los inuit el destino de la expedición de Franklin. El relato, el ataque de Dickens y los huesos.",
+    "quando": "21 de abril de 1854",
+    "onde": "Cerca de la bahía Pelly (hoy Kugaaruk), Nunavut, Canadá",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08dfb8f8515d17f740a843_rae-retrato-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea73280",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "john-rae-inuit-franklin-1854",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "Le chasseur de phoques qui parla des morts",
+    "chapeu": "Rencontres · Près de la baie Pelly (aujourd’hui Kugaaruk), Nunavut, Canada",
+    "resumo": "Londres cherchait Franklin depuis des années. En 1854, un Inuk raconta à John Rae ce qui s’était passé. Charles Dickens refusa d’y croire.",
+    "titulo-seo": "John Rae, les Inuit et la fin de Franklin, 1854 | WAS",
+    "descricao-seo": "En avril 1854, John Rae et William Ouligbuck apprirent des Inuit le sort de l’expédition Franklin. Le récit, l’attaque de Dickens et ce que disent les os.",
+    "quando": "21 avril 1854",
+    "onde": "Près de la baie Pelly (aujourd’hui Kugaaruk), Nunavut, Canada",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b08dfb8f8515d17f740a843_rae-retrato-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea73285",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "saint-exupery-bedouin-egypt-1936",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "O homem que lhes deu água não deixou o nome",
+    "chapeu": "Encontros · Deserto a oeste do delta do Nilo, Egito",
+    "resumo": "Saint-Exupéry e André Prévot estavam sem água no deserto do Egito. Um beduíno os viu, deu de beber e saiu da história sem nome.",
+    "titulo-seo": "Saint-Exupéry e o beduíno que o salvou, 1936 | WAS",
+    "descricao-seo": "Janeiro de 1936: Saint-Exupéry e André Prévot, perdidos no deserto do Egito, são salvos por um beduíno. O que se sabe dele e o que ninguém anotou.",
+    "quando": "Primeiros dias de janeiro de 1936",
+    "onde": "Deserto a oeste do delta do Nilo, Egito",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b07013897fb98582fb265d8_sx-retrato-tunis-1935-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea73285",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "saint-exupery-bedouin-egypt-1936",
+   "lingua": "en",
+   "fieldData": {
+    "name": "The man who gave them water left no name",
+    "chapeu": "Encounters · Desert west of the Nile Delta, Egypt",
+    "resumo": "Saint-Exupéry and André Prévot had run out of water in the Egyptian desert. A Bedouin saw them, gave them a drink and left the story without a name.",
+    "titulo-seo": "Saint-Exupéry and the Bedouin who saved him, 1936 | WAS",
+    "descricao-seo": "January 1936: Saint-Exupéry and André Prévot, lost in the Egyptian desert, are saved by a Bedouin. What is known of him, and what nobody wrote down.",
+    "quando": "First days of January 1936",
+    "onde": "Desert west of the Nile Delta, Egypt",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b07013897fb98582fb265d8_sx-retrato-tunis-1935-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea73285",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "saint-exupery-bedouin-egypt-1936",
+   "lingua": "es",
+   "fieldData": {
+    "name": "El hombre que les dio agua no dejó su nombre",
+    "chapeu": "Encuentros · Desierto al oeste del delta del Nilo, Egipto",
+    "resumo": "Saint-Exupéry y André Prévot se habían quedado sin agua en el desierto de Egipto. Un beduino los vio, les dio de beber y salió de la historia sin nombre.",
+    "titulo-seo": "Saint-Exupéry y el beduino que lo salvó, 1936 | WAS",
+    "descricao-seo": "Enero de 1936: un beduino salva a Saint-Exupéry y André Prévot, perdidos en el desierto de Egipto. Qué se sabe de él y qué no anotó nadie.",
+    "quando": "Primeros días de enero de 1936",
+    "onde": "Desierto al oeste del delta del Nilo, Egipto",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b07013897fb98582fb265d8_sx-retrato-tunis-1935-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea73285",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "saint-exupery-bedouin-egypt-1936",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "L’homme qui leur donna de l’eau n’a pas laissé de nom",
+    "chapeu": "Rencontres · Désert à l’ouest du delta du Nil, Égypte",
+    "resumo": "Saint-Exupéry et André Prévot n’avaient plus d’eau dans le désert d’Égypte. Un Bédouin les vit, leur donna à boire et sortit de l’histoire sans nom.",
+    "titulo-seo": "Saint-Exupéry et le Bédouin qui le sauva, 1936 | WAS",
+    "descricao-seo": "Janvier 1936 : perdus dans le désert d’Égypte, Saint-Exupéry et André Prévot sont sauvés par un Bédouin. Ce qu’on sait de lui, ce que nul n’a noté.",
+    "quando": "Premiers jours de janvier 1936",
+    "onde": "Désert à l’ouest du delta du Nil, Égypte",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b07013897fb98582fb265d8_sx-retrato-tunis-1935-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea7328a",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "younghusband-grombchevsky-raskam-1889",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "Dois rivais do Grande Jogo jantaram na mesma tenda",
+    "chapeu": "Encontros · Khaian-aksai, perto do rio Yarkand, hoje na China",
+    "resumo": "Um oficial russo e um britânico disputavam as mesmas montanhas. Jantaram e riram juntos. Historiadores dizem que um armou contra o outro.",
+    "titulo-seo": "Younghusband e Grombchevsky, o jantar de 1889 | WAS",
+    "descricao-seo": "Outubro de 1889: rivais do Grande Jogo jantam perto do rio Yarkand. Os cossacos, os gurkhas, os quirguizes e a acusação de um conselho perigoso.",
+    "quando": "23 a 25 de outubro de 1889",
+    "onde": "Khaian-aksai, perto do rio Yarkand, hoje na China",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06eb562482e1a86389a2bd_messner-k2-karakoram-iss-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea7328a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "younghusband-grombchevsky-raskam-1889",
+   "lingua": "en",
+   "fieldData": {
+    "name": "Two rivals of the Great Game dined in the same tent",
+    "chapeu": "Encounters · Khaian-aksai, near the Yarkand River, now in China",
+    "resumo": "A Russian officer and a British one were rivals for the same mountains. They dined and laughed together. Historians say one plotted against the other.",
+    "titulo-seo": "Younghusband and Grombchevsky, the 1889 dinner | WAS",
+    "descricao-seo": "October 1889: two Great Game rivals dine near the Yarkand River. The Cossacks, the Gurkhas, the Kirghiz, and the charge of dangerous advice.",
+    "quando": "23 to 25 October 1889",
+    "onde": "Khaian-aksai, near the Yarkand River, now in China",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06eb562482e1a86389a2bd_messner-k2-karakoram-iss-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea7328a",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "younghusband-grombchevsky-raskam-1889",
+   "lingua": "es",
+   "fieldData": {
+    "name": "Dos rivales del Gran Juego cenaron en la misma tienda",
+    "chapeu": "Encuentros · Khaian-aksai, cerca del río Yarkand, hoy en China",
+    "resumo": "Un oficial ruso y uno británico rivalizaban por las mismas montañas. Cenaron y rieron juntos. Según historiadores, uno conspiró contra el otro.",
+    "titulo-seo": "Younghusband y Grombchevski, la cena de 1889 | WAS",
+    "descricao-seo": "Octubre de 1889: dos rivales del Gran Juego cenan cerca del río Yarkand. Cosacos, gurkhas, kirguises y la acusación de un consejo peligroso.",
+    "quando": "Del 23 al 25 de octubre de 1889",
+    "onde": "Khaian-aksai, cerca del río Yarkand, hoy en China",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06eb562482e1a86389a2bd_messner-k2-karakoram-iss-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea7328a",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "younghusband-grombchevsky-raskam-1889",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "Deux rivaux du Grand Jeu dînèrent sous la même tente",
+    "chapeu": "Rencontres · Khaian-aksai, près de la rivière Yarkand, aujourd’hui en Chine",
+    "resumo": "Un officier russe et un britannique se disputaient les mêmes montagnes. Ils dînèrent et rirent ensemble. Selon des historiens, l’un complota contre l’autre.",
+    "titulo-seo": "Younghusband et Grombtchevski, le dîner de 1889 | WAS",
+    "descricao-seo": "Octobre 1889 : deux rivaux du Grand Jeu dînent près de la Yarkand. Cosaques, Gurkhas, Kirghizes, et l’accusation d’un conseil dangereux.",
+    "quando": "Du 23 au 25 octobre 1889",
+    "onde": "Khaian-aksai, près de la rivière Yarkand, aujourd’hui en Chine",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b06eb562482e1a86389a2bd_messner-k2-karakoram-iss-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea7328f",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "bar-sauma-edward-gascony",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "Um monge de Pequim deu a comunhão ao rei da Inglaterra",
+    "chapeu": "Encontros · Gasconha, França; talvez em Bordeaux ou em Saint-Sever",
+    "resumo": "Um enviado dos mongóis chegou à Gasconha e o rei Eduardo I pediu a ele uma missa. Os dois queriam Jerusalém.",
+    "titulo-seo": "Bar Sauma e Eduardo I na Gasconha, 1287 | WAS",
+    "descricao-seo": "Rabban Bar Sauma, monge nascido perto de Pequim, celebrou a missa para Eduardo I na Gasconha. O que diz o relato siríaco e o que falta saber.",
+    "quando": "Outono de 1287, pela ordem do relato",
+    "onde": "Gasconha, França; talvez em Bordeaux ou em Saint-Sever",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/ArghunLetterToPhilippeLeBelExtract1289-8e580768-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea7328f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "bar-sauma-edward-gascony",
+   "lingua": "en",
+   "fieldData": {
+    "name": "A monk from Beijing gave communion to the king of England",
+    "chapeu": "Encounters · Gascony, France; perhaps Bordeaux or Saint-Sever",
+    "resumo": "An envoy of the Mongols reached Gascony, and King Edward I asked him to say mass. Both men had Jerusalem in mind.",
+    "titulo-seo": "Bar Sauma and Edward I in Gascony, 1287 | WAS",
+    "descricao-seo": "Rabban Bar Sauma, a monk born near Beijing, celebrated mass for Edward I in Gascony. What the Syriac account says, and what is still unknown.",
+    "quando": "Autumn 1287, going by the order of the account",
+    "onde": "Gascony, France; perhaps Bordeaux or Saint-Sever",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/ArghunLetterToPhilippeLeBelExtract1289-8e580768-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea7328f",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "bar-sauma-edward-gascony",
+   "lingua": "es",
+   "fieldData": {
+    "name": "Un monje de Pekín dio la comunión al rey de Inglaterra",
+    "chapeu": "Encuentros · Gascuña, Francia; quizá en Burdeos o en Saint-Sever",
+    "resumo": "Un enviado de los mongoles llegó a Gascuña y el rey Eduardo I le pidió una misa. Los dos pensaban en Jerusalén.",
+    "titulo-seo": "Bar Sauma y Eduardo I en Gascuña, 1287 | WAS",
+    "descricao-seo": "Rabban Bar Sauma, monje nacido cerca de Pekín, celebró misa para Eduardo I en Gascuña. Qué dice el relato siríaco y qué falta por saber.",
+    "quando": "Otoño de 1287, según el orden del relato",
+    "onde": "Gascuña, Francia; quizá en Burdeos o en Saint-Sever",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/ArghunLetterToPhilippeLeBelExtract1289-8e580768-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea7328f",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "bar-sauma-edward-gascony",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "Un moine de Pékin donna la communion au roi d’Angleterre",
+    "chapeu": "Rencontres · Gascogne, France ; peut-être à Bordeaux ou à Saint-Sever",
+    "resumo": "Un envoyé des Mongols arriva en Gascogne et le roi Édouard Ier lui demanda une messe. Tous deux pensaient à Jérusalem.",
+    "titulo-seo": "Bar Sauma et Édouard Ier en Gascogne, 1287 | WAS",
+    "descricao-seo": "Rabban Bar Sauma, moine né près de Pékin, célébra la messe pour Édouard Ier en Gascogne. Ce que dit le récit syriaque et ce qu’on ignore.",
+    "quando": "Automne 1287, d’après l’ordre du récit",
+    "onde": "Gascogne, France ; peut-être à Bordeaux ou à Saint-Sever",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/ArghunLetterToPhilippeLeBelExtract1289-8e580768-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea73294",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "columbus-yumbe-trading-canoe-guanaja",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "A canoa seguiu viagem sem o velho Yumbe",
+    "chapeu": "Encontros · Ilha de Guanaja, Honduras",
+    "resumo": "Em 1502, uma canoa cheia de cacau e panos cruzou com os navios de Colombo. Ele a deixou partir, mas ficou com o velho Yumbe.",
+    "titulo-seo": "Colombo, Yumbe e a grande canoa de Guanaja, 1502 | WAS",
+    "descricao-seo": "Em 1502, Colombo parou uma canoa de comércio em Guanaja e reteve o velho Yumbe. O que contam Fernando Colombo, Las Casas e Pedro Mártir.",
+    "quando": "Fim de julho ou começo de agosto de 1502",
+    "onde": "Ilha de Guanaja, Honduras",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Guanaja-c3083ec1-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea73294",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "columbus-yumbe-trading-canoe-guanaja",
+   "lingua": "en",
+   "fieldData": {
+    "name": "The canoe went on without old Yumbe",
+    "chapeu": "Encounters · Island of Guanaja, Honduras",
+    "resumo": "In 1502 a canoe full of cacao and cloth met Columbus’s ships. He let it go, but he kept old Yumbe.",
+    "titulo-seo": "Columbus, Yumbe and the great canoe of Guanaja, 1502 | WAS",
+    "descricao-seo": "In 1502 Columbus stopped a trading canoe at Guanaja and held old Yumbe. What Ferdinand Columbus, Las Casas and Peter Martyr each say.",
+    "quando": "Late July or early August 1502",
+    "onde": "Island of Guanaja, Honduras",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Guanaja-c3083ec1-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea73294",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "columbus-yumbe-trading-canoe-guanaja",
+   "lingua": "es",
+   "fieldData": {
+    "name": "La canoa siguió su viaje sin el viejo Yumbe",
+    "chapeu": "Encuentros · Isla de Guanaja, Honduras",
+    "resumo": "En 1502, una canoa llena de cacao y telas se cruzó con los barcos de Colón. Él la dejó marchar, pero se quedó con el viejo Yumbe.",
+    "titulo-seo": "Colón, Yumbe y la gran canoa de Guanaja, 1502 | WAS",
+    "descricao-seo": "En 1502, Colón detuvo una canoa de comercio en Guanaja y retuvo al viejo Yumbe. Qué cuentan Hernando Colón, Las Casas y Pedro Mártir.",
+    "quando": "Finales de julio o principios de agosto de 1502",
+    "onde": "Isla de Guanaja, Honduras",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Guanaja-c3083ec1-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea73294",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "columbus-yumbe-trading-canoe-guanaja",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "La pirogue repartit sans le vieux Yumbe",
+    "chapeu": "Rencontres · Île de Guanaja, Honduras",
+    "resumo": "En 1502, une pirogue chargée de cacao et d’étoffes croisa les navires de Colomb. Il la laissa partir, mais garda le vieux Yumbe.",
+    "titulo-seo": "Colomb, Yumbe et la grande pirogue de Guanaja, 1502 | WAS",
+    "descricao-seo": "En 1502, Colomb arrêta une pirogue de commerce à Guanaja et retint le vieux Yumbe. Ce qu’en disent Fernand Colomb, Las Casas et Pierre Martyr.",
+    "quando": "Fin juillet ou début août 1502",
+    "onde": "Île de Guanaja, Honduras",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Guanaja-c3083ec1-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea73299",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "vespucci-cabral-ships-dakar-1501",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "Três navios iam para o Brasil. Dois voltavam da Índia",
+    "chapeu": "Encontros · Baía de Bezeguiche, hoje Dacar, Senegal",
+    "resumo": "A caminho do Brasil, Vespúcio parou onde hoje é Dacar e ouviu um homem que vinha da Índia com a armada de Cabral.",
+    "titulo-seo": "Vespúcio e os navios de Cabral em Dacar, 1501 | WAS",
+    "descricao-seo": "Em 1501, Américo Vespúcio encontrou dois navios de Cabral na baía de Bezeguiche. O que diz a carta de 4 de junho e o que se discute sobre ela.",
+    "quando": "Fim de maio e começo de junho de 1501; a carta é de 4 de junho",
+    "onde": "Baía de Bezeguiche, hoje Dacar, Senegal",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b070f47b4a1fd65a2db564f_cabral-armada-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea73299",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "vespucci-cabral-ships-dakar-1501",
+   "lingua": "en",
+   "fieldData": {
+    "name": "Three ships were bound for Brazil. Two were coming back from India",
+    "chapeu": "Encounters · Bay of Bezeguiche, now Dakar, Senegal",
+    "resumo": "On his way to Brazil, Vespucci stopped where Dakar now stands and listened to a man coming back from India with Cabral’s fleet.",
+    "titulo-seo": "Vespucci meets Cabral’s ships at Dakar, 1501 | WAS",
+    "descricao-seo": "In 1501 Amerigo Vespucci met two of Cabral’s ships in the bay of Bezeguiche. What the letter of 4 June says, and what is debated about it.",
+    "quando": "Late May and early June 1501; the letter is dated 4 June",
+    "onde": "Bay of Bezeguiche, now Dakar, Senegal",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b070f47b4a1fd65a2db564f_cabral-armada-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea73299",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "vespucci-cabral-ships-dakar-1501",
+   "lingua": "es",
+   "fieldData": {
+    "name": "Tres barcos iban a Brasil. Dos volvían de la India",
+    "chapeu": "Encuentros · Bahía de Bezeguiche, hoy Dakar, Senegal",
+    "resumo": "Camino de Brasil, Vespucio paró donde hoy está Dakar y escuchó a un hombre que volvía de la India con la armada de Cabral.",
+    "titulo-seo": "Vespucio y los barcos de Cabral en Dakar, 1501 | WAS",
+    "descricao-seo": "En 1501, Américo Vespucio encontró dos barcos de Cabral en la bahía de Bezeguiche. Qué dice la carta del 4 de junio y qué se discute de ella.",
+    "quando": "Finales de mayo y principios de junio de 1501; la carta es del 4 de junio",
+    "onde": "Bahía de Bezeguiche, hoy Dakar, Senegal",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b070f47b4a1fd65a2db564f_cabral-armada-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea73299",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "vespucci-cabral-ships-dakar-1501",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "Trois navires allaient au Brésil. Deux revenaient de l’Inde",
+    "chapeu": "Rencontres · Baie de Bezeguiche, aujourd’hui Dakar, Sénégal",
+    "resumo": "En route vers le Brésil, Vespucci fit escale là où se trouve Dakar et écouta un homme qui revenait de l’Inde avec la flotte de Cabral.",
+    "titulo-seo": "Vespucci et les navires de Cabral à Dakar, 1501 | WAS",
+    "descricao-seo": "En 1501, Amerigo Vespucci croisa deux navires de Cabral dans la baie de Bezeguiche. Ce que dit la lettre du 4 juin et ce qu’on en discute.",
+    "quando": "Fin mai et début juin 1501 ; la lettre est datée du 4 juin",
+    "onde": "Baie de Bezeguiche, aujourd’hui Dakar, Sénégal",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves/6b070f47b4a1fd65a2db564f_cabral-armada-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea7329e",
+   "cmsLocaleId": "64deae2f4b5dc28b318084c2",
+   "slug": "tasman-ngati-tumatakokiri-mohua",
+   "lingua": "pt",
+   "fieldData": {
+    "name": "Tocaram trombeta dos dois lados e ninguém se entendeu",
+    "chapeu": "Encontros · Mohua (Golden Bay), Nova Zelândia",
+    "resumo": "O primeiro encontro conhecido entre maori e europeus começou com música, à noite. De manhã, quatro marinheiros foram mortos e um maori foi baleado.",
+    "titulo-seo": "Tasman e os Ngāti Tūmatakōkiri em Mohua, 1642 | WAS",
+    "descricao-seo": "Em dezembro de 1642, os Ngāti Tūmatakōkiri e os navios de Abel Tasman se encontraram em Mohua. O que diz o diário e o que contam os maori.",
+    "quando": "18 e 19 de dezembro de 1642",
+    "onde": "Mohua (Golden Bay), Nova Zelândia",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Ligar_Bay_and_Tata_Beach_2196-9a972f28-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea7329e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dc",
+   "slug": "tasman-ngati-tumatakokiri-mohua",
+   "lingua": "en",
+   "fieldData": {
+    "name": "Trumpets sounded on both sides, and no one understood",
+    "chapeu": "Encounters · Mohua (Golden Bay), New Zealand",
+    "resumo": "The first known meeting between Māori and Europeans began with music in the dark. Next morning four sailors were killed and a Māori man was shot.",
+    "titulo-seo": "Tasman and the Ngāti Tūmatakōkiri at Mohua, 1642 | WAS",
+    "descricao-seo": "In December 1642 the Ngāti Tūmatakōkiri met Abel Tasman’s ships at Mohua. What the ship’s journal says, and what Māori accounts tell.",
+    "quando": "18 and 19 December 1642",
+    "onde": "Mohua (Golden Bay), New Zealand",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Ligar_Bay_and_Tata_Beach_2196-9a972f28-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea7329e",
+   "cmsLocaleId": "6b084c5316d65d07bf2c66dd",
+   "slug": "tasman-ngati-tumatakokiri-mohua",
+   "lingua": "es",
+   "fieldData": {
+    "name": "Sonaron trompetas en los dos lados y nadie se entendió",
+    "chapeu": "Encuentros · Mohua (Golden Bay), Nueva Zelanda",
+    "resumo": "El primer encuentro conocido entre maoríes y europeos empezó con música, de noche. Al día siguiente murieron cuatro marineros y un maorí fue baleado.",
+    "titulo-seo": "Tasman y los ngāti tūmatakōkiri en Mohua, 1642 | WAS",
+    "descricao-seo": "En diciembre de 1642, los ngāti tūmatakōkiri y los barcos de Abel Tasman se encontraron en Mohua. Qué dice el diario y qué cuentan los maoríes.",
+    "quando": "18 y 19 de diciembre de 1642",
+    "onde": "Mohua (Golden Bay), Nueva Zelanda",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Ligar_Bay_and_Tata_Beach_2196-9a972f28-1600.webp"
+   }
+  },
+  {
+   "id": "6b318894badc49352ea7329e",
+   "cmsLocaleId": "6b0db0cbbd280a2da6c9d11f",
+   "slug": "tasman-ngati-tumatakokiri-mohua",
+   "lingua": "fr",
+   "fieldData": {
+    "name": "Les trompettes sonnèrent des deux côtés et nul ne se comprit",
+    "chapeu": "Rencontres · Mohua (Golden Bay), Nouvelle-Zélande",
+    "resumo": "La première rencontre connue entre Maoris et Européens commença en musique, la nuit. Au matin, quatre marins furent tués et un Maori fut touché.",
+    "titulo-seo": "Tasman et les Ngāti Tūmatakōkiri à Mohua, 1642 | WAS",
+    "descricao-seo": "En décembre 1642, les Ngāti Tūmatakōkiri et les navires d’Abel Tasman se rencontrèrent à Mohua. Ce que dit le journal, ce que racontent les Maoris.",
+    "quando": "18 et 19 décembre 1642",
+    "onde": "Mohua (Golden Bay), Nouvelle-Zélande",
+    "foto-de-compartilhamento-worker": "https://was-mapa-dados.albertoandrich.workers.dev/v1/leves-h/Ligar_Bay_and_Tata_Beach_2196-9a972f28-1600.webp"
+   }
+  }
+ ]
+}
