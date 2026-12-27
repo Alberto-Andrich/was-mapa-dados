@@ -1,0 +1,13 @@
+/* WAS cabeçalho, OPCIONAL 1.0.0 (27/12/2026): linha pequena entre o título e a frase, como na reportagem do fim do mundo. Entra depois do cabecalho-*.css. Desfazer: tirar o <link>. */
+html:not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6) #was-verbos .wv-abre::before{display:block;margin-bottom:14px;font:700 13px/1.4 Montserrat,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#ff6b61}
+html[data-tema="claro"]:not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6) #was-verbos .wv-abre::before{color:#a3180f}
+html:not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6):lang(pt) #was-verbos .wv-abre::before{content:"A WAS · Programas"}
+html:not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6):lang(en) #was-verbos .wv-abre::before{content:"The WAS · Programmes"}
+html:not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6):lang(es) #was-verbos .wv-abre::before{content:"La WAS · Programas"}
+html:not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6):lang(fr) #was-verbos .wv-abre::before{content:"La WAS · Programmes"}
+html:not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6) #was-lives .wlv-abre::before{display:block;margin-bottom:14px;font:700 13px/1.4 Montserrat,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#ff6b61}
+html[data-tema="claro"]:not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6) #was-lives .wlv-abre::before{color:#a3180f}
+html:not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6):lang(pt) #was-lives .wlv-abre::before{content:"Acervo · Conversas de 2020"}
+html:not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6):lang(en) #was-lives .wlv-abre::before{content:"Archive · Conversations from 2020"}
+html:not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6):lang(es) #was-lives .wlv-abre::before{content:"Archivo · Conversaciones de 2020"}
+html:not(#c1):not(#c2):not(#c3):not(#c4):not(#c5):not(#c6):lang(fr) #was-lives .wlv-abre::before{content:"Archives · Conversations de 2020"}
