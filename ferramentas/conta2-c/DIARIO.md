@@ -4,10 +4,10 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 ## Situação
 | Item | Lote | Situação |
 |---|---|---|
-| scott | 1 | escrevendo |
-| nilo | 1 | escrevendo |
-| machupicchu | 1 | escrevendo |
-| evolucao | 1 | escrevendo |
+| scott | 1 | em conferência |
+| nilo | 1 | em conferência |
+| machupicchu | 1 | em conferência |
+| evolucao | 1 | em conferência |
 | voltaaomundo | 2 | na fila |
 | pirireis | 2 | na fila |
 | gusmao | 2 | na fila |
@@ -20,6 +20,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 1. O `CASOS` e a data "Fontes consultadas em 24 dez. 2026" (`CON`) de ferramentas/tribunal/monta.py são fixos. Para os casos novos, a data certa é a do dia da pesquisa. A cópia em ferramentas/conta2-c/tribunal/monta.py já usa 27 dez.
 2. Cada caso novo traz `NOMES` (nomes de fontes nas 4 línguas) dentro do próprio arquivo. Juntar em nomes_fontes.py na hora de publicar.
 
+3. O perfil de Speke (v1/mapa-aventura/exploradores/exploradores-1-pt.json, -2-pt.json e busca) diz que ele "descobriu" o lago Vitória. Sugestão: "o primeiro europeu a ver".
+
 ## Passos
 - 27/12 11h58: chat renomeado, repositório anexado com push e clonado (commit 32e3157f).
 - 27/12 11h58 a 12h: lidos REGRA-QUALIDADE, MISSAO-TRAFEGO-SEO, LEIA, LISTA, COLECAO, LEITURA-FINAL, _base.py, brasil.py, polo.py, everest.py, monta.py, nomes_fontes.py, fotos_casos.py e a nota dos Sobreviventes.
@@ -29,3 +31,8 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 12h03: Lote 1 em pesquisa e escrita. Escrevem: A = scott, B = nilo, C = machupicchu, D = evolucao. Quem confere cada caso será outro assistente.
 - 27/12 12h13: enquanto o Lote 1 é escrito, montada a lista de 6 Sobreviventes (sobreviventes/LISTA.md), com a pesquisa que a Conta 2 já tinha feito em 24/12. Espera o sim do Alberto.
 - 27/12 12h13: o assistente C (machupicchu) parou à espera de permissão do Alberto para abrir páginas. Avisado.
+- 27/12 12h17: evolucao escrito por D (casos/evolucao.py), monta.py OK. Passou do limite de páginas (cerca de 30). Recusaram: Wikisource e Wikipédia. Dúvidas passadas ao leitor: dia da publicação da Origem, três citações literais, foto da estátua de Ali e Wallace. Confere: assistente E.
+- 27/12 12h20: scott escrito por A, nilo por B, machupicchu por C; os três com monta.py OK. Todos passaram do limite de cerca de 20 páginas abertas (30 a 45): fica anotado para o próximo lote.
+- 27/12 12h20: leitores: F = scott, G = nilo, H = machupicchu. Nenhum escreveu o caso que confere.
+- 27/12 12h20: recusaram ou falharam: Gutenberg (diário de Scott e livro de Speke, permissão sem resposta a tempo), OpenEdition (verificação contra robôs, não contornada), Commons (excesso de pedidos por alguns minutos).
+- 27/12 12h20: achado: os perfis de Speke em v1/mapa-aventura/exploradores (1-pt e 2-pt) e na busca dizem que ele "descobriu" o lago. Destoa do caso. Virou pedido 3 à Conta 1.
