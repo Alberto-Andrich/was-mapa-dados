@@ -1,4 +1,19 @@
 {
+ "0e5293cb17": {
+  "termo": "File:Roussanou Monastery on its rock at Meteora in winter, Greece, 2009.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Roussanou Monastery on its rock at Meteora in winter, Greece, 2009.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Roussanou_Monastery_on_its_rock_at_Meteora_in_winter%2C_Greece%2C_2009.jpg/1920px-Roussanou_Monastery_on_its_rock_at_Meteora_in_winter%2C_Greece%2C_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Roussanou_Monastery_on_its_rock_at_Meteora_in_winter,_Greece,_2009.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "Josep M. Gracia",
+    "w": 4288,
+    "h": 2848
+   }
+  ],
+  "recusadas": []
+ },
  "h-lock-1961": {
   "termo": "File:Labuche Kang and Shishapangma from Cho Oyu.jpg",
   "candidatas": [
@@ -10,21 +25,6 @@
     "autor": "Dirk Groeger (Archived)",
     "w": 2592,
     "h": 1944
-   }
-  ],
-  "recusadas": []
- },
- "892ee1f748": {
-  "termo": "File:Artemis I First Rollout (NHQ202203170023) crop.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Artemis I First Rollout (NHQ202203170023) crop.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Artemis_I_First_Rollout_%28NHQ202203170023%29_crop.jpg/1920px-Artemis_I_First_Rollout_%28NHQ202203170023%29_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Artemis_I_First_Rollout_(NHQ202203170023)_crop.jpg",
-    "lic": "Public domain",
-    "autor": "NASA",
-    "w": 3200,
-    "h": 3712
    }
   ],
   "recusadas": []
@@ -44,36 +44,6 @@
   ],
   "recusadas": []
  },
- "fb2e054d8f": {
-  "termo": "File:Pan troglodytes verus 111187.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Pan troglodytes verus 111187.jpg",
-    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Pan_troglodytes_verus_111187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Pan_troglodytes_verus_111187.jpg",
-    "lic": "CC0",
-    "autor": "Scott Loarie",
-    "w": 1875,
-    "h": 2048
-   }
-  ],
-  "recusadas": []
- },
- "6fe5f4d82b": {
-  "termo": "File:Udzungwa Mountains-2.jpg",
-  "candidatas": [
-   {
-    "titulo": "File:Udzungwa Mountains-2.jpg",
-    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Udzungwa_Mountains-2.jpg/1920px-Udzungwa_Mountains-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-    "pagina": "https://commons.wikimedia.org/wiki/File:Udzungwa_Mountains-2.jpg",
-    "lic": "CC BY 2.0",
-    "autor": "Marc Veraart",
-    "w": 2048,
-    "h": 1365
-   }
-  ],
-  "recusadas": []
- },
  "8bd18a8d71": {
   "termo": "File:025 Humpback whale at Disko Bay (Greenland) Photo by Giles Laurent.jpg",
   "candidatas": [
@@ -85,6 +55,21 @@
     "autor": "Giles Laurent",
     "w": 3979,
     "h": 2653
+   }
+  ],
+  "recusadas": []
+ },
+ "ff13da812d": {
+  "termo": "File:Eucalyptus Forest, Benambra National Park.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Eucalyptus Forest, Benambra National Park.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Eucalyptus_Forest%2C_Benambra_National_Park.jpg/1920px-Eucalyptus_Forest%2C_Benambra_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Eucalyptus_Forest,_Benambra_National_Park.jpg",
+    "lic": "CC0",
+    "autor": "B 897",
+    "w": 4032,
+    "h": 2268
    }
   ],
   "recusadas": []
@@ -130,6 +115,66 @@
     "autor": "Charles J. Sharp",
     "w": 3072,
     "h": 2048
+   }
+  ],
+  "recusadas": []
+ },
+ "c10c022357": {
+  "termo": "File:Star-forming region S106 (captured by the Hubble Space Telescope).jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Star-forming region S106 (captured by the Hubble Space Telescope).jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Star-forming_region_S106_%28captured_by_the_Hubble_Space_Telescope%29.jpg/1920px-Star-forming_region_S106_%28captured_by_the_Hubble_Space_Telescope%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Star-forming_region_S106_(captured_by_the_Hubble_Space_Telescope).jpg",
+    "lic": "CC BY 4.0",
+    "autor": "NASA & ESA",
+    "w": 4356,
+    "h": 3202
+   }
+  ],
+  "recusadas": []
+ },
+ "7908311827": {
+  "termo": "File:Barren-ground caribou - DPLA - 7dbd35fc5b60a56c41b55e258008d57a.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Barren-ground caribou - DPLA - 7dbd35fc5b60a56c41b55e258008d57a.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Barren-ground_caribou_-_DPLA_-_7dbd35fc5b60a56c41b55e258008d57a.jpg/1920px-Barren-ground_caribou_-_DPLA_-_7dbd35fc5b60a56c41b55e258008d57a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Barren-ground_caribou_-_DPLA_-_7dbd35fc5b60a56c41b55e258008d57a.jpg",
+    "lic": "Public domain",
+    "autor": "Department of the Interior. U.S. Fish and Wildlife Service. National Conservatio",
+    "w": 4948,
+    "h": 3304
+   }
+  ],
+  "recusadas": []
+ },
+ "fb2e054d8f": {
+  "termo": "File:Pan troglodytes verus 111187.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Pan troglodytes verus 111187.jpg",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Pan_troglodytes_verus_111187.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Pan_troglodytes_verus_111187.jpg",
+    "lic": "CC0",
+    "autor": "Scott Loarie",
+    "w": 1875,
+    "h": 2048
+   }
+  ],
+  "recusadas": []
+ },
+ "6fe5f4d82b": {
+  "termo": "File:Udzungwa Mountains-2.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Udzungwa Mountains-2.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Udzungwa_Mountains-2.jpg/1920px-Udzungwa_Mountains-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Udzungwa_Mountains-2.jpg",
+    "lic": "CC BY 2.0",
+    "autor": "Marc Veraart",
+    "w": 2048,
+    "h": 1365
    }
   ],
   "recusadas": []
@@ -295,6 +340,21 @@
     "autor": "Arturo de Frias Marques",
     "w": 3000,
     "h": 1987
+   }
+  ],
+  "recusadas": []
+ },
+ "892ee1f748": {
+  "termo": "File:Artemis I First Rollout (NHQ202203170023) crop.jpg",
+  "candidatas": [
+   {
+    "titulo": "File:Artemis I First Rollout (NHQ202203170023) crop.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Artemis_I_First_Rollout_%28NHQ202203170023%29_crop.jpg/1920px-Artemis_I_First_Rollout_%28NHQ202203170023%29_crop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Artemis_I_First_Rollout_(NHQ202203170023)_crop.jpg",
+    "lic": "Public domain",
+    "autor": "NASA",
+    "w": 3200,
+    "h": 3712
    }
   ],
   "recusadas": []
@@ -686,8 +746,86 @@
  },
  "5f1627b64b": {
   "termo": "scuba diver",
-  "candidatas": [],
-  "recusadas": []
+  "candidatas": [
+   {
+    "titulo": "File:Ship wreck Carnatic 2017-04-22 Egypt-7947.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg/1920px-Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg",
+    "lic": "CC BY-SA 4.0",
+    "autor": "W.Strickling",
+    "w": 2954,
+    "h": 2214
+   },
+   {
+    "titulo": "File:Ice tube.jpg",
+    "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Ice_tube.jpg/1920px-Ice_tube.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Ice_tube.jpg",
+    "lic": "CC BY 4.0",
+    "autor": "Erwan AMICE",
+    "w": 4256,
+    "h": 2832
+   },
+   {
+    "titulo": "File:Scuba diver SCTLD antibiotic paste.png",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/25/Scuba_diver_SCTLD_antibiotic_paste.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Scuba_diver_SCTLD_antibiotic_paste.png",
+    "lic": "Public domain",
+    "autor": "Joe Snyder/NOAA",
+    "w": 1153,
+    "h": 939
+   },
+   {
+    "titulo": "File:Scuba diver hand signal P for plastic.png",
+    "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/78/Scuba_diver_hand_signal_P_for_plastic.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "pagina": "https://commons.wikimedia.org/wiki/File:Scuba_diver_hand_signal_P_for_plastic.png",
+    "lic": "CC BY-SA 3.0",
+    "autor": "Eric Hamiter",
+    "w": 1000,
+    "h": 1000
+   }
+  ],
+  "recusadas": [
+   [
+    "File:Scuba diver laser photogrammetry shipwreck.png",
+    "largura 433"
+   ],
+   [
+    "File:Underwater photograph of a recreational scuba diver in Playa del Carmen 2006.jpg",
+    "largura 691"
+   ],
+   [
+    "File:Wisconsin Shipwreck Coast National Marine Sanctuary scuba diver on ship.png",
+    "largura 432"
+   ],
+   [
+    "File:Florida Keys National Marine Sanctuary scuba diver filmng coral reef nursery.png",
+    "largura 607"
+   ],
+   [
+    "File:NOAA scuba diver surveying bleached corals.jpg",
+    "largura 960"
+   ],
+   [
+    "File:Scuba diver practising a no mask swim.jpg",
+    "largura 720"
+   ],
+   [
+    "File:Joseph S. Fay with scuba diver.png",
+    "largura 936"
+   ],
+   [
+    "File:A scuba diver with arms positioned ready for ascent.jpg",
+    "largura 540"
+   ],
+   [
+    "File:A scuba diver blowing a bubble ring.jpg",
+    "largura 540"
+   ],
+   [
+    "File:Molasses Reef diver transplants sea plume.png",
+    "largura 745"
+   ]
+  ]
  },
  "f6aa6395ef": {
   "termo": "File:The Gulf of California separates mainland Mexico from the Baja California Peninsula (iss073e0865795).jpg",

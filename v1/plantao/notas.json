@@ -42,7 +42,34 @@
      ],
      "alt": "Image d’illustration : les Météores, près de la voie, en hiver"
     }
-   }
+   },
+   "img": "0e5293cb17",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Roussanou_Monastery_on_its_rock_at_Meteora_in_winter%2C_Greece%2C_2009.jpg/1920px-Roussanou_Monastery_on_its_rock_at_Meteora_in_winter%2C_Greece%2C_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Josep M. Gracia, Wikimedia Commons, CC BY-SA 4.0",
+   "galeria": [
+    {
+     "img": "0e5293cb17-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Roussanou_Monastery_and_Meteora_rock_formations_in_winter%2C_Greece%2C_2009.jpg/1920px-Roussanou_Monastery_and_Meteora_rock_formations_in_winter%2C_Greece%2C_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Josep M. Gracia, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Roussanou Monastery and Meteora rock formations in winter, Greece, 2009.jpg"
+    },
+    {
+     "img": "0e5293cb17-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Mixed_Climbing_II_-_Copy.jpg/1920px-Mixed_Climbing_II_-_Copy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Olivier Gajewski, Wikimedia Commons, CC BY 3.0",
+     "ilustr": true,
+     "arquivo": "File:Mixed Climbing II - Copy.jpg"
+    },
+    {
+     "img": "0e5293cb17-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Custer_Gallatin_National_Forest%2C_Hyalite_Canyon-_Ice_climber_on_Genesis_Wall_%287%29.jpg/1920px-Custer_Gallatin_National_Forest%2C_Hyalite_Canyon-_Ice_climber_on_Genesis_Wall_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Forest Service Northern Region, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:Custer Gallatin National Forest, Hyalite Canyon- Ice climber on Genesis Wall (7).jpg"
+    }
+   ]
   },
   {
    "id": "h-lock-1961",
@@ -326,7 +353,34 @@
      ],
      "alt": "Image d’illustration d’une forêt d’eucalyptus en Australie"
     }
-   }
+   },
+   "img": "ff13da812d",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Eucalyptus_Forest%2C_Benambra_National_Park.jpg/1920px-Eucalyptus_Forest%2C_Benambra_National_Park.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "B 897, Wikimedia Commons, CC0",
+   "galeria": [
+    {
+     "img": "ff13da812d-2",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Eucalyptus_grandis_Whian_Whian_State_Forest_New_South_Wales_1980s_IGA_3_5_2018_6_43_35_666b.tif/lossy-page1-1920px-Eucalyptus_grandis_Whian_Whian_State_Forest_New_South_Wales_1980s_IGA_3_5_2018_6_43_35_666b.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "John Robert McPherson, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Eucalyptus grandis Whian Whian State Forest New South Wales 1980s IGA 3 5 2018 6 43 35 666b.tif"
+    },
+    {
+     "img": "ff13da812d-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Eucalyptus_pilularis_in_wallum_heath_Broadwater_National_Park_Evans_Head_New_South_Wales_August_1986_08-23-2015_11.tif/lossy-page1-1920px-Eucalyptus_pilularis_in_wallum_heath_Broadwater_National_Park_Evans_Head_New_South_Wales_August_1986_08-23-2015_11.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "John Robert McPherson, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Eucalyptus pilularis in wallum heath Broadwater National Park Evans Head New South Wales August 1986 08-23-2015 11.tif"
+    },
+    {
+     "img": "ff13da812d-4",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Blue_Mountains_National_Park_%28AU%29%2C_Three_Sisters_--_2019_--_1987-9.jpg/1920px-Blue_Mountains_National_Park_%28AU%29%2C_Three_Sisters_--_2019_--_1987-9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Dietmar Rabich, Wikimedia Commons, CC BY-SA 4.0",
+     "ilustr": true,
+     "arquivo": "File:Blue Mountains National Park (AU), Three Sisters -- 2019 -- 1987-9.jpg"
+    }
+   ]
   },
   {
    "id": "63fd8ac6d2",
@@ -654,7 +708,27 @@
      ],
      "alt": "La nébuleuse S106, en forme d’ange de neige, photographiée par Hubble"
     }
-   }
+   },
+   "img": "c10c022357",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Star-forming_region_S106_%28captured_by_the_Hubble_Space_Telescope%29.jpg/1920px-Star-forming_region_S106_%28captured_by_the_Hubble_Space_Telescope%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "NASA & ESA, Wikimedia Commons, CC BY 4.0",
+   "galeria": [
+    {
+     "img": "c10c022357-2",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/c/c0/SH_106-_Bipolar_Star-forming_Region_%28noao-sh106africa%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "KPNO/NOIRLab/NSF/AURA/Eric Africa/Adam Block, Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:SH 106- Bipolar Star-forming Region (noao-sh106africa).jpg"
+    },
+    {
+     "img": "c10c022357-3",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Sharpless_2-106_%28gemini1004a%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "International Gemini Observatory, Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:Sharpless 2-106 (gemini1004a).jpg"
+    }
+   ]
   },
   {
    "id": "7908311827",
@@ -697,7 +771,34 @@
      ],
      "alt": "Image d’illustration d’un caribou dans la toundra"
     }
-   }
+   },
+   "img": "7908311827",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Barren-ground_caribou_-_DPLA_-_7dbd35fc5b60a56c41b55e258008d57a.jpg/1920px-Barren-ground_caribou_-_DPLA_-_7dbd35fc5b60a56c41b55e258008d57a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "Department of the Interior. U.S. Fish and Wildlife Service. National Conservatio, Wikimedia Commons, Public domain",
+   "galeria": [
+    {
+     "img": "7908311827-2",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/2/29/Barren_Ground_Caribou_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "bottomdollar, Wikimedia Commons, CC BY-SA 3.0",
+     "ilustr": true,
+     "arquivo": "File:Barren Ground Caribou - panoramio.jpg"
+    },
+    {
+     "img": "7908311827-3",
+     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Caribou_crossing_snowy_tundra.jpg/1920px-Caribou_crossing_snowy_tundra.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "credito": "Goldmann Jo, U.S. Fish and Wildlife Service, Wikimedia Commons, Public domain",
+     "ilustr": true,
+     "arquivo": "File:Caribou crossing snowy tundra.jpg"
+    },
+    {
+     "img": "7908311827-4",
+     "src": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Barren-ground_Caribou_imported_from_iNaturalist_photo_2521464_on_31_December_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "credito": "Greg Barrett, Wikimedia Commons, CC BY 4.0",
+     "ilustr": true,
+     "arquivo": "File:Barren-ground Caribou imported from iNaturalist photo 2521464 on 31 December 2023.jpg"
+    }
+   ]
   },
   {
    "id": "fb2e054d8f",
@@ -3593,7 +3694,11 @@
      ]
     }
    },
-   "foco": 50
+   "foco": 50,
+   "img": "5f1627b64b",
+   "img_src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg/1920px-Ship_wreck_Carnatic_2017-04-22_Egypt-7947.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "img_ilustr": true,
+   "img_credito": "W.Strickling, Wikimedia Commons, CC BY-SA 4.0"
   },
   {
    "id": "f6aa6395ef",
