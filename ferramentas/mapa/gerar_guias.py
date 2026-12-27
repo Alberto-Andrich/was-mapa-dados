@@ -38,7 +38,14 @@ CONFERIDO = {'aitutaki-lagoon', 'bikini-atoll', 'bounty-bay-pitcairn', 'fernando
              'great-barrier-reef-marine-park', 'drake-passage',  # mar aberto
              'bering-strait',  # as ilhas Diomedes, uma de cada país
              'western-sahara'}  # Dakhla; o Natural Earth corta o território na linha de separação
-def dentro(x, y, a):
+def abre(a):  # contorno que cruza a linha de 180 graus (Rússia, Fiji): segue em frente (181, 182…) em vez de pular para -180
+    s = 0; r = list(a)
+    for i in range(2, len(a), 2):
+        d = a[i] - a[i - 2]; s += 360 if d < -180 else -360 if d > 180 else 0; r[i] = a[i] + s
+    return r
+PAIS = {c: [[abre(a) for a in pol] for pol in ps] for c, ps in PAIS.items()}
+def dentro(x, y, a): return any(dentro1(x + s, y, a) for s in (0, 360, -360))
+def dentro1(x, y, a):
     r = False; n = len(a); x1, y1 = a[n - 2], a[n - 1]
     for i in range(0, n, 2):
         x2, y2 = a[i], a[i + 1]
