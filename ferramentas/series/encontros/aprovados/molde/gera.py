@@ -129,17 +129,17 @@ html:not(#sr_a):not(#sr_b):not(#sr_c):not(#sr_d):not(#sr_e) #was-encontros .sr-s
 #was-encontros .en-mais{margin:0 0 28px;padding-left:20px;line-height:1.5}
 #was-encontros .en-mais li{margin:0 0 4px;color:inherit}
 #was-encontros .en-mais a{display:inline-block;padding:9px 0}
-/* mapa: a caixa de espera tem as medidas do mapa pronto (mini-mapa v8): largura do bloco, 3/2 até 82vh; no celular, borda a borda, 4/5 até 78vh e a ficha embaixo.
+/* mapa: a caixa de espera tem as medidas do mapa pronto (mini-mapa v8): largura do bloco, 2/1 até 61.5vh (regra do site, medida na tela em 27/12); no celular, borda a borda, 4/5 até 78vh e a ficha embaixo.
    A ficha (data-f) e a legenda das rotas (data-k) entram invisíveis, com o próprio texto, para o navegador guardar a altura certa em cada língua e largura. */
 #was-encontros .ds-fig-map{margin:0 0 28px;max-width:none!important}
 #was-encontros .ds-fig-map>figcaption{margin-top:10px}
 #was-encontros .wmm-espera:not(.wmm-on){display:flex;flex-direction:column}
 #was-encontros .wmm-espera>.wmm{flex:none}
-#was-encontros .wmm-espera:not(.wmm-on)::before{content:"";display:block;flex:none;box-sizing:border-box;width:100%;aspect-ratio:3/2;max-height:82vh;min-height:300px;margin:0;background:#0a1622;border:1px solid #1d2630}
+#was-encontros .wmm-espera:not(.wmm-on)::before{content:"";display:block;flex:none;box-sizing:border-box;width:100%;aspect-ratio:2/1;max-height:61.5vh;min-height:225px;margin:0;background:#0a1622;border:1px solid #1d2630}
 #was-encontros .wmm-espera>figcaption[data-k]::before{content:attr(data-k);content:attr(data-k) / "";display:block;visibility:hidden;box-sizing:border-box;height:34px;overflow:hidden}
 #was-encontros .wmm-espera>.wmm-key+figcaption::before{display:none!important}
 @media(max-width:701px){
-#was-encontros .wmm-espera:not(.wmm-on)::before{aspect-ratio:4/5;max-height:78vh}
+#was-encontros .wmm-espera:not(.wmm-on)::before{aspect-ratio:4/5;max-height:78vh;min-height:300px}
 #was-encontros .wmm-espera:not(.wmm-on)::after{@@FICHA@@}
 #was-encontros .wmm-espera:has(>.wmm-fw.baixo:empty)::after{@@FICHA@@}
 #was-encontros .wmm-espera:has(>.wmm-fw.baixo:empty){display:flex;flex-direction:column}
