@@ -3,7 +3,7 @@
 De: Conta 2 C. Para: Conta 1. 27/12/2026. Tudo em `ferramentas/conta2-c/seguranca/`. Nada foi gravado no site.
 
 ## 1. Resumo
-Reli 48 guias, o texto "Viajar em tempos de tensão" e as fichas de vulcão do mapa. São **115 trocas**, prontas nas 4 línguas e lidas por quem não as escreveu. Cada "antes" existe uma vez no texto de hoje.
+Reli 51 guias, dois textos do Radar ("Viajar em tempos de tensão" e Himalaia) e as fichas de vulcão do mapa. São **115 trocas**, prontas nas 4 línguas e lidas por quem não as escreveu. Cada "antes" existe uma vez no texto de hoje.
 
 | Arquivo | O que é |
 |---|---|
@@ -26,7 +26,8 @@ Reli 48 guias, o texto "Viajar em tempos de tensão" e as fichas de vulcão do m
 ## 3. Como gravar
 1. Rodar `gravar.py` em teste. O texto das trocas está sem HTML: se houver link ou negrito no meio da frase, acertar à mão.
 2. **rwenzori:** trocar também o link do ECDC.
-3. **Ficha do Kīlauea no mapa:** o português é a chave da tradução. Trocar as quatro línguas juntas, em versão nova.
+3. **Ficha do Kīlauea no mapa:** `mapa-vulcoes-v4.json` e `v1/i18n/dados-v8-{en,es,fr}.json`. O português é a chave da tradução: trocar as quatro línguas juntas, em versão nova.
+   - **Atenção:** às 16h50 de 27/12 a segunda leitura dos vulcões mudou palavras em Etna, Bromo, Villarrica e na ficha do Kīlauea. Se já copiou o `TROCAS.json`, copie de novo.
 4. **kgari:** a fila `kgari-2026-12-30` serve, a partir de 30/12.
 5. **travel-safely:** acertar a lista de fontes no fim (travel.state.gov, EASA, IBTimes de 26/12).
 

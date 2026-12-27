@@ -152,9 +152,9 @@ A CONAF fecha a trilha da geleira Pichillancahue até 31/12/2026. O guia não ci
 A dica fala da borda como se desse para ir. Ela está proibida.
 Fonte: https://ketik.com/probolinggo/wisata-kuliner/jelang-libur-akhir-tahun-pengelola-wisata-probolinggo-perketat-pengawasan-keselamatan (22/12/2026, cita o PVMBG; MAGMA não abriu)
 - **pt antes:** A borda da cratera é estreita e em parte sem proteção.
-- **pt depois:** Enquanto valer o limite de 1 km, ninguém pode ir à borda da cratera. Quando o parque reabrir, lembre que ela é estreita e em parte sem proteção.
+- **pt depois:** Enquanto valer o limite de 1 km, ninguém pode ir à borda da cratera. Quando o parque liberar a borda, lembre que ela é estreita e em parte sem proteção.
 - **en antes:** The crater rim is narrow and partly unprotected.
-- **en depois:** While the 1 km limit is in force, nobody may go to the crater rim. When the park reopens it, remember that it is narrow and partly unprotected.
+- **en depois:** While the 1 km limit is in force, nobody may go to the crater rim. When the park reopens the rim, remember that it is narrow and partly unprotected.
 - **es antes:** El borde del cráter es estrecho y en parte no tiene protección.
 - **es depois:** Mientras rija el límite de 1 km, nadie puede ir al borde del cráter. Cuando el parque lo reabra, recuerda que es estrecho y en parte no tiene protección.
 - **fr antes:** Le bord du cratère est étroit et en partie sans protection.
@@ -212,13 +212,13 @@ Fonte: https://geologi.esdm.go.id/media-center/pers-rilis-kronologi-awan-panas-g
 Milo exige 200 m da lava, até nova ordem. O texto só dava os 50 m de Belpasso.
 Fonte: https://parcoetna.it/wp-content/uploads/2026/08/Ordinanza-Comune-di-Milo-del-13-08-2026.pdf (n. 41, 13/08/2026) e https://parcoetna.it/wp-content/uploads/2026/08/Comune-di-belpasso-ord_00135_10-08-2026.pdf (n. 135, 10/08/2026)
 - **pt antes:** É proibido chegar a menos de 50 metros de uma lava ativa.
-- **pt depois:** A distância mínima da lava ativa muda de município para município: 50 metros em Belpasso, 200 metros em Milo. Fique sempre a mais de 200 metros.
+- **pt depois:** É proibido chegar perto de uma lava ativa: a menos de 50 metros em Belpasso e a menos de 200 metros em Milo. Como a regra muda de um município para outro, fique sempre a mais de 200 metros.
 - **en antes:** It is forbidden to go within 50 metres of active lava.
-- **en depois:** The minimum distance from active lava changes from one municipality to the next: 50 metres in Belpasso, 200 metres in Milo. Always stay more than 200 metres away.
+- **en depois:** It is forbidden to go near active lava: within 50 metres in Belpasso and within 200 metres in Milo. As the rule changes from one municipality to the next, always stay more than 200 metres away.
 - **es antes:** Está prohibido acercarse a menos de 50 metros de una lava activa.
-- **es depois:** La distancia mínima a la lava activa cambia de un municipio a otro: 50 metros en Belpasso, 200 metros en Milo. Quédate siempre a más de 200 metros.
+- **es depois:** Está prohibido acercarse a una lava activa: a menos de 50 metros en Belpasso y a menos de 200 metros en Milo. Como la regla cambia de un municipio a otro, quédate siempre a más de 200 metros.
 - **fr antes:** Il est interdit de s’approcher à moins de 50 mètres d’une lave active.
-- **fr depois:** La distance minimale avec la lave active change d’une commune à l’autre : 50 mètres à Belpasso, 200 mètres à Milo. Restez toujours à plus de 200 mètres.
+- **fr depois:** Il est interdit de s’approcher d’une lave active : à moins de 50 mètres à Belpasso et à moins de 200 mètres à Milo. Comme la règle change d’une commune à l’autre, restez toujours à plus de 200 mètres.
 
 ### 7. mount-etna
 A página nacional mostra verde. Quem ler só ela pode achar que as crateras abriram.
@@ -248,9 +248,9 @@ Fonte: https://www.ct.ingv.it/dati/informative/vulcanico/ComunicatoSTROMBOLI2026
 Faltava o alerta da defesa civil, que é oficial. Última atualização vista: 20/10/2026; nenhum cancelamento achado.
 Fonte: https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las-comunas-de-villarrica-pucon-y-curarrehue-en-la-region-de-la-araucania-y-para-la-comuna-de-panguipulli-en-la-region-de-los-rios-por-actividad-del-volcan-villarrica-2026-09-04-19-28-53
 - **pt antes:** um geólogo da Universidad de La Frontera avisou em setembro que uma explosão repentina pode lançar pedras a 1 ou 2 km.
-- **pt depois:** um geólogo da Universidad de La Frontera avisou em setembro que uma explosão repentina pode lançar pedras a 1 ou 2 km. A defesa civil (Senapred) abriu um alerta preventivo em 4 de setembro para Pucón e as cidades vizinhas, e diz que pode haver explosão súbita, sem sinal antes. Não achamos aviso que o cancele.
+- **pt depois:** um geólogo da Universidad de La Frontera avisou em setembro que uma explosão repentina pode lançar pedras a 1 ou 2 km. A defesa civil (Senapred) abriu um alerta preventivo em 4 de setembro para Pucón e as cidades vizinhas, e diz que pode haver explosão súbita, sem nenhum sinal antes. Não achamos aviso que o cancele.
 - **en antes:** a geologist at Universidad de La Frontera warned in September that a sudden explosion can throw rocks 1 to 2 km.
-- **en depois:** a geologist at Universidad de La Frontera warned in September that a sudden explosion can throw rocks 1 to 2 km. Chile’s civil protection agency (Senapred) issued a preventive alert on 4 September for Pucón and neighbouring towns, and says a sudden explosion with no earlier sign is possible. We found no notice lifting it.
+- **en depois:** a geologist at Universidad de La Frontera warned in September that a sudden explosion can throw rocks 1 to 2 km. Chile’s civil protection agency (Senapred) issued a preventive alert on 4 September for Pucón and neighbouring towns, and says a sudden explosion is possible without any warning sign. We found no notice lifting it.
 - **es antes:** un geólogo de la Universidad de La Frontera avisó en septiembre de que una explosión repentina puede lanzar piedras a 1 o 2 km.
 - **es depois:** un geólogo de la Universidad de La Frontera avisó en septiembre de que una explosión repentina puede lanzar piedras a 1 o 2 km. La defensa civil (Senapred) declaró una alerta preventiva el 4 de septiembre para Pucón y las comunas vecinas, y dice que puede haber una explosión súbita, sin señales previas. No encontramos ningún aviso que la cancele.
 - **fr antes:** un géologue de l’Universidad de La Frontera a averti en septembre qu’une explosion soudaine peut projeter des pierres à 1 ou 2 km.
@@ -260,13 +260,13 @@ Fonte: https://senapred.cl/alerta/se-declara-alerta-temprana-preventiva-para-las
 A ficha não tinha nenhum aviso de borda fechada nem de gás. en, es e fr vêm de v1/i18n/dados-v8-*.json; o txt só tem português.
 Fonte: https://www.usgs.gov/volcanoes/kilauea/volcano-updates (26/12/2026) e https://www.nps.gov/havo/planyourvisit/safety.htm (10/12/2025)
 - **pt antes:** Parque Nacional dos Vulcões do Havaí, com estradas e trilhas curtas como a de Kīlauea Iki. Veja no site do parque o que está aberto.
-- **pt depois:** Parque Nacional dos Vulcões do Havaí, com estradas e trilhas curtas como a de Kīlauea Iki. Veja no site do parque o que está aberto. A borda da cratera Halemaʻumaʻu está fechada: use só os mirantes abertos e não passe das cercas. O gás do vulcão faz mal, sobretudo a crianças, grávidas e quem tem asma ou doença do coração.
+- **pt depois:** Parque Nacional dos Vulcões do Havaí, com estradas e trilhas curtas como a de Kīlauea Iki. Veja no site do parque o que está aberto. A borda da cratera Halemaʻumaʻu está fechada: use só os mirantes abertos e não passe das cercas. O gás do vulcão faz mal, sobretudo a bebês, crianças, grávidas e quem tem problema de respiração ou do coração.
 - **en antes:** Hawaiʻi Volcanoes National Park, with roads and short trails such as Kīlauea Iki. Check the park website for what's open.
-- **en depois:** Hawaiʻi Volcanoes National Park, with roads and short trails such as Kīlauea Iki. Check the park website for what's open. The rim of Halemaʻumaʻu crater is closed: use only the open overlooks and stay behind the fences. Volcanic gas is harmful, above all to children, pregnant women and people with asthma or heart disease.
+- **en depois:** Hawaiʻi Volcanoes National Park, with roads and short trails such as Kīlauea Iki. Check the park website for what's open. The rim of Halemaʻumaʻu crater is closed: use only the open overlooks and stay behind the fences. Volcanic gas is harmful, above all to babies, children, pregnant women and people with breathing or heart problems.
 - **es antes:** Parque Nacional de los Volcanes de Hawái, con carreteras y senderos cortos como el de Kīlauea Iki. Consulte en el sitio del parque qué está abierto.
-- **es depois:** Parque Nacional de los Volcanes de Hawái, con carreteras y senderos cortos como el de Kīlauea Iki. Consulte en el sitio del parque qué está abierto. El borde del cráter Halemaʻumaʻu está cerrado: use solo los miradores abiertos y no cruce las vallas. El gas del volcán hace daño, sobre todo a niños, embarazadas y personas con asma o enfermedades del corazón.
+- **es depois:** Parque Nacional de los Volcanes de Hawái, con carreteras y senderos cortos como el de Kīlauea Iki. Consulte en el sitio del parque qué está abierto. El borde del cráter Halemaʻumaʻu está cerrado: use solo los miradores abiertos y no cruce las vallas. El gas del volcán hace daño, sobre todo a bebés, niños, embarazadas y personas con problemas respiratorios o del corazón.
 - **fr antes:** Parc national des volcans d’Hawaï, avec des routes et de courts sentiers comme celui de Kīlauea Iki. Consultez le site du parc pour savoir ce qui est ouvert.
-- **fr depois:** Parc national des volcans d’Hawaï, avec des routes et de courts sentiers comme celui de Kīlauea Iki. Consultez le site du parc pour savoir ce qui est ouvert. Le bord du cratère Halemaʻumaʻu est fermé : utilisez seulement les belvédères ouverts et ne franchissez pas les barrières. Le gaz du volcan est nocif, surtout pour les enfants, les femmes enceintes et les personnes asthmatiques ou cardiaques.
+- **fr depois:** Parc national des volcans d’Hawaï, avec des routes et de courts sentiers comme celui de Kīlauea Iki. Consultez le site du parc pour savoir ce qui est ouvert. Le bord du cratère Halemaʻumaʻu est fermé : utilisez seulement les belvédères ouverts et ne franchissez pas les barrières. Le gaz du volcan est nocif, surtout pour les bébés, les enfants, les femmes enceintes et les personnes qui ont des problèmes respiratoires ou cardiaques.
 
 
 ## Reler em 30 ou 31/12
