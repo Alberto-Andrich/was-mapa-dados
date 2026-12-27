@@ -33,6 +33,10 @@ A LISTA sugeria só um cartão para 33 e 34, porque a cena já está nos perfis.
 - O caso 21 (Saint-Exupéry) está também na lista futura de Sobreviventes. Sugerimos deixar só em Encontros.
 
 ## Perguntas para o Alberto (não estão no DECISOES)
-1. As fotos de Cambridge Bay mostram a data? Ela resolveria o dia do primeiro encontro.
-2. Você tem o livro "Paratii: Entre Dois Polos", ou contato com o Amyr Klink? Isso destravaria o 27.
-3. A WAS conhece alguém Nambikwara ou Panará que possa ler os textos 12 e 17 antes de irem ao ar?
+1. Você tem o livro "Paratii: Entre Dois Polos", ou contato com o Amyr Klink? Isso destravaria o 27.
+2. A WAS conhece alguém Nambikwara ou Panará que possa ler os textos 12 e 17 antes de irem ao ar?
+
+A pergunta do RETORNO-8, sobre a data das fotos de Cambridge Bay, já foi respondida às 18h29.
+
+## Sem dono no quadro
+- O Encontro novo que o Alberto pediu às 18h30 (Saint-Exupéry e Guillaumet, junho de 1930) não está em "Em andamento". Não o começamos. Se for para a Conta 2, mande no próximo prompt.
