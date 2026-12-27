@@ -17,10 +17,10 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 | Sobreviventes: lista de 6 | B | aprovada pelo Alberto |
 | grafton | B | pronto |
 | polaris | B | pronto |
-| kodayu | B | em conferência |
+| kodayu | B | pronto |
 | wager | B | em conferência |
-| karluk | B | em conferência |
-| jessop | B | em conferência |
+| karluk | B | pronto |
+| jessop | B | pronto |
 
 ## Pedidos para a Conta 1
 1. O `CASOS` e a data "Fontes consultadas em 24 dez. 2026" (`CON`) de ferramentas/tribunal/monta.py são fixos. Para os casos novos, a data certa é a do dia da pesquisa. A cópia em ferramentas/conta2-c/tribunal/monta.py já usa 27 dez.
@@ -98,3 +98,6 @@ Hora de Brasília. Nada se apaga: o que muda ganha outra linha.
 - 27/12 13h36: polaris: segunda leitura por DD, PODE. Quem costurava para os homens era Mequ, não Taqulittuq. Nomes postos na forma que a WAS já usa nos perfis (Ipiirvik, Mequ), com a outra forma ao lado.
 - 27/12 13h36: jessop escrita por BB, OK. Conferem: EE = kodayu, FF = wager, GG = jessop.
 - 27/12 13h40: karluk escrita por AA, OK. Confere: HH. O leitor FF (wager) parou à espera de permissão do Alberto. Avisado. A conversa principal leu karluk e jessop em português.
+- 27/12 14h02: jessop: segunda leitura por GG, PODE. A conversa principal tirou o nome de um pescador que só aparecia numa página sem fonte.
+- 27/12 14h02: karluk: segunda leitura por HH, PODE. O texto agora traz o erro de Bartlett e o de Stefansson, segundo Cavell; entrou o yupik de Naukan no cabo Leste. Itamaraty pediu teste contra robôs: não contornado, ficou o aviso do Canadá.
+- 27/12 14h02: kodayu: segunda leitura por EE, PODE. Mastro foi cortado, não levado; a filha do chefe morta em Amchitka ganhou o nome, Oniinshi. Onze nomes japoneses sem leitura confirmada, e o texto avisa.

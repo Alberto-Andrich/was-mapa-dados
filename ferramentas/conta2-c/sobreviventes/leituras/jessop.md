@@ -41,3 +41,6 @@ O mapa de naufrágios (v1/mapa-aventura/mapa-naufragios-v3.json) diz mina alemã
 
 ### O que não abriu
 Nenhuma página recusou. O livro Titanic Survivor não foi aberto.
+
+### Complemento da conversa principal (27/12/2026)
+O nome Francesco Psilas saiu das 4 línguas: a única página que o traz não cita fonte.
