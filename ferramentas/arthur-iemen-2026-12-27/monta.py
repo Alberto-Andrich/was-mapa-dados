@@ -1,7 +1,7 @@
 """As Aparências Enganam (escoltado-no-iemen): volta ao site (27/12/2026). Só lê o repositório; escreve nesta pasta e a fila do CMS. Não toca em worker/, v1/ nem no CMS.
 Uso, na raiz:
   python3 -B ferramentas/arthur-iemen-2026-12-27/monta.py                       # crédito "acervo" na história do Iêmen
-  ... monta.py --acervo trilhos | ambas                                         # se a francesa apertou o botão em "Nos Trilhos da Vida"
+  ... monta.py --acervo trilhos | ambas                                         # para pôr o mesmo crédito em "Nos Trilhos da Vida"
   ... monta.py --backup backup-webflow/cms-gravar/<cópia do teste>.json.gz      # só mostra o que o CMS tem hoje e o que não bate; não escreve nada"""
 import base64, copy, difflib, gzip, hashlib, html, json, os, re, sys
 A = os.path.dirname(os.path.abspath(__file__)); R = os.path.abspath(A + '/../..'); LG = ('pt', 'en', 'es', 'fr'); S = 'escoltado-no-iemen'; TR = 'nos-trilhos-da-vida'; N = '\u00a0'

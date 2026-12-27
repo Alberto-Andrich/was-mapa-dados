@@ -2,7 +2,6 @@
 Textos nas 4 línguas: `TEXTOS.md`. Nada foi gravado nem mudado em `worker/`, `v1/` ou na busca. "Um Amigo na Fronteira" continua fora.
 
 ## Antes de gravar
-1. **Quem apertou o botão, em qual foto?** A pergunta mandada ao Arthur (pendência 107) era sobre "Nos Trilhos da Vida", e o texto dos trilhos diz que ele pediu a uma pessoa que estava por perto. No Iêmen, a foto mostra os soldados. A resposta da francesa pode ser dos trilhos. O pacote está montado para o Iêmen, como pedido. Se for dos trilhos: `python3 -B ferramentas/arthur-iemen-2026-12-27/monta.py --acervo trilhos` (ou `ambas`); muda também os `integrity` abaixo (o script mostra).
 2. **Aceite do texto.** "Cinco" virou "oito" e "dias" virou "meses" numa frase do Arthur.
 3. Abrir os 3 links da nota: foram lidos só no resultado da busca.
 
