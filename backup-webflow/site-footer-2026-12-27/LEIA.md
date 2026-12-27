@@ -1,0 +1,1 @@
+27/12/2026, 20h35: no rodapé do site, só mudou menu-3.67.js -> menu-3.68.js (Encontros em Histórias > Séries). Desfazer: voltar o número. Encontros: modelo e entrada em css/js 1.2.3. Modelo dos exploradores: mini-mapa v150 -> v151 (ponto do Guillaumet).
