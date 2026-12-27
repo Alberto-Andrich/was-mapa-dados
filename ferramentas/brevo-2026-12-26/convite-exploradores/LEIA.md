@@ -98,6 +98,12 @@ A prévia do assunto 1 **já está dentro do código**. Deixe vazio o campo **Pr
 - Nome com valor de reserva: sintaxe da [ajuda da Brevo](https://help.brevo.com/hc/en-us/articles/4405381108626), que escreve sem espaços: `{{ contact.FIRSTNAME|default:"there" }}`.
 - Passos da Brevo: os mesmos do `modelo/LEIA.md`, com as fontes de lá.
 
+# Fontes da parte "ciência, história e escola" (27/12/2026, 3h, pedido do Alberto)
+- Diários de bordo dos navios de Scott e Shackleton: Edinburgh e Day, The Cryosphere, 2016 (https://tc.copernicus.org/articles/10/2721/2016/).
+- 132 geleiras da Groenlândia, 80 anos, fotos da 7ª Expedição Thule de Knud Rasmussen: Bjørk e outros, Nature Geoscience, 2012 (doi 10.1038/ngeo1481).
+- Humboldt (só no documento completo): Moret e outros, PNAS, 2019. Há debate sobre QUANTO as plantas subiram (215 a 266 m neste estudo; mais de 500 m no de 2015). Por isso o texto não dá número.
+- Escolas e programas educacionais: o texto diz "podem". A WAS ainda não promete programa nenhum.
+
 # O que não foi conferido
 - Gmail, Outlook, Apple Mail e a própria Brevo: só foi visto no Chrome, a 700, 600 e 390 px, claro e escuro. O Gmail do iPhone pode inverter as cores do jeito dele.
 - As letras dos títulos são Georgia. Aqui o programa usou uma parecida, um pouco mais estreita: uma linha pode quebrar em outro ponto.

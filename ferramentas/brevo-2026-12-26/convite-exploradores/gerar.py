@@ -134,7 +134,14 @@ def html(t):
     <p class="pq" style="{F}margin:12px 0 0;font-size:14px;line-height:21px;color:#5c5c61;">{e(t['dica'])}</p>
   </td></tr>
 
-  <tr><td class="pd" style="padding:0 32px 40px;">
+  <tr><td class="pd" bgcolor="{P}" style="background-color:{P};padding:44px 32px 40px;">
+    <h2 style="{G}margin:0 0 14px;font-size:32px;line-height:38px;color:#ffffff;">{e(t['h_vale'])}</h2>
+    <p style="{F}margin:0 0 26px;font-size:17px;line-height:27px;color:#d9d9dc;">{e(t['p_vale'])}</p>
+    {''.join(f'<h3 style="{G}margin:0 0 4px;font-size:21px;line-height:27px;color:#ff9d94;">{e(x)}</h3><p style="{F}margin:0 0 20px;font-size:16px;line-height:25px;color:#d9d9dc;">{e(y)}</p>' for x, y in t['vale'])}
+    <p style="{F}margin:8px 0 0;font-size:17px;line-height:27px;font-weight:bold;color:#ffffff;">{e(t['f_vale'])}</p>
+  </td></tr>
+
+  <tr><td class="pd" style="padding:44px 32px 40px;">
     <h2 class="h2" style="{G}margin:0 0 20px;font-size:32px;line-height:38px;color:#141416;">{e(t['h_seu'])}</h2>
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">{lista(t)}
     </table>
@@ -197,7 +204,9 @@ def txt(t):
     l = [t['h1'][0].upper(), t['h1'][1], '', f"{t['ola']} {nome(t)},", '']
     for x in t['carta']: l += [x, '']
     chama = [t['botao'].upper(), f"{t['escreva']} {REMETENTE}", f"{t['assunto_txt']}{sep}{t['mail_assunto']}", '']
-    l += chama + ['---', '', t['h_seu'].upper(), '']
+    l += chama + ['---', '', t['h_vale'].upper(), '', t['p_vale'], '']
+    for x, y in t['vale']: l += [f"* {x}{sep}{y}", '']
+    l += [t['f_vale'], '', '---', '', t['h_seu'].upper(), '']
     for tit, x, selo in t['itens']: l += [f"- {tit}{f' ({selo.lower()})' if selo else ''}", f'  {x}']
     l += ['', '---', '', t['h_parte'].upper(), '']
     for x in t['p_parte']: l += [x, '']
